@@ -168,6 +168,35 @@ Script `runs/c900/ieso_waits.py` (its docstring is the method in full), output `
 - **For the method note** (after the freeze, row AF11): a section "Ontario (Canada)" with these lines and the rule that
   differs.
 
+## Energized within two years of asking, by the year a load asked (session 21036, 15 December)
+
+`python -I runs/c900/waits_by_year.py` (output `runs/c900/waits_by_year.out`), from `large_load_waits` as this machine holds it
+(2,819 rows, retrieved 14 December 13:23 UTC). A cohort count, so that the requests still waiting are not dropped and the
+withdrawn are not over-counted: a request enters only when it asked (the later bound of its request date) at least the
+horizon before its publisher's newest copy, so every counted year has had the whole horizon. Each counted request is yes
+(its request-to-energized range lies wholly inside the horizon), possible (the range straddles it, or Bonneville's
+"BPA COMPLETED" with no energized row, a word the connector does not class), or no: withdrawn, energized after the
+horizon, or still waiting past it. Alberta's 36 reductions of contracted demand (megawatts below zero) are set apart; 11
+requests with no request date are left out. Shares only where five or more are counted. No request is named.
+
+| Within 24 months, every year to 2024 together (Alberta, Bonneville, New York ISO) | Counted | Yes | Possible | Withdrawn | Energized later | Still waiting |
+|---|---:|---:|---:|---:|---:|---:|
+| 300 MW and over | 60 | 0 | 1 | 20 | 4 | 35 |
+| 100 to under 300 MW | 51 | 0 | 2 | 27 | 2 | 20 |
+
+- **No load of 100 MW or more was certainly energized within two years of asking,** at any of the three, in any year;
+  at most three of 111 possibly. Of the twelve certain within 24 months, eleven are Bonneville's under 20 MW (its rows
+  are line and load connections, not every one a large load) and one Alberta's of 20 to under 100 MW.
+- **Bonneville's 2023 requests are the one year with a share of note:** 9 of 40 certain and 5 possible (22.5 to 35.0
+  percent), all of the nine under 20 MW. Its 2024 requests: none certain, 7 possible of 41.
+- **At 36 months the picture holds** (the requests to 2023): Bonneville's 300 MW and over, none certain of 34.
+- **What it is not:** energized is the publishers' own word as the lists print it (Alberta "Recently Energized",
+  Bonneville "ENERGIZED", NYISO "In Service Commercial"), not a meter reading; megawatts as last written, which
+  can change; a request that left the lists with no withdrawal row is still waiting at its last copy. A wait in Texas,
+  PJM or the Southeast is not here: no public list of requests there is held.
+- **For the method note** (after the freeze, with row AF10): this table, and the rule that a share is read only on
+  years that have had the whole horizon.
+
 ## Leads not read, and why (session 21016)
 
 - **PNNL-38441** (a 2026 review of large-load interconnection practice): www.pnnl.gov redirects the PDF to

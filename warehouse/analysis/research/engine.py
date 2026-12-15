@@ -62,7 +62,11 @@ MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curta
                                    # session 23037 (the fourth thirty's fc08): the waits public filings state for a large load, by grid
                                    "q_large_load_waits_stated",
                                    # session 23055 (the seventh thirty's ia03): the days a grid curtailed wind or solar, above an amount if named
-                                   "q_curtailment_days")
+                                   "q_curtailment_days",
+                                   # session 23063 (the seventh thirty's ib01 and ib02): a modeled battery's revenue in one calendar year
+                                   "q_battery_year_revenue",
+                                   # session 23065 (the seventh thirty's ic03): a load in a daily window against the same load in every hour
+                                   "q_window_against_flat")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),

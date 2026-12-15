@@ -1,0 +1,10 @@
+[
+ {"id": "w01", "question": "What would a 100 MW load that ran only from 10 p.m. to 6 a.m. have paid for day-ahead energy in ERCOT in 2025, against a load in every hour?"},
+ {"id": "w02", "question": "What would a 100 MW load that ran only from 10 p.m. to 6 a.m. have paid for day-ahead energy in ERCOT in 2025?"},
+ {"id": "w03", "question": "How much cheaper per MWh was a 50 MW load running only from 10 a.m. to 4 p.m. than a flat 50 MW load in CAISO in 2025?"},
+ {"id": "w04", "question": "What did a 200 MW data center running only from 9 p.m. to 7 a.m. pay for day-ahead power in ERCOT and CAISO in 2025, against running around the clock?"},
+ {"id": "w05", "question": "How many tons of CO2 would a 100 MW load running only from 10 p.m. to 6 a.m. in ERCOT in 2025 carry, against a load in every hour?"},
+ {"id": "w06", "question": "What did a flat 100 MW load pay for day-ahead energy in ERCOT in 2025?"},
+ {"id": "w07", "question": "What would a 100 MW load that ran only from 10 p.m. to 6 a.m. have paid for day-ahead energy in SPP in 2024, against a load in every hour?"},
+ {"id": "w08", "question": "What would a 100 MW load that ran only from 10 p.m. to 6 a.m. have paid for real-time energy in ERCOT in 2025, against a load in every hour?"}
+]

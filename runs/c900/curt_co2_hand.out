@@ -1,0 +1,6 @@
+interval rows read: 68704 by freq and unit: {('PT5M', 'MW'): 68704}
+curtailment hours (UTC clock hours with curtailed MWh above zero): 4170 MWh: 3423376.587
+hours in the period: 8784; hours with a rate: 8640 ; a rate repeated for an hour: 0
+curtailment hours with a rate: 4098; without: 72; other hours with a rate: 4542
+mean rate, curtailment hours: 169.1599 kg per MWh; other hours: 225.4706; apart: -56.3107
+mean rate, all hours with a rate: 198.7621

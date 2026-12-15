@@ -17,11 +17,19 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   (`docs/accelerator/evidence_2026-12-14.md`), less the six held files. 0 differences on the live pages.
 - **The data machine's daily run started by hand at 03:28.** AVERT's two tables are now in the archive, so a code
   machine can restore them (window 910's ask).
-- **Next, landing D, after its tests:** window 910's Research rows C910-22 to C910-30 (their method-note lines wait to
+- **Landed 04:38, deployed 04:41 (0 differences on the live pages), landing D:** window 910's Research rows C910-22 to C910-30 (their method-note lines wait to
   20 December, row AF14) and window 906's C906-2 to C906-5 (the large-load run, Thesis Builder's nine ready niches, the
   battery revenue run, the fixed block). Window 906's questions 2, 3, 5 and 6 default to yes only after 24 hours; I
   land them on your word of this morning, "the other windows' rows as they come". The private-data note's new
   sections name no battery or storage word; its battery note stays shut to reviewers. The data machine's run takes hours and pushes last; D touches none of its files, so it lands before.
+- **Landing E waits for window 910's mend (my decision):** its own new questions, asked at 04:39, found two answers its
+  mends made worse: a first-quarter curtailment question given two whole years (row C910-27, landed in D) and an "in how
+  many months" battery question given the year's total (row C910-31, in E). Both are internal Research answers; no
+  visitor sees them. E lands with the mends. **The mends came at 04:53;** on E the two are refused by name, and the
+  third wrong answer (the grid's CO2 in curtailment hours) is now answered as asked, and I counted it by hand: the same.
+- **Part E: no large load was energized within two years of asking** (by the year it asked, only years that have had
+  two whole years). Of 60 requests of 300 MW and over at Alberta, Bonneville and NYISO: none for certain, one possibly;
+  20 withdrawn, 35 still waiting. Of 51 of 100 to 300 MW: none for certain, two possibly.
 - **Part E, one more lead:** Douglas County PUD (Washington), 5 requests: no list of load requests, so no wait.
 - **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
   policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily

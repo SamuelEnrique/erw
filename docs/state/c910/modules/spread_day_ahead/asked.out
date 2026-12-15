@@ -1,0 +1,60 @@
+====================================================================================================
+s01 | What was the spread between the highest and the lowest day-ahead hour at ERCOT's West hub on an average day in 2025?
+log: research: battery_spread_hubs picked (its words: ercot, hub, gap, dearest) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_spread_hubs | answers: At ERCOT's West hub, what was the average daily gap between the dearest and the cheapest day-ahead hour, in 2025, and at which of the four trading hubs was it widest?
+sentence: In 2025, the average daily gap between the dearest and the cheapest day-ahead hour was USD 72.29 per MWh at ERCOT's West hub; of the four trading hubs it was widest at West (USD 72.29) and narrowest at South (USD 60.11)
+why: By hub, USD per MWh: West 72.29; North 64.98; Houston 60.68; South 60.11. The hubs are USD 12.18 apart. Counted over 365 of the period's 365 days, those on which every hub holds at least 23 hours. The widest single day at West was 2025-02-20, USD 872.59; a mean of daily gaps is pulled up by a few such days. Each hour's price is ERCOT's day-ahead settlement point price for the hour, on ERCOT's own clock (Central prevailing time). The gap is a spread of prices, not what a battery earned: it takes each day's dearest and cheapest hours as known, and leaves out round-trip losses, the limit of one cycle a day, ancillary services and a node's difference from its hub. The hub average and the bus average are not ranked.
+numbers: {"hours_each_end": 1, "days": 365, "houston_gap_usd_mwh": 60.6827, "north_gap_usd_mwh": 64.9761, "south_gap_usd_mwh": 60.1088, "west_gap_usd_mwh": 72.2924, "widest_hub": "West", "widest_gap_usd_mwh": 72.2924, "narrowest_hub": "South", "narrowest_gap_usd_mwh": 60.1088, "hubs_apart_usd_mwh": 12.1836, "widest_hub_widest_day": "2025-02-20", "widest_hub_widest_day_gap_usd_mwh": 872.59}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 8.4
+====================================================================================================
+s02 | Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours?
+log: research: battery_spread_hubs picked (its words: ercot, hub, gap, dearest) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_spread_hubs | answers: At which ERCOT trading hub was the average daily gap between the 4 dearest and the 4 cheapest real-time hours widest, in the twelve months from 2025-12 to 2026-11?
+sentence: In the twelve months from 2025-12 to 2026-11, the average daily gap between the 4 dearest and the 4 cheapest real-time hours was widest at ERCOT's West hub, USD 60.85 per MWh, and narrowest at Houston, USD 43.49
+why: By hub, USD per MWh: West 60.85; North 54.84; South 47.29; Houston 43.49. The hubs are USD 17.35 apart. Counted over 365 of the period's 365 days, those on which every hub holds at least 23 hours. The widest single day at West was 2026-01-25, USD 879.86; a mean of daily gaps is pulled up by a few such days. Each hour's price is the plain mean of its 15-minute real-time settlement prices, on ERCOT's own clock (Central prevailing time). The gap is a spread of prices, not what a battery earned: it takes each day's dearest and cheapest hours as known, and leaves out round-trip losses, the limit of one cycle a day, ancillary services and a node's difference from its hub. The hub average and the bus average are not ranked.
+numbers: {"hours_each_end": 4, "days": 365, "houston_gap_usd_mwh": 43.4943, "north_gap_usd_mwh": 54.8425, "south_gap_usd_mwh": 47.2934, "west_gap_usd_mwh": 60.847, "widest_hub": "West", "widest_gap_usd_mwh": 60.847, "narrowest_hub": "Houston", "narrowest_gap_usd_mwh": 43.4943, "hubs_apart_usd_mwh": 17.3527, "widest_hub_widest_day": "2026-01-25", "widest_hub_widest_day_gap_usd_mwh": 879.8575}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-12-01"}
+seconds: 13.9
+====================================================================================================
+s03 | In 2025, which ERCOT hub had the widest average daily gap between its four dearest and four cheapest day-ahead hours?
+log: research: battery_spread_hubs picked (its words: ercot, hub, gap, dearest) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_spread_hubs | answers: At which ERCOT trading hub was the average daily gap between the 4 dearest and the 4 cheapest day-ahead hours widest, in 2025?
+sentence: In 2025, the average daily gap between the 4 dearest and the 4 cheapest day-ahead hours was widest at ERCOT's West hub, USD 54.46 per MWh, and narrowest at Houston, USD 44.92
+why: By hub, USD per MWh: West 54.46; North 47.54; South 44.96; Houston 44.92. The hubs are USD 9.54 apart. Counted over 365 of the period's 365 days, those on which every hub holds at least 23 hours. The widest single day at West was 2025-02-20, USD 552.08; a mean of daily gaps is pulled up by a few such days. Each hour's price is ERCOT's day-ahead settlement point price for the hour, on ERCOT's own clock (Central prevailing time). The gap is a spread of prices, not what a battery earned: it takes each day's dearest and cheapest hours as known, and leaves out round-trip losses, the limit of one cycle a day, ancillary services and a node's difference from its hub. The hub average and the bus average are not ranked.
+numbers: {"hours_each_end": 4, "days": 365, "houston_gap_usd_mwh": 44.9165, "north_gap_usd_mwh": 47.5418, "south_gap_usd_mwh": 44.9615, "west_gap_usd_mwh": 54.4585, "widest_hub": "West", "widest_gap_usd_mwh": 54.4585, "narrowest_hub": "Houston", "narrowest_gap_usd_mwh": 44.9165, "hubs_apart_usd_mwh": 9.5419, "widest_hub_widest_day": "2025-02-20", "widest_hub_widest_day_gap_usd_mwh": 552.0775}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 9.0
+====================================================================================================
+s04 | What was the gap between the highest and lowest day-ahead price at ERCOT's North hub in 2025?
+log: research: battery_spread_hubs picked (its words: ercot, hub, gap, dearest) || research: battery_spread_hubs not answered (the question asks for the gap between the highest and the lowest price with no day named; this answer reads the mean daily gap (each day's dearest hours against its cheapest), and a period's own highest and lowest hour is another figure)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for the gap between the highest and the lowest price with no day named; this answer reads the mean daily gap (each day's dearest hours against its cheapest), and a period's own highest and lowest hour is another figure.
+seconds: 0.0
+====================================================================================================
+s05 | At ERCOT's Houston hub, what was the average daily spread between the dearest and the cheapest hour in 2025?
+log: research: battery_spread_hubs picked (its words: ercot, hub, gap, dearest) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_spread_hubs | answers: At ERCOT's Houston hub, what was the average daily gap between the dearest and the cheapest real-time hour, in 2025, and at which of the four trading hubs was it widest?
+sentence: In 2025, the average daily gap between the dearest and the cheapest real-time hour was USD 74.29 per MWh at ERCOT's Houston hub; of the four trading hubs it was widest at West (USD 89.92) and narrowest at South (USD 73.65)
+why: By hub, USD per MWh: West 89.92; North 81.77; Houston 74.29; South 73.65. The hubs are USD 16.27 apart. Counted over 365 of the period's 365 days, those on which every hub holds at least 23 hours. The widest single day at West was 2025-01-15, USD 1,941.47; a mean of daily gaps is pulled up by a few such days. Each hour's price is the plain mean of its 15-minute real-time settlement prices, on ERCOT's own clock (Central prevailing time). The gap is a spread of prices, not what a battery earned: it takes each day's dearest and cheapest hours as known, and leaves out round-trip losses, the limit of one cycle a day, ancillary services and a node's difference from its hub. The hub average and the bus average are not ranked.
+numbers: {"hours_each_end": 1, "days": 365, "houston_gap_usd_mwh": 74.2883, "north_gap_usd_mwh": 81.7727, "south_gap_usd_mwh": 73.6497, "west_gap_usd_mwh": 89.9201, "widest_hub": "West", "widest_gap_usd_mwh": 89.9201, "narrowest_hub": "South", "narrowest_gap_usd_mwh": 73.6497, "hubs_apart_usd_mwh": 16.2703, "widest_hub_widest_day": "2025-01-15", "widest_hub_widest_day_gap_usd_mwh": 1941.4675}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 10.8
+====================================================================================================
+s06 | Which ERCOT hub had the widest daily gap between its two dearest and two cheapest hours in 2025, day-ahead against real-time?
+log: research: battery_spread_hubs picked (its words: ercot, hub, gap, dearest) || research: battery_spread_hubs not answered (the question names both the day-ahead and the real-time price; this answer reads one of them)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names both the day-ahead and the real-time price; this answer reads one of them.
+seconds: 0.0
+====================================================================================================
+s07 | What was the average day-ahead price at ERCOT's West hub in 2025?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: What were the mean day-ahead and real-time prices at ERCOT's West hub over 2025, and the gap between them? (the year named)
+sentence: The day-ahead price at ERCOT's West hub averaged USD 33.74 per MWh over 2025; the real-time price averaged USD 32.88, so day-ahead ran USD 0.86 above real-time
+why: ERCOT's settlement point prices at the hub (HB_WEST), as the warehouse holds them: the plain mean of the 8,760 day-ahead hours and of the 35,040 real-time 15-minute intervals of 2025 in Central prevailing time (the year named); not weighted by load. The highest real-time interval was USD 3,699.40, beginning 7 April 2025, 06:45 Central; 2,650 intervals were below zero.
+numbers: {"dam_hours": 8760, "rtm_intervals": 35040, "dam_mean_usd": 33.73599771689498, "rtm_mean_usd": 32.87850428082192, "gap_usd": 0.8574934360730566, "rtm_max_usd": 3699.4, "rtm_max_interval_utc": "2025-04-07T11:45:00Z", "dam_max_usd": 911.12, "dam_max_hour_utc": "2025-02-20T13:00:00Z", "rtm_negative_intervals": 2650, "rtm_hours_any_negative": 782, "rtm_hours_mean_negative": 638, "dam_hours_negative": 341}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 12.1

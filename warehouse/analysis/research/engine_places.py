@@ -66,6 +66,12 @@ NOT_HELD_RE = [
     # chain 910 (session 23044, the sixth thirty's hd04 and hd06): two more figures no table an answer may read holds, each named by a phrase
     (re.compile(r"\bstart[ -]?ups?\b[a-z0-9 ,%-]{0,60}\brais(?:e|ed|ing)\b|\brais(?:e|ed|ing)\b[a-z0-9 ,%-]{0,60}\bstart[ -]?ups?\b|"
                 r"\bventure (?:capital|funding|money|dollars|investment)\b"), _TRACKERS),
+    # chain 910 (session 23066, the seventh thirty's id05): "what valuation did the largest grid-battery developer raise at" was sent to the
+    # planner and named nothing. A company's valuation, or a round named by its series, is a figure of the deals tracker, held by license.
+    # "Valuation" only beside a word of a company or a round: a capacity valuation (a battery's ELCC) is not a deal
+    (re.compile(r"\bvaluations?\b[a-z0-9 ,%-]{0,60}\b(?:rais\w*|rounds?|funding|invest\w*|developers?|compan(?:y|ies)|start-?ups?|firms?|ipo)\b|"
+                r"\b(?:rais\w*|rounds?|funding|invest\w*|developers?|compan(?:y|ies)|start-?ups?|firms?|ipo)\b[a-z0-9 ,%-]{0,60}\bvaluations?\b|"
+                r"\b(?:pre|post)-? ?money\b|\bseries [a-f]\b[a-z0-9 ,%-]{0,20}\b(?:round|raise|raised|funding)\b"), _TRACKERS),
     (re.compile(r"\bcurtail\w*(?: (?:wind|solar|renewables?|renewable|power|energy|generation|output|and|or|of|the|its|was|were|did|much|more|less))* "
                 r"(?:in|by|on|across|than|than in) (?:ercot|texas)\b|"
                 r"\b(?:ercot|texas)(?: s)?(?: (?:wind|solar|renewable|renewables|and|or))* curtail\w*"),

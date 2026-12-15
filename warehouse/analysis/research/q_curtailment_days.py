@@ -18,7 +18,7 @@ import re
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, refuse_part_of_year, table_line
 
 NAME = "curtailment_days"
 TITLE = "THE DAYS A GRID CURTAILED WIND OR SOLAR"
@@ -53,6 +53,8 @@ def read_question(question):
     """(entity, fuels, threshold or None, period): threshold {"mwh", "at_least", "words"}; period ("year", Y), ("month", "YYYY-MM"),
     ("ytd", Y or None) or ("latest", None)."""
     t = re.sub(r"(?<=\d),(?=\d)", "", (question or "").lower())
+    # chain 910 (session 23068): a quarter, a half or a season is refused by name; the year to date is read (below)
+    refuse_part_of_year(re.sub(r"year[- ]to[- ]date|so far", " ", t), "a whole calendar year, one month named, or the year to date")
     if re.search(rf"\b(?:less than|below|under|smaller than|at most|no more than|fewer than)\s+{NUM}\s*{UNIT}\b", t):
         raise NoData("the question asks for the days below an amount; this answer counts the days above zero, or above an amount in MWh")
     m = re.search(rf"\b(more than|above|over|greater than|larger than|bigger than|exceed(?:ed|ing|s)?|in excess of|at least|no less than)\s+{NUM}\s*{UNIT}", t)

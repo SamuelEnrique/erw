@@ -305,3 +305,6 @@ CONDITIONS_READ = (r"at least \d[\d,]*", r"(?:greater|smaller) than")
 # chain 910 (session 23021, the fifth twenty's e10): "from energy alone" was counted on energy and ancillary services together
 AVOID = tuple(globals().get("AVOID", ())) + ("energy alone", "from energy", "energy revenue", "energy market alone", "ancillary alone",
                                              "without ancillary", "no ancillary")
+# chain 910 (session 23063): a calendar year named is the year answer's (q_battery_year_revenue), which lists its twelve months too; this
+# answer reads the last whole months only, and refused a year by its period
+AVOID = AVOID + tuple(f" {y} " for y in range(2018, 2031))

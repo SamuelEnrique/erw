@@ -1,0 +1,9 @@
+[
+ {"id": "s01", "question": "What was the spread between the highest and the lowest day-ahead hour at ERCOT's West hub on an average day in 2025?"},
+ {"id": "s02", "question": "Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours?"},
+ {"id": "s03", "question": "In 2025, which ERCOT hub had the widest average daily gap between its four dearest and four cheapest day-ahead hours?"},
+ {"id": "s04", "question": "What was the gap between the highest and lowest day-ahead price at ERCOT's North hub in 2025?"},
+ {"id": "s05", "question": "At ERCOT's Houston hub, what was the average daily spread between the dearest and the cheapest hour in 2025?"},
+ {"id": "s06", "question": "Which ERCOT hub had the widest daily gap between its two dearest and two cheapest hours in 2025, day-ahead against real-time?"},
+ {"id": "s07", "question": "What was the average day-ahead price at ERCOT's West hub in 2025?"}
+]

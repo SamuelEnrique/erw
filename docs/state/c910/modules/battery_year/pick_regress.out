@@ -1,0 +1,5 @@
+questions: 192 | modules now: 57 | picks that moved: 2
+MOVED sixty_c840:i02: none (period) -> battery_year_revenue
+       What did a 2-hour battery earn per MW in ERCOT in 2025?
+MOVED sixty_c840:c05: none (place) -> grid_co2_rate
+       What was the average carbon intensity of CAISO's electricity in 2025, in kg of CO2 per MWh?

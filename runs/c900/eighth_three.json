@@ -1,0 +1,26 @@
+{
+ "_about": "Chain 900, session 21036: the eighth thirty's three wrong answers, word for word from window 910's note (753409b2f), asked on landing E's engine with no model.",
+ "questions": [
+  {
+   "id": "h_q1",
+   "persona": "check",
+   "subject": "curtailment",
+   "expect": "answer",
+   "question": "How much solar did CAISO curtail in the first quarter of 2025, against the first quarter of 2024?"
+  },
+  {
+   "id": "h_q2",
+   "persona": "check",
+   "subject": "battery",
+   "expect": "answer",
+   "question": "In how many months of 2025 did a 2-hour battery in ERCOT earn less than USD 5,000 per MW?"
+  },
+  {
+   "id": "h_q3",
+   "persona": "check",
+   "subject": "curtailment",
+   "expect": "answer",
+   "question": "When CAISO curtailed wind or solar in 2024, how clean was the grid in those hours compared with the rest of the year?"
+  }
+ ]
+}

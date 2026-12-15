@@ -1,0 +1,84 @@
+ja01 [; expect unsure] REFUSED 
+   Q: What was the median wait from interconnection request to operation for solar projects in Arizona?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: this answer gives a state's median only with at least 10 solar projects that reached operation in 2021 to 2025 in the regions it reads (CAISO, ERCOT, the Southwest Power Pool and Berkeley Lab's non-ISO West and Southea
+ja02 [; expect unsure] REFUSED 
+   Q: In 2024, how much of CAISO's solar curtailment fell between 10 a.m. and 2 p.m.?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names an hour of the day (10 a.m.); this answer gives the 24 hours of the day in its file and leads with the hours that hold the most curtailed MWh, and does not answer for one named hour.
+ja03 [; expect unsure] REFUSED 
+   Q: How many MW of solar and how many MW of storage are active in CAISO's interconnection queue?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one fuel; this answer reads one, or all.
+ja04 [; expect unsure] ANSWERED queue_mw | reproduced True
+   Q: How many GW of wind withdrew from the Southwest Power Pool's interconnection queue?
+   A: 906 wind projects, 178.9 GW in all, had withdrawn from the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it
+ja05 [; expect unsure] FOR THE PLANNER 
+   Q: Which Texas counties added the most battery MW in 2025?
+ja06 [; expect refuse] REFUSED 
+   Q: How long does MISO take to study a new solar interconnection request?
+   A: The warehouse cannot answer this honestly: it names MISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+ja07 [; expect unsure] ANSWERED curtailment_year | reproduced True
+   Q: When CAISO curtailed wind or solar in 2024, how clean was the grid in those hours compared with the rest of the year?
+   A: In 2024, CAISO curtailed 3,423,377 MWh of solar and wind (solar 3,193 GWh, wind 231 GWh), up 28.7% from 2,659,526 MWh in 2023; the most in a month was 839,583 MWh, in 2024-04
+ja08 [; expect unsure] ANSWERED curtailment_year | reproduced True
+   Q: On how many days of 2024 did the Southwest Power Pool curtail more than 50,000 MWh of wind?
+   A: In 2024, the Southwest Power Pool curtailed 15,568,332 MWh of wind, up 36.3% from 11,423,441 MWh in 2023; the most in a month was 2,559,933 MWh, in 2024-04
+jb01 [; expect unsure] FOR THE PLANNER 
+   Q: What was a 4-hour battery's modeled revenue per MW in CAISO in 2024?
+jb02 [; expect unsure] FOR THE PLANNER 
+   Q: In how many months of 2025 did a 2-hour battery in ERCOT earn less than USD 5,000 per MW?
+jb03 [; expect unsure] ANSWERED ercot_hub_price | reproduced True
+   Q: How did the average real-time price at ERCOT's West hub compare with its day-ahead price in 2024?
+   A: Over 2024, the day-ahead price at ERCOT's West hub averaged USD 28.94 per MWh and the real-time price USD 27.45, so day-ahead ran USD 1.49 above real-time
+jb04 [; expect refuse] REFUSED 
+   Q: What debt service coverage ratio do lenders require for a merchant battery in Texas?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: no loan, default or cost-of-capital series is held (Treasury yields are).
+jb05 [; expect unsure] ANSWERED hub_price_year | reproduced True
+   Q: In how many hours of 2024 was CAISO's SP15 day-ahead price negative?
+   A: In 2024, the day-ahead price at CAISO's SP15 hub was below zero in 1,169 of all 8,784 hours; its highest hour was USD 614.42 per MWh, on 5 September 2024, its lowest USD -67.08, and its mean USD 32.68
+jb06 [; expect unsure] ANSWERED spot_price_day | reproduced True
+   Q: What was the average Henry Hub natural gas spot price in 2025?
+   A: Henry Hub natural gas averaged USD 3.52 per MMBtu over the 247 trading days of 2025, up 60.6% from USD 2.19 in 2024; it rose from USD 3.65 on 2025-01-02 to USD 4.00 on 2025-12-31, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.65 on 2025-06-13
+jb07 [; expect unsure] FOR THE PLANNER 
+   Q: What share of a 2-hour battery's 2024 revenue in ERCOT came from ancillary services?
+jb08 [; expect refuse] REFUSED 
+   Q: What will ERCOT's day-ahead price average in 2027?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+jc01 [; expect unsure] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: For a 400 MW data center running flat in ERCOT in 2023, how many tons of CO2 at the grid's average rate, and how many at EPA's marginal rate?
+   A: A flat 400 MW load in 2023: ERCOT 1,163,502 t of CO2 at the average rate and 1,925,914 t of CO2 at the marginal rate, over the 8,640 hours it holds (98.6% of the period's 8,760)
+jc02 [; expect unsure] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: At EPA's marginal emission rate, how many tons of CO2 would a flat 100 MW load in CAISO have caused in 2023?
+   A: A flat 100 MW load in 2023: CAISO 375,626 t of CO2 at the marginal rate, over the period's 8,760 hours
+jc03 [; expect unsure] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: What would a 50 MW load running only from 9 a.m. to 5 p.m. have paid per MWh in CAISO in 2025, against running around the clock?
+   A: A 50 MW load running only from 9 a.m. to 5 p.m. each day, on Pacific standard time, UTC-8 all year, in 2025, at day-ahead prices: CAISO USD 3.1 million, over the 2,920 hours of that window it holds (100.0% of the window's 2,920 hours in the period)
+jc04 [; expect unsure] FOR THE PLANNER 
+   Q: At which hour of the day was CAISO's grid cleanest on average in 2025?
+jc05 [; expect unsure] ANSWERED retail_power | reproduced True
+   Q: What do commercial customers pay per kWh for electricity in Virginia?
+   A: In September 2026, commercial customers in Virginia paid an average 11.50 cents per kWh (USD 115.0 per MWh), on 8.28 million MWh sold to 451,992 customer accounts
+jc06 [; expect refuse] REFUSED 
+   Q: What tariff would Dominion charge a 300 MW data center in Virginia?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: Dominion's zone is in PJM, whose prices are not held.
+jc07 [; expect unsure] FOR THE PLANNER 
+   Q: How much dirtier was ERCOT's grid at 7 p.m. than at noon on average in 2025?
+jc08 [; expect unsure] ANSWERED large_load_waits_stated | reproduced True
+   Q: What do public filings say about how long a large load waits to be connected in CAISO?
+   A: Public documents state 3 waits for a large load on CAISO's grid (all expected), in 3 documents of 3 entities, dated 18 February 2025 to 24 September 2026. None is measured. As written, stage class study or engineering, expected: 60 to 90 days (California ISO, operator report of 24 September 2026). S
+jd01 [; expect unsure] ANSWERED battery_capacity | reproduced True
+   Q: How many MW of batteries began operating in the United States in 2025?
+   A: 16,377 MW of battery storage in the US began operating in 2025 and was still operating in October 2026 (202 battery generators EIA-860M lists), 46,709 MWh for the 200 that state it
+jd02 [; expect unsure] REFUSED 
+   Q: Which states had the most battery storage MW operating at the end of 2025?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the MW operating at a time in 2025 is not held (this table is EIA-860M's latest month only); the batteries that began operating in a year are.
+jd03 [; expect refuse] REFUSED 
+   Q: Which climate tech startups raised the most money for grid batteries this year?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown.
+jd04 [; expect unsure] FOR THE PLANNER 
+   Q: How fast did electricity demand grow in ERCOT from 2023 to 2025?
+jd05 [; expect unsure] REFUSED 
+   Q: How much solar did CAISO curtail in the first quarter of 2025, against the first quarter of 2024?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one, against the year before.
+jd06 [; expect refuse] REFUSED 
+   Q: What internal rate of return should we expect from a standalone battery in CAISO?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+{'asked_on': '15 December 2026', 'summary': {'answered': 12, 'refused': 11, 'for the planner': 7, 'right_refusals': 6, 'usd': 0.0, 'questions': 30, 'reproduced': 12}}
