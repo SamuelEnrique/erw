@@ -1,0 +1,14 @@
+3031_ grid_co2_rate | In which month of 2019 did ERCOT's grid emit the most CO2 per MWh?
+    In 2019, on ERCOT's grid the month with the highest average CO2 rate was January 2019, 400.0 kg per MWh (0.400 t), and the lowest August 2019, 300.0 kg (12 months ranked; 350.0 kg over all the hours)
+    {'ercot_months_ranked': 12, 'ercot_top_month': '2019-01', 'ercot_top_month_kg_mwh': 400.0, 'ercot_low_month': '2019-08', 'ercot_low_month_kg_mwh': 300.0}
+3041_ grid_co2_rate | In which month of 2019 did ERCOT's grid emit the most CO2 per MWh?
+    In 2019, on ERCOT's grid the month with the highest average CO2 rate was January 2019, 415.0 kg per MWh (0.415 t), and the lowest January 2019, 415.0 kg (12 months ranked; 415.0 kg over all the hours)
+    {'ercot_months_ranked': 12, 'ercot_top_month': '2019-01', 'ercot_top_month_kg_mwh': 415.0, 'ercot_low_month': '2019-01', 'ercot_low_month_kg_mwh': 415.0}
+3041_ grid_co2_rate | How many kilograms of CO2 per MWh did CAISO's grid emit by month in 2019?
+    In 2019, on CAISO's grid the month with the highest average CO2 rate was January 2019, 160.0 kg per MWh (0.160 t), and the lowest January 2019, 160.0 kg (12 months ranked; 160.0 kg over all the hours)
+    {'caiso_months_ranked': 12, 'caiso_top_month': '2019-01', 'caiso_top_month_kg_mwh': 160.0, 'caiso_low_month': '2019-01', 'caiso_low_month_kg_mwh': 160.0}
+3041_ grid_co2_rate | What was the cleanest month of 2019 on the CAISO grid, in kg of CO2 per MWh?
+    In 2019, on CAISO's grid the month with the lowest average CO2 rate was January 2019, 160.0 kg per MWh (0.160 t), and the highest January 2019, 160.0 kg (12 months ranked; 160.0 kg over all the hours)
+    {'caiso_months_ranked': 12, 'caiso_top_month': '2019-01', 'caiso_top_month_kg_mwh': 160.0, 'caiso_low_month': '2019-01', 'caiso_low_month_kg_mwh': 160.0}
+3041_ research_refusal | Which hour of the day was the cleanest on CAISO's grid in each month of 2019, in kg of CO2 per MWh?
+    The warehouse holds no table that answers this question as it is asked. Not held: the question names a span this answer does not read (each month); it reads a calendar year named, a month named with its year, or the last twelve whole months. The questions it answers today: (1) How far has the evening price premium in Texas moved as batteries were added, year by year? (2) In which hours of the year
