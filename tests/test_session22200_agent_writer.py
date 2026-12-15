@@ -817,6 +817,11 @@ class AmongFound(unittest.TestCase):
         self.assertEqual(self.go("The largest financings of the year were the USD 9.75 billion financing of Commonwealth LNG and the USD 8.6 billion of CP2."),
                          "Among the financings found in the year are the USD 9.75 billion financing of Commonwealth LNG and the USD 8.6 billion of CP2.")
 
+    def test_among_the_rows_goes_too(self):
+        """Geothermal try 4 of chain 930: "The largest public money among the rows is"."""
+        self.assertEqual(self.go("The largest public money among the rows is the Department of Energy's USD 99 million."),
+                         "Among the public money found is the Department of Energy's USD 99 million.")
+
     def test_rows_talk_still_goes(self):
         self.assertEqual(self.go("The largest public money in these rows is the Department of Energy's selection of up to USD 25 million."),
                          "Among the public money found is the Department of Energy's selection of up to USD 25 million.")

@@ -3963,7 +3963,7 @@ def found_not_largest(fact, log):
     for sent in sentences(fact.get("text", "")):
         if re.search(r"\blargest\b", sent, re.I):
             # chain 930 (C52, geothermal try 3 of chain 930: "The largest public money in these rows is ...")
-            again = re.sub(r"^The largest ([^,.;]{3,60}?) in (?:the|these) (?:Capital )?rows (is|was|are|were) ", among_found, sent)
+            again = re.sub(r"^The largest ([^,.;]{3,60}?) (?:in|among) (?:the|these) (?:Capital )?rows (is|was|are|were) ", among_found, sent)
             again = re.sub(r"^The largest ([^,.;]{3,60}?) (is|was|are|were) ", among_found, again)
             # chain 845: one thing found "is" among them ("Among the public money found are a conditional loan commitment")
             again = re.sub(r"^(Among the [^,.;]{3,60}? found) are (?=(?:a|an|one)\b)(?![^.]*\band (?:a|an|the|one)\b)", r"\1 is ", again)

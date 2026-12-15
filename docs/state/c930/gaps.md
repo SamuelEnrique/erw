@@ -386,3 +386,15 @@ One slip of the writer, recorded: atlantica.com asks for 10 seconds between requ
 | EIA on Hormuz: 20% of global LNG supply cut in March 2026; US exports near maximum; Plaquemines at full capacity; Brent and Hormuz on 8 December | eia.gov Today in Energy 68064; STEO | trends 1 and 2 (C33), risk 1 | the store held DOE's order text, not EIA's account |
 | FERC's proposed rule (RM26-2-001, 20 October 2026); CP2's and Rio Grande Train 6's non-FTA applications (notices of 3 August and 26 June 2026) | federalregister.gov | Policy, open questions | no events store passage |
 | Delfin's first vessel in operation in the first half of 2031 (its April 2026 report to DOE), against 2030 in the store's passage | the packet's own page S24, read again | Timing, risks | a passage cut short |
+
+## 05 Geothermal power in the US, try 4 (no events store; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| EIA's Electric Power Monthly: generation January to September 2026 (12,126 against 11,613 thousand MWh); net summer capacity September 2026 (2,713.9 MW, Utah 70.7 to 100.7 MW); capacity factor September 2026 (70.4% against 63.9%) | eia.gov epm tables 1.01.A, 6.02.B, 6.07.B | trends 1 to 3 (C35) | a warehouse gap: the ERW's tables end in 2025 (see the geothermal try 3 row of the warehouse gaps) |
+| DOE's more than USD 99 million for 21 projects (21 September 2026) and the projects named; ARPA-E SUPERHOT (up to USD 30 million, eight projects) | energy.gov; arpa-e.energy.gov | Capital, risks, scope | no events store |
+| Ormat: the offering of 8 December 2026, the 2031 convertible notes, Coso's purchase (USD 340 million and its contingent terms), the NV Energy agreement for Google, its third quarter | sec.gov Ormat 8-Ks and exhibits | Capital, twelve months, rows | no filings pass |
+| Fervo: its listing (80,500,000 shares, about USD 2.174 billion), its third quarter (1,054 MW under binding PPAs, the Framework Agreement), Cape Station's commercial operation (30 September 2026), its Series E and project debt | sec.gov Fervo 8-K; fervoenergy.com | Capital, twelve months, open questions | no rounds or filings pass |
+| Rounds from the companies' own pages: Quaise (Series B USD 180 million), Zanskar (Series C USD 115 million), Sage (Series B over USD 97 million, its Form D/A), XGS (USD 13 million, April 2025), Rodatherm (Series A USD 38 million), Mazama (USD 135 million, from TechCrunch; its release refused) | the companies' pages; sec.gov; techcrunch.com | Capital, rows | no rounds pass (C34) |
+| Constellation's purchase of Calpine closed 7 January 2026, its terms; The Geysers (13 plants, 725 MW) | sec.gov Constellation 8-K; calpine.com; geysers.com | twelve months, rows, Timing | no events store |
+| BLM's lease sales of the year (Utah USD 24,706,280, a record per acre; New Mexico, Nevada, California, Idaho) and the Nevada bidders (Ormat Nevada) | doi.gov; blm.gov releases and bidding results PDF | Policy, twelve months | no events store |
