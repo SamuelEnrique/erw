@@ -83,6 +83,8 @@ MEASURE_WORDS = ("price", "co2", "carbon", "emission", " cost", "paid", " pay", 
 CLOCK_WORDS = ("midnight", " noon ", "midday", " a m ", " p m ", " am ", " pm ", "overnight", "at night", "in the morning", "in the evening",
                "in the afternoon")
 MEASURE_WORDS = MEASURE_WORDS + CLOCK_WORDS
+# session 23068 (ja07): the words of a grid's CO2 rate said as clean or dirty, as engine.words pads them; "clean energy" is not one
+MEASURE_WORDS = MEASURE_WORDS + (" how clean ", " how dirty ", " cleaner than ", " dirtier than ", " cleanest ", " dirtiest ")
 MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool", "ercot", "texas"),      # SPP, ERCOT and Texas are taken and refused by name
          ("hour", " when ", " while ", "during", "whenever", " times ") + CLOCK_WORDS, MEASURE_WORDS, ("curtail",)]
 # a count of hours is the curtailment-hours answer's question (with a price beside it, that answer refuses it by name, as before this one existed);
@@ -147,7 +149,9 @@ BY_HOUR = ("hour of the day", "hours of the day", "hour of day", "hours of day",
 CLOCK_HOUR = re.compile(r"\b\d{1,2}\s*(?:a\.?\s?m\.?|p\.?\s?m\.?)(?![a-z])|\bnoon\b|\bmidnight\b|\bmidday\b|\bhour (?:starting|beginning|ending)\b|\b\d{1,2}:\d\d\b|"
                         r"o'?clock")
 USD_WORDS = ("paid", " pay", "cost", "dollar", " bill", "spend", "price", " usd ")
-CO2_WORDS = (" tons", "tonnes", "co2", "carbon", "emission")
+# session 23068 (the eighth thirty's ja07): "how clean was the grid in those hours" asks for the CO2 rate
+CO2_WORDS = (" tons", "tonnes", "co2", "carbon", "emission", " how clean ", " how dirty ", " cleaner than ", " dirtier than ", " cleanest ",
+             " dirtiest ")
 # session 23038: a price below zero, as the question may word it; zero written as a figure in dollars ("below $0") is read the same
 BELOW_ZERO = re.compile(r" negative | below zero | under zero | less than zero ")
 ZERO_DOLLARS = re.compile(r"\b(?:below|under|less than|lower than)\s+(?:(?:usd|us\$|\$)\s*0(?:\.0+)?(?![\d.])|0(?:\.0+)?\s*(?:usd\b|us\$|\$|dollars?\b)|"

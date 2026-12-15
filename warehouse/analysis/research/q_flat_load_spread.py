@@ -14,7 +14,7 @@ import re
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, read_table, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, refuse_part_of_year, table_line
 
 NAME = "flat_load_spread_grids"
 TITLE = "THE SAME FLAT LOAD, CHEAPEST AND DEAREST GRID"
@@ -44,6 +44,8 @@ READS = {"iso_hub_prices_history": ["CAISO", "SPP"], "iso_dam_hub_prices": ["CAI
 
 
 def _year(question):
+    # chain 910 (session 23068): a quarter, a half or a season is refused by name (this year so far is read)
+    refuse_part_of_year(re.sub(r"(?i)year[- ]to[- ]date|so far", " ", question or ""), "a calendar year named, or this year so far")
     """(the year read, whether it is this year): a year named in the question, or this year. Session 23061."""
     now = pd.Timestamp.now(tz="UTC").year
     years = sorted(set(re.findall(r"(?<![0-9])((?:19|20)\d\d)(?![0-9])", question or "")))

@@ -68,8 +68,9 @@ class TheSplit(General):
 
     def test_the_answers_that_say_so(self):
         said = sorted(m for m in engine.MODULES if getattr(engine.load(m), "YEAR_SIDES", False))
-        self.assertEqual(said, ["q_battery_capacity", "q_capacity_by_technology", "q_curtailment_days", "q_curtailment_year", "q_ercot_hub_price",
-                                "q_hub_price_year", "q_retail_power", "q_spp_hub_year"])      # session 23059 added the two curtailment answers
+        self.assertEqual(said, ["q_battery_capacity", "q_battery_year_revenue", "q_capacity_by_technology", "q_curtailment_days", "q_curtailment_year",
+                                "q_ercot_hub_price", "q_hub_price_year", "q_retail_power", "q_spp_hub_year"])      # session 23059 added the two curtailment
+        # answers; session 23063 the battery's year
         for m in said:      # a year side needs the one number the years are compared on
             self.assertTrue(hasattr(engine.load(m), "SIDE_NUMBER"), m)
 
