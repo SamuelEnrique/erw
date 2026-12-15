@@ -2056,6 +2056,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "credit facility, a loan or a grant is a capital row, never the latest round; a company that filed an SEC Form D "
         "is Private unless the notes say it is listed or owned by another, and the Form D's total sold is a round only "
         "with its date. "
+        # chain 930 (C65, reader a of RNG try 4 of chain 930: OPAL's USD 180 million preferred stock facility of March 2026,
+        # in the release the report cited, missing while USD 9.4 million of OPAL's tax-credit sales stood as its row)
+        "Every financing of the twelve months the notes give for a company of the table (a round, notes, a credit facility, "
+        "preferred stock) is a capital row; a company's larger raise is never left out while a smaller one stands. "
         # chain 930 (C60, reader b of EV try 5 of chain 930: EVgo's 5,530 stalls written as its own public stalls while
         # its release splits them into 4,020 public, 1,390 run for partners and 120 for robotaxis; the rows counted in
         # six units, stations, stalls, chargers, locations, sites and stores, while the series' own publisher counts
@@ -2300,6 +2304,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # it does; "which further utilities have dates to join" as not known, where two cited pages name them)
         "A risk's \"not known\" and an open question never ask what a cited passage answers: read every passage of the "
         "notes on that subject first, and ask what is left open after it. "
+        # chain 930 (C66, reader a of RNG try 4 of chain 930: "will 2026's D3 generation meet the 1.36 billion requirement?"
+        # while the report's own monthly values already passed it by 0.07 to 0.18 billion)
+        "Nor does an open question ask what the material's own figures answer (a requirement set against the year's "
+        "values so far): work the sum first. "
         "No two titles say the same thing in the same words: each says how its own series moved (by how much in words, "
         "faster or slower than before, from when). A yearly series whose last value is for a year before this one says, in "
         "its Fact's second sentence, what a cited passage gives of this year's change in the same subject, with its date, "

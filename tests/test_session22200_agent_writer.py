@@ -502,6 +502,11 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("the sentence gives the covenant or the cause the filing ", self.SRC)
         self.assertIn("a condition the material's own figures show is not met is never written as the cause", self.SRC)
 
+    def test_every_financing_is_a_row_and_no_question_its_figures_answer(self):
+        """C65 and C66, reader a of RNG try 4 of chain 930."""
+        self.assertIn("a company's larger raise is never left out while a smaller one stands", self.SRC)
+        self.assertIn("Nor does an open question ask what the material's own figures answer", self.SRC)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)
