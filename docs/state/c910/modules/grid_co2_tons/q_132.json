@@ -1,0 +1,5 @@
+[{"key": "od03", "question": "How many million tons of CO2 did the power plants on ERCOT's grid emit in all during 2025?"},
+ {"key": "caiso", "question": "How many metric tons of CO2 did California's power plants emit in total in 2025?"},
+ {"key": "spp", "question": "How much CO2 did SPP's power plants emit in 2024, in tons?"},
+ {"key": "two", "question": "How many tons of CO2 did ERCOT's power plants emit in 2025 against 2024?"},
+ {"key": "rate", "question": "How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against CAISO's?"}]

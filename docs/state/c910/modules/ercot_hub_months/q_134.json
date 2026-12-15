@@ -1,0 +1,6 @@
+[{"key": "oa04", "question": "In which month of 2025 did the Houston hub's daily average real-time price swing most between its highest and lowest day?"},
+ {"key": "dam", "question": "Which month of 2025 had the widest range of daily day-ahead prices at ERCOT's Houston hub?"},
+ {"key": "mean", "question": "Which month of 2025 had the highest average real-time price at ERCOT's North hub?"},
+ {"key": "low", "question": "In which month of 2024 was ERCOT's West hub day-ahead price cheapest?"},
+ {"key": "nomonth", "question": "Which month had the highest real-time price at ERCOT's Houston hub?"},
+ {"key": "plain", "question": "What was the mean day-ahead and real-time price at ERCOT's North hub over 2025, and the gap between them?"}]

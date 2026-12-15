@@ -1,0 +1,7 @@
+[
+ {"key": "ne04", "question": "On average over 2025, how much higher was Brent than WTI, in dollars per barrel?"},
+ {"key": "s2", "question": "What was the average spot price of Brent against WTI in 2024?"},
+ {"key": "s3", "question": "Which was dearer in March 2025, Brent or WTI?"},
+ {"key": "s4", "question": "What was the spot price of WTI crude on the latest trading day held, against a year before?"},
+ {"key": "s5", "question": "How did Brent compare with Henry Hub gas in 2025?"}
+]

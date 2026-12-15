@@ -1,0 +1,6 @@
+[{"key": "ob02", "question": "How many solar generators of 100 MW or more began operating in Arizona in 2025, and how many MW do they total?"},
+ {"key": "plants", "question": "How many solar farms of at least 200 MW began operating in Texas in 2025?"},
+ {"key": "under", "question": "How many MW of solar generators under 5 MW began operating in Arizona in 2025?"},
+ {"key": "noop", "question": "How many solar generators of 100 MW began operating in Arizona in 2025?"},
+ {"key": "plain", "question": "How many MW of solar generators began operating in Arizona in 2025?"},
+ {"key": "gw", "question": "How many GW of utility-scale solar did the US add in 2025?"}]

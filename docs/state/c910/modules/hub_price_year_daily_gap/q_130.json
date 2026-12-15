@@ -1,0 +1,5 @@
+[{"key": "od02", "question": "Across 2025, what was the average gap between the dearest and the cheapest day-ahead hour of each day at SP15?"},
+ {"key": "np", "question": "What was the average daily range of the day-ahead price at CAISO's NP15 hub in 2024?"},
+ {"key": "four", "question": "In 2025, what was the average daily gap between the four dearest and the four cheapest day-ahead hours at CAISO's SP15 hub?"},
+ {"key": "plain", "question": "What was the day-ahead price at CAISO's SP15 hub over 2025: its highest and lowest hour, its hours below zero, and its mean?"},
+ {"key": "month", "question": "Which month of 2025 had the lowest average day-ahead price at CAISO's SP15 hub?"}]

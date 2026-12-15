@@ -1,0 +1,44 @@
+====================================================================================================
+nc01 | How many GW of utility-scale solar did the US add in 2025, against 2024?
+log: research: capacity_by_technology picked (its words: solar, mw) || research: side by side, 2025 against 2024: capacity_by_technology is asked once a side || research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_by_technology | answers: Side by side, 2025 against 2024: (2025) How many MW of solar generators that began operating in 2025 were operating in the US in October 2026 (EIA-860M's latest month held)?; (2024) How many MW of solar generators that began operating in 2024 were operating in the US in October 2026 (EIA-860M's latest month held)?
+sentence: 29,709 MW (29.7 GW) of solar generating capacity (nameplate) in the US began operating in 2025 and was still operating in October 2026, 733 generators EIA-860M lists; 29,523 MW net in summer; 31,173 MW (31.2 GW) of solar generating capacity (nameplate) in the US began operating in 2024 and was still operating in October 2026, 777 generators EIA-860M lists; 31,048 MW net in summer
+why: Generating capacity that began operating in the year and was still operating in October 2026, the US: the largest, 2024 (31,173 MW), less the smallest, 2025 (29,709 MW), is 1,464 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+2025: 29,709 MW (29.7 GW) of solar generating capacity (nameplate) in the US began operating in 2025 and was still operating in October 2026, 733 generators EIA-860M lists; 29,523 MW net in summer. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Solar Photovoltaic, Solar Thermal without Energy Storage, Solar Thermal with Energy Storage: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. Only those whose operating year is 2025: a generator that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs; a unit added at an older plant carries its own year.
+
+2024: 31,173 MW (31.2 GW) of solar generating capacity (nameplate) in the US began operating in 2024 and was still operating in October 2026, 777 generators EIA-860M lists; 31,048 MW net in summer. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Solar Photovoltaic, Solar Thermal without Energy Storage, Solar Thermal with Energy Storage: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. Only those whose operating year is 2024: a generator that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs; a unit added at an older plant carries its own year.
+numbers: {"y2025_month": "2026-10", "y2025_generators": 733, "y2025_nameplate_mw": 29709.2, "y2025_net_summer_mw": 29522.6, "y2025_with_net_summer": 733, "y2025_largest_mw": 600.0, "y2024_month": "2026-10", "y2024_generators": 777, "y2024_nameplate_mw": 31172.9, "y2024_net_summer_mw": 31047.6, "y2024_with_net_summer": 777, "y2024_largest_mw": 690.0, "sides_apart": 1463.7}
+python all matched: True | 7 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 1.5
+====================================================================================================
+c2 | How many GW of wind did Texas add in 2024?
+log: research: capacity_by_technology picked (its words: solar, mw) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_by_technology | answers: How many MW of wind generators that began operating in 2024 were operating in Texas in October 2026 (EIA-860M's latest month held)?
+sentence: 1,936 MW (1.9 GW) of wind generating capacity (nameplate) in Texas began operating in 2024 and was still operating in October 2026, 10 generators EIA-860M lists; 1,936 MW net in summer
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Onshore Wind Turbine, Offshore Wind Turbine: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. Only those whose operating year is 2024: a generator that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs; a unit added at an older plant carries its own year.
+numbers: {"month": "2026-10", "generators": 10, "nameplate_mw": 1935.5, "net_summer_mw": 1935.5, "with_net_summer": 10, "largest_mw": 350.2}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.6
+====================================================================================================
+c3 | How many GW of solar are operating in the US?
+log: research: capacity_by_technology picked (its words: solar, mw) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_by_technology | answers: How many MW of solar generators were operating in the US in October 2026 (EIA-860M's latest month held)?
+sentence: In October 2026, 175,075 MW (175.1 GW) of solar generating capacity (nameplate) was operating in the US, 8,436 generators EIA-860M lists; 174,090 MW net in summer
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Solar Photovoltaic, Solar Thermal without Energy Storage, Solar Thermal with Energy Storage: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop solar among them) are not in EIA-860M.
+numbers: {"month": "2026-10", "generators": 8436, "nameplate_mw": 175074.7, "net_summer_mw": 174090.2, "with_net_summer": 8436, "largest_mw": 690.0}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 1.0
+====================================================================================================
+c4 | How many GWh did US solar generate in 2025?
+log: research: generation_mix picked (its words: generat, wind, electricity) || research: the Python file printed 17 numbers, all matched; Stata not run here (no Stata on this machine)
+id: generation_mix | answers: How much electricity did the US generate from utility-scale solar in 2025? (the year named)
+sentence: In 2025, the US generated 4,425.0 TWh of electricity (net, all sectors); utility-scale solar 300.3 TWh, 6.8% of it. The largest source was natural gas
+why: The ERW's generation mix by state, from EIA Form EIA-923 (net generation, all sectors), summed over 12 months (the year named). Shares are of the sum of every fuel group the table holds. Solar is utility scale only: small-scale rooftop solar is not in EIA-923's monthly state figures. natural gas 1,811.0 TWh; nuclear 785.3 TWh; coal 734.9 TWh; wind 461.6 TWh; utility-scale solar 300.3 TWh; conventional hydroelectric 241.3 TWh; other renewables (geothermal, biomass) 60.9 TWh; oil and other 29.7 TWh.
+numbers: {"months": 12, "total_mwh": 4425028526.0, "top_group": "natural_gas", "top_mwh": 1811003580.11, "top_share_pct": 40.926371, "coal_mwh": 734928491.78, "coal_share_pct": 16.608446, "hydro_mwh": 241302575.78, "hydro_share_pct": 5.45313, "natural_gas_mwh": 1811003580.11, "natural_gas_share_pct": 40.926371, "nuclear_mwh": 785304392.0, "nuclear_share_pct": 17.746878, "oil_and_other_mwh": 29689740.85, "oil_and_other_share_pct": 0.67095, "other_renewables_mwh": 60920254.49, "other_renewables_share_pct": 1.37672, "solar_mwh": 300302858.97, "solar_share_pct": 6.786462, "wind_mwh": 461576632.02, "wind_share_pct": 10.431043}
+python all matched: True | 17 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "state_generation_mix_monthly", "publisher": "EIA", "license": "public", "read": "2026-10-22"}
+seconds: 0.7

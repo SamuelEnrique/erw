@@ -1,0 +1,35 @@
+====================================================================================================
+oa03 | What did ERCOT's Regulation Up clear at on average in August 2025, against August 2024?
+log: research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_as_price_year | answers: What did Regulation Up clear at on average in ERCOT's day-ahead market in August 2025, against August 2024?
+sentence: Regulation Up in ERCOT's day-ahead market paid an average of USD 3.07 per MW per hour in August 2025 against USD 8.09 in August 2024, USD 5.03 less
+why: ERCOT's day-ahead market clearing price for capacity (MCPC) of Regulation Up, from the ERW's daily roll-up of ERCOT's hourly prices (ercot_as_prices_daily, variable mcpc_dam_mean; docs/methods/ercot_as_prices_rollup.md). Each month's figure is the plain mean of its daily means, every day of the month held: 31 days and 744 hours in August 2024, 31 days and 744 hours in August 2025, each day the mean of its hours on ERCOT's Central clock. It differs from the mean of every hour only on a clock-change day of 23 or 25 hours, where the month holds one. The change is -62.1 percent. USD per MW per hour is the payment for 1 MW of capacity held for one hour; it is not USD per MWh. Left out: ERCOT's real-time reserve prices (not held), the MW ERCOT bought, whether a given offer cleared, and any energy sold or bought when a reserve is deployed. (The month named in the two years named.)
+numbers: {"year_a": 2024, "mean_a": 8.094784, "days_a": 31, "hours_a": 744, "year_b": 2025, "mean_b": 3.068361, "days_b": 31, "hours_b": 744, "change_usd": -5.026423, "change_pct": -62.094587}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_as_prices_daily", "publisher": "ERCOT", "license": "public", "read": "2026-10-08"}
+seconds: 1.0
+====================================================================================================
+one | What did ECRS pay on average in ERCOT in March 2025?
+log: research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_as_price_year | answers: What did ERCOT Contingency Reserve Service (ECRS) clear at on average in ERCOT's day-ahead market in March 2025, against March 2024?
+sentence: ERCOT Contingency Reserve Service (ECRS) in ERCOT's day-ahead market paid an average of USD 2.24 per MW per hour in March 2025 against USD 5.67 in March 2024, USD 3.43 less
+why: ERCOT's day-ahead market clearing price for capacity (MCPC) of ERCOT Contingency Reserve Service (ECRS), from the ERW's daily roll-up of ERCOT's hourly prices (ercot_as_prices_daily, variable mcpc_dam_mean; docs/methods/ercot_as_prices_rollup.md). Each month's figure is the plain mean of its daily means, every day of the month held: 31 days and 743 hours in March 2024, 31 days and 743 hours in March 2025, each day the mean of its hours on ERCOT's Central clock. It differs from the mean of every hour only on a clock-change day of 23 or 25 hours, where the month holds one. The change is -60.4 percent. USD per MW per hour is the payment for 1 MW of capacity held for one hour; it is not USD per MWh. Left out: ERCOT's real-time reserve prices (not held), the MW ERCOT bought, whether a given offer cleared, and any energy sold or bought when a reserve is deployed. (One month was named: it is read against the same month a year before.)
+numbers: {"year_a": 2024, "mean_a": 5.67139, "days_a": 31, "hours_a": 743, "year_b": 2025, "mean_b": 2.243129, "days_b": 31, "hours_b": 743, "change_usd": -3.428261, "change_pct": -60.44834}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_as_prices_daily", "publisher": "ERCOT", "license": "public", "read": "2026-10-08"}
+seconds: 0.7
+====================================================================================================
+na03 | What did ERCOT's ECRS clear at on average in 2025, against 2024, in $/MW-hr?
+log: research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_as_price_year | answers: What did ERCOT Contingency Reserve Service (ECRS) clear at on average in ERCOT's day-ahead market in 2025 against 2024, in USD per MW per hour (the mean of each year's daily means)? (the years named)
+sentence: ERCOT Contingency Reserve Service (ECRS) in ERCOT's day-ahead market paid an average of USD 2.46 per MW per hour in 2025 against USD 8.23 in 2024, USD 5.77 less
+why: ERCOT's day-ahead market clearing price for capacity (MCPC) of ERCOT Contingency Reserve Service (ECRS), from the ERW's daily roll-up of ERCOT's hourly prices (ercot_as_prices_daily, variable mcpc_dam_mean; docs/methods/ercot_as_prices_rollup.md). Each year's figure is the plain mean of its daily means, every day of the year held: 366 days and 8,784 hours in 2024, 365 days and 8,760 hours in 2025, each day the mean of its hours on ERCOT's Central clock. It differs from the mean of every hour only through the two clock-change days of 23 and 25 hours. The change is -70.1 percent. USD per MW per hour is the payment for 1 MW of capacity held for one hour; it is not USD per MWh. Left out: ERCOT's real-time reserve prices (not held), the MW ERCOT bought, whether a given offer cleared, and any energy sold or bought when a reserve is deployed. (The years named.)
+numbers: {"year_a": 2024, "mean_a": 8.232531, "days_a": 366, "hours_a": 8784, "year_b": 2025, "mean_b": 2.463626, "days_b": 365, "hours_b": 8760, "change_usd": -5.768905, "change_pct": -70.074499}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_as_prices_daily", "publisher": "ERCOT", "license": "public", "read": "2026-10-08"}
+seconds: 0.8
+====================================================================================================
+two | What did ERCOT's Non-Spin clear at in July 2025 against August 2025?
+log: research: ercot_as_price_year picked (its words: regulation up, ercot, pay, regulation) || research: ercot_as_price_year not answered (the question names two different months; this answer reads one month against the same month of another year)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names two different months; this answer reads one month against the same month of another year.
+seconds: 0.0

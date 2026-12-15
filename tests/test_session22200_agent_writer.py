@@ -514,6 +514,71 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("(Urenco) is Private, its owners and their shares in value", self.SRC)
         self.assertNotIn("Urenco's state shareholders", self.SRC)
 
+    def test_geothermal_try_4_policy_outlier_questions_events_offerings(self):
+        # C73 to C77: both readers of geothermal try 4 (6 and 6)
+        self.assertIn('"deadline); never the agency\'s own account of why it acted (that it follows an order or meets the nation\'s needs). "', self.SRC)
+        self.assertIn('"A change is never measured from a year or a month that stands apart from those beside it (the series\' high with "', self.SRC)
+        self.assertIn('"An open question\'s evidence bears on what it asks: a question on who else buys gives the buyers the notes name "', self.SRC)
+        self.assertIn('"Several acts of one kind by one agency in the span (its lease sales, its auctions) are one event with their "', self.SRC)
+        self.assertIn('"when the rows hold a listing or a listed company\'s offering of shares or notes, a third sentence on the largest of "', self.SRC)
+
+    def test_curtailment_and_time_to_connect_try_4(self):
+        # C78 to C81: both readers of curtailment try 4 (5 and 5) and of time to connect try 4 (6 and 6)
+        self.assertIn('"Read them too for a merger, a new name or a new ticker that took effect in the year, with its date: the company is "', self.SRC)
+        self.assertIn('"Read also the closing paragraph of the company\'s own latest release (its \\"About\\" paragraph), which names its owner "', self.SRC)
+        self.assertIn('"A Fact never sets beside its figure another figure of nearly the same size that counts a different thing: that "', self.SRC)
+        self.assertIn('"A bill signed into law is named a law, with the day it was signed; its provisions are told from its own text as "', self.SRC)
+
+    def test_rng_try_5_requirement_and_executives(self):
+        # C84 and C85: both readers of RNG try 5 (5 and 6)
+        self.assertIn('"When a cited requirement, mandate or target for the year stands beside a series of the same unit, the Fact sets "', self.SRC)
+        self.assertIn('"Changes of executives take one line together, at most, with their names and dates. "', self.SRC)
+
+    def test_lng_try_5_high_prices_running_events_and_owners(self):
+        # C86 to C89: both readers of LNG try 5 (6 and 6)
+        self.assertIn('"When the series\' highest value falls inside the twelve months, the Fact names it as the highest, with its month, "', self.SRC)
+        self.assertIn('"Two prices are compared only in one unit and at one point of sale: a price at the plant or the terminal and a "', self.SRC)
+        self.assertIn('"An event that runs on (a closure, a force majeure, an outage, a suspension) is told to its latest state a dated "', self.SRC)
+        self.assertIn('"so has the owner of every asset a cited passage names as under construction or decided on in the twelve months; "', self.SRC)
+
+    def test_a_rank_is_said_against_its_span(self):
+        # C91: both readers of time to connect try 5 ("the highest since 2004", the first year drawn)
+        self.assertIn('"A high or a low is named against the span it is drawn from (\\"the highest of any year from 2004 to 2025\\"), "', self.SRC)
+        self.assertIn("of any year from {str(pts[0][0])[:4]} to {year}", self.SRC)
+
+    def test_time_to_connect_and_lng_try_5_risks_amounts_scope(self):
+        # C92 to C97: the readers of time to connect try 5 and LNG try 5 (6, 6, 6, 6)
+        self.assertIn('"A risk never says a practice or a technology does not yet do what a company row of these notes says it does: it "', self.SRC)
+        self.assertIn('"What is out of scope never takes out a step that a trend\'s measure counts (a wait from request to operation counts "', self.SRC)
+        self.assertIn('"A risk never sets a stock (a queue, a total in place) against one period\'s flow (a quarter\'s new plants) as if one "', self.SRC)
+        self.assertIn('"An amount is \\"not disclosed\\" only when no cited page gives it, the page\'s title included. "', self.SRC)
+        self.assertIn('"A page that suspends, lifts or keeps measures by their dates (those announced since a day) covers only the measures "', self.SRC)
+        self.assertIn('"The timing sentence never says that a thing happened in every year a series runs: it says what stands now and "', self.SRC)
+
+    def test_curtailment_and_geothermal_try_5(self):
+        # C98 to C107: the readers of curtailment try 5 (4 and 4) and geothermal try 5 (4 and 4)
+        for line in (
+                '"For each sub-segment of the niche, search by the sub-segment\'s own words for the rounds of the twelve months of "',
+                '"a sentence that no round was found names the companies whose pages were read, never a whole kind of company; ")',
+                '"Read each private company\'s own news page, the newest first, for every financing it announced, with its date: its "',
+                '"latest round of equity of any year (a seed, a Series, a bridge of shares or convertible notes), and its credit "',
+                '"A company\'s planned construction start is never read as a law\'s test (beginning of construction, placed in "',
+                '"A Fact on a monthly series always gives the change from the same month a year earlier; when that month stands "',
+                '"For a company that listed its shares in the twelve months, find its share price of today against its offering "',
+                '"every federal or state law signed from {since} to today, read in its enacted text for its sections on the niche, "',
+                '"Search too for an incident at one of the niche\'s plants, wells or sites in the twelve months (a blowout, a fire, "',
+                '"A buyer through a utility\'s tariff or contract for a named customer is that customer, and is written so. "',
+                '"A figure is written for the area its page gives it for: a total that counts neighbouring states is never one "',
+                '"the total is stated once, never with the sum\'s working. "'):
+            self.assertIn(line, self.SRC)
+        # the second research pass still formats with its three fields alone
+        R.MARKET_RESEARCH_2.format(today="15 December 2026", since="December 2025", notes="n")
+
+    def test_a_fund_s_portfolio_company_is_private(self):
+        # C71: BerQ RNG, a portfolio company of Lotus Infrastructure Partners, stood "Not stated" (RNG try 4)
+        self.assertIn('"a company that investment funds own (a portfolio company of a private equity or infrastructure firm, a company "', self.SRC)
+        self.assertIn('"backed by its funds) is Private, and value names the firm as the notes give it; "', self.SRC)
+
     def test_a_start_up_is_no_trend_and_an_agent_no_investor(self):
         """C69 and C70, the readers of LNG try 4 of chain 930."""
         self.assertIn("from a year before measures the start-up: the Fact says so", self.SRC)
@@ -627,6 +692,75 @@ class PageTitles(unittest.TestCase):
 
     def test_a_title_of_its_own_is_kept(self):
         self.assertEqual(EV.page_title("CATURUS ANNOUNCES FINAL INVESTMENT DECISION", "", "x"), "CATURUS ANNOUNCES FINAL INVESTMENT DECISION")
+
+class RowAlreadyListed(unittest.TestCase):
+    """C72: a Capital row is listed among the twelve months unless one line already tells it."""
+
+    def setUp(self):
+        self.R = R
+
+    def ev(self, date, text):
+        return {"date": date, "text": {"text": text, "sources": ["S1"]}}
+
+    def test_a_line_naming_the_company_for_another_act_does_not_hold_its_offering(self):
+        row = {"date": "2026-05-14", "company": "Fervo Energy", "kind": "initial public offering", "amount": "2.174 billion USD"}
+        changed = [self.ev("2026-11-17", "Fervo Energy and Google agreed a framework for up to 3 GW of geothermal power.")]
+        self.assertFalse(self.R.row_already_listed(row, changed))
+
+    def test_a_line_telling_the_offering_holds_it(self):
+        row = {"date": "2026-05-14", "company": "Fervo Energy", "kind": "initial public offering", "amount": "2.174 billion USD"}
+        changed = [self.ev("2026-05-13", "Fervo Energy priced its initial public offering at USD 27 a share on the Nasdaq.")]
+        self.assertTrue(self.R.row_already_listed(row, changed))
+
+    def test_what_the_row_is_for_or_its_amount_in_its_month_holds_it(self):
+        row = {"date": "2026-01-20", "company": "NextEra Energy", "kind": "federal loan for the Duane Arnold restart", "amount": "1,200 million USD"}
+        self.assertTrue(self.R.row_already_listed(row, [self.ev("2026-01-20", "The Duane Arnold Energy Center won a loan for its restart.")]))
+        self.assertTrue(self.R.row_already_listed(row, [self.ev("2026-01", "A loan of USD 1,200 million closed for an Iowa plant.")]))
+        self.assertFalse(self.R.row_already_listed(row, [self.ev("2026-03", "A loan of USD 1,200 million closed for an Iowa plant.")]))
+
+
+class YearToDateOfFlows(unittest.TestCase):
+    """C82: a monthly flow of any unit is summed for the year to date; a price, share or level is not."""
+
+    def vals(self):
+        return [(f"{y}-{m:02d}-01", 10.0 * m + (y - 2024)) for y in (2024, 2025) for m in range(1, 13)] + [(f"2026-{m:02d}-01", 12.0 * m) for m in range(1, 9)]
+
+    def test_a_count_generated_in_the_month_is_summed(self):
+        got = R.sr.year_to_date(self.vals(), "count", str, "cellulosic biofuel (D3) RINs generated in the month, United States (EPA)")
+        self.assertEqual(len(got), 1)
+        self.assertIn("sum of January to August 2026: 432.0", got[0])
+        self.assertIn("sum of January to August 2025: 368.0", got[0])
+
+    def test_a_volume_is_summed(self):
+        self.assertEqual(len(R.sr.year_to_date(self.vals(), "MMcf")), 1)
+
+    def test_a_price_a_share_a_level_and_a_running_count_are_not(self):
+        for unit, title in (("USD/MMBtu", "price in the month"), ("pct", "share curtailed in the month"), ("MW", ""), ("count", "public DC fast ports open")):
+            self.assertEqual(R.sr.year_to_date(self.vals(), unit, str, title), [], unit)
+
+
+class CapitalOfTheYear(unittest.TestCase):
+    """C83: the Capital table holds the twelve months' rows; an older row becomes its company's latest round."""
+
+    def test_an_older_row_leaves_the_table_for_the_company_s_cell(self):
+        import datetime as dt
+        rounds = [{"date": "2025-01-27", "company": "BerQ RNG", "kind": "revenue bonds", "amount": "110 million", "currency": "USD", "sources": ["S1"]},
+                  {"date": "2026-03-09", "company": "OPAL Fuels", "kind": "preferred stock facility", "amount": "180 million", "currency": "USD", "sources": ["S2"]},
+                  {"date": "2024-10-18", "company": "GridUnity", "kind": "federal grant", "amount": "49.5 million", "currency": "USD", "sources": ["S3"]}]
+        players = [{"name": "BerQ RNG", "status": "Private", "latest_round": ""},
+                   {"name": "GridUnity", "status": "Private", "latest_round": "Series A, USD 10 million, 2023"}]
+        got = R.capital_of_the_year(rounds, players, dt.date(2026, 12, 15), lambda *_: None)
+        self.assertEqual([x["company"] for x in got], ["OPAL Fuels"])
+        self.assertIn("revenue bonds, 110 million USD", players[0]["latest_round"])
+        self.assertEqual(players[0]["latest_round_sources"], ["S1"])
+        self.assertEqual(players[1]["latest_round"], "Series A, USD 10 million, 2023")      # its own round stands
+
+    def test_a_row_of_the_year_and_an_unread_date_stay(self):
+        import datetime as dt
+        rounds = [{"date": "2025-12-20", "company": "A", "kind": "Series B", "amount": "50 million", "currency": "USD", "sources": []},
+                  {"date": "not stated", "company": "B", "kind": "loan", "amount": "5 million", "currency": "USD", "sources": []},
+                  {"date": "2025", "company": "C", "kind": "grant", "amount": "12 million", "currency": "USD", "sources": []}]
+        self.assertEqual(len(R.capital_of_the_year(rounds, [], dt.date(2026, 12, 15), lambda *_: None)), 3)      # a year alone may fall in the span
 
 
 if __name__ == "__main__":
@@ -858,4 +992,68 @@ class AmountsInMillions(unittest.TestCase):
     def test_the_assembly_calls_it(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
         self.assertIn("rounds[:] = amounts_in_millions(rounds, log)", src)
+
+
+class SinceFirstYear(unittest.TestCase):
+    """Chain 930 (C91): a rank said "since" the first year of a series drawn whole is said against its span."""
+    S = {"freq": "P1Y", "cut": False, "points": [[f"{y}-01-01", v] for y, v in zip(range(2004, 2026), range(22))]}
+
+    def test_the_first_year_is_said_as_a_span(self):
+        got = R.since_first_year("It was 21 months in 2025, the highest since 2004.", self.S, lambda *_: None, "t")
+        self.assertEqual(got, "It was 21 months in 2025, the highest of any year from 2004 to 2025.")
+
+    def test_a_month_name_keeps_its_month(self):
+        s = dict(self.S, freq="P1M", points=[[f"{y}-11-01", v] for y, v in zip(range(2017, 2026), range(9))])
+        got = R.since_first_year("November 2025 was the lowest November since 2017.", s, lambda *_: None, "t")
+        self.assertEqual(got, "November 2025 was the lowest November from 2017 to 2025.")
+
+    def test_a_later_year_or_a_cut_series_stays(self):
+        text = "It was the highest since 2010."
+        self.assertEqual(R.since_first_year(text, self.S, lambda *_: None, "t"), text)
+        self.assertEqual(R.since_first_year("the highest since 2004", dict(self.S, cut=True), lambda *_: None, "t"), "the highest since 2004")
+
+
+class AmountFromTitle(unittest.TestCase):
+    """Chain 930 (C95): a Capital row with no amount takes the one USD amount a cited page's title gives for its company."""
+
+    class Run:
+        def __init__(self, sources):
+            self.sources = {s["id"]: s for s in sources}
+
+    def test_the_title_s_amount_is_taken(self):
+        r = self.Run([{"id": "S103", "title": "Delfin Announces $5 Billion Final Investment Decision on Delfin FLNG 1"}])
+        got = R.amount_from_title(r, {"company": "Delfin Midstream", "amount": "not disclosed", "currency": "", "sources": ["S103"]}, lambda *_: None)
+        self.assertEqual((got["amount"], got["currency"]), ("5 billion", "USD"))
+
+    def test_two_amounts_or_another_company_leave_it(self):
+        r = self.Run([{"id": "S1", "title": "Delfin raises $300 million and signs $5 billion agreement"},
+                      {"id": "S2", "title": "Glenfarne closes $500 million"}])
+        x = {"company": "Delfin Midstream", "amount": "not disclosed", "currency": "", "sources": ["S1"]}
+        self.assertEqual(R.amount_from_title(r, x, lambda *_: None), x)
+        y = {"company": "Delfin Midstream", "amount": "not disclosed", "currency": "", "sources": ["S2"]}
+        self.assertEqual(R.amount_from_title(r, y, lambda *_: None), y)
+        z = {"company": "Delfin Midstream", "amount": "200 million", "currency": "USD", "sources": ["S1"]}
+        self.assertEqual(R.amount_from_title(r, z, lambda *_: None), z)
+
+
+class HighInsideYear(unittest.TestCase):
+    """Chain 930 (C110): a monthly series' highest month in its last twelve is named when the Fact leaves it out."""
+    VALS = [400000.0 + i for i in range(7)] + [573089.0] + [500000.0 + i for i in range(7)] + [540000.0]      # August 2025 to November 2026, March 2026 the high
+    S = {"freq": "P1M", "unit": "MMcf", "cut": True,
+         "points": [[f"{2025 + (i + 7) // 12}-{(i + 7) % 12 + 1:02d}-01", v] for i, v in enumerate(VALS)]}
+
+    def test_the_high_is_named_against_the_span(self):
+        got = R.high_inside_year("Exports were 540,000 MMcf in November 2026.", self.S, lambda *_: None, "t")
+        self.assertTrue(got.endswith("March 2026, at 573,089 MMcf, was the highest of any month from August 2025 to November 2026."), got)
+
+    def test_a_fact_that_names_the_month_or_an_older_high_stays(self):
+        text = "Exports peaked in March 2026."
+        self.assertEqual(R.high_inside_year(text, self.S, lambda *_: None, "t"), text)
+        old = dict(self.S, points=[[p[0], 900000.0 if i == 0 else p[1]] for i, p in enumerate(self.S["points"])])
+        self.assertEqual(R.high_inside_year("x.", old, lambda *_: None, "t"), "x.")
+        self.assertEqual(R.high_inside_year("x.", dict(self.S, freq="P1Y"), lambda *_: None, "t"), "x.")
+
+    def test_the_span_needs_no_second_word_on_where_it_begins(self):
+        got = R.high_inside_year("Exports were 540,000 MMcf in November 2026.", self.S, lambda *_: None, "t")
+        self.assertEqual(R.window_edge(got, self.S, lambda *_: None, "t"), got)
 

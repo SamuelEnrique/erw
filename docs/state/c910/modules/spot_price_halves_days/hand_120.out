@@ -1,0 +1,8 @@
+eia:wti_cushing 2025-07-01 to 2025-12-31: days=126 mean=62.7467
+eia:wti_cushing 2025-01-01 to 2025-06-30: days=122 mean=68.1161
+eia:henry_hub 2025-01-01 to 2025-12-31: days=247 mean=3.5186 days_above_4.0=46
+eia:henry_hub 2024-01-01 to 2024-12-31: days=251 mean=2.1905 days_above_4.0=1
+eia:wti_cushing 2025-01-01 to 2025-12-31: days=248 mean=65.3881 days_below_60.0=40
+eia:wti_cushing 2024-01-01 to 2024-12-31: days=250 mean=76.5795 days_below_60.0=0
+eia:henry_hub 2025-07-01 to 2025-09-30: days=64 mean=3.0322
+eia:henry_hub 2024-07-01 to 2024-09-30: days=64 mean=2.1089

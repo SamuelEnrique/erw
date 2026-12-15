@@ -358,3 +358,90 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
 # chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
 # 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
 YEAR_SIDES = True
+
+
+# chain 910 (session 23130, the thirteenth thirty's od02, an early-stage investor's "Across 2025, what was the average gap between the dearest
+# and the cheapest day-ahead hour of each day at SP15?", given no answer: "dearest" and "cheapest" were not this answer's price words). Each
+# day's gap is its dearest hour less its cheapest (or, when a number of hours is named, "the four dearest and the four cheapest", the mean of
+# its N dearest hours less the mean of its N cheapest), on California's standard time, for the days whose 24 hours are all held; the mean of
+# those gaps leads, with the widest and narrowest day, and the period's sentence follows. This answer reads a calendar year, or the summer of
+# one: "the last twelve months" (or past twelve months, past year) asked with no year is refused by name, where it was read as the latest
+# past year held without saying so
+MATCH = [MATCH[0], tuple(MATCH[1]) + ("dearest", "cheapest", "priciest")] + list(MATCH[2:])
+_NUM_130 = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12}
+_N_130 = r"(?:(\d{1,2}|" + "|".join(_NUM_130) + r") )?"
+DAILY_GAP = re.compile(r"\b(?:gap|difference|range|swing)\b[^?.]{0,60}?\b" + _N_130 + r"(?:dearest|highest|priciest|most expensive|top)\b[^?.]{0,40}?"
+                       r"\b(?:cheapest|lowest|least expensive|bottom)\b[^?.]{0,40}?\bhours?\b|"
+                       r"\bdaily (?:price )?(?:gap|range|swing|high[- ]low)\b")
+LAST_TWELVE = re.compile(r"\b(?:last|past|trailing|latest) (?:twelve|12) months\b|\bpast year\b|\blast 12 ?m\b|\bttm\b")
+_compute_130 = compute
+_numbers_130 = numbers
+_card_130 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = (question or "").lower()
+    if LAST_TWELVE.search(q) and not re.search(r"\b(?:19|20)\d\d\b", q):
+        raise NoData("the question asks for the last twelve months; this answer reads a calendar year named, or the summer of one")
+    rows, meta = _compute_130(in_dir, question)
+    m = DAILY_GAP.search(q)
+    if m:
+        n_ = re.search(r"\b(\d{1,2}|" + "|".join(_NUM_130) + r") (?:dearest|highest|priciest|most expensive|top|cheapest|lowest)\b", q)
+        k = n_.group(1) if n_ else None
+        hours = int(k) if k and k.isdigit() else _NUM_130.get(k, 1)
+        if not 1 <= hours <= 12:
+            raise NoData(f"the question names {hours} hours at each end of a day; this answer reads from 1 to 12")
+        meta["daily_gap"] = hours
+        for r in rows:
+            r["day_local"] = (pd.Timestamp(r["hour_utc"]) + pd.Timedelta(hours=OFFSET)).strftime("%Y-%m-%d")
+            r["gap_hours"] = hours
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_130(rows)
+    if rows and "day_local" in rows[0]:
+        k = rows[0]["gap_hours"]
+        by = {}
+        for r in rows:
+            by.setdefault(r["day_local"], []).append(r["usd_per_mwh"])
+        gaps = {d: sum(sorted(v)[-k:]) / k - sum(sorted(v)[:k]) / k for d, v in by.items() if len(v) == 24}
+        if gaps:
+            wide = min(gaps, key=lambda d: (-round(gaps[d], 6), d))
+            narrow = min(gaps, key=lambda d: (round(gaps[d], 6), d))
+            out.update({"gap_hours": k, "gap_days": len(gaps), "gap_days_short": len(by) - len(gaps),
+                        "gap_mean_usd": round(sum(gaps.values()) / len(gaps), 6), "gap_max_usd": round(gaps[wide], 6), "gap_max_day": wide,
+                        "gap_min_usd": round(gaps[narrow], 6), "gap_min_day": narrow})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_130(rows, meta, n)
+    if not meta.get("daily_gap") or "gap_mean_usd" not in n:
+        return out
+    when = meta.get("when") or meta["year"]
+    k = n["gap_hours"]
+    words = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve"}
+
+    def day(x):
+        return pd.Timestamp(x).strftime("%d %B").lstrip("0")
+    ends = ("the dearest and the cheapest day-ahead hour" if k == 1 else
+            f"the mean of the {words[k]} dearest and of the {words[k]} cheapest day-ahead hours")
+    lead = (f"Across {when}, the gap between {ends} of each day at CAISO's {meta['hub']} hub averaged USD {fmt(n['gap_mean_usd'], 2)} per MWh over "
+            f"the {fmt(n['gap_days'], 0)} days whose 24 hours are all held; it was widest on {day(n['gap_max_day'])}, USD {fmt(n['gap_max_usd'], 2)}, "
+            f"and narrowest on {day(n['gap_min_day'])}, USD {fmt(n['gap_min_usd'], 2)}. ")
+    out["subtitle"] = lead + out["subtitle"]
+    out["why"] += (f" A day's gap is {'its dearest hour less its cheapest' if k == 1 else f'the mean of its {words[k]} dearest hours less the mean of its {words[k]} cheapest'}, "
+                   f"its days on California's standard time (UTC-8); a day missing an hour is left out ({fmt(n['gap_days_short'], 0)} here), and a tie "
+                   "for the widest or narrowest goes to the earliest day.")
+    return out
+
+
+PY = PY + '''if "day_local" in d.columns:      # session 23130: each whole day's N dearest hours' mean less its N cheapest hours' mean
+    k = int(d["gap_hours"].iloc[0])
+    g = d.groupby("day_local")["usd_per_mwh"].apply(lambda s: s.nlargest(k).mean() - s.nsmallest(k).mean() if len(s) == 24 else None).dropna()
+    print("gap_days=%d" % len(g))
+    print("gap_mean_usd=%.6f" % g.mean())
+    print("gap_max_usd=%.6f" % g.max())
+    print("gap_min_usd=%.6f" % g.min())
+'''

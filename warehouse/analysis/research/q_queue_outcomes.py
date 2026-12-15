@@ -317,3 +317,61 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23117, the twelfth thirty's nb03, a private credit lender's "Of the projects that entered SPP's interconnection queue in
+# 2018, how many withdrew and how many reached operation?", taken by the queue card and refused for naming 2018): both outcomes asked as
+# counts ("how many withdrew and how many reached operation") are this answer's, and a count asked of the projects that entered in a year is
+# given as counts first, each with its share beside
+MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("and how many reached", "and how many have reached", "withdrew and how many", "withdrawn and how many",
+                                        "how many withdrew and", "how many reached operation and", "how many were built and",
+                                        "how many were completed and")] + MATCH[3:]
+COUNTS_ASKED = re.compile(r"\bhow many\b(?! mw\b| megawatts?\b| gw\b)", re.I)
+_card_117 = card
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_117(rows, meta, n)
+    q = meta.get("question_text") or ""
+    if not (meta.get("of_entered") and not meta.get("by_mw") and COUNTS_ASKED.search(q)):
+        return out
+    fuel, year, grid = meta["fuel"], meta["year"], meta["grid"]
+    what = f"{fuel} projects" if fuel else "projects"
+    still = n["entered"] - n["operating"] - n["withdrawn"]
+    waiting = "still active or suspended" + (" or of unknown status" if n["unknown"] else "")
+    wd = f"{fmt(n['withdrawn'], 0)} had withdrawn ({fmt(n['withdrawn_of_entered_pct'], 1)}%)"
+    op = f"{fmt(n['operating'], 0)} had reached operation ({fmt(n['operating_of_entered_pct'], 1)}%)"
+    ql = q.lower()
+    w_at = ql.find("withdr")
+    o_at = min([i for i in (ql.find(x) for x in ("operat", "built", "complet", "online", "service")) if i >= 0] or [len(ql)])
+    first, second = (op, wd) if 0 <= o_at < (w_at if w_at >= 0 else len(ql)) else (wd, op)      # the outcome the question names first
+    out["subtitle"] = (f"Of the {fmt(n['entered'], 0)} {what} that entered {QUEUE[grid]} in {year}, by the end of 2025, {first}, {second} and "
+                       f"{fmt(still, 0)} {'was' if still == 1 else 'were'} {waiting} ({fmt(n['still_of_entered_pct'], 1)}%) (Berkeley Lab's Queued Up file)")
+    return out
+
+
+_compute_117 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_117(in_dir, question)
+    meta["question_text"] = question or ""
+    return rows, meta
+
+
+# chain 910 (session 23136, the thirteenth thirty's ob03, a private credit lender's "By MW, how much of the gas capacity that entered CAISO's
+# interconnection queue in 2016 was eventually built?", given no answer: "how much of" asks a share with no share word). The card already
+# reads the MW that entered in a year (session 23021, e13); only the words are added
+MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("how much of the", "how much of it", "what portion", "what part of the")] + MATCH[3:]
+# a count of one is singular (ob03's cohort is one request, a hybrid): "of 1 project", "1 of the projects that left is a hybrid"
+_card_136 = card
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_136(rows, meta, n)
+    for k in ("subtitle", "why"):
+        out[k] = re.sub(r"\bof 1 projects\b", "of 1 project", out[k])
+        if n.get("hybrids") == 1 and meta.get("fuel"):
+            out[k] = out[k].replace(f"1 of the projects that left are hybrids, counted here because they name {meta['fuel']}: their MW",
+                                    f"1 of the projects that left is a hybrid, counted here because it names {meta['fuel']}: its MW")
+    return out

@@ -212,7 +212,8 @@ class ATitleSaysWhatItsSeriesShows(unittest.TestCase):
 
     def test_high_over_the_second_lowest_value(self):
         got = R.title_direction("The fleet capacity factor remains high", self.CF, lambda *_: None, "trend 3 title")
-        self.assertEqual(got, "US nuclear capacity factor rose in 2025, its second lowest value since 2015")
+        # chain 930 (C91): a rank is said against the years it is drawn from, never "since" the first of them
+        self.assertEqual(got, "US nuclear capacity factor rose in 2025, its second lowest of any year from 2015 to 2025")
         top = dict(self.CF, points=self.CF["points"][:5])
         self.assertEqual(R.title_direction("The fleet capacity factor remains high", top, lambda *_: None, "t"), "The fleet capacity factor remains high")
 

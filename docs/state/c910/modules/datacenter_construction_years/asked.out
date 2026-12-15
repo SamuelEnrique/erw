@@ -1,0 +1,45 @@
+====================================================================================================
+nc03 | How much did US data center construction spending grow from 2024 to 2025, in dollars and percent?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: How much did US private spending on data center construction change from 2024 to 2025, in dollars and percent?
+sentence: US private spending on data center construction was USD 49.7 billion in 2025, USD 14.9 billion (42.9%) more than the USD 34.8 billion of 2024
+why: Census Bureau, construction spending (C30), private data centers, value put in place, not seasonally adjusted: the calendar year 2025 (2025-01 to 2025-12) USD 49.74 billion against 2024-01 to 2024-12 USD 34.80 billion. Whole years: USD 1.80 billion in 2014, USD 49.74 billion in 2025. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 49737000000.0, "later_from": "2025-01", "later_to": "2025-12", "earlier_usd": 34797000000.0, "earlier_from": "2024-01", "earlier_to": "2024-12", "growth_pct": 42.934736, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.8
+====================================================================================================
+k2 | How much was spent on US data center construction in 2025?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: How much did US private spending on data center construction change from 2024 to 2025, in dollars and percent?
+sentence: US private spending on data center construction was USD 49.7 billion in 2025, USD 14.9 billion (42.9%) more than the USD 34.8 billion of 2024 (the question names 2025 alone, so it is set against the year before)
+why: Census Bureau, construction spending (C30), private data centers, value put in place, not seasonally adjusted: the calendar year 2025 (2025-01 to 2025-12) USD 49.74 billion against 2024-01 to 2024-12 USD 34.80 billion. Whole years: USD 1.80 billion in 2014, USD 49.74 billion in 2025. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 49737000000.0, "later_from": "2025-01", "later_to": "2025-12", "earlier_usd": 34797000000.0, "earlier_from": "2024-01", "earlier_to": "2024-12", "growth_pct": 42.934736, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.7
+====================================================================================================
+k3 | How fast is US private spending on data center construction growing?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: How fast is US private spending on data center construction growing?
+sentence: US private spending on data center construction was USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before
+why: Census Bureau, construction spending (C30), private data centers, value put in place, not seasonally adjusted: 2025-09 to 2026-08 USD 63.04 billion against 2024-09 to 2025-08 USD 45.53 billion. Whole years: USD 1.80 billion in 2014, USD 49.74 billion in 2025. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 63043000000.0, "later_from": "2025-09", "later_to": "2026-08", "earlier_usd": 45532000000.0, "earlier_from": "2024-09", "earlier_to": "2025-08", "growth_pct": 38.458666, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.7
+====================================================================================================
+k4 | How much did US data center construction spending grow from 2025 to 2026?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: datacenter_construction_growth not answered (the table holds 8 of 2026's twelve months (it runs from 2014-01 to 2026-08); this answer sets whole years one against the other)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the table holds 8 of 2026's twelve months (it runs from 2014-01 to 2026-08); this answer sets whole years one against the other.
+seconds: 0.2
+====================================================================================================
+k5 | How much did US data center construction spending grow from 2019 to 2025?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: How much did US private spending on data center construction change from 2019 to 2025, in dollars and percent?
+sentence: US private spending on data center construction was USD 49.7 billion in 2025, USD 41.3 billion (486.3%) more than the USD 8.5 billion of 2019
+why: Census Bureau, construction spending (C30), private data centers, value put in place, not seasonally adjusted: the calendar year 2025 (2025-01 to 2025-12) USD 49.74 billion against 2019-01 to 2019-12 USD 8.48 billion. Whole years: USD 1.80 billion in 2014, USD 49.74 billion in 2025. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 49737000000.0, "later_from": "2025-01", "later_to": "2025-12", "earlier_usd": 8483000000.0, "earlier_from": "2019-01", "earlier_to": "2019-12", "growth_pct": 486.313804, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.8
