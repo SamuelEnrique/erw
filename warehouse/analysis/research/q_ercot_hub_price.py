@@ -428,3 +428,95 @@ MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("cheaper", "dearer", "more expensive", "
 
 # chain 910 (session 23110, the twelfth thirty's nf05): a load zone is the zone price answer's (q_ercot_zone_price); this answer reads hubs
 AVOID = tuple(AVOID) + ("load zone", "load-zone", " zones ")
+
+
+# chain 910 (session 23111, the twelfth thirty's na02, a battery operator's "On how many days of 2025 did the day-ahead price at ERCOT's South
+# hub go above $250/MWh in at least one hour?", refused at the pick for "how many days"): the days are counted when the question names a
+# level in dollars, or below zero. A day is a Central prevailing day (the operating day) holding at least one day-ahead hour, or one
+# real-time 15-minute interval, past the level; the days of the period held are counted beside. A count of days with no level is refused
+CONDITIONS_READ = tuple(CONDITIONS_READ) + (r"how many days", r"number of days")
+DAYS_ASKED = re.compile(r"\b(?:on )?how many (?:separate |calendar |operating )?days\b|\bnumber of days\b|\bhow many of the days\b")
+_compute_one = compute
+_numbers_one = numbers
+_card_one = card
+
+
+def _day(utc):
+    return pd.Timestamp(utc).tz_convert(TZ).strftime("%Y-%m-%d")
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_one(in_dir, question)
+    meta["days"] = bool(DAYS_ASKED.search((question or "").lower()))
+    if meta["days"] and meta.get("above") is None and not meta.get("negative"):
+        raise NoData("the question counts days and names no level in USD per MWh; this answer counts the days with a price above a level named in "
+                     "dollars, or below zero")
+    if meta["days"]:
+        for r in rows:
+            r["day_central"] = _day(r["interval_start_utc"])
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_one(rows)
+    if rows and "day_central" in rows[0]:
+        x = rows[0].get("threshold_usd")
+
+        def past(v):
+            return v > x if x is not None else v < 0
+        d = [r for r in rows if r["market"] == "day-ahead"]
+        r_ = [r for r in rows if r["market"] == "real-time"]
+        out.update({"days_held": len({r["day_central"] for r in d}),
+                    "dam_days_past": len({r["day_central"] for r in d if past(r["usd_mwh"])}),
+                    "rtm_days_past": len({r["day_central"] for r in r_ if past(r["usd_mwh"])})})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_one(rows, meta, n)
+    if meta.get("days"):
+        lvl = (f"above USD {fmt(meta['above'], 0 if float(meta['above']).is_integer() else 2)} per MWh" if meta.get("above") is not None else "below zero")
+        hours = n["dam_hours_above"] if meta.get("above") is not None else n["dam_hours_negative"]
+        first = (f"In {meta['label']}, the day-ahead price at {meta['words']} was {lvl} in at least one hour on {fmt(n['dam_days_past'], 0)} of the "
+                 f"{fmt(n['days_held'], 0)} days held ({fmt(hours, 0)} hours in all), and the real-time price in at least one 15-minute interval on "
+                 f"{fmt(n['rtm_days_past'], 0)} day{'' if n['rtm_days_past'] == 1 else 's'}")
+        if meta.get("lead") == "rtm":
+            first = (f"In {meta['label']}, the real-time price at {meta['words']} was {lvl} in at least one 15-minute interval on "
+                     f"{fmt(n['rtm_days_past'], 0)} of the {fmt(n['days_held'], 0)} days held, and the day-ahead price in at least one hour on "
+                     f"{fmt(n['dam_days_past'], 0)} day{'' if n['dam_days_past'] == 1 else 's'}")
+        out["subtitle"] = first
+        out["why"] = ("A day is ERCOT's operating day on Central prevailing time; it is counted when it holds at least one price past the level. "
+                      + out["why"])
+    return out
+
+
+PY = PY + '''if "day_central" in d.columns:
+    x = float(d["threshold_usd"].dropna().iloc[0]) if "threshold_usd" in d.columns and d["threshold_usd"].notna().any() else None
+    past = (d["usd_mwh"] > x) if x is not None else (d["usd_mwh"] < 0)
+    print("days_held=%d" % d.loc[d["market"] == "day-ahead", "day_central"].nunique())
+    print("dam_days_past=%d" % d.loc[past & (d["market"] == "day-ahead"), "day_central"].nunique())
+    print("rtm_days_past=%d" % d.loc[past & (d["market"] == "real-time"), "day_central"].nunique())
+'''
+
+
+# chain 910 (session 23111, the eleventh thirty's ma08 and the same question of na02 in hours): a count of hours below zero or above a level,
+# asked of the day-ahead price alone, led with the real-time counts and gave the day-ahead count last. It now leads with the day-ahead count
+_card_two = card
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_two(rows, meta, n)
+    if meta.get("days") or meta.get("lead") != "dam" or not (meta.get("negative") or meta.get("above") is not None):
+        return out
+    w, lab = meta["words"], meta["label"]
+    if meta.get("negative"):
+        lvl, dh, ri, rh, rm = ("below zero", n["dam_hours_negative"], n["rtm_negative_intervals"], n["rtm_hours_any_negative"], n["rtm_hours_mean_negative"])
+        it = "below zero"
+    else:
+        x = fmt(meta["above"], 0 if float(meta["above"]).is_integer() else 2)
+        lvl, dh, ri, rh, rm = (f"above USD {x} per MWh", n["dam_hours_above"], n["rtm_intervals_above"], n["rtm_hours_any_above"], n["rtm_hours_mean_above"])
+        it = "above it"
+    out["subtitle"] = (f"In {lab}, the day-ahead price at {w} was {lvl} in {fmt(dh, 0)} of its {fmt(n['dam_hours'], 0)} hours; the real-time price was "
+                       f"{it} in {fmt(ri, 0)} of its {fmt(n['rtm_intervals'], 0)} 15-minute intervals: {fmt(rh, 0)} clock hours held at least one such "
+                       f"interval, and in {fmt(rm, 0)} the hour's mean was {it}")
+    return out
