@@ -31,6 +31,13 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   two whole years). Of 60 requests of 300 MW and over at Alberta, Bonneville and NYISO: none for certain, one possibly;
   20 withdrawn, 35 still waiting. Of 51 of 100 to 300 MW: none for certain, two possibly.
 - **Part E, one more lead:** Douglas County PUD (Washington), 5 requests: no list of load requests, so no wait.
+- **Landed 06:04, deployed 06:08 (0 differences), landing F:** window 910's rows C910-36 and C910-37. **Landing G** (C910-38
+  to C910-40) is in its checks since 06:11.
+- **Part E, three more utilities, none with a list of requests:** Chelan County PUD (Washington) states 1,428 MW of
+  requests in its queue against about 228 average MW of load. Exelon's slides state a pipeline in 11 of 12 quarters,
+  but name it five ways (6+ GW of expected data-center growth at the end of 2023; ~11 GW of "high probability" load
+  and ~23 GW of future pipeline now), so they are not one series. PPL states Pennsylvania's (about 35.3 GW in advanced
+  stages, 11.4 GW under signed service agreements) only in its last two releases. No wait comes from any of them.
 - **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
   policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily
   run at its held-data check, as on 12 and 13 December. The repository is public, so three of its run files with the
