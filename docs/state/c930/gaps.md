@@ -6,3 +6,31 @@ events stage (or the store a niche lacks) should hold before the next run; it is
 
 Columns: the fact; the page that gives it (address); the day read; where the report used it; why the store lacked it
 (no event of it, a passage cut short, a page read but not made an event, no store at all).
+
+## 02 Projects that leave the interconnection queue (no events store; everything below was fetched, Way 2, try 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| Berkeley Lab's queue definition; its data cover generation only | https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics | Terms, Out of scope | no store |
+| 13% of capacity requested 2000 to 2020 in operation by end 2025, 75% withdrawn | same | Trend 1 | no store |
+| Median request to operation over 5 years for projects built in 2025 | same | Trend 3 | no store |
+| Queued Up 2026 edition (May 2026): active volume down 10% in 2025 after high withdrawals | same | Events | no store |
+| 549 GW with a draft or executed agreement not yet in operation | same | Open question | no store |
+| Order No. 2023 being implemented, too early to measure its impact | same | Open questions | no store |
+| FERC order on CAISO's Interconnection Process Enhancements 5 (4 August 2026, effective 5 August): viability tests, deemed withdrawn rules, appeal committee, protests (Large-scale Solar Association, Clearway), compliance in 30 days | https://www.caiso.com/documents/aug-4-2026-order-on-tariff-revisions-interconnection-process-enhancements-5-er26-2747.pdf | Events, Policy, Terms, Risk 3, Trend 2, Companies | no store |
+| CAISO Cluster 15 withdrawal penalty rules; facilities studies from 3 July 2026 | https://www.caiso.com/documents/presentation-2025-reassessment-and-cluster-15-restudy-results-meetings-may-2026.pdf | Terms, Events | no store |
+| DC Circuit, 31 July 2026, No. 23-1282: petitions against Order No. 2023 denied; 100 percent fine-free threshold; FERC's USD 9 million example | https://media.cadc.uscourts.gov/opinions/docs/2026/07/23-1282-2185998.pdf | Events, Policy, Terms, Risk 1 | no store |
+| Advanced Energy United lost its challenge to late-stage withdrawal penalties | https://advancedenergyunited.org/press-releases/ferc-order-no-2023-upheld-by-u-s-court-of-appeals/ | Events | no store |
+| CAISO: Cluster 15 restudy required (17 December 2025) | https://www.caiso.com/notices/cluster-15-restudy-and-queue-report | Events | no store |
+| CAISO public queue report (run 15 December 2026): its "Reason for Withdrawal" field | https://www.caiso.com/documents/publicqueuereport.pdf | Terms, Timing | no store |
+| ERCOT: 1,847 active generation requests, 461 GW, 31 October 2026 | https://www.ercot.com/files/docs/2026/11/30/11-Interconnection-and-Grid-Analysis-Update.pdf | Timing | no store |
+| FERC on PJM's second Order No. 2023 compliance filing (16 April 2026); PJM expects significant withdrawals at the end of Phase I (no figure) | https://www.ferc.gov/sites/default/files/2026-04/ER24-2045-004.pdf | Events, Policy | no store |
+| FERC accepts PJM's Expedited Interconnection Track (9 June 2026); PJM Cycle 1 from April 2026, Transition Cycle 2 to 26 February 2027 | https://www.pjm.com/-/media/DotCom/documents/ferc/orders/2026/20260609-er26-1563-000.PDF | Events, Policy, Timing | no store; a held grid's event, told with no figure |
+| Wind and solar credit cutoff (construction after 4 July 2026, in service after 31 December 2027) | https://www.irs.gov/pub/irs-drop/n-25-42.pdf | Risk 2 | no store |
+| Piq Energy: what it does; USD 5 million seed, 8 July 2026, led by Active Impact Investments | https://www.piqenergy.com/ , https://www.piqenergy.com/article , https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy | Capital, Companies, Events | no store |
+| ThinkLabs AI: USD 28 million Series A, 31 March 2026, led by Energy Impact Partners; spun out of GE Vernova | https://venturebeat.com/infrastructure/nvidia-backed-thinklabs-ai-raises-usd28-million-to-tackle-a-growing-power , https://www.thinklabs.ai/ | Capital, Companies, Events | no store |
+| Enverus bought Pearl Street Technologies, 14 March 2025, terms not disclosed | https://ece.cmu.edu/news-and-events/story/2025/03/enverus-acquires-pearl-street-technologies.html | Capital, Companies | no store |
+| GridUnity's role; USD 49.5 million federal selection (18 October 2024) | https://gridunity.com/ , https://www.renewableenergyworld.com/smart-grid/gridunity-selected-to-receive-nearly-50m-in-federal-funds-for-its-solution-to-speed-up-interconnection/ , https://www.energy.gov/sites/default/files/2024-11/GRIP%20Second%20Round%20Selections%20103024%20Webinar%20Slides%20508C.pdf | Capital, Companies | no store |
+| Clearway Energy Group owned by Global Infrastructure Partners and TotalEnergies | https://www.clearwayenergygroup.com/about/ | Companies | no store |
+
+Pages that refused an automated read: emp.lbl.gov, GlobeNewswire, enverus.com, datacenterdynamics.com, the Federal Register's HTML pages (its JSON and text files answered).
