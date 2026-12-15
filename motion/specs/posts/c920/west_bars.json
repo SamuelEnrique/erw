@@ -1,0 +1,76 @@
+{
+ "id": "west_bars",
+ "kind": "bars",
+ "title": "Below-zero hours rose 70% at ERCOT's West Texas hub this year and fell across the hub average",
+ "titleLines": 3,
+ "source": "Source: ERCOT, real-time settlement point prices, via ERW (ercot_hub_prices_daily). Hours each day when the real-time price at the hub was below zero, counted 1 January to 13 December of each year. Hub average: ERCOT's average of its four trading hubs.",
+ "rows": [
+  {
+   "label": "Hub average 2025",
+   "value": 209.75,
+   "display": "210",
+   "tone": "mark",
+   "tick": true,
+   "name": "hub average, 2025"
+  },
+  {
+   "label": "Hub average 2026",
+   "value": 173.5,
+   "display": "174",
+   "tone": "ink",
+   "tick": true,
+   "name": "hub average, 2026"
+  },
+  {
+   "label": "West 2025",
+   "value": 618.75,
+   "display": "619",
+   "tone": "mark",
+   "tick": true,
+   "name": "West hub, 2025"
+  },
+  {
+   "label": "West 2026",
+   "value": 1054.25,
+   "display": "1,054",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "West hub, 2026"
+  }
+ ],
+ "yMax": 1150,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 500,
+   "label": "500"
+  },
+  {
+   "v": 1000,
+   "label": "1,000"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "hours of real-time power below zero,\n1 January to 13 December,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q64"
+ },
+ "frames": 300
+}
