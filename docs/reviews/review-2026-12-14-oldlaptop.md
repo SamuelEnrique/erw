@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 02:24 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 02:42 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -148,6 +148,13 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - "How many solar projects in CAISO's queue were built" was given the active projects. It now gets the completed ones (135, 16.0 GW).
   - Two statuses in one question ("completed and active") are refused by name.
   - On the landing branch: `e4e506338`, 743 passed, none failed. Row C910-26.
+- **Chain 900 landed rows C910-1 to C910-21 on main** (merged 02:25 UTC, `b35346485`; C910-8 left out, as asked).
+  - The Research method note stays as main has it until after 20 December (their row AF14: a reviewer can open its page).
+  - Their Linux gate caught two tests my list did not run (78 and 103); they mended them. My gate list now includes both.
+- **Year against year for curtailment** (02:32 UTC, `ad0943f5b`; the seventh thirty's ia07, refused as two years).
+  - SPP's wind curtailed: 15,568,332 MWh in 2024, 13,389,378 MWh in 2025. CAISO's days above 10,000 MWh: 111 in 2024, 107 in 2025.
+  - The landing branch now holds main: `cfe30367a`, 774 passed, none failed. Row C910-27; one merge brings rows 22 to 27.
+  - Their method-note paragraphs are held for after 20 December, in `docs/state/c910/af14_held_c910_22_on.md`.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
