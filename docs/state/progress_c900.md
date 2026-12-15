@@ -138,15 +138,15 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 06:45 **Landing G landed:** merge `09b953623` (run 49477197974, checks passed 06:40), Vercel success 06:44; after snapshot c900-after-land11, compare with c900-before-land11: 29 pages, 0 differences (expected). Rows C910-38 to C910-40 marked landed on landing H.
 - 06:47 **Landing H pushed:** `task/c900-land-12` at `bcfc1aaa3` (row C910-41, window 910's documents to `e0eac298d`, the marks of G's three rows, these notes to 06:47 with Part E's utilities): 3,009 added lines, no em dash (two filing quotes in run outputs had one; replaced by a hyphen on notes2 at 06:46, and the reading scripts now print a hyphen), no model call (one `import requests`: the copied probe under `runs/c900/probe_f/`, a reader's tool), none under site/, a connector or docs/methods, none of the six held files; held_public on docs/state/c910 and runs/c900/sec_pipe: nothing new; scv_freeze 0; freeze status 0; 48 landing rows, each once. Before snapshot c900-before-land12 (29 pages, 0 failed).
 
-## To finish (15 December, 06:12 UTC, if this window stops)
+## To finish (15 December, 06:47 UTC, if this window stops)
 
-Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`) and F (`64d821eff`), each 0 differences
-on the 29 live pages; AVERT's two tables archived. Left, in this order:
+Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`), F (`64d821eff`) and G (`09b953623`),
+each 0 differences on the 29 live pages; AVERT's two tables archived. Left, in this order:
 
-1. **Landing G**, `task/c900-land-11` at `cef15a8c5` (in `erw-c900c`, saved `wip/c900-land11`), pushed 06:11, gate run 49477197974:
-   rows C910-38 to C910-40. Watch it with `bash runs/c900/watch_land.sh cef15a8c5773dd6b8624dc29ff09263664ec0b15 task/c900-land-11`;
-   at the merge's Vercel success, `take c900-after-land11` and `compare c900-before-land11 c900-after-land11`, then mark the three
-   rows landed (`runs/c900/mark_rows.py`) on the next landing branch.
+1. **Landing H**, `task/c900-land-12` at `bcfc1aaa3` (in `erw-land3`, saved `wip/c900-land12`), pushed 06:47, gate run 49482217528:
+   row C910-41 and Part E's notes. Watch it with `bash runs/c900/watch_land.sh bcfc1aaa362d51ae0c7ec7564dcbf8b0d99e92df task/c900-land-12`;
+   at the merge's Vercel success, `take c900-after-land12` and `compare c900-before-land12 c900-after-land12`, then mark C910-41
+   landed (`runs/c900/mark_rows.py`) on the next landing branch.
 2. **The data machine's daily run**, started by hand at 03:28 (`Start-ScheduledTask -TaskName 'ERW data machine daily'`; log
    `runs/data_machine_daily.out`, step rows in Supabase `erw_health`, workflow `local:SU-4QC3QR3`). At 06:10 it was at EIA-930's region
    rebuild; the forecast step took about 3 hours on 13 December. It works in the main checkout: do not pull or change that checkout
