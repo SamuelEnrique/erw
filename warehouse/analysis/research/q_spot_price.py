@@ -329,3 +329,17 @@ AVOID = tuple(globals().get("AVOID", ())) + ("each month", "every month", "by mo
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'What was the spot price of Henry Hub natural gas on the latest trading day held, against a year before?'
+
+
+# chain 910 (session 23107, the twelfth thirty's ne04, a bank power trader's "On average over 2025, how much higher was Brent than WTI, in
+# dollars per barrel?", refused for naming two spot prices): the two crudes are sides (engine.sides_named), each read alone, set side by
+# side on the period's mean, or the latest day's price when no period is named, in the same unit. Henry Hub and the products are not sides:
+# their units differ from a barrel's
+SIDES = (("brent",), ("wti", "west texas intermediate", "west texas"))
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    unit = "USD {} " + WHICH[meta["entity"]][1][4:]
+    if "mean_usd" in n:
+        return ("mean_usd", f"Mean spot price over the trading days of {meta['label']}", unit, 2)
+    return ("latest_usd", "Spot price on the latest trading day held", unit, 2)
