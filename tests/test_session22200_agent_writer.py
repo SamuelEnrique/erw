@@ -555,6 +555,24 @@ class CallBDeals(unittest.TestCase):
         self.assertIn('"A page that suspends, lifts or keeps measures by their dates (those announced since a day) covers only the measures "', self.SRC)
         self.assertIn('"The timing sentence never says that a thing happened in every year a series runs: it says what stands now and "', self.SRC)
 
+    def test_curtailment_and_geothermal_try_5(self):
+        # C98 to C107: the readers of curtailment try 5 (4 and 4) and geothermal try 5 (4 and 4)
+        for line in (
+                '"For each sub-segment of the niche, search by the sub-segment\'s own words for the rounds of the twelve months of "',
+                '"a sentence that no round was found names the companies whose pages were read, never a whole kind of company; ")',
+                '"A private company\'s latest round is its latest announced financing of any kind and of any year (equity, a bridge, "',
+                '"A company\'s planned construction start is never read as a law\'s test (beginning of construction, placed in "',
+                '"A Fact on a monthly series always gives the change from the same month a year earlier; when that month stands "',
+                '"For a company that listed its shares in the twelve months, find its share price of today against its offering "',
+                '"every federal or state law signed from {since} to today, read in its enacted text for its sections on the niche, "',
+                '"Search too for an incident at one of the niche\'s plants, wells or sites in the twelve months (a blowout, a fire, "',
+                '"A buyer through a utility\'s tariff or contract for a named customer is that customer, and is written so. "',
+                '"A figure is written for the area its page gives it for: a total that counts neighbouring states is never one "',
+                '"the total is stated once, never with the sum\'s working. "'):
+            self.assertIn(line, self.SRC)
+        # the second research pass still formats with its three fields alone
+        R.MARKET_RESEARCH_2.format(today="15 December 2026", since="December 2025", notes="n")
+
     def test_a_fund_s_portfolio_company_is_private(self):
         # C71: BerQ RNG, a portfolio company of Lotus Infrastructure Partners, stood "Not stated" (RNG try 4)
         self.assertIn('"a company that investment funds own (a portfolio company of a private equity or infrastructure firm, a company "', self.SRC)

@@ -1115,6 +1115,15 @@ MARKET_RESEARCH_2 = (
     "subsidiary or joint venture (of whom), or owned by a state (which); search for the ones the notes leave without one. "
     "Cover the whole twelve months, the earlier half as well as the latest weeks: search for the niche's events of each "
     "half, and give each event's day or month, never the year alone. "
+    # chain 930 (C104, reader b of geothermal try 5 of chain 930: a well blowout at Cape Station, reported 28 May 2026,
+    # in neither the twelve months nor the risks)
+    "Search too for an incident at one of the niche's plants, wells or sites in the twelve months (a blowout, a fire, "
+    "an accident, a long outage), with its date. "
+    # chain 930 (C98, both readers of curtailment try 5 of chain 930: "no venture or growth round of December 2025 or
+    # later was found" for the companies that take up surplus power, while Antora Energy closed a Series C of USD 550
+    # million on 30 July 2026)
+    "For each sub-segment of the niche, search by the sub-segment's own words for the rounds of the twelve months of "
+    "the private companies whose product serves it. "
     # chain 825 (session 15201, the verdicts on runs d29458 and b8277f: a listing of April, an IPO filing of July and the
     # year's largest offtake agreements were missing; a risk asked whether Congress would extend a credit it had kept a year before)
     "Search each company the first pass's notes name, by its name, for its last twelve months, the latest first: a listing "
@@ -1135,6 +1144,16 @@ MARKET_RESEARCH_2 = (
     # had agreed on 26 May 2026 to combine with Voltera and was part of Voltera from 30 June 2026)
     "For a private company, read its own news of the twelve months for a merger, an acquisition or a new owner, with the "
     "date it closed; a company merged or bought is written as part of its new owner from that date. "
+    # chain 930 (C99, both readers of curtailment try 5 and of geothermal try 5 of chain 930: Avantus's latest round
+    # "not disclosed" while it closed a USD 1.05 billion corporate credit facility in August 2026; XGS Energy's Series A
+    # of May 2024 given as its latest while a USD 13 million round followed in March 2025)
+    "A private company's latest round is its latest announced financing of any kind and of any year (equity, a bridge, "
+    "a convertible note, a corporate credit facility), read on its own news page, the newest first, with its date. "
+    # chain 930 (C102, both readers of geothermal try 5 of chain 930: Fervo Energy shown through its listing of May
+    # 2026, while a short seller's report of 6 October 2026 sent its shares 46% below the offering price and a
+    # securities class action followed on 19 November)
+    "For a company that listed its shares in the twelve months, find its share price of today against its offering "
+    "price, and any short seller's report or securities class action against it, each with its date. "
     # chain 930 (C49, both readers of uranium try 2 of chain 930: Centrus's target of 96 cascades of 8 December 2026,
     # Cameco's agreement to buy GLE's output and the HALEU contracts of September to November, none yet in a quarterly
     # report, missing)
@@ -1150,6 +1169,10 @@ MARKET_RESEARCH_2 = (
     "(4) The law as it stands today: the federal and state laws, tax credits, loan authorities and rules in force that bear "
     "on the niche, each with the date it was enacted or last changed, so that no question a law has since answered is "
     "written as open; "
+    # chain 930 (C103, both readers of geothermal try 5 of chain 930: the act of 3 December 2026, with nine sections on
+    # geothermal leasing and permits, missing from Policy, which held a docket of 2024 and a state bill of 2025)
+    "every federal or state law signed from {since} to today, read in its enacted text for its sections on the niche, "
+    "with the day it was signed; "
     # chain 930 (C34, both readers of EV try 3 of chain 930: the charger credit (30C), ended for property placed in service
     # after 30 June 2026, was missing from Policy, Risks and the twelve months)
     "and every credit, grant program or rule bearing on the niche that ended, expired or was repealed from {since} to "
@@ -1935,7 +1958,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # chain 930 (C76, both readers of geothermal try 4 of chain 930: three of the ten lines were the Bureau of Land
         # Management's lease sales, while Fervo Energy's listing of May 2026 and the year's largest rounds stood out)
         "Several acts of one kind by one agency in the span (its lease sales, its auctions) are one event with their "
-        "count, their dates and their total, so that the year's listings, rounds and agreements keep their places. "
+        "count, their dates and their total, so that the year's listings, rounds and agreements keep their places; "
+        # chain 930 (C107, both readers of geothermal try 5 of chain 930: the lease sales' line spelled out its sum)
+        "the total is stated once, never with the sum's working. "
         # chain 930 (C85, both readers of RNG try 5 of chain 930: four of the ten lines of the year were executives'
         # changes, while landfill projects, a fuel partnership and a raised guidance were left out)
         "Changes of executives take one line together, at most, with their names and dates. "
@@ -2149,6 +2174,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "A risk never sets a stock (a queue, a total in place) against one period's flow (a quarter's new plants) as if one "
         "measured the other, and a total that its cited page splits by kind is given with the split when a kind is outside "
         "the niche. "
+        # chain 930 (C100, both readers of curtailment try 5 of chain 930: a release's "construction expected to start in
+        # 2027" read as missing the tax law's date for beginning construction, which work or spending can meet earlier)
+        "A company's planned construction start is never read as a law's test (beginning of construction, placed in "
+        "service): a risk to a named company from a law's date cites the company's own words on that test. "
         # chain 930 (C96, both readers of LNG try 5 of chain 930: "whether any Chinese tariff on US LNG still applies" read
         # from a fact sheet that suspends only the measures announced since 4 March 2025, while the tariff dates from
         # 4 February 2025)
@@ -2333,6 +2362,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "A change is never measured from a year or a month that stands apart from those beside it (the series' high with "
         "the years after it level below): the Fact, or the risk, measures from the level that follows and names the year "
         "apart as such. "
+        # chain 930 (C101, reader a of curtailment try 5 of chain 930: November 2026 set against November 2024 and 2021,
+        # with the year-earlier month, the lowest November since 2017, given without its change: read as picked years)
+        "A Fact on a monthly series always gives the change from the same month a year earlier; when that month stands "
+        "apart, the Fact says so beside it and gives a longer change as well. "
         # chain 930 (C86, both readers of LNG try 5 of chain 930: "US LNG exports rose on a year to their highest
         # September", while March 2026, 573,089 MMcf, was the highest month the chart draws and the Fact called it "close
         # to" December 2025)
@@ -2351,6 +2384,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # beside 549 GW holding interconnection agreements in one Fact, "a copy error" to a reader)
         "A Fact never sets beside its figure another figure of nearly the same size that counts a different thing: that "
         "figure goes where its own subject is told, or is left out. "
+        # chain 930 (C106, reader a of curtailment try 5 of chain 930: 21,112 MW of batteries "in California", a figure
+        # that counts about 2,000 MW in Nevada and Arizona)
+        "A figure is written for the area its page gives it for: a total that counts neighbouring states is never one "
+        "state's. "
         # chain 930 (C26, both readers of LNG try 2 of chain 930: "the March high came after the Strait of Hormuz closed",
         # while March was 0.7% a day above December 2025, before the closure)
         "A series' value is never joined to an event by words of time (\"after\", \"following\", \"since\", \"as\") unless a "
@@ -2428,6 +2465,9 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # as a buyer and CC Power had signed with XGS)
         "An open question's evidence bears on what it asks: a question on who else buys gives the buyers the notes name "
         "beside those it sets apart, never only the deals of those it sets apart. "
+        # chain 930 (C105, both readers of geothermal try 5 of chain 930: NV Energy given as a buyer "beyond technology
+        # companies", while its agreements with Ormat and Zanskar serve Google and Amazon through a tariff)
+        "A buyer through a utility's tariff or contract for a named customer is that customer, and is written so. "
         "No two titles say the same thing in the same words: each says how its own series moved (by how much in words, "
         "faster or slower than before, from when). A yearly series whose last value is for a year before this one says, in "
         "its Fact's second sentence, what a cited passage gives of this year's change in the same subject, with its date, "
@@ -2441,7 +2481,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # Series E, and left out the year's three largest raises in its own rows: Fervo's initial public offering of USD
         # 2.174 billion and Ormat's notes of USD 1 billion and shares of USD 592.9 million)
         "when the rows hold a listing or a listed company's offering of shares or notes, a third sentence on the largest of "
-        "them, with its amount and month; ") + "incumbents, one sentence on who the "
+        "them, with its amount and month; "
+        # chain 930 (C98, both readers of curtailment try 5 of chain 930: "no venture or growth round ... was found for a
+        # California company that takes up surplus solar", from two newsrooms)
+        "a sentence that no round was found names the companies whose pages were read, never a whole kind of company; ") + "incumbents, one sentence on who the "
         "companies are and what kinds they fall into (write \"companies\", never the word \"incumbents\").\n\n"
         + "\n\n".join(blocks) + "\n\nTiming evidence:\n" + "\n".join(f"- {e['text']}" for e in tim["evidence"][:8])
         + f"\n\nCapital rows:\n{cap_lines or 'none'}\n\nIncumbents:\n{inc_lines or 'none'}")
