@@ -74,8 +74,9 @@ class ThePick(General):
     def test_a_held_grid_a_forecast_another_grid_and_day_ahead_are_not_taken(self):
         for question in ("Which NYISO hub had the widest average daily gap between its four dearest and its four cheapest real-time hours?",
                          "Which ERCOT hub will have the widest daily gap between its dearest and cheapest hours next year?",
-                         "Which CAISO hub had the widest gap between its four dearest and four cheapest real-time hours over the last twelve months?",
-                         "Which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest day-ahead hours over the last twelve months?"):
+                         "Which CAISO hub had the widest gap between its four dearest and four cheapest real-time hours over the last twelve months?"):
+            # chain 910 (session 23064): the day-ahead daily gap is this answer's now (ERCOT's hourly day-ahead prices); the day-ahead
+            # wording was taken out of this list, and its pick is pinned in that session's test
             mod, _ = engine.pick(question)
             self.assertTrue(mod is None or mod.NAME != "battery_spread_hubs", question)
 
