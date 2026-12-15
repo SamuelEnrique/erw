@@ -1,0 +1,8 @@
+30 new questions against 1050 earlier
+nd02 0.64 thirty_d_c910.json:fa04
+   new: How much wind and solar did CAISO curtail in 2025, and what was that energy worth at the day-ahead price in the hours it was curtailed?
+   old: In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+ne03 0.62 twenty_d_c910.json:p03
+   new: On an average summer 2025 day, which hour carried the highest day-ahead price at ERCOT's North hub?
+   old: What was the average day-ahead price at ERCOT's West hub in the summer of 2025?
+flagged at 0.6: 2
