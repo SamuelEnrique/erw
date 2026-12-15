@@ -228,9 +228,9 @@ def main():
     # ================= Q. Keeping the lights on
     # ---------------- q110: hours without power, by state (SAIDI with major events), weighted by customers
     T = "eia861_utility_reliability"
-    rl = read(T, usecols=["entity", "variable", "ts_utc", "value", "x_state"])
-    yr = rl.ts_utc.max()
-    rl = rl[(rl.ts_utc == yr) & rl.variable.isin(["ieee_saidi_with_med", "ieee_customers"])]
+    rl_all = read(T, usecols=["entity", "variable", "ts_utc", "value", "x_state"])
+    yr = rl_all.ts_utc.max()
+    rl = rl_all[(rl_all.ts_utc == yr) & rl_all.variable.isin(["ieee_saidi_with_med", "ieee_customers"])]
     w = rl.pivot_table(index=["entity", "x_state"], columns="variable", values="value", aggfunc="first").dropna().reset_index()
     w = w[w.x_state.isin(STATES) & (w.ieee_customers > 0)]
     rows = []
@@ -239,11 +239,28 @@ def main():
         rows += [row(T, r.entity, "ieee_saidi_with_med x ieee_customers", yr, prod, f"{r.x_state}_cm", r.x_state), row(T, r.entity, "ieee_customers", yr, r.ieee_customers, f"{r.x_state}_cu", r.x_state),
                  row(T, r.entity, "ieee_saidi_with_med x ieee_customers", yr, prod, "us_cm", r.x_state), row(T, r.entity, "ieee_customers", yr, r.ieee_customers, "us_cu", r.x_state)]
     spec = [["sum", "us_cm", "us_cm"], ["sum", "us_cu", "us_cu"], ["ratio", "us_min", "us_cm", "us_cu"], ["scale", "us_hours", "us_min", 1 / 60]]
+    # every year held, with and without major event days, for the states and DC and for Ohio: each utility counted where it reports both figures
+    for var, tag in (("ieee_saidi_with_med", "w"), ("ieee_saidi_without_med", "wo")):
+        a = rl_all[rl_all.variable.isin([var, "ieee_customers"])]
+        a = a.pivot_table(index=["entity", "x_state", "ts_utc"], columns="variable", values="value", aggfunc="first").dropna().reset_index()
+        a = a[a.x_state.isin(STATES) & (a.ieee_customers > 0) & (a.ts_utc >= "2015-01-01")]
+        for r in a.itertuples():
+            y2 = r.ts_utc[2:4]; v = getattr(r, var)
+            for g in ("us", "OH") if r.x_state == "OH" else ("us",):
+                rows += [row(T, r.entity, f"{var} x ieee_customers", r.ts_utc, v * r.ieee_customers, f"{g}{y2}_{tag}_cm", r.x_state), row(T, r.entity, "ieee_customers", r.ts_utc, r.ieee_customers, f"{g}{y2}_{tag}_cu", r.x_state)]
+            if tag == "wo" and r.ts_utc == yr:   # each state's ordinary year, without major event days, latest year
+                rows += [row(T, r.entity, f"{var} x ieee_customers", r.ts_utc, v * r.ieee_customers, f"{r.x_state}_wo_cm", r.x_state), row(T, r.entity, "ieee_customers", r.ts_utc, r.ieee_customers, f"{r.x_state}_wo_cu", r.x_state)]
+        if tag == "wo":
+            for st in sorted(set(a[a.ts_utc == yr].x_state)):
+                spec += [["sum", f"{st}_wo_cm", f"{st}_wo_cm"], ["sum", f"{st}_wo_cu", f"{st}_wo_cu"], ["ratio", f"{st}_wo_min", f"{st}_wo_cm", f"{st}_wo_cu"], ["scale", f"{st}_wo_hours", f"{st}_wo_min", 1 / 60]]
+        for y2 in sorted({t[2:4] for t in a.ts_utc}):
+            for g in ("us", "OH"):
+                spec += [["sum", f"{g}{y2}_{tag}_cm", f"{g}{y2}_{tag}_cm"], ["sum", f"{g}{y2}_{tag}_cu", f"{g}{y2}_{tag}_cu"], ["ratio", f"{g}{y2}_{tag}_min", f"{g}{y2}_{tag}_cm", f"{g}{y2}_{tag}_cu"], ["scale", f"{g}{y2}_{tag}_hours", f"{g}{y2}_{tag}_min", 1 / 60]]
     for st in STATES:
         if f"{st}" in set(w.x_state):
             spec += [["sum", f"{st}_cm", f"{st}_cm"], ["sum", f"{st}_cu", f"{st}_cu"], ["ratio", f"{st}_min", f"{st}_cm", f"{st}_cu"], ["scale", f"{st}_hours", f"{st}_min", 1 / 60]]
     f = answer("q110", "How many hours without power did the average customer have in a year, state by state?", "", spec, rows, [T],
-               f"EIA-861, reliability, {yr[:4]}: SAIDI with major event days (minutes without power per customer in the year, IEEE 1366), each utility's figure weighted by its customers; only utilities that report IEEE SAIDI. Major storms are in it.")
+               f"EIA-861, reliability, {yr[:4]}: SAIDI with major event days (minutes without power per customer in the year, IEEE 1366), each utility's figure weighted by its customers; only utilities that report IEEE SAIDI. Major storms are in it. Also every year from 2015, with and without major event days (us<yy>_w_hours, us<yy>_wo_hours, OH<yy>_...): a utility counts in a year where it reports that figure and its customers.")
     hrs = {st: f[f"{st}_hours"] for st in STATES if f"{st}_hours" in f}
     oh = sorted(hrs, key=lambda k: -hrs[k])
     A["q110"]["order"] = oh
@@ -385,18 +402,26 @@ def main():
     # ---------------- q117: US share of the world's oil
     T = "eia_world_oil_monthly"
     wo = read(T, usecols=["entity", "variable", "ts_utc", "value"])
-    wo = wo[wo.entity.isin(["eia_intl:USA:53", "eia_intl:SAU:53", "eia_intl:RUS:53", "eia_intl:WORL:53"]) & (wo.variable == "production")]
+    wo = wo[wo.entity.isin(["eia_intl:USA:53", "eia_intl:SAU:53", "eia_intl:RUS:53", "eia_intl:WORL:53", "eia_intl:USA:57", "eia_intl:SAU:57", "eia_intl:RUS:57", "eia_intl:WORL:57"]) & (wo.variable == "production")]
     lo = wo.ts_utc.max()
     rows = []
-    k_ = {"eia_intl:USA:53": "us", "eia_intl:SAU:53": "sa", "eia_intl:RUS:53": "ru", "eia_intl:WORL:53": "world"}
+    k_ = {"eia_intl:USA:53": "us", "eia_intl:SAU:53": "sa", "eia_intl:RUS:53": "ru", "eia_intl:WORL:53": "world",
+          "eia_intl:USA:57": "us_crude", "eia_intl:SAU:57": "sa_crude", "eia_intl:RUS:57": "ru_crude", "eia_intl:WORL:57": "world_crude"}
+    # each whole year from 2005, total petroleum and other liquids: the United States, Saudi Arabia and Russia
+    for r in wo.itertuples():
+        if r.entity.endswith(":53") and "2005-01-01" <= r.ts_utc < "2026-01-01" and not r.entity.startswith("eia_intl:WORL"):
+            rows.append(row(T, r.entity, "production (total petroleum and other liquids)", r.ts_utc, r.value, f"{k_[r.entity]}{r.ts_utc[:4]}", r.ts_utc[:7]))
     for r in wo.itertuples():
         if r.ts_utc >= "2026-01-01":
-            rows.append(row(T, r.entity, "production (total petroleum and other liquids)", r.ts_utc, r.value, k_[r.entity], r.ts_utc[:7]))
-    spec = [["mean", k, k] for k in k_.values()] + [["share", "us_share", "us", "world"], ["share", "sa_share", "sa", "world"], ["share", "ru_share", "ru", "world"], ["ratio", "us_over_sa", "us", "sa"], ["count", "months", "us"]]
+            rows.append(row(T, r.entity, "production (total petroleum and other liquids)" if r.entity.endswith(":53") else "production (crude oil including lease condensate)", r.ts_utc, r.value, k_[r.entity], r.ts_utc[:7]))
+    spec = [["mean", k, k] for k in k_.values()] + [["share", "us_share", "us", "world"], ["share", "sa_share", "sa", "world"], ["share", "ru_share", "ru", "world"], ["ratio", "us_over_sa", "us", "sa"], ["count", "months", "us"],
+            *[["mean", f"{c}{y}", f"{c}{y}"] for c in ("us", "sa", "ru") for y in range(2005, 2026)],
+            ["share", "us_crude_share", "us_crude", "world_crude"], ["share", "sa_crude_share", "sa_crude", "world_crude"], ["share", "ru_crude_share", "ru_crude", "world_crude"], ["ratio", "us_over_sa_crude", "us_crude", "sa_crude"]]
     f = answer("q117", "What share of the world's oil does the United States produce?", "", spec, rows, [T],
                f"EIA International Energy Statistics, total petroleum and other liquids (crude, condensate, natural gas liquids, biofuels and refinery gain), thousand barrels a day, monthly, January to {lo[:7]} 2026.")
-    A["q117"]["sentence"] = (f"About a fifth: from January to {lo[:7]} 2026 the United States produced {f['us_share']:.0f}% of the world's oil and other liquids ({f['us']/1000:.1f} million barrels a day), "
-                             f"{f['us_over_sa']:.1f} times Saudi Arabia ({f['sa_share']:.0f}%) and more than Russia ({f['ru_share']:.0f}%).")
+    A["q117"]["sentence"] = (f"About a quarter: from January to {lo[:7]} the United States produced {f['us_share']:.0f}% of the world's oil and other liquids ({f['us']/1000:.1f} million barrels a day), "
+                             f"{f['us_over_sa']:.1f} times Saudi Arabia ({f['sa_share']:.0f}%) and more than Russia ({f['ru_share']:.0f}%). Crude oil alone: {f['us_crude_share']:.0f}% of the world's, "
+                             f"{f['us_crude']/1000:.1f} million barrels a day, {f['us_over_sa_crude']:.1f} times Saudi Arabia ({f['sa_crude']/1000:.1f} million).")
 
     # ================= T. The year turning
     # ---------------- q118: EIA's forecast of the household price for 2027

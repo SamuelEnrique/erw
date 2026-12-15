@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T14:36:04Z",
+ "built": "2026-12-15T14:45:40Z",
  "tables": {
   "eia930_region_fuel_hourly": [
    "# Retrieved: 20261215T061333Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)",
@@ -408,14 +408,14 @@
     "added": 42168.0,
     "ports_pct": 18.38827838827839,
     "places": 51,
-    "CA_25": 74599.0,
-    "CA_24": 62740.0,
-    "CA_added": 11859.0,
-    "CA_share25_pct": 27.47782590759076,
     "FL_25": 15377.0,
     "FL_24": 12822.0,
     "FL_added": 2555.0,
     "FL_share25_pct": 5.663970414898633,
+    "CA_25": 74599.0,
+    "CA_24": 62740.0,
+    "CA_added": 11859.0,
+    "CA_share25_pct": 27.47782590759076,
     "TX_25": 13539.0,
     "TX_24": 11926.0,
     "TX_added": 1613.0,
@@ -457,28 +457,6 @@
     ],
     [
      "sum",
-     "CA_25",
-     "CA_p25"
-    ],
-    [
-     "sum",
-     "CA_24",
-     "CA_p24"
-    ],
-    [
-     "diff",
-     "CA_added",
-     "CA_25",
-     "CA_24"
-    ],
-    [
-     "share",
-     "CA_share25_pct",
-     "CA_25",
-     "ports25"
-    ],
-    [
-     "sum",
      "FL_25",
      "FL_p25"
     ],
@@ -497,6 +475,28 @@
      "share",
      "FL_share25_pct",
      "FL_25",
+     "ports25"
+    ],
+    [
+     "sum",
+     "CA_25",
+     "CA_p25"
+    ],
+    [
+     "sum",
+     "CA_24",
+     "CA_p24"
+    ],
+    [
+     "diff",
+     "CA_added",
+     "CA_25",
+     "CA_24"
+    ],
+    [
+     "share",
+     "CA_share25_pct",
+     "CA_25",
      "ports25"
     ],
     [
@@ -2398,6 +2398,386 @@
     "us_cu": 131245265.1,
     "us_min": 269.1586585723899,
     "us_hours": 4.4859776428731655,
+    "us15_w_cm": 23800911313.1581,
+    "us15_w_cu": 113892608.1,
+    "us15_w_min": 208.97678708226985,
+    "us15_w_hours": 3.482946451371164,
+    "OH15_w_cm": 880317863.375,
+    "OH15_w_cu": 5255564.0,
+    "OH15_w_min": 167.50207273187044,
+    "OH15_w_hours": 2.791701212197841,
+    "us16_w_cm": 31267795908.2873,
+    "us16_w_cu": 116479489.5,
+    "us16_w_min": 268.4403584056513,
+    "us16_w_hours": 4.474005973427522,
+    "OH16_w_cm": 903368053.0960001,
+    "OH16_w_cu": 5330164.0,
+    "OH16_w_min": 169.48222476756814,
+    "OH16_w_hours": 2.8247037461261355,
+    "us17_w_cm": 59843488835.8101,
+    "us17_w_cu": 118298066.3,
+    "us17_w_min": 505.87038915791726,
+    "us17_w_hours": 8.431173152631954,
+    "OH17_w_cm": 1334272614.599,
+    "OH17_w_cu": 5406505.0,
+    "OH17_w_min": 246.79023039819623,
+    "OH17_w_hours": 4.113170506636604,
+    "us18_w_cm": 40909534184.1815,
+    "us18_w_cu": 117151563.3,
+    "us18_w_min": 349.2017778663437,
+    "us18_w_hours": 5.8200296311057285,
+    "OH18_w_cm": 1305434452.611,
+    "OH18_w_cu": 5431535.0,
+    "OH18_w_min": 240.3435589775266,
+    "OH18_w_hours": 4.005725982958777,
+    "us19_w_cm": 35490890649.7143,
+    "us19_w_cu": 120088215.3,
+    "us19_w_min": 295.54016238023235,
+    "us19_w_hours": 4.925669373003872,
+    "OH19_w_cm": 1665560580.6759999,
+    "OH19_w_cu": 5481565.0,
+    "OH19_w_min": 303.84763852585894,
+    "OH19_w_hours": 5.0641273087643155,
+    "us20_w_cm": 55221483044.0324,
+    "us20_w_cu": 121075914.3,
+    "us20_w_min": 456.0897463652885,
+    "us20_w_hours": 7.601495772754808,
+    "OH20_w_cm": 1551879295.844,
+    "OH20_w_cu": 5471711.8,
+    "OH20_w_min": 283.6186101475593,
+    "OH20_w_hours": 4.726976835792655,
+    "us21_w_cm": 58835422026.3427,
+    "us21_w_cu": 123493051.8,
+    "us21_w_min": 476.4269824801811,
+    "us21_w_hours": 7.940449708003018,
+    "OH21_w_cm": 1341307048.235,
+    "OH21_w_cu": 5476582.0,
+    "OH21_w_min": 244.91682005948235,
+    "OH21_w_hours": 4.081947000991373,
+    "us22_w_cm": 41641842257.2607,
+    "us22_w_cu": 125039487.3,
+    "us22_w_min": 333.02953456096503,
+    "us22_w_hours": 5.5504922426827505,
+    "OH22_w_cm": 2279996195.074,
+    "OH22_w_cu": 5512995.0,
+    "OH22_w_min": 413.56761525704263,
+    "OH22_w_hours": 6.892793587617377,
+    "us23_w_cm": 46482478114.202,
+    "us23_w_cu": 126810313.3,
+    "us23_w_min": 366.551244173939,
+    "us23_w_hours": 6.109187402898983,
+    "OH23_w_cm": 2033702617.584,
+    "OH23_w_cu": 5547554.0,
+    "OH23_w_min": 366.5944698481529,
+    "OH23_w_hours": 6.109907830802548,
+    "us24_w_cm": 86024303922.40869,
+    "us24_w_cu": 129828354.3,
+    "us24_w_min": 662.600280086957,
+    "us24_w_hours": 11.043338001449284,
+    "OH24_w_cm": 2852928902.803,
+    "OH24_w_cu": 5582977.0,
+    "OH24_w_min": 511.0049535942921,
+    "OH24_w_hours": 8.516749226571534,
+    "us25_w_cm": 35325799498.2937,
+    "us25_w_cu": 131245265.1,
+    "us25_w_min": 269.1586585723899,
+    "us25_w_hours": 4.4859776428731655,
+    "OH25_w_cm": 1150872122.2089999,
+    "OH25_w_cu": 5601440.0,
+    "OH25_w_min": 205.4600463825373,
+    "OH25_w_hours": 3.4243341063756216,
+    "AK_wo_cm": 69606297.75999999,
+    "AK_wo_cu": 286815.0,
+    "AK_wo_min": 242.68709014521554,
+    "AK_wo_hours": 4.0447848357535925,
+    "AL_wo_cm": 56523680.7276,
+    "AL_wo_cu": 444191.0,
+    "AL_wo_min": 127.25084643227801,
+    "AL_wo_hours": 2.120847440537967,
+    "AR_wo_cm": 302569765.66400003,
+    "AR_wo_cu": 1429225.0,
+    "AR_wo_min": 211.70198230789416,
+    "AR_wo_hours": 3.528366371798236,
+    "AZ_wo_cm": 207591951.132,
+    "AZ_wo_cu": 3384796.0,
+    "AZ_wo_min": 61.330712731875124,
+    "AZ_wo_hours": 1.022178545531252,
+    "CA_wo_cm": 2118354729.3140001,
+    "CA_wo_cu": 15173734.0,
+    "CA_wo_min": 139.6066867465846,
+    "CA_wo_hours": 2.326778112443076,
+    "CO_wo_cm": 327714712.435,
+    "CO_wo_cu": 2798517.0,
+    "CO_wo_min": 117.10299148977833,
+    "CO_wo_hours": 1.9517165248296389,
+    "CT_wo_cm": 133430849.22000001,
+    "CT_wo_cu": 1732728.0,
+    "CT_wo_min": 77.00622903306233,
+    "CT_wo_hours": 1.2834371505510387,
+    "DC_wo_cm": 11810992.896,
+    "DC_wo_cu": 347904.0,
+    "DC_wo_min": 33.949,
+    "DC_wo_hours": 0.5658166666666666,
+    "DE_wo_cm": 35417661.148,
+    "DE_wo_cu": 474613.0,
+    "DE_wo_min": 74.62429631721002,
+    "DE_wo_hours": 1.2437382719535004,
+    "FL_wo_cm": 653697506.7720001,
+    "FL_wo_cu": 10001968.4,
+    "FL_wo_min": 65.35688582779366,
+    "FL_wo_hours": 1.0892814304632277,
+    "GA_wo_cm": 707926559.8534001,
+    "GA_wo_cu": 4866140.3,
+    "GA_wo_min": 145.48009638221902,
+    "GA_wo_hours": 2.4246682730369837,
+    "HI_wo_cm": 7165294.699999999,
+    "HI_wo_cu": 35470.0,
+    "HI_wo_min": 202.01,
+    "HI_wo_hours": 3.366833333333333,
+    "IA_wo_cm": 73176754.001,
+    "IA_wo_cu": 915285.0,
+    "IA_wo_min": 79.94969217347602,
+    "IA_wo_hours": 1.3324948695579337,
+    "ID_wo_cm": 139968475.165,
+    "ID_wo_cu": 974392.0,
+    "ID_wo_min": 143.64698721356496,
+    "ID_wo_hours": 2.3941164535594157,
+    "IL_wo_cm": 356026495.388,
+    "IL_wo_cu": 5729061.9,
+    "IL_wo_min": 62.14394286575958,
+    "IL_wo_hours": 1.0357323810959929,
+    "IN_wo_cm": 375511971.115,
+    "IN_wo_cu": 3108154.0,
+    "IN_wo_min": 120.81511119301038,
+    "IN_wo_hours": 2.013585186550173,
+    "KS_wo_cm": 123003169.502,
+    "KS_wo_cu": 1276721.0,
+    "KS_wo_min": 96.3430299196144,
+    "KS_wo_hours": 1.6057171653269064,
+    "KY_wo_cm": 387824163.34,
+    "KY_wo_cu": 2266515.0,
+    "KY_wo_min": 171.11034488631225,
+    "KY_wo_hours": 2.8518390814385373,
+    "LA_wo_cm": 412268651.804,
+    "LA_wo_cu": 1795076.0,
+    "LA_wo_min": 229.66640510151103,
+    "LA_wo_hours": 3.8277734183585173,
+    "MA_wo_cm": 230269825.24499997,
+    "MA_wo_cu": 3050099.0,
+    "MA_wo_min": 75.49585283789148,
+    "MA_wo_hours": 1.2582642139648579,
+    "MD_wo_cm": 213189829.874,
+    "MD_wo_cu": 2702635.0,
+    "MD_wo_min": 78.88221305281698,
+    "MD_wo_hours": 1.314703550880283,
+    "ME_wo_cm": 165712368.075,
+    "ME_wo_cu": 864575.0,
+    "ME_wo_min": 191.66916470520195,
+    "ME_wo_hours": 3.1944860784200326,
+    "MI_wo_cm": 777057518.726,
+    "MI_wo_cu": 4826558.0,
+    "MI_wo_min": 160.99620448485234,
+    "MI_wo_hours": 2.683270074747539,
+    "MN_wo_cm": 234295438.5653,
+    "MN_wo_cu": 2514260.3,
+    "MN_wo_min": 93.18662771921427,
+    "MN_wo_hours": 1.5531104619869045,
+    "MO_wo_cm": 322366360.8508,
+    "MO_wo_cu": 2780992.6,
+    "MO_wo_min": 115.91773413952988,
+    "MO_wo_hours": 1.9319622356588313,
+    "MS_wo_cm": 343131575.3312,
+    "MS_wo_cu": 1076830.2,
+    "MS_wo_min": 318.6496583502209,
+    "MS_wo_hours": 5.3108276391703475,
+    "MT_wo_cm": 69138036.712,
+    "MT_wo_cu": 510555.0,
+    "MT_wo_min": 135.41741185964293,
+    "MT_wo_hours": 2.256956864327382,
+    "NC_wo_cm": 760445101.394,
+    "NC_wo_cu": 5352738.7,
+    "NC_wo_min": 142.06654649404052,
+    "NC_wo_hours": 2.367775774900675,
+    "ND_wo_cm": 30965460.07,
+    "ND_wo_cu": 412043.0,
+    "ND_wo_min": 75.151040231238,
+    "ND_wo_hours": 1.2525173371873,
+    "NE_wo_cm": 65278521.34199999,
+    "NE_wo_cu": 757833.0,
+    "NE_wo_min": 86.1383990166699,
+    "NE_wo_hours": 1.4356399836111648,
+    "NH_wo_cm": 58844046.88,
+    "NH_wo_cu": 683695.0,
+    "NH_wo_min": 86.06768643912856,
+    "NH_wo_hours": 1.4344614406521428,
+    "NJ_wo_cm": 411214483.21999997,
+    "NJ_wo_cu": 4301741.0,
+    "NJ_wo_min": 95.59257129148406,
+    "NJ_wo_hours": 1.5932095215247344,
+    "NM_wo_cm": 130909978.999,
+    "NM_wo_cu": 915444.0,
+    "NM_wo_min": 143.00162434731124,
+    "NM_wo_hours": 2.3833604057885207,
+    "NV_wo_cm": 157679537.94,
+    "NV_wo_cu": 1565800.0,
+    "NV_wo_min": 100.70222119044578,
+    "NV_wo_hours": 1.6783703531740963,
+    "NY_wo_cm": 296333836.874,
+    "NY_wo_cu": 2045998.0,
+    "NY_wo_min": 144.8358389763822,
+    "NY_wo_hours": 2.41393064960637,
+    "OH_wo_cm": 728827467.9829999,
+    "OH_wo_cu": 5601440.0,
+    "OH_wo_min": 130.11430417589048,
+    "OH_wo_hours": 2.168571736264841,
+    "OK_wo_cm": 130072478.371,
+    "OK_wo_cu": 1022350.0,
+    "OK_wo_min": 127.22891218369443,
+    "OK_wo_hours": 2.1204818697282404,
+    "OR_wo_cm": 185342223.991,
+    "OR_wo_cu": 1850471.0,
+    "OR_wo_min": 100.15948587737932,
+    "OR_wo_hours": 1.6693247646229887,
+    "PA_wo_cm": 727367609.98,
+    "PA_wo_cu": 5335766.0,
+    "PA_wo_min": 136.3192482541401,
+    "PA_wo_hours": 2.2719874709023347,
+    "RI_wo_cm": 30909939.060000002,
+    "RI_wo_cu": 514651.0,
+    "RI_wo_min": 60.06,
+    "RI_wo_hours": 1.0010000000000001,
+    "SC_wo_cm": 300263163.797,
+    "SC_wo_cu": 2905071.0,
+    "SC_wo_min": 103.35828755889271,
+    "SC_wo_hours": 1.722638125981545,
+    "SD_wo_cm": 24364024.46,
+    "SD_wo_cu": 381659.0,
+    "SD_wo_min": 63.83715426598089,
+    "SD_wo_hours": 1.0639525710996816,
+    "TN_wo_cm": 380080276.28,
+    "TN_wo_cu": 2588109.0,
+    "TN_wo_min": 146.85636357664995,
+    "TN_wo_hours": 2.4476060596108327,
+    "TX_wo_cm": 1450469042.5379,
+    "TX_wo_cu": 9670374.7,
+    "TX_wo_min": 149.9909866510033,
+    "TX_wo_hours": 2.499849777516722,
+    "UT_wo_cm": 122451630.57499999,
+    "UT_wo_cu": 1250242.0,
+    "UT_wo_min": 97.94234282242957,
+    "UT_wo_hours": 1.6323723803738261,
+    "VA_wo_cm": 316217897.816,
+    "VA_wo_cu": 1267008.0,
+    "VA_wo_min": 249.5784539766126,
+    "VA_wo_hours": 4.15964089961021,
+    "VT_wo_cm": 6167371.2,
+    "VT_wo_cu": 40952.0,
+    "VT_wo_min": 150.6,
+    "VT_wo_hours": 2.51,
+    "WA_wo_cm": 493353679.809,
+    "WA_wo_cu": 3417659.0,
+    "WA_wo_min": 144.35427285431345,
+    "WA_wo_hours": 2.405904547571891,
+    "WI_wo_cm": 211074866.306,
+    "WI_wo_cu": 2414692.0,
+    "WI_wo_min": 87.41274924752308,
+    "WI_wo_hours": 1.4568791541253847,
+    "WV_wo_cm": 500709636.90999997,
+    "WV_wo_cu": 1005288.0,
+    "WV_wo_min": 498.07581201605905,
+    "WV_wo_hours": 8.301263533600984,
+    "WY_wo_cm": 29149756.542,
+    "WY_wo_cu": 261849.0,
+    "WY_wo_min": 111.32277206328838,
+    "WY_wo_hours": 1.8553795343881396,
+    "us15_wo_cm": 13207348488.3315,
+    "us15_wo_cu": 112836381.1,
+    "us15_wo_min": 117.04867135562095,
+    "us15_wo_hours": 1.9508111892603492,
+    "OH15_wo_cm": 713536756.646,
+    "OH15_wo_cu": 5117365.0,
+    "OH15_wo_min": 139.43440748236642,
+    "OH15_wo_hours": 2.3239067913727736,
+    "us16_wo_cm": 13831903412.7868,
+    "us16_wo_cu": 115494037.5,
+    "us16_wo_min": 119.76292207107922,
+    "us16_wo_hours": 1.9960487011846535,
+    "OH16_wo_cm": 660018480.693,
+    "OH16_wo_cu": 5192884.0,
+    "OH16_wo_min": 127.10056313466659,
+    "OH16_wo_hours": 2.11834271891111,
+    "us17_wo_cm": 13706229755.1858,
+    "us17_wo_cu": 117190102.3,
+    "us17_wo_min": 116.95723005769405,
+    "us17_wo_hours": 1.9492871676282342,
+    "OH17_wo_cm": 746992496.118,
+    "OH17_wo_cu": 5269483.0,
+    "OH17_wo_min": 141.7582134941891,
+    "OH17_wo_hours": 2.3626368915698186,
+    "us18_wo_cm": 14112244118.6699,
+    "us18_wo_cu": 116272879.3,
+    "us18_wo_min": 121.37176101280139,
+    "us18_wo_hours": 2.02286268354669,
+    "OH18_wo_cm": 809705040.831,
+    "OH18_wo_cu": 5394088.0,
+    "OH18_wo_min": 150.10972027727394,
+    "OH18_wo_hours": 2.5018286712878988,
+    "us19_wo_cm": 14538754567.608,
+    "us19_wo_cu": 118929247.3,
+    "us19_wo_min": 122.24709142347359,
+    "us19_wo_hours": 2.0374515237245596,
+    "OH19_wo_cm": 791620166.428,
+    "OH19_wo_cu": 5451132.0,
+    "OH19_wo_min": 145.22124329918995,
+    "OH19_wo_hours": 2.420354054986499,
+    "us20_wo_cm": 13944640872.876299,
+    "us20_wo_cu": 120251647.3,
+    "us20_wo_min": 115.9621609015272,
+    "us20_wo_hours": 1.93270268169212,
+    "OH20_wo_cm": 703970960.876,
+    "OH20_wo_cu": 5447404.8,
+    "OH20_wo_min": 129.23052108703214,
+    "OH20_wo_hours": 2.1538420181172024,
+    "us21_wo_cm": 15442092116.8624,
+    "us21_wo_cu": 122893408.8,
+    "us21_wo_min": 125.6543558165375,
+    "us21_wo_hours": 2.094239263608958,
+    "OH21_wo_cm": 744817652.121,
+    "OH21_wo_cu": 5476582.0,
+    "OH21_wo_min": 136.00045651119623,
+    "OH21_wo_hours": 2.266674275186604,
+    "us22_wo_cm": 16285580808.7087,
+    "us22_wo_cu": 124255116.3,
+    "us22_wo_min": 131.06567595485564,
+    "us22_wo_hours": 2.184427932580927,
+    "OH22_wo_cm": 794583810.795,
+    "OH22_wo_cu": 5512995.0,
+    "OH22_wo_min": 144.12924568134017,
+    "OH22_wo_hours": 2.4021540946890028,
+    "us23_wo_cm": 15639939736.9495,
+    "us23_wo_cu": 126184495.9,
+    "us23_wo_min": 123.94501896131518,
+    "us23_wo_hours": 2.0657503160219197,
+    "OH23_wo_cm": 705224489.643,
+    "OH23_wo_cu": 5547554.0,
+    "OH23_wo_min": 127.12350157258497,
+    "OH23_wo_hours": 2.1187250262097495,
+    "us24_wo_cm": 17038903968.6336,
+    "us24_wo_cu": 129441329.3,
+    "us24_wo_min": 131.63418562508227,
+    "us24_wo_hours": 2.1939030937513713,
+    "OH24_wo_cm": 744417516.808,
+    "OH24_wo_cu": 5582977.0,
+    "OH24_wo_min": 133.3370201611076,
+    "OH24_wo_hours": 2.2222836693517936,
+    "us25_wo_cm": 16403242667.6532,
+    "us25_wo_cu": 130930686.1,
+    "us25_wo_min": 125.28188124764742,
+    "us25_wo_hours": 2.088031354127457,
+    "OH25_wo_cm": 728827467.9829999,
+    "OH25_wo_cu": 5601440.0,
+    "OH25_wo_min": 130.11430417589048,
+    "OH25_wo_hours": 2.168571736264841,
     "AK_cm": 161616183.78599998,
     "AK_cu": 286815.0,
     "AK_min": 563.4858141519794,
@@ -2624,6 +3004,2096 @@
      "scale",
      "us_hours",
      "us_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us15_w_cm",
+     "us15_w_cm"
+    ],
+    [
+     "sum",
+     "us15_w_cu",
+     "us15_w_cu"
+    ],
+    [
+     "ratio",
+     "us15_w_min",
+     "us15_w_cm",
+     "us15_w_cu"
+    ],
+    [
+     "scale",
+     "us15_w_hours",
+     "us15_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH15_w_cm",
+     "OH15_w_cm"
+    ],
+    [
+     "sum",
+     "OH15_w_cu",
+     "OH15_w_cu"
+    ],
+    [
+     "ratio",
+     "OH15_w_min",
+     "OH15_w_cm",
+     "OH15_w_cu"
+    ],
+    [
+     "scale",
+     "OH15_w_hours",
+     "OH15_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us16_w_cm",
+     "us16_w_cm"
+    ],
+    [
+     "sum",
+     "us16_w_cu",
+     "us16_w_cu"
+    ],
+    [
+     "ratio",
+     "us16_w_min",
+     "us16_w_cm",
+     "us16_w_cu"
+    ],
+    [
+     "scale",
+     "us16_w_hours",
+     "us16_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH16_w_cm",
+     "OH16_w_cm"
+    ],
+    [
+     "sum",
+     "OH16_w_cu",
+     "OH16_w_cu"
+    ],
+    [
+     "ratio",
+     "OH16_w_min",
+     "OH16_w_cm",
+     "OH16_w_cu"
+    ],
+    [
+     "scale",
+     "OH16_w_hours",
+     "OH16_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us17_w_cm",
+     "us17_w_cm"
+    ],
+    [
+     "sum",
+     "us17_w_cu",
+     "us17_w_cu"
+    ],
+    [
+     "ratio",
+     "us17_w_min",
+     "us17_w_cm",
+     "us17_w_cu"
+    ],
+    [
+     "scale",
+     "us17_w_hours",
+     "us17_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH17_w_cm",
+     "OH17_w_cm"
+    ],
+    [
+     "sum",
+     "OH17_w_cu",
+     "OH17_w_cu"
+    ],
+    [
+     "ratio",
+     "OH17_w_min",
+     "OH17_w_cm",
+     "OH17_w_cu"
+    ],
+    [
+     "scale",
+     "OH17_w_hours",
+     "OH17_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us18_w_cm",
+     "us18_w_cm"
+    ],
+    [
+     "sum",
+     "us18_w_cu",
+     "us18_w_cu"
+    ],
+    [
+     "ratio",
+     "us18_w_min",
+     "us18_w_cm",
+     "us18_w_cu"
+    ],
+    [
+     "scale",
+     "us18_w_hours",
+     "us18_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH18_w_cm",
+     "OH18_w_cm"
+    ],
+    [
+     "sum",
+     "OH18_w_cu",
+     "OH18_w_cu"
+    ],
+    [
+     "ratio",
+     "OH18_w_min",
+     "OH18_w_cm",
+     "OH18_w_cu"
+    ],
+    [
+     "scale",
+     "OH18_w_hours",
+     "OH18_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us19_w_cm",
+     "us19_w_cm"
+    ],
+    [
+     "sum",
+     "us19_w_cu",
+     "us19_w_cu"
+    ],
+    [
+     "ratio",
+     "us19_w_min",
+     "us19_w_cm",
+     "us19_w_cu"
+    ],
+    [
+     "scale",
+     "us19_w_hours",
+     "us19_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH19_w_cm",
+     "OH19_w_cm"
+    ],
+    [
+     "sum",
+     "OH19_w_cu",
+     "OH19_w_cu"
+    ],
+    [
+     "ratio",
+     "OH19_w_min",
+     "OH19_w_cm",
+     "OH19_w_cu"
+    ],
+    [
+     "scale",
+     "OH19_w_hours",
+     "OH19_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us20_w_cm",
+     "us20_w_cm"
+    ],
+    [
+     "sum",
+     "us20_w_cu",
+     "us20_w_cu"
+    ],
+    [
+     "ratio",
+     "us20_w_min",
+     "us20_w_cm",
+     "us20_w_cu"
+    ],
+    [
+     "scale",
+     "us20_w_hours",
+     "us20_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH20_w_cm",
+     "OH20_w_cm"
+    ],
+    [
+     "sum",
+     "OH20_w_cu",
+     "OH20_w_cu"
+    ],
+    [
+     "ratio",
+     "OH20_w_min",
+     "OH20_w_cm",
+     "OH20_w_cu"
+    ],
+    [
+     "scale",
+     "OH20_w_hours",
+     "OH20_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us21_w_cm",
+     "us21_w_cm"
+    ],
+    [
+     "sum",
+     "us21_w_cu",
+     "us21_w_cu"
+    ],
+    [
+     "ratio",
+     "us21_w_min",
+     "us21_w_cm",
+     "us21_w_cu"
+    ],
+    [
+     "scale",
+     "us21_w_hours",
+     "us21_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH21_w_cm",
+     "OH21_w_cm"
+    ],
+    [
+     "sum",
+     "OH21_w_cu",
+     "OH21_w_cu"
+    ],
+    [
+     "ratio",
+     "OH21_w_min",
+     "OH21_w_cm",
+     "OH21_w_cu"
+    ],
+    [
+     "scale",
+     "OH21_w_hours",
+     "OH21_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us22_w_cm",
+     "us22_w_cm"
+    ],
+    [
+     "sum",
+     "us22_w_cu",
+     "us22_w_cu"
+    ],
+    [
+     "ratio",
+     "us22_w_min",
+     "us22_w_cm",
+     "us22_w_cu"
+    ],
+    [
+     "scale",
+     "us22_w_hours",
+     "us22_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH22_w_cm",
+     "OH22_w_cm"
+    ],
+    [
+     "sum",
+     "OH22_w_cu",
+     "OH22_w_cu"
+    ],
+    [
+     "ratio",
+     "OH22_w_min",
+     "OH22_w_cm",
+     "OH22_w_cu"
+    ],
+    [
+     "scale",
+     "OH22_w_hours",
+     "OH22_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us23_w_cm",
+     "us23_w_cm"
+    ],
+    [
+     "sum",
+     "us23_w_cu",
+     "us23_w_cu"
+    ],
+    [
+     "ratio",
+     "us23_w_min",
+     "us23_w_cm",
+     "us23_w_cu"
+    ],
+    [
+     "scale",
+     "us23_w_hours",
+     "us23_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH23_w_cm",
+     "OH23_w_cm"
+    ],
+    [
+     "sum",
+     "OH23_w_cu",
+     "OH23_w_cu"
+    ],
+    [
+     "ratio",
+     "OH23_w_min",
+     "OH23_w_cm",
+     "OH23_w_cu"
+    ],
+    [
+     "scale",
+     "OH23_w_hours",
+     "OH23_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us24_w_cm",
+     "us24_w_cm"
+    ],
+    [
+     "sum",
+     "us24_w_cu",
+     "us24_w_cu"
+    ],
+    [
+     "ratio",
+     "us24_w_min",
+     "us24_w_cm",
+     "us24_w_cu"
+    ],
+    [
+     "scale",
+     "us24_w_hours",
+     "us24_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH24_w_cm",
+     "OH24_w_cm"
+    ],
+    [
+     "sum",
+     "OH24_w_cu",
+     "OH24_w_cu"
+    ],
+    [
+     "ratio",
+     "OH24_w_min",
+     "OH24_w_cm",
+     "OH24_w_cu"
+    ],
+    [
+     "scale",
+     "OH24_w_hours",
+     "OH24_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us25_w_cm",
+     "us25_w_cm"
+    ],
+    [
+     "sum",
+     "us25_w_cu",
+     "us25_w_cu"
+    ],
+    [
+     "ratio",
+     "us25_w_min",
+     "us25_w_cm",
+     "us25_w_cu"
+    ],
+    [
+     "scale",
+     "us25_w_hours",
+     "us25_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH25_w_cm",
+     "OH25_w_cm"
+    ],
+    [
+     "sum",
+     "OH25_w_cu",
+     "OH25_w_cu"
+    ],
+    [
+     "ratio",
+     "OH25_w_min",
+     "OH25_w_cm",
+     "OH25_w_cu"
+    ],
+    [
+     "scale",
+     "OH25_w_hours",
+     "OH25_w_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "AK_wo_cm",
+     "AK_wo_cm"
+    ],
+    [
+     "sum",
+     "AK_wo_cu",
+     "AK_wo_cu"
+    ],
+    [
+     "ratio",
+     "AK_wo_min",
+     "AK_wo_cm",
+     "AK_wo_cu"
+    ],
+    [
+     "scale",
+     "AK_wo_hours",
+     "AK_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "AL_wo_cm",
+     "AL_wo_cm"
+    ],
+    [
+     "sum",
+     "AL_wo_cu",
+     "AL_wo_cu"
+    ],
+    [
+     "ratio",
+     "AL_wo_min",
+     "AL_wo_cm",
+     "AL_wo_cu"
+    ],
+    [
+     "scale",
+     "AL_wo_hours",
+     "AL_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "AR_wo_cm",
+     "AR_wo_cm"
+    ],
+    [
+     "sum",
+     "AR_wo_cu",
+     "AR_wo_cu"
+    ],
+    [
+     "ratio",
+     "AR_wo_min",
+     "AR_wo_cm",
+     "AR_wo_cu"
+    ],
+    [
+     "scale",
+     "AR_wo_hours",
+     "AR_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "AZ_wo_cm",
+     "AZ_wo_cm"
+    ],
+    [
+     "sum",
+     "AZ_wo_cu",
+     "AZ_wo_cu"
+    ],
+    [
+     "ratio",
+     "AZ_wo_min",
+     "AZ_wo_cm",
+     "AZ_wo_cu"
+    ],
+    [
+     "scale",
+     "AZ_wo_hours",
+     "AZ_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "CA_wo_cm",
+     "CA_wo_cm"
+    ],
+    [
+     "sum",
+     "CA_wo_cu",
+     "CA_wo_cu"
+    ],
+    [
+     "ratio",
+     "CA_wo_min",
+     "CA_wo_cm",
+     "CA_wo_cu"
+    ],
+    [
+     "scale",
+     "CA_wo_hours",
+     "CA_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "CO_wo_cm",
+     "CO_wo_cm"
+    ],
+    [
+     "sum",
+     "CO_wo_cu",
+     "CO_wo_cu"
+    ],
+    [
+     "ratio",
+     "CO_wo_min",
+     "CO_wo_cm",
+     "CO_wo_cu"
+    ],
+    [
+     "scale",
+     "CO_wo_hours",
+     "CO_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "CT_wo_cm",
+     "CT_wo_cm"
+    ],
+    [
+     "sum",
+     "CT_wo_cu",
+     "CT_wo_cu"
+    ],
+    [
+     "ratio",
+     "CT_wo_min",
+     "CT_wo_cm",
+     "CT_wo_cu"
+    ],
+    [
+     "scale",
+     "CT_wo_hours",
+     "CT_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "DC_wo_cm",
+     "DC_wo_cm"
+    ],
+    [
+     "sum",
+     "DC_wo_cu",
+     "DC_wo_cu"
+    ],
+    [
+     "ratio",
+     "DC_wo_min",
+     "DC_wo_cm",
+     "DC_wo_cu"
+    ],
+    [
+     "scale",
+     "DC_wo_hours",
+     "DC_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "DE_wo_cm",
+     "DE_wo_cm"
+    ],
+    [
+     "sum",
+     "DE_wo_cu",
+     "DE_wo_cu"
+    ],
+    [
+     "ratio",
+     "DE_wo_min",
+     "DE_wo_cm",
+     "DE_wo_cu"
+    ],
+    [
+     "scale",
+     "DE_wo_hours",
+     "DE_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "FL_wo_cm",
+     "FL_wo_cm"
+    ],
+    [
+     "sum",
+     "FL_wo_cu",
+     "FL_wo_cu"
+    ],
+    [
+     "ratio",
+     "FL_wo_min",
+     "FL_wo_cm",
+     "FL_wo_cu"
+    ],
+    [
+     "scale",
+     "FL_wo_hours",
+     "FL_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "GA_wo_cm",
+     "GA_wo_cm"
+    ],
+    [
+     "sum",
+     "GA_wo_cu",
+     "GA_wo_cu"
+    ],
+    [
+     "ratio",
+     "GA_wo_min",
+     "GA_wo_cm",
+     "GA_wo_cu"
+    ],
+    [
+     "scale",
+     "GA_wo_hours",
+     "GA_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "HI_wo_cm",
+     "HI_wo_cm"
+    ],
+    [
+     "sum",
+     "HI_wo_cu",
+     "HI_wo_cu"
+    ],
+    [
+     "ratio",
+     "HI_wo_min",
+     "HI_wo_cm",
+     "HI_wo_cu"
+    ],
+    [
+     "scale",
+     "HI_wo_hours",
+     "HI_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "IA_wo_cm",
+     "IA_wo_cm"
+    ],
+    [
+     "sum",
+     "IA_wo_cu",
+     "IA_wo_cu"
+    ],
+    [
+     "ratio",
+     "IA_wo_min",
+     "IA_wo_cm",
+     "IA_wo_cu"
+    ],
+    [
+     "scale",
+     "IA_wo_hours",
+     "IA_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "ID_wo_cm",
+     "ID_wo_cm"
+    ],
+    [
+     "sum",
+     "ID_wo_cu",
+     "ID_wo_cu"
+    ],
+    [
+     "ratio",
+     "ID_wo_min",
+     "ID_wo_cm",
+     "ID_wo_cu"
+    ],
+    [
+     "scale",
+     "ID_wo_hours",
+     "ID_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "IL_wo_cm",
+     "IL_wo_cm"
+    ],
+    [
+     "sum",
+     "IL_wo_cu",
+     "IL_wo_cu"
+    ],
+    [
+     "ratio",
+     "IL_wo_min",
+     "IL_wo_cm",
+     "IL_wo_cu"
+    ],
+    [
+     "scale",
+     "IL_wo_hours",
+     "IL_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "IN_wo_cm",
+     "IN_wo_cm"
+    ],
+    [
+     "sum",
+     "IN_wo_cu",
+     "IN_wo_cu"
+    ],
+    [
+     "ratio",
+     "IN_wo_min",
+     "IN_wo_cm",
+     "IN_wo_cu"
+    ],
+    [
+     "scale",
+     "IN_wo_hours",
+     "IN_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "KS_wo_cm",
+     "KS_wo_cm"
+    ],
+    [
+     "sum",
+     "KS_wo_cu",
+     "KS_wo_cu"
+    ],
+    [
+     "ratio",
+     "KS_wo_min",
+     "KS_wo_cm",
+     "KS_wo_cu"
+    ],
+    [
+     "scale",
+     "KS_wo_hours",
+     "KS_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "KY_wo_cm",
+     "KY_wo_cm"
+    ],
+    [
+     "sum",
+     "KY_wo_cu",
+     "KY_wo_cu"
+    ],
+    [
+     "ratio",
+     "KY_wo_min",
+     "KY_wo_cm",
+     "KY_wo_cu"
+    ],
+    [
+     "scale",
+     "KY_wo_hours",
+     "KY_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "LA_wo_cm",
+     "LA_wo_cm"
+    ],
+    [
+     "sum",
+     "LA_wo_cu",
+     "LA_wo_cu"
+    ],
+    [
+     "ratio",
+     "LA_wo_min",
+     "LA_wo_cm",
+     "LA_wo_cu"
+    ],
+    [
+     "scale",
+     "LA_wo_hours",
+     "LA_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "MA_wo_cm",
+     "MA_wo_cm"
+    ],
+    [
+     "sum",
+     "MA_wo_cu",
+     "MA_wo_cu"
+    ],
+    [
+     "ratio",
+     "MA_wo_min",
+     "MA_wo_cm",
+     "MA_wo_cu"
+    ],
+    [
+     "scale",
+     "MA_wo_hours",
+     "MA_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "MD_wo_cm",
+     "MD_wo_cm"
+    ],
+    [
+     "sum",
+     "MD_wo_cu",
+     "MD_wo_cu"
+    ],
+    [
+     "ratio",
+     "MD_wo_min",
+     "MD_wo_cm",
+     "MD_wo_cu"
+    ],
+    [
+     "scale",
+     "MD_wo_hours",
+     "MD_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "ME_wo_cm",
+     "ME_wo_cm"
+    ],
+    [
+     "sum",
+     "ME_wo_cu",
+     "ME_wo_cu"
+    ],
+    [
+     "ratio",
+     "ME_wo_min",
+     "ME_wo_cm",
+     "ME_wo_cu"
+    ],
+    [
+     "scale",
+     "ME_wo_hours",
+     "ME_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "MI_wo_cm",
+     "MI_wo_cm"
+    ],
+    [
+     "sum",
+     "MI_wo_cu",
+     "MI_wo_cu"
+    ],
+    [
+     "ratio",
+     "MI_wo_min",
+     "MI_wo_cm",
+     "MI_wo_cu"
+    ],
+    [
+     "scale",
+     "MI_wo_hours",
+     "MI_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "MN_wo_cm",
+     "MN_wo_cm"
+    ],
+    [
+     "sum",
+     "MN_wo_cu",
+     "MN_wo_cu"
+    ],
+    [
+     "ratio",
+     "MN_wo_min",
+     "MN_wo_cm",
+     "MN_wo_cu"
+    ],
+    [
+     "scale",
+     "MN_wo_hours",
+     "MN_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "MO_wo_cm",
+     "MO_wo_cm"
+    ],
+    [
+     "sum",
+     "MO_wo_cu",
+     "MO_wo_cu"
+    ],
+    [
+     "ratio",
+     "MO_wo_min",
+     "MO_wo_cm",
+     "MO_wo_cu"
+    ],
+    [
+     "scale",
+     "MO_wo_hours",
+     "MO_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "MS_wo_cm",
+     "MS_wo_cm"
+    ],
+    [
+     "sum",
+     "MS_wo_cu",
+     "MS_wo_cu"
+    ],
+    [
+     "ratio",
+     "MS_wo_min",
+     "MS_wo_cm",
+     "MS_wo_cu"
+    ],
+    [
+     "scale",
+     "MS_wo_hours",
+     "MS_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "MT_wo_cm",
+     "MT_wo_cm"
+    ],
+    [
+     "sum",
+     "MT_wo_cu",
+     "MT_wo_cu"
+    ],
+    [
+     "ratio",
+     "MT_wo_min",
+     "MT_wo_cm",
+     "MT_wo_cu"
+    ],
+    [
+     "scale",
+     "MT_wo_hours",
+     "MT_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "NC_wo_cm",
+     "NC_wo_cm"
+    ],
+    [
+     "sum",
+     "NC_wo_cu",
+     "NC_wo_cu"
+    ],
+    [
+     "ratio",
+     "NC_wo_min",
+     "NC_wo_cm",
+     "NC_wo_cu"
+    ],
+    [
+     "scale",
+     "NC_wo_hours",
+     "NC_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "ND_wo_cm",
+     "ND_wo_cm"
+    ],
+    [
+     "sum",
+     "ND_wo_cu",
+     "ND_wo_cu"
+    ],
+    [
+     "ratio",
+     "ND_wo_min",
+     "ND_wo_cm",
+     "ND_wo_cu"
+    ],
+    [
+     "scale",
+     "ND_wo_hours",
+     "ND_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "NE_wo_cm",
+     "NE_wo_cm"
+    ],
+    [
+     "sum",
+     "NE_wo_cu",
+     "NE_wo_cu"
+    ],
+    [
+     "ratio",
+     "NE_wo_min",
+     "NE_wo_cm",
+     "NE_wo_cu"
+    ],
+    [
+     "scale",
+     "NE_wo_hours",
+     "NE_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "NH_wo_cm",
+     "NH_wo_cm"
+    ],
+    [
+     "sum",
+     "NH_wo_cu",
+     "NH_wo_cu"
+    ],
+    [
+     "ratio",
+     "NH_wo_min",
+     "NH_wo_cm",
+     "NH_wo_cu"
+    ],
+    [
+     "scale",
+     "NH_wo_hours",
+     "NH_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "NJ_wo_cm",
+     "NJ_wo_cm"
+    ],
+    [
+     "sum",
+     "NJ_wo_cu",
+     "NJ_wo_cu"
+    ],
+    [
+     "ratio",
+     "NJ_wo_min",
+     "NJ_wo_cm",
+     "NJ_wo_cu"
+    ],
+    [
+     "scale",
+     "NJ_wo_hours",
+     "NJ_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "NM_wo_cm",
+     "NM_wo_cm"
+    ],
+    [
+     "sum",
+     "NM_wo_cu",
+     "NM_wo_cu"
+    ],
+    [
+     "ratio",
+     "NM_wo_min",
+     "NM_wo_cm",
+     "NM_wo_cu"
+    ],
+    [
+     "scale",
+     "NM_wo_hours",
+     "NM_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "NV_wo_cm",
+     "NV_wo_cm"
+    ],
+    [
+     "sum",
+     "NV_wo_cu",
+     "NV_wo_cu"
+    ],
+    [
+     "ratio",
+     "NV_wo_min",
+     "NV_wo_cm",
+     "NV_wo_cu"
+    ],
+    [
+     "scale",
+     "NV_wo_hours",
+     "NV_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "NY_wo_cm",
+     "NY_wo_cm"
+    ],
+    [
+     "sum",
+     "NY_wo_cu",
+     "NY_wo_cu"
+    ],
+    [
+     "ratio",
+     "NY_wo_min",
+     "NY_wo_cm",
+     "NY_wo_cu"
+    ],
+    [
+     "scale",
+     "NY_wo_hours",
+     "NY_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH_wo_cm",
+     "OH_wo_cm"
+    ],
+    [
+     "sum",
+     "OH_wo_cu",
+     "OH_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH_wo_min",
+     "OH_wo_cm",
+     "OH_wo_cu"
+    ],
+    [
+     "scale",
+     "OH_wo_hours",
+     "OH_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OK_wo_cm",
+     "OK_wo_cm"
+    ],
+    [
+     "sum",
+     "OK_wo_cu",
+     "OK_wo_cu"
+    ],
+    [
+     "ratio",
+     "OK_wo_min",
+     "OK_wo_cm",
+     "OK_wo_cu"
+    ],
+    [
+     "scale",
+     "OK_wo_hours",
+     "OK_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OR_wo_cm",
+     "OR_wo_cm"
+    ],
+    [
+     "sum",
+     "OR_wo_cu",
+     "OR_wo_cu"
+    ],
+    [
+     "ratio",
+     "OR_wo_min",
+     "OR_wo_cm",
+     "OR_wo_cu"
+    ],
+    [
+     "scale",
+     "OR_wo_hours",
+     "OR_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "PA_wo_cm",
+     "PA_wo_cm"
+    ],
+    [
+     "sum",
+     "PA_wo_cu",
+     "PA_wo_cu"
+    ],
+    [
+     "ratio",
+     "PA_wo_min",
+     "PA_wo_cm",
+     "PA_wo_cu"
+    ],
+    [
+     "scale",
+     "PA_wo_hours",
+     "PA_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "RI_wo_cm",
+     "RI_wo_cm"
+    ],
+    [
+     "sum",
+     "RI_wo_cu",
+     "RI_wo_cu"
+    ],
+    [
+     "ratio",
+     "RI_wo_min",
+     "RI_wo_cm",
+     "RI_wo_cu"
+    ],
+    [
+     "scale",
+     "RI_wo_hours",
+     "RI_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "SC_wo_cm",
+     "SC_wo_cm"
+    ],
+    [
+     "sum",
+     "SC_wo_cu",
+     "SC_wo_cu"
+    ],
+    [
+     "ratio",
+     "SC_wo_min",
+     "SC_wo_cm",
+     "SC_wo_cu"
+    ],
+    [
+     "scale",
+     "SC_wo_hours",
+     "SC_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "SD_wo_cm",
+     "SD_wo_cm"
+    ],
+    [
+     "sum",
+     "SD_wo_cu",
+     "SD_wo_cu"
+    ],
+    [
+     "ratio",
+     "SD_wo_min",
+     "SD_wo_cm",
+     "SD_wo_cu"
+    ],
+    [
+     "scale",
+     "SD_wo_hours",
+     "SD_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "TN_wo_cm",
+     "TN_wo_cm"
+    ],
+    [
+     "sum",
+     "TN_wo_cu",
+     "TN_wo_cu"
+    ],
+    [
+     "ratio",
+     "TN_wo_min",
+     "TN_wo_cm",
+     "TN_wo_cu"
+    ],
+    [
+     "scale",
+     "TN_wo_hours",
+     "TN_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "TX_wo_cm",
+     "TX_wo_cm"
+    ],
+    [
+     "sum",
+     "TX_wo_cu",
+     "TX_wo_cu"
+    ],
+    [
+     "ratio",
+     "TX_wo_min",
+     "TX_wo_cm",
+     "TX_wo_cu"
+    ],
+    [
+     "scale",
+     "TX_wo_hours",
+     "TX_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "UT_wo_cm",
+     "UT_wo_cm"
+    ],
+    [
+     "sum",
+     "UT_wo_cu",
+     "UT_wo_cu"
+    ],
+    [
+     "ratio",
+     "UT_wo_min",
+     "UT_wo_cm",
+     "UT_wo_cu"
+    ],
+    [
+     "scale",
+     "UT_wo_hours",
+     "UT_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "VA_wo_cm",
+     "VA_wo_cm"
+    ],
+    [
+     "sum",
+     "VA_wo_cu",
+     "VA_wo_cu"
+    ],
+    [
+     "ratio",
+     "VA_wo_min",
+     "VA_wo_cm",
+     "VA_wo_cu"
+    ],
+    [
+     "scale",
+     "VA_wo_hours",
+     "VA_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "VT_wo_cm",
+     "VT_wo_cm"
+    ],
+    [
+     "sum",
+     "VT_wo_cu",
+     "VT_wo_cu"
+    ],
+    [
+     "ratio",
+     "VT_wo_min",
+     "VT_wo_cm",
+     "VT_wo_cu"
+    ],
+    [
+     "scale",
+     "VT_wo_hours",
+     "VT_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "WA_wo_cm",
+     "WA_wo_cm"
+    ],
+    [
+     "sum",
+     "WA_wo_cu",
+     "WA_wo_cu"
+    ],
+    [
+     "ratio",
+     "WA_wo_min",
+     "WA_wo_cm",
+     "WA_wo_cu"
+    ],
+    [
+     "scale",
+     "WA_wo_hours",
+     "WA_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "WI_wo_cm",
+     "WI_wo_cm"
+    ],
+    [
+     "sum",
+     "WI_wo_cu",
+     "WI_wo_cu"
+    ],
+    [
+     "ratio",
+     "WI_wo_min",
+     "WI_wo_cm",
+     "WI_wo_cu"
+    ],
+    [
+     "scale",
+     "WI_wo_hours",
+     "WI_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "WV_wo_cm",
+     "WV_wo_cm"
+    ],
+    [
+     "sum",
+     "WV_wo_cu",
+     "WV_wo_cu"
+    ],
+    [
+     "ratio",
+     "WV_wo_min",
+     "WV_wo_cm",
+     "WV_wo_cu"
+    ],
+    [
+     "scale",
+     "WV_wo_hours",
+     "WV_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "WY_wo_cm",
+     "WY_wo_cm"
+    ],
+    [
+     "sum",
+     "WY_wo_cu",
+     "WY_wo_cu"
+    ],
+    [
+     "ratio",
+     "WY_wo_min",
+     "WY_wo_cm",
+     "WY_wo_cu"
+    ],
+    [
+     "scale",
+     "WY_wo_hours",
+     "WY_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us15_wo_cm",
+     "us15_wo_cm"
+    ],
+    [
+     "sum",
+     "us15_wo_cu",
+     "us15_wo_cu"
+    ],
+    [
+     "ratio",
+     "us15_wo_min",
+     "us15_wo_cm",
+     "us15_wo_cu"
+    ],
+    [
+     "scale",
+     "us15_wo_hours",
+     "us15_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH15_wo_cm",
+     "OH15_wo_cm"
+    ],
+    [
+     "sum",
+     "OH15_wo_cu",
+     "OH15_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH15_wo_min",
+     "OH15_wo_cm",
+     "OH15_wo_cu"
+    ],
+    [
+     "scale",
+     "OH15_wo_hours",
+     "OH15_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us16_wo_cm",
+     "us16_wo_cm"
+    ],
+    [
+     "sum",
+     "us16_wo_cu",
+     "us16_wo_cu"
+    ],
+    [
+     "ratio",
+     "us16_wo_min",
+     "us16_wo_cm",
+     "us16_wo_cu"
+    ],
+    [
+     "scale",
+     "us16_wo_hours",
+     "us16_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH16_wo_cm",
+     "OH16_wo_cm"
+    ],
+    [
+     "sum",
+     "OH16_wo_cu",
+     "OH16_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH16_wo_min",
+     "OH16_wo_cm",
+     "OH16_wo_cu"
+    ],
+    [
+     "scale",
+     "OH16_wo_hours",
+     "OH16_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us17_wo_cm",
+     "us17_wo_cm"
+    ],
+    [
+     "sum",
+     "us17_wo_cu",
+     "us17_wo_cu"
+    ],
+    [
+     "ratio",
+     "us17_wo_min",
+     "us17_wo_cm",
+     "us17_wo_cu"
+    ],
+    [
+     "scale",
+     "us17_wo_hours",
+     "us17_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH17_wo_cm",
+     "OH17_wo_cm"
+    ],
+    [
+     "sum",
+     "OH17_wo_cu",
+     "OH17_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH17_wo_min",
+     "OH17_wo_cm",
+     "OH17_wo_cu"
+    ],
+    [
+     "scale",
+     "OH17_wo_hours",
+     "OH17_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us18_wo_cm",
+     "us18_wo_cm"
+    ],
+    [
+     "sum",
+     "us18_wo_cu",
+     "us18_wo_cu"
+    ],
+    [
+     "ratio",
+     "us18_wo_min",
+     "us18_wo_cm",
+     "us18_wo_cu"
+    ],
+    [
+     "scale",
+     "us18_wo_hours",
+     "us18_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH18_wo_cm",
+     "OH18_wo_cm"
+    ],
+    [
+     "sum",
+     "OH18_wo_cu",
+     "OH18_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH18_wo_min",
+     "OH18_wo_cm",
+     "OH18_wo_cu"
+    ],
+    [
+     "scale",
+     "OH18_wo_hours",
+     "OH18_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us19_wo_cm",
+     "us19_wo_cm"
+    ],
+    [
+     "sum",
+     "us19_wo_cu",
+     "us19_wo_cu"
+    ],
+    [
+     "ratio",
+     "us19_wo_min",
+     "us19_wo_cm",
+     "us19_wo_cu"
+    ],
+    [
+     "scale",
+     "us19_wo_hours",
+     "us19_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH19_wo_cm",
+     "OH19_wo_cm"
+    ],
+    [
+     "sum",
+     "OH19_wo_cu",
+     "OH19_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH19_wo_min",
+     "OH19_wo_cm",
+     "OH19_wo_cu"
+    ],
+    [
+     "scale",
+     "OH19_wo_hours",
+     "OH19_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us20_wo_cm",
+     "us20_wo_cm"
+    ],
+    [
+     "sum",
+     "us20_wo_cu",
+     "us20_wo_cu"
+    ],
+    [
+     "ratio",
+     "us20_wo_min",
+     "us20_wo_cm",
+     "us20_wo_cu"
+    ],
+    [
+     "scale",
+     "us20_wo_hours",
+     "us20_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH20_wo_cm",
+     "OH20_wo_cm"
+    ],
+    [
+     "sum",
+     "OH20_wo_cu",
+     "OH20_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH20_wo_min",
+     "OH20_wo_cm",
+     "OH20_wo_cu"
+    ],
+    [
+     "scale",
+     "OH20_wo_hours",
+     "OH20_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us21_wo_cm",
+     "us21_wo_cm"
+    ],
+    [
+     "sum",
+     "us21_wo_cu",
+     "us21_wo_cu"
+    ],
+    [
+     "ratio",
+     "us21_wo_min",
+     "us21_wo_cm",
+     "us21_wo_cu"
+    ],
+    [
+     "scale",
+     "us21_wo_hours",
+     "us21_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH21_wo_cm",
+     "OH21_wo_cm"
+    ],
+    [
+     "sum",
+     "OH21_wo_cu",
+     "OH21_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH21_wo_min",
+     "OH21_wo_cm",
+     "OH21_wo_cu"
+    ],
+    [
+     "scale",
+     "OH21_wo_hours",
+     "OH21_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us22_wo_cm",
+     "us22_wo_cm"
+    ],
+    [
+     "sum",
+     "us22_wo_cu",
+     "us22_wo_cu"
+    ],
+    [
+     "ratio",
+     "us22_wo_min",
+     "us22_wo_cm",
+     "us22_wo_cu"
+    ],
+    [
+     "scale",
+     "us22_wo_hours",
+     "us22_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH22_wo_cm",
+     "OH22_wo_cm"
+    ],
+    [
+     "sum",
+     "OH22_wo_cu",
+     "OH22_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH22_wo_min",
+     "OH22_wo_cm",
+     "OH22_wo_cu"
+    ],
+    [
+     "scale",
+     "OH22_wo_hours",
+     "OH22_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us23_wo_cm",
+     "us23_wo_cm"
+    ],
+    [
+     "sum",
+     "us23_wo_cu",
+     "us23_wo_cu"
+    ],
+    [
+     "ratio",
+     "us23_wo_min",
+     "us23_wo_cm",
+     "us23_wo_cu"
+    ],
+    [
+     "scale",
+     "us23_wo_hours",
+     "us23_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH23_wo_cm",
+     "OH23_wo_cm"
+    ],
+    [
+     "sum",
+     "OH23_wo_cu",
+     "OH23_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH23_wo_min",
+     "OH23_wo_cm",
+     "OH23_wo_cu"
+    ],
+    [
+     "scale",
+     "OH23_wo_hours",
+     "OH23_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us24_wo_cm",
+     "us24_wo_cm"
+    ],
+    [
+     "sum",
+     "us24_wo_cu",
+     "us24_wo_cu"
+    ],
+    [
+     "ratio",
+     "us24_wo_min",
+     "us24_wo_cm",
+     "us24_wo_cu"
+    ],
+    [
+     "scale",
+     "us24_wo_hours",
+     "us24_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH24_wo_cm",
+     "OH24_wo_cm"
+    ],
+    [
+     "sum",
+     "OH24_wo_cu",
+     "OH24_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH24_wo_min",
+     "OH24_wo_cm",
+     "OH24_wo_cu"
+    ],
+    [
+     "scale",
+     "OH24_wo_hours",
+     "OH24_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "us25_wo_cm",
+     "us25_wo_cm"
+    ],
+    [
+     "sum",
+     "us25_wo_cu",
+     "us25_wo_cu"
+    ],
+    [
+     "ratio",
+     "us25_wo_min",
+     "us25_wo_cm",
+     "us25_wo_cu"
+    ],
+    [
+     "scale",
+     "us25_wo_hours",
+     "us25_wo_min",
+     0.016666666666666666
+    ],
+    [
+     "sum",
+     "OH25_wo_cm",
+     "OH25_wo_cm"
+    ],
+    [
+     "sum",
+     "OH25_wo_cu",
+     "OH25_wo_cu"
+    ],
+    [
+     "ratio",
+     "OH25_wo_min",
+     "OH25_wo_cm",
+     "OH25_wo_cu"
+    ],
+    [
+     "scale",
+     "OH25_wo_hours",
+     "OH25_wo_min",
      0.016666666666666666
     ],
     [
@@ -3752,7 +6222,7 @@
    "tables": [
     "eia861_utility_reliability"
    ],
-   "careful": "EIA-861, reliability, 2025: SAIDI with major event days (minutes without power per customer in the year, IEEE 1366), each utility's figure weighted by its customers; only utilities that report IEEE SAIDI. Major storms are in it.",
+   "careful": "EIA-861, reliability, 2025: SAIDI with major event days (minutes without power per customer in the year, IEEE 1366), each utility's figure weighted by its customers; only utilities that report IEEE SAIDI. Major storms are in it. Also every year from 2015, with and without major event days (us<yy>_w_hours, us<yy>_wo_hours, OH<yy>_...): a utility counts in a year where it reports that figure and its customers.",
    "note": "",
    "order": [
     "WV",
@@ -5149,17 +7619,88 @@
    "id": "q117",
    "question": "What share of the world's oil does the United States produce?",
    "status": "answered",
-   "sentence": "About a fifth: from January to 2026-06 2026 the United States produced 24% of the world's oil and other liquids (24.1 million barrels a day), 2.6 times Saudi Arabia (9%) and more than Russia (10%).",
+   "sentence": "About a quarter: from January to 2026-06 the United States produced 24% of the world's oil and other liquids (24.1 million barrels a day), 2.6 times Saudi Arabia (9%) and more than Russia (10%). Crude oil alone: 17% of the world's, 13.7 million barrels a day, 1.7 times Saudi Arabia (8.1 million).",
    "figures": {
     "us": 24050.4715,
     "sa": 9429.544639656668,
     "ru": 10502.665882358619,
     "world": 100159.09591241721,
+    "us_crude": 13711.606166666666,
+    "sa_crude": 8148.333333333333,
+    "ru_crude": 9850.837492908524,
+    "world_crude": 79261.80776827068,
     "us_share": 24.012268961603464,
     "sa_share": 9.414566449264086,
     "ru_share": 10.485983111850905,
     "us_over_sa": 2.5505443177875113,
-    "months": 6
+    "months": 6,
+    "us2005": 8329.053416666668,
+    "us2006": 8313.49575,
+    "us2007": 8465.2955,
+    "us2008": 8561.615416666667,
+    "us2009": 9135.07875,
+    "us2010": 9698.19875,
+    "us2011": 10146.32775,
+    "us2012": 11141.908916666667,
+    "us2013": 12391.863916666667,
+    "us2014": 14151.891000000001,
+    "us2015": 15154.035166666667,
+    "us2016": 14849.176416666667,
+    "us2017": 15670.968083333333,
+    "us2018": 17903.4105,
+    "us2019": 19467.50575,
+    "us2020": 18614.207666666665,
+    "us2021": 19030.244166666667,
+    "us2022": 20411.705916666666,
+    "us2023": 22005.3435,
+    "us2024": 22876.06983333333,
+    "us2025": 23725.332666666665,
+    "sa2005": 10933.226,
+    "sa2006": 10775.569333333335,
+    "sa2007": 10303.246666666666,
+    "sa2008": 11427.640399999998,
+    "sa2009": 10312.868033333334,
+    "sa2010": 9748.184682166668,
+    "sa2011": 11016.667307366666,
+    "sa2012": 11491.282291033334,
+    "sa2013": 11269.0261694,
+    "sa2014": 11334.604687233334,
+    "sa2015": 11760.683820433333,
+    "sa2016": 12169.315500000002,
+    "sa2017": 12108.596366666665,
+    "sa2018": 12415.691966666665,
+    "sa2019": 11759.933466666667,
+    "sa2020": 11117.416866666666,
+    "sa2021": 10956.091504962293,
+    "sa2022": 12346.746142222924,
+    "sa2023": 11418.572773054335,
+    "sa2024": 10871.540200872083,
+    "sa2025": 11211.995985192834,
+    "ru2005": 9646.390666666666,
+    "ru2006": 9733.10125,
+    "ru2007": 10037.687083333332,
+    "ru2008": 9874.219333333333,
+    "ru2009": 10046.600166666665,
+    "ru2010": 10288.008433333333,
+    "ru2011": 10407.8822,
+    "ru2012": 10596.086466666666,
+    "ru2013": 10765.117,
+    "ru2014": 10853.319366666668,
+    "ru2015": 11033.9029,
+    "ru2016": 11245.220433333334,
+    "ru2017": 11230.126537411808,
+    "ru2018": 11383.192740377,
+    "ru2019": 11474.150192918167,
+    "ru2020": 10500.406890223649,
+    "ru2021": 10774.575388185012,
+    "ru2022": 10979.745858457476,
+    "ru2023": 10909.490369550129,
+    "ru2024": 10533.967754090148,
+    "ru2025": 10534.20098540947,
+    "us_crude_share": 17.299133785534934,
+    "sa_crude_share": 10.28027692373072,
+    "ru_crude_share": 12.4282271251097,
+    "us_over_sa_crude": 1.6827497852321538
    },
    "spec": [
     [
@@ -5181,6 +7722,26 @@
      "mean",
      "world",
      "world"
+    ],
+    [
+     "mean",
+     "us_crude",
+     "us_crude"
+    ],
+    [
+     "mean",
+     "sa_crude",
+     "sa_crude"
+    ],
+    [
+     "mean",
+     "ru_crude",
+     "ru_crude"
+    ],
+    [
+     "mean",
+     "world_crude",
+     "world_crude"
     ],
     [
      "share",
@@ -5210,6 +7771,345 @@
      "count",
      "months",
      "us"
+    ],
+    [
+     "mean",
+     "us2005",
+     "us2005"
+    ],
+    [
+     "mean",
+     "us2006",
+     "us2006"
+    ],
+    [
+     "mean",
+     "us2007",
+     "us2007"
+    ],
+    [
+     "mean",
+     "us2008",
+     "us2008"
+    ],
+    [
+     "mean",
+     "us2009",
+     "us2009"
+    ],
+    [
+     "mean",
+     "us2010",
+     "us2010"
+    ],
+    [
+     "mean",
+     "us2011",
+     "us2011"
+    ],
+    [
+     "mean",
+     "us2012",
+     "us2012"
+    ],
+    [
+     "mean",
+     "us2013",
+     "us2013"
+    ],
+    [
+     "mean",
+     "us2014",
+     "us2014"
+    ],
+    [
+     "mean",
+     "us2015",
+     "us2015"
+    ],
+    [
+     "mean",
+     "us2016",
+     "us2016"
+    ],
+    [
+     "mean",
+     "us2017",
+     "us2017"
+    ],
+    [
+     "mean",
+     "us2018",
+     "us2018"
+    ],
+    [
+     "mean",
+     "us2019",
+     "us2019"
+    ],
+    [
+     "mean",
+     "us2020",
+     "us2020"
+    ],
+    [
+     "mean",
+     "us2021",
+     "us2021"
+    ],
+    [
+     "mean",
+     "us2022",
+     "us2022"
+    ],
+    [
+     "mean",
+     "us2023",
+     "us2023"
+    ],
+    [
+     "mean",
+     "us2024",
+     "us2024"
+    ],
+    [
+     "mean",
+     "us2025",
+     "us2025"
+    ],
+    [
+     "mean",
+     "sa2005",
+     "sa2005"
+    ],
+    [
+     "mean",
+     "sa2006",
+     "sa2006"
+    ],
+    [
+     "mean",
+     "sa2007",
+     "sa2007"
+    ],
+    [
+     "mean",
+     "sa2008",
+     "sa2008"
+    ],
+    [
+     "mean",
+     "sa2009",
+     "sa2009"
+    ],
+    [
+     "mean",
+     "sa2010",
+     "sa2010"
+    ],
+    [
+     "mean",
+     "sa2011",
+     "sa2011"
+    ],
+    [
+     "mean",
+     "sa2012",
+     "sa2012"
+    ],
+    [
+     "mean",
+     "sa2013",
+     "sa2013"
+    ],
+    [
+     "mean",
+     "sa2014",
+     "sa2014"
+    ],
+    [
+     "mean",
+     "sa2015",
+     "sa2015"
+    ],
+    [
+     "mean",
+     "sa2016",
+     "sa2016"
+    ],
+    [
+     "mean",
+     "sa2017",
+     "sa2017"
+    ],
+    [
+     "mean",
+     "sa2018",
+     "sa2018"
+    ],
+    [
+     "mean",
+     "sa2019",
+     "sa2019"
+    ],
+    [
+     "mean",
+     "sa2020",
+     "sa2020"
+    ],
+    [
+     "mean",
+     "sa2021",
+     "sa2021"
+    ],
+    [
+     "mean",
+     "sa2022",
+     "sa2022"
+    ],
+    [
+     "mean",
+     "sa2023",
+     "sa2023"
+    ],
+    [
+     "mean",
+     "sa2024",
+     "sa2024"
+    ],
+    [
+     "mean",
+     "sa2025",
+     "sa2025"
+    ],
+    [
+     "mean",
+     "ru2005",
+     "ru2005"
+    ],
+    [
+     "mean",
+     "ru2006",
+     "ru2006"
+    ],
+    [
+     "mean",
+     "ru2007",
+     "ru2007"
+    ],
+    [
+     "mean",
+     "ru2008",
+     "ru2008"
+    ],
+    [
+     "mean",
+     "ru2009",
+     "ru2009"
+    ],
+    [
+     "mean",
+     "ru2010",
+     "ru2010"
+    ],
+    [
+     "mean",
+     "ru2011",
+     "ru2011"
+    ],
+    [
+     "mean",
+     "ru2012",
+     "ru2012"
+    ],
+    [
+     "mean",
+     "ru2013",
+     "ru2013"
+    ],
+    [
+     "mean",
+     "ru2014",
+     "ru2014"
+    ],
+    [
+     "mean",
+     "ru2015",
+     "ru2015"
+    ],
+    [
+     "mean",
+     "ru2016",
+     "ru2016"
+    ],
+    [
+     "mean",
+     "ru2017",
+     "ru2017"
+    ],
+    [
+     "mean",
+     "ru2018",
+     "ru2018"
+    ],
+    [
+     "mean",
+     "ru2019",
+     "ru2019"
+    ],
+    [
+     "mean",
+     "ru2020",
+     "ru2020"
+    ],
+    [
+     "mean",
+     "ru2021",
+     "ru2021"
+    ],
+    [
+     "mean",
+     "ru2022",
+     "ru2022"
+    ],
+    [
+     "mean",
+     "ru2023",
+     "ru2023"
+    ],
+    [
+     "mean",
+     "ru2024",
+     "ru2024"
+    ],
+    [
+     "mean",
+     "ru2025",
+     "ru2025"
+    ],
+    [
+     "share",
+     "us_crude_share",
+     "us_crude",
+     "world_crude"
+    ],
+    [
+     "share",
+     "sa_crude_share",
+     "sa_crude",
+     "world_crude"
+    ],
+    [
+     "share",
+     "ru_crude_share",
+     "ru_crude",
+     "world_crude"
+    ],
+    [
+     "ratio",
+     "us_over_sa_crude",
+     "us_crude",
+     "sa_crude"
     ]
    ],
    "tables": [

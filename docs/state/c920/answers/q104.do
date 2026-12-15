@@ -21,34 +21,34 @@ display "ports_pct = " %20.6f f4
 quietly summarize value if role == "p25"
 scalar f5 = r(N)
 display "places = " %20.6f f5
-* f6 = CA_25; expected 74599.0
-quietly summarize value if role == "CA_p25"
-scalar f6 = r(sum)
-display "CA_25 = " %20.6f f6
-* f7 = CA_24; expected 62740.0
-quietly summarize value if role == "CA_p24"
-scalar f7 = r(sum)
-display "CA_24 = " %20.6f f7
-* f8 = CA_added; expected 11859.0
-scalar f8 = f6-f7
-display "CA_added = " %20.6f f8
-* f9 = CA_share25_pct; expected 27.47782590759076
-scalar f9 = f6/f1*100
-display "CA_share25_pct = " %20.6f f9
-* f10 = FL_25; expected 15377.0
+* f6 = FL_25; expected 15377.0
 quietly summarize value if role == "FL_p25"
-scalar f10 = r(sum)
-display "FL_25 = " %20.6f f10
-* f11 = FL_24; expected 12822.0
+scalar f6 = r(sum)
+display "FL_25 = " %20.6f f6
+* f7 = FL_24; expected 12822.0
 quietly summarize value if role == "FL_p24"
+scalar f7 = r(sum)
+display "FL_24 = " %20.6f f7
+* f8 = FL_added; expected 2555.0
+scalar f8 = f6-f7
+display "FL_added = " %20.6f f8
+* f9 = FL_share25_pct; expected 5.663970414898633
+scalar f9 = f6/f1*100
+display "FL_share25_pct = " %20.6f f9
+* f10 = CA_25; expected 74599.0
+quietly summarize value if role == "CA_p25"
+scalar f10 = r(sum)
+display "CA_25 = " %20.6f f10
+* f11 = CA_24; expected 62740.0
+quietly summarize value if role == "CA_p24"
 scalar f11 = r(sum)
-display "FL_24 = " %20.6f f11
-* f12 = FL_added; expected 2555.0
+display "CA_24 = " %20.6f f11
+* f12 = CA_added; expected 11859.0
 scalar f12 = f10-f11
-display "FL_added = " %20.6f f12
-* f13 = FL_share25_pct; expected 5.663970414898633
+display "CA_added = " %20.6f f12
+* f13 = CA_share25_pct; expected 27.47782590759076
 scalar f13 = f10/f1*100
-display "FL_share25_pct = " %20.6f f13
+display "CA_share25_pct = " %20.6f f13
 * f14 = TX_25; expected 13539.0
 quietly summarize value if role == "TX_p25"
 scalar f14 = r(sum)

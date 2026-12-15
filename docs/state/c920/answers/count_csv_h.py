@@ -140,6 +140,28 @@ def main():
     for st in ("WV", "VA", "DC", "AZ"):
         put("q110", f"{st}_hours", cm[st] / cu[st] / 60)
 
+    # q110, every year: with and without major event days, the states and DC, and Ohio
+    for var, tag in (("ieee_saidi_with_med", "w"), ("ieee_saidi_without_med", "wo")):
+        d = {}
+        for r in rows("eia861_utility_reliability"):
+            if r["variable"] in (var, "ieee_customers") and r["value"] != "" and r["x_state"] in STATES:
+                d.setdefault((r["entity"], r["x_state"], r["ts_utc"]), {}).setdefault(r["variable"], float(r["value"]))
+        acc = {}
+        for (e, st, ts), v in d.items():
+            if var in v and v.get("ieee_customers", 0) > 0:
+                for g in ("us", "OH") if st == "OH" else ("us",):
+                    x = acc.setdefault((g, ts[2:4]), [0.0, 0.0]); x[0] += v[var] * v["ieee_customers"]; x[1] += v["ieee_customers"]
+        for (g, y2), (cm_, cu_) in acc.items():
+            put("q110", f"{g}{y2}_{tag}_hours", cm_ / cu_ / 60)
+        if tag == "wo":
+            yl = max(ts for (e, st, ts) in d)
+            sacc = {}
+            for (e, st, ts), v in d.items():
+                if ts == yl and var in v and v.get("ieee_customers", 0) > 0:
+                    x = sacc.setdefault(st, [0.0, 0.0]); x[0] += v[var] * v["ieee_customers"]; x[1] += v["ieee_customers"]
+            for st, (cm_, cu_) in sacc.items():
+                put("q110", f"{st}_wo_hours", cm_ / cu_ / 60)
+
     # q111: OE-417 reports
     n = {}
     for r in rows("doe_oe417_events"):
@@ -209,6 +231,17 @@ def main():
             ol.setdefault(r["entity"].split(":")[1], []).append(float(r["value"]))
     put("q117", "us", mean(ol["USA"])); put("q117", "us_share", mean(ol["USA"]) / mean(ol["WORL"]) * 100)
     put("q117", "sa_share", mean(ol["SAU"]) / mean(ol["WORL"]) * 100); put("q117", "ru_share", mean(ol["RUS"]) / mean(ol["WORL"]) * 100)
+    cr = {}
+    for r in rows("eia_world_oil_monthly"):
+        if r["entity"] in ("eia_intl:USA:57", "eia_intl:SAU:57", "eia_intl:WORL:57") and r["variable"] == "production" and r["ts_utc"] >= "2026-01-01":
+            cr.setdefault(r["entity"].split(":")[1], []).append(float(r["value"]))
+    ann = {}
+    for r in rows("eia_world_oil_monthly"):
+        if r["entity"] in ("eia_intl:USA:53", "eia_intl:SAU:53", "eia_intl:RUS:53") and r["variable"] == "production" and "2005" <= r["ts_utc"][:4] <= "2025":
+            ann.setdefault((r["entity"].split(":")[1], r["ts_utc"][:4]), []).append(float(r["value"]))
+    for (c_, y_), v in ann.items():
+        put("q117", {"USA": "us", "SAU": "sa", "RUS": "ru"}[c_] + y_, mean(v))
+    put("q117", "us_crude_share", mean(cr["USA"]) / mean(cr["WORL"]) * 100); put("q117", "us_over_sa_crude", mean(cr["USA"]) / mean(cr["SAU"])); put("q117", "sa_crude", mean(cr["SAU"]))
 
     # q118: STEO residential price, the latest release, monthly rows
     sp = [r for r in rows("eia_steo_forecasts") if r["entity"] == "eia_steo:ESRCU_US" and r["freq"] == "P1M"]
