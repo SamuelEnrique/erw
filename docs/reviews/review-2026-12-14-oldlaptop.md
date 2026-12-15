@@ -8,7 +8,16 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
-- **Landings go on: main holds rows C910-1 to C910-37** (chain 900's merge of 06:04 UTC). Rows C910-38 to C910-41 wait, each gated on `wip/c910-research-land-no8`.
+- **Landings go on: main holds rows C910-1 to C910-40** (chain 900's merge of 06:40 UTC). Rows C910-41 and C910-42 wait, each gated on `wip/c910-research-land-no8`.
+- **Three more of the ninth thirty answered or refused by name** (06:34 to 06:47 UTC; landing branch `6c5e3b025`, 852 passed; row C910-42).
+  - "How many months did ERCOT batteries that came online in 2024 spend in the queue?" Was: no answer ("spend" read as money). Now refused by name: the file holds none for 2024, 37 for 2025.
+  - "How much cheaper was CAISO's day-ahead power in its solar curtailment hours of 2025?" Now: USD 24.46 against 44.64 per MWh, USD 20.18 cheaper.
+  - "Which year since 2021 saw the most wind curtailment in SPP?" Now: 2024, 15,568,332 MWh (a new answer, `q_curtailment_years`).
+  - Each equals a count with the csv module alone. Of 560 stored questions only these three moved.
+- **Four more of the ninth thirty** (07:01 to 07:08 UTC; landing branch `15ffff131`, 863 passed; row C910-43).
+  - "How much of a 4-hour ERCOT battery's 2025 revenue came from energy arbitrage?" Was refused. Now: USD 87,440 per MW, USD 57,389 from energy (said as set together with ancillary services), USD 30,051 from ancillary services. "Arbitrage alone" stays refused.
+  - "MW of batteries in CAISO's balancing area at the end of 2024?" Now 11,746 MW. The US at the end of 2025 (an older question, refused though held) now 43,683 MW.
+  - An offtaker's credit rating, and a battery charging in curtailment hours: now refused by name, each saying what is held.
 - **The ninth thirty's two wrong answers mended** (06:23 UTC, `5ca25fbc7`; landing branch `a372e5492`, 836 passed; row C910-41).
   - "CAISO's largest single day of wind curtailment in 2024?" Now: 19 May 2024, 9,007 MWh (was: the year and its largest month).
   - "The highest and the lowest day-ahead hours at ERCOT North, on an average day of 2025?" Now: USD 64.98 per MWh, one hour at each end (was: four against four, USD 47.54).

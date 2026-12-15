@@ -1,0 +1,47 @@
+30 new questions against 1320 earlier
+la04 0.64 thirty_i_c910.json:kd03
+   new: How many MW of battery storage were operating in SPP's balancing area at the end of 2023?
+   old: How many MW of battery storage were operating in CAISO's balancing area at the end of 2024?
+la05 0.73 thirty_h_c910.json:jb05
+   new: During 2024, how many hours had a negative day-ahead price at CAISO's SP15 hub?
+   old: In how many hours of 2024 was CAISO's SP15 day-ahead price negative?
+la07 0.73 thirty_g_c910.json:ia03
+   new: In 2025, on how many days did CAISO curtail more than 20,000 MWh of solar?
+   old: On how many days of 2025 did CAISO curtail more than 10,000 MWh of wind and solar?
+la08 0.64 thirty_h_c910.json:jb03
+   new: What was the average real-time price at ERCOT's West hub in 2025, set against its day-ahead average?
+   old: How did the average real-time price at ERCOT's West hub compare with its day-ahead price in 2024?
+lb01 0.62 thirty_h_c910.json:jb07
+   new: What share of a 2-hour battery's modeled revenue in CAISO in 2025 came from ancillary services?
+   old: What share of a 2-hour battery's 2024 revenue in ERCOT came from ancillary services?
+lb02 0.50 sixty_c840.json:i02
+   new: What did a 4-hour battery at ERCOT's hub average earn per MW in 2023, against 2025?
+   old: What did a 2-hour battery earn per MW in ERCOT in 2025?
+lb03 0.50 thirty_i_c910.json:kb05
+   new: In which month of 2025 did a modeled 4-hour battery in CAISO earn the least per MW, and how little?
+   old: Which month of 2025 was best for a 2-hour battery's revenue in CAISO, and how much did it earn per MW?
+lb05 0.50 thirty_f_c910.json:hb02
+   new: How did ERCOT North's average day-ahead price over June to August 2025 compare with the same months of 2024?
+   old: By how much did the average day-ahead price at ERCOT's North hub change from 2024 to 2025?
+lc03 0.50 thirty_h_c910.json:jc04
+   new: Which hours of the day had the cleanest power on CAISO's grid in 2025, by average CO2 intensity?
+   old: At which hour of the day was CAISO's grid cleanest on average in 2025?
+lc04 0.54 thirty_d_c910.json:fc03
+   new: If a 50 MW load ran only from 10:00 to 16:00 in CAISO in 2025, what would it have paid for day-ahead energy against running around the clock?
+   old: What would a 50 MW load that ran only in the hours CAISO curtailed solar in 2025 have paid for day-ahead energy, against running in every hour?
+lc05 0.50 thirty_e_c910.json:gb03
+   new: What was the grid's average CO2 rate in the hours the Southwest Power Pool curtailed wind in 2024?
+   old: How many kilograms of CO2 per MWh did the Southwest Power Pool's grid carry on average in 2024?
+lc08 0.54 thirty_d_c910.json:fb05
+   new: Was ERCOT's grid cleaner or dirtier in 2025 than in 2023, by average kilograms of CO2 per MWh?
+   old: How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against CAISO's?
+ld01 0.55 sixty_c840.json:i10
+   new: How many MW of battery storage were operating across the United States at the end of 2022?
+   old: How much battery storage capacity was operating in the United States at the end of 2025?
+ld03 0.50 thirty_h_c910.json:ja03
+   new: How many MW of solar were waiting in CAISO's interconnection queue at the latest count?
+   old: How many MW of solar and how many MW of storage are active in CAISO's interconnection queue?
+ld05 0.50 thirty_c910.json:l03
+   new: How wide was the gap between the average day-ahead prices at ERCOT's Houston and West hubs in 2025?
+   old: What was the average gap between day-ahead and real-time prices at ERCOT's North hub in 2025?
+flagged at 0.5: 15

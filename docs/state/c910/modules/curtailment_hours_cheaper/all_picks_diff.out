@@ -1,0 +1,5 @@
+331c331
+< thirty_i_c910.json:kc05	none (none)	How much cheaper was CAISO's day-ahead power in the hours it curtailed solar in 2025 than in the other hours?
+---
+> thirty_i_c910.json:kc05	curtailment_hours_price_co2	How much cheaper was CAISO's day-ahead power in the hours it curtailed solar in 2025 than in the other hours?
+questions read: 560
