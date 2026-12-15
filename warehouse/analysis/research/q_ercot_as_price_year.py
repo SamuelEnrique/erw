@@ -356,3 +356,85 @@ def card(rows, meta, n):      # noqa: F811
     out["callouts"] = [callout(meta["name"] + ", day-ahead", f"{mon} {ya}", f"USD {fmt(n['mean_a'], 2)}", f"{mon} {yb}", f"USD {fmt(n['mean_b'], 2)}",
                                "per MW per hour")]
     return out
+
+
+# chain 910 (session 23144, the fourteenth thirty's pa02, a battery operator's "From June to August 2025, what did ERCOT's contingency reserve
+# service (ECRS) clear at on average, per MW per hour?", refused as two different months). A span of whole months named ("June to August
+# 2025", "December 2024 to February 2025", research_common.month_span) is read as one month is: against the same months a year before, each
+# span only with every one of its days held and 99 percent of its hours, its figure the plain mean of its daily means
+from research_common import MONTH_NAMES as _MN_144, month_span as _month_span_144      # noqa: E402
+
+_compute_144 = compute
+_card_144 = card
+
+
+def _span_words_144(months):
+    a, b = months[0], months[-1]
+    t = lambda ym: _MN_144[int(ym[5:7]) - 1].title()      # noqa: E731
+    return f"{t(a)} to {t(b)} {b[:4]}" if a[:4] == b[:4] else f"{t(a)} {a[:4]} to {t(b)} {b[:4]}"
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    span = _month_span_144(question)
+    if span is None:
+        return _compute_144(in_dir, question)
+    months = span[2]
+    before = [f"{int(m[:4]) - 1}{m[4:]}" for m in months]
+    code, _ = read_question(re.sub(r"\b(?:19|20)\d\d\b", " ", question))
+    name = PRODUCTS[code][0]
+    d = read_table("ercot_as_prices_daily", in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
+                   keep=lambda c: (c["entity"] == f"ercot:{code}") & c["variable"].isin(["mcpc_dam_mean", "mcpc_dam_hours", "mcpc_dam_hours_in_day"]))
+    if d.empty:
+        raise NoData(f"no rows of {name} in ercot_as_prices_daily")
+    if d.duplicated(["variable", "ts_utc"]).any():
+        raise NoData("the table holds more than one row for a day and a statistic; it is not read")
+    by = {}
+    for _, r in d.iterrows():
+        by.setdefault(r["ts_utc"][:10], {})[r["variable"]] = (float(r["value"]), r["retrieved_at"])
+    yb = int(months[-1][:4])
+    rows = []
+    for ms, y in ((months, yb), (before, yb - 1)):
+        lab = _span_words_144(ms)
+        days = [x for m in ms for x in days_of(int(m[:4])) if x[:7] == m]
+        gone = [x for x in days if "mcpc_dam_mean" not in by.get(x, {})]
+        if gone:
+            raise NoData(f"{name} is not held for every day of {lab}: {len(days) - len(gone)} of its {len(days)} days are held"
+                         + (f", lacking {spans(gone)}" if len(gone) < len(days) and len({g[:4] for g in gone}) == 1 else ""))
+        part = []
+        for x in days:
+            b = by[x]
+            if "mcpc_dam_hours" not in b or "mcpc_dam_hours_in_day" not in b:
+                raise NoData(f"the count of hours of {name} on {x} is not held, so the day cannot be shown whole")
+            part.append({"year": y, "month": x[:7], "day": x, "product": code, "mcpc_dam_mean": b["mcpc_dam_mean"][0],
+                         "hours": int(b["mcpc_dam_hours"][0]), "hours_in_day": int(b["mcpc_dam_hours_in_day"][0]), "table": TABLES[0],
+                         "read": max(v[1] for v in b.values())})
+        got, has = sum(r["hours"] for r in part), sum(r["hours_in_day"] for r in part)
+        if got < 0.99 * has:
+            raise NoData(f"the table holds {got:,} of the {has:,} hours of {name} in {lab}, under 99 percent")
+        rows += part
+    rows.sort(key=lambda r: r["day"])
+    short = [r["day"] for r in rows if r["hours"] < r["hours_in_day"]]
+    la, lb = _span_words_144(before), _span_words_144(months)
+    return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "name": name, "short": short, "alone": None, "span": (la, lb),
+                  "kind": "a span of months was named: it is read against the same months a year before",
+                  "asks": f"What did {name} clear at on average in ERCOT's day-ahead market over {lb}, against {la}?"}
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_144(rows, meta, n)
+    if not meta.get("span") or "year_a" not in n:
+        return out
+    la, lb = meta["span"]
+    ya, yb = n["year_a"], n["year_b"]
+    out["title"] = "AN ERCOT RESERVE PRICE, A SPAN OF MONTHS AGAINST THE SAME MONTHS A YEAR BEFORE"
+    out["subtitle"] = out["subtitle"].replace(f"per MW per hour in {yb} against USD {fmt(n['mean_a'], 2)} in {ya}",
+                                              f"per MW per hour over {lb} against USD {fmt(n['mean_a'], 2)} over {la}", 1)
+    out["why"] = (out["why"].replace("Each year's figure is the plain mean of its daily means, every day of the year held",
+                                     "Each span's figure is the plain mean of its daily means, every day of its months held")
+                  .replace(f"hours in {ya},", f"hours in {la},", 1).replace(f"hours in {yb}, each", f"hours in {lb}, each", 1)
+                  .replace("It differs from the mean of every hour only through the two clock-change days of 23 and 25 hours.",
+                           "It differs from the mean of every hour only on a clock-change day of 23 or 25 hours, where the span holds one."))
+    out["chart"]["x"] = [la, lb]
+    out["chart"]["x_label"] = f"Months, ERCOT day-ahead market, {meta['name']}"
+    out["callouts"] = [callout(meta["name"] + ", day-ahead", la, f"USD {fmt(n['mean_a'], 2)}", lb, f"USD {fmt(n['mean_b'], 2)}", "per MW per hour")]
+    return out
