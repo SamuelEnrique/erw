@@ -204,6 +204,13 @@ worktree `erw-w2-c906`.
 - 00:04 On C906-2's head (`fad08e4c2`, C906-1 inside it): the nine repository test modules that touch the private
   package or its documents (177, 181, 233, 24003, 5162, 5170, 5173, 72, 90), 179 tests OK. The whole suite again,
   from 00:04, since its last run predates the two seal mends.
+- 00:25 The whole suite on `fad08e4c2` (C906-2 with both seal mends): 18 failing of 13371. Seventeen are this
+  folder's site setup, as on main. The eighteenth, `test_session408` (`/digest/[date]`), fails on main itself since
+  00:00 UTC: the newest Digest (12 November) left `check-values.mjs`'s 33-day window, so the route has no address.
+  Chain 910 found it at 00:08 and mends the test (C910-F10, `ddd464098` on `wip/c910-research-land-no8`). Until
+  that lands, every gate on main fails it.
+- 00:28 The method note's table of tests names the network-path test (`0e5bd3753` on C906-1, merged into C906-2
+  as `11888dd7b`; its readers OK). Rows C906-1 and C906-2 name those heads and the suite's result.
 
 ## To finish
 

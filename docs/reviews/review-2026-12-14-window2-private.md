@@ -3,7 +3,7 @@
 Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called). One line a step:
 `docs/state/progress_c906.md`. This window lands nothing; its rows are for chain 900.
 
-## Where it stands (00:02 UTC, 15 December)
+## Where it stands (00:28 UTC, 15 December)
 
 - **Part A, the gate's Linux find: closed, waiting on chain 900's gate.** Row C906-1, branch
   `wip/c906-private-ready` (main, plus the private path, plus the mend). It replaces C915-1.
@@ -75,6 +75,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0 (no model API called)
   - Python 3.12: 444 passed; 3.14: 456 passed.
   - The whole suite, on the branch merged with main: 17 failures. Main itself fails the same 17 in this folder
     (its site setup), so they are not the branch's.
+  - Again after the two seal mends: 18 failures. The 18th fails on main itself since midnight (a Digest page test
+    whose 33-day window ran out); chain 910 has its mend.
 - **On the real tables** (a made-up load and contract, so no figure is written):
   - every step exits 0;
   - the replication matched 4085 of 4085 figures;
