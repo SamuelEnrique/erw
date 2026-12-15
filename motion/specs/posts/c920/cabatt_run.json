@@ -752,7 +752,7 @@
     198,
     198
    ],
-   "nameV": 185
+   "nameI": 120
   },
   {
    "name": "2025",
@@ -1106,7 +1106,7 @@
     130,
     130
    ],
-   "nameV": 160
+   "nameI": 243
   }
  ],
  "ticker": {
@@ -1114,7 +1114,7 @@
   "decimals": 0,
   "suffix": "",
   "series": 0,
-  "words": "days batteries beat gas plants from\n7 to 8 pm in California, by"
+  "words": "days batteries gave more power than gas\nplants, 7 to 8 pm, California, by"
  },
  "shapes": {
   "ig": {

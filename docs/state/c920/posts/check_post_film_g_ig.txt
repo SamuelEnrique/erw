@@ -19,7 +19,7 @@ PASS since20_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 16%  front load 24%
      ##.#########
      ##.##...##..
      ##########..
-PASS since20_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 11%
+PASS since20_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 20%
      empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 25% empty
      ####........
      ############
@@ -40,28 +40,28 @@ PASS since20_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 11
      ############
      ############
      ###########.
-PASS cabatt_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 23%  front load 11%
-     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 28% empty
+PASS cabatt_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 25%  front load 11%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 29% empty
      ####........
      ###########.
      ###########.
      ###########.
-     ...##.###...
-     ##########..
+     ...##....#..
+     ###########.
      ########....
-     ..######....
-     .##.##..####
+     ...#####....
+     ....##..####
      ......######
-     ###..#######
+     ##...#######
      .....#######
-     ###.########
+     ############
      ...#########
      ############
      ############
      .###########
      ############
      ###########.
-PASS cabatt_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 22%
+PASS cabatt_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 12%
      empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 30% empty
      ####........
      ##########..
@@ -91,26 +91,26 @@ PASS tx80_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 25%  front load 6%
      #########...
      ##########..
      .####.....##
-     ###.....####
+     ##......####
      ..####.#####
      ..##########
      ###...######
      ......######
      .....#######
-     ##...#######
+     ##..########
      ##..########
      ...#########
      ..##########
      ############
      ##########..
 PASS tx80_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 6%
-     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 29% empty
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 25% empty
      ####........
      ###########.
      ###########.
      ######......
      ####.######.
-     ###..##.....
+     ###..###....
      ###.......#.
      ......######
      .###########

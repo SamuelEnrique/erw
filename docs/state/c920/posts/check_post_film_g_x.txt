@@ -11,7 +11,7 @@ PASS since20_map_x.mp4  idle 1.0 s  final hold 1.5 s  empty 17%  front load 24%
      ##.#########
      ##.##...##..
      ###########.
-PASS since20_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 16%  front load 11%
+PASS since20_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 16%  front load 20%
      ####........
      ###########.
      ###########.
@@ -24,20 +24,20 @@ PASS since20_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 16%  front load 11%
      ############
      ############
      ###########.
-PASS cabatt_run_x.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 12%
+PASS cabatt_run_x.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 13%
      ####........
      ###########.
      ###########.
-     #########...
-     #######.....
-     .##.....####
-     ###..#######
-     ###.########
+     ##########..
+     ########....
+     ........####
+     ##...#######
+     ##.#########
      ############
      .###########
      ############
      ############
-PASS cabatt_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 22%
+PASS cabatt_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 12%
      ####........
      ############
      ###########.
@@ -56,19 +56,19 @@ PASS tx80_run_x.mp4  idle 1.0 s  final hold 1.5 s  empty 24%  front load 8%
      ############
      #########...
      #####.......
-     ###....#####
+     ##.....#####
      ###...######
-     .#...#######
+     .#..########
      ##..########
      ..##########
      ############
      ###########.
-PASS tx80_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 17%  front load 6%
+PASS tx80_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 16%  front load 6%
      ####........
      ###########.
      ###########.
      ###########.
-     ######......
+     #######.....
      .###########
      .###########
      .###########

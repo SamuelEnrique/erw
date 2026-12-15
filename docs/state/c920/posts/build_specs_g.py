@@ -115,7 +115,7 @@ def since_2020():
                       "name": f"{GRID[st][2] if st != 'US' else 'United States'}, 2025"})
     put({"id": "since20_bars", "kind": "bars",
          "title": f"Since 2020 the household price of electricity rose {pct['IA']:.0f}% in Iowa and {pct['DC']:.0f}% in Washington DC",
-         "titleLines": 3, "source": src, "rows": rows_, "yMax": 25, "lead": 1,
+         "titleLines": 3, "source": src, "rows": rows_, "yMax": 25, "lead": 2,
          "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "cents a kWh households paid,\nbefore inflation,"},
          "tickerIn": True, "shapes": {"ig": dict(REELS["ig"], titleLines=4, tickerIn=True)},
@@ -181,9 +181,9 @@ def ca_batteries():
          "xTicks": [{"i": i, "label": MON[int(m[:2]) - 1]} for i, m in enumerate(mds) if m[3:5] == "01" and int(m[:2]) % 2 == 1],
          "runYMin": 0, "yMax": 230,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 50, "label": "50"}, {"v": 100, "label": "100 days"}, {"v": 150, "label": "150"}],
-         "series": [{"name": "2026", "tone": "cardinal", "values": c26, "nameV": 185},
-                    {"name": "2025", "tone": "mark", "values": c25, "nameV": 160}],
-         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "days batteries beat gas plants from\n7 to 8 pm in California, by"},
+         "series": [{"name": "2026", "tone": "cardinal", "values": c26, "nameI": mds.index("05-01")},
+                    {"name": "2025", "tone": "mark", "values": c25, "nameI": mds.index("09-01")}],
+         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "days batteries gave more power than gas\nplants, 7 to 8 pm, California, by"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.2, endWords=["average, 7 to 8 pm, 2026:", f"batteries {mean('bat26'):.1f} GW", f"gas plants {mean('gas26'):.1f} GW"],
                                endAt={"px": 0.64, "py": 0.0})},
          "facts": {"question": "q96"}})
@@ -193,7 +193,7 @@ def ca_batteries():
              {"label": "Batteries 2026", "value": round(mean("bat26"), 4), "display": f"{mean('bat26'):.1f}", "tone": "cardinal", "tick": True, "name": "batteries, 2026"}]
     put({"id": "cabatt_bars", "kind": "bars",
          "title": "From 7 to 8 pm, California's batteries now give more power than its gas plants on an average day",
-         "titleLines": 3, "source": src, "rows": rows_, "yMax": 9.4,
+         "titleLines": 3, "source": src, "rows": rows_, "yMax": 9.4, "lead": 1,
          "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "average power from 7 to 8 pm,\n1 January to 13 December,"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
@@ -228,7 +228,7 @@ def texas_80():
          "xTicks": [{"i": i, "label": MON[int(m[:2]) - 1]} for i, m in enumerate(mds) if m[3:5] == "01"],
          "runYMin": 0, "yMax": 700,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 200, "label": "200"}, {"v": 400, "label": "400 hours"}, {"v": 600, "label": "600"}],
-         "series": [{"name": "2026", "tone": "cardinal", "values": h26, "nameV": 600},
+         "series": [{"name": "2026", "tone": "cardinal", "values": h26, "nameI": mds.index("08-01")},
                     {"name": "2025", "tone": "mark", "values": h25, "nameI": mds.index("10-01")}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "hours ERCOT's demand was above\n80 GW, by"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.2, yMax=660, endWords=[f"busiest hour: {f['max26_mw'] / 1000:.1f} GW,", "22 July, 5 pm Central"], endAt={"px": 0.5, "py": 0.2})},
@@ -239,7 +239,7 @@ def texas_80():
          "title": f"Texas's busiest hour this year, {yr['2026']:.1f} GW, was {yr['2026'] - max(v for k, v in yr.items() if k != '2026'):.1f} GW above any year's since 2019",
          "titleLines": 3, "source": src, "rows": rows_, "yMax": 100, "lead": 1,
          "yTicks": [{"v": 0, "label": "0"}],
-         "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "ERCOT's busiest hour of the year,"},
+         "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "ERCOT's demand in the busiest hour\nof the year,"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
          "facts": {"question": "q84", "yearly_max_gw": yr}})
 
