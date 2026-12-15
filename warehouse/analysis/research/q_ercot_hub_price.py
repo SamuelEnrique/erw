@@ -976,3 +976,74 @@ PY = PY + '''if "day_swing" in d.columns:      # session 23141: the days whose s
         print("%s_swing_widest_usd=%.4f" % (tag, s.max()))
         print("%s_swing_mean_usd=%.4f" % (tag, s.mean()))
 '''
+
+
+# chain 910 (session 23143, the fourteenth thirty's pa03, a data center developer's "From 6 p.m. to 9 p.m. Central in September 2025, what did
+# real-time power average at ERCOT's South hub, and how many tons of CO2 per MWh did the grid emit on average in those hours?", given the
+# price without the CO2). When the question asks for CO2 or emissions, the grid's average CO2 rate over the same day-ahead hours is given
+# beside the price: ERCOT's balancing authority in EIA-930 (carbon_intensity_hourly, intensity_demand, kg per MWh), the rate the flat-load
+# answer reads, each hour once (the plain mean, not weighted by demand), in tonnes per MWh and kilograms. It is given when the rate is held in
+# 95 percent of the hours read (the flat-load answer's floor); under it, the count is said and no rate is given. No missing hour is filled
+from q_flat_load_dollars_tons import _rate_rows as _rate_rows_143, CI_TABLE as _CI_143, FLOOR as _FLOOR_143      # noqa: E402
+
+CO2_ASKED = re.compile(r"\bco2\b|\bco₂\b|\bemit\w*|\bemission\w*|\bemitted\b")
+COVERS = set(COVERS) | {"emission"}      # the engine's measure check: emissions asked beside the price are given (compute)
+_compute_143 = compute
+_numbers_143 = numbers
+_card_143 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_143(in_dir, question)
+    if not CO2_ASKED.search((question or "").lower()):
+        return rows, meta
+    hrs = sorted({pd.Timestamp(r["interval_start_utc"]) for r in rows if r["market"] == "day-ahead"})
+    if not hrs:
+        return rows, meta
+    z = "%Y-%m-%dT%H:%M:%SZ"
+    ci = _rate_rows_143("ERCOT", in_dir, hrs[0].strftime(z), (hrs[-1] + pd.Timedelta(hours=1)).strftime(z))
+    rate = {pd.Timestamp(t): float(v) for t, v in zip(ci["ts_utc"], ci["value"])}
+    for r in rows:
+        r["co2_kg_mwh"] = rate.get(pd.Timestamp(r["interval_start_utc"])) if r["market"] == "day-ahead" else None
+    meta["co2"] = True
+    meta["tables"] = list(meta.get("tables") or []) + [table_line(_CI_143, in_dir)]
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_143(rows)
+    if not rows or "co2_kg_mwh" not in rows[0]:
+        return out
+    d = [r for r in rows if r["market"] == "day-ahead"]
+    held = [r["co2_kg_mwh"] for r in d if r["co2_kg_mwh"] is not None]
+    out.update({"co2_hours": len(d), "co2_hours_held": len(held)})
+    if held and len(held) >= _FLOOR_143 * len(d):
+        out["co2_kg_mwh_mean"] = round(sum(held) / len(held), 6)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_143(rows, meta, n)
+    if not meta.get("co2"):
+        return out
+    h, k = n["co2_hours"], n["co2_hours_held"]
+    if "co2_kg_mwh_mean" in n:
+        kg = n["co2_kg_mwh_mean"]
+        out["subtitle"] += (f". In those hours ERCOT's grid emitted {fmt(kg / 1000, 2)} tonnes of CO2 per MWh on average ({fmt(kg, 0)} kg, the plain "
+                            f"mean of the {fmt(k, 0)} hours whose rate is held, of {fmt(h, 0)})")
+        out["why"] += (" The CO2 rate is EIA-930's CO2 of the electricity consumed over demand for ERCOT's balancing authority "
+                       "(carbon_intensity_hourly, intensity_demand), in the same day-ahead hours as the price, each hour once, not weighted by "
+                       "demand; it is the grid's average, not the marginal plant's, and a load added in those hours would not change emissions by it.")
+    else:
+        out["subtitle"] += (f". The CO2 rate is not given: ERCOT's hourly rate is held in {fmt(k, 0)} of the {fmt(h, 0)} hours read, under the 95 "
+                            "percent this answer needs, and no missing hour is filled")
+    return out
+
+
+PY = PY + '''if "co2_kg_mwh" in d.columns:      # session 23143: the grid's average CO2 rate in the same day-ahead hours
+    c = d.loc[d["market"] == "day-ahead", "co2_kg_mwh"]
+    print("co2_hours=%d" % len(c))
+    print("co2_hours_held=%d" % c.notna().sum())
+    if c.notna().sum() >= 0.95 * len(c) and c.notna().any():
+        print("co2_kg_mwh_mean=%.6f" % c.mean())
+'''
