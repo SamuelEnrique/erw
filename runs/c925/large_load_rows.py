@@ -308,7 +308,8 @@ def rows_of(rec, ops, ul, par):
             x_value_as_written=m.group(1), x_unit_as_written=unit, x_qualifier=qual,
             x_measure_words=words[0][:80], x_stage_words=stage_words, x_stage_basis=stage_basis,
             x_service_date_words=date_words, x_service_year=year, x_form=rec["form"], x_accession=rec["accession"],
-            x_period=rec.get("period", ""), x_text=kind, x_found_again="yes" if not miss else "no: " + ";".join(miss)))
+            x_period=rec.get("period", ""), x_text=kind, x_sentence_sha1=hashlib.sha1(s.encode("utf-8")).hexdigest(),
+            x_found_again="yes" if not miss else "no: " + ";".join(miss)))
     return out, skipped
 
 
@@ -358,7 +359,7 @@ def build(d):
 COLS = ["event_id", "event_date", "event_type", "parties", "entity_ids", "mw", "status", "source", "source_url", "x_parent",
         "x_parent_cik", "x_slug", "x_utility_basis", "x_state", "x_state_basis", "x_grid", "x_grid_basis", "x_value_as_written",
         "x_unit_as_written", "x_qualifier", "x_measure_words", "x_stage_words", "x_stage_basis", "x_service_date_words",
-        "x_service_year", "x_form", "x_accession", "x_period", "x_text", "x_found_again"]
+        "x_service_year", "x_form", "x_accession", "x_period", "x_text", "x_sentence_sha1", "x_found_again"]
 
 
 def main():

@@ -115,6 +115,25 @@ class TestFetch(unittest.TestCase):
         self.f.client = lambda: (_ for _ in ()).throw(AssertionError("no client from the kept text"))
         self.run_main("--from-raw")
         self.assertEqual(len(open(os.path.join(self.f.EXTRACT, "testco.jsonl"), encoding="utf-8").readlines()), 3)
+        # the reader's rows are found again in the kept text by verify_rows.py
+        rows = load("large_load_rows")
+        recs = [json.loads(x) for x in open(os.path.join(self.f.EXTRACT, "testco.jsonl"), encoding="utf-8")]
+        out = [r for rec in recs for r in rows.rows_of(rec, {}, {}, {})[0]]
+        self.assertEqual(sorted(r["x_value_as_written"] for r in out), ["12.5", "125", "2,400", "500"])
+        t = os.path.join(self.tmp, "t.csv")
+        with open(t, "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=rows.COLS, extrasaction="ignore")
+            w.writeheader()
+            w.writerows(out)
+        v = load("verify_rows")
+        old = sys.argv
+        sys.argv = ["verify_rows.py", t, "--raw", self.f.RAW]
+        try:
+            with self.assertRaises(SystemExit) as e:
+                v.main()
+        finally:
+            sys.argv = old
+        self.assertEqual(e.exception.code, 0)
 
 
 if __name__ == "__main__":
