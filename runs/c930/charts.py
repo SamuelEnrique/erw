@@ -74,7 +74,9 @@ def main():
             continue
         pts, how, src = rd.write_chart(a.out, n, e, a.in_dir, today, title=title)
         got = {str(p)[:10]: float(v) for p, v in pts}
-        miss = [(p, v) for p, v in shown if p[:10] not in got or abs(got[p[:10]] - v) > max(0.51, abs(v) * 1e-9)]
+        # a yearly series is shown by its year alone (runs/c930/packet.py): 2003 is the period 2003-01-01
+        key = lambda p: p[:10] if p[:10] in got else (f"{p}-01-01" if re.fullmatch(r"\d{4}", p) else p[:10])      # noqa: E731
+        miss = [(p, v) for p, v in shown if key(p) not in got or abs(got[key(p)] - v) > max(0.51, abs(v) * 1e-9)]
         bad += bool(miss)
         L += [f"## Trend {n}: {title}", "", f"- Series `{sid}`: {len(pts)} values, {pts[0][0]} to {pts[-1][0]}", f"- {src}",
               f"- Files: `chart_{n}.csv`, `chart_{n}.svg`; {how}",
