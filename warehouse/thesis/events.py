@@ -1542,6 +1542,31 @@ def payer_passage(text, limit=900):
     return ""
 
 
+# Chain 930 (both readers of LNG try 1 of chain 930, 4 and 4: ten company rows "Not stated", the owners of the terminals
+# never named; the store's pages named several: "Golden Pass LNG was developed by a joint venture of QatarEnergy (70%
+# ownership) and ExxonMobil (30% ownership)", "Plaquemines Expansion and its affiliate, Venture Global Plaquemines LNG",
+# "XRG, owned by the Abu Dhabi National Oil Company"; the writer saw only the cited passages). The line of an event's
+# pages that names who owns one of its parties is carried with it into the notes.
+_OWNS = re.compile(r"\b(?:(?:a |an )?(?:wholly[- ]owned |indirect |direct |majority[- ]owned )?subsidiary of|an affiliate of|its affiliates?,?|"
+                   r"(?:wholly |jointly |majority[- ]|partly )?owned by|joint venture (?:of|between|among)|parent(?: company)?,?)\s+[A-Z(]")
+
+
+def owner_passage(text, names, limit=600):
+    """Chain 930: the first line of a page or passage that names who owns one of `names` (a subsidiary of, an affiliate,
+    owned by, a joint venture of), whitespace folded, at most `limit` characters; "" when none. The line must name one
+    of the names by its first word (four letters or more)."""
+    keys = {k.split()[0] for n in names or [] for k in tb.corp_keys(n) if k and len(k.split()[0]) >= 4}
+    if not keys:
+        return ""
+    for line in re.split(r"\n+|(?<=[a-z0-9)])\.\s+(?=[A-Z])", text or ""):
+        line = re.sub(r"\s+", " ", line.replace("**", "")).strip()
+        if len(line) < 40 or not _OWNS.search(line):
+            continue
+        if any(re.search(rf"\b{re.escape(k)}\b", line, re.I) for k in keys):
+            return line[:limit]
+    return ""
+
+
 def money_event(e):
     """Chain 930: an event about money paid to a named recipient (a round, a financing, a loan, an award), by its kind or
     by an amount in its sentence."""
@@ -1570,6 +1595,8 @@ def register(r, store, today=None, pages=None):
         money = money_forms(what)
         holds = [s for s in e["sources"] if any(f in " ".join([s.get("title") or ""] + list(s.get("passages") or [])).lower() for f in money)]
         payers, payer_ids = "", []
+        owners, owner_ids = "", []
+        names_ = [p.strip() for p in str(e.get("parties") or "").split(";") if p.strip()] or [actor_of(what, e.get("parties", ""))]
         for s in e["sources"]:
             if not primary_kind(s["url"], e.get("parties", "")):      # primary by the rule as it stands today
                 continue
@@ -1597,10 +1624,18 @@ def register(r, store, today=None, pages=None):
                     if who in cited:
                         cited.remove(who)
                     cited.insert(0, who)
+                # chain 930: the line of its page that names who owns a party, read after who pays
+                owns = "" if owners else owner_passage("\n".join(list(s.get("passages") or []) + [(pages or {}).get(s["url"], "")]), names_)
+                if owns:
+                    owners, owner_ids = owns, [sid]
+                    cited = r.sources[s["url"]]["cited"]
+                    if owns in cited:
+                        cited.remove(owns)
+                    cited.insert(1 if who and cited and cited[0] == who else 0, owns)
         if ids:
             out.append({"date": e["date"], "what": what, "kind": e["kind"], "rank": int(e.get("rank") or 3),
                         "ids": list(dict.fromkeys(ids)), "actor": actor_of(what, e.get("parties", "")),
-                        "payers": payers, "payer_ids": payer_ids})
+                        "payers": payers, "payer_ids": payer_ids, "owners": owners, "owner_ids": owner_ids})
     return out
 
 
@@ -1614,6 +1649,7 @@ def notes_block(offered, store):
     # company's latest round name them where the page does
     lines = "\n".join(f"- {e['date']} | rank {e['rank']} | {e['kind']} | {e['what']} [{', '.join(e['ids'])}]"
                       + (f" Who pays, in its page's words: \"{e['payers']}\" [{', '.join(e.get('payer_ids') or [])}]" if e.get("payers") else "")
+                      + (f" Who owns, in its page's words: \"{e['owners']}\" [{', '.join(e.get('owner_ids') or [])}]" if e.get("owners") else "")
                       for e in order)
     return (f"The year's events ({len(offered)}, found by the events stage" + (f" on {', '.join(days)}" if days else "") + "). Each line was read on the "
             "primary page it cites: a company's own release, an agency's, a regulator's or a grid operator's own page, an SEC filing or the established "

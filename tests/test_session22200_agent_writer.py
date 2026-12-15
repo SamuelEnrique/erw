@@ -113,9 +113,6 @@ class WhoPays(unittest.TestCase):
         self.assertNotIn("Who pays", EV.notes_block(offered, store))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class PeakEvents(unittest.TestCase):
     """C3, LNG try 9 (review of 14 December): the Strait of Hormuz closure set the March 2026 export peak the first trend
@@ -246,3 +243,37 @@ class PolicyPick(unittest.TestCase):
         with open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8") as f:
             text = f.read()
         self.assertIn("is picked before an application, a notice", text)
+
+
+class WhoOwns(unittest.TestCase):
+    """C10, LNG try 1 of chain 930 (both readers, 4 and 4): ten company rows "Not stated" while the store's pages named
+    the owners (Golden Pass's joint venture, Southern LNG's parent, XRG's)."""
+
+    def test_the_line_that_names_who_owns_a_party(self):
+        text = ("Golden Pass LNG shipped its first cargo in April. Golden Pass LNG was developed by a joint venture of QatarEnergy "
+                "(70% ownership) and ExxonMobil (30% ownership), bearing the same name")
+        got = EV.owner_passage(text, ["Golden Pass LNG"])
+        self.assertTrue(got.startswith("Golden Pass LNG was developed by a joint venture of QatarEnergy"), got)
+        slng = "SLNG states that it is a wholly owned indirect subsidiary of Kinder Morgan, Inc. Southern LNG Company filed in 2025."
+        self.assertIn("Kinder Morgan", EV.owner_passage(slng + " Southern LNG is the applicant, a subsidiary of Kinder Morgan, Inc.", ["Southern LNG Company"]))
+
+    def test_a_line_about_another_company_or_no_owner_is_none(self):
+        self.assertEqual(EV.owner_passage("Cheniere Partners is a subsidiary of Cheniere Energy, Inc. and runs Sabine Pass.", ["Golden Pass LNG"]), "")
+        self.assertEqual(EV.owner_passage("Golden Pass LNG shipped its first cargo on 22 April 2026 from Sabine Pass, Texas.", ["Golden Pass LNG"]), "")
+
+    def test_register_carries_the_owners_to_the_notes(self):
+        url = "https://www.eia.gov/todayinenergy/detail.php?id=67564"
+        store = {"events": [{"date": "2026-04-22", "rank": 1, "kind": "construction, first operation or restart step", "parties": "Golden Pass LNG",
+                             "what": "Golden Pass LNG shipped its first cargo.",
+                             "sources": [{"url": url, "title": "Golden Pass ships first cargo", "passages": ["Golden Pass LNG shipped its first cargo"]}]}]}
+        page = "Golden Pass LNG was developed by a joint venture of QatarEnergy (70% ownership) and ExxonMobil (30% ownership), bearing the same name"
+        import datetime as dt
+        r = Stand()
+        offered = EV.register(r, store, dt.date(2026, 12, 15), pages={url: page})
+        self.assertTrue(offered[0]["owners"].startswith("Golden Pass LNG was developed by a joint venture"))
+        self.assertEqual(r.sources[url]["cited"][0], offered[0]["owners"])      # read first: a source shows three passages
+        self.assertIn("Who owns, in its page's words: \"Golden Pass LNG was developed by a joint venture of QatarEnergy", EV.notes_block(offered, store))
+
+
+if __name__ == "__main__":
+    unittest.main()
