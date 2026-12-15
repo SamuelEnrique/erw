@@ -1363,3 +1363,9 @@ PY = PY + '''if "gap_usd" in d.columns:      # session 23168: two hubs' prices, 
 # session 23168: "at least $25 above the West hub's" (or "by at least $25") is a margin between two hubs this answer now reads (engine: words)
 CONDITIONS_READ = tuple(CONDITIONS_READ) + (r"\bat least \d[\d .]*(?:usd |dollars )?(?:(?:per |a )?mwh )?(?:above|over|higher than|more than|below|under|"
                                             r"lower than|less than)\b", r"\bby at least \d")
+# chain 910 (session 23175, the sixteenth thirty's ra04, "In which month of 2025 was ERCOT's grid CO2 rate highest on average ... and what did
+# the North hub's day-ahead price average that month?", given the month of the highest price here): a month ranked by the CO2 rate is the
+# rate answer's (q_grid_co2_rate ranks the months and gives a hub's price in the month asked); this answer ranks months by price
+AVOID = tuple(AVOID) + ("co2 rate highest", "co2 rate lowest", "co2 rate was highest", "co2 rate was lowest", "carbon intensity highest",
+                        "carbon intensity lowest", "carbon intensity was highest", "carbon intensity was lowest", "cleanest month", "dirtiest month",
+                        "grid cleanest", "grid dirtiest", "grid was cleanest", "grid was dirtiest")

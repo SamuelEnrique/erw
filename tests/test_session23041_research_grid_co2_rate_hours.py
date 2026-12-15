@@ -344,11 +344,18 @@ class TheRefusals(General):
 
     def test_the_months_of_the_period_stay_refused_by_name(self):
         # the words were the flat-load answer's until session 23040 took them out of its list; this answer keeps its own
-        for question, word in ((f"In which month of {YEAR} did ERCOT's grid emit the most CO2 per MWh?", "which month"),
-                               (f"How many kilograms of CO2 per MWh did CAISO's grid emit by month in {YEAR}?", "by month"),
-                               (f"What was the cleanest month of {YEAR} on the CAISO grid, in kg of CO2 per MWh?", "cleanest month"),
-                               (f"Which hour of the day was the cleanest on CAISO's grid in each month of {YEAR}, in kg of CO2 per MWh?", "each month")):
-            self.refused(question, f"a span this answer does not read ({word})")
+        # Chain 910 (session 23175, the sixteenth thirty's ra04): the months of the period are ranked by the rate answer since then. The three
+        # questions that ask for the months alone are answered (every month level on these tables, said as such); the hours of the day in
+        # each month stay refused by name
+        for question, grid in ((f"In which month of {YEAR} did ERCOT's grid emit the most CO2 per MWh?", "ERCOT"),
+                               (f"How many kilograms of CO2 per MWh did CAISO's grid emit by month in {YEAR}?", "CAISO"),
+                               (f"What was the cleanest month of {YEAR} on the CAISO grid, in kg of CO2 per MWh?", "CAISO")):
+            card = self.ask(question)
+            self.assertEqual(card.get("id"), "grid_co2_rate", card.get("refusal"))
+            self.assertEqual(card["numbers"][f"{grid.lower()}_months_ranked"], 12, question)
+            self.assertIn("every one of the 12 months ranked averaged the same CO2 rate", card["subtitle"], question)
+        self.refused(f"Which hour of the day was the cleanest on CAISO's grid in each month of {YEAR}, in kg of CO2 per MWh?",
+                     "a span this answer does not read (each month)")
 
     def test_one_hour_of_the_year_is_refused_by_name(self):
         self.refused(f"What was the single dirtiest hour of {YEAR} on ERCOT's grid, in kg of CO2 per MWh?", "single dirtiest hour", "names no single hour")

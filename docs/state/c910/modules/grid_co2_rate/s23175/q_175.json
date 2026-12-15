@@ -1,0 +1,8 @@
+[{"key": "ra04", "question": "In which month of 2025 was ERCOT's grid CO2 rate highest on average, in kg per MWh, and what did the North hub's day-ahead price average that month?"},
+ {"key": "low", "question": "In which month of 2025 was ERCOT's grid cleanest, and what did the Houston hub's day-ahead price average in that month?"},
+ {"key": "co2only", "question": "In which month of 2025 was ERCOT's grid CO2 rate highest on average, in kg per MWh?"},
+ {"key": "clean", "question": "Which month of 2025 was CAISO's grid cleanest, in kg of CO2 per MWh?"},
+ {"key": "caisoprice", "question": "In which month of 2025 was CAISO's grid CO2 rate highest, and what was the SP15 day-ahead price that month?"},
+ {"key": "yearprice", "question": "What was ERCOT's grid CO2 rate and the North hub's day-ahead price in 2025?"},
+ {"key": "year", "question": "What was ERCOT's average grid CO2 rate in 2025, in kg per MWh?"},
+ {"key": "pricemonth", "question": "In which month of 2025 was the day-ahead price at ERCOT's North hub highest?"}]
