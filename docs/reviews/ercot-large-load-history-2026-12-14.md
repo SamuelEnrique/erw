@@ -267,6 +267,16 @@ requests with no request date are left out. Shares only where five or more are c
   2026 priorities). The deck defines a large load as generally more than 5 average megawatts a year and sets out the supply
   options put to the board for Microsoft's contract. One statement, not a series, no request date: no wait comes from it, and
   nothing goes to a table. No license verdict for Chelan PUD is on the record.
+- **PPL (Pennsylvania and Kentucky), session 21036:** its earnings releases (8-K exhibit 99.1, all 12 filed from 16 February
+  2024 to 6 November 2026, 25 requests, `runs/c900/sec_pipe/`) state a pipeline only in the last two. Pennsylvania (PPL
+  Electric Utilities): "31.8 gigawatts (GW) in advanced stages of planning in the second quarter, with over 11 GW under
+  signed electric service agreements and more than 6.5 GW under construction" (7 August 2026); "approximately 35.3 GW in
+  advanced stages of planning, including 11.4 GW under signed electric service agreements and 8.5 GW under construction"
+  (6 November 2026). Kentucky (LG&E and KU): an economic development pipeline of 13.7 GW (11.6 GW data centers, 1.3 GW under
+  signed agreements) in the second quarter and about 14.7 GW through 2032 (12.8 GW data centers, about 2.3 GW under signed
+  reimbursement agreements) in the third. The slides shown on its calls are not filed with the SEC. Two dated statements
+  for each state, no request named or dated: no wait, no table. Ameren's and Evergy's newest releases (Q3 2026) state no
+  pipeline; Evergy's names about 250 MW of incremental load from three amended service agreements.
 
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
 
@@ -460,6 +470,39 @@ words: a request with no such word may still be a data centre. Script `runs/c900
 - **El Paso Electric:** the report cites its process for loads over 20 MW. A search shows its posted queue files
   (`epe-interconnection-queue_active.pdf` and similar names under `epelectric.com/el-paso-electric/uploads/`) as
   generator queues; no list of load requests was found. Not fetched.
+
+## Exelon (PJM): the large-load pipeline as each quarter's slides state it (session 21036, 15 December)
+
+Exelon's earnings slides are filed with the SEC each quarter (Form 8-K Item 2.02, exhibit 99.2). All 12 decks filed from
+21 February 2024 to 30 October 2026 were fetched once each through the SEC connector's client (25 requests,
+`runs/c900/sec_slides.py`; robots of www.sec.gov read on 14 December; license record: public), and
+`runs/c900/sec_pipe/exelon_pipeline.py` takes each figure only by a pattern that holds its own words
+(`runs/c900/sec_pipe/exelon_pipeline.csv`, 35 rows, each with its words). "+" and "~" are the decks' own signs.
+
+| Deck filed (quarter) | Measure, as the deck names it | GW |
+|---|---|---:|
+| 21 Feb 2024 (Q4 2023) | expected data-center growth in Exelon's territory | 6+ |
+| 2 May 2024 (Q1 2024) | no figure (the deck has no GW, data-center or load-growth words) | |
+| 1 Aug 2024 (Q2 2024) | expected data-center growth; ComEd: over 30 high-density load projects in its engineering queue | 6+; over 6 |
+| 30 Oct 2024 (Q3 2024) | identified potential data-center growth | 11+ |
+| 12 Feb 2025 (Q4 2024) | anticipated large-load customer growth ("up from 6+ GW in Q4 2023") | 17+ |
+| 1 May 2025 (Q1 2025) | Q4 pipeline 17+; additional load undergoing analysis and design (12 of it ComEd phase 1 in a cluster study) | 17+; ~16 |
+| 31 Jul 2025 (Q2 2025) | Q4 pipeline 17+; additional load undergoing analysis and design (11 of it ComEd phase 1) | 17+; ~16 |
+| 4 Nov 2025 (Q3 2025) | large-load pipeline | 19+ |
+| 12 Feb 2026 (Q4 2025) | committed large-load pipeline, ~45 percent secured with Transmission Security Agreements | ~19 |
+| 6 May 2026 (Q1 2026) | committed data-center pipeline as of Q4 2025 (excludes 1 GW of other large loads) | ~18 |
+| 30 Jul 2026 (Q2 2026) | high probability load (ComEd ~9, ~40 percent with TSAs; Mid-Atlantic ~2); future pipeline (ComEd ~17, Mid-Atlantic ~8) | ~11; ~25 |
+| 30 Oct 2026 (Q3 2026) | high probability load (ComEd ~9, ~45 percent with TSAs, ~USD 1.2 billion collateral; Mid-Atlantic ~2); future pipeline (ComEd ~14, Mid-Atlantic ~9) | ~11; ~23 |
+
+- **The measure is named five ways in eleven quarters** (expected data-center growth, identified potential data-center
+  growth, anticipated large load or the large-load pipeline, committed, then high probability load beside a future
+  pipeline), so the figures are not one series: 6+ GW of expected
+  data-center growth (Q4 2023) is not the same count as ~19 GW committed (Q4 2025) or ~11 GW of high probability
+  load (Q2 2026). The last deck says Exelon's 2027 PJM load submission "reflects enhanced commitment criteria and
+  aligns with ~11 GW of high probability load". Only the two 2026 decks share one measure: high probability load
+  held at ~11 GW, and the future pipeline went from ~25 to ~23 GW (ComEd ~17 to ~14, Mid-Atlantic ~8 to ~9).
+- **What it is not:** a list of requests. No request is named or dated, so no wait comes from it; it stands beside
+  Oncor's and PG&E's queue stocks. Nothing is written to a table read by a page; the CSV stays under `runs/`.
 
 ## Ontario (Canada) by size class (session 21032)
 
