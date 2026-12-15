@@ -1,3 +1,9 @@
+aep           2025-10-29 American Electric Power Co I               28000 under agreement  [Electric Service Agreements] [by 2030] <load additions by 2030> yes
+aep           2025-10-29 American Electric Power Co I              190000 asked            [requests] [] <load requests at various stages of devel> yes
+aep           2025-10-29 American Electric Power Co I                4000 under agreement  [Electric Service Agreements] [] <GW of load additions by up> yes
+aep           2025-10-29 American Electric Power Co I               65000 asked            [requests] [by 2030] <peak system demand is expected to surge > yes
+aep           2026-02-12 American Electric Power Co I               28000 under agreement  [signed agreements] [] <load since last October> yes
+aep           2026-02-12 American Electric Power Co I               56000 under agreement  [signed agreements] [by 2030] <new load by 2030> yes
 aep           2026-07-30 AEP Texas                    TX  ERCOT     40000 asked            [prospective] [] <prospective load seeking consideration f> yes
 aep           2026-07-30 AEP Texas                    TX  ERCOT     45000 under agreement  [executed Letters of Agreement] [by 2030] <incremental load by 2030> yes
 aep           2026-07-30 AEP Texas                    TX  ERCOT     40000 asked            [prospective] [in 2026] <prospective load seeking consideration u> yes
@@ -141,6 +147,27 @@ ppl           2026-11-06 PPL Electric Utilities Corp  PA  PJM       35300 asked 
 ppl           2026-11-06 Kentucky Utilities Co        KY  LGEE      12800 asked            [opportunities] [] <at the end of the third quarter includin> yes
 ppl           2026-11-06 Kentucky Utilities Co            LGEE       2300 under agreement  [signed reimbursement agreement] [] <this load is now under signed reimbursem> yes
 ppl           2026-11-06 Kentucky Utilities Co        KY  LGEE      14700 asked            [pipeline] [through 2032] <and Kentucky Utilities' service territor> yes
+sempra        2024-05-07 Oncor Electric Delivery      TX  ERCOT     40000 asked            [potential] [] <potential load> yes
+sempra        2024-08-06 Oncor Electric Delivery      TX  ERCOT     40000 asked            [potential] [] <potential load> yes
+sempra        2025-02-25 Oncor Electric Delivery      TX  ERCOT    137000 asked            [requests] [] <customer requests including requests wit> yes
+sempra        2025-02-25 Sempra                                     18000 asked            [queue] [] <that LC&I interconnection queue> yes
+sempra        2025-05-08 Oncor Electric Delivery      TX  ERCOT    156000 asked            [queue] [] <of load from diverse industrial sectors > yes
+sempra        2025-05-08 Oncor Electric Delivery      TX  ERCOT     22000 asked            [requests] [] <load from diverse industrial sectors and> yes
+sempra        2025-08-07 Oncor Electric Delivery      TX  ERCOT    186000 asked            [requests] [] <LC&I interconnection queue had requests > yes
+sempra        2025-08-07 Oncor Electric Delivery      TX  ERCOT     19000 asked            [queue] [] <load from diverse industrial sectors dem> yes
+sempra        2025-11-05 Oncor Electric Delivery      TX  ERCOT     16000 asked            [requests] [] <load from various other industrial secto> yes
+sempra        2025-11-05 Oncor Electric Delivery      TX  ERCOT    210000 asked            [requests] [] <Those requests include approximately> yes
+sempra        2026-02-26 Oncor Electric Delivery      TX  ERCOT     18000 asked            [requests] [] <load from various other industrial secto> yes
+sempra        2026-02-26 Oncor Electric Delivery      TX  ERCOT    255000 asked            [requests] [] <Those requests include approximately> yes
+sempra        2026-05-07 Oncor Electric Delivery      TX  ERCOT    271000 asked            [requests] [] <Those requests included approximately> yes
+sempra        2026-05-07 Oncor Electric Delivery      TX  ERCOT     18000 asked            [requests] [] <load from various other industrial secto> yes
+sempra        2026-08-06 Oncor Electric Delivery      TX  ERCOT    282000 asked            [requests] [] <Those requests included approximately> yes
+sempra        2026-08-06 Oncor Electric Delivery      TX  ERCOT     16000 asked            [requests] [] <load from various other industrial secto> yes
+sempra        2026-11-05 Oncor Electric Delivery      TX  ERCOT      4000 asked            [requests] [] <crypto-mining facilities> yes
+sempra        2026-11-05 Oncor Electric Delivery      TX  ERCOT    293000 asked            [requests] [] <Those requests included approximately> yes
+sempra        2026-11-05 Oncor Electric Delivery      TX  ERCOT     19000 asked            [requests] [] <load from various other industrial secto> yes
 tep           2026-07-31 Tucson Electric Power Co     AZ  TEPC        300 asked            [potential] [] <service territory requiring potential po> yes
 tep           2026-11-03 Tucson Electric Power Co     AZ  TEPC        300 asked            [potential] [] <service territory requiring potential po> yes
-145 rows; 33 figures not taken (not load); 0 documents in the manifest
+170 rows; 33 figures not taken (not load); 0 documents in the manifest
+runs/c925/dev_rows.csv: 170 rows
+runs/c925/dev_skipped.csv: 33 figures not taken

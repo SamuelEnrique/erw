@@ -151,6 +151,8 @@ def main():
     rows += rs
     skipped += sk
     for x in rows:
+        if not x.get("x_load_kind"):  # chain 900's readers: by the measure they read
+            x["x_load_kind"] = R.load_kind("", x["x_measure_words"], x["x_measure_words"], "") + ", the reader's measure"
         if not x.get("event_id"):
             x["event_id"] = "c925:" + hashlib.sha1("|".join([x["source_url"], x["x_measure_words"], x["x_value_as_written"], x.get("x_state", ""),
                                                               x.get("x_service_date_words", "")]).encode()).hexdigest()[:16]

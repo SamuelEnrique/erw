@@ -1,4 +1,4 @@
-# Chain 925: what large_load_utility_filings read for each parent of docs/state/c925/utility_list.csv (built 2026-12-15T11:02:16Z). state: rows, none named (read, no data-center or large load with a figure), or not read.
+# Chain 925: what large_load_utility_filings read for each parent of docs/state/c925/utility_list.csv (built 2026-12-15T11:07:57Z). state: rows, none named (read, no data-center or large load with a figure), or not read.
 rank,slug,parent,cik,documents_read,documents_failed,periodic_periods_read,first_filed,last_filed,rows,rows_by_status,chain900_reader,state
 1,duke,Duke Energy Corp,1326160,0,0,,,,0,,,not read
 2,exelon,Exelon Corp,1109357,0,0,,,,29,asked 10;in study 5;under agreement 2;not stated 12,exelon_pipeline.csv,rows

@@ -152,20 +152,46 @@ def segments(s, figs, i):
     return before, after
 
 
+NONDC = re.compile(r"non-?\s?data[- ]?cent\w*|other than data|other industrial|industrial sectors|industrial (?:load|customers|growth)|"
+                   r"crypto\w*|bitcoin|mining|manufactur\w*|hydrogen|\bLNG\b|oil and gas|semiconductor|electrification", re.I)
+DC = re.compile(r"(?<!non-)(?<!non )data[- ]?cent\w*|hyperscal\w*|\bAI\b|artificial intelligence|colocation", re.I)
+
+
+def load_kind(before, after, s, ctx):
+    """Which load the figure is, by its own words: the words after it first (100 characters), then before it, then the
+    sentence. Other load is looked for before data centers, so 'non-data center customers' is not read as data centers."""
+    for side, t in (("after", after[:100]), ("before", before[-100:])):
+        if NONDC.search(t):
+            return f"not data centers (the words {side} it: {NONDC.search(t).group(0)})"
+        if DC.search(t):
+            return f"data centers (the words {side} it)"
+    if DC.search(s) or DC.search(ctx):
+        return "large load; the sentence names data centers"
+    return "large load; data centers not named in the sentence or the text read before it"
+
+
+NEG = re.compile(r"\b(?:without|absent|lacking|not (?:yet )?(?:have |under |in )?)\s*(?:any |a |an )?$", re.I)
+
+
+def negated(text, mm):
+    """'requests without signed agreements': stage words the sentence denies are not the figure's stage."""
+    return bool(NEG.search(text[max(0, mm.start() - 25):mm.start()]))
+
+
 def stage_of(before, after, s, ctx):
     """The stage words that belong to the figure: the closer of the first after it and the last before it, both inside
     its own segment (after it on a tie); else the nearest in the sentence; else the last in the sentences before it."""
-    aft = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(after)]
-    bef = [(len(before) - mm.end(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(before)]
+    aft = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(after) if not negated(after, mm)]
+    bef = [(len(before) - mm.end(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(before) if not negated(before, mm)]
     a, b = (min(aft) if aft else None), (min(bef) if bef else None)
     if a or b:
         h = a if (a and (not b or a[0] <= b[0])) else b
         return h[1], h[2], "the sentence"
-    hits = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(s)]
+    hits = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(s) if not negated(s, mm)]
     if hits:
         h = min(hits)
         return h[1], h[2], "the sentence"
-    hits = [(mm.end(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(ctx)]
+    hits = [(mm.end(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(ctx) if not negated(ctx, mm)]
     if hits:
         h = max(hits)
         return h[1], h[2], "the sentence before"
@@ -312,6 +338,7 @@ def rows_of(rec, ops, ul, par):
             x_measure_words=words[0][:80], x_stage_words=stage_words, x_stage_basis=stage_basis,
             x_service_date_words=date_words, x_service_year=year, x_form=rec["form"], x_accession=rec["accession"],
             x_period=rec.get("period", ""), x_text=kind,
+            x_load_kind=load_kind(before, after, s, ctx),
             x_whose=("another body's, by the sentence: " + OTHER.search(s).group(0)[:60]) if OTHER.search(s) else "the company's",
             x_sentence_sha1=hashlib.sha1(s.encode("utf-8")).hexdigest(),
             x_found_again="yes" if not miss else "no: " + ";".join(miss)))
@@ -364,7 +391,7 @@ def build(d):
 COLS = ["event_id", "event_date", "event_type", "parties", "entity_ids", "mw", "status", "source", "source_url", "x_parent",
         "x_parent_cik", "x_slug", "x_utility_basis", "x_state", "x_state_basis", "x_grid", "x_grid_basis", "x_value_as_written",
         "x_unit_as_written", "x_qualifier", "x_measure_words", "x_stage_words", "x_stage_basis", "x_service_date_words",
-        "x_service_year", "x_form", "x_accession", "x_period", "x_text", "x_whose", "x_sentence_sha1", "x_found_again"]
+        "x_service_year", "x_form", "x_accession", "x_period", "x_text", "x_load_kind", "x_whose", "x_sentence_sha1", "x_found_again"]
 
 
 def main():

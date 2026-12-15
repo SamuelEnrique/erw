@@ -31,5 +31,5 @@ table rows found again: no,0,x_found_again starts with no
 figures not taken,78,rows of not_taken.csv
 figures not taken: a total of two stages (the deck's),72,"by reason, the words before the colon"
 figures not taken: not MW (chain 900's reader),6,"by reason, the words before the colon"
-development sentences (chain 900's printed passages),102,lines of runs/c925/dev/*.jsonl
-development parents,10,slugs in runs/c925/dev/
+development sentences (chain 900's printed passages),116,lines of runs/c925/dev/*.jsonl
+development parents,11,slugs in runs/c925/dev/

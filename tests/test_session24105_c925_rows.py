@@ -79,6 +79,23 @@ class TestRows(unittest.TestCase):
         self.assertEqual((r["75"]["x_service_date_words"], r["1,250"]["mw"], r["1,250"]["x_service_year"]), ("beginning in late 2027", "1250", "2030"))
         self.assertEqual(r["75"]["status"], "under agreement")
 
+    def test_denied_stage_words_and_load_kind(self):
+        # Oncor's release of 20 February 2025 and of 5 November 2026 (chain 900's read, runs/c900/oncor_read.out)
+        r, _ = rows("sempra", "Oncor's large commercial and industrial (LC&I) load growth in particular has continued to accelerate, and its "
+                    "LC&I interconnection queue of customer requests, including requests without signed agreements, exceeded 137 "
+                    "gigawatts (GW) as of December 31, 2024, an approximately 250% increase over the amount of potential load in queue at the end of 2023.")
+        self.assertEqual(r["137"]["status"], "asked")
+        self.assertEqual(r["137"]["x_service_date_words"], "")
+        self.assertEqual((r["137"]["x_state"], r["137"]["x_grid"]), ("TX", "ERCOT"))
+        r, _ = rows("sempra", "Those requests included approximately 293 gigawatts from data centers and approximately 19 gigawatts of load "
+                    "from various other industrial sectors including 4 gigawatts of crypto-mining facilities.", context="In addition, Oncor's "
+                    "active transmission LC&I interconnection queue included 795 requests at the end of the third quarter of 2026.")
+        self.assertTrue(r["293"]["x_load_kind"].startswith("data centers"))
+        self.assertTrue(r["19"]["x_load_kind"].startswith("not data centers"))
+        self.assertTrue(r["4"]["x_load_kind"].startswith("not data centers"))
+        r, _ = rows("ppl", "with non-data center customers representing 18 GW of that LC&I interconnection queue.")
+        self.assertTrue(r["18"]["x_load_kind"].startswith("not data centers"))
+
     def test_another_bodys_figure_is_flagged(self):
         r, _ = rows("exelon", "PJM forecasts 32 GW of new data center load across its region by 2030.")
         self.assertTrue(r["32"]["x_whose"].startswith("another body's"))

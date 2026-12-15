@@ -18,17 +18,27 @@ SRC = os.path.join(HERE, "..", "c900", "sec_pipe")
 SLUG = {"aep": "aep", "avista": "avista", "cnp": "centerpoint", "exelon": "exelon", "fe": "firstenergy", "idacorp": "idacorp",
         "nwe": "northwestern", "ottertail": "ottertail", "pnw": "pinnacle", "ppl": "ppl", "puget": "puget", "tep": "tep", "txnm": "txnm"}
 HEAD = re.compile(r"^== (?:filed )?(\d{4}-\d{2}-\d{2}) ?(10-Q|10-K)?")
+# session 24111: chain 900's reads in runs/c900/ itself (Oncor's "== 2024-05-06 (8-K, filed 2024-05-07)", Dominion's,
+# AEP's, Southern's and Entergy's "== filed 2024-02-22 <address>")
+ROOTS = {"oncor_read.out": "sempra", "aep_read.out": "aep", "dominion_read.out": "dominion", "southern_read.out": "southern",
+         "entergy_read.out": "entergy"}
+HEAD2 = re.compile(r"^== \d{4}-\d{2}-\d{2} \((8-K|10-Q|10-K), filed (\d{4}-\d{2}-\d{2})\)")
 
 
 def main():
     out = {}
-    for p in sorted(glob.glob(os.path.join(SRC, "*.out"))):
+    files = sorted(glob.glob(os.path.join(SRC, "*.out"))) + [os.path.join(SRC, "..", n) for n in sorted(ROOTS)]
+    for p in files:
         name = os.path.basename(p)
-        slug = SLUG.get(name.split("_")[0])
+        slug = ROOTS.get(name) if os.path.dirname(os.path.abspath(p)) != os.path.abspath(SRC) else SLUG.get(name.split("_")[0])
         if not slug:
             continue
         filed = form = ""
         for ln in open(p, encoding="utf-8", errors="replace"):
+            m2 = HEAD2.match(ln)
+            if m2:
+                filed, form = m2.group(2), m2.group(1)
+                continue
             m = HEAD.match(ln)
             if m:
                 filed, form = m.group(1), m.group(2) or "8-K"

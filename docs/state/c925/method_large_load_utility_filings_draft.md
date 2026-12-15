@@ -56,7 +56,8 @@ document's sha256 is kept; its text stays on the data machine.
    engineering, evaluation, cluster), **under agreement** (signed or executed agreements, electric or energy service
    agreements, letters of agreement, transmission security agreements, development, construction or reimbursement
    agreements, contracted, committed, under construction, not yet served), **in service** (energized, in service,
-   currently served, online, operational), else **not stated**.
+   currently served, online, operational), else **not stated**. Stage words the sentence denies are not the stage
+   ("requests without signed agreements" is not under agreement).
 5. **The date stated for service.** The first phrase after the figure, inside its part, that names a year ("beginning
    in late 2027", "by 2030", "through 2032", a deck's "2031F"), in its words; a phrase that dates an event ("In 2025,
    we ...") or a report ("as of") is not taken.
@@ -64,11 +65,15 @@ document's sha256 is kept; its text stays on the data machine.
    before), else the parent. The state is one the sentence names; else the named company's one state in EIA-861; else
    the parent's, when it has one; else blank. The grid is an ISO or RTO the sentence names; else the named company's
    balancing authority in EIA-861; else the parent's, when it has one. Each says which basis it used.
-7. **Whose figure.** A sentence that gives the figure as another body's (a grid operator's or an analyst's forecast,
+7. **Which load.** `x_load_kind` says what the figure's own words call it: data centers; not data centers (other
+   industrial sectors, crypto-mining, "non-data center customers", looked for first); or large load, with whether the
+   sentence names data centers elsewhere. Oncor's queue, for one, is stated as two figures, data centers and other
+   industrial load; they are two rows and stay two.
+8. **Whose figure.** A sentence that gives the figure as another body's (a grid operator's or an analyst's forecast,
    "according to", "nationally") is flagged in `x_whose`; the row stays, and is not the company's own statement.
-8. **Found again.** Code finds the figure as written, the stage words and the date words again in the sentence's text
+9. **Found again.** Code finds the figure as written, the stage words and the date words again in the sentence's text
    (`x_found_again`).
-9. **One sentence once a filing.** A combined filing that prints a sentence once for each company it covers gives one
+10. **One sentence once a filing.** A combined filing that prints a sentence once for each company it covers gives one
    set of rows.
 
 Three parents' slides and releases were read first by chain 900, with patterns written for each: Exelon's slides,
