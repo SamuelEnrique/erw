@@ -151,6 +151,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 07:25 Part E: CenterPoint's twelve saved 10-Qs and 10-Ks read again (no request): no load queue or peak-load figure beyond Batch Zero. Next ERCOT document to look for: its Monthly Operational Overview for November 2026, expected about the middle of December (the October one was filed 17 November); not looked for yet.
 - 07:25 Window 910's notes (`21572e70d`): its full list was stopped for low memory at 07:23 and not restarted. My Research test run of landing I (07:15 to 07:19, 731 tests) may have overlapped it; at 07:25 6.4 GB were free, the data machine's run the largest python (about 300 MB). From here a landing's tests run only once each, not while window 910's list is known to run. Its notes copied to landing J (`9e3d5e7e1`).
 - 07:32 The data machine's run is in its forecast step (`dm_predict`, `warehouse/predict/run.py`, started 06:52:40; about 3 hours on 13 December), so its commit and push come after about 10:00. Landing J holds window 910's notes to `ff7d0c63a` (`84b97f68a`).
+- 07:33 `runs/c900/sec_pipe/write_internal.sh` written: the Exelon, FirstEnergy and NorthWestern tables to `warehouse/output/analysis_internal/` (exelon_large_load_pipeline, firstenergy_data_center_pipeline, northwestern_data_center_requests; internal, beside oncor_lci_queue and pge_data_center_pipeline), only through the data lock after the data machine's run. Dry run to a temporary folder: all three exit 0.
 
 ## To finish (15 December, 07:21 UTC, if this window stops)
 
@@ -174,7 +175,10 @@ each 0 differences on the 29 live pages; AVERT's two tables archived. Left, in t
    deals_106, facilities_60 and policy_60 CSVs, and `runs/c910/` facilities_wordrules.out, facilities_supplement_32.csv,
    policy_counts.out), every Research test with 15804, 78 and 103 (`RESEARCH_GENERAL=off`), `scv_freeze.py check`, the em dash
    count, before snapshot, push, watcher, after snapshot, compare.
-4. **Part E** goes on: leads in `docs/reviews/ercot-large-load-history-2026-12-14.md` ("Leads not read, and why").
+4. **The three internal tables**, after the data machine's run has released the lock, from the main checkout:
+   `.venv/Scripts/python.exe warehouse/lock.py run --task "c900 utility pipelines" -- bash runs/c900/sec_pipe/write_internal.sh`
+   (copy the script and the three readers in from `wip/c900-notes2` first if main lacks them).
+5. **Part E** goes on: leads in `docs/reviews/ercot-large-load-history-2026-12-14.md` ("Leads not read, and why").
 
 ## To finish (written 14 December; superseded by the section above)
 
