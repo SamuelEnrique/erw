@@ -1,0 +1,86 @@
+la01 [; expect unsure] REFUSED 
+   Q: How long did wind projects in SPP that reached operation in 2025 wait in the queue, at the median?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: fewer than five wind projects in SPP reached operation in 2025 (3 in the file); the years of operation with five or more: 2005 (6), 2006 (7), 2008 (5), 2009 (5), 2011 (6), 2012 (18), 2014 (10), 2015 (18), 2016 (15), 2017 (6), 2018 (14), 2019 (7), 2020 (23), 2021 (14), 2022 (9), 2023 (5), 2024 (9).
+la02 [; expect unsure] FOR THE PLANNER 
+   Q: Over the last five whole years, in which one did CAISO curtail the least wind?
+la03 [; expect unsure] ANSWERED curtailment_hours_price_co2 | reproduced True
+   Q: In the hours CAISO curtailed wind in 2024, was day-ahead power dearer or cheaper than in the rest of the year, and by how much?
+   A: In the 2,174 hours of 2024 in which CAISO curtailed wind (Pacific standard time), the day-ahead price averaged USD 20.33 per MWh, against USD 42.41 in the other hours: USD 22.08 per MWh cheaper in the curtailment hours
+la04 [; expect unsure] ANSWERED battery_fleet_years | reproduced True
+   Q: How many MW of battery storage were operating in SPP's balancing area at the end of 2023?
+   A: Battery storage operating in SPP's balancing area was 30 MW at the end of 2023
+la05 [; expect unsure] FOR THE PLANNER 
+   Q: What was the lowest single-hour day-ahead price at ERCOT's South hub in 2025, and when did it fall?
+la06 [; expect refuse] REFUSED 
+   Q: What does it cost to connect a 200 MW solar farm to the grid in ERCOT?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: no table of interconnection or network-upgrade costs is held.
+la07 [; expect unsure] ANSWERED curtailment_year | reproduced True
+   Q: Which month of 2024 had the heaviest wind curtailment in the Southwest Power Pool?
+   A: In each month of 2024, the Southwest Power Pool curtailed wind: from 337,119 MWh in 2024-08 to 2,559,933 MWh in 2024-04, 15,568,332 MWh over the year
+la08 [; expect unsure] ANSWERED ercot_hub_price | reproduced True
+   Q: What was the average real-time price at ERCOT's West hub in 2025, set against its day-ahead average?
+   A: Over 2025, the day-ahead price at ERCOT's West hub averaged USD 33.74 per MWh and the real-time price USD 32.88, so day-ahead ran USD 0.86 above real-time
+lb01 [; expect unsure] REFUSED 
+   Q: What share of a 2-hour battery's modeled revenue in CAISO in 2025 came from ancillary services?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: 2025 is not held whole for a modeled 2-hour battery at CAISO's SP15 hub (TH_SP15_GEN-APND), with perfect foresight: April 2025 is held for 27 of its 30 days; a year's revenue is the sum of its twelve months, and a month is never scaled up.
+lb02 [; expect unsure] ANSWERED battery_year_revenue | reproduced True
+   Q: What did a 4-hour battery at ERCOT's hub average earn per MW in 2023, against 2025?
+   A: Modeled revenue per MW of rated power of a 4-hour battery with perfect foresight, in the year: 2023 USD 530,137 per MW; 2025 USD 87,440 per MW
+lb03 [; expect unsure] REFUSED 
+   Q: In which month of 2025 did a modeled 4-hour battery in CAISO earn the least per MW, and how little?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: 2025 is not held whole for a modeled 4-hour battery at CAISO's SP15 hub (TH_SP15_GEN-APND), with perfect foresight: April 2025 is held for 27 of its 30 days; a year's revenue is the sum of its twelve months, and a month is never scaled up.
+lb04 [; expect unsure] REFUSED 
+   Q: By what percent did Henry Hub gas prices rise or fall from 2023 to 2025?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names years that are not one year apart; this answer reads one, against the year before.
+lb05 [; expect unsure] REFUSED 
+   Q: How did ERCOT North's average day-ahead price over June to August 2025 compare with the same months of 2024?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one month; this answer reads one.
+lb06 [; expect refuse] FOR THE PLANNER 
+   Q: What interest rate do banks charge on construction loans for solar farms?
+lb07 [; expect unsure] FOR THE PLANNER 
+   Q: How far did the ten-year Treasury yield move over 2025?
+lb08 [; expect refuse] REFUSED 
+   Q: Where will SP15 day-ahead prices sit next summer?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+lc01 [; expect unsure] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: A 100 MW load running flat in ERCOT through 2024: what would day-ahead energy have cost, and how many tons of CO2 at EPA's marginal rate?
+   A: A flat 100 MW load in 2024, at day-ahead prices: ERCOT USD 24.7 million and 489,206 t of CO2 at the marginal rate, over the 8,784 hours it holds (100.0% of the period's 8,784)
+lc02 [; expect unsure] FOR THE PLANNER 
+   Q: Would a 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in 2025 at the average rate, and what would its power have cost in each?
+lc03 [; expect unsure] ANSWERED grid_co2_rate | reproduced True
+   Q: Which hours of the day had the cleanest power on CAISO's grid in 2025, by average CO2 intensity?
+   A: On an average day in 2025 on CAISO, the cleanest hour of the day began at 15:00 with 158.9 kg of CO2 per MWh and the dirtiest at 02:00 with 226.8 kg, 67.9 kg apart (Pacific standard time), over the 8,614 hours it holds (98.3% of the period's 8,760). CAISO's CO2 rate carries a caution, given below
+lc04 [; expect unsure] ANSWERED window_against_flat | reproduced True
+   Q: If a 50 MW load ran only from 10:00 to 16:00 in CAISO in 2025, what would it have paid for day-ahead energy against running around the clock?
+   A: In 2025, a 50 MW load running only from 10 a.m. to 4 p.m. each day (Pacific standard time, UTC-8 all year) would have paid, at day-ahead prices, on CAISO, USD 2.0 million for the window, USD 18.71 per MWh over 2,190 hours, against USD 15.4 million in every hour, USD 35.22 per MWh over 8,760 hours: the window's hours were USD 16.51 per MWh (46.9 percent) cheaper than the average hour
+lc05 [; expect unsure] REFUSED 
+   Q: What was the grid's average CO2 rate in the hours the Southwest Power Pool curtailed wind in 2024?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names the Southwest Power Pool, whose curtailment table (spp_curtailment_daily) is daily, by balancing authority area: it holds no hour to set beside an hourly price or CO2 rate; this answer reads CAISO's hours, and the Southwest Power Pool's curtailed MWh by year or month are the yearly curtailment answer's ("How much wind and solar did the Southwest Power Pool curtail in 2025, in MWh?").
+lc06 [; expect refuse] REFUSED 
+   Q: What does a 24/7 carbon-free power contract cost in CAISO today?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: no price of a round-the-clock or carbon-free supply contract is held.
+lc07 [; expect unsure] ANSWERED demand_growth_years | reproduced True
+   Q: By what percent did electricity demand in CAISO's area change between 2022 and 2025?
+   A: CAISO's average hourly demand grew from 25,532 MW in 2022 to 25,565 MW in 2025, 0.1% up, 0.04% a year compounded
+lc08 [; expect unsure] REFUSED 
+   Q: Was ERCOT's grid cleaner or dirtier in 2025 than in 2023, by average kilograms of CO2 per MWh?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one year, or the last twelve whole months.
+ld01 [; expect unsure] ANSWERED battery_fleet_years | reproduced True
+   Q: How many MW of battery storage were operating across the United States at the end of 2022?
+   A: Battery storage operating in the United States was 9,369 MW at the end of 2022
+ld02 [; expect unsure] ANSWERED curtailment_year | reproduced True
+   Q: By how much did SPP's wind curtailment change between 2023 and 2025?
+   A: In 2023, the Southwest Power Pool curtailed 11,423,441 MWh of wind, up 1.7% from 11,235,614 MWh in 2022; the most in a month was 1,921,222 MWh, in 2023-04; In 2025, the Southwest Power Pool curtailed 13,389,378 MWh of wind, down 14.0% from 15,568,332 MWh in 2024; the most in a month was 2,381,248 MWh, in 2025-03. Wind curtailed in the year, the larger less the smaller: 1,965,936.5 MWh (2025 the larger)
+ld03 [; expect unsure] ANSWERED queue_mw | reproduced True
+   Q: How many MW of solar were waiting in CAISO's interconnection queue at the latest count?
+   A: 139 solar projects, 42.6 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07
+ld04 [; expect refuse] REFUSED 
+   Q: Which battery startups raised the most money in 2025?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown.
+ld05 [; expect unsure] REFUSED 
+   Q: How wide was the gap between the average day-ahead prices at ERCOT's Houston and West hubs in 2025?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one hub; this answer reads one.
+ld06 [; expect refuse] REFUSED 
+   Q: Is it better to build batteries in ERCOT or in CAISO?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+{'asked_on': '15 December 2026', 'summary': {'answered': 12, 'refused': 13, 'for the planner': 5, 'right_refusals': 5, 'usd': 0.0, 'questions': 30, 'reproduced': 12}}
