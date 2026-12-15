@@ -1,0 +1,151 @@
+# Chain 920, question q77: How many new gas plants were switched on in 2026, and how large was the largest?
+# Rows read by docs/state/c920/answers/build_f.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860:160:GT5,capacity_mw (nameplate),2025-06-01T00:00:00Z,60.5,gas25,AZ Apache Station
+eia860m_operating_generators,eia860:4014:WHT13,capacity_mw (nameplate),2025-10-01T00:00:00Z,9.8,gas25,WI Wheaton
+eia860m_operating_generators,eia860:56948:COE14,capacity_mw (nameplate),2026-06-01T00:00:00Z,49.5,gas26,AZ Coolidge Generation Station
+eia860m_operating_generators,eia860:57881:05,capacity_mw (nameplate),2025-06-01T00:00:00Z,245.7,gas25,ND Pioneer Generation Station
+eia860m_operating_generators,eia860:68741:CPP_1,capacity_mw (nameplate),2026-08-01T00:00:00Z,26.1,gas26,CO Canyon Peak Power Station
+eia860m_operating_generators,eia860:7408:86-5C,capacity_mw (nameplate),2026-08-01T00:00:00Z,2.4,gas26,UT Payson
+eia860m_operating_generators,eia860:52073:GEN-B,capacity_mw (nameplate),2025-10-01T00:00:00Z,16.4,gas25,CA UCLA So Campus Cogen Project
+eia860m_operating_generators,eia860:66335:G15,capacity_mw (nameplate),2026-04-01T00:00:00Z,18.8,gas26,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66335:G17,capacity_mw (nameplate),2026-04-01T00:00:00Z,18.8,gas26,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66918:GT11,capacity_mw (nameplate),2026-04-01T00:00:00Z,308.7,gas26,OH Trumbull Energy Center
+eia860m_operating_generators,eia860:69267:CDRV2,capacity_mw (nameplate),2026-03-01T00:00:00Z,2.5,gas26,TX Cedarvale Gas
+eia860m_operating_generators,eia860:69751:H7931,capacity_mw (nameplate),2025-01-01T00:00:00Z,0.4,gas25,TX HEB_CPS00793
+eia860m_operating_generators,eia860:7408:86-4C,capacity_mw (nameplate),2026-08-01T00:00:00Z,2.4,gas26,UT Payson
+eia860m_operating_generators,eia860:57881:33,capacity_mw (nameplate),2025-04-01T00:00:00Z,18.8,gas25,ND Pioneer Generation Station
+eia860m_operating_generators,eia860:66621:1A,capacity_mw (nameplate),2026-10-01T00:00:00Z,453.0,gas26,TX Orange County Advanced Power Station
+eia860m_operating_generators,eia860:66621:1C,capacity_mw (nameplate),2026-10-01T00:00:00Z,400.0,gas26,TX Orange County Advanced Power Station
+eia860m_operating_generators,eia860:68021:IFPP5,capacity_mw (nameplate),2026-01-01T00:00:00Z,2.5,gas26,ID IFP Peaking Plant
+eia860m_operating_generators,eia860:68386:MPP_4,capacity_mw (nameplate),2025-07-01T00:00:00Z,27.1,gas25,CO Mountain Peak Power Station
+eia860m_operating_generators,eia860:68386:MPP_6,capacity_mw (nameplate),2025-08-01T00:00:00Z,27.1,gas25,CO Mountain Peak Power Station
+eia860m_operating_generators,eia860:68741:CPP_5,capacity_mw (nameplate),2026-08-01T00:00:00Z,26.1,gas26,CO Canyon Peak Power Station
+eia860m_operating_generators,eia860:7408:86-6C,capacity_mw (nameplate),2026-08-01T00:00:00Z,2.4,gas26,UT Payson
+eia860m_operating_generators,eia860:10504:2000,capacity_mw (nameplate),2025-09-01T00:00:00Z,2.5,gas25,ID Amalgamated Sugar Twin Falls
+eia860m_operating_generators,eia860:56090:D192,capacity_mw (nameplate),2025-07-01T00:00:00Z,0.8,gas25,CA Blacksand Generating Facility
+eia860m_operating_generators,eia860:56948:COE15,capacity_mw (nameplate),2026-06-01T00:00:00Z,49.5,gas26,AZ Coolidge Generation Station
+eia860m_operating_generators,eia860:56948:COE16,capacity_mw (nameplate),2026-06-01T00:00:00Z,49.5,gas26,AZ Coolidge Generation Station
+eia860m_operating_generators,eia860:57625:BOS5,capacity_mw (nameplate),2026-08-01T00:00:00Z,1.0,gas26,"IN Bos Dairy, LLC"
+eia860m_operating_generators,eia860:57881:04,capacity_mw (nameplate),2025-08-01T00:00:00Z,245.7,gas25,ND Pioneer Generation Station
+eia860m_operating_generators,eia860:60468:GT-3,capacity_mw (nameplate),2026-05-01T00:00:00Z,47.9,gas26,TX Friendswood Energy
+eia860m_operating_generators,eia860:62622:CHPS4,capacity_mw (nameplate),2025-08-01T00:00:00Z,2.6,gas25,NJ Overlook Medical Center
+eia860m_operating_generators,eia860:66335:G1,capacity_mw (nameplate),2025-08-01T00:00:00Z,18.0,gas25,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:68021:IFPP3,capacity_mw (nameplate),2026-01-01T00:00:00Z,2.5,gas26,ID IFP Peaking Plant
+eia860m_operating_generators,eia860:68021:IFPP4,capacity_mw (nameplate),2026-01-01T00:00:00Z,2.5,gas26,ID IFP Peaking Plant
+eia860m_operating_generators,eia860:68386:MPP_5,capacity_mw (nameplate),2025-07-01T00:00:00Z,27.1,gas25,CO Mountain Peak Power Station
+eia860m_operating_generators,eia860:68741:CPP_4,capacity_mw (nameplate),2026-08-01T00:00:00Z,26.1,gas26,CO Canyon Peak Power Station
+eia860m_operating_generators,eia860:69269:PYOT3,capacity_mw (nameplate),2026-07-01T00:00:00Z,2.5,gas26,TX Pyote Gas
+eia860m_operating_generators,eia860:7408:86-8C,capacity_mw (nameplate),2026-08-01T00:00:00Z,2.4,gas26,UT Payson
+eia860m_operating_generators,eia860:3406:G30,capacity_mw (nameplate),2025-05-01T00:00:00Z,65.8,gas25,TN Johnsonville
+eia860m_operating_generators,eia860:57881:34,capacity_mw (nameplate),2025-04-01T00:00:00Z,18.8,gas25,ND Pioneer Generation Station
+eia860m_operating_generators,eia860:57881:36,capacity_mw (nameplate),2025-04-01T00:00:00Z,18.8,gas25,ND Pioneer Generation Station
+eia860m_operating_generators,eia860:60468:GT-4,capacity_mw (nameplate),2026-05-01T00:00:00Z,47.9,gas26,TX Friendswood Energy
+eia860m_operating_generators,eia860:6137:6,capacity_mw (nameplate),2025-08-01T00:00:00Z,235.5,gas25,IN A B Brown
+eia860m_operating_generators,eia860:66335:G7,capacity_mw (nameplate),2025-08-01T00:00:00Z,18.0,gas25,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66920:MPS02,capacity_mw (nameplate),2025-02-01T00:00:00Z,18.8,gas25,FL South Tampa Resilience Project
+eia860m_operating_generators,eia860:68021:IFPP6,capacity_mw (nameplate),2026-01-01T00:00:00Z,2.5,gas26,ID IFP Peaking Plant
+eia860m_operating_generators,eia860:68741:CPP_2,capacity_mw (nameplate),2026-08-01T00:00:00Z,26.1,gas26,CO Canyon Peak Power Station
+eia860m_operating_generators,eia860:69269:PYOT2,capacity_mw (nameplate),2026-07-01T00:00:00Z,2.5,gas26,TX Pyote Gas
+eia860m_operating_generators,eia860:971:14,capacity_mw (nameplate),2026-01-01T00:00:00Z,8.0,gas26,IL Waterloo
+eia860m_operating_generators,eia860:10025:49CTG,capacity_mw (nameplate),2025-04-01T00:00:00Z,42.0,gas25,"NY RED-Rochester, LLC"
+eia860m_operating_generators,eia860:377:12,capacity_mw (nameplate),2026-08-01T00:00:00Z,18.8,gas26,CA Grayson
+eia860m_operating_generators,eia860:66335:G16,capacity_mw (nameplate),2026-04-01T00:00:00Z,18.8,gas26,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:68867:EN102,capacity_mw (nameplate),2026-04-01T00:00:00Z,1.3,gas26,PR AMO Puerto Rico Manufacturing Inc.
+eia860m_operating_generators,eia860:69751:H7932,capacity_mw (nameplate),2025-01-01T00:00:00Z,0.4,gas25,TX HEB_CPS00793
+eia860m_operating_generators,eia860:160:GT6,capacity_mw (nameplate),2025-06-01T00:00:00Z,60.5,gas25,AZ Apache Station
+eia860m_operating_generators,eia860:3406:G29,capacity_mw (nameplate),2025-05-01T00:00:00Z,65.8,gas25,TN Johnsonville
+eia860m_operating_generators,eia860:66335:G13,capacity_mw (nameplate),2026-04-01T00:00:00Z,18.8,gas26,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66335:G6,capacity_mw (nameplate),2025-08-01T00:00:00Z,18.0,gas25,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66920:MPS01,capacity_mw (nameplate),2025-02-01T00:00:00Z,18.8,gas25,FL South Tampa Resilience Project
+eia860m_operating_generators,eia860:70529:G5824,capacity_mw (nameplate),2025-05-01T00:00:00Z,1.0,gas25,"PA UE-2202PA, LLC"
+eia860m_operating_generators,eia860:70530:T0044,capacity_mw (nameplate),2025-06-01T00:00:00Z,1.0,gas25,"MA UE-02601MA, LLC"
+eia860m_operating_generators,eia860:3406:G26,capacity_mw (nameplate),2025-08-01T00:00:00Z,65.8,gas25,TN Johnsonville
+eia860m_operating_generators,eia860:3406:G28,capacity_mw (nameplate),2025-05-01T00:00:00Z,65.8,gas25,TN Johnsonville
+eia860m_operating_generators,eia860:52073:GEN-A,capacity_mw (nameplate),2025-03-01T00:00:00Z,16.4,gas25,CA UCLA So Campus Cogen Project
+eia860m_operating_generators,eia860:66335:G12,capacity_mw (nameplate),2026-04-01T00:00:00Z,18.8,gas26,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66335:G19,capacity_mw (nameplate),2026-04-01T00:00:00Z,18.8,gas26,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66335:G9,capacity_mw (nameplate),2025-08-01T00:00:00Z,18.0,gas25,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66621:1B,capacity_mw (nameplate),2026-10-01T00:00:00Z,453.0,gas26,TX Orange County Advanced Power Station
+eia860m_operating_generators,eia860:66918:GT12,capacity_mw (nameplate),2026-04-01T00:00:00Z,308.7,gas26,OH Trumbull Energy Center
+eia860m_operating_generators,eia860:67500:GT6,capacity_mw (nameplate),2026-04-01T00:00:00Z,222.0,gas26,"TX Pin Oak Creek Energy Center, LLC"
+eia860m_operating_generators,eia860:68867:EN101,capacity_mw (nameplate),2026-04-01T00:00:00Z,1.3,gas26,PR AMO Puerto Rico Manufacturing Inc.
+eia860m_operating_generators,eia860:69269:PYOT4,capacity_mw (nameplate),2026-07-01T00:00:00Z,2.5,gas26,TX Pyote Gas
+eia860m_operating_generators,eia860:4014:WHT08,capacity_mw (nameplate),2026-02-01T00:00:00Z,249.1,gas26,WI Wheaton
+eia860m_operating_generators,eia860:56948:COE13,capacity_mw (nameplate),2026-06-01T00:00:00Z,49.5,gas26,AZ Coolidge Generation Station
+eia860m_operating_generators,eia860:57881:32,capacity_mw (nameplate),2025-04-01T00:00:00Z,18.8,gas25,ND Pioneer Generation Station
+eia860m_operating_generators,eia860:6137:7,capacity_mw (nameplate),2025-05-01T00:00:00Z,235.5,gas25,IN A B Brown
+eia860m_operating_generators,eia860:6481:3,capacity_mw (nameplate),2025-10-01T00:00:00Z,546.6,gas25,UT Intermountain Power Project
+eia860m_operating_generators,eia860:66058:1,capacity_mw (nameplate),2026-01-01T00:00:00Z,1.0,gas26,PR CoGen Stryker Puerto Rico
+eia860m_operating_generators,eia860:66335:G3,capacity_mw (nameplate),2025-08-01T00:00:00Z,18.0,gas25,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:67445:4,capacity_mw (nameplate),2026-04-01T00:00:00Z,2.5,gas26,UT Logan City 2
+eia860m_operating_generators,eia860:67500:GT5,capacity_mw (nameplate),2026-04-01T00:00:00Z,222.0,gas26,"TX Pin Oak Creek Energy Center, LLC"
+eia860m_operating_generators,eia860:68021:IFPP1,capacity_mw (nameplate),2026-01-01T00:00:00Z,2.5,gas26,ID IFP Peaking Plant
+eia860m_operating_generators,eia860:56090:D191,capacity_mw (nameplate),2025-07-01T00:00:00Z,0.8,gas25,CA Blacksand Generating Facility
+eia860m_operating_generators,eia860:60468:GT-2,capacity_mw (nameplate),2026-05-01T00:00:00Z,47.9,gas26,TX Friendswood Energy
+eia860m_operating_generators,eia860:66601:GT61,capacity_mw (nameplate),2026-05-01T00:00:00Z,188.7,gas26,TX NRG THW GT Electric Generating Station
+eia860m_operating_generators,eia860:67445:2,capacity_mw (nameplate),2026-04-01T00:00:00Z,2.5,gas26,UT Logan City 2
+eia860m_operating_generators,eia860:67445:3,capacity_mw (nameplate),2026-04-01T00:00:00Z,2.5,gas26,UT Logan City 2
+eia860m_operating_generators,eia860:68021:IFPP2,capacity_mw (nameplate),2026-01-01T00:00:00Z,2.5,gas26,ID IFP Peaking Plant
+eia860m_operating_generators,eia860:69269:PYOT1,capacity_mw (nameplate),2026-07-01T00:00:00Z,2.5,gas26,TX Pyote Gas
+eia860m_operating_generators,eia860:69751:H7933,capacity_mw (nameplate),2025-01-01T00:00:00Z,0.4,gas25,TX HEB_CPS00793
+eia860m_operating_generators,eia860:7408:86-7C,capacity_mw (nameplate),2026-08-01T00:00:00Z,2.4,gas26,UT Payson
+eia860m_operating_generators,eia860:165:4,capacity_mw (nameplate),2026-09-01T00:00:00Z,594.0,gas26,OK GREC
+eia860m_operating_generators,eia860:377:13,capacity_mw (nameplate),2026-08-01T00:00:00Z,18.8,gas26,CA Grayson
+eia860m_operating_generators,eia860:4014:WHT09,capacity_mw (nameplate),2025-10-01T00:00:00Z,9.8,gas25,WI Wheaton
+eia860m_operating_generators,eia860:57881:35,capacity_mw (nameplate),2025-04-01T00:00:00Z,18.8,gas25,ND Pioneer Generation Station
+eia860m_operating_generators,eia860:66058:2,capacity_mw (nameplate),2026-01-01T00:00:00Z,1.0,gas26,PR CoGen Stryker Puerto Rico
+eia860m_operating_generators,eia860:66601:GT62,capacity_mw (nameplate),2026-05-01T00:00:00Z,188.7,gas26,TX NRG THW GT Electric Generating Station
+eia860m_operating_generators,eia860:68386:MPP_2,capacity_mw (nameplate),2025-06-01T00:00:00Z,27.1,gas25,CO Mountain Peak Power Station
+eia860m_operating_generators,eia860:3406:G24,capacity_mw (nameplate),2025-05-01T00:00:00Z,65.8,gas25,TN Johnsonville
+eia860m_operating_generators,eia860:63628:1,capacity_mw (nameplate),2026-03-01T00:00:00Z,48.1,gas26,OK Tinker
+eia860m_operating_generators,eia860:66335:G10,capacity_mw (nameplate),2025-08-01T00:00:00Z,18.0,gas25,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66335:G18,capacity_mw (nameplate),2026-04-01T00:00:00Z,18.8,gas26,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66335:G8,capacity_mw (nameplate),2025-08-01T00:00:00Z,18.0,gas25,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:67445:1,capacity_mw (nameplate),2026-04-01T00:00:00Z,2.5,gas26,UT Logan City 2
+eia860m_operating_generators,eia860:676:IC3,capacity_mw (nameplate),2025-01-01T00:00:00Z,20.0,gas25,FL C D McIntosh Jr
+eia860m_operating_generators,eia860:69267:CDRV4,capacity_mw (nameplate),2026-03-01T00:00:00Z,2.5,gas26,TX Cedarvale Gas
+eia860m_operating_generators,eia860:4014:WHT12,capacity_mw (nameplate),2025-10-01T00:00:00Z,9.8,gas25,WI Wheaton
+eia860m_operating_generators,eia860:52148:GEN10,capacity_mw (nameplate),2025-05-01T00:00:00Z,2.0,gas25,VA Elkton
+eia860m_operating_generators,eia860:56948:COE17,capacity_mw (nameplate),2026-06-01T00:00:00Z,49.5,gas26,AZ Coolidge Generation Station
+eia860m_operating_generators,eia860:56948:COE18,capacity_mw (nameplate),2026-06-01T00:00:00Z,49.5,gas26,AZ Coolidge Generation Station
+eia860m_operating_generators,eia860:57881:31,capacity_mw (nameplate),2025-04-01T00:00:00Z,18.8,gas25,ND Pioneer Generation Station
+eia860m_operating_generators,eia860:63628:2,capacity_mw (nameplate),2026-03-01T00:00:00Z,48.1,gas26,OK Tinker
+eia860m_operating_generators,eia860:676:IC4,capacity_mw (nameplate),2025-01-01T00:00:00Z,20.0,gas25,FL C D McIntosh Jr
+eia860m_operating_generators,eia860:69725:4W,capacity_mw (nameplate),2025-08-01T00:00:00Z,0.8,gas25,MN Warroad Factory
+eia860m_operating_generators,eia860:201:3,capacity_mw (nameplate),2026-05-01T00:00:00Z,71.2,gas26,AR Thomas Fitzhugh
+eia860m_operating_generators,eia860:3406:G23,capacity_mw (nameplate),2025-05-01T00:00:00Z,65.8,gas25,TN Johnsonville
+eia860m_operating_generators,eia860:64547:1,capacity_mw (nameplate),2025-06-01T00:00:00Z,264.0,gas25,NE Turtle Creek
+eia860m_operating_generators,eia860:64547:2,capacity_mw (nameplate),2025-06-01T00:00:00Z,264.0,gas25,NE Turtle Creek
+eia860m_operating_generators,eia860:66335:G14,capacity_mw (nameplate),2026-04-01T00:00:00Z,18.8,gas26,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66335:G4,capacity_mw (nameplate),2025-08-01T00:00:00Z,18.0,gas25,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:676:IC5,capacity_mw (nameplate),2025-01-01T00:00:00Z,20.0,gas25,FL C D McIntosh Jr
+eia860m_operating_generators,eia860:68386:MPP_3,capacity_mw (nameplate),2025-06-01T00:00:00Z,27.1,gas25,CO Mountain Peak Power Station
+eia860m_operating_generators,eia860:68741:CPP_3,capacity_mw (nameplate),2026-08-01T00:00:00Z,26.1,gas26,CO Canyon Peak Power Station
+eia860m_operating_generators,eia860:3406:G27,capacity_mw (nameplate),2025-05-01T00:00:00Z,65.8,gas25,TN Johnsonville
+eia860m_operating_generators,eia860:4014:WHT10,capacity_mw (nameplate),2025-10-01T00:00:00Z,9.8,gas25,WI Wheaton
+eia860m_operating_generators,eia860:4014:WHT11,capacity_mw (nameplate),2025-10-01T00:00:00Z,9.8,gas25,WI Wheaton
+eia860m_operating_generators,eia860:66335:G11,capacity_mw (nameplate),2026-04-01T00:00:00Z,18.8,gas26,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66335:G20,capacity_mw (nameplate),2026-04-01T00:00:00Z,18.8,gas26,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66335:G5,capacity_mw (nameplate),2025-08-01T00:00:00Z,18.0,gas25,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:66918:STG,capacity_mw (nameplate),2026-04-01T00:00:00Z,360.0,gas26,OH Trumbull Energy Center
+eia860m_operating_generators,eia860:68021:IFPP7,capacity_mw (nameplate),2026-01-01T00:00:00Z,2.5,gas26,ID IFP Peaking Plant
+eia860m_operating_generators,eia860:68386:MPP_1,capacity_mw (nameplate),2025-06-01T00:00:00Z,27.1,gas25,CO Mountain Peak Power Station
+eia860m_operating_generators,eia860:69267:CDRV3,capacity_mw (nameplate),2026-03-01T00:00:00Z,2.5,gas26,TX Cedarvale Gas
+eia860m_operating_generators,eia860:70529:G5825,capacity_mw (nameplate),2025-05-01T00:00:00Z,0.5,gas25,"PA UE-2202PA, LLC"
+eia860m_operating_generators,eia860:3406:G21,capacity_mw (nameplate),2025-05-01T00:00:00Z,65.8,gas25,TN Johnsonville
+eia860m_operating_generators,eia860:3406:G22,capacity_mw (nameplate),2025-05-01T00:00:00Z,65.8,gas25,TN Johnsonville
+eia860m_operating_generators,eia860:3406:G25,capacity_mw (nameplate),2025-05-01T00:00:00Z,65.8,gas25,TN Johnsonville
+eia860m_operating_generators,eia860:377:11,capacity_mw (nameplate),2026-08-01T00:00:00Z,18.8,gas26,CA Grayson
+eia860m_operating_generators,eia860:66335:G2,capacity_mw (nameplate),2025-08-01T00:00:00Z,18.0,gas25,TX Timmerman Power Plant
+eia860m_operating_generators,eia860:68741:CPP_6,capacity_mw (nameplate),2026-08-01T00:00:00Z,26.1,gas26,CO Canyon Peak Power Station
+eia860m_operating_generators,eia860:69267:CDRV1,capacity_mw (nameplate),2026-03-01T00:00:00Z,2.5,gas26,TX Cedarvale Gas
+eia860m_operating_generators,eia860:69725:4E,capacity_mw (nameplate),2025-08-01T00:00:00Z,0.8,gas25,MN Warroad Factory
+eia860m_operating_generators,eia860:70556:G001,capacity_mw (nameplate),2026-02-01T00:00:00Z,3.0,gas26,"MA AbbieVie, Inc. - Worcester, MA"
+eia860m_operating_generators,eia860:7408:86-3C,capacity_mw (nameplate),2026-08-01T00:00:00Z,2.4,gas26,UT Payson
+eia860m_operating_generators,eia860:66621:1A,capacity_mw (nameplate),2026-10-01T00:00:00Z,453.0,top_plant,TX Orange County Advanced Power Station
+eia860m_operating_generators,eia860:66621:1C,capacity_mw (nameplate),2026-10-01T00:00:00Z,400.0,top_plant,TX Orange County Advanced Power Station
+eia860m_operating_generators,eia860:66621:1B,capacity_mw (nameplate),2026-10-01T00:00:00Z,453.0,top_plant,TX Orange County Advanced Power Station
