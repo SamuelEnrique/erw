@@ -4,13 +4,17 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Tuesday 15 December (resumed 01:20 UTC, after the showing)
 
-- **Landing A in its gate (01:31):** Part C with window 910's Research rows C910-1 to C910-21 (C910-8 stays out: it would
-  call the model). The method note's new Research section waits to 20 December (row AF14). Nothing a visitor sees
-  changes.
+- **Landed 02:26, deployed 02:30: Part C and window 910's Research rows C910-1 to C910-21** (C910-8 stays out: it would
+  call the model). The method note's new Research section waits to 20 December (row AF14). 0 differences on the live
+  pages. The first gate failed two tests that walk the whole code; both mended (one my own comment, one a second copy
+  of the CAISO join's date in window 910's caution), no figure or word changed.
+- **Landed 02:53, deployed 02:57: window 906's private data path (C906-1).** The seal's tests passed on the gate's
+  Linux with Python 3.12, where it failed yesterday. 0 differences on the live pages. One new address,
+  `/data/methods/private_data`, which no page links to.
 - **The marginal CO2 answer checked by hand on real rows:** a flat 100 MW load in 2025 gives 475,222 t in ERCOT and
   365,357 t in CAISO at EPA AVERT's marginal rate. A plain count gives the same figures to the thousandth of a ton.
-- **Next:** window 906's private data path (C906-1, the Python 3.12 seal fault closed), then window 910's documents, then
-  the data machine's daily run, started by hand.
+- **Next:** window 910's documents, then the data machine's daily run, started by hand. AVERT's two tables are now in
+  the archive, so a code machine can restore them (window 910's ask).
 - **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
   policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily
   run at its held-data check, as on 12 and 13 December. The repository is public, so three of its run files with the
