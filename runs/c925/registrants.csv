@@ -1,0 +1,14 @@
+# Chain 925, Part A (session 24110): operating companies that file their own 10-Q and 10-K with the SEC apart from their parent's (not one combined filing), so their statements are not in the parent's documents. CIKs written by hand; check_ciks.py checks each against the name the SEC's submissions list gives and drops any that differs. A filing already in the work list under the parent (same accession) is not listed twice.
+slug,cik,name,incorporated,why
+sempra,1193311,Oncor Electric Delivery Co LLC,DE,Texas wires utility (ERCOT); files apart from Sempra; read by chain 900 (CIK from docs/research/large_load/notes/oncor.md)
+xcel,1123852,Northern States Power Co (Minnesota),MN,files apart from Xcel Energy
+xcel,72909,Northern States Power Co (Wisconsin),WI,files apart from Xcel Energy
+xcel,81018,Public Service Co of Colorado,CO,files apart from Xcel Energy
+xcel,92521,Southwestern Public Service Co,NM,files apart from Xcel Energy
+wec,107815,Wisconsin Electric Power Co,WI,files apart from WEC Energy Group
+wec,107833,Wisconsin Public Service Corp,WI,files apart from WEC Energy Group
+aes,728391,IPALCO Enterprises Inc,IN,AES Indiana's holding company; files apart from AES
+aes,50217,Indianapolis Power & Light Co,IN,AES Indiana; files apart from AES
+aes,787250,DPL Inc,OH,AES Ohio's holding company; files apart from AES
+aes,27430,Dayton Power & Light Co,OH,AES Ohio; files apart from AES
+oge,74145,Oklahoma Gas & Electric Co,OK,files apart from OGE Energy

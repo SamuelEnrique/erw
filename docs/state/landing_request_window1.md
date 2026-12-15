@@ -1203,7 +1203,7 @@ Chain 910 (sessions 23000 to 23015, the old laptop, a code machine) lands nothin
 **C925-1, an ask (one command on the data machine; no data lock, nothing written under `warehouse/`).** The portable
 laptop holds no SEC contact string (`SEC_USER_AGENT`, the SEC's form "a name and a contact address", kept only in the
 data machine's `.env`), and Samuel's address is not put in a request from this laptop without his word here. With a
-generic client name, www.sec.gov answered 403 (10:50 UTC) and is not asked again from here; data.sec.gov's submissions
+generic client name, www.sec.gov answered 403 (about 10:38 UTC) and is not asked again from here; data.sec.gov's submissions
 lists answered, so the work list is built (`runs/c925/filings_worklist.csv`: 52 parents, 1,071 filings from
 1 January 2024, `docs/state/c925/utility_list.csv`). Part B's documents can be read only on the data machine. Please,
 when the lock and the demo allow, from a worktree of the branch:
@@ -1228,3 +1228,8 @@ git push origin HEAD:wip/c925-extract
   `<slug>.jsonl` a parent (each sentence that names data-center or large load beside a MW or GW figure, with its
   filing). Tested with a client that serves fixed bytes (`tests/test_session24103_c925_fetch.py`, 5 tests).
 - Chain 925 reads `wip/c925-extract` from this laptop and writes the rows; the table itself is a later row here.
+- **Since 11:25 UTC (session 24110) the work list holds 1,197 filings**: 126 of 12 operating companies that file their
+  own 10-Q and 10-K apart from their parent were added (`runs/c925/registrants.csv`: Oncor, Xcel's four, WEC's two,
+  IPALCO, DPL and Dayton Power & Light; each checked by code against the SEC's name and state of incorporation; a
+  filing shared with the parent is listed once). The same command reads them; a run begun before asks only the new
+  ones when started again. About 150 requests more.

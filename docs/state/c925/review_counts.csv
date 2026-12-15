@@ -6,12 +6,14 @@ operating companies with an SEC-filing parent,119,operating_companies.csv rows w
 operating companies with no SEC-filing parent known,25,the rest
 their retail MWh 2025,27151411,"sum of mwh of those rows (a count for the list, not a figure of the dataset)"
 parents already read in part by chain 900,33,utility_list.csv rows with chain900_read
-filings in the work list,1071,rows of runs/c925/filings_worklist.csv
-"filings in the work list, form 10-K",141,by form
-"filings in the work list, form 10-Q",423,by form
+filings in the work list,1197,rows of runs/c925/filings_worklist.csv
+"filings in the work list, form 10-K",169,by form
+"filings in the work list, form 10-Q",509,by form
 "filings in the work list, form 20-F",3,by form
 "filings in the work list, form 40-F",3,by form
-"filings in the work list, form 8-K",501,by form
+"filings in the work list, form 8-K",513,by form
+operating companies that file apart from their parent,12,rows of runs/c925/registrants.csv
+filings of those operating companies in the work list,126,work list rows whose cik is in registrants.csv
 parents with no earnings 8-K since 2024,11,parents of the list with no earnings row in the work list
 CIKs whose SEC name differed from the name written (removed),1,"Central Hudson's 17797 named DUKE ENERGY PROGRESS (runs/c925/check_ciks.out of the first run, commit 074773aa4)"
 table rows,179,rows of runs\c925\table_c900only/large_load_utility_filings.csv

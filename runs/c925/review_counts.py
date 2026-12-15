@@ -41,6 +41,10 @@ def main():
     add("filings in the work list", len(wl), "rows of runs/c925/filings_worklist.csv")
     for k, v in sorted(collections.Counter(w["form"] for w in wl).items()):
         add(f"filings in the work list, form {k}", v, "by form")
+    reg = rows(os.path.join(HERE, "registrants.csv"))
+    add("operating companies that file apart from their parent", len(reg), "rows of runs/c925/registrants.csv")
+    rc = {r["cik"] for r in reg}
+    add("filings of those operating companies in the work list", sum(1 for w in wl if w["cik"] in rc), "work list rows whose cik is in registrants.csv")
     add("parents with no earnings 8-K since 2024", sum(1 for u in ul if not any(w["slug"] == u["slug"] and w["kind"] == "earnings" for w in wl)), "parents of the list with no earnings row in the work list")
     log = open(os.path.join(HERE, "check_ciks.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "check_ciks.out")) else ""
     add("CIKs whose SEC name differed from the name written (removed)", 1, "Central Hudson's 17797 named DUKE ENERGY PROGRESS (runs/c925/check_ciks.out of the first run, commit 074773aa4)")

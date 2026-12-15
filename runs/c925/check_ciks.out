@@ -49,5 +49,28 @@ unitil         CIK   755001  written: Unitil Corp                               
 ugi            CIK   884614  written: UGI Corp                                           SEC: UGI CORP /PA/                                 name agrees   periodic  12  earnings 8-K  12
 chesapeake     CIK    19745  written: Chesapeake Utilities Corp                          SEC: CHESAPEAKE UTILITIES CORP                     name agrees   periodic  12  earnings 8-K  12
 awr            CIK  1056903  written: American States Water Co                           SEC: AMERICAN STATES WATER CO                      name agrees   periodic  12  earnings 8-K  12
-1071 filings in the work list; requests this run: 1
-  2026-12-15T10:41:43Z 200    59879 https://data.sec.gov/submissions/CIK0000096271.json
+sempra         CIK  1193311  written: Oncor Electric Delivery Co LLC                     SEC: ONCOR ELECTRIC DELIVERY CO LLC /DE            name agrees   periodic  12  earnings 8-K  12
+xcel           CIK  1123852  written: Northern States Power Co (Minnesota)               SEC: NORTHERN STATES POWER CO /MN                  name agrees   periodic  12  earnings 8-K  12
+xcel           CIK    72909  written: Northern States Power Co (Wisconsin)               SEC: NORTHERN STATES POWER CO /WI/ /WI             name agrees   periodic  12  earnings 8-K  12
+xcel           CIK    81018  written: Public Service Co of Colorado                      SEC: PUBLIC SERVICE CO OF COLORADO /CO             name agrees   periodic  12  earnings 8-K  12
+xcel           CIK    92521  written: Southwestern Public Service Co                     SEC: SOUTHWESTERN PUBLIC SERVICE CO /NM            name agrees   periodic  12  earnings 8-K  12
+wec            CIK   107815  written: Wisconsin Electric Power Co                        SEC: WISCONSIN ELECTRIC POWER CO /WI               name agrees   periodic  12  earnings 8-K   0
+wec            CIK   107833  written: Wisconsin Public Service Corp                      SEC: WISCONSIN PUBLIC SERVICE CORP /WI             name agrees   periodic  12  earnings 8-K   0
+aes            CIK   728391  written: IPALCO Enterprises Inc                             SEC: IPALCO ENTERPRISES, INC. /IN                  name agrees   periodic  12  earnings 8-K   0
+aes            CIK    50217  written: Indianapolis Power & Light Co                      SEC: INDIANAPOLIS POWER & LIGHT CO /IN             name agrees   periodic   0  earnings 8-K   0
+aes            CIK   787250  written: DPL Inc                                            SEC: DPL LLC /OH                                   name agrees   periodic  12  earnings 8-K   0
+aes            CIK    27430  written: Dayton Power & Light Co                            SEC: DAYTON POWER & LIGHT CO /OH                   name agrees   periodic  12  earnings 8-K   0
+oge            CIK    74145  written: Oklahoma Gas & Electric Co                         SEC: OKLAHOMA GAS & ELECTRIC CO /OK                name agrees   periodic  12  earnings 8-K  12
+1197 filings in the work list; requests this run: 12
+  2026-12-15T11:05:09Z 200    95087 https://data.sec.gov/submissions/CIK0001193311.json
+  2026-12-15T11:05:09Z 200    71209 https://data.sec.gov/submissions/CIK0001123852.json
+  2026-12-15T11:05:10Z 200    56680 https://data.sec.gov/submissions/CIK0000072909.json
+  2026-12-15T11:05:10Z 200    86448 https://data.sec.gov/submissions/CIK0000081018.json
+  2026-12-15T11:05:11Z 200    76569 https://data.sec.gov/submissions/CIK0000092521.json
+  2026-12-15T11:05:11Z 200    92077 https://data.sec.gov/submissions/CIK0000107815.json
+  2026-12-15T11:05:12Z 200    54277 https://data.sec.gov/submissions/CIK0000107833.json
+  2026-12-15T11:05:13Z 200    61444 https://data.sec.gov/submissions/CIK0000728391.json
+  2026-12-15T11:05:13Z 200    11303 https://data.sec.gov/submissions/CIK0000050217.json
+  2026-12-15T11:05:14Z 200   163106 https://data.sec.gov/submissions/CIK0000787250.json
+  2026-12-15T11:05:14Z 200    58428 https://data.sec.gov/submissions/CIK0000027430.json
+  2026-12-15T11:05:15Z 200    85657 https://data.sec.gov/submissions/CIK0000074145.json

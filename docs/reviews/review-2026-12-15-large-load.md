@@ -26,7 +26,10 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
 - 33 parents were read in part by chain 900 (marked in the list); most only their newest release.
 - Each parent's SEC number checked by code against the SEC's own name: one written from memory (Central Hudson's)
   named another company and was removed.
-- Work list: 1,071 filings from 1 January 2024 (423 10-Q, 141 10-K, 501 earnings 8-K, 3 20-F, 3 40-F).
+- Work list: 1,197 filings from 1 January 2024 (509 10-Q, 169 10-K, 513 earnings 8-K, 3 20-F, 3 40-F).
+- 126 of them are from 12 operating companies that file apart from their parent (Oncor, Xcel's four, WEC's two,
+  IPALCO, DPL, Dayton Power & Light), each checked by code against the SEC's name and state of incorporation. Added
+  at 11:25 UTC: without them Oncor's queue, the largest chain 900 read, was outside the list.
 - 11 parents have no earnings 8-K in the work list: seven privately held filers (Berkshire Hathaway Energy, Puget,
   Tampa Electric, Tucson Electric, Cleco, ALLETE, El Paso Electric), two foreign filers (National Grid, Algonquin),
   Unitil (no 8-K with Item 2.02) and Central Hudson (its SEC number is not known here).

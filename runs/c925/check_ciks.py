@@ -4,8 +4,8 @@ asked once, to check the CIK names the company written beside it, and to list th
 
 Requests: data.sec.gov only, a quarter of a second apart at least (the SEC connector's pace), one at a time. This laptop
 holds no SEC contact string (the SEC's form: a name and a contact address), and the owner's address is not put in a
-request from here, so the agent is a generic client name; www.sec.gov refused that agent (HTTP 403) at 10:50 UTC on
-15 December 2026 and is not asked by this script. Any answer but 200 stops the run: nothing is asked again.
+request from here, so the agent is a generic client name; www.sec.gov refused that agent (HTTP 403) at about 10:38 UTC
+on 15 December 2026 and is not asked by this script. Any answer but 200 stops the run: nothing is asked again.
 Each list is kept under runs/c925/cache/submissions/ (not in git); the work list is written to
 runs/c925/filings_worklist.csv.
     python -I runs/c925/check_ciks.py            fetch what is not kept, then write the work list
@@ -71,7 +71,10 @@ def words(s):
 def main():
     offline = "--offline" in sys.argv
     ps = [r for r in csv.DictReader(ln for ln in open(os.path.join(HERE, "parents.csv"), encoding="utf-8") if not ln.startswith("#"))]
-    seen, out, checks = set(), [], []
+    # session 24110: operating companies that file apart from their parent (runs/c925/registrants.csv), after the parents
+    ps += [dict(slug=r["slug"], parent_cik=r["cik"], parent=r["name"], registrant=r["incorporated"])
+           for r in csv.DictReader(ln for ln in open(os.path.join(HERE, "registrants.csv"), encoding="utf-8") if not ln.startswith("#"))]
+    seen, out, checks, have = set(), [], [], set()
     for p in ps:
         if not p["parent_cik"] or p["parent_cik"] in seen:
             continue
@@ -82,6 +85,8 @@ def main():
             continue
         d, parts = res
         ok = bool(words(d.get("name", "")) & words(p["parent"])) or bool(set(d.get("tickers", [])) & {p["slug"].upper()})
+        if p.get("registrant"):  # an operating company: every word of its written name, and its state of incorporation
+            ok = words(re.sub(r"\(.*?\)", "", p["parent"])) <= words(d.get("name", "")) and d.get("stateOfIncorporation", "") == p["registrant"]
         n_per = n_ern = 0
         for f in parts:
             for fm, a, fd, rd, doc, it in zip(f["form"], f["accessionNumber"], f["filingDate"], f["reportDate"], f["primaryDocument"], f["items"]):
@@ -92,11 +97,15 @@ def main():
                     kind, n_per = "periodic", n_per + 1
                 elif fm == "8-K" and "2.02" in (it or ""):  # a 6-K names no item, so a foreign issuer's is not taken
                     kind, n_ern = "earnings", n_ern + 1
+                if kind and p.get("registrant") and (not ok or a in have):
+                    continue  # a registrant whose name or state differs adds nothing; a combined filing is listed once
                 if kind:
+                    have.add(a)
                     out.append(dict(slug=p["slug"], cik=str(int(p["parent_cik"])), sec_name=d.get("name", ""), form=fm, kind=kind,
                                     accession=a, filed=fd, period=rd, primary_doc=doc, items=it,
                                     url=f"https://www.sec.gov/Archives/edgar/data/{int(p['parent_cik'])}/{a.replace('-', '')}/{doc}"))
-        checks.append((p["slug"], p["parent_cik"], p["parent"], d.get("name", ""), "name agrees" if ok else "NAME DIFFERS", n_per, n_ern))
+        checks.append((p["slug"], p["parent_cik"], p["parent"], d.get("name", "") + (" /" + d.get("stateOfIncorporation", "") if p.get("registrant") else ""),
+                       "name agrees" if ok else "NAME DIFFERS", n_per, n_ern))
     for c in checks:
         print(f"{c[0]:<14} CIK {c[1]:>8}  written: {c[2]:<50} SEC: {c[3]:<45} {c[4]:<13} periodic {c[5]:>3}  earnings 8-K {c[6]:>3}")
     out.sort(key=lambda r: (r["slug"], r["filed"], r["accession"]))
