@@ -153,7 +153,7 @@ def main():
                "All sectors includes factories, mines, offices and data centers, so a state with heavy industry and few people stands high; homes alone shows the household's use. The US figure is the sum of the states held and DC.")
     od = sorted(have, key=lambda s_: -f[f"{s_}_mwh_pp"]); odr = sorted(have, key=lambda s_: -f[f"{s_}_res_mwh_pp"])
     A["q204"]["figures"].update({"order": od, "order_res": odr, "top": od[0], "bottom": od[-1], "top_res": odr[0], "bottom_res": odr[-1], "ca_rank": od.index("CA") + 1, "ca_rank_res": odr.index("CA") + 1,
-                                 "tx_rank": od.index("TX") + 1, "states_held": len(have), "top_over_bottom": f[f"{od[0]}_mwh_pp"] / f[f"{od[-1]}_mwh_pp"]})
+                                 "tx_rank": od.index("TX") + 1, "states_held": len(have), "top_over_ca": f[f"{od[0]}_mwh_pp"] / f["CA_mwh_pp"], "top_over_bottom": f[f"{od[0]}_mwh_pp"] / f[f"{od[-1]}_mwh_pp"]})
     g = A["q204"]["figures"]
     A["q204"]["sentence"] = (f"{od[0]} sold {f[f'{od[0]}_mwh_pp']:.1f} MWh of electricity for each resident in 2025, then {od[1]} ({f[f'{od[1]}_mwh_pp']:.1f}) and {od[2]} ({f[f'{od[2]}_mwh_pp']:.1f}); the least, {od[-1]} ({f[f'{od[-1]}_mwh_pp']:.1f}), "
                              f"{od[-2]} ({f[f'{od[-2]}_mwh_pp']:.1f}) and {od[-3]} ({f[f'{od[-3]}_mwh_pp']:.1f}). California ranks {g['ca_rank']} of {len(have)}; the US, {f['us_mwh_pp']:.1f}. "
@@ -265,8 +265,10 @@ def main():
         g[f"gas_usd_{y}"] = spend[y][0]; g[f"elec_usd_{y}"] = spend[y][1]
     gy = sorted(yrs8, key=lambda y: -spend[y][0])
     g.update({"gas_rank_2026": gy.index(2026) + 1, "years_held": len(yrs8), "gas_most_year": gy[0], "gas_pct_2025": (spend[2026][0] / spend[2025][0] - 1) * 100,
-              "elec_over_gas_2026": spend[2026][1] / spend[2026][0], "gas_price_2026": spend[2026][0] / (g["gas_mmcf_2026"] * 1000)})
-    A["q208"]["sentence"] = (f"About ${spend[2026][0] / 1e9:,.0f} billion from January to {MON[lmg - 1]} 2026, {g['gas_pct_2025']:+.0f}% on the same months of 2025; " + (f"the most of the {len(yrs8)} years held ({yrs8[0]} to 2026)." if gy[0] == 2026 else f"the most of the {len(yrs8)} years held was {gy[0]} (${spend[gy[0]][0] / 1e9:,.0f} billion), and 2026 ranks {g['gas_rank_2026']}.") + f" In the same months homes paid about ${spend[2026][1] / 1e9:,.0f} billion for electricity, {g['elec_over_gas_2026']:.1f} times their gas.")
+              "elec_over_gas_2026": spend[2026][1] / spend[2026][0], "gas_price_2026": spend[2026][0] / (g["gas_mmcf_2026"] * 1000),
+              "gas_price_2025": spend[2025][0] / (g["gas_mmcf_2025"] * 1000), "vol_pct_2025": (g["gas_mmcf_2026"] / g["gas_mmcf_2025"] - 1) * 100})
+    g["price_pct_2025"] = (g["gas_price_2026"] / g["gas_price_2025"] - 1) * 100
+    A["q208"]["sentence"] = (f"About ${spend[2026][0] / 1e9:,.0f} billion from January to {MON[lmg - 1]} 2026, {g['gas_pct_2025']:+.0f}% on the same months of 2025, for {abs(g['vol_pct_2025']):.0f}% {'less' if g['vol_pct_2025'] < 0 else 'more'} gas at an average price {g['price_pct_2025']:+.0f}% (${g['gas_price_2026']:.2f} per thousand cubic feet); " + (f"the most of the {len(yrs8)} years held ({yrs8[0]} to 2026)." if gy[0] == 2026 else f"the most of the {len(yrs8)} years held was {gy[0]} (${spend[gy[0]][0] / 1e9:,.0f} billion), and 2026 ranks {g['gas_rank_2026']}.") + f" In the same months homes paid about ${spend[2026][1] / 1e9:,.0f} billion for electricity, {g['elec_over_gas_2026']:.1f} times their gas.")
 
     # ================= AT. Oil
     # ---------------- q209: WTI against Brent, by year
@@ -372,10 +374,11 @@ def main():
     g = A["q212"]["figures"]
     for y in iy:
         g[f"usd_{y}"] = ib[y]; g[f"rac_mean_{y}"] = ib[y] / (g[f"bbl_{y}"] * 1000)
-    g.update({"pct_vs_2022": (ib[2026] / ib[2022] - 1) * 100, "bbl_pct_vs_2022": (g["bbl_2026"] / g["bbl_2022"] - 1) * 100, "most_year": max(iy, key=lambda y: ib[y]), "months": lmi})
+    g.update({"pct_vs_2022": (ib[2026] / ib[2022] - 1) * 100, "bbl_pct_vs_2022": (g["bbl_2026"] / g["bbl_2022"] - 1) * 100, "most_year": max(iy, key=lambda y: ib[y]), "months": lmi,
+              "bbl_per_day_2026": g["bbl_2026"] / sum((_dt.date(2026, mm % 12 + 1, 1) if mm < 12 else _dt.date(2027, 1, 1)).toordinal() - _dt.date(2026, mm, 1).toordinal() for mm in range(1, lmi + 1))})
     A["q212"]["sentence"] = (f"About ${ib[2026] / 1e9:,.0f} billion from January to {MON[lmi - 1]} 2026, against ${ib[2022] / 1e9:,.0f} billion in the same months of 2022 ({g['pct_vs_2022']:+.0f}%). "
                              f"The barrels fell {abs(g['bbl_pct_vs_2022']):.0f}% ({g['bbl_2026'] / 1e3:,.0f} million against {g['bbl_2022'] / 1e3:,.0f} million) and the price paid from about ${g['rac_mean_2022']:.0f} to ${g['rac_mean_2026']:.0f} a barrel. "
-                             f"The bill is smaller, not gone: {g['bbl_2026'] / 1e3 / sum((_dt.date(2026, mm % 12 + 1, 1) if mm < 12 else _dt.date(2027, 1, 1)).toordinal() - _dt.date(2026, mm, 1).toordinal() for mm in range(1, lmi + 1)):.1f} million barrels a day still came in.")
+                             f"The bill is smaller, not gone: {g['bbl_per_day_2026'] / 1e3:.1f} million barrels a day still came in.")
 
     # ================= AU. The machines
     T13, T14 = "eia860m_operating_generators", "eia860m_planned_generators"

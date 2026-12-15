@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T22:48:22Z",
+ "built": "2026-12-15T22:53:21Z",
  "tables": {
   "eia_retail_sales_monthly": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
@@ -3053,6 +3053,7 @@
     "ca_rank_res": 50,
     "tx_rank": 10,
     "states_held": 51,
+    "top_over_ca": 6.134977760457592,
     "top_over_bottom": 6.134977760457592
    },
    "spec": [
@@ -5145,7 +5146,7 @@
    "id": "q208",
    "question": "How many dollars did American homes spend on natural gas this year?",
    "status": "answered",
-   "sentence": "About $47 billion from January to July 2026, +3% on the same months of 2025; the most of the 26 years held (2001 to 2026). In the same months homes paid about $162 billion for electricity, 3.5 times their gas.",
+   "sentence": "About $47 billion from January to July 2026, +3% on the same months of 2025, for 7% less gas at an average price +11% ($16.27 per thousand cubic feet); the most of the 26 years held (2001 to 2026). In the same months homes paid about $162 billion for electricity, 3.5 times their gas.",
    "figures": {
     "gas_mmcf_2001": 3319712.0,
     "gas_mmcf_2002": 3143837.0,
@@ -5256,7 +5257,10 @@
     "gas_most_year": 2026,
     "gas_pct_2025": 2.874827143183789,
     "elec_over_gas_2026": 3.4555369500756092,
-    "gas_price_2026": 16.27383801981419
+    "gas_price_2026": 16.27383801981419,
+    "gas_price_2025": 14.660759326859088,
+    "vol_pct_2025": -7.322226035301982,
+    "price_pct_2025": 11.002695406095908
    },
    "spec": [
     [
@@ -7620,7 +7624,8 @@
     "pct_vs_2022": -19.187782192919066,
     "bbl_pct_vs_2022": -0.8183900299114533,
     "most_year": 2022,
-    "months": 7
+    "months": 7,
+    "bbl_per_day_2026": 6275.070754716981
    },
    "spec": [
     [

@@ -122,7 +122,7 @@ def main():
             per[s] = a / pop[s]; per_r[s] = b / pop[s]; ua += a; ur += b; up += pop[s]
     od = sorted(per, key=lambda s: -per[s]); odr = sorted(per_r, key=lambda s: -per_r[s])
     put("q204", "top", od[0]); put("q204", "bottom", od[-1]); put("q204", "top_res", odr[0]); put("q204", "bottom_res", odr[-1])
-    put("q204", "ca_rank", od.index("CA") + 1); put("q204", f"{od[0]}_mwh_pp", per[od[0]]); put("q204", "us_mwh_pp", ua / up); put("q204", "us_res_mwh_pp", ur / up)
+    put("q204", "ca_rank", od.index("CA") + 1); put("q204", f"{od[0]}_mwh_pp", per[od[0]]); put("q204", "us_mwh_pp", ua / up); put("q204", "us_res_mwh_pp", ur / up); put("q204", "top_over_ca", per[od[0]] / per["CA"])
 
     # q205, q206, q208: gas prices and volumes, US
     gpr, gvol = {}, {}
@@ -159,6 +159,8 @@ def main():
     put("q208", "gas_usd_2026", gas_usd[2026]); put("q208", "gas_usd_2025", gas_usd[2025]); put("q208", "elec_usd_2026", el_usd[2026])
     put("q208", "gas_rank_2026", sorted(gas_usd, key=lambda y: -gas_usd[y]).index(2026) + 1); put("q208", "elec_over_gas_2026", el_usd[2026] / gas_usd[2026])
     put("q208", "gas_pct_2025", pct(gas_usd[2026], gas_usd[2025]))
+    v26, v25 = (sum(gvol[("VRS", f"{y}-{m:02d}")] for m in range(1, lmg + 1)) for y in (2026, 2025))
+    put("q208", "vol_pct_2025", pct(v26, v25)); put("q208", "price_pct_2025", pct(gas_usd[2026] / v26, gas_usd[2025] / v25))
 
     # q207, q210: propane and jet fuel
     exp, use, jet = {}, {}, {}
@@ -233,6 +235,7 @@ def main():
     usd = {y: sum(imp[f"{y}-{m:02d}"] * 1000 * rac[f"{y}-{m:02d}"] for m in range(1, lmi + 1)) for y in (2022, 2026)}
     put("q212", "usd_2026", usd[2026]); put("q212", "usd_2022", usd[2022]); put("q212", "pct_vs_2022", pct(usd[2026], usd[2022]))
     put("q212", "bbl_2026", sum(imp[f"2026-{m:02d}"] for m in range(1, lmi + 1)))
+    put("q212", "bbl_per_day_2026", sum(imp[f"2026-{m:02d}"] for m in range(1, lmi + 1)) / (date(2026, lmi + 1, 1) - date(2026, 1, 1)).days)
 
     # q213, q214
     off = on = ph = bt = bt15 = bmwh = 0.0; offn = 0; byy = {}

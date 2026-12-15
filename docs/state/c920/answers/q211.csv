@@ -1,5 +1,5 @@
 # Chain 920, q211: How much of the oil the US pumps comes from Texas?
-# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:48:22Z
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:53:21Z
 # Careful: EIA crude oil field production, thousand barrels, January to July of 2001 and of 2026: Texas, each other state EIA reports, the federal offshore Gulf of Mexico (R3FM) and federal offshore Pacific (R5F), and the US total. A state's figure is oil from its land and its own waters; federal offshore waters are counted apart. Alaska is EIA's crude oil field production for the state (MCRFPAK), not its North Slope series.
 # eia_crude_production_state_monthly: Retrieved: 20261021T211411Z (UTC) by warehouse/connectors/eia_crude_production_state.py; 0 requests of 20
 # eia_crude_production_state_monthly: Source: eia:petroleum/crd/crpdn U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil field production (API v2, route petroleum/crd/crpdn), https://www.eia.gov/petroleum/supply/monthly/

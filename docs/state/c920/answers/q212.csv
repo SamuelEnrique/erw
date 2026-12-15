@@ -1,5 +1,5 @@
 # Chain 920, q212: How many dollars did the US spend buying crude oil abroad this year, against 2022?
-# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:48:22Z
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T22:53:21Z
 # Careful: Each month, January to July: EIA's crude oil imports into the US from every country, all grades, thousand barrels (times 1,000), times EIA's average acquisition cost of imported crude to US refiners, USD a barrel. An estimate of the bill: the cost includes shipping to the refinery, and the barrels include oil for the strategic reserve and for re-export. Before inflation. The US also sells crude abroad; this counts only what it buys.
 # eia_crude_imports_detail_monthly: Retrieved: 20261022T065447Z (UTC) by warehouse/connectors/eia_crude_imports_detail.py; 0 requests of 19
 # eia_crude_imports_detail_monthly: Source: eia:crude-oil-imports U.S. Energy Information Administration, Company Level Imports, crude oil imports by country to destination (API v2, route crude-oil-imports, Form EIA-814), https://www.eia.gov/petroleum/imports/companylevel/

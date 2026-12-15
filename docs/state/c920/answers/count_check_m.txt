@@ -73,6 +73,7 @@ q204 bottom: route 2 'CA'  route 1 'CA'  equal
 q204 bottom_res: route 2 'HI'  route 1 'HI'  equal
 q204 ca_rank: route 2 51  route 1 51  equal
 q204 top: route 2 'ND'  route 1 'ND'  equal
+q204 top_over_ca: route 2 6.134977760457592  route 1 6.134977760457592  equal
 q204 top_res: route 2 'LA'  route 1 'LA'  equal
 q204 us_mwh_pp: route 2 11.937068803694837  route 1 11.937068803694835  equal
 q204 us_res_mwh_pp: route 2 4.444757976536098  route 1 4.444757976536099  equal
@@ -108,6 +109,8 @@ q208 gas_pct_2025: route 2 2.874827143183789  route 1 2.874827143183789  equal
 q208 gas_rank_2026: route 2 1  route 1 1  equal
 q208 gas_usd_2025: route 2 45668397250.0  route 1 45668397250.0  equal
 q208 gas_usd_2026: route 2 46981284730.0  route 1 46981284730.0  equal
+q208 price_pct_2025: route 2 11.002695406095908  route 1 11.002695406095908  equal
+q208 vol_pct_2025: route 2 -7.322226035301982  route 1 -7.322226035301982  equal
 q209 brent_2026: route 2 96.65401709401709  route 1 96.65401709401709  equal
 q209 gap_2025: route 2 3.5819262295081984  route 1 3.5819262295081984  equal
 q209 gap_2026: route 2 9.735170940170946  route 1 9.735170940170946  equal
@@ -130,6 +133,7 @@ q211 STX_share_01: route 2 20.209422468463625  route 1 20.209422468463625  equal
 q211 STX_share_26: route 2 41.853192856207485  route 1 41.853192856207485  equal
 q211 texas_rank: route 2 1  route 1 1  equal
 q212 bbl_2026: route 2 1330315.0  route 1 1330315.0  equal
+q212 bbl_per_day_2026: route 2 6275.070754716981  route 1 6275.070754716981  equal
 q212 pct_vs_2022: route 2 -19.187782192919066  route 1 -19.187782192919066  equal
 q212 usd_2022: route 2 132738892770.0  route 1 132738892770.0  equal
 q212 usd_2026: route 2 107269243140.0  route 1 107269243140.0  equal
@@ -194,4 +198,4 @@ q220 n_low_wind: route 2 17  route 1 17  equal
 q220 spearman: route 2 -0.15504606943508528  route 1 -0.15504606943508528  equal
 q220 spearman_l48: route 2 -0.16146882512062427  route 1 -0.16146882512062427  equal
 q220 top10_mean_price: route 2 138.98333333333335  route 1 138.98333333333335  equal
-196 figures recounted, 0 differ
+200 figures recounted, 0 differ
