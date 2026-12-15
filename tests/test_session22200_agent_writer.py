@@ -78,6 +78,9 @@ class WhoPays(unittest.TestCase):
         self.assertIn("led by BlackRock's Global Infrastructure Partners", got)
         self.assertNotIn("**", got)
         self.assertEqual(EV.payer_passage("The project reached a final investment decision. Lenders were pleased."), "")
+        # the curtailment packet of chain 930: a research group led by a professor is no one who pays
+        self.assertEqual(EV.payer_passage("The research group led by Professor Martin Green has published Version 69 of the solar cell efficiency tables"), "")
+        self.assertTrue(EV.payer_passage("The Series B round was led by Breakthrough Energy Ventures with participation from others"))
         self.assertEqual(EV.payer_passage(""), "")
 
     def test_money_events_only(self):

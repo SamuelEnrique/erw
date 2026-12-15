@@ -1526,6 +1526,10 @@ _NAME_NUMBER = re.compile(r"\b(?:Cycle|Unit|Phase|Cluster|Batch|Window|Part|Sect
 _PAYER = re.compile(r"\b(?:lending group|lenders\b|lender group|syndicate of|(?:initial |joint )?(?:coordinating )?lead arrangers?|"
                     r"bookrunners?|group of investors|investors? (?:led by|including|includes?)|led by|co-led by|"
                     r"equity (?:investors?|partners?|commitments? from)|backed by|investment from)", re.I)
+_PAYER_MONEY = re.compile(r"\b(?:lending group|lenders\b|lender group|syndicate of|lead arrangers?|bookrunners?|group of investors|"
+                          r"investors?\b|equity (?:investors?|partners?|commitments?))", re.I)
+_MONEY_WORDS = re.compile(r"\b(?:invest\w*|financ\w*|fund(?:ing|ed|s)?\b|round|raise[ds]?|capital|equity|loans?|notes|bonds?|"
+                          r"credit|debt|banks?|USD|US\$|\$\s?\d)", re.I)
 _MONEY_KIND = re.compile(r"\b(?:round|financ\w*|loan|award|grant|guarantee|notes|bonds?|equity|investment)\b", re.I)
 
 
@@ -1537,6 +1541,10 @@ def payer_passage(text, limit=900):
         if len(line) < 40 or not _PAYER.search(line):
             continue
         if line.count(";") + line.count(",") < 2 and not re.search(r"\b(?:co-)?led by\b", line, re.I):
+            continue
+        # chain 930 (the curtailment packet: "The research group led by Professor Martin Green has published ..."): a lead
+        # or a backer is one of money only in a line about money
+        if not _PAYER_MONEY.search(line) and not _MONEY_WORDS.search(line):
             continue
         return line[:limit]
     return ""
