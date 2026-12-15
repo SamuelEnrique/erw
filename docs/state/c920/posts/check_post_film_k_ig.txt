@@ -1,0 +1,43 @@
+PASS windsun_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 16%  front load 22%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 25% empty
+     ####........
+     ############
+     ############
+     ##########..
+     ...#######..
+     ###########.
+     .########...
+     .....####...
+     ..###......#
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+PASS windsun_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 13%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 22% empty
+     ####........
+     ###########.
+     ###########.
+     ##########..
+     ############
+     ..###....#..
+     .######.####
+     .###########
+     .###########
+     .###########
+     ....########
+     ....########
+     ....########
+     ..#.########
+     .###########
+     .###########
+     .###########
+     ############
+     ############
+2 films read, 2 pass, 0 fail

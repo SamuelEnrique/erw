@@ -1,14 +1,15 @@
 # Year-end findings for December posts: for Samuel's review (chain 920, 15 December 2026)
 
-Nothing here is posted, and no post text is written: the words are yours. Every figure is a row's own value, read from public tables only and recounted by a second route. Readers are subagents of this session (three personas, nine draws a round, eight rounds: Y1 and Y2 on the first forty questions, Y3 on the next twenty, Y4 on the third twenty, Y5 on the fourth twenty, Y6 on the fifth twenty, Y7 on the sixth twenty, Y8 on the seventh twenty), not people.
+Nothing here is posted, and no post text is written: the words are yours. Every figure is a row's own value, read from public tables only and recounted by a second route. Readers are subagents of this session (three personas, nine draws a round, nine rounds: Y1 and Y2 on the first forty questions, Y3 on the next twenty, Y4 on the third twenty, Y5 on the fourth twenty, Y6 on the fifth twenty, Y7 on the sixth twenty, Y8 on the seventh twenty, Y9 on the eighth twenty), not people.
 
-Ranked, the best first, across all seven batches of questions. Each finding has its suggested day, the one number and two chart types (square shown, a 4:5 beside it in the same folder). Nineteen have films: one from the seventh batch, the emergency oil reserve, and three from each of the first six: the map, Easter and gasoline; diesel, the bill and the shortest day; the month bills peak, the gas price homes paid and West Texas below zero; the household price since 2020, California's batteries at 7 pm and Texas above 80 GW; hours without power, oil and energy jobs; home energy as a share of income, Christmas the quietest day of winter and gasoline at Christmas.
+Ranked, the best first, across all eight batches of questions. Each finding has its suggested day, the one number and two chart types (square shown, a 4:5 beside it in the same folder). Nineteen have films: one from the seventh batch, the emergency oil reserve, and three from each of the first six: the map, Easter and gasoline; diesel, the bill and the shortest day; the month bills peak, the gas price homes paid and West Texas below zero; the household price since 2020, California's batteries at 7 pm and Texas above 80 GW; hours without power, oil and energy jobs; home energy as a share of income, Christmas the quietest day of winter and gasoline at Christmas. One item for the trade has films too: wind and solar farms against nuclear plants (eighth batch, item 30).
 
 ## For everyone
 
 1. **America's emergency oil reserve held 267 million barrels of crude oil in the week to 4 December 2026: less than in any week since EIA's weekly count began, in August 1982. In March it held 415 million; at its fullest, in January 2010, 727 million.** For 21 December, or the turn of the year.
    - All nine readers stopped and said what it means (round Y8): it survives R0, as the map, the price since 2020, diesel and heating oil did, and passes R4 in 3 of 3 draws. Eight of nine would pass it on ("to my husband on the drive", "to our oil and midstream colleagues").
    - Careful: the table gives no cause, and the post names none. Eight readers asked why; the honest answer is when: 148 million barrels (36%) drawn out since March. "Since 1982" is since EIA's weekly count began; the table holds no week before. The table ends with the week to 4 December (see your ruling).
+   - A second line, from round Y9: the reserve holds about 136 days of the crude oil the US imports, net of what it exports (2.0 million barrels a day in 2026). Round Y9 also offered "13 days of all the oil the US uses", and every professional faulted it: the US exported more oil and fuels than it imported in all 48 weeks of 2026 (4.0 million barrels a day net), so the reserve stands against lost imports, not total use. The 13 days are not offered.
 
    ![every week from 1982](../research/motion/posts/c920/stills/spr_run_sq.png)
    ![four dates](../research/motion/posts/c920/stills/spr_bars_sq.png)
@@ -239,6 +240,14 @@ Ranked, the best first, across all seven batches of questions. Each finding has 
 
 29. **Wholesale jet fuel on the US Gulf Coast cost $3.53 a gallon from January to 8 December 2026, 66% more than on the same days of 2025 ($2.13); diesel rose 68%.** Six of six professionals stopped and four would pass it on; the outsider never stopped ("I'm driving, not flying", round Y8). No cause is in the tables. No stills.
 
+30. **From January to September 2026, US wind and solar farms made 655 billion kWh, and nuclear plants 596 billion: 10% more. In no other year from 2001 did they make more over those months; in 2025 they made 2% less.** In 2016 they made 192 billion, about a third of nuclear's. Six of six professionals stopped and all six would pass it on; no outsider stopped in any draw (round Y9). For the turn of the year.
+   - Careful: **"first" holds only for farms.** With rooftop solar counted, wind and solar made 651 billion kWh in January to September 2025 against nuclear's 589, so they were already ahead. Say "farms" or "utility-scale", never "wind and solar" alone. January to September only (October to December are not yet in the table); the table holds no year before 2001.
+
+   ![every year from 2001](../research/motion/posts/c920/stills/windsun_run_sq.png)
+   ![2016 and 2026 against nuclear](../research/motion/posts/c920/stills/windsun_bars_sq.png)
+
+   - Films: `windsun_run_*`, `windsun_bars_*`. No map: the finding is a national total, and most states have no nuclear plant.
+
 ## Dropped, with the reason
 
 - **Texas added 3.6 times California's batteries.** It counts megawatts, not megawatt-hours: in stored energy, California's grid holds 1.8 times Texas's.
@@ -280,6 +289,13 @@ Ranked, the best first, across all seven batches of questions. Each finding has 
   - Geothermal power in seven states, 70% of it in California: no reader stopped.
   - SunZia Wind South the largest plant switched on in 2026 (2,561 MW): professionals only, and they named the split of one project into two and nameplate against output.
   - Canada's net power to the US almost three times 2025's: professionals only. 2025 was the low year; 20.6 million MWh is under half of any year from 2019 to 2022.
+- **Eighth batch, dead in round Y9:**
+  - The average home used 3.0% less electricity in 2025 than in 2015, and natural gas production set a record for January to August: no reader stopped.
+  - In 22 states a home uses more power in winter than in summer (North Dakota +70%): the engineer only.
+  - Diesel $1.82 a gallon above regular, last cheaper in August 2015: the engineer only.
+  - Texas's wholesale price by hour in December, dearest at 5 pm: the outsider could not say what it meant.
+  - 33 of the 94 nuclear units running are 50 years old or more: one reader in three draws.
+  - The household kilowatt-hour rose 45% from 2016, the gallon of regular 81%: outsiders stopped, but the start year decides it (from 13 of the 25 start years from 2001 the kilowatt-hour rose more, from 12 the gallon), so it is not offered.
 - **Seventh batch, refused by name:** weekly gasoline sold over Thanksgiving (the warehouse holds gasoline sold by month only) and households helped with heating bills (no table holds LIHEAP or any energy assistance).
 - **Third batch, refused by name:** California's negative prices. Its hourly prices are held only in tables whose license verdict is not yet public.
 
@@ -298,6 +314,8 @@ Ranked, the best first, across all seven batches of questions. Each finding has 
 - **Christmas and Easter.** Christmas Day was the quietest day of last winter (sixth batch), and Easter Sunday is the quietest day of the year (first batch); Christmas 2025 was the 23rd quietest. Both are true. Post one, or one post with both.
 - **The reserve's table ends on 4 December.** The warehouse's copy of EIA's weekly stocks was retrieved on 10 December. EIA's reports of 16 and 23 December add the weeks to 11 and 18 December before a post on 21 December. A fresh pull, which needs your word, would make the figures current; the claim holds only while the newest week is still the lowest.
 - **Gasoline twice.** Gasoline at Christmas against the summer (sixth batch) and the price of this year (first batch) both speak of the pump in December. Post one, or both a week apart.
+- **A status fault, found and mended.** The eighth batch first counted 96 nuclear units "running": the EIA-860M table also holds units on standby or out of service (Palisades and Crane). Running now means status OP, and the count is 94. The same fault touched one answer of the seventh batch (batteries switched on in 2021: 3,132 MW with four units not in operation, against 3,006 MW running), which was not kept, so nothing on this page changed.
+- **Wind and solar for the trade, filmed.** No finding of the eighth batch passed for everyone except the reserve's second line, which needs no film. Wind and solar against nuclear (item 30) is for the trade, and it was filmed so that you have it if you want it. Earlier trade items were not filmed.
 - Chain 880's unlanded branch also holds a state price map and an Easter film. This chain's figures are its own (January to September against the same months, not the twelve months to September), and so are its words.
 
-How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of the second to fifth scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md` and `round_y8.md`, and `docs/state/c920/posts/film_checks.md`.
+How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of the second to fifth scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md` and `round_y9.md`, and `docs/state/c920/posts/film_checks.md`.

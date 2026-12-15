@@ -236,3 +236,42 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
    - the fullest week, and the end of 2020;
    - the most of 2026 in March (415 million);
    - the 148 million barrels and 36% since then.
+
+## Part K: wind and solar farms against nuclear plants (session 25001, 15 December 2026, 21:16 to 22:00 UTC)
+
+**What was filmed.** No Part K finding passed round Y9 for the public except T3, which goes forward as J1's second line with no films of its own. K1 (q176, wind and solar farms out-made nuclear plants) is offered for the trade: every professional stopped in every draw. It is filmed so that Samuel has it ready, as Part I's and Part J's trade items were not. That is a choice: one trade item filmed when no public finding needed films. Nothing was padded.
+
+**The files.**
+- Two chart types, square and Reels, each with a thumbnail from its last frame, in `docs/research/motion/posts/c920/films/`: `windsun_run` and `windsun_bars`. The stills, square and 4:5, are in `stills/`.
+- The specs are built by `build_specs_k.py`, with 65 figure checks, all equal (`specs_check_k.txt`).
+- Every render ran through `runs/c920/render_locked.sh`.
+- No change to `motion/src/PostFilm.tsx`.
+- Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes all four films (`check_post_film_k_x.txt`, `check_post_film_k_ig.txt`, Reels with `--safe-bottom 0.13`): the run 15% and 16% empty, the bars 24% and 19%. Mended on the way:
+   - **The stills, first draft.**
+     - Both titles wrapped to four lines over the figure: the run's title was shortened.
+     - The bars' labels crowded: a 2021 bar was dropped and the labels shortened.
+     - The "wind and solar farms" note touched its line: raised (dy -75).
+   - **The square bars film.** 28% empty above the short 2016 bar. "In 2016, about a third of nuclear's" now stands there (checked: 32%), and the top was brought to 700 (24%).
+   - **The Reels bars film: seventeen renders.**
+     - With three bars and the figure above the plot, it stayed 26 to 28% empty.
+     - Mends that passed the check made overlaps, found on the contact sheets, not by the check:
+       - a larger scale ran the title to five or six lines into the figure;
+       - the figure inside the plot, over the tall nuclear bar, ran its words through the bar.
+     - Bars for every year (2001 to 2026), or every five years, with nuclear dashed, were emptier (26 to 33%): a rising series leaves its upper left bare.
+     - What passes and reads clean (19%): the figure inside the plot, narrow ("billion kWh / made Jan. / to Sept. by" and the short names "wind, sun" and "nuclear"), over the short 2016 bar moved to the first slot. On the fifteenth render "September by" and "wind, solar" touched the nuclear bar; on the sixteenth, the full stop of "made in Jan.".
+   - **The run, after film 64's reader.** The "600 billion kWh" tick label sat on the nuclear line, which stands near 600 in every year. The unit moved to the 400 tick and the 600 tick was dropped; stills and films were rendered again and the sheet read clean.
+2. **The header and title stand from frame one.** Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_windsun_*`. "ERW Research" and the title are on screen from 0.00 s in all four.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Two fresh agents (films 64 and 65), each shown six frames of one square film and nothing else. Both said correctly what the chart measures (`first5_k.md`, word for word).
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | windsun_run | US electricity from wind and solar farms and from nuclear plants, January to September of each year from 2001, billion kWh | yes | By 5 s the line has reached 2019, so the crossing comes after; the "600 billion kWh" tick sat on the nuclear line (film 64). The tick was mended; the crossing is left: the title says it from frame one, and the crossing fills the second half, as in Part J's film 62 |
+   | windsun_bars | nuclear 2026 against wind and solar farms 2016 and 2026, January to September, billion kWh | yes | The big figure shows a bar's value as that bar starts to grow, so 655 stands over a short red bar at 4.95 s (film 65). Left: the film grammar, already under Samuel's rulings (Part J's film 63) |
+
+4. **Every figure in words is a row's own value.** `build_specs_k.py` reads only `answers/q176.csv` and checks each figure it says against `answersK.json`: 65 checks, all equal. They include:
+   - each year's wind and solar and nuclear figure, 2001 to 2026;
+   - 2026 the only year above nuclear, from the first year held;
+   - the 10% (655 against 596);
+   - 2016's third (32%), and 2021 still below nuclear.
