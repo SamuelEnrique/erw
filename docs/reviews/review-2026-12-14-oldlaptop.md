@@ -4,9 +4,23 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 12:22 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 12:56 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **The twelfth thirty's eight with no answer, answered, and its two to refuse, refused by name** (sessions 23110 to 23118, research branch, not yet on the landing branch). Each figure equals a count with the csv module alone.
+  - "Which ERCOT load zone had the highest average day-ahead price in 2025?" Now: West, USD 42.72 per MWh; lowest South, 33.33. A new answer reads the eight load zones.
+  - "On how many days of 2025 did the South hub's day-ahead price go above $250 in at least one hour?" Now: 4 of 365 days (10 hours in all); by the real-time price, 22 days.
+    - Same answer, eleventh thirty's ma08: a count of day-ahead hours below zero now leads with the day-ahead count (341 of 8,760 at the West hub in 2025).
+  - "Average 10-year Treasury yield over July to September 2025?" Now: 4.26% over 64 business days; it fell from 4.26% to 4.16%.
+  - "Over March to May 2025, how often was NP15's real-time price below zero?" Now: 1,221 of 8,832 15-minute intervals (13.8%); 271 of 2,208 day-ahead hours. A new answer reads CAISO's real-time hub prices.
+    - Also now answered: an earlier set's "average real-time price at NP15 in 2025", written to be refused because no answer read it: USD 37.26 against 38.23 day-ahead.
+  - "Implied heat rate of ERCOT North day-ahead against Henry Hub over 2025?" Now: 9.61 MMBtu per MWh (the mean of 365 daily values, the trader view's rule); 9.36 as the ratio of the year's means. The card says it is not a plant's heat rate.
+  - "How many GW of utility-scale solar did the US add in 2025, against 2024?" Now: 29.7 GW (29,709 MW) began operating in 2025 and still runs; 31.2 GW in 2024.
+  - "How much did US data center construction spending grow from 2024 to 2025?" Now: USD 49.7 billion in 2025, 14.9 billion (42.9%) more than 2024.
+  - "Of the projects that entered SPP's queue in 2018, how many withdrew and how many reached operation?" Now: of 135, 92 withdrew, 1 reached operation, 42 still waiting.
+  - "Revenue multiples of growth rounds" and "Series A rounds this year, and who led them": now refused, naming the deal tracker held by license.
+- **Not meant:** a new helper script overwrote a tracked script of the same name in the research tree; seen before any commit and restored from git.
 
 - **The twelfth thirty's three held but refused, answered** (sessions 23107 to 23109, research branch). Each figure equals a count with the csv module alone.
   - "On average over 2025, how much higher was Brent than WTI?" Was: refused for two prices. Now: Brent USD 69.14, WTI 65.39, Brent higher by 3.75 a barrel.
