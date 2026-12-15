@@ -70,6 +70,34 @@ Approved to energize, MW, 23 dated documents (10 new, 13 already in the public t
 - Observed non-simultaneous monthly peak of the approved loads, as each overview names the month: 3,966 MW (June 2026),
   4,370 (July), 4,316 (August), 4,132 (September), 5,115 (October).
 
+## ERCOT's Batch Zero, utility by utility, as their SEC filings state it (session 21036, 15 December)
+
+Batch Zero is ERCOT's one-time transitional process for large loads, approved by the PUCT on 18 June 2026; AEP's
+10-Q: it "applies primarily to large electric loads of 75 MW or greater and serves as the precursor to ERCOT's future
+recurring batch interconnection framework". Four of the Texas wires utilities file with the SEC. Their 10-Qs since
+July were read once each (19 requests through the SEC connector's client, `runs/c900/sec_pipe/periodic.py`; CenterPoint's
+twelve since 2024), and Oncor's two releases from the files already saved for its queue. Each figure in its own words
+(`runs/c900/sec_pipe/*_batchzero.out`, `cnp_batchzero.out`, Oncor's from `runs/c900/raw_oncor/`).
+
+| Utility (filing, filed) | What it states |
+|---|---|
+| Oncor (release, 6 Aug 2026) | "approximately 44 gigawatts of large-load requests are expected to be eligible as base or studied load", about 27 GW base and 17 GW studied, which "also include approximately 8 gigawatts of existing interconnected large load that is ramping up"; about USD 2 billion of collateral for Batch Zero projects |
+| Oncor (release, 5 Nov 2026) | ERCOT's "conditional classification": "approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW has been classified as studied load", pending an ERCOT audit "expected in December 2026"; a final transmission plan "not expected until fall of 2027" |
+| AEP Texas (AEP's 10-Q, 30 Jul 2026) | Letters of Agreement for about 45 GW of incremental load by 2030, about 40 GW of it seeking Batch Zero; about USD 2 billion of financial security received in July; "ERCOT expects to provide load ramp information to eligible Batch Zero projects in April 2027" |
+| AEP Texas (AEP's 10-Q, 28 Oct 2026) | Letters of Agreement for about 49 GW by 2031; the security is for "the 45 gigawatts of prospective load seeking consideration for participation in the Batch Zero process through 2032"; after the Governor's direction of August 2026, "ERCOT has currently paused Batch Zero classification and study activity and stated it will not authorize large loads to energize until verification is complete" |
+| CenterPoint Houston Electric (10-Q, 28 Jul 2026) | "approximately 14 gigawatts of its potential large-load customers are eligible to be considered part of ERCOT's Batch Zero process"; about USD 900 million of contributions or security |
+| CenterPoint Houston Electric (10-Q, 27 Oct 2026) | "originally submitted approximately 14 gigawatts"; "10 gigawatts of its previously submitted base load demand and approximately two gigawatts of its previously submitted studied load demand remain" |
+| TNMP (TXNM's 10-Qs, 31 Jul and 30 Oct 2026) | no gigawatts: "an increase in transmission interconnection requests"; Batch Zero deposits of USD 29.5 million (30 June), then 51.8 and 52.7 million (30 September) |
+
+- **Not added together:** each counts a different stage (Oncor: ERCOT's classification; AEP Texas: load seeking
+  consideration under its letters; CenterPoint: what remains after its submission). At the three, it is on the order of
+  45, 45 and 12 GW: several times the 9,456 MW ERCOT has approved to energize in three years.
+- **The next dates the filings give:** ERCOT's audit (Oncor, December 2026), load ramp information to eligible
+  projects (AEP, April 2027, written before the pause), a transmission plan (Oncor, fall 2027). A load in Batch Zero
+  that was not already energized waits at least for these; that is the filings' timetable, not a measured wait.
+- **The two accounts of the pause differ in time, not in fact:** AEP's 10-Q of 28 October says classification is
+  paused; Oncor's release of 5 November says it has received a conditional classification. Both stand as written.
+
 ## For the method note (after 20 December: row AF10 of `docs/state/after_freeze.md`)
 
 > ERCOT's approved-to-energize figure is also held from 13 dated documents the connector does not reach: its Monthly
