@@ -31,7 +31,7 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
 - **Asked of chain 900:** row C925-1 in `docs/state/landing_request_window1.md`, one command on the data machine
   (`runs/c925/sec_fetch.py`, the SEC connector's own client, no data lock). Until it runs, Part B has no new filing.
 - **Built and tested meanwhile:** the fetch, the reader, the table builder, the coverage sheet and the method note
-  draft. 14 tests pass (`tests/test_session24103_c925_fetch.py`, `tests/test_session24105_c925_rows.py`).
+  draft. The tests pass (`tests/test_session24103_c925_fetch.py`, `tests/test_session24105_c925_rows.py`).
 
 ## Part A: the list (written before any filing was read)
 
