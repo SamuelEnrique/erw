@@ -9,12 +9,17 @@ Rows come from two kinds of reader, named in each row's x_reader:
   same exhibits are left out; their 10-Qs and 10-Ks are the generic reader's. FirstEnergy's "total" cells (contracted
   plus pipeline, as the deck prints them) are left out: a row is one stage. Figures in percent, dollars or counts
   of studies are not MW and are left out.
+- (session 24115) chain 900's PG&E table, warehouse/output/analysis_internal/pge_data_center_pipeline.csv, which only
+  the data machine holds (runs/c900/pge_slides.py): PG&E's slides print each stage's MW without a unit beside it, so
+  the generic reader finds nothing in them. When the file is there, its rows are taken (the deck's stage label as the
+  stage words; "Total" left out) and the generic reader's rows from the same slides are left out; PG&E's releases and
+  periodic filings stay the generic reader's. When it is not there, the coverage sheet says so.
 A parent whose documents name no data-center or large load with a figure is one row saying so (status "none named").
 Nothing is summed. No request.
 
-    python -I runs/c925/build_table.py [--dir runs/c925/extract] [--out DIR]
+    python -I runs/c925/build_table.py [--dir runs/c925/extract] [--out DIR] [--pge PATH]
 Writes, in DIR (default runs/c925/table/): large_load_utility_filings.csv, coverage.csv, not_taken.csv.
-On the data machine, chain 900 writes the table under the lock with --out warehouse/output/analysis_internal.
+On the data machine, runs/c925/write_internal.sh builds, checks and copies the one table under the lock (row C925-2).
 """
 import csv
 import datetime as dt
@@ -112,6 +117,38 @@ def fe_rows(par):
     return out, skipped
 
 
+PGE_TABLE = os.path.join(ROOT, "warehouse", "output", "analysis_internal", "pge_data_center_pipeline.csv")
+PGE_STAGE = {"Intake & Preliminary Engineering": "asked", "Application & Preliminary Engineering": "asked",
+             "Final Engineering": "in study", "Interconnection Construction Agreement": "under agreement",
+             "Construction": "under agreement"}  # by the first stage the label names, as the generic list classes the words
+
+
+def pge_rows(par, path):
+    """PG&E's slides, as chain 900's table holds them: one row a stage, column date and deck (a deck prints the quarter
+    before and the quarter, so a quarter can stand twice, as first printed and as restated)."""
+    out, skipped = [], []
+    if not os.path.exists(path):
+        return out, skipped, False
+    for r in read_csv(path):
+        url = r["source_url"]
+        if r["stage"] == "Total" or r["stage"] not in PGE_STAGE:
+            skipped.append(dict(slug="pge", filed=r["deck_filed"], doc_url=url, figure=f"{r['mw']} MW ({r['stage']})",
+                                why="a total of the stages (the deck's)" if r["stage"] == "Total" else "a stage label not in the list"))
+            continue
+        x = base_row("pge", par, r["deck_filed"], url)
+        v = int(str(r["mw"]).replace(",", ""))
+        x.update(parties="Pacific Gas & Electric Co", mw=str(v), status=PGE_STAGE[r["stage"]], x_utility_basis="named",
+                 x_state="CA", x_state_basis="the named company's one state in EIA-861", x_grid="CISO",
+                 x_grid_basis="the named company's balancing authority in EIA-861", x_value_as_written=f"{v:,}", x_unit_as_written="MW",
+                 x_measure_words="Data Center Pipeline, " + r["stage"], x_stage_words=r["stage"], x_stage_basis="the deck's stage label",
+                 x_period=r["as_of"], x_reader="runs/c900/pge_slides.py (chain 900), warehouse/output/analysis_internal/pge_data_center_pipeline.csv",
+                 x_found_again="yes" if (f"{v:,}" in r["x_words"] or str(v) in r["x_words"]) else "no: figure")
+        if r.get("x_note"):
+            x["x_found_again"] += " (" + r["x_note"][:90] + ")"
+        out.append(x)
+    return out, skipped, True
+
+
 def nwe_rows(par, ops, ul):
     """NorthWestern's releases: chain 900's reader kept each figure's whole sentence; the generic reader reads those
     sentences, so the stage and date words are found the same way as every other parent's."""
@@ -141,6 +178,7 @@ def main():
     a = sys.argv[1:]
     d = a[a.index("--dir") + 1] if "--dir" in a else os.path.join(HERE, "extract")
     outdir = a[a.index("--out") + 1] if "--out" in a else os.path.join(HERE, "table")
+    pge_path = a[a.index("--pge") + 1] if "--pge" in a else PGE_TABLE
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     ops, ul, par = R.companies()
     generic, skipped, docs = R.build(d) if os.path.isdir(d) else ([], [], [])
@@ -148,6 +186,8 @@ def main():
     for x in generic:
         if x["x_slug"] in BESPOKE and (x["x_form"] == "8-K" or x["status"] == "none named"):
             continue
+        if x["x_slug"] == "pge" and os.path.exists(pge_path) and re.search(r"presentation", x["source_url"], re.I):
+            continue  # PG&E's slides are chain 900's table's
         x["x_reader"] = "runs/c925/large_load_rows.py"
         rows.append(x)
     for f in (exelon_rows, fe_rows):
@@ -155,6 +195,9 @@ def main():
         rows += rs
         skipped += sk
     rs, sk = nwe_rows(par, ops, ul)
+    rows += rs
+    skipped += sk
+    rs, sk, pge_held = pge_rows(par, pge_path)
     rows += rs
     skipped += sk
     for x in rows:
@@ -190,7 +233,8 @@ def main():
         ok = [x for x in dd if x.get("status") == "200"]
         qs = sorted({x["period"][:7] for x in ok if x["form"] in ("10-Q", "10-K", "20-F", "40-F") and x["period"]})
         rr = [x for x in rows if x["x_slug"] == s and x["status"] != "none named"]
-        bespoke = BESPOKE.get(s, "")
+        bespoke = BESPOKE.get(s, "") or (("runs/c900/pge_slides.py's table" + ("" if pge_held else " (not on this machine: PG&E's slides not read)"))
+                                         if s == "pge" else "")
         state = ("rows" if rr else "none named") if (ok or (bespoke and rr)) else "not read"
         cov.append(dict(rank=u["rank"], slug=s, parent=u["parent"], cik=u["cik"], documents_read=len(ok), documents_failed=len(dd) - len(ok),
                         periodic_periods_read=";".join(qs), first_filed=min((x["filed"] for x in ok), default=""),

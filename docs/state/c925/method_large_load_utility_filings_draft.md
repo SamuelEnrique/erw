@@ -91,7 +91,12 @@ document's sha256 is kept; its text stays on the data machine.
 
 Three parents' slides and releases were read first by chain 900, with patterns written for each: Exelon's slides,
 FirstEnergy's decks (its state table of contracted and pipeline demand by horizon year) and NorthWestern's releases.
-Their rows come from those readers (`x_reader`); their 10-Qs and 10-Ks are read as every other parent's. FirstEnergy's
+Their rows come from those readers (`x_reader`); their 10-Qs and 10-Ks are read as every other parent's. PG&E's slides
+print each stage's megawatts without a unit beside the figure, which the generic reader does not read; chain 900's
+table of them (`analysis_internal/pge_data_center_pipeline`, read on the data machine) gives those rows, by the
+deck's stage labels: application and preliminary engineering is asked, final engineering in study, interconnection
+construction agreement and construction under agreement; the deck's total is left out. A deck prints the quarter
+before and the quarter, and both columns are rows. FirstEnergy's
 "total" cells, its own sum of contracted and pipeline, are left out: a row is one stage.
 
 ## A parent that names none

@@ -37,4 +37,4 @@ development rows,216,rows of runs/c925/dev_rows.csv
 development rows' parents,16,x_slug values of dev_rows.csv
 development rows found again,216,x_found_again == yes
 utilities whose 10-Q or release passages the research pass quoted with a figure,14,utility values of docs/research/large_load/utilities_2026-11-26.csv with an SEC passage naming MW or GW
-tests passed,18,runs/c925/test_rows.out (pytest of the two c925 test files)
+tests passed,20,runs/c925/test_rows.out (pytest of the two c925 test files)

@@ -1257,3 +1257,6 @@ on the data machine, from the main checkout with that head merged (no push to ma
   note waits for 20 December (row AF-C925-1 of `docs/state/after_freeze.md`).
 - Tried here on chain 900's readers alone (no extract yet): 179 rows, the validator's PASS with 0 errors and 0
   warnings (`runs/c925/validate_c900only.out`).
+- Since session 24115 the build also takes chain 900's `warehouse/output/analysis_internal/pge_data_center_pipeline.csv`
+  when it is there (only on the data machine): PG&E's slides print MW without a unit, which the generic reader cannot
+  read. The coverage sheet says "not on this machine" when it is absent.

@@ -4,6 +4,13 @@ Portable laptop, one window, sessions 24100 on, branch `wip/c925-large-load`. In
 20 December is honoured (no page, no landing, no table written from here). Model spend USD 0. Every figure below is
 counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_counts.csv`. Newest first.
 
+## 11:20 UTC: PG&E's slides
+
+- PG&E's slides print each stage's MW with no unit beside the figure, so the generic reader would find nothing there.
+  The table now takes chain 900's PG&E table when it is present (the data machine): the deck's stage labels as
+  stage words, its total left out, both columns of each deck kept.
+- The table builder has its own tests (`tests/test_session24115_c925_table.py`).
+
 ## 11:16 UTC: the reader tried on more real text
 
 - Still waiting for the fetch (C925-1). Meanwhile the reader was tried on every filing passage already in the
