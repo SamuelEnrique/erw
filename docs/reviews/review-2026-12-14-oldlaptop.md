@@ -4,11 +4,22 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 07:24 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 08:16 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
-- **For your word: the full test list was stopped for low memory at 07:23 UTC** (session 23082's, in the research tree; 1,991 MB of 7,488 free). Not run again unattended. Session 23082 (`d5adb105f`) is pushed with its 13 neighbouring tests passed, and is not on the landing branch: the landing gate is that list. To go on: say "run the list again", or close other programs first.
+- **For your word: the full test list was stopped for low memory at 07:23 UTC** (session 23082's, in the research tree; 1,991 MB of 7,488 free). Not run again unattended. Sessions 23082 to 23090 are pushed (`wip/c910-research` at `989bb8504`), each with its neighbouring tests passed, and none is on the landing branch: the landing gate is that list. To go on: say "run the list again", or close other programs first.
+- **Nine of the tenth thirty mended on the research branch (07:24 to 08:15 UTC), none landed.** Each figure equals a count with the csv module alone, unless said.
+  - Henry Hub 2023 against 2025: USD 2.53 against 3.52 per MMBtu, up 0.99 (38.9%).
+  - ERCOT's grid CO2 rate, 2025 against 2023: 314.6 against 336.7 kg per MWh.
+  - The gap between ERCOT's Houston and West hubs in 2025: USD 34.47 against 33.74 per MWh, 0.73 apart.
+  - "June to August 2025 against the same months of 2024", at North: USD 35.40 against 28.62 (day-ahead); 32.02 against 25.89 (real-time).
+  - CAISO's least wind curtailment of 2021 to 2025: 2021, 78,477 MWh. SPP's most of the last three whole years: 2024.
+  - An ERCOT hub's lowest price: South 2025 day-ahead USD -1.81 (5 January, 03:00 Central), real-time USD -86.84 (23 September).
+  - The 10-year Treasury yield over 2025 (a new answer, the Board's H.15): 4.57% to 4.18%, down 39 basis points.
+  - A rate a bank charges on a loan: now refused by name, saying the Treasury yields are held.
+  - "A 300 MW data center" with no word for when it draws power: now refused by name, saying to write flat or a window of hours. With "flat": ERCOT USD 85.2 million and 805,512 t of CO2; CAISO USD 89.7 million and 484,366 t (the tons equal the stored csv count; the dollars not checked by hand).
+- **Found on the research branch only:** its method note linked `battery_carbon.md` (written in session 23031), which test 12213 forbids. Unlinked in 23090. The landing branch's note never had it.
 - **Landings go on: main holds rows C910-1 to C910-40** (chain 900's merge of 06:40 UTC). Rows C910-41 to C910-43 wait, each gated on `wip/c910-research-land-no8` (now `15ffff131`).
 - **Ninth thirty after its mends: 20 of 24 as asked, 0 wrong, 6 of 6 refusals.** Tenth thirty, first asking: 12 of 24 as asked on the branch (9 on main), 0 wrong; 4 held but refused for naming two years, months or hubs; 4 with no answer.
 - **Three more of the ninth thirty answered or refused by name** (06:34 to 06:47 UTC; landing branch `6c5e3b025`, 852 passed; row C910-42).
