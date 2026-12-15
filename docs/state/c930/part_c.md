@@ -15,7 +15,7 @@ test runs with no key. Kept current as the tries go.
   `series.py` (C21, C25, C37, C82); `events.py` (C10, C11, C19); `build.py` (C22, C23, C24); the rest in the table below.
 - Before the run: the 30 test files that load `warehouse/thesis/` and tests 78 and 103, with `OPENBLAS_NUM_THREADS=1`
   and `RESEARCH_GENERAL=off`; then `runs/c930/packet.py` for a niche (no key: a stand-in researcher) to read the writer's
-  four calls word for word before spending on a model. At 19:28 UTC on 15 December a packet for time to connect built
+  four calls word for word before spending on a model. At about 19:25 UTC on 15 December a packet for time to connect built
   so from the branch with every change to C97 (`exit=0`, calls A to D, the new words in place, nothing else moved).
 - What no change in the tool can give: the warehouse's missing series, by niche, in `gaps.md` ("In short, by niche").
   Two niches wait for a table before the tool writes them at all (the queue's withdrawn total, C32; pellet export
