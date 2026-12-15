@@ -13,8 +13,12 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   `/data/methods/private_data`, which no page links to.
 - **The marginal CO2 answer checked by hand on real rows:** a flat 100 MW load in 2025 gives 475,222 t in ERCOT and
   365,357 t in CAISO at EPA AVERT's marginal rate. A plain count gives the same figures to the thousandth of a ton.
-- **Next:** window 910's documents, then the data machine's daily run, started by hand. AVERT's two tables are now in
-  the archive, so a code machine can restore them (window 910's ask).
+- **Landed 03:24, deployed 03:27: window 910's documents**, with the evidence comparison
+  (`docs/accelerator/evidence_2026-12-14.md`), less the six held files. 0 differences on the live pages.
+- **The data machine's daily run started by hand at 03:28.** AVERT's two tables are now in the archive, so a code
+  machine can restore them (window 910's ask).
+- **Next:** window 910's newer Research rows (C910-22 to C910-27, checked: the whole suite adds no failure) after the
+  run; then window 906's C906-2 and C906-3.
 - **Six of window 910's files held off main (my decision, 01:37):** its hand read of the extracted deals, facilities and
   policy rows keeps each sample row's id, and those rows are held (license needed). On main they would stop the daily
   run at its held-data check, as on 12 and 13 December. The repository is public, so three of its run files with the
