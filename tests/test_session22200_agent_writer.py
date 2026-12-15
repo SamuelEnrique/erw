@@ -335,6 +335,31 @@ class WhoOwns(unittest.TestCase):
         self.assertIn("Who owns, in its page's words: \"Golden Pass LNG was developed by a joint venture of QatarEnergy", EV.notes_block(offered, store))
 
 
+class JointVentures(unittest.TestCase):
+    """C28, both readers of LNG try 2 of chain 930: Cameron LNG and Golden Pass, joint ventures, written Subsidiary."""
+
+    def stand(self, passage):
+        r = Stand()
+        r.source("https://www.eia.gov/x", cited=passage)
+        return r
+
+    def test_a_company_a_passage_calls_a_joint_venture(self):
+        r = self.stand("Golden Pass LNG was developed by a joint venture of QatarEnergy and ExxonMobil, which own 70% and 30%.")
+        self.assertTrue(R.joint_venture("Golden Pass LNG", r))
+        r = self.stand("Cameron LNG, a joint venture of Sempra Infrastructure, TotalEnergies, Mitsui and Japan LNG Investment, operates three trains.")
+        self.assertTrue(R.joint_venture("Cameron LNG", r))
+
+    def test_a_company_that_formed_one_is_not(self):
+        r = self.stand("Sempra Infrastructure formed a joint venture with TotalEnergies for the expansion.")
+        self.assertEqual(R.joint_venture("Sempra Infrastructure", r), "")
+        r = self.stand("Kinder Morgan is a joint venture partner in Elba Liquefaction.")
+        self.assertEqual(R.joint_venture("Kinder Morgan", r), "")
+
+    def test_the_assembly_reads_it(self):
+        src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+        self.assertIn('jv = joint_venture(name, r) if status == "Subsidiary" else ""', src)
+
+
 class WhatAnOrderDecides(unittest.TestCase):
     """C11, LNG try 1 of chain 930 (both readers): "Trains 4 and 5, authorized at 515 Bcf/yr" for DOE's order of 30 April
     2026, which vacated Train 5 and cut the volume to 350 Bcf/yr; the passages shown were the order's opening."""
@@ -374,6 +399,23 @@ class CallBDeals(unittest.TestCase):
     written "Subsidiary"; lenders a release names written "not named". C16: three titles "rose every year"."""
 
     SRC = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
+
+    def test_a_sale_is_its_whole_price_and_a_decision_is_no_round(self):
+        """C27, both readers of LNG try 2 of chain 930: Sempra's cash at closing alone; Delfin's project cost as a round."""
+        self.assertIn("A sale's or a merger's amount is its whole price as the cited filing gives it", self.SRC)
+        self.assertIn("decision (project cost)", self.SRC)
+
+    def test_every_operating_asset_s_owner_is_a_company(self):
+        """C29, both readers of LNG try 2 of chain 930: Freeport LNG and Cove Point had no row."""
+        self.assertIn("the owner of every operating asset of the niche the notes or the series name", self.SRC)
+
+    def test_no_event_joined_to_a_value_by_time_words(self):
+        """C26, both readers of LNG try 2 of chain 930: the March export high "came after" the Strait of Hormuz closed."""
+        self.assertIn("A series' value is never joined to an event by words of time", self.SRC)
+
+    def test_not_known_is_never_what_a_passage_answers(self):
+        """C30, reader b of curtailment try 1 of chain 930: the plan's drivers and EDAM's next members asked as unknown."""
+        self.assertIn("never ask what a cited passage answers", self.SRC)
 
     def test_the_year_s_offers_and_mergers_are_capital_rows(self):
         self.assertIn("An offer to buy a company that works in the niche or to take it private, and a merger of two such companies", self.SRC)

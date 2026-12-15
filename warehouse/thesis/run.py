@@ -1944,6 +1944,14 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         f"An offer to buy a company that works in the niche or to take it private, and a merger of two such companies, made from "
         f"{day_words(since.isoformat())} on, is a capital row too: kind says which, as its source states it, and amount is the "
         "price or the value the source gives. The capital rows of that span come before older ones. "
+        # chain 930 (C27, both readers of LNG try 2 of chain 930: Sempra's sale of 45% of Sempra Infrastructure Partners
+        # written as its USD 4.56 billion of cash at closing, where the 8-K adds USD 5.34 billion of notes; Delfin's USD 5
+        # billion, the project's cost at its investment decision, written as a round)
+        "A sale's or a merger's amount is its whole price as the cited filing gives it, cash and notes and debt taken on "
+        "together (\"USD 4.56 billion in cash at closing and USD 5.34 billion of promissory notes\"), never the cash at closing "
+        "alone when the passage gives more; a project's cost at its final investment decision is kind \"final investment "
+        "decision (project cost)\", never a round or a financing, and the financing of it is a row of its own when a passage "
+        "gives one. "
         # chain 930 (both readers of LNG try 1 of chain 930: NextDecade's USD 3.5 billion notes, which repaid Phase 1 bank
         # borrowings, and Cheniere Partners' notes for general purposes read as new money for capacity)
         "A bond or a loan whose cited passage says it repays, refinances or redeems earlier debt says so in kind "
@@ -1960,7 +1968,12 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # called the largest; Jupiter Power in Capital with no row; no engine or turbine supplier)
         "each sub-segment the scope names has a company where the notes name one that works in it (for storage on a grid, "
         "the owners and operators of the batteries there and the makers whose systems they install), and a company a capital "
-        "row names that builds, owns or operates in the niche has a row here too; kind is what the company is in the niche (for example \"Reactor "
+        "row names that builds, owns or operates in the niche has a row here too; "
+        # chain 930 (C29, both readers of LNG try 2 of chain 930: Freeport LNG and Cove Point, two of the nine operating
+        # terminals, had no row while the notes named them)
+        "the owner of every operating asset of the niche the notes or the series name (each terminal, plant, mine or "
+        "network) has a row, with the asset named in value; "
+        "kind is what the company is in the niche (for example \"Reactor "
         "developer\"); metric is \"Role in the niche\" and value is one line from the sources on what it does there, in "
         "words: a figure is written in it only when the figure is the point of the line and a cited passage gives it. "
         # session 14500: the company's status and its latest round, only as the notes state them
@@ -2128,6 +2141,15 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "A month's total (a volume, an output, a count of the month) is set against the same month of another year or a month "
         "of the same number of days, and never ranked as the highest or lowest among months of other lengths: a total of 30 "
         "days below one of 31 says nothing of the rate. "
+        # chain 930 (C26, both readers of LNG try 2 of chain 930: "the March high came after the Strait of Hormuz closed",
+        # while March was 0.7% a day above December 2025, before the closure)
+        "A series' value is never joined to an event by words of time (\"after\", \"following\", \"since\", \"as\") unless a "
+        "cited passage says the event moved that measure; when the series stood near the same level before the event, the "
+        "Fact says so with that earlier value. "
+        # chain 930 (C30, reader b of curtailment try 1 of chain 930: "the release does not say what drives the rest", where
+        # it does; "which further utilities have dates to join" as not known, where two cited pages name them)
+        "A risk's \"not known\" and an open question never ask what a cited passage answers: read every passage of the "
+        "notes on that subject first, and ask what is left open after it. "
         "No two titles say the same thing in the same words: each says how its own series moved (by how much in words, "
         "faster or slower than before, from when). A yearly series whose last value is for a year before this one says, in "
         "its Fact's second sentence, what a cited passage gives of this year's change in the same subject, with its date, "
@@ -4075,6 +4097,12 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
             if owned:
                 log(f"    company {name}: a cited passage says another company owns it ({owned[:110]!r}); status Subsidiary")
                 status = "Subsidiary"
+        jv = joint_venture(name, r) if status == "Subsidiary" else ""
+        if jv:
+            # chain 930 (C28, both readers of LNG try 2 of chain 930: Cameron LNG and Golden Pass, joint ventures, written
+            # "Subsidiary"): a company a cited passage calls a joint venture is Private, its owners named in value
+            log(f"    company {name}: a cited passage calls it a joint venture ({jv[:110]!r}); status Private, not Subsidiary")
+            status = "Private"
         if not status and (listed or ticker) and operating_utility(name):
             # the same run, where no passage said who owns Georgia Power: an operating utility named for its state or
             # region is not made Public by a security of its own on the SEC list (its notes trade; its shares are its
@@ -4884,6 +4912,23 @@ def owned_by(name, r):
     pats = [rf"\b{n}\b,? (?:is |was )?(?:a |an |the )?(?:wholly[- ]owned |regulated |utility |operating |indirect )*(?:subsidiary|unit|arm|affiliate) of\b[^.;]{{0,60}}",
             rf"\b[A-Z][\w&. ]{{2,40}}?(?:'s)? (?:wholly[- ]owned |regulated |utility |operating )*(?:subsidiar(?:y|ies)|units?),? (?:[A-Z][\w&. ]{{2,40}}(?:,| and) )*{n}\b",
             rf"\bsubsidiar(?:y|ies) of [^.;]{{0,60}}?[:,] (?:[A-Z][\w&. ]{{2,40}}(?:,| and) )*{n}\b"]
+    for x in r.sources.values():
+        for passage in [x.get("title") or ""] + list(x.get("cited") or []):
+            for pat in pats:
+                m = re.search(pat, passage)
+                if m:
+                    return m.group(0)
+    return ""
+
+
+def joint_venture(name, r):
+    """Chain 930 (C28): the words of a cited passage that call the company a joint venture ("Golden Pass LNG was developed by
+    a joint venture of QatarEnergy and ExxonMobil", "Cameron LNG, a joint venture of Sempra, TotalEnergies, Mitsui and
+    Japan LNG Investment", "the joint venture IONNA"), else "". A company that formed a joint venture is not one."""
+    n = re.escape(name)
+    pats = [rf"\b{n}\b,? (?:is |was )?(?:a |an |the )?(?:[\w%/-]+ ){{0,3}}joint venture\b(?! with| partner| interest| stake| agreement)",
+            rf"\b{n}\b (?:is |was )?(?:developed|owned|built|formed|operated) by a joint venture\b",
+            rf"\bjoint venture,? {n}\b"]
     for x in r.sources.values():
         for passage in [x.get("title") or ""] + list(x.get("cited") or []):
             for pat in pats:
