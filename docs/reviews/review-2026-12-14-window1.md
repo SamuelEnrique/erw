@@ -32,7 +32,8 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   20 withdrawn, 35 still waiting. Of 51 of 100 to 300 MW: none for certain, two possibly.
 - **Part E, one more lead:** Douglas County PUD (Washington), 5 requests: no list of load requests, so no wait.
 - **Landed 06:04, deployed 06:08 (0 differences), landing F:** window 910's rows C910-36 and C910-37. **Landing G** (C910-38
-  to C910-40) landed 06:40, deployed 06:44 (0 differences). **Landing H** (C910-41, the ninth thirty's two mends) follows.
+  to C910-40) landed 06:40, deployed 06:44 (0 differences). **Landing H** (C910-41, the ninth thirty's two mends) landed 07:17, deployed 07:20 (0 differences).
+  **Landing I** (C910-42 and C910-43) follows.
 - **Part E, three more utilities, none with a list of requests:** Chelan County PUD (Washington) states 1,428 MW of
   requests in its queue against about 228 average MW of load. Exelon's slides state a pipeline in 11 of 12 quarters,
   but name it five ways (6+ GW of expected data-center growth at the end of 2023; ~11 GW of "high probability" load
