@@ -116,7 +116,7 @@ The brief allows at most eight. Six are kept: the three that passed the reader p
 - **Source:** EIA-860M (October 2026).
 - **Be careful about:**
   - The capacity is nameplate.
-  - The cause (federal orders, delayed retirements) is not in the warehouse, and five of six professionals asked for it.
+  - The cause (federal orders, delayed retirements) is not in the warehouse, and all six professionals in round Y2 asked for it.
 - **Stills:** `coal_run_*`, `coal_bars_*`.
 
 **5. Texas's sun beat coal (q16), for 29 December.**
