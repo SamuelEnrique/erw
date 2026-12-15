@@ -11,6 +11,10 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
   known. Its forecast step has run since 06:52 (about 3 hours on 13 December); it commits and pushes the page files
   last, and I take snapshots around that push. Its two live-set steps were skipped by the loader's guard, because
   Supabase's `sources` still holds the old extra IEA row; removing it is your command (`load.py --prune`).
+  **Its task reached its 6-hour limit at 09:28** (`-ExecutionTimeLimit` 6 hours in
+  `scripts/register_data_machine_daily.ps1`): Task Scheduler stopped only the launcher, and the run itself goes on under
+  the lock. A run started by hand at 03:28 with a 3-hour forecast step passes 6 hours; whether the limit should be
+  longer is for your read. I have not changed it.
 - **Part E, large-load waits:** no list of requests found beyond those already followed. Bounds and context from the
   utilities' own filings (Texas's Batch Zero, FirstEnergy, Exelon, PPL, APS, NorthWestern, Avista, AEP's Piketon
   campus) are in `docs/reviews/ercot-large-load-history-2026-12-14.md`; the waits note's text for after 20 December
