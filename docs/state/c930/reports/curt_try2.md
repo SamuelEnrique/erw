@@ -8,8 +8,7 @@ Definition: Curtailment is wind and solar output that the California Independent
 In scope:
 - CAISO's monthly curtailment of wind and solar output, by reason and by resource type [S19]
 - Transfers of surplus output through the WEIM and the EDAM, and the body that is to govern those markets [S112, S10, S110]
-- Battery plants on the CAISO grid and the companies that own them [S102, S105, S5]
-- Long-term contracts for solar with storage signed by California utilities and community choice aggregators [S18, S15]
+- Long-term solar contracts signed by California utilities and community choice aggregators [S18, S15]
 - California procurement orders and CAISO transmission plans that set what is built [S7, S13]
 - Federal tax and permitting rules that apply to new wind and solar plants [S115, S8]
 Out of scope:
@@ -19,8 +18,7 @@ Out of scope:
 Sub-segments:
 - Curtailment on the CAISO grid: wind and solar output dispatched below what the resources could deliver, by economic bid, self-schedule or exceptional dispatch [S19]
 - Exports through Western markets: real-time and day-ahead transfers that carry surplus output from CAISO's area to other balancing areas [S112, S10]
-- Grid batteries: battery plants connected to the CAISO grid, owned by independent power producers and under contract to utilities and community choice aggregators [S102, S105]
-- Contracted solar with storage: solar plants paired with batteries under long-term contracts with California buyers [S18, S15]
+- Contracted solar: solar plants paired with batteries under long-term contracts with California buyers [S18, S15]
 Terms:
 - Curtailment: CAISO counts economic curtailment as a resource's dispatch upper limit minus its real-time dispatch schedule, self-schedule curtailment as its self-schedule minus that schedule, and exceptional dispatch curtailment as the dispatch upper limit minus the exceptional dispatch value. [S19]
 - Western Energy Imbalance Market: CAISO's real-time market across Western balancing areas, in financially binding operation since 1 November 2014. [S112]
@@ -78,7 +76,7 @@ The companies are developers and owners of solar and battery plants (Avantus, Ar
 | Avantus |  | Private | Solar and storage developer, owner and operator | Develops, owns and operates utility-scale solar with storage in California and the Desert Southwest, backed by strategic investment from KKR and EIG; holds 20-year contracts with PG&E for Buttonbush 1A and 1B and with Clean Power Alliance for Rexford 2 | Corporate credit facility, USD 1.28 billion, November 2026, SMBC administrative agent and lead arranger | 2026-11-17 | S18, S15, S108 |
 | Arevon Energy |  | Not stated | Solar and storage developer, owner and operator | Owns and operates the Nighthawk battery plant in Poway, operational since August 2026 for PG&E, and is building the 250 MW/1,000 MWh Cormorant plant in Daly City for MCE, due online in 2027 | Financing package, USD 920 million, March 2026, Nighthawk Energy Storage Project, CIBC left lead arranger | 2026-08-12 | S101, S102, S103 |
 | MN8 Energy |  | Private | Solar and storage independent power producer | Owns the Pome stand-alone battery in Poway; founded within Goldman Sachs and operating independently since 2022, it completed its acquisition of Greenbacker Renewable Energy Company LLC on 1 December 2026 | Corporate credit facility, USD 650 million, May 2026, J.P. Morgan lead arranger and bookrunner | 2026-12-01 | S105, S106, S107, S119 |
-| Ormat Technologies | NYSE: ORA | Public | Battery plant owner | Owns the 80 MW/320 MWh Shirk battery energy storage system in Visalia, whose commercial operation Ormat announced on 12 March 2026 | not applicable | 2026-03-12 | S5, S118 |
+| Ormat Technologies | NYSE: ORA | Public | Power producer | Owns the 80 MW/320 MWh Shirk battery energy storage system in Visalia, whose commercial operation Ormat announced on 12 March 2026 | not applicable | 2026-03-12 | S5, S118 |
 | Pacific Gas and Electric Company (PG&E) |  | Subsidiary | Utility buyer | A subsidiary of PG&E Corporation; buys Buttonbush 1A and 1B's output under 20-year contracts subject to CPUC approval and takes resource adequacy capacity from Nighthawk under a long-term agreement | not applicable | 2026-11-17 | S116, S18, S101 |
 | Clean Power Alliance |  | Government | Community choice aggregator (buyer) | A California Joint Powers Authority that administers a Community Choice Aggregation program, established in 2017 by Los Angeles County and the cities of Rolling Hills Estates and South Pasadena; buys Rexford 2's output under a 20-year contract | not applicable | 2026-07 | S117, S15 |
 | California Independent System Operator (CAISO) |  | Nonprofit | Grid and market operator | A nonprofit public-benefit corporation responsible for the reliable operation of California's bulk electric grid; curtails wind and solar output in its real-time dispatch and runs the WEIM and the EDAM | not applicable | 2026-10-01 | S109, S19, S112 |
