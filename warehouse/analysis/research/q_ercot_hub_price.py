@@ -76,7 +76,8 @@ def _not_read(question):
     ql = (question or "").lower()
     # chain 910 (session 23021, the fifth twenty's e05 to e07): one period's figures are not a figure for each month, the second-highest
     # price is not the highest, and a count of how often something happened needs a level in USD per MWh
-    each = re.search(r"\b(?:each|every) (?:month|day|week|hour|quarter)\b|\bmonth by month\b|\bby month\b|\bmonthly\b|\bdaily\b|\bday by day\b", ql)
+    # session 23146: "each day-ahead hour" is not "each day" (the fourteenth thirty's pb03 was refused for it)
+    each = re.search(r"\b(?:each|every) (?:month|day(?![- ]ahead)|week|hour|quarter)\b|\bmonth by month\b|\bby month\b|\bmonthly\b|\bdaily\b|\bday by day\b", ql)
     if each:
         raise NoData(f"the question asks for \"{each.group(0)}\"; this answer gives one period's figures (a month or a year), not a figure for each "
                      "part of it")
@@ -1046,4 +1047,98 @@ PY = PY + '''if "co2_kg_mwh" in d.columns:      # session 23143: the grid's aver
     print("co2_hours_held=%d" % c.notna().sum())
     if c.notna().sum() >= 0.95 * len(c) and c.notna().any():
         print("co2_kg_mwh_mean=%.6f" % c.mean())
+'''
+
+
+# chain 910 (session 23146, the fourteenth thirty's pb03, a solar developer's "Weighting each day-ahead hour by ERCOT's solar output, what price
+# did solar capture at the West hub in 2025, against the plain average?", refused for "each day", read in "each day-ahead hour"). A price
+# weighted by ERCOT's solar or wind output is read: each day-ahead hour's price (and each real-time interval's) times ERCOT's system-wide
+# output in that hour (ercot_wind_solar_output_hourly, ERCOT PG7-126-M, hour starts in UTC), summed and over the output summed, beside the
+# plain mean of the same hours. The output must be held in 99 percent of the period's hours. The weight is ERCOT's whole fleet, not a plant at
+# the hub, and the figure is not what any plant was paid (curtailment, location and contracts are not in it)
+WEIGHTED = re.compile(r"\bweight\w*|\bcaptur\w*|\b(?:solar|wind)[- ]weighted\b")
+WEIGHT_FUEL = re.compile(r"\b(solar|wind)\b")
+OUTPUT_TABLE = "ercot_wind_solar_output_hourly"
+_compute_146 = compute
+_numbers_146 = numbers
+_card_146 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    ql = (question or "").lower()
+    fuels = set(WEIGHT_FUEL.findall(ql))
+    if not (WEIGHTED.search(ql) and fuels):
+        return _compute_146(in_dir, question)
+    if len(fuels) > 1:
+        raise NoData("the question names solar and wind; this answer weights the price by one fleet's output at a time")
+    fuel = fuels.pop()
+    rows, meta = _compute_146(in_dir, question)
+    var = f"{fuel}_generation_mw"
+    hrs = sorted({pd.Timestamp(r["interval_start_utc"]).floor("h") for r in rows})
+    if not hrs:
+        return rows, meta
+    z = "%Y-%m-%dT%H:%M:%SZ"
+    lo, hi = hrs[0].strftime(z), (hrs[-1] + pd.Timedelta(hours=1)).strftime(z)
+    w = read_table(OUTPUT_TABLE, in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
+                   keep=lambda c: (c["entity"] == "ercot:system") & (c["variable"] == var) & (c["ts_utc"] >= lo) & (c["ts_utc"] < hi))
+    mw = {pd.Timestamp(t): float(v) for t, v in zip(w["ts_utc"], w["value"])}
+    held = sum(1 for h in hrs if h in mw)
+    if held < 0.99 * len(hrs):
+        raise NoData(f"ERCOT's hourly {fuel} output is held in {held:,} of the {len(hrs):,} hours of {meta['label']} ({OUTPUT_TABLE} holds "
+                     f"ERCOT's yearly workbooks, 2023 to 2025), under 99 percent")
+    for r in rows:
+        r["weight_mw"] = mw.get(pd.Timestamp(r["interval_start_utc"]).floor("h"))
+    meta.update({"weight": fuel, "tables": list(meta.get("tables") or []) + [table_line(OUTPUT_TABLE, in_dir)]})
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_146(rows)
+    if not rows or "weight_mw" not in rows[0]:
+        return out
+    for mk, tag in (("day-ahead", "dam"), ("real-time", "rtm")):
+        p = [(r["usd_mwh"], r["weight_mw"]) for r in rows if r["market"] == mk and r["weight_mw"] is not None]
+        if not p:
+            continue
+        sw = sum(x for _, x in p)
+        out.update({f"{tag}_weighted_usd": round(sum(v * x for v, x in p) / sw, 6) if sw else None,
+                    f"{tag}_weighted_plain_usd": round(sum(v for v, _ in p) / len(p), 6), f"{tag}_weighted_count": len(p)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_146(rows, meta, n)
+    fuel = meta.get("weight")
+    if not fuel:
+        return out
+    names = {"dam": ("day-ahead", "hours"), "rtm": ("real-time", "15-minute intervals")}
+    order = ["rtm", "dam"] if meta.get("lead") == "rtm" else ["dam", "rtm"]
+    parts = []
+    for i, tag in enumerate(order):
+        if n.get(f"{tag}_weighted_usd") is None:
+            continue
+        wv, pv = n[f"{tag}_weighted_usd"], n[f"{tag}_weighted_plain_usd"]
+        ratio = wv / pv * 100 if pv else None
+        if i == 0:
+            parts.append(f"Weighted by ERCOT's {fuel} output in each hour, the {names[tag][0]} price at {meta['words']} over {meta['label']} was USD "
+                         f"{fmt(wv, 2)} per MWh, against a plain average of USD {fmt(pv, 2)} over the same {fmt(n[f'{tag}_weighted_count'], 0)} "
+                         f"{names[tag][1]}" + (f": {fuel}'s hours captured {fmt(ratio, 1)}% of the average" if ratio is not None else ""))
+        else:
+            parts.append(f"the {names[tag][0]} price, weighted the same way, USD {fmt(wv, 2)} against USD {fmt(pv, 2)}")
+    out["subtitle"] = "; ".join(parts)
+    out["why"] = (f"Each price is weighted by ERCOT's system-wide {fuel} output in its hour (ERCOT PG7-126-M, Hourly Aggregated Wind and Solar "
+                  f"Output, {OUTPUT_TABLE}, {fuel}_generation_mw, MW, hour starts in UTC; a real-time interval takes its hour's output): the sum "
+                  f"of price times MW over the sum of MW. The plain average is the unweighted mean of the same hours. The weight is ERCOT's whole "
+                  f"{fuel} fleet, not a plant at the hub, and the figure is not what any plant was paid: curtailment, a plant's location and its "
+                  "contracts are not in it. " + out["why"])
+    return out
+
+
+PY = PY + '''if "weight_mw" in d.columns:      # session 23146: the price weighted by ERCOT's solar or wind output in each hour
+    for mk, tag in (("day-ahead", "dam"), ("real-time", "rtm")):
+        p = d[(d["market"] == mk) & d["weight_mw"].notna()]
+        if len(p):
+            print("%s_weighted_usd=%.6f" % (tag, (p["usd_mwh"] * p["weight_mw"]).sum() / p["weight_mw"].sum()))
+            print("%s_weighted_plain_usd=%.6f" % (tag, p["usd_mwh"].mean()))
+            print("%s_weighted_count=%d" % (tag, len(p)))
 '''
