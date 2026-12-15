@@ -268,3 +268,16 @@ One slip of the writer, recorded: atlantica.com asks for 10 seconds between requ
 |---|---|---|
 | eia_capacity_factors_monthly | Built from the Electric Power Annual's tables 4.8.A and 4.8.B, it runs from 2023-01 to 2025-12 (retrieved 23 October 2026), while the Electric Power Monthly gave months of 2026 to September by 24 November 2026 | Both readers of geothermal try 3: a title on September 2026 above a chart ending December 2025; reader a: "EIA's table has 2026 data through September, so the chart could have carried it" |
 | eia_capacity_factors_annual | Its geothermal capacity factor stops at 2025 and starts at 2015; reader b read 76.0% in 2018 against 65.9% in 2025 as the fleet's longer change | Reader b of geothermal try 3 |
+
+## 06 Time to connect new power plants to the grid, try 3 (events store of chain 905; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| The law of 3 December 2026: sections 2106, 2109, 2110 and 2111, the 18-month deadline, operators' mid-November filings | https://www.ashurstperkinscoie.com/en/insights/what-baaja-means-for-pending-rto-iso-large-load-filings/ | Policy, timeline, risk 1, open questions | the store held a page giving section 2110 alone |
+| FERC's six show-cause orders of 18 June 2026 (EL26-67 to EL26-72), what they ask, and the CAISO order's generation path and its order of 14 January 2026 | ferc.gov/sites/default/files/2026-06/ (the presentation and each order's PDF) | Policy, timeline, terms, CAISO row | the store held the PJM order alone |
+| ERCOT's Batch Zero: the PUCT's approval of 18 June 2026, the pause of 3 August 2026 after the governor's letter, its reach, the study date of 9 April 2027, the verification report of 10 December 2026 | ercot.com documents of June, September and December 2026 | terms, timeline, risk 2, ERCOT row | the store held the pause without its cause |
+| PJM's first reformed cycle: its window closed 27 April 2026; accepted projects announced 3 August 2026 (dates only; no PJM figure is written) | pjm.com newsroom releases of 29 April and 3 August 2026 | terms, timeline, stage | no event of the store |
+| SPP's planning process approved 13 March 2026; SPP and Electric Power Engineers' FAST (21 October 2026) | spp.org news | Policy, timeline, SPP and EPE rows | no event of the store |
+| Statuses: PJM a limited liability nonstock company (its 2025 financial report); MISO a nonprofit (Wikipedia, as misoenergy.org is paused and ProPublica and FERC refused); SPP and ERCOT nonprofits (their pages); Tapestry X's, X a division of Google LLC; Pearl Street part of Enverus since 13 March 2025 | the operators' and companies' pages | companies, Capital | no status pass in the store |
+| ThinkLabs AI's Series A (USD 28 million, 31 March 2026, led by Energy Impact Partners) | venturebeat.com | Capital, ThinkLabs row | no rounds pass |
+| Berkeley Lab's 2026 edition: about 8,200 active projects, 549 GW holding agreements, 13% reached operation and 75% withdrawn, the active queue down 10% | https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics | definition, terms, trends 2 and 3, stage, risk 3 | emp.lbl.gov refuses requests; the same files at eta-publications |
