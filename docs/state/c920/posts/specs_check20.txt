@@ -1,0 +1,36 @@
+ok   diesel: mean 2022: said 5.01098, figure 5.01098
+ok   diesel: mean 2025: said 3.666837, figure 3.666837
+ok   diesel: mean 2026: said 5.208469, figure 5.208469
+ok   diesel: rank of 2026: said 1, figure 1
+ok   diesel: +42%: said 42, figure 42
+ok   bill: bill26_usd_month: said 167.611185, figure 167.611185
+ok   bill: bill25_usd_month: said 155.472186, figure 155.472186
+ok   bill: oh_bill26_usd_month: said 169.701214, figure 169.701214
+ok   bill: oh_bill25_usd_month: said 150.243304, figure 150.243304
+ok   bill: Ohio +13%: said 13, figure 13
+ok   bill: US +7.8%: said 7.8, figure 7.8
+ok   sun: Dec 2025: said 15299375.96, figure 15299375.96
+ok   sun: Jun 2025: said 32585659.56, figure 32585659.56
+ok   sun: Dec share of Jun: said 47, figure 47
+ok   wind: winter month: said 43501854.087, figure 43501854.087
+ok   wind: summer month: said 32602976.855, figure 32602976.855
+ok   wind: a third more: said 33, figure 33
+ok   calls: ercot 2019 days: said 1, figure 1
+ok   calls: ercot 2020 days: said 0, figure 0
+ok   calls: ercot 2021 days: said 4, figure 4
+ok   calls: ercot 2022 days: said 3, figure 3
+ok   calls: ercot 2023 days: said 12, figure 12
+ok   calls: ercot 2024 days: said 2, figure 2
+ok   calls: ercot 2025 days: said 0, figure 0
+ok   calls: ercot 2026 days: said 0, figure 0
+ok   calls: caiso 2019 days: said 1, figure 1
+ok   calls: caiso 2020 days: said 10, figure 10
+ok   calls: caiso 2021 days: said 8, figure 8
+ok   calls: caiso 2022 days: said 11, figure 11
+ok   calls: caiso 2023 days: said 0, figure 0
+ok   calls: caiso 2024 days: said 0, figure 0
+ok   calls: caiso 2025 days: said 0, figure 0
+ok   calls: caiso 2026 days: said 0, figure 0
+ok   winter: areas higher in winter: said 14, figure 14
+ok   winter: areas held: said 50, figure 50
+ok   winter: CPLE daily max = winter peak: said 14329.0, figure 14329.0

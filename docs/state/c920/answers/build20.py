@@ -111,6 +111,12 @@ def main():
         wi = w.value.idxmax(); si = s.value.idxmax()
         rows.append(row("eia930_ba_demand_hourly", e, "demand_mw", x.loc[wi, "ts_utc"], x.loc[wi, "value"], f"{ba}_w", ba))
         rows.append(row("eia930_ba_demand_hourly", e, "demand_mw", x.loc[si, "ts_utc"], x.loc[si, "value"], f"{ba}_s", ba))
+        if ba == "CPLE":
+            dd = x[(x.ts_utc >= "2025-06-01") & (x.ts_utc < "2026-10-01")].copy()
+            dd["day"] = pd.to_datetime(dd.ts_utc, utc=True).dt.tz_convert("America/New_York").dt.strftime("%Y-%m-%d")
+            for day, xs in dd.groupby("day"):
+                j = xs.value.idxmax()
+                rows.append(row("eia930_ba_demand_hourly", e, "demand_mw (the day's busiest hour, Eastern day)", xs.loc[j, "ts_utc"], xs.loc[j, "value"], "CPLE_daily", day))
         spec += [["val", f"{ba}_winter_max_mw", f"{ba}_w"], ["val", f"{ba}_summer_max_mw", f"{ba}_s"], ["pct", f"{ba}_winter_vs_summer_pct", f"{ba}_winter_max_mw", f"{ba}_summer_max_mw"]]
     f = answer("q43", "Is there a part of the country where a cold day now uses more electricity than the hottest summer day?", "", spec, rows, ["eia930_ba_demand_hourly"],
                "Each grid area (balancing authority) with nearly every hour held: its busiest hour of December 2025 to February 2026 against its busiest of June to September 2026. A lone hour more than 20% above the mean of the hours either side is left out as a reporting fault (Public Service Company of Colorado's 10,642 MW at 20:00 UTC on 13 February 2026, between hours near 5,100, was one); the busiest hours named were looked at beside their neighbours. The table does not say why an area peaks in winter.")
@@ -192,6 +198,8 @@ def main():
     rows = gen("eia:US", "net_generation_wind_mwh", wm, "wind_w") + gen("eia:US", "net_generation_wind_mwh", sm, "wind_s") \
         + gen("eia:US", "net_generation_solar_mwh", wm, "sun_w") + gen("eia:US", "net_generation_solar_mwh", sm, "sun_s") \
         + gen("eia:US", "net_generation_wind_mwh", [f"2026-{m:02d}" for m in range(1, 10)], "wind26")
+    allm = [f"2025-{m:02d}" for m in range(1, 13)] + [f"2026-{m:02d}" for m in range(1, 10)]
+    rows += gen("eia:US", "net_generation_solar_mwh", allm, "sun_monthly") + gen("eia:US", "net_generation_wind_mwh", allm, "wind_monthly")
     spec = [["mean", "wind_winter_month_mwh", "wind_w"], ["mean", "wind_summer_month_mwh", "wind_s"], ["pct", "wind_w_vs_s_pct", "wind_winter_month_mwh", "wind_summer_month_mwh"],
             ["mean", "sun_winter_month_mwh", "sun_w"], ["mean", "sun_summer_month_mwh", "sun_s"], ["pct", "sun_w_vs_s_pct", "sun_winter_month_mwh", "sun_summer_month_mwh"],
             ["max", "wind26_max_mwh", "wind26"], ["argmax", "wind26_max_month", "wind26"]]

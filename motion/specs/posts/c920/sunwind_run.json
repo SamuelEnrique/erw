@@ -1,0 +1,154 @@
+{
+ "id": "sunwind_run",
+ "kind": "run",
+ "title": "The sun and the wind take turns through the year",
+ "titleLines": 2,
+ "source": "Source: EIA, monthly net generation by state and source, via ERW (state_generation_mix_monthly). US solar plants (rooftop panels not counted) and wind farms, January 2025 to September 2026, the newest month held.",
+ "x": [
+  "January 2025",
+  "February 2025",
+  "March 2025",
+  "April 2025",
+  "May 2025",
+  "June 2025",
+  "July 2025",
+  "August 2025",
+  "September 2025",
+  "October 2025",
+  "November 2025",
+  "December 2025",
+  "January 2026",
+  "February 2026",
+  "March 2026",
+  "April 2026",
+  "May 2026",
+  "June 2026",
+  "July 2026",
+  "August 2026",
+  "September 2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Jan 25"
+  },
+  {
+   "i": 3,
+   "label": "Apr"
+  },
+  {
+   "i": 6,
+   "label": "Jul"
+  },
+  {
+   "i": 9,
+   "label": "Oct"
+  },
+  {
+   "i": 12,
+   "label": "Jan 26"
+  },
+  {
+   "i": 15,
+   "label": "Apr"
+  },
+  {
+   "i": 18,
+   "label": "Jul"
+  }
+ ],
+ "yMax": 60,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20 million MWh"
+  },
+  {
+   "v": 40,
+   "label": "40"
+  }
+ ],
+ "series": [
+  {
+   "name": "Wind",
+   "tone": "ink",
+   "values": [
+    42.71,
+    38.73,
+    49.67,
+    45.48,
+    37.13,
+    36.11,
+    31.89,
+    27.66,
+    26.05,
+    39.52,
+    40.14,
+    46.5,
+    44.44,
+    39.57,
+    52.36,
+    49.03,
+    41.05,
+    41.71,
+    31.89,
+    33.32,
+    33.65
+   ]
+  },
+  {
+   "name": "Sun",
+   "tone": "cardinal",
+   "values": [
+    15.71,
+    16.67,
+    23.73,
+    27.23,
+    30.26,
+    32.59,
+    34.08,
+    32.47,
+    28.59,
+    25.1,
+    18.59,
+    15.3,
+    18.4,
+    21.69,
+    29.52,
+    30.99,
+    36.37,
+    38.53,
+    41.04,
+    38.82,
+    33.02
+   ]
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 1,
+  "words": "million MWh from US solar plants\nin"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3
+  }
+ },
+ "facts": {
+  "questions": [
+   "q46",
+   "q47"
+  ]
+ },
+ "frames": 300
+}
