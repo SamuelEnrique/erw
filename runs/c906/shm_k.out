@@ -1,0 +1,12 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.7, pytest-9.1.1, pluggy-1.6.0
+rootdir: C:\Users\Shared\Documents\erw-w2\package
+configfile: pyproject.toml
+plugins: anyio-4.15.1
+collected 222 items / 220 deselected / 2 selected
+
+package\tests\test_private_seal_sweep.py .s                              [100%]
+
+=========================== short test summary info ===========================
+SKIPPED [1] package\tests\test_private_seal_sweep.py:452: _posixshmem is Linux's and macOS'
+================ 1 passed, 1 skipped, 220 deselected in 1.84s =================

@@ -1,0 +1,3 @@
+read: went through the seal, then the system answered: FileNotFoundError None (0.02 s; paths the seal resolved while judging: [])
+list: went through the seal, then the system answered: FileNotFoundError 67 (0.00 s; paths the seal resolved while judging: [])
+write: refused by the seal (0.00 s; paths the seal resolved while judging: ['\\\\127.0.0.1\\erw_made_up_share\\x.txt'])
