@@ -1,0 +1,10 @@
+====================================================================================================
+pc04 | What share of the electricity generated on ERCOT's grid came from solar in 2025, against 2023?
+log: research: wind_solar_share picked (its words: wind, ercot, share) || research: wind_solar_share not answered (table eia930_ba_wind_solar_hourly is not in C:\Users\lossa\Documents\erw\runs\c910\in)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_wind_solar_hourly is not in C:\Users\lossa\Documents\erw\runs\c910\in.
+seconds: 0.1
+====================================================================================================
+one | What share of the electricity generated on ERCOT came from wind in 2025?
+log: research: wind_solar_share picked (its words: wind, ercot, share) || research: wind_solar_share not answered (table eia930_ba_wind_solar_hourly is not in C:\Users\lossa\Documents\erw\runs\c910\in)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_wind_solar_hourly is not in C:\Users\lossa\Documents\erw\runs\c910\in.
+seconds: 0.0

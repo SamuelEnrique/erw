@@ -160,3 +160,80 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'What share of the electricity generated on ERCOT came from wind in 2025?'
+
+
+# chain 910 (session 23148, the fourteenth thirty's pc04, a growth investor's "What share of the electricity generated on ERCOT's grid came
+# from solar in 2025, against 2023?", refused for naming two years). Two years named, and no month, are each read as one year is (both
+# tables, the grid's local standard time, 99 percent of the year's hours), and set one against the other: the later year's share first, the
+# earlier beside it, and the change in percentage points. The rows of each year are marked in the file. Its first real figure is for chain
+# 900 to read on the desktop: the two EIA-930 tables are not on the old laptop
+_compute_148 = compute
+_numbers_148 = numbers
+_card_148 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = question or ""
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if len(years) != 2 or named_month(question):
+        return _compute_148(in_dir, question)      # three years or more stay refused there, as more than one year
+    out, metas = [], {}
+    for tag, keep, drop in (("a", years[0], years[1]), ("b", years[1], years[0])):
+        rows, meta = _compute_148(in_dir, re.sub(rf"\b{drop}\b", " ", q))
+        for r in rows:
+            r["period"] = tag
+            r["year"] = keep
+        out += rows
+        metas[tag] = meta
+    meta = dict(metas["b"])
+    meta.update({"two": (metas["a"], metas["b"]), "kind": "two years named: the later set against the earlier",
+                 "asks": f"What share of the electricity generated on {meta['name']} came from {meta['src']} in {years[1]}, against {years[0]}?"})
+    return out, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_148(rows)
+    if not rows or "period" not in rows[0]:
+        return out
+    for tag in ("a", "b"):
+        x = [r for r in rows if r["period"] == tag]
+        a, b = sum(r["source_mw"] for r in x), sum(r["net_generation_mw"] for r in x)
+        out.update({f"year_{tag}": int(x[0]["year"]), f"hours_{tag}": len(x), f"source_gwh_{tag}": round(a / 1000, 6),
+                    f"net_generation_gwh_{tag}": round(b / 1000, 6), f"share_pct_{tag}": round(a / b * 100, 6)})
+    out["change_pp"] = round(out["share_pct_b"] - out["share_pct_a"], 6)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    if not meta.get("two"):
+        return _card_148(rows, meta, n)
+    ma, mb = meta["two"]
+    out = _card_148([r for r in rows if r["period"] == "b"], mb, {"hours": n["hours_b"], "source_gwh": n["source_gwh_b"],
+                                                                  "net_generation_gwh": n["net_generation_gwh_b"], "share_pct": n["share_pct_b"]})
+    ch = n["change_pp"]
+    way = (f"up {fmt(abs(ch), 1)} percentage points" if ch > 0 else f"down {fmt(abs(ch), 1)} percentage points" if ch < 0 else "the same share")
+    out["subtitle"] += (f", against {fmt(n['share_pct_a'], 1)}% in {n['year_a']} ({fmt(n['source_gwh_a'], 0)} GWh of {fmt(n['net_generation_gwh_a'], 0)}): "
+                        f"{way}")
+    gap = ("" if n["hours_a"] == ma["hours_in_period"] else
+           f" The tables lack {ma['hours_in_period'] - n['hours_a']} hours of {n['year_a']}; those hours are left out of both of its sums, not filled.")
+    out["why"] += (f" {n['year_a']} is read the same way and set beside it; the change is the later share less the earlier, in percentage "
+                   f"points.{gap}")
+    out["chart"] = {"kind": "bars_free", "x": [str(n["year_a"]), str(n["year_b"])], "x_label": f"Year, {meta['name']}",
+                    "series": [{"name": f"{meta['src'].title()} as a share of net generation, %", "type": "bar", "unit": "%",
+                                "values": [round(n["share_pct_a"], 1), round(n["share_pct_b"], 1)]}], "y_left_label": "%", "decimals": 1}
+    out["callouts"] = [callout(f"{meta['name']}, {meta['src']}", str(n["year_a"]), f"{fmt(n['share_pct_a'], 1)}%", str(n["year_b"]),
+                               f"{fmt(n['share_pct_b'], 1)}%", "of net generation")]
+    return out
+
+
+PY = PY + '''if "period" in d.columns:      # session 23148: two years, each its own sums
+    s = {}
+    for tag in ("a", "b"):
+        x = d[d["period"] == tag]
+        s[tag] = x["source_mw"].sum() / x["net_generation_mw"].sum() * 100
+        print("hours_%s=%d" % (tag, len(x)))
+        print("source_gwh_%s=%.3f" % (tag, x["source_mw"].sum() / 1000))
+        print("net_generation_gwh_%s=%.3f" % (tag, x["net_generation_mw"].sum() / 1000))
+        print("share_pct_%s=%.6f" % (tag, s[tag]))
+    print("change_pp=%.6f" % (s["b"] - s["a"]))
+'''
