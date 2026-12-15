@@ -251,3 +251,19 @@ def places_written_whole(question):
         r"\b(" + "|".join(k for k in _SHORT_STATES if k != "mass") + r")\.?\b", q, flags=re.I) or re.search(r"\bMass\.", q) else q
     return q
 
+
+# chain 910 (session 23068, the eighth thirty's jd05): "how much solar did CAISO curtail in the first quarter of 2025, against the first
+# quarter of 2024" was given the two whole years. engine.pick reads a year and a month named (PERIOD) and no part of a year between them,
+# so an answer that reads a whole year must refuse a quarter, a half or a season by name itself
+SUB_YEAR = re.compile(r"\b(?:first|second|third|fourth|1st|2nd|3rd|4th|last|this|that|each) (?:quarter|half)\b|\bq[1-4]\b|\bh[12]\b|"
+                      r"\bquarters?\b|\bhalf of (?:the year|(?:19|20)\d\d)\b|\b(?:summer|winter|spring|autumn)\b|\bthe fall\b|\bfall of\b|"
+                      r"\byear[- ]to[- ]date\b|\bso far\b", re.I)
+
+
+def refuse_part_of_year(question, reads="a whole calendar year"):
+    """NoData when the question names a part of a year (a quarter, a half, a season, the year to date) that an answer reading `reads`
+    does not read; nothing otherwise."""
+    m = SUB_YEAR.search(question or "")
+    if m:
+        raise NoData(f"the question names a part of a year ({m.group(0)}); this answer reads {reads}, and gives no figure for a part of one")
+
