@@ -1,7 +1,7 @@
 Written in chain 930 (lab-desktop window 2) by an agent of this session from Thesis Builder's writer packet and primary pages read on 15 December 2026 (Way 2), not by the tool's writer.
 
 # Time to connect new power plants to the grid
-Run c930-tc-try4 | geography United States | built 2026-12-15T13:49:19Z | 41 sources cited
+Run c930-tc-try4 | geography United States | built 2026-12-15T13:53:53Z | 42 sources cited
 
 ## Scope and definitions
 Definition: The time a new power plant takes from its request to connect to the transmission grid until it begins operating, and the studies, agreements, transmission upgrades and rules that set that time. [S102, S101]
@@ -53,7 +53,7 @@ Source: Berkeley Lab, via ERW table interconnection_durations_summary, retrieved
 Values (period: value): 2012: 39.91; 2013: 32.82; 2014: 38.95; 2015: 42.9; 2016: 46.22; 2017: 40.41; 2018: 52.41; 2019: 37.76; 2020: 37.78; 2021: 44.4; 2022: 46.45; 2023: 45.53; 2024: 43.46; 2025: 48.05
 
 ## Capital
-The largest public money is a USD 3.26 billion loan the Department of Energy closed with AEP Texas in July 2026 for nearly 100 transmission projects, beside a conditional commitment of up to USD 2.8 billion that the department's Office of Energy Dominance Financing offered Grid United in November 2026 for the Wyoming Intertie, and USD 49.5 million of federal funding for GridUnity's DIGITAL project in October 2024 from the Department of Energy's Grid Resilience and Innovation Partnerships (GRIP) Program. The largest private round is ThinkLabs AI's USD 28 million Series A of March 2026, led by Energy Impact Partners; the growth investments led by Energize Capital in Nira Energy (May 2025) and by Berkshire Partners in Electric Power Engineers (January 2025) were announced without an amount. [S17, S18, S114, S115, S117, S109]
+The largest public money found is a USD 3.26 billion loan the Department of Energy closed with AEP Texas in July 2026 for nearly 100 transmission projects, beside a conditional commitment of up to USD 2.8 billion that the department's Office of Energy Dominance Financing offered Grid United in November 2026 for the Wyoming Intertie, and USD 49.5 million of federal funding for GridUnity's DIGITAL project in October 2024 from the Department of Energy's Grid Resilience and Innovation Partnerships (GRIP) Program. The largest private round is ThinkLabs AI's USD 28 million Series A of March 2026, led by Energy Impact Partners; the growth investments led by Energize Capital in Nira Energy (May 2025) and by Berkshire Partners in Electric Power Engineers (January 2025) were announced without an amount. [S17, S18, S114, S115, S117, S109]
 | Date | Company | Round | Amount | Investors | Sources |
 |---|---|---|---|---|---|
 | 2026-11-17 | Grid United | conditional commitment of a federal loan, Wyoming Intertie transmission line | up to 2.8 billion USD | U.S. Department of Energy, Office of Energy Dominance Financing | S18 |
@@ -93,13 +93,13 @@ The companies are software and engineering firms that run or speed interconnecti
 |---|---|---|---|---|---|---|---|
 | GridUnity |  | Not stated | Interconnection software maker | Interconnection life cycle management software that puts grid operators, transmission owners and developers on one platform from application review through study and construction | not disclosed | 2024-10-18 | S113, S114 |
 | Nira Energy |  | Private | Interconnection study software maker | Founded in 2021 by transmission experts; its injection studies replicate the study processes grid operators use, for interconnection screening before a project enters the queue | strategic growth investment, May 2025, led by Energize Capital | 2025-05-29 | S116, S117 |
-| Tapestry |  | Subsidiary | AI grid planning and review tools | X's moonshot for the electric grid (X is a division of Google LLC); its HyperQ platform reviews the site control documents of interconnection applications for grid operators | not disclosed | 2026-11-11 | S118, S22 |
+| Tapestry |  | Subsidiary | AI grid planning and review tools | X's moonshot for the electric grid (X is a division of Google LLC); its HyperQ platform reviews the site control documents of interconnection applications for grid operators | not applicable (a subsidiary) | 2026-11-11 | S118, S22 |
 | ThinkLabs AI |  | Private | Grid simulation software maker | A spin-off from GE Vernova building artificial intelligence models that simulate the behavior of the electric grid, used to automate large-scale power flow analytics | Series A, USD 28 million, March 2026, led by Energy Impact Partners | 2026-03-31 | S115 |
-| Enverus |  | Subsidiary | Energy data and software company | Backed by Blackstone, whose affiliated private equity funds agreed on 6 August 2025 to acquire it from Hellman & Friedman and Genstar Capital; owns Pearl Street Technologies, acquired in March 2025, whose SUGAR and Interconnect software automate interconnection studies | not disclosed | 2025-08-06 | S124, S111, S112 |
+| Enverus |  | Private | Energy data and software company | Backed by funds affiliated with Blackstone (agreement of 6 August 2025), which agreed to acquire it from Hellman & Friedman and Genstar Capital; owns Pearl Street Technologies, acquired in March 2025, whose SUGAR and Interconnect software automate interconnection studies | not disclosed | 2025-08-06 | S124, S111, S112 |
 | Electric Power Engineers |  | Private | Power systems engineering consultancy | Engineering and consulting firm founded in 1968 whose services include grid analysis and interconnection; its management remain significant investors | strategic growth investment, January 2025, from Berkshire Partners | 2025-01-07 | S109, S110 |
 | Grid United |  | Not stated | Independent transmission developer | Develops interregional transmission lines, among them the proposed 106-mile Wyoming Intertie between the Eastern and Western Interconnections | not disclosed | 2026-11-17 | S119, S18 |
-| AEP Texas |  | Subsidiary | Transmission and distribution utility | A unit of American Electric Power delivering electricity in south and west Texas, with a portfolio of nearly 100 transmission projects | not disclosed | 2026-07-08 | S120, S17 |
-| Pattern Energy |  | Not stated | Wind and transmission developer | Its SunZia wind and transmission projects carry New Mexico wind energy to Arizona and the CAISO grid | not disclosed | 2026-06-05 | S121, S14, S108 |
+| AEP Texas |  | Subsidiary | Transmission and distribution utility | A unit of American Electric Power delivering electricity in south and west Texas, with a portfolio of nearly 100 transmission projects | not applicable (a subsidiary) | 2026-07-08 | S120, S17 |
+| Pattern Energy |  | Private | Wind and transmission developer | Owned by Canada Pension Plan Investment Board, which acquired all of its common shares on 16 March 2020; its SunZia wind and transmission projects carry New Mexico wind energy to Arizona and the CAISO grid | not disclosed | 2026-06-05 | S125, S121, S14, S108 |
 
 ## Timing
 Stage: deploying. Cluster studies under Order No. 2023 now run in set windows: CAISO applies the order's tariff revisions from Cluster 15 on and took Cluster 16 applications from 1 to 15 October 2026. Plants keep reaching the grid while the reforms run: CAISO added 8,684 MW of capacity in 2026 as of 1 November. [S107, S108]
@@ -164,3 +164,4 @@ The last twelve months:
 - S122 (web, read 15 December 2026): PUCT Approves New ERCOT Process to Manage Electricity Requests from Data Centers, Large Power Users https://ftp.puc.texas.gov/public/puct-info/agency/resources/pubs/news/2026/PUCT-Approves-New-ERCOT-Process-to-Manage-Electricity-Requests-from-Data-Centers-Large-Power-Users.pdf
 - S123 (web, read 15 December 2026): Issues https://www.ercot.com/mktrules/issues/PGRR145
 - S124 (web, read 15 December 2026): About Enverus | Enverus https://www.enverus.com/about-enverus/
+- S125 (web, read 15 December 2026): Pattern Energy and Canada Pension Plan Investment Board Complete Transaction - Pattern Energy https://patternenergy.com/pattern-energy-and-canada-pension-plan-investment-board-complete-transaction/
