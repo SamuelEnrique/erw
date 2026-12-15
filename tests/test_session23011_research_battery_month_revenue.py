@@ -78,7 +78,8 @@ class ThePick(General):
         for q, kind in (("What did a 2-hour battery in New York earn per MW in each of the last twelve months?", "held"),
                         ("What did a 2-hour battery in New England earn per MW in each of the last twelve months?", "held"),
                         ("What did a 2-hour battery in MISO earn per MW in each of the last twelve months?", "held"),
-                        ("What did a 2-hour battery in ERCOT earn per MW in each month of 2021?", "period"),
+                        # session 23063: "in each month of 2021" is the year answer's now (q_battery_year_revenue, its twelve months); taken
+                        # out of this list, and the year answer's pick is pinned in that session's test
                         ("What did a 2-hour battery in SPP earn per MW in each of the last twelve months?", "none"),
                         ("What profit did a 2-hour battery in ERCOT make in each of the last twelve months?", "none"),
                         ("What did ERCOT's battery fleet earn in each of the last twelve months?", "none"),

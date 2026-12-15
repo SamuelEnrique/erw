@@ -1,0 +1,12 @@
+[
+ {"id": "b01", "question": "What did a 4-hour battery in ERCOT earn per MW in 2025 from energy and ancillary services together?"},
+ {"id": "b02", "question": "How much did a 2-hour battery's revenue per MW in ERCOT fall from 2023 to 2025?"},
+ {"id": "b03", "question": "What did a 2-hour battery in ERCOT earn per MW in 2024, against 2025?"},
+ {"id": "b04", "question": "What did a 4-hour battery earn per MW in 2025 in ERCOT against CAISO?"},
+ {"id": "b05", "question": "What did an 8-hour battery in CAISO earn per MW in 2022?"},
+ {"id": "b06", "question": "What did a 2-hour battery in ERCOT earn per MW in 2026?"},
+ {"id": "b07", "question": "What did a 2-hour battery in ERCOT earn per MW in each month of 2025?"},
+ {"id": "b08", "question": "What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months?"},
+ {"id": "b09", "question": "What did a 2-hour battery in ERCOT earn from energy alone in 2025?"},
+ {"id": "b10", "question": "What did a 2-hour battery in ERCOT earn per MW in 2025 on the day-ahead schedule?"}
+]
