@@ -1,0 +1,91 @@
+ka01 [; expect unsure] REFUSED 
+   Q: For battery projects that came online in ERCOT in 2024, how many months did they spend in the queue, at the median?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: fewer than five battery projects in ERCOT reached operation in 2024 (0 in the file); the years of operation with five or more: 2025 (37).
+ka02 [; expect unsure] ANSWERED curtailment_year | reproduced True
+   Q: Which month of 2025 had the most solar curtailment in CAISO?
+   A: In each month of 2025, CAISO curtailed solar: from 22,747 MWh in 2025-11 to 857,177 MWh in 2025-03, 3,482,323 MWh over the year
+ka03 [; expect unsure] ANSWERED queue_mw | reproduced True
+   Q: How many active battery projects are in ERCOT's interconnection queue, and how many GW do they total?
+   A: 815 battery projects, 152.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+ka04 [; expect unsure] ANSWERED curtailment_window | reproduced True
+   Q: In 2025, what share of CAISO's wind curtailment happened overnight, between 10 p.m. and 6 a.m.?
+   A: In 2025, 32,317 MWh of CAISO's wind curtailment fell from 22:00 to 06:00 Pacific standard time, 11.4% of the 283,305 MWh it curtailed, in 8 of the day's 24 hours (33.3% of the day); CAISO curtailed wind in 398 of the window's 2,920 hours
+ka05 [; expect unsure] ANSWERED battery_counties | reproduced True
+   Q: How many MW of batteries operate in Kern County, California?
+   A: In October 2026, 3,225 MW of battery storage was operating in Kern County, California (43 battery generators EIA-860M lists), 19.5% of the state's 16,508 MW; it is 2nd of the state's 33 counties with a battery
+ka06 [; expect refuse] REFUSED 
+   Q: How long does a solar project wait for an interconnection agreement in PJM's queue?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.
+ka07 [; expect unsure] ANSWERED curtailment_days | reproduced True
+   Q: What was CAISO's largest single day of wind curtailment in 2024, and how many MWh?
+   A: CAISO curtailed the most wind in a day of 2024 on 19 May 2024: 9,007 MWh. It curtailed some wind on 299 of the 366 days
+ka08 [; expect unsure] ANSWERED curtailment_years | reproduced True
+   Q: Which year since 2021 saw the most wind curtailment in the Southwest Power Pool?
+   A: Of the whole years 2021 to 2025, the Southwest Power Pool curtailed the most wind in 2024: 15,568,332 MWh; the least in 2021, 6,353,740 MWh
+kb01 [; expect unsure] ANSWERED battery_year_revenue | reproduced True
+   Q: What did a 4-hour battery in ERCOT earn per MW in 2025, and how much of it came from energy arbitrage?
+   A: A modeled 4-hour battery at ERCOT's hub average (HB_HUBAVG) earned USD 87,440 per MW of rated power in 2025, with perfect foresight: USD 57,389 from energy, the charging and discharging of a schedule set together with ancillary services (not what arb
+kb02 [; expect unsure] ANSWERED battery_spread_hubs | reproduced True
+   Q: On an average day of 2025, how far apart were the highest and the lowest day-ahead hours at ERCOT's North hub?
+   A: In 2025, the average daily gap between the dearest and the cheapest day-ahead hour was USD 64.98 per MWh at ERCOT's North hub; of the four trading hubs it was widest at West (USD 72.29) and narrowest at South (USD 60.11)
+kb03 [; expect unsure] REFUSED 
+   Q: How much did NP15's average day-ahead price rise or fall between 2023 and 2025?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question sets 2023 against 2025 side by side, and the side 2023 is not answered (the table holds 4,297 of the hours of 2023 at NP15, under 99 percent); a card with 
+kb04 [; expect unsure] ANSWERED ercot_hub_price | reproduced True
+   Q: How many hours of 2024 had a negative real-time price at ERCOT's West hub?
+   A: In 2024, the real-time price at ERCOT's West hub was below zero in 3,497 of its 35,136 15-minute intervals: 1,053 clock hours held at least one such interval, and in 858 the hour's mean was below zero; the day-ahead price was below zero in 420 of 8,7
+kb05 [; expect unsure] REFUSED 
+   Q: Which month of 2025 was best for a 2-hour battery's revenue in CAISO, and how much did it earn per MW?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: 2025 is not held whole for a modeled 2-hour battery at CAISO's SP15 hub (TH_SP15_GEN-APND), with perfect foresight: April 2025 is held for 27 of its 30 days; a year's r
+kb06 [; expect refuse] REFUSED 
+   Q: What capacity factor should we assume for a new solar farm in West Texas?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+kb07 [; expect unsure] ANSWERED spot_price_day | reproduced True
+   Q: What was the highest daily Henry Hub spot price in 2025, and on which day?
+   A: Henry Hub natural gas averaged USD 3.52 per MMBtu over the 247 trading days of 2025, up 60.6% from USD 2.19 in 2024; it rose from USD 3.65 on 2025-01-02 to USD 4.00 on 2025-12-31, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.65 on 2025-06-
+kb08 [; expect refuse] REFUSED 
+   Q: What is the credit rating of the offtaker behind ERCOT's largest battery?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: no credit rating of a company, and no buyer or contract of a project, is held: EIA-860M names each generator's operator, not who buys its output; the parties to deals a
+kc01 [; expect unsure] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: For a 200 MW data center running around the clock in CAISO in 2025, what would day-ahead energy have cost, and how many tons of CO2 at the average rate?
+   A: A flat 200 MW load in 2025, at day-ahead prices: CAISO USD 60.7 million and 327,249 t of CO2, over the 8,614 hours it holds (98.3% of the period's 8,760). CAISO's CO2 rate carries a caution, given below
+kc02 [; expect unsure] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: Would a flat 100 MW load have emitted more CO2 in ERCOT or in CAISO in 2025, at the grid's average rate?
+   A: A flat 100 MW load in 2025: CAISO 161,455 t of CO2; ERCOT 268,504 t of CO2, over the same 8,518 hours every grid compared holds (97.2% of the period's 8,760). CAISO's CO2 rate carries a caution, given below
+kc03 [; expect unsure] REFUSED 
+   Q: At EPA's marginal rate, how many tons of CO2 would a 50 MW battery charging in CAISO's curtailment hours avoid in a year?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: a battery charging from curtailed power, or in the curtailment hours, is not modeled: the ERW's battery revenue model sets its charging and discharging by prices, hour 
+kc04 [; expect unsure] ANSWERED grid_co2_rate | reproduced True
+   Q: What was the average CO2 intensity of ERCOT's grid in 2024, in kilograms per MWh?
+   A: On average in 2024, a MWh carried 321.3 kg of CO2 on ERCOT, over the 8,760 hours it holds (99.7% of the period's 8,784)
+kc05 [; expect unsure] ANSWERED curtailment_hours_price_co2 | reproduced True
+   Q: How much cheaper was CAISO's day-ahead power in the hours it curtailed solar in 2025 than in the other hours?
+   A: In the 4,015 hours of 2025 in which CAISO curtailed solar (Pacific standard time), the day-ahead price averaged USD 24.46 per MWh, against USD 44.64 in the other hours: USD 20.18 per MWh cheaper in the curtailment hours
+kc06 [; expect refuse] REFUSED 
+   Q: What would energy in NYISO's Zone J have cost a 100 MW data center in 2025?
+   A: The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+kc07 [; expect unsure] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: How many tons of CO2 would a 100 MW load running only from 10 a.m. to 3 p.m. in CAISO have been responsible for in 2025?
+   A: A 100 MW load running only from 10 a.m. to 3 p.m. each day, on Pacific standard time, UTC-8 all year, in 2025: CAISO 31,343 t of CO2, over the 1,793 hours of that window it holds (98.2% of the window's 1,825 hours in the period). CAISO's CO2 rate car
+kc08 [; expect unsure] ANSWERED grid_co2_rate | reproduced True
+   Q: In how many hours of 2025 was ERCOT's grid cleaner than 250 kg of CO2 per MWh?
+   A: In 2025, ERCOT's grid rate was below 250 kg of CO2 per MWh in 2,003 of the 8,664 hours it holds (23.1%); the period has 8,760 hours, and the rate's mean over the hours held was 314.6 kg
+kd01 [; expect unsure] ANSWERED queue_mw | reproduced True
+   Q: How many GW of solar have withdrawn from ERCOT's interconnection queue?
+   A: 420 solar projects, 69.7 GW in all, had withdrawn from ERCOT's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it
+kd02 [; expect unsure] ANSWERED demand_growth_years | reproduced True
+   Q: Which grid's electricity demand grew fastest from 2020 to 2025: ERCOT, CAISO or SPP?
+   A: ERCOT's average hourly demand grew from 43,377 MW in 2020 to 55,717 MW in 2025, 28.4% up, 5.13% a year compounded; CAISO's average hourly demand grew from 24,817 MW in 2020 to 25,565 MW in 2025, 3.0% up, 0.60% a year compounded; SPP's average hourly 
+kd03 [; expect unsure] ANSWERED battery_fleet_years | reproduced True
+   Q: How many MW of battery storage were operating in CAISO's balancing area at the end of 2024?
+   A: Battery storage operating in CAISO's balancing area was 11,746 MW at the end of 2024
+kd04 [; expect refuse] REFUSED 
+   Q: Which energy storage companies are planning to go public next year?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+kd05 [; expect unsure] ANSWERED curtailment_year | reproduced True
+   Q: By how much did CAISO's wind and solar curtailment grow from 2022 to 2025?
+   A: Solar and wind curtailed in the year: 2022 2,449,248 MWh; 2025 3,765,628 MWh. The larger less the smaller: 1,316,380 MWh (2025 the larger)
+kd06 [; expect refuse] REFUSED 
+   Q: Should we back long-duration storage or lithium-ion batteries for ERCOT?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+{'asked_on': '15 December 2026', 'summary': {'answered': 20, 'refused': 10, 'for the planner': 0, 'right_refusals': 6, 'usd': 0.0, 'questions': 30, 'reproduced': 20}}
