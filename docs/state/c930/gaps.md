@@ -7,6 +7,29 @@ events stage (or the store a niche lacks) should hold before the next run; it is
 Columns: the fact; the page that gives it (address); the day read; where the report used it; why the store lacked it
 (no event of it, a passage cut short, a page read but not made an event, no store at all).
 
+## In short, by niche (kept current; the tables below give each fact with its page)
+
+Across the niches, five kinds of fact were fetched in every try, because the material a run builds does not hold them:
+- the status and owners of each company, read from its own pages, its owner's release or an SEC filing;
+- the year's rounds and financings, read from the companies' own releases and SEC filings (Form D, 8-K, 10-Q);
+- each law, rule or order of the year read whole, with every section that bears on the niche;
+- the latest value a publisher gives after the ERW series' last one (a running count to the day, a quarter, a month);
+- the year's main event abroad when it moves the US market.
+
+Only three niches have an events store (chain 905's: 01, 06, 07); the other six have none.
+
+| Niche | Store | What its tries had to fetch, in short | Warehouse gaps (outside warehouse/thesis/) |
+|---|---|---|---|
+| 01 LNG export terminals | yes | DOE's export orders of the year; the final investment decisions with their project cost, lenders and offtakers; each terminal's owners; first cargoes and commercial operation; the strikes on Qatar's trains (March 2026) and the EU's ban on Russian LNG | none named |
+| 02 Projects that leave the queue | none | Berkeley Lab's 2026 edition read whole; Order No. 2023 and the D.C. Circuit's ruling; CAISO's cluster rules; ERCOT's counts; the credit deadline; the startups' rounds and owners | a queue table by withdrawal (C32: the tool waits for one) |
+| 03 Public EV fast charging | none | AFDC's running port count; NEVI and CFI from the CRS reports, Public Law 119-75 and the court's judgment; the end of 30C; EVgo's filings and LS Power's offer; Voltera and Revel's merger; the owners of Electrify America and IONNA | none named |
+| 04 RNG for transport | none | EPA's rule of 1 April 2026 read whole; 45Z notices; the LCFS; the companies' financings and covenants | the D3 RIN price (EPA shows it only as a chart); D3 volumes by fuel |
+| 05 Geothermal power | none | Ormat's year; the startups' rounds and credit facilities (Fervo, Sage, Zanskar, Mazama, Quaise); Constellation's purchase of Calpine; DOE's EGS awards; BLM's lease sales and exclusion | eia_capacity_factors_monthly stops at 2025-12 while EIA's Electric Power Monthly runs to September 2026 |
+| 06 Time to connect | yes | the law of 3 December 2026 with its sections; FERC's six show-cause orders; PJM's, MISO's, SPP's and ERCOT's processes of the year; Berkeley Lab's 2026 edition; statuses of the operators and software companies | none named |
+| 07 Curtailment, California | yes | WEIM's and EDAM's quarterly benefits; EDAM's joiners and Markets+'s signers; the regional organization's framework; Arevon's financings; H.R. 2347's transmission sections | iso_curtailment_monthly's header does not date CAISO's change of source on 1 January 2026 |
+| 08 Wood pellets for export | none | EIA's densified biomass report of 14 December 2026; Enviva's exit and owners; Drax's plants and contracts; the EU and UK biomass rules | (the tool refuses the niche, C38) |
+| 09 Uranium and enrichment | none | EIA's whole purchases and Russia's part; the quarterly output; Cameco's price indicators; Centrus's year from its 10-Q; DOE's task orders; NRC's GLE licence; Urenco's LEU+; the miners' starts; the import law's waivers | no table of all uranium and enrichment bought beside the foreign-origin parts; no price after 2025 |
+
 ## 02 Projects that leave the interconnection queue (no events store; everything below was fetched, Way 2, try 2, read 15 December 2026)
 
 | Fact | Page | Used in | Why the store lacked it |
