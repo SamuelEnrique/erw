@@ -202,6 +202,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 23:00 **Landing O pushed:** `task/c900-land-19` at `6cac83140` (run 49669146438): window 910's documents brought to `8d316e671` (`progress_c910.md`), main and these notes merged; landing-file readers and 408: 146 passed, 1 skipped; scv_freeze 0; freeze 0; 0 em dashes. Before snapshot c900-before-land19 (29 pages, 0 failed).
 - 23:42 **Landing O landed:** merge `5088e14cc` (run 49669146438, checks passed 23:38), Vercel success 23:42:35; after snapshot c900-after-land19 against c900-before-land19: 29 pages, 0 differences (expected). C910-49 and C920-9 marked landed on landing P.
 - 23:54 **Landing P prepared** (`task/c900-land-20` in `erw-land3`, saved `wip/c900-land20`), cut from O's merge: C920-10 (`e14c731cd`, head `4ff01e796`), C910-50 (`9c48693d5`, 16 commits on C910-49) with window 910's documents to `8826c3604` (24 files, none of the six held), O's marks. Window 910's full list: 1,038 passed (23:44 to 23:51); tree-walking, thesis, readers and singles: 1,976 passed, 39 skipped, the five failures of main here; `held_public`: nothing new; 0 em dashes; no file under `site/`, `docs/methods/` or a workflow.
+- 23:55 **Landing P pushed:** `task/c900-land-20` at `64f092e3b` (run 49678395413); main and these notes merged; readers and 408: 146 passed, 1 skipped; scv_freeze 0; freeze 0; 0 em dashes. Before snapshot c900-before-land20 (29 pages, 0 failed).
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
