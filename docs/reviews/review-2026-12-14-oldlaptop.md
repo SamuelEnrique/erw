@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 01:14 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 01:33 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -117,6 +117,12 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - Of the 6 to refuse: 5 refused by name on each; one (a company's valuation) left with no answer and no name.
   - The branch's ten, with their figures, and the seven it left: `docs/reviews/research-thirty-2026-12-14.md`, the seventh thirty's section.
   - Read with the other counts: the branch 17 of 24, 12 of 20, 9 of 22, now 10 of 24. The sets differ in difficulty; this is not a trend. It does say that a new set of plain questions is answered as asked less than half the time.
+  - **That answer to another question is mended** (01:23 UTC, `b2c4a1212`): a new answer counts the days from CAISO's and SPP's own daily figures.
+    - CAISO, 2025: more than 10,000 MWh of wind and solar curtailed on 107 of the 365 days. Those days hold 76.5 percent of the year's 3,765,628 MWh. The largest day was 77,897 MWh, on 18 May.
+    - The Southwest Power Pool, 2025: 220 days above 10,000 MWh.
+    - A count by hand, with nothing of the answer's code, gives the same figures.
+    - A day not held is never filled; an amount in MW, a run of days in a row and ERCOT are refused by name.
+    - On the landing branch: `9428303aa`, 715 passed, 6 skipped, none failed. Row C910-22.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
