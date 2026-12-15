@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T22:01:38Z",
+ "built": "2026-12-15T22:07:58Z",
  "tables": {
   "eia_retail_fuel_prices": [
    "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
@@ -175,7 +175,7 @@
    "id": "q183",
    "question": "Does the country spend more on electricity at home than on gasoline?",
    "status": "answered",
-   "sentence": "January to July 2026: homes paid $162 billion for electricity, and the country's gasoline cost about $291 billion at the price of regular. In 2017: $102 billion against $194 billion. Homes' electricity rose 59%, gasoline 50%.",
+   "sentence": "January to July 2026: homes paid $162 billion for electricity, and the country's gasoline cost about $291 billion at the price of regular. In 2017: $102 billion against $194 billion. Homes' electricity rose 59%, gasoline 50%. Homes' bill rose in 8 of the 9 years from 2018 and is the most of any year held (2026); gasoline's peaked in 2022 ($327 billion). Since 2017 homes used 12% more electricity, at an average price 42% higher; the country used 6% less gasoline, at a price 59% higher. Electricity rose more from 7 of the 9 start years 2017 to 2025 (not from 2020 or 2025).",
    "figures": {
     "es17": 794725568.15,
     "es26": 892348586.11,
@@ -185,7 +185,60 @@
     "gas_usd_2017": 194321262531.90002,
     "elec_usd_2026": 162345565346.538,
     "gas_usd_2026": 290573184510.0,
-    "months": 7
+    "months": 7,
+    "kwh_2017": 794725568.15,
+    "gal_2017": 1970527.0,
+    "kwh_2018": 852667659.05,
+    "gal_2018": 1976023.0,
+    "kwh_2019": 827110919.6700001,
+    "gal_2019": 1974206.0,
+    "kwh_2020": 842906374.19,
+    "gal_2020": 1684168.0,
+    "kwh_2021": 859305120.38,
+    "gal_2021": 1839375.0,
+    "kwh_2022": 885374405.76,
+    "gal_2022": 1863347.0,
+    "kwh_2023": 831620663.7,
+    "gal_2023": 1890983.0,
+    "kwh_2024": 866066213.19,
+    "gal_2024": 1907192.0,
+    "kwh_2025": 897378698.75,
+    "gal_2025": 1891127.0,
+    "kwh_2026": 892348586.11,
+    "gal_2026": 1858505.0,
+    "elec_usd_2018": 109480877812.53702,
+    "gas_usd_2018": 227279099898.9,
+    "elec_usd_2019": 107632270201.267,
+    "gas_usd_2019": 216162108569.4,
+    "elec_usd_2020": 110099661966.251,
+    "gas_usd_2020": 155411352064.5,
+    "elec_usd_2021": 115411986051.11101,
+    "gas_usd_2021": 219008625465.0,
+    "elec_usd_2022": 129061726805.692,
+    "gas_usd_2022": 327045681648.0,
+    "elec_usd_2023": 132505477349.944,
+    "gas_usd_2023": 277959765591.9,
+    "elec_usd_2024": 141325425262.55502,
+    "gas_usd_2024": 273644788313.40002,
+    "elec_usd_2025": 151972110045.221,
+    "gas_usd_2025": 248407168369.5,
+    "elec_rose_years": 8,
+    "elec_most_year": 2026,
+    "gas_most_year": 2022,
+    "elec_faster_from": [
+     2017,
+     2018,
+     2019,
+     2021,
+     2022,
+     2023,
+     2024
+    ],
+    "n_elec_faster_from": 7,
+    "kwh_pct": 12.283865257695382,
+    "gal_pct": -5.684875162837145,
+    "elec_price_pct": 41.54473209794543,
+    "gas_price_pct": 58.54548017040537
    },
    "spec": [
     [
@@ -207,6 +260,106 @@
      "sum",
      "gq26",
      "gq26"
+    ],
+    [
+     "sum",
+     "kwh_2017",
+     "kwh_2017"
+    ],
+    [
+     "sum",
+     "gal_2017",
+     "gal_2017"
+    ],
+    [
+     "sum",
+     "kwh_2018",
+     "kwh_2018"
+    ],
+    [
+     "sum",
+     "gal_2018",
+     "gal_2018"
+    ],
+    [
+     "sum",
+     "kwh_2019",
+     "kwh_2019"
+    ],
+    [
+     "sum",
+     "gal_2019",
+     "gal_2019"
+    ],
+    [
+     "sum",
+     "kwh_2020",
+     "kwh_2020"
+    ],
+    [
+     "sum",
+     "gal_2020",
+     "gal_2020"
+    ],
+    [
+     "sum",
+     "kwh_2021",
+     "kwh_2021"
+    ],
+    [
+     "sum",
+     "gal_2021",
+     "gal_2021"
+    ],
+    [
+     "sum",
+     "kwh_2022",
+     "kwh_2022"
+    ],
+    [
+     "sum",
+     "gal_2022",
+     "gal_2022"
+    ],
+    [
+     "sum",
+     "kwh_2023",
+     "kwh_2023"
+    ],
+    [
+     "sum",
+     "gal_2023",
+     "gal_2023"
+    ],
+    [
+     "sum",
+     "kwh_2024",
+     "kwh_2024"
+    ],
+    [
+     "sum",
+     "gal_2024",
+     "gal_2024"
+    ],
+    [
+     "sum",
+     "kwh_2025",
+     "kwh_2025"
+    ],
+    [
+     "sum",
+     "gal_2025",
+     "gal_2025"
+    ],
+    [
+     "sum",
+     "kwh_2026",
+     "kwh_2026"
+    ],
+    [
+     "sum",
+     "gal_2026",
+     "gal_2026"
     ]
    ],
    "tables": [
@@ -215,7 +368,7 @@
     "eia_product_supplied_monthly",
     "eia_retail_fuel_prices"
    ],
-   "careful": "Homes' electricity: EIA-861M residential retail sales (MWh) times the residential average price (USD/MWh), each month. Gasoline: EIA product supplied of finished motor gasoline (thousand barrels in the month, 42 gallons a barrel) times the mean of that month's weekly US retail price of regular. January to July of 2017 and 2026: the gasoline table begins in January 2017 and ends with 2026-07. Gasoline is all gasoline the country used, cars of households and of businesses alike, priced at regular (the dearer grades are not held), so it is a floor for the money spent at the pump; electricity is homes only. Before inflation.",
+   "careful": "Homes' electricity: EIA-861M residential retail sales (MWh) times the residential average price (USD/MWh), each month. Gasoline: EIA product supplied of finished motor gasoline (thousand barrels in the month, 42 gallons a barrel) times the mean of that month's weekly US retail price of regular. January to July of 2017 and 2026: the gasoline table begins in January 2017 and ends with 2026-07. Gasoline is all gasoline the country used, cars of households and of businesses alike, priced at regular (the dearer grades are not held), so it is a floor for the money spent at the pump; electricity is homes only. Before inflation. Extended after round Y10: the two sums for every year from 2017, and each split into volume (MWh; thousand barrels) and the average price paid (the sum over the volume). Whether electricity or gasoline rose more depends on the start year: electricity from the years listed in elec_faster_from.",
    "note": ""
   },
   {

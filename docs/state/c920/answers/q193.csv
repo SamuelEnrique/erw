@@ -1,5 +1,5 @@
 # Chain 920, q193: At what hour of the day do Texas's grid batteries charge, and at what hour do they give power back?
-# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:01:38Z
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:07:58Z
 # Careful: EIA-930 hourly net generation from storage, EIA's Texas region (ERCOT), MW, 1 January to 14 December 2026 (Central time days), the mean of each hour of the day named by its start in Central time. Below zero the batteries take power (charge), above zero they give it.
 # eia930_region_fuel_hourly: Retrieved: 20261215T180856Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)
 # eia930_region_fuel_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about

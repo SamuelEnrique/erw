@@ -98,6 +98,38 @@ def main():
     A["q183"]["sentence"] = (f"January to {MON[lmg - 1]} 2026: homes paid ${g['elec_usd_2026'] / 1e9:,.0f} billion for electricity, and the country's gasoline cost about ${g['gas_usd_2026'] / 1e9:,.0f} billion at the price of regular. "
                              f"In 2017: ${g['elec_usd_2017'] / 1e9:,.0f} billion against ${g['gas_usd_2017'] / 1e9:,.0f} billion. Homes' electricity rose {(g['elec_usd_2026'] / g['elec_usd_2017'] - 1) * 100:.0f}%, gasoline {(g['gas_usd_2026'] / g['gas_usd_2017'] - 1) * 100:.0f}%.")
 
+    # extended after round Y10 (its readers asked for price against volume, and the answer turns on the start year): every year from 2017
+    yrows = []; yspec = []; ysp = {}
+    for y in range(2017, 2027):
+        e_d = g_d = 0.0
+        for k in range(1, lmg + 1):
+            m = f"{y}-{k:02d}"
+            s_ = sales[sales.m == m].iloc[0]; pr = price[price.m == m].iloc[0]; gq = gas[gas.m == m].iloc[0]
+            yrows += [row(T2, s_.entity, "retail_sales", s_.ts_utc, s_.value, f"kwh_{y}", m), row(T3, gq.entity, "product_supplied", gq.ts_utc, gq.value, f"gal_{y}", m)]
+            e_d += s_.value * pr.value
+            g_d += gq.value * 1000 * 42 * rg_m[rg_m.m == m].value.mean()
+        ysp[y] = (e_d, g_d)
+        yspec += [["sum", f"kwh_{y}", f"kwh_{y}"], ["sum", f"gal_{y}", f"gal_{y}"]]
+    CSVROWS["q183"] = CSVROWS["q183"] + yrows
+    A["q183"]["spec"] = A["q183"]["spec"] + yspec
+    A["q183"]["figures"].update(B.compute(CSVROWS["q183"], A["q183"]["spec"]))
+    g = A["q183"]["figures"]
+    for y in range(2017, 2027):
+        g[f"elec_usd_{y}"] = ysp[y][0]; g[f"gas_usd_{y}"] = ysp[y][1]
+    g["elec_rose_years"] = sum(1 for y in range(2018, 2027) if ysp[y][0] > ysp[y - 1][0])
+    g["elec_most_year"] = max(range(2017, 2027), key=lambda y: ysp[y][0]); g["gas_most_year"] = max(range(2017, 2027), key=lambda y: ysp[y][1])
+    g["elec_faster_from"] = [y for y in range(2017, 2026) if ysp[2026][0] / ysp[y][0] > ysp[2026][1] / ysp[y][1]]
+    g["n_elec_faster_from"] = len(g["elec_faster_from"])
+    g["kwh_pct"] = (g["kwh_2026"] / g["kwh_2017"] - 1) * 100; g["gal_pct"] = (g["gal_2026"] / g["gal_2017"] - 1) * 100
+    g["elec_price_pct"] = (ysp[2026][0] / g["kwh_2026"] / (ysp[2017][0] / g["kwh_2017"]) - 1) * 100
+    g["gas_price_pct"] = (ysp[2026][1] / g["gal_2026"] / (ysp[2017][1] / g["gal_2017"]) - 1) * 100
+    A["q183"]["careful"] += (" Extended after round Y10: the two sums for every year from 2017, and each split into volume (MWh; thousand barrels) and the average price paid "
+                             "(the sum over the volume). Whether electricity or gasoline rose more depends on the start year: electricity from the years listed in elec_faster_from.")
+    A["q183"]["sentence"] += (f" Homes' bill rose in {g['elec_rose_years']} of the 9 years from 2018 and is the most of any year held ({g['elec_most_year']}); gasoline's peaked in {g['gas_most_year']} "
+                              f"(${ysp[g['gas_most_year']][1] / 1e9:,.0f} billion). Since 2017 homes used {g['kwh_pct']:.0f}% more electricity, at an average price {g['elec_price_pct']:.0f}% higher; "
+                              f"the country used {abs(g['gal_pct']):.0f}% {'less' if g['gal_pct'] < 0 else 'more'} gasoline, at a price {g['gas_price_pct']:.0f}% higher. "
+                              f"Electricity rose more from {len(g['elec_faster_from'])} of the 9 start years 2017 to 2025 (not from " + " or ".join(str(y) for y in range(2017, 2026) if y not in g['elec_faster_from']) + ").")
+
     # ---------------- q184: businesses' electricity, 2021 against 2026, by state
     com = rs[(rs.sec == "COM") & (rs.kind == "retail_sales")]
     lm = int(com[com.m.str[:4] == "2026"].m.max()[5:7])

@@ -1,5 +1,5 @@
 # Chain 920, q190: What is the largest power plant in the US, and what does it burn?
-# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:01:38Z
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:07:58Z
 # Careful: EIA-860M of 2026-10, generators operating (OP), nameplate capacity (MW) summed by plant. Size is what a plant can give at once, not what it makes in a year.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py

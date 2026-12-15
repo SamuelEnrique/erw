@@ -72,6 +72,19 @@ def main():
             e_ += sales[ym] * price[ym]
             g_ += gasq[ym] * 1000 * 42 * mean([v for d, v in reg.items() if d[:7] == ym])
         put("q183", f"elec_usd_{y}", e_); put("q183", f"gas_usd_{y}", g_)
+    # the extension after round Y10: every year from 2017, volume and price
+    ye = {}
+    for y in range(2017, 2027):
+        ms = [f"{y}-{m:02d}" for m in range(1, lmg + 1)]
+        ye[y] = (sum(sales[m] * price[m] for m in ms), sum(gasq[m] * 42000 * mean([v for d, v in reg.items() if d[:7] == m]) for m in ms),
+                 sum(sales[m] for m in ms), sum(gasq[m] for m in ms))
+        put("q183", f"elec_usd_{y}", ye[y][0]); put("q183", f"gas_usd_{y}", ye[y][1]); put("q183", f"kwh_{y}", ye[y][2]); put("q183", f"gal_{y}", ye[y][3])
+    put("q183", "elec_rose_years", sum(1 for y in range(2018, 2027) if ye[y][0] > ye[y - 1][0]))
+    put("q183", "elec_most_year", max(ye, key=lambda y: ye[y][0])); put("q183", "gas_most_year", max(ye, key=lambda y: ye[y][1]))
+    put("q183", "kwh_pct", (ye[2026][2] / ye[2017][2] - 1) * 100); put("q183", "gal_pct", (ye[2026][3] / ye[2017][3] - 1) * 100)
+    put("q183", "elec_price_pct", (ye[2026][0] / ye[2026][2] / (ye[2017][0] / ye[2017][2]) - 1) * 100)
+    put("q183", "gas_price_pct", (ye[2026][1] / ye[2026][3] / (ye[2017][1] / ye[2017][3]) - 1) * 100)
+    put("q183", "n_elec_faster_from", sum(1 for y in range(2017, 2026) if ye[2026][0] / ye[y][0] > ye[2026][1] / ye[y][1]))
 
     # q184: businesses' electricity by state, 2021 against 2026
     com = {}

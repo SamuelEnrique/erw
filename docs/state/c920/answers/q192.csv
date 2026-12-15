@@ -1,5 +1,5 @@
 # Chain 920, q192: How much of the country's solar power comes from rooftops, and has that share grown or shrunk?
-# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:01:38Z
+# Built by docs/state/c920/answers/build_l.py, 2026-12-15T22:07:58Z
 # Careful: EIA-923 net generation, US, MWh, January to September of each year from 2014: small-scale solar (DPV, EIA's estimate for panels under 1 MW, on roofs mostly) against utility-scale solar (SUN). Share = small-scale over the two together.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
