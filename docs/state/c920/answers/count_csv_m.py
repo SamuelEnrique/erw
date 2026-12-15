@@ -141,6 +141,7 @@ def main():
     put("q205", "res_over_pow_2025", mean([gpr[("PRS", m)] for m in m25]) / mean([gpr[("PEU", m)] for m in m25]))
     rr = [gpr[("PRS", m)] / gpr[("PEU", m)] for m in m26]
     put("q205", "gate_2026", mean([gpr[("PG1", m)] for m in m26]))
+    put("q205", "gate_w_res_2026", sum(gpr[("PG1", m)] * gvol[("VRS", m)] for m in m26) / sum(gvol[("VRS", m)] for m in m26))
     rw = sum(gpr[("PRS", m)] * gvol[("VRS", m)] for m in m26) / sum(gvol[("VRS", m)] for m in m26)
     pw = sum(gpr[("PEU", m)] * gvol[("VEU", m)] for m in m26) / sum(gvol[("VEU", m)] for m in m26)
     put("q205", "res_w_2026", rw); put("q205", "pow_w_2026", pw); put("q205", "res_over_pow_w_2026", rw / pw)

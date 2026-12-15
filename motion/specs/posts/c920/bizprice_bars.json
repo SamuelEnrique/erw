@@ -30,7 +30,7 @@
    "name": "9 states and DC where it grew least"
   }
  ],
- "yMax": 75,
+ "yMax": 58,
  "yTicks": [
   {
    "v": 0,
@@ -60,7 +60,9 @@
     "2021 price:",
     "18.5 cents a kWh"
    ],
-   "dy": -70,
+   "anchor": "right",
+   "dx": -215,
+   "dy": 95,
    "tone": "cardinal"
   }
  ],

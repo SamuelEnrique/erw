@@ -71,11 +71,11 @@ def bizprice():
     put({"id": "bizprice_bars", "kind": "bars",
          "title": f"From 2021 to 2026 household electricity prices rose {g[0]:.0f}% where businesses' use grew most, and {g[2]:.0f}% where it grew least",
          # first still: the title took four lines and ran into the figure; the note over the tall bar touched the figure's words (yMax 60)
-         "titleLines": 4, "source": src, "rows": rows_, "yMax": 75,
+         "titleLines": 4, "source": src, "rows": rows_, "yMax": 58,   # first film: 28% empty at 75
          "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "rise in the household price, 2021 to 2026,\nJanuary to September, in the"},
          "notes": [{"i": 0, "text": ["2021 price:", f"{c0:.1f} cents a kWh"], "dy": -70, "tone": "ink"},
-                   {"i": 2, "text": ["2021 price:", f"{c2:.1f} cents a kWh"], "dy": -70, "tone": "cardinal"}],
+                   {"i": 2, "text": ["2021 price:", f"{c2:.1f} cents a kWh"], "anchor": "right", "dx": -215, "dy": 95, "tone": "cardinal"}],   # at dy 170 it lay on the +30% label; at dx -300 it touched the 11.8 note in the square film
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True)},
          "facts": {"question": "q219", "groups": {"most": top, "between": mid, "least": bot}, "price_rise": [round(x, 3) for x in g], "price_2021_cents": [round(c0, 3), round(c2, 3)]}})
     od = sorted(sts, key=lambda s: pg[s])
@@ -110,27 +110,36 @@ def homegas():
     check("homegas: $16.27", round(w["res"], 2), 16.27); check("homegas: $4.66", round(w["pow"], 2), 4.66); check("homegas: 3.5 times", round(w["res"] / w["pow"], 1), 3.5)
     gm = sum(gate) / len(gate)
     check("homegas: city gate as route 1", gm, f["gate_2026"], tol=1e-9); check("homegas: city gate $5.37", round(gm, 2), 5.37); check("homegas: seven city-gate months", len(gate), 7)
+    gmo = sorted((r["label"], float(r["value"])) for r in rows("q205") if r["role"] == "gate26")
+    same("homegas: city-gate months as the volumes'", [m[5:] for m, _ in gmo], ms)
+    gw = sum(v * vo[("res", m[5:])] for m, v in gmo) / sum(vo[("res", m)] for m in ms)      # the city-gate price, weighted like homes' purchases
+    check("homegas: city gate weighted as route 1", gw, f["gate_w_res_2026"], tol=1e-9); check("homegas: city gate weighted $5.87", round(gw, 2), 5.87)
     jan = vo[("res", "01")] / sum(vo[("res", m)] for m in ms) * 100; jul = vo[("res", "07")] / sum(vo[("res", m)] for m in ms) * 100
     check("homegas: January's share of homes' gas", round(jan), 34); check("homegas: July's", round(jul), 4)
-    src = ("Source: EIA, natural gas prices and consumption by sector, US, January to July 2026 (July the newest month held), via ERW (eia_gas_prices_state_monthly, "
-           "eia_gas_consumption_state_monthly). Dollars per thousand cubic feet; the bars weight each month's price by what each bought that month.")
-    rows_ = [{"label": "homes", "value": round(w["res"], 4), "display": f"${w['res']:.2f}", "tone": "cardinal", "tick": True, "name": "homes"},
-             {"label": "power plants", "value": round(w["pow"], 4), "display": f"${w['pow']:.2f}", "tone": "ink", "tick": True, "name": "power plants"}]
+    src = ("Source: EIA, natural gas prices and consumption by sector, US, January to July 2026, via ERW (eia_gas_prices_state_monthly, "
+           "eia_gas_consumption_state_monthly). Dollars per thousand cubic feet; months weighted by homes' purchases (power plants: their own).")   # the longer line ran to four lines
+    # first films: two bars left a quarter of the Reels frame empty; the city-gate price, weighted like homes' purchases ($5.87; the plain mean of the months is $5.37), is the third bar
+    # then 27% and 33% empty above the short bars: low to high, the tall homes bar on the right and the figure in the free top-left corner (as bizprice_bars)
+    rows_ = [{"label": "power plants", "value": round(w["pow"], 4), "display": f"${w['pow']:.2f}", "tone": "ink", "tick": True, "name": "paid by power plants"},
+             {"label": "city gate", "value": round(gw, 4), "display": f"${gw:.2f}", "tone": "mark", "tick": True, "name": "at the city gate, before the local pipes"},
+             {"label": "homes", "value": round(w["res"], 4), "display": f"${w['res']:.2f}", "tone": "cardinal", "tick": True, "name": "paid by homes"}]
     put({"id": "homegas_bars", "kind": "bars",
          "title": f"From January to July 2026 American homes paid ${w['res']:.2f} for a thousand cubic feet of natural gas, {w['res'] / w['pow']:.1f} times what power plants paid",
-         "titleLines": 4, "source": src, "rows": rows_, "yMax": 20,   # first still: four lines, into the figure
+         "titleLines": 4, "source": src, "rows": rows_, "yMax": 19.5, "tickerIn": True,
          "yTicks": [{"v": 0, "label": "0"}],
-         "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "for a thousand cubic feet of natural gas,\nJanuary to July 2026, paid by"},
-         "notes": [{"i": 1, "text": ["gas reaching the city gates,", "before the local pipes:", f"${gm:.2f} (the months' mean)"], "dy": -150, "tone": "ink"}],
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True)},
-         "facts": {"question": "q205", "weighted": {k: round(v, 4) for k, v in w.items()}, "city_gate_mean": round(gm, 4)}})
+         "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "for a thousand cubic feet of gas,\nJanuary to July 2026,"},
+         "notes": [{"i": 1, "text": ["the gas itself,", "delivered to", "the town's pipes"], "dy": -40, "tone": "ink"}],   # at -60 and yMax 17.5 it met the figure's words at 3.6 s
+         # Reels at 26% empty between the figure and the short bars: the note higher, the scale larger
+         "shapes": {"ig": dict(REELS["ig"], titleLines=5, scale=1.3,   # and the figure's words narrower: "of gas," ran into the homes bar
+                               ticker={"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "for a thousand cubic\nfeet of gas, January\nto July 2026,"}, notes=[{"i": 1, "text": ["the gas itself,", "delivered to", "the town's pipes"], "dy": -170, "tone": "ink"}])},
+         "facts": {"question": "q205", "weighted": {k: round(v, 4) for k, v in w.items()}, "city_gate_weighted_like_homes": round(gw, 4), "city_gate_mean": round(gm, 4)}})
     MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul"]
     hv = [pr[("res", m)] for m in ms]; pv = [pr[("pow", m)] for m in ms]
     check("homegas run: homes January $13.96", round(hv[0], 2), 13.96); check("homegas run: homes July $26.45", round(hv[-1], 2), 26.45)
     check("homegas run: power plants January $10.50", round(pv[0], 2), 10.5); check("homegas run: power plants July $3.48", round(pv[-1], 2), 3.48)
     put({"id": "homegas_run", "kind": "run",
          "title": f"In July 2026 American homes paid ${hv[-1]:.2f} for a thousand cubic feet of natural gas; power plants paid ${pv[-1]:.2f}",
-         "titleLines": 3, "source": src.replace("the bars weight each month's price by what each bought that month", "each month's average price"),
+         "titleLines": 3, "source": src.split("; months weighted")[0] + ", each month's average price.",
          "x": [f"{m} 2026" for m in MON], "xTicks": [{"i": i, "label": m} for i, m in enumerate(MON)],
          "runYMin": 0, "yMax": 30,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "$20"}],   # first still: the power plants' line began on the $10 label

@@ -185,7 +185,7 @@ def main():
     f = answer("q205", "How many times more do homes pay for natural gas than power plants do?", "", spec, rows, [T4],
                f"EIA natural gas prices, US, USD per thousand cubic feet, by who buys: homes (residential), businesses (commercial), factories (industrial) and power plants (electric power); the mean of the monthly prices, January to {MON[lmg - 1]} 2026 and all of 2025 "
                "(not weighted by volume: homes buy most of their gas in winter, when their price is lowest). A home's price carries the local pipes, meters and service to the door; a power plant buys in bulk off the main pipeline. "
-               "Also, weighted by each sector's monthly consumption (EIA natural gas consumption, MMcf): homes' and power plants' average price over the months; and the city-gate price (PG1), gas delivered to local distribution, the mean of the months.")
+               "Also, weighted by each sector's monthly consumption (EIA natural gas consumption, MMcf): homes' and power plants' average price over the months; and the city-gate price (PG1), gas delivered to local distribution, the mean of the months and weighted by homes' monthly consumption.")
     rr = [f[f"ratio_{mm:02d}"] for mm in range(1, lmg + 1)]
     vv = {k: gc[gc.entity == f"eia_gas_consumption:{c}:NUS"].drop_duplicates("m").set_index("m") for k, c in (("res", "VRS"), ("pow", "VEU"))}
     pp_ = {k: gp[gp.entity == f"eia_gas_price:{c}:NUS"].drop_duplicates("m").set_index("m") for k, c in (("res", "PRS"), ("pow", "PEU"), ("gate", "PG1"))}
@@ -198,7 +198,8 @@ def main():
     f["gate_2026"] = sum(pp_["gate"].loc[m_].value for m_ in m26_) / len(m26_)
     for k in ("res", "pow"):
         f[f"{k}_w_2026"] = sum(pp_[k].loc[m_].value * vv[k].loc[m_].value for m_ in m26_) / sum(vv[k].loc[m_].value for m_ in m26_)
-    A["q205"]["figures"].update({"gate_2026": f["gate_2026"], "res_w_2026": f["res_w_2026"], "pow_w_2026": f["pow_w_2026"], "res_over_pow_w_2026": f["res_w_2026"] / f["pow_w_2026"],
+    f["gate_w_res_2026"] = sum(pp_["gate"].loc[m_].value * vv["res"].loc[m_].value for m_ in m26_) / sum(vv["res"].loc[m_].value for m_ in m26_)
+    A["q205"]["figures"].update({"gate_2026": f["gate_2026"], "gate_w_res_2026": f["gate_w_res_2026"], "res_w_2026": f["res_w_2026"], "pow_w_2026": f["pow_w_2026"], "res_over_pow_w_2026": f["res_w_2026"] / f["pow_w_2026"],
                                  "res_jan_vol_share": vv["res"].loc[m26_[0]].value / sum(vv["res"].loc[m_].value for m_ in m26_) * 100,
                                  "res_last_vol_share": vv["res"].loc[m26_[-1]].value / sum(vv["res"].loc[m_].value for m_ in m26_) * 100})
     A["q205"]["figures"].update({"ratio_min_month": min(rr), "ratio_max_month": max(rr), "ratio_min_at": MON[rr.index(min(rr))], "ratio_max_at": MON[rr.index(max(rr))]})
@@ -206,7 +207,7 @@ def main():
     A["q205"]["sentence"] = (f"About {f['res_over_pow_2026']:.1f} times: January to {MON[lmg - 1]} 2026 homes paid on average ${f['res_2026']:.2f} per thousand cubic feet, power plants ${f['pow_2026']:.2f} and factories ${f['ind_2026']:.2f} "
                              f"({f['res_over_ind_2026']:.1f} times). Month by month homes paid from {g['ratio_min_month']:.1f} times the power plants' price ({g['ratio_min_at']}) to {g['ratio_max_month']:.1f} times ({g['ratio_max_at']}). "
                              f"In 2025: {f['res_over_pow_2025']:.1f} times. Weighted by what each bought each month, January to {MON[lmg - 1]} 2026: homes ${f['res_w_2026']:.2f}, power plants ${f['pow_w_2026']:.2f} "
-                             f"({f['res_w_2026'] / f['pow_w_2026']:.1f} times); gas at the city gates, before local delivery, averaged ${f['gate_2026']:.2f}.")
+                             f"({f['res_w_2026'] / f['pow_w_2026']:.1f} times); gas at the city gates, before local delivery, averaged ${f['gate_2026']:.2f}, or ${f['gate_w_res_2026']:.2f} weighted like homes' purchases.")
 
     # ---------------- q206: where the gas goes
     VE = {"VRS": "res", "VCS": "com", "VIN": "ind", "VEU": "pow", "VC0": "tot"}

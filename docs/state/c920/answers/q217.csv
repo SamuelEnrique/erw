@@ -1,5 +1,5 @@
 # Chain 920, q217: How much of the coal the US mines is shipped abroad?
-# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:03:20Z
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:17:35Z
 # Careful: EIA International Energy Statistics, the United States, coal of all kinds (product 7) and metallurgical coal (product 130, for steel), short tons, each year 2001 to 2024 (the newest year held): production, exports, and consumption (all US uses, power plants most of it). The share is exports over production; a year's exports can come in part from stocks.
 # eia_world_coal_annual: Retrieved: 20261023T110208Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
 # eia_world_coal_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world

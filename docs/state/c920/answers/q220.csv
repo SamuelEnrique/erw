@@ -1,5 +1,5 @@
 # Chain 920, q220: Do the states that make most of their power from wind pay less for it at home?
-# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:03:20Z
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:17:35Z
 # Careful: EIA-923 net generation by state, 2025: wind (WND) over all sources (ALL), made in the state, not necessarily used there; and EIA-861M average residential price by state, USD per MWh, the mean of 2025's months. The ten states with the largest wind share against those that made under 1% of their power from wind, and the rank correlation; again without Alaska and Hawaii, whose prices are set by their isolation. A correlation is not a cause.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

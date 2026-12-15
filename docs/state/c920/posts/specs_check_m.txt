@@ -42,6 +42,9 @@ ok   homegas: 3.5 times: said 3.5, figure 3.5
 ok   homegas: city gate as route 1: said 5.367142857142857, figure 5.367142857142857
 ok   homegas: city gate $5.37: said 5.37, figure 5.37
 ok   homegas: seven city-gate months: said 7, figure 7
+ok   homegas: city-gate months as the volumes': said ['01', '02', '03', '04', '05', '06', '07'], figure ['01', '02', '03', '04', '05', '06', '07']
+ok   homegas: city gate weighted as route 1: said 5.867089875337773, figure 5.867089875337773
+ok   homegas: city gate weighted $5.87: said 5.87, figure 5.87
 ok   homegas: January's share of homes' gas: said 34, figure 34
 ok   homegas: July's: said 4, figure 4
 ok   homegas run: homes January $13.96: said 13.96, figure 13.96

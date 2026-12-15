@@ -1,5 +1,5 @@
 # Chain 920, q209: How much cheaper was American crude oil than the world's benchmark (Brent) this year, and is that gap unusual?
-# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:03:20Z
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:17:34Z
 # Careful: EIA daily spot prices, USD a barrel: West Texas Intermediate at Cushing, Oklahoma (the US benchmark) and Brent (the North Sea benchmark), the mean over the days both are priced, each year 1988 to 2026 (2026 to 2026-12-08). The gap is Brent's mean less WTI's. The two crudes differ a little in quality and are priced at different places; the gap carries the cost of moving oil across the Atlantic.
 # eia_fuel_spot_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows
 # eia_fuel_spot_prices: Retrieved: 20261211T145155Z (UTC) by warehouse/connectors/eia_fuels.py via the EIA API v2

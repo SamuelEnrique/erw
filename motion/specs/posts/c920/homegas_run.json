@@ -3,7 +3,7 @@
  "kind": "run",
  "title": "In July 2026 American homes paid $26.45 for a thousand cubic feet of natural gas; power plants paid $3.48",
  "titleLines": 3,
- "source": "Source: EIA, natural gas prices and consumption by sector, US, January to July 2026 (July the newest month held), via ERW (eia_gas_prices_state_monthly, eia_gas_consumption_state_monthly). Dollars per thousand cubic feet; each month's average price.",
+ "source": "Source: EIA, natural gas prices and consumption by sector, US, January to July 2026, via ERW (eia_gas_prices_state_monthly, eia_gas_consumption_state_monthly). Dollars per thousand cubic feet, each month's average price.",
  "x": [
   "Jan 2026",
   "Feb 2026",

@@ -1,5 +1,5 @@
 # Chain 920, q213: How much offshore wind is running in the US, and how much is planned?
-# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:03:20Z
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:17:34Z
 # Careful: EIA-860M, the month's inventory of generators (2026-10): offshore wind turbines in operation (status OP), nameplate MW, against onshore wind in operation; and offshore wind generators in EIA's planned list (2026-10), by status (U under construction, less than half done; V under construction, more than half done; others planned). The share is offshore as a percentage of onshore. A planned project can be delayed or cancelled.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py

@@ -1,5 +1,5 @@
 # Chain 920, q207: Does the US send more propane abroad than it burns at home?
-# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:03:20Z
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:17:34Z
 # Careful: EIA monthly exports of propane and propylene to all countries (destination Z00, the world), and US product supplied (EIA's measure of use at home) of propane and propylene, thousand barrels, January to July of each year 2017 to 2026. Product supplied counts what leaves primary stocks for use: heating, farms, industry and petrochemical plants.
 # eia_petroleum_exports_by_destination: Retrieved: 20261023T053540Z (UTC) by warehouse/connectors/eia_petroleum_exports.py; 0 requests of 30
 # eia_petroleum_exports_by_destination: Source: eia:petroleum/move/expc U.S. Energy Information Administration, Petroleum Supply Monthly, exports by destination (API v2, route petroleum/move/expc), https://www.eia.gov/dnav/pet/pet_move_expc_a_EP00_EEX_mbblpd_m.htm

@@ -78,6 +78,7 @@ q204 top_res: route 2 'LA'  route 1 'LA'  equal
 q204 us_mwh_pp: route 2 11.937068803694837  route 1 11.937068803694835  equal
 q204 us_res_mwh_pp: route 2 4.444757976536098  route 1 4.444757976536099  equal
 q205 gate_2026: route 2 5.367142857142857  route 1 5.367142857142857  equal
+q205 gate_w_res_2026: route 2 5.867089875337773  route 1 5.867089875337773  equal
 q205 ind_2026: route 2 5.547142857142857  route 1 5.547142857142857  equal
 q205 pow_2026: route 2 4.68  route 1 4.68  equal
 q205 pow_w_2026: route 2 4.656504344006357  route 1 4.656504344006358  equal
@@ -208,4 +209,4 @@ q220 n_low_wind: route 2 17  route 1 17  equal
 q220 spearman: route 2 -0.15504606943508528  route 1 -0.15504606943508528  equal
 q220 spearman_l48: route 2 -0.16146882512062427  route 1 -0.16146882512062427  equal
 q220 top10_mean_price: route 2 138.98333333333335  route 1 138.98333333333335  equal
-210 figures recounted, 0 differ
+211 figures recounted, 0 differ
