@@ -81,7 +81,7 @@ def retrieved(path):
 
 def read(in_dir, table):
     path = os.path.join(in_dir, table + ".csv")
-    df = pd.read_csv(path, skiprows=header_rows(path), low_memory=False)  # header lines by count, never comment='#'
+    df = pd.read_csv(path, skiprows=header_rows(path), low_memory=False)  # the provenance lines skipped by their count
     df["month"] = df.ts_utc.str[:7]
     return df, retrieved(path)
 
