@@ -1,0 +1,313 @@
+# Chain 920, q130: How many more dollars does the richest group of households spend on home energy than the poorest, and as a share of income?
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T19:53:59Z
+# Careful: DOE's Low-Income Energy Affordability Data (LEAD), 2022, state figures summed over the 50 states and DC: households under 30% of their area's median income, and at 150% and over. Average cost and income are each state's average times its households, summed, over the households; the burden is that cost over that income. Energy is electricity, gas and other home fuels.
+# doe_lead_energy_burden: Retrieved: 20261024T002203Z (UTC) by warehouse/connectors/doe_lead.py --write, from the zips in warehouse/raw/doe_lead/files/ (manifest.csv: each zip's address, retrieval time and sha256)
+# doe_lead_energy_burden: Source: doe:lead_2022 DOE, LEAD Tool 2022 Update, https://data.openei.org/submissions/6219
+# doe_lead_energy_burden: File holds 160419 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+doe_lead_energy_burden,doe_lead:AK,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,103012789.5168446,ami_0_30_ch,AK
+doe_lead_energy_burden,doe_lead:AK,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,425183688.61545223,ami_0_30_ih,AK
+doe_lead_energy_burden,doe_lead:AK,households:ami_0_30,2022-01-01T00:00:00Z,31289.378,ami_0_30_h,AK
+doe_lead_energy_burden,doe_lead:AL,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,543927523.2181439,ami_0_30_ch,AL
+doe_lead_energy_burden,doe_lead:AL,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,2408842594.068218,ami_0_30_ih,AL
+doe_lead_energy_burden,doe_lead:AL,households:ami_0_30,2022-01-01T00:00:00Z,260915.7787,ami_0_30_h,AL
+doe_lead_energy_burden,doe_lead:AR,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,271194399.4288395,ami_0_30_ch,AR
+doe_lead_energy_burden,doe_lead:AR,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1211932460.8668866,ami_0_30_ih,AR
+doe_lead_energy_burden,doe_lead:AR,households:ami_0_30,2022-01-01T00:00:00Z,138362.6682,ami_0_30_h,AR
+doe_lead_energy_burden,doe_lead:AZ,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,484536998.591171,ami_0_30_ch,AZ
+doe_lead_energy_burden,doe_lead:AZ,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,2905016880.060117,ami_0_30_ih,AZ
+doe_lead_energy_burden,doe_lead:AZ,households:ami_0_30,2022-01-01T00:00:00Z,288046.5406,ami_0_30_h,AZ
+doe_lead_energy_burden,doe_lead:CA,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,3511916660.5421753,ami_0_30_ch,CA
+doe_lead_energy_burden,doe_lead:CA,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,31976739062.631615,ami_0_30_ih,CA
+doe_lead_energy_burden,doe_lead:CA,households:ami_0_30,2022-01-01T00:00:00Z,1993964.062,ami_0_30_h,CA
+doe_lead_energy_burden,doe_lead:CO,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,466034788.86313474,ami_0_30_ch,CO
+doe_lead_energy_burden,doe_lead:CO,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,3614363584.035103,ami_0_30_ih,CO
+doe_lead_energy_burden,doe_lead:CO,households:ami_0_30,2022-01-01T00:00:00Z,265405.8224,ami_0_30_h,CO
+doe_lead_energy_burden,doe_lead:CT,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,600650521.9306521,ami_0_30_ch,CT
+doe_lead_energy_burden,doe_lead:CT,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,3274115462.5313177,ami_0_30_ih,CT
+doe_lead_energy_burden,doe_lead:CT,households:ami_0_30,2022-01-01T00:00:00Z,214718.7519,ami_0_30_h,CT
+doe_lead_energy_burden,doe_lead:DC,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,107894547.2848199,ami_0_30_ch,DC
+doe_lead_energy_burden,doe_lead:DC,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,879601922.9171034,ami_0_30_ih,DC
+doe_lead_energy_burden,doe_lead:DC,households:ami_0_30,2022-01-01T00:00:00Z,61516.2482,ami_0_30_h,DC
+doe_lead_energy_burden,doe_lead:DE,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,94255797.25006299,ami_0_30_ch,DE
+doe_lead_energy_burden,doe_lead:DE,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,535389810.0796869,ami_0_30_ih,DE
+doe_lead_energy_burden,doe_lead:DE,households:ami_0_30,2022-01-01T00:00:00Z,44115.7853,ami_0_30_h,DE
+doe_lead_energy_burden,doe_lead:FL,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1659374332.2973208,ami_0_30_ch,FL
+doe_lead_energy_burden,doe_lead:FL,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,10677551980.458199,ami_0_30_ih,FL
+doe_lead_energy_burden,doe_lead:FL,households:ami_0_30,2022-01-01T00:00:00Z,1015853.2444,ami_0_30_h,FL
+doe_lead_energy_burden,doe_lead:GA,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,903955936.7205596,ami_0_30_ch,GA
+doe_lead_energy_burden,doe_lead:GA,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,4893316586.488825,ami_0_30_ih,GA
+doe_lead_energy_burden,doe_lead:GA,households:ami_0_30,2022-01-01T00:00:00Z,471085.8217,ami_0_30_h,GA
+doe_lead_energy_burden,doe_lead:HI,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,157186943.22326314,ami_0_30_ch,HI
+doe_lead_energy_burden,doe_lead:HI,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1036652693.8002375,ami_0_30_ih,HI
+doe_lead_energy_burden,doe_lead:HI,households:ami_0_30,2022-01-01T00:00:00Z,66494.2143,ami_0_30_h,HI
+doe_lead_energy_burden,doe_lead:IA,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,328365139.37342703,ami_0_30_ch,IA
+doe_lead_energy_burden,doe_lead:IA,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1732662611.2255921,ami_0_30_ih,IA
+doe_lead_energy_burden,doe_lead:IA,households:ami_0_30,2022-01-01T00:00:00Z,148507.2574,ami_0_30_h,IA
+doe_lead_energy_burden,doe_lead:ID,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,103181073.6287582,ami_0_30_ch,ID
+doe_lead_energy_burden,doe_lead:ID,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,604245056.2321333,ami_0_30_ih,ID
+doe_lead_energy_burden,doe_lead:ID,households:ami_0_30,2022-01-01T00:00:00Z,59308.6059,ami_0_30_h,ID
+doe_lead_energy_burden,doe_lead:IL,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1533235819.0948813,ami_0_30_ch,IL
+doe_lead_energy_burden,doe_lead:IL,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,8120519357.465575,ami_0_30_ih,IL
+doe_lead_energy_burden,doe_lead:IL,households:ami_0_30,2022-01-01T00:00:00Z,679158.7041,ami_0_30_h,IL
+doe_lead_energy_burden,doe_lead:IN,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,631267034.772072,ami_0_30_ch,IN
+doe_lead_energy_burden,doe_lead:IN,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,3076301900.103887,ami_0_30_ih,IN
+doe_lead_energy_burden,doe_lead:IN,households:ami_0_30,2022-01-01T00:00:00Z,302514.9853,ami_0_30_h,IN
+doe_lead_energy_burden,doe_lead:KS,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,282980643.4310339,ami_0_30_ch,KS
+doe_lead_energy_burden,doe_lead:KS,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1360184017.5266533,ami_0_30_ih,KS
+doe_lead_energy_burden,doe_lead:KS,households:ami_0_30,2022-01-01T00:00:00Z,126360.8751,ami_0_30_h,KS
+doe_lead_energy_burden,doe_lead:KY,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,457048716.710444,ami_0_30_ch,KY
+doe_lead_energy_burden,doe_lead:KY,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,2201910735.5512753,ami_0_30_ih,KY
+doe_lead_energy_burden,doe_lead:KY,households:ami_0_30,2022-01-01T00:00:00Z,232795.6226,ami_0_30_h,KY
+doe_lead_energy_burden,doe_lead:LA,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,524573768.4053085,ami_0_30_ch,LA
+doe_lead_energy_burden,doe_lead:LA,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,2317372315.3115406,ami_0_30_ih,LA
+doe_lead_energy_burden,doe_lead:LA,households:ami_0_30,2022-01-01T00:00:00Z,258245.7641,ami_0_30_h,LA
+doe_lead_energy_burden,doe_lead:MA,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1044697600.1285725,ami_0_30_ch,MA
+doe_lead_energy_burden,doe_lead:MA,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,6611979439.538456,ami_0_30_ih,MA
+doe_lead_energy_burden,doe_lead:MA,households:ami_0_30,2022-01-01T00:00:00Z,430236.6942,ami_0_30_h,MA
+doe_lead_energy_burden,doe_lead:MD,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,656708841.0318087,ami_0_30_ch,MD
+doe_lead_energy_burden,doe_lead:MD,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,4816172813.484971,ami_0_30_ih,MD
+doe_lead_energy_burden,doe_lead:MD,households:ami_0_30,2022-01-01T00:00:00Z,308472.8082,ami_0_30_h,MD
+doe_lead_energy_burden,doe_lead:ME,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,199160961.1903698,ami_0_30_ch,ME
+doe_lead_energy_burden,doe_lead:ME,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,755049859.3437725,ami_0_30_ih,ME
+doe_lead_energy_burden,doe_lead:ME,households:ami_0_30,2022-01-01T00:00:00Z,67709.6085,ami_0_30_h,ME
+doe_lead_energy_burden,doe_lead:MI,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1154850258.777186,ami_0_30_ch,MI
+doe_lead_energy_burden,doe_lead:MI,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,5354864103.439508,ami_0_30_ih,MI
+doe_lead_energy_burden,doe_lead:MI,households:ami_0_30,2022-01-01T00:00:00Z,496852.3907,ami_0_30_h,MI
+doe_lead_energy_burden,doe_lead:MN,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,530340295.1668882,ami_0_30_ch,MN
+doe_lead_energy_burden,doe_lead:MN,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,3644829124.26789,ami_0_30_ih,MN
+doe_lead_energy_burden,doe_lead:MN,households:ami_0_30,2022-01-01T00:00:00Z,261599.2911,ami_0_30_h,MN
+doe_lead_energy_burden,doe_lead:MO,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,622324566.4394988,ami_0_30_ch,MO
+doe_lead_energy_burden,doe_lead:MO,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,3166334614.480106,ami_0_30_ih,MO
+doe_lead_energy_burden,doe_lead:MO,households:ami_0_30,2022-01-01T00:00:00Z,296216.1917,ami_0_30_h,MO
+doe_lead_energy_burden,doe_lead:MS,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,309427992.06714326,ami_0_30_ch,MS
+doe_lead_energy_burden,doe_lead:MS,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1228614438.3581352,ami_0_30_ih,MS
+doe_lead_energy_burden,doe_lead:MS,households:ami_0_30,2022-01-01T00:00:00Z,151851.2507,ami_0_30_h,MS
+doe_lead_energy_burden,doe_lead:MT,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,121659408.17262153,ami_0_30_ch,MT
+doe_lead_energy_burden,doe_lead:MT,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,576653664.6954006,ami_0_30_ih,MT
+doe_lead_energy_burden,doe_lead:MT,households:ami_0_30,2022-01-01T00:00:00Z,53028.5403,ami_0_30_h,MT
+doe_lead_energy_burden,doe_lead:NC,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,872540711.955404,ami_0_30_ch,NC
+doe_lead_energy_burden,doe_lead:NC,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,5075495280.823607,ami_0_30_ih,NC
+doe_lead_energy_burden,doe_lead:NC,households:ami_0_30,2022-01-01T00:00:00Z,485840.4101,ami_0_30_h,NC
+doe_lead_energy_burden,doe_lead:ND,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,88099665.83988918,ami_0_30_ch,ND
+doe_lead_energy_burden,doe_lead:ND,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,537693957.6688502,ami_0_30_ih,ND
+doe_lead_energy_burden,doe_lead:ND,households:ami_0_30,2022-01-01T00:00:00Z,42605.2178,ami_0_30_h,ND
+doe_lead_energy_burden,doe_lead:NE,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,194176922.9324134,ami_0_30_ch,NE
+doe_lead_energy_burden,doe_lead:NE,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,988445977.8746884,ami_0_30_ih,NE
+doe_lead_energy_burden,doe_lead:NE,households:ami_0_30,2022-01-01T00:00:00Z,86969.8616,ami_0_30_h,NE
+doe_lead_energy_burden,doe_lead:NH,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,168923350.03404853,ami_0_30_ch,NH
+doe_lead_energy_burden,doe_lead:NH,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,827101874.7592204,ami_0_30_ih,NH
+doe_lead_energy_burden,doe_lead:NH,households:ami_0_30,2022-01-01T00:00:00Z,58750.4018,ami_0_30_h,NH
+doe_lead_energy_burden,doe_lead:NJ,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,888697242.8695136,ami_0_30_ch,NJ
+doe_lead_energy_burden,doe_lead:NJ,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,7371612492.907342,ami_0_30_ih,NJ
+doe_lead_energy_burden,doe_lead:NJ,households:ami_0_30,2022-01-01T00:00:00Z,478542.5697,ami_0_30_h,NJ
+doe_lead_energy_burden,doe_lead:NM,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,193776218.34793165,ami_0_30_ch,NM
+doe_lead_energy_burden,doe_lead:NM,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,966196272.229813,ami_0_30_ih,NM
+doe_lead_energy_burden,doe_lead:NM,households:ami_0_30,2022-01-01T00:00:00Z,108348.4134,ami_0_30_h,NM
+doe_lead_energy_burden,doe_lead:NV,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,248841532.21324244,ami_0_30_ch,NV
+doe_lead_energy_burden,doe_lead:NV,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1301366107.431058,ami_0_30_ih,NV
+doe_lead_energy_burden,doe_lead:NV,households:ami_0_30,2022-01-01T00:00:00Z,133914.9115,ami_0_30_h,NV
+doe_lead_energy_burden,doe_lead:NY,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,3136277259.492041,ami_0_30_ch,NY
+doe_lead_energy_burden,doe_lead:NY,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,21386571394.382626,ami_0_30_ih,NY
+doe_lead_energy_burden,doe_lead:NY,households:ami_0_30,2022-01-01T00:00:00Z,1402861.6113,ami_0_30_h,NY
+doe_lead_energy_burden,doe_lead:OH,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1237710678.0106685,ami_0_30_ch,OH
+doe_lead_energy_burden,doe_lead:OH,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,6524159730.15441,ami_0_30_ih,OH
+doe_lead_energy_burden,doe_lead:OH,households:ami_0_30,2022-01-01T00:00:00Z,615526.2652,ami_0_30_h,OH
+doe_lead_energy_burden,doe_lead:OK,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,400976801.47516406,ami_0_30_ch,OK
+doe_lead_energy_burden,doe_lead:OK,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1715912504.049779,ami_0_30_ih,OK
+doe_lead_energy_burden,doe_lead:OK,households:ami_0_30,2022-01-01T00:00:00Z,182222.6733,ami_0_30_h,OK
+doe_lead_energy_burden,doe_lead:OR,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,279505969.99958706,ami_0_30_ch,OR
+doe_lead_energy_burden,doe_lead:OR,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,2247279731.327329,ami_0_30_ih,OR
+doe_lead_energy_burden,doe_lead:OR,households:ami_0_30,2022-01-01T00:00:00Z,192945.4373,ami_0_30_h,OR
+doe_lead_energy_burden,doe_lead:PA,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1581564275.710399,ami_0_30_ch,PA
+doe_lead_energy_burden,doe_lead:PA,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,7972027227.564536,ami_0_30_ih,PA
+doe_lead_energy_burden,doe_lead:PA,households:ami_0_30,2022-01-01T00:00:00Z,673594.854,ami_0_30_h,PA
+doe_lead_energy_burden,doe_lead:RI,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,140003699.30043742,ami_0_30_ch,RI
+doe_lead_energy_burden,doe_lead:RI,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,759048540.5197142,ami_0_30_ih,RI
+doe_lead_energy_burden,doe_lead:RI,households:ami_0_30,2022-01-01T00:00:00Z,61533.7476,ami_0_30_h,RI
+doe_lead_energy_burden,doe_lead:SC,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,486674136.01287854,ami_0_30_ch,SC
+doe_lead_energy_burden,doe_lead:SC,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,2315235293.3638415,ami_0_30_ih,SC
+doe_lead_energy_burden,doe_lead:SC,households:ami_0_30,2022-01-01T00:00:00Z,247125.5145,ami_0_30_h,SC
+doe_lead_energy_burden,doe_lead:SD,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,86902352.81178984,ami_0_30_ch,SD
+doe_lead_energy_burden,doe_lead:SD,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,434558454.50225794,ami_0_30_ih,SD
+doe_lead_energy_burden,doe_lead:SD,households:ami_0_30,2022-01-01T00:00:00Z,38970.4059,ami_0_30_h,SD
+doe_lead_energy_burden,doe_lead:TN,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,583206164.7395965,ami_0_30_ch,TN
+doe_lead_energy_burden,doe_lead:TN,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,3072973042.8753514,ami_0_30_ih,TN
+doe_lead_energy_burden,doe_lead:TN,households:ami_0_30,2022-01-01T00:00:00Z,316164.4265,ami_0_30_h,TN
+doe_lead_energy_burden,doe_lead:TX,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,2440393512.686178,ami_0_30_ch,TX
+doe_lead_energy_burden,doe_lead:TX,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,14283293020.323696,ami_0_30_ih,TX
+doe_lead_energy_burden,doe_lead:TX,households:ami_0_30,2022-01-01T00:00:00Z,1280948.9633,ami_0_30_h,TX
+doe_lead_energy_burden,doe_lead:UT,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,159169538.0052055,ami_0_30_ch,UT
+doe_lead_energy_burden,doe_lead:UT,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,1240302050.6701195,ami_0_30_ih,UT
+doe_lead_energy_burden,doe_lead:UT,households:ami_0_30,2022-01-01T00:00:00Z,95943.0551,ami_0_30_h,UT
+doe_lead_energy_burden,doe_lead:VA,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,768353934.7958168,ami_0_30_ch,VA
+doe_lead_energy_burden,doe_lead:VA,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,4929429727.62681,ami_0_30_ih,VA
+doe_lead_energy_burden,doe_lead:VA,households:ami_0_30,2022-01-01T00:00:00Z,373644.4897,ami_0_30_h,VA
+doe_lead_energy_burden,doe_lead:VT,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,94226298.81161653,ami_0_30_ch,VT
+doe_lead_energy_burden,doe_lead:VT,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,387267629.9626127,ami_0_30_ih,VT
+doe_lead_energy_burden,doe_lead:VT,households:ami_0_30,2022-01-01T00:00:00Z,31332.8124,ami_0_30_h,VT
+doe_lead_energy_burden,doe_lead:WA,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,439135460.7799122,ami_0_30_ch,WA
+doe_lead_energy_burden,doe_lead:WA,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,4528559677.869266,ami_0_30_ih,WA
+doe_lead_energy_burden,doe_lead:WA,households:ami_0_30,2022-01-01T00:00:00Z,331478.2273,ami_0_30_h,WA
+doe_lead_energy_burden,doe_lead:WI,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,532646871.45021313,ami_0_30_ch,WI
+doe_lead_energy_burden,doe_lead:WI,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,3188339066.4011884,ami_0_30_ih,WI
+doe_lead_energy_burden,doe_lead:WI,households:ami_0_30,2022-01-01T00:00:00Z,270068.0097,ami_0_30_h,WI
+doe_lead_energy_burden,doe_lead:WV,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,195261918.46593648,ami_0_30_ch,WV
+doe_lead_energy_burden,doe_lead:WV,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,806564521.2209542,ami_0_30_ih,WV
+doe_lead_energy_burden,doe_lead:WV,households:ami_0_30,2022-01-01T00:00:00Z,92186.0414,ami_0_30_h,WV
+doe_lead_energy_burden,doe_lead:WY,energy_cost_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,72554688.94206126,ami_0_30_ch,WY
+doe_lead_energy_burden,doe_lead:WY,income_avg:ami_0_30 x households:ami_0_30,2022-01-01T00:00:00Z,329965882.76494855,ami_0_30_ih,WY
+doe_lead_energy_burden,doe_lead:WY,households:ami_0_30,2022-01-01T00:00:00Z,28450.2966,ami_0_30_h,WY
+doe_lead_energy_burden,doe_lead:AK,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,307526299.57797253,ami_150_up_ch,AK
+doe_lead_energy_burden,doe_lead:AK,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,15449407190.507128,ami_150_up_ih,AK
+doe_lead_energy_burden,doe_lead:AK,households:ami_150_up,2022-01-01T00:00:00Z,72250.9433,ami_150_up_h,AK
+doe_lead_energy_burden,doe_lead:AL,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1586681748.202763,ami_150_up_ch,AL
+doe_lead_energy_burden,doe_lead:AL,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,100200257854.09784,ami_150_up_ih,AL
+doe_lead_energy_burden,doe_lead:AL,households:ami_150_up,2022-01-01T00:00:00Z,584464.9615,ami_150_up_h,AL
+doe_lead_energy_burden,doe_lead:AR,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,920140050.5531143,ami_150_up_ch,AR
+doe_lead_energy_burden,doe_lead:AR,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,58175713231.150475,ami_150_up_ih,AR
+doe_lead_energy_burden,doe_lead:AR,households:ami_150_up,2022-01-01T00:00:00Z,355397.4593,ami_150_up_h,AR
+doe_lead_energy_burden,doe_lead:AZ,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,2111503532.023993,ami_150_up_ch,AZ
+doe_lead_energy_burden,doe_lead:AZ,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,171946743517.84598,ami_150_up_ih,AZ
+doe_lead_energy_burden,doe_lead:AZ,households:ami_150_up,2022-01-01T00:00:00Z,895657.9652,ami_150_up_h,AZ
+doe_lead_energy_burden,doe_lead:CA,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,7453095062.750273,ami_150_up_ch,CA
+doe_lead_energy_burden,doe_lead:CA,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,631774313058.6879,ami_150_up_ih,CA
+doe_lead_energy_burden,doe_lead:CA,households:ami_150_up,2022-01-01T00:00:00Z,2660754.6982,ami_150_up_h,CA
+doe_lead_energy_burden,doe_lead:CO,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1686989228.1394875,ami_150_up_ch,CO
+doe_lead_energy_burden,doe_lead:CO,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,149109530351.44196,ami_150_up_ih,CO
+doe_lead_energy_burden,doe_lead:CO,households:ami_150_up,2022-01-01T00:00:00Z,652488.3163,ami_150_up_h,CO
+doe_lead_energy_burden,doe_lead:CT,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1552715571.1360183,ami_150_up_ch,CT
+doe_lead_energy_burden,doe_lead:CT,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,83112830465.68396,ami_150_up_ih,CT
+doe_lead_energy_burden,doe_lead:CT,households:ami_150_up,2022-01-01T00:00:00Z,345956.7947,ami_150_up_h,CT
+doe_lead_energy_burden,doe_lead:DC,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,226811762.24569634,ami_150_up_ch,DC
+doe_lead_energy_burden,doe_lead:DC,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,33048879088.33989,ami_150_up_ih,DC
+doe_lead_energy_burden,doe_lead:DC,households:ami_150_up,2022-01-01T00:00:00Z,120126.6297,ami_150_up_h,DC
+doe_lead_energy_burden,doe_lead:DE,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,325753122.3559241,ami_150_up_ch,DE
+doe_lead_energy_burden,doe_lead:DE,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,23714710131.960564,ami_150_up_ih,DE
+doe_lead_energy_burden,doe_lead:DE,households:ami_150_up,2022-01-01T00:00:00Z,115450.717,ami_150_up_h,DE
+doe_lead_energy_burden,doe_lead:FL,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,5910040864.760008,ami_150_up_ch,FL
+doe_lead_energy_burden,doe_lead:FL,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,510926664587.1286,ami_150_up_ih,FL
+doe_lead_energy_burden,doe_lead:FL,households:ami_150_up,2022-01-01T00:00:00Z,2526814.6689,ami_150_up_h,FL
+doe_lead_energy_burden,doe_lead:GA,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,3043830063.4214134,ami_150_up_ch,GA
+doe_lead_energy_burden,doe_lead:GA,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,247618567098.17233,ami_150_up_ih,GA
+doe_lead_energy_burden,doe_lead:GA,households:ami_150_up,2022-01-01T00:00:00Z,1243738.0843,ami_150_up_h,GA
+doe_lead_energy_burden,doe_lead:HI,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,190816630.71485248,ami_150_up_ch,HI
+doe_lead_energy_burden,doe_lead:HI,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,17198664051.804573,ami_150_up_ih,HI
+doe_lead_energy_burden,doe_lead:HI,households:ami_150_up,2022-01-01T00:00:00Z,72848.2976,ami_150_up_h,HI
+doe_lead_energy_burden,doe_lead:IA,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1108147230.3422005,ami_150_up_ch,IA
+doe_lead_energy_burden,doe_lead:IA,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,65313402926.03796,ami_150_up_ih,IA
+doe_lead_energy_burden,doe_lead:IA,households:ami_150_up,2022-01-01T00:00:00Z,349294.9027,ami_150_up_h,IA
+doe_lead_energy_burden,doe_lead:ID,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,520923187.627267,ami_150_up_ch,ID
+doe_lead_energy_burden,doe_lead:ID,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,38443035820.39487,ami_150_up_ih,ID
+doe_lead_energy_burden,doe_lead:ID,households:ami_150_up,2022-01-01T00:00:00Z,211258.5912,ami_150_up_h,ID
+doe_lead_energy_burden,doe_lead:IL,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,4286547769.4315,ami_150_up_ch,IL
+doe_lead_energy_burden,doe_lead:IL,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,317636612050.88416,ami_150_up_ih,IL
+doe_lead_energy_burden,doe_lead:IL,households:ami_150_up,2022-01-01T00:00:00Z,1420581.0486,ami_150_up_h,IL
+doe_lead_energy_burden,doe_lead:IN,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,2177244954.6777315,ami_150_up_ch,IN
+doe_lead_energy_burden,doe_lead:IN,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,136877444220.14182,ami_150_up_ih,IN
+doe_lead_energy_burden,doe_lead:IN,households:ami_150_up,2022-01-01T00:00:00Z,754205.654,ami_150_up_h,IN
+doe_lead_energy_burden,doe_lead:KS,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1001542057.0729848,ami_150_up_ch,KS
+doe_lead_energy_burden,doe_lead:KS,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,63298596083.96572,ami_150_up_ih,KS
+doe_lead_energy_burden,doe_lead:KS,households:ami_150_up,2022-01-01T00:00:00Z,330494.3004,ami_150_up_h,KS
+doe_lead_energy_burden,doe_lead:KY,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1357296284.81572,ami_150_up_ch,KY
+doe_lead_energy_burden,doe_lead:KY,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,89289513112.33142,ami_150_up_ih,KY
+doe_lead_energy_burden,doe_lead:KY,households:ami_150_up,2022-01-01T00:00:00Z,518665.1704,ami_150_up_h,KY
+doe_lead_energy_burden,doe_lead:LA,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1468951663.6698806,ami_150_up_ch,LA
+doe_lead_energy_burden,doe_lead:LA,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,96261609278.23044,ami_150_up_ih,LA
+doe_lead_energy_burden,doe_lead:LA,households:ami_150_up,2022-01-01T00:00:00Z,560793.9606,ami_150_up_h,LA
+doe_lead_energy_burden,doe_lead:MA,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,2105271896.0689778,ami_150_up_ch,MA
+doe_lead_energy_burden,doe_lead:MA,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,127282591508.50099,ami_150_up_ih,MA
+doe_lead_energy_burden,doe_lead:MA,households:ami_150_up,2022-01-01T00:00:00Z,521869.946,ami_150_up_h,MA
+doe_lead_energy_burden,doe_lead:MD,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1957631468.6932316,ami_150_up_ch,MD
+doe_lead_energy_burden,doe_lead:MD,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,161015268915.4161,ami_150_up_ih,MD
+doe_lead_energy_burden,doe_lead:MD,households:ami_150_up,2022-01-01T00:00:00Z,673197.4766,ami_150_up_h,MD
+doe_lead_energy_burden,doe_lead:ME,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,707202798.5042559,ami_150_up_ch,ME
+doe_lead_energy_burden,doe_lead:ME,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,29447072694.738464,ami_150_up_ih,ME
+doe_lead_energy_burden,doe_lead:ME,households:ami_150_up,2022-01-01T00:00:00Z,160735.1053,ami_150_up_h,ME
+doe_lead_energy_burden,doe_lead:MI,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,3476810917.376309,ami_150_up_ch,MI
+doe_lead_energy_burden,doe_lead:MI,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,220947139586.97974,ami_150_up_ih,MI
+doe_lead_energy_burden,doe_lead:MI,households:ami_150_up,2022-01-01T00:00:00Z,1163975.8238,ami_150_up_h,MI
+doe_lead_energy_burden,doe_lead:MN,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1869368551.8243008,ami_150_up_ch,MN
+doe_lead_energy_burden,doe_lead:MN,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,130345126256.25911,ami_150_up_ih,MN
+doe_lead_energy_burden,doe_lead:MN,households:ami_150_up,2022-01-01T00:00:00Z,599363.2714,ami_150_up_h,MN
+doe_lead_energy_burden,doe_lead:MO,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1896076178.1739564,ami_150_up_ch,MO
+doe_lead_energy_burden,doe_lead:MO,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,128078892646.93799,ami_150_up_ih,MO
+doe_lead_energy_burden,doe_lead:MO,households:ami_150_up,2022-01-01T00:00:00Z,687426.3419,ami_150_up_h,MO
+doe_lead_energy_burden,doe_lead:MS,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,864177254.3497761,ami_150_up_ch,MS
+doe_lead_energy_burden,doe_lead:MS,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,52477702228.87278,ami_150_up_ih,MS
+doe_lead_energy_burden,doe_lead:MS,households:ami_150_up,2022-01-01T00:00:00Z,344265.3078,ami_150_up_h,MS
+doe_lead_energy_burden,doe_lead:MT,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,372224442.3899001,ami_150_up_ch,MT
+doe_lead_energy_burden,doe_lead:MT,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,23007220611.366894,ami_150_up_ih,MT
+doe_lead_energy_burden,doe_lead:MT,households:ami_150_up,2022-01-01T00:00:00Z,121726.3278,ami_150_up_h,MT
+doe_lead_energy_burden,doe_lead:NC,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,2844721701.3387766,ami_150_up_ch,NC
+doe_lead_energy_burden,doe_lead:NC,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,233901735648.0412,ami_150_up_ih,NC
+doe_lead_energy_burden,doe_lead:NC,households:ami_150_up,2022-01-01T00:00:00Z,1250672.3632,ami_150_up_h,NC
+doe_lead_energy_burden,doe_lead:ND,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,234686858.8528628,ami_150_up_ch,ND
+doe_lead_energy_burden,doe_lead:ND,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,15989360249.106169,ami_150_up_ih,ND
+doe_lead_energy_burden,doe_lead:ND,households:ami_150_up,2022-01-01T00:00:00Z,76919.3926,ami_150_up_h,ND
+doe_lead_energy_burden,doe_lead:NE,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,636716645.8849192,ami_150_up_ch,NE
+doe_lead_energy_burden,doe_lead:NE,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,41757689096.95823,ami_150_up_ih,NE
+doe_lead_energy_burden,doe_lead:NE,households:ami_150_up,2022-01-01T00:00:00Z,213242.5721,ami_150_up_h,NE
+doe_lead_energy_burden,doe_lead:NH,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,765934493.494163,ami_150_up_ch,NH
+doe_lead_energy_burden,doe_lead:NH,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,35276626710.342285,ami_150_up_ih,NH
+doe_lead_energy_burden,doe_lead:NH,households:ami_150_up,2022-01-01T00:00:00Z,158169.445,ami_150_up_h,NH
+doe_lead_energy_burden,doe_lead:NJ,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,2964710632.050223,ami_150_up_ch,NJ
+doe_lead_energy_burden,doe_lead:NJ,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,263026773246.3502,ami_150_up_ih,NJ
+doe_lead_energy_burden,doe_lead:NJ,households:ami_150_up,2022-01-01T00:00:00Z,1021010.3217,ami_150_up_h,NJ
+doe_lead_energy_burden,doe_lead:NM,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,577680839.7882315,ami_150_up_ch,NM
+doe_lead_energy_burden,doe_lead:NM,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,42775330416.2277,ami_150_up_ih,NM
+doe_lead_energy_burden,doe_lead:NM,households:ami_150_up,2022-01-01T00:00:00Z,261405.8025,ami_150_up_h,NM
+doe_lead_energy_burden,doe_lead:NV,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,911365760.7505598,ami_150_up_ch,NV
+doe_lead_energy_burden,doe_lead:NV,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,71075169330.65642,ami_150_up_ih,NV
+doe_lead_energy_burden,doe_lead:NV,households:ami_150_up,2022-01-01T00:00:00Z,355971.3809,ami_150_up_h,NV
+doe_lead_energy_burden,doe_lead:NY,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,5813457426.352478,ami_150_up_ch,NY
+doe_lead_energy_burden,doe_lead:NY,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,401456456095.6552,ami_150_up_ih,NY
+doe_lead_energy_burden,doe_lead:NY,households:ami_150_up,2022-01-01T00:00:00Z,1627204.149,ami_150_up_h,NY
+doe_lead_energy_burden,doe_lead:OH,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,3961922938.318462,ami_150_up_ch,OH
+doe_lead_energy_burden,doe_lead:OH,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,257677800587.6136,ami_150_up_ih,OH
+doe_lead_energy_burden,doe_lead:OH,households:ami_150_up,2022-01-01T00:00:00Z,1366297.6367,ami_150_up_h,OH
+doe_lead_energy_burden,doe_lead:OK,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1344005989.6542313,ami_150_up_ch,OK
+doe_lead_energy_burden,doe_lead:OK,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,78912061056.33028,ami_150_up_ih,OK
+doe_lead_energy_burden,doe_lead:OK,households:ami_150_up,2022-01-01T00:00:00Z,453398.466,ami_150_up_h,OK
+doe_lead_energy_burden,doe_lead:OR,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1103695070.1367042,ami_150_up_ch,OR
+doe_lead_energy_burden,doe_lead:OR,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,102666189623.61905,ami_150_up_ih,OR
+doe_lead_energy_burden,doe_lead:OR,households:ami_150_up,2022-01-01T00:00:00Z,509258.9242,ami_150_up_h,OR
+doe_lead_energy_burden,doe_lead:PA,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,5100822724.508167,ami_150_up_ch,PA
+doe_lead_energy_burden,doe_lead:PA,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,306870725952.43,ami_150_up_ih,PA
+doe_lead_energy_burden,doe_lead:PA,households:ami_150_up,2022-01-01T00:00:00Z,1487975.2412,ami_150_up_h,PA
+doe_lead_energy_burden,doe_lead:RI,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,551008279.1691736,ami_150_up_ch,RI
+doe_lead_energy_burden,doe_lead:RI,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,27512248324.156548,ami_150_up_ih,RI
+doe_lead_energy_burden,doe_lead:RI,households:ami_150_up,2022-01-01T00:00:00Z,128838.0607,ami_150_up_h,RI
+doe_lead_energy_burden,doe_lead:SC,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1499285131.1375084,ami_150_up_ch,SC
+doe_lead_energy_burden,doe_lead:SC,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,112466199670.84462,ami_150_up_ih,SC
+doe_lead_energy_burden,doe_lead:SC,households:ami_150_up,2022-01-01T00:00:00Z,622696.8207,ami_150_up_h,SC
+doe_lead_energy_burden,doe_lead:SD,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,300953635.0152323,ami_150_up_ch,SD
+doe_lead_energy_burden,doe_lead:SD,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,17599616226.441437,ami_150_up_ih,SD
+doe_lead_energy_burden,doe_lead:SD,households:ami_150_up,2022-01-01T00:00:00Z,93964.3269,ami_150_up_h,SD
+doe_lead_energy_burden,doe_lead:TN,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,2133094764.7999558,ami_150_up_ch,TN
+doe_lead_energy_burden,doe_lead:TN,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,151911014862.9809,ami_150_up_ih,TN
+doe_lead_energy_burden,doe_lead:TN,households:ami_150_up,2022-01-01T00:00:00Z,839287.9003,ami_150_up_h,TN
+doe_lead_energy_burden,doe_lead:TX,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,8821125533.78796,ami_150_up_ch,TX
+doe_lead_energy_burden,doe_lead:TX,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,668675490763.9854,ami_150_up_ih,TX
+doe_lead_energy_burden,doe_lead:TX,households:ami_150_up,2022-01-01T00:00:00Z,3233817.1344,ami_150_up_h,TX
+doe_lead_energy_burden,doe_lead:UT,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,643443162.9906259,ami_150_up_ch,UT
+doe_lead_energy_burden,doe_lead:UT,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,61895231809.003365,ami_150_up_ih,UT
+doe_lead_energy_burden,doe_lead:UT,households:ami_150_up,2022-01-01T00:00:00Z,288106.6773,ami_150_up_h,UT
+doe_lead_energy_burden,doe_lead:VA,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,2916816098.7651634,ami_150_up_ch,VA
+doe_lead_energy_burden,doe_lead:VA,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,241591955528.62173,ami_150_up_ih,VA
+doe_lead_energy_burden,doe_lead:VA,households:ami_150_up,2022-01-01T00:00:00Z,1084171.2645,ami_150_up_h,VA
+doe_lead_energy_burden,doe_lead:VT,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,336313675.19605833,ami_150_up_ch,VT
+doe_lead_energy_burden,doe_lead:VT,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,14654636842.113802,ami_150_up_ih,VT
+doe_lead_energy_burden,doe_lead:VT,households:ami_150_up,2022-01-01T00:00:00Z,73232.7254,ami_150_up_h,VT
+doe_lead_energy_burden,doe_lead:WA,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1874487691.933014,ami_150_up_ch,WA
+doe_lead_energy_burden,doe_lead:WA,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,200555573391.98297,ami_150_up_ih,WA
+doe_lead_energy_burden,doe_lead:WA,households:ami_150_up,2022-01-01T00:00:00Z,880974.755,ami_150_up_h,WA
+doe_lead_energy_burden,doe_lead:WI,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,1909760891.6678016,ami_150_up_ch,WI
+doe_lead_energy_burden,doe_lead:WI,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,126367984670.17665,ami_150_up_ih,WI
+doe_lead_energy_burden,doe_lead:WI,households:ami_150_up,2022-01-01T00:00:00Z,657506.4069,ami_150_up_h,WI
+doe_lead_energy_burden,doe_lead:WV,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,584841498.216192,ami_150_up_ch,WV
+doe_lead_energy_burden,doe_lead:WV,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,33329765647.002636,ami_150_up_ih,WV
+doe_lead_energy_burden,doe_lead:WV,households:ami_150_up,2022-01-01T00:00:00Z,215504.1024,ami_150_up_h,WV
+doe_lead_energy_burden,doe_lead:WY,energy_cost_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,219460489.84631252,ami_150_up_ch,WY
+doe_lead_energy_burden,doe_lead:WY,income_avg:ami_150_up x households:ami_150_up,2022-01-01T00:00:00Z,12160934505.476627,ami_150_up_ih,WY
+doe_lead_energy_burden,doe_lead:WY,households:ami_150_up,2022-01-01T00:00:00Z,61855.2218,ami_150_up_h,WY
