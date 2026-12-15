@@ -79,6 +79,12 @@ class TestRows(unittest.TestCase):
         self.assertEqual((r["75"]["x_service_date_words"], r["1,250"]["mw"], r["1,250"]["x_service_year"]), ("beginning in late 2027", "1250", "2030"))
         self.assertEqual(r["75"]["status"], "under agreement")
 
+    def test_another_bodys_figure_is_flagged(self):
+        r, _ = rows("exelon", "PJM forecasts 32 GW of new data center load across its region by 2030.")
+        self.assertTrue(r["32"]["x_whose"].startswith("another body's"))
+        r, _ = rows("ppl", "Approximately 2.3 GW of this load is now under signed reimbursement agreements.")
+        self.assertEqual(r["2.3"]["x_whose"], "the company's")
+
     def test_nothing_is_summed(self):
         src = open(os.path.join(C925, "large_load_rows.py"), encoding="utf-8").read()
         self.assertNotIn(".sum(", src)

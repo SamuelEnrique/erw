@@ -44,7 +44,8 @@ def base_row(slug, par, filed, url, form="8-K"):
     p = par.get(slug, {})
     return dict(event_date=filed, event_type="filing", entity_ids="", source="sec:edgar", source_url=url, x_parent=p.get("parent", slug),
                 x_parent_cik=p.get("parent_cik", ""), x_slug=slug, x_form=form, x_accession="", x_period="", x_text="table or slide",
-                x_stage_basis="the reader's measure", x_service_date_words="", x_service_year="", x_qualifier="")
+                x_stage_basis="the reader's measure", x_service_date_words="", x_service_year="", x_qualifier="",
+                x_whose="the company's (its own deck)", x_sentence_sha1="")
 
 
 def stage_from(measure):
