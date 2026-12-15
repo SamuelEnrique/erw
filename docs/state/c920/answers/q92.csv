@@ -1,0 +1,206 @@
+# Chain 920, q92: Which power plants are planned to close in 2027, and how much coal is among them?
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T13:45:34Z
+# Careful: EIA-860M (2026-10 edition): operating generators with a planned retirement date in 2027, as their owners reported it to EIA; plans change and are often put off. Against: generators retired January to October 2026 (the Retired sheet).
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+# eia860m_retired_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia860m_retired_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_retired_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Retired, Retired_PR (Inventory of Retired Generators as of October 2026; Inventory of Retired Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860:3325:GT3,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,25.0,r_natural_gas,SD Ben French
+eia860m_operating_generators,eia860:474:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.6,r_hydro,CO Salida
+eia860m_operating_generators,eia860:54782:GEN9,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:4041:7,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,317.6,r_coal,WI South Oak Creek
+eia860m_operating_generators,eia860:54782:GE13,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:54782:GEN5,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:7470:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,1.0,r_petroleum,MO Marceline
+eia860m_operating_generators,eia860:876:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,659.5,r_coal,IL Kincaid Generation LLC
+eia860m_operating_generators,eia860:3407:6,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,200.0,r_coal,TN Kingston
+eia860m_operating_generators,eia860:54782:GE11,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:889:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,625.1,r_coal,IL Baldwin Energy Complex
+eia860m_operating_generators,eia860:2444:7,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,50.0,r_natural_gas,NM Rio Grande
+eia860m_operating_generators,eia860:3325:GT1,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,25.0,r_natural_gas,SD Ben French
+eia860m_operating_generators,eia860:350:2,"capacity_mw (nameplate), planned retirement 2027-01",2027-01-01T00:00:00Z,806.0,r_natural_gas,CA Ormond Beach
+eia860m_operating_generators,eia860:57869:HII,"capacity_mw (nameplate), planned retirement 2027-02",2027-02-01T00:00:00Z,0.4,r_solar,NJ Heller Industrial Parks
+eia860m_operating_generators,eia860:876:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,659.5,r_coal,IL Kincaid Generation LLC
+eia860m_operating_generators,eia860:889:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,634.5,r_coal,IL Baldwin Energy Complex
+eia860m_operating_generators,eia860:3325:2,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,2.0,r_petroleum,SD Ben French
+eia860m_operating_generators,eia860:3325:5,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,2.0,r_petroleum,SD Ben French
+eia860m_operating_generators,eia860:3484:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,113.6,r_natural_gas,TX Nichols
+eia860m_operating_generators,eia860:4041:8,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,324.0,r_coal,WI South Oak Creek
+eia860m_operating_generators,eia860:5083:CUMB,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,99.4,r_natural_gas,NJ Cumberland (NJ)
+eia860m_operating_generators,eia860:54782:GEN7,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:57869:HJC,"capacity_mw (nameplate), planned retirement 2027-02",2027-02-01T00:00:00Z,0.2,r_solar,NJ Heller Industrial Parks
+eia860m_operating_generators,eia860:3325:1,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,2.0,r_petroleum,SD Ben French
+eia860m_operating_generators,eia860:3485:4,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,190.4,r_natural_gas,TX Plant X
+eia860m_operating_generators,eia860:7288:SEHR,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,112.8,r_natural_gas,NJ Sherman Avenue
+eia860m_operating_generators,eia860:7413:4,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.8,r_biomass,OR Short Mountain
+eia860m_operating_generators,eia860:54782:GE12,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:54782:GEN6,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:57869:UNIT1,"capacity_mw (nameplate), planned retirement 2027-02",2027-02-01T00:00:00Z,2.7,r_solar,NJ Heller Industrial Parks
+eia860m_operating_generators,eia860:3407:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,175.0,r_coal,TN Kingston
+eia860m_operating_generators,eia860:54918:TMO1,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,4.8,r_natural_gas,MS Ergon Refining Vicksburg
+eia860m_operating_generators,eia860:7413:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.8,r_biomass,OR Short Mountain
+eia860m_operating_generators,eia860:4158:3,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,229.5,r_coal,WY Dave Johnston
+eia860m_operating_generators,eia860:54782:GE14,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:54782:GE15,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,1.6,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:54782:GE17,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,1.6,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:55804:NM,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,80.0,r_wind,"IA Old Gold Energy Center, LLC"
+eia860m_operating_generators,eia860:7470:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,3.0,r_petroleum,MO Marceline
+eia860m_operating_generators,eia860:2487:GT1,"capacity_mw (nameplate), planned retirement 2027-04",2027-04-01T00:00:00Z,21.3,r_natural_gas,NY Coxsackie
+eia860m_operating_generators,eia860:3407:3,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,175.0,r_coal,TN Kingston
+eia860m_operating_generators,eia860:3407:4,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,175.0,r_coal,TN Kingston
+eia860m_operating_generators,eia860:54782:GEN8,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:6073:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,548.3,r_coal,MS Victor J Daniel Jr
+eia860m_operating_generators,eia860:61739:SYR1,"capacity_mw (nameplate), planned retirement 2027-08",2027-08-01T00:00:00Z,1.0,r_storage,NY Lockheed Martin RMS Syracuse
+eia860m_operating_generators,eia860:7413:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.8,r_biomass,OR Short Mountain
+eia860m_operating_generators,eia860:7413:3,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.8,r_biomass,OR Short Mountain
+eia860m_operating_generators,eia860:3456:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,81.6,r_natural_gas,TX Newman
+eia860m_operating_generators,eia860:350:1,"capacity_mw (nameplate), planned retirement 2027-01",2027-01-01T00:00:00Z,806.0,r_natural_gas,CA Ormond Beach
+eia860m_operating_generators,eia860:54782:GE16,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,1.6,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:6073:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,548.3,r_coal,MS Victor J Daniel Jr
+eia860m_operating_generators,eia860:3611:1,"capacity_mw (nameplate), planned retirement 2027-03",2027-03-01T00:00:00Z,446.0,r_natural_gas,TX O W Sommers
+eia860m_operating_generators,eia860:50936:EG3,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.9,r_biomass,WI Winnebago County Landfill Gas
+eia860m_operating_generators,eia860:525:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,275.4,r_coal,CO Hayden
+eia860m_operating_generators,eia860:54782:GE10,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:57869:HH,"capacity_mw (nameplate), planned retirement 2027-02",2027-02-01T00:00:00Z,0.5,r_solar,NJ Heller Industrial Parks
+eia860m_operating_generators,eia860:9842:20,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,2.3,r_hydro,WA Newhalem
+eia860m_operating_generators,eia860:3325:3,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,2.0,r_petroleum,SD Ben French
+eia860m_operating_generators,eia860:3407:5,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,200.0,r_coal,TN Kingston
+eia860m_operating_generators,eia860:170:4,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,552.5,r_natural_gas,AR Lake Catherine
+eia860m_operating_generators,eia860:2454:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,190.4,r_natural_gas,NM Cunningham
+eia860m_operating_generators,eia860:3325:GT4,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,25.0,r_natural_gas,SD Ben French
+eia860m_operating_generators,eia860:3407:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,175.0,r_coal,TN Kingston
+eia860m_operating_generators,eia860:52061:GEN3,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,6.2,r_natural_gas,CT Hartford Hospital Cogeneration
+eia860m_operating_generators,eia860:6017:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,617.4,r_coal,IL Newton
+eia860m_operating_generators,eia860:8223:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,424.8,r_coal,AZ Springerville
+eia860m_operating_generators,eia860:2364:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,113.6,r_coal,NH Merrimack
+eia860m_operating_generators,eia860:3325:GT2,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,25.0,r_natural_gas,SD Ben French
+eia860m_operating_generators,eia860:54782:GE18,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,1.6,r_biomass,NY Seneca Energy
+eia860m_operating_generators,eia860:3325:GT3,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,25.0,r_all,SD Ben French
+eia860m_operating_generators,eia860:474:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.6,r_all,CO Salida
+eia860m_operating_generators,eia860:54782:GEN9,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:4041:7,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,317.6,r_all,WI South Oak Creek
+eia860m_operating_generators,eia860:54782:GE13,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:54782:GEN5,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:7470:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,1.0,r_all,MO Marceline
+eia860m_operating_generators,eia860:876:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,659.5,r_all,IL Kincaid Generation LLC
+eia860m_operating_generators,eia860:3407:6,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,200.0,r_all,TN Kingston
+eia860m_operating_generators,eia860:54782:GE11,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:889:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,625.1,r_all,IL Baldwin Energy Complex
+eia860m_operating_generators,eia860:2444:7,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,50.0,r_all,NM Rio Grande
+eia860m_operating_generators,eia860:3325:GT1,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,25.0,r_all,SD Ben French
+eia860m_operating_generators,eia860:350:2,"capacity_mw (nameplate), planned retirement 2027-01",2027-01-01T00:00:00Z,806.0,r_all,CA Ormond Beach
+eia860m_operating_generators,eia860:57869:HII,"capacity_mw (nameplate), planned retirement 2027-02",2027-02-01T00:00:00Z,0.4,r_all,NJ Heller Industrial Parks
+eia860m_operating_generators,eia860:876:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,659.5,r_all,IL Kincaid Generation LLC
+eia860m_operating_generators,eia860:889:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,634.5,r_all,IL Baldwin Energy Complex
+eia860m_operating_generators,eia860:3325:2,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,2.0,r_all,SD Ben French
+eia860m_operating_generators,eia860:3325:5,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,2.0,r_all,SD Ben French
+eia860m_operating_generators,eia860:3484:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,113.6,r_all,TX Nichols
+eia860m_operating_generators,eia860:4041:8,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,324.0,r_all,WI South Oak Creek
+eia860m_operating_generators,eia860:5083:CUMB,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,99.4,r_all,NJ Cumberland (NJ)
+eia860m_operating_generators,eia860:54782:GEN7,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:57869:HJC,"capacity_mw (nameplate), planned retirement 2027-02",2027-02-01T00:00:00Z,0.2,r_all,NJ Heller Industrial Parks
+eia860m_operating_generators,eia860:3325:1,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,2.0,r_all,SD Ben French
+eia860m_operating_generators,eia860:3485:4,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,190.4,r_all,TX Plant X
+eia860m_operating_generators,eia860:7288:SEHR,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,112.8,r_all,NJ Sherman Avenue
+eia860m_operating_generators,eia860:7413:4,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.8,r_all,OR Short Mountain
+eia860m_operating_generators,eia860:54782:GE12,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:54782:GEN6,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:57869:UNIT1,"capacity_mw (nameplate), planned retirement 2027-02",2027-02-01T00:00:00Z,2.7,r_all,NJ Heller Industrial Parks
+eia860m_operating_generators,eia860:3407:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,175.0,r_all,TN Kingston
+eia860m_operating_generators,eia860:54918:TMO1,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,4.8,r_all,MS Ergon Refining Vicksburg
+eia860m_operating_generators,eia860:7413:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.8,r_all,OR Short Mountain
+eia860m_operating_generators,eia860:4158:3,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,229.5,r_all,WY Dave Johnston
+eia860m_operating_generators,eia860:54782:GE14,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:54782:GE15,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,1.6,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:54782:GE17,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,1.6,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:55804:NM,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,80.0,r_all,"IA Old Gold Energy Center, LLC"
+eia860m_operating_generators,eia860:7470:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,3.0,r_all,MO Marceline
+eia860m_operating_generators,eia860:2487:GT1,"capacity_mw (nameplate), planned retirement 2027-04",2027-04-01T00:00:00Z,21.3,r_all,NY Coxsackie
+eia860m_operating_generators,eia860:3407:3,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,175.0,r_all,TN Kingston
+eia860m_operating_generators,eia860:3407:4,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,175.0,r_all,TN Kingston
+eia860m_operating_generators,eia860:54782:GEN8,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:6073:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,548.3,r_all,MS Victor J Daniel Jr
+eia860m_operating_generators,eia860:61739:SYR1,"capacity_mw (nameplate), planned retirement 2027-08",2027-08-01T00:00:00Z,1.0,r_all,NY Lockheed Martin RMS Syracuse
+eia860m_operating_generators,eia860:7413:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.8,r_all,OR Short Mountain
+eia860m_operating_generators,eia860:7413:3,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.8,r_all,OR Short Mountain
+eia860m_operating_generators,eia860:3456:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,81.6,r_all,TX Newman
+eia860m_operating_generators,eia860:350:1,"capacity_mw (nameplate), planned retirement 2027-01",2027-01-01T00:00:00Z,806.0,r_all,CA Ormond Beach
+eia860m_operating_generators,eia860:54782:GE16,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,1.6,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:6073:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,548.3,r_all,MS Victor J Daniel Jr
+eia860m_operating_generators,eia860:3611:1,"capacity_mw (nameplate), planned retirement 2027-03",2027-03-01T00:00:00Z,446.0,r_all,TX O W Sommers
+eia860m_operating_generators,eia860:50936:EG3,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,0.9,r_all,WI Winnebago County Landfill Gas
+eia860m_operating_generators,eia860:525:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,275.4,r_all,CO Hayden
+eia860m_operating_generators,eia860:54782:GE10,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,0.8,r_all,NY Seneca Energy
+eia860m_operating_generators,eia860:57869:HH,"capacity_mw (nameplate), planned retirement 2027-02",2027-02-01T00:00:00Z,0.5,r_all,NJ Heller Industrial Parks
+eia860m_operating_generators,eia860:9842:20,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,2.3,r_all,WA Newhalem
+eia860m_operating_generators,eia860:3325:3,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,2.0,r_all,SD Ben French
+eia860m_operating_generators,eia860:3407:5,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,200.0,r_all,TN Kingston
+eia860m_operating_generators,eia860:170:4,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,552.5,r_all,AR Lake Catherine
+eia860m_operating_generators,eia860:2454:2,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,190.4,r_all,NM Cunningham
+eia860m_operating_generators,eia860:3325:GT4,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,25.0,r_all,SD Ben French
+eia860m_operating_generators,eia860:3407:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,175.0,r_all,TN Kingston
+eia860m_operating_generators,eia860:52061:GEN3,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,6.2,r_all,CT Hartford Hospital Cogeneration
+eia860m_operating_generators,eia860:6017:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,617.4,r_all,IL Newton
+eia860m_operating_generators,eia860:8223:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,424.8,r_all,AZ Springerville
+eia860m_operating_generators,eia860:2364:1,"capacity_mw (nameplate), planned retirement 2027-12",2027-12-01T00:00:00Z,113.6,r_all,NH Merrimack
+eia860m_operating_generators,eia860:3325:GT2,"capacity_mw (nameplate), planned retirement 2027-09",2027-09-01T00:00:00Z,25.0,r_all,SD Ben French
+eia860m_operating_generators,eia860:54782:GE18,"capacity_mw (nameplate), planned retirement 2027-06",2027-06-01T00:00:00Z,1.6,r_all,NY Seneca Energy
+eia860m_retired_generators,eia860:50568:GEN2,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,0.8,ret26,NY High Acres Gas Recovery
+eia860m_retired_generators,eia860:50568:GEN6,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,1.6,ret26,NY High Acres Gas Recovery
+eia860m_retired_generators,eia860:6304:3WT,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,0.2,ret26,AK Kotzebue Hybrid
+eia860m_retired_generators,eia860:69979:GT4,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,192.0,ret26,IL MPH Elwood
+eia860m_retired_generators,eia860:6304:11wt,"capacity_mw (nameplate), retired 2026-06",2026-06-01T00:00:00Z,0.1,ret26,AK Kotzebue Hybrid
+eia860m_retired_generators,eia860:69979:GT1,"capacity_mw (nameplate), retired 2026-06",2026-06-01T00:00:00Z,192.0,ret26,IL MPH Elwood
+eia860m_retired_generators,eia860:1998:7,"capacity_mw (nameplate), retired 2026-09",2026-09-01T00:00:00Z,1.8,ret26,MN Mountain Lake
+eia860m_retired_generators,eia860:3459:3,"capacity_mw (nameplate), retired 2026-10",2026-10-01T00:00:00Z,473.4,ret26,TX Sabine
+eia860m_retired_generators,eia860:494:1,"capacity_mw (nameplate), retired 2026-09",2026-09-01T00:00:00Z,2.5,ret26,CO Manitou Springs
+eia860m_retired_generators,eia860:50568:GEN4,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,0.8,ret26,NY High Acres Gas Recovery
+eia860m_retired_generators,eia860:58382:GEN1,"capacity_mw (nameplate), retired 2026-03",2026-03-01T00:00:00Z,1.6,ret26,OR Threemile Digester
+eia860m_retired_generators,eia860:59759:CAT1,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,1.6,ret26,PA Glades Pike Generation Plant
+eia860m_retired_generators,eia860:6304:13WT,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,0.1,ret26,AK Kotzebue Hybrid
+eia860m_retired_generators,eia860:1998:6,"capacity_mw (nameplate), retired 2026-09",2026-09-01T00:00:00Z,1.8,ret26,MN Mountain Lake
+eia860m_retired_generators,eia860:50568:GEN8,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,1.6,ret26,NY High Acres Gas Recovery
+eia860m_retired_generators,eia860:57335:PV01,"capacity_mw (nameplate), retired 2026-06",2026-06-01T00:00:00Z,1.3,ret26,NC DE Solar 657 Brigham Rd
+eia860m_retired_generators,eia860:6304:1WT,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,0.6,ret26,AK Kotzebue Hybrid
+eia860m_retired_generators,eia860:57128:357,"capacity_mw (nameplate), retired 2026-03",2026-03-01T00:00:00Z,1.6,ret26,FL G2 Energy Marion LLC
+eia860m_retired_generators,eia860:57625:BOS4,"capacity_mw (nameplate), retired 2026-07",2026-07-01T00:00:00Z,1.0,ret26,"IN Bos Dairy, LLC"
+eia860m_retired_generators,eia860:60297:1,"capacity_mw (nameplate), retired 2026-02",2026-02-01T00:00:00Z,10.0,ret26,OH Clinton Battery
+eia860m_retired_generators,eia860:6304:16WT,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,0.1,ret26,AK Kotzebue Hybrid
+eia860m_retired_generators,eia860:50568:GEN1,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,0.8,ret26,NY High Acres Gas Recovery
+eia860m_retired_generators,eia860:55027:953,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,0.5,ret26,NE Papillion Creek Wastewater
+eia860m_retired_generators,eia860:6329:4A,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,0.8,ret26,AK Mountain Village
+eia860m_retired_generators,eia860:494:2,"capacity_mw (nameplate), retired 2026-09",2026-09-01T00:00:00Z,2.5,ret26,CO Manitou Springs
+eia860m_retired_generators,eia860:50568:GEN7,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,1.6,ret26,NY High Acres Gas Recovery
+eia860m_retired_generators,eia860:55027:952,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,0.5,ret26,NE Papillion Creek Wastewater
+eia860m_retired_generators,eia860:6304:15WT,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,0.1,ret26,AK Kotzebue Hybrid
+eia860m_retired_generators,eia860:1239:11,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,16.3,ret26,KS Riverton
+eia860m_retired_generators,eia860:1998:2,"capacity_mw (nameplate), retired 2026-01",2026-01-01T00:00:00Z,1.1,ret26,MN Mountain Lake
+eia860m_retired_generators,eia860:50568:GEN3,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,0.8,ret26,NY High Acres Gas Recovery
+eia860m_retired_generators,eia860:58382:GEN3,"capacity_mw (nameplate), retired 2026-01",2026-01-01T00:00:00Z,1.6,ret26,OR Threemile Digester
+eia860m_retired_generators,eia860:6329:1,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,0.3,ret26,AK Mountain Village
+eia860m_retired_generators,eia860:64291:B2,"capacity_mw (nameplate), retired 2026-02",2026-02-01T00:00:00Z,1.0,ret26,NY Lincoln Medical and Mental Health Center
+eia860m_retired_generators,eia860:1866:4,"capacity_mw (nameplate), retired 2026-06",2026-06-01T00:00:00Z,11.5,ret26,MI Wyandotte
+eia860m_retired_generators,eia860:6304:2WT,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,0.1,ret26,AK Kotzebue Hybrid
+eia860m_retired_generators,eia860:69979:GT2,"capacity_mw (nameplate), retired 2026-06",2026-06-01T00:00:00Z,192.0,ret26,IL MPH Elwood
+eia860m_retired_generators,eia860:1239:10,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,16.3,ret26,KS Riverton
+eia860m_retired_generators,eia860:1998:5,"capacity_mw (nameplate), retired 2026-09",2026-09-01T00:00:00Z,1.3,ret26,MN Mountain Lake
+eia860m_retired_generators,eia860:54464:0002,"capacity_mw (nameplate), retired 2026-01",2026-01-01T00:00:00Z,5.0,ret26,GA Graphic Packaging Intl Macon Mill
+eia860m_retired_generators,eia860:55027:951,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,0.5,ret26,NE Papillion Creek Wastewater
+eia860m_retired_generators,eia860:56461:DC1,"capacity_mw (nameplate), retired 2026-07",2026-07-01T00:00:00Z,1.6,ret26,OR Dry Creek LFG to Energy Project
+eia860m_retired_generators,eia860:56461:DC2,"capacity_mw (nameplate), retired 2026-07",2026-07-01T00:00:00Z,1.6,ret26,OR Dry Creek LFG to Energy Project
+eia860m_retired_generators,eia860:57172:1,"capacity_mw (nameplate), retired 2026-06",2026-06-01T00:00:00Z,5.3,ret26,ND Glen Ullin Station 6
+eia860m_retired_generators,eia860:69979:GT3,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,192.0,ret26,IL MPH Elwood
+eia860m_retired_generators,eia860:1866:7,"capacity_mw (nameplate), retired 2026-06",2026-06-01T00:00:00Z,32.0,ret26,MI Wyandotte
+eia860m_retired_generators,eia860:52127:GEN1,"capacity_mw (nameplate), retired 2026-01",2026-01-01T00:00:00Z,1.0,ret26,WY Elk Basin Gasoline Plant
+eia860m_retired_generators,eia860:57334:PV01,"capacity_mw (nameplate), retired 2026-06",2026-06-01T00:00:00Z,1.9,ret26,NC DE Solar 10240 Old Dowd Rd
+eia860m_retired_generators,eia860:58382:GEN2,"capacity_mw (nameplate), retired 2026-03",2026-03-01T00:00:00Z,1.6,ret26,OR Threemile Digester
+eia860m_retired_generators,eia860:59759:CAT2,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,1.6,ret26,PA Glades Pike Generation Plant
+eia860m_retired_generators,eia860:1678:1,"capacity_mw (nameplate), retired 2026-06",2026-06-01T00:00:00Z,21.3,ret26,MA Waters River
+eia860m_retired_generators,eia860:3459:4,"capacity_mw (nameplate), retired 2026-10",2026-10-01T00:00:00Z,591.6,ret26,TX Sabine
+eia860m_retired_generators,eia860:50568:GEN5,"capacity_mw (nameplate), retired 2026-08",2026-08-01T00:00:00Z,1.6,ret26,NY High Acres Gas Recovery
+eia860m_retired_generators,eia860:6304:17WT,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,0.1,ret26,AK Kotzebue Hybrid
+eia860m_retired_generators,eia860:3459:1,"capacity_mw (nameplate), retired 2026-10",2026-10-01T00:00:00Z,239.4,ret26,TX Sabine
+eia860m_retired_generators,eia860:6304:14wt,"capacity_mw (nameplate), retired 2026-05",2026-05-01T00:00:00Z,0.1,ret26,AK Kotzebue Hybrid
