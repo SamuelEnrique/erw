@@ -170,3 +170,62 @@ def compute(in_dir=None, question=None):      # noqa: F811
     rows, meta = _compute_margin(in_dir, question)
     meta["mw_asked"] = MW_ASKED.search((question or "").lower()) is not None
     return rows, meta
+
+
+# chain 910 (session 23124, the thirteenth thirty's ob04, a private credit lender's "In ERCOT's capacity reports, how did the planning reserve
+# margin for summer 2025 compare with the one shown for summer 2024?", refused as naming two years). Two years named are read from the latest
+# report held, the later against the earlier, when it covers both; when it does not, the refusal names the report and the years it covers
+# (the warehouse holds one report: the seasons of earlier years are in earlier reports, which are not held)
+_compute_124 = compute
+_numbers_124 = numbers
+_card_124 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = (question or "").lower()
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if len(years) != 2:
+        return _compute_124(in_dir, question)
+    rows, meta = _compute_124(in_dir, re.sub(r"\b(?:19|20)\d\d\b", " ", question))
+    covered = sorted({r["season_start"][:4] for r in rows if r["hour"] == "peak_load"})
+    missing = [y for y in years if y not in covered]
+    if missing:
+        posted = pd.Timestamp(meta["posted"]).strftime("%d %B %Y").lstrip("0")
+        held = read_table("ercot_cdr_reserve_margins", in_dir, usecols=["vintage"])["vintage"].str[:10].nunique()
+        raise NoData(f"the latest of ERCOT's Capacity, Demand and Reserves reports the warehouse holds, posted {posted}, covers {meta['season']} "
+                     f"{covered[0]} to {covered[-1]}; {meta['season']} {' and '.join(missing)} {'is' if len(missing) == 1 else 'are'} not in it"
+                     + (", and no earlier report is held" if held == 1 else
+                        f" (this answer reads the latest report only; {held - 1} earlier {'one is' if held == 2 else 'ones are'} held)"))
+    rows = [r for r in rows if r["season_start"][:4] in years]
+    meta["years"] = years
+    meta["asks"] = (f"What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report held give for {meta['season']} "
+                    f"{years[1]}, against {meta['season']} {years[0]}?")
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_124(rows)
+    if out.get("seasons") == 2:
+        out["margin_change_pp"] = round(out["last_margin_pct"] - out["first_margin_pct"], 4)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_124(rows, meta, n)
+    if not meta.get("years") or n.get("seasons") != 2:
+        return out
+    pl = [r for r in rows if r["hour"] == "peak_load"]
+    posted = pd.Timestamp(meta["posted"]).strftime("%d %B %Y").lstrip("0")
+    a, b = pl[0]["label"].split(",")[0].lower(), pl[-1]["label"].split(",")[0].lower()
+    ch = n["margin_change_pp"]
+    out["subtitle"] = (f"ERCOT's Capacity, Demand and Reserves report posted {posted}, the latest the warehouse holds, gives {b} a planning "
+                       f"reserve margin of {fmt(n['last_margin_pct'], 1)}% at the peak load hour, against {fmt(n['first_margin_pct'], 1)}% for {a}: "
+                       + (f"{fmt(abs(ch), 1)} percentage points {'lower' if ch < 0 else 'higher'}" if ch else "the same")
+                       + (f"; at the peak net load hour, {fmt(n['last_net_margin_pct'], 1)}% against {fmt(n['first_net_margin_pct'], 1)}%"
+                          if "first_net_margin_pct" in n else ""))
+    return out
+
+
+PY = PY + '''if len(pl) == 2:      # session 23124: two seasons named, the later less the earlier
+    print("margin_change_pp=%.4f" % (pl.iloc[-1]["reserve_margin_pct"] - pl.iloc[0]["reserve_margin_pct"]))
+'''
