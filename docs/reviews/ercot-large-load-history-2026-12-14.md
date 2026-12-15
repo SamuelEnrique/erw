@@ -286,7 +286,8 @@ requests with no request date are left out. Shares only where five or more are c
 - **TXNM Energy (TNMP in ERCOT, PNM in New Mexico), DTE, CMS, WEC, NiSource, Alliant (session 21036):** each one's newest
   earnings exhibit read once (9 requests with FirstEnergy's and Pinnacle West's). TXNM's release states no load pipeline;
   DTE's, CMS's and WEC's none; NiSource names its data-center investments and its GenCo pipeline in dollars, not load;
-  Alliant's names "4 gigawatts of contracted demand from data centers". Not followed further.
+  Alliant's says its two utilities (IPL and WPL) "have 3.4 gigawatts of contracted demand from data centers" (30 October
+  2026). Not followed further.
 ## PG&E (California): the data-center pipeline by stage, quarter by quarter (session 21018)
 
 PG&E's earnings slides, filed each quarter with the SEC in the same Form 8-K as its release (an HTML exhibit,
