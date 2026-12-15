@@ -1,0 +1,91 @@
+
+
+# chain 910 (session 23140, the fourteenth thirty's pa04, a battery operator's "How many battery sites of 20 MW or smaller came online in Texas
+# in 2025, and what is their combined capacity?", given all of Texas's 2025 batteries: "or smaller" was not in this answer's AVOID, so the size
+# was not read). The size is read as the generator answer reads it (q_capacity_by_technology.size_asked, session 23135): batteries (or units)
+# of N MW or more, over, under or up to N MW, each on its nameplate MW; sites (plants, projects, facilities) of a size, each plant's battery
+# generators of the rows read summed (a plant's solar or gas generators are not in its battery size). Every battery read is kept in the CSV
+# with meets_size; the card gives what meets the size beside all of them. A size word tied to nothing is refused by name
+_SIZE_140 = (" or more", " or larger", "at least ", "larger than", "bigger than", "greater than", "smaller than", "less than")
+AVOID = tuple(a for a in AVOID if a not in _SIZE_140)
+CONDITIONS_READ = tuple(globals().get("CONDITIONS_READ", ())) + (r"\d[\d,]* (?:mw|megawatts?|gw|gigawatts?) or (?:more|larger|less|smaller)",
+                                                                  r"at least \d[\d,]*", r"(?:larger|bigger|greater|smaller|less) than")
+_compute_140 = compute
+_numbers_140 = numbers
+_card_140 = card
+
+
+def _size_140(question):
+    import q_capacity_by_technology as cap
+    q = re.sub(r"\bbatter(?:y|ies)\b", "generators", question or "", flags=re.I) if not re.search(
+        r"\b(?:sites?|plants?|projects?|facilit(?:y|ies)|farms?)\b", question or "", re.I) else question
+    return cap.size_asked(q), cap
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    size, cap = _size_140(question)
+    rows, meta = _compute_140(in_dir, question)
+    if not size:
+        return rows, meta
+    plants = {}
+    for r in rows:
+        r["plant_id"] = r["entity"].split(":")[1] if r["entity"].count(":") >= 2 else r["entity"]
+        plants[r["plant_id"]] = plants.get(r["plant_id"], 0.0) + r["nameplate_mw"]
+    for r in rows:
+        r["meets_size"] = cap._meets(r["nameplate_mw"] if size["of"] == "generator" else plants[r["plant_id"]], size)
+    if not any(r["meets_size"] for r in rows):
+        raise NoData(f"none of the {len(rows)} battery generators read in {meta['where']} is {cap._size_words(size)} "
+                     f"({'each battery generator' if size['of'] == 'generator' else 'each site, its battery generators summed,'} on its nameplate MW)")
+    meta["size"] = size
+    meta["size_words"] = cap._size_words(size)
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    if not rows or "meets_size" not in rows[0]:
+        return _numbers_140(rows)
+    out = _numbers_140([r for r in rows if r["meets_size"]])
+    out.update({"plants": len({r["plant_id"] for r in rows if r["meets_size"]}), "all_generators": len(rows),
+                "all_nameplate_mw": round(sum(r["nameplate_mw"] for r in rows), 6)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    s = meta.get("size")
+    if not s:
+        return _card_140(rows, meta, n)
+    out = _card_140([r for r in rows if r["meets_size"]], meta, n)
+
+    def many(k, one, more):
+        return f"{fmt(k, 0)} {one if k == 1 else more}"
+    energy = (f"{fmt(n['energy_mwh'], 0)} MWh" if n["with_energy"] == n["generators"]
+              else f"{fmt(n['energy_mwh'], 0)} MWh for the {fmt(n['with_energy'], 0)} that state it")
+    when = (f"began operating in {meta['added']} and {{v}} still operating in {meta['label']}" if meta.get("added")
+            else f"{{v}} operating in {meta['label']}")
+    all_ = (f"all {many(n['all_generators'], 'battery generator', 'battery generators')} "
+            + (f"that began operating in {meta['added']}" if meta.get("added") else "listed"))
+    if s["of"] == "plant":
+        lead = (f"In {meta['where']}, {many(n['plants'], 'battery site', 'battery sites')} {meta['size_words']} (each site's battery generators "
+                f"summed) {when.format(v='was' if n['plants'] == 1 else 'were')}, {fmt(n['nameplate_mw'], 1 if n['nameplate_mw'] < 10 else 0)} MW "
+                f"in all ({energy}), in {many(n['generators'], 'battery generator', 'battery generators')} (EIA-860M); of {all_}, "
+                f"{fmt(n['all_nameplate_mw'], 0)} MW")
+    else:
+        lead = (f"In {meta['where']}, {many(n['generators'], 'battery generator', 'battery generators')} {meta['size_words']} "
+                f"{when.format(v='was' if n['generators'] == 1 else 'were')}, {fmt(n['nameplate_mw'], 1 if n['nameplate_mw'] < 10 else 0)} MW in all "
+                f"({energy}), at {many(n['plants'], 'site', 'sites')} (EIA-860M); of {all_}, {fmt(n['all_nameplate_mw'], 0)} MW")
+    out["subtitle"] = lead
+    out["why"] += (" The size is " + ("each site's: the nameplate MW of its battery generators in the rows read, summed (a site's solar or other "
+                                      "generators are not in it), with the site taken as EIA's plant." if s["of"] == "plant" else
+                                      "each battery generator's nameplate MW as EIA-860M lists it; a site built as several smaller batteries is "
+                                      "not counted by its whole size (asked for sites of a size, each site's batteries are summed)."))
+    return out
+
+
+PY = PY.replace('d = pd.read_csv(path, skiprows=skip)\n',
+                'd = pd.read_csv(path, skiprows=skip)\n'
+                'all_ = d\n'
+                'if "meets_size" in d.columns:      # session 23140: the batteries that meet the size asked\n'
+                '    d = d[d["meets_size"].astype(str) == "True"]\n'
+                '    print("plants=%d" % d["plant_id"].nunique())\n'
+                '    print("all_generators=%d" % len(all_))\n'
+                '    print("all_nameplate_mw=%.3f" % all_["nameplate_mw"].sum())\n', 1)
