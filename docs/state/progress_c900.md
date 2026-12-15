@@ -194,6 +194,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 20:52 C925-1's first try stopped at 20:51:13 on a dropped connection (`ConnectionResetError 10054`, a reset, not an HTTP refusal), with 419 documents in its manifest and no non-200 answer. Started again at 20:51:50 by a wrapper (the scratchpad's `c925_fetch.sh`): the script asks only what it lacks; a try ended by an error is started again after 60 s; five failed tries in a row with no new document, or the script's own stop on five non-200 answers in a row, end it. By 20:52 the manifest had grown to 477 documents.
 - 20:57 C920-7 (`d6c5abc21`, head `734cb6418`, holds C920-6) added to landing N; clean merge; `held_public`: nothing new.
 - 21:16 **Ask C925-1 done:** the second try ran 20:51:50 to 21:15:25 UTC, exit 0 (2,359 requests, 1,413 s). Manifest: 2,778 documents, every one HTTP 200, 50 parents; 1,172 sentences with a MW or GW figure; no refusal, no unreadable document; 61 earnings 8-Ks had no exhibit 99. Pushed to `wip/c925-extract` at `6ca9ee5a8` (on `7ed9af934`): `runs/c925/extract/` (1.8 MB, 51 files), `sec_fetch.out` (both tries), `sec_fetch.tries`; the contact string appears in none of them. Raw text (77 MB) stays in `erw-c925f/runs/c925/raw/` for C925-2's `verify_rows.py`. Drive C: 4.6 GB free.
+- 21:47 `dm_predict` (`warehouse/predict/run.py`, started 18:44) still running at three hours; the lock renewed to 23:40. Landing N's full list waits.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
