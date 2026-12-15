@@ -110,6 +110,8 @@ AVOID = ("in how many hours", "how many hours did", "how many hours was", "how m
 # chain 910 (session 23038): a part of the day is not applied by this answer; said here so that the pick does not rest on the engine's list of conditions
 AVOID = AVOID + ("solar hours", "sunlight hours", "daylight hours", "daytime hours", "evening hours", "morning hours", "afternoon hours",
                  "nighttime hours", "midday hours")
+# chain 910 (session 23109, the twelfth thirty's nd02): what the curtailed energy was worth is the curtailment value answer's (q_curtailment_value)
+AVOID = AVOID + (" worth ", " value of ", " valued ", "dollar value")
 PLACES = {"caiso", "california", "spp", "southwest power pool", "ercot", "texas", "los angeles", "san diego", "san francisco"}      # all but CAISO refused by name
 COVERS = {"price", "cost", "pay", "load", "emission", "carbon intensit", "bill", "spend"}
 TAKES_QUESTION = True
