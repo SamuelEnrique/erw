@@ -1,0 +1,4 @@
+387c387
+< thirty_k_c910.json:mc01	none (none)	A 250 MW load drawing the same power every hour in SPP during 2025: what was its day-ahead energy bill, and its CO2 in tons at the average rate?
+---
+> thirty_k_c910.json:mc01	flat_load_dollars_tons	A 250 MW load drawing the same power every hour in SPP during 2025: what was its day-ahead energy bill, and its CO2 in tons at the average rate?

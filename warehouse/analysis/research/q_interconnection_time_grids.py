@@ -27,7 +27,13 @@ EXAMPLE = "How long did solar projects take from interconnection request to oper
 # three groups, one more than the one-grid answer: a question that sets one grid against another
 MATCH = [("interconnect", "queue") + one.CONNECT_WORDS,      # session 23052: a developer's plain words for the same wait
          ("how long", "time", "months", "years", "median", "duration", "wait", "delay"),
-         (" against ", " versus ", " vs ", "compared", "compare ", " than in ")]
+         (" against ", " versus ", " vs ", "compared", "compare ", " than in ",
+          # chain 910 (session 23097, the eleventh thirty's ma06, "Did battery projects that reached operation in 2025 wait longer to connect
+          # in CAISO or in ERCOT?", taken by the one-grid answer and refused for naming two grids): two grids joined by "or" set one against
+          # the other. Only the pair itself is a word here, so that a question naming one grid ("did ERCOT's projects wait longer in 2025")
+          # stays with the one-grid answer
+          ) + tuple(f" {a} or {j}{b} " for g1, w1 in one.GRIDS.items() for g2, w2 in one.GRIDS.items() if g1 != g2
+                    for a in w1 for b in w2 for j in ("", "in ", "the "))]
 AVOID = ("price", "cost", "fee", "withdraw", "how many projects", "number of projects", "capacity in", "forecast", "longest", "shortest", "fastest", "slowest",
          "maximum", "minimum", "quickest", "rules", "share ") + one.LOADS
 PLACES = set(one.PLACES)
@@ -114,6 +120,11 @@ def card(rows, meta, n):
     each = [f"{fmt(n[g.lower() + '_median_months'], 1)} months in {WORDS[g]} ({fmt(n[g.lower() + '_projects'], 0)} projects)" for g in grids]
     sub = (f"{meta['what'][0].upper() + meta['what'][1:]} that reached commercial operation {meta['when']} took a median "
            + ", ".join(each[:-1]) + " and " + each[-1] + " from interconnection request to operation")
+    # chain 910 (session 23097, the eleventh thirty's ma06, "... wait longer to connect in CAISO or in ERCOT?"): the first sentence says which
+    # grid's median was the longer, and by how much, as the question asks; the paragraph said only how far apart the medians are
+    if n["medians_apart_months"] > 0:
+        sub += (f"; the median in {WORDS[n['longest_median_grid']]} was {fmt(n['medians_apart_months'], 1)} months longer than in "
+                f"{WORDS[n['shortest_median_grid']]}")
     why = ("Half of each grid's projects took between: " + "; ".join(f"{WORDS[g]} {fmt(n[g.lower() + '_p25_months'], 1)} and {fmt(n[g.lower() + '_p75_months'], 1)} months" for g in grids)
            + f". The medians are {fmt(n['medians_apart_months'], 1)} months apart. Berkeley Lab's Queued Up data file (2026 edition, through 2025), the projects of each "
            f"region that reached operation {meta['when']} ({meta['kind']}){', fuel ' + meta['fuel'] if meta['fuel'] else ''}: the months from request to operation "

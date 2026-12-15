@@ -31,6 +31,12 @@ AVOID = ("earn", "revenue", "premium", "spread", "price", "charge", "carbon", "c
          "which state", "what state", "top state", "by state", "leading state", "states with", "states have", "states had", "states added", "states hold",
          "state has the most", "state had the most")      # chain 840 (BW34): a ranking of states is battery_states'      # chain 840: a count of states is neither answer's
 PLACES = set(ALL_STATES) | {"district of columbia", "washington dc", "washington d c", "puerto rico"}      # chain 840 (BW62)
+# chain 910 (session 23099, the eleventh thirty's md02, "Which grid added more battery MW during 2025, ERCOT or CAISO?", refused as a place
+# this answer did not cover): a grid's balancing area is read by the balancing authority EIA-860M lists for each generator (ERCO, CISO,
+# SWPP), so it holds the plants that area balances in whichever state (CAISO's holds some in Arizona and Nevada); the card names the states
+BAS = {"ERCO": ((" ercot ",), "ERCOT's balancing area"), "CISO": ((" caiso ",), "CAISO's balancing area"),
+       "SWPP": ((" spp ", " southwest power pool "), "the Southwest Power Pool's balancing area")}
+PLACES = PLACES | {"ercot", "caiso", "spp", "southwest power pool"}
 COVERS = set()
 TAKES_QUESTION = True
 ANY_YEAR = True
@@ -52,6 +58,14 @@ def read_question(question):
     if turn:
         raise NoData(f'the question says "{turn}"; this answer reads the batteries operating in one state or the US, not the rest')
     states = states_in(q)      # chain 840 (BW62)
+    bas = [code for code, (ws, _) in BAS.items() if any(w in q for w in ws)]      # session 23099
+    if bas:
+        if len(bas) > 1:
+            raise NoData("the question names more than one grid; this answer reads one balancing area, one state or the US")
+        if states:
+            raise NoData("the question names a grid and a state; this answer reads one balancing area (by the balancing authority EIA-860M "
+                         "lists for each generator), one state or the US")
+        return "BA:" + bas[0]
     part = next((f"{d} {st}" for st in states for d in PARTS if f" {d} {st} " in q and f"{d} {st}" not in PLACES), None)
     if part:
         raise NoData(f'the question asks for part of a state ("{part}"); EIA-860M is read here by whole state')
@@ -73,14 +87,20 @@ def compute(in_dir=None, question=None):
         raise NoData(f"the MW operating at a time in {years[0]} is not held (this table is EIA-860M's latest month only); "
                      "the batteries that began operating in a year are"
                      # session 23036 (the fifth thirty's gb06): the neighbour that holds a year-end is named, with what it does not hold
-                     + ("; the MW operating at each year's end is held for the United States and for the balancing areas of ERCOT, CAISO and "
+                     + ("; the MW operating at each year's end is held for this balancing area (storage_buildout_monthly): ask for the end "
+                        "of each year" if place.startswith("BA:") else
+                        "; the MW operating at each year's end is held for the United States and for the balancing areas of ERCOT, CAISO and "
                         "the Southwest Power Pool, not by state (storage_buildout_monthly)" if place != "US" else
                         "; the MW operating at each year's end is held (storage_buildout_monthly): ask for the end of each year"))
-    d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: (c["technology"] == "Batteries") & ((c["state"] == place) | (place == "US")))
+    if place.startswith("BA:"):      # session 23099: a grid's balancing area
+        d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: (c["technology"] == "Batteries") & (c["balancing_authority"] == place[3:]))
+    else:
+        d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: (c["technology"] == "Batteries") & ((c["state"] == place) | (place == "US")))
     if years:
         d = d[d["operating_year"].astype(str).str[:4] == years[0]]
     if d.empty:
-        raise NoData(f"no operating batteries are listed for {place}" + (f" that began operating in {years[0]}" if years else ""))
+        raise NoData(f"no operating batteries are listed for {BAS[place[3:]][1] if place.startswith('BA:') else place}"
+                     + (f" that began operating in {years[0]}" if years else ""))
     vint = sorted(d["vintage"].unique())
     if len(vint) != 1:
         raise NoData(f"the table holds more than one month ({', '.join(vint)})")
@@ -88,7 +108,7 @@ def compute(in_dir=None, question=None):
     rows = [{"entity": r["entity_id"], "name": r["name"], "state": r["state"], "balancing_authority": r["balancing_authority"],
              "nameplate_mw": float(r["nameplate_mw"]), "energy_mwh": float(r["energy_capacity_mwh"]) if str(r["energy_capacity_mwh"]).strip() else None,
              "operating_year": r["operating_year"], "month": vint[0], "table": TABLES[0], "read": r["retrieved_at"]} for _, r in d.iterrows()]
-    where = place_name(place)
+    where = BAS[place[3:]][1] if place.startswith("BA:") else place_name(place)
     label = pd.Period(vint[0], "M").strftime("%B %Y")
     added = years[0] if years else None
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "where": where, "label": label, "added": added,
@@ -120,6 +140,10 @@ def card(rows, meta, n):
            "\"Batteries\": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it."
            + (f" Only those whose operating year is {meta['added']}: a battery that began operating that year and has retired since is not in this "
               "month's list, so the figure is what was added and still runs." if meta.get("added") else ""))
+    if meta["where"] in [w for _, w in BAS.values()]:      # session 23099
+        st = sorted({r["state"] for r in rows})
+        why += (f" {meta['where'][0].upper() + meta['where'][1:]} is read by the balancing authority EIA-860M lists for each generator, so it holds "
+                f"the batteries that area balances in whichever state: here in {', '.join(st[:-1]) + ' and ' + st[-1] if len(st) > 1 else st[0]}.")
     by = {}
     for r in rows:
         by[r["operating_year"]] = by.get(r["operating_year"], 0.0) + r["nameplate_mw"]
@@ -173,7 +197,7 @@ AVOID = tuple(globals().get("AVOID", ())) + ("rank the states", "states ranked",
 # (Washington is left out: the word is also the District's, which this answer reads from two words). The one number the
 # states are compared on is the nameplate MW; the MWh only when the question asks for MWh and not MW, and then only when
 # EIA lists an energy capacity for every battery counted (a partial MWh is not set against another)
-SIDES = tuple(sorted(ALL_STATES - {"washington"}))
+SIDES = tuple(sorted(ALL_STATES - {"washington"})) + (("ercot",), ("caiso",), ("spp", "southwest power pool"))      # session 23099: the grids too
 
 
 def SIDE_NUMBER(question, meta, n):      # noqa: N802

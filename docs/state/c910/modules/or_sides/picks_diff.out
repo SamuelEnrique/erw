@@ -1,0 +1,4 @@
+376c376
+< thirty_k_c910.json:ma06	interconnection_time	Did battery projects that reached operation in 2025 wait longer to connect in CAISO or in ERCOT?
+---
+> thirty_k_c910.json:ma06	interconnection_time_grids	Did battery projects that reached operation in 2025 wait longer to connect in CAISO or in ERCOT?

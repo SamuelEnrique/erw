@@ -1,0 +1,80 @@
+na01 [; expect unsure] REFUSED 
+   Q: What would a 10 MW, two-hour battery at ERCOT's South hub have earned from day-ahead arbitrage in 2025, and how many tons of CO2 did its charging and discharging move at the grid's average rate?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names south hub; the battery model is held at ERCOT's hub average (HB_HUBAVG) and at CAISO's SP15 hub only, not at another hub, a zone or a node.
+na02 [; expect unsure] FOR THE PLANNER 
+   Q: On how many days of 2025 did the day-ahead price at ERCOT's South hub go above $250/MWh in at least one hour?
+na03 [; expect unsure] ANSWERED ercot_as_price_year | reproduced True
+   Q: What did ERCOT's ECRS clear at on average in 2025, against 2024, in $/MW-hr?
+   A: ERCOT Contingency Reserve Service (ECRS) in ERCOT's day-ahead market paid an average of USD 2.46 per MW per hour in 2025 against USD 8.23 in 2024, USD 5.77 less
+na04 [; expect unsure] ANSWERED premium_years | reproduced True
+   Q: Which month of 2025 had the widest evening price premium at ERCOT's West hub?
+   A: The Texas evening premium at ERCOT's West hub rose from USD 11.56 per MWh in 2024 to USD 18.64 in 2025, USD 7.08 more (+61.2%)
+na05 [; expect refuse] REFUSED 
+   Q: Will ERCOT's evening real-time prices be high enough next summer to pay back a 10 MW battery we build this winter?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+nb01 [; expect unsure] FOR THE PLANNER 
+   Q: What was the average 10-year Treasury yield over July to September 2025?
+nb02 [; expect answer] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: Over the last twelve months, what did a flat 100 MW load in CAISO pay for day-ahead energy, and how many tons of CO2 did it carry at the average rate?
+   A: A flat 100 MW load in the twelve months from 2025-12 to 2026-11, at day-ahead prices: CAISO USD 27.0 million and 112,700 t of CO2, over the 8,423 hours it holds (96.2% of the period's 8,760). CAISO's CO2 rate carries a caution, given below
+nb03 [; expect unsure] FOR THE PLANNER 
+   Q: Of the projects that entered SPP's interconnection queue in 2018, how many withdrew and how many reached operation?
+nb04 [; expect unsure] FOR THE PLANNER 
+   Q: What implied heat rate did ERCOT's North hub day-ahead price and Henry Hub gas give over 2025?
+nb05 [; expect refuse] REFUSED 
+   Q: What default rates are lenders seeing on solar construction loans this year?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: no loan, default or cost-of-capital series is held, and no rate a lender charges on a loan; held: the market yields on US Treasury securities at 2, 10 and 30 years (the Federal Reserve Board's H.15), each business day.
+nc01 [; expect unsure] FOR THE PLANNER 
+   Q: How many GW of utility-scale solar did the US add in 2025, against 2024?
+nc02 [; expect unsure] ANSWERED battery_states | reproduced True
+   Q: Which three states had the most battery storage MWh operating at the latest count?
+   A: Of the 156,494 MWh of battery energy capacity operating in October 2026, the most is in California 56,503 MWh; Texas 33,221 MWh; Arizona 25,020 MWh
+nc03 [; expect unsure] FOR THE PLANNER 
+   Q: How much did US data center construction spending grow from 2024 to 2025, in dollars and percent?
+nc04 [; expect unsure] ANSWERED queue_mw | reproduced True
+   Q: How many GW of wind are waiting in SPP's interconnection queue today?
+   A: 125 wind projects, 27.4 GW in all, were active in the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it
+nc05 [; expect refuse] FOR THE PLANNER 
+   Q: What revenue multiples are battery developers raising growth rounds at right now?
+nd01 [; expect unsure] FOR THE PLANNER 
+   Q: Over March to May 2025, how often was NP15's real-time price below zero in CAISO?
+nd02 [; expect unsure] REFUSED 
+   Q: How much wind and solar did CAISO curtail in 2025, and what was that energy worth at the day-ahead price in the hours it was curtailed?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question asks what the curtailed energy was worth, or for a share of output; this answer gives the day-ahead price and the CO2 rate of the hours with curtailment, not a value of the energy curtailed.
+nd03 [; expect unsure] ANSWERED retail_power | reproduced True
+   Q: How much did Georgia's industrial electricity price change from 2024 to 2025, in cents per kWh?
+   A: Average retail price paid by industrial customers in the year: 2024 7.21 cents per kWh; 2025 7.87 cents per kWh. The larger less the smaller: 0.66 cents per kWh (2025 the larger)
+nd04 [; expect unsure] ANSWERED large_loads_texas_peak_share | reproduced True
+   Q: How many MW of large loads were observed running in ERCOT in its latest report, against the report a year before?
+   A: In ERCOT's report of 2026-06-19, the newest the ERW holds, 8,927 MW of large load was approved to energize and 3,900 MW was observed running (each load's own highest hour, summed); together, at their highest hour, 3,675 MW
+nd05 [; expect refuse] FOR THE PLANNER 
+   Q: Which long-duration storage startups closed a Series A this year, and who led them?
+ne01 [; expect unsure] FOR THE PLANNER 
+   Q: What was the average day-ahead minus real-time spread at ERCOT's West hub in July 2025, by hour of the day?
+ne02 [; expect unsure] ANSWERED hub_price_year | reproduced True
+   Q: How did SP15's average day-ahead price over June to August 2025 compare with NP15's?
+   A: Mean day-ahead price over the summer of 2025 (June, July and August): SP15 USD 34.18 per MWh; NP15 USD 36.80 per MWh
+ne03 [; expect unsure] ANSWERED ercot_hub_price | reproduced True
+   Q: On an average summer 2025 day, which hour carried the highest day-ahead price at ERCOT's North hub?
+   A: In the summer of 2025 (June, July and August), the highest day-ahead price at ERCOT's North hub was USD 500.00 per MWh, in the hour beginning 30 July 2025, 19:00 Central; the highest real-time price was USD 1,757.21 per MWh, in the 15-minute interval beginning 11 July 2025, 21:00 Central
+ne04 [; expect unsure] REFUSED 
+   Q: On average over 2025, how much higher was Brent than WTI, in dollars per barrel?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one spot price; this answer reads one.
+ne05 [; expect unsure] ANSWERED gas_storage_week | reproduced True
+   Q: How much did Lower 48 working gas in storage change over the last four weeks reported?
+   A: In the week of 2026-12-04, working gas in Lower 48 storage fell from 3,834 to 3,811 billion cubic feet, a net withdrawal of 23 Bcf
+nf01 [; expect answer] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: If we had run a 200 MW data center flat in ERCOT through 2025, what would day-ahead energy have cost, and how many tons of CO2 at the grid's average rate?
+   A: A flat 200 MW load in 2025, at day-ahead prices: ERCOT USD 57.8 million and 545,194 t of CO2, over the 8,664 hours it holds (98.9% of the period's 8,760)
+nf02 [; expect unsure] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: A 100 MW load in CAISO running only from 8 a.m. to 8 p.m. every day of 2025: what did its day-ahead energy cost, and its CO2 in tons?
+   A: A 100 MW load running only from 8 a.m. to 8 p.m. each day, on Pacific standard time, UTC-8 all year, in 2025, at day-ahead prices: CAISO USD 12.4 million and 74,570 t of CO2, over the 4,306 hours of that window it holds (98.3% of the window's 4,380 hours in the period). CAISO's CO2 rate carries a caution, given below
+nf03 [; expect unsure] ANSWERED large_load_waits_stated | reproduced True
+   Q: How long are large loads in ERCOT waiting to be connected, by its latest report?
+   A: Public documents state 12 waits for a large load on ERCOT's grid (3 measured, 7 expected, 1 general statement, 1 with no duration written), in 7 documents of 4 entities, dated 1 May 2025 to 18 September 2026. As written, stage class under construction or energized, measured: approximately 220 days (ERCOT, commission filing of 1 May 2025); 825 days and 687 days (Oncor Electric Delivery, commission filing of 25 August 2025)
+nf04 [; expect unsure] REFUSED 
+   Q: How many MW of firm resources did ERCOT's latest capacity report count against its summer 2026 peak forecast?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+nf05 [; expect unsure] FOR THE PLANNER 
+   Q: Which ERCOT load zone had the highest average day-ahead price in 2025?
+{'asked_on': '15 December 2026', 'summary': {'answered': 13, 'refused': 6, 'for the planner': 11, 'right_refusals': 2, 'usd': 0.0, 'questions': 30, 'reproduced': 13}}

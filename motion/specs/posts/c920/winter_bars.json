@@ -1,0 +1,208 @@
+{
+ "id": "winter_bars",
+ "kind": "bars",
+ "title": "In 14 of 50 grid areas, last winter's busiest hour beat this summer's",
+ "titleLines": 2,
+ "source": "Source: EIA-930 hourly demand by balancing authority, via ERW (eia930_ba_demand_hourly). Each area's busiest hour of December 2025 to February 2026 against its busiest of June to September 2026; the 50 areas of 55 held whole in both; a lone hour 20% above both neighbours is left out as a reporting fault.",
+ "rows": [
+  {
+   "label": "SOCO",
+   "value": 0.3,
+   "display": "+0.3%",
+   "tone": "mark",
+   "tick": true,
+   "name": "SOCO"
+  },
+  {
+   "label": "FPC",
+   "value": 3.4,
+   "display": "+3%",
+   "tone": "mark",
+   "tick": true,
+   "name": "FPC"
+  },
+  {
+   "label": "SC",
+   "value": 6.1,
+   "display": "+6%",
+   "tone": "mark",
+   "tick": true,
+   "name": "SC"
+  },
+  {
+   "label": "BPAT",
+   "value": 7.1,
+   "display": "+7%",
+   "tone": "mark",
+   "tick": true,
+   "name": "BPAT"
+  },
+  {
+   "label": "JEA",
+   "value": 7.6,
+   "display": "+8%",
+   "tone": "mark",
+   "tick": true,
+   "name": "JEA"
+  },
+  {
+   "label": "PSEI",
+   "value": 7.6,
+   "display": "+8%",
+   "tone": "mark",
+   "tick": true,
+   "name": "PSEI"
+  },
+  {
+   "label": "CPLE",
+   "value": 11.3,
+   "display": "+11%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "CPLE"
+  },
+  {
+   "label": "DOPD",
+   "value": 12.5,
+   "display": "+12%",
+   "tone": "mark",
+   "tick": true,
+   "name": "DOPD"
+  },
+  {
+   "label": "AECI",
+   "value": 14.7,
+   "display": "+15%",
+   "tone": "mark",
+   "tick": true,
+   "name": "AECI"
+  },
+  {
+   "label": "TPWR",
+   "value": 20.1,
+   "display": "+20%",
+   "tone": "mark",
+   "tick": true,
+   "name": "TPWR"
+  },
+  {
+   "label": "SCL",
+   "value": 21.5,
+   "display": "+21%",
+   "tone": "mark",
+   "tick": true,
+   "name": "SCL"
+  },
+  {
+   "label": "SEC",
+   "value": 21.9,
+   "display": "+22%",
+   "tone": "mark",
+   "tick": true,
+   "name": "SEC"
+  },
+  {
+   "label": "CPLW",
+   "value": 42.6,
+   "display": "+43%",
+   "tone": "mark",
+   "tick": true,
+   "name": "CPLW"
+  },
+  {
+   "label": "CHPD",
+   "value": 45.7,
+   "display": "+46%",
+   "tone": "mark",
+   "tick": true,
+   "name": "CHPD"
+  }
+ ],
+ "yMax": 50,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "+20%"
+  },
+  {
+   "v": 40,
+   "label": "+40%"
+  }
+ ],
+ "ticker": {
+  "prefix": "+",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "winter's busiest hour above summer's,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q43",
+  "pct": {
+   "AECI": 14.658385093167702,
+   "AVA": -7.850877192982453,
+   "AZPS": -42.93030505455355,
+   "BANC": -39.05258386219401,
+   "BPAT": 7.109641417794776,
+   "CHPD": 45.704467353951884,
+   "CISO": -38.36545967693509,
+   "CPLE": 11.2672775275664,
+   "CPLW": 42.64705882352941,
+   "DOPD": 12.5,
+   "DUK": -0.7248970825129764,
+   "EPE": -54.15190869736324,
+   "ERCO": -16.992588525940157,
+   "FMPP": -0.5077498663816127,
+   "FPC": 3.3847131733672375,
+   "FPL": -11.055108648486268,
+   "GCPD": -13.33333333333333,
+   "GVL": -8.847736625514402,
+   "HST": -28.467153284671532,
+   "IID": -46.62522202486679,
+   "IPCO": -34.50618781849065,
+   "ISNE": -19.810985013246864,
+   "JEA": 7.61971338692764,
+   "LDWP": -37.071552677302165,
+   "LGEE": -4.880622609154461,
+   "MISO": -16.87130700989187,
+   "NEVP": -49.6124821537834,
+   "NWMT": -9.449192782526117,
+   "NYIS": -21.802746245618554,
+   "PACE": -28.536321635702343,
+   "PACW": -5.499199145755473,
+   "PGE": -16.74977334542158,
+   "PJM": -14.287295263390876,
+   "PNM": -29.007116231785833,
+   "PSCO": -29.850014704440742,
+   "PSEI": 7.645631067961167,
+   "SC": 6.126331811263319,
+   "SCEG": -5.612244897959185,
+   "SCL": 21.469329529243943,
+   "SEC": 21.88755020080322,
+   "SOCO": 0.32105086452911547,
+   "SRP": -50.19472571492155,
+   "SWPP": -13.870678352080601,
+   "TAL": -1.4308426073131986,
+   "TEC": -4.7991313789359396,
+   "TEPC": -44.613583138173304,
+   "TIDC": -45.62962962962963,
+   "TPWR": 20.08547008547008,
+   "TVA": -1.2299045086425764,
+   "WALC": -35.871313672922255
+  }
+ },
+ "frames": 300
+}

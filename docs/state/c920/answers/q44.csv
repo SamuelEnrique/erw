@@ -1,0 +1,17 @@
+# Chain 920, question q44: Going into this winter, does the country have more or less natural gas in storage than last year?
+# Rows read by docs/state/c920/answers/build20.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# eia_gas_storage_weekly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
+# eia_gas_storage_weekly: Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py
+# eia_gas_storage_weekly: Source: eia:natural-gas/stor/wkly EIA, Weekly Natural Gas Storage Report, https://ir.eia.gov/ngs/ngs.html
+table,entity,variable,ts_utc,value,role,label
+eia_gas_storage_weekly,eia:NW2_EPG0_SWO_R48_BCF,working_gas,2026-11-27T00:00:00Z,3834.0,now,2026-11-27
+eia_gas_storage_weekly,eia:NW2_EPG0_SWO_R48_BCF,working_gas,2025-11-28T00:00:00Z,3913.0,last,2025-11-28
+eia_gas_storage_weekly,eia:NW2_EPG0_SWO_R48_BCF,working_gas,2024-11-29T00:00:00Z,3937.0,prior,2024-11-29
+eia_gas_storage_weekly,eia:NW2_EPG0_SWO_R48_BCF,working_gas,2023-11-24T00:00:00Z,3836.0,prior,2023-11-24
+eia_gas_storage_weekly,eia:NW2_EPG0_SWO_R48_BCF,working_gas,2022-11-25T00:00:00Z,3483.0,prior,2022-11-25
+eia_gas_storage_weekly,eia:NW2_EPG0_SWO_R48_BCF,working_gas,2021-11-26T00:00:00Z,3564.0,prior,2021-11-26
+eia_gas_storage_weekly,eia:NW2_EPG0_SWO_R48_BCF,working_gas,2025-11-28T00:00:00Z,3913.0,five,2025-11-28
+eia_gas_storage_weekly,eia:NW2_EPG0_SWO_R48_BCF,working_gas,2024-11-29T00:00:00Z,3937.0,five,2024-11-29
+eia_gas_storage_weekly,eia:NW2_EPG0_SWO_R48_BCF,working_gas,2023-11-24T00:00:00Z,3836.0,five,2023-11-24
+eia_gas_storage_weekly,eia:NW2_EPG0_SWO_R48_BCF,working_gas,2022-11-25T00:00:00Z,3483.0,five,2022-11-25
+eia_gas_storage_weekly,eia:NW2_EPG0_SWO_R48_BCF,working_gas,2021-11-26T00:00:00Z,3564.0,five,2021-11-26
