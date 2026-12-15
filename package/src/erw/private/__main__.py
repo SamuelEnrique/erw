@@ -48,7 +48,7 @@ def _parser() -> argparse.ArgumentParser:
     s = ws_arg(sub.add_parser("add", help="type one of your files into the workspace"))
     s.add_argument("file")
     s.add_argument("--label", required=True)
-    s.add_argument("--kind", required=True, choices=["bills", "meter", "terms", "standard"])
+    s.add_argument("--kind", required=True, choices=["bills", "meter", "terms", "statements", "standard"])
     s.add_argument("--state", default=None)
     s.add_argument("--tz", default=None)
     s.add_argument("--from", dest="start", default=None)

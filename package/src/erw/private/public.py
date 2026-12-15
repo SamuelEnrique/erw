@@ -297,7 +297,8 @@ def read_public_rows(ws: Workspace, table: str, entity: str, variable: str, firs
                      chunk: int = 200000):
     """The rows of one entity and variable of a public copy whose ts_utc lies from first to last (both included,
     written as the copy writes a time), read in pieces so that a long table is never held whole in memory.
-    Returns (frame of strings, the copy's facts). Refuses a file that pull did not place."""
+    Returns (frame of strings, the copy's facts). Refuses a file that pull did not place. entity may also be a list
+    or a tuple of entities, read in the same pass (chain 906: a node and its hub, or several services)."""
     import pandas as pd
 
     path = ws.path_of(table, "public")
@@ -310,6 +311,7 @@ def read_public_rows(ws: Workspace, table: str, entity: str, variable: str, firs
     if not any(c.startswith(PUBLIC_MARK) for c in comments):
         raise PrivateWorkspaceRefused(f"public/{table}.csv was not placed by pull (its first line does not say it is "
                                       "a public copy). Place it again: python -m erw.private pull " + table)
+    entities = [entity] if isinstance(entity, str) else list(entity)
     kept, columns = [], None
     for part in pd.read_csv(path, skiprows=len(comments), dtype=str, keep_default_na=False, na_values=[],
                             encoding="utf-8", chunksize=chunk):
@@ -319,7 +321,7 @@ def read_public_rows(ws: Workspace, table: str, entity: str, variable: str, firs
             if lacking:
                 raise PrivateWorkspaceRefused(f"public/{table}.csv is not a series table: it lacks "
                                               f"{', '.join(lacking)}.")
-        hit = part[(part["entity"] == entity) & (part["variable"] == variable)
+        hit = part[part["entity"].isin(entities) & (part["variable"] == variable)
                    & (part["ts_utc"] >= first) & (part["ts_utc"] <= last)]
         if len(hit):
             kept.append(hit)
