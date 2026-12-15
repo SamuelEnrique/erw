@@ -115,3 +115,61 @@ class WhoPays(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PeakEvents(unittest.TestCase):
+    """C3, LNG try 9 (review of 14 December): the Strait of Hormuz closure set the March 2026 export peak the first trend
+    draws and the report never named it; the year's events of the peak month or the month before now reach its block."""
+
+    EVENTS = [{"date": "2026-03-04", "rank": 1, "what": "QatarEnergy declared force majeure", "ids": ["S31"]},
+              {"date": "2026-02-27", "rank": 2, "what": "A sales and purchase agreement", "ids": ["S19"]},
+              {"date": "2026-03-20", "rank": 3, "what": "A notice of a scoping period", "ids": ["S8"]},
+              {"date": "2026-06-03", "rank": 1, "what": "A final investment decision", "ids": ["S1"]}]
+
+    def test_a_monthly_series_names_the_events_of_its_highest_month_and_the_month_before(self):
+        s = {"freq": "monthly", "points": [("2025-12-01", 569267.0), ("2026-02-01", 500000.0), ("2026-03-01", 573089.0),
+                                           ("2026-09-01", 532547.0)]}
+        got = R.peak_events(s, self.EVENTS)
+        self.assertEqual([e["ids"] for e in got], [["S31"], ["S19"]])      # rank 1 first; rank 3 and June left out
+
+    def test_a_yearly_series_names_none(self):
+        s = {"freq": "annual", "points": [("2025-01-01", 429419.0), ("2026-01-01", 100.0)]}
+        self.assertEqual(R.peak_events(s, [{"date": "2026-01-10", "rank": 1, "what": "x", "ids": ["S1"]}]), [])
+        s = {"points": [("2024-01-01", 1.0), ("2025-01-01", 3.0)]}      # no freq: points on 1 January are years
+        self.assertEqual(R.peak_events(s, [{"date": "2025-01-10", "rank": 1, "what": "x", "ids": ["S1"]}]), [])
+
+    def test_january_s_month_before_is_december(self):
+        s = {"freq": "monthly", "points": [("2025-06-01", 1.0), ("2026-01-01", 9.0)]}
+        got = R.peak_events(s, [{"date": "2025-12-30", "rank": 1, "what": "x", "ids": ["S2"]}])
+        self.assertEqual([e["ids"] for e in got], [["S2"]])
+
+    def test_no_events_or_no_values_name_none(self):
+        self.assertEqual(R.peak_events({"freq": "monthly", "points": [("2026-03-01", 1.0)]}, []), [])
+        self.assertEqual(R.peak_events({"freq": "monthly", "points": []}, self.EVENTS), [])
+
+
+class MarketQuestions(unittest.TestCase):
+    """C4, LNG try 10: the open questions were a FERC rule's final form and one arbitration's damages."""
+
+    def test_a_procedure_or_one_dispute_is_not_a_question_of_the_market(self):
+        for q in ("What form will FERC's LNG blanket authorization program take when it is final?",
+                  "What damages will the arbitration award Galp?",
+                  "When will the comment period on the proposed rule close?"):
+            self.assertTrue(R.procedural_question(q), q)
+
+    def test_questions_of_the_market_stand(self):
+        for q in ("How long will the closure of the Strait of Hormuz last, and what will the price of LNG exported from US terminals do when it ends?",
+                  "Which buyers will take the export capacity decided in 2026?",
+                  "Will monthly US LNG exports pass their March 2026 high before the trains decided in 2026 start?",
+                  "Does the final rule change how many requests withdraw from the queue?"):
+            self.assertFalse(R.procedural_question(q), q)
+
+
+class WriterWords(unittest.TestCase):
+    def test_the_instructions_carry_the_agent_writer_s_rules(self):
+        with open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8") as f:
+            text = f.read()
+        for words in ("keeps the decimals its series gives",      # C2: LNG try 1 of chain 930 wrote USD 7.0 for 6.95
+                      "The year's events of the month of its highest value or the month before",      # C3
+                      "never a regulator's next procedural step"):      # C4
+            self.assertIn(words, text, words)
