@@ -24,8 +24,8 @@ def main():
     rows = [r for r in csv.DictReader(ln for ln in open(sys.argv[1], encoding="utf-8") if not ln.startswith("#"))]
     cache, ok, bad, missing = {}, 0, 0, 0
     for r in rows:
-        if not r.get("x_sentence_sha1"):
-            continue
+        if not r.get("x_sentence_sha1") or r.get("x_reader", "runs/c925/large_load_rows.py") != "runs/c925/large_load_rows.py":
+            continue  # chain 900's readers' rows are checked by those readers
         u = r["source_url"]
         if u not in cache:
             name = re.sub(r"[^A-Za-z0-9.]+", "_", u.split("/data/")[-1])
