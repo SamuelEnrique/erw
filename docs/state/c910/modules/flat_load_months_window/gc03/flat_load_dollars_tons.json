@@ -1,0 +1,354 @@
+{
+ "id": "flat_load_dollars_tons",
+ "card_id": "flat_load_dollars_tons",
+ "kind": "visual",
+ "params": {
+  "question": "How many tons of CO2 would a 100 MW load that ran only from 10 a.m. to 4 p.m. have carried in CAISO in 2025?"
+ },
+ "inputs_words": {
+  "question": "How many tons of CO2 would a 100 MW load that ran only from 10 a.m. to 4 p.m. have carried in CAISO in 2025?"
+ },
+ "numbers": {
+  "mw": 100.0,
+  "grids": 1,
+  "hours": 2152,
+  "hours_period": 2190,
+  "caiso_t": 37049.087,
+  "caiso_kg_mwh": 172.1612,
+  "mwh": 215200.0,
+  "window_start": 10,
+  "window_end": 16,
+  "window_hours_a_day": 6
+ },
+ "tables": [
+  "ercot_all_hub_prices_history",
+  "iso_hub_prices_history",
+  "iso_dam_hub_prices",
+  "carbon_intensity_hourly",
+  "epa_avert_marginal_co2_hourly"
+ ],
+ "computed_at": "2026-12-14T23:35:09Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "How many tons of CO2 would a 100 MW load that ran only from 10 a.m. to 4 p.m. have carried in CAISO in 2025?",
+ "source_line": "Source: EIA, ERW table carbon_intensity_hourly, read 2026-12-04.",
+ "footnote": "Rows behind it: carbon_intensity_hourly (EIA; license public; read 2026-12-04). 12 rows in the CSV. Rows read: iso_hub_prices_history: only the rows of CAISO, SPP are read; ISO-NE, MISO, NYISO are held and not read. Rows read: iso_dam_hub_prices: only the rows of CAISO, ERCOT, SPP are read; MISO are held and not read. Chain 910 (14 December 2026, the thirty's b01 and b02). A flat load takes the same MW in every hour. On each public grid (ERCOT, CAISO, SPP) its cost is the day-ahead hourly price at the grid's main hubs, as the flat-load card reads them (flat_load_spread_grids: ERCOT's hub average HB_HUBAVG; the plain mean of CAISO's SP15 and NP15; of SPP's North and South hubs), and its CO2 is that hour's energy at the balancing authority's average rate (carbon_intensity_hourly, intensity_demand: EIA-930's CO2 of the electricity consumed over demand, kg per MWh; ERCO, CISO, SWPP), the rate the decision record uses. The answer gives what the question asks: the dollars, the tons, or both. The period is a calendar year named, or the twelve whole months to the latest whole month every series asked for holds, on the UTC clock. A grid is in the answer only when it holds what is asked (a price, a rate, or both in the same hour) in at least 95 percent of the period's hours; one that does not is named with its count and left out. The grids kept are then compared over the same hours, those every kept grid holds, and the count of those hours is on the card: the dollars and tons are of those hours, not of the whole period, and no missing hour is filled. Day-ahead energy only: no transmission, capacity, delivery or ancillary charge. The rate is the grid's average in the hour, not the marginal plant's, and a flat load added to a grid would not change emissions by this amount. NYISO, ISO-NE and MISO are held under a license the ERW does not have and are not read; PJM's prices are not in the warehouse.",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, A FLAT LOAD ON EACH GRID: DOLLARS AND TONS OF CO2",
+  "The question as typed: How many tons of CO2 would a 100 MW load that ran only from 10 a.m. to 4 p.m. have carried in CAISO in 2025?",
+  "Computed 2026-12-14T23:35:09Z by warehouse/analysis/research/q_flat_load_dollars_tons.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table carbon_intensity_hourly: publisher EIA; license public; read 2026-12-04",
+  "Rows read: iso_hub_prices_history: only the rows of CAISO, SPP are read; ISO-NE, MISO, NYISO are held and not read",
+  "Rows read: iso_dam_hub_prices: only the rows of CAISO, ERCOT, SPP are read; MISO are held and not read",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "08bb314a56fc18a5ae36da25b1ae6dc75445ea015f894ce8361afd839c215a48",
+ "title": "A FLAT LOAD ON EACH GRID: DOLLARS AND TONS OF CO2",
+ "subtitle": "A 100 MW load running only from 10 a.m. to 4 p.m. each day, on Pacific standard time, UTC-8 all year, in 2025: CAISO 37,049 t of CO2, over the 2,152 hours of that window it holds (98.3% of the window's 2,190 hours in the period)",
+ "why": "The load takes 100 MW in the 6 hours of each day from 10 a.m. to 4 p.m. and none in the others: 215,200 MWh over the hours counted. The hours of the day are on Pacific standard time, UTC-8 all year, with no daylight saving shift, as the ERW's curtailment answers count theirs: while daylight time is in force the same hours read from 11 a.m. to 5 p.m. on a clock set to it. The period's days and months are on that standard clock too, and the share of hours held is of the window's own hours. Per MWh, CO2 at the grid's average rate in each hour: CAISO 172.2 kg of CO2. Months with under 99 percent of their hours in the comparison: 2025-03, 2025-10, 2025-11. The rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand). An average rate is not the marginal plant's: these tons are what the grid's average MWh carried in those hours, not what adding the load would add. The figures are of the hours counted, not of the whole period; no missing hour is filled. NYISO, ISO-NE and MISO are held under a license the ERW does not have; PJM's prices are not in the warehouse.",
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "CAISO"
+  ],
+  "x_label": "Grid",
+  "series": [
+   {
+    "name": "CO2 at the average rate, kg per MWh, divided by 10",
+    "type": "bar",
+    "unit": "10 kg/MWh",
+    "values": [
+     17.22
+    ]
+   }
+  ],
+  "y_left_label": "kg CO2 per MWh divided by 10",
+  "decimals": 2
+ },
+ "callouts": [
+  {
+   "label": "CO2 at the average hourly rate",
+   "before": {
+    "period": "CAISO",
+    "text": "37,049 t"
+   },
+   "after": {
+    "period": "CAISO",
+    "text": "37,049 t"
+   },
+   "unit": ""
+  },
+  {
+   "label": "Hours counted",
+   "before": {
+    "period": "of the window in the period",
+    "text": "2,190"
+   },
+   "after": {
+    "period": "counted",
+    "text": "2,152"
+   },
+   "unit": ""
+  }
+ ],
+ "answers": "How much CO2 did a 100 MW load running only from 10 a.m. to 4 p.m. each day (Pacific standard time, UTC-8 all year) carry at each grid's average hourly rate, in 2025, on CAISO?",
+ "table_lines": [
+  {
+   "table": "carbon_intensity_hourly",
+   "publisher": "EIA",
+   "license": "public",
+   "read": "2026-12-04"
+  }
+ ],
+ "rows": [
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-01",
+   "mw": 100.0,
+   "hours": 186,
+   "hours_in_month": 186,
+   "sum": 36044.8592,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-02",
+   "mw": 100.0,
+   "hours": 168,
+   "hours_in_month": 168,
+   "sum": 29150.2241,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-03",
+   "mw": 100.0,
+   "hours": 168,
+   "hours_in_month": 186,
+   "sum": 26755.2481,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-04",
+   "mw": 100.0,
+   "hours": 180,
+   "hours_in_month": 180,
+   "sum": 27500.7902,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-05",
+   "mw": 100.0,
+   "hours": 186,
+   "hours_in_month": 186,
+   "sum": 27135.9422,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-06",
+   "mw": 100.0,
+   "hours": 180,
+   "hours_in_month": 180,
+   "sum": 25208.2087,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-07",
+   "mw": 100.0,
+   "hours": 185,
+   "hours_in_month": 186,
+   "sum": 27934.3006,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-08",
+   "mw": 100.0,
+   "hours": 186,
+   "hours_in_month": 186,
+   "sum": 32606.203,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-09",
+   "mw": 100.0,
+   "hours": 180,
+   "hours_in_month": 180,
+   "sum": 32782.4279,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-10",
+   "mw": 100.0,
+   "hours": 179,
+   "hours_in_month": 186,
+   "sum": 36242.0849,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-11",
+   "mw": 100.0,
+   "hours": 169,
+   "hours_in_month": 180,
+   "sum": 38790.3386,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  },
+  {
+   "grid": "CAISO",
+   "measure": "co2",
+   "month": "2025-12",
+   "mw": 100.0,
+   "hours": 185,
+   "hours_in_month": 186,
+   "sum": 30340.2444,
+   "unit": "kg CO2 per MWh summed over the hours",
+   "table": "carbon_intensity_hourly",
+   "tables": "carbon_intensity_hourly eia930:CISO intensity_demand",
+   "read": "2026-12-04T14:53:22Z",
+   "window_start": 10,
+   "window_end": 16,
+   "clock": "Pacific standard time, UTC-8"
+  }
+ ],
+ "rows_count": 12,
+ "csv_name": "erw_2026_research_flat_load_dollars_tons.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, A FLAT LOAD ON EACH GRID: DOLLARS AND TONS OF CO2\n# The question as typed: How many tons of CO2 would a 100 MW load that ran only from 10 a.m. to 4 p.m. have carried in CAISO in 2025?\n# Computed 2026-12-14T23:35:09Z by warehouse/analysis/research/q_flat_load_dollars_tons.py; method /data/methods/research_typed_questions on the ERW site\n# Table carbon_intensity_hourly: publisher EIA; license public; read 2026-12-04\n# Rows read: iso_hub_prices_history: only the rows of CAISO, SPP are read; ISO-NE, MISO, NYISO are held and not read\n# Rows read: iso_dam_hub_prices: only the rows of CAISO, ERCOT, SPP are read; MISO are held and not read\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\ngrid,measure,month,mw,hours,hours_in_month,sum,unit,table,tables,read,window_start,window_end,clock\nCAISO,co2,2025-01,100.0,186,186,36044.8592,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\nCAISO,co2,2025-02,100.0,168,168,29150.2241,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\nCAISO,co2,2025-03,100.0,168,186,26755.2481,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\nCAISO,co2,2025-04,100.0,180,180,27500.7902,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\nCAISO,co2,2025-05,100.0,186,186,27135.9422,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\nCAISO,co2,2025-06,100.0,180,180,25208.2087,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\nCAISO,co2,2025-07,100.0,185,186,27934.3006,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\nCAISO,co2,2025-08,100.0,186,186,32606.203,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\nCAISO,co2,2025-09,100.0,180,180,32782.4279,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\nCAISO,co2,2025-10,100.0,179,186,36242.0849,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\nCAISO,co2,2025-11,100.0,169,180,38790.3386,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\nCAISO,co2,2025-12,100.0,185,186,30340.2444,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,\"Pacific standard time, UTC-8\"\n",
+ "downloads": {
+  "csv": "erw_2026_research_flat_load_dollars_tons.csv",
+  "python": "flat_load_dollars_tons.py",
+  "stata": "flat_load_dollars_tons.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, flat_load_dollars_tons). Python 3, pandas.\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_flat_load_dollars_tons.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip)\nd = d[d[\"measure\"].isin([\"price\", \"co2\", \"co2_marginal\"])]\nmw = float(d[\"mw\"].iloc[0])\nusd, t, tm = {}, {}, {}\nfor g, x in d.groupby(\"grid\"):\n    p, c, m = x[x[\"measure\"] == \"price\"], x[x[\"measure\"] == \"co2\"], x[x[\"measure\"] == \"co2_marginal\"]\n    h = int((p if len(p) else c if len(c) else m)[\"hours\"].sum())\n    k = g.lower()\n    if len(p):\n        usd[g] = mw * p[\"sum\"].astype(float).sum()\n        print(\"%s_usd=%.2f\" % (k, usd[g]))\n        print(\"%s_usd_mwh=%.4f\" % (k, p[\"sum\"].astype(float).sum() / h))\n    if len(c):\n        t[g] = mw * c[\"sum\"].astype(float).sum() / 1000\n        print(\"%s_t=%.3f\" % (k, t[g]))\n        print(\"%s_kg_mwh=%.4f\" % (k, c[\"sum\"].astype(float).sum() / h))\n    if len(m):\n        tm[g] = mw * m[\"sum\"].astype(float).sum() / 1000\n        print(\"%s_t_marginal=%.3f\" % (k, tm[g]))\n        print(\"%s_kg_mwh_marginal=%.4f\" % (k, m[\"sum\"].astype(float).sum() / h))\n        if len(c):\n            print(\"%s_marginal_over_average=%.4f\" % (k, m[\"sum\"].astype(float).sum() / c[\"sum\"].astype(float).sum()))\nprint(\"hours=%d\" % h)\nprint(\"mwh=%.3f\" % (mw * h))\nif len(usd) > 1:\n    print(\"usd_apart=%.2f\" % (max(usd.values()) - min(usd.values())))\nif len(t) > 1:\n    print(\"t_apart=%.3f\" % (max(t.values()) - min(t.values())))\nif len(tm) > 1:\n    print(\"t_apart_marginal=%.3f\" % (max(tm.values()) - min(tm.values())))\nif \"window_start\" in d.columns:      # a load that runs only in a daily window: its two clock hours, on the grid's standard time\n    a, b = int(d[\"window_start\"].iloc[0]), int(d[\"window_end\"].iloc[0])\n    print(\"window_start=%d\" % a)\n    print(\"window_end=%d\" % b)\n    print(\"window_hours_a_day=%d\" % ((b - a) % 24))\nif \"ranked\" in d.columns and (d[\"ranked\"] == \"yes\").any():      # by month: each grid's months ranked on their own; of two level, the earlier\n    r = d[d[\"ranked\"] == \"yes\"].sort_values(\"month\")\n    print(\"months_ranked=%d\" % r[\"month\"].nunique())\n    print(\"months_not_ranked=%d\" % (d[\"month\"].nunique() - r[\"month\"].nunique()))\n    for (g, measure), x in r.groupby([\"grid\", \"measure\"]):\n        key = {\"price\": \"usd\", \"co2\": \"t\", \"co2_marginal\": \"t_marginal\"}[measure]\n        s = x[\"sum\"].astype(float)\n        for word, i in ((\"top\", s.idxmax()), (\"low\", s.idxmin())):\n            k = \"%s_%s_%s_month\" % (g.lower(), key, word)\n            print(\"%s=%s\" % (k, x.loc[i, \"month\"]))\n            print((\"%s_value=%.2f\" if measure == \"price\" else \"%s_value=%.3f\") % (k, mw * s[i] * (1.0 if measure == \"price\" else 0.001)))\n            print(\"%s_hours=%d\" % (k, x.loc[i, \"hours\"]))\n            print(\"%s_per_mwh=%.4f\" % (k, s[i] / x.loc[i, \"hours\"]))\n",
+ "do_file": "* ERW Research, flat_load_dollars_tons: reproduces the card's numbers from its CSV\n\n* a measure the question did not ask for has no rows: its columns then print as missing\n\nclear all\n\nimport delimited \"erw_2026_research_flat_load_dollars_tons.csv\", varnames(8) rowrange(9) stringcols(_all) clear\n\nkeep if measure == \"price\" | measure == \"co2\" | measure == \"co2_marginal\"\n\ndestring mw hours sum, replace force\n\n* by month (session 23040): a file whose rows carry the column ranked lists each grid's highest and lowest month of each measure,\n\n* dollars for price and tons for the two CO2 measures; a file without the column lists nothing here\n\n* a daily window (session 23040): the columns window_start, window_end and clock name it; the hours are already the window's own\n\ncapture gen ranked = \"\"\n\npreserve\n\nkeep if ranked == \"yes\"\n\ngen double figure = mw * sum\n\nreplace figure = figure / 1000 if measure != \"price\"\n\ngen double fewer = -figure\n\nbysort grid measure (fewer month): gen byte top = _n == 1\n\nbysort grid measure (figure month): gen byte low = _n == 1\n\nformat figure %15.3f\n\nlist grid measure month figure hours top low if top == 1 | low == 1, noobs\n\nrestore\n\ngen double usd = mw * sum if measure == \"price\"\n\ngen double t = mw * sum / 1000 if measure == \"co2\"\n\ngen double t_marginal = mw * sum / 1000 if measure == \"co2_marginal\"\n\nbysort grid measure: egen double h = total(hours)\n\ncollapse (sum) usd t t_marginal (max) h (first) mw (count) n_usd = usd n_t = t n_tm = t_marginal, by(grid)\n\nreplace usd = . if n_usd == 0\n\nreplace t = . if n_t == 0\n\nreplace t_marginal = . if n_tm == 0\n\ngen double usd_mwh = usd / (mw * h)\n\ngen double kg_mwh = t * 1000 / (mw * h)\n\ngen double kg_mwh_marginal = t_marginal * 1000 / (mw * h)\n\ngen double marginal_over_average = t_marginal / t\n\nformat usd %15.2f\n\nformat t t_marginal %15.3f\n\nlist grid usd t t_marginal usd_mwh kg_mwh kg_mwh_marginal marginal_over_average h, noobs\n\nquietly summarize usd\n\ndisplay \"usd_apart=\" %15.2f r(max) - r(min)\n\nquietly summarize t\n\ndisplay \"t_apart=\" %15.3f r(max) - r(min)\n\nquietly summarize t_marginal\n\ndisplay \"t_apart_marginal=\" %15.3f r(max) - r(min)\n\ndisplay \"hours=\" h[1]\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "caiso_t",
+    "card": 37049.087,
+    "file": "37049.087",
+    "matched": true
+   },
+   {
+    "key": "caiso_kg_mwh",
+    "card": 172.1612,
+    "file": "172.1612",
+    "matched": true
+   },
+   {
+    "key": "hours",
+    "card": 2152,
+    "file": "2152",
+    "matched": true
+   },
+   {
+    "key": "mwh",
+    "card": 215200.0,
+    "file": "215200.000",
+    "matched": true
+   },
+   {
+    "key": "window_start",
+    "card": 10,
+    "file": "10",
+    "matched": true
+   },
+   {
+    "key": "window_end",
+    "card": 16,
+    "file": "16",
+    "matched": true
+   },
+   {
+    "key": "window_hours_a_day",
+    "card": 6,
+    "file": "6",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

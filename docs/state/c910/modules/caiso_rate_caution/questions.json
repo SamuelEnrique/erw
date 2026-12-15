@@ -1,0 +1,8 @@
+[
+ {"key": "c1", "question": "How much CO2 did a MWh carry on CAISO and on ERCOT in 2025?"},
+ {"key": "c2", "question": "On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?"},
+ {"key": "c3", "question": "What did a flat 200 MW data center load cost for energy and how much CO2 did it carry on ERCOT and on CAISO in 2025?"},
+ {"key": "c4", "question": "How much CO2 did a MWh carry on ERCOT in 2025?"},
+ {"key": "c5", "question": "In the hours CAISO curtailed solar in 2025, what was the day-ahead price and the CO2 rate?"},
+ {"key": "c6", "question": "How much CO2 did a MWh carry on CAISO over the last twelve months?"}
+]

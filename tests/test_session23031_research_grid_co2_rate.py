@@ -204,14 +204,19 @@ class TheRefusals(General):
         for question, said in (
                 ("How many tons of CO2 does a MWh of new solar displace in ERCOT, against one in CAISO?", "displace"),
                 ("How many kilograms of CO2 per MWh does a MWh of wind avoid on the Texas grid?", "avoid"),
-                (f"On an average day in CAISO in {YEAR}, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?",
-                 "part of the day or the week (cleanest hour)"),
+                # session 23041: the fifth thirty's gd02 ("the cleanest hour of the day from the dirtiest") stood here, refused as "part of
+                # the day or the week (cleanest hour)". The answer now gives the 24 hours of the day, so that one assertion is changed: it is
+                # answered (below), and tests/test_session23041_research_grid_co2_rate_hours.py pins its numbers. Every other refusal stands
                 (f"How many kilograms of CO2 per MWh did ERCOT's grid emit on average between 10 a.m. and 4 p.m. in {YEAR}?", "10 a m"),
                 (f"How many kilograms of CO2 per MWh did ERCOT's grid emit on average at night in {YEAR}?", "night"),
                 (f"In which month of {YEAR} did ERCOT's grid emit the most CO2 per MWh?", "which month")):
             card = self.ask(question, marginal=False)
             self.assertEqual(card["id"], "research_refusal", question)
             self.assertIn(said, card["refusal"], question)
+        # session 23041: gd02 is answered by hour of the day, no longer refused (see the comment in the list above)
+        card = self.ask(f"On an average day in CAISO in {YEAR}, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?",
+                        marginal=False)
+        self.assertEqual(card["id"], "grid_co2_rate", card.get("refusal"))
 
     def test_a_year_with_too_few_hours_is_refused_with_the_count(self):
         card = self.ask(f"How many kilograms of CO2 per MWh did the SPP grid emit on average in {YEAR}?", marginal=False, swpp_lacks=900)

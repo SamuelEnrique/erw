@@ -161,8 +161,14 @@ class TheRefusals(General):
                                    (f"What did a flat 100 MW load pay for day-ahead energy in ERCOT in its dearest month of {YEAR}?", "dearest month"),
                                    (f"What did a flat 100 MW load pay for day-ahead energy in ERCOT in {YEAR}, month by month?", "month by month")):
                 card = engine.answer(question, in_dir=d, out_dir=out, checks=True, log=lambda *a: None)
-                self.assertEqual(card["id"], "research_refusal", question)
-                self.assertIn(f"a span this answer does not read ({said})", card["refusal"], question)
+                # session 23040: the months are now read (q.BY_MONTH), so these three are answered by month, and still not given the year's
+                # total as the answer: the first sentence names the month. Before, each was refused by name ("a span this answer does not
+                # read"), which is what this test pinned in session 23034; tests/test_session23040_research_flat_load_months_window.py
+                # pins the ranking. The made-up price is 25 in every hour, so the seven months of 31 days are level and the earlier is named
+                self.assertEqual(card["id"], "flat_load_dollars_tons", question)
+                self.assertIsNotNone(q.BY_MONTH.search(q._words(said)), said)
+                self.assertEqual((card["numbers"]["ercot_usd_top_month"], card["numbers"]["ercot_usd_low_month"]), (f"{YEAR}-01", f"{YEAR}-02"), question)
+                self.assertIn(f", by month: on ERCOT it cost the most in January {YEAR}", card["subtitle"], question)
 
     def test_a_grid_with_no_marginal_rate_asked_alone_is_refused_by_name(self):
         with tempfile.TemporaryDirectory() as d, tempfile.TemporaryDirectory() as out:

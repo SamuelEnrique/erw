@@ -1,0 +1,21 @@
+# Energy Research Warehouse (ERW): Research, A FLAT LOAD ON EACH GRID: DOLLARS AND TONS OF CO2
+# The question as typed: What did a 300 MW load running only from 9 am to 5 pm pay for day-ahead energy in ERCOT in 2025?
+# Computed 2026-12-14T23:39:23Z by warehouse/analysis/research/q_flat_load_dollars_tons.py; method /data/methods/research_typed_questions on the ERW site
+# Table ercot_all_hub_prices_history: publisher ERCOT; license public; read 2026-09-26
+# Table iso_dam_hub_prices: publisher CAISO; ERCOT; SPP; license public for the rows read (CAISO, ERCOT, SPP); the table also holds MISO under a license the ERW does not have, not read here; read 2026-12-13
+# Rows read: iso_hub_prices_history: only the rows of CAISO, SPP are read; ISO-NE, MISO, NYISO are held and not read
+# Rows read: iso_dam_hub_prices: only the rows of CAISO, ERCOT, SPP are read; MISO are held and not read
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+grid,measure,month,mw,hours,hours_in_month,sum,unit,table,tables,read,window_start,window_end,clock
+ERCOT,price,2025-01,300.0,248,248,5351.47,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
+ERCOT,price,2025-02,300.0,224,224,4625.63,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
+ERCOT,price,2025-03,300.0,248,248,4552.03,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
+ERCOT,price,2025-04,300.0,240,240,5218.93,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
+ERCOT,price,2025-05,300.0,248,248,6986.69,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
+ERCOT,price,2025-06,300.0,240,240,6367.32,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
+ERCOT,price,2025-07,300.0,248,248,7481.89,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
+ERCOT,price,2025-08,300.0,248,248,8663.32,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
+ERCOT,price,2025-09,300.0,240,240,6672.86,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
+ERCOT,price,2025-10,300.0,248,248,7066.22,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
+ERCOT,price,2025-11,300.0,240,240,6478.36,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
+ERCOT,price,2025-12,300.0,248,248,5747.47,USD per MWh summed over the hours,ercot_all_hub_prices_history,ercot_all_hub_prices_history 2920 hub-hours,2026-09-26T00:35:55Z,9,17,"Central standard time, UTC-6"
