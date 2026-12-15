@@ -1,0 +1,3 @@
+Texas: 2025-10 to 2026-09 (12 months); sold 176,788,586 MWh; price USD 66.9080 per MWh = 6.6908 cents per kWh; customers, monthly mean 413,203.8
+Arizona: 2025-10 to 2026-09 (12 months); sold 15,445,478 MWh; price USD 78.1411 per MWh = 7.8141 cents per kWh; customers, monthly mean 7,179.2
+Ohio: 2025-10 to 2026-09 (12 months); sold 50,827,912 MWh; price USD 99.5245 per MWh = 9.9525 cents per kWh; customers, monthly mean 17,400.2

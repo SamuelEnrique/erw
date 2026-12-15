@@ -1,0 +1,28 @@
+C:\Users\lossa\Documents\erw-c910-research\warehouse\analysis\research\q_flat_load_dollars_tons.py:127: UserWarning: Converting to Period representation will drop timezone information.
+  end = (newest + pd.Timedelta(hours=1)).to_period("M").to_timestamp().tz_localize("UTC")      # the start of the month that hour's successor is in
+C:\Users\lossa\Documents\erw-c910-research\warehouse\analysis\research\q_flat_load_dollars_tons.py:127: UserWarning: Converting to Period representation will drop timezone information.
+  end = (newest + pd.Timedelta(hours=1)).to_period("M").to_timestamp().tz_localize("UTC")      # the start of the month that hour's successor is in
+C:\Users\lossa\Documents\erw-c910-research\warehouse\analysis\research\q_flat_load_dollars_tons.py:127: UserWarning: Converting to Period representation will drop timezone information.
+  end = (newest + pd.Timedelta(hours=1)).to_period("M").to_timestamp().tz_localize("UTC")      # the start of the month that hour's successor is in
+C:\Users\lossa\Documents\erw-c910-research\warehouse\analysis\research\q_flat_load_dollars_tons.py:127: UserWarning: Converting to Period representation will drop timezone information.
+  end = (newest + pd.Timedelta(hours=1)).to_period("M").to_timestamp().tz_localize("UTC")      # the start of the month that hour's successor is in
+====================================================================================================
+b01 | What would a flat 100 MW load have paid for energy at day-ahead prices over the last twelve months in ERCOT, against SPP and against CAISO?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the grids named hold a price and a rate together in 8,279 of the 8,760 hours in the twelve months from 2025-12 to 2026-11, under 95 percent)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the grids named hold a price and a rate together in 8,279 of the 8,760 hours in the twelve months from 2025-12 to 2026-11, under 95 percent.
+seconds: 64.0
+====================================================================================================
+w1 | What would a flat 100 MW load have paid for day-ahead energy, and how many tons of CO2 would it have carried, in ERCOT against CAISO over the last twelve months?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the grids named hold a price and a rate together in 8,279 of the 8,760 hours in the twelve months from 2025-12 to 2026-11, under 95 percent)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the grids named hold a price and a rate together in 8,279 of the 8,760 hours in the twelve months from 2025-12 to 2026-11, under 95 percent.
+seconds: 45.6
+====================================================================================================
+w2 | For a round-the-clock load of 100 megawatts, what did day-ahead energy cost and how much CO2 came with it over the last twelve months, ERCOT against CAISO?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the grids named hold a price and a rate together in 8,279 of the 8,760 hours in the twelve months from 2025-12 to 2026-11, under 95 percent)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the grids named hold a price and a rate together in 8,279 of the 8,760 hours in the twelve months from 2025-12 to 2026-11, under 95 percent.
+seconds: 42.7
+====================================================================================================
+w3 | A 100 MW baseload load in Texas or California: the day-ahead cost and the carbon over the last twelve months?
+log: research: flat_load_dollars_tons picked (its words: flat,  load,  mw , paid) || research: flat_load_dollars_tons not answered (the grids named hold a price and a rate together in 8,279 of the 8,760 hours in the twelve months from 2025-12 to 2026-11, under 95 percent)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the grids named hold a price and a rate together in 8,279 of the 8,760 hours in the twelve months from 2025-12 to 2026-11, under 95 percent.
+seconds: 44.9

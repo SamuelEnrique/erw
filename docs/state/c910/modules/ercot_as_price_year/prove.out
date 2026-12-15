@@ -1,0 +1,40 @@
+ercot_as_price_year: three wordings picked and reprinted: True; numbers equal: True; numbers the Python file did not print: []
+   ercot_as_price_year True | Regulation Up in ERCOT's day-ahead market paid an average of USD 2.98 per MW per hour in 2025 against USD 6.01 in 2024, USD 3.03 less
+   ercot_as_price_year True | Regulation Up in ERCOT's day-ahead market paid an average of USD 2.98 per MW per hour in 2025 against USD 6.01 in 2024, USD 3.03 less
+   ercot_as_price_year True | Regulation Up in ERCOT's day-ahead market paid an average of USD 2.98 per MW per hour in 2025 against USD 6.01 in 2024, USD 3.03 less
+  refusals pick=none (held)                  card=research_refusal         What did regulation up pay on average in New York in 2025 against 2024?
+            The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown. | py None
+  refusals pick=none (held)                  card=research_refusal         What did regulation up pay on average in MISO in 2025 against 2024?
+            The warehouse cannot answer this honestly: it names MISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown. | py None
+  refusals pick=none (none)                  card=research_refusal         What did regulation up pay on average in CAISO in 2025 against 2024?
+            The warehouse holds no table that answers this question as it is asked. | py None
+  refusals pick=none (none)                  card=research_refusal         What did regulation up pay on average in SPP in 2025 against 2024?
+            The warehouse holds no table that answers this question as it is asked. | py None
+  refusals pick=ercot_as_price_year          card=research_refusal         What did regulation up pay on average in ERCOT in 2026 against 2025?
+            The warehouse holds no table that answers this question as it is asked. Not held: Regulation Up is not held for every day of 2026: 303 of its 365 days are held, lacking 31 October to 31 December 2026; the table holds Regulation Up from 1 January 2018 to 30 October 2026. | py None
+  refusals pick=ercot_as_price_year          card=research_refusal         What did ECRS pay on average in ERCOT in 2023 against 2022?
+            The warehouse holds no table that answers this question as it is asked. Not held: ERCOT Contingency Reserve Service (ECRS) is not held for every day of 2023: 205 of its 365 days are held, lacking 1 January to 9 June 2023; the table holds ERCOT Contingency Reserve Service (ECRS) from 10 June 2023 to 30 October 2026. | py None
+  refusals pick=ercot_as_price_year          card=research_refusal         What did regulation up pay on average in ERCOT in 2017?
+            The warehouse holds no table that answers this question as it is asked. Not held: Regulation Up is not held for every day of 2017: 0 of its 365 days are held; the table holds Regulation Up from 1 January 2018 to 30 October 2026. | py None
+  refusals pick=ercot_as_price_year          card=research_refusal         What did regulation up pay on average in ERCOT's real-time market in 2025 against 2024?
+            The warehouse holds no table that answers this question as it is asked. Not held: ERCOT's real-time reserve prices are not held; the day-ahead market clearing price for capacity is (ercot_as_prices_daily). | py None
+  refusals pick=none (none)                  card=research_refusal         How many MW of regulation up did ERCOT procure in 2025 against 2024?
+            The warehouse holds no table that answers this question as it is asked. | py None
+  refusals pick=none (none)                  card=research_refusal         What was the highest hourly price of regulation up in ERCOT in 2025?
+            The warehouse holds no table that answers this question as it is asked. | py None
+  refusals pick=ercot_as_price_year          card=research_refusal         What did regulation up and regulation down pay on average in ERCOT in 2025?
+            The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one reserve product; this answer reads one. | py None
+  refusals pick=ercot_as_price_year          card=research_refusal         What did ancillary services pay on average in ERCOT in 2025 against 2024?
+            The warehouse holds no table that answers this question as it is asked. Not held: the question names no reserve product this answer reads; the table holds Regulation Up, Regulation Down, Responsive Reserve, Non-Spin and ECRS, and this answer reads one. | py None
+  refusals pick=none (none)                  card=research_refusal         What did a battery earn from regulation up in ERCOT in 2025?
+            The warehouse holds no table that answers this question as it is asked. | py None
+  refusals pick=none (period)                card=research_refusal         What did regulation up pay on average in ERCOT in July 2025?
+            The warehouse cannot answer this as it is asked: it names July, and the nearest answer it holds covers its own span ("What did an ERCOT reserve product (Regulation Up, Regulation Down, Responsive Reserve, Non-Spin or ECRS) clear at on average in the day-ahead market in one year against another, in USD per MW per hour?"). | py None
+  also     pick=ercot_as_price_year          card=ercot_as_price_year      What did ECRS pay on average in ERCOT in 2025 against 2024?
+            ERCOT Contingency Reserve Service (ECRS) in ERCOT's day-ahead market paid an average of USD 2.46 per MW per hour in 2025 against USD 8.23 in 2024, USD 5.77 less | py True
+  also     pick=ercot_as_price_year          card=ercot_as_price_year      What did non-spin clear at on average in ERCOT in 2021?
+            Non-Spin in ERCOT's day-ahead market paid an average of USD 134.00 per MW per hour in 2021 against USD 4.37 in 2020, USD 129.63 more | py True
+  also     pick=ercot_as_price_year          card=ercot_as_price_year      What does responsive reserve pay on average in ERCOT?
+            Responsive Reserve in ERCOT's day-ahead market paid an average of USD 2.76 per MW per hour in 2025 against USD 5.68 in 2024, USD 2.92 less | py True
+  also     pick=ercot_as_price_year          card=ercot_as_price_year      What did regulation down cost on average in ERCOT in 2019 against 2025?
+            Regulation Down in ERCOT's day-ahead market paid an average of USD 1.62 per MW per hour in 2025 against USD 8.00 in 2019, USD 6.38 less | py True

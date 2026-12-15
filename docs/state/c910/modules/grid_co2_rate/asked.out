@@ -1,0 +1,65 @@
+====================================================================================================
+fb05 | How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against CAISO's?
+log: research: grid_co2_rate picked (its words: co2, per mwh, grid) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: grid_co2_rate | answers: How many kilograms of CO2 did a MWh carry on average, at each grid's average hourly rate, in 2025, on ERCOT, CAISO?
+sentence: On average in 2025, a MWh carried 189.5 kg of CO2 on CAISO and 315.2 kg of CO2 on ERCOT, 125.7 kg apart, over the same 8,518 hours every grid compared holds (97.2% of the period's 8,760)
+why: The figure is the plain mean of the hours counted: each hour once, which is what a load taking the same MW in every hour carries per MWh. The highest average rate was on ERCOT and the lowest on CAISO: 1.66 times as much CO2 per MWh. Months with under 99 percent of their hours in the comparison: 2025-03, 2025-10, 2025-11, 2025-12. The average rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand: ERCO, CISO, SWPP). It is what the grid's average MWh carried in the hour, not what one more MWh of load would add, and a mean weighted by the grid's own demand would differ from this one. The figures are of the hours counted, not of the whole period; no missing hour is filled. The comparison is of ERCOT, CAISO and SPP, the three grids whose prices the ERW publishes.
+numbers: {"grids": 2, "hours": 8518, "hours_period": 8760, "caiso_kg_mwh": 189.5462, "ercot_kg_mwh": 315.2195, "lowest_grid": "CAISO", "highest_grid": "ERCOT", "kg_apart": 125.6733, "highest_over_lowest": 1.663}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "carbon_intensity_hourly", "publisher": "EIA", "license": "public", "read": "2026-12-04"}
+seconds: 5.8
+====================================================================================================
+fd01 | How many more kilograms of CO2 does a MWh used in Texas carry than a MWh used in California, on average over the last twelve months?
+log: research: grid_co2_rate picked (its words: co2, per mwh, grid) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: grid_co2_rate | answers: How many kilograms of CO2 did a MWh carry on average, at each grid's average hourly rate, in the twelve months from 2025-12 to 2026-11, on ERCOT, CAISO?
+sentence: On average in the twelve months from 2025-12 to 2026-11, a MWh carried 132.7 kg of CO2 on CAISO and 305.4 kg of CO2 on ERCOT, 172.6 kg apart, over the same 8,327 hours every grid compared holds (95.1% of the period's 8,760)
+why: The figure is the plain mean of the hours counted: each hour once, which is what a load taking the same MW in every hour carries per MWh. The highest average rate was on ERCOT and the lowest on CAISO: 2.30 times as much CO2 per MWh. Months with under 99 percent of their hours in the comparison: 2025-12, 2026-01, 2026-02, 2026-03, 2026-04, 2026-10, 2026-11. The average rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand: ERCO, CISO, SWPP). It is what the grid's average MWh carried in the hour, not what one more MWh of load would add, and a mean weighted by the grid's own demand would differ from this one. The figures are of the hours counted, not of the whole period; no missing hour is filled. The comparison is of ERCOT, CAISO and SPP, the three grids whose prices the ERW publishes.
+numbers: {"grids": 2, "hours": 8327, "hours_period": 8760, "caiso_kg_mwh": 132.7386, "ercot_kg_mwh": 305.3669, "lowest_grid": "CAISO", "highest_grid": "ERCOT", "kg_apart": 172.6283, "highest_over_lowest": 2.3005}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "carbon_intensity_hourly", "publisher": "EIA", "license": "public", "read": "2026-12-10"}
+seconds: 12.7
+====================================================================================================
+w3 | What was the carbon intensity of the grid in ERCOT against CAISO in 2025, in kg of CO2 per MWh?
+log: research: grid_co2_rate picked (its words: co2, per mwh, grid) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: grid_co2_rate | answers: How many kilograms of CO2 did a MWh carry on average, at each grid's average hourly rate, in 2025, on ERCOT, CAISO?
+sentence: On average in 2025, a MWh carried 189.5 kg of CO2 on CAISO and 315.2 kg of CO2 on ERCOT, 125.7 kg apart, over the same 8,518 hours every grid compared holds (97.2% of the period's 8,760)
+why: The figure is the plain mean of the hours counted: each hour once, which is what a load taking the same MW in every hour carries per MWh. The highest average rate was on ERCOT and the lowest on CAISO: 1.66 times as much CO2 per MWh. Months with under 99 percent of their hours in the comparison: 2025-03, 2025-10, 2025-11, 2025-12. The average rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand: ERCO, CISO, SWPP). It is what the grid's average MWh carried in the hour, not what one more MWh of load would add, and a mean weighted by the grid's own demand would differ from this one. The figures are of the hours counted, not of the whole period; no missing hour is filled. The comparison is of ERCOT, CAISO and SPP, the three grids whose prices the ERW publishes.
+numbers: {"grids": 2, "hours": 8518, "hours_period": 8760, "caiso_kg_mwh": 189.5462, "ercot_kg_mwh": 315.2195, "lowest_grid": "CAISO", "highest_grid": "ERCOT", "kg_apart": 125.6733, "highest_over_lowest": 1.663}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "carbon_intensity_hourly", "publisher": "EIA", "license": "public", "read": "2026-12-04"}
+seconds: 6.5
+====================================================================================================
+w4 | CO2 per MWh on the ERCOT grid against the California grid in 2025?
+log: research: grid_co2_rate picked (its words: co2, per mwh, grid) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: grid_co2_rate | answers: How many kilograms of CO2 did a MWh carry on average, at each grid's average hourly rate, in 2025, on ERCOT, CAISO?
+sentence: On average in 2025, a MWh carried 189.5 kg of CO2 on CAISO and 315.2 kg of CO2 on ERCOT, 125.7 kg apart, over the same 8,518 hours every grid compared holds (97.2% of the period's 8,760)
+why: The figure is the plain mean of the hours counted: each hour once, which is what a load taking the same MW in every hour carries per MWh. The highest average rate was on ERCOT and the lowest on CAISO: 1.66 times as much CO2 per MWh. Months with under 99 percent of their hours in the comparison: 2025-03, 2025-10, 2025-11, 2025-12. The average rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand: ERCO, CISO, SWPP). It is what the grid's average MWh carried in the hour, not what one more MWh of load would add, and a mean weighted by the grid's own demand would differ from this one. The figures are of the hours counted, not of the whole period; no missing hour is filled. The comparison is of ERCOT, CAISO and SPP, the three grids whose prices the ERW publishes.
+numbers: {"grids": 2, "hours": 8518, "hours_period": 8760, "caiso_kg_mwh": 189.5462, "ercot_kg_mwh": 315.2195, "lowest_grid": "CAISO", "highest_grid": "ERCOT", "kg_apart": 125.6733, "highest_over_lowest": 1.663}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "carbon_intensity_hourly", "publisher": "EIA", "license": "public", "read": "2026-12-04"}
+seconds: 6.3
+====================================================================================================
+w5 | Which grid carried less CO2 per MWh in 2025, ERCOT, CAISO or SPP?
+log: research: grid_co2_rate picked (its words: co2, per mwh, grid) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: grid_co2_rate | answers: How many kilograms of CO2 did a MWh carry on average, at each grid's average hourly rate, in 2025, on ERCOT, CAISO? (SPP was named and is left out: it holds an hourly CO2 rate in under 95 percent of the hours.)
+sentence: On average in 2025, a MWh carried 189.5 kg of CO2 on CAISO and 315.2 kg of CO2 on ERCOT, 125.7 kg apart, over the same 8,518 hours every grid compared holds (97.2% of the period's 8,760). SPP was named and is left out: it holds an hourly CO2 rate in 7,679 of the period's 8,760 hours
+why: The figure is the plain mean of the hours counted: each hour once, which is what a load taking the same MW in every hour carries per MWh. The highest average rate was on ERCOT and the lowest on CAISO: 1.66 times as much CO2 per MWh. SPP was named and is not in it: it holds an hourly CO2 rate in 7,679 of the period's 8,760 hours, under 95 percent. Months with under 99 percent of their hours in the comparison: 2025-03, 2025-10, 2025-11, 2025-12. The average rate is EIA-930's CO2 of the electricity consumed over demand, by balancing authority (carbon_intensity_hourly, intensity_demand: ERCO, CISO, SWPP). It is what the grid's average MWh carried in the hour, not what one more MWh of load would add, and a mean weighted by the grid's own demand would differ from this one. The figures are of the hours counted, not of the whole period; no missing hour is filled. The comparison is of ERCOT, CAISO and SPP, the three grids whose prices the ERW publishes.
+numbers: {"grids": 2, "hours": 8518, "hours_period": 8760, "caiso_kg_mwh": 189.5462, "ercot_kg_mwh": 315.2195, "lowest_grid": "CAISO", "highest_grid": "ERCOT", "kg_apart": 125.6733, "highest_over_lowest": 1.663}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "carbon_intensity_hourly", "publisher": "EIA", "license": "public", "read": "2026-12-04"}
+seconds: 10.0
+====================================================================================================
+r1 | What was the marginal CO2 rate per MWh on the ERCOT grid in 2025?
+log: research: grid_co2_rate picked (its words: co2, per mwh, grid) || research: grid_co2_rate not answered (the marginal rate is read from EPA AVERT's hourly table (epa_avert_marginal_co2_hourly), and that table is not on this machine; the tons at the grid's average rate can be asked for without it)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the marginal rate is read from EPA AVERT's hourly table (epa_avert_marginal_co2_hourly), and that table is not on this machine; the tons at the grid's average rate can be asked for without it.
+seconds: 0.0
+====================================================================================================
+r2 | How many kilograms of CO2 per MWh did the SPP grid emit on average in 2025?
+log: research: grid_co2_rate picked (its words: co2, per mwh, grid) || research: grid_co2_rate not answered (no grid named holds an hourly CO2 rate in at least 95 percent of the hours in 2025: SPP 7,679 of 8,760 hours)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: no grid named holds an hourly CO2 rate in at least 95 percent of the hours in 2025: SPP 7,679 of 8,760 hours.
+seconds: 3.6
+====================================================================================================
+r3 | How many kilograms of CO2 per MWh did ERCOT's grid emit on average in the summer of 2025?
+log: research: grid_co2_rate picked (its words: co2, per mwh, grid) || research: grid_co2_rate not answered (the question names a span this answer does not read (summer); it reads a calendar year named, or the last twelve whole months)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a span this answer does not read (summer); it reads a calendar year named, or the last twelve whole months.
+seconds: 0.0

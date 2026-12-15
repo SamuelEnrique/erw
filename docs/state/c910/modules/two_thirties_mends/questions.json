@@ -1,0 +1,7 @@
+[
+ {"key": "fa08", "question": "How much wind did the Southwest Power Pool curtail between midnight and 6 a.m. in 2025?"},
+ {"key": "fb04", "question": "What was the median wait from interconnection request to operation for battery projects in California that began operating in 2024?"},
+ {"key": "c1", "question": "How much solar did CAISO curtail between 10 a.m. and 2 p.m. in 2025?"},
+ {"key": "ga04", "question": "In which month of 2025 did CAISO curtail the most wind and solar, and in which the least?"},
+ {"key": "b1", "question": "What would a battery have paid to charge only in the hours CAISO curtailed solar in 2025?"}
+]

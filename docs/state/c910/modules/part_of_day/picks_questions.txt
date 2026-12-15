@@ -1,0 +1,22 @@
+What would a 100 MW load that ran only in solar hours have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only in sunlight hours have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only in daylight hours have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only in daytime hours have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only in evening hours have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only in morning hours have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only in afternoon hours have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only in nighttime hours have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only in midday hours have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only in peak hours have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only overnight have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only at night have paid for day-ahead energy in CAISO in 2025?
+What would a 100 MW load that ran only on weekdays have paid for day-ahead energy in ERCOT in 2025?
+What would a 100 MW load that ran only from 10 a.m. to 4 p.m. have paid for day-ahead energy in CAISO in 2025?
+How many kilograms of CO2 per MWh did CAISO's grid emit in the solar hours of 2019?
+How many kilograms of CO2 per MWh did CAISO's grid emit in the daylight hours of 2019?
+How many kilograms of CO2 per MWh did CAISO's grid emit in the evening hours of 2019?
+How many kilograms of CO2 per MWh did CAISO's grid emit in the peak hours of 2019?
+How many kilograms of CO2 per MWh did CAISO's grid emit overnight in 2019?
+How many kilograms of CO2 per MWh did CAISO's grid emit at night in 2019?
+How clean is the Southwest Power Pool's grid at night compared with daytime?
+On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?

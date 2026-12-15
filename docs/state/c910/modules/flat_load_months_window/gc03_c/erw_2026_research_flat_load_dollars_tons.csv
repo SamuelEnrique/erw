@@ -1,0 +1,20 @@
+# Energy Research Warehouse (ERW): Research, A FLAT LOAD ON EACH GRID: DOLLARS AND TONS OF CO2
+# The question as typed: A 100 MW load in California running only from 10 am to 4 pm every day: how much CO2 did it carry in 2025?
+# Computed 2026-12-14T23:35:34Z by warehouse/analysis/research/q_flat_load_dollars_tons.py; method /data/methods/research_typed_questions on the ERW site
+# Table carbon_intensity_hourly: publisher EIA; license public; read 2026-12-04
+# Rows read: iso_hub_prices_history: only the rows of CAISO, SPP are read; ISO-NE, MISO, NYISO are held and not read
+# Rows read: iso_dam_hub_prices: only the rows of CAISO, ERCOT, SPP are read; MISO are held and not read
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+grid,measure,month,mw,hours,hours_in_month,sum,unit,table,tables,read,window_start,window_end,clock
+CAISO,co2,2025-01,100.0,186,186,36044.8592,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"
+CAISO,co2,2025-02,100.0,168,168,29150.2241,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"
+CAISO,co2,2025-03,100.0,168,186,26755.2481,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"
+CAISO,co2,2025-04,100.0,180,180,27500.7902,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"
+CAISO,co2,2025-05,100.0,186,186,27135.9422,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"
+CAISO,co2,2025-06,100.0,180,180,25208.2087,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"
+CAISO,co2,2025-07,100.0,185,186,27934.3006,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"
+CAISO,co2,2025-08,100.0,186,186,32606.203,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"
+CAISO,co2,2025-09,100.0,180,180,32782.4279,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"
+CAISO,co2,2025-10,100.0,179,186,36242.0849,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"
+CAISO,co2,2025-11,100.0,169,180,38790.3386,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"
+CAISO,co2,2025-12,100.0,185,186,30340.2444,kg CO2 per MWh summed over the hours,carbon_intensity_hourly,carbon_intensity_hourly eia930:CISO intensity_demand,2026-12-04T14:53:22Z,10,16,"Pacific standard time, UTC-8"

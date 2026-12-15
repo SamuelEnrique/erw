@@ -1,0 +1,437 @@
+{
+ "id": "large_load_waits_stated",
+ "card_id": "large_load_waits_stated",
+ "kind": "visual",
+ "params": {
+  "question": "What waits for a grid connection do public filings state for large loads in ERCOT?"
+ },
+ "inputs_words": {
+  "question": "What waits for a grid connection do public filings state for large loads in ERCOT?"
+ },
+ "numbers": {
+  "statements": 12,
+  "measured": 3,
+  "expected": 7,
+  "general_statement": 1,
+  "no_duration_written": 1,
+  "documents": 7,
+  "entities": 4,
+  "oldest_document": "2025-05-01",
+  "newest_document": "2026-09-18"
+ },
+ "tables": [
+  "large_load_public"
+ ],
+ "computed_at": "2026-12-14T23:00:19Z",
+ "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/research_typed_questions.md",
+ "question": "What waits for a grid connection do public filings state for large loads in ERCOT?",
+ "source_line": "Source: ERCOT; Oncor Electric Delivery; Public Utility Commission of Texas; Texas-New Mexico Power (each row's own document, at its link; only the rows of ERCOT's grid are read), ERW table large_load_public, read 2026-10-13.",
+ "footnote": "Rows behind it: large_load_public (ERCOT; Oncor Electric Delivery; Public Utility Commission of Texas; Texas-New Mexico Power (each row's own document, at its link; only the rows of ERCOT's grid are read); license public; read 2026-10-13). 12 rows in the CSV. Chain 910 (session 23037, 14 December 2026: the fourth thirty's fc08 and the fifth's gc07). The ERW's table of large-load statements whose source document is public (large_load_public, docs/methods/large_load_public.md: facts with a link and no quoted text, public by the owner's ruling of 14 October 2026). Read: the rows of one grid, ERCOT, CAISO or the Southwest Power Pool, that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope). Each statement is listed as its document writes it (duration_as_stated) with who stated it, the document's date, the ERW's reading of it (wait_basis: measured, expected, a general statement, or what happened with no duration written) and the ERW's stage class; the card counts the statements, their documents and their entities, and combines no durations: no sum, no mean, no median, no range and no ranking, because the entities count differently and a document often states a total and its parts (the table's header).",
+ "csv_header": [
+  "Energy Research Warehouse (ERW): Research, THE WAITS FOR A GRID CONNECTION THAT PUBLIC DOCUMENTS STATE FOR A LARGE LOAD",
+  "The question as typed: What waits for a grid connection do public filings state for large loads in ERCOT?",
+  "Computed 2026-12-14T23:00:19Z by warehouse/analysis/research/q_large_load_waits_stated.py; method /data/methods/research_typed_questions on the ERW site",
+  "Table large_load_public: publisher ERCOT; Oncor Electric Delivery; Public Utility Commission of Texas; Texas-New Mexico Power (each row's own document, at its link; only the rows of ERCOT's grid are read); license public; read 2026-10-13",
+  "Each row names its table and the day its figures were read (the retrieved_at of the rows behind it)."
+ ],
+ "csv_sha256": "e96bdfd3a7906773269a2a1646f57b4f0d903f4fd42467b3792e94b927172cd1",
+ "title": "THE WAITS FOR A GRID CONNECTION THAT PUBLIC DOCUMENTS STATE FOR A LARGE LOAD",
+ "subtitle": "Public documents state 12 waits for a large load on ERCOT's grid (3 measured, 7 expected, 1 general statement, 1 with no duration written), in 7 documents of 4 entities, dated 1 May 2025 to 18 September 2026. As written, stage class under construction or energized, measured: approximately 220 days (ERCOT, commission filing of 1 May 2025); 825 days and 687 days (Oncor Electric Delivery, commission filing of 25 August 2025)",
+ "why": "The other statements, as written. Stage class request or inquiry, what happened, with no duration written: years (Texas-New Mexico Power, commission filing of 20 January 2026). Stage class study or engineering, expected: ten Business Days (ERCOT, operator report of 15 December 2025); 15 weeks, 16 weeks, 14 weeks and 13 weeks (ERCOT, operator report of 5 May 2026); several months (ERCOT, commission filing of 10 August 2026); 60 days (Public Utility Commission of Texas, commission filing of 18 September 2026). Stage class study or engineering, a general statement: a few days to many weeks (ERCOT, operator report of 15 December 2025). These are figures as public documents state them, not waits the ERW measured: the rows of large_load_public (docs/methods/large_load_public.md) that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope), on ERCOT's grid. Texas is read as ERCOT's grid: a statement by a Texas utility that is not on ERCOT's grid is not counted here. The figure is each document's own (duration_as_stated); the basis (measured, expected, a general statement, or what happened with no duration written) and the stage class are the ERW's reading of the document, not its words. The statements are not added, averaged or ranked, and are listed by stage class and document date, not by length: the entities count differently and a document often states a total and its parts. A study step's weeks and a wait that ends with a load energized are different waits: the stage class says which kind a statement is, and the document, at the link and page in each row of the CSV, says from when to when. None of them says how long a load asked about today would wait, and none is tied to a load's size. How many loads are waiting is not held: ERCOT publishes its large-load queue by status as a picture of a chart, which the ERW does not read (the header of ercot_large_load_status). The rows of the grids held for a license are never read, and the rows the table places on more than one grid or on none of the seven are not read here. A document later than the table's own read is not in it.",
+ "chart": {
+  "kind": "bars_free",
+  "x": [
+   "measured",
+   "expected",
+   "a general statement",
+   "what happened, with no duration written"
+  ],
+  "x_label": "The ERW's reading of each statement, ERCOT's grid",
+  "series": [
+   {
+    "name": "Statements of a large load's wait",
+    "type": "bar",
+    "unit": "statements",
+    "values": [
+     3,
+     7,
+     1,
+     1
+    ]
+   }
+  ],
+  "y_left_label": "statements",
+  "decimals": 0
+ },
+ "callouts": [
+  {
+   "label": "Statements, by the ERW's reading",
+   "before": {
+    "period": "measured",
+    "text": "3"
+   },
+   "after": {
+    "period": "expected",
+    "text": "7"
+   },
+   "unit": "statements"
+  },
+  {
+   "label": "Behind them",
+   "before": {
+    "period": "documents",
+    "text": "7"
+   },
+   "after": {
+    "period": "entities",
+    "text": "4"
+   },
+   "unit": ""
+  }
+ ],
+ "answers": "What waits for a grid connection do public documents state for a large load on ERCOT's grid (each statement as written, counted and not combined)?",
+ "table_lines": [
+  {
+   "table": "large_load_public",
+   "publisher": "ERCOT; Oncor Electric Delivery; Public Utility Commission of Texas; Texas-New Mexico Power (each row's own document, at its link; only the rows of ERCOT's grid are read)",
+   "license": "public",
+   "read": "2026-10-13"
+  }
+ ],
+ "rows": [
+  {
+   "grid": "ercot",
+   "parties": "Texas-New Mexico Power",
+   "entity_type": "utility",
+   "stage_class": "1 request or inquiry",
+   "wait_basis": "what happened, no duration written",
+   "duration_as_stated": "years",
+   "event_date": "2026-01-20",
+   "document_type": "commission filing",
+   "document_title": "Comments of Texas-New Mexico Power Company, Public Utility Commission of Texas Project No. 58481 (large load interconnection standards), item 105",
+   "page": "4",
+   "source_url": "https://interchange.puc.texas.gov/Documents/58481_105_1576006.PDF",
+   "public_basis": "public regulatory filing",
+   "regulator": "Public Utility Commission of Texas",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:bec0fc2e03950160",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "ercot",
+   "parties": "ERCOT",
+   "entity_type": "grid operator",
+   "stage_class": "2 study or engineering",
+   "wait_basis": "expected",
+   "duration_as_stated": "ten Business Days",
+   "event_date": "2025-12-15",
+   "document_type": "operator report",
+   "document_title": "ERCOT, Questions and Answers About the Large Load Interconnection Process (Rev. 12.15.25)",
+   "page": "9",
+   "source_url": "https://www.ercot.com/files/docs/2025/12/24/Large-Load-Interconnection-Process-Q-A.pdf",
+   "public_basis": "publisher's terms read in session 205",
+   "regulator": "",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:cd31414c319bbc17",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "ercot",
+   "parties": "ERCOT",
+   "entity_type": "grid operator",
+   "stage_class": "2 study or engineering",
+   "wait_basis": "expected",
+   "duration_as_stated": "15 weeks",
+   "event_date": "2026-05-05",
+   "document_type": "operator report",
+   "document_title": "ERCOT Large Load Batch Study Update, letter and presentation to the Public Utility Commission of Texas (Project No. 59142, item 32)",
+   "page": "18",
+   "source_url": "https://interchange.puc.texas.gov/Documents/59142_32_1638268.PDF",
+   "public_basis": "public regulatory filing",
+   "regulator": "Public Utility Commission of Texas",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:4310aaae6191cb40",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "ercot",
+   "parties": "ERCOT",
+   "entity_type": "grid operator",
+   "stage_class": "2 study or engineering",
+   "wait_basis": "expected",
+   "duration_as_stated": "16 weeks",
+   "event_date": "2026-05-05",
+   "document_type": "operator report",
+   "document_title": "ERCOT Large Load Batch Study Update, letter and presentation to the Public Utility Commission of Texas (Project No. 59142, item 32)",
+   "page": "18",
+   "source_url": "https://interchange.puc.texas.gov/Documents/59142_32_1638268.PDF",
+   "public_basis": "public regulatory filing",
+   "regulator": "Public Utility Commission of Texas",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:ab689a3ab7778df7",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "ercot",
+   "parties": "ERCOT",
+   "entity_type": "grid operator",
+   "stage_class": "2 study or engineering",
+   "wait_basis": "expected",
+   "duration_as_stated": "14 weeks",
+   "event_date": "2026-05-05",
+   "document_type": "operator report",
+   "document_title": "ERCOT Large Load Batch Study Update, letter and presentation to the Public Utility Commission of Texas (Project No. 59142, item 32)",
+   "page": "18",
+   "source_url": "https://interchange.puc.texas.gov/Documents/59142_32_1638268.PDF",
+   "public_basis": "public regulatory filing",
+   "regulator": "Public Utility Commission of Texas",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:e184f6adca3467e1",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "ercot",
+   "parties": "ERCOT",
+   "entity_type": "grid operator",
+   "stage_class": "2 study or engineering",
+   "wait_basis": "expected",
+   "duration_as_stated": "13 weeks",
+   "event_date": "2026-05-05",
+   "document_type": "operator report",
+   "document_title": "ERCOT Large Load Batch Study Update, letter and presentation to the Public Utility Commission of Texas (Project No. 59142, item 32)",
+   "page": "18",
+   "source_url": "https://interchange.puc.texas.gov/Documents/59142_32_1638268.PDF",
+   "public_basis": "public regulatory filing",
+   "regulator": "Public Utility Commission of Texas",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:e9190b924f10f24f",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "ercot",
+   "parties": "ERCOT",
+   "entity_type": "grid operator",
+   "stage_class": "2 study or engineering",
+   "wait_basis": "expected",
+   "duration_as_stated": "several months",
+   "event_date": "2026-08-10",
+   "document_type": "commission filing",
+   "document_title": "ERCOT's Requests for Good Cause Exceptions Relating to Batch Zero Deadlines and Status Update on Additional Matters Including the Long-Term Load Forecast (Public Utility Commission of Texas, Project No. 59142, item 42)",
+   "page": "2",
+   "source_url": "https://interchange.puc.texas.gov/Documents/59142_42_1672561.PDF",
+   "public_basis": "public regulatory filing",
+   "regulator": "Public Utility Commission of Texas",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:5361406504f95899",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "ercot",
+   "parties": "Public Utility Commission of Texas",
+   "entity_type": "regulator",
+   "stage_class": "2 study or engineering",
+   "wait_basis": "expected",
+   "duration_as_stated": "60 days",
+   "event_date": "2026-09-18",
+   "document_type": "commission filing",
+   "document_title": "Project 58481, Order Adopting New 16 TAC 25.194 (large load interconnection standards), item 218",
+   "page": "31",
+   "source_url": "https://interchange.puc.texas.gov/Documents/58481_218_1684654.PDF",
+   "public_basis": "public regulatory filing",
+   "regulator": "Public Utility Commission of Texas",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:dd1d82b419b064d1",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "ercot",
+   "parties": "ERCOT",
+   "entity_type": "grid operator",
+   "stage_class": "2 study or engineering",
+   "wait_basis": "general statement",
+   "duration_as_stated": "a few days to many weeks",
+   "event_date": "2025-12-15",
+   "document_type": "operator report",
+   "document_title": "ERCOT, Questions and Answers About the Large Load Interconnection Process (Rev. 12.15.25)",
+   "page": "5",
+   "source_url": "https://www.ercot.com/files/docs/2025/12/24/Large-Load-Interconnection-Process-Q-A.pdf",
+   "public_basis": "publisher's terms read in session 205",
+   "regulator": "",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:6e8b9ded235f4dc7",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "ercot",
+   "parties": "ERCOT",
+   "entity_type": "grid operator",
+   "stage_class": "5 under construction or energized",
+   "wait_basis": "measured",
+   "duration_as_stated": "approximately 220 days",
+   "event_date": "2025-05-01",
+   "document_type": "commission filing",
+   "document_title": "ERCOT, Update on ERCOT's Adjusted Load Forecast and Request for Good Cause Exception for 2025 Regional Transmission Plan (Public Utility Commission of Texas, Project No. 55999, item 121)",
+   "page": "8",
+   "source_url": "https://interchange.puc.texas.gov/Documents/55999_121_1495046.PDF",
+   "public_basis": "public regulatory filing",
+   "regulator": "Public Utility Commission of Texas",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:3049fc550b354487",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "ercot",
+   "parties": "Oncor Electric Delivery",
+   "entity_type": "utility",
+   "stage_class": "5 under construction or energized",
+   "wait_basis": "measured",
+   "duration_as_stated": "825 days",
+   "event_date": "2025-08-25",
+   "document_type": "commission filing",
+   "document_title": "Response of Oncor Electric Delivery Company LLC to Google LLC's First Request for Information, PUC Docket No. 58306 (Oncor's rate case), item 210, first file (questions 1-01 to 1-12)",
+   "page": "64",
+   "source_url": "https://interchange.puc.texas.gov/Documents/58306_210_1533872.PDF",
+   "public_basis": "public regulatory filing",
+   "regulator": "Public Utility Commission of Texas",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:4cfdf877107bcc76",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  },
+  {
+   "grid": "ercot",
+   "parties": "Oncor Electric Delivery",
+   "entity_type": "utility",
+   "stage_class": "5 under construction or energized",
+   "wait_basis": "measured",
+   "duration_as_stated": "687 days",
+   "event_date": "2025-08-25",
+   "document_type": "commission filing",
+   "document_title": "Response of Oncor Electric Delivery Company LLC to Google LLC's First Request for Information, PUC Docket No. 58306 (Oncor's rate case), item 210, first file (questions 1-01 to 1-12)",
+   "page": "64",
+   "source_url": "https://interchange.puc.texas.gov/Documents/58306_210_1533872.PDF",
+   "public_basis": "public regulatory filing",
+   "regulator": "Public Utility Commission of Texas",
+   "state": "TX",
+   "source_flag": "",
+   "wait_counted": "yes",
+   "load_scope": "large loads (or every load at transmission voltage: the notes say which)",
+   "event_id": "llpub:f25dd7d5d74161f7",
+   "table": "large_load_public",
+   "read": "2026-10-13T19:18:20Z"
+  }
+ ],
+ "rows_count": 12,
+ "csv_name": "erw_2026_research_large_load_waits_stated.csv",
+ "csv_text": "# Energy Research Warehouse (ERW): Research, THE WAITS FOR A GRID CONNECTION THAT PUBLIC DOCUMENTS STATE FOR A LARGE LOAD\n# The question as typed: What waits for a grid connection do public filings state for large loads in ERCOT?\n# Computed 2026-12-14T23:00:19Z by warehouse/analysis/research/q_large_load_waits_stated.py; method /data/methods/research_typed_questions on the ERW site\n# Table large_load_public: publisher ERCOT; Oncor Electric Delivery; Public Utility Commission of Texas; Texas-New Mexico Power (each row's own document, at its link; only the rows of ERCOT's grid are read); license public; read 2026-10-13\n# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).\ngrid,parties,entity_type,stage_class,wait_basis,duration_as_stated,event_date,document_type,document_title,page,source_url,public_basis,regulator,state,source_flag,wait_counted,load_scope,event_id,table,read\nercot,Texas-New Mexico Power,utility,1 request or inquiry,\"what happened, no duration written\",years,2026-01-20,commission filing,\"Comments of Texas-New Mexico Power Company, Public Utility Commission of Texas Project No. 58481 (large load interconnection standards), item 105\",4,https://interchange.puc.texas.gov/Documents/58481_105_1576006.PDF,public regulatory filing,Public Utility Commission of Texas,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:bec0fc2e03950160,large_load_public,2026-10-13T19:18:20Z\nercot,ERCOT,grid operator,2 study or engineering,expected,ten Business Days,2025-12-15,operator report,\"ERCOT, Questions and Answers About the Large Load Interconnection Process (Rev. 12.15.25)\",9,https://www.ercot.com/files/docs/2025/12/24/Large-Load-Interconnection-Process-Q-A.pdf,publisher's terms read in session 205,,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:cd31414c319bbc17,large_load_public,2026-10-13T19:18:20Z\nercot,ERCOT,grid operator,2 study or engineering,expected,15 weeks,2026-05-05,operator report,\"ERCOT Large Load Batch Study Update, letter and presentation to the Public Utility Commission of Texas (Project No. 59142, item 32)\",18,https://interchange.puc.texas.gov/Documents/59142_32_1638268.PDF,public regulatory filing,Public Utility Commission of Texas,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:4310aaae6191cb40,large_load_public,2026-10-13T19:18:20Z\nercot,ERCOT,grid operator,2 study or engineering,expected,16 weeks,2026-05-05,operator report,\"ERCOT Large Load Batch Study Update, letter and presentation to the Public Utility Commission of Texas (Project No. 59142, item 32)\",18,https://interchange.puc.texas.gov/Documents/59142_32_1638268.PDF,public regulatory filing,Public Utility Commission of Texas,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:ab689a3ab7778df7,large_load_public,2026-10-13T19:18:20Z\nercot,ERCOT,grid operator,2 study or engineering,expected,14 weeks,2026-05-05,operator report,\"ERCOT Large Load Batch Study Update, letter and presentation to the Public Utility Commission of Texas (Project No. 59142, item 32)\",18,https://interchange.puc.texas.gov/Documents/59142_32_1638268.PDF,public regulatory filing,Public Utility Commission of Texas,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:e184f6adca3467e1,large_load_public,2026-10-13T19:18:20Z\nercot,ERCOT,grid operator,2 study or engineering,expected,13 weeks,2026-05-05,operator report,\"ERCOT Large Load Batch Study Update, letter and presentation to the Public Utility Commission of Texas (Project No. 59142, item 32)\",18,https://interchange.puc.texas.gov/Documents/59142_32_1638268.PDF,public regulatory filing,Public Utility Commission of Texas,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:e9190b924f10f24f,large_load_public,2026-10-13T19:18:20Z\nercot,ERCOT,grid operator,2 study or engineering,expected,several months,2026-08-10,commission filing,\"ERCOT's Requests for Good Cause Exceptions Relating to Batch Zero Deadlines and Status Update on Additional Matters Including the Long-Term Load Forecast (Public Utility Commission of Texas, Project No. 59142, item 42)\",2,https://interchange.puc.texas.gov/Documents/59142_42_1672561.PDF,public regulatory filing,Public Utility Commission of Texas,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:5361406504f95899,large_load_public,2026-10-13T19:18:20Z\nercot,Public Utility Commission of Texas,regulator,2 study or engineering,expected,60 days,2026-09-18,commission filing,\"Project 58481, Order Adopting New 16 TAC 25.194 (large load interconnection standards), item 218\",31,https://interchange.puc.texas.gov/Documents/58481_218_1684654.PDF,public regulatory filing,Public Utility Commission of Texas,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:dd1d82b419b064d1,large_load_public,2026-10-13T19:18:20Z\nercot,ERCOT,grid operator,2 study or engineering,general statement,a few days to many weeks,2025-12-15,operator report,\"ERCOT, Questions and Answers About the Large Load Interconnection Process (Rev. 12.15.25)\",5,https://www.ercot.com/files/docs/2025/12/24/Large-Load-Interconnection-Process-Q-A.pdf,publisher's terms read in session 205,,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:6e8b9ded235f4dc7,large_load_public,2026-10-13T19:18:20Z\nercot,ERCOT,grid operator,5 under construction or energized,measured,approximately 220 days,2025-05-01,commission filing,\"ERCOT, Update on ERCOT's Adjusted Load Forecast and Request for Good Cause Exception for 2025 Regional Transmission Plan (Public Utility Commission of Texas, Project No. 55999, item 121)\",8,https://interchange.puc.texas.gov/Documents/55999_121_1495046.PDF,public regulatory filing,Public Utility Commission of Texas,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:3049fc550b354487,large_load_public,2026-10-13T19:18:20Z\nercot,Oncor Electric Delivery,utility,5 under construction or energized,measured,825 days,2025-08-25,commission filing,\"Response of Oncor Electric Delivery Company LLC to Google LLC's First Request for Information, PUC Docket No. 58306 (Oncor's rate case), item 210, first file (questions 1-01 to 1-12)\",64,https://interchange.puc.texas.gov/Documents/58306_210_1533872.PDF,public regulatory filing,Public Utility Commission of Texas,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:4cfdf877107bcc76,large_load_public,2026-10-13T19:18:20Z\nercot,Oncor Electric Delivery,utility,5 under construction or energized,measured,687 days,2025-08-25,commission filing,\"Response of Oncor Electric Delivery Company LLC to Google LLC's First Request for Information, PUC Docket No. 58306 (Oncor's rate case), item 210, first file (questions 1-01 to 1-12)\",64,https://interchange.puc.texas.gov/Documents/58306_210_1533872.PDF,public regulatory filing,Public Utility Commission of Texas,TX,,yes,large loads (or every load at transmission voltage: the notes say which),llpub:f25dd7d5d74161f7,large_load_public,2026-10-13T19:18:20Z\n",
+ "downloads": {
+  "csv": "erw_2026_research_large_load_waits_stated.csv",
+  "python": "large_load_waits_stated.py",
+  "stata": "large_load_waits_stated.do"
+ },
+ "python_file": "\"\"\"Reproduces the card's numbers from its CSV (ERW Research, large_load_waits_stated). Python 3, pandas.\n\nEach row is one statement of a wait, as a public document writes it (duration_as_stated), with who stated it, the\ndocument's date, its title, page and link. The numbers are counts only: no duration is added, averaged or ranked.\n\"\"\"\nimport sys\nimport pandas as pd\n\npath = sys.argv[1] if len(sys.argv) > 1 else \"erw_2026_research_large_load_waits_stated.csv\"\nskip = sum(1 for line in open(path, encoding=\"utf-8\") if line.startswith(\"#\"))\nd = pd.read_csv(path, skiprows=skip, keep_default_na=False, dtype=str)\nknown = {\"measured\": \"measured\", \"expected\": \"expected\", \"general statement\": \"general_statement\",\n         \"what happened, no duration written\": \"no_duration_written\"}\nprint(\"statements=%d\" % len(d))\nfor value, key in known.items():\n    print(\"%s=%d\" % (key, (d[\"wait_basis\"] == value).sum()))\nother = int((~d[\"wait_basis\"].isin(list(known))).sum())\nif other:\n    print(\"other_basis=%d\" % other)\nprint(\"documents=%d\" % d[\"source_url\"].nunique())\nprint(\"entities=%d\" % d[\"parties\"].nunique())\ndays = sorted(x for x in d[\"event_date\"] if x.strip())\nprint(\"oldest_document=%s\" % (days[0] if days else \"\"))\nprint(\"newest_document=%s\" % (days[-1] if days else \"\"))\n",
+ "do_file": "* ERW Research, large_load_waits_stated: reproduces the card's counts from its CSV\n\n* Counts only: the statements are not added, averaged or ranked\n\nclear all\n\nimport delimited \"erw_2026_research_large_load_waits_stated.csv\", varnames(6) rowrange(7) stringcols(_all) bindquote(strict) clear\n\ndestring page, replace force\n\ndisplay \"statements=\" _N\n\ncount if wait_basis == \"measured\"\n\ndisplay \"measured=\" r(N)\n\ncount if wait_basis == \"expected\"\n\ndisplay \"expected=\" r(N)\n\ncount if wait_basis == \"general statement\"\n\ndisplay \"general_statement=\" r(N)\n\ncount if wait_basis == \"what happened, no duration written\"\n\ndisplay \"no_duration_written=\" r(N)\n\negen long document = group(source_url)\n\nquietly summarize document\n\ndisplay \"documents=\" r(max)\n\negen long entity = group(parties)\n\nquietly summarize entity\n\ndisplay \"entities=\" r(max)\n\ngen double day = date(event_date, \"YMD\")\n\nquietly summarize day\n\ndisplay \"oldest_document=\" %tdCCYY-NN-DD r(min)\n\ndisplay \"newest_document=\" %tdCCYY-NN-DD r(max)\n\nlist stage_class wait_basis duration_as_stated parties event_date, noobs\n",
+ "reproduced": {
+  "python": [
+   {
+    "key": "statements",
+    "card": 12,
+    "file": "12",
+    "matched": true
+   },
+   {
+    "key": "measured",
+    "card": 3,
+    "file": "3",
+    "matched": true
+   },
+   {
+    "key": "expected",
+    "card": 7,
+    "file": "7",
+    "matched": true
+   },
+   {
+    "key": "general_statement",
+    "card": 1,
+    "file": "1",
+    "matched": true
+   },
+   {
+    "key": "no_duration_written",
+    "card": 1,
+    "file": "1",
+    "matched": true
+   },
+   {
+    "key": "documents",
+    "card": 7,
+    "file": "7",
+    "matched": true
+   },
+   {
+    "key": "entities",
+    "card": 4,
+    "file": "4",
+    "matched": true
+   },
+   {
+    "key": "oldest_document",
+    "card": "2025-05-01",
+    "file": "2025-05-01",
+    "matched": true
+   },
+   {
+    "key": "newest_document",
+    "card": "2026-09-18",
+    "file": "2026-09-18",
+    "matched": true
+   }
+  ],
+  "python_all_matched": true,
+  "stata": "not run here (no Stata on this machine)"
+ }
+}

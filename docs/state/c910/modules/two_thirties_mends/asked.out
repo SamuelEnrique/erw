@@ -1,0 +1,35 @@
+====================================================================================================
+fa08 | How much wind did the Southwest Power Pool curtail between midnight and 6 a.m. in 2025?
+log: research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail) || research: curtailment_hours_price_co2 not answered (the question names the Southwest Power Pool, whose curtailment table (spp_curtailment_daily) is daily, by balancing authority area: it holds no hour to set beside an hourly price or CO2 rate; this answer reads CAISO's hours, and the Southwest Power Pool's curtailed MWh by year or month are the yearly curtailment answer's ("How much wind and solar did the Southwest Power Pool curtail in 2025, in MWh?"))
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names the Southwest Power Pool, whose curtailment table (spp_curtailment_daily) is daily, by balancing authority area: it holds no hour to set beside an hourly price or CO2 rate; this answer reads CAISO's hours, and the Southwest Power Pool's curtailed MWh by year or month are the yearly curtailment answer's ("How much wind and solar did the Southwest Power Pool curtail in 2025, in MWh?").
+seconds: 0.1
+====================================================================================================
+fb04 | What was the median wait from interconnection request to operation for battery projects in California that began operating in 2024?
+log: research: interconnection_time picked (its words: interconnect, how long) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: interconnection_time | answers: How long did battery projects that reached operation in 2024 in CAISO take from interconnection request to operation? (the year named)
+sentence: The 5 battery projects that reached commercial operation in 2024 in CAISO took a median 95.7 months (8.0 years) from interconnection request to operation; half took between 86.8 and 100.5 months
+why: Berkeley Lab's Queued Up data file (2026 edition, through 2025), the projects in its region CAISO that reached operation in 2024 (the year named), fuel Battery: the months from request to operation of each, their median and quartiles, not weighted by MW (725 MW in all). Projects that withdrew or still wait are not counted, so this is the time the finished projects took, not the wait of a request made today. Not counted: 8 more projects that reached operation in 2024 in CAISO and name battery beside another technology (Solar+Battery 8); the figure is of Berkeley Lab's fuel Battery alone.
+numbers: {"projects": 5, "median_months": 95.7, "p25_months": 86.8, "p75_months": 100.5, "mw": 725.33}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "interconnection_durations", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 0.7
+====================================================================================================
+c1 | How much solar did CAISO curtail between 10 a.m. and 2 p.m. in 2025?
+log: research: curtailment_hours_price_co2 picked (its words: curtail, caiso, hour, price, curtail) || research: curtailment_hours_price_co2 not answered (the question names an hour of the day (10 a.m.); this answer gives the 24 hours of the day in its file and leads with the hours that hold the most curtailed MWh, and does not answer for one named hour)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names an hour of the day (10 a.m.); this answer gives the 24 hours of the day in its file and leads with the hours that hold the most curtailed MWh, and does not answer for one named hour.
+seconds: 0.0
+====================================================================================================
+ga04 | In which month of 2025 did CAISO curtail the most wind and solar, and in which the least?
+log: research: curtailment_year picked (its words: curtail, caiso, how much) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_year | answers: How much solar and wind did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+sentence: In each month of 2025, CAISO curtailed solar and wind: from 27,190 MWh in 2025-11 to 919,020 MWh in 2025-03, 3,765,628 MWh over the year
+why: The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled. By month, MWh: 2025-01 130,267; 2025-02 502,516; 2025-03 919,020; 2025-04 738,185; 2025-05 451,683; 2025-06 255,879; 2025-07 145,458; 2025-08 130,107; 2025-09 179,634; 2025-10 256,403; 2025-11 27,190; 2025-12 29,286.
+numbers: {"mwh": 3765627.878, "months": 12, "mwh_year_before": 3423376.593, "solar_mwh": 3482322.883, "wind_mwh": 283304.995, "change_pct": 9.997477, "top_month": "2025-03", "top_month_mwh": 919019.539, "low_month": "2025-11", "low_month_mwh": 27190.414}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_curtailment_monthly", "publisher": "CAISO; ERCOT; SPP", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
+====================================================================================================
+b1 | What would a battery have paid to charge only in the hours CAISO curtailed solar in 2025?
+log: research: not answered (none: [])
+REFUSED: The warehouse holds no table that answers this question as it is asked.
+seconds: 0.0

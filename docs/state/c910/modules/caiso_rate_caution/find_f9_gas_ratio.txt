@@ -1,0 +1,364 @@
+Find C910-F9, second count (chain 910, session 23051, 15 December 2026, 00:35 to 00:45 UTC, the old laptop; the tests at 00:45).
+What was asked of the rows: is the change of 16 December 2025 in CAISO's hourly CO2 rate (carbon_intensity_hourly, eia930:CISO) in
+EIA's own numbers, and which side of it agrees with another publisher's rows?
+
+Tables read, as held on this laptop (the folder the Research answers read), with the csv module only, nothing fetched:
+  eia930_all_emissions       eia930:CISO  co2_emissions_natural_gas (tCO2 in the hour; EIA's workbook CISO.xlsx; every row of the
+                             two days around the change carries the same source and retrieved_at 2026-09-29T18:19:52Z)
+  caiso_fuel_supply          caiso:ISO    natural_gas_mw, solar_mw (hourly; from June 2025)
+  caiso_fuel_supply_history  caiso:ISO    the same variables (June 2018 to June 2025; no hour is in both tables)
+  eia930_all_generation      eia930:CISO  net_generation_natural_gas_mw (held only from 26 August to 4 November 2026)
+
+What the counts below show, each from its own section:
+  1. By day, EIA's gas CO2 over CAISO's own gas MWh is at or below 0.43 tCO2 per MWh on 1,948 of the 1,955 days from 2 July 2018 to
+     11 December 2023, above 0.43 on 722 of the 723 days from 12 December 2023 to 15 December 2025, and at or below 0.43 on all 307
+     days from 17 December 2025 to 2 November 2026 (section A).
+  2. By whole month: 0.4031 to 0.4241 before (65 months), 0.4600 to 0.8169 between (23 months, the highest April 2025), 0.4040 to
+     0.4129 after (11 months) (sections A and B).
+  3. The excess is in the daylight hours: 15 April 2025 at 19:00 UTC, EIA's gas CO2 3,341.7 t beside CAISO's gas 1,617.7 MW, 2.07
+     tCO2 per MWh; at 02:00 UTC the same day 0.44. On 15 December 2025 at 20:00 UTC 1.10; on 16 December at 20:00 UTC 0.40 (section C).
+  4. The change is at the hour the table's header gives for the join: 0.4680 at 07:00 UTC on 16 December 2025, 0.4028 at 08:00 UTC
+     (section C).
+  5. It began on 12 December 2023 (10 December is high too, 11 December is not) (section D).
+  6. Where EIA's own gas generation is held, it equals CAISO's: 0.9994 to 1.0143 by month, August to November 2026, and EIA's gas
+     CO2 over EIA's own gas MWh is 0.4051 to 0.4071 (section E).
+
+What is NOT shown: why. EIA's method (the emissions table's header) is generation by fuel times a factor, so a ratio that moves with
+the hour would mean EIA's gas generation for California was not CAISO's in those hours; EIA's gas generation for December 2023 to
+December 2025 is not on this laptop, so that was not counted. Nothing was read at EIA or at CAISO. Which rows are right is for the
+table's maker; the count says only which rows stand apart from CAISO's own.
+
+What follows for the answers: every CAISO figure at the average rate for hours between 12 December 2023 and 15 December 2025 (the
+year 2025 among them) rests on rows that stand apart. carbon_intensity_hourly's intensity_demand is EIA's CO2 consumed over EIA's
+demand (warehouse/derived/carbon_intensity.py), and gas is the largest part of the CO2 generated (15 December 2025, 20:00 UTC: gas
+5,740.5 t of 5,842.1 t generated).
+
+== A. The lowest and highest by span (runs/c910/ci_gas_ranges.py on B's and on the day-by-day output) ==
+by month, before: months 65 | 2023-08 to 2023-11 | lowest 0.4031 (2023-08) | highest 0.4241 (2019-10) | fewest hours in a month 528
+by month, between: months 23 | 2024-01 to 2025-11 | lowest 0.4600 (2024-01) | highest 0.8169 (2025-04) | fewest hours in a month 640
+by month, after: months 11 | 2026-01 to 2026-11 | lowest 0.4040 (2026-01) | highest 0.4129 (2026-11) | fewest hours in a month 16
+left out of the months: [('2023-12', 744, 0.4375), ('2025-12', 744, 0.4926)]
+the day of the change: 2025-12-16: hours 24 | tCO2 per MWh 0.4281 | lowest 17Z 0.397 | highest 00Z 0.488
+by day, before: days 1955 | 2018-07-02 to 2023-12-11 | lowest 0.3850 (2021-08-05) | highest 1.8352 (2019-10-01) | at or below 0.43: 1948 | above 0.43: 7
+   the days on the other side of 0.43 (7): 2018-07-05, 2018-11-05, 2019-03-10, 2019-05-28, 2019-06-10, 2019-10-01, 2023-12-10
+by day, between: days 723 | 2023-12-12 to 2025-12-15 | lowest 0.4268 (2024-01-11) | highest 1.7189 (2025-05-26) | at or below 0.43: 1 | above 0.43: 722
+   the days on the other side of 0.43 (1): 2024-01-11
+by day, after: days 307 | 2025-12-17 to 2026-11-02 | lowest 0.4013 (2026-03-21) | highest 0.4129 (2026-11-02) | at or below 0.43: 307 | above 0.43: 0
+   the days on the other side of 0.43 (0): 
+
+== B. By month, every month held (runs/c910/ci_gas_ratio.py <tables> 2018-01 2026-11) ==
+hours of CAISO's supply: caiso_fuel_supply 12384 | caiso_fuel_supply_history 60216 | in both 0
+EIA variables: co2_emissions_coal, co2_emissions_consumed, co2_emissions_exported, co2_emissions_generated, co2_emissions_imported, co2_emissions_natural_gas, co2_emissions_oil, co2_emissions_other
+CAISO variables: batteries_mw, biogas_mw, biomass_mw, coal_mw, geothermal_mw, imports_mw, large_hydro_mw, natural_gas_mw, nuclear_mw, other_mw, small_hydro_mw, solar_mw, wind_mw
+month | hours with both | EIA gas tCO2 | CAISO gas MWh | tCO2 per MWh
+2018-07                          |  696 |    3,551,686 |    8,461,360 | 0.4198
+2018-08                          |  744 |    3,465,804 |    8,288,758 | 0.4181
+2018-09                          |  696 |    2,538,687 |    6,060,499 | 0.4189
+2018-10                          |  744 |    2,914,311 |    6,928,848 | 0.4206
+2018-11                          |  647 |    2,478,289 |    5,885,619 | 0.4211
+2018-12                          |  720 |    2,548,988 |    6,061,230 | 0.4205
+2019-01                          |  720 |    2,357,458 |    5,684,978 | 0.4147
+2019-02                          |  600 |    2,133,045 |    5,136,272 | 0.4153
+2019-03                          |  673 |    1,731,804 |    4,175,325 | 0.4148
+2019-04                          |  720 |    1,152,082 |    2,780,296 | 0.4144
+2019-05                          |  720 |      983,271 |    2,366,600 | 0.4155
+2019-06                          |  696 |    1,355,565 |    3,259,324 | 0.4159
+2019-07                          |  696 |    2,388,407 |    5,764,957 | 0.4143
+2019-08                          |  696 |    2,779,121 |    6,718,701 | 0.4136
+2019-09                          |  624 |    2,268,352 |    5,470,356 | 0.4147
+2019-10                          |  744 |    2,780,406 |    6,556,724 | 0.4241
+2019-11                          |  671 |    2,700,246 |    6,497,888 | 0.4156
+2019-12                          |  696 |    2,780,794 |    6,694,094 | 0.4154
+2020-01                          |  744 |    2,293,598 |    5,589,414 | 0.4103
+2020-02                          |  648 |    1,843,501 |    4,478,027 | 0.4117
+2020-03                          |  697 |    2,170,610 |    5,274,546 | 0.4115
+2020-04                          |  720 |    1,540,174 |    3,744,125 | 0.4114
+2020-05                          |  744 |    1,361,050 |    3,309,912 | 0.4112
+2020-06                          |  720 |    1,965,094 |    4,767,170 | 0.4122
+2020-07                          |  744 |    2,865,591 |    6,949,709 | 0.4123
+2020-08                          |  720 |    3,766,188 |    9,131,889 | 0.4124
+2020-09                          |  696 |    3,072,476 |    7,439,346 | 0.4130
+2020-10                          |  720 |    3,345,791 |    8,123,245 | 0.4119
+2020-11                          |  695 |    2,534,322 |    6,125,620 | 0.4137
+2020-12                          |  720 |    2,784,858 |    6,738,209 | 0.4133
+2021-01                          |  744 |    2,291,193 |    5,653,439 | 0.4053
+2021-02                          |  672 |    2,092,630 |    5,174,464 | 0.4044
+2021-03                          |  721 |    2,170,529 |    5,337,274 | 0.4067
+2021-04                          |  720 |    2,030,064 |    5,009,809 | 0.4052
+2021-05                          |  720 |    1,845,654 |    4,541,623 | 0.4064
+2021-06                          |  696 |    2,659,129 |    6,579,192 | 0.4042
+2021-07                          |  744 |    4,047,489 |    9,993,868 | 0.4050
+2021-08                          |  528 |    2,464,113 |    6,085,997 | 0.4049
+2021-09                          |  720 |    3,005,832 |    7,402,902 | 0.4060
+2021-10                          |  744 |    2,945,049 |    7,257,624 | 0.4058
+2021-11                          |  695 |    2,452,881 |    6,046,024 | 0.4057
+2021-12                          |  744 |    2,672,419 |    6,577,412 | 0.4063
+2022-01                          |  720 |    2,150,766 |    5,316,540 | 0.4045
+2022-02                          |  672 |    1,738,374 |    4,285,127 | 0.4057
+2022-03                          |  649 |    1,619,581 |    3,963,630 | 0.4086
+2022-04                          |  720 |    1,916,463 |    4,711,271 | 0.4068
+2022-05                          |  617 |    1,400,076 |    3,438,449 | 0.4072
+2022-06                          |  696 |    2,452,286 |    6,062,687 | 0.4045
+2022-07                          |  744 |    3,381,846 |    8,379,481 | 0.4036
+2022-08                          |  744 |    4,114,748 |   10,183,527 | 0.4041
+2022-09                          |  720 |    3,896,152 |    9,622,028 | 0.4049
+2022-10                          |  744 |    3,451,778 |    8,527,218 | 0.4048
+2022-11                          |  695 |    3,057,427 |    7,556,053 | 0.4046
+2022-12                          |  744 |    3,571,370 |    8,837,667 | 0.4041
+2023-01                          |  744 |    3,119,004 |    7,699,904 | 0.4051
+2023-02                          |  672 |    2,705,672 |    6,675,014 | 0.4053
+2023-03                          |  721 |    2,585,145 |    6,368,399 | 0.4059
+2023-04                          |  720 |    2,187,346 |    5,395,618 | 0.4054
+2023-05                          |  744 |    1,455,134 |    3,600,022 | 0.4042
+2023-06                          |  720 |    1,890,229 |    4,680,913 | 0.4038
+2023-07                          |  744 |    4,093,587 |   10,144,976 | 0.4035
+2023-08                          |  744 |    4,064,832 |   10,084,388 | 0.4031
+2023-09                          |  720 |    2,883,200 |    7,140,552 | 0.4038
+2023-10                          |  720 |    3,511,669 |    8,676,693 | 0.4047
+2023-11                          |  623 |    2,828,756 |    6,997,003 | 0.4043
+2023-12                          |  744 |    3,621,295 |    8,277,394 | 0.4375
+2024-01                          |  720 |    3,590,625 |    7,806,357 | 0.4600
+2024-02                          |  696 |    2,576,966 |    5,166,335 | 0.4988
+2024-03                          |  721 |    1,918,472 |    3,288,772 | 0.5833
+2024-04                          |  720 |    1,811,763 |    2,691,491 | 0.6731
+2024-05                          |  696 |    1,643,600 |    2,227,939 | 0.7377
+2024-06                          |  672 |    2,138,502 |    3,504,878 | 0.6102
+2024-07                          |  744 |    4,238,119 |    8,675,776 | 0.4885
+2024-08                          |  720 |    3,566,749 |    7,025,140 | 0.5077
+2024-09                          |  696 |    3,189,128 |    6,040,293 | 0.5280
+2024-10                          |  720 |    3,390,104 |    6,740,377 | 0.5030
+2024-11                          |  640 |    2,509,138 |    4,749,981 | 0.5282
+2024-12                          |  744 |    2,979,688 |    5,746,910 | 0.5185
+2025-01                          |  744 |    2,843,067 |    5,406,014 | 0.5259
+2025-02                          |  672 |    2,267,550 |    3,988,474 | 0.5685
+2025-03                          |  665 |    1,675,807 |    2,371,823 | 0.7065
+2025-04                          |  720 |    1,903,880 |    2,330,610 | 0.8169
+2025-05                          |  744 |    2,165,394 |    2,862,608 | 0.7564
+2025-06                          |  720 |    2,384,020 |    3,447,916 | 0.6914
+2025-07                          |  744 |    2,953,317 |    4,794,688 | 0.6160
+2025-08                          |  744 |    3,897,334 |    7,205,273 | 0.5409
+2025-09                          |  720 |    3,510,578 |    6,489,862 | 0.5409
+2025-10                          |  720 |    2,922,652 |    5,016,895 | 0.5826
+2025-11                          |  664 |    2,765,088 |    5,117,201 | 0.5404
+2025-12                          |  744 |    2,136,754 |    4,337,375 | 0.4926
+2025-12 before the join hour     |  368 |    1,452,437 |    2,647,446 | 0.5486
+2025-12 from the join hour       |  376 |      684,317 |    1,689,929 | 0.4049
+2026-01                          |  696 |    1,233,668 |    3,053,474 | 0.4040
+2026-02                          |  600 |    1,031,792 |    2,546,819 | 0.4051
+2026-03                          |  665 |      940,974 |    2,324,573 | 0.4048
+2026-04                          |  696 |      647,558 |    1,597,674 | 0.4053
+2026-05                          |  744 |      569,267 |    1,405,339 | 0.4051
+2026-06                          |  720 |      682,555 |    1,681,843 | 0.4058
+2026-07                          |  744 |    2,440,384 |    6,028,464 | 0.4048
+2026-08                          |  672 |    3,120,271 |    7,708,012 | 0.4048
+2026-09                          |  696 |    1,966,623 |    4,854,496 | 0.4051
+2026-10                          |  672 |    2,884,333 |    7,100,780 | 0.4062
+2026-11                          |   16 |       43,881 |      106,273 | 0.4129
+
+== C. Hour by hour: 15 April 2025, 15 and 16 December 2025 (the same run) ==
+2025-04-15T00:00 | EIA gas tCO2   3194.7 | CAISO gas MW   4392.1 | CAISO solar MW  11383.1 | tCO2 per MWh 0.7274
+2025-04-15T01:00 | EIA gas tCO2   3109.4 | CAISO gas MW   6029.8 | CAISO solar MW   4689.2 | tCO2 per MWh 0.5157
+2025-04-15T02:00 | EIA gas tCO2   3176.3 | CAISO gas MW   7237.3 | CAISO solar MW    172.1 | tCO2 per MWh 0.4389
+2025-04-15T03:00 | EIA gas tCO2   3501.6 | CAISO gas MW   7474.2 | CAISO solar MW    -76.3 | tCO2 per MWh 0.4685
+2025-04-15T04:00 | EIA gas tCO2   3475.6 | CAISO gas MW   7819.4 | CAISO solar MW    -71.4 | tCO2 per MWh 0.4445
+2025-04-15T05:00 | EIA gas tCO2   3649.9 | CAISO gas MW   7743.6 | CAISO solar MW    -69.2 | tCO2 per MWh 0.4713
+2025-04-15T06:00 | EIA gas tCO2   3574.5 | CAISO gas MW   7789.3 | CAISO solar MW    -70.8 | tCO2 per MWh 0.4589
+2025-04-15T07:00 | EIA gas tCO2   3707.0 | CAISO gas MW   7595.2 | CAISO solar MW    -70.9 | tCO2 per MWh 0.4881
+2025-04-15T08:00 | EIA gas tCO2   3479.3 | CAISO gas MW   7284.8 | CAISO solar MW    -72.8 | tCO2 per MWh 0.4776
+2025-04-15T09:00 | EIA gas tCO2   3283.5 | CAISO gas MW   6759.6 | CAISO solar MW    -72.8 | tCO2 per MWh 0.4857
+2025-04-15T10:00 | EIA gas tCO2   3189.8 | CAISO gas MW   6359.4 | CAISO solar MW    -73.0 | tCO2 per MWh 0.5016
+2025-04-15T11:00 | EIA gas tCO2   2987.8 | CAISO gas MW   6598.8 | CAISO solar MW    -73.3 | tCO2 per MWh 0.4528
+2025-04-15T12:00 | EIA gas tCO2   3013.7 | CAISO gas MW   6592.4 | CAISO solar MW    -73.7 | tCO2 per MWh 0.4572
+2025-04-15T13:00 | EIA gas tCO2   3074.4 | CAISO gas MW   6496.9 | CAISO solar MW    600.2 | tCO2 per MWh 0.4732
+2025-04-15T14:00 | EIA gas tCO2   2971.8 | CAISO gas MW   5305.4 | CAISO solar MW   7848.0 | tCO2 per MWh 0.5602
+2025-04-15T15:00 | EIA gas tCO2   2979.9 | CAISO gas MW   3646.8 | CAISO solar MW  16462.8 | tCO2 per MWh 0.8171
+2025-04-15T16:00 | EIA gas tCO2   3296.3 | CAISO gas MW   2563.1 | CAISO solar MW  19017.7 | tCO2 per MWh 1.2861
+2025-04-15T17:00 | EIA gas tCO2   3409.7 | CAISO gas MW   1848.9 | CAISO solar MW  20062.4 | tCO2 per MWh 1.8442
+2025-04-15T18:00 | EIA gas tCO2   3290.0 | CAISO gas MW   1708.8 | CAISO solar MW  19853.6 | tCO2 per MWh 1.9253
+2025-04-15T19:00 | EIA gas tCO2   3341.7 | CAISO gas MW   1617.7 | CAISO solar MW  19920.6 | tCO2 per MWh 2.0658
+2025-04-15T20:00 | EIA gas tCO2   3286.4 | CAISO gas MW   1658.7 | CAISO solar MW  19399.7 | tCO2 per MWh 1.9813
+2025-04-15T21:00 | EIA gas tCO2   3336.1 | CAISO gas MW   1807.4 | CAISO solar MW  19287.2 | tCO2 per MWh 1.8458
+2025-04-15T22:00 | EIA gas tCO2   3594.7 | CAISO gas MW   1982.2 | CAISO solar MW  17547.3 | tCO2 per MWh 1.8135
+2025-04-15T23:00 | EIA gas tCO2   3366.2 | CAISO gas MW   2562.5 | CAISO solar MW  15385.2 | tCO2 per MWh 1.3136
+2025-12-15T00:00 | EIA gas tCO2   2733.8 | CAISO gas MW   5603.4 | CAISO solar MW    873.8 | tCO2 per MWh 0.4879
+2025-12-15T01:00 | EIA gas tCO2   2688.7 | CAISO gas MW   5564.4 | CAISO solar MW    -53.7 | tCO2 per MWh 0.4832
+2025-12-15T02:00 | EIA gas tCO2   2702.3 | CAISO gas MW   5739.3 | CAISO solar MW    -62.2 | tCO2 per MWh 0.4708
+2025-12-15T03:00 | EIA gas tCO2   2764.6 | CAISO gas MW   5960.2 | CAISO solar MW    -60.8 | tCO2 per MWh 0.4638
+2025-12-15T04:00 | EIA gas tCO2   2906.7 | CAISO gas MW   6499.0 | CAISO solar MW    -59.4 | tCO2 per MWh 0.4473
+2025-12-15T05:00 | EIA gas tCO2   3114.3 | CAISO gas MW   7162.2 | CAISO solar MW    -58.8 | tCO2 per MWh 0.4348
+2025-12-15T06:00 | EIA gas tCO2   3250.4 | CAISO gas MW   7022.4 | CAISO solar MW    -59.8 | tCO2 per MWh 0.4629
+2025-12-15T07:00 | EIA gas tCO2   2913.0 | CAISO gas MW   6305.1 | CAISO solar MW    -59.1 | tCO2 per MWh 0.4620
+2025-12-15T08:00 | EIA gas tCO2   2807.9 | CAISO gas MW   6280.4 | CAISO solar MW    -59.0 | tCO2 per MWh 0.4471
+2025-12-15T09:00 | EIA gas tCO2   2843.2 | CAISO gas MW   6158.8 | CAISO solar MW    -59.5 | tCO2 per MWh 0.4617
+2025-12-15T10:00 | EIA gas tCO2   3018.7 | CAISO gas MW   6070.6 | CAISO solar MW    -60.0 | tCO2 per MWh 0.4973
+2025-12-15T11:00 | EIA gas tCO2   2819.1 | CAISO gas MW   5831.8 | CAISO solar MW    -60.0 | tCO2 per MWh 0.4834
+2025-12-15T12:00 | EIA gas tCO2   2799.1 | CAISO gas MW   5971.8 | CAISO solar MW    -60.0 | tCO2 per MWh 0.4687
+2025-12-15T13:00 | EIA gas tCO2   2856.6 | CAISO gas MW   6137.2 | CAISO solar MW    -59.7 | tCO2 per MWh 0.4655
+2025-12-15T14:00 | EIA gas tCO2   3053.1 | CAISO gas MW   6628.2 | CAISO solar MW    -22.7 | tCO2 per MWh 0.4606
+2025-12-15T15:00 | EIA gas tCO2   3219.8 | CAISO gas MW   6766.9 | CAISO solar MW   3114.2 | tCO2 per MWh 0.4758
+2025-12-15T16:00 | EIA gas tCO2   4053.8 | CAISO gas MW   5752.1 | CAISO solar MW  10323.9 | tCO2 per MWh 0.7048
+2025-12-15T17:00 | EIA gas tCO2   4525.0 | CAISO gas MW   5329.1 | CAISO solar MW  12735.9 | tCO2 per MWh 0.8491
+2025-12-15T18:00 | EIA gas tCO2   5108.5 | CAISO gas MW   5505.3 | CAISO solar MW  12917.9 | tCO2 per MWh 0.9279
+2025-12-15T19:00 | EIA gas tCO2   5172.6 | CAISO gas MW   5266.8 | CAISO solar MW  12896.9 | tCO2 per MWh 0.9821
+2025-12-15T20:00 | EIA gas tCO2   5740.5 | CAISO gas MW   5210.1 | CAISO solar MW  12908.2 | tCO2 per MWh 1.1018
+2025-12-15T21:00 | EIA gas tCO2   5264.5 | CAISO gas MW   5097.8 | CAISO solar MW  13155.4 | tCO2 per MWh 1.0327
+2025-12-15T22:00 | EIA gas tCO2   4862.8 | CAISO gas MW   5242.2 | CAISO solar MW  12540.6 | tCO2 per MWh 0.9276
+2025-12-15T23:00 | EIA gas tCO2   3236.9 | CAISO gas MW   5864.2 | CAISO solar MW   7457.8 | tCO2 per MWh 0.5520
+2025-12-16T00:00 | EIA gas tCO2   3197.3 | CAISO gas MW   6547.0 | CAISO solar MW    813.3 | tCO2 per MWh 0.4884
+2025-12-16T01:00 | EIA gas tCO2   3110.5 | CAISO gas MW   6764.4 | CAISO solar MW    -69.0 | tCO2 per MWh 0.4598
+2025-12-16T02:00 | EIA gas tCO2   3281.0 | CAISO gas MW   7194.8 | CAISO solar MW    -60.8 | tCO2 per MWh 0.4560
+2025-12-16T03:00 | EIA gas tCO2   3368.4 | CAISO gas MW   7365.0 | CAISO solar MW    -59.7 | tCO2 per MWh 0.4573
+2025-12-16T04:00 | EIA gas tCO2   3423.1 | CAISO gas MW   7488.1 | CAISO solar MW    -59.2 | tCO2 per MWh 0.4571
+2025-12-16T05:00 | EIA gas tCO2   3416.1 | CAISO gas MW   7295.4 | CAISO solar MW    -59.4 | tCO2 per MWh 0.4682
+2025-12-16T06:00 | EIA gas tCO2   3102.5 | CAISO gas MW   6953.9 | CAISO solar MW    -59.9 | tCO2 per MWh 0.4462
+2025-12-16T07:00 | EIA gas tCO2   3033.4 | CAISO gas MW   6482.2 | CAISO solar MW    -60.4 | tCO2 per MWh 0.4680
+2025-12-16T08:00 | EIA gas tCO2   2441.5 | CAISO gas MW   6061.8 | CAISO solar MW    -61.0 | tCO2 per MWh 0.4028
+2025-12-16T09:00 | EIA gas tCO2   2366.9 | CAISO gas MW   5837.8 | CAISO solar MW    -61.0 | tCO2 per MWh 0.4054
+2025-12-16T10:00 | EIA gas tCO2   2284.5 | CAISO gas MW   5671.9 | CAISO solar MW    -61.0 | tCO2 per MWh 0.4028
+2025-12-16T11:00 | EIA gas tCO2   2144.8 | CAISO gas MW   5312.7 | CAISO solar MW    -61.0 | tCO2 per MWh 0.4037
+2025-12-16T12:00 | EIA gas tCO2   2185.0 | CAISO gas MW   5354.0 | CAISO solar MW    -61.7 | tCO2 per MWh 0.4081
+2025-12-16T13:00 | EIA gas tCO2   2427.3 | CAISO gas MW   5963.5 | CAISO solar MW    -61.2 | tCO2 per MWh 0.4070
+2025-12-16T14:00 | EIA gas tCO2   2427.2 | CAISO gas MW   6008.0 | CAISO solar MW    -22.3 | tCO2 per MWh 0.4040
+2025-12-16T15:00 | EIA gas tCO2   2366.6 | CAISO gas MW   5918.9 | CAISO solar MW   3001.1 | tCO2 per MWh 0.3998
+2025-12-16T16:00 | EIA gas tCO2   2184.0 | CAISO gas MW   5424.0 | CAISO solar MW   9965.9 | tCO2 per MWh 0.4027
+2025-12-16T17:00 | EIA gas tCO2   1806.9 | CAISO gas MW   4546.5 | CAISO solar MW  12330.9 | tCO2 per MWh 0.3974
+2025-12-16T18:00 | EIA gas tCO2   1732.9 | CAISO gas MW   4288.7 | CAISO solar MW  12711.1 | tCO2 per MWh 0.4041
+2025-12-16T19:00 | EIA gas tCO2   1756.4 | CAISO gas MW   4326.4 | CAISO solar MW  12683.1 | tCO2 per MWh 0.4060
+2025-12-16T20:00 | EIA gas tCO2   1677.6 | CAISO gas MW   4167.9 | CAISO solar MW  12676.2 | tCO2 per MWh 0.4025
+2025-12-16T21:00 | EIA gas tCO2   1702.9 | CAISO gas MW   4182.6 | CAISO solar MW  12372.3 | tCO2 per MWh 0.4071
+2025-12-16T22:00 | EIA gas tCO2   1741.2 | CAISO gas MW   4267.8 | CAISO solar MW  11413.4 | tCO2 per MWh 0.4080
+2025-12-16T23:00 | EIA gas tCO2   2274.3 | CAISO gas MW   5449.1 | CAISO solar MW   6709.3 | tCO2 per MWh 0.4174
+
+== D. Day by day around the two ends (runs/c910/ci_gas_ratio_days.py), and the hours of 9 and 13 December 2023 ==
+2023-11-24: hours 24 | tCO2 per MWh 0.4007 | lowest 23Z 0.343 | highest 17Z 0.492
+2023-11-25: hours 24 | tCO2 per MWh 0.4027 | lowest 00Z 0.322 | highest 16Z 0.474
+2023-11-26: hours 24 | tCO2 per MWh 0.4003 | lowest 00Z 0.297 | highest 17Z 0.437
+2023-11-27: hours 24 | tCO2 per MWh 0.3989 | lowest 23Z 0.352 | highest 16Z 0.480
+2023-11-28: hours 24 | tCO2 per MWh 0.4046 | lowest 00Z 0.359 | highest 16Z 0.489
+2023-11-29: hours 24 | tCO2 per MWh 0.4029 | lowest 00Z 0.329 | highest 16Z 0.443
+2023-11-30: hours 24 | tCO2 per MWh 0.4045 | lowest 23Z 0.348 | highest 16Z 0.445
+2023-12-01: hours 24 | tCO2 per MWh 0.4073 | lowest 00Z 0.363 | highest 17Z 0.459
+2023-12-02: hours 24 | tCO2 per MWh 0.4065 | lowest 23Z 0.311 | highest 19Z 0.478
+2023-12-03: hours 24 | tCO2 per MWh 0.4031 | lowest 00Z 0.322 | highest 17Z 0.467
+2023-12-04: hours 24 | tCO2 per MWh 0.3992 | lowest 00Z 0.361 | highest 07Z 0.436
+2023-12-05: hours 24 | tCO2 per MWh 0.4053 | lowest 23Z 0.371 | highest 16Z 0.478
+2023-12-06: hours 24 | tCO2 per MWh 0.4044 | lowest 00Z 0.318 | highest 16Z 0.507
+2023-12-07: hours 24 | tCO2 per MWh 0.4096 | lowest 14Z 0.350 | highest 06Z 0.477
+2023-12-08: hours 24 | tCO2 per MWh 0.4050 | lowest 00Z 0.360 | highest 07Z 0.453
+2023-12-09: hours 24 | tCO2 per MWh 0.4060 | lowest 00Z 0.332 | highest 16Z 0.485
+2023-12-10: hours 24 | tCO2 per MWh 0.4601 | lowest 00Z 0.324 | highest 17Z 0.792
+2023-12-11: hours 24 | tCO2 per MWh 0.4073 | lowest 00Z 0.351 | highest 02Z 0.436
+2023-12-12: hours 24 | tCO2 per MWh 0.4383 | lowest 00Z 0.323 | highest 20Z 0.605
+2023-12-13: hours 24 | tCO2 per MWh 0.4460 | lowest 00Z 0.357 | highest 21Z 0.629
+2023-12-14: hours 24 | tCO2 per MWh 0.4460 | lowest 00Z 0.355 | highest 21Z 0.621
+2023-12-15: hours 24 | tCO2 per MWh 0.4507 | lowest 00Z 0.364 | highest 19Z 0.673
+2023-12-16: hours 24 | tCO2 per MWh 0.4562 | lowest 00Z 0.349 | highest 19Z 0.768
+2023-12-17: hours 24 | tCO2 per MWh 0.4570 | lowest 00Z 0.352 | highest 19Z 0.633
+2023-12-18: hours 24 | tCO2 per MWh 0.4466 | lowest 00Z 0.402 | highest 20Z 0.546
+2023-12-19: hours 24 | tCO2 per MWh 0.4528 | lowest 00Z 0.411 | highest 20Z 0.508
+2023-12-20: hours 24 | tCO2 per MWh 0.4406 | lowest 14Z 0.390 | highest 19Z 0.494
+2023-12-21: hours 24 | tCO2 per MWh 0.4477 | lowest 23Z 0.406 | highest 19Z 0.518
+2023-12-22: hours 24 | tCO2 per MWh 0.4374 | lowest 13Z 0.407 | highest 20Z 0.513
+2023-12-23: hours 24 | tCO2 per MWh 0.4928 | lowest 14Z 0.413 | highest 21Z 0.782
+2023-12-24: hours 24 | tCO2 per MWh 0.4723 | lowest 00Z 0.333 | highest 20Z 0.867
+2023-12-25: hours 24 | tCO2 per MWh 0.4910 | lowest 00Z 0.361 | highest 21Z 0.956
+2023-12-26: hours 24 | tCO2 per MWh 0.4591 | lowest 00Z 0.369 | highest 21Z 0.662
+2023-12-27: hours 24 | tCO2 per MWh 0.4524 | lowest 00Z 0.364 | highest 19Z 0.589
+2023-12-28: hours 24 | tCO2 per MWh 0.4775 | lowest 14Z 0.409 | highest 20Z 0.824
+2023-12-29: hours 24 | tCO2 per MWh 0.4558 | lowest 00Z 0.362 | highest 20Z 0.638
+2023-12-30: hours 24 | tCO2 per MWh 0.4663 | lowest 00Z 0.397 | highest 20Z 0.662
+2023-12-31: hours 24 | tCO2 per MWh 0.4473 | lowest 00Z 0.353 | highest 20Z 0.528
+2024-01-01: hours 24 | tCO2 per MWh 0.4776 | lowest 00Z 0.406 | highest 21Z 0.803
+2024-01-02: hours 24 | tCO2 per MWh 0.4487 | lowest 00Z 0.334 | highest 20Z 0.596
+2024-01-03: hours 24 | tCO2 per MWh 0.4492 | lowest 00Z 0.362 | highest 17Z 0.555
+2024-01-04: hours 24 | tCO2 per MWh 0.4706 | lowest 00Z 0.378 | highest 21Z 0.784
+2024-01-05: hours 24 | tCO2 per MWh 0.4639 | lowest 00Z 0.356 | highest 22Z 0.732
+2024-01-06: hours 24 | tCO2 per MWh 0.4666 | lowest 00Z 0.344 | highest 20Z 0.812
+2025-12-10: hours 24 | tCO2 per MWh 0.5596 | lowest 08Z 0.435 | highest 20Z 0.989
+2025-12-11: hours 24 | tCO2 per MWh 0.5740 | lowest 06Z 0.447 | highest 20Z 1.023
+2025-12-12: hours 24 | tCO2 per MWh 0.5448 | lowest 08Z 0.437 | highest 20Z 0.887
+2025-12-13: hours 24 | tCO2 per MWh 0.5648 | lowest 10Z 0.428 | highest 20Z 1.128
+2025-12-14: hours 24 | tCO2 per MWh 0.5650 | lowest 07Z 0.428 | highest 20Z 1.076
+2025-12-15: hours 24 | tCO2 per MWh 0.5907 | lowest 05Z 0.435 | highest 20Z 1.102
+2025-12-16: hours 24 | tCO2 per MWh 0.4281 | lowest 17Z 0.397 | highest 00Z 0.488
+2025-12-17: hours 24 | tCO2 per MWh 0.4043 | lowest 17Z 0.397 | highest 23Z 0.417
+2025-12-18: hours 24 | tCO2 per MWh 0.4058 | lowest 04Z 0.401 | highest 23Z 0.410
+2025-12-19: hours 24 | tCO2 per MWh 0.4044 | lowest 15Z 0.399 | highest 23Z 0.414
+2025-12-20: hours 24 | tCO2 per MWh 0.4049 | lowest 10Z 0.394 | highest 23Z 0.417
+2025-12-21: hours 24 | tCO2 per MWh 0.4053 | lowest 15Z 0.396 | highest 23Z 0.411
+2025-12-22: hours 24 | tCO2 per MWh 0.4064 | lowest 16Z 0.401 | highest 22Z 0.413
+2023-12-09T00:00 | EIA gas tCO2   4447.5 | CAISO gas MW  13397.9 | CAISO solar MW    808.7 | tCO2 per MWh 0.3320
+2023-12-09T01:00 | EIA gas tCO2   5479.4 | CAISO gas MW  14365.0 | CAISO solar MW     13.0 | tCO2 per MWh 0.3814
+2023-12-09T02:00 | EIA gas tCO2   5833.1 | CAISO gas MW  14256.4 | CAISO solar MW    -26.4 | tCO2 per MWh 0.4092
+2023-12-09T03:00 | EIA gas tCO2   5765.1 | CAISO gas MW  14289.2 | CAISO solar MW    -26.2 | tCO2 per MWh 0.4035
+2023-12-09T04:00 | EIA gas tCO2   5800.3 | CAISO gas MW  14268.5 | CAISO solar MW    -24.2 | tCO2 per MWh 0.4065
+2023-12-09T05:00 | EIA gas tCO2   5783.6 | CAISO gas MW  14160.3 | CAISO solar MW    -27.1 | tCO2 per MWh 0.4084
+2023-12-09T06:00 | EIA gas tCO2   5745.4 | CAISO gas MW  14224.6 | CAISO solar MW    -28.8 | tCO2 per MWh 0.4039
+2023-12-09T07:00 | EIA gas tCO2   5771.3 | CAISO gas MW  14139.2 | CAISO solar MW    -28.2 | tCO2 per MWh 0.4082
+2023-12-09T08:00 | EIA gas tCO2   5728.6 | CAISO gas MW  14191.8 | CAISO solar MW    -28.8 | tCO2 per MWh 0.4037
+2023-12-09T09:00 | EIA gas tCO2   5752.0 | CAISO gas MW  13468.2 | CAISO solar MW    -29.6 | tCO2 per MWh 0.4271
+2023-12-09T10:00 | EIA gas tCO2   5439.3 | CAISO gas MW  13261.8 | CAISO solar MW    -29.2 | tCO2 per MWh 0.4102
+2023-12-09T11:00 | EIA gas tCO2   5382.4 | CAISO gas MW  13212.1 | CAISO solar MW    -29.8 | tCO2 per MWh 0.4074
+2023-12-09T12:00 | EIA gas tCO2   5419.2 | CAISO gas MW  12986.6 | CAISO solar MW    -29.8 | tCO2 per MWh 0.4173
+2023-12-09T13:00 | EIA gas tCO2   5271.6 | CAISO gas MW  13591.2 | CAISO solar MW    -30.2 | tCO2 per MWh 0.3879
+2023-12-09T14:00 | EIA gas tCO2   5531.6 | CAISO gas MW  14012.7 | CAISO solar MW     33.2 | tCO2 per MWh 0.3948
+2023-12-09T15:00 | EIA gas tCO2   5699.4 | CAISO gas MW  13107.9 | CAISO solar MW   3146.9 | tCO2 per MWh 0.4348
+2023-12-09T16:00 | EIA gas tCO2   5277.6 | CAISO gas MW  10878.2 | CAISO solar MW   9917.9 | tCO2 per MWh 0.4852
+2023-12-09T17:00 | EIA gas tCO2   4387.4 | CAISO gas MW   9780.2 | CAISO solar MW  12394.5 | tCO2 per MWh 0.4486
+2023-12-09T18:00 | EIA gas tCO2   3933.6 | CAISO gas MW   9510.1 | CAISO solar MW  12807.6 | tCO2 per MWh 0.4136
+2023-12-09T19:00 | EIA gas tCO2   3877.0 | CAISO gas MW   9907.3 | CAISO solar MW  12571.8 | tCO2 per MWh 0.3913
+2023-12-09T20:00 | EIA gas tCO2   4047.2 | CAISO gas MW   9503.1 | CAISO solar MW  12672.5 | tCO2 per MWh 0.4259
+2023-12-09T21:00 | EIA gas tCO2   3858.4 | CAISO gas MW   9481.0 | CAISO solar MW  12822.2 | tCO2 per MWh 0.4070
+2023-12-09T22:00 | EIA gas tCO2   3883.3 | CAISO gas MW   9667.3 | CAISO solar MW  12075.9 | tCO2 per MWh 0.4017
+2023-12-09T23:00 | EIA gas tCO2   3932.7 | CAISO gas MW  10982.4 | CAISO solar MW   6799.0 | tCO2 per MWh 0.3581
+2023-12-13T00:00 | EIA gas tCO2   5319.8 | CAISO gas MW  14892.9 | CAISO solar MW    965.1 | tCO2 per MWh 0.3572
+2023-12-13T01:00 | EIA gas tCO2   6413.0 | CAISO gas MW  16040.1 | CAISO solar MW    -58.8 | tCO2 per MWh 0.3998
+2023-12-13T02:00 | EIA gas tCO2   6767.2 | CAISO gas MW  16042.2 | CAISO solar MW    -54.4 | tCO2 per MWh 0.4218
+2023-12-13T03:00 | EIA gas tCO2   6709.4 | CAISO gas MW  15948.4 | CAISO solar MW    -23.8 | tCO2 per MWh 0.4207
+2023-12-13T04:00 | EIA gas tCO2   6698.5 | CAISO gas MW  15981.5 | CAISO solar MW    -40.6 | tCO2 per MWh 0.4191
+2023-12-13T05:00 | EIA gas tCO2   6725.8 | CAISO gas MW  16110.1 | CAISO solar MW    -51.3 | tCO2 per MWh 0.4175
+2023-12-13T06:00 | EIA gas tCO2   6648.0 | CAISO gas MW  15807.2 | CAISO solar MW    -49.8 | tCO2 per MWh 0.4206
+2023-12-13T07:00 | EIA gas tCO2   6629.7 | CAISO gas MW  14907.8 | CAISO solar MW    -51.9 | tCO2 per MWh 0.4447
+2023-12-13T08:00 | EIA gas tCO2   6182.4 | CAISO gas MW  14258.5 | CAISO solar MW    -52.4 | tCO2 per MWh 0.4336
+2023-12-13T09:00 | EIA gas tCO2   5888.9 | CAISO gas MW  14045.2 | CAISO solar MW    -52.5 | tCO2 per MWh 0.4193
+2023-12-13T10:00 | EIA gas tCO2   5904.5 | CAISO gas MW  13941.3 | CAISO solar MW    -53.0 | tCO2 per MWh 0.4235
+2023-12-13T11:00 | EIA gas tCO2   5997.6 | CAISO gas MW  13947.3 | CAISO solar MW    -53.3 | tCO2 per MWh 0.4300
+2023-12-13T12:00 | EIA gas tCO2   5992.9 | CAISO gas MW  13927.3 | CAISO solar MW    -54.2 | tCO2 per MWh 0.4303
+2023-12-13T13:00 | EIA gas tCO2   5855.9 | CAISO gas MW  14481.0 | CAISO solar MW    -55.3 | tCO2 per MWh 0.4044
+2023-12-13T14:00 | EIA gas tCO2   5963.8 | CAISO gas MW  14974.2 | CAISO solar MW      3.8 | tCO2 per MWh 0.3983
+2023-12-13T15:00 | EIA gas tCO2   6068.6 | CAISO gas MW  14547.7 | CAISO solar MW   2619.3 | tCO2 per MWh 0.4172
+2023-12-13T16:00 | EIA gas tCO2   6035.4 | CAISO gas MW  11214.8 | CAISO solar MW  10170.9 | tCO2 per MWh 0.5382
+2023-12-13T17:00 | EIA gas tCO2   5152.5 | CAISO gas MW   8751.3 | CAISO solar MW  13400.7 | tCO2 per MWh 0.5888
+2023-12-13T18:00 | EIA gas tCO2   4376.9 | CAISO gas MW   8090.8 | CAISO solar MW  13184.5 | tCO2 per MWh 0.5410
+2023-12-13T19:00 | EIA gas tCO2   4653.8 | CAISO gas MW   7642.4 | CAISO solar MW  12980.9 | tCO2 per MWh 0.6089
+2023-12-13T20:00 | EIA gas tCO2   4569.3 | CAISO gas MW   7589.8 | CAISO solar MW  13171.6 | tCO2 per MWh 0.6020
+2023-12-13T21:00 | EIA gas tCO2   4704.9 | CAISO gas MW   7480.0 | CAISO solar MW  13497.5 | tCO2 per MWh 0.6290
+2023-12-13T22:00 | EIA gas tCO2   4597.8 | CAISO gas MW   8270.1 | CAISO solar MW  12931.7 | tCO2 per MWh 0.5560
+2023-12-13T23:00 | EIA gas tCO2   4486.5 | CAISO gas MW  11298.2 | CAISO solar MW   7775.8 | tCO2 per MWh 0.3971
+
+== E. EIA's own gas generation beside CAISO's, where held (runs/c910/ci_gas_gen.py) ==
+EIA gas generation held for eia930:CISO: 2026-08-26T00:00 to 2026-11-04T23:00 | 1704 hours
+month | hours with all three | EIA gas MWh | CAISO gas MWh | EIA over CAISO | EIA gas tCO2 over EIA gas MWh | largest hourly gap, MW
+2026-08 |  144 |    1,828,691 |    1,829,832 | 0.9994 | 0.4051 | 257
+2026-09 |  696 |    4,854,651 |    4,854,496 | 1.0000 | 0.4051 | 330
+2026-10 |  672 |    7,102,310 |    7,100,780 | 1.0002 | 0.4061 | 768
+2026-11 |   16 |      107,792 |      106,273 | 1.0143 | 0.4071 | 1,212
+
+== F. The raw EIA rows of 15 and 16 December 2025, 16:00 to 23:00 UTC (runs/c910/ci_raw.py) ==
+ts_utc | emi:co2_emissions_coal | emi:co2_emissions_consumed | emi:co2_emissions_exported | emi:co2_emissions_generated | emi:co2_emissions_imported | emi:co2_emissions_natural_gas | emi:co2_emissions_oil | emi:co2_emissions_other
+2025-12-15T16:00 | 0.0 | 5675.6194 | 2.6046899 | 4149.4342 | 1528.7899 | 4053.8066 | 42.535363 | 53.092211
+2025-12-15T17:00 | 0.0 | 5976.0749 | 1.1842186 | 4627.4422 | 1349.8169 | 4525.0463 | 42.548248 | 59.847671
+2025-12-15T18:00 | 0.0 | 6557.3835 | 4.4524454 | 5210.8290 | 1351.0069 | 5108.5318 | 42.563753 | 59.733495
+2025-12-15T19:00 | 0.0 | 6641.0831 | 0.1801997 | 5274.2916 | 1366.9716 | 5172.6487 | 42.484125 | 59.158805
+2025-12-15T20:00 | 0.0 | 7171.5325 | 1.3162570 | 5842.0565 | 1330.7921 | 5740.5001 | 42.412873 | 59.143581
+2025-12-15T21:00 | 0.0 | 6703.7611 | 11.601966 | 5366.3714 | 1348.9916 | 5264.5226 | 42.358884 | 59.489917
+2025-12-15T22:00 | 0.0 | 6328.0684 | 14.125152 | 4962.6205 | 1379.5730 | 4862.8024 | 42.368225 | 57.449959
+2025-12-15T23:00 | 0.0 | 4742.1933 | 11.695118 | 3321.8822 | 1432.0062 | 3236.9111 | 42.387017 | 42.584139
+2025-12-16T16:00 | 0.0 | 3877.8256 | 66.180157 | 2279.7258 | 1664.2799 | 2184.0327 |  | 53.335788
+2025-12-16T17:00 | 0.0 | 3393.1540 | 58.305663 | 1867.5323 | 1583.9272 | 1806.8816 |  | 59.729689
+2025-12-16T18:00 | 0.0 | 3407.2424 | 54.001224 | 1792.7933 | 1668.4503 | 1732.9114 |  | 59.881924
+2025-12-16T19:00 | 0.0 | 3473.4687 | 50.052028 | 1856.5414 | 1666.9793 | 1756.3882 |  | 61.339582
+2025-12-16T20:00 | 0.0 | 3342.3850 | 47.551671 | 1781.0797 | 1608.8569 | 1677.6225 |  | 60.974216
+2025-12-16T21:00 | 0.0 | 3411.4447 | 51.444519 | 1804.1949 | 1658.6943 | 1702.8968 |  | 58.842916
+2025-12-16T22:00 | 0.0 | 3335.2287 | 54.606391 | 1837.9129 | 1551.9221 | 1741.1658 |  | 54.370991
+2025-12-16T23:00 | 0.0 | 3866.3090 | 45.578504 | 2357.7302 | 1554.1572 | 2274.3230 |  | 41.084617

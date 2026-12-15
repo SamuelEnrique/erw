@@ -1,0 +1,54 @@
+# Energy Research Warehouse (ERW): Research, THE DAILY PRICE GAP AT ERCOT'S HUBS, DEAREST HOURS AGAINST CHEAPEST
+# The question as typed: Over the last twelve months, what was the average daily gap between the two dearest and the two cheapest real-time hours at ERCOT's North hub, against the South hub?
+# Computed 2026-12-14T14:23:31Z by warehouse/analysis/research/q_battery_spread_hubs.py; method /data/methods/research_typed_questions on the ERW site
+# Table ercot_all_hub_prices_history: publisher ERCOT; license public; read 2026-12-01
+# Each row names its table and the day its figures were read (the retrieved_at of the rows behind it).
+hub,node,month,hours_each_end,days,sum_daily_gap_usd_mwh,widest_day,widest_day_gap_usd_mwh,table,market,read
+Houston,HB_HOUSTON,2025-12,2,31,1239.1275,2025-12-08,89.89625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:32:17Z
+Houston,HB_HOUSTON,2026-01,2,31,2440.24875,2026-01-28,609.315,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+Houston,HB_HOUSTON,2026-02,2,28,1212.26875,2026-02-01,205.1375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+Houston,HB_HOUSTON,2026-03,2,31,1828.21875,2026-03-23,591.8575,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+Houston,HB_HOUSTON,2026-04,2,30,2738.38125,2026-04-24,564.70625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+Houston,HB_HOUSTON,2026-05,2,31,1153.8425,2026-05-26,128.01,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+Houston,HB_HOUSTON,2026-06,2,30,1012.36,2026-06-06,123.7275,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+Houston,HB_HOUSTON,2026-07,2,31,1096.05375,2026-07-22,175.12,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+Houston,HB_HOUSTON,2026-08,2,31,2174.1175,2026-08-26,426.92875,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:40:07Z
+Houston,HB_HOUSTON,2026-09,2,30,1823.36875,2026-09-02,259.68375,ercot_all_hub_prices_history,ercot_rtm,2026-10-03T14:06:37Z
+Houston,HB_HOUSTON,2026-10,2,31,1716.7275,2026-10-05,251.69875,ercot_all_hub_prices_history,ercot_rtm,2026-11-05T22:42:01Z
+Houston,HB_HOUSTON,2026-11,2,30,1230.76375,2026-11-02,183.0675,ercot_all_hub_prices_history,ercot_rtm,2026-12-01T14:38:44Z
+North,HB_NORTH,2025-12,2,31,1882.59875,2025-12-14,276.35875,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:32:17Z
+North,HB_NORTH,2026-01,2,31,4209.44625,2026-01-28,962.61375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+North,HB_NORTH,2026-02,2,28,1454.38375,2026-02-01,271.33625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+North,HB_NORTH,2026-03,2,31,1885.615,2026-03-23,614.745,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+North,HB_NORTH,2026-04,2,30,2975.02,2026-04-27,631.73,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+North,HB_NORTH,2026-05,2,31,1230.2375,2026-05-26,135.01625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+North,HB_NORTH,2026-06,2,30,1074.49,2026-06-06,131.2675,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+North,HB_NORTH,2026-07,2,31,1212.1925,2026-07-22,171.27625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+North,HB_NORTH,2026-08,2,31,2567.1,2026-08-26,473.695,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:40:07Z
+North,HB_NORTH,2026-09,2,30,2509.83125,2026-09-16,582.42375,ercot_all_hub_prices_history,ercot_rtm,2026-10-03T14:06:37Z
+North,HB_NORTH,2026-10,2,31,1915.475,2026-10-05,236.4575,ercot_all_hub_prices_history,ercot_rtm,2026-11-05T22:42:01Z
+North,HB_NORTH,2026-11,2,30,1710.23875,2026-11-11,345.69125,ercot_all_hub_prices_history,ercot_rtm,2026-12-01T14:38:44Z
+South,HB_SOUTH,2025-12,2,31,2233.40375,2025-12-01,387.045,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:32:17Z
+South,HB_SOUTH,2026-01,2,31,2988.135,2026-01-28,730.37875,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+South,HB_SOUTH,2026-02,2,28,1208.58875,2026-02-01,161.89125,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+South,HB_SOUTH,2026-03,2,31,1764.4775,2026-03-23,573.6325,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+South,HB_SOUTH,2026-04,2,30,2649.815,2026-04-24,588.49125,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+South,HB_SOUTH,2026-05,2,31,1131.56875,2026-05-26,117.44625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+South,HB_SOUTH,2026-06,2,30,964.13,2026-06-06,122.84375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+South,HB_SOUTH,2026-07,2,31,1113.19,2026-07-22,177.61625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+South,HB_SOUTH,2026-08,2,31,2054.4525,2026-08-26,422.02375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:40:07Z
+South,HB_SOUTH,2026-09,2,30,1622.7225,2026-09-02,229.26875,ercot_all_hub_prices_history,ercot_rtm,2026-10-03T14:06:37Z
+South,HB_SOUTH,2026-10,2,31,1694.32375,2026-10-05,187.58125,ercot_all_hub_prices_history,ercot_rtm,2026-11-05T22:42:01Z
+South,HB_SOUTH,2026-11,2,30,1575.005,2026-11-11,330.585,ercot_all_hub_prices_history,ercot_rtm,2026-12-01T14:38:44Z
+West,HB_WEST,2025-12,2,31,2606.955,2025-12-14,372.13375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:32:17Z
+West,HB_WEST,2026-01,2,31,4601.66125,2026-01-28,968.03625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+West,HB_WEST,2026-02,2,28,1522.985,2026-02-01,249.21875,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+West,HB_WEST,2026-03,2,31,2176.07375,2026-03-23,621.7275,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+West,HB_WEST,2026-04,2,30,3054.77,2026-04-27,659.9725,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+West,HB_WEST,2026-05,2,31,1399.4475,2026-05-02,152.2375,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+West,HB_WEST,2026-06,2,30,1240.48875,2026-06-06,133.5925,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+West,HB_WEST,2026-07,2,31,1327.57875,2026-07-22,187.98625,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:36:19Z
+West,HB_WEST,2026-08,2,31,2588.85625,2026-08-26,543.7975,ercot_all_hub_prices_history,ercot_rtm,2026-09-26T00:40:07Z
+West,HB_WEST,2026-09,2,30,2019.475,2026-09-02,284.62625,ercot_all_hub_prices_history,ercot_rtm,2026-10-03T14:06:37Z
+West,HB_WEST,2026-10,2,31,2233.9475,2026-10-08,256.8525,ercot_all_hub_prices_history,ercot_rtm,2026-11-05T22:42:01Z
+West,HB_WEST,2026-11,2,30,2073.545,2026-11-11,439.6875,ercot_all_hub_prices_history,ercot_rtm,2026-12-01T14:38:44Z

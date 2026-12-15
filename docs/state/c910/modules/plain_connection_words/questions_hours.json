@@ -1,0 +1,7 @@
+[
+ {"key": "h3", "question": "What would a 100 MW load that ran 8 hours a day from 9 a.m. to 5 p.m. have paid for day-ahead energy in ERCOT in 2025?"},
+ {"key": "h6", "question": "What would a 100 MW load that ran from 9 a.m. to 5 p.m., 8 hours each day, have paid for day-ahead energy in ERCOT in 2025?"},
+ {"key": "h7", "question": "What would a 100 MW load that ran 8 hours a day have paid for day-ahead energy in ERCOT in 2025?"},
+ {"key": "h8", "question": "What would a 100 MW load that ran 4 hours a day have paid for day-ahead energy in CAISO in 2025, and how many tons of CO2 did it carry?"},
+ {"key": "h9", "question": "What did a flat 100 MW load pay for day-ahead energy in ERCOT in 2025?"}
+]

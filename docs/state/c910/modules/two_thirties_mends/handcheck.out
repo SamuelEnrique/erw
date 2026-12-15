@@ -1,0 +1,3 @@
+fb04: CAISO, operation 2024, projects by fuel: {'Battery': 5, 'Solar+Battery': 8, 'Solar': 1, 'Gas': 1}
+fb04: battery projects 13, median 95.70, p25 86.80, p75 106.90, MW 2273.83
+ga04: months 12, most 2025-03 919019.539 MWh, least 2025-11 27190.414 MWh, year 3765627.878 MWh

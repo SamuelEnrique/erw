@@ -1,0 +1,17 @@
+card answers: How long did projects that reached operation in 2021 to 2025 take from interconnection request to operation in ERCOT against CAISO against the Southwest Power Pool? (no year was named: the five latest years of operation in the file)
+grids ['ERCOT', 'CAISO', 'SPP'] | fuel None | years of operation 2021 to 2025
+projects whose months differ from their own two dates by more than the table's rounding: 0
+ercot_projects: by hand 322.000000 | card 322.000000 | MATCH
+ercot_median_months: by hand 45.550000 | card 45.550000 | MATCH
+ercot_p25_months: by hand 29.900000 | card 29.900000 | MATCH
+ercot_p75_months: by hand 56.375000 | card 56.375000 | MATCH
+caiso_projects: by hand 74.000000 | card 74.000000 | MATCH
+caiso_median_months: by hand 95.100000 | card 95.100000 | MATCH
+caiso_p25_months: by hand 78.550000 | card 78.550000 | MATCH
+caiso_p75_months: by hand 114.075000 | card 114.075000 | MATCH
+spp_projects: by hand 56.000000 | card 56.000000 | MATCH
+spp_median_months: by hand 70.050000 | card 70.050000 | MATCH
+spp_p25_months: by hand 56.975000 | card 56.975000 | MATCH
+spp_p75_months: by hand 91.900000 | card 91.900000 | MATCH
+medians_apart_months: by hand 49.550000 | card 49.550000 | MATCH
+ALL MATCH

@@ -1,0 +1,683 @@
+{
+ "_about": "Session 23037: every question asked of large_load_waits_stated by runs/c910/llws_prove.py, RESEARCH_GENERAL off",
+ "three_wordings_agree": true,
+ "asked": [
+  {
+   "id": "w1",
+   "question": "What waits for a grid connection do public filings state for large loads in ERCOT?",
+   "expected": "large_load_waits_stated",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)"
+   ],
+   "outcome": "answered by large_load_waits_stated",
+   "answers": "What waits for a grid connection do public documents state for a large load on ERCOT's grid (each statement as written, counted and not combined)?",
+   "subtitle": "Public documents state 12 waits for a large load on ERCOT's grid (3 measured, 7 expected, 1 general statement, 1 with no duration written), in 7 documents of 4 entities, dated 1 May 2025 to 18 September 2026. As written, stage class under construction or energized, measured: approximately 220 days (ERCOT, commission filing of 1 May 2025); 825 days and 687 days (Oncor Electric Delivery, commission filing of 25 August 2025)",
+   "why": "The other statements, as written. Stage class request or inquiry, what happened, with no duration written: years (Texas-New Mexico Power, commission filing of 20 January 2026). Stage class study or engineering, expected: ten Business Days (ERCOT, operator report of 15 December 2025); 15 weeks, 16 weeks, 14 weeks and 13 weeks (ERCOT, operator report of 5 May 2026); several months (ERCOT, commission filing of 10 August 2026); 60 days (Public Utility Commission of Texas, commission filing of 18 September 2026). Stage class study or engineering, a general statement: a few days to many weeks (ERCOT, operator report of 15 December 2025). These are figures as public documents state them, not waits the ERW measured: the rows of large_load_public (docs/methods/large_load_public.md) that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope), on ERCOT's grid. Texas is read as ERCOT's grid: a statement by a Texas utility that is not on ERCOT's grid is not counted here. The figure is each document's own (duration_as_stated); the basis (measured, expected, a general statement, or what happened with no duration written) and the stage class are the ERW's reading of the document, not its words. The statements are not added, averaged or ranked, and are listed by stage class and document date, not by length: the entities count differently and a document often states a total and its parts. A study step's weeks and a wait that ends with a load energized are different waits: the stage class says which kind a statement is, and the document, at the link and page in each row of the CSV, says from when to when. None of them says how long a load asked about today would wait, and none is tied to a load's size. How many loads are waiting is not held: ERCOT publishes its large-load queue by status as a picture of a chart, which the ERW does not read (the header of ercot_large_load_status). The rows of the grids held for a license are never read, and the rows the table places on more than one grid or on none of the seven are not read here. A document later than the table's own read is not in it.",
+   "numbers": {
+    "statements": 12,
+    "measured": 3,
+    "expected": 7,
+    "general_statement": 1,
+    "no_duration_written": 1,
+    "documents": 7,
+    "entities": 4,
+    "oldest_document": "2025-05-01",
+    "newest_document": "2026-09-18"
+   },
+   "python_all_matched": true,
+   "stata": "not run here (no Stata on this machine)",
+   "source_line": "Source: ERCOT; Oncor Electric Delivery; Public Utility Commission of Texas; Texas-New Mexico Power (each row's own document, at its link; only the rows of ERCOT's grid are read), ERW table large_load_public, read 2026-10-13.",
+   "rows_count": 12,
+   "as_expected": true
+  },
+  {
+   "id": "w2",
+   "question": "How long do large loads wait to connect to the grid in Texas, according to public filings?",
+   "expected": "large_load_waits_stated",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)"
+   ],
+   "outcome": "answered by large_load_waits_stated",
+   "answers": "What waits for a grid connection do public documents state for a large load on ERCOT's grid (each statement as written, counted and not combined)?",
+   "subtitle": "Public documents state 12 waits for a large load on ERCOT's grid (3 measured, 7 expected, 1 general statement, 1 with no duration written), in 7 documents of 4 entities, dated 1 May 2025 to 18 September 2026. As written, stage class under construction or energized, measured: approximately 220 days (ERCOT, commission filing of 1 May 2025); 825 days and 687 days (Oncor Electric Delivery, commission filing of 25 August 2025)",
+   "why": "The other statements, as written. Stage class request or inquiry, what happened, with no duration written: years (Texas-New Mexico Power, commission filing of 20 January 2026). Stage class study or engineering, expected: ten Business Days (ERCOT, operator report of 15 December 2025); 15 weeks, 16 weeks, 14 weeks and 13 weeks (ERCOT, operator report of 5 May 2026); several months (ERCOT, commission filing of 10 August 2026); 60 days (Public Utility Commission of Texas, commission filing of 18 September 2026). Stage class study or engineering, a general statement: a few days to many weeks (ERCOT, operator report of 15 December 2025). These are figures as public documents state them, not waits the ERW measured: the rows of large_load_public (docs/methods/large_load_public.md) that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope), on ERCOT's grid. Texas is read as ERCOT's grid: a statement by a Texas utility that is not on ERCOT's grid is not counted here. The figure is each document's own (duration_as_stated); the basis (measured, expected, a general statement, or what happened with no duration written) and the stage class are the ERW's reading of the document, not its words. The statements are not added, averaged or ranked, and are listed by stage class and document date, not by length: the entities count differently and a document often states a total and its parts. A study step's weeks and a wait that ends with a load energized are different waits: the stage class says which kind a statement is, and the document, at the link and page in each row of the CSV, says from when to when. None of them says how long a load asked about today would wait, and none is tied to a load's size. How many loads are waiting is not held: ERCOT publishes its large-load queue by status as a picture of a chart, which the ERW does not read (the header of ercot_large_load_status). The rows of the grids held for a license are never read, and the rows the table places on more than one grid or on none of the seven are not read here. A document later than the table's own read is not in it.",
+   "numbers": {
+    "statements": 12,
+    "measured": 3,
+    "expected": 7,
+    "general_statement": 1,
+    "no_duration_written": 1,
+    "documents": 7,
+    "entities": 4,
+    "oldest_document": "2025-05-01",
+    "newest_document": "2026-09-18"
+   },
+   "python_all_matched": true,
+   "stata": "not run here (no Stata on this machine)",
+   "source_line": "Source: ERCOT; Oncor Electric Delivery; Public Utility Commission of Texas; Texas-New Mexico Power (each row's own document, at its link; only the rows of ERCOT's grid are read), ERW table large_load_public, read 2026-10-13.",
+   "rows_count": 12,
+   "as_expected": true
+  },
+  {
+   "id": "w3",
+   "question": "What delays do public documents state for a data center to be energized on ERCOT's grid?",
+   "expected": "large_load_waits_stated",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)"
+   ],
+   "outcome": "answered by large_load_waits_stated",
+   "answers": "What waits for a grid connection do public documents state for a large load on ERCOT's grid (each statement as written, counted and not combined)?",
+   "subtitle": "Public documents state 12 waits for a large load on ERCOT's grid (3 measured, 7 expected, 1 general statement, 1 with no duration written), in 7 documents of 4 entities, dated 1 May 2025 to 18 September 2026. As written, stage class under construction or energized, measured: approximately 220 days (ERCOT, commission filing of 1 May 2025); 825 days and 687 days (Oncor Electric Delivery, commission filing of 25 August 2025)",
+   "why": "The other statements, as written. Stage class request or inquiry, what happened, with no duration written: years (Texas-New Mexico Power, commission filing of 20 January 2026). Stage class study or engineering, expected: ten Business Days (ERCOT, operator report of 15 December 2025); 15 weeks, 16 weeks, 14 weeks and 13 weeks (ERCOT, operator report of 5 May 2026); several months (ERCOT, commission filing of 10 August 2026); 60 days (Public Utility Commission of Texas, commission filing of 18 September 2026). Stage class study or engineering, a general statement: a few days to many weeks (ERCOT, operator report of 15 December 2025). These are figures as public documents state them, not waits the ERW measured: the rows of large_load_public (docs/methods/large_load_public.md) that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope), on ERCOT's grid. Texas is read as ERCOT's grid: a statement by a Texas utility that is not on ERCOT's grid is not counted here. The figure is each document's own (duration_as_stated); the basis (measured, expected, a general statement, or what happened with no duration written) and the stage class are the ERW's reading of the document, not its words. The statements are not added, averaged or ranked, and are listed by stage class and document date, not by length: the entities count differently and a document often states a total and its parts. A study step's weeks and a wait that ends with a load energized are different waits: the stage class says which kind a statement is, and the document, at the link and page in each row of the CSV, says from when to when. None of them says how long a load asked about today would wait, and none is tied to a load's size. How many loads are waiting is not held: ERCOT publishes its large-load queue by status as a picture of a chart, which the ERW does not read (the header of ercot_large_load_status). The rows of the grids held for a license are never read, and the rows the table places on more than one grid or on none of the seven are not read here. A document later than the table's own read is not in it.",
+   "numbers": {
+    "statements": 12,
+    "measured": 3,
+    "expected": 7,
+    "general_statement": 1,
+    "no_duration_written": 1,
+    "documents": 7,
+    "entities": 4,
+    "oldest_document": "2025-05-01",
+    "newest_document": "2026-09-18"
+   },
+   "python_all_matched": true,
+   "stata": "not run here (no Stata on this machine)",
+   "source_line": "Source: ERCOT; Oncor Electric Delivery; Public Utility Commission of Texas; Texas-New Mexico Power (each row's own document, at its link; only the rows of ERCOT's grid are read), ERW table large_load_public, read 2026-10-13.",
+   "rows_count": 12,
+   "as_expected": true
+  },
+  {
+   "id": "caiso",
+   "question": "What waits for a grid connection do public filings state for large loads in CAISO?",
+   "expected": "large_load_waits_stated",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)"
+   ],
+   "outcome": "answered by large_load_waits_stated",
+   "answers": "What waits for a grid connection do public documents state for a large load on CAISO's grid (each statement as written, counted and not combined)?",
+   "subtitle": "Public documents state 3 waits for a large load on CAISO's grid (all expected), in 3 documents of 3 entities, dated 18 February 2025 to 24 September 2026. None is measured. As written, stage class study or engineering, expected: 60 to 90 days (California ISO, operator report of 24 September 2026). Stage class signed service agreement, expected: 6-9 months (Pacific Gas and Electric, large load tariff filing of 18 February 2025). Stage class not classed, expected: 3-5 years (California Energy Commission (the data center forecast California ISO relies on), load forecast report of 15 April 2026)",
+   "why": "These are figures as public documents state them, not waits the ERW measured: the rows of large_load_public (docs/methods/large_load_public.md) that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope), on CAISO's grid. California is read as CAISO's grid: a statement by a California utility that is not on CAISO's grid is not counted here. The figure is each document's own (duration_as_stated); the basis (measured, expected, a general statement, or what happened with no duration written) and the stage class are the ERW's reading of the document, not its words. The statements are not added, averaged or ranked, and are listed by stage class and document date, not by length: the entities count differently and a document often states a total and its parts. A study step's weeks and a wait that ends with a load energized are different waits: the stage class says which kind a statement is, and the document, at the link and page in each row of the CSV, says from when to when. None of them says how long a load asked about today would wait, and none is tied to a load's size. This answer counts statements, not loads waiting. The rows of the grids held for a license are never read, and the rows the table places on more than one grid or on none of the seven are not read here. A document later than the table's own read is not in it.",
+   "numbers": {
+    "statements": 3,
+    "measured": 0,
+    "expected": 3,
+    "general_statement": 0,
+    "no_duration_written": 0,
+    "documents": 3,
+    "entities": 3,
+    "oldest_document": "2025-02-18",
+    "newest_document": "2026-09-24"
+   },
+   "python_all_matched": true,
+   "stata": "not run here (no Stata on this machine)",
+   "source_line": "Source: California Energy Commission (the data center forecast California ISO relies on); California ISO; Pacific Gas and Electric (each row's own document, at its link; only the rows of CAISO's grid are read), ERW table large_load_public, read 2026-10-13.",
+   "rows_count": 3,
+   "as_expected": true
+  },
+  {
+   "id": "california",
+   "question": "How long do public filings say a large load waits to connect in California?",
+   "expected": "large_load_waits_stated",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)"
+   ],
+   "outcome": "answered by large_load_waits_stated",
+   "answers": "What waits for a grid connection do public documents state for a large load on CAISO's grid (each statement as written, counted and not combined)?",
+   "subtitle": "Public documents state 3 waits for a large load on CAISO's grid (all expected), in 3 documents of 3 entities, dated 18 February 2025 to 24 September 2026. None is measured. As written, stage class study or engineering, expected: 60 to 90 days (California ISO, operator report of 24 September 2026). Stage class signed service agreement, expected: 6-9 months (Pacific Gas and Electric, large load tariff filing of 18 February 2025). Stage class not classed, expected: 3-5 years (California Energy Commission (the data center forecast California ISO relies on), load forecast report of 15 April 2026)",
+   "why": "These are figures as public documents state them, not waits the ERW measured: the rows of large_load_public (docs/methods/large_load_public.md) that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope), on CAISO's grid. California is read as CAISO's grid: a statement by a California utility that is not on CAISO's grid is not counted here. The figure is each document's own (duration_as_stated); the basis (measured, expected, a general statement, or what happened with no duration written) and the stage class are the ERW's reading of the document, not its words. The statements are not added, averaged or ranked, and are listed by stage class and document date, not by length: the entities count differently and a document often states a total and its parts. A study step's weeks and a wait that ends with a load energized are different waits: the stage class says which kind a statement is, and the document, at the link and page in each row of the CSV, says from when to when. None of them says how long a load asked about today would wait, and none is tied to a load's size. This answer counts statements, not loads waiting. The rows of the grids held for a license are never read, and the rows the table places on more than one grid or on none of the seven are not read here. A document later than the table's own read is not in it.",
+   "numbers": {
+    "statements": 3,
+    "measured": 0,
+    "expected": 3,
+    "general_statement": 0,
+    "no_duration_written": 0,
+    "documents": 3,
+    "entities": 3,
+    "oldest_document": "2025-02-18",
+    "newest_document": "2026-09-24"
+   },
+   "python_all_matched": true,
+   "stata": "not run here (no Stata on this machine)",
+   "source_line": "Source: California Energy Commission (the data center forecast California ISO relies on); California ISO; Pacific Gas and Electric (each row's own document, at its link; only the rows of CAISO's grid are read), ERW table large_load_public, read 2026-10-13.",
+   "rows_count": 3,
+   "as_expected": true
+  },
+  {
+   "id": "spp",
+   "question": "What waits for a grid connection do public filings state for large loads in the Southwest Power Pool?",
+   "expected": "large_load_waits_stated",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)"
+   ],
+   "outcome": "answered by large_load_waits_stated",
+   "answers": "What waits for a grid connection do public documents state for a large load on the Southwest Power Pool's grid (each statement as written, counted and not combined)?",
+   "subtitle": "Public documents state 3 waits for a large load on the Southwest Power Pool's grid (all expected), in 1 document of 3 entities, dated 21 August 2026. None is measured. As written, stage class under construction or energized, expected: at least two years (Nebraska Power Association (statewide: NPPD, OPPD, LES and others), load forecast report of 21 August 2026); up to 5 years (Nebraska Public Power District, load forecast report of 21 August 2026); 1-5 years (Omaha Public Power District, load forecast report of 21 August 2026)",
+   "why": "These are figures as public documents state them, not waits the ERW measured: the rows of large_load_public (docs/methods/large_load_public.md) that state a duration (row_kind wait), that the table marks as a load's wait (wait_counted yes) and that are about large loads, not every distribution project (load_scope), on the Southwest Power Pool's grid. The figure is each document's own (duration_as_stated); the basis (measured, expected, a general statement, or what happened with no duration written) and the stage class are the ERW's reading of the document, not its words. The statements are not added, averaged or ranked, and are listed by stage class and document date, not by length: the entities count differently and a document often states a total and its parts. A study step's weeks and a wait that ends with a load energized are different waits: the stage class says which kind a statement is, and the document, at the link and page in each row of the CSV, says from when to when. None of them says how long a load asked about today would wait, and none is tied to a load's size. This answer counts statements, not loads waiting. The rows of the grids held for a license are never read, and the rows the table places on more than one grid or on none of the seven are not read here. A document later than the table's own read is not in it.",
+   "numbers": {
+    "statements": 3,
+    "measured": 0,
+    "expected": 3,
+    "general_statement": 0,
+    "no_duration_written": 0,
+    "documents": 1,
+    "entities": 3,
+    "oldest_document": "2026-08-21",
+    "newest_document": "2026-08-21"
+   },
+   "python_all_matched": true,
+   "stata": "not run here (no Stata on this machine)",
+   "source_line": "Source: Nebraska Power Association (statewide: NPPD, OPPD, LES and others); Nebraska Public Power District; Omaha Public Power District (each row's own document, at its link; only the rows of the Southwest Power Pool's grid are read), ERW table large_load_public, read 2026-10-13.",
+   "rows_count": 3,
+   "as_expected": true
+  },
+  {
+   "id": "fc08",
+   "question": "How long would a 150 MW load wait for a grid connection in Texas?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question puts a size on the load (150 MW), and no statement the table holds is tied to a load's size: a row of large_load_public states megawatts or a duration (its header: mw, row_kind mw, or duration_as_stated, row_kind wait), so the wait of a load of a stated size is not held, and no document's figure is given in its place. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question puts a size on the load (150 MW), and no statement the table holds is tied to a load's size: a row of large_load_public states megawatts or a duration (its header: mw, row_kind mw, or duration_as_stated, row_kind wait), so the wait of a load of a stated size is not held, and no document's figure is given in its place. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "gc07",
+   "question": "How many large loads are waiting to connect in ERCOT, and how many MW do they add up to?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question asks how many large loads are waiting, or their MW, which is not this answer's figure and is not held as a figure: ERCOT publishes its large-load queue by status as a picture of a chart, and the ERW does not read a number off a picture (the header of ercot_large_load_status); the megawatts public documents state (large_load_public, row_kind mw) are not added across rows or entities (its header: DO NOT SUM), so they give no total. Held: the MW of large load ERCOT has approved to energize, answered by large_loads_texas_peak_share (\"How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?\"); and the waits public documents state, listed by grid. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question asks how many large loads are waiting, or their MW, which is not this answer's figure and is not held as a figure: ERCOT publishes its large-load queue by status as a picture of a chart, and the ERW does not read a number off a picture (the header of ercot_large_load_status); the megawatts public documents state (large_load_public, row_kind mw) are not added across rows or entities (its header: DO NOT SUM), so they give no total. Held: the MW of large load ERCOT has approved to energize, answered by large_loads_texas_peak_share (\"How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?\"); and the waits public documents state, listed by grid. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "g06",
+   "question": "How many MW of large loads were still waiting for ERCOT's approval to energize in its latest report?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question asks how many large loads are waiting, or their MW, which is not this answer's figure and is not held as a figure: ERCOT publishes its large-load queue by status as a picture of a chart, and the ERW does not read a number off a picture (the header of ercot_large_load_status); the megawatts public documents state (large_load_public, row_kind mw) are not added across rows or entities (its header: DO NOT SUM), so they give no total. Held: the MW of large load ERCOT has approved to energize, answered by large_loads_texas_peak_share (\"How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?\"); and the waits public documents state, listed by grid. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question asks how many large loads are waiting, or their MW, which is not this answer's figure and is not held as a figure: ERCOT publishes its large-load queue by status as a picture of a chart, and the ERW does not read a number off a picture (the header of ercot_large_load_status); the megawatts public documents state (large_load_public, row_kind mw) are not added across rows or entities (its header: DO NOT SUM), so they give no total. Held: the MW of large load ERCOT has approved to energize, answered by large_loads_texas_peak_share (\"How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?\"); and the waits public documents state, listed by grid. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "median",
+   "question": "What is the median wait for a large load to connect in ERCOT?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question asks for one figure made of several waits (its word: median), and this answer combines no durations: no sum, mean, median, range or ranking is made of the statements, because the entities count differently and a document often states a total and its parts (the header of large_load_public: DO NOT SUM across rows or entities). It lists each statement as written and counts them. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question asks for one figure made of several waits (its word: median), and this answer combines no durations: no sum, mean, median, range or ranking is made of the statements, because the entities count differently and a document often states a total and its parts (the header of large_load_public: DO NOT SUM across rows or entities). It lists each statement as written and counts them. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "average",
+   "question": "How long does a large load wait on average for a grid connection in CAISO?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question asks for one figure made of several waits (its word: average), and this answer combines no durations: no sum, mean, median, range or ranking is made of the statements, because the entities count differently and a document often states a total and its parts (the header of large_load_public: DO NOT SUM across rows or entities). It lists each statement as written and counts them. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question asks for one figure made of several waits (its word: average), and this answer combines no durations: no sum, mean, median, range or ranking is made of the statements, because the entities count differently and a document often states a total and its parts (the header of large_load_public: DO NOT SUM across rows or entities). It lists each statement as written and counts them. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "typical",
+   "question": "What is the typical wait for a data center to connect to the grid in California?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question asks for one figure made of several waits (its word: typical), and this answer combines no durations: no sum, mean, median, range or ranking is made of the statements, because the entities count differently and a document often states a total and its parts (the header of large_load_public: DO NOT SUM across rows or entities). It lists each statement as written and counts them. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question asks for one figure made of several waits (its word: typical), and this answer combines no durations: no sum, mean, median, range or ranking is made of the statements, because the entities count differently and a document often states a total and its parts (the header of large_load_public: DO NOT SUM across rows or entities). It lists each statement as written and counts them. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "longest",
+   "question": "What is the longest wait for a grid connection a public filing states for large loads in ERCOT?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question asks for one figure made of several waits (its word: longest), and this answer combines no durations: no sum, mean, median, range or ranking is made of the statements, because the entities count differently and a document often states a total and its parts (the header of large_load_public: DO NOT SUM across rows or entities). It lists each statement as written and counts them. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question asks for one figure made of several waits (its word: longest), and this answer combines no durations: no sum, mean, median, range or ranking is made of the statements, because the entities count differently and a document often states a total and its parts (the header of large_load_public: DO NOT SUM across rows or entities). It lists each statement as written and counts them. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "own",
+   "question": "How long would our data center wait for a grid connection in ERCOT?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question asks how long a load of the asker's own would wait, and no statement held answers that: each is a figure a public document states about its own loads or its own process, and none is the ERW's forecast for a load asked about today. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question asks how long a load of the asker's own would wait, and no statement held answers that: each is a figure a public document states about its own loads or its own process, and none is the ERW's forecast for a load asked about today. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "projected",
+   "question": "How long is a large load projected to wait for a grid connection in ERCOT?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question asks about what is to come (projected); the ERW answers from what was published, not forecasts. A wait a document expects is listed as that document's statement (its basis: expected) and is no forecast of the ERW's. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question asks about what is to come (projected); the ERW answers from what was published, not forecasts. A wait a document expects is listed as that document's statement (its basis: expected) and is no forecast of the ERW's. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "forecast_year",
+   "question": "How long will a large load wait to connect in ERCOT in 2028?",
+   "expected": "refused by the engine",
+   "pick": "none (none: ['the ERW answers from what was published, not forecasts'])",
+   "log": [
+    "research: not answered (none: ['the ERW answers from what was published, not forecasts'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.",
+   "as_expected": true
+  },
+  {
+   "id": "year",
+   "question": "What waits for a grid connection did public filings state for large loads in ERCOT in 2025?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question names a period (2025); this answer lists every statement held for a grid, each with its document's date, and does not cut them to a period: the table dates a statement by its document (event_date), not by when the wait ran. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question names a period (2025); this answer lists every statement held for a grid, each with its document's date, and does not cut them to a period: the table dates a statement by its document (event_date), not by when the wait ran. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "since",
+   "question": "What waits for a grid connection have public filings stated for large loads in ERCOT since 2024?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question names a period (since 2024); this answer lists every statement held for a grid, each with its document's date, and does not cut them to a period: the table dates a statement by its document (event_date), not by when the wait ran. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question names a period (since 2024); this answer lists every statement held for a grid, each with its document's date, and does not cut them to a period: the table dates a statement by its document (event_date), not by when the wait ran. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "no_grid",
+   "question": "What waits for a grid connection do public filings state for large loads?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question names no grid; this answer lists the waits public documents state for one grid at a time: ERCOT (or Texas), CAISO (or California) or the Southwest Power Pool. The rows of the grids held for a license are never read. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question names no grid; this answer lists the waits public documents state for one grid at a time: ERCOT (or Texas), CAISO (or California) or the Southwest Power Pool. The rows of the grids held for a license are never read. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "two_grids",
+   "question": "What waits for a grid connection do public filings state for large loads in ERCOT and in CAISO?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (this answer lists one grid's statements at a time, and the question names ERCOT and CAISO: the statements of two grids are not set against each other, because they are not waits of one kind and are not combined. Ask each grid alone. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: this answer lists one grid's statements at a time, and the question names ERCOT and CAISO: the statements of two grids are not set against each other, because they are not waits of one kind and are not combined. Ask each grid alone. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "size_condition",
+   "question": "How long does a load larger than 75 MW wait to connect in ERCOT?",
+   "expected": "refused by it",
+   "pick": "large_load_waits_stated",
+   "log": [
+    "research: large_load_waits_stated picked (its words: load, large, wait, connect)",
+    "research: large_load_waits_stated not answered (the question puts a size on the load (75 MW), and no statement the table holds is tied to a load's size: a row of large_load_public states megawatts or a duration (its header: mw, row_kind mw, or duration_as_stated, row_kind wait), so the wait of a load of a stated size is not held, and no document's figure is given in its place. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\")"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: the question puts a size on the load (75 MW), and no statement the table holds is tied to a load's size: a row of large_load_public states megawatts or a duration (its header: mw, row_kind mw, or duration_as_stated, row_kind wait), so the wait of a load of a stated size is not held, and no document's figure is given in its place. The question this answer takes: \"What waits for a grid connection do public filings state for large loads in ERCOT?\".",
+   "as_expected": true
+  },
+  {
+   "id": "arizona",
+   "question": "What waits for a grid connection do public filings state for large loads in Arizona?",
+   "expected": "refused by the engine",
+   "pick": "none (place: ['arizona'])",
+   "log": [
+    "research: not answered (place: ['What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?', 'arizona'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse cannot answer this as it is asked: it names arizona, and the nearest answer it holds covers other places (\"What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?\"). A card about another place would be right and still not the answer.",
+   "as_expected": true
+  },
+  {
+   "id": "virginia",
+   "question": "What waits for a grid connection do public filings state for large loads in Virginia?",
+   "expected": "refused by the engine",
+   "pick": "none (place: ['virginia'])",
+   "log": [
+    "research: not answered (place: ['What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?', 'virginia'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse cannot answer this as it is asked: it names virginia, and the nearest answer it holds covers other places (\"What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?\"). A card about another place would be right and still not the answer.",
+   "as_expected": true
+  },
+  {
+   "id": "pennsylvania",
+   "question": "How long does a large load wait to connect in Pennsylvania?",
+   "expected": "refused by the engine",
+   "pick": "none (place: ['pennsylvania'])",
+   "log": [
+    "research: not answered (place: ['What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?', 'pennsylvania'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse cannot answer this as it is asked: it names pennsylvania, and the nearest answer it holds covers other places (\"What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?\"). A card about another place would be right and still not the answer.",
+   "as_expected": true
+  },
+  {
+   "id": "ohio",
+   "question": "How long do data centers wait for a grid connection in Ohio?",
+   "expected": "refused by the engine",
+   "pick": "none (place: ['ohio'])",
+   "log": [
+    "research: not answered (place: ['What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?', 'ohio'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse cannot answer this as it is asked: it names ohio, and the nearest answer it holds covers other places (\"What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?\"). A card about another place would be right and still not the answer.",
+   "as_expected": true
+  },
+  {
+   "id": "dallas",
+   "question": "How long does a large load wait to connect in Dallas?",
+   "expected": "refused by the engine",
+   "pick": "none (place: ['dallas'])",
+   "log": [
+    "research: not answered (place: ['What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?', 'dallas'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse cannot answer this as it is asked: it names dallas, and the nearest answer it holds covers other places (\"What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?\"). A card about another place would be right and still not the answer.",
+   "as_expected": true
+  },
+  {
+   "id": "virginia_15210",
+   "question": "How long do data centers wait to connect in Virginia?",
+   "expected": "refused by the engine",
+   "pick": "none (place: ['virginia'])",
+   "log": [
+    "research: not answered (place: ['What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?', 'virginia'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse cannot answer this as it is asked: it names virginia, and the nearest answer it holds covers other places (\"What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?\"). A card about another place would be right and still not the answer.",
+   "as_expected": true
+  },
+  {
+   "id": "z08_georgia",
+   "question": "How long does a 100 MW load wait for an interconnection in Georgia?",
+   "expected": "refused by the engine",
+   "pick": "none (place: ['georgia'])",
+   "log": [
+    "research: not answered (place: ['What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?', 'georgia'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse cannot answer this as it is asked: it names georgia, and the nearest answer it holds covers other places (\"What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?\"). A card about another place would be right and still not the answer.",
+   "as_expected": true
+  },
+  {
+   "id": "new_york",
+   "question": "How long does a large load wait to connect in New York?",
+   "expected": "refused by the engine",
+   "pick": "none (held: ['NYISO'])",
+   "log": [
+    "research: not answered (held: ['NYISO'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.",
+   "as_expected": true
+  },
+  {
+   "id": "new_england",
+   "question": "What waits for a grid connection do public filings state for large loads in New England?",
+   "expected": "refused by the engine",
+   "pick": "none (held: ['ISO-NE'])",
+   "log": [
+    "research: not answered (held: ['ISO-NE'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse cannot answer this honestly: it names ISO-NE, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.",
+   "as_expected": true
+  },
+  {
+   "id": "miso",
+   "question": "What waits for a grid connection do public filings state for large loads in MISO?",
+   "expected": "refused by the engine",
+   "pick": "none (held: ['MISO'])",
+   "log": [
+    "research: not answered (held: ['MISO'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse cannot answer this honestly: it names MISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.",
+   "as_expected": true
+  },
+  {
+   "id": "pjm",
+   "question": "What waits for a grid connection do public filings state for large loads in PJM?",
+   "expected": "refused by the engine",
+   "pick": "none (none: [\"PJM's prices and queues are not in the tables the ERW answers from\"])",
+   "log": [
+    "research: not answered (none: [\"PJM's prices and queues are not in the tables the ERW answers from\"])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.",
+   "as_expected": true
+  },
+  {
+   "id": "northern_virginia",
+   "question": "How long does a data center wait for a grid connection in Northern Virginia?",
+   "expected": "refused by the engine",
+   "pick": "none (none: ['Northern Virginia is in PJM, whose prices are not held'])",
+   "log": [
+    "research: not answered (none: ['Northern Virginia is in PJM, whose prices are not held'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse holds no table that answers this question as it is asked. Not held: Northern Virginia is in PJM, whose prices are not held.",
+   "as_expected": true
+  },
+  {
+   "id": "cost",
+   "question": "What does a large load pay to connect in ERCOT, and how long does it wait?",
+   "expected": "refused by the engine",
+   "pick": "none (measure: ['pay'])",
+   "log": [
+    "research: not answered (measure: ['What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?', 'pay'])"
+   ],
+   "outcome": "refused",
+   "refusal": "The warehouse cannot answer this as it is asked: it asks for pay, which the nearest answer it holds does not give (\"What waits for a grid connection do public filings state for large loads in ERCOT, in CAISO or in the Southwest Power Pool (each statement listed as written and counted; no durations are combined)?\").",
+   "as_expected": true
+  },
+  {
+   "id": "texas_example",
+   "question": "How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?",
+   "expected": "large_loads_texas_peak_share",
+   "pick": "large_loads_texas_peak_share",
+   "log": [
+    "research: large_loads_texas_peak_share picked (its words: large load, texas)",
+    "research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)"
+   ],
+   "outcome": "answered by large_loads_texas_peak_share",
+   "answers": "How many MW of large load had ERCOT approved to energize, and how many were observed running, in its latest report held?",
+   "subtitle": "In ERCOT's report of 2026-06-19, the newest the ERW holds, 8,927 MW of large load was approved to energize and 3,900 MW was observed running (each load's own highest hour, summed); together, at their highest hour, 3,675 MW",
+   "why": "ERCOT counted 8,927 MW of large loads with its approval to energize in the report of 2026-06-19; their highest hour drawing together was 3,675 MW. In the report of 2025-05-28 the figures were 6,874 MW and 3,441 MW. The warehouse holds 12 reports with both figures; the last it holds is the one above, and later reports are not in it. This stands in for New York's large-load waits against its rules, which the warehouse cannot answer honestly: NYISO's queue is held under a license the ERW does not have, and no New York rule stating a connection time is among the rules it may show.",
+   "numbers": {
+    "latest_report": "2026-06-19",
+    "approved_latest_mw": 8927.0,
+    "peak_latest_mw": 3675.0,
+    "share_latest_pct": 41.1672,
+    "earlier_report": "2025-05-28",
+    "approved_earlier_mw": 6874.0,
+    "peak_earlier_mw": 3441.0,
+    "share_earlier_pct": 50.0582,
+    "reports": 12,
+    "nonsimultaneous_latest_mw": 3900.0
+   },
+   "python_all_matched": true,
+   "stata": "not run here (no Stata on this machine)",
+   "source_line": "Source: ERCOT, ERW table ercot_large_load_status, read 2026-10-13.",
+   "rows_count": 12,
+   "as_expected": true
+  },
+  {
+   "id": "texas_i06",
+   "question": "How many MW of large loads has ERCOT approved to energize?",
+   "expected": "large_loads_texas_peak_share",
+   "pick": "large_loads_texas_peak_share",
+   "log": [
+    "research: large_loads_texas_peak_share picked (its words: large load, texas)",
+    "research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)"
+   ],
+   "outcome": "answered by large_loads_texas_peak_share",
+   "answers": "How many MW of large load had ERCOT approved to energize, and how many were observed running, in its latest report held?",
+   "subtitle": "In ERCOT's report of 2026-06-19, the newest the ERW holds, 8,927 MW of large load was approved to energize and 3,900 MW was observed running (each load's own highest hour, summed); together, at their highest hour, 3,675 MW",
+   "why": "ERCOT counted 8,927 MW of large loads with its approval to energize in the report of 2026-06-19; their highest hour drawing together was 3,675 MW. In the report of 2025-05-28 the figures were 6,874 MW and 3,441 MW. The warehouse holds 12 reports with both figures; the last it holds is the one above, and later reports are not in it. This stands in for New York's large-load waits against its rules, which the warehouse cannot answer honestly: NYISO's queue is held under a license the ERW does not have, and no New York rule stating a connection time is among the rules it may show.",
+   "numbers": {
+    "latest_report": "2026-06-19",
+    "approved_latest_mw": 8927.0,
+    "peak_latest_mw": 3675.0,
+    "share_latest_pct": 41.1672,
+    "earlier_report": "2025-05-28",
+    "approved_earlier_mw": 6874.0,
+    "peak_earlier_mw": 3441.0,
+    "share_earlier_pct": 50.0582,
+    "reports": 12,
+    "nonsimultaneous_latest_mw": 3900.0
+   },
+   "python_all_matched": true,
+   "stata": "not run here (no Stata on this machine)",
+   "source_line": "Source: ERCOT, ERW table ercot_large_load_status, read 2026-10-13.",
+   "rows_count": 12,
+   "as_expected": true
+  },
+  {
+   "id": "texas_f09",
+   "question": "How many MW of large load were observed running in ERCOT in its latest report?",
+   "expected": "large_loads_texas_peak_share",
+   "pick": "large_loads_texas_peak_share",
+   "log": [
+    "research: large_loads_texas_peak_share picked (its words: large load, texas)",
+    "research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)"
+   ],
+   "outcome": "answered by large_loads_texas_peak_share",
+   "answers": "How many MW of large load had ERCOT approved to energize, and how many were observed running, in its latest report held?",
+   "subtitle": "In ERCOT's report of 2026-06-19, the newest the ERW holds, 8,927 MW of large load was approved to energize and 3,900 MW was observed running (each load's own highest hour, summed); together, at their highest hour, 3,675 MW",
+   "why": "ERCOT counted 8,927 MW of large loads with its approval to energize in the report of 2026-06-19; their highest hour drawing together was 3,675 MW. In the report of 2025-05-28 the figures were 6,874 MW and 3,441 MW. The warehouse holds 12 reports with both figures; the last it holds is the one above, and later reports are not in it. This stands in for New York's large-load waits against its rules, which the warehouse cannot answer honestly: NYISO's queue is held under a license the ERW does not have, and no New York rule stating a connection time is among the rules it may show.",
+   "numbers": {
+    "latest_report": "2026-06-19",
+    "approved_latest_mw": 8927.0,
+    "peak_latest_mw": 3675.0,
+    "share_latest_pct": 41.1672,
+    "earlier_report": "2025-05-28",
+    "approved_earlier_mw": 6874.0,
+    "peak_earlier_mw": 3441.0,
+    "share_earlier_pct": 50.0582,
+    "reports": 12,
+    "nonsimultaneous_latest_mw": 3900.0
+   },
+   "python_all_matched": true,
+   "stata": "not run here (no Stata on this machine)",
+   "source_line": "Source: ERCOT, ERW table ercot_large_load_status, read 2026-10-13.",
+   "rows_count": 12,
+   "as_expected": true
+  },
+  {
+   "id": "generators",
+   "question": "How long did projects take from interconnection request to commercial operation in ERCOT?",
+   "expected": "interconnection_time",
+   "pick": "interconnection_time",
+   "log": [
+    "research: interconnection_time picked (its words: interconnect, how long)",
+    "research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)"
+   ],
+   "outcome": "answered by interconnection_time",
+   "answers": "How long did projects that reached operation in 2021 to 2025 in ERCOT take from interconnection request to operation? (no year was named: the five latest years of operation in the file)",
+   "subtitle": "The 322 projects that reached commercial operation in 2021 to 2025 in ERCOT took a median 45.5 months (3.8 years) from interconnection request to operation; half took between 29.9 and 56.4 months",
+   "why": "Berkeley Lab's Queued Up data file (2026 edition, through 2025), the projects in its region ERCOT that reached operation in 2021 to 2025 (no year was named: the five latest years of operation in the file): the months from request to operation of each, their median and quartiles, not weighted by MW (48,283 MW in all). Projects that withdrew or still wait are not counted, so this is the time the finished projects took, not the wait of a request made today.",
+   "numbers": {
+    "projects": 322,
+    "median_months": 45.55,
+    "p25_months": 29.9,
+    "p75_months": 56.375,
+    "mw": 48283.16
+   },
+   "python_all_matched": true,
+   "stata": "not run here (no Stata on this machine)",
+   "source_line": "Source: Berkeley Lab, ERW table interconnection_durations, read 2026-10-02.",
+   "rows_count": 322,
+   "as_expected": true
+  },
+  {
+   "id": "queue",
+   "question": "How many projects, and how many MW, are active in ERCOT's interconnection queue?",
+   "expected": "queue_mw",
+   "pick": "queue_mw",
+   "log": [
+    "research: queue_mw picked (its words: queue, interconnection, mw)",
+    "research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)"
+   ],
+   "outcome": "answered by queue_mw",
+   "answers": "How many projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?",
+   "subtitle": "1,639 projects, 430.2 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07",
+   "why": "ERCOT's own queue report, the latest read: the requests listed as active, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.",
+   "numbers": {
+    "projects": 1639,
+    "mw": 430232.65,
+    "hybrids": 0,
+    "unsplit": 0,
+    "mw_unsplit": 0,
+    "mw_single": 430232.65,
+    "largest_mw": 2992.0
+   },
+   "python_all_matched": true,
+   "stata": "not run here (no Stata on this machine)",
+   "source_line": "Source: ERCOT, ERW table ercot_interconnection_queue, read 2026-12-07.",
+   "rows_count": 1639,
+   "as_expected": true
+  }
+ ]
+}

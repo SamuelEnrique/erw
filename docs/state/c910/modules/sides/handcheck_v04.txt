@@ -1,0 +1,22 @@
+west (ercot:HB_WEST), 2025 in Central prevailing time:
+   rtm_intervals: by hand 35040 | card 35040 | match
+   rtm_negative_intervals: by hand 2650 | card 2650 | match
+   rtm_hours_any_negative: by hand 782 | card 782 | match
+   rtm_hours_mean_negative: by hand 638 | card 638 | match
+   dam_hours: by hand 8760 | card 8760 | match
+   dam_hours_negative: by hand 341 | card 341 | match
+   rtm_mean_usd: by hand 32.879 | card 32.879 | match
+   dam_mean_usd: by hand 33.736 | card 33.736 | match
+north (ercot:HB_NORTH), 2025 in Central prevailing time:
+   rtm_intervals: by hand 35040 | card 35040 | match
+   rtm_negative_intervals: by hand 949 | card 949 | match
+   rtm_hours_any_negative: by hand 296 | card 296 | match
+   rtm_hours_mean_negative: by hand 224 | card 224 | match
+   dam_hours: by hand 8760 | card 8760 | match
+   dam_hours_negative: by hand 0 | card 0 | match
+   rtm_mean_usd: by hand 32.016 | card 32.016 | match
+   dam_mean_usd: by hand 32.942 | card 32.942 | match
+compared on rtm_hours_mean_negative (Clock hours of 2025 whose mean real-time price was below zero): largest less smallest by hand 414 | card sides_apart 414 | match
+the card's sentence: Clock hours of 2025 whose mean real-time price was below zero: West 638 hours; North 224 hours
+the card's paragraph begins: Clock hours of 2025 whose mean real-time price was below zero: the largest, West (638 hours), less the smallest, North (224 hours), is 414 hours. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+RESULT: every figure matches

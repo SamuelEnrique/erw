@@ -1,0 +1,200 @@
+read 1,131,532 rows of carbon_intensity_hourly.csv; 2025 on the UTC clock: CAISO 8,614 hours with intensity_demand, ERCOT 8,664 hours with intensity_demand
+
+CAISO alone (gd02): 8,614 of the period's 8,760 hours (98.3%)
+  the card's first sentence: On an average day in 2025 on CAISO, the cleanest hour of the day began at 15:00 with 158.9 kg of CO2 per MWh and the dirtiest at 02:00 with 226.8 kg, 67.9 kg apart (Pacific standard time), over the 8,614 hours it holds (98.3% of the period's 8,760)
+    hours counted                          hand         8614   card         8614   same
+    hours of the period                    hand         8760   card         8760   same
+  CAISO, local standard time UTC-8: 24 of 24 hours of the day held on at least 95 percent of 365 days (fewest days in an hour of the day: 358)
+    CAISO mean of every hour counted       hand     189.9517   card     189.9517   same
+    CAISO 00:00 (359 days)                 hand     221.5621   card     221.5621   same
+    CAISO 01:00 (359 days)                 hand     225.0244   card     225.0244   same
+    CAISO 02:00 (359 days)                 hand     226.8084   card     226.8084   same
+    CAISO 03:00 (359 days)                 hand     223.8227   card     223.8227   same
+    CAISO 04:00 (359 days)                 hand     212.9071   card     212.9071   same
+    CAISO 05:00 (359 days)                 hand     196.3733   card     196.3733   same
+    CAISO 06:00 (359 days)                 hand     179.1926   card     179.1926   same
+    CAISO 07:00 (359 days)                 hand     171.3685   card     171.3685   same
+    CAISO 08:00 (359 days)                 hand     174.0200   card       174.02   same
+    CAISO 09:00 (359 days)                 hand     179.9420   card      179.942   same
+    CAISO 10:00 (359 days)                 hand     184.3978   card     184.3978   same
+    CAISO 11:00 (358 days)                 hand     183.8211   card     183.8211   same
+    CAISO 12:00 (359 days)                 hand     178.0648   card     178.0648   same
+    CAISO 13:00 (359 days)                 hand     168.4139   card     168.4139   same
+    CAISO 14:00 (358 days)                 hand     159.3205   card     159.3205   same
+    CAISO 15:00 (359 days)                 hand     158.9459   card     158.9459   same
+    CAISO 16:00 (359 days)                 hand     166.7216   card     166.7216   same
+    CAISO 17:00 (359 days)                 hand     169.6076   card     169.6076   same
+    CAISO 18:00 (359 days)                 hand     174.4734   card     174.4734   same
+    CAISO 19:00 (359 days)                 hand     180.5893   card     180.5893   same
+    CAISO 20:00 (359 days)                 hand     192.3354   card     192.3354   same
+    CAISO 21:00 (359 days)                 hand     201.0851   card     201.0851   same
+    CAISO 22:00 (359 days)                 hand     211.6863   card     211.6863   same
+    CAISO 23:00 (359 days)                 hand     218.2554   card     218.2554   same
+    CAISO hours of the day ranked          hand           24   card           24   same
+    CAISO cleanest hour                    hand           15   card           15   same
+    CAISO cleanest kg per MWh              hand     158.9459   card     158.9459   same
+    CAISO dirtiest hour                    hand            2   card            2   same
+    CAISO dirtiest kg per MWh              hand     226.8084   card     226.8084   same
+    CAISO kg apart                         hand      67.8625   card      67.8625   same
+    CAISO cleanest as the card prints it:   158.9 kg   in the first sentence
+    CAISO dirtiest as the card prints it:   226.8 kg   in the first sentence
+    CAISO apart as the card prints it:    67.9 kg   in the first sentence
+    CAISO cleanest hour as the card prints it: 15:00   in the first sentence
+    CAISO dirtiest hour as the card prints it: 02:00   in the first sentence
+
+ERCOT alone: 8,664 of the period's 8,760 hours (98.9%)
+  the card's first sentence: On an average day in 2025 on ERCOT, the cleanest hour of the day began at 10:00 with 248.3 kg of CO2 per MWh and the dirtiest at 20:00 with 360.1 kg, 111.8 kg apart (Central standard time), over the 8,664 hours it holds (98.9% of the period's 8,760)
+    hours counted                          hand         8664   card         8664   same
+    hours of the period                    hand         8760   card         8760   same
+  ERCOT, local standard time UTC-6: 24 of 24 hours of the day held on at least 95 percent of 365 days (fewest days in an hour of the day: 361)
+    ERCOT mean of every hour counted       hand     314.6318   card     314.6318   same
+    ERCOT 00:00 (361 days)                 hand     342.7891   card     342.7891   same
+    ERCOT 01:00 (361 days)                 hand     342.8223   card     342.8223   same
+    ERCOT 02:00 (361 days)                 hand     344.0142   card     344.0142   same
+    ERCOT 03:00 (361 days)                 hand     346.5817   card     346.5817   same
+    ERCOT 04:00 (361 days)                 hand     352.9101   card     352.9101   same
+    ERCOT 05:00 (361 days)                 hand     358.8796   card     358.8796   same
+    ERCOT 06:00 (361 days)                 hand     352.8378   card     352.8378   same
+    ERCOT 07:00 (361 days)                 hand     317.8043   card     317.8043   same
+    ERCOT 08:00 (361 days)                 hand     277.4533   card     277.4533   same
+    ERCOT 09:00 (361 days)                 hand     254.3954   card     254.3954   same
+    ERCOT 10:00 (361 days)                 hand     248.3467   card     248.3467   same
+    ERCOT 11:00 (361 days)                 hand     249.3663   card     249.3663   same
+    ERCOT 12:00 (361 days)                 hand     252.9322   card     252.9322   same
+    ERCOT 13:00 (361 days)                 hand     256.1368   card     256.1368   same
+    ERCOT 14:00 (361 days)                 hand     259.8303   card     259.8303   same
+    ERCOT 15:00 (361 days)                 hand     265.0975   card     265.0975   same
+    ERCOT 16:00 (361 days)                 hand     283.7655   card     283.7655   same
+    ERCOT 17:00 (361 days)                 hand     321.4925   card     321.4925   same
+    ERCOT 18:00 (361 days)                 hand     351.2110   card      351.211   same
+    ERCOT 19:00 (361 days)                 hand     359.8704   card     359.8704   same
+    ERCOT 20:00 (361 days)                 hand     360.1084   card     360.1084   same
+    ERCOT 21:00 (361 days)                 hand     356.7957   card     356.7957   same
+    ERCOT 22:00 (361 days)                 hand     350.6386   card     350.6386   same
+    ERCOT 23:00 (361 days)                 hand     345.0841   card     345.0841   same
+    ERCOT hours of the day ranked          hand           24   card           24   same
+    ERCOT cleanest hour                    hand           10   card           10   same
+    ERCOT cleanest kg per MWh              hand     248.3467   card     248.3467   same
+    ERCOT dirtiest hour                    hand           20   card           20   same
+    ERCOT dirtiest kg per MWh              hand     360.1084   card     360.1084   same
+    ERCOT kg apart                         hand     111.7617   card     111.7617   same
+    ERCOT cleanest as the card prints it:   248.3 kg   in the first sentence
+    ERCOT dirtiest as the card prints it:   360.1 kg   in the first sentence
+    ERCOT apart as the card prints it:   111.8 kg   in the first sentence
+    ERCOT cleanest hour as the card prints it: 10:00   in the first sentence
+    ERCOT dirtiest hour as the card prints it: 20:00   in the first sentence
+
+ERCOT and CAISO, the hours both hold: 8,518 of the period's 8,760 hours (97.2%)
+  the card's first sentence: On an average day in 2025, the dirtiest hour of the day carried 111.7 kg of CO2 per MWh more than the cleanest on ERCOT (249.0 kg in the hour from 10:00, 360.7 kg from 20:00, Central standard time) and 67.8 kg more on CAISO (158.6 kg in the hour from 15:00, 226.5 kg from 02:00, Pacific standard time), over the same 8,518 hours every grid compared holds (97.2% of the period's 8,760)
+    hours counted                          hand         8518   card         8518   same
+    hours of the period                    hand         8760   card         8760   same
+  ERCOT, local standard time UTC-6: 24 of 24 hours of the day held on at least 95 percent of 365 days (fewest days in an hour of the day: 354)
+    ERCOT mean of every hour counted       hand     315.2195   card     315.2195   same
+    ERCOT 00:00 (355 days)                 hand     343.4602   card     343.4602   same
+    ERCOT 01:00 (355 days)                 hand     343.4553   card     343.4553   same
+    ERCOT 02:00 (355 days)                 hand     344.6109   card     344.6109   same
+    ERCOT 03:00 (355 days)                 hand     347.0363   card     347.0363   same
+    ERCOT 04:00 (355 days)                 hand     353.3652   card     353.3652   same
+    ERCOT 05:00 (355 days)                 hand     359.3678   card     359.3678   same
+    ERCOT 06:00 (355 days)                 hand     353.2660   card      353.266   same
+    ERCOT 07:00 (355 days)                 hand     317.9805   card     317.9805   same
+    ERCOT 08:00 (355 days)                 hand     278.0727   card     278.0727   same
+    ERCOT 09:00 (355 days)                 hand     254.9998   card     254.9998   same
+    ERCOT 10:00 (355 days)                 hand     249.0228   card     249.0228   same
+    ERCOT 11:00 (355 days)                 hand     250.1039   card     250.1039   same
+    ERCOT 12:00 (355 days)                 hand     253.6692   card     253.6692   same
+    ERCOT 13:00 (354 days)                 hand     256.7670   card      256.767   same
+    ERCOT 14:00 (355 days)                 hand     260.6568   card     260.6568   same
+    ERCOT 15:00 (355 days)                 hand     265.8563   card     265.8563   same
+    ERCOT 16:00 (354 days)                 hand     284.3491   card     284.3491   same
+    ERCOT 17:00 (355 days)                 hand     321.7602   card     321.7602   same
+    ERCOT 18:00 (355 days)                 hand     351.5554   card     351.5554   same
+    ERCOT 19:00 (355 days)                 hand     360.3989   card     360.3989   same
+    ERCOT 20:00 (355 days)                 hand     360.7186   card     360.7186   same
+    ERCOT 21:00 (355 days)                 hand     357.4418   card     357.4418   same
+    ERCOT 22:00 (355 days)                 hand     351.3158   card     351.3158   same
+    ERCOT 23:00 (355 days)                 hand     345.7849   card     345.7849   same
+    ERCOT hours of the day ranked          hand           24   card           24   same
+    ERCOT cleanest hour                    hand           10   card           10   same
+    ERCOT cleanest kg per MWh              hand     249.0228   card     249.0228   same
+    ERCOT dirtiest hour                    hand           20   card           20   same
+    ERCOT dirtiest kg per MWh              hand     360.7186   card     360.7186   same
+    ERCOT kg apart                         hand     111.6958   card     111.6958   same
+    ERCOT cleanest as the card prints it:   249.0 kg   in the first sentence
+    ERCOT dirtiest as the card prints it:   360.7 kg   in the first sentence
+    ERCOT apart as the card prints it:   111.7 kg   in the first sentence
+    ERCOT cleanest hour as the card prints it: 10:00   in the first sentence
+    ERCOT dirtiest hour as the card prints it: 20:00   in the first sentence
+  CAISO, local standard time UTC-8: 24 of 24 hours of the day held on at least 95 percent of 365 days (fewest days in an hour of the day: 354)
+    CAISO mean of every hour counted       hand     189.5462   card     189.5462   same
+    CAISO 00:00 (355 days)                 hand     221.2013   card     221.2013   same
+    CAISO 01:00 (355 days)                 hand     224.6574   card     224.6574   same
+    CAISO 02:00 (355 days)                 hand     226.4508   card     226.4508   same
+    CAISO 03:00 (355 days)                 hand     223.4277   card     223.4277   same
+    CAISO 04:00 (355 days)                 hand     212.4666   card     212.4666   same
+    CAISO 05:00 (355 days)                 hand     195.8979   card     195.8979   same
+    CAISO 06:00 (355 days)                 hand     178.7877   card     178.7877   same
+    CAISO 07:00 (355 days)                 hand     171.0138   card     171.0138   same
+    CAISO 08:00 (355 days)                 hand     173.8401   card     173.8401   same
+    CAISO 09:00 (355 days)                 hand     179.6289   card     179.6289   same
+    CAISO 10:00 (355 days)                 hand     183.9802   card     183.9802   same
+    CAISO 11:00 (354 days)                 hand     183.3124   card     183.3124   same
+    CAISO 12:00 (355 days)                 hand     177.4674   card     177.4674   same
+    CAISO 13:00 (355 days)                 hand     167.7293   card     167.7293   same
+    CAISO 14:00 (354 days)                 hand     158.7283   card     158.7283   same
+    CAISO 15:00 (355 days)                 hand     158.6246   card     158.6246   same
+    CAISO 16:00 (355 days)                 hand     166.2339   card     166.2339   same
+    CAISO 17:00 (355 days)                 hand     169.2216   card     169.2216   same
+    CAISO 18:00 (355 days)                 hand     174.0495   card     174.0495   same
+    CAISO 19:00 (355 days)                 hand     180.1634   card     180.1634   same
+    CAISO 20:00 (355 days)                 hand     192.0436   card     192.0436   same
+    CAISO 21:00 (355 days)                 hand     200.8316   card     200.8316   same
+    CAISO 22:00 (355 days)                 hand     211.3723   card     211.3723   same
+    CAISO 23:00 (355 days)                 hand     217.8734   card     217.8734   same
+    CAISO hours of the day ranked          hand           24   card           24   same
+    CAISO cleanest hour                    hand           15   card           15   same
+    CAISO cleanest kg per MWh              hand     158.6246   card     158.6246   same
+    CAISO dirtiest hour                    hand            2   card            2   same
+    CAISO dirtiest kg per MWh              hand     226.4508   card     226.4508   same
+    CAISO kg apart                         hand      67.8262   card      67.8262   same
+    CAISO cleanest as the card prints it:   158.6 kg   in the first sentence
+    CAISO dirtiest as the card prints it:   226.5 kg   in the first sentence
+    CAISO apart as the card prints it:    67.8 kg   in the first sentence
+    CAISO cleanest hour as the card prints it: 15:00   in the first sentence
+    CAISO dirtiest hour as the card prints it: 02:00   in the first sentence
+
+On no card. Which way the clock runs: the 24 means of intensity_generation (CO2 generated over net generation), every hour held in 2025, on the same local standard clock
+  CAISO (8,611 hours): lowest at 15:00, highest at 02:00
+    00:207 01:214 02:218 03:215 04:206 05:194 06:179 07:170 08:171 09:176 10:180 11:179 12:171 13:159 14:146 15:136 16:141 17:149 18:155 19:160 20:166 21:179 22:194 23:201
+  ERCOT (8,664 hours): lowest at 10:00, highest at 20:00
+    00:343 01:343 02:344 03:346 04:353 05:359 06:353 07:318 08:277 09:254 10:248 11:249 12:253 13:256 14:260 15:265 16:284 17:321 18:351 19:360 20:360 21:357 22:350 23:345
+
+On no card. Month by month (local standard months): the hour of the day with the lowest and the highest mean intensity_demand, and the mean at 12:00
+  CAISO 2024-12: lowest 17:00 199.5, highest 22:00 248.6, at 12:00 not held (8 hours)
+  CAISO 2025-01: lowest 09:00 180.4, highest 02:00 267.6, at 12:00 197.3 (744 hours)
+  CAISO 2025-02: lowest 08:00 151.7, highest 02:00 233.3, at 12:00 180.2 (672 hours)
+  CAISO 2025-03: lowest 07:00 124.1, highest 02:00 185.9, at 12:00 167.9 (672 hours)
+  CAISO 2025-04: lowest 06:00 113.3, highest 01:00 173.8, at 12:00 163.4 (720 hours)
+  CAISO 2025-05: lowest 06:00 122.9, highest 02:00 181.4, at 12:00 154.8 (744 hours)
+  CAISO 2025-06: lowest 15:00 119.7, highest 02:00 184.6, at 12:00 144.7 (720 hours)
+  CAISO 2025-07: lowest 15:00 127.6, highest 02:00 209.6, at 12:00 156.0 (743 hours)
+  CAISO 2025-08: lowest 14:00 158.8, highest 02:00 247.8, at 12:00 173.4 (744 hours)
+  CAISO 2025-09: lowest 14:00 164.3, highest 02:00 267.0, at 12:00 184.0 (720 hours)
+  CAISO 2025-10: lowest 14:00 182.6, highest 02:00 275.0, at 12:00 211.1 (711 hours)
+  CAISO 2025-11: lowest 07:00 208.5, highest 02:00 281.0, at 12:00 239.9 (681 hours)
+  CAISO 2025-12: lowest 14:00 158.7, highest 02:00 218.0, at 12:00 169.0 (735 hours)
+  ERCOT 2024-12: lowest 23:00 363.3, highest 18:00 441.3, at 12:00 not held (6 hours)
+  ERCOT 2025-01: lowest 14:00 292.0, highest 18:00 400.5, at 12:00 292.9 (744 hours)
+  ERCOT 2025-02: lowest 13:00 249.7, highest 18:00 360.4, at 12:00 252.0 (672 hours)
+  ERCOT 2025-03: lowest 11:00 175.3, highest 19:00 314.7, at 12:00 178.9 (744 hours)
+  ERCOT 2025-04: lowest 11:00 195.0, highest 20:00 321.7, at 12:00 199.1 (720 hours)
+  ERCOT 2025-05: lowest 09:00 235.6, highest 20:00 366.5, at 12:00 240.4 (744 hours)
+  ERCOT 2025-06: lowest 09:00 242.4, highest 05:00 361.5, at 12:00 263.1 (720 hours)
+  ERCOT 2025-07: lowest 10:00 266.6, highest 05:00 392.4, at 12:00 280.0 (744 hours)
+  ERCOT 2025-08: lowest 10:00 286.6, highest 05:00 414.6, at 12:00 303.5 (744 hours)
+  ERCOT 2025-09: lowest 10:00 268.8, highest 06:00 415.5, at 12:00 290.8 (720 hours)
+  ERCOT 2025-10: lowest 10:00 248.9, highest 19:00 382.1, at 12:00 268.8 (744 hours)
+  ERCOT 2025-11: lowest 10:00 225.0, highest 18:00 344.6, at 12:00 228.8 (720 hours)
+  ERCOT 2025-12: lowest 13:00 231.5, highest 18:00 336.4, at 12:00 233.1 (642 hours)
+
+figures that differ: 0

@@ -1,0 +1,60 @@
+== spot_price_years: the three wordings
+wording 1: What did Henry Hub average in each of the last five whole years, and what was the largest change from one year to the next?
+   picked by: spot_price_years | python_all_matched: True (26 numbers printed) | Stata: not run here (no Stata on this machine)
+   answers: What did Henry Hub natural gas average in each whole year from 2021 to 2025, and what was the largest change from one year to the next? (the last 5 whole years held)
+   subtitle: Henry Hub natural gas averaged USD 3.52 per MMBtu in 2025, the latest of the whole years 2021 to 2025; the largest change from one year to the next was a fall of USD 3.91 (60.7%) from 2022 to 2023
+wording 2: Henry Hub natural gas spot price by year for the past five years: what was each year's average, and the biggest move between two years running?
+   picked by: spot_price_years | python_all_matched: True (26 numbers printed) | Stata: not run here (no Stata on this machine)
+   answers: What did Henry Hub natural gas average in each whole year from 2021 to 2025, and what was the largest change from one year to the next? (the last 5 whole years held)
+   subtitle: Henry Hub natural gas averaged USD 3.52 per MMBtu in 2025, the latest of the whole years 2021 to 2025; the largest change from one year to the next was a fall of USD 3.91 (60.7%) from 2022 to 2023
+wording 3: Year by year, what was the average Henry Hub spot price in each of the last 5 whole years, and which change from one year to the next was largest?
+   picked by: spot_price_years | python_all_matched: True (26 numbers printed) | Stata: not run here (no Stata on this machine)
+   answers: What did Henry Hub natural gas average in each whole year from 2021 to 2025, and what was the largest change from one year to the next? (the last 5 whole years held)
+   subtitle: Henry Hub natural gas averaged USD 3.52 per MMBtu in 2025, the latest of the whole years 2021 to 2025; the largest change from one year to the next was a fall of USD 3.91 (60.7%) from 2022 to 2023
+three wordings: all picked by spot_price_years: True; numbers equal: True; every Python file matched: True; RESULT PASS
+numbers of the card that are figures and that the Python file did not print: []
+
+== the question of the thirty, l04 (expected: answer): What did Henry Hub average in each of the last five whole years, and what was the largest change from one year to the next?
+   it is wording 1 as typed: True; EXAMPLE is the same: True
+   why: EIA's daily spot price, series RNGWHHD, USD per MMBtu, as the warehouse holds it (eia_fuel_spot_prices, variable spot_price): the plain mean of each calendar year's trading days (the last 5 whole years held). 2021: USD 3.89 over 251 trading days; 2022: USD 6.45 over 250 trading days; 2023: USD 2.53 over 249 trading days; 2024: USD 2.19 over 251 trading days; 2025: USD 3.52 over 247 trading days. A year is read only when it is over in the table and holds trading days in each of its twelve months. 2026 is not over in the table (its latest trading day held is 2026-12-08) and is not in it. The change from one year to the next is taken between the unrounded means of consecutive years. In percent the largest change was another: a rise of USD 2.55 (65.5%) from 2021 to 2022. The highest of these years was 2022 and the lowest 2024. Days without a published value are not in the table and are not filled. Left out: a spot price at the hub is not a delivered price (no transport, basis or distribution charge), and prices are in each year's own dollars.
+   source: Source: EIA, ERW table eia_fuel_spot_prices, read 2026-09-29.
+   chart: {"kind": "bars_free", "x": ["2021", "2022", "2023", "2024", "2025"], "x_label": "Calendar year (each whole in the table)", "series": [{"name": "Henry Hub natural gas, mean of the year's trading days, USD per MMBtu", "type": "bar", "unit": "USD per MMBtu", "values": [3.8943, 6.4468, 2.5336, 2.1905, 3.5186]}], "y_left_label": "USD per MMBtu", "decimals": 2}
+   callouts: [{"label": "Henry Hub natural gas, the largest change from one year to the next", "before": {"period": "2022", "text": "USD 6.45"}, "after": {"period": "2023", "text": "USD 2.53"}, "unit": "per MMBtu"}, {"label": "Henry Hub natural gas, the largest change in percent", "before": {"period": "2021", "text": "USD 3.89"}, "after": {"period": "2022", "text": "USD 6.45"}, "unit": "per MMBtu"}]
+   numbers: {"years": 5, "first_year": 2021, "last_year": 2025, "mean_last_usd": 3.5186234817813764, "mean_2021": 3.8943027888446218, "days_2021": 251, "mean_2022": 6.4468000000000005, "days_2022": 250, "mean_2023": 2.533574297188755, "days_2023": 249, "mean_2024": 2.190478087649402, "days_2024": 251, "mean_2025": 3.5186234817813764, "days_2025": 247, "largest_change_from": 2022, "largest_change_to": 2023, "largest_change_usd": -3.913226, "largest_change_pct": -60.700281, "largest_pct_from": 2021, "largest_pct_to": 2022, "largest_pct_change_pct": 65.544395, "largest_pct_change_usd": 2.552497, "highest_year": 2022, "highest_usd": 6.4468000000000005, "lowest_year": 2024, "lowest_usd": 2.190478087649402}
+
+== questions it must not answer
+REFUSED by spot_price_years: What did propane at Mont Belvieu average in each of the last five whole years?
+      The warehouse holds no table that answers this question as it is asked. Not held: the question names propane; this answer reads the years of WTI crude, Brent crude and Henry Hub natural gas, and a refined product's spot price is held for a day, a month or one year (the one-day spot card).
+REFUSED by the engine before any module (measure: ['What did WTI crude, Brent crude or Henry Hub natural gas average in each of the last whole years (two to ten, or since a year named), and what was the largest change from one year to the next?', 'a condition the answer does not apply (real terms)']): What did Henry Hub average in each of the last five whole years in real terms?
+REFUSED by spot_price_years: What did Henry Hub average in each of the last twelve whole years?
+      The warehouse holds no table that answers this question as it is asked. Not held: the question asks for the last twelve years; this answer reads a number of whole years from two to ten, or the whole years since a year named.
+REFUSED by spot_price_years: What did Henry Hub average each year since 1990?
+      The warehouse holds no table that answers this question as it is asked. Not held: not every year from 1990 to 2025 is whole in the table: 1990 is not held (the table's trading days run from 1997-01-07 to 2026-12-08); the whole years held run from 1997 to 2025.
+REFUSED by spot_price_years: What did Henry Hub and WTI average in each of the last five whole years?
+      The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one spot price; this answer reads one.
+REFUSED by the engine before any module (none: ['the ERW answers from what was published, not forecasts']): What will Henry Hub average in each of the next five years?
+REFUSED by the engine before any module (held: ['NYISO']): What did the day-ahead price in New York average in each of the last five whole years?
+LEFT to spot_price_day: What did Henry Hub average in each month of the last five years?
+REFUSED by the engine before any module (none: no module matches): What was the median Henry Hub spot price in each of the last five whole years?
+LEFT to spot_price_day: What was the spot price of Henry Hub natural gas on the latest trading day held, against a year before?
+LEFT to spot_price_day: What did Henry Hub average in 2025?
+LEFT to spot_price_day: What did WTI average over 2025 against 2024?
+
+== what else it reads from a question
+spot_price_years | matched True: What did WTI average each year since 2019, and what was the largest change from one year to the next?
+      WTI crude at Cushing averaged USD 65.39 per barrel in 2025, the latest of the whole years 2019 to 2025; the largest change from one year to the next was a rise of USD 28.97 (74.0%) from 2020 to 2021
+      answers: What did WTI crude at Cushing average in each whole year from 2019 to 2025, and what was the largest change from one year to the next? (every whole year since 2019)
+spot_price_years | matched True: What did Brent average in each of the last ten whole years?
+      Brent crude averaged USD 69.14 per barrel in 2025, the latest of the whole years 2016 to 2025; the largest change from one year to the next was a rise of USD 30.20 (42.6%) from 2021 to 2022
+      answers: What did Brent crude average in each whole year from 2016 to 2025, and what was the largest change from one year to the next? (the last 10 whole years held)
+spot_price_years | matched True: What did Henry Hub average by year from 2015 to 2020?
+      Henry Hub natural gas averaged USD 2.03 per MMBtu in 2020, the latest of the whole years 2015 to 2020; the largest change from one year to the next was a fall of USD 0.59 (18.7%) from 2018 to 2019
+      answers: What did Henry Hub natural gas average in each whole year from 2015 to 2020, and what was the largest change from one year to the next? (the years named)
+spot_price_years | matched True: What did West Texas Intermediate average year by year?
+      WTI crude at Cushing averaged USD 65.39 per barrel in 2025, the latest of the whole years 2021 to 2025; the largest change from one year to the next was a rise of USD 26.88 (39.4%) from 2021 to 2022
+      answers: What did WTI crude at Cushing average in each whole year from 2021 to 2025, and what was the largest change from one year to the next? (no number of years was named: the five latest whole years held)
+spot_price_years | matched True: What did Henry Hub average in each of the last two whole years?
+      Henry Hub natural gas averaged USD 3.52 per MMBtu in 2025, the latest of the whole years 2024 to 2025; the largest change from one year to the next was a rise of USD 1.33 (60.6%) from 2024 to 2025
+      answers: What did Henry Hub natural gas average in each whole year from 2024 to 2025, and what was the largest change from one year to the next? (the last 2 whole years held)
+
+== the stored files of the EXAMPLE question: ['engine_log.txt', 'erw_2026_research_spot_price_years.csv', 'handcheck.out', 'prove.out', 'spot_price_years.do', 'spot_price_years.json', 'spot_price_years.py', 'three_wordings.json']

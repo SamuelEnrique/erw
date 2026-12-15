@@ -1,0 +1,69 @@
+====================================================================================================
+e1 | What was the average day-ahead price at ERCOT's North hub in the summer of 2025?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: What were the mean day-ahead and real-time prices at ERCOT's North hub over the summer of 2025 (June, July and August), and the gap between them? (the summer of the year named, read as June, July and August)
+sentence: The day-ahead price at ERCOT's North hub averaged USD 35.40 per MWh over the summer of 2025 (June, July and August); the real-time price averaged USD 32.07, so day-ahead ran USD 3.33 above real-time
+why: ERCOT's settlement point prices at the hub (HB_NORTH), as the warehouse holds them: the plain mean of the 2,208 day-ahead hours and of the 8,832 real-time 15-minute intervals of the summer of 2025 (June, July and August) in Central prevailing time (the summer of the year named, read as June, July and August); not weighted by load. The highest real-time interval was USD 1,757.21, beginning 11 July 2025, 21:00 Central; 17 intervals were below zero.
+numbers: {"dam_hours": 2208, "rtm_intervals": 8832, "dam_mean_usd": 35.40467391304348, "rtm_mean_usd": 32.07247961956522, "gap_usd": 3.33219429347826, "rtm_max_usd": 1757.21, "rtm_max_interval_utc": "2025-07-12T02:00:00Z", "dam_max_usd": 500.0, "dam_max_hour_utc": "2025-07-31T00:00:00Z", "rtm_negative_intervals": 17, "rtm_hours_any_negative": 8, "rtm_hours_mean_negative": 3, "dam_hours_negative": 0}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 10.1
+====================================================================================================
+e2 | What was the average day-ahead price at ERCOT's North hub in the summer of 2025, against the summer of 2024?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: side by side, 2025 against 2024: ercot_hub_price is asked once a side || research: the Python file printed 23 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: Side by side, 2025 against 2024: (2025) What were the mean day-ahead and real-time prices at ERCOT's North hub over the summer of 2025 (June, July and August), and the gap between them? (the summer of the year named, read as June, July and August); (2024) What were the mean day-ahead and real-time prices at ERCOT's North hub over the summer of 2024 (June, July and August), and the gap between them? (the summer of the year named, read as June, July and August)
+sentence: The day-ahead price at ERCOT's North hub averaged USD 35.40 per MWh over the summer of 2025 (June, July and August); the real-time price averaged USD 32.07, so day-ahead ran USD 3.33 above real-time; The day-ahead price at ERCOT's North hub averaged USD 28.62 per MWh over the summer of 2024 (June, July and August); the real-time price averaged USD 28.01, so day-ahead ran USD 0.61 above real-time
+why: Mean day-ahead price over the summer of the year (June, July and August): the largest, 2025 (USD 35.40 per MWh), less the smallest, 2024 (USD 28.62 per MWh), is USD 6.78 per MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+2025: The day-ahead price at ERCOT's North hub averaged USD 35.40 per MWh over the summer of 2025 (June, July and August); the real-time price averaged USD 32.07, so day-ahead ran USD 3.33 above real-time. ERCOT's settlement point prices at the hub (HB_NORTH), as the warehouse holds them: the plain mean of the 2,208 day-ahead hours and of the 8,832 real-time 15-minute intervals of the summer of 2025 (June, July and August) in Central prevailing time (the summer of the year named, read as June, July and August); not weighted by load. The highest real-time interval was USD 1,757.21, beginning 11 July 2025, 21:00 Central; 17 intervals were below zero.
+
+2024: The day-ahead price at ERCOT's North hub averaged USD 28.62 per MWh over the summer of 2024 (June, July and August); the real-time price averaged USD 28.01, so day-ahead ran USD 0.61 above real-time. ERCOT's settlement point prices at the hub (HB_NORTH), as the warehouse holds them: the plain mean of the 2,208 day-ahead hours and of the 8,832 real-time 15-minute intervals of the summer of 2024 (June, July and August) in Central prevailing time (the summer of the year named, read as June, July and August); not weighted by load. The highest real-time interval was USD 4,853.08, beginning 20 August 2024, 19:30 Central; 6 intervals were below zero.
+numbers: {"y2025_dam_hours": 2208, "y2025_rtm_intervals": 8832, "y2025_dam_mean_usd": 35.40467391304348, "y2025_rtm_mean_usd": 32.07247961956522, "y2025_gap_usd": 3.33219429347826, "y2025_rtm_max_usd": 1757.21, "y2025_rtm_max_interval_utc": "2025-07-12T02:00:00Z", "y2025_dam_max_usd": 500.0, "y2025_dam_max_hour_utc": "2025-07-31T00:00:00Z", "y2025_rtm_negative_intervals": 17, "y2025_rtm_hours_any_negative": 8, "y2025_rtm_hours_mean_negative": 3, "y2025_dam_hours_negative": 0, "y2024_dam_hours": 2208, "y2024_rtm_intervals": 8832, "y2024_dam_mean_usd": 28.619877717391304, "y2024_rtm_mean_usd": 28.012441123188406, "y2024_gap_usd": 0.6074365942028983, "y2024_rtm_max_usd": 4853.08, "y2024_rtm_max_interval_utc": "2024-08-21T00:30:00Z", "y2024_dam_max_usd": 852.6, "y2024_dam_max_hour_utc": "2024-08-07T00:00:00Z", "y2024_rtm_negative_intervals": 6, "y2024_rtm_hours_any_negative": 3, "y2024_rtm_hours_mean_negative": 1, "y2024_dam_hours_negative": 0, "sides_apart": 6.784796}
+python all matched: True | 23 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 19.0
+====================================================================================================
+e3 | In how many hours of the summer of 2025 was the real-time price at ERCOT's West hub above USD 100 per MWh?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: the Python file printed 15 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: What were the mean day-ahead and real-time prices at ERCOT's West hub over the summer of 2025 (June, July and August), and the gap between them? (the summer of the year named, read as June, July and August)
+sentence: In the summer of 2025 (June, July and August), the real-time price at ERCOT's West hub was above USD 100 per MWh in 213 of its 8,832 15-minute intervals: 86 clock hours held at least one such interval, and in 54 the hour's mean was above it; the day-ahead price was above it in 58 of 2,208 hours
+why: ERCOT's settlement point prices at the hub (HB_WEST), as the warehouse holds them: the plain mean of the 2,208 day-ahead hours and of the 8,832 real-time 15-minute intervals of the summer of 2025 (June, July and August) in Central prevailing time (the summer of the year named, read as June, July and August); not weighted by load. The highest real-time interval was USD 1,758.57, beginning 11 July 2025, 21:00 Central; 221 intervals were below zero.
+numbers: {"dam_hours": 2208, "rtm_intervals": 8832, "dam_mean_usd": 36.41192934782608, "rtm_mean_usd": 33.40499433876811, "gap_usd": 3.006935009057969, "rtm_max_usd": 1758.57, "rtm_max_interval_utc": "2025-07-12T02:00:00Z", "dam_max_usd": 514.32, "dam_max_hour_utc": "2025-07-31T01:00:00Z", "rtm_negative_intervals": 221, "rtm_hours_any_negative": 69, "rtm_hours_mean_negative": 52, "dam_hours_negative": 28, "threshold_usd": 100.0, "rtm_intervals_above": 213, "rtm_hours_any_above": 86, "rtm_hours_mean_above": 54, "dam_hours_above": 58}
+python all matched: True | 15 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 9.4
+====================================================================================================
+e4 | What was the average real-time price at ERCOT's Houston hub last summer?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: ercot_hub_price not answered (the question names a summer this answer does not read (last, this, each summer, or a part of one); it reads the summer of a year named, as June, July and August of that year)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a summer this answer does not read (last, this, each summer, or a part of one); it reads the summer of a year named, as June, July and August of that year.
+seconds: 0.0
+====================================================================================================
+e5 | What was the average day-ahead price at ERCOT's North hub in the winter of 2025?
+log: research: not answered (measure: ['What was the mean day-ahead and real-time price at an ERCOT trading hub (North, Houston, South, West or the hub average) over a month or a year, and the gap between them?', 'a condition the answer does not apply (winter)'])
+REFUSED: The warehouse cannot answer this as it is asked: it asks for a condition the answer does not apply (winter), which the nearest answer it holds does not give ("What was the mean day-ahead and real-time price at an ERCOT trading hub (North, Houston, South, West or the hub average) over a month or a year, and the gap between them?").
+seconds: 0.0
+====================================================================================================
+e6 | What was the average day-ahead price at ERCOT's North hub in 2025?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: What were the mean day-ahead and real-time prices at ERCOT's North hub over 2025, and the gap between them? (the year named)
+sentence: The day-ahead price at ERCOT's North hub averaged USD 32.94 per MWh over 2025; the real-time price averaged USD 32.02, so day-ahead ran USD 0.93 above real-time
+why: ERCOT's settlement point prices at the hub (HB_NORTH), as the warehouse holds them: the plain mean of the 8,760 day-ahead hours and of the 35,040 real-time 15-minute intervals of 2025 in Central prevailing time (the year named); not weighted by load. The highest real-time interval was USD 3,740.11, beginning 7 April 2025, 06:45 Central; 949 intervals were below zero.
+numbers: {"dam_hours": 8760, "rtm_intervals": 35040, "dam_mean_usd": 32.94201712328767, "rtm_mean_usd": 32.015822488584476, "gap_usd": 0.9261946347031937, "rtm_max_usd": 3740.11, "rtm_max_interval_utc": "2025-04-07T11:45:00Z", "dam_max_usd": 913.72, "dam_max_hour_utc": "2025-02-20T13:00:00Z", "rtm_negative_intervals": 949, "rtm_hours_any_negative": 296, "rtm_hours_mean_negative": 224, "dam_hours_negative": 0}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 14.1
+====================================================================================================
+e7 | What was the average day-ahead price at ERCOT's North hub in July 2025?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: What were the mean day-ahead and real-time prices at ERCOT's North hub over July 2025, and the gap between them? (the month named)
+sentence: The day-ahead price at ERCOT's North hub averaged USD 36.24 per MWh over July 2025; the real-time price averaged USD 33.48, so day-ahead ran USD 2.76 above real-time
+why: ERCOT's settlement point prices at the hub (HB_NORTH), as the warehouse holds them: the plain mean of the 744 day-ahead hours and of the 2,976 real-time 15-minute intervals of July 2025 in Central prevailing time (the month named); not weighted by load. The highest real-time interval was USD 1,757.21, beginning 11 July 2025, 21:00 Central; 0 intervals were below zero.
+numbers: {"dam_hours": 744, "rtm_intervals": 2976, "dam_mean_usd": 36.24184139784946, "rtm_mean_usd": 33.48238239247312, "gap_usd": 2.7594590053763426, "rtm_max_usd": 1757.21, "rtm_max_interval_utc": "2025-07-12T02:00:00Z", "dam_max_usd": 500.0, "dam_max_hour_utc": "2025-07-31T00:00:00Z", "rtm_negative_intervals": 0, "rtm_hours_any_negative": 0, "rtm_hours_mean_negative": 0, "dam_hours_negative": 0}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 10.3
+====================================================================================================
+e8 | What was the average day-ahead price at ERCOT's North hub in the summer of 2027?
+log: research: not answered (none: ['the ERW answers from what was published, not forecasts'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+seconds: 0.0

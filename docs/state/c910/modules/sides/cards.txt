@@ -1,0 +1,117 @@
+v02: How many MW of battery storage are active in ERCOT's interconnection queue, against solar and against gas?
+   log: research: queue_mw picked (its words: queue, interconnection, mw)
+   log: research: side by side, battery storage against solar against gas: queue_mw is asked once a side
+   log: research: the Python file printed 13 numbers, all matched; Stata not run here (no Stata on this machine)
+   ANSWERED by queue_mw, side by side: battery storage | solar | gas
+   title: WHAT STANDS IN A GRID'S INTERCONNECTION QUEUE, SIDE BY SIDE
+   answers: Side by side, battery storage against solar against gas: (battery storage) How many battery projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?; (solar) How many solar projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?; (gas) How many gas projects, and how many MW, are active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)?
+   sentence (378 characters): 815 battery projects, 152.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07; 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07; 139 gas projects, 88.2 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07
+   paragraph: MW active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read): the largest, battery storage (152,389 MW), less the smallest, gas (88,178 MW), is 64,211 MW; solar gives 140,923 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+   paragraph: battery storage: 815 battery projects, 152.4 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names battery, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.
+   paragraph: solar: 555 solar projects, 140.9 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names solar, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.
+   paragraph: gas: 139 gas projects, 88.2 GW in all, were active in ERCOT's interconnection queue, in ERCOT's queue report read on 2026-12-07. ERCOT's own queue report, the latest read: the requests listed as active whose technology names gas, their capacity summed as the report gives it. A request in the queue is not a plant: many withdraw before they are built.
+   compared on: {'key': 'mw', 'label': "MW active in ERCOT's interconnection queue (ERCOT's own queue report, the latest read)", 'unit': 'MW'}
+   numbers: {"battery_storage_projects": 815, "battery_storage_mw": 152388.89, "battery_storage_hybrids": 0, "battery_storage_unsplit": 0, "battery_storage_mw_unsplit": 0, "battery_storage_mw_single": 152388.89, "battery_storage_largest_mw": 1043.08, "solar_projects": 555, "solar_mw": 140923.05, "solar_hybrids": 0, "solar_unsplit": 0, "solar_mw_unsplit": 0, "solar_mw_single": 140923.05, "solar_largest_mw": 1200.0, "gas_projects": 139, "gas_mw": 88178.17, "gas_hybrids": 0, "gas_unsplit": 0, "gas_mw_unsplit": 0, "gas_mw_single": 88178.17, "gas_largest_mw": 2992.0, "sides_apart": 64210.72}
+   chart: bars_free, x ['battery storage', 'solar', 'gas'], values [152389.0, 140923.0, 88178.0]
+   Python file: printed 13 numbers, all matched: True
+   Stata: not run here (no Stata on this machine)
+   CSV: erw_2026_research_queue_mw.csv, 1509 rows, 248,641 bytes, sha256 9cbab8ff24359256
+   CSV header: Each row names its table and the day its figures were read (the retrieved_at of the rows behind it). || Sides: battery storage (815 rows, asked as: How many MW of battery storage are active in ERCOT's interconnection queue?); solar (555 rows, asked as: How many MW of solar are active in ERCOT's interconnection queue?); gas (139 rows, asked as: How many MW of gas are active in ERCOT's interconnection queue?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer.
+   seconds: 2.5
+
+v04: In how many hours of 2025 was the real-time price at ERCOT's West hub below zero, against the North hub?
+   log: research: ercot_hub_price picked (its words: ercot, hub, price)
+   log: research: side by side, West against North: ercot_hub_price is asked once a side
+   log: research: the Python file printed 21 numbers, all matched; Stata not run here (no Stata on this machine)
+   ANSWERED by ercot_hub_price, side by side: West | North
+   title: AN ERCOT HUB'S DAY-AHEAD AND REAL-TIME PRICES, SIDE BY SIDE
+   answers: Side by side, West against North: (West) What were the mean day-ahead and real-time prices at ERCOT's West hub over 2025, and the gap between them? (the year named); (North) What were the mean day-ahead and real-time prices at ERCOT's North hub over 2025, and the gap between them? (the year named)
+   sentence (94 characters): Clock hours of 2025 whose mean real-time price was below zero: West 638 hours; North 224 hours
+   paragraph: Clock hours of 2025 whose mean real-time price was below zero: the largest, West (638 hours), less the smallest, North (224 hours), is 414 hours. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+   paragraph: West: In 2025, the real-time price at ERCOT's West hub was below zero in 2,650 of its 35,040 15-minute intervals: 782 clock hours held at least one such interval, and in 638 the hour's mean was below zero; the day-ahead price was below zero in 341 of 8,760 hours. ERCOT's settlement point prices at the hub (HB_WEST), as the warehouse holds them: the plain mean of the 8,760 day-ahead hours and of the 35,040 real-time 15-minute intervals of 2025 in Central prevailing time (the year named); not weighted by load. The highest real-time interval was USD 3,699.40, beginning 7 April 2025, 06:45 Central; 2,650 intervals were below zero.
+   paragraph: North: In 2025, the real-time price at ERCOT's North hub was below zero in 949 of its 35,040 15-minute intervals: 296 clock hours held at least one such interval, and in 224 the hour's mean was below zero; the day-ahead price was below zero in 0 of 8,760 hours. ERCOT's settlement point prices at the hub (HB_NORTH), as the warehouse holds them: the plain mean of the 8,760 day-ahead hours and of the 35,040 real-time 15-minute intervals of 2025 in Central prevailing time (the year named); not weighted by load. The highest real-time interval was USD 3,740.11, beginning 7 April 2025, 06:45 Central; 949 intervals were below zero.
+   compared on: {'key': 'rtm_hours_mean_negative', 'label': 'Clock hours of 2025 whose mean real-time price was below zero', 'unit': 'hours'}
+   numbers: {"west_dam_hours": 8760, "west_rtm_intervals": 35040, "west_dam_mean_usd": 33.73599771689498, "west_rtm_mean_usd": 32.87850428082192, "west_gap_usd": 0.8574934360730566, "west_rtm_max_usd": 3699.4, "west_rtm_max_interval_utc": "2025-04-07T11:45:00Z", "west_rtm_negative_intervals": 2650, "west_rtm_hours_any_negative": 782, "west_rtm_hours_mean_negative": 638, "west_dam_hours_negative": 341, "north_dam_hours": 8760, "north_rtm_intervals": 35040, "north_dam_mean_usd": 32.94201712328767, "north_rtm_mean_usd": 32.015822488584476, "north_gap_usd": 0.9261946347031937, "north_rtm_max_usd": 3740.11, "north_rtm_max_interval_utc": "2025-04-07T11:45:00Z", "north_rtm_negative_intervals": 949, "north_rtm_hours_any_negative": 296, "north_rtm_hours_mean_negative": 224, "north_dam_hours_negative": 0, "sides_apart": 414}
+   chart: bars_free, x ['West', 'North'], values [638.0, 224.0]
+   Python file: printed 21 numbers, all matched: True
+   Stata: not run here (no Stata on this machine)
+   CSV: erw_2026_research_ercot_hub_price.csv, 87600 rows, 8,923,820 bytes, sha256 e3b4705653f5dac4
+   CSV header: Each row names its table and the day its figures were read (the retrieved_at of the rows behind it). || Sides: West (43800 rows, asked as: In how many hours of 2025 was the real-time price at ERCOT's West hub below zero?); North (43800 rows, asked as: In how many hours of 2025 was the real-time price at ERCOT's North hub below zero?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer.
+   seconds: 27.4
+
+v05: How many MWh of wind and solar did SPP curtail in 2025, against CAISO?
+   log: research: curtailment_year picked (its words: curtail, caiso, how much)
+   log: research: side by side, SPP against CAISO: curtailment_year is asked once a side
+   log: research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+   ANSWERED by curtailment_year, side by side: SPP | CAISO
+   title: WIND AND SOLAR CURTAILED IN A YEAR, SIDE BY SIDE
+   answers: Side by side, SPP against CAISO: (SPP) How much solar and wind did the Southwest Power Pool curtail in 2025, in MWh, against 2024? (the year named); (CAISO) How much solar and wind did CAISO curtail in 2025, in MWh, against 2024? (the year named)
+   sentence (376 characters): In 2025, the Southwest Power Pool curtailed 13,497,280 MWh of solar and wind (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192 MWh in 2024; the most in a month was 2,402,975 MWh, in 2025-03; In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03
+   paragraph: Solar and wind curtailed in 2025: the largest, SPP (13,497,280 MWh), less the smallest, CAISO (3,765,628 MWh), is 9,731,652 MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+   paragraph: SPP: In 2025, the Southwest Power Pool curtailed 13,497,280 MWh of solar and wind (solar 108 GWh, wind 13,389 GWh), down 13.8% from 15,652,192 MWh in 2024; the most in a month was 2,402,975 MWh, in 2025-03. The ERW's monthly curtailment table, built from the Southwest Power Pool's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+   paragraph: CAISO: In 2025, CAISO curtailed 3,765,628 MWh of solar and wind (solar 3,482 GWh, wind 283 GWh), up 10.0% from 3,423,377 MWh in 2024; the most in a month was 919,020 MWh, in 2025-03. The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method: the twelve months of 2025 summed (the year named). A month is in that table only when every one of its days is held, so nothing is scaled up or filled.
+   compared on: {'key': 'mwh', 'label': 'Solar and wind curtailed in 2025', 'unit': 'MWh'}
+   numbers: {"spp_mwh": 13497280.057, "spp_months": 12, "spp_mwh_year_before": 15652191.913, "spp_solar_mwh": 107902.352, "spp_wind_mwh": 13389377.705, "spp_change_pct": -13.767477, "spp_top_month": "2025-03", "spp_top_month_mwh": 2402975.043, "caiso_mwh": 3765627.878, "caiso_months": 12, "caiso_mwh_year_before": 3423376.593, "caiso_solar_mwh": 3482322.883, "caiso_wind_mwh": 283304.995, "caiso_change_pct": 9.997477, "caiso_top_month": "2025-03", "caiso_top_month_mwh": 919019.539, "sides_apart": 9731652.179}
+   chart: bars_free, x ['SPP', 'CAISO'], values [13497280.0, 3765628.0]
+   Python file: printed 9 numbers, all matched: True
+   Stata: not run here (no Stata on this machine)
+   CSV: erw_2026_research_curtailment_year.csv, 96 rows, 10,303 bytes, sha256 ecc2e71fc846d605
+   CSV header: Each row names its table and the day its figures were read (the retrieved_at of the rows behind it). || Sides: SPP (48 rows, asked as: How many MWh of wind and solar did SPP curtail in 2025?); CAISO (48 rows, asked as: How many MWh of wind and solar did CAISO curtail in 2025?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer.
+   seconds: 1.5
+
+v06: How many MW of battery storage began operating in Texas in 2025, against California?
+   log: research: battery_capacity picked (its words: batter, mw)
+   log: research: side by side, Texas against California: battery_capacity is asked once a side
+   log: research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+   ANSWERED by battery_capacity, side by side: Texas | California
+   title: BATTERY STORAGE OPERATING, SIDE BY SIDE
+   answers: Side by side, Texas against California: (Texas) How many MW of battery storage that began operating in 2025 were operating in Texas in October 2026 (EIA-860M's latest month held)?; (California) How many MW of battery storage that began operating in 2025 were operating in California in October 2026 (EIA-860M's latest month held)?
+   sentence (369 characters): 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power; 3,406 MW of battery storage in California began operating in 2025 and was still operating in October 2026 (53 battery generators EIA-860M lists), 10,798 MWh for the 52 that state it
+   paragraph: Battery storage that began operating in 2025 and was still operating in October 2026: the largest, Texas (5,815.5 MW), less the smallest, California (3,406.5 MW), is 2,409.0 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+   paragraph: Texas: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.
+   paragraph: California: 3,406 MW of battery storage in California began operating in 2025 and was still operating in October 2026 (53 battery generators EIA-860M lists), 10,798 MWh for the 52 that state it. EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.
+   compared on: {'key': 'nameplate_mw', 'label': 'Battery storage that began operating in 2025 and was still operating in October 2026', 'unit': 'MW'}
+   numbers: {"texas_month": "2026-10", "texas_generators": 56, "texas_nameplate_mw": 5815.5, "texas_energy_mwh": 9884.2, "texas_with_energy": 56, "texas_hours": 1.69963, "texas_largest_mw": 304.0, "california_month": "2026-10", "california_generators": 53, "california_nameplate_mw": 3406.5, "california_energy_mwh": 10798.0, "california_with_energy": 52, "california_hours": null, "california_largest_mw": 500.0, "sides_apart": 2409.0}
+   chart: bars_free, x ['Texas', 'California'], values [5815.5, 3406.5]
+   Python file: printed 7 numbers, all matched: True
+   Stata: not run here (no Stata on this machine)
+   CSV: erw_2026_research_battery_capacity.csv, 109 rows, 15,103 bytes, sha256 7ec0f3c87bbc8b56
+   CSV header: Each row names its table and the day its figures were read (the retrieved_at of the rows behind it). || Sides: Texas (56 rows, asked as: How many MW of battery storage began operating in Texas in 2025?); California (53 rows, asked as: How many MW of battery storage began operating in California in 2025?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer.
+   seconds: 1.6
+
+v07: What was the average day-ahead price at SPP's South hub in 2025, against its North hub?
+   log: research: spp_hub_year picked (its words: spp, price, day ahead)
+   log: research: side by side, South against North: spp_hub_year is asked once a side
+   log: research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+   ANSWERED by spp_hub_year, side by side: South | North
+   title: AN SPP HUB'S DAY-AHEAD PRICE OVER A YEAR, SIDE BY SIDE
+   answers: Side by side, South against North: (South) What was the day-ahead price at SPP's South hub in 2025: its mean, its highest and lowest hour, its hours below zero? (the year named); (North) What was the day-ahead price at SPP's North hub in 2025: its mean, its highest and lowest hour, its hours below zero? (the year named)
+   sentence (416 characters): In 2025, the day-ahead price at SPP's South hub averaged USD 29.34 per MWh over all 8,760 hours; its highest hour was USD 165.15, on 21 February 2025, its lowest USD -29.05, and it was below zero in 729 hours; In 2025, the day-ahead price at SPP's North hub averaged USD 28.09 per MWh over all 8,760 hours; its highest hour was USD 284.02, on 2 October 2025, its lowest USD -36.55, and it was below zero in 623 hours
+   paragraph: Mean day-ahead price over 2025: the largest, South (USD 29.34 per MWh), less the smallest, North (USD 28.09 per MWh), is USD 1.25 per MWh. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+   paragraph: South: In 2025, the day-ahead price at SPP's South hub averaged USD 29.34 per MWh over all 8,760 hours; its highest hour was USD 165.15, on 21 February 2025, its lowest USD -29.05, and it was below zero in 729 hours. SPP's day-ahead locational marginal price at SPP's South hub, each hour of 2025 in SPP's local standard time, UTC-6 (the year named). The highest hour is the one beginning 2025-02-21 12:00 UTC. The mean is of the hours, not weighted by load. Only SPP's rows of the table are read.
+   paragraph: North: In 2025, the day-ahead price at SPP's North hub averaged USD 28.09 per MWh over all 8,760 hours; its highest hour was USD 284.02, on 2 October 2025, its lowest USD -36.55, and it was below zero in 623 hours. SPP's day-ahead locational marginal price at SPP's North hub, each hour of 2025 in SPP's local standard time, UTC-6 (the year named). The highest hour is the one beginning 2025-10-02 22:00 UTC. The mean is of the hours, not weighted by load. Only SPP's rows of the table are read.
+   compared on: {'key': 'mean_usd', 'label': 'Mean day-ahead price over 2025', 'unit': 'USD per MWh'}
+   numbers: {"south_hours": 8760, "south_mean_usd": 29.3353, "south_max_usd": 165.1465, "south_max_hour_utc": "2025-02-21T12:00:00Z", "south_min_usd": -29.0512, "south_min_hour_utc": "2025-03-28T06:00:00Z", "south_negative_hours": 729, "south_zero_or_below_hours": 730, "north_hours": 8760, "north_mean_usd": 28.0902, "north_max_usd": 284.0169, "north_max_hour_utc": "2025-10-02T22:00:00Z", "north_min_usd": -36.546, "north_min_hour_utc": "2025-10-12T04:00:00Z", "north_negative_hours": 623, "north_zero_or_below_hours": 625, "sides_apart": 1.2451}
+   chart: bars_free, x ['South', 'North'], values [29.34, 28.09]
+   Python file: printed 11 numbers, all matched: True
+   Stata: not run here (no Stata on this machine)
+   CSV: erw_2026_research_spp_hub_year.csv, 17520 rows, 1,784,092 bytes, sha256 9aa5b10631b05c07
+   CSV header: Each row names its table and the day its figures were read (the retrieved_at of the rows behind it). || Sides: South (8760 rows, asked as: What was the average day-ahead price at SPP's South hub in 2025?); North (8760 rows, asked as: What was the average day-ahead price at SPP's North hub in 2025?). The first column, side, names the side a row belongs to; each side's rows are those of its own answer.
+   seconds: 10.8
+
+b04: What did industrial customers pay per kWh for electricity in Texas over the last twelve months, against Arizona and against Ohio?
+   log: research: retail_power picked (its words: electricity, retail)
+   log: research: side by side, Texas against Arizona against Ohio: retail_power is asked once a side
+   log: research: retail_power not answered (the question asks for the last twelve months; this answer reads the latest month held, a month named with its year, or a calendar year held whole, not a span of months ending now)
+   log: research: side by side not answered (the question sets Texas against Arizona against Ohio side by side, and the side Texas is not answered (the question asks for the last twelve months; this answer reads the latest month held, a month named with its year, or a calendar year held whole, not a span of months ending now); a card with a side missing is not shown)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question sets Texas against Arizona against Ohio side by side, and the side Texas is not answered (the question asks for the last twelve months; this answer reads the latest month held, a month named with its year, or a calendar year held whole, not a span of months ending now); a card with a side missing is not shown.
+   seconds: 0.0
+
+i03: What share of the MW in ERCOT's and CAISO's interconnection queues is battery storage, against solar and against gas?
+   log: research: queue_mw picked (its words: queue, interconnection, mw)
+   log: research: side by side, battery storage against solar against gas: queue_mw is asked once a side
+   log: research: queue_mw not answered (the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one)
+   log: research: side by side not answered (the question sets battery storage against solar against gas side by side, and the side battery storage is not answered (the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one); a card with a side missing is not shown)
+   REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question sets battery storage against solar against gas side by side, and the side battery storage is not answered (the question names no grid this answer reads (ERCOT, CAISO, the Southwest Power Pool, the West or the Southeast), or more than one); a card with a side missing is not shown.
+   seconds: 0.0
+

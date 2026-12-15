@@ -1,0 +1,3 @@
+FL {'St. Lucie': 7, 'St Lucie': 2}
+counties written more than one way: 1 | of 396
+names with a digit, another mark, outer spaces or the word County or Parish: {('LA', 'Caddo Parish'): 2}

@@ -1,0 +1,37 @@
+MOVED thirty_b_c910_results.json d08: battery_capacity -> battery_counties (reproduced True): Which county in Texas has the most battery storage operating?
+MOVED thirty_c_c910_results.json x07: capacity_by_technology -> capacity_states (reproduced True): Which three states have the most solar generating capacity operating?
+MOVED thirty_d_c910_results.json fa04: hub_price_year -> curtailment_hours_price_co2 (reproduced True): In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+NOW REFUSED thirty_e_c910_results.json ga05 (was grid_co2_rate): How many tons of CO2 does a MWh of new solar displace in ERCOT, against one in CAISO?
+NOW REFUSED thirty_e_c910_results.json gc02 (was flat_load_dollars_tons): Which month of 2025 cost a flat 100 MW load the most at day-ahead prices in ERCOT?
+NOW REFUSED thirty_e_c910_results.json gd02 (was grid_co2_rate): On an average day in CAISO in 2025, how many kilograms of CO2 per MWh separated the cleanest hour of the day from the dirtiest?
+NOW REFUSED twenty_b_c910_results.json m04 (was spot_price_years): What did Henry Hub average in each of the last five winters?
+NOW REFUSED twenty_b_c910_results.json m11 (was capacity_by_technology): How many MW of solar were operating in the United States at the end of each of the last five years?
+NOW REFUSED twenty_c840_results.json p07 (was peak_demand_year): What was CAISO's highest hourly demand in 2025, in MW?
+NOW REFUSED twenty_c840b_results.json t03 (was interchange_year): How much power did CAISO import from its neighbours in 2025?
+NOW REFUSED twenty_c840b_results.json t10 (was interchange_year): Which neighbouring grid did ERCOT exchange the most electricity with in 2025?
+NOW REFUSED twenty_c840d_results.json e05 (was peak_demand_year): What was CAISO's highest hourly demand in 2025, in MW?
+NOW REFUSED twenty_c840d_results.json f02 (was wind_solar_share): What share of CAISO's electricity generation came from solar in 2025?
+NOW REFUSED twenty_c840d_results.json f06 (was nuclear_reactors_day): How many US nuclear reactors were out of service on 1 November 2026?
+NOW REFUSED twenty_c840e_results.json g01 (was peak_demand_year): What was ERCOT's lowest hourly demand in 2025, in MW?
+NOW REFUSED twenty_c840e_results.json h05 (was nuclear_reactors_day): How many US nuclear reactors were running with no outage on 1 November 2026?
+NOW REFUSED twenty_c840e_results.json h08 (was wind_solar_month): How much electricity did ERCOT's wind farms generate on average in July 2026, in MW?
+NOW REFUSED twenty_c910_results.json n02 (was flat_load_dollars_tons): What would a flat 100 MW load have paid for day-ahead energy in ERCOT last summer?
+NOW REFUSED twenty_c910_results.json n08 (was interconnection_time_grids): How long do projects wait in the interconnection queue in ERCOT against CAISO today?
+NOW REFUSED twenty_c910_results.json n10 (was battery_month_revenue): What did a 2-hour battery at ERCOT's West hub earn per MW in each of the last twelve months?
+NOW REFUSED twenty_c910_results.json n20 (was spot_price_day): What did Henry Hub average in each month of 2025?
+NOW REFUSED twenty_c_c910_results.json k01 (was queue_fuel_shares): What share of the MW in ERCOT's interconnection queue is in solar projects paired with storage?
+NOW REFUSED twenty_c_c910_results.json k04 (was queue_fuel_shares): What share of the MW in ERCOT's interconnection queue is wind, compared with a year ago?
+NOW REFUSED twenty_c_c910_results.json k10 (was flat_load_dollars_tons): What did a flat 300 MW load pay for real-time energy in ERCOT in 2025?
+NOW REFUSED twenty_d_c910_results.json p01 (was hub_price_year): What was the average day-ahead price at CAISO's SP15 hub in 2025 during the solar hours?
+NOW REFUSED twenty_d_c910_results.json p03 (was ercot_hub_price): What was the average day-ahead price at ERCOT's West hub in the summer of 2025?
+NOW REFUSED twenty_d_c910_results.json p14 (was spp_hub_year): On how many days of 2025 was the day-ahead price at the Southwest Power Pool's North hub above 100 dollars per MWh in any hour?
+NOW REFUSED twenty_d_c910_results.json p15 (was retail_power): What did the largest industrial customers pay per kWh for electricity in Texas in 2025?
+NOW REFUSED twenty_d_c910_results.json p16 (was queue_mw): How many MW of gas projects active in ERCOT's interconnection queue have posted financial security?
+NOW REFUSED twenty_d_c910_results.json p17 (was datacenter_construction_growth): How fast did US private spending on data center construction grow in each of the last three years?
+NOW REFUSED twenty_d_c910_results.json p18 (was large_loads_texas_peak_share): How much of the large load ERCOT has approved to energize is data centers?
+NOW REFUSED twenty_e_c910_results.json e05 (was ercot_hub_price): What was the highest real-time price at ERCOT's Houston hub in each month of 2025?
+NOW REFUSED twenty_e_c910_results.json e06 (was ercot_hub_price): What was the second-highest real-time price at ERCOT's hub average in 2025?
+NOW REFUSED twenty_e_c910_results.json e07 (was ercot_hub_price): How many times did the real-time price at ERCOT's hub average reach the price cap in 2025?
+NOW REFUSED twenty_e_c910_results.json e10 (was battery_month_revenue): In how many of the last twelve months did a 2-hour battery in ERCOT earn less than 3,000 dollars per MW from energy alone?
+NOW REFUSED twenty_e_c910_results.json e14 (was interconnection_time): How long did the solar projects that entered CAISO's interconnection queue in 2019 and withdrew stay in the queue?
+still answered by the same answer and reproduced: 294 | now refused: 33 | moved or not reproduced: 3 | recorded as the planner's, not asked: 0
