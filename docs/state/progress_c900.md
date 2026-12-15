@@ -131,23 +131,29 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 06:09 The data machine's live-set step (06:04) was skipped by the loader's guard, as on every run since 7 December: Supabase's `sources` holds one row more than `sources.csv`, the IEA's name as written before session 3940 put a hyphen for its dash, and only a person prunes (`load.py --prune`). Nothing was loaded, so no live table moved. The GitHub daily run's load is held by the same row and by `news_index`.
 - 06:11 **Landing G pushed:** `task/c900-land-11` at `cef15a8c5` (rows C910-38 to C910-40, window 910's documents to `6a817cabd`, the marks of F's two rows, these notes to 06:09): 37 files, 1,292 added lines, no em dash, no model or network call, none under site/, a connector or docs/methods, none of the six held files; scv_freeze 0; freeze status 0; 47 landing rows, each once. Before snapshot c900-before-land11 (29 pages, 0 failed). The data machine's run is at its EIA-930 region rebuild, hours before its commit.
 
-## To finish (15 December, 04:43 UTC, if this window stops)
+## To finish (15 December, 06:12 UTC, if this window stops)
 
-Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`) and D (`d4a2956fb`), each 0 differences on the 29 live pages; AVERT's
-two tables archived. Left, in this order:
+Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`) and F (`64d821eff`), each 0 differences
+on the 29 live pages; AVERT's two tables archived. Left, in this order:
 
-1. **The data machine's daily run**, started by hand at 03:28 (`Start-ScheduledTask -TaskName 'ERW data machine daily'`; log
-   `runs/data_machine_daily.out`, step rows in Supabase `erw_health`, workflow `local:SU-4QC3QR3`). It works in the main checkout:
-   do not pull or change that checkout until it ends. Its last step commits the page files, `git pull --rebase` (it takes landing D),
-   runs the push guard and pushes to main, which deploys. At Vercel's success for that sha: `node site/scripts/snapshot-live.mjs take
-   c900-after-dm` and `compare c900-after-land8 c900-after-dm`; list every difference (its page files may move live figures).
-   If its push is refused, its commit is on `wip/red-dm-2026-12-15`: read the failing names in `runs/suite_gate/<sha>.out`.
-2. **Landing E**, `wip/c900-land9` (in `erw-c900c`, branch `task/c900-land-9`): rows C910-31 and C910-32, main after D, the marks of D's
-   13 rows and a note for window 910. It waits for window 910's mend of two answers (C910-27's quarter sides, C910-31's months):
-   merge its newer `wip/c910-research-land-no8` head, copy its `wip/c910-notes` documents as before (never the six held files), run
-   every Research test with 78 and 103 (`RESEARCH_GENERAL=off`), `scv_freeze.py check`, the em dash count, then before snapshot
-   `c900-before-land9`, push to `task/c900-land-9`, and the watcher. Not while the data machine's run is between its commit and its push.
-3. **Part E** goes on: leads in `docs/reviews/ercot-large-load-history-2026-12-14.md` ("Leads not read, and why").
+1. **Landing G**, `task/c900-land-11` at `cef15a8c5` (in `erw-c900c`, saved `wip/c900-land11`), pushed 06:11, gate run 49477197974:
+   rows C910-38 to C910-40. Watch it with `bash runs/c900/watch_land.sh cef15a8c5773dd6b8624dc29ff09263664ec0b15 task/c900-land-11`;
+   at the merge's Vercel success, `take c900-after-land11` and `compare c900-before-land11 c900-after-land11`, then mark the three
+   rows landed (`runs/c900/mark_rows.py`) on the next landing branch.
+2. **The data machine's daily run**, started by hand at 03:28 (`Start-ScheduledTask -TaskName 'ERW data machine daily'`; log
+   `runs/data_machine_daily.out`, step rows in Supabase `erw_health`, workflow `local:SU-4QC3QR3`). At 06:10 it was at EIA-930's region
+   rebuild; the forecast step took about 3 hours on 13 December. It works in the main checkout: do not pull or change that checkout
+   until it ends. Its live-set steps were skipped by the loader's guard (Supabase's extra IEA source row; only a person prunes). Its
+   last step commits the page files, `git pull --rebase`, runs the push guard and pushes to main, which deploys. Push no landing
+   while it is between its commit and its push. At Vercel's success for its sha: `take c900-after-dm` and compare it with the last
+   landing's after snapshot; list every difference. If its push is refused, its commit is on `wip/red-dm-2026-12-15`: read the
+   failing names in `runs/suite_gate/<sha>.out`.
+3. **Window 910's next rows** as they come: merge the newer `wip/c910-research-land-no8` head into a branch cut from the last
+   landing, copy its `wip/c910-notes` documents as before (never the six held files: `docs/reviews/extraction-read-2026-12-14/`
+   deals_106, facilities_60 and policy_60 CSVs, and `runs/c910/` facilities_wordrules.out, facilities_supplement_32.csv,
+   policy_counts.out), every Research test with 15804, 78 and 103 (`RESEARCH_GENERAL=off`), `scv_freeze.py check`, the em dash
+   count, before snapshot, push, watcher, after snapshot, compare.
+4. **Part E** goes on: leads in `docs/reviews/ercot-large-load-history-2026-12-14.md` ("Leads not read, and why").
 
 ## To finish (written 14 December; superseded by the section above)
 
