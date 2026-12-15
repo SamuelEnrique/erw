@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 05:50 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 06:06 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -216,12 +216,25 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - In 2025, 89.0% of its wind and solar curtailment fell from 8 a.m. to 4 p.m.; 17.8% of its wind fell from 6 p.m. to 6 a.m.
   - Pacific standard time all year: in summer the window on the wall clock is an hour later. The card says so.
   - Every figure equals a count with the csv module alone. Landing branch `d022b8ee3`: 821 passed, none failed. Row C910-38.
-- **Main now holds rows C910-1 to C910-35** (chain 900's merge of 05:26 UTC). C910-36 to C910-39 wait.
+- **Main now holds rows C910-1 to C910-35** (chain 900's merge of 05:26 UTC). C910-36 to C910-40 wait.
 - **Which counties added the most batteries in a year** (05:45 UTC, `9ac66fd75`; the eighth thirty's ja05 had no answer).
   - "Which Texas counties added the most battery MW in 2025?" Now: Hopkins County 604 MW, then Brazoria 478, of 5,816 MW added in Texas.
   - "Added in 2025" means EIA-860M's October 2026 list, operating year 2025. A battery added and retired since is not counted; the card says so.
   - Without a year, or with a span ("since 2023"), it is refused by name.
   - Every figure equals a count with the csv module alone. Landing branch `e4d926471`: 825 passed, none failed. Row C910-39.
+- **How fast a grid's demand grew, year against year** (05:58 UTC, `a4d438a5c`; the eighth thirty's jd04 had no answer).
+  - "How fast did electricity demand grow in ERCOT from 2023 to 2025?" Now: 51,007 MW to 55,717 MW on average, 9.2% up, 4.52% a year.
+  - Read from the ERW's own demand-growth table (EIA-930, faulty hours left out). The Lower 48: 10.7% from 2020 to 2025.
+  - The table's own growth columns agree where they hold the same years. Weather is not removed; the card says so.
+  - The peak, this year so far and a weather-adjusted figure are refused by name. Landing branch `90d06ee59`: 830 passed. Row C910-40.
+- **For your ruling: this machine's folder path is in 598 files on main** (from many chains: notes, outputs, test lists).
+  - It names your Windows user folder. 21 of them are chain 910's evidence files from earlier tonight.
+  - One more slipped into a pushed commit at 05:58; it was written as `<repo>` at 05:59, and the landing branch never held it.
+  - Nothing was rewritten or removed. Stripping them all would be one commit on main; whether to do it is yours.
+- **The eighth thirty asked again after all its mends** (06:05 UTC, landing branch `90d06ee59`). Not a fair count: mended for these questions.
+  - Of the 24 it need not refuse: 20 answered as asked, none wrong, 4 refused by name. At first asking: 13 as asked, 3 wrong.
+  - 2 of the 4 rightly (Arizona's solar wait, too few projects; states at the end of 2025, latest month only). 2 the tables could give.
+  - Of the 6 it must refuse: 6 by name. Full list: `docs/reviews/research-thirty-2026-12-14.md`.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
