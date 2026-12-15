@@ -1,0 +1,3 @@
+# session 23080: what the kc03 refusal says is held
+What did a modeled 4-hour battery earn per MW in CAISO over the last twelve months, and how many tons of CO2 did it avoid or add at the marginal rate?
+In the hours CAISO curtailed solar in 2025, what was the grid's CO2 rate at EPA's marginal rate, against the other hours?

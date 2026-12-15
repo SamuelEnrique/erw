@@ -50,6 +50,12 @@ NOT_HELD = {"pjm": "PJM's prices and queues are not in the tables the ERW answer
 # the deal and data center trackers are "license needed" (above); wind and solar output is held by balancing authority, not by project.
 _TRACKERS = ("the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); "
              "no figure of them is shown")
+_ARBITRAGE = ("what a battery would earn from energy arbitrage alone is not modeled: the ERW's battery revenue model sets energy and ancillary services "
+              "together hour by hour (battery_stack_monthly), and the energy part of that total is not what a battery trading energy alone would earn; "
+              "held: the modeled total per MW by month, for ERCOT and CAISO, and its energy and ancillary parts")
+# session 23079: a question that asks what part of a total came from arbitrage ("how much of it", "what share of the revenue")
+ARBITRAGE_PART = (r"\b(?:how much|what share|which share|what part|what portion|what fraction|what percent\w*|how large a share)\b[a-z0-9 ,%-]{0,40}?"
+                  r"\bof (?:it|that|this|what it earned|(?:[a-z0-9-]+ ){0,4}?(?:revenues?|earnings|income|total))\b")
 NOT_HELD_RE = [
     (re.compile(r"\b(?:solar|wind|renewable\w*|farm|plant|project|turbines?|panels?)\b[a-z0-9 %-]{0,80}\bdisplac\w*|"
                 r"\bdisplac\w*\b[a-z0-9 %-]{0,80}\b(?:solar|wind|renewable\w*)\b"),
@@ -78,12 +84,28 @@ NOT_HELD_RE = [
      "no curtailment figure is held for ERCOT (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment "
      "is held for CAISO and the Southwest Power Pool"),
     # chain 910 (session 23045, the sixth thirty's hb01; the fifth twenty's e10 kept the monthly battery answer away from it and named nothing)
-    (re.compile(r"\bbatter\w*\b[a-z0-9 ,%-]{0,90}\b(?:arbitrage (?:alone|only)|energy arbitrage|(?:from|on) arbitrage|energy (?:alone|only)|"
-                r"(?:no|without) ancillary)\b|"
-                r"\b(?:arbitrage (?:alone|only)|energy arbitrage|energy[- ]only)\b[a-z0-9 ,%-]{0,90}\bbatter\w*"),
-     "what a battery would earn from energy arbitrage alone is not modeled: the ERW's battery revenue model sets energy and ancillary services "
-     "together hour by hour (battery_stack_monthly), and the energy part of that total is not what a battery trading energy alone would earn; "
-     "held: the modeled total per MW by month, for ERCOT and CAISO"),
+    (re.compile(r"\bbatter\w*\b[a-z0-9 ,%-]{0,90}\b(?:arbitrage (?:alone|only)|energy (?:alone|only)|(?:no|without) ancillary)\b|"
+                r"\b(?:arbitrage (?:alone|only)|energy[- ]only)\b[a-z0-9 ,%-]{0,90}\bbatter\w*"), _ARBITRAGE),
+    # session 23079 (the ninth thirty's kb01, "what did a 4-hour battery in ERCOT earn per MW in 2025, and how much of it came from energy
+    # arbitrage?"): a part of the modeled total is held, the energy part, and the battery answers give it, saying that it was set together with
+    # ancillary services. "Energy arbitrage" is refused as before when the question does not ask what part of a total it was
+    (re.compile(r"^(?!.*" + ARBITRAGE_PART + r")(?:.*\bbatter\w*\b[a-z0-9 ,%-]{0,90}\b(?:energy arbitrage|(?:from|on) arbitrage)\b|"
+                r".*\benergy arbitrage\b[a-z0-9 ,%-]{0,90}\bbatter\w*)"), _ARBITRAGE),
+    # session 23080 (the ninth thirty's kb08, "what is the credit rating of the offtaker behind ERCOT's largest battery?", and kc03, a battery
+    # charging in CAISO's curtailment hours): two figures no table an answer reads holds, each named by a phrase. Checked against the
+    # coverage file on 15 December 2026: no credit rating is in it; deal_counterparties is the deal tracker's
+    (re.compile(r"\bcredit (?:ratings?|quality|worthiness|risk|scores?)\b|\bcreditworth\w*|\bofftakers?\b|\bofftake (?:contracts?|agreements?|partners?|part(?:y|ies))\b|"
+                r"\b(?:moody s|fitch ratings|standard and poor s)\b|\binvestment[- ]grade\b"),
+     "no credit rating of a company, and no buyer or contract of a project, is held: EIA-860M names each generator's operator, not who buys its "
+     "output; the parties to deals are in the ERW's deal tracker, which rests on news outlets' text and is held until they permit it (license needed)"),
+    (re.compile(r"\bbatter\w*\b[a-z0-9 ,%-]{0,80}\bcharg\w*\b[a-z0-9 ,%-]{0,60}\bcurtail\w*|"
+                r"\bcurtail\w*\b[a-z0-9 ,%-]{0,80}\bbatter\w*\b[a-z0-9 ,%-]{0,60}\bcharg\w*|"
+                r"\bbatter\w*\b[a-z0-9 ,%-]{0,40}\b(?:soak\w*|absorb\w*|captur\w*|stor(?:e|ed|ing))\b[a-z0-9 ,%-]{0,40}\bcurtail\w*|"
+                r"\bcurtail\w*\b[a-z0-9 ,%-]{0,60}\bbatter\w*\b[a-z0-9 ,%-]{0,40}\b(?:soak\w*|absorb\w*|captur\w*|stor(?:e|ed|ing))\b"),
+     "a battery charging from curtailed power, or in the curtailment hours, is not modeled: the ERW's battery revenue model sets its charging and "
+     "discharging by prices, hour by hour, not by curtailment, and what a battery avoids depends on the hours it discharges as well; held: the "
+     "hours CAISO curtailed, with the day-ahead price and the CO2 rate of those hours, at the grid's average rate and at EPA AVERT's marginal "
+     "rate, against the other hours"),
 ]
 
 # a place a module may not cover: the states, some cities and the grids

@@ -89,7 +89,8 @@ class ThePick(General):
             self.assertEqual(why[0], kind, q)
 
     def test_battery_capacity_and_the_others_keep_the_questions_they_had(self):
-        for q, name in (("How much battery storage capacity was operating in the United States at the end of 2025?", "battery_capacity"),
+        # session 23080: one year-end named now comes here (battery_capacity refused it, saying that the year-ends are held)
+        for q, name in (("How much battery storage capacity was operating in the United States at the end of 2025?", "battery_fleet_years"),
                         ("How many MW of battery storage were operating in Texas in the latest month held?", "battery_capacity"),
                         ("How many MW of battery storage were added in California in 2025?", "battery_capacity"),
                         ("How much battery storage capacity does California have?", "battery_capacity"),
