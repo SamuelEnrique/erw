@@ -8,7 +8,8 @@ counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_count
 
 - Still waiting for the fetch (C925-1). Meanwhile the reader was tried on every filing passage already in the
   repository: chain 900's printed reads (Oncor, AEP, Dominion, Southern, Entergy added) and the 10-Q passages the
-  November research pass quoted (14 utilities). Development set: 216 rows from 20 parents, all found again by code.
+  November research pass quoted (14 utilities). Development set: 153 sentences of 20 parents give 216 rows of 16
+  parents, all found again by code.
 - New on each row: `x_load_kind` (data centers, not data centers, or large load, by the figure's own words: Oncor
   states its queue as data centers and "other industrial sectors", two rows) and `x_whose` (another body's figure).
 - Now left out, with the reason in `not_taken.csv`: thresholds ("demand of 25 MW or higher"), changes ("up 4 GW since

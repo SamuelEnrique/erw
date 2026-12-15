@@ -64,8 +64,22 @@ def main():
     for k, v in collections.Counter(re.sub(r": .*", "", r["why"]) for r in nt).most_common():
         add(f"figures not taken: {k}", v, "by reason, the words before the colon")
     dev = [json.loads(ln) for fn in sorted(os.listdir(os.path.join(HERE, "dev"))) for ln in open(os.path.join(HERE, "dev", fn), encoding="utf-8")]
-    add("development sentences (chain 900's printed passages)", len(dev), "lines of runs/c925/dev/*.jsonl")
+    add("development sentences (chain 900's printed passages and the research pass's quotes)", len(dev), "lines of runs/c925/dev/*.jsonl")
     add("development parents", len({d["slug"] for d in dev}), "slugs in runs/c925/dev/")
+    dr = rows(os.path.join(HERE, "dev_rows.csv"))
+    add("development rows", len(dr), "rows of runs/c925/dev_rows.csv")
+    add("development rows' parents", len({r["x_slug"] for r in dr}), "x_slug values of dev_rows.csv")
+    add("development rows found again", sum(1 for r in dr if r["x_found_again"] == "yes"), "x_found_again == yes")
+    csv.field_size_limit(10 ** 8)
+    rq = rows(os.path.join(ROOT, "docs", "research", "large_load", "utilities_2026-11-26.csv"))
+    qu = {r["utility"] for r in rq for v in r.values() for part in (v or "").split(" | ")
+          if re.match(r"\s*https://www\.sec\.gov/\S+.*?: \"(.{20,900})\"\s*$", part)
+          and re.search(r"\d\s*(MW|GW|megawatt|gigawatt)", part, re.I)}
+    add("utilities whose 10-Q or release passages the research pass quoted with a figure", len(qu),
+        "utility values of docs/research/large_load/utilities_2026-11-26.csv with an SEC passage naming MW or GW")
+    t = open(os.path.join(HERE, "test_rows.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "test_rows.out")) else ""
+    m = re.search(r"(\d+) passed", t)
+    add("tests passed", int(m.group(1)) if m else 0, "runs/c925/test_rows.out (pytest of the two c925 test files)")
     with open(os.path.join(STATE, "review_counts.csv"), "w", newline="", encoding="utf-8") as f:
         f.write("# Chain 925: every figure of docs/reviews/review-2026-12-15-large-load.md, counted again by runs/c925/review_counts.py from the files named in 'how'.\n")
         w = csv.DictWriter(f, fieldnames=["figure", "value", "how"], lineterminator="\n")
