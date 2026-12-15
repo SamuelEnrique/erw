@@ -4,9 +4,17 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 21:40 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 21:57 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **A fifteenth thirty, written then asked once: 9 of 24 as asked** (21:57 UTC, research branch, no model). Same six voices; none repeats an earlier question.
+  - 2 wrong: "five states" was given three; "hours SP15's real time settled above day-ahead" was given the year's means.
+  - 2 partial: the hour of West's lowest price without the CO2 rate asked; CAISO's day of most curtailment without the month's daily average.
+  - 6 held but refused, 4 with no answer; 1 refused by name as not held (a battery's arbitrage alone is not modeled).
+  - Of 6 to refuse, 3 by name.
+  - Next: these, then the set asked again.
+- **Row C910-49 written for chain 900** (21:53 UTC): `wip/c910-research-land-no8` at `954387f63`, the fourteenth thirty and its mends. 198 test files in ten batches: 2,184 passed, 1 failed, and that one fails the same on main (a news test, not this row's).
 
 - **The fourteenth thirty asked again: 23 of 24 as asked, 0 wrong, 6 of 6 refusals by name** (21:40 UTC, research branch at `dfaabdac1`, no model). At its first asking it was 7 as asked, 3 wrong, 1 partial, 6 held but refused and 7 with no answer.
   - The one left is ERCOT's solar share in 2025 against 2023: its tables are not on this laptop, so it is refused here by table name. The code reads it; its figure is for chain 900 on the desktop.
