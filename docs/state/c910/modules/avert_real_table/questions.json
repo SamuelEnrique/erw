@@ -1,0 +1,12 @@
+[
+ {"id": "a01", "question": "How much CO2 did a flat 100 MW load in ERCOT carry in 2023 at the marginal rate, against the average rate?"},
+ {"id": "a02", "question": "How much CO2 did a flat 100 MW load carry in 2023 at the marginal rate, in ERCOT against CAISO?"},
+ {"id": "a03", "question": "What was ERCOT's marginal CO2 rate in 2023, against its average rate?"},
+ {"id": "a04", "question": "What was the marginal CO2 rate in CAISO in 2023, against ERCOT?"},
+ {"id": "a05", "question": "In the hours CAISO curtailed solar in 2023, what was the marginal CO2 rate?"},
+ {"id": "a06", "question": "How much CO2 did a 4-hour battery in ERCOT avoid at the marginal rate in 2023?"},
+ {"id": "a07", "question": "What did a flat 100 MW data center in Texas pay in 2023, and how much CO2 did it carry at the marginal rate?"},
+ {"id": "a08", "question": "How many hours of 2023 was ERCOT's marginal CO2 rate above 600 kg per MWh?"},
+ {"id": "a09", "question": "How much CO2 did a flat 100 MW load in CAISO carry in 2024 at the marginal rate?"},
+ {"id": "a10", "question": "What was the marginal CO2 rate in SPP in 2023?"}
+]
