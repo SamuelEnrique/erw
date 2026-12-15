@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 05:05 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 05:22 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -206,6 +206,11 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - "Which hour of the day was CAISO's grid cleanest in 2025?" Now: the hour from 15:00 (158.9 kg); the dirtiest from 02:00 (226.8).
   - Hours are each grid's standard time all year (in summer the wall clock reads an hour later); the card says so.
   - Every hour's mean equals a count with the csv module alone. Landing branch `acb177f81`: 812 passed, none failed. Row C910-36.
+- **Two fuels asked one after the other in a queue** (05:18 UTC, `da8533b79`; the eighth thirty's ja03 was refused as "more than one fuel").
+  - "How many MW of solar and how many MW of storage are active in CAISO's queue?" Now: 139 solar projects, 42.6 GW; 238 battery, 70.1 GW.
+  - Each side is the same answer as the fuel asked alone. Of 530 stored questions, only ja03 takes this new split.
+  - "Solar and storage" in one breath (it may mean hybrids) stays refused; the refusal now says how to ask.
+  - Landing branch `2e6063175`: 816 passed, none failed. Row C910-37.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
