@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 01:33 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 02:24 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -123,6 +123,31 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
     - A count by hand, with nothing of the answer's code, gives the same figures.
     - A day not held is never filled; an amount in MW, a run of days in a row and ERCOT are refused by name.
     - On the landing branch: `9428303aa`, 715 passed, 6 skipped, none failed. Row C910-22.
+- **The real-time price in the hours CAISO curtailed, now answered** (01:40 UTC, `d7347889c`; the sixth thirty's ha03, refused by name until now).
+  - NP15, 2025: USD 29.40 per MWh in the 4,015 hours with solar curtailed, against USD 44.23 in the other 4,599. A count by hand gives the same.
+  - What the price is: the warehouse's 15-minute means of CAISO's 5-minute dispatch prices, as the table's header says. Not CAISO's 15-minute market. The builder found my brief had this wrong, and the card says it right.
+  - **One sentence taken out:** the builder wrote that the hub's price is "not what CAISO's settlement charged any load" and why. True in general, but no table holds it, so it is not on the card.
+  - Day-ahead cards: the same figures and words as before.
+  - On the landing branch: `8afea9330`, 726 passed, 6 skipped, none failed. Row C910-23.
+- **The CO2 rate of one month, now answered** (01:52 UTC, `8641ee97e`; the seventh thirty's ic05, "the average carbon intensity of ERCOT's grid in July 2025", which got no answer).
+  - ERCOT, July 2025: 335.0 kg of CO2 per MWh, every one of the 744 hours held. April 2025: CAISO 146.8, ERCOT 262.2.
+  - The month is cut on the UTC clock, as a year already was; the card now says so.
+  - "The cleanest hour of the day on ERCOT's grid" got no answer either; it does now. July 2025: cleanest at 10:00, dirtiest at 05:00, Central standard time.
+  - A month without its year, two years, or a month not held is refused by name. SPP holds no rate for January or February 2026, and the card says 0 of 744 hours.
+  - On the landing branch: `3e57ff1cf`, 732 passed, 6 skipped, none failed. Row C910-24.
+- **Hours cleaner than a CO2 rate, now counted** (02:06 UTC, `5b54d2c31`; the seventh thirty's id04, refused before with a reason that did not fit).
+  - CAISO, 2025: below 100 kg of CO2 per MWh in 171 of the 8,614 hours held, 2.0 percent. CAISO's 2025 rows carry the F9 caution, and the card gives it.
+  - ERCOT, 2025: below 300 kg in 3,711 of 8,664 hours, 42.8 percent.
+  - Both, over the 8,518 hours both hold: below 250 kg in 7,463 hours on CAISO and 1,942 on ERCOT.
+  - "Below" counts a rate under the one named; "at or below" counts one equal to it too. Grams per kWh is read as the same number.
+  - Refused by name: no rate, tons, two rates, the marginal rate, and "which hours of the day" with a rate.
+  - A count by hand gives the same. On the landing branch: `affb7ac8f`, 739 passed, none failed. Row C910-25.
+- **"How much was built and how much withdrawn" now goes to the queue outcomes answer** (02:20 UTC, `b8753ae06`; the seventh thirty's ia04, given the withdrawn alone).
+  - CAISO's solar: 257,803 MW had left the queue by the end of 2025; 6.1 percent of it reached operation (Berkeley Lab).
+  - I first built a second reading from CAISO's own report, and dropped it before committing: one question would have had two figures from two sources.
+  - "How many solar projects in CAISO's queue were built" was given the active projects. It now gets the completed ones (135, 16.0 GW).
+  - Two statuses in one question ("completed and active") are refused by name.
+  - On the landing branch: `e4e506338`, 743 passed, none failed. Row C910-26.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
