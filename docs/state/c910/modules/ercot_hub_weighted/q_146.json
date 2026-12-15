@@ -1,0 +1,6 @@
+[{"key": "pb03", "question": "Weighting each day-ahead hour by ERCOT's solar output, what price did solar capture at the West hub in 2025, against the plain average?"},
+ {"key": "wind", "question": "What was the wind-weighted real-time price at ERCOT's North hub in 2024?"},
+ {"key": "month", "question": "What was the solar capture price at ERCOT's hub average in July 2025, day-ahead?"},
+ {"key": "old", "question": "What was the solar-weighted day-ahead price at ERCOT's West hub in 2022?"},
+ {"key": "each", "question": "What was the day-ahead price at ERCOT's West hub each day of July 2025?"},
+ {"key": "plain", "question": "What were the mean day-ahead and real-time prices at ERCOT's West hub over 2025?"}]
