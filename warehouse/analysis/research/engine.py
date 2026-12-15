@@ -176,6 +176,11 @@ def pick(question):
     # chain 840 (window 2's row BW58): a condition put on a card's own question (a part left out, some days or hours, prices
     # in real terms, a figure per customer, a size, a cause) is not applied by the card, so the question is not given the
     # card's figure as if it were; a card that reads a condition names it in CONDITIONS_READ
+    # chain 910 (session 23049): an answer's own list of conditions it does not apply (NOT_APPLIED), refused in the words the engine's own
+    # list is refused in. An answer that names them itself does not rest on the engine's list, which a branch may hold in an older form
+    mine = [k for k in getattr(best, "NOT_APPLIED", ()) if k in w]
+    if mine:
+        return None, ("measure", [best.ASKS, f"a condition the answer does not apply ({mine[0].strip()})"])
     read = [c for c in getattr(best, "CONDITIONS_READ", ()) if re.search(c, w)]      # a card's own conditions, matched on the question
     cond = [m.group(0) for m in CONDITION.finditer(w) if not any(re.search(c, w) and m.group(0) in re.search(c, w).group(0) for c in read)]
     if cond:

@@ -66,6 +66,7 @@ MATCH = [MATCH[0] + ("how clean", "how dirty", "cleanest", "dirtiest"),
                      "cleanest grid", "dirtiest grid", "cleanest electricity", "dirtiest electricity", "cleanest power", "dirtiest power"),
          MATCH[2]]
 AVOID = AVOID + ("credit", "fuel standard", "auction", "cap-and-trade", "cap and trade", "queue", "capacity")
+NOT_APPLIED = flat.PART_OF_DAY      # session 23049: a part of the day named by a word is refused at the pick whatever the engine's own list holds
 PLACES = set(flat.PLACES)
 COVERS = {"emission", "carbon intensit"}
 TAKES_QUESTION = True
