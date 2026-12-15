@@ -12,6 +12,7 @@ import os
 import re
 
 from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, refuse_part_of_year, table_line, pct_of
+from research_common import month_span      # session 23095
 
 NAME = "curtailment_year"
 TITLE = "WIND AND SOLAR CURTAILED IN A YEAR"
@@ -59,6 +60,8 @@ def read_question(question):
         raise NoData("the question names no grid this answer reads (CAISO or the Southwest Power Pool), or more than one")
     fuels = [f for f in ("solar", "wind") if f" {f} " in q]
     years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if month_span(question):      # session 23095: a span of months names its own years ("December 2024 to February 2025"); compute reads it
+        years = []
     if len(years) == 2 and int(years[1]) - int(years[0]) == 1 and re.search(rf"\b(?:against|compared with|versus|vs) {years[0]}\b", q):
         years = years[1:]      # chain 840 (window 2's row BW71): "in 2025 ... against 2024", its own line, is the later year
     if len(years) > 1:
@@ -87,6 +90,31 @@ def compute(in_dir=None, question=None):
     if d.empty:
         raise NoData(f"no curtailment of {GRIDS[ent][0]} is held")
     d["month"] = d["ts_utc"].str[:7]
+    span = month_span(question)
+    if span:
+        # chain 910 (session 23095, the eleventh thirty's ma03): "over March through May 2025" was given May alone. The months of the span
+        # summed, every one held for every fuel asked, against the same months a year before (when every one of those is held)
+        first, last, months, words = span
+        what = " and ".join(fuels)
+        prior = [f"{int(m[:4]) - 1}{m[4:]}" for m in months]
+        t = lambda m: f"{MONTH_NAMES[int(m[5:]) - 1].title()}"      # noqa: E731
+        before = (f"{t(prior[0])} to {t(prior[-1])} {prior[-1][:4]}" if prior[0][:4] == prior[-1][:4]
+                  else f"{t(prior[0])} {prior[0][:4]} to {t(prior[-1])} {prior[-1][:4]}")
+        rows = []
+        for ms, role in ((months, "year"), (prior, "year_before")):
+            g = d[d["month"].isin(ms)].sort_values(["month", "variable"])
+            whole = all(((g["month"] == m) & (g["variable"] == v)).any() for m in ms for v in vars_)
+            if role == "year" and not whole:
+                miss = [m for m in ms if not all(((g["month"] == m) & (g["variable"] == v)).any() for v in vars_)]
+                raise NoData(f"{GRIDS[ent][0]}'s curtailment of {what} is not held for every month of {words} (not held: {', '.join(miss)}; a month is "
+                             "held only when every one of its days is)")
+            if not whole:
+                continue
+            rows += [{"role": role, "grid": GRIDS[ent][0], "month": r["month"], "fuel": r["variable"].split("_")[1], "mwh": float(r["value"]),
+                      "table": TABLES[0], "read": r["retrieved_at"]} for _, r in g.iterrows()]
+        return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "name": GRIDS[ent][0], "year": words, "before": before,
+                      "kind": "the months named", "what": what, "span": months,
+                      "asks": f"How much {what} did {GRIDS[ent][0]} curtail over {words}, in MWh, against {before}?"}
     mon = month_of(question)
     if mon:      # chain 840 (the sixth twenty's g06): one month, against the same month a year before
         prior = f"{int(mon[:4]) - 1}{mon[4:]}"
@@ -154,12 +182,14 @@ def numbers(rows):
 
 def card(rows, meta, n):
     split = (f" (solar {fmt(n['solar_mwh'] / 1000, 0)} GWh, wind {fmt(n['wind_mwh'] / 1000, 0)} GWh)" if "solar_mwh" in n and "wind_mwh" in n else "")
-    sub = (f"In {meta['year']}, {meta['name']} curtailed {fmt(n['mwh'], 0)} MWh of {meta['what']}{split}"
+    sub = (f"{'Over' if meta.get('span') else 'In'} {meta['year']}, {meta['name']} curtailed {fmt(n['mwh'], 0)} MWh of {meta['what']}{split}"
            + (f", {'up' if n['change_pct'] > 0 else 'down'} {fmt(abs(pct_of(n['mwh'], n['mwh_year_before'])), 1)}% from {fmt(n['mwh_year_before'], 0)} MWh in {meta['before']}"
               if n["change_pct"] is not None else f" ({meta['before']} is not held whole)")
            + ("" if meta.get("month") else f"; the most in a month was {fmt(n['top_month_mwh'], 0)} MWh, in {n['top_month']}"))
     why = (f"The ERW's monthly curtailment table, built from {meta['name']}'s own daily records by the curtailment method: "
-           + (f"the month of {meta['year']} and the same month a year before. " if meta.get("month") else f"the twelve months of {meta['year']} summed ({meta['kind']}). ")
+           + (f"the month of {meta['year']} and the same month a year before. " if meta.get("month") else
+              f"the {len(meta['span'])} months of {meta['year']} summed, against the same months a year before. " if meta.get("span") else      # session 23095
+              f"the twelve months of {meta['year']} summed ({meta['kind']}). ")
            + "A month is in that table only when every one of its days is held, so nothing is scaled up or filled.")
     by = {}
     for r in rows:
