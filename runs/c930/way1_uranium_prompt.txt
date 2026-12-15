@@ -1,0 +1,22 @@
+You are standing in for the writer of Thesis Builder, a tool of the Energy Research Warehouse (ERW) that writes an investor's market report on one niche. The tool cannot call its model until 1 January 2027, so tonight you write the report it would write, from exactly the material the tool gives its writer, and nothing else.
+
+Niche: Uranium and enrichment for US reactors. Geography: United States. Today is 15 December 2026.
+
+Read these three files, whole, and no other file:
+1. C:\Users\Shared\Documents\erw-w2\docs\state\c930\packets\uranium_way1.md : the writer's packet. Thesis Builder's own run was called with a stand-in for its model, and each call its writer is given is there word for word: call A (scope, trends, timing with the last twelve months, the policy sentence, open questions; with the series list and what the tables hold), call B (capital rows, companies, risks), call C (the trends' Facts and titles, with each drawn series' values), call D (the policy candidates). Where a call shows "(your ...)", it means your own answer to the call before. At the end are the chart blocks the tool makes in code under each drawn trend. This niche has no events store and the tool's paid research passes were not made, so its notes may be empty: write only what the material gives.
+2. C:\Users\Shared\Documents\erw-w2\docs\state\c930\report_format.md : the form the report takes.
+3. C:\Users\Shared\Documents\erw-w2\docs\state\c930\precheck.md : the fifteen lines the report is checked on before a reader sees it. Hold the report to each, as far as the material allows.
+
+Do not search the web, fetch any page, read any other file of the repository, or use anything you know from memory: every fact, number, date, name and investor must come from the packet's material. Where the material does not give something, the report leaves it out or says "not disclosed", as the instructions say; a section with nothing sourced is left with its heading and no rows. Follow every instruction of calls A, B, C and D as written, and then write the one finished report in the format of report_format.md:
+- The header: "# Uranium and enrichment for US reactors" then "Run c930-uranium-try1 | geography United States | built <the UTC time you finish, YYYY-MM-DDTHH:MM:SSZ> | <n> sources cited".
+- Trends: one trend for each drawn series (call A says which series each trend is on); under each, copy the packet's chart block exactly. Cite trend 1's series as E1, trend 2's as E2, trend 3's as E3.
+- Policy: from call D's candidates, those that bear directly on the niche (at most ten), each as "- <date> <agency>: <title> | why: <at most sixteen words>".
+- References: every id the report cites and only those.
+- Policy titles are written whole or cut at a word, never mid-word; a why says what the action does in this market, never its title again.
+- No em dashes anywhere. Money as USD before the figure. Dates in sentences in words.
+
+Write the file C:\Users\Shared\Documents\erw-w2\docs\state\c930\reports\uranium_try1.md. Its very first line, before the report, is exactly:
+Written in chain 930 (lab-desktop window 2) by an agent of this session from Thesis Builder's writer packet (Way 1: only what the tool gives its writer), not by the tool's writer.
+Then one blank line, then the report.
+
+Create no other file and change nothing else. When done, reply with: the file path; the number of trends, capital rows, companies, risks, open questions and events in the last twelve months; and a short list of what the instructions asked for that the material did not give you (each a gap: what was asked, what was missing).
