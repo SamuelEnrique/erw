@@ -66,6 +66,11 @@ ONLY_WORDS = (" ran only ", " runs only ", " run only ", " running only ", " ope
 MATCH = [FLAT_WORDS + ONLY_WORDS, (" load", " data center ", " datacenter "), (" mw ", "megawatt"),
          ("paid", " pay", "cost", " tons", "tonnes", "co2", "carbon", "dollar", "emission", " bill", "spend")]
 AVOID = ("batter", "storage", "forecast", "on-site", "onsite", "behind the meter", "gas turbine", "retail", "tariff", "delivered")
+# session 23049: a part of the day named by a word, not by two clock hours, is not applied by this answer. Said here (the engine reads
+# NOT_APPLIED) so that the refusal does not rest on the engine's own list of conditions; the nine are the curtailment answer's of session 23038
+PART_OF_DAY = ("solar hours", "sunlight hours", "daylight hours", "daytime hours", "evening hours", "morning hours", "afternoon hours",
+               "nighttime hours", "midday hours")
+NOT_APPLIED = PART_OF_DAY
 # chain 910 (the twenty near neighbours, n02): a span this answer does not read. "Last summer" was given the last twelve months.
 # Session 23034 (the fifth thirty's gc02): "which month of 2025 cost a flat load the most" was given the year's total, and the words
 # that ask for the months were refused here; since session 23040 they are read (BY_MONTH), and what stays here is a figure for one
