@@ -1,0 +1,19 @@
+
+
+
+# chain 910 (session 23129, the thirteenth thirty's oc05, a growth investor's "Which listed independent power producers stand to gain most from
+# data center demand over the next three years?", and od05, an early-stage investor's "Which climate funds have the most dry powder left for
+# grid software startups?", each sent to the planner, naming nothing). Which company stands to gain is a forecast and a judgment, and no
+# company's accounts or share prices are held; a fund's capital left to invest, its size or what it raised is held in no table (checked
+# against the coverage file on 15 December 2026: no fund, investor or limited-partner table; companies' filed statement lines are held
+# (equity_fundamentals_quarterly, SEC EDGAR) and no share price)
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"\bstands? to (?:gain|benefit|win|lose|profit)\b|\b(?:best|well|better)[- ]positioned\b|\bbiggest (?:winners?|losers?)\b|"
+                r"\blisted (?:companies|firms|ipps?|independent power producers|utilities|developers)\b|\bwhich (?:stocks?|shares|equities|tickers)\b"),
+     "the ERW answers from what was published, not forecasts, and gives figures, not advice; which company stands to gain is neither. Held: the statement lines companies filed with the SEC (revenue, net income, capital spending, debt; equity_fundamentals_quarterly), which no written answer reads yet; no share prices"),
+    (re.compile(r"\bdry powder\b|\bfund ?raising\b|\bfund sizes?\b|\b(?:limited partners|lps)\b|"
+                r"\b(?:climate|venture|vc|growth|infrastructure|private equity|pe|impact) funds?\b[a-z0-9 ,-]{0,40}\b(?:left|raise|raises|raised|raising|size|sizes|"
+                r"deploy\w*|commit\w*|capital|most|biggest|largest)\b"),
+     "no figure of investment funds is held (their size, the capital they raised or have left to invest); the ERW's deals tracker rests on news "
+     "outlets' text and is held until they permit it (license needed)"),
+]

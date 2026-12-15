@@ -262,3 +262,97 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23128, the thirteenth thirty's oa03, a battery operator's "What did ERCOT's Regulation Up clear at on average in August
+# 2025, against August 2024?", given no answer: a month was not a period this answer read). One month named with its year is read against
+# the same month a year before, or against the same month of the other year named; each month is read only with every one of its days held
+# and 99 percent of its hours, its figure the plain mean of its daily means, as a year's is. Two different months are refused by name
+ANY_MONTH = True
+_MONTHS_128 = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+_MONTH_RE_128 = re.compile(r"\b(" + "|".join(_MONTHS_128) + r")\b(?:,? (?:of )?((?:19|20)\d\d))?")
+_compute_128 = compute
+_card_128 = card
+
+
+def _month_asked(question):
+    """(month number, [years]) when the question names a month, else None."""
+    q = re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())
+    found = [(m.group(1), m.group(2)) for m in _MONTH_RE_128.finditer(q) if not (m.group(1) == "may" and not m.group(2))]
+    if not found:
+        return None
+    if len({m for m, _ in found}) > 1:
+        raise NoData("the question names two different months; this answer reads one month against the same month of another year")
+    years = sorted({int(y) for y in re.findall(r"\b((?:19|20)\d\d)\b", q)})
+    if not years:
+        raise NoData(f"the question names {found[0][0].capitalize()} without its year; this answer reads a month it can date")
+    if len(years) > 2:
+        raise NoData("the question names more than two years; this answer reads one month against the same month of another year")
+    return _MONTHS_128.index(found[0][0]) + 1, years
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    asked = _month_asked(question)
+    if asked is None:
+        return _compute_128(in_dir, question)
+    mon, years = asked
+    code, _ = read_question(re.sub(r"\b(?:19|20)\d\d\b", " ", question))
+    name = PRODUCTS[code][0]
+    if len(years) == 1:
+        years, kind = [years[0] - 1, years[0]], "one month was named: it is read against the same month a year before"
+    else:
+        kind = "the month named in the two years named"
+    d = read_table("ercot_as_prices_daily", in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
+                   keep=lambda c: (c["entity"] == f"ercot:{code}") & c["variable"].isin(["mcpc_dam_mean", "mcpc_dam_hours", "mcpc_dam_hours_in_day"]))
+    if d.empty:
+        raise NoData(f"no rows of {name} in ercot_as_prices_daily")
+    if d.duplicated(["variable", "ts_utc"]).any():
+        raise NoData("the table holds more than one row for a day and a statistic; it is not read")
+    by = {}
+    for _, r in d.iterrows():
+        by.setdefault(r["ts_utc"][:10], {})[r["variable"]] = (float(r["value"]), r["retrieved_at"])
+    rows = []
+    label = dt.date(2000, mon, 1).strftime("%B")
+    for y in sorted(years, reverse=True):
+        days = [x for x in days_of(y) if int(x[5:7]) == mon]
+        gone = [x for x in days if "mcpc_dam_mean" not in by.get(x, {})]
+        if gone:
+            raise NoData(f"{name} is not held for every day of {label} {y}: {len(days) - len(gone)} of its {len(days)} days are held"
+                         + (f", lacking {spans(gone)}" if len(gone) < len(days) else ""))
+        for x in days:
+            b = by[x]
+            if "mcpc_dam_hours" not in b or "mcpc_dam_hours_in_day" not in b:
+                raise NoData(f"the count of hours of {name} on {x} is not held, so the day cannot be shown whole")
+            rows.append({"year": y, "month": f"{y}-{mon:02d}", "day": x, "product": code, "mcpc_dam_mean": b["mcpc_dam_mean"][0],
+                         "hours": int(b["mcpc_dam_hours"][0]), "hours_in_day": int(b["mcpc_dam_hours_in_day"][0]), "table": TABLES[0],
+                         "read": max(v[1] for v in b.values())})
+        got = sum(r["hours"] for r in rows if r["year"] == y)
+        has = sum(r["hours_in_day"] for r in rows if r["year"] == y)
+        if got < 0.99 * has:
+            raise NoData(f"the table holds {got:,} of the {has:,} hours of {name} in {label} {y}, under 99 percent")
+    rows.sort(key=lambda r: r["day"])
+    short = [r["day"] for r in rows if r["hours"] < r["hours_in_day"]]
+    return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "name": name, "kind": kind, "short": short, "alone": None,
+                  "month": label,
+                  "asks": f"What did {name} clear at on average in ERCOT's day-ahead market in {label} {max(years)}, against {label} {min(years)}?"}
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_128(rows, meta, n)
+    mon = meta.get("month")
+    if not mon or "year_a" not in n:
+        return out
+    ya, yb = n["year_a"], n["year_b"]
+    out["title"] = "AN ERCOT RESERVE PRICE, ONE MONTH AGAINST THE SAME MONTH OF ANOTHER YEAR"
+    out["subtitle"] = out["subtitle"].replace(f"per MW per hour in {yb} against USD {fmt(n['mean_a'], 2)} in {ya}",
+                                              f"per MW per hour in {mon} {yb} against USD {fmt(n['mean_a'], 2)} in {mon} {ya}", 1)
+    out["why"] = (out["why"].replace("Each year's figure is the plain mean of its daily means, every day of the year held",
+                                     "Each month's figure is the plain mean of its daily means, every day of the month held")
+                  .replace(f"hours in {ya},", f"hours in {mon} {ya},").replace(f"hours in {yb}, each", f"hours in {mon} {yb}, each")
+                  .replace("It differs from the mean of every hour only through the two clock-change days of 23 and 25 hours.",
+                           "It differs from the mean of every hour only on a clock-change day of 23 or 25 hours, where the month holds one."))
+    out["chart"]["x"] = [f"{mon} {ya}", f"{mon} {yb}"]
+    out["chart"]["x_label"] = f"Month, ERCOT day-ahead market, {meta['name']}"
+    out["callouts"] = [callout(meta["name"] + ", day-ahead", f"{mon} {ya}", f"USD {fmt(n['mean_a'], 2)}", f"{mon} {yb}", f"USD {fmt(n['mean_b'], 2)}",
+                               "per MW per hour")]
+    return out

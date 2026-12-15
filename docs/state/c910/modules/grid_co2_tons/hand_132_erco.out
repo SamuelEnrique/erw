@@ -1,0 +1,15 @@
+eia930:ERCO 2025 hours in the year 8760
+utc	co2_emissions_coal	hours 8664	sum_t 68664058.9544	million_t 68.664059
+utc	co2_emissions_consumed	hours 8664	sum_t 152464925.3187	million_t 152.464925
+utc	co2_emissions_exported	hours 8664	sum_t 225388.5029	million_t 0.225389
+utc	co2_emissions_generated	hours 8664	sum_t 152248114.0463	million_t 152.248114
+utc	co2_emissions_imported	hours 8664	sum_t 442199.7754	million_t 0.442200
+utc	co2_emissions_natural_gas	hours 8664	sum_t 82712933.3091	million_t 82.712933
+utc	co2_emissions_other	hours 8664	sum_t 871121.7828	million_t 0.871122
+local UTC-6	co2_emissions_coal	hours 8664	sum_t 68652510.9749	million_t 68.652511
+local UTC-6	co2_emissions_consumed	hours 8664	sum_t 152452491.0010	million_t 152.452491
+local UTC-6	co2_emissions_exported	hours 8664	sum_t 225373.1244	million_t 0.225373
+local UTC-6	co2_emissions_generated	hours 8664	sum_t 152234780.6557	million_t 152.234781
+local UTC-6	co2_emissions_imported	hours 8664	sum_t 443083.4697	million_t 0.443083
+local UTC-6	co2_emissions_natural_gas	hours 8664	sum_t 82711026.3150	million_t 82.711026
+local UTC-6	co2_emissions_other	hours 8664	sum_t 871243.3659	million_t 0.871243

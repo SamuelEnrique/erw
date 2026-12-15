@@ -249,3 +249,64 @@ def card(rows, meta, n):      # noqa: F811
                                     "A span of months is read only when it is over in the table and holds business days in each of its months; the "
                                     "mean is the plain mean of its business days.")
     return out
+
+
+# chain 910 (session 23121, the thirteenth thirty's ob01, a private credit lender's "Which month of 2025 had the lowest average 2-year
+# Treasury yield, and what was it?", given the year's first and last day). "Which month" asked of a whole year leads with the month whose
+# business days' mean was lowest (or highest, as asked), and the other end beside it; the year's sentence follows. Every month of the year
+# is ranked: the year is read only with business days in each of its twelve months
+WHICH_MONTH = re.compile(r"\b(?:which|what|in which) (?:calendar )?month\b|\bmonth of (?:19|20)\d\d (?:had|saw|was|with)\b")
+LOW_WORDS = re.compile(r"\b(?:lowest|least|smallest|bottom|cheapest|weakest|minimum)\b")
+_compute_121 = compute
+_numbers_121 = numbers
+_card_121 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_121(in_dir, question)
+    q = (question or "").lower()
+    if not meta.get("span") and WHICH_MONTH.search(q):
+        meta["which_month"] = "min" if LOW_WORDS.search(q) else "max"
+        for r in rows:
+            r["month"] = r["day"][:7]
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_121(rows)
+    if rows and "month" in rows[0]:
+        by = {}
+        for r in rows:
+            by.setdefault(r["month"], []).append(r["pct"])
+        means = {m: sum(v) / len(v) for m, v in by.items()}
+        lo = min(means, key=lambda m: (means[m], m))
+        hi = min(means, key=lambda m: (-means[m], m))      # a tie goes to the earlier month, as for the lowest
+        out.update({"months_ranked": len(means), "month_low": lo, "month_low_pct": means[lo], "month_low_days": len(by[lo]),
+                    "month_high": hi, "month_high_pct": means[hi], "month_high_days": len(by[hi])})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_121(rows, meta, n)
+    if not meta.get("which_month") or "month_low" not in n:
+        return out
+    name = MATURITY[meta["entity"]][0]
+
+    def mon(k):
+        return pd.Timestamp(n[k] + "-01").strftime("%B %Y")
+    a, b = ("low", "high") if meta["which_month"] == "min" else ("high", "low")
+    word = {"low": "lowest", "high": "highest"}
+    lead = (f"Of the {fmt(n['months_ranked'], 0)} months of {meta['year']}, {name}'s monthly average was {word[a]} in {mon('month_' + a)}, "
+            f"{fmt(n['month_' + a + '_pct'], 2)}% (the mean of its {fmt(n['month_' + a + '_days'], 0)} business days), and {word[b]} in "
+            f"{pd.Timestamp(n['month_' + b] + '-01').strftime('%B')}, {fmt(n['month_' + b + '_pct'], 2)}%. ")
+    out["subtitle"] = lead + out["subtitle"]
+    out["why"] += (" A month's average is the plain mean of its business days; the months are ranked by it, a tie going to the earlier month.")
+    return out
+
+
+PY = PY + '''if "month" in d.columns:      # session 23121: each month's mean of its business days, the lowest and the highest
+    m = d.groupby("month")["pct"].mean()
+    print("months_ranked=%d" % len(m))
+    print("month_low_pct=%.6f" % m.min())
+    print("month_high_pct=%.6f" % m.max())
+'''

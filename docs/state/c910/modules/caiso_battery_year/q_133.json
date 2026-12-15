@@ -1,0 +1,5 @@
+[{"key": "oc01", "question": "What was the most MW CAISO's batteries discharged at one time in 2025, and on what day?"},
+ {"key": "charge", "question": "When did California's batteries charge hardest in 2025?"},
+ {"key": "energy", "question": "How many MWh did CAISO's battery fleet discharge in 2025?"},
+ {"key": "y2024", "question": "What was the highest output of CAISO's batteries in 2024?"},
+ {"key": "ercot", "question": "What was the highest hourly discharge of ERCOT's batteries in August 2025?"}]

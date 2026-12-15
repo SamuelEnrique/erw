@@ -1,0 +1,43 @@
+====================================================================================================
+oc01 | What was the most MW CAISO's batteries discharged at one time in 2025, and on what day?
+log: research: caiso_battery_year picked (its words: batter, caiso, discharg) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: caiso_battery_year | answers: What was the highest hour of discharge (and of charge) of CAISO's battery fleet in 2025, on what day, and how much energy did it discharge and charge? (the year named)
+sentence: In 2025, CAISO's batteries discharged most in the hour beginning 6 p.m. on 6 August 2025, 10,707 MW on average over the hour; they charged most in the hour beginning 8 a.m. on 31 August 2025, 9,289 MW; over the year they discharged 12.21 million MWh and charged 14.13 million MWh
+why: CAISO's Today's Outlook, supply by fuel source: the battery fleet's output, each hour the mean of its twelve 5-minute values (caiso_fuel_supply_history to 31 May 2025, caiso_fuel_supply from 1 June 2025), positive when discharging. An hour's mean MW is also its MWh; a single 5-minute value inside the hour can be higher, and CAISO's 5-minute storage table is held only from 24 August 2025. Hours of 2025 (the year named) in Pacific standard time (UTC-8) all year; in the months of daylight saving time the wall clock reads one hour later. Over the 8,712 of 8,760 hours held; a tie goes to the earlier hour. The tables lack 48 hours of 2025, on 9 March, 1 November, 2 November; an hour not held is not filled.
+numbers: {"hours": 8712, "max_discharge_mw": 10707.3333, "max_discharge_hour_utc": "2025-08-07T02:00:00Z", "max_charge_mw": 9288.8333, "max_charge_hour_utc": "2025-08-31T16:00:00Z", "discharged_mwh": 12214613.5826, "charged_mwh": 14125101.7523}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_fuel_supply_history", "publisher": "CAISO", "license": "public", "read": "2026-10-06"}
+table: {"table": "caiso_fuel_supply", "publisher": "CAISO", "license": "public", "read": "2026-10-03"}
+seconds: 2.6
+====================================================================================================
+charge | When did California's batteries charge hardest in 2025?
+log: research: caiso_battery_year picked (its words: batter, caiso, discharg) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: caiso_battery_year | answers: What was the highest hour of discharge (and of charge) of CAISO's battery fleet in 2025, on what day, and how much energy did it discharge and charge? (the year named)
+sentence: In 2025, CAISO's batteries charged most in the hour beginning 8 a.m. on 31 August 2025, 9,289 MW on average over the hour; they discharged most in the hour beginning 6 p.m. on 6 August 2025, 10,707 MW; over the year they discharged 12.21 million MWh and charged 14.13 million MWh
+why: CAISO's Today's Outlook, supply by fuel source: the battery fleet's output, each hour the mean of its twelve 5-minute values (caiso_fuel_supply_history to 31 May 2025, caiso_fuel_supply from 1 June 2025), positive when discharging. An hour's mean MW is also its MWh; a single 5-minute value inside the hour can be higher, and CAISO's 5-minute storage table is held only from 24 August 2025. Hours of 2025 (the year named) in Pacific standard time (UTC-8) all year; in the months of daylight saving time the wall clock reads one hour later. Over the 8,712 of 8,760 hours held; a tie goes to the earlier hour. The tables lack 48 hours of 2025, on 9 March, 1 November, 2 November; an hour not held is not filled.
+numbers: {"hours": 8712, "max_discharge_mw": 10707.3333, "max_discharge_hour_utc": "2025-08-07T02:00:00Z", "max_charge_mw": 9288.8333, "max_charge_hour_utc": "2025-08-31T16:00:00Z", "discharged_mwh": 12214613.5826, "charged_mwh": 14125101.7523}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_fuel_supply_history", "publisher": "CAISO", "license": "public", "read": "2026-10-06"}
+table: {"table": "caiso_fuel_supply", "publisher": "CAISO", "license": "public", "read": "2026-10-03"}
+seconds: 2.5
+====================================================================================================
+energy | How many MWh did CAISO's battery fleet discharge in 2025?
+log: research: caiso_battery_year picked (its words: batter, caiso, discharg) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: caiso_battery_year | answers: What was the highest hour of discharge (and of charge) of CAISO's battery fleet in 2025, on what day, and how much energy did it discharge and charge? (the year named)
+sentence: In 2025, CAISO's batteries discharged 12.21 million MWh and charged 14.13 million MWh over the 8,712 of 8,760 hours held; cAISO's batteries discharged most in the hour beginning 6 p.m. on 6 August 2025, 10,707 MW on average over the hour; they charged most in the hour beginning 8 a.m. on 31 August 2025, 9,289 MW
+why: CAISO's Today's Outlook, supply by fuel source: the battery fleet's output, each hour the mean of its twelve 5-minute values (caiso_fuel_supply_history to 31 May 2025, caiso_fuel_supply from 1 June 2025), positive when discharging. An hour's mean MW is also its MWh; a single 5-minute value inside the hour can be higher, and CAISO's 5-minute storage table is held only from 24 August 2025. Hours of 2025 (the year named) in Pacific standard time (UTC-8) all year; in the months of daylight saving time the wall clock reads one hour later. Over the 8,712 of 8,760 hours held; a tie goes to the earlier hour. The tables lack 48 hours of 2025, on 9 March, 1 November, 2 November; an hour not held is not filled.
+numbers: {"hours": 8712, "max_discharge_mw": 10707.3333, "max_discharge_hour_utc": "2025-08-07T02:00:00Z", "max_charge_mw": 9288.8333, "max_charge_hour_utc": "2025-08-31T16:00:00Z", "discharged_mwh": 12214613.5826, "charged_mwh": 14125101.7523}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_fuel_supply_history", "publisher": "CAISO", "license": "public", "read": "2026-10-06"}
+table: {"table": "caiso_fuel_supply", "publisher": "CAISO", "license": "public", "read": "2026-10-03"}
+seconds: 2.5
+====================================================================================================
+y2024 | What was the highest output of CAISO's batteries in 2024?
+log: research: caiso_battery_year picked (its words: batter, caiso, discharg) || research: caiso_battery_year not answered (the tables hold 8,616 of the 8,784 hours of 2024 of CAISO's battery output, under 99 percent)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the tables hold 8,616 of the 8,784 hours of 2024 of CAISO's battery output, under 99 percent.
+seconds: 1.6
+====================================================================================================
+ercot | What was the highest hourly discharge of ERCOT's batteries in August 2025?
+log: research: ercot_battery_month picked (its words: batter, ercot, discharg) || research: ercot_battery_month not answered (the table holds 0 of the 744 hours of August 2025 (ERCOT's reports are held to 27 August 2026), under 99 percent)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the table holds 0 of the 744 hours of August 2025 (ERCOT's reports are held to 27 August 2026), under 99 percent.
+seconds: 4.3

@@ -1,0 +1,4 @@
+[{"key": "oe01", "question": "What was the average real-time price at SP15 from 6 p.m. to 9 p.m. Pacific across July 2025?"},
+ {"key": "neg", "question": "Over March to May 2025, how often was NP15's real-time price below zero between 10 a.m. and 2 p.m.?"},
+ {"key": "nd01", "question": "Over March to May 2025, how often was NP15's real-time price below zero in CAISO?"},
+ {"key": "one", "question": "What was the real-time price at SP15 at 6 p.m. in July 2025?"}]

@@ -81,13 +81,19 @@ class ThePick(General):
                         ("What did regulation up pay on average in New England in 2025 against 2024?", "held"),
                         ("What did regulation up pay on average in MISO in 2025 against 2024?", "held"),
                         ("What did regulation up pay on average in CAISO in 2025 against 2024?", "none"),
-                        ("What did regulation up pay on average in ERCOT in July 2025?", "period"),
                         ("How many MW of regulation up did ERCOT procure in 2025 against 2024?", "none"),
                         ("What was the highest hourly price of regulation up in ERCOT in 2025?", "none"),
                         ("What did a battery earn from regulation up in ERCOT in 2025?", "none")):
             got, why = engine.pick(q)
             self.assertIsNone(got, q)
             self.assertEqual(why[0], kind, q)
+
+    def test_a_month_is_taken_since_session_23128(self):
+        # session 23128 (the thirteenth thirty's oa03): a month named is read against the same month of another year; until then the
+        # engine refused it at the pick as a period this answer did not read ("period")
+        got, _ = engine.pick("What did regulation up pay on average in ERCOT in July 2025?")
+        self.assertIsNotNone(got)
+        self.assertEqual(got.NAME, "ercot_as_price_year")
 
     def test_earlier_answers_keep_their_questions(self):
         for q, name in (("What planning reserve margin did ERCOT's latest reserve margin report give?", "ercot_reserve_margin"),

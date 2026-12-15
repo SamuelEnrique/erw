@@ -1,0 +1,4 @@
+441c441
+< thirty_m_c910.json:oc01	none (none)	What was the most MW CAISO's batteries discharged at one time in 2025, and on what day?
+---
+> thirty_m_c910.json:oc01	caiso_battery_year	What was the most MW CAISO's batteries discharged at one time in 2025, and on what day?
