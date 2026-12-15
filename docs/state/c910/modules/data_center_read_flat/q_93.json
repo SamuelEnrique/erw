@@ -1,0 +1,4 @@
+[{"key": "lc02", "question": "Would a 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in 2025 at the average rate, and what would its power have cost in each?"},
+ {"key": "lc02_flat", "question": "Would a flat 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in 2025 at the average rate, and what would its power have cost in each?"},
+ {"key": "dc_ercot", "question": "What did a 100 MW data center pay for day-ahead energy in ERCOT in 2025?"},
+ {"key": "dc_window", "question": "What did a 100 MW data center that ran only from 9 a.m. to 5 p.m. pay for day-ahead energy in ERCOT in 2025?"}]

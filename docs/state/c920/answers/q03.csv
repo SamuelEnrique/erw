@@ -1,0 +1,13 @@
+# Chain 920, question q03: Was last Christmas on the grid quieter or busier than the Christmas before?
+# Rows read by docs/state/c920/answers/build.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia930_daily_demand: Retrieved: 20261214T162116Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (330 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
+# eia930_daily_demand: Source: eia930:daily_demand U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority (API route electricity/rto/daily-region-data, type D), https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_daily_demand,eia930:US48,demand_mwh,2019-12-25T00:00:00Z,9385768.0,x2019,2019-12-25
+eia930_daily_demand,eia930:US48,demand_mwh,2020-12-25T00:00:00Z,10802898.0,x2020,2020-12-25
+eia930_daily_demand,eia930:US48,demand_mwh,2021-12-25T00:00:00Z,9238457.0,x2021,2021-12-25
+eia930_daily_demand,eia930:US48,demand_mwh,2022-12-25T00:00:00Z,12760795.0,x2022,2022-12-25
+eia930_daily_demand,eia930:US48,demand_mwh,2023-12-25T00:00:00Z,9609666.0,x2023,2023-12-25
+eia930_daily_demand,eia930:US48,demand_mwh,2024-12-25T00:00:00Z,10406140.0,x2024,2024-12-25
+eia930_daily_demand,eia930:US48,demand_mwh,2025-12-25T00:00:00Z,9992574.0,x2025,2025-12-25

@@ -4,7 +4,26 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 08:25 UTC, 15 December)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 11:05 UTC)
+
+Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **Sessions 23093 to 23096 on the landing branch** (`2867cb941`, row C910-45; 264 tests passed in 20 files, full list not run here). Each figure equals a count with the csv module alone.
+  - Your ruling (2): "a 300 MW data center" with no word for its draw is now answered. The card's first sentence: "The question does not say when the data center draws its power, so it is read as flat, the same 300 MW in every hour (for another draw, name its hours, as "only from 9 a.m. to 5 p.m.")." Then: ERCOT USD 85.2 million and 805,512 t of CO2; CAISO USD 89.7 million and 484,366 t.
+  - "When did CAISO's solar curtailment peak on a typical day of 2024?" Was: the year's total. Now: the hour from 1 p.m. PST (2 p.m. on daylight time), 428,300 MWh, 13.4% of the year's 3,192,600 MWh. A new answer.
+  - "How much solar did CAISO curtail over March through May 2025?" Was: May alone. Now: 1,926,727 MWh, down 8.8% from the same months of 2024. Spans across a year's end are read too.
+  - "How much did ERCOT's approved large load grow over the year?" Was: the share drawn at the peak. Now: 8,927 MW in the report of 19 June 2026, up 2,053 MW (29.9%) from 6,874 MW on 28 May 2025.
+  - Found with it: that card's own example question ("How much of the large load ... was drawing power at its joint peak?") was given MW, not the share it asks. Mended.
+- **Not meant, said first:** an empty heredoc in a command started an interactive Python in the background for about two minutes; stopped, nothing written. And I wrote two times on the progress note ahead of the clock (23093 at 10:58; it was 10:41); corrected there.
+
+- **Your three rulings, as taken.**
+  - (1) The full test list is not run on this machine again: single test files and their neighbours only, one builder at a time. Done below: sessions 23082 to 23092 are on the landing branch, with row C910-44 saying the full list was not run here.
+  - (2) "A data center of N MW" with no word for its draw is answered as flat in every hour, the first sentence saying so and how to ask for another draw. To do next, replacing session 23090's refusal.
+  - (3) Questions 1 to 5 under "For your ruling" (below): the defaults hold. Nothing is changed by them.
+- **Sessions 23082 to 23092 on the landing branch** (`wip/c910-research-land-no8` at `2d77b2972`, 10:31 UTC; row C910-44). Ten cherry-picks; the question sets of 23081 and 23091 stay off it, as before. 186 tests passed in the ten new files and their neighbours; the full list was not run here, so chain 900 runs it on the desktop before it lands. The ten method paragraphs wait in `docs/state/c910/af14_held_c910_22_on.md`.
+- **The eleventh thirty's mb08 mended** (session 23092, `c708363ff`). "Which month of 2025 had the lowest average day-ahead price at CAISO's SP15 hub?" Was: the year's figures, no month. Now: April 2025, USD 17.81 per MWh; the highest, January, USD 41.35. Equal to a count with the csv module alone. Of 620 stored questions no pick moved.
+
+## Since 21:10 UTC (13:10 PST): the second sitting (last line written 08:25 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 

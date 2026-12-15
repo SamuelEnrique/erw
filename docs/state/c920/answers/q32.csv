@@ -1,0 +1,22 @@
+# Chain 920, question q32: What was the largest share of the country's power that wind and sun supplied in a single hour this year?
+# Rows read by docs/state/c920/answers/build.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# generation_mix_records: Retrieved: 20261215T050636Z (UTC) by warehouse/derived/mix_profile.py
+# generation_mix_records: Source: erw:generation_mix_hourly EIA Form EIA-930 hourly net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx); California from 2025-12-16T08:00:00Z is CAISO's own supply by fuel (caiso_fuel_supply; source erw:generation_mix_hourly_caiso), the warehouse's one join (docs/methods/eia930_caiso_break.md); read by this run from 
+# generation_mix_records: File holds 308 rows, 2019-01-14T05:00:00Z to 2026-12-08T18:00:00Z. This run wrote 308 rows: 308 new, 0 replacing earlier rows with the same (entity, variable, x_period); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+generation_mix_records,iso:caiso,year_wind_solar_share_max_pct,2019-09-28T19:00:00Z,71.82,caiso_2019,2019-09-28T19:00:00Z (eia930)
+generation_mix_records,iso:caiso,year_wind_solar_share_max_pct,2020-10-25T19:00:00Z,70.56,caiso_2020,2020-10-25T19:00:00Z (eia930)
+generation_mix_records,iso:caiso,year_wind_solar_share_max_pct,2021-03-29T19:00:00Z,79.88,caiso_2021,2021-03-29T19:00:00Z (eia930)
+generation_mix_records,iso:caiso,year_wind_solar_share_max_pct,2022-04-04T17:00:00Z,76.43,caiso_2022,2022-04-04T17:00:00Z (eia930)
+generation_mix_records,iso:caiso,year_wind_solar_share_max_pct,2023-05-26T22:00:00Z,69.15,caiso_2023,2023-05-26T22:00:00Z (eia930)
+generation_mix_records,iso:caiso,year_wind_solar_share_max_pct,2024-06-16T22:00:00Z,73.65,caiso_2024,2024-06-16T22:00:00Z (eia930)
+generation_mix_records,iso:caiso,year_wind_solar_share_max_pct,2025-12-27T19:00:00Z,77.66,caiso_2025,2025-12-27T19:00:00Z (caiso)
+generation_mix_records,iso:caiso,year_wind_solar_share_max_pct,2026-09-13T20:00:00Z,87.69,caiso_2026,2026-09-13T20:00:00Z (caiso)
+generation_mix_records,iso:ercot,year_wind_solar_share_max_pct,2019-11-26T08:00:00Z,56.02,ercot_2019,2019-11-26T08:00:00Z (eia930)
+generation_mix_records,iso:ercot,year_wind_solar_share_max_pct,2020-05-02T08:00:00Z,59.11,ercot_2020,2020-05-02T08:00:00Z (eia930)
+generation_mix_records,iso:ercot,year_wind_solar_share_max_pct,2021-03-22T05:00:00Z,66.1,ercot_2021,2021-03-22T05:00:00Z (eia930)
+generation_mix_records,iso:ercot,year_wind_solar_share_max_pct,2022-04-10T13:00:00Z,69.99,ercot_2022,2022-04-10T13:00:00Z (eia930)
+generation_mix_records,iso:ercot,year_wind_solar_share_max_pct,2023-04-29T16:00:00Z,67.99,ercot_2023,2023-04-29T16:00:00Z (eia930)
+generation_mix_records,iso:ercot,year_wind_solar_share_max_pct,2024-11-24T18:00:00Z,74.01,ercot_2024,2024-11-24T18:00:00Z (eia930)
+generation_mix_records,iso:ercot,year_wind_solar_share_max_pct,2025-03-02T20:00:00Z,75.91,ercot_2025,2025-03-02T20:00:00Z (eia930)
+generation_mix_records,iso:ercot,year_wind_solar_share_max_pct,2026-03-14T19:00:00Z,78.27,ercot_2026,2026-03-14T19:00:00Z (eia930)

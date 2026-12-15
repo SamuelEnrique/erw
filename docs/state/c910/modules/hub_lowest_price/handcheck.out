@@ -1,0 +1,8 @@
+HB_SOUTH 2025 spp_dam: 8760 rows, lowest USD -1.8100 at 2025-01-05T09:00:00Z UTC (1 rows at that price); highest USD 658.8000
+HB_SOUTH 2025 spp_rtm: 35040 rows, lowest USD -86.8400 at 2025-09-23T13:45:00Z UTC (1 rows at that price); highest USD 2995.7600
+HB_NORTH 2025 spp_dam: 8760 rows, lowest USD 0.0000 at 2025-01-05T08:00:00Z UTC (5 rows at that price); highest USD 913.7200
+HB_NORTH 2025 spp_rtm: 35040 rows, lowest USD -32.9500 at 2025-01-05T08:45:00Z UTC (1 rows at that price); highest USD 3740.1100
+HB_WEST 2025 spp_dam: 8760 rows, lowest USD -13.2100 at 2025-04-01T17:00:00Z UTC (1 rows at that price); highest USD 911.1200
+HB_WEST 2025 spp_rtm: 35040 rows, lowest USD -31.2000 at 2025-01-05T06:00:00Z UTC (1 rows at that price); highest USD 3699.4000
+HB_NORTH 2024 spp_dam: 8784 rows, lowest USD -4.0000 at 2024-04-23T08:00:00Z UTC (1 rows at that price); highest USD 2224.7400
+HB_NORTH 2024 spp_rtm: 35136 rows, lowest USD -65.5500 at 2024-03-05T10:15:00Z UTC (1 rows at that price); highest USD 4981.3500

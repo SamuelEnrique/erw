@@ -1,0 +1,10 @@
+# Chain 920, question q06: Is each unit of power cleaner on Christmas Day?
+# Rows read by docs/state/c920/answers/build.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# carbon_intensity_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows
+# carbon_intensity_daily: Retrieved: 20261202T131906Z (UTC) by warehouse/derived/carbon_intensity.py
+# carbon_intensity_daily: Source: erw:carbon_intensity ERW derived table, emissions method (docs/methods/emissions.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/emissions.md
+table,entity,variable,ts_utc,value,role,label
+carbon_intensity_daily,eia930:US48,intensity_generation,2025-12-25T00:00:00Z,295.5224,xmas,2025-12-25
+carbon_intensity_daily,eia930:US48,intensity_generation,2025-12-04T00:00:00Z,382.4723,thu,2025-12-04
+carbon_intensity_daily,eia930:US48,intensity_generation,2025-12-11T00:00:00Z,364.077,thu,2025-12-11
+carbon_intensity_daily,eia930:US48,intensity_generation,2025-12-18T00:00:00Z,318.0592,thu,2025-12-18

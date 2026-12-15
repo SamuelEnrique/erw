@@ -68,7 +68,11 @@ MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curta
                                    # session 23065 (the seventh thirty's ic03): a load in a daily window against the same load in every hour
                                    "q_window_against_flat", "q_curtailment_window", "q_demand_growth",
                                    # session 23078 (the ninth thirty's ka08): the year of a span with the most curtailment
-                                   "q_curtailment_years")
+                                   "q_curtailment_years",
+                                   # session 23088 (the tenth thirty's lb07): how a 2-, 10- or 30-year Treasury yield moved over a whole year
+                                   "q_treasury_yield_year",
+                                   # session 23094 (the eleventh thirty's ma02): the hour of the day when CAISO curtailed most
+                                   "q_curtailment_peak_hour")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),
@@ -100,6 +104,13 @@ CONDITION = re.compile(r"\b(excluding|exclusive of|except|other than|apart from|
                        r"on peak|on-peak|off peak|off-peak|peak hours|inflation|real terms|constant dollars|per customer|per household|"
                        r"per capita|average (?:residential |commercial |industrial )?customer|(?:larger|bigger|greater|smaller) than|"
                        r"at least \d[\d,]*|\d[\d,]* (?:mw|megawatts?) or (?:more|larger)|because of|due to|caused by|refuel\w*)\b")
+
+
+# chain 910 (session 23090): a data center of a size named, asked in dollars or tons, that does not say when it draws its power (pick)
+SIZED_DATA_CENTER = re.compile(r" \d[\d,.]* ?(?:mw|megawatts?)(?: [a-z]+){0,3}? (?:data ?cent(?:er|re)s?|datacent(?:er|re)s?) ")
+MONEY_OR_TONS = re.compile(r" (?:paid|pay|pays|paying|cost|costs|costing|tons?|tonnes?|co2|carbon|emit\w*|emission\w*|dollars?|bill|spend|spent) ")
+CONNECTION_ASKED = re.compile(r" (?:connect\w*|interconnect\w*|queues?|wait\w*|planned|proposed|approved|energiz\w*) ")
+# session 23093: the refusal of session 23090 (DRAW_UNSAID) is gone; such a question is answered as flat, and the card says so
 
 
 # chain 910 (session 23076): "spend" (or "spent", "spending") followed within three words by a queue or a unit of time is time spent
@@ -151,11 +162,25 @@ def pick(question):
             nothing = []
     if nothing:
         return None, ("none", nothing)
+    # chain 910 (session 23090, the tenth thirty's lc02, "Would a 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in
+    # 2025 ... and what would its power have cost in each?", refused as a place of the large-load answer): a data center of a size named,
+    # asked in dollars or tons, is the flat-load answer's when the question says when it draws its power (session 23040 pinned that it
+    # comes there only then). When the question does not say, it is refused by name, with the words that would bring it there
+    # Only a question the flat-load answer could take once the draw is said: none of its AVOID words ("delivered", "retail"), no place it
+    # does not cover (the sixth thirty's g07, "a 100 MW data center ... delivered power in Phoenix", is not given this reason)
+    # Session 23093 (the owner's ruling of 15 December 2026): such a question is no longer refused. It is read as a load that draws the same
+    # MW in every hour, as if it said "flat", and the flat-load card says so in its first sentence with how to ask for another draw
+    # (q_flat_load_dollars_tons.draw_unsaid). The word is added for the flat-load answer's own match alone; no other answer reads it
+    flat = load("q_flat_load_dollars_tons")
+    draw_flat = bool(SIZED_DATA_CENTER.search(w) and MONEY_OR_TONS.search(w) and not CONNECTION_ASKED.search(w)
+                     and not any(k in w for k in flat.MATCH[0]) and not any(k in w for k in flat.AVOID)
+                     and not {p for p in ep.PLACES_NAMED if f" {p} " in w} - set(flat.PLACES))
     best, best_n = None, 0
     for name in MODULES:
         m = load(name)
+        wq = w + "flat " if (draw_flat and m is flat) else w      # session 23093: w ends with a space, as engine.words pads it
         # chain 840 (part D2): a module's AVOID words keep it from a question it would misread ("nuclear generation outages")
-        if all(any(k in w for k in grp) for grp in m.MATCH) and len(m.MATCH) > best_n and not any(k in w for k in getattr(m, "AVOID", ())):
+        if all(any(k in wq for k in grp) for grp in m.MATCH) and len(m.MATCH) > best_n and not any(k in w for k in getattr(m, "AVOID", ())):
             best, best_n = m, len(m.MATCH)
     if best is None:
         return None, ("none", [])
@@ -174,19 +199,23 @@ def pick(question):
     # week", "the last year"); a question that names a year, a month or a day asks for another, and goes to the general
     # path. A module may also name words its figure needs (NEEDS): "what did a battery earn" is not "which hours earn half"
     years = getattr(best, "YEARS", set())      # the years a module's own span is (the nuclear year: this year)
-    period = [m.group(0) for m in PERIOD.finditer(question) if m.group(0) not in years
+    # session 23085: for an answer that reads a summer, "June to August 2025" is the summer of 2025 (research_common.summer_span)
+    qp = common.summer_span(question) if hasattr(best, "summer_asked") else question
+    period = [m.group(0) for m in PERIOD.finditer(qp) if m.group(0) not in years
               and not (getattr(best, "ANY_YEAR", False) and re.fullmatch(r"(19|20)\d{2}", m.group(0)))      # chain 840 (D2): a module that reads the year
               and not (getattr(best, "ANY_MONTH", False) and (re.fullmatch(r"[a-z]+", m.group(0).lower())
                                                                or re.fullmatch(r"may (19|20)\d\d", m.group(0).lower())      # chain 840 (BW33): May with its year
-                                                               or m.group(0) in MONTH_YEARS(question)))      # or a named month and its year (a year alone is not)
+                                                               or m.group(0) in MONTH_YEARS(qp)))      # or a named month and its year (a year alone is not)
               and not (getattr(best, "ANY_DAY", False) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)? (of )?[a-z]{3}", m.group(0).lower()))      # or a named day
-              and not (getattr(best, "ANY_DAY", False) and m.group(0) in ISO_YEARS(question))]      # chain 840 (BW71): or a day written 2026-07-04
+              and not (getattr(best, "ANY_DAY", False) and m.group(0) in ISO_YEARS(qp))]      # chain 840 (BW71): or a day written 2026-07-04
     if period:
         return None, ("period", [best.ASKS, period[0]])
     # chain 840 (D2): "since 2020" or "over the last five years" asks for a span to now; an answer that reads one year,
     # one month or one day would answer it with the first year alone ("Flex Alerts since 2020" was given 2020's)
+    # session 23086: "over the last five whole years" is a span as "over the last five years" is (it was given one year's figure)
     span = re.search(r"\bsince (?:the (?:start|beginning|end) of )?(?:(?:19|20)\d\d|january|february|march|april|may|june|july|august|september|october|"
-                     r"november|december)\b|\b(?:in|over|during) the (?:last|past) (?:\d+|two|three|four|five|six|seven|eight|nine|ten) years?\b", w)
+                     r"november|december)\b|\b(?:in|over|during) the (?:last|past) (?:\d+|two|three|four|five|six|seven|eight|nine|ten) "
+                     r"(?:whole |full |calendar )?years?\b", w)
     if span and not getattr(best, "SPANS", False):
         return None, ("period", [best.ASKS, span.group(0).strip()])
     # chain 840 (window 2's row BW58): a condition put on a card's own question (a part left out, some days or hours, prices
@@ -466,7 +495,11 @@ def _one(question, typed, mod, notes, in_dir, out_dir, checks, log, keep=None, p
 #                  does not say which. A unit holding "{}" is written round the value ("USD {} per MWh")
 # and the engine asks that same answer once a side (sides_named, side_by_side). Nothing here reads a table or computes a
 # figure of its own except the one difference: every other number is a side's own, with the side's prefix.
-COMPARE = re.compile(r"(?<![a-z0-9])(?:against|versus|vs\.?|compared with|compared to)(?![a-z0-9])")
+COMPARE = re.compile(r"(?<![a-z0-9])(?:against|versus|vs\.?|compared with|compared to|compares? with|compares? to)(?![a-z0-9])")
+# session 23085 (the tenth thirty's lb05, "... over June to August 2025 compare with the same months of 2024?"): "the same months of" a
+# later side are the months the part before names, so they are small words (SIDE_FILL) of that side, not words of its own; "compare
+# with" (and "compares to") is a comparison word as "compared with" is
+SAME_SPAN = re.compile(r"(?<![a-z0-9])same (?:months?|period|season|weeks?|days?|hours?|quarter) (?:of|in)(?![a-z0-9])")
 # session 23036: "cheaper at A than at B". The size words of CONDITION (larger, bigger, greater, smaller than) are not here: "larger than
 # 100 MW" is a condition on the projects counted, not one side set against another
 THAN = re.compile(r"(?<![a-z0-9])than(?![a-z0-9])")
@@ -500,11 +533,15 @@ def sides_named(question, mod):
     the last side ("in 2025, on average") are every side's: they are put after each one-side question, unless they could be the last
     side's own (a period where the part before the comparison word already holds one, or any condition)."""
     groups = _side_groups(mod)
-    if not groups or getattr(mod, "SIDE_NUMBER", None) is None:
+    # session 23083 (the tenth thirty's lc08): an answer may set one year against another without entity sides of its own (the grid CO2
+    # answer compares grids in one card, so its grids are not sides); every answer with SIDES is read as before
+    if (not groups and not getattr(mod, "YEAR_SIDES", False)) or getattr(mod, "SIDE_NUMBER", None) is None:
         return None
-    named = _sides_from(question, groups)
-    if named is None:
+    named = _sides_from(question, groups) if groups else None
+    if named is None and groups:
         named = _sides_listed(question, groups)
+    if named is None and groups:
+        named = _sides_between(question, groups)
     if named is None and getattr(mod, "YEAR_SIDES", False):
         # chain 910 (session 23024): one year set against another, for an answer that reads one year at a time. Tried only when the
         # answer's own entities give no sides, so an entity card is never turned into a year card
@@ -568,6 +605,40 @@ def _sides_listed(question, groups):
     return [(q[a1:b1], q[:a1] + q[a1:b1] + rest), (q[a2:b2], q[:a1] + q[a2:b2] + rest)]
 
 
+# chain 910 (session 23084, the tenth thirty's ld05, "How wide was the gap between the average day-ahead prices at ERCOT's Houston and West
+# hubs in 2025?", refused as naming more than one hub): two sides named next to each other after "the gap between" (or difference, spread)
+# are set against each other. Read only when the two are of different groups, nothing but "and" and small words (SIDE_FILL) stands
+# between them, and no other side is named. Each side's question is "What was" with the words after "between", that one side in place of
+# the two: the words of the gap go, so that an answer which reads a gap of its own (the day-ahead mean less the real-time mean) does not
+# read one; the card gives the larger less the smaller (DIFFERENCE)
+BETWEEN = re.compile(r"(?<![a-z0-9])(?:the )?(?:gap|difference|spread) between (?:the )?")
+
+
+def _sides_between(question, groups):
+    """[(the side as typed, the one-side question)] for "the gap between ... A and B ...", or None."""
+    q = re.sub(r"\s+", " ", question or "").strip()
+    low = q.lower()
+    m = BETWEEN.search(low)
+    if len(low) != len(q) or not m or COMPARE.search(low):
+        return None
+    phrases = sorted(((p, i) for i, g in enumerate(groups) for p in g), key=lambda x: -len(x[0]))
+    hits = []
+    for p, i in phrases:
+        for h in re.finditer(r"(?<![a-z0-9])" + re.escape(p) + r"(?![a-z0-9])", low):
+            if not any(h.start() < b and a < h.end() for a, b, _ in hits):
+                hits.append((h.start(), h.end(), i))
+    hits.sort()
+    if len(hits) != 2 or hits[0][2] == hits[1][2] or hits[0][0] < m.end():
+        return None
+    (a1, b1, _), (a2, b2, _) = hits
+    between = re.findall(r"[a-z0-9]+", low[b1:a2])
+    after = re.findall(r"[a-z0-9]+", low[b2:])[:1]      # "North hub and its West hub": the word after the second side may stand after the first
+    if "and" not in between or any(w not in SIDE_FILL and w not in after for w in between):
+        return None
+    words, rest = q[m.end():a1], q[b2:].rstrip(" ?.")
+    return [(q[a:b], "What was the " + words + q[a:b] + rest + "?") for a, b in ((a1, b1), (a2, b2))]
+
+
 def _sides_from(question, groups):
     """sides_named for one list of entity groups: the answer's SIDES, or the years the question names."""
     q = re.sub(r"\s+", " ", question or "").strip()
@@ -605,7 +676,7 @@ def _sides_from(question, groups):
     held = set(re.findall(r"[a-z0-9]+", head.lower()))
 
     def strange(text):
-        return [w for w in re.findall(r"[a-z0-9]+", THAN.sub(" ", COMPARE.sub(" ", text))) if w not in SIDE_FILL and w not in held]
+        return [w for w in re.findall(r"[a-z0-9]+", SAME_SPAN.sub(" ", THAN.sub(" ", COMPARE.sub(" ", text)))) if w not in SIDE_FILL and w not in held]
     # session 23036: what follows the last side ("than at its North hub in 2025, on average") belongs to every side, not to the last
     # one: it is put after each one-side question. Not when it could be the last side's own: a period where the part before holds a
     # period ("in 2025 against the North hub in 2024"), a condition ("on weekdays", "in the evening hours"), or another comparison

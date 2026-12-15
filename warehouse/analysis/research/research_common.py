@@ -134,6 +134,51 @@ def day(ts):
 MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
 
 
+# chain 910 (session 23085, the tenth thirty's lb05, "ERCOT North's average day-ahead price over June to August 2025", refused as naming
+# more than one month): June to August of a year named (through, and; or "June, July and August") is the summer of that year as the
+# answers that read a summer read it (June, July and August, whole). An answer that reads a summer puts the months as "the summer of
+# <year>" before it reads the question; any other answer reads them as before
+SUMMER_SPAN = re.compile(r"\bjune(?:,? july,?)? (?:to|through|thru|until|and) august(?: of)? ((?:19|20)\d\d)\b", re.IGNORECASE)
+
+
+def summer_span(question):
+    return SUMMER_SPAN.sub(r"the summer of \1", question or "")
+
+
+# chain 910 (session 23095, the eleventh thirty's ma03, "How much solar did CAISO curtail over March through May 2025?", given May
+# alone): a span of whole months named, "March through May 2025", "from March to May 2025", "March 2025 to May 2025", "December 2024 to
+# February 2025" (a first month after the last, with one year named, is of the year before it). "May" is a month here only beside the
+# span's word or a year. An answer that reads months calls month_span before it reads one month named
+_MON = "|".join(MONTH_NAMES)
+MONTH_SPAN = re.compile(rf"\b({_MON})(?:,? ((?:19|20)\d\d))?(?: (?:to|through|thru|until|till|and) | ?- ?)({_MON}),? ((?:19|20)\d\d)\b",
+                        re.IGNORECASE)
+
+
+def month_span(question):
+    """(first "YYYY-MM", last "YYYY-MM", the months as "YYYY-MM" in order, words such as "March to May 2025") or None. NoData for a span
+    of more than twelve months or one whose end is before its start."""
+    q = re.sub(r"[^a-z0-9, -]+", " ", (question or "").lower())
+    m = MONTH_SPAN.search(re.sub(r"\s+", " ", q))
+    if not m:
+        return None
+    a, b = MONTH_NAMES.index(m.group(1)) + 1, MONTH_NAMES.index(m.group(3)) + 1
+    yb = int(m.group(4))
+    ya = int(m.group(2)) if m.group(2) else (yb if a <= b else yb - 1)
+    if (ya, a) > (yb, b):
+        raise NoData("the question names a span of months whose last month is before its first")
+    months, y, k = [], ya, a
+    while (y, k) <= (yb, b):
+        months.append(f"{y}-{k:02d}")
+        y, k = (y + 1, 1) if k == 12 else (y, k + 1)
+    if len(months) > 12:
+        raise NoData("the question names a span of more than twelve months; an answer that reads months reads at most a year of them")
+    if len(months) == 1:
+        return None
+    t = lambda k_: MONTH_NAMES[k_ - 1].title()      # noqa: E731
+    words = f"{t(a)} to {t(b)} {yb}" if ya == yb else f"{t(a)} {ya} to {t(b)} {yb}"
+    return months[0], months[-1], months, words
+
+
 def named_month(question):
     """Chain 840 (D2): the month a question names with its year ("September 2026") as "YYYY-MM", or None when it names no
     month. A month named without a year, or more than one month, is NoData: the answer reads one month it can date."""

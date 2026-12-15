@@ -1,0 +1,5 @@
+Tons of the 300 MW flat load in 2025, from the stored csv-only count of the grid CO2 answer (docs/state/c910/modules/grid_co2_rate/handcheck_2025.out):
+over the 8518 hours ERCOT, CAISO all hold: ERCOT 315.2195; CAISO 189.5462 (kg per MWh)
+300 x 8518 x 315.2195 / 1000 = 805511.9 t (card: 805,512)
+300 x 8518 x 189.5462 / 1000 = 484366.4 t (card: 484,366)
+The dollars were not checked by hand in this session.

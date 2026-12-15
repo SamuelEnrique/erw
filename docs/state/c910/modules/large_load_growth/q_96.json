@@ -1,0 +1,5 @@
+[{"key": "mc05", "question": "How much did the MW of large loads ERCOT had cleared to energize grow over the year to its latest report?"},
+ {"key": "w2", "question": "How much has the large load ERCOT approved to energize grown in the last year?"},
+ {"key": "w3", "question": "By how many MW did ERCOT's approved-to-energize large load increase from a year before to its latest report?"},
+ {"key": "share", "question": "How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?"},
+ {"key": "running", "question": "How many MW of large load are observed running in ERCOT?"}]

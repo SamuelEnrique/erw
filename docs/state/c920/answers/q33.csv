@@ -1,0 +1,1074 @@
+# Chain 920, question q33: What was the most power batteries gave the grid in one hour this year, in California and in Texas?
+# Rows read by docs/state/c920/answers/build.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# eia930_region_fuel_hourly: Retrieved: 20261215T061333Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)
+# eia930_region_fuel_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_region_fuel_hourly: File holds 6793435 rows, 2018-07-01T04:00:00Z to 2026-12-14T07:00:00Z. Merged by this run: 839232 rows written (1920 new), 5954203 kept from earlier runs; the header's file lines name only this run's files, earlier runs' logs the rest.
+# eia930_region_hourly: Retrieved: 20261215T061040Z (UTC) by warehouse/connectors/eia930_region_hourly.py
+# eia930_region_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_region_hourly: File holds 3089758 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+# caiso_battery_storage: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# caiso_battery_storage: Retrieved: 20261214T153220Z (UTC) by warehouse/connectors/caiso_outlook.py
+# caiso_battery_storage: Source: caiso:todays_outlook_storage California ISO, Today's Outlook, storage history files (https://www.caiso.com/outlook/history/YYYYMMDD/storage.csv)
+table,entity,variable,ts_utc,value,role,label
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-01T23:00:00Z,3213.0,tx2025,2025-01-01T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-02T00:00:00Z,3511.0,tx2025,2025-01-02T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-03T23:00:00Z,3264.0,tx2025,2025-01-03T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-04T00:00:00Z,2018.0,tx2025,2025-01-04T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-05T23:00:00Z,643.0,tx2025,2025-01-05T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-06T13:00:00Z,2418.0,tx2025,2025-01-06T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-07T13:00:00Z,2355.0,tx2025,2025-01-07T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-08T13:00:00Z,2668.0,tx2025,2025-01-08T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-09T00:00:00Z,1724.0,tx2025,2025-01-09T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-10T00:00:00Z,1311.0,tx2025,2025-01-10T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-11T00:00:00Z,1896.0,tx2025,2025-01-11T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-12T23:00:00Z,1716.0,tx2025,2025-01-12T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-13T13:00:00Z,2478.0,tx2025,2025-01-13T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-14T00:00:00Z,3546.0,tx2025,2025-01-14T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-15T00:00:00Z,3031.0,tx2025,2025-01-15T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-16T13:00:00Z,2367.0,tx2025,2025-01-16T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-17T00:00:00Z,2246.0,tx2025,2025-01-17T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-18T13:00:00Z,2124.0,tx2025,2025-01-18T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-19T13:00:00Z,2611.0,tx2025,2025-01-19T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-20T00:00:00Z,3325.0,tx2025,2025-01-20T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-21T13:00:00Z,3357.0,tx2025,2025-01-21T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-22T13:00:00Z,1821.0,tx2025,2025-01-22T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-23T13:00:00Z,2804.0,tx2025,2025-01-23T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-24T00:00:00Z,2606.0,tx2025,2025-01-24T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-25T13:00:00Z,1859.0,tx2025,2025-01-25T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-26T23:00:00Z,1509.0,tx2025,2025-01-26T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-27T13:00:00Z,2463.0,tx2025,2025-01-27T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-28T00:00:00Z,2610.0,tx2025,2025-01-28T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-29T00:00:00Z,1568.0,tx2025,2025-01-29T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-30T00:00:00Z,2260.0,tx2025,2025-01-30T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-01-31T00:00:00Z,1891.0,tx2025,2025-01-31T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-01T01:00:00Z,2242.0,tx2025,2025-02-01T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-02T23:00:00Z,2192.0,tx2025,2025-02-02T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-03T00:00:00Z,2663.0,tx2025,2025-02-03T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-04T00:00:00Z,2431.0,tx2025,2025-02-04T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-05T00:00:00Z,3706.0,tx2025,2025-02-05T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-06T23:00:00Z,1690.0,tx2025,2025-02-06T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-07T00:00:00Z,2439.0,tx2025,2025-02-07T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-08T00:00:00Z,1847.0,tx2025,2025-02-08T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-09T00:00:00Z,2291.0,tx2025,2025-02-09T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-10T00:00:00Z,1391.0,tx2025,2025-02-10T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-11T13:00:00Z,1094.0,tx2025,2025-02-11T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-12T00:00:00Z,1321.0,tx2025,2025-02-12T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-13T13:00:00Z,2301.0,tx2025,2025-02-13T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-14T00:00:00Z,2363.0,tx2025,2025-02-14T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-15T13:00:00Z,1524.0,tx2025,2025-02-15T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-16T13:00:00Z,1948.0,tx2025,2025-02-16T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-17T00:00:00Z,3022.0,tx2025,2025-02-17T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-18T00:00:00Z,1578.0,tx2025,2025-02-18T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-19T13:00:00Z,2609.0,tx2025,2025-02-19T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-20T13:00:00Z,3348.0,tx2025,2025-02-20T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-21T13:00:00Z,3881.0,tx2025,2025-02-21T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-22T13:00:00Z,2561.0,tx2025,2025-02-22T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-23T00:00:00Z,2585.0,tx2025,2025-02-23T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-24T12:00:00Z,2923.0,tx2025,2025-02-24T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-25T00:00:00Z,3964.0,tx2025,2025-02-25T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-26T00:00:00Z,2841.0,tx2025,2025-02-26T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-27T13:00:00Z,1628.0,tx2025,2025-02-27T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-02-28T00:00:00Z,3405.0,tx2025,2025-02-28T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-01T00:00:00Z,3546.0,tx2025,2025-03-01T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-02T00:00:00Z,3130.0,tx2025,2025-03-02T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-03T01:00:00Z,3334.0,tx2025,2025-03-03T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-04T13:00:00Z,1306.0,tx2025,2025-03-04T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-05T12:00:00Z,2433.0,tx2025,2025-03-05T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-06T00:00:00Z,4293.0,tx2025,2025-03-06T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-07T12:00:00Z,2531.0,tx2025,2025-03-07T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-08T00:00:00Z,2462.0,tx2025,2025-03-08T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-09T12:00:00Z,1535.0,tx2025,2025-03-09T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-10T12:00:00Z,2740.0,tx2025,2025-03-10T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-11T00:00:00Z,3997.0,tx2025,2025-03-11T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-12T00:00:00Z,4149.0,tx2025,2025-03-12T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-13T12:00:00Z,3069.0,tx2025,2025-03-13T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-14T00:00:00Z,2348.0,tx2025,2025-03-14T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-15T01:00:00Z,1476.0,tx2025,2025-03-15T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-16T02:00:00Z,2542.0,tx2025,2025-03-16T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-17T00:00:00Z,3555.0,tx2025,2025-03-17T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-18T00:00:00Z,2042.0,tx2025,2025-03-18T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-19T00:00:00Z,2245.0,tx2025,2025-03-19T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-20T12:00:00Z,3303.0,tx2025,2025-03-20T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-21T00:00:00Z,3537.0,tx2025,2025-03-21T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-22T00:00:00Z,3633.0,tx2025,2025-03-22T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-23T01:00:00Z,1972.0,tx2025,2025-03-23T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-24T01:00:00Z,2332.0,tx2025,2025-03-24T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-25T00:00:00Z,4445.0,tx2025,2025-03-25T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-26T00:00:00Z,3945.0,tx2025,2025-03-26T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-27T12:00:00Z,2253.0,tx2025,2025-03-27T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-28T12:00:00Z,2554.0,tx2025,2025-03-28T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-29T00:00:00Z,3192.0,tx2025,2025-03-29T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-30T01:00:00Z,2529.0,tx2025,2025-03-30T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-03-31T00:00:00Z,4167.0,tx2025,2025-03-31T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-01T00:00:00Z,4501.0,tx2025,2025-04-01T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-02T01:00:00Z,2539.0,tx2025,2025-04-02T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-03T00:00:00Z,3503.0,tx2025,2025-04-03T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-04T11:00:00Z,1805.0,tx2025,2025-04-04T11:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-05T01:00:00Z,1531.0,tx2025,2025-04-05T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-06T12:00:00Z,1906.0,tx2025,2025-04-06T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-07T01:00:00Z,3934.0,tx2025,2025-04-07T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-08T01:00:00Z,4263.0,tx2025,2025-04-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-09T00:00:00Z,4176.0,tx2025,2025-04-09T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-10T00:00:00Z,4069.0,tx2025,2025-04-10T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-11T00:00:00Z,4483.0,tx2025,2025-04-11T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-12T00:00:00Z,4021.0,tx2025,2025-04-12T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-13T01:00:00Z,2750.0,tx2025,2025-04-13T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-14T00:00:00Z,3184.0,tx2025,2025-04-14T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-15T00:00:00Z,3593.0,tx2025,2025-04-15T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-16T01:00:00Z,4411.0,tx2025,2025-04-16T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-17T01:00:00Z,2801.0,tx2025,2025-04-17T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-18T01:00:00Z,2142.0,tx2025,2025-04-18T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-19T01:00:00Z,1124.0,tx2025,2025-04-19T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-20T01:00:00Z,2123.0,tx2025,2025-04-20T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-21T01:00:00Z,5057.0,tx2025,2025-04-21T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-22T00:00:00Z,3900.0,tx2025,2025-04-22T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-23T01:00:00Z,3272.0,tx2025,2025-04-23T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-24T01:00:00Z,2900.0,tx2025,2025-04-24T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-25T01:00:00Z,2705.0,tx2025,2025-04-25T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-26T01:00:00Z,3316.0,tx2025,2025-04-26T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-27T01:00:00Z,3942.0,tx2025,2025-04-27T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-28T01:00:00Z,2086.0,tx2025,2025-04-28T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-29T01:00:00Z,2342.0,tx2025,2025-04-29T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-04-30T01:00:00Z,3031.0,tx2025,2025-04-30T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-01T01:00:00Z,3246.0,tx2025,2025-05-01T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-02T01:00:00Z,2058.0,tx2025,2025-05-02T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-03T02:00:00Z,2060.0,tx2025,2025-05-03T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-04T01:00:00Z,4091.0,tx2025,2025-05-04T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-05T01:00:00Z,1745.0,tx2025,2025-05-05T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-06T12:00:00Z,1367.0,tx2025,2025-05-06T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-07T01:00:00Z,3481.0,tx2025,2025-05-07T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-08T01:00:00Z,3798.0,tx2025,2025-05-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-09T01:00:00Z,3855.0,tx2025,2025-05-09T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-10T01:00:00Z,3369.0,tx2025,2025-05-10T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-11T01:00:00Z,2612.0,tx2025,2025-05-11T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-12T01:00:00Z,4078.0,tx2025,2025-05-12T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-13T00:00:00Z,3160.0,tx2025,2025-05-13T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-14T01:00:00Z,2774.0,tx2025,2025-05-14T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-15T01:00:00Z,2439.0,tx2025,2025-05-15T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-16T01:00:00Z,3654.0,tx2025,2025-05-16T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-17T00:00:00Z,3336.0,tx2025,2025-05-17T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-18T00:00:00Z,3428.0,tx2025,2025-05-18T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-19T01:00:00Z,1713.0,tx2025,2025-05-19T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-20T02:00:00Z,2543.0,tx2025,2025-05-20T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-21T01:00:00Z,4335.0,tx2025,2025-05-21T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-22T01:00:00Z,4029.0,tx2025,2025-05-22T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-23T01:00:00Z,2329.0,tx2025,2025-05-23T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-24T01:00:00Z,2733.0,tx2025,2025-05-24T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-25T01:00:00Z,2442.0,tx2025,2025-05-25T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-26T01:00:00Z,2703.0,tx2025,2025-05-26T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-27T01:00:00Z,3712.0,tx2025,2025-05-27T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-28T01:00:00Z,3893.0,tx2025,2025-05-28T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-29T01:00:00Z,3032.0,tx2025,2025-05-29T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-30T01:00:00Z,2730.0,tx2025,2025-05-30T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-05-31T01:00:00Z,5015.0,tx2025,2025-05-31T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-01T01:00:00Z,4022.0,tx2025,2025-06-01T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-02T01:00:00Z,3994.0,tx2025,2025-06-02T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-03T01:00:00Z,2966.0,tx2025,2025-06-03T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-04T01:00:00Z,3764.0,tx2025,2025-06-04T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-05T01:00:00Z,3555.0,tx2025,2025-06-05T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-06T00:00:00Z,3793.0,tx2025,2025-06-06T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-07T01:00:00Z,3114.0,tx2025,2025-06-07T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-08T01:00:00Z,4471.0,tx2025,2025-06-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-09T01:00:00Z,1696.0,tx2025,2025-06-09T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-10T01:00:00Z,5168.0,tx2025,2025-06-10T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-11T01:00:00Z,2391.0,tx2025,2025-06-11T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-12T01:00:00Z,5292.0,tx2025,2025-06-12T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-13T01:00:00Z,3452.0,tx2025,2025-06-13T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-14T01:00:00Z,3852.0,tx2025,2025-06-14T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-15T01:00:00Z,2763.0,tx2025,2025-06-15T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-16T01:00:00Z,3453.0,tx2025,2025-06-16T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-17T01:00:00Z,4470.0,tx2025,2025-06-17T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-18T01:00:00Z,2074.0,tx2025,2025-06-18T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-19T01:00:00Z,4212.0,tx2025,2025-06-19T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-20T01:00:00Z,5118.0,tx2025,2025-06-20T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-21T01:00:00Z,3415.0,tx2025,2025-06-21T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-22T01:00:00Z,2097.0,tx2025,2025-06-22T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-23T01:00:00Z,3009.0,tx2025,2025-06-23T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-24T01:00:00Z,3634.0,tx2025,2025-06-24T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-25T01:00:00Z,3066.0,tx2025,2025-06-25T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-26T01:00:00Z,2469.0,tx2025,2025-06-26T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-27T01:00:00Z,3166.0,tx2025,2025-06-27T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-28T00:00:00Z,3324.0,tx2025,2025-06-28T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-29T01:00:00Z,4409.0,tx2025,2025-06-29T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-06-30T01:00:00Z,2781.0,tx2025,2025-06-30T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-01T02:00:00Z,1547.0,tx2025,2025-07-01T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-02T01:00:00Z,3866.0,tx2025,2025-07-02T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-03T02:00:00Z,1701.0,tx2025,2025-07-03T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-04T01:00:00Z,1820.0,tx2025,2025-07-04T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-05T01:00:00Z,1542.0,tx2025,2025-07-05T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-06T01:00:00Z,3005.0,tx2025,2025-07-06T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-07T01:00:00Z,4869.0,tx2025,2025-07-07T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-08T01:00:00Z,4329.0,tx2025,2025-07-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-09T01:00:00Z,2658.0,tx2025,2025-07-09T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-10T01:00:00Z,4055.0,tx2025,2025-07-10T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-11T01:00:00Z,4748.0,tx2025,2025-07-11T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-12T01:00:00Z,5710.0,tx2025,2025-07-12T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-13T01:00:00Z,3826.0,tx2025,2025-07-13T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-14T01:00:00Z,3327.0,tx2025,2025-07-14T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-15T01:00:00Z,4594.0,tx2025,2025-07-15T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-16T01:00:00Z,3172.0,tx2025,2025-07-16T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-17T01:00:00Z,3728.0,tx2025,2025-07-17T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-18T01:00:00Z,4694.0,tx2025,2025-07-18T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-19T01:00:00Z,4142.0,tx2025,2025-07-19T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-20T01:00:00Z,4673.0,tx2025,2025-07-20T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-21T01:00:00Z,3381.0,tx2025,2025-07-21T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-22T01:00:00Z,3062.0,tx2025,2025-07-22T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-23T01:00:00Z,3982.0,tx2025,2025-07-23T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-24T01:00:00Z,3873.0,tx2025,2025-07-24T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-25T01:00:00Z,3656.0,tx2025,2025-07-25T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-26T01:00:00Z,4321.0,tx2025,2025-07-26T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-27T01:00:00Z,4032.0,tx2025,2025-07-27T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-28T01:00:00Z,4487.0,tx2025,2025-07-28T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-29T01:00:00Z,5906.0,tx2025,2025-07-29T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-30T01:00:00Z,6050.0,tx2025,2025-07-30T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-07-31T01:00:00Z,6253.0,tx2025,2025-07-31T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-01T01:00:00Z,6280.0,tx2025,2025-08-01T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-02T01:00:00Z,4314.0,tx2025,2025-08-02T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-03T01:00:00Z,3154.0,tx2025,2025-08-03T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-04T01:00:00Z,4727.0,tx2025,2025-08-04T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-05T01:00:00Z,4440.0,tx2025,2025-08-05T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-06T01:00:00Z,5370.0,tx2025,2025-08-06T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-07T01:00:00Z,6299.0,tx2025,2025-08-07T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-08T01:00:00Z,5122.0,tx2025,2025-08-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-09T01:00:00Z,4675.0,tx2025,2025-08-09T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-10T01:00:00Z,4375.0,tx2025,2025-08-10T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-11T01:00:00Z,4740.0,tx2025,2025-08-11T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-12T01:00:00Z,5123.0,tx2025,2025-08-12T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-13T01:00:00Z,4349.0,tx2025,2025-08-13T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-14T00:00:00Z,4488.0,tx2025,2025-08-14T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-15T00:00:00Z,5103.0,tx2025,2025-08-15T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-16T01:00:00Z,5311.0,tx2025,2025-08-16T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-17T01:00:00Z,5127.0,tx2025,2025-08-17T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-18T01:00:00Z,5056.0,tx2025,2025-08-18T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-19T01:00:00Z,5812.0,tx2025,2025-08-19T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-20T01:00:00Z,5274.0,tx2025,2025-08-20T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-21T01:00:00Z,6195.0,tx2025,2025-08-21T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-22T01:00:00Z,4289.0,tx2025,2025-08-22T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-23T00:00:00Z,4893.0,tx2025,2025-08-23T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-24T00:00:00Z,5319.0,tx2025,2025-08-24T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-25T01:00:00Z,5539.0,tx2025,2025-08-25T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-26T00:00:00Z,4998.0,tx2025,2025-08-26T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-27T01:00:00Z,4225.0,tx2025,2025-08-27T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-28T00:00:00Z,4940.0,tx2025,2025-08-28T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-29T00:00:00Z,4609.0,tx2025,2025-08-29T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-30T00:00:00Z,3512.0,tx2025,2025-08-30T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-08-31T01:00:00Z,2340.0,tx2025,2025-08-31T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-01T01:00:00Z,3105.0,tx2025,2025-09-01T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-02T00:00:00Z,4952.0,tx2025,2025-09-02T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-03T00:00:00Z,5945.0,tx2025,2025-09-03T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-04T00:00:00Z,6642.0,tx2025,2025-09-04T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-05T00:00:00Z,6848.0,tx2025,2025-09-05T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-06T00:00:00Z,4270.0,tx2025,2025-09-06T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-07T01:00:00Z,4218.0,tx2025,2025-09-07T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-08T00:00:00Z,3871.0,tx2025,2025-09-08T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-09T00:00:00Z,5576.0,tx2025,2025-09-09T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-10T00:00:00Z,5109.0,tx2025,2025-09-10T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-11T00:00:00Z,6735.0,tx2025,2025-09-11T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-12T00:00:00Z,6772.0,tx2025,2025-09-12T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-13T00:00:00Z,6211.0,tx2025,2025-09-13T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-14T00:00:00Z,6361.0,tx2025,2025-09-14T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-15T00:00:00Z,4189.0,tx2025,2025-09-15T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-16T00:00:00Z,5802.0,tx2025,2025-09-16T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-17T00:00:00Z,6103.0,tx2025,2025-09-17T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-18T00:00:00Z,6468.0,tx2025,2025-09-18T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-19T00:00:00Z,6149.0,tx2025,2025-09-19T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-20T00:00:00Z,5890.0,tx2025,2025-09-20T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-21T00:00:00Z,4262.0,tx2025,2025-09-21T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-22T00:00:00Z,5629.0,tx2025,2025-09-22T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-23T00:00:00Z,4511.0,tx2025,2025-09-23T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-24T00:00:00Z,5636.0,tx2025,2025-09-24T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-25T00:00:00Z,5533.0,tx2025,2025-09-25T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-26T00:00:00Z,6402.0,tx2025,2025-09-26T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-27T00:00:00Z,5401.0,tx2025,2025-09-27T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-28T00:00:00Z,4622.0,tx2025,2025-09-28T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-29T00:00:00Z,5133.0,tx2025,2025-09-29T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-09-30T00:00:00Z,5250.0,tx2025,2025-09-30T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-01T00:00:00Z,4844.0,tx2025,2025-10-01T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-02T23:00:00Z,5028.0,tx2025,2025-10-02T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-03T00:00:00Z,4006.0,tx2025,2025-10-03T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-04T00:00:00Z,4317.0,tx2025,2025-10-04T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-05T00:00:00Z,4294.0,tx2025,2025-10-05T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-06T00:00:00Z,4965.0,tx2025,2025-10-06T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-07T00:00:00Z,5287.0,tx2025,2025-10-07T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-08T00:00:00Z,5187.0,tx2025,2025-10-08T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-09T23:00:00Z,5336.0,tx2025,2025-10-09T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-10T23:00:00Z,6873.0,tx2025,2025-10-10T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-11T23:00:00Z,5774.0,tx2025,2025-10-11T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-12T23:00:00Z,6928.0,tx2025,2025-10-12T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-13T00:00:00Z,5347.0,tx2025,2025-10-13T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-14T23:00:00Z,6204.0,tx2025,2025-10-14T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-15T00:00:00Z,5740.0,tx2025,2025-10-15T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-16T00:00:00Z,4105.0,tx2025,2025-10-16T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-17T23:00:00Z,6266.0,tx2025,2025-10-17T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-18T00:00:00Z,5566.0,tx2025,2025-10-18T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-19T23:00:00Z,5008.0,tx2025,2025-10-19T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-20T23:00:00Z,4785.0,tx2025,2025-10-20T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-21T23:00:00Z,6465.0,tx2025,2025-10-21T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-22T23:00:00Z,6425.0,tx2025,2025-10-22T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-23T00:00:00Z,4221.0,tx2025,2025-10-23T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-24T00:00:00Z,2075.0,tx2025,2025-10-24T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-25T02:00:00Z,3191.0,tx2025,2025-10-25T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-26T23:00:00Z,7222.0,tx2025,2025-10-26T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-27T23:00:00Z,6658.0,tx2025,2025-10-27T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-28T00:00:00Z,4476.0,tx2025,2025-10-28T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-29T00:00:00Z,2506.0,tx2025,2025-10-29T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-30T23:00:00Z,5617.0,tx2025,2025-10-30T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-10-31T00:00:00Z,5566.0,tx2025,2025-10-31T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-01T23:00:00Z,4474.0,tx2025,2025-11-01T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-02T00:00:00Z,5010.0,tx2025,2025-11-02T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-03T23:00:00Z,5223.0,tx2025,2025-11-03T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-04T23:00:00Z,3631.0,tx2025,2025-11-04T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-05T23:00:00Z,6066.0,tx2025,2025-11-05T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-06T23:00:00Z,4725.0,tx2025,2025-11-06T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-07T23:00:00Z,7051.0,tx2025,2025-11-07T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-08T00:00:00Z,5112.0,tx2025,2025-11-08T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-09T00:00:00Z,2621.0,tx2025,2025-11-09T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-10T23:00:00Z,5072.0,tx2025,2025-11-10T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-11T00:00:00Z,3259.0,tx2025,2025-11-11T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-12T23:00:00Z,6133.0,tx2025,2025-11-12T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-13T23:00:00Z,6748.0,tx2025,2025-11-13T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-14T23:00:00Z,5612.0,tx2025,2025-11-14T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-15T23:00:00Z,5127.0,tx2025,2025-11-15T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-16T23:00:00Z,6391.0,tx2025,2025-11-16T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-17T23:00:00Z,4962.0,tx2025,2025-11-17T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-18T23:00:00Z,5099.0,tx2025,2025-11-18T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-19T23:00:00Z,4704.0,tx2025,2025-11-19T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-20T00:00:00Z,3761.0,tx2025,2025-11-20T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-21T23:00:00Z,5435.0,tx2025,2025-11-21T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-22T23:00:00Z,6742.0,tx2025,2025-11-22T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-23T00:00:00Z,4579.0,tx2025,2025-11-23T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-24T23:00:00Z,4013.0,tx2025,2025-11-24T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-25T00:00:00Z,4541.0,tx2025,2025-11-25T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-26T23:00:00Z,4787.0,tx2025,2025-11-26T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-27T23:00:00Z,5162.0,tx2025,2025-11-27T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-28T00:00:00Z,2864.0,tx2025,2025-11-28T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-29T23:00:00Z,2688.0,tx2025,2025-11-29T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-11-30T00:00:00Z,1919.0,tx2025,2025-11-30T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-01T13:00:00Z,3751.0,tx2025,2025-12-01T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-02T12:00:00Z,3820.0,tx2025,2025-12-02T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-03T13:00:00Z,3744.0,tx2025,2025-12-03T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-04T13:00:00Z,3785.0,tx2025,2025-12-04T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-05T00:00:00Z,1254.0,tx2025,2025-12-05T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-06T13:00:00Z,1655.0,tx2025,2025-12-06T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-07T13:00:00Z,1162.0,tx2025,2025-12-07T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-08T01:00:00Z,1695.0,tx2025,2025-12-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-09T00:00:00Z,1808.0,tx2025,2025-12-09T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-10T12:00:00Z,2479.0,tx2025,2025-12-10T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-11T01:00:00Z,2213.0,tx2025,2025-12-11T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-12T14:00:00Z,1632.0,tx2025,2025-12-12T14:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-13T12:00:00Z,1919.0,tx2025,2025-12-13T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-14T01:00:00Z,898.0,tx2025,2025-12-14T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-15T12:00:00Z,3784.0,tx2025,2025-12-15T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-16T13:00:00Z,2469.0,tx2025,2025-12-16T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-17T13:00:00Z,2956.0,tx2025,2025-12-17T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-18T23:00:00Z,3145.0,tx2025,2025-12-18T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-19T03:00:00Z,2894.0,tx2025,2025-12-19T03:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-20T23:00:00Z,3656.0,tx2025,2025-12-20T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-21T23:00:00Z,3762.0,tx2025,2025-12-21T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-22T00:00:00Z,3745.0,tx2025,2025-12-22T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-23T23:00:00Z,8664.0,tx2025,2025-12-23T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-24T23:00:00Z,7221.0,tx2025,2025-12-24T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-25T23:00:00Z,4686.0,tx2025,2025-12-25T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-26T23:00:00Z,7024.0,tx2025,2025-12-26T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-27T00:00:00Z,5037.0,tx2025,2025-12-27T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-28T23:00:00Z,2378.0,tx2025,2025-12-28T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-29T13:00:00Z,2432.0,tx2025,2025-12-29T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-30T13:00:00Z,5823.0,tx2025,2025-12-30T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2025-12-31T23:00:00Z,7075.0,tx2025,2025-12-31T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-01T00:00:00Z,6135.0,tx2026,2026-01-01T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-02T23:00:00Z,4639.0,tx2026,2026-01-02T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-03T23:00:00Z,6028.0,tx2026,2026-01-03T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-04T00:00:00Z,6343.0,tx2026,2026-01-04T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-05T23:00:00Z,5376.0,tx2026,2026-01-05T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-06T23:00:00Z,5785.0,tx2026,2026-01-06T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-07T00:00:00Z,5181.0,tx2026,2026-01-07T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-08T00:00:00Z,2895.0,tx2026,2026-01-08T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-09T13:00:00Z,4817.0,tx2026,2026-01-09T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-10T00:00:00Z,4856.0,tx2026,2026-01-10T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-11T03:00:00Z,2879.0,tx2026,2026-01-11T03:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-12T13:00:00Z,5698.0,tx2026,2026-01-12T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-13T23:00:00Z,4002.0,tx2026,2026-01-13T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-14T00:00:00Z,5023.0,tx2026,2026-01-14T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-15T12:00:00Z,4367.0,tx2026,2026-01-15T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-16T00:00:00Z,3980.0,tx2026,2026-01-16T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-17T13:00:00Z,4918.0,tx2026,2026-01-17T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-18T23:00:00Z,4751.0,tx2026,2026-01-18T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-19T00:00:00Z,5877.0,tx2026,2026-01-19T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-20T13:00:00Z,6958.0,tx2026,2026-01-20T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-21T23:00:00Z,3678.0,tx2026,2026-01-21T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-22T00:00:00Z,4976.0,tx2026,2026-01-22T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-23T00:00:00Z,3654.0,tx2026,2026-01-23T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-24T02:00:00Z,393.0,tx2026,2026-01-24T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-25T13:00:00Z,1577.0,tx2026,2026-01-25T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-26T13:00:00Z,6131.0,tx2026,2026-01-26T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-27T13:00:00Z,6505.0,tx2026,2026-01-27T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-28T23:00:00Z,5386.0,tx2026,2026-01-28T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-29T00:00:00Z,5188.0,tx2026,2026-01-29T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-30T13:00:00Z,6660.0,tx2026,2026-01-30T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-01-31T13:00:00Z,5437.0,tx2026,2026-01-31T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-01T00:00:00Z,5456.0,tx2026,2026-02-01T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-02T00:00:00Z,5536.0,tx2026,2026-02-02T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-03T13:00:00Z,3752.0,tx2026,2026-02-03T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-04T13:00:00Z,4746.0,tx2026,2026-02-04T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-05T03:00:00Z,3482.0,tx2026,2026-02-05T03:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-06T00:00:00Z,6281.0,tx2026,2026-02-06T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-07T00:00:00Z,5923.0,tx2026,2026-02-07T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-08T00:00:00Z,5855.0,tx2026,2026-02-08T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-09T00:00:00Z,6416.0,tx2026,2026-02-09T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-10T00:00:00Z,5668.0,tx2026,2026-02-10T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-11T13:00:00Z,3130.0,tx2026,2026-02-11T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-12T00:00:00Z,4919.0,tx2026,2026-02-12T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-13T00:00:00Z,7277.0,tx2026,2026-02-13T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-14T04:00:00Z,1522.0,tx2026,2026-02-14T04:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-15T23:00:00Z,3206.0,tx2026,2026-02-15T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-16T00:00:00Z,5713.0,tx2026,2026-02-16T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-17T00:00:00Z,5883.0,tx2026,2026-02-17T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-18T13:00:00Z,4961.0,tx2026,2026-02-18T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-19T00:00:00Z,2926.0,tx2026,2026-02-19T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-20T00:00:00Z,6792.0,tx2026,2026-02-20T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-21T00:00:00Z,6098.0,tx2026,2026-02-21T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-22T12:00:00Z,3853.0,tx2026,2026-02-22T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-23T00:00:00Z,5259.0,tx2026,2026-02-23T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-24T00:00:00Z,6158.0,tx2026,2026-02-24T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-25T12:00:00Z,4740.0,tx2026,2026-02-25T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-26T00:00:00Z,7082.0,tx2026,2026-02-26T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-27T00:00:00Z,7209.0,tx2026,2026-02-27T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-02-28T00:00:00Z,7764.0,tx2026,2026-02-28T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-01T00:00:00Z,8064.0,tx2026,2026-03-01T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-02T00:00:00Z,8042.0,tx2026,2026-03-02T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-03T00:00:00Z,6410.0,tx2026,2026-03-03T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-04T00:00:00Z,7332.0,tx2026,2026-03-04T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-05T00:00:00Z,5572.0,tx2026,2026-03-05T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-06T00:00:00Z,3371.0,tx2026,2026-03-06T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-07T01:00:00Z,3850.0,tx2026,2026-03-07T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-08T01:00:00Z,4735.0,tx2026,2026-03-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-09T00:00:00Z,4105.0,tx2026,2026-03-09T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-10T00:00:00Z,5708.0,tx2026,2026-03-10T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-11T01:00:00Z,3904.0,tx2026,2026-03-11T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-12T12:00:00Z,6956.0,tx2026,2026-03-12T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-13T00:00:00Z,4996.0,tx2026,2026-03-13T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-14T00:00:00Z,9294.0,tx2026,2026-03-14T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-15T00:00:00Z,6720.0,tx2026,2026-03-15T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-16T12:00:00Z,7045.0,tx2026,2026-03-16T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-17T01:00:00Z,6994.0,tx2026,2026-03-17T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-18T12:00:00Z,5646.0,tx2026,2026-03-18T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-19T00:00:00Z,6628.0,tx2026,2026-03-19T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-20T00:00:00Z,6516.0,tx2026,2026-03-20T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-21T00:00:00Z,6353.0,tx2026,2026-03-21T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-22T00:00:00Z,7125.0,tx2026,2026-03-22T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-23T00:00:00Z,5834.0,tx2026,2026-03-23T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-24T00:00:00Z,8106.0,tx2026,2026-03-24T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-25T00:00:00Z,8388.0,tx2026,2026-03-25T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-26T00:00:00Z,5795.0,tx2026,2026-03-26T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-27T01:00:00Z,4782.0,tx2026,2026-03-27T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-28T13:00:00Z,4394.0,tx2026,2026-03-28T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-29T01:00:00Z,6812.0,tx2026,2026-03-29T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-30T01:00:00Z,4882.0,tx2026,2026-03-30T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-03-31T01:00:00Z,5376.0,tx2026,2026-03-31T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-01T01:00:00Z,5515.0,tx2026,2026-04-01T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-02T02:00:00Z,3335.0,tx2026,2026-04-02T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-03T01:00:00Z,5447.0,tx2026,2026-04-03T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-04T01:00:00Z,4009.0,tx2026,2026-04-04T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-05T11:00:00Z,2487.0,tx2026,2026-04-05T11:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-06T12:00:00Z,4726.0,tx2026,2026-04-06T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-07T00:00:00Z,8120.0,tx2026,2026-04-07T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-08T01:00:00Z,7452.0,tx2026,2026-04-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-09T00:00:00Z,7386.0,tx2026,2026-04-09T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-10T00:00:00Z,4421.0,tx2026,2026-04-10T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-11T01:00:00Z,4301.0,tx2026,2026-04-11T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-12T01:00:00Z,4933.0,tx2026,2026-04-12T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-13T01:00:00Z,3734.0,tx2026,2026-04-13T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-14T01:00:00Z,4174.0,tx2026,2026-04-14T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-15T02:00:00Z,3021.0,tx2026,2026-04-15T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-16T01:00:00Z,7524.0,tx2026,2026-04-16T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-17T01:00:00Z,4326.0,tx2026,2026-04-17T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-18T01:00:00Z,3908.0,tx2026,2026-04-18T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-19T01:00:00Z,6918.0,tx2026,2026-04-19T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-20T12:00:00Z,6346.0,tx2026,2026-04-20T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-21T12:00:00Z,3845.0,tx2026,2026-04-21T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-22T12:00:00Z,3472.0,tx2026,2026-04-22T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-23T01:00:00Z,3859.0,tx2026,2026-04-23T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-24T01:00:00Z,2906.0,tx2026,2026-04-24T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-25T00:00:00Z,7934.0,tx2026,2026-04-25T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-26T01:00:00Z,6892.0,tx2026,2026-04-26T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-27T01:00:00Z,3484.0,tx2026,2026-04-27T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-28T01:00:00Z,7992.0,tx2026,2026-04-28T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-29T01:00:00Z,4822.0,tx2026,2026-04-29T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-04-30T00:00:00Z,4150.0,tx2026,2026-04-30T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-01T01:00:00Z,3911.0,tx2026,2026-05-01T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-02T02:00:00Z,3206.0,tx2026,2026-05-02T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-03T01:00:00Z,6389.0,tx2026,2026-05-03T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-04T01:00:00Z,7364.0,tx2026,2026-05-04T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-05T01:00:00Z,4958.0,tx2026,2026-05-05T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-06T01:00:00Z,4577.0,tx2026,2026-05-06T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-07T01:00:00Z,5805.0,tx2026,2026-05-07T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-08T01:00:00Z,6147.0,tx2026,2026-05-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-09T01:00:00Z,5648.0,tx2026,2026-05-09T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-10T01:00:00Z,6391.0,tx2026,2026-05-10T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-11T02:00:00Z,3565.0,tx2026,2026-05-11T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-12T01:00:00Z,7034.0,tx2026,2026-05-12T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-13T01:00:00Z,7425.0,tx2026,2026-05-13T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-14T01:00:00Z,8398.0,tx2026,2026-05-14T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-15T01:00:00Z,6569.0,tx2026,2026-05-15T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-16T01:00:00Z,3151.0,tx2026,2026-05-16T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-17T01:00:00Z,3784.0,tx2026,2026-05-17T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-18T01:00:00Z,4037.0,tx2026,2026-05-18T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-19T01:00:00Z,5041.0,tx2026,2026-05-19T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-20T01:00:00Z,5260.0,tx2026,2026-05-20T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-21T01:00:00Z,4763.0,tx2026,2026-05-21T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-22T01:00:00Z,5138.0,tx2026,2026-05-22T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-23T01:00:00Z,6024.0,tx2026,2026-05-23T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-24T01:00:00Z,3300.0,tx2026,2026-05-24T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-25T01:00:00Z,7404.0,tx2026,2026-05-25T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-26T01:00:00Z,7311.0,tx2026,2026-05-26T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-27T01:00:00Z,6546.0,tx2026,2026-05-27T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-28T01:00:00Z,6940.0,tx2026,2026-05-28T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-29T01:00:00Z,7315.0,tx2026,2026-05-29T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-30T01:00:00Z,5848.0,tx2026,2026-05-30T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-05-31T01:00:00Z,6156.0,tx2026,2026-05-31T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-01T01:00:00Z,6440.0,tx2026,2026-06-01T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-02T01:00:00Z,7551.0,tx2026,2026-06-02T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-03T01:00:00Z,5065.0,tx2026,2026-06-03T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-04T01:00:00Z,5773.0,tx2026,2026-06-04T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-05T01:00:00Z,7596.0,tx2026,2026-06-05T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-06T01:00:00Z,3558.0,tx2026,2026-06-06T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-07T01:00:00Z,7958.0,tx2026,2026-06-07T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-08T01:00:00Z,5527.0,tx2026,2026-06-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-09T01:00:00Z,5765.0,tx2026,2026-06-09T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-10T01:00:00Z,5438.0,tx2026,2026-06-10T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-11T01:00:00Z,6035.0,tx2026,2026-06-11T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-12T01:00:00Z,6477.0,tx2026,2026-06-12T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-13T01:00:00Z,6376.0,tx2026,2026-06-13T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-14T01:00:00Z,5448.0,tx2026,2026-06-14T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-15T01:00:00Z,6566.0,tx2026,2026-06-15T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-16T01:00:00Z,5714.0,tx2026,2026-06-16T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-17T01:00:00Z,7610.0,tx2026,2026-06-17T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-18T01:00:00Z,6456.0,tx2026,2026-06-18T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-19T01:00:00Z,4461.0,tx2026,2026-06-19T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-20T01:00:00Z,4800.0,tx2026,2026-06-20T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-21T01:00:00Z,5389.0,tx2026,2026-06-21T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-22T01:00:00Z,6311.0,tx2026,2026-06-22T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-23T01:00:00Z,8478.0,tx2026,2026-06-23T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-24T02:00:00Z,5337.0,tx2026,2026-06-24T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-25T01:00:00Z,7885.0,tx2026,2026-06-25T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-26T01:00:00Z,4525.0,tx2026,2026-06-26T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-27T01:00:00Z,5660.0,tx2026,2026-06-27T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-28T01:00:00Z,5921.0,tx2026,2026-06-28T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-29T01:00:00Z,6121.0,tx2026,2026-06-29T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-06-30T01:00:00Z,5462.0,tx2026,2026-06-30T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-01T01:00:00Z,7603.0,tx2026,2026-07-01T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-02T01:00:00Z,9328.0,tx2026,2026-07-02T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-03T01:00:00Z,6894.0,tx2026,2026-07-03T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-04T01:00:00Z,9679.0,tx2026,2026-07-04T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-05T01:00:00Z,9337.0,tx2026,2026-07-05T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-06T00:00:00Z,4056.0,tx2026,2026-07-06T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-07T01:00:00Z,8985.0,tx2026,2026-07-07T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-08T01:00:00Z,9544.0,tx2026,2026-07-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-09T01:00:00Z,10979.0,tx2026,2026-07-09T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-10T01:00:00Z,9133.0,tx2026,2026-07-10T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-11T01:00:00Z,8385.0,tx2026,2026-07-11T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-12T01:00:00Z,5401.0,tx2026,2026-07-12T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-13T02:00:00Z,4326.0,tx2026,2026-07-13T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-14T02:00:00Z,4188.0,tx2026,2026-07-14T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-15T02:00:00Z,6850.0,tx2026,2026-07-15T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-16T01:00:00Z,5336.0,tx2026,2026-07-16T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-17T01:00:00Z,3905.0,tx2026,2026-07-17T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-18T02:00:00Z,8348.0,tx2026,2026-07-18T02:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-19T01:00:00Z,6566.0,tx2026,2026-07-19T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-20T01:00:00Z,7763.0,tx2026,2026-07-20T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-21T01:00:00Z,9770.0,tx2026,2026-07-21T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-22T01:00:00Z,9748.0,tx2026,2026-07-22T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-23T01:00:00Z,11316.0,tx2026,2026-07-23T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-24T01:00:00Z,7025.0,tx2026,2026-07-24T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-25T01:00:00Z,7462.0,tx2026,2026-07-25T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-26T01:00:00Z,10415.0,tx2026,2026-07-26T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-27T01:00:00Z,9846.0,tx2026,2026-07-27T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-28T01:00:00Z,9180.0,tx2026,2026-07-28T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-29T01:00:00Z,10482.0,tx2026,2026-07-29T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-30T01:00:00Z,9458.0,tx2026,2026-07-30T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-07-31T01:00:00Z,9412.0,tx2026,2026-07-31T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-01T01:00:00Z,7887.0,tx2026,2026-08-01T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-02T01:00:00Z,7727.0,tx2026,2026-08-02T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-03T01:00:00Z,9162.0,tx2026,2026-08-03T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-04T01:00:00Z,9268.0,tx2026,2026-08-04T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-05T01:00:00Z,10770.0,tx2026,2026-08-05T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-06T01:00:00Z,10812.0,tx2026,2026-08-06T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-07T01:00:00Z,9719.0,tx2026,2026-08-07T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-08T01:00:00Z,7019.0,tx2026,2026-08-08T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-09T01:00:00Z,8592.0,tx2026,2026-08-09T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-10T01:00:00Z,10895.0,tx2026,2026-08-10T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-11T01:00:00Z,6625.0,tx2026,2026-08-11T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-12T01:00:00Z,10526.0,tx2026,2026-08-12T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-13T01:00:00Z,8482.0,tx2026,2026-08-13T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-14T01:00:00Z,8347.0,tx2026,2026-08-14T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-15T01:00:00Z,6245.0,tx2026,2026-08-15T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-16T01:00:00Z,7584.0,tx2026,2026-08-16T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-17T01:00:00Z,10052.0,tx2026,2026-08-17T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-18T01:00:00Z,9798.0,tx2026,2026-08-18T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-19T01:00:00Z,10167.0,tx2026,2026-08-19T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-20T01:00:00Z,9947.0,tx2026,2026-08-20T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-21T01:00:00Z,10472.0,tx2026,2026-08-21T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-22T01:00:00Z,9922.0,tx2026,2026-08-22T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-23T00:00:00Z,9867.0,tx2026,2026-08-23T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-24T00:00:00Z,11830.0,tx2026,2026-08-24T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-25T00:00:00Z,9985.0,tx2026,2026-08-25T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-26T01:00:00Z,8425.0,tx2026,2026-08-26T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-27T01:00:00Z,10091.0,tx2026,2026-08-27T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-28T01:00:00Z,8600.0,tx2026,2026-08-28T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-29T01:00:00Z,5818.0,tx2026,2026-08-29T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-30T00:00:00Z,10301.0,tx2026,2026-08-30T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-08-31T00:00:00Z,10655.0,tx2026,2026-08-31T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-01T00:00:00Z,10274.0,tx2026,2026-09-01T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-02T00:00:00Z,11036.0,tx2026,2026-09-02T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-03T00:00:00Z,11928.0,tx2026,2026-09-03T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-04T00:00:00Z,5592.0,tx2026,2026-09-04T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-05T01:00:00Z,4919.0,tx2026,2026-09-05T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-06T00:00:00Z,8471.0,tx2026,2026-09-06T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-07T00:00:00Z,9394.0,tx2026,2026-09-07T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-08T00:00:00Z,10304.0,tx2026,2026-09-08T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-09T00:00:00Z,10519.0,tx2026,2026-09-09T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-10T01:00:00Z,8250.0,tx2026,2026-09-10T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-11T23:00:00Z,4479.0,tx2026,2026-09-11T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-12T00:00:00Z,7487.0,tx2026,2026-09-12T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-13T00:00:00Z,11893.0,tx2026,2026-09-13T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-14T00:00:00Z,8032.0,tx2026,2026-09-14T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-15T01:00:00Z,8519.0,tx2026,2026-09-15T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-16T00:00:00Z,9744.0,tx2026,2026-09-16T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-17T00:00:00Z,9780.0,tx2026,2026-09-17T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-18T00:00:00Z,8130.0,tx2026,2026-09-18T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-19T00:00:00Z,7455.0,tx2026,2026-09-19T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-20T00:00:00Z,7138.0,tx2026,2026-09-20T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-21T00:00:00Z,9361.0,tx2026,2026-09-21T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-22T23:00:00Z,5364.0,tx2026,2026-09-22T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-23T00:00:00Z,9465.0,tx2026,2026-09-23T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-24T00:00:00Z,8025.0,tx2026,2026-09-24T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-25T00:00:00Z,8677.0,tx2026,2026-09-25T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-26T00:00:00Z,9972.0,tx2026,2026-09-26T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-27T00:00:00Z,7230.0,tx2026,2026-09-27T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-28T00:00:00Z,9063.0,tx2026,2026-09-28T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-29T00:00:00Z,8195.0,tx2026,2026-09-29T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-09-30T00:00:00Z,7587.0,tx2026,2026-09-30T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-01T00:00:00Z,4694.0,tx2026,2026-10-01T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-02T00:00:00Z,7090.0,tx2026,2026-10-02T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-03T23:00:00Z,2267.0,tx2026,2026-10-03T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-04T00:00:00Z,5092.0,tx2026,2026-10-04T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-05T23:00:00Z,6803.0,tx2026,2026-10-05T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-06T00:00:00Z,10306.0,tx2026,2026-10-06T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-07T00:00:00Z,8792.0,tx2026,2026-10-07T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-08T00:00:00Z,10265.0,tx2026,2026-10-08T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-09T00:00:00Z,10253.0,tx2026,2026-10-09T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-10T00:00:00Z,9832.0,tx2026,2026-10-10T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-11T00:00:00Z,8729.0,tx2026,2026-10-11T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-12T00:00:00Z,6725.0,tx2026,2026-10-12T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-13T00:00:00Z,9253.0,tx2026,2026-10-13T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-14T00:00:00Z,7009.0,tx2026,2026-10-14T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-15T00:00:00Z,8185.0,tx2026,2026-10-15T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-16T00:00:00Z,5245.0,tx2026,2026-10-16T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-17T23:00:00Z,6293.0,tx2026,2026-10-17T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-18T00:00:00Z,7947.0,tx2026,2026-10-18T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-19T23:00:00Z,8767.0,tx2026,2026-10-19T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-20T00:00:00Z,9057.0,tx2026,2026-10-20T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-21T23:00:00Z,8362.0,tx2026,2026-10-21T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-22T23:00:00Z,8015.0,tx2026,2026-10-22T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-23T23:00:00Z,7015.0,tx2026,2026-10-23T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-24T23:00:00Z,7139.0,tx2026,2026-10-24T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-25T00:00:00Z,6638.0,tx2026,2026-10-25T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-26T23:00:00Z,6954.0,tx2026,2026-10-26T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-27T23:00:00Z,8302.0,tx2026,2026-10-27T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-28T23:00:00Z,9286.0,tx2026,2026-10-28T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-29T00:00:00Z,7659.0,tx2026,2026-10-29T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-30T23:00:00Z,2405.0,tx2026,2026-10-30T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-10-31T23:00:00Z,6901.0,tx2026,2026-10-31T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-01T23:00:00Z,7210.0,tx2026,2026-11-01T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-02T00:00:00Z,5785.0,tx2026,2026-11-02T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-03T01:00:00Z,4263.0,tx2026,2026-11-03T01:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-04T23:00:00Z,10456.0,tx2026,2026-11-04T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-05T00:00:00Z,7851.0,tx2026,2026-11-05T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-06T23:00:00Z,6669.0,tx2026,2026-11-06T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-07T00:00:00Z,5213.0,tx2026,2026-11-07T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-08T00:00:00Z,4439.0,tx2026,2026-11-08T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-09T23:00:00Z,5278.0,tx2026,2026-11-09T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-10T23:00:00Z,7110.0,tx2026,2026-11-10T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-11T23:00:00Z,7604.0,tx2026,2026-11-11T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-12T23:00:00Z,8076.0,tx2026,2026-11-12T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-13T23:00:00Z,8438.0,tx2026,2026-11-13T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-14T00:00:00Z,5507.0,tx2026,2026-11-14T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-15T13:00:00Z,2405.0,tx2026,2026-11-15T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-16T23:00:00Z,5258.0,tx2026,2026-11-16T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-17T23:00:00Z,6477.0,tx2026,2026-11-17T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-18T23:00:00Z,8254.0,tx2026,2026-11-18T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-19T23:00:00Z,8237.0,tx2026,2026-11-19T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-20T23:00:00Z,8235.0,tx2026,2026-11-20T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-21T23:00:00Z,9778.0,tx2026,2026-11-21T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-22T00:00:00Z,5686.0,tx2026,2026-11-22T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-23T23:00:00Z,5655.0,tx2026,2026-11-23T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-24T00:00:00Z,3278.0,tx2026,2026-11-24T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-25T13:00:00Z,5901.0,tx2026,2026-11-25T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-26T23:00:00Z,5675.0,tx2026,2026-11-26T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-27T23:00:00Z,7296.0,tx2026,2026-11-27T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-28T12:00:00Z,5768.0,tx2026,2026-11-28T12:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-29T23:00:00Z,5209.0,tx2026,2026-11-29T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-11-30T00:00:00Z,5916.0,tx2026,2026-11-30T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-01T23:00:00Z,8144.0,tx2026,2026-12-01T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-02T00:00:00Z,5029.0,tx2026,2026-12-02T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-03T23:00:00Z,5381.0,tx2026,2026-12-03T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-04T23:00:00Z,8386.0,tx2026,2026-12-04T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-05T00:00:00Z,6709.0,tx2026,2026-12-05T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-06T00:00:00Z,5285.0,tx2026,2026-12-06T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-07T13:00:00Z,7413.0,tx2026,2026-12-07T13:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-08T00:00:00Z,5684.0,tx2026,2026-12-08T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-09T23:00:00Z,5546.0,tx2026,2026-12-09T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-10T23:00:00Z,9450.0,tx2026,2026-12-10T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-11T00:00:00Z,8260.0,tx2026,2026-12-11T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-12T23:00:00Z,7950.0,tx2026,2026-12-12T23:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-13T00:00:00Z,5026.0,tx2026,2026-12-13T00:00:00Z
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw (the day's highest hour),2026-12-14T00:00:00Z,1804.0,tx2026,2026-12-14T00:00:00Z
+eia930_region_hourly,eia930:TEX,demand_mw,2026-09-03T00:00:00Z,83132.0,tx_demand_at_peak,2026-09-03T00:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-01T01:45:00Z,1863.0,ca2026,2026-01-01T01:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-02T01:50:00Z,4309.0,ca2026,2026-01-02T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-03T01:35:00Z,5490.0,ca2026,2026-01-03T01:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-04T01:05:00Z,4054.0,ca2026,2026-01-04T01:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-05T01:30:00Z,5310.0,ca2026,2026-01-05T01:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-06T01:35:00Z,6379.0,ca2026,2026-01-06T01:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-07T01:30:00Z,6229.0,ca2026,2026-01-07T01:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-08T02:05:00Z,6001.0,ca2026,2026-01-08T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-09T02:10:00Z,6799.0,ca2026,2026-01-09T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-10T05:15:00Z,6324.0,ca2026,2026-01-10T05:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-11T01:55:00Z,7133.0,ca2026,2026-01-11T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-12T01:55:00Z,6709.0,ca2026,2026-01-12T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-13T01:55:00Z,7802.0,ca2026,2026-01-13T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-14T02:35:00Z,6492.0,ca2026,2026-01-14T02:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-15T01:50:00Z,7546.0,ca2026,2026-01-15T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-16T01:50:00Z,7404.0,ca2026,2026-01-16T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-17T02:05:00Z,7222.0,ca2026,2026-01-17T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-18T01:40:00Z,7960.0,ca2026,2026-01-18T01:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-19T02:00:00Z,7575.0,ca2026,2026-01-19T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-20T01:50:00Z,8108.0,ca2026,2026-01-20T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-21T01:55:00Z,6885.0,ca2026,2026-01-21T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-22T01:50:00Z,5324.0,ca2026,2026-01-22T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-23T15:10:00Z,5242.0,ca2026,2026-01-23T15:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-24T01:55:00Z,5594.0,ca2026,2026-01-24T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-25T03:10:00Z,7005.0,ca2026,2026-01-25T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-26T15:05:00Z,6289.0,ca2026,2026-01-26T15:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-27T14:55:00Z,6368.0,ca2026,2026-01-27T14:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-28T01:45:00Z,7772.0,ca2026,2026-01-28T01:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-29T14:45:00Z,6349.0,ca2026,2026-01-29T14:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-30T01:55:00Z,7332.0,ca2026,2026-01-30T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-01-31T01:35:00Z,7525.0,ca2026,2026-01-31T01:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-01T02:00:00Z,7581.0,ca2026,2026-02-01T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-02T02:00:00Z,7200.0,ca2026,2026-02-02T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-03T02:00:00Z,7095.0,ca2026,2026-02-03T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-04T02:00:00Z,8588.0,ca2026,2026-02-04T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-05T02:00:00Z,8546.0,ca2026,2026-02-05T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-06T01:55:00Z,6649.0,ca2026,2026-02-06T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-07T02:05:00Z,6434.0,ca2026,2026-02-07T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-08T02:00:00Z,6794.0,ca2026,2026-02-08T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-09T02:00:00Z,6919.0,ca2026,2026-02-09T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-10T01:55:00Z,6918.0,ca2026,2026-02-10T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-11T15:05:00Z,4293.0,ca2026,2026-02-11T15:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-12T02:00:00Z,5423.0,ca2026,2026-02-12T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-13T01:55:00Z,8230.0,ca2026,2026-02-13T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-14T02:00:00Z,8651.0,ca2026,2026-02-14T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-15T01:55:00Z,7150.0,ca2026,2026-02-15T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-16T02:00:00Z,6507.0,ca2026,2026-02-16T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-17T02:10:00Z,3782.0,ca2026,2026-02-17T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-18T02:00:00Z,6621.0,ca2026,2026-02-18T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-19T03:05:00Z,7385.0,ca2026,2026-02-19T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-20T03:00:00Z,7238.0,ca2026,2026-02-20T03:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-21T02:00:00Z,6236.0,ca2026,2026-02-21T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-22T02:00:00Z,7364.0,ca2026,2026-02-22T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-23T02:05:00Z,6937.0,ca2026,2026-02-23T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-24T02:10:00Z,8221.0,ca2026,2026-02-24T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-25T02:15:00Z,8508.0,ca2026,2026-02-25T02:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-26T02:25:00Z,8348.0,ca2026,2026-02-26T02:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-27T02:30:00Z,8631.0,ca2026,2026-02-27T02:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-02-28T02:15:00Z,7700.0,ca2026,2026-02-28T02:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-01T02:15:00Z,9599.0,ca2026,2026-03-01T02:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-02T02:25:00Z,9870.0,ca2026,2026-03-02T02:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-03T03:05:00Z,7165.0,ca2026,2026-03-03T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-04T02:25:00Z,9844.0,ca2026,2026-03-04T02:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-05T02:30:00Z,7977.0,ca2026,2026-03-05T02:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-06T02:40:00Z,7234.0,ca2026,2026-03-06T02:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-07T02:25:00Z,8553.0,ca2026,2026-03-07T02:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-08T03:40:00Z,6351.0,ca2026,2026-03-08T03:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-09T02:00:00Z,8422.0,ca2026,2026-03-09T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-10T02:10:00Z,8929.0,ca2026,2026-03-10T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-11T14:00:00Z,7837.0,ca2026,2026-03-11T14:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-12T03:05:00Z,8586.0,ca2026,2026-03-12T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-13T01:55:00Z,10875.0,ca2026,2026-03-13T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-14T02:00:00Z,9725.0,ca2026,2026-03-14T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-15T03:05:00Z,7740.0,ca2026,2026-03-15T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-16T02:00:00Z,9628.0,ca2026,2026-03-16T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-17T02:00:00Z,9848.0,ca2026,2026-03-17T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-18T01:45:00Z,11013.0,ca2026,2026-03-18T01:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-19T01:55:00Z,11679.0,ca2026,2026-03-19T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-20T01:45:00Z,11520.0,ca2026,2026-03-20T01:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-21T01:50:00Z,11909.0,ca2026,2026-03-21T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-22T02:10:00Z,9950.0,ca2026,2026-03-22T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-23T01:55:00Z,9073.0,ca2026,2026-03-23T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-24T02:10:00Z,9792.0,ca2026,2026-03-24T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-25T02:00:00Z,11991.0,ca2026,2026-03-25T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-26T02:05:00Z,10011.0,ca2026,2026-03-26T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-27T02:05:00Z,10799.0,ca2026,2026-03-27T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-28T02:50:00Z,8448.0,ca2026,2026-03-28T02:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-29T02:00:00Z,10033.0,ca2026,2026-03-29T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-30T02:00:00Z,12293.0,ca2026,2026-03-30T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-03-31T02:45:00Z,8081.0,ca2026,2026-03-31T02:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-01T02:30:00Z,3067.0,ca2026,2026-04-01T02:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-02T02:45:00Z,8239.0,ca2026,2026-04-02T02:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-03T03:05:00Z,7053.0,ca2026,2026-04-03T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-04T02:40:00Z,7239.0,ca2026,2026-04-04T02:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-05T02:45:00Z,10055.0,ca2026,2026-04-05T02:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-06T02:05:00Z,9725.0,ca2026,2026-04-06T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-07T02:40:00Z,8697.0,ca2026,2026-04-07T02:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-08T02:15:00Z,9587.0,ca2026,2026-04-08T02:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-09T02:10:00Z,9627.0,ca2026,2026-04-09T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-10T02:50:00Z,8001.0,ca2026,2026-04-10T02:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-11T03:15:00Z,8214.0,ca2026,2026-04-11T03:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-12T03:00:00Z,7304.0,ca2026,2026-04-12T03:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-13T03:10:00Z,6696.0,ca2026,2026-04-13T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-14T03:05:00Z,7470.0,ca2026,2026-04-14T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-15T02:55:00Z,9571.0,ca2026,2026-04-15T02:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-16T02:50:00Z,9713.0,ca2026,2026-04-16T02:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-17T03:00:00Z,8580.0,ca2026,2026-04-17T03:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-18T02:45:00Z,9199.0,ca2026,2026-04-18T02:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-19T02:00:00Z,10127.0,ca2026,2026-04-19T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-20T03:05:00Z,7969.0,ca2026,2026-04-20T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-21T04:10:00Z,8764.0,ca2026,2026-04-21T04:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-22T02:50:00Z,7976.0,ca2026,2026-04-22T02:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-23T03:20:00Z,7885.0,ca2026,2026-04-23T03:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-24T04:20:00Z,7205.0,ca2026,2026-04-24T04:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-25T03:10:00Z,8935.0,ca2026,2026-04-25T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-26T03:10:00Z,6426.0,ca2026,2026-04-26T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-27T04:15:00Z,8104.0,ca2026,2026-04-27T04:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-28T04:10:00Z,6202.0,ca2026,2026-04-28T04:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-29T03:10:00Z,8736.0,ca2026,2026-04-29T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-04-30T03:15:00Z,9405.0,ca2026,2026-04-30T03:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-01T03:10:00Z,8833.0,ca2026,2026-05-01T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-02T02:30:00Z,9200.0,ca2026,2026-05-02T02:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-03T02:35:00Z,9233.0,ca2026,2026-05-03T02:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-04T03:25:00Z,8372.0,ca2026,2026-05-04T03:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-05T03:15:00Z,7775.0,ca2026,2026-05-05T03:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-06T03:15:00Z,7517.0,ca2026,2026-05-06T03:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-07T03:15:00Z,8838.0,ca2026,2026-05-07T03:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-08T03:20:00Z,10665.0,ca2026,2026-05-08T03:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-09T02:35:00Z,10926.0,ca2026,2026-05-09T02:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-10T03:10:00Z,10338.0,ca2026,2026-05-10T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-11T02:25:00Z,8692.0,ca2026,2026-05-11T02:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-12T02:35:00Z,12176.0,ca2026,2026-05-12T02:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-13T03:10:00Z,11407.0,ca2026,2026-05-13T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-14T03:10:00Z,9792.0,ca2026,2026-05-14T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-15T03:25:00Z,10014.0,ca2026,2026-05-15T03:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-16T03:15:00Z,9865.0,ca2026,2026-05-16T03:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-17T03:10:00Z,8479.0,ca2026,2026-05-17T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-18T03:25:00Z,7927.0,ca2026,2026-05-18T03:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-19T04:10:00Z,9679.0,ca2026,2026-05-19T04:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-20T03:20:00Z,9472.0,ca2026,2026-05-20T03:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-21T03:10:00Z,11265.0,ca2026,2026-05-21T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-22T03:10:00Z,10654.0,ca2026,2026-05-22T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-23T03:10:00Z,10503.0,ca2026,2026-05-23T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-24T03:10:00Z,10291.0,ca2026,2026-05-24T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-25T03:20:00Z,10393.0,ca2026,2026-05-25T03:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-26T04:10:00Z,8954.0,ca2026,2026-05-26T04:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-27T04:15:00Z,9734.0,ca2026,2026-05-27T04:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-28T04:15:00Z,8712.0,ca2026,2026-05-28T04:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-29T04:25:00Z,7296.0,ca2026,2026-05-29T04:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-30T05:15:00Z,7037.0,ca2026,2026-05-30T05:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-05-31T03:40:00Z,8704.0,ca2026,2026-05-31T03:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-01T03:10:00Z,10184.0,ca2026,2026-06-01T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-02T03:05:00Z,11294.0,ca2026,2026-06-02T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-03T02:45:00Z,10545.0,ca2026,2026-06-03T02:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-04T03:10:00Z,10619.0,ca2026,2026-06-04T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-05T03:20:00Z,10917.0,ca2026,2026-06-05T03:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-06T02:55:00Z,11739.0,ca2026,2026-06-06T02:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-07T03:10:00Z,9643.0,ca2026,2026-06-07T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-08T03:25:00Z,10456.0,ca2026,2026-06-08T03:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-09T04:20:00Z,9712.0,ca2026,2026-06-09T04:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-10T03:10:00Z,10716.0,ca2026,2026-06-10T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-11T02:50:00Z,11409.0,ca2026,2026-06-11T02:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-12T03:05:00Z,12101.0,ca2026,2026-06-12T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-13T03:05:00Z,10889.0,ca2026,2026-06-13T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-14T03:05:00Z,12503.0,ca2026,2026-06-14T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-15T03:10:00Z,12115.0,ca2026,2026-06-15T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-16T03:10:00Z,11175.0,ca2026,2026-06-16T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-17T03:15:00Z,12023.0,ca2026,2026-06-17T03:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-18T03:35:00Z,11025.0,ca2026,2026-06-18T03:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-19T03:10:00Z,10541.0,ca2026,2026-06-19T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-20T04:10:00Z,9748.0,ca2026,2026-06-20T04:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-21T03:25:00Z,10403.0,ca2026,2026-06-21T03:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-22T03:10:00Z,11705.0,ca2026,2026-06-22T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-23T03:10:00Z,11422.0,ca2026,2026-06-23T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-24T03:10:00Z,12617.0,ca2026,2026-06-24T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-25T03:05:00Z,9574.0,ca2026,2026-06-25T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-26T03:10:00Z,11901.0,ca2026,2026-06-26T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-27T03:15:00Z,10826.0,ca2026,2026-06-27T03:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-28T04:10:00Z,10500.0,ca2026,2026-06-28T04:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-29T03:25:00Z,10367.0,ca2026,2026-06-29T03:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-06-30T03:10:00Z,11309.0,ca2026,2026-06-30T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-01T03:10:00Z,10812.0,ca2026,2026-07-01T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-02T03:05:00Z,10145.0,ca2026,2026-07-02T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-03T03:05:00Z,10758.0,ca2026,2026-07-03T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-04T03:10:00Z,12334.0,ca2026,2026-07-04T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-05T03:10:00Z,10371.0,ca2026,2026-07-05T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-06T03:05:00Z,12152.0,ca2026,2026-07-06T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-07T04:10:00Z,11188.0,ca2026,2026-07-07T04:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-08T03:05:00Z,11878.0,ca2026,2026-07-08T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-09T03:10:00Z,11259.0,ca2026,2026-07-09T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-10T03:20:00Z,12994.0,ca2026,2026-07-10T03:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-11T03:05:00Z,11191.0,ca2026,2026-07-11T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-12T03:10:00Z,10632.0,ca2026,2026-07-12T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-13T03:10:00Z,8705.0,ca2026,2026-07-13T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-14T02:35:00Z,6401.0,ca2026,2026-07-14T02:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-15T03:20:00Z,12473.0,ca2026,2026-07-15T03:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-16T03:10:00Z,11586.0,ca2026,2026-07-16T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-17T03:05:00Z,8777.0,ca2026,2026-07-17T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-18T03:10:00Z,9932.0,ca2026,2026-07-18T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-19T03:10:00Z,11587.0,ca2026,2026-07-19T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-20T03:10:00Z,12105.0,ca2026,2026-07-20T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-21T02:35:00Z,9091.0,ca2026,2026-07-21T02:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-22T02:45:00Z,11632.0,ca2026,2026-07-22T02:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-23T02:50:00Z,10387.0,ca2026,2026-07-23T02:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-24T02:35:00Z,11766.0,ca2026,2026-07-24T02:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-25T02:50:00Z,9446.0,ca2026,2026-07-25T02:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-26T02:45:00Z,11230.0,ca2026,2026-07-26T02:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-27T02:40:00Z,12208.0,ca2026,2026-07-27T02:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-28T02:35:00Z,11465.0,ca2026,2026-07-28T02:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-29T02:35:00Z,10092.0,ca2026,2026-07-29T02:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-30T02:45:00Z,11336.0,ca2026,2026-07-30T02:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-07-31T02:45:00Z,12891.0,ca2026,2026-07-31T02:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-01T02:40:00Z,12622.0,ca2026,2026-08-01T02:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-02T02:40:00Z,13096.0,ca2026,2026-08-02T02:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-03T03:05:00Z,12127.0,ca2026,2026-08-03T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-04T03:05:00Z,12575.0,ca2026,2026-08-04T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-05T02:30:00Z,10836.0,ca2026,2026-08-05T02:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-06T02:25:00Z,12212.0,ca2026,2026-08-06T02:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-07T02:25:00Z,12078.0,ca2026,2026-08-07T02:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-08T02:30:00Z,11740.0,ca2026,2026-08-08T02:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-09T02:20:00Z,11788.0,ca2026,2026-08-09T02:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-10T02:25:00Z,11586.0,ca2026,2026-08-10T02:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-11T02:20:00Z,11103.0,ca2026,2026-08-11T02:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-12T02:30:00Z,10759.0,ca2026,2026-08-12T02:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-13T03:10:00Z,10372.0,ca2026,2026-08-13T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-14T03:10:00Z,8905.0,ca2026,2026-08-14T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-15T02:30:00Z,9771.0,ca2026,2026-08-15T02:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-16T03:05:00Z,11615.0,ca2026,2026-08-16T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-17T02:25:00Z,11586.0,ca2026,2026-08-17T02:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-18T02:10:00Z,13076.0,ca2026,2026-08-18T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-19T03:10:00Z,13441.0,ca2026,2026-08-19T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-20T02:05:00Z,13306.0,ca2026,2026-08-20T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-21T02:00:00Z,11757.0,ca2026,2026-08-21T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-22T01:55:00Z,10999.0,ca2026,2026-08-22T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-23T02:05:00Z,10449.0,ca2026,2026-08-23T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-24T02:10:00Z,12406.0,ca2026,2026-08-24T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-25T02:10:00Z,12109.0,ca2026,2026-08-25T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-26T02:15:00Z,11512.0,ca2026,2026-08-26T02:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-27T01:55:00Z,11422.0,ca2026,2026-08-27T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-28T01:50:00Z,7581.0,ca2026,2026-08-28T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-29T02:05:00Z,8190.0,ca2026,2026-08-29T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-30T02:00:00Z,8902.0,ca2026,2026-08-30T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-08-31T02:10:00Z,11383.0,ca2026,2026-08-31T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-01T02:15:00Z,9711.0,ca2026,2026-09-01T02:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-02T02:35:00Z,10617.0,ca2026,2026-09-02T02:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-03T03:05:00Z,10071.0,ca2026,2026-09-03T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-04T02:00:00Z,10756.0,ca2026,2026-09-04T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-05T02:30:00Z,9847.0,ca2026,2026-09-05T02:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-06T02:05:00Z,9040.0,ca2026,2026-09-06T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-07T02:35:00Z,6344.0,ca2026,2026-09-07T02:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-08T03:10:00Z,8590.0,ca2026,2026-09-08T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-09T01:55:00Z,11394.0,ca2026,2026-09-09T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-10T02:00:00Z,10679.0,ca2026,2026-09-10T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-11T02:05:00Z,9627.0,ca2026,2026-09-11T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-12T02:10:00Z,10747.0,ca2026,2026-09-12T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-13T02:05:00Z,10024.0,ca2026,2026-09-13T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-14T02:05:00Z,10014.0,ca2026,2026-09-14T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-15T02:10:00Z,10374.0,ca2026,2026-09-15T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-16T01:55:00Z,9486.0,ca2026,2026-09-16T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-17T03:10:00Z,8680.0,ca2026,2026-09-17T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-18T02:10:00Z,9334.0,ca2026,2026-09-18T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-19T01:45:00Z,8711.0,ca2026,2026-09-19T01:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-20T03:10:00Z,8464.0,ca2026,2026-09-20T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-21T03:10:00Z,7929.0,ca2026,2026-09-21T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-22T02:05:00Z,8126.0,ca2026,2026-09-22T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-23T03:10:00Z,8837.0,ca2026,2026-09-23T03:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-24T01:45:00Z,10006.0,ca2026,2026-09-24T01:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-25T01:35:00Z,7201.0,ca2026,2026-09-25T01:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-26T01:50:00Z,9687.0,ca2026,2026-09-26T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-27T01:50:00Z,9697.0,ca2026,2026-09-27T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-28T01:50:00Z,5843.0,ca2026,2026-09-28T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-29T03:05:00Z,6480.0,ca2026,2026-09-29T03:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-09-30T01:30:00Z,8250.0,ca2026,2026-09-30T01:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-01T01:35:00Z,9586.0,ca2026,2026-10-01T01:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-02T01:30:00Z,10584.0,ca2026,2026-10-02T01:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-03T01:25:00Z,10501.0,ca2026,2026-10-03T01:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-04T01:10:00Z,10567.0,ca2026,2026-10-04T01:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-05T01:05:00Z,11107.0,ca2026,2026-10-05T01:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-06T01:50:00Z,12125.0,ca2026,2026-10-06T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-07T01:25:00Z,9974.0,ca2026,2026-10-07T01:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-08T01:05:00Z,9886.0,ca2026,2026-10-08T01:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-09T01:00:00Z,10305.0,ca2026,2026-10-09T01:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-10T01:30:00Z,10061.0,ca2026,2026-10-10T01:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-11T01:45:00Z,4566.0,ca2026,2026-10-11T01:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-12T01:45:00Z,6789.0,ca2026,2026-10-12T01:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-13T01:55:00Z,7954.0,ca2026,2026-10-13T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-14T02:10:00Z,10447.0,ca2026,2026-10-14T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-15T01:10:00Z,9714.0,ca2026,2026-10-15T01:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-16T02:20:00Z,7667.0,ca2026,2026-10-16T02:20:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-17T01:00:00Z,9282.0,ca2026,2026-10-17T01:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-18T01:45:00Z,7303.0,ca2026,2026-10-18T01:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-19T01:40:00Z,8187.0,ca2026,2026-10-19T01:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-20T01:50:00Z,9463.0,ca2026,2026-10-20T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-21T01:00:00Z,9488.0,ca2026,2026-10-21T01:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-22T14:10:00Z,4001.0,ca2026,2026-10-22T14:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-23T01:25:00Z,5787.0,ca2026,2026-10-23T01:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-24T04:10:00Z,7035.0,ca2026,2026-10-24T04:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-25T01:50:00Z,8067.0,ca2026,2026-10-25T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-26T01:50:00Z,8996.0,ca2026,2026-10-26T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-27T00:55:00Z,9643.0,ca2026,2026-10-27T00:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-28T01:35:00Z,9017.0,ca2026,2026-10-28T01:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-29T02:05:00Z,9109.0,ca2026,2026-10-29T02:05:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-30T01:40:00Z,6396.0,ca2026,2026-10-30T01:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-10-31T01:10:00Z,5763.0,ca2026,2026-10-31T01:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-01T01:35:00Z,5423.0,ca2026,2026-11-01T01:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-02T14:10:00Z,5152.0,ca2026,2026-11-02T14:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-03T01:00:00Z,8939.0,ca2026,2026-11-03T01:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-04T01:55:00Z,7763.0,ca2026,2026-11-04T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-05T00:55:00Z,9520.0,ca2026,2026-11-05T00:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-06T00:55:00Z,7988.0,ca2026,2026-11-06T00:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-07T00:50:00Z,7883.0,ca2026,2026-11-07T00:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-08T00:55:00Z,7806.0,ca2026,2026-11-08T00:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-09T00:55:00Z,8119.0,ca2026,2026-11-09T00:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-10T00:55:00Z,10592.0,ca2026,2026-11-10T00:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-11T00:50:00Z,7682.0,ca2026,2026-11-11T00:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-12T01:35:00Z,8614.0,ca2026,2026-11-12T01:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-13T00:50:00Z,8981.0,ca2026,2026-11-13T00:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-14T02:15:00Z,6829.0,ca2026,2026-11-14T02:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-15T01:40:00Z,7073.0,ca2026,2026-11-15T01:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-16T00:55:00Z,6691.0,ca2026,2026-11-16T00:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-17T01:00:00Z,6717.0,ca2026,2026-11-17T01:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-18T01:10:00Z,5744.0,ca2026,2026-11-18T01:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-19T00:55:00Z,7118.0,ca2026,2026-11-19T00:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-20T01:10:00Z,4938.0,ca2026,2026-11-20T01:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-21T23:55:00Z,5455.0,ca2026,2026-11-21T23:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-22T03:30:00Z,6168.0,ca2026,2026-11-22T03:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-23T00:55:00Z,6416.0,ca2026,2026-11-23T00:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-24T01:40:00Z,6808.0,ca2026,2026-11-24T01:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-25T01:15:00Z,7090.0,ca2026,2026-11-25T01:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-26T01:10:00Z,7697.0,ca2026,2026-11-26T01:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-27T01:10:00Z,6144.0,ca2026,2026-11-27T01:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-28T00:55:00Z,7023.0,ca2026,2026-11-28T00:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-29T01:55:00Z,5431.0,ca2026,2026-11-29T01:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-11-30T23:50:00Z,6117.0,ca2026,2026-11-30T23:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-01T00:40:00Z,5910.0,ca2026,2026-12-01T00:40:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-02T00:55:00Z,5184.0,ca2026,2026-12-02T00:55:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-03T03:25:00Z,5889.0,ca2026,2026-12-03T03:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-04T02:10:00Z,5484.0,ca2026,2026-12-04T02:10:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-05T01:30:00Z,6350.0,ca2026,2026-12-05T01:30:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-06T01:50:00Z,7021.0,ca2026,2026-12-06T01:50:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-07T01:00:00Z,7289.0,ca2026,2026-12-07T01:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-08T02:00:00Z,8164.0,ca2026,2026-12-08T02:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-09T01:45:00Z,8558.0,ca2026,2026-12-09T01:45:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-10T01:00:00Z,6288.0,ca2026,2026-12-10T01:00:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-11T03:15:00Z,7234.0,ca2026,2026-12-11T03:15:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-12T01:35:00Z,4758.0,ca2026,2026-12-12T01:35:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-13T01:25:00Z,8527.0,ca2026,2026-12-13T01:25:00Z
+caiso_battery_storage,caiso:ISO,batteries_mw (the day's highest 5 minutes),2026-12-14T01:35:00Z,8332.0,ca2026,2026-12-14T01:35:00Z

@@ -1,0 +1,58 @@
+# Chain 920, question q37: What was the hottest month of the year, and did it bring the year's busiest hour on the grid?
+# Rows read by docs/state/c920/answers/build.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# noaa_climdiv_state_monthly: Retrieved: 20261023T185222Z (UTC) by warehouse/connectors/noaa_climdiv_states.py; the files: climdiv-norm-pcpnst-v1.0.0-20261006, climdiv-norm-tmpcst-v1.0.0-20261006, climdiv-pcpnst-v1.0.0-20261006, climdiv-tmpcst-v1.0.0-20261006
+# noaa_climdiv_state_monthly: Source: noaa:climdiv NOAA National Centers for Environmental Information, nClimDiv (Vose et al. 2014), statewide files, https://www.ncei.noaa.gov/pub/data/cirs/climdiv/
+# noaa_climdiv_state_monthly: File holds 31458 rows, 2000-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 31458 rows: 31458 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+# eia930_ba_demand_hourly: Retrieved: 20261215T061040Z (UTC) by warehouse/connectors/eia930_region_hourly.py
+# eia930_ba_demand_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_demand_hourly: File holds 7897558 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-01-01T00:00:00Z,29.16,y2025,2025-01
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-02-01T00:00:00Z,34.74,y2025,2025-02
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-03-01T00:00:00Z,46.83,y2025,2025-03
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-04-01T00:00:00Z,53.56,y2025,2025-04
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-05-01T00:00:00Z,61.7,y2025,2025-05
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-06-01T00:00:00Z,71.2,y2025,2025-06
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-07-01T00:00:00Z,75.42,y2025,2025-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-08-01T00:00:00Z,73.38,y2025,2025-08
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-09-01T00:00:00Z,67.95,y2025,2025-09
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-10-01T00:00:00Z,56.95,y2025,2025-10
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-11-01T00:00:00Z,46.69,y2025,2025-11
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-12-01T00:00:00Z,37.83,y2025,2025-12
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2026-01-01T00:00:00Z,33.12,y2026,2026-01
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2026-02-01T00:00:00Z,40.26,y2026,2026-02
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2026-03-01T00:00:00Z,50.85,y2026,2026-03
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2026-04-01T00:00:00Z,54.77,y2026,2026-04
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2026-05-01T00:00:00Z,61.68,y2026,2026-05
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2026-06-01T00:00:00Z,70.66,y2026,2026-06
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2026-07-01T00:00:00Z,76.91,y2026,2026-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2026-08-01T00:00:00Z,75.54,y2026,2026-08
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2026-09-01T00:00:00Z,69.42,y2026,2026-09
+noaa_climdiv_state_monthly,noaa_climdiv:110,x_mean_1901_2000,2026-07-01T00:00:00Z,73.59,normal_2026-07,2026-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2000-07-01T00:00:00Z,73.85,jul_2000,2000-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2001-07-01T00:00:00Z,74.44,jul_2001,2001-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2002-07-01T00:00:00Z,75.83,jul_2002,2002-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2003-07-01T00:00:00Z,75.43,jul_2003,2003-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2004-07-01T00:00:00Z,72.88,jul_2004,2004-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2005-07-01T00:00:00Z,75.29,jul_2005,2005-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2006-07-01T00:00:00Z,76.39,jul_2006,2006-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2007-07-01T00:00:00Z,74.68,jul_2007,2007-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2008-07-01T00:00:00Z,74.05,jul_2008,2008-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2009-07-01T00:00:00Z,72.61,jul_2009,2009-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2010-07-01T00:00:00Z,74.7,jul_2010,2010-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2011-07-01T00:00:00Z,76.12,jul_2011,2011-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2012-07-01T00:00:00Z,76.73,jul_2012,2012-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2013-07-01T00:00:00Z,74.19,jul_2013,2013-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2014-07-01T00:00:00Z,73.27,jul_2014,2014-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2015-07-01T00:00:00Z,73.89,jul_2015,2015-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2016-07-01T00:00:00Z,75.2,jul_2016,2016-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2017-07-01T00:00:00Z,75.69,jul_2017,2017-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2018-07-01T00:00:00Z,75.43,jul_2018,2018-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2019-07-01T00:00:00Z,74.59,jul_2019,2019-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2020-07-01T00:00:00Z,75.63,jul_2020,2020-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2021-07-01T00:00:00Z,75.4,jul_2021,2021-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2022-07-01T00:00:00Z,76.39,jul_2022,2022-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2023-07-01T00:00:00Z,75.65,jul_2023,2023-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2024-07-01T00:00:00Z,75.7,jul_2024,2024-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2025-07-01T00:00:00Z,75.42,jul_2025,2025-07
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg,2026-07-01T00:00:00Z,76.91,jul_2026,2026-07

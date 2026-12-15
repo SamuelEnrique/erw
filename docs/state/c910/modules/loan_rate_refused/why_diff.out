@@ -1,0 +1,17 @@
+205c205
+< thirty_e_c910.json gb07 none (none) no loan, default or cost-of-capital series is held (Treasury yields are)
+---
+> thirty_e_c910.json gb07 none (none) no loan, default or cost-of-capital series is held, and no rate a lender charges on a loan; held: the market yields on US Treasury securities at 2, 10 and 30 years (the Federal Reserve Board's H.15), each business day
+233c233
+< thirty_f_c910.json hb05 none (none) no loan, default or cost-of-capital series is held (Treasury yields are)
+---
+> thirty_f_c910.json hb05 none (none) no loan, default or cost-of-capital series is held, and no rate a lender charges on a loan; held: the market yields on US Treasury securities at 2, 10 and 30 years (the Federal Reserve Board's H.15), each business day
+292c292
+< thirty_h_c910.json jb04 none (none) no loan, default or cost-of-capital series is held (Treasury yields are)
+---
+> thirty_h_c910.json jb04 none (none) no loan, default or cost-of-capital series is held, and no rate a lender charges on a loan; held: the market yields on US Treasury securities at 2, 10 and 30 years (the Federal Reserve Board's H.15), each business day
+354c354
+< thirty_j_c910.json lb06 none (none) 
+---
+> thirty_j_c910.json lb06 none (none) no loan, default or cost-of-capital series is held, and no rate a lender charges on a loan; held: the market yields on US Treasury securities at 2, 10 and 30 years (the Federal Reserve Board's H.15), each business day
+questions read: 590

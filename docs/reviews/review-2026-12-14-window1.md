@@ -4,13 +4,17 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 
 ## Where each part stands (Tuesday 15 December, 08:00 UTC)
 
-- **Landed today:** nine landings, A to I, each with 0 differences on the 29 live pages: Part C; window 910's Research
+- **Landed today:** ten landings, A to J, each with 0 differences on the 29 live pages: Part C; window 910's Research
   rows C910-1 to C910-43 (without C910-8, which would call the model) and its documents (less six held files); window
   906's C906-1 to C906-5; these notes. Next: landing J, when window 910 writes its next row.
 - **The data machine's daily run** (started by hand at 03:28): every step so far ok, or skipped for a reason already
   known. Its forecast step has run since 06:52 (about 3 hours on 13 December); it commits and pushes the page files
   last, and I take snapshots around that push. Its two live-set steps were skipped by the loader's guard, because
   Supabase's `sources` still holds the old extra IEA row; removing it is your command (`load.py --prune`).
+  **Its task reached its 6-hour limit at 09:28** (`-ExecutionTimeLimit` 6 hours in
+  `scripts/register_data_machine_daily.ps1`): Task Scheduler stopped only the launcher, and the run itself goes on under
+  the lock. A run started by hand at 03:28 with a 3-hour forecast step passes 6 hours; whether the limit should be
+  longer is for your read. I have not changed it.
 - **Part E, large-load waits:** no list of requests found beyond those already followed. Bounds and context from the
   utilities' own filings (Texas's Batch Zero, FirstEnergy, Exelon, PPL, APS, NorthWestern, Avista, AEP's Piketon
   campus) are in `docs/reviews/ercot-large-load-history-2026-12-14.md`; the waits note's text for after 20 December
@@ -50,6 +54,7 @@ Short bullets, newest first. Times UTC. Model spend: USD 0. Progress, one line a
 - **Landed 06:04, deployed 06:08 (0 differences), landing F:** window 910's rows C910-36 and C910-37. **Landing G** (C910-38
   to C910-40) landed 06:40, deployed 06:44 (0 differences). **Landing H** (C910-41, the ninth thirty's two mends) landed 07:17, deployed 07:20 (0 differences).
   **Landing I** (C910-42 and C910-43) landed 07:56, deployed 07:59 (0 differences).
+  **Landing J** (window 910's documents and these notes) landed 09:00, deployed 09:03 (0 differences).
 - **Part E, three more utilities, none with a list of requests:** Chelan County PUD (Washington) states 1,428 MW of
   requests in its queue against about 228 average MW of load. Exelon's slides state a pipeline in 11 of 12 quarters,
   but name it five ways (6+ GW of expected data-center growth at the end of 2023; ~11 GW of "high probability" load

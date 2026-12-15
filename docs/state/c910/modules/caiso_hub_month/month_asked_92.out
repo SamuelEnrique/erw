@@ -1,0 +1,10 @@
+sixty_c840.json d11 {} | What was the highest hourly day-ahead price at CAISO's SP15 hub in 2025?
+sixty_c840.json s10 {} | In how many hours of 2025 was the day-ahead price at CAISO's SP15 hub negative?
+thirty_b_c910.json n05 {} | What was the average day-ahead price at CAISO's NP15 hub in 2025, against SP15?
+thirty_e_c910.json gb04 {} | What was the average day-ahead price at SP15 in the summer of 2025, against the summer of 2024?
+thirty_h_c910.json jb05 {} | In how many hours of 2024 was CAISO's SP15 day-ahead price negative?
+thirty_i_c910.json kb03 {} | How much did NP15's average day-ahead price rise or fall between 2023 and 2025?
+thirty_k_c910.json mb08 {'by_month': 'mean', 'month_lead': 'min'} | Which month of 2025 had the lowest average day-ahead price at CAISO's SP15 hub?
+twenty_c840b.json q02 {} | How many hours did the SP15 day-ahead price go negative in 2024?
+twenty_c840f.json j06 {} | How many hours was the day-ahead price at CAISO's NP15 hub below zero in 2025?
+twenty_e_c910.json e17 {} | What was the average day-ahead price at CAISO's SP15 hub in 2025, against 2024?
