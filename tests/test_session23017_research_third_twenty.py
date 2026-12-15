@@ -79,8 +79,9 @@ class TheQueue(General):
 
 class TheFlatLoad(General):
     def test_real_time_is_refused_before_any_table_is_read(self):
-        for q in ("What did a flat 300 MW load pay for real-time energy in ERCOT in 2025?",
-                  "What did a flat 300 MW load pay for energy in ERCOT in 2025 at real time prices, and how many tons of CO2 did it carry?"):
+        # session 23147: ERCOT's real time is read beside day-ahead (test 23147); CAISO's and SPP's stay refused before any table
+        for q in ("What did a flat 300 MW load pay for real-time energy in CAISO in 2025?",
+                  "What did a flat 300 MW load pay for energy in SPP in 2025 at real time prices, and how many tons of CO2 did it carry?"):
             with self.assertRaises(NoData) as e:
                 flat.compute("a folder that does not exist", q)
             self.assertIn("day-ahead hourly prices", str(e.exception), q)
