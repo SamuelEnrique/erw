@@ -221,3 +221,15 @@ Pages that refused: FHWA's own pages (highways.dot.gov) answered 403 or timed ou
 | Revel's NY Green Bank loan (up to USD 60 million, 27 December 2024); Electric Era's Form D (USD 8,879,990 of USD 15,000,000) | greenbank.ny.gov transaction profile; sec.gov Form D | Capital, companies | no rounds pass; Form D notices are not read by the store |
 | Makers of fast chargers with US plants: Kempower (Durham), BTC Power (Irvine), Alpitronic Americas (Fort Mill, USD 33.94 million, from February 2027) | kempower.com; btcpower.com; sccommerce.com | companies, timeline | no company of the hardware sub-segment in the store |
 | AFDC's 5,689,100 light-duty EVs registered in 2025 | https://afdc.energy.gov/vehicle-registration | trend 2 | the same as the table: checked, not a gap |
+
+## 09 Uranium and enrichment for US reactors, try 2 (no events store; Way 2, read 15 December 2026)
+
+| Fact | Page | Used in | Why the store lacked it |
+|---|---|---|---|
+| EIA's Uranium Marketing Annual 2025: 46.9 million lb bought; spot USD 76.01 and long-term USD 55.91; origins (Canada 32%, Kazakhstan 28%, Australia 15%); US 7%; 22 new contracts at USD 70.46; SWU price USD 108.70; Russia 26% of all SWU | https://www.eia.gov/uranium/marketing/; table16.php | trend Facts, risk 1, open questions | no events store; the table holds the series, not the report's sentences |
+| US output in Q3 2026 (243,673 lb, 78% below Q2), eight producing facilities, their owners and statuses | eia.gov/uranium/production/quarterly/ and qupd_tbl2.xlsx | risk 4, companies, evidence | no events store |
+| DOE's USD 2.7 billion of enrichment task orders (5 January 2026) and USD 28 million to GLE | energy.gov article | Capital, timeline | no events store |
+| NRC's licence for GLE Paducah (30 November 2026); Project IKE accepted for an accelerated review (21 May 2026), its draft EIS (10 December 2026) and the review's delay to June 2027; the year's Federal Register notices (ISR proposed rule, IKE hearing, Crow Butte, Urenco USA) | nrc.gov news releases; orano.group releases; ans.org; govinfo.gov FR notices | Policy, timeline, risk 3 | no events store; call D's candidates held older states of the GLE docket |
+| The Prohibiting Russian Uranium Imports Act's waiver caps and end; Russian decrees 1544 and 1516; Centrus's ACO task order, its USD 500 million offering, ATM sales, first new centrifuge, the Oklo agreement | govinfo.gov PLAW-118publ62; sec.gov Centrus and Oklo filings | Policy, risks 1 and 2, Capital, timeline | no events store |
+| Urenco USA's first LEU+ cylinder (2 November 2026), 4.3 million SWU, the fifth cascade; GLE's owners (Silex 51%, Cameco 49%) and Kentucky incentives; Orano's state ownership (90.33%); ConverDyn's and Solstice's conversion roles | urenco.com; gle-us.com; orano.group; converdyn.com; sec.gov | companies, timeline, Capital | no status pass in the store |
+| Miners' tickers and the year's starts: UEC's Burke Hollow (8 April 2026) and its contracts; Ur-Energy's Shirley Basin; enCore, Peninsula, Cameco, Energy Fuels | company sites and news lists | companies, timeline, open question 2 | no events store |
