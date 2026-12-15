@@ -1,0 +1,11 @@
+[
+ {"id": "q01", "question": "Of the solar capacity that has left CAISO's interconnection queue, how much was built and how much was withdrawn?"},
+ {"id": "q02", "question": "What share of the MW that left CAISO's interconnection queue was completed rather than withdrawn?"},
+ {"id": "q03", "question": "Of the battery storage projects that left ERCOT's interconnection queue, how many were completed and how many withdrawn?"},
+ {"id": "q04", "question": "How much wind capacity has left the Southwest Power Pool's interconnection queue, built against withdrawn?"},
+ {"id": "q05", "question": "How many solar projects in CAISO's interconnection queue were built?"},
+ {"id": "q06", "question": "How many solar projects have withdrawn from CAISO's interconnection queue?"},
+ {"id": "q07", "question": "How many MW are active in CAISO's interconnection queue?"},
+ {"id": "q08", "question": "How many MW in CAISO's interconnection queue were completed and how many withdrawn?"},
+ {"id": "q09", "question": "How many solar projects in CAISO's queue were withdrawn, and how many built?"}
+]
