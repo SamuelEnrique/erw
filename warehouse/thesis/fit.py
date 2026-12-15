@@ -130,11 +130,16 @@ NICHES = [
      # cut 541 requests to 177 before they reached the queue report the series counts, and its completions stood flat):
      # the nation's flows of one publisher, Berkeley Lab: MW withdrawn, MW entering, and the projects that reached operation
      # (its own sample's count; the durations' MW is not offered, series.DERIVED_OK)
-     "own": [own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_mw", "US requests withdrawn", "MW withdrawn from US queues in the year (Berkeley Lab, by withdrawal date; requests with no date in no year)"),
-             own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_count", "US requests withdrawn", "requests withdrawn from US queues in the year (Berkeley Lab, by withdrawal date)"),
-             own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "US MW entering", "MW of requests entering US queues in the year (Berkeley Lab)"),
-             own("interconnection_durations_summary", r"lbnl_durations:us", r"projects", "US projects reaching operation", "projects that began operating in the year in Berkeley Lab's sample, US")],
-     "near": [own("iso_queue_snapshot_summary", r"iso_queue:caiso", r"withdrawn_count", "CAISO requests withdrawn", "requests withdrawn from CAISO's queue in the year, by its own dates"),
+     # chain 930 (C32, both readers of queue try 3 of chain 930, 5 and 5: the lead chart's 429,419 MW withdrawn in 2025,
+     # summed by withdrawal date, stood beside Berkeley Lab's own "more than 750 GW"; the public file dates no withdrawal of
+     # many requests, so a sum by date leaves them out of every year, and the readers' arithmetic (the active queue's fall
+     # plus the MW entering) agrees with the publisher. Until a table holds Berkeley Lab's yearly withdrawn total, the dated
+     # sums are near, not the niche's own; the sample of projects that reached operation is a sample's size, near too)
+     "own": [own("interconnection_queue_summary", r"queue:us:all", r"mw_entered", "US MW entering", "MW of requests entering US queues in the year (Berkeley Lab)")],
+     "near": [own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_mw", "US requests withdrawn (dated only)", "MW withdrawn from US queues in the year, requests with a withdrawal date only (Berkeley Lab's file dates many withdrawals not at all)"),
+              own("lbnl_interconnection_queue", r"lbnl_withdrawn:US", r"withdrawn_count", "US requests withdrawn (dated only)", "requests withdrawn from US queues in the year, requests with a withdrawal date only"),
+              own("interconnection_durations_summary", r"lbnl_durations:us", r"projects", "projects in Berkeley Lab's sample", "projects that began operating in the year in Berkeley Lab's sample, US (a sample's size)"),
+              own("iso_queue_snapshot_summary", r"iso_queue:caiso", r"withdrawn_count", "CAISO requests withdrawn", "requests withdrawn from CAISO's queue in the year, by its own dates"),
               own("interconnection_durations_summary", r"lbnl_durations:us", r"median_months", "median months to operation", "median months from request to operation, US")]},
     {"key": "generator_time_to_connect", "name": "Time to connect new power plants to the grid",
      "names": ["time to connect new power plants", "time to connect new power plants to the grid", "generator interconnection delays",

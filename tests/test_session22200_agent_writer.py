@@ -227,8 +227,8 @@ class FitPicks(unittest.TestCase):
         entry = FIT.match("Projects that leave the interconnection queue")
         tables = [r["table"] for r in entry["own"]]
         self.assertNotIn("iso_queue_snapshot_summary", tables)
-        self.assertEqual([r["measure"] for r in entry["own"]],
-                         ["US requests withdrawn", "US requests withdrawn", "US MW entering", "US projects reaching operation"])
+        # C32 (queue try 3 of chain 930) took the dated withdrawal sums and the sample's size out of the niche's own series
+        self.assertEqual([r["measure"] for r in entry["own"]], ["US MW entering"])
 
     def test_geothermal_draws_the_yearly_capacity_when_the_monthly_stands_level(self):
         """C12, geothermal try 1 of chain 930 (the agent writer): two trends, the capacity in operation listed with no values."""
@@ -257,6 +257,16 @@ class FitPicks(unittest.TestCase):
         """C20, wood pellets try 1 of chain 930 (the agent writer): the plants operating not drawn."""
         entry = FIT.match("US wood pellet production for export")
         self.assertEqual([r["variable"] for r in entry["own"]], ["export_price", "facilities", "domestic_price"])
+
+    def test_the_queue_does_not_lead_with_a_dated_sum(self):
+        """C32, both readers of queue try 3 of chain 930: 429,419 MW by withdrawal date against Berkeley Lab's >750 GW."""
+        e = FIT.match("Projects that leave the interconnection queue")
+        own_vars = [r["variable"] for r in e["own"]]
+        near_vars = [r["variable"] for r in e["near"]]
+        self.assertNotIn("withdrawn_mw", own_vars)
+        self.assertNotIn("withdrawn_count", own_vars)
+        self.assertIn("withdrawn_mw", near_vars)
+        self.assertEqual(own_vars, ["mw_entered"])
 
     def test_uranium_draws_three_charts_from_its_one_table(self):
         """C21, uranium try 1 of chain 930 (the agent writer): enrichment never drawn, two charts a table."""
