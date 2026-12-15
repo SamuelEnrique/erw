@@ -4,6 +4,22 @@ Portable laptop, one window, sessions 24100 on, branch `wip/c925-large-load`. In
 20 December is honoured (no page, no landing, no table written from here). Model spend USD 0. Every figure below is
 counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_counts.csv`. Newest first.
 
+## 11:16 UTC: the reader tried on more real text
+
+- Still waiting for the fetch (C925-1). Meanwhile the reader was tried on every filing passage already in the
+  repository: chain 900's printed reads (Oncor, AEP, Dominion, Southern, Entergy added) and the 10-Q passages the
+  November research pass quoted (14 utilities). Development set: 216 rows from 20 parents, all found again by code.
+- New on each row: `x_load_kind` (data centers, not data centers, or large load, by the figure's own words: Oncor
+  states its queue as data centers and "other industrial sectors", two rows) and `x_whose` (another body's figure).
+- Now left out, with the reason in `not_taken.csv`: thresholds ("demand of 25 MW or higher"), changes ("up 4 GW since
+  July 2025"), a filing's own totals ("Total Demand 27 GW"), earlier values it compares with ("(2.9 GW)" after "since
+  February 2025").
+- Stage words between two figures go by the clause; denied ones ("requests without signed agreements") and future
+  ones ("scheduled to come online") are not taken.
+- The work list gained 12 operating companies that file apart from their parent (126 filings): Oncor, Xcel's four,
+  WEC's two, IPALCO, DPL, Dayton Power & Light.
+- 18 tests pass.
+
 ## 11:05 UTC: where it stands
 
 - **Blocked on one thing: the SEC's documents cannot be fetched from this laptop.** It has no SEC contact string (the

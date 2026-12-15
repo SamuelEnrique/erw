@@ -1233,6 +1233,10 @@ git push origin HEAD:wip/c925-extract
   IPALCO, DPL and Dayton Power & Light; each checked by code against the SEC's name and state of incorporation; a
   filing shared with the parent is listed once). The same command reads them; a run begun before asks only the new
   ones when started again. About 150 requests more.
+- **Since 11:16 UTC (session 24114) the sentence filter is wider** (`runs/c925/textutil.py`: HPC, crypto-mining,
+  contracted demand, load additions, new load). A run made from an older head needs no request again: after pulling
+  the branch, `..\<main checkout>\.venv\Scripts\python.exe -I runs/c925/sec_fetch.py --from-raw` rebuilds
+  `runs/c925/extract/` from the kept text; then commit and push as above.
 
 **C925-2, a write under the lock (internal table; waits for C925-1 and for chain 925's read of the extract).** When
 chain 925 has read `wip/c925-extract` it says so on this line, with the head of `wip/c925-large-load` to merge. Then,
