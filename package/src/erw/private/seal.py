@@ -153,6 +153,18 @@ _HAS_DIR_FD = os.open in os.supports_dir_fd
 # a descriptor is fchmod). A file held open only to read can be changed this way, so here a descriptor is judged by
 # where its file is, and refused where this system cannot say (found on 14 December 2026 with the dir_fd above).
 BY_DESCRIPTOR = frozenset({"os.chmod", "os.chown", "os.utime", "os.truncate", "os.setxattr", "os.removexattr"})
+# Windows: a path that names another machine (\\host\share\..., //host/share/..., \\?\UNC\host\..., or one reached
+# through the device namespace's GLOBALROOT) is reached over the network when it is opened or listed, even only to
+# read it, and its name goes to that machine. Inside a seal such a path in any of these events, or in open,
+# _winapi.CreateFile and PATH_EVENTS, is refused before anything is done with it, before it is resolved. Found on 14
+# December 2026: a read and a listing of \\127.0.0.1\... went through a seal to this machine's own file sharing, and
+# judging a write to one resolved it, over the network, before refusing it. Not seen: a stat of one (os.stat,
+# os.path.exists) raises no event; and a folder of another machine already mounted (a mapped drive, a network mount
+# on Linux or macOS) is a folder of this machine to every call.
+READS_A_PATH = frozenset({"os.listdir", "os.scandir", "os.chdir", "os.add_dll_directory", "os.listxattr",
+                          "os.getxattr", "glob.glob", "glob.glob/2", "pathlib.Path.glob", "pathlib.Path.rglob",
+                          "io.open_code"})
+_WINDOWS = sys.platform == "win32"
 _GENERIC_WRITE = 0x40000000 | 0x10000000   # GENERIC_WRITE, GENERIC_ALL: _winapi.CreateFile's desired access
 _WRITE_FLAGS = os.O_WRONLY | os.O_RDWR | os.O_APPEND | os.O_CREAT | os.O_TRUNC
 
@@ -240,6 +252,26 @@ def _inside(path, root: str, dir_fd=None, *, by_descriptor: bool = False, folder
     return _under(text, root)
 
 
+def _names_another_machine(arg) -> bool:
+    """Whether an argument is a path that names another machine, on Windows (READS_A_PATH), read from its text alone:
+    nothing is resolved, since resolving such a path reaches it."""
+    if not _WINDOWS:
+        return False
+    if isinstance(arg, os.PathLike):
+        arg = os.fspath(arg)
+    if isinstance(arg, bytes):
+        arg = os.fsdecode(arg)
+    if not isinstance(arg, str):
+        return False
+    text = arg.replace("/", "\\")
+    if not text.startswith("\\\\"):
+        return False
+    if text[2:4] in ("?\\", ".\\"):     # Windows' own namespaces: a drive, a volume or a device of this machine,
+        rest = text[4:].upper()        # unless the name goes on to another machine or to a device that can reach one
+        return rest.startswith("UNC\\") or rest.startswith("GLOBALROOT\\")
+    return True
+
+
 def _writes(mode, flags) -> bool:
     if isinstance(mode, str):
         return any(c in mode for c in "wax+")
@@ -269,6 +301,11 @@ def _hook(event: str, args) -> None:
     if event == "import" and args and args[0] == "_ctypes":   # ctypes loaded for the first time inside a seal
         raise PrivateRunLeak("a private run is open and the process tried to load ctypes, to call a library outside "
                              "the interpreter. It was stopped first: a private run calls none.")
+    if _WINDOWS and (event in ("open", "_winapi.CreateFile") or event in PATH_EVENTS or event in READS_A_PATH) \
+            and any(_names_another_machine(a) for a in tuple(args)):
+        raise PrivateRunLeak(f"a private run is open and the process named a path of another machine ({event}): on "
+                             "Windows such a path is reached over the network, even to read it. Nothing was sent: the "
+                             "call was stopped first.")
     folder_unseen = by_descriptor = False
     if event == "open":
         path, mode, flags = (tuple(args) + (None, None, None))[:3]

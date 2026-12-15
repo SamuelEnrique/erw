@@ -13,7 +13,7 @@ Every example file in the repository is a fixture: invented numbers, the file na
 ## Before you start
 
 - Python 3.9 or later with the `erw` package from a clone of the repository (`pip install -e package`, or the repository's own `.venv`).
-- A folder for the workspace **outside the repository and outside OneDrive, Dropbox, Google Drive, iCloud and Box**. The default is `erw-private` in your home folder (`C:\Users\<you>\erw-private`). On Windows the Documents folder is often inside OneDrive: do not use it. The tool refuses a folder inside a repository or a synced folder and says why.
+- A folder for the workspace **outside the repository and outside OneDrive, Dropbox, Google Drive, iCloud and Box**. The default is `erw-private` in your home folder (`C:\Users\<you>\erw-private`). Keep it on this machine's own disk: on Windows the seal refuses every path of another machine (`\\server\share\...`), so no run can be made in a workspace there. On Windows the Documents folder is often inside OneDrive: do not use it. The tool refuses a folder inside a repository or a synced folder and says why.
 - Your files as CSV. The tool does not read a PDF: you type a bill's four numbers yourself.
 
 The commands below are written `python -m erw.private`. In the repository on Windows that is `.venv\Scripts\python.exe -m erw.private`.
