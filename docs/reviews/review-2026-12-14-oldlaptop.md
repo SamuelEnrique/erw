@@ -4,9 +4,14 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 12:56 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 13:11 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **The twelfth thirty asked again: 25 of 26 as asked, 4 of 4 refusals by name** (13:10 UTC, research branch, no model). It was 9 and 2 at its first asking. The one left, "what would a 10 MW two-hour battery at ERCOT's South hub have earned", is refused by name: the battery model is held at the hub average and SP15 only. All read whole in `docs/state/c910/thirty_l_research_second.txt`.
+- **Row C910-47 for chain 900** (13:08 UTC): `wip/c910-research-land-no8` at `51fd05056`, sessions 23102 to 23118. 531 passed in 57 files; the full list not run here.
+  - The first run on that branch caught a fault the research branch could not show: the new "widest premium month" answer used a function only C910-8 holds, and refused every question there. Mended on both branches; no figure changed.
+- **A thirteenth thirty is written and committed** (13:00 UTC), the same six voices, nothing built for it and nothing asked of it yet. One question tests your ruling (2): "a 300 MW data center in ERCOT" with no word for its draw.
 
 - **The twelfth thirty's eight with no answer, answered, and its two to refuse, refused by name** (sessions 23110 to 23118, research branch, not yet on the landing branch). Each figure equals a count with the csv module alone.
   - "Which ERCOT load zone had the highest average day-ahead price in 2025?" Now: West, USD 42.72 per MWh; lowest South, 33.33. A new answer reads the eight load zones.
