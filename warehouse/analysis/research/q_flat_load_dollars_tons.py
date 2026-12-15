@@ -910,26 +910,37 @@ def compute(in_dir=None, question=None, _co2_out=None):      # noqa: F811
     if hub is None and not rt:
         return _compute_147(in_dir, question, _co2_out) if _co2_out is not None else _compute_147(in_dir, question)
     node = hub or "HB_HUBAVG"
-    if rt and (BY_MONTH.search(_words(question)) or _window(question)):
-        raise NoData("the question asks for real-time prices by month or in a daily window; this answer prices those at the day-ahead hourly "
-                     "prices only, and reads real time beside day-ahead for a load in every hour of the period, as a whole")
+    # session 23172 (the fifteenth thirty's qf01, "A 75 MW load in ERCOT drawing only from 8 p.m. to 6 a.m. Central through 2025: what did its
+    # real-time energy cost at the North hub, and its tons of CO2 at the grid's average rate?"): real time in a daily window is read, over the
+    # window's own hours the day-ahead answer counts (on Central standard time, as that answer names them), each priced at the mean of its
+    # four real-time intervals. By month stays refused by name
+    if rt and BY_MONTH.search(_words(question)):
+        raise NoData("the question asks for real-time prices by month; this answer prices the months at the day-ahead hourly prices only, and "
+                     "reads real time beside day-ahead over the period as a whole")
     q2 = _RT_147.sub(" ", question) if rt else question
     keep = HUBS["ERCOT"]
     HUBS["ERCOT"] = [("ercot_dam", node)]
+    win = None
     try:
         rows, meta = _compute_147(in_dir, q2, _co2_out) if _co2_out is not None else _compute_147(in_dir, q2)
         if rt:
-            if meta.get("window") or meta.get("by_month"):
-                raise NoData("the question asks for real-time prices in a daily window or by month; this answer reads real time beside day-ahead "
-                             "for a load in every hour of the period, as a whole")
+            if meta.get("by_month"):
+                raise NoData("the question asks for real-time prices by month; this answer reads real time beside day-ahead over the period as a whole")
             if "price" not in meta["asked"]:
                 raise NoData("the question asks for real time and for no dollars; this answer sets a real-time bill beside the day-ahead one")
-            a = pd.Timestamp(meta["first"])
-            b = pd.Timestamp(meta["last"]) + pd.Timedelta(hours=1)
-            price, _r, _c = _prices("ERCOT", in_dir, a, b)
+            win = meta.get("window")
+            # session 23172: a window's hours are named on the grid's standard time (SLOT); the tables' hours are UTC
+            shift = pd.Timedelta(hours=-CLOCK["ERCOT"][0]) if win else pd.Timedelta(0)
+            a = _naive_172(meta["first"]) + shift
+            b = _naive_172(meta["last"]) + shift + pd.Timedelta(hours=1)
+            price, _r, _c = _prices("ERCOT", in_dir, a, b, win["hours"] if win else None)
+            if win:
+                price = _in_window(price, "ERCOT", win["hours"])
             own = price.index
             if "co2" in meta["asked"] and not meta.get("co2_out"):
                 rate, _cr = _rates("ERCOT", in_dir, a, b)
+                if win:
+                    rate = _in_window(rate, "ERCOT", win["hours"])
                 own = own.intersection(rate.index)
     finally:
         HUBS["ERCOT"] = keep
@@ -944,7 +955,9 @@ def compute(in_dir=None, question=None, _co2_out=None):      # noqa: F811
     d["hour"] = d["ts_utc"].str[:13] + ":00:00Z"
     g = d.groupby("hour")["value"].agg(["count", "sum"])
     hours = sorted(own)
-    short = [h for h in hours if h not in g.index or g.loc[h, "count"] != 4]
+    # session 23172: each hour counted, as the real-time table names it (UTC); a window's hours are on Central standard time
+    utc = {h: ((pd.Timestamp(h) + shift).strftime("%Y-%m-%dT%H:00:00Z") if win else h) for h in hours}
+    short = [h for h in hours if utc[h] not in g.index or g.loc[utc[h], "count"] != 4]
     figured = sum(int(r["hours"]) for r in rows if r["measure"] == "price")
     if len(hours) != figured:
         raise NoData(f"the day-ahead hours read again ({len(hours):,}) are not the {figured:,} the answer counts; real time is not set beside them")
@@ -959,7 +972,7 @@ def compute(in_dir=None, question=None, _co2_out=None):      # noqa: F811
     for m, hs in sorted(months.items()):
         base = next(r for r in rows if r["measure"] == "price" and r["month"] == m)
         rows.append({"grid": "ERCOT", "measure": "price_rt", "month": m, "mw": mw, "hours": len(hs), "hours_in_month": base["hours_in_month"],
-                     "sum": round(float(sum(g.loc[h, "sum"] / 4 for h in hs)), 4),
+                     "sum": round(float(sum(g.loc[utc[h], "sum"] / 4 for h in hs)), 4),
                      "unit": "USD per MWh summed over the hours, each hour the mean of its four real-time 15-minute prices",
                      "table": "ercot_all_hub_prices_history", "tables": f"ercot_all_hub_prices_history {node} {4 * len(hs)} real-time intervals",
                      "read": read})
@@ -1008,3 +1021,18 @@ if len(r):
     print("ercot_usd_mwh_rt=%.4f" % (s / r["hours"].astype(int).sum()))
     print("usd_rt_less_dam=%.2f" % (mw * s - usd["ERCOT"]))
 '''
+
+
+def _naive_172(t):
+    """Session 23172: an hour the day-ahead answer names, UTC ("...Z") or a window's standard-time hour (SLOT), as a timestamp with no zone."""
+    t = pd.Timestamp(t)
+    return t.tz_convert(None) if t.tzinfo is not None else t
+
+
+# session 23172 (the fifteenth thirty's qf01, "A 75 MW load in ERCOT drawing only from 8 p.m. to 6 a.m. Central through 2025 ...", taken by no
+# answer): a load "drawing only" in a window says it runs part of the time, as "ran only" does. With two clock hours beside it the window is
+# read; with none compute refuses by name, as for the other words of ONLY_WORDS
+DRAW_ONLY_172 = (" drawing only ", " draws only ", " drew only ", " draw only ", " only drawing ", " only draws ", " only drew ", " only draw ",
+                 " drawing power only ", " draws power only ", " drew power only ")
+ONLY_WORDS = ONLY_WORDS + DRAW_ONLY_172
+MATCH[0] = tuple(MATCH[0]) + DRAW_ONLY_172
