@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 05:38 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 05:50 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -216,7 +216,12 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - In 2025, 89.0% of its wind and solar curtailment fell from 8 a.m. to 4 p.m.; 17.8% of its wind fell from 6 p.m. to 6 a.m.
   - Pacific standard time all year: in summer the window on the wall clock is an hour later. The card says so.
   - Every figure equals a count with the csv module alone. Landing branch `d022b8ee3`: 821 passed, none failed. Row C910-38.
-- **Main now holds rows C910-1 to C910-35** (chain 900's merge of 05:26 UTC). C910-36 to C910-38 wait.
+- **Main now holds rows C910-1 to C910-35** (chain 900's merge of 05:26 UTC). C910-36 to C910-39 wait.
+- **Which counties added the most batteries in a year** (05:45 UTC, `9ac66fd75`; the eighth thirty's ja05 had no answer).
+  - "Which Texas counties added the most battery MW in 2025?" Now: Hopkins County 604 MW, then Brazoria 478, of 5,816 MW added in Texas.
+  - "Added in 2025" means EIA-860M's October 2026 list, operating year 2025. A battery added and retired since is not counted; the card says so.
+  - Without a year, or with a span ("since 2023"), it is refused by name.
+  - Every figure equals a count with the csv module alone. Landing branch `e4d926471`: 825 passed, none failed. Row C910-39.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
   - **The branch: 9 of 22 as asked. 1 of its 10 answers dropped a condition** (the hours CAISO curtailed "while the grid was dirtier than 200 kg": it gave every hour). Now refused by name. It refused 6 of the 8 by name.
