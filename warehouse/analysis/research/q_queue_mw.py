@@ -72,7 +72,17 @@ def read_question(question):
     if then:
         raise NoData(f"the question says \"{then.group(1)}\"; the queue is read as its report stands on one day, and this answer does not compare "
                      "it with an earlier day")
-    status = "withdrawn" if " withdr" in q else "completed" if any(w in q for w in (" completed ", " operating ", " operational ", " in service ")) else "active"
+    # chain 910 (session 23058, the seventh thirty's ia04): "of the solar capacity that has left CAISO's queue, how much was built and how much
+    # was withdrawn" was given the withdrawn alone, and "how many solar projects in CAISO's queue were built" the active ones. "Built" and
+    # the like name the completed; both outcomes named together are refused by name: what left a queue is the queue outcomes answer's
+    built = any(w in q for w in (" completed ", " operating ", " operational ", " in service ", " built ", " came online ", " commercial operation "))
+    if " withdr" in q and built:
+        raise NoData("the question asks for both the completed and the withdrawn; this answer gives one status of a queue, and what became of the "
+                     "projects that left a queue (the share that reached operation and the share that withdrew) is asked as such")
+    if " active " in q and (" withdr" in q or built):
+        raise NoData(f"the question names two statuses of a queue (active and {'withdrawn' if ' withdr' in q else 'completed'}); this answer gives "
+                     "the projects and the MW of one status at a time")
+    status = "withdrawn" if " withdr" in q else "completed" if built else "active"
     if re.search(r"\b(19|20)\d\d\b", q):
         raise NoData("the queue is read as its report stands, not as of a year named")
     return grids[0], (fuels[0] if fuels else None), status

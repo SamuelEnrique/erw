@@ -1,0 +1,4 @@
+Q: What was the cleanest hour of the day on ERCOT's grid in July 2025?
+   pick: grid_co2_rate | ('matched', ['co2', 'per mwh', 'grid'])
+    grid_co2_rate | reproduced True
+    On an average day in July 2025 on ERCOT, the cleanest hour of the day began at 10:00 with 266.6 kg of CO2 per MWh and the dirtiest at 05:00 with 392.4 kg, 125.8 kg apart (Central standard time), over the 744 hours it holds (100.0% of the period's 744)

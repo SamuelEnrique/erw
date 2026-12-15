@@ -32,6 +32,21 @@ count below zero is given apart, so that the count over every hour with a price 
 counts by hour of the day, and only then. A level other than zero, "at or below zero", why prices were below zero, how far
 below, a load or a CO2 rate in those hours, and their hours of the day are refused by name; so is a count of hours asked
 with no price below zero, whose count of curtailment hours is the curtailment-hours answer's.
+
+Chain 910 (session 23053): the real-time price. Until now a question that asked for a real-time price was refused by name. When the
+question says real-time (real time, realtime, RTM, RT) the same comparison is made with CAISO's real-time price in place of the
+day-ahead price: the same curtailment hours, the same hubs rule (one hub named gives that hub alone, else the plain mean of SP15 and
+NP15), the same period rule and the same floor (PRICE_FLOOR). What the warehouse holds for CAISO's real-time market is
+iso_hub_prices_history, market caiso_rtm, variable lmp_rtm_15m_mean: the warehouse's own 15-minute means of CAISO's 5-minute real-time
+dispatch prices (OASIS PRC_INTVL_LMP; each the mean of exactly three 5-minute prices). It is not CAISO's fifteen-minute market price, and
+the card says so. An hour's real-time price is the plain mean of its four 15-minute values; an hour that does not hold all four at a hub
+it needs is not counted, its count is on the card, and nothing is filled. Only the history table is read for it (the day-ahead reading
+also reads iso_dam_hub_prices where the history lacks an hour). A load's dollars at the real-time price fall out of the same sums and are
+given, as the hub's energy price and not as a bill. The file gains two columns, and only then: price_market and
+hours_price_incomplete. Refused by name: a five-minute price (5 minute, five minute, RTD) and a 15-minute or fifteen-minute market price
+(the 15-minute values are means, not that market's price); a "spot" price, which names neither market; a question that asks for both the
+day-ahead and the real-time price (one market is read at a time, each over the hours that hold its own price); and a count of hours with a
+real-time price below zero (hours are counted by their price only at the day-ahead price).
 """
 
 import datetime as dt
@@ -44,11 +59,13 @@ import ci_caution as cc
 import q_caiso_curtailment_hours as hours_answer
 import q_flat_load_dollars_tons as flat_load
 import research_marginal
-from research_common import NoData, callout, do_file, fmt, table_line
+from research_common import NoData, callout, do_file, fmt, read_table, table_line
 
 NAME = "curtailment_hours_price_co2"
 TITLE = "THE HOURS CAISO CURTAILED WIND OR SOLAR: THEIR DAY-AHEAD PRICE AND CO2 RATE"
-ASKS = ("In the clock hours in which CAISO curtailed wind or solar, over a year named or the last twelve whole months: what was the day-ahead price and "
+TITLE_RT = "THE HOURS CAISO CURTAILED WIND OR SOLAR: THEIR REAL-TIME PRICE AND CO2 RATE"      # session 23053: the card's title when the price is real-time
+ASKS = ("In the clock hours in which CAISO curtailed wind or solar, over a year named or the last twelve whole months: what was the day-ahead price "
+        "(or the real-time price, when the question says real-time) and "
         "the grid's average CO2 rate against the other hours, what would a load of a stated MW have paid and carried in those hours against the same "
         "load in every hour, and at which hours of the day does the curtailment fall? Or: in how many of those hours compared was the day-ahead "
         "price below zero, and in how many of the hours below zero was CAISO curtailing?")
@@ -98,6 +115,18 @@ READS = {"iso_hub_prices_history": ["CAISO"], "iso_dam_hub_prices": ["CAISO"]}
 GRID = "CAISO"
 HUB_NAMED = {" sp15 ": ("TH_SP15_GEN-APND", "SP15"), " np15 ": ("TH_NP15_GEN-APND", "NP15")}      # one hub named for the price: that hub's price alone
 PRICE_FLOOR = 0.99      # the share of the period's hours that must hold a price at both hubs
+# chain 910 (session 23053): the real-time price. The history table's rows for CAISO's real-time market are the warehouse's 15-minute means
+# of CAISO's 5-minute dispatch prices (connectors/iso_prices.py: PRC_INTVL_LMP, three 5-minute prices to a quarter hour), not CAISO's
+# fifteen-minute market price. An hour is the plain mean of its four quarter hours and is counted only when it holds all four
+RT_MARKET, RT_VARIABLE = "caiso_rtm", "lmp_rtm_15m_mean"
+QUARTERS = ("00:00Z", "15:00Z", "30:00Z", "45:00Z")      # the four 15-minute values of a clock hour, by the end of their ts_utc
+RT_WORDS = re.compile(r" (real time|realtime|rtm|rt) ")
+DA_WORDS = re.compile(r" (day ahead|dayahead|dam) ")
+FIVE_MINUTE = re.compile(r" (5 minute|five minute|5 min|five min|rtd) ")
+FIFTEEN_MINUTE = re.compile(r" (15 minute|fifteen minute|15 min|fifteen min|fmm) ")
+RT_HELD = ("the warehouse holds CAISO's real-time price as 15-minute means of its 5-minute dispatch prices (iso_hub_prices_history, market "
+           "caiso_rtm, variable lmp_rtm_15m_mean)")
+RT_COLUMN = "caiso_rtm lmp_rtm_15m_mean: the plain mean of the hour's four 15-minute values"      # the file's price_market column
 RATE_FLOOR = flat_load.FLOOR      # 0.95: the flat-load answer's floor for the same rate series, used when the rate is under 99 percent
 CSV_NAME = "erw_2026_research_curtailment_hours_price_co2.csv"
 MONTHS = hours_answer.MONTHS
@@ -165,13 +194,34 @@ def read_question(question):
                      "is one figure for its whole system (the table holds one entity, caiso:ISO) and does not say where on the grid a curtailment "
                      "was, so this answer gives CAISO as a whole and no county, zone or node. Its price is the plain mean of SP15 and NP15, or one "
                      "of the two hubs when the question names one for the price")
-    rt = re.search(r" (real time|realtime|rtm|rt|spot|15 minute|five minute|5 minute) ", w)
-    if rt:
-        raise NoData(f"the question asks for {rt.group(1)} prices; this answer sets the curtailment hours beside CAISO's day-ahead hourly price and "
-                     "reads no real-time price")
+    # session 23053: the real-time price is read when the question says real-time (until then every such question was refused by name: "reads
+    # no real-time price"). What is held is the warehouse's 15-minute mean of CAISO's 5-minute dispatch prices, so a five-minute price, the
+    # fifteen-minute market's own price and a "spot" price, which names neither market, stay refused by name, each with what is held
+    five = FIVE_MINUTE.search(w)
+    if five:
+        raise NoData(f"the question asks for five-minute prices ({five.group(1)}); {RT_HELD}, not the five-minute values themselves, and this "
+                     "answer gives no five-minute figure. Asked for the real-time price, it gives the mean of those 15-minute values over each "
+                     "clock hour, in the curtailment hours beside the other hours")
+    fifteen = FIFTEEN_MINUTE.search(w)
+    if fifteen:
+        raise NoData(f"the question asks for a 15-minute price ({fifteen.group(1)}); CAISO's fifteen-minute market price is not held: {RT_HELD}, "
+                     "which are not that market's prices. Asked for the real-time price, this answer gives the mean of those values over each "
+                     "clock hour, in the curtailment hours beside the other hours")
+    if " spot " in w:
+        raise NoData("the question asks for spot prices, which names neither of CAISO's markets; this answer sets the curtailment hours beside "
+                     "CAISO's day-ahead hourly price, or beside its real-time price when the question says real-time")
+    rt = bool(RT_WORDS.search(w))
+    if rt and DA_WORDS.search(w):
+        raise NoData("the question asks for both the day-ahead and the real-time price; this answer reads one market's price at a time, each "
+                     "over the hours that hold that price, and does not set the two side by side: asked once for each market, it gives each "
+                     "price in the curtailment hours beside the other hours")
     # session 23038: a price below zero is counted (until then it was refused by name); what is asked beside it and not given is refused here
     below_zero = bool(BELOW_ZERO.search(w) or ZERO_DOLLARS.search(t))
     at_or = AT_OR_BELOW.search(w)
+    if rt and (below_zero or at_or):      # session 23053: the count by price is not built for the real-time price
+        raise NoData("the question asks for the hours with a real-time price below zero; this answer counts hours by their price only at the "
+                     "day-ahead price (the hours with a day-ahead price below zero, and how many of them were curtailment hours), and gives the "
+                     "mean real-time price of the curtailment hours beside the other hours")
     level = next((m.group(0) for m in PRICE_LEVEL.finditer(t) if not ZERO_DOLLARS.fullmatch(m.group(0))), None)
     gives = ("this answer counts the hours with a day-ahead price below zero, how many of them were curtailment hours, and the share of the "
              "curtailment hours that had a price below zero")
@@ -202,8 +252,9 @@ def read_question(question):
         raise NoData("the question asks for a count of hours and names no price below zero; the count of the hours with curtailment is the "
                      f"curtailment-hours answer's (\"{HOURS_EXAMPLE}\"), and this answer counts hours by their price only below zero (\"{BELOW_EXAMPLE}\"); "
                      "asked without a count, it gives the mean day-ahead price and the mean CO2 rate of the curtailment hours beside the other hours")
-    stat = re.search(r" (median|percentile|quartile) | (lowest|highest|minimum|maximum|cheapest|dearest) (?:day ahead |hourly |energy |average |mean )*"
-                     r"(?:price|rate|co2|carbon|cost) ", w)
+    # session 23053: the market's name may stand between the word and the price ("the highest real-time price"), now that it is read
+    stat = re.search(r" (median|percentile|quartile) | (lowest|highest|minimum|maximum|cheapest|dearest) (?:day ahead |real time |realtime |rtm |rt |"
+                     r"hourly |energy |average |mean )*(?:price|rate|co2|carbon|cost) ", w)
     if stat:
         raise NoData(f"the question asks for a {stat.group(1) or stat.group(2)} figure; this answer gives means over the curtailment hours and over the "
                      "other hours")
@@ -288,7 +339,8 @@ def read_question(question):
     # a question about the hours of the day that names neither a price nor CO2 is answered with the hours alone (the paragraph holds the rest)
     return {"fuels": fuels, "threshold": threshold, "period": ("year", years[0]) if years else ("last12", None), "mw": mw,
             "asked": asked or ([] if by_hour else ["price", "co2"]), "by_hour": by_hour, "marginal": marginal,
-            "hub": hubs[0] if hubs else None, "below_zero": below_zero}
+            "hub": hubs[0] if hubs else None, "below_zero": below_zero,
+            "market": "rt" if rt else "da"}      # session 23053: the price read, CAISO's real-time price when the question says real-time
 
 
 def _what(fuels):
@@ -371,6 +423,39 @@ def _prices(in_dir, a, b, rq):
     return d.set_index("ts_utc")["value"].astype(float).to_dict(), reads, counts
 
 
+def _rt_rows(node, in_dir, lo=None, hi=None, cols=("ts_utc", "value", "retrieved_at")):
+    """Session 23053. One hub's real-time rows of the history table (market caiso_rtm, variable lmp_rtm_15m_mean): one row a quarter hour,
+    its ts_utc the quarter hour's start. A row repeated for the same quarter hour is read once, the first as the table lists them."""
+    def keep(c):
+        k = (c["market"] == RT_MARKET) & (c["variable"] == RT_VARIABLE) & (c["node"] == node) & (c["value"] != "")
+        if lo is not None:
+            k = k & (c["ts_utc"] >= lo) & (c["ts_utc"] < hi)
+        return k
+    d = read_table(TABLES[1], in_dir, usecols=["variable", "ts_utc", "value", "market", "node", "retrieved_at"], keep=keep)
+    d = d[d["ts_utc"].str[14:].isin(QUARTERS)]
+    return d.drop_duplicates("ts_utc", keep="first")[list(cols)]
+
+
+def _rt_prices(in_dir, a, b, rq):
+    """Session 23053. ({hour: the real-time price}, the newest read of the rows by table, hub-quarter-hours by table, the hours of the span
+    that hold a 15-minute value at a hub read and are not counted). An hour's price at a hub is the plain mean of its four 15-minute values;
+    an hour that does not hold all four is not counted and nothing is filled. With no hub named, the plain mean of the hour at SP15 and at
+    NP15, an hour kept when both hubs hold all four; with one named, that hub alone."""
+    lo, hi = a.strftime("%Y-%m-%dT%H:%M:%SZ"), b.strftime("%Y-%m-%dT%H:%M:%SZ")
+    per_hub, read, n_rows, some = [], "", 0, set()
+    for _, node in _hubs(rq):
+        d = _rt_rows(node, in_dir, lo, hi)
+        if len(d):
+            read = max(read, d["retrieved_at"].max())
+        n_rows += len(d)
+        g = d["value"].astype(float).groupby(d["ts_utc"].str[:13] + ":00:00Z")
+        size = g.size()
+        some |= set(size.index)
+        per_hub.append(g.mean()[size == len(QUARTERS)])      # the hours that hold all four quarter hours at this hub
+    p = pd.concat(per_hub, axis=1).dropna().mean(axis=1)      # an hour every hub read holds whole
+    return p.to_dict(), {TABLES[1]: read}, {TABLES[1]: n_rows}, len(some - set(p.index))
+
+
 def _latest_end(in_dir, rq, memo):
     """The start of the month after the latest whole month (Pacific standard time) that the curtailment record, both hubs' prices and the rate
     all hold: the end of the last twelve whole months."""
@@ -380,19 +465,20 @@ def _latest_end(in_dir, rq, memo):
     except NoData:
         r, m = _ask_hours(in_dir, "", rq, memo)      # no whole month of that year: the latest whole year held
     ends = [pd.Timestamp(m["end"])]
-    newest = []
+    newest = []      # (the newest row's ts_utc, the minutes the row spans)
+    rt = rq.get("market") == "rt"      # session 23053: the real-time rows are a quarter hour each
     for market, node in _hubs(rq):
-        d = flat_load._hub_rows(GRID, market, node, in_dir, cols=("ts_utc",))
+        d = _rt_rows(node, in_dir, cols=("ts_utc",)) if rt else flat_load._hub_rows(GRID, market, node, in_dir, cols=("ts_utc",))
         if d.empty:
-            raise NoData(f"no day-ahead price is held for {node}")
-        newest.append(d["ts_utc"].max())
+            raise NoData(f"no {'real-time' if rt else 'day-ahead'} price is held for {node}")
+        newest.append((d["ts_utc"].max(), 15 if rt else 60))
     d = flat_load._rate_rows(GRID, in_dir)
     if d.empty:
         raise NoData(f"no hourly CO2 rate is held for CAISO ({flat_load.BA[GRID]})")
-    newest.append(d["ts_utc"].max())
-    for ts in newest:      # the newest hour held, on Pacific standard time: the month it closes, or the month before the one it is in
+    newest.append((d["ts_utc"].max(), 60))
+    for ts, minutes in newest:      # the newest hour held, on Pacific standard time: the month it closes, or the month before the one it is in
         pst = pd.Timestamp(ts).tz_localize(None) - pd.Timedelta(hours=8)
-        ends.append((pst + pd.Timedelta(hours=1)).to_period("M").to_timestamp())
+        ends.append((pst + pd.Timedelta(minutes=minutes)).to_period("M").to_timestamp())
     return min(ends).to_pydatetime()
 
 
@@ -402,6 +488,8 @@ def compute(in_dir=None, question=None):
     if rq["marginal"]:      # before any large table is read: the marginal table is on the machine with every month and local hour, or its
         research_marginal.profile(GRID, in_dir)      # one reader refuses, naming the table
     hub_words = f"the {rq['hub'][1]} hub ({rq['hub'][0]})" if rq["hub"] else "the plain mean of the SP15 and NP15 hubs"
+    rt = rq["market"] == "rt"      # session 23053: CAISO's real-time price in place of the day-ahead price, when the question says real-time
+    pw = "real-time" if rt else "day-ahead"
     memo = {}
     if rq["period"][0] == "year":
         y = rq["period"][1]
@@ -417,9 +505,17 @@ def compute(in_dir=None, question=None):
     thr = (cmeta or {}).get("thr")
     a, b = pd.Timestamp(start, tz="UTC") + pd.Timedelta(hours=8), pd.Timestamp(end, tz="UTC") + pd.Timedelta(hours=8)
     total = int((b - a) / pd.Timedelta(hours=1))
-    price, preads, pcounts = _prices(in_dir, a, b, rq)
+    incomplete = None      # session 23053: with the real-time price, the hours that hold some and not all of their four 15-minute values
+    if rt:
+        price, preads, pcounts, incomplete = _rt_prices(in_dir, a, b, rq)
+    else:
+        price, preads, pcounts = _prices(in_dir, a, b, rq)
     rate, cread = flat_load._rates(GRID, in_dir, a, b)
     rate = rate.to_dict()
+    if rt and len(price) < PRICE_FLOOR * total:
+        raise NoData(f"CAISO's real-time price at {'the ' + rq['hub'][1] + ' hub' if rq['hub'] else 'both SP15 and NP15'} is held with all four "
+                     f"15-minute values for {len(price):,} of the {total:,} hours of {label}, under 99 percent ({incomplete:,} more hours hold some "
+                     "of the four and are not counted); the period is not answered and no hour is filled")
     if len(price) < PRICE_FLOOR * total:
         raise NoData(f"CAISO's day-ahead price at {'the ' + rq['hub'][1] + ' hub' if rq['hub'] else 'both SP15 and NP15'} is held for {len(price):,} of "
                      f"the {total:,} hours of {label}, under 99 percent; the period is not answered and no hour is filled")
@@ -429,7 +525,7 @@ def compute(in_dir=None, question=None):
     floor_used = len(rate) < 0.99 * total
     joint = sorted(h for h in price if h in rate)
     if len(joint) < (RATE_FLOOR if floor_used else 0.99) * total:
-        raise NoData(f"a day-ahead price and a CO2 rate are held together in {len(joint):,} of the {total:,} hours of {label}, under "
+        raise NoData(f"a {pw} price and a CO2 rate are held together in {len(joint):,} of the {total:,} hours of {label}, under "
                      f"{'95' if floor_used else '99'} percent; the period is not answered and no hour is filled")
     counted = {r["hour_utc"]: float(r["mwh"]) for r in crows if int(r["counted"])}
     below = {r["hour_utc"]: float(r["mwh"]) for r in crows if not int(r["counted"])}      # curtailment at or under the threshold named
@@ -517,6 +613,8 @@ def compute(in_dir=None, question=None):
                     "price_table": "; ".join(ptables), "price_read": max(preads[t] for t in ptables), "rate_table": TABLES[3], "rate_read": cread})
         if marginal is not None:
             row.update({"marginal_table": research_marginal.TABLE, "marginal_read": mread})
+        if rt:      # session 23053: the price's market, and the hours of the period with some and not all of their four 15-minute values
+            row.update({"price_market": RT_COLUMN, "hours_price_incomplete": incomplete})
         rows.append(row)
     lines = [table_line(TABLES[0], in_dir)]
     for t in ptables:
@@ -525,11 +623,15 @@ def compute(in_dir=None, question=None):
     if marginal is not None:
         lines.append({**table_line(research_marginal.TABLE, in_dir), "read": mread[:10]})
     of = f"{thr['words']} of " if thr else ""
-    asks = (f"In the clock hours of {label} in which CAISO curtailed {of}{what}, against the other hours: how many hours, the mean day-ahead price "
-            f"({hub_words}) and the grid's average CO2 rate, on Pacific standard time, over the hours that hold all three. ({said})")
+    price_words = f"mean day-ahead price ({hub_words})"
+    if rt:      # session 23053
+        price_words = (f"mean real-time price ({hub_words}; each hour the plain mean of its four 15-minute values, which are the warehouse's "
+                       "means of CAISO's 5-minute dispatch prices)")
+    asks = (f"In the clock hours of {label} in which CAISO curtailed {of}{what}, against the other hours: how many hours, the {price_words} "
+            f"and the grid's average CO2 rate, on Pacific standard time, over the hours that hold all three. ({said})")
     if rq["mw"]:
-        asks += (f" And what a {fmt(rq['mw'], 0)} MW load taken only in those hours paid for day-ahead energy and the CO2 it carried, beside the same "
-                 "MW in every hour compared.")
+        asks += (f" And what a {fmt(rq['mw'], 0)} MW load taken only in those hours {'comes to at that real-time price' if rt else 'paid for day-ahead energy'} "
+                 "and the CO2 it carried, beside the same MW in every hour compared.")
     if rq["by_hour"]:
         asks += " Led by the hours of the day with the most curtailed MWh."
     if marginal is not None:
@@ -541,6 +643,7 @@ def compute(in_dir=None, question=None):
     return rows, {"tables": lines, "asks": asks, "what": what, "label": label, "said": said, "thr": thr, "asked": rq["asked"],
                   "by_hour": rq["by_hour"], "floor_used": floor_used, "basis": sorted({b_ for r in crows for b_ in str(r["basis"]).split("+")}),
                   "price_tables": ptables, "hub": rq["hub"], "hub_words": hub_words, "below_zero": rq["below_zero"],
+                  "market": rq["market"],      # session 23053: "rt" when the price is CAISO's real-time price, else "da"
                   "first": joint[0], "last": joint[-1]}      # session 23047: the first and last hour compared, for the caution on CAISO's rate
 
 
@@ -567,6 +670,9 @@ def numbers(rows):
          "curtailed_mwh_other_hours": round(total("curtailed_mwh_other_hours"), 6)}
     n["share_compared_pct"] = round(n["hours_compared"] / n["hours_period"] * 100, 6)
     n["share_curtailment_hours_pct"] = round(hc / (hc + ho) * 100, 6)
+    if "hours_price_incomplete" in r0:      # session 23053: the real-time price. hours_with_price counts the hours that hold all four 15-minute values
+        n["hours_price_incomplete"] = int(float(r0["hours_price_incomplete"]))      # some of the four and not all: not counted
+        n["hours_price_not_counted"] = n["hours_period"] - n["hours_with_price"]      # those, and the hours with no value at all
     pc, po, rc, ro = total("price_sum_curtailment"), total("price_sum_other"), total("rate_sum_curtailment"), total("rate_sum_other")
     n.update({"price_curtailment_usd_mwh": round(pc / hc, 4), "price_other_usd_mwh": round(po / ho, 4),
               "price_apart_usd_mwh": round(pc / hc - po / ho, 4), "price_all_usd_mwh": round((pc + po) / (hc + ho), 4),
@@ -658,6 +764,8 @@ def card(rows, meta, n):
     tops = " and ".join([", ".join(_clock(k) for k in top[:-1]), _clock(top[-1])]) if len(top) > 1 else _clock(top[0])
     hub = meta.get("hub")
     at_hub = f" at {hub[1]}" if hub else ""
+    rt = meta.get("market") == "rt"      # session 23053: the price is CAISO's real-time price, each hour the mean of its four 15-minute values
+    pw, pw_cap = ("real-time", "Real-time") if rt else ("day-ahead", "Day-ahead")
     below = bool(meta.get("below_zero")) and "price_below_zero_hours" in n      # session 23038: the hours by their price are what was asked
     if below:
         where = at_hub or ", the mean of SP15 and NP15,"
@@ -673,7 +781,7 @@ def card(rows, meta, n):
                f"time): {fmt(n['top_hours_share_pct'], 1)}% of the {fmt(n['curtailed_mwh_all'], 0)} MWh curtailed")
         if "top_hours_price_curtailment_usd_mwh" in n and (has_usd or has_t):
             sub += ("; in the curtailment hours at those hours of the day "
-                    + " and ".join(x for x in ((f"the day-ahead price{at_hub} averaged USD {fmt(n['top_hours_price_curtailment_usd_mwh'], 2)} per MWh"
+                    + " and ".join(x for x in ((f"the {pw} price{at_hub} averaged USD {fmt(n['top_hours_price_curtailment_usd_mwh'], 2)} per MWh"
                                                 if has_usd else ""),
                                                (f"the grid's average CO2 rate {'was ' if not has_usd else ''}{fmt(n['top_hours_rate_curtailment_kg_mwh'], 1)} kg per MWh"
                                                 if has_t else "")) if x))
@@ -682,14 +790,14 @@ def card(rows, meta, n):
             return " and ".join(x for x in ((_usd(n[key_usd]) if has_usd else ""),
                                             (f"{fmt(n[key_t], 0)} t of CO2" + (f" ({fmt(n[key_m], 0)} t at EPA AVERT's marginal rate)" if has_marginal else "")
                                              if has_t else "")) if x)
-        at = " and ".join(x for x in ((f"at day-ahead prices{at_hub}" if has_usd else ""), ("at the grid's average CO2 rate" if has_t else "")) if x)
+        at = " and ".join(x for x in ((f"at {pw} prices{at_hub}" if has_usd else ""), ("at the grid's average CO2 rate" if has_t else "")) if x)
         sub = (f"A {fmt(mw, 0)} MW load taken only in the hours CAISO curtailed {of}{what} in {label}, {at}: "
                f"{paid('load_curtailment_usd', 'load_curtailment_t', 'load_curtailment_t_marginal')}; the same {fmt(mw, 0)} MW in every hour compared: "
                + paid("load_all_usd", "load_all_t", "load_all_t_marginal"))
     else:
         parts = []
         if has_usd:
-            parts.append(f"the day-ahead price{at_hub} averaged USD {fmt(n['price_curtailment_usd_mwh'], 2)} per MWh, against USD "
+            parts.append(f"the {pw} price{at_hub} averaged USD {fmt(n['price_curtailment_usd_mwh'], 2)} per MWh, against USD "
                          f"{fmt(n['price_other_usd_mwh'], 2)} in the other hours")
         if has_t:
             parts.append(f"the grid's average CO2 rate {'was ' if not has_usd else ''}{fmt(n['rate_curtailment_kg_mwh'], 1)} kg per MWh, against "
@@ -703,15 +811,29 @@ def card(rows, meta, n):
                                                "each counted as MW x 5/60 MWh"),
                                       ("PT1H", "the hourly MWh by fuel of CAISO's Daily Renewable Report")) if b in basis) or "CAISO's curtailment rows"
     rule = thr["words"] if thr else "above zero"
+    hub_said = meta.get("hub_words") or "the plain mean of the SP15 and NP15 hubs"
+    beside = f"CAISO's day-ahead hourly price, {hub_said} (" + ", ".join(meta.get("price_tables") or TABLES[1:2]) + "; CAISO's rows only)"
+    formed = ""
+    held = f"a price at {'the hub' if hub else 'both hubs'} is held in {fmt(n['hours_with_price'], 0)}"
+    if rt:      # session 23053: what the real-time price is, how an hour is formed, and how many hours were counted of how many in the period
+        beside = (f"CAISO's real-time price for the hour, {hub_said} ({TABLES[1]}, market {RT_MARKET}, variable {RT_VARIABLE}; CAISO's rows only)")
+        formed = ("The real-time price is CAISO's 5-minute real-time dispatch price as the warehouse holds it, in 15-minute means (each the mean of "
+                  "three 5-minute prices): the means are the warehouse's own, and they are not CAISO's fifteen-minute market price. An hour's price "
+                  f"is the plain mean of its four 15-minute values; an hour that does not hold all four at {'the hub' if hub else 'each of the two hubs'} "
+                  "is not counted. ")
+        held = (f"a real-time price with all four 15-minute values at {'the hub' if hub else 'both hubs'} is held in {fmt(n['hours_with_price'], 0)} of "
+                f"the period's {fmt(n['hours_period'], 0)} hours")
+        if n["hours_price_not_counted"]:
+            held += (f" (hours not counted: {fmt(n['hours_price_not_counted'], 0)}, of which {fmt(n['hours_price_incomplete'], 0)} hold some of the "
+                     "15-minute values they need and not all; none is filled)")
     why = (f"CAISO's own curtailment record as the warehouse holds it (caiso_curtailment_intervals), {label} ({meta['said']}), read as the "
            f"curtailment-hours answer reads it: {src}, summed into clock hours of Pacific standard time (UTC-8 all year, no daylight saving shift). An "
            f"hour is a curtailment hour when its {what} curtailment is {rule}; every Pacific day of the period is held, and an hour with no row had none. "
-           f"Each hour is set beside CAISO's day-ahead hourly price, {meta.get('hub_words') or 'the plain mean of the SP15 and NP15 hubs'} ("
-           + ", ".join(meta.get("price_tables") or TABLES[1:2]) + "; CAISO's rows only), and the grid's average CO2 rate in the hour "
-           "(carbon_intensity_hourly, eia930:CISO, intensity_demand: EIA-930's CO2 of the electricity consumed over demand, kg per MWh). "
-           "Each mean is the plain mean over hours, what a load of the same MW in each of those hours meets. Only hours that "
+           f"Each hour is set beside {beside}, and the grid's average CO2 rate in the hour "
+           "(carbon_intensity_hourly, eia930:CISO, intensity_demand: EIA-930's CO2 of the electricity consumed over demand, kg per MWh). " + formed
+           + "Each mean is the plain mean over hours, what a load of the same MW in each of those hours meets. Only hours that "
            f"hold all three are compared: {fmt(n['hours_compared'], 0)} of the period's {fmt(n['hours_period'], 0)} hours "
-           f"({fmt(n['share_compared_pct'], 1)}%); a price at {'the hub' if hub else 'both hubs'} is held in {fmt(n['hours_with_price'], 0)} and a rate in "
+           f"({fmt(n['share_compared_pct'], 1)}%); {held} and a rate in "
            f"{fmt(n['hours_with_rate'], 0)}. ")
     if meta.get("floor_used"):
         why += ("The rate is held in under 99 percent of the period's hours, so the period is answered under the 95 percent floor the flat-load answer "
@@ -729,7 +851,7 @@ def card(rows, meta, n):
         sub += ". " + cc.SHORT
     if below:
         why += _below_words(n, what, of, hub)
-    why += (f"Day-ahead price: USD {fmt(n['price_curtailment_usd_mwh'], 2)} per MWh in the curtailment hours and USD {fmt(n['price_other_usd_mwh'], 2)} in "
+    why += (f"{pw_cap} price: USD {fmt(n['price_curtailment_usd_mwh'], 2)} per MWh in the curtailment hours and USD {fmt(n['price_other_usd_mwh'], 2)} in "
             f"the others, USD {fmt(abs(n['price_apart_usd_mwh']), 2)} apart (USD {fmt(n['price_all_usd_mwh'], 2)} over every hour compared). "
             f"CO2 at the grid's average rate in each hour (EIA-930, consumed): {fmt(n['rate_curtailment_kg_mwh'], 1)} kg per MWh in the curtailment hours "
             f"and {fmt(n['rate_other_kg_mwh'], 1)} in the others, {fmt(abs(n['rate_apart_kg_mwh']), 1)} apart ({fmt(n['rate_all_kg_mwh'], 1)} over every "
@@ -739,7 +861,7 @@ def card(rows, meta, n):
                 f"{fmt(n['marginal_other_kg_mwh'], 1)} in the others ({research_marginal.WORDS}). ")
     if mw:
         why += (f"A {fmt(mw, 0)} MW load taken only in the curtailment hours takes {fmt(n['load_curtailment_mwh'], 0)} MWh: {_usd(n['load_curtailment_usd'])} "
-                f"of day-ahead energy and {fmt(n['load_curtailment_t'], 0)} t of CO2 at the average rate"
+                f"of {'energy at that real-time price' if rt else 'day-ahead energy'} and {fmt(n['load_curtailment_t'], 0)} t of CO2 at the average rate"
                 + (f" ({fmt(n['load_curtailment_t_marginal'], 0)} t at the marginal rate)" if has_marginal else "")
                 + f". The same {fmt(mw, 0)} MW in every hour compared takes {fmt(n['load_all_mwh'], 0)} MWh: {_usd(n['load_all_usd'])} and "
                 f"{fmt(n['load_all_t'], 0)} t" + (f" ({fmt(n['load_all_t_marginal'], 0)} t at the marginal rate)" if has_marginal else "")
@@ -750,11 +872,16 @@ def card(rows, meta, n):
     if "top_hours_price_curtailment_usd_mwh" in n:
         why += (f"; the {fmt(n['top_hours_curtailment_hours'], 0)} curtailment hours compared at those hours of the day averaged USD "
                 f"{fmt(n['top_hours_price_curtailment_usd_mwh'], 2)} per MWh and {fmt(n['top_hours_rate_curtailment_kg_mwh'], 1)} kg per MWh")
+    price_is = (f"The price is day-ahead energy at {'the ' + hub[1] + ' hub' if hub else 'the mean of the two hubs'}, not a node's and not a delivered "
+                "price: no real-time price, and no "
+                "transmission, capacity, delivery or ancillary charge. ")
+    if rt:      # session 23053: energy only, and the hub's price, not a bill
+        price_is = (f"The price is real-time energy only, at {'the ' + hub[1] + ' hub' if hub else 'the mean of the two hubs'}, not a node's and not a "
+                    "delivered price: no day-ahead price, no fifteen-minute market price, and no transmission, capacity, delivery or ancillary charge. ")
+        # the main session took out a sentence on what CAISO's settlement charges a load (session 23053's builder flagged it: no table holds it)
     why += (". What this does not say: a load that runs in curtailment hours is not shown to use the energy that was curtailed. CAISO publishes one "
             "figure for its whole system, nothing says where on the grid a curtailment was, and these are the price and the rate of those hours and no "
-            f"more. The price is day-ahead energy at {'the ' + hub[1] + ' hub' if hub else 'the mean of the two hubs'}, not a node's and not a delivered "
-            "price: no real-time price, and no "
-            "transmission, capacity, delivery or ancillary charge. The rate is the grid's average in the hour, not the marginal plant's: the tons are "
+            f"more. {price_is}The rate is the grid's average in the hour, not the marginal plant's: the tons are "
             "what the grid's average MWh carried in those hours, not what adding a load would add. ")
     if below:
         why += ("Nor does it say that a curtailment set a price below zero, or a price below zero a curtailment: the two are counted in the same "
@@ -778,9 +905,9 @@ def card(rows, meta, n):
                    "values": [round((_num(r["curtailed_mwh"]) or 0.0) + (_num(r["curtailed_mwh_not_compared"]) or 0.0), 0) for r in ordered]}]
         y_label, dec = "MWh", 0
     elif has_usd or not has_t:
-        series = [{"name": "Day-ahead price, curtailment hours", "type": "bar", "unit": "USD/MWh",
+        series = [{"name": f"{pw_cap} price, curtailment hours", "type": "bar", "unit": "USD/MWh",
                    "values": [None if _num(r["price_mean_curtailment"]) is None else round(_num(r["price_mean_curtailment"]), 2) for r in ordered]},
-                  {"name": "Day-ahead price, other hours", "type": "bar", "unit": "USD/MWh",
+                  {"name": f"{pw_cap} price, other hours", "type": "bar", "unit": "USD/MWh",
                    "values": [None if _num(r["price_mean_other"]) is None else round(_num(r["price_mean_other"]), 2) for r in ordered]}]
         y_label, dec = "USD per MWh", 2
     else:
@@ -791,7 +918,7 @@ def card(rows, meta, n):
         y_label, dec = "kg CO2 per MWh", 1
     chart = {"kind": "bars_free", "x": x, "x_label": f"Hour of the day beginning, Pacific standard time (UTC-8), {label}", "series": series,
              "y_left_label": y_label, "decimals": dec}
-    outs = [callout(f"Day-ahead price, {hub[1] if hub else 'the mean of SP15 and NP15'}", "curtailment hours", f"USD {fmt(n['price_curtailment_usd_mwh'], 2)}", "other hours",
+    outs = [callout(f"{pw_cap} price, {hub[1] if hub else 'the mean of SP15 and NP15'}", "curtailment hours", f"USD {fmt(n['price_curtailment_usd_mwh'], 2)}", "other hours",
                     f"USD {fmt(n['price_other_usd_mwh'], 2)}", "per MWh"),
             callout("CO2 at the grid's average rate", "curtailment hours", f"{fmt(n['rate_curtailment_kg_mwh'], 1)} kg", "other hours",
                     f"{fmt(n['rate_other_kg_mwh'], 1)} kg", "per MWh"),
@@ -802,11 +929,11 @@ def card(rows, meta, n):
                 callout("Share of the hours with a price below zero", "curtailment hours", f"{fmt(n['price_below_zero_share_of_curtailment_hours_pct'], 1)}%",
                         "other hours", f"{fmt(n['price_below_zero_share_of_other_hours_pct'], 1)}%", ""), outs[2], outs[0]]
     if mw:
-        outs.append(callout(f"A {fmt(mw, 0)} MW load, day-ahead energy", "curtailment hours only", _usd(n["load_curtailment_usd"]), "every hour compared",
+        outs.append(callout(f"A {fmt(mw, 0)} MW load, {pw} energy", "curtailment hours only", _usd(n["load_curtailment_usd"]), "every hour compared",
                             _usd(n["load_all_usd"]), ""))
         outs.append(callout(f"A {fmt(mw, 0)} MW load, CO2 at the average rate", "curtailment hours only", f"{fmt(n['load_curtailment_t'], 0)} t",
                             "every hour compared", f"{fmt(n['load_all_t'], 0)} t", ""))
-    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart, "callouts": outs}
+    return {"title": TITLE_RT if rt else TITLE, "subtitle": sub, "why": why, "chart": chart, "callouts": outs}
 
 
 PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, curtailment_hours_price_co2). Python 3, pandas."""
@@ -891,6 +1018,9 @@ if "price_below_zero_hours" in d.columns:      # the hours by their day-ahead pr
     print("price_below_zero_curtailment_hours_with_price=%%d" %% (nbc + nbcn))
     if nb:
         print("curtailment_share_of_price_below_zero_pct=%%.6f" %% (nbc / nb * 100))
+if "hours_price_incomplete" in d.columns:      # the price is CAISO's real-time price (price_market): an hour is the mean of its four 15-minute values
+    print("hours_price_incomplete=%%d" %% d["hours_price_incomplete"].iloc[0])      # hours with some of the four and not all: not counted
+    print("hours_price_not_counted=%%d" %% (period - d["hours_with_price"].iloc[0]))      # those, and the hours with no value
 ''' % CSV_NAME
 
 
@@ -1002,6 +1132,14 @@ def stata(nhead):
          '    display "price_below_zero_curtailment_hours_not_compared=" nbcn',
          '    display "price_below_zero_hours_with_price=" nb + nbn',
          '    display "price_below_zero_curtailment_hours_with_price=" nbc + nbcn',
+         "}"],
+        "* the real-time price, when the file holds its columns (the question asked for the real-time price; price_market says how an hour is formed)",
+        "* the price sums above are then sums of the hours' real-time prices; an hour without all four 15-minute values is not counted",
+        "capture confirm variable hours_price_incomplete",
+        ["if _rc == 0 {",
+         "    destring hours_price_incomplete, replace force",
+         '    display "hours_price_incomplete=" hours_price_incomplete[1]',
+         '    display "hours_price_not_counted=" hours_in_period[1] - hours_with_price[1]',
          "}"],
     ])
 
