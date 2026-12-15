@@ -11,7 +11,7 @@ daily estimate against the resources' limits, not in this table, and is not read
 import os
 import re
 
-from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, table_line, pct_of
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, refuse_part_of_year, table_line, pct_of
 
 NAME = "curtailment_year"
 TITLE = "WIND AND SOLAR CURTAILED IN A YEAR"
@@ -29,6 +29,9 @@ AVOID = ("rise fastest", "fastest", "price", "forecast", "hour of", "which hour"
 # a count of days, or one day, is the days answer's (q_curtailment_days)
 AVOID = AVOID + ("how many days", "number of days", "count of days", "which day", "what day", "on how many", "days did", "days was", "days were",
                  "days saw", "days had", "days with", "days when", "days on which")
+# session 23068 (the eighth thirty's ja07): "how clean was the grid in those hours" asks for the CO2 rate in the curtailment hours, the
+# curtailment-hours answer's figure, and was given the year's curtailment
+AVOID = AVOID + (" how clean ", " how dirty ", " cleaner than ", " dirtier than ", " cleanest ", " dirtiest ", "in those hours", "in the hours")
 PLACES = {"caiso", "california", "spp", "southwest power pool"}
 COVERS = set()
 TAKES_QUESTION = True
@@ -40,6 +43,9 @@ CSV_NAME = "erw_2026_research_curtailment_year.csv"
 
 
 def read_question(question):
+    # chain 910 (session 23068, the eighth thirty's jd05): "the first quarter of 2025, against the first quarter of 2024" was given the
+    # two whole years; a part of a year is refused by name (a month named with its year is read)
+    refuse_part_of_year(question, "a whole calendar year, or one month named with its year")
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
     grids = [e for e, (_, words) in GRIDS.items() if any(w in q for w in words)]
     if len(grids) != 1:
