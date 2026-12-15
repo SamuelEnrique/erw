@@ -1,0 +1,6 @@
+iso:caiso 2023-12: battery_operating_mw 8109.8000 | 5 duration buckets sum to 8109.8000 | match
+iso:caiso 2024-12: battery_operating_mw 11746.3000 | 5 duration buckets sum to 11746.3000 | match
+iso:caiso 2025-12: battery_operating_mw 15777.3000 | 5 duration buckets sum to 15777.3000 | match
+months held for iso:caiso: 2015-01 to 2026-10
+us:total 2025-12: battery_operating_mw 43683.2000 | 5 duration buckets sum to 43683.2000 | match
+months held for us:total: 2015-01 to 2026-10

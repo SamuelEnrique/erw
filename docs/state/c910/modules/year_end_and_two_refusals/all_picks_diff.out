@@ -1,0 +1,17 @@
+25c25
+< sixty_c840.json:i10	battery_capacity	How much battery storage capacity was operating in the United States at the end of 2025?
+---
+> sixty_c840.json:i10	battery_fleet_years	How much battery storage capacity was operating in the United States at the end of 2025?
+204c204
+< thirty_e_c910.json:gb06	battery_capacity	How much battery storage was operating in Texas at the end of 2025, against California?
+---
+> thirty_e_c910.json:gb06	none (place)	How much battery storage was operating in Texas at the end of 2025, against California?
+306c306
+< thirty_h_c910.json:jd02	battery_states	Which states had the most battery storage MW operating at the end of 2025?
+---
+> thirty_h_c910.json:jd02	battery_fleet_years	Which states had the most battery storage MW operating at the end of 2025?
+337c337
+< thirty_i_c910.json:kd03	none (place)	How many MW of battery storage were operating in CAISO's balancing area at the end of 2024?
+---
+> thirty_i_c910.json:kd03	battery_fleet_years	How many MW of battery storage were operating in CAISO's balancing area at the end of 2024?
+questions read: 560
