@@ -86,11 +86,16 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 23:01 to 23:30: Part M films (`efcdf0caf`, `3ca7e39c8`, `7514b7b37`). `build_specs_m.py`, 53 checks equal; eight films pass `check_post_film --strict`. Mends found on the stills and sheets: four-line titles into the figure, notes on labels and on each other, empty space beside two gas bars. The gas bars became three (power plants, the city gate, homes, low to high); the city gate is weighted like homes' purchases ($5.87, not the plain $5.37; added to both routes, 211 figures, 0 differ; round Y11's mended line corrected). First-5: films 68 to 71, all four said what the chart measures; film 71's reader took homes' summer gas price for a trend, so the line gained July's 4% note. Route 1's notes were cleared of "data centers" as a kind of business (no table names them).
 - 23:25 to 23:31: records: `candidates.md` Part M (M1 and M2 filmed, M3 propane and M4 batteries for the trade), `film_checks.md`, `first5_m.md`, the review page (item 10 household prices against businesses' growth, item 13's second line, trade items 35 and 36, items renumbered, `bf4aed7f5`).
 - 23:35: tree-walking tests 937 pass, 32 skipped, 5 fail, the same five as before.
+- 23:36 to 23:39: origin/main 6afcad775 merged into the branch (`4ff01e796`, clean); tree-walking tests on the merge 937 pass, 32 skipped, 5 fail, the same five. Row C920-10 on this branch (`e14c731cd`); chain 900 told.
+- 23:40: Part N, twenty more questions (q221 to q240), committed before any table was opened for them (`ac6899bf7`).
+- 23:42 to 23:51: Part N answered by route 1, 19 of 20 (`fd7c8e0ec`); q239 (electricity per person by country) refused by name: no table holds any country's population. The coldest day of last winter (25 January 2026) has no EIA-930 rows for the Carolinas, so q227 compares the three days over the 12 regions complete on all of them, and says so.
+- 23:53: route 2 (`count_csv_n.py`): 127 figures recounted, 0 differ (`e2c36795c`).
+- 23:55: round Y12 registered before any reader (`8f1b210e8`): nine Part N candidates, controls word for word; nine readers launched.
 
 ## Where things are
 
-- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `questions_i.md`, `questions_j.md`, `questions_k.md`, `questions_l.md`, `questions_m.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`, `answersI.json`, `answersJ.json`, `answersK.json`, `answersL.json`).
-- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y11.md`, `answers/`).
+- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `questions_i.md`, `questions_j.md`, `questions_k.md`, `questions_l.md`, `questions_m.md`, `questions_n.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`, `answersI.json`, `answersJ.json`, `answersK.json`, `answersL.json`).
+- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y11.md`, `batch12.md` and `preregistered_y12.md`, `answers/`).
 - Scoring and the findings kept: `docs/state/c920/candidates.md`.
 - Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`, `build_specs_h.py`, `build_specs_i.py`, `build_specs_j.py`, `build_specs_k.py`, `build_specs_l.py`, `build_specs_m.py`.
 - Stills, films, frames: `docs/research/motion/posts/c920/`. Film checks: `docs/state/c920/posts/film_checks.md`.
@@ -98,5 +103,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Row C920-10 on this branch, chain 900 told.
-- Part N (q221 to q240): the questions before any table, both routes, round Y12 (`batch12.md`), films from 72, the records.
+- Score round Y12 (tally, faults checked against the tables, `round_y12.md`); films from 72 for the survivors.
+- Then `candidates.md` Part N, `film_checks.md`, `first5_n.md`, the review page, row C920-11, and Part O (q241 to q260).
