@@ -23,6 +23,9 @@ EXAMPLE = "Which year since 2021 saw the most wind curtailment in the Southwest 
 YEAR_WORDS = ("which year", "what year", "which of the years", "year with the most", "year with the least", "year of the most", "worst year",
               "record year", "peak year", "biggest year", "largest year", "highest year", "lowest year", "each year", "every year",
               "year by year", "by year", "per year", "each of the years", "each whole year")
+# session 23086 (the tenth thirty's la02, "Over the last five whole years, in which one did CAISO curtail the least wind?", given no
+# answer): "which one" of the years named asks for the year as "which year" does
+YEAR_WORDS = YEAR_WORDS + ("which one", "which of them", "which of those", "which of these")
 MATCH = [("curtail",), ("caiso", "california", "spp", "southwest power pool"), YEAR_WORDS]
 # a price, a battery or a CO2 rate is another answer's; an hour, a day or a month is the hours, days or yearly answer's; a change or a rise
 # between years is the yearly and the growth answers'

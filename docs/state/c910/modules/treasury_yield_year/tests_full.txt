@@ -1,0 +1,1 @@
+Full list not run: the harness stopped session 23082's at 07:23 UTC for low memory, and it is not started again unattended. 199 tests passed: the new 23088 and every test that walks the engine's list of answers (15806, 23014, 23018, 23024, 23030, 23037), with 152 and 408 (tests_neighbours.out).

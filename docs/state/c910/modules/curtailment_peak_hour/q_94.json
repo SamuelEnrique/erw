@@ -1,0 +1,10 @@
+[{"key": "ma02", "question": "On a typical day of 2024, when did CAISO's solar curtailment peak, and how many MWh fell in that hour across the year?"},
+ {"key": "w2", "question": "Which hour of the day saw the most solar curtailment in CAISO in 2024?"},
+ {"key": "w3", "question": "In 2024, at what time of day was California's solar curtailment largest, in MWh over the year?"},
+ {"key": "both_2025", "question": "Which hour of the day had the most wind and solar curtailment in CAISO in 2025?"},
+ {"key": "may_2024", "question": "Which hour of the day saw the most solar curtailment in CAISO in May 2024?"},
+ {"key": "r_spp", "question": "Which hour of the day saw the most wind curtailment in the Southwest Power Pool in 2024?"},
+ {"key": "r_price", "question": "Which hour of the day saw the most solar curtailment in CAISO in 2024, and what was the price then?"},
+ {"key": "r_least", "question": "Which hour of the day saw the least solar curtailment in CAISO in 2024?"},
+ {"key": "r_2030", "question": "Which hour of the day will see the most solar curtailment in CAISO in 2030?"},
+ {"key": "r_window", "question": "In 2024, how much of CAISO's solar curtailment fell between 10 a.m. and 2 p.m.?"}]

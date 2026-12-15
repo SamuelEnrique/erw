@@ -1,0 +1,7 @@
+# session 23082: lb04 and neighbours (a span of a spot price, its first year against its last)
+By what percent did Henry Hub gas prices rise or fall from 2023 to 2025?
+How much did WTI crude change between 2020 and 2024?
+What did Henry Hub average in each of the last five whole years, and what was the largest change from one year to the next?
+What was the Henry Hub spot price on 2025-01-17?
+How did Henry Hub's average price in 2025 compare with 2024?
+What was Brent's average price from 2021 to 2025?

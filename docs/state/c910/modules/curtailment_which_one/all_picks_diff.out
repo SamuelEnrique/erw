@@ -1,0 +1,5 @@
+342c342
+< thirty_j_c910.json:la02	none (none)	Over the last five whole years, in which one did CAISO curtail the least wind?
+---
+> thirty_j_c910.json:la02	curtailment_years	Over the last five whole years, in which one did CAISO curtail the least wind?
+questions read: 590

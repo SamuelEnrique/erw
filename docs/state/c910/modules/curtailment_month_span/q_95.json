@@ -1,0 +1,10 @@
+[{"key": "ma03", "question": "How much solar did CAISO curtail over March through May 2025, in MWh?"},
+ {"key": "w2", "question": "How many MWh of solar did CAISO curtail from March to May 2025?"},
+ {"key": "w3", "question": "What was CAISO's solar curtailment in March 2025 to May 2025, in MWh?"},
+ {"key": "winter", "question": "How much wind and solar did CAISO curtail from December 2024 to February 2025?"},
+ {"key": "spp", "question": "How much wind did the Southwest Power Pool curtail from June to August 2025?"},
+ {"key": "one_month", "question": "How much solar did CAISO curtail in May 2025?"},
+ {"key": "year", "question": "How much solar did CAISO curtail in 2025?"},
+ {"key": "r_future", "question": "How much solar did CAISO curtail from October 2026 to December 2026?"},
+ {"key": "r_long", "question": "How much solar did CAISO curtail from January 2024 to March 2025?"},
+ {"key": "r_quarter", "question": "How much solar did CAISO curtail in the first quarter of 2025?"}]

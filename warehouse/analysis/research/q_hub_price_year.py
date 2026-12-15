@@ -10,17 +10,21 @@ hours are held (the card then says which days lack hours; an hour not held is no
 weighted by load. Real-time prices are not read here.
 """
 
+import calendar
 import os
 import re
 
 import pandas as pd
 
-from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, table_line
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, read_table, summer_span, table_line
 
 NAME = "hub_price_year"
 TITLE = "A CAISO HUB'S DAY-AHEAD PRICE OVER A YEAR"
 ASKS = "What was the day-ahead price at CAISO's SP15, NP15 or ZP26 hub over a year: its highest and lowest hour, its hours below zero, and its mean?"
 MATCH = [("sp15", "np15", "zp26", "caiso"), ("price", "lmp"), ("day ahead", "hour", "negative", "below zero", "highest", "lowest", "average", "mean")]
+# chain 910 (session 23092): engine.words keeps a hyphen, so "day ahead" never met "day-ahead", and a question came here only through
+# another word of the group; a month asked ("the dearest month", "by month") is read too, and "day-ahead power" is its price
+MATCH = [MATCH[0], MATCH[1] + ("day-ahead power",), MATCH[2] + ("day-ahead", "dearest", "cheapest", " month")]
 AVOID = ("real time", "realtime", "premium", "spread", "batter", "earn", "revenue", "forecast", "carbon", "co2", "emission", "gas price", "retail",
          "bill", "residential", "commercial", "industrial", "peak demand", "load") + HOUR_OF_DAY + ("real-time",)      # chain 840 (BW31, BW33): real-time with its hyphen, and an hour of the day, are not its day-ahead year
 PLACES = {"caiso", "california"}
@@ -69,7 +73,40 @@ def summer_asked(question):
     return True
 
 
+# chain 910 (session 23092, the eleventh thirty's mb08, "Which month of 2025 had the lowest average day-ahead price at CAISO's SP15
+# hub?", given the year's hours below zero, highest and lowest hour and mean, and no month): the words that ask for a month of the year.
+# Asked, the first sentence names the month with the lowest and the month with the highest mean of its hours (the superlative asked
+# first), or with the most hours below zero when those are asked; a month is ranked only when 99 percent of its hours are held.
+# A month asked by its single highest or lowest hour is the year's card, which names the day of each
+BY_MONTH = re.compile(r" (?:each month|by month|every month|month by month|(?:which|what) months?|in which month|"
+                      r"(?:dearest|cheapest|costliest|priciest|highest|lowest|most expensive|least expensive|worst|best) months?) ")
+BY_HOUR = re.compile(r" (?:single|one|an|any) hour | hourly | hour s | spikes? | (?:highest|lowest|dearest|cheapest) hour ")
+LOW_WORDS = re.compile(r" (?:lowest|cheapest|least expensive|least|fewest|smallest|weakest|best) ")
+HIGH_WORDS = re.compile(r" (?:highest|dearest|costliest|priciest|most expensive|most|largest|strongest|worst) ")
+NEGATIVE_WORDS = re.compile(r" below zero | negative | under zero | less than zero ")
+
+
+def month_asked(question):
+    """{} when no month of the year is asked; else what is ranked (the mean, or the hours below zero) and which end leads."""
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    if not BY_MONTH.search(q) or BY_HOUR.search(q):
+        return {}
+    measure = "negative" if NEGATIVE_WORDS.search(q) else "mean"
+    low, high = bool(LOW_WORDS.search(q)), bool(HIGH_WORDS.search(q))
+    lead = "both" if low == high else ("min" if low else "max")
+    if measure == "negative" and lead == "both":
+        lead = "max"
+    return {"by_month": measure, "month_lead": lead}
+
+
 def compute(in_dir=None, question=None):
+    question = summer_span(question)      # session 23085: "June to August 2025" is the summer of 2025
+    rows, meta = _compute(in_dir, question)
+    meta.update(month_asked(question))      # session 23092
+    return rows, meta
+
+
+def _compute(in_dir=None, question=None):
     hub, named, year = read_question(question)
     summer = summer_asked(question)
     ent = HUBS[hub]
@@ -91,7 +128,8 @@ def compute(in_dir=None, question=None):
         if len(g) < 0.99 * len(season):
             raise NoData(f"the table holds {len(g):,} of the {len(season):,} hours of {SUMMER_WORDS} {year} at {hub.upper()}, under 99 percent")
         lacking = sorted({h.strftime("%d %B").lstrip("0") for h in season.difference(pd.DatetimeIndex(g["local"]))})
-        rows = [{"hub": hub.upper(), "entity": ent, "hour_utc": r["ts_utc"], "usd_per_mwh": float(r["value"]), "table": TABLES[0], "read": r["retrieved_at"]}
+        rows = [{"hub": hub.upper(), "entity": ent, "hour_utc": r["ts_utc"], "month_local": r["local"].strftime("%Y-%m"), "usd_per_mwh": float(r["value"]),
+                 "table": TABLES[0], "read": r["retrieved_at"]}
                 for _, r in g.sort_values("ts_utc").iterrows()]
         words = f"CAISO's {hub.upper()} hub" + ("" if named else " (the question names no hub: SP15, CAISO's southern hub, is read)")
         when = f"the summer of {year} ({SUMMER_WORDS})"
@@ -111,7 +149,8 @@ def compute(in_dir=None, question=None):
         year, kind = past[-1], "no year was named: the latest past year held"
     g = d[d["year"] == year]
     lacking = sorted({h.strftime("%d %B").lstrip("0") for h in need[year].difference(pd.DatetimeIndex(g["local"]))})
-    rows = [{"hub": hub.upper(), "entity": ent, "hour_utc": r["ts_utc"], "usd_per_mwh": float(r["value"]), "table": TABLES[0], "read": r["retrieved_at"]}
+    rows = [{"hub": hub.upper(), "entity": ent, "hour_utc": r["ts_utc"], "month_local": r["local"].strftime("%Y-%m"), "usd_per_mwh": float(r["value"]),
+             "table": TABLES[0], "read": r["retrieved_at"]}
             for _, r in g.sort_values("ts_utc").iterrows()]
     words = f"CAISO's {hub.upper()} hub" + ("" if named else " (the question names no hub: SP15, CAISO's southern hub, is read)")
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "hub": hub.upper(), "words": words, "year": year, "kind": kind,
@@ -123,13 +162,62 @@ def local_day(hour_utc):
     return (pd.Timestamp(hour_utc) + pd.Timedelta(hours=OFFSET)).strftime("%d %B %Y").lstrip("0")
 
 
+def months_held(rows):
+    """Session 23092: {month: (mean, hours held, hours in the month, hours below zero)}, months of local standard time (UTC-8)."""
+    by = {}
+    for r in rows:
+        m = r.get("month_local") or (pd.Timestamp(r["hour_utc"]) + pd.Timedelta(hours=OFFSET)).strftime("%Y-%m")
+        s, c, neg = by.get(m, (0.0, 0, 0))
+        by[m] = (s + r["usd_per_mwh"], c + 1, neg + (1 if r["usd_per_mwh"] < 0 else 0))
+    return {m: (s / c, c, calendar.monthrange(int(m[:4]), int(m[5:]))[1] * 24, neg) for m, (s, c, neg) in sorted(by.items())}
+
+
 def numbers(rows):
     v = [r["usd_per_mwh"] for r in rows]
     hi = max(rows, key=lambda r: r["usd_per_mwh"])
     lo = min(rows, key=lambda r: r["usd_per_mwh"])
-    return {"hours": len(v), "mean_usd": round(sum(v) / len(v), 4), "max_usd": hi["usd_per_mwh"], "max_hour_utc": hi["hour_utc"],
-            "min_usd": lo["usd_per_mwh"], "min_hour_utc": lo["hour_utc"], "negative_hours": sum(1 for x in v if x < 0),
-            "zero_or_below_hours": sum(1 for x in v if x <= 0)}
+    out = {"hours": len(v), "mean_usd": round(sum(v) / len(v), 4), "max_usd": hi["usd_per_mwh"], "max_hour_utc": hi["hour_utc"],
+           "min_usd": lo["usd_per_mwh"], "min_hour_utc": lo["hour_utc"], "negative_hours": sum(1 for x in v if x < 0),
+           "zero_or_below_hours": sum(1 for x in v if x <= 0)}
+    # session 23092: the months ranked (99 percent of their hours held), the lowest and highest mean, the most hours below zero; the
+    # earliest month wins a tie, and the count of months tied is kept for the card
+    ranked = {m: x for m, x in months_held(rows).items() if x[1] >= 0.99 * x[2]}
+    if ranked:
+        lo_m = min(ranked, key=lambda m: (round(ranked[m][0], 4), m))
+        hi_m = min(ranked, key=lambda m: (-round(ranked[m][0], 4), m))
+        neg_m = min(ranked, key=lambda m: (-ranked[m][3], m))
+        out.update({"months_ranked": len(ranked), "month_min": lo_m, "month_min_usd": round(ranked[lo_m][0], 4),
+                    "month_min_count": sum(1 for m in ranked if round(ranked[m][0], 4) == round(ranked[lo_m][0], 4)),
+                    "month_max": hi_m, "month_max_usd": round(ranked[hi_m][0], 4),
+                    "month_max_count": sum(1 for m in ranked if round(ranked[m][0], 4) == round(ranked[hi_m][0], 4)), "month_most_negative": neg_m,
+                    "month_most_negative_hours": ranked[neg_m][3],
+                    "month_most_negative_count": sum(1 for m in ranked if ranked[m][3] == ranked[neg_m][3])})
+    return out
+
+
+def month_words(m):
+    return pd.Timestamp(m + "-01").strftime("%B %Y")
+
+
+def month_sentence(meta, n, when):
+    """Session 23092: the card's first sentence when a month of the year is asked."""
+    if "months_ranked" not in n:
+        raise NoData(f"no month of {when} has 99 percent of its hours held at CAISO's {meta['hub']} hub, so no month is ranked")
+    left = [m for m, x in months_held(meta["_rows"]).items() if x[1] < 0.99 * x[2]]
+    out_ = (f"; not ranked, under 99 percent of their hours held: {', '.join(month_words(m) for m in left)}" if left else "")
+    if meta["by_month"] == "negative":
+        tie = (f" (the earliest of {n['month_most_negative_count']} months with that many)" if n["month_most_negative_count"] > 1 else "")
+        return (f"In {when}, the month with the most hours of a day-ahead price below zero at CAISO's {meta['hub']} hub was "
+                f"{month_words(n['month_most_negative'])}, {fmt(n['month_most_negative_hours'], 0)} hours{tie}, of {fmt(n['negative_hours'], 0)} in the "
+                f"{n['months_ranked']} months ranked{out_}")
+    lo = f"{month_words(n['month_min'])}, USD {fmt(n['month_min_usd'], 2)} per MWh"
+    hi = f"{month_words(n['month_max'])}, USD {fmt(n['month_max_usd'], 2)} per MWh"
+    lo += f" (the earliest of {n['month_min_count']} months at that mean)" if n["month_min_count"] > 1 else ""
+    hi += f" (the earliest of {n['month_max_count']} months at that mean)" if n["month_max_count"] > 1 else ""
+    pair = ((f"the month with the highest mean day-ahead price at CAISO's {meta['hub']} hub was {hi}; the lowest, {lo}") if meta["month_lead"] == "max"
+            else f"the month with the lowest mean day-ahead price at CAISO's {meta['hub']} hub was {lo}; the highest, {hi}")
+    return (f"In {when}, {pair} (the plain mean of each month's hours, {n['months_ranked']} months ranked; the year's mean USD "
+            f"{fmt(n['mean_usd'], 2)}){out_}")
 
 
 def card(rows, meta, n):
@@ -139,6 +227,8 @@ def card(rows, meta, n):
     sub = (f"In {when}, the day-ahead price at CAISO's {meta['hub']} hub was below zero in {fmt(n['negative_hours'], 0)} of {span}; its highest hour "
            f"was USD {fmt(n['max_usd'], 2)} per MWh, on {local_day(n['max_hour_utc'])}, its lowest USD {fmt(n['min_usd'], 2)}, and its mean "
            f"USD {fmt(n['mean_usd'], 2)}")
+    if meta.get("by_month"):      # session 23092: a month of the year asked is the first sentence; the year's figures follow it
+        sub = month_sentence(dict(meta, _rows=rows), n, when) + ". " + sub
     gap = "" if whole else (f" The table lacks {meta['hours_in_year'] - n['hours']} hours of {when}, on {', '.join(meta['lacking'][:8])}"
                             f"{' and other days' if len(meta['lacking']) > 8 else ''}; an hour not held is not filled.")
     why = (f"CAISO's day-ahead locational marginal price (OASIS PRC_LMP) at {meta['words']}, each hour of {when} in California's local standard "
@@ -153,6 +243,12 @@ def card(rows, meta, n):
     chart = {"kind": "bars_free", "x": ms, "x_label": f"Month of {when}, CAISO {meta['hub']}",
              "series": [{"name": "Hours with a day-ahead price below zero", "type": "bar", "unit": "hours", "values": [month[m] for m in ms]}],
              "y_left_label": "hours", "decimals": 0}
+    if meta.get("by_month") == "mean":      # session 23092: the months' means, when they are what was asked
+        held_ = months_held(rows)
+        chart = {"kind": "bars_free", "x": ms, "x_label": f"Month of {when}, CAISO {meta['hub']}",
+                 "series": [{"name": "Mean day-ahead price of the month's hours", "type": "bar", "unit": "USD per MWh",
+                             "values": [round(held_[m][0], 2) for m in ms]}],
+                 "y_left_label": "USD per MWh", "decimals": 2}
     return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
             "callouts": [callout(f"CAISO {meta['hub']}, day-ahead", f"summer {meta['year']}" if meta.get("summer") else meta["year"],
                                  f"{fmt(n['negative_hours'], 0)} hours below zero",
@@ -173,6 +269,18 @@ print("max_usd=%%.5f" %% v.max())
 print("min_usd=%%.5f" %% v.min())
 print("negative_hours=%%d" %% (v < 0).sum())
 ''' % CSV_NAME
+# session 23092: each month's mean and hours below zero, ranked when 99 percent of the month's hours are held (local standard time)
+PY = PY + '''import calendar
+g = d.groupby("month_local")["usd_per_mwh"].agg(["mean", "count", lambda x: (x < 0).sum()])
+g.columns = ["mean", "count", "neg"]
+need = pd.Series([calendar.monthrange(int(m[:4]), int(m[5:]))[1] * 24 for m in g.index], index=g.index)
+g = g[g["count"] >= 0.99 * need]
+if len(g):
+    print("months_ranked=%d" % len(g))
+    print("month_min_usd=%.4f" % g["mean"].min())
+    print("month_max_usd=%.4f" % g["mean"].max())
+    print("month_most_negative_hours=%d" % g["neg"].max())
+'''
 
 
 def stata(nhead):
@@ -188,6 +296,20 @@ def stata(nhead):
         'display "min_usd=" %12.5f r(min)',
         "count if usd_per_mwh < 0",
         'display "negative_hours=" r(N)',
+        "* session 23092: each month's mean and hours below zero, ranked when 99 percent of its hours are held",
+        "gen byte neg = usd_per_mwh < 0",
+        "bysort month_local: gen long nh = _N",
+        "bysort month_local: egen double mmean = mean(usd_per_mwh)",
+        "bysort month_local: egen long mneg = total(neg)",
+        "gen long need = daysinmonth(mdy(real(substr(month_local, 6, 2)), 1, real(substr(month_local, 1, 4)))) * 24",
+        "bysort month_local: keep if _n == 1",
+        "keep if nh >= 0.99 * need",
+        "summarize mmean",
+        'display "months_ranked=" r(N)',
+        'display "month_min_usd=" %12.4f r(min)',
+        'display "month_max_usd=" %12.4f r(max)',
+        "summarize mneg",
+        'display "month_most_negative_hours=" r(max)',
     ])
 
 
@@ -218,6 +340,9 @@ SIDES = ("sp15", "np15", "zp26")
 def SIDE_NUMBER(question, meta, n):      # noqa: N802
     q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
     y = meta.get("when") or meta["year"]      # session 23039: the summer of the year, when a summer was asked
+    if meta.get("by_month"):      # session 23092
+        raise NoData("the question asks for a month of each side; this answer names the month of one hub and one year at a time, and side by "
+                     "side sets one figure against the other")
     asked = [k for k, rx in (("negative_hours", r" below zero | negative | under zero | less than zero "), ("max_usd", r" (highest|maximum|max|dearest) "),
                              ("min_usd", r" (lowest|minimum|min|cheapest) "), ("mean_usd", r" (average|mean|averaged) ")) if re.search(rx, q)]
     if len(asked) > 1:

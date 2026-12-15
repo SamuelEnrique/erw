@@ -16,7 +16,7 @@ import re
 
 import pandas as pd
 
-from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, named_month, read_table, table_line
+from research_common import HOUR_OF_DAY, NoData, callout, do_file, fmt, named_month, read_table, summer_span, table_line
 
 NAME = "ercot_hub_price"
 TITLE = "AN ERCOT HUB'S DAY-AHEAD AND REAL-TIME PRICES"
@@ -76,9 +76,10 @@ def _not_read(question):
     if each:
         raise NoData(f"the question asks for \"{each.group(0)}\"; this answer gives one period's figures (a month or a year), not a figure for each "
                      "part of it")
-    rank = re.search(r"\b(second|third|fourth|fifth|\d+(?:st|nd|rd|th))[- ](?:highest|largest|dearest)\b|\btop (?:\d+|two|three|five|ten)\b", ql)
+    rank = re.search(r"\b(second|third|fourth|fifth|\d+(?:st|nd|rd|th))[- ](?:highest|largest|dearest|lowest|smallest|cheapest)\b|"
+                     r"\b(?:top|bottom) (?:\d+|two|three|five|ten)\b", ql)      # session 23087: the second-lowest as the second-highest
     if rank:
-        raise NoData(f"the question asks for \"{rank.group(0)}\"; this answer holds a period's highest price and its time, and no other rank")
+        raise NoData(f"the question asks for \"{rank.group(0)}\"; this answer holds a period's highest and lowest price and their times, and no other rank")
     if re.search(r"\b(how often|how many times)\b", ql) and threshold_of(question) is None and not re.search(
             r"below zero|negative|under zero|less than zero", ql):
         raise NoData("the question counts how often something happened to the price and names no level in USD per MWh; this answer counts the "
@@ -108,6 +109,7 @@ def summer_asked(question):
 
 
 def compute(in_dir=None, question=None):
+    question = summer_span(question)      # session 23085: "June to August 2025" is the summer of 2025
     _not_read(question)
     summer = summer_asked(question)
     hub, named, month, year, lead = read_question(question)
@@ -181,8 +183,12 @@ def compute(in_dir=None, question=None):
     # other reason ("on which day was it lowest") is not found by this answer, and is refused by name
     ql = (question or "").lower()
     highest = bool(re.search(r"\b(highest|maximum|max)\b", ql))
-    if re.search(r"\b(which|what) day\b", ql) and not highest:
-        raise NoData("the question asks for a day; this answer gives a period's mean prices and the time of its highest price, and finds no other day")
+    # session 23087 (the tenth thirty's la05, "the lowest single-hour day-ahead price at ERCOT's South hub in 2025, and when did it fall?"):
+    # the period's lowest price and its time are read as the highest are
+    lowest = bool(re.search(r"\b(lowest|minimum|min)\b", ql))
+    if re.search(r"\b(which|what) day\b", ql) and not (highest or lowest):
+        raise NoData("the question asks for a day; this answer gives a period's mean prices and the time of its highest and lowest price, and finds "
+                     "no other day")
     negative = bool(re.search(r"below zero|negative|under zero|less than zero", (question or "").lower()))
     above = threshold_of(question)
     if above is None and ABOVE_WORDS.search((question or "").lower()) and re.search(r"\b(hours?|intervals?|how often|how many times)\b", (question or "").lower()):
@@ -190,7 +196,7 @@ def compute(in_dir=None, question=None):
     for r in rows:
         r["threshold_usd"] = above
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "hub": hub, "words": words, "label": label, "kind": kind, "lead": lead, "is_month": is_month,
-                  "negative": negative, "above": above, "highest": highest,
+                  "negative": negative, "above": above, "highest": highest, "lowest": lowest,
                   "asks": f"What were the mean day-ahead and real-time prices at {words} over {label}, and the gap between them? ({kind})"}
 
 
@@ -201,10 +207,15 @@ def numbers(rows):
     mr = sum(x["usd_mwh"] for x in r_) / len(r_)
     hi = max(r_, key=lambda x: x["usd_mwh"])
     hd = max(d, key=lambda x: x["usd_mwh"])      # session 23020: the highest day-ahead hour, beside the highest real-time interval
+    lo, ld = min(r_, key=lambda x: x["usd_mwh"]), min(d, key=lambda x: x["usd_mwh"])      # session 23087: the lowest of each (a tie: the earliest)
     # chain 840 (window 2's row BW54, the same fault here): the means and their gap unrounded, each printed once
     return {"dam_hours": len(d), "rtm_intervals": len(r_), "dam_mean_usd": md, "rtm_mean_usd": mr,
             "gap_usd": md - mr, "rtm_max_usd": hi["usd_mwh"], "rtm_max_interval_utc": hi["interval_start_utc"],
             "dam_max_usd": hd["usd_mwh"], "dam_max_hour_utc": hd["interval_start_utc"],
+            "rtm_min_usd": lo["usd_mwh"], "rtm_min_interval_utc": lo["interval_start_utc"],
+            "dam_min_usd": ld["usd_mwh"], "dam_min_hour_utc": ld["interval_start_utc"],
+            # the hours and intervals at the lowest price: a card that names one says how many share it (North's day-ahead 2025: five at 0.00)
+            "rtm_min_count": sum(1 for x in r_ if x["usd_mwh"] == lo["usd_mwh"]), "dam_min_count": sum(1 for x in d if x["usd_mwh"] == ld["usd_mwh"]),
             "rtm_negative_intervals": sum(1 for x in r_ if x["usd_mwh"] < 0),
             # chain 840 (D2, window 2's row BW23): hours below zero said three ways, never as intervals added as fractions of an hour
             "rtm_hours_any_negative": len({x["interval_start_utc"][:13] for x in r_ if x["usd_mwh"] < 0}),
@@ -257,16 +268,27 @@ def card(rows, meta, n):
     if not meta.get("negative") and meta.get("above") is None:
         sub += (f", so day-ahead ran USD {fmt(abs(n['gap_usd']), 2)} {way} real-time" if n["gap_usd"] else ", level with each other")
     max_local = pd.Timestamp(n["rtm_max_interval_utc"]).tz_convert(TZ).strftime("%d %B %Y, %H:%M").lstrip("0")
-    if meta.get("highest") and not meta.get("negative") and meta.get("above") is None:      # session 23020 (n02): the highest price asked for
-        dam_local = pd.Timestamp(n["dam_max_hour_utc"]).tz_convert(TZ).strftime("%d %B %Y, %H:%M").lstrip("0")
-        rt = f"the highest real-time price at {w} was USD {fmt(n['rtm_max_usd'], 2)} per MWh, in the 15-minute interval beginning {max_local} Central"
-        da = f"the highest day-ahead price at {w} was USD {fmt(n['dam_max_usd'], 2)} per MWh, in the hour beginning {dam_local} Central"
-        first, second = (da, rt) if meta["lead"] == "dam" else (rt, da)
-        sub = f"In {lab}, {first}; {second.replace(' at ' + w, '', 1)}"
+
+    def local(ts):
+        return pd.Timestamp(ts).tz_convert(TZ).strftime("%d %B %Y, %H:%M").lstrip("0")
+    asked = [k for k in ("highest", "lowest") if meta.get(k)]      # session 23087: the lowest price asked for, as the highest is (23020)
+    if asked and not meta.get("negative") and meta.get("above") is None:      # session 23020 (n02): the highest price asked for
+        parts = []
+        for k in asked:
+            key = "max" if k == "highest" else "min"
+            rt_n, da_n = (n["rtm_min_count"], n["dam_min_count"]) if key == "min" else (1, 1)
+            rt = (f"the {k} real-time price at {w} was USD {fmt(n[f'rtm_{key}_usd'], 2)} per MWh, in the 15-minute interval beginning "
+                  f"{local(n[f'rtm_{key}_interval_utc'])} Central" + (f" (the earliest of {fmt(rt_n, 0)} intervals at that price)" if rt_n > 1 else ""))
+            da = (f"the {k} day-ahead price at {w} was USD {fmt(n[f'dam_{key}_usd'], 2)} per MWh, in the hour beginning {local(n[f'dam_{key}_hour_utc'])} Central"
+                  + (f" (the earliest of {fmt(da_n, 0)} hours at that price)" if da_n > 1 else ""))
+            parts += [da, rt] if meta["lead"] == "dam" else [rt, da]
+        sub = f"In {lab}, " + "; ".join([parts[0]] + [p.replace(" at " + w, "", 1) for p in parts[1:]])
+    low = (f" The lowest real-time interval was USD {fmt(n['rtm_min_usd'], 2)}, beginning {local(n['rtm_min_interval_utc'])} Central; a tie goes to the earliest."
+           if meta.get("lowest") else "")
     why = (f"ERCOT's settlement point prices at the hub ({meta['hub']}), as the warehouse holds them: the plain mean of the {fmt(n['dam_hours'], 0)} day-ahead "
            f"hours and of the {fmt(n['rtm_intervals'], 0)} real-time 15-minute intervals of {lab} in Central prevailing time ({meta['kind']}); not weighted "
            f"by load. The highest real-time interval was USD {fmt(n['rtm_max_usd'], 2)}, beginning {max_local} Central; "
-           f"{fmt(n['rtm_negative_intervals'], 0)} intervals were below zero.")
+           f"{fmt(n['rtm_negative_intervals'], 0)} intervals were below zero.{low}")
     by = {}
     for r in rows:
         k = pd.Timestamp(r["interval_start_utc"]).tz_convert(TZ).strftime("%Y-%m-%d" if meta["is_month"] else "%Y-%m")
@@ -297,6 +319,10 @@ print("rtm_mean_usd=%%.3f" %% rt.mean())
 print("gap_usd=%%.3f" %% (da.mean() - rt.mean()))
 print("rtm_max_usd=%%.3f" %% rt.max())
 print("dam_max_usd=%%.3f" %% da.max())
+print("rtm_min_usd=%%.3f" %% rt.min())
+print("dam_min_usd=%%.3f" %% da.min())
+print("rtm_min_count=%%d" %% (rt == rt.min()).sum())
+print("dam_min_count=%%d" %% (da == da.min()).sum())
 print("rtm_negative_intervals=%%d" %% (rt < 0).sum())
 r = d[d["market"] == "real-time"].assign(h=lambda x: x["interval_start_utc"].str[:13])
 print("rtm_hours_any_negative=%%d" %% r.loc[r["usd_mwh"] < 0, "h"].nunique())
@@ -320,9 +346,11 @@ def stata(nhead):
         'summarize usd_mwh if market == "day-ahead"',
         "scalar da = r(mean)",
         'display "dam_mean_usd=" %12.3f da',
+        'display "dam_min_usd=" %12.3f r(min)',
         'summarize usd_mwh if market == "real-time"',
         'display "rtm_mean_usd=" %12.3f r(mean)',
         'display "rtm_max_usd=" %12.3f r(max)',
+        'display "rtm_min_usd=" %12.3f r(min)',
         'display "gap_usd=" %12.3f round(da, 0.001) - round(r(mean), 0.001)',
     ])
 
@@ -334,6 +362,8 @@ SOURCE_PATH = os.path.abspath(__file__)
 AVOID = tuple(globals().get("AVOID", ())) + ("median", "percentile", "quartile")
 # chain 910 (session 23020): the highest price and its day are read (compute, card); the lowest, a peak and a spike stay not taken
 AVOID = tuple(a for a in AVOID if a not in ("highest", "maximum", "which day", "what day"))
+# chain 910 (session 23087, la05): the lowest price and its time are read now too; a peak and a spike stay not taken
+AVOID = tuple(a for a in AVOID if a not in ("lowest", "minimum"))
 
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
@@ -361,6 +391,9 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
     if meta.get("highest"):      # session 23020: the highest price of the period, the day-ahead hour when day-ahead alone is named
         return (("dam_max_usd", f"Highest hourly day-ahead price of {lab}", "USD {} per MWh", 2) if dam else
                 ("rtm_max_usd", f"Highest 15-minute real-time price of {lab}", "USD {} per MWh", 2))
+    if meta.get("lowest"):      # session 23087: the lowest, as the highest
+        return (("dam_min_usd", f"Lowest hourly day-ahead price of {lab}", "USD {} per MWh", 2) if dam else
+                ("rtm_min_usd", f"Lowest 15-minute real-time price of {lab}", "USD {} per MWh", 2))
     if meta["lead"] == "both":
         raise NoData("the question does not say which figure to set side by side: the day-ahead mean, the real-time mean or the gap between them")
     return {"dam": ("dam_mean_usd", f"Mean day-ahead price over {lab}", "USD {} per MWh", 2),

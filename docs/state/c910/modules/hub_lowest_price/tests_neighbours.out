@@ -1,0 +1,27 @@
+=========================== short test summary info ===========================
+SKIPPED [1] tests\test_session114.py:152: ercot_hub_prices_daily is not on this machine
+SKIPPED [1] tests\test_session114.py:147: ercot_hub_prices_daily is not on this machine
+SKIPPED [1] tests\test_session114.py:129: ercot_hub_prices_daily is not on this machine
+SKIPPED [1] tests\test_session114.py:245: energy_deals is not on this machine
+SKIPPED [1] tests\test_session121.py:126: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:118: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:101: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:97: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:135: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:141: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:155: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:163: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:169: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:146: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:188: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:176: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:192: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:200: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:207: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:231: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:213: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:220: storage_buildout_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:248: ba_supply_monthly is not on this machine
+SKIPPED [1] tests\test_session121.py:391: the site's packages are not installed on this machine (npm ci)
+SKIPPED [1] tests\test_session181.py:638: event_window_daily is not on this machine
+486 passed, 25 skipped in 143.51s (0:02:23)
