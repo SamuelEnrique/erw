@@ -1,0 +1,24 @@
+Q: For battery projects that came online in ERCOT in 2024, how many months did they spend in the queue, at the median?
+   pick: interconnection_time | ('matched', ['interconnect', 'how long'])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: How many years did solar projects in CAISO spend waiting in the interconnection queue before operating in 2023?
+   pick: None | ('period', ['How many projects, and how many MW, are active (or withdrawn, or completed) in the interconnection queue of ERCOT, CAISO, the Southwest Power Pool, or the non-ISO West or Southeast, all fuels or one?', '2023'])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: How much time did wind projects in the Southwest Power Pool spend in the queue, at the median?
+   pick: interconnection_time | ('matched', ['interconnect', 'how long'])
+    interconnection_time | reproduced True
+    The 40 wind projects that reached commercial operation in 2021 to 2025 in the Southwest Power Pool took a median 79.2 months (6.6 years) from interconnection request to operation; half took between 59.8 and 96.5 months
+Q: How much did developers spend on interconnection in ERCOT?
+   pick: None | ('none', [])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: How long did battery projects in ERCOT take to connect in 2024?
+   pick: interconnection_time | ('matched', ['interconnect', 'how long'])
+    research_refusal | reproduced None
+    Not answered from the warehouse
+Q: What did US businesses spend on data center construction last year?
+   pick: datacenter_construction_growth | ('matched', ['data center', 'construction'])
+    datacenter_construction_growth | reproduced True
+    US private spending on data center construction was USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before

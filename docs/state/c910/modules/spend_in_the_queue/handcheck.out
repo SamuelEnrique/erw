@@ -1,0 +1,4 @@
+columns ['entity_id', 'entity_type', 'name', 'geo', 'lat', 'lon', 'capacity_mw', 'status', 'status_date', 'operator', 'source', 'source_url', 'retrieved_at', 'vintage']
+rows 3098
+ERCOT Battery by year of operation [(('ERCOT', 'Battery', '2013'), 1), (('ERCOT', 'Battery', '2017'), 1), (('ERCOT', 'Battery', '2025'), 37)]
+SPP Wind 2021-2025 40 median 79.25

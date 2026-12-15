@@ -66,7 +66,9 @@ MODULES = [m for m in ("q_premium_batteries", "q_battery_half_revenue", "q_curta
                                    # session 23063 (the seventh thirty's ib01 and ib02): a modeled battery's revenue in one calendar year
                                    "q_battery_year_revenue",
                                    # session 23065 (the seventh thirty's ic03): a load in a daily window against the same load in every hour
-                                   "q_window_against_flat", "q_curtailment_window", "q_demand_growth")
+                                   "q_window_against_flat", "q_curtailment_window", "q_demand_growth",
+                                   # session 23078 (the ninth thirty's ka08): the year of a span with the most curtailment
+                                   "q_curtailment_years")
            if os.path.exists(os.path.join(HERE, m + ".py"))]
 import engine_places as ep  # noqa: E402
 # grids whose prices or queues the ERW holds only under a license it does not have (license_status: NYISO, ISO-NE, MISO),
@@ -98,6 +100,11 @@ CONDITION = re.compile(r"\b(excluding|exclusive of|except|other than|apart from|
                        r"on peak|on-peak|off peak|off-peak|peak hours|inflation|real terms|constant dollars|per customer|per household|"
                        r"per capita|average (?:residential |commercial |industrial )?customer|(?:larger|bigger|greater|smaller) than|"
                        r"at least \d[\d,]*|\d[\d,]* (?:mw|megawatts?) or (?:more|larger)|because of|due to|caused by|refuel\w*)\b")
+
+
+# chain 910 (session 23076): "spend" (or "spent", "spending") followed within three words by a queue or a unit of time is time spent
+SPEND_TIME = re.compile(r" (?:spend|spends|spent|spending)(?= (?:[a-z0-9]+ ){0,3}?(?:in (?:the |an? |its |their )?(?:interconnection )?queues?|"
+                        r"waiting|months?|years?|weeks?|days?) )")
 
 
 def pick(question):
@@ -157,7 +164,10 @@ def pick(question):
                    - set(best.PLACES))
     if named:
         return None, ("place", [best.ASKS, ", ".join(named)])
-    asked = sorted({m for m in ep.MEASURES if f" {m}" in w} - set(best.COVERS))
+    # chain 910 (session 23076, the ninth thirty's ka01): "how many months did they spend in the queue" spends time, not money; "how
+    # much did they spend" with no time named is still money
+    wm = w if (" how much " in w and " how much time " not in w) else SPEND_TIME.sub(" ", w)
+    asked = sorted({m for m in ep.MEASURES if f" {m}" in wm} - set(best.COVERS))
     if asked:
         return None, ("measure", [best.ASKS, ", ".join(asked)])
     # chain 840 (the sixty questions, i02, i08, s09): a written answer covers its own span ("this year", "the latest

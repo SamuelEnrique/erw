@@ -1,0 +1,20 @@
+Q: Which year since 2021 saw the most wind curtailment in the Southwest Power Pool?
+    Of the whole years 2021 to 2025, the Southwest Power Pool curtailed the most wind in 2024: 15,568,332 MWh; the least in 2021, 6,353,740 MWh
+    why: The ERW's monthly curtailment table, built from the Southwest Power Pool's own daily records by the curtailment method (iso_curtailment_monthly): each year is the sum of its twelve months, and a year is read only when every one of its months is held, so nothing is scaled or filled. The span is since 2021: 2021 to the latest whole year held, 2025; the year in progress is not read. By year, MWh: 202
+Q: In which year did CAISO curtail the most solar, over the last five years?
+    Of the whole years 2021 to 2025, CAISO curtailed the most solar in 2025: 3,482,323 MWh; the least in 2021, 1,426,326 MWh
+    why: The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method (iso_curtailment_monthly): each year is the sum of its twelve months, and a year is read only when every one of its months is held, so nothing is scaled or filled. The span is the last 5 whole years, 2021 to 2025; the year in progress is not read. By year, MWh: 2021 1,426,326; 2022 2,320,258; 2023 2
+Q: How much wind did the Southwest Power Pool curtail each year from 2021 to 2025?
+    In each whole year from 2021 to 2025, the Southwest Power Pool curtailed wind: 2021 6,353,740 MWh; 2022 11,235,614 MWh; 2023 11,423,441 MWh; 2024 15,568,332 MWh; 2025 13,389,378 MWh. The most was in 2024, the least in 2021
+    why: The ERW's monthly curtailment table, built from the Southwest Power Pool's own daily records by the curtailment method (iso_curtailment_monthly): each year is the sum of its twelve months, and a year is read only when every one of its months is held, so nothing is scaled or filled. The span is 2021 to 2025, the years named; the year in progress is not read. The Southwest Power Pool's curtailment h
+Q: Which year since 2020 had the least solar curtailment in CAISO?
+    Of the whole years 2020 to 2025, CAISO curtailed the least solar in 2021: 1,426,326 MWh; the most in 2025, 3,482,323 MWh
+    why: The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method (iso_curtailment_monthly): each year is the sum of its twelve months, and a year is read only when every one of its months is held, so nothing is scaled or filled. The span is since 2020: 2020 to the latest whole year held, 2025; the year in progress is not read. By year, MWh: 2020 1,497,220; 2021 1
+Q: Which year saw the most wind curtailment in the Southwest Power Pool?
+    Of the whole years 2019 to 2025, the Southwest Power Pool curtailed the most wind in 2024: 15,568,332 MWh; the least in 2019, 1,189,172 MWh
+    why: The ERW's monthly curtailment table, built from the Southwest Power Pool's own daily records by the curtailment method (iso_curtailment_monthly): each year is the sum of its twelve months, and a year is read only when every one of its months is held, so nothing is scaled or filled. The span is no span was named: the whole years held without a break, 2019 to 2025; the year in progress is not read. 
+Q: Which year since 2016 saw the most wind curtailment in the Southwest Power Pool?
+    REFUSED: the Southwest Power Pool's wind curtailment is not held for every month of 2018 (11 of 12 months); a year is read only when every one of its months is held, and no month is filled
+Q: Which year since 2021 saw the most wind and solar curtailment in CAISO?
+    Of the whole years 2021 to 2025, CAISO curtailed the most wind and solar in 2025: 3,765,628 MWh; the least in 2021, 1,504,803 MWh
+    why: The ERW's monthly curtailment table, built from CAISO's own daily records by the curtailment method (iso_curtailment_monthly): each year is the sum of its twelve months, and a year is read only when every one of its months is held, so nothing is scaled or filled. The span is since 2021: 2021 to the latest whole year held, 2025; the year in progress is not read. By year, MWh: 2021 1,504,803; 2022 2

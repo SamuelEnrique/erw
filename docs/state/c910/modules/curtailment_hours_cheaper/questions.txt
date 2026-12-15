@@ -1,0 +1,7 @@
+# session 23077: kc05 and neighbours (cheaper, dearer)
+How much cheaper was CAISO's day-ahead power in the hours it curtailed solar in 2025 than in the other hours?
+Was power more expensive in CAISO when it curtailed wind in 2024, compared with the other hours?
+In the hours CAISO curtailed wind or solar in 2025, what was the day-ahead price at SP15?
+In the hours CAISO curtailed solar or wind in 2025, what was the day-ahead price and the grid's CO2 rate, against the other hours?
+How much cheaper was ERCOT's power in the hours it curtailed solar in 2025?
+Is solar power cheaper in CAISO than in ERCOT?

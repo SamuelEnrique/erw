@@ -1,0 +1,12 @@
+Q: How much cheaper was CAISO's day-ahead power in the hours it curtailed solar in 2025 than in the other hours?
+   curtailment_hours_price_co2 | In the 4,015 hours of 2025 in which CAISO curtailed solar (Pacific standard time), the day-ahead price averaged USD 24.46 per MWh, against USD 44.64 in the other hours: USD 20.18 per MWh cheaper in the curtailment hours
+Q: Was power more expensive in CAISO when it curtailed wind in 2024, compared with the other hours?
+   curtailment_hours_price_co2 | In the 2,174 hours of 2024 in which CAISO curtailed wind (Pacific standard time), the day-ahead price averaged USD 20.33 per MWh, against USD 42.41 in the other hours: USD 22.08 per MWh cheaper in the curtailment hours
+Q: In the hours CAISO curtailed wind or solar in 2025, what was the day-ahead price at SP15?
+   curtailment_hours_price_co2 | In the 4,799 hours of 2025 in which CAISO curtailed wind or solar (Pacific standard time), the day-ahead price at SP15 averaged USD 22.61 per MWh, against USD 44.30 in the other hours
+Q: In the hours CAISO curtailed solar or wind in 2025, what was the day-ahead price and the grid's CO2 rate, against the other hours?
+   curtailment_hours_price_co2 | In the hours of 2025 in which CAISO curtailed wind or solar (Pacific standard time), the day-ahead price averaged USD 27.47 per MWh, against USD 45.01 in the other hours, and the grid's average CO2 rate 171.6 kg per MWh, against 213.0. CAISO's CO2 rate carries a caution, given below
+Q: How much cheaper was ERCOT's power in the hours it curtailed solar in 2025?
+   research_refusal | The warehouse holds no table that answers this question as it is asked. Not held: the question names ERCOT, and no curtailment table is held for it (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO by hour (caiso_curtailment_intervals) and for the Southwest Power Pool by day, by balancing authority area (spp_curtailment_daily); this answer reads CAISO's hours.
+Q: Is solar power cheaper in CAISO than in ERCOT?
+   research_refusal | The warehouse holds no table that answers this question as it is asked.
