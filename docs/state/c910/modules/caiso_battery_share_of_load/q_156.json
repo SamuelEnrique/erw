@@ -1,0 +1,4 @@
+[{"key": "pd01", "question": "In the summer of 2025, what share of CAISO's load did batteries supply in the hour beginning 7 p.m., on average?"},
+ {"key": "year", "question": "In 2024, what share of CAISO's load did its batteries supply at 8 p.m., on average?"},
+ {"key": "base", "question": "What was the most MW CAISO's batteries discharged at one time in 2025, and on what day?"},
+ {"key": "window", "question": "In the summer of 2025, what share of CAISO's load did batteries supply between 6 p.m. and 9 p.m.?"}]
