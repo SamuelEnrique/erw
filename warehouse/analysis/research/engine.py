@@ -174,13 +174,15 @@ def pick(question):
     # week", "the last year"); a question that names a year, a month or a day asks for another, and goes to the general
     # path. A module may also name words its figure needs (NEEDS): "what did a battery earn" is not "which hours earn half"
     years = getattr(best, "YEARS", set())      # the years a module's own span is (the nuclear year: this year)
-    period = [m.group(0) for m in PERIOD.finditer(question) if m.group(0) not in years
+    # session 23085: for an answer that reads a summer, "June to August 2025" is the summer of 2025 (research_common.summer_span)
+    qp = common.summer_span(question) if hasattr(best, "summer_asked") else question
+    period = [m.group(0) for m in PERIOD.finditer(qp) if m.group(0) not in years
               and not (getattr(best, "ANY_YEAR", False) and re.fullmatch(r"(19|20)\d{2}", m.group(0)))      # chain 840 (D2): a module that reads the year
               and not (getattr(best, "ANY_MONTH", False) and (re.fullmatch(r"[a-z]+", m.group(0).lower())
                                                                or re.fullmatch(r"may (19|20)\d\d", m.group(0).lower())      # chain 840 (BW33): May with its year
-                                                               or m.group(0) in MONTH_YEARS(question)))      # or a named month and its year (a year alone is not)
+                                                               or m.group(0) in MONTH_YEARS(qp)))      # or a named month and its year (a year alone is not)
               and not (getattr(best, "ANY_DAY", False) and re.fullmatch(r"\d{1,2}(st|nd|rd|th)? (of )?[a-z]{3}", m.group(0).lower()))      # or a named day
-              and not (getattr(best, "ANY_DAY", False) and m.group(0) in ISO_YEARS(question))]      # chain 840 (BW71): or a day written 2026-07-04
+              and not (getattr(best, "ANY_DAY", False) and m.group(0) in ISO_YEARS(qp))]      # chain 840 (BW71): or a day written 2026-07-04
     if period:
         return None, ("period", [best.ASKS, period[0]])
     # chain 840 (D2): "since 2020" or "over the last five years" asks for a span to now; an answer that reads one year,
@@ -466,7 +468,11 @@ def _one(question, typed, mod, notes, in_dir, out_dir, checks, log, keep=None, p
 #                  does not say which. A unit holding "{}" is written round the value ("USD {} per MWh")
 # and the engine asks that same answer once a side (sides_named, side_by_side). Nothing here reads a table or computes a
 # figure of its own except the one difference: every other number is a side's own, with the side's prefix.
-COMPARE = re.compile(r"(?<![a-z0-9])(?:against|versus|vs\.?|compared with|compared to)(?![a-z0-9])")
+COMPARE = re.compile(r"(?<![a-z0-9])(?:against|versus|vs\.?|compared with|compared to|compares? with|compares? to)(?![a-z0-9])")
+# session 23085 (the tenth thirty's lb05, "... over June to August 2025 compare with the same months of 2024?"): "the same months of" a
+# later side are the months the part before names, so they are small words (SIDE_FILL) of that side, not words of its own; "compare
+# with" (and "compares to") is a comparison word as "compared with" is
+SAME_SPAN = re.compile(r"(?<![a-z0-9])same (?:months?|period|season|weeks?|days?|hours?|quarter) (?:of|in)(?![a-z0-9])")
 # session 23036: "cheaper at A than at B". The size words of CONDITION (larger, bigger, greater, smaller than) are not here: "larger than
 # 100 MW" is a condition on the projects counted, not one side set against another
 THAN = re.compile(r"(?<![a-z0-9])than(?![a-z0-9])")
@@ -643,7 +649,7 @@ def _sides_from(question, groups):
     held = set(re.findall(r"[a-z0-9]+", head.lower()))
 
     def strange(text):
-        return [w for w in re.findall(r"[a-z0-9]+", THAN.sub(" ", COMPARE.sub(" ", text))) if w not in SIDE_FILL and w not in held]
+        return [w for w in re.findall(r"[a-z0-9]+", SAME_SPAN.sub(" ", THAN.sub(" ", COMPARE.sub(" ", text)))) if w not in SIDE_FILL and w not in held]
     # session 23036: what follows the last side ("than at its North hub in 2025, on average") belongs to every side, not to the last
     # one: it is put after each one-side question. Not when it could be the last side's own: a period where the part before holds a
     # period ("in 2025 against the North hub in 2024"), a condition ("on weekdays", "in the evening hours"), or another comparison
