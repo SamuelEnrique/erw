@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 00:50 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 01:08 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -101,6 +101,13 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - **That weakness is mended** (00:29 UTC, `f6ef9baa0`): asked for the difference, the first sentence now ends with it and says which side is the larger. "How much cheaper was ERCOT's West hub than its North hub in 2025": USD 0.794 per MWh, West the larger. So West was not cheaper; the card says which is larger and does not say which to choose. No stored card changes (none of the twelve is a side-by-side question).
   - **A load that runs part of the day, eight more wordings** ("overnight", "at night", "off-peak", "on weekends", "when the sun was up", "during the day", "12 hours a day", "the cheapest 6 hours of each day"): all refused, none given the whole year. One of them, "12 hours a day", is refused without a named reason.
   - **The landing branch again:** `f4f2cd991`, 702 passed, 6 skipped, none failed. Row C910-19.
+  - **Plain words for a connection wait now reach the answers** (01:04 UTC, `0f08f868a`). "How long did wind projects wait to connect in SPP, against ERCOT?" was refused with no name; three answers hold the figure and asked for the word "interconnection" or "queue".
+    - Now answered: wind projects that reached operation in 2021 to 2025 took a median 79.2 months in the Southwest Power Pool (40 projects) and 52.5 in ERCOT (54). All projects: 95.1 months in CAISO (74) against 45.5 in ERCOT (322).
+    - That is the time finished projects took. It is not the wait of a request made today; the card says so.
+    - A load's or a data center's wait still goes to its own answer, the statements public documents make. A count ("how many projects are waiting to connect") is still refused, with no name.
+  - **"A load that ran 12 hours a day" is now refused by name** (same commit): the answer says it needs two clock hours. With them it is read: 100 MW from 9 a.m. to 5 p.m. in ERCOT in 2025, USD 7.5 million over 2,920 hours.
+  - **The landing branch again:** `39492021d`, gated at `6345b2b28`: 708 passed, 6 skipped, none failed. Row C910-21.
+  - **The three thirties asked a fourth time** (01:03 UTC): no outcome changed. Two first sentences changed, both the difference now given.
   - **Still not done:** EPA's marginal table is still in no archive (tried 23:43 UTC); no Stata file was run.
 - **A sixth thirty, with nothing built for it (23:18 UTC): tonight's second fair count.** 8 are to be refused, 22 are not.
   - **Main's engine: 5 of 22 as asked. 3 of its 8 answers were to another question.**
@@ -259,6 +266,7 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 - **C910-18, requested after C910-17 (00:12 UTC 15 December):** `wip/c910-research-land-no8` at `e7de4367f`, six commits further: the flat load by month and in a window, the CO2 rate by hour of the day, the caution on CAISO's rate, the ERCOT summer, two refusals, the answers' own list of part-of-day words, and the one-file mend of C910-F10 (`ddd464098`, which can be taken alone and first). 697 passed, 6 skipped; the freeze check 0; a trial merge of main: no conflict.
 - **C910-19, requested after C910-18 (00:33 UTC 15 December):** `wip/c910-research-land-no8` at `f4f2cd991`, two commits further: the difference in a side-by-side card's first sentence when it is asked for, and the outcome files of the three thirties asked again. 702 passed, 6 skipped; the freeze check 0; a trial merge of main: no conflict.
 - **A ninth find, C910-F9 (for chain 900 and you):** CAISO's hourly CO2 rate changes on 16 December 2025; the cause is not known. The first bullets of this page. Its second count (00:45 UTC 15 December, row C910-F9b): the rows from 12 December 2023 to 15 December 2025 stand apart from CAISO's own gas generation; the rows before and after do not.
+- **C910-21, requested after C910-20 (01:08 UTC 15 December):** `wip/c910-research-land-no8` at `39492021d`, two commits further: word lists of four answers (plain words for a connection wait; a count of hours a day), no engine change. 708 passed, 6 skipped at `6345b2b28`; the freeze check 0; a trial merge of main: no conflict.
 - **C910-20, requested after C910-19 (00:49 UTC 15 December):** `wip/c910-research-land-no8` at `e9602529f`, one commit further: the caution's new sentence with the second count, its evidence file and five counting scripts. 702 passed, 6 skipped; the freeze check 0; a trial merge of main: no conflict.
 - **A tenth find, C910-F10 (for chain 900, before its next landing):** a test fails on main by the calendar since 00:00 UTC 15 December. The first bullet of this page.
 - **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 and on a read of the changed rows.
