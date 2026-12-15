@@ -1,0 +1,12 @@
+145c145
+< thirty_c_c910.json:y07	none (none: the ERW answers from what was published, not forecasts)	What is the forward price of power at ERCOT's North hub for 2027?
+---
+> thirty_c_c910.json:y07	none (none: no power forward, futures or swap price is held, and the ERW forecasts none. Held: the day | the ERW answers from what was published, not forecasts)	What is the forward price of power at ERCOT's North hub for 2027?
+485c485
+< thirty_n_c910.json:pe05	none (none: )	Where will ERCOT North's August 2026 on-peak forward settle?
+---
+> thirty_n_c910.json:pe05	none (none: no power forward, futures or swap price is held, and the ERW forecasts none. Held: the day)	Where will ERCOT North's August 2026 on-peak forward settle?
+490c490
+< thirty_n_c910.json:pf05	none (none: )	Which Texas county will approve a 400 MW campus's permits fastest?
+---
+> thirty_n_c910.json:pf05	none (none: no table of permits, zoning or local approval times is held, by county or city, and the ER)	Which Texas county will approve a 400 MW campus's permits fastest?
