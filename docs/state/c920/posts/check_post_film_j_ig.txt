@@ -1,0 +1,43 @@
+PASS spr_run_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 20%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 30% empty
+     ####........
+     ##########..
+     ###########.
+     ###.........
+     ...######...
+     ##########..
+     #########...
+     ......###...
+     .....#####..
+     ###########.
+     .##########.
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+PASS spr_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 30%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 24% empty
+     ####........
+     ##########..
+     ##########..
+     ############
+     ############
+     .####.......
+     .####.......
+     #########...
+     ############
+     ######......
+     ######.#####
+     #########...
+     #########...
+     ############
+     ############
+     ############
+     ############
+     ############
+     ###########.
+2 films read, 2 pass, 0 fail

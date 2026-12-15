@@ -1,0 +1,18 @@
+ok   reserve: 2,306 weeks: said 2306, figure 2306
+ok   reserve: the first week: said '1982-08-20', figure '1982-08-20'
+ok   reserve: the last week: said '2026-12-04', figure '2026-12-04'
+ok   reserve: the lowest week is the last: said 2305, figure 2305
+ok   reserve: the lowest week: said '2026-12-04', figure '2026-12-04'
+ok   reserve: the fullest week: said '2010-01-01', figure '2010-01-01'
+ok   reserve: now: said 267072.0, figure 267072.0
+ok   reserve: fullest: said 726617.0, figure 726617.0
+ok   reserve: 267 million: said 267, figure 267
+ok   reserve: 727 million: said 727, figure 727
+ok   reserve: the first week held more than now (270.5 million): said 270.5, figure 270.5
+ok   reserve: no other week at or under now: said 1, figure 1
+ok   reserve: end of 2020 week: said '2020-12-25', figure '2020-12-25'
+ok   reserve: end of 2020: said 638085.0, figure 638085.0
+ok   reserve: the most of 2026 first held in March: said '2026-03', figure '2026-03'
+ok   reserve: 415 million in March: said 415, figure 415
+ok   reserve: 148 million barrels gone since March: said 148, figure 148
+ok   reserve: 36% of March's: said 36, figure 36
