@@ -40,12 +40,13 @@ import pandas as pd
 import ci_caution as cc
 import q_flat_load_dollars_tons as flat
 import research_marginal as rm
-from research_common import NoData, callout, do_file, fmt, table_line
+from research_common import NoData, callout, do_file, fmt, named_month, table_line
 
 NAME = "grid_co2_rate"
 TITLE = "CO2 PER MWH ON EACH GRID"
 ASKS = ("How many kilograms of CO2 did a MWh carry on average on ERCOT, CAISO and SPP (the grid's average hourly rate, EIA-930), one grid against "
-        "another, over a year named or the last twelve whole months (and at EPA AVERT's marginal rate on ERCOT and CAISO when that is asked for)? "
+        "another, over a year named, a month named with its year, or the last twelve whole months (and at EPA AVERT's marginal rate on ERCOT and "
+        "CAISO when that is asked for)? "
         "Or, asked by hour of the day: the mean in each of the 24 hours of the day, the cleanest and the dirtiest hour, and the difference.")
 EXAMPLE = "How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025, against CAISO's?"
 # three groups; the flat-load answer has four and keeps every question that names a flat load and a size
@@ -63,7 +64,10 @@ AVOID = ("flat", " load", "batter", "storage", "allowance", "curtail", "plant", 
 MATCH = [MATCH[0] + ("how clean", "how dirty", "cleanest", "dirtiest"),
          MATCH[1] + ("lowest-carbon", "lowest carbon", "lower-carbon", "lower carbon", "highest-carbon", "highest carbon", "higher-carbon",
                      "higher carbon", "how low-carbon", "how low carbon", "low-carbon grid", "low carbon grid", "carbon-intensive", "carbon intensive",
-                     "cleanest grid", "dirtiest grid", "cleanest electricity", "dirtiest electricity", "cleanest power", "dirtiest power"),
+                     "cleanest grid", "dirtiest grid", "cleanest electricity", "dirtiest electricity", "cleanest power", "dirtiest power",
+                     # session 23056: "the cleanest hour of the day on ERCOT's grid in 2025" held the first and third groups and no word of this
+                     # one, and was picked by no answer; the hours of the day are this answer's since session 23041
+                     "cleanest hour", "dirtiest hour", "greenest hour"),
          MATCH[2]]
 AVOID = AVOID + ("credit", "fuel standard", "auction", "cap-and-trade", "cap and trade", "queue", "capacity")
 NOT_APPLIED = flat.PART_OF_DAY      # session 23049: a part of the day named by a word is refused at the pick whatever the engine's own list holds
@@ -71,6 +75,7 @@ PLACES = set(flat.PLACES)
 COVERS = {"emission", "carbon intensit"}
 TAKES_QUESTION = True
 ANY_YEAR = True
+ANY_MONTH = True      # session 23056: a month named with its year (_period)
 TABLES = [flat.CI_TABLE, rm.TABLE]
 CSV_NAME = "erw_2026_research_grid_co2_rate.csv"
 FLOOR = flat.FLOOR
@@ -120,6 +125,19 @@ def _clock(k):
     return f"{int(k):02d}:00"
 
 
+def _period(question, in_dir, grids):
+    """Session 23056 (the seventh thirty's ic05, "the average carbon intensity of ERCOT's grid in July 2025", refused as a period): a month
+    named with its year is read as that month, cut on the UTC clock as the year is; else the flat-load answer's reader (a year named, or
+    the last twelve whole months). A month without its year, more than one month, or a month with more than one year is refused by name."""
+    month = named_month(question)
+    if month is None:
+        return flat._period(question, in_dir, grids, ["co2"])
+    if len(set(re.findall(r"\b(?:19|20)\d\d\b", question or ""))) > 1:
+        raise NoData("the question names a month and more than one year; this answer reads one month, one year, or the last twelve whole months")
+    a = pd.Timestamp(month + "-01", tz="UTC")
+    return a, a + pd.DateOffset(months=1), "in " + a.strftime("%B %Y")
+
+
 def _under_floor(question, in_dir, w):
     """For the refusal of a part of the day (session 23041, hc05): the grids the question names that hold a rate in under 95 percent of the
     period's hours, with their counts, so that the reader is not sent to ask by hour of the day for a period that cannot be given. Words to
@@ -129,7 +147,7 @@ def _under_floor(question, in_dir, w):
     try:
         if not grids:
             return ""
-        a, b, words = flat._period(question, in_dir, grids, ["co2"])
+        a, b, words = _period(question, in_dir, grids)
         total = int((b - a) / pd.Timedelta(hours=1))
         for g in grids:
             rate, _read = flat._rates(g, in_dir, a, b)
@@ -165,7 +183,8 @@ def compute(in_dir=None, question=None):
                      "the rate of one part of the day or of the week" + _under_floor(question, in_dir, w))
     span = SPAN_KEPT.search(rest) or flat.SPAN_NOT_READ.search(rest)
     if span:
-        raise NoData(f"the question names a span this answer does not read ({span.group(1)}); it reads a calendar year named, or the last twelve whole months")
+        raise NoData(f"the question names a span this answer does not read ({span.group(1)}); it reads a calendar year named, a month named with its "
+                     "year, or the last twelve whole months")
     grids = flat._grids(question)
     marginal = rm.asked(question)
     average = not marginal or any(k in w for k in flat.AVERAGE_WORDS)
@@ -181,7 +200,7 @@ def compute(in_dir=None, question=None):
             raise NoData(f"the question asks for the marginal rate by hour of the day; this answer gives the hours of the day at the grid's average "
                          f"rate only ({flat.CI_TABLE}, {flat.CI_VARIABLE}), and EPA AVERT's marginal rate ({rm.TABLE}) only as the mean of a year "
                          "or of the last twelve whole months, asked without the hours of the day")
-    a, b, words = flat._period(question, in_dir, grids, ["co2"])
+    a, b, words = _period(question, in_dir, grids)
     total = int((b - a) / pd.Timedelta(hours=1))
     every = pd.Index(pd.date_range(a, b - pd.Timedelta(hours=1), freq="h").strftime("%Y-%m-%dT%H:%M:%SZ"))
     held, left = {}, []
@@ -232,7 +251,7 @@ def compute(in_dir=None, question=None):
             + "".join(f" ({g} was named and is left out: no marginal rate is held for it.)" for g in no_marginal))
     used = [t for t in TABLES if (t == flat.CI_TABLE and average) or (t == rm.TABLE and marginal)]
     return rows, {"tables": [table_line(t, in_dir) for t in used], "asks": asks, "words": words, "first": joint[0], "last": joint[-1],
-                  "hours_period": total, "left": left, "no_marginal": no_marginal}
+                  "hours_period": total, "left": left, "no_marginal": no_marginal, "one_month": total <= 744}
 
 
 def _hours_of_day(in_dir, held, left, joint, total, words):
@@ -429,6 +448,9 @@ def card(rows, meta, n):
     out_first += "".join(f". {g} was named and is left out: no marginal rate is held for it" for g in meta.get("no_marginal", []))
     sub = f"On average {meta['words']}, " + ", ".join(parts) + f", {over}" + out_first
     why = "The figure is the plain mean of the hours counted: each hour once, which is what a load taking the same MW in every hour carries per MWh. "
+    if meta.get("one_month"):      # session 23056
+        why += (f"The month is cut on the UTC clock, as a year is: from its first day at 00:00 UTC, {meta['hours_period']:,} hours, so its first "
+                "hours on the grid's own clock fall in the month before. ")
     if has_a and len(kept) > 1:
         why += (f"The highest average rate was on {n['highest_grid']} and the lowest on {n['lowest_grid']}: {fmt(n['highest_over_lowest'], 2)} times as much "
                 "CO2 per MWh. ")
