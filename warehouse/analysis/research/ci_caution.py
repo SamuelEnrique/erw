@@ -12,11 +12,26 @@ Until the table's maker rules, a card that gives a CAISO figure at the average r
 day its own hours lie on, and its first sentence points to it. The whole caution is taken out by emptying STEP_DAY's users: one call
 in each of the four answers that read the rate (q_grid_co2_rate, q_flat_load_dollars_tons, q_curtailment_hours_price_co2,
 q_battery_dollars_tons). No figure of any answer is changed by it.
+
+Session 23051 (15 December 2026) set the rate's largest part beside another publisher's rows, and the caution now says what that showed
+(APART). The CO2 EIA gives for California's gas plants (eia930_all_emissions, eia930:CISO, co2_emissions_natural_gas) was divided by
+the gas generation CAISO itself publishes for the same hours (caiso_fuel_supply and caiso_fuel_supply_history, caiso:ISO,
+natural_gas_mw), day by day from 2 July 2018 to 2 November 2026. On 1,948 of the 1,955 days before 12 December 2023 the day's ratio
+is at or below 0.43 metric tons per MWh, and on all 307 days from 17 December 2025; on 722 of the 723 days between them it is above
+0.43 (by whole month 0.46 to 0.82, against 0.40 to 0.42 before and 0.40 to 0.41 after), and the excess is in the daylight hours. Where
+EIA's own gas generation is held (26 August to 4 November 2026) it equals CAISO's within 1.5% by month. So it is the rows from 12
+December 2023 to 15 December 2025 that stand apart from CAISO's own; why is not known (EIA's gas generation for those months is not
+held on the machine that counted). The evidence: docs/state/c910/modules/caiso_rate_caution/find_f9_gas_ratio.txt.
 """
 GRID = "CAISO"
 STEP_DAY = "2025-12-16"      # the UTC day the change falls on
 COUNTED = "14 December 2026"
 SHORT = "CAISO's CO2 rate carries a caution, given below"
+APART_COUNTED = "15 December 2026"
+APART = ("Set beside the gas generation CAISO itself publishes, it is the rows from 12 December 2023 to 15 December 2025 that stand apart: on "
+         "722 of those 723 days the CO2 that EIA gives for California's gas plants is above 0.43 metric tons for each MWh of that generation "
+         "(0.46 to 0.82 by month, the excess in the daylight hours), and it is at or below 0.43 on 1,948 of the 1,955 days held before them and "
+         f"on all 307 days from 17 December 2025 (counted on {APART_COUNTED}).")
 SIDES = {"before": "The hours read here all lie before that day",
          "after": "The hours read here all lie after that day",
          "across": "The hours read here lie on both sides of that day, so the figure mixes the two",
@@ -54,5 +69,5 @@ def caution(first, last):
     """The paragraph's sentences, ending in a full stop and a space, for a card whose CAISO hours run from first to last."""
     return ("A caution on CAISO's rate: in the table held, CAISO's hourly rate changes on 16 December 2025. From that day it dips in the daylight "
             "hours of every day, and the months after it are far lower than the same months a year before (April: 146.8 kg per MWh in 2025 and "
-            f"73.7 in 2026, counted on {COUNTED}); ERCOT's rows show no such change. Whether the earlier or the later rows are right is not "
+            f"73.7 in 2026, counted on {COUNTED}); ERCOT's rows show no such change. {APART} The cause is not known, and which rows are right is not "
             f"settled. {SIDES[side(first, last)]}; a CAISO figure from one side of it is not comparable with one from the other. ")
