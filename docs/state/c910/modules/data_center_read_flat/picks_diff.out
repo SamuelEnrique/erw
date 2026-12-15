@@ -1,0 +1,4 @@
+358c358
+< thirty_j_c910.json:lc02	none (none)	Would a 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in 2025 at the average rate, and what would its power have cost in each?
+---
+> thirty_j_c910.json:lc02	flat_load_dollars_tons	Would a 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in 2025 at the average rate, and what would its power have cost in each?
