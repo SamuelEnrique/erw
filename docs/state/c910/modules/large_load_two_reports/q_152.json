@@ -1,0 +1,5 @@
+[{"key": "pf04", "question": "Between ERCOT's large-load reports of mid-2025 and mid-2026, how many MW were newly approved to energize?"},
+ {"key": "months", "question": "How much did the MW of large load ERCOT had approved to energize grow between its reports of May 2025 and May 2026?"},
+ {"key": "plain", "question": "How much did the MW of large loads ERCOT had cleared to energize grow over the year to its latest report?"},
+ {"key": "oneyear", "question": "How many MW of large load had ERCOT approved to energize in 2025?"},
+ {"key": "mid24", "question": "Between ERCOT's large-load reports of mid-2024 and mid-2026, how many MW were newly approved to energize?"}]
