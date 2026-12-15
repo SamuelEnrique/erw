@@ -1,0 +1,10 @@
+====================================================================================================
+e18 | What was the average real-time price at CAISO's NP15 hub in 2025?
+log: research: caiso_hub_rt picked (its words: sp15, real-time, price) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: caiso_hub_rt | answers: How often was the real-time price at CAISO's NP15 hub below zero over 2025, and what was its mean? (the year named, 2025)
+sentence: Over 2025, the real-time price at CAISO's NP15 hub averaged USD 37.26 per MWh, against USD 38.23 day-ahead; it was below zero in 1,758 of its 35,040 15-minute intervals
+why: CAISO's real-time prices at NP15 (iso_hub_prices_history, lmp_rtm_15m_mean: each the mean of the three 5-minute real-time dispatch prices of a quarter hour, OASIS PRC_INTVL_LMP) and its day-ahead hourly prices (lmp_dam), over the year named, 2025, on California's local standard time (UTC-8). A period is read only when it is over in the table and 99 percent of its quarter hours are held (35,040 of 35,040 here); a quarter hour not held is not filled. Its highest interval was USD 1,229.15 on 25 April 2025, 09:15 and its lowest USD -132.31 on 8 February 2025, 13:15 (a tie: the earliest). The mean is of the intervals, not weighted by load.
+numbers: {"rtm_intervals": 35040, "rtm_negative_intervals": 1758, "rtm_hours_any_negative": 606, "rtm_hours_mean_negative": 409, "rtm_mean_usd": 37.26336440924658, "rtm_max_usd": 1229.1481, "rtm_max_interval_utc": "2025-04-25T17:15:00Z", "rtm_min_usd": -132.3134, "rtm_min_interval_utc": "2025-02-08T21:15:00Z", "dam_hours": 8760, "dam_hours_negative": 288, "dam_mean_usd": 38.227034763698626}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "iso_hub_prices_history", "publisher": "CAISO", "license": "public for the rows read (CAISO); the table also holds ISO-NE, MISO, NYISO under a license the ERW does not have, not read here", "read": "2026-10-19"}
+seconds: 3.3
