@@ -4,7 +4,7 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 00:34 UTC, 15 December)
+## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 00:51 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 
@@ -24,6 +24,17 @@ The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothin
   - **Corrected at 23:50 UTC, wrong as first pushed at 23:48:** I wrote that the rows before the step were read on 4 December 2026 and the rows after it later. Not so. The read day changes on 2 December 2025, two weeks before the step, with no change of level there (247.7, 249.9, 238.6 kg on 1, 2 and 3 December). The rows on both sides of the step were read on the same day, 30 September 2026.
   - What the hours show: no jump in the night hours of 16 December (221.4 kg at 07:00 UTC, 211.0 at 08:00). The change is in the daylight hours. On 15 December they are the day's highest (235.5 kg at 20:00 UTC, noon in California); on 16 December its lowest (110.9 at 20:00 UTC). From that day the rate dips at midday every day; in the December days before it, it does not.
   - The table's header places "the join" of CAISO's own series at 08:00 UTC on that day and says this rate is EIA's on both sides.
+  - **A second count, 00:35 to 00:45 UTC on 15 December: it is the two years BEFORE the step that stand apart from CAISO's own rows.**
+    - What was divided: the CO2 EIA gives for California's gas plants, by the gas generation CAISO itself publishes for the same hours. Tables held, nothing fetched.
+    - 2 July 2018 to 11 December 2023: at or below 0.43 t per MWh on 1,948 of 1,955 days (0.40 to 0.42 by month).
+    - 12 December 2023 to 15 December 2025: above 0.43 on 722 of 723 days (0.46 to 0.82 by month; April 2025 the highest).
+    - 17 December 2025 to 2 November 2026: at or below 0.43 on all 307 days (0.40 to 0.41 by month).
+    - The excess is in the daylight hours. 15 April 2025 at 19:00 UTC: 3,341.7 t of gas CO2 beside 1,617.7 MW of CAISO gas, 2.07 t per MWh. A gas plant's is near 0.4.
+    - In this ratio the change is at the join hour: 0.468 at 07:00 UTC on 16 December 2025, 0.403 at 08:00.
+    - Where EIA's own gas generation is held (26 August to 4 November 2026) it equals CAISO's within 1.5 percent by month.
+    - **What this means for you:** every CAISO tons figure on this page for 2025 (189.5 kg per MWh, 322,911 t, 37,049 t and the others) rests on the rows that stand apart. If those rows are too high, the 2025 figures are too high and the figures from 17 December 2025 are the sound ones. That "if" is not settled.
+    - **Not shown: why.** EIA's gas generation for those two years is not on this laptop, and nothing was read at EIA or at CAISO. The table's maker rules.
+    - The caution on every CAISO card now carries these counts (session 23051, `6c9cc43df`). No figure changed. Evidence: `docs/state/c910/find_f9_gas_ratio.txt`.
   - **I do not know which side is right, and did not try to settle it.** What follows from it tonight: a CAISO figure for 2025 and one for 2026 are not comparable, and CAISO against ERCOT in 2025 is on the earlier basis.
   - **Touched by it, each marked below:** CAISO's 189.5 kg per MWh for 2025; the 171.6 kg in the hours CAISO curtailed in 2025; the 110,531 t of a flat load (15 of its days are before the step); the battery's 24.3 t in CAISO (six of its weeks are before the step); the hours of the day for 2025.
   - The evidence, counted with the `csv` module: `docs/state/c910/find_f9_ciso_rate_break.txt`. It is a row for chain 900, whose table it is. The cards will say it until the table's maker rules.
@@ -247,7 +258,8 @@ In `docs/state/landing_request_window1.md` on `wip/c910-notes`, under "Rows from
 - **C910-17, requested after C910-16 (23:34 UTC):** `wip/c910-research-land-no8` at `9e0fce63e`, twenty commits further, gated at the head only: the second sitting's answers and mends (a grid's CO2 per MWh, the hours CAISO curtailed with price and CO2, waits by state and county, a battery's dollars and tons, the large-load waits as stated, the than-form, a hub's summer, the three thirties). 616 tests passed, 6 skipped; the freeze check 0. It carries the code for the marginal rate, checked on made-up tables only.
 - **C910-18, requested after C910-17 (00:12 UTC 15 December):** `wip/c910-research-land-no8` at `e7de4367f`, six commits further: the flat load by month and in a window, the CO2 rate by hour of the day, the caution on CAISO's rate, the ERCOT summer, two refusals, the answers' own list of part-of-day words, and the one-file mend of C910-F10 (`ddd464098`, which can be taken alone and first). 697 passed, 6 skipped; the freeze check 0; a trial merge of main: no conflict.
 - **C910-19, requested after C910-18 (00:33 UTC 15 December):** `wip/c910-research-land-no8` at `f4f2cd991`, two commits further: the difference in a side-by-side card's first sentence when it is asked for, and the outcome files of the three thirties asked again. 702 passed, 6 skipped; the freeze check 0; a trial merge of main: no conflict.
-- **A ninth find, C910-F9 (for chain 900 and you):** CAISO's hourly CO2 rate changes on 16 December 2025; the cause is not known. The first bullets of this page.
+- **A ninth find, C910-F9 (for chain 900 and you):** CAISO's hourly CO2 rate changes on 16 December 2025; the cause is not known. The first bullets of this page. Its second count (00:45 UTC 15 December, row C910-F9b): the rows from 12 December 2023 to 15 December 2025 stand apart from CAISO's own gas generation; the rows before and after do not.
+- **C910-20, requested after C910-19 (00:49 UTC 15 December):** `wip/c910-research-land-no8` at `e9602529f`, one commit further: the caution's new sentence with the second count, its evidence file and five counting scripts. 702 passed, 6 skipped; the freeze check 0; a trial merge of main: no conflict.
 - **A tenth find, C910-F10 (for chain 900, before its next landing):** a test fails on main by the calendar since 00:00 UTC 15 December. The first bullet of this page.
 - **C910-3, not requested:** `wip/c910-extraction`. Landing its policy patch changes `policy_actions` at the next daily run; it waits on question 4 and on a read of the changed rows.
 - **An eighth find, C910-F8:** the written answers on main give a whole-period figure to a question that carries a condition (the fourth twenty, above). Mended on the branch, not on main.
