@@ -817,7 +817,8 @@ class Bw57and58(unittest.TestCase):
     apply sends the question on, naming it."""
 
     CONDITIONED = ["How many MW of wind capacity were operating in the United States excluding Texas?",
-                   "What did the real-time price at ERCOT's Houston hub average on weekdays in 2025?",
+                   # session 23150: weekdays are read now (test 23150); holidays left out are not
+                   "What did the real-time price at ERCOT's Houston hub average in 2025, excluding holidays?",
                    "What was the day-ahead price at ERCOT's North hub in on-peak hours in 2025?",
                    "How much crude oil did the US import from countries other than Canada in 2025?",
                    "What did residential customers in Texas pay for electricity in 2025, adjusted for inflation?",

@@ -1,0 +1,5 @@
+[{"key": "pe01", "question": "What was ERCOT North's average day-ahead on-peak price, weekdays from 7 a.m. to 10 p.m. Central, in the fourth quarter of 2025?"},
+ {"key": "wkend", "question": "What was the average day-ahead price at ERCOT's North hub on weekends in the fourth quarter of 2025?"},
+ {"key": "all", "question": "What was the average day-ahead price at ERCOT's North hub from 7 a.m. to 10 p.m. Central in the fourth quarter of 2025?"},
+ {"key": "nohours", "question": "What was ERCOT North's average on-peak day-ahead price in the fourth quarter of 2025?"},
+ {"key": "off", "question": "What was ERCOT North's average off-peak day-ahead price in 2025?"}]
