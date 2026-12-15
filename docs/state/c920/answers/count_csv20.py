@@ -139,6 +139,7 @@ def main():
             (S if r["variable"] == "retail_sales" else C)[(r["entity"].split(":")[2], r["ts_utc"][:7])] = float(r["value"])
     for y, ms in (("26", m26), ("25", m25)):
         put("q48", f"bill{y}_usd_month", sum(P[("US", m)] * S[("US", m)] for m in ms) / sum(C[("US", m)] for m in ms))
+        put("q48", f"oh_bill{y}_usd_month", sum(P[("OH", m)] * S[("OH", m)] for m in ms) / sum(C[("OH", m)] for m in ms))
     for code in ("ND", "HI", "CA"):
         put("q49", f"{code}_usd_mwh", sum(P[(code, m)] * S[(code, m)] for m in m26) / sum(S[(code, m)] for m in m26))
 
@@ -188,6 +189,13 @@ def main():
                 continue
             key = f"{r['x_grid']}_{r['event_date'][:4]}"
             R2.setdefault("q57", {})[key] = R2.get("q57", {}).get(key, 0) + 1
+    dd = {}
+    for r in rows("grid_all_alerts"):
+        k = (r["x_kind"] or "").lower()
+        if ((r["x_grid"] == "ercot" and "conservation" in k) or (r["x_grid"] == "caiso" and "flex alert" in k)) and r["event_date"][:4] >= "2019":
+            dd.setdefault(f"{r['x_grid']}_{r['event_date'][:4]}_days", set()).add(r["event_date"])
+    for k2, v in dd.items():
+        R2["q57"][k2] = len(v)
     for g in ("ercot", "caiso"):
         for y in ("2023", "2024", "2025", "2026"):
             R2["q57"].setdefault(f"{g}_{y}", 0)

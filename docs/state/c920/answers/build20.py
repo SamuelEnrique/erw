@@ -250,11 +250,15 @@ def main():
             rows.append(row("eia_retail_electricity_prices", "eia:retail_price:US:RES", "retail_price x retail_sales (USD)", t, P.loc[t, "US"] * S.loc[t, "US"], f"usd{yy}", m))
             rows.append(row("eia_retail_sales_monthly", "eia:customers:US:RES", "customers", t, C.loc[t, "US"], f"cust{yy}", m))
             rows.append(row("eia_retail_sales_monthly", "eia:retail_sales:US:RES", "retail_sales", t, S.loc[t, "US"], f"mwh{yy}", m))
+            rows.append(row("eia_retail_electricity_prices", "eia:retail_price:OH:RES", "retail_price x retail_sales (USD)", t, P.loc[t, "OH"] * S.loc[t, "OH"], f"oh_usd{yy}", m))
+            rows.append(row("eia_retail_sales_monthly", "eia:customers:OH:RES", "customers", t, C.loc[t, "OH"], f"oh_cust{yy}", m))
     spec = [["sum", "usd26", "usd26"], ["sum", "cust26", "cust26"], ["sum", "mwh26", "mwh26"], ["sum", "usd25", "usd25"], ["sum", "cust25", "cust25"], ["sum", "mwh25", "mwh25"],
             ["ratio", "bill26_usd_month", "usd26", "cust26"], ["ratio", "bill25_usd_month", "usd25", "cust25"], ["pct", "bill_pct", "bill26_usd_month", "bill25_usd_month"],
             ["ratio", "mwh_per_home26", "mwh26", "cust26"], ["ratio", "mwh_per_home25", "mwh25", "cust25"], ["pct", "use_pct", "mwh_per_home26", "mwh_per_home25"],
             ["diff", "bill_usd_more", "bill26_usd_month", "bill25_usd_month"],
-            ["ratio", "price26_usd_mwh", "usd26", "mwh26"], ["ratio", "price25_usd_mwh", "usd25", "mwh25"], ["pct", "price_pct", "price26_usd_mwh", "price25_usd_mwh"]]
+            ["ratio", "price26_usd_mwh", "usd26", "mwh26"], ["ratio", "price25_usd_mwh", "usd25", "mwh25"], ["pct", "price_pct", "price26_usd_mwh", "price25_usd_mwh"],
+            ["sum", "oh_usd26", "oh_usd26"], ["sum", "oh_cust26", "oh_cust26"], ["sum", "oh_usd25", "oh_usd25"], ["sum", "oh_cust25", "oh_cust25"],
+            ["ratio", "oh_bill26_usd_month", "oh_usd26", "oh_cust26"], ["ratio", "oh_bill25_usd_month", "oh_usd25", "oh_cust25"], ["pct", "oh_bill_pct", "oh_bill26_usd_month", "oh_bill25_usd_month"]]
     f = answer("q48", "What does a household's electricity bill come to in a month, in dollars, against a year ago?", "", spec, rows, ["eia_retail_electricity_prices", "eia_retail_sales_monthly"],
                "The average US residential bill, January to September of each year: EIA's average price times the electricity homes bought, over the number of household accounts, month by month. Dollars of each year, not adjusted for inflation. Taxes and fees outside the price are not in it.")
     A["q48"]["sentence"] = (f"About USD {f['bill26_usd_month']:.0f} a month from January to September 2026, USD {f['bill_usd_more']:.2f} more than in the same months of 2025 "
@@ -384,7 +388,14 @@ def main():
     for gname in ("ercot", "caiso"):
         for y in years:
             rows.append(row("grid_all_alerts", "(none: a zero row so every year has a row)", "conservation request", f"{y}-01-01T00:00:00Z", 0, f"{gname}_{y}", "zero"))
+    days = {}
+    for q in al[m].itertuples():
+        days.setdefault((q.x_grid, q.event_date), 0)
+        days[(q.x_grid, q.event_date)] += 1
+    for (gname, d), nn in sorted(days.items()):
+        rows.append(row("grid_all_alerts", f"{gname}: notices on {d}", "conservation request notices that day", d + "T00:00:00Z", nn, f"{gname}_{d[:4]}_days", d))
     spec = [["sum", f"{gname}_{y}", f"{gname}_{y}"] for gname in ("ercot", "caiso") for y in years]
+    spec += [["count", f"{gname}_{y}_days", f"{gname}_{y}_days"] for gname, y in sorted({(g, d[:4]) for g, d in days}) if int(y) >= 2019]
     last = al[m & (al.x_grid == "ercot")].event_date.max()
     f = answer("q57", "Did any grid ask people to save electricity this year, and how often against last year?", "", spec, rows, ["grid_all_alerts"],
                "Texas (ERCOT's conservation appeals and requests) and California (CAISO's Flex Alerts), the two grids whose notices the table holds in full; the table's newest notice is of 15 October 2026. A notice and its revision count as two.",

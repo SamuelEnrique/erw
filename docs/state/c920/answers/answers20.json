@@ -1,5 +1,5 @@
 {
- "built": "2026-12-15T11:34:18Z",
+ "built": "2026-12-15T11:41:47Z",
  "tables": {
   "eia930_daily_demand": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
@@ -1452,7 +1452,14 @@
     "bill_usd_more": 12.138998851942972,
     "price26_usd_mwh": 181.85691282153635,
     "price25_usd_mwh": 171.38668362669966,
-    "price_pct": 6.109126434607992
+    "price_pct": 6.109126434607992,
+    "oh_usd26": 7829786096.889,
+    "oh_cust26": 46138657.0,
+    "oh_usd25": 6958307082.916,
+    "oh_cust25": 46313592.0,
+    "oh_bill26_usd_month": 169.70121381922755,
+    "oh_bill25_usd_month": 150.24330401571962,
+    "oh_bill_pct": 12.950933108787389
    },
    "spec": [
     [
@@ -1544,6 +1551,44 @@
      "price_pct",
      "price26_usd_mwh",
      "price25_usd_mwh"
+    ],
+    [
+     "sum",
+     "oh_usd26",
+     "oh_usd26"
+    ],
+    [
+     "sum",
+     "oh_cust26",
+     "oh_cust26"
+    ],
+    [
+     "sum",
+     "oh_usd25",
+     "oh_usd25"
+    ],
+    [
+     "sum",
+     "oh_cust25",
+     "oh_cust25"
+    ],
+    [
+     "ratio",
+     "oh_bill26_usd_month",
+     "oh_usd26",
+     "oh_cust26"
+    ],
+    [
+     "ratio",
+     "oh_bill25_usd_month",
+     "oh_usd25",
+     "oh_cust25"
+    ],
+    [
+     "pct",
+     "oh_bill_pct",
+     "oh_bill26_usd_month",
+     "oh_bill25_usd_month"
     ]
    ],
    "tables": [
@@ -3256,6 +3301,15 @@
     "caiso_2024": 0.0,
     "caiso_2025": 0.0,
     "caiso_2026": 0.0,
+    "caiso_2019_days": 1,
+    "caiso_2020_days": 10,
+    "caiso_2021_days": 8,
+    "caiso_2022_days": 11,
+    "ercot_2019_days": 1,
+    "ercot_2021_days": 4,
+    "ercot_2022_days": 3,
+    "ercot_2023_days": 12,
+    "ercot_2024_days": 2,
     "ercot_last_request": "2024-01-16"
    },
    "spec": [
@@ -3338,6 +3392,51 @@
      "sum",
      "caiso_2026",
      "caiso_2026"
+    ],
+    [
+     "count",
+     "caiso_2019_days",
+     "caiso_2019_days"
+    ],
+    [
+     "count",
+     "caiso_2020_days",
+     "caiso_2020_days"
+    ],
+    [
+     "count",
+     "caiso_2021_days",
+     "caiso_2021_days"
+    ],
+    [
+     "count",
+     "caiso_2022_days",
+     "caiso_2022_days"
+    ],
+    [
+     "count",
+     "ercot_2019_days",
+     "ercot_2019_days"
+    ],
+    [
+     "count",
+     "ercot_2021_days",
+     "ercot_2021_days"
+    ],
+    [
+     "count",
+     "ercot_2022_days",
+     "ercot_2022_days"
+    ],
+    [
+     "count",
+     "ercot_2023_days",
+     "ercot_2023_days"
+    ],
+    [
+     "count",
+     "ercot_2024_days",
+     "ercot_2024_days"
     ]
    ],
    "tables": [

@@ -67,3 +67,39 @@ display "caiso_2025 = " %20.6f f15
 quietly summarize value if role == "caiso_2026"
 scalar f16 = r(sum)
 display "caiso_2026 = " %20.6f f16
+* f17 = caiso_2019_days; expected 1.0
+quietly summarize value if role == "caiso_2019_days"
+scalar f17 = r(N)
+display "caiso_2019_days = " %20.6f f17
+* f18 = caiso_2020_days; expected 10.0
+quietly summarize value if role == "caiso_2020_days"
+scalar f18 = r(N)
+display "caiso_2020_days = " %20.6f f18
+* f19 = caiso_2021_days; expected 8.0
+quietly summarize value if role == "caiso_2021_days"
+scalar f19 = r(N)
+display "caiso_2021_days = " %20.6f f19
+* f20 = caiso_2022_days; expected 11.0
+quietly summarize value if role == "caiso_2022_days"
+scalar f20 = r(N)
+display "caiso_2022_days = " %20.6f f20
+* f21 = ercot_2019_days; expected 1.0
+quietly summarize value if role == "ercot_2019_days"
+scalar f21 = r(N)
+display "ercot_2019_days = " %20.6f f21
+* f22 = ercot_2021_days; expected 4.0
+quietly summarize value if role == "ercot_2021_days"
+scalar f22 = r(N)
+display "ercot_2021_days = " %20.6f f22
+* f23 = ercot_2022_days; expected 3.0
+quietly summarize value if role == "ercot_2022_days"
+scalar f23 = r(N)
+display "ercot_2022_days = " %20.6f f23
+* f24 = ercot_2023_days; expected 12.0
+quietly summarize value if role == "ercot_2023_days"
+scalar f24 = r(N)
+display "ercot_2023_days = " %20.6f f24
+* f25 = ercot_2024_days; expected 2.0
+quietly summarize value if role == "ercot_2024_days"
+scalar f25 = r(N)
+display "ercot_2024_days = " %20.6f f25

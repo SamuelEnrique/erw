@@ -57,3 +57,28 @@ display "price25_usd_mwh = " %20.6f f15
 * f16 = price_pct; expected 6.109126434607992
 scalar f16 = (f14/f15-1)*100
 display "price_pct = " %20.6f f16
+* f17 = oh_usd26; expected 7829786096.889
+quietly summarize value if role == "oh_usd26"
+scalar f17 = r(sum)
+display "oh_usd26 = " %20.6f f17
+* f18 = oh_cust26; expected 46138657.0
+quietly summarize value if role == "oh_cust26"
+scalar f18 = r(sum)
+display "oh_cust26 = " %20.6f f18
+* f19 = oh_usd25; expected 6958307082.916
+quietly summarize value if role == "oh_usd25"
+scalar f19 = r(sum)
+display "oh_usd25 = " %20.6f f19
+* f20 = oh_cust25; expected 46313592.0
+quietly summarize value if role == "oh_cust25"
+scalar f20 = r(sum)
+display "oh_cust25 = " %20.6f f20
+* f21 = oh_bill26_usd_month; expected 169.70121381922755
+scalar f21 = f17/f18
+display "oh_bill26_usd_month = " %20.6f f21
+* f22 = oh_bill25_usd_month; expected 150.24330401571962
+scalar f22 = f19/f20
+display "oh_bill25_usd_month = " %20.6f f22
+* f23 = oh_bill_pct; expected 12.950933108787389
+scalar f23 = (f21/f22-1)*100
+display "oh_bill_pct = " %20.6f f23
