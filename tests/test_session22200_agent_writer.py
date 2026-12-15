@@ -514,6 +514,11 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("(Urenco) is Private, its owners and their shares in value", self.SRC)
         self.assertNotIn("Urenco's state shareholders", self.SRC)
 
+    def test_a_fund_s_portfolio_company_is_private(self):
+        # C71: BerQ RNG, a portfolio company of Lotus Infrastructure Partners, stood "Not stated" (RNG try 4)
+        self.assertIn('"a company that investment funds own (a portfolio company of a private equity or infrastructure firm, a company "', self.SRC)
+        self.assertIn('"backed by its funds) is Private, and value names the firm as the notes give it; "', self.SRC)
+
     def test_a_start_up_is_no_trend_and_an_agent_no_investor(self):
         """C69 and C70, the readers of LNG try 4 of chain 930."""
         self.assertIn("from a year before measures the start-up: the Fact says so", self.SRC)

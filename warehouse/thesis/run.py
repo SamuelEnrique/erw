@@ -2043,6 +2043,10 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         # chain 930 (both readers of EV try 2: IONNA, a joint venture of eight automakers, written "Subsidiary")
         "or launched was postponed or withdrawn (say so in value, with the month); a joint venture that several companies own "
         "together is Private, never Subsidiary, and value names its owners as the notes give them; "
+        # chain 930 (C71, both readers of RNG try 4: BerQ RNG, "a portfolio company of Lotus Infrastructure Partners" in its
+        # own cited page, stood "Not stated"; Enverus, backed by Blackstone's funds, written Subsidiary in time to connect try 4)
+        "a company that investment funds own (a portfolio company of a private equity or infrastructure firm, a company "
+        "backed by its funds) is Private, and value names the firm as the notes give it; "
         "Subsidiary when the notes "
         "say another company owns it (name the owner in value), State-owned, Government or Nonprofit as the notes say, and "
         "\"Not stated\" when the notes do not say: never guess a status. latest_round, for a company that is not listed: its "
