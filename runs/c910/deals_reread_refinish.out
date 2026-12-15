@@ -1,0 +1,44 @@
+the 106 stored rows read again by today's rules, no model (a dry run; no table written)
+
+kind (fields.kind_of with the evidence and the stories): 9 faults today, the rule's answer removes 6 (D001, D013, D021, D024, D030, D080); it would change 0 values the reader graded ok
+status missed (fields.stage_from_words): 15 faults today, the rule's answer removes 10 (D001, D021, D026, D030, D051, D069, D076, D081, D088, D103); it would change 0 values the reader graded ok
+place missed (fields.country_of): 16 faults today, the rule's answer removes 4 (D037, D058, D068, D091); it would change 1 values the reader graded ok (D033)
+AI-power tag wrong (fields.ai_of): 6 faults today, the rule's answer removes 6 (D004, D010, D037, D042, D057, D091); it would change 2 values the reader graded ok (D005, D105)
+USD wrong (fields.sum_of_other): 5 faults today, the rule's answer removes 2 (D045, D053); it would change 0 values the reader graded ok
+USD missed (fields.usd_stated): 2 faults today, the rule's answer removes 1 (D031); it would change 0 values the reader graded ok
+not a deal (fields.project_led, one_party_talks, named_party; deal_parties.fault): 13 faults today, the rule's answer removes 2 (D055, D065); it would change 1 values the reader graded ok (D082)
+a party a description (deal_parties.unnamed: the role is emptied): 6 faults today, the rule's answer removes 1 (D082); it would change 0 values the reader graded ok
+credit provider as buyer (fields.credit_parties): 0 faults today, the rule's answer removes 0
+in all: 32 fault marks removed; 4 values the reader graded ok changed
+
+per row, where a rule's answer differs from the stored value:
+D001: kind other -> project_finance [finance for a named asset: credit] (reader: project_finance, kind_ok 0) | stage -> announced (to serve) (reader: status missed)
+D004: ai_power False -> True [party Neysa] (reader: wrong)
+D005: ai_power True -> False [] (reader: ok)
+D010: ai_power False -> True [party Amazon] (reader: wrong)
+D013: kind other -> project_finance [finance for a named asset: credit] (reader: project_finance, kind_ok 0)
+D021: kind ppa -> gas_buildout [the words name gas and a plant, turbines or generation] (reader: gas_buildout, kind_ok 0) | stage -> signed (locked in) (reader: status missed)
+D024: kind capital -> nuclear_restart_uprate [the deal's words: uprates] (reader: nuclear_restart_uprate, kind_ok 0)
+D026: stage -> signed (Seals) (reader: status missed)
+D030: kind other -> gas_buildout [the words name gas and a plant, turbines or generation] (reader: gas_buildout, kind_ok 0) | stage -> signed (Strike) (reader: status missed)
+D031: dollars -> 4.8e+09 (USD4.8 billion) (reader: usd missed)
+D033: country -> United States (US LNG) (reader: place ok)
+D037: country -> United States (US utility) (reader: place missed) | ai_power True -> False [] (reader: wrong)
+D042: ai_power False -> True [party AirTrunk] (reader: wrong)
+D045: dollars not the deal's: $7 Billion Texas Power Plant (reader: usd wrong)
+D051: stage -> announced (to Develop) (reader: status missed)
+D053: dollars not the deal's: $3.8 Billion of Junk Bonds (reader: usd wrong)
+D055: not kept: project_led: Leads $1 Billion Data Center Project (reader: not_a_deal 1)
+D057: ai_power True -> False [] (reader: wrong)
+D058: country -> United States (US Shale) (reader: place missed)
+D065: not kept: one_party_talks: in Talks (reader: not_a_deal 1)
+D068: country -> United States (US power) (reader: place missed)
+D069: stage -> announced (to invest) (reader: status missed)
+D076: stage -> announced (to Sell) (reader: status missed)
+D080: kind capital -> nuclear_restart_uprate [a nuclear deal whose stories say: restart] (reader: nuclear_restart_uprate, kind_ok 0)
+D081: stage -> rumored (source says) (reader: status missed)
+D082: not kept: fault: two governments (reader: not_a_deal 0) | role emptied: seller (reader: party unnamed)
+D088: stage -> announced (will) (reader: status missed)
+D091: country -> United States (US Gas) (reader: place missed) | ai_power True -> False [] (reader: wrong)
+D103: stage -> announced (offer to) (reader: status missed)
+D105: ai_power False -> True [datacenter load: data centres] (reader: ok)

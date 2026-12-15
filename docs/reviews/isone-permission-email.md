@@ -279,3 +279,44 @@ Thank you.
 Samuel [surname]
 [role, affiliation, postal address]
 [your address]
+
+---
+
+## Draft of 14 December 2026 (chain 910): permission to show figures derived from ISO New England's public market data, whether a license or a membership is needed, and its price
+
+Written by chain 910, session 23005, for the owner to send himself if he chooses. The counts are printed by `runs/c910/license_holdings.py` (its output: `docs/state/c910/license_holdings.txt`); the pages read today are in `docs/state/c910/license_requests.md`.
+
+- **Held today:** 30 tables are "license needed" since 2026-10-21, with no permission recorded in any row (`license_status.csv` as committed on 5 December 2026; rows from `coverage.csv` as committed on 11 December 2026). 4 are ISO-NE's alone, 119,741 rows: `isone_dam_zone_prices` 22,905, `isone_rtm_zone_prices` 74,340, `isone_rtm_zone_prices_hourly` 20,745, `isone_interconnection_queue` 1,751. The other 26 are shared with other grids or outlets (named in the output file, lines H7; the 30 whole tables hold 2,049,665 rows, other publishers' rows included). 7 more tables that name ISO-NE are internal: `isone_zone_prices_history` 1,086,544 rows, `isone_zone_load_hourly` 144,495, `isone_as_prices` 55,964, `isone_dam_cleared_energy` 2,112, `isone_ddg_undelivered_monthly` 840, `iso_all_capacity_prices` 692 and `news_stories` 34,801.
+- **Shown:** a held table is drawn as the words "license needed" in place of its numbers (`site/lib/license.ts`; `docs/licenses.md`, "Settled by a ruling"). The ERW still reads ISO-NE's reports: the daily run (`isone`, last run 2026-12-11T14:45:45Z) and the 15-minute workflow (`.github/workflows/latest-prices.yml`, `warehouse/connectors/latest_prices.py`).
+- **The sentence, as read today** (https://www.iso-ne.com/legal-privacy, 2026-12-14 at 11:29 UTC; both parts found on the page by code): "You are also hereby put on notice that the Content is protected by copyright under United States laws. Any duplication of the Content or non-personal use may violate copyright, trademark, and other laws." and "To request permission to use a graph, chart, or other image on this website, please email info@iso-ne.com" (the page prints the address with a non-breaking hyphen; its link is `mailto:info@iso-ne.com`).
+- **Changed since the drafts of 12 October and 13 November:** on ISO-NE's page, nothing (the sentence and the address stand; www.iso-ne.com still has no robots file, HTTP 404). In the ERW: the letter of 13 November lists 32 tables, internal ones among them; the register holds 30 as "license needed" and 7 internal, and the rows have grown.
+- **The contact:** info@iso-ne.com, which ISO-NE's own page names for permission "to use a graph, chart, or other image on this website" (https://www.iso-ne.com/legal-privacy, 14 December 2026). The page names no contact for data as such. Its contact page (https://www.iso-ne.com/about/contact, 14 December 2026) names the general one: "Contact Participant Support and Solutions at (413) 540-4220 or AskISO@iso-ne.com".
+- **Before sending, check the letter's last line against the record.** It speaks of the ERW's pages only. `docs/reviews/held-public-2026-11-30.md` found the held tables readable in the live set with the public key on 30 November (its section 4; closing it "is a person's act"; not checked today), and ISO-NE's hourly prices in page files of the public repository, which chain 795 emptied the same day (commit `c87c954b6`; the earlier versions are in the repository's history). The Roundups of weeks 39 to 45 printed ISO-NE's figures and were e-mailed (`docs/reviews/rulings-defaults-2026-11-17.md`, line 432).
+
+**To:** ISO New England, info@iso-ne.com
+
+**Subject:** Permission to show figures derived from ISO New England's public market data in an open research record
+
+Hello,
+
+I am [name], [role and affiliation]. I work on the Energy Research Warehouse (ERW), a citable record of the US energy system, built as a Stanford independent study. It is an open research project and sells nothing. Its code is public at [repository address].
+
+From your public reports the ERW holds day-ahead and real-time prices for the eight load zones and the Internal Hub, and the interconnection queue (4 tables, 119,741 rows). Zone load and reserve prices are held internally.
+
+Your Legal and Privacy page says "Any duplication of the Content or non-personal use may violate copyright, trademark, and other laws", and names this address for permission. So I ask:
+
+- May a non-commercial, open research record show figures derived from your public data (averages, spreads, comparisons between grids, charts), with ISO New England named as the source?
+- Does that need a license or a membership, and at what price?
+- Which request rate or route do you prefer? Today a script reads your reports once a day, and the newest real-time price every 15 minutes.
+
+The ERW offers: attribution in your words; a link to your page beside every series; no redistribution of your raw files, if you prefer; any rate limit you set.
+
+Until you answer, the ERW's pages show none of your figures: each reads "license needed".
+
+Thank you,
+
+[name]
+[role and affiliation]
+[address]
+
+Not sent. The earlier draft above stands as written on its date.

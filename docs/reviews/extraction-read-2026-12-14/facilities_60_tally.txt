@@ -1,0 +1,71 @@
+# Facilities read on 14 December 2026 against the first read of 6 November 2026
+rows then 60; rows now 60; shared 60; new 0; of the 6 November sample not in today's 0
+rows whose grade differs from 6 November in any rubric column: 9
+
+class | 6 November (shared rows) | today, shared rows | today, new rows | today, all
+not a facility | 5 | 4 | 0 | 4
+operator missed | 3 | 3 | 0 | 3
+operator wrong | 2 | 2 | 0 | 2
+site missed or wrong | 1 | 1 | 0 | 1
+state missed or wrong | 5 | 4 | 0 | 4
+MW missed or wrong | 0 | 0 | 0 | 0
+MW basis unstated (IT or total) | 14 | 14 | 0 | 14
+status missed | 9 | 10 | 0 | 10
+status wrong | 3 | 3 | 0 | 3
+power source missed or wrong | 2 | 1 | 0 | 1
+utility missed or wrong | 0 | 0 | 0 | 0
+timeline missed | 2 | 1 | 0 | 1
+timeline wrong (a year of another event) | 0 | 1 | 0 | 1
+confidence too high | 0 | 0 | 0 | 0
+confidence too low | 6 | 6 | 0 | 6
+join wrong (an operator site or queue position the words do not support) | no column then | 0 | 0 | 0
+rows clean on every rubric field | 30 | 31 | 0 | 31
+
+the notes' tags (no column for them in the rubric of 6 November; today's rows)
+a country the words name, no country and no US state stored | 26 | G003 G005 G006 G007 G008 G013 G014 G017 G019 G020 G021 G023 G024 G025 G026 G030 G033 G035 G038 G041 G042 G044 G049 G050 G054 G056
+two or more places in one row (the 6 November report counted 3 by hand: F051, F053, F056) | 3 | G051 G053 G056
+stored mw_basis unstated where the words give a tenant's share or a phase | 2 | G006 G018
+the 6 November report's class 13 (a year of another event, F010) was counted by hand: its CSV says timeline ok
+
+the grades that differ, row by row (column then>now)
+G010 F010 | power_source missed>ok; timeline ok>wrong
+G017 F017 | not_a_facility 1>0; confidence_fit ok>too_low
+G018 F018 | status ok>missed
+G024 F024 | status missed>ok
+G027 F027 | timeline missed>ok
+G029 F029 | state missed>ok
+G048 F048 | not_a_facility 0>1
+G053 F053 | not_a_facility 1>0
+G054 F054 | status ok>missed; confidence_fit too_low>ok
+
+# Outside the sample: the 32 rows extracted after 6 November 2026 (fields_version 2236); read 30, story not in today's news_stories.csv 2
+of them first seen after 6 November: 6
+class | rows read with the fault | rows
+not a facility | 0 | 
+operator missed | 1 | X23
+operator wrong | 0 | 
+site missed or wrong | 3 | X10 X16 X21
+state missed or wrong | 0 | 
+MW missed or wrong | 1 | X15
+MW basis unstated (IT or total) | 9 | X04 X09 X11 X12 X15 X16 X22 X23 X27
+status missed | 0 | 
+status wrong | 3 | X13 X23 X29
+power source missed or wrong | 1 | X19
+utility missed or wrong | 1 | X08
+timeline missed | 0 | 
+timeline wrong (a year of another event) | 0 | 
+confidence too high | 0 | 
+confidence too low | 2 | X06 X18
+join wrong (an operator site or queue position the words do not support) | 0 | 
+rows clean on every rubric field | 19 |
+
+# Today's tables (stored values, no reading)
+datacenter_facilities rows 462; by kinds {'operator': 264, 'news': 193, 'queue': 3, 'operator;news': 2}
+datacenter_projects rows 195; fields_version {'upgraded': 163, '2236': 32}; extracted after 2026-11-06 32; first seen after 2026-11-06 6
+the sample's 60 project rows: fields_version {'upgraded': 60}; latest extracted_at 2026-11-05
+facility rows with more than one member 2; of them in the sample 0
+project rows with a country stated 16 ({'Australia': 5, 'India': 3, 'UK': 2, 'Qatar': 1, 'South Korea': 1, 'Germany': 1, 'Denmark': 1, 'Finland': 1, 'Singapore': 1})
+of them rows whose datacenter_facilities row has an empty country 16
+project rows with neither a US state nor a country 112; of them fields_version upgraded 108
+project rows with a status 109 {'announced': 61, 'under_construction': 15, 'applied': 12, 'cancelled': 8, 'operating': 7, 'permitted': 6}; without 86; without among fields_version upgraded 77 of 163, among 2236 9 of 32
+project rows with MW 57; stored mw_basis {'unstated': 53, 'total': 2, 'tenant': 2}

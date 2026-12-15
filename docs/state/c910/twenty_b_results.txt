@@ -1,0 +1,81 @@
+asked on 14 December 2026 | {"answered": 15, "refused": 2, "for the planner": 3, "right_refusals": 1, "usd": 0.0, "questions": 20, "reproduced": 15}
+
+m01 [prices; expect answer] ANSWERED by premium_years_count | reproduced True | 0.7 s
+  Q: In how many of the last four years was the Texas evening premium at least 8 dollars per MWh?
+  A: The Texas evening premium was at or above USD 8.00 per MWh in 3 of the 4 whole years from 2022 to 2025: 2022, 2024, 2025
+
+m02 [prices; expect refuse] ANSWERED by premium_years_count | reproduced True | 0.7 s
+  Q: In how many of the last five years was the evening premium at ERCOT's West hub above 10 dollars per MWh?
+  A: The Texas evening premium was above USD 10.00 per MWh in 2 of the 5 whole years from 2021 to 2025: 2022, 2025
+
+m03 [oil; expect answer] ANSWERED by spot_price_years | reproduced True | 0.8 s
+  Q: What did Brent crude average in each of the last four whole years?
+  A: Brent crude averaged USD 69.14 per barrel in 2025, the latest of the whole years 2022 to 2025; the largest change from one year to the next was a fall of USD 18.56 (18.4%) from 2022 to 2023
+
+m04 [gas; expect refuse] ANSWERED by spot_price_years | reproduced True | 0.8 s
+  Q: What did Henry Hub average in each of the last five winters?
+  A: Henry Hub natural gas averaged USD 3.52 per MMBtu in 2025, the latest of the whole years 2021 to 2025; the largest change from one year to the next was a fall of USD 3.91 (60.7%) from 2022 to 2023
+
+m05 [oil; expect answer] ANSWERED by spot_price_years | reproduced True | 0.9 s
+  Q: What did WTI crude average in each year since 2019, and what was the largest change from one year to the next?
+  A: WTI crude at Cushing averaged USD 65.39 per barrel in 2025, the latest of the whole years 2019 to 2025; the largest change from one year to the next was a rise of USD 28.97 (74.0%) from 2020 to 2021
+
+m06 [prices; expect answer] ANSWERED by ercot_as_price_year | reproduced True | 1.0 s
+  Q: What did ECRS pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?
+  A: ERCOT Contingency Reserve Service (ECRS) in ERCOT's day-ahead market paid an average of USD 2.46 per MW per hour in 2025 against USD 8.23 in 2024, USD 5.77 less
+
+m07 [prices; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What did regulation up pay on average in ERCOT in July 2025, in dollars per MW per hour?
+  A: 
+
+m08 [prices; expect unsure] REFUSED | 0.0 s
+  Q: What did regulation up and regulation down pay on average in ERCOT in 2025?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one reserve product; this answer reads one.
+
+m09 [storage; expect answer] ANSWERED by battery_fleet_years | reproduced True | 1.2 s
+  Q: How many MW of battery storage were operating in CAISO at the end of each of the last four years?
+  A: Battery storage operating in CAISO's balancing area rose from 4,990 MW at the end of 2022 to 15,777 MW at the end of 2025; in October 2026, the latest month held, it was 17,266 MW
+
+m10 [storage; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: How many MW of battery storage were operating in Texas at the end of each of the last five years?
+  A: 
+
+m11 [power; expect refuse] ANSWERED by capacity_by_technology | reproduced True | 1.5 s
+  Q: How many MW of solar were operating in the United States at the end of each of the last five years?
+  A: In October 2026, 175,075 MW of solar generating capacity (nameplate) was operating in the US, 8,436 generators EIA-860M lists; 174,090 MW net in summer
+
+m12 [transmission; expect answer] ANSWERED by queue_outcomes | reproduced True | 1.2 s
+  Q: Of the battery projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+  A: Of the 201 battery projects that had left ERCOT's interconnection queue by the end of 2025, 31.8% had reached operation and 68.2% had withdrawn (Berkeley Lab's Queued Up file)
+
+m13 [transmission; expect refuse] REFUSED | 0.0 s
+  Q: Of the projects that have left PJM's interconnection queue, what share withdrew?
+  A: The warehouse holds no table that answers this question as it is asked. Not held: PJM's prices and queues are not in the tables the ERW answers from.
+
+m14 [transmission; expect answer] ANSWERED by queue_outcomes | reproduced True | 1.2 s
+  Q: Of the projects that have left the Southwest Power Pool's interconnection queue, what share of the MW reached operation?
+  A: Of the 2,145 projects that had left the Southwest Power Pool's interconnection queue by the end of 2025, 13.9% had reached operation and 86.1% had withdrawn (Berkeley Lab's Queued Up file)
+
+m15 [transmission; expect unsure] ANSWERED by interconnection_time_grids | reproduced True | 0.7 s
+  Q: How long did battery projects take from interconnection request to operation in CAISO versus ERCOT?
+  A: Battery projects that reached commercial operation in 2021 to 2025 took a median 84.5 months in CAISO (22 projects) and 47.3 months in ERCOT (37 projects) from interconnection request to operation
+
+m16 [transmission; expect unsure] ANSWERED by interconnection_time_grids | reproduced True | 0.8 s
+  Q: How long did gas projects take from interconnection request to operation in ERCOT compared with the Southeast?
+  A: Gas projects that reached commercial operation in 2021 to 2025 took a median 32.4 months in ERCOT (25 projects) and 35.3 months in the Southeast (15 projects) from interconnection request to operation
+
+m17 [storage; expect answer] ANSWERED by battery_month_revenue | reproduced True | 0.7 s
+  Q: What did an 8-hour battery in ERCOT earn per MW in each of the last six months?
+  A: A modeled 8-hour battery at ERCOT's hub average (HB_HUBAVG) earned between USD 4,251 per MW (June 2026) and USD 10,761 per MW (April 2026) a month from April 2026 to September 2026, with perfect foresight: the lowest month was USD 6,510 per MW below the highest
+
+m18 [storage; expect answer] ANSWERED by battery_month_revenue | reproduced True | 0.7 s
+  Q: What did a 2-hour battery in ERCOT earn per MW in each of the last twelve months on the day-ahead schedule?
+  A: A modeled 2-hour battery at ERCOT's hub average (HB_HUBAVG) earned between USD 2,199 per MW (February 2026) and USD 11,330 per MW (January 2026) a month from October 2025 to September 2026, on the day-ahead schedule: the lowest month was USD 9,131 per MW below the highest
+
+m19 [storage; expect refuse] FOR THE PLANNER | 0.0 s
+  Q: What did a 2-hour battery in ERCOT earn per MW in 2025?
+  A: 
+
+m20 [storage; expect answer] ANSWERED by battery_capacity | reproduced True | 1.7 s
+  Q: How many MW of battery storage were operating in Arizona, against Nevada?
+  A: In October 2026, 6,888 MW of battery storage was operating in Arizona (62 battery generators EIA-860M lists), 25,020 MWh of energy, 3.63 hours at full power; In October 2026, 2,104 MW of battery storage was operating in Nevada (18 battery generators EIA-860M lists), 6,366 MWh of energy, 3.03 hours at full power

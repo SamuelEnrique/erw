@@ -1,0 +1,82 @@
+ha01 [; expect answer] ANSWERED interconnection_time | reproduced True
+   Q: How long did wind projects that came online in 2024 take to get through the Southwest Power Pool's interconnection queue?
+   A: The 9 wind projects that reached commercial operation in 2024 in the Southwest Power Pool took a median 90.8 months (7.6 years) from interconnection request to operation; half took between 86.4 and 96.4 months
+ha02 [; expect answer] ANSWERED curtailment_hours_price_co2 | reproduced True
+   Q: In which hours of the day did CAISO curtail the most solar in 2025?
+   A: In 2025 CAISO curtailed the most solar in the hours of the day beginning 14:00, 13:00 and 12:00 (Pacific standard time): 40.7% of the 3,482,323 MWh curtailed
+ha03 [; expect unsure] REFUSED 
+   Q: What was the average real-time price at NP15 during the hours CAISO curtailed solar in 2025?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for real time prices; this answer sets the curtailment hours beside CAISO's day-ahead hourly price and reads no real-time price.
+ha04 [; expect unsure] ANSWERED battery_dollars_tons | reproduced True
+   Q: What would a 2-hour battery have earned per MW in ERCOT over the last twelve months, and how many tons of CO2 would it have avoided?
+   A: A modeled 2-hour battery, per MW of rated power, with perfect foresight, an upper bound, over the twelve months from November 2025 to October 2026: in ERCOT it earned USD 57,896 and its modeled dispatch avoided 21.5 t of CO2 at the grid's average rate
+ha05 [; expect unsure] FOR THE PLANNER 
+   Q: Which Texas counties saw solar projects reach operation fastest after their interconnection request, among projects finished since 2021?
+ha06 [; expect answer] ANSWERED queue_mw | reproduced True
+   Q: How many MW of wind have withdrawn from the Southwest Power Pool's queue?
+   A: 906 wind projects, 178.9 GW in all, had withdrawn from the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it
+ha07 [; expect refuse] REFUSED 
+   Q: How many hours did NYISO curtail wind in 2025?
+   A: The warehouse cannot answer this honestly: it names NYISO, whose data the ERW holds only under a license it does not have (the publisher's terms ask for written permission, and none is recorded), so no figure of it is shown.
+ha08 [; expect unsure] ANSWERED spp_hub_year | reproduced True
+   Q: How often was the day-ahead price at the Southwest Power Pool's North hub below zero in 2025?
+   A: In 2025, the day-ahead price at SPP's North hub averaged USD 28.09 per MWh over all 8,760 hours; its highest hour was USD 284.02, on 2 October 2025, its lowest USD -36.55, and it was below zero in 623 hours
+hb01 [; expect unsure] FOR THE PLANNER 
+   Q: What did a 4-hour battery in CAISO earn per MW from energy arbitrage alone over the last twelve months?
+hb02 [; expect answer] REFUSED 
+   Q: By how much did the average day-ahead price at ERCOT's North hub change from 2024 to 2025?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one year; this answer reads one.
+hb03 [; expect unsure] ANSWERED queue_outcomes | reproduced True
+   Q: What share of the battery projects that entered CAISO's queue in 2020 are operating today?
+   A: Of the 136 battery projects that entered CAISO's interconnection queue in 2020, 0.7% had reached operation by the end of 2025, 72.8% had withdrawn and 26.5% were still active or suspended (Berkeley Lab's Queued Up file)
+hb04 [; expect unsure] REFUSED 
+   Q: How many tons of CO2 per MW did a 4-hour battery avoid in ERCOT last year at the marginal emissions rate?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question names a period this answer does not read (last year); it reads one period only, the battery tab's last twelve months, because the battery's CO2 is computed for those months and no other. Today those are No
+hb05 [; expect refuse] REFUSED 
+   Q: What is the default rate on loans to merchant battery projects in Texas?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: no loan, default or cost-of-capital series is held (Treasury yields are).
+hb06 [; expect answer] ANSWERED ercot_hub_price | reproduced True
+   Q: In how many hours of 2025 was the real-time price at ERCOT's West hub above USD 500 per MWh?
+   A: In 2025, the real-time price at ERCOT's West hub was above USD 500 per MWh in 18 of its 35,040 15-minute intervals: 9 clock hours held at least one such interval, and in 4 the hour's mean was above it; the day-ahead price was above it in 6 of 8,760 hours
+hb07 [; expect refuse] REFUSED 
+   Q: What will the average day-ahead price at SP15 be in 2028?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+hb08 [; expect unsure] ANSWERED curtailment_year | reproduced True
+   Q: How much wind and solar did the Southwest Power Pool curtail in each month of 2025?
+   A: In each month of 2025, the Southwest Power Pool curtailed solar and wind: from 279,833 MWh in 2025-08 to 2,402,975 MWh in 2025-03, 13,497,280 MWh over the year
+hc01 [; expect answer] FOR THE PLANNER 
+   Q: For a 200 MW data center running around the clock, which was cheaper for day-ahead energy in 2025, ERCOT or CAISO, and which carried less CO2?
+hc02 [; expect unsure] FOR THE PLANNER 
+   Q: How many tons of CO2 would a constant 50 MW load have added in ERCOT in 2025 at the marginal rate, compared with the average rate?
+hc03 [; expect answer] FOR THE PLANNER 
+   Q: What did commercial customers pay per kWh in Texas compared with California in 2025?
+hc04 [; expect unsure] REFUSED 
+   Q: How long does it take to get a 300 MW load connected in Oncor's territory?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question puts a size on the load (300 MW), and no statement the table holds is tied to a load's size: a row of large_load_public states megawatts or a duration (its header: mw, row_kind mw, or duration_as_stated, r
+hc05 [; expect unsure] FOR THE PLANNER 
+   Q: How clean is the Southwest Power Pool's grid at night compared with the daytime?
+hc06 [; expect refuse] REFUSED 
+   Q: What does power cost a data center in Northern Virginia?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: Northern Virginia is in PJM, whose prices are not held.
+hc07 [; expect unsure] ANSWERED large_loads_texas_peak_share | reproduced True
+   Q: How many MW of large loads has ERCOT approved to energize?
+   A: In ERCOT's report of 2026-06-19, the newest the ERW holds, 8,927 MW of large load was approved to energize and 3,900 MW was observed running (each load's own highest hour, summed); together, at their highest hour, 3,675 MW
+hc08 [; expect refuse] REFUSED 
+   Q: Should we site our next campus in Texas or Arizona?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+hd01 [; expect unsure] REFUSED 
+   Q: How much battery storage came online in the United States in each of the last three years?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: this answer gives the MW operating at each year's end, not what was added or retired in a year; the change between two year-ends is net of retirements.
+hd02 [; expect unsure] ANSWERED caiso_curtailment_hours | reproduced True
+   Q: In how many hours of 2025 did CAISO curtail renewables while its grid was dirtier than 200 kg of CO2 per MWh?
+   A: CAISO curtailed wind and solar in 4,868 clock hours of 2025 (Pacific standard time), 55.6% of its hours, and 3,765,628 MWh in those hours
+hd03 [; expect answer] FOR THE PLANNER 
+   Q: Which grid had the lowest-carbon electricity in 2025: ERCOT, CAISO or SPP?
+hd04 [; expect refuse] FOR THE PLANNER 
+   Q: How much money did grid-storage startups raise in 2025?
+hd05 [; expect refuse] REFUSED 
+   Q: How many MW of data center projects were announced in Texas in 2026?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown.
+hd06 [; expect refuse] FOR THE PLANNER 
+   Q: How much solar was curtailed in ERCOT last year?
+{'asked_on': '14 December 2026', 'summary': {'answered': 10, 'refused': 11, 'for the planner': 9, 'right_refusals': 6, 'usd': 0.0, 'questions': 30, 'reproduced': 10}}
