@@ -242,3 +242,101 @@ def card(rows, meta, n):      # noqa: F811
     out["why"] += (f" Only the quarter hours and day-ahead hours that start {meta['window']} on Pacific standard time are read, "
                    f"{fmt(meta['window_hours'], 0)} hours a day; on days of daylight saving time the clocks on the wall read an hour later.")
     return out
+
+
+# chain 910 (session 23160, the fifteenth thirty's qe02, a bank power trader's "In 2025, in how many hours did SP15's real-time price settle
+# above its day-ahead price for the same hour?", given the year's means and the intervals below zero). Real time asked above (or below) day-ahead
+# sets each clock hour's real-time price, the mean of its four 15-minute means, against the day-ahead price of the same hour, and counts the
+# hours on each side and the ties; an hour that lacks a quarter hour or its day-ahead price is not paired, and the count of those is given. The
+# 15-minute intervals above the day-ahead price of their hour are counted beside. A level ("more than $10 above") stays refused (AVOID)
+VS_DA_160 = re.compile(r"\b(?:above|over|higher than|exceed\w*|greater than|top\w*|below|under|lower than|beneath)\b[a-z0-9 ',-]{0,30}?\bday[- ]?ahead\b",
+                       re.IGNORECASE)
+_compute_160 = compute
+_numbers_160 = numbers
+_card_160 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    m = VS_DA_160.search(question or "")
+    rows, meta = _compute_160(in_dir, question)
+    if not m:
+        return rows, meta
+    side = "below" if re.match(r"(?:below|under|lower than|beneath)", m.group(0), re.IGNORECASE) else "above"
+    # the engine's words drop "$", so the AVOID "more than $" never meets the question: a margin is refused here, by name
+    if re.search(r"(?:\$|\busd\s*)\s*\d|\b\d[\d,.]*\s*(?:dollars?|usd)\b", question or "", re.IGNORECASE):
+        raise NoData(f"the question asks for real time {side} day-ahead by a margin in dollars; this answer counts the hours real time was {side} "
+                     "the same hour's day-ahead price, by any margin, and gives the mean gap")
+    rows = [dict(r, vs_da=side) for r in rows]
+    meta.update({"vs_da": side, "asks": f"In how many hours over {meta['words']} was the real-time price at CAISO's {meta['hub']} hub {side} its "
+                                         f"day-ahead price for the same hour? ({meta['kind']})"})
+    return rows, meta
+
+
+def _pairs_160(rows):
+    rt, da = {}, {}
+    for r in rows:
+        h = r["interval_start_utc"][:13]
+        if r["market"] == "real-time":
+            rt.setdefault(h, []).append(r["usd_mwh"])
+        else:
+            da[h] = r["usd_mwh"]
+    return {h: (sum(v) / 4, da[h], v) for h, v in rt.items() if len(v) == 4 and h in da}, len(set(rt) | set(da))
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_160(rows)
+    if rows and rows[0].get("vs_da"):
+        pairs, hours = _pairs_160(rows)
+        out.update({"paired_hours": len(pairs), "unpaired_hours": hours - len(pairs),
+                    "rt_above_da_hours": sum(1 for a, b, _ in pairs.values() if a > b),
+                    "rt_below_da_hours": sum(1 for a, b, _ in pairs.values() if a < b),
+                    "rt_equal_da_hours": sum(1 for a, b, _ in pairs.values() if a == b),
+                    "rt_above_da_intervals": sum(1 for _, b, v in pairs.values() for x in v if x > b),
+                    "paired_intervals": 4 * len(pairs),
+                    "rt_less_da_mean_usd": round(sum(a - b for a, b, _ in pairs.values()) / len(pairs), 6) if pairs else None})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_160(rows, meta, n)
+    side = meta.get("vs_da")
+    if not side:
+        return out
+    h, w = meta["hub"], meta["words"]
+    first = (n["rt_above_da_hours"], "above") if side == "above" else (n["rt_below_da_hours"], "below")
+    other = (n["rt_below_da_hours"], "below") if side == "above" else (n["rt_above_da_hours"], "above")
+    lead = (f"Over {w}" + (f", {meta['window']} each day on Pacific standard time (UTC-8 all year)" if meta.get("window") else "")
+            + f", the real-time price at CAISO's {h} hub was {first[1]} its day-ahead price for the same hour in {fmt(first[0], 0)} of "
+            f"{fmt(n['paired_hours'], 0)} hours, and {other[1]} it in {fmt(other[0], 0)}"
+            + (f" (equal in {fmt(n['rt_equal_da_hours'], 0)})" if n["rt_equal_da_hours"] else "")
+            + f"; on average real time ran USD {fmt(abs(n['rt_less_da_mean_usd']), 2)} per MWh {'above' if n['rt_less_da_mean_usd'] >= 0 else 'below'} "
+            f"day-ahead. Of the {fmt(n['paired_intervals'], 0)} 15-minute intervals of those hours, {fmt(n['rt_above_da_intervals'], 0)} were above "
+            "their hour's day-ahead price")
+    if meta.get("caiso_alone"):
+        lead += "; the question names no hub, so SP15 is read"
+    out["subtitle"] = lead
+    out["why"] += (" An hour's real-time price is the mean of its four 15-minute means; it is set against the day-ahead price of the same hour, "
+                   f"and an hour lacking a quarter hour or its day-ahead price is not paired ({fmt(n['unpaired_hours'], 0)} here).")
+    out["chart"] = {"kind": "bars_free", "x": ["real time above day-ahead", "real time below day-ahead", "equal"],
+                    "x_label": f"CAISO {h}, {w}: clock hours", "y_left_label": "hours", "decimals": 0,
+                    "series": [{"name": "Hours", "type": "bar", "unit": "count",
+                                "values": [n["rt_above_da_hours"], n["rt_below_da_hours"], n["rt_equal_da_hours"]]}]}
+    out["callouts"] = [callout(f"CAISO {h}, {w}", f"hours real time {first[1]} day-ahead", fmt(first[0], 0), "of hours paired",
+                               fmt(n["paired_hours"], 0))]
+    return out
+
+
+PY = PY + '''if "vs_da" in d.columns:      # session 23160: each clock hour's real-time mean against the same hour's day-ahead price
+    rt4 = rt.groupby("h")["usd_mwh"].agg(["mean", "count"])
+    da1 = da.assign(h=lambda x: x["interval_start_utc"].str[:13]).set_index("h")["usd_mwh"]
+    p = rt4[rt4["count"] == 4].join(da1.rename("da"), how="inner")
+    print("paired_hours=%d" % len(p))
+    print("unpaired_hours=%d" % (len(set(rt["h"]) | set(da1.index)) - len(p)))
+    print("rt_above_da_hours=%d" % (p["mean"] > p["da"]).sum())
+    print("rt_below_da_hours=%d" % (p["mean"] < p["da"]).sum())
+    print("rt_equal_da_hours=%d" % (p["mean"] == p["da"]).sum())
+    q = rt[rt["h"].isin(p.index)].join(p["da"], on="h")
+    print("rt_above_da_intervals=%d" % (q["usd_mwh"] > q["da"]).sum())
+    print("paired_intervals=%d" % len(q))
+    print("rt_less_da_mean_usd=%.6f" % (p["mean"] - p["da"]).mean())
+'''
