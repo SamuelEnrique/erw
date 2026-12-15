@@ -1,0 +1,4 @@
+501c501
+< thirty_o_c910.json:qc01	none (none: )	How many MW of coal generating capacity does EIA's latest monthly inventory list as planned to retire in 2026, and in which states?
+---
+> thirty_o_c910.json:qc01	planned_retirements	How many MW of coal generating capacity does EIA's latest monthly inventory list as planned to retire in 2026, and in which states?
