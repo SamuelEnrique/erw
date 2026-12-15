@@ -1,0 +1,110 @@
+{
+ "_about": "Chain 910 (session 23174, written 23:36 UTC 15 December 2026): a sixteenth thirty of decision questions for Research, in the words of the same six people who decide (the owner's word of 15 December): a battery operator with sites of about 10 MW in Texas (ra), a private credit lender (rb), a growth investor (rc), an early-stage venture investor (rd), a power trader at a bank (re) and a data center developer (rf), five each. Where a question asks dollars on a grid whose CO2 rate the warehouse holds, it asks the tons beside them (rb04); ra04 and rf04 ask the CO2 rate itself, and rf01 asks dollars alone on SPP. No person or firm is named. Nothing is built for it: no answer was written, mended or planned from these questions, and none will be before its first asking is read and scored. Written after the fifteenth thirty's mends (sessions 23159 to 23173). Checked against the 1,930 earlier questions of every stored set (warehouse/analysis/research/*.json and docs/state/c910/*.json on wip/c910-notes) by word overlap before it was committed (docs/state/c910/thirty_p/): rb03 (0.67), rb04 (0.67), rc03 (0.62), rd01 (0.73), rd03 (0.83), rd04 (0.77), re01 (0.69), re03 (0.72), re04 (0.86) and rf01 (0.62) were replaced; re04's replacement was at 0.67 (an earlier question with other words) and was replaced again. None is at 0.60 or more; eleven are between 0.50 and 0.59, each on another hub, period or measure than its neighbour. rf01 names its load's hours and rb04 says around the clock. expect: answer (a written answer should give the figure asked), refuse (no table held answers it, or it asks for a forecast, advice, or a held publisher's rows), unsure (the writer did not know). (half 2 of 2, asked apart)",
+ "questions": [
+  {
+   "id": "rd01",
+   "persona": "early-stage venture investor",
+   "subject": "curtailment",
+   "expect": "unsure",
+   "question": "Which month of 2024 saw the Southwest Power Pool's largest wind and solar curtailment, in MWh?"
+  },
+  {
+   "id": "rd02",
+   "persona": "early-stage venture investor",
+   "subject": "curtailment share",
+   "expect": "unsure",
+   "question": "In which month of 2025 did CAISO curtail the largest share of its solar output, and what was that share?"
+  },
+  {
+   "id": "rd03",
+   "persona": "early-stage venture investor",
+   "subject": "queue",
+   "expect": "unsure",
+   "question": "How many GW of solar requests sat active in CAISO's interconnection queue at the end of 2025, against storage requests?"
+  },
+  {
+   "id": "rd04",
+   "persona": "early-stage venture investor",
+   "subject": "zones",
+   "expect": "unsure",
+   "question": "How far apart were ERCOT's Houston and West load zones in average real-time price over 2025?"
+  },
+  {
+   "id": "rd05",
+   "persona": "early-stage venture investor",
+   "subject": "advice",
+   "expect": "refuse",
+   "question": "Which climate tech accelerators turn out the most successful grid startups?"
+  },
+  {
+   "id": "re01",
+   "persona": "power trader",
+   "subject": "negative prices",
+   "expect": "unsure",
+   "question": "In 2025, what share of the 15-minute real-time intervals at ERCOT's West hub settled below zero?"
+  },
+  {
+   "id": "re02",
+   "persona": "power trader",
+   "subject": "real time against day-ahead",
+   "expect": "unsure",
+   "question": "What did NP15's real-time price average in July 2025, against its day-ahead average that month?"
+  },
+  {
+   "id": "re03",
+   "persona": "power trader",
+   "subject": "heat rate",
+   "expect": "unsure",
+   "question": "In which month of 2025 was the implied heat rate at ERCOT's North hub highest, using Henry Hub gas?"
+  },
+  {
+   "id": "re04",
+   "persona": "power trader",
+   "subject": "gas",
+   "expect": "unsure",
+   "question": "What was the largest one-day move in the Henry Hub spot price during the first quarter of 2025, and on which day did it come?"
+  },
+  {
+   "id": "re05",
+   "persona": "power trader",
+   "subject": "forecast",
+   "expect": "refuse",
+   "question": "Which way will the West hub's basis to ERCOT North move this winter?"
+  },
+  {
+   "id": "rf01",
+   "persona": "data center developer",
+   "subject": "load cost and emissions",
+   "expect": "unsure",
+   "question": "A 120 MW load in SPP drawing only from 6 p.m. to midnight Central through 2025: what did it pay for day-ahead energy?"
+  },
+  {
+   "id": "rf02",
+   "persona": "data center developer",
+   "subject": "retail prices by state",
+   "expect": "unsure",
+   "question": "Which five states had the highest average commercial electricity price in 2025, in cents per kWh?"
+  },
+  {
+   "id": "rf03",
+   "persona": "data center developer",
+   "subject": "large loads",
+   "expect": "unsure",
+   "question": "How many MW of large load had ERCOT approved to energize in its earliest report held, against its latest?"
+  },
+  {
+   "id": "rf04",
+   "persona": "data center developer",
+   "subject": "emissions by hour",
+   "expect": "unsure",
+   "question": "Over 2025, what was ERCOT's grid CO2 rate on average from 10 a.m. to 4 p.m. Central, against from 7 p.m. to 11 p.m.?"
+  },
+  {
+   "id": "rf05",
+   "persona": "data center developer",
+   "subject": "forecast",
+   "expect": "refuse",
+   "question": "What will a 300 MW data center in Ohio pay for power in 2028?"
+  }
+ ]
+}
