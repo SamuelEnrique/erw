@@ -11,6 +11,9 @@ Review page for Samuel: `docs/reviews/review-2026-12-15-large-load.md`.
 
 ## State, newest first
 
+- 11:36 UTC: coverage sheet gains the quarters listed and not read; method draft names Item 7.01 and the coverage
+  sheet; one stage (AEP's Piketon campus) put to Samuel on the review page. All of C925-1's tooling is ready; the
+  chain waits on chain 900's fetch (`wip/c925-extract` not pushed).
 - 11:31 UTC (session 24119): FirstEnergy's company-wide deck column ("FE") no longer taken for a state; Part D ranks
   US state codes only, and its sheet names how the ERW last read each commission. Part D tried on the interim rows
   (`runs/c925/part_d_interim.csv`, for review). 26 tests pass. `wip/c925-extract` not yet pushed.

@@ -4,6 +4,15 @@ Portable laptop, one window, sessions 24100 on, branch `wip/c925-large-load`. In
 20 December is honoured (no page, no landing, no table written from here). Model spend USD 0. Every figure below is
 counted again by `runs/c925/review_counts.py` into `docs/state/c925/review_counts.csv`. Newest first.
 
+## 11:33 UTC: one stage for your ruling
+
+- **For your ruling:** AEP's 10-Q of 28 October 2026 says Ohio Power, its transmission company and a customer signed
+  definitive agreements to build three transmission lines for a data-center campus in Piketon, Ohio, which it calls
+  proposed; the next sentence gives the load served first. The reader puts both figures under agreement, from the
+  sentence's agreement words. Read the other way, the campus is proposed and the agreements are for the lines, not
+  for service. The row keeps the filing's words either way; the class is yours to set.
+- The coverage sheet now names, for each parent, the quarters the work list holds and those not read.
+
 ## 11:31 UTC: FirstEnergy's company-wide column is not a state
 
 - FirstEnergy's deck has a company-wide column headed "FE"; its rows had carried "FE" as their state. They now carry
