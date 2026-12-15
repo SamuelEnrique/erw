@@ -1,0 +1,18 @@
+Q: Which year since 2021 saw the most wind curtailment in the Southwest Power Pool?
+   curtailment_years | Of the whole years 2021 to 2025, the Southwest Power Pool curtailed the most wind in 2024: 15,568,332 MWh; the least in 2021, 6,353,740 MWh
+Q: In which year did CAISO curtail the most solar, over the last five years?
+   curtailment_years | Of the whole years 2021 to 2025, CAISO curtailed the most solar in 2025: 3,482,323 MWh; the least in 2021, 1,426,326 MWh
+Q: How much wind did the Southwest Power Pool curtail each year from 2021 to 2025?
+   curtailment_years | In each whole year from 2021 to 2025, the Southwest Power Pool curtailed wind: 2021 6,353,740 MWh; 2022 11,235,614 MWh; 2023 11,423,441 MWh; 2024 15,568,332 MWh; 2025 13,389,378 MWh. The most was in 2024, the least in 2021
+Q: Which year since 2020 had the least solar curtailment in CAISO?
+   curtailment_years | Of the whole years 2020 to 2025, CAISO curtailed the least solar in 2021: 1,426,326 MWh; the most in 2025, 3,482,323 MWh
+Q: Which year saw the most wind curtailment in the Southwest Power Pool?
+   curtailment_years | Of the whole years 2019 to 2025, the Southwest Power Pool curtailed the most wind in 2024: 15,568,332 MWh; the least in 2019, 1,189,172 MWh
+Q: Which year since 2016 saw the most wind curtailment in the Southwest Power Pool?
+   research_refusal | The warehouse holds no table that answers this question as it is asked. Not held: the Southwest Power Pool's wind curtailment is not held for every month of 2018 (11 of 12 months); a year is read only when every one of its months is held, and no month is filled.
+Q: Which year saw the most curtailment in ERCOT?
+   research_refusal | The warehouse holds no table that answers this question as it is asked. Not held: no curtailment figure is held for ERCOT (ERCOT publishes no figure of the wind or solar it curtailed that the warehouse holds); curtailment is held for CAISO and the Southwest Power Pool.
+Q: How much wind did the Southwest Power Pool curtail in 2024?
+   curtailment_year | In 2024, the Southwest Power Pool curtailed 15,568,332 MWh of wind, up 36.3% from 11,423,441 MWh in 2023; the most in a month was 2,559,933 MWh, in 2024-04
+Q: Where did curtailment of wind and solar rise fastest in the last two years, among the grids held?
+   curtailment_rise_grids | Of the grids held, curtailment of wind and solar rose fastest in CAISO: 5.63 million MWh in the twelve months to 2026-11, 64% more than the 3.44 million MWh two years before
