@@ -1,0 +1,4 @@
+[{"key": "od04", "question": "How many large-load projects does ERCOT's latest report list, and how many MW do they request in all?"},
+ {"key": "req", "question": "How many MW of large load have requested interconnection in ERCOT?"},
+ {"key": "held", "question": "How many MW of large load had ERCOT approved to energize, and how many were observed running, in its latest report held?"},
+ {"key": "share", "question": "How much of the large load ERCOT has approved to energize was drawing power at its joint peak?"}]

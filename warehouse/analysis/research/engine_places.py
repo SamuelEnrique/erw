@@ -143,8 +143,8 @@ NOT_HELD_RE = NOT_HELD_RE + [
 
 # chain 910 (session 23129, the thirteenth thirty's oc05, a growth investor's "Which listed independent power producers stand to gain most from
 # data center demand over the next three years?", and od05, an early-stage investor's "Which climate funds have the most dry powder left for
-# grid software startups?", each sent to the planner, naming nothing). Which company stands to gain is a forecast and a judgment, and no
-# company's accounts or share prices are held; a fund's capital left to invest, its size or what it raised is held in no table (checked
+# grid software startups?", each sent to the planner, naming nothing). Which company stands to gain is a forecast and a judgment, which
+# no table holds; a fund's capital left to invest, its size or what it raised is held in no table (checked
 # against the coverage file on 15 December 2026: no fund, investor or limited-partner table; companies' filed statement lines are held
 # (equity_fundamentals_quarterly, SEC EDGAR) and no share price)
 NOT_HELD_RE = NOT_HELD_RE + [
@@ -156,4 +156,19 @@ NOT_HELD_RE = NOT_HELD_RE + [
                 r"deploy\w*|commit\w*|capital|most|biggest|largest)\b"),
      "no figure of investment funds is held (their size, the capital they raised or have left to invest); the ERW's deals tracker rests on news "
      "outlets' text and is held until they permit it (license needed)"),
+]
+
+# chain 910 (session 23131, the thirteenth thirty's od04, a data center developer's "How many large-load projects does ERCOT's latest report
+# list, and how many MW do they request in all?", given no answer: the large-load answer leaves a count of projects aside). ERCOT's Large Load
+# Interconnection Status Update shows its queue by status (the count of requests and the MW they ask for) only as a picture of a chart, and
+# the ERW reads no number off a picture (the header of ercot_large_load_status says so); what each report states in words is held, and the
+# reason names it, without figures, so that it stays true as reports are added
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"^(?=.*\b(?:ercot|texas)\b)(?=.*\blarge[- ]loads?\b)(?:.*\b(?:how many|number of|count of)\b[a-z0-9 ,'-]{0,40}"
+                r"\b(?:projects|requests|applications|submissions|customers|sites)\b|.*\bmw (?:do|did|does) (?:they|those|these|the projects|the requests) "
+                r"(?:request|ask|seek)|.*\b(?:requested|request in all|in the queue)\b)"),
+     "ERCOT's large-load reports show their queue (the count of requests and the MW they ask for) only as a picture of a chart, and the ERW "
+     "reads no number off a picture. Held, from each monthly report's own words: the MW of large load approved to energize and the MW observed "
+     "running (ercot_large_load_status), asked as \"How many MW of large load had ERCOT approved to energize, and how many were observed "
+     "running, in its latest report held?\""),
 ]
