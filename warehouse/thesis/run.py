@@ -1131,6 +1131,11 @@ MARKET_RESEARCH_2 = (
     # had agreed on 26 May 2026 to combine with Voltera and was part of Voltera from 30 June 2026)
     "For a private company, read its own news of the twelve months for a merger, an acquisition or a new owner, with the "
     "date it closed; a company merged or bought is written as part of its new owner from that date. "
+    # chain 930 (C49, both readers of uranium try 2 of chain 930: Centrus's target of 96 cascades of 8 December 2026,
+    # Cameco's agreement to buy GLE's output and the HALEU contracts of September to November, none yet in a quarterly
+    # report, missing)
+    "For each company named, read its own news releases of the last sixty days, which no quarterly report yet holds, "
+    "for a contract, a plant's start or stop, a purchase or a new target, each with its date. "
     # chain 825 (the verdicts on run 1a6cba: "32 uprates expected through 2026" was the regulator's 32 applications expected
     # through 2032; the uprate suppliers, where venture money enters, were absent)
     "Where the niche's projects pass through a regulator or an agency with its own published list or count (applications "
@@ -2200,6 +2205,13 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
         "When a cited page gives a running count for the current year (a stock or a total to a day), the Fact sets the "
         "year's gain so far against the whole gain of the year before, and a title never says the latest year rose most "
         "when the gain so far is smaller. "
+        # chain 930 (C48, both readers of uranium try 2 of chain 930: "foreign-origin uranium fell by about a sixth" while
+        # all purchases fell 16% and the US share slipped from 8% to 7%; "foreign enrichment fell by a fifth" while
+        # Russia's share of it rose from 20% to 26%)
+        "When a trend's series is a part of a whole the notes or the tables also give (a part by origin, by source, by "
+        "kind), the Fact gives the part's share of the whole in both years beside its amount, and the title follows the "
+        "share when the whole moved too: a part that fell only as the whole fell is never titled as a fall; when the notes "
+        "give a named part (one country, one fuel) whose share moved the other way, the Fact says so with both shares. "
         # chain 930 (C31, reader b of RNG try 2 of chain 930: August 2026's D3 RINs set against August 2021's across EPA's
         # rule of 2025 that counts renewable natural gas's RINs at pipeline injection)
         "When the notes say a series' counting rule or definition changed in a year, its longer change is taken from that "

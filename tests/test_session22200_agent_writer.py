@@ -465,6 +465,13 @@ class CallBDeals(unittest.TestCase):
         self.assertIn("year's gain so far against the whole gain of the year before", self.SRC)
         self.assertIn("a company merged or bought", R.MARKET_RESEARCH_2)
 
+    def test_a_part_of_a_whole_is_titled_by_its_share(self):
+        """C48 and C49, both readers of uranium try 2 of chain 930: a part that fell as the whole fell titled a fall,
+        Russia's rising share hidden; the year's last releases missing."""
+        self.assertIn("a part that fell only as the whole fell is never titled as a fall", self.SRC)
+        self.assertIn("whose share moved the other way, the Fact says so with both shares", self.SRC)
+        self.assertIn("news releases of the last sixty days", R.MARKET_RESEARCH_2)
+
     def test_a_change_under_one_percent_is_little_changed(self):
         """C39, both readers of geothermal try 2 of chain 930: 9.0 MW (0.3%) written as a fall after years of rises."""
         self.assertIn("written as little changed, never as a ", self.SRC)

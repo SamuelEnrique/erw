@@ -1,7 +1,7 @@
 Written in chain 930 (lab-desktop window 2) by an agent of this session from Thesis Builder's writer packet and primary pages read on 15 December 2026 (Way 2), not by the tool's writer.
 
 # Geothermal power in the US
-Run c930-geo-try3 | geography United States | built 2026-12-15T12:42:26Z | 44 sources cited
+Run c930-geo-try3 | geography United States | built 2026-12-15T12:42:26Z | 43 sources cited
 
 ## Scope and definitions
 Definition: Geothermal power in the US is electricity made at US power plants from heat underground, brought to the surface as steam, hot water or a working fluid from natural hydrothermal reservoirs, engineered reservoirs or closed loops of pipe. [S137, S136]
@@ -40,14 +40,14 @@ Chart: US geothermal capacity in operation (the year's monthly average, EIA) (MW
 Source: EIA, via ERW table eia_capacity_factors_annual, retrieved 23 October 2026.
 Values (period: value): 2015-01-01: 2523; 2016-01-01: 2516.6; 2017-01-01: 2460.4; 2018-01-01: 2391.5; 2019-01-01: 2535.2; 2020-01-01: 2561.5; 2021-01-01: 2588.5; 2022-01-01: 2616; 2023-01-01: 2670.6; 2024-01-01: 2690.2; 2025-01-01: 2681.2
 
-### 3. December geothermal capacity factor almost matched December 2024, under 2023 peak
+### 3. Geothermal capacity factor rose in September 2026 against September 2025
 Fact: The capacity factor of US geothermal generators was 68.7% in December 2025, against 68.8% in December 2024, and 5.0 points below its highest value, 73.7% in November 2023; in 2025 it ranged from 63.3% in August to 69.9% in January, and its lowest value was 60.4% in July 2024. The Electric Power Monthly gives 70.4% for September 2026 (preliminary), against 63.9% in September 2025. [E3, S140]
 Chart: US geothermal capacity factor in the month (EIA) (percent), 36 values, 2023-01-01 to 2025-12-01; series id erw:eia_capacity_factors_monthly|eia_epa_cf:geothermal:all|capacity_factor
 Source: EIA, via ERW table eia_capacity_factors_monthly, retrieved 23 October 2026.
 Values (period: value): 2023-01-01: 71.2; 2023-02-01: 72.4; 2023-03-01: 73.2; 2023-04-01: 70.6; 2023-05-01: 66.9; 2023-06-01: 66.5; ...: ...; 2025-01-01: 69.9; 2025-02-01: 67.8; 2025-03-01: 64.5; 2025-04-01: 68.1; 2025-05-01: 63.8; 2025-06-01: 65.1; 2025-07-01: 63.5; 2025-08-01: 63.3; 2025-09-01: 63.9; 2025-10-01: 66.1; 2025-11-01: 66.7; 2025-12-01: 68.7
 
 ## Capital
-The largest public money in these rows is the Department of Energy's selection of the University of Utah's enhanced geothermal test at Dixie Valley West, Nevada, for up to USD 25 million in September 2026, beside up to USD 9.7 million for its Cove Fort project in Utah, both subject to award negotiations. The largest financings from private investors are Fervo Energy's initial public offering of May 2026, approximately USD 2.174 billion gross, Ormat Technologies' share offering of December 2026, approximately USD 592.9 million net (estimated), and Fervo's Series E of December 2025, USD 462 million led by B Capital; Ormat's convertible notes of March 2026, approximately USD 853.6 million net (estimated), are in part a refinancing of its notes due 2027. [S124, S102, S107, S103, S110]
+The largest public money of the twelve months was the Department of Energy's selection of 21 geothermal projects for more than USD 99 million in September 2026, among them the University of Utah's enhanced geothermal test at Dixie Valley West, Nevada, for up to USD 25 million and its Cove Fort project in Utah for up to USD 9.7 million, both subject to award negotiations. The largest financings from private investors are Fervo Energy's initial public offering of May 2026, approximately USD 2.174 billion gross, Ormat Technologies' share offering of December 2026, approximately USD 592.9 million net (estimated), and Fervo's Series E of December 2025, USD 462 million led by B Capital; Ormat's convertible notes of March 2026, approximately USD 853.6 million net (estimated), are in part a refinancing of its notes due 2027. [S122, S124, S102, S107, S103, S110]
 | Date | Company | Round | Amount | Investors | Sources |
 |---|---|---|---|---|---|
 | 2026-12-08 | Ormat Technologies | Upsized public offering of common stock, 7,117,438 shares at USD 84.30 (estimated net proceeds; closing expected on or about 10 December 2026) | approximately USD 592.9 million | Underwriters J.P. Morgan Securities LLC and Citigroup Global Markets Inc. | S107, S108 |
@@ -84,7 +84,7 @@ Open questions:
 - Can superhot resources be drilled and made to produce power? ARPA-E's eight selections of November 2026 are research projects on materials, wells and fracturing above 375 °C and 22 megapascals, and Quaise Energy's contract with Google for Project Obsidian in Central Oregon supplies power as early as 2030. [S125, S126, S133]
 
 ## Companies
-The companies are owners and operators of hydrothermal plants (Ormat Technologies, Calpine, BHE Renewables, Atlantica Sustainable Infrastructure), developers of new plants on enhanced, closed-loop, solid-state and superhot designs or on newly found hydrothermal resources (Fervo Energy, Sage Geosystems, Rodatherm, XGS Energy, Quaise Energy, Zanskar, Invenergy), buyers of geothermal power (NV Energy, Google) and a public university that leads federal field projects (University of Utah). [S108, S112, S113, S116, S105, S127, S131, S129, S133, S119, S135, S104, S124]
+The companies are owners and operators of hydrothermal plants (Ormat Technologies, Calpine, BHE Renewables, Atlantica Sustainable Infrastructure), developers of new plants on enhanced, closed-loop, solid-state and superhot designs or on newly found hydrothermal resources (Fervo Energy, Sage Geosystems, Rodatherm, XGS Energy, Quaise Energy, Zanskar, Invenergy), buyers of geothermal power (NV Energy, Google) and a public university that leads federal field projects (University of Utah). [S108, S112, S113, S116, S105, S128, S131, S129, S133, S119, S135, S104, S124]
 | Company | Ticker | Status | Kind | Role in the niche | Latest round | As of | Sources |
 |---|---|---|---|---|---|---|---|
 | Ormat Technologies | NYSE: ORA | Public | Geothermal plant owner, operator and maker | Owns, operates, designs, manufactures and sells geothermal power plants; plans Dixie Valley, Nevada, as its first commercial EGS project and runs two EGS pilots with SLB and Sage | not applicable | 2026-12-08 | S108, S109 |
@@ -98,7 +98,7 @@ The companies are owners and operators of hydrothermal plants (Ormat Technologie
 | XGS Energy | | Private | Solid-state geothermal developer | Its solid-state geothermal system uses thermally conductive materials; agreements to develop 115 MW with California Community Power (April 2026) and 150 MW with Meta in New Mexico; selected by ARPA-E for USD 3,000,000 (November 2026); supported by investors including Aligned Climate Capital, Anzu Partners, VoLo Earth Ventures and WovenEarth Ventures | not disclosed | 2026-11-12 | S129, S130, S126 |
 | Rodatherm | | Private | Closed-loop developer | Fully cased, pressurized, closed-loop geothermal system for hot sedimentary basins; its Series A funds a pilot in Utah | Series A, USD 38 million, September 2025, led by Evok Innovations | 2025-09-17 | S131, S132 |
 | Quaise Energy | | Private | Superhot geothermal developer | Developer of utility-scale superhot geothermal; 50 MW contract with Google from Project Obsidian in Central Oregon as early as 2030; developing millimeter wave drilling | Series B, USD 180 million, August 2026, including USD 35 million from Nabors Industries | 2026-11-17 | S133 |
-| Sage Geosystems | | Private | Enhanced geothermal developer | Houston EGS developer backed by strategic and financial investors; selected Ormat's Blue Mountain power plant for its next commercial-scale EGS facility (September 2026); part of the Lawrence Livermore National Laboratory team ARPA-E selected for up to USD 5.5 million | not disclosed | 2026-12-03 | S127, S128 |
+| Sage Geosystems | | Not stated | Enhanced geothermal developer | Selected Ormat's Blue Mountain power plant for its next commercial-scale EGS facility (September 2026); announced its selection for an ARPA-E project on superhot geothermal energy (December 2026) | not disclosed | 2026-12-03 | S128 |
 | Invenergy | | Private | Geothermal developer | Privately held developer, owner and operator of power infrastructure; nearly 20 geothermal projects in Idaho, Nevada, Utah, New Mexico and California and more than 151,000 acres under federal lease; selected by the Department of Energy for a deep temperature well near Grand View, Idaho | not disclosed | 2026-09-24 | S134, S135, S123 |
 | University of Utah | | Government | Public university leading federal field projects | The state's flagship institution of higher education; leads the Department of Energy's selected projects at Dixie Valley West, Nevada, and Cove Fort, Utah, and, through its Energy & Geoscience Institute, Utah FORGE, the Department of Energy's field laboratory near Milford, Utah | not applicable (public university) | 2026-09-30 | S124 |
 
@@ -112,7 +112,7 @@ Evidence:
 The last twelve months:
 - 2026-12-08: Ormat Technologies priced an upsized offering of 7,117,438 shares at USD 84.30, with estimated net proceeds of approximately USD 592.9 million. [S107, S108]
 - 2026-11-17: Quaise Energy signed a 50 MW power purchase agreement with Google for Project Obsidian in Central Oregon, with power as early as 2030. [S133]
-- 2026-11-12: ARPA-E selected eight SUPERHOT projects for up to a combined USD 30 million, and on 3 December 2026 Sage Geosystems announced that it is part of the Lawrence Livermore National Laboratory team among them, selected for up to USD 5.5 million. [S125, S126, S127]
+- 2026-11-12: ARPA-E selected eight SUPERHOT projects for up to a combined USD 30 million, and on 3 December 2026 Sage Geosystems announced its selection for an ARPA-E project to advance superhot geothermal energy. [S125, S126, S128]
 - 2026-09-30: Fervo Energy declared commercial operation of the first GeoBlock at Cape Station in Beaver County, Utah, at 33 MW net. [S105]
 - 2026-09-21: The Department of Energy announced more than USD 99 million for 21 geothermal projects: five EGS field tests and 16 exploration drilling projects. [S122]
 - 2026-09-01: Fervo Energy and Google signed a 396 MW power purchase agreement for the Cape Station GeoCluster, expected online in 2028. [S104]
@@ -151,7 +151,6 @@ The last twelve months:
 - S124 (web, read 15 December 2026): U selected for major DOE geothermal projects - @theU https://attheu.utah.edu/announcements/u-selected-for-major-doe-geothermal-projects/
 - S125 (web, read 15 December 2026): DOE's ARPA-E Announces Up to $30 Million to Advance Superhot Geothermal Baseload Power https://arpa-e.energy.gov/news-and-events/news-and-insights/does-arpa-e-announces-30-million-advance-superhot-geothermal-baseload-power
 - S126 (web, read 15 December 2026): SUPERHOT Project Descriptions https://arpa-e.energy.gov/sites/default/files/2026-11/SUPERHOT_Project_Descriptions_v2.pdf
-- S127 (web, read 15 December 2026): Sage Geosystems Selected for ARPA-E Project to Advance Superhot Geothermal Energy (Business Wire release, as carried by Webull) https://www.webull.com/news/16031749784544256
 - S128 (web, read 15 December 2026): Sage Geosystems https://www.sagegeosystems.com/
 - S129 (web, read 15 December 2026): XGS Energy and CC Power Partner on 115 MW Next-Generation Geothermal Development Agreement - XGS Energy https://www.xgsenergy.com/xgs-energy-and-cc-power-partner-on-115-mw-next-generation-geothermal-development-agreement/
 - S130 (web, read 15 December 2026): Governor announces XGS Energy, Meta geothermal partnership - Nation-leading 150 MW geothermal project on its way to New Mexico - XGS Energy https://www.xgsenergy.com/governor-announces-xgs-energy-meta-geothermal-partnership-nation-leading-150-mw-geothermal-project-on-its-way-to-new-mexico/
