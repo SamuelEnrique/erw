@@ -371,3 +371,82 @@ The questions are in `questions_g.md`, committed before any table was opened for
 - **Stills and films:** `tx80_run` (hours added up, June to October), `tx80_bars` (each year's busiest hour, 2019 to 2026).
 
 **Dead in Part G.** q83 (Texas's winter sun), q85 (the sun's best hour), q97 (wind against coal), q92 (closures planned for 2027) and q91 with q94 (new wind, SunZia) failed the panel. q89 was refused by name.
+
+## Part H: the 20 answers (q101 to q120)
+
+The questions are in `questions_h.md`, committed before any table was opened for them. Route 1 is `answers/build_h.py`. Route 2 is `count_csv_h.py`, which recounted 293 figures with the csv module: 0 differ. The answers were scored, then read in round Y6 (`docs/reviews/yearend-2026-12-15/round_y6.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y6) |
+|---|---|---|---|---|---|---|---|---|---|
+| q101 | Christmas Day 2025: wind made 16.4% of the lower 48's power, against 13.6% on other December Thursdays; its energy -1% | y | y | part | y | y | y | yes | T12: dead |
+| q102 | working gas, week of 27 November 2026: 3,834 bcf, +2.3% on the five-year average | part | n | part | n | y | y | no: a trade figure | |
+| q103 | nuclear offline at Christmas 2025, 2.3% of the fleet, against 1.7% in summer 2025 | part | n | n | n | y | y | no: nothing moved | |
+| q104 | 271,488 public charging ports at the end of 2025, +18%; California 27% | y | part | part | n | y | n | no: q105 carries the cars | |
+| q105 | 16.6 battery electric cars per 1,000 people in 2025; California 46.8, ND and MS 2.4 | y | y | part | y | y | n | yes | T7: dead |
+| q106 | regular gasoline in 2026: West Coast $4.99, Gulf Coast $3.40; California $2.01 above Texas | y | y | n | y | y | y | yes | T1: dead |
+| q107 | December jet fuel 0.9% above the other months, 2022 to 2025 | y | y | n | y | y | y | no: nothing moved | |
+| q108 | households under 30% of area median income spend 18% of income on home energy (WA 10%, ME 26%), 2022 | y | y | y | y | part | n | no: LEAD's 2022 figures are old for a year-end post | |
+| q109 | homes heating with electricity | | | | | | | refused: RECS table HC6.1 is not held | |
+| q110 | 4.5 hours without power in 2025, storms included; WV 16.9; about 2 hours a year without major storms since 2015 | y | y | y | y | y | y | yes | T11: R4 3 of 3, 8 of 9 stops |
+| q111 | 426 emergency reports to DOE in 2025 against 622 in 2024 | y | n | part | n | y | part | no: a count of forms | |
+| q112 | 5.18 million homes net metering in 2024, +124% on 2019 | y | part | part | y | y | n | no: 2024 data | |
+| q113 | 87% of household meters smart in 2025, 43% in 2015 | y | part | n | y | y | n | yes | T10: dead |
+| q114 | fossil 1.04 million jobs, solar and wind 490,000; solar 2.9 times coal | y | y | y | y | part | part | yes | T8: R4 2 of 3 |
+| q115 | private power construction $89.7 billion, January to August 2026, +6.1% | part | n | part | n | y | part | no: the trade knows | |
+| q116 | China made 2.3 times the US's electricity in 2024, 0.36 times in 2000 | y | y | part | n | y | n | no: a known story, 2024 data | |
+| q117 | the US 24% of the world's oil and other liquids, 2.6 times Saudi Arabia; crude alone 1.7 times | y | y | y | n | y | part | yes | T3: R4 3 of 3, outsider only |
+| q118 | EIA's November outlook: 18.7 cents a kWh in 2027, +2.8% | y | y | part | y | y | y | yes | T6: R4 3 of 3, stale |
+| q119 | the lower 48's cleanest hour 12 to 1 pm Eastern (300 kg/MWh), dirtiest 6 to 7 am (350) | y | part | y | n | y | n | yes | T4: dead |
+| q120 | wood pellet tonnage | | | | | | | refused: the table holds prices, facilities, employees and feedstock only | |
+
+## The findings kept from Part H: three filmed, one for Samuel's ruling
+
+**H1. Hours without power (q110).**
+- **Finding:** In 2025 the average customer of a utility reporting IEEE figures was without power for 4.5 hours, storms included: 16.9 in West Virginia, 12.7 in Virginia, 10.1 in Michigan, 3.4 in Ohio, 1.1 in Arizona and 0.8 in DC. Leave out the major storms (IEEE's major event days) and the average was 2.1 hours, and between 1.9 and 2.2 in every year from 2015. With them it ran from 3.5 hours (2015) to 11.0 (2024). 2025 was the calmest year since 2016.
+- **The one number:** 4.5 hours, against about 2 without storms.
+- **Why now:** winter storms and the holidays; the year's figure is the newest EIA holds.
+- **Source line:** "Source: EIA-861, distribution system reliability, via ERW (eia861_utility_reliability). SAIDI (IEEE 1366): minutes without power for each customer in a year, shown in hours, each utility weighted by its customers; only utilities that report IEEE figures. Major storms are IEEE's major event days. 2025 is the latest year."
+- **Be careful about:**
+  - a mean, not a typical customer;
+  - one year with storms is weather: the post says both figures;
+  - only utilities that report IEEE figures;
+  - terrain and trees are not in the tables.
+- **Readers:** R4 in 3 of 3 draws, with 8 of 9 stops, the most of any candidate in Part H. One reader would pass it on ("to a colleague working on utility or grid-hardening deals", I d2). The outsider asked for Ohio every draw: it is in the map and the finding.
+- **Stills and films:** `outage_map` (2025, storms included), `outage_run` (every year from 2015, with and without major storms). Still only: `outage_wo_map`.
+- **The map's measures, proposed:**
+  1. Hours without power, storms included: drawn and filmed.
+  2. Hours without power, major storms left out: drawn as a still. West Virginia still leads (8.3), then Mississippi (5.3) and Virginia (4.2). It answers the engineer's "weather, not utilities".
+  3. The change from 2024: not drawn. 2024 was the worst year held (11.0 hours for the US), so a change from it measures two years of weather, not the grid.
+
+**H2. The US share of the world's oil (q117).**
+- **Finding:** From January to June 2026 the United States produced 24.1 million barrels a day of oil and other liquids, 24% of the world's, 2.6 times Saudi Arabia (9.4) and more than Russia (10.5). Crude oil alone: 13.7 million, 17% of the world's crude and 1.7 times Saudi Arabia's 8.1. In 2005 the US produced less than either (8.3, against 10.9 and 9.6); it passed both in 2013, and in 2025 produced more than twice as much as either.
+- **The one number:** a quarter of the world's oil.
+- **Why now:** the year's end; the outsider "would have bet on Saudi Arabia".
+- **Source line:** "Source: EIA, International Energy Statistics, via ERW (eia_world_oil_monthly). Oil and other liquids: crude oil and condensate, natural gas plant liquids, biofuels and refinery gain. Million barrels a day, the mean of each year's months; 2026 is January to June, the latest month held."
+- **Be careful about:** "other liquids". Every professional named it, and the crude figure now answers them. The table ends in June 2026.
+- **Readers:** R4 in 3 of 3 draws, the outsider only; no professional stopped ("old news").
+- **Stills and films:** `oil_run` (2005 to 2025, three producers), `oil_bars` (crude alone, January to June 2026).
+
+**H3. Energy jobs (q114).**
+- **Finding:** In 2025 coal, gas and oil (their fuels and their power plants) employed 1.04 million Americans: oil 545,000, gas 370,000, coal 125,000. Solar and wind power employed 490,000: solar 359,000, wind 130,000. Solar alone employed 2.9 times as many as coal. More people worked in solar than in coal in 38 states and DC; coal led in 12 (AK, AL, IA, IN, KS, KY, MT, ND, OH, PA, WV, WY). 48% of solar's jobs are in construction.
+- **The one number:** 1.04 million against 490,000.
+- **Why now:** the new year's jobs talk; DOE's report of 2026 is the newest.
+- **Source line:** "Source: DOE, US Energy and Employment Report 2026 (jobs in 2025), via ERW (doe_useer_employment). Coal, gas and oil: their fuels and their power plants; solar and wind: power generation. A count of jobs, not of power made; 48% of solar's jobs are in construction."
+- **Be careful about:**
+  - a count of jobs, not of output;
+  - a worker counts in the technology where most of their time goes;
+  - "other fossil fuel" (fuels) is not counted;
+  - the state tables name coal as `coal_electricity` and `coal_fuels`, the US table as `coal`.
+- **Readers:** R4 in 2 of 3 draws, the outsider only. The order of its sentences read as taking a side, so fossil's lead now goes first.
+- **Stills and films:** `jobs_bars` (five sources), `jobs_map` (solar jobs for each coal job, by state).
+- **The map's measures, proposed:**
+  1. Solar jobs for each coal job: drawn and filmed.
+  2. Fossil jobs per 1,000 people: proposed, not drawn. It needs a join to the Census population this chain has not checked state by state.
+  3. Solar jobs added from 2024 to 2025: not drawn. The state tables hold 2025 only.
+
+**For Samuel's ruling: EIA's 2027 household price (q118).** It passed R4 in 3 of 3 draws, the outsider every draw. But the warehouse's newest Short-Term Energy Outlook is that of 10 November 2026, and EIA's December edition is out. A fresh pull of `eia_steo_forecasts` (a connector run, which this chain does not do) would make it current. No still or film.
+
+**Dead in Part H.**
+- Failed the panel: q101 (Christmas and the wind), q105 (electric cars), q106 (gasoline by coast), q113 (smart meters), q119 (the cleanest hour).
+- Refused by name: q109 and q120.
+- Not sent to the panel, for the reasons in the table: the other answers.

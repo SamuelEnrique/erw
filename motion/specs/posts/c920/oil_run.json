@@ -95,7 +95,7 @@
    "nameI": 11
   },
   {
-   "name": "Saudi Arabia",
+   "name": "",
    "tone": "ink",
    "values": [
     10.9332,
@@ -119,11 +119,10 @@
     11.4186,
     10.8715,
     11.212
-   ],
-   "nameV": 12.6
+   ]
   },
   {
-   "name": "Russia",
+   "name": "",
    "tone": "mark",
    "values": [
     9.6464,
@@ -147,8 +146,27 @@
     10.9095,
     10.534,
     10.5342
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "i": 4,
+   "series": 1,
+   "text": [
+    "Saudi Arabia"
    ],
-   "nameI": 16
+   "dy": -22,
+   "tone": "ink"
+  },
+  {
+   "i": 9,
+   "series": 2,
+   "text": [
+    "Russia"
+   ],
+   "dy": 62,
+   "tone": "ink"
   }
  ],
  "ticker": {

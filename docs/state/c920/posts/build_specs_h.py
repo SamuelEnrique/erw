@@ -128,8 +128,11 @@ def oil():
          "runYMin": 0, "yMax": 26,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20 million barrels a day"}],
          "series": [{"name": "United States", "tone": "cardinal", "values": [round(v, 4) for v in ser["us"]], "nameI": yrs.index(2016)},
-                    {"name": "Saudi Arabia", "tone": "ink", "values": [round(v, 4) for v in ser["sa"]], "nameV": 12.6},
-                    {"name": "Russia", "tone": "mark", "values": [round(v, 4) for v in ser["ru"]], "nameI": yrs.index(2021)}],
+                    {"name": "", "tone": "ink", "values": [round(v, 4) for v in ser["sa"]]},
+                    {"name": "", "tone": "mark", "values": [round(v, 4) for v in ser["ru"]]}],
+         # Saudi Arabia and Russia named as the head passes them (a series name stands from frame one, before its line is drawn: film 47, 52)
+         "notes": [{"i": yrs.index(2009), "series": 1, "text": ["Saudi Arabia"], "dy": -22, "tone": "ink"},
+                   {"i": yrs.index(2014), "series": 2, "text": ["Russia"], "dy": 62, "tone": "ink"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "million barrels a day of oil and other\nliquids, United States, in"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
          "facts": {"question": "q117", "us_first_above_both": first}})

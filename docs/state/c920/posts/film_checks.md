@@ -136,3 +136,32 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
    | tx80_bars | ERCOT's demand in its busiest hour of each year, 2019 to 2026, GW | yes | **True:** "demand" was not said (film 38). **Mended:** "ERCOT's demand in the busiest hour of the year" (film 43). Left: the earlier record (2024, 85.5 GW) rises after 5 s |
 
 4. **Every figure in words is a row's own value.** `build_specs_g.py` reads only the answer CSVs and checks each figure it says against `answersG.json`: 67 checks, all equal. They include every state's rise, each October's heating oil and propane price from 2012, each year's busiest Texas hour, and the days and means of the battery hour.
+
+## Part H: hours without power, the US share of the world's oil, energy jobs (session 25001, 15 December 2026, 19:19 to 19:45 UTC)
+
+**What was filmed.** Three findings passed round Y6 by R4: hours without power (3 of 3, 8 of 9 stops), the US share of the world's oil (3 of 3) and energy jobs (2 of 3). EIA's 2027 price also passed but is stale, so it is for Samuel's ruling and has no film.
+
+**The files.**
+- Each finding has two chart types, square and Reels, each with a thumbnail from its last frame. They are in `docs/research/motion/posts/c920/films/`: `outage_map`, `outage_run`, `oil_run`, `oil_bars`, `jobs_bars`, `jobs_map`. `outage_wo_map` is a still only.
+- The specs are built by `build_specs_h.py`, with 137 figure checks, all equal (`specs_check_h.txt`).
+- Every render ran through `runs/c920/render_locked.sh`: the build lock, then the render's own Temp folders deleted.
+- One change to `motion/src/PostFilm.tsx`: a tile map's blue "fell" square is not drawn when its words are empty. Hours without power cannot fall below zero.
+- Nothing was posted anywhere.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.** `scripts/check_post_film.py --strict --grid` passes all twelve films (`check_post_film_h_x.txt`, `check_post_film_h_ig.txt`, Reels with `--safe-bottom 0.13`). Mended to get there:
+   - **The oil bars.** Six bars, crude and all liquids for three producers, crowded their labels and left 27 to 33% empty. They became crude oil alone for the three, with the figure inside the plot. All liquids are in the run.
+   - **The jobs bars.** 32 to 39% empty above coal and wind. The figure moved inside the plot (square 20%). In Reels it took a larger scale and a note above coal and wind: "solar alone: 2.9 times as many jobs as coal", a checked figure (22%).
+   - **The outage run in Reels.** 26% empty. It took a larger scale and end words naming the worst year held, "2024, 11.0 hours", a checked figure (22%).
+2. **The header and title stand from frame one.** Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_<film>_<shape>.png`. "ERW Research" and the title are on screen from 0.00 s in all twelve.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Ten fresh agents (films 45 to 54), each shown six frames of one square film and nothing else: six on the first render, then four on mended films. All ten said correctly what the chart measures.
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | outage_map | hours without power for the average customer in each state, 2025, storms included | yes | **True:** the title said 17 and the tile 16.9 (film 45). **Mended:** the title says 16.9 (film 51). Left: tiles still blank at 5 s, since they light up from the most hours down |
+   | outage_run | average hours without power a year from 2015, storms included and left out | yes | The figure leads the head by part of a year (film 46): the film grammar, as in Parts E to G. Left: 2024's 11.0 comes after 5 s |
+   | oil_run | yearly oil and other liquids, the US, Saudi Arabia and Russia, from 2005, million barrels a day | yes | **True:** Saudi Arabia's and Russia's names stood before their lines were drawn (films 47, 52). **Mended:** each is named by a note as the line passes 2009 and 2014 (film 54). Left: "Russia" sits low in the grey fill; the doubling is reached after 5 s |
+   | oil_bars | crude oil alone, January to June 2026, Saudi Arabia, Russia, the US, million barrels a day | yes | Russia's bar is not up by 5 s (film 48). Left: the US and Saudi Arabia, the point, are up by 4 s |
+   | jobs_bars | US jobs in 2025, thousands, coal, wind, solar, gas and oil | yes | **True:** the gas caption ran into its bar's label (film 49). **Mended:** short row names (film 53). Left: the figure leads its bar (film grammar) |
+   | jobs_map | solar jobs for each coal job, each state and DC, 2025 | yes | The blue coal-led states come last, after 5 s (film 50). Left: the tiles light up from the largest ratio down, and the legend names blue from frame one |
+
+4. **Every figure in words is a row's own value.** `build_specs_h.py` reads only the answer CSVs and checks each figure it says against `answersH.json`: 137 checks, all equal. They include every state's hours with and without major storms, each year's US hours from 2015, each producer's yearly oil from 2005, the five sources' jobs and four states' solar per coal job.

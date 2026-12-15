@@ -24,7 +24,7 @@ PASS outage_run_x.mp4  idle 1.0 s  final hold 1.5 s  empty 21%  front load 17%
      ############
      ############
      ############
-PASS oil_run_x.mp4  idle 1.0 s  final hold 1.5 s  empty 18%  front load 14%
+PASS oil_run_x.mp4  idle 1.0 s  final hold 1.5 s  empty 18%  front load 15%
      ####........
      ############
      ###########.
