@@ -1,0 +1,131 @@
+{
+ "id": "ngshare_bars",
+ "kind": "bars",
+ "title": "Natural gas's share of the electricity made in each state, 2025: Rhode Island first, 88%; Texas 15th, 48%",
+ "titleLines": 3,
+ "source": "Source: EIA, net generation by state and source (Form EIA-923), 2025, via ERW (eia_state_generation_monthly). Gas's share of the electricity made in each state, utility-scale plants; a state can also buy power from its neighbours.",
+ "rows": [
+  {
+   "label": "United States",
+   "value": 40.926,
+   "display": "41%",
+   "tone": "mark",
+   "tick": true,
+   "name": "the United States"
+  },
+  {
+   "label": "Texas, 15th",
+   "value": 48.295,
+   "display": "48%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Texas, 15th"
+  },
+  {
+   "label": "Massachusetts",
+   "value": 78.804,
+   "display": "79%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Massachusetts"
+  },
+  {
+   "label": "Delaware",
+   "value": 86.052,
+   "display": "86%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Delaware"
+  },
+  {
+   "label": "Rhode Island",
+   "value": 88.259,
+   "display": "88%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Rhode Island"
+  }
+ ],
+ "yMax": 100,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of its electricity\nwas made from gas"
+ },
+ "tickerIn": true,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.15,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q276",
+  "share_pct": {
+   "RI": 88.259,
+   "DE": 86.052,
+   "MA": 78.804,
+   "MS": 73.568,
+   "FL": 72.953,
+   "LA": 72.22,
+   "PA": 58.247,
+   "VA": 57.898,
+   "CT": 56.455,
+   "DC": 56.454,
+   "OH": 54.211,
+   "NV": 50.619,
+   "AK": 50.01,
+   "NJ": 49.316,
+   "TX": 48.295,
+   "NY": 48.202,
+   "AL": 45.872,
+   "AZ": 45.222,
+   "OK": 44.191,
+   "MD": 42.57,
+   "MI": 42.236,
+   "NC": 40.63,
+   "ME": 39.107,
+   "GA": 38.619,
+   "CA": 36.219,
+   "WI": 35.701,
+   "OR": 35.63,
+   "IN": 35.451,
+   "AR": 33.856,
+   "CO": 32.02,
+   "ID": 31.376,
+   "UT": 30.198,
+   "NH": 27.831,
+   "NM": 26.637,
+   "KY": 25.683,
+   "TN": 23.73,
+   "SC": 21.799,
+   "MN": 19.293,
+   "IL": 16.023,
+   "WA": 15.716,
+   "MO": 12.353,
+   "IA": 12.246,
+   "SD": 11.162,
+   "WY": 10.232,
+   "ND": 6.478,
+   "WV": 6.2,
+   "KS": 5.744,
+   "MT": 4.924,
+   "NE": 3.885,
+   "VT": 0.054,
+   "HI": 0.0
+  },
+  "us_pct": 40.926,
+  "tx_over_ri_volume": 30.306
+ },
+ "frames": 300
+}
