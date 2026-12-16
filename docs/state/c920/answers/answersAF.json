@@ -1,0 +1,1781 @@
+{
+ "built": "2026-12-16T11:06:53Z",
+ "tables": {
+  "desnz_uk_gas_quarterly": [
+   "# Retrieved: 20261024T022020Z (UTC) by warehouse/connectors/desnz_gas.py; the workbook retrieved 2026-10-24T02:17:00Z",
+   "# Source: desnz:energy_trends_4_1 DESNZ, Energy Trends section 4 (gas), https://www.gov.uk/government/statistics/gas-section-4-energy-trends",
+   "# File holds 2394 rows, 1998-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 2394 rows: 2394 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_gas_imports_monthly": [
+   "# Retrieved: 20261024T014631Z (UTC) by warehouse/connectors/eurostat_gas_imports.py; job 7330e3ef-4d8a-41e6-af23-bdfd15c46fd7's result retrieved 2026-10-24T01:40:51Z",
+   "# Source: eurostat:nrg_ti_gasm Eurostat, Imports of natural gas by partner country, monthly data (nrg_ti_gasm), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_gasm/default/table",
+   "# File holds 34905 rows, 2015-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 34905 rows: 34905 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_solid_fuels_monthly": [
+   "# Retrieved: 20261024T092356Z (UTC) by warehouse/connectors/eurostat_solid_fuels_monthly.py; the data retrieved 2026-10-24T08:58:15Z; Eurostat's last update 23/10/26 23:00:00",
+   "# Source: eurostat:nrg_cb_sffm Eurostat, Supply and transformation of solid fuels - monthly data (nrg_cb_sffm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_sffm/default/table",
+   "# File holds 209040 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 209040 rows: 0 new, 209040 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_oil_monthly": [
+   "# Retrieved: 20261024T092323Z (UTC) by warehouse/connectors/eurostat_oil_monthly.py; the extract retrieved 2026-10-24T08:51:54Z; Eurostat's last update 23/10/26 23:00:00",
+   "# Source: eurostat:nrg_cb_oilm Eurostat, Supply and transformation of oil and petroleum products - monthly data (nrg_cb_oilm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_oilm/default/table",
+   "# File holds 457009 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 457009 rows: 0 new, 457009 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "doe_lng_export_applications": [
+   "# Retrieved: 20261023T184648Z (UTC) by warehouse/connectors/doe_lng_exports.py; the PDF retrieved 2026-10-23T18:41:41Z, last modified 2026-09-30T19:13:59Z",
+   "# Source: doe:lng_export_applications U.S. Department of Energy, Hydrocarbons and Geothermal Energy Office, Summary of LNG Export Applications of the Lower 48 States, https://www.energy.gov/fecm/articles/summary-lng-export-applications-lower-48-states",
+   "# File holds 135 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "cso_ireland_electricity_monthly": [
+   "# Retrieved: 20261024T065859Z (UTC) by warehouse/connectors/cso_ireland_electricity.py; the answer retrieved 2026-10-24T06:48:25Z; updated 2026-10-09T11:00:00.000Z",
+   "# Source: cso:MSM01 Central Statistics Office, Ireland, PxStat, table MSM01, https://data.cso.ie/table/MSM01",
+   "# File holds 644 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "censtatd_hk_electricity": [
+   "# Retrieved: 20261024T065035Z (UTC) by warehouse/connectors/censtatd_hk_electricity.py; the tables retrieved 915-91201 2026-10-24T06:44:05Z; 915-91203 2026-10-24T06:44:04Z",
+   "# Source: censtatd:hong_kong_energy_statistics Census and Statistics Department, Hong Kong Energy Statistics, tables 915-91201 and 915-91203 (figures from CLP Power and HK Electric), listed on DATA.GOV.HK, https://data.gov.hk/en-data/dataset/hk-censtatd-tablechart-915-91201",
+   "# File holds 3699 rows, 1979-01-01T00:00:00Z to 2026-08-01T00:00:00Z. This run wrote 3699 rows: 3699 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "hagstova_faroe_electricity_annual": [
+   "# Retrieved: 20261024T163010Z (UTC) by warehouse/connectors/hagstova_faroe_electricity.py; UO03020 2026-10-24T15:23:19Z; UO03030 2026-10-24T15:23:23Z",
+   "# Source: hagstova:UO03 Statistics Faroe Islands (Hagstova Foroya), https://statbank.hagstova.fo/pxweb/en/H2/H2__UO__UO03/",
+   "# File holds 421 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "statec_lu_electricity_trade_annual": [
+   "# Retrieved: 20261026T001929Z (UTC) by warehouse/connectors/statec_electricity_trade.py; the file retrieved 2026-10-26T00:17:03Z",
+   "# Source: statec:lustat_df_a4208 STATEC, LUSTAT, DF_A4208 Electricity imports and exports by country",
+   "# File holds 584 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "statec_lu_electricity_generation_annual": [
+   "# Retrieved: 20261026T001326Z (UTC) by warehouse/connectors/statec_electricity_generation.py; the file retrieved 2026-10-26T00:09:49Z",
+   "# Source: statec:lustat_df_a4203 STATEC, LUSTAT, DF_A4203 Electricity generation",
+   "# File holds 942 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "energy_charts_southeast_europe_daily": [
+   "# Retrieved: 20261024T043206Z (UTC) by warehouse/connectors/energy_charts_southeast.py; the countries retrieved hu 2026-10-24T04:22:15Z, ro 2026-10-24T04:25:34Z, gr 2026-10-24T04:26:16Z, bg 2026-10-24T04:26:54Z",
+   "# Source: energy_charts:public_power_southeast Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, https://energy-charts.info/charts/power/chart.htm?l=en",
+   "# File holds 128530 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epe_brazil_consumption_monthly": [
+   "# Retrieved: 20261024T115620Z (UTC) by warehouse/connectors/epe_brazil_electricity.py; the workbook retrieved 2026-10-24T11:53:13Z; last modified 2026-06-03T16:54:55Z",
+   "# Source: epe:anuario_dados_brutos EPE, Dados do Anuario Estatistico de Energia Eletrica, Dados Brutos, https://www.epe.gov.br/pt/publicacoes-dados-abertos/dados-abertos/dados-do-anuario-estatistico-de-energia-eletrica",
+   "# File holds 105032 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "sne_panama_generation_monthly": [
+   "# Retrieved: 20261024T114845Z (UTC) by warehouse/connectors/sne_panama.py; the workbook retrieved 2026-10-24T10:11:29Z",
+   "# Source: sne:estadisticas_electricidad Secretaria Nacional de Energia, Panama, Generacion Historica Electrica (Serie 1970-2021), sheet C-GE-10 GenBruTotMen,80-21, listed at https://www.energia.gob.pa/datos-y-estadisticas/",
+   "# File holds 504 rows, 1980-01-01T00:00:00Z to 2021-12-01T00:00:00Z. This run wrote 504 rows: 0 new, 504 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "statsbots_botswana_electricity_monthly": [
+   "# Retrieved: 20261024T111816Z (UTC) by warehouse/connectors/statsbots_botswana.py; the brief retrieved 2026-10-24T10:49:35Z",
+   "# Source: statsbots:electricity_stats_brief Statistics Botswana, Electricity Generation and Distribution Stats Brief (tables 2, 3, 7, 10 and 11), linked from https://www.statsbots.org.bw/",
+   "# File holds 383 rows, 2016-01-01T00:00:00Z to 2026-06-01T00:00:00Z. This run wrote 383 rows: 0 new, 383 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "desnz_uk_storage_annual": [
+   "# Retrieved: 20261025T182559Z (UTC) by warehouse/connectors/desnz_dukes_storage.py; the workbook retrieved 2026-10-25T17:17:29Z; last modified 2026-07-29T17:21:36Z",
+   "# Source: desnz:dukes_5_16_energy_storage Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.16, Energy storage input electricity, output electricity, and capacity overview",
+   "# File holds 360 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_electricity_capacity_annual": [
+   "# Retrieved: 20261024T092414Z (UTC) by warehouse/connectors/eurostat_capacity.py; the data retrieved 2026-10-24T07:17:31Z; Eurostat's last update 22/10/26 23:00:00",
+   "# Source: eurostat:nrg_inf_epc Eurostat, Electricity production capacities by main fuel groups and operator (nrg_inf_epc), https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table",
+   "# File holds 159060 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 159060 rows: 0 new, 159060 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "spp_mtlf_hourly": [
+   "# Retrieved: 20261216T032053Z (UTC) by warehouse/connectors/spp_mtlf.py; 1 requests of 120",
+   "# Source: spp:MTLF-VS-ACTUAL Southwest Power Pool (SPP), Marketplace portal, Mid-Term Load Forecast vs Actual, https://portal.spp.org/pages/mtlf-vs-actual",
+   "# File holds 1081474 rows, 2013-06-28T14:00:00Z to 2026-12-22T14:00:00Z. This run wrote 4796 rows: 436 new, 4360 replacing earlier rows with the same (entity, variable, ts_utc, vintage); 1076678 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "caiso_area_load_hourly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261212T160638Z (UTC) by warehouse/connectors/caiso_area_load.py",
+   "# Source: caiso:SLD_FCST California ISO (CAISO), OASIS SLD_FCST, CAISO Demand Forecast, the actual run (Total Actual Hourly Integrated Load), by TAC area, https://oasis.caiso.com/mrioasis/logon.do",
+   "# File holds 275418 rows, 2021-09-17T00:00:00Z to 2026-12-12T15:00:00Z. This run wrote 3264 rows: 54 new, 3210 replacing earlier rows with the same (entity, variable, ts_utc); 272154 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_renewable_shares_annual": [
+   "# Retrieved: 20261025T223442Z (UTC) by warehouse/connectors/eurostat_renewable_shares.py; the file retrieved 2026-10-25T22:32:49Z",
+   "# Source: eurostat:nrg_ind_ren Eurostat, Share of energy from renewable sources (nrg_ind_ren), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table",
+   "# File holds 3095 rows, 2004-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 3095 rows: 3095 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_electrification_rate_annual": [
+   "# Retrieved: 20261026T043745Z (UTC) by warehouse/connectors/eurostat_electrification.py; the file retrieved 2026-10-26T04:34:41Z",
+   "# Source: eurostat:nrg_ind_re Eurostat, Rate of electrification by end-user (nrg_ind_re), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_re/default/table",
+   "# File holds 38269 rows, 1990-01-01T00:00:00Z to 2023-01-01T00:00:00Z. This run wrote 38269 rows: 38269 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_wind_solar_output_hourly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261020T063359Z-github (2026-10-20T06:33:59Z); that run's own header of the table follows",
+   "# Retrieved: 20261020T061137Z (UTC) by warehouse/connectors/ercot_wind_solar_history.py --write, from the files --pull saved",
+   "# Source: ercot:PG7-126-M ERCOT PG7-126-M, Hourly Aggregated Wind and Solar Output, https://www.ercot.com/mp/data-products/data-product-details?id=PG7-126-M",
+   "# File holds 52608 rows, 2023-01-01T06:00:00Z to 2026-01-01T05:00:00Z. This run wrote 52608 rows: 52608 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q581",
+   "question": "How much more gas does Britain use in the winter quarter than in the summer quarter?",
+   "status": "answered",
+   "sentence": "Britain used 2.3 times as much gas in January to March 2026 (236 TWh) as in July to September 2025 (104 TWh); its homes used 5.6 times as much. Over the ten winters from 2016-17 the multiple ran from 1.7 to 2.4.",
+   "figures": {
+    "d_q1_2017": 290287910.0,
+    "d_q3_2016": 139763840.0,
+    "ratio_q1_2017_q3_2016": 2.0769886545761764,
+    "d_q1_2018": 314115410.0,
+    "d_q3_2017": 143061480.0,
+    "ratio_q1_2018_q3_2017": 2.195667275356022,
+    "d_q1_2019": 281865800.0,
+    "d_q3_2018": 140026910.0,
+    "ratio_q1_2019_q3_2018": 2.0129402269892265,
+    "d_q1_2020": 267299480.0,
+    "d_q3_2019": 131631410.0,
+    "ratio_q1_2020_q3_2019": 2.0306663888201153,
+    "d_q1_2021": 289709680.0,
+    "d_q3_2020": 141413030.0,
+    "ratio_q1_2021_q3_2020": 2.048677409712528,
+    "d_q1_2022": 262086710.0,
+    "d_q3_2021": 131539630.0,
+    "ratio_q1_2022_q3_2021": 1.9924543652737963,
+    "d_q1_2023": 241420420.0,
+    "d_q3_2022": 139298940.0,
+    "ratio_q1_2023_q3_2022": 1.7331102447728604,
+    "d_q1_2024": 236915230.0,
+    "d_q3_2023": 116240500.0,
+    "ratio_q1_2024_q3_2023": 2.0381470313703054,
+    "d_q1_2025": 252444350.0,
+    "d_q3_2024": 105358430.0,
+    "ratio_q1_2025_q3_2024": 2.39605269364777,
+    "d_q1_2026": 235879070.0,
+    "d_q3_2025": 104316510.0,
+    "ratio_q1_2026_q3_2025": 2.2611863644594705,
+    "demand_mwh_2026q1": 235879070.0,
+    "demand_mwh_2025q3": 104316510.0,
+    "domestic_mwh_2026q1": 109125810.0,
+    "domestic_mwh_2025q3": 19636300.0,
+    "domestic_ratio_2026q1_2025q3": 5.5573509266002254,
+    "ratio_min_2016_2025": 1.7331102447728604,
+    "ratio_max_2016_2025": 2.39605269364777
+   },
+   "spec": [
+    [
+     "val",
+     "d_q1_2017",
+     "q1_2017"
+    ],
+    [
+     "val",
+     "d_q3_2016",
+     "q3_2016"
+    ],
+    [
+     "ratio",
+     "ratio_q1_2017_q3_2016",
+     "d_q1_2017",
+     "d_q3_2016"
+    ],
+    [
+     "val",
+     "d_q1_2018",
+     "q1_2018"
+    ],
+    [
+     "val",
+     "d_q3_2017",
+     "q3_2017"
+    ],
+    [
+     "ratio",
+     "ratio_q1_2018_q3_2017",
+     "d_q1_2018",
+     "d_q3_2017"
+    ],
+    [
+     "val",
+     "d_q1_2019",
+     "q1_2019"
+    ],
+    [
+     "val",
+     "d_q3_2018",
+     "q3_2018"
+    ],
+    [
+     "ratio",
+     "ratio_q1_2019_q3_2018",
+     "d_q1_2019",
+     "d_q3_2018"
+    ],
+    [
+     "val",
+     "d_q1_2020",
+     "q1_2020"
+    ],
+    [
+     "val",
+     "d_q3_2019",
+     "q3_2019"
+    ],
+    [
+     "ratio",
+     "ratio_q1_2020_q3_2019",
+     "d_q1_2020",
+     "d_q3_2019"
+    ],
+    [
+     "val",
+     "d_q1_2021",
+     "q1_2021"
+    ],
+    [
+     "val",
+     "d_q3_2020",
+     "q3_2020"
+    ],
+    [
+     "ratio",
+     "ratio_q1_2021_q3_2020",
+     "d_q1_2021",
+     "d_q3_2020"
+    ],
+    [
+     "val",
+     "d_q1_2022",
+     "q1_2022"
+    ],
+    [
+     "val",
+     "d_q3_2021",
+     "q3_2021"
+    ],
+    [
+     "ratio",
+     "ratio_q1_2022_q3_2021",
+     "d_q1_2022",
+     "d_q3_2021"
+    ],
+    [
+     "val",
+     "d_q1_2023",
+     "q1_2023"
+    ],
+    [
+     "val",
+     "d_q3_2022",
+     "q3_2022"
+    ],
+    [
+     "ratio",
+     "ratio_q1_2023_q3_2022",
+     "d_q1_2023",
+     "d_q3_2022"
+    ],
+    [
+     "val",
+     "d_q1_2024",
+     "q1_2024"
+    ],
+    [
+     "val",
+     "d_q3_2023",
+     "q3_2023"
+    ],
+    [
+     "ratio",
+     "ratio_q1_2024_q3_2023",
+     "d_q1_2024",
+     "d_q3_2023"
+    ],
+    [
+     "val",
+     "d_q1_2025",
+     "q1_2025"
+    ],
+    [
+     "val",
+     "d_q3_2024",
+     "q3_2024"
+    ],
+    [
+     "ratio",
+     "ratio_q1_2025_q3_2024",
+     "d_q1_2025",
+     "d_q3_2024"
+    ],
+    [
+     "val",
+     "d_q1_2026",
+     "q1_2026"
+    ],
+    [
+     "val",
+     "d_q3_2025",
+     "q3_2025"
+    ],
+    [
+     "ratio",
+     "ratio_q1_2026_q3_2025",
+     "d_q1_2026",
+     "d_q3_2025"
+    ],
+    [
+     "val",
+     "demand_mwh_2026q1",
+     "q1_2026"
+    ],
+    [
+     "val",
+     "demand_mwh_2025q3",
+     "q3_2025"
+    ],
+    [
+     "val",
+     "domestic_mwh_2026q1",
+     "dom_q1_2026"
+    ],
+    [
+     "val",
+     "domestic_mwh_2025q3",
+     "dom_q3_2025"
+    ],
+    [
+     "ratio",
+     "domestic_ratio_2026q1_2025q3",
+     "domestic_mwh_2026q1",
+     "domestic_mwh_2025q3"
+    ]
+   ],
+   "tables": [
+    "desnz_uk_gas_quarterly"
+   ],
+   "careful": "DESNZ, Energy Trends table 4.1, natural gas: its own line total_demand (never its parts summed), a quarter, MWh: January to March 2026 against July to September 2025, and each such pair from 2016-17; homes (the line domestic) the same way. The table counts the United Kingdom's gas; only the second quarter of 2026 is marked provisional and it is not used.",
+   "note": ""
+  },
+  {
+   "id": "q582",
+   "question": "How much more gas did the European Union bring in during the coldest month of last winter than in summer?",
+   "status": "answered",
+   "sentence": "Hardly more: the EU brought in 294 TWh of gas from outside the EU in December 2025, the largest month of last winter, 0.6% more than the mean of June to August 2025 (292 TWh); imports run nearly level through the year while storage takes up the swing.",
+   "figures": {
+    "extra_eu_mwh_2025-12": 293863082.779,
+    "extra_eu_mwh_2026-01": 291388434.445,
+    "extra_eu_mwh_2026-02": 283720860.834,
+    "extra_eu_mwh_2025-06": 294516970.278,
+    "extra_eu_mwh_2025-07": 304623544.999,
+    "extra_eu_mwh_2025-08": 276762114.999,
+    "top_winter_month": "2025-12",
+    "top_winter_mwh": 293863082.779,
+    "summer_mean_mwh": 291967543.4253333,
+    "winter_mean_mwh": 289657459.3526667,
+    "ratio_top_winter_summer_mean": 1.0064922947647823,
+    "nsp_mwh_top_month": 19828963.333,
+    "total_mwh_top_month": 451624290.833
+   },
+   "spec": [
+    [
+     "sum",
+     "extra_eu_mwh_2025-12",
+     "ex_2025-12"
+    ],
+    [
+     "sum",
+     "extra_eu_mwh_2026-01",
+     "ex_2026-01"
+    ],
+    [
+     "sum",
+     "extra_eu_mwh_2026-02",
+     "ex_2026-02"
+    ],
+    [
+     "sum",
+     "extra_eu_mwh_2025-06",
+     "ex_2025-06"
+    ],
+    [
+     "sum",
+     "extra_eu_mwh_2025-07",
+     "ex_2025-07"
+    ],
+    [
+     "sum",
+     "extra_eu_mwh_2025-08",
+     "ex_2025-08"
+    ]
+   ],
+   "tables": [
+    "eurostat_gas_imports_monthly"
+   ],
+   "careful": "Eurostat nrg_ti_gasm, the EU27's natural gas imports (G3000; LNG, G3200, is part of it and not added again), MWh of gross calorific value: the partners outside the EU only. TOTAL is left out because it counts gas passing from one member to another; NSP (partner not specified) is left out and named beside. The table has no temperatures, so the largest month of December 2025 to February 2026 stands for the coldest, against the mean of June to August 2025. Imports are not use: gas is stored in summer and drawn in winter.",
+   "note": ""
+  },
+  {
+   "id": "q583",
+   "question": "How much hard coal did the European Union use last winter, against the same months ten years earlier?",
+   "status": "answered",
+   "sentence": "The EU used 28 million tonnes of hard coal from December 2025 to February 2026, 54% less than the 61 million of December 2016 to February 2017, the first winter the table holds whole.",
+   "figures": {
+    "winter_t_2016_2017": 61338716.0,
+    "winter_t_2017_2018": 56476774.0,
+    "winter_t_2018_2019": 55215473.0,
+    "winter_t_2019_2020": 39779993.0,
+    "winter_t_2020_2021": 41342078.0,
+    "winter_t_2021_2022": 44446203.0,
+    "winter_t_2022_2023": 42388256.0,
+    "winter_t_2023_2024": 29917296.0,
+    "winter_t_2024_2025": 30910398.0,
+    "winter_t_2025_2026": 28052640.0,
+    "change_pct_2025_26_vs_2016_17": -54.26601365441037
+   },
+   "spec": [
+    [
+     "sum",
+     "winter_t_2016_2017",
+     "w2016"
+    ],
+    [
+     "sum",
+     "winter_t_2017_2018",
+     "w2017"
+    ],
+    [
+     "sum",
+     "winter_t_2018_2019",
+     "w2018"
+    ],
+    [
+     "sum",
+     "winter_t_2019_2020",
+     "w2019"
+    ],
+    [
+     "sum",
+     "winter_t_2020_2021",
+     "w2020"
+    ],
+    [
+     "sum",
+     "winter_t_2021_2022",
+     "w2021"
+    ],
+    [
+     "sum",
+     "winter_t_2022_2023",
+     "w2022"
+    ],
+    [
+     "sum",
+     "winter_t_2023_2024",
+     "w2023"
+    ],
+    [
+     "sum",
+     "winter_t_2024_2025",
+     "w2024"
+    ],
+    [
+     "sum",
+     "winter_t_2025_2026",
+     "w2025"
+    ],
+    [
+     "pct",
+     "change_pct_2025_26_vs_2016_17",
+     "winter_t_2025_2026",
+     "winter_t_2016_2017"
+    ]
+   ],
+   "tables": [
+    "eurostat_solid_fuels_monthly"
+   ],
+   "careful": "Eurostat nrg_cb_sffm, the EU27's hard coal (C0100), gross inland deliveries calculated (GID_CAL), tonnes: December 2025 to February 2026 against December 2016 to February 2017. The table starts in January 2016, so the winter ten years earlier (December 2015 to February 2016) is not held whole; the first winter held whole is nine years earlier, and is named as such. Brown coal (C0200) is another line, not added.",
+   "note": ""
+  },
+  {
+   "id": "q584",
+   "question": "Did the European Union use more or less oil this year than five years ago?",
+   "status": "answered",
+   "sentence": "About the same: the EU took 216 million tonnes of oil products from January to June 2026, +1.7% against the same months of 2021 and -10.9% against 2019.",
+   "figures": {
+    "products_t_2026": 215967551.0,
+    "products_t_2021": 212367477.0,
+    "products_t_2019": 242313217.0,
+    "products_change_pct_vs_2021": 1.6952096671563277,
+    "products_change_pct_vs_2019": -10.8725666417115,
+    "months_2026": 6.0,
+    "last_month_2026": 6.0
+   },
+   "spec": [
+    [
+     "sum",
+     "products_t_2026",
+     "p2026"
+    ],
+    [
+     "sum",
+     "products_t_2021",
+     "p2021"
+    ],
+    [
+     "sum",
+     "products_t_2019",
+     "p2019"
+    ],
+    [
+     "pct",
+     "products_change_pct_vs_2021",
+     "products_t_2026",
+     "products_t_2021"
+    ],
+    [
+     "pct",
+     "products_change_pct_vs_2019",
+     "products_t_2026",
+     "products_t_2019"
+    ]
+   ],
+   "tables": [
+    "eurostat_oil_monthly"
+   ],
+   "careful": "Eurostat nrg_cb_oilm, the EU27's oil products (O4600), gross inland deliveries observed (GID_OBS), tonnes: the months 2026 holds (January to June) against the same months of 2021 and of 2019, the year before the pandemic. Crude oil's deliveries to users are zero by definition (crude goes to the refineries) and are not used. The first half of 2021 still had lockdowns in places.",
+   "note": ""
+  },
+  {
+   "id": "q585",
+   "question": "How many requests to export liquefied natural gas did the government approve in 2026, against earlier years?",
+   "status": "answered",
+   "sentence": "Refused as asked: the summary holds each application's status on 2026-09-30, not when it was approved. Held: of the lower 48's 100 applications, 42 had approval to ship to countries without a trade deal (53 Bcf/d as printed) and 12 were under review (23 Bcf/d).",
+   "figures": {
+    "lower48_applications": 100,
+    "non_fta_approved": 42,
+    "non_fta_approved_bcfd": 52.884,
+    "non_fta_under_review": 12,
+    "non_fta_under_review_bcfd": 22.990000000000002,
+    "as_of": "2026-09-30"
+   },
+   "spec": [
+    [
+     "count",
+     "lower48_applications",
+     "l48"
+    ],
+    [
+     "count",
+     "non_fta_approved",
+     "appr"
+    ],
+    [
+     "sum",
+     "non_fta_approved_bcfd",
+     "appr"
+    ],
+    [
+     "count",
+     "non_fta_under_review",
+     "rev"
+    ],
+    [
+     "sum",
+     "non_fta_under_review_bcfd",
+     "rev"
+    ]
+   ],
+   "tables": [
+    "doe_lng_export_applications"
+   ],
+   "careful": "Refused as asked: DOE's summary gives each application's status on one day (30 September 2026), not the day any part was approved, so approvals by year are not held. Held: the lower 48's long-term applications by the status of their part for countries without a free trade agreement (non-FTA), counted, and that part's quantity (Bcf/d) summed as printed; quantities of one project's applications may overlap.",
+   "note": ""
+  },
+  {
+   "id": "q586",
+   "question": "Did Ireland use more electricity in the newest November held than five years earlier?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds what Ireland's plants put out, not what Ireland used. Held: net output in November 2025 was 2.65 TWh, -0.3% against November 2020; the whole of 2025 29.6 TWh against 29.5 TWh in 2020.",
+   "figures": {
+    "nov_mwh_2025": 2654000.0,
+    "nov_mwh_2020": 2662000.0,
+    "nov_change_pct": -0.3005259203606281,
+    "year_mwh_2025": 29583000.0,
+    "year_mwh_2020": 29503000.0
+   },
+   "spec": [
+    [
+     "val",
+     "nov_mwh_2025",
+     "n25"
+    ],
+    [
+     "val",
+     "nov_mwh_2020",
+     "n20"
+    ],
+    [
+     "pct",
+     "nov_change_pct",
+     "nov_mwh_2025",
+     "nov_mwh_2020"
+    ],
+    [
+     "sum",
+     "year_mwh_2025",
+     "y2025"
+    ],
+    [
+     "sum",
+     "year_mwh_2020",
+     "y2020"
+    ]
+   ],
+   "tables": [
+    "cso_ireland_electricity_monthly"
+   ],
+   "careful": "Refused as asked: CSO's table MSM01 holds the electricity Ireland's plants put out (net output), not what Ireland used; power over the cables to Britain and Northern Ireland is not in it. Held: net output, November 2025 (the newest November; 2026 holds January to August) against November 2020, and the two whole years.",
+   "note": ""
+  },
+  {
+   "id": "q587",
+   "question": "Does Hong Kong use more electricity in summer or in winter?",
+   "status": "answered",
+   "sentence": "In summer, by far: Hong Kong used 1.56 times as much electricity a month in June to August 2025 as in its winter months, and its homes 1.9 times as much; July was the largest month, February the smallest.",
+   "figures": {
+    "total_summer_mean_mwh": 4662644.666666667,
+    "total_winter_mean_mwh": 2992471.6666666665,
+    "total_ratio_summer_winter": 1.5581249168051161,
+    "domestic_summer_mean_mwh": 1379841.6666666667,
+    "domestic_winter_mean_mwh": 710811.0,
+    "domestic_ratio_summer_winter": 1.9412215999283449,
+    "months_2025": 12,
+    "top_month": "07",
+    "low_month": "02"
+   },
+   "spec": [
+    [
+     "mean",
+     "total_summer_mean_mwh",
+     "tot_s"
+    ],
+    [
+     "mean",
+     "total_winter_mean_mwh",
+     "tot_w"
+    ],
+    [
+     "ratio",
+     "total_ratio_summer_winter",
+     "total_summer_mean_mwh",
+     "total_winter_mean_mwh"
+    ],
+    [
+     "mean",
+     "domestic_summer_mean_mwh",
+     "dom_s"
+    ],
+    [
+     "mean",
+     "domestic_winter_mean_mwh",
+     "dom_w"
+    ],
+    [
+     "ratio",
+     "domestic_ratio_summer_winter",
+     "domestic_summer_mean_mwh",
+     "domestic_winter_mean_mwh"
+    ],
+    [
+     "count",
+     "months_2025",
+     "tot_y"
+    ],
+    [
+     "argmax",
+     "top_month",
+     "tot_y"
+    ],
+    [
+     "argmin",
+     "low_month",
+     "tot_y"
+    ]
+   ],
+   "tables": [
+    "censtatd_hk_electricity"
+   ],
+   "careful": "C&SD, Hong Kong Energy Statistics table 915-91201: consumption_total a month (never its parts summed), MWh, 2025 (the newest whole year): the mean of June to August against the mean of January, February and December; homes (consumption_domestic) the same way. Consumption is counted by billing; C&SD notes some March 2023 consumption billed in April, not in the year used.",
+   "note": ""
+  },
+  {
+   "id": "q588",
+   "question": "How much of the Faroe Islands' electricity comes from wind and water, against ten years ago?",
+   "status": "answered",
+   "sentence": "Less than ten years ago: wind and water made 49% of the Faroe Islands' electricity in 2025 against 60% in 2015. Wind rose from 18% to 29%, but generation grew 61% and fuel-burning (thermal) plants made 49%.",
+   "figures": {
+    "total_mwh_2025": 506249.0,
+    "wind_mwh_2025": 147523.0,
+    "hydro_mwh_2025": 102421.0,
+    "thermal_mwh_2025": 250245.0,
+    "wind_share_pct_2025": 29.1404032403027,
+    "hydro_share_pct_2025": 20.23134860513305,
+    "thermal_share_pct_2025": 49.431208753004945,
+    "total_mwh_2015": 314409.0,
+    "wind_mwh_2015": 55789.0,
+    "hydro_mwh_2015": 133081.0,
+    "thermal_mwh_2015": 125539.0,
+    "wind_share_pct_2015": 17.744084933955452,
+    "hydro_share_pct_2015": 42.32735068016501,
+    "thermal_share_pct_2015": 39.92856438587954,
+    "wind_hydro_share_pct_2025": 49.37175184543575,
+    "wind_hydro_share_pct_2015": 60.07143561412046
+   },
+   "spec": [
+    [
+     "val",
+     "total_mwh_2025",
+     "total_2025"
+    ],
+    [
+     "val",
+     "wind_mwh_2025",
+     "wind_2025"
+    ],
+    [
+     "val",
+     "hydro_mwh_2025",
+     "hydro_2025"
+    ],
+    [
+     "val",
+     "thermal_mwh_2025",
+     "thermal_2025"
+    ],
+    [
+     "share",
+     "wind_share_pct_2025",
+     "wind_mwh_2025",
+     "total_mwh_2025"
+    ],
+    [
+     "share",
+     "hydro_share_pct_2025",
+     "hydro_mwh_2025",
+     "total_mwh_2025"
+    ],
+    [
+     "share",
+     "thermal_share_pct_2025",
+     "thermal_mwh_2025",
+     "total_mwh_2025"
+    ],
+    [
+     "val",
+     "total_mwh_2015",
+     "total_2015"
+    ],
+    [
+     "val",
+     "wind_mwh_2015",
+     "wind_2015"
+    ],
+    [
+     "val",
+     "hydro_mwh_2015",
+     "hydro_2015"
+    ],
+    [
+     "val",
+     "thermal_mwh_2015",
+     "thermal_2015"
+    ],
+    [
+     "share",
+     "wind_share_pct_2015",
+     "wind_mwh_2015",
+     "total_mwh_2015"
+    ],
+    [
+     "share",
+     "hydro_share_pct_2015",
+     "hydro_mwh_2015",
+     "total_mwh_2015"
+    ],
+    [
+     "share",
+     "thermal_share_pct_2015",
+     "thermal_mwh_2015",
+     "total_mwh_2015"
+    ]
+   ],
+   "tables": [
+    "hagstova_faroe_electricity_annual"
+   ],
+   "careful": "Statistics Faroe Islands, table UO03020, SEV's generation by source, MWh: wind and hydro against the line Total (never the sources summed for it), 2025 (the newest year) and 2015. Solar, tidal and biogas are small lines, not added to wind and water. SEV is the islands' utility; power made by others for their own use is not in the table.",
+   "note": ""
+  },
+  {
+   "id": "q589",
+   "question": "How much of the electricity Luxembourg uses does it bring in from abroad?",
+   "status": "answered",
+   "sentence": "About two thirds: in 2024 Luxembourg brought in, net of what it sent out, 66% of the 8.0 TWh it put to use, against 62% in 2014.",
+   "figures": {
+    "imports_mwh_2024": 6571237.778,
+    "exports_mwh_2024": 1321775.556,
+    "net_generation_mwh_2024": 2708832.778,
+    "imports_mwh_2014": 6961176.111,
+    "exports_mwh_2014": 2067388.333,
+    "net_generation_mwh_2014": 2937812.5,
+    "use_mwh_2024": 7958295.0,
+    "net_import_share_pct_2024": 65.96214669096835,
+    "use_mwh_2014": 7831600.277999999,
+    "net_import_share_pct_2014": 62.48771137806019
+   },
+   "spec": [
+    [
+     "val",
+     "imports_mwh_2024",
+     "im2024"
+    ],
+    [
+     "val",
+     "exports_mwh_2024",
+     "ex2024"
+    ],
+    [
+     "val",
+     "net_generation_mwh_2024",
+     "ng2024"
+    ],
+    [
+     "val",
+     "imports_mwh_2014",
+     "im2014"
+    ],
+    [
+     "val",
+     "exports_mwh_2014",
+     "ex2014"
+    ],
+    [
+     "val",
+     "net_generation_mwh_2014",
+     "ng2014"
+    ]
+   ],
+   "tables": [
+    "statec_lu_electricity_trade_annual",
+    "statec_lu_electricity_generation_annual"
+   ],
+   "careful": "STATEC: imports (L01) and exports (L02) from DF_A4208, and net generation (L02) from DF_A4203 (also public in docs/licenses.md), MWh, 2024 (the newest year) and 2014. Electricity put to use in Luxembourg = net generation + imports - exports (losses inside it); the share brought in = (imports - exports) over that. The Vianden pumped-storage plant trades with the German grid; its flows are in both tables and net out only in part, so the share is a measure of the books, not of each plant.",
+   "note": ""
+  },
+  {
+   "id": "q590",
+   "question": "How much of southeast Europe's electricity comes from the sun in December, against June?",
+   "status": "answered",
+   "sentence": "The sun gave Hungary, Romania, Greece and Bulgaria 6.5% of the electricity they used in December 2025 against 24% in June 2025; Greece kept the most in December (14%), Romania the least (1.7%).",
+   "figures": {
+    "hu_sol_mwh_2025_12": 140619.85,
+    "hu_load_mwh_2025_12": 4124744.075,
+    "hu_share_pct_2025_12": 3.40917757424744,
+    "hu_days_2025_12": 31,
+    "ro_sol_mwh_2025_12": 87080.75,
+    "ro_load_mwh_2025_12": 4983898.5,
+    "ro_share_pct_2025_12": 1.7472416422605719,
+    "ro_days_2025_12": 31,
+    "gr_sol_mwh_2025_12": 580787.0,
+    "gr_load_mwh_2025_12": 4237755.0,
+    "gr_share_pct_2025_12": 13.705063176139253,
+    "gr_days_2025_12": 31,
+    "bg_sol_mwh_2025_12": 316175.6,
+    "bg_load_mwh_2025_12": 3896207.9,
+    "bg_share_pct_2025_12": 8.114957109963255,
+    "bg_days_2025_12": 31,
+    "four_sol_mwh_2025_12": 1124663.2,
+    "four_load_mwh_2025_12": 17242605.475,
+    "four_share_pct_2025_12": 6.522582689899421,
+    "hu_sol_mwh_2025_06": 983926.125,
+    "hu_load_mwh_2025_06": 3188761.825,
+    "hu_share_pct_2025_06": 30.856055704317143,
+    "hu_days_2025_06": 30,
+    "ro_sol_mwh_2025_06": 394190.75,
+    "ro_load_mwh_2025_06": 4036653.2,
+    "ro_share_pct_2025_06": 9.765286500212602,
+    "ro_days_2025_06": 30,
+    "gr_sol_mwh_2025_06": 1242219.0,
+    "gr_load_mwh_2025_06": 4469183.0,
+    "gr_share_pct_2025_06": 27.79521447208584,
+    "gr_days_2025_06": 30,
+    "bg_sol_mwh_2025_06": 799448.4,
+    "bg_load_mwh_2025_06": 2609803.3,
+    "bg_share_pct_2025_06": 30.632515484979272,
+    "bg_days_2025_06": 30,
+    "four_sol_mwh_2025_06": 3419784.275,
+    "four_load_mwh_2025_06": 14304401.325,
+    "four_share_pct_2025_06": 23.907217067681092
+   },
+   "spec": [
+    [
+     "sum",
+     "hu_sol_mwh_2025_12",
+     "hu_sol_2025_12"
+    ],
+    [
+     "sum",
+     "hu_load_mwh_2025_12",
+     "hu_load_2025_12"
+    ],
+    [
+     "share",
+     "hu_share_pct_2025_12",
+     "hu_sol_mwh_2025_12",
+     "hu_load_mwh_2025_12"
+    ],
+    [
+     "count",
+     "hu_days_2025_12",
+     "hu_sol_2025_12"
+    ],
+    [
+     "sum",
+     "ro_sol_mwh_2025_12",
+     "ro_sol_2025_12"
+    ],
+    [
+     "sum",
+     "ro_load_mwh_2025_12",
+     "ro_load_2025_12"
+    ],
+    [
+     "share",
+     "ro_share_pct_2025_12",
+     "ro_sol_mwh_2025_12",
+     "ro_load_mwh_2025_12"
+    ],
+    [
+     "count",
+     "ro_days_2025_12",
+     "ro_sol_2025_12"
+    ],
+    [
+     "sum",
+     "gr_sol_mwh_2025_12",
+     "gr_sol_2025_12"
+    ],
+    [
+     "sum",
+     "gr_load_mwh_2025_12",
+     "gr_load_2025_12"
+    ],
+    [
+     "share",
+     "gr_share_pct_2025_12",
+     "gr_sol_mwh_2025_12",
+     "gr_load_mwh_2025_12"
+    ],
+    [
+     "count",
+     "gr_days_2025_12",
+     "gr_sol_2025_12"
+    ],
+    [
+     "sum",
+     "bg_sol_mwh_2025_12",
+     "bg_sol_2025_12"
+    ],
+    [
+     "sum",
+     "bg_load_mwh_2025_12",
+     "bg_load_2025_12"
+    ],
+    [
+     "share",
+     "bg_share_pct_2025_12",
+     "bg_sol_mwh_2025_12",
+     "bg_load_mwh_2025_12"
+    ],
+    [
+     "count",
+     "bg_days_2025_12",
+     "bg_sol_2025_12"
+    ],
+    [
+     "sum",
+     "four_sol_mwh_2025_12",
+     "all_sol_2025_12"
+    ],
+    [
+     "sum",
+     "four_load_mwh_2025_12",
+     "all_load_2025_12"
+    ],
+    [
+     "share",
+     "four_share_pct_2025_12",
+     "four_sol_mwh_2025_12",
+     "four_load_mwh_2025_12"
+    ],
+    [
+     "sum",
+     "hu_sol_mwh_2025_06",
+     "hu_sol_2025_06"
+    ],
+    [
+     "sum",
+     "hu_load_mwh_2025_06",
+     "hu_load_2025_06"
+    ],
+    [
+     "share",
+     "hu_share_pct_2025_06",
+     "hu_sol_mwh_2025_06",
+     "hu_load_mwh_2025_06"
+    ],
+    [
+     "count",
+     "hu_days_2025_06",
+     "hu_sol_2025_06"
+    ],
+    [
+     "sum",
+     "ro_sol_mwh_2025_06",
+     "ro_sol_2025_06"
+    ],
+    [
+     "sum",
+     "ro_load_mwh_2025_06",
+     "ro_load_2025_06"
+    ],
+    [
+     "share",
+     "ro_share_pct_2025_06",
+     "ro_sol_mwh_2025_06",
+     "ro_load_mwh_2025_06"
+    ],
+    [
+     "count",
+     "ro_days_2025_06",
+     "ro_sol_2025_06"
+    ],
+    [
+     "sum",
+     "gr_sol_mwh_2025_06",
+     "gr_sol_2025_06"
+    ],
+    [
+     "sum",
+     "gr_load_mwh_2025_06",
+     "gr_load_2025_06"
+    ],
+    [
+     "share",
+     "gr_share_pct_2025_06",
+     "gr_sol_mwh_2025_06",
+     "gr_load_mwh_2025_06"
+    ],
+    [
+     "count",
+     "gr_days_2025_06",
+     "gr_sol_2025_06"
+    ],
+    [
+     "sum",
+     "bg_sol_mwh_2025_06",
+     "bg_sol_2025_06"
+    ],
+    [
+     "sum",
+     "bg_load_mwh_2025_06",
+     "bg_load_2025_06"
+    ],
+    [
+     "share",
+     "bg_share_pct_2025_06",
+     "bg_sol_mwh_2025_06",
+     "bg_load_mwh_2025_06"
+    ],
+    [
+     "count",
+     "bg_days_2025_06",
+     "bg_sol_2025_06"
+    ],
+    [
+     "sum",
+     "four_sol_mwh_2025_06",
+     "all_sol_2025_06"
+    ],
+    [
+     "sum",
+     "four_load_mwh_2025_06",
+     "all_load_2025_06"
+    ],
+    [
+     "share",
+     "four_share_pct_2025_06",
+     "four_sol_mwh_2025_06",
+     "four_load_mwh_2025_06"
+    ]
+   ],
+   "tables": [
+    "energy_charts_southeast_europe_daily"
+   ],
+   "careful": "Energy-Charts (Fraunhofer ISE), Hungary, Romania, Greece and Bulgaria: the day rows of Solar (public net production) and of Load, MWh, the days of December 2025 (the newest December) and of June 2025 on which a country holds both; solar's share of load, each country and the four together. Public net production leaves out panels on roofs that feed no public meter; trade across borders fills the rest of load.",
+   "note": ""
+  },
+  {
+   "id": "q591",
+   "question": "Is the electricity Brazil's homes use growing faster than its industry's?",
+   "status": "answered",
+   "sentence": "Yes: Brazil's homes used 37% more electricity in 2025 than in 2015 (180 TWh), its industry 17% more (199 TWh); since 2011, the first year held, homes rose 60% and industry 9%.",
+   "figures": {
+    "residencial_mwh_2025": 179648306.343,
+    "residencial_mwh_2015": 131189768.07,
+    "residencial_mwh_2011": 111970666.0,
+    "residencial_growth_pct_2015_2025": 36.937742162287826,
+    "residencial_growth_pct_2011_2025": 60.442295076640875,
+    "industrial_mwh_2025": 199340898.985,
+    "industrial_mwh_2015": 169720724.382,
+    "industrial_mwh_2011": 183575548.0,
+    "industrial_growth_pct_2015_2025": 17.452302723108936,
+    "industrial_growth_pct_2011_2025": 8.587936223946357
+   },
+   "spec": [
+    [
+     "sum",
+     "residencial_mwh_2025",
+     "residencial_2025"
+    ],
+    [
+     "sum",
+     "residencial_mwh_2015",
+     "residencial_2015"
+    ],
+    [
+     "sum",
+     "residencial_mwh_2011",
+     "residencial_2011"
+    ],
+    [
+     "pct",
+     "residencial_growth_pct_2015_2025",
+     "residencial_mwh_2025",
+     "residencial_mwh_2015"
+    ],
+    [
+     "pct",
+     "residencial_growth_pct_2011_2025",
+     "residencial_mwh_2025",
+     "residencial_mwh_2011"
+    ],
+    [
+     "sum",
+     "industrial_mwh_2025",
+     "industrial_2025"
+    ],
+    [
+     "sum",
+     "industrial_mwh_2015",
+     "industrial_2015"
+    ],
+    [
+     "sum",
+     "industrial_mwh_2011",
+     "industrial_2011"
+    ],
+    [
+     "pct",
+     "industrial_growth_pct_2015_2025",
+     "industrial_mwh_2025",
+     "industrial_mwh_2015"
+    ],
+    [
+     "pct",
+     "industrial_growth_pct_2011_2025",
+     "industrial_mwh_2025",
+     "industrial_mwh_2011"
+    ]
+   ],
+   "tables": [
+    "epe_brazil_consumption_monthly"
+   ],
+   "careful": "EPE, Statistical Yearbook of Electricity, raw data: consumption, MWh, the 27 states, the captive and free markets together, the sectors residencial (homes) and industrial; the other six (commerce, rural, public lighting, public power, public service, own use) are named and not added. 2025 (the newest year) against 2015, and against 2011, the first year held.",
+   "note": ""
+  },
+  {
+   "id": "q592",
+   "question": "How much of Panama's electricity comes from water in the dry season, against the wet season?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds only Panama's total generation, with no split by source, and ends in 2021-12. Held: 13.9 TWh generated in 2021.",
+   "figures": {
+    "total_mwh_2021": 13886456.960897,
+    "months_2021": 12,
+    "newest_month": "2021-12"
+   },
+   "spec": [
+    [
+     "sum",
+     "total_mwh_2021",
+     "y2021"
+    ],
+    [
+     "count",
+     "months_2021",
+     "y2021"
+    ]
+   ],
+   "tables": [
+    "sne_panama_generation_monthly"
+   ],
+   "careful": "Refused as asked: the table holds Panama's total gross generation a month (Cuadro GE-10, 1980 to 2021) with no split by source, so water's share is not held. Held: the newest year's total.",
+   "note": ""
+  },
+  {
+   "id": "q593",
+   "question": "How much of the electricity Botswana uses does it make itself?",
+   "status": "answered",
+   "sentence": "Botswana made 82% of its electricity itself from January to June 2026, against 53% in the same months of 2025; over the whole of 2025 it made 57% and bought the rest abroad.",
+   "figures": {
+    "generation_mwh_2025": 2515250.0,
+    "imports_mwh_2025": 1863853.0,
+    "supply_mwh_2025": 4379103.0,
+    "own_share_pct_2025": 57.437561984726095,
+    "generation_mwh_2016": 2374202.0,
+    "imports_mwh_2016": 1554486.0,
+    "supply_mwh_2016": 3928688.0,
+    "own_share_pct_2016": 60.432439531976065,
+    "generation_mwh_2026h": 1896425.0,
+    "imports_mwh_2026h": 403496.0,
+    "supply_mwh_2026h": 2299921.0,
+    "own_share_pct_2026h": 82.45609305710934,
+    "generation_mwh_2025h": 1157225.0,
+    "imports_mwh_2025h": 1029220.0,
+    "supply_mwh_2025h": 2186445.0,
+    "own_share_pct_2025h": 52.92724033762569,
+    "months_2026": 6.0
+   },
+   "spec": [
+    [
+     "sum",
+     "generation_mwh_2025",
+     "gen_2025"
+    ],
+    [
+     "sum",
+     "imports_mwh_2025",
+     "imp_2025"
+    ],
+    [
+     "sum",
+     "supply_mwh_2025",
+     "both_2025"
+    ],
+    [
+     "share",
+     "own_share_pct_2025",
+     "generation_mwh_2025",
+     "supply_mwh_2025"
+    ],
+    [
+     "sum",
+     "generation_mwh_2016",
+     "gen_2016"
+    ],
+    [
+     "sum",
+     "imports_mwh_2016",
+     "imp_2016"
+    ],
+    [
+     "sum",
+     "supply_mwh_2016",
+     "both_2016"
+    ],
+    [
+     "share",
+     "own_share_pct_2016",
+     "generation_mwh_2016",
+     "supply_mwh_2016"
+    ],
+    [
+     "sum",
+     "generation_mwh_2026h",
+     "gen_2026h"
+    ],
+    [
+     "sum",
+     "imports_mwh_2026h",
+     "imp_2026h"
+    ],
+    [
+     "sum",
+     "supply_mwh_2026h",
+     "both_2026h"
+    ],
+    [
+     "share",
+     "own_share_pct_2026h",
+     "generation_mwh_2026h",
+     "supply_mwh_2026h"
+    ],
+    [
+     "sum",
+     "generation_mwh_2025h",
+     "gen_2025h"
+    ],
+    [
+     "sum",
+     "imports_mwh_2025h",
+     "imp_2025h"
+    ],
+    [
+     "sum",
+     "supply_mwh_2025h",
+     "both_2025h"
+    ],
+    [
+     "share",
+     "own_share_pct_2025h",
+     "generation_mwh_2025h",
+     "supply_mwh_2025h"
+    ]
+   ],
+   "tables": [
+    "statsbots_botswana_electricity_monthly"
+   ],
+   "careful": "Statistics Botswana, Electricity Generation and Distribution Stats Brief: generation (made in Botswana) against generation plus imports, MWh, 2025 (the newest whole year), 2016 (the first year held), and the months 2026 holds (January to June) against the same months of 2025. The brief's distribution line is not used: its February 2026 is that month's generation printed again.",
+   "note": ""
+  },
+  {
+   "id": "q594",
+   "question": "How fast has Britain's battery storage grown since 2020?",
+   "status": "answered",
+   "sentence": "Britain's grid batteries could deliver 7,512 MW at the end of 2025, 6.8 times the 1,097 MW of 2020 and 44% more than in 2024; pumped storage stood at 2,744 MW.",
+   "figures": {
+    "battery_mw_2025": 7511.631,
+    "battery_mw_2020": 1097.112,
+    "battery_mw_2024": 5209.906,
+    "pumped_mw_2025": 2744.0,
+    "battery_multiple_2020_2025": 6.846731236191018
+   },
+   "spec": [
+    [
+     "val",
+     "battery_mw_2025",
+     "b25"
+    ],
+    [
+     "val",
+     "battery_mw_2020",
+     "b20"
+    ],
+    [
+     "val",
+     "battery_mw_2024",
+     "b24"
+    ],
+    [
+     "val",
+     "pumped_mw_2025",
+     "p25"
+    ],
+    [
+     "ratio",
+     "battery_multiple_2020_2025",
+     "battery_mw_2025",
+     "battery_mw_2020"
+    ]
+   ],
+   "tables": [
+    "desnz_uk_storage_annual"
+   ],
+   "careful": "DESNZ, DUKES 2026 table 5.16: power capacity (MW) of the type battery_grid_scale, 2020 and 2025 (the newest year), and of pumped storage. Batteries behind the meter (in homes and businesses) are not counted (DESNZ's note). Power capacity, not the energy a battery holds.",
+   "note": ""
+  },
+  {
+   "id": "q595",
+   "question": "Which European Union country added the most solar capacity in the newest year held?",
+   "status": "answered",
+   "sentence": "Germany: it added 15.7 GW of solar panels in 2024, 27% of the EU's 59 GW; Poland (6.6 GW) and Spain (6.2 GW) came next.",
+   "figures": {
+    "eu27_mw_2024": 306133.28,
+    "eu27_mw_2023": 247004.343,
+    "eu27_added_mw": 59128.937000000034,
+    "members_held": 27.0,
+    "rank1_geo": "DE",
+    "rank1_added_mw": 15685.0,
+    "rank2_geo": "PL",
+    "rank2_added_mw": 6643.007999999998,
+    "rank3_geo": "ES",
+    "rank3_added_mw": 6243.266000000003,
+    "top_share_pct_of_eu27_added": 26.526774868284864
+   },
+   "spec": [
+    [
+     "val",
+     "eu27_mw_2024",
+     "eu24"
+    ],
+    [
+     "val",
+     "eu27_mw_2023",
+     "eu23"
+    ],
+    [
+     "diff",
+     "eu27_added_mw",
+     "eu27_mw_2024",
+     "eu27_mw_2023"
+    ]
+   ],
+   "tables": [
+    "eurostat_electricity_capacity_annual"
+   ],
+   "careful": "Eurostat nrg_inf_epc, solar photovoltaic (RA420; RA410, solar thermal, is not added), net capacity of all operators (net_capacity_total), MW: each member's 2024 (the newest year) less its 2023, and the EU27's own line. A change in capacity held is new capacity less any taken out.",
+   "note": ""
+  },
+  {
+   "id": "q596",
+   "question": "How far off is the Southwest Power Pool's forecast of the next day's demand in winter, against summer?",
+   "status": "answered",
+   "sentence": "About as close in winter as in summer: SPP's forecast of the next day's demand missed by 1.8% an hour on average from December 2025 to February 2026, against 1.8% in the summer of 2025 and 1.9% in the summer of 2026.",
+   "figures": {
+    "hours_winter_2025_26": 2160,
+    "fc_mean_mw_winter_2025_26": 34406.0375,
+    "ac_mean_mw_winter_2025_26": 34383.61759259259,
+    "hours_summer_2025": 2208,
+    "fc_mean_mw_summer_2025": 38495.41168478261,
+    "ac_mean_mw_summer_2025": 38795.44565217391,
+    "hours_summer_2026": 2208,
+    "fc_mean_mw_summer_2026": 41734.80117753623,
+    "ac_mean_mw_summer_2026": 41460.08831521739,
+    "mape_pct_winter_2025_26": 1.794140099581714,
+    "mape_pct_summer_2025": 1.7607767693946046,
+    "mape_pct_summer_2026": 1.8537984628457875
+   },
+   "spec": [
+    [
+     "count",
+     "hours_winter_2025_26",
+     "fc_winter_2025_26"
+    ],
+    [
+     "mean",
+     "fc_mean_mw_winter_2025_26",
+     "fc_winter_2025_26"
+    ],
+    [
+     "mean",
+     "ac_mean_mw_winter_2025_26",
+     "ac_winter_2025_26"
+    ],
+    [
+     "count",
+     "hours_summer_2025",
+     "fc_summer_2025"
+    ],
+    [
+     "mean",
+     "fc_mean_mw_summer_2025",
+     "fc_summer_2025"
+    ],
+    [
+     "mean",
+     "ac_mean_mw_summer_2025",
+     "ac_summer_2025"
+    ],
+    [
+     "count",
+     "hours_summer_2026",
+     "fc_summer_2026"
+    ],
+    [
+     "mean",
+     "fc_mean_mw_summer_2026",
+     "fc_summer_2026"
+    ],
+    [
+     "mean",
+     "ac_mean_mw_summer_2026",
+     "ac_summer_2026"
+    ]
+   ],
+   "tables": [
+    "spp_mtlf_hourly"
+   ],
+   "careful": "SPP's mid-term load forecast beside its actual load, the footprint (spp:SPP), MW an hour: for each hour, the forecast in the file published the day before at 09:00 central time (the rows 15 to 38 hours ahead), against the actual load printed for that hour (the newest printing). The mean of the absolute error over the actual, winter (December 2025 to February 2026) against the summers of 2025 and 2026 (June to August).",
+   "note": ""
+  },
+  {
+   "id": "q597",
+   "question": "Which part of California's grid uses the most power at its winter peak, against its summer peak?",
+   "status": "answered",
+   "sentence": "Southern California Edison's area, in winter as in summer: its winter peak was 16,569 MW, 75% of its summer peak (21,966 MW); PG&E's area in the north peaked at 13,707 MW in winter, 73% of its summer peak.",
+   "figures": {
+    "pge_winter_peak_mw": 13707.0,
+    "pge_summer_peak_mw": 18875.0,
+    "pge_winter_over_summer_pct": 72.61986754966887,
+    "sce_winter_peak_mw": 16569.0,
+    "sce_summer_peak_mw": 21966.0,
+    "sce_winter_over_summer_pct": 75.4302103250478,
+    "sdge_winter_peak_mw": 3195.0,
+    "sdge_summer_peak_mw": 4022.0,
+    "sdge_winter_over_summer_pct": 79.43809050223769,
+    "mwd_winter_peak_mw": 167.0,
+    "mwd_summer_peak_mw": 290.0,
+    "mwd_winter_over_summer_pct": 57.58620689655173,
+    "vea_winter_peak_mw": 124.0,
+    "vea_summer_peak_mw": 148.0,
+    "vea_winter_over_summer_pct": 83.78378378378379,
+    "system_winter_peak_mw": 31086.0,
+    "system_summer_peak_mw": 43921.0,
+    "system_winter_over_summer_pct": 70.77707702465791,
+    "top_winter_area": "SCE-TAC",
+    "top_summer_area": "SCE-TAC"
+   },
+   "spec": [
+    [
+     "max",
+     "pge_winter_peak_mw",
+     "pge_winter"
+    ],
+    [
+     "max",
+     "pge_summer_peak_mw",
+     "pge_summer"
+    ],
+    [
+     "share",
+     "pge_winter_over_summer_pct",
+     "pge_winter_peak_mw",
+     "pge_summer_peak_mw"
+    ],
+    [
+     "max",
+     "sce_winter_peak_mw",
+     "sce_winter"
+    ],
+    [
+     "max",
+     "sce_summer_peak_mw",
+     "sce_summer"
+    ],
+    [
+     "share",
+     "sce_winter_over_summer_pct",
+     "sce_winter_peak_mw",
+     "sce_summer_peak_mw"
+    ],
+    [
+     "max",
+     "sdge_winter_peak_mw",
+     "sdge_winter"
+    ],
+    [
+     "max",
+     "sdge_summer_peak_mw",
+     "sdge_summer"
+    ],
+    [
+     "share",
+     "sdge_winter_over_summer_pct",
+     "sdge_winter_peak_mw",
+     "sdge_summer_peak_mw"
+    ],
+    [
+     "max",
+     "mwd_winter_peak_mw",
+     "mwd_winter"
+    ],
+    [
+     "max",
+     "mwd_summer_peak_mw",
+     "mwd_summer"
+    ],
+    [
+     "share",
+     "mwd_winter_over_summer_pct",
+     "mwd_winter_peak_mw",
+     "mwd_summer_peak_mw"
+    ],
+    [
+     "max",
+     "vea_winter_peak_mw",
+     "vea_winter"
+    ],
+    [
+     "max",
+     "vea_summer_peak_mw",
+     "vea_summer"
+    ],
+    [
+     "share",
+     "vea_winter_over_summer_pct",
+     "vea_winter_peak_mw",
+     "vea_summer_peak_mw"
+    ],
+    [
+     "max",
+     "system_winter_peak_mw",
+     "system_winter"
+    ],
+    [
+     "max",
+     "system_summer_peak_mw",
+     "system_summer"
+    ],
+    [
+     "share",
+     "system_winter_over_summer_pct",
+     "system_winter_peak_mw",
+     "system_summer_peak_mw"
+    ]
+   ],
+   "tables": [
+    "caiso_area_load_hourly"
+   ],
+   "careful": "CAISO OASIS, hourly actual load by transmission access charge (TAC) area, MW: each area's largest hour in winter (December 2025 to February 2026) and in summer (June to September 2025). The five areas are PG&E's, Southern California Edison's, San Diego Gas & Electric's, the Metropolitan Water District's and Valley Electric's; caiso:system is their whole and is not added. The utilities outside CAISO (Los Angeles's, Sacramento's, Imperial's) are not in the table.",
+   "note": ""
+  },
+  {
+   "id": "q598",
+   "question": "Which European Union country gets the most of its energy from renewables, and which rose the most in ten years?",
+   "status": "answered",
+   "sentence": "Sweden got the most, 63% of its energy from renewables in 2024; Denmark rose the most since 2014, 17 points from 29%. Belgium had the least (14%); the EU as a whole 25%, up from 17%.",
+   "figures": {
+    "members_2024": 27,
+    "top_pct": 62.846,
+    "top_geo": "SE",
+    "low_pct": 14.336,
+    "low_geo": "BE",
+    "eu27_pct_2024": 25.241,
+    "eu27_pct_2014": 17.416,
+    "rise_geo": "DK",
+    "rise_points": 17.151,
+    "rise_from_pct": 29.31
+   },
+   "spec": [
+    [
+     "count",
+     "members_2024",
+     "m24"
+    ],
+    [
+     "max",
+     "top_pct",
+     "m24"
+    ],
+    [
+     "argmax",
+     "top_geo",
+     "m24"
+    ],
+    [
+     "min",
+     "low_pct",
+     "m24"
+    ],
+    [
+     "argmin",
+     "low_geo",
+     "m24"
+    ],
+    [
+     "val",
+     "eu27_pct_2024",
+     "eu24"
+    ],
+    [
+     "val",
+     "eu27_pct_2014",
+     "eu14"
+    ]
+   ],
+   "tables": [
+    "eurostat_renewable_shares_annual"
+   ],
+   "careful": "Eurostat nrg_ind_ren, the overall share of energy from renewable sources (REN, the Renewable Energy Directive's measure), %, the 27 members, 2024 (the newest year every member holds; 2025 is partial and provisional) and 2014; the EU27's own line beside.",
+   "note": ""
+  },
+  {
+   "id": "q599",
+   "question": "In which European country does electricity make up the largest share of the energy people and firms use?",
+   "status": "answered",
+   "sentence": "Iceland: electricity made up 53% of the energy its people and firms used in 2023, then Norway (51%) and Malta (39%); in the EU as a whole 23%, and least in Latvia (14%).",
+   "figures": {
+    "countries_2023": 35,
+    "low_pct": 14.327,
+    "low_geo": "LV",
+    "eu27_pct": 22.917,
+    "rank1_geo": "IS",
+    "rank1_pct": 53.422,
+    "rank2_geo": "NO",
+    "rank2_pct": 50.571,
+    "rank3_geo": "MT",
+    "rank3_pct": 39.156
+   },
+   "spec": [
+    [
+     "count",
+     "countries_2023",
+     "c"
+    ],
+    [
+     "min",
+     "low_pct",
+     "c"
+    ],
+    [
+     "argmin",
+     "low_geo",
+     "c"
+    ],
+    [
+     "val",
+     "eu27_pct",
+     "eu"
+    ]
+   ],
+   "tables": [
+    "eurostat_electrification_rate_annual"
+   ],
+   "careful": "Eurostat nrg_ind_re, rate of electrification of final energy consumption (FC_E), %, 2023 (the newest year), every country held; the aggregates (codes beginning EU or EA) are left out and the EU27's own line is given beside. Iceland and Norway are not members of the EU.",
+   "note": ""
+  },
+  {
+   "id": "q600",
+   "question": "How long was the longest lull of Texas's wind farms this year, against last year?",
+   "status": "answered",
+   "sentence": "2026 is not held; in 2025 the longest lull of Texas's wind farms, below a tenth of the year's highest hour, lasted 18 hours (from 28 January), against 33 hours in 2024 and 24 in 2023.",
+   "figures": {
+    "peak_mw_2023": 26268.258763020836,
+    "peak_mw_2024": 27666.56447048611,
+    "peak_mw_2025": 28264.502330729167,
+    "lull_hours_2023": 24.0,
+    "lull_start_2023": "2023-09-17T02",
+    "hours_below_2023": 450.0,
+    "lull_hours_2024": 33.0,
+    "lull_start_2024": "2024-11-10T15",
+    "hours_below_2024": 521.0,
+    "lull_hours_2025": 18.0,
+    "lull_start_2025": "2025-01-28T07",
+    "hours_below_2025": 397.0
+   },
+   "spec": [
+    [
+     "max",
+     "peak_mw_2023",
+     "y2023"
+    ],
+    [
+     "max",
+     "peak_mw_2024",
+     "y2024"
+    ],
+    [
+     "max",
+     "peak_mw_2025",
+     "y2025"
+    ]
+   ],
+   "tables": [
+    "ercot_wind_solar_output_hourly"
+   ],
+   "careful": "ERCOT's yearly wind and solar workbooks, hourly wind output (ERCOT.WIND.GEN), MW: each whole year held, 2023 to 2025 (2026 is not held: the public list keeps 2023, 2024 and 2025; the table's six 2026 rows are the last hours of 2025 in central time). A lull is a run of consecutive hours below a tenth of that year's highest hour; the longest run each year, and the hours below that line in all.",
+   "note": ""
+  }
+ ]
+}

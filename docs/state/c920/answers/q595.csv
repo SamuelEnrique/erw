@@ -1,0 +1,63 @@
+# Chain 920, q595: Which European Union country added the most solar capacity in the newest year held?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: Eurostat nrg_inf_epc, solar photovoltaic (RA420; RA410, solar thermal, is not added), net capacity of all operators (net_capacity_total), MW: each member's 2024 (the newest year) less its 2023, and the EU27's own line. A change in capacity held is new capacity less any taken out.
+# eurostat_electricity_capacity_annual: Retrieved: 20261024T092414Z (UTC) by warehouse/connectors/eurostat_capacity.py; the data retrieved 2026-10-24T07:17:31Z; Eurostat's last update 22/10/26 23:00:00
+# eurostat_electricity_capacity_annual: Source: eurostat:nrg_inf_epc Eurostat, Electricity production capacities by main fuel groups and operator (nrg_inf_epc), https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table
+# eurostat_electricity_capacity_annual: File holds 159060 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 159060 rows: 0 new, 159060 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_electricity_capacity_annual,eurostat_epc:AT:RA420,net_capacity_total,2023-01-01T00:00:00Z,6888.54,c23,AT
+eurostat_electricity_capacity_annual,eurostat_epc:AT:RA420,net_capacity_total,2024-01-01T00:00:00Z,8143.267,c24,AT
+eurostat_electricity_capacity_annual,eurostat_epc:BE:RA420,net_capacity_total,2023-01-01T00:00:00Z,8360.4,c23,BE
+eurostat_electricity_capacity_annual,eurostat_epc:BE:RA420,net_capacity_total,2024-01-01T00:00:00Z,9642.4,c24,BE
+eurostat_electricity_capacity_annual,eurostat_epc:BG:RA420,net_capacity_total,2023-01-01T00:00:00Z,2927.247,c23,BG
+eurostat_electricity_capacity_annual,eurostat_epc:BG:RA420,net_capacity_total,2024-01-01T00:00:00Z,4559.877,c24,BG
+eurostat_electricity_capacity_annual,eurostat_epc:CY:RA420,net_capacity_total,2023-01-01T00:00:00Z,580.72,c23,CY
+eurostat_electricity_capacity_annual,eurostat_epc:CY:RA420,net_capacity_total,2024-01-01T00:00:00Z,751.26,c24,CY
+eurostat_electricity_capacity_annual,eurostat_epc:CZ:RA420,net_capacity_total,2023-01-01T00:00:00Z,3250.961,c23,CZ
+eurostat_electricity_capacity_annual,eurostat_epc:CZ:RA420,net_capacity_total,2024-01-01T00:00:00Z,3984.21,c24,CZ
+eurostat_electricity_capacity_annual,eurostat_epc:DE:RA420,net_capacity_total,2023-01-01T00:00:00Z,75519.0,c23,DE
+eurostat_electricity_capacity_annual,eurostat_epc:DE:RA420,net_capacity_total,2024-01-01T00:00:00Z,91204.0,c24,DE
+eurostat_electricity_capacity_annual,eurostat_epc:DK:RA420,net_capacity_total,2023-01-01T00:00:00Z,3529.0,c23,DK
+eurostat_electricity_capacity_annual,eurostat_epc:DK:RA420,net_capacity_total,2024-01-01T00:00:00Z,3945.0,c24,DK
+eurostat_electricity_capacity_annual,eurostat_epc:EE:RA420,net_capacity_total,2023-01-01T00:00:00Z,813.0,c23,EE
+eurostat_electricity_capacity_annual,eurostat_epc:EE:RA420,net_capacity_total,2024-01-01T00:00:00Z,877.21,c24,EE
+eurostat_electricity_capacity_annual,eurostat_epc:EL:RA420,net_capacity_total,2023-01-01T00:00:00Z,6688.703,c23,EL
+eurostat_electricity_capacity_annual,eurostat_epc:EL:RA420,net_capacity_total,2024-01-01T00:00:00Z,8826.922,c24,EL
+eurostat_electricity_capacity_annual,eurostat_epc:ES:RA420,net_capacity_total,2023-01-01T00:00:00Z,29579.606,c23,ES
+eurostat_electricity_capacity_annual,eurostat_epc:ES:RA420,net_capacity_total,2024-01-01T00:00:00Z,35822.872,c24,ES
+eurostat_electricity_capacity_annual,eurostat_epc:FI:RA420,net_capacity_total,2023-01-01T00:00:00Z,1009.0,c23,FI
+eurostat_electricity_capacity_annual,eurostat_epc:FI:RA420,net_capacity_total,2024-01-01T00:00:00Z,1247.0,c24,FI
+eurostat_electricity_capacity_annual,eurostat_epc:FR:RA420,net_capacity_total,2023-01-01T00:00:00Z,19749.307,c23,FR
+eurostat_electricity_capacity_annual,eurostat_epc:FR:RA420,net_capacity_total,2024-01-01T00:00:00Z,25082.831,c24,FR
+eurostat_electricity_capacity_annual,eurostat_epc:HR:RA420,net_capacity_total,2023-01-01T00:00:00Z,462.5,c23,HR
+eurostat_electricity_capacity_annual,eurostat_epc:HR:RA420,net_capacity_total,2024-01-01T00:00:00Z,901.8,c24,HR
+eurostat_electricity_capacity_annual,eurostat_epc:HU:RA420,net_capacity_total,2023-01-01T00:00:00Z,5910.0,c23,HU
+eurostat_electricity_capacity_annual,eurostat_epc:HU:RA420,net_capacity_total,2024-01-01T00:00:00Z,7166.0,c24,HU
+eurostat_electricity_capacity_annual,eurostat_epc:IE:RA420,net_capacity_total,2023-01-01T00:00:00Z,783.792,c23,IE
+eurostat_electricity_capacity_annual,eurostat_epc:IE:RA420,net_capacity_total,2024-01-01T00:00:00Z,1323.4,c24,IE
+eurostat_electricity_capacity_annual,eurostat_epc:IT:RA420,net_capacity_total,2023-01-01T00:00:00Z,29351.396,c23,IT
+eurostat_electricity_capacity_annual,eurostat_epc:IT:RA420,net_capacity_total,2024-01-01T00:00:00Z,35437.148,c24,IT
+eurostat_electricity_capacity_annual,eurostat_epc:LT:RA420,net_capacity_total,2023-01-01T00:00:00Z,1153.0,c23,LT
+eurostat_electricity_capacity_annual,eurostat_epc:LT:RA420,net_capacity_total,2024-01-01T00:00:00Z,2404.0,c24,LT
+eurostat_electricity_capacity_annual,eurostat_epc:LU:RA420,net_capacity_total,2023-01-01T00:00:00Z,394.256,c23,LU
+eurostat_electricity_capacity_annual,eurostat_epc:LU:RA420,net_capacity_total,2024-01-01T00:00:00Z,547.867,c24,LU
+eurostat_electricity_capacity_annual,eurostat_epc:LV:RA420,net_capacity_total,2023-01-01T00:00:00Z,319.0,c23,LV
+eurostat_electricity_capacity_annual,eurostat_epc:LV:RA420,net_capacity_total,2024-01-01T00:00:00Z,660.406,c24,LV
+eurostat_electricity_capacity_annual,eurostat_epc:MT:RA420,net_capacity_total,2023-01-01T00:00:00Z,226.109,c23,MT
+eurostat_electricity_capacity_annual,eurostat_epc:MT:RA420,net_capacity_total,2024-01-01T00:00:00Z,238.046,c24,MT
+eurostat_electricity_capacity_annual,eurostat_epc:NL:RA420,net_capacity_total,2023-01-01T00:00:00Z,21956.638,c23,NL
+eurostat_electricity_capacity_annual,eurostat_epc:NL:RA420,net_capacity_total,2024-01-01T00:00:00Z,24771.661,c24,NL
+eurostat_electricity_capacity_annual,eurostat_epc:PL:RA420,net_capacity_total,2023-01-01T00:00:00Z,15078.2,c23,PL
+eurostat_electricity_capacity_annual,eurostat_epc:PL:RA420,net_capacity_total,2024-01-01T00:00:00Z,21721.208,c24,PL
+eurostat_electricity_capacity_annual,eurostat_epc:PT:RA420,net_capacity_total,2023-01-01T00:00:00Z,3868.791,c23,PT
+eurostat_electricity_capacity_annual,eurostat_epc:PT:RA420,net_capacity_total,2024-01-01T00:00:00Z,5639.381,c24,PT
+eurostat_electricity_capacity_annual,eurostat_epc:RO:RA420,net_capacity_total,2023-01-01T00:00:00Z,2987.977,c23,RO
+eurostat_electricity_capacity_annual,eurostat_epc:RO:RA420,net_capacity_total,2024-01-01T00:00:00Z,4257.414,c24,RO
+eurostat_electricity_capacity_annual,eurostat_epc:SE:RA420,net_capacity_total,2023-01-01T00:00:00Z,3993.0,c23,SE
+eurostat_electricity_capacity_annual,eurostat_epc:SE:RA420,net_capacity_total,2024-01-01T00:00:00Z,4829.0,c24,SE
+eurostat_electricity_capacity_annual,eurostat_epc:SI:RA420,net_capacity_total,2023-01-01T00:00:00Z,1031.2,c23,SI
+eurostat_electricity_capacity_annual,eurostat_epc:SI:RA420,net_capacity_total,2024-01-01T00:00:00Z,1421.1,c24,SI
+eurostat_electricity_capacity_annual,eurostat_epc:SK:RA420,net_capacity_total,2023-01-01T00:00:00Z,593.0,c23,SK
+eurostat_electricity_capacity_annual,eurostat_epc:SK:RA420,net_capacity_total,2024-01-01T00:00:00Z,728.0,c24,SK
+eurostat_electricity_capacity_annual,eurostat_epc:EU27_2020:RA420,net_capacity_total,2023-01-01T00:00:00Z,247004.343,eu23,EU27_2020
+eurostat_electricity_capacity_annual,eurostat_epc:EU27_2020:RA420,net_capacity_total,2024-01-01T00:00:00Z,306133.28,eu24,EU27_2020

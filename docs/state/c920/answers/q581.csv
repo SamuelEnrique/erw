@@ -1,0 +1,29 @@
+# Chain 920, q581: How much more gas does Britain use in the winter quarter than in the summer quarter?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: DESNZ, Energy Trends table 4.1, natural gas: its own line total_demand (never its parts summed), a quarter, MWh: January to March 2026 against July to September 2025, and each such pair from 2016-17; homes (the line domestic) the same way. The table counts the United Kingdom's gas; only the second quarter of 2026 is marked provisional and it is not used.
+# desnz_uk_gas_quarterly: Retrieved: 20261024T022020Z (UTC) by warehouse/connectors/desnz_gas.py; the workbook retrieved 2026-10-24T02:17:00Z
+# desnz_uk_gas_quarterly: Source: desnz:energy_trends_4_1 DESNZ, Energy Trends section 4 (gas), https://www.gov.uk/government/statistics/gas-section-4-energy-trends
+# desnz_uk_gas_quarterly: File holds 2394 rows, 1998-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 2394 rows: 2394 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2017-01-01T00:00:00Z,290287910.0,q1_2017,2017-01
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2016-07-01T00:00:00Z,139763840.0,q3_2016,2016-07
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2018-01-01T00:00:00Z,314115410.0,q1_2018,2018-01
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2017-07-01T00:00:00Z,143061480.0,q3_2017,2017-07
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2019-01-01T00:00:00Z,281865800.0,q1_2019,2019-01
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2018-07-01T00:00:00Z,140026910.0,q3_2018,2018-07
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2020-01-01T00:00:00Z,267299480.0,q1_2020,2020-01
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2019-07-01T00:00:00Z,131631410.0,q3_2019,2019-07
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2021-01-01T00:00:00Z,289709680.0,q1_2021,2021-01
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2020-07-01T00:00:00Z,141413030.0,q3_2020,2020-07
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2022-01-01T00:00:00Z,262086710.0,q1_2022,2022-01
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2021-07-01T00:00:00Z,131539630.0,q3_2021,2021-07
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2023-01-01T00:00:00Z,241420420.0,q1_2023,2023-01
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2022-07-01T00:00:00Z,139298940.0,q3_2022,2022-07
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2024-01-01T00:00:00Z,236915230.0,q1_2024,2024-01
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2023-07-01T00:00:00Z,116240500.0,q3_2023,2023-07
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2025-01-01T00:00:00Z,252444350.0,q1_2025,2025-01
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2024-07-01T00:00:00Z,105358430.0,q3_2024,2024-07
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2026-01-01T00:00:00Z,235879070.0,q1_2026,2026-01
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2025-07-01T00:00:00Z,104316510.0,q3_2025,2025-07
+desnz_uk_gas_quarterly,desnz_et41:uk,domestic,2026-01-01T00:00:00Z,109125810.0,dom_q1_2026,2026-01
+desnz_uk_gas_quarterly,desnz_et41:uk,domestic,2025-07-01T00:00:00Z,19636300.0,dom_q3_2025,2025-07
