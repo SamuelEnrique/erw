@@ -232,5 +232,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Stills and films of Y27 to Y29 (the six specs of `build_specs_ao.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight); first-five readers from film 192; review page items 103 and on; row C920-25.
+- Stills and films of Y27 to Y36 (the twenty specs of `build_specs_ao.py`, `_aq.py`, `_ar.py` and `_as.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight); first-five readers from film 192; review page items 103 and on.
 - Part AT (q861 to q880), from tables held to December 2026; then its round Y44. Stills and films of Y27 to Y36 when the gate opens (20 specs waiting).
