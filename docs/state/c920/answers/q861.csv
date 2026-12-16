@@ -1,5 +1,5 @@
 # Chain 920, q861: How close did California's grid come to running short of power in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:47:30Z
 # Careful: In part: caiso_reliability_daily holds no reserve margin. CAISO's grid notices (none since 8 October 2026), its daily peak demand and its evening peak (EIA-930's CISO, MW), and the batteries' share of the evening peak (CAISO's own), 1 to 13 December of each year.
 # caiso_reliability_daily: Retrieved: 20261216T185151Z (UTC) by warehouse/derived/caiso_reliability.py
 # caiso_reliability_daily: Source: erw:caiso_reliability ERW derived table, California reliability method (docs/methods/california_reliability.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/california_reliability.md

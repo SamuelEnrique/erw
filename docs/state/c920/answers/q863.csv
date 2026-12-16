@@ -1,5 +1,5 @@
 # Chain 920, q863: Which grid's next-day forecast of its demand was furthest off in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:47:30Z
 # Careful: EIA-930's day-ahead demand forecast against the demand reported, the seven ISO grids: the mean of each day's absolute percentage miss (demand_forecast_ape_pct), 1 to 13 December, the days held in both years.
 # eia930_forecast_error_daily: Source: erw:forecast_error ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/forecast_error.md
 # eia930_forecast_error_daily: File holds 197508 rows, one build; rebuilt whole by each run.

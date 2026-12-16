@@ -465,7 +465,8 @@ def main():
     # ================= AT3. What 2027 holds
     # ---------------- q875
     T = "eia_steo_forecasts"
-    st_ = read(T, usecols=["entity", "ts_utc", "value"])
+    st_ = read(T, usecols=["entity", "ts_utc", "value", "vintage", "freq"])
+    st_ = st_[(st_.vintage.astype(str) == "2026-11-10T00:00:00Z") & (st_.freq == "P1M")]
     K = ("NGHHUUS", "ESRCU_US", "NGEPSHR_US", "SOEPSHR_US")
     st_ = st_[st_.entity.isin([f"eia_steo:{k_}" for k_ in K]) & st_.value.notna() & st_.ts_utc.str[:4].isin(["2025", "2026", "2027"])].copy()
     st_["k"] = st_.entity.str[9:]; st_["y"] = st_.ts_utc.str[:4]
@@ -473,7 +474,7 @@ def main():
     rows = []
     f = answer("q875", "What does EIA expect natural gas and power to cost in 2027, against 2026?",
                "", [], rows, [T],
-               "EIA's Short-Term Energy Outlook of 10 November 2026: the mean of the monthly Henry Hub spot price (USD/MMBtu, wholesale) and of the US "
+               "EIA's Short-Term Energy Outlook of 10 November 2026 (the table keeps October's release too, left out), monthly rows: the mean of the monthly Henry Hub spot price (USD/MMBtu, wholesale) and of the US "
                "residential retail price of electricity (USD/kWh), and the gas and solar shares of US generation, 2027 against 2026 (2026's last "
                "months are EIA's forecast too).")
     for k_ in K:

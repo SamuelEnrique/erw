@@ -1,5 +1,5 @@
 # Chain 920, q869: How large was Texas's evening price premium in November 2026, against every November held?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:47:30Z
 # Careful: The ERW's ERCOT peak premium at the hub average (HB_HUBAVG): the median real-time price of the evening hours less the median of the midday hours (peak_minus_midday_median, USD/MWh, wholesale), each November 2015 to 2026, and each October beside it.
 # ercot_peak_premium_monthly: Retrieved: 20261216T190739Z (UTC) by warehouse/derived/ercot_peak_premium.py
 # ercot_peak_premium_monthly: Source: erw:ercot_peak_premium ERW derived metrics, ERCOT peak premium method (docs/methods/ercot_peak_premium.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_peak_premium.md

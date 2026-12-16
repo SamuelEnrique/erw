@@ -1,5 +1,5 @@
 # Chain 920, q864: Which pair of regions traded the most power with each other in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:47:30Z
 # Careful: EIA-930's hourly interchange between its 13 regions and Canada and Mexico (25 pairs): power traded is the sum of the flow's size in either direction (|MW| each hour taken as MWh), 1 to 13 December (UTC), over the hours held in both years.
 # eia930_region_pair_hourly: Source: erw:eia930_ba_interchange_hourly the ERW's eia930_ba_interchange_hourly, summed by region pair, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/eia930_region_hourly.md
 # eia930_region_pair_hourly: Retrieved: 20261216T192905Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
