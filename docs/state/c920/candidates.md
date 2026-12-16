@@ -1991,7 +1991,7 @@ Scored for round Y29 (nine sent): q572 Belgium's nuclear, q561 California's curt
   - One day's queue: no earlier queue is held, so no trend (four readers took "gas returning" as the point).
   - Of the 34.9 GW fuel-burning, 31.8 GW name gas; 2.3 GW say only "Thermal", 0.45 GW coal.
 - **Readers:** round Y29, T4: every investor and every engineer stopped in every draw; three pass it on (planning colleagues who follow SPP).
-- **Charts:** `sppq_bars` (the queue by kind, GW) and `sppq_map` (each state's gas, GW). The map's three measures proposed: each state's gas; each state's batteries and hybrids; each state's whole queue. Drawn: gas, and batteries with hybrids (the comparison the readers asked for); the whole queue is left out, as it hides the split.
+- **Charts:** `sppq_bars` (the queue by kind, GW) and two maps, `sppq_gas_map` (each state's gas and other fuels, GW) and `sppq_storage_map` (each state's batteries and hybrids, GW). The maps' three measures proposed: each state's gas; each state's batteries and hybrids; each state's whole queue. Drawn: gas, and batteries with hybrids (the comparison the readers asked for); the whole queue is left out, as it hides the split. Four positions (160 MW together) name no state and are on no tile.
 
 **Y12 (kept, for the trade). California curtailed more solar and wind by early December than in any whole year (q561).**
 - **Finding:** "From 1 January to 3 December 2026 California's grid operator curtailed 5.6 million MWh of solar and wind power, more than in any whole year since at least 2019, and 1.5 times the same days of 2025; 92% of it was solar."
@@ -2003,8 +2003,20 @@ Scored for round Y29 (nine sent): q572 Belgium's nuclear, q561 California's curt
   - Curtailment has more than one cause (local and system limits, offers to cut); the post names none.
   - Held from 2019: "since at least 2019", not of all time. Five readers faulted the first draft's multiple against 2021; the line leads with the record and 2025.
 - **Readers:** round Y29, T3: every investor stopped in every draw and the engineer in two of three; three pass it on (storage and solar deal teams).
-- **Charts:** `curtail26_run` (each year's span to 3 December, 2019 to 2026) and `curtail26_bars` (2025 against 2026, the same days, solar and wind). No map: one grid.
+- **Charts:** `curtail26_run` (the running total from 1 January, day by day to 3 December, 2026 against 2025) and `curtail26_bars` (each year's 1 January to 3 December, 2019 to 2026). No map: one grid. (Changed from the first plan when the specs were written, 10:50 UTC: the running total shows the 1.5 times day by day, the bars every year.)
 
 **Dead in Part AE.**
 - **Failed the panel:** q562, q565, q566, q572, q574 and q576.
+- **Not sent:** see above.
+
+## Part AF: the 20 answers (q581 to q600)
+
+Questions in `questions_af.md`, written before any table was opened (eight repeats of earlier questions replaced first); answers in `answers/q581` to `q600` (CSV, Python, Stata), `answersAF.json`; route 2 `count_csv_af.py`, 202 figures, 0 differ (`count_check_af.txt`). Route 2 was written from each table's whole list of parts (`runs/c920/parts_af.py`, `parts_af2.py`) and amended before route 1 once: q584's crude oil, whose deliveries to users are zero by definition, was dropped. Refused as asked, with what is held: q585 (DOE's LNG summary gives each application's status on one day, not when it was approved), q586 (Ireland's table is output, not use), q592 (Panama's table has no split by source and ends in 2021). q589 reads a second public table (STATEC's generation) beside the one named.
+
+Scored for round Y30 (nine sent): q581 Britain's gas in winter, q583 the EU's hard coal in winter, q593 Botswana's own electricity, q594 Britain's grid batteries, q595 Germany's new solar, q590 southeast Europe's December sun, q588 the Faroe Islands' wind and water, q600 Texas's wind lull, q582 the EU's gas imports in winter and summer. Not sent: q584 (flat, against a year of lockdowns), q585, q586 and q592 (refused as asked), q587 (Hong Kong: plain and far), q589 (a measure of the books), q591 (Brazil: far from the reader), q596 (a forecast's error equal in both seasons), q597 (the answer is the largest area), q598 and q599 (rankings Eurostat publishes itself).
+
+**Round Y30 kept nothing** (`docs/reviews/yearend-2026-12-15/round_y30.md`). Valid (Thanksgiving 3 of 3, the negative control 0); no candidate survives R0, and no candidate stopped the outsider in any draw. T11 (q600, a 33-hour wind lull in Texas in November 2024) stopped every investor and every engineer in every draw, but no reader would pass it on: 2024 is the newest year held and read as stale, and "went quiet" overstated output that fell below a tenth of the year's highest hour (a mean of 1,489 MW). T6 (Britain's batteries) stopped every investor and no engineer (MW without MWh).
+
+**Dead in Part AF.**
+- **Failed the panel:** q581, q582, q583, q588, q590, q593, q594, q595 and q600.
 - **Not sent:** see above.
