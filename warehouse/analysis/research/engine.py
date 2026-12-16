@@ -817,6 +817,13 @@ def _said(v, unit, dec):
     return unit.format(x) if "{}" in unit else f"{x} {unit}"
 
 
+def _apart_said_182(v, unit, dec):
+    """The sides' difference as said: two percents differ by percentage points (chain 910, session 23182); any other unit as _said."""
+    if "%" in unit:
+        return f"{common.fmt(v, dec)} percentage point{'s' if common.fmt(v, dec) != '1' else ''}"
+    return _said(v, unit, dec)
+
+
 SIDES_PY = '''"""Reproduces the card's numbers from its CSV (ERW Research, @NAME@, side by side). Python 3, pandas.
 
 The CSV holds every side's rows, its first column naming the side. For each side this file writes that side's rows,
@@ -966,6 +973,10 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
     # 2023, in percent?"): a percent asked of two sides is the first side named against the second, (first less second) over second, printed
     # by the Python file too; not when the second is zero
     pct = bool(PERCENT_ASKED.search(typed.lower())) and len(vals) == 2 and float(vals[1]) != 0
+    # chain 910 (session 23182, the sixteenth thirty's rb03): a side figure that is itself a percent (a change in percent) is not set against
+    # the other in percent again ("Florida was 38.6% above Georgia" of 9.4% and 6.8%); their difference is in percentage points
+    if "%" in unit:
+        pct = False
     if pct:
         n["sides_pct"] = round((float(vals[0]) - float(vals[1])) / float(vals[1]) * 100, 6)
     # the rows: each side's own CSV rows, as its own answer writes them, behind a first column naming the side
@@ -1014,7 +1025,7 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
     if (DIFFERENCE.search(typed.lower()) or CHANGE.search(typed.lower())
             or (WHICH.search(typed.lower()) and COMPARATIVE.search(typed.lower()))):
         most, least = ("larger", "smaller") if len(cards) == 2 else ("largest", "smallest")
-        diff = f"the {most} less the {least}: {_said(apart, unit, dec)} ({labels[hi]} the {most})" if apart else "the sides are level"
+        diff = f"the {most} less the {least}: {_apart_said_182(apart, unit, dec)} ({labels[hi]} the {most})" if apart else "the sides are level"
         short = f"{label}: " + "; ".join(f"{lab} {s}" for lab, s in zip(labels, said))
         if sub == short or len(sub) + 4 + len(label) + len(diff) > SUBTITLE_MAX:      # the short sentence names the figure already
             sub = short + ". " + diff[0].upper() + diff[1:]
@@ -1025,7 +1036,7 @@ def side_by_side(typed, mod, named, notes, in_dir, out_dir, checks, log):
         sub += (f"; {labels[0]} was {common.fmt(abs(p), 1)}% {'above' if p > 0 else 'below'} {labels[1]}" if round(p, 1)
                 else f"; {labels[0]} was level with {labels[1]} to a tenth of a percent")
     if apart:
-        first = (f"{label}: the largest, {labels[hi]} ({said[hi]}), less the smallest, {labels[lo]} ({said[lo]}), is {_said(apart, unit, dec)}"
+        first = (f"{label}: the largest, {labels[hi]} ({said[hi]}), less the smallest, {labels[lo]} ({said[lo]}), is {_apart_said_182(apart, unit, dec)}"
                  + ("".join(f"; {lab} gives {s}" for i, (lab, s) in enumerate(zip(labels, said)) if i not in (hi, lo)) + "."))
     else:
         first = f"{label}: every side gives {said[0]}, so the sides are level."
