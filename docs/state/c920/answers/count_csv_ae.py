@@ -323,7 +323,7 @@ def main():
     # Added 16 December, 10:52 UTC, for the posts of round Y29's three kept findings (each figure a post draws must be an answer's):
     # q577: the responsive reserve and regulation up, the mean of 1 January to 30 October, each year 2018 to 2025 (2021 holds February's
     # storm); q561: 1 January to 3 December of each year 2019 to 2025; q571: each state's active MW by kind (the state the ISO gives;
-    # one 160 MW position names none and is counted as "none").
+    # four positions, 160 MW together, name none and are counted as "none").
     for sv in ("RRS", "REGUP"):
         for y in range(2018, 2026):
             if y == 2023:
