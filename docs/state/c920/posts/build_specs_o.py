@@ -78,6 +78,8 @@ def pricefall():
     src = ("Source: EIA, monthly retail sales of electricity (Form EIA-861M), residential sector, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). "
            "Each year's price: the year's spending over its sales. The price on the bill, not adjusted for inflation.")
     xs = [str(y) for y in yrs]
+    nup = sum(1 for y in yrs[1:] if us[y] > us[y - 1]); ntie = sum(1 for y in yrs[1:] if us[y] == us[y - 1])
+    check("pricefall: up in 21 of the 24 years", nup, 21); check("pricefall: no year unchanged", ntie, 0); check("pricefall: 24 changes", len(yrs) - 1, 24)
     put({"id": "pfall_run", "kind": "run",
          "title": "The price of electricity on American homes' bills, 2001 to 2025: it went down only in 2002, 2016 and 2018",
          "titleLines": 3, "source": src,
@@ -85,11 +87,13 @@ def pricefall():
          "runYMin": 6, "yMax": 19, "yTicks": [{"v": 10, "label": "10"}, {"v": 15, "label": "15"}],
          "series": [{"name": "", "tone": "cardinal", "values": [round(us[y], 3) for y in yrs]}],
          "notes": [{"i": yrs.index(2002), "series": 0, "text": ["down in 2002"], "anchor": "left", "dx": 12, "dy": 46, "tone": "ink"},
-                   {"i": yrs.index(2018), "series": 0, "text": ["down in 2016", "and 2018, the last"], "anchor": "left", "dx": 12, "dy": 56, "tone": "ink"}],
+                   {"i": yrs.index(2018), "series": 0, "text": ["down in 2016", "and 2018, the last"], "anchor": "left", "dx": 12, "dy": 56, "tone": "ink"},
+                   {"i": yrs.index(2008), "series": 0, "text": ["it went up in", f"{nup} of 24 years"], "anchor": "center", "dy": -120, "tone": "ink"},
+                   {"i": 0, "series": 0, "at": "plot", "px": 0.02, "py": 0.10, "text": ["the price on the bill,", "not adjusted for inflation"], "anchor": "left", "tone": "ink"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "cents a kilowatt-hour on US\nhomes' bills, the year's average, in"},
          "endWords": ["January to September 2026:", f"{c26:.1f} cents, against {c25:.1f}"],
          "endAt": {"px": 0.97, "py": 0.70},
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.2)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.2, yMax=18.5)},
          "facts": {"question": "q245", "cents": dict(zip(xs, [round(us[y], 4) for y in yrs])), "fell": fell, "jan_sep": {"2025": round(c25, 4), "2026": round(c26, 4)}}})
     put({"id": "pfall_map", "kind": "tiles",
          "title": f"Years in a row each state's home price of electricity went up, to 2025: Michigan {streak['MI']}, the US {2025 - fell[-1]}",
@@ -150,11 +154,20 @@ def hawaii():
                     {"name": "sun", "tone": "cardinal", "values": [round(sun[y], 3) for y in yrs], "nameI": yrs.index(2026)},
                     {"name": "coal", "tone": "mark", "values": [round(coal[y], 3) for y in yrs], "nameI": yrs.index(2020)}],
          "noBand": True,
-         "notes": [{"i": yrs.index(2023), "series": 2, "text": ["no coal", "from 2023"], "anchor": "left", "dx": 12, "dy": -50, "tone": "ink"}],
+         "notes": [{"i": yrs.index(2023), "series": 2, "text": ["no coal", "from 2023"], "anchor": "left", "dx": 12, "dy": -50, "tone": "ink"},
+                   {"i": yrs.index(2016), "series": 0, "at": "plot", "px": 0.03, "py": 0.47, "text": [f"2016: oil {oil[2016]:.0f}%,", f"coal {coal[2016]:.0f}%, the sun {sun[2016]:.0f}%"], "anchor": "left", "tone": "ink"}],
+         "endWords": [f"2026: oil {oil[2026]:.0f}%,", f"the sun {sun[2026]:.0f}%, coal none"],
+         "endAt": {"px": 0.97, "py": 0.38},
+         "igNotes": True,
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of Hawaii's electricity came\nfrom oil, January to September"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.2)},
          "facts": {"question": "q251", "oil": dict(zip(xs, [round(oil[y], 3) for y in yrs])), "sun": dict(zip(xs, [round(sun[y], 3) for y in yrs])),
                    "coal": dict(zip(xs, [round(coal[y], 3) for y in yrs])), "oil_mwh_pct_2016_2026": round((t["HI_PET_2026"] / t["HI_PET_2016"] - 1) * 100, 3)}})
+    hr = S.SPECS["hioil_run"]; hr.pop("igNotes")
+    hr["shapes"]["ig"]["notes"] = [hr["notes"][0], dict(hr["notes"][1], py=0.58),
+                                   {"i": yrs.index(2020), "series": 0, "at": "plot", "px": 0.03, "py": 0.69, "anchor": "left", "tone": "ink",
+                                    "text": ["the power made from oil", f"rose {(t['HI_PET_2026'] / t['HI_PET_2016'] - 1) * 100:.1f}% from 2016"]}]
+    hr["shapes"]["ig"]["endAt"] = {"px": 0.97, "py": 0.30}
     put({"id": "hioil_bars", "kind": "bars",
          "title": "Hawaii's electricity from coal, the sun and oil, January to September of 2016 and of 2026",
          "titleLines": 3, "source": src,
@@ -166,8 +179,11 @@ def hawaii():
                   {"label": "oil, 2026", "value": round(oil[2026], 3), "display": f"{oil[2026]:.0f}%", "tone": "ink", "tick": True, "name": "from oil in 2026"}],
          "yMax": 70, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of Hawaii's electricity, January\nto September, came"},
-         "notes": [],
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3)},
+         "tickerIn": True,
+         "notes": [{"i": 0, "series": 0, "text": [f"Hawaii's coal power", f"ended in {last}, and", "oil took its place"], "anchor": "left", "dx": -70, "dy": -88, "tone": "ink"},
+                   {"i": 1, "series": 0, "text": ["none", f"since {last + 1}"], "anchor": "center", "dy": -40, "tone": "ink"},
+                   {"i": 2, "series": 0, "text": ["the sun,", f"{sun[2016]:.0f}% to {sun[2026]:.0f}%"], "anchor": "center", "dy": -40, "tone": "cardinal"}],
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.15)},
          "facts": {"question": "q251", "2016": {"oil": round(oil[2016], 3), "coal": round(coal[2016], 3), "sun": round(sun[2016], 3)},
                    "2026": {"oil": round(oil[2026], 3), "coal": round(coal[2026], 3), "sun": round(sun[2026], 3)}}})
 

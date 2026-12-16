@@ -117,6 +117,30 @@
    "dx": 12,
    "dy": 56,
    "tone": "ink"
+  },
+  {
+   "i": 7,
+   "series": 0,
+   "text": [
+    "it went up in",
+    "21 of 24 years"
+   ],
+   "anchor": "center",
+   "dy": -120,
+   "tone": "ink"
+  },
+  {
+   "i": 0,
+   "series": 0,
+   "at": "plot",
+   "px": 0.02,
+   "py": 0.1,
+   "text": [
+    "the price on the bill,",
+    "not adjusted for inflation"
+   ],
+   "anchor": "left",
+   "tone": "ink"
   }
  ],
  "ticker": {
@@ -139,7 +163,8 @@
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.2,
-   "titleLines": 4
+   "titleLines": 4,
+   "yMax": 18.5
   }
  },
  "facts": {

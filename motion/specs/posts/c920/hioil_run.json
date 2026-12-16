@@ -124,8 +124,29 @@
    "dx": 12,
    "dy": -50,
    "tone": "ink"
+  },
+  {
+   "i": 2,
+   "series": 0,
+   "at": "plot",
+   "px": 0.03,
+   "py": 0.47,
+   "text": [
+    "2016: oil 62%,",
+    "coal 14%, the sun 8%"
+   ],
+   "anchor": "left",
+   "tone": "ink"
   }
  ],
+ "endWords": [
+  "2026: oil 64%,",
+  "the sun 25%, coal none"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.38
+ },
  "ticker": {
   "prefix": "",
   "decimals": 0,
@@ -138,7 +159,51 @@
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.2,
-   "titleLines": 4
+   "titleLines": 4,
+   "notes": [
+    {
+     "i": 9,
+     "series": 2,
+     "text": [
+      "no coal",
+      "from 2023"
+     ],
+     "anchor": "left",
+     "dx": 12,
+     "dy": -50,
+     "tone": "ink"
+    },
+    {
+     "i": 2,
+     "series": 0,
+     "at": "plot",
+     "px": 0.03,
+     "py": 0.58,
+     "text": [
+      "2016: oil 62%,",
+      "coal 14%, the sun 8%"
+     ],
+     "anchor": "left",
+     "tone": "ink"
+    },
+    {
+     "i": 6,
+     "series": 0,
+     "at": "plot",
+     "px": 0.03,
+     "py": 0.69,
+     "anchor": "left",
+     "tone": "ink",
+     "text": [
+      "the power made from oil",
+      "rose 6.5% from 2016"
+     ]
+    }
+   ],
+   "endAt": {
+    "px": 0.97,
+    "py": 0.3
+   }
   }
  },
  "facts": {

@@ -117,6 +117,9 @@ ok   pricefall map: longest run, Michigan: said ('MI', 10), figure ('MI', 10)
 ok   pricefall map: fell in 2025: said ['CA', 'HI', 'NC', 'NV'], figure ['CA', 'HI', 'NC', 'NV']
 ok   pricefall map: the four: said ['CA', 'HI', 'NC', 'NV'], figure ['CA', 'HI', 'NC', 'NV']
 ok   pricefall: every state fell at least twice: said 2, figure 2
+ok   pricefall: up in 21 of the 24 years: said 21, figure 21
+ok   pricefall: no year unchanged: said 0, figure 0
+ok   pricefall: 24 changes: said 24, figure 24
 ok   pricefall count map: most falls: said ('FL', 10), figure ('FL', 10)
 note pricefall: states with the most falls (10): ['FL', 'ME']
 ok   hawaii: oil 2014 as route 1: said 64.4969399488415, figure 64.49693994884149
