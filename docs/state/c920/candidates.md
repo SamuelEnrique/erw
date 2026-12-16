@@ -1928,7 +1928,7 @@ Scored for round Y27 (nine sent): q523 salt caverns, q529 Estonia, q527 EU coal 
 - **Why now:** the turn of the year, when next year's contracts are priced and the tax credits are argued over.
 - **Source line:** "Source: Lawrence Berkeley National Laboratory (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_solar_projects). Berkeley Lab's estimate of each photovoltaic project's levelized cost of energy before tax credits, the median of projects by the year they began running, 2024 dollars a MWh. An estimate of cost, not a price paid."
 - **Be careful about:**
-  - A cost estimate, not a price: of 2024's 227 farms, 30 have a known contract price (median $32 a MWh, after the credits a buyer shares). Item 74's $53 is the median of contracts signed in 2024, a third measure; do not set them side by side.
+  - A cost estimate, not a price: of 2024's 227 farms, 30 have a known contract price (median $32 a MWh; the table does not say why prices sit below the estimate). Item 74's $53 is the median of contracts signed in 2024, a third measure; do not set them side by side.
   - Medians over projects, not weighted by size; farms that began in a year, not farms built since.
   - The table holds no financing column: no cause of the rise is given (one engineer named interest rates).
 - **Readers:** round Y27, T10: every investor and every engineer stopped in every draw; four pass it on (renewables deal teams, an investment committee, a planning colleague).
