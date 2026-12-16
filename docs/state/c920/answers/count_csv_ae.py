@@ -287,6 +287,21 @@ def main():
         put("q576", f"unnamed_share_pct_{y}", 100 * sum(v for (c, y_), v in cr.items() if y_ == y and (c.endswith("_MSC") or c.endswith("_OTH"))) / tt)
         print("q576", y, [(c, nmc[c], round(named[c])) for c in rk[:6]])
     put("q576", "months_2025", float(len({r["ts_utc"][:7] for r in rows("eurostat_crude_imports_by_field_monthly") if r["entity"] == "eurostat_crude_field:EU:TOTAL" and r["variable"] == "volume" and r["ts_utc"][:4] == "2025"})))
+    # Corrected 16 December, 10:41 UTC (round Y29's precheck): the table holds eleven months of 2021 (October is missing), so 2021's
+    # figures above are of those eleven months. Added: the months held in 2021, and 2025's top stream and TOTAL over the same eleven months.
+    mo = collections.Counter(); m21 = set()
+    for r in rows("eurostat_crude_imports_by_field_monthly"):
+        if r["variable"] != "volume":
+            continue
+        if r["ts_utc"][:4] == "2021" and r["entity"] == "eurostat_crude_field:EU:TOTAL":
+            m21.add(r["ts_utc"][5:7])
+        if r["ts_utc"][:4] == "2025" and r["x_crudeoil"] in ("TOTAL", R2["q576"]["top_stream_2025"]):
+            mo[(r["x_crudeoil"], r["ts_utc"][5:7])] += float(r["value"])
+    put("q576", "months_2021", float(len(m21)))
+    put("q576", "top_kbbl_2025_months_of_2021", sum(v for (c, m), v in mo.items() if c != "TOTAL" and m in m21))
+    put("q576", "total_kbbl_2025_months_of_2021", sum(v for (c, m), v in mo.items() if c == "TOTAL" and m in m21))
+    put("q576", "top_share_pct_2025_months_of_2021", 100 * R2["q576"]["top_kbbl_2025_months_of_2021"] / R2["q576"]["total_kbbl_2025_months_of_2021"])
+    print("q576 months of 2021 held", sorted(m21))
 
     # q577: ERCOT's reserve prices (day-ahead clearing price for capacity, the day's mean, mcpc_dam_mean, USD a MW-hour), the mean of
     # the days, each service, 1 January to the newest day held in 2026 against the same days of 2023. ECRS began in June 2023: its
