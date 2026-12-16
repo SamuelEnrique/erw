@@ -1891,3 +1891,10 @@ All 30 films were rendered, square and Reels, mended over seven rounds, and chec
 **Dead in Part AB.**
 - **Failed the panel:** q501, q504, q506, q509, q511, q513 and q518.
 - **Not sent:** q519 (refused as asked); q507 and q515 (refused in part); q502 (a year old); q503, q505, q510, q512, q514, q516 and q517 (weak, known or unlike).
+
+## The films of Y5, Y6 and Y7, offered and not (16 December, 09:45 UTC)
+
+Stills (16) and films rendered under the build lock, mended on `check_post_film.py --strict --grid` and on nine first-five-second readers, each of whom said rightly what the chart measures (`posts/first5_y5y7.md`). The details are in `posts/film_checks.md`, Parts AA and AB.
+- Offered, square and Reels: Y5 (`permian_run`, `permian_map`), Y6 (`permits_run`, `permits_map`), Y7 (`france_run`).
+- Stills only: `permian_level_map`, `permits_level_map` (as planned) and `uklinks_bars` (one bar far above the rest; 36% to 38% of the last frame empty).
+- On Samuel's review page these are items 81 to 83.

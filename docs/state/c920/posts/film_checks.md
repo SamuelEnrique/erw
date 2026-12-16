@@ -614,3 +614,30 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
 **For Samuel's eye.**
 - Notes set high to keep the last frame under a quarter empty sometimes sit near a gridline of another value. Three readers named it (ie_run, tprice_run, curtail_run); each still read the chart rightly.
 - In bar films the big number names a bar a moment before the bar has grown (five readers). It is how every bar film of this chain moves.
+
+## Parts AA and AB: Y5, Y6 and Y7 (session 25001, 16 December 2026, 09:08 to 09:45 UTC)
+
+Rendered under the build lock, one at a time, once drive C had 4.0 GB free (the daily run still held the data lock; chain 900's rule allows renders above 3 GB). Specs from `build_specs_aa.py` (81 checks equal) and `build_specs_ab.py` (147 checks equal), each run again with `--remake` after every mend; a mend changes layout or words only, and the checks were run again each time.
+
+1. **Stills, 16 (square and 4:5).** The first stills had four-line titles running into the figure, closing words on the x ticks, the maps' words under the first row of tiles, and the bars ending on Ireland's 0.5 TWh. Mended: titles cut to three lines (the same facts), closing words moved, the maps' names shortened ("US with offshore", "Every state") and their words on one line, the bars in rising order so the figure ends on France.
+2. **Films, 5 offered, square and Reels.** `check_post_film.py --strict --grid` (square) and with `--safe-bottom 0.13` (Reels): after the mends below, 5 of 5 pass in each shape (`runs/c920/check_y5y7_x_final.out`, `check_y5y7_ig_final.out`, `check_fr_*.out`, `check_pr_*.out`).
+   - `permian_run`: yMax 60 to 50 (the most is 49%); Reels 27% empty before.
+   - `permits_run`: the series name set above the 2007 peak; notes of the series' own values; the 2016 note dropped (two readers took it for wells).
+   - `france_run`: **PostFilm.tsx changed**: a run's tint now runs to zero, not to an axis set below zero (the reader of film 137 took the tint under zero for values). nino_run is the only other spec with a negative axis; its committed films are unchanged until rendered again. Notes at 2008 and 2014; Reels type at 1.3 with four title lines.
+   - `permian_map`, `permits_map`: tiles run by the size of the change, either way (two readers named the headline sitting on +0 states); the legend names the palest shade as +0.
+   - `uklinks_bars`: not offered as a film, stills only: one bar far above the rest, 36% to 38% of the last frame empty.
+3. **First five seconds.** Nine readers (films 133 to 141, `posts/first5_y5y7.md`): each said rightly what the chart measures.
+
+   | Film | Says it measures | Right | Left or mended |
+   |---|---|---|---|
+   | permian_run (133) | the Permian's share of US crude, percent, January to July, 2015 to 2026 | yes | the counter skips years between frames: the frames' spacing. Left |
+   | permian_map (134, 139) | each state's change in crude, thousand barrels a day, 2026 against 2016 | yes | the headline on small states: tiles reordered by size (139 still names the late small ones: the maps' grammar). Left |
+   | permits_run (135, 138) | federal drilling permits approved and wells started, each fiscal year 2001 to 2025 | yes | the 2016 note read as wells, twice: dropped. The name on its own line: moved |
+   | permits_map (136, 140) | each state's change in federal permits, fiscal 2024 to 2025 | yes | +0 tiles look like rises: the legend names the palest; tiles not yet lit read as no change: the maps' grammar. Left |
+   | france_run (137, 141) | France's net electricity to Britain, TWh, 1998 to 2025 | yes | the tint below zero: mended in PostFilm. The axis to -10 before 2022 is drawn: it is where the line goes. Left |
+
+4. **Every figure in words is a row's own value.** The builders check each figure they say against the answers (`specs_check_aa.txt`, `specs_check_ab.txt`); every note is a value of the series it sits on.
+
+**For Samuel's eye.**
+- The tint change in `PostFilm.tsx` alters any run film with a negative axis when it is rendered again (france_run now; nino_run's committed films are the old ones).
+- In the maps, the headline walks down to small states in the last seconds (two readers). It is how every tile film of this chain moves.

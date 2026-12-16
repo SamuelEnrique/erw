@@ -80,7 +80,7 @@ def permits():
          "endAt": {"px": 0.97, "py": 0.02},   # mended after the first stills: off the x ticks, into the free top right
          # mended after check_post_film (Reels 27% empty above the lines): notes carry values the series already hold
          "notes": [{"i": k, "text": [f"{ys[k]}: {AP[ys[k]]:,.0f}" + (" permits" if k == 15 else "")], "dx": dx, "dy": dy, "anchor": an, "tone": "cardinal", "series": 0}
-                   for k, dx, dy, an in ((15, 0, 70, "center"), (20, 0, -80, "center"))],   # first-five reader (film 135): the 2016 note read as wells; set in the permits colour, the 2007 note gives way to the name
+                   for k, dx, dy, an in ((20, 0, -80, "center"),)],   # film 138: the 2016 note still read as wells between the two lines; dropped   # first-five reader (film 135): the 2016 note read as wells; set in the permits colour, the 2007 note gives way to the name
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1)},
          "facts": {"question": "q520", "permits": {str(y): AP[y] for y in ys}, "wells_started": {str(y): SP[y] for y in ys}}})
