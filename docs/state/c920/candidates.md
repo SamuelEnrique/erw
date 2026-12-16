@@ -1078,6 +1078,7 @@ The questions are in `questions_q.md`, committed before any table was opened for
 - **The map.** Measures proposed: (1) home minus business, cents; (2) home over business, percent; (3) the home price alone. Measures 1 and 2 are drawn.
 
 **Q3 (for the trade). 2026's retirements were low (q281).** 2.2 GW closed from January to October 2026, after 17.3 GW in 2023, 11.5 in 2024 and 5.7 in 2025; owners planned 3.9 GW more for December (coal 2.6, gas 1.3). Five professionals stopped ("the low 2.2 GW to October is the real story", E d2). **Be careful about:** December's figure is plans from one vintage (October 2026); no table holds emergency orders; lead with what closed.
+- **Round Y51 adds (q1015, Part BA):** on net summer capacity 2025's 5.1 GW is the least since 2008 (2.6 GW) and 46% less than 2024's 9.5 GW; see Part BA below.
 
 **Q4 (for the trade). The year-end rush of new plants (q282).** 31.4 GW was planned for November and December 2026, 31.1 under construction, against 47.0 GW switched on to October. November and December took 25% to 43% of each year's new capacity from 2015 to 2025, so 40% would be at the top of the usual. **Be careful about:** owners' plans; as of October.
 
@@ -1444,6 +1445,7 @@ The questions are in `questions_t.md`, committed before any table was opened for
   - The simultaneous peak (3,675 MW), not the sum of each load's own peak (3,900).
   - A request is not a facility; the table does not say which loads are data centres.
   - Approved loads ramp up over years (E d3); the schedules are not held, so the post does not say why drawn trails approved.
+- **Round Y51 adds (q1016, Part BA):** the load ERCOT believes is running stayed between 3.69 and 4.19 GW in every report from July 2025, while approved load rose to 8.93 GW; see Part BA below.
   - ERCOT, not Texas: ERCOT serves most of the state, not all.
 - **Readers:** round Y20, T8: every professional stopped in every draw; six pass-ons ("to our deal team and investment committee underwriting data-centre power demand", I d1); every outsider wrote "cannot say".
 - **Stills and films:**
@@ -2859,3 +2861,26 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y50.md`. The round is 
   - `fedrev_bars`: January to August of each year from 2015 to 2026, without bids; 2022 and 2026 are marked.
   - Specs `build_specs_az.py`, 50 checks, 0 differ.
   - A map could show the bids by county, but two counties carry nearly all of it, so no map is drawn.
+
+## Part BA: the 20 answers (q1001 to q1020)
+
+- **Answers:** questions in `questions_ba.md`, written before any table was opened; each names its span. Three groups: oil and gas at home, power in America, power and gas abroad. Answers in `answers/q1001` to `q1020` (CSV, Python and Stata) and `answersBA.json`, built by `build_ba.py`.
+- **Route 2:** `count_csv_ba.py`, committed before route 1's code was written. After the extensions of round Y51: 1,193 figures, 0 differ.
+- **Faults found before any reader:**
+  - EIA's pipeline codes name the receiving district first (MCRMPP2P31 is the Midwest's receipts from the Gulf Coast); route 2's first draft read them the other way, and the table's own series list corrected it before route 1 (q1009).
+  - Romania's 2026 holds 283 of the days to 22 October, 2025 294: each country is compared over the days held in both years (q1019).
+  - The EU27 gas total ends in August 2026 (q1018 is January to August); BOEM's lease production ends in June (q1007 is January to June).
+- **Refused as asked:** q1006 (`eia_crude_imports_detail_monthly` holds imports by origin, port and grade, not by company; the ports are given) and q1014 (`ba_supply_monthly` holds trade and demand, not generation by fuel).
+- **Answered in part, each by name:** q1002, q1004, q1007, q1010, q1012, q1013, q1015, q1016, q1018, q1019, q1020.
+- **Scored for round Y51:** q1007, q1016, q1019, q1002, q1003, q1012, q1015, q1020 and q1011.
+
+## Round Y51: two met the rule for the trade, both repeats; nothing new kept
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y51.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0.
+- **T3 (q1016) repeats V2 (q391)** and **T10 (q1015) repeats Q3 (q281)**: every professional stopped for each in every draw (six and five pass-ons). The questions were checked against the earlier ones by their words only. From Part BB each new question is also checked by its table (`runs/c920/all_q_from_csv.txt`).
+- **What the readers' faults add to V2:** approved load rose 2.05 GW from 28 May 2025 to 19 June 2026 (6.87 to 8.93 GW, 30%); the sum of each approved load's own highest hour, what ERCOT believes is operational, rose 0.41 GW (3.49 to 3.90 GW, 12%), and stayed between 3.69 and 4.19 GW in every report from July 2025. The share running fell from 51% to 44%. Drawn at once, 3.68 GW, so curtailment at the system peak explains little of the gap. ERCOT wrote the months of its January to March 2026 reports as 2025.
+- **What they add to Q3:** in net summer capacity, as EIA usually counts it, 2025's retirements were 5.1 GW, the least since 2008 (2.6 GW) and 46% less than 2024's 9.5 GW; 2018's 23.3 GW is the most of any year held. The list of operating generators (October 2026) holds 5.8 GW planned to retire in 2026, 9.6 GW in 2027 and 14.7 GW in 2028, and none still planned for 2025 or before.
+- **Also found:** Japan's rise in US exports (T8) was crude oil, not propane: crude from 19.0 to 102.5 million barrels (January to July), propane from 90.3 to 103.4 million. Every professional stopped for T8 and no one passed it on.
+- **Dead in Part BA.**
+  - **Failed the panel:** q1007 (the Gulf's record; engineers only, no pass-on), q1012 (no pass-on), q1002 (outsiders only), q1003, q1011, q1019, q1020 (few or no stops).
+  - **Not sent to the panel:** q1001, q1004, q1005, q1006 and q1014 (refused), q1008, q1009, q1010, q1013, q1017, q1018.
