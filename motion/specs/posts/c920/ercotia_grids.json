@@ -3,7 +3,7 @@
  "kind": "bars",
  "title": "New power plants and batteries that signed to connect in 2025, by American grid",
  "titleLines": 3,
- "source": "Source: Lawrence Berkeley National Laboratory, Queued Up (2026 edition, through 2025) via ERW (interconnection_agreements_by_grid). Power plants and batteries with a grid connection agreement signed in each year, GW; an agreement is not a built plant. Only agreements that carry a year: PJM, the Southwest Power Pool and the Southeast give none for 2025, the West 0.4 GW and New York none.",
+ "source": "Source: Lawrence Berkeley National Laboratory, Queued Up (2026 edition) via ERW (interconnection_agreements_by_grid). GW with a connection agreement signed in 2025, only those that carry a year: PJM, SPP and the Southeast give none. Not built plants.",
  "rows": [
   {
    "label": "New England",

@@ -82,17 +82,19 @@ def curtail_hour():
          "noBand": True,
          "series": [{"name": "", "tone": "cardinal", "values": [round(SH[2026][h], 4) for h in hrs]},
                     {"name": "", "tone": "mark", "values": [round(SH[2019][h], 4) for h in hrs]}],
-         "notes": [{"i": 15, "text": ["2026"], "dx": 24, "dy": -6, "anchor": "left", "tone": "cardinal", "series": 0},
-                   {"i": 10, "text": ["2019"], "dx": -24, "dy": -6, "anchor": "right", "tone": "ink", "series": 1}],
+         # first stills (12:10): "2026" met the closing words, and the figure ended on 11 pm (0.0%): holdI names 2 pm at the end
+         "notes": [{"i": 16, "text": ["2026"], "dx": 24, "dy": -6, "anchor": "left", "tone": "cardinal", "series": 0},
+                   {"i": 9, "text": ["2019"], "dx": -24, "dy": -6, "anchor": "right", "tone": "ink", "series": 1}],
+         "holdI": top[2026],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "%", "series": 0, "words": "of 2026's turned-away solar\nwas in the hour"},
          "endWords": ["Most in 2026: 2 pm to 3 pm", "Most in 2019: noon to 1 pm"],
-         "endAt": {"px": 0.97, "py": 0.08},
+         "endAt": {"px": 0.37, "py": 0.11},
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3), "x": {"scale": 1.08}},
          "facts": {"question": "q627", "share_2019": SH[2019], "share_2026": SH[2026]}})
     put({"id": "curtailhr_bars", "kind": "bars",
          "title": "Solar power California turned away in each hour of the day, January to November 2026",
-         "titleLines": 3, "source": src,
+         "titleLines": 3, "source": src.replace("; 2019 the whole year, 2026 January to November.", ", January to November 2026."),
          "rows": [{"label": hl(h), "value": round(H[2026][h] / 1e3, 4), "display": f"{H[2026][h] / 1e3:.0f}" if h == top[2026] else "",
                    "tone": "cardinal" if h == top[2026] else "ink", "tick": h in (6, 12, 18), "name": f"from {hl(h)} to {hl(h + 1)}"} for h in hrs],
          "holdRow": top[2026],
@@ -143,8 +145,9 @@ def agreements():
     put({"id": "ercotia_grids", "kind": "bars",
          "title": "New power plants and batteries that signed to connect in 2025, by American grid",
          "titleLines": 3,
-         "source": src + " Only agreements that carry a year: PJM, the Southwest Power Pool and the Southeast give none for 2025, "
-                         "the West 0.4 GW and New York none.",
+         # first stills (12:16): the source ran off the frame; said shorter
+         "source": ("Source: Lawrence Berkeley National Laboratory, Queued Up (2026 edition) via ERW (interconnection_agreements_by_grid). GW with a "
+                    "connection agreement signed in 2025, only those that carry a year: PJM, SPP and the Southeast give none. Not built plants."),
          "rows": [{"label": names[k], "value": round(G[k] / 1e3, 4), "display": f"{G[k] / 1e3:.1f}", "tone": "cardinal" if k == "ercot" else "ink", "tick": True,
                    "name": names[k]} for k in order],
          "yMax": 60, "yTicks": [{"v": 0, "label": "0"}],

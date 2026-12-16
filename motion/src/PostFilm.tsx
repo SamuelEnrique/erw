@@ -73,6 +73,7 @@ export type FilmSpec = {
   // bars: one bar a row, in order
   rows?: { label: string; value: number; display: string; tone?: Tone; tick?: boolean; name?: string }[];
   barYMin?: number;                                           // bars: the value at the axis line (default 0), chain 920
+  holdI?: number;                                             // run: once the head reaches the end, the figure names this point, not the last (chain 920: hours of the day)
   holdRow?: number;                                           // bars: once the sweep ends, the figure names this row, not the last (chain 920: hours of the day, whose last row is not the point)
   barWords?: string;
 };
@@ -145,7 +146,7 @@ const Run: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   const at = (vals: number[]) => vals[i0] + (vals[i0 + 1] - vals[i0]) * t;
   const headX = X(pos);
   const lead = series[tk.series];
-  const dateI = Math.min(n - 1, Math.round(pos));
+  const dateI = spec.holdI !== undefined && f >= HEAD_END ? spec.holdI : Math.min(n - 1, Math.round(pos));
   // the figure is the value of the week named beside it, never a value between two weeks (the line's head may lie between them)
   const shown = tk.diff ? series[0].values[dateI] - series[1].values[dateI] : lead.values[dateI];
   const done = f >= HEAD_END;

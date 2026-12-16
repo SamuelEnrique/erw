@@ -3,7 +3,7 @@
  "kind": "bars",
  "title": "Solar power California turned away in each hour of the day, January to November 2026",
  "titleLines": 3,
- "source": "Source: California ISO (production and curtailments data to 2025; daily renewable reports in 2026) via ERW (caiso_curtailment_profile). Solar power turned away (curtailed), by Pacific clock hour; 2019 the whole year, 2026 January to November.",
+ "source": "Source: California ISO (production and curtailments data to 2025; daily renewable reports in 2026) via ERW (caiso_curtailment_profile). Solar power turned away (curtailed), by Pacific clock hour, January to November 2026.",
  "rows": [
   {
    "label": "midnight",
