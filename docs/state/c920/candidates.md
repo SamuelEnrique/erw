@@ -1088,3 +1088,68 @@ The questions are in `questions_q.md`, committed before any table was opened for
 **Dead in Part Q.**
 - **Failed the panel:** q299 (its point, no growth, is the opposite of the year's average day, +3.1%), q296 and q300 (no reader stopped).
 - **Not sent to the panel:** q293 (a repeat), q292 (the reserve again), q283 (Y14's wind farm), q298 (a state's own plants), q294, q295 and q291 (little moves), q284, q286, q287 and q288 (kept for Samuel or the trade).
+
+## Part R: the 20 answers (q301 to q320)
+
+The questions are in `questions_r.md`, committed before any table was opened for them. Route 1 is `answers/build_r.py` (its body `runs/c920/body_r.py`); its `read()` refuses any table whose ERW verdict in `docs/licenses.md` is not public. Route 2 is `count_csv_r.py`, which recounted 120 figures with the csv module alone; 0 differ. All 20 answered. q303 asked by the hour and is answered by the day, and q305 asked by the day and is answered by the month: the finer grain is not held, as each answer says. After the round q318 was extended in route 1, for R1's films, with every year 2008 to 2025 and each state against 2015; the recount still gives 120 figures, 0 differ. The six tests were scored by the editor when the batch was chosen and are written down here after the round (`round_y16.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y16) |
+|---|---|---|---|---|---|---|---|---|---|
+| q301 | the week to 21 December 2025 used 12.17 million MWh a day, 6.0% less than the week to 21 June; less in 6 of 7 years | y | y | n | y | y | y | yes | T1: dead (no reader stopped); a belief nobody holds (three professionals) |
+| q302 | last winter's coldest days (24 to 27 January 2026): solar 4% under the week before, gas +20%, coal +26%, wind -23% | part | part | part | n | y | y | no: for the trade; 3 of 13 regions dropped | |
+| q303 | 71 of 344 days of 2026 within 10% of the busiest day, against 42 of 365 in 2025 | part | part | part | n | y | n | no: answered by the day, asked by the hour | |
+| q304 | summer 2026 had 958 cooling degree days, 5.2% more than 2025 | y | y | n | y | part | n | no: three summers only | |
+| q305 | oil made 11.0% of New England's power in January 2026; the middle month of 2025, 0.37% | part | n | part | n | y | y | yes | T7: for the trade (every professional, four pass-ons); "since 2024" was the editor's cut, the table runs from 2001: the most since February 2015 |
+| q306 | 73.7 million homes bought gas in 2024, 9.7% more than in 2014; rose every year 2005 to 2024 | y | part | part | y | y | n | yes | T6: dead: homes with gas were 52.2% of homes in 2014 and 51.5% in 2024, so "not leaving" misleads |
+| q307 | a gas home's use: Alaska 148 Mcf a year, New York 87, Florida and Hawaii 21; the US 60 | y | part | n | y | y | n | no: weather by state; kept for Samuel | |
+| q308 | businesses paid $11.03 for gas against homes' $15.30, less in all 42 states held | y | part | part | y | y | n | no: Part Q's homes against businesses again, for gas | |
+| q309 | a co-op home paid 14.1 cents a kWh against 17.8, used 13.5 MWh against 9.8, and its monthly bill was $159 against $146; bigger bill in 30 of 43 states | y | y | y | y | y | part | yes | T12: **R4 3 of 3 on the outsider**, every engineer, three pass-ons; the homes are not alike (all nine) |
+| q310 | 64.3 GW of gas planned for 2027 to 2030, 9.7 GW under construction, against 37.0 GW switched on 2021 to 2026 | part | n | y | n | y | y | yes | T8: for the trade (every professional, four pass-ons); four years against six, plans slip (true) |
+| q311 | the country's power-plant CO2 fell 36% from 2010 to 2024; Maryland -63%; five states up | y | part | part | n | y | n | no: well told; kept for Samuel | |
+| q312 | Texas's batteries made more than its coal in 98 of 8,352 hours of 2026, against 1 in 2025 | part | n | y | n | y | n | no: for the trade | |
+| q313 | trains used 7.3 million MWh, 0.18% of sales; New York 40% of it | y | part | n | n | y | n | no: trivia | |
+| q314 | Denmark made 60% of its power from wind in 2024; the US ranked 25th at 10.3%, second in MWh | y | part | part | n | y | n | no: told widely | |
+| q315 | the US produced 25% of the world's gas in 2024, 1.67 times Russia; Russia produced more in 2005 | y | part | part | n | y | n | yes | T10: R4 2 of 3 on the outsider, no professional ("common knowledge"); 2024 the newest year |
+| q316 | China made 2.8 times the US's solar power in 2024, level in 2015 | y | part | part | n | y | n | no: told widely | |
+| q317 | homes in Puerto Rico went 59 hours without power in 2025; in the states Appalachian Power 18.6, the median large utility 3.3 | y | y | part | part | part | n | no: kept for Samuel; reporting differs by utility | |
+| q318 | each home bought 8.8% less electricity in 2025 than in 2010 (11.5 to 10.5 MWh), less in 47 of 51; homes' total +5% | y | y | y | y | y | y | yes | T4: **survives R0** (every reader in draw 1), R4 2 of 3; the start year (six professionals, true) and the bill (three outsiders, true): mended |
+| q319 | jet fuel in December 2025: 1,729 thousand barrels a day, 7.4% under July; a summer peak in 8 of 9 years | y | y | n | y | y | y | yes | T3: dead (no reader stopped) |
+| q320 | small rooftop panels made 93 million MWh in 2025, as much as 6.1% of what homes bought; Hawaii 59% | part | part | part | n | y | n | yes | T11: dead: business roofs over homes' purchases (every reader who stopped) |
+
+## The findings kept from Part R: two, filmed, and two for the trade
+
+**R1. The American home buys less electricity than it did, and pays more (q318, mended on the start year and the bill).**
+- **Finding:** The average American home bought 10,491 kWh of electricity in 2025, less than in 2008 (11,042), 2010 (11,500) or 2015 (10,816); the least was 2023 (10,263). Whatever year from 2008 to 2020 one starts from, each home bought less in 2025 in at least 38 of the 50 states and DC (39 against 2015). The bill still rose, because the price did: $1,808 a home in 2025 against $1,327 in 2010 (17.2 cents a kWh against 11.5).
+- **The one number:** 10,491 kWh.
+- **Why now:** the turn of the year, and the new year's resolutions about the bill.
+- **Source line:** "Source: EIA (Form EIA-861M) via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). A year's home sales over its average home accounts; grid power only. Not adjusted for weather or inflation."
+- **Be careful about:**
+  - 2010 is the highest year held (2008 to 2025) and was hot: never a single start year as the headline (six professionals). The run draws every year.
+  - Bought from the grid, not used: rooftop panels cut what a home buys (E d3).
+  - Not adjusted for weather or inflation; the bill is in dollars of each year.
+  - The total rose 5% from 2010 because there are more homes.
+- **Readers:** round Y16, T4, survived R0 (the eleventh of this chain), R4 2 of 3; one pass-on, "to a colleague building load-growth assumptions" (I d2).
+- **Stills and films:** `huse_run` (each year, the bill in the end words) and `huse_map` (each state, 2025 against 2015: DC -24.0%, Vermont +6.0%); `huse_level_map` (stills only: kWh a home in 2025, Louisiana 14,698, California 5,922).
+- **The map.** Measures proposed: (1) 2025 against 2015, percent; (2) 2025 against 2010, percent; (3) kWh a home in 2025. Measures 1 and 3 are drawn.
+
+**R2. A cheaper kilowatt-hour does not mean a smaller bill: the co-op home (q309).**
+- **Finding:** In 2025 a co-op home paid 14.1 cents for a kWh against 17.8 at investor-owned utilities, but used 13.5 MWh in the year against 9.8, so its monthly bill came to $159 against $146. Of the 43 states with both, the co-op home's bill was the bigger in 30; in 17 its kWh was cheaper and its bill bigger at once (Indiana $173 against $148, Minnesota $142 against $105).
+- **The one number:** $159 against $146.
+- **Why now:** the year's bills, and the co-ops' annual meetings and capital-credit letters of the new year.
+- **Source line:** "Source: EIA (Form EIA-861), 2025, via ERW (eia861_utility_sales). Homes on full (bundled) service. Monthly bill: the year's home revenue over home customers, by twelve."
+- **Be careful about:**
+  - The homes are not alike: co-op homes are rural, and the tables hold no house size or heating fuel by utility (all nine readers). Never "the same house pays more on a co-op". The use is what the tables hold.
+  - Full-service homes only: in retail-choice states homes that buy from a supplier are not counted. The bars draw Indiana and Minnesota, which have no retail choice for homes.
+  - Town utilities are left out of the comparison.
+- **Readers:** round Y16, T12, R4 3 of 3 on the outsider; every engineer stopped; three pass-ons ("to someone who compares utilities on cents per kilowatt-hour alone", E d1).
+- **Stills and films:** `coop_bars` (the monthly bill: the US, Indiana, Minnesota) and `coop_gap_map` (co-op minus investor-owned, dollars: Illinois +$65, Maine -$47); `coop_price_map` (stills only: cents a kWh, cheaper in 29 of 43).
+- **The map.** Measures proposed: (1) the bill, co-op minus investor-owned, dollars; (2) the price of a kWh, the same; (3) the co-op home's use over the other's. Measures 1 and 2 are drawn.
+
+**R3 (for the trade). New England's oil in January 2026 (q305).** Oil made 11.0% of the power generated in the six states in January 2026, the most of any month since February 2015 (16.6%); January 2022 10.97%, January 2018 10.8%, January 2014 12.8%. Every professional stopped, four pass-ons. **Be careful about:** power made in the six states, not what they used with imports; set it against the Januaries, not a summer month; "since 2024" in the batch was the editor's cut of a table that runs from 2001.
+
+**R4 (for the trade). The gas plants planned (q310).** 64.3 GW of gas units planned for 2027 to 2030, 9.7 GW of them under construction, against 37.0 GW switched on 2021 to 2026; a year's average 16.1 GW planned against 6.2 GW built. Every professional stopped, four pass-ons. **Be careful about:** lead with the 9.7 GW under construction; four planned years against six built; owners' dates slip.
+
+**Dead in Part R.**
+- **Failed the panel:** q306 (homes with gas were a smaller share of homes in 2024 than in 2014, so "not leaving" misleads), q320 (the ratio), q301 and q319 (no reader stopped).
+- **For everyone if Samuel wants it, no film:** q315 (the US against Russia in gas).
+- **Not sent to the panel:** q302 and q312 (for the trade), q303 (by the day), q304 (three summers), q307, q308, q311, q313, q314, q316 and q317 (kept for Samuel or the trade).

@@ -485,3 +485,61 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
      - the US 17.2 and 13.4 cents, Ohio 16.9 and 11.6, Massachusetts 30.4 and 23.1;
      - business dearer in no state, and the use ratio 7.3 (77 MWh against 10.5).
    - Route 2 recounted the headline figures with the csv module (`count_check_q.txt`: 166 figures, 0 differ).
+
+## Part R: each home's electricity, and the co-op bill (session 25001, 16 December 2026, 03:13 to 03:33 UTC)
+
+**What was filmed.**
+- One candidate of round Y16 survived R0: T4 (q318), each home's electricity. It is R1, mended on what every professional faulted, the start year 2010 (the highest year held): every year 2008 to 2025 is drawn, and the map starts from 2015. The bill is given beside the use, because every outsider set the post against a bill that went up.
+- T12 (q309), the co-op bill, passed R4 in every draw and is R2.
+- T7 and T8 go to the trade with no films; T10 is for everyone if Samuel wants it. T6, T11, T1 and T3 are dead.
+
+**The files.**
+- Four films, square and Reels, each with a thumbnail from its last frame, in `docs/research/motion/posts/c920/films/`:
+  - `huse_run` (the average home's kWh each year, 2008 to 2025, the bill in the end words) and `huse_map` (each state's change, 2025 against 2015), for R1;
+  - `coop_bars` (the monthly bill: the US, Indiana and Minnesota, co-op and investor-owned) and `coop_gap_map` (co-op minus investor-owned, dollars, by state), for R2.
+- Stills, square and 4:5, in `stills/`: the four above, and `huse_level_map` (each state's kWh a home, 2025) and `coop_price_map` (co-op minus investor-owned, cents a kWh).
+- The specs are built by `build_specs_r.py`, with 511 figure checks, 503 equal and eight notes (`specs_check_r.txt`).
+- Indiana and Minnesota are drawn in the bars because neither has retail choice for homes, so every home there is on full service; Ohio and Texas are given in the notes only.
+- Every render ran through `runs/c920/render_locked.sh`. No render failed. Drive C stood at 0.5 to 1.1 GB free during the stills; this window removed 127 MB of its own first-5 frames (films 1 to 88, whose answers are kept word for word) and told chain 900.
+- One change to `motion/src/PostFilm.tsx`: the optional `fallScale` (below). No earlier spec sets it, so no earlier film or still changes.
+- Nothing was posted anywhere.
+
+**The maps: three measures proposed, two drawn, for each.**
+- R1:
+  1. drawn: each home's use, 2025 against 2015, percent (`huse_map`, film and stills): less in 39 of 51, DC -24.0%, Vermont +6.0%, the US -3.0%.
+  2. drawn: each home's use in 2025, kWh (`huse_level_map`, stills): Louisiana 14,698 the most, California 5,922 the least, the US 10,491.
+  3. not drawn: 2025 against 2010, percent. Its start is the hot year the readers faulted.
+- R2:
+  1. drawn: the co-op home's monthly bill minus the investor-owned utility home's, dollars (`coop_gap_map`, film and stills): bigger in 30 of 43, Illinois +$65, Maine -$47, the US +$14. Seven states and DC are grey: no co-op or no investor-owned utility with homes.
+  2. drawn: the same for the price of a kWh, cents (`coop_price_map`, stills): cheaper in 29 of 43, the US -3.7.
+  3. not drawn: the co-op home's use over the other's. It is the reason, and it is given in the bars' source line (13.5 MWh against 9.8).
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.**
+   - `scripts/check_post_film.py --strict --grid` passes all eight films (`check_post_film_r_x.txt`, `check_post_film_r_ig.txt`, Reels with `--safe-bottom 0.13`): empty 11% to 25%, idle 0.5 to 1.0 s, final hold 1.5 s.
+   - The first render of `coop_bars` was 27% empty square and 34% Reels (limit 25%): its axis had been raised to twice the tallest bar to keep the big number clear of the bars. The number was moved above the plot and the axis set to 1.15 times the tallest bar: 19% and 25%.
+   - Mended on the stills before any film:
+     - The sources ran off the foot; they were shortened.
+     - The co-op bars' title ran to four lines, and the big number lay on the first bars; the title was cut to three lines.
+     - The co-op map's title ran to four lines and over the tiles; it was cut to three.
+     - Tiles read "-0%" and "-$0"; the change map now gives one decimal, and a figure that rounds to zero carries no sign.
+2. **The header and title stand from frame one.**
+   - Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_huse_*` and `frames/sheet_coop_*`. "ERW Research" and the title are on screen from 0.00 s in all eight.
+   - The editor looked at frames 0, 2 and 4.95 s of each film before a reader saw it (Part Q's lesson).
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Seven fresh agents (films 98 to 104), each shown six frames of one square film and nothing else. Every one said correctly what the chart measures (`first5_r.md`, word for word).
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | huse_run (98) | kWh the average American home bought each year, 2008 to 2025 | yes | the line nearly flat on an axis from zero: kept, as a cut axis would make a 9% fall look like a collapse. Left |
+   | huse_map (99, 102) | each state, the percent change in the electricity the average home bought, 2025 against 2015 | yes | every fall one shade of blue: `fallScale` added, falls shaded by size; the order states are named in: the films' grammar. Left |
+   | coop_bars (100, 103) | a home's monthly electricity bill in 2025, dollars, co-op and investor-owned, the US, Indiana and Minnesota | yes | "a Indiana": mended; the cents in the title not drawn: left for Samuel's words |
+   | coop_gap_map (101, 104) | each state in 2025, dollars a month more or less for a co-op home than an investor-owned utility's home | yes | the grey tiles: named in the legend; the order and pace of the states: the films' grammar. Left |
+
+4. **Every figure in words is a row's own value.**
+   - `build_specs_r.py` reads only `answers/q318.csv` and `answers/q309.csv`, and checks each figure it says against `answersR.json`: 511 checks, 503 equal and eight notes.
+   - The checks include:
+     - each home's use, the bill and the price in every year 2008 to 2025, against route 1;
+     - every state's change against 2015 and against 2010, against route 1; less in 39 and in 47;
+     - 2010 the most, 2023 the least; $1,327 and $1,808; 11.5 and 17.2 cents;
+     - every state's co-op and investor-owned price and bill, against route 1; the US 14.1 and 17.8 cents, 13.5 and 9.8 MWh, $159 and $146;
+     - bigger bill in 30, cheaper kWh in 29, both in the 17 states route 1 lists.
+   - Route 2 recounted the headline figures with the csv module (`count_check_r.txt`: 120 figures, 0 differ).

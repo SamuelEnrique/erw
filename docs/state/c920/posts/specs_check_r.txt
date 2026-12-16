@@ -1,0 +1,511 @@
+ok   home use: AK 2010 as route 1: said 7.696912367682815, figure 7.696912367682815
+ok   home use: AK 2025 as route 1: said 6.764585347866072, figure 6.764585347866072
+ok   home use: AK 2015 as route 1: said 7.2416164520572455, figure 7.2416164520572455
+ok   home use: AL 2010 as route 1: said 16.61096985280321, figure 16.61096985280321
+ok   home use: AL 2025 as route 1: said 13.745183571723885, figure 13.745183571723885
+ok   home use: AL 2015 as route 1: said 14.619409933096662, figure 14.619409933096662
+ok   home use: AR 2010 as route 1: said 14.537714351590243, figure 14.537714351590243
+ok   home use: AR 2025 as route 1: said 12.908170756114808, figure 12.908170756114808
+ok   home use: AR 2015 as route 1: said 13.469414546628553, figure 13.469414546628553
+ok   home use: AZ 2010 as route 1: said 12.70377801239391, figure 12.70377801239391
+ok   home use: AZ 2025 as route 1: said 12.35961989396393, figure 12.35961989396393
+ok   home use: AZ 2015 as route 1: said 12.333367743077435, figure 12.333367743077435
+ok   home use: CA 2010 as route 1: said 6.739074385033917, figure 6.739074385033917
+ok   home use: CA 2025 as route 1: said 5.9223689626611105, figure 5.9223689626611105
+ok   home use: CA 2015 as route 1: said 6.680255178813781, figure 6.680255178813781
+ok   home use: CO 2010 as route 1: said 8.504749386090491, figure 8.504749386090491
+ok   home use: CO 2025 as route 1: said 7.898911401199226, figure 7.898911401199226
+ok   home use: CO 2015 as route 1: said 8.260208171299537, figure 8.260208171299537
+ok   home use: CT 2010 as route 1: said 8.999324641248595, figure 8.999324641248595
+ok   home use: CT 2025 as route 1: said 8.452123781436578, figure 8.452123781436578
+ok   home use: CT 2015 as route 1: said 8.776884317944727, figure 8.776884317944727
+ok   home use: DC 2010 as route 1: said 9.33122301041167, figure 9.33122301041167
+ok   home use: DC 2025 as route 1: said 7.666808626926313, figure 7.666808626926313
+ok   home use: DC 2015 as route 1: said 10.092421851243843, figure 10.092421851243843
+ok   home use: DE 2010 as route 1: said 12.0166922142038, figure 12.0166922142038
+ok   home use: DE 2025 as route 1: said 11.042050245519846, figure 11.042050245519846
+ok   home use: DE 2015 as route 1: said 11.728297110534028, figure 11.728297110534028
+ok   home use: FL 2010 as route 1: said 14.33248357832922, figure 14.33248357832922
+ok   home use: FL 2025 as route 1: said 13.239357486638664, figure 13.239357486638664
+ok   home use: FL 2015 as route 1: said 13.69477012187535, figure 13.69477012187535
+ok   home use: GA 2010 as route 1: said 15.183142799294794, figure 15.183142799294794
+ok   home use: GA 2025 as route 1: said 12.918847785062388, figure 12.918847785062388
+ok   home use: GA 2015 as route 1: said 13.461912068870388, figure 13.461912068870388
+ok   home use: HI 2010 as route 1: said 7.211127283253028, figure 7.211127283253028
+ok   home use: HI 2025 as route 1: said 6.175702743209923, figure 6.175702743209923
+ok   home use: HI 2015 as route 1: said 6.166452060241911, figure 6.166452060241911
+ok   home use: IA 2010 as route 1: said 10.96089465586693, figure 10.96089465586693
+ok   home use: IA 2025 as route 1: said 10.33100204107412, figure 10.33100204107412
+ok   home use: IA 2015 as route 1: said 10.162427459622492, figure 10.162427459622492
+ok   home use: ID 2010 as route 1: said 12.240913291720767, figure 12.240913291720767
+ok   home use: ID 2025 as route 1: said 11.192650750929134, figure 11.192650750929134
+ok   home use: ID 2015 as route 1: said 11.482957830895181, figure 11.482957830895181
+ok   home use: IL 2010 as route 1: said 9.582353619497123, figure 9.582353619497123
+ok   home use: IL 2025 as route 1: said 8.597462231163194, figure 8.597462231163194
+ok   home use: IL 2015 as route 1: said 8.6310914103518, figure 8.6310914103518
+ok   home use: IN 2010 as route 1: said 12.782044419970786, figure 12.782044419970786
+ok   home use: IN 2025 as route 1: said 11.255667635138455, figure 11.255667635138455
+ok   home use: IN 2015 as route 1: said 11.566240145789768, figure 11.566240145789768
+ok   home use: KS 2010 as route 1: said 11.816803546613604, figure 11.816803546613604
+ok   home use: KS 2025 as route 1: said 10.509548887509606, figure 10.509548887509606
+ok   home use: KS 2015 as route 1: said 10.749643279353139, figure 10.749643279353139
+ok   home use: KY 2010 as route 1: said 15.0914526184283, figure 15.0914526184283
+ok   home use: KY 2025 as route 1: said 13.13061824086531, figure 13.13061824086531
+ok   home use: KY 2015 as route 1: said 13.439742731121871, figure 13.439742731121871
+ok   home use: LA 2010 as route 1: said 16.5616238169482, figure 16.5616238169482
+ok   home use: LA 2025 as route 1: said 14.69823110493607, figure 14.69823110493607
+ok   home use: LA 2015 as route 1: said 15.434944422886042, figure 15.434944422886042
+ok   home use: MA 2010 as route 1: said 8.004214406641651, figure 8.004214406641651
+ok   home use: MA 2025 as route 1: said 7.146242764715365, figure 7.146242764715365
+ok   home use: MA 2015 as route 1: said 7.218572072597478, figure 7.218572072597478
+ok   home use: MD 2010 as route 1: said 13.149652742543246, figure 13.149652742543246
+ok   home use: MD 2025 as route 1: said 11.333823379033461, figure 11.333823379033461
+ok   home use: MD 2015 as route 1: said 12.149252694677678, figure 12.149252694677678
+ok   home use: ME 2010 as route 1: said 6.248839540124082, figure 6.248839540124082
+ok   home use: ME 2025 as route 1: said 6.398537102861804, figure 6.398537102861804
+ok   home use: ME 2015 as route 1: said 6.667659633802938, figure 6.667659633802938
+ok   home use: MI 2010 as route 1: said 8.169480651719367, figure 8.169480651719367
+ok   home use: MI 2025 as route 1: said 7.6179766056361204, figure 7.6179766056361204
+ok   home use: MI 2015 as route 1: said 7.788696818942089, figure 7.788696818942089
+ok   home use: MN 2010 as route 1: said 9.76607450396095, figure 9.76607450396095
+ok   home use: MN 2025 as route 1: said 8.922020037414354, figure 8.922020037414354
+ok   home use: MN 2015 as route 1: said 9.143979004276693, figure 9.143979004276693
+ok   home use: MO 2010 as route 1: said 13.837223176229548, figure 13.837223176229548
+ok   home use: MO 2025 as route 1: said 12.449628473648064, figure 12.449628473648064
+ok   home use: MO 2015 as route 1: said 12.401228587986543, figure 12.401228587986543
+ok   home use: MS 2010 as route 1: said 16.13796836224339, figure 16.13796836224339
+ok   home use: MS 2025 as route 1: said 14.205154244493995, figure 14.205154244493995
+ok   home use: MS 2015 as route 1: said 14.610463370595067, figure 14.610463370595067
+ok   home use: MT 2010 as route 1: said 10.13682315519385, figure 10.13682315519385
+ok   home use: MT 2025 as route 1: said 10.231662317665936, figure 10.231662317665936
+ok   home use: MT 2015 as route 1: said 9.818900369014951, figure 9.818900369014951
+ok   home use: NC 2010 as route 1: said 14.851177474032735, figure 14.851177474032735
+ok   home use: NC 2025 as route 1: said 12.528766307419758, figure 12.528766307419758
+ok   home use: NC 2015 as route 1: said 13.351542362019181, figure 13.351542362019181
+ok   home use: ND 2010 as route 1: said 13.457388833445284, figure 13.457388833445284
+ok   home use: ND 2025 as route 1: said 12.838001651004888, figure 12.838001651004888
+ok   home use: ND 2015 as route 1: said 13.08884817336439, figure 13.08884817336439
+ok   home use: NE 2010 as route 1: said 12.61600738152476, figure 12.61600738152476
+ok   home use: NE 2025 as route 1: said 11.670631971261558, figure 11.670631971261558
+ok   home use: NE 2015 as route 1: said 11.540922851415198, figure 11.540922851415198
+ok   home use: NH 2010 as route 1: said 7.508204580111783, figure 7.508204580111783
+ok   home use: NH 2025 as route 1: said 7.678417666709001, figure 7.678417666709001
+ok   home use: NH 2015 as route 1: said 7.4522150236482005, figure 7.4522150236482005
+ok   home use: NJ 2010 as route 1: said 8.77240984132548, figure 8.77240984132548
+ok   home use: NJ 2025 as route 1: said 8.037111619493684, figure 8.037111619493684
+ok   home use: NJ 2015 as route 1: said 8.352359112988191, figure 8.352359112988191
+ok   home use: NM 2010 as route 1: said 7.908659750587808, figure 7.908659750587808
+ok   home use: NM 2025 as route 1: said 7.650128074288847, figure 7.650128074288847
+ok   home use: NM 2015 as route 1: said 7.625014780633471, figure 7.625014780633471
+ok   home use: NV 2010 as route 1: said 10.972577545930182, figure 10.972577545930182
+ok   home use: NV 2025 as route 1: said 10.41137790886818, figure 10.41137790886818
+ok   home use: NV 2015 as route 1: said 10.955715780919212, figure 10.955715780919212
+ok   home use: NY 2010 as route 1: said 7.325137991615631, figure 7.325137991615631
+ok   home use: NY 2025 as route 1: said 7.03570026617799, figure 7.03570026617799
+ok   home use: NY 2015 as route 1: said 7.20611151743923, figure 7.20611151743923
+ok   home use: OH 2010 as route 1: said 11.169158472282906, figure 11.169158472282906
+ok   home use: OH 2025 as route 1: said 10.4885710627281, figure 10.4885710627281
+ok   home use: OH 2015 as route 1: said 10.523989032707275, figure 10.523989032707275
+ok   home use: OK 2010 as route 1: said 14.26485052424642, figure 14.26485052424642
+ok   home use: OK 2025 as route 1: said 12.769457998331456, figure 12.769457998331456
+ok   home use: OK 2015 as route 1: said 13.118710561554906, figure 13.118710561554906
+ok   home use: OR 2010 as route 1: said 11.564027400419194, figure 11.564027400419194
+ok   home use: OR 2025 as route 1: said 10.390229935254748, figure 10.390229935254748
+ok   home use: OR 2015 as route 1: said 10.82945646599979, figure 10.82945646599979
+ok   home use: PA 2010 as route 1: said 10.535842001756773, figure 10.535842001756773
+ok   home use: PA 2025 as route 1: said 10.071329093296969, figure 10.071329093296969
+ok   home use: PA 2015 as route 1: said 10.259396514160912, figure 10.259396514160912
+ok   home use: RI 2010 as route 1: said 7.2402222128043485, figure 7.2402222128043485
+ok   home use: RI 2025 as route 1: said 6.741907610566168, figure 6.741907610566168
+ok   home use: RI 2015 as route 1: said 7.123070104346927, figure 7.123070104346927
+ok   home use: SC 2010 as route 1: said 15.72397348536836, figure 15.72397348536836
+ok   home use: SC 2025 as route 1: said 12.797824511560155, figure 12.797824511560155
+ok   home use: SC 2015 as route 1: said 13.75098816434598, figure 13.75098816434598
+ok   home use: SD 2010 as route 1: said 12.489374634847975, figure 12.489374634847975
+ok   home use: SD 2025 as route 1: said 11.808636503256617, figure 11.808636503256617
+ok   home use: SD 2015 as route 1: said 11.77040962198841, figure 11.77040962198841
+ok   home use: TN 2010 as route 1: said 16.712343737374265, figure 16.712343737374265
+ok   home use: TN 2025 as route 1: said 14.164801593755168, figure 14.164801593755168
+ok   home use: TN 2015 as route 1: said 14.971814176874991, figure 14.971814176874991
+ok   home use: TX 2010 as route 1: said 14.382378849912362, figure 14.382378849912362
+ok   home use: TX 2025 as route 1: said 13.323130068738966, figure 13.323130068738966
+ok   home use: TX 2015 as route 1: said 14.11629397601326, figure 14.11629397601326
+ok   home use: UT 2010 as route 1: said 9.43223278238373, figure 9.43223278238373
+ok   home use: UT 2025 as route 1: said 9.132435424497924, figure 9.132435424497924
+ok   home use: UT 2015 as route 1: said 8.92229599369503, figure 8.92229599369503
+ok   home use: VA 2010 as route 1: said 14.863300648864227, figure 14.863300648864227
+ok   home use: VA 2025 as route 1: said 12.803021635101764, figure 12.803021635101764
+ok   home use: VA 2015 as route 1: said 13.783699423726095, figure 13.783699423726095
+ok   home use: VT 2010 as route 1: said 6.912547452801664, figure 6.912547452801664
+ok   home use: VT 2025 as route 1: said 7.09787174405188, figure 7.09787174405188
+ok   home use: VT 2015 as route 1: said 6.694056405481122, figure 6.694056405481122
+ok   home use: WA 2010 as route 1: said 12.35521450065725, figure 12.35521450065725
+ok   home use: WA 2025 as route 1: said 11.33420509266617, figure 11.33420509266617
+ok   home use: WA 2015 as route 1: said 11.566453041309778, figure 11.566453041309778
+ok   home use: WI 2010 as route 1: said 8.594262296361375, figure 8.594262296361375
+ok   home use: WI 2025 as route 1: said 8.004928215770203, figure 8.004928215770203
+ok   home use: WI 2015 as route 1: said 8.013978285105381, figure 8.013978285105381
+ok   home use: WV 2010 as route 1: said 14.335642869267797, figure 14.335642869267797
+ok   home use: WV 2025 as route 1: said 12.876668665038743, figure 12.876668665038743
+ok   home use: WV 2015 as route 1: said 13.278789797356575, figure 13.278789797356575
+ok   home use: WY 2010 as route 1: said 10.593228161978605, figure 10.593228161978605
+ok   home use: WY 2025 as route 1: said 10.017395460969798, figure 10.017395460969798
+ok   home use: WY 2015 as route 1: said 9.979287969182675, figure 9.979287969182675
+ok   home use: US 2010 as route 1: said 11.499634802452524, figure 11.499634802452524
+ok   home use: US 2025 as route 1: said 10.491311640810535, figure 10.491311640810535
+ok   home use: US 2008 as route 1: said 11.041948676106488, figure 11.041948676106488
+ok   home use: US 2009 as route 1: said 10.899860146624786, figure 10.899860146624786
+ok   home use: US 2011 as route 1: said 11.279264673527344, figure 11.279264673527344
+ok   home use: US 2012 as route 1: said 10.837264826413971, figure 10.837264826413971
+ok   home use: US 2013 as route 1: said 10.915992501649152, figure 10.915992501649152
+ok   home use: US 2014 as route 1: said 10.935693958967201, figure 10.935693958967201
+ok   home use: US 2015 as route 1: said 10.8164121660433, figure 10.8164121660433
+ok   home use: US 2016 as route 1: said 10.765788879692533, figure 10.765788879692533
+ok   home use: US 2017 as route 1: said 10.398636821824873, figure 10.398636821824873
+ok   home use: US 2018 as route 1: said 10.972124387150165, figure 10.972124387150165
+ok   home use: US 2019 as route 1: said 10.649118058822044, figure 10.649118058822044
+ok   home use: US 2020 as route 1: said 10.71543054744504, figure 10.71543054744504
+ok   home use: US 2021 as route 1: said 10.631922317934805, figure 10.631922317934805
+ok   home use: US 2022 as route 1: said 10.791484690681104, figure 10.791484690681104
+ok   home use: US 2023 as route 1: said 10.26329497273844, figure 10.26329497273844
+ok   home use: US 2024 as route 1: said 10.359308310423193, figure 10.359308310423193
+ok   home use: the US 2008 to 2025: said (2008, 2025, 18), figure (2008, 2025, 18)
+ok   home use: bill 2008 as route 1: said 1243.6506612283374, figure 1243.6506612283374
+ok   home use: cents 2008 as route 1: said 11.262963610032482, figure 11.262963610032482
+ok   home use: bill 2009 as route 1: said 1254.3383541792375, figure 1254.3383541792375
+ok   home use: cents 2009 as route 1: said 11.507838975050078, figure 11.507838975050078
+ok   home use: bill 2010 as route 1: said 1326.6075521287598, figure 1326.6075521287598
+ok   home use: cents 2010 as route 1: said 11.536084188045994, figure 11.536084188045994
+ok   home use: bill 2011 as route 1: said 1321.576049823418, figure 1321.576049823418
+ok   home use: cents 2011 as route 1: said 11.716863537435938, figure 11.716863537435938
+ok   home use: bill 2012 as route 1: said 1287.3015615423774, figure 1287.3015615423774
+ok   home use: cents 2012 as route 1: said 11.878472863418462, figure 11.878472863418462
+ok   home use: bill 2013 as route 1: said 1323.712724213991, figure 1323.712724213991
+ok   home use: cents 2013 as route 1: said 12.126361611314856, figure 12.126361611314856
+ok   home use: bill 2014 as route 1: said 1368.9241486831856, figure 1368.9241486831856
+ok   home use: cents 2014 as route 1: said 12.517944940848277, figure 12.517944940848277
+ok   home use: bill 2015 as route 1: said 1368.416450661245, figure 1368.416450661245
+ok   home use: cents 2015 as route 1: said 12.651297210707337, figure 12.651297210707337
+ok   home use: bill 2016 as route 1: said 1350.989708937915, figure 1350.989708937915
+ok   home use: cents 2016 as route 1: said 12.54891512396534, figure 12.54891512396534
+ok   home use: bill 2017 as route 1: said 1340.082745791428, figure 1340.082745791428
+ok   home use: cents 2017 as route 1: said 12.887100191621604, figure 12.887100191621604
+ok   home use: bill 2018 as route 1: said 1412.0331931877624, figure 1412.0331931877624
+ok   home use: cents 2018 as route 1: said 12.869278030072678, figure 12.869278030072678
+ok   home use: bill 2019 as route 1: said 1385.913617725739, figure 1385.913617725739
+ok   home use: cents 2019 as route 1: said 13.014351142230103, figure 13.014351142230103
+ok   home use: bill 2020 as route 1: said 1409.696403160659, figure 1409.696403160659
+ok   home use: cents 2020 as route 1: said 13.155760722062478, figure 13.155760722062478
+ok   home use: bill 2021 as route 1: said 1452.1001295087397, figure 1452.1001295087397
+ok   home use: cents 2021 as route 1: said 13.6579264415732, figure 13.6579264415732
+ok   home use: bill 2022 as route 1: said 1622.899927156045, figure 1622.899927156045
+ok   home use: cents 2022 as route 1: said 15.03870851577528, figure 15.03870851577528
+ok   home use: bill 2023 as route 1: said 1641.9879142228287, figure 1641.9879142228287
+ok   home use: cents 2023 as route 1: said 15.998642917155829, figure 15.998642917155829
+ok   home use: bill 2024 as route 1: said 1707.0088373029196, figure 1707.0088373029196
+ok   home use: cents 2024 as route 1: said 16.47801944059705, figure 16.47801944059705
+ok   home use: bill 2025 as route 1: said 1808.2457214072524, figure 1808.2457214072524
+ok   home use: cents 2025 as route 1: said 17.235649681525917, figure 17.235649681525917
+ok   home use: 2010 the most: said 2010, figure 2010
+ok   home use: 2023 the least: said 2023, figure 2023
+ok   home use: 11.0, 11.5, 10.8, 10.3, 10.5 MWh: said [11.0, 11.5, 10.8, 10.3, 10.5], figure [11.0, 11.5, 10.8, 10.3, 10.5]
+ok   home use: bill $1,327 in 2010, $1,808 in 2025: said (1327, 1808), figure (1327, 1808)
+ok   home use: 11.5 and 17.2 cents: said (11.5, 17.2), figure (11.5, 17.2)
+ok   home use: 50 states and DC with 2015: said 51, figure 51
+ok   home use: AK against 2015 as route 1: said -6.587356667524902, figure -6.587356667524902
+ok   home use: AK against 2010 as route 1: said -12.113000321158951, figure -12.113000321158951
+ok   home use: AL against 2015 as route 1: said -5.979901824858402, figure -5.979901824858402
+ok   home use: AL against 2010 as route 1: said -17.252371814976854, figure -17.252371814976854
+ok   home use: AR against 2015 as route 1: said -4.166801671823417, figure -4.166801671823417
+ok   home use: AR against 2010 as route 1: said -11.209076998387868, figure -11.209076998387868
+ok   home use: AZ against 2015 as route 1: said 0.21285468359792947, figure 0.21285468359792947
+ok   home use: AZ against 2010 as route 1: said -2.7091005376055466, figure -2.7091005376055466
+ok   home use: CA against 2015 as route 1: said -11.34516864799242, figure -11.34516864799242
+ok   home use: CA against 2010 as route 1: said -12.11895544863757, figure -12.11895544863757
+ok   home use: CO against 2015 as route 1: said -4.37394267320832, figure -4.37394267320832
+ok   home use: CO against 2010 as route 1: said -7.123525425477117, figure -7.123525425477117
+ok   home use: CT against 2015 as route 1: said -3.700180209099513, figure -3.700180209099513
+ok   home use: CT against 2010 as route 1: said -6.080465830779236, figure -6.080465830779236
+ok   home use: DC against 2015 as route 1: said -24.034005514925884, figure -24.034005514925884
+ok   home use: DC against 2010 as route 1: said -17.837044314857998, figure -17.837044314857998
+ok   home use: DE against 2015 as route 1: said -5.851206347746885, figure -5.851206347746885
+ok   home use: DE against 2010 as route 1: said -8.110734229607065, figure -8.110734229607065
+ok   home use: FL against 2015 as route 1: said -3.3254492859959295, figure -3.3254492859959295
+ok   home use: FL against 2010 as route 1: said -7.626913268146829, figure -7.626913268146829
+ok   home use: GA against 2015 as route 1: said -4.034079861981821, figure -4.034079861981821
+ok   home use: GA against 2010 as route 1: said -14.913216875873514, figure -14.913216875873514
+ok   home use: HI against 2015 as route 1: said 0.15001629588036192, figure 0.15001629588036192
+ok   home use: HI against 2010 as route 1: said -14.358705641595781, figure -14.358705641595781
+ok   home use: IA against 2015 as route 1: said 1.658802309993468, figure 1.658802309993468
+ok   home use: IA against 2010 as route 1: said -5.746726289862236, figure -5.746726289862236
+ok   home use: ID against 2015 as route 1: said -2.5281559354417227, figure -2.5281559354417227
+ok   home use: ID against 2010 as route 1: said -8.563597468667904, figure -8.563597468667904
+ok   home use: IL against 2015 as route 1: said -0.38962835161580056, figure -0.38962835161580056
+ok   home use: IL against 2010 as route 1: said -10.278178278977101, figure -10.278178278977101
+ok   home use: IN against 2015 as route 1: said -2.6851639490155788, figure -2.6851639490155788
+ok   home use: IN against 2010 as route 1: said -11.94157002339552, figure -11.94157002339552
+ok   home use: KS against 2015 as route 1: said -2.2335103184743077, figure -2.2335103184743077
+ok   home use: KS against 2010 as route 1: said -11.062675739232585, figure -11.062675739232585
+ok   home use: KY against 2015 as route 1: said -2.3000774377974875, figure -2.3000774377974875
+ok   home use: KY against 2010 as route 1: said -12.993012847342467, figure -12.993012847342467
+ok   home use: LA against 2015 as route 1: said -4.773022161697038, figure -4.773022161697038
+ok   home use: LA against 2010 as route 1: said -11.251268188480656, figure -11.251268188480656
+ok   home use: MA against 2015 as route 1: said -1.001989135173753, figure -1.001989135173753
+ok   home use: MA against 2010 as route 1: said -10.718998746639874, figure -10.718998746639874
+ok   home use: MD against 2015 as route 1: said -6.711765210064636, figure -6.711765210064636
+ok   home use: MD against 2010 as route 1: said -13.808952974362644, figure -13.808952974362644
+ok   home use: ME against 2015 as route 1: said -4.036236786544523, figure -4.036236786544523
+ok   home use: ME against 2010 as route 1: said 2.395605804509904, figure 2.395605804509904
+ok   home use: MI against 2015 as route 1: said -2.1918970178782304, figure -2.1918970178782304
+ok   home use: MI against 2010 as route 1: said -6.750784653210184, figure -6.750784653210184
+ok   home use: MN against 2015 as route 1: said -2.427378352012044, figure -2.427378352012044
+ok   home use: MN against 2010 as route 1: said -8.642719919904984, figure -8.642719919904984
+ok   home use: MO against 2015 as route 1: said 0.39028298944838724, figure 0.39028298944838724
+ok   home use: MO against 2010 as route 1: said -10.027985275002148, figure -10.027985275002148
+ok   home use: MS against 2015 as route 1: said -2.7741017914380106, figure -2.7741017914380106
+ok   home use: MS against 2010 as route 1: said -11.976811915627705, figure -11.976811915627705
+ok   home use: MT against 2015 as route 1: said 4.203749229939424, figure 4.203749229939424
+ok   home use: MT against 2010 as route 1: said 0.9355905792190145, figure 0.9355905792190145
+ok   home use: NC against 2015 as route 1: said -6.1624045543978045, figure -6.1624045543978045
+ok   home use: NC against 2010 as route 1: said -15.637892488145866, figure -15.637892488145866
+ok   home use: ND against 2015 as route 1: said -1.916490427858819, figure -1.916490427858819
+ok   home use: ND against 2010 as route 1: said -4.602580709424475, figure -4.602580709424475
+ok   home use: NE against 2015 as route 1: said 1.1239059606958035, figure 1.1239059606958035
+ok   home use: NE against 2010 as route 1: said -7.4934595524067005, figure -7.4934595524067005
+ok   home use: NH against 2015 as route 1: said 3.035374614701669, figure 3.035374614701669
+ok   home use: NH against 2010 as route 1: said 2.2670278197811866, figure 2.2670278197811866
+ok   home use: NJ against 2015 as route 1: said -3.7743527215477024, figure -3.7743527215477024
+ok   home use: NJ against 2010 as route 1: said -8.38194105304928, figure -8.38194105304928
+ok   home use: NM against 2015 as route 1: said 0.32935403245590855, figure 0.32935403245590855
+ok   home use: NM against 2010 as route 1: said -3.2689695150906695, figure -3.2689695150906695
+ok   home use: NV against 2015 as route 1: said -4.968528601290167, figure -4.968528601290167
+ok   home use: NV against 2010 as route 1: said -5.114565239688417, figure -5.114565239688417
+ok   home use: NY against 2015 as route 1: said -2.36481562696933, figure -2.36481562696933
+ok   home use: NY against 2010 as route 1: said -3.9512938291255684, figure -3.9512938291255684
+ok   home use: OH against 2015 as route 1: said -0.33654510536926807, figure -0.33654510536926807
+ok   home use: OH against 2010 as route 1: said -6.093452888538852, figure -6.093452888538852
+ok   home use: OK against 2015 as route 1: said -2.662247646860616, figure -2.662247646860616
+ok   home use: OK against 2010 as route 1: said -10.483057802626094, figure -10.483057802626094
+ok   home use: OR against 2015 as route 1: said -4.055850190857124, figure -4.055850190857124
+ok   home use: OR against 2010 as route 1: said -10.150420995386922, figure -10.150420995386922
+ok   home use: PA against 2015 as route 1: said -1.8331236209104151, figure -1.8331236209104151
+ok   home use: PA against 2010 as route 1: said -4.408882634936539, figure -4.408882634936539
+ok   home use: RI against 2015 as route 1: said -5.351098447678493, figure -5.351098447678493
+ok   home use: RI against 2010 as route 1: said -6.882587130501472, figure -6.882587130501472
+ok   home use: SC against 2015 as route 1: said -6.931601143088906, figure -6.931601143088906
+ok   home use: SC against 2010 as route 1: said -18.609475375490025, figure -18.609475375490025
+ok   home use: SD against 2015 as route 1: said 0.32477103597816637, figure 0.32477103597816637
+ok   home use: SD against 2010 as route 1: said -5.450538169396857, figure -5.450538169396857
+ok   home use: TN against 2015 as route 1: said -5.390212392338601, figure -5.390212392338601
+ok   home use: TN against 2010 as route 1: said -15.243476221243347, figure -15.243476221243347
+ok   home use: TX against 2015 as route 1: said -5.618782866254113, figure -5.618782866254113
+ok   home use: TX against 2010 as route 1: said -7.364906683568906, figure -7.364906683568906
+ok   home use: UT against 2015 as route 1: said 2.3552169862038896, figure 2.3552169862038896
+ok   home use: UT against 2010 as route 1: said -3.178434680341302, figure -3.178434680341302
+ok   home use: VA against 2015 as route 1: said -7.114764755652425, figure -7.114764755652425
+ok   home use: VA against 2010 as route 1: said -13.8615174545359, figure -13.8615174545359
+ok   home use: VT against 2015 as route 1: said 6.032446010465531, figure 6.032446010465531
+ok   home use: VT against 2010 as route 1: said 2.6809840006972285, figure 2.6809840006972285
+ok   home use: WA against 2015 as route 1: said -2.0079444218044196, figure -2.0079444218044196
+ok   home use: WA against 2010 as route 1: said -8.26379346094529, figure -8.26379346094529
+ok   home use: WI against 2015 as route 1: said -0.11292854825920573, figure -0.11292854825920573
+ok   home use: WI against 2010 as route 1: said -6.857296883301823, figure -6.857296883301823
+ok   home use: WV against 2015 as route 1: said -3.028296542489761, figure -3.028296542489761
+ok   home use: WV against 2010 as route 1: said -10.17724993245157, figure -10.17724993245157
+ok   home use: WY against 2015 as route 1: said 0.38186583957495746, figure 0.38186583957495746
+ok   home use: WY against 2010 as route 1: said -5.435856683193096, figure -5.435856683193096
+ok   home use: less than 2015 in 39: said 39, figure 39
+ok   home use: 39: said 39, figure 39
+ok   home use: less than 2010 in 47: said 47, figure 47
+note home use map: against 2015 least DC -24.0%, most VT +6.0%; US -3.0%
+note home use map: three measures proposed: (1) each home's use, 2025 against 2015, percent; (2) 2025 against 2010, percent; (3) each home's use in 2025, kWh. Drawn: (1) and (3). Not drawn: (2), its start the hot year 2010 the readers faulted
+ok   co-op: 43 states with both: said 43, figure 43
+ok   co-op: coop US cents as route 1: said 141.03620024696914, figure 141.03620024696914
+ok   co-op: coop US bill as route 1: said 159.23336503249777, figure 159.23336503249777
+ok   co-op: coop AK cents as route 1: said 271.54897673128863, figure 271.54897673128863
+ok   co-op: coop AK bill as route 1: said 144.16667002778976, figure 144.16667002778976
+ok   co-op: coop AL cents as route 1: said 151.92687788852695, figure 151.92687788852695
+ok   co-op: coop AL bill as route 1: said 178.16006167307413, figure 178.16006167307413
+ok   co-op: coop AR cents as route 1: said 135.7445247424699, figure 135.7445247424699
+ok   co-op: coop AR bill as route 1: said 150.8301540271323, figure 150.8301540271323
+ok   co-op: coop AZ cents as route 1: said 133.72651892865304, figure 133.72651892865304
+ok   co-op: coop AZ bill as route 1: said 109.30037908544976, figure 109.30037908544975
+ok   co-op: coop CA cents as route 1: said 135.1370056941517, figure 135.1370056941517
+ok   co-op: coop CA bill as route 1: said 127.84523809523809, figure 127.84523809523809
+ok   co-op: coop CO cents as route 1: said 155.06931695804386, figure 155.06931695804386
+ok   co-op: coop CO bill as route 1: said 128.1406031176753, figure 128.1406031176753
+ok   co-op: coop DE cents as route 1: said 138.85266090974812, figure 138.85266090974812
+ok   co-op: coop DE bill as route 1: said 146.37196962037726, figure 146.37196962037726
+ok   co-op: coop FL cents as route 1: said 144.2534411615963, figure 144.2534411615963
+ok   co-op: coop FL bill as route 1: said 166.9027831833147, figure 166.90278318331468
+ok   co-op: coop GA cents as route 1: said 133.44097803092185, figure 133.44097803092185
+ok   co-op: coop GA bill as route 1: said 160.15078652124643, figure 160.1507865212464
+ok   co-op: coop HI cents as route 1: said 384.2762579639184, figure 384.2762579639184
+ok   co-op: coop HI bill as route 1: said 212.58282511949892, figure 212.58282511949892
+ok   co-op: coop IA cents as route 1: said 136.10977648893734, figure 136.10977648893734
+ok   co-op: coop IA bill as route 1: said 171.73238165012694, figure 171.7323816501269
+ok   co-op: coop ID cents as route 1: said 118.07334273113048, figure 118.07334273113048
+ok   co-op: coop ID bill as route 1: said 139.05704481451568, figure 139.05704481451568
+ok   co-op: coop IL cents as route 1: said 164.75336279437607, figure 164.75336279437605
+ok   co-op: coop IL bill as route 1: said 178.08186083368363, figure 178.0818608336836
+ok   co-op: coop IN cents as route 1: said 149.82832660049462, figure 149.82832660049462
+ok   co-op: coop IN bill as route 1: said 172.9627724199671, figure 172.9627724199671
+ok   co-op: coop KS cents as route 1: said 145.44258032261655, figure 145.44258032261655
+ok   co-op: coop KS bill as route 1: said 129.14863178524348, figure 129.14863178524348
+ok   co-op: coop KY cents as route 1: said 136.04873976447183, figure 136.04873976447183
+ok   co-op: coop KY bill as route 1: said 159.3813362099102, figure 159.3813362099102
+ok   co-op: coop LA cents as route 1: said 124.33597439354162, figure 124.33597439354162
+ok   co-op: coop LA bill as route 1: said 163.94874609649506, figure 163.94874609649506
+ok   co-op: coop MD cents as route 1: said 165.86076917958616, figure 165.86076917958613
+ok   co-op: coop MD bill as route 1: said 194.0764262279255, figure 194.0764262279255
+ok   co-op: coop ME cents as route 1: said 193.5713756574561, figure 193.57137565745612
+ok   co-op: coop ME bill as route 1: said 100.73633728102641, figure 100.73633728102641
+ok   co-op: coop MI cents as route 1: said 191.6418377945646, figure 191.6418377945646
+ok   co-op: coop MI bill as route 1: said 129.12856830676512, figure 129.12856830676512
+ok   co-op: coop MN cents as route 1: said 152.21860146400624, figure 152.21860146400624
+ok   co-op: coop MN bill as route 1: said 141.65716403443756, figure 141.65716403443753
+ok   co-op: coop MO cents as route 1: said 132.7727594542437, figure 132.7727594542437
+ok   co-op: coop MO bill as route 1: said 161.31830903724307, figure 161.31830903724307
+ok   co-op: coop MS cents as route 1: said 139.59974809178513, figure 139.59974809178513
+ok   co-op: coop MS bill as route 1: said 167.86534771111076, figure 167.86534771111076
+ok   co-op: coop MT cents as route 1: said 111.58705650567613, figure 111.58705650567613
+ok   co-op: coop MT bill as route 1: said 121.1457043205922, figure 121.1457043205922
+ok   co-op: coop NC cents as route 1: said 141.32957947650382, figure 141.32957947650382
+ok   co-op: coop NC bill as route 1: said 160.19093761248956, figure 160.19093761248956
+ok   co-op: coop ND cents as route 1: said 116.20829902644286, figure 116.20829902644286
+ok   co-op: coop ND bill as route 1: said 153.83671229711777, figure 153.83671229711777
+ok   co-op: coop NH cents as route 1: said 246.96174993231887, figure 246.96174993231887
+ok   co-op: coop NH bill as route 1: said 150.5794013841981, figure 150.5794013841981
+ok   co-op: coop NM cents as route 1: said 154.83301536681773, figure 154.83301536681773
+ok   co-op: coop NM bill as route 1: said 98.64282292830912, figure 98.64282292830912
+ok   co-op: coop NV cents as route 1: said 135.26979308971164, figure 135.26979308971164
+ok   co-op: coop NV bill as route 1: said 152.553716183221, figure 152.553716183221
+ok   co-op: coop OH cents as route 1: said 166.85772340415465, figure 166.85772340415465
+ok   co-op: coop OH bill as route 1: said 193.38977130913293, figure 193.38977130913293
+ok   co-op: coop OK cents as route 1: said 134.14731191607325, figure 134.14731191607325
+ok   co-op: coop OK bill as route 1: said 159.03625591434573, figure 159.0362559143457
+ok   co-op: coop OR cents as route 1: said 117.14328575655544, figure 117.14328575655544
+ok   co-op: coop OR bill as route 1: said 132.55761760448235, figure 132.55761760448235
+ok   co-op: coop PA cents as route 1: said 164.91545155408602, figure 164.91545155408602
+ok   co-op: coop PA bill as route 1: said 152.39372414944935, figure 152.39372414944933
+ok   co-op: coop SC cents as route 1: said 159.60421838923708, figure 159.60421838923708
+ok   co-op: coop SC bill as route 1: said 180.57267842588564, figure 180.5726784258856
+ok   co-op: coop SD cents as route 1: said 136.95902755208007, figure 136.95902755208007
+ok   co-op: coop SD bill as route 1: said 170.13677971267327, figure 170.13677971267327
+ok   co-op: coop TN cents as route 1: said 131.73335390462225, figure 131.73335390462225
+ok   co-op: coop TN bill as route 1: said 168.64820024456552, figure 168.6482002445655
+ok   co-op: coop TX cents as route 1: said 131.6583528066443, figure 131.6583528066443
+ok   co-op: coop TX bill as route 1: said 159.6933991403601, figure 159.6933991403601
+ok   co-op: coop UT cents as route 1: said 96.99026245871269, figure 96.99026245871269
+ok   co-op: coop UT bill as route 1: said 109.84955736353537, figure 109.84955736353535
+ok   co-op: coop VA cents as route 1: said 144.55171094070613, figure 144.55171094070613
+ok   co-op: coop VA bill as route 1: said 168.53560271151233, figure 168.5356027115123
+ok   co-op: coop VT cents as route 1: said 243.31831066337662, figure 243.31831066337662
+ok   co-op: coop VT bill as route 1: said 138.02437602376523, figure 138.02437602376523
+ok   co-op: coop WA cents as route 1: said 106.8349321993891, figure 106.8349321993891
+ok   co-op: coop WA bill as route 1: said 134.6251001649253, figure 134.6251001649253
+ok   co-op: coop WI cents as route 1: said 162.91713275923587, figure 162.91713275923587
+ok   co-op: coop WI bill as route 1: said 142.73090651797406, figure 142.73090651797406
+ok   co-op: coop WY cents as route 1: said 98.58083485854516, figure 98.58083485854516
+ok   co-op: coop WY bill as route 1: said 137.5851947308133, figure 137.58519473081327
+ok   co-op: iou US cents as route 1: said 177.82141736454298, figure 177.82141736454298
+ok   co-op: iou US bill as route 1: said 145.62039596852517, figure 145.62039596852517
+ok   co-op: iou AK cents as route 1: said 177.9551033836965, figure 177.9551033836965
+ok   co-op: iou AK bill as route 1: said 137.45933815019862, figure 137.45933815019862
+ok   co-op: iou AL cents as route 1: said 179.05889677036936, figure 179.05889677036936
+ok   co-op: iou AL bill as route 1: said 202.1256895589181, figure 202.1256895589181
+ok   co-op: iou AR cents as route 1: said 130.92118722869603, figure 130.92118722869603
+ok   co-op: iou AR bill as route 1: said 137.88409815598936, figure 137.88409815598936
+ok   co-op: iou AZ cents as route 1: said 165.91233056895192, figure 165.91233056895192
+ok   co-op: iou AZ bill as route 1: said 152.2014878154101, figure 152.20148781541008
+ok   co-op: iou CA cents as route 1: said 339.1077835569628, figure 339.10778355696283
+ok   co-op: iou CA bill as route 1: said 158.25433233666303, figure 158.25433233666303
+ok   co-op: iou CO cents as route 1: said 160.6548054292967, figure 160.65480542929672
+ok   co-op: iou CO bill as route 1: said 93.03279834817299, figure 93.03279834817297
+ok   co-op: iou DE cents as route 1: said 181.60874899507735, figure 181.60874899507735
+ok   co-op: iou DE bill as route 1: said 161.71732551869428, figure 161.71732551869428
+ok   co-op: iou FL cents as route 1: said 156.89569592321251, figure 156.89569592321251
+ok   co-op: iou FL bill as route 1: said 170.6931688820383, figure 170.69316888203826
+ok   co-op: iou GA cents as route 1: said 162.7940722601337, figure 162.79407226013367
+ok   co-op: iou GA bill as route 1: said 161.13446004892594, figure 161.13446004892592
+ok   co-op: iou HI cents as route 1: said 417.20716628045915, figure 417.20716628045915
+ok   co-op: iou HI bill as route 1: said 196.0666000076546, figure 196.06660000765459
+ok   co-op: iou IA cents as route 1: said 136.3621948059405, figure 136.3621948059405
+ok   co-op: iou IA bill as route 1: said 108.12999307362902, figure 108.12999307362902
+ok   co-op: iou ID cents as route 1: said 119.65595710362265, figure 119.65595710362265
+ok   co-op: iou ID bill as route 1: said 107.48526697564843, figure 107.48526697564843
+ok   co-op: iou IL cents as route 1: said 173.21387940940198, figure 173.21387940940198
+ok   co-op: iou IL bill as route 1: said 113.27765231977618, figure 113.27765231977618
+ok   co-op: iou IN cents as route 1: said 166.15067536175715, figure 166.15067536175715
+ok   co-op: iou IN bill as route 1: said 147.6313663485345, figure 147.63136634853447
+ok   co-op: iou KS cents as route 1: said 141.31345883065808, figure 141.31345883065808
+ok   co-op: iou KS bill as route 1: said 125.7184244518382, figure 125.7184244518382
+ok   co-op: iou KY cents as route 1: said 128.25931763445956, figure 128.25931763445956
+ok   co-op: iou KY bill as route 1: said 136.3346353055713, figure 136.33463530557128
+ok   co-op: iou LA cents as route 1: said 126.60054990282035, figure 126.60054990282035
+ok   co-op: iou LA bill as route 1: said 152.6595607026505, figure 152.65956070265048
+ok   co-op: iou MD cents as route 1: said 199.99682368289993, figure 199.99682368289993
+ok   co-op: iou MD bill as route 1: said 180.8548325717571, figure 180.85483257175707
+ok   co-op: iou ME cents as route 1: said 279.1143684708363, figure 279.1143684708363
+ok   co-op: iou ME bill as route 1: said 147.7599182273018, figure 147.7599182273018
+ok   co-op: iou MI cents as route 1: said 203.414846965942, figure 203.414846965942
+ok   co-op: iou MI bill as route 1: said 129.49066985400037, figure 129.49066985400037
+ok   co-op: iou MN cents as route 1: said 166.6302174904286, figure 166.6302174904286
+ok   co-op: iou MN bill as route 1: said 105.04061193245758, figure 105.04061193245758
+ok   co-op: iou MO cents as route 1: said 132.37148357526843, figure 132.37148357526843
+ok   co-op: iou MO bill as route 1: said 131.66927492154284, figure 131.6692749215428
+ok   co-op: iou MS cents as route 1: said 143.74108870524213, figure 143.74108870524213
+ok   co-op: iou MS bill as route 1: said 170.9646292573477, figure 170.96462925734767
+ok   co-op: iou MT cents as route 1: said 142.96746746663703, figure 142.96746746663703
+ok   co-op: iou MT bill as route 1: said 101.60190740321485, figure 101.60190740321485
+ok   co-op: iou NC cents as route 1: said 141.1307836587205, figure 141.1307836587205
+ok   co-op: iou NC bill as route 1: said 144.7039986613034, figure 144.7039986613034
+ok   co-op: iou ND cents as route 1: said 119.50152311349126, figure 119.50152311349125
+ok   co-op: iou ND bill as route 1: said 102.72107212830765, figure 102.72107212830765
+ok   co-op: iou NH cents as route 1: said 238.49577435116584, figure 238.49577435116584
+ok   co-op: iou NH bill as route 1: said 149.08003096273552, figure 149.08003096273552
+ok   co-op: iou NM cents as route 1: said 146.32645735402454, figure 146.32645735402454
+ok   co-op: iou NM bill as route 1: said 93.5000898795614, figure 93.50008987956139
+ok   co-op: iou NV cents as route 1: said 132.035042014448, figure 132.035042014448
+ok   co-op: iou NV bill as route 1: said 108.48434698553518, figure 108.48434698553518
+ok   co-op: iou OH cents as route 1: said 174.04634725510817, figure 174.04634725510817
+ok   co-op: iou OH bill as route 1: said 153.1723355272554, figure 153.1723355272554
+ok   co-op: iou OK cents as route 1: said 132.08638222470552, figure 132.08638222470552
+ok   co-op: iou OK bill as route 1: said 136.785247506912, figure 136.785247506912
+ok   co-op: iou OR cents as route 1: said 171.53982516998997, figure 171.53982516998997
+ok   co-op: iou OR bill as route 1: said 138.0846156105288, figure 138.08461561052877
+ok   co-op: iou PA cents as route 1: said 189.0978048129332, figure 189.09780481293316
+ok   co-op: iou PA bill as route 1: said 153.9954022863329, figure 153.9954022863329
+ok   co-op: iou SC cents as route 1: said 149.5893348317868, figure 149.5893348317868
+ok   co-op: iou SC bill as route 1: said 158.16193724054773, figure 158.16193724054773
+ok   co-op: iou SD cents as route 1: said 134.8903475903793, figure 134.8903475903793
+ok   co-op: iou SD bill as route 1: said 109.02151851693037, figure 109.02151851693037
+ok   co-op: iou TN cents as route 1: said 122.81046929526028, figure 122.81046929526028
+ok   co-op: iou TN bill as route 1: said 158.4540143741112, figure 158.4540143741112
+ok   co-op: iou TX cents as route 1: said 136.98954476078896, figure 136.98954476078896
+ok   co-op: iou TX bill as route 1: said 139.45195111793984, figure 139.45195111793984
+ok   co-op: iou UT cents as route 1: said 135.24319340362345, figure 135.24319340362345
+ok   co-op: iou UT bill as route 1: said 100.83504723417853, figure 100.83504723417852
+ok   co-op: iou VA cents as route 1: said 155.2625248590763, figure 155.2625248590763
+ok   co-op: iou VA bill as route 1: said 162.55208978257872, figure 162.55208978257872
+ok   co-op: iou VT cents as route 1: said 232.8872682616011, figure 232.8872682616011
+ok   co-op: iou VT bill as route 1: said 139.90106574977935, figure 139.90106574977932
+ok   co-op: iou WA cents as route 1: said 162.42889548603375, figure 162.42889548603375
+ok   co-op: iou WA bill as route 1: said 145.4524336371189, figure 145.45243363711887
+ok   co-op: iou WI cents as route 1: said 189.41159912758022, figure 189.41159912758022
+ok   co-op: iou WI bill as route 1: said 121.9383359477332, figure 121.93833594773318
+ok   co-op: iou WY cents as route 1: said 151.9113817933121, figure 151.9113817933121
+ok   co-op: iou WY bill as route 1: said 102.90162538413121, figure 102.90162538413121
+ok   co-op: 14.1 and 17.8 cents: said (14.1, 17.8), figure (14.1, 17.8)
+ok   co-op: 13.5 and 9.8 MWh: said (13.5, 9.8), figure (13.5, 9.8)
+ok   co-op: $159 and $146: said (159, 146), figure (159, 146)
+ok   co-op: bigger bill in 30: said 30, figure 30
+ok   co-op: 30: said 30, figure 30
+ok   co-op: cheaper kWh in 29: said 29, figure 29
+ok   co-op: both in 17: said 'CO,HI,IA,ID,IL,IN,LA,MD,MN,MT,ND,OH,TX,UT,VA,WI,WY', figure 'CO,HI,IA,ID,IL,IN,LA,MD,MN,MT,ND,OH,TX,UT,VA,WI,WY'
+note co-op: IN co-op 15.0 cents, 13.9 MWh, $173; investor-owned 16.6 cents, 10.7 MWh, $148
+note co-op: MN co-op 15.2 cents, 11.2 MWh, $142; investor-owned 16.7 cents, 7.6 MWh, $105
+note co-op: OH co-op 16.7 cents, 13.9 MWh, $193; investor-owned 17.4 cents, 10.6 MWh, $153
+note co-op: TX co-op 13.2 cents, 14.6 MWh, $160; investor-owned 13.7 cents, 12.2 MWh, $139
+note co-op map: co-op bill bigger by most in IL +$65, smaller by most in ME -$47
+note co-op map: three measures proposed: (1) the co-op home's monthly bill minus the investor-owned utility home's, dollars; (2) the same for the price of a kWh, cents; (3) the co-op home's use over the other's. Drawn: (1) and (2); (3) is the reason, said in the bars
