@@ -868,3 +868,77 @@ The questions are in `questions_n.md`, committed before any table was opened for
 **Dead in Part N.**
 - **Failed the panel:** q240 (the month solar farms switch on), q235 (electricity sold for each American) and q238 (CO2 for each American, which also carried a fault): at most two readers stopped in any draw, none would pass any on.
 - **Not sent to the panel:** q223 (no efficiency held), q229 (a near tie) and the others for the reasons in the table; q239 refused.
+
+## Part O: the 20 answers (q241 to q260)
+
+The questions are in `questions_o.md`, committed before any table was opened for them. Route 1 is `answers/build_o.py` (its body `runs/c920/body_o.py`). Route 2 is `count_csv_o.py`, which recounted 118 figures with the csv module before the round and 180 after the films' additions (each state's household price 2001 to 2025 for q245, Hawaii each year from 2014 for q251); 0 differ. A plant's kind on a tie of capacity (a solar farm with a battery of the same MW) was first decided differently by the two routes; the rule, the kind that is not storage, is now stated in both.
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y13) |
+|---|---|---|---|---|---|---|---|---|---|
+| q241 | refused: no table holds weekly gasoline sold (Christmas week) | | | | | | | no: refused | |
+| q242 | homes burned 974 billion cubic feet of gas in January 2026, 111 in July, 8.8 times; January 21% of 2025's home gas | y | y | part | y | y | y | yes | T10: dead (one outsider stop, draw 1); it set 2026 months against 2025's share of the year (true) |
+| q243 | the heating fuel by state is not held; homes with a gas account, 2024: US 51%, Utah 87%, Maine and Hawaii 6% | part | part | part | y | y | part | no: an account is not heat; a post would be read as heating | |
+| q244 | a home used 8.29 MWh, January to September 2026, +1.6% on 2025, while its price rose 6.1%; cooling degree days +12% | y | y | y | y | part | part | no: the weather moved more than the price; no clean answer to "did people use less" | |
+| q245 | the US household price fell in only 3 of 24 years, 2002 to 2025 (2002, 2016, 2018, the last by 0.1%), and rose 7 years running to 17.2 cents; January to September 2026 18.2 against 17.1 | y | y | y | y | y | y | yes | T7: **R4 3 of 3**, every investor and outsider stopped, four pass-ons; not adjusted for inflation (every professional, true: no index held) |
+| q246 | of 176 utilities selling to 100,000 homes or more in 2025: SDG&E 45.8 cents, Hawaiian Electric 40.5, PG&E 37.5; Magic Valley Electric Coop 10.5; within California 45.8 against 18.7 | y | y | y | y | y | part | yes | T11: for the trade (every investor, three pass-ons); no outsider stopped |
+| q247 | the US spent $1.51 trillion on energy in 2024, $4,440 for each American, against $2,443 in 2001, in dollars of each year; most $5,148 in 2022 | y | part | part | y | y | n | no: without an index the rise since 2001 is mostly inflation | |
+| q248 | gasoline used, January to July 2026, 8.77 million barrels a day, 5.9% below 2019 (9.31); 2020 7.91 | y | y | y | y | y | part | yes | T12: dead (one engineer stop) |
+| q249 | energy spent for each resident, 2024: Alaska $11,308, Wyoming $9,429, North Dakota $8,638; Florida $3,488; US $4,440 | y | part | part | y | y | n | no: industry and transport, not what a household pays | |
+| q250 | Puerto Rico's homes paid 23.9 cents a kWh in 2025, 1.4 times the US; oil 31%, gas 47%, coal 19% of its power, January to September 2026 | y | part | y | part | y | n | no: kept for Samuel; a reason to say it now is missing | |
+| q251 | Hawaii: oil 63.5% of its electricity, January to September 2026 (rooftops counted), against 62.4% in 2016; coal 13.9% then, none since 2023; the sun 8% to 25%; oil's MWh +6.5% | y | y | y | part | y | part | yes | T4: **all six professionals stopped**, three pass-ons, one outsider; mixed bases (true), mended |
+| q252 | nuclear's share of the power made in each state, January to September 2026: New Hampshire 52%, South Carolina 51%, Illinois 49%; US 17% | y | part | y | n | y | n | no: told before in other words | |
+| q253 | utility-scale solar made more power than coal in 20 of the 50 states and DC, January to September 2026 (16 in 2025); 24 with rooftops | y | part | y | n | y | part | no: q254's story from the other side | |
+| q254 | 11 states and DC made no power from coal, January to September 2026, against 2 states and DC in 2010; coal 15% of US power against 45% | y | part | y | n | y | part | yes | T8: dead (one engineer stop); in-state generation is not use (true) |
+| q255 | Texas made the most coal power, 50.2 million MWh, January to September 2026, 56% less than in 2010; then West Virginia and Indiana; US coal power -63% | y | part | y | part | y | n | no: Part G and K told coal's fall | |
+| q256 | Grand Coulee holds the most capacity (6,809 MW); Vogtle made the most power in 2024 (33.9 million MWh, about 3.3 million homes' use) | y | y | y | n | y | n | yes | T6: dead (one engineer stop) |
+| q257 | the largest grid battery running in October 2026: Menifee Power Bank, California, 680 MW and 2,720 MWh, 1.2% of 56.2 GW | y | part | y | n | y | n | no: a single record, and a battery out of service is not counted | |
+| q258 | 7,598 of the 14,340 plants running (53%) are solar farms, holding 14% of capacity; gas 1,907 plants, 41% | y | y | y | n | y | n | yes | T1: dead (one investor stop; the count "meaningless", every professional) |
+| q259 | Texas switched on 13.2 GW, January to October 2026, 28% of the US's 47.0 GW, most of it batteries (5.7 GW) and solar (4.3); Arizona 5.6, New Mexico 4.5; California fourth | y | part | y | n | y | part | no: told in Part F and K (Texas batteries) | |
+| q260 | 271 GW of the 1,395 GW running began in 2021 or later (19.4%), a little less than the 274 GW 50 years old or more (19.6%); solar 47% of the new, batteries 20% | y | part | y | n | y | part | yes | T3: for the trade (every professional stopped, four pass-ons); nameplate against firm (true); the outsider could not say what it means |
+
+## The findings kept from Part O: two, filmed, and two for the trade
+
+**O1. The years the household price of electricity went down (q245, mended).**
+- **Finding:** The price of electricity on American homes' bills has gone down from one year to the next only three times since 2001: in 2002, 2016 and 2018, the last time by 0.1%. It has risen every year since, to 17.2 cents a kilowatt-hour in 2025. From January to September 2026 homes paid 18.2 cents, against 17.1 in the same months of 2025. These are the prices on the bill, not adjusted for inflation.
+- **The one number:** three years down in twenty-four.
+- **Why now:** the year's last bills, and the new year's rate cases.
+- **Source line:** "Source: EIA, monthly retail sales of electricity (Form EIA-861M), residential sector, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Each year's price: the year's spending over its sales. The price on the bill, not adjusted for inflation."
+- **Be careful about:**
+  - Not adjusted for inflation: the warehouse holds no price index, so nothing can be said about the real price. Every professional said so; the line says it in words, not in brackets.
+  - January to September 2026 is set against the same months of 2025, never against a whole year.
+  - "Since 2001": EIA SEDS's series from 1990 also fell in 1996, 1998 and 1999.
+  - The US average hides its states: every state's price fell in at least 2 years; four (California, Hawaii, North Carolina, Nevada) fell in 2025. The map gives each.
+- **Readers:** round Y13, T7, R4 3 of 3, every investor and every outsider stopped, four pass-ons ("to coworkers in the break room who complain about their electric bills", O d2).
+- **Stills and films:**
+  - `pfall_run`: the US price each year 2001 to 2025, the falls named; it ends on January to September 2026 against 2025.
+  - `pfall_map`: years in a row each state's price went up, to 2025 (Michigan 10, the US 7); the four that went down in 2025 in blue; Alaska grey (a month not reported).
+  - `pfall_count_map` (stills only): years from 2002 to 2025 each state's price went down (2 to 10; Florida and Maine 10; the US 3).
+- **The map.** Measures proposed:
+  1. years in a row the price went up, to 2025;
+  2. the number of years since 2001 it went down;
+  3. the rise from each state's last fall to 2025, in percent.
+
+  Measures 1 and 2 are drawn: side by side they show that the states' prices fall far more often than the US average does, at different times. Measure 3 depends on a start year that differs by state, and is not drawn.
+
+**O2. Hawaii's electricity: oil took coal's place (q251, mended on one base).**
+- **Finding:** Hawaii's coal power ended in 2022, and oil took its place. Counting rooftop panels, oil made 63.5% of Hawaii's electricity from January to September 2026, against 62.4% in the same months of 2016; coal made 13.9% then, and none now. The sun grew from 8% to 25%. The power made from oil rose 6.5%.
+- **The one number:** 63.5% from oil, more than ten years ago.
+- **Why now:** holiday travel to the islands, and the year's turn.
+- **Source line:** "Source: EIA, net generation by state and source (Form EIA-923) with EIA's estimate of small-scale solar, Hawaii, January to September of each year, via ERW (eia_state_generation_monthly). Shares of all the electricity made, rooftop panels counted. Sun: solar farms and rooftops."
+- **Be careful about:**
+  - One base only: the round's post mixed the plants' share (76%) with a share counting rooftops (25%); seven readers caught it.
+  - The tables give the timing, not the cause: coal's last year with power is 2022, and oil's share jumped in 2023 (67.0% with rooftops, 77.5% of the plants' power).
+  - January to September, so the years compare alike.
+- **Readers:** round Y13, T4, all six professionals stopped, three pass-ons, all engineers ("to colleagues arguing about coal retirements with no firm replacement", E d2); one outsider stopped.
+- **Stills and films:**
+  - `hioil_run`: oil, the sun and coal, each year 2014 to 2026, rooftops counted; "no coal from 2023".
+  - `hioil_bars`: coal, the sun and oil, 2016 against 2026.
+- **The map.** None: the finding is one state.
+
+**O3 (for the trade). The capacity switched on since 2021 against the capacity 50 years old (q260).** 271 GW of the 1,395 GW running in October 2026 began in 2021 or later, a little less than the 274 GW 50 years old or more; solar 47% of the new, batteries 20%, wind 18%. All six professionals stopped, four pass-ons. **Be careful about:** nameplate, not firm or accredited capacity, and not energy delivered (every professional); the outsider could not say what it means.
+
+**O4 (for the trade). The dearest and cheapest utilities (q246).** Of the 176 utilities selling bundled power to at least 100,000 homes in a state in 2025: San Diego Gas & Electric 45.8 cents a kWh, Hawaiian Electric 40.5, PG&E 37.5; the cheapest Magic Valley Electric Coop (Texas) 10.5; within California 45.8 against the Imperial Irrigation District's 18.7 (Sacramento's municipal utility 18.9). Every investor stopped, three pass-ons. **Be careful about:** "large" means at least 100,000 homes in a state, said in the line; an average over every rate class is not a tariff; retail power marketers are left out.
+
+**Dead in Part O.**
+- **Failed the panel:** q258 (solar farms by count), q256 (the largest plant), q254 (no coal), q242 (January's gas) and q248 (gasoline against 2019): at most two readers stopped in any draw, none would pass any on.
+- **Not sent to the panel:** q243 (an account is not heat), q244 (the weather moved more than the price), q247 and q249 (no price index; industry counted), and the others for the reasons in the table; q241 refused.
