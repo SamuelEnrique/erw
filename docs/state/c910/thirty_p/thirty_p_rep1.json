@@ -1,0 +1,12 @@
+{
+ "rb03": "Which rose faster from 2022 to 2025 in percent, the average residential electricity price in Florida or in Georgia?",
+ "rb04": "Running around the clock at ERCOT's Houston hub over the first half of 2025, what did a 60 MW load pay at real-time prices, and how many tons of CO2 came with it?",
+ "rc03": "What was US data center construction spending in the latest month held, against the same month two years before?",
+ "rd01": "Which month of 2024 saw the Southwest Power Pool's largest wind and solar curtailment, in MWh?",
+ "rd03": "How many GW of solar requests sat active in CAISO's interconnection queue at the end of 2025, against storage requests?",
+ "rd04": "How far apart were ERCOT's Houston and West load zones in average real-time price over 2025?",
+ "re01": "In 2025, what share of the 15-minute real-time intervals at ERCOT's West hub settled below zero?",
+ "re03": "In which month of 2025 was the implied heat rate at ERCOT's North hub highest, using Henry Hub gas?",
+ "re04": "On how many trading days of 2025 did the Henry Hub spot price close above $4 per MMBtu?",
+ "rf01": "A 120 MW load in SPP drawing only from 6 p.m. to midnight Central through 2025: what did it pay for day-ahead energy?"
+}

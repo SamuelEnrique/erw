@@ -1,0 +1,5 @@
+[{"key": "qe01", "question": "In 2025, in how many hours did the day-ahead price at ERCOT's Houston hub exceed the West hub's by more than $20/MWh?"},
+ {"key": "rt", "question": "In July 2025, in how many real-time intervals was the price at ERCOT's North hub more than $10 above the South hub's?"},
+ {"key": "below", "question": "In 2025, in how many hours was the day-ahead price at ERCOT's West hub more than $20 below the Houston hub's?"},
+ {"key": "base", "question": "What was the mean day-ahead and real-time price at ERCOT's Houston hub over 2025?"},
+ {"key": "sides", "question": "How much cheaper was day-ahead power at the West hub than at the Houston hub in 2025?"}]

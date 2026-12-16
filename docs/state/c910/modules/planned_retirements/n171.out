@@ -1,0 +1,5 @@
+batch 1 (25 files): exit=0 | 341 passed, 34 skipped, 12 subtests passed in 37.00s
+batch 2 (25 files): exit=0 | 454 passed, 10 skipped in 50.29s
+batch 3 (25 files): exit=0 | 303 passed in 75.76s (0:01:15)
+batch 4 (3 files): exit=0 | 41 passed, 1 skipped in 2.39s
+worst exit=0

@@ -1,0 +1,53 @@
+ok   bizprice: 51 held (50 states and DC): said 51, figure 51
+ok   bizprice: nine months a year: said 1, figure 1
+ok   bizprice: nine: said 9, figure 9
+ok   bizprice: NE business growth as route 1: said 90.65627939392091, figure 90.65627939392095
+ok   bizprice: NE price rise as route 1: said 20.517294467823067, figure 20.517294467823067
+ok   bizprice: VA business growth as route 1: said 53.75107110186337, figure 53.751071101863346
+ok   bizprice: VA price rise as route 1: said 42.1110906071231, figure 42.11109060712308
+ok   bizprice: DC business growth as route 1: said 2.333420773447714, figure 2.333420773447714
+ok   bizprice: DC price rise as route 1: said 93.15468521858625, figure 93.15468521858628
+ok   bizprice: IA business growth as route 1: said 13.694807428048739, figure 13.694807428048762
+ok   bizprice: IA price rise as route 1: said 12.658118922640082, figure 12.65811892264006
+ok   bizprice: OH business growth as route 1: said 44.57677291291591, figure 44.57677291291591
+ok   bizprice: OH price rise as route 1: said 48.57192767927327, figure 48.57192767927327
+ok   bizprice: US price +34%: said 34, figure 34
+ok   bizprice: US business +18%: said 18, figure 18
+ok   bizprice: the order as route 1: said ['NE', 'WY', 'OR', 'ND', 'VA', 'OH', 'OK', 'AZ', 'GA', 'SC', 'UT', 'TX', 'IN', 'NV', 'WA', 'WV', 'IA', 'SD', 'KY', 'KS', 'ID', 'FL', 'PA', 'MO', 'NC', 'LA', 'NM', 'AL', 'MN', 'MS', 'TN', 'AR', 'VT', 'CA', 'AK', 'NH', 'CO', 'MT', 'WI', 'NY', 'NJ', 'DC', 'MA', 'ME', 'DE', 'RI', 'MI', 'MD', 'CT', 'HI', 'IL'], figure ['NE', 'WY', 'OR', 'ND', 'VA', 'OH', 'OK', 'AZ', 'GA', 'SC', 'UT', 'TX', 'IN', 'NV', 'WA', 'WV', 'IA', 'SD', 'KY', 'KS', 'ID', 'FL', 'PA', 'MO', 'NC', 'LA', 'NM', 'AL', 'MN', 'MS', 'TN', 'AR', 'VT', 'CA', 'AK', 'NH', 'CO', 'MT', 'WI', 'NY', 'NJ', 'DC', 'MA', 'ME', 'DE', 'RI', 'MI', 'MD', 'CT', 'HI', 'IL']
+ok   bizprice: top ten as route 1: said 28.982837376260143, figure 28.982837376260136
+ok   bizprice: the 31 as route 1: said 29.753717353789064, figure 29.753717353789067
+ok   bizprice: bottom ten as route 1: said 49.368558008375814, figure 49.368558008375814
+ok   bizprice: +29%: said 29, figure 29
+ok   bizprice: +30%: said 30, figure 30
+ok   bizprice: +49%: said 49, figure 49
+ok   bizprice: 31 in between: said 31, figure 31
+ok   bizprice: DC among the ten slowest: said True, figure True
+ok   bizprice: top ten 2021 price as route 1: said 118.01222222222222, figure 118.01222222222222
+ok   bizprice: bottom ten 2021 price as route 1: said 185.39777777777778, figure 185.39777777777778
+ok   bizprice: 11.8 cents: said 11.8, figure 11.8
+ok   bizprice: 18.5 cents: said 18.5, figure 18.5
+ok   bizprice: VA business +54%: said 54, figure 54
+ok   bizprice: VA price +42%: said 42, figure 42
+ok   bizprice map: lowest: said 'IA', figure 'IA'
+ok   bizprice map: highest: said 'DC', figure 'DC'
+ok   bizprice map: IA +13%: said 13, figure 13
+ok   bizprice map: DC +93%: said 93, figure 93
+ok   homegas: January to July: said ['01', '02', '03', '04', '05', '06', '07'], figure ['01', '02', '03', '04', '05', '06', '07']
+ok   homegas: volumes for the same months: said ['01', '02', '03', '04', '05', '06', '07'], figure ['01', '02', '03', '04', '05', '06', '07']
+ok   homegas: homes weighted as route 1: said 16.27383801981419, figure 16.27383801981419
+ok   homegas: power plants weighted as route 1: said 4.656504344006357, figure 4.656504344006358
+ok   homegas: $16.27: said 16.27, figure 16.27
+ok   homegas: $4.66: said 4.66, figure 4.66
+ok   homegas: 3.5 times: said 3.5, figure 3.5
+ok   homegas: city gate as route 1: said 5.367142857142857, figure 5.367142857142857
+ok   homegas: city gate $5.37: said 5.37, figure 5.37
+ok   homegas: seven city-gate months: said 7, figure 7
+ok   homegas: city-gate months as the volumes': said ['01', '02', '03', '04', '05', '06', '07'], figure ['01', '02', '03', '04', '05', '06', '07']
+ok   homegas: city gate weighted as route 1: said 5.867089875337773, figure 5.867089875337773
+ok   homegas: city gate weighted $5.87: said 5.87, figure 5.87
+ok   homegas: January's share of homes' gas: said 34, figure 34
+ok   homegas: July's: said 4, figure 4
+ok   homegas run: homes January $13.96: said 13.96, figure 13.96
+ok   homegas run: homes July $26.45: said 26.45, figure 26.45
+ok   homegas run: power plants January $10.50: said 10.5, figure 10.5
+ok   homegas run: power plants July $3.48: said 3.48, figure 3.48

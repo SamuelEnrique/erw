@@ -159,3 +159,92 @@ AVOID = tuple(globals().get("AVOID", ())) + (" or more", " or larger", "at least
 # chain 840 (window 2's row BW41): "rank the states" or "the states ranked" asks for the ranking too
 MATCH = [MATCH[0], tuple(MATCH[1]) + ("rank the states", "states ranked", "ranking of states", "the states by ", "each state", "every state", "state by state")] + list(MATCH[2:])
 
+
+
+# chain 910 (session 23159, the fifteenth thirty's qc02, a growth investor's "Which five states have the most battery storage capacity operating
+# in EIA's latest monthly inventory?", given three states): the card named the three largest whatever count was asked. A count of two to ten
+# states named ("five states", "top 4 states") is now the count the card names, its numbers give and its Python file prints; with no count
+# named the card names three, as before. A count this answer cannot give (one, or more than ten, or "all") is refused by name; a ranking of
+# every state is the chart's, ten at most
+COUNT_159 = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+_K_159 = re.compile(r" (?:top |which |what |the )?(\d+|" + "|".join(COUNT_159) + r") (?:leading |largest |biggest |top )?states ")
+_MORE_159 = re.compile(r" (one|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|dozen|all|every) "
+                       r"(?:the |of the |fifty )?states ")
+_compute_159 = compute
+_numbers_159 = numbers
+_card_159 = card
+
+
+def _k_159(question):
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    more = _MORE_159.search(q)
+    if more:
+        raise NoData(f"the question asks for {more.group(1)} states; this answer names two to ten")
+    m = _K_159.search(q)
+    if not m:
+        return None
+    k = int(m.group(1)) if m.group(1).isdigit() else COUNT_159[m.group(1)]
+    if not 2 <= k <= 10:
+        raise NoData(f"the question asks for {k} states; this answer names two to ten")
+    return k
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    k = _k_159(question)
+    rows, meta = _compute_159(in_dir, question)
+    if k:
+        rows = [dict(r, top_n=k) for r in rows]
+        meta["k"] = k
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_159(rows)
+    k = int(rows[0].get("top_n") or 0) if rows else 0
+    if k:
+        rk = ranked(rows)
+        for i, (st, (mw, _)) in enumerate(rk[:k], 1):
+            out[f"state{i}"], out[f"state{i}_mw"] = st, round(mw, 6)
+        re_ = ranked(rows, "energy_mwh")
+        for i, (st, (mwh, _)) in enumerate(re_[:k], 1):
+            out[f"mwh_state{i}"], out[f"mwh_state{i}_mwh"] = st, round(mwh, 6)
+        out["top_n"] = k
+        out["named"] = min(k, len(rk))
+        out["top_share_pct"] = round(sum(mw for _, (mw, _) in rk[:k]) / out["total_mw"] * 100, 6) if out["total_mw"] else None
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_159(rows, meta, n)
+    k = meta.get("k")
+    if not k:
+        return out
+    rk = ranked(rows)
+    top = "; ".join(f"{NAMES.get(st, st)} {fmt(mw, 0)} MW" for st, (mw, _) in rk[:k])
+    share = fmt(n["top_share_pct"], 0) if n.get("top_share_pct") is not None else "0"
+    few = f" (only {n['named']} states hold any)" if n["named"] < k else ""
+    if meta.get("by_mwh"):
+        top_e = "; ".join(f"{NAMES.get(n[f'mwh_state{i}'], n[f'mwh_state{i}'])} {fmt(n[f'mwh_state{i}_mwh'], 0)} MWh"
+                          for i in range(1, k + 1) if f"mwh_state{i}" in n)
+        out["subtitle"] = (f"Of the {fmt(n['total_mwh'], 0)} MWh of battery energy capacity "
+                           + (f"that began operating in {meta['added']} and still operates in {meta['label']}" if meta["added"] else f"operating in {meta['label']}")
+                           + f", the {k} states with the most are {top_e}{few}")
+    elif meta["added"]:
+        out["subtitle"] = (f"Of the {fmt(n['total_mw'], 0)} MW of batteries that began operating in {meta['added']} and still operate in {meta['label']}, "
+                           f"the {k} states with the most are {top}{few}, {share}% of the whole between them")
+    else:
+        out["subtitle"] = (f"Of the {fmt(n['total_mw'], 0)} MW of batteries operating in {meta['label']}, the {k} states with the most are {top}{few}, "
+                           f"{share}% of the whole between them")
+    return out
+
+
+PY = PY + '''if "top_n" in d.columns:      # session 23159: the count of states asked
+    k = int(d["top_n"].iloc[0])
+    print("top_n=%d" % k)
+    print("named=%d" % min(k, len(g)))
+    for i in range(3, min(k, len(g))):
+        print("state%d_mw=%.3f" % (i + 1, g["nameplate_mw"].iloc[i]))
+    for i in range(3, min(k, len(e))):
+        print("mwh_state%d_mwh=%.3f" % (i + 1, e["energy_mwh"].iloc[i]))
+    print("top_share_pct=%.6f" % (g["nameplate_mw"].iloc[:k].sum() / d["nameplate_mw"].sum() * 100))
+'''

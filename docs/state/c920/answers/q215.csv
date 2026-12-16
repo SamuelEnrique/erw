@@ -1,0 +1,241 @@
+# Chain 920, q215: At the evening peak, how much of the lower 48's power came from batteries at their best hour of 2026?
+# Built by docs/state/c920/answers/build_m.py, 2026-12-15T23:17:35Z
+# Careful: EIA-930 hourly net generation by source, its 13 regions of the lower 48, MW: the hour of each year (2025, and 2026 to the newest hour held) when storage's net output summed over the 13 regions was highest, taking only hours when all 13 regions are held; storage's share of that hour's net generation from all sources. Storage is almost all batteries; it is reported from July 2024. Power bought from Canada and Mexico is not net generation.
+# eia930_region_fuel_hourly: Retrieved: 20261215T180856Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)
+# eia930_region_fuel_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_region_fuel_hourly: File holds 6796515 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Merged by this run: 842312 rows written (3080 new), 5954203 kept from earlier runs; the header's file lines name only this run's files, earlier runs' logs the rest.
+table,entity,variable,ts_utc,value,role,label
+eia930_region_fuel_hourly,eia930:CAL,net_generation_storage_mw,2025-08-21T01:00:00Z,80.0,s2025,CAL
+eia930_region_fuel_hourly,eia930:CAR,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,s2025,CAR
+eia930_region_fuel_hourly,eia930:CENT,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,s2025,CENT
+eia930_region_fuel_hourly,eia930:FLA,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,s2025,FLA
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,s2025,MIDA
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_storage_mw,2025-08-21T01:00:00Z,297.0,s2025,MIDW
+eia930_region_fuel_hourly,eia930:NE,net_generation_storage_mw,2025-08-21T01:00:00Z,3.0,s2025,NE
+eia930_region_fuel_hourly,eia930:NW,net_generation_storage_mw,2025-08-21T01:00:00Z,801.0,s2025,NW
+eia930_region_fuel_hourly,eia930:NY,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,s2025,NY
+eia930_region_fuel_hourly,eia930:SE,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,s2025,SE
+eia930_region_fuel_hourly,eia930:SW,net_generation_storage_mw,2025-08-21T01:00:00Z,2274.0,s2025,SW
+eia930_region_fuel_hourly,eia930:TEN,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,s2025,TEN
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw,2025-08-21T01:00:00Z,6195.0,s2025,TEX
+eia930_region_fuel_hourly,eia930:CAL,net_generation_coal_mw,2025-08-21T01:00:00Z,501.0,a2025,CAL coal
+eia930_region_fuel_hourly,eia930:CAL,net_generation_hydro_mw,2025-08-21T01:00:00Z,6411.0,a2025,CAL hydro
+eia930_region_fuel_hourly,eia930:CAL,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,21806.0,a2025,CAL natural_gas
+eia930_region_fuel_hourly,eia930:CAL,net_generation_nuclear_mw,2025-08-21T01:00:00Z,2272.0,a2025,CAL nuclear
+eia930_region_fuel_hourly,eia930:CAL,net_generation_other_mw,2025-08-21T01:00:00Z,1843.0,a2025,CAL other
+eia930_region_fuel_hourly,eia930:CAL,net_generation_solar_mw,2025-08-21T01:00:00Z,13674.0,a2025,CAL solar
+eia930_region_fuel_hourly,eia930:CAL,net_generation_storage_mw,2025-08-21T01:00:00Z,80.0,a2025,CAL storage
+eia930_region_fuel_hourly,eia930:CAL,net_generation_wind_mw,2025-08-21T01:00:00Z,2695.0,a2025,CAL wind
+eia930_region_fuel_hourly,eia930:CAR,net_generation_coal_mw,2025-08-21T01:00:00Z,9034.0,a2025,CAR coal
+eia930_region_fuel_hourly,eia930:CAR,net_generation_hydro_mw,2025-08-21T01:00:00Z,1661.0,a2025,CAR hydro
+eia930_region_fuel_hourly,eia930:CAR,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,9140.0,a2025,CAR natural_gas
+eia930_region_fuel_hourly,eia930:CAR,net_generation_nuclear_mw,2025-08-21T01:00:00Z,11636.0,a2025,CAR nuclear
+eia930_region_fuel_hourly,eia930:CAR,net_generation_other_mw,2025-08-21T01:00:00Z,1271.0,a2025,CAR other
+eia930_region_fuel_hourly,eia930:CAR,net_generation_solar_mw,2025-08-21T01:00:00Z,0.0,a2025,CAR solar
+eia930_region_fuel_hourly,eia930:CAR,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,a2025,CAR storage
+eia930_region_fuel_hourly,eia930:CAR,net_generation_wind_mw,2025-08-21T01:00:00Z,0.0,a2025,CAR wind
+eia930_region_fuel_hourly,eia930:CENT,net_generation_coal_mw,2025-08-21T01:00:00Z,18998.0,a2025,CENT coal
+eia930_region_fuel_hourly,eia930:CENT,net_generation_hydro_mw,2025-08-21T01:00:00Z,1962.0,a2025,CENT hydro
+eia930_region_fuel_hourly,eia930:CENT,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,18996.0,a2025,CENT natural_gas
+eia930_region_fuel_hourly,eia930:CENT,net_generation_nuclear_mw,2025-08-21T01:00:00Z,1949.0,a2025,CENT nuclear
+eia930_region_fuel_hourly,eia930:CENT,net_generation_other_mw,2025-08-21T01:00:00Z,123.0,a2025,CENT other
+eia930_region_fuel_hourly,eia930:CENT,net_generation_solar_mw,2025-08-21T01:00:00Z,10.0,a2025,CENT solar
+eia930_region_fuel_hourly,eia930:CENT,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,a2025,CENT storage
+eia930_region_fuel_hourly,eia930:CENT,net_generation_wind_mw,2025-08-21T01:00:00Z,6572.0,a2025,CENT wind
+eia930_region_fuel_hourly,eia930:FLA,net_generation_coal_mw,2025-08-21T01:00:00Z,2930.0,a2025,FLA coal
+eia930_region_fuel_hourly,eia930:FLA,net_generation_hydro_mw,2025-08-21T01:00:00Z,35.0,a2025,FLA hydro
+eia930_region_fuel_hourly,eia930:FLA,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,35082.0,a2025,FLA natural_gas
+eia930_region_fuel_hourly,eia930:FLA,net_generation_nuclear_mw,2025-08-21T01:00:00Z,3799.0,a2025,FLA nuclear
+eia930_region_fuel_hourly,eia930:FLA,net_generation_other_mw,2025-08-21T01:00:00Z,604.0,a2025,FLA other
+eia930_region_fuel_hourly,eia930:FLA,net_generation_solar_mw,2025-08-21T01:00:00Z,14.0,a2025,FLA solar
+eia930_region_fuel_hourly,eia930:FLA,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,a2025,FLA storage
+eia930_region_fuel_hourly,eia930:FLA,net_generation_wind_mw,2025-08-21T01:00:00Z,0.0,a2025,FLA wind
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_coal_mw,2025-08-21T01:00:00Z,22319.0,a2025,MIDA coal
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_hydro_mw,2025-08-21T01:00:00Z,2386.0,a2025,MIDA hydro
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,50776.0,a2025,MIDA natural_gas
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_nuclear_mw,2025-08-21T01:00:00Z,32452.0,a2025,MIDA nuclear
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_other_mw,2025-08-21T01:00:00Z,3033.0,a2025,MIDA other
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_solar_mw,2025-08-21T01:00:00Z,8.0,a2025,MIDA solar
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,a2025,MIDA storage
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_wind_mw,2025-08-21T01:00:00Z,2468.0,a2025,MIDA wind
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_coal_mw,2025-08-21T01:00:00Z,36900.0,a2025,MIDW coal
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_hydro_mw,2025-08-21T01:00:00Z,1581.0,a2025,MIDW hydro
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,43850.0,a2025,MIDW natural_gas
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_nuclear_mw,2025-08-21T01:00:00Z,11494.0,a2025,MIDW nuclear
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_other_mw,2025-08-21T01:00:00Z,443.0,a2025,MIDW other
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_solar_mw,2025-08-21T01:00:00Z,6.0,a2025,MIDW solar
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_storage_mw,2025-08-21T01:00:00Z,297.0,a2025,MIDW storage
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_wind_mw,2025-08-21T01:00:00Z,4516.0,a2025,MIDW wind
+eia930_region_fuel_hourly,eia930:NE,net_generation_coal_mw,2025-08-21T01:00:00Z,5.0,a2025,NE coal
+eia930_region_fuel_hourly,eia930:NE,net_generation_hydro_mw,2025-08-21T01:00:00Z,330.0,a2025,NE hydro
+eia930_region_fuel_hourly,eia930:NE,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,9010.0,a2025,NE natural_gas
+eia930_region_fuel_hourly,eia930:NE,net_generation_nuclear_mw,2025-08-21T01:00:00Z,3279.0,a2025,NE nuclear
+eia930_region_fuel_hourly,eia930:NE,net_generation_other_mw,2025-08-21T01:00:00Z,553.0,a2025,NE other
+eia930_region_fuel_hourly,eia930:NE,net_generation_solar_mw,2025-08-21T01:00:00Z,2.0,a2025,NE solar
+eia930_region_fuel_hourly,eia930:NE,net_generation_storage_mw,2025-08-21T01:00:00Z,3.0,a2025,NE storage
+eia930_region_fuel_hourly,eia930:NE,net_generation_wind_mw,2025-08-21T01:00:00Z,331.0,a2025,NE wind
+eia930_region_fuel_hourly,eia930:NW,net_generation_coal_mw,2025-08-21T01:00:00Z,10899.0,a2025,NW coal
+eia930_region_fuel_hourly,eia930:NW,net_generation_hydro_mw,2025-08-21T01:00:00Z,15051.0,a2025,NW hydro
+eia930_region_fuel_hourly,eia930:NW,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,16455.0,a2025,NW natural_gas
+eia930_region_fuel_hourly,eia930:NW,net_generation_nuclear_mw,2025-08-21T01:00:00Z,1131.0,a2025,NW nuclear
+eia930_region_fuel_hourly,eia930:NW,net_generation_other_mw,2025-08-21T01:00:00Z,1299.0,a2025,NW other
+eia930_region_fuel_hourly,eia930:NW,net_generation_solar_mw,2025-08-21T01:00:00Z,2074.0,a2025,NW solar
+eia930_region_fuel_hourly,eia930:NW,net_generation_storage_mw,2025-08-21T01:00:00Z,801.0,a2025,NW storage
+eia930_region_fuel_hourly,eia930:NW,net_generation_wind_mw,2025-08-21T01:00:00Z,8782.0,a2025,NW wind
+eia930_region_fuel_hourly,eia930:NY,net_generation_coal_mw,2025-08-21T01:00:00Z,0.0,a2025,NY coal
+eia930_region_fuel_hourly,eia930:NY,net_generation_hydro_mw,2025-08-21T01:00:00Z,2706.0,a2025,NY hydro
+eia930_region_fuel_hourly,eia930:NY,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,9463.0,a2025,NY natural_gas
+eia930_region_fuel_hourly,eia930:NY,net_generation_nuclear_mw,2025-08-21T01:00:00Z,3337.0,a2025,NY nuclear
+eia930_region_fuel_hourly,eia930:NY,net_generation_other_mw,2025-08-21T01:00:00Z,201.0,a2025,NY other
+eia930_region_fuel_hourly,eia930:NY,net_generation_solar_mw,2025-08-21T01:00:00Z,0.0,a2025,NY solar
+eia930_region_fuel_hourly,eia930:NY,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,a2025,NY storage
+eia930_region_fuel_hourly,eia930:NY,net_generation_wind_mw,2025-08-21T01:00:00Z,422.0,a2025,NY wind
+eia930_region_fuel_hourly,eia930:SE,net_generation_coal_mw,2025-08-21T01:00:00Z,7042.0,a2025,SE coal
+eia930_region_fuel_hourly,eia930:SE,net_generation_hydro_mw,2025-08-21T01:00:00Z,1377.0,a2025,SE hydro
+eia930_region_fuel_hourly,eia930:SE,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,21321.0,a2025,SE natural_gas
+eia930_region_fuel_hourly,eia930:SE,net_generation_nuclear_mw,2025-08-21T01:00:00Z,8028.0,a2025,SE nuclear
+eia930_region_fuel_hourly,eia930:SE,net_generation_other_mw,2025-08-21T01:00:00Z,235.0,a2025,SE other
+eia930_region_fuel_hourly,eia930:SE,net_generation_solar_mw,2025-08-21T01:00:00Z,-3.0,a2025,SE solar
+eia930_region_fuel_hourly,eia930:SE,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,a2025,SE storage
+eia930_region_fuel_hourly,eia930:SE,net_generation_wind_mw,2025-08-21T01:00:00Z,0.0,a2025,SE wind
+eia930_region_fuel_hourly,eia930:SW,net_generation_coal_mw,2025-08-21T01:00:00Z,2746.0,a2025,SW coal
+eia930_region_fuel_hourly,eia930:SW,net_generation_hydro_mw,2025-08-21T01:00:00Z,1367.0,a2025,SW hydro
+eia930_region_fuel_hourly,eia930:SW,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,11741.0,a2025,SW natural_gas
+eia930_region_fuel_hourly,eia930:SW,net_generation_nuclear_mw,2025-08-21T01:00:00Z,3933.0,a2025,SW nuclear
+eia930_region_fuel_hourly,eia930:SW,net_generation_other_mw,2025-08-21T01:00:00Z,35.0,a2025,SW other
+eia930_region_fuel_hourly,eia930:SW,net_generation_solar_mw,2025-08-21T01:00:00Z,1436.0,a2025,SW solar
+eia930_region_fuel_hourly,eia930:SW,net_generation_storage_mw,2025-08-21T01:00:00Z,2274.0,a2025,SW storage
+eia930_region_fuel_hourly,eia930:SW,net_generation_wind_mw,2025-08-21T01:00:00Z,1137.0,a2025,SW wind
+eia930_region_fuel_hourly,eia930:TEN,net_generation_coal_mw,2025-08-21T01:00:00Z,3447.0,a2025,TEN coal
+eia930_region_fuel_hourly,eia930:TEN,net_generation_hydro_mw,2025-08-21T01:00:00Z,2954.0,a2025,TEN hydro
+eia930_region_fuel_hourly,eia930:TEN,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,7155.0,a2025,TEN natural_gas
+eia930_region_fuel_hourly,eia930:TEN,net_generation_nuclear_mw,2025-08-21T01:00:00Z,8171.0,a2025,TEN nuclear
+eia930_region_fuel_hourly,eia930:TEN,net_generation_other_mw,2025-08-21T01:00:00Z,30.0,a2025,TEN other
+eia930_region_fuel_hourly,eia930:TEN,net_generation_solar_mw,2025-08-21T01:00:00Z,-4.0,a2025,TEN solar
+eia930_region_fuel_hourly,eia930:TEN,net_generation_storage_mw,2025-08-21T01:00:00Z,0.0,a2025,TEN storage
+eia930_region_fuel_hourly,eia930:TEN,net_generation_wind_mw,2025-08-21T01:00:00Z,0.0,a2025,TEN wind
+eia930_region_fuel_hourly,eia930:TEX,net_generation_coal_mw,2025-08-21T01:00:00Z,10316.0,a2025,TEX coal
+eia930_region_fuel_hourly,eia930:TEX,net_generation_hydro_mw,2025-08-21T01:00:00Z,232.0,a2025,TEX hydro
+eia930_region_fuel_hourly,eia930:TEX,net_generation_natural_gas_mw,2025-08-21T01:00:00Z,46464.0,a2025,TEX natural_gas
+eia930_region_fuel_hourly,eia930:TEX,net_generation_nuclear_mw,2025-08-21T01:00:00Z,4963.0,a2025,TEX nuclear
+eia930_region_fuel_hourly,eia930:TEX,net_generation_other_mw,2025-08-21T01:00:00Z,109.0,a2025,TEX other
+eia930_region_fuel_hourly,eia930:TEX,net_generation_solar_mw,2025-08-21T01:00:00Z,68.0,a2025,TEX solar
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw,2025-08-21T01:00:00Z,6195.0,a2025,TEX storage
+eia930_region_fuel_hourly,eia930:TEX,net_generation_wind_mw,2025-08-21T01:00:00Z,3501.0,a2025,TEX wind
+eia930_region_fuel_hourly,eia930:CAL,net_generation_storage_mw,2026-09-13T00:00:00Z,40.0,s2026,CAL
+eia930_region_fuel_hourly,eia930:CAR,net_generation_storage_mw,2026-09-13T00:00:00Z,8.0,s2026,CAR
+eia930_region_fuel_hourly,eia930:CENT,net_generation_storage_mw,2026-09-13T00:00:00Z,76.0,s2026,CENT
+eia930_region_fuel_hourly,eia930:FLA,net_generation_storage_mw,2026-09-13T00:00:00Z,25.0,s2026,FLA
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_storage_mw,2026-09-13T00:00:00Z,0.0,s2026,MIDA
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_storage_mw,2026-09-13T00:00:00Z,343.0,s2026,MIDW
+eia930_region_fuel_hourly,eia930:NE,net_generation_storage_mw,2026-09-13T00:00:00Z,18.0,s2026,NE
+eia930_region_fuel_hourly,eia930:NW,net_generation_storage_mw,2026-09-13T00:00:00Z,1340.0,s2026,NW
+eia930_region_fuel_hourly,eia930:NY,net_generation_storage_mw,2026-09-13T00:00:00Z,0.0,s2026,NY
+eia930_region_fuel_hourly,eia930:SE,net_generation_storage_mw,2026-09-13T00:00:00Z,8.0,s2026,SE
+eia930_region_fuel_hourly,eia930:SW,net_generation_storage_mw,2026-09-13T00:00:00Z,2200.0,s2026,SW
+eia930_region_fuel_hourly,eia930:TEN,net_generation_storage_mw,2026-09-13T00:00:00Z,0.0,s2026,TEN
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw,2026-09-13T00:00:00Z,11893.0,s2026,TEX
+eia930_region_fuel_hourly,eia930:CAL,net_generation_coal_mw,2026-09-13T00:00:00Z,0.0,a2026,CAL coal
+eia930_region_fuel_hourly,eia930:CAL,net_generation_hydro_mw,2026-09-13T00:00:00Z,3526.0,a2026,CAL hydro
+eia930_region_fuel_hourly,eia930:CAL,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,11176.0,a2026,CAL natural_gas
+eia930_region_fuel_hourly,eia930:CAL,net_generation_nuclear_mw,2026-09-13T00:00:00Z,1569.0,a2026,CAL nuclear
+eia930_region_fuel_hourly,eia930:CAL,net_generation_other_mw,2026-09-13T00:00:00Z,2601.0,a2026,CAL other
+eia930_region_fuel_hourly,eia930:CAL,net_generation_solar_mw,2026-09-13T00:00:00Z,12923.0,a2026,CAL solar
+eia930_region_fuel_hourly,eia930:CAL,net_generation_storage_mw,2026-09-13T00:00:00Z,40.0,a2026,CAL storage
+eia930_region_fuel_hourly,eia930:CAL,net_generation_wind_mw,2026-09-13T00:00:00Z,4116.0,a2026,CAL wind
+eia930_region_fuel_hourly,eia930:CAR,net_generation_coal_mw,2026-09-13T00:00:00Z,7470.0,a2026,CAR coal
+eia930_region_fuel_hourly,eia930:CAR,net_generation_hydro_mw,2026-09-13T00:00:00Z,1628.0,a2026,CAR hydro
+eia930_region_fuel_hourly,eia930:CAR,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,11616.0,a2026,CAR natural_gas
+eia930_region_fuel_hourly,eia930:CAR,net_generation_nuclear_mw,2026-09-13T00:00:00Z,10561.0,a2026,CAR nuclear
+eia930_region_fuel_hourly,eia930:CAR,net_generation_other_mw,2026-09-13T00:00:00Z,1080.0,a2026,CAR other
+eia930_region_fuel_hourly,eia930:CAR,net_generation_solar_mw,2026-09-13T00:00:00Z,18.0,a2026,CAR solar
+eia930_region_fuel_hourly,eia930:CAR,net_generation_storage_mw,2026-09-13T00:00:00Z,8.0,a2026,CAR storage
+eia930_region_fuel_hourly,eia930:CAR,net_generation_wind_mw,2026-09-13T00:00:00Z,0.0,a2026,CAR wind
+eia930_region_fuel_hourly,eia930:CENT,net_generation_coal_mw,2026-09-13T00:00:00Z,10906.0,a2026,CENT coal
+eia930_region_fuel_hourly,eia930:CENT,net_generation_hydro_mw,2026-09-13T00:00:00Z,1810.0,a2026,CENT hydro
+eia930_region_fuel_hourly,eia930:CENT,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,15927.0,a2026,CENT natural_gas
+eia930_region_fuel_hourly,eia930:CENT,net_generation_nuclear_mw,2026-09-13T00:00:00Z,1855.0,a2026,CENT nuclear
+eia930_region_fuel_hourly,eia930:CENT,net_generation_other_mw,2026-09-13T00:00:00Z,235.0,a2026,CENT other
+eia930_region_fuel_hourly,eia930:CENT,net_generation_solar_mw,2026-09-13T00:00:00Z,122.0,a2026,CENT solar
+eia930_region_fuel_hourly,eia930:CENT,net_generation_storage_mw,2026-09-13T00:00:00Z,76.0,a2026,CENT storage
+eia930_region_fuel_hourly,eia930:CENT,net_generation_wind_mw,2026-09-13T00:00:00Z,13985.0,a2026,CENT wind
+eia930_region_fuel_hourly,eia930:FLA,net_generation_coal_mw,2026-09-13T00:00:00Z,3329.0,a2026,FLA coal
+eia930_region_fuel_hourly,eia930:FLA,net_generation_hydro_mw,2026-09-13T00:00:00Z,15.0,a2026,FLA hydro
+eia930_region_fuel_hourly,eia930:FLA,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,28902.0,a2026,FLA natural_gas
+eia930_region_fuel_hourly,eia930:FLA,net_generation_nuclear_mw,2026-09-13T00:00:00Z,3818.0,a2026,FLA nuclear
+eia930_region_fuel_hourly,eia930:FLA,net_generation_other_mw,2026-09-13T00:00:00Z,545.0,a2026,FLA other
+eia930_region_fuel_hourly,eia930:FLA,net_generation_solar_mw,2026-09-13T00:00:00Z,0.0,a2026,FLA solar
+eia930_region_fuel_hourly,eia930:FLA,net_generation_storage_mw,2026-09-13T00:00:00Z,25.0,a2026,FLA storage
+eia930_region_fuel_hourly,eia930:FLA,net_generation_wind_mw,2026-09-13T00:00:00Z,0.0,a2026,FLA wind
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_coal_mw,2026-09-13T00:00:00Z,16256.0,a2026,MIDA coal
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_hydro_mw,2026-09-13T00:00:00Z,5115.0,a2026,MIDA hydro
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,55794.0,a2026,MIDA natural_gas
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_nuclear_mw,2026-09-13T00:00:00Z,29907.0,a2026,MIDA nuclear
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_other_mw,2026-09-13T00:00:00Z,5697.0,a2026,MIDA other
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_solar_mw,2026-09-13T00:00:00Z,13.0,a2026,MIDA solar
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_storage_mw,2026-09-13T00:00:00Z,0.0,a2026,MIDA storage
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_wind_mw,2026-09-13T00:00:00Z,1357.0,a2026,MIDA wind
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_coal_mw,2026-09-13T00:00:00Z,28082.0,a2026,MIDW coal
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_hydro_mw,2026-09-13T00:00:00Z,2374.0,a2026,MIDW hydro
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,46975.0,a2026,MIDW natural_gas
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_nuclear_mw,2026-09-13T00:00:00Z,11408.0,a2026,MIDW nuclear
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_other_mw,2026-09-13T00:00:00Z,669.0,a2026,MIDW other
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_solar_mw,2026-09-13T00:00:00Z,78.0,a2026,MIDW solar
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_storage_mw,2026-09-13T00:00:00Z,343.0,a2026,MIDW storage
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_wind_mw,2026-09-13T00:00:00Z,3543.0,a2026,MIDW wind
+eia930_region_fuel_hourly,eia930:NE,net_generation_coal_mw,2026-09-13T00:00:00Z,0.0,a2026,NE coal
+eia930_region_fuel_hourly,eia930:NE,net_generation_hydro_mw,2026-09-13T00:00:00Z,1118.0,a2026,NE hydro
+eia930_region_fuel_hourly,eia930:NE,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,6712.0,a2026,NE natural_gas
+eia930_region_fuel_hourly,eia930:NE,net_generation_nuclear_mw,2026-09-13T00:00:00Z,3608.0,a2026,NE nuclear
+eia930_region_fuel_hourly,eia930:NE,net_generation_other_mw,2026-09-13T00:00:00Z,694.0,a2026,NE other
+eia930_region_fuel_hourly,eia930:NE,net_generation_solar_mw,2026-09-13T00:00:00Z,8.0,a2026,NE solar
+eia930_region_fuel_hourly,eia930:NE,net_generation_storage_mw,2026-09-13T00:00:00Z,18.0,a2026,NE storage
+eia930_region_fuel_hourly,eia930:NE,net_generation_wind_mw,2026-09-13T00:00:00Z,884.0,a2026,NE wind
+eia930_region_fuel_hourly,eia930:NW,net_generation_coal_mw,2026-09-13T00:00:00Z,9156.0,a2026,NW coal
+eia930_region_fuel_hourly,eia930:NW,net_generation_hydro_mw,2026-09-13T00:00:00Z,10342.0,a2026,NW hydro
+eia930_region_fuel_hourly,eia930:NW,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,14711.0,a2026,NW natural_gas
+eia930_region_fuel_hourly,eia930:NW,net_generation_nuclear_mw,2026-09-13T00:00:00Z,1138.0,a2026,NW nuclear
+eia930_region_fuel_hourly,eia930:NW,net_generation_other_mw,2026-09-13T00:00:00Z,1059.0,a2026,NW other
+eia930_region_fuel_hourly,eia930:NW,net_generation_solar_mw,2026-09-13T00:00:00Z,4439.0,a2026,NW solar
+eia930_region_fuel_hourly,eia930:NW,net_generation_storage_mw,2026-09-13T00:00:00Z,1340.0,a2026,NW storage
+eia930_region_fuel_hourly,eia930:NW,net_generation_wind_mw,2026-09-13T00:00:00Z,6301.0,a2026,NW wind
+eia930_region_fuel_hourly,eia930:NY,net_generation_coal_mw,2026-09-13T00:00:00Z,0.0,a2026,NY coal
+eia930_region_fuel_hourly,eia930:NY,net_generation_hydro_mw,2026-09-13T00:00:00Z,3357.0,a2026,NY hydro
+eia930_region_fuel_hourly,eia930:NY,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,9435.0,a2026,NY natural_gas
+eia930_region_fuel_hourly,eia930:NY,net_generation_nuclear_mw,2026-09-13T00:00:00Z,3117.0,a2026,NY nuclear
+eia930_region_fuel_hourly,eia930:NY,net_generation_other_mw,2026-09-13T00:00:00Z,203.0,a2026,NY other
+eia930_region_fuel_hourly,eia930:NY,net_generation_solar_mw,2026-09-13T00:00:00Z,0.0,a2026,NY solar
+eia930_region_fuel_hourly,eia930:NY,net_generation_storage_mw,2026-09-13T00:00:00Z,0.0,a2026,NY storage
+eia930_region_fuel_hourly,eia930:NY,net_generation_wind_mw,2026-09-13T00:00:00Z,1340.0,a2026,NY wind
+eia930_region_fuel_hourly,eia930:SE,net_generation_coal_mw,2026-09-13T00:00:00Z,8226.0,a2026,SE coal
+eia930_region_fuel_hourly,eia930:SE,net_generation_hydro_mw,2026-09-13T00:00:00Z,1312.0,a2026,SE hydro
+eia930_region_fuel_hourly,eia930:SE,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,19746.0,a2026,SE natural_gas
+eia930_region_fuel_hourly,eia930:SE,net_generation_nuclear_mw,2026-09-13T00:00:00Z,7399.0,a2026,SE nuclear
+eia930_region_fuel_hourly,eia930:SE,net_generation_other_mw,2026-09-13T00:00:00Z,319.0,a2026,SE other
+eia930_region_fuel_hourly,eia930:SE,net_generation_solar_mw,2026-09-13T00:00:00Z,2.0,a2026,SE solar
+eia930_region_fuel_hourly,eia930:SE,net_generation_storage_mw,2026-09-13T00:00:00Z,8.0,a2026,SE storage
+eia930_region_fuel_hourly,eia930:SE,net_generation_wind_mw,2026-09-13T00:00:00Z,0.0,a2026,SE wind
+eia930_region_fuel_hourly,eia930:SW,net_generation_coal_mw,2026-09-13T00:00:00Z,3336.0,a2026,SW coal
+eia930_region_fuel_hourly,eia930:SW,net_generation_hydro_mw,2026-09-13T00:00:00Z,605.0,a2026,SW hydro
+eia930_region_fuel_hourly,eia930:SW,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,10607.0,a2026,SW natural_gas
+eia930_region_fuel_hourly,eia930:SW,net_generation_nuclear_mw,2026-09-13T00:00:00Z,3894.0,a2026,SW nuclear
+eia930_region_fuel_hourly,eia930:SW,net_generation_other_mw,2026-09-13T00:00:00Z,34.0,a2026,SW other
+eia930_region_fuel_hourly,eia930:SW,net_generation_solar_mw,2026-09-13T00:00:00Z,1922.0,a2026,SW solar
+eia930_region_fuel_hourly,eia930:SW,net_generation_storage_mw,2026-09-13T00:00:00Z,2200.0,a2026,SW storage
+eia930_region_fuel_hourly,eia930:SW,net_generation_wind_mw,2026-09-13T00:00:00Z,783.0,a2026,SW wind
+eia930_region_fuel_hourly,eia930:TEN,net_generation_coal_mw,2026-09-13T00:00:00Z,4097.0,a2026,TEN coal
+eia930_region_fuel_hourly,eia930:TEN,net_generation_hydro_mw,2026-09-13T00:00:00Z,3642.0,a2026,TEN hydro
+eia930_region_fuel_hourly,eia930:TEN,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,8504.0,a2026,TEN natural_gas
+eia930_region_fuel_hourly,eia930:TEN,net_generation_nuclear_mw,2026-09-13T00:00:00Z,6886.0,a2026,TEN nuclear
+eia930_region_fuel_hourly,eia930:TEN,net_generation_other_mw,2026-09-13T00:00:00Z,29.0,a2026,TEN other
+eia930_region_fuel_hourly,eia930:TEN,net_generation_solar_mw,2026-09-13T00:00:00Z,-6.0,a2026,TEN solar
+eia930_region_fuel_hourly,eia930:TEN,net_generation_storage_mw,2026-09-13T00:00:00Z,0.0,a2026,TEN storage
+eia930_region_fuel_hourly,eia930:TEN,net_generation_wind_mw,2026-09-13T00:00:00Z,0.0,a2026,TEN wind
+eia930_region_fuel_hourly,eia930:TEX,net_generation_coal_mw,2026-09-13T00:00:00Z,9063.0,a2026,TEX coal
+eia930_region_fuel_hourly,eia930:TEX,net_generation_hydro_mw,2026-09-13T00:00:00Z,134.0,a2026,TEX hydro
+eia930_region_fuel_hourly,eia930:TEX,net_generation_natural_gas_mw,2026-09-13T00:00:00Z,36963.0,a2026,TEX natural_gas
+eia930_region_fuel_hourly,eia930:TEX,net_generation_nuclear_mw,2026-09-13T00:00:00Z,4959.0,a2026,TEX nuclear
+eia930_region_fuel_hourly,eia930:TEX,net_generation_other_mw,2026-09-13T00:00:00Z,94.0,a2026,TEX other
+eia930_region_fuel_hourly,eia930:TEX,net_generation_solar_mw,2026-09-13T00:00:00Z,1852.0,a2026,TEX solar
+eia930_region_fuel_hourly,eia930:TEX,net_generation_storage_mw,2026-09-13T00:00:00Z,11893.0,a2026,TEX storage
+eia930_region_fuel_hourly,eia930:TEX,net_generation_wind_mw,2026-09-13T00:00:00Z,18334.0,a2026,TEX wind

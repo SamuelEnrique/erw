@@ -160,3 +160,81 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23162, the fifteenth thirty's qa04, a battery operator's "Across 2025, at which hour of the day was the West hub's day-ahead
+# price lowest on average, and what was ERCOT's grid CO2 rate in tons per MWh in that hour?", given the hour without the rate). The rows come
+# through ercot_hub_price's compute, which carries ERCOT's average CO2 rate on each day-ahead hour when CO2 is asked (session 23143: EIA-930's
+# carbon_intensity_hourly for ERCOT's balancing authority, kg per MWh). The rate of an hour of the day is the plain mean over the period's days
+# of that clock hour's rate, given for the highest and the lowest hour of each market when it is held on 95 percent of those days (the
+# flat-load answer's floor); under it the count is said and no rate is given. The first sentence gives the rate of the hour it names
+_numbers_162 = numbers
+_card_162 = card
+FLOOR_162 = 0.95
+
+
+def _co2_by_hour_162(rows):
+    by = {}
+    for r in rows:
+        if r["market"] == "day-ahead":
+            by.setdefault(r["hour_central"], []).append(r.get("co2_kg_mwh"))
+    return {h: ([v for v in vs if v is not None and v == v], len(vs)) for h, vs in by.items()}
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_162(rows)
+    if not rows or "co2_kg_mwh" not in rows[0]:
+        return out
+    c = _co2_by_hour_162(rows)
+    for key in ("dam", "rtm", "gap"):
+        for end in ("high", "low"):
+            held, days = c.get(out[f"{key}_{end}_hour"], ([], 0))
+            out[f"{key}_{end}_co2_days_held"] = len(held)
+            out[f"{key}_{end}_co2_days"] = days
+            if held and len(held) >= FLOOR_162 * days:
+                out[f"{key}_{end}_co2_kg_mwh"] = round(sum(held) / len(held), 6)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_162(rows, meta, n)
+    k = meta["market"]
+    if f"{k}_high_co2_days" not in n:
+        return out
+    end = "low" if meta["low"] else "high"
+    h = n[f"{k}_{end}_hour"]
+    rate = n.get(f"{k}_{end}_co2_kg_mwh")
+    if rate is None:
+        out["subtitle"] += (f". ERCOT's CO2 rate in that hour is not given: EIA-930 holds it on {fmt(n[f'{k}_{end}_co2_days_held'], 0)} of the "
+                            f"{fmt(n[f'{k}_{end}_co2_days'], 0)} days, under the 95 percent this answer needs")
+    else:
+        out["subtitle"] += (f". In that hour ERCOT's grid emitted on average {fmt(rate / 1000, 3)} tonnes of CO2 per MWh ({fmt(rate, 1)} kg), the "
+                            f"plain mean over the {fmt(n[f'{k}_{end}_co2_days_held'], 0)} days whose rate is held, of {fmt(n[f'{k}_{end}_co2_days'], 0)}")
+    other = "high" if end == "low" else "low"
+    o = n.get(f"{k}_{other}_co2_kg_mwh")
+    out["why"] += (" ERCOT's average CO2 rate is EIA-930's for its balancing authority (carbon_intensity_hourly, intensity_demand), each day's "
+                   "rate in that clock hour, the plain mean over the days, not weighted by demand; it is the grid's average, not a marginal rate"
+                   + (f"; in the hour beginning {_hour(n[f'{k}_{other}_hour'])} it was {fmt(o, 1)} kg per MWh" if o is not None else "") + ".")
+    return out
+
+
+_compute_162 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_162(in_dir, question)
+    if rows and "co2_kg_mwh" in rows[0]:
+        from q_flat_load_dollars_tons import CI_TABLE
+        meta["tables"] = list(meta["tables"]) + [table_line(CI_TABLE, in_dir)]
+    return rows, meta
+
+
+PY = PY + '''if "co2_kg_mwh" in d.columns:      # session 23162: ERCOT's average CO2 rate in the hours of the day named
+    c = d[d["market"] == "day-ahead"].groupby("hour_central")["co2_kg_mwh"].agg(["mean", "count", "size"])
+    for key, s in (("dam", m["day-ahead"]), ("rtm", m["real-time"]), ("gap", m["day-ahead"] - m["real-time"])):
+        for end, h in (("high", s.idxmax()), ("low", s.idxmin())):
+            print("%s_%s_co2_days_held=%d" % (key, end, c.loc[h, "count"]))
+            print("%s_%s_co2_days=%d" % (key, end, c.loc[h, "size"]))
+            if c.loc[h, "count"] >= 0.95 * c.loc[h, "size"] and c.loc[h, "count"] > 0:
+                print("%s_%s_co2_kg_mwh=%.6f" % (key, end, c.loc[h, "mean"]))
+'''

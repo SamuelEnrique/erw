@@ -1,0 +1,5 @@
+[{"key": "qc02", "question": "Which five states have the most battery storage capacity operating in EIA's latest monthly inventory?"},
+ {"key": "mwh", "question": "Which four states have the most battery energy capacity in MWh operating?"},
+ {"key": "added", "question": "Which six states added the most battery storage in 2025?"},
+ {"key": "plain", "question": "Which states have the most battery storage operating?"},
+ {"key": "twenty", "question": "Which twenty states have the most battery storage operating?"}]
