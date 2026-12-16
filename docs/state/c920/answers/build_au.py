@@ -459,6 +459,32 @@ def main():
         for _, r in z.sort_values(["ts_utc", "variable"]).iterrows():
             rows.append(row(T, r.entity, r.variable, r.ts_utc, r.value, "month", mk))
     set_("q895", f, "top_2026", max(("caiso", "spp"), key=lambda mk: f[f"{mk}_mwh_2026"]))
+    # Round Y45 kept Y40 (CAISO): its share of output, its reasons, each month, and each year's January to November since 2015
+    cw = read(T, usecols=["entity", "variable", "ts_utc", "value"]); cw = cw[(cw.entity == "caiso:ISO") & cw.value.notna()].copy(); cw["ym"] = cw.ts_utc.str[:7]
+    W = cw.drop_duplicates(["variable", "ym"], keep="last").set_index(["variable", "ym"]).value
+    has = lambda k, ym: (k, ym) in W.index
+    mm = [f"{k:02d}" for k in range(1, 12)]
+    both = [m_ for m_ in mm if all(has("share_curtailed_mwh", f"{y}-{m_}") and has("share_output_mwh", f"{y}-{m_}") for y in YRS)]
+    set_("q895", f, "caiso_share_months", len(both)); set_("q895", f, "caiso_share_months_missing", ",".join(m_ for m_ in mm if m_ not in both))
+    for y in YRS:
+        c_ = float(sum(W[("share_curtailed_mwh", f"{y}-{m_}")] for m_ in both)); o_ = float(sum(W[("share_output_mwh", f"{y}-{m_}")] for m_ in both))
+        set_("q895", f, f"caiso_share_curtailed_mwh_{y}", c_); set_("q895", f, f"caiso_share_output_mwh_{y}", o_); set_("q895", f, f"caiso_share_pct_{y}", 100 * c_ / (c_ + o_))
+        lo = float(sum(W.get((f"curtailed_{fu_}_local_mwh", f"{y}-{m_}"), 0.0) for fu_ in ("solar", "wind") for m_ in mm))
+        sy = float(sum(W.get((f"curtailed_{fu_}_system_mwh", f"{y}-{m_}"), 0.0) for fu_ in ("solar", "wind") for m_ in mm))
+        set_("q895", f, f"caiso_local_mwh_{y}", lo); set_("q895", f, f"caiso_system_mwh_{y}", sy); set_("q895", f, f"caiso_local_share_pct_{y}", 100 * lo / (lo + sy))
+        for m_ in mm:
+            set_("q895", f, f"caiso_month_mwh_{y}-{m_}", float(sum(W.get((f"curtailed_{fu_}_mwh", f"{y}-{m_}"), 0.0) for fu_ in ("solar", "wind"))))
+    set_("q895", f, "caiso_output_change_pct", pc(f["caiso_share_output_mwh_2026"], f["caiso_share_output_mwh_2025"]))
+    yl = []
+    for y in range(2015, 2027):
+        ms_ = [f"{y}-{m_}" for m_ in mm]
+        if all(has("curtailed_solar_mwh", x_) and has("curtailed_wind_mwh", x_) for x_ in ms_):
+            v_ = float(sum(W[(f"curtailed_{fu_}_mwh", x_)] for fu_ in ("solar", "wind") for x_ in ms_)); set_("q895", f, f"caiso_jan_nov_mwh_{y}", v_); yl.append(str(y))
+            rows.append(row(T, "caiso:ISO", "curtailed_solar_mwh + curtailed_wind_mwh, January to November", f"{y}-01-01T00:00:00Z", v_, "year", str(y)))
+    set_("q895", f, "caiso_jan_nov_years", ",".join(yl))
+    set_("q895", f, "caiso_jan_nov_top_year", max(yl, key=lambda y: (f[f"caiso_jan_nov_mwh_{y}"], y)))
+    set_("q895", f, "caiso_jan_nov_rank_2026", sorted(yl, key=lambda y: -f[f"caiso_jan_nov_mwh_{y}"]).index("2026") + 1)
+    assert f["caiso_share_months_missing"] == "11" and f["caiso_jan_nov_rank_2026"] == 1
     A["q895"]["sentence"] = (f"In part (CAISO and SPP only): SPP turned away {f['spp_mwh_2026'] / 1e6:.1f} million MWh of wind and solar from January to November "
                              f"2026, {abs(f['spp_change_pct']):.0f}% less than in 2025, almost all of it wind; California turned away "
                              f"{f['caiso_mwh_2026'] / 1e6:.1f} million MWh, {f['caiso_change_pct']:.0f}% more than the {f['caiso_mwh_2025'] / 1e6:.1f} million of 2025.")

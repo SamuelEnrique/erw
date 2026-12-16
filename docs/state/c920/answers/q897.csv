@@ -1,5 +1,5 @@
 # Chain 920, q897: What reserve margin does ERCOT's latest report expect for summer 2027, against summer 2026?
-# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:10:40Z
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:17:46Z
 # Careful: In part: the table holds one report, ERCOT's Capacity, Demand and Reserves report of December 2025, not a later one. The reserve margin (percent) for each season's peak load hour and peak net load hour, with its capacity and load (MW).
 # ercot_cdr_reserve_margins: Retrieved: 20261023T014045Z (UTC) by warehouse/connectors/ercot_cdr.py
 # ercot_cdr_reserve_margins: Source: ercot:cdr Electric Reliability Council of Texas (ERCOT), Capacity, Demand and Reserves Report, https://www.ercot.com/gridinfo/resource

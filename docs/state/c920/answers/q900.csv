@@ -1,5 +1,5 @@
 # Chain 920, q900: What did ERCOT pay for each kind of reserve in October 2026, against every October held?
-# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:10:40Z
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:17:46Z
 # Careful: The ERW's monthly summary of ERCOT's day-ahead reserve prices: the mean clearing price of each product (USD per MW for an hour) in each October held, 2018 to 2026 (ECRS from 2023).
 # ercot_as_prices_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261020T011604Z-github (2026-10-20T01:16:04Z); that run's own header of the table follows
 # ercot_as_prices_monthly: Retrieved: 20261020T010330Z (UTC) by warehouse/derived/ercot_as_prices_rollup.py

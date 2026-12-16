@@ -1,5 +1,5 @@
 # Chain 920, q888: How much solar and wind power did California throw away in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:10:40Z
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:17:46Z
 # Careful: CAISO's curtailed wind and solar (MWh), 1 to 14 December of each year, Pacific days. The two years come from two CAISO publications: to 2025 its Production and curtailments workbook, from 2026 its Daily Renewable Report; the output figures of the two disagree (docs/methods/curtailment.md), so no share of output is given.
 # caiso_curtailment_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # caiso_curtailment_daily: Retrieved: 20261216T083219Z (UTC) by warehouse/connectors/curtailment.py

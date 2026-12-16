@@ -1,5 +1,5 @@
 # Chain 920, q885: How much power did Texas's day-ahead market clear in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:10:40Z
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:17:46Z
 # Careful: In part: the table holds energy bought in ERCOT's day-ahead market from 23 September 2026 only, so no December 2025. 1 to 12 December 2026 against every November day held (9 to 30 November), Central days; the hourly mean in MW (MWh an hour).
 # ercot_dam_cleared_energy: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # ercot_dam_cleared_energy: Retrieved: 20261212T160358Z (UTC) by warehouse/connectors/ercot_dam_cleared.py
