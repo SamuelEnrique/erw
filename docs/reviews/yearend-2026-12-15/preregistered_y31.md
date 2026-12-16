@@ -1,4 +1,4 @@
-# Round Y31, registered before any reader answers (chain 920, session 25001, 16 December 2026, about 11:40 UTC)
+# Round Y31, registered before any reader answers (chain 920, session 25001, 16 December 2026, 11:31 UTC)
 
 The batch is `batch31.md`: twelve posts. Nine come from Part AG's answers (`docs/state/c920/questions_ag.md`, `answers/q601` to `q620`).
 
