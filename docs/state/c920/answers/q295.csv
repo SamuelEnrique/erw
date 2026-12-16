@@ -1,5 +1,5 @@
 # Chain 920, q295: In which month of the year do the country's dams make the most electricity?
-# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:18:18Z
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:19:06Z
 # Careful: EIA-923, US conventional hydroelectric net generation (pumped storage not counted), MWh, each month of 2001 to 2025; a month's figure is the average of that month over the years. Months differ in length (February has 28 or 29 days), which is part of why February is low; the a-day figure is given beside.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

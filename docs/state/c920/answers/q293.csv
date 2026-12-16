@@ -1,5 +1,5 @@
 # Chain 920, q293: How much more does a gallon of regular gasoline cost on the West Coast than on the Gulf Coast?
-# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:18:18Z
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:19:06Z
 # Careful: EIA's weekly retail price of regular gasoline, all formulations, by region (PADD: East Coast 1, Midwest 2, Gulf Coast 3, Rocky Mountain 4, West Coast 5, which includes Alaska, Hawaii, Arizona and Nevada), USD a gallon, taxes included, the average of the weeks of 2025 and of 2026 to the last week held. Not adjusted for inflation. q89 and q106 asked this before; it is answered again with this year's weeks.
 # eia_regional_retail_fuel_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261208T161423Z-github (2026-12-08T16:14:23Z); that run's own header of the table follows
 # eia_regional_retail_fuel_prices: Retrieved: 20261208T152158Z (UTC) by warehouse/connectors/eia_board.py

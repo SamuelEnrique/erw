@@ -1,5 +1,5 @@
 # Chain 920, q287: Which electricity company sends bills to the most American homes?
-# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:18:18Z
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:19:06Z
 # Careful: EIA-861, 2025: each utility's residential customers summed over the states it serves, bundled service and delivery-only service (a home that buys its power from a retail supplier still pays its utility for the wires); retail power marketers are not counted as utilities here (Texas's retail electric providers among them). Against the US average of the year's monthly residential accounts (EIA-861M). A holding company with several utilities (for example a parent with utilities in several states under different names) counts each utility apart.
 # eia861_utility_sales: Retrieved: 20261023T002436Z (UTC) by warehouse/connectors/eia861_sales.py
 # eia861_utility_sales: Source: eia:eia861 U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Sales_Ult_Cust), https://www.eia.gov/electricity/data/eia861/

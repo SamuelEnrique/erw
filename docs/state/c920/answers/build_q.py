@@ -206,7 +206,7 @@ def main():
 
     # ---------------- q285: grid batteries for each person, by state
     rows = []; spec = []
-    bt = og[og.technology == "Batteries"]
+    bt = og[(og.technology == "Batteries") & (og.eia_status == "OP")]
     pst = cp[cp.y == py].groupby("st").value.sum()
     for r in bt.itertuples():
         rows.append(row(T15, r.entity_id, "nameplate_mw", f"{int(r.operating_year)}-{int(r.operating_month):02d}-01T00:00:00Z", r.nameplate_mw, f"b_{r.state}", r.name))
@@ -216,7 +216,7 @@ def main():
     for s_ in sts:
         spec += [["sum", f"mw_{s_}", f"b_{s_}"], ["sum", f"pop_{s_}", f"pop_{s_}"], ["ratio", f"mw_per_m_{s_}", f"mw_{s_}", f"pop_{s_}"]]
     f = answer("q285", "Which state has the most grid batteries for each person who lives there?", "", spec, rows, [T15, T2],
-               f"EIA-860M, vintage {vint}: battery units running (technology 'Batteries'), nameplate MW, by state, over the Census Bureau's estimate of {py}'s population (1 July). "
+               f"EIA-860M, vintage {vint}: battery units running (technology 'Batteries', EIA status OP), nameplate MW, by state, over the Census Bureau's estimate of {py}'s population (1 July). "
                "Watts for each resident: MW times a million over the population. A state with no battery has none counted. MW is the battery's power, not the hours it can run.")
     g = A["q285"]["figures"]
     w = {s_: f[f"mw_per_m_{s_}"] * 1e6 for s_ in sts}

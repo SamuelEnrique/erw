@@ -1,5 +1,5 @@
 # Chain 920, q289: Do homes served by a co-op or a town's own utility pay less for a kilowatt-hour than homes of investor-owned utilities?
-# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:18:18Z
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:19:06Z
 # Careful: EIA-861, 2025, residential, bundled service (the utility both makes or buys the power and delivers it), by owner: investor-owned, cooperative and municipal. A price is revenue over sales, cents per kWh, every home of each kind together; it is an average, not a tariff. The US averages mix states: co-ops serve mostly rural states, investor-owned utilities most of the coasts, so the comparison that holds is within each state, given beside. EIA's imputed rows for small utilities are not in the table.
 # eia861_utility_sales: Retrieved: 20261023T002436Z (UTC) by warehouse/connectors/eia861_sales.py
 # eia861_utility_sales: Source: eia:eia861 U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Sales_Ult_Cust), https://www.eia.gov/electricity/data/eia861/
