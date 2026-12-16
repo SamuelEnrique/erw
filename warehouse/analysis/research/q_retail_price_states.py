@@ -232,3 +232,46 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23188, the sixteenth thirty's rf02, "Which five states had the highest average commercial electricity price in 2025, in
+# cents per kWh?", taken by no answer: its third group named one state). A number of states asked ("which five states", "the three states
+# with the highest", "top five states") is read: the card gives that many from the end asked, in order, up to the five this answer gives at
+# each end; more than five is refused by name
+COUNT_WORDS_188 = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "twenty": 20}
+COUNT_188 = re.compile(r"\b(two|three|four|five|six|seven|eight|nine|ten|twenty|\d{1,2})\s+(?:us\s+)?states\b", re.IGNORECASE)
+MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("which states", "what states", "which us states", "what us states", "states had the", "states have the",
+                                        "states with the", "states paid", "states pay")
+                     + tuple(f"{w} states" for w in ("two", "three", "four", "five", "2", "3", "4", "5", "six", "seven", "eight", "nine", "ten",
+                                                     "6", "7", "8", "9", "10", "twenty", "20"))]
+_compute_188 = compute
+_card_188 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    m = COUNT_188.search(question or "")
+    k = None
+    if m:
+        k = int(m.group(1)) if m.group(1).isdigit() else COUNT_WORDS_188[m.group(1).lower()]
+        if k > SHOW:
+            raise NoData(f"the question asks for {k} states; this answer gives the {SHOW} states at each end of the ranking")
+    rows, meta = _compute_188(in_dir, question)
+    meta["count"] = k if k and k > 1 else None
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_188(rows, meta, n)
+    k = meta.get("count")
+    if not k or meta.get("rank") or meta["lead"] not in ("low", "high"):
+        return out
+    side, word = meta["lead"], "lowest" if meta["lead"] == "low" else "highest"
+    other, oword = ("high", "highest") if side == "low" else ("low", "lowest")
+    who = SECTORS[meta["sector"]]
+    what = f"{'all-sector' if meta['sector'] == 'ALL' else who} retail electricity price"
+    order = ", ".join(f"{place_name(n[f'{side}{j}_state'])} {fmt(n[f'{side}{j}_cents_kwh'], 2)}" for j in range(1, k + 1) if f"{side}{j}_state" in n)
+    us = f". The US average was {fmt(n['us_cents_kwh'], 2)}" if n.get("us_cents_kwh") is not None else ""
+    words = {2: "two", 3: "three", 4: "four", 5: "five"}
+    out["subtitle"] = (f"The {words[k]} states with the {word} average {what} in {meta['label']}, in cents per kWh: {order}. The {oword} was "
+                       f"{place_name(n[f'{other}1_state'])}, {fmt(n[f'{other}1_cents_kwh'], 2)}{us}")
+    return out
