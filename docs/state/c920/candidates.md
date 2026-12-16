@@ -1607,3 +1607,68 @@ The questions are in `questions_t.md`, committed before any table was opened for
   - q422, q423, q427, q438 and q439: for Samuel.
   - q430, q434, q435 and q437: for the trade.
   - q426 and q433: refused.
+
+## Part Y: the 20 answers (q441 to q460)
+
+**The questions and the two routes.**
+- The questions are in `questions_y.md`, committed before any table was opened for them. The tables' shapes were then read (`runs/c920/peek_y*.out`).
+- **Route 2 was written first** (`count_csv_y.py`, committed before route 1's code). It recounts 447 figures with the csv module alone, 0 differ (`count_check_y.txt`).
+- Route 1 is `answers/build_y.py`, with its body in `runs/c920/body_y.py`. Every reprint agrees. Ten answers are refused in part, by name, where the tables stop short (see the table below).
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y23.md`. Every claim of its batch was checked before it was sent (`runs/c920/check_batch23.py`, 10 checks).
+
+| Q | Finding, short | To panel? | Panel (Y23) |
+|---|---|---|---|
+| q441 | December 2023, an extra kWh at 5 pm: 556 g CO2 in Texas against 521 g at 1 pm (+7%); California +4% | no: a small gap, 2023 only, two regions | |
+| q442 | ERCOT North's average demand +16.3% in 2025, the most of 79 sub-regions; median +1.8% (2026 refused) | yes | T12: dead (North is small: 1,940 MW) |
+| q443 | wind and sun 17.2% of US generation in 2024 (Mexico 11.3%, Canada 8.9%); the world refused | no: refused for the world | |
+| q444 | coal plants ran at 48.8% of capacity in 2025, 42.6% in 2024, higher in 12 of 12 months (2026 refused) | yes | T4: dead (a shrinking base, dearer gas) |
+| q445 | the 10-year Treasury 4.93% on 10 December 2026, 4.13% a year before, 1.48% five years before | no: not energy | |
+| q446 | ERCOT's responsive reserve $1.61 a MW an hour, January to October 2026, the least of 2018 to 2026; 2023 $24.50 | yes | T1: **trade**: every professional stopped, three pass-ons |
+| q447 | Texas's batteries' day-ahead awards, January to September 2026: 1.97 billion kWh sold; 39% of $146 million for reserves (against last year refused) | no: refused in part | |
+| q448 | ERCOT's December 2025 report: summer reserve margin 18.3% (2026), 11.4% (2027), -1.3% (2028) | yes | T3: dead (a year-old report) |
+| q449 | ERCOT's day-ahead forecast from 27 September 2026: solar missed by 9.7%, wind 13.7% (two years ago refused) | no: refused in part | |
+| q450 | the ORDC scarcity adder above zero 1,468 hours (2023), 429 (2024), 193 (2025), then ended | yes | T7: dead in that form (hours, not dollars) |
+| q451 | SPP curtailed 12.53 billion kWh of wind to 13 December 2026, as much as on the same days of 2025 | no: flat | |
+| q452 | PV and battery contracts: median $42 a MWh (2024 dollars); solar part $24, battery $18 | no: for the trade | |
+| q453 | turbine orders: the table ends in July 2016 | no: refused | |
+| q454 | Engie North America reports 3.5% of 56.8 GW of US batteries; five largest 12%; 669 companies | yes | T11: dead (reporting companies, not parents) |
+| q455 | 49 of 87 planning areas raised their five-year summer peak forecast in report year 2025, 31 of 93 in 2020 (the growth refused) | no: refused in part | |
+| q456 | uranium concentrate 1.09 million lb in the second quarter of 2026, 2.28 times a year before | yes | T8: dead (small against reactors' 46.9 million lb) |
+| q457 | uranium $73.20 a pound in November 2026, $62.24 a year before; the most $81.32 (February 2024) | no: for the trade | |
+| q458 | EIA's world outlook of 2023: world generation +50% by 2050, the US +28% | no: for the trade | |
+| q459 | Christmas Day 2025 warmer than 2019 to 2024's mean on 5 of 7 grids; SPP 58 F, the warmest of seven | yes | T6: dead |
+| q460 | Alberta's busiest hour of last winter 12.79 GW, the most held (from January 2025; "ever" refused) | no: refused in part | |
+
+## The findings kept from round Y23: two
+
+**Y1 (kept, survives R0). Blue Mesa held less water on 22 October than in any of 58 years (q401, Part W, extended).**
+- **Finding:** "On 22 October, the newest day held, the Blue Mesa reservoir on the upper Colorado River system held 140 thousand acre-feet of water (an acre-foot is about 326,000 gallons): less than on that day in any of the 58 years held, from 1969, and 65% less than a year before. It let out less water over the year than the year before, so the fall did not come from larger releases."
+- **The one number:** 140 thousand acre-feet, the least of 58 years.
+- **Why now:** the water year's low going into winter; the upper Colorado's storage before the snow.
+- **Source line:** "Source: Bureau of Reclamation (Upper Colorado Basin hydrodata, provisional) via ERW (usbr_crsp_reservoirs_daily). Blue Mesa Reservoir's storage on 22 October of each year held, 1969 to 2026; 22 October 2026 is the newest day held."
+- **Be careful about:**
+  - The data stop at 22 October; Reclamation calls them provisional.
+  - Inflow is not in the table. Only the releases are: a mean of 886 cubic feet a second over the year, against 1,100 the year before.
+- **Readers:** round Y23, T10: every reader of draw 1 stopped; all three engineers would pass it on, to Western hydro colleagues.
+- **Stills and films (specs written, `build_specs_y.py`):**
+  - `bluemesa_run`: 22 October of each year, 1969 to 2026.
+  - `bluemesa_bars`: the most (1970), 2025, 2026.
+
+**Y2 (kept, for the trade). Texas's reserve prices are the lowest of nine years (q446).**
+- **Finding:** "From January to October 2026, ERCOT's day-ahead price for responsive reserve averaged $1.61 for each megawatt held for an hour, the least of the nine years held (2018 to 2026), against $24.50 in the same months of 2023. Most of the fall came before ERCOT's market changed on 5 December 2025: January to October 2025 was already $2.79."
+- **The one number:** $1.61.
+- **Why now:** the first year of ERCOT's new market.
+- **Be careful about:**
+  - The tables read do not say why prices fell.
+  - Price per MW is not the total cost; the quantities are in `ercot_as_quantities`, not read here.
+- **Readers:** round Y23, T1: every professional stopped in every draw; three investors would pass it on, to storage deal teams.
+- **Stills and films:**
+  - `reserve_run`: 2022 to 2026 (2021's $371.60 would flatten the rest on one scale; the words cover 2018 to 2026).
+  - `reserve_bars`: 2023, 2025 and 2026.
+
+**Dead in Part Y.**
+- **Failed the panel:** q442, q444, q448, q450 (in that form), q454, q456 and q459.
+- **Not sent to the panel:**
+  - q441, q445 and q451: their findings were weak or off the subject.
+  - q452, q457 and q458: for the trade.
+  - q443, q447, q449, q453, q455 and q460: refused in whole or in part.
