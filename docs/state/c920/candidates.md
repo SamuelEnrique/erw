@@ -2567,3 +2567,44 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y42.md`. The round is 
 - **Why now:** the turn of the year, and Texas's load growth.
 - **Source line:** ERCOT, hourly native load by weather zone.
 - **Two charts:** `westzone_run` (each month, West against Far West) and `westzone_bars` (the eight zones).
+
+## Part AS: the 20 answers (q841 to q860)
+
+- **Answers:** questions in `questions_as.md`, written before any table was opened. The tables are the ones that only one question had used, each held to November or December 2026. Answers in `answers/q841` to `q860` (CSV, Python and Stata) and `answersAS.json`.
+- **Route 2:** `count_csv_as.py`, committed before route 1's code was written. After the chart rows: 768 figures, 0 differ.
+- **Refused as asked:** q855, in effect. CAISO's queue as held lists no request dated after 2 March 2023.
+- **Answered in part, each by name in route 2's header:**
+  - q841, q848, q850 and q860: no December 2025 held;
+  - q851: the emissions table ends 17 November 2026;
+  - q852: real-time prices for four load zones only;
+  - q853: ERCOT's queue holds no withdrawn projects;
+  - q858: October and November 2026 only.
+- **Scored for round Y43:** q857, q852, q853, q842, q859, q847, q858, q860 and q851.
+
+## Round Y43: two kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y43.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+
+### Y35 (q852): Texas's wholesale power at half last December's price
+
+- **The one sentence:** ERCOT's wholesale real-time price in its West, North and South load zones was about half on 1 to 12 December 2026 what it was on the same days of 2025, and December 2025's spikes nearly vanished; Houston fell a fifth.
+- **The numbers:**
+  - West: $26.37 a MWh on average, against $55.32;
+  - medians: down 42%, 42% and 48% in the West, North and South;
+  - quarter-hours above $100 in the West: 100 in 2025, 7 in 2026.
+- **Why now:** winter prices, read in the week before Christmas.
+- **Not checked:** the price of gas, or the wind. Neither is held for those days of 2025 in a usable form.
+- **Source line:** ERCOT real-time settlement point prices by load zone. A wholesale price, not a bill.
+- **Two charts:** `texprice_bars` (four zones, both years) and `texprice_run` (each day in the West zone).
+
+### Y36 (q853): gas is this year's largest request to connect to ERCOT
+
+- **The one sentence:** of the requests to connect to ERCOT dated 1 January to 14 December 2026 and still in its queue, gas is the largest kind, 46.3 GW, against 23.4 GW of 2025's; batteries and solar fell.
+- **The numbers:**
+  - batteries: 31.8 GW to 16.7 GW;
+  - solar: 28.4 GW to 22.7 GW;
+  - wind: 12.6 GW to 7.9 GW.
+- **Survivors only.** Withdrawn requests are not held. 2025's figures are lower bounds, and the doubling is an upper bound.
+- **Why now:** the year's end, and the turn back to gas.
+- **Source line:** ERCOT's generation interconnection queue, read 14 December 2026. A request is not a plant.
+- **Two charts:** `ercotq_bars` (kinds, both years) and `ercotq_run` (gas added up month by month).
