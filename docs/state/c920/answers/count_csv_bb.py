@@ -15,7 +15,8 @@ Answered in part, by name:
 - q1025: the simple mean of the day-ahead hourly clearing prices of each reserve product.
 - q1026: EIA-860's ownership sheet lists only generators not wholly owned by their operator; capacity is the nameplate of
   eia860m_operating_generators times the share owned.
-- q1027: the NRC list's licence dates as it gives them.
+- q1027: the NRC list's licence dates as it gives them, which come from the NRC's dataset of 2022 (the table's header); round Y52's
+  readers found the fault: the four whose listed date has passed were renewed since (nrc_license_actions), which the answer now says.
 - q1028: eGRID's newest year is 2023.
 - q1029: the boilers of EIA-860 burning coal first (bituminous, subbituminous, lignite, refined, waste coal, anthracite, synthetic
   gas from coal) that list mercury control equipment or an existing mercury strategy.
@@ -228,6 +229,18 @@ def q1027():
         put("q1027", f"soonest{i + 1}", nm[k]); put("q1027", f"soonest{i + 1}_date", ex[k])
     put("q1027", "expiring_before_2035", sum(1 for k in ex if ex[k] < "2035-01-01")); put("q1027", "expired_by_2026_10", sum(1 for k in ex if ex[k] < "2026-10-23"))
     put("q1027", "latest_expiry", max(ex.values()))
+    # round Y52's fault: the list's licence dates come from the NRC's dataset of 2022 (the table's header); the renewals issued since,
+    # from nrc_license_actions, for the four whose listed date has passed
+    REN = {"Diablo Canyon 1": "Diablo Canyon 1 & 2", "Diablo Canyon 2": "Diablo Canyon 1 & 2", "Perry 1": "Perry Nuclear Power Plant, Unit 1", "Clinton": "Clinton Power Station, Unit 1"}
+    iss = {}; n23 = 0
+    for r in rows("nrc_license_actions"):
+        if r["event_type"] == "license_renewal" and r["status"] == "issued":
+            iss[r["x_plant"]] = (r["event_date"], r["x_extended_operation"])
+            n23 += r["event_date"] >= "2023-01-01"
+    put("q1027", "renewals_issued_since_2023", n23)
+    for i in range(1, 5):
+        k = R2["q1027"][f"soonest{i}"]; d_, e_ = iss[REN[k]]
+        put("q1027", f"soonest{i}_renewal_issued", d_); put("q1027", f"soonest{i}_renewed_to", e_)
 
 
 def q1028():
