@@ -1,0 +1,80 @@
+# Chain 920, q247: How much does the country spend on energy for each American, every fuel and every use, and is it more than in 2001?
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:40:31Z
+# Careful: EIA SEDS, total energy expenditures of the US (homes, businesses, industry and transport, every fuel; USD of each year), over SEDS's resident population, 1990 to 2024, the newest year held. Dollars of each year: no price index is held, so the rise since 2001 includes inflation. 2026 is not held.
+# eia_seds_state_energy: Retrieved: 20261021T215413Z (UTC) by warehouse/connectors/eia_seds.py; 0 requests of 20
+# eia_seds_state_energy: Source: eia:seds U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/
+# eia_seds_state_energy: File holds 49140 rows, one snapshot; the previous file held 23660 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_seds_residential_annual: Retrieved: 20261023T230000Z (UTC) by warehouse/connectors/eia_seds_residential.py; 0 requests of 10
+# eia_seds_residential_annual: Source: eia:seds_residential U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/
+# eia_seds_residential_annual: File holds 20020 rows, one snapshot; the previous file held 20020 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_seds_state_energy,eia_seds:TETCV:US,value,1990-01-01T00:00:00Z,474652200000.0,usd1990,1990
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1990-01-01T00:00:00Z,249623000.0,pop1990,1990
+eia_seds_state_energy,eia_seds:TETCV:US,value,1991-01-01T00:00:00Z,472439600000.0,usd1991,1991
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1991-01-01T00:00:00Z,252981000.0,pop1991,1991
+eia_seds_state_energy,eia_seds:TETCV:US,value,1992-01-01T00:00:00Z,476845000000.0,usd1992,1992
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1992-01-01T00:00:00Z,256514000.0,pop1992,1992
+eia_seds_state_energy,eia_seds:TETCV:US,value,1993-01-01T00:00:00Z,492274600000.0,usd1993,1993
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1993-01-01T00:00:00Z,259919000.0,pop1993,1993
+eia_seds_state_energy,eia_seds:TETCV:US,value,1994-01-01T00:00:00Z,504856400000.0,usd1994,1994
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1994-01-01T00:00:00Z,263126000.0,pop1994,1994
+eia_seds_state_energy,eia_seds:TETCV:US,value,1995-01-01T00:00:00Z,514623500000.0,usd1995,1995
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1995-01-01T00:00:00Z,266278000.0,pop1995,1995
+eia_seds_state_energy,eia_seds:TETCV:US,value,1996-01-01T00:00:00Z,560292900000.0,usd1996,1996
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1996-01-01T00:00:00Z,269394000.0,pop1996,1996
+eia_seds_state_energy,eia_seds:TETCV:US,value,1997-01-01T00:00:00Z,567961800000.0,usd1997,1997
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1997-01-01T00:00:00Z,272647000.0,pop1997,1997
+eia_seds_state_energy,eia_seds:TETCV:US,value,1998-01-01T00:00:00Z,526282600000.0,usd1998,1998
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1998-01-01T00:00:00Z,275854000.0,pop1998,1998
+eia_seds_state_energy,eia_seds:TETCV:US,value,1999-01-01T00:00:00Z,558626700000.0,usd1999,1999
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1999-01-01T00:00:00Z,279040000.0,pop1999,1999
+eia_seds_state_energy,eia_seds:TETCV:US,value,2000-01-01T00:00:00Z,687710900000.0,usd2000,2000
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2000-01-01T00:00:00Z,282162000.0,pop2000,2000
+eia_seds_state_energy,eia_seds:TETCV:US,value,2001-01-01T00:00:00Z,696242100000.0,usd2001,2001
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2001-01-01T00:00:00Z,284969000.0,pop2001,2001
+eia_seds_state_energy,eia_seds:TETCV:US,value,2002-01-01T00:00:00Z,663964400000.0,usd2002,2002
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2002-01-01T00:00:00Z,287625000.0,pop2002,2002
+eia_seds_state_energy,eia_seds:TETCV:US,value,2003-01-01T00:00:00Z,755070300000.0,usd2003,2003
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2003-01-01T00:00:00Z,290108000.0,pop2003,2003
+eia_seds_state_energy,eia_seds:TETCV:US,value,2004-01-01T00:00:00Z,871210200000.0,usd2004,2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2004-01-01T00:00:00Z,292805000.0,pop2004,2004
+eia_seds_state_energy,eia_seds:TETCV:US,value,2005-01-01T00:00:00Z,1045730400000.0,usd2005,2005
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2005-01-01T00:00:00Z,295517000.0,pop2005,2005
+eia_seds_state_energy,eia_seds:TETCV:US,value,2006-01-01T00:00:00Z,1158820600000.0,usd2006,2006
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2006-01-01T00:00:00Z,298380000.0,pop2006,2006
+eia_seds_state_energy,eia_seds:TETCV:US,value,2007-01-01T00:00:00Z,1233868700000.0,usd2007,2007
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2007-01-01T00:00:00Z,301231000.0,pop2007,2007
+eia_seds_state_energy,eia_seds:TETCV:US,value,2008-01-01T00:00:00Z,1408759300000.0,usd2008,2008
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2008-01-01T00:00:00Z,304094000.0,pop2008,2008
+eia_seds_state_energy,eia_seds:TETCV:US,value,2009-01-01T00:00:00Z,1066508700000.0,usd2009,2009
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2009-01-01T00:00:00Z,306772000.0,pop2009,2009
+eia_seds_state_energy,eia_seds:TETCV:US,value,2010-01-01T00:00:00Z,1214267200000.0,usd2010,2010
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2010-01-01T00:00:00Z,309327000.0,pop2010,2010
+eia_seds_state_energy,eia_seds:TETCV:US,value,2011-01-01T00:00:00Z,1392401000000.0,usd2011,2011
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2011-01-01T00:00:00Z,311583000.0,pop2011,2011
+eia_seds_state_energy,eia_seds:TETCV:US,value,2012-01-01T00:00:00Z,1355104400000.0,usd2012,2012
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2012-01-01T00:00:00Z,313878000.0,pop2012,2012
+eia_seds_state_energy,eia_seds:TETCV:US,value,2013-01-01T00:00:00Z,1376256000000.0,usd2013,2013
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2013-01-01T00:00:00Z,316060000.0,pop2013,2013
+eia_seds_state_energy,eia_seds:TETCV:US,value,2014-01-01T00:00:00Z,1395259800000.0,usd2014,2014
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2014-01-01T00:00:00Z,318386000.0,pop2014,2014
+eia_seds_state_energy,eia_seds:TETCV:US,value,2015-01-01T00:00:00Z,1128336900000.0,usd2015,2015
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2015-01-01T00:00:00Z,320739000.0,pop2015,2015
+eia_seds_state_energy,eia_seds:TETCV:US,value,2016-01-01T00:00:00Z,1038804800000.0,usd2016,2016
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2016-01-01T00:00:00Z,323072000.0,pop2016,2016
+eia_seds_state_energy,eia_seds:TETCV:US,value,2017-01-01T00:00:00Z,1136199300000.0,usd2017,2017
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2017-01-01T00:00:00Z,325122000.0,pop2017,2017
+eia_seds_state_energy,eia_seds:TETCV:US,value,2018-01-01T00:00:00Z,1271888800000.0,usd2018,2018
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2018-01-01T00:00:00Z,326838000.0,pop2018,2018
+eia_seds_state_energy,eia_seds:TETCV:US,value,2019-01-01T00:00:00Z,1223754500000.0,usd2019,2019
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2019-01-01T00:00:00Z,328330000.0,pop2019,2019
+eia_seds_state_energy,eia_seds:TETCV:US,value,2020-01-01T00:00:00Z,1007573500000.0,usd2020,2020
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2020-01-01T00:00:00Z,331578000.0,pop2020,2020
+eia_seds_state_energy,eia_seds:TETCV:US,value,2021-01-01T00:00:00Z,1316788400000.0,usd2021,2021
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2021-01-01T00:00:00Z,332100000.0,pop2021,2021
+eia_seds_state_energy,eia_seds:TETCV:US,value,2022-01-01T00:00:00Z,1719511200000.0,usd2022,2022
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2022-01-01T00:00:00Z,333996000.0,pop2022,2022
+eia_seds_state_energy,eia_seds:TETCV:US,value,2023-01-01T00:00:00Z,1568118500000.0,usd2023,2023
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2023-01-01T00:00:00Z,336755000.0,pop2023,2023
+eia_seds_state_energy,eia_seds:TETCV:US,value,2024-01-01T00:00:00Z,1509651500000.0,usd2024,2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2024-01-01T00:00:00Z,340004000.0,pop2024,2024

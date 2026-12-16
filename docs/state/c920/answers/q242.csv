@@ -1,0 +1,75 @@
+# Chain 920, q242: How much more natural gas does a home burn in January than in July?
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:40:31Z
+# Careful: EIA natural gas consumption, residential, US, MMcf, each January and July 2001 to 2026, and the twelve months of 2025; a home's share uses EIA's count of residential gas consumers of 2024, the newest year held, so the per-home figures of 2026 are approximate. Homes' gas heats rooms and water and cooks; EIA does not split it by use month by month.
+# eia_gas_consumption_state_monthly: Retrieved: 20261021T202219Z (UTC) by warehouse/connectors/eia_gas_consumption_state.py; 0 requests of 30
+# eia_gas_consumption_state_monthly: Source: eia:natural-gas/cons/sum U.S. Energy Information Administration, Natural Gas Monthly, consumption by state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/monthly/
+# eia_gas_consumption_state_monthly: File holds 63420 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_gas_consumers_state_annual: Retrieved: 20261023T022047Z (UTC) by warehouse/connectors/eia_gas_consumers.py; 0 requests of 6
+# eia_gas_consumers_state_annual: Source: eia:natural-gas/cons/num U.S. Energy Information Administration, Natural Gas Annual, number of consumers (API v2, route natural-gas/cons/num), https://www.eia.gov/dnav/ng/ng_cons_num_dcu_nus_a.htm
+# eia_gas_consumers_state_annual: File holds 12864 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2001-01-01T00:00:00Z,976677.0,jan2001,2001-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2001-07-01T00:00:00Z,123777.0,jul2001,2001-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2002-01-01T00:00:00Z,815227.0,jan2002,2002-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2002-07-01T00:00:00Z,125065.0,jul2002,2002-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2003-01-01T00:00:00Z,945975.0,jan2003,2003-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2003-07-01T00:00:00Z,126624.0,jul2003,2003-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2004-01-01T00:00:00Z,962910.0,jan2004,2004-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2004-07-01T00:00:00Z,124882.0,jul2004,2004-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2005-01-01T00:00:00Z,892345.0,jan2005,2005-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2005-07-01T00:00:00Z,122282.0,jul2005,2005-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2006-01-01T00:00:00Z,713698.0,jan2006,2006-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2006-07-01T00:00:00Z,115586.0,jul2006,2006-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2007-01-01T00:00:00Z,803075.0,jan2007,2007-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2007-07-01T00:00:00Z,117616.0,jul2007,2007-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2008-01-01T00:00:00Z,883643.0,jan2008,2008-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2008-07-01T00:00:00Z,118416.0,jul2008,2008-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2009-01-01T00:00:00Z,947740.0,jan2009,2009-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2009-07-01T00:00:00Z,118624.0,jul2009,2009-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2010-01-01T00:00:00Z,932605.0,jan2010,2010-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2010-07-01T00:00:00Z,111307.0,jul2010,2010-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2011-01-01T00:00:00Z,969775.0,jan2011,2011-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2011-07-01T00:00:00Z,114187.0,jul2011,2011-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2012-01-01T00:00:00Z,794368.0,jan2012,2012-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2012-07-01T00:00:00Z,107517.0,jul2012,2012-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2013-01-01T00:00:00Z,872291.0,jan2013,2013-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2013-07-01T00:00:00Z,111509.0,jul2013,2013-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2014-01-01T00:00:00Z,1037197.0,jan2014,2014-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2014-07-01T00:00:00Z,112785.0,jul2014,2014-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2015-01-01T00:00:00Z,937954.0,jan2015,2015-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2015-07-01T00:00:00Z,108160.0,jul2015,2015-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2016-01-01T00:00:00Z,878936.0,jan2016,2016-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2016-07-01T00:00:00Z,106420.0,jul2016,2016-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2017-01-01T00:00:00Z,830917.0,jan2017,2017-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2017-07-01T00:00:00Z,107443.0,jul2017,2017-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2018-01-01T00:00:00Z,981276.0,jan2018,2018-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2018-07-01T00:00:00Z,105918.0,jul2018,2018-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2019-01-01T00:00:00Z,953787.0,jan2019,2019-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2019-07-01T00:00:00Z,111761.0,jul2019,2019-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2020-01-01T00:00:00Z,824885.0,jan2020,2020-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2020-07-01T00:00:00Z,118141.0,jul2020,2020-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2021-01-01T00:00:00Z,895265.0,jan2021,2021-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2021-07-01T00:00:00Z,112879.0,jul2021,2021-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2022-01-01T00:00:00Z,957545.0,jan2022,2022-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2022-07-01T00:00:00Z,110237.0,jul2022,2022-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2023-01-01T00:00:00Z,807778.0,jan2023,2023-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2023-07-01T00:00:00Z,112572.0,jul2023,2023-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2024-01-01T00:00:00Z,933667.0,jan2024,2024-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2024-07-01T00:00:00Z,107427.0,jul2024,2024-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-01-01T00:00:00Z,1036216.0,jan2025,2025-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-07-01T00:00:00Z,110844.0,jul2025,2025-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2026-01-01T00:00:00Z,974032.0,jan2026,2026-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2026-07-01T00:00:00Z,110798.0,jul2026,2026-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-01-01T00:00:00Z,1036216.0,y2025,2025-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-02-01T00:00:00Z,795645.0,y2025,2025-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-03-01T00:00:00Z,527628.0,y2025,2025-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-04-01T00:00:00Z,325383.0,y2025,2025-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-05-01T00:00:00Z,189284.0,y2025,2025-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-06-01T00:00:00Z,130009.0,y2025,2025-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-07-01T00:00:00Z,110844.0,y2025,2025-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-08-01T00:00:00Z,104398.0,y2025,2025-08
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-09-01T00:00:00Z,112441.0,y2025,2025-09
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-10-01T00:00:00Z,216066.0,y2025,2025-10
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-11-01T00:00:00Z,470346.0,y2025,2025-11
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-12-01T00:00:00Z,824311.0,y2025,2025-12
+eia_gas_consumers_state_annual,eia_gas_consumers:NUS,residential_consumers,2024-01-01T00:00:00Z,73719064.0,cons,2024
