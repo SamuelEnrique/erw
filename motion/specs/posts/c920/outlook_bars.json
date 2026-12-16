@@ -311,7 +311,7 @@
     {
      "i": 6,
      "dx": 0,
-     "dy": -555,
+     "dy": -510,
      "tone": "ink",
      "series": 0,
      "anchor": "left",
@@ -323,7 +323,7 @@
     {
      "i": 24,
      "dx": 0,
-     "dy": -400,
+     "dy": -590,
      "tone": "ink",
      "series": 0,
      "anchor": "right",
@@ -335,7 +335,7 @@
     {
      "i": 24,
      "dx": 0,
-     "dy": -185,
+     "dy": -345,
      "tone": "ink",
      "series": 0,
      "anchor": "right",
