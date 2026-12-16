@@ -1,0 +1,55 @@
+# Chain 920, q542: How much energy did America's cars, trucks and planes use in 2025, against before the pandemic?
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:26Z
+# Careful: Refused as asked: transport's energy is not in the table read (EIA's Monthly Energy Review rows held here are the industrial and commercial sectors only). Held: those two sectors' total energy consumption (TEICBUS, TECCBUS), TBtu, the twelve months of 2025 against 2019.
+# eia_sector_energy_consumption_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_sector_energy_consumption_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_sector_energy_consumption_monthly: Source: eia:total-energy Monthly Energy Review, tables 1.1 to 1.3 (primary energy: eia_primary_energy_monthly) and 2.3 and 2.4 (commercial and industrial energy consumption: eia_sector_energy_consumption_monthly), https://www.eia.gov/totalenergy/data/monthly/
+table,entity,variable,ts_utc,value,role,label
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-02-01T00:00:00Z,2411.946,industrial_2025,2025-02
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-12-01T00:00:00Z,2722.66,industrial_2025,2025-12
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-01-01T00:00:00Z,2791.501,industrial_2025,2025-01
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-05-01T00:00:00Z,2622.162,industrial_2025,2025-05
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-07-01T00:00:00Z,2767.064,industrial_2025,2025-07
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-09-01T00:00:00Z,2644.571,industrial_2025,2025-09
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-06-01T00:00:00Z,2617.458,industrial_2025,2025-06
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-03-01T00:00:00Z,2555.652,industrial_2025,2025-03
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-11-01T00:00:00Z,2618.26,industrial_2025,2025-11
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-10-01T00:00:00Z,2658.876,industrial_2025,2025-10
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-04-01T00:00:00Z,2515.333,industrial_2025,2025-04
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2025-08-01T00:00:00Z,2769.466,industrial_2025,2025-08
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-01-01T00:00:00Z,2801.772,industrial_2019,2019-01
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-08-01T00:00:00Z,2753.886,industrial_2019,2019-08
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-05-01T00:00:00Z,2644.658,industrial_2019,2019-05
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-09-01T00:00:00Z,2611.83,industrial_2019,2019-09
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-12-01T00:00:00Z,2696.684,industrial_2019,2019-12
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-04-01T00:00:00Z,2516.933,industrial_2019,2019-04
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-07-01T00:00:00Z,2718.871,industrial_2019,2019-07
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-11-01T00:00:00Z,2659.096,industrial_2019,2019-11
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-02-01T00:00:00Z,2439.356,industrial_2019,2019-02
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-10-01T00:00:00Z,2656.367,industrial_2019,2019-10
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-03-01T00:00:00Z,2626.261,industrial_2019,2019-03
+eia_sector_energy_consumption_monthly,eia:TEICBUS,energy_consumption,2019-06-01T00:00:00Z,2582.116,industrial_2019,2019-06
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-10-01T00:00:00Z,1326.186,commercial_2025,2025-10
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-12-01T00:00:00Z,1681.918,commercial_2025,2025-12
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-02-01T00:00:00Z,1538.052,commercial_2025,2025-02
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-01-01T00:00:00Z,1826.599,commercial_2025,2025-01
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-09-01T00:00:00Z,1305.969,commercial_2025,2025-09
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-04-01T00:00:00Z,1241.291,commercial_2025,2025-04
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-07-01T00:00:00Z,1461.015,commercial_2025,2025-07
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-03-01T00:00:00Z,1381.384,commercial_2025,2025-03
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-05-01T00:00:00Z,1254.223,commercial_2025,2025-05
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-06-01T00:00:00Z,1332.129,commercial_2025,2025-06
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-08-01T00:00:00Z,1409.351,commercial_2025,2025-08
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2025-11-01T00:00:00Z,1416.178,commercial_2025,2025-11
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-10-01T00:00:00Z,1261.102,commercial_2019,2019-10
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-01-01T00:00:00Z,1704.99,commercial_2019,2019-01
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-06-01T00:00:00Z,1246.411,commercial_2019,2019-06
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-04-01T00:00:00Z,1199.901,commercial_2019,2019-04
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-07-01T00:00:00Z,1392.228,commercial_2019,2019-07
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-11-01T00:00:00Z,1421.631,commercial_2019,2019-11
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-02-01T00:00:00Z,1480.979,commercial_2019,2019-02
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-05-01T00:00:00Z,1247.625,commercial_2019,2019-05
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-09-01T00:00:00Z,1268.565,commercial_2019,2019-09
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-12-01T00:00:00Z,1534.749,commercial_2019,2019-12
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-03-01T00:00:00Z,1475.588,commercial_2019,2019-03
+eia_sector_energy_consumption_monthly,eia:TECCBUS,energy_consumption,2019-08-01T00:00:00Z,1388.373,commercial_2019,2019-08

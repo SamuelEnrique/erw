@@ -1,0 +1,55 @@
+# Chain 920, q575: Which American utility sold the most electricity in 2025, and how much of the country's total?
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Careful: Refused in part: the country's total is not in the table held (EIA's state and US totals, and its estimate for utilities outside the monthly sample, are not taken). Held: EIA-861M, each sampled utility's total retail sales, MWh, the twelve months of 2025, summed over its states; every ownership but 'Behind the Meter' (owners of panels at customers' premises). The monthly form gives a utility's bundled sales: power it delivers for others to sell is not counted.
+# eia861m_utility_sales_monthly: Retrieved: 20261023T001808Z (UTC) by warehouse/connectors/eia861m_sales.py; files' Last-Modified 2017: Tue, 29 Jan 2019 17:09:19 GMT; 2018: Tue, 29 Oct 2019 13:27:31 GMT; 2019: Thu, 29 Oct 2020 17:20:25 GMT; 2020: Mon, 29 Nov 2021 19:11:20 GMT; 2021: Wed, 23 Nov 2022 16:44:36 GMT; 2022: Wed, 01 Nov 2023 13:37:25 GMT; 2023: Mon, 25 Nov 2024 18:08:15 GMT; 2024: Mon, 27 Oct 2025 14:30:51 GMT; 2025:
+# eia861m_utility_sales_monthly: Source: eia:eia861m U.S. Energy Information Administration, Form EIA-861M, sales to ultimate customers, https://www.eia.gov/electricity/data/eia861m/
+# eia861m_utility_sales_monthly: File holds 1051488 rows, one snapshot; the previous file held 1145088 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-12-01T00:00:00Z,9272253.54,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-11-01T00:00:00Z,9066416.53,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-10-01T00:00:00Z,11172308.14,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-09-01T00:00:00Z,11735411.16,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-08-01T00:00:00Z,13436118.52,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-07-01T00:00:00Z,13327182.68,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-06-01T00:00:00Z,12451034.46,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-05-01T00:00:00Z,12243033.81,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-04-01T00:00:00Z,10240019.51,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-03-01T00:00:00Z,9201474.71,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-02-01T00:00:00Z,8543019.95,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:6452:FL,total_sales,2025-01-01T00:00:00Z,9295399.35,top,Florida Power & Light Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-12-01T00:00:00Z,386730.998,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-12-01T00:00:00Z,8719264.278,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-11-01T00:00:00Z,300579.527,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-11-01T00:00:00Z,7116538.109,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-10-01T00:00:00Z,263888.384,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-10-01T00:00:00Z,6985202.242,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-09-01T00:00:00Z,343722.351,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-09-01T00:00:00Z,7471608.75,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-08-01T00:00:00Z,375120.7,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-08-01T00:00:00Z,8851713.813,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-07-01T00:00:00Z,430397.614,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-07-01T00:00:00Z,9128977.553,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-06-01T00:00:00Z,368570.775,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-06-01T00:00:00Z,8469492.191,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-05-01T00:00:00Z,346382.715,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-05-01T00:00:00Z,7174713.071,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-04-01T00:00:00Z,214038.939,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-04-01T00:00:00Z,6781709.806,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-03-01T00:00:00Z,353844.308,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-03-01T00:00:00Z,7152107.609,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-02-01T00:00:00Z,342441.565,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-02-01T00:00:00Z,7535865.578,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:NC,total_sales,2025-01-01T00:00:00Z,402026.75,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:19876:VA,total_sales,2025-01-01T00:00:00Z,9172175.649,second,Virginia Electric & Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-12-01T00:00:00Z,7465939.824,third,Georgia Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-11-01T00:00:00Z,6696130.756,third,Georgia Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-10-01T00:00:00Z,6814851.698,third,Georgia Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-09-01T00:00:00Z,7525866.814,third,Georgia Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-08-01T00:00:00Z,8119049.188,third,Georgia Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-07-01T00:00:00Z,9204883.234,third,Georgia Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-06-01T00:00:00Z,8137549.773,third,Georgia Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-05-01T00:00:00Z,7202025.455,third,Georgia Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-04-01T00:00:00Z,6640055.576,third,Georgia Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-03-01T00:00:00Z,6593316.266,third,Georgia Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-02-01T00:00:00Z,6494031.19,third,Georgia Power Co
+eia861m_utility_sales_monthly,eia861m:7140:GA,total_sales,2025-01-01T00:00:00Z,8405010.466,third,Georgia Power Co

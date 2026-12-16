@@ -1,0 +1,43 @@
+# Chain 920, q548: Do Canadians buy more or less gasoline than before the pandemic?
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:27Z
+# Careful: Statistics Canada 25-10-0081-01, finished motor gasoline, products supplied (the disposition item for what is sold for use), Canada, cubic metres, the twelve months of 2025, 2024 and 2019. 2019 is the first year the table holds. The table does not split cars from trucks.
+# statcan_petroleum_products_monthly: Retrieved: 20261024T093019Z (UTC) by warehouse/connectors/statcan_petroleum_products.py; the file retrieved 2026-10-24T09:05:20Z
+# statcan_petroleum_products_monthly: Source: statcan:25-10-0081-01 Statistics Canada, Table 25-10-0081-01, Petroleum products by supply and disposition, monthly, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008101
+# statcan_petroleum_products_monthly: File holds 112385 rows, one snapshot; the previous file held 112385 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-01-01T00:00:00Z,3476470.0,g2025,2025-01
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-02-01T00:00:00Z,3042055.0,g2025,2025-02
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-03-01T00:00:00Z,3409035.0,g2025,2025-03
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-04-01T00:00:00Z,3408946.0,g2025,2025-04
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-05-01T00:00:00Z,3642949.0,g2025,2025-05
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-06-01T00:00:00Z,3852334.0,g2025,2025-06
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-07-01T00:00:00Z,3942491.0,g2025,2025-07
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-08-01T00:00:00Z,3887291.0,g2025,2025-08
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-09-01T00:00:00Z,3604772.0,g2025,2025-09
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-10-01T00:00:00Z,3559191.0,g2025,2025-10
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-11-01T00:00:00Z,3682937.0,g2025,2025-11
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2025-12-01T00:00:00Z,3677575.0,g2025,2025-12
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-01-01T00:00:00Z,3412982.0,g2024,2024-01
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-02-01T00:00:00Z,2955874.0,g2024,2024-02
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-03-01T00:00:00Z,3342159.0,g2024,2024-03
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-04-01T00:00:00Z,3414079.0,g2024,2024-04
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-05-01T00:00:00Z,3604745.0,g2024,2024-05
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-06-01T00:00:00Z,3566534.0,g2024,2024-06
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-07-01T00:00:00Z,3833296.0,g2024,2024-07
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-08-01T00:00:00Z,3811592.0,g2024,2024-08
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-09-01T00:00:00Z,3521097.0,g2024,2024-09
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-10-01T00:00:00Z,3567070.0,g2024,2024-10
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-11-01T00:00:00Z,3487676.0,g2024,2024-11
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2024-12-01T00:00:00Z,3519482.0,g2024,2024-12
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-01-01T00:00:00Z,3406247.0,g2019,2019-01
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-02-01T00:00:00Z,3281374.0,g2019,2019-02
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-03-01T00:00:00Z,3410164.0,g2019,2019-03
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-04-01T00:00:00Z,3237635.0,g2019,2019-04
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-05-01T00:00:00Z,3428853.0,g2019,2019-05
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-06-01T00:00:00Z,3832586.0,g2019,2019-06
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-07-01T00:00:00Z,3840342.0,g2019,2019-07
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-08-01T00:00:00Z,3744104.0,g2019,2019-08
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-09-01T00:00:00Z,3827760.0,g2019,2019-09
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-10-01T00:00:00Z,3784027.0,g2019,2019-10
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-11-01T00:00:00Z,3703601.0,g2019,2019-11
+statcan_petroleum_products_monthly,statcan_pp:ca:finished_motor_gasoline,products_supplied,2019-12-01T00:00:00Z,3681691.0,g2019,2019-12

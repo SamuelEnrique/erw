@@ -1898,3 +1898,64 @@ Stills (16) and films rendered under the build lock, mended on `check_post_film.
 - Offered, square and Reels: Y5 (`permian_run`, `permian_map`), Y6 (`permits_run`, `permits_map`), Y7 (`france_run`).
 - Stills only: `permian_level_map`, `permits_level_map` (as planned) and `uklinks_bars` (one bar far above the rest; 36% to 38% of the last frame empty).
 - On Samuel's review page these are items 81 to 83.
+
+## Part AC: the 20 answers (q521 to q540)
+
+Questions in `questions_ac.md`, written before any table was opened; answers in `answers/q521` to `q540` (CSV, Python, Stata), `answersAC.json`; route 2 `count_csv_ac.py`, 359 figures, 0 differ (`count_check_ac.txt`; extended after round Y27 for the two kept findings' charts, before route 1 was). Seven refused in whole or part: q522 (no total of every fuel), q528 (Singapore's fuels), q531 (the cost to build), q532 (the owners' MW), q533 (costs), q537 (no gas LCOE in the ATB table), q539 (where Europe buys nuclear fuel).
+
+Scored for round Y27 (nine sent): q523 salt caverns, q529 Estonia, q527 EU coal and Russia, q525 Switzerland's winter, q522 homes' gas in January, q526 Ireland's wind, q531 the solar farm's cost, q530 Canada's crude, q540 chemicals' fuel. Not sent: q535 (shale's share of gas reserves peaked at 76% in 2019 and was 67% in 2021, the last year held: stale and turning), q521 (Britain's eleven regions within 20% of each other), and the rest as notes or refused.
+
+## The findings kept from round Y27: two, both for the trade
+
+**Y8 (kept, for the trade). Salt caverns hold a tenth of America's stored gas but give a quarter of what is drawn out (q523).**
+- **Finding:** "Salt caverns hold about a tenth of the natural gas America keeps in storage, but they give a quarter of what is drawn out. In 2025 they held 8% to 14% of the working gas in storage at each month's end, and gave 24% of all the gas taken out: the most in the 32 years held, against 19% in 2016."
+- **The one number:** 24%.
+- **Why now:** winter, when storage is drawn hardest; the line is about who can give gas fast.
+- **Source line:** "Source: EIA (underground natural gas storage by type: salt caverns and all fields) via ERW (eia_gas_storage_type_monthly). Gas withdrawn from storage in the US each year, the months summed; salt caverns' share."
+- **Be careful about:**
+  - The share held moves through the year (8.1% at the end of September 2025 to 13.8% at the end of April); never quote one month's share against a year's withdrawals (six readers faulted the batch for it).
+  - The table does not say how fast a field can be drawn; "fast" is the reader's inference from the cycling: in 2025 salt gave out 2.5 times the most it held at any month's end.
+  - Salt withdrawals are held from 1994: "the most in the 32 years held", not of all time.
+- **Readers:** round Y27, T1: every investor and every engineer stopped in every draw; four pass it on (midstream deal teams; colleagues who model winter deliverability).
+- **Stills and films (specs written, `build_specs_ac.py`):**
+  - `salt_run`: salt caverns' share of the gas drawn from US storage, each year 1994 to 2025.
+  - `salt_bars`: salt's share of the gas held (2025's month ends, averaged) and of the gas drawn out in 2025.
+- No map: the table is national.
+
+**Y9 (kept, for the trade). The cost of power from a big solar farm turned up after 2021 (q531).**
+- **Finding:** "By Berkeley Lab's estimate, power from a big American solar farm that began running in 2024 costs a median $60 a MWh before tax credits: less than half the $137 of farms that began in 2014, but up from $50 for farms of 2021, and higher each year since. All in 2024 dollars."
+- **The one number:** $60 a MWh.
+- **Why now:** the turn of the year, when next year's contracts are priced and the tax credits are argued over.
+- **Source line:** "Source: Lawrence Berkeley National Laboratory (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_solar_projects). Berkeley Lab's estimate of each photovoltaic project's levelized cost of energy before tax credits, the median of projects by the year they began running, 2024 dollars a MWh. An estimate of cost, not a price paid."
+- **Be careful about:**
+  - A cost estimate, not a price: of 2024's 227 farms, 30 have a known contract price (median $32 a MWh; the table does not say why prices sit below the estimate). Item 74's $53 is the median of contracts signed in 2024, a third measure; do not set them side by side.
+  - Medians over projects, not weighted by size; farms that began in a year, not farms built since.
+  - The table holds no financing column: no cause of the rise is given (one engineer named interest rates).
+- **Readers:** round Y27, T10: every investor and every engineer stopped in every draw; four pass it on (renewables deal teams, an investment committee, a planning colleague).
+- **Stills and films (specs written, `build_specs_ac.py`):**
+  - `pvcost_run`: the median cost by the year farms began running, 2010 to 2024.
+  - `pvcost_bars`: farms of 2014, 2021 and 2024.
+- No map: by state, most years have too few farms for a median.
+
+**Y8 and Y9 rendered (10:24 to 10:35 UTC, 16 December, at 3.7 GB free, one at a time under the build lock).**
+- Stills: all four, square and 4:5. Mended before the films: pvcost's source line ran off the frame (shortened), and the 2010 start ran into the top tick label (top tick now $200, yMax 340).
+- Films, square: `salt_run` and `salt_bars` pass (empty 22% and 19%), with salt_run's yMax 30 to 26 and salt_bars' 30 to 25, the figure inside the plot. `pvcost_run` (28%, 30%) and `pvcost_bars` (32%; 23% with the figure inside the plot, but then it covered the tall 2014 bar, film 144's reader) are withdrawn: Y9 is stills only.
+- Reels: none offered (32% to 40% empty).
+- First-5 readers, films 142 to 144: each said rightly what the chart measures (`posts/first5_y8y9.md`). Review page items 84 and 85.
+
+**Dead in Part AC.**
+- **Failed the panel:** q522, q525, q526, q527, q529, q530 and q540.
+- **Not sent:** q535 (stale and turning); q521 (flat); q528, q532, q533, q537 and q539 (refused in whole or part); q524, q534, q536 and q538 (notes).
+
+## Part AD: the 20 answers (q541 to q560)
+
+Questions in `questions_ad.md`, written before any table was opened; answers in `answers/q541` to `q560` (CSV, Python, Stata), `answersAD.json`; route 2 `count_csv_ad.py`, 171 figures, 0 differ (`count_check_ad.txt`; 167 at the first run, all agreeing; q544 was corrected in both routes after round Y28, route 2 first). Five refused in whole or part: q542 (transport's energy is not held), q546 (December, and wind and solar, are not held), q550 (data centres are not a sector), q554 (Trans Mountain is not held), q560 (one county only).
+
+Scored for round Y28 (nine sent): q557 crude exports, q543 power plants' gas in January, q553 ERCOT's queue by kind, q551 battery hours, q541 Pennsylvania's gas, q559 federal oil, q548 Canada's gasoline, q547 Italy's sun, q544 EPA's coal list. Not sent: q545, q549, q552, q555, q556 and q558 (lists or facts without a turn, or a measure a reader cannot use), and the refusals.
+
+## Round Y28: nothing kept
+
+- **No candidate survives R0**, and none stopped the outsider in any draw.
+- **T12, EPA's coal list (q544), met the rule for the trade and is not kept.** Every professional stopped in every draw, but for a wrong figure: q544 had read two of the three sheets of EPA's file that hold coal closures. Corrected in both routes: 23.9 GW planned to close from 2026 to 2030, 14% of the 165 GW running into 2026 (the post said 18.1 GW, 11% of 159). The readers' own fault is also true: EIA-860M (October 2026) lists 30.6 GW of operating coal, 16.8%, with a planned retirement date by 2030.
+- **Dead:** q541, q543, q547, q548, q551, q553, q557 and q559 (the panel), q544 (wrong as sent).
+- **The lesson, applied from Part AE on:** an answer that reads part of a file (some sheets, some statuses, some reasons) says in its careful text which parts it left out and why, and route 2 is written from the file's whole list of parts, not from route 1's choice.

@@ -6,8 +6,8 @@ Usage: python q531.py [q531.csv]
 """
 import csv, os, sys
 
-SPEC = [["count", "lcoe_n_2024", "lcoe_2024"], ["count", "lcoe_n_2014", "lcoe_2014"], ["count", "ppa_n_2024", "ppa_2024"], ["count", "ppa_n_2014", "ppa_2014"]]
-EXPECTED = {"lcoe_n_2024": 227.0, "lcoe_n_2014": 63.0, "ppa_n_2024": 30.0, "ppa_n_2014": 25.0}
+SPEC = [["count", "lcoe_n_2010", "lcoe_2010"], ["count", "lcoe_n_2011", "lcoe_2011"], ["count", "lcoe_n_2012", "lcoe_2012"], ["count", "lcoe_n_2013", "lcoe_2013"], ["count", "lcoe_n_2014", "lcoe_2014"], ["count", "lcoe_n_2015", "lcoe_2015"], ["count", "lcoe_n_2016", "lcoe_2016"], ["count", "lcoe_n_2017", "lcoe_2017"], ["count", "lcoe_n_2018", "lcoe_2018"], ["count", "lcoe_n_2019", "lcoe_2019"], ["count", "lcoe_n_2020", "lcoe_2020"], ["count", "lcoe_n_2021", "lcoe_2021"], ["count", "lcoe_n_2022", "lcoe_2022"], ["count", "lcoe_n_2023", "lcoe_2023"], ["count", "lcoe_n_2024", "lcoe_2024"], ["count", "ppa_n_2024", "ppa_2024"], ["count", "ppa_n_2014", "ppa_2014"]]
+EXPECTED = {"lcoe_n_2010": 10.0, "lcoe_n_2011": 29.0, "lcoe_n_2012": 41.0, "lcoe_n_2013": 38.0, "lcoe_n_2014": 63.0, "lcoe_n_2015": 87.0, "lcoe_n_2016": 147.0, "lcoe_n_2017": 163.0, "lcoe_n_2018": 94.0, "lcoe_n_2019": 102.0, "lcoe_n_2020": 157.0, "lcoe_n_2021": 129.0, "lcoe_n_2022": 139.0, "lcoe_n_2023": 197.0, "lcoe_n_2024": 227.0, "ppa_n_2024": 30.0, "ppa_n_2014": 25.0}
 
 
 def rows(path):

@@ -1,0 +1,71 @@
+# Chain 920, q563: When did the Texas grid set its four official peaks this year: which months and hours, and did any come in winter?
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Careful: Refused in part: ERCOT takes its four coincident peaks from the summer months, June to September, so no winter peak can be among them, and 2026's are not held (ERCOT names them after the summer; 2021 is not held either). Held: the 28 intervals of 2018, 2019, 2020 and 2022 to 2025, ERCOT's load in each (MW, the Total row of its calculation) and the Central time each began.
+# ercot_4cp_intervals: Retrieved: 20261020T102319Z (UTC) by warehouse/connectors/ercot_4cp.py
+# ercot_4cp_intervals: Source: ercot:NP9-83-M ERCOT, Four Coincident Peak Calculations (report type 13037; prior years: the page's Key Documents), https://www.ercot.com/mktinfo/data_agg/4cp
+# ercot_4cp_intervals: File holds 28 rows, 2018-06-27T21:45:00Z to 2025-09-04T22:15:00Z. This run wrote 28 rows: 28 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-06-27T21:45:00Z,69254.617196,all,2018-06-27 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-07-19T21:45:00Z,73538.700008,all,2018-07-19 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-08-23T21:30:00Z,69990.013076,all,2018-08-23 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-09-19T21:15:00Z,64692.523772,all,2018-09-19 16:30
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2019-06-19T21:45:00Z,68369.76626,all,2019-06-19 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2019-07-30T21:15:00Z,71254.449754,all,2019-07-30 16:30
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2019-08-12T21:45:00Z,75006.083625,all,2019-08-12 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2019-09-06T21:30:00Z,69293.189982,all,2019-09-06 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2020-06-08T22:30:00Z,68195.624664,all,2020-06-08 17:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2020-07-13T21:30:00Z,74392.192584,all,2020-07-13 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2020-08-13T21:30:00Z,74420.38824,all,2020-08-13 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2020-09-01T19:15:00Z,64945.1053,all,2020-09-01 14:30
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2022-06-23T21:45:00Z,76803.458296,all,2022-06-23 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2022-07-20T21:30:00Z,80233.2293,all,2022-07-20 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2022-08-02T21:45:00Z,78669.138308,all,2022-08-02 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2022-09-20T21:45:00Z,71149.605628,all,2022-09-20 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2023-06-27T21:45:00Z,81017.598256,all,2023-06-27 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2023-07-31T21:45:00Z,83032.608668,all,2023-07-31 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2023-08-10T21:45:00Z,85636.884588,all,2023-08-10 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2023-09-08T21:30:00Z,84540.292176,all,2023-09-08 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2024-06-30T22:30:00Z,79749.848496,all,2024-06-30 17:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2024-07-01T21:45:00Z,81184.39216,all,2024-07-01 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2024-08-20T21:45:00Z,85357.561732,all,2024-08-20 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2024-09-20T20:45:00Z,77878.823836,all,2024-09-20 16:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-06-19T21:45:00Z,77485.834736,all,2025-06-19 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-07-30T21:45:00Z,81908.321348,all,2025-07-30 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-08-18T21:45:00Z,83968.463332,all,2025-08-18 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-09-04T22:15:00Z,80076.465112,all,2025-09-04 17:30
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-06-27T21:45:00Z,69254.617196,h1617,2018-06-27 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-07-19T21:45:00Z,73538.700008,h1617,2018-07-19 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-08-23T21:30:00Z,69990.013076,h1617,2018-08-23 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-09-19T21:15:00Z,64692.523772,h1617,2018-09-19 16:30
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2019-06-19T21:45:00Z,68369.76626,h1617,2019-06-19 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2019-07-30T21:15:00Z,71254.449754,h1617,2019-07-30 16:30
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2019-08-12T21:45:00Z,75006.083625,h1617,2019-08-12 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2019-09-06T21:30:00Z,69293.189982,h1617,2019-09-06 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2020-06-08T22:30:00Z,68195.624664,h1617,2020-06-08 17:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2020-07-13T21:30:00Z,74392.192584,h1617,2020-07-13 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2020-08-13T21:30:00Z,74420.38824,h1617,2020-08-13 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2022-06-23T21:45:00Z,76803.458296,h1617,2022-06-23 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2022-07-20T21:30:00Z,80233.2293,h1617,2022-07-20 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2022-08-02T21:45:00Z,78669.138308,h1617,2022-08-02 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2022-09-20T21:45:00Z,71149.605628,h1617,2022-09-20 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2023-06-27T21:45:00Z,81017.598256,h1617,2023-06-27 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2023-07-31T21:45:00Z,83032.608668,h1617,2023-07-31 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2023-08-10T21:45:00Z,85636.884588,h1617,2023-08-10 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2023-09-08T21:30:00Z,84540.292176,h1617,2023-09-08 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2024-06-30T22:30:00Z,79749.848496,h1617,2024-06-30 17:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2024-07-01T21:45:00Z,81184.39216,h1617,2024-07-01 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2024-08-20T21:45:00Z,85357.561732,h1617,2024-08-20 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2024-09-20T20:45:00Z,77878.823836,h1617,2024-09-20 16:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-06-19T21:45:00Z,77485.834736,h1617,2025-06-19 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-07-30T21:45:00Z,81908.321348,h1617,2025-07-30 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-08-18T21:45:00Z,83968.463332,h1617,2025-08-18 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-09-04T22:15:00Z,80076.465112,h1617,2025-09-04 17:30
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2020-09-01T19:15:00Z,64945.1053,hlt16,2020-09-01 14:30
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-06-19T21:45:00Z,77485.834736,y2025,2025-06-19 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-07-30T21:45:00Z,81908.321348,y2025,2025-07-30 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-08-18T21:45:00Z,83968.463332,y2025,2025-08-18 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2025-09-04T22:15:00Z,80076.465112,y2025,2025-09-04 17:30
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-06-27T21:45:00Z,69254.617196,y2018,2018-06-27 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-07-19T21:45:00Z,73538.700008,y2018,2018-07-19 17:00
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-08-23T21:30:00Z,69990.013076,y2018,2018-08-23 16:45
+ercot_4cp_intervals,ercot:system,cp4_load_mw,2018-09-19T21:15:00Z,64692.523772,y2018,2018-09-19 16:30

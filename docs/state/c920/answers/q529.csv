@@ -1,5 +1,5 @@
 # Chain 920, q529: Does Estonia still make most of its own electricity?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:51:56Z
 # Careful: Statistics Estonia KE21, MWh, the twelve months of 2025 and of 2018: production, imports and exports. Estonia's own use is taken here as production plus imports less exports (losses and storage in it); the table gives no consumption line. 2018 is the last year before its oil shale plants cut output.
 # statee_estonia_electricity_monthly: Retrieved: 20261024T050510Z (UTC) by warehouse/connectors/statee_electricity.py; the query answered 2026-10-24T05:03:06Z; updated not given (the answer says 9999-12-31)
 # statee_estonia_electricity_monthly: Source: statee:KE21 Statistics Estonia, table KE21, https://andmed.stat.ee/en/stat/majandus__energeetika__energia-tarbimine-ja-tootmine__luhiajastatistika/KE21

@@ -1,0 +1,1270 @@
+# Chain 920, q564: How much power could America get from the dams it already has that make none?
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Careful: Oak Ridge National Laboratory, the 2012 national assessment of hydropower potential at existing dams that make no power, every dam with more than 1 MW of potential: ORNL's potential capacity (MW) and yearly energy (MWh). Estimates from flows and heads not measured at the dams (ORNL's caution); a potential, not a plan. Dams on a state border (geo empty) are not given to a state.
+# ornl_npd_potential: Retrieved: 20261023T113110Z (UTC) by warehouse/connectors/ornl_npd.py; the workbook retrieved 2026-10-23T11:05:59Z, last modified 2024-08-29T14:41:15Z
+# ornl_npd_potential: Source: ornl:npd_potential Oak Ridge National Laboratory, HydroSource, U.S. Hydropower Potential from Existing Non-powered Dams (greater than 1MW), NHAAP_NPD_FY11_1MW (B. Hadjerioua, Y. Wei and S.-C. Kao, 2012, DOE/EE-0711), https://hydrosource.ornl.gov/data/datasets/us-hydropower-potential-existing-non-powered-dams-greater-1mw/
+# ornl_npd_potential: File holds 597 rows, one snapshot; the previous file held 597 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ornl_npd_potential,ornl_npd:AL00017,capacity_mw,2012-01-01T00:00:00Z,2.753773,all,BIG CREEK LAKE
+ornl_npd_potential,ornl_npd:AL00977,capacity_mw,2012-01-01T00:00:00Z,1.09433,all,LAKE CATOMA DAM
+ornl_npd_potential,ornl_npd:AL01137,capacity_mw,2012-01-01T00:00:00Z,19.731227,all,LAKE TUSCALOOSA DAM
+ornl_npd_potential,ornl_npd:AL01256,capacity_mw,2012-01-01T00:00:00Z,2.98357,all,BAYVIEW LAKE
+ornl_npd_potential,ornl_npd:AL01429,capacity_mw,2012-01-01T00:00:00Z,50.959151,all,A.I.SELDEN
+ornl_npd_potential,ornl_npd:AL01430,capacity_mw,2012-01-01T00:00:00Z,237.55958,all,DEMOPOLIS LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01431,capacity_mw,2012-01-01T00:00:00Z,241.708137,all,COFFEEVILLE LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01433,capacity_mw,2012-01-01T00:00:00Z,55.079254,all,GEORGE W ANDREWS LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01436,capacity_mw,2012-01-01T00:00:00Z,228.343133,all,CLAIBORNE LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01981,capacity_mw,2012-01-01T00:00:00Z,53.839127,all,WILLIAM BACON OLIVER REPLACEMENT
+ornl_npd_potential,ornl_npd:AL05901,capacity_mw,2012-01-01T00:00:00Z,3.627596,all,Bear Creek
+ornl_npd_potential,ornl_npd:AL05902,capacity_mw,2012-01-01T00:00:00Z,4.168327,all,Cedar Creek
+ornl_npd_potential,ornl_npd:AL05903,capacity_mw,2012-01-01T00:00:00Z,1.222087,all,Little Bear Creek
+ornl_npd_potential,ornl_npd:AL09301,capacity_mw,2012-01-01T00:00:00Z,2.176294,all,Upper Bear Creek
+ornl_npd_potential,ornl_npd:AR00157,capacity_mw,2012-01-01T00:00:00Z,8.311259,all,BLUE MOUNTAIN
+ornl_npd_potential,ornl_npd:AR00158,capacity_mw,2012-01-01T00:00:00Z,10.652703,all,NIMROD
+ornl_npd_potential,ornl_npd:AR00166,capacity_mw,2012-01-01T00:00:00Z,156.120166,all,COL CHARLES D. MAYNARD LOCK AND DAM
+ornl_npd_potential,ornl_npd:AR00167,capacity_mw,2012-01-01T00:00:00Z,128.670358,all,EMMETT SANDERS LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00168,capacity_mw,2012-01-01T00:00:00Z,160.974518,all,JOE HARDIN LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00170,capacity_mw,2012-01-01T00:00:00Z,144.90715,all,TOAD SUCK FERRY LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00172,capacity_mw,2012-01-01T00:00:00Z,164.894297,all,DAVID D. TERRY LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00288,capacity_mw,2012-01-01T00:00:00Z,1.360642,all,LAKE SEQUOYAH
+ornl_npd_potential,ornl_npd:AR00536,capacity_mw,2012-01-01T00:00:00Z,100.787323,all,MILLWOOD DAM
+ornl_npd_potential,ornl_npd:AR01157,capacity_mw,2012-01-01T00:00:00Z,1.118117,all,MAMMOTH SPRINGS DAM 3
+ornl_npd_potential,ornl_npd:AR01200,capacity_mw,2012-01-01T00:00:00Z,4.56269,all,GILLHAM
+ornl_npd_potential,ornl_npd:AR01201,capacity_mw,2012-01-01T00:00:00Z,8.388662,all,DEQUEEN
+ornl_npd_potential,ornl_npd:AR01319,capacity_mw,2012-01-01T00:00:00Z,31.683481,all,LOCK AND DAM NO 1
+ornl_npd_potential,ornl_npd:AR01320,capacity_mw,2012-01-01T00:00:00Z,30.959042,all,LOCK AND DAM NO 2
+ornl_npd_potential,ornl_npd:AR01321,capacity_mw,2012-01-01T00:00:00Z,30.653228,all,LOCK AND DAM NO 3
+ornl_npd_potential,ornl_npd:AR01514,capacity_mw,2012-01-01T00:00:00Z,40.356219,all,FELSENTHAL LOCK & DAM
+ornl_npd_potential,ornl_npd:AR01545,capacity_mw,2012-01-01T00:00:00Z,93.02808,all,MONTGOMERY POINT LOCK & DAM
+ornl_npd_potential,ornl_npd:AZ10002,capacity_mw,2012-01-01T00:00:00Z,2.300591,all,PAINTED ROCK DAM
+ornl_npd_potential,ornl_npd:AZ10005,capacity_mw,2012-01-01T00:00:00Z,25.166584,all,Morelos Diversion
+ornl_npd_potential,ornl_npd:AZ10308,capacity_mw,2012-01-01T00:00:00Z,17.068806,all,BARTLETT
+ornl_npd_potential,ornl_npd:AZ10310,capacity_mw,2012-01-01T00:00:00Z,11.129581,all,HORSESHOE
+ornl_npd_potential,ornl_npd:AZ10314,capacity_mw,2012-01-01T00:00:00Z,54.259713,all,PALO VERDE DIVERSION
+ornl_npd_potential,ornl_npd:AZ10316,capacity_mw,2012-01-01T00:00:00Z,4.621098,all,GRANITE REEF DIVERSION
+ornl_npd_potential,ornl_npd:AZ82203,capacity_mw,2012-01-01T00:00:00Z,3.812167,all,ALAMO DAM
+ornl_npd_potential,ornl_npd:CA00030,capacity_mw,2012-01-01T00:00:00Z,4.962875,all,Benbow
+ornl_npd_potential,ornl_npd:CA00032,capacity_mw,2012-01-01T00:00:00Z,1.443919,all,Frenchman
+ornl_npd_potential,ornl_npd:CA00034,capacity_mw,2012-01-01T00:00:00Z,35.182567,all,Fish Barrier
+ornl_npd_potential,ornl_npd:CA00226,capacity_mw,2012-01-01T00:00:00Z,13.878317,all,Anderson Cottonwood
+ornl_npd_potential,ornl_npd:CA00244,capacity_mw,2012-01-01T00:00:00Z,2.689629,all,Shasta River
+ornl_npd_potential,ornl_npd:CA00260,capacity_mw,2012-01-01T00:00:00Z,5.286208,all,Goodwin
+ornl_npd_potential,ornl_npd:CA00301,capacity_mw,2012-01-01T00:00:00Z,5.064117,all,Peoples Weir
+ornl_npd_potential,ornl_npd:CA00716,capacity_mw,2012-01-01T00:00:00Z,3.701429,all,Last Chance Weir
+ornl_npd_potential,ornl_npd:CA00791,capacity_mw,2012-01-01T00:00:00Z,4.055162,all,Healdsburg Recreation
+ornl_npd_potential,ornl_npd:CA00849,capacity_mw,2012-01-01T00:00:00Z,4.491817,all,Russian River No 1
+ornl_npd_potential,ornl_npd:CA00886,capacity_mw,2012-01-01T00:00:00Z,1.853694,all,Mendota Diversion
+ornl_npd_potential,ornl_npd:CA01086,capacity_mw,2012-01-01T00:00:00Z,2.012166,all,Camp Far West Diversion
+ornl_npd_potential,ornl_npd:CA01461,capacity_mw,2012-01-01T00:00:00Z,3.061438,all,New Woodbridge Diversion
+ornl_npd_potential,ornl_npd:CA10110,capacity_mw,2012-01-01T00:00:00Z,6.159839,all,NORTH FORK DAM
+ornl_npd_potential,ornl_npd:CA10135,capacity_mw,2012-01-01T00:00:00Z,1.574377,all,BOCA
+ornl_npd_potential,ornl_npd:CA10180,capacity_mw,2012-01-01T00:00:00Z,1.42484,all,PUTAH DIVERSION
+ornl_npd_potential,ornl_npd:CA10197,capacity_mw,2012-01-01T00:00:00Z,4.861852,all,TWITCHELL
+ornl_npd_potential,ornl_npd:CA10243,capacity_mw,2012-01-01T00:00:00Z,2.987949,all,BUCHANAN DAM
+ornl_npd_potential,ornl_npd:CA10244,capacity_mw,2012-01-01T00:00:00Z,2.489676,all,HIDDEN DAM
+ornl_npd_potential,ornl_npd:CA10324,capacity_mw,2012-01-01T00:00:00Z,2.133383,all,Seven Oaks
+ornl_npd_potential,ornl_npd:CO00050,capacity_mw,2012-01-01T00:00:00Z,5.412658,all,TRINIDAD
+ornl_npd_potential,ornl_npd:CO00357,capacity_mw,2012-01-01T00:00:00Z,17.807545,all,CHEESMAN
+ornl_npd_potential,ornl_npd:CO00359,capacity_mw,2012-01-01T00:00:00Z,9.355974,all,ELEVEN MILE CANYON
+ornl_npd_potential,ornl_npd:CO00976,capacity_mw,2012-01-01T00:00:00Z,1.248413,all,ELKHEAD CREEK
+ornl_npd_potential,ornl_npd:CO01281,capacity_mw,2012-01-01T00:00:00Z,29.122699,all,CHATFIELD DAM
+ornl_npd_potential,ornl_npd:CO01283,capacity_mw,2012-01-01T00:00:00Z,78.864013,all,JOHN MARTIN DAM & RESERVOIR
+ornl_npd_potential,ornl_npd:CO01656,capacity_mw,2012-01-01T00:00:00Z,3.595211,all,GRANBY
+ornl_npd_potential,ornl_npd:CO02140,capacity_mw,2012-01-01T00:00:00Z,2.555012,all,LAKE CATAMOUNT
+ornl_npd_potential,ornl_npd:CO02593,capacity_mw,2012-01-01T00:00:00Z,1.559071,all,WINDY GAP
+ornl_npd_potential,ornl_npd:CO02788,capacity_mw,2012-01-01T00:00:00Z,5.701006,all,RITSCHARD
+ornl_npd_potential,ornl_npd:CT00376,capacity_mw,2012-01-01T00:00:00Z,1.412243,all,SAVILLE DAM
+ornl_npd_potential,ornl_npd:CT00378,capacity_mw,2012-01-01T00:00:00Z,4.647284,all,PHELPS DAM - NEPAUG RESERVOIR
+ornl_npd_potential,ornl_npd:CT00501,capacity_mw,2012-01-01T00:00:00Z,3.350831,all,THOMASTON DAM
+ornl_npd_potential,ornl_npd:CT00502,capacity_mw,2012-01-01T00:00:00Z,2.824076,all,WEST THOMPSON DAM
+ornl_npd_potential,ornl_npd:CT00583,capacity_mw,2012-01-01T00:00:00Z,29.263856,all,ENFIELD DAM
+ornl_npd_potential,ornl_npd:FL00103,capacity_mw,2012-01-01T00:00:00Z,12.060301,all,DEAD LAKES DAM
+ornl_npd_potential,ornl_npd:FL00145,capacity_mw,2012-01-01T00:00:00Z,7.572617,all,MOSS BLUFF LOCK AND SPILLWAY
+ornl_npd_potential,ornl_npd:FL00156,capacity_mw,2012-01-01T00:00:00Z,27.658942,all,RODMAN DAM AND SPILLWAY
+ornl_npd_potential,ornl_npd:FL00169,capacity_mw,2012-01-01T00:00:00Z,5.120129,all,CITY OF TAMPA WATERWORKS DAM
+ornl_npd_potential,ornl_npd:FL00268,capacity_mw,2012-01-01T00:00:00Z,2.665081,all,STRUCTURE 61
+ornl_npd_potential,ornl_npd:FL00271,capacity_mw,2012-01-01T00:00:00Z,11.414113,all,STRUCTURE 65
+ornl_npd_potential,ornl_npd:FL00286,capacity_mw,2012-01-01T00:00:00Z,13.247913,all,STRUCTURE 65B
+ornl_npd_potential,ornl_npd:FL00287,capacity_mw,2012-01-01T00:00:00Z,13.612451,all,STRUCTURE 65C
+ornl_npd_potential,ornl_npd:FL00288,capacity_mw,2012-01-01T00:00:00Z,19.562333,all,STRUCTURE 65D
+ornl_npd_potential,ornl_npd:FL00291,capacity_mw,2012-01-01T00:00:00Z,1.331923,all,STRUCTURE 193 (HURRICANE GATE NO.6)
+ornl_npd_potential,ornl_npd:FL00302,capacity_mw,2012-01-01T00:00:00Z,2.798318,all,PUMPING STATION 131 AND LOCK
+ornl_npd_potential,ornl_npd:FL00424,capacity_mw,2012-01-01T00:00:00Z,2.872251,all,STRUCTURE 78
+ornl_npd_potential,ornl_npd:FL00425,capacity_mw,2012-01-01T00:00:00Z,16.561091,all,STRUCTURE 80
+ornl_npd_potential,ornl_npd:FL00708,capacity_mw,2012-01-01T00:00:00Z,2.470499,all,EUGENE J BURRELL LOCK AND DAM
+ornl_npd_potential,ornl_npd:GA00201,capacity_mw,2012-01-01T00:00:00Z,2.483368,all,LAKE TOBESOFKEE DAM
+ornl_npd_potential,ornl_npd:GA01473,capacity_mw,2012-01-01T00:00:00Z,4.385982,all,DANIELL LAKE DAM
+ornl_npd_potential,ornl_npd:GA01591,capacity_mw,2012-01-01T00:00:00Z,1.309914,all,REED BINGHAM PARK LAKE DAM
+ornl_npd_potential,ornl_npd:GA01703,capacity_mw,2012-01-01T00:00:00Z,24.6819,all,NEW SAVANNAH BLUFF LOCK AND DAM
+ornl_npd_potential,ornl_npd:GA02794,capacity_mw,2012-01-01T00:00:00Z,1.924837,all,AVERETT LAKE DAM
+ornl_npd_potential,ornl_npd:GA05180,capacity_mw,2012-01-01T00:00:00Z,21.868502,all,EAGLE AND PHOENIX MILL LAKE DAM
+ornl_npd_potential,ornl_npd:GA05183,capacity_mw,2012-01-01T00:00:00Z,1.501444,all,WIDGEON LAKE DAM
+ornl_npd_potential,ornl_npd:IA00004,capacity_mw,2012-01-01T00:00:00Z,51.984736,all,MISSISSIPPI RIVER DAM 12
+ornl_npd_potential,ornl_npd:IA00005,capacity_mw,2012-01-01T00:00:00Z,66.099728,all,MISSISSIPPI RIVER DAM 13
+ornl_npd_potential,ornl_npd:IA00006,capacity_mw,2012-01-01T00:00:00Z,60.170844,all,MISSISSIPPI RIVER DAM 14
+ornl_npd_potential,ornl_npd:IA00008,capacity_mw,2012-01-01T00:00:00Z,55.304468,all,MISSISSIPPI RIVER DAM 16
+ornl_npd_potential,ornl_npd:IA00009,capacity_mw,2012-01-01T00:00:00Z,49.256173,all,MISSISSIPPI RIVER DAM 17
+ornl_npd_potential,ornl_npd:IA00012,capacity_mw,2012-01-01T00:00:00Z,18.732998,all,CORALVILLE DAM
+ornl_npd_potential,ornl_npd:IA00013,capacity_mw,2012-01-01T00:00:00Z,66.435641,all,RED ROCK DAM
+ornl_npd_potential,ornl_npd:IA00017,capacity_mw,2012-01-01T00:00:00Z,24.343906,all,SAYLORVILLE DAM
+ornl_npd_potential,ornl_npd:IA00415,capacity_mw,2012-01-01T00:00:00Z,1.162253,all,LAKE PANORAMA DAM
+ornl_npd_potential,ornl_npd:IA01213,capacity_mw,2012-01-01T00:00:00Z,2.324203,all,CEDAR FALLS MILLDAM
+ornl_npd_potential,ornl_npd:IA01267,capacity_mw,2012-01-01T00:00:00Z,1.248549,all,ADEL MILLDAM
+ornl_npd_potential,ornl_npd:IA01269,capacity_mw,2012-01-01T00:00:00Z,1.175831,all,BOONE MILLDAM
+ornl_npd_potential,ornl_npd:IA01270,capacity_mw,2012-01-01T00:00:00Z,2.276071,all,CEDAR RAPIDS MILLDAM IEL&P
+ornl_npd_potential,ornl_npd:IA01275,capacity_mw,2012-01-01T00:00:00Z,1.868686,all,CORALVILLE MILLDAM
+ornl_npd_potential,ornl_npd:IA01276,capacity_mw,2012-01-01T00:00:00Z,2.345388,all,DES MOINES-SCOTT STREET MILLDAM
+ornl_npd_potential,ornl_npd:IA01286,capacity_mw,2012-01-01T00:00:00Z,3.685611,all,DES MOINES-CENTER STREET MILLDAM
+ornl_npd_potential,ornl_npd:IA01288,capacity_mw,2012-01-01T00:00:00Z,1.307443,all,DECORAH LOWER MILLDAM
+ornl_npd_potential,ornl_npd:IA01290,capacity_mw,2012-01-01T00:00:00Z,1.798227,all,FORT DODGE MILLDAM
+ornl_npd_potential,ornl_npd:IA01292,capacity_mw,2012-01-01T00:00:00Z,1.169053,all,FRASER MILLDAM
+ornl_npd_potential,ornl_npd:IA01297,capacity_mw,2012-01-01T00:00:00Z,1.100846,all,HATWICK LAKE DAM
+ornl_npd_potential,ornl_npd:IA01314,capacity_mw,2012-01-01T00:00:00Z,1.133288,all,NASHUA MILLDAM
+ornl_npd_potential,ornl_npd:IA01315,capacity_mw,2012-01-01T00:00:00Z,1.79968,all,OAKLAND MILLS DAM
+ornl_npd_potential,ornl_npd:IA01320,capacity_mw,2012-01-01T00:00:00Z,1.491532,all,WATERLOO MILLDAM
+ornl_npd_potential,ornl_npd:IA03064,capacity_mw,2012-01-01T00:00:00Z,2.998347,all,BURLINGTON STREET DAM
+ornl_npd_potential,ornl_npd:IA03065,capacity_mw,2012-01-01T00:00:00Z,2.380389,all,PALISADES-KEPLER DAM
+ornl_npd_potential,ornl_npd:ID00181,capacity_mw,2012-01-01T00:00:00Z,3.355687,all,MACKAY
+ornl_npd_potential,ornl_npd:ID00233,capacity_mw,2012-01-01T00:00:00Z,1.052248,all,OAKLEY
+ornl_npd_potential,ornl_npd:IL00001,capacity_mw,2012-01-01T00:00:00Z,4.012667,all,BRANDON ROAD LOCK & DAM
+ornl_npd_potential,ornl_npd:IL00002,capacity_mw,2012-01-01T00:00:00Z,15.650585,all,DRESDEN ISLAND LOCK & DAM
+ornl_npd_potential,ornl_npd:IL00115,capacity_mw,2012-01-01T00:00:00Z,17.850932,all,KASKASKIA LOCK & DAM
+ornl_npd_potential,ornl_npd:IL00118,capacity_mw,2012-01-01T00:00:00Z,7.219019,all,LAKE SHELBYVILLE DAM
+ornl_npd_potential,ornl_npd:IL00146,capacity_mw,2012-01-01T00:00:00Z,1.993365,all,LAKE DECATUR DAM
+ornl_npd_potential,ornl_npd:IL00525,capacity_mw,2012-01-01T00:00:00Z,1.096683,all,LAKE VERMILION DAM
+ornl_npd_potential,ornl_npd:IL00712,capacity_mw,2012-01-01T00:00:00Z,1.898755,all,RIVERVIEW DAM
+ornl_npd_potential,ornl_npd:IL01010,capacity_mw,2012-01-01T00:00:00Z,4.875578,all,OREGON DAM
+ornl_npd_potential,ornl_npd:IL01014,capacity_mw,2012-01-01T00:00:00Z,14.379861,all,PEORIA LOCK & DAM
+ornl_npd_potential,ornl_npd:IL01015,capacity_mw,2012-01-01T00:00:00Z,22.129761,all,LA GRANGE LOCK & DAM
+ornl_npd_potential,ornl_npd:IL01073,capacity_mw,2012-01-01T00:00:00Z,1.064178,all,CLINTON POWER STATION/CLINTON LAKE DAM
+ornl_npd_potential,ornl_npd:IL50073,capacity_mw,2012-01-01T00:00:00Z,87.660389,all,LOCK AND DAM 15
+ornl_npd_potential,ornl_npd:IL50075,capacity_mw,2012-01-01T00:00:00Z,70.122222,all,LOCK AND DAM 18
+ornl_npd_potential,ornl_npd:IL50077,capacity_mw,2012-01-01T00:00:00Z,299.280026,all,MELVIN PRICE LOCKS & DAM
+ornl_npd_potential,ornl_npd:IN00012,capacity_mw,2012-01-01T00:00:00Z,1.251803,all,CEDARVILLE DAM
+ornl_npd_potential,ornl_npd:IN00021,capacity_mw,2012-01-01T00:00:00Z,1.439678,all,VERSAILLES STATE PARK DAM
+ornl_npd_potential,ornl_npd:IN00084,capacity_mw,2012-01-01T00:00:00Z,2.193061,all,EAGLE CREEK RESERVOIR DAM
+ornl_npd_potential,ornl_npd:IN00356,capacity_mw,2012-01-01T00:00:00Z,1.255188,all,GEIST RESERVOIR DAM
+ornl_npd_potential,ornl_npd:IN00806,capacity_mw,2012-01-01T00:00:00Z,2.335396,all,BALL BAND DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN00810,capacity_mw,2012-01-01T00:00:00Z,1.210706,all,HOSEY (MAUMEE RIVER) DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03001,capacity_mw,2012-01-01T00:00:00Z,7.865816,all,MONROE LAKE DAM
+ornl_npd_potential,ornl_npd:IN03002,capacity_mw,2012-01-01T00:00:00Z,2.421572,all,CAGLES MILL LAKE DAM
+ornl_npd_potential,ornl_npd:IN03003,capacity_mw,2012-01-01T00:00:00Z,2.394164,all,CECIL M HARDEN LAKE DAM
+ornl_npd_potential,ornl_npd:IN03004,capacity_mw,2012-01-01T00:00:00Z,13.750125,all,MISSISSINEWA LAKE DAM
+ornl_npd_potential,ornl_npd:IN03005,capacity_mw,2012-01-01T00:00:00Z,8.741565,all,SALAMONIE LAKE DAM
+ornl_npd_potential,ornl_npd:IN03006,capacity_mw,2012-01-01T00:00:00Z,8.86183,all,J. EDWARD ROUSH LAKE DAM
+ornl_npd_potential,ornl_npd:IN03017,capacity_mw,2012-01-01T00:00:00Z,8.421867,all,BROOKVILLE LAKE DAM
+ornl_npd_potential,ornl_npd:IN03018,capacity_mw,2012-01-01T00:00:00Z,2.924041,all,PATOKA LAKE DAM
+ornl_npd_potential,ornl_npd:IN03176,capacity_mw,2012-01-01T00:00:00Z,1.27142,all,BROAD RIPPLE DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03351,capacity_mw,2012-01-01T00:00:00Z,1.952905,all,HARDING ST. POWER PLANT DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03389,capacity_mw,2012-01-01T00:00:00Z,1.326073,all,EMERICHSVILLE DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03664,capacity_mw,2012-01-01T00:00:00Z,2.275801,all,SEYMOUR WATER CO. DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03772,capacity_mw,2012-01-01T00:00:00Z,2.007151,all,WEST FORK WHITE RIVER DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03780,capacity_mw,2012-01-01T00:00:00Z,3.027233,all,WHITE RIVER DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:KS00003,capacity_mw,2012-01-01T00:00:00Z,4.779981,all,FALL RIVER LAKE
+ornl_npd_potential,ornl_npd:KS00004,capacity_mw,2012-01-01T00:00:00Z,19.656063,all,JOHN REDMOND LAKE
+ornl_npd_potential,ornl_npd:KS00005,capacity_mw,2012-01-01T00:00:00Z,1.205092,all,KANOPOLIS DAM
+ornl_npd_potential,ornl_npd:KS00007,capacity_mw,2012-01-01T00:00:00Z,3.775854,all,MELVERN DAM
+ornl_npd_potential,ornl_npd:KS00008,capacity_mw,2012-01-01T00:00:00Z,3.839437,all,MILFORD DAM
+ornl_npd_potential,ornl_npd:KS00009,capacity_mw,2012-01-01T00:00:00Z,3.490848,all,PERRY DAM
+ornl_npd_potential,ornl_npd:KS00011,capacity_mw,2012-01-01T00:00:00Z,5.863655,all,TORONTO LAKE
+ornl_npd_potential,ornl_npd:KS00012,capacity_mw,2012-01-01T00:00:00Z,12.178937,all,TUTTLE CREEK DAM
+ornl_npd_potential,ornl_npd:KS00021,capacity_mw,2012-01-01T00:00:00Z,1.892573,all,GLEN ELDER
+ornl_npd_potential,ornl_npd:KS02984,capacity_mw,2012-01-01T00:00:00Z,6.717111,all,LOWELL DAM
+ornl_npd_potential,ornl_npd:KY00119,capacity_mw,2012-01-01T00:00:00Z,1.084868,all,CORBIN RESERVOIR DAM
+ornl_npd_potential,ornl_npd:KY01106,capacity_mw,2012-01-01T00:00:00Z,20.55948,all,STEVE BOONE
+ornl_npd_potential,ornl_npd:KY01170,capacity_mw,2012-01-01T00:00:00Z,18.682658,all,KY RIVER LOCK & DAM NO 10
+ornl_npd_potential,ornl_npd:KY01198,capacity_mw,2012-01-01T00:00:00Z,20.959462,all,KENTUCKY RIVER LOCK & DAM 5
+ornl_npd_potential,ornl_npd:KY01199,capacity_mw,2012-01-01T00:00:00Z,18.599624,all,KENTUCKY RIVER LOCK & DAM 6
+ornl_npd_potential,ornl_npd:KY01201,capacity_mw,2012-01-01T00:00:00Z,20.117159,all,KENTUCKY RIVER LOCK & DAM 8
+ornl_npd_potential,ornl_npd:KY01202,capacity_mw,2012-01-01T00:00:00Z,17.946392,all,KENTUCKY RIVER LOCK & DAM 9
+ornl_npd_potential,ornl_npd:KY01203,capacity_mw,2012-01-01T00:00:00Z,14.097425,all,KENTUCKY RIVER LOCK & DAM 11
+ornl_npd_potential,ornl_npd:KY01204,capacity_mw,2012-01-01T00:00:00Z,12.225045,all,KENTUCKY RIVER LOCK & DAM 12
+ornl_npd_potential,ornl_npd:KY01205,capacity_mw,2012-01-01T00:00:00Z,12.181404,all,KENTUCKY RIVER LOCK & DAM 13
+ornl_npd_potential,ornl_npd:KY01206,capacity_mw,2012-01-01T00:00:00Z,11.140779,all,KENTUCKY RIVER LOCK & DAM 14
+ornl_npd_potential,ornl_npd:KY03002,capacity_mw,2012-01-01T00:00:00Z,14.758268,all,GREEN RIVER LOCK & DAM 1
+ornl_npd_potential,ornl_npd:KY03003,capacity_mw,2012-01-01T00:00:00Z,20.245263,all,GREEN RIVER LOCK & DAM 2
+ornl_npd_potential,ornl_npd:KY03004,capacity_mw,2012-01-01T00:00:00Z,19.831724,all,GREEN RIVER LOCK & DAM 3
+ornl_npd_potential,ornl_npd:KY03005,capacity_mw,2012-01-01T00:00:00Z,12.724433,all,GREEN RIVER LOCK & DAM 5
+ornl_npd_potential,ornl_npd:KY03006,capacity_mw,2012-01-01T00:00:00Z,11.006016,all,GREEN RIVER LOCK & DAM 6
+ornl_npd_potential,ornl_npd:KY03007,capacity_mw,2012-01-01T00:00:00Z,16.839178,all,GREEN RIVER LAKE DAM
+ornl_npd_potential,ornl_npd:KY03009,capacity_mw,2012-01-01T00:00:00Z,22.309226,all,BARREN RIVER LAKE DAM
+ornl_npd_potential,ornl_npd:KY03011,capacity_mw,2012-01-01T00:00:00Z,13.661215,all,NOLIN LAKE DAM
+ornl_npd_potential,ornl_npd:KY03012,capacity_mw,2012-01-01T00:00:00Z,8.347503,all,ROUGH RIVER LAKE DAM
+ornl_npd_potential,ornl_npd:KY03027,capacity_mw,2012-01-01T00:00:00Z,4.594411,all,BUCKHORN LAKE DAM
+ornl_npd_potential,ornl_npd:KY03028,capacity_mw,2012-01-01T00:00:00Z,12.414919,all,FISHTRAP DAM
+ornl_npd_potential,ornl_npd:KY03029,capacity_mw,2012-01-01T00:00:00Z,31.683095,all,DEWEY DAM
+ornl_npd_potential,ornl_npd:KY03030,capacity_mw,2012-01-01T00:00:00Z,2.98074,all,GRAYSON DAM
+ornl_npd_potential,ornl_npd:KY03041,capacity_mw,2012-01-01T00:00:00Z,494.514649,all,OHIO RIVER LOCKS & DAM 52
+ornl_npd_potential,ornl_npd:KY03042,capacity_mw,2012-01-01T00:00:00Z,496.049783,all,OHIO RIVER LOCKS & DAM 53
+ornl_npd_potential,ornl_npd:KY03051,capacity_mw,2012-01-01T00:00:00Z,6.071524,all,TAYLORSVILLE LAKE DAM
+ornl_npd_potential,ornl_npd:KY03055,capacity_mw,2012-01-01T00:00:00Z,12.647552,all,CAVE RUN LAKE DAM
+ornl_npd_potential,ornl_npd:KY03059,capacity_mw,2012-01-01T00:00:00Z,318.901303,all,NEWBURGH LOCKS & DAM
+ornl_npd_potential,ornl_npd:KY03060,capacity_mw,2012-01-01T00:00:00Z,395.243537,all,JOHN T. MYERS LOCKS & DAM
+ornl_npd_potential,ornl_npd:KY03061,capacity_mw,2012-01-01T00:00:00Z,1.216025,all,MARTINS FORK DAM
+ornl_npd_potential,ornl_npd:KY82201,capacity_mw,2012-01-01T00:00:00Z,2.380375,all,YATESVILLE DAM
+ornl_npd_potential,ornl_npd:KY82202,capacity_mw,2012-01-01T00:00:00Z,1.908727,all,PAINTSVILLE DAM
+ornl_npd_potential,ornl_npd:LA00001,capacity_mw,2012-01-01T00:00:00Z,1.930988,all,LOWER ANACOCO DAM
+ornl_npd_potential,ornl_npd:LA00002,capacity_mw,2012-01-01T00:00:00Z,12.45824,all,LAKE BISTINEAU
+ornl_npd_potential,ornl_npd:LA00006,capacity_mw,2012-01-01T00:00:00Z,1.877664,all,BUNDICKS CREEK DAM
+ornl_npd_potential,ornl_npd:LA00011,capacity_mw,2012-01-01T00:00:00Z,1.347191,all,LAKE CLAIBORNE
+ornl_npd_potential,ornl_npd:LA00012,capacity_mw,2012-01-01T00:00:00Z,1.52252,all,BAYOU COCODRIE DAM
+ornl_npd_potential,ornl_npd:LA00013,capacity_mw,2012-01-01T00:00:00Z,1.258169,all,CYPRESS BLACK BAYOU SITE NO 1
+ornl_npd_potential,ornl_npd:LA00015,capacity_mw,2012-01-01T00:00:00Z,12.682479,all,BAYOU DARBONNE DAM + RESERVOIR
+ornl_npd_potential,ornl_npd:LA00018,capacity_mw,2012-01-01T00:00:00Z,1.426015,all,IATT LAKE DAM
+ornl_npd_potential,ornl_npd:LA00026,capacity_mw,2012-01-01T00:00:00Z,1.658597,all,SALINE LAKE DAM
+ornl_npd_potential,ornl_npd:LA00029,capacity_mw,2012-01-01T00:00:00Z,1.034759,all,TURKEY CREEK DAM
+ornl_npd_potential,ornl_npd:LA00089,capacity_mw,2012-01-01T00:00:00Z,5.929039,all,PEARL RIVER LOCK #1 & SPILLWAY
+ornl_npd_potential,ornl_npd:LA00094,capacity_mw,2012-01-01T00:00:00Z,1.662105,all,CORNEY DAM
+ornl_npd_potential,ornl_npd:LA00174,capacity_mw,2012-01-01T00:00:00Z,18.118678,all,LITTLE RIVER CLOSURE DAM
+ornl_npd_potential,ornl_npd:LA00175,capacity_mw,2012-01-01T00:00:00Z,122.558138,all,JONESVILLE LOCK & DAM
+ornl_npd_potential,ornl_npd:LA00177,capacity_mw,2012-01-01T00:00:00Z,51.764876,all,COLUMBIA LOCK & DAM
+ornl_npd_potential,ornl_npd:LA00179,capacity_mw,2012-01-01T00:00:00Z,8.16121,all,BAYOU BODCAU DAM
+ornl_npd_potential,ornl_npd:LA00180,capacity_mw,2012-01-01T00:00:00Z,2.216396,all,WALLACE LAKE DAM
+ornl_npd_potential,ornl_npd:LA00181,capacity_mw,2012-01-01T00:00:00Z,12.796159,all,CADDO DAM
+ornl_npd_potential,ornl_npd:LA00346,capacity_mw,2012-01-01T00:00:00Z,1.483474,all,CROSS LAKE DAM AND SPILLWAY
+ornl_npd_potential,ornl_npd:LA00386,capacity_mw,2012-01-01T00:00:00Z,4.045484,all,BLACK LAKE BAYOU RESERVOIR
+ornl_npd_potential,ornl_npd:LA00580,capacity_mw,2012-01-01T00:00:00Z,126.064573,all,"JOE D. WAGGONNER, JR. LOCK & DAM"
+ornl_npd_potential,ornl_npd:LA00581,capacity_mw,2012-01-01T00:00:00Z,124.956533,all,JOHN OVERTON LOCK AND DAM
+ornl_npd_potential,ornl_npd:LA00582,capacity_mw,2012-01-01T00:00:00Z,186.976401,all,RED RIVER W.W. LOCK & DAM #3
+ornl_npd_potential,ornl_npd:LA00583,capacity_mw,2012-01-01T00:00:00Z,143.148252,all,RUSSELL B. LONG LOCK & DAM
+ornl_npd_potential,ornl_npd:MA00250,capacity_mw,2012-01-01T00:00:00Z,2.2063,all,Rising Paper Co. Dam
+ornl_npd_potential,ornl_npd:MA00565,capacity_mw,2012-01-01T00:00:00Z,3.296843,all,Congamond Lakes \ South Dike
+ornl_npd_potential,ornl_npd:MA00963,capacity_mw,2012-01-01T00:00:00Z,1.875712,all,BIRCH HILL DAM
+ornl_npd_potential,ornl_npd:MA00968,capacity_mw,2012-01-01T00:00:00Z,1.729622,all,LITTLEVILLE DAM
+ornl_npd_potential,ornl_npd:MA00972,capacity_mw,2012-01-01T00:00:00Z,1.637485,all,WESTVILLE DAM
+ornl_npd_potential,ornl_npd:MD00001,capacity_mw,2012-01-01T00:00:00Z,1.527662,all,Prettyboy Dam
+ornl_npd_potential,ornl_npd:MD00002,capacity_mw,2012-01-01T00:00:00Z,3.785535,all,Loch Raven Dam
+ornl_npd_potential,ornl_npd:MD00003,capacity_mw,2012-01-01T00:00:00Z,3.540339,all,Liberty Dam
+ornl_npd_potential,ornl_npd:MD00014,capacity_mw,2012-01-01T00:00:00Z,1.978614,all,Savage River Dam
+ornl_npd_potential,ornl_npd:MD00020,capacity_mw,2012-01-01T00:00:00Z,2.194342,all,Rocky Gorge Dam
+ornl_npd_potential,ornl_npd:MD00022,capacity_mw,2012-01-01T00:00:00Z,14.191882,all,Little Falls Dam - Potomac River
+ornl_npd_potential,ornl_npd:MD00069,capacity_mw,2012-01-01T00:00:00Z,8.294618,all,JENNINGS RANDOLPH DAM
+ornl_npd_potential,ornl_npd:MD00128,capacity_mw,2012-01-01T00:00:00Z,3.112981,all,Industrial Dam
+ornl_npd_potential,ornl_npd:MD00148,capacity_mw,2012-01-01T00:00:00Z,1.274526,all,Bloede Dam
+ornl_npd_potential,ornl_npd:MI00361,capacity_mw,2012-01-01T00:00:00Z,1.024479,all,Frankenmuth Dam
+ornl_npd_potential,ornl_npd:MI00490,capacity_mw,2012-01-01T00:00:00Z,1.214258,all,Plainwell Dam Number 2
+ornl_npd_potential,ornl_npd:MI00491,capacity_mw,2012-01-01T00:00:00Z,1.728312,all,Plainwell Dam #1
+ornl_npd_potential,ornl_npd:MI00500,capacity_mw,2012-01-01T00:00:00Z,1.053812,all,Peninsular Paper Dam
+ornl_npd_potential,ornl_npd:MI00509,capacity_mw,2012-01-01T00:00:00Z,1.377426,all,Lyons Dam
+ornl_npd_potential,ornl_npd:MI00561,capacity_mw,2012-01-01T00:00:00Z,1.249493,all,Geddes Dam
+ornl_npd_potential,ornl_npd:MI00604,capacity_mw,2012-01-01T00:00:00Z,2.250318,all,Trowbridge Dam
+ornl_npd_potential,ornl_npd:MI00619,capacity_mw,2012-01-01T00:00:00Z,2.499793,all,Otsego Dam
+ornl_npd_potential,ornl_npd:MN00010,capacity_mw,2012-01-01T00:00:00Z,1.162308,all,GRAND FORKS EAST
+ornl_npd_potential,ornl_npd:MN00093,capacity_mw,2012-01-01T00:00:00Z,14.655514,all,KETTLE FALLS
+ornl_npd_potential,ornl_npd:MN00507,capacity_mw,2012-01-01T00:00:00Z,25.805436,all,COON RAPIDS
+ornl_npd_potential,ornl_npd:MN00549,capacity_mw,2012-01-01T00:00:00Z,2.627213,all,RUM RIVER
+ornl_npd_potential,ornl_npd:MN00574,capacity_mw,2012-01-01T00:00:00Z,1.769889,all,ORWELL RESERVOIR & DAM
+ornl_npd_potential,ornl_npd:MN00580,capacity_mw,2012-01-01T00:00:00Z,1.551678,all,LAC QUI PARLE DAM
+ornl_npd_potential,ornl_npd:MN00584,capacity_mw,2012-01-01T00:00:00Z,3.108321,all,POKEGAMA LAKE DAM
+ornl_npd_potential,ornl_npd:MN00586,capacity_mw,2012-01-01T00:00:00Z,2.249079,all,WINNIBIGOSHISH DAM
+ornl_npd_potential,ornl_npd:MN00587,capacity_mw,2012-01-01T00:00:00Z,31.657107,all,LOCK & DAM #7
+ornl_npd_potential,ornl_npd:MN00588,capacity_mw,2012-01-01T00:00:00Z,19.499808,all,LOCK & DAM #5A
+ornl_npd_potential,ornl_npd:MN00595,capacity_mw,2012-01-01T00:00:00Z,18.815827,all,LOCK & DAM #3
+ornl_npd_potential,ornl_npd:MN00646,capacity_mw,2012-01-01T00:00:00Z,1.231354,all,PRAIRIE PORTAGE
+ornl_npd_potential,ornl_npd:MN00738,capacity_mw,2012-01-01T00:00:00Z,7.424736,all,RED RIVER DRAYTON
+ornl_npd_potential,ornl_npd:MN00969,capacity_mw,2012-01-01T00:00:00Z,1.691982,all,Minnesota Falls
+ornl_npd_potential,ornl_npd:MO10300,capacity_mw,2012-01-01T00:00:00Z,146.493804,all,LOCK & DAM 24
+ornl_npd_potential,ornl_npd:MO10301,capacity_mw,2012-01-01T00:00:00Z,147.257819,all,LOCK & DAM 25
+ornl_npd_potential,ornl_npd:MO10303,capacity_mw,2012-01-01T00:00:00Z,92.23971,all,MISSISSIPPI RIVER DAM 20
+ornl_npd_potential,ornl_npd:MO10304,capacity_mw,2012-01-01T00:00:00Z,93.077282,all,MISSISSIPPI RIVER DAM 21
+ornl_npd_potential,ornl_npd:MO10305,capacity_mw,2012-01-01T00:00:00Z,94.922687,all,MISSISSIPPI RIVER DAM 22
+ornl_npd_potential,ornl_npd:MO20023,capacity_mw,2012-01-01T00:00:00Z,1.591613,all,LAKE SPRINGFIELD DAM
+ornl_npd_potential,ornl_npd:MO30201,capacity_mw,2012-01-01T00:00:00Z,4.535946,all,POMME DE TERRE DAM
+ornl_npd_potential,ornl_npd:MO30203,capacity_mw,2012-01-01T00:00:00Z,14.281359,all,CLEARWATER DAM
+ornl_npd_potential,ornl_npd:MS01493,capacity_mw,2012-01-01T00:00:00Z,14.839529,all,SARDIS DAM
+ornl_npd_potential,ornl_npd:MS01494,capacity_mw,2012-01-01T00:00:00Z,30.119119,all,GRENADA DAM
+ornl_npd_potential,ornl_npd:MS01495,capacity_mw,2012-01-01T00:00:00Z,12.358069,all,ENID DAM
+ornl_npd_potential,ornl_npd:MS01496,capacity_mw,2012-01-01T00:00:00Z,20.006105,all,ARKABUTLA DAM
+ornl_npd_potential,ornl_npd:MS02716,capacity_mw,2012-01-01T00:00:00Z,44.248392,all,ROSS BARNETT RESERVOIR DAM
+ornl_npd_potential,ornl_npd:MS02717,capacity_mw,2012-01-01T00:00:00Z,5.70405,all,ROSS BARNETT RSRVOIR LWR DAM
+ornl_npd_potential,ornl_npd:MS02816,capacity_mw,2012-01-01T00:00:00Z,1.542747,all,YATES LAKE NUMBE 2 DAM
+ornl_npd_potential,ornl_npd:MS02885,capacity_mw,2012-01-01T00:00:00Z,3.736498,all,MS NO NAME 157 DAM
+ornl_npd_potential,ornl_npd:MS03056,capacity_mw,2012-01-01T00:00:00Z,47.76978,all,JOHN C. STENNIS
+ornl_npd_potential,ornl_npd:MS03057,capacity_mw,2012-01-01T00:00:00Z,22.02359,all,"ABERDEEN LK/DM (TENN-TOM, AL & MS)"
+ornl_npd_potential,ornl_npd:MS03058,capacity_mw,2012-01-01T00:00:00Z,14.656093,all,"AMORY (TENN-TOM,AL AND MS)"
+ornl_npd_potential,ornl_npd:MS03059,capacity_mw,2012-01-01T00:00:00Z,4.215939,all,"GLOVER WILKINS (TENN-TOM,AL AND MS)"
+ornl_npd_potential,ornl_npd:MS03060,capacity_mw,2012-01-01T00:00:00Z,6.096743,all,"FULTON (TENN-TOM,AL AND MS)"
+ornl_npd_potential,ornl_npd:MS03604,capacity_mw,2012-01-01T00:00:00Z,1.661661,all,"G.V. MONTGOMERY (TENN-TOM,AL AND MS)"
+ornl_npd_potential,ornl_npd:MS03605,capacity_mw,2012-01-01T00:00:00Z,2.269471,all,JAMIE L WHITTEN LOCK AND DAM
+ornl_npd_potential,ornl_npd:MS82201,capacity_mw,2012-01-01T00:00:00Z,4.530717,all,"JOHN RANKIN (TENN-TOM,AL AND MS)"
+ornl_npd_potential,ornl_npd:MT00002,capacity_mw,2012-01-01T00:00:00Z,12.043158,all,TONGUE RIVER DAM
+ornl_npd_potential,ornl_npd:MT00004,capacity_mw,2012-01-01T00:00:00Z,1.857316,all,RUBY DAM
+ornl_npd_potential,ornl_npd:MT00017,capacity_mw,2012-01-01T00:00:00Z,1.552092,all,NEVADA CREEK DAM
+ornl_npd_potential,ornl_npd:MT00019,capacity_mw,2012-01-01T00:00:00Z,4.470351,all,WEST FORK BITTERROOT (Painted Rocks)
+ornl_npd_potential,ornl_npd:MT00572,capacity_mw,2012-01-01T00:00:00Z,4.572765,all,LAKE SHERBURNE
+ornl_npd_potential,ornl_npd:MT00584,capacity_mw,2012-01-01T00:00:00Z,16.779325,all,VANDALIA DIVERSION
+ornl_npd_potential,ornl_npd:MT00585,capacity_mw,2012-01-01T00:00:00Z,7.259839,all,SUN RIVER DIVERSION
+ornl_npd_potential,ornl_npd:MT00593,capacity_mw,2012-01-01T00:00:00Z,2.231108,all,Crow
+ornl_npd_potential,ornl_npd:MT00599,capacity_mw,2012-01-01T00:00:00Z,1.791108,all,Hubbart
+ornl_npd_potential,ornl_npd:MT00882,capacity_mw,2012-01-01T00:00:00Z,8.121353,all,EARTHQUAKE LAKE
+ornl_npd_potential,ornl_npd:MT00905,capacity_mw,2012-01-01T00:00:00Z,1.725212,all,LIMA
+ornl_npd_potential,ornl_npd:MT01402,capacity_mw,2012-01-01T00:00:00Z,1.08021,all,WARM SPRINGS TAILING DAM #2
+ornl_npd_potential,ornl_npd:MT82919,capacity_mw,2012-01-01T00:00:00Z,1.240145,all,BARRETTS DIVERSION
+ornl_npd_potential,ornl_npd:MT82932,capacity_mw,2012-01-01T00:00:00Z,3.053605,all,SAINT MARYS DIVERSION DAM
+ornl_npd_potential,ornl_npd:NC00173,capacity_mw,2012-01-01T00:00:00Z,23.911519,all,B. EVERETT JORDAN DAM
+ornl_npd_potential,ornl_npd:NC00182,capacity_mw,2012-01-01T00:00:00Z,16.570773,all,LOCK AND DAM #1
+ornl_npd_potential,ornl_npd:NC00204,capacity_mw,2012-01-01T00:00:00Z,2.684493,all,Moss Lake Dam
+ornl_npd_potential,ornl_npd:NC00205,capacity_mw,2012-01-01T00:00:00Z,12.901771,all,LOCK AND DAM #2
+ornl_npd_potential,ornl_npd:NC00206,capacity_mw,2012-01-01T00:00:00Z,12.445942,all,WILLIAM O. HUSKE LOCK & DAM
+ornl_npd_potential,ornl_npd:NC00656,capacity_mw,2012-01-01T00:00:00Z,2.682168,all,Lake Hyco Dam
+ornl_npd_potential,ornl_npd:NC00666,capacity_mw,2012-01-01T00:00:00Z,1.843467,all,Roxboro Afterbay Dam
+ornl_npd_potential,ornl_npd:NC00707,capacity_mw,2012-01-01T00:00:00Z,1.052125,all,Randolph Mill Lake Dam
+ornl_npd_potential,ornl_npd:NC00752,capacity_mw,2012-01-01T00:00:00Z,8.695621,all,Buckhorn Lake Dam
+ornl_npd_potential,ornl_npd:NC00913,capacity_mw,2012-01-01T00:00:00Z,4.037624,all,Tar River Dam
+ornl_npd_potential,ornl_npd:NC00944,capacity_mw,2012-01-01T00:00:00Z,7.322333,all,H.F. Lee Power Station Cooling Lake Dam
+ornl_npd_potential,ornl_npd:NC01173,capacity_mw,2012-01-01T00:00:00Z,5.705585,all,Horseshoe Lake Dam
+ornl_npd_potential,ornl_npd:NC04530,capacity_mw,2012-01-01T00:00:00Z,2.192005,all,Bridges Lake Dam
+ornl_npd_potential,ornl_npd:NC04954,capacity_mw,2012-01-01T00:00:00Z,1.849761,all,Lake Mackintosh Dam
+ornl_npd_potential,ornl_npd:NC05143,capacity_mw,2012-01-01T00:00:00Z,1.649942,all,Little River Dam
+ornl_npd_potential,ornl_npd:ND00129,capacity_mw,2012-01-01T00:00:00Z,7.283752,all,GRAND FORKS RIVERSIDE PARK
+ornl_npd_potential,ornl_npd:ND00309,capacity_mw,2012-01-01T00:00:00Z,1.19189,all,BALDHILL
+ornl_npd_potential,ornl_npd:NH00001,capacity_mw,2012-01-01T00:00:00Z,2.187075,all,BLACKWATER DAM
+ornl_npd_potential,ornl_npd:NH00002,capacity_mw,2012-01-01T00:00:00Z,1.194996,all,EVERETT DAM
+ornl_npd_potential,ornl_npd:NH00003,capacity_mw,2012-01-01T00:00:00Z,30.110522,all,FRANKLIN FALLS DAM
+ornl_npd_potential,ornl_npd:NH00007,capacity_mw,2012-01-01T00:00:00Z,2.153839,all,SURRY MOUNTAIN DAM
+ornl_npd_potential,ornl_npd:NJ00354,capacity_mw,2012-01-01T00:00:00Z,2.698287,all,Boonton Dam
+ornl_npd_potential,ornl_npd:NJ00448,capacity_mw,2012-01-01T00:00:00Z,1.191424,all,Union Lake Dam
+ornl_npd_potential,ornl_npd:NM00003,capacity_mw,2012-01-01T00:00:00Z,1.344764,all,JEMEZ CANYON DAM
+ornl_npd_potential,ornl_npd:NM00006,capacity_mw,2012-01-01T00:00:00Z,5.547946,all,CONCHAS DAM
+ornl_npd_potential,ornl_npd:NM00007,capacity_mw,2012-01-01T00:00:00Z,8.435294,all,LEASBURG DIVERSION
+ornl_npd_potential,ornl_npd:NM00008,capacity_mw,2012-01-01T00:00:00Z,12.148435,all,MESILLA DIVERSION
+ornl_npd_potential,ornl_npd:NM00130,capacity_mw,2012-01-01T00:00:00Z,9.840748,all,SUMNER
+ornl_npd_potential,ornl_npd:NM00132,capacity_mw,2012-01-01T00:00:00Z,1.848078,all,AVALON
+ornl_npd_potential,ornl_npd:NM00158,capacity_mw,2012-01-01T00:00:00Z,7.941879,all,SANTA ROSA DAM
+ornl_npd_potential,ornl_npd:NM00293,capacity_mw,2012-01-01T00:00:00Z,13.745591,all,UTE DAM
+ornl_npd_potential,ornl_npd:NM00404,capacity_mw,2012-01-01T00:00:00Z,18.611719,all,COCHITI LAKE
+ornl_npd_potential,ornl_npd:NM00500,capacity_mw,2012-01-01T00:00:00Z,10.621318,all,BRANTLEY
+ornl_npd_potential,ornl_npd:NV00109,capacity_mw,2012-01-01T00:00:00Z,2.271138,all,DAKE RESERVOIR
+ornl_npd_potential,ornl_npd:NV00110,capacity_mw,2012-01-01T00:00:00Z,2.153685,all,TWENTY-THREE MILE DAM
+ornl_npd_potential,ornl_npd:NV00212,capacity_mw,2012-01-01T00:00:00Z,1.228912,all,ECHO CANYON DAM NYE
+ornl_npd_potential,ornl_npd:NV10153,capacity_mw,2012-01-01T00:00:00Z,2.291057,all,LAKE LAS VEGAS
+ornl_npd_potential,ornl_npd:NY00039,capacity_mw,2012-01-01T00:00:00Z,1.246366,all,CROTON FALLS DAM
+ornl_npd_potential,ornl_npd:NY00046,capacity_mw,2012-01-01T00:00:00Z,8.792139,all,NEW CROTON RESERVOIR DAM
+ornl_npd_potential,ornl_npd:NY00061,capacity_mw,2012-01-01T00:00:00Z,2.768195,all,MUSCOOT DAM
+ornl_npd_potential,ornl_npd:NY00074,capacity_mw,2012-01-01T00:00:00Z,3.972669,all,MERRIMAN DAM
+ornl_npd_potential,ornl_npd:NY00089,capacity_mw,2012-01-01T00:00:00Z,3.186679,all,DIAMOND MILLS PAPER COMPANY DAM
+ornl_npd_potential,ornl_npd:NY00155,capacity_mw,2012-01-01T00:00:00Z,1.147978,all,INDIAN LAKE STONE DAM
+ornl_npd_potential,ornl_npd:NY00159,capacity_mw,2012-01-01T00:00:00Z,1.195049,all,STARBUCKVILLE DAM
+ornl_npd_potential,ornl_npd:NY00176,capacity_mw,2012-01-01T00:00:00Z,10.887793,all,GILBOA DAM
+ornl_npd_potential,ornl_npd:NY00243,capacity_mw,2012-01-01T00:00:00Z,1.351377,all,ROME DAM
+ornl_npd_potential,ornl_npd:NY00410,capacity_mw,2012-01-01T00:00:00Z,2.4608,all,CAUGHDENOY DAM
+ornl_npd_potential,ornl_npd:NY00416,capacity_mw,2012-01-01T00:00:00Z,3.754588,all,MUD LOCK C&S CANAL DAM
+ornl_npd_potential,ornl_npd:NY00468,capacity_mw,2012-01-01T00:00:00Z,8.377095,all,MOUNT MORRIS DAM
+ornl_npd_potential,ornl_npd:NY00542,capacity_mw,2012-01-01T00:00:00Z,16.373244,all,CANNONSVILLE DAM
+ornl_npd_potential,ornl_npd:NY00558,capacity_mw,2012-01-01T00:00:00Z,1.041943,all,ROME CITY DAM AND DIKE
+ornl_npd_potential,ornl_npd:NY00791,capacity_mw,2012-01-01T00:00:00Z,21.286866,all,LOCK 32 DAM ERIE CANAL
+ornl_npd_potential,ornl_npd:NY00950,capacity_mw,2012-01-01T00:00:00Z,23.666129,all,LOCK C-1 DAM AT WATERFORD
+ornl_npd_potential,ornl_npd:NY00953,capacity_mw,2012-01-01T00:00:00Z,1.214555,all,UTICA HARBOR DAM
+ornl_npd_potential,ornl_npd:NY00954,capacity_mw,2012-01-01T00:00:00Z,13.277538,all,DAM AT LOCK E 26
+ornl_npd_potential,ornl_npd:NY00957,capacity_mw,2012-01-01T00:00:00Z,1.671783,all,LOCK E-16 DAM AT ROCKY RIFT
+ornl_npd_potential,ornl_npd:NY00958,capacity_mw,2012-01-01T00:00:00Z,1.033529,all,MOVABLE DAM AT MAYS POINT
+ornl_npd_potential,ornl_npd:NY00959,capacity_mw,2012-01-01T00:00:00Z,13.308087,all,LOCK E-12 DAM AT TRIBES HILL
+ornl_npd_potential,ornl_npd:NY00960,capacity_mw,2012-01-01T00:00:00Z,13.435184,all,LOCK E-11 DAM AT AMSTERDAM
+ornl_npd_potential,ornl_npd:NY00961,capacity_mw,2012-01-01T00:00:00Z,13.839398,all,LOCK E-10 DAM AT CRANESVILLE
+ornl_npd_potential,ornl_npd:NY00962,capacity_mw,2012-01-01T00:00:00Z,14.020313,all,LOCK E-9 DAM AT ROTTERDAM JCT
+ornl_npd_potential,ornl_npd:NY00963,capacity_mw,2012-01-01T00:00:00Z,11.280435,all,LOCK E-8 DAM AT SCOTIA
+ornl_npd_potential,ornl_npd:NY00964,capacity_mw,2012-01-01T00:00:00Z,7.862212,all,LOCK E-13 DAM AT FONDA-FULTONVILLE
+ornl_npd_potential,ornl_npd:NY00965,capacity_mw,2012-01-01T00:00:00Z,6.965348,all,LOCK E-15 DAM AT FORT PLAIN
+ornl_npd_potential,ornl_npd:NY00967,capacity_mw,2012-01-01T00:00:00Z,7.246143,all,LOCK E-14 DAM AT CANAJOHARIE
+ornl_npd_potential,ornl_npd:NY01054,capacity_mw,2012-01-01T00:00:00Z,3.458234,all,ROCKBOTTOM DAM
+ornl_npd_potential,ornl_npd:NY01055,capacity_mw,2012-01-01T00:00:00Z,4.097839,all,WHITNEY POINT DAM
+ornl_npd_potential,ornl_npd:NY01074,capacity_mw,2012-01-01T00:00:00Z,9.550007,all,THOMPSON ISLAND DAM
+ornl_npd_potential,ornl_npd:NY01136,capacity_mw,2012-01-01T00:00:00Z,3.047573,all,EDDYVILLE DAM
+ornl_npd_potential,ornl_npd:NY01211,capacity_mw,2012-01-01T00:00:00Z,1.4553,all,EAST SIDNEY DAM
+ornl_npd_potential,ornl_npd:OH00001,capacity_mw,2012-01-01T00:00:00Z,2.924799,all,PLEASANT HILL DAM
+ornl_npd_potential,ornl_npd:OH00002,capacity_mw,2012-01-01T00:00:00Z,8.282748,all,WILLS CREEK DAM
+ornl_npd_potential,ornl_npd:OH00003,capacity_mw,2012-01-01T00:00:00Z,14.560504,all,DOVER DAM
+ornl_npd_potential,ornl_npd:OH00004,capacity_mw,2012-01-01T00:00:00Z,4.037016,all,BOLIVAR DAM
+ornl_npd_potential,ornl_npd:OH00005,capacity_mw,2012-01-01T00:00:00Z,1.978472,all,BEACH CITY DAM
+ornl_npd_potential,ornl_npd:OH00007,capacity_mw,2012-01-01T00:00:00Z,10.318497,all,DILLON DAM
+ornl_npd_potential,ornl_npd:OH00008,capacity_mw,2012-01-01T00:00:00Z,3.306717,all,DEER CREEK DAM
+ornl_npd_potential,ornl_npd:OH00015,capacity_mw,2012-01-01T00:00:00Z,3.22629,all,DELAWARE DAM
+ornl_npd_potential,ornl_npd:OH00017,capacity_mw,2012-01-01T00:00:00Z,8.105556,all,PAINT CREEK DAM
+ornl_npd_potential,ornl_npd:OH00019,capacity_mw,2012-01-01T00:00:00Z,1.455437,all,MOHICANVILLE DAM
+ornl_npd_potential,ornl_npd:OH00020,capacity_mw,2012-01-01T00:00:00Z,1.249441,all,CHARLES MILL DAM
+ornl_npd_potential,ornl_npd:OH00032,capacity_mw,2012-01-01T00:00:00Z,3.518909,all,BERLIN DAM
+ornl_npd_potential,ornl_npd:OH00388,capacity_mw,2012-01-01T00:00:00Z,4.995513,all,INDEPENDENCE DAM
+ornl_npd_potential,ornl_npd:OH00390,capacity_mw,2012-01-01T00:00:00Z,3.355399,all,TWO MILE DAM
+ornl_npd_potential,ornl_npd:OH00391,capacity_mw,2012-01-01T00:00:00Z,1.800422,all,LOCKINGTON DAM
+ornl_npd_potential,ornl_npd:OH00419,capacity_mw,2012-01-01T00:00:00Z,1.508173,all,LAKE MILTON DAM
+ornl_npd_potential,ornl_npd:OH00422,capacity_mw,2012-01-01T00:00:00Z,2.084205,all,HUTCHINGS STATION DAM
+ornl_npd_potential,ornl_npd:OH00424,capacity_mw,2012-01-01T00:00:00Z,1.630964,all,TAIT STATION DAM
+ornl_npd_potential,ornl_npd:OH00425,capacity_mw,2012-01-01T00:00:00Z,3.001089,all,GERMANTOWN DAM
+ornl_npd_potential,ornl_npd:OH00426,capacity_mw,2012-01-01T00:00:00Z,4.145517,all,HUFFMAN DAM
+ornl_npd_potential,ornl_npd:OH00427,capacity_mw,2012-01-01T00:00:00Z,8.035512,all,TAYLORSVILLE DAM
+ornl_npd_potential,ornl_npd:OH00431,capacity_mw,2012-01-01T00:00:00Z,7.004158,all,ENGLEWOOD DAM
+ornl_npd_potential,ornl_npd:OH00433,capacity_mw,2012-01-01T00:00:00Z,1.028262,all,SALT FORK LAKE DAM
+ornl_npd_potential,ornl_npd:OH00481,capacity_mw,2012-01-01T00:00:00Z,1.37825,all,GORGE PLANT DAM
+ornl_npd_potential,ornl_npd:OH00583,capacity_mw,2012-01-01T00:00:00Z,4.566698,all,SIX-MILE DAM
+ornl_npd_potential,ornl_npd:OH00692,capacity_mw,2012-01-01T00:00:00Z,13.959816,all,MUSKINGUM RIVER LOCK AND DAM NO. 2
+ornl_npd_potential,ornl_npd:OH00693,capacity_mw,2012-01-01T00:00:00Z,13.96913,all,MUSKINGUM RIVER LOCK AND DAM NO. 3
+ornl_npd_potential,ornl_npd:OH00695,capacity_mw,2012-01-01T00:00:00Z,14.467626,all,MUSKINGUM RIVER LOCK AND DAM NO. 5
+ornl_npd_potential,ornl_npd:OH00697,capacity_mw,2012-01-01T00:00:00Z,11.081442,all,MUSKINGUM RIVER LOCK AND DAM NO. 7
+ornl_npd_potential,ornl_npd:OH00698,capacity_mw,2012-01-01T00:00:00Z,14.497787,all,MUSKINGUM RIVER LOCK AND DAM NO. 8
+ornl_npd_potential,ornl_npd:OH00699,capacity_mw,2012-01-01T00:00:00Z,12.733547,all,MUSKINGUM RIVER LOCK AND DAM NO. 9
+ornl_npd_potential,ornl_npd:OH00700,capacity_mw,2012-01-01T00:00:00Z,6.729451,all,MUSKINGUM RIVER LOCK AND DAM NO. 10
+ornl_npd_potential,ornl_npd:OH00701,capacity_mw,2012-01-01T00:00:00Z,8.827624,all,MUSKINGUM RIVER LOCK AND DAM NO. 11
+ornl_npd_potential,ornl_npd:OH00737,capacity_mw,2012-01-01T00:00:00Z,1.937,all,HOOVER DAM
+ornl_npd_potential,ornl_npd:OH00740,capacity_mw,2012-01-01T00:00:00Z,4.848674,all,JULIAN GRIGGS DAM
+ornl_npd_potential,ornl_npd:OH00744,capacity_mw,2012-01-01T00:00:00Z,1.569938,all,GREENLAWN AVENUE LOW HEAD DAM
+ornl_npd_potential,ornl_npd:OH00745,capacity_mw,2012-01-01T00:00:00Z,1.926668,all,RICH STREET LOW HEAD DAM
+ornl_npd_potential,ornl_npd:OH00927,capacity_mw,2012-01-01T00:00:00Z,2.478974,all,CAESAR CREEK LAKE DAM and Saddle Dams #1 and #4
+ornl_npd_potential,ornl_npd:OH00929,capacity_mw,2012-01-01T00:00:00Z,7.612075,all,WILLIAM H. HARSHA LAKE DAM
+ornl_npd_potential,ornl_npd:OH00931,capacity_mw,2012-01-01T00:00:00Z,1.283306,all,ALUM CREEK DAM
+ornl_npd_potential,ornl_npd:OH01102,capacity_mw,2012-01-01T00:00:00Z,1.486376,all,GEORGETOWN UPPER POND NO. 2 DAM
+ornl_npd_potential,ornl_npd:OH01278,capacity_mw,2012-01-01T00:00:00Z,3.043475,all,HAMILTON LOW DAM
+ornl_npd_potential,ornl_npd:OH02133,capacity_mw,2012-01-01T00:00:00Z,2.609896,all,SOUTH MONTGOMERY COUNTY LOW DAM
+ornl_npd_potential,ornl_npd:OH02769,capacity_mw,2012-01-01T00:00:00Z,3.704019,all,GRAND RAPIDS DAM
+ornl_npd_potential,ornl_npd:OK00037,capacity_mw,2012-01-01T00:00:00Z,3.792583,all,SKIATOOK LAKE
+ornl_npd_potential,ornl_npd:OK02500,capacity_mw,2012-01-01T00:00:00Z,1.410241,all,ALTUS
+ornl_npd_potential,ornl_npd:OK02537,capacity_mw,2012-01-01T00:00:00Z,5.169359,all,OVERHOLSER
+ornl_npd_potential,ornl_npd:OK10302,capacity_mw,2012-01-01T00:00:00Z,17.870721,all,NEWT GRAHAM LOCK AND DAM
+ornl_npd_potential,ornl_npd:OK10303,capacity_mw,2012-01-01T00:00:00Z,18.710723,all,CHOUTEAU LOCK AND DAM
+ornl_npd_potential,ornl_npd:OK10305,capacity_mw,2012-01-01T00:00:00Z,134.855224,all,W.D.MAYO LOCK AND DAM
+ornl_npd_potential,ornl_npd:OK10306,capacity_mw,2012-01-01T00:00:00Z,17.077492,all,PINE CREEK LAKE
+ornl_npd_potential,ornl_npd:OK10310,capacity_mw,2012-01-01T00:00:00Z,60.172504,all,OOLOGAH LAKE
+ornl_npd_potential,ornl_npd:OK10312,capacity_mw,2012-01-01T00:00:00Z,5.755528,all,HULAH LAKE
+ornl_npd_potential,ornl_npd:OK10315,capacity_mw,2012-01-01T00:00:00Z,20.865062,all,WISTER LAKE
+ornl_npd_potential,ornl_npd:OK10316,capacity_mw,2012-01-01T00:00:00Z,6.739396,all,CANTON LAKE
+ornl_npd_potential,ornl_npd:OK10319,capacity_mw,2012-01-01T00:00:00Z,4.263586,all,GREAT SALT PLAINS LAKE
+ornl_npd_potential,ornl_npd:OK11025,capacity_mw,2012-01-01T00:00:00Z,2.729622,all,SPAVINAW
+ornl_npd_potential,ornl_npd:OK11026,capacity_mw,2012-01-01T00:00:00Z,3.170185,all,EUCHA
+ornl_npd_potential,ornl_npd:OK21489,capacity_mw,2012-01-01T00:00:00Z,3.089445,all,COPAN LAKE
+ornl_npd_potential,ornl_npd:OK22197,capacity_mw,2012-01-01T00:00:00Z,9.425911,all,PINE CR LAKE
+ornl_npd_potential,ornl_npd:OR00005,capacity_mw,2012-01-01T00:00:00Z,3.063774,all,COTTAGE GROVE
+ornl_npd_potential,ornl_npd:OR00008,capacity_mw,2012-01-01T00:00:00Z,9.715279,all,DORENA
+ornl_npd_potential,ornl_npd:OR00013,capacity_mw,2012-01-01T00:00:00Z,4.981926,all,BLUE RIVER
+ornl_npd_potential,ornl_npd:OR00016,capacity_mw,2012-01-01T00:00:00Z,5.056782,all,FERN RIDGE
+ornl_npd_potential,ornl_npd:OR00263,capacity_mw,2012-01-01T00:00:00Z,6.938337,all,Winchester Dam
+ornl_npd_potential,ornl_npd:OR00587,capacity_mw,2012-01-01T00:00:00Z,2.553086,all,Malone Diversion Dam
+ornl_npd_potential,ornl_npd:OR00595,capacity_mw,2012-01-01T00:00:00Z,20.364453,all,Gold Ray Dam
+ornl_npd_potential,ornl_npd:OR00622,capacity_mw,2012-01-01T00:00:00Z,1.652711,all,Silver Creek Dam
+ornl_npd_potential,ornl_npd:OR00624,capacity_mw,2012-01-01T00:00:00Z,11.472094,all,APPLEGATE
+ornl_npd_potential,ornl_npd:OR10020,capacity_mw,2012-01-01T00:00:00Z,2.157813,all,SCOGGINS
+ornl_npd_potential,ornl_npd:OR10022,capacity_mw,2012-01-01T00:00:00Z,13.112662,all,WICKIUP
+ornl_npd_potential,ornl_npd:PA00003,capacity_mw,2012-01-01T00:00:00Z,3.290348,all,CURWENSVILLE DAM
+ornl_npd_potential,ornl_npd:PA00007,capacity_mw,2012-01-01T00:00:00Z,1.218079,all,YORK INDIAN ROCK DAM
+ornl_npd_potential,ornl_npd:PA00008,capacity_mw,2012-01-01T00:00:00Z,10.211093,all,FRANCIS E WALTER DAM
+ornl_npd_potential,ornl_npd:PA00009,capacity_mw,2012-01-01T00:00:00Z,1.847013,all,GENERAL EDGAR JADWIN
+ornl_npd_potential,ornl_npd:PA00011,capacity_mw,2012-01-01T00:00:00Z,2.180066,all,PROMPTON DAM
+ornl_npd_potential,ornl_npd:PA00102,capacity_mw,2012-01-01T00:00:00Z,6.075349,all,CROOKED CREEK DAM
+ornl_npd_potential,ornl_npd:PA00103,capacity_mw,2012-01-01T00:00:00Z,4.994087,all,UNION CITY DAM
+ornl_npd_potential,ornl_npd:PA00104,capacity_mw,2012-01-01T00:00:00Z,3.385209,all,EAST BRANCH DAM
+ornl_npd_potential,ornl_npd:PA00110,capacity_mw,2012-01-01T00:00:00Z,5.893181,all,TIONESTA DAM
+ornl_npd_potential,ornl_npd:PA00111,capacity_mw,2012-01-01T00:00:00Z,7.480135,all,SHENANGO DAM
+ornl_npd_potential,ornl_npd:PA00112,capacity_mw,2012-01-01T00:00:00Z,34.692262,all,ALLEGHENY LOCK AND DAM 02
+ornl_npd_potential,ornl_npd:PA00113,capacity_mw,2012-01-01T00:00:00Z,43.778882,all,ALLEGHENY LOCK AND DAM 03
+ornl_npd_potential,ornl_npd:PA00114,capacity_mw,2012-01-01T00:00:00Z,34.049466,all,ALLEGHENY LOCK AND DAM 04
+ornl_npd_potential,ornl_npd:PA00117,capacity_mw,2012-01-01T00:00:00Z,31.647857,all,ALLEGHENY LOCK AND DAM 07
+ornl_npd_potential,ornl_npd:PA00120,capacity_mw,2012-01-01T00:00:00Z,19.483933,all,BRADDOCK LOCKS AND DAM
+ornl_npd_potential,ornl_npd:PA00121,capacity_mw,2012-01-01T00:00:00Z,12.606425,all,MONONGAHELA LOCKS AND DAM 03
+ornl_npd_potential,ornl_npd:PA00122,capacity_mw,2012-01-01T00:00:00Z,26.154076,all,CHARLEROI LOCKS AND DAM
+ornl_npd_potential,ornl_npd:PA00123,capacity_mw,2012-01-01T00:00:00Z,29.296336,all,MAXWELL LOCKS AND DAM
+ornl_npd_potential,ornl_npd:PA00124,capacity_mw,2012-01-01T00:00:00Z,19.402817,all,GRAYS LANDING LOCK AND DAM
+ornl_npd_potential,ornl_npd:PA00125,capacity_mw,2012-01-01T00:00:00Z,15.251018,all,POINT MARION LOCK AND DAM
+ornl_npd_potential,ornl_npd:PA00126,capacity_mw,2012-01-01T00:00:00Z,84.414652,all,EMSWORTH LOCKS AND DAMS
+ornl_npd_potential,ornl_npd:PA00127,capacity_mw,2012-01-01T00:00:00Z,47.09848,all,DASHIELDS LOCKS AND DAM
+ornl_npd_potential,ornl_npd:PA00128,capacity_mw,2012-01-01T00:00:00Z,99.839154,all,MONTGOMERY LOCKS AND DAM
+ornl_npd_potential,ornl_npd:PA00285,capacity_mw,2012-01-01T00:00:00Z,1.267818,all,TWO LICK CREEK
+ornl_npd_potential,ornl_npd:PA00351,capacity_mw,2012-01-01T00:00:00Z,2.774438,all,LITTLE PINE CREEK
+ornl_npd_potential,ornl_npd:PA00590,capacity_mw,2012-01-01T00:00:00Z,23.341109,all,ADAM T. BOWER MEMORIAL
+ornl_npd_potential,ornl_npd:PA00670,capacity_mw,2012-01-01T00:00:00Z,1.202712,all,AUBURN
+ornl_npd_potential,ornl_npd:PA00709,capacity_mw,2012-01-01T00:00:00Z,1.535613,all,LAKE ONTELAUNEE
+ornl_npd_potential,ornl_npd:PA00723,capacity_mw,2012-01-01T00:00:00Z,2.364359,all,NEW KERNSVILLE
+ornl_npd_potential,ornl_npd:PA00734,capacity_mw,2012-01-01T00:00:00Z,1.680549,all,NOCKAMIXON
+ornl_npd_potential,ornl_npd:PA00740,capacity_mw,2012-01-01T00:00:00Z,1.804329,all,QUEMAHONING
+ornl_npd_potential,ornl_npd:PA00884,capacity_mw,2012-01-01T00:00:00Z,2.06099,all,BLACK ROCK
+ornl_npd_potential,ornl_npd:PA00896,capacity_mw,2012-01-01T00:00:00Z,5.865463,all,FLAT ROCK
+ornl_npd_potential,ornl_npd:PA00897,capacity_mw,2012-01-01T00:00:00Z,9.180728,all,FAIRMOUNT
+ornl_npd_potential,ornl_npd:PA00914,capacity_mw,2012-01-01T00:00:00Z,2.388784,all,GEORGE B STEVENSON
+ornl_npd_potential,ornl_npd:PA00921,capacity_mw,2012-01-01T00:00:00Z,3.700923,all,BLUE MARSH DAM
+ornl_npd_potential,ornl_npd:PA00934,capacity_mw,2012-01-01T00:00:00Z,3.266818,all,NORRISTOWN DAM (SWEDE STREET)
+ornl_npd_potential,ornl_npd:PA00951,capacity_mw,2012-01-01T00:00:00Z,2.949065,all,HAMILTON STREET
+ornl_npd_potential,ornl_npd:PA00953,capacity_mw,2012-01-01T00:00:00Z,1.539316,all,NORTHAMPTON DAM
+ornl_npd_potential,ornl_npd:PA00958,capacity_mw,2012-01-01T00:00:00Z,8.365187,all,EASTON
+ornl_npd_potential,ornl_npd:PA01132,capacity_mw,2012-01-01T00:00:00Z,4.639088,all,TIOGA DAM
+ornl_npd_potential,ornl_npd:PA01133,capacity_mw,2012-01-01T00:00:00Z,1.645014,all,HAMMOND DAM
+ornl_npd_potential,ornl_npd:PA01134,capacity_mw,2012-01-01T00:00:00Z,1.781581,all,COWANESQUE DAM
+ornl_npd_potential,ornl_npd:PA01447,capacity_mw,2012-01-01T00:00:00Z,2.190696,all,PLYMOUTH DAM
+ornl_npd_potential,ornl_npd:PA01547,capacity_mw,2012-01-01T00:00:00Z,2.64244,all,UNNAMED
+ornl_npd_potential,ornl_npd:PA01744,capacity_mw,2012-01-01T00:00:00Z,5.576791,all,CHAIN
+ornl_npd_potential,ornl_npd:RI00808,capacity_mw,2012-01-01T00:00:00Z,1.422757,all,ALBION
+ornl_npd_potential,ornl_npd:RI00809,capacity_mw,2012-01-01T00:00:00Z,1.720863,all,MANVILLE
+ornl_npd_potential,ornl_npd:SC02193,capacity_mw,2012-01-01T00:00:00Z,3.115958,all,PACOLET MILLS POND #2 DAM
+ornl_npd_potential,ornl_npd:SC02480,capacity_mw,2012-01-01T00:00:00Z,6.330336,all,H TAYLOR BLALOCK RES DAM
+ornl_npd_potential,ornl_npd:TN03107,capacity_mw,2012-01-01T00:00:00Z,4.62193,all,Normandy
+ornl_npd_potential,ornl_npd:TN05101,capacity_mw,2012-01-01T00:00:00Z,4.94891,all,ELK RIVER DAM
+ornl_npd_potential,ornl_npd:TN06503,capacity_mw,2012-01-01T00:00:00Z,3.24327,all,W. R. GRACE & CO.
+ornl_npd_potential,ornl_npd:TN07305,capacity_mw,2012-01-01T00:00:00Z,11.671566,all,John Sevier
+ornl_npd_potential,ornl_npd:TN11708,capacity_mw,2012-01-01T00:00:00Z,2.799944,all,LILLARD MILL
+ornl_npd_potential,ornl_npd:TX00001,capacity_mw,2012-01-01T00:00:00Z,1.952467,all,BARDWELL LAKE
+ornl_npd_potential,ornl_npd:TX00002,capacity_mw,2012-01-01T00:00:00Z,27.479202,all,BELTON LAKE
+ornl_npd_potential,ornl_npd:TX00003,capacity_mw,2012-01-01T00:00:00Z,5.329573,all,BENBROOK LAKE
+ornl_npd_potential,ornl_npd:TX00005,capacity_mw,2012-01-01T00:00:00Z,4.042301,all,GRAPEVINE LAKE
+ornl_npd_potential,ornl_npd:TX00007,capacity_mw,2012-01-01T00:00:00Z,10.953363,all,LAVON LAKE
+ornl_npd_potential,ornl_npd:TX00009,capacity_mw,2012-01-01T00:00:00Z,3.645499,all,NAVARRO MILLS LAKE
+ornl_npd_potential,ornl_npd:TX00010,capacity_mw,2012-01-01T00:00:00Z,1.547797,all,PROCTOR LAKE
+ornl_npd_potential,ornl_npd:TX00014,capacity_mw,2012-01-01T00:00:00Z,10.114914,all,STILLHOUSE-HOLLOW DAM
+ornl_npd_potential,ornl_npd:TX00016,capacity_mw,2012-01-01T00:00:00Z,13.514877,all,WACO LAKE
+ornl_npd_potential,ornl_npd:TX00020,capacity_mw,2012-01-01T00:00:00Z,10.875462,all,FERRELLS BRIDGE DAM
+ornl_npd_potential,ornl_npd:TX00021,capacity_mw,2012-01-01T00:00:00Z,18.686233,all,WRIGHT PATMAN DAM AND LAKE
+ornl_npd_potential,ornl_npd:TX00097,capacity_mw,2012-01-01T00:00:00Z,4.520391,all,CONROE DAM
+ornl_npd_potential,ornl_npd:TX00170,capacity_mw,2012-01-01T00:00:00Z,10.484084,all,BLACKBURN CROSSING DAM
+ornl_npd_potential,ornl_npd:TX00237,capacity_mw,2012-01-01T00:00:00Z,15.947989,all,JOE B HOGSETT DAM
+ornl_npd_potential,ornl_npd:TX00244,capacity_mw,2012-01-01T00:00:00Z,1.268459,all,MUD CREEK DAM
+ornl_npd_potential,ornl_npd:TX00330,capacity_mw,2012-01-01T00:00:00Z,1.144585,all,MURVAUL BAYOU DAM
+ornl_npd_potential,ornl_npd:TX00491,capacity_mw,2012-01-01T00:00:00Z,9.506048,all,IRON BRIDGE DAM
+ornl_npd_potential,ornl_npd:TX00785,capacity_mw,2012-01-01T00:00:00Z,6.05797,all,LAKE WORTH DAM
+ornl_npd_potential,ornl_npd:TX00837,capacity_mw,2012-01-01T00:00:00Z,6.132186,all,ROCKWALL-FORNEY DAM
+ornl_npd_potential,ornl_npd:TX01417,capacity_mw,2012-01-01T00:00:00Z,1.067429,all,LAKE LEON DAM
+ornl_npd_potential,ornl_npd:TX01496,capacity_mw,2012-01-01T00:00:00Z,4.886431,all,BRIDGEPORT DAM
+ornl_npd_potential,ornl_npd:TX01542,capacity_mw,2012-01-01T00:00:00Z,10.935615,all,LCRA DAM BAY CITY
+ornl_npd_potential,ornl_npd:TX01787,capacity_mw,2012-01-01T00:00:00Z,2.424295,all,MEDINA LAKE DAM
+ornl_npd_potential,ornl_npd:TX01788,capacity_mw,2012-01-01T00:00:00Z,2.438745,all,MEDINA DIVERSION LAKE DAM
+ornl_npd_potential,ornl_npd:TX01802,capacity_mw,2012-01-01T00:00:00Z,3.602769,all,UPPER NUECES LAKE DAM
+ornl_npd_potential,ornl_npd:TX01965,capacity_mw,2012-01-01T00:00:00Z,3.08983,all,International Diversion
+ornl_npd_potential,ornl_npd:TX01966,capacity_mw,2012-01-01T00:00:00Z,12.36291,all,American Diversion
+ornl_npd_potential,ornl_npd:TX02336,capacity_mw,2012-01-01T00:00:00Z,1.810617,all,TEMPLE CITY LAKE DAM
+ornl_npd_potential,ornl_npd:TX02480,capacity_mw,2012-01-01T00:00:00Z,3.539424,all,TIPS STATE PARK LAKE DAM
+ornl_npd_potential,ornl_npd:TX02561,capacity_mw,2012-01-01T00:00:00Z,1.744675,all,LAKE CORSICANA DAM
+ornl_npd_potential,ornl_npd:TX03416,capacity_mw,2012-01-01T00:00:00Z,30.669826,all,LAKE HOUSTON DAM
+ornl_npd_potential,ornl_npd:TX03453,capacity_mw,2012-01-01T00:00:00Z,1.40118,all,LAKE CHEROKEE DAM
+ornl_npd_potential,ornl_npd:TX03517,capacity_mw,2012-01-01T00:00:00Z,18.849959,all,ROBERT LEE DAM
+ornl_npd_potential,ornl_npd:TX03547,capacity_mw,2012-01-01T00:00:00Z,1.547329,all,MARTIN LAKE DAM
+ornl_npd_potential,ornl_npd:TX03549,capacity_mw,2012-01-01T00:00:00Z,1.040645,all,LAKE STRIKER DAM
+ornl_npd_potential,ornl_npd:TX03682,capacity_mw,2012-01-01T00:00:00Z,9.885126,all,SALT WATER BARRIER AND DIVERSION DAM
+ornl_npd_potential,ornl_npd:TX03823,capacity_mw,2012-01-01T00:00:00Z,152.014751,all,LIVINGSTON DAM
+ornl_npd_potential,ornl_npd:TX03895,capacity_mw,2012-01-01T00:00:00Z,42.169226,all,WESLEY E SEALE DAM
+ornl_npd_potential,ornl_npd:TX03956,capacity_mw,2012-01-01T00:00:00Z,37.422887,all,DE CORDOVA BEND DAM
+ornl_npd_potential,ornl_npd:TX04101,capacity_mw,2012-01-01T00:00:00Z,19.058557,all,LAKE BRAZOS DAM
+ornl_npd_potential,ornl_npd:TX04455,capacity_mw,2012-01-01T00:00:00Z,6.29058,all,STERLING C ROBERTSON DAM
+ornl_npd_potential,ornl_npd:TX04562,capacity_mw,2012-01-01T00:00:00Z,1.841253,all,ZEDLER DAM
+ornl_npd_potential,ornl_npd:TX04585,capacity_mw,2012-01-01T00:00:00Z,1.39257,all,BAYOU LOCO DAM
+ornl_npd_potential,ornl_npd:TX04744,capacity_mw,2012-01-01T00:00:00Z,1.131653,all,COLETO CREEK DAM
+ornl_npd_potential,ornl_npd:TX04779,capacity_mw,2012-01-01T00:00:00Z,10.428092,all,PALMETTO BEND DAM
+ornl_npd_potential,ornl_npd:TX04785,capacity_mw,2012-01-01T00:00:00Z,2.13447,all,FORT SHERMAN DAM
+ornl_npd_potential,ornl_npd:TX04942,capacity_mw,2012-01-01T00:00:00Z,1.022157,all,E S ROTHROCK TRUST LAKE NO 1 DAM
+ornl_npd_potential,ornl_npd:TX05020,capacity_mw,2012-01-01T00:00:00Z,1.732665,all,NUTT DAM
+ornl_npd_potential,ornl_npd:TX05827,capacity_mw,2012-01-01T00:00:00Z,1.114722,all,HAMILTON LOW WATER LAKE DAM
+ornl_npd_potential,ornl_npd:TX05891,capacity_mw,2012-01-01T00:00:00Z,2.213461,all,CALIFORNIA CROSSING DAM
+ornl_npd_potential,ornl_npd:TX07058,capacity_mw,2012-01-01T00:00:00Z,2.238982,all,NEW FRASIER DAM
+ornl_npd_potential,ornl_npd:TX08005,capacity_mw,2012-01-01T00:00:00Z,6.259323,all,GRANGER DAM AND LAKE
+ornl_npd_potential,ornl_npd:TX08006,capacity_mw,2012-01-01T00:00:00Z,2.356846,all,NORTH SAN GABRIEL DAM
+ornl_npd_potential,ornl_npd:TX08007,capacity_mw,2012-01-01T00:00:00Z,2.4275,all,JOE POOL LAKE
+ornl_npd_potential,ornl_npd:UT00272,capacity_mw,2012-01-01T00:00:00Z,3.95814,all,SEVIER BRIDGE
+ornl_npd_potential,ornl_npd:UT00608,capacity_mw,2012-01-01T00:00:00Z,4.865785,all,UPPER STILLWATER
+ornl_npd_potential,ornl_npd:UT10136,capacity_mw,2012-01-01T00:00:00Z,19.783108,all,STARVATION
+ornl_npd_potential,ornl_npd:VA00501,capacity_mw,2012-01-01T00:00:00Z,9.263242,all,GATHRIGHT DAM
+ornl_npd_potential,ornl_npd:VA05101,capacity_mw,2012-01-01T00:00:00Z,8.616109,all,JOHN W FLANNAGAN DAM
+ornl_npd_potential,ornl_npd:VA10703,capacity_mw,2012-01-01T00:00:00Z,1.219798,all,Goose Creek Dam
+ornl_npd_potential,ornl_npd:VT00001,capacity_mw,2012-01-01T00:00:00Z,7.207701,all,BALL MOUNTAIN DAM
+ornl_npd_potential,ornl_npd:VT00003,capacity_mw,2012-01-01T00:00:00Z,1.614209,all,NORTH SPRINGFIELD DAM
+ornl_npd_potential,ornl_npd:VT00004,capacity_mw,2012-01-01T00:00:00Z,1.859148,all,TOWNSHEND DAM
+ornl_npd_potential,ornl_npd:WA00002,capacity_mw,2012-01-01T00:00:00Z,2.448364,all,Wenas Dam
+ornl_npd_potential,ornl_npd:WA00137,capacity_mw,2012-01-01T00:00:00Z,1.91313,all,Chambers Creek Reservoir Dam
+ornl_npd_potential,ornl_npd:WA00139,capacity_mw,2012-01-01T00:00:00Z,1.967402,all,Steilacom Lake Dam
+ornl_npd_potential,ornl_npd:WA00143,capacity_mw,2012-01-01T00:00:00Z,2.722845,all,Deschutes Dam
+ornl_npd_potential,ornl_npd:WA00298,capacity_mw,2012-01-01T00:00:00Z,26.266816,all,HOWARD A HANSON DAM
+ornl_npd_potential,ornl_npd:WA00301,capacity_mw,2012-01-01T00:00:00Z,12.017114,all,HIRAM M. CHITTENDEN LOCKS & DAM
+ornl_npd_potential,ornl_npd:WA00555,capacity_mw,2012-01-01T00:00:00Z,6.315679,all,Barrier Dam
+ornl_npd_potential,ornl_npd:WA00556,capacity_mw,2012-01-01T00:00:00Z,4.997111,all,Osoyoos Lake Control Dam
+ornl_npd_potential,ornl_npd:WA01543,capacity_mw,2012-01-01T00:00:00Z,3.665804,all,Landsburg Diversion Dam
+ornl_npd_potential,ornl_npd:WA83004,capacity_mw,2012-01-01T00:00:00Z,6.102552,all,Fish Barrier Dam
+ornl_npd_potential,ornl_npd:WI00010,capacity_mw,2012-01-01T00:00:00Z,1.570547,all,EAU CLAIRE RIVER
+ornl_npd_potential,ornl_npd:WI00011,capacity_mw,2012-01-01T00:00:00Z,2.309576,all,ALTOONA
+ornl_npd_potential,ornl_npd:WI00296,capacity_mw,2012-01-01T00:00:00Z,1.281778,all,MONTEREY
+ornl_npd_potential,ornl_npd:WI00589,capacity_mw,2012-01-01T00:00:00Z,33.557125,all,LOCK & DAM NO 5
+ornl_npd_potential,ornl_npd:WI00647,capacity_mw,2012-01-01T00:00:00Z,3.992216,all,NEENAH
+ornl_npd_potential,ornl_npd:WI00727,capacity_mw,2012-01-01T00:00:00Z,25.250889,all,LOCK & DAM #4
+ornl_npd_potential,ornl_npd:WI00733,capacity_mw,2012-01-01T00:00:00Z,38.923264,all,LOCK & DAM #9
+ornl_npd_potential,ornl_npd:WI00802,capacity_mw,2012-01-01T00:00:00Z,22.830975,all,LOCK & DAM #6
+ornl_npd_potential,ornl_npd:WI00803,capacity_mw,2012-01-01T00:00:00Z,46.200151,all,LOCK & DAM #8
+ornl_npd_potential,ornl_npd:WI01249,capacity_mw,2012-01-01T00:00:00Z,68.753152,all,DUBUQUE NUMBER 11
+ornl_npd_potential,ornl_npd:WI10500,capacity_mw,2012-01-01T00:00:00Z,44.259898,all,LOCK & DAM #10
+ornl_npd_potential,ornl_npd:WV00049,capacity_mw,2012-01-01T00:00:00Z,2.715215,all,"STONEWALL JACKSON DAM,WV"
+ornl_npd_potential,ornl_npd:WV00701,capacity_mw,2012-01-01T00:00:00Z,20.292288,all,SUTTON DAM
+ornl_npd_potential,ornl_npd:WV00707,capacity_mw,2012-01-01T00:00:00Z,3.035518,all,BURNSVILLE LAKE DAM
+ornl_npd_potential,ornl_npd:WV03331,capacity_mw,2012-01-01T00:00:00Z,1.085015,all,West Milford Dam
+ornl_npd_potential,ornl_npd:WV03336,capacity_mw,2012-01-01T00:00:00Z,1.067676,all,Hartland Dam
+ornl_npd_potential,ornl_npd:WV06106,capacity_mw,2012-01-01T00:00:00Z,12.993086,all,MORGANTOWN LOCK AND DAM
+ornl_npd_potential,ornl_npd:WV06107,capacity_mw,2012-01-01T00:00:00Z,15.801999,all,HILDEBRAND LOCK AND DAM
+ornl_npd_potential,ornl_npd:WV06108,capacity_mw,2012-01-01T00:00:00Z,16.456433,all,OPEKISKA LOCK AND DAM
+ornl_npd_potential,ornl_npd:WV06514,capacity_mw,2012-01-01T00:00:00Z,1.176621,all,Old Cacapon Power Dam
+ornl_npd_potential,ornl_npd:WV07723,capacity_mw,2012-01-01T00:00:00Z,1.722746,all,Albright Bridge Dam
+ornl_npd_potential,ornl_npd:WV08512,capacity_mw,2012-01-01T00:00:00Z,1.646245,all,Hughes River # 21C Dam
+ornl_npd_potential,ornl_npd:WV08902,capacity_mw,2012-01-01T00:00:00Z,44.80768,all,BLUESTONE DAM
+ornl_npd_potential,ornl_npd:WV09101,capacity_mw,2012-01-01T00:00:00Z,46.993016,all,TYGART DAM
+ornl_npd_potential,ornl_npd:WV09901,capacity_mw,2012-01-01T00:00:00Z,2.092909,all,EAST LYNN DAM
+ornl_npd_potential,ornl_npd:WV10924,capacity_mw,2012-01-01T00:00:00Z,15.110986,all,R D BAILEY DAM
+ornl_npd_potential,ornl_npd:WY01197,capacity_mw,2012-01-01T00:00:00Z,1.487115,all,WOODRUFF NARROWS
+ornl_npd_potential,ornl_npd:WY01292,capacity_mw,2012-01-01T00:00:00Z,30.216884,all,GRAY REEF
+ornl_npd_potential,ornl_npd:WY01383,capacity_mw,2012-01-01T00:00:00Z,1.055609,all,WIND RIVER DIVERSION DIKE
+ornl_npd_potential,ornl_npd:WY01387,capacity_mw,2012-01-01T00:00:00Z,1.951845,all,BIG SANDY
+ornl_npd_potential,ornl_npd:WY01496,capacity_mw,2012-01-01T00:00:00Z,3.802675,all,GRAYROCKS
+ornl_npd_potential,ornl_npd:WY02304,capacity_mw,2012-01-01T00:00:00Z,1.057177,all,HIGH SAVERY
+ornl_npd_potential,ornl_npd:AL00017,potential_mwh_year,2012-01-01T00:00:00Z,6431.462186,mwh,BIG CREEK LAKE
+ornl_npd_potential,ornl_npd:AL00977,potential_mwh_year,2012-01-01T00:00:00Z,2555.818697,mwh,LAKE CATOMA DAM
+ornl_npd_potential,ornl_npd:AL01137,potential_mwh_year,2012-01-01T00:00:00Z,46082.4547,mwh,LAKE TUSCALOOSA DAM
+ornl_npd_potential,ornl_npd:AL01256,potential_mwh_year,2012-01-01T00:00:00Z,6968.154761,mwh,BAYVIEW LAKE
+ornl_npd_potential,ornl_npd:AL01429,potential_mwh_year,2012-01-01T00:00:00Z,119015.5423,mwh,A.I.SELDEN
+ornl_npd_potential,ornl_npd:AL01430,potential_mwh_year,2012-01-01T00:00:00Z,554822.4677,mwh,DEMOPOLIS LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01431,potential_mwh_year,2012-01-01T00:00:00Z,564511.459,mwh,COFFEEVILLE LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01433,potential_mwh_year,2012-01-01T00:00:00Z,128638.0783,mwh,GEORGE W ANDREWS LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01436,potential_mwh_year,2012-01-01T00:00:00Z,533297.3753,mwh,CLAIBORNE LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01981,potential_mwh_year,2012-01-01T00:00:00Z,125741.7509,mwh,WILLIAM BACON OLIVER REPLACEMENT
+ornl_npd_potential,ornl_npd:AL05901,potential_mwh_year,2012-01-01T00:00:00Z,13537.74399,mwh,Bear Creek
+ornl_npd_potential,ornl_npd:AL05902,potential_mwh_year,2012-01-01T00:00:00Z,15555.68432,mwh,Cedar Creek
+ornl_npd_potential,ornl_npd:AL05903,potential_mwh_year,2012-01-01T00:00:00Z,4560.679319,mwh,Little Bear Creek
+ornl_npd_potential,ornl_npd:AL09301,potential_mwh_year,2012-01-01T00:00:00Z,8121.66221,mwh,Upper Bear Creek
+ornl_npd_potential,ornl_npd:AR00157,potential_mwh_year,2012-01-01T00:00:00Z,26096.18176,mwh,BLUE MOUNTAIN
+ornl_npd_potential,ornl_npd:AR00158,potential_mwh_year,2012-01-01T00:00:00Z,33447.98501,mwh,NIMROD
+ornl_npd_potential,ornl_npd:AR00166,potential_mwh_year,2012-01-01T00:00:00Z,490195.2789,mwh,COL CHARLES D. MAYNARD LOCK AND DAM
+ornl_npd_potential,ornl_npd:AR00167,potential_mwh_year,2012-01-01T00:00:00Z,404006.7564,mwh,EMMETT SANDERS LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00168,potential_mwh_year,2012-01-01T00:00:00Z,607435.9107,mwh,JOE HARDIN LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00170,potential_mwh_year,2012-01-01T00:00:00Z,454987.9918,mwh,TOAD SUCK FERRY LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00172,potential_mwh_year,2012-01-01T00:00:00Z,517744.8109,mwh,DAVID D. TERRY LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00288,potential_mwh_year,2012-01-01T00:00:00Z,4272.226855,mwh,LAKE SEQUOYAH
+ornl_npd_potential,ornl_npd:AR00536,potential_mwh_year,2012-01-01T00:00:00Z,316457.966,mwh,MILLWOOD DAM
+ornl_npd_potential,ornl_npd:AR01157,potential_mwh_year,2012-01-01T00:00:00Z,3510.732376,mwh,MAMMOTH SPRINGS DAM 3
+ornl_npd_potential,ornl_npd:AR01200,potential_mwh_year,2012-01-01T00:00:00Z,14326.20538,mwh,GILLHAM
+ornl_npd_potential,ornl_npd:AR01201,potential_mwh_year,2012-01-01T00:00:00Z,26339.21644,mwh,DEQUEEN
+ornl_npd_potential,ornl_npd:AR01319,potential_mwh_year,2012-01-01T00:00:00Z,99481.659,mwh,LOCK AND DAM NO 1
+ornl_npd_potential,ornl_npd:AR01320,potential_mwh_year,2012-01-01T00:00:00Z,97207.02329,mwh,LOCK AND DAM NO 2
+ornl_npd_potential,ornl_npd:AR01321,potential_mwh_year,2012-01-01T00:00:00Z,96246.81049,mwh,LOCK AND DAM NO 3
+ornl_npd_potential,ornl_npd:AR01514,potential_mwh_year,2012-01-01T00:00:00Z,152283.8368,mwh,FELSENTHAL LOCK & DAM
+ornl_npd_potential,ornl_npd:AR01545,potential_mwh_year,2012-01-01T00:00:00Z,351040.6326,mwh,MONTGOMERY POINT LOCK & DAM
+ornl_npd_potential,ornl_npd:AZ10002,potential_mwh_year,2012-01-01T00:00:00Z,6854.763637,mwh,PAINTED ROCK DAM
+ornl_npd_potential,ornl_npd:AZ10005,potential_mwh_year,2012-01-01T00:00:00Z,74985.48094,mwh,Morelos Diversion
+ornl_npd_potential,ornl_npd:AZ10308,potential_mwh_year,2012-01-01T00:00:00Z,50857.6219,mwh,BARTLETT
+ornl_npd_potential,ornl_npd:AZ10310,potential_mwh_year,2012-01-01T00:00:00Z,33161.31584,mwh,HORSESHOE
+ornl_npd_potential,ornl_npd:AZ10314,potential_mwh_year,2012-01-01T00:00:00Z,161670.3588,mwh,PALO VERDE DIVERSION
+ornl_npd_potential,ornl_npd:AZ10316,potential_mwh_year,2012-01-01T00:00:00Z,13768.86563,mwh,GRANITE REEF DIVERSION
+ornl_npd_potential,ornl_npd:AZ82203,potential_mwh_year,2012-01-01T00:00:00Z,11358.60288,mwh,ALAMO DAM
+ornl_npd_potential,ornl_npd:CA00030,potential_mwh_year,2012-01-01T00:00:00Z,18586.84607,mwh,Benbow
+ornl_npd_potential,ornl_npd:CA00032,potential_mwh_year,2012-01-01T00:00:00Z,5407.735305,mwh,Frenchman
+ornl_npd_potential,ornl_npd:CA00034,potential_mwh_year,2012-01-01T00:00:00Z,131764.9286,mwh,Fish Barrier
+ornl_npd_potential,ornl_npd:CA00226,potential_mwh_year,2012-01-01T00:00:00Z,51976.74788,mwh,Anderson Cottonwood
+ornl_npd_potential,ornl_npd:CA00244,potential_mwh_year,2012-01-01T00:00:00Z,10073.13611,mwh,Shasta River
+ornl_npd_potential,ornl_npd:CA00260,potential_mwh_year,2012-01-01T00:00:00Z,19797.78361,mwh,Goodwin
+ornl_npd_potential,ornl_npd:CA00301,potential_mwh_year,2012-01-01T00:00:00Z,18966.01286,mwh,Peoples Weir
+ornl_npd_potential,ornl_npd:CA00716,potential_mwh_year,2012-01-01T00:00:00Z,13862.50589,mwh,Last Chance Weir
+ornl_npd_potential,ornl_npd:CA00791,potential_mwh_year,2012-01-01T00:00:00Z,15187.29815,mwh,Healdsburg Recreation
+ornl_npd_potential,ornl_npd:CA00849,potential_mwh_year,2012-01-01T00:00:00Z,16822.64883,mwh,Russian River No 1
+ornl_npd_potential,ornl_npd:CA00886,potential_mwh_year,2012-01-01T00:00:00Z,6942.414912,mwh,Mendota Diversion
+ornl_npd_potential,ornl_npd:CA01086,potential_mwh_year,2012-01-01T00:00:00Z,7535.918919,mwh,Camp Far West Diversion
+ornl_npd_potential,ornl_npd:CA01461,potential_mwh_year,2012-01-01T00:00:00Z,11465.62604,mwh,New Woodbridge Diversion
+ornl_npd_potential,ornl_npd:CA10110,potential_mwh_year,2012-01-01T00:00:00Z,23069.68739,mwh,NORTH FORK DAM
+ornl_npd_potential,ornl_npd:CA10135,potential_mwh_year,2012-01-01T00:00:00Z,4287.959281,mwh,BOCA
+ornl_npd_potential,ornl_npd:CA10180,potential_mwh_year,2012-01-01T00:00:00Z,5336.279443,mwh,PUTAH DIVERSION
+ornl_npd_potential,ornl_npd:CA10197,potential_mwh_year,2012-01-01T00:00:00Z,18208.4972,mwh,TWITCHELL
+ornl_npd_potential,ornl_npd:CA10243,potential_mwh_year,2012-01-01T00:00:00Z,11190.39986,mwh,BUCHANAN DAM
+ornl_npd_potential,ornl_npd:CA10244,potential_mwh_year,2012-01-01T00:00:00Z,9324.277256,mwh,HIDDEN DAM
+ornl_npd_potential,ornl_npd:CA10324,potential_mwh_year,2012-01-01T00:00:00Z,7989.897654,mwh,Seven Oaks
+ornl_npd_potential,ornl_npd:CO00050,potential_mwh_year,2012-01-01T00:00:00Z,16994.98189,mwh,TRINIDAD
+ornl_npd_potential,ornl_npd:CO00357,potential_mwh_year,2012-01-01T00:00:00Z,59770.87165,mwh,CHEESMAN
+ornl_npd_potential,ornl_npd:CO00359,potential_mwh_year,2012-01-01T00:00:00Z,31403.24825,mwh,ELEVEN MILE CANYON
+ornl_npd_potential,ornl_npd:CO00976,potential_mwh_year,2012-01-01T00:00:00Z,3417.267431,mwh,ELKHEAD CREEK
+ornl_npd_potential,ornl_npd:CO01281,potential_mwh_year,2012-01-01T00:00:00Z,97750.08856,mwh,CHATFIELD DAM
+ornl_npd_potential,ornl_npd:CO01283,potential_mwh_year,2012-01-01T00:00:00Z,247621.8682,mwh,JOHN MARTIN DAM & RESERVOIR
+ornl_npd_potential,ornl_npd:CO01656,potential_mwh_year,2012-01-01T00:00:00Z,9841.125711,mwh,GRANBY
+ornl_npd_potential,ornl_npd:CO02140,potential_mwh_year,2012-01-01T00:00:00Z,6993.801902,mwh,LAKE CATAMOUNT
+ornl_npd_potential,ornl_npd:CO02593,potential_mwh_year,2012-01-01T00:00:00Z,4267.627483,mwh,WINDY GAP
+ornl_npd_potential,ornl_npd:CO02788,potential_mwh_year,2012-01-01T00:00:00Z,15605.29142,mwh,RITSCHARD
+ornl_npd_potential,ornl_npd:CT00376,potential_mwh_year,2012-01-01T00:00:00Z,6461.099556,mwh,SAVILLE DAM
+ornl_npd_potential,ornl_npd:CT00378,potential_mwh_year,2012-01-01T00:00:00Z,21261.61236,mwh,PHELPS DAM - NEPAUG RESERVOIR
+ornl_npd_potential,ornl_npd:CT00501,potential_mwh_year,2012-01-01T00:00:00Z,15330.26047,mwh,THOMASTON DAM
+ornl_npd_potential,ornl_npd:CT00502,potential_mwh_year,2012-01-01T00:00:00Z,12920.32413,mwh,WEST THOMPSON DAM
+ornl_npd_potential,ornl_npd:CT00583,potential_mwh_year,2012-01-01T00:00:00Z,133883.9331,mwh,ENFIELD DAM
+ornl_npd_potential,ornl_npd:FL00103,potential_mwh_year,2012-01-01T00:00:00Z,28166.93961,mwh,DEAD LAKES DAM
+ornl_npd_potential,ornl_npd:FL00145,potential_mwh_year,2012-01-01T00:00:00Z,17685.91303,mwh,MOSS BLUFF LOCK AND SPILLWAY
+ornl_npd_potential,ornl_npd:FL00156,potential_mwh_year,2012-01-01T00:00:00Z,64597.70127,mwh,RODMAN DAM AND SPILLWAY
+ornl_npd_potential,ornl_npd:FL00169,potential_mwh_year,2012-01-01T00:00:00Z,11958.10608,mwh,CITY OF TAMPA WATERWORKS DAM
+ornl_npd_potential,ornl_npd:FL00268,potential_mwh_year,2012-01-01T00:00:00Z,6224.320879,mwh,STRUCTURE 61
+ornl_npd_potential,ornl_npd:FL00271,potential_mwh_year,2012-01-01T00:00:00Z,26657.76169,mwh,STRUCTURE 65
+ornl_npd_potential,ornl_npd:FL00286,potential_mwh_year,2012-01-01T00:00:00Z,30940.61717,mwh,STRUCTURE 65B
+ornl_npd_potential,ornl_npd:FL00287,potential_mwh_year,2012-01-01T00:00:00Z,31791.99823,mwh,STRUCTURE 65C
+ornl_npd_potential,ornl_npd:FL00288,potential_mwh_year,2012-01-01T00:00:00Z,45688.00085,mwh,STRUCTURE 65D
+ornl_npd_potential,ornl_npd:FL00291,potential_mwh_year,2012-01-01T00:00:00Z,3110.718075,mwh,STRUCTURE 193 (HURRICANE GATE NO.6)
+ornl_npd_potential,ornl_npd:FL00302,potential_mwh_year,2012-01-01T00:00:00Z,6535.49628,mwh,PUMPING STATION 131 AND LOCK
+ornl_npd_potential,ornl_npd:FL00424,potential_mwh_year,2012-01-01T00:00:00Z,6708.169216,mwh,STRUCTURE 78
+ornl_npd_potential,ornl_npd:FL00425,potential_mwh_year,2012-01-01T00:00:00Z,38678.57416,mwh,STRUCTURE 80
+ornl_npd_potential,ornl_npd:FL00708,potential_mwh_year,2012-01-01T00:00:00Z,5769.873044,mwh,EUGENE J BURRELL LOCK AND DAM
+ornl_npd_potential,ornl_npd:GA00201,potential_mwh_year,2012-01-01T00:00:00Z,5799.929114,mwh,LAKE TOBESOFKEE DAM
+ornl_npd_potential,ornl_npd:GA01473,potential_mwh_year,2012-01-01T00:00:00Z,10243.50098,mwh,DANIELL LAKE DAM
+ornl_npd_potential,ornl_npd:GA01591,potential_mwh_year,2012-01-01T00:00:00Z,3059.316927,mwh,REED BINGHAM PARK LAKE DAM
+ornl_npd_potential,ornl_npd:GA01703,potential_mwh_year,2012-01-01T00:00:00Z,57644.79433,mwh,NEW SAVANNAH BLUFF LOCK AND DAM
+ornl_npd_potential,ornl_npd:GA02794,potential_mwh_year,2012-01-01T00:00:00Z,4495.473719,mwh,AVERETT LAKE DAM
+ornl_npd_potential,ornl_npd:GA05180,potential_mwh_year,2012-01-01T00:00:00Z,51074.07859,mwh,EAGLE AND PHOENIX MILL LAKE DAM
+ornl_npd_potential,ornl_npd:GA05183,potential_mwh_year,2012-01-01T00:00:00Z,3506.636505,mwh,WIDGEON LAKE DAM
+ornl_npd_potential,ornl_npd:IA00004,potential_mwh_year,2012-01-01T00:00:00Z,254970.827,mwh,MISSISSIPPI RIVER DAM 12
+ornl_npd_potential,ornl_npd:IA00005,potential_mwh_year,2012-01-01T00:00:00Z,324200.9786,mwh,MISSISSIPPI RIVER DAM 13
+ornl_npd_potential,ornl_npd:IA00006,potential_mwh_year,2012-01-01T00:00:00Z,295121.4323,mwh,MISSISSIPPI RIVER DAM 14
+ornl_npd_potential,ornl_npd:IA00008,potential_mwh_year,2012-01-01T00:00:00Z,271253.1978,mwh,MISSISSIPPI RIVER DAM 16
+ornl_npd_potential,ornl_npd:IA00009,potential_mwh_year,2012-01-01T00:00:00Z,241587.9769,mwh,MISSISSIPPI RIVER DAM 17
+ornl_npd_potential,ornl_npd:IA00012,potential_mwh_year,2012-01-01T00:00:00Z,91880.20231,mwh,CORALVILLE DAM
+ornl_npd_potential,ornl_npd:IA00013,potential_mwh_year,2012-01-01T00:00:00Z,325848.5387,mwh,RED ROCK DAM
+ornl_npd_potential,ornl_npd:IA00017,potential_mwh_year,2012-01-01T00:00:00Z,119400.1646,mwh,SAYLORVILLE DAM
+ornl_npd_potential,ornl_npd:IA00415,potential_mwh_year,2012-01-01T00:00:00Z,5700.535896,mwh,LAKE PANORAMA DAM
+ornl_npd_potential,ornl_npd:IA01213,potential_mwh_year,2012-01-01T00:00:00Z,11399.57879,mwh,CEDAR FALLS MILLDAM
+ornl_npd_potential,ornl_npd:IA01267,potential_mwh_year,2012-01-01T00:00:00Z,6123.79313,mwh,ADEL MILLDAM
+ornl_npd_potential,ornl_npd:IA01269,potential_mwh_year,2012-01-01T00:00:00Z,5767.129058,mwh,BOONE MILLDAM
+ornl_npd_potential,ornl_npd:IA01270,potential_mwh_year,2012-01-01T00:00:00Z,11163.50204,mwh,CEDAR RAPIDS MILLDAM IEL&P
+ornl_npd_potential,ornl_npd:IA01275,potential_mwh_year,2012-01-01T00:00:00Z,9165.393762,mwh,CORALVILLE MILLDAM
+ornl_npd_potential,ornl_npd:IA01276,potential_mwh_year,2012-01-01T00:00:00Z,11503.48738,mwh,DES MOINES-SCOTT STREET MILLDAM
+ornl_npd_potential,ornl_npd:IA01286,potential_mwh_year,2012-01-01T00:00:00Z,18076.90874,mwh,DES MOINES-CENTER STREET MILLDAM
+ornl_npd_potential,ornl_npd:IA01288,potential_mwh_year,2012-01-01T00:00:00Z,6412.651324,mwh,DECORAH LOWER MILLDAM
+ornl_npd_potential,ornl_npd:IA01290,potential_mwh_year,2012-01-01T00:00:00Z,8819.811008,mwh,FORT DODGE MILLDAM
+ornl_npd_potential,ornl_npd:IA01292,potential_mwh_year,2012-01-01T00:00:00Z,5733.886801,mwh,FRASER MILLDAM
+ornl_npd_potential,ornl_npd:IA01297,potential_mwh_year,2012-01-01T00:00:00Z,5399.349287,mwh,HATWICK LAKE DAM
+ornl_npd_potential,ornl_npd:IA01314,potential_mwh_year,2012-01-01T00:00:00Z,5558.467029,mwh,NASHUA MILLDAM
+ornl_npd_potential,ornl_npd:IA01315,potential_mwh_year,2012-01-01T00:00:00Z,8826.938607,mwh,OAKLAND MILLS DAM
+ornl_npd_potential,ornl_npd:IA01320,potential_mwh_year,2012-01-01T00:00:00Z,7315.555141,mwh,WATERLOO MILLDAM
+ornl_npd_potential,ornl_npd:IA03064,potential_mwh_year,2012-01-01T00:00:00Z,14706.06777,mwh,BURLINGTON STREET DAM
+ornl_npd_potential,ornl_npd:IA03065,potential_mwh_year,2012-01-01T00:00:00Z,11675.15382,mwh,PALISADES-KEPLER DAM
+ornl_npd_potential,ornl_npd:ID00181,potential_mwh_year,2012-01-01T00:00:00Z,12982.33069,mwh,MACKAY
+ornl_npd_potential,ornl_npd:ID00233,potential_mwh_year,2012-01-01T00:00:00Z,4070.891293,mwh,OAKLEY
+ornl_npd_potential,ornl_npd:IL00001,potential_mwh_year,2012-01-01T00:00:00Z,19681.02916,mwh,BRANDON ROAD LOCK & DAM
+ornl_npd_potential,ornl_npd:IL00002,potential_mwh_year,2012-01-01T00:00:00Z,76761.81604,mwh,DRESDEN ISLAND LOCK & DAM
+ornl_npd_potential,ornl_npd:IL00115,potential_mwh_year,2012-01-01T00:00:00Z,87553.91256,mwh,KASKASKIA LOCK & DAM
+ornl_npd_potential,ornl_npd:IL00118,potential_mwh_year,2012-01-01T00:00:00Z,35407.30449,mwh,LAKE SHELBYVILLE DAM
+ornl_npd_potential,ornl_npd:IL00146,potential_mwh_year,2012-01-01T00:00:00Z,9776.907701,mwh,LAKE DECATUR DAM
+ornl_npd_potential,ornl_npd:IL00525,potential_mwh_year,2012-01-01T00:00:00Z,4609.379671,mwh,LAKE VERMILION DAM
+ornl_npd_potential,ornl_npd:IL00712,potential_mwh_year,2012-01-01T00:00:00Z,7980.504433,mwh,RIVERVIEW DAM
+ornl_npd_potential,ornl_npd:IL01010,potential_mwh_year,2012-01-01T00:00:00Z,23913.37098,mwh,OREGON DAM
+ornl_npd_potential,ornl_npd:IL01014,potential_mwh_year,2012-01-01T00:00:00Z,70529.26553,mwh,PEORIA LOCK & DAM
+ornl_npd_potential,ornl_npd:IL01015,potential_mwh_year,2012-01-01T00:00:00Z,108540.3884,mwh,LA GRANGE LOCK & DAM
+ornl_npd_potential,ornl_npd:IL01073,potential_mwh_year,2012-01-01T00:00:00Z,5219.504286,mwh,CLINTON POWER STATION/CLINTON LAKE DAM
+ornl_npd_potential,ornl_npd:IL50073,potential_mwh_year,2012-01-01T00:00:00Z,429950.087,mwh,LOCK AND DAM 15
+ornl_npd_potential,ornl_npd:IL50075,potential_mwh_year,2012-01-01T00:00:00Z,343930.2065,mwh,LOCK AND DAM 18
+ornl_npd_potential,ornl_npd:IL50077,potential_mwh_year,2012-01-01T00:00:00Z,1467886.175,mwh,MELVIN PRICE LOCKS & DAM
+ornl_npd_potential,ornl_npd:IN00012,potential_mwh_year,2012-01-01T00:00:00Z,7270.28206,mwh,CEDARVILLE DAM
+ornl_npd_potential,ornl_npd:IN00021,potential_mwh_year,2012-01-01T00:00:00Z,6050.994776,mwh,VERSAILLES STATE PARK DAM
+ornl_npd_potential,ornl_npd:IN00084,potential_mwh_year,2012-01-01T00:00:00Z,9217.478935,mwh,EAGLE CREEK RESERVOIR DAM
+ornl_npd_potential,ornl_npd:IN00356,potential_mwh_year,2012-01-01T00:00:00Z,5275.583032,mwh,GEIST RESERVOIR DAM
+ornl_npd_potential,ornl_npd:IN00806,potential_mwh_year,2012-01-01T00:00:00Z,13563.62789,mwh,BALL BAND DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN00810,potential_mwh_year,2012-01-01T00:00:00Z,7031.601341,mwh,HOSEY (MAUMEE RIVER) DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03001,potential_mwh_year,2012-01-01T00:00:00Z,33060.17441,mwh,MONROE LAKE DAM
+ornl_npd_potential,ornl_npd:IN03002,potential_mwh_year,2012-01-01T00:00:00Z,10177.91371,mwh,CAGLES MILL LAKE DAM
+ornl_npd_potential,ornl_npd:IN03003,potential_mwh_year,2012-01-01T00:00:00Z,10062.72029,mwh,CECIL M HARDEN LAKE DAM
+ornl_npd_potential,ornl_npd:IN03004,potential_mwh_year,2012-01-01T00:00:00Z,57792.0395,mwh,MISSISSINEWA LAKE DAM
+ornl_npd_potential,ornl_npd:IN03005,potential_mwh_year,2012-01-01T00:00:00Z,36740.96442,mwh,SALAMONIE LAKE DAM
+ornl_npd_potential,ornl_npd:IN03006,potential_mwh_year,2012-01-01T00:00:00Z,37246.44327,mwh,J. EDWARD ROUSH LAKE DAM
+ornl_npd_potential,ornl_npd:IN03017,potential_mwh_year,2012-01-01T00:00:00Z,35397.26891,mwh,BROOKVILLE LAKE DAM
+ornl_npd_potential,ornl_npd:IN03018,potential_mwh_year,2012-01-01T00:00:00Z,12289.8001,mwh,PATOKA LAKE DAM
+ornl_npd_potential,ornl_npd:IN03176,potential_mwh_year,2012-01-01T00:00:00Z,5343.80443,mwh,BROAD RIPPLE DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03351,potential_mwh_year,2012-01-01T00:00:00Z,8208.097203,mwh,HARDING ST. POWER PLANT DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03389,potential_mwh_year,2012-01-01T00:00:00Z,5573.512824,mwh,EMERICHSVILLE DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03664,potential_mwh_year,2012-01-01T00:00:00Z,9565.235668,mwh,SEYMOUR WATER CO. DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03772,potential_mwh_year,2012-01-01T00:00:00Z,8436.094422,mwh,WEST FORK WHITE RIVER DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:IN03780,potential_mwh_year,2012-01-01T00:00:00Z,12723.52009,mwh,WHITE RIVER DAM (IN-CHANNEL)
+ornl_npd_potential,ornl_npd:KS00003,potential_mwh_year,2012-01-01T00:00:00Z,15008.46762,mwh,FALL RIVER LAKE
+ornl_npd_potential,ornl_npd:KS00004,potential_mwh_year,2012-01-01T00:00:00Z,61717.26413,mwh,JOHN REDMOND LAKE
+ornl_npd_potential,ornl_npd:KS00005,potential_mwh_year,2012-01-01T00:00:00Z,4044.88118,mwh,KANOPOLIS DAM
+ornl_npd_potential,ornl_npd:KS00007,potential_mwh_year,2012-01-01T00:00:00Z,12673.62229,mwh,MELVERN DAM
+ornl_npd_potential,ornl_npd:KS00008,potential_mwh_year,2012-01-01T00:00:00Z,12887.03869,mwh,MILFORD DAM
+ornl_npd_potential,ornl_npd:KS00009,potential_mwh_year,2012-01-01T00:00:00Z,11717.00356,mwh,PERRY DAM
+ornl_npd_potential,ornl_npd:KS00011,potential_mwh_year,2012-01-01T00:00:00Z,18411.05138,mwh,TORONTO LAKE
+ornl_npd_potential,ornl_npd:KS00012,potential_mwh_year,2012-01-01T00:00:00Z,40878.50032,mwh,TUTTLE CREEK DAM
+ornl_npd_potential,ornl_npd:KS00021,potential_mwh_year,2012-01-01T00:00:00Z,6352.407913,mwh,GLEN ELDER
+ornl_npd_potential,ornl_npd:KS02984,potential_mwh_year,2012-01-01T00:00:00Z,21090.78303,mwh,LOWELL DAM
+ornl_npd_potential,ornl_npd:KY00119,potential_mwh_year,2012-01-01T00:00:00Z,4559.724055,mwh,CORBIN RESERVOIR DAM
+ornl_npd_potential,ornl_npd:KY01106,potential_mwh_year,2012-01-01T00:00:00Z,86411.88542,mwh,STEVE BOONE
+ornl_npd_potential,ornl_npd:KY01170,potential_mwh_year,2012-01-01T00:00:00Z,78523.56764,mwh,KY RIVER LOCK & DAM NO 10
+ornl_npd_potential,ornl_npd:KY01198,potential_mwh_year,2012-01-01T00:00:00Z,88093.01911,mwh,KENTUCKY RIVER LOCK & DAM 5
+ornl_npd_potential,ornl_npd:KY01199,potential_mwh_year,2012-01-01T00:00:00Z,78174.57494,mwh,KENTUCKY RIVER LOCK & DAM 6
+ornl_npd_potential,ornl_npd:KY01201,potential_mwh_year,2012-01-01T00:00:00Z,84552.80283,mwh,KENTUCKY RIVER LOCK & DAM 8
+ornl_npd_potential,ornl_npd:KY01202,potential_mwh_year,2012-01-01T00:00:00Z,75429.02626,mwh,KENTUCKY RIVER LOCK & DAM 9
+ornl_npd_potential,ornl_npd:KY01203,potential_mwh_year,2012-01-01T00:00:00Z,59251.74581,mwh,KENTUCKY RIVER LOCK & DAM 11
+ornl_npd_potential,ornl_npd:KY01204,potential_mwh_year,2012-01-01T00:00:00Z,51382.09678,mwh,KENTUCKY RIVER LOCK & DAM 12
+ornl_npd_potential,ornl_npd:KY01205,potential_mwh_year,2012-01-01T00:00:00Z,51198.6744,mwh,KENTUCKY RIVER LOCK & DAM 13
+ornl_npd_potential,ornl_npd:KY01206,potential_mwh_year,2012-01-01T00:00:00Z,46824.90814,mwh,KENTUCKY RIVER LOCK & DAM 14
+ornl_npd_potential,ornl_npd:KY03002,potential_mwh_year,2012-01-01T00:00:00Z,62029.28415,mwh,GREEN RIVER LOCK & DAM 1
+ornl_npd_potential,ornl_npd:KY03003,potential_mwh_year,2012-01-01T00:00:00Z,85091.22668,mwh,GREEN RIVER LOCK & DAM 2
+ornl_npd_potential,ornl_npd:KY03004,potential_mwh_year,2012-01-01T00:00:00Z,83353.11519,mwh,GREEN RIVER LOCK & DAM 3
+ornl_npd_potential,ornl_npd:KY03005,potential_mwh_year,2012-01-01T00:00:00Z,53481.03471,mwh,GREEN RIVER LOCK & DAM 5
+ornl_npd_potential,ornl_npd:KY03006,potential_mwh_year,2012-01-01T00:00:00Z,46258.49666,mwh,GREEN RIVER LOCK & DAM 6
+ornl_npd_potential,ornl_npd:KY03007,potential_mwh_year,2012-01-01T00:00:00Z,70775.38483,mwh,GREEN RIVER LAKE DAM
+ornl_npd_potential,ornl_npd:KY03009,potential_mwh_year,2012-01-01T00:00:00Z,93766.10076,mwh,BARREN RIVER LAKE DAM
+ornl_npd_potential,ornl_npd:KY03011,potential_mwh_year,2012-01-01T00:00:00Z,57418.34807,mwh,NOLIN LAKE DAM
+ornl_npd_potential,ornl_npd:KY03012,potential_mwh_year,2012-01-01T00:00:00Z,35084.71695,mwh,ROUGH RIVER LAKE DAM
+ornl_npd_potential,ornl_npd:KY03027,potential_mwh_year,2012-01-01T00:00:00Z,19310.39903,mwh,BUCKHORN LAKE DAM
+ornl_npd_potential,ornl_npd:KY03028,potential_mwh_year,2012-01-01T00:00:00Z,52180.14339,mwh,FISHTRAP DAM
+ornl_npd_potential,ornl_npd:KY03029,potential_mwh_year,2012-01-01T00:00:00Z,133164.6513,mwh,DEWEY DAM
+ornl_npd_potential,ornl_npd:KY03030,potential_mwh_year,2012-01-01T00:00:00Z,12528.10867,mwh,GRAYSON DAM
+ornl_npd_potential,ornl_npd:KY03041,potential_mwh_year,2012-01-01T00:00:00Z,2078454.453,mwh,OHIO RIVER LOCKS & DAM 52
+ornl_npd_potential,ornl_npd:KY03042,potential_mwh_year,2012-01-01T00:00:00Z,2084906.651,mwh,OHIO RIVER LOCKS & DAM 53
+ornl_npd_potential,ornl_npd:KY03051,potential_mwh_year,2012-01-01T00:00:00Z,25518.7343,mwh,TAYLORSVILLE LAKE DAM
+ornl_npd_potential,ornl_npd:KY03055,potential_mwh_year,2012-01-01T00:00:00Z,53157.90322,mwh,CAVE RUN LAKE DAM
+ornl_npd_potential,ornl_npd:KY03059,potential_mwh_year,2012-01-01T00:00:00Z,1340348.229,mwh,NEWBURGH LOCKS & DAM
+ornl_npd_potential,ornl_npd:KY03060,potential_mwh_year,2012-01-01T00:00:00Z,1661216.086,mwh,JOHN T. MYERS LOCKS & DAM
+ornl_npd_potential,ornl_npd:KY03061,potential_mwh_year,2012-01-01T00:00:00Z,5110.977895,mwh,MARTINS FORK DAM
+ornl_npd_potential,ornl_npd:KY82201,potential_mwh_year,2012-01-01T00:00:00Z,10004.76252,mwh,YATESVILLE DAM
+ornl_npd_potential,ornl_npd:KY82202,potential_mwh_year,2012-01-01T00:00:00Z,8022.416738,mwh,PAINTSVILLE DAM
+ornl_npd_potential,ornl_npd:LA00001,potential_mwh_year,2012-01-01T00:00:00Z,4156.719178,mwh,LOWER ANACOCO DAM
+ornl_npd_potential,ornl_npd:LA00002,potential_mwh_year,2012-01-01T00:00:00Z,39117.11652,mwh,LAKE BISTINEAU
+ornl_npd_potential,ornl_npd:LA00006,potential_mwh_year,2012-01-01T00:00:00Z,7085.34858,mwh,BUNDICKS CREEK DAM
+ornl_npd_potential,ornl_npd:LA00011,potential_mwh_year,2012-01-01T00:00:00Z,5083.615875,mwh,LAKE CLAIBORNE
+ornl_npd_potential,ornl_npd:LA00012,potential_mwh_year,2012-01-01T00:00:00Z,5745.216011,mwh,BAYOU COCODRIE DAM
+ornl_npd_potential,ornl_npd:LA00013,potential_mwh_year,2012-01-01T00:00:00Z,3950.475834,mwh,CYPRESS BLACK BAYOU SITE NO 1
+ornl_npd_potential,ornl_npd:LA00015,potential_mwh_year,2012-01-01T00:00:00Z,47857.22168,mwh,BAYOU DARBONNE DAM + RESERVOIR
+ornl_npd_potential,ornl_npd:LA00018,potential_mwh_year,2012-01-01T00:00:00Z,4477.488241,mwh,IATT LAKE DAM
+ornl_npd_potential,ornl_npd:LA00026,potential_mwh_year,2012-01-01T00:00:00Z,5207.761054,mwh,SALINE LAKE DAM
+ornl_npd_potential,ornl_npd:LA00029,potential_mwh_year,2012-01-01T00:00:00Z,3904.654566,mwh,TURKEY CREEK DAM
+ornl_npd_potential,ornl_npd:LA00089,potential_mwh_year,2012-01-01T00:00:00Z,13847.32388,mwh,PEARL RIVER LOCK #1 & SPILLWAY
+ornl_npd_potential,ornl_npd:LA00094,potential_mwh_year,2012-01-01T00:00:00Z,6271.941797,mwh,CORNEY DAM
+ornl_npd_potential,ornl_npd:LA00174,potential_mwh_year,2012-01-01T00:00:00Z,68370.6719,mwh,LITTLE RIVER CLOSURE DAM
+ornl_npd_potential,ornl_npd:LA00175,potential_mwh_year,2012-01-01T00:00:00Z,462472.0438,mwh,JONESVILLE LOCK & DAM
+ornl_npd_potential,ornl_npd:LA00177,potential_mwh_year,2012-01-01T00:00:00Z,195334.2995,mwh,COLUMBIA LOCK & DAM
+ornl_npd_potential,ornl_npd:LA00179,potential_mwh_year,2012-01-01T00:00:00Z,25625.0496,mwh,BAYOU BODCAU DAM
+ornl_npd_potential,ornl_npd:LA00180,potential_mwh_year,2012-01-01T00:00:00Z,6959.173542,mwh,WALLACE LAKE DAM
+ornl_npd_potential,ornl_npd:LA00181,potential_mwh_year,2012-01-01T00:00:00Z,40178.13349,mwh,CADDO DAM
+ornl_npd_potential,ornl_npd:LA00346,potential_mwh_year,2012-01-01T00:00:00Z,4657.899515,mwh,CROSS LAKE DAM AND SPILLWAY
+ornl_npd_potential,ornl_npd:LA00386,potential_mwh_year,2012-01-01T00:00:00Z,12702.25056,mwh,BLACK LAKE BAYOU RESERVOIR
+ornl_npd_potential,ornl_npd:LA00580,potential_mwh_year,2012-01-01T00:00:00Z,395824.9595,mwh,"JOE D. WAGGONNER, JR. LOCK & DAM"
+ornl_npd_potential,ornl_npd:LA00581,potential_mwh_year,2012-01-01T00:00:00Z,471522.367,mwh,JOHN OVERTON LOCK AND DAM
+ornl_npd_potential,ornl_npd:LA00582,potential_mwh_year,2012-01-01T00:00:00Z,587079.5011,mwh,RED RIVER W.W. LOCK & DAM #3
+ornl_npd_potential,ornl_npd:LA00583,potential_mwh_year,2012-01-01T00:00:00Z,449465.2995,mwh,RUSSELL B. LONG LOCK & DAM
+ornl_npd_potential,ornl_npd:MA00250,potential_mwh_year,2012-01-01T00:00:00Z,10093.95778,mwh,Rising Paper Co. Dam
+ornl_npd_potential,ornl_npd:MA00565,potential_mwh_year,2012-01-01T00:00:00Z,15083.26038,mwh,Congamond Lakes \ South Dike
+ornl_npd_potential,ornl_npd:MA00963,potential_mwh_year,2012-01-01T00:00:00Z,8581.498806,mwh,BIRCH HILL DAM
+ornl_npd_potential,ornl_npd:MA00968,potential_mwh_year,2012-01-01T00:00:00Z,7913.130645,mwh,LITTLEVILLE DAM
+ornl_npd_potential,ornl_npd:MA00972,potential_mwh_year,2012-01-01T00:00:00Z,7491.59681,mwh,WESTVILLE DAM
+ornl_npd_potential,ornl_npd:MD00001,potential_mwh_year,2012-01-01T00:00:00Z,6366.330437,mwh,Prettyboy Dam
+ornl_npd_potential,ornl_npd:MD00002,potential_mwh_year,2012-01-01T00:00:00Z,15775.72054,mwh,Loch Raven Dam
+ornl_npd_potential,ornl_npd:MD00003,potential_mwh_year,2012-01-01T00:00:00Z,14753.89705,mwh,Liberty Dam
+ornl_npd_potential,ornl_npd:MD00014,potential_mwh_year,2012-01-01T00:00:00Z,8245.617515,mwh,Savage River Dam
+ornl_npd_potential,ornl_npd:MD00020,potential_mwh_year,2012-01-01T00:00:00Z,9144.633608,mwh,Rocky Gorge Dam
+ornl_npd_potential,ornl_npd:MD00022,potential_mwh_year,2012-01-01T00:00:00Z,59142.80129,mwh,Little Falls Dam - Potomac River
+ornl_npd_potential,ornl_npd:MD00069,potential_mwh_year,2012-01-01T00:00:00Z,34566.72994,mwh,JENNINGS RANDOLPH DAM
+ornl_npd_potential,ornl_npd:MD00128,potential_mwh_year,2012-01-01T00:00:00Z,12972.93971,mwh,Industrial Dam
+ornl_npd_potential,ornl_npd:MD00148,potential_mwh_year,2012-01-01T00:00:00Z,5311.422821,mwh,Bloede Dam
+ornl_npd_potential,ornl_npd:MI00361,potential_mwh_year,2012-01-01T00:00:00Z,5950.022972,mwh,Frankenmuth Dam
+ornl_npd_potential,ornl_npd:MI00490,potential_mwh_year,2012-01-01T00:00:00Z,7052.230908,mwh,Plainwell Dam Number 2
+ornl_npd_potential,ornl_npd:MI00491,potential_mwh_year,2012-01-01T00:00:00Z,10037.77858,mwh,Plainwell Dam #1
+ornl_npd_potential,ornl_npd:MI00500,potential_mwh_year,2012-01-01T00:00:00Z,6120.384989,mwh,Peninsular Paper Dam
+ornl_npd_potential,ornl_npd:MI00509,potential_mwh_year,2012-01-01T00:00:00Z,7999.8832,mwh,Lyons Dam
+ornl_npd_potential,ornl_npd:MI00561,potential_mwh_year,2012-01-01T00:00:00Z,7256.869188,mwh,Geddes Dam
+ornl_npd_potential,ornl_npd:MI00604,potential_mwh_year,2012-01-01T00:00:00Z,13069.50715,mwh,Trowbridge Dam
+ornl_npd_potential,ornl_npd:MI00619,potential_mwh_year,2012-01-01T00:00:00Z,14518.42119,mwh,Otsego Dam
+ornl_npd_potential,ornl_npd:MN00010,potential_mwh_year,2012-01-01T00:00:00Z,4776.572852,mwh,GRAND FORKS EAST
+ornl_npd_potential,ornl_npd:MN00093,potential_mwh_year,2012-01-01T00:00:00Z,60227.66599,mwh,KETTLE FALLS
+ornl_npd_potential,ornl_npd:MN00507,potential_mwh_year,2012-01-01T00:00:00Z,126568.5655,mwh,COON RAPIDS
+ornl_npd_potential,ornl_npd:MN00549,potential_mwh_year,2012-01-01T00:00:00Z,12885.76123,mwh,RUM RIVER
+ornl_npd_potential,ornl_npd:MN00574,potential_mwh_year,2012-01-01T00:00:00Z,7273.459666,mwh,ORWELL RESERVOIR & DAM
+ornl_npd_potential,ornl_npd:MN00580,potential_mwh_year,2012-01-01T00:00:00Z,7610.556146,mwh,LAC QUI PARLE DAM
+ornl_npd_potential,ornl_npd:MN00584,potential_mwh_year,2012-01-01T00:00:00Z,15245.46088,mwh,POKEGAMA LAKE DAM
+ornl_npd_potential,ornl_npd:MN00586,potential_mwh_year,2012-01-01T00:00:00Z,11031.11573,mwh,WINNIBIGOSHISH DAM
+ornl_npd_potential,ornl_npd:MN00587,potential_mwh_year,2012-01-01T00:00:00Z,155269.3999,mwh,LOCK & DAM #7
+ornl_npd_potential,ornl_npd:MN00588,potential_mwh_year,2012-01-01T00:00:00Z,95641.19352,mwh,LOCK & DAM #5A
+ornl_npd_potential,ornl_npd:MN00595,potential_mwh_year,2012-01-01T00:00:00Z,92286.45712,mwh,LOCK & DAM #3
+ornl_npd_potential,ornl_npd:MN00646,potential_mwh_year,2012-01-01T00:00:00Z,5060.322266,mwh,PRAIRIE PORTAGE
+ornl_npd_potential,ornl_npd:MN00738,potential_mwh_year,2012-01-01T00:00:00Z,30512.37551,mwh,RED RIVER DRAYTON
+ornl_npd_potential,ornl_npd:MN00969,potential_mwh_year,2012-01-01T00:00:00Z,8298.706839,mwh,Minnesota Falls
+ornl_npd_potential,ornl_npd:MO10300,potential_mwh_year,2012-01-01T00:00:00Z,718511.801,mwh,LOCK & DAM 24
+ornl_npd_potential,ornl_npd:MO10301,potential_mwh_year,2012-01-01T00:00:00Z,722259.0826,mwh,LOCK & DAM 25
+ornl_npd_potential,ornl_npd:MO10303,potential_mwh_year,2012-01-01T00:00:00Z,452410.3982,mwh,MISSISSIPPI RIVER DAM 20
+ornl_npd_potential,ornl_npd:MO10304,potential_mwh_year,2012-01-01T00:00:00Z,456518.4566,mwh,MISSISSIPPI RIVER DAM 21
+ornl_npd_potential,ornl_npd:MO10305,potential_mwh_year,2012-01-01T00:00:00Z,465569.6601,mwh,MISSISSIPPI RIVER DAM 22
+ornl_npd_potential,ornl_npd:MO20023,potential_mwh_year,2012-01-01T00:00:00Z,4997.442589,mwh,LAKE SPRINGFIELD DAM
+ornl_npd_potential,ornl_npd:MO30201,potential_mwh_year,2012-01-01T00:00:00Z,15224.86461,mwh,POMME DE TERRE DAM
+ornl_npd_potential,ornl_npd:MO30203,potential_mwh_year,2012-01-01T00:00:00Z,44841.45077,mwh,CLEARWATER DAM
+ornl_npd_potential,ornl_npd:MS01493,potential_mwh_year,2012-01-01T00:00:00Z,55996.8307,mwh,SARDIS DAM
+ornl_npd_potential,ornl_npd:MS01494,potential_mwh_year,2012-01-01T00:00:00Z,113654.2304,mwh,GRENADA DAM
+ornl_npd_potential,ornl_npd:MS01495,potential_mwh_year,2012-01-01T00:00:00Z,46633.0669,mwh,ENID DAM
+ornl_npd_potential,ornl_npd:MS01496,potential_mwh_year,2012-01-01T00:00:00Z,75492.86105,mwh,ARKABUTLA DAM
+ornl_npd_potential,ornl_npd:MS02716,potential_mwh_year,2012-01-01T00:00:00Z,103342.5066,mwh,ROSS BARNETT RESERVOIR DAM
+ornl_npd_potential,ornl_npd:MS02717,potential_mwh_year,2012-01-01T00:00:00Z,13321.85955,mwh,ROSS BARNETT RSRVOIR LWR DAM
+ornl_npd_potential,ornl_npd:MS02816,potential_mwh_year,2012-01-01T00:00:00Z,3603.10093,mwh,YATES LAKE NUMBE 2 DAM
+ornl_npd_potential,ornl_npd:MS02885,potential_mwh_year,2012-01-01T00:00:00Z,8726.624235,mwh,MS NO NAME 157 DAM
+ornl_npd_potential,ornl_npd:MS03056,potential_mwh_year,2012-01-01T00:00:00Z,111566.739,mwh,JOHN C. STENNIS
+ornl_npd_potential,ornl_npd:MS03057,potential_mwh_year,2012-01-01T00:00:00Z,51436.28711,mwh,"ABERDEEN LK/DM (TENN-TOM, AL & MS)"
+ornl_npd_potential,ornl_npd:MS03058,potential_mwh_year,2012-01-01T00:00:00Z,34229.43494,mwh,"AMORY (TENN-TOM,AL AND MS)"
+ornl_npd_potential,ornl_npd:MS03059,potential_mwh_year,2012-01-01T00:00:00Z,9846.363944,mwh,"GLOVER WILKINS (TENN-TOM,AL AND MS)"
+ornl_npd_potential,ornl_npd:MS03060,potential_mwh_year,2012-01-01T00:00:00Z,14238.99822,mwh,"FULTON (TENN-TOM,AL AND MS)"
+ornl_npd_potential,ornl_npd:MS03604,potential_mwh_year,2012-01-01T00:00:00Z,3880.825006,mwh,"G.V. MONTGOMERY (TENN-TOM,AL AND MS)"
+ornl_npd_potential,ornl_npd:MS03605,potential_mwh_year,2012-01-01T00:00:00Z,5300.370397,mwh,JAMIE L WHITTEN LOCK AND DAM
+ornl_npd_potential,ornl_npd:MS82201,potential_mwh_year,2012-01-01T00:00:00Z,10581.53005,mwh,"JOHN RANKIN (TENN-TOM,AL AND MS)"
+ornl_npd_potential,ornl_npd:MT00002,potential_mwh_year,2012-01-01T00:00:00Z,40422.75643,mwh,TONGUE RIVER DAM
+ornl_npd_potential,ornl_npd:MT00004,potential_mwh_year,2012-01-01T00:00:00Z,6234.06591,mwh,RUBY DAM
+ornl_npd_potential,ornl_npd:MT00017,potential_mwh_year,2012-01-01T00:00:00Z,6004.663668,mwh,NEVADA CREEK DAM
+ornl_npd_potential,ornl_npd:MT00019,potential_mwh_year,2012-01-01T00:00:00Z,17294.69135,mwh,WEST FORK BITTERROOT (Painted Rocks)
+ornl_npd_potential,ornl_npd:MT00572,potential_mwh_year,2012-01-01T00:00:00Z,15348.4474,mwh,LAKE SHERBURNE
+ornl_npd_potential,ornl_npd:MT00584,potential_mwh_year,2012-01-01T00:00:00Z,56319.65997,mwh,VANDALIA DIVERSION
+ornl_npd_potential,ornl_npd:MT00585,potential_mwh_year,2012-01-01T00:00:00Z,24367.58823,mwh,SUN RIVER DIVERSION
+ornl_npd_potential,ornl_npd:MT00593,potential_mwh_year,2012-01-01T00:00:00Z,8631.612925,mwh,Crow
+ornl_npd_potential,ornl_npd:MT00599,potential_mwh_year,2012-01-01T00:00:00Z,6929.359002,mwh,Hubbart
+ornl_npd_potential,ornl_npd:MT00882,potential_mwh_year,2012-01-01T00:00:00Z,27259.25231,mwh,EARTHQUAKE LAKE
+ornl_npd_potential,ornl_npd:MT00905,potential_mwh_year,2012-01-01T00:00:00Z,5790.659474,mwh,LIMA
+ornl_npd_potential,ornl_npd:MT01402,potential_mwh_year,2012-01-01T00:00:00Z,4179.068195,mwh,WARM SPRINGS TAILING DAM #2
+ornl_npd_potential,ornl_npd:MT82919,potential_mwh_year,2012-01-01T00:00:00Z,4162.537321,mwh,BARRETTS DIVERSION
+ornl_npd_potential,ornl_npd:MT82932,potential_mwh_year,2012-01-01T00:00:00Z,10249.40052,mwh,SAINT MARYS DIVERSION DAM
+ornl_npd_potential,ornl_npd:NC00173,potential_mwh_year,2012-01-01T00:00:00Z,55845.56097,mwh,B. EVERETT JORDAN DAM
+ornl_npd_potential,ornl_npd:NC00182,potential_mwh_year,2012-01-01T00:00:00Z,38701.18577,mwh,LOCK AND DAM #1
+ornl_npd_potential,ornl_npd:NC00204,potential_mwh_year,2012-01-01T00:00:00Z,6269.659105,mwh,Moss Lake Dam
+ornl_npd_potential,ornl_npd:NC00205,potential_mwh_year,2012-01-01T00:00:00Z,30132.19897,mwh,LOCK AND DAM #2
+ornl_npd_potential,ornl_npd:NC00206,potential_mwh_year,2012-01-01T00:00:00Z,29067.60653,mwh,WILLIAM O. HUSKE LOCK & DAM
+ornl_npd_potential,ornl_npd:NC00656,potential_mwh_year,2012-01-01T00:00:00Z,6264.228028,mwh,Lake Hyco Dam
+ornl_npd_potential,ornl_npd:NC00666,potential_mwh_year,2012-01-01T00:00:00Z,4305.433971,mwh,Roxboro Afterbay Dam
+ornl_npd_potential,ornl_npd:NC00707,potential_mwh_year,2012-01-01T00:00:00Z,2457.247702,mwh,Randolph Mill Lake Dam
+ornl_npd_potential,ornl_npd:NC00752,potential_mwh_year,2012-01-01T00:00:00Z,20308.69917,mwh,Buckhorn Lake Dam
+ornl_npd_potential,ornl_npd:NC00913,potential_mwh_year,2012-01-01T00:00:00Z,9429.907912,mwh,Tar River Dam
+ornl_npd_potential,ornl_npd:NC00944,potential_mwh_year,2012-01-01T00:00:00Z,17101.37367,mwh,H.F. Lee Power Station Cooling Lake Dam
+ornl_npd_potential,ornl_npd:NC01173,potential_mwh_year,2012-01-01T00:00:00Z,13325.44556,mwh,Horseshoe Lake Dam
+ornl_npd_potential,ornl_npd:NC04530,potential_mwh_year,2012-01-01T00:00:00Z,5119.448266,mwh,Bridges Lake Dam
+ornl_npd_potential,ornl_npd:NC04954,potential_mwh_year,2012-01-01T00:00:00Z,4320.133678,mwh,Lake Mackintosh Dam
+ornl_npd_potential,ornl_npd:NC05143,potential_mwh_year,2012-01-01T00:00:00Z,3853.454507,mwh,Little River Dam
+ornl_npd_potential,ornl_npd:ND00129,potential_mwh_year,2012-01-01T00:00:00Z,29932.99146,mwh,GRAND FORKS RIVERSIDE PARK
+ornl_npd_potential,ornl_npd:ND00309,potential_mwh_year,2012-01-01T00:00:00Z,4898.140646,mwh,BALDHILL
+ornl_npd_potential,ornl_npd:NH00001,potential_mwh_year,2012-01-01T00:00:00Z,10006.00328,mwh,BLACKWATER DAM
+ornl_npd_potential,ornl_npd:NH00002,potential_mwh_year,2012-01-01T00:00:00Z,5467.180055,mwh,EVERETT DAM
+ornl_npd_potential,ornl_npd:NH00003,potential_mwh_year,2012-01-01T00:00:00Z,137757.4811,mwh,FRANKLIN FALLS DAM
+ornl_npd_potential,ornl_npd:NH00007,potential_mwh_year,2012-01-01T00:00:00Z,9853.948781,mwh,SURRY MOUNTAIN DAM
+ornl_npd_potential,ornl_npd:NJ00354,potential_mwh_year,2012-01-01T00:00:00Z,11244.75697,mwh,Boonton Dam
+ornl_npd_potential,ornl_npd:NJ00448,potential_mwh_year,2012-01-01T00:00:00Z,4965.104841,mwh,Union Lake Dam
+ornl_npd_potential,ornl_npd:NM00003,potential_mwh_year,2012-01-01T00:00:00Z,3329.449866,mwh,JEMEZ CANYON DAM
+ornl_npd_potential,ornl_npd:NM00006,potential_mwh_year,2012-01-01T00:00:00Z,17419.76957,mwh,CONCHAS DAM
+ornl_npd_potential,ornl_npd:NM00007,potential_mwh_year,2012-01-01T00:00:00Z,20884.61342,mwh,LEASBURG DIVERSION
+ornl_npd_potential,ornl_npd:NM00008,potential_mwh_year,2012-01-01T00:00:00Z,30077.83323,mwh,MESILLA DIVERSION
+ornl_npd_potential,ornl_npd:NM00130,potential_mwh_year,2012-01-01T00:00:00Z,24364.32212,mwh,SUMNER
+ornl_npd_potential,ornl_npd:NM00132,potential_mwh_year,2012-01-01T00:00:00Z,4575.583742,mwh,AVALON
+ornl_npd_potential,ornl_npd:NM00158,potential_mwh_year,2012-01-01T00:00:00Z,19662.98732,mwh,SANTA ROSA DAM
+ornl_npd_potential,ornl_npd:NM00293,potential_mwh_year,2012-01-01T00:00:00Z,43159.21756,mwh,UTE DAM
+ornl_npd_potential,ornl_npd:NM00404,potential_mwh_year,2012-01-01T00:00:00Z,46080.02562,mwh,COCHITI LAKE
+ornl_npd_potential,ornl_npd:NM00500,potential_mwh_year,2012-01-01T00:00:00Z,26296.9049,mwh,BRANTLEY
+ornl_npd_potential,ornl_npd:NV00109,potential_mwh_year,2012-01-01T00:00:00Z,6185.650551,mwh,DAKE RESERVOIR
+ornl_npd_potential,ornl_npd:NV00110,potential_mwh_year,2012-01-01T00:00:00Z,5865.756906,mwh,TWENTY-THREE MILE DAM
+ornl_npd_potential,ornl_npd:NV00212,potential_mwh_year,2012-01-01T00:00:00Z,3347.055072,mwh,ECHO CANYON DAM NYE
+ornl_npd_potential,ornl_npd:NV10153,potential_mwh_year,2012-01-01T00:00:00Z,6826.355223,mwh,LAKE LAS VEGAS
+ornl_npd_potential,ornl_npd:NY00039,potential_mwh_year,2012-01-01T00:00:00Z,5194.06831,mwh,CROTON FALLS DAM
+ornl_npd_potential,ornl_npd:NY00046,potential_mwh_year,2012-01-01T00:00:00Z,36640.08328,mwh,NEW CROTON RESERVOIR DAM
+ornl_npd_potential,ornl_npd:NY00061,potential_mwh_year,2012-01-01T00:00:00Z,11536.08897,mwh,MUSCOOT DAM
+ornl_npd_potential,ornl_npd:NY00074,potential_mwh_year,2012-01-01T00:00:00Z,16555.57664,mwh,MERRIMAN DAM
+ornl_npd_potential,ornl_npd:NY00089,potential_mwh_year,2012-01-01T00:00:00Z,13280.06781,mwh,DIAMOND MILLS PAPER COMPANY DAM
+ornl_npd_potential,ornl_npd:NY00155,potential_mwh_year,2012-01-01T00:00:00Z,4784.04991,mwh,INDIAN LAKE STONE DAM
+ornl_npd_potential,ornl_npd:NY00159,potential_mwh_year,2012-01-01T00:00:00Z,4980.209814,mwh,STARBUCKVILLE DAM
+ornl_npd_potential,ornl_npd:NY00176,potential_mwh_year,2012-01-01T00:00:00Z,45373.44826,mwh,GILBOA DAM
+ornl_npd_potential,ornl_npd:NY00243,potential_mwh_year,2012-01-01T00:00:00Z,5631.689445,mwh,ROME DAM
+ornl_npd_potential,ornl_npd:NY00410,potential_mwh_year,2012-01-01T00:00:00Z,14291.95331,mwh,CAUGHDENOY DAM
+ornl_npd_potential,ornl_npd:NY00416,potential_mwh_year,2012-01-01T00:00:00Z,21806.08261,mwh,MUD LOCK C&S CANAL DAM
+ornl_npd_potential,ornl_npd:NY00468,potential_mwh_year,2012-01-01T00:00:00Z,48652.90046,mwh,MOUNT MORRIS DAM
+ornl_npd_potential,ornl_npd:NY00542,potential_mwh_year,2012-01-01T00:00:00Z,68233.34324,mwh,CANNONSVILLE DAM
+ornl_npd_potential,ornl_npd:NY00558,potential_mwh_year,2012-01-01T00:00:00Z,6051.45174,mwh,ROME CITY DAM AND DIKE
+ornl_npd_potential,ornl_npd:NY00791,potential_mwh_year,2012-01-01T00:00:00Z,123630.8882,mwh,LOCK 32 DAM ERIE CANAL
+ornl_npd_potential,ornl_npd:NY00950,potential_mwh_year,2012-01-01T00:00:00Z,98625.48268,mwh,LOCK C-1 DAM AT WATERFORD
+ornl_npd_potential,ornl_npd:NY00953,potential_mwh_year,2012-01-01T00:00:00Z,5061.498364,mwh,UTICA HARBOR DAM
+ornl_npd_potential,ornl_npd:NY00954,potential_mwh_year,2012-01-01T00:00:00Z,77113.93111,mwh,DAM AT LOCK E 26
+ornl_npd_potential,ornl_npd:NY00957,potential_mwh_year,2012-01-01T00:00:00Z,6966.939174,mwh,LOCK E-16 DAM AT ROCKY RIFT
+ornl_npd_potential,ornl_npd:NY00958,potential_mwh_year,2012-01-01T00:00:00Z,6002.585161,mwh,MOVABLE DAM AT MAYS POINT
+ornl_npd_potential,ornl_npd:NY00959,potential_mwh_year,2012-01-01T00:00:00Z,55459.7038,mwh,LOCK E-12 DAM AT TRIBES HILL
+ornl_npd_potential,ornl_npd:NY00960,potential_mwh_year,2012-01-01T00:00:00Z,55989.36491,mwh,LOCK E-11 DAM AT AMSTERDAM
+ornl_npd_potential,ornl_npd:NY00961,potential_mwh_year,2012-01-01T00:00:00Z,57673.87061,mwh,LOCK E-10 DAM AT CRANESVILLE
+ornl_npd_potential,ornl_npd:NY00962,potential_mwh_year,2012-01-01T00:00:00Z,58427.81097,mwh,LOCK E-9 DAM AT ROTTERDAM JCT
+ornl_npd_potential,ornl_npd:NY00963,potential_mwh_year,2012-01-01T00:00:00Z,47009.73077,mwh,LOCK E-8 DAM AT SCOTIA
+ornl_npd_potential,ornl_npd:NY00964,potential_mwh_year,2012-01-01T00:00:00Z,32764.73509,mwh,LOCK E-13 DAM AT FONDA-FULTONVILLE
+ornl_npd_potential,ornl_npd:NY00965,potential_mwh_year,2012-01-01T00:00:00Z,29027.17285,mwh,LOCK E-15 DAM AT FORT PLAIN
+ornl_npd_potential,ornl_npd:NY00967,potential_mwh_year,2012-01-01T00:00:00Z,30197.34795,mwh,LOCK E-14 DAM AT CANAJOHARIE
+ornl_npd_potential,ornl_npd:NY01054,potential_mwh_year,2012-01-01T00:00:00Z,14411.73626,mwh,ROCKBOTTOM DAM
+ornl_npd_potential,ornl_npd:NY01055,potential_mwh_year,2012-01-01T00:00:00Z,17077.20762,mwh,WHITNEY POINT DAM
+ornl_npd_potential,ornl_npd:NY01074,potential_mwh_year,2012-01-01T00:00:00Z,39798.39815,mwh,THOMPSON ISLAND DAM
+ornl_npd_potential,ornl_npd:NY01136,potential_mwh_year,2012-01-01T00:00:00Z,12700.36249,mwh,EDDYVILLE DAM
+ornl_npd_potential,ornl_npd:NY01211,potential_mwh_year,2012-01-01T00:00:00Z,6064.77143,mwh,EAST SIDNEY DAM
+ornl_npd_potential,ornl_npd:OH00001,potential_mwh_year,2012-01-01T00:00:00Z,12292.98592,mwh,PLEASANT HILL DAM
+ornl_npd_potential,ornl_npd:OH00002,potential_mwh_year,2012-01-01T00:00:00Z,34812.54835,mwh,WILLS CREEK DAM
+ornl_npd_potential,ornl_npd:OH00003,potential_mwh_year,2012-01-01T00:00:00Z,61198.07671,mwh,DOVER DAM
+ornl_npd_potential,ornl_npd:OH00004,potential_mwh_year,2012-01-01T00:00:00Z,16967.65615,mwh,BOLIVAR DAM
+ornl_npd_potential,ornl_npd:OH00005,potential_mwh_year,2012-01-01T00:00:00Z,8315.559369,mwh,BEACH CITY DAM
+ornl_npd_potential,ornl_npd:OH00007,potential_mwh_year,2012-01-01T00:00:00Z,43368.84074,mwh,DILLON DAM
+ornl_npd_potential,ornl_npd:OH00008,potential_mwh_year,2012-01-01T00:00:00Z,13898.1964,mwh,DEER CREEK DAM
+ornl_npd_potential,ornl_npd:OH00015,potential_mwh_year,2012-01-01T00:00:00Z,13560.15994,mwh,DELAWARE DAM
+ornl_npd_potential,ornl_npd:OH00017,potential_mwh_year,2012-01-01T00:00:00Z,34067.80739,mwh,PAINT CREEK DAM
+ornl_npd_potential,ornl_npd:OH00019,potential_mwh_year,2012-01-01T00:00:00Z,6117.231946,mwh,MOHICANVILLE DAM
+ornl_npd_potential,ornl_npd:OH00020,potential_mwh_year,2012-01-01T00:00:00Z,5251.426045,mwh,CHARLES MILL DAM
+ornl_npd_potential,ornl_npd:OH00032,potential_mwh_year,2012-01-01T00:00:00Z,14790.04157,mwh,BERLIN DAM
+ornl_npd_potential,ornl_npd:OH00388,potential_mwh_year,2012-01-01T00:00:00Z,29013.18593,mwh,INDEPENDENCE DAM
+ornl_npd_potential,ornl_npd:OH00390,potential_mwh_year,2012-01-01T00:00:00Z,14102.80846,mwh,TWO MILE DAM
+ornl_npd_potential,ornl_npd:OH00391,potential_mwh_year,2012-01-01T00:00:00Z,7567.209256,mwh,LOCKINGTON DAM
+ornl_npd_potential,ornl_npd:OH00419,potential_mwh_year,2012-01-01T00:00:00Z,6338.88151,mwh,LAKE MILTON DAM
+ornl_npd_potential,ornl_npd:OH00422,potential_mwh_year,2012-01-01T00:00:00Z,8759.957151,mwh,HUTCHINGS STATION DAM
+ornl_npd_potential,ornl_npd:OH00424,potential_mwh_year,2012-01-01T00:00:00Z,6854.972917,mwh,TAIT STATION DAM
+ornl_npd_potential,ornl_npd:OH00425,potential_mwh_year,2012-01-01T00:00:00Z,12613.63497,mwh,GERMANTOWN DAM
+ornl_npd_potential,ornl_npd:OH00426,potential_mwh_year,2012-01-01T00:00:00Z,17423.69019,mwh,HUFFMAN DAM
+ornl_npd_potential,ornl_npd:OH00427,potential_mwh_year,2012-01-01T00:00:00Z,33773.41334,mwh,TAYLORSVILLE DAM
+ornl_npd_potential,ornl_npd:OH00431,potential_mwh_year,2012-01-01T00:00:00Z,29438.61251,mwh,ENGLEWOOD DAM
+ornl_npd_potential,ornl_npd:OH00433,potential_mwh_year,2012-01-01T00:00:00Z,4321.80831,mwh,SALT FORK LAKE DAM
+ornl_npd_potential,ornl_npd:OH00481,potential_mwh_year,2012-01-01T00:00:00Z,8004.670335,mwh,GORGE PLANT DAM
+ornl_npd_potential,ornl_npd:OH00583,potential_mwh_year,2012-01-01T00:00:00Z,19193.91883,mwh,SIX-MILE DAM
+ornl_npd_potential,ornl_npd:OH00692,potential_mwh_year,2012-01-01T00:00:00Z,58673.37196,mwh,MUSKINGUM RIVER LOCK AND DAM NO. 2
+ornl_npd_potential,ornl_npd:OH00693,potential_mwh_year,2012-01-01T00:00:00Z,58712.51879,mwh,MUSKINGUM RIVER LOCK AND DAM NO. 3
+ornl_npd_potential,ornl_npd:OH00695,potential_mwh_year,2012-01-01T00:00:00Z,60807.70761,mwh,MUSKINGUM RIVER LOCK AND DAM NO. 5
+ornl_npd_potential,ornl_npd:OH00697,potential_mwh_year,2012-01-01T00:00:00Z,46575.51451,mwh,MUSKINGUM RIVER LOCK AND DAM NO. 7
+ornl_npd_potential,ornl_npd:OH00698,potential_mwh_year,2012-01-01T00:00:00Z,60934.47737,mwh,MUSKINGUM RIVER LOCK AND DAM NO. 8
+ornl_npd_potential,ornl_npd:OH00699,potential_mwh_year,2012-01-01T00:00:00Z,53519.3437,mwh,MUSKINGUM RIVER LOCK AND DAM NO. 9
+ornl_npd_potential,ornl_npd:OH00700,potential_mwh_year,2012-01-01T00:00:00Z,28284.01352,mwh,MUSKINGUM RIVER LOCK AND DAM NO. 10
+ornl_npd_potential,ornl_npd:OH00701,potential_mwh_year,2012-01-01T00:00:00Z,37102.67502,mwh,MUSKINGUM RIVER LOCK AND DAM NO. 11
+ornl_npd_potential,ornl_npd:OH00737,potential_mwh_year,2012-01-01T00:00:00Z,8141.248481,mwh,HOOVER DAM
+ornl_npd_potential,ornl_npd:OH00740,potential_mwh_year,2012-01-01T00:00:00Z,20379.07221,mwh,JULIAN GRIGGS DAM
+ornl_npd_potential,ornl_npd:OH00744,potential_mwh_year,2012-01-01T00:00:00Z,6598.482646,mwh,GREENLAWN AVENUE LOW HEAD DAM
+ornl_npd_potential,ornl_npd:OH00745,potential_mwh_year,2012-01-01T00:00:00Z,8097.822449,mwh,RICH STREET LOW HEAD DAM
+ornl_npd_potential,ornl_npd:OH00927,potential_mwh_year,2012-01-01T00:00:00Z,10419.17627,mwh,CAESAR CREEK LAKE DAM and Saddle Dams #1 and #4
+ornl_npd_potential,ornl_npd:OH00929,potential_mwh_year,2012-01-01T00:00:00Z,31993.6975,mwh,WILLIAM H. HARSHA LAKE DAM
+ornl_npd_potential,ornl_npd:OH00931,potential_mwh_year,2012-01-01T00:00:00Z,5393.760459,mwh,ALUM CREEK DAM
+ornl_npd_potential,ornl_npd:OH01102,potential_mwh_year,2012-01-01T00:00:00Z,6247.266974,mwh,GEORGETOWN UPPER POND NO. 2 DAM
+ornl_npd_potential,ornl_npd:OH01278,potential_mwh_year,2012-01-01T00:00:00Z,12791.78701,mwh,HAMILTON LOW DAM
+ornl_npd_potential,ornl_npd:OH02133,potential_mwh_year,2012-01-01T00:00:00Z,10969.4438,mwh,SOUTH MONTGOMERY COUNTY LOW DAM
+ornl_npd_potential,ornl_npd:OH02769,potential_mwh_year,2012-01-01T00:00:00Z,21512.38471,mwh,GRAND RAPIDS DAM
+ornl_npd_potential,ornl_npd:OK00037,potential_mwh_year,2012-01-01T00:00:00Z,11908.17528,mwh,SKIATOOK LAKE
+ornl_npd_potential,ornl_npd:OK02500,potential_mwh_year,2012-01-01T00:00:00Z,4427.960552,mwh,ALTUS
+ornl_npd_potential,ornl_npd:OK02537,potential_mwh_year,2012-01-01T00:00:00Z,16231.05763,mwh,OVERHOLSER
+ornl_npd_potential,ornl_npd:OK10302,potential_mwh_year,2012-01-01T00:00:00Z,56111.54352,mwh,NEWT GRAHAM LOCK AND DAM
+ornl_npd_potential,ornl_npd:OK10303,potential_mwh_year,2012-01-01T00:00:00Z,58749.03133,mwh,CHOUTEAU LOCK AND DAM
+ornl_npd_potential,ornl_npd:OK10305,potential_mwh_year,2012-01-01T00:00:00Z,423426.3624,mwh,W.D.MAYO LOCK AND DAM
+ornl_npd_potential,ornl_npd:OK10306,potential_mwh_year,2012-01-01T00:00:00Z,53620.91424,mwh,PINE CREEK LAKE
+ornl_npd_potential,ornl_npd:OK10310,potential_mwh_year,2012-01-01T00:00:00Z,188933.1677,mwh,OOLOGAH LAKE
+ornl_npd_potential,ornl_npd:OK10312,potential_mwh_year,2012-01-01T00:00:00Z,18071.54588,mwh,HULAH LAKE
+ornl_npd_potential,ornl_npd:OK10315,potential_mwh_year,2012-01-01T00:00:00Z,65513.35091,mwh,WISTER LAKE
+ornl_npd_potential,ornl_npd:OK10316,potential_mwh_year,2012-01-01T00:00:00Z,21160.75458,mwh,CANTON LAKE
+ornl_npd_potential,ornl_npd:OK10319,potential_mwh_year,2012-01-01T00:00:00Z,13387.06066,mwh,GREAT SALT PLAINS LAKE
+ornl_npd_potential,ornl_npd:OK11025,potential_mwh_year,2012-01-01T00:00:00Z,8570.629335,mwh,SPAVINAW
+ornl_npd_potential,ornl_npd:OK11026,potential_mwh_year,2012-01-01T00:00:00Z,9953.93474,mwh,EUCHA
+ornl_npd_potential,ornl_npd:OK21489,potential_mwh_year,2012-01-01T00:00:00Z,9700.421552,mwh,COPAN LAKE
+ornl_npd_potential,ornl_npd:OK22197,potential_mwh_year,2012-01-01T00:00:00Z,29596.03201,mwh,PINE CR LAKE
+ornl_npd_potential,ornl_npd:OR00005,potential_mwh_year,2012-01-01T00:00:00Z,11852.99287,mwh,COTTAGE GROVE
+ornl_npd_potential,ornl_npd:OR00008,potential_mwh_year,2012-01-01T00:00:00Z,37586.03046,mwh,DORENA
+ornl_npd_potential,ornl_npd:OR00013,potential_mwh_year,2012-01-01T00:00:00Z,19273.8521,mwh,BLUE RIVER
+ornl_npd_potential,ornl_npd:OR00016,potential_mwh_year,2012-01-01T00:00:00Z,19563.44841,mwh,FERN RIDGE
+ornl_npd_potential,ornl_npd:OR00263,potential_mwh_year,2012-01-01T00:00:00Z,26842.72302,mwh,Winchester Dam
+ornl_npd_potential,ornl_npd:OR00587,potential_mwh_year,2012-01-01T00:00:00Z,9561.760547,mwh,Malone Diversion Dam
+ornl_npd_potential,ornl_npd:OR00595,potential_mwh_year,2012-01-01T00:00:00Z,78785.07278,mwh,Gold Ray Dam
+ornl_npd_potential,ornl_npd:OR00622,potential_mwh_year,2012-01-01T00:00:00Z,6393.93535,mwh,Silver Creek Dam
+ornl_npd_potential,ornl_npd:OR00624,potential_mwh_year,2012-01-01T00:00:00Z,44382.71739,mwh,APPLEGATE
+ornl_npd_potential,ornl_npd:OR10020,potential_mwh_year,2012-01-01T00:00:00Z,8348.051065,mwh,SCOGGINS
+ornl_npd_potential,ornl_npd:OR10022,potential_mwh_year,2012-01-01T00:00:00Z,50729.67203,mwh,WICKIUP
+ornl_npd_potential,ornl_npd:PA00003,potential_mwh_year,2012-01-01T00:00:00Z,13712.09627,mwh,CURWENSVILLE DAM
+ornl_npd_potential,ornl_npd:PA00007,potential_mwh_year,2012-01-01T00:00:00Z,5076.185678,mwh,YORK INDIAN ROCK DAM
+ornl_npd_potential,ornl_npd:PA00008,potential_mwh_year,2012-01-01T00:00:00Z,42553.38989,mwh,FRANCIS E WALTER DAM
+ornl_npd_potential,ornl_npd:PA00009,potential_mwh_year,2012-01-01T00:00:00Z,7697.186672,mwh,GENERAL EDGAR JADWIN
+ornl_npd_potential,ornl_npd:PA00011,potential_mwh_year,2012-01-01T00:00:00Z,9085.140307,mwh,PROMPTON DAM
+ornl_npd_potential,ornl_npd:PA00102,potential_mwh_year,2012-01-01T00:00:00Z,25534.81014,mwh,CROOKED CREEK DAM
+ornl_npd_potential,ornl_npd:PA00103,potential_mwh_year,2012-01-01T00:00:00Z,20990.24347,mwh,UNION CITY DAM
+ornl_npd_potential,ornl_npd:PA00104,potential_mwh_year,2012-01-01T00:00:00Z,14228.09975,mwh,EAST BRANCH DAM
+ornl_npd_potential,ornl_npd:PA00110,potential_mwh_year,2012-01-01T00:00:00Z,24769.15291,mwh,TIONESTA DAM
+ornl_npd_potential,ornl_npd:PA00111,potential_mwh_year,2012-01-01T00:00:00Z,31439.15049,mwh,SHENANGO DAM
+ornl_npd_potential,ornl_npd:PA00112,potential_mwh_year,2012-01-01T00:00:00Z,145812.2378,mwh,ALLEGHENY LOCK AND DAM 02
+ornl_npd_potential,ornl_npd:PA00113,potential_mwh_year,2012-01-01T00:00:00Z,184003.4743,mwh,ALLEGHENY LOCK AND DAM 03
+ornl_npd_potential,ornl_npd:PA00114,potential_mwh_year,2012-01-01T00:00:00Z,143110.5551,mwh,ALLEGHENY LOCK AND DAM 04
+ornl_npd_potential,ornl_npd:PA00117,potential_mwh_year,2012-01-01T00:00:00Z,133016.5453,mwh,ALLEGHENY LOCK AND DAM 07
+ornl_npd_potential,ornl_npd:PA00120,potential_mwh_year,2012-01-01T00:00:00Z,81891.34279,mwh,BRADDOCK LOCKS AND DAM
+ornl_npd_potential,ornl_npd:PA00121,potential_mwh_year,2012-01-01T00:00:00Z,52985.04706,mwh,MONONGAHELA LOCKS AND DAM 03
+ornl_npd_potential,ornl_npd:PA00122,potential_mwh_year,2012-01-01T00:00:00Z,109926.0779,mwh,CHARLEROI LOCKS AND DAM
+ornl_npd_potential,ornl_npd:PA00123,potential_mwh_year,2012-01-01T00:00:00Z,123133.0594,mwh,MAXWELL LOCKS AND DAM
+ornl_npd_potential,ornl_npd:PA00124,potential_mwh_year,2012-01-01T00:00:00Z,81550.41182,mwh,GRAYS LANDING LOCK AND DAM
+ornl_npd_potential,ornl_npd:PA00125,potential_mwh_year,2012-01-01T00:00:00Z,64100.32075,mwh,POINT MARION LOCK AND DAM
+ornl_npd_potential,ornl_npd:PA00126,potential_mwh_year,2012-01-01T00:00:00Z,354796.3881,mwh,EMSWORTH LOCKS AND DAMS
+ornl_npd_potential,ornl_npd:PA00127,potential_mwh_year,2012-01-01T00:00:00Z,197955.808,mwh,DASHIELDS LOCKS AND DAM
+ornl_npd_potential,ornl_npd:PA00128,potential_mwh_year,2012-01-01T00:00:00Z,419625.8621,mwh,MONTGOMERY LOCKS AND DAM
+ornl_npd_potential,ornl_npd:PA00285,potential_mwh_year,2012-01-01T00:00:00Z,5328.664239,mwh,TWO LICK CREEK
+ornl_npd_potential,ornl_npd:PA00351,potential_mwh_year,2012-01-01T00:00:00Z,11562.10631,mwh,LITTLE PINE CREEK
+ornl_npd_potential,ornl_npd:PA00590,potential_mwh_year,2012-01-01T00:00:00Z,97271.00161,mwh,ADAM T. BOWER MEMORIAL
+ornl_npd_potential,ornl_npd:PA00670,potential_mwh_year,2012-01-01T00:00:00Z,5012.145514,mwh,AUBURN
+ornl_npd_potential,ornl_npd:PA00709,potential_mwh_year,2012-01-01T00:00:00Z,6399.467711,mwh,LAKE ONTELAUNEE
+ornl_npd_potential,ornl_npd:PA00723,potential_mwh_year,2012-01-01T00:00:00Z,9853.158149,mwh,NEW KERNSVILLE
+ornl_npd_potential,ornl_npd:PA00734,potential_mwh_year,2012-01-01T00:00:00Z,7003.466947,mwh,NOCKAMIXON
+ornl_npd_potential,ornl_npd:PA00740,potential_mwh_year,2012-01-01T00:00:00Z,7583.632267,mwh,QUEMAHONING
+ornl_npd_potential,ornl_npd:PA00884,potential_mwh_year,2012-01-01T00:00:00Z,8588.906479,mwh,BLACK ROCK
+ornl_npd_potential,ornl_npd:PA00896,potential_mwh_year,2012-01-01T00:00:00Z,24443.54632,mwh,FLAT ROCK
+ornl_npd_potential,ornl_npd:PA00897,potential_mwh_year,2012-01-01T00:00:00Z,38259.47978,mwh,FAIRMOUNT
+ornl_npd_potential,ornl_npd:PA00914,potential_mwh_year,2012-01-01T00:00:00Z,9954.946563,mwh,GEORGE B STEVENSON
+ornl_npd_potential,ornl_npd:PA00921,potential_mwh_year,2012-01-01T00:00:00Z,15423.11342,mwh,BLUE MARSH DAM
+ornl_npd_potential,ornl_npd:PA00934,potential_mwh_year,2012-01-01T00:00:00Z,13614.03828,mwh,NORRISTOWN DAM (SWEDE STREET)
+ornl_npd_potential,ornl_npd:PA00951,potential_mwh_year,2012-01-01T00:00:00Z,12289.8413,mwh,HAMILTON STREET
+ornl_npd_potential,ornl_npd:PA00953,potential_mwh_year,2012-01-01T00:00:00Z,6414.899472,mwh,NORTHAMPTON DAM
+ornl_npd_potential,ornl_npd:PA00958,potential_mwh_year,2012-01-01T00:00:00Z,34860.81937,mwh,EASTON
+ornl_npd_potential,ornl_npd:PA01132,potential_mwh_year,2012-01-01T00:00:00Z,19332.78965,mwh,TIOGA DAM
+ornl_npd_potential,ornl_npd:PA01133,potential_mwh_year,2012-01-01T00:00:00Z,6855.382425,mwh,HAMMOND DAM
+ornl_npd_potential,ornl_npd:PA01134,potential_mwh_year,2012-01-01T00:00:00Z,7424.504614,mwh,COWANESQUE DAM
+ornl_npd_potential,ornl_npd:PA01447,potential_mwh_year,2012-01-01T00:00:00Z,9129.43757,mwh,PLYMOUTH DAM
+ornl_npd_potential,ornl_npd:PA01547,potential_mwh_year,2012-01-01T00:00:00Z,11106.22778,mwh,UNNAMED
+ornl_npd_potential,ornl_npd:PA01744,potential_mwh_year,2012-01-01T00:00:00Z,23240.54624,mwh,CHAIN
+ornl_npd_potential,ornl_npd:RI00808,potential_mwh_year,2012-01-01T00:00:00Z,6509.202211,mwh,ALBION
+ornl_npd_potential,ornl_npd:RI00809,potential_mwh_year,2012-01-01T00:00:00Z,7873.058078,mwh,MANVILLE
+ornl_npd_potential,ornl_npd:SC02193,potential_mwh_year,2012-01-01T00:00:00Z,7277.347118,mwh,PACOLET MILLS POND #2 DAM
+ornl_npd_potential,ornl_npd:SC02480,potential_mwh_year,2012-01-01T00:00:00Z,14784.55486,mwh,H TAYLOR BLALOCK RES DAM
+ornl_npd_potential,ornl_npd:TN03107,potential_mwh_year,2012-01-01T00:00:00Z,17248.47749,mwh,Normandy
+ornl_npd_potential,ornl_npd:TN05101,potential_mwh_year,2012-01-01T00:00:00Z,18468.72438,mwh,ELK RIVER DAM
+ornl_npd_potential,ornl_npd:TN06503,potential_mwh_year,2012-01-01T00:00:00Z,12103.48611,mwh,W. R. GRACE & CO.
+ornl_npd_potential,ornl_npd:TN07305,potential_mwh_year,2012-01-01T00:00:00Z,43556.84987,mwh,John Sevier
+ornl_npd_potential,ornl_npd:TN11708,potential_mwh_year,2012-01-01T00:00:00Z,10449.04875,mwh,LILLARD MILL
+ornl_npd_potential,ornl_npd:TX00001,potential_mwh_year,2012-01-01T00:00:00Z,4202.956449,mwh,BARDWELL LAKE
+ornl_npd_potential,ornl_npd:TX00002,potential_mwh_year,2012-01-01T00:00:00Z,59152.7752,mwh,BELTON LAKE
+ornl_npd_potential,ornl_npd:TX00003,potential_mwh_year,2012-01-01T00:00:00Z,11472.64162,mwh,BENBROOK LAKE
+ornl_npd_potential,ornl_npd:TX00005,potential_mwh_year,2012-01-01T00:00:00Z,8701.611798,mwh,GRAPEVINE LAKE
+ornl_npd_potential,ornl_npd:TX00007,potential_mwh_year,2012-01-01T00:00:00Z,23578.62577,mwh,LAVON LAKE
+ornl_npd_potential,ornl_npd:TX00009,potential_mwh_year,2012-01-01T00:00:00Z,7847.44119,mwh,NAVARRO MILLS LAKE
+ornl_npd_potential,ornl_npd:TX00010,potential_mwh_year,2012-01-01T00:00:00Z,3331.84713,mwh,PROCTOR LAKE
+ornl_npd_potential,ornl_npd:TX00014,potential_mwh_year,2012-01-01T00:00:00Z,21773.74909,mwh,STILLHOUSE-HOLLOW DAM
+ornl_npd_potential,ornl_npd:TX00016,potential_mwh_year,2012-01-01T00:00:00Z,29092.63821,mwh,WACO LAKE
+ornl_npd_potential,ornl_npd:TX00020,potential_mwh_year,2012-01-01T00:00:00Z,34147.41771,mwh,FERRELLS BRIDGE DAM
+ornl_npd_potential,ornl_npd:TX00021,potential_mwh_year,2012-01-01T00:00:00Z,58672.13416,mwh,WRIGHT PATMAN DAM AND LAKE
+ornl_npd_potential,ornl_npd:TX00097,potential_mwh_year,2012-01-01T00:00:00Z,9730.767024,mwh,CONROE DAM
+ornl_npd_potential,ornl_npd:TX00170,potential_mwh_year,2012-01-01T00:00:00Z,22568.43829,mwh,BLACKBURN CROSSING DAM
+ornl_npd_potential,ornl_npd:TX00237,potential_mwh_year,2012-01-01T00:00:00Z,34330.2476,mwh,JOE B HOGSETT DAM
+ornl_npd_potential,ornl_npd:TX00244,potential_mwh_year,2012-01-01T00:00:00Z,2730.53386,mwh,MUD CREEK DAM
+ornl_npd_potential,ornl_npd:TX00330,potential_mwh_year,2012-01-01T00:00:00Z,2463.87754,mwh,MURVAUL BAYOU DAM
+ornl_npd_potential,ornl_npd:TX00491,potential_mwh_year,2012-01-01T00:00:00Z,20463.08144,mwh,IRON BRIDGE DAM
+ornl_npd_potential,ornl_npd:TX00785,potential_mwh_year,2012-01-01T00:00:00Z,13040.61658,mwh,LAKE WORTH DAM
+ornl_npd_potential,ornl_npd:TX00837,potential_mwh_year,2012-01-01T00:00:00Z,13200.37839,mwh,ROCKWALL-FORNEY DAM
+ornl_npd_potential,ornl_npd:TX01417,potential_mwh_year,2012-01-01T00:00:00Z,2297.788357,mwh,LAKE LEON DAM
+ornl_npd_potential,ornl_npd:TX01496,potential_mwh_year,2012-01-01T00:00:00Z,10518.71886,mwh,BRIDGEPORT DAM
+ornl_npd_potential,ornl_npd:TX01542,potential_mwh_year,2012-01-01T00:00:00Z,23540.42202,mwh,LCRA DAM BAY CITY
+ornl_npd_potential,ornl_npd:TX01787,potential_mwh_year,2012-01-01T00:00:00Z,5218.630475,mwh,MEDINA LAKE DAM
+ornl_npd_potential,ornl_npd:TX01788,potential_mwh_year,2012-01-01T00:00:00Z,5249.736212,mwh,MEDINA DIVERSION LAKE DAM
+ornl_npd_potential,ornl_npd:TX01802,potential_mwh_year,2012-01-01T00:00:00Z,7755.45904,mwh,UPPER NUECES LAKE DAM
+ornl_npd_potential,ornl_npd:TX01965,potential_mwh_year,2012-01-01T00:00:00Z,7649.989631,mwh,International Diversion
+ornl_npd_potential,ornl_npd:TX01966,potential_mwh_year,2012-01-01T00:00:00Z,30608.84389,mwh,American Diversion
+ornl_npd_potential,ornl_npd:TX02336,potential_mwh_year,2012-01-01T00:00:00Z,3897.604174,mwh,TEMPLE CITY LAKE DAM
+ornl_npd_potential,ornl_npd:TX02480,potential_mwh_year,2012-01-01T00:00:00Z,7619.099085,mwh,TIPS STATE PARK LAKE DAM
+ornl_npd_potential,ornl_npd:TX02561,potential_mwh_year,2012-01-01T00:00:00Z,3755.6542,mwh,LAKE CORSICANA DAM
+ornl_npd_potential,ornl_npd:TX03416,potential_mwh_year,2012-01-01T00:00:00Z,66021.03442,mwh,LAKE HOUSTON DAM
+ornl_npd_potential,ornl_npd:TX03453,potential_mwh_year,2012-01-01T00:00:00Z,3016.235298,mwh,LAKE CHEROKEE DAM
+ornl_npd_potential,ornl_npd:TX03517,potential_mwh_year,2012-01-01T00:00:00Z,40577.13976,mwh,ROBERT LEE DAM
+ornl_npd_potential,ornl_npd:TX03547,potential_mwh_year,2012-01-01T00:00:00Z,3330.840642,mwh,MARTIN LAKE DAM
+ornl_npd_potential,ornl_npd:TX03549,potential_mwh_year,2012-01-01T00:00:00Z,2240.1324,mwh,LAKE STRIKER DAM
+ornl_npd_potential,ornl_npd:TX03682,potential_mwh_year,2012-01-01T00:00:00Z,21279.09845,mwh,SALT WATER BARRIER AND DIVERSION DAM
+ornl_npd_potential,ornl_npd:TX03823,potential_mwh_year,2012-01-01T00:00:00Z,327232.7334,mwh,LIVINGSTON DAM
+ornl_npd_potential,ornl_npd:TX03895,potential_mwh_year,2012-01-01T00:00:00Z,90775.08075,mwh,WESLEY E SEALE DAM
+ornl_npd_potential,ornl_npd:TX03956,potential_mwh_year,2012-01-01T00:00:00Z,80557.93072,mwh,DE CORDOVA BEND DAM
+ornl_npd_potential,ornl_npd:TX04101,potential_mwh_year,2012-01-01T00:00:00Z,41026.17495,mwh,LAKE BRAZOS DAM
+ornl_npd_potential,ornl_npd:TX04455,potential_mwh_year,2012-01-01T00:00:00Z,13541.34324,mwh,STERLING C ROBERTSON DAM
+ornl_npd_potential,ornl_npd:TX04562,potential_mwh_year,2012-01-01T00:00:00Z,3963.552298,mwh,ZEDLER DAM
+ornl_npd_potential,ornl_npd:TX04585,potential_mwh_year,2012-01-01T00:00:00Z,2997.69956,mwh,BAYOU LOCO DAM
+ornl_npd_potential,ornl_npd:TX04744,potential_mwh_year,2012-01-01T00:00:00Z,2436.040481,mwh,COLETO CREEK DAM
+ornl_npd_potential,ornl_npd:TX04779,potential_mwh_year,2012-01-01T00:00:00Z,22447.9083,mwh,PALMETTO BEND DAM
+ornl_npd_potential,ornl_npd:TX04785,potential_mwh_year,2012-01-01T00:00:00Z,6701.936581,mwh,FORT SHERMAN DAM
+ornl_npd_potential,ornl_npd:TX04942,potential_mwh_year,2012-01-01T00:00:00Z,2200.334619,mwh,E S ROTHROCK TRUST LAKE NO 1 DAM
+ornl_npd_potential,ornl_npd:TX05020,potential_mwh_year,2012-01-01T00:00:00Z,3729.802606,mwh,NUTT DAM
+ornl_npd_potential,ornl_npd:TX05827,potential_mwh_year,2012-01-01T00:00:00Z,2399.59476,mwh,HAMILTON LOW WATER LAKE DAM
+ornl_npd_potential,ornl_npd:TX05891,potential_mwh_year,2012-01-01T00:00:00Z,4764.780532,mwh,CALIFORNIA CROSSING DAM
+ornl_npd_potential,ornl_npd:TX07058,potential_mwh_year,2012-01-01T00:00:00Z,4819.719022,mwh,NEW FRASIER DAM
+ornl_npd_potential,ornl_npd:TX08005,potential_mwh_year,2012-01-01T00:00:00Z,13474.05745,mwh,GRANGER DAM AND LAKE
+ornl_npd_potential,ornl_npd:TX08006,potential_mwh_year,2012-01-01T00:00:00Z,5073.437325,mwh,NORTH SAN GABRIEL DAM
+ornl_npd_potential,ornl_npd:TX08007,potential_mwh_year,2012-01-01T00:00:00Z,5225.529421,mwh,JOE POOL LAKE
+ornl_npd_potential,ornl_npd:UT00272,potential_mwh_year,2012-01-01T00:00:00Z,10780.35232,mwh,SEVIER BRIDGE
+ornl_npd_potential,ornl_npd:UT00608,potential_mwh_year,2012-01-01T00:00:00Z,13319.05054,mwh,UPPER STILLWATER
+ornl_npd_potential,ornl_npd:UT10136,potential_mwh_year,2012-01-01T00:00:00Z,54152.04726,mwh,STARVATION
+ornl_npd_potential,ornl_npd:VA00501,potential_mwh_year,2012-01-01T00:00:00Z,38603.34437,mwh,GATHRIGHT DAM
+ornl_npd_potential,ornl_npd:VA05101,potential_mwh_year,2012-01-01T00:00:00Z,36213.6709,mwh,JOHN W FLANNAGAN DAM
+ornl_npd_potential,ornl_npd:VA10703,potential_mwh_year,2012-01-01T00:00:00Z,5083.347831,mwh,Goose Creek Dam
+ornl_npd_potential,ornl_npd:VT00001,potential_mwh_year,2012-01-01T00:00:00Z,32975.67634,mwh,BALL MOUNTAIN DAM
+ornl_npd_potential,ornl_npd:VT00003,potential_mwh_year,2012-01-01T00:00:00Z,7385.107811,mwh,NORTH SPRINGFIELD DAM
+ornl_npd_potential,ornl_npd:VT00004,potential_mwh_year,2012-01-01T00:00:00Z,8505.719424,mwh,TOWNSHEND DAM
+ornl_npd_potential,ornl_npd:WA00002,potential_mwh_year,2012-01-01T00:00:00Z,9472.119937,mwh,Wenas Dam
+ornl_npd_potential,ornl_npd:WA00137,potential_mwh_year,2012-01-01T00:00:00Z,7401.432607,mwh,Chambers Creek Reservoir Dam
+ornl_npd_potential,ornl_npd:WA00139,potential_mwh_year,2012-01-01T00:00:00Z,7611.396349,mwh,Steilacom Lake Dam
+ornl_npd_potential,ornl_npd:WA00143,potential_mwh_year,2012-01-01T00:00:00Z,10534.02174,mwh,Deschutes Dam
+ornl_npd_potential,ornl_npd:WA00298,potential_mwh_year,2012-01-01T00:00:00Z,101619.8661,mwh,HOWARD A HANSON DAM
+ornl_npd_potential,ornl_npd:WA00301,potential_mwh_year,2012-01-01T00:00:00Z,46491.26533,mwh,HIRAM M. CHITTENDEN LOCKS & DAM
+ornl_npd_potential,ornl_npd:WA00555,potential_mwh_year,2012-01-01T00:00:00Z,24433.81532,mwh,Barrier Dam
+ornl_npd_potential,ornl_npd:WA00556,potential_mwh_year,2012-01-01T00:00:00Z,19332.59777,mwh,Osoyoos Lake Control Dam
+ornl_npd_potential,ornl_npd:WA01543,potential_mwh_year,2012-01-01T00:00:00Z,14182.09869,mwh,Landsburg Diversion Dam
+ornl_npd_potential,ornl_npd:WA83004,potential_mwh_year,2012-01-01T00:00:00Z,23609.27618,mwh,Fish Barrier Dam
+ornl_npd_potential,ornl_npd:WI00010,potential_mwh_year,2012-01-01T00:00:00Z,7703.104536,mwh,EAU CLAIRE RIVER
+ornl_npd_potential,ornl_npd:WI00011,potential_mwh_year,2012-01-01T00:00:00Z,11327.83477,mwh,ALTOONA
+ornl_npd_potential,ornl_npd:WI00296,potential_mwh_year,2012-01-01T00:00:00Z,6286.77062,mwh,MONTEREY
+ornl_npd_potential,ornl_npd:WI00589,potential_mwh_year,2012-01-01T00:00:00Z,164588.4685,mwh,LOCK & DAM NO 5
+ornl_npd_potential,ornl_npd:WI00647,potential_mwh_year,2012-01-01T00:00:00Z,23186.18803,mwh,NEENAH
+ornl_npd_potential,ornl_npd:WI00727,potential_mwh_year,2012-01-01T00:00:00Z,123848.6639,mwh,LOCK & DAM #4
+ornl_npd_potential,ornl_npd:WI00733,potential_mwh_year,2012-01-01T00:00:00Z,190907.9006,mwh,LOCK & DAM #9
+ornl_npd_potential,ornl_npd:WI00802,potential_mwh_year,2012-01-01T00:00:00Z,111979.6536,mwh,LOCK & DAM #6
+ornl_npd_potential,ornl_npd:WI00803,potential_mwh_year,2012-01-01T00:00:00Z,226599.0308,mwh,LOCK & DAM #8
+ornl_npd_potential,ornl_npd:WI01249,potential_mwh_year,2012-01-01T00:00:00Z,337215.2931,mwh,DUBUQUE NUMBER 11
+ornl_npd_potential,ornl_npd:WI10500,potential_mwh_year,2012-01-01T00:00:00Z,217082.6244,mwh,LOCK & DAM #10
+ornl_npd_potential,ornl_npd:WV00049,potential_mwh_year,2012-01-01T00:00:00Z,11412.1007,mwh,"STONEWALL JACKSON DAM,WV"
+ornl_npd_potential,ornl_npd:WV00701,potential_mwh_year,2012-01-01T00:00:00Z,85288.87503,mwh,SUTTON DAM
+ornl_npd_potential,ornl_npd:WV00707,potential_mwh_year,2012-01-01T00:00:00Z,12758.34343,mwh,BURNSVILLE LAKE DAM
+ornl_npd_potential,ornl_npd:WV03331,potential_mwh_year,2012-01-01T00:00:00Z,4560.339008,mwh,West Milford Dam
+ornl_npd_potential,ornl_npd:WV03336,potential_mwh_year,2012-01-01T00:00:00Z,4487.462953,mwh,Hartland Dam
+ornl_npd_potential,ornl_npd:WV06106,potential_mwh_year,2012-01-01T00:00:00Z,54610.1894,mwh,MORGANTOWN LOCK AND DAM
+ornl_npd_potential,ornl_npd:WV06107,potential_mwh_year,2012-01-01T00:00:00Z,66416.10538,mwh,HILDEBRAND LOCK AND DAM
+ornl_npd_potential,ornl_npd:WV06108,potential_mwh_year,2012-01-01T00:00:00Z,69166.70096,mwh,OPEKISKA LOCK AND DAM
+ornl_npd_potential,ornl_npd:WV06514,potential_mwh_year,2012-01-01T00:00:00Z,4903.414484,mwh,Old Cacapon Power Dam
+ornl_npd_potential,ornl_npd:WV07723,potential_mwh_year,2012-01-01T00:00:00Z,7240.734349,mwh,Albright Bridge Dam
+ornl_npd_potential,ornl_npd:WV08512,potential_mwh_year,2012-01-01T00:00:00Z,6919.199501,mwh,Hughes River # 21C Dam
+ornl_npd_potential,ornl_npd:WV08902,potential_mwh_year,2012-01-01T00:00:00Z,188327.5313,mwh,BLUESTONE DAM
+ornl_npd_potential,ornl_npd:WV09101,potential_mwh_year,2012-01-01T00:00:00Z,197512.5395,mwh,TYGART DAM
+ornl_npd_potential,ornl_npd:WV09901,potential_mwh_year,2012-01-01T00:00:00Z,8796.537174,mwh,EAST LYNN DAM
+ornl_npd_potential,ornl_npd:WV10924,potential_mwh_year,2012-01-01T00:00:00Z,63511.76379,mwh,R D BAILEY DAM
+ornl_npd_potential,ornl_npd:WY01197,potential_mwh_year,2012-01-01T00:00:00Z,4050.292687,mwh,WOODRUFF NARROWS
+ornl_npd_potential,ornl_npd:WY01292,potential_mwh_year,2012-01-01T00:00:00Z,101422.7133,mwh,GRAY REEF
+ornl_npd_potential,ornl_npd:WY01383,potential_mwh_year,2012-01-01T00:00:00Z,3543.145703,mwh,WIND RIVER DIVERSION DIKE
+ornl_npd_potential,ornl_npd:WY01387,potential_mwh_year,2012-01-01T00:00:00Z,5342.761825,mwh,BIG SANDY
+ornl_npd_potential,ornl_npd:WY01496,potential_mwh_year,2012-01-01T00:00:00Z,12763.64601,mwh,GRAYROCKS
+ornl_npd_potential,ornl_npd:WY02304,potential_mwh_year,2012-01-01T00:00:00Z,2893.798959,mwh,HIGH SAVERY
+ornl_npd_potential,ornl_npd:KY03042,capacity_mw,2012-01-01T00:00:00Z,496.049783,top10,OHIO RIVER LOCKS & DAM 53
+ornl_npd_potential,ornl_npd:KY03041,capacity_mw,2012-01-01T00:00:00Z,494.514649,top10,OHIO RIVER LOCKS & DAM 52
+ornl_npd_potential,ornl_npd:KY03060,capacity_mw,2012-01-01T00:00:00Z,395.243537,top10,JOHN T. MYERS LOCKS & DAM
+ornl_npd_potential,ornl_npd:KY03059,capacity_mw,2012-01-01T00:00:00Z,318.901303,top10,NEWBURGH LOCKS & DAM
+ornl_npd_potential,ornl_npd:IL50077,capacity_mw,2012-01-01T00:00:00Z,299.280026,top10,MELVIN PRICE LOCKS & DAM
+ornl_npd_potential,ornl_npd:AL01431,capacity_mw,2012-01-01T00:00:00Z,241.708137,top10,COFFEEVILLE LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01430,capacity_mw,2012-01-01T00:00:00Z,237.55958,top10,DEMOPOLIS LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01436,capacity_mw,2012-01-01T00:00:00Z,228.343133,top10,CLAIBORNE LOCK AND DAM
+ornl_npd_potential,ornl_npd:LA00582,capacity_mw,2012-01-01T00:00:00Z,186.976401,top10,RED RIVER W.W. LOCK & DAM #3
+ornl_npd_potential,ornl_npd:AR00172,capacity_mw,2012-01-01T00:00:00Z,164.894297,top10,DAVID D. TERRY LOCK & DAM
+ornl_npd_potential,ornl_npd:AL01430,capacity_mw,2012-01-01T00:00:00Z,237.55958,over100,DEMOPOLIS LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01431,capacity_mw,2012-01-01T00:00:00Z,241.708137,over100,COFFEEVILLE LOCK AND DAM
+ornl_npd_potential,ornl_npd:AL01436,capacity_mw,2012-01-01T00:00:00Z,228.343133,over100,CLAIBORNE LOCK AND DAM
+ornl_npd_potential,ornl_npd:AR00166,capacity_mw,2012-01-01T00:00:00Z,156.120166,over100,COL CHARLES D. MAYNARD LOCK AND DAM
+ornl_npd_potential,ornl_npd:AR00167,capacity_mw,2012-01-01T00:00:00Z,128.670358,over100,EMMETT SANDERS LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00168,capacity_mw,2012-01-01T00:00:00Z,160.974518,over100,JOE HARDIN LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00170,capacity_mw,2012-01-01T00:00:00Z,144.90715,over100,TOAD SUCK FERRY LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00172,capacity_mw,2012-01-01T00:00:00Z,164.894297,over100,DAVID D. TERRY LOCK & DAM
+ornl_npd_potential,ornl_npd:AR00536,capacity_mw,2012-01-01T00:00:00Z,100.787323,over100,MILLWOOD DAM
+ornl_npd_potential,ornl_npd:IL50077,capacity_mw,2012-01-01T00:00:00Z,299.280026,over100,MELVIN PRICE LOCKS & DAM
+ornl_npd_potential,ornl_npd:KY03041,capacity_mw,2012-01-01T00:00:00Z,494.514649,over100,OHIO RIVER LOCKS & DAM 52
+ornl_npd_potential,ornl_npd:KY03042,capacity_mw,2012-01-01T00:00:00Z,496.049783,over100,OHIO RIVER LOCKS & DAM 53
+ornl_npd_potential,ornl_npd:KY03059,capacity_mw,2012-01-01T00:00:00Z,318.901303,over100,NEWBURGH LOCKS & DAM
+ornl_npd_potential,ornl_npd:KY03060,capacity_mw,2012-01-01T00:00:00Z,395.243537,over100,JOHN T. MYERS LOCKS & DAM
+ornl_npd_potential,ornl_npd:LA00175,capacity_mw,2012-01-01T00:00:00Z,122.558138,over100,JONESVILLE LOCK & DAM
+ornl_npd_potential,ornl_npd:LA00580,capacity_mw,2012-01-01T00:00:00Z,126.064573,over100,"JOE D. WAGGONNER, JR. LOCK & DAM"
+ornl_npd_potential,ornl_npd:LA00581,capacity_mw,2012-01-01T00:00:00Z,124.956533,over100,JOHN OVERTON LOCK AND DAM
+ornl_npd_potential,ornl_npd:LA00582,capacity_mw,2012-01-01T00:00:00Z,186.976401,over100,RED RIVER W.W. LOCK & DAM #3
+ornl_npd_potential,ornl_npd:LA00583,capacity_mw,2012-01-01T00:00:00Z,143.148252,over100,RUSSELL B. LONG LOCK & DAM
+ornl_npd_potential,ornl_npd:MO10300,capacity_mw,2012-01-01T00:00:00Z,146.493804,over100,LOCK & DAM 24
+ornl_npd_potential,ornl_npd:MO10301,capacity_mw,2012-01-01T00:00:00Z,147.257819,over100,LOCK & DAM 25
+ornl_npd_potential,ornl_npd:OK10305,capacity_mw,2012-01-01T00:00:00Z,134.855224,over100,W.D.MAYO LOCK AND DAM
+ornl_npd_potential,ornl_npd:TX03823,capacity_mw,2012-01-01T00:00:00Z,152.014751,over100,LIVINGSTON DAM
+ornl_npd_potential,ornl_npd:AL01433,capacity_mw,2012-01-01T00:00:00Z,55.079254,border,GEORGE W ANDREWS LOCK AND DAM
+ornl_npd_potential,ornl_npd:AZ10005,capacity_mw,2012-01-01T00:00:00Z,25.166584,border,Morelos Diversion
+ornl_npd_potential,ornl_npd:AZ10314,capacity_mw,2012-01-01T00:00:00Z,54.259713,border,PALO VERDE DIVERSION
+ornl_npd_potential,ornl_npd:GA05180,capacity_mw,2012-01-01T00:00:00Z,21.868502,border,EAGLE AND PHOENIX MILL LAKE DAM
+ornl_npd_potential,ornl_npd:IA00004,capacity_mw,2012-01-01T00:00:00Z,51.984736,border,MISSISSIPPI RIVER DAM 12
+ornl_npd_potential,ornl_npd:IA00005,capacity_mw,2012-01-01T00:00:00Z,66.099728,border,MISSISSIPPI RIVER DAM 13
+ornl_npd_potential,ornl_npd:IA00006,capacity_mw,2012-01-01T00:00:00Z,60.170844,border,MISSISSIPPI RIVER DAM 14
+ornl_npd_potential,ornl_npd:IA00008,capacity_mw,2012-01-01T00:00:00Z,55.304468,border,MISSISSIPPI RIVER DAM 16
+ornl_npd_potential,ornl_npd:IA00009,capacity_mw,2012-01-01T00:00:00Z,49.256173,border,MISSISSIPPI RIVER DAM 17
+ornl_npd_potential,ornl_npd:IL00115,capacity_mw,2012-01-01T00:00:00Z,17.850932,border,KASKASKIA LOCK & DAM
+ornl_npd_potential,ornl_npd:IL50073,capacity_mw,2012-01-01T00:00:00Z,87.660389,border,LOCK AND DAM 15
+ornl_npd_potential,ornl_npd:IL50075,capacity_mw,2012-01-01T00:00:00Z,70.122222,border,LOCK AND DAM 18
+ornl_npd_potential,ornl_npd:IL50077,capacity_mw,2012-01-01T00:00:00Z,299.280026,border,MELVIN PRICE LOCKS & DAM
+ornl_npd_potential,ornl_npd:KY03041,capacity_mw,2012-01-01T00:00:00Z,494.514649,border,OHIO RIVER LOCKS & DAM 52
+ornl_npd_potential,ornl_npd:KY03042,capacity_mw,2012-01-01T00:00:00Z,496.049783,border,OHIO RIVER LOCKS & DAM 53
+ornl_npd_potential,ornl_npd:KY03059,capacity_mw,2012-01-01T00:00:00Z,318.901303,border,NEWBURGH LOCKS & DAM
+ornl_npd_potential,ornl_npd:KY03060,capacity_mw,2012-01-01T00:00:00Z,395.243537,border,JOHN T. MYERS LOCKS & DAM
+ornl_npd_potential,ornl_npd:MD00069,capacity_mw,2012-01-01T00:00:00Z,8.294618,border,JENNINGS RANDOLPH DAM
+ornl_npd_potential,ornl_npd:MN00010,capacity_mw,2012-01-01T00:00:00Z,1.162308,border,GRAND FORKS EAST
+ornl_npd_potential,ornl_npd:MN00587,capacity_mw,2012-01-01T00:00:00Z,31.657107,border,LOCK & DAM #7
+ornl_npd_potential,ornl_npd:MN00588,capacity_mw,2012-01-01T00:00:00Z,19.499808,border,LOCK & DAM #5A
+ornl_npd_potential,ornl_npd:MN00595,capacity_mw,2012-01-01T00:00:00Z,18.815827,border,LOCK & DAM #3
+ornl_npd_potential,ornl_npd:MN00738,capacity_mw,2012-01-01T00:00:00Z,7.424736,border,RED RIVER DRAYTON
+ornl_npd_potential,ornl_npd:MO10300,capacity_mw,2012-01-01T00:00:00Z,146.493804,border,LOCK & DAM 24
+ornl_npd_potential,ornl_npd:MO10301,capacity_mw,2012-01-01T00:00:00Z,147.257819,border,LOCK & DAM 25
+ornl_npd_potential,ornl_npd:MO10303,capacity_mw,2012-01-01T00:00:00Z,92.23971,border,MISSISSIPPI RIVER DAM 20
+ornl_npd_potential,ornl_npd:MO10304,capacity_mw,2012-01-01T00:00:00Z,93.077282,border,MISSISSIPPI RIVER DAM 21
+ornl_npd_potential,ornl_npd:MO10305,capacity_mw,2012-01-01T00:00:00Z,94.922687,border,MISSISSIPPI RIVER DAM 22
+ornl_npd_potential,ornl_npd:ND00129,capacity_mw,2012-01-01T00:00:00Z,7.283752,border,GRAND FORKS RIVERSIDE PARK
+ornl_npd_potential,ornl_npd:PA00958,capacity_mw,2012-01-01T00:00:00Z,8.365187,border,EASTON
+ornl_npd_potential,ornl_npd:TX01966,capacity_mw,2012-01-01T00:00:00Z,12.36291,border,American Diversion
+ornl_npd_potential,ornl_npd:WI00589,capacity_mw,2012-01-01T00:00:00Z,33.557125,border,LOCK & DAM NO 5
+ornl_npd_potential,ornl_npd:WI00727,capacity_mw,2012-01-01T00:00:00Z,25.250889,border,LOCK & DAM #4
+ornl_npd_potential,ornl_npd:WI00802,capacity_mw,2012-01-01T00:00:00Z,22.830975,border,LOCK & DAM #6
+ornl_npd_potential,ornl_npd:WI00803,capacity_mw,2012-01-01T00:00:00Z,46.200151,border,LOCK & DAM #8
+ornl_npd_potential,ornl_npd:WI01249,capacity_mw,2012-01-01T00:00:00Z,68.753152,border,DUBUQUE NUMBER 11

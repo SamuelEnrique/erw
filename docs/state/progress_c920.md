@@ -160,7 +160,13 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 09:40 UTC. Part AC words corrected (q540: MECS Table 3.2 is fuel use only, not feedstock; q534: Drax burns biomass, DESNZ's word); figures unchanged, route 2 196 of 196.
 - 09:41 to 09:50 UTC. Row C920-19: merge of origin/main, the tree-walking tests (937 pass, 32 skipped, the same 5 fail), held_public nothing new; row appended on the branch; chain 900 told. Round Y27's precheck (`runs/c920/precheck_y27.py`): q535 not sent (shale's share peaked at 76% in 2019; the series ends in 2021), q530 sent instead; q531 must say the median rose each year since 2021; q529's turn was 2019, not 2025.
 
+- 09:43 to 09:50 UTC. Round Y27 (nine readers): valid (Thanksgiving 3/3, negative 0); none survives R0; kept for the trade: Y8, salt caverns (24% of 2025's storage withdrawals, the most of 32 years, from 8% to 14% of the gas held), and Y9, the solar farm's cost estimate ($60 a MWh for farms of 2024, $137 for 2014, $50 for 2021). `round_y27.md`, `candidates.md` Part AC; route 2 then route 1 widened for their charts (359 of 359); specs `salt_run`, `salt_bars`, `pvcost_run`, `pvcost_bars` (`build_specs_ac.py`, 64 checks). Renders held: drive C at 1.5 GB free (under chain 900's 3 GB line).
+- 09:50 to 09:56 UTC. Part AD's twenty questions (q541 to q560; `questions_ad.md`), written before any table was opened; seven repeats replaced. Shapes read (`runs/c920/shapes_ad1.txt` to `shapes_ad4.txt`): q542 (transport not held), q546 (Destatis holds July 2026 only), q554 (Trans Mountain not held) and q560 (one county held) will be refused as asked, with what is held.
+
+- 09:56 to 10:03 UTC. Part AD answered: route 2 `count_csv_ad.py` committed first (`d3edc998c`), route 1 `build_ad.py` (`134816358`): 167 of 167 agree at the first run, 20 reprints exit 0. Refused as asked: q542, q546, q554, q560; in part: q550.
+- 10:03 to 10:10 UTC. Round Y28 (nine readers; `batch28.md`, `preregistered_y28.md`, `round_y28.md`): valid (Thanksgiving 3/3, negative 0); none survives R0; nothing kept. T12 (q544, EPA's coal list) met the trade rule but its figure was wrong: the readers' fault check found EPA's dropped_capacity sheet, which both routes had missed. q544 corrected in both routes, route 2 first (23.9 GW planned to close 2026 to 2030, 14% of 165 GW; 171 figures, 0 differ).
+
 ## Next
 
-- Part AC: round Y27 (preregistered, batch27, nine readers), candidates, specs and renders of anything kept.
-- Part AD: the next twenty questions (q541 to q560), the same way.
+- Part AE: twenty questions (q561 to q580), written before any table is opened; shapes; route 2 from each file's whole list of parts (sheets, statuses, reasons), then route 1; round Y29.
+- Y8 and Y9: stills and films under the build lock once drive C has 3 GB free (1.4 GB at 10:10); first-five readers from film 142; records; then row C920-20.

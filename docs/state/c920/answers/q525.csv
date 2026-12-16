@@ -1,5 +1,5 @@
 # Chain 920, q525: Does Switzerland make enough electricity in winter, or does it buy from its neighbours?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:51:56Z
 # Careful: SFOE's electricity balance, MWh: national generation (Landeserzeugung, pumped storage's output in it) against national consumption (Landesverbrauch, losses in it), and imports and exports, over the winter half (October to March) and the summer half (April to September). January to March 2026 are SFOE's provisional months (2026-01, 2026-02, 2026-03); the winter 2025-26 may still be revised.
 # bfe_switzerland_electricity_monthly: Retrieved: 20261024T075439Z (UTC) by warehouse/connectors/bfe_switzerland_electricity.py; the file retrieved 2026-10-24T07:53:13Z; last modified 2026-10-07T07:18:58Z
 # bfe_switzerland_electricity_monthly: Source: bfe:ogd35 Swiss Federal Office of Energy, ENSTAT: Elektrizitaetsbilanz der Schweiz - Monatswerte-CSV, https://opendata.swiss/en/dataset/enstat-elektrizitatsbilanz-der-schweiz-monatswerte-csv
