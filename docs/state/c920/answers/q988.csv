@@ -1,5 +1,5 @@
 # Chain 920, q988: How much did the federal government collect from oil and gas on public land and offshore from January to August 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:04:23Z
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:08:05Z
 # Careful: In part: ONRR's revenue on federal land and offshore (Native American land left out), the commodities oil, gas, natural gas liquids and oil and gas before production; royalties, rents, bonuses and other revenue together, USD, January to August of each year from 2003.
 # onrr_revenue_monthly: Retrieved: 20261023T121618Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:31Z, last modified 2026-10-21T17:11:24Z
 # onrr_revenue_monthly: Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/
@@ -29,3 +29,19 @@ onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2023-01-01T00:0
 onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2024-01-01T00:00:00Z,9561131702.0,January to August (USD),2024
 onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2025-01-01T00:00:00Z,8657895835.14,January to August (USD),2025
 onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2026-01-01T00:00:00Z,16310199636.93,January to August (USD),2026
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2025-01-01T00:00:00Z,-1535790.0,month (USD),2025-01
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2025-02-01T00:00:00Z,37684201.0,month (USD),2025-02
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2025-03-01T00:00:00Z,17478129.0,month (USD),2025-03
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2025-04-01T00:00:00Z,32229330.0,month (USD),2025-04
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2025-05-01T00:00:00Z,9789.0,month (USD),2025-05
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2025-06-01T00:00:00Z,204438.0,month (USD),2025-06
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2025-07-01T00:00:00Z,1412160.0,month (USD),2025-07
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2025-08-01T00:00:00Z,12328144.23,month (USD),2025-08
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-01-01T00:00:00Z,34791293.0,month (USD),2026-01
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-02-01T00:00:00Z,75929144.0,month (USD),2026-02
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-03-01T00:00:00Z,121109577.0,month (USD),2026-03
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-04-01T00:00:00Z,172894906.0,month (USD),2026-04
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-05-01T00:00:00Z,342670330.0,month (USD),2026-05
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-06-01T00:00:00Z,37426260.0,month (USD),2026-06
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-07-01T00:00:00Z,4187320344.2,month (USD),2026-07
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-08-01T00:00:00Z,1805155.0,month (USD),2026-08

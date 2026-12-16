@@ -1,5 +1,5 @@
 # Chain 920, q981: By how much did the carbon dioxide in the air at Mauna Loa rise from January to September 2026, against the same months of 2025, and was that the largest rise of any year held?
-# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:04:23Z
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:08:04Z
 # Careful: Scripps' monthly mean CO2 at Mauna Loa (ppm, not seasonally adjusted); the mean of January to September of each year holding all nine months (1959 on; 1964 lacks months), and its rise on the year before.
 # scripps_co2_mlo_monthly: Retrieved: 20261023T234211Z (UTC) by warehouse/connectors/scripps_co2_mlo.py; the file retrieved 2026-10-23T23:40:15Z; the file says: baseline data through 20-Oct-2026 from archive dated 21-Oct-2026 14:16:02
 # scripps_co2_mlo_monthly: Source: scripps:co2_mlo_monthly Scripps CO2 Program, monthly_in_situ_co2_mlo.csv, https://keelinglabsites.ucsd.edu/websitedataco2/monthly_in_situ_co2_mlo.csv (linked from https://scrippsco2.ucsd.edu/data/primary-mauna-loa-co2-record/)

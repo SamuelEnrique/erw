@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T22:04:23Z",
+ "built": "2026-12-16T22:08:05Z",
  "tables": {
   "scripps_co2_mlo_monthly": [
    "# Retrieved: 20261023T234211Z (UTC) by warehouse/connectors/scripps_co2_mlo.py; the file retrieved 2026-10-23T23:40:15Z; the file says: baseline data through 20-Oct-2026 from archive dated 21-Oct-2026 14:16:02",
@@ -616,7 +616,28 @@
     "commodity_Oil_2026": 9717538224.17,
     "commodity_Oil & gas (pre-production)_2026": 5242293253.46,
     "land_Offshore_2026": 5713847482.9,
-    "land_Onshore_2026": 10596352154.03
+    "land_Onshore_2026": 10596352154.03,
+    "bonus_2025-01": -1535790.0,
+    "bonus_2025-02": 37684201.0,
+    "bonus_2025-03": 17478129.0,
+    "bonus_2025-04": 32229330.0,
+    "bonus_2025-05": 9789.0,
+    "bonus_2025-06": 204438.0,
+    "bonus_2025-07": 1412160.0,
+    "bonus_2025-08": 12328144.23,
+    "bonus_2026-01": 34791293.0,
+    "bonus_2026-02": 75929144.0,
+    "bonus_2026-03": 121109577.0,
+    "bonus_2026-04": 172894906.0,
+    "bonus_2026-05": 342670330.0,
+    "bonus_2026-06": 37426260.0,
+    "bonus_2026-07": 4187320344.2,
+    "bonus_2026-08": 1805155.0,
+    "bonus_top_place_2025": "North Dakota",
+    "bonus_top_place_usd_2025": 36766710.0,
+    "bonus_top_place_2026": "New Mexico",
+    "bonus_top_place_usd_2026": 4408906107.0,
+    "royalties_change_pct": 31.899160643386114
    },
    "spec": [],
    "tables": [
@@ -735,7 +756,21 @@
     "GY_t_2026": 8618545.0,
     "BR_t_2025": 10723619.0,
     "BR_t_2026": 10278246.0,
-    "total_change_pct": 0.09780851864915618
+    "total_change_pct": 0.09780851864915618,
+    "NO_t_2023H1": 32677372.0,
+    "NO_t_2023H2": 33912135.0,
+    "NO_t_2024H1": 33190345.0,
+    "NO_t_2024H2": 32869226.0,
+    "NO_t_2025H1": 31215633.0,
+    "NO_t_2025H2": 32214568.0,
+    "NO_t_2026H1": 34122503.0,
+    "US_t_2023H1": 28171303.0,
+    "US_t_2023H2": 39139148.0,
+    "US_t_2024H1": 35693384.0,
+    "US_t_2024H2": 33951949.0,
+    "US_t_2025H1": 28159235.0,
+    "US_t_2025H2": 31795430.0,
+    "US_t_2026H1": 37515185.0
    },
    "spec": [],
    "tables": [

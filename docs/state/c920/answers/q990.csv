@@ -1,5 +1,5 @@
 # Chain 920, q990: Which of Canada's oil pipelines carried the most more from January to June 2026 than in the same months of 2025?
-# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:04:23Z
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:08:05Z
 # Careful: In part: the table holds two oil pipelines, Enbridge's Mainline and Keystone, each taken at the border (Keystone at Haskett, the Mainline after Gretna, every crude stream carried there), cubic metres a day weighted by each month's days; barrels at 6.28981 a cubic metre.
 # cer_pipeline_throughput: Retrieved: 20261024T010105Z (UTC) by warehouse/connectors/cer_throughput.py; the files retrieved keystone 2026-10-24T00:41:07Z; enbridge-mainline 2026-10-24T00:42:39Z; southern-lights 2026-10-24T00:46:03Z; cochin 2026-10-24T00:46:04Z; foothills 2026-10-24T00:46:05Z; alliance 2026-10-24T00:41:08Z; westcoast 2026-10-24T00:46:07Z; tcpl-mainline 2026-10-24T00:46:10Z; mnp 2026-10-24T00:46:14Z
 # cer_pipeline_throughput: Source: cer:throughput_capacity Canada Energy Regulator, Pipeline Throughput and Capacity Data (open.canada.ca), https://open.canada.ca/data/en/dataset/dc343c43-a592-4a27-8ee7-c77df56afb34

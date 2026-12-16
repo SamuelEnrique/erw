@@ -1,5 +1,5 @@
 # Chain 920, q983: How many disasters did the federal government declare from 1 January to 17 October 2026, against the same span of each year held, and for what kind of event most?
-# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:04:23Z
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:08:04Z
 # Careful: FEMA's declarations (major disasters, emergencies and fire management assistance), each disaster number counted once, by the day it was declared, 1 January to 17 October of each year from 2015.
 # fema_disaster_declarations: Retrieved: 20261023T205346Z (UTC) by warehouse/connectors/fema_disasters.py; the file retrieved 2026-10-23T19:55:36Z
 # fema_disaster_declarations: Source: fema:openfema_disaster_declarations_v2 Federal Emergency Management Agency (FEMA), OpenFEMA Dataset: Disaster Declarations Summaries - v2, https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2

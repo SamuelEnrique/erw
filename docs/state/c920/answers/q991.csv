@@ -1,5 +1,5 @@
 # Chain 920, q991: Which country sent the European Union the most more crude oil from January to September 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:04:23Z
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:08:05Z
 # Careful: In part: the EU27 total ends in June 2026 (some members report to September), so January to June. Eurostat's imports of crude oil into the EU27 (tonnes) from countries outside the EU; aggregates and 'not specified' left out.
 # eurostat_crude_imports_monthly: Retrieved: 20261024T115201Z (UTC) by warehouse/connectors/eurostat_crude_imports.py; the answer retrieved 2026-10-24T09:40:02Z; Eurostat's update 2026-10-23T23:00:00+0200
 # eurostat_crude_imports_monthly: Source: eurostat:nrg_ti_oilm_crude Eurostat, Oil and petroleum products imports - monthly data (nrg_ti_oilm), crude oil (O4100_TOT), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_oilm/default/table
@@ -269,3 +269,17 @@ eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:YE,"imports, sum",20
 eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:YE,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Yemen
 eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ZA,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),South Africa
 eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ZA,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),South Africa
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2023-01-01T00:00:00Z,32677372.0,half-year (tonnes),NO 2023H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2023-07-01T00:00:00Z,33912135.0,half-year (tonnes),NO 2023H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2024-01-01T00:00:00Z,33190345.0,half-year (tonnes),NO 2024H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2024-07-01T00:00:00Z,32869226.0,half-year (tonnes),NO 2024H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2025-01-01T00:00:00Z,31215633.0,half-year (tonnes),NO 2025H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2025-07-01T00:00:00Z,32214568.0,half-year (tonnes),NO 2025H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2026-01-01T00:00:00Z,34122503.0,half-year (tonnes),NO 2026H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2023-01-01T00:00:00Z,28171303.0,half-year (tonnes),US 2023H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2023-07-01T00:00:00Z,39139148.0,half-year (tonnes),US 2023H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2024-01-01T00:00:00Z,35693384.0,half-year (tonnes),US 2024H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2024-07-01T00:00:00Z,33951949.0,half-year (tonnes),US 2024H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2025-01-01T00:00:00Z,28159235.0,half-year (tonnes),US 2025H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2025-07-01T00:00:00Z,31795430.0,half-year (tonnes),US 2025H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2026-01-01T00:00:00Z,37515185.0,half-year (tonnes),US 2026H1

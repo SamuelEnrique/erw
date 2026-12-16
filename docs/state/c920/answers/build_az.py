@@ -292,6 +292,19 @@ def main():
         for col, tag in (("x_revenue_type", "type"), ("x_commodity", "commodity"), ("x_land_category", "land")):
             for k, v in z.groupby(col).value.sum().items():
                 set_("q988", f, f"{tag}_{k}_{y}", float(v))
+    # Round Y50's batch: the bonuses by month and by state or offshore region
+    on2 = read(T, usecols=["ts_utc", "value", "x_land_class", "x_revenue_type", "x_commodity", "x_state", "x_offshore_region"])
+    on2 = on2[(on2.x_land_class == "Federal") & on2.x_commodity.isin(["Oil", "Gas", "Natural gas liquids", "Oil & gas (pre-production)"]) & on2.value.notna()
+              & (on2.x_revenue_type == "Bonus") & on2.ts_utc.str[:4].isin(YRS) & (on2.ts_utc.str[5:7] <= "08")].copy()
+    on2["ym"] = on2.ts_utc.str[:7]; on2["y"] = on2.ym.str[:4]
+    on2["place"] = on2.x_state.fillna("").astype(str).where(on2.x_state.fillna("").astype(str) != "", on2.x_offshore_region.fillna("").astype(str))
+    for k, v in on2.groupby("ym").value.sum().items():
+        set_("q988", f, f"bonus_{k}", float(v))
+        rows.append(row(T, "onrr_revenue:federal:oil_gas:bonus", "revenue, bonus", f"{k}-01T00:00:00Z", float(v), "month (USD)", k))
+    for y in YRS:
+        bp = on2[on2.y == y].groupby("place").value.sum(); t_ = max(bp.index, key=lambda k: (bp[k], k))
+        set_("q988", f, f"bonus_top_place_{y}", t_); set_("q988", f, f"bonus_top_place_usd_{y}", float(bp[t_]))
+    set_("q988", f, "royalties_change_pct", pc(f["type_Royalties_2026"], f["type_Royalties_2025"]))
     A["q988"]["sentence"] = (f"In part (federal land and offshore): the government collected ${f['usd_2026'] / 1e9:.1f} billion from oil and gas from January to August 2026, "
                              f"{f['change_pct']:.0f}% more than the ${f['usd_2025'] / 1e9:.1f} billion of the same months of 2025 and the most since 2008; "
                              f"${f['type_Bonus_2026'] / 1e9:.1f} billion of it was bonuses paid for new leases, against ${f['type_Bonus_2025'] / 1e9:.2f} billion.")
@@ -371,6 +384,14 @@ def main():
         for y in YRS:
             rows.append(row(T, f"eurostat_crude_imp:EU27_2020:{p}", "imports, sum", f"{y}-01-01T00:00:00Z", float(M.loc[p, y]), "January to June (tonnes)", nmp[p]))
     set_("q991", f, "total_change_pct", pc(tot["2026"], tot["2025"]))
+    # Round Y50's batch: the US and Norway each half-year, 2023 to the first half of 2026
+    hh = read(T, usecols=["ts_utc", "value", "x_geo_code", "x_partner"], chunks=True)
+    hh = pd.concat([ch_[(ch_.x_geo_code == "EU27_2020") & ch_.x_partner.isin(["US", "NO"]) & ch_.value.notna() & ch_.ts_utc.str[:4].between("2023", "2026")] for ch_ in hh])
+    hh["h"] = hh.ts_utc.str[:4] + hh.ts_utc.str[5:7].map(lambda m: "H1" if m <= "06" else "H2")
+    for (p, k), v in hh.groupby(["x_partner", "h"]).value.sum().items():
+        if k != "2026H2":
+            set_("q991", f, f"{p}_t_{k}", float(v))
+            rows.append(row(T, f"eurostat_crude_imp:EU27_2020:{p}", "imports, half-year sum", f"{k[:4]}-{'01' if k[4:] == 'H1' else '07'}-01T00:00:00Z", float(v), "half-year (tonnes)", f"{p} {k}"))
     A["q991"]["sentence"] = (f"In part (January to June, the months the EU total holds): the United States, which sent the EU {f['rise1_t'] / 1e6:.1f} million tonnes more crude "
                              f"oil than in the same months of 2025 and became its largest supplier ({f['US_t_2026'] / 1e6:.1f} million tonnes, passing Norway), then Guyana; "
                              f"Iraq and Russia sent the most less.")
