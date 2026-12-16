@@ -1,0 +1,33 @@
+# Chain 920, q715: How cold does the newest forecast held say the days ahead will be where the grids measure their weather, against the same days of last year?
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Careful: Answered in part: of the forecast's seven airports, only New York's La Guardia and Boston's Logan are held for 2025 (in the ERW's station table). The National Weather Service's hourly forecast as last retrieved; the whole Eastern days it covers at both; each day's mean, against the same dates of 2025 (observed). Rows: each day's mean, computed from the tables.
+# weather_forecast_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# weather_forecast_hourly: Source: nws:forecast_hourly National Weather Service API, https://api.weather.gov/points/<lat,lon> then its forecastHourly (units=si)
+# weather_forecast_hourly: Retrieved: 20261214T151247Z (UTC) by warehouse/connectors/weather_nws.py
+# noaa_region_station_hourly_2025: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2025: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2025: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2026: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2026: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2026: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+table,entity,variable,ts_utc,value,role,label
+weather_forecast_hourly,nws:KLGA,temperature_f_eastern_day_mean,2026-12-15T05:00:00Z,62.375,fc_KLGA,2026-12-15
+noaa_region_station_hourly_2025,noaa:725030-14732,temperature_f_eastern_day_mean,2025-12-15T05:00:00Z,25.070000000000004,ob_KLGA,2025-12-15
+weather_forecast_hourly,nws:KLGA,temperature_f_eastern_day_mean,2026-12-16T05:00:00Z,46.85,fc_KLGA,2026-12-16
+noaa_region_station_hourly_2025,noaa:725030-14732,temperature_f_eastern_day_mean,2025-12-16T05:00:00Z,28.805000000000003,ob_KLGA,2025-12-16
+weather_forecast_hourly,nws:KLGA,temperature_f_eastern_day_mean,2026-12-17T05:00:00Z,41.300000000000004,fc_KLGA,2026-12-17
+noaa_region_station_hourly_2025,noaa:725030-14732,temperature_f_eastern_day_mean,2025-12-17T05:00:00Z,38.33,ob_KLGA,2025-12-17
+weather_forecast_hourly,nws:KLGA,temperature_f_eastern_day_mean,2026-12-18T05:00:00Z,42.800000000000004,fc_KLGA,2026-12-18
+noaa_region_station_hourly_2025,noaa:725030-14732,temperature_f_eastern_day_mean,2025-12-18T05:00:00Z,43.115,ob_KLGA,2025-12-18
+weather_forecast_hourly,nws:KLGA,temperature_f_eastern_day_mean,2026-12-19T05:00:00Z,41.375,fc_KLGA,2026-12-19
+noaa_region_station_hourly_2025,noaa:725030-14732,temperature_f_eastern_day_mean,2025-12-19T05:00:00Z,48.7175,ob_KLGA,2025-12-19
+weather_forecast_hourly,nws:KBOS,temperature_f_eastern_day_mean,2026-12-15T05:00:00Z,61.324999999999996,fc_KBOS,2026-12-15
+noaa_region_station_hourly_2025,noaa:725090-14739,temperature_f_eastern_day_mean,2025-12-15T05:00:00Z,19.94,ob_KBOS,2025-12-15
+weather_forecast_hourly,nws:KBOS,temperature_f_eastern_day_mean,2026-12-16T05:00:00Z,47.6,fc_KBOS,2026-12-16
+noaa_region_station_hourly_2025,noaa:725090-14739,temperature_f_eastern_day_mean,2025-12-16T05:00:00Z,29.4275,ob_KBOS,2025-12-16
+weather_forecast_hourly,nws:KBOS,temperature_f_eastern_day_mean,2026-12-17T05:00:00Z,38.0,fc_KBOS,2026-12-17
+noaa_region_station_hourly_2025,noaa:725090-14739,temperature_f_eastern_day_mean,2025-12-17T05:00:00Z,38.487500000000004,ob_KBOS,2025-12-17
+weather_forecast_hourly,nws:KBOS,temperature_f_eastern_day_mean,2026-12-18T05:00:00Z,40.775,fc_KBOS,2026-12-18
+noaa_region_station_hourly_2025,noaa:725090-14739,temperature_f_eastern_day_mean,2025-12-18T05:00:00Z,40.415,ob_KBOS,2025-12-18
+weather_forecast_hourly,nws:KBOS,temperature_f_eastern_day_mean,2026-12-19T05:00:00Z,39.125,fc_KBOS,2026-12-19
+noaa_region_station_hourly_2025,noaa:725090-14739,temperature_f_eastern_day_mean,2025-12-19T05:00:00Z,49.13,ob_KBOS,2025-12-19

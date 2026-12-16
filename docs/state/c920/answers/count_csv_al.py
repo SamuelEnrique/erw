@@ -264,9 +264,11 @@ def q715():
     rs = [r for r in rows("weather_forecast_hourly") if r["variable"] == "temperature_f"]
     newest = max(r["retrieved_at"] for r in rs)
     put("q715", "newest_retrieved", newest)
+    # Each airport's own newest retrieval (the seven are fetched seconds apart; the table keeps each hour's latest forecast).
+    own = {e: max(r["retrieved_at"] for r in rs if r["entity"] == e) for e in AIR}
     h = collections.defaultdict(list)
     for r in rs:
-        if r["retrieved_at"] == newest and r["entity"] in AIR:
+        if r["entity"] in AIR and r["retrieved_at"] == own[r["entity"]]:
             h[(r["entity"], local_date(r["ts_utc"], ET))].append(float(r["value"]))
     full = sorted({d for (e, d), v in h.items() if len(v) == 24 and all(len(h.get((x, d), [])) == 24 for x in AIR)})
     put("q715", "days", ",".join(full))

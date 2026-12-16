@@ -1,0 +1,7 @@
+# Chain 920, q706: Which weather station held was the coldest on New Year's Day 2026, and how cold?
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Careful: Refused as asked: the table holds eleven airports' hours in storm and heat windows, the last on 27 August 2025.
+# noaa_isd_hourly: Retrieved: 20261001T035443Z (UTC) by warehouse/connectors/noaa_isd.py
+# noaa_isd_hourly: Source: noaa:isd_global_hourly NOAA NCEI Integrated Surface Database (global-hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_isd_hourly: File holds 176885 rows, 2018-03-04T05:51:00Z to 2023-09-11T04:53:00Z. This run wrote 176885 rows: 176885 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label

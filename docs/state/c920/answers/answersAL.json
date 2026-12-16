@@ -1,0 +1,1285 @@
+{
+ "built": "2026-12-16T14:59:34Z",
+ "tables": {
+  "eia930_event_hourly_interchange": [
+   "# Retrieved: 20261002T225619Z (UTC) by warehouse/connectors/eia930_event_hourly.py",
+   "# Source: eia:electricity/rto/interchange-data U.S. Energy Information Administration, Form EIA-930, hourly interchange between balancing authorities, https://www.eia.gov/electricity/gridmonitor/",
+   "# Source: eia:electricity/rto/region-data U.S. Energy Information Administration, Form EIA-930, hourly demand by balancing authority (type D), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 266833 rows, 2021-02-07T06:00:00Z to 2025-06-29T03:00:00Z. This run wrote 266833 rows: 266833 new, 0 replacing earlier rows with the same (entity, variable, ts_utc, event); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "iso_hub_prices_history_2018": [
+   "# Retrieved: 20261128T185849Z (UTC) by warehouse/connectors/hub_history.py (each ISO's pull in iso_prices.py, via gridstatus 0.36.0); earlier and later days by earlier runs and the daily append",
+   "# Source: spp:DA-LMP-SL Day-Ahead LMP by Settlement Location, https://portal.spp.org/pages/da-lmp-by-location",
+   "# Source: spp:RTBM-LMP-SL RTBM LMP by Settlement Location, 5-minute, https://portal.spp.org/pages/rtbm-lmp-by-location"
+  ],
+  "noaa_region_station_hourly_2018": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 950944 rows, one snapshot; the previous file held 968509 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2019": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1886738 rows, one snapshot; the previous file held 1921440 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2020": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1893320 rows, one snapshot; the previous file held 1928204 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2021": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1887351 rows, one snapshot; the previous file held 1922244 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2022": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1887706 rows, one snapshot; the previous file held 1922784 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2023": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1888010 rows, one snapshot; the previous file held 1923009 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2024": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1887418 rows, one snapshot; the previous file held 1922776 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2025": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1853441 rows, one snapshot; the previous file held 1856041 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_stations": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: erw:noaa_region_stations the ERW's choice of counties and stations, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md",
+   "# File holds 271 rows, one snapshot; the previous file held 271 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_all_generation": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py through the session 29 map (warehouse/metadata/table_migrations.csv), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T150530Z (UTC), the newest retrieval of its members (eia930_us48_generation); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.",
+   "# Source: eia:electricity/rto/fuel-type-data Form EIA-930, Hourly Electric Grid Monitor: hourly net generation by energy source, https://www.eia.gov/electricity/gridmonitor/",
+   "# Source: eia:electricity/rto/region-data Form EIA-930, Hourly Electric Grid Monitor: hourly demand, day-ahead demand forecast, net generation and interchange by balancing authority, https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 218832 rows, the sum of its members' rows. Columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage, ba. Written by warehouse/consolidate.py build from the members the connectors write."
+  ],
+  "eia930_ba_interchange_hourly_2025": [
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py",
+   "# File holds 2588990 rows, 2025-01-01T00:00:00Z to 2025-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "noaa_isd_hourly": [
+   "# Retrieved: 20261001T035443Z (UTC) by warehouse/connectors/noaa_isd.py",
+   "# Source: noaa:isd_global_hourly NOAA NCEI Integrated Surface Database (global-hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# File holds 176885 rows, 2018-03-04T05:51:00Z to 2023-09-11T04:53:00Z. This run wrote 176885 rows: 176885 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.",
+   "# File holds 180260 rows, 2018-03-04T05:51:00Z to 2023-09-11T04:53:00Z. This run wrote 3375 rows: 3375 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 176885 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.",
+   "# File holds 412435 rows, 2018-03-04T05:51:00Z to 2025-08-27T06:53:00Z. This run wrote 245850 rows: 232175 new, 13675 replacing earlier rows with the same (entity, variable, ts_utc); 166585 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_rtm_node_prices": [
+   "# Retrieved: 20261215T172531Z (UTC) by warehouse/connectors/ercot_rt_spp.py",
+   "# Source: ercot:NP6-905-CD ERCOT, Settlement Point Prices at Resource Nodes, Hubs and Load Zones (report type 12301), https://www.ercot.com/mp/data-products/data-product-details?id=NP6-905-CD",
+   "# File holds 2349360 rows, 2026-09-28T04:45:00Z to 2026-12-15T17:00:00Z. This run wrote 2349360 rows: 16536 new, 2332824 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "battery_stack_stress_daily": [
+   "# Retrieved: 20261216T044443Z (UTC) by warehouse/derived/battery_stack.py",
+   "# Source: erw:battery_stack ERW derived table, the battery revenue stack (docs/methods/battery_stack.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/battery_stack.md",
+   "# File holds 1890 rows, 2021-02-07T00:00:00Z to 2026-10-08T00:00:00Z, rewritten by this run."
+  ],
+  "ercot_storage_dam_offers_daily": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261121T153638Z-github (2026-11-21T15:36:38Z); that run's own header of the table follows",
+   "# Retrieved: 20261121T152346Z (UTC) by warehouse/derived/ercot_storage_dam_offers.py; each row's source_url is its day's zip, retrieved_at when the zip was downloaded, vintage when ERCOT published it (the operating day plus 60 days)",
+   "# Source: erw:ercot_storage_dam_offers ERW derived table, ERCOT storage resources' day-ahead offers (docs/methods/ercot_storage_dam_offers.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_storage_dam_offers.md; computed from ERCOT's 60-Day DAM Disclosure Reports (NP3-966-ER), the files 60d_DAM_ESR_Data and 60d_DAM_ESR_ASOffers, https://www.ercot.com/mp/data-products/data-prod",
+   "# File holds 21138 rows."
+  ],
+  "noaa_region_station_hourly_2026": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1577028 rows, one snapshot; the previous file held 1539890 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_storage_rt_offers_monthly": [
+   "# Retrieved: 20261116T204938Z (UTC) by warehouse/derived/ercot_storage_rt_offers.py",
+   "# Source: ercot:NP3-965-ER ERCOT, 60-Day SCED Disclosure Reports (60d_ESR_Data_in_SCED), https://www.ercot.com/mp/data-products/data-product-details?id=NP3-965-ER",
+   "# File holds 175 rows, 2026-02-01T00:00:00Z to 2026-08-01T00:00:00Z. This run wrote 175 rows: 0 new, 175 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_peak_premium_node_monthly": [
+   "# Retrieved: 20261116T195645Z (UTC) by warehouse/derived/ercot_node_peak_premium.py",
+   "# Source: erw:ercot_node_peak_premium ERW derived metrics, ERCOT peak premium method (docs/methods/ercot_peak_premium.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_peak_premium.md",
+   "# File holds 17472 rows, 2026-10-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 17472 rows: 17472 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "price_congestion_hourly": [
+   "# Retrieved: 20261216T025746Z (UTC) by warehouse/connectors/grid_congestion.py",
+   "# Source: spp:DA-LMP-SL Day-Ahead LMP by Settlement Location, https://portal.spp.org/pages/da-lmp-by-location; caiso:PRC_LMP OASIS Locational Marginal Prices, day-ahead market (DAM), https://oasis.caiso.com/mrioasis/logon.do",
+   "# File holds 1925411 rows, 2014-03-01T06:00:00Z to 2026-12-16T07:00:00Z (caiso_dam: 1028195 rows, 2023-08-10T07:00:00Z to 2026-12-16T07:00:00Z, 7 entities; spp_dam: 897216 rows, 2014-03-01T06:00:00Z to 2026-12-16T05:00:00Z, 2 entities). This run wrote 10320 rows: 0 new, 10320 replacing earlier rows with the same (entity, variable, ts_utc); 1915091 rows are kept from earlier runs. Per row, source, "
+  ],
+  "caiso_grid_emergencies": [
+   "# Retrieved: 20261215T174440Z (UTC) by warehouse/connectors/caiso_emergencies.py; the report's revision date 10/09/2026",
+   "# Source: caiso:grid_emergencies_history California ISO, Grid Emergencies History Report (1998 to present), https://www.caiso.com/documents/grid-emergencies-history-report-1998-to-present.pdf",
+   "# File holds 1906 rows, 1998-05-30 to 2026-10-08. This run wrote 1906 rows: 1906 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "generator_pipeline_by_grid": [
+   "# Retrieved: 20261106T082013Z (UTC), computed from the tables and files held; no request was made.",
+   "# Source: eia:860m U.S. Energy Information Administration, EIA-860M Monthly Update to the Annual Electric Generator Report",
+   "# File holds 5147 rows, one snapshot; the previous file held 5147 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "weather_forecast_hourly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Source: nws:forecast_hourly National Weather Service API, https://api.weather.gov/points/<lat,lon> then its forecastHourly (units=si)",
+   "# Retrieved: 20261214T151247Z (UTC) by warehouse/connectors/weather_nws.py",
+   "# File holds 27960 rows, 2026-09-28T09:00:00Z to 2026-12-21T02:00:00Z. This run wrote 2184 rows: 336 new, 1848 replacing earlier rows with the same (entity, variable, ts_utc); 25776 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "weather_obs_hourly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Source: nws:observations National Weather Service API, https://api.weather.gov/stations/<station>/observations",
+   "# Retrieved: 20261214T151247Z (UTC) by warehouse/connectors/weather_nws.py",
+   "# File holds 27816 rows, 2026-09-21T09:00:00Z to 2026-12-14T14:00:00Z. This run wrote 2290 rows: 332 new, 1958 replacing earlier rows with the same (entity, variable, ts_utc); 25526 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia861_delivery_only": [
+   "# Retrieved: 20261023T023345Z (UTC) by warehouse/connectors/eia861_delivery.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:delivery_companies U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Delivery_Companies_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 546 rows, one snapshot; the previous file held 546 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_hgl_pipelines": [
+   "# Retrieved: 20261120T024904Z (UTC) by warehouse/connectors/hifld_lines.py get; built 20261120T030904Z (UTC) by its build",
+   "# Source: eia:hgl_pipelines U.S. Energy Information Administration, HGL Pipelines (updated January 2020), as served by Penn State's PASDA: https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/47/query, in batches (sha256 9e3a5b3a06958a436d3ef6c34e192f11ba8824502006e9ba0b41728ca2a7256b, saved at warehouse/raw/hifld_lines/20261120T024611Z/hgl.geojson)",
+   "# File holds 133 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_supply_diversity_annual": [
+   "# Retrieved: 20261026T070515Z (UTC) by warehouse/connectors/eurostat_supply_diversity.py; the file retrieved 2026-10-26T07:04:02Z",
+   "# Source: eurostat:nrg_ind_di Eurostat, Diversity index of energy supply (nrg_ind_di), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_di/default/table",
+   "# File holds 891 rows, 1992-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 891 rows: 891 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "statcan_power_disposition_annual": [
+   "# Retrieved: 20261024T114729Z (UTC) by warehouse/connectors/statcan_power_disposition.py; the file retrieved 2026-10-24T11:45:47Z",
+   "# Source: statcan:25-10-0021-01 Statistics Canada, Table 25-10-0021-01, Electric power, electric utilities and industry, annual supply and disposition, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002101",
+   "# File holds 3909 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q701",
+   "question": "In the winter storm of Christmas 2022, how much power did the grids hit hardest bring in from their neighbours on the worst day, against the week before?",
+   "status": "answered",
+   "sentence": "Refused as asked: the storm of Christmas 2022 is not among the table's events; it holds the grids' exchanges in Winter Storm Uri (February 2021) and the eastern heat of June 2025 only.",
+   "figures": {
+    "events_held": "east_heat_2025,uri_2021",
+    "first_ts": "2021-02-07T06:00:00Z",
+    "last_ts": "2025-06-29T03:00:00Z"
+   },
+   "spec": [],
+   "tables": [
+    "eia930_event_hourly_interchange"
+   ],
+   "careful": "Refused as asked: the table holds the interchange of two events only, Winter Storm Uri (February 2021) and the eastern heat of June 2025.",
+   "note": ""
+  },
+  {
+   "id": "q702",
+   "question": "In the cold snap at the turn of 2018, what did power cost at the hubs of the Northeast, against the rest of that winter?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds the prices of the central plains' two hubs from July 2018 on, not the Northeast's hubs and not January 2018.",
+   "figures": {
+    "entities_held": "spp:SPPNORTH_HUB,spp:SPPSOUTH_HUB",
+    "first_ts": "2018-07-01T05:00:00Z"
+   },
+   "spec": [],
+   "tables": [
+    "iso_hub_prices_history_2018"
+   ],
+   "careful": "Refused as asked: the table holds the central plains' two hubs (SPP North and South) from 1 July 2018, not the Northeast's hubs or January 2018.",
+   "note": ""
+  },
+  {
+   "id": "q703",
+   "question": "Which Christmas Day of those held was the coldest where Texas's grid measures its weather?",
+   "status": "answered",
+   "sentence": "Christmas Day 2022: 36F on average across Texas's grid, the coldest of the 8 held from 2018 to 2025 (the next, 2020, 48F); the warmest was 2021, 70F.",
+   "figures": {
+    "coldest_day": "2022-12-25",
+    "warmest_day": "2021-12-25",
+    "coldest_mean_f": 36.49745765218919,
+    "warmest_mean_f": 70.3441913373919,
+    "years_held": 8,
+    "tex_stations": 21,
+    "xmas_mean_f_2018": 63.26336251538363,
+    "xmas_stations_2018": 21,
+    "xmas_low_f_2018": 50.0,
+    "xmas_mean_f_2019": 58.63822409174474,
+    "xmas_stations_2019": 21,
+    "xmas_low_f_2019": 35.96,
+    "xmas_mean_f_2020": 48.130595116305955,
+    "xmas_stations_2020": 21,
+    "xmas_low_f_2020": 26.06,
+    "xmas_mean_f_2021": 70.3441913373919,
+    "xmas_stations_2021": 21,
+    "xmas_low_f_2021": 53.06,
+    "xmas_mean_f_2022": 36.49745765218919,
+    "xmas_stations_2022": 20,
+    "xmas_low_f_2022": 15.98,
+    "xmas_mean_f_2023": 48.60529519570392,
+    "xmas_stations_2023": 20,
+    "xmas_low_f_2023": 33.08,
+    "xmas_mean_f_2024": 59.416653885691545,
+    "xmas_stations_2024": 21,
+    "xmas_low_f_2024": 50.0,
+    "xmas_mean_f_2025": 69.80657830991328,
+    "xmas_stations_2025": 19,
+    "xmas_low_f_2025": 53.06,
+    "coldest_year": "2022",
+    "warmest_year": "2021"
+   },
+   "spec": [
+    [
+     "argmin",
+     "coldest_day",
+     "xm"
+    ],
+    [
+     "argmax",
+     "warmest_day",
+     "xm"
+    ],
+    [
+     "min",
+     "coldest_mean_f",
+     "xm"
+    ],
+    [
+     "max",
+     "warmest_mean_f",
+     "xm"
+    ],
+    [
+     "count",
+     "years_held",
+     "xm"
+    ]
+   ],
+   "tables": [
+    "noaa_region_station_hourly_2018",
+    "noaa_region_station_hourly_2019",
+    "noaa_region_station_hourly_2020",
+    "noaa_region_station_hourly_2021",
+    "noaa_region_station_hourly_2022",
+    "noaa_region_station_hourly_2023",
+    "noaa_region_station_hourly_2024",
+    "noaa_region_station_hourly_2025",
+    "noaa_region_stations"
+   ],
+   "careful": "The ERW's 21 weather stations of EIA's Texas region (noaa_region_stations, each weighted by the people of the counties it stands for), hourly temperature (NOAA ISD-Lite, and Local Climatological Data from August 2025). Christmas Day is the Central day; a station counts only when it holds all 24 hours, and the weights are taken over those stations. Rows: each Christmas Day's weighted mean, computed from the tables (route 2 recounts each from them). 2026's Christmas is not yet held.",
+   "note": ""
+  },
+  {
+   "id": "q704",
+   "question": "On last winter's coldest day, how much power did the lower 48's wind give, against the week before?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table's generation by fuel begins on 26 August 2026, after last winter.",
+   "figures": {
+    "first_ts": "2026-08-26T00:00:00Z",
+    "last_ts": "2026-12-13T23:00:00Z"
+   },
+   "spec": [],
+   "tables": [
+    "eia930_all_generation"
+   ],
+   "careful": "Refused as asked: the table holds generation by fuel from 26 August 2026 only, so last winter is not in it.",
+   "note": ""
+  },
+  {
+   "id": "q705",
+   "question": "On Christmas Day 2025, which grid sent its neighbours the most power, against an ordinary December day?",
+   "status": "answered",
+   "sentence": "BPAT: 123 GWh sent out on balance on Christmas Day 2025, against 100 GWh on an ordinary day of 1 to 19 December; SRP came next (67 GWh), and CISO brought in the most (171 GWh).",
+   "figures": {
+    "top_exporter": "BPAT",
+    "top_importer": "CISO",
+    "bas": 60,
+    "second_exporter": "SRP",
+    "xmas_net_mwh_BPAT": 123383.0,
+    "ordinary_net_mwh_BPAT": 99518.52631578948,
+    "xmas_net_mwh_SRP": 66651.0,
+    "ordinary_net_mwh_SRP": 71187.68421052632,
+    "xmas_net_mwh_PJM": 62257.0,
+    "ordinary_net_mwh_PJM": 35663.05263157895,
+    "xmas_net_mwh_CISO": -170747.0,
+    "ordinary_net_mwh_CISO": -173639.36842105264
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_exporter",
+     "x"
+    ],
+    [
+     "argmin",
+     "top_importer",
+     "x"
+    ],
+    [
+     "count",
+     "bas",
+     "x"
+    ]
+   ],
+   "tables": [
+    "eia930_ba_interchange_hourly_2025"
+   ],
+   "careful": "EIA-930's interchange between neighbouring balancing areas, hourly MW (positive: out of the first area). Each area's net is the sum of its own rows over the 24 hours of the Eastern day, MWh; an ordinary December day is the mean of 1 to 19 December 2025. Rows: each area's Christmas net and its ordinary-day mean, computed from the table (route 2 recounts each from it). Interchange is metered flow, not sales.",
+   "note": ""
+  },
+  {
+   "id": "q706",
+   "question": "Which weather station held was the coldest on New Year's Day 2026, and how cold?",
+   "status": "answered",
+   "sentence": "Refused as asked: the airport table holds storm and heat windows only, the last ending on 27 August 2025.",
+   "figures": {
+    "stations_held": 11,
+    "last_ts": "2025-08-27T06:53:00Z"
+   },
+   "spec": [],
+   "tables": [
+    "noaa_isd_hourly"
+   ],
+   "careful": "Refused as asked: the table holds eleven airports' hours in storm and heat windows, the last on 27 August 2025.",
+   "note": ""
+  },
+  {
+   "id": "q707",
+   "question": "On the coldest day of last winter, which place on Texas's grid paid the most for power in real time, and how far above the hub?",
+   "status": "answered",
+   "sentence": "Refused as asked: Texas's node prices are held from 28 September 2026 only.",
+   "figures": {
+    "first_ts": "2026-09-28T04:45:00Z"
+   },
+   "spec": [],
+   "tables": [
+    "ercot_rtm_node_prices"
+   ],
+   "careful": "Refused as asked: the node prices are held from 28 September 2026 only, after last winter.",
+   "note": ""
+  },
+  {
+   "id": "q708",
+   "question": "On the grid's most strained days of 2026, how much did a modelled Texas battery earn, against an ordinary day?",
+   "status": "answered",
+   "sentence": "Refused as asked: no Texas stress day of 2026 is in the table. In Winter Storm Elliott the modelled 2-hour battery would have earned $20,617 a MW on its best day, 24 December 2022, and $29,122 over the window's 11 days.",
+   "figures": {
+    "elliott_top_day": "2022-12-24",
+    "elliott_top_usd_per_mw": 20617.0238,
+    "elliott_days": 11,
+    "elliott_sum_usd_per_mw": 29122.3443,
+    "ercot_events": "elliott_2022,ercot_heat_2023,uri_2021",
+    "ercot_last_day": "2023-09-10"
+   },
+   "spec": [
+    [
+     "argmax",
+     "elliott_top_day",
+     "el"
+    ],
+    [
+     "max",
+     "elliott_top_usd_per_mw",
+     "el"
+    ],
+    [
+     "count",
+     "elliott_days",
+     "el"
+    ],
+    [
+     "sum",
+     "elliott_sum_usd_per_mw",
+     "el"
+    ]
+   ],
+   "tables": [
+    "battery_stack_stress_daily"
+   ],
+   "careful": "Refused as asked: the table's Texas stress days are those of Winter Storm Uri (2021), Winter Storm Elliott (2022) and the summer heat of 2023; none is in 2026. What is held instead: the ERW's modelled 2-hour battery at ERCOT's hub average on the day-ahead schedule, US dollars a MW of power, each day of Elliott's window (19 to 29 December 2022).",
+   "note": ""
+  },
+  {
+   "id": "q709",
+   "question": "How much battery power was offered a day ahead in Texas on the coldest day of last winter, against an ordinary winter day?",
+   "status": "answered",
+   "sentence": "On 25 January 2026, last winter's coldest day in Texas (26F on average), the batteries offered 181.3 GWh of energy a day ahead, against 197.8 GWh on the median winter day, from 303 resources against a median 303.",
+   "figures": {
+    "coldest_day": "2026-01-25",
+    "coldest_day_mean_f": 25.846860824513982,
+    "winter_days_with_temp": 90,
+    "offer_days_held_winter": 85,
+    "energy_offer_mwh_coldest": 181265.5,
+    "energy_offer_mwh_median_winter": 197750.2,
+    "as_offer_mwh_coldest": 362640.8,
+    "as_offer_mwh_median_winter": 361350.1,
+    "resources_coldest": 303.0,
+    "resources_median_winter": 303.0,
+    "first_offer_day": "2025-12-06"
+   },
+   "spec": [
+    [
+     "argmin",
+     "coldest_day",
+     "temp"
+    ],
+    [
+     "min",
+     "coldest_day_mean_f",
+     "temp"
+    ],
+    [
+     "count",
+     "winter_days_with_temp",
+     "temp"
+    ],
+    [
+     "count",
+     "offer_days_held_winter",
+     "energy_offer_mwh"
+    ]
+   ],
+   "tables": [
+    "ercot_storage_dam_offers_daily",
+    "noaa_region_station_hourly_2025",
+    "noaa_region_station_hourly_2026",
+    "noaa_region_stations"
+   ],
+   "careful": "The coldest day: the Central day of 1 December 2025 to 28 February 2026 with the lowest weighted mean temperature over Texas's 21 stations (as q703). ERCOT's storage fleet's day-ahead offers, each Central day, MWh offered to sell energy, MWh offered for reserves, and the number of storage resources; held from 6 December 2025. An ordinary winter day: the median day held to 28 February. An offer is not a sale. Rows: each day's temperature, computed from the tables, and the offers as held.",
+   "note": ""
+  },
+  {
+   "id": "q710",
+   "question": "At what price do Texas's batteries offer their power in real time, against a day ahead, in winter?",
+   "status": "answered",
+   "sentence": "In February 2026 Texas's batteries offered 41% of their power in real time at $100 a MWh or less, against 9% a day ahead; at $1,000 or less, 52% against 13%.",
+   "figures": {
+    "dam_days_feb": 28,
+    "da_all": 5329781.5,
+    "rt_share_le_0_feb": 0.4713,
+    "da_le_0": 27055.7889,
+    "dam_share_le_0_feb": 0.5076341103289131,
+    "rt_share_le_25_feb": 8.2823,
+    "da_le_25": 187480.6977,
+    "dam_share_le_25_feb": 3.517605697344253,
+    "rt_share_le_50_feb": 27.0733,
+    "da_le_50": 375319.4224,
+    "dam_share_le_50_feb": 7.041928874570186,
+    "rt_share_le_100_feb": 40.7167,
+    "da_le_100": 464268.9465,
+    "dam_share_le_100_feb": 8.710843896696328,
+    "rt_share_le_250_feb": 48.165,
+    "da_le_250": 519293.8699,
+    "dam_share_le_250_feb": 9.743248759822517,
+    "rt_share_le_1000_feb": 52.172,
+    "da_le_1000": 672019.7566,
+    "dam_share_le_1000_feb": 12.608767481368607
+   },
+   "spec": [
+    [
+     "count",
+     "dam_days_feb",
+     "da_energy_offer_mwh"
+    ],
+    [
+     "sum",
+     "da_all",
+     "da_energy_offer_mwh"
+    ],
+    [
+     "val",
+     "rt_share_le_0_feb",
+     "rt_offered_sell_le_0_share_pct"
+    ],
+    [
+     "sum",
+     "da_le_0",
+     "da_energy_offer_mwh_le_0"
+    ],
+    [
+     "share",
+     "dam_share_le_0_feb",
+     "da_le_0",
+     "da_all"
+    ],
+    [
+     "val",
+     "rt_share_le_25_feb",
+     "rt_offered_sell_le_25_share_pct"
+    ],
+    [
+     "sum",
+     "da_le_25",
+     "da_energy_offer_mwh_le_25"
+    ],
+    [
+     "share",
+     "dam_share_le_25_feb",
+     "da_le_25",
+     "da_all"
+    ],
+    [
+     "val",
+     "rt_share_le_50_feb",
+     "rt_offered_sell_le_50_share_pct"
+    ],
+    [
+     "sum",
+     "da_le_50",
+     "da_energy_offer_mwh_le_50"
+    ],
+    [
+     "share",
+     "dam_share_le_50_feb",
+     "da_le_50",
+     "da_all"
+    ],
+    [
+     "val",
+     "rt_share_le_100_feb",
+     "rt_offered_sell_le_100_share_pct"
+    ],
+    [
+     "sum",
+     "da_le_100",
+     "da_energy_offer_mwh_le_100"
+    ],
+    [
+     "share",
+     "dam_share_le_100_feb",
+     "da_le_100",
+     "da_all"
+    ],
+    [
+     "val",
+     "rt_share_le_250_feb",
+     "rt_offered_sell_le_250_share_pct"
+    ],
+    [
+     "sum",
+     "da_le_250",
+     "da_energy_offer_mwh_le_250"
+    ],
+    [
+     "share",
+     "dam_share_le_250_feb",
+     "da_le_250",
+     "da_all"
+    ],
+    [
+     "val",
+     "rt_share_le_1000_feb",
+     "rt_offered_sell_le_1000_share_pct"
+    ],
+    [
+     "sum",
+     "da_le_1000",
+     "da_energy_offer_mwh_le_1000"
+    ],
+    [
+     "share",
+     "dam_share_le_1000_feb",
+     "da_le_1000",
+     "da_all"
+    ]
+   ],
+   "tables": [
+    "ercot_storage_rt_offers_monthly",
+    "ercot_storage_dam_offers_daily"
+   ],
+   "careful": "February 2026, the one winter month both tables hold (real time is held from February to August 2026). Real time: the share of the fleet's offered MWh to sell at or below each price, from every SCED run's offer curve, as the table gives it. Day ahead: the MWh offered at or below each price over the MWh offered at any price, summed over February's days. Offers, not sales.",
+   "note": ""
+  },
+  {
+   "id": "q711",
+   "question": "Where in Texas does power cost the most more in the evening than at midday, place by place, in the winter months?",
+   "status": "answered",
+   "sentence": "Refused as asked: no winter month is held. In November 2026 the widest evening premium was at ALP_BESS_RN, $51.66 a MWh, against $23.12 at the median of 312 places.",
+   "figures": {
+    "nov_top_node": "ercot:ALP_BESS_RN",
+    "nov_top_usd": 51.66,
+    "nov_nodes": 312,
+    "months_held": "2026-10,2026-11",
+    "nov_median_node_usd": 23.125
+   },
+   "spec": [
+    [
+     "argmax",
+     "nov_top_node",
+     "nov"
+    ],
+    [
+     "max",
+     "nov_top_usd",
+     "nov"
+    ],
+    [
+     "count",
+     "nov_nodes",
+     "nov"
+    ]
+   ],
+   "tables": [
+    "ercot_peak_premium_node_monthly"
+   ],
+   "careful": "Refused as asked: the table holds October and November 2026 only, no winter month. What is held instead: November 2026, each node's median real-time price from 4 to 9 pm less its median from noon to 4 pm, USD/MWh, as the table gives it.",
+   "note": ""
+  },
+  {
+   "id": "q712",
+   "question": "How much of the price of power at the hubs was paid for crowded wires in December, against July?",
+   "status": "answered",
+   "sentence": "At SPP's North hub congestion weighed 16% of the day-ahead price in December 2025 against 7% in July; at California's SP15, 5% against 6%.",
+   "figures": {
+    "hours_SPPNORTH_HUB_202507": 744,
+    "mean_cong_SPPNORTH_HUB_202507": 0.6817872311827957,
+    "mean_lmp_SPPNORTH_HUB_202507": 37.31248225806451,
+    "hours_SPPNORTH_HUB_202512": 744,
+    "mean_cong_SPPNORTH_HUB_202512": 0.13445013440860215,
+    "mean_lmp_SPPNORTH_HUB_202512": 29.80260887096774,
+    "hours_SPPSOUTH_HUB_202507": 744,
+    "mean_cong_SPPSOUTH_HUB_202507": -0.23595994623655916,
+    "mean_lmp_SPPSOUTH_HUB_202507": 35.73068844086021,
+    "hours_SPPSOUTH_HUB_202512": 744,
+    "mean_cong_SPPSOUTH_HUB_202512": -3.647527822580645,
+    "mean_lmp_SPPSOUTH_HUB_202512": 25.62593817204301,
+    "hours_TH_NP15_GEN-APND_202507": 744,
+    "mean_cong_TH_NP15_GEN-APND_202507": -0.2707374731182796,
+    "mean_lmp_TH_NP15_GEN-APND_202507": 37.77141985215054,
+    "hours_TH_NP15_GEN-APND_202512": 744,
+    "mean_cong_TH_NP15_GEN-APND_202512": 0.5172652284946236,
+    "mean_lmp_TH_NP15_GEN-APND_202512": 40.67597033602151,
+    "hours_TH_SP15_GEN-APND_202507": 744,
+    "mean_cong_TH_SP15_GEN-APND_202507": -1.6497949596774193,
+    "mean_lmp_TH_SP15_GEN-APND_202507": 35.793275389784945,
+    "hours_TH_SP15_GEN-APND_202512": 744,
+    "mean_cong_TH_SP15_GEN-APND_202512": -1.7147559139784945,
+    "mean_lmp_TH_SP15_GEN-APND_202512": 36.64383680107527,
+    "hours_TH_ZP26_GEN-APND_202507": 744,
+    "mean_cong_TH_ZP26_GEN-APND_202507": -3.1096810215053763,
+    "mean_lmp_TH_ZP26_GEN-APND_202507": 33.873377862903226,
+    "hours_TH_ZP26_GEN-APND_202512": 744,
+    "mean_cong_TH_ZP26_GEN-APND_202512": -0.8471515188172042,
+    "mean_lmp_TH_ZP26_GEN-APND_202512": 37.78642951612903,
+    "mean_abs_cong_SPPNORTH_HUB_202507": 2.499357123655914,
+    "abs_cong_pct_of_lmp_SPPNORTH_HUB_202507": 6.69844773759515,
+    "mean_abs_cong_SPPNORTH_HUB_202512": 4.8280490591397855,
+    "abs_cong_pct_of_lmp_SPPNORTH_HUB_202512": 16.200088656812312,
+    "mean_abs_cong_SPPSOUTH_HUB_202507": 4.57032688172043,
+    "abs_cong_pct_of_lmp_SPPSOUTH_HUB_202507": 12.791040646432055,
+    "mean_abs_cong_SPPSOUTH_HUB_202512": 4.829793682795699,
+    "abs_cong_pct_of_lmp_SPPSOUTH_HUB_202512": 18.84728531837649,
+    "mean_abs_cong_TH_NP15_GEN-APND_202507": 1.9156380376344087,
+    "abs_cong_pct_of_lmp_TH_NP15_GEN-APND_202507": 5.071660120622499,
+    "mean_abs_cong_TH_NP15_GEN-APND_202512": 1.0595804435483869,
+    "abs_cong_pct_of_lmp_TH_NP15_GEN-APND_202512": 2.604929728277563,
+    "mean_abs_cong_TH_SP15_GEN-APND_202507": 2.0159589650537635,
+    "abs_cong_pct_of_lmp_TH_SP15_GEN-APND_202507": 5.632228241478842,
+    "mean_abs_cong_TH_SP15_GEN-APND_202512": 1.7156658602150539,
+    "abs_cong_pct_of_lmp_TH_SP15_GEN-APND_202512": 4.682003878384017,
+    "mean_abs_cong_TH_ZP26_GEN-APND_202507": 3.1493346505376345,
+    "abs_cong_pct_of_lmp_TH_ZP26_GEN-APND_202507": 9.297374071413943,
+    "mean_abs_cong_TH_ZP26_GEN-APND_202512": 0.9293365994623656,
+    "abs_cong_pct_of_lmp_TH_ZP26_GEN-APND_202512": 2.459445391805756
+   },
+   "spec": [
+    [
+     "count",
+     "hours_SPPNORTH_HUB_202507",
+     "cg_SPPNORTH_HUB_202507"
+    ],
+    [
+     "mean",
+     "mean_cong_SPPNORTH_HUB_202507",
+     "cg_SPPNORTH_HUB_202507"
+    ],
+    [
+     "mean",
+     "mean_lmp_SPPNORTH_HUB_202507",
+     "lmp_SPPNORTH_HUB_202507"
+    ],
+    [
+     "count",
+     "hours_SPPNORTH_HUB_202512",
+     "cg_SPPNORTH_HUB_202512"
+    ],
+    [
+     "mean",
+     "mean_cong_SPPNORTH_HUB_202512",
+     "cg_SPPNORTH_HUB_202512"
+    ],
+    [
+     "mean",
+     "mean_lmp_SPPNORTH_HUB_202512",
+     "lmp_SPPNORTH_HUB_202512"
+    ],
+    [
+     "count",
+     "hours_SPPSOUTH_HUB_202507",
+     "cg_SPPSOUTH_HUB_202507"
+    ],
+    [
+     "mean",
+     "mean_cong_SPPSOUTH_HUB_202507",
+     "cg_SPPSOUTH_HUB_202507"
+    ],
+    [
+     "mean",
+     "mean_lmp_SPPSOUTH_HUB_202507",
+     "lmp_SPPSOUTH_HUB_202507"
+    ],
+    [
+     "count",
+     "hours_SPPSOUTH_HUB_202512",
+     "cg_SPPSOUTH_HUB_202512"
+    ],
+    [
+     "mean",
+     "mean_cong_SPPSOUTH_HUB_202512",
+     "cg_SPPSOUTH_HUB_202512"
+    ],
+    [
+     "mean",
+     "mean_lmp_SPPSOUTH_HUB_202512",
+     "lmp_SPPSOUTH_HUB_202512"
+    ],
+    [
+     "count",
+     "hours_TH_NP15_GEN-APND_202507",
+     "cg_TH_NP15_GEN-APND_202507"
+    ],
+    [
+     "mean",
+     "mean_cong_TH_NP15_GEN-APND_202507",
+     "cg_TH_NP15_GEN-APND_202507"
+    ],
+    [
+     "mean",
+     "mean_lmp_TH_NP15_GEN-APND_202507",
+     "lmp_TH_NP15_GEN-APND_202507"
+    ],
+    [
+     "count",
+     "hours_TH_NP15_GEN-APND_202512",
+     "cg_TH_NP15_GEN-APND_202512"
+    ],
+    [
+     "mean",
+     "mean_cong_TH_NP15_GEN-APND_202512",
+     "cg_TH_NP15_GEN-APND_202512"
+    ],
+    [
+     "mean",
+     "mean_lmp_TH_NP15_GEN-APND_202512",
+     "lmp_TH_NP15_GEN-APND_202512"
+    ],
+    [
+     "count",
+     "hours_TH_SP15_GEN-APND_202507",
+     "cg_TH_SP15_GEN-APND_202507"
+    ],
+    [
+     "mean",
+     "mean_cong_TH_SP15_GEN-APND_202507",
+     "cg_TH_SP15_GEN-APND_202507"
+    ],
+    [
+     "mean",
+     "mean_lmp_TH_SP15_GEN-APND_202507",
+     "lmp_TH_SP15_GEN-APND_202507"
+    ],
+    [
+     "count",
+     "hours_TH_SP15_GEN-APND_202512",
+     "cg_TH_SP15_GEN-APND_202512"
+    ],
+    [
+     "mean",
+     "mean_cong_TH_SP15_GEN-APND_202512",
+     "cg_TH_SP15_GEN-APND_202512"
+    ],
+    [
+     "mean",
+     "mean_lmp_TH_SP15_GEN-APND_202512",
+     "lmp_TH_SP15_GEN-APND_202512"
+    ],
+    [
+     "count",
+     "hours_TH_ZP26_GEN-APND_202507",
+     "cg_TH_ZP26_GEN-APND_202507"
+    ],
+    [
+     "mean",
+     "mean_cong_TH_ZP26_GEN-APND_202507",
+     "cg_TH_ZP26_GEN-APND_202507"
+    ],
+    [
+     "mean",
+     "mean_lmp_TH_ZP26_GEN-APND_202507",
+     "lmp_TH_ZP26_GEN-APND_202507"
+    ],
+    [
+     "count",
+     "hours_TH_ZP26_GEN-APND_202512",
+     "cg_TH_ZP26_GEN-APND_202512"
+    ],
+    [
+     "mean",
+     "mean_cong_TH_ZP26_GEN-APND_202512",
+     "cg_TH_ZP26_GEN-APND_202512"
+    ],
+    [
+     "mean",
+     "mean_lmp_TH_ZP26_GEN-APND_202512",
+     "lmp_TH_ZP26_GEN-APND_202512"
+    ]
+   ],
+   "tables": [
+    "price_congestion_hourly"
+   ],
+   "careful": "The day-ahead price at the central plains' two hubs (SPP North and South) and California's three trading hubs (NP15, SP15, ZP26), with its congestion part, hourly, UTC months December 2025 (the newest whole December) and July 2025. The congestion part can be negative; its weight is the mean of its absolute value over the mean price.",
+   "note": ""
+  },
+  {
+   "id": "q713",
+   "question": "Does California's grid declare more emergencies in winter or in summer?",
+   "status": "answered",
+   "sentence": "Summer, by far: since 2010 California's grid has issued a system notice on 53 summer days and 2 winter days; the last in winter was 2014-02-06.",
+   "figures": {
+    "days_winter_all": 179,
+    "days_winter_system": 93,
+    "days_summer_all": 358,
+    "days_summer_system": 194,
+    "days_other_all": 277,
+    "days_other_system": 122,
+    "last_winter_system_day": "2014-02-06",
+    "winter_system_days_since_2010": 2,
+    "summer_system_days_since_2010": 53
+   },
+   "spec": [],
+   "tables": [
+    "caiso_grid_emergencies"
+   ],
+   "careful": "CAISO's Grid Emergencies History Report, 1998 to 8 October 2026: days with any notice, counted once a day. Winter: December to February; summer: June to September. A system notice: every type but Restricted Maintenance Operations and transmission emergencies (Flex Alerts, alerts, warnings, Energy Emergency Alerts and their watch, the stages, load interruptions).",
+   "note": ""
+  },
+  {
+   "id": "q714",
+   "question": "Which grid has the most batteries waiting to be built, against its gas plants?",
+   "status": "answered",
+   "sentence": "ERCO: 24.2 GW of batteries planned against 17.4 GW of gas; across the country 65 GW of batteries against 71 GW of gas, and batteries lead in 32 of 47 areas.",
+   "figures": {
+    "us_battery_mw": 64734.8,
+    "us_gas_mw": 71102.5,
+    "newest": "2026-09-01",
+    "statuses": "L,P,T,TS,U,V",
+    "top_battery_ba": "ERCO",
+    "top_battery_mw": 24158.8,
+    "top_battery_ba_gas_mw": 17426.4,
+    "top_gas_ba": "MISO",
+    "top_gas_mw": 21845.1,
+    "top_gas_ba_battery_mw": 3938.2,
+    "bas_battery_over_gas": 32,
+    "bas": 47
+   },
+   "spec": [
+    [
+     "sum",
+     "us_battery_mw",
+     "bat"
+    ],
+    [
+     "sum",
+     "us_gas_mw",
+     "gas"
+    ]
+   ],
+   "tables": [
+    "generator_pipeline_by_grid"
+   ],
+   "careful": "EIA-860M's planned generators (statuses L, P, T, TS, U and V: from planned with no approval to under construction), as the ERW's pipeline table sums them by balancing area, state, energy source, status and year, for its newest month. Batteries are EIA's energy source MWH, gas NG. Planned plants are not built plants; some never are.",
+   "note": ""
+  },
+  {
+   "id": "q715",
+   "question": "How cold does the newest forecast held say the days ahead will be where the grids measure their weather, against the same days of last year?",
+   "status": "answered",
+   "sentence": "The forecast retrieved on 2026-12-14 gave La Guardia 47F on average for 15 to 19 December, against 37F on the same days of 2025, and Logan 45F against 35F.",
+   "figures": {
+    "fc_mean_f_KLGA": 46.940000000000005,
+    "obs2025_mean_f_KLGA": 36.807500000000005,
+    "fc_mean_f_KBOS": 45.364999999999995,
+    "obs2025_mean_f_KBOS": 35.480000000000004,
+    "newest_retrieved": "2026-12-14T15:13:00Z",
+    "days": "2026-12-15,2026-12-16,2026-12-17,2026-12-18,2026-12-19"
+   },
+   "spec": [
+    [
+     "mean",
+     "fc_mean_f_KLGA",
+     "fc_KLGA"
+    ],
+    [
+     "mean",
+     "obs2025_mean_f_KLGA",
+     "ob_KLGA"
+    ],
+    [
+     "mean",
+     "fc_mean_f_KBOS",
+     "fc_KBOS"
+    ],
+    [
+     "mean",
+     "obs2025_mean_f_KBOS",
+     "ob_KBOS"
+    ]
+   ],
+   "tables": [
+    "weather_forecast_hourly",
+    "noaa_region_station_hourly_2025",
+    "noaa_region_station_hourly_2026"
+   ],
+   "careful": "Answered in part: of the forecast's seven airports, only New York's La Guardia and Boston's Logan are held for 2025 (in the ERW's station table). The National Weather Service's hourly forecast as last retrieved; the whole Eastern days it covers at both; each day's mean, against the same dates of 2025 (observed). Rows: each day's mean, computed from the tables.",
+   "note": ""
+  },
+  {
+   "id": "q716",
+   "question": "How much colder was the first part of December 2026 than the same days of 2025 where the grids measure their weather?",
+   "status": "answered",
+   "sentence": "From 1 to 13 December 2026 La Guardia averaged 49F, against 35F on the same days of 2025, and Logan 44F against 32F; no 2025 is held for the other five airports.",
+   "figures": {
+    "mean_2026_KBOS": 43.6224025974026,
+    "obs_2026_KBOS": 308,
+    "mean_2026_KDFW": 57.498039215686276,
+    "obs_2026_KDFW": 306,
+    "mean_2026_KIND": 44.42857142857143,
+    "obs_2026_KIND": 308,
+    "mean_2026_KLAX": 61.19292604501608,
+    "obs_2026_KLAX": 311,
+    "mean_2026_KLGA": 48.98838709677419,
+    "obs_2026_KLGA": 310,
+    "mean_2026_KOKC": 48.893159609120524,
+    "obs_2026_KOKC": 307,
+    "mean_2026_KPHL": 47.37556270096463,
+    "obs_2026_KPHL": 311,
+    "mean_2025_KLGA": 34.57480769230769,
+    "days_2025_KLGA": 13,
+    "mean_2025_KBOS": 31.83153846153846,
+    "days_2025_KBOS": 13
+   },
+   "spec": [
+    [
+     "mean",
+     "mean_2026_KBOS",
+     "o_KBOS"
+    ],
+    [
+     "count",
+     "obs_2026_KBOS",
+     "o_KBOS"
+    ],
+    [
+     "mean",
+     "mean_2026_KDFW",
+     "o_KDFW"
+    ],
+    [
+     "count",
+     "obs_2026_KDFW",
+     "o_KDFW"
+    ],
+    [
+     "mean",
+     "mean_2026_KIND",
+     "o_KIND"
+    ],
+    [
+     "count",
+     "obs_2026_KIND",
+     "o_KIND"
+    ],
+    [
+     "mean",
+     "mean_2026_KLAX",
+     "o_KLAX"
+    ],
+    [
+     "count",
+     "obs_2026_KLAX",
+     "o_KLAX"
+    ],
+    [
+     "mean",
+     "mean_2026_KLGA",
+     "o_KLGA"
+    ],
+    [
+     "count",
+     "obs_2026_KLGA",
+     "o_KLGA"
+    ],
+    [
+     "mean",
+     "mean_2026_KOKC",
+     "o_KOKC"
+    ],
+    [
+     "count",
+     "obs_2026_KOKC",
+     "o_KOKC"
+    ],
+    [
+     "mean",
+     "mean_2026_KPHL",
+     "o_KPHL"
+    ],
+    [
+     "count",
+     "obs_2026_KPHL",
+     "o_KPHL"
+    ],
+    [
+     "mean",
+     "mean_2025_KLGA",
+     "p_KLGA"
+    ],
+    [
+     "count",
+     "days_2025_KLGA",
+     "p_KLGA"
+    ],
+    [
+     "mean",
+     "mean_2025_KBOS",
+     "p_KBOS"
+    ],
+    [
+     "count",
+     "days_2025_KBOS",
+     "p_KBOS"
+    ]
+   ],
+   "tables": [
+    "weather_obs_hourly",
+    "noaa_region_station_hourly_2025"
+   ],
+   "careful": "Answered in part: 1 to 13 December (Eastern days; the observations end on 14 December). 2026: the National Weather Service's hourly observations at seven airports, the mean of every hour held. 2025: only La Guardia and Logan are held (the ERW's station table, NOAA), the mean of each whole day. The two years come from two sources at the same two airports.",
+   "note": ""
+  },
+  {
+   "id": "q717",
+   "question": "In which states do the most customers buy their electricity from a company other than the one that delivers it?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds Texas only. There, 7 delivery companies carried power to 8.5 million customers in 2025, 7.4 million of them homes.",
+   "figures": {
+    "residential_customers_newest": 7359905.0,
+    "total_customers_newest": 8466441.0,
+    "companies_newest": 7,
+    "newest_year": "2025",
+    "states": "TX"
+   },
+   "spec": [
+    [
+     "sum",
+     "residential_customers_newest",
+     "residential_customers"
+    ],
+    [
+     "sum",
+     "total_customers_newest",
+     "total_customers"
+    ],
+    [
+     "count",
+     "companies_newest",
+     "total_customers"
+    ]
+   ],
+   "tables": [
+    "eia861_delivery_only"
+   ],
+   "careful": "Refused as asked: the table holds EIA-861's delivery companies of Texas only, so no state can be ranked. What is held instead: the customers of Texas's delivery companies in the newest year held, who buy their power from retail sellers.",
+   "note": ""
+  },
+  {
+   "id": "q718",
+   "question": "How many miles of pipeline carry propane and the other gas liquids that heat homes in winter, and where do they run?",
+   "status": "answered",
+   "sentence": "35,863 miles in 133 lines in EIA's map of January 2020; the longest, TEPPCO, runs 1,612 miles.",
+   "figures": {
+    "lines": 133,
+    "total_km": 57715.4,
+    "total_miles": 35862.68690845463,
+    "longest_km": 2594.2,
+    "longest_name": "TEPPCO"
+   },
+   "spec": [
+    [
+     "count",
+     "lines",
+     "km"
+    ],
+    [
+     "sum",
+     "total_km",
+     "km"
+    ],
+    [
+     "scale",
+     "total_miles",
+     "total_km",
+     0.621371192237334
+    ],
+    [
+     "max",
+     "longest_km",
+     "km"
+    ],
+    [
+     "argmax",
+     "longest_name",
+     "km"
+    ]
+   ],
+   "tables": [
+    "eia_hgl_pipelines"
+   ],
+   "careful": "Answered in part: EIA's HGL pipelines layer (interstate trunk lines and selected intrastate lines, updated January 2020), each line's length on a sphere as the ERW computed it. No state is held, only each line's midpoint, so where they run is not said here. The lines carry propane, ethane, butanes and other liquids, not only heating fuel.",
+   "note": ""
+  },
+  {
+   "id": "q719",
+   "question": "Which European country draws its energy from the fewest sources, and which from the most?",
+   "status": "answered",
+   "sentence": "Refused as asked: the index's direction is not in the file. In 2024 it ran from 0.1166 (CZ) to 0.3599 (LT) across 27 members.",
+   "figures": {
+    "areas_2024": 27,
+    "lowest": "CZ",
+    "lowest_index": 0.1166,
+    "highest": "LT",
+    "highest_index": 0.3599
+   },
+   "spec": [
+    [
+     "count",
+     "areas_2024",
+     "i"
+    ],
+    [
+     "argmin",
+     "lowest",
+     "i"
+    ],
+    [
+     "min",
+     "lowest_index",
+     "i"
+    ],
+    [
+     "argmax",
+     "highest",
+     "i"
+    ],
+    [
+     "max",
+     "highest_index",
+     "i"
+    ]
+   ],
+   "tables": [
+    "eurostat_supply_diversity_annual"
+   ],
+   "careful": "Refused as asked: the file gives Eurostat's diversity index of energy supply (nrg_ind_di) without its method, and the ERW reads no direction into it, so neither fewest nor most can be said. What is held: each member's index for 2024, the newest year.",
+   "note": ""
+  },
+  {
+   "id": "q720",
+   "question": "How much of Canada's electricity is lost on the way to its users, against ten years ago?",
+   "status": "answered",
+   "sentence": "8.9% of the electricity available in Canada in 2025 was neither sold nor used by its producers (56.1 TWh), against 2.6% in 2015; the losses of the wires are in it, not split from it.",
+   "figures": {
+    "available_mwh_2015": 574388760.0,
+    "unallocated_mwh_2015": 15156838.0,
+    "unallocated_pct_2015": 2.6387769147850317,
+    "sales_mwh_2015": 488979196.0,
+    "used_by_producers_mwh_2015": 70252726.0,
+    "available_mwh_2025": 633063861.0,
+    "unallocated_mwh_2025": 56131542.0,
+    "unallocated_pct_2025": 8.866647657210052,
+    "sales_mwh_2025": 516285690.0,
+    "used_by_producers_mwh_2025": 60646629.0,
+    "identity_gap_mwh_2015": 0.0,
+    "identity_gap_mwh_2025": 0.0
+   },
+   "spec": [
+    [
+     "val",
+     "available_mwh_2015",
+     "total_electricity_available_for_use_within_specific_geographic_border_2015"
+    ],
+    [
+     "val",
+     "unallocated_mwh_2015",
+     "unallocated_electricity_2015"
+    ],
+    [
+     "share",
+     "unallocated_pct_2015",
+     "unallocated_mwh_2015",
+     "available_mwh_2015"
+    ],
+    [
+     "val",
+     "sales_mwh_2015",
+     "total_sales_of_electricity_to_ultimate_customers_2015"
+    ],
+    [
+     "val",
+     "used_by_producers_mwh_2015",
+     "electricity_used_by_producers_2015"
+    ],
+    [
+     "val",
+     "available_mwh_2025",
+     "total_electricity_available_for_use_within_specific_geographic_border_2025"
+    ],
+    [
+     "val",
+     "unallocated_mwh_2025",
+     "unallocated_electricity_2025"
+    ],
+    [
+     "share",
+     "unallocated_pct_2025",
+     "unallocated_mwh_2025",
+     "available_mwh_2025"
+    ],
+    [
+     "val",
+     "sales_mwh_2025",
+     "total_sales_of_electricity_to_ultimate_customers_2025"
+    ],
+    [
+     "val",
+     "used_by_producers_mwh_2025",
+     "electricity_used_by_producers_2025"
+    ]
+   ],
+   "tables": [
+    "statcan_power_disposition_annual"
+   ],
+   "careful": "Answered in part: Statistics Canada's table 25-10-0021-01 holds no line for losses. Its unallocated electricity is the part of the electricity available in Canada that is neither sold to final customers nor used by the producers; the losses of the wires are in it, with what is not otherwise accounted for. Canada's total, 2015 and 2025 (the newest year).",
+   "note": ""
+  }
+ ]
+}

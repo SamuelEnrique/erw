@@ -1,0 +1,34 @@
+# Chain 920, q719: Which European country draws its energy from the fewest sources, and which from the most?
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Careful: Refused as asked: the file gives Eurostat's diversity index of energy supply (nrg_ind_di) without its method, and the ERW reads no direction into it, so neither fewest nor most can be said. What is held: each member's index for 2024, the newest year.
+# eurostat_supply_diversity_annual: Retrieved: 20261026T070515Z (UTC) by warehouse/connectors/eurostat_supply_diversity.py; the file retrieved 2026-10-26T07:04:02Z
+# eurostat_supply_diversity_annual: Source: eurostat:nrg_ind_di Eurostat, Diversity index of energy supply (nrg_ind_di), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_di/default/table
+# eurostat_supply_diversity_annual: File holds 891 rows, 1992-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 891 rows: 891 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_supply_diversity_annual,eurostat_supply_diversity:AT,supply_diversity_index,2024-01-01T00:00:00Z,0.123,i,AT
+eurostat_supply_diversity_annual,eurostat_supply_diversity:BE,supply_diversity_index,2024-01-01T00:00:00Z,0.1604,i,BE
+eurostat_supply_diversity_annual,eurostat_supply_diversity:BG,supply_diversity_index,2024-01-01T00:00:00Z,0.1607,i,BG
+eurostat_supply_diversity_annual,eurostat_supply_diversity:CY,supply_diversity_index,2024-01-01T00:00:00Z,0.2508,i,CY
+eurostat_supply_diversity_annual,eurostat_supply_diversity:CZ,supply_diversity_index,2024-01-01T00:00:00Z,0.1166,i,CZ
+eurostat_supply_diversity_annual,eurostat_supply_diversity:DE,supply_diversity_index,2024-01-01T00:00:00Z,0.1548,i,DE
+eurostat_supply_diversity_annual,eurostat_supply_diversity:DK,supply_diversity_index,2024-01-01T00:00:00Z,0.1551,i,DK
+eurostat_supply_diversity_annual,eurostat_supply_diversity:EE,supply_diversity_index,2024-01-01T00:00:00Z,0.1964,i,EE
+eurostat_supply_diversity_annual,eurostat_supply_diversity:EL,supply_diversity_index,2024-01-01T00:00:00Z,0.336,i,GR
+eurostat_supply_diversity_annual,eurostat_supply_diversity:ES,supply_diversity_index,2024-01-01T00:00:00Z,0.215,i,ES
+eurostat_supply_diversity_annual,eurostat_supply_diversity:FI,supply_diversity_index,2024-01-01T00:00:00Z,0.1292,i,FI
+eurostat_supply_diversity_annual,eurostat_supply_diversity:FR,supply_diversity_index,2024-01-01T00:00:00Z,0.1725,i,FR
+eurostat_supply_diversity_annual,eurostat_supply_diversity:HR,supply_diversity_index,2024-01-01T00:00:00Z,0.1451,i,HR
+eurostat_supply_diversity_annual,eurostat_supply_diversity:HU,supply_diversity_index,2024-01-01T00:00:00Z,0.1477,i,HU
+eurostat_supply_diversity_annual,eurostat_supply_diversity:IE,supply_diversity_index,2024-01-01T00:00:00Z,0.1499,i,IE
+eurostat_supply_diversity_annual,eurostat_supply_diversity:IT,supply_diversity_index,2024-01-01T00:00:00Z,0.2279,i,IT
+eurostat_supply_diversity_annual,eurostat_supply_diversity:LT,supply_diversity_index,2024-01-01T00:00:00Z,0.3599,i,LT
+eurostat_supply_diversity_annual,eurostat_supply_diversity:LU,supply_diversity_index,2024-01-01T00:00:00Z,0.1752,i,LU
+eurostat_supply_diversity_annual,eurostat_supply_diversity:LV,supply_diversity_index,2024-01-01T00:00:00Z,0.219,i,LV
+eurostat_supply_diversity_annual,eurostat_supply_diversity:MT,supply_diversity_index,2024-01-01T00:00:00Z,0.3478,i,MT
+eurostat_supply_diversity_annual,eurostat_supply_diversity:NL,supply_diversity_index,2024-01-01T00:00:00Z,0.1305,i,NL
+eurostat_supply_diversity_annual,eurostat_supply_diversity:PL,supply_diversity_index,2024-01-01T00:00:00Z,0.1351,i,PL
+eurostat_supply_diversity_annual,eurostat_supply_diversity:PT,supply_diversity_index,2024-01-01T00:00:00Z,0.1854,i,PT
+eurostat_supply_diversity_annual,eurostat_supply_diversity:RO,supply_diversity_index,2024-01-01T00:00:00Z,0.1707,i,RO
+eurostat_supply_diversity_annual,eurostat_supply_diversity:SE,supply_diversity_index,2024-01-01T00:00:00Z,0.1427,i,SE
+eurostat_supply_diversity_annual,eurostat_supply_diversity:SI,supply_diversity_index,2024-01-01T00:00:00Z,0.1695,i,SI
+eurostat_supply_diversity_annual,eurostat_supply_diversity:SK,supply_diversity_index,2024-01-01T00:00:00Z,0.1502,i,SK
