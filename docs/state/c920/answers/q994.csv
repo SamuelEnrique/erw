@@ -1,0 +1,55 @@
+# Chain 920, q994: Did Hong Kong use more electricity from January to August 2026 than in the same months of any year held?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:04:23Z
+# Careful: Hong Kong's Census and Statistics Department, electricity consumption by sector (MWh), January to August of each year from 1979.
+# censtatd_hk_electricity: Retrieved: 20261024T065035Z (UTC) by warehouse/connectors/censtatd_hk_electricity.py; the tables retrieved 915-91201 2026-10-24T06:44:05Z; 915-91203 2026-10-24T06:44:04Z
+# censtatd_hk_electricity: Source: censtatd:hong_kong_energy_statistics Census and Statistics Department, Hong Kong Energy Statistics, tables 915-91201 and 915-91203 (figures from CLP Power and HK Electric), listed on DATA.GOV.HK, https://data.gov.hk/en-data/dataset/hk-censtatd-tablechart-915-91201
+# censtatd_hk_electricity: File holds 3699 rows, 1979-01-01T00:00:00Z to 2026-08-01T00:00:00Z. This run wrote 3699 rows: 3699 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1979-01-01T00:00:00Z,6491944.444444444,January to August (MWh),1979
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1980-01-01T00:00:00Z,7115000.0,January to August (MWh),1980
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1981-01-01T00:00:00Z,7575833.333333333,January to August (MWh),1981
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1982-01-01T00:00:00Z,8009166.666666666,January to August (MWh),1982
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1983-01-01T00:00:00Z,9071666.666666666,January to August (MWh),1983
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1984-01-01T00:00:00Z,9803611.111111112,January to August (MWh),1984
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1985-01-01T00:00:00Z,10326944.444444444,January to August (MWh),1985
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1986-01-01T00:00:00Z,11473333.333333332,January to August (MWh),1986
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1987-01-01T00:00:00Z,12704444.444444444,January to August (MWh),1987
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1988-01-01T00:00:00Z,13808611.11111111,January to August (MWh),1988
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1989-01-01T00:00:00Z,14531388.888888888,January to August (MWh),1989
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1990-01-01T00:00:00Z,15521944.444444444,January to August (MWh),1990
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1991-01-01T00:00:00Z,16681388.888888888,January to August (MWh),1991
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1992-01-01T00:00:00Z,16932222.22222222,January to August (MWh),1992
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1993-01-01T00:00:00Z,18224722.22222222,January to August (MWh),1993
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1994-01-01T00:00:00Z,19123888.888888888,January to August (MWh),1994
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1995-01-01T00:00:00Z,19609166.666666664,January to August (MWh),1995
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1996-01-01T00:00:00Z,20643888.888888888,January to August (MWh),1996
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1997-01-01T00:00:00Z,21011666.666666664,January to August (MWh),1997
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1998-01-01T00:00:00Z,23045833.333333332,January to August (MWh),1998
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",1999-01-01T00:00:00Z,22896388.888888888,January to August (MWh),1999
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2000-01-01T00:00:00Z,23794569.222222224,January to August (MWh),2000
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2001-01-01T00:00:00Z,24469951.0,January to August (MWh),2001
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2002-01-01T00:00:00Z,25316248.22222222,January to August (MWh),2002
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2003-01-01T00:00:00Z,25302691.111111112,January to August (MWh),2003
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2004-01-01T00:00:00Z,25910206.888888888,January to August (MWh),2004
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2005-01-01T00:00:00Z,26244199.111111112,January to August (MWh),2005
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2006-01-01T00:00:00Z,27132909.333333332,January to August (MWh),2006
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2007-01-01T00:00:00Z,27706296.222222224,January to August (MWh),2007
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2008-01-01T00:00:00Z,27155754.333333332,January to August (MWh),2008
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2009-01-01T00:00:00Z,27766792.777777776,January to August (MWh),2009
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2010-01-01T00:00:00Z,28263258.444444444,January to August (MWh),2010
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2011-01-01T00:00:00Z,28434018.444444444,January to August (MWh),2011
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2012-01-01T00:00:00Z,29263018.555555552,January to August (MWh),2012
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2013-01-01T00:00:00Z,28771449.444444444,January to August (MWh),2013
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2014-01-01T00:00:00Z,29674341.0,January to August (MWh),2014
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2015-01-01T00:00:00Z,29693102.333333332,January to August (MWh),2015
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2016-01-01T00:00:00Z,29766887.444444444,January to August (MWh),2016
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2017-01-01T00:00:00Z,29274229.111111112,January to August (MWh),2017
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2018-01-01T00:00:00Z,30061759.555555552,January to August (MWh),2018
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2019-01-01T00:00:00Z,30385833.333333332,January to August (MWh),2019
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2020-01-01T00:00:00Z,29920555.555555552,January to August (MWh),2020
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2021-01-01T00:00:00Z,30829166.666666668,January to August (MWh),2021
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2022-01-01T00:00:00Z,29957222.22222222,January to August (MWh),2022
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2023-01-01T00:00:00Z,30674479.0,January to August (MWh),2023
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2024-01-01T00:00:00Z,31252788.0,January to August (MWh),2024
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2025-01-01T00:00:00Z,30528257.0,January to August (MWh),2025
+censtatd_hk_electricity,censtatd:915-91201,"consumption_total, sum",2026-01-01T00:00:00Z,31277558.0,January to August (MWh),2026

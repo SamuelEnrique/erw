@@ -1,0 +1,49 @@
+# Chain 920, q1000: How hard did America's refineries run, as a share of their capacity, from January to July 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:04:23Z
+# Careful: In part: the simple mean of EIA's monthly utilization of US refineries' operable capacity, January to July of each year from 1985; gross inputs (thousand barrels a day, weighted by each month's days) beside.
+# eia_refinery_utilization_monthly: Retrieved: 20261024T074655Z (UTC) by warehouse/connectors/eia_refinery_utilization.py; 0 requests of 12
+# eia_refinery_utilization_monthly: Source: eia:petroleum/pnp/unc U.S. Energy Information Administration, Petroleum Supply Monthly, refinery utilization and capacity (API v2, route petroleum/pnp/unc), https://api.eia.gov/v2/petroleum/pnp/unc/
+# eia_refinery_utilization_monthly: File holds 36672 rows, one snapshot; the previous file held 36672 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1985-01-01T00:00:00Z,76.64285714285714,January to July (%),1985
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1986-01-01T00:00:00Z,81.87142857142858,January to July (%),1986
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1987-01-01T00:00:00Z,82.3,January to July (%),1987
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1988-01-01T00:00:00Z,84.17142857142858,January to July (%),1988
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1989-01-01T00:00:00Z,85.92857142857143,January to July (%),1989
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1990-01-01T00:00:00Z,87.60000000000001,January to July (%),1990
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1991-01-01T00:00:00Z,85.82857142857142,January to July (%),1991
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1992-01-01T00:00:00Z,87.0,January to July (%),1992
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1993-01-01T00:00:00Z,91.0,January to July (%),1993
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1994-01-01T00:00:00Z,92.17142857142858,January to July (%),1994
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1995-01-01T00:00:00Z,91.18571428571428,January to July (%),1995
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1996-01-01T00:00:00Z,93.52857142857142,January to July (%),1996
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1997-01-01T00:00:00Z,93.24285714285715,January to July (%),1997
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1998-01-01T00:00:00Z,96.12857142857142,January to July (%),1998
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",1999-01-01T00:00:00Z,92.60000000000001,January to July (%),1999
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2000-01-01T00:00:00Z,91.72857142857143,January to July (%),2000
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2001-01-01T00:00:00Z,92.9857142857143,January to July (%),2001
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2002-01-01T00:00:00Z,90.47142857142858,January to July (%),2002
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2003-01-01T00:00:00Z,91.95714285714287,January to July (%),2003
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2004-01-01T00:00:00Z,92.68571428571428,January to July (%),2004
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2005-01-01T00:00:00Z,93.0,January to July (%),2005
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2006-01-01T00:00:00Z,89.14285714285714,January to July (%),2006
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2007-01-01T00:00:00Z,88.21428571428571,January to July (%),2007
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2008-01-01T00:00:00Z,86.75714285714287,January to July (%),2008
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2009-01-01T00:00:00Z,83.17142857142858,January to July (%),2009
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2010-01-01T00:00:00Z,86.14285714285714,January to July (%),2010
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2011-01-01T00:00:00Z,85.22857142857143,January to July (%),2011
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2012-01-01T00:00:00Z,88.55714285714285,January to July (%),2012
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2013-01-01T00:00:00Z,86.74285714285715,January to July (%),2013
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2014-01-01T00:00:00Z,89.35714285714286,January to July (%),2014
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2015-01-01T00:00:00Z,90.94285714285714,January to July (%),2015
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2016-01-01T00:00:00Z,89.72857142857143,January to July (%),2016
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2017-01-01T00:00:00Z,91.18571428571428,January to July (%),2017
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2018-01-01T00:00:00Z,92.48571428571428,January to July (%),2018
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2019-01-01T00:00:00Z,90.15714285714286,January to July (%),2019
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2020-01-01T00:00:00Z,79.58571428571429,January to July (%),2020
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2021-01-01T00:00:00Z,84.81428571428572,January to July (%),2021
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2022-01-01T00:00:00Z,91.72857142857143,January to July (%),2022
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2023-01-01T00:00:00Z,89.94285714285715,January to July (%),2023
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2024-01-01T00:00:00Z,89.58571428571429,January to July (%),2024
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2025-01-01T00:00:00Z,91.18571428571428,January to July (%),2025
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,"utilization, mean",2026-01-01T00:00:00Z,92.72857142857141,January to July (%),2026

@@ -1,0 +1,19 @@
+# Chain 920, q984: How many tornadoes did NOAA record from January to July 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:04:23Z
+# Careful: In part: NOAA's storm events end on 1 July 2026, so January to June of each year from 2015. A tornado that crosses a county line is one record in each county: the count is of NOAA's tornado records, not of tornadoes.
+# noaa_ncei_storm_events: Retrieved: 20261023T193310Z (UTC) by warehouse/connectors/noaa_storm_events.py; the files: 2015 c20260323, 2016 c20260323, 2017 c20260519, 2018 c20260323, 2019 c20260323, 2020 c20260323, 2021 c20260323, 2022 c20260625, 2023 c20260323, 2024 c20260728, 2025 c20260819, 2026 c20260918
+# noaa_ncei_storm_events: Source: noaa:storm_events NOAA National Centers for Environmental Information, Storm Events Database (the National Weather Service's Storm Data), https://www.ncei.noaa.gov/stormevents/
+# noaa_ncei_storm_events: File holds 411139 rows, one snapshot; the previous file held 411139 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2015-01-01T00:00:00Z,851.0,January to June (count),2015
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2016-01-01T00:00:00Z,720.0,January to June (count),2016
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2017-01-01T00:00:00Z,1239.0,January to June (count),2017
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2018-01-01T00:00:00Z,630.0,January to June (count),2018
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2019-01-01T00:00:00Z,1292.0,January to June (count),2019
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2020-01-01T00:00:00Z,832.0,January to June (count),2020
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2021-01-01T00:00:00Z,685.0,January to June (count),2021
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2022-01-01T00:00:00Z,1036.0,January to June (count),2022
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2023-01-01T00:00:00Z,1122.0,January to June (count),2023
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2024-01-01T00:00:00Z,1421.0,January to June (count),2024
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2025-01-01T00:00:00Z,1335.0,January to June (count),2025
+noaa_ncei_storm_events,noaa_storm:us,tornado records,2026-01-01T00:00:00Z,988.0,January to June (count),2026

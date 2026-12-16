@@ -1,0 +1,31 @@
+# Chain 920, q988: How much did the federal government collect from oil and gas on public land and offshore from January to August 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:04:23Z
+# Careful: In part: ONRR's revenue on federal land and offshore (Native American land left out), the commodities oil, gas, natural gas liquids and oil and gas before production; royalties, rents, bonuses and other revenue together, USD, January to August of each year from 2003.
+# onrr_revenue_monthly: Retrieved: 20261023T121618Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:31Z, last modified 2026-10-21T17:11:24Z
+# onrr_revenue_monthly: Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/
+# onrr_revenue_monthly: File holds 413554 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2003-01-01T00:00:00Z,5624634121.84,January to August (USD),2003
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2004-01-01T00:00:00Z,5010961443.29,January to August (USD),2004
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2005-01-01T00:00:00Z,5945986273.82,January to August (USD),2005
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2006-01-01T00:00:00Z,8026468033.83,January to August (USD),2006
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2007-01-01T00:00:00Z,6682742780.49,January to August (USD),2007
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2008-01-01T00:00:00Z,17890601008.88,January to August (USD),2008
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2009-01-01T00:00:00Z,4659670763.1,January to August (USD),2009
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2010-01-01T00:00:00Z,6609028943.11,January to August (USD),2010
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2011-01-01T00:00:00Z,6738580338.2300005,January to August (USD),2011
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2012-01-01T00:00:00Z,6627134556.41,January to August (USD),2012
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2013-01-01T00:00:00Z,7523625087.85,January to August (USD),2013
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2014-01-01T00:00:00Z,7344351883.15,January to August (USD),2014
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2015-01-01T00:00:00Z,4406131324.46,January to August (USD),2015
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2016-01-01T00:00:00Z,2745741258.7,January to August (USD),2016
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2017-01-01T00:00:00Z,4120978761.83,January to August (USD),2017
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2018-01-01T00:00:00Z,5214613415.54,January to August (USD),2018
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2019-01-01T00:00:00Z,5619788713.45,January to August (USD),2019
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2020-01-01T00:00:00Z,3724018257.0,January to August (USD),2020
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2021-01-01T00:00:00Z,5674383503.18,January to August (USD),2021
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2022-01-01T00:00:00Z,10948881651.45,January to August (USD),2022
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2023-01-01T00:00:00Z,9678053846.56,January to August (USD),2023
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2024-01-01T00:00:00Z,9561131702.0,January to August (USD),2024
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2025-01-01T00:00:00Z,8657895835.14,January to August (USD),2025
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, sum",2026-01-01T00:00:00Z,16310199636.93,January to August (USD),2026
