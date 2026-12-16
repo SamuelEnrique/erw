@@ -1,5 +1,5 @@
 # Chain 920, q708: On the grid's most strained days of 2026, how much did a modelled Texas battery earn, against an ordinary day?
-# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T15:06:21Z
 # Careful: Refused as asked: the table's Texas stress days are those of Winter Storm Uri (2021), Winter Storm Elliott (2022) and the summer heat of 2023; none is in 2026. What is held instead: the ERW's modelled 2-hour battery at ERCOT's hub average on the day-ahead schedule, US dollars a MW of power, each day of Elliott's window (19 to 29 December 2022).
 # battery_stack_stress_daily: Retrieved: 20261216T044443Z (UTC) by warehouse/derived/battery_stack.py
 # battery_stack_stress_daily: Source: erw:battery_stack ERW derived table, the battery revenue stack (docs/methods/battery_stack.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/battery_stack.md

@@ -50,7 +50,9 @@ q706 stations_held: route 2 11  route 1 11  equal
 q707 first_ts: route 2 '2026-09-28T04:45:00Z'  route 1 '2026-09-28T04:45:00Z'  equal
 q708 elliott_days: route 2 11  route 1 11  equal
 q708 elliott_sum_usd_per_mw: route 2 29122.3443  route 1 29122.3443  equal
+q708 elliott_top_ancillary_usd_per_mw: route 2 21370.9255  route 1 21370.9255  equal
 q708 elliott_top_day: route 2 '2022-12-24'  route 1 '2022-12-24'  equal
+q708 elliott_top_energy_usd_per_mw: route 2 -753.9016  route 1 -753.9016  equal
 q708 elliott_top_usd_per_mw: route 2 20617.0238  route 1 20617.0238  equal
 q708 ercot_events: route 2 'elliott_2022,ercot_heat_2023,uri_2021'  route 1 'elliott_2022,ercot_heat_2023,uri_2021'  equal
 q708 ercot_last_day: route 2 '2023-09-10'  route 1 '2023-09-10'  equal
@@ -153,7 +155,19 @@ q714 top_gas_ba: route 2 'MISO'  route 1 'MISO'  equal
 q714 top_gas_ba_battery_mw: route 2 3938.2  route 1 3938.2  equal
 q714 top_gas_mw: route 2 21845.1  route 1 21845.1  equal
 q714 us_battery_mw: route 2 64734.799999999996  route 1 64734.8  equal
+q714 us_battery_mw_L: route 2 15838.099999999999  route 1 15838.1  equal
+q714 us_battery_mw_P: route 2 20235.700000000004  route 1 20235.7  equal
+q714 us_battery_mw_T: route 2 5362.4  route 1 5362.4  equal
+q714 us_battery_mw_TS: route 2 2982.7999999999997  route 1 2982.8  equal
+q714 us_battery_mw_U: route 2 12356.999999999998  route 1 12357.0  equal
+q714 us_battery_mw_V: route 2 7958.799999999999  route 1 7958.8  equal
 q714 us_gas_mw: route 2 71102.5  route 1 71102.5  equal
+q714 us_gas_mw_L: route 2 12710.3  route 1 12710.3  equal
+q714 us_gas_mw_P: route 2 39707.10000000001  route 1 39707.1  equal
+q714 us_gas_mw_T: route 2 5539.299999999999  route 1 5539.3  equal
+q714 us_gas_mw_TS: route 2 2492.2  route 1 2492.2000000000003  equal
+q714 us_gas_mw_U: route 2 8709.8  route 1 8709.8  equal
+q714 us_gas_mw_V: route 2 1943.8  route 1 1943.8  equal
 q715 days: route 2 '2026-12-15,2026-12-16,2026-12-17,2026-12-18,2026-12-19'  route 1 '2026-12-15,2026-12-16,2026-12-17,2026-12-18,2026-12-19'  equal
 q715 fc_mean_f_KBOS: route 2 45.364999999999995  route 1 45.364999999999995  equal
 q715 fc_mean_f_KLGA: route 2 46.940000000000005  route 1 46.940000000000005  equal
@@ -201,4 +215,4 @@ q720 unallocated_mwh_2015: route 2 15156838.0  route 1 15156838.0  equal
 q720 unallocated_mwh_2025: route 2 56131542.0  route 1 56131542.0  equal
 q720 unallocated_pct_2015: route 2 2.6387769147850317  route 1 2.6387769147850317  equal
 q720 unallocated_pct_2025: route 2 8.866647657210052  route 1 8.866647657210052  equal
-203 figures recounted, 0 differ
+217 figures recounted, 0 differ

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T14:59:34Z",
+ "built": "2026-12-16T15:06:21Z",
  "tables": {
   "eia930_event_hourly_interchange": [
    "# Retrieved: 20261002T225619Z (UTC) by warehouse/connectors/eia930_event_hourly.py",
@@ -378,7 +378,9 @@
     "elliott_days": 11,
     "elliott_sum_usd_per_mw": 29122.3443,
     "ercot_events": "elliott_2022,ercot_heat_2023,uri_2021",
-    "ercot_last_day": "2023-09-10"
+    "ercot_last_day": "2023-09-10",
+    "elliott_top_ancillary_usd_per_mw": 21370.9255,
+    "elliott_top_energy_usd_per_mw": -753.9016
    },
    "spec": [
     [
@@ -889,7 +891,19 @@
     "top_gas_mw": 21845.1,
     "top_gas_ba_battery_mw": 3938.2,
     "bas_battery_over_gas": 32,
-    "bas": 47
+    "bas": 47,
+    "us_battery_mw_L": 15838.1,
+    "us_battery_mw_P": 20235.7,
+    "us_battery_mw_T": 5362.4,
+    "us_battery_mw_TS": 2982.8,
+    "us_battery_mw_U": 12357.0,
+    "us_battery_mw_V": 7958.8,
+    "us_gas_mw_L": 12710.3,
+    "us_gas_mw_P": 39707.1,
+    "us_gas_mw_T": 5539.3,
+    "us_gas_mw_TS": 2492.2000000000003,
+    "us_gas_mw_U": 8709.8,
+    "us_gas_mw_V": 1943.8
    },
    "spec": [
     [

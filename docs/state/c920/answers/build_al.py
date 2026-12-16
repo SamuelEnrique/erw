@@ -194,6 +194,9 @@ def main():
                "summer heat of 2023; none is in 2026. What is held instead: the ERW's modelled 2-hour battery at ERCOT's hub average on the "
                "day-ahead schedule, US dollars a MW of power, each day of Elliott's window (19 to 29 December 2022).")
     set_("q708", f, "ercot_events", ",".join(sorted(bs.event.unique()))); set_("q708", f, "ercot_last_day", bs.ts_utc.max()[:10])
+    td = bs[(bs.event == "elliott_2022") & (bs.ts_utc.str[:10] == "2022-12-24")]   # round Y36: the top day's reserves and energy
+    for k in ("ancillary", "energy"):
+        set_("q708", f, f"elliott_top_{k}_usd_per_mw", float(td[td.variable == f"dayahead_2h_revenue_{k}_usd_per_mw"].value.iloc[0]))
     A["q708"]["sentence"] = (f"Refused as asked: no Texas stress day of 2026 is in the table. In Winter Storm Elliott the modelled 2-hour battery "
                              f"would have earned ${f['elliott_top_usd_per_mw']:,.0f} a MW on its best day, {int(f['elliott_top_day'][8:])} December "
                              f"2022, and ${f['elliott_sum_usd_per_mw']:,.0f} over the window's {f['elliott_days']} days.")
@@ -320,6 +323,8 @@ def main():
     set_("q714", f, "top_battery_ba", t_); set_("q714", f, "top_battery_mw", float(bat[t_])); set_("q714", f, "top_battery_ba_gas_mw", float(gas[t_]))
     set_("q714", f, "top_gas_ba", g_); set_("q714", f, "top_gas_mw", float(gas[g_])); set_("q714", f, "top_gas_ba_battery_mw", float(bat[g_]))
     set_("q714", f, "bas_battery_over_gas", int((bat > gas).sum())); set_("q714", f, "bas", len(bas))
+    for (e_, st_), v_ in gp[gp.x_energy_source.isin(["MWH", "NG"])].groupby(["x_energy_source", "x_status"]).value.sum().items():   # round Y36: by status
+        set_("q714", f, f"us_{'battery' if e_ == 'MWH' else 'gas'}_mw_{st_}", float(v_))
     A["q714"]["sentence"] = (f"{t_}: {bat[t_] / 1000:,.1f} GW of batteries planned against {gas[t_] / 1000:,.1f} GW of gas; across the country "
                              f"{f['us_battery_mw'] / 1000:,.0f} GW of batteries against {f['us_gas_mw'] / 1000:,.0f} GW of gas, and batteries lead in "
                              f"{f['bas_battery_over_gas']} of {f['bas']} areas.")

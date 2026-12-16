@@ -1,5 +1,5 @@
 # Chain 920, q714: Which grid has the most batteries waiting to be built, against its gas plants?
-# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T15:06:21Z
 # Careful: EIA-860M's planned generators (statuses L, P, T, TS, U and V: from planned with no approval to under construction), as the ERW's pipeline table sums them by balancing area, state, energy source, status and year, for its newest month. Batteries are EIA's energy source MWH, gas NG. Planned plants are not built plants; some never are.
 # generator_pipeline_by_grid: Retrieved: 20261106T082013Z (UTC), computed from the tables and files held; no request was made.
 # generator_pipeline_by_grid: Source: eia:860m U.S. Energy Information Administration, EIA-860M Monthly Update to the Annual Electric Generator Report
