@@ -1,0 +1,42 @@
+# Chain 920, q1015: How many megawatts of American generators were retired in 2025, against each year held, and which fuel lost the most?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Careful: In part: EIA-860M's list of retired generators of August 2026, by the year each retired, nameplate megawatts; the list holds the generators EIA still lists, so early years are thin.
+# eia860m_retired_generators_all: Retrieved: 20261006T095425Z (UTC) by warehouse/connectors/eia860m_retired_all.py
+# eia860m_retired_generators_all: Source: eia:860m:retired EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Retired, Retired_PR (Inventory of Retired Generators as of August 2026; Inventory of Retired Generators as of August 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx
+# eia860m_retired_generators_all: File holds 7334 rows, one snapshot; the previous file held 7334 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1972-01-01T00:00:00Z,65.0,retired that year (MW),1972
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1975-01-01T00:00:00Z,42.0,retired that year (MW),1975
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1979-01-01T00:00:00Z,961.0,retired that year (MW),1979
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1985-01-01T00:00:00Z,272.0,retired that year (MW),1985
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1987-01-01T00:00:00Z,50.3,retired that year (MW),1987
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1990-01-01T00:00:00Z,963.0,retired that year (MW),1990
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1992-01-01T00:00:00Z,641.0,retired that year (MW),1992
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1993-01-01T00:00:00Z,1216.0,retired that year (MW),1993
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1996-01-01T00:00:00Z,600.3,retired that year (MW),1996
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1997-01-01T00:00:00Z,995.0,retired that year (MW),1997
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1998-01-01T00:00:00Z,2857.5,retired that year (MW),1998
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2002-01-01T00:00:00Z,5527.3,retired that year (MW),2002
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2003-01-01T00:00:00Z,5446.3,retired that year (MW),2003
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2004-01-01T00:00:00Z,7915.0,retired that year (MW),2004
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2005-01-01T00:00:00Z,4474.1,retired that year (MW),2005
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2006-01-01T00:00:00Z,4080.1,retired that year (MW),2006
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2007-01-01T00:00:00Z,5169.8,retired that year (MW),2007
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2008-01-01T00:00:00Z,3004.2,retired that year (MW),2008
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2009-01-01T00:00:00Z,6379.0,retired that year (MW),2009
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2010-01-01T00:00:00Z,6120.6,retired that year (MW),2010
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2011-01-01T00:00:00Z,7899.1,retired that year (MW),2011
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2012-01-01T00:00:00Z,19182.9,retired that year (MW),2012
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2013-01-01T00:00:00Z,20044.8,retired that year (MW),2013
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2014-01-01T00:00:00Z,11641.7,retired that year (MW),2014
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2015-01-01T00:00:00Z,25714.2,retired that year (MW),2015
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2016-01-01T00:00:00Z,18911.6,retired that year (MW),2016
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2017-01-01T00:00:00Z,13956.0,retired that year (MW),2017
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2018-01-01T00:00:00Z,26180.7,retired that year (MW),2018
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2019-01-01T00:00:00Z,21550.3,retired that year (MW),2019
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2020-01-01T00:00:00Z,19147.8,retired that year (MW),2020
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2021-01-01T00:00:00Z,11103.7,retired that year (MW),2021
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2022-01-01T00:00:00Z,18956.6,retired that year (MW),2022
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2023-01-01T00:00:00Z,17342.5,retired that year (MW),2023
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2024-01-01T00:00:00Z,11481.5,retired that year (MW),2024
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2025-01-01T00:00:00Z,5710.2,retired that year (MW),2025

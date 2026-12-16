@@ -1,0 +1,49 @@
+# Chain 920, q1010: How heavy and how sour was the crude oil America's refineries ran from January to July 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Careful: In part: the simple mean of EIA's monthly weighted averages of the API gravity (higher is lighter) and sulfur content (percent) of crude oil input to US refineries, January to July of each year from 1985.
+# eia_crude_quality_monthly: Retrieved: 20261024T041020Z (UTC) by warehouse/connectors/eia_crude_quality.py; 0 requests of 10
+# eia_crude_quality_monthly: Source: eia:petroleum/pnp/crq U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil input qualities (API v2, route petroleum/pnp/crq), https://api.eia.gov/v2/petroleum/pnp/crq/
+# eia_crude_quality_monthly: File holds 15968 rows, one snapshot; the previous file held 15968 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1985-01-01T00:00:00Z,32.61142857142857,January to July (degrees API),1985
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1986-01-01T00:00:00Z,32.46714285714285,January to July (degrees API),1986
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1987-01-01T00:00:00Z,32.26857142857143,January to July (degrees API),1987
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1988-01-01T00:00:00Z,31.939999999999998,January to July (degrees API),1988
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1989-01-01T00:00:00Z,32.19285714285714,January to July (degrees API),1989
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1990-01-01T00:00:00Z,32.01428571428571,January to July (degrees API),1990
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1991-01-01T00:00:00Z,31.77857142857143,January to July (degrees API),1991
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1992-01-01T00:00:00Z,31.424285714285713,January to July (degrees API),1992
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1993-01-01T00:00:00Z,31.312857142857144,January to July (degrees API),1993
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1994-01-01T00:00:00Z,31.357142857142858,January to July (degrees API),1994
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1995-01-01T00:00:00Z,31.301428571428573,January to July (degrees API),1995
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1996-01-01T00:00:00Z,31.277142857142856,January to July (degrees API),1996
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1997-01-01T00:00:00Z,31.222857142857144,January to July (degrees API),1997
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1998-01-01T00:00:00Z,30.79,January to July (degrees API),1998
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",1999-01-01T00:00:00Z,31.384285714285713,January to July (degrees API),1999
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2000-01-01T00:00:00Z,31.23857142857143,January to July (degrees API),2000
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2001-01-01T00:00:00Z,30.557142857142857,January to July (degrees API),2001
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2002-01-01T00:00:00Z,30.445714285714285,January to July (degrees API),2002
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2003-01-01T00:00:00Z,30.737142857142857,January to July (degrees API),2003
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2004-01-01T00:00:00Z,30.294285714285714,January to July (degrees API),2004
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2005-01-01T00:00:00Z,30.12857142857143,January to July (degrees API),2005
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2006-01-01T00:00:00Z,30.47,January to July (degrees API),2006
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2007-01-01T00:00:00Z,30.59142857142857,January to July (degrees API),2007
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2008-01-01T00:00:00Z,30.29,January to July (degrees API),2008
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2009-01-01T00:00:00Z,30.16857142857143,January to July (degrees API),2009
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2010-01-01T00:00:00Z,30.478571428571428,January to July (degrees API),2010
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2011-01-01T00:00:00Z,30.479999999999997,January to July (degrees API),2011
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2012-01-01T00:00:00Z,30.75,January to July (degrees API),2012
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2013-01-01T00:00:00Z,30.505714285714284,January to July (degrees API),2013
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2014-01-01T00:00:00Z,31.58857142857143,January to July (degrees API),2014
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2015-01-01T00:00:00Z,31.59142857142857,January to July (degrees API),2015
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2016-01-01T00:00:00Z,31.36285714285714,January to July (degrees API),2016
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2017-01-01T00:00:00Z,31.767142857142858,January to July (degrees API),2017
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2018-01-01T00:00:00Z,32.174285714285716,January to July (degrees API),2018
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2019-01-01T00:00:00Z,32.85,January to July (degrees API),2019
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2020-01-01T00:00:00Z,32.82,January to July (degrees API),2020
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2021-01-01T00:00:00Z,33.308571428571426,January to July (degrees API),2021
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2022-01-01T00:00:00Z,33.04857142857143,January to July (degrees API),2022
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2023-01-01T00:00:00Z,33.18,January to July (degrees API),2023
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2024-01-01T00:00:00Z,33.16857142857143,January to July (degrees API),2024
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2025-01-01T00:00:00Z,33.72714285714286,January to July (degrees API),2025
+eia_crude_quality_monthly,eia_crude_quality:MCRAPUS2,"api_gravity, mean",2026-01-01T00:00:00Z,33.392857142857146,January to July (degrees API),2026

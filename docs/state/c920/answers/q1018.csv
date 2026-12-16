@@ -1,0 +1,19 @@
+# Chain 920, q1018: How much natural gas did the European Union use from January 2026 to the newest month its total holds, against the same months of each year held?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Careful: Eurostat's inland consumption of natural gas observed for the EU27 (MWh), January to August, the newest month the EU total holds, of each year from 2015; billion cubic metres at 10.55 MWh each.
+# eurostat_gas_balance_monthly: Retrieved: 20261024T074642Z (UTC) by warehouse/connectors/eurostat_gas_balance.py; the file retrieved 2026-10-24T07:26:34Z
+# eurostat_gas_balance_monthly: Source: eurostat:nrg_cb_gasm Eurostat, Supply, transformation and consumption of gas, monthly data (nrg_cb_gasm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_gasm/default/table
+# eurostat_gas_balance_monthly: File holds 53214 rows, 2015-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 53214 rows: 0 new, 53214 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2015-01-01T00:00:00Z,2494306388.889,January to August (MWh),2015
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2016-01-01T00:00:00Z,2523297500.0,January to August (MWh),2016
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2017-01-01T00:00:00Z,2750413694.4440002,January to August (MWh),2017
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2018-01-01T00:00:00Z,2682199111.113,January to August (MWh),2018
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2019-01-01T00:00:00Z,2813524020.555,January to August (MWh),2019
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2020-01-01T00:00:00Z,2657944037.778,January to August (MWh),2020
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2021-01-01T00:00:00Z,2853814768.0559998,January to August (MWh),2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2022-01-01T00:00:00Z,2565060299.445,January to August (MWh),2022
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2023-01-01T00:00:00Z,2303889691.667,January to August (MWh),2023
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2024-01-01T00:00:00Z,2226980976.667,January to August (MWh),2024
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2025-01-01T00:00:00Z,2299141361.667,January to August (MWh),2025
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,"inland_consumption_observed, sum",2026-01-01T00:00:00Z,2300853869.4440002,January to August (MWh),2026

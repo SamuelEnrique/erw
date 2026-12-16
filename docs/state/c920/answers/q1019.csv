@@ -1,0 +1,15 @@
+# Chain 920, q1019: Which country of southeast Europe made the most more electricity from the sun from 1 January to 22 October 2026 than in the same span of 2025?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Careful: In part: Energy-Charts' daily public net generation from the sun (MWh) for the four countries the table holds, Bulgaria, Greece, Hungary and Romania, 1 January to 22 October, each compared over the calendar days it holds in both years.
+# energy_charts_southeast_europe_daily: Retrieved: 20261024T043206Z (UTC) by warehouse/connectors/energy_charts_southeast.py; the countries retrieved hu 2026-10-24T04:22:15Z, ro 2026-10-24T04:25:34Z, gr 2026-10-24T04:26:16Z, bg 2026-10-24T04:26:54Z
+# energy_charts_southeast_europe_daily: Source: energy_charts:public_power_southeast Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, https://energy-charts.info/charts/power/chart.htm?l=en
+# energy_charts_southeast_europe_daily: File holds 128530 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+energy_charts_southeast_europe_daily,energy_charts:bg:solar,"public_net_energy, sum",2025-01-01T00:00:00Z,5594607.900000003,"1 January to 22 October, days held in both years (MWh)",BG
+energy_charts_southeast_europe_daily,energy_charts:bg:solar,"public_net_energy, sum",2026-01-01T00:00:00Z,7160908.100000003,"1 January to 22 October, days held in both years (MWh)",BG
+energy_charts_southeast_europe_daily,energy_charts:gr:solar,"public_net_energy, sum",2025-01-01T00:00:00Z,10041368.0,"1 January to 22 October, days held in both years (MWh)",GR
+energy_charts_southeast_europe_daily,energy_charts:gr:solar,"public_net_energy, sum",2026-01-01T00:00:00Z,11488089.0,"1 January to 22 October, days held in both years (MWh)",GR
+energy_charts_southeast_europe_daily,energy_charts:hu:solar,"public_net_energy, sum",2025-01-01T00:00:00Z,6307550.425000001,"1 January to 22 October, days held in both years (MWh)",HU
+energy_charts_southeast_europe_daily,energy_charts:hu:solar,"public_net_energy, sum",2026-01-01T00:00:00Z,6926074.399999999,"1 January to 22 October, days held in both years (MWh)",HU
+energy_charts_southeast_europe_daily,energy_charts:ro:solar,"public_net_energy, sum",2025-01-01T00:00:00Z,2339394.0,"1 January to 22 October, days held in both years (MWh)",RO
+energy_charts_southeast_europe_daily,energy_charts:ro:solar,"public_net_energy, sum",2026-01-01T00:00:00Z,4028677.25,"1 January to 22 October, days held in both years (MWh)",RO

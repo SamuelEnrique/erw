@@ -1,0 +1,11 @@
+# Chain 920, q1007: Which offshore lease produced the most oil from January to June 2026, and what share of all federal offshore oil was that?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Careful: In part: BOEM's oil production by lease in the Gulf of America (OGOR-A, thousand barrels), January to June, the newest month held.
+# boem_ogor_lease_production_monthly: Retrieved: 20261022T024935Z (UTC) by warehouse/connectors/boem_ogor.py; 0 requests of 21
+# boem_ogor_lease_production_monthly: Source: boem:ogor_a Bureau of Ocean Energy Management, Oil and Gas Operations Reports Part A (OGOR-A), well production, https://www.data.boem.gov/Main/OGOR-A.aspx
+# boem_ogor_lease_production_monthly: File holds 1131562 rows, one snapshot; the previous file held 245710 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2025-01-01T00:00:00Z,332375.103,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem_lease:G14658,"oil_production, sum",2025-01-01T00:00:00Z,16135.015,January to June (thousand barrels),lease G14658
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2026-01-01T00:00:00Z,370920.316,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem_lease:G31938,"oil_production, sum",2026-01-01T00:00:00Z,13755.989,January to June (thousand barrels),lease G31938

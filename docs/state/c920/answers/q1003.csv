@@ -1,0 +1,61 @@
+# Chain 920, q1003: How much natural gas did the US send to Mexico by pipeline from January to July 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Careful: EIA's US natural gas pipeline exports to Mexico (million cubic feet), January to July of each year from 1973.
+# eia_gas_trade_country_monthly: Retrieved: 20261022T035426Z (UTC) by warehouse/connectors/eia_gas_trade.py; 0 requests of 20
+# eia_gas_trade_country_monthly: Source: eia:natural-gas/move/expc U.S. Energy Information Administration, Natural Gas Monthly, exports by country (API v2, route natural-gas/move/expc), https://www.eia.gov/naturalgas/monthly/
+# eia_gas_trade_country_monthly: Source: eia:natural-gas/move/impc U.S. Energy Information Administration, Natural Gas Monthly, imports by country (API v2, route natural-gas/move/impc), https://www.eia.gov/naturalgas/monthly/
+table,entity,variable,ts_utc,value,role,label
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1973-01-01T00:00:00Z,8586.0,January to July (MMcf),1973
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1974-01-01T00:00:00Z,7788.0,January to July (MMcf),1974
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1975-01-01T00:00:00Z,5804.0,January to July (MMcf),1975
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1976-01-01T00:00:00Z,4727.0,January to July (MMcf),1976
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1977-01-01T00:00:00Z,2420.0,January to July (MMcf),1977
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1978-01-01T00:00:00Z,2336.0,January to July (MMcf),1978
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1979-01-01T00:00:00Z,2550.0,January to July (MMcf),1979
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1980-01-01T00:00:00Z,2233.0,January to July (MMcf),1980
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1981-01-01T00:00:00Z,2428.0,January to July (MMcf),1981
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1982-01-01T00:00:00Z,1004.0,January to July (MMcf),1982
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1983-01-01T00:00:00Z,1081.0,January to July (MMcf),1983
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1984-01-01T00:00:00Z,946.0,January to July (MMcf),1984
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1985-01-01T00:00:00Z,1287.0,January to July (MMcf),1985
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1986-01-01T00:00:00Z,1052.0,January to July (MMcf),1986
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1987-01-01T00:00:00Z,1263.0,January to July (MMcf),1987
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1988-01-01T00:00:00Z,1443.0,January to July (MMcf),1988
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1989-01-01T00:00:00Z,13786.0,January to July (MMcf),1989
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1990-01-01T00:00:00Z,11404.0,January to July (MMcf),1990
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1991-01-01T00:00:00Z,25698.0,January to July (MMcf),1991
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1992-01-01T00:00:00Z,50533.0,January to July (MMcf),1992
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1993-01-01T00:00:00Z,28997.0,January to July (MMcf),1993
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1994-01-01T00:00:00Z,11158.0,January to July (MMcf),1994
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1995-01-01T00:00:00Z,45048.0,January to July (MMcf),1995
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1996-01-01T00:00:00Z,16838.0,January to July (MMcf),1996
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1997-01-01T00:00:00Z,16316.0,January to July (MMcf),1997
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1998-01-01T00:00:00Z,29839.0,January to July (MMcf),1998
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",1999-01-01T00:00:00Z,37300.0,January to July (MMcf),1999
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2000-01-01T00:00:00Z,57403.0,January to July (MMcf),2000
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2001-01-01T00:00:00Z,64751.0,January to July (MMcf),2001
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2002-01-01T00:00:00Z,135984.0,January to July (MMcf),2002
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2003-01-01T00:00:00Z,180411.0,January to July (MMcf),2003
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2004-01-01T00:00:00Z,217173.0,January to July (MMcf),2004
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2005-01-01T00:00:00Z,199696.0,January to July (MMcf),2005
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2006-01-01T00:00:00Z,198330.0,January to July (MMcf),2006
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2007-01-01T00:00:00Z,153396.0,January to July (MMcf),2007
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2008-01-01T00:00:00Z,222129.0,January to July (MMcf),2008
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2009-01-01T00:00:00Z,187276.0,January to July (MMcf),2009
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2010-01-01T00:00:00Z,183478.0,January to July (MMcf),2010
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2011-01-01T00:00:00Z,293398.0,January to July (MMcf),2011
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2012-01-01T00:00:00Z,340323.0,January to July (MMcf),2012
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2013-01-01T00:00:00Z,395670.0,January to July (MMcf),2013
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2014-01-01T00:00:00Z,415648.0,January to July (MMcf),2014
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2015-01-01T00:00:00Z,563273.0,January to July (MMcf),2015
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2016-01-01T00:00:00Z,758960.0,January to July (MMcf),2016
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2017-01-01T00:00:00Z,867883.0,January to July (MMcf),2017
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2018-01-01T00:00:00Z,951011.0,January to July (MMcf),2018
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2019-01-01T00:00:00Z,1053116.0,January to July (MMcf),2019
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2020-01-01T00:00:00Z,1106361.0,January to July (MMcf),2020
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2021-01-01T00:00:00Z,1265124.0,January to July (MMcf),2021
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2022-01-01T00:00:00Z,1235481.0,January to July (MMcf),2022
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2023-01-01T00:00:00Z,1272030.0,January to July (MMcf),2023
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2024-01-01T00:00:00Z,1362469.0,January to July (MMcf),2024
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2025-01-01T00:00:00Z,1411025.0,January to July (MMcf),2025
+eia_gas_trade_country_monthly,eia_gas_trade:N9132MX2,"volume, sum",2026-01-01T00:00:00Z,1435678.0,January to July (MMcf),2026

@@ -1,0 +1,73 @@
+# Chain 920, q1001: Which state held the most more natural gas in underground storage at the end of July 2026 than at the end of July 2025?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Careful: EIA's working gas in underground storage by state (million cubic feet), at the end of July 2026 against the end of July 2025; the states holding both months.
+# eia_gas_storage_state_monthly: Retrieved: 20261021T211351Z (UTC) by warehouse/connectors/eia_gas_storage_state.py; 0 requests of 30
+# eia_gas_storage_state_monthly: Source: eia:natural-gas/stor/sum U.S. Energy Information Administration, Natural Gas Monthly, underground storage by state (API v2, route natural-gas/stor/sum), https://www.eia.gov/naturalgas/monthly/
+# eia_gas_storage_state_monthly: File holds 55015 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SAK,working_gas,2025-07-01T00:00:00Z,30864.0,end of July (MMcf),Alaska
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SAK,working_gas,2026-07-01T00:00:00Z,35030.0,end of July (MMcf),Alaska
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SAL,working_gas,2025-07-01T00:00:00Z,17273.0,end of July (MMcf),Alabama
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SAL,working_gas,2026-07-01T00:00:00Z,16796.0,end of July (MMcf),Alabama
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SAR,working_gas,2025-07-01T00:00:00Z,3898.0,end of July (MMcf),Arkansas
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SAR,working_gas,2026-07-01T00:00:00Z,4305.0,end of July (MMcf),Arkansas
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SCA,working_gas,2025-07-01T00:00:00Z,264578.0,end of July (MMcf),California
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SCA,working_gas,2026-07-01T00:00:00Z,263753.0,end of July (MMcf),California
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SCO,working_gas,2025-07-01T00:00:00Z,51250.0,end of July (MMcf),Colorado
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SCO,working_gas,2026-07-01T00:00:00Z,37032.0,end of July (MMcf),Colorado
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SIA,working_gas,2025-07-01T00:00:00Z,33318.0,end of July (MMcf),Iowa
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SIA,working_gas,2026-07-01T00:00:00Z,38748.0,end of July (MMcf),Iowa
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SIL,working_gas,2025-07-01T00:00:00Z,142728.0,end of July (MMcf),Illinois
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SIL,working_gas,2026-07-01T00:00:00Z,157356.0,end of July (MMcf),Illinois
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SIN,working_gas,2025-07-01T00:00:00Z,16693.0,end of July (MMcf),Indiana
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SIN,working_gas,2026-07-01T00:00:00Z,16598.0,end of July (MMcf),Indiana
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SKS,working_gas,2025-07-01T00:00:00Z,86855.0,end of July (MMcf),Kansas
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SKS,working_gas,2026-07-01T00:00:00Z,81983.0,end of July (MMcf),Kansas
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SKY,working_gas,2025-07-01T00:00:00Z,80976.0,end of July (MMcf),Kentucky
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SKY,working_gas,2026-07-01T00:00:00Z,87043.0,end of July (MMcf),Kentucky
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SLA,working_gas,2025-07-01T00:00:00Z,308253.0,end of July (MMcf),Louisiana
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SLA,working_gas,2026-07-01T00:00:00Z,320375.0,end of July (MMcf),Louisiana
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMD,working_gas,2025-07-01T00:00:00Z,12754.0,end of July (MMcf),Maryland
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMD,working_gas,2026-07-01T00:00:00Z,10609.0,end of July (MMcf),Maryland
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMI,working_gas,2025-07-01T00:00:00Z,488297.0,end of July (MMcf),Michigan
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMI,working_gas,2026-07-01T00:00:00Z,497115.0,end of July (MMcf),Michigan
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMN,working_gas,2025-07-01T00:00:00Z,879.0,end of July (MMcf),Minnesota
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMN,working_gas,2026-07-01T00:00:00Z,719.0,end of July (MMcf),Minnesota
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMO,working_gas,2025-07-01T00:00:00Z,2261.0,end of July (MMcf),Missouri
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMO,working_gas,2026-07-01T00:00:00Z,2177.0,end of July (MMcf),Missouri
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMS,working_gas,2025-07-01T00:00:00Z,107285.0,end of July (MMcf),Mississippi
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMS,working_gas,2026-07-01T00:00:00Z,85529.0,end of July (MMcf),Mississippi
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMT,working_gas,2025-07-01T00:00:00Z,26534.0,end of July (MMcf),Montana
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SMT,working_gas,2026-07-01T00:00:00Z,26866.0,end of July (MMcf),Montana
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SNE,working_gas,2025-07-01T00:00:00Z,10965.0,end of July (MMcf),Nebraska
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SNE,working_gas,2026-07-01T00:00:00Z,10108.0,end of July (MMcf),Nebraska
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SNM,working_gas,2025-07-01T00:00:00Z,37179.0,end of July (MMcf),New Mexico
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SNM,working_gas,2026-07-01T00:00:00Z,41191.0,end of July (MMcf),New Mexico
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SNY,working_gas,2025-07-01T00:00:00Z,74867.0,end of July (MMcf),New York
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SNY,working_gas,2026-07-01T00:00:00Z,73470.0,end of July (MMcf),New York
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SOH,working_gas,2025-07-01T00:00:00Z,129945.0,end of July (MMcf),Ohio
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SOH,working_gas,2026-07-01T00:00:00Z,133426.0,end of July (MMcf),Ohio
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SOK,working_gas,2025-07-01T00:00:00Z,155483.0,end of July (MMcf),Oklahoma
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SOK,working_gas,2026-07-01T00:00:00Z,148100.0,end of July (MMcf),Oklahoma
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SOR,working_gas,2025-07-01T00:00:00Z,19183.0,end of July (MMcf),Oregon
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SOR,working_gas,2026-07-01T00:00:00Z,19952.0,end of July (MMcf),Oregon
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SPA,working_gas,2025-07-01T00:00:00Z,267889.0,end of July (MMcf),Pennsylvania
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SPA,working_gas,2026-07-01T00:00:00Z,287904.0,end of July (MMcf),Pennsylvania
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:STN,working_gas,2025-07-01T00:00:00Z,1578.0,end of July (MMcf),Tennessee
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:STN,working_gas,2026-07-01T00:00:00Z,1589.0,end of July (MMcf),Tennessee
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:STX,working_gas,2025-07-01T00:00:00Z,458453.0,end of July (MMcf),Texas
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:STX,working_gas,2026-07-01T00:00:00Z,420105.0,end of July (MMcf),Texas
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SUT,working_gas,2025-07-01T00:00:00Z,47748.0,end of July (MMcf),Utah
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SUT,working_gas,2026-07-01T00:00:00Z,54242.0,end of July (MMcf),Utah
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SVA,working_gas,2025-07-01T00:00:00Z,4492.0,end of July (MMcf),Virginia
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SVA,working_gas,2026-07-01T00:00:00Z,3709.0,end of July (MMcf),Virginia
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SWA,working_gas,2025-07-01T00:00:00Z,21424.0,end of July (MMcf),Washington
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SWA,working_gas,2026-07-01T00:00:00Z,20940.0,end of July (MMcf),Washington
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SWV,working_gas,2025-07-01T00:00:00Z,163889.0,end of July (MMcf),West Virginia
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SWV,working_gas,2026-07-01T00:00:00Z,171823.0,end of July (MMcf),West Virginia
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SWY,working_gas,2025-07-01T00:00:00Z,75982.0,end of July (MMcf),Wyoming
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:SWY,working_gas,2026-07-01T00:00:00Z,68552.0,end of July (MMcf),Wyoming
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:NUS,working_gas,2025-07-01T00:00:00Z,3143773.0,end of July (MMcf),U.S. Total
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:NUS,working_gas,2026-07-01T00:00:00Z,3137146.0,end of July (MMcf),U.S. Total
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:R48,working_gas,2025-07-01T00:00:00Z,3112909.0,end of July (MMcf),Lower 48 States Total
+eia_gas_storage_state_monthly,eia_gas_storage:SAO:R48,working_gas,2026-07-01T00:00:00Z,3102116.0,end of July (MMcf),Lower 48 States Total

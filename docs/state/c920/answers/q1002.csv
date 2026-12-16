@@ -1,0 +1,81 @@
+# Chain 920, q1002: In which state did the price homes pay for natural gas rise the most from January to July 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Careful: In part: EIA's price of natural gas delivered to homes (dollars per thousand cubic feet), the simple mean of January to July (no volumes are held to weight it), the states holding all fourteen months.
+# eia_gas_prices_state_monthly: Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30
+# eia_gas_prices_state_monthly: Source: eia:natural-gas/pri/sum U.S. Energy Information Administration, Natural Gas Monthly, prices by state (API v2, route natural-gas/pri/sum), https://www.eia.gov/naturalgas/monthly/
+# eia_gas_prices_state_monthly: File holds 72550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US,"price_residential, mean",2025-01-01T00:00:00Z,17.73,January to July (USD per Mcf),US
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US,"price_residential, mean",2026-01-01T00:00:00Z,19.054285714285715,January to July (USD per Mcf),US
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-AK,"price_residential, mean",2025-01-01T00:00:00Z,13.29857142857143,January to July (USD per Mcf),US-AK
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-AK,"price_residential, mean",2026-01-01T00:00:00Z,14.552857142857144,January to July (USD per Mcf),US-AK
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-AL,"price_residential, mean",2025-01-01T00:00:00Z,19.482857142857142,January to July (USD per Mcf),US-AL
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-AL,"price_residential, mean",2026-01-01T00:00:00Z,20.365714285714287,January to July (USD per Mcf),US-AL
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-AR,"price_residential, mean",2025-01-01T00:00:00Z,23.045714285714286,January to July (USD per Mcf),US-AR
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-AR,"price_residential, mean",2026-01-01T00:00:00Z,25.39428571428571,January to July (USD per Mcf),US-AR
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-AZ,"price_residential, mean",2025-01-01T00:00:00Z,19.47,January to July (USD per Mcf),US-AZ
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-AZ,"price_residential, mean",2026-01-01T00:00:00Z,21.29,January to July (USD per Mcf),US-AZ
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-CO,"price_residential, mean",2025-01-01T00:00:00Z,12.602857142857143,January to July (USD per Mcf),US-CO
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-CO,"price_residential, mean",2026-01-01T00:00:00Z,12.679999999999998,January to July (USD per Mcf),US-CO
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-DC,"price_residential, mean",2025-01-01T00:00:00Z,19.23857142857143,January to July (USD per Mcf),US-DC
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-DC,"price_residential, mean",2026-01-01T00:00:00Z,21.59714285714286,January to July (USD per Mcf),US-DC
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-DE,"price_residential, mean",2025-01-01T00:00:00Z,19.057142857142857,January to July (USD per Mcf),US-DE
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-DE,"price_residential, mean",2026-01-01T00:00:00Z,22.08857142857143,January to July (USD per Mcf),US-DE
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-GA,"price_residential, mean",2025-01-01T00:00:00Z,24.575714285714287,January to July (USD per Mcf),US-GA
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-GA,"price_residential, mean",2026-01-01T00:00:00Z,26.97714285714286,January to July (USD per Mcf),US-GA
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-IA,"price_residential, mean",2025-01-01T00:00:00Z,14.98,January to July (USD per Mcf),US-IA
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-IA,"price_residential, mean",2026-01-01T00:00:00Z,15.75,January to July (USD per Mcf),US-IA
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-ID,"price_residential, mean",2025-01-01T00:00:00Z,9.301428571428572,January to July (USD per Mcf),US-ID
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-ID,"price_residential, mean",2026-01-01T00:00:00Z,9.430000000000001,January to July (USD per Mcf),US-ID
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-IL,"price_residential, mean",2025-01-01T00:00:00Z,14.51142857142857,January to July (USD per Mcf),US-IL
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-IL,"price_residential, mean",2026-01-01T00:00:00Z,14.797142857142857,January to July (USD per Mcf),US-IL
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-IN,"price_residential, mean",2025-01-01T00:00:00Z,15.302857142857144,January to July (USD per Mcf),US-IN
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-IN,"price_residential, mean",2026-01-01T00:00:00Z,15.782857142857143,January to July (USD per Mcf),US-IN
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-KY,"price_residential, mean",2025-01-01T00:00:00Z,20.60571428571429,January to July (USD per Mcf),US-KY
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-KY,"price_residential, mean",2026-01-01T00:00:00Z,24.681428571428572,January to July (USD per Mcf),US-KY
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MA,"price_residential, mean",2025-01-01T00:00:00Z,25.677142857142858,January to July (USD per Mcf),US-MA
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MA,"price_residential, mean",2026-01-01T00:00:00Z,28.79714285714286,January to July (USD per Mcf),US-MA
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MI,"price_residential, mean",2025-01-01T00:00:00Z,12.734285714285715,January to July (USD per Mcf),US-MI
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MI,"price_residential, mean",2026-01-01T00:00:00Z,14.092857142857143,January to July (USD per Mcf),US-MI
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MN,"price_residential, mean",2025-01-01T00:00:00Z,12.717142857142857,January to July (USD per Mcf),US-MN
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MN,"price_residential, mean",2026-01-01T00:00:00Z,13.04857142857143,January to July (USD per Mcf),US-MN
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MO,"price_residential, mean",2025-01-01T00:00:00Z,18.274285714285714,January to July (USD per Mcf),US-MO
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MO,"price_residential, mean",2026-01-01T00:00:00Z,21.240000000000002,January to July (USD per Mcf),US-MO
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MS,"price_residential, mean",2025-01-01T00:00:00Z,20.965714285714284,January to July (USD per Mcf),US-MS
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MS,"price_residential, mean",2026-01-01T00:00:00Z,22.657142857142855,January to July (USD per Mcf),US-MS
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MT,"price_residential, mean",2025-01-01T00:00:00Z,9.607142857142858,January to July (USD per Mcf),US-MT
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-MT,"price_residential, mean",2026-01-01T00:00:00Z,9.377142857142857,January to July (USD per Mcf),US-MT
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-ND,"price_residential, mean",2025-01-01T00:00:00Z,12.155714285714286,January to July (USD per Mcf),US-ND
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-ND,"price_residential, mean",2026-01-01T00:00:00Z,13.182857142857143,January to July (USD per Mcf),US-ND
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-NE,"price_residential, mean",2025-01-01T00:00:00Z,13.459999999999999,January to July (USD per Mcf),US-NE
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-NE,"price_residential, mean",2026-01-01T00:00:00Z,14.8,January to July (USD per Mcf),US-NE
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-NJ,"price_residential, mean",2025-01-01T00:00:00Z,14.774285714285714,January to July (USD per Mcf),US-NJ
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-NJ,"price_residential, mean",2026-01-01T00:00:00Z,15.610000000000001,January to July (USD per Mcf),US-NJ
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-NV,"price_residential, mean",2025-01-01T00:00:00Z,14.33,January to July (USD per Mcf),US-NV
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-NV,"price_residential, mean",2026-01-01T00:00:00Z,11.698571428571428,January to July (USD per Mcf),US-NV
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-NY,"price_residential, mean",2025-01-01T00:00:00Z,19.90142857142857,January to July (USD per Mcf),US-NY
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-NY,"price_residential, mean",2026-01-01T00:00:00Z,21.87,January to July (USD per Mcf),US-NY
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-OK,"price_residential, mean",2025-01-01T00:00:00Z,19.240000000000002,January to July (USD per Mcf),US-OK
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-OK,"price_residential, mean",2026-01-01T00:00:00Z,22.42285714285714,January to July (USD per Mcf),US-OK
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-OR,"price_residential, mean",2025-01-01T00:00:00Z,17.984285714285715,January to July (USD per Mcf),US-OR
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-OR,"price_residential, mean",2026-01-01T00:00:00Z,18.842857142857145,January to July (USD per Mcf),US-OR
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-PA,"price_residential, mean",2025-01-01T00:00:00Z,18.201428571428572,January to July (USD per Mcf),US-PA
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-PA,"price_residential, mean",2026-01-01T00:00:00Z,19.640000000000004,January to July (USD per Mcf),US-PA
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-RI,"price_residential, mean",2025-01-01T00:00:00Z,19.037142857142857,January to July (USD per Mcf),US-RI
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-RI,"price_residential, mean",2026-01-01T00:00:00Z,17.812857142857144,January to July (USD per Mcf),US-RI
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-SD,"price_residential, mean",2025-01-01T00:00:00Z,12.077142857142857,January to July (USD per Mcf),US-SD
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-SD,"price_residential, mean",2026-01-01T00:00:00Z,12.397142857142857,January to July (USD per Mcf),US-SD
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-TN,"price_residential, mean",2025-01-01T00:00:00Z,14.484285714285715,January to July (USD per Mcf),US-TN
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-TN,"price_residential, mean",2026-01-01T00:00:00Z,15.98,January to July (USD per Mcf),US-TN
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-TX,"price_residential, mean",2025-01-01T00:00:00Z,22.17142857142857,January to July (USD per Mcf),US-TX
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-TX,"price_residential, mean",2026-01-01T00:00:00Z,26.199999999999996,January to July (USD per Mcf),US-TX
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-UT,"price_residential, mean",2025-01-01T00:00:00Z,10.284285714285716,January to July (USD per Mcf),US-UT
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-UT,"price_residential, mean",2026-01-01T00:00:00Z,11.315714285714284,January to July (USD per Mcf),US-UT
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-VA,"price_residential, mean",2025-01-01T00:00:00Z,20.925714285714285,January to July (USD per Mcf),US-VA
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-VA,"price_residential, mean",2026-01-01T00:00:00Z,22.114285714285717,January to July (USD per Mcf),US-VA
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-VT,"price_residential, mean",2025-01-01T00:00:00Z,19.915714285714284,January to July (USD per Mcf),US-VT
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-VT,"price_residential, mean",2026-01-01T00:00:00Z,20.784285714285716,January to July (USD per Mcf),US-VT
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-WI,"price_residential, mean",2025-01-01T00:00:00Z,11.98857142857143,January to July (USD per Mcf),US-WI
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-WI,"price_residential, mean",2026-01-01T00:00:00Z,13.754285714285714,January to July (USD per Mcf),US-WI
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-WY,"price_residential, mean",2025-01-01T00:00:00Z,13.587142857142856,January to July (USD per Mcf),US-WY
+eia_gas_prices_state_monthly,eia_gas_price:PRS:US-WY,"price_residential, mean",2026-01-01T00:00:00Z,14.788571428571428,January to July (USD per Mcf),US-WY

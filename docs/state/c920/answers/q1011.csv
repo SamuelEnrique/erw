@@ -1,0 +1,19 @@
+# Chain 920, q1011: Which region's refineries took in the most more crude oil from January to July 2026 than in the same months of 2025?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Careful: EIA's refinery and blender net input of crude oil by PAD district (thousand barrels a day), January to July, weighted by each month's days.
+# eia_refinery_inputs_monthly: Retrieved: 20261022T061425Z (UTC) by warehouse/connectors/eia_refinery_inputs.py; 0 requests of 37
+# eia_refinery_inputs_monthly: Source: eia:petroleum/pnp/inpt U.S. Energy Information Administration, Petroleum Supply Monthly, refinery and blender net input (API v2, route petroleum/pnp/inpt), https://www.eia.gov/dnav/pet/pet_pnp_inpt_dc_nus_mbbl_m.htm
+# eia_refinery_inputs_monthly: File holds 216010 rows, one snapshot; the previous file held 122400 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIP12,"net_input_per_day, mean",2025-01-01T00:00:00Z,702.2075471698113,January to July (thousand barrels a day),East Coast
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIP12,"net_input_per_day, mean",2026-01-01T00:00:00Z,788.811320754717,January to July (thousand barrels a day),East Coast
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIP22,"net_input_per_day, mean",2025-01-01T00:00:00Z,3938.2028301886794,January to July (thousand barrels a day),Midwest
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIP22,"net_input_per_day, mean",2026-01-01T00:00:00Z,3980.495283018868,January to July (thousand barrels a day),Midwest
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIP32,"net_input_per_day, mean",2025-01-01T00:00:00Z,8970.47641509434,January to July (thousand barrels a day),Gulf Coast
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIP32,"net_input_per_day, mean",2026-01-01T00:00:00Z,9276.849056603774,January to July (thousand barrels a day),Gulf Coast
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIP42,"net_input_per_day, mean",2025-01-01T00:00:00Z,595.9905660377359,January to July (thousand barrels a day),Rocky Mountains
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIP42,"net_input_per_day, mean",2026-01-01T00:00:00Z,598.3396226415094,January to July (thousand barrels a day),Rocky Mountains
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIP52,"net_input_per_day, mean",2025-01-01T00:00:00Z,2064.9575471698113,January to July (thousand barrels a day),West Coast
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIP52,"net_input_per_day, mean",2026-01-01T00:00:00Z,1935.5235849056603,January to July (thousand barrels a day),West Coast
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIUS2,"net_input_per_day, mean",2025-01-01T00:00:00Z,16271.117924528302,January to July (thousand barrels a day),US
+eia_refinery_inputs_monthly,eia_refinery_inputs:MCRRIUS2,"net_input_per_day, mean",2026-01-01T00:00:00Z,16580.009433962263,January to July (thousand barrels a day),US

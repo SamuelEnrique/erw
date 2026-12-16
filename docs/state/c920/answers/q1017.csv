@@ -1,0 +1,19 @@
+# Chain 920, q1017: How much electricity did New Zealand use from January to September 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Careful: The Electricity Authority's demand (MWh), New Zealand and each island, January to September of each year from 2015.
+# emi_nz_generation_demand_monthly: Retrieved: 20261024T035846Z (UTC) by warehouse/connectors/emi_nz.py; the four files retrieved from 2026-10-24T03:54:31Z to 2026-10-24T03:55:42Z
+# emi_nz_generation_demand_monthly: Source: emi:generation_demand_trends Electricity Authority (New Zealand), Electricity Market Information, reports Generation trends (W_GG_C) and Demand trends (W_GD_C), https://www.emi.ea.govt.nz/Wholesale/Reports
+# emi_nz_generation_demand_monthly: File holds 846 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2015-01-01T00:00:00Z,31191587.0,January to September (MWh),2015
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2016-01-01T00:00:00Z,30901914.0,January to September (MWh),2016
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2017-01-01T00:00:00Z,31098445.0,January to September (MWh),2017
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2018-01-01T00:00:00Z,31265646.0,January to September (MWh),2018
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2019-01-01T00:00:00Z,31545310.0,January to September (MWh),2019
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2020-01-01T00:00:00Z,31035169.0,January to September (MWh),2020
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2021-01-01T00:00:00Z,31336418.0,January to September (MWh),2021
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2022-01-01T00:00:00Z,31194931.0,January to September (MWh),2022
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2023-01-01T00:00:00Z,31213486.0,January to September (MWh),2023
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2024-01-01T00:00:00Z,31748149.0,January to September (MWh),2024
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2025-01-01T00:00:00Z,31387661.0,January to September (MWh),2025
+emi_nz_generation_demand_monthly,emi:nz,"demand, sum",2026-01-01T00:00:00Z,31778152.0,January to September (MWh),2026

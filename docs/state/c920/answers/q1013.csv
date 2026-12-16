@@ -1,0 +1,26 @@
+# Chain 920, q1013: How much coal did America's power plants hold at the end of July 2026, against the end of July of each year held?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Careful: In part: EIA's stocks of coal (short tons) held by the electric power sector at the end of July of each year from 2008; all sectors beside.
+# eia_power_fuel_stocks_monthly: Retrieved: 20261023T100529Z (UTC) by warehouse/connectors/eia_power_fuel_stocks.py; 0 requests of 14
+# eia_power_fuel_stocks_monthly: Source: eia:electricity/electric-power-operational-data:stocks U.S. Energy Information Administration, Form EIA-923, electric power operational data (API v2), https://www.eia.gov/electricity/data/browser/
+# eia_power_fuel_stocks_monthly: File holds 48702 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2008-07-01T00:00:00Z,142572230.0,end of July (short tons),2008
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2009-07-01T00:00:00Z,193562749.0,end of July (short tons),2009
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2010-07-01T00:00:00Z,169504360.0,end of July (short tons),2010
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2011-07-01T00:00:00Z,147296233.0,end of July (short tons),2011
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2012-07-01T00:00:00Z,183958454.0,end of July (short tons),2012
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2013-07-01T00:00:00Z,160019272.0,end of July (short tons),2013
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2014-07-01T00:00:00Z,125869913.0,end of July (short tons),2014
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2015-07-01T00:00:00Z,157938077.0,end of July (short tons),2015
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2016-07-01T00:00:00Z,168118609.0,end of July (short tons),2016
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2017-07-01T00:00:00Z,145811483.0,end of July (short tons),2017
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2018-07-01T00:00:00Z,110348409.0,end of July (short tons),2018
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2019-07-01T00:00:00Z,110661384.0,end of July (short tons),2019
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2020-07-01T00:00:00Z,137148564.0,end of July (short tons),2020
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2021-07-01T00:00:00Z,94974288.0,end of July (short tons),2021
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2022-07-01T00:00:00Z,79171989.0,end of July (short tons),2022
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2023-07-01T00:00:00Z,122916276.0,end of July (short tons),2023
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2024-07-01T00:00:00Z,127377502.0,end of July (short tons),2024
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2025-07-01T00:00:00Z,108887201.0,end of July (short tons),2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2026-07-01T00:00:00Z,108804763.0,end of July (short tons),2026
