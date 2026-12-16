@@ -252,6 +252,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 15:24 Gate AB still in its suite (run 49825391976).
 - 15:34 **Landing AB landed:** merge `fb83cad99` (run 49825391976, checks passed 15:28), Vercel success 15:33:59; after snapshot c900-after-land32 against c900-before-land32: 29 pages, 0 differences (expected). C920-23 marked landed on `wip/c900-land33` (landing AC, cut from AB's merge). `erw-land3` removed again.
 - 16:07 No row waiting; the row watch re-armed. The data machine's run starts at 17:00 UTC.
+- 17:05 The data machine's run of 16 December began 17:00 UTC (lock held to 19:00, renewed as it goes). Drive C fell to 1.19 GB at 17:02 during its sync and chain 920's render (build lock `c920-film-connwait_bars_ig`, 17:04), back to 3.06 GB at 17:05. Yesterday's four push-guard failures, read from runs/data_machine_daily.out (for Samuel; they will likely refuse today's push too): test_predict's three place-count limits (`ba-sc` 11 > 7, `region-cal` 16 > 7, `region-tex` 15 > 7: more places added than the rule allows, so the predict step's place files grew past the tests' caps) and test_session13506_research_fv's card words (it pins SPP's sentence 'the median peak hour went from 15 to 16, the most common peak hour stayed at 17'; the card now computes 15 and 15, on today's prices). Both are data-pinned: not changed by any landing of this window; left for their owners (the predict step's and chain 910's) rather than loosened here.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
