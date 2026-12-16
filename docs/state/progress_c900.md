@@ -268,6 +268,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 19:33 **Landing AD pushed:** `task/c900-land-34` at `ba68f20ce`, from a fresh `erw-land3` cut from main (7.8 GB free with it): C920-25 (`f414876ee`, head `f0a3d533e`; Parts AN to AR, rounds Y38 to Y42, 16 specs; 410 files, no media, no code), AC's mark from `wip/c900-land34`, and these notes. `held_public` nothing new; tree-walking, readers and singles: 1,134 passed, 58 skipped; scv_freeze 0; freeze 0; 0 em dashes. Before snapshot c900-before-land34 (29 pages, 0 failed). `erw-mark` removed.
 - 20:03 Gate AD still in its suite (run 49885648223). The data machine's run goes on.
 - 20:17 **Landing AD landed:** merge `4a0335aae` (run 49885648223, checks passed 20:13), Vercel success 20:17:09; after snapshot c900-after-land34 against c900-before-land34: 29 pages, 0 differences (expected). C920-25 marked landed on `wip/c900-land35` (landing AE's base). `erw-land3` removed; drive C 10.5 GB free.
+- 20:40 No row waiting; the data machine's run goes on (lock held); drive C about 10 GB free.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
