@@ -64,21 +64,34 @@ def main():
     put("q543", "ng_change_pct", 100 * (c[("NG", "2025-12")] / c[("NG", "2024-12")] - 1))
     put("q543", "ng_newest_month", float(max(m for f_, m in c if f_ == "NG").replace("-", "")))
 
-    # q544: coal set to close by 2030 on EPA's NEEDS list (2025 reference case): coal steam units on the retired_by_2028 sheet, and
-    # active coal steam units whose retirement year is 2030 or before, MW; against all coal steam MW on those two sheets
-    ret = 0.0; act_ret = 0.0; act_all = 0.0; r28 = 0.0; u = 0
+    # q544: coal set to close by 2030 on EPA's NEEDS list (2025 reference case), corrected after round Y28 (16 December, 10:20 UTC): coal steam
+    # units planned to close from 2026 to 2030, on any of three sheets: dropped_capacity with EPA's reason "Retired/Planned Retirement by
+    # 06/2028" and a retirement year 2026 to 2028; retired_by_2028 with a year 2026 to 2028; active with a year 2026 to 2030. Against the
+    # coal steam MW still running into 2026: all active, and those two sheets' units with a year 2026 or later. The first answer counted
+    # only the retired_by_2028 sheet (2024 and 2025 included, units already closed) and the active sheet, and missed the dropped sheet.
+    DROP = "Dropped - Retired/Planned Retirement by 06/2028"
+    drop_p = 0.0; r28_p = 0.0; act_ret = 0.0; act_all = 0.0; r28_all = 0.0; drop_25 = 0.0
     for r in rows("epa_needs_units"):
         if r["x_plant_type"] != "Coal Steam" or r["capacity_mw"] == "":
             continue
-        mw = float(r["capacity_mw"])
+        mw = float(r["capacity_mw"]); y = int(float(r["x_retirement_year"])) if r["x_retirement_year"] else None
         if r["x_needs_sheet"] == "retired_by_2028":
-            r28 += mw; u += 1
+            r28_all += mw
+            if y is not None and 2026 <= y <= 2030:
+                r28_p += mw
         elif r["x_needs_sheet"] == "active":
             act_all += mw
-            if r["x_retirement_year"] and int(float(r["x_retirement_year"])) <= 2030:
+            if y is not None and 2026 <= y <= 2030:
                 act_ret += mw
-    put("q544", "coal_mw_retired_by_2028_sheet", r28); put("q544", "coal_mw_active", act_all); put("q544", "coal_mw_active_retiring_by_2030", act_ret)
-    put("q544", "coal_mw_closing_by_2030", r28 + act_ret); put("q544", "share_closing_pct", 100 * (r28 + act_ret) / (r28 + act_all))
+        elif r["x_needs_sheet"] == "dropped_capacity" and r["x_drop_reason"] == DROP and y is not None:
+            if 2026 <= y <= 2030:
+                drop_p += mw
+            elif y == 2025:
+                drop_25 += mw
+    put("q544", "coal_mw_retired_by_2028_sheet", r28_all); put("q544", "coal_mw_active", act_all); put("q544", "coal_mw_active_retiring_by_2030", act_ret)
+    put("q544", "coal_mw_retired_sheet_2026_2030", r28_p); put("q544", "coal_mw_dropped_planned_2026_2030", drop_p); put("q544", "coal_mw_dropped_planned_2025", drop_25)
+    put("q544", "coal_mw_closing_by_2030", drop_p + r28_p + act_ret); put("q544", "coal_mw_running_into_2026", act_all + r28_p + drop_p)
+    put("q544", "share_closing_pct", 100 * (drop_p + r28_p + act_ret) / (act_all + r28_p + drop_p))
 
     # q545: plants whose primary fuel category is oil (eGRID2023, data year 2023): count, nameplate MW, net generation; the state with
     # the most of each, against all plants
