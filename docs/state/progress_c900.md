@@ -271,6 +271,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 20:40 No row waiting; the data machine's run goes on (lock held); drive C about 10 GB free.
 - 21:10 No row waiting. The data machine at its sub-region steps (dm_subba, dm_stores_subba ok); drive C 10.3 GB free.
 - 21:16 **The drive C dips explained:** at about 21:14 drive C fell from 10.3 GB free to 73 MB and was back at 9.1 GB by 21:15, with no worktree and no render of anyone's, while `dm_predict` ran (from 20:14). `C:\pagefile.sys` is allocated 9.7 GB now (peak use 3.9 GB, 7.0 GB of RAM free): Windows grows the page file on drive C when the data machine's steps commit memory, and gives it back after. So the earlier dips (17:16, 18:04, 18:50, 19:20) were the same, and the two Errno 28 failures (15 December `dm_ercot_zone_prices`, today `dm_regions_tables`) came from page-file growth with too little room left. Rule from now: while the data machine holds the data lock, keep about 10 GB free; a landing worktree (2.5 GB) only with 12 GB free. For Samuel: a fixed page file (or one on another drive), or the old worktrees removed for good, would end these failures.
+- 21:40 No row waiting; dm_predict still running.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
