@@ -1,0 +1,43 @@
+# Chain 920, q587: Does Hong Kong use more electricity in summer or in winter?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: C&SD, Hong Kong Energy Statistics table 915-91201: consumption_total a month (never its parts summed), MWh, 2025 (the newest whole year): the mean of June to August against the mean of January, February and December; homes (consumption_domestic) the same way. Consumption is counted by billing; C&SD notes some March 2023 consumption billed in April, not in the year used.
+# censtatd_hk_electricity: Retrieved: 20261024T065035Z (UTC) by warehouse/connectors/censtatd_hk_electricity.py; the tables retrieved 915-91201 2026-10-24T06:44:05Z; 915-91203 2026-10-24T06:44:04Z
+# censtatd_hk_electricity: Source: censtatd:hong_kong_energy_statistics Census and Statistics Department, Hong Kong Energy Statistics, tables 915-91201 and 915-91203 (figures from CLP Power and HK Electric), listed on DATA.GOV.HK, https://data.gov.hk/en-data/dataset/hk-censtatd-tablechart-915-91201
+# censtatd_hk_electricity: File holds 3699 rows, 1979-01-01T00:00:00Z to 2026-08-01T00:00:00Z. This run wrote 3699 rows: 3699 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-01-01T00:00:00Z,3052642.0,tot_y,01
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-01-01T00:00:00Z,3052642.0,tot_w,01
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-02-01T00:00:00Z,2786532.0,tot_y,02
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-02-01T00:00:00Z,2786532.0,tot_w,02
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-03-01T00:00:00Z,3209692.0,tot_y,03
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-04-01T00:00:00Z,3343113.0,tot_y,04
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-05-01T00:00:00Z,4148344.0,tot_y,05
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-06-01T00:00:00Z,4478418.0,tot_y,06
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-06-01T00:00:00Z,4478418.0,tot_s,06
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-07-01T00:00:00Z,4843568.0,tot_y,07
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-07-01T00:00:00Z,4843568.0,tot_s,07
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-08-01T00:00:00Z,4665947.999999999,tot_y,08
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-08-01T00:00:00Z,4665947.999999999,tot_s,08
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-09-01T00:00:00Z,4543309.0,tot_y,09
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-10-01T00:00:00Z,4238677.0,tot_y,10
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-11-01T00:00:00Z,3227442.0,tot_y,11
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-12-01T00:00:00Z,3138241.0,tot_y,12
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2025-12-01T00:00:00Z,3138241.0,tot_w,12
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-01-01T00:00:00Z,751738.0,dom_y,01
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-01-01T00:00:00Z,751738.0,dom_w,01
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-02-01T00:00:00Z,655693.0,dom_y,02
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-02-01T00:00:00Z,655693.0,dom_w,02
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-03-01T00:00:00Z,767386.9999999999,dom_y,03
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-04-01T00:00:00Z,791270.0,dom_y,04
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-05-01T00:00:00Z,1084874.0,dom_y,05
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-06-01T00:00:00Z,1233735.0,dom_y,06
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-06-01T00:00:00Z,1233735.0,dom_s,06
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-07-01T00:00:00Z,1453544.0,dom_y,07
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-07-01T00:00:00Z,1453544.0,dom_s,07
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-08-01T00:00:00Z,1452246.0,dom_y,08
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-08-01T00:00:00Z,1452246.0,dom_s,08
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-09-01T00:00:00Z,1447059.0,dom_y,09
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-10-01T00:00:00Z,1229719.0,dom_y,10
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-11-01T00:00:00Z,760774.0,dom_y,11
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-12-01T00:00:00Z,725002.0,dom_y,12
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2025-12-01T00:00:00Z,725002.0,dom_w,12

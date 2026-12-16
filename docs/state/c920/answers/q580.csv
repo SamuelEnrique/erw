@@ -1,5 +1,5 @@
 # Chain 920, q580: How much power have data centres and other very large users asked the Texas grid for, against a year ago?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:56:14Z
 # Careful: Refused as asked: the table holds statements of figures from public documents and says not to sum them (they count requests, studies, letters, contracts and forecasts differently), and none states what was asked at two dates a year apart. Held: ERCOT's own statements in it, counted and not summed; the newest at the request stage.
 # large_load_public: Retrieved: 20261014T094252Z (UTC) by warehouse/derived/large_load_public.py; no request to anyone
 # large_load_public: Source: erw:large_load_public ERW derived table, docs/methods/large_load_public.md, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/large_load_public.md; each row's source_url is the regulator's, the SEC's or the publisher's own copy of the document

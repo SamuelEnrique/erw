@@ -1,0 +1,15 @@
+# Chain 920, q588: How much of the Faroe Islands' electricity comes from wind and water, against ten years ago?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: Statistics Faroe Islands, table UO03020, SEV's generation by source, MWh: wind and hydro against the line Total (never the sources summed for it), 2025 (the newest year) and 2015. Solar, tidal and biogas are small lines, not added to wind and water. SEV is the islands' utility; power made by others for their own use is not in the table.
+# hagstova_faroe_electricity_annual: Retrieved: 20261024T163010Z (UTC) by warehouse/connectors/hagstova_faroe_electricity.py; UO03020 2026-10-24T15:23:19Z; UO03030 2026-10-24T15:23:23Z
+# hagstova_faroe_electricity_annual: Source: hagstova:UO03 Statistics Faroe Islands (Hagstova Foroya), https://statbank.hagstova.fo/pxweb/en/H2/H2__UO__UO03/
+# hagstova_faroe_electricity_annual: File holds 421 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+hagstova_faroe_electricity_annual,hagstova:fo:total,generation,2025-01-01T00:00:00Z,506249.0,total_2025,total
+hagstova_faroe_electricity_annual,hagstova:fo:wind,generation,2025-01-01T00:00:00Z,147523.0,wind_2025,wind
+hagstova_faroe_electricity_annual,hagstova:fo:hydro,generation,2025-01-01T00:00:00Z,102421.0,hydro_2025,hydro
+hagstova_faroe_electricity_annual,hagstova:fo:thermal,generation,2025-01-01T00:00:00Z,250245.0,thermal_2025,thermal
+hagstova_faroe_electricity_annual,hagstova:fo:total,generation,2015-01-01T00:00:00Z,314409.0,total_2015,total
+hagstova_faroe_electricity_annual,hagstova:fo:wind,generation,2015-01-01T00:00:00Z,55789.0,wind_2015,wind
+hagstova_faroe_electricity_annual,hagstova:fo:hydro,generation,2015-01-01T00:00:00Z,133081.0,hydro_2015,hydro
+hagstova_faroe_electricity_annual,hagstova:fo:thermal,generation,2015-01-01T00:00:00Z,125539.0,thermal_2015,thermal

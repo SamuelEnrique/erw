@@ -320,6 +320,32 @@ def main():
             put("q577", f"{sv.lower()}_change_pct", 100 * (R2["q577"][f"{sv.lower()}_mean_2026"] / R2["q577"][f"{sv.lower()}_mean_2023"] - 1))
     put("q577", "newest_day", float(newest.replace("-", "")))
 
+    # Added 16 December, 10:52 UTC, for the posts of round Y29's three kept findings (each figure a post draws must be an answer's):
+    # q577: the responsive reserve and regulation up, the mean of 1 January to 30 October, each year 2018 to 2025 (2021 holds February's
+    # storm); q561: 1 January to 3 December of each year 2019 to 2025; q571: each state's active MW by kind (the state the ISO gives;
+    # four positions, 160 MW together, name none and are counted as "none").
+    for sv in ("RRS", "REGUP"):
+        for y in range(2018, 2026):
+            if y == 2023:
+                continue
+            v = [x for (s_, d), l in asv.items() if s_ == sv and d[:4] == str(y) and d[5:] <= md for x in l]
+            put("q577", f"{sv.lower()}_mean_{y}", sum(v) / len(v)); put("q577", f"{sv.lower()}_days_{y}", float(len(v)))
+    md61 = "{:.0f}".format(R2["q561"]["newest_day"])[4:6] + "-" + "{:.0f}".format(R2["q561"]["newest_day"])[6:8]
+    for y in range(2019, 2026):
+        if y == 2021:
+            continue
+        put("q561", f"total_mwh_span_{y}", sum(v for (f_, d), v in day.items() if d[:4] == str(y) and d[5:] <= md61))
+    st = collections.Counter()
+    for r in rows("spp_interconnection_queue"):
+        if r["status"] != "active":
+            continue
+        l_ = r["fuel_technology"].lower()
+        k = "battery" if l_.startswith("battery") else "hybrid" if l_.startswith("hybrid") else "solar" if l_.startswith("solar") else "wind" if l_.startswith("wind") else "thermal" if l_.startswith("thermal") else "other"
+        sx = r["state"] or "none"
+        st[(sx, k)] += float(r["capacity_mw"] or 0); st[(sx, "all")] += float(r["capacity_mw"] or 0)
+    for (sx, k), v in st.items():
+        put("q571", f"state_{k}_mw_{sx}", v)
+
     # q578: Canada's primary energy (StatCan 25-10-0029-01, the fuel "Primary energy", Canada): exports against production, 2024 (the
     # newest year) and 2014. Secondary energy (refined products, electricity) is another line and not added.
     eb = {}

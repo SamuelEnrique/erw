@@ -1,5 +1,5 @@
 # Chain 920, q565: Which part of the country's grid gives off the most carbon dioxide for each extra unit of power used?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:56:13Z
 # Careful: EPA AVERT v4.3, the CO2 avoided by a uniform cut in demand (co2_rate_avoided_uniform_ee: EPA's rate for a change spread evenly over every hour, kg a retail MWh, adjusted for line losses), each of AVERT's 14 regions, 2023 (the newest year); EPA's national weighted average kept apart. A marginal rate, from a 0.5% change in each region's demand: for quick estimates, not emissions accounting (EPA). It is not the average rate of all the region's power.
 # epa_avert_co2_rates_annual: Retrieved: 20261214T104638Z (UTC) by warehouse/connectors/epa_avert.py; the workbook retrieved 2026-12-10T19:16:52Z, last modified 2024-04-12T15:27:39Z
 # epa_avert_co2_rates_annual: Source: epa:avert_rates U.S. Environmental Protection Agency, AVERT v4.3 Avoided Emission Rates 2017-2023 (April 2024), https://www.epa.gov/avert/avoided-emission-rates-generated-avert

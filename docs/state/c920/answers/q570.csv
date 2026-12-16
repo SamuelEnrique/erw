@@ -1,5 +1,5 @@
 # Chain 920, q570: Does Peru produce more or less oil than ten years ago?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:56:13Z
 # Careful: Banco Central de Reserva del Peru (BCRPData, from INEI and MINEM), crude oil produced, thousand barrels a month; natural gas liquids are another series and not added. Whole years 2000 (the first held) to 2025; January to August 2026 against the same months of 2025.
 # bcrp_peru_hydrocarbons_monthly: Retrieved: 20261025T010114Z (UTC) by warehouse/connectors/bcrp_peru_hydrocarbons.py; the response retrieved 2026-10-25T00:59:38Z
 # bcrp_peru_hydrocarbons_monthly: Source: bcrp_pe:bcrpdata_produccion_hidrocarburos Banco Central de Reserva del Peru (BCRP), BCRPData, monthly series: Produccion minera e hidrocarburos (miles de unidades recuperables), Hidrocarburos (PN01882AM, PN01883AM, PN01884AM), sources: INEI and Ministerio de Energia y Minas (MINEM)

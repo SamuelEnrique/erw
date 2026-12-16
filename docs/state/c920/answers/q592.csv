@@ -1,0 +1,19 @@
+# Chain 920, q592: How much of Panama's electricity comes from water in the dry season, against the wet season?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: Refused as asked: the table holds Panama's total gross generation a month (Cuadro GE-10, 1980 to 2021) with no split by source, so water's share is not held. Held: the newest year's total.
+# sne_panama_generation_monthly: Retrieved: 20261024T114845Z (UTC) by warehouse/connectors/sne_panama.py; the workbook retrieved 2026-10-24T10:11:29Z
+# sne_panama_generation_monthly: Source: sne:estadisticas_electricidad Secretaria Nacional de Energia, Panama, Generacion Historica Electrica (Serie 1970-2021), sheet C-GE-10 GenBruTotMen,80-21, listed at https://www.energia.gob.pa/datos-y-estadisticas/
+# sne_panama_generation_monthly: File holds 504 rows, 1980-01-01T00:00:00Z to 2021-12-01T00:00:00Z. This run wrote 504 rows: 0 new, 504 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-01-01T00:00:00Z,1080118.794937,y2021,2021-01
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-02-01T00:00:00Z,1057247.465431,y2021,2021-02
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-03-01T00:00:00Z,1169100.0,y2021,2021-03
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-04-01T00:00:00Z,1113522.421654,y2021,2021-04
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-05-01T00:00:00Z,1184232.428447,y2021,2021-05
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-06-01T00:00:00Z,1171800.0,y2021,2021-06
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-07-01T00:00:00Z,1216464.7951,y2021,2021-07
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-08-01T00:00:00Z,1188378.695663,y2021,2021-08
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-09-01T00:00:00Z,1181329.455295,y2021,2021-09
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-10-01T00:00:00Z,1280676.718807,y2021,2021-10
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-11-01T00:00:00Z,1118028.281833,y2021,2021-11
+sne_panama_generation_monthly,sne:PA,generation_gross_total,2021-12-01T00:00:00Z,1125557.90373,y2021,2021-12

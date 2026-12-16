@@ -1,0 +1,25 @@
+# Chain 920, q584: Did the European Union use more or less oil this year than five years ago?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: Eurostat nrg_cb_oilm, the EU27's oil products (O4600), gross inland deliveries observed (GID_OBS), tonnes: the months 2026 holds (January to June) against the same months of 2021 and of 2019, the year before the pandemic. Crude oil's deliveries to users are zero by definition (crude goes to the refineries) and are not used. The first half of 2021 still had lockdowns in places.
+# eurostat_oil_monthly: Retrieved: 20261024T092323Z (UTC) by warehouse/connectors/eurostat_oil_monthly.py; the extract retrieved 2026-10-24T08:51:54Z; Eurostat's last update 23/10/26 23:00:00
+# eurostat_oil_monthly: Source: eurostat:nrg_cb_oilm Eurostat, Supply and transformation of oil and petroleum products - monthly data (nrg_cb_oilm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_oilm/default/table
+# eurostat_oil_monthly: File holds 457009 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 457009 rows: 0 new, 457009 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2026-01-01T00:00:00Z,35097579.0,p2026,2026-01
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2026-02-01T00:00:00Z,33685978.0,p2026,2026-02
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2026-03-01T00:00:00Z,37144707.0,p2026,2026-03
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2026-04-01T00:00:00Z,35721784.0,p2026,2026-04
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2026-05-01T00:00:00Z,36109734.0,p2026,2026-05
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2026-06-01T00:00:00Z,38207769.0,p2026,2026-06
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2021-01-01T00:00:00Z,32628698.0,p2021,2021-01
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2021-02-01T00:00:00Z,32121909.0,p2021,2021-02
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2021-03-01T00:00:00Z,37159431.0,p2021,2021-03
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2021-04-01T00:00:00Z,35274947.0,p2021,2021-04
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2021-05-01T00:00:00Z,36508240.0,p2021,2021-05
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2021-06-01T00:00:00Z,38674252.0,p2021,2021-06
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2019-01-01T00:00:00Z,41289446.0,p2019,2019-01
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2019-02-01T00:00:00Z,37797411.0,p2019,2019-02
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2019-03-01T00:00:00Z,40667087.0,p2019,2019-03
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2019-04-01T00:00:00Z,41132888.0,p2019,2019-04
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2019-05-01T00:00:00Z,40823371.0,p2019,2019-05
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4600,flow:GID_OBS,2019-06-01T00:00:00Z,40603014.0,p2019,2019-06

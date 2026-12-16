@@ -1,5 +1,5 @@
 # Chain 920, q579: Which country of the European Union leans most on a single supplier for its energy?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:56:14Z
 # Careful: Eurostat (nrg_ind_ioc), the import origin concentration index of all fuels together (TOTAL): 0 when imports come from many origins, 1 when from one; each of the 27 members, 2024 (the newest year) and 2021. A measure of how concentrated a member's imports are, not of how much it imports or which country supplies it.
 # eurostat_import_concentration_annual: Retrieved: 20261026T070046Z (UTC) by warehouse/connectors/eurostat_import_concentration.py; the file retrieved 2026-10-26T06:59:06Z
 # eurostat_import_concentration_annual: Source: eurostat:nrg_ind_ioc Eurostat, Energy import origin concentration index by fuel (nrg_ind_ioc), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ioc/default/table

@@ -1,0 +1,112 @@
+ok   rrs: responsive reserve mean 2018 as route 1: said 19.046827722772278, figure 19.046827722772278
+ok   rrs: regulation up mean 2018 as route 1: said 14.66703498349835, figure 14.66703498349835
+ok   rrs: responsive reserve mean 2019 as route 1: said 31.680881518151814, figure 31.680881518151814
+ok   rrs: regulation up mean 2019 as route 1: said 26.120781848184816, figure 26.120781848184816
+ok   rrs: responsive reserve mean 2020 as route 1: said 11.30475625, figure 11.30475625
+ok   rrs: regulation up mean 2020 as route 1: said 10.457431249999999, figure 10.457431249999999
+ok   rrs: responsive reserve mean 2021 as route 1: said 372.73057788778874, figure 372.73057788778874
+ok   rrs: regulation up mean 2021 as route 1: said 291.2852118811881, figure 291.2852118811881
+ok   rrs: responsive reserve mean 2022 as route 1: said 19.902051485148515, figure 19.902051485148515
+ok   rrs: regulation up mean 2022 as route 1: said 21.657004620462047, figure 21.657004620462047
+ok   rrs: responsive reserve mean 2023 as route 1: said 24.516337293729375, figure 24.516337293729375
+ok   rrs: regulation up mean 2023 as route 1: said 31.063529702970296, figure 31.063529702970296
+ok   rrs: responsive reserve mean 2024 as route 1: said 6.402617434210526, figure 6.402617434210526
+ok   rrs: regulation up mean 2024 as route 1: said 6.680958552631579, figure 6.680958552631579
+ok   rrs: responsive reserve mean 2025 as route 1: said 2.791816501650165, figure 2.791816501650165
+ok   rrs: regulation up mean 2025 as route 1: said 2.9668247524752474, figure 2.9668247524752474
+ok   rrs: responsive reserve mean 2026 as route 1: said 1.5736983498349835, figure 1.5736983498349835
+ok   rrs: regulation up mean 2026 as route 1: said 2.058222442244224, figure 2.058222442244224
+ok   rrs: the newest day is 30 October 2026: said 20261030.0, figure 20261030.0
+ok   rrs: $1.57 in 2026, $24.52 in 2023, $19.90 in 2022, $6.40 in 2024, $2.79 in 2025; 94% and 92% less; fell every year since 2023: said (1.57, 24.52, 19.9, 6.4, 2.79, 94, 92, True), figure (1.57, 24.52, 19.9, 6.4, 2.79, 94, 92, True)
+ok   rrs: 2026 the lowest of every year held from 2018; 2021 the storm's: said (2026, 2021), figure (2026, 2021)
+ok   rrs: regulation up fell 93% from 2023: said 93, figure 93
+ok   sppq: battery MW as route 1: said 30412.87, figure 30412.87
+ok   sppq: hybrid MW as route 1: said 19261.800000000003, figure 19261.8
+ok   sppq: solar MW as route 1: said 26516.305000000004, figure 26516.305
+ok   sppq: wind MW as route 1: said 22841.46, figure 22841.46
+ok   sppq: thermal MW as route 1: said 34940.474, figure 34940.474
+ok   sppq: all MW as route 1: said 133972.90899999999, figure 133972.909
+ok   sppq: AR battery as route 1: said 322.5, figure 322.5
+ok   sppq: AR hybrid as route 1: said 150.0, figure 150.0
+ok   sppq: AR solar as route 1: said 710.74, figure 710.74
+ok   sppq: AR thermal as route 1: said 102.2, figure 102.2
+ok   sppq: CO battery as route 1: said 1634.0, figure 1634.0
+ok   sppq: CO hybrid as route 1: said 3806.7000000000003, figure 3806.7
+ok   sppq: CO solar as route 1: said 2190.31, figure 2190.31
+ok   sppq: CO thermal as route 1: said 662.0, figure 662.0
+ok   sppq: CO wind as route 1: said 2727.5, figure 2727.5
+ok   sppq: IA thermal as route 1: said 4.0, figure 4.0
+ok   sppq: IA wind as route 1: said 252.0, figure 252.0
+ok   sppq: KS battery as route 1: said 6741.460000000002, figure 6741.46
+ok   sppq: KS hybrid as route 1: said 2780.0, figure 2780.0
+ok   sppq: KS solar as route 1: said 8015.9800000000005, figure 8015.98
+ok   sppq: KS thermal as route 1: said 4003.0840000000003, figure 4003.084
+ok   sppq: KS wind as route 1: said 4308.78, figure 4308.78
+ok   sppq: LA battery as route 1: said 271.5, figure 271.5
+ok   sppq: LA hybrid as route 1: said 205.0, figure 205.0
+ok   sppq: LA solar as route 1: said 438.5, figure 438.5
+ok   sppq: LA thermal as route 1: said 1350.0, figure 1350.0
+ok   sppq: MO battery as route 1: said 3886.7799999999997, figure 3886.78
+ok   sppq: MO hybrid as route 1: said 325.0, figure 325.0
+ok   sppq: MO solar as route 1: said 1235.0, figure 1235.0
+ok   sppq: MO thermal as route 1: said 2444.1, figure 2444.1
+ok   sppq: MT hybrid as route 1: said 74.5, figure 74.5
+ok   sppq: ND battery as route 1: said 1072.0, figure 1072.0
+ok   sppq: ND thermal as route 1: said 2990.0, figure 2990.0
+ok   sppq: ND wind as route 1: said 989.86, figure 989.86
+ok   sppq: NE battery as route 1: said 2295.0, figure 2295.0
+ok   sppq: NE hybrid as route 1: said 905.0, figure 905.0
+ok   sppq: NE solar as route 1: said 2577.7, figure 2577.7
+ok   sppq: NE thermal as route 1: said 6076.999999999999, figure 6077.0
+ok   sppq: NE wind as route 1: said 1564.0, figure 1564.0
+ok   sppq: NM battery as route 1: said 589.79, figure 589.79
+ok   sppq: NM hybrid as route 1: said 2851.0, figure 2851.0
+ok   sppq: NM solar as route 1: said 1105.99, figure 1105.99
+ok   sppq: NM thermal as route 1: said 1637.5, figure 1637.5
+ok   sppq: NM wind as route 1: said 770.0, figure 770.0
+ok   sppq: OK battery as route 1: said 9997.279999999999, figure 9997.28
+ok   sppq: OK hybrid as route 1: said 4294.6, figure 4294.6
+ok   sppq: OK solar as route 1: said 6686.0019999999995, figure 6686.002
+ok   sppq: OK thermal as route 1: said 11867.529999999999, figure 11867.53
+ok   sppq: OK wind as route 1: said 5713.889999999999, figure 5713.89
+ok   sppq: SD hybrid as route 1: said 270.0, figure 270.0
+ok   sppq: SD thermal as route 1: said 137.96, figure 137.96
+ok   sppq: SD wind as route 1: said 830.6, figure 830.6
+ok   sppq: TX battery as route 1: said 3602.56, figure 3602.56
+ok   sppq: TX hybrid as route 1: said 2490.0, figure 2490.0
+ok   sppq: TX solar as route 1: said 3246.0829999999996, figure 3246.083
+ok   sppq: TX thermal as route 1: said 3665.1, figure 3665.1
+ok   sppq: TX wind as route 1: said 4080.83, figure 4080.83
+ok   sppq: WY hybrid as route 1: said 950.0, figure 950.0
+ok   sppq: WY solar as route 1: said 310.0, figure 310.0
+ok   sppq: WY wind as route 1: said 1604.0, figure 1604.0
+ok   sppq: none hybrid as route 1: said 160.0, figure 160.0
+ok   sppq: AR all as route 1: said 1285.44, figure 1285.44
+ok   sppq: CO all as route 1: said 11020.509999999998, figure 11020.51
+ok   sppq: IA all as route 1: said 256.0, figure 256.0
+ok   sppq: KS all as route 1: said 25849.303999999993, figure 25849.304
+ok   sppq: LA all as route 1: said 2265.0, figure 2265.0
+ok   sppq: MO all as route 1: said 7890.88, figure 7890.88
+ok   sppq: MT all as route 1: said 74.5, figure 74.5
+ok   sppq: ND all as route 1: said 5051.860000000001, figure 5051.86
+ok   sppq: NE all as route 1: said 13418.7, figure 13418.7
+ok   sppq: NM all as route 1: said 6954.279999999999, figure 6954.28
+ok   sppq: OK all as route 1: said 38559.302, figure 38559.302
+ok   sppq: SD all as route 1: said 1238.56, figure 1238.56
+ok   sppq: TX all as route 1: said 17084.572999999997, figure 17084.573
+ok   sppq: WY all as route 1: said 2864.0, figure 2864.0
+ok   sppq: none all as route 1: said 160.0, figure 160.0
+ok   sppq: 134 GW; fuel-burning 35 (26%) the largest single kind; batteries 30; solar 27; wind 23; hybrids 19; batteries with hybrids 50: said (134, 35, 26, 'thermal', 30, 27, 23, 19, 50), figure (134, 35, 26, 'thermal', 30, 27, 23, 19, 50)
+ok   sppq: the states held are on the grid: said [], figure []
+ok   sppq: positions naming no state, and their MW: said (4, 160), figure (4, 160)
+note sppq: gas [('OK', 11.9), ('NE', 6.1), ('KS', 4.0), ('TX', 3.7), ('ND', 3.0), ('MO', 2.4), ('NM', 1.6), ('LA', 1.4), ('CO', 0.7), ('SD', 0.1), ('AR', 0.1), ('IA', 0.0)]; storage [('OK', 14.3), ('KS', 9.5), ('TX', 6.1), ('CO', 5.4), ('MO', 4.2), ('NM', 3.4), ('NE', 3.2), ('ND', 1.1), ('WY', 0.9), ('LA', 0.5), ('AR', 0.5), ('SD', 0.3), ('MT', 0.1)]
+ok   curtail26: span 2019 as route 1: said 899401.0509999995, figure 899401.051
+ok   curtail26: span 2020 as route 1: said 1542421.7819999985, figure 1542421.782
+ok   curtail26: span 2022 as route 1: said 2432765.690999997, figure 2432765.691
+ok   curtail26: span 2023 as route 1: said 2633337.205000003, figure 2633337.205
+ok   curtail26: span 2024 as route 1: said 3401299.064999998, figure 3401299.065
+ok   curtail26: span 2025 as route 1: said 3737420.608, figure 3737420.608
+ok   curtail26: span 2026 as route 1: said 5611991.903000013, figure 5611991.903000001
+ok   curtail26: span 2021 as route 1: said 1448403.687, figure 1448403.687
+ok   curtail26: 337 days, 1 January to 3 December, in both years: said (337, '01-01', '12-03', True), figure (337, '01-01', '12-03', True)
+ok   curtail26: 5.6 million MWh; more than any whole year (3.8 million, 2025); 1.5 times the same days of 2025; 92% solar; the most of the spans: said (5.6, 3.8, True, 1.5, 92, 2026), figure (5.6, 3.8, True, 1.5, 92, 2026)
