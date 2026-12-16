@@ -70,12 +70,12 @@ def reserve():
          "title": "Day-ahead price of two of Texas's grid reserves, 1 January to 30 October of each year, 2022 to 2026",
          "titleLines": 3, "source": src,
          "x": [str(y) for y in yr], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(yr)],
-         "runYMin": 0, "yMax": 35, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20"}, {"v": 30, "label": "$30"}],
+         "runYMin": 0, "yMax": 38, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20"}, {"v": 30, "label": "$30"}],   # 38 (was 35): room for the name above the 2023 peak
          "series": [{"name": "Responsive reserve", "tone": "cardinal", "values": [round(RR[y], 4) for y in yr], "nameV": 8},   # first stills: the name sat on its line; second (11:18): at 14 it still crossed the fall after 2023
-                    {"name": "Regulation up", "tone": "mark", "values": [round(RU[y], 4) for y in yr], "nameV": 31}],
+                    {"name": "Regulation up", "tone": "mark", "values": [round(RU[y], 4) for y in yr], "nameV": 38}],   # stills of 12:12 (35.5 touched the peak in the square): at 31 the rising line crossed the name, at 25.5 (between the lines) the red line did in 4:5; at the top, above the 2023 peak
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "a MW for each hour,\nresponsive reserve"},
          "endWords": ["2026: $1.57, 94% below 2023", "and 92% below 2022"],
-         "endAt": {"px": 0.97, "py": 0.1},
+         "endAt": {"px": 0.97, "py": 0.22},   # 0.1 sat on the $30 line once yMax was 38
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": {"scale": 1.08}},
          "facts": {"question": "q577", "rrs_mean": {str(y): RR[y] for y in ys}, "regup_mean": {str(y): RU[y] for y in ys}}})
