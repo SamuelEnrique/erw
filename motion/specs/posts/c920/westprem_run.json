@@ -46,11 +46,7 @@
   },
   {
    "v": 50,
-   "label": "50"
-  },
-  {
-   "v": 75,
-   "label": "$75 a MWh"
+   "label": "$50 a MWh"
   }
  ],
  "series": [
@@ -100,7 +96,7 @@
   "ig": {
    "safeTop": 0,
    "safeBottom": 190,
-   "scale": 1.3,
+   "scale": 1.1,
    "titleLines": 4
   },
   "x": {

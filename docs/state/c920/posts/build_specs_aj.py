@@ -51,7 +51,7 @@ def batteries():
             _, k, y = lb.split("_")
             OY[(k, int(y))] += float(r["value"])
     NAME = {"ERCOT": "Texas (ERCOT)", "CAISO": "California (CAISO)", "MISO": "Midwest (MISO)", "PJM": "Mid-Atlantic (PJM)",
-            "SPP": "Central (SPP)", "NYISO": "New York", "ISO-NE": "New England", "none": "Rest of the US"}
+            "SPP": "Plains (SPP)", "NYISO": "New York", "ISO-NE": "New England", "none": "Others, outside the seven grids"}
     same("batdur: the grids held", sorted(MW), sorted(NAME))
     # the axis words: eight bars leave room for about eight letters each (12:24 stills: the full names ran into each other)
     SHORT = {"ERCOT": "Texas", "CAISO": "California", "MISO": "Midwest", "PJM": "Mid-Atl.", "SPP": "Plains", "NYISO": "New York", "ISO-NE": "New Eng.", "none": "Others"}
@@ -83,7 +83,7 @@ def batteries():
          "yMax": 4.0, "yTicks": [{"v": 0, "label": "0"}, {"v": 1, "label": "1"}, {"v": 2, "label": "2"}, {"v": 3, "label": "3"}, {"v": 4, "label": "4 hours"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": " hours", "series": 0, "words": "at full power, then empty:"},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1), "x": SQ},
          "facts": {"question": "q665", "hours": H, "mw": dict(MW), "mwh": dict(MWH)}})
     put({"id": "batdur_run", "kind": "run",
          "title": "Battery power running in Texas's grid and in California's, by the year it started, 2019 to 2026",
@@ -97,7 +97,7 @@ def batteries():
          "endWords": ["2026: Texas passes", "California"],
          "endAt": {"px": 0.6, "py": 0.04},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1), "x": SQ},
          "facts": {"question": "q665", "cum_mw": {k: dict(zip(map(str, ys), v)) for k, v in CUM.items()}}})
 
 
@@ -135,7 +135,7 @@ def february():
          "notes": [{"i": 10, "dx": 104, "dy": -14, "tone": "cardinal", "series": 0, "anchor": "right",
                     "text": ["The lowest of any", "month since 2015"]}],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1), "x": SQ},
          "facts": {"question": "q668", "february_midday_median": MD}})
     ymax = 5 * (int(max(PM.values()) / 5) + 2)
     put({"id": "febmid_run", "kind": "run",
@@ -149,7 +149,7 @@ def february():
          "endWords": ["2026: $2.99", "at midday"],
          "endAt": {"px": 0.62, "py": 0.6},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1), "x": SQ},
          "facts": {"question": "q668", "february_midday_median": MD, "february_evening_median": PM}})
     same("febmid_run: yMax above every February evening median", ymax > max(PM.values()) and ymax >= 30, True)
 
@@ -187,21 +187,21 @@ def west():
          "ref": {"v": 1.0, "label": "Same as Houston"},
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "in West Texas for each $1\nin Houston, in"},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1), "x": SQ},
          "facts": {"question": "q667", "ratio": R}})
     y5 = list(range(2022, 2027))
     put({"id": "westprem_run", "kind": "run",
          "title": "The real-time power price in West Texas and in Houston, each year from 2022 to 2026",
          "titleLines": 3, "source": src,
          "x": [str(y) for y in y5], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(y5)],
-         "runYMin": 0, "yMax": 75, "yTicks": [{"v": 0, "label": "0"}, {"v": 25, "label": "25"}, {"v": 50, "label": "50"}, {"v": 75, "label": "$75 a MWh"}],
+         "runYMin": 0, "yMax": 75, "yTicks": [{"v": 0, "label": "0"}, {"v": 25, "label": "25"}, {"v": 50, "label": "$50 a MWh"}],
          "series": [{"name": "West Texas", "tone": "cardinal", "values": [round(W[y], 4) for y in y5], "nameI": 3, "nameV": 52},
                     {"name": "Houston", "tone": "mark", "values": [round(H[y], 4) for y in y5], "nameV": 22}],
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "a MWh in West Texas in"},
          "endWords": ["2026: the same", "as Houston"],
          "endAt": {"px": 0.97, "py": 0.3},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1), "x": SQ},
          "facts": {"question": "q667", "west": {y: W[y] for y in y5}, "houston": {y: H[y] for y in y5}}})
 
 
@@ -240,7 +240,7 @@ def california():
          "notes": [{"i": 0, "dx": 80, "dy": 170, "tone": "ink", "series": 0, "anchor": "left", "text": ["Peak: 51,104 MW,", "6 September 2022"]},
                    {"i": 4, "dx": -20, "dy": -150, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["Peak: 49,959 MW,", "9 September 2026,", "1,145 MW short"]}],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1), "x": SQ},
          "facts": {"question": "q663", "alerts": dict(EA), "peak_2022": p22, "peak_2026": p26}})
     put({"id": "caalert_run", "kind": "run",
          "title": "California's highest hour of demand each day, July to September, 2022 against 2026",
@@ -254,7 +254,7 @@ def california():
          "endWords": ["2026's peak: 49,959 MW, no alert"],
          "endAt": {"px": 0.98, "py": 0.86},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1), "x": SQ},
          "facts": {"question": "q663", "days": md, "peak_2022": dict(zip(md, v22)), "peak_2026": dict(zip(md, v26))}})
 
 

@@ -72,7 +72,7 @@ def evening():
          "ref": {"v": 1.0, "label": "The same as midday"},
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "in the evening for each $1\nat midday, in"},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": {"scale": 1.08}},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1), "x": {"scale": 1.08}},
          "facts": {"question": "q650", "ratio": {str(y): R[y] for y in ys}}})
     put({"id": "ppratio_run", "kind": "run",
          "title": "Texas's typical power price in the evening and at midday, each year from 2015 to 2026",
@@ -85,7 +85,7 @@ def evening():
          "endWords": ["2026: 68% more", "in the evening"],
          "endAt": {"px": 0.97, "py": 0.22},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": {"scale": 1.08}},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1), "x": {"scale": 1.08}},
          "facts": {"question": "q650", "peak_median": {str(y): PM[y] for y in ys}, "midday_median": {str(y): MD[y] for y in ys}}})
 
 
