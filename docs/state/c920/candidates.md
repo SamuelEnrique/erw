@@ -2720,3 +2720,34 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y46.md`. The round is 
 - **Why now:** this December, against last.
 - **Source line:** CAISO, Today's Outlook, supply by source each hour, via ERW (caiso_fuel_supply); imports are net.
 - **Two charts:** `calwind_bars` (wind and net imports, both years) and `calwind_run` (wind each day, 2026 against 2025).
+
+## Part AW: the 20 answers (q921 to q940)
+
+- **Answers:** questions in `questions_aw.md`, written before any table was opened, in four groups: the plants of 2026 and 2027, the grid this December, money at the year's end, and further ahead. Answers in `answers/q921` to `q940` (CSV, Python and Stata) and `answersAW.json`, built by `build_aw.py`.
+- **Route 2:** `count_csv_aw.py`, committed before route 1's code was written. After the chart rows: 507 figures, 0 differ.
+- **Faults found before any reader:**
+  - AEO2026's price tables hold a nominal series beside the 2025-dollar series; route 2 first took one by row order, and both routes now name the 2025 dollars (q936 gives the nominal change beside it);
+  - EIA's daily nuclear file skips 26 November 2026; runs of days off now hold across an absence of up to seven days, and Palisades, back on EIA's list since September 2025, is flagged as relisted (q924);
+  - one planning area of the latest FERC-714 filings starts at 2024; q938 compares 2026 with 2030 for every area.
+- **Refused as asked:** q925 (`ercot_interconnection_queue` holds no withdrawn position) and q940 (`ercot_transmission_projects` is ERCOT's no-cost file).
+- **Answered in part, each by name in route 2's header:** q926 (Texas's share from EIA's Texas region, a second table), q927 (utility areas and zones, not cities; to 26 November), q930 (each region over the hours it holds), q931 (filings of parents and subsidiaries both counted), q933 (by the state where a pipeline ends), q935 (generation, not use), q937 (renewables together), q938 (a sum of filings that overlap).
+- **Asked again by mistake:** q928 repeats q64 (F3, West Texas below zero) from another table; the table check missed it, and a topic check against the kept findings' titles is added before Part AX.
+- **Scored for round Y47:** q928, q921, q932, q939, q936, q929, q926, q930 and q927.
+
+## Round Y47: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y47.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. T1 (q928) met the rule for the trade (six pass-ons) but repeats F3: the round adds readers to F3, the West hub's hours below zero for each year from 2015 (1,056.5 in 2026, the most of twelve years), and nothing to film. T7 (q936) stopped every outsider and no professional, with no pass-on. T8 (q929) leads with a record month in a year that fell 3%. T11 (q930) is utility-scale solar only.
+
+### Y41 (q939): the Texas region's price of electricity in EIA's 2026 outlook
+
+- **The one sentence:** In EIA's 2026 outlook, the average price of electricity in its Texas region rises 14% after inflation from 2026 to 2030, the most of its 25 regions, while the US average falls.
+- **The numbers:**
+  - The Texas Reliability Entity region: 9.2 cents a kWh in 2026, 10.5 cents in 2030 (2025 dollars), 14%; 9.7 cents in 2025, so 7.8% against 2025.
+  - The US: 13.5 cents in 2026, 13.1 in 2030, 2.5% less.
+  - Of the Texas region's 1.26 cents, generation is 1.02 (5.44 to 6.46 cents), transmission 0.13 and distribution 0.12; in the US, generation falls from 7.47 to 6.79 cents.
+  - The gas price paid by the Texas region's power plants: $3.76 to $4.35 per MMBtu in the same case.
+- **What the readers got right:** "the government expects" oversold a projection; the region is not the state.
+- **Why now:** the turn of the year, when the years ahead are read; the companion of Y26 (q738), the same region's sales.
+- **Source line:** EIA, Annual Energy Outlook 2026, Table 54, the Counterfactual Baseline case, via ERW (eia_aeo_emm_regions); in 2025 dollars; a projection.
+- **Be careful about:** the Counterfactual Baseline case (AEO2026 names no Reference case); the Electricity Market Module's Texas Reliability Entity region, not the state and not ERCOT; 2026 is a low year in the case (9.2 cents against 9.7 in 2025), so both years are given.
+- **Two charts:** `trepr_bars` (the Texas region and the US, 2026 and 2030) and `trepr_run` (each year, 2025 to 2050, both, the axis from 0). The map proposes three measures: (1) the change 2026 to 2030 by region; (2) the 2030 price by region; (3) the generation part's change by region. None is drawn: the 25 regions cross state lines (Y26's reason).
