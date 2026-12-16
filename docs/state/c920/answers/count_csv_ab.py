@@ -257,20 +257,25 @@ def main():
         put("q517", f"lng_withdrawals_mmcf_{y}", ln[("withdrawals", y)]); put("q517", f"lng_additions_mmcf_{y}", ln[("additions", y)])
     put("q517", "underground_withdrawals_mmcf_2024", uw); put("q517", "lng_share_pct_2024", 100 * ln[("withdrawals", "2024")] / (ln[("withdrawals", "2024")] + uw))
 
-    # q518: crude oil by pipeline from PADD 2 (the Midwest) to PADD 3 (the Gulf Coast), eia:MCRMPP2P31, kbbl: each full year
-    # 2015 and 2025, and January to September 2026 against the same months of 2025
-    pf = collections.defaultdict(float); pn = collections.Counter(); pj = collections.defaultdict(float)
-    for r in rows("eia_padd_crude_pipeline_flows"):
-        if r["entity"] == "eia:MCRMPP2P31" and r["value"] != "":
-            y = r["ts_utc"][:4]; pf[y] += float(r["value"]); pn[y] += 1
-            if int(r["ts_utc"][5:7]) <= 9:
-                pj[y] += float(r["value"])
-    for y in ("2025", "2015"):
-        assert pn[y] == 12, y
-        put("q518", f"kbbl_{y}", pf[y]); put("q518", f"kbd_{y}", pf[y] / (366 if y in ("2016", "2020", "2024") else 365))
-    put("q518", "kbbl_jan_sep_2026", pj["2026"]); put("q518", "kbbl_jan_sep_2025", pj["2025"])
-    fullp = {y: v for y, v in pf.items() if pn[y] == 12}
-    put("q518", "kbbl_max", max(fullp.values())); put("q518", "max_year", float(max(fullp, key=fullp.get)))
+    # q518: crude oil by pipeline from PADD 2 (the Midwest) to PADD 3 (the Gulf Coast). Amended before route 1 (first run): the
+    # table's header names eia:MCRMPP3P21 the Gulf Coast's receipts from the Midwest, the flow asked; eia:MCRMPP2P31, counted at
+    # first, is the other way (the Midwest's receipts from the Gulf Coast) and is kept beside it. kbbl: each full year 2015 and 2025,
+    # January to September 2026 against the same months of 2025, and the most of the full years held
+    for ent, tag in (("eia:MCRMPP3P21", "south"), ("eia:MCRMPP2P31", "north")):
+        pf = collections.defaultdict(float); pn = collections.Counter(); pj = collections.defaultdict(float)
+        for r in rows("eia_padd_crude_pipeline_flows"):
+            if r["entity"] == ent and r["value"] != "":
+                y = r["ts_utc"][:4]; pf[y] += float(r["value"]); pn[y] += 1
+                if int(r["ts_utc"][5:7]) <= 9:
+                    pj[y] += float(r["value"])
+        for y in ("2025", "2015"):
+            assert pn[y] == 12, (ent, y)
+            put("q518", f"{tag}_kbbl_{y}", pf[y]); put("q518", f"{tag}_kbd_{y}", pf[y] / 365)
+        put("q518", f"{tag}_kbbl_jan_sep_2026", pj["2026"]); put("q518", f"{tag}_kbbl_jan_sep_2025", pj["2025"])
+        fullp = {y: v for y, v in pf.items() if pn[y] == 12}
+        put("q518", f"{tag}_kbbl_max", max(fullp.values())); put("q518", f"{tag}_max_year", float(max(fullp, key=fullp.get)))
+        put("q518", f"{tag}_first_year", float(min(fullp)))
+        print("q518", tag, {y: round(v / 1000) for y, v in sorted(fullp.items())})
 
     # q519: the construction firms that build power lines and plants (NAICS 2371) are not held: refused as asked. Held: employment
     # in NAICS 238 (specialty trade contractors, electricians among them) and 2362 (nonresidential building), the states summed,
@@ -290,6 +295,15 @@ def main():
     put("q520", "apds_fy2025", ap[2025]); put("q520", "apds_fy2024", ap[2024]); put("q520", "apds_fy2015", ap[2015])
     put("q520", "apds_max", max(ap.values())); put("q520", "apds_max_fy", float(max(ap, key=ap.get)))
     put("q520", "apds_min", min(ap.values())); put("q520", "apds_min_fy", float(min(ap, key=ap.get))); put("q520", "years_held", float(len(ap)))
+    # amended before route 1 (first run): the rise counted by state (round Y25's rule), fiscal 2025 against 2024
+    bs = collections.defaultdict(float)
+    for r in rows("blm_oil_gas_statistics_annual"):
+        if r["variable"] == "apds_approved" and r["value"] != "" and r["ts_utc"][:4] in ("2023", "2024"):
+            bs[(r["entity"].split(":")[1], int(r["ts_utc"][:4]) + 1)] += float(r["value"])
+    for st_ in ("nm", "wy", "ut", "nd", "co"):
+        put("q520", f"apds_{st_}_fy2025", bs[(st_, 2025)]); put("q520", f"apds_{st_}_fy2024", bs[(st_, 2024)])
+    put("q520", "states_rose", float(sum(1 for (st_, y), v in bs.items() if y == 2025 and v > bs[(st_, 2024)])))
+    put("q520", "states_fell", float(sum(1 for (st_, y), v in bs.items() if y == 2025 and v < bs[(st_, 2024)])))
 
     p = os.path.join(HERE, "answersAB.json")
     r1 = {a_["id"]: a_ for a_ in json.load(open(p, encoding="utf-8"))["answers"]} if os.path.exists(p) else {}
