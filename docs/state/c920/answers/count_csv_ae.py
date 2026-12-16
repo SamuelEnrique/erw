@@ -166,16 +166,18 @@ def main():
     print("q568", sorted(t25.items(), key=lambda kv: -kv[1])[:5])
 
     # q569: refused as asked (no fuel split: the balance gives plant classes, and coal is not one; 2022 is the first year held, so no
-    # ten years). Held: the thermal plants' share of output (tpp_main, tpp_secondary, chpp_main, chpp_secondary), and wind and solar's,
-    # 2025 against 2022.
+    # ten years). Held, amounts only: the transformation output (the four plant classes sum to it), and the electricity column's
+    # primary production of hydro, wind and solar, 2025 against 2022. Corrected before route 1 was committed (16 December, 10:22 UTC):
+    # the first definition took the plant classes as thermal, but they sum to the whole output, and the table does not say whether the
+    # primary production rows are inside it, so no share of output is given.
     kz = collections.Counter()
     for r in rows("stat_kz_kazakhstan_electricity_annual"):
         kz[(r["entity"].split(":")[2], r["ts_utc"][:4])] += float(r["value"])
     for y in ("2025", "2022"):
-        th = sum(kz[(k, y)] for k in ("tpp_main", "tpp_secondary", "chpp_main", "chpp_secondary"))
-        put("q569", f"output_mwh_{y}", kz[("output", y)]); put("q569", f"thermal_share_pct_{y}", 100 * th / kz[("output", y)])
-        put("q569", f"wind_solar_share_pct_{y}", 100 * (kz[("wind", y)] + kz[("solar", y)]) / kz[("output", y)])
-        put("q569", f"hydro_share_pct_{y}", 100 * kz[("hydro", y)] / kz[("output", y)])
+        put("q569", f"output_mwh_{y}", kz[("output", y)]); put("q569", f"classes_mwh_{y}", sum(kz[(k, y)] for k in ("tpp_main", "tpp_secondary", "chpp_main", "chpp_secondary")))
+        put("q569", f"wind_solar_mwh_{y}", kz[("wind", y)] + kz[("solar", y)]); put("q569", f"hydro_mwh_{y}", kz[("hydro", y)])
+    put("q569", "output_change_pct", 100 * (kz[("output", "2025")] / kz[("output", "2022")] - 1))
+    put("q569", "wind_solar_ratio", R2["q569"]["wind_solar_mwh_2025"] / R2["q569"]["wind_solar_mwh_2022"])
 
     # q570: Peru's crude oil (bcrp_pe:crude_oil, kbbl a month; natural gas liquids are another series, not added): whole years 2000
     # (the first held) to 2025; January to August 2026 against the same months of 2025.
@@ -208,26 +210,29 @@ def main():
         put("q571", f"{k}_mw", sp[k]); put("q571", f"{k}_share_pct", 100 * sp[k] / tot); put("q571", f"{k}_positions", float(spn[k]))
 
     # q572: Belgium's nuclear (energy_charts:be:nuclear, public_net_power, MW an hour = MWh) against its load (energy_charts:be:load),
-    # 1 January to the newest hour held in 2026, against the same hours of 2021; whole years 2021 and 2025. Hours with no nuclear row
-    # (Energy-Charts' blanks) count nothing.
-    be = collections.Counter(); bh = collections.Counter(); newest = ""
-    for r in rows("energy_charts_belgium_hourly"):
-        if r["entity"] in ("energy_charts:be:nuclear", "energy_charts:be:load"):
-            newest = max(newest, r["ts_utc"]) if r["entity"] == "energy_charts:be:load" else newest
+    # January to March (the months of 2026 whose every hour has a nuclear figure), 2026 against 2021; whole years 2025 and 2021; and,
+    # month by month in 2026, the hours with a nuclear figure and with a zero. Corrected before route 1 was committed (16 December,
+    # 10:25 UTC): Energy-Charts gives no nuclear figure in most hours of May, June, August and September 2026, so a span to October
+    # would read blanks as zero.
+    be = collections.Counter(); bh = collections.Counter(); bz = collections.Counter()
     for r in rows("energy_charts_belgium_hourly"):
         if r["entity"] not in ("energy_charts:be:nuclear", "energy_charts:be:load"):
             continue
-        y = r["ts_utc"][:4]; k = "n" if r["entity"].endswith("nuclear") else "l"
+        y = r["ts_utc"][:4]; m = int(r["ts_utc"][5:7]); k = "n" if r["entity"].endswith("nuclear") else "l"
         be[(k, y, "year")] += float(r["value"])
-        if r["ts_utc"][5:] <= newest[5:]:
-            be[(k, y, "span")] += float(r["value"]); bh[(k, y)] += 1
+        if m <= 3:
+            be[(k, y, "q1")] += float(r["value"]); bh[(k, y, "q1")] += 1
+        if y == "2026" and k == "n":
+            bh[("n", "2026", m)] += 1; bz[m] += float(r["value"]) == 0
     for y in ("2026", "2021"):
-        put("q572", f"nuclear_mwh_span_{y}", be[("n", y, "span")]); put("q572", f"load_mwh_span_{y}", be[("l", y, "span")])
-        put("q572", f"nuclear_share_span_pct_{y}", 100 * be[("n", y, "span")] / be[("l", y, "span")])
-        put("q572", f"nuclear_hours_span_{y}", float(bh[("n", y)])); put("q572", f"load_hours_span_{y}", float(bh[("l", y)]))
+        put("q572", f"nuclear_mwh_q1_{y}", be[("n", y, "q1")]); put("q572", f"load_mwh_q1_{y}", be[("l", y, "q1")])
+        put("q572", f"nuclear_share_q1_pct_{y}", 100 * be[("n", y, "q1")] / be[("l", y, "q1")])
+        put("q572", f"nuclear_hours_q1_{y}", float(bh[("n", y, "q1")])); put("q572", f"load_hours_q1_{y}", float(bh[("l", y, "q1")]))
     for y in ("2025", "2021"):
         put("q572", f"nuclear_mwh_year_{y}", be[("n", y, "year")]); put("q572", f"nuclear_share_year_pct_{y}", 100 * be[("n", y, "year")] / be[("l", y, "year")])
-    put("q572", "span_change_pct", 100 * (be[("n", "2026", "span")] / be[("n", "2021", "span")] - 1))
+    put("q572", "q1_change_pct", 100 * (be[("n", "2026", "q1")] / be[("n", "2021", "q1")] - 1))
+    for m in range(4, 11):
+        put("q572", f"nuclear_hours_2026_{m:02d}", float(bh[("n", "2026", m)])); put("q572", f"nuclear_zero_hours_2026_{m:02d}", float(bz[m]))
 
     # q573: Moldova's production against its gross inland consumption, MWh, 2025 and 2015 (the first year held), with imports and
     # "acquired from other sources" (the bureau's own line, kept apart from imports) beside it.
