@@ -95,6 +95,9 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 00:00 to 00:02: route 1 and route 2 extended for the films (`bc57f0554`): the US bill and all home energy of 2024 (q221), the end of December (q226), every year since 2001 (q232); 140 figures, 0 differ.
 - 00:02 to 00:25: Part N specs, stills and films (`365af3606`, `817cc8d88`, `71a9b8a03`). The first build reused three ids of earlier parts (`homebill_bars`, `xmas_bars`, `xmas_run`) and overwrote their specs and stills in the working tree; restored from git before any commit, renamed `rbill_*` and `xeve_*`, and `build_specs_n.py` now refuses an id another builder makes. 114 checks equal; twelve films pass the strict check; eight first-5 readers (films 72 to 79) all said what the charts measure; the bill bars and the Christmas line were remade so the point lands within five seconds.
 - 00:22 to 00:28: records (`5d9fcee40`, `8fb6f9cef`): `candidates.md` Part N, `film_checks.md`, `first5_n.md`, the review page (items 8, 17, 20 and 40 to 42, all items renumbered with their references; two rulings).
+- 00:28 to 00:31: tree-walking tests on the merged branch, 937 pass, 32 skipped, 5 fail, the same five; Part O's twenty questions committed before any table was opened for them (`9eae97ac4`).
+- 00:31 to 00:36: origin/main aecc45e84 merged again (`5e2864756`, clean), the tests again (the same counts); row C920-11 on this branch (`48b5534ed`); chain 900 told.
+- From 00:37: Part O by route 1 (`runs/c920/body_o.py`): q241 (Christmas-week gasoline) refused, no weekly gasoline sold is held; q243 answered with homes that buy gas, the heating fuel by state not being held.
 
 ## Where things are
 
@@ -107,5 +110,4 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Tree-walking tests, merge origin/main, row C920-11 on this branch, tell chain 900.
-- Part O (q241 to q260): questions before any table, then the same steps; films from 80.
+- Part O (q241 to q260): route 1, route 2, round Y13, specs and films from 80, records, row C920-12.
