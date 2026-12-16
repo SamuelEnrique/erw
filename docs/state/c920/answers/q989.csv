@@ -1,0 +1,18 @@
+# Chain 920, q989: How much natural gas did Canada produce from January to August 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: Statistics Canada's marketable production of natural gas (cubic metres), January to August of each year from 2016; billion cubic feet a day at 35.3147 cubic feet a cubic metre.
+# statcan_oil_gas_supply_monthly: Retrieved: 20261024T023308Z (UTC) by warehouse/connectors/statcan_oil_gas.py; the files retrieved 25-10-0063-01 2026-10-24T01:35:55Z, 25-10-0086-01 2026-10-24T01:37:35Z
+# statcan_oil_gas_supply_monthly: Source: statcan:25-10-0063-01 Statistics Canada, Table 25-10-0063-01, Supply and disposition of crude oil and equivalent, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510006301
+# statcan_oil_gas_supply_monthly: Source: statcan:25-10-0086-01 Statistics Canada, Table 25-10-0086-01, Natural gas supply and disposition, monthly, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008601
+table,entity,variable,ts_utc,value,role,label
+statcan_oil_gas_supply_monthly,statcan_gas:ca,"marketable_production, sum",2016-01-01T00:00:00Z,111187983200.0,January to August (m3),2016
+statcan_oil_gas_supply_monthly,statcan_gas:ca,"marketable_production, sum",2017-01-01T00:00:00Z,114335157700.0,January to August (m3),2017
+statcan_oil_gas_supply_monthly,statcan_gas:ca,"marketable_production, sum",2018-01-01T00:00:00Z,118751946700.0,January to August (m3),2018
+statcan_oil_gas_supply_monthly,statcan_gas:ca,"marketable_production, sum",2019-01-01T00:00:00Z,113536325500.0,January to August (m3),2019
+statcan_oil_gas_supply_monthly,statcan_gas:ca,"marketable_production, sum",2020-01-01T00:00:00Z,111427028400.0,January to August (m3),2020
+statcan_oil_gas_supply_monthly,statcan_gas:ca,"marketable_production, sum",2021-01-01T00:00:00Z,113722759900.0,January to August (m3),2021
+statcan_oil_gas_supply_monthly,statcan_gas:ca,"marketable_production, sum",2022-01-01T00:00:00Z,122742940800.0,January to August (m3),2022
+statcan_oil_gas_supply_monthly,statcan_gas:ca,"marketable_production, sum",2023-01-01T00:00:00Z,126322235600.0,January to August (m3),2023
+statcan_oil_gas_supply_monthly,statcan_gas:ca,"marketable_production, sum",2024-01-01T00:00:00Z,129046601300.0,January to August (m3),2024
+statcan_oil_gas_supply_monthly,statcan_gas:ca,"marketable_production, sum",2025-01-01T00:00:00Z,133113593300.0,January to August (m3),2025
+statcan_oil_gas_supply_monthly,statcan_gas:ca,"marketable_production, sum",2026-01-01T00:00:00Z,141178468600.0,January to August (m3),2026

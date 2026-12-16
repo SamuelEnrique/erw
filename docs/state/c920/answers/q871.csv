@@ -1,0 +1,32 @@
+# Chain 920, q871: How many hours did transmission limits bind in November 2026, against every November held?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
+# Careful: The ERW's binding constraints: the hours each transmission limit bound in the month (hours_bound), summed over every limit, CAISO and SPP, each November held (CAISO from 2015, SPP from 2014). A sum over limits counts an hour once for each limit binding in it.
+# constraints_binding_monthly: Retrieved: 20261216T030107Z (UTC) by warehouse/derived/congestion_page.py
+# constraints_binding_monthly: Source: erw:constraints_binding_monthly ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_congestion.md
+# constraints_binding_monthly: File holds 228468 rows, 2014-03-01T00:00:00Z to 2026-12-01T00:00:00Z (caiso_dam: 63884 rows, 2015-01-01T00:00:00Z to 2026-12-01T00:00:00Z, 3824 entities; spp_dam: 164584 rows, 2014-03-01T00:00:00Z to 2026-12-01T00:00:00Z, 12643 entities). This run wrote 228468 rows: 0 new, 228468 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, 
+table,entity,variable,ts_utc,value,role,label
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2015-11-01T00:00:00Z,757.0,november,caiso 2015
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2016-11-01T00:00:00Z,1308.0,november,caiso 2016
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2017-11-01T00:00:00Z,992.0,november,caiso 2017
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2018-11-01T00:00:00Z,1336.0,november,caiso 2018
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2019-11-01T00:00:00Z,1369.0,november,caiso 2019
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2020-11-01T00:00:00Z,1038.0,november,caiso 2020
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2021-11-01T00:00:00Z,1867.0,november,caiso 2021
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2022-11-01T00:00:00Z,1850.0,november,caiso 2022
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2023-11-01T00:00:00Z,1950.0,november,caiso 2023
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2024-11-01T00:00:00Z,2629.0,november,caiso 2024
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2025-11-01T00:00:00Z,3443.0,november,caiso 2025
+constraints_binding_monthly,caiso:all_limits,hours_bound_sum,2026-11-01T00:00:00Z,4278.0,november,caiso 2026
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2014-11-01T00:00:00Z,4257.0,november,spp 2014
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2015-11-01T00:00:00Z,5859.0,november,spp 2015
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2016-11-01T00:00:00Z,7357.0,november,spp 2016
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2017-11-01T00:00:00Z,8160.0,november,spp 2017
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2018-11-01T00:00:00Z,7444.0,november,spp 2018
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2019-11-01T00:00:00Z,8192.0,november,spp 2019
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2020-11-01T00:00:00Z,10234.0,november,spp 2020
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2021-11-01T00:00:00Z,10341.0,november,spp 2021
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2022-11-01T00:00:00Z,14641.0,november,spp 2022
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2023-11-01T00:00:00Z,10956.0,november,spp 2023
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2024-11-01T00:00:00Z,12604.0,november,spp 2024
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2025-11-01T00:00:00Z,10205.0,november,spp 2025
+constraints_binding_monthly,spp:all_limits,hours_bound_sum,2026-11-01T00:00:00Z,10277.0,november,spp 2026

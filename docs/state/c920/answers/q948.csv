@@ -1,0 +1,29 @@
+# Chain 920, q948: How much of Portugal's electricity came from renewable sources in 2026 so far, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
+# Careful: Energy-Charts (Fraunhofer ISE) public net generation for Portugal, MW each hour, 1 January to 21 October (UTC days) of each year; renewable is biomass, run-of-river and reservoir hydro, solar and wind (pumped storage counted in generation, not as renewable).
+# energy_charts_portugal_power: Retrieved: 20261024T051350Z (UTC) by warehouse/connectors/energy_charts_portugal.py; the answers retrieved 2020 2026-10-24T05:08:12Z; 2021 2026-10-24T05:08:46Z; 2022 2026-10-24T05:09:20Z; 2023 2026-10-24T05:09:55Z; 2024 2026-10-24T05:10:29Z; 2025 2026-10-24T05:11:03Z; 2026 2026-10-24T05:11:38Z
+# energy_charts_portugal_power: Source: energy_charts:public_power_pt Energy-Charts.info (Fraunhofer ISE), API, public_power, country pt, https://api.energy-charts.info/
+# energy_charts_portugal_power: File holds 725799 rows, 2020-01-01T00:00:00Z to 2026-10-22T22:00:00Z. This run wrote 725799 rows: 725799 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+energy_charts_portugal_power,energy_charts:PT,"biomass, sum",2025-01-01T00:00:00Z,2240620.5,1 January to 21 October (MWh),2025
+energy_charts_portugal_power,energy_charts:PT,"fossil_gas, sum",2025-01-01T00:00:00Z,6114008.1,1 January to 21 October (MWh),2025
+energy_charts_portugal_power,energy_charts:PT,"fossil_hard_coal, sum",2025-01-01T00:00:00Z,0.0,1 January to 21 October (MWh),2025
+energy_charts_portugal_power,energy_charts:PT,"hydro_pumped_storage, sum",2025-01-01T00:00:00Z,5038309.0,1 January to 21 October (MWh),2025
+energy_charts_portugal_power,energy_charts:PT,"hydro_run_of_river, sum",2025-01-01T00:00:00Z,7191865.8,1 January to 21 October (MWh),2025
+energy_charts_portugal_power,energy_charts:PT,"hydro_water_reservoir, sum",2025-01-01T00:00:00Z,2617927.2,1 January to 21 October (MWh),2025
+energy_charts_portugal_power,energy_charts:PT,"others, sum",2025-01-01T00:00:00Z,180029.0,1 January to 21 October (MWh),2025
+energy_charts_portugal_power,energy_charts:PT,"solar, sum",2025-01-01T00:00:00Z,5407301.6,1 January to 21 October (MWh),2025
+energy_charts_portugal_power,energy_charts:PT,"wind_offshore, sum",2025-01-01T00:00:00Z,47463.5,1 January to 21 October (MWh),2025
+energy_charts_portugal_power,energy_charts:PT,"wind_onshore, sum",2025-01-01T00:00:00Z,10246985.6,1 January to 21 October (MWh),2025
+energy_charts_portugal_power,energy_charts:PT,"load, sum",2025-01-01T00:00:00Z,42076461.8,1 January to 21 October (MWh),2025
+energy_charts_portugal_power,energy_charts:PT,"biomass, sum",2026-01-01T00:00:00Z,2115190.8,1 January to 21 October (MWh),2026
+energy_charts_portugal_power,energy_charts:PT,"fossil_gas, sum",2026-01-01T00:00:00Z,5999069.7,1 January to 21 October (MWh),2026
+energy_charts_portugal_power,energy_charts:PT,"fossil_hard_coal, sum",2026-01-01T00:00:00Z,0.0,1 January to 21 October (MWh),2026
+energy_charts_portugal_power,energy_charts:PT,"hydro_pumped_storage, sum",2026-01-01T00:00:00Z,6219177.3,1 January to 21 October (MWh),2026
+energy_charts_portugal_power,energy_charts:PT,"hydro_run_of_river, sum",2026-01-01T00:00:00Z,5584280.9,1 January to 21 October (MWh),2026
+energy_charts_portugal_power,energy_charts:PT,"hydro_water_reservoir, sum",2026-01-01T00:00:00Z,2354049.2,1 January to 21 October (MWh),2026
+energy_charts_portugal_power,energy_charts:PT,"others, sum",2026-01-01T00:00:00Z,178302.1,1 January to 21 October (MWh),2026
+energy_charts_portugal_power,energy_charts:PT,"solar, sum",2026-01-01T00:00:00Z,5904231.7,1 January to 21 October (MWh),2026
+energy_charts_portugal_power,energy_charts:PT,"wind_offshore, sum",2026-01-01T00:00:00Z,62637.5,1 January to 21 October (MWh),2026
+energy_charts_portugal_power,energy_charts:PT,"wind_onshore, sum",2026-01-01T00:00:00Z,9842672.6,1 January to 21 October (MWh),2026
+energy_charts_portugal_power,energy_charts:PT,"load, sum",2026-01-01T00:00:00Z,43415889.6,1 January to 21 October (MWh),2026

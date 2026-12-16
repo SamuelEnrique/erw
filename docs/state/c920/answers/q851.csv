@@ -1,0 +1,12 @@
+# Chain 920, q851: How much carbon dioxide did the lower 48's power plants give off in the first two weeks of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
+# Careful: In part: eia930_all_emissions ends 17 November 2026, so no December. EIA-930's hourly carbon dioxide from the lower 48's power plants (co2_emissions_generated), and the coal and gas parts, tonnes summed over 1 to 17 November (UTC days), 2026 against 2025.
+# eia930_all_emissions: Retrieved: 20261117T041734Z (UTC) by warehouse/connectors/eia930_emissions.py from the saved workbooks (--from-raw or --from-extract, no request); each row's retrieved_at is its workbook's download time
+# eia930_all_emissions: Source: eia:gridmonitor/knownissues/xls Form EIA-930, Hourly Electric Grid Monitor: per-balancing-authority workbooks, sheet Published Hourly Data (estimated CO2 emissions), https://www.eia.gov/electricity/gridmonitor/about
+table,entity,variable,ts_utc,value,role,label
+eia930_all_emissions,eia930:US48,co2_emissions_generated_t_1_to_17_november,2025-11-01T00:00:00Z,58519122.82270168,generated,2025
+eia930_all_emissions,eia930:US48,co2_emissions_generated_t_1_to_17_november,2026-11-01T00:00:00Z,60173432.38828393,generated,2026
+eia930_all_emissions,eia930:US48,co2_emissions_coal_t_1_to_17_november,2025-11-01T00:00:00Z,31038795.851573907,coal,2025
+eia930_all_emissions,eia930:US48,co2_emissions_coal_t_1_to_17_november,2026-11-01T00:00:00Z,28938147.1148165,coal,2026
+eia930_all_emissions,eia930:US48,co2_emissions_natural_gas_t_1_to_17_november,2025-11-01T00:00:00Z,26885915.385000262,natural_gas,2025
+eia930_all_emissions,eia930:US48,co2_emissions_natural_gas_t_1_to_17_november,2026-11-01T00:00:00Z,30679597.976444535,natural_gas,2026

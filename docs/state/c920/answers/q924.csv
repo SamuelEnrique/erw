@@ -1,0 +1,11 @@
+# Chain 920, q924: Which nuclear reactor has been switched off the longest as 2026 ends, and since when?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
+# Careful: EIA's daily nuclear outages by reactor: the share of each reactor's capacity out each day. A reactor counts as off on a day when the whole of it is out; a day missing from the table (EIA skipped 26 November 2026) does not end a run, an absence of more than seven days does. Palisades left EIA's list after May 2022 and came back in September 2025, wholly out.
+# eia_nuclear_outages_generator_daily: Retrieved: 20261216T185952Z (UTC) by warehouse/connectors/eia_nuclear_outages_generator.py; 1 requests of 98
+# eia_nuclear_outages_generator_daily: Source: eia:nuclear-outages/generator-nuclear-outages U.S. Energy Information Administration, Status of U.S. Nuclear Outages (API v2), https://www.eia.gov/nuclear/outages/
+# eia_nuclear_outages_generator_daily: File holds 2157081 rows, one snapshot; the previous file held 2156796 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_nuclear_outages_generator_daily,eia_nuclear_outages_gen:1715:1,"outage_share = 1, from",2025-09-09T00:00:00Z,1.0,off since,"Palisades, reactor 1"
+eia_nuclear_outages_generator_daily,eia_nuclear_outages_gen:6168:2,"outage_share = 1, from",2026-09-06T00:00:00Z,1.0,off since,"North Anna, reactor 2"
+eia_nuclear_outages_generator_daily,eia_nuclear_outages_gen:2410:1,"outage_share = 1, from",2026-10-04T00:00:00Z,1.0,off since,"PSEG Salem Generating Station, reactor 1"
+eia_nuclear_outages_generator_daily,eia_nuclear_outages_gen:4270:3,"outage_share = 1, from",2026-10-17T00:00:00Z,1.0,off since,"Waterford 3, reactor 3"

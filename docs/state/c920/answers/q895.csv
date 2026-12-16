@@ -1,0 +1,107 @@
+# Chain 920, q895: Which grid threw away the most wind and solar power in 2026 so far, against the same months of 2025?
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:17:46Z
+# Careful: In part: the table holds CAISO and SPP only. Curtailed wind and solar (MWh, each operator's own figure), the months held in both years (January to November).
+# iso_curtailment_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows
+# iso_curtailment_monthly: Retrieved: 20261202T134724Z (UTC) by warehouse/derived/iso_curtailment_monthly.py
+# iso_curtailment_monthly: Source: erw:iso_curtailment_monthly ERW derived table, curtailment method (docs/methods/curtailment.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md
+table,entity,variable,ts_utc,value,role,label
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2025-01-01T00:00:00Z,114966.973,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2025-01-01T00:00:00Z,15299.977,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2025-02-01T00:00:00Z,479628.928,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2025-02-01T00:00:00Z,22887.459,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2025-03-01T00:00:00Z,857176.847,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2025-03-01T00:00:00Z,61842.692,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2025-04-01T00:00:00Z,686707.684,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2025-04-01T00:00:00Z,51477.116,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2025-05-01T00:00:00Z,382842.084,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2025-05-01T00:00:00Z,68840.885,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2025-06-01T00:00:00Z,246336.027,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2025-06-01T00:00:00Z,9542.559,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2025-07-01T00:00:00Z,139903.299,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2025-07-01T00:00:00Z,5555.09,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2025-08-01T00:00:00Z,123218.478,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2025-08-01T00:00:00Z,6888.953,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2025-09-01T00:00:00Z,168928.717,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2025-09-01T00:00:00Z,10705.449,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2025-10-01T00:00:00Z,235941.408,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2025-10-01T00:00:00Z,20461.156,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2025-11-01T00:00:00Z,22747.225,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2025-11-01T00:00:00Z,4443.189,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2026-01-01T00:00:00Z,21446.024,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2026-01-01T00:00:00Z,5126.84,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2026-02-01T00:00:00Z,230828.318,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2026-02-01T00:00:00Z,11885.796,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2026-03-01T00:00:00Z,727191.3200000001,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2026-03-01T00:00:00Z,47223.564,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2026-04-01T00:00:00Z,1348695.255,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2026-04-01T00:00:00Z,111302.779,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2026-05-01T00:00:00Z,1361345.63,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2026-05-01T00:00:00Z,87638.88,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2026-06-01T00:00:00Z,563500.031,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2026-06-01T00:00:00Z,36582.363,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2026-07-01T00:00:00Z,226958.218,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2026-07-01T00:00:00Z,14112.674,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2026-08-01T00:00:00Z,146935.872,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2026-08-01T00:00:00Z,8001.228,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2026-09-01T00:00:00Z,163494.642,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2026-09-01T00:00:00Z,3134.817,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2026-10-01T00:00:00Z,154267.631,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2026-10-01T00:00:00Z,28197.532,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_solar_mwh,2026-11-01T00:00:00Z,192591.958,month,caiso
+iso_curtailment_monthly,caiso:ISO,curtailed_wind_mwh,2026-11-01T00:00:00Z,108660.244,month,caiso
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2025-01-01T00:00:00Z,4448.661,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2025-01-01T00:00:00Z,1039117.73,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2025-02-01T00:00:00Z,8244.288,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2025-02-01T00:00:00Z,1116326.088,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2025-03-01T00:00:00Z,21726.759,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2025-03-01T00:00:00Z,2381248.284,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2025-04-01T00:00:00Z,25075.264,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2025-04-01T00:00:00Z,2332972.61,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2025-05-01T00:00:00Z,6623.459,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2025-05-01T00:00:00Z,584851.539,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2025-06-01T00:00:00Z,11458.691,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2025-06-01T00:00:00Z,914024.833,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2025-07-01T00:00:00Z,1487.994,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2025-07-01T00:00:00Z,282419.953,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2025-08-01T00:00:00Z,683.893,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2025-08-01T00:00:00Z,279148.864,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2025-09-01T00:00:00Z,1287.24,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2025-09-01T00:00:00Z,618148.339,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2025-10-01T00:00:00Z,11193.425,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2025-10-01T00:00:00Z,1539932.482,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2025-11-01T00:00:00Z,9135.924,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2025-11-01T00:00:00Z,1187513.058,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2026-01-01T00:00:00Z,9410.301,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2026-01-01T00:00:00Z,1076545.206,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2026-02-01T00:00:00Z,11052.561,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2026-02-01T00:00:00Z,1157355.532,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2026-03-01T00:00:00Z,41796.417,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2026-03-01T00:00:00Z,2591455.2,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2026-04-01T00:00:00Z,27873.959,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2026-04-01T00:00:00Z,1893589.812,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2026-05-01T00:00:00Z,20398.534,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2026-05-01T00:00:00Z,992857.65,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2026-06-01T00:00:00Z,16841.892,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2026-06-01T00:00:00Z,888614.02,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2026-07-01T00:00:00Z,12484.593,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2026-07-01T00:00:00Z,244715.924,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2026-08-01T00:00:00Z,6204.184,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2026-08-01T00:00:00Z,398831.001,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2026-09-01T00:00:00Z,9872.579,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2026-09-01T00:00:00Z,394815.861,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2026-10-01T00:00:00Z,21162.253,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2026-10-01T00:00:00Z,1173159.05,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_solar_mwh,2026-11-01T00:00:00Z,16608.671,month,spp
+iso_curtailment_monthly,spp:SPP,curtailed_wind_mwh,2026-11-01T00:00:00Z,1102668.739,month,spp
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2015-01-01T00:00:00Z,176902.90500000003,year,2015
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2016-01-01T00:00:00Z,267635.235,year,2016
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2017-01-01T00:00:00Z,363573.7699999999,year,2017
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2018-01-01T00:00:00Z,452493.084,year,2018
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2019-01-01T00:00:00Z,895928.3689999997,year,2019
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2020-01-01T00:00:00Z,1531365.313,year,2020
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2021-01-01T00:00:00Z,1441307.8179999997,year,2021
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2022-01-01T00:00:00Z,2432660.105,year,2022
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2023-01-01T00:00:00Z,2625412.711,year,2023
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2024-01-01T00:00:00Z,3400979.8790000007,year,2024
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2025-01-01T00:00:00Z,3736342.194999999,year,2025
+iso_curtailment_monthly,caiso:ISO,"curtailed_solar_mwh + curtailed_wind_mwh, January to November",2026-01-01T00:00:00Z,5599121.615999999,year,2026

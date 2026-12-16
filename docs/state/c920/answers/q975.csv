@@ -1,0 +1,7 @@
+# Chain 920, q975: How much of New Zealand's electricity came from water from January to September 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
+# Careful: Refused as asked: the table holds New Zealand's generation and demand in total and by island, no source.
+# emi_nz_generation_demand_monthly: Retrieved: 20261024T035846Z (UTC) by warehouse/connectors/emi_nz.py; the four files retrieved from 2026-10-24T03:54:31Z to 2026-10-24T03:55:42Z
+# emi_nz_generation_demand_monthly: Source: emi:generation_demand_trends Electricity Authority (New Zealand), Electricity Market Information, reports Generation trends (W_GG_C) and Demand trends (W_GD_C), https://www.emi.ea.govt.nz/Wholesale/Reports
+# emi_nz_generation_demand_monthly: File holds 846 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label

@@ -1,0 +1,50 @@
+ok   fedrev: 20 months, January 2025 to August 2026; 24 years, 2003 to 2026: said (['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08'], ['2003', '2004', '2005', '2006', '2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026']), figure (['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08'], ['2003', '2004', '2005', '2006', '2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'])
+ok   fedrev: 2025-01 as route 1: said 861383022.63, figure 861383022.63
+ok   fedrev: 2025-02 as route 1: said 1401659541.8700001, figure 1401659541.8700001
+ok   fedrev: 2025-03 as route 1: said 991195632.51, figure 991195632.51
+ok   fedrev: 2025-04 as route 1: said 1143812348.74, figure 1143812348.74
+ok   fedrev: 2025-05 as route 1: said 998399889.9200001, figure 998399889.9200001
+ok   fedrev: 2025-06 as route 1: said 954005786.71, figure 954005786.71
+ok   fedrev: 2025-07 as route 1: said 1284268049.95, figure 1284268049.95
+ok   fedrev: 2025-08 as route 1: said 1023171562.81, figure 1023171562.81
+ok   fedrev: 2025-09 as route 1: said 1370962984.74, figure 1370962984.74
+ok   fedrev: 2025-10 as route 1: said 980533177.65, figure 980533177.65
+ok   fedrev: 2025-11 as route 1: said 1028251908.8000001, figure 1028251908.8000001
+ok   fedrev: 2025-12 as route 1: said 1063375059.44, figure 1063375059.44
+ok   fedrev: 2026-01 as route 1: said 1095188017.09, figure 1095188017.09
+ok   fedrev: 2026-02 as route 1: said 1123985877.53, figure 1123985877.53
+ok   fedrev: 2026-03 as route 1: said 1291968564.6200001, figure 1291968564.6200001
+ok   fedrev: 2026-04 as route 1: said 1663601278.56, figure 1663601278.56
+ok   fedrev: 2026-05 as route 1: said 1963362699.71, figure 1963362699.71
+ok   fedrev: 2026-06 as route 1: said 1933457522.67, figure 1933457522.67
+ok   fedrev: 2026-07 as route 1: said 5809301740.21, figure 5809301740.21
+ok   fedrev: 2026-08 as route 1: said 1429333936.54, figure 1429333936.54
+ok   fedrev: 2003 without bids as route 1: said 4379554687.2, figure 4379554687.2
+ok   fedrev: 2004 without bids as route 1: said 4571230264.55, figure 4571230264.55
+ok   fedrev: 2005 without bids as route 1: said 5404355955.83, figure 5404355955.83
+ok   fedrev: 2006 without bids as route 1: said 6913917726.58, figure 6913917726.58
+ok   fedrev: 2007 without bids as route 1: said 6517632979.49, figure 6517632979.49
+ok   fedrev: 2008 without bids as route 1: said 8829717139.130001, figure 8829717139.130001
+ok   fedrev: 2009 without bids as route 1: said 4244980272.6000004, figure 4244980272.6000004
+ok   fedrev: 2010 without bids as route 1: said 5634510795.71, figure 5634510795.71
+ok   fedrev: 2011 without bids as route 1: said 6575059110.38, figure 6575059110.38
+ok   fedrev: 2012 without bids as route 1: said 5840305048.17, figure 5840305048.17
+ok   fedrev: 2013 without bids as route 1: said 6091307743.38, figure 6091307743.38
+ok   fedrev: 2014 without bids as route 1: said 6350930063.65, figure 6350930063.65
+ok   fedrev: 2015 without bids as route 1: said 3826645325.26, figure 3826645325.26
+ok   fedrev: 2016 without bids as route 1: said 2562124476.45, figure 2562124476.45
+ok   fedrev: 2017 without bids as route 1: said 3547948755.34, figure 3547948755.34
+ok   fedrev: 2018 without bids as route 1: said 4905666311.69, figure 4905666311.69
+ok   fedrev: 2019 without bids as route 1: said 5269783534.05, figure 5269783534.05
+ok   fedrev: 2020 without bids as route 1: said 3510983805.86, figure 3510983805.86
+ok   fedrev: 2021 without bids as route 1: said 5497922218.18, figure 5497922218.18
+ok   fedrev: 2022 without bids as route 1: said 10956995825.37, figure 10956995825.37
+ok   fedrev: 2023 without bids as route 1: said 9360025293.56, figure 9360025293.56
+ok   fedrev: 2024 without bids as route 1: said 9108744464.0, figure 9108744464.0
+ok   fedrev: 2025 without bids as route 1: said 8558085433.91, figure 8558085433.91
+ok   fedrev: 2026 without bids as route 1: said 11336252627.73, figure 11336252627.73
+ok   fedrev: said: $4.0 billion bid in Lea and Eddy in July 2026; July $5.8 billion, the largest of 284 months from January 2003; May 2008 $3.8 billion next: said (4.0, 5.8, 1, 284, '2003-01', '2008-05', 3.8), figure (4.0, 5.8, 1, 284, '2003-01', '2008-05', 3.8)
+ok   fedrev: said: without bids $11.3 billion January to August 2026, 32% more than 2025, the most of 24 years; 2022 next ($11.0); oil royalties 38% more: said (11.3, 32, 1, 24, '2022', 11.0, 38, '2026'), figure (11.3, 32, 1, 24, '2022', 11.0, 38, '2026')
+ok   fedrev: Lea and Eddy each: said (2.25, 1.76), figure (2.25, 1.76)
+ok   fedrev: bars 2015 to 2026, 2022 at row 7: said ('2015', '2026', '2022'), figure ('2015', '2026', '2022')
+ok   fedrev: said: bids $5.0 billion in 2026, $0.1 billion in 2025: said (5.0, 0.1), figure (5.0, 0.1)

@@ -1,0 +1,7 @@
+# Chain 920, q958: Did Germany bring in more electricity from its neighbours than it sent them in 2026 so far, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
+# Careful: Refused as asked: the table holds Germany's generation by source and its grid load, no imports or exports.
+# smard_germany_monthly: Retrieved: 20261024T024634Z (UTC) by warehouse/connectors/smard_germany.py; the answer retrieved 2026-10-24T02:45:34Z
+# smard_germany_monthly: Source: smard:market_data_month Bundesnetzagentur, SMARD market data, https://www.smard.de/en/downloadcenter/download-market-data
+# smard_germany_monthly: File holds 1800 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label

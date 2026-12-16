@@ -1,0 +1,40 @@
+ok   cutback: every year 2015 to 2026; every month January to November of 2025 and 2026: said (True, True), figure (True, True)
+ok   cutback: January to November 2015 as route 1: said 176902.90500000003, figure 176902.90500000003
+ok   cutback: January to November 2016 as route 1: said 267635.235, figure 267635.235
+ok   cutback: January to November 2017 as route 1: said 363573.7699999999, figure 363573.7699999999
+ok   cutback: January to November 2018 as route 1: said 452493.084, figure 452493.084
+ok   cutback: January to November 2019 as route 1: said 895928.3689999997, figure 895928.3689999997
+ok   cutback: January to November 2020 as route 1: said 1531365.313, figure 1531365.313
+ok   cutback: January to November 2021 as route 1: said 1441307.8179999997, figure 1441307.8179999997
+ok   cutback: January to November 2022 as route 1: said 2432660.105, figure 2432660.105
+ok   cutback: January to November 2023 as route 1: said 2625412.711, figure 2625412.711
+ok   cutback: January to November 2024 as route 1: said 3400979.8790000007, figure 3400979.8790000007
+ok   cutback: January to November 2025 as route 1: said 3736342.194999999, figure 3736342.194999999
+ok   cutback: January to November 2026 as route 1: said 5599121.615999999, figure 5599121.615999999
+ok   cutback: 2025-01 as route 1: said 130266.95, figure 130266.95
+ok   cutback: 2025-02 as route 1: said 502516.387, figure 502516.387
+ok   cutback: 2025-03 as route 1: said 919019.539, figure 919019.539
+ok   cutback: 2025-04 as route 1: said 738184.8, figure 738184.8
+ok   cutback: 2025-05 as route 1: said 451682.969, figure 451682.969
+ok   cutback: 2025-06 as route 1: said 255878.586, figure 255878.586
+ok   cutback: 2025-07 as route 1: said 145458.389, figure 145458.389
+ok   cutback: 2025-08 as route 1: said 130107.431, figure 130107.431
+ok   cutback: 2025-09 as route 1: said 179634.166, figure 179634.166
+ok   cutback: 2025-10 as route 1: said 256402.56399999998, figure 256402.56399999998
+ok   cutback: 2025-11 as route 1: said 27190.413999999997, figure 27190.413999999997
+ok   cutback: the months of 2025 add to the year: said 3736342.195, figure 3736342.194999999
+ok   cutback: 2026-01 as route 1: said 26572.864, figure 26572.864
+ok   cutback: 2026-02 as route 1: said 242714.114, figure 242714.114
+ok   cutback: 2026-03 as route 1: said 774414.8840000001, figure 774414.8840000001
+ok   cutback: 2026-04 as route 1: said 1459998.034, figure 1459998.034
+ok   cutback: 2026-05 as route 1: said 1448984.5099999998, figure 1448984.5099999998
+ok   cutback: 2026-06 as route 1: said 600082.394, figure 600082.394
+ok   cutback: 2026-07 as route 1: said 241070.892, figure 241070.892
+ok   cutback: 2026-08 as route 1: said 154937.1, figure 154937.1
+ok   cutback: 2026-09 as route 1: said 166629.459, figure 166629.459
+ok   cutback: 2026-10 as route 1: said 182465.163, figure 182465.163
+ok   cutback: 2026-11 as route 1: said 301252.20200000005, figure 301252.20200000005
+ok   cutback: the months of 2026 add to the year: said 5599121.615999999, figure 5599121.615999999
+ok   cutback: said: 5.6 million MWh, the most of the twelve years from 2015; 50% more than 2025's 3.7; 2015 0.18: said (5.6, '2026', 12, 50, 3.7, 0.18), figure (5.6, '2026', 12, 50, 3.7, 0.18)
+ok   cutback: said: 6.5% against 5.0% over ten months (November 2026 has no share); output +6.7%; local 82%: said (6.5, 5.0, 10, '11', 6.7, 82), figure (6.5, 5.0, 10, '11', 6.7, 82)
+ok   cutback: 2026's largest month is April, 1.46 million MWh: said ('04', 1.46), figure ('04', 1.46)

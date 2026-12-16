@@ -1,0 +1,23 @@
+# Chain 920, q909: Which region's use of electricity rose the most in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:38:18Z
+# Careful: EIA-930's demand by region (MWh over the hours, UTC), 1 to 14 December of each year, over the hours held in both. Five of the 13 regions (the Carolinas, the Midwest, the Northwest, the Southeast, the Southwest) have no demand rows in these days.
+# eia930_region_hourly: Retrieved: 20261215T180610Z (UTC) by warehouse/connectors/eia930_region_hourly.py
+# eia930_region_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_region_hourly: File holds 3091125 rows, 2018-07-01T04:00:00Z to 2026-12-16T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_region_hourly,eia930:CAL,"demand_mw, sum",2025-12-01T00:00:00Z,9724921.0,1 to 14 December (MWh),2025
+eia930_region_hourly,eia930:CAL,"demand_mw, sum",2026-12-01T00:00:00Z,9639807.0,1 to 14 December (MWh),2026
+eia930_region_hourly,eia930:CENT,"demand_mw, sum",2025-12-01T00:00:00Z,12022827.0,1 to 14 December (MWh),2025
+eia930_region_hourly,eia930:CENT,"demand_mw, sum",2026-12-01T00:00:00Z,11091220.0,1 to 14 December (MWh),2026
+eia930_region_hourly,eia930:FLA,"demand_mw, sum",2025-12-01T00:00:00Z,8699699.0,1 to 14 December (MWh),2025
+eia930_region_hourly,eia930:FLA,"demand_mw, sum",2026-12-01T00:00:00Z,9472966.0,1 to 14 December (MWh),2026
+eia930_region_hourly,eia930:MIDA,"demand_mw, sum",2025-12-01T00:00:00Z,36453057.0,1 to 14 December (MWh),2025
+eia930_region_hourly,eia930:MIDA,"demand_mw, sum",2026-12-01T00:00:00Z,32249009.0,1 to 14 December (MWh),2026
+eia930_region_hourly,eia930:NE,"demand_mw, sum",2025-12-01T00:00:00Z,5094597.0,1 to 14 December (MWh),2025
+eia930_region_hourly,eia930:NE,"demand_mw, sum",2026-12-01T00:00:00Z,4427957.0,1 to 14 December (MWh),2026
+eia930_region_hourly,eia930:NY,"demand_mw, sum",2025-12-01T00:00:00Z,6293599.0,1 to 14 December (MWh),2025
+eia930_region_hourly,eia930:NY,"demand_mw, sum",2026-12-01T00:00:00Z,5451944.0,1 to 14 December (MWh),2026
+eia930_region_hourly,eia930:TEN,"demand_mw, sum",2025-12-01T00:00:00Z,7281334.0,1 to 14 December (MWh),2025
+eia930_region_hourly,eia930:TEN,"demand_mw, sum",2026-12-01T00:00:00Z,6259195.0,1 to 14 December (MWh),2026
+eia930_region_hourly,eia930:TEX,"demand_mw, sum",2025-12-01T00:00:00Z,15775215.0,1 to 14 December (MWh),2025
+eia930_region_hourly,eia930:TEX,"demand_mw, sum",2026-12-01T00:00:00Z,16093540.0,1 to 14 December (MWh),2026

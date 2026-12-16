@@ -1,0 +1,138 @@
+{
+ "id": "worldoil_bars",
+ "kind": "bars",
+ "title": "How much less crude oil each Gulf producer pumped in May 2026 than in February",
+ "titleLines": 2,
+ "source": "Oman, the eighth, rose from 1.03 to 1.09 million b/d. Source: US Energy Information Administration, international energy statistics, crude oil including lease condensate, via ERW (eia_world_oil_monthly); June 2026 the newest month held; 2026 figures subject to EIA's revision.",
+ "rows": [
+  {
+   "label": "Saudi Arabia",
+   "value": 4.13,
+   "display": "4.13",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Saudi Arabia"
+  },
+  {
+   "label": "Iraq",
+   "value": 3.141,
+   "display": "3.14",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Iraq"
+  },
+  {
+   "label": "Kuwait",
+   "value": 2.055,
+   "display": "2.06",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Kuwait"
+  },
+  {
+   "label": "UAE",
+   "value": 1.352,
+   "display": "1.35",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "UAE"
+  },
+  {
+   "label": "Qatar",
+   "value": 1.073,
+   "display": "1.07",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Qatar"
+  },
+  {
+   "label": "Iran",
+   "value": 0.97,
+   "display": "0.97",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Iran"
+  },
+  {
+   "label": "Bahrain",
+   "value": 0.161,
+   "display": "0.16",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Bahrain"
+  }
+ ],
+ "yMax": 5,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 1,
+   "label": "1"
+  },
+  {
+   "v": 2,
+   "label": "2"
+  },
+  {
+   "v": 3,
+   "label": "3"
+  },
+  {
+   "v": 4,
+   "label": "4"
+  },
+  {
+   "v": 5,
+   "label": "5 million b/d"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "million b/d less:"
+ },
+ "holdRow": 0,
+ "notes": [
+  {
+   "i": 0,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "10.8 to 6.6"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q964",
+  "cut_million_b_d": {
+   "Saudi Arabia": 4.13,
+   "Iraq": 3.141,
+   "Kuwait": 2.055,
+   "UAE": 1.352,
+   "Qatar": 1.0733000000000001,
+   "Iran": 0.97,
+   "Bahrain": 0.161,
+   "Oman": -0.063106
+  }
+ }
+}

@@ -1,0 +1,21 @@
+# Chain 920, q957: How much electricity did the Netherlands make from the wind in the newest month held, against the same month a year before?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
+# Careful: In part: the newest month held is July 2026. Statistics Netherlands (CBS), monthly electricity balance, net production by source (MWh).
+# cbs_netherlands_electricity_monthly: Retrieved: 20261024T025350Z (UTC) by warehouse/connectors/cbs_electricity.py; the zip retrieved 2026-10-24T02:51:52Z
+# cbs_netherlands_electricity_monthly: Source: cbs:84575NED Statistics Netherlands (CBS), table 84575NED, https://dataportal.cbs.nl/detail/CBS/84575NED
+# cbs_netherlands_electricity_monthly: File holds 8880 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+cbs_netherlands_electricity_monthly,cbs:nl,net_wind,2026-07-01T00:00:00Z,1845000.0,month (MWh),now
+cbs_netherlands_electricity_monthly,cbs:nl,net_wind_offshore,2026-07-01T00:00:00Z,851000.0,month (MWh),now
+cbs_netherlands_electricity_monthly,cbs:nl,net_wind_onshore,2026-07-01T00:00:00Z,993000.0,month (MWh),now
+cbs_netherlands_electricity_monthly,cbs:nl,net_solar,2026-07-01T00:00:00Z,4116000.0,month (MWh),now
+cbs_netherlands_electricity_monthly,cbs:nl,net_natural_gas,2026-07-01T00:00:00Z,2977000.0,month (MWh),now
+cbs_netherlands_electricity_monthly,cbs:nl,net_production,2026-07-01T00:00:00Z,11350000.0,month (MWh),now
+cbs_netherlands_electricity_monthly,cbs:nl,net_consumption,2026-07-01T00:00:00Z,9729000.0,month (MWh),now
+cbs_netherlands_electricity_monthly,cbs:nl,net_wind,2025-07-01T00:00:00Z,1605000.0,month (MWh),year_before
+cbs_netherlands_electricity_monthly,cbs:nl,net_wind_offshore,2025-07-01T00:00:00Z,737000.0,month (MWh),year_before
+cbs_netherlands_electricity_monthly,cbs:nl,net_wind_onshore,2025-07-01T00:00:00Z,868000.0,month (MWh),year_before
+cbs_netherlands_electricity_monthly,cbs:nl,net_solar,2025-07-01T00:00:00Z,3606000.0,month (MWh),year_before
+cbs_netherlands_electricity_monthly,cbs:nl,net_natural_gas,2025-07-01T00:00:00Z,3662000.0,month (MWh),year_before
+cbs_netherlands_electricity_monthly,cbs:nl,net_production,2025-07-01T00:00:00Z,10684000.0,month (MWh),year_before
+cbs_netherlands_electricity_monthly,cbs:nl,net_consumption,2025-07-01T00:00:00Z,9245000.0,month (MWh),year_before

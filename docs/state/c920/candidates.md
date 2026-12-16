@@ -2567,3 +2567,295 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y42.md`. The round is 
 - **Why now:** the turn of the year, and Texas's load growth.
 - **Source line:** ERCOT, hourly native load by weather zone.
 - **Two charts:** `westzone_run` (each month, West against Far West) and `westzone_bars` (the eight zones).
+
+## Part AS: the 20 answers (q841 to q860)
+
+- **Answers:** questions in `questions_as.md`, written before any table was opened. The tables are the ones that only one question had used, each held to November or December 2026. Answers in `answers/q841` to `q860` (CSV, Python and Stata) and `answersAS.json`.
+- **Route 2:** `count_csv_as.py`, committed before route 1's code was written. After the chart rows: 768 figures, 0 differ.
+- **Refused as asked:** q855, in effect. CAISO's queue as held lists no request dated after 2 March 2023.
+- **Answered in part, each by name in route 2's header:**
+  - q841, q848, q850 and q860: no December 2025 held;
+  - q851: the emissions table ends 17 November 2026;
+  - q852: real-time prices for four load zones only;
+  - q853: ERCOT's queue holds no withdrawn projects;
+  - q858: October and November 2026 only.
+- **Scored for round Y43:** q857, q852, q853, q842, q859, q847, q858, q860 and q851.
+
+## Round Y43: two kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y43.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+
+### Y35 (q852): Texas's wholesale power at half last December's price
+
+- **The one sentence:** ERCOT's wholesale real-time price in its West, North and South load zones was about half on 1 to 12 December 2026 what it was on the same days of 2025, and December 2025's spikes nearly vanished; Houston fell a fifth.
+- **The numbers:**
+  - West: $26.37 a MWh on average, against $55.32;
+  - medians: down 42%, 42% and 48% in the West, North and South;
+  - quarter-hours above $100 in the West: 100 in 2025, 7 in 2026.
+- **Why now:** winter prices, read in the week before Christmas.
+- **Not checked:** the price of gas, or the wind. Neither is held for those days of 2025 in a usable form.
+- **Source line:** ERCOT real-time settlement point prices by load zone. A wholesale price, not a bill.
+- **Two charts:** `texprice_bars` (four zones, both years) and `texprice_run` (each day in the West zone).
+
+### Y36 (q853): gas is this year's largest request to connect to ERCOT
+
+- **The one sentence:** of the requests to connect to ERCOT dated 1 January to 14 December 2026 and still in its queue, gas is the largest kind, 46.3 GW, against 23.4 GW of 2025's; batteries and solar fell.
+- **The numbers:**
+  - batteries: 31.8 GW to 16.7 GW;
+  - solar: 28.4 GW to 22.7 GW;
+  - wind: 12.6 GW to 7.9 GW.
+- **Survivors only.** Withdrawn requests are not held. 2025's figures are lower bounds, and the doubling is an upper bound.
+- **Why now:** the year's end, and the turn back to gas.
+- **Source line:** ERCOT's generation interconnection queue, read 14 December 2026. A request is not a plant.
+- **Two charts:** `ercotq_bars` (kinds, both years) and `ercotq_run` (gas added up month by month).
+
+## Part AT: the 20 answers (q861 to q880)
+
+- **Answers:** questions in `questions_at.md`, written before any table was opened. The tables are held to November or December 2026, and four questions look ahead to 2027. Answers in `answers/q861` to `q880` (CSV, Python and Stata) and `answersAT.json`.
+- **Route 2:** `count_csv_at.py`, committed before route 1's code was written. After the chart rows: 918 figures, 0 differ.
+- **A fault both routes shared, found by batch44's check before any reader:** `eia_steo_forecasts` keeps each release, and q875 had averaged October's and November's together. Both routes now take the November release only (route 2 mended first).
+- **Refused as asked:** none.
+- **Answered in part, each by name in route 2's header:**
+  - q861: no reserve margin held;
+  - q865: real-time basis only (day-ahead ends 20 October 2026);
+  - q867: only 3 of 1 to 13 December 2025 held, so 2024 stands in;
+  - q870: CAISO's own series holds 2025 and 2026 only;
+  - q872: ERCOT's battery stack ends October 2026;
+  - q873: tonnes, no MWh;
+  - q874: no index for electricity prices, none before October 2026;
+  - q880: listed energy companies, not only utilities; seven report both quarters.
+- **Scored for round Y44:** q868, q871, q869, q872, q878, q876, q879, q875 and q877.
+
+## Round Y44: two kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y44.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+
+### Y37 (q872): a Texas battery's earnings, and where they went
+
+- **The one sentence:** in the ERW's model, a four-hour battery at ERCOT's hub average could have earned $5,831 a MW in October 2026, the least of nine Octobers and under half of every October from 2018 to 2023; almost all of the fall is in reserve services, while trading energy earned about twice what it did in 2021.
+- **The numbers:**
+  - reserves: $27,547 a MW in October 2021, $1,843 in October 2026;
+  - trading energy: $1,939 and $3,988;
+  - totals: $13,661 to $29,486 in each October from 2018 to 2023; October 2026 holds 30 days.
+- **What the readers got wrong, and the post caused:** they read "day-ahead market" as energy arbitrage alone. The model co-optimizes energy and reserves at day-ahead prices; it is not perfect foresight. The post must say reserves are in it.
+- **Why now:** the year's end, when storage plans for the next year are set; October 2026 is the last month the model holds.
+- **Source line:** ERW battery revenue model on ERCOT's day-ahead energy and ancillary service prices. A model on public prices, not a battery's books.
+- **Two charts:** `battery_bars` (each October's total) and `battery_run` (reserves and trading energy, each October).
+
+### Y38 (q878): gas pipeline capacity due in 2027
+
+- **The one sentence:** gas pipeline projects due in service in 2027 would add 28.8 billion cubic feet a day of capacity, against 16.8 billion due in 2026, the most since 2008 (44.6), and 18.5 billion of 2027's is already under construction.
+- **The numbers:**
+  - 2027 by stage: under construction 18.5, approved 6.0, on hold 2.1, applied for 1.9, announced 0.3;
+  - LNG export: 20.8 billion of 2027's;
+  - 2028 and 2029: 26.0 and 25.3 billion due.
+- **Not checked:** whether projects in series count the same gas twice (the table holds no route).
+- **Why now:** the turn of the year, with 2027's build the largest since 2008.
+- **Source line:** EIA's natural gas pipeline projects, the tracker of August 2026. Capacity, not flow; cancelled and denied projects left out.
+- **Two charts:** `pipes27_bars` (2027 by stage against all of 2026's) and `pipes27_run` (capacity by year in service, 2005 to 2031).
+
+## Part AU: the 20 answers (q881 to q900)
+
+- **Answers:** questions in `questions_au.md`, written before any table was opened, in four groups: Christmas week as forecast, this December on the grid, 2026 in review, and 2027 ahead. Answers in `answers/q881` to `q900` (CSV, Python and Stata) and `answersAU.json`.
+- **Route 2:** `count_csv_au.py`, committed before route 1's code was written. After the chart rows: 825 figures, 0 differ.
+- **Faults found before any reader, mended in route 2 first:**
+  - q887: CAISO's AS_CAISO region clears at $0 in nearly every hour, so both regions are reported by name;
+  - q888: CAISO changed publications at the new year, so curtailment only is compared;
+  - q893: CAISO's records mix two sources, so each record's source is named;
+  - q885: December is set against every November day held.
+- **Refused as asked:** none.
+- **Answered in part, each by name in route 2's header:**
+  - q881: forecasts kept from 26 November 2026;
+  - q884: market transfers from 10 November 2026, so no December 2025;
+  - q885: day-ahead energy from 23 September 2026;
+  - q890: CAISO and SPP only;
+  - q893: shares and carbon, no MW and no batteries;
+  - q894: demand from 26 August 2026;
+  - q895 and q896: two grids, or nine places;
+  - q897: one report, ERCOT's CDR of December 2025;
+  - q898: revisions between filings, not growth.
+- **Scored for round Y45:** q891, q889, q886, q895, q893, q897, q881, q890 and q899.
+
+## Round Y45: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y45.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). T3 (q889, the lower 48's batteries) was stopped and passed on enough, but is not kept: EIA-930's lower-48 battery output leaves out most of California's batteries, and regions began reporting during the year.
+
+### Y39 (q895): California's curtailment in 2026
+
+- **The one sentence:** California's grid operator cut back 5.6 million MWh of wind and solar from January to November 2026, the most of any year since at least 2015 and 50% more than in 2025.
+- **The numbers:**
+  - Share: over the ten months both years hold (January to October), 6.5% of what wind and solar could have given was cut back, against 5.0%, while their output rose 6.7%.
+  - Reasons: local limits made up 82% of 2026's cut-backs, against 84% in 2025.
+  - Earlier years: 0.18 million MWh in 2015, 1.53 million in 2020, 3.74 million in 2025; 2026's largest month was April, with 1.46 million.
+- **What the readers got right:** a total without a share could be fleet growth. The share answers it.
+- **Why now:** the year in review; 2026 is the most of the twelve years held.
+- **Source line:** CAISO's reported wind and solar curtailments: to 2025 its production and curtailments workbook, from 2026 its Daily Renewable Report.
+- **Two charts:** `cutback_bars` (January to November of each year, 2015 to 2026) and `cutback_run` (each month, 2026 against 2025).
+
+## Part AV: the 20 answers (q901 to q920)
+
+- **Answers:** questions in `questions_av.md`, written before any table was opened, in four groups: California this December, the wider grid this December, oil and fuel before the holidays, and the year and the next. Answers in `answers/q901` to `q920` (CSV, Python and Stata) and `answersAV.json`, built by `build_av.py`.
+- **Route 2:** `count_csv_av.py`, committed before route 1's code was written. After the chart rows: 919 figures, 0 differ.
+- **Faults found before any reader:**
+  - q914: EIA prices diesel for 11 places only (the US, its fuel regions and California), so the sentence was narrowed from "everywhere EIA prices it";
+  - q909: five of EIA's 13 regions hold no demand rows in these days, named in the answer.
+- **Refused as asked:** q917 (`eia_petroleum_supply_weekly` holds no jet fuel supplied) and q919 (`eia_steo_forecasts` holds no quantity of electricity sold).
+- **Answered in part, each by name in route 2's header:** q901 (three zones summed), q902 (supply other than batteries), q904 (load from a second table), q911 (from 13 September 2026), q912 (one side of each pair), q920 (no propane: WTI and Brent).
+- **Asked again by mistake:** q916 repeats q141 (J1, the reserve) and q914 repeats q50 (E1, diesel) in substance; the title check missed both.
+- **Scored for round Y46:** q916, q914, q905, q902, q908, q901, q920, q911 and q903.
+
+## Round Y46: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y46.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). T1 (q916, the reserve) and T3 (q914, diesel) survive R0, all nine readers stopping for each, but both repeat findings already kept and filmed, J1 and E1; the round adds readers to them and nothing to film. T4 (q905) is not growth: about 64% of days against 63%, and fewer in September and October of 2026 than of 2025. T8 (q901) is partly curtailment: CAISO reported 53,705 MWh of solar curtailed in 2026's fourteen days against 7,548.
+
+### Y40 (q902): California's wind and net imports this December
+
+- **The one sentence:** California made nearly three times as much wind power from 1 to 15 December 2026 as on the same days of 2025, and took less than half as much power from its neighbours.
+- **The numbers:**
+  - Wind: 1.34 million MWh against 0.46 million (2.9 times), 16% of the supply against 5%.
+  - Net imports: 1.02 million MWh against 2.41 million, 12% of the supply against 27%; below zero (power sent out) in 40 hours of 2026, none of 2025.
+  - Gas 33% against 29%; solar 20% against 16%; total supply 3.8% less.
+  - A second publication agrees on wind: CAISO's Daily Renewable Report gives 1.25 million MWh for 1 to 14 December 2026, against 0.42 million in the 2025 workbook (q888).
+- **What the readers got right:** they asked what replaced the imports. The table says wind; it does not say why (a windy fortnight, Northwest hydro, prices).
+- **Why now:** this December, against last.
+- **Source line:** CAISO, Today's Outlook, supply by source each hour, via ERW (caiso_fuel_supply); imports are net.
+- **Two charts:** `calwind_bars` (wind and net imports, both years) and `calwind_run` (wind each day, 2026 against 2025).
+
+## Part AW: the 20 answers (q921 to q940)
+
+- **Answers:** questions in `questions_aw.md`, written before any table was opened, in four groups: the plants of 2026 and 2027, the grid this December, money at the year's end, and further ahead. Answers in `answers/q921` to `q940` (CSV, Python and Stata) and `answersAW.json`, built by `build_aw.py`.
+- **Route 2:** `count_csv_aw.py`, committed before route 1's code was written. After the chart rows: 507 figures, 0 differ.
+- **Faults found before any reader:**
+  - AEO2026's price tables hold a nominal series beside the 2025-dollar series; route 2 first took one by row order, and both routes now name the 2025 dollars (q936 gives the nominal change beside it);
+  - EIA's daily nuclear file skips 26 November 2026; runs of days off now hold across an absence of up to seven days, and Palisades, back on EIA's list since September 2025, is flagged as relisted (q924);
+  - one planning area of the latest FERC-714 filings starts at 2024; q938 compares 2026 with 2030 for every area.
+- **Refused as asked:** q925 (`ercot_interconnection_queue` holds no withdrawn position) and q940 (`ercot_transmission_projects` is ERCOT's no-cost file).
+- **Answered in part, each by name in route 2's header:** q926 (Texas's share from EIA's Texas region, a second table), q927 (utility areas and zones, not cities; to 26 November), q930 (each region over the hours it holds), q931 (filings of parents and subsidiaries both counted), q933 (by the state where a pipeline ends), q935 (generation, not use), q937 (renewables together), q938 (a sum of filings that overlap).
+- **Asked again by mistake:** q928 repeats q64 (F3, West Texas below zero) from another table; the table check missed it, and a topic check against the kept findings' titles is added before Part AX.
+- **Scored for round Y47:** q928, q921, q932, q939, q936, q929, q926, q930 and q927.
+
+## Round Y47: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y47.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. T1 (q928) met the rule for the trade (six pass-ons) but repeats F3: the round adds readers to F3, the West hub's hours below zero for each year from 2015 (1,056.5 in 2026, the most of twelve years), and nothing to film. T7 (q936) stopped every outsider and no professional, with no pass-on. T8 (q929) leads with a record month in a year that fell 3%. T11 (q930) is utility-scale solar only.
+
+### Y41 (q939): the Texas region's price of electricity in EIA's 2026 outlook
+
+- **The one sentence:** In EIA's 2026 outlook, the average price of electricity in its Texas region rises 14% after inflation from 2026 to 2030, the most of its 25 regions, while the US average falls.
+- **The numbers:**
+  - The Texas Reliability Entity region: 9.2 cents a kWh in 2026, 10.5 cents in 2030 (2025 dollars), 14%; 9.7 cents in 2025, so 7.8% against 2025.
+  - The US: 13.5 cents in 2026, 13.1 in 2030, 2.5% less.
+  - Of the Texas region's 1.26 cents, generation is 1.02 (5.44 to 6.46 cents), transmission 0.13 and distribution 0.12; in the US, generation falls from 7.47 to 6.79 cents.
+  - The gas price paid by the Texas region's power plants: $3.76 to $4.35 per MMBtu in the same case.
+- **What the readers got right:** "the government expects" oversold a projection; the region is not the state.
+- **Why now:** the turn of the year, when the years ahead are read; the companion of Y26 (q738), the same region's sales.
+- **Source line:** EIA, Annual Energy Outlook 2026, Table 54, the Counterfactual Baseline case, via ERW (eia_aeo_emm_regions); in 2025 dollars; a projection.
+- **Be careful about:** the Counterfactual Baseline case (AEO2026 names no Reference case); the Electricity Market Module's Texas Reliability Entity region, not the state and not ERCOT; 2026 is a low year in the case (9.2 cents against 9.7 in 2025), so both years are given.
+- **Two charts:** `trepr_bars` (the Texas region and the US, 2026 and 2030) and `trepr_run` (each year, 2025 to 2050, both, the axis from 0). The map proposes three measures: (1) the change 2026 to 2030 by region; (2) the 2030 price by region; (3) the generation part's change by region. None is drawn: the 25 regions cross state lines (Y26's reason).
+
+## Part AX: the 20 answers (q941 to q960)
+
+- **Answers:** questions in `questions_ax.md`, written before any table was opened. Each sets the year so far against the same span of 2025, the span each table holds, since every public table that reaches December was asked in Parts AR to AW. Four groups: the year's weather, Europe's year, the Americas' year, and fuel, credits and trade. Answers in `answers/q941` to `q960` (CSV, Python and Stata) and `answersAX.json`, built by `build_ax.py`.
+- **Route 2:** `count_csv_ax.py`, committed before route 1's code was written. After q949's extension: 472 figures, 0 differ.
+- **Faults found before any reader:**
+  - RTE's `physical_exchanges` is negative when France sends power out; both routes check the sign against the balance, which closes to within 0.15% (q944);
+  - Energy-Charts gives Italy's rows at 15 minutes and at one hour; each row is weighted by its own interval (q947);
+  - 2025 began on a Wednesday, so it holds 26 Wednesdays to June against 25 in 2026 (q959).
+- **Refused as asked:** q958 (`smard_germany_monthly` holds generation and load, no imports or exports).
+- **Answered in part, each by name in route 2's header:** q941 (September the newest month; NOAA's 1901 to 2000 mean), q942 (population-weighted degree days for the lower 48), q944 (physical flows), q957 (July the newest month).
+- **Scored for round Y48:** q949, q954, q947, q960, q942, q950, q956, q946 and q944.
+
+## Round Y48: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y48.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Seven readers called "this year" stale for spans that end before December; from Part AY on, a title names its span. T11 (q946, Spain's sun passing the wind) was not safe for the whole year: a fourth quarter like 2025's would put wind back ahead, 59.2 TWh against 58.4.
+
+### Y42 (q949): Norway imported more electricity than in any year held
+
+- **The one sentence:** From January to September 2026 Norway, which sent out more electricity than it took in over those months in 25 of the 34 years held, took in more than in those months of any year since 1993.
+- **The numbers:**
+  - Imports: 13.5 TWh, the most of the 34 years held (7.9 TWh in 2025; the next highest is 2010, with 11.4 TWh).
+  - Exports: 17.3 TWh, against 25.3 in 2025, 32% less.
+  - Net exports: 3.8 TWh, against 17.3, the lowest since 2019; a net importer in February, March and April 2026, in no month of 2025.
+  - Gross use: 104.8 TWh, 4.2% more, also the most of the 34 years (next 2021, 101.6).
+  - Hydro output: 95.9 TWh against 106.7, 10% less, the least since 2022.
+- **What the readers got right:** "sold far less" was net, not gross; the table does not say why hydro fell.
+- **Why now:** the winter, when Europe leans on Nordic hydro; the year's turn.
+- **Source line:** Statistics Norway (SSB), monthly electricity balance, via ERW (ssb_norway_electricity_monthly).
+- **Be careful about:** imports and exports are physical flows in Statistics Norway's balance, not sales contracts. The table holds no reservoir levels, rain or prices; nothing is said of why hydro output fell.
+- **Two charts:** `notrade_bars` (imports and exports, 2025 and 2026) and `notrade_run` (imports and exports, January to September of each year, 1993 to 2026, the axis from 0). No map: one country.
+
+## Part AY: the 20 answers (q961 to q980)
+
+- **Answers:** questions in `questions_ay.md`, written before any table was opened; each names its span (round Y48's lesson). Three groups: fuel bought and sold, power at home, power abroad. Answers in `answers/q961` to `q980` (CSV, Python and Stata) and `answersAY.json`, built by `build_ay.py`.
+- **Route 2:** `count_csv_ay.py`, committed before route 1's code was written. After q964's extension: 698 figures, 0 differ.
+- **Faults found before any reader:** BCRP's Peru table holds a national total row beside its 24 regions; a first count summed all 25 (q980, mended in route 2 before route 1). EIA's world oil statistics end in June 2026, so q964 is January to June.
+- **Refused as asked:** q970 (`eia_refinery_weekly` holds inputs, no gasoline made), q975 (New Zealand's table holds no source), q976 (Destatis holds July 2026 alone).
+- **Answered in part, each by name:** q961, q962, q963, q964, q965, q968, q969, q972, q973, q977.
+- **Scored for round Y49:** q964, q969, q961, q974, q971, q966, q963, q979 and q978.
+
+## Round Y49: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y49.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. With every span named in the title, no reader called a span "this year" stale.
+
+### Y43 (q964): the world's crude oil fell faster than ever, in three months, all of it in the Gulf
+
+- **The one sentence:** From February to May 2026 the world's oil wells cut their output by 12.8 million barrels a day, more than in any three months since EIA's records begin in 1973, and all of it was in eight Gulf producers.
+- **The numbers:**
+  - World: 86.8 million barrels a day in February 2026, 74.0 million in May (the lowest month since October 2020), 78.4 million in June.
+  - The largest fall of any other year, over three months: March to June 2020, 12.1 million.
+  - Eight Gulf producers (Iraq, Saudi Arabia, Kuwait, the UAE, Qatar, Iran, Oman, Bahrain): 28.5 million in February, 15.6 million in May, 19.5 million in June; the rest of the world changed by 22 thousand barrels a day from February to May.
+  - Cuts, February to May: Saudi Arabia 4.13 million (10.76 to 6.63), Iraq 3.14, Kuwait 2.06, the UAE 1.35, Qatar 1.07, Iran 0.97, Bahrain 0.16; Oman rose, 1.03 to 1.09.
+  - January to June as a whole: 79.2 million against 83.1 in 2025, 3.97 million less, the third largest first-half fall of 53 years compared (after 1975 and 1982; 2020: 3.55).
+- **What the readers got right:** the post gave no cause, and the table holds none; the timing is what the table adds. First-half figures are old news by December; the kept form leads with the record and the months.
+- **Why now:** the year's turn, and the reviews of 2026's oil market.
+- **Source line:** US Energy Information Administration, international energy statistics, crude oil including lease condensate, via ERW (eia_world_oil_monthly).
+- **Be careful about:** crude oil including lease condensate, not all liquids; EIA's 2026 estimates are subject to revision; nothing is said of why.
+- **Two charts:** `worldoil_run` (the world and the eight Gulf producers each month, January 2025 to June 2026, the axis from 0) and `worldoil_bars` (each Gulf producer's cut, February to May 2026; Oman's rise named in the source line). Specs `build_specs_ay.py`, 41 checks, 0 differ. A map could show the cuts by country, but seven bars carry them, and no map is drawn.
+
+## Part AZ: the 20 answers (q981 to q1000)
+
+- **Answers:** questions in `questions_az.md`, written before any table was opened; each names its span. Three groups: the year's weather and air, oil and gas at home and abroad, power abroad and at home. Answers in `answers/q981` to `q1000` (CSV, Python and Stata) and `answersAZ.json`, built by `build_az.py`.
+- **Route 2:** `count_csv_az.py`, committed before route 1's code was written. After q988's and q991's extensions: 1,195 figures, 0 differ.
+- **Faults found before any reader:**
+  - pandas reads Namibia's partner code, `NA`, as missing. Route 1 keeps it, as the csv module does (q991).
+  - The EU27 crude total ends in June 2026, so q991 covers January to June.
+  - NOAA's storm events end on 1 July, so q984 covers January to June.
+- **Refused as asked:** q987 (`rrc_lease_production_monthly` holds Martin County alone; Martin County's oil is given instead).
+- **Answered in part, each by name:** q982, q984, q986, q988, q990, q991, q995, q997, q998, q1000.
+- **Scored for round Y50:** q988, q991, q981, q982, q1000, q989, q983, q992 and q986.
+
+## Round Y50: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y50.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. T4 (carbon dioxide) and T10 (disasters declared) pass R4 in every draw, and R4 alone keeps nothing. Six readers of nine called one of the writer's phrases garbled: "sent the most less" (T3). From this round a fall is named as a fall.
+
+### Y44 (q988): a July of lease bids made the largest month of federal oil and gas revenue since 2003
+
+- **The one sentence:** In July 2026 companies bid $4.0 billion to win federal oil and gas leases in two New Mexico counties, which made July the largest month for federal oil and gas revenue since at least 2003.
+- **The numbers:**
+  - July 2026:
+    - $5.81 billion, the largest of the 284 months held from January 2003;
+    - the next largest is May 2008, at $3.85 billion;
+    - 4.5 times July 2025 ($1.28 billion);
+    - the median month from 2003 to 2025 is $0.78 billion.
+  - Lease bids (bonuses) in July 2026: Lea County $2.25 billion and Eddy County $1.76 billion, both in New Mexico; then Uintah, Utah, $0.12 billion.
+  - January to August 2026:
+    - $16.31 billion against $8.66 billion in 2025 (88% more), the second most of 24 years after 2008 ($17.89 billion, $9.06 billion of it bids);
+    - bids $4.97 billion against $0.10 billion;
+    - without any bids, $11.34 billion against $8.56 billion (32% more), the most of 24 years (2022 next, $10.96 billion).
+  - Royalties, January to August: on oil, $9.71 billion against $7.04 billion (38% more); on gas, $0.70 billion against $0.72 billion (2% less).
+- **What the readers got right:**
+  - The 88% rests on one lumpy month. The kept form leads with that month as the record, and adds that the year without bids is a record too.
+  - The figures are in dollars of each year; no claim across 2008 depends on inflation.
+  - "Bonus" means nothing to an outsider; the kept form says "bid to win a lease".
+  - The table gives no reason, and none is given.
+- **Why now:** the turn of the year; the reviews of federal leasing and of the Permian's year.
+- **Source line:** US Office of Natural Resources Revenue, monthly revenue data, via ERW (onrr_revenue_monthly). Federal land and offshore; oil, gas, gas liquids and leases not yet producing; dollars of each year.
+- **Be careful about:**
+  - Revenue is counted in the month ONRR collects it (the table's own description), not the month the oil and gas were produced.
+  - Native American land is left out.
+  - The table names counties, not the sale or the bidders.
+  - August 2026 is the newest month held.
+- **Two charts:**
+  - `fedrev_run`: each month, January 2025 to August 2026, the axis from 0. The source line names the July bids.
+  - `fedrev_bars`: January to August of each year from 2015 to 2026, without bids; 2022 and 2026 are marked.
+  - Specs `build_specs_az.py`, 50 checks, 0 differ.
+  - A map could show the bids by county, but two counties carry nearly all of it, so no map is drawn.

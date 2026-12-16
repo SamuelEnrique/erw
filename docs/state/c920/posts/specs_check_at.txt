@@ -1,0 +1,73 @@
+ok   battery: nine Octobers, 2018 to 2026, totals and both parts: said (True, True, 18), figure (True, True, 18)
+ok   battery: October 2018 total as route 1: said 15384.9282, figure 15384.9282
+ok   battery: October 2018 energy as route 1: said -103.4988, figure -103.4988
+ok   battery: October 2018 ancillary as route 1: said 15488.427, figure 15488.427
+ok   battery: October 2018 energy and ancillary add to the total: said 15384.9282, figure 15384.9282
+ok   battery: October 2019 total as route 1: said 21370.4794, figure 21370.4794
+ok   battery: October 2019 energy as route 1: said -77.7057, figure -77.7057
+ok   battery: October 2019 ancillary as route 1: said 21448.1851, figure 21448.1851
+ok   battery: October 2019 energy and ancillary add to the total: said 21370.4794, figure 21370.4794
+ok   battery: October 2020 total as route 1: said 13770.2074, figure 13770.2074
+ok   battery: October 2020 energy as route 1: said 315.0709, figure 315.0709
+ok   battery: October 2020 ancillary as route 1: said 13455.1365, figure 13455.1365
+ok   battery: October 2020 energy and ancillary add to the total: said 13770.207400000001, figure 13770.2074
+ok   battery: October 2021 total as route 1: said 29485.8025, figure 29485.8025
+ok   battery: October 2021 energy as route 1: said 1938.5911, figure 1938.5911
+ok   battery: October 2021 ancillary as route 1: said 27547.2113, figure 27547.2113
+ok   battery: October 2021 energy and ancillary add to the total: said 29485.8024, figure 29485.8025
+ok   battery: October 2022 total as route 1: said 13661.1131, figure 13661.1131
+ok   battery: October 2022 energy as route 1: said 3398.4298, figure 3398.4298
+ok   battery: October 2022 ancillary as route 1: said 10262.6833, figure 10262.6833
+ok   battery: October 2022 energy and ancillary add to the total: said 13661.1131, figure 13661.1131
+ok   battery: October 2023 total as route 1: said 15529.0104, figure 15529.0104
+ok   battery: October 2023 energy as route 1: said 2852.1551, figure 2852.1551
+ok   battery: October 2023 ancillary as route 1: said 12676.8553, figure 12676.8553
+ok   battery: October 2023 energy and ancillary add to the total: said 15529.0104, figure 15529.0104
+ok   battery: October 2024 total as route 1: said 8001.3946, figure 8001.3946
+ok   battery: October 2024 energy as route 1: said 5866.8575, figure 5866.8575
+ok   battery: October 2024 ancillary as route 1: said 2134.5372, figure 2134.5372
+ok   battery: October 2024 energy and ancillary add to the total: said 8001.394700000001, figure 8001.3946
+ok   battery: October 2025 total as route 1: said 6243.4587, figure 6243.4587
+ok   battery: October 2025 energy as route 1: said 4602.1306, figure 4602.1306
+ok   battery: October 2025 ancillary as route 1: said 1641.3281, figure 1641.3281
+ok   battery: October 2025 energy and ancillary add to the total: said 6243.4587, figure 6243.4587
+ok   battery: October 2026 total as route 1: said 5831.1669, figure 5831.1669
+ok   battery: October 2026 energy as route 1: said 3988.4692, figure 3988.4692
+ok   battery: October 2026 ancillary as route 1: said 1842.6977, figure 1842.6977
+ok   battery: October 2026 energy and ancillary add to the total: said 5831.1669, figure 5831.1669
+ok   battery: said: $5,831 in 2026, the least of nine; under half of each October 2018 to 2023; 30 days held in October 2026: said (5831, '2026', True, 30.0), figure (5831, '2026', True, 30.0)
+ok   battery: said: reserves $27,547 in 2021 and $1,843 in 2026; energy $1,939 and $3,988 (about twice): said (27547, 1843, 1939, 3988, 2.1), figure (27547, 1843, 1939, 3988, 2.1)
+ok   pipes: every year 2005 to 2031: said True, figure True
+ok   pipes: 2005 as route 1: said 8064.65, figure 8064.65
+ok   pipes: 2006 as route 1: said 9746.6, figure 9746.6
+ok   pipes: 2007 as route 1: said 15136.630000000001, figure 15136.630000000001
+ok   pipes: 2008 as route 1: said 44571.86, figure 44571.86
+ok   pipes: 2009 as route 1: said 22345.3, figure 22345.3
+ok   pipes: 2010 as route 1: said 17068.95, figure 17068.95
+ok   pipes: 2011 as route 1: said 18704.185, figure 18704.185
+ok   pipes: 2012 as route 1: said 5300.71, figure 5300.71
+ok   pipes: 2013 as route 1: said 5517.4, figure 5517.4
+ok   pipes: 2014 as route 1: said 7452.4, figure 7452.4
+ok   pipes: 2015 as route 1: said 8821.0, figure 8821.0
+ok   pipes: 2016 as route 1: said 8124.5, figure 8124.5
+ok   pipes: 2017 as route 1: said 17400.1, figure 17400.1
+ok   pipes: 2018 as route 1: said 25364.975, figure 25364.975
+ok   pipes: 2019 as route 1: said 15071.302, figure 15071.302
+ok   pipes: 2020 as route 1: said 10277.145, figure 10277.145
+ok   pipes: 2021 as route 1: said 15818.0, figure 15818.0
+ok   pipes: 2022 as route 1: said 4540.032, figure 4540.032
+ok   pipes: 2023 as route 1: said 6313.5, figure 6313.5
+ok   pipes: 2024 as route 1: said 18036.5, figure 18036.5
+ok   pipes: 2025 as route 1: said 11727.8, figure 11727.8
+ok   pipes: 2026 as route 1: said 16790.0, figure 16790.0
+ok   pipes: 2027 as route 1: said 28814.355, figure 28814.355
+ok   pipes: 2028 as route 1: said 26046.0, figure 26046.0
+ok   pipes: 2029 as route 1: said 25267.0, figure 25267.0
+ok   pipes: 2030 as route 1: said 8075.0, figure 8075.0
+ok   pipes: 2031 as route 1: said 6030.0, figure 6030.0
+ok   pipes: 2026's stages add up to the year: said 16790.0, figure 16790.0
+ok   pipes: 2026 as the answer's total: said 16790.0, figure 16790.0
+ok   pipes: 2027's stages add up to the year: said 28814.355, figure 28814.355
+ok   pipes: 2027 as the answer's total: said 28814.355, figure 28814.355000000003
+ok   pipes: said: 28.8 against 16.8 billion cubic feet a day; the most since 2008 (44.6); 18.5 billion under construction; LNG 20.8: said (28.8, 16.8, 2008, 44.6, 18.5, 20.8, True), figure (28.8, 16.8, 2008, 44.6, 18.5, 20.8, True)
+ok   pipes: 2027's stages are these five: said True, figure True

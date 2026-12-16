@@ -1,0 +1,27 @@
+# Chain 920, q844: Which transmission limit bound for the most hours in the first half of December 2026?
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
+# Careful: The day-ahead binding constraints CAISO and SPP publish: a limit (constraint and contingency, the table's entity) counts in an hour when the table holds a row for it in that hour, whatever its shadow price. 1 to 15 December, local days (Pacific, Central), 2026 against 2025.
+# constraints_binding_hourly: Retrieved: 20261216T025746Z (UTC) by warehouse/connectors/grid_congestion.py
+# constraints_binding_hourly: Source: spp:DA-BC Day-Ahead Binding Constraints, https://portal.spp.org/pages/da-binding-constraints; caiso:PRC_NOMOGRAM OASIS Nomogram/Branch Shadow Prices, day-ahead market (DAM), https://oasis.caiso.com/mrioasis/logon.do
+# constraints_binding_hourly: File holds 1819262 rows, 2014-03-01T06:00:00Z to 2026-12-16T07:00:00Z (caiso_dam: 493258 rows, 2015-01-01T13:00:00Z to 2026-12-16T07:00:00Z, 3824 entities; spp_dam: 1326004 rows, 2014-03-01T06:00:00Z to 2026-12-16T05:00:00Z, 12643 entities). This run wrote 4947 rows: 0 new, 4947 replacing earlier rows with the same (entity, variable, ts_utc); 1814315 rows are kept from earlier runs. Per row, sou
+table,entity,variable,ts_utc,value,role,label
+constraints_binding_hourly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,binding_hours_1_to_15_december,2025-12-01T08:00:00Z,323.0,caiso_dam_top,2025
+constraints_binding_hourly,caiso:22208_EL CAJON_69.0_22408_LOSCOCHS_69.0_BR_1 _1|SD1 MIGUEL-JMACHA_1 69,binding_hours_1_to_15_december,2025-12-01T08:00:00Z,321.0,caiso_dam_top,2025
+constraints_binding_hourly,caiso:24723_CONTROL _115_24865_TAP188  _115_BR_2 _1|Base Case,binding_hours_1_to_15_december,2025-12-01T08:00:00Z,295.0,caiso_dam_top,2025
+constraints_binding_hourly,caiso:HUMBOLDT_IMP_NG|Base Case,binding_hours_1_to_15_december,2025-12-01T08:00:00Z,201.0,caiso_dam_top,2025
+constraints_binding_hourly,caiso:33020_MORAGA  _115_35101_SN LNDRO_115_BR_2 _1|PG1 MORAGA-SANLEA 115 3,binding_hours_1_to_15_december,2025-12-01T08:00:00Z,145.0,caiso_dam_top,2025
+constraints_binding_hourly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,binding_hours_1_to_15_december,2026-12-01T08:00:00Z,353.0,caiso_dam_top,2026
+constraints_binding_hourly,caiso:22208_EL CAJON_69.0_22408_LOSCOCHS_69.0_BR_1 _1|SD1 LCOCHS-GR-MIGUEL 69,binding_hours_1_to_15_december,2026-12-01T08:00:00Z,240.0,caiso_dam_top,2026
+constraints_binding_hourly,caiso:99002_MOE-ELD _500_24042_ELDORDO _500_BR_1 _2|SD1 NGILA-IVALLY 500,binding_hours_1_to_15_december,2026-12-01T08:00:00Z,223.0,caiso_dam_top,2026
+constraints_binding_hourly,caiso:7820_TL 230S_OVERLOAD_NG|Base Case,binding_hours_1_to_15_december,2026-12-01T08:00:00Z,153.0,caiso_dam_top,2026
+constraints_binding_hourly,caiso:38615_DS AMIGO_230_30790_PANOCHE _230_BR_1 _1|PG1 GATES-LOSBNS_1 500,binding_hours_1_to_15_december,2026-12-01T08:00:00Z,151.0,caiso_dam_top,2026
+constraints_binding_hourly,spp:TP1023_31570|14507,binding_hours_1_to_15_december,2025-12-01T08:00:00Z,311.0,spp_dam_top,2025
+constraints_binding_hourly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,binding_hours_1_to_15_december,2025-12-01T08:00:00Z,216.0,spp_dam_top,2025
+constraints_binding_hourly,spp:Ozrk_B-xfmr_A|BASE,binding_hours_1_to_15_december,2025-12-01T08:00:00Z,193.0,spp_dam_top,2025
+constraints_binding_hourly,spp:TMP760_29357|7213,binding_hours_1_to_15_december,2025-12-01T08:00:00Z,166.0,spp_dam_top,2025
+constraints_binding_hourly,spp:TMP266_27514|8767,binding_hours_1_to_15_december,2025-12-01T08:00:00Z,150.0,spp_dam_top,2025
+constraints_binding_hourly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,binding_hours_1_to_15_december,2026-12-01T08:00:00Z,358.0,spp_dam_top,2026
+constraints_binding_hourly,spp:11358A_LN@BRANNW5<35699>|35699,binding_hours_1_to_15_december,2026-12-01T08:00:00Z,204.0,spp_dam_top,2026
+constraints_binding_hourly,spp:DUNCAN_2211_2_XF|BASE,binding_hours_1_to_15_december,2026-12-01T08:00:00Z,191.0,spp_dam_top,2026
+constraints_binding_hourly,spp:TMP630_33215|26837,binding_hours_1_to_15_december,2026-12-01T08:00:00Z,161.0,spp_dam_top,2026
+constraints_binding_hourly,spp:TP1259_33585|CON2696,binding_hours_1_to_15_december,2026-12-01T08:00:00Z,155.0,spp_dam_top,2026

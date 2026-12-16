@@ -1,0 +1,9 @@
+# Chain 920, q944: How much electricity did France sell its neighbours, net, in 2026 so far, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
+# Careful: In part: RTE's net physical exchanges (negative when France sends power out; the balance of consumption, production, pumping and exchanges closes to within 0.15%), 1 January to 31 August (French local days), each year. Physical flows, not sales contracts.
+# rte_eco2mix_france_halfhourly: Retrieved: 20261024T040826Z (UTC) by warehouse/connectors/rte_eco2mix.py; the files retrieved 2020 2026-10-24T03:06:36Z; 2021 2026-10-24T03:06:38Z; 2022 2026-10-24T03:06:39Z; 2023 2026-10-24T03:06:41Z; 2024 2026-10-24T03:06:43Z; 2025 2026-10-24T03:06:45Z; En-cours-Consolide 2026-10-24T03:06:47Z
+# rte_eco2mix_france_halfhourly: Source: rte:eco2mix_national RTE (Reseau de Transport d'Electricite), eco2mix, national definitive and consolidated files, https://www.rte-france.com/eco2mix/telecharger-les-indicateurs
+# rte_eco2mix_france_halfhourly: File holds 1448927 rows, 2019-12-31T23:00:00Z to 2026-08-31T21:30:00Z. This run wrote 1448927 rows: 1448927 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+rte_eco2mix_france_halfhourly,rte_eco2mix:FR,"physical_exchanges, sum",2025-01-01T00:00:00Z,-56149617.0,"1 January to 31 August (MWh, negative out)",2025
+rte_eco2mix_france_halfhourly,rte_eco2mix:FR,"physical_exchanges, sum",2026-01-01T00:00:00Z,-66860205.5,"1 January to 31 August (MWh, negative out)",2026

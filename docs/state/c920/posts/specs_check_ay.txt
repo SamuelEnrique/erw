@@ -1,0 +1,41 @@
+ok   worldoil: 18 months each, January 2025 to June 2026: said (['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06'], ['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06']), figure (['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06'], ['2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06'])
+ok   worldoil: world 2025-01 as route 1: said 82166.6605456075, figure 82166.6605456075
+ok   worldoil: Gulf eight 2025-01 as route 1: said 26039.250558, figure 26039.250558
+ok   worldoil: world 2025-02 as route 1: said 82460.0466174986, figure 82460.0466174986
+ok   worldoil: Gulf eight 2025-02 as route 1: said 26050.289154, figure 26050.289154
+ok   worldoil: world 2025-03 as route 1: said 83603.12335447657, figure 83603.12335447657
+ok   worldoil: Gulf eight 2025-03 as route 1: said 26310.23332, figure 26310.23332
+ok   worldoil: world 2025-04 as route 1: said 83087.13687814759, figure 83087.13687814759
+ok   worldoil: Gulf eight 2025-04 as route 1: said 26123.990696, figure 26123.990696
+ok   worldoil: world 2025-05 as route 1: said 83188.15399480336, figure 83188.15399480336
+ok   worldoil: Gulf eight 2025-05 as route 1: said 26516.821421, figure 26516.821421
+ok   worldoil: world 2025-06 as route 1: said 84235.35574356244, figure 84235.35574356244
+ok   worldoil: Gulf eight 2025-06 as route 1: said 26935.467408, figure 26935.467408
+ok   worldoil: world 2025-07 as route 1: said 84624.00334731824, figure 84624.00334731824
+ok   worldoil: Gulf eight 2025-07 as route 1: said 26696.693352000002, figure 26696.693352000002
+ok   worldoil: world 2025-08 as route 1: said 85098.59592570146, figure 85098.59592570146
+ok   worldoil: Gulf eight 2025-08 as route 1: said 26687.028123, figure 26687.028123
+ok   worldoil: world 2025-09 as route 1: said 86294.24678672483, figure 86294.24678672483
+ok   worldoil: Gulf eight 2025-09 as route 1: said 27832.759255, figure 27832.759255
+ok   worldoil: world 2025-10 as route 1: said 86281.16537880574, figure 86281.16537880574
+ok   worldoil: Gulf eight 2025-10 as route 1: said 27582.227434, figure 27582.227434
+ok   worldoil: world 2025-11 as route 1: said 86249.50426654541, figure 86249.50426654541
+ok   worldoil: Gulf eight 2025-11 as route 1: said 27498.340125, figure 27498.340125
+ok   worldoil: world 2025-12 as route 1: said 86133.97584570727, figure 86133.97584570727
+ok   worldoil: Gulf eight 2025-12 as route 1: said 27507.575711999998, figure 27507.575711999998
+ok   worldoil: world 2026-01 as route 1: said 84634.18396338917, figure 84634.18396338917
+ok   worldoil: Gulf eight 2026-01 as route 1: said 27578.376, figure 27578.376
+ok   worldoil: world 2026-02 as route 1: said 86782.78234455296, figure 86782.78234455296
+ok   worldoil: Gulf eight 2026-02 as route 1: said 28464.394, figure 28464.394
+ok   worldoil: world 2026-03 as route 1: said 76407.23678305889, figure 76407.23678305889
+ok   worldoil: Gulf eight 2026-03 as route 1: said 17674.717, figure 17674.717
+ok   worldoil: world 2026-04 as route 1: said 75389.59742127571, figure 75389.59742127571
+ok   worldoil: Gulf eight 2026-04 as route 1: said 16132.7, figure 16132.7
+ok   worldoil: world 2026-05 as route 1: said 73985.59475846155, figure 73985.59475846155
+ok   worldoil: Gulf eight 2026-05 as route 1: said 15645.2, figure 15645.2
+ok   worldoil: world 2026-06 as route 1: said 78371.45133888582, figure 78371.45133888582
+ok   worldoil: Gulf eight 2026-06 as route 1: said 19532.248, figure 19532.248
+ok   worldoil: said: 86.8 to 74.0 million b/d, February to May 2026, 12.8 million less; the largest three-month fall since 1973; 2020's largest 12.1: said (86.8, 74.0, 12.8, '2026-02', '2026-05', '1973-01', '2020', 12.1), figure (86.8, 74.0, 12.8, '2026-02', '2026-05', '1973-01', '2020', 12.1)
+ok   worldoil: said: the Gulf eight 28.5 to 15.6, 12.8 less; the rest of the world unchanged (within 0.1); 19.5 by June: said (28.5, 15.6, 12.8, True, 19.5), figure (28.5, 15.6, 12.8, True, 19.5)
+ok   worldoil: said: seven of the eight fell, Oman rose (1.03 to 1.09); largest cuts Saudi Arabia, Iraq, Kuwait: said (['SAU', 'IRQ', 'KWT', 'ARE', 'QAT', 'IRN', 'BHR'], 1.03, 1.09, ['SAU', 'IRQ', 'KWT']), figure (['SAU', 'IRQ', 'KWT', 'ARE', 'QAT', 'IRN', 'BHR'], 1.03, 1.09, ['SAU', 'IRQ', 'KWT'])
+ok   worldoil: the seven cuts and Oman's rise sum to the Gulf eight's change: said 12819.194, figure 12819.194

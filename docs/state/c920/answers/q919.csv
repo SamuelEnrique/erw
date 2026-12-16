@@ -1,0 +1,7 @@
+# Chain 920, q919: How much more electricity does EIA expect the US to use in 2027 than in 2026, and in which sector most?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:38:18Z
+# Careful: Refused as asked: eia_steo_forecasts holds prices, ratios and an index from EIA's Short-Term Energy Outlook, no quantity of electricity sold.
+# eia_steo_forecasts: Retrieved: 20261128T053738Z (UTC) by warehouse/connectors/eia_steo.py; 6 requests of 20
+# eia_steo_forecasts: Source: eia:steo U.S. Energy Information Administration, Short-Term Energy Outlook (API v2, route steo), https://www.eia.gov/outlooks/steo/
+# eia_steo_forecasts: File holds 10650 rows, 1990-01-01T00:00:00Z to 2027-12-01T00:00:00Z. This run wrote 5562 rows: 455 new, 5107 replacing earlier rows with the same (entity, variable, ts_utc, vintage); 5088 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label

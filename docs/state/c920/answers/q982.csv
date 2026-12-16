@@ -1,0 +1,19 @@
+# Chain 920, q982: How many acres burned in American wildfires from 1 January to 21 October 2026, against the same span of each year held?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: In part: the table holds wildfires of 1,000 acres or more (NIFC's WFIGS incident locations), by the day each was discovered; acres are the final acres where given, else the incident size.
+# wfigs_wildfires: Retrieved: 20261023T231301Z (UTC) by warehouse/connectors/wfigs_wildfires.py; the latest page retrieved 2026-10-23T23:10:08Z
+# wfigs_wildfires: Source: nifc:wfigs_incident_locations NIFC, WFIGS Incident Locations, https://data-nifc.opendata.arcgis.com/
+# wfigs_wildfires: File holds 6222 rows, one snapshot; the previous file held 6222 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2015-01-01T00:00:00Z,11743413.37,1 January to 21 October (acres),2015
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2016-01-01T00:00:00Z,4000714.46,1 January to 21 October (acres),2016
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2017-01-01T00:00:00Z,9506152.58,1 January to 21 October (acres),2017
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2018-01-01T00:00:00Z,7213479.899999999,1 January to 21 October (acres),2018
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2019-01-01T00:00:00Z,4255069.36,1 January to 21 October (acres),2019
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2020-01-01T00:00:00Z,10169865.13,1 January to 21 October (acres),2020
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2021-01-01T00:00:00Z,6747899.68,1 January to 21 October (acres),2021
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2022-01-01T00:00:00Z,6781349.59,1 January to 21 October (acres),2022
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2023-01-01T00:00:00Z,2102850.12,1 January to 21 October (acres),2023
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2024-01-01T00:00:00Z,8300135.8,1 January to 21 October (acres),2024
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2025-01-01T00:00:00Z,4435145.26,1 January to 21 October (acres),2025
+wfigs_wildfires,wfigs:us,"acres of fires of 1,000 acres or more, sum",2026-01-01T00:00:00Z,8321062.38,1 January to 21 October (acres),2026

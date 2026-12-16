@@ -1,0 +1,19 @@
+# Chain 920, q946: How much of Spain's electricity came from the wind in 2026 so far, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
+# Careful: Red Eléctrica's monthly national balance (MWh), January to September of each year; the share is wind over renewable and non-renewable generation together, with wind over demand at busbars beside it.
+# ree_spain_balance_monthly: Retrieved: 20261024T040931Z (UTC) by warehouse/connectors/ree_balance.py; the answers retrieved 2020 2026-10-24T03:18:54Z; 2021 2026-10-24T03:19:23Z; 2022 2026-10-24T03:19:46Z; 2023 2026-10-24T03:20:09Z; 2024 2026-10-24T03:20:34Z; 2025 2026-10-24T03:18:21Z; 2026 2026-10-24T03:21:03Z; REE's latest update in the answers 2026-10-23T07:50:22.000+02:00
+# ree_spain_balance_monthly: Source: ree:redata_balance_electrico Red Electrica (REE), REData API, balance-electrico, https://www.ree.es/en/datos/balance
+# ree_spain_balance_monthly: File holds 1890 rows, 2020-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 1890 rows: 0 new, 1890 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ree_spain_balance_monthly,ree:ES,"wind, sum",2025-01-01T00:00:00Z,41605913.867,January to September (MWh),2025
+ree_spain_balance_monthly,ree:ES,"solar_photovoltaic, sum",2025-01-01T00:00:00Z,40853645.614,January to September (MWh),2025
+ree_spain_balance_monthly,ree:ES,"combined_cycle, sum",2025-01-01T00:00:00Z,31459383.466000002,January to September (MWh),2025
+ree_spain_balance_monthly,ree:ES,"nuclear, sum",2025-01-01T00:00:00Z,39648226.432,January to September (MWh),2025
+ree_spain_balance_monthly,ree:ES,"hydro, sum",2025-01-01T00:00:00Z,26662761.66600001,January to September (MWh),2025
+ree_spain_balance_monthly,ree:ES,"demand_at_busbars, sum",2025-01-01T00:00:00Z,191953727.89000002,January to September (MWh),2025
+ree_spain_balance_monthly,ree:ES,"wind, sum",2026-01-01T00:00:00Z,42008651.36999999,January to September (MWh),2026
+ree_spain_balance_monthly,ree:ES,"solar_photovoltaic, sum",2026-01-01T00:00:00Z,48990842.42,January to September (MWh),2026
+ree_spain_balance_monthly,ree:ES,"combined_cycle, sum",2026-01-01T00:00:00Z,35779937.74,January to September (MWh),2026
+ree_spain_balance_monthly,ree:ES,"nuclear, sum",2026-01-01T00:00:00Z,39943240.81,January to September (MWh),2026
+ree_spain_balance_monthly,ree:ES,"hydro, sum",2026-01-01T00:00:00Z,24336580.79999999,January to September (MWh),2026
+ree_spain_balance_monthly,ree:ES,"demand_at_busbars, sum",2026-01-01T00:00:00Z,198272474.66000003,January to September (MWh),2026

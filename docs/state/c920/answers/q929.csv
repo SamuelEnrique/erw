@@ -1,0 +1,31 @@
+# Chain 920, q929: In which month of 2026 did the central plains grid (SPP) hold back the most wind power, and how did that month compare with the same month of 2025?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
+# Careful: SPP's reported wind curtailment (economic, manual and redispatch together), MWh by month, its own footprint (not SPP West), December 2026 to the 15th.
+# spp_curtailment_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# spp_curtailment_daily: Retrieved: 20261216T083219Z (UTC) by warehouse/connectors/curtailment.py
+# spp_curtailment_daily: Source: spp:ver_curtailments VER Curtailments (5-minute, by BAA), https://portal.spp.org/pages/ver-curtailments (files https://portal.spp.org/file-browser-api/download/ver-curtailments)
+table,entity,variable,ts_utc,value,role,label
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-01-01T00:00:00Z,1039117.73,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-01-01T00:00:00Z,1076545.206,month,2026
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-02-01T00:00:00Z,1116326.088,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-02-01T00:00:00Z,1157355.5320000001,month,2026
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-03-01T00:00:00Z,2381248.284,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-03-01T00:00:00Z,2591455.2,month,2026
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-04-01T00:00:00Z,2332972.61,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-04-01T00:00:00Z,1893589.812,month,2026
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-05-01T00:00:00Z,584851.539,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-05-01T00:00:00Z,992857.65,month,2026
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-06-01T00:00:00Z,914024.833,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-06-01T00:00:00Z,888614.02,month,2026
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-07-01T00:00:00Z,282419.953,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-07-01T00:00:00Z,244715.924,month,2026
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-08-01T00:00:00Z,279148.864,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-08-01T00:00:00Z,398831.001,month,2026
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-09-01T00:00:00Z,618148.339,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-09-01T00:00:00Z,394815.861,month,2026
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-10-01T00:00:00Z,1539932.482,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-10-01T00:00:00Z,1173159.05,month,2026
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-11-01T00:00:00Z,1187513.058,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-11-01T00:00:00Z,1102668.739,month,2026
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2025-12-01T00:00:00Z,1113673.925,month,2025
+spp_curtailment_daily,spp:SPP,"curtailed_wind_mwh, month",2026-12-01T00:00:00Z,640625.198,month,2026

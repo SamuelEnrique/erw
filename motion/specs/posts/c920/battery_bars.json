@@ -1,0 +1,158 @@
+{
+ "id": "battery_bars",
+ "kind": "bars",
+ "title": "What a four-hour battery could have earned in Texas's day-ahead market each October (ERW model)",
+ "titleLines": 2,
+ "source": "Source: ERW battery revenue model (battery_stack_monthly) on ERCOT's day-ahead energy and reserve (ancillary service) prices at the hub average; a four-hour battery, per MW, each October; October 2026 holds 30 days. A model on public prices, not a battery's books.",
+ "rows": [
+  {
+   "label": "2018",
+   "value": 15.3849,
+   "display": "15.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "October 2018"
+  },
+  {
+   "label": "19",
+   "value": 21.3705,
+   "display": "21.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "October 2019"
+  },
+  {
+   "label": "20",
+   "value": 13.7702,
+   "display": "13.8",
+   "tone": "ink",
+   "tick": true,
+   "name": "October 2020"
+  },
+  {
+   "label": "21",
+   "value": 29.4858,
+   "display": "29.5",
+   "tone": "mark",
+   "tick": true,
+   "name": "October 2021"
+  },
+  {
+   "label": "22",
+   "value": 13.6611,
+   "display": "13.7",
+   "tone": "ink",
+   "tick": true,
+   "name": "October 2022"
+  },
+  {
+   "label": "23",
+   "value": 15.529,
+   "display": "15.5",
+   "tone": "ink",
+   "tick": true,
+   "name": "October 2023"
+  },
+  {
+   "label": "24",
+   "value": 8.0014,
+   "display": "8.0",
+   "tone": "ink",
+   "tick": true,
+   "name": "October 2024"
+  },
+  {
+   "label": "25",
+   "value": 6.2435,
+   "display": "6.2",
+   "tone": "ink",
+   "tick": true,
+   "name": "October 2025"
+  },
+  {
+   "label": "2026",
+   "value": 5.8312,
+   "display": "5.8",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "October 2026"
+  }
+ ],
+ "yMax": 32,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "$10k"
+  },
+  {
+   "v": 20,
+   "label": "$20k"
+  },
+  {
+   "v": 30,
+   "label": "$30k per MW"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 1,
+  "suffix": "k",
+  "series": 0,
+  "words": "per MW, October:"
+ },
+ "holdRow": 8,
+ "notes": [
+  {
+   "i": 3,
+   "dx": 0,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2021: $29.5k"
+   ]
+  },
+  {
+   "i": 8,
+   "dx": -6,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "2026: the least"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q872",
+  "october_total_usd_per_mw": {
+   "2018": 15384.9282,
+   "2019": 21370.4794,
+   "2020": 13770.2074,
+   "2021": 29485.8025,
+   "2022": 13661.1131,
+   "2023": 15529.0104,
+   "2024": 8001.3946,
+   "2025": 6243.4587,
+   "2026": 5831.1669
+  }
+ }
+}

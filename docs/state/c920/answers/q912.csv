@@ -1,0 +1,27 @@
+# Chain 920, q912: Which two neighbouring grids traded the most power in 2026 so far?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:38:18Z
+# Careful: In part: EIA-930's hourly interchange between balancing authorities, 1 January to 14 December 2026; each pair once, from the report of the authority first in alphabetical order (positive when it sends power), as the sum of each hour's flow either way (MWh); EIA's regions left out.
+# eia930_ba_interchange_hourly_2026: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_interchange_hourly_2026: Retrieved: 20261216T192905Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_ba_interchange_hourly_2026: File holds 2435682 rows, 2026-01-01T00:00:00Z to 2026-12-15T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_ba_interchange_hourly_2026,eia930:AZPS-SRP,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,29555363.0,2026 to 14 December (MWh),net -29555363
+eia930_ba_interchange_hourly_2026,eia930:MISO-PJM,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,22048888.0,2026 to 14 December (MWh),net -21855970
+eia930_ba_interchange_hourly_2026,eia930:NYIS-PJM,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,19965451.0,2026 to 14 December (MWh),net -19932129
+eia930_ba_interchange_hourly_2026,eia930:MISO-TVA,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,19376104.0,2026 to 14 December (MWh),net 19356594
+eia930_ba_interchange_hourly_2026,eia930:BPAT-PSEI,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,15905299.0,2026 to 14 December (MWh),net 15905299
+eia930_ba_interchange_hourly_2026,eia930:BPAT-LDWP,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,9969900.0,2026 to 14 December (MWh),net 9205816
+eia930_ba_interchange_hourly_2026,eia930:SCEG-SOCO,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,9924289.0,2026 to 14 December (MWh),net -9924289
+eia930_ba_interchange_hourly_2026,eia930:BPAT-PGE,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,9639203.0,2026 to 14 December (MWh),net 9626949
+eia930_ba_interchange_hourly_2026,eia930:CISO-NEVP,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,9106858.0,2026 to 14 December (MWh),net -9092290
+eia930_ba_interchange_hourly_2026,eia930:SC-SCEG,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,8014615.0,2026 to 14 December (MWh),net -8014615
+eia930_ba_interchange_hourly_2026,eia930:LDWP-NEVP,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,7347933.0,2026 to 14 December (MWh),net 7322761
+eia930_ba_interchange_hourly_2026,eia930:CISO-LDWP,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,7284029.0,2026 to 14 December (MWh),net -5461641
+eia930_ba_interchange_hourly_2026,eia930:FPC-FPL,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,7226079.0,2026 to 14 December (MWh),net -7214969
+eia930_ba_interchange_hourly_2026,eia930:FPL-SEC,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,7207575.0,2026 to 14 December (MWh),net -7207575
+eia930_ba_interchange_hourly_2026,eia930:CPLE-PJM,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,7151675.0,2026 to 14 December (MWh),net 6481477
+eia930_ba_interchange_hourly_2026,eia930:BPAT-CISO,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,7109557.0,2026 to 14 December (MWh),net 5867389
+eia930_ba_interchange_hourly_2026,eia930:AZPS-CISO,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,6924246.0,2026 to 14 December (MWh),net 6890410
+eia930_ba_interchange_hourly_2026,eia930:ISNE-NYIS,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,6800427.0,2026 to 14 December (MWh),net -5329883
+eia930_ba_interchange_hourly_2026,eia930:CISO-SRP,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,6759603.0,2026 to 14 December (MWh),net -4015031
+eia930_ba_interchange_hourly_2026,eia930:BPAT-NWMT,"interchange_mw, sum of absolute",2026-01-01T00:00:00Z,6585631.0,2026 to 14 December (MWh),net -6316819

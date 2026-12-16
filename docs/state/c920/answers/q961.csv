@@ -1,0 +1,61 @@
+# Chain 920, q961: What share of the crude oil the US imported from January to September 2026 came from Canada, against the same months of each year held?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
+# Careful: In part: EIA's monthly imports of crude oil by country of origin (thousand barrels a day, weighted by each month's days), January to September of each year from 1973; Canada's series MCRIMUSCA2 over the US total MCRIMUS2.
+# eia_crude_imports_by_country: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_crude_imports_by_country: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_crude_imports_by_country: Source: eia:petroleum/move/impcus U.S. Imports by Country of Origin (crude oil), https://www.eia.gov/dnav/pet/pet_move_impcus_a2_nus_ep00_im0_mbbl_m.htm
+table,entity,variable,ts_utc,value,role,label
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1973-01-01T00:00:00Z,32.11191205766815,January to September (%),1973
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1974-01-01T00:00:00Z,24.041556744860483,January to September (%),1974
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1975-01-01T00:00:00Z,14.7227385377943,January to September (%),1975
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1976-01-01T00:00:00Z,7.540234032940462,January to September (%),1976
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1977-01-01T00:00:00Z,4.1173118889891756,January to September (%),1977
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1978-01-01T00:00:00Z,3.8260549167250253,January to September (%),1978
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1979-01-01T00:00:00Z,4.120596421002929,January to September (%),1979
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1980-01-01T00:00:00Z,3.8156677046954477,January to September (%),1980
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1981-01-01T00:00:00Z,3.5137158927530123,January to September (%),1981
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1982-01-01T00:00:00Z,5.93293532861689,January to September (%),1982
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1983-01-01T00:00:00Z,8.047448107071876,January to September (%),1983
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1984-01-01T00:00:00Z,9.57979013625386,January to September (%),1984
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1985-01-01T00:00:00Z,15.106900217664155,January to September (%),1985
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1986-01-01T00:00:00Z,13.734004703666326,January to September (%),1986
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1987-01-01T00:00:00Z,13.322079346991968,January to September (%),1987
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1988-01-01T00:00:00Z,13.544802188217357,January to September (%),1988
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1989-01-01T00:00:00Z,11.02563908618051,January to September (%),1989
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1990-01-01T00:00:00Z,10.213454341868756,January to September (%),1990
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1991-01-01T00:00:00Z,12.79200253132039,January to September (%),1991
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1992-01-01T00:00:00Z,13.273464759933159,January to September (%),1992
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1993-01-01T00:00:00Z,13.048920287850489,January to September (%),1993
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1994-01-01T00:00:00Z,13.84410880909315,January to September (%),1994
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1995-01-01T00:00:00Z,14.130230642462644,January to September (%),1995
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1996-01-01T00:00:00Z,13.963629768852837,January to September (%),1996
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1997-01-01T00:00:00Z,14.44638124226212,January to September (%),1997
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1998-01-01T00:00:00Z,14.789148103084456,January to September (%),1998
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,1999-01-01T00:00:00Z,12.98464241677707,January to September (%),1999
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2000-01-01T00:00:00Z,14.983363696245489,January to September (%),2000
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2001-01-01T00:00:00Z,14.342501065970103,January to September (%),2001
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2002-01-01T00:00:00Z,15.628128688147486,January to September (%),2002
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2003-01-01T00:00:00Z,15.641056682710936,January to September (%),2003
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2004-01-01T00:00:00Z,16.141314899121554,January to September (%),2004
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2005-01-01T00:00:00Z,15.711170562606446,January to September (%),2005
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2006-01-01T00:00:00Z,17.410150108040185,January to September (%),2006
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2007-01-01T00:00:00Z,18.776369928692226,January to September (%),2007
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2008-01-01T00:00:00Z,19.72934659126981,January to September (%),2008
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2009-01-01T00:00:00Z,20.956405828713383,January to September (%),2009
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2010-01-01T00:00:00Z,20.961894298262866,January to September (%),2010
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2011-01-01T00:00:00Z,24.32726767334858,January to September (%),2011
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2012-01-01T00:00:00Z,28.131798928417698,January to September (%),2012
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2013-01-01T00:00:00Z,32.844879273737895,January to September (%),2013
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2014-01-01T00:00:00Z,38.016550650097834,January to September (%),2014
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2015-01-01T00:00:00Z,43.184326972808066,January to September (%),2015
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2016-01-01T00:00:00Z,40.39889917893075,January to September (%),2016
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2017-01-01T00:00:00Z,42.72411933386507,January to September (%),2017
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2018-01-01T00:00:00Z,46.69294132943069,January to September (%),2018
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2019-01-01T00:00:00Z,55.00783982061187,January to September (%),2019
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2020-01-01T00:00:00Z,59.680038099692574,January to September (%),2020
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2021-01-01T00:00:00Z,61.24238894956944,January to September (%),2021
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2022-01-01T00:00:00Z,60.69462102151105,January to September (%),2022
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2023-01-01T00:00:00Z,59.33102646315029,January to September (%),2023
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2024-01-01T00:00:00Z,61.37337990852221,January to September (%),2024
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2025-01-01T00:00:00Z,62.963336310287,January to September (%),2025
+eia_crude_imports_by_country,eia:MCRIMUSCA2,Canada's share of crude imports,2026-01-01T00:00:00Z,63.45151187078796,January to September (%),2026

@@ -1,0 +1,72 @@
+# Chain 920, q981: By how much did the carbon dioxide in the air at Mauna Loa rise from January to September 2026, against the same months of 2025, and was that the largest rise of any year held?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: Scripps' monthly mean CO2 at Mauna Loa (ppm, not seasonally adjusted); the mean of January to September of each year holding all nine months (1959 on; 1964 lacks months), and its rise on the year before.
+# scripps_co2_mlo_monthly: Retrieved: 20261023T234211Z (UTC) by warehouse/connectors/scripps_co2_mlo.py; the file retrieved 2026-10-23T23:40:15Z; the file says: baseline data through 20-Oct-2026 from archive dated 21-Oct-2026 14:16:02
+# scripps_co2_mlo_monthly: Source: scripps:co2_mlo_monthly Scripps CO2 Program, monthly_in_situ_co2_mlo.csv, https://keelinglabsites.ucsd.edu/websitedataco2/monthly_in_situ_co2_mlo.csv (linked from https://scrippsco2.ucsd.edu/data/primary-mauna-loa-co2-record/)
+# scripps_co2_mlo_monthly: File holds 1636 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1960-01-01T00:00:00Z,1.0933333333333621,ppm,1960
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1961-01-01T00:00:00Z,0.602222222222224,ppm,1961
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1962-01-01T00:00:00Z,0.9266666666666765,ppm,1962
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1963-01-01T00:00:00Z,0.5388888888888346,ppm,1963
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1966-01-01T00:00:00Z,1.4066666666666947,ppm,1966
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1967-01-01T00:00:00Z,0.7299999999999613,ppm,1967
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1968-01-01T00:00:00Z,0.8955555555555748,ppm,1968
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1969-01-01T00:00:00Z,1.6200000000000045,ppm,1969
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1970-01-01T00:00:00Z,1.0288888888889005,ppm,1970
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1971-01-01T00:00:00Z,0.6088888888888846,ppm,1971
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1972-01-01T00:00:00Z,0.9744444444444298,ppm,1972
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1973-01-01T00:00:00Z,2.4399999999999977,ppm,1973
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1974-01-01T00:00:00Z,0.5988888888888937,ppm,1974
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1975-01-01T00:00:00Z,0.8588888888888846,ppm,1975
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1976-01-01T00:00:00Z,1.0744444444444525,ppm,1976
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1977-01-01T00:00:00Z,1.612222222222158,ppm,1977
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1978-01-01T00:00:00Z,1.6933333333333849,ppm,1978
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1979-01-01T00:00:00Z,1.2988888888888823,ppm,1979
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1980-01-01T00:00:00Z,1.8444444444444343,ppm,1980
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1981-01-01T00:00:00Z,1.2788888888889005,ppm,1981
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1982-01-01T00:00:00Z,1.2899999999999636,ppm,1982
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1983-01-01T00:00:00Z,1.4755555555556157,ppm,1983
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1984-01-01T00:00:00Z,1.7644444444444503,ppm,1984
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1985-01-01T00:00:00Z,1.4300000000000068,ppm,1985
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1986-01-01T00:00:00Z,1.1955555555555293,ppm,1986
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1987-01-01T00:00:00Z,1.670000000000016,ppm,1987
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1988-01-01T00:00:00Z,2.3677777777777465,ppm,1988
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1989-01-01T00:00:00Z,1.555555555555543,ppm,1989
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1990-01-01T00:00:00Z,1.2200000000000273,ppm,1990
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1991-01-01T00:00:00Z,1.567777777777792,ppm,1991
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1992-01-01T00:00:00Z,0.8299999999999841,ppm,1992
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1993-01-01T00:00:00Z,0.5299999999999727,ppm,1993
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1994-01-01T00:00:00Z,1.7600000000000477,ppm,1994
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1995-01-01T00:00:00Z,2.076666666666654,ppm,1995
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1996-01-01T00:00:00Z,1.852222222222224,ppm,1996
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1997-01-01T00:00:00Z,0.9799999999999613,ppm,1997
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1998-01-01T00:00:00Z,2.8122222222222035,ppm,1998
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",1999-01-01T00:00:00Z,1.9011111111111632,ppm,1999
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2000-01-01T00:00:00Z,1.0322222222222308,ppm,2000
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2001-01-01T00:00:00Z,1.5744444444444525,ppm,2001
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2002-01-01T00:00:00Z,1.9866666666666788,ppm,2002
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2003-01-01T00:00:00Z,2.625555555555536,ppm,2003
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2004-01-01T00:00:00Z,1.8144444444444616,ppm,2004
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2005-01-01T00:00:00Z,2.1666666666666288,ppm,2005
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2006-01-01T00:00:00Z,2.2977777777777533,ppm,2006
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2007-01-01T00:00:00Z,1.7222222222222285,ppm,2007
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2008-01-01T00:00:00Z,1.910000000000025,ppm,2008
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2009-01-01T00:00:00Z,1.8955555555555748,ppm,2009
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2010-01-01T00:00:00Z,2.554444444444414,ppm,2010
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2011-01-01T00:00:00Z,1.7700000000000387,ppm,2011
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2012-01-01T00:00:00Z,2.183333333333337,ppm,2012
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2013-01-01T00:00:00Z,2.7788888888888437,ppm,2013
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2014-01-01T00:00:00Z,2.0733333333333803,ppm,2014
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2015-01-01T00:00:00Z,1.9644444444444389,ppm,2015
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2016-01-01T00:00:00Z,3.4255555555555475,ppm,2016
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2017-01-01T00:00:00Z,2.4255555555555475,ppm,2017
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2018-01-01T00:00:00Z,1.8155555555555338,ppm,2018
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2019-01-01T00:00:00Z,3.0588888888888732,ppm,2019
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2020-01-01T00:00:00Z,2.5288888888889005,ppm,2020
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2021-01-01T00:00:00Z,2.124444444444464,ppm,2021
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2022-01-01T00:00:00Z,2.1333333333333258,ppm,2022
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2023-01-01T00:00:00Z,2.3677777777778033,ppm,2023
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2024-01-01T00:00:00Z,3.598888888888837,ppm,2024
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2025-01-01T00:00:00Z,2.827777777777783,ppm,2025
+scripps_co2_mlo_monthly,scripps:mlo,"co2, January to September mean, rise on the year before",2026-01-01T00:00:00Z,1.806666666666672,ppm,2026

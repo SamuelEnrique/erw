@@ -1,0 +1,9 @@
+# Chain 920, q953: What was Ontario's busiest hour of 2026 so far, against the busiest of the same months of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
+# Careful: IESO's hourly Ontario demand, MW, 1 January to 21 October of each year in Eastern Standard Time (UTC less 5 hours, the hour's start; daylight time not applied).
+# ieso_ontario_demand_hourly: Retrieved: 20261023T200639Z (UTC) by warehouse/connectors/ieso_demand.py; the files created PUB_Demand_2025.csv 2026-01-31T12:30:13Z, PUB_Demand_2026.csv 2026-10-23T12:30:09Z
+# ieso_ontario_demand_hourly: Source: ieso:demand Independent Electricity System Operator, Hourly Demand Report, https://reports-public.ieso.ca/public/Demand/
+# ieso_ontario_demand_hourly: File holds 31680 rows, 2025-01-01T05:00:00Z to 2026-10-23T05:00:00Z. This run wrote 31680 rows: 31680 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ieso_ontario_demand_hourly,ieso:ontario,"ontario_demand, highest hour",2025-06-24T18:00:00Z,24862.0,1 January to 21 October (EST),2025
+ieso_ontario_demand_hourly,ieso:ontario,"ontario_demand, highest hour",2026-07-14T16:00:00Z,25646.0,1 January to 21 October (EST),2026
