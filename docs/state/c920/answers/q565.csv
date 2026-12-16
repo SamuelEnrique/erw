@@ -1,0 +1,23 @@
+# Chain 920, q565: Which part of the country's grid gives off the most carbon dioxide for each extra unit of power used?
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:23:39Z
+# Careful: EPA AVERT v4.3, the CO2 avoided by a uniform cut in demand (co2_rate_avoided_uniform_ee: EPA's rate for a change spread evenly over every hour, kg a retail MWh, adjusted for line losses), each of AVERT's 14 regions, 2023 (the newest year); EPA's national weighted average kept apart. A marginal rate, from a 0.5% change in each region's demand: for quick estimates, not emissions accounting (EPA). It is not the average rate of all the region's power.
+# epa_avert_co2_rates_annual: Retrieved: 20261214T104638Z (UTC) by warehouse/connectors/epa_avert.py; the workbook retrieved 2026-12-10T19:16:52Z, last modified 2024-04-12T15:27:39Z
+# epa_avert_co2_rates_annual: Source: epa:avert_rates U.S. Environmental Protection Agency, AVERT v4.3 Avoided Emission Rates 2017-2023 (April 2024), https://www.epa.gov/avert/avoided-emission-rates-generated-avert
+# epa_avert_co2_rates_annual: File holds 604 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_avert_co2_rates_annual,avert:california,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,470.394814,reg,california
+epa_avert_co2_rates_annual,avert:carolinas,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,685.570396,reg,carolinas
+epa_avert_co2_rates_annual,avert:central,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,789.164466,reg,central
+epa_avert_co2_rates_annual,avert:florida,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,473.507616,reg,florida
+epa_avert_co2_rates_annual,avert:mid_atlantic,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,618.3271,reg,mid_atlantic
+epa_avert_co2_rates_annual,avert:midwest,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,776.445431,reg,midwest
+epa_avert_co2_rates_annual,avert:new_england,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,483.047986,reg,new_england
+epa_avert_co2_rates_annual,avert:new_york,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,475.369787,reg,new_york
+epa_avert_co2_rates_annual,avert:northwest,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,727.576086,reg,northwest
+epa_avert_co2_rates_annual,avert:rocky_mountains,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,834.551991,reg,rocky_mountains
+epa_avert_co2_rates_annual,avert:southeast,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,655.863467,reg,southeast
+epa_avert_co2_rates_annual,avert:southwest,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,608.79534,reg,southwest
+epa_avert_co2_rates_annual,avert:tennessee,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,606.766626,reg,tennessee
+epa_avert_co2_rates_annual,avert:texas,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,586.825874,reg,texas
+epa_avert_co2_rates_annual,avert:national,co2_rate_avoided_uniform_ee,2023-01-01T00:00:00Z,648.403186,nat2023,national
+epa_avert_co2_rates_annual,avert:national,co2_rate_avoided_uniform_ee,2017-01-01T00:00:00Z,725.763751,nat2017,national

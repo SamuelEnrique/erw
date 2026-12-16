@@ -1,0 +1,1736 @@
+{
+ "built": "2026-12-16T10:23:40Z",
+ "tables": {
+  "caiso_curtailment_intervals": [
+   "# Retrieved: 20261204T182855Z (UTC) by warehouse/connectors/caiso_curtailment_intervals.py",
+   "# Source: caiso:production_curtailments California ISO, Production and curtailments data (5-minute), https://www.caiso.com/library/production-curtailments-data; 0 workbooks",
+   "# Source: caiso:daily_renewable_report California ISO, Daily Renewable Report, https://www.caiso.com/library/daily-renewable-reports; 337 daily reports (0 not written)",
+   "# File holds 487933 rows, 2019-01-01T00:00:00Z to 2026-12-04T07:00:00Z. This run wrote 19653 rows: 1464 new, 18189 replacing earlier rows with the same (entity, variable, ts_utc); 468280 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_coal_receipts_annual": [
+   "# Retrieved: 20261023T033959Z (UTC) by warehouse/connectors/eia_coal_receipts.py; 0 requests of 15",
+   "# Source: eia:coal/shipments/receipts U.S. Energy Information Administration, coal receipts at power plants (Form EIA-923; API v2, route coal/shipments/receipts), https://www.eia.gov/coal/data/browser/",
+   "# File holds 270547 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_4cp_intervals": [
+   "# Retrieved: 20261020T102319Z (UTC) by warehouse/connectors/ercot_4cp.py",
+   "# Source: ercot:NP9-83-M ERCOT, Four Coincident Peak Calculations (report type 13037; prior years: the page's Key Documents), https://www.ercot.com/mktinfo/data_agg/4cp",
+   "# File holds 28 rows, 2018-06-27T21:45:00Z to 2025-09-04T22:15:00Z. This run wrote 28 rows: 28 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ornl_npd_potential": [
+   "# Retrieved: 20261023T113110Z (UTC) by warehouse/connectors/ornl_npd.py; the workbook retrieved 2026-10-23T11:05:59Z, last modified 2024-08-29T14:41:15Z",
+   "# Source: ornl:npd_potential Oak Ridge National Laboratory, HydroSource, U.S. Hydropower Potential from Existing Non-powered Dams (greater than 1MW), NHAAP_NPD_FY11_1MW (B. Hadjerioua, Y. Wei and S.-C. Kao, 2012, DOE/EE-0711), https://hydrosource.ornl.gov/data/datasets/us-hydropower-potential-existing-non-powered-dams-greater-1mw/",
+   "# File holds 597 rows, one snapshot; the previous file held 597 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epa_avert_co2_rates_annual": [
+   "# Retrieved: 20261214T104638Z (UTC) by warehouse/connectors/epa_avert.py; the workbook retrieved 2026-12-10T19:16:52Z, last modified 2024-04-12T15:27:39Z",
+   "# Source: epa:avert_rates U.S. Environmental Protection Agency, AVERT v4.3 Avoided Emission Rates 2017-2023 (April 2024), https://www.epa.gov/avert/avoided-emission-rates-generated-avert",
+   "# File holds 604 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "dfe_ni_electricity_monthly": [
+   "# Retrieved: 20261024T215950Z (UTC) by warehouse/connectors/dfe_ni_electricity.py; the page retrieved 2026-10-24T21:58:24Z; last modified 2026-09-03T08:30:10Z",
+   "# Source: dfe_ni:electricity_consumption_renewable_generation_2026 Department for the Economy (Northern Ireland), Electricity Consumption and Renewable Generation in Northern Ireland, April 2025 to March 2026 (4 June 2026), figures 6 to 9",
+   "# File holds 1326 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_household_electricity_annual": [
+   "# Retrieved: 20261026T031957Z (UTC) by warehouse/connectors/eurostat_household_electricity.py; the file retrieved 2026-10-26T03:16:41Z",
+   "# Source: eurostat:nrg_d_hhq Eurostat, Disaggregated final energy consumption in households, quantities (nrg_d_hhq), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table",
+   "# File holds 3150 rows, 2010-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 3150 rows: 3150 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_ev_recharging_power_annual": [
+   "# Retrieved: 20261026T052353Z (UTC) by warehouse/connectors/eurostat_ev_recharging_power.py; the file retrieved 2026-10-26T05:21:38Z",
+   "# Source: eurostat:road_if_rchevpow Eurostat, Recharging points for electric vehicles by power category (road_if_rchevpow), https://ec.europa.eu/eurostat/databrowser/view/road_if_rchevpow/default/table",
+   "# File holds 1171 rows, 2019-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 1171 rows: 1171 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "stat_kz_kazakhstan_electricity_annual": [
+   "# Retrieved: 20261025T103039Z (UTC) by warehouse/connectors/stat_kz_kazakhstan_electricity.py; the workbooks retrieved 2022 2026-10-25T10:28:52Z, 2023 2026-10-25T10:28:57Z, 2024 2026-10-25T10:27:38Z, 2025 2026-10-25T10:29:01Z",
+   "# Source: stat_kz:fuel_energy_balance_physical Bureau of National Statistics of the Agency for Strategic Planning and Reforms of the Republic of Kazakhstan, Fuel and energy balance of the Republic of Kazakhstan, in physical terms",
+   "# File holds 84 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "bcrp_peru_hydrocarbons_monthly": [
+   "# Retrieved: 20261025T010114Z (UTC) by warehouse/connectors/bcrp_peru_hydrocarbons.py; the response retrieved 2026-10-25T00:59:38Z",
+   "# Source: bcrp_pe:bcrpdata_produccion_hidrocarburos Banco Central de Reserva del Peru (BCRP), BCRPData, monthly series: Produccion minera e hidrocarburos (miles de unidades recuperables), Hidrocarburos (PN01882AM, PN01883AM, PN01884AM), sources: INEI and Ministerio de Energia y Minas (MINEM)",
+   "# File holds 960 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "spp_interconnection_queue": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261207T161138Z-github (2026-12-07T16:11:38Z); that run's own header of the table follows",
+   "# Retrieved: 20261207T145333Z (UTC) by warehouse/connectors/iso_queues.py via gridstatus 0.36.0 SPP.get_interconnection_queue",
+   "# Source: spp:interconnection_queue SPP Generation Interconnection Queue summary, https://opsportal.spp.org/Studies/GenerateSummaryCSV",
+   "# File holds 3081 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "energy_charts_belgium_hourly": [
+   "# Retrieved: 20261024T041237Z (UTC) by warehouse/connectors/energy_charts_belgium.py; the years retrieved 2020 2026-10-24T03:46:18Z, 2021 2026-10-24T03:46:55Z, 2022 2026-10-24T03:47:33Z, 2023 2026-10-24T03:48:10Z, 2024 2026-10-24T03:48:47Z, 2025 2026-10-24T03:46:02Z, 2026 2026-10-24T03:49:24Z",
+   "# Source: energy_charts:public_power_be Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, Belgium, https://energy-charts.info/charts/power/chart.htm?l=en&c=BE",
+   "# File holds 908600 rows, one snapshot; the previous file held 908600 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "statbank_moldova_electricity_monthly": [
+   "# Retrieved: 20261024T092313Z (UTC) by warehouse/connectors/statbank_moldova.py; the query answered 2026-10-24T08:30:00Z (an offline run reads that saved answer)",
+   "# Source: statbank_md:ENE010100 National Bureau of Statistics of the Republic of Moldova, StatBank, Energy resources, monthly series, https://statbank.statistica.md/PxWeb/pxweb/en/40%20Statistica%20economica/40%20Statistica%20economica__15%20ENE__serii%20lunare/ENE010100.px/",
+   "# File holds 980 rows, one snapshot; the previous file held 980 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "statcan_generating_capacity_annual": [
+   "# Retrieved: 20261024T112258Z (UTC) by warehouse/connectors/statcan_generating_capacity.py; the file retrieved 2026-10-24T11:01:55Z",
+   "# Source: statcan:25-10-0022-01 Statistics Canada, Table 25-10-0022-01, Installed plants, annual generating capacity by type of electricity generation, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002201",
+   "# File holds 5952 rows, one snapshot; the previous file held 5952 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia861m_utility_sales_monthly": [
+   "# Retrieved: 20261023T001808Z (UTC) by warehouse/connectors/eia861m_sales.py; files' Last-Modified 2017: Tue, 29 Jan 2019 17:09:19 GMT; 2018: Tue, 29 Oct 2019 13:27:31 GMT; 2019: Thu, 29 Oct 2020 17:20:25 GMT; 2020: Mon, 29 Nov 2021 19:11:20 GMT; 2021: Wed, 23 Nov 2022 16:44:36 GMT; 2022: Wed, 01 Nov 2023 13:37:25 GMT; 2023: Mon, 25 Nov 2024 18:08:15 GMT; 2024: Mon, 27 Oct 2025 14:30:51 GMT; 2025:",
+   "# Source: eia:eia861m U.S. Energy Information Administration, Form EIA-861M, sales to ultimate customers, https://www.eia.gov/electricity/data/eia861m/",
+   "# File holds 1051488 rows, one snapshot; the previous file held 1145088 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_crude_imports_by_field_monthly": [
+   "# Retrieved: 20261024T115307Z (UTC) by warehouse/connectors/eurostat_crude_by_field.py; the answer retrieved 2026-10-24T11:31:26Z; Eurostat's update 2026-10-23T23:00:00+0200",
+   "# Source: eurostat:nrg_ti_coifpm_eu Eurostat, Crude oil imports by field of production - monthly data (nrg_ti_coifpm), the EU (EU_V), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_coifpm/default/table",
+   "# File holds 51718 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 51718 rows: 0 new, 51718 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_as_prices_daily": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261030T153444Z-github (2026-10-30T15:34:44Z); that run's own header of the table follows",
+   "# Retrieved: 20261030T150450Z (UTC) by warehouse/derived/ercot_as_prices_rollup.py",
+   "# Source: erw:ercot_as_prices_rollup ERW derived daily and monthly summary of ERCOT reserve prices (docs/methods/ercot_as_prices_rollup.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_as_prices_rollup.md",
+   "# File holds 70695 rows, rewritten whole by this run."
+  ],
+  "statcan_energy_balance_annual": [
+   "# Retrieved: 20261024T093033Z (UTC) by warehouse/connectors/statcan_energy_balance.py; the file retrieved 2026-10-24T09:09:49Z",
+   "# Source: statcan:25-10-0029-01 Statistics Canada, Table 25-10-0029-01, Supply and demand of primary and secondary energy in terajoules, annual, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002901",
+   "# File holds 128420 rows, one snapshot; the previous file held 128420 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_import_concentration_annual": [
+   "# Retrieved: 20261026T070046Z (UTC) by warehouse/connectors/eurostat_import_concentration.py; the file retrieved 2026-10-26T06:59:06Z",
+   "# Source: eurostat:nrg_ind_ioc Eurostat, Energy import origin concentration index by fuel (nrg_ind_ioc), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ioc/default/table",
+   "# File holds 6497 rows, 2015-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 6497 rows: 6497 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "large_load_public": [
+   "# Retrieved: 20261014T094252Z (UTC) by warehouse/derived/large_load_public.py; no request to anyone",
+   "# Source: erw:large_load_public ERW derived table, docs/methods/large_load_public.md, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/large_load_public.md; each row's source_url is the regulator's, the SEC's or the publisher's own copy of the document",
+   "# File holds 341 rows, 2024-05-01 to 2026-09-30. This run wrote 341 rows: 341 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q561",
+   "question": "How much solar and wind power did California's grid turn away in 2026, against five years ago?",
+   "status": "answered",
+   "sentence": "California's grid turned away 5.6 million MWh of solar and wind power from 1 January to 3 December 2026, 3.9 times the 1.4 million of the same days of 2021; 92% of it was solar.",
+   "figures": {
+    "solar_mwh_span_2026": 5141821.44,
+    "wind_mwh_span_2026": 470170.463,
+    "days_span_2026": 337,
+    "solar_mwh_span_2021": 1374204.338,
+    "wind_mwh_span_2021": 74199.349,
+    "days_span_2021": 337,
+    "total_mwh_year_2019": 965241.412,
+    "total_mwh_year_2020": 1587495.954,
+    "total_mwh_year_2021": 1504802.592,
+    "total_mwh_year_2022": 2449248.155,
+    "total_mwh_year_2023": 2659525.801,
+    "total_mwh_year_2024": 3423376.593,
+    "total_mwh_year_2025": 3765627.878,
+    "total_mwh_span_2026": 5611991.903000001,
+    "total_mwh_span_2021": 1448403.687,
+    "ratio_26_21": 3.8746048172687377,
+    "solar_share_2026_pct": 91.62203953379438,
+    "newest_day": 20261203.0
+   },
+   "spec": [
+    [
+     "sum",
+     "solar_mwh_span_2026",
+     "solar_2026"
+    ],
+    [
+     "sum",
+     "wind_mwh_span_2026",
+     "wind_2026"
+    ],
+    [
+     "count",
+     "days_span_2026",
+     "solar_2026"
+    ],
+    [
+     "sum",
+     "solar_mwh_span_2021",
+     "solar_2021"
+    ],
+    [
+     "sum",
+     "wind_mwh_span_2021",
+     "wind_2021"
+    ],
+    [
+     "count",
+     "days_span_2021",
+     "solar_2021"
+    ],
+    [
+     "sum",
+     "total_mwh_year_2019",
+     "y2019"
+    ],
+    [
+     "sum",
+     "total_mwh_year_2020",
+     "y2020"
+    ],
+    [
+     "sum",
+     "total_mwh_year_2021",
+     "y2021"
+    ],
+    [
+     "sum",
+     "total_mwh_year_2022",
+     "y2022"
+    ],
+    [
+     "sum",
+     "total_mwh_year_2023",
+     "y2023"
+    ],
+    [
+     "sum",
+     "total_mwh_year_2024",
+     "y2024"
+    ],
+    [
+     "sum",
+     "total_mwh_year_2025",
+     "y2025"
+    ]
+   ],
+   "tables": [
+    "caiso_curtailment_intervals"
+   ],
+   "careful": "CAISO, wind and solar curtailment, its day rows (MWh a Pacific day, every day held, zero included; they equal the sums of the five-minute rows to 2025 and of the hourly rows by reason from 2026, which are not added again): 1 January to 3 December 2026, the newest day held, against the same days of 2021; whole years 2019 to 2025. Curtailment is what the grid turned down, for congestion or oversupply; the table does not say which plants.",
+   "note": ""
+  },
+  {
+   "id": "q562",
+   "question": "Which state's mines sent the most coal to American power plants in 2025, and to how many states?",
+   "status": "answered",
+   "sentence": "Wyoming's mines sent 201 million tons of coal to power plants in 26 states in 2025: 54% of all the coal the plants received, against 51% in 2015. West Virginia came next, with 28 million.",
+   "figures": {
+    "all_tons_2025": 372433981.0,
+    "top_tons_2025": 201337574.0,
+    "second_tons_2025": 27718542.0,
+    "top_share_pct_2025": 54.05993659853503,
+    "all_tons_2015": 716146504.0,
+    "top_tons_2015": 367941743.0,
+    "second_tons_2015": 38989653.0,
+    "top_share_pct_2015": 51.377998907329726,
+    "top_mine_state_2025": "WY",
+    "second_mine_state_2025": "WV",
+    "top_plant_states_2025": 26.0,
+    "mine_states_2025": 17.0,
+    "top_mine_state_2015": "WY",
+    "second_mine_state_2015": "PA",
+    "top_plant_states_2015": 30.0,
+    "mine_states_2015": 24.0
+   },
+   "spec": [
+    [
+     "sum",
+     "all_tons_2025",
+     "all_2025"
+    ],
+    [
+     "sum",
+     "top_tons_2025",
+     "top_2025"
+    ],
+    [
+     "sum",
+     "second_tons_2025",
+     "sec_2025"
+    ],
+    [
+     "share",
+     "top_share_pct_2025",
+     "top_tons_2025",
+     "all_tons_2025"
+    ],
+    [
+     "sum",
+     "all_tons_2015",
+     "all_2015"
+    ],
+    [
+     "sum",
+     "top_tons_2015",
+     "top_2015"
+    ],
+    [
+     "sum",
+     "second_tons_2015",
+     "sec_2015"
+    ],
+    [
+     "share",
+     "top_share_pct_2015",
+     "top_tons_2015",
+     "all_tons_2015"
+    ]
+   ],
+   "tables": [
+    "eia_coal_receipts_annual"
+   ],
+   "careful": "EIA-923, coal receipts at power plants, each mine to each plant: the rows of rank All (EIA's sum of the ranks beside it; the rank rows are not added), short tons, by the state of the mine, 2025 (the newest year) and 2015. EIA splits Pennsylvania, Kentucky and West Virginia into two codes each; they are joined. Receipts at the plants EIA surveys; coal for other uses and for export is not in the table.",
+   "note": ""
+  },
+  {
+   "id": "q563",
+   "question": "When did the Texas grid set its four official peaks this year: which months and hours, and did any come in winter?",
+   "status": "answered",
+   "sentence": "Refused in part: ERCOT takes its four peaks from June to September only, and 2026's are not held. Held: 27 of the 28 peak intervals of the seven years held began between 4 and 6 pm; 2025's highest, 84.0 GW, came on 2025-08-18, 14% above 2018's.",
+   "figures": {
+    "intervals": 28,
+    "start_16_or_17": 27,
+    "start_before_16": 1,
+    "max_mw_2025": 83968.463332,
+    "max_interval_2025": "2025-08-18 17:00",
+    "max_mw_2018": 73538.700008,
+    "max_interval_2018": "2018-07-19 17:00",
+    "max_change_pct": 14.182686562130398,
+    "years": 7.0,
+    "months_outside_jun_sep": 0.0
+   },
+   "spec": [
+    [
+     "count",
+     "intervals",
+     "all"
+    ],
+    [
+     "count",
+     "start_16_or_17",
+     "h1617"
+    ],
+    [
+     "count",
+     "start_before_16",
+     "hlt16"
+    ],
+    [
+     "max",
+     "max_mw_2025",
+     "y2025"
+    ],
+    [
+     "argmax",
+     "max_interval_2025",
+     "y2025"
+    ],
+    [
+     "max",
+     "max_mw_2018",
+     "y2018"
+    ],
+    [
+     "argmax",
+     "max_interval_2018",
+     "y2018"
+    ],
+    [
+     "pct",
+     "max_change_pct",
+     "max_mw_2025",
+     "max_mw_2018"
+    ]
+   ],
+   "tables": [
+    "ercot_4cp_intervals"
+   ],
+   "careful": "Refused in part: ERCOT takes its four coincident peaks from the summer months, June to September, so no winter peak can be among them, and 2026's are not held (ERCOT names them after the summer; 2021 is not held either). Held: the 28 intervals of 2018, 2019, 2020 and 2022 to 2025, ERCOT's load in each (MW, the Total row of its calculation) and the Central time each began.",
+   "note": ""
+  },
+  {
+   "id": "q564",
+   "question": "How much power could America get from the dams it already has that make none?",
+   "status": "answered",
+   "sentence": "By Oak Ridge's 2012 estimate, the 597 American dams that make no power could hold 10.8 GW of turbines and make 40 million MWh a year; the ten largest, most of them locks on the Ohio River, hold 28% of it.",
+   "figures": {
+    "dams": 597,
+    "total_mw": 10801.259791,
+    "mwh_year": 40380065.62756,
+    "top_mw": 496.049783,
+    "top_name": "OHIO RIVER LOCKS & DAM 53",
+    "top10_mw": 3063.470846,
+    "top10_share_pct": 28.36216242620694,
+    "dams_over_100mw": 23,
+    "border_dams": 36,
+    "border_mw": 3504.26269,
+    "top_state": "AR",
+    "top_state_mw": 1117.427935,
+    "mwh_year_blank": 0.0
+   },
+   "spec": [
+    [
+     "count",
+     "dams",
+     "all"
+    ],
+    [
+     "sum",
+     "total_mw",
+     "all"
+    ],
+    [
+     "sum",
+     "mwh_year",
+     "mwh"
+    ],
+    [
+     "max",
+     "top_mw",
+     "all"
+    ],
+    [
+     "argmax",
+     "top_name",
+     "all"
+    ],
+    [
+     "sum",
+     "top10_mw",
+     "top10"
+    ],
+    [
+     "share",
+     "top10_share_pct",
+     "top10_mw",
+     "total_mw"
+    ],
+    [
+     "count",
+     "dams_over_100mw",
+     "over100"
+    ],
+    [
+     "count",
+     "border_dams",
+     "border"
+    ],
+    [
+     "sum",
+     "border_mw",
+     "border"
+    ]
+   ],
+   "tables": [
+    "ornl_npd_potential"
+   ],
+   "careful": "Oak Ridge National Laboratory, the 2012 national assessment of hydropower potential at existing dams that make no power, every dam with more than 1 MW of potential: ORNL's potential capacity (MW) and yearly energy (MWh). Estimates from flows and heads not measured at the dams (ORNL's caution); a potential, not a plan. Dams on a state border (geo empty) are not given to a state.",
+   "note": ""
+  },
+  {
+   "id": "q565",
+   "question": "Which part of the country's grid gives off the most carbon dioxide for each extra unit of power used?",
+   "status": "answered",
+   "sentence": "In 2023 each extra MWh used in the Rocky Mountains region gave off about 835 kg of CO2 by EPA's estimate, the most of its 14 regions and 1.8 times California's 470 kg, the least; the national average was 648 kg, against 726 in 2017.",
+   "figures": {
+    "top_kg_mwh": 834.551991,
+    "top_region": "rocky_mountains",
+    "low_kg_mwh": 470.394814,
+    "low_region": "california",
+    "regions": 14,
+    "national_2023": 648.403186,
+    "national_2017": 725.763751,
+    "top_over_low": 1.7741521933530502
+   },
+   "spec": [
+    [
+     "max",
+     "top_kg_mwh",
+     "reg"
+    ],
+    [
+     "argmax",
+     "top_region",
+     "reg"
+    ],
+    [
+     "min",
+     "low_kg_mwh",
+     "reg"
+    ],
+    [
+     "argmin",
+     "low_region",
+     "reg"
+    ],
+    [
+     "count",
+     "regions",
+     "reg"
+    ],
+    [
+     "val",
+     "national_2023",
+     "nat2023"
+    ],
+    [
+     "val",
+     "national_2017",
+     "nat2017"
+    ],
+    [
+     "ratio",
+     "top_over_low",
+     "top_kg_mwh",
+     "low_kg_mwh"
+    ]
+   ],
+   "tables": [
+    "epa_avert_co2_rates_annual"
+   ],
+   "careful": "EPA AVERT v4.3, the CO2 avoided by a uniform cut in demand (co2_rate_avoided_uniform_ee: EPA's rate for a change spread evenly over every hour, kg a retail MWh, adjusted for line losses), each of AVERT's 14 regions, 2023 (the newest year); EPA's national weighted average kept apart. A marginal rate, from a 0.5% change in each region's demand: for quick estimates, not emissions accounting (EPA). It is not the average rate of all the region's power.",
+   "note": ""
+  },
+  {
+   "id": "q566",
+   "question": "How much of Northern Ireland's electricity comes from wind in winter, against summer?",
+   "status": "answered",
+   "sentence": "Wind made 40% of Northern Ireland's electricity in the winter months of 2025 (January, February, December), against 32% from June to August, and in winter its turbines made 1.6 times their summer output; 36% over the year, against 32% in 2018.",
+   "figures": {
+    "wind_mwh_winter_2025": 935000.0,
+    "_t_winter": 2357000.0,
+    "wind_share_pct_winter_2025": 39.66907085277895,
+    "wind_mwh_summer_2025": 571000.0,
+    "_t_summer": 1811000.0,
+    "wind_share_pct_summer_2025": 31.52954168967421,
+    "wind_mwh_year_2025": 2936000.0,
+    "_t_year": 8178000.0,
+    "wind_share_pct_year_2025": 35.90119833700171,
+    "_w18": 2967000.0,
+    "_t18": 9340000.0,
+    "wind_share_pct_year_2018": 31.76659528907923,
+    "winter_over_summer_mwh": 1.637478108581436
+   },
+   "spec": [
+    [
+     "sum",
+     "wind_mwh_winter_2025",
+     "w_winter"
+    ],
+    [
+     "sum",
+     "_t_winter",
+     "t_winter"
+    ],
+    [
+     "share",
+     "wind_share_pct_winter_2025",
+     "wind_mwh_winter_2025",
+     "_t_winter"
+    ],
+    [
+     "sum",
+     "wind_mwh_summer_2025",
+     "w_summer"
+    ],
+    [
+     "sum",
+     "_t_summer",
+     "t_summer"
+    ],
+    [
+     "share",
+     "wind_share_pct_summer_2025",
+     "wind_mwh_summer_2025",
+     "_t_summer"
+    ],
+    [
+     "sum",
+     "wind_mwh_year_2025",
+     "w_2025_year"
+    ],
+    [
+     "sum",
+     "_t_year",
+     "t_2025_year"
+    ],
+    [
+     "share",
+     "wind_share_pct_year_2025",
+     "wind_mwh_year_2025",
+     "_t_year"
+    ],
+    [
+     "sum",
+     "_w18",
+     "w_2018_year"
+    ],
+    [
+     "sum",
+     "_t18",
+     "t_2018_year"
+    ],
+    [
+     "share",
+     "wind_share_pct_year_2018",
+     "_w18",
+     "_t18"
+    ],
+    [
+     "ratio",
+     "winter_over_summer_mwh",
+     "wind_mwh_winter_2025",
+     "wind_mwh_summer_2025"
+    ]
+   ],
+   "tables": [
+    "dfe_ni_electricity_monthly"
+   ],
+   "careful": "Department for the Economy (Northern Ireland), wind's renewable generation against all generation (the total's renewable and non-renewable generation; the fuels' own rows are its parts and not added), MWh, 2025: winter is January, February and December 2025, summer June to August; and the years 2025 and 2018 (the first held). A share of what Northern Ireland made, not of what it used: it trades power with Ireland and Great Britain.",
+   "note": ""
+  },
+  {
+   "id": "q567",
+   "question": "Which European country's homes pay the most for electricity, and which the least?",
+   "status": "answered",
+   "sentence": "Refused as asked: prices are not held. Held: in 2024 homes in North Macedonia used 63% of their electricity to heat their rooms, the most of 36 areas, and in Romania 0.9%; across the EU, 16%.",
+   "figures": {
+    "_eu_h": 113873225.0,
+    "_eu_t": 712357936.0,
+    "eu27_heating_pct": 15.985394314467213,
+    "top_heating_geo": "MK",
+    "top_heating_pct": 62.97529621311856,
+    "low_heating_geo": "RO",
+    "low_heating_pct": 0.8605319440226045,
+    "areas": 36.0
+   },
+   "spec": [
+    [
+     "sum",
+     "_eu_h",
+     "eu_space_heating"
+    ],
+    [
+     "sum",
+     "_eu_t",
+     "eu_total"
+    ],
+    [
+     "share",
+     "eu27_heating_pct",
+     "_eu_h",
+     "_eu_t"
+    ]
+   ],
+   "tables": [
+    "eurostat_household_electricity_annual"
+   ],
+   "careful": "Refused as asked: Eurostat's table held here gives homes' electricity by end use (MWh), not its price. Held: the share of homes' electricity used to heat space, 2024 (the newest year), each area that splits it (36 of Eurostat's areas, members and neighbours; the EU27 kept apart). A share of electricity only: homes heated by gas or oil use little electricity for heat.",
+   "note": ""
+  },
+  {
+   "id": "q568",
+   "question": "How fast is public charging for electric cars growing in Europe?",
+   "status": "answered",
+   "sentence": "The EU's public charging points for electric cars multiplied 3.3 times from 2021 to 2025, to 603 thousand in the 14 members that report both years; fast (DC) points 8.5 times. The Netherlands has the most, 210 thousand.",
+   "figures": {
+    "total_points_2025": 602591.0,
+    "total_points_2021": 182197.0,
+    "total_ratio": 3.3073596162395646,
+    "total_members": 14,
+    "dc_points_2025": 93772.0,
+    "dc_points_2021": 11075.0,
+    "dc_ratio": 8.466997742663656,
+    "dc_members": 11,
+    "top_member_points_2025": 209513.0,
+    "top_member_2025": "NL"
+   },
+   "spec": [
+    [
+     "sum",
+     "total_points_2025",
+     "total2025"
+    ],
+    [
+     "sum",
+     "total_points_2021",
+     "total2021"
+    ],
+    [
+     "ratio",
+     "total_ratio",
+     "total_points_2025",
+     "total_points_2021"
+    ],
+    [
+     "count",
+     "total_members",
+     "total2025"
+    ],
+    [
+     "sum",
+     "dc_points_2025",
+     "dc2025"
+    ],
+    [
+     "sum",
+     "dc_points_2021",
+     "dc2021"
+    ],
+    [
+     "ratio",
+     "dc_ratio",
+     "dc_points_2025",
+     "dc_points_2021"
+    ],
+    [
+     "count",
+     "dc_members",
+     "dc2025"
+    ],
+    [
+     "max",
+     "top_member_points_2025",
+     "t25all"
+    ],
+    [
+     "argmax",
+     "top_member_2025",
+     "t25all"
+    ]
+   ],
+   "tables": [
+    "eurostat_ev_recharging_power_annual"
+   ],
+   "careful": "Eurostat (road_if_rchevpow), public recharging points, all powers (TOTAL) and direct current (DC, the fast ones), the EU members that give the code in both 2021 and 2025, summed; 2025 is the newest year. Points, not plugs used or power delivered; members that report one year only are left out of the sums.",
+   "note": ""
+  },
+  {
+   "id": "q569",
+   "question": "How much of Kazakhstan's electricity comes from coal, against ten years ago?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table splits plants by kind, not fuel, and begins in 2022. Held: Kazakhstan made 123.8 TWh of electricity in 2025, 9% more than in 2022; its wind and solar production was 7.5 TWh, 1.8 times 2022's.",
+   "figures": {
+    "output_mwh_2025": 123782240.2,
+    "classes_mwh_2025": 123782240.2,
+    "wind_solar_mwh_2025": 7520186.7,
+    "hydro_mwh_2025": 10402519.8,
+    "output_mwh_2022": 113552093.4,
+    "classes_mwh_2022": 113552093.4,
+    "wind_solar_mwh_2022": 4218288.0,
+    "hydro_mwh_2022": 9201246.0,
+    "output_change_pct": 9.009210216814889,
+    "wind_solar_ratio": 1.782758005143319
+   },
+   "spec": [
+    [
+     "sum",
+     "output_mwh_2025",
+     "out2025"
+    ],
+    [
+     "sum",
+     "classes_mwh_2025",
+     "cl2025"
+    ],
+    [
+     "sum",
+     "wind_solar_mwh_2025",
+     "ws2025"
+    ],
+    [
+     "sum",
+     "hydro_mwh_2025",
+     "hy2025"
+    ],
+    [
+     "sum",
+     "output_mwh_2022",
+     "out2022"
+    ],
+    [
+     "sum",
+     "classes_mwh_2022",
+     "cl2022"
+    ],
+    [
+     "sum",
+     "wind_solar_mwh_2022",
+     "ws2022"
+    ],
+    [
+     "sum",
+     "hydro_mwh_2022",
+     "hy2022"
+    ],
+    [
+     "pct",
+     "output_change_pct",
+     "output_mwh_2025",
+     "output_mwh_2022"
+    ],
+    [
+     "ratio",
+     "wind_solar_ratio",
+     "wind_solar_mwh_2025",
+     "wind_solar_mwh_2022"
+    ]
+   ],
+   "tables": [
+    "stat_kz_kazakhstan_electricity_annual"
+   ],
+   "careful": "Refused as asked: the Bureau of National Statistics' balance held here splits the electricity made by class of plant (electricity plants and combined heat and power plants, each of main and secondary activity), not by fuel, so coal is not held; and its first year is 2022. Held, as amounts: the output (the four classes sum to it) and the electricity column's primary production of hydro, wind and solar, MWh, 2025 against 2022. The table does not say whether those primary rows are inside the output, so no share is given. Corrected at 10:22 UTC before route 1 was committed: a first draft took the four classes as thermal plants and gave a share of 100%.",
+   "note": ""
+  },
+  {
+   "id": "q570",
+   "question": "Does Peru produce more or less oil than ten years ago?",
+   "status": "answered",
+   "sentence": "Peru produced 16.1 million barrels of crude oil in 2025, 24% less than in 2015 and under half the 34.9 million of 2000; from January to August 2026, 21% less than a year before.",
+   "figures": {
+    "crude_kbbl_2025": 16115.737,
+    "crude_kbbl_2015": 21172.784,
+    "change_25_15_pct": -23.8846577757559,
+    "ja_2026_kbbl": 8957.7268,
+    "ja_2025_kbbl": 11279.14,
+    "ja_change_pct": -20.581473410206797,
+    "peak_year": 2000.0,
+    "peak_kbbl": 34891.41,
+    "low_year": 2021.0,
+    "low_kbbl": 14012.68
+   },
+   "spec": [
+    [
+     "sum",
+     "crude_kbbl_2025",
+     "y2025"
+    ],
+    [
+     "sum",
+     "crude_kbbl_2015",
+     "y2015"
+    ],
+    [
+     "pct",
+     "change_25_15_pct",
+     "crude_kbbl_2025",
+     "crude_kbbl_2015"
+    ],
+    [
+     "sum",
+     "ja_2026_kbbl",
+     "ja2026"
+    ],
+    [
+     "sum",
+     "ja_2025_kbbl",
+     "ja2025"
+    ],
+    [
+     "pct",
+     "ja_change_pct",
+     "ja_2026_kbbl",
+     "ja_2025_kbbl"
+    ]
+   ],
+   "tables": [
+    "bcrp_peru_hydrocarbons_monthly"
+   ],
+   "careful": "Banco Central de Reserva del Peru (BCRPData, from INEI and MINEM), crude oil produced, thousand barrels a month; natural gas liquids are another series and not added. Whole years 2000 (the first held) to 2025; January to August 2026 against the same months of 2025.",
+   "note": ""
+  },
+  {
+   "id": "q571",
+   "question": "What is waiting to connect to the grid of the central plains (the Southwest Power Pool): batteries, solar, wind or gas?",
+   "status": "answered",
+   "sentence": "Of the 134 GW waiting to connect to the Southwest Power Pool's grid, batteries are 30 GW (23%), solar 27 GW, solar and other hybrids with storage 19 GW, gas and other fuels 35 GW and wind 23 GW.",
+   "figures": {
+    "all_mw": 133972.909,
+    "positions": 624,
+    "battery_mw": 30412.87,
+    "battery_share_pct": 22.700761091930904,
+    "battery_positions": 189,
+    "hybrid_mw": 19261.8,
+    "hybrid_share_pct": 14.377384311331179,
+    "hybrid_positions": 88,
+    "solar_mw": 26516.305,
+    "solar_share_pct": 19.79228875294482,
+    "solar_positions": 141,
+    "wind_mw": 22841.46,
+    "wind_share_pct": 17.049312559153282,
+    "wind_positions": 109,
+    "thermal_mw": 34940.474,
+    "thermal_share_pct": 26.080253284639802,
+    "thermal_positions": 97,
+    "other_mw": 0.0,
+    "other_share_pct": 0.0,
+    "other_positions": 0.0
+   },
+   "spec": [
+    [
+     "sum",
+     "all_mw",
+     "all"
+    ],
+    [
+     "count",
+     "positions",
+     "all"
+    ],
+    [
+     "sum",
+     "battery_mw",
+     "battery"
+    ],
+    [
+     "share",
+     "battery_share_pct",
+     "battery_mw",
+     "all_mw"
+    ],
+    [
+     "count",
+     "battery_positions",
+     "battery"
+    ],
+    [
+     "sum",
+     "hybrid_mw",
+     "hybrid"
+    ],
+    [
+     "share",
+     "hybrid_share_pct",
+     "hybrid_mw",
+     "all_mw"
+    ],
+    [
+     "count",
+     "hybrid_positions",
+     "hybrid"
+    ],
+    [
+     "sum",
+     "solar_mw",
+     "solar"
+    ],
+    [
+     "share",
+     "solar_share_pct",
+     "solar_mw",
+     "all_mw"
+    ],
+    [
+     "count",
+     "solar_positions",
+     "solar"
+    ],
+    [
+     "sum",
+     "wind_mw",
+     "wind"
+    ],
+    [
+     "share",
+     "wind_share_pct",
+     "wind_mw",
+     "all_mw"
+    ],
+    [
+     "count",
+     "wind_positions",
+     "wind"
+    ],
+    [
+     "sum",
+     "thermal_mw",
+     "thermal"
+    ],
+    [
+     "share",
+     "thermal_share_pct",
+     "thermal_mw",
+     "all_mw"
+    ],
+    [
+     "count",
+     "thermal_positions",
+     "thermal"
+    ]
+   ],
+   "tables": [
+    "spp_interconnection_queue"
+   ],
+   "careful": "SPP's interconnection queue as the ERW last read it (7 December 2026), active positions only (withdrawn, completed, suspended and the 34 with no status left out), MW by the ISO's own fuel and technology words: battery, hybrid (solar or wind with storage, mostly), solar, wind, thermal (gas in all but one coal and two diesel positions). A position is a request, not a plant.",
+   "note": ""
+  },
+  {
+   "id": "q572",
+   "question": "How much of Belgium's electricity came from its nuclear plants this year, against five years ago?",
+   "status": "answered",
+   "sentence": "Belgium's nuclear plants made 20% of the electricity it used from January to March 2026, against 55% in the same months of 2021; over 2025, 28%, against 57% in 2021.",
+   "figures": {
+    "nuclear_mwh_q1_2026": 4470420.4,
+    "load_mwh_q1_2026": 22087657.3,
+    "nuclear_share_q1_pct_2026": 20.239450201900773,
+    "nuclear_hours_q1_2026": 2160,
+    "load_hours_q1_2026": 2160,
+    "nuclear_mwh_q1_2021": 12305475.4,
+    "load_mwh_q1_2021": 22439532.1,
+    "nuclear_share_q1_pct_2021": 54.83837784656838,
+    "nuclear_hours_q1_2021": 2160,
+    "load_hours_q1_2021": 2160,
+    "nuclear_mwh_year_2025": 22627171.9,
+    "_load_year_2025": 80232663.3,
+    "nuclear_share_year_pct_2025": 28.20194540394872,
+    "nuclear_mwh_year_2021": 47963440.6,
+    "_load_year_2021": 84499090.1,
+    "nuclear_share_year_pct_2021": 56.76207938243824,
+    "q1_change_pct": -63.67129058662779,
+    "nuclear_hours_2026_04": 718.0,
+    "nuclear_zero_hours_2026_04": 644.0,
+    "nuclear_hours_2026_05": 0.0,
+    "nuclear_zero_hours_2026_05": 0.0,
+    "nuclear_hours_2026_06": 2.0,
+    "nuclear_zero_hours_2026_06": 2.0,
+    "nuclear_hours_2026_07": 742.0,
+    "nuclear_zero_hours_2026_07": 740.0,
+    "nuclear_hours_2026_08": 0.0,
+    "nuclear_zero_hours_2026_08": 0.0,
+    "nuclear_hours_2026_09": 2.0,
+    "nuclear_zero_hours_2026_09": 2.0,
+    "nuclear_hours_2026_10": 550.0,
+    "nuclear_zero_hours_2026_10": 327.0
+   },
+   "spec": [
+    [
+     "sum",
+     "nuclear_mwh_q1_2026",
+     "n2026"
+    ],
+    [
+     "sum",
+     "load_mwh_q1_2026",
+     "l2026"
+    ],
+    [
+     "share",
+     "nuclear_share_q1_pct_2026",
+     "nuclear_mwh_q1_2026",
+     "load_mwh_q1_2026"
+    ],
+    [
+     "count",
+     "nuclear_hours_q1_2026",
+     "n2026"
+    ],
+    [
+     "count",
+     "load_hours_q1_2026",
+     "l2026"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_q1_2021",
+     "n2021"
+    ],
+    [
+     "sum",
+     "load_mwh_q1_2021",
+     "l2021"
+    ],
+    [
+     "share",
+     "nuclear_share_q1_pct_2021",
+     "nuclear_mwh_q1_2021",
+     "load_mwh_q1_2021"
+    ],
+    [
+     "count",
+     "nuclear_hours_q1_2021",
+     "n2021"
+    ],
+    [
+     "count",
+     "load_hours_q1_2021",
+     "l2021"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_year_2025",
+     "N2025"
+    ],
+    [
+     "sum",
+     "_load_year_2025",
+     "L2025"
+    ],
+    [
+     "share",
+     "nuclear_share_year_pct_2025",
+     "nuclear_mwh_year_2025",
+     "_load_year_2025"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_year_2021",
+     "N2021"
+    ],
+    [
+     "sum",
+     "_load_year_2021",
+     "L2021"
+    ],
+    [
+     "share",
+     "nuclear_share_year_pct_2021",
+     "nuclear_mwh_year_2021",
+     "_load_year_2021"
+    ],
+    [
+     "pct",
+     "q1_change_pct",
+     "nuclear_mwh_q1_2026",
+     "nuclear_mwh_q1_2021"
+    ]
+   ],
+   "tables": [
+    "energy_charts_belgium_hourly"
+   ],
+   "careful": "Energy-Charts (Fraunhofer ISE), Belgium's public net nuclear production against its load, the hour's mean MW summed (MWh), January to March 2026 against January to March 2021, and the whole years 2025 and 2021. Only January to March of 2026 is used: Energy-Charts gives no nuclear figure in most hours of May, June, August and September 2026 and a zero in most of April and July, and a blank cannot be read as zero. A share of load (what was used), not of production: Belgium trades power with its neighbours. Corrected at 10:22 UTC before route 1 was committed: a first draft ran to October and read the blanks as zero.",
+   "note": ""
+  },
+  {
+   "id": "q573",
+   "question": "How much of the electricity Moldova uses does it make itself?",
+   "status": "answered",
+   "sentence": "Moldova made 28% of the electricity it used in 2025, against 22% in 2015; the rest came in from outside, under the statistics bureau's line for imports in 2025 and its line for other sources in 2015.",
+   "figures": {
+    "production_mwh_2025": 1163420.7,
+    "gross_inland_mwh_2025": 4111963.1,
+    "production_share_pct_2025": 28.293558860000466,
+    "_i2025": 3296776.3,
+    "imports_share_pct_2025": 80.17524038579043,
+    "_o2025": 0.0,
+    "other_sources_share_pct_2025": 0.0,
+    "production_mwh_2015": 934443.9,
+    "gross_inland_mwh_2015": 4256124.9,
+    "production_share_pct_2015": 21.955274385862126,
+    "_i2015": 17686.9,
+    "imports_share_pct_2015": 0.4155634624350427,
+    "_o2015": 3304108.5,
+    "other_sources_share_pct_2015": 77.63185004274662
+   },
+   "spec": [
+    [
+     "sum",
+     "production_mwh_2025",
+     "p2025"
+    ],
+    [
+     "sum",
+     "gross_inland_mwh_2025",
+     "g2025"
+    ],
+    [
+     "share",
+     "production_share_pct_2025",
+     "production_mwh_2025",
+     "gross_inland_mwh_2025"
+    ],
+    [
+     "sum",
+     "_i2025",
+     "i2025"
+    ],
+    [
+     "share",
+     "imports_share_pct_2025",
+     "_i2025",
+     "gross_inland_mwh_2025"
+    ],
+    [
+     "sum",
+     "_o2025",
+     "o2025"
+    ],
+    [
+     "share",
+     "other_sources_share_pct_2025",
+     "_o2025",
+     "gross_inland_mwh_2025"
+    ],
+    [
+     "sum",
+     "production_mwh_2015",
+     "p2015"
+    ],
+    [
+     "sum",
+     "gross_inland_mwh_2015",
+     "g2015"
+    ],
+    [
+     "share",
+     "production_share_pct_2015",
+     "production_mwh_2015",
+     "gross_inland_mwh_2015"
+    ],
+    [
+     "sum",
+     "_i2015",
+     "i2015"
+    ],
+    [
+     "share",
+     "imports_share_pct_2015",
+     "_i2015",
+     "gross_inland_mwh_2015"
+    ],
+    [
+     "sum",
+     "_o2015",
+     "o2015"
+    ],
+    [
+     "share",
+     "other_sources_share_pct_2015",
+     "_o2015",
+     "gross_inland_mwh_2015"
+    ]
+   ],
+   "tables": [
+    "statbank_moldova_electricity_monthly"
+   ],
+   "careful": "National Bureau of Statistics of Moldova (StatBank ENE010100), production against gross inland consumption, with imports and the bureau's own line 'acquired from other sources' kept apart from imports (the table does not say from where), MWh, 2025 and 2015 (the first year held). Production is not called gross or net by the bureau; it runs 10 to 15% over Eurostat's net figure. The bureau's lines moved: in 2015 nearly all the power Moldova did not make came under 'acquired from other sources' and none under imports; in 2025 it came under imports and almost none under other sources. The table does not say why or from where; do not read the move as a change in where the power came from.",
+   "note": ""
+  },
+  {
+   "id": "q574",
+   "question": "How much wind and solar capacity has Canada built, against ten years ago?",
+   "status": "answered",
+   "sentence": "Canada had 24.1 GW of wind and solar capacity in 2025 (18.4 GW wind, 5.7 GW solar), 1.9 times 2015's; 15% of its capacity, against 9%.",
+   "figures": {
+    "wind_mw_2025": 18382.438,
+    "solar_mw_2025": 5728.514,
+    "total_mw_2025": 155906.393,
+    "wind_mw_2015": 11128.205,
+    "solar_mw_2015": 1874.745,
+    "total_mw_2015": 141396.648,
+    "wind_solar_share_pct_2025": 15.46501816638141,
+    "wind_solar_share_pct_2015": 9.19608080101022,
+    "wind_solar_ratio": 1.8542678392210996
+   },
+   "spec": [
+    [
+     "sum",
+     "wind_mw_2025",
+     "wind2025"
+    ],
+    [
+     "sum",
+     "solar_mw_2025",
+     "solar2025"
+    ],
+    [
+     "sum",
+     "total_mw_2025",
+     "total2025"
+    ],
+    [
+     "sum",
+     "wind_mw_2015",
+     "wind2015"
+    ],
+    [
+     "sum",
+     "solar_mw_2015",
+     "solar2015"
+    ],
+    [
+     "sum",
+     "total_mw_2015",
+     "total2015"
+    ]
+   ],
+   "tables": [
+    "statcan_generating_capacity_annual"
+   ],
+   "careful": "Statistics Canada 25-10-0022-01, installed generating capacity, all classes of producer, Canada, MW: wind power turbines, solar power and the total, 2025 and 2015. Capacity installed, not power made.",
+   "note": ""
+  },
+  {
+   "id": "q575",
+   "question": "Which American utility sold the most electricity in 2025, and how much of the country's total?",
+   "status": "answered",
+   "sentence": "Refused in part: the country's total is not held. Held: Florida Power & Light Co sold 130 million MWh in 2025, the most of the utilities EIA samples each month, ahead of Virginia Electric & Power Co (99 million) and Georgia Power Co (89 million).",
+   "figures": {
+    "top_mwh": 129983672.36,
+    "second_mwh": 98687113.275,
+    "third_mwh": 89298710.24,
+    "top_utility": "Florida Power & Light Co",
+    "top_states": 1.0,
+    "second_utility": "Virginia Electric & Power Co",
+    "second_states": 2.0,
+    "third_utility": "Georgia Power Co",
+    "third_states": 1.0,
+    "top_months": 12.0,
+    "utilities": 339.0
+   },
+   "spec": [
+    [
+     "sum",
+     "top_mwh",
+     "top"
+    ],
+    [
+     "sum",
+     "second_mwh",
+     "second"
+    ],
+    [
+     "sum",
+     "third_mwh",
+     "third"
+    ]
+   ],
+   "tables": [
+    "eia861m_utility_sales_monthly"
+   ],
+   "careful": "Refused in part: the country's total is not in the table held (EIA's state and US totals, and its estimate for utilities outside the monthly sample, are not taken). Held: EIA-861M, each sampled utility's total retail sales, MWh, the twelve months of 2025, summed over its states; every ownership but 'Behind the Meter' (owners of panels at customers' premises). The monthly form gives a utility's bundled sales: power it delivers for others to sell is not counted.",
+   "note": ""
+  },
+  {
+   "id": "q576",
+   "question": "Which oil field sends the most crude oil to the European Union?",
+   "status": "answered",
+   "sentence": "The crude oil stream the EU bought most of in 2025 was Kazakhstan's CPC Blend, 435 million barrels (12% of its crude imports), ahead of America's West Texas Intermediate (386 million); in 2021 it was Russia's Urals, with 396 million.",
+   "figures": {
+    "top_kbbl_2025": 435433.05,
+    "second_kbbl_2025": 386056.904,
+    "total_kbbl_2025": 3703240.816,
+    "top_share_pct_2025": 11.758161881309313,
+    "_un2025": 238444.752,
+    "unnamed_share_pct_2025": 6.4388130247914175,
+    "top_kbbl_2021": 396161.032,
+    "second_kbbl_2021": 219591.24599999998,
+    "total_kbbl_2021": 2976820.202,
+    "top_share_pct_2021": 13.30819482257733,
+    "_un2021": 651257.769,
+    "unnamed_share_pct_2021": 21.877631996801398,
+    "months_2025": 12,
+    "top_stream_2025": "KZ_CPC_BLN",
+    "second_stream_2025": "US_TXA_WTI",
+    "top_name_2025": "Kazakhstan - Caspian Pipeline Consortium (CPC) Blend",
+    "top_stream_2021": "RU_URL",
+    "second_stream_2021": "KZ_CPC_BLN",
+    "top_name_2021": "Russia - Urals"
+   },
+   "spec": [
+    [
+     "sum",
+     "top_kbbl_2025",
+     "top2025"
+    ],
+    [
+     "sum",
+     "second_kbbl_2025",
+     "sec2025"
+    ],
+    [
+     "sum",
+     "total_kbbl_2025",
+     "tot2025"
+    ],
+    [
+     "share",
+     "top_share_pct_2025",
+     "top_kbbl_2025",
+     "total_kbbl_2025"
+    ],
+    [
+     "sum",
+     "_un2025",
+     "un2025"
+    ],
+    [
+     "share",
+     "unnamed_share_pct_2025",
+     "_un2025",
+     "total_kbbl_2025"
+    ],
+    [
+     "sum",
+     "top_kbbl_2021",
+     "top2021"
+    ],
+    [
+     "sum",
+     "second_kbbl_2021",
+     "sec2021"
+    ],
+    [
+     "sum",
+     "total_kbbl_2021",
+     "tot2021"
+    ],
+    [
+     "share",
+     "top_share_pct_2021",
+     "top_kbbl_2021",
+     "total_kbbl_2021"
+    ],
+    [
+     "sum",
+     "_un2021",
+     "un2021"
+    ],
+    [
+     "share",
+     "unnamed_share_pct_2021",
+     "_un2021",
+     "total_kbbl_2021"
+    ],
+    [
+     "count",
+     "months_2025",
+     "tot2025"
+    ]
+   ],
+   "tables": [
+    "eurostat_crude_imports_by_field_monthly"
+   ],
+   "careful": "Eurostat (nrg_ti_coifpm), crude oil imported into the EU by stream, thousand barrels, the twelve months of 2025 and of 2021: the named streams ranked; TOTAL is their whole; codes ending _MSC (a country's miscellaneous streams) and _OTH (a region's other) gather streams not named, are not ranked, and their share is given. A stream is a blend sold under one name, often from many fields; the table does not say by what route it travels.",
+   "note": ""
+  },
+  {
+   "id": "q577",
+   "question": "Did Texas pay more or less in 2026 to keep power in reserve than in 2023?",
+   "status": "answered",
+   "sentence": "From January to October 2026, Texas paid on average $1.57 a MW-hour for its main reserve (responsive reserve), 94% less than the $24.52 of the same days of 2023; regulation up 93% less.",
+   "figures": {
+    "rrs_mean_2026": 1.5736983498349835,
+    "rrs_days_2026": 303,
+    "rrs_mean_2023": 24.516337293729375,
+    "rrs_days_2023": 303,
+    "rrs_change_pct": -93.58102178567475,
+    "regup_mean_2026": 2.058222442244224,
+    "regup_days_2026": 303,
+    "regup_mean_2023": 31.063529702970296,
+    "regup_days_2023": 303,
+    "regup_change_pct": -93.37415141831929,
+    "regdn_mean_2026": 1.3196369636963696,
+    "regdn_days_2026": 303,
+    "regdn_mean_2023": 15.867741254125411,
+    "regdn_days_2023": 303,
+    "regdn_change_pct": -91.68352355535619,
+    "nspin_mean_2026": 4.166903630363036,
+    "nspin_days_2026": 303,
+    "nspin_mean_2023": 21.807913531353137,
+    "nspin_days_2023": 303,
+    "nspin_change_pct": -80.89269922878088,
+    "ecrs_mean_2026": 1.942397689768977,
+    "ecrs_days_2026": 303,
+    "ecrs_mean_2023": 80.60496643356643,
+    "ecrs_days_2023": 143,
+    "newest_day": 20261030.0
+   },
+   "spec": [
+    [
+     "mean",
+     "rrs_mean_2026",
+     "RRS2026"
+    ],
+    [
+     "count",
+     "rrs_days_2026",
+     "RRS2026"
+    ],
+    [
+     "mean",
+     "rrs_mean_2023",
+     "RRS2023"
+    ],
+    [
+     "count",
+     "rrs_days_2023",
+     "RRS2023"
+    ],
+    [
+     "pct",
+     "rrs_change_pct",
+     "rrs_mean_2026",
+     "rrs_mean_2023"
+    ],
+    [
+     "mean",
+     "regup_mean_2026",
+     "REGUP2026"
+    ],
+    [
+     "count",
+     "regup_days_2026",
+     "REGUP2026"
+    ],
+    [
+     "mean",
+     "regup_mean_2023",
+     "REGUP2023"
+    ],
+    [
+     "count",
+     "regup_days_2023",
+     "REGUP2023"
+    ],
+    [
+     "pct",
+     "regup_change_pct",
+     "regup_mean_2026",
+     "regup_mean_2023"
+    ],
+    [
+     "mean",
+     "regdn_mean_2026",
+     "REGDN2026"
+    ],
+    [
+     "count",
+     "regdn_days_2026",
+     "REGDN2026"
+    ],
+    [
+     "mean",
+     "regdn_mean_2023",
+     "REGDN2023"
+    ],
+    [
+     "count",
+     "regdn_days_2023",
+     "REGDN2023"
+    ],
+    [
+     "pct",
+     "regdn_change_pct",
+     "regdn_mean_2026",
+     "regdn_mean_2023"
+    ],
+    [
+     "mean",
+     "nspin_mean_2026",
+     "NSPIN2026"
+    ],
+    [
+     "count",
+     "nspin_days_2026",
+     "NSPIN2026"
+    ],
+    [
+     "mean",
+     "nspin_mean_2023",
+     "NSPIN2023"
+    ],
+    [
+     "count",
+     "nspin_days_2023",
+     "NSPIN2023"
+    ],
+    [
+     "pct",
+     "nspin_change_pct",
+     "nspin_mean_2026",
+     "nspin_mean_2023"
+    ],
+    [
+     "mean",
+     "ecrs_mean_2026",
+     "ECRS2026"
+    ],
+    [
+     "count",
+     "ecrs_days_2026",
+     "ECRS2026"
+    ],
+    [
+     "mean",
+     "ecrs_mean_2023",
+     "ECRS2023"
+    ],
+    [
+     "count",
+     "ecrs_days_2023",
+     "ECRS2023"
+    ]
+   ],
+   "tables": [
+    "ercot_as_prices_daily"
+   ],
+   "careful": "ERCOT's reserve (ancillary service) prices, the day-ahead clearing price for capacity, the day's mean of its hours (USD a MW-hour, the ERW's daily summary), the mean of the days, each service, 1 January to 30 October 2026 (the newest day held) against the same days of 2023. ECRS began in June 2023: its 2023 figure covers its own days and is not compared. Prices, not the amounts bought or the cost in all.",
+   "note": ""
+  },
+  {
+   "id": "q578",
+   "question": "How much of the energy Canada produces does it send abroad?",
+   "status": "answered",
+   "sentence": "Canada sent abroad 59% of the primary energy it produced in 2024 (oil, gas, coal and primary electricity), against 57% in 2014; it imported a further 13% of its production's worth.",
+   "figures": {
+    "production_mwh_2024": 6851210277.778,
+    "exports_mwh_2024": 4020753888.889,
+    "imports_mwh_2024": 918282777.778,
+    "export_share_pct_2024": 58.686768116435914,
+    "production_mwh_2014": 5256997500.0,
+    "exports_mwh_2014": 3000301944.444,
+    "imports_mwh_2014": 769136666.667,
+    "export_share_pct_2014": 57.072538924433566
+   },
+   "spec": [
+    [
+     "val",
+     "production_mwh_2024",
+     "production2024"
+    ],
+    [
+     "val",
+     "exports_mwh_2024",
+     "exports2024"
+    ],
+    [
+     "val",
+     "imports_mwh_2024",
+     "imports2024"
+    ],
+    [
+     "share",
+     "export_share_pct_2024",
+     "exports_mwh_2024",
+     "production_mwh_2024"
+    ],
+    [
+     "val",
+     "production_mwh_2014",
+     "production2014"
+    ],
+    [
+     "val",
+     "exports_mwh_2014",
+     "exports2014"
+    ],
+    [
+     "val",
+     "imports_mwh_2014",
+     "imports2014"
+    ],
+    [
+     "share",
+     "export_share_pct_2014",
+     "exports_mwh_2014",
+     "production_mwh_2014"
+    ]
+   ],
+   "tables": [
+    "statcan_energy_balance_annual"
+   ],
+   "careful": "Statistics Canada 25-10-0029-01, supply and demand of primary and secondary energy, the fuel 'Primary energy' (crude oil, natural gas, coal, NGLs and primary electricity), Canada: exports against production, terajoules written as MWh, 2024 (the newest year) and 2014. Secondary energy (refined products, electricity from fuels) is another line and not added. Canada also imports energy (given beside it).",
+   "note": ""
+  },
+  {
+   "id": "q579",
+   "question": "Which country of the European Union leans most on a single supplier for its energy?",
+   "status": "answered",
+   "sentence": "Ireland's energy imports were the most concentrated of the EU's 27 members in 2024 (Eurostat's index 0.39, where 1 is a single supplier), ahead of Bulgaria and Estonia; in 2021 Lithuania's were (0.42).",
+   "figures": {
+    "top_index_2024": 0.3944,
+    "top_geo_2024": "IE",
+    "low_index_2024": 0.0658,
+    "low_geo_2024": "ES",
+    "members_2024": 27,
+    "top_index_2021": 0.423,
+    "top_geo_2021": "LT",
+    "low_index_2021": 0.0692,
+    "low_geo_2021": "ES",
+    "members_2021": 27
+   },
+   "spec": [
+    [
+     "max",
+     "top_index_2024",
+     "m2024"
+    ],
+    [
+     "argmax",
+     "top_geo_2024",
+     "m2024"
+    ],
+    [
+     "min",
+     "low_index_2024",
+     "m2024"
+    ],
+    [
+     "argmin",
+     "low_geo_2024",
+     "m2024"
+    ],
+    [
+     "count",
+     "members_2024",
+     "m2024"
+    ],
+    [
+     "max",
+     "top_index_2021",
+     "m2021"
+    ],
+    [
+     "argmax",
+     "top_geo_2021",
+     "m2021"
+    ],
+    [
+     "min",
+     "low_index_2021",
+     "m2021"
+    ],
+    [
+     "argmin",
+     "low_geo_2021",
+     "m2021"
+    ],
+    [
+     "count",
+     "members_2021",
+     "m2021"
+    ]
+   ],
+   "tables": [
+    "eurostat_import_concentration_annual"
+   ],
+   "careful": "Eurostat (nrg_ind_ioc), the import origin concentration index of all fuels together (TOTAL): 0 when imports come from many origins, 1 when from one; each of the 27 members, 2024 (the newest year) and 2021. A measure of how concentrated a member's imports are, not of how much it imports or which country supplies it.",
+   "note": ""
+  },
+  {
+   "id": "q580",
+   "question": "How much power have data centres and other very large users asked the Texas grid for, against a year ago?",
+   "status": "answered",
+   "sentence": "Refused as asked: no figure of what was asked is held at two dates a year apart, and the table's statements may not be added. Held: 43 of ERCOT's own statements, 4 of them at the request stage, the newest dated 2026-09-11.",
+   "figures": {
+    "ercot_mw_statements": 35,
+    "request_stage_statements": 4,
+    "ercot_statements": 43.0,
+    "newest_request_date": "2026-09-11",
+    "newest_request_mw": 12535.0
+   },
+   "spec": [
+    [
+     "count",
+     "ercot_mw_statements",
+     "mwst"
+    ],
+    [
+     "count",
+     "request_stage_statements",
+     "rq"
+    ]
+   ],
+   "tables": [
+    "large_load_public"
+   ],
+   "careful": "Refused as asked: the table holds statements of figures from public documents and says not to sum them (they count requests, studies, letters, contracts and forecasts differently), and none states what was asked at two dates a year apart. Held: ERCOT's own statements in it, counted and not summed; the newest at the request stage.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+# Chain 920, q570: Does Peru produce more or less oil than ten years ago?
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:23:40Z
+# Careful: Banco Central de Reserva del Peru (BCRPData, from INEI and MINEM), crude oil produced, thousand barrels a month; natural gas liquids are another series and not added. Whole years 2000 (the first held) to 2025; January to August 2026 against the same months of 2025.
+# bcrp_peru_hydrocarbons_monthly: Retrieved: 20261025T010114Z (UTC) by warehouse/connectors/bcrp_peru_hydrocarbons.py; the response retrieved 2026-10-25T00:59:38Z
+# bcrp_peru_hydrocarbons_monthly: Source: bcrp_pe:bcrpdata_produccion_hidrocarburos Banco Central de Reserva del Peru (BCRP), BCRPData, monthly series: Produccion minera e hidrocarburos (miles de unidades recuperables), Hidrocarburos (PN01882AM, PN01883AM, PN01884AM), sources: INEI and Ministerio de Energia y Minas (MINEM)
+# bcrp_peru_hydrocarbons_monthly: File holds 960 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-01-01T00:00:00Z,1931.486,y2015,2015-01
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-02-01T00:00:00Z,1557.136,y2015,2015-02
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-03-01T00:00:00Z,1911.088,y2015,2015-03
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-04-01T00:00:00Z,1747.98,y2015,2015-04
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-05-01T00:00:00Z,1831.418,y2015,2015-05
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-06-01T00:00:00Z,1653.09,y2015,2015-06
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-07-01T00:00:00Z,1729.335,y2015,2015-07
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-08-01T00:00:00Z,1882.909,y2015,2015-08
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-09-01T00:00:00Z,1641.75,y2015,2015-09
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-10-01T00:00:00Z,1750.353,y2015,2015-10
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-11-01T00:00:00Z,1703.55,y2015,2015-11
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2015-12-01T00:00:00Z,1832.689,y2015,2015-12
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-01-01T00:00:00Z,1450.925,y2025,2025-01
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-02-01T00:00:00Z,1282.918,y2025,2025-02
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-03-01T00:00:00Z,1478.524,y2025,2025-03
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-04-01T00:00:00Z,1544.496,y2025,2025-04
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-05-01T00:00:00Z,1370.686,y2025,2025-05
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-06-01T00:00:00Z,1293.296,y2025,2025-06
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-07-01T00:00:00Z,1501.585,y2025,2025-07
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-08-01T00:00:00Z,1356.71,y2025,2025-08
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-09-01T00:00:00Z,1271.449,y2025,2025-09
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-10-01T00:00:00Z,1315.027,y2025,2025-10
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-11-01T00:00:00Z,1096.819,y2025,2025-11
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-12-01T00:00:00Z,1153.302,y2025,2025-12
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-01-01T00:00:00Z,1450.925,ja2025,2025-01
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-02-01T00:00:00Z,1282.918,ja2025,2025-02
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-03-01T00:00:00Z,1478.524,ja2025,2025-03
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-04-01T00:00:00Z,1544.496,ja2025,2025-04
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-05-01T00:00:00Z,1370.686,ja2025,2025-05
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-06-01T00:00:00Z,1293.296,ja2025,2025-06
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-07-01T00:00:00Z,1501.585,ja2025,2025-07
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2025-08-01T00:00:00Z,1356.71,ja2025,2025-08
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2026-01-01T00:00:00Z,1182.286,ja2026,2026-01
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2026-02-01T00:00:00Z,971.3668,ja2026,2026-02
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2026-03-01T00:00:00Z,1207.385,ja2026,2026-03
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2026-04-01T00:00:00Z,1033.338,ja2026,2026-04
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2026-05-01T00:00:00Z,1130.366,ja2026,2026-05
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2026-06-01T00:00:00Z,1078.458,ja2026,2026-06
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2026-07-01T00:00:00Z,1145.069,ja2026,2026-07
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:crude_oil,production,2026-08-01T00:00:00Z,1209.458,ja2026,2026-08
