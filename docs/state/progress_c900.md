@@ -269,6 +269,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 20:03 Gate AD still in its suite (run 49885648223). The data machine's run goes on.
 - 20:17 **Landing AD landed:** merge `4a0335aae` (run 49885648223, checks passed 20:13), Vercel success 20:17:09; after snapshot c900-after-land34 against c900-before-land34: 29 pages, 0 differences (expected). C920-25 marked landed on `wip/c900-land35` (landing AE's base). `erw-land3` removed; drive C 10.5 GB free.
 - 20:40 No row waiting; the data machine's run goes on (lock held); drive C about 10 GB free.
+- 21:10 No row waiting. The data machine at its sub-region steps (dm_subba, dm_stores_subba ok); drive C 10.3 GB free.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
