@@ -20,6 +20,8 @@ Answered in part, by name:
 - q944: physical_exchanges is France's net exchange; it is negative when France sends power out (checked below against the
   balance of consumption, production and pumping).
 - q957: the newest month held is July 2026.
+- q949, extended after round Y48: January to September of every year held (Statistics Norway's balance from 1993), and the net
+  exports of each month of 2025 and 2026.
 
 Usage: python count_csv_ax.py [--only q941,q943,...]   Writes count_check_ax.txt beside it; exit 1 if any figure differs or is
 missing from route 1. --only counts those questions and keeps the rest from the last run's cache (runs/c920/count_ax_cache.json).
@@ -204,6 +206,29 @@ def q949():
             put("q949", f"{k}_mwh_{y}", v[y][k])
     put("q949", "gross_change_pct", pct(v["2026"]["gross_electricity_consumption"], v["2025"]["gross_electricity_consumption"]))
     put("q949", "net_export_mwh_2026", v["2026"]["export"] - v["2026"]["import"]); put("q949", "net_export_mwh_2025", v["2025"]["export"] - v["2025"]["import"])
+    # extended after round Y48: every year held, January to September, and each month of 2025 and 2026
+    w = collections.defaultdict(collections.Counter); mo = collections.defaultdict(dict)
+    for r in rows("ssb_norway_electricity_monthly"):
+        if r["value"] and r["variable"] in ("export", "import", "hydro_power_generation", "gross_electricity_consumption"):
+            mo[r["ts_utc"][:7]][r["variable"]] = float(r["value"])
+            if r["ts_utc"][5:7] <= "09":
+                w[r["ts_utc"][:4]][r["variable"]] += float(r["value"])
+    ys = sorted(y for y in w if all(f"{y}-{k:02d}" in mo for k in range(1, 10)))
+    put("q949", "first_year", ys[0]); put("q949", "years", len(ys))
+    for y in ys:
+        put("q949", f"jan_sep_import_mwh_{y}", w[y]["import"]); put("q949", f"jan_sep_export_mwh_{y}", w[y]["export"])
+        put("q949", f"jan_sep_hydro_mwh_{y}", w[y]["hydro_power_generation"]); put("q949", f"jan_sep_gross_use_mwh_{y}", w[y]["gross_electricity_consumption"])
+    put("q949", "import_record_year", max(ys, key=lambda y: (w[y]["import"], y))); put("q949", "use_record_year", max(ys, key=lambda y: (w[y]["gross_electricity_consumption"], y)))
+    put("q949", "import_second_year", sorted(ys, key=lambda y: (w[y]["import"], y))[-2])
+    put("q949", "last_year_lower_net_export", max(y for y in ys if y != "2026" and w[y]["export"] - w[y]["import"] < w["2026"]["export"] - w["2026"]["import"]))
+    put("q949", "last_year_less_hydro", max(y for y in ys if y != "2026" and w[y]["hydro_power_generation"] < w["2026"]["hydro_power_generation"]))
+    put("q949", "import_change_pct", pct(w["2026"]["import"], w["2025"]["import"])); put("q949", "export_change_pct", pct(w["2026"]["export"], w["2025"]["export"]))
+    put("q949", "hydro_change_pct", pct(w["2026"]["hydro_power_generation"], w["2025"]["hydro_power_generation"]))
+    for y in ("2025", "2026"):
+        for k in range(1, 10):
+            x = mo[f"{y}-{k:02d}"]; put("q949", f"net_export_mwh_{y}-{k:02d}", x["export"] - x["import"])
+    put("q949", "net_import_months_2026", ",".join(f"2026-{k:02d}" for k in range(1, 10) if mo[f"2026-{k:02d}"]["import"] > mo[f"2026-{k:02d}"]["export"]))
+    put("q949", "net_import_months_2025", ",".join(f"2025-{k:02d}" for k in range(1, 10) if mo[f"2025-{k:02d}"]["import"] > mo[f"2025-{k:02d}"]["export"]))
 
 
 def q950():
