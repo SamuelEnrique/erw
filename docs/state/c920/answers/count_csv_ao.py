@@ -113,7 +113,7 @@ def q762():
 
 
 def q763():
-    ev = collections.defaultdict(dict); oth = collections.defaultdict(list)
+    ev = collections.defaultdict(dict); oth = collections.defaultdict(list); yr = {}
     for r in rows("interchange_event_pairs"):
         if r["x_level"] != "ba" or r["x_event"] not in ("uri_2021", "elliott_2022", "cold_2025", "cold_2026"):
             continue
@@ -121,6 +121,17 @@ def q763():
             ev[r["x_event"]][r["entity"]] = float(r["value"])
         else:
             oth[(r["x_event"], r["entity"])].append(abs(float(r["value"])))
+        yr[(r["x_event"], r["entity"], r["x_year"])] = abs(float(r["value"]))
+    # for the charts (round Y39 kept q763): the five pairs that carried the most in Uri and in Elliott, beside their other years'
+    # mean, and the top pair's figure each year held (the same calendar hours)
+    for e in ("uri_2021", "elliott_2022"):
+        for i, p in enumerate(sorted(ev[e], key=lambda p: -abs(ev[e][p]))[:5], 1):
+            put("q763", f"rank{i}_{e}", p.split(":", 1)[1]); put("q763", f"rank{i}_mwh_{e}", abs(ev[e][p]))
+            put("q763", f"rank{i}_other_mean_mwh_{e}", statistics.mean(oth[(e, p)]))
+        t = max(ev[e], key=lambda p: abs(ev[e][p]))
+        for (e2, p2, y), v in yr.items():
+            if e2 == e and p2 == t:
+                put("q763", f"top_year_{y}_mwh_{e}", v)
     for e in ("uri_2021", "elliott_2022", "cold_2025", "cold_2026"):
         t = max(ev[e], key=lambda p: abs(ev[e][p]))
         put("q763", f"top_{e}", t.split(":", 1)[1]); put("q763", f"top_mwh_{e}", abs(ev[e][t])); put("q763", f"pairs_{e}", len(ev[e]))
@@ -319,6 +330,24 @@ def q777():
     put("q777", "reactors", len(n)); put("q777", "reactors_on_last_day", len(cur)); put("q777", "last_day", lastday)
     t = max(cur, key=lambda e: (b[e], e)); put("q777", "top", nm[t]); put("q777", "top_days_below", b[t]); put("q777", "top_days_zero", z[t]); put("q777", "top_days_held", n[t])
     put("q777", "median_days_below", statistics.median(b[e] for e in cur))
+    # for the charts (round Y39 kept q777; the engineers asked for the level, not the count of days under 100%)
+    wv = {}; byday = collections.defaultdict(dict)
+    for r in rows("nrc_reactor_status"):
+        byday[r["entity"]][r["ts_utc"][:10]] = float(r["value"])
+    wv = byday["nrc:waterford_3"]
+    for y in range(2020, 2027):
+        x = [v for d, v in wv.items() if d[:4] == str(y)]; on = [v for v in x if v > 0]
+        put("q777", f"w3_days_{y}", len(x)); put("q777", f"w3_below100_{y}", sum(v < 100 for v in x)); put("q777", f"w3_zero_{y}", sum(v == 0 for v in x))
+        put("q777", f"w3_at100_{y}", sum(v == 100 for v in x)); put("q777", f"w3_running_median_{y}", statistics.median(on) if on else 0.0)
+    put("q777", "w3_last_day_at_100", max(d for d, v in wv.items() if v == 100))
+    put("q777", "w3_running_median_2025_2026", statistics.median(v for d, v in wv.items() if d[:4] in ("2025", "2026") and v > 0))
+    meds = {e: statistics.median([v for d, v in byday[e].items() if d[:4] == "2025" and v > 0] or [0.0]) for e in cur}
+    put("q777", "reactors_running_median_below_100_2025", sum(1 for e in cur if 0 < meds[e] < 100))
+    put("q777", "reactors_no_running_day_2025", sum(1 for e in cur if meds[e] == 0))
+    b25 = {e: sum(1 for d, v in byday[e].items() if d[:4] == "2025" and v < 100) for e in cur}
+    for i, e in enumerate(sorted(cur, key=lambda e: (-b25[e], e))[:5], 1):
+        put("q777", f"below100_2025_rank{i}", nm[e]); put("q777", f"below100_2025_rank{i}_days", b25[e])
+    put("q777", "median_below100_2025", statistics.median(b25.values()))
 
 
 def q778():
