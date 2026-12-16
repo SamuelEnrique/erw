@@ -172,7 +172,45 @@
    "safeBottom": 190,
    "scale": 1.3,
    "titleLines": 3,
-   "tickerIn": true
+   "tickerIn": true,
+   "notes": [
+    {
+     "i": 6,
+     "dx": -40,
+     "dy": 40,
+     "tone": "cardinal",
+     "series": 0,
+     "anchor": "right",
+     "text": [
+      "Real time"
+     ]
+    },
+    {
+     "i": 1,
+     "dx": 0,
+     "dy": -300,
+     "tone": "ink",
+     "series": 0,
+     "anchor": "left",
+     "text": [
+      "Day ahead"
+     ]
+    },
+    {
+     "i": 0,
+     "dx": 30,
+     "dy": -500,
+     "tone": "ink",
+     "series": 0,
+     "anchor": "left",
+     "text": [
+      "Offered above",
+      "$1,000 a MWh:",
+      "48% real time,",
+      "87% day ahead"
+     ]
+    }
+   ]
   },
   "x": {
    "scale": 1.08,

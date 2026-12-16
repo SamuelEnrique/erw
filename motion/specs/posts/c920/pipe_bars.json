@@ -11,7 +11,7 @@
    "display": "23.3",
    "tone": "cardinal",
    "tick": true,
-   "name": "batteries, built or being built"
+   "name": "batteries, building or built"
   },
   {
    "label": "",
@@ -19,7 +19,7 @@
    "display": "13.1",
    "tone": "ink",
    "tick": false,
-   "name": "gas, built or being built"
+   "name": "gas, building or built"
   },
   {
    "label": "Approved",
@@ -90,7 +90,7 @@
   "decimals": 1,
   "suffix": " GW",
   "series": 0,
-  "words": "planned, nameplate:"
+  "words": "planned:"
  },
  "holdRow": 0,
  "notes": [
@@ -115,6 +115,18 @@
    "text": [
     "Gas"
    ]
+  },
+  {
+   "i": 2,
+   "dx": 0,
+   "dy": -330,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "In all: batteries 64.7 GW,",
+    "gas 71.1 GW"
+   ]
   }
  ],
  "frames": 300,
@@ -122,8 +134,59 @@
   "ig": {
    "safeTop": 0,
    "safeBottom": 190,
-   "scale": 1.1,
-   "titleLines": 4
+   "scale": 1.3,
+   "titleLines": 4,
+   "tickerIn": true,
+   "yTicks": [
+    {
+     "v": 0,
+     "label": ""
+    },
+    {
+     "v": 20,
+     "label": ""
+    },
+    {
+     "v": 40,
+     "label": ""
+    }
+   ],
+   "notes": [
+    {
+     "i": 0,
+     "dx": 0,
+     "dy": -80,
+     "tone": "cardinal",
+     "series": 0,
+     "anchor": "left",
+     "text": [
+      "Batteries"
+     ]
+    },
+    {
+     "i": 1,
+     "dx": 20,
+     "dy": -40,
+     "tone": "ink",
+     "series": 0,
+     "anchor": "left",
+     "text": [
+      "Gas"
+     ]
+    },
+    {
+     "i": 2,
+     "dx": 0,
+     "dy": -540,
+     "tone": "ink",
+     "series": 0,
+     "anchor": "left",
+     "text": [
+      "In all: batteries 64.7 GW,",
+      "gas 71.1 GW"
+     ]
+    }
+   ]
   },
   "x": {
    "scale": 1.08

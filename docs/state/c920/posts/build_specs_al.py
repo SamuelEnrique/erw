@@ -71,7 +71,7 @@ def offers():
          "titleLines": 3, "source": src + " Price steps in $ a MWh, not to scale.",
          "x": [f"at or below {lab[p]}" for p in STEPS], "xTicks": [{"i": i, "label": lab[p]} for i, p in enumerate(STEPS)],
          "runYMin": 0, "yMax": 60, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20"}, {"v": 30, "label": "30"}, {"v": 40, "label": "40"}, {"v": 50, "label": "50"}, {"v": 60, "label": "60%"}],
-         "series": [{"name": "Real time", "tone": "cardinal", "values": [round(RT[p], 4) for p in STEPS], "nameI": 3},
+         "series": [{"name": "Real time", "tone": "cardinal", "values": [round(RT[p], 4) for p in STEPS], "nameI": 4},   # at 3 the end words ran into it (16:20 UTC)
                     {"name": "Day ahead", "tone": "mark", "values": [round(DS[p], 4) for p in STEPS], "nameI": 3}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of real-time offers at or\nbelow this price, $ a MWh"},
          "holdI": 3,
@@ -96,7 +96,12 @@ def offers():
          "notes": [{"i": 6, "dx": -40, "dy": 40, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["Real time"]},
                    {"i": 1, "dx": 0, "dy": -160, "tone": "ink", "series": 0, "anchor": "left", "text": ["Day ahead"]}],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, tickerIn=True), "x": dict(SQ, tickerIn=True)},   # empty 28% and 39% before (15:39 UTC); Reels 29% with the figure inside (15:56), 36% without (15:59)
+         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, tickerIn=True,
+                               notes=[{"i": 6, "dx": -40, "dy": 40, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["Real time"]},
+                                      {"i": 1, "dx": 0, "dy": -300, "tone": "ink", "series": 0, "anchor": "left", "text": ["Day ahead"]},
+                                      {"i": 0, "dx": 30, "dy": -500, "tone": "ink", "series": 0, "anchor": "left", "text": ["Offered above", "$1,000 a MWh:", "48% real time,", "87% day ahead"]}]),
+                               # 26% empty with the default notes (16:14 UTC); at yMax 55 the figure's line ran into the $100 bar (16:15)
+                    "x": dict(SQ, tickerIn=True)},   # empty 28% and 39% before (15:39 UTC); Reels 29% with the figure inside (15:56), 36% without (15:59)
          "facts": {"question": "q710", "rt_share_pct": RT, "da_share_pct": DS}})
 
 
@@ -143,7 +148,7 @@ def elliott():
     put({"id": "elliott_bars", "kind": "bars",
          "title": "What a 2-hour Texas battery would have earned on Christmas Eve 2022, against each month of 2026",
          "titleLines": 3, "source": src,
-         "rows": [{"label": MN[i], "value": round(MO[m], 4), "display": f"${MO[m]:,.0f}" if m != "2026-01" else "", "tone": "ink", "tick": True,
+         "rows": [{"label": MN[i], "value": round(MO[m], 4), "display": f"{MO[m]:,.0f}" if m != "2026-01" else "", "tone": "ink", "tick": True,
                    "name": f"all of {FULL[i]} 2026"} for i, m in enumerate(ms)]
                  + [{"label": "24 Dec", "value": round(D[top], 4), "display": "", "tone": "cardinal", "tick": True, "name": "24 December 2022, one day"}],
          "yMax": 22000, "yTicks": [{"v": 0, "label": "0"}, {"v": 10000, "label": "10,000"}, {"v": 20000, "label": "$20,000"}],
@@ -152,10 +157,12 @@ def elliott():
          "notes": [{"i": 10, "dx": -40, "dy": 120, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["One day: more than", "any whole month of 2026"]}],
          "frames": 300,
          # endWords sat on the figure in both films (15:51 UTC); the note stands lower, left of the tall bar
+         # Reels: the figure stands over the axis words, so its tick labels are blank; the line and the bars carry the values (16:05 UTC)
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True,
-                               notes=[{"i": 10, "dx": -40, "dy": 380, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["One day: more than", "any whole month of 2026"]}]),
+                               yTicks=[{"v": 0, "label": ""}, {"v": 10000, "label": ""}, {"v": 20000, "label": ""}],
+                               notes=[{"i": 10, "dx": -64, "dy": 380, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["One day: more than", "any whole month of 2026"]}]),
                     "x": dict(SQ, titleLines=4,
-                              notes=[{"i": 10, "dx": -40, "dy": 160, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["One day: more than", "any whole month of 2026"]}])},
+                              notes=[{"i": 10, "dx": -40, "dy": 60, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["One day: more than", "any whole month of 2026"]}])},
          "facts": {"question": "q708 and q688", "christmas_eve_2022_usd_per_mw": D[top], "months_2026_usd_per_mw": MO}})
     put({"id": "elliott_run", "kind": "run",
          "title": "What a 2-hour Texas battery would have earned in Winter Storm Elliott, added up, 2022",
@@ -209,19 +216,26 @@ def pipeline():
             v = sum(ST[(k, s_)] for s_ in ss)
             bars.append({"label": n.split(chr(10))[0] if k == "battery" else "", "value": round(v, 4), "display": f"{v:.1f}",
                          "tone": "cardinal" if k == "battery" else "ink", "tick": k == "battery",
-                         "name": ("batteries, " if k == "battery" else "gas, ") + (n.replace(chr(10), " ").lower() if ss != ("U", "V", "TS") else "built or being built")})
+                         "name": ("batteries, " if k == "battery" else "gas, ") + (n.replace(chr(10), " ").lower() if ss != ("U", "V", "TS") else "building or built")})
     put({"id": "pipe_bars", "kind": "bars",
          "title": "Batteries and gas plants planned in the US, by how far along they are, September 2026",
          "titleLines": 3, "source": ("Source: EIA's monthly list of planned generators (EIA-860M), September 2026, via ERW (generator_pipeline_by_grid). "
                                      "Nameplate GW not yet running; planned is not built. Each pair: batteries, then gas. In review: approvals pending; not applied: none sought."),
          "rows": bars,
          "yMax": 42, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20"}, {"v": 40, "label": "40 GW"}],
-         "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "planned, nameplate:"},
+         "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "planned:"},
          "holdRow": 0,
          "notes": [{"i": 0, "dx": 0, "dy": -80, "tone": "cardinal", "series": 0, "anchor": "left", "text": ["Batteries"]},
-                   {"i": 1, "dx": 20, "dy": -40, "tone": "ink", "series": 0, "anchor": "left", "text": ["Gas"]}],
+                   {"i": 1, "dx": 20, "dy": -40, "tone": "ink", "series": 0, "anchor": "left", "text": ["Gas"]},
+                   {"i": 2, "dx": 0, "dy": -330, "tone": "ink", "series": 0, "anchor": "left", "text": [f"In all: batteries {alls['battery']:.1f} GW,", f"gas {alls['gas']:.1f} GW"]}],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
+         # empty 27% square, 38% Reels; the figure wrapped in the square (16:07 UTC)
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True,
+                               yTicks=[{"v": 0, "label": ""}, {"v": 20, "label": ""}, {"v": 40, "label": ""}],   # under the figure and on a bar (16:12 UTC); every bar is labelled
+                               notes=[{"i": 0, "dx": 0, "dy": -80, "tone": "cardinal", "series": 0, "anchor": "left", "text": ["Batteries"]},
+                                      {"i": 1, "dx": 20, "dy": -40, "tone": "ink", "series": 0, "anchor": "left", "text": ["Gas"]},
+                                      {"i": 2, "dx": 0, "dy": -540, "tone": "ink", "series": 0, "anchor": "left", "text": [f"In all: batteries {alls['battery']:.1f} GW,", f"gas {alls['gas']:.1f} GW"]}]),
+                    "x": SQ},
          "facts": {"question": "q714", "gw_by_stage": {n.replace(chr(10), " "): {k: sum(ST[(k, s_)] for s_ in ss) for k in ("battery", "gas")} for n, ss in STAGES}}})
     for k, word, words in (("battery", "Batteries", "GW of batteries being\nbuilt or built, waiting"), ("gas", "Gas-fired plants", "GW of gas being built\nor built, waiting")):
         vals = {st: v for (k2, st), v in BY.items() if k2 == k and v > 0}
