@@ -354,6 +354,30 @@ def q895():
                 put("q895", f"{mk}_{f}_mwh_{y}", sum(v.get((mk, f, f"{y}-{m}"), 0.0) for m in ms))
         put("q895", f"{mk}_months", len(ms)); put("q895", f"{mk}_change_pct", pct(R2["q895"][f"{mk}_mwh_2026"], R2["q895"][f"{mk}_mwh_2025"]))
     put("q895", "top_2026", max(("caiso", "spp"), key=lambda mk: R2["q895"][f"{mk}_mwh_2026"]))
+    # Round Y45 kept Y40 (CAISO): its share of output, its reasons, each month, and each year's January to November since 2015
+    w = {}
+    for r in rows("iso_curtailment_monthly"):
+        if r["entity"] == "caiso:ISO" and r["value"] != "":
+            w[(r["variable"], r["ts_utc"][:7])] = float(r["value"])
+    both = [m for m in (f"{k:02d}" for k in range(1, 12)) if all(("share_curtailed_mwh", f"{y}-{m}") in w and ("share_output_mwh", f"{y}-{m}") in w for y in YRS)]
+    put("q895", "caiso_share_months", len(both)); put("q895", "caiso_share_months_missing", ",".join(m for m in (f"{k:02d}" for k in range(1, 12)) if m not in both))
+    for y in YRS:
+        c = sum(w[("share_curtailed_mwh", f"{y}-{m}")] for m in both); o = sum(w[("share_output_mwh", f"{y}-{m}")] for m in both)
+        put("q895", f"caiso_share_curtailed_mwh_{y}", c); put("q895", f"caiso_share_output_mwh_{y}", o); put("q895", f"caiso_share_pct_{y}", 100 * c / (c + o))
+        loc = sum(w.get((f"curtailed_{f}_local_mwh", f"{y}-{m:02d}"), 0.0) for f in ("solar", "wind") for m in range(1, 12))
+        sy = sum(w.get((f"curtailed_{f}_system_mwh", f"{y}-{m:02d}"), 0.0) for f in ("solar", "wind") for m in range(1, 12))
+        put("q895", f"caiso_local_mwh_{y}", loc); put("q895", f"caiso_system_mwh_{y}", sy); put("q895", f"caiso_local_share_pct_{y}", 100 * loc / (loc + sy))
+        for m in range(1, 12):
+            put("q895", f"caiso_month_mwh_{y}-{m:02d}", sum(w.get((f"curtailed_{f}_mwh", f"{y}-{m:02d}"), 0.0) for f in ("solar", "wind")))
+    put("q895", "caiso_output_change_pct", pct(R2["q895"]["caiso_share_output_mwh_2026"], R2["q895"]["caiso_share_output_mwh_2025"]))
+    yrs = []
+    for y in range(2015, 2027):
+        ms = [f"{y}-{m:02d}" for m in range(1, 12)]
+        if all(("curtailed_solar_mwh", m) in w and ("curtailed_wind_mwh", m) in w for m in ms):
+            put("q895", f"caiso_jan_nov_mwh_{y}", sum(w[(f"curtailed_{f}_mwh", m)] for f in ("solar", "wind") for m in ms)); yrs.append(str(y))
+    put("q895", "caiso_jan_nov_years", ",".join(yrs))
+    put("q895", "caiso_jan_nov_top_year", max(yrs, key=lambda y: (R2["q895"][f"caiso_jan_nov_mwh_{y}"], y)))
+    put("q895", "caiso_jan_nov_rank_2026", sorted(yrs, key=lambda y: -R2["q895"][f"caiso_jan_nov_mwh_{y}"]).index("2026") + 1)
 
 
 def q896():
