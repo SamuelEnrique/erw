@@ -1,0 +1,7 @@
+[{"key": "sc03", "question": "How did US data center construction spending over January to August 2026 compare with the same months of 2025, in percent?"},
+ {"key": "back", "question": "What was US data center construction spending from March to June 2026, against the same months two years before?"},
+ {"key": "none", "question": "What was US data center construction spending from March to June 2026, compared with earlier?"},
+ {"key": "saar", "question": "How did data center construction spending at a seasonally adjusted annual rate over January to August 2026 compare with the same months of 2025?"},
+ {"key": "month", "question": "What was US data center construction spending in August 2026, against the same month of 2025?"},
+ {"key": "years", "question": "How much did US data center construction spending grow from 2024 to 2025?"},
+ {"key": "jan", "question": "What was data center construction spending in January 2026?"}]

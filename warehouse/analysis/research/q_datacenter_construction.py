@@ -371,3 +371,91 @@ def compute(in_dir=None, question=None):      # noqa: F811
         raise NoData(f"the question names {m.group(0)[0].upper() + m.group(0)[1:]}; this answer reads a month only against the same month of another year (it otherwise "
                      "reads whole calendar years, the months of one year ranked, or the latest twelve months)")
     return _compute_177b(in_dir, question)
+
+
+# chain 910 (session 23196, the seventeenth thirty's sc03, a growth investor's "How did US data center construction spending over January to
+# August 2026 compare with the same months of 2025, in percent?", refused for naming January). A span of months named with its year is set
+# against the same months of an earlier year: a second year named, a number of years back, or "the year before" (one). The value put in place
+# in the months summed, not seasonally adjusted: the same months of two years have the same seasons. Each month must be held; a span of more
+# than twelve months is refused (research_common.month_span), and so is one asked at the seasonally adjusted annual rate
+from research_common import month_span  # noqa: E402
+
+SAME_SPAN_196 = re.compile(r"\bsame (?:months|period|span|stretch|part of the year)\b|\byear[- ](?:over|on)[- ]year\b|\bthe year before\b|"
+                           r"\b(?:a|one|two|three|four|five|\d{1,2}) years? (?:before|earlier|ago|prior|back)\b|\bagainst\b|\bcompared?\b|\bversus\b|\bvs\b")
+_compute_196 = compute
+_numbers_196 = numbers
+_card_196 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    ql = (question or "").lower()
+    span = month_span(question)
+    if not span or not SAME_SPAN_196.search(ql) or SAME_MONTH_177.search(ql):
+        return _compute_196(in_dir, question)
+    if SAAR_ASKED.search(ql):
+        raise NoData("the question sets months against the same months of another year at the seasonally adjusted annual rate; this answer sums "
+                     "the value put in place in the months, not seasonally adjusted (the same months of two years have the same seasons)")
+    first, last, months, words = span
+    other = sorted({int(y) for y in re.findall(r"\b((?:19|20)\d\d)\b", ql)} - {int(m[:4]) for m in months})
+    back = YEARS_BACK_177.search(ql)
+    if back:
+        k = int(back.group(1)) if back.group(1).isdigit() else YEARS_WORD_177[back.group(1)]
+    elif len(other) == 1 and other[0] < int(last[:4]):
+        k = int(last[:4]) - other[0]
+    elif len(other) > 1:
+        raise NoData("the question names more than one other year; this answer sets a span of months against the same months of one other year")
+    elif ONE_YEAR_177.search(ql) or re.search(r"\bthe year before\b", ql):
+        k = 1
+    else:
+        raise NoData("the question sets a span of months against the same months of another year but names no year to set it against")
+    if not 1 <= k <= 10:
+        raise NoData(f"the question sets months against the same months {k} years before; this answer reads one to ten years back")
+    earlier = [months_back(m, 12 * k) for m in months]
+    d = read_table("census_c30_construction_monthly", in_dir, keep=lambda c: (c["entity"] == ENTITY) & (c["variable"] == "value_put_in_place"))
+    if d.empty:
+        raise NoData("no data center construction rows")
+    held = {r["ts_utc"][:7]: (float(r["value"]), r["retrieved_at"]) for _, r in d.iterrows()}
+    gone = [m for m in months + earlier if m not in held]
+    if gone:
+        raise NoData(f"the table does not hold {gone[0]} (it runs from {min(held)} to {max(held)}); this answer sets months held against the same "
+                     "months of another year")
+    rows = [{"month": m, "window": "later" if m in months else "earlier" if m in earlier else "", "usd": v, "table": TABLES[0], "read": r,
+             "span": words} for m, (v, r) in sorted(held.items())]
+    import pandas as _pd
+    t = lambda ym: _pd.Timestamp(ym + "-01")      # noqa: E731
+    before = (f"{t(earlier[0]):%B} to {t(earlier[-1]):%B} {earlier[-1][:4]}" if earlier[0][:4] == earlier[-1][:4]
+              else f"{t(earlier[0]):%B %Y} to {t(earlier[-1]):%B %Y}")
+    return rows, {"tables": [table_line(x, in_dir) for x in TABLES], "span": (words, before, k, len(months)),
+                  "asks": f"How much US private spending on data center construction was put in place over {words}, against {before}?"}
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_196(rows)
+    if not rows or not rows[0].get("span"):
+        return out
+    a = sum(r["usd"] for r in rows if r["window"] == "earlier")
+    b = sum(r["usd"] for r in rows if r["window"] == "later")
+    later = [r["month"] for r in rows if r["window"] == "later"]
+    earlier = [r["month"] for r in rows if r["window"] == "earlier"]
+    out.update({"earlier_usd": round(a, 6), "later_usd": round(b, 6), "growth_pct": round((b - a) / a * 100, 6) if a else None,
+                "later_from": later[0], "later_to": later[-1], "earlier_from": earlier[0], "earlier_to": earlier[-1], "span_months": len(later)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_196(rows, meta, n)
+    if not meta.get("span"):
+        return out
+    words, before, k, count = meta["span"]
+    ch = n["later_usd"] - n["earlier_usd"]
+    way = "more" if ch > 0 else "less"
+    out["subtitle"] = (f"US private spending on data center construction was USD {fmt(n['later_usd'] / 1e9, 1)} billion put in place over {words}, "
+                       f"{fmt(abs(n['growth_pct']), 1)}% {way} than the USD {fmt(n['earlier_usd'] / 1e9, 1)} billion of {before} "
+                       f"(USD {fmt(abs(ch) / 1e9, 1)} billion {way})")
+    out["why"] = (f"Census Bureau, construction spending (C30), private data centers, value put in place in each month, not seasonally adjusted, "
+                  f"summed over the {count} months: {words} USD {fmt(n['later_usd'] / 1e9, 3)} billion against {before} USD "
+                  f"{fmt(n['earlier_usd'] / 1e9, 3)} billion. The same months of two years have the same seasons, so they are compared as put in "
+                  "place. Spending put in place is not capacity built; the Census Bureau revises recent months.")
+    out["callouts"] = [callout("Months put in place", before, f"USD {fmt(n['earlier_usd'] / 1e9, 1)} bn", words,
+                               f"USD {fmt(n['later_usd'] / 1e9, 1)} bn")] + out["callouts"][1:]
+    return out
