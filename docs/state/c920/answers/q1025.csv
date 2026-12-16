@@ -1,0 +1,47 @@
+# Chain 920, q1025: What did Texas's grid pay on average for its reserves from January to October 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T22:57:38Z
+# Careful: In part: ERCOT's day-ahead clearing price of each reserve product (dollars per MW an hour), the simple mean of the hours of January to October of each year from 2018 (ECRS from 2023).
+# ercot_as_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261030T153444Z-github (2026-10-30T15:34:44Z); that run's own header of the table follows
+# ercot_as_prices: Retrieved: 20261030T150344Z (UTC) by warehouse/connectors/ercot_as_prices.py
+# ercot_as_prices: Source: ercot:NP4-181-ER ERCOT, Historical DAM Clearing Prices for Capacity, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-181-ER
+table,entity,variable,ts_utc,value,role,label
+ercot_as_prices,ercot:ECRS,"mcpc_dam, mean",2023-01-01T00:00:00Z,80.30569979716023,January to October (USD per MW-hour),ECRS
+ercot_as_prices,ercot:ECRS,"mcpc_dam, mean",2024-01-01T00:00:00Z,9.47791256830601,January to October (USD per MW-hour),ECRS
+ercot_as_prices,ercot:ECRS,"mcpc_dam, mean",2025-01-01T00:00:00Z,2.514155701754386,January to October (USD per MW-hour),ECRS
+ercot_as_prices,ercot:ECRS,"mcpc_dam, mean",2026-01-01T00:00:00Z,1.941856534286107,January to October (USD per MW-hour),ECRS
+ercot_as_prices,ercot:NSPIN,"mcpc_dam, mean",2018-01-01T00:00:00Z,8.938643347050755,January to October (USD per MW-hour),NSPIN
+ercot_as_prices,ercot:NSPIN,"mcpc_dam, mean",2019-01-01T00:00:00Z,17.560753837719297,January to October (USD per MW-hour),NSPIN
+ercot_as_prices,ercot:NSPIN,"mcpc_dam, mean",2020-01-01T00:00:00Z,4.5993674863387985,January to October (USD per MW-hour),NSPIN
+ercot_as_prices,ercot:NSPIN,"mcpc_dam, mean",2021-01-01T00:00:00Z,158.69822094298246,January to October (USD per MW-hour),NSPIN
+ercot_as_prices,ercot:NSPIN,"mcpc_dam, mean",2022-01-01T00:00:00Z,22.269207785087723,January to October (USD per MW-hour),NSPIN
+ercot_as_prices,ercot:NSPIN,"mcpc_dam, mean",2023-01-01T00:00:00Z,21.78772341008772,January to October (USD per MW-hour),NSPIN
+ercot_as_prices,ercot:NSPIN,"mcpc_dam, mean",2024-01-01T00:00:00Z,7.0453879781420765,January to October (USD per MW-hour),NSPIN
+ercot_as_prices,ercot:NSPIN,"mcpc_dam, mean",2025-01-01T00:00:00Z,2.8508168859649126,January to October (USD per MW-hour),NSPIN
+ercot_as_prices,ercot:NSPIN,"mcpc_dam, mean",2026-01-01T00:00:00Z,4.16618386697815,January to October (USD per MW-hour),NSPIN
+ercot_as_prices,ercot:REGDN,"mcpc_dam, mean",2018-01-01T00:00:00Z,4.349105624142661,January to October (USD per MW-hour),REGDN
+ercot_as_prices,ercot:REGDN,"mcpc_dam, mean",2019-01-01T00:00:00Z,8.159875274122806,January to October (USD per MW-hour),REGDN
+ercot_as_prices,ercot:REGDN,"mcpc_dam, mean",2020-01-01T00:00:00Z,7.072829234972677,January to October (USD per MW-hour),REGDN
+ercot_as_prices,ercot:REGDN,"mcpc_dam, mean",2021-01-01T00:00:00Z,112.49931195175438,January to October (USD per MW-hour),REGDN
+ercot_as_prices,ercot:REGDN,"mcpc_dam, mean",2022-01-01T00:00:00Z,9.044927357456139,January to October (USD per MW-hour),REGDN
+ercot_as_prices,ercot:REGDN,"mcpc_dam, mean",2023-01-01T00:00:00Z,15.839000822368423,January to October (USD per MW-hour),REGDN
+ercot_as_prices,ercot:REGDN,"mcpc_dam, mean",2024-01-01T00:00:00Z,3.8463852459016397,January to October (USD per MW-hour),REGDN
+ercot_as_prices,ercot:REGDN,"mcpc_dam, mean",2025-01-01T00:00:00Z,1.5773492324561404,January to October (USD per MW-hour),REGDN
+ercot_as_prices,ercot:REGDN,"mcpc_dam, mean",2026-01-01T00:00:00Z,1.319308781091109,January to October (USD per MW-hour),REGDN
+ercot_as_prices,ercot:REGUP,"mcpc_dam, mean",2018-01-01T00:00:00Z,14.666687242798353,January to October (USD per MW-hour),REGUP
+ercot_as_prices,ercot:REGUP,"mcpc_dam, mean",2019-01-01T00:00:00Z,26.089952028508772,January to October (USD per MW-hour),REGUP
+ercot_as_prices,ercot:REGUP,"mcpc_dam, mean",2020-01-01T00:00:00Z,10.447602459016393,January to October (USD per MW-hour),REGUP
+ercot_as_prices,ercot:REGUP,"mcpc_dam, mean",2021-01-01T00:00:00Z,290.3611759868421,January to October (USD per MW-hour),REGUP
+ercot_as_prices,ercot:REGUP,"mcpc_dam, mean",2022-01-01T00:00:00Z,21.611063596491228,January to October (USD per MW-hour),REGUP
+ercot_as_prices,ercot:REGUP,"mcpc_dam, mean",2023-01-01T00:00:00Z,31.021075932017542,January to October (USD per MW-hour),REGUP
+ercot_as_prices,ercot:REGUP,"mcpc_dam, mean",2024-01-01T00:00:00Z,6.6757622950819675,January to October (USD per MW-hour),REGUP
+ercot_as_prices,ercot:REGUP,"mcpc_dam, mean",2025-01-01T00:00:00Z,2.9634251644736844,January to October (USD per MW-hour),REGUP
+ercot_as_prices,ercot:REGUP,"mcpc_dam, mean",2026-01-01T00:00:00Z,2.0579661948605192,January to October (USD per MW-hour),REGUP
+ercot_as_prices,ercot:RRS,"mcpc_dam, mean",2018-01-01T00:00:00Z,19.049113854595337,January to October (USD per MW-hour),RRS
+ercot_as_prices,ercot:RRS,"mcpc_dam, mean",2019-01-01T00:00:00Z,31.641751644736843,January to October (USD per MW-hour),RRS
+ercot_as_prices,ercot:RRS,"mcpc_dam, mean",2020-01-01T00:00:00Z,11.300295081967214,January to October (USD per MW-hour),RRS
+ercot_as_prices,ercot:RRS,"mcpc_dam, mean",2021-01-01T00:00:00Z,371.54733689692983,January to October (USD per MW-hour),RRS
+ercot_as_prices,ercot:RRS,"mcpc_dam, mean",2022-01-01T00:00:00Z,19.856835252192983,January to October (USD per MW-hour),RRS
+ercot_as_prices,ercot:RRS,"mcpc_dam, mean",2023-01-01T00:00:00Z,24.49337171052632,January to October (USD per MW-hour),RRS
+ercot_as_prices,ercot:RRS,"mcpc_dam, mean",2024-01-01T00:00:00Z,6.3949030054644815,January to October (USD per MW-hour),RRS
+ercot_as_prices,ercot:RRS,"mcpc_dam, mean",2025-01-01T00:00:00Z,2.7878700657894737,January to October (USD per MW-hour),RRS
+ercot_as_prices,ercot:RRS,"mcpc_dam, mean",2026-01-01T00:00:00Z,1.5735316751408548,January to October (USD per MW-hour),RRS

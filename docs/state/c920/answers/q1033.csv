@@ -1,0 +1,40 @@
+# Chain 920, q1033: How much natural gas did America's salt caverns hold at the end of July 2026, against the end of July of each year held?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T22:57:38Z
+# Careful: EIA's working gas in salt caverns (MMcf) at the end of July of each year from 1994; their share of all working gas beside.
+# eia_gas_storage_type_monthly: Retrieved: 20261024T051823Z (UTC) by warehouse/connectors/eia_gas_storage_type.py; 0 requests of 10
+# eia_gas_storage_type_monthly: Source: eia:natural-gas/stor/type U.S. Energy Information Administration, Natural Gas Monthly, underground natural gas storage by storage type (API v2, route natural-gas/stor/type), https://api.eia.gov/v2/natural-gas/stor/type/
+# eia_gas_storage_type_monthly: File holds 8367 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,1994-07-01T00:00:00Z,63882.0,end of July (MMcf),1994
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,1995-07-01T00:00:00Z,76026.0,end of July (MMcf),1995
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,1996-07-01T00:00:00Z,70906.0,end of July (MMcf),1996
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,1997-07-01T00:00:00Z,65589.0,end of July (MMcf),1997
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,1998-07-01T00:00:00Z,90544.0,end of July (MMcf),1998
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,1999-07-01T00:00:00Z,95521.0,end of July (MMcf),1999
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2000-07-01T00:00:00Z,97110.0,end of July (MMcf),2000
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2001-07-01T00:00:00Z,88705.0,end of July (MMcf),2001
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2002-07-01T00:00:00Z,91112.0,end of July (MMcf),2002
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2003-07-01T00:00:00Z,98424.0,end of July (MMcf),2003
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2004-07-01T00:00:00Z,114858.0,end of July (MMcf),2004
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2005-07-01T00:00:00Z,91937.0,end of July (MMcf),2005
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2006-07-01T00:00:00Z,113612.0,end of July (MMcf),2006
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2007-07-01T00:00:00Z,133372.0,end of July (MMcf),2007
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2008-07-01T00:00:00Z,140451.0,end of July (MMcf),2008
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2009-07-01T00:00:00Z,200469.0,end of July (MMcf),2009
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2010-07-01T00:00:00Z,176996.0,end of July (MMcf),2010
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2011-07-01T00:00:00Z,185990.0,end of July (MMcf),2011
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2012-07-01T00:00:00Z,256624.0,end of July (MMcf),2012
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2013-07-01T00:00:00Z,273112.0,end of July (MMcf),2013
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2014-07-01T00:00:00Z,226099.0,end of July (MMcf),2014
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2015-07-01T00:00:00Z,296996.0,end of July (MMcf),2015
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2016-07-01T00:00:00Z,318719.0,end of July (MMcf),2016
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2017-07-01T00:00:00Z,303810.0,end of July (MMcf),2017
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2018-07-01T00:00:00Z,213511.0,end of July (MMcf),2018
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2019-07-01T00:00:00Z,226948.0,end of July (MMcf),2019
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2020-07-01T00:00:00Z,339240.0,end of July (MMcf),2020
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2021-07-01T00:00:00Z,251745.0,end of July (MMcf),2021
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2022-07-01T00:00:00Z,199910.0,end of July (MMcf),2022
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2023-07-01T00:00:00Z,292303.0,end of July (MMcf),2023
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2024-07-01T00:00:00Z,310311.0,end of July (MMcf),2024
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2025-07-01T00:00:00Z,299611.0,end of July (MMcf),2025
+eia_gas_storage_type_monthly,eia_gas_storage_type:salt,salt_working_gas,2026-07-01T00:00:00Z,295973.0,end of July (MMcf),2026

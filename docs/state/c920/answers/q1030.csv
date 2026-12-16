@@ -1,0 +1,35 @@
+# Chain 920, q1030: How many landfill gas projects started in 2025, against each year held, in EPA's list of October 2026?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T22:57:38Z
+# Careful: In part: EPA's LMOP file was last modified in September 2024, so a project dated 2025 or later is one planned then; projects by the year each started (or was to start), each project once.
+# epa_lmop_landfill_projects: Retrieved: 20261023T231339Z (UTC) by warehouse/connectors/epa_lmop.py; the file retrieved 2026-10-23T23:11:19Z, last modified 2024-09-20T16:32:56Z
+# epa_lmop_landfill_projects: Source: epa:lmop U.S. Environmental Protection Agency, Landfill Methane Outreach Program (LMOP) Database, composite data file, https://www.epa.gov/lmop/lmop-landfill-and-project-database
+# epa_lmop_landfill_projects: File holds 3399 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_lmop_landfill_projects,lmop:projects,started,2000-01-01T00:00:00Z,29.0,projects,2000
+epa_lmop_landfill_projects,lmop:projects,started,2001-01-01T00:00:00Z,45.0,projects,2001
+epa_lmop_landfill_projects,lmop:projects,started,2002-01-01T00:00:00Z,28.0,projects,2002
+epa_lmop_landfill_projects,lmop:projects,started,2003-01-01T00:00:00Z,50.0,projects,2003
+epa_lmop_landfill_projects,lmop:projects,started,2004-01-01T00:00:00Z,45.0,projects,2004
+epa_lmop_landfill_projects,lmop:projects,started,2005-01-01T00:00:00Z,48.0,projects,2005
+epa_lmop_landfill_projects,lmop:projects,started,2006-01-01T00:00:00Z,58.0,projects,2006
+epa_lmop_landfill_projects,lmop:projects,started,2007-01-01T00:00:00Z,58.0,projects,2007
+epa_lmop_landfill_projects,lmop:projects,started,2008-01-01T00:00:00Z,74.0,projects,2008
+epa_lmop_landfill_projects,lmop:projects,started,2009-01-01T00:00:00Z,85.0,projects,2009
+epa_lmop_landfill_projects,lmop:projects,started,2010-01-01T00:00:00Z,68.0,projects,2010
+epa_lmop_landfill_projects,lmop:projects,started,2011-01-01T00:00:00Z,69.0,projects,2011
+epa_lmop_landfill_projects,lmop:projects,started,2012-01-01T00:00:00Z,57.0,projects,2012
+epa_lmop_landfill_projects,lmop:projects,started,2013-01-01T00:00:00Z,61.0,projects,2013
+epa_lmop_landfill_projects,lmop:projects,started,2014-01-01T00:00:00Z,42.0,projects,2014
+epa_lmop_landfill_projects,lmop:projects,started,2015-01-01T00:00:00Z,20.0,projects,2015
+epa_lmop_landfill_projects,lmop:projects,started,2016-01-01T00:00:00Z,22.0,projects,2016
+epa_lmop_landfill_projects,lmop:projects,started,2017-01-01T00:00:00Z,28.0,projects,2017
+epa_lmop_landfill_projects,lmop:projects,started,2018-01-01T00:00:00Z,24.0,projects,2018
+epa_lmop_landfill_projects,lmop:projects,started,2019-01-01T00:00:00Z,15.0,projects,2019
+epa_lmop_landfill_projects,lmop:projects,started,2020-01-01T00:00:00Z,21.0,projects,2020
+epa_lmop_landfill_projects,lmop:projects,started,2021-01-01T00:00:00Z,14.0,projects,2021
+epa_lmop_landfill_projects,lmop:projects,started,2022-01-01T00:00:00Z,18.0,projects,2022
+epa_lmop_landfill_projects,lmop:projects,started,2023-01-01T00:00:00Z,26.0,projects,2023
+epa_lmop_landfill_projects,lmop:projects,started,2024-01-01T00:00:00Z,76.0,projects,2024
+epa_lmop_landfill_projects,lmop:projects,started,2025-01-01T00:00:00Z,48.0,projects,2025
+epa_lmop_landfill_projects,lmop:projects,started,2026-01-01T00:00:00Z,10.0,projects,2026
+epa_lmop_landfill_projects,lmop:projects,started,2027-01-01T00:00:00Z,1.0,projects,2027

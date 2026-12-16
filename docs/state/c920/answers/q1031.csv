@@ -1,0 +1,13 @@
+# Chain 920, q1031: In EIA's list of biofuel plants of October 2026, how much renewable diesel can the plants make, against ethanol and biodiesel?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T22:57:38Z
+# Careful: EIA's biofuel capacity lists of 2025 and 2026 (million gallons a year); renewable diesel is counted with the other biofuels EIA lists beside it.
+# eia_biofuel_plants: Retrieved: 20261023T185742Z (UTC) by warehouse/connectors/eia_biofuels_capacity.py
+# eia_biofuel_plants: Source: eia:biofuels_capacity EIA, U.S. Biofuels Plant Production Capacity, https://www.eia.gov/biofuels/capacity/
+# eia_biofuel_plants: File holds 511 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_biofuel_plants,eia_biofuel:biodiesel,capacity,2025-01-01T00:00:00Z,1988.0,million gallons a year,biodiesel
+eia_biofuel_plants,eia_biofuel:ethanol,capacity,2025-01-01T00:00:00Z,18477.714,million gallons a year,ethanol
+eia_biofuel_plants,eia_biofuel:renewable_diesel_and_other,capacity,2025-01-01T00:00:00Z,4720.0,million gallons a year,renewable_diesel_and_other
+eia_biofuel_plants,eia_biofuel:biodiesel,capacity,2026-01-01T00:00:00Z,1970.0,million gallons a year,biodiesel
+eia_biofuel_plants,eia_biofuel:ethanol,capacity,2026-01-01T00:00:00Z,18439.0,million gallons a year,ethanol
+eia_biofuel_plants,eia_biofuel:renewable_diesel_and_other,capacity,2026-01-01T00:00:00Z,4970.0,million gallons a year,renewable_diesel_and_other

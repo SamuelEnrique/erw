@@ -1,0 +1,34 @@
+# Chain 920, q1039: How much natural gas did Peru produce from January to August 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T22:57:38Z
+# Careful: Peru's natural gas production as BCRP gives it (million cubic feet), January to August of each year from 2000.
+# bcrp_peru_hydrocarbons_monthly: Retrieved: 20261025T010114Z (UTC) by warehouse/connectors/bcrp_peru_hydrocarbons.py; the response retrieved 2026-10-25T00:59:38Z
+# bcrp_peru_hydrocarbons_monthly: Source: bcrp_pe:bcrpdata_produccion_hidrocarburos Banco Central de Reserva del Peru (BCRP), BCRPData, monthly series: Produccion minera e hidrocarburos (miles de unidades recuperables), Hidrocarburos (PN01882AM, PN01883AM, PN01884AM), sources: INEI and Ministerio de Energia y Minas (MINEM)
+# bcrp_peru_hydrocarbons_monthly: File holds 960 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2000-01-01T00:00:00Z,7755.43,January to August (MMcf),2000
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2001-01-01T00:00:00Z,7874.68,January to August (MMcf),2001
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2002-01-01T00:00:00Z,10574.21,January to August (MMcf),2002
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2003-01-01T00:00:00Z,10586.125,January to August (MMcf),2003
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2004-01-01T00:00:00Z,16844.086,January to August (MMcf),2004
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2005-01-01T00:00:00Z,33292.091,January to August (MMcf),2005
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2006-01-01T00:00:00Z,38429.113,January to August (MMcf),2006
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2007-01-01T00:00:00Z,64131.000199999995,January to August (MMcf),2007
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2008-01-01T00:00:00Z,78213.0866,January to August (MMcf),2008
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2009-01-01T00:00:00Z,81027.6808,January to August (MMcf),2009
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2010-01-01T00:00:00Z,134442.4926,January to August (MMcf),2010
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2011-01-01T00:00:00Z,257178.108,January to August (MMcf),2011
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2012-01-01T00:00:00Z,285052.3834,January to August (MMcf),2012
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2013-01-01T00:00:00Z,282363.2731,January to August (MMcf),2013
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2014-01-01T00:00:00Z,297348.3742,January to August (MMcf),2014
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2015-01-01T00:00:00Z,284987.479,January to August (MMcf),2015
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2016-01-01T00:00:00Z,318453.1286,January to August (MMcf),2016
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2017-01-01T00:00:00Z,294693.1674,January to August (MMcf),2017
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2018-01-01T00:00:00Z,283871.0589,January to August (MMcf),2018
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2019-01-01T00:00:00Z,302440.5323,January to August (MMcf),2019
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2020-01-01T00:00:00Z,258708.7377,January to August (MMcf),2020
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2021-01-01T00:00:00Z,235881.7409,January to August (MMcf),2021
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2022-01-01T00:00:00Z,309494.1806,January to August (MMcf),2022
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2023-01-01T00:00:00Z,339111.9243,January to August (MMcf),2023
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2024-01-01T00:00:00Z,333720.7373,January to August (MMcf),2024
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2025-01-01T00:00:00Z,321116.5646,January to August (MMcf),2025
+bcrp_peru_hydrocarbons_monthly,bcrp_pe:natural_gas,"production, sum",2026-01-01T00:00:00Z,318618.0609,January to August (MMcf),2026

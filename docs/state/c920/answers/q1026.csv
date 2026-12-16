@@ -1,0 +1,15 @@
+# Chain 920, q1026: In EIA's list of generator owners of October 2026, which company owns the most generating capacity, and how much?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T22:57:38Z
+# Careful: In part: EIA-860's ownership sheet (2025) lists only generators not wholly owned by their operator, so this ranks owners of shared and third-party-owned generators; capacity is each operating generator's nameplate (EIA-860M) times the share owned.
+# eia860_generator_owners: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_generator_owners: Source: eia:eia860:owner U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 4___Owner_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/
+# eia860_generator_owners: File holds 5680 rows, one snapshot; the previous file held 5680 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860_generator_owners,eia860_owner:Constellation Nuclear,owned nameplate MW,2025-01-01T00:00:00Z,6210.4776,"operating generators, share owned (MW)",Constellation Nuclear
+eia860_generator_owners,eia860_owner:Georgia Power Co,owned nameplate MW,2025-01-01T00:00:00Z,4678.24347,"operating generators, share owned (MW)",Georgia Power Co
+eia860_generator_owners,eia860_owner:Oglethorpe Power Corporation,owned nameplate MW,2025-01-01T00:00:00Z,4081.59358,"operating generators, share owned (MW)",Oglethorpe Power Corporation
+eia860_generator_owners,eia860_owner:Virginia Electric & Power Co,owned nameplate MW,2025-01-01T00:00:00Z,3873.3096,"operating generators, share owned (MW)",Virginia Electric & Power Co
+eia860_generator_owners,eia860_owner:ArcLight Capital Partners LLC,owned nameplate MW,2025-01-01T00:00:00Z,3596.1,"operating generators, share owned (MW)",ArcLight Capital Partners LLC
