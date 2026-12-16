@@ -2467,3 +2467,15 @@ Scored for round Y39 (nine sent): q763 the wires between grids in Uri and Elliot
   - `reactor_run`: Waterford 3's days at full power each year 2020 to 2026 (282, 330, 273, 276, 36, 0, 0; 2026 to 15 December).
   - `reactor_bars`: days below full power in 2025, the five reactors with the most and the median reactor.
   - No map: one plant.
+
+## Part AP: the 20 answers (q781 to q800)
+
+Questions in `questions_ap.md`, written before any table was opened; answers in `answers/q781` to `q800` (CSV, Python, Stata), `answersAP.json`; route 2 `count_csv_ap.py`, 405 figures, 0 differ (`count_check_ap.txt`). Route 2 was committed before route 1's code was written. Refused as asked: q794 (costs, not earnings), q797 (no state in the resource map), q798 (no links between stories), q799 (no temperature in the forecast tool's parameters). Answered in part: q784 (the seven ISO grids, 2024), q786 (output, not use), q789 (no point named), q791 (SPP and CAISO only), q792 (filing years from docket numbers), q793 (requests entered, not the queue's size).
+
+Scored for round Y40 (nine sent): q781 California's curtailment, December against April; q782 the batteries' peak hour; q783 Texas's wind against its sun; q785 Brazil's homes; q786 Ireland's biggest month; q787 Belgium between Christmas and New Year; q790 Texas's cheapest day for reserves; q795 the state split among the most grids; q788 ERCOT's four summer peaks.
+
+## Round Y40: nothing kept
+
+- **No candidate survives R0**, and no candidate was passed on by any reader (`docs/reviews/yearend-2026-12-15/round_y40.md`). The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- **q788 (ERCOT's peaks)** stopped every investor; **q787 (Belgium)** and **q795 (Florida)** every engineer. The readers' faults that hold: 2021 is not held, and the post said "seven years" beside "2018 to 2025"; Ireland's December is 20.4% above June per day, not 24%.
+- **Dead:** all nine.
