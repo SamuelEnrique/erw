@@ -1,5 +1,5 @@
 # Chain 920, q481: How far off is the grid's forecast of demand on Christmas Day, against an ordinary day?
-# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:30Z
 # Careful: EIA-930's day-ahead demand forecast of each of EIA's 13 regions of the lower 48 beside the demand that came (the ERW's derived table), December 2018 to 2025. The table holds no lower-48 row, and an hour with all 13 regions unscreened is rare, so each region is taken alone. A day is the Eastern day; its miss is the sum of the hours' absolute misses over the hours' demand, unscreened hours only; a day with fewer than 24 such hours is left out, and a December with fewer than 20 ordinary days (1 to 24 December). The CSV holds each hour's signed miss and its demand: the absolute value is taken in the code.
 # eia930_forecast_error_hourly: Source: erw:forecast_error ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/forecast_error.md
 # eia930_forecast_error_hourly: File holds 4837814 rows, one build; rebuilt whole by each run.

@@ -1,5 +1,5 @@
 # Chain 920, q489: How much oil comes from under the Gulf of Mexico now, against ten years ago?
-# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
 # Careful: BOEM's OGOR-A production on the federal leases of the Gulf (every lease, kbbl), each year 1996 (the first held) to 2025, over the country's field production of crude (EIA). The CSV holds 2025's and 2015's lease-months; the most of the 30 years and its year are counted in the code from every year. State waters are not in it.
 # boem_ogor_lease_production_monthly: Retrieved: 20261022T024935Z (UTC) by warehouse/connectors/boem_ogor.py; 0 requests of 21
 # boem_ogor_lease_production_monthly: Source: boem:ogor_a Bureau of Ocean Energy Management, Oil and Gas Operations Reports Part A (OGOR-A), well production, https://www.data.boem.gov/Main/OGOR-A.aspx

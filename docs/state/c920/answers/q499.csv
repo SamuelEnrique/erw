@@ -1,5 +1,5 @@
 # Chain 920, q499: What does a power plant pay in fuel for each megawatt-hour it makes, gas against coal against nuclear?
-# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
 # Careful: EIA's Electric Power Annual, investor-owned utilities' plants: fuel expense in USD a MWh by plant type, 2025 and 2015. Fossil steam plants are mostly coal, with some gas and oil; gas turbine and small scale plants are mostly gas. Investor-owned utilities' plants only; independent plants are not in it.
 # eia_power_costs_annual: Retrieved: 20261023T065738Z (UTC) by warehouse/connectors/eia_epa_costs.py
 # eia_power_costs_annual: Source: eia:electric_power_annual:chapter8 U.S. Energy Information Administration, Electric Power Annual, tables 8.1 to 8.4, https://www.eia.gov/electricity/annual/

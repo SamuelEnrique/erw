@@ -1,5 +1,5 @@
 # Chain 920, q492: Is Britain's electricity cleaner than America's now, for each kilowatt-hour?
-# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
 # Careful: The UK: DESNZ's CO2 for each MWh of electricity supplied, all fuels, 2025 and 2015 (DUKES). The lower 48: the ERW's carbon intensity of generation (EIA-930's CO2 over net generation), the mean of 2025's twelve months. Not the same measure: supplied against generated, and the UK figure counts only fuel burned in plants; near enough to compare, not exact. kg of CO2 a MWh equals grams a kWh.
 # desnz_uk_co2_intensity_annual: Retrieved: 20261025T193527Z (UTC) by warehouse/connectors/desnz_dukes_co2_intensity.py; the workbook retrieved 2026-10-25T19:33:21Z; last modified 2026-07-29T17:21:08Z
 # desnz_uk_co2_intensity_annual: Source: desnz:dukes_5_14_co2_intensity Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.14, Estimated carbon dioxide intensity of electricity supplied

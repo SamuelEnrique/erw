@@ -1,5 +1,5 @@
 # Chain 920, q482: Does the grid expect enough power for this winter's coldest hour?
-# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
 # Careful: Refused as asked: no table held gives any grid's assessment of the 2026-27 winter. Held instead: CAISO's own assessment of summer 2026 (the only grid report held), and EIA-411's last release (November 2016), in which the contiguous US winter capacity margin of 2026 is a projection made ten years ago, not a forecast of this winter.
 # iso_reserve_margin_reports: Source: the registry warehouse/sources/reserve_margins/ (one file a document, each figure with its page and words), filled by reading each grid operator's own assessment. No request is made by this connector.
 # iso_reserve_margin_reports: Retrieved: 20261112T165529Z (UTC) by warehouse/connectors/reserve_margin_reports.py; each row's retrieved_at is when its document was read

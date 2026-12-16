@@ -1,5 +1,5 @@
 # Chain 920, q486: How much of what the country counts as oil is natural gas liquids, against 2010?
-# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
 # Careful: EIA's field production of natural gas plant liquids (ethane, propane, butanes, natural gasoline) beside field production of crude oil with lease condensate, both in kbbl/d, the year's mean of months, 2025 and 2015; crude is held from 2015 only, so 2010 is given for the liquids alone. A barrel of liquids holds less energy than one of crude; the share is of barrels.
 # eia_ngl_production_monthly: Retrieved: 20261022T065502Z (UTC) by warehouse/connectors/eia_ngl_production.py; 0 requests of 18
 # eia_ngl_production_monthly: Source: eia:petroleum/pnp/gp U.S. Energy Information Administration, Petroleum Supply Monthly, natural gas plant field production (API v2, route petroleum/pnp/gp), https://www.eia.gov/dnav/pet/pet_pnp_gp_dc_nus_mbbl_m.htm

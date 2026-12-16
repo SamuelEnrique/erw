@@ -1,5 +1,5 @@
 # Chain 920, q487: Which state digs the most coal, and what share of the country's coal is it?
-# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
 # Careful: EIA's coal production by state, every rank and mine type (each state's total row), short tons, 2024 (the newest year held) and 2001 (the first). The share is of the states' sum; EIA's own US row (which counts refuse recovery the states' rows may withhold) is given beside it.
 # eia_coal_production_annual: Retrieved: 20261022T105147Z (UTC) by warehouse/connectors/eia_coal_production.py; 0 requests of 8
 # eia_coal_production_annual: Source: eia:coal/aggregate-production U.S. Energy Information Administration, Annual Coal Report, state aggregates (Form EIA-7A and MSHA Form 7000-2; API v2, route coal/aggregate-production), https://www.eia.gov/coal/annual/

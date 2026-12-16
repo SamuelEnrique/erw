@@ -1,5 +1,5 @@
 # Chain 920, q493: How much of Canada's electricity comes from dams, and did it fall this year?
-# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
 # Careful: Statistics Canada's monthly generation, all classes of producer, hydraulic turbines and the total of all types, January to July (the newest month held) of 2026, 2025 and 2024.
 # statcan_electricity_generation_monthly: Retrieved: 20261024T023256Z (UTC) by warehouse/connectors/statcan_electricity.py; the file retrieved 2026-10-24T00:49:55Z
 # statcan_electricity_generation_monthly: Source: statcan:25-10-0015-01 Statistics Canada, Table 25-10-0015-01, Electric power generation, monthly generation by type of electricity, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001501

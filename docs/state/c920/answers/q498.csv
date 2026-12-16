@@ -1,5 +1,5 @@
 # Chain 920, q498: How much electricity did utilities' efficiency programs save last year, against ten years before?
-# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
 # Careful: EIA-861's demand-side management: energy savings of the year's programs (MWh, reporting-year savings, all sectors) and their cost (customer incentives and all other costs, USD), summed over the states, for 2019 (the newest year held) and 2013 (the first). Last year is not held: the table ends in 2019. Savings are the utilities' own estimates.
 # eia_energy_efficiency_state_annual: Retrieved: 20261021T232525Z (UTC) by warehouse/connectors/eia_energy_efficiency.py; 0 requests of 17
 # eia_energy_efficiency_state_annual: Source: eia:electricity/state-electricity-profiles/energy-efficiency U.S. Energy Information Administration, State Electricity Profiles, energy efficiency (API v2, route electricity/state-electricity-profiles/energy-efficiency), https://www.eia.gov/electricity/state/

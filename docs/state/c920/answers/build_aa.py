@@ -167,9 +167,32 @@ def main():
             rows.append(row(T2, r.entity, r.variable, r.ts_utc, r.value, f"us_{y}", r.ts_utc[:7]))
         spec += [["count", f"months_{y}", f"us_{y}"], ["mean", f"permian_kbd_{y}", f"permian_{y}"], ["mean", f"us_kbd_{y}", f"us_{y}"],
                  ["share", f"share_pct_{y}", f"permian_kbd_{y}", f"us_kbd_{y}"]]
-    f = answer("q484", "How much of America's oil comes from one basin in Texas and New Mexico, the Permian?", "", spec, rows, [T1, T2],
+    # extended for round Y25's kept finding (Y5): the same months of each year 2015 to 2026, and each state's crude, 2016 and 2026
+    ms7 = [m[5:] for m in m26]
+    for y in range(2015, 2027):
+        mm = {f"{y}-{m}" for m in ms7}
+        for r in bp[bp.ts_utc.str[:7].isin(mm)].itertuples():
+            rows.append(row(T1, r.entity, r.variable, r.ts_utc, r.value, f"yrp_{y}", r.ts_utc[:7]))
+        for r in usd[usd.ts_utc.str[:7].isin(mm)].itertuples():
+            rows.append(row(T2, r.entity, r.variable, r.ts_utc, r.value, f"yru_{y}", r.ts_utc[:7]))
+        spec += [["mean", f"yr_permian_kbd_{y}", f"yrp_{y}"], ["sum", f"yrp_sum_{y}", f"yrp_{y}"], ["sum", f"yru_sum_{y}", f"yru_{y}"],
+                 ["share", f"yr_share_pct_{y}", f"yrp_sum_{y}", f"yru_sum_{y}"]]
+    T3 = "eia_crude_production_state_monthly"
+    cs = read(T3, usecols=["entity", "variable", "ts_utc", "value"])
+    ar = cs.entity.str.split(":")
+    cs = cs[(cs.variable == "field_production_per_day") & cs.value.notna() & ar.str[1].str.match(r"^S[A-Z]{2}$") & (ar.str[2] != "MANFPAK")
+            & cs.ts_utc.str[:4].isin(["2016", "2026"]) & cs.ts_utc.str[5:7].isin(ms7)]
+    cs = cs.assign(st=cs.entity.str.split(":").str[1].str[1:], yr=cs.ts_utc.str[:4])
+    nst = cs.groupby(["st", "yr"]).size().unstack(fill_value=0)
+    full_st = [x for x in nst.index if nst.loc[x].get("2016", 0) == len(ms7) and nst.loc[x].get("2026", 0) == len(ms7)]
+    for r in cs[cs.st.isin(full_st)].itertuples():
+        rows.append(row(T3, r.entity, r.variable, r.ts_utc, r.value, f"st{r.yr[2:]}_{r.st}", r.st))
+    for x in sorted(full_st):
+        spec += [["mean", f"st_kbd_2016_{x}", f"st16_{x}"], ["mean", f"st_kbd_2026_{x}", f"st26_{x}"]]
+    f = answer("q484", "How much of America's oil comes from one basin in Texas and New Mexico, the Permian?", "", spec, rows, [T1, T2, T3],
                f"The Permian's crude oil (EIA's Short-Term Energy Outlook basin series, kbbl/d) over the country's field production of crude (EIA's supply and disposition, kbbl/d), "
                f"the months both hold of 2026 ({m26[0][5:]} to {m26[-1][5:]}) against the same months of 2016. The basin series is EIA's estimate; lease condensate is in both.")
+    f["states_left_out"] = float(len(nst) - len(full_st))
     A["q484"]["sentence"] = (f"The Permian basin of West Texas and New Mexico gave {f['share_pct_2026']:.0f}% of the country's crude oil in the first {f['months_2026']:.0f} months "
                              f"of 2026, {f['permian_kbd_2026'] / 1000:.1f} million barrels a day, against {f['share_pct_2016']:.0f}% in the same months of 2016.")
 
@@ -507,7 +530,7 @@ def main():
     ys = pe.groupby(pe.ts_utc.str[:4]).value.sum()
     f["jan_aug_max"] = float(ys.max()); f["jan_aug_max_year"] = float(ys.idxmax())
     f["rank_2026"] = float(1 + (ys > ys["2026"]).sum()); f["years_held"] = float(len(ys))
-    A["q500"]["sentence"] = (f"No: from January to August 2026 the country used {f['jan_aug_2026'] / 1000:.1f} quadrillion Btu of energy, {f['change_26_25']:+.1f}% against 2025 "
+    A["q500"]["sentence"] = (f"No: from January to August 2026 the country used {f['jan_aug_2026'] / 1000:.1f} quadrillion Btu of energy, {-f['change_26_25']:.1f}% less than in 2025 "
                              f"and below {f['jan_aug_max_year']:.0f}'s {f['jan_aug_max'] / 1000:.1f}; 2026 ranks {f['rank_2026']:.0f} of {f['years_held']:.0f} years.")
     # ================= write
     meta = {}
