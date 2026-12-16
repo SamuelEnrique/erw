@@ -1,0 +1,5 @@
+[{"key": "ra03", "question": "At ERCOT's Houston hub, what was the average gap between the day's highest and lowest day-ahead hour in August 2025, against February 2025?"},
+ {"key": "one", "question": "At ERCOT's Houston hub, what was the average gap between the day's highest and lowest day-ahead hour in August 2025?"},
+ {"key": "nohub", "question": "At which ERCOT trading hub was the average daily gap between the 4 dearest and 4 cheapest real-time hours widest in July 2025?"},
+ {"key": "bare", "question": "At ERCOT's Houston hub, what was the average gap between the day's highest and lowest day-ahead hour in August?"},
+ {"key": "year", "question": "At which ERCOT trading hub was the average daily gap between the dearest and the cheapest real-time hours widest in 2025?"}]
