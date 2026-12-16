@@ -1,7 +1,7 @@
 {
  "id": "permits_run",
  "kind": "run",
- "title": "Permits to drill for oil and gas approved on federal land, and wells started there, each fiscal year, 2001 to 2025",
+ "title": "Oil and gas drilling permits approved on federal land, and wells started, fiscal 2001 to 2025",
  "titleLines": 3,
  "source": "Source: Bureau of Land Management (Oil and Gas Statistics, federal onshore land) via ERW (blm_oil_gas_statistics_annual). Applications for permit to drill approved, and wells spud, the states summed, each federal fiscal year (October to September; fiscal 2025 is October 2024 to September 2025).",
  "x": [
@@ -147,7 +147,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.95
+  "py": 0.02
  },
  "frames": 300,
  "shapes": {

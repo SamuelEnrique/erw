@@ -1,7 +1,7 @@
 {
  "id": "permian_map",
  "kind": "tiles",
- "title": "Change in each state's crude oil output, January to July 2016 to 2026: Texas and New Mexico gained the most",
+ "title": "Change in crude oil output by state, January to July, 2016 to 2026: Texas and New Mexico led",
  "titleLines": 3,
  "source": "Source: EIA, Short-Term Energy Outlook (crude oil by basin) and Petroleum Supply Monthly (field production of crude oil, and by state), via ERW (eia_basin_production_monthly, eia_petroleum_snd_monthly, eia_crude_production_state_monthly). January to July of each year, barrels a day. The basin series is EIA's estimate. States only: the federal offshore areas are not drawn. Grey: none reported.",
  "ticker": {
@@ -9,7 +9,7 @@
   "decimals": 0,
   "suffix": "",
   "series": 0,
-  "words": "thousand barrels a day,\n2026 against 2016"
+  "words": "thousand barrels a day, 2026 against 2016"
  },
  "cols": 11,
  "rowsN": 8,
@@ -371,7 +371,7 @@
  ],
  "summary": {
   "display": "+4,833",
-  "name": "United States, offshore too"
+  "name": "US with offshore"
  },
  "legend": {
   "fall": "less",

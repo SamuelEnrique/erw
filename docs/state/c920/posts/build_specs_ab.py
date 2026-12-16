@@ -69,7 +69,7 @@ def permits():
     src = ("Source: Bureau of Land Management (Oil and Gas Statistics, federal onshore land) via ERW (blm_oil_gas_statistics_annual). Applications for permit to "
            "drill approved, and wells spud, the states summed, each federal fiscal year (October to September; fiscal 2025 is October 2024 to September 2025).")
     put({"id": "permits_run", "kind": "run",
-         "title": "Permits to drill for oil and gas approved on federal land, and wells started there, each fiscal year, 2001 to 2025",
+         "title": "Oil and gas drilling permits approved on federal land, and wells started, fiscal 2001 to 2025",
          "titleLines": 3, "source": src,
          "x": [str(y) for y in ys], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(ys) if y in (2001, 2007, 2013, 2019, 2025)],
          "runYMin": 0, "yMax": 8000, "yTicks": [{"v": 0, "label": "0"}, {"v": 4000, "label": "4,000"}, {"v": 8000, "label": "8,000"}],
@@ -77,7 +77,7 @@ def permits():
                     {"name": "Wells started", "tone": "mark", "values": [SP[y] for y in ys]}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "permits approved,\nfiscal year"},
          "endWords": ["Permits +73% in a year,", "the most since 2008;", "wells started -1%"],
-         "endAt": {"px": 0.97, "py": 0.95},
+         "endAt": {"px": 0.97, "py": 0.02},   # mended after the first stills: off the x ticks, into the free top right
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1)},
          "facts": {"question": "q520", "permits": {str(y): AP[y] for y in ys}, "wells_started": {str(y): SP[y] for y in ys}}})
@@ -98,13 +98,13 @@ def permits():
                     f"2025 NM {lv['NM']:.0f}, {od_l[1]} {lv[od_l[1]]:.0f}, {od_l[2]} {lv[od_l[2]]:.0f}")
     src_m = src + " Grey: not in the table (DC)."
     put({"id": "permits_map", "kind": "tiles",
-         "title": "Change in permits to drill approved on federal land in each state, fiscal 2024 to 2025: New Mexico gained the most",
+         "title": "Change in federal oil and gas drilling permits by state, fiscal 2024 to 2025: New Mexico led",
          "titleLines": 3, "source": src_m,
-         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "permits approved,\nfiscal 2025 against 2024"},
+         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "permits approved, fiscal 2025 against 2024"},
          "cols": 11, "rowsN": 8, "tileMax": 250.0,
          "tiles": [{"code": s_, "name": GRID[s_][2], "col": GRID[s_][0], "row": GRID[s_][1], "value": round(ch[s_], 4), "display": sgn(ch[s_])} for s_ in od_c],
          "missing": [{"code": s_, "col": GRID[s_][0], "row": GRID[s_][1]} for s_ in GRID if s_ not in ch],
-         "summary": {"display": sgn(AP[2025] - AP[2024]), "name": "Federal land, every state"},
+         "summary": {"display": sgn(AP[2025] - AP[2024]), "name": "Every state"},
          "legend": {"fall": "fewer", "rise": "more permits: darkest +250 and over. Grey: not in the table"},
          "fallScale": True,
          "frames": 300,
@@ -113,11 +113,11 @@ def permits():
     put({"id": "permits_level_map", "kind": "tiles",
          "title": "Permits to drill approved on federal land in each state, fiscal 2025: New Mexico the most",
          "titleLines": 3, "source": src_m,
-         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "permits approved,\nfiscal 2025"},
+         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "permits approved, fiscal 2025"},
          "cols": 11, "rowsN": 8, "tileMax": 1000.0,
          "tiles": [{"code": s_, "name": GRID[s_][2], "col": GRID[s_][0], "row": GRID[s_][1], "value": round(lv[s_], 4), "display": f"{lv[s_]:,.0f}"} for s_ in od_l],
          "missing": [{"code": s_, "col": GRID[s_][0], "row": GRID[s_][1]} for s_ in GRID if s_ not in lv],
-         "summary": {"display": f"{AP[2025]:,.0f}", "name": "Federal land, every state"},
+         "summary": {"display": f"{AP[2025]:,.0f}", "name": "Every state"},
          "legend": {"fall": "", "rise": "permits: lightest 0, darkest 1,000 and over. Grey: not in the table"},
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
@@ -144,14 +144,14 @@ def france():
     src = ("Source: Department for Energy Security and Net Zero (Digest of UK Energy Statistics, table 5.13) via ERW (desnz_uk_interconnector_flows_annual). "
            "The UK's imports less exports over the undersea cables to France, each year, TWh.")
     put({"id": "france_run", "kind": "run",
-         "title": "Electricity France sent Britain over the undersea cables, less what Britain sent France, each year, 1998 to 2025",
+         "title": "Electricity France sent Britain over the undersea cables, less what it took back, 1998 to 2025",
          "titleLines": 3, "source": src,
          "x": [str(y) for y in ys], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(ys) if y in (1998, 2005, 2012, 2019, 2025)],
          "runYMin": -12, "yMax": 24, "yTicks": [{"v": -10, "label": "-10"}, {"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20 TWh"}],
          "series": [{"name": "", "tone": "cardinal", "values": [round(FR[y], 4) for y in ys]}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": " TWh", "series": 0, "words": "France to Britain,\non balance"},
          "endWords": ["2025: the most of 28 years;", "2022: 10.0 TWh the other way"],
-         "endAt": {"px": 0.97, "py": 0.95},
+         "endAt": {"px": 0.8, "py": 0.82},   # mended after the first stills: off the x ticks, left of the 2022 dip
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1)},
          "facts": {"question": "q508", "france_net_twh": {str(y): FR[y] for y in ys}}})
@@ -168,7 +168,7 @@ def france():
          "titleLines": 3,
          "source": ("Source: Department for Energy Security and Net Zero (Digest of UK Energy Statistics, table 5.13) via ERW (desnz_uk_interconnector_flows_annual). "
                     "The UK's imports over each interconnector in 2025, TWh. Ireland: the two cables, through Wales and through Northern Ireland, together."),
-         "rows": [{"label": n, "value": round(v, 4), "display": f"{v:.1f}", "tone": "cardinal" if i == 0 else "ink", "tick": True, "name": n} for i, (n, v) in enumerate(bars)],
+         "rows": [{"label": n, "value": round(v, 4), "display": f"{v:.1f}", "tone": "cardinal" if n == "France" else "ink", "tick": True, "name": n} for n, v in bars[::-1]],   # mended after the first stills: the figure ends on the last bar, so the largest (France) goes last
          "yMax": 25, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "TWh Britain took in in 2025\nover the cables to"},
          "frames": 300,

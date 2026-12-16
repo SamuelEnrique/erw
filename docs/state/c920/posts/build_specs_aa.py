@@ -62,7 +62,7 @@ def permian():
            "(eia_basin_production_monthly, eia_petroleum_snd_monthly, eia_crude_production_state_monthly). January to July of each year, barrels a day. "
            "The basin series is EIA's estimate.")
     put({"id": "permian_run", "kind": "run",
-         "title": "Share of America's crude oil that came from the Permian basin of Texas and New Mexico, January to July, 2015 to 2026",
+         "title": "Share of US crude oil from the Permian basin (Texas, New Mexico), January to July, 2015 to 2026",
          "titleLines": 3, "source": src,
          "x": [str(y) for y in ys], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(ys) if y in (2015, 2018, 2021, 2024, 2026)],
          "runYMin": 0, "yMax": 60, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20"}, {"v": 40, "label": "40"}, {"v": 60, "label": "60%"}],
@@ -70,8 +70,8 @@ def permian():
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of US crude oil,\nJanuary to July"},
          "endWords": ["Higher every year,", f"{sh[2016]:.0f}% in 2016"],
          "endAt": {"px": 0.97, "py": 0.6},
-         "notes": [{"i": 1, "text": [f"2016: {sh[2016]:.0f}%"], "dx": 0, "dy": -150, "anchor": "center", "tone": "ink", "series": 0},
-                   {"i": 6, "text": [f"2021: {sh[2021]:.0f}%"], "dx": 0, "dy": -150, "anchor": "center", "tone": "ink", "series": 0}],
+         "notes": [{"i": 1, "text": [f"2016: {sh[2016]:.0f}%"], "dx": 0, "dy": -60, "anchor": "center", "tone": "ink", "series": 0},
+                   {"i": 6, "text": [f"2021: {sh[2021]:.0f}%"], "dx": 0, "dy": -60, "anchor": "center", "tone": "ink", "series": 0}],
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1)},
          "facts": {"question": "q484", "share_pct": {str(y): sh[y] for y in ys}, "permian_kbd_2026": f["permian_kbd_2026"]}})
@@ -94,13 +94,13 @@ def permian():
     us_ch = f["us_kbd_2026"] - f["us_kbd_2016"]
     src_m = src + " States only: the federal offshore areas are not drawn. Grey: none reported."
     put({"id": "permian_map", "kind": "tiles",
-         "title": "Change in each state's crude oil output, January to July 2016 to 2026: Texas and New Mexico gained the most",
+         "title": "Change in crude oil output by state, January to July, 2016 to 2026: Texas and New Mexico led",
          "titleLines": 3, "source": src_m,
-         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "thousand barrels a day,\n2026 against 2016"},
+         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "thousand barrels a day, 2026 against 2016"},
          "cols": 11, "rowsN": 8, "tileMax": 500.0,
          "tiles": [{"code": s_, "name": GRID[s_][2], "col": GRID[s_][0], "row": GRID[s_][1], "value": round(ch[s_], 4), "display": sgn(ch[s_])} for s_ in od_c],
          "missing": [{"code": s_, "col": GRID[s_][0], "row": GRID[s_][1]} for s_ in GRID if s_ not in ch],
-         "summary": {"display": sgn(us_ch), "name": "United States, offshore too"},
+         "summary": {"display": sgn(us_ch), "name": "US with offshore"},   # mended after the second stills: a shorter name keeps the words clear of the tiles
          "legend": {"fall": "less", "rise": "more, thousand barrels a day: darkest +500 and over. Grey: none reported"},
          "fallScale": True,
          "frames": 300,
@@ -109,11 +109,11 @@ def permian():
     put({"id": "permian_level_map", "kind": "tiles",
          "title": "Crude oil each state produced, January to July 2026: Texas and New Mexico the most",
          "titleLines": 3, "source": src_m,
-         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "thousand barrels a day,\nJanuary to July 2026"},
+         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "thousand barrels a day, January to July 2026"},
          "cols": 11, "rowsN": 8, "tileMax": 1000.0,
          "tiles": [{"code": s_, "name": GRID[s_][2], "col": GRID[s_][0], "row": GRID[s_][1], "value": round(a26[s_], 4), "display": f"{a26[s_]:,.0f}"} for s_ in od_l],
          "missing": [{"code": s_, "col": GRID[s_][0], "row": GRID[s_][1]} for s_ in GRID if s_ not in a26],
-         "summary": {"display": f"{f['us_kbd_2026']:,.0f}", "name": "United States, offshore too"},
+         "summary": {"display": f"{f['us_kbd_2026']:,.0f}", "name": "US with offshore"},   # mended after the second stills: a shorter name keeps the words clear of the tiles
          "legend": {"fall": "", "rise": "thousand barrels a day: lightest 0, darkest 1,000 and over. Grey: none reported"},
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},

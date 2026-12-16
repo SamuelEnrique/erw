@@ -1,7 +1,7 @@
 {
  "id": "permits_map",
  "kind": "tiles",
- "title": "Change in permits to drill approved on federal land in each state, fiscal 2024 to 2025: New Mexico gained the most",
+ "title": "Change in federal oil and gas drilling permits by state, fiscal 2024 to 2025: New Mexico led",
  "titleLines": 3,
  "source": "Source: Bureau of Land Management (Oil and Gas Statistics, federal onshore land) via ERW (blm_oil_gas_statistics_annual). Applications for permit to drill approved, and wells spud, the states summed, each federal fiscal year (October to September; fiscal 2025 is October 2024 to September 2025). Grey: not in the table (DC).",
  "ticker": {
@@ -9,7 +9,7 @@
   "decimals": 0,
   "suffix": "",
   "series": 0,
-  "words": "permits approved,\nfiscal 2025 against 2024"
+  "words": "permits approved, fiscal 2025 against 2024"
  },
  "cols": 11,
  "rowsN": 8,
@@ -425,7 +425,7 @@
  ],
  "summary": {
   "display": "+2,418",
-  "name": "Federal land, every state"
+  "name": "Every state"
  },
  "legend": {
   "fall": "fewer",

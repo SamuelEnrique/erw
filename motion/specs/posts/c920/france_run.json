@@ -1,7 +1,7 @@
 {
  "id": "france_run",
  "kind": "run",
- "title": "Electricity France sent Britain over the undersea cables, less what Britain sent France, each year, 1998 to 2025",
+ "title": "Electricity France sent Britain over the undersea cables, less what it took back, 1998 to 2025",
  "titleLines": 3,
  "source": "Source: Department for Energy Security and Net Zero (Digest of UK Energy Statistics, table 5.13) via ERW (desnz_uk_interconnector_flows_annual). The UK's imports less exports over the undersea cables to France, each year, TWh.",
  "x": [
@@ -124,8 +124,8 @@
   "2022: 10.0 TWh the other way"
  ],
  "endAt": {
-  "px": 0.97,
-  "py": 0.95
+  "px": 0.8,
+  "py": 0.82
  },
  "frames": 300,
  "shapes": {

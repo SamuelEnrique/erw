@@ -1,7 +1,7 @@
 {
  "id": "permian_run",
  "kind": "run",
- "title": "Share of America's crude oil that came from the Permian basin of Texas and New Mexico, January to July, 2015 to 2026",
+ "title": "Share of US crude oil from the Permian basin (Texas, New Mexico), January to July, 2015 to 2026",
  "titleLines": 3,
  "source": "Source: EIA, Short-Term Energy Outlook (crude oil by basin) and Petroleum Supply Monthly (field production of crude oil, and by state), via ERW (eia_basin_production_monthly, eia_petroleum_snd_monthly, eia_crude_production_state_monthly). January to July of each year, barrels a day. The basin series is EIA's estimate.",
  "x": [
@@ -102,7 +102,7 @@
     "2016: 22%"
    ],
    "dx": 0,
-   "dy": -150,
+   "dy": -60,
    "anchor": "center",
    "tone": "ink",
    "series": 0
@@ -113,7 +113,7 @@
     "2021: 40%"
    ],
    "dx": 0,
-   "dy": -150,
+   "dy": -60,
    "anchor": "center",
    "tone": "ink",
    "series": 0

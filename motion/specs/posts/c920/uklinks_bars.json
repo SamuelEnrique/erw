@@ -6,36 +6,12 @@
  "source": "Source: Department for Energy Security and Net Zero (Digest of UK Energy Statistics, table 5.13) via ERW (desnz_uk_interconnector_flows_annual). The UK's imports over each interconnector in 2025, TWh. Ireland: the two cables, through Wales and through Northern Ireland, together.",
  "rows": [
   {
-   "label": "France",
-   "value": 22.6204,
-   "display": "22.6",
-   "tone": "cardinal",
-   "tick": true,
-   "name": "France"
-  },
-  {
-   "label": "Norway",
-   "value": 9.4295,
-   "display": "9.4",
+   "label": "Ireland",
+   "value": 0.4737,
+   "display": "0.5",
    "tone": "ink",
    "tick": true,
-   "name": "Norway"
-  },
-  {
-   "label": "Denmark",
-   "value": 4.7538,
-   "display": "4.8",
-   "tone": "ink",
-   "tick": true,
-   "name": "Denmark"
-  },
-  {
-   "label": "Belgium",
-   "value": 3.7425,
-   "display": "3.7",
-   "tone": "ink",
-   "tick": true,
-   "name": "Belgium"
+   "name": "Ireland"
   },
   {
    "label": "Netherlands",
@@ -46,12 +22,36 @@
    "name": "Netherlands"
   },
   {
-   "label": "Ireland",
-   "value": 0.4737,
-   "display": "0.5",
+   "label": "Belgium",
+   "value": 3.7425,
+   "display": "3.7",
    "tone": "ink",
    "tick": true,
-   "name": "Ireland"
+   "name": "Belgium"
+  },
+  {
+   "label": "Denmark",
+   "value": 4.7538,
+   "display": "4.8",
+   "tone": "ink",
+   "tick": true,
+   "name": "Denmark"
+  },
+  {
+   "label": "Norway",
+   "value": 9.4295,
+   "display": "9.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "Norway"
+  },
+  {
+   "label": "France",
+   "value": 22.6204,
+   "display": "22.6",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "France"
   }
  ],
  "yMax": 25,
