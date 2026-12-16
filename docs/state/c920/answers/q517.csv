@@ -1,5 +1,5 @@
 # Chain 920, q517: How much natural gas does the country keep as a liquid in tanks for the coldest days?
-# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:48:42Z
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
 # Careful: EIA: LNG storage additions and withdrawals (peak-shaving tanks), the US, MMcf, 2024 (the newest year held) and 2014, against withdrawals from underground storage the twelve months of 2024. What sits in the tanks at a time is not held; what goes in and out over a year is.
 # eia_lng_storage_annual: Retrieved: 20261024T055429Z (UTC) by warehouse/connectors/eia_lng_storage.py; 0 requests of 10
 # eia_lng_storage_annual: Source: eia:natural-gas/stor/lng U.S. Energy Information Administration, Natural Gas Annual, LNG additions to and withdrawals from storage (API v2, route natural-gas/stor/lng), https://api.eia.gov/v2/natural-gas/stor/lng/

@@ -1,5 +1,5 @@
 # Chain 920, q511: How many coal-burning units still run without scrubbers for sulfur?
-# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:48:42Z
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
 # Careful: EIA-860, 2025: boilers in operation whose first fuel is coal (bituminous, subbituminous, lignite, refined, waste coal, synthesis gas from coal), and the plants holding any operating sulfur dioxide control (a scrubber, dry sorbent injection or other device EIA lists with an SO2 control id). EIA ties controls to boilers through ids this table keeps only in part, so a plant is the unit counted here: a coal plant with any SO2 control is counted as controlled, even if one of its boilers is not. Plants that burn low-sulfur coal and meet their limit that way are among those without.
 # eia860_boilers: Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_boilers: Source: eia:eia860:boilers U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/

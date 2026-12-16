@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T08:48:42Z",
+ "built": "2026-12-16T08:55:13Z",
  "tables": {
   "eia861_net_metering": [
    "# Retrieved: 20261023T032005Z (UTC) by warehouse/connectors/eia861_meters_netmetering.py (the zips as saved by earlier runs)",
@@ -923,7 +923,98 @@
     "net_imports_mwh_2025_ireland_wales": -4499424.0,
     "net_imports_mwh_2025_netherlands": 440946.5,
     "net_imports_mwh_2025_norway": 8960263.5,
-    "imports_over_exports_2025": 3.0936845577382353
+    "imports_over_exports_2025": 3.0936845577382353,
+    "fr_net_1998": 12787372.0,
+    "fr_net_1999": 14484490.0,
+    "fr_net_2000": 14266310.0,
+    "fr_net_2001": 10369451.0,
+    "fr_net_2002": 8421433.0,
+    "fr_net_2003": 2127240.0,
+    "fr_net_2004": 9298723.0,
+    "fr_net_2005": 10393909.0,
+    "fr_net_2006": 9730862.311,
+    "fr_net_2007": 6545714.0,
+    "fr_net_2008": 11243877.375,
+    "fr_net_2009": 3227703.565,
+    "fr_net_2010": 2895216.345,
+    "fr_net_2011": 4677678.216,
+    "fr_net_2012": 6364712.08,
+    "fr_net_2013": 10302382.927,
+    "fr_net_2014": 14951363.404,
+    "fr_net_2015": 13837958.7,
+    "fr_net_2016": 9727660.565,
+    "fr_net_2017": 7181352.0,
+    "fr_net_2018": 12890296.0,
+    "fr_net_2019": 11146752.0,
+    "fr_net_2020": 8732259.0,
+    "fr_net_2021": 13681348.0,
+    "fr_net_2022": -9983570.5,
+    "fr_net_2023": 12868015.5,
+    "fr_net_2024": 19450174.0,
+    "fr_net_2025": 21936444.5,
+    "uk_exports_1998": 130580.0,
+    "uk_exports_1999": 262854.0,
+    "uk_exports_2000": 134045.0,
+    "uk_exports_2001": 263645.0,
+    "uk_exports_2002": 768574.0,
+    "uk_exports_2003": 2958988.0,
+    "uk_exports_2004": 2302485.0,
+    "uk_exports_2005": 2839179.0,
+    "uk_exports_2006": 2649279.971,
+    "uk_exports_2007": 3398405.0,
+    "uk_exports_2008": 1271576.226,
+    "uk_exports_2009": 3748253.752,
+    "uk_exports_2010": 4482003.416,
+    "uk_exports_2011": 2466979.489,
+    "uk_exports_2012": 1910394.508,
+    "uk_exports_2013": 3101920.818,
+    "uk_exports_2014": 2723347.075,
+    "uk_exports_2015": 1855312.622,
+    "uk_exports_2016": 2272866.072,
+    "uk_exports_2017": 3407049.2,
+    "uk_exports_2018": 2224763.9,
+    "uk_exports_2019": 3385116.5,
+    "uk_exports_2020": 4480842.55,
+    "uk_exports_2021": 4194316.0,
+    "uk_exports_2022": 20815955.3,
+    "uk_exports_2023": 9485550.6,
+    "uk_exports_2024": 10325126.1,
+    "uk_exports_2025": 14199730.8,
+    "uk_imports_1998": 12839329.0,
+    "uk_imports_1999": 14507217.0,
+    "uk_imports_2000": 14308243.0,
+    "uk_imports_2001": 10663484.0,
+    "uk_imports_2002": 9182459.0,
+    "uk_imports_2003": 5119300.0,
+    "uk_imports_2004": 10027322.0,
+    "uk_imports_2005": 11160065.0,
+    "uk_imports_2006": 10602133.282,
+    "uk_imports_2007": 8615405.0,
+    "uk_imports_2008": 12293684.784,
+    "uk_imports_2009": 6609063.022,
+    "uk_imports_2010": 7143507.035,
+    "uk_imports_2011": 8690080.419,
+    "uk_imports_2012": 13774330.428,
+    "uk_imports_2013": 17532810.705,
+    "uk_imports_2014": 23243135.428,
+    "uk_imports_2015": 22960871.44,
+    "uk_imports_2016": 20017923.38,
+    "uk_imports_2017": 18166980.2,
+    "uk_imports_2018": 21332414.9,
+    "uk_imports_2019": 24555586.6,
+    "uk_imports_2020": 22390678.36,
+    "uk_imports_2021": 28818708.6,
+    "uk_imports_2022": 15506397.9,
+    "uk_imports_2023": 33319221.3,
+    "uk_imports_2024": 43732946.3,
+    "uk_imports_2025": 43929487.9,
+    "imports_2025_belgium": 3742477.0,
+    "imports_2025_denmark": 4753759.0,
+    "imports_2025_france": 22620443.0,
+    "imports_2025_ireland_northern_ireland": 128318.4,
+    "imports_2025_ireland_wales": 345358.0,
+    "imports_2025_netherlands": 2909631.0,
+    "imports_2025_norway": 9429501.5
    },
    "spec": [
     [
@@ -996,6 +1087,461 @@
      "imports_over_exports_2025",
      "imports_mwh_2025",
      "exports_mwh_2025"
+    ],
+    [
+     "val",
+     "fr_net_1998",
+     "fr_net_1998"
+    ],
+    [
+     "val",
+     "fr_net_1999",
+     "fr_net_1999"
+    ],
+    [
+     "val",
+     "fr_net_2000",
+     "fr_net_2000"
+    ],
+    [
+     "val",
+     "fr_net_2001",
+     "fr_net_2001"
+    ],
+    [
+     "val",
+     "fr_net_2002",
+     "fr_net_2002"
+    ],
+    [
+     "val",
+     "fr_net_2003",
+     "fr_net_2003"
+    ],
+    [
+     "val",
+     "fr_net_2004",
+     "fr_net_2004"
+    ],
+    [
+     "val",
+     "fr_net_2005",
+     "fr_net_2005"
+    ],
+    [
+     "val",
+     "fr_net_2006",
+     "fr_net_2006"
+    ],
+    [
+     "val",
+     "fr_net_2007",
+     "fr_net_2007"
+    ],
+    [
+     "val",
+     "fr_net_2008",
+     "fr_net_2008"
+    ],
+    [
+     "val",
+     "fr_net_2009",
+     "fr_net_2009"
+    ],
+    [
+     "val",
+     "fr_net_2010",
+     "fr_net_2010"
+    ],
+    [
+     "val",
+     "fr_net_2011",
+     "fr_net_2011"
+    ],
+    [
+     "val",
+     "fr_net_2012",
+     "fr_net_2012"
+    ],
+    [
+     "val",
+     "fr_net_2013",
+     "fr_net_2013"
+    ],
+    [
+     "val",
+     "fr_net_2014",
+     "fr_net_2014"
+    ],
+    [
+     "val",
+     "fr_net_2015",
+     "fr_net_2015"
+    ],
+    [
+     "val",
+     "fr_net_2016",
+     "fr_net_2016"
+    ],
+    [
+     "val",
+     "fr_net_2017",
+     "fr_net_2017"
+    ],
+    [
+     "val",
+     "fr_net_2018",
+     "fr_net_2018"
+    ],
+    [
+     "val",
+     "fr_net_2019",
+     "fr_net_2019"
+    ],
+    [
+     "val",
+     "fr_net_2020",
+     "fr_net_2020"
+    ],
+    [
+     "val",
+     "fr_net_2021",
+     "fr_net_2021"
+    ],
+    [
+     "val",
+     "fr_net_2022",
+     "fr_net_2022"
+    ],
+    [
+     "val",
+     "fr_net_2023",
+     "fr_net_2023"
+    ],
+    [
+     "val",
+     "fr_net_2024",
+     "fr_net_2024"
+    ],
+    [
+     "val",
+     "fr_net_2025",
+     "fr_net_2025"
+    ],
+    [
+     "val",
+     "uk_exports_1998",
+     "uk_exports_1998"
+    ],
+    [
+     "val",
+     "uk_exports_1999",
+     "uk_exports_1999"
+    ],
+    [
+     "val",
+     "uk_exports_2000",
+     "uk_exports_2000"
+    ],
+    [
+     "val",
+     "uk_exports_2001",
+     "uk_exports_2001"
+    ],
+    [
+     "val",
+     "uk_exports_2002",
+     "uk_exports_2002"
+    ],
+    [
+     "val",
+     "uk_exports_2003",
+     "uk_exports_2003"
+    ],
+    [
+     "val",
+     "uk_exports_2004",
+     "uk_exports_2004"
+    ],
+    [
+     "val",
+     "uk_exports_2005",
+     "uk_exports_2005"
+    ],
+    [
+     "val",
+     "uk_exports_2006",
+     "uk_exports_2006"
+    ],
+    [
+     "val",
+     "uk_exports_2007",
+     "uk_exports_2007"
+    ],
+    [
+     "val",
+     "uk_exports_2008",
+     "uk_exports_2008"
+    ],
+    [
+     "val",
+     "uk_exports_2009",
+     "uk_exports_2009"
+    ],
+    [
+     "val",
+     "uk_exports_2010",
+     "uk_exports_2010"
+    ],
+    [
+     "val",
+     "uk_exports_2011",
+     "uk_exports_2011"
+    ],
+    [
+     "val",
+     "uk_exports_2012",
+     "uk_exports_2012"
+    ],
+    [
+     "val",
+     "uk_exports_2013",
+     "uk_exports_2013"
+    ],
+    [
+     "val",
+     "uk_exports_2014",
+     "uk_exports_2014"
+    ],
+    [
+     "val",
+     "uk_exports_2015",
+     "uk_exports_2015"
+    ],
+    [
+     "val",
+     "uk_exports_2016",
+     "uk_exports_2016"
+    ],
+    [
+     "val",
+     "uk_exports_2017",
+     "uk_exports_2017"
+    ],
+    [
+     "val",
+     "uk_exports_2018",
+     "uk_exports_2018"
+    ],
+    [
+     "val",
+     "uk_exports_2019",
+     "uk_exports_2019"
+    ],
+    [
+     "val",
+     "uk_exports_2020",
+     "uk_exports_2020"
+    ],
+    [
+     "val",
+     "uk_exports_2021",
+     "uk_exports_2021"
+    ],
+    [
+     "val",
+     "uk_exports_2022",
+     "uk_exports_2022"
+    ],
+    [
+     "val",
+     "uk_exports_2023",
+     "uk_exports_2023"
+    ],
+    [
+     "val",
+     "uk_exports_2024",
+     "uk_exports_2024"
+    ],
+    [
+     "val",
+     "uk_exports_2025",
+     "uk_exports_2025"
+    ],
+    [
+     "val",
+     "uk_imports_1998",
+     "uk_imports_1998"
+    ],
+    [
+     "val",
+     "uk_imports_1999",
+     "uk_imports_1999"
+    ],
+    [
+     "val",
+     "uk_imports_2000",
+     "uk_imports_2000"
+    ],
+    [
+     "val",
+     "uk_imports_2001",
+     "uk_imports_2001"
+    ],
+    [
+     "val",
+     "uk_imports_2002",
+     "uk_imports_2002"
+    ],
+    [
+     "val",
+     "uk_imports_2003",
+     "uk_imports_2003"
+    ],
+    [
+     "val",
+     "uk_imports_2004",
+     "uk_imports_2004"
+    ],
+    [
+     "val",
+     "uk_imports_2005",
+     "uk_imports_2005"
+    ],
+    [
+     "val",
+     "uk_imports_2006",
+     "uk_imports_2006"
+    ],
+    [
+     "val",
+     "uk_imports_2007",
+     "uk_imports_2007"
+    ],
+    [
+     "val",
+     "uk_imports_2008",
+     "uk_imports_2008"
+    ],
+    [
+     "val",
+     "uk_imports_2009",
+     "uk_imports_2009"
+    ],
+    [
+     "val",
+     "uk_imports_2010",
+     "uk_imports_2010"
+    ],
+    [
+     "val",
+     "uk_imports_2011",
+     "uk_imports_2011"
+    ],
+    [
+     "val",
+     "uk_imports_2012",
+     "uk_imports_2012"
+    ],
+    [
+     "val",
+     "uk_imports_2013",
+     "uk_imports_2013"
+    ],
+    [
+     "val",
+     "uk_imports_2014",
+     "uk_imports_2014"
+    ],
+    [
+     "val",
+     "uk_imports_2015",
+     "uk_imports_2015"
+    ],
+    [
+     "val",
+     "uk_imports_2016",
+     "uk_imports_2016"
+    ],
+    [
+     "val",
+     "uk_imports_2017",
+     "uk_imports_2017"
+    ],
+    [
+     "val",
+     "uk_imports_2018",
+     "uk_imports_2018"
+    ],
+    [
+     "val",
+     "uk_imports_2019",
+     "uk_imports_2019"
+    ],
+    [
+     "val",
+     "uk_imports_2020",
+     "uk_imports_2020"
+    ],
+    [
+     "val",
+     "uk_imports_2021",
+     "uk_imports_2021"
+    ],
+    [
+     "val",
+     "uk_imports_2022",
+     "uk_imports_2022"
+    ],
+    [
+     "val",
+     "uk_imports_2023",
+     "uk_imports_2023"
+    ],
+    [
+     "val",
+     "uk_imports_2024",
+     "uk_imports_2024"
+    ],
+    [
+     "val",
+     "uk_imports_2025",
+     "uk_imports_2025"
+    ],
+    [
+     "val",
+     "imports_2025_belgium",
+     "imp25_belgium"
+    ],
+    [
+     "val",
+     "imports_2025_denmark",
+     "imp25_denmark"
+    ],
+    [
+     "val",
+     "imports_2025_france",
+     "imp25_france"
+    ],
+    [
+     "val",
+     "imports_2025_ireland_northern_ireland",
+     "imp25_ireland_northern_ireland"
+    ],
+    [
+     "val",
+     "imports_2025_ireland_wales",
+     "imp25_ireland_wales"
+    ],
+    [
+     "val",
+     "imports_2025_netherlands",
+     "imp25_netherlands"
+    ],
+    [
+     "val",
+     "imports_2025_norway",
+     "imp25_norway"
     ]
    ],
    "tables": [
@@ -2045,6 +2591,156 @@
     "apds_fy2024": 3322.0,
     "apds_fy2015": 3508.0,
     "change_25_24": 72.78747742323901,
+    "yr_apds_fy2001": 3439.0,
+    "yr_spud_fy2001": 3448.0,
+    "yr_apds_fy2002": 3372.0,
+    "yr_spud_fy2002": 2871.0,
+    "yr_apds_fy2003": 3802.0,
+    "yr_spud_fy2003": 2957.0,
+    "yr_apds_fy2004": 6052.0,
+    "yr_spud_fy2004": 2702.0,
+    "yr_apds_fy2005": 4579.0,
+    "yr_spud_fy2005": 1742.0,
+    "yr_apds_fy2006": 6738.0,
+    "yr_spud_fy2006": 4708.0,
+    "yr_apds_fy2007": 7124.0,
+    "yr_spud_fy2007": 5343.0,
+    "yr_apds_fy2008": 6617.0,
+    "yr_spud_fy2008": 5044.0,
+    "yr_apds_fy2009": 4487.0,
+    "yr_spud_fy2009": 3267.0,
+    "yr_apds_fy2010": 4090.0,
+    "yr_spud_fy2010": 3166.0,
+    "yr_apds_fy2011": 4244.0,
+    "yr_spud_fy2011": 3260.0,
+    "yr_apds_fy2012": 4256.0,
+    "yr_spud_fy2012": 3022.0,
+    "yr_apds_fy2013": 3770.0,
+    "yr_spud_fy2013": 2413.0,
+    "yr_apds_fy2014": 3769.0,
+    "yr_spud_fy2014": 2544.0,
+    "yr_apds_fy2015": 3508.0,
+    "yr_spud_fy2015": 1621.0,
+    "yr_apds_fy2016": 2184.0,
+    "yr_spud_fy2016": 847.0,
+    "yr_apds_fy2017": 2486.0,
+    "yr_spud_fy2017": 1428.0,
+    "yr_apds_fy2018": 3388.0,
+    "yr_spud_fy2018": 1919.0,
+    "yr_apds_fy2019": 3181.0,
+    "yr_spud_fy2019": 1995.0,
+    "yr_apds_fy2020": 4226.0,
+    "yr_spud_fy2020": 1486.0,
+    "yr_apds_fy2021": 4914.0,
+    "yr_spud_fy2021": 1630.0,
+    "yr_apds_fy2022": 2852.0,
+    "yr_spud_fy2022": 2063.0,
+    "yr_apds_fy2023": 3519.0,
+    "yr_spud_fy2023": 2106.0,
+    "yr_apds_fy2024": 3322.0,
+    "yr_spud_fy2024": 2383.0,
+    "yr_apds_fy2025": 5740.0,
+    "yr_spud_fy2025": 2358.0,
+    "st_apds_ak_fy2024": 12.0,
+    "st_apds_ak_fy2025": 6.0,
+    "st_apds_al_fy2024": 0.0,
+    "st_apds_al_fy2025": 0.0,
+    "st_apds_ar_fy2024": 4.0,
+    "st_apds_ar_fy2025": 1.0,
+    "st_apds_az_fy2024": 0.0,
+    "st_apds_az_fy2025": 0.0,
+    "st_apds_ca_fy2024": 4.0,
+    "st_apds_ca_fy2025": 80.0,
+    "st_apds_co_fy2024": 130.0,
+    "st_apds_co_fy2025": 179.0,
+    "st_apds_ct_fy2024": 0.0,
+    "st_apds_ct_fy2025": 0.0,
+    "st_apds_de_fy2024": 0.0,
+    "st_apds_de_fy2025": 0.0,
+    "st_apds_fl_fy2024": 0.0,
+    "st_apds_fl_fy2025": 0.0,
+    "st_apds_ga_fy2024": 0.0,
+    "st_apds_ga_fy2025": 0.0,
+    "st_apds_hi_fy2024": 0.0,
+    "st_apds_hi_fy2025": 0.0,
+    "st_apds_ia_fy2024": 0.0,
+    "st_apds_ia_fy2025": 0.0,
+    "st_apds_id_fy2024": 0.0,
+    "st_apds_id_fy2025": 0.0,
+    "st_apds_il_fy2024": 0.0,
+    "st_apds_il_fy2025": 0.0,
+    "st_apds_in_fy2024": 0.0,
+    "st_apds_in_fy2025": 0.0,
+    "st_apds_ks_fy2024": 1.0,
+    "st_apds_ks_fy2025": 0.0,
+    "st_apds_ky_fy2024": 0.0,
+    "st_apds_ky_fy2025": 0.0,
+    "st_apds_la_fy2024": 15.0,
+    "st_apds_la_fy2025": 8.0,
+    "st_apds_ma_fy2024": 0.0,
+    "st_apds_ma_fy2025": 0.0,
+    "st_apds_md_fy2024": 0.0,
+    "st_apds_md_fy2025": 0.0,
+    "st_apds_me_fy2024": 0.0,
+    "st_apds_me_fy2025": 0.0,
+    "st_apds_mi_fy2024": 0.0,
+    "st_apds_mi_fy2025": 0.0,
+    "st_apds_mn_fy2024": 0.0,
+    "st_apds_mn_fy2025": 0.0,
+    "st_apds_mo_fy2024": 0.0,
+    "st_apds_mo_fy2025": 0.0,
+    "st_apds_ms_fy2024": 2.0,
+    "st_apds_ms_fy2025": 0.0,
+    "st_apds_mt_fy2024": 6.0,
+    "st_apds_mt_fy2025": 8.0,
+    "st_apds_nc_fy2024": 0.0,
+    "st_apds_nc_fy2025": 0.0,
+    "st_apds_nd_fy2024": 110.0,
+    "st_apds_nd_fy2025": 196.0,
+    "st_apds_ne_fy2024": 0.0,
+    "st_apds_ne_fy2025": 0.0,
+    "st_apds_nh_fy2024": 0.0,
+    "st_apds_nh_fy2025": 0.0,
+    "st_apds_nj_fy2024": 0.0,
+    "st_apds_nj_fy2025": 0.0,
+    "st_apds_nm_fy2024": 2241.0,
+    "st_apds_nm_fy2025": 4327.0,
+    "st_apds_nv_fy2024": 0.0,
+    "st_apds_nv_fy2025": 1.0,
+    "st_apds_ny_fy2024": 0.0,
+    "st_apds_ny_fy2025": 0.0,
+    "st_apds_oh_fy2024": 0.0,
+    "st_apds_oh_fy2025": 0.0,
+    "st_apds_ok_fy2024": 9.0,
+    "st_apds_ok_fy2025": 20.0,
+    "st_apds_or_fy2024": 0.0,
+    "st_apds_or_fy2025": 0.0,
+    "st_apds_pa_fy2024": 0.0,
+    "st_apds_pa_fy2025": 0.0,
+    "st_apds_ri_fy2024": 0.0,
+    "st_apds_ri_fy2025": 0.0,
+    "st_apds_sc_fy2024": 0.0,
+    "st_apds_sc_fy2025": 0.0,
+    "st_apds_sd_fy2024": 1.0,
+    "st_apds_sd_fy2025": 0.0,
+    "st_apds_tn_fy2024": 0.0,
+    "st_apds_tn_fy2025": 0.0,
+    "st_apds_tx_fy2024": 3.0,
+    "st_apds_tx_fy2025": 26.0,
+    "st_apds_ut_fy2024": 162.0,
+    "st_apds_ut_fy2025": 203.0,
+    "st_apds_va_fy2024": 0.0,
+    "st_apds_va_fy2025": 0.0,
+    "st_apds_vt_fy2024": 0.0,
+    "st_apds_vt_fy2025": 0.0,
+    "st_apds_wa_fy2024": 0.0,
+    "st_apds_wa_fy2025": 0.0,
+    "st_apds_wi_fy2024": 0.0,
+    "st_apds_wi_fy2025": 0.0,
+    "st_apds_wv_fy2024": 0.0,
+    "st_apds_wv_fy2025": 0.0,
+    "st_apds_wy_fy2024": 622.0,
+    "st_apds_wy_fy2025": 685.0,
     "apds_max": 7124.0,
     "apds_max_fy": 2007.0,
     "apds_min": 2184.0,
@@ -2084,6 +2780,756 @@
      "change_25_24",
      "apds_fy2025",
      "apds_fy2024"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2001",
+     "fy2001"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2001",
+     "spud_fy2001"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2002",
+     "fy2002"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2002",
+     "spud_fy2002"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2003",
+     "fy2003"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2003",
+     "spud_fy2003"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2004",
+     "fy2004"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2004",
+     "spud_fy2004"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2005",
+     "fy2005"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2005",
+     "spud_fy2005"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2006",
+     "fy2006"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2006",
+     "spud_fy2006"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2007",
+     "fy2007"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2007",
+     "spud_fy2007"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2008",
+     "fy2008"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2008",
+     "spud_fy2008"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2009",
+     "fy2009"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2009",
+     "spud_fy2009"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2010",
+     "fy2010"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2010",
+     "spud_fy2010"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2011",
+     "fy2011"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2011",
+     "spud_fy2011"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2012",
+     "fy2012"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2012",
+     "spud_fy2012"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2013",
+     "fy2013"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2013",
+     "spud_fy2013"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2014",
+     "fy2014"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2014",
+     "spud_fy2014"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2015",
+     "fy2015"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2015",
+     "spud_fy2015"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2016",
+     "fy2016"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2016",
+     "spud_fy2016"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2017",
+     "fy2017"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2017",
+     "spud_fy2017"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2018",
+     "fy2018"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2018",
+     "spud_fy2018"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2019",
+     "fy2019"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2019",
+     "spud_fy2019"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2020",
+     "fy2020"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2020",
+     "spud_fy2020"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2021",
+     "fy2021"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2021",
+     "spud_fy2021"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2022",
+     "fy2022"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2022",
+     "spud_fy2022"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2023",
+     "fy2023"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2023",
+     "spud_fy2023"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2024",
+     "fy2024"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2024",
+     "spud_fy2024"
+    ],
+    [
+     "sum",
+     "yr_apds_fy2025",
+     "fy2025"
+    ],
+    [
+     "sum",
+     "yr_spud_fy2025",
+     "spud_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ak_fy2024",
+     "st_ak_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ak_fy2025",
+     "st_ak_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_al_fy2024",
+     "st_al_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_al_fy2025",
+     "st_al_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ar_fy2024",
+     "st_ar_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ar_fy2025",
+     "st_ar_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_az_fy2024",
+     "st_az_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_az_fy2025",
+     "st_az_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ca_fy2024",
+     "st_ca_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ca_fy2025",
+     "st_ca_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_co_fy2024",
+     "st_co_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_co_fy2025",
+     "st_co_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ct_fy2024",
+     "st_ct_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ct_fy2025",
+     "st_ct_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_de_fy2024",
+     "st_de_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_de_fy2025",
+     "st_de_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_fl_fy2024",
+     "st_fl_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_fl_fy2025",
+     "st_fl_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ga_fy2024",
+     "st_ga_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ga_fy2025",
+     "st_ga_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_hi_fy2024",
+     "st_hi_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_hi_fy2025",
+     "st_hi_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ia_fy2024",
+     "st_ia_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ia_fy2025",
+     "st_ia_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_id_fy2024",
+     "st_id_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_id_fy2025",
+     "st_id_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_il_fy2024",
+     "st_il_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_il_fy2025",
+     "st_il_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_in_fy2024",
+     "st_in_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_in_fy2025",
+     "st_in_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ks_fy2024",
+     "st_ks_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ks_fy2025",
+     "st_ks_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ky_fy2024",
+     "st_ky_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ky_fy2025",
+     "st_ky_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_la_fy2024",
+     "st_la_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_la_fy2025",
+     "st_la_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ma_fy2024",
+     "st_ma_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ma_fy2025",
+     "st_ma_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_md_fy2024",
+     "st_md_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_md_fy2025",
+     "st_md_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_me_fy2024",
+     "st_me_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_me_fy2025",
+     "st_me_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_mi_fy2024",
+     "st_mi_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_mi_fy2025",
+     "st_mi_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_mn_fy2024",
+     "st_mn_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_mn_fy2025",
+     "st_mn_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_mo_fy2024",
+     "st_mo_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_mo_fy2025",
+     "st_mo_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ms_fy2024",
+     "st_ms_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ms_fy2025",
+     "st_ms_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_mt_fy2024",
+     "st_mt_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_mt_fy2025",
+     "st_mt_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_nc_fy2024",
+     "st_nc_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_nc_fy2025",
+     "st_nc_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_nd_fy2024",
+     "st_nd_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_nd_fy2025",
+     "st_nd_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ne_fy2024",
+     "st_ne_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ne_fy2025",
+     "st_ne_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_nh_fy2024",
+     "st_nh_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_nh_fy2025",
+     "st_nh_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_nj_fy2024",
+     "st_nj_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_nj_fy2025",
+     "st_nj_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_nm_fy2024",
+     "st_nm_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_nm_fy2025",
+     "st_nm_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_nv_fy2024",
+     "st_nv_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_nv_fy2025",
+     "st_nv_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ny_fy2024",
+     "st_ny_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ny_fy2025",
+     "st_ny_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_oh_fy2024",
+     "st_oh_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_oh_fy2025",
+     "st_oh_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ok_fy2024",
+     "st_ok_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ok_fy2025",
+     "st_ok_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_or_fy2024",
+     "st_or_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_or_fy2025",
+     "st_or_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_pa_fy2024",
+     "st_pa_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_pa_fy2025",
+     "st_pa_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ri_fy2024",
+     "st_ri_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ri_fy2025",
+     "st_ri_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_sc_fy2024",
+     "st_sc_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_sc_fy2025",
+     "st_sc_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_sd_fy2024",
+     "st_sd_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_sd_fy2025",
+     "st_sd_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_tn_fy2024",
+     "st_tn_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_tn_fy2025",
+     "st_tn_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_tx_fy2024",
+     "st_tx_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_tx_fy2025",
+     "st_tx_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_ut_fy2024",
+     "st_ut_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_ut_fy2025",
+     "st_ut_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_va_fy2024",
+     "st_va_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_va_fy2025",
+     "st_va_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_vt_fy2024",
+     "st_vt_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_vt_fy2025",
+     "st_vt_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_wa_fy2024",
+     "st_wa_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_wa_fy2025",
+     "st_wa_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_wi_fy2024",
+     "st_wi_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_wi_fy2025",
+     "st_wi_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_wv_fy2024",
+     "st_wv_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_wv_fy2025",
+     "st_wv_fy2025"
+    ],
+    [
+     "val",
+     "st_apds_wy_fy2024",
+     "st_wy_fy2024"
+    ],
+    [
+     "val",
+     "st_apds_wy_fy2025",
+     "st_wy_fy2025"
     ]
    ],
    "tables": [

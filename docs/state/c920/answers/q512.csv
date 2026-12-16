@@ -1,5 +1,5 @@
 # Chain 920, q512: What does the power from the federal government's dams in the West sell for, against a home's price?
-# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:48:42Z
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
 # Careful: WAPA (the Western Area Power Administration), Rates and Sales Data: each project's power rate (USD a MWh, WAPA's cents a kWh times 10) and energy sold, federal fiscal year 2025 (October 2024 to September 2025) and 2008. A home's price: EIA's average US residential retail price, the mean of the same twelve months (not weighted by sales). WAPA sells at wholesale to utilities, cooperatives and tribes, who add the cost of delivery before a home pays; the two are not the same kind of price.
 # wapa_energy_sales_annual: Retrieved: 20261025T220440Z (UTC) by warehouse/connectors/wapa_rates_sales.py; the workbook retrieved 2026-10-25T21:59:36Z; last modified 2026-03-20T21:16:04Z
 # wapa_energy_sales_annual: Source: wapa:rates_and_sales_data Western Area Power Administration, Rates and Sales Data FY 2008-2025 (workbook, March 2026)

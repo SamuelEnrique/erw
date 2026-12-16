@@ -221,6 +221,16 @@ def main():
     spec = [[("val"), f"{v}_mwh_{y}", f"{v}_{y}"] for y in ("2025", "2015") for v in ("imports", "exports", "net_imports")]
     spec += [["val", f"net_imports_mwh_2025_{k}", f"link_{k}"] for k in sorted(b_.entity.str.split(":").str[1])]
     spec.append(["ratio", "imports_over_exports_2025", "imports_mwh_2025", "exports_mwh_2025"])
+    # extended for Y7 (kept in round Y26): France's net imports every year, the UK's imports and exports every year, each link's imports in 2025
+    c_ = ic[(ic.entity == "desnz_ic:france") & (ic.variable == "net_imports")]
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, f"fr_net_{r.ts_utc[:4]}", r.ts_utc[:4]) for r in c_.itertuples()]
+    spec += [["val", f"fr_net_{y}", f"fr_net_{y}"] for y in sorted(c_.ts_utc.str[:4])]
+    d_ = ic[(ic.entity == "desnz_ic:uk_total") & ic.variable.isin(["imports", "exports"])]
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, f"uk_{r.variable}_{r.ts_utc[:4]}", r.ts_utc[:4]) for r in d_.itertuples()]
+    spec += [["val", f"uk_{v}_{y}", f"uk_{v}_{y}"] for v, y in sorted(zip(d_.variable, d_.ts_utc.str[:4]))]
+    e_ = ic[(ic.variable == "imports") & (y4 == "2025") & (ic.entity != "desnz_ic:uk_total")]
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, "imp25_" + r.entity.split(":")[1], r.entity.split(":")[1]) for r in e_.itertuples()]
+    spec += [["val", f"imports_2025_{k}", f"imp25_{k}"] for k in sorted(e_.entity.str.split(":").str[1])]
     f = answer("q508", "Does Britain now buy more electricity from its neighbours than it sells them?", "", spec, rows, [T],
                "DESNZ, Digest of UK Energy Statistics table 5.13: the UK's imports, exports and net imports over all its interconnectors, MWh, 2025 and 2015, and each link's "
                "net imports in 2025 (negative: the UK sends more than it takes). The transfers within the UK are not counted with the links abroad.")
@@ -482,6 +492,16 @@ def main():
     rows = [row(T, r.entity, r.variable, r.ts_utc, r.value, f"fy{r.fy}", f"{r.st} FY{r.fy}") for r in bl.itertuples()]
     spec = [["sum", f"apds_fy{y}", f"fy{y}"] for y in (2025, 2024, 2015)]
     spec += [["pct", "change_25_24", "apds_fy2025", "apds_fy2024"]]
+    # extended for Y6 (kept in round Y26): permits and wells spud, the states summed, every fiscal year; every state's permits in fiscal 2024 and 2025
+    sp_ = read(T, usecols=["entity", "variable", "ts_utc", "value"])
+    sp_ = sp_[(sp_.variable == "wells_spud") & sp_.value.notna()]
+    sp_ = sp_.assign(fy=sp_.ts_utc.str[:4].astype(int) + 1, st=sp_.entity.str.split(":").str[1])
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, f"spud_fy{r.fy}", f"{r.st} FY{r.fy}") for r in sp_.itertuples()]
+    stb = bl[bl.fy.isin([2024, 2025])]
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, f"st_{r.st}_fy{r.fy}", f"{r.st} FY{r.fy}") for r in stb.itertuples()]
+    for y in sorted(bl.fy.unique()):
+        spec += [["sum", f"yr_apds_fy{y}", f"fy{y}"], ["sum", f"yr_spud_fy{y}", f"spud_fy{y}"]]
+    spec += [["val", f"st_apds_{a}_fy{b}", f"st_{a}_fy{b}"] for a, b in sorted(zip(stb.st, stb.fy))]
     f = answer("q520", "How many new permits to drill for oil and gas did the government approve on federal land this year, against earlier years?", "", spec, rows, [T],
                "Bureau of Land Management, Oil and Gas Statistics: applications for permit to drill (APDs) approved on federal onshore land, the states summed, each federal "
                "fiscal year 2001 to 2025 (fiscal 2025 runs October 2024 to September 2025, across the change of administration in January 2025). This year (fiscal 2026) is "

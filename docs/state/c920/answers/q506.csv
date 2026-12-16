@@ -1,5 +1,5 @@
 # Chain 920, q506: Does Sweden make more electricity than it uses, and how much does it sell abroad?
-# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:48:42Z
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
 # Careful: Eurostat: Sweden's electricity exports and imports with all partners, MWh, 2024 (the newest year held) and 2014. Statistics Sweden: the sum of supply less imports, the twelve months, as Sweden's own generation (net). Net exports over generation is the share of what Sweden makes that it sells abroad on balance.
 # eurostat_electricity_trade_annual: Retrieved: 20261024T115247Z (UTC) by warehouse/connectors/eurostat_electricity_trade.py; the answers retrieved nrg_ti_eh 2026-10-24T11:43:38Z, nrg_te_eh 2026-10-24T11:43:45Z; Eurostat's update nrg_ti_eh 2026-10-22T23:00:00+0200, nrg_te_eh 2026-10-22T23:00:00+0200
 # eurostat_electricity_trade_annual: Source: eurostat:nrg_ti_eh_nrg_te_eh Eurostat, Electricity and derived heat imports (nrg_ti_eh) and exports (nrg_te_eh), electricity (E7000), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_eh/default/table

@@ -1,5 +1,5 @@
 # Chain 920, q510: How many of the country's power plants are cooled with water from rivers, lakes or the sea, against cooling towers?
-# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:48:42Z
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
 # Careful: EIA-860, 2025, cooling systems in operation at steam plants (coal, gas, nuclear and others that boil water; most wind, solar and gas turbines have none), by the first cooling type EIA gives: once-through (ON, OC; water taken from a river, lake or the sea and returned warmer) against recirculating (RI, RN, RC, RF: towers or ponds) and dry (DC). A plant may have several systems; a plant is counted once-through if any of its systems is.
 # eia860_cooling_systems: Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_cooling_systems: Source: eia:eia860:cooling U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/

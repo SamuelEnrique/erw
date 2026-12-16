@@ -1,5 +1,5 @@
 # Chain 920, q513: How old is the typical hydropower generator running in the US?
-# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:48:42Z
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
 # Careful: Oak Ridge National Laboratory's Existing Hydropower Assets unit database, 2026: every hydropower and pumped storage unit with a first year of operation given. The median is of units, not weighted by size. A refurbished year is given for few units; 'Unknown' is not counted. Refused in part: the age of other kinds of plant is not set against it here.
 # ornl_eha_hydropower_units: Retrieved: 20261023T111946Z (UTC) by warehouse/connectors/ornl_eha_units.py; the workbook retrieved 2026-10-23T11:18:37Z, last modified 2026-06-24T16:53:31Z
 # ornl_eha_hydropower_units: Source: ornl:eha_unit M.M. Johnson, S.-C. Kao and R. Uria-Martinez, Existing Hydropower Assets (EHA) Unit Database, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/FY2026/3374522, https://hydrosource.ornl.gov/data/datasets/eha-unit-2026/

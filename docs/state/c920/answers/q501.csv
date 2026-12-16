@@ -1,5 +1,5 @@
 # Chain 920, q501: How many American homes send power from their own solar panels back to the grid, against five years ago?
-# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:48:42Z
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
 # Careful: EIA-861's net metering file, every utility in every state and territory, residential: the count of homes with solar panels on net metering. EIA counted customers to 2020 and installations from 2021 (its own change of heading; the table holds no 2020 count under the new heading), so 2025 is set against 2020 across that change and against 2021 within the new one. Homes on other arrangements (a buy-all, sell-all tariff, or none) are not in it.
 # eia861_net_metering: Retrieved: 20261023T032005Z (UTC) by warehouse/connectors/eia861_meters_netmetering.py (the zips as saved by earlier runs)
 # eia861_net_metering: Source: eia:eia861:net_metering U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Net_Metering_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

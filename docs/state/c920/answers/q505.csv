@@ -1,5 +1,5 @@
 # Chain 920, q505: How much natural gas does Canada send the US, against ten years ago?
-# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:48:42Z
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
 # Careful: Canada Energy Regulator: Canada's pipeline exports of natural gas to the US (the CA row: the three US border regions sum to it), Mcf, each full year 2010 to 2025; 2010 is the first year held. Canada's small LNG exports are a separate row and are not added. The US's own use is not set against it here.
 # cer_gas_trade: Retrieved: 20261023T080430Z (UTC) by warehouse/connectors/cer_gas_trade.py (the workbook retrieved 2026-10-23T08:01:13Z, last modified 2026-04-01T18:56:47Z)
 # cer_gas_trade: Source: cer:natural_gas_trade_summary Canada Energy Regulator, Natural Gas Trade Summary (compiled from the CER's monthly Commodity Statistics), https://www.cer-rec.gc.ca/en/data-analysis/energy-commodities/natural-gas/statistics/natural-gas-trade-summary/index.html

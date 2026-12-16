@@ -1,5 +1,5 @@
 # Chain 920, q515: What did America's coal sell for abroad this year, against ten years ago?
-# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:48:42Z
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
 # Careful: EIA: the average price of US coal exports, every rank, country and customs district together, USD a short ton, 2000 to 2025. This year (2026) is not held: 2025 is the newest. The price is the declared value at the port, not what the buyer paid on arrival.
 # eia_coal_trade_price_annual: Retrieved: 20261021T234844Z (UTC) by warehouse/connectors/eia_coal_trade_price.py; 0 requests of 18
 # eia_coal_trade_price_annual: Source: eia:coal/exports-imports-quantity-price U.S. Energy Information Administration, Quarterly Coal Report, exports and imports (API v2, route coal/exports-imports-quantity-price), https://www.eia.gov/coal/production/quarterly/
