@@ -1,5 +1,5 @@
 # Chain 920, q522: In which month do American homes use the most energy, and how much more than in May?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:50:04Z
 # Careful: Refused in part: EIA gives no monthly total of homes' energy of every kind in the tables held. Held instead, side by side and never added (different units): electricity sold to homes, the US, a month of 2025 (EIA-861M, MWh), and natural gas delivered to homes, the US, a month of 2025 (MMcf). Heating oil, propane and wood are not in them; a home's own solar output is not in the electricity sold.
 # eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

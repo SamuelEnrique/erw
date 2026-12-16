@@ -151,9 +151,27 @@ def main():
     spec = [["val", r_, r_] for _, _, r_ in want] + [["sum", "salt_wd_2025", "salt_wd_2025"], ["sum", "all_wd_2025", "all_wd_2025"]]
     spec += [["share", "salt_wg_share_pct_2026-07", "salt_wg_2026-07", "all_wg_2026-07"], ["share", "salt_wg_share_pct_2016-07", "salt_wg_2016-07", "all_wg_2016-07"],
              ["share", "salt_wd_share_pct_2026-01", "salt_wd_2026-01", "all_wd_2026-01"], ["share", "salt_wd_share_pct_2025", "salt_wd_2025", "all_wd_2025"]]
+    # added after round Y27 kept q523 (16 December 2026): every whole year's withdrawals 1994 to 2024 (2025 is above), and the
+    # working gas at each month end of 2025, for the finding's charts; route 2 was extended first
+    for y in range(1994, 2025):
+        for v, k in (("salt_withdrawals", "salt"), ("all_withdrawals", "all")):
+            s_ = st[(st.variable == v) & (st.m.str[:4] == str(y))]; assert len(s_) == 12, (v, y)
+            rows += [row(T, r.entity, v, r.ts_utc, r.value, f"{k}_wd_{y}", r.m) for r in s_.itertuples()]
+            spec.append(["sum", f"{k}_wd_{y}", f"{k}_wd_{y}"])
+        spec.append(["share", f"salt_wd_share_pct_{y}", f"salt_wd_{y}", f"all_wd_{y}"])
+    for k_ in range(1, 13):
+        m = f"2025-{k_:02d}"
+        for v, k in (("salt_working_gas", "salt"), ("all_working_gas", "all")):
+            s_ = st[(st.variable == v) & (st.m == m)]; assert len(s_) == 1, (v, m)
+            rows.append(row(T, s_.entity.iloc[0], v, s_.ts_utc.iloc[0], s_.value.iloc[0], f"{k}_wg_{m}", m)); spec.append(["val", f"{k}_wg_{m}", f"{k}_wg_{m}"])
+        spec.append(["share", f"salt_wg_share_pct_{m}", f"salt_wg_{m}", f"all_wg_{m}"])
     f = answer("q523", "How much of the gas stored for winter sits in salt caverns, which can be drawn fastest on the coldest days?", "", spec, rows, [T],
                "EIA, underground storage by type, the US, MMcf: working gas at the end of July 2026 (the newest month held) and July 2016, and the gas withdrawn in January "
                "2026 and over 2025. Salt against all fields; the table does not say how fast each can be drawn, so the question's premise is not tested here.")
+    sh25 = [f[f"salt_wg_share_pct_2025-{k_:02d}"] for k_ in range(1, 13)]
+    mx_ = max(f[f"salt_wg_2025-{k_:02d}"] for k_ in range(1, 13))
+    for k_, v_ in (("salt_wg_max_2025", mx_), ("salt_wd_over_max_2025", f["salt_wd_2025"] / mx_), ("salt_wg_share_min_2025", min(sh25)), ("salt_wg_share_max_2025", max(sh25)), ("salt_wg_share_mean_2025", sum(sh25) / 12)):
+        f[k_] = v_; A["q523"]["figures"][k_] = v_
     A["q523"]["sentence"] = (f"Salt caverns held {f['salt_wg_share_pct_2026-07']:.1f}% of America's working gas in storage at the end of July 2026 "
                              f"({f['salt_wg_share_pct_2016-07']:.1f}% in July 2016) but gave {f['salt_wd_share_pct_2025']:.0f}% of all the gas drawn from storage in 2025.")
 
@@ -327,14 +345,14 @@ def main():
     # ---------------- q531: a solar farm's cost
     T = "lbnl_solar_projects"
     lb = read(T)
-    lb = lb[(lb.technology == "PV") & lb.cod_year.astype(str).str[:4].isin(["2024", "2014"])]
+    lb = lb[(lb.technology == "PV") & lb.cod_year.astype(str).str[:4].isin([str(y_) for y_ in range(2010, 2025)])]   # 2010 to 2024: widened after round Y27 kept q531
     lb = lb.assign(y=lb.cod_year.astype(str).str[:4], lc=num(lb.lcoe_no_credits_2024_usd_mwh), pp=num(lb.ppa_2024_usd_mwh))
     rows = []
     for r in lb[lb.lc.notna()].itertuples():
         rows.append(row(T, r.entity_id, "lcoe_no_credits_2024_usd_mwh", f"{r.y}-01-01T00:00:00Z", r.lc, f"lcoe_{r.y}", r.name))
-    for r in lb[lb.pp.notna()].itertuples():
+    for r in lb[lb.pp.notna() & lb.y.isin(["2024", "2014"])].itertuples():
         rows.append(row(T, r.entity_id, "ppa_2024_usd_mwh", f"{r.y}-01-01T00:00:00Z", r.pp, f"ppa_{r.y}", r.name))
-    spec = [["count", f"lcoe_n_{y}", f"lcoe_{y}"] for y in ("2024", "2014")] + [["count", f"ppa_n_{y}", f"ppa_{y}"] for y in ("2024", "2014")]
+    spec = [["count", f"lcoe_n_{y}", f"lcoe_{y}"] for y in [str(y_) for y_ in range(2010, 2025)]] + [["count", f"ppa_n_{y}", f"ppa_{y}"] for y in ("2024", "2014")]
     f = answer("q531", "What does a large solar farm cost to build now, against ten years ago?", "", spec, rows, [T],
                "Refused as asked: the cost to build (dollars a watt) is not a column of the table held. Held instead: Berkeley Lab's estimate of each utility-scale PV "
                "project's levelized cost of energy without tax credits, and its power purchase price where one is known, both in 2024 dollars a MWh, by the year the "
@@ -343,6 +361,9 @@ def main():
         f[f"lcoe_median_{y}"] = float(statistics.median(lb[(lb.y == y) & lb.lc.notna()].lc)); f[f"ppa_median_{y}"] = float(statistics.median(lb[(lb.y == y) & lb.pp.notna()].pp))
         for k in ("lcoe_median", "ppa_median"):
             A["q531"]["figures"][f"{k}_{y}"] = f[f"{k}_{y}"]
+    for y in [str(y_) for y_ in range(2010, 2025)]:   # every year's median, for the finding's chart (after round Y27)
+        A["q531"]["figures"][f"lcoe_median_{y}"] = float(statistics.median(lb[(lb.y == y) & lb.lc.notna()].lc))
+    A["q531"]["figures"]["lcoe_low_year"] = float(min(range(2010, 2025), key=lambda y_: A["q531"]["figures"][f"lcoe_median_{y_}"]))
     A["q531"]["sentence"] = (f"Refused as asked: the cost to build is not held. Held: by Berkeley Lab's estimate, a utility-scale solar farm that began running in 2024 makes "
                              f"power for a median ${f['lcoe_median_2024']:.0f} a MWh before tax credits, against ${f['lcoe_median_2014']:.0f} for one that began in 2014 "
                              f"(both in 2024 dollars).")
