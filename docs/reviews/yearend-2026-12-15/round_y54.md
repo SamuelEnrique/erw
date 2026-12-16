@@ -1,4 +1,4 @@
-# Round Y54: nine readers on Part BD's candidates (chain 920, session 25001, 17 December 2026, about 00:05 UTC)
+# Round Y54: nine readers on Part BD's candidates (chain 920, session 25001, 16 December 2026, about 23:58 UTC)
 
 **No candidate survives R0, and none meets the trade rule. Nothing is kept.**
 - **Closest, T10 (Sabine Pass):** every investor stopped and two engineers, but one reader would pass it on (an engineer, to a gas desk). Four professionals said the story is the capacity being built, not the ranking. Three engineers doubted the count of operating terminals, and they were right (below).
