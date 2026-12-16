@@ -5,7 +5,7 @@
 **Two candidates met the rule for the trade, and both repeat findings kept earlier. Nothing new is kept.**
 - **T3 (q1016, Texas's large loads):** every investor and every engineer stopped in every draw, and all six passed it on. It is V2 again (q391, Part V, kept for the trade): 8.9 GW approved to switch on, 3.7 GW drawn at once, from the same report of 19 June 2026.
 - **T10 (q1015, generators retired):** every investor and every engineer stopped in every draw, and five passed it on. It is Q3 again (q281, Part Q, kept for the trade): 2025's 5.7 GW of retirements, half of 2024's.
-- **The writer's fault.** Part BA's questions were checked against the earlier questions by their words, and q1016 and q1015 were worded differently from q391 and q281. From Part BB every new question is also checked by its table against `runs/c920/all_q_from_csv.txt`: a question that reads a table an earlier question read is set beside that question before it is kept.
+- **The writer's fault.** Part BA's questions were checked against the earlier questions by subject and by table, and against the titles of the kept findings. q1016 was judged new because q391 asked what was requested, not what was switched on; q1015 because q922 asked 2026 by state. But the bodies of V2 and Q3 already held the figures (8.9 GW approved, 3.7 GW drawn; 2025's 5.7 GW). From Part BB each question is also checked against the numbers in the kept findings' bodies (`candidates.md`), not their titles alone.
 - What the round adds to V2 and Q3 is recorded under them in `candidates.md` (Part BA), from the readers' faults below.
 
 **Close, but not kept:**
