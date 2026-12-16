@@ -1,0 +1,58 @@
+# Chain 920, q555: Which state processes the most natural gas, and how has it changed?
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:47Z
+# Careful: EIA, natural gas processed at plants, MMcf, each state's own row (its onshore and offshore parts not added again), 2024 (the newest year with most states' rows) and 2014. Alaska's processing feeds the North Slope's oil fields, where most of it is put back underground.
+# eia_gas_plant_processing_annual: Retrieved: 20261024T055418Z (UTC) by warehouse/connectors/eia_gas_plant_processing.py; 0 requests of 10
+# eia_gas_plant_processing_annual: Source: eia:natural-gas/prod/pp U.S. Energy Information Administration, Natural Gas Annual, natural gas plant processing (API v2, route natural-gas/prod/pp), https://api.eia.gov/v2/natural-gas/prod/pp/
+# eia_gas_plant_processing_annual: File holds 5829 rows, one snapshot; the previous file held 5829 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SAK_2,gas_processed,2024-01-01T00:00:00Z,3123963.0,p2024,AK
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SAL_2,gas_processed,2024-01-01T00:00:00Z,25207.0,p2024,AL
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SAR_2,gas_processed,2024-01-01T00:00:00Z,1683.0,p2024,AR
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SCA_2,gas_processed,2024-01-01T00:00:00Z,64837.0,p2024,CA
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SCO_2,gas_processed,2024-01-01T00:00:00Z,1752370.0,p2024,CO
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SFL_2,gas_processed,2024-01-01T00:00:00Z,8357.0,p2024,FL
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SIL_2,gas_processed,2024-01-01T00:00:00Z,205.0,p2024,IL
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SKS_2,gas_processed,2024-01-01T00:00:00Z,127311.0,p2024,KS
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SKY_2,gas_processed,2024-01-01T00:00:00Z,70275.0,p2024,KY
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SLA_2,gas_processed,2024-01-01T00:00:00Z,317857.0,p2024,LA
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SMI_2,gas_processed,2024-01-01T00:00:00Z,6519.0,p2024,MI
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SMS_2,gas_processed,2024-01-01T00:00:00Z,405.0,p2024,MS
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SMT_2,gas_processed,2024-01-01T00:00:00Z,8922.0,p2024,MT
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SND_2,gas_processed,2024-01-01T00:00:00Z,1169903.0,p2024,ND
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SNM_2,gas_processed,2024-01-01T00:00:00Z,1799279.0,p2024,NM
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SOH_2,gas_processed,2024-01-01T00:00:00Z,643722.0,p2024,OH
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SOK_2,gas_processed,2024-01-01T00:00:00Z,2046209.0,p2024,OK
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SPA_2,gas_processed,2024-01-01T00:00:00Z,700256.0,p2024,PA
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_STN_2,gas_processed,2024-01-01T00:00:00Z,328.0,p2024,TN
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_STX_2,gas_processed,2024-01-01T00:00:00Z,11125620.0,p2024,TX
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SUT_2,gas_processed,2024-01-01T00:00:00Z,261913.0,p2024,UT
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SWV_2,gas_processed,2024-01-01T00:00:00Z,2418554.0,p2024,WV
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SWY_2,gas_processed,2024-01-01T00:00:00Z,871615.0,p2024,WY
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NGM_EPG0_YGP_SSD_MMCF,gas_processed,2024-01-01T00:00:00Z,0.0,p2024,SD
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NGM_EPG0_YGP_SVA_MMCF,gas_processed,2024-01-01T00:00:00Z,327.0,p2024,VA
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_STX_2,gas_processed,2024-01-01T00:00:00Z,11125620.0,tx2024,TX
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SAK_2,gas_processed,2014-01-01T00:00:00Z,2735783.0,p2014,AK
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SAL_2,gas_processed,2014-01-01T00:00:00Z,80590.0,p2014,AL
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SAR_2,gas_processed,2014-01-01T00:00:00Z,8058.0,p2014,AR
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SCA_2,gas_processed,2014-01-01T00:00:00Z,162794.0,p2014,CA
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SCO_2,gas_processed,2014-01-01T00:00:00Z,1495360.0,p2014,CO
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SFL_2,gas_processed,2014-01-01T00:00:00Z,2915.0,p2014,FL
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SIL_2,gas_processed,2014-01-01T00:00:00Z,294.0,p2014,IL
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SKS_2,gas_processed,2014-01-01T00:00:00Z,191034.0,p2014,KS
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SKY_2,gas_processed,2014-01-01T00:00:00Z,79985.0,p2014,KY
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SLA_2,gas_processed,2014-01-01T00:00:00Z,823742.0,p2014,LA
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SMI_2,gas_processed,2014-01-01T00:00:00Z,18654.0,p2014,MI
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SMS_2,gas_processed,2014-01-01T00:00:00Z,5633.0,p2014,MS
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SMT_2,gas_processed,2014-01-01T00:00:00Z,14751.0,p2014,MT
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SND_2,gas_processed,2014-01-01T00:00:00Z,337490.0,p2014,ND
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SNM_2,gas_processed,2014-01-01T00:00:00Z,802343.0,p2014,NM
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SOH_2,gas_processed,2014-01-01T00:00:00Z,344073.0,p2014,OH
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SOK_2,gas_processed,2014-01-01T00:00:00Z,1696107.0,p2014,OK
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SPA_2,gas_processed,2014-01-01T00:00:00Z,301514.0,p2014,PA
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_STN_2,gas_processed,2014-01-01T00:00:00Z,5000.0,p2014,TN
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_STX_2,gas_processed,2014-01-01T00:00:00Z,6834017.0,p2014,TX
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SUT_2,gas_processed,2014-01-01T00:00:00Z,419773.0,p2014,UT
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SWV_2,gas_processed,2014-01-01T00:00:00Z,867111.0,p2014,WV
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_SWY_2,gas_processed,2014-01-01T00:00:00Z,1526746.0,p2014,WY
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NGM_EPG0_YGP_SSD_MMCF,gas_processed,2014-01-01T00:00:00Z,71.0,p2014,SD
+eia_gas_plant_processing_annual,eia_gas_plant_processing:NA1180_STX_2,gas_processed,2014-01-01T00:00:00Z,6834017.0,tx2014,TX

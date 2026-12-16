@@ -1,0 +1,43 @@
+# Chain 920, q549: How much of Austria's electricity comes from its dams in winter, against summer?
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:47Z
+# Careful: Statistics Austria, monthly electricity statistics: hydro (its total row: run of river and storage) against Austria's net production, MWh, 2025: winter is January, February and December 2025; summer June to August. Share of production, not of use: Austria buys and sells across its borders.
+# statat_austria_electricity_monthly: Retrieved: 20261026T030737Z (UTC) by warehouse/connectors/statat_electricity_monthly.py; the files retrieved 2023 2026-10-26T03:04:45Z, 2024 2026-10-26T03:04:51Z, 2025 2026-10-26T03:04:56Z, 2026 2026-10-26T03:05:01Z
+# statat_austria_electricity_monthly: Source: statat:monthly_electricity_statistics STATISTIK AUSTRIA, Monthly electricity statistics (MEle2023 to MEle2026)
+# statat_austria_electricity_monthly: File holds 793 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-01-01T00:00:00Z,6375026.0,t_all,January
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-01-01T00:00:00Z,6375026.0,t_winter,January
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-02-01T00:00:00Z,5751916.0,t_all,February
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-02-01T00:00:00Z,5751916.0,t_winter,February
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-03-01T00:00:00Z,5761383.0,t_all,March
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-04-01T00:00:00Z,6135493.0,t_all,April
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-05-01T00:00:00Z,5981090.0,t_all,May
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-06-01T00:00:00Z,6273290.0,t_all,June
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-06-01T00:00:00Z,6273290.0,t_summer,June
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-07-01T00:00:00Z,6576128.0,t_all,July
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-07-01T00:00:00Z,6576128.0,t_summer,July
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-08-01T00:00:00Z,6408995.0,t_all,August
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-08-01T00:00:00Z,6408995.0,t_summer,August
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-09-01T00:00:00Z,5380976.0,t_all,September
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-10-01T00:00:00Z,5947434.0,t_all,October
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-11-01T00:00:00Z,5477140.0,t_all,November
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-12-01T00:00:00Z,5376178.0,t_all,December
+statat_austria_electricity_monthly,statat_mele:at,net_production,2025-12-01T00:00:00Z,5376178.0,t_winter,December
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-01-01T00:00:00Z,2908406.0,h_all,January
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-01-01T00:00:00Z,2908406.0,h_winter,January
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-02-01T00:00:00Z,2414198.0,h_all,February
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-02-01T00:00:00Z,2414198.0,h_winter,February
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-03-01T00:00:00Z,2363160.0,h_all,March
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-04-01T00:00:00Z,2973481.0,h_all,April
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-05-01T00:00:00Z,3660375.0,h_all,May
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-06-01T00:00:00Z,3700029.0,h_all,June
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-06-01T00:00:00Z,3700029.0,h_summer,June
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-07-01T00:00:00Z,3955837.0,h_all,July
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-07-01T00:00:00Z,3955837.0,h_summer,July
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-08-01T00:00:00Z,3971910.0,h_all,August
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-08-01T00:00:00Z,3971910.0,h_summer,August
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-09-01T00:00:00Z,3178284.0,h_all,September
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-10-01T00:00:00Z,2783830.0,h_all,October
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-11-01T00:00:00Z,2534645.0,h_all,November
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-12-01T00:00:00Z,2308620.0,h_all,December
+statat_austria_electricity_monthly,statat_mele:at:hydro,net_production,2025-12-01T00:00:00Z,2308620.0,h_winter,December

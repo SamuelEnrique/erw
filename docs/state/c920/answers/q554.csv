@@ -1,0 +1,55 @@
+# Chain 920, q554: How much oil does Canada's pipeline to the Pacific carry now, against before it was expanded?
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:47Z
+# Careful: Refused as asked: Trans Mountain is not in the CER table held, which has only the nine pipelines that cross the US border. Held: Keystone's crude at the border (its heavy and light export streams), the CER's monthly m3 a day, averaged over the twelve months of 2025 and of 2015; barrels at 6.2898 a cubic metre.
+# cer_pipeline_throughput: Retrieved: 20261024T010105Z (UTC) by warehouse/connectors/cer_throughput.py; the files retrieved keystone 2026-10-24T00:41:07Z; enbridge-mainline 2026-10-24T00:42:39Z; southern-lights 2026-10-24T00:46:03Z; cochin 2026-10-24T00:46:04Z; foothills 2026-10-24T00:46:05Z; alliance 2026-10-24T00:41:08Z; westcoast 2026-10-24T00:46:07Z; tcpl-mainline 2026-10-24T00:46:10Z; mnp 2026-10-24T00:46:14Z
+# cer_pipeline_throughput: Source: cer:throughput_capacity Canada Energy Regulator, Pipeline Throughput and Capacity Data (open.canada.ca), https://open.canada.ca/data/en/dataset/dc343c43-a592-4a27-8ee7-c77df56afb34
+# cer_pipeline_throughput: File holds 408073 rows, 2006-01-01T00:00:00Z to 2026-06-30T00:00:00Z. This run wrote 408073 rows: 408073 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-01-01T00:00:00Z,100020.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-02-01T00:00:00Z,94630.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-03-01T00:00:00Z,94470.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-04-01T00:00:00Z,70270.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-05-01T00:00:00Z,92110.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-06-01T00:00:00Z,93320.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-07-01T00:00:00Z,93220.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-08-01T00:00:00Z,93630.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-09-01T00:00:00Z,92240.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-10-01T00:00:00Z,93360.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-11-01T00:00:00Z,94220.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2025-12-01T00:00:00Z,98700.0,k2025,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-01-01T00:00:00Z,0.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-02-01T00:00:00Z,3360.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-03-01T00:00:00Z,650.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-04-01T00:00:00Z,590.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-05-01T00:00:00Z,0.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-06-01T00:00:00Z,0.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-07-01T00:00:00Z,0.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-08-01T00:00:00Z,0.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-09-01T00:00:00Z,1320.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-10-01T00:00:00Z,0.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-11-01T00:00:00Z,0.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2025-12-01T00:00:00Z,0.0,k2025,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-01-01T00:00:00Z,77930.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-02-01T00:00:00Z,79580.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-03-01T00:00:00Z,84000.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-04-01T00:00:00Z,84270.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-05-01T00:00:00Z,72040.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-06-01T00:00:00Z,72140.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-07-01T00:00:00Z,84660.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-08-01T00:00:00Z,79130.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-09-01T00:00:00Z,79990.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-10-01T00:00:00Z,70770.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-11-01T00:00:00Z,74440.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_heavy:export,throughput,2015-12-01T00:00:00Z,77970.0,k2015,domestic_heavy
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-01-01T00:00:00Z,10420.0,k2015,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-02-01T00:00:00Z,8060.0,k2015,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-03-01T00:00:00Z,8220.0,k2015,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-04-01T00:00:00Z,10300.0,k2015,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-05-01T00:00:00Z,11640.0,k2015,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-06-01T00:00:00Z,10850.0,k2015,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-07-01T00:00:00Z,9850.0,k2015,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-08-01T00:00:00Z,12110.0,k2015,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-09-01T00:00:00Z,10340.0,k2015,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-10-01T00:00:00Z,9480.0,k2015,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-11-01T00:00:00Z,12310.0,k2015,domestic_light
+cer_pipeline_throughput,cer_pipe:keystone_pipeline:international_boundary_at_or_near_haskett_manitoba:domestic_light:export,throughput,2015-12-01T00:00:00Z,7790.0,k2015,domestic_light

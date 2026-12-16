@@ -1,0 +1,10 @@
+# Chain 920, q546: How much of Germany's electricity came from coal last December, against ten years before?
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:46Z
+# Careful: Refused as asked: December is not held. Destatis's monthly report held here has one month, July 2026 (provisional), and covers plants for general supply only: wind and solar are not in that survey, nor industrial plants, so coal's share of these plants is not coal's share of Germany's electricity. Held: lignite and hard coal (each source's total row) against all general supply plants, net generation, MWh.
+# destatis_de_electricity_monthly: Retrieved: 20261026T044655Z (UTC) by warehouse/connectors/destatis_electricity_monthly.py; the page retrieved 2026-10-26T04:45:04Z
+# destatis_de_electricity_monthly: Source: destatis:monatsbericht_elektrizitaet_waerme Statistisches Bundesamt (Destatis), Elektrizitaets- und Waermeerzeugung nach Energietraegern (Monatsbericht), https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Energie/Erzeugung/Tabellen/elekrizitaet-waermeerzeugung-energietraeger-monatsbericht.html
+# destatis_de_electricity_monthly: File holds 123 rows, 2026-07-01T00:00:00Z to 2026-07-01T00:00:00Z. This run wrote 123 rows: 123 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+destatis_de_electricity_monthly,destatis:de:braunkohlen_insgesamt,net_generation,2026-07-01T00:00:00Z,4863884.0,lignite,braunkohlen_insgesamt
+destatis_de_electricity_monthly,destatis:de:steinkohlen_insgesamt,net_generation,2026-07-01T00:00:00Z,1705898.0,hard,steinkohlen_insgesamt
+destatis_de_electricity_monthly,destatis:de,net_generation,2026-07-01T00:00:00Z,11081937.0,total,de

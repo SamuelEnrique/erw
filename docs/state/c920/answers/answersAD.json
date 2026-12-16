@@ -1,0 +1,1571 @@
+{
+ "built": "2026-12-16T10:02:47Z",
+ "tables": {
+  "eia_gas_interstate_annual": [
+   "# Retrieved: 20261021T221643Z (UTC) by warehouse/connectors/eia_gas_interstate.py; 0 requests of 19",
+   "# Source: eia:natural-gas/move/ist U.S. Energy Information Administration, Natural Gas Annual, interstate movements (API v2, route natural-gas/move/ist), https://www.eia.gov/naturalgas/annual/",
+   "# File holds 29470 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_sector_energy_consumption_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:total-energy Monthly Energy Review, tables 1.1 to 1.3 (primary energy: eia_primary_energy_monthly) and 2.3 and 2.4 (commercial and industrial energy consumption: eia_sector_energy_consumption_monthly), https://www.eia.gov/totalenergy/data/monthly/",
+   "# File holds 9016 rows, 1973-01-01T00:00:00Z to 2026-08-01T00:00:00Z. This run wrote 9016 rows: 9016 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_power_plant_fuel_costs": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows",
+   "# Retrieved: 20261125T151902Z (UTC) by warehouse/connectors/eia_board.py",
+   "# Source: eia:electricity/electric-power-operational-data:cost EIA, Electric power operational data: receipts and cost of fossil fuels (Form EIA-923), https://www.eia.gov/electricity/data/browser/",
+   "# File holds 13306 rows, 2019-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 13306 rows: 13306 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "epa_needs_units": [
+   "# Retrieved: 20261024T020406Z (UTC) by warehouse/connectors/epa_needs.py; the workbook retrieved 2026-10-24T01:59:08Z",
+   "# Source: epa:needs_2025_reference_case U.S. Environmental Protection Agency, National Electric Energy Data System (NEEDS) for the 2025 Reference Case, https://www.epa.gov/power-sector-modeling/national-electric-energy-data-system-needs",
+   "# File holds 38030 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "egrid_power_plants": [
+   "# Retrieved: 20261021T183052Z (UTC) by warehouse/connectors/egrid.py",
+   "# Source: epa:egrid U.S. Environmental Protection Agency, Emissions & Generation Resource Integrated Database (eGRID2023), plant sheet PLNT23, https://www.epa.gov/egrid/download-data",
+   "# File holds 12612 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "destatis_de_electricity_monthly": [
+   "# Retrieved: 20261026T044655Z (UTC) by warehouse/connectors/destatis_electricity_monthly.py; the page retrieved 2026-10-26T04:45:04Z",
+   "# Source: destatis:monatsbericht_elektrizitaet_waerme Statistisches Bundesamt (Destatis), Elektrizitaets- und Waermeerzeugung nach Energietraegern (Monatsbericht), https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Energie/Erzeugung/Tabellen/elekrizitaet-waermeerzeugung-energietraeger-monatsbericht.html",
+   "# File holds 123 rows, 2026-07-01T00:00:00Z to 2026-07-01T00:00:00Z. This run wrote 123 rows: 123 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "energy_charts_italy_power": [
+   "# Retrieved: 20261024T050358Z (UTC) by warehouse/connectors/energy_charts_italy.py; the answers retrieved 2020 2026-10-24T04:58:12Z; 2021 2026-10-24T04:58:47Z; 2022 2026-10-24T04:59:21Z; 2023 2026-10-24T04:59:55Z; 2024 2026-10-24T05:00:30Z; 2025 2026-10-24T05:01:04Z; 2026 2026-10-24T05:01:39Z",
+   "# Source: energy_charts:public_power_it Energy-Charts.info (Fraunhofer ISE), API, public_power, country it, https://api.energy-charts.info/",
+   "# File holds 1329375 rows, 2019-12-31T23:00:00Z to 2026-10-22T21:45:00Z. This run wrote 1329375 rows: 1329375 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "statcan_petroleum_products_monthly": [
+   "# Retrieved: 20261024T093019Z (UTC) by warehouse/connectors/statcan_petroleum_products.py; the file retrieved 2026-10-24T09:05:20Z",
+   "# Source: statcan:25-10-0081-01 Statistics Canada, Table 25-10-0081-01, Petroleum products by supply and disposition, monthly, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008101",
+   "# File holds 112385 rows, one snapshot; the previous file held 112385 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "statat_austria_electricity_monthly": [
+   "# Retrieved: 20261026T030737Z (UTC) by warehouse/connectors/statat_electricity_monthly.py; the files retrieved 2023 2026-10-26T03:04:45Z, 2024 2026-10-26T03:04:51Z, 2025 2026-10-26T03:04:56Z, 2026 2026-10-26T03:05:01Z",
+   "# Source: statat:monthly_electricity_statistics STATISTIK AUSTRIA, Monthly electricity statistics (MEle2023 to MEle2026)",
+   "# File holds 793 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "dosm_malaysia_electricity_monthly": [
+   "# Retrieved: 20261024T073924Z (UTC) by warehouse/connectors/dosm_malaysia_electricity.py; the files retrieved supply 2026-10-24T06:31:10Z; consumption 2026-10-24T06:31:11Z",
+   "# Source: dosm:electricity_supply_consumption Department of Statistics Malaysia, Monthly Electricity Supply and Monthly Electricity Consumption (compiled from TNB, SESB, Sarawak Energy and the Energy Commission), https://data.gov.my/data-catalogue/electricity_supply",
+   "# File holds 1224 rows, 2018-01-01T00:00:00Z to 2026-06-01T00:00:00Z. This run wrote 1224 rows: 0 new, 1224 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia860_storage_generators": [
+   "# Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:energy_storage U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_4_Energy_Storage_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 1782 rows, one snapshot; the previous file held 1782 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_wind_generators": [
+   "# Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:wind U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_2_Wind_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 1745 rows, one snapshot; the previous file held 1745 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_interconnection_queue": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T153310Z (UTC) by warehouse/connectors/iso_queues.py via gridstatus 0.36.0 Ercot.get_interconnection_queue",
+   "# Source: ercot:interconnection_queue ERCOT Generation Interconnection Status (GIS) report, https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1305373207",
+   "# File holds 1747 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "cer_pipeline_throughput": [
+   "# Retrieved: 20261024T010105Z (UTC) by warehouse/connectors/cer_throughput.py; the files retrieved keystone 2026-10-24T00:41:07Z; enbridge-mainline 2026-10-24T00:42:39Z; southern-lights 2026-10-24T00:46:03Z; cochin 2026-10-24T00:46:04Z; foothills 2026-10-24T00:46:05Z; alliance 2026-10-24T00:41:08Z; westcoast 2026-10-24T00:46:07Z; tcpl-mainline 2026-10-24T00:46:10Z; mnp 2026-10-24T00:46:14Z",
+   "# Source: cer:throughput_capacity Canada Energy Regulator, Pipeline Throughput and Capacity Data (open.canada.ca), https://open.canada.ca/data/en/dataset/dc343c43-a592-4a27-8ee7-c77df56afb34",
+   "# File holds 408073 rows, 2006-01-01T00:00:00Z to 2026-06-30T00:00:00Z. This run wrote 408073 rows: 408073 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_gas_plant_processing_annual": [
+   "# Retrieved: 20261024T055418Z (UTC) by warehouse/connectors/eia_gas_plant_processing.py; 0 requests of 10",
+   "# Source: eia:natural-gas/prod/pp U.S. Energy Information Administration, Natural Gas Annual, natural gas plant processing (API v2, route natural-gas/prod/pp), https://api.eia.gov/v2/natural-gas/prod/pp/",
+   "# File holds 5829 rows, one snapshot; the previous file held 5829 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_coal_price_rank_annual": [
+   "# Retrieved: 20261021T234837Z (UTC) by warehouse/connectors/eia_coal_price_rank.py; 0 requests of 8",
+   "# Source: eia:coal/price-by-rank U.S. Energy Information Administration, Annual Coal Report, average sales price by rank (API v2, route coal/price-by-rank), https://www.eia.gov/coal/annual/",
+   "# File holds 2843 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_petroleum_trade_weekly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows",
+   "# Retrieved: 20261211T145221Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:petroleum/move/wkly Weekly Petroleum Status Report: imports and exports, https://www.eia.gov/petroleum/supply/weekly/",
+   "# File holds 12642 rows, 1990-01-05T00:00:00Z to 2026-12-04T00:00:00Z. This run wrote 12642 rows: 12642 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "epa_rfs_rins_monthly": [
+   "# Retrieved: 20261023T184631Z (UTC) by warehouse/connectors/epa_rfs_rins.py",
+   "# Source: epa:rfs_emts U.S. Environmental Protection Agency, Public Data for the Renewable Fuel Standard (EMTS), https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard",
+   "# File holds 1632 rows, one snapshot; the previous file held 1632 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "onrr_production_annual": [
+   "# Retrieved: 20261023T121608Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:37Z, last modified 2026-10-21T17:11:22Z",
+   "# Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/",
+   "# File holds 15068 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "rrc_lease_production_monthly": [
+   "# Retrieved: 20261001T044613Z (UTC) by warehouse/connectors/rrc_production.py; dump downloaded 2026-10-01T04:38:43Z",
+   "# Source: rrc:pdq_dump RRC Production Data Query dump (PDQ_DSV.zip), https://mft.rrc.texas.gov/link/1f5ddb8d-329a-4459-b7f8-177b4f5ee60d",
+   "# File holds 212252 rows, 2024-08-01T00:00:00Z to 2026-07-01T00:00:00Z. This run wrote 212252 rows: 212252 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q541",
+   "question": "Which state sends the most natural gas to the other states, against ten years ago?",
+   "status": "answered",
+   "sentence": "Pennsylvania sent the other states 5.46 trillion cubic feet of natural gas more than it took from them in 2024, the most of any state, against 2.85 trillion in 2014; Texas sent 3.03 trillion on balance in 2024.",
+   "figures": {
+    "top_sender_2024": "PA",
+    "top_net_recv_2024": -5459482.0,
+    "top_net_sent_mmcf_2024": 5459482.0,
+    "pa_net_recv_2024": -5459482.0,
+    "pa_net_sent_mmcf_2024": 5459482.0,
+    "tx_net_recv_2024": -3027897.0,
+    "tx_net_sent_mmcf_2024": 3027897.0,
+    "top_sender_2014": "PA",
+    "top_net_recv_2014": -2851908.0,
+    "top_net_sent_mmcf_2014": 2851908.0,
+    "pa_net_recv_2014": -2851908.0,
+    "pa_net_sent_mmcf_2014": 2851908.0,
+    "tx_net_recv_2014": -2669863.0,
+    "tx_net_sent_mmcf_2014": 2669863.0
+   },
+   "spec": [
+    [
+     "argmin",
+     "top_sender_2024",
+     "net_2024"
+    ],
+    [
+     "min",
+     "top_net_recv_2024",
+     "net_2024"
+    ],
+    [
+     "scale",
+     "top_net_sent_mmcf_2024",
+     "top_net_recv_2024",
+     -1
+    ],
+    [
+     "val",
+     "pa_net_recv_2024",
+     "pa_2024"
+    ],
+    [
+     "scale",
+     "pa_net_sent_mmcf_2024",
+     "pa_net_recv_2024",
+     -1
+    ],
+    [
+     "val",
+     "tx_net_recv_2024",
+     "tx_2024"
+    ],
+    [
+     "scale",
+     "tx_net_sent_mmcf_2024",
+     "tx_net_recv_2024",
+     -1
+    ],
+    [
+     "argmin",
+     "top_sender_2014",
+     "net_2014"
+    ],
+    [
+     "min",
+     "top_net_recv_2014",
+     "net_2014"
+    ],
+    [
+     "scale",
+     "top_net_sent_mmcf_2014",
+     "top_net_recv_2014",
+     -1
+    ],
+    [
+     "val",
+     "pa_net_recv_2014",
+     "pa_2014"
+    ],
+    [
+     "scale",
+     "pa_net_sent_mmcf_2014",
+     "pa_net_recv_2014",
+     -1
+    ],
+    [
+     "val",
+     "tx_net_recv_2014",
+     "tx_2014"
+    ],
+    [
+     "scale",
+     "tx_net_sent_mmcf_2014",
+     "tx_net_recv_2014",
+     -1
+    ]
+   ],
+   "tables": [
+    "eia_gas_interstate_annual"
+   ],
+   "careful": "EIA, natural gas interstate movements by state, MMcf: each state's net interstate receipts (EIA's MIN series, the state against all others), 2024 (the newest year held) and 2014. The net sent is minus the net receipts. Gross deliveries are not used: they count gas that only passes through a state on its way elsewhere. International flows are not in these series.",
+   "note": ""
+  },
+  {
+   "id": "q542",
+   "question": "How much energy did America's cars, trucks and planes use in 2025, against before the pandemic?",
+   "status": "answered",
+   "sentence": "Refused as asked: transport's energy is not held. Held: America's industry used as much energy in 2025 as in 2019 (0.04% less), and its shops and offices 3.3% more.",
+   "figures": {
+    "industrial_tbtu_2025": 31694.949,
+    "industrial_tbtu_2019": 31707.83,
+    "industrial_change_pct": -0.04062403513580559,
+    "commercial_tbtu_2025": 17174.295,
+    "commercial_tbtu_2019": 16622.142,
+    "commercial_change_pct": 3.321792101162413
+   },
+   "spec": [
+    [
+     "sum",
+     "industrial_tbtu_2025",
+     "industrial_2025"
+    ],
+    [
+     "sum",
+     "industrial_tbtu_2019",
+     "industrial_2019"
+    ],
+    [
+     "pct",
+     "industrial_change_pct",
+     "industrial_tbtu_2025",
+     "industrial_tbtu_2019"
+    ],
+    [
+     "sum",
+     "commercial_tbtu_2025",
+     "commercial_2025"
+    ],
+    [
+     "sum",
+     "commercial_tbtu_2019",
+     "commercial_2019"
+    ],
+    [
+     "pct",
+     "commercial_change_pct",
+     "commercial_tbtu_2025",
+     "commercial_tbtu_2019"
+    ]
+   ],
+   "tables": [
+    "eia_sector_energy_consumption_monthly"
+   ],
+   "careful": "Refused as asked: transport's energy is not in the table read (EIA's Monthly Energy Review rows held here are the industrial and commercial sectors only). Held: those two sectors' total energy consumption (TEICBUS, TECCBUS), TBtu, the twelve months of 2025 against 2019.",
+   "note": ""
+  },
+  {
+   "id": "q543",
+   "question": "What did power plants pay for natural gas last December, against the December before?",
+   "status": "answered",
+   "sentence": "Power plants paid $5.08 a million Btu for natural gas in December 2025, 30% more than the $3.89 of December 2024; coal cost them $2.36.",
+   "figures": {
+    "ng_usd_mmbtu_2025-12": 5.0808,
+    "ng_usd_mmbtu_2024-12": 3.894,
+    "ow_usd_mmbtu_2025-12": 2.3637,
+    "ow_usd_mmbtu_2024-12": 2.3925,
+    "ng_change_pct": 30.477657935285052,
+    "ng_newest_month": 202609.0
+   },
+   "spec": [
+    [
+     "val",
+     "ng_usd_mmbtu_2025-12",
+     "ng_2025-12"
+    ],
+    [
+     "val",
+     "ng_usd_mmbtu_2024-12",
+     "ng_2024-12"
+    ],
+    [
+     "val",
+     "ow_usd_mmbtu_2025-12",
+     "ow_2025-12"
+    ],
+    [
+     "val",
+     "ow_usd_mmbtu_2024-12",
+     "ow_2024-12"
+    ],
+    [
+     "pct",
+     "ng_change_pct",
+     "ng_usd_mmbtu_2025-12",
+     "ng_usd_mmbtu_2024-12"
+    ]
+   ],
+   "tables": [
+    "eia_power_plant_fuel_costs"
+   ],
+   "careful": "EIA-923, the average cost of natural gas (and coal) delivered to the electric power sector, the US, dollars a million Btu, December 2025 and December 2024; the newest month held is 2026-09. Delivered cost, before inflation.",
+   "note": ""
+  },
+  {
+   "id": "q544",
+   "question": "How much of America's coal power is set to close by 2030?",
+   "status": "answered",
+   "sentence": "On EPA's list for its 2025 model, 18.1 GW of coal power is set to close by 2030: 11% of the 159 GW it lists.",
+   "figures": {
+    "coal_mw_retired_by_2028_sheet": 5025.5,
+    "coal_mw_active": 154003.8,
+    "coal_mw_active_retiring_by_2030": 13046.0,
+    "_r28": 5025.5,
+    "_ar": 13046.0,
+    "_act": 154003.8,
+    "coal_mw_closing_by_2030": 18071.5,
+    "share_closing_pct": 11.363629218012028
+   },
+   "spec": [
+    [
+     "sum",
+     "coal_mw_retired_by_2028_sheet",
+     "r28"
+    ],
+    [
+     "sum",
+     "coal_mw_active",
+     "active"
+    ],
+    [
+     "sum",
+     "coal_mw_active_retiring_by_2030",
+     "active_ret"
+    ],
+    [
+     "sum",
+     "_r28",
+     "r28"
+    ],
+    [
+     "sum",
+     "_ar",
+     "active_ret"
+    ],
+    [
+     "sum",
+     "_act",
+     "active"
+    ]
+   ],
+   "tables": [
+    "epa_needs_units"
+   ],
+   "careful": "EPA, NEEDS for the 2025 reference case (the plant list behind EPA's power sector model), coal steam units, MW: those on the sheet of units retired by 2028, and the active units whose retirement year is 2030 or before. A planned retirement can be put off; EPA's list is as of its file (December 2025). The share is of the coal on those two sheets.",
+   "note": ""
+  },
+  {
+   "id": "q545",
+   "question": "How many power plants still run mainly on oil, and where are they?",
+   "status": "answered",
+   "sentence": "In 2023, 878 American power plants ran mainly on oil, with 35.6 GW: 2.7% of the country's capacity, but 0.6% of its power. Alaska has the most (91), New York the most capacity (5.3 GW).",
+   "figures": {
+    "oil_plants": 878,
+    "oil_mw": 35585.0,
+    "oil_gen_mwh": 23216289.593,
+    "all_mw": 1303568.8,
+    "all_gen": 4190970937.357,
+    "oil_share_of_mw_pct": 2.7298137236791797,
+    "oil_share_of_gen_pct": 0.5539596895329738,
+    "top_state_by_count": "AK",
+    "top_state_count": 91.0,
+    "top_state_by_mw": "NY",
+    "top_state_mw": 5291.4
+   },
+   "spec": [
+    [
+     "count",
+     "oil_plants",
+     "oil_mw"
+    ],
+    [
+     "sum",
+     "oil_mw",
+     "oil_mw"
+    ],
+    [
+     "sum",
+     "oil_gen_mwh",
+     "oil_gen"
+    ],
+    [
+     "sum",
+     "all_mw",
+     "all_mw"
+    ],
+    [
+     "sum",
+     "all_gen",
+     "all_gen"
+    ],
+    [
+     "share",
+     "oil_share_of_mw_pct",
+     "oil_mw",
+     "all_mw"
+    ],
+    [
+     "share",
+     "oil_share_of_gen_pct",
+     "oil_gen_mwh",
+     "all_gen"
+    ]
+   ],
+   "tables": [
+    "egrid_power_plants"
+   ],
+   "careful": "EPA eGRID2023 (data year 2023, the newest eGRID held): plants whose primary fuel category is oil, their nameplate MW and net generation, against every plant. Puerto Rico is among eGRID's areas and is counted with the states. A plant's primary fuel is the one it burned most that year; plants that keep oil as a second fuel are not counted.",
+   "note": ""
+  },
+  {
+   "id": "q546",
+   "question": "How much of Germany's electricity came from coal last December, against ten years before?",
+   "status": "answered",
+   "sentence": "Refused as asked: December is not held, nor wind and solar. Held: in July 2026 coal made 59% of the power of Germany's general supply plants (lignite 4.9 TWh, hard coal 1.7 TWh), which leave out wind and sun.",
+   "figures": {
+    "lignite_mwh": 4863884.0,
+    "hard_coal_mwh": 1705898.0,
+    "total_mwh": 11081937.0,
+    "_coal": 4863884.0,
+    "_h": 1705898.0,
+    "coal_share_pct": 59.28369742582005
+   },
+   "spec": [
+    [
+     "val",
+     "lignite_mwh",
+     "lignite"
+    ],
+    [
+     "val",
+     "hard_coal_mwh",
+     "hard"
+    ],
+    [
+     "val",
+     "total_mwh",
+     "total"
+    ],
+    [
+     "sum",
+     "_coal",
+     "lignite"
+    ],
+    [
+     "sum",
+     "_h",
+     "hard"
+    ]
+   ],
+   "tables": [
+    "destatis_de_electricity_monthly"
+   ],
+   "careful": "Refused as asked: December is not held. Destatis's monthly report held here has one month, July 2026 (provisional), and covers plants for general supply only: wind and solar are not in that survey, nor industrial plants, so coal's share of these plants is not coal's share of Germany's electricity. Held: lignite and hard coal (each source's total row) against all general supply plants, net generation, MWh.",
+   "note": ""
+  },
+  {
+   "id": "q547",
+   "question": "How much of Italy's electricity comes from the sun, against five years ago?",
+   "status": "answered",
+   "sentence": "From June to August 2026 the sun made 18% of the electricity Italy used, against 9% in the same months of 2021.",
+   "figures": {
+    "_solar_mw_2026": 55296561.0,
+    "solar_mwh_jja_2026": 13824140.25,
+    "_load_mw_2026": 314049332.0,
+    "load_mwh_jja_2026": 78512333.0,
+    "solar_share_pct_jja_2026": 17.60760344492629,
+    "_solar_mw_2021": 7185128.0,
+    "solar_mwh_jja_2021": 7185128.0,
+    "_load_mw_2021": 76512019.0,
+    "load_mwh_jja_2021": 76512019.0,
+    "solar_share_pct_jja_2021": 9.390848776321011
+   },
+   "spec": [
+    [
+     "sum",
+     "_solar_mw_2026",
+     "solar_2026"
+    ],
+    [
+     "scale",
+     "solar_mwh_jja_2026",
+     "_solar_mw_2026",
+     0.25
+    ],
+    [
+     "sum",
+     "_load_mw_2026",
+     "load_2026"
+    ],
+    [
+     "scale",
+     "load_mwh_jja_2026",
+     "_load_mw_2026",
+     0.25
+    ],
+    [
+     "share",
+     "solar_share_pct_jja_2026",
+     "solar_mwh_jja_2026",
+     "load_mwh_jja_2026"
+    ],
+    [
+     "sum",
+     "_solar_mw_2021",
+     "solar_2021"
+    ],
+    [
+     "scale",
+     "solar_mwh_jja_2021",
+     "_solar_mw_2021",
+     1.0
+    ],
+    [
+     "sum",
+     "_load_mw_2021",
+     "load_2021"
+    ],
+    [
+     "scale",
+     "load_mwh_jja_2021",
+     "_load_mw_2021",
+     1.0
+    ],
+    [
+     "share",
+     "solar_share_pct_jja_2021",
+     "solar_mwh_jja_2021",
+     "load_mwh_jja_2021"
+    ]
+   ],
+   "tables": [
+    "energy_charts_italy_power"
+   ],
+   "careful": "Energy-Charts (Fraunhofer ISE), Italy's public net solar production and its load, MW in each interval (an hour to 2025, a quarter hour in 2026), times the interval's hours, summed over June to August of 2026 and of 2021. The share is of load (what was used), not of production; solar on rooftops that is used where it is made may not be in the public figures. A null interval has no row (one of 8,832 in 2026's solar).",
+   "note": ""
+  },
+  {
+   "id": "q548",
+   "question": "Do Canadians buy more or less gasoline than before the pandemic?",
+   "status": "answered",
+   "sentence": "Canada was supplied 43.2 million cubic metres of motor gasoline in 2025, as much as in 2019 (within 0.02%), after 42.0 million in 2024.",
+   "figures": {
+    "gasoline_m3_2025": 43186046.0,
+    "gasoline_m3_2024": 42036586.0,
+    "gasoline_m3_2019": 43178384.0,
+    "change_25_19_pct": 0.017744990178414355
+   },
+   "spec": [
+    [
+     "sum",
+     "gasoline_m3_2025",
+     "g2025"
+    ],
+    [
+     "sum",
+     "gasoline_m3_2024",
+     "g2024"
+    ],
+    [
+     "sum",
+     "gasoline_m3_2019",
+     "g2019"
+    ],
+    [
+     "pct",
+     "change_25_19_pct",
+     "gasoline_m3_2025",
+     "gasoline_m3_2019"
+    ]
+   ],
+   "tables": [
+    "statcan_petroleum_products_monthly"
+   ],
+   "careful": "Statistics Canada 25-10-0081-01, finished motor gasoline, products supplied (the disposition item for what is sold for use), Canada, cubic metres, the twelve months of 2025, 2024 and 2019. 2019 is the first year the table holds. The table does not split cars from trucks.",
+   "note": ""
+  },
+  {
+   "id": "q549",
+   "question": "How much of Austria's electricity comes from its dams in winter, against summer?",
+   "status": "answered",
+   "sentence": "Austria's dams made 44% of its electricity in the winter months of 2025 (January, February, December) against 60% from June to August, when they made 1.5 times as much; August was their best month and March their least.",
+   "figures": {
+    "_h_winter": 7631224.0,
+    "_t_winter": 17503120.0,
+    "_h_summer": 11627776.0,
+    "_t_summer": 19258413.0,
+    "_h_all": 36752775.0,
+    "_t_all": 71445049.0,
+    "hydro_share_pct_winter": 43.59922116742615,
+    "hydro_share_pct_summer": 60.377643786120906,
+    "hydro_share_pct_year": 51.442018046624895,
+    "hydro_gwh_summer_over_winter": 1.523710482093043,
+    "best_month": 8.0,
+    "worst_month": 3.0
+   },
+   "spec": [
+    [
+     "sum",
+     "_h_winter",
+     "h_winter"
+    ],
+    [
+     "sum",
+     "_t_winter",
+     "t_winter"
+    ],
+    [
+     "sum",
+     "_h_summer",
+     "h_summer"
+    ],
+    [
+     "sum",
+     "_t_summer",
+     "t_summer"
+    ],
+    [
+     "sum",
+     "_h_all",
+     "h_all"
+    ],
+    [
+     "sum",
+     "_t_all",
+     "t_all"
+    ],
+    [
+     "share",
+     "hydro_share_pct_winter",
+     "_h_winter",
+     "_t_winter"
+    ],
+    [
+     "share",
+     "hydro_share_pct_summer",
+     "_h_summer",
+     "_t_summer"
+    ],
+    [
+     "share",
+     "hydro_share_pct_year",
+     "_h_all",
+     "_t_all"
+    ],
+    [
+     "ratio",
+     "hydro_gwh_summer_over_winter",
+     "_h_summer",
+     "_h_winter"
+    ]
+   ],
+   "tables": [
+    "statat_austria_electricity_monthly"
+   ],
+   "careful": "Statistics Austria, monthly electricity statistics: hydro (its total row: run of river and storage) against Austria's net production, MWh, 2025: winter is January, February and December 2025; summer June to August. Share of production, not of use: Austria buys and sells across its borders.",
+   "note": ""
+  },
+  {
+   "id": "q550",
+   "question": "How fast is Malaysia's electricity use growing, with the data centres built there?",
+   "status": "answered",
+   "sentence": "Refused in part: data centres are not a sector of the table. Held: Malaysia used 15% more electricity in 2025 than in 2022 and 20% more than in 2019; its businesses and industry 15% more than in 2022.",
+   "figures": {
+    "consumption_local_2025": 179379487.24955404,
+    "consumption_local_2022": 156039429.7221224,
+    "consumption_local_2019": 149754414.37407115,
+    "consumption_local_change_25_19_pct": 19.782437131691143,
+    "consumption_local_change_25_22_pct": 14.95779468625078,
+    "consumption_local_commercial_2025": 134970462.50068304,
+    "consumption_local_commercial_2022": 117794463.63180387,
+    "consumption_local_commercial_2019": 116368755.71587114,
+    "consumption_local_commercial_change_25_19_pct": 15.985138511088227,
+    "consumption_local_commercial_change_25_22_pct": 14.581329494879359,
+    "consumption_local_domestic_2025": 44409024.748871,
+    "consumption_local_domestic_2022": 38244966.090318546,
+    "consumption_local_domestic_2019": 33385658.658200003,
+    "consumption_local_domestic_change_25_19_pct": 33.01826752476995,
+    "consumption_local_domestic_change_25_22_pct": 16.117307161406647
+   },
+   "spec": [
+    [
+     "sum",
+     "consumption_local_2025",
+     "consumption_local_2025"
+    ],
+    [
+     "sum",
+     "consumption_local_2022",
+     "consumption_local_2022"
+    ],
+    [
+     "sum",
+     "consumption_local_2019",
+     "consumption_local_2019"
+    ],
+    [
+     "pct",
+     "consumption_local_change_25_19_pct",
+     "consumption_local_2025",
+     "consumption_local_2019"
+    ],
+    [
+     "pct",
+     "consumption_local_change_25_22_pct",
+     "consumption_local_2025",
+     "consumption_local_2022"
+    ],
+    [
+     "sum",
+     "consumption_local_commercial_2025",
+     "consumption_local_commercial_2025"
+    ],
+    [
+     "sum",
+     "consumption_local_commercial_2022",
+     "consumption_local_commercial_2022"
+    ],
+    [
+     "sum",
+     "consumption_local_commercial_2019",
+     "consumption_local_commercial_2019"
+    ],
+    [
+     "pct",
+     "consumption_local_commercial_change_25_19_pct",
+     "consumption_local_commercial_2025",
+     "consumption_local_commercial_2019"
+    ],
+    [
+     "pct",
+     "consumption_local_commercial_change_25_22_pct",
+     "consumption_local_commercial_2025",
+     "consumption_local_commercial_2022"
+    ],
+    [
+     "sum",
+     "consumption_local_domestic_2025",
+     "consumption_local_domestic_2025"
+    ],
+    [
+     "sum",
+     "consumption_local_domestic_2022",
+     "consumption_local_domestic_2022"
+    ],
+    [
+     "sum",
+     "consumption_local_domestic_2019",
+     "consumption_local_domestic_2019"
+    ],
+    [
+     "pct",
+     "consumption_local_domestic_change_25_19_pct",
+     "consumption_local_domestic_2025",
+     "consumption_local_domestic_2019"
+    ],
+    [
+     "pct",
+     "consumption_local_domestic_change_25_22_pct",
+     "consumption_local_domestic_2025",
+     "consumption_local_domestic_2022"
+    ]
+   ],
+   "tables": [
+    "dosm_malaysia_electricity_monthly"
+   ],
+   "careful": "Refused in part: data centres are not a sector of DOSM's file. Held: Malaysia's own consumption and its commercial (with industry and mining) and domestic parts, MWh, 2025 against 2022 and 2019. DOSM's newest six months are provisional; 2025's months are not among them.",
+   "note": ""
+  },
+  {
+   "id": "q551",
+   "question": "How many hours can America's big batteries run at full power?",
+   "status": "answered",
+   "sentence": "America's working grid batteries can run 2.9 hours at full power, taken together (121 GWh over 41.6 GW); those switched on in 2025, 3.0 hours, against 2.5 for those of 2020.",
+   "figures": {
+    "mwh_all": 121044.9,
+    "mw_all": 41634.3,
+    "hours_all": 2.907336018619263,
+    "n_all": 1003,
+    "mwh_2025": 46789.2,
+    "mw_2025": 15549.1,
+    "hours_2025": 3.0091259301181417,
+    "n_2025": 201,
+    "mwh_2020": 1442.0,
+    "mw_2020": 570.8,
+    "hours_2020": 2.5262789067974776,
+    "n_2020": 65
+   },
+   "spec": [
+    [
+     "sum",
+     "mwh_all",
+     "e_all"
+    ],
+    [
+     "sum",
+     "mw_all",
+     "p_all"
+    ],
+    [
+     "ratio",
+     "hours_all",
+     "mwh_all",
+     "mw_all"
+    ],
+    [
+     "count",
+     "n_all",
+     "e_all"
+    ],
+    [
+     "sum",
+     "mwh_2025",
+     "e_2025"
+    ],
+    [
+     "sum",
+     "mw_2025",
+     "p_2025"
+    ],
+    [
+     "ratio",
+     "hours_2025",
+     "mwh_2025",
+     "mw_2025"
+    ],
+    [
+     "count",
+     "n_2025",
+     "e_2025"
+    ],
+    [
+     "sum",
+     "mwh_2020",
+     "e_2020"
+    ],
+    [
+     "sum",
+     "mw_2020",
+     "p_2020"
+    ],
+    [
+     "ratio",
+     "hours_2020",
+     "mwh_2020",
+     "mw_2020"
+    ],
+    [
+     "count",
+     "n_2020",
+     "e_2020"
+    ]
+   ],
+   "tables": [
+    "eia860_storage_generators"
+   ],
+   "careful": "EIA-860 data year 2025, energy storage, sheet Operable, technology Batteries: the nameplate energy (MWh) over the maximum discharge rate (MW), summed over the batteries that give both; all of them, and those that began in 2025 and in 2020. Hours at full power from full, by the nameplate; a battery is seldom run from full to empty.",
+   "note": ""
+  },
+  {
+   "id": "q552",
+   "question": "How many of America's wind turbines are more than twenty years old?",
+   "status": "answered",
+   "sentence": "7,988 of America's 75,944 working wind turbines (11%) began turning in 2005 or before; they hold 7.2 GW, 4.5% of the wind capacity.",
+   "figures": {
+    "all_gen": 1573,
+    "all_mw": 159732.2,
+    "all_turbines": 75944.0,
+    "old_gen": 185,
+    "old_mw": 7241.2,
+    "old_turbines": 7988.0,
+    "old_share_of_mw_pct": 4.533337673931743,
+    "old_share_of_turbines_pct": 10.51827662488149
+   },
+   "spec": [
+    [
+     "count",
+     "all_gen",
+     "all_mw"
+    ],
+    [
+     "sum",
+     "all_mw",
+     "all_mw"
+    ],
+    [
+     "sum",
+     "all_turbines",
+     "all_tu"
+    ],
+    [
+     "count",
+     "old_gen",
+     "old_mw"
+    ],
+    [
+     "sum",
+     "old_mw",
+     "old_mw"
+    ],
+    [
+     "sum",
+     "old_turbines",
+     "old_tu"
+    ],
+    [
+     "share",
+     "old_share_of_mw_pct",
+     "old_mw",
+     "all_mw"
+    ],
+    [
+     "share",
+     "old_share_of_turbines_pct",
+     "old_turbines",
+     "all_turbines"
+    ]
+   ],
+   "tables": [
+    "eia860_wind_generators"
+   ],
+   "careful": "EIA-860 data year 2025, wind, sheet Operable: generators that began operating in 2005 or before (more than twenty years old in 2026), their nameplate MW and turbines, against all operable. A generator id may cover many turbines; a repowered farm may keep its first year.",
+   "note": ""
+  },
+  {
+   "id": "q553",
+   "question": "What is waiting to connect to Texas's grid: batteries, solar, wind or gas?",
+   "status": "answered",
+   "sentence": "Of the 430 GW waiting in ERCOT's queue, batteries are 152 GW (35%), solar 141 GW, gas 88 GW and wind 44 GW.",
+   "figures": {
+    "battery_mw": 152388.89,
+    "solar_mw": 140923.05,
+    "wind_mw": 44442.39,
+    "gas_mw": 88178.17,
+    "other_mw": 4300.15,
+    "all_mw": 430232.65,
+    "battery_share_pct": 35.42011281570564,
+    "solar_share_pct": 32.75508030364501,
+    "wind_share_pct": 10.329850605248113,
+    "gas_share_pct": 20.4954621644824,
+    "battery_positions": 815,
+    "solar_positions": 555,
+    "wind_positions": 121,
+    "gas_positions": 139
+   },
+   "spec": [
+    [
+     "sum",
+     "battery_mw",
+     "battery"
+    ],
+    [
+     "sum",
+     "solar_mw",
+     "solar"
+    ],
+    [
+     "sum",
+     "wind_mw",
+     "wind"
+    ],
+    [
+     "sum",
+     "gas_mw",
+     "gas"
+    ],
+    [
+     "sum",
+     "other_mw",
+     "other"
+    ],
+    [
+     "sum",
+     "all_mw",
+     "all"
+    ],
+    [
+     "share",
+     "battery_share_pct",
+     "battery_mw",
+     "all_mw"
+    ],
+    [
+     "share",
+     "solar_share_pct",
+     "solar_mw",
+     "all_mw"
+    ],
+    [
+     "share",
+     "wind_share_pct",
+     "wind_mw",
+     "all_mw"
+    ],
+    [
+     "share",
+     "gas_share_pct",
+     "gas_mw",
+     "all_mw"
+    ],
+    [
+     "count",
+     "battery_positions",
+     "battery"
+    ],
+    [
+     "count",
+     "solar_positions",
+     "solar"
+    ],
+    [
+     "count",
+     "wind_positions",
+     "wind"
+    ],
+    [
+     "count",
+     "gas_positions",
+     "gas"
+    ]
+   ],
+   "tables": [
+    "ercot_interconnection_queue"
+   ],
+   "careful": "ERCOT's interconnection queue as the ERW last read it (rebuilt as of 14 December 2026), active positions, MW by fuel and technology: gas is every gas technology. A position in the queue is a request, not a plant: most requests are withdrawn before they are built (round Y26's control).",
+   "note": ""
+  },
+  {
+   "id": "q554",
+   "question": "How much oil does Canada's pipeline to the Pacific carry now, against before it was expanded?",
+   "status": "answered",
+   "sentence": "Refused as asked: Canada's pipeline to the Pacific is not held. Held: Keystone carried 585 thousand barrels a day of Canadian crude into the US in 2025, 5% more than in 2015.",
+   "figures": {
+    "_k2025": 1116110.0,
+    "keystone_m3d_2025": 93009.16666666666,
+    "keystone_bpd_2025": 585009.0565,
+    "_k2015": 1058290.0,
+    "keystone_m3d_2015": 88190.83333333333,
+    "keystone_bpd_2015": 554702.7035,
+    "keystone_change_pct": 5.46353079023707
+   },
+   "spec": [
+    [
+     "sum",
+     "_k2025",
+     "k2025"
+    ],
+    [
+     "scale",
+     "keystone_m3d_2025",
+     "_k2025",
+     0.08333333333333333
+    ],
+    [
+     "scale",
+     "keystone_bpd_2025",
+     "keystone_m3d_2025",
+     6.2898
+    ],
+    [
+     "sum",
+     "_k2015",
+     "k2015"
+    ],
+    [
+     "scale",
+     "keystone_m3d_2015",
+     "_k2015",
+     0.08333333333333333
+    ],
+    [
+     "scale",
+     "keystone_bpd_2015",
+     "keystone_m3d_2015",
+     6.2898
+    ],
+    [
+     "pct",
+     "keystone_change_pct",
+     "keystone_m3d_2025",
+     "keystone_m3d_2015"
+    ]
+   ],
+   "tables": [
+    "cer_pipeline_throughput"
+   ],
+   "careful": "Refused as asked: Trans Mountain is not in the CER table held, which has only the nine pipelines that cross the US border. Held: Keystone's crude at the border (its heavy and light export streams), the CER's monthly m3 a day, averaged over the twelve months of 2025 and of 2015; barrels at 6.2898 a cubic metre.",
+   "note": ""
+  },
+  {
+   "id": "q555",
+   "question": "Which state processes the most natural gas, and how has it changed?",
+   "status": "answered",
+   "sentence": "Texas processed 11.1 trillion cubic feet of natural gas in 2024, the most of any state: 42% of the states' total, against 36% in 2014.",
+   "figures": {
+    "top_state_2024": "TX",
+    "top_mmcf_2024": 11125620.0,
+    "states_sum_mmcf_2024": 26545637.0,
+    "_tx2024": 11125620.0,
+    "tx_share_pct_2024": 41.91129412339964,
+    "top_state_2014": "TX",
+    "top_mmcf_2014": 6834017.0,
+    "states_sum_mmcf_2014": 18753838.0,
+    "_tx2014": 6834017.0,
+    "tx_share_pct_2014": 36.44063151233364,
+    "newest_year": 2024.0
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_state_2024",
+     "p2024"
+    ],
+    [
+     "max",
+     "top_mmcf_2024",
+     "p2024"
+    ],
+    [
+     "sum",
+     "states_sum_mmcf_2024",
+     "p2024"
+    ],
+    [
+     "val",
+     "_tx2024",
+     "tx2024"
+    ],
+    [
+     "share",
+     "tx_share_pct_2024",
+     "_tx2024",
+     "states_sum_mmcf_2024"
+    ],
+    [
+     "argmax",
+     "top_state_2014",
+     "p2014"
+    ],
+    [
+     "max",
+     "top_mmcf_2014",
+     "p2014"
+    ],
+    [
+     "sum",
+     "states_sum_mmcf_2014",
+     "p2014"
+    ],
+    [
+     "val",
+     "_tx2014",
+     "tx2014"
+    ],
+    [
+     "share",
+     "tx_share_pct_2014",
+     "_tx2014",
+     "states_sum_mmcf_2014"
+    ]
+   ],
+   "tables": [
+    "eia_gas_plant_processing_annual"
+   ],
+   "careful": "EIA, natural gas processed at plants, MMcf, each state's own row (its onshore and offshore parts not added again), 2024 (the newest year with most states' rows) and 2014. Alaska's processing feeds the North Slope's oil fields, where most of it is put back underground.",
+   "note": ""
+  },
+  {
+   "id": "q556",
+   "question": "What is the cheapest coal America mines, and where does it come from?",
+   "status": "answered",
+   "sentence": "Wyoming's coal sold for $15.23 a short ton in 2024, the cheapest of any state, against $180.91 for Alabama's and $52.47 for the country's average.",
+   "figures": {
+    "cheapest_state": "WY",
+    "cheapest_usd_ton": 15.23,
+    "dearest_state": "AL",
+    "dearest_usd_ton": 180.91,
+    "us_usd_ton": 52.47,
+    "states": 15
+   },
+   "spec": [
+    [
+     "argmin",
+     "cheapest_state",
+     "st"
+    ],
+    [
+     "min",
+     "cheapest_usd_ton",
+     "st"
+    ],
+    [
+     "argmax",
+     "dearest_state",
+     "st"
+    ],
+    [
+     "max",
+     "dearest_usd_ton",
+     "st"
+    ],
+    [
+     "val",
+     "us_usd_ton",
+     "us"
+    ],
+    [
+     "count",
+     "states",
+     "st"
+    ]
+   ],
+   "tables": [
+    "eia_coal_price_rank_annual"
+   ],
+   "careful": "EIA, the average sales price of coal by state, all ranks, dollars a short ton, 2024 (the newest year held). A ton, not a unit of heat: Wyoming's subbituminous coal gives less heat a ton than Appalachia's bituminous, and much of the dearest coal is sold to make steel. EIA withholds some states' prices.",
+   "note": ""
+  },
+  {
+   "id": "q557",
+   "question": "How much crude oil does America ship abroad each week, against ten years ago?",
+   "status": "answered",
+   "sentence": "America exported 4.2 million barrels of crude oil a day in the weeks of 2026 to 4 December, 8.8 times the 477 thousand of the same weeks of 2016.",
+   "figures": {
+    "avg_kbd_2026": 4185.408163265306,
+    "weeks_2026": 49,
+    "avg_kbd_2016": 476.61224489795916,
+    "weeks_2016": 49,
+    "ratio_26_16": 8.781579172732723,
+    "max_week_kbd": 6438.0,
+    "_max_week": "2026-04-24",
+    "max_week": 20260424.0,
+    "newest_week": 20261204.0,
+    "newest_kbd": 3538.0
+   },
+   "spec": [
+    [
+     "mean",
+     "avg_kbd_2026",
+     "w2026"
+    ],
+    [
+     "count",
+     "weeks_2026",
+     "w2026"
+    ],
+    [
+     "mean",
+     "avg_kbd_2016",
+     "w2016"
+    ],
+    [
+     "count",
+     "weeks_2016",
+     "w2016"
+    ],
+    [
+     "ratio",
+     "ratio_26_16",
+     "avg_kbd_2026",
+     "avg_kbd_2016"
+    ],
+    [
+     "max",
+     "max_week_kbd",
+     "allw"
+    ],
+    [
+     "argmax",
+     "_max_week",
+     "allw"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_trade_weekly"
+   ],
+   "careful": "EIA, weekly US crude oil exports (WCREXUS2), thousand barrels a day: the mean of the weeks ending 1 January to 12-04 of 2026 (the newest week held ends 2026-12-04) and of the same span of 2016. The weekly figures are EIA's estimates; its monthly figures differ.",
+   "note": ""
+  },
+  {
+   "id": "q558",
+   "question": "How many renewable fuel credits were made last year, and for which fuels?",
+   "status": "answered",
+   "sentence": "23.4 billion renewable fuel credits were made in 2025, 28% more than in 2020; ethanol's kind (D6) earned 63%, against 71% in 2020, and biomass-based diesel 31%.",
+   "figures": {
+    "rins_2025": 23371569525.0,
+    "rins_d3_2025": 1290976604.0,
+    "share_d3_2025": 5.523705212091442,
+    "rins_d4_2025": 7134715314.0,
+    "share_d4_2025": 30.52732640128498,
+    "rins_d5_2025": 279164572.0,
+    "share_d5_2025": 1.1944622362712287,
+    "rins_d6_2025": 14666476245.0,
+    "share_d6_2025": 62.753492996316005,
+    "rins_d7_2025": 236790.0,
+    "share_d7_2025": 0.0010131540363462175,
+    "rins_2020": 18318285501.0,
+    "rins_d3_2020": 505872211.0,
+    "share_d3_2020": 2.761569640195772,
+    "rins_d4_2020": 4490241528.0,
+    "share_d4_2020": 24.51234602580507,
+    "rins_d5_2020": 335236581.0,
+    "share_d5_2020": 1.830065269927687,
+    "rins_d6_2020": 12986879289.0,
+    "share_d6_2020": 70.8957139481806,
+    "rins_d7_2020": 55892.0,
+    "share_d7_2020": 0.0003051158908782639,
+    "change_pct": 27.586009748151042
+   },
+   "spec": [
+    [
+     "sum",
+     "rins_2025",
+     "r2025"
+    ],
+    [
+     "sum",
+     "rins_d3_2025",
+     "d3_2025"
+    ],
+    [
+     "share",
+     "share_d3_2025",
+     "rins_d3_2025",
+     "rins_2025"
+    ],
+    [
+     "sum",
+     "rins_d4_2025",
+     "d4_2025"
+    ],
+    [
+     "share",
+     "share_d4_2025",
+     "rins_d4_2025",
+     "rins_2025"
+    ],
+    [
+     "sum",
+     "rins_d5_2025",
+     "d5_2025"
+    ],
+    [
+     "share",
+     "share_d5_2025",
+     "rins_d5_2025",
+     "rins_2025"
+    ],
+    [
+     "sum",
+     "rins_d6_2025",
+     "d6_2025"
+    ],
+    [
+     "share",
+     "share_d6_2025",
+     "rins_d6_2025",
+     "rins_2025"
+    ],
+    [
+     "sum",
+     "rins_d7_2025",
+     "d7_2025"
+    ],
+    [
+     "share",
+     "share_d7_2025",
+     "rins_d7_2025",
+     "rins_2025"
+    ],
+    [
+     "sum",
+     "rins_2020",
+     "r2020"
+    ],
+    [
+     "sum",
+     "rins_d3_2020",
+     "d3_2020"
+    ],
+    [
+     "share",
+     "share_d3_2020",
+     "rins_d3_2020",
+     "rins_2020"
+    ],
+    [
+     "sum",
+     "rins_d4_2020",
+     "d4_2020"
+    ],
+    [
+     "share",
+     "share_d4_2020",
+     "rins_d4_2020",
+     "rins_2020"
+    ],
+    [
+     "sum",
+     "rins_d5_2020",
+     "d5_2020"
+    ],
+    [
+     "share",
+     "share_d5_2020",
+     "rins_d5_2020",
+     "rins_2020"
+    ],
+    [
+     "sum",
+     "rins_d6_2020",
+     "d6_2020"
+    ],
+    [
+     "share",
+     "share_d6_2020",
+     "rins_d6_2020",
+     "rins_2020"
+    ],
+    [
+     "sum",
+     "rins_d7_2020",
+     "d7_2020"
+    ],
+    [
+     "share",
+     "share_d7_2020",
+     "rins_d7_2020",
+     "rins_2020"
+    ],
+    [
+     "pct",
+     "change_pct",
+     "rins_2025",
+     "rins_2020"
+    ]
+   ],
+   "tables": [
+    "epa_rfs_rins_monthly"
+   ],
+   "careful": "EPA, Renewable Fuel Standard, RINs generated by month and D code, 2025 and 2020. D6 is renewable fuel (mostly corn ethanol), D4 biomass-based diesel, D5 advanced biofuel, D3 cellulosic biofuel (mostly biogas), D7 cellulosic diesel. A gallon of biodiesel earns more than one RIN, so RINs are not gallons. EPA corrects its figures when reports are corrected.",
+   "note": ""
+  },
+  {
+   "id": "q559",
+   "question": "How much oil comes from federal land and waters, against ten years ago?",
+   "status": "answered",
+   "sentence": "1,334 million barrels of oil came from federal land and waters in 2025, 78% more than in 2015; on land the rise was 238% (184 to 621 million), offshore 565 to 714 million.",
+   "figures": {
+    "onshore_bbl_2025": 620549906.0,
+    "offshore_bbl_2025": 713673419.0,
+    "federal_bbl_2025": 1334223325.0,
+    "onshore_bbl_2015": 183791557.0,
+    "offshore_bbl_2015": 565026980.0,
+    "federal_bbl_2015": 748818537.0,
+    "change_pct": 78.17712290421038,
+    "onshore_change_pct": 237.63787419244724
+   },
+   "spec": [
+    [
+     "sum",
+     "onshore_bbl_2025",
+     "onshore_2025"
+    ],
+    [
+     "sum",
+     "offshore_bbl_2025",
+     "offshore_2025"
+    ],
+    [
+     "sum",
+     "federal_bbl_2025",
+     "fed_2025"
+    ],
+    [
+     "sum",
+     "onshore_bbl_2015",
+     "onshore_2015"
+    ],
+    [
+     "sum",
+     "offshore_bbl_2015",
+     "offshore_2015"
+    ],
+    [
+     "sum",
+     "federal_bbl_2015",
+     "fed_2015"
+    ],
+    [
+     "pct",
+     "change_pct",
+     "federal_bbl_2025",
+     "federal_bbl_2015"
+    ],
+    [
+     "pct",
+     "onshore_change_pct",
+     "onshore_bbl_2025",
+     "onshore_bbl_2015"
+    ]
+   ],
+   "tables": [
+    "onrr_production_annual"
+   ],
+   "careful": "ONRR, production on federal lands and waters reported to ONRR, oil, barrels, calendar 2025 and 2015, land class Federal (onshore and offshore). Native American lands and mixed exploratory units are other classes and not counted. The country's own production is not in this table, so no share of it is given here.",
+   "note": ""
+  },
+  {
+   "id": "q560",
+   "question": "Which Texas county produced the most oil this year?",
+   "status": "answered",
+   "sentence": "Refused as asked: only Martin County is held, so no county can be ranked. Held: Martin County produced 696 thousand barrels of oil a day from January to July 2026, 1% less than in the same months of 2025.",
+   "figures": {
+    "martin_bbl_jj_2026": 147584482.0,
+    "martin_bbl_jj_2025": 148560931.0,
+    "martin_change_pct": -0.6572717291331465,
+    "martin_bpd_jj_2026": 696153.216981132
+   },
+   "spec": [
+    [
+     "sum",
+     "martin_bbl_jj_2026",
+     "m2026"
+    ],
+    [
+     "sum",
+     "martin_bbl_jj_2025",
+     "m2025"
+    ],
+    [
+     "pct",
+     "martin_change_pct",
+     "martin_bbl_jj_2026",
+     "martin_bbl_jj_2025"
+    ],
+    [
+     "scale",
+     "martin_bpd_jj_2026",
+     "martin_bbl_jj_2026",
+     0.0047169811320754715
+    ]
+   ],
+   "tables": [
+    "rrc_lease_production_monthly"
+   ],
+   "careful": "Refused as asked: the Railroad Commission's lease table held covers one county, Martin (the ERW's pilot), so no county can be ranked from rows. Held: Martin County's oil (oil leases' oil and gas leases' condensate), barrels, January to July 2026 against January to July 2025; a day is over the 212 days of January to July 2026. Recent months may still be revised by late reports.",
+   "note": ""
+  }
+ ]
+}
