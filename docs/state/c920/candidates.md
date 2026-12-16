@@ -2405,3 +2405,65 @@ Scored for round Y38 (nine sent): q743 Elliott's swing in net imports, q744 the 
 - **q743 (Elliott) met half the rule for the trade:** every engineer and two investors stopped, but one reader passed it on. The engineers named a fault that holds: the storm's days were a Friday, a Saturday and Christmas Day, set against weekdays.
 - **q758 (the storage queue):** every investor stopped, no engineer; two readers called the comparison unfair to California, rightly (its storage paired with solar or wind is 46 GW more).
 - **Dead:** all nine. No stills, films or review items are made for Part AN.
+
+## Part AO: the 20 answers (q761 to q780)
+
+Questions in `questions_ao.md`, written before any table was opened; answers in `answers/q761` to `q780` (CSV, Python, Stata), `answersAO.json`; route 2 `count_csv_ao.py`, 305 figures, 0 differ (`count_check_ao.txt`), with the charts' figures of q763 and q777 added to route 2 before route 1. Refused as asked: q769 and q770 (the ERW's forecasts' target days run to 16 December 2026 only) and q772 (the alert model covers June to October). Answered in part: q765, q766, q767, q768, q773, q776, q778.
+
+Scored for round Y39 (nine sent): q763 the wires between grids in Uri and Elliott, q767 yesterday's mix, q768 EIA's hourly count against its annual count, q771 Christmas week 2024 against 2019, q774 the states split among the most utilities, q776 ERCOT's price points by planned voltage, q777 the reactor below full power on the most days, q779 jobs per MW, q765 power from Canada.
+
+**Round Y39 kept three, all for the trade** (`docs/reviews/yearend-2026-12-15/round_y39.md`). The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T1 (q763): every professional stopped in every draw; three pass-ons.
+- T4 (q768): the investors stopped in two draws, every engineer in every draw; five pass-ons.
+- T10 (q777): every professional stopped in every draw; three pass-ons.
+- No outsider stopped for any of them. T7 (q774) passed R4 in three draws, with no pass-on, and R4 alone keeps nothing.
+
+**Y27 (kept, for the trade). In Elliott, MISO sent TVA more than in the same days of any other year held (q763).**
+- **Finding:** "From 19 to 29 December 2022, in Winter Storm Elliott, the Midwest's grid MISO sent the Tennessee Valley Authority 0.92 million MWh net, more than in the same days of any other year since 2018: 0.22 to 0.58 million, a mean of 0.43."
+- **The one number:** 0.92 million MWh against 0.43 million.
+- **Why now:** Elliott's fourth anniversary, 23 and 24 December; the post is set for Monday 21 December.
+- **Source line:** "Source: EIA's Hourly Electric Grid Monitor (Form EIA-930) via ERW (interchange_event_pairs). Net interchange between the two balancing authorities summed over the event's window, the same calendar hours each year, 2018 to 2025."
+- **Be careful about:**
+  - **Uri is not the finding.** Over Uri's window PJM sent MISO 2.92 million MWh, but 2.57 million in 2023 and 2.42 million in 2024 over the same days; the readers' "1.69 million either way" was a mean that mixes 2019, when the flow ran the other way (0.67 million from MISO to PJM), with 2026's 0.51 million. The post drops Uri.
+  - MISO sent TVA power in every year held; Elliott's 0.92 million is 60% above the next year (2023, 0.58 million).
+  - The window is the ERW's event window, 267 hours from 19 December, and holds Christmas in every year; the storm's worst days were 23 and 24 December (round Y38's fault on weekdays does not arise: each year is set against the same calendar hours).
+  - Net flow over the window, not the peak hour's MW (two engineers asked for the peak); EIA-930 holds the hours, and no hourly figure is given here.
+  - The pair carried the most in Elliott of the ERW's pairs of balancing authorities; four other pairs follow (AZPS-SRP 0.81 million, BPAT-PSEI 0.73, MISO-PJM 0.59, BPAT-PGE 0.54), and of them only MISO-PJM carried less than its usual.
+- **Readers:** round Y39, T1: every professional stopped in every draw; three pass-ons, all investors (their transmission teams).
+- **Charts:**
+  - `ties_run`: MISO to TVA over the same 267 hours each year 2018 to 2025, MWh, 2022 marked.
+  - `ties_bars`: the five pairs that carried the most in Elliott, the storm against the mean of the other years.
+  - **The map's measures, proposed:** (1) net imports of each grid over Elliott's window; (2) the change against its other years; (3) the number of neighbours that sent it power. None drawn: balancing authorities cross state lines, and a map of state tiles would misdraw them.
+
+**Y28 (kept, for the trade). EIA's hourly count of ERCOT's generation in 2025 came to 10.5% less than its annual count (q768).**
+- **Finding:** "Summed over 2025, EIA's hourly grid data (Form EIA-930) counts 10.5% less electricity generated in ERCOT than EIA's annual plant survey (Form EIA-923) counts for the same grid. California's grid: 8.7% less. The lower 48: 4.8% less. SPP is the one above, 3.1%. The two forms count different things."
+- **The one number:** 10.5%.
+- **Why now:** the turn of the year, when a year of hourly data is summed and set beside annual figures.
+- **Source line:** "Source: EIA's Hourly Electric Grid Monitor (Form EIA-930) and Form EIA-923 via ERW (eia_annual_crosscheck_ba). EIA-930's hourly net generation summed over 2025, less EIA-923's net generation of plants coded to the balancing authority, as a percent of EIA-923's."
+- **Be careful about:**
+  - **Not an error** (four readers). The table's own likely reason for ERCOT: EIA-930 counts what the balancing authority meters, EIA-923 each plant's own net generation, industrial generation used on site among it; or plants coded to ERCOT are scheduled into a neighbour. For SPP: plants EIA-923 codes elsewhere metered by SPP (dynamic schedules, pseudo-ties). The post gives this as likely, as the table does.
+  - One year for every grid, 2025 (three readers said the mixed years looked picked). ERCOT in 2023 and 2024: 7.5% and 7.6% less.
+  - EIA-930 lacks 48 of 2025's 8,760 hours for ERCOT, about 0.5%, part of the gap.
+  - The other ISOs in 2025: MISO 6.7% less, ISO New England 4.9%, New York 3.1%, PJM 0.5%.
+- **Readers:** round Y39, T4: the investors stopped in two draws, every engineer in every draw; five pass-ons (to analysts who sum EIA-930).
+- **Charts:**
+  - `crosscheck_bars`: the gap of each ISO and of the lower 48 in 2025, percent, from the most below to the one above.
+  - `crosscheck_years`: the gap of each ISO in 2023, 2024 and 2025, side by side.
+  - No map: the grids cross state lines.
+
+**Y29 (kept, for the trade). Waterford 3 has reported no day at full power since 16 March 2024 (q777).**
+- **Finding:** "The Waterford 3 reactor has reported no day at full power since 16 March 2024. On the days it ran in 2025 and 2026 its median was 94% of its licensed power, and it reported below full power on all 365 days of 2025: the next reactor, Clinton, 198; the median US reactor, 47."
+- **The one number:** 365 of 365 days.
+- **Why now:** the year's end, when a fleet's year is counted; Waterford 3 has reported zero since 17 October 2026 (to 15 December, the last day held).
+- **Source line:** "Source: U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, via ERW (nrc_reactor_status). Each reactor's power on the morning of each report, percent of licensed power; days below 100% in 2025."
+- **Be careful about:**
+  - **The level, not the count** (every professional): a day below 100% counts 99% and a refuelling outage alike. Waterford 3 ran at a median 100% on its running days in 2020 to 2023 and 94% in each of 2024, 2025 and 2026; in 2025 it was the one reactor of those reporting whose running median was below 100%.
+  - The morning's report, once a day; not energy over the day.
+  - No reason is in the table. Readers named Hurricane Ida: the table shows 12 days at zero in 2021; Waterford 3's long stretches at zero are of 2020, 2022 to 2024, 2025 and October to December 2026.
+  - Ranked by days at zero since 2020 it is fourth (415; Callaway 576), and by the mean shortfall fifth; the finding is about the running level.
+  - The median of 47 is over the 95 reactors reporting on 15 December 2026, one of which (Palisades) reported no day in 2025.
+- **Readers:** round Y39, T10: every professional stopped in every draw; three pass-ons (to people in nuclear operations).
+- **Charts:**
+  - `reactor_run`: Waterford 3's days at full power each year 2020 to 2026 (282, 330, 273, 276, 36, 0, 0; 2026 to 15 December).
+  - `reactor_bars`: days below full power in 2025, the five reactors with the most and the median reactor.
+  - No map: one plant.
