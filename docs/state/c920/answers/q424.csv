@@ -1,0 +1,42 @@
+# Chain 920, q424: In New Zealand, where Christmas falls in summer, does December use less power than June?
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:53Z
+# Careful: The Electricity Authority's EMI, New Zealand's grid demand a month (MWh), December against June, 2015 to 2025, and per day (December 31 days, June 30). Grid demand: power taken from the national grid, not power made and used behind a meter.
+# emi_nz_generation_demand_monthly: Retrieved: 20261024T035846Z (UTC) by warehouse/connectors/emi_nz.py; the four files retrieved from 2026-10-24T03:54:31Z to 2026-10-24T03:55:42Z
+# emi_nz_generation_demand_monthly: Source: emi:generation_demand_trends Electricity Authority (New Zealand), Electricity Market Information, reports Generation trends (W_GG_C) and Demand trends (W_GD_C), https://www.emi.ea.govt.nz/Wholesale/Reports
+# emi_nz_generation_demand_monthly: File holds 846 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+emi_nz_generation_demand_monthly,emi:nz,demand,2015-06-01T00:00:00Z,3597753.0,jun2015,2015-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2015-12-01T00:00:00Z,3349053.0,dec2015,2015-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2016-06-01T00:00:00Z,3519591.0,jun2016,2016-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2016-12-01T00:00:00Z,3266511.0,dec2016,2016-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2017-06-01T00:00:00Z,3600271.0,jun2017,2017-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2017-12-01T00:00:00Z,3342395.0,dec2017,2017-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2018-06-01T00:00:00Z,3715167.0,jun2018,2018-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2018-12-01T00:00:00Z,3190955.0,dec2018,2018-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2019-06-01T00:00:00Z,3644598.0,jun2019,2019-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2019-12-01T00:00:00Z,3348963.0,dec2019,2019-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2020-06-01T00:00:00Z,3601587.0,jun2020,2020-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2020-12-01T00:00:00Z,3319776.0,dec2020,2020-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2021-06-01T00:00:00Z,3620248.0,jun2021,2021-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2021-12-01T00:00:00Z,3250744.0,dec2021,2021-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2022-06-01T00:00:00Z,3626541.0,jun2022,2022-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2022-12-01T00:00:00Z,3235090.0,dec2022,2022-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2023-06-01T00:00:00Z,3637720.0,jun2023,2023-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2023-12-01T00:00:00Z,3335208.0,dec2023,2023-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2024-06-01T00:00:00Z,3581222.0,jun2024,2024-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2024-12-01T00:00:00Z,3288483.0,dec2024,2024-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-01-01T00:00:00Z,3198049.0,m2025,2025-01
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-02-01T00:00:00Z,3056423.0,m2025,2025-02
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-03-01T00:00:00Z,3293132.0,m2025,2025-03
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-04-01T00:00:00Z,3210488.0,m2025,2025-04
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-05-01T00:00:00Z,3557865.0,m2025,2025-05
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-06-01T00:00:00Z,3620116.0,jun2025,2025-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-06-01T00:00:00Z,3620116.0,m2025,2025-06
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-07-01T00:00:00Z,3895761.0,m2025,2025-07
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-08-01T00:00:00Z,3962031.0,m2025,2025-08
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-09-01T00:00:00Z,3593796.0,m2025,2025-09
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-10-01T00:00:00Z,3526786.0,m2025,2025-10
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-11-01T00:00:00Z,3374932.0,m2025,2025-11
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-12-01T00:00:00Z,3349643.0,dec2025,2025-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2025-12-01T00:00:00Z,3349643.0,m2025,2025-12
+emi_nz_generation_demand_monthly,emi:nz,demand,2026-06-01T00:00:00Z,3618824.0,jun2026,2026-06

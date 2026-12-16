@@ -1,0 +1,115 @@
+# Chain 920, q431: How long does a new power plant wait from asking to connect to the grid to switching on, and is the wait getting longer?
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:53Z
+# Careful: The ERW's summary of Berkeley Lab's Queued Up data: the median months from an interconnection request to commercial operation, US, by the year the project began operating (1999 to 2025), and the five-year rolling median. Only projects that finished are counted: those still waiting, or withdrawn, are not.
+# interconnection_durations_summary: Retrieved: 20261022T094656Z (UTC), computed from the tables held; no request was made.
+# interconnection_durations_summary: Source: lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics
+# interconnection_durations_summary: File holds 1365 rows, one snapshot; the previous file held 1365 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+interconnection_durations_summary,lbnl_durations:us,median_months,1999-01-01T00:00:00Z,26.9,median_months1999,projects that began operating in 1999
+interconnection_durations_summary,lbnl_durations:us,median_months,1999-01-01T00:00:00Z,26.9,medall,1999
+interconnection_durations_summary,lbnl_durations:us,median_months,2000-01-01T00:00:00Z,8.25,median_months2000,projects that began operating in 2000
+interconnection_durations_summary,lbnl_durations:us,median_months,2000-01-01T00:00:00Z,8.25,medall,2000
+interconnection_durations_summary,lbnl_durations:us,median_months,2001-01-01T00:00:00Z,15.0,median_months2001,projects that began operating in 2001
+interconnection_durations_summary,lbnl_durations:us,median_months,2001-01-01T00:00:00Z,15.0,medall,2001
+interconnection_durations_summary,lbnl_durations:us,median_months,2002-01-01T00:00:00Z,27.1,median_months2002,projects that began operating in 2002
+interconnection_durations_summary,lbnl_durations:us,median_months,2002-01-01T00:00:00Z,27.1,medall,2002
+interconnection_durations_summary,lbnl_durations:us,median_months,2003-01-01T00:00:00Z,24.0,median_months2003,projects that began operating in 2003
+interconnection_durations_summary,lbnl_durations:us,median_months,2003-01-01T00:00:00Z,24.0,medall,2003
+interconnection_durations_summary,lbnl_durations:us,median_months,2004-01-01T00:00:00Z,28.3,median_months2004,projects that began operating in 2004
+interconnection_durations_summary,lbnl_durations:us,median_months,2004-01-01T00:00:00Z,28.3,medall,2004
+interconnection_durations_summary,lbnl_durations:us,median_months,2005-01-01T00:00:00Z,17.65,median_months2005,projects that began operating in 2005
+interconnection_durations_summary,lbnl_durations:us,median_months,2005-01-01T00:00:00Z,17.65,medall,2005
+interconnection_durations_summary,lbnl_durations:us,median_months,2006-01-01T00:00:00Z,22.5,median_months2006,projects that began operating in 2006
+interconnection_durations_summary,lbnl_durations:us,median_months,2006-01-01T00:00:00Z,22.5,medall,2006
+interconnection_durations_summary,lbnl_durations:us,median_months,2007-01-01T00:00:00Z,24.85,median_months2007,projects that began operating in 2007
+interconnection_durations_summary,lbnl_durations:us,median_months,2007-01-01T00:00:00Z,24.85,medall,2007
+interconnection_durations_summary,lbnl_durations:us,median_months,2008-01-01T00:00:00Z,21.5,median_months2008,projects that began operating in 2008
+interconnection_durations_summary,lbnl_durations:us,median_months,2008-01-01T00:00:00Z,21.5,medall,2008
+interconnection_durations_summary,lbnl_durations:us,median_months,2009-01-01T00:00:00Z,30.75,median_months2009,projects that began operating in 2009
+interconnection_durations_summary,lbnl_durations:us,median_months,2009-01-01T00:00:00Z,30.75,medall,2009
+interconnection_durations_summary,lbnl_durations:us,median_months,2010-01-01T00:00:00Z,33.4,median_months2010,projects that began operating in 2010
+interconnection_durations_summary,lbnl_durations:us,median_months,2010-01-01T00:00:00Z,33.4,medall,2010
+interconnection_durations_summary,lbnl_durations:us,median_months,2011-01-01T00:00:00Z,34.5,median_months2011,projects that began operating in 2011
+interconnection_durations_summary,lbnl_durations:us,median_months,2011-01-01T00:00:00Z,34.5,medall,2011
+interconnection_durations_summary,lbnl_durations:us,median_months,2012-01-01T00:00:00Z,31.25,median_months2012,projects that began operating in 2012
+interconnection_durations_summary,lbnl_durations:us,median_months,2012-01-01T00:00:00Z,31.25,medall,2012
+interconnection_durations_summary,lbnl_durations:us,median_months,2013-01-01T00:00:00Z,32.8,median_months2013,projects that began operating in 2013
+interconnection_durations_summary,lbnl_durations:us,median_months,2013-01-01T00:00:00Z,32.8,medall,2013
+interconnection_durations_summary,lbnl_durations:us,median_months,2014-01-01T00:00:00Z,47.1,median_months2014,projects that began operating in 2014
+interconnection_durations_summary,lbnl_durations:us,median_months,2014-01-01T00:00:00Z,47.1,medall,2014
+interconnection_durations_summary,lbnl_durations:us,median_months,2015-01-01T00:00:00Z,37.85,median_months2015,projects that began operating in 2015
+interconnection_durations_summary,lbnl_durations:us,median_months,2015-01-01T00:00:00Z,37.85,medall,2015
+interconnection_durations_summary,lbnl_durations:us,median_months,2016-01-01T00:00:00Z,42.0,median_months2016,projects that began operating in 2016
+interconnection_durations_summary,lbnl_durations:us,median_months,2016-01-01T00:00:00Z,42.0,medall,2016
+interconnection_durations_summary,lbnl_durations:us,median_months,2017-01-01T00:00:00Z,39.45,median_months2017,projects that began operating in 2017
+interconnection_durations_summary,lbnl_durations:us,median_months,2017-01-01T00:00:00Z,39.45,medall,2017
+interconnection_durations_summary,lbnl_durations:us,median_months,2018-01-01T00:00:00Z,42.95,median_months2018,projects that began operating in 2018
+interconnection_durations_summary,lbnl_durations:us,median_months,2018-01-01T00:00:00Z,42.95,medall,2018
+interconnection_durations_summary,lbnl_durations:us,median_months,2019-01-01T00:00:00Z,46.3,median_months2019,projects that began operating in 2019
+interconnection_durations_summary,lbnl_durations:us,median_months,2019-01-01T00:00:00Z,46.3,medall,2019
+interconnection_durations_summary,lbnl_durations:us,median_months,2020-01-01T00:00:00Z,44.85,median_months2020,projects that began operating in 2020
+interconnection_durations_summary,lbnl_durations:us,median_months,2020-01-01T00:00:00Z,44.85,medall,2020
+interconnection_durations_summary,lbnl_durations:us,median_months,2021-01-01T00:00:00Z,50.0,median_months2021,projects that began operating in 2021
+interconnection_durations_summary,lbnl_durations:us,median_months,2021-01-01T00:00:00Z,50.0,medall,2021
+interconnection_durations_summary,lbnl_durations:us,median_months,2022-01-01T00:00:00Z,57.95,median_months2022,projects that began operating in 2022
+interconnection_durations_summary,lbnl_durations:us,median_months,2022-01-01T00:00:00Z,57.95,medall,2022
+interconnection_durations_summary,lbnl_durations:us,median_months,2023-01-01T00:00:00Z,56.2,median_months2023,projects that began operating in 2023
+interconnection_durations_summary,lbnl_durations:us,median_months,2023-01-01T00:00:00Z,56.2,medall,2023
+interconnection_durations_summary,lbnl_durations:us,median_months,2024-01-01T00:00:00Z,61.4,median_months2024,projects that began operating in 2024
+interconnection_durations_summary,lbnl_durations:us,median_months,2024-01-01T00:00:00Z,61.4,medall,2024
+interconnection_durations_summary,lbnl_durations:us,median_months,2025-01-01T00:00:00Z,65.3,median_months2025,projects that began operating in 2025
+interconnection_durations_summary,lbnl_durations:us,median_months,2025-01-01T00:00:00Z,65.3,medall,2025
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,1999-01-01T00:00:00Z,26.9,median_months_5y1999,projects that began operating in 1999
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2000-01-01T00:00:00Z,13.4,median_months_5y2000,projects that began operating in 2000
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2001-01-01T00:00:00Z,14.2,median_months_5y2001,projects that began operating in 2001
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2002-01-01T00:00:00Z,20.65,median_months_5y2002,projects that began operating in 2002
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2003-01-01T00:00:00Z,21.1,median_months_5y2003,projects that began operating in 2003
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2004-01-01T00:00:00Z,22.0,median_months_5y2004,projects that began operating in 2004
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2005-01-01T00:00:00Z,21.7,median_months_5y2005,projects that began operating in 2005
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2006-01-01T00:00:00Z,24.0,median_months_5y2006,projects that began operating in 2006
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2007-01-01T00:00:00Z,24.0,median_months_5y2007,projects that began operating in 2007
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2008-01-01T00:00:00Z,22.3,median_months_5y2008,projects that began operating in 2008
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2009-01-01T00:00:00Z,23.45,median_months_5y2009,projects that began operating in 2009
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2010-01-01T00:00:00Z,27.8,median_months_5y2010,projects that began operating in 2010
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2011-01-01T00:00:00Z,29.0,median_months_5y2011,projects that began operating in 2011
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2012-01-01T00:00:00Z,31.2,median_months_5y2012,projects that began operating in 2012
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2013-01-01T00:00:00Z,33.1,median_months_5y2013,projects that began operating in 2013
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2014-01-01T00:00:00Z,33.85,median_months_5y2014,projects that began operating in 2014
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2015-01-01T00:00:00Z,36.3,median_months_5y2015,projects that began operating in 2015
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2016-01-01T00:00:00Z,38.2,median_months_5y2016,projects that began operating in 2016
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2017-01-01T00:00:00Z,40.3,median_months_5y2017,projects that began operating in 2017
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2018-01-01T00:00:00Z,41.25,median_months_5y2018,projects that began operating in 2018
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2019-01-01T00:00:00Z,42.45,median_months_5y2019,projects that began operating in 2019
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2020-01-01T00:00:00Z,43.85,median_months_5y2020,projects that began operating in 2020
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2021-01-01T00:00:00Z,45.8,median_months_5y2021,projects that began operating in 2021
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2022-01-01T00:00:00Z,48.4,median_months_5y2022,projects that began operating in 2022
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2023-01-01T00:00:00Z,50.9,median_months_5y2023,projects that began operating in 2023
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2024-01-01T00:00:00Z,53.4,median_months_5y2024,projects that began operating in 2024
+interconnection_durations_summary,lbnl_durations:us,median_months_5y,2025-01-01T00:00:00Z,56.8,median_months_5y2025,projects that began operating in 2025
+interconnection_durations_summary,lbnl_durations:us,projects,1999-01-01T00:00:00Z,1.0,projects1999,projects that began operating in 1999
+interconnection_durations_summary,lbnl_durations:us,projects,2000-01-01T00:00:00Z,12.0,projects2000,projects that began operating in 2000
+interconnection_durations_summary,lbnl_durations:us,projects,2001-01-01T00:00:00Z,25.0,projects2001,projects that began operating in 2001
+interconnection_durations_summary,lbnl_durations:us,projects,2002-01-01T00:00:00Z,38.0,projects2002,projects that began operating in 2002
+interconnection_durations_summary,lbnl_durations:us,projects,2003-01-01T00:00:00Z,51.0,projects2003,projects that began operating in 2003
+interconnection_durations_summary,lbnl_durations:us,projects,2004-01-01T00:00:00Z,49.0,projects2004,projects that began operating in 2004
+interconnection_durations_summary,lbnl_durations:us,projects,2005-01-01T00:00:00Z,64.0,projects2005,projects that began operating in 2005
+interconnection_durations_summary,lbnl_durations:us,projects,2006-01-01T00:00:00Z,77.0,projects2006,projects that began operating in 2006
+interconnection_durations_summary,lbnl_durations:us,projects,2007-01-01T00:00:00Z,98.0,projects2007,projects that began operating in 2007
+interconnection_durations_summary,lbnl_durations:us,projects,2008-01-01T00:00:00Z,117.0,projects2008,projects that began operating in 2008
+interconnection_durations_summary,lbnl_durations:us,projects,2009-01-01T00:00:00Z,96.0,projects2009,projects that began operating in 2009
+interconnection_durations_summary,lbnl_durations:us,projects,2010-01-01T00:00:00Z,107.0,projects2010,projects that began operating in 2010
+interconnection_durations_summary,lbnl_durations:us,projects,2011-01-01T00:00:00Z,121.0,projects2011,projects that began operating in 2011
+interconnection_durations_summary,lbnl_durations:us,projects,2012-01-01T00:00:00Z,138.0,projects2012,projects that began operating in 2012
+interconnection_durations_summary,lbnl_durations:us,projects,2013-01-01T00:00:00Z,99.0,projects2013,projects that began operating in 2013
+interconnection_durations_summary,lbnl_durations:us,projects,2014-01-01T00:00:00Z,105.0,projects2014,projects that began operating in 2014
+interconnection_durations_summary,lbnl_durations:us,projects,2015-01-01T00:00:00Z,158.0,projects2015,projects that began operating in 2015
+interconnection_durations_summary,lbnl_durations:us,projects,2016-01-01T00:00:00Z,171.0,projects2016,projects that began operating in 2016
+interconnection_durations_summary,lbnl_durations:us,projects,2017-01-01T00:00:00Z,132.0,projects2017,projects that began operating in 2017
+interconnection_durations_summary,lbnl_durations:us,projects,2018-01-01T00:00:00Z,142.0,projects2018,projects that began operating in 2018
+interconnection_durations_summary,lbnl_durations:us,projects,2019-01-01T00:00:00Z,145.0,projects2019,projects that began operating in 2019
+interconnection_durations_summary,lbnl_durations:us,projects,2020-01-01T00:00:00Z,188.0,projects2020,projects that began operating in 2020
+interconnection_durations_summary,lbnl_durations:us,projects,2021-01-01T00:00:00Z,183.0,projects2021,projects that began operating in 2021
+interconnection_durations_summary,lbnl_durations:us,projects,2022-01-01T00:00:00Z,156.0,projects2022,projects that began operating in 2022
+interconnection_durations_summary,lbnl_durations:us,projects,2023-01-01T00:00:00Z,205.0,projects2023,projects that began operating in 2023
+interconnection_durations_summary,lbnl_durations:us,projects,2024-01-01T00:00:00Z,257.0,projects2024,projects that began operating in 2024
+interconnection_durations_summary,lbnl_durations:us,projects,2025-01-01T00:00:00Z,163.0,projects2025,projects that began operating in 2025

@@ -1,0 +1,170 @@
+# Chain 920, q439: How many emergency notices did the Texas grid post this year, against the year of the 2021 winter storm?
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:54Z
+# Careful: The ERW's table of ERCOT's grid notices (from ERCOT's news releases, and since May 2026 also the control room's operations messages): the notices the table marks as counting (grid conditions, not updates or statements), and the conservation appeals, each year 2019 to 2026 (to 15 October 2026). The control room's messages, held for 2026 only, add to 2026's count; the years are not fully alike.
+# ercot_grid_notices: Retrieved: 2026-10-19T21:02:01Z (UTC) by warehouse/connectors/ercot_grid_notices.py
+# ercot_grid_notices: Source: ercot:news_releases ERCOT, News Releases, https://www.ercot.com/news/releases; ercot:operations_messages ERCOT, Operations Messages, https://www.ercot.com/services/comm/mkt_notices/opsmessages
+# ercot_grid_notices: File holds 178 rows, 2011-02-02 to 2026-10-15. This run wrote 178 rows: 178 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ercot_grid_notices,ercot_notice:2011-02-02:rotating_outages:940f126d07,rotating_outages,2011-02-02,1.0,c2011,rotating_outages; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-02-03:update:0ab5ac164a,update,2011-02-03,1.0,c2011,update; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-02-08:power_watch:129e58267d,power_watch,2011-02-08,1.0,c2011,power_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-02-09:power_watch:ccfe51d279,power_watch,2011-02-09,1.0,c2011,power_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-02-10:power_watch:1a96203f84,power_watch,2011-02-10,1.0,c2011,power_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-06-27:power_watch:4810d6ed6a,power_watch,2011-06-27,1.0,c2011,power_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-01:conservation_appeal:bf47257f6d,conservation_appeal,2011-08-01,1.0,c2011,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-01:conservation_appeal:bf47257f6d,conservation_appeal,2011-08-01,1.0,a2011,ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-02:power_watch:eac961569d,power_watch,2011-08-02,1.0,c2011,power_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-02:update:6d09ed8504,update,2011-08-02,1.0,c2011,update; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-03:conservation_appeal:3fab05a37b,conservation_appeal,2011-08-03,1.0,c2011,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-03:conservation_appeal:3fab05a37b,conservation_appeal,2011-08-03,1.0,a2011,ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-03:power_watch:dd294e95c0,power_watch,2011-08-03,1.0,c2011,power_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-04:power_watch:2df6d8e75b,power_watch,2011-08-04,1.0,c2011,power_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-04:power_watch:4a6ccd6ca3,power_watch,2011-08-04,1.0,c2011,power_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-04:update:fd729fa5fa,update,2011-08-04,1.0,c2011,update; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-05:conservation_appeal:9fec881802,conservation_appeal,2011-08-05,1.0,c2011,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-05:conservation_appeal:9fec881802,conservation_appeal,2011-08-05,1.0,a2011,ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-05:power_watch:9690f92edb,power_watch,2011-08-05,1.0,c2011,power_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-05:update:f939c163ce,update,2011-08-05,1.0,c2011,update; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-23:power_watch:f74b091407,power_watch,2011-08-23,1.0,c2011,power_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-24:eea1:8cbaf4a084,eea1,2011-08-24,1.0,c2011,eea1; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-24:update:7e8e52dcae,update,2011-08-24,1.0,c2011,update; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-26:conservation_appeal:363aa64784,conservation_appeal,2011-08-26,1.0,c2011,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-26:conservation_appeal:363aa64784,conservation_appeal,2011-08-26,1.0,a2011,ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-28:conservation_appeal:72f3b84efe,conservation_appeal,2011-08-28,1.0,c2011,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-28:conservation_appeal:72f3b84efe,conservation_appeal,2011-08-28,1.0,a2011,ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-29:conservation_appeal:72f3b84efe,conservation_appeal,2011-08-29,1.0,c2011,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-29:conservation_appeal:72f3b84efe,conservation_appeal,2011-08-29,1.0,a2011,ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-30:conservation_appeal:72f3b84efe,conservation_appeal,2011-08-30,1.0,c2011,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2011-08-30:conservation_appeal:72f3b84efe,conservation_appeal,2011-08-30,1.0,a2011,ercot:news_releases
+ercot_grid_notices,ercot_notice:2014-01-06:update:8780ef23fd,update,2014-01-06,1.0,c2014,update; ercot:news_releases
+ercot_grid_notices,ercot_notice:2014-02-06:conservation_appeal:fd821f534f,conservation_appeal,2014-02-06,1.0,c2014,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2014-02-06:conservation_appeal:fd821f534f,conservation_appeal,2014-02-06,1.0,a2014,ercot:news_releases
+ercot_grid_notices,ercot_notice:2014-02-07:conservation_appeal:fd821f534f,conservation_appeal,2014-02-07,1.0,c2014,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2014-02-07:conservation_appeal:fd821f534f,conservation_appeal,2014-02-07,1.0,a2014,ercot:news_releases
+ercot_grid_notices,ercot_notice:2014-03-03:conservation_appeal:9018f32ceb,conservation_appeal,2014-03-03,1.0,c2014,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2014-03-03:conservation_appeal:9018f32ceb,conservation_appeal,2014-03-03,1.0,a2014,ercot:news_releases
+ercot_grid_notices,ercot_notice:2015-07-30:conservation_appeal:19dd532144,conservation_appeal,2015-07-30,1.0,c2015,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2015-07-30:conservation_appeal:19dd532144,conservation_appeal,2015-07-30,1.0,a2015,ercot:news_releases
+ercot_grid_notices,ercot_notice:2015-08-13:conservation_appeal:81298b53ec,conservation_appeal,2015-08-13,1.0,c2015,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2015-08-13:conservation_appeal:81298b53ec,conservation_appeal,2015-08-13,1.0,a2015,ercot:news_releases
+ercot_grid_notices,ercot_notice:2015-10-13:conservation_appeal:b905193fa2,conservation_appeal,2015-10-13,1.0,a2015,ercot:news_releases
+ercot_grid_notices,ercot_notice:2016-10-05:conservation_appeal:b4ad81417f,conservation_appeal,2016-10-05,1.0,a2016,ercot:news_releases
+ercot_grid_notices,ercot_notice:2016-10-07:conservation_appeal:5ff584cbb2,conservation_appeal,2016-10-07,1.0,a2016,ercot:news_releases
+ercot_grid_notices,ercot_notice:2016-10-10:conservation_appeal:6df32a93d4,conservation_appeal,2016-10-10,1.0,a2016,ercot:news_releases
+ercot_grid_notices,ercot_notice:2019-08-13:conservation_appeal:b565914724,conservation_appeal,2019-08-13,1.0,c2019,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2019-08-13:conservation_appeal:b565914724,conservation_appeal,2019-08-13,1.0,a2019,ercot:news_releases
+ercot_grid_notices,ercot_notice:2019-09-05:conservation_appeal:aac40ce55b,conservation_appeal,2019-09-05,1.0,c2019,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2019-09-05:conservation_appeal:aac40ce55b,conservation_appeal,2019-09-05,1.0,a2019,ercot:news_releases
+ercot_grid_notices,ercot_notice:2019-09-06:conservation_appeal:aac40ce55b,conservation_appeal,2019-09-06,1.0,c2019,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2019-09-06:conservation_appeal:aac40ce55b,conservation_appeal,2019-09-06,1.0,a2019,ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-02-14:conservation_appeal:620fad1705,conservation_appeal,2021-02-14,1.0,c2021,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-02-14:conservation_appeal:620fad1705,conservation_appeal,2021-02-14,1.0,a2021,ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-02-15:conservation_appeal:620fad1705,conservation_appeal,2021-02-15,1.0,c2021,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-02-15:conservation_appeal:620fad1705,conservation_appeal,2021-02-15,1.0,a2021,ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-02-15:rotating_outages:8745c991d2,rotating_outages,2021-02-15,1.0,c2021,rotating_outages; ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-02-16:conservation_appeal:620fad1705,conservation_appeal,2021-02-16,1.0,c2021,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-02-16:conservation_appeal:620fad1705,conservation_appeal,2021-02-16,1.0,a2021,ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-02-19:update:b8c3a496ca,update,2021-02-19,1.0,c2021,update; ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-14:conservation_appeal:ede0ac5d77,conservation_appeal,2021-06-14,1.0,c2021,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-14:conservation_appeal:ede0ac5d77,conservation_appeal,2021-06-14,1.0,a2021,ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-15:conservation_appeal:a84a67b99b,conservation_appeal,2021-06-15,1.0,c2021,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-15:conservation_appeal:a84a67b99b,conservation_appeal,2021-06-15,1.0,a2021,ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-15:conservation_appeal:ede0ac5d77,conservation_appeal,2021-06-15,1.0,c2021,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-15:conservation_appeal:ede0ac5d77,conservation_appeal,2021-06-15,1.0,a2021,ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-16:conservation_appeal:ede0ac5d77,conservation_appeal,2021-06-16,1.0,c2021,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-16:conservation_appeal:ede0ac5d77,conservation_appeal,2021-06-16,1.0,a2021,ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-17:conservation_appeal:ede0ac5d77,conservation_appeal,2021-06-17,1.0,c2021,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-17:conservation_appeal:ede0ac5d77,conservation_appeal,2021-06-17,1.0,a2021,ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-18:conservation_appeal:ede0ac5d77,conservation_appeal,2021-06-18,1.0,c2021,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2021-06-18:conservation_appeal:ede0ac5d77,conservation_appeal,2021-06-18,1.0,a2021,ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-02-02:weather_watch:a5db962f65,weather_watch,2022-02-02,1.0,c2022,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-02-03:weather_watch:a5db962f65,weather_watch,2022-02-03,1.0,c2022,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-02-04:weather_watch:a5db962f65,weather_watch,2022-02-04,1.0,c2022,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-02-05:weather_watch:a5db962f65,weather_watch,2022-02-05,1.0,c2022,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-02-06:weather_watch:a5db962f65,weather_watch,2022-02-06,1.0,c2022,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-05-13:conservation_appeal:642243ff86,conservation_appeal,2022-05-13,1.0,c2022,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-05-13:conservation_appeal:642243ff86,conservation_appeal,2022-05-13,1.0,a2022,ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-07-10:conservation_appeal:fbb672f380,conservation_appeal,2022-07-10,1.0,c2022,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-07-10:conservation_appeal:fbb672f380,conservation_appeal,2022-07-10,1.0,a2022,ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-07-11:conservation_appeal:fbb672f380,conservation_appeal,2022-07-11,1.0,c2022,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-07-11:conservation_appeal:fbb672f380,conservation_appeal,2022-07-11,1.0,a2022,ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-07-13:conservation_appeal:67d6b7442f,conservation_appeal,2022-07-13,1.0,c2022,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-07-13:conservation_appeal:67d6b7442f,conservation_appeal,2022-07-13,1.0,a2022,ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-07-13:conservation_appeal:8317c25ff3,conservation_appeal,2022-07-13,1.0,c2022,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-07-13:conservation_appeal:8317c25ff3,conservation_appeal,2022-07-13,1.0,a2022,ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-12-22:ocn_weather:a9edbb04cc,ocn_weather,2022-12-22,1.0,c2022,ocn_weather; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-12-23:ocn_weather:a9edbb04cc,ocn_weather,2022-12-23,1.0,c2022,ocn_weather; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-12-24:ocn_weather:a9edbb04cc,ocn_weather,2022-12-24,1.0,c2022,ocn_weather; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-12-25:ocn_weather:a9edbb04cc,ocn_weather,2022-12-25,1.0,c2022,ocn_weather; ercot:news_releases
+ercot_grid_notices,ercot_notice:2022-12-26:ocn_weather:a9edbb04cc,ocn_weather,2022-12-26,1.0,c2022,ocn_weather; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-06-20:voluntary_conservation:d4690de344,voluntary_conservation,2023-06-20,1.0,c2023,voluntary_conservation; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-06-25:weather_watch:42c4d8479c,weather_watch,2023-06-25,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-06-26:weather_watch:42c4d8479c,weather_watch,2023-06-26,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-06-27:weather_watch:42c4d8479c,weather_watch,2023-06-27,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-06-28:weather_watch:42c4d8479c,weather_watch,2023-06-28,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-06-29:weather_watch:42c4d8479c,weather_watch,2023-06-29,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-06-30:weather_watch:42c4d8479c,weather_watch,2023-06-30,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-07-16:weather_watch:82a613c885,weather_watch,2023-07-16,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-07-17:weather_watch:82a613c885,weather_watch,2023-07-17,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-07-18:weather_watch:82a613c885,weather_watch,2023-07-18,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-06:weather_watch:1ff2b2c426,weather_watch,2023-08-06,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-07:weather_watch:1ff2b2c426,weather_watch,2023-08-07,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-17:voluntary_conservation:442d5cd0c9,voluntary_conservation,2023-08-17,1.0,c2023,voluntary_conservation; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-18:voluntary_conservation:442d5cd0c9,voluntary_conservation,2023-08-18,1.0,c2023,voluntary_conservation; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-20:voluntary_conservation:ad71403a31,voluntary_conservation,2023-08-20,1.0,c2023,voluntary_conservation; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-23:weather_watch:7526bb2e5a,weather_watch,2023-08-23,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-24:conservation_appeal:4d3e0461ae,conservation_appeal,2023-08-24,1.0,c2023,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-24:conservation_appeal:4d3e0461ae,conservation_appeal,2023-08-24,1.0,a2023,ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-24:weather_watch:7526bb2e5a,weather_watch,2023-08-24,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-25:conservation_appeal:6605137053,conservation_appeal,2023-08-25,1.0,c2023,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-25:conservation_appeal:6605137053,conservation_appeal,2023-08-25,1.0,a2023,ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-25:weather_watch:7526bb2e5a,weather_watch,2023-08-25,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-26:conservation_appeal:70c11f3289,conservation_appeal,2023-08-26,1.0,c2023,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-26:conservation_appeal:70c11f3289,conservation_appeal,2023-08-26,1.0,a2023,ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-26:weather_watch:7526bb2e5a,weather_watch,2023-08-26,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-27:conservation_appeal:805a1dcbff,conservation_appeal,2023-08-27,1.0,c2023,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-27:conservation_appeal:805a1dcbff,conservation_appeal,2023-08-27,1.0,a2023,ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-27:weather_watch:7526bb2e5a,weather_watch,2023-08-27,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-29:conservation_appeal:0cca54a357,conservation_appeal,2023-08-29,1.0,c2023,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-29:conservation_appeal:0cca54a357,conservation_appeal,2023-08-29,1.0,a2023,ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-30:conservation_appeal:a732c9a9b7,conservation_appeal,2023-08-30,1.0,c2023,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-08-30:conservation_appeal:a732c9a9b7,conservation_appeal,2023-08-30,1.0,a2023,ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-09-06:conservation_appeal:f5b5733cc5,conservation_appeal,2023-09-06,1.0,c2023,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-09-06:conservation_appeal:f5b5733cc5,conservation_appeal,2023-09-06,1.0,a2023,ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-09-06:eea2:bdb9f48676,eea2,2023-09-06,1.0,c2023,eea2; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-09-06:update:9e5e74e9f6,update,2023-09-06,1.0,c2023,update; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-09-06:weather_watch:122eb0a1cf,weather_watch,2023-09-06,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-09-07:conservation_appeal:ae2aa511aa,conservation_appeal,2023-09-07,1.0,c2023,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-09-07:conservation_appeal:ae2aa511aa,conservation_appeal,2023-09-07,1.0,a2023,ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-09-07:weather_watch:122eb0a1cf,weather_watch,2023-09-07,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2023-09-08:weather_watch:122eb0a1cf,weather_watch,2023-09-08,1.0,c2023,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2024-01-15:conservation_appeal:459a745749,conservation_appeal,2024-01-15,1.0,c2024,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2024-01-15:conservation_appeal:459a745749,conservation_appeal,2024-01-15,1.0,a2024,ercot:news_releases
+ercot_grid_notices,ercot_notice:2024-01-15:weather_watch:9a3c77459e,weather_watch,2024-01-15,1.0,c2024,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2024-01-16:conservation_appeal:079d3b2699,conservation_appeal,2024-01-16,1.0,c2024,conservation_appeal; ercot:news_releases
+ercot_grid_notices,ercot_notice:2024-01-16:conservation_appeal:079d3b2699,conservation_appeal,2024-01-16,1.0,a2024,ercot:news_releases
+ercot_grid_notices,ercot_notice:2024-01-16:weather_watch:9a3c77459e,weather_watch,2024-01-16,1.0,c2024,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2024-01-17:weather_watch:9a3c77459e,weather_watch,2024-01-17,1.0,c2024,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2024-05-08:weather_watch:65fea36640,weather_watch,2024-05-08,1.0,c2024,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-01-06:weather_watch:4a996c1917,weather_watch,2025-01-06,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-01-07:weather_watch:4a996c1917,weather_watch,2025-01-07,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-01-08:weather_watch:4a996c1917,weather_watch,2025-01-08,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-01-09:weather_watch:4a996c1917,weather_watch,2025-01-09,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-01-10:weather_watch:4a996c1917,weather_watch,2025-01-10,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-01-20:weather_watch:829b2dc86e,weather_watch,2025-01-20,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-01-21:weather_watch:829b2dc86e,weather_watch,2025-01-21,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-01-22:weather_watch:829b2dc86e,weather_watch,2025-01-22,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-01-23:weather_watch:829b2dc86e,weather_watch,2025-01-23,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-02-19:weather_watch:700c96200c,weather_watch,2025-02-19,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-02-20:weather_watch:700c96200c,weather_watch,2025-02-20,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2025-02-21:weather_watch:700c96200c,weather_watch,2025-02-21,1.0,c2025,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2026-01-24:weather_watch:54ba59e422,weather_watch,2026-01-24,1.0,c2026,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2026-01-25:weather_watch:54ba59e422,weather_watch,2026-01-25,1.0,c2026,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2026-01-26:weather_watch:54ba59e422,weather_watch,2026-01-26,1.0,c2026,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2026-01-27:weather_watch:54ba59e422,weather_watch,2026-01-27,1.0,c2026,weather_watch; ercot:news_releases
+ercot_grid_notices,ercot_notice:2026-08-20:ocn_weather:984cb81a08,ocn_weather,2026-08-20,1.0,c2026,ocn_weather; ercot:operations_messages
+ercot_grid_notices,ercot_notice:2026-08-21:ocn_weather:984cb81a08,ocn_weather,2026-08-21,1.0,c2026,ocn_weather; ercot:operations_messages
+ercot_grid_notices,ercot_notice:2026-08-22:ocn_weather:984cb81a08,ocn_weather,2026-08-22,1.0,c2026,ocn_weather; ercot:operations_messages
+ercot_grid_notices,ercot_notice:2026-08-23:ocn_weather:984cb81a08,ocn_weather,2026-08-23,1.0,c2026,ocn_weather; ercot:operations_messages
+ercot_grid_notices,ercot_notice:2026-08-24:ocn_weather:984cb81a08,ocn_weather,2026-08-24,1.0,c2026,ocn_weather; ercot:operations_messages
+ercot_grid_notices,ercot_notice:2026-08-25:ocn_weather:984cb81a08,ocn_weather,2026-08-25,1.0,c2026,ocn_weather; ercot:operations_messages
