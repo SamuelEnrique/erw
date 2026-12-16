@@ -1,5 +1,5 @@
 # Chain 920, q920: What did propane and other fuels cost at wholesale in early December 2026, against a year before?
-# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:32:43Z
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:38:18Z
 # Careful: In part: the table holds Brent, WTI and Henry Hub, no propane (Henry Hub was q868). EIA's daily spot prices of WTI at Cushing and Brent (USD a barrel, wholesale), the trading days from 1 December to the last day held, each year.
 # eia_fuel_spot_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows
 # eia_fuel_spot_prices: Retrieved: 20261211T145155Z (UTC) by warehouse/connectors/eia_fuels.py via the EIA API v2

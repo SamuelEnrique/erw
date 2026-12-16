@@ -1,5 +1,5 @@
 # Chain 920, q912: Which two neighbouring grids traded the most power in 2026 so far?
-# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:32:43Z
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:38:18Z
 # Careful: In part: EIA-930's hourly interchange between balancing authorities, 1 January to 14 December 2026; each pair once, from the report of the authority first in alphabetical order (positive when it sends power), as the sum of each hour's flow either way (MWh); EIA's regions left out.
 # eia930_ba_interchange_hourly_2026: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
 # eia930_ba_interchange_hourly_2026: Retrieved: 20261216T192905Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py

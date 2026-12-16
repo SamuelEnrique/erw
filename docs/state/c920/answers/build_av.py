@@ -133,6 +133,14 @@ def main():
     set_("q902", f, "gas_share_change_pts", f["natural_gas_share_pct_2026"] - f["natural_gas_share_pct_2025"])
     set_("q902", f, "imports_share_change_pts", f["imports_share_pct_2026"] - f["imports_share_pct_2025"])
     set_("q902", f, "top_share_2026", max((k for k in ks if k != "batteries"), key=lambda k: (f[f"{k}_share_pct_2026"], k)))
+    for y in YRS:   # round Y46: each day's wind and imports, the hours held in both years
+        z = pv[pv.y == y]
+        for d_, g in z.groupby(z.index.str[:10]):
+            for k in ("wind", "imports"):
+                set_("q902", f, f"{k}_day_mwh_{d_}", float(g[k].sum()))
+                rows.append(row(T, "caiso:ISO", f"{k}_mw, sum", d_ + "T08:00:00Z", float(g[k].sum()), "day (MWh)", f"{k} {y}"))
+        set_("q902", f, f"imports_hours_below_zero_{y}", int((z.imports < 0).sum()))
+    set_("q902", f, "wind_ratio", f["wind_mwh_2026"] / f["wind_mwh_2025"]); set_("q902", f, "imports_ratio", f["imports_mwh_2026"] / f["imports_mwh_2025"])
     A["q902"]["sentence"] = (f"California brought in {f['imports_share_pct_2026']:.0f}% of its power from outside from 1 to 15 December 2026, against "
                              f"{f['imports_share_pct_2025']:.0f}% on the same days of 2025, and made {f['natural_gas_share_pct_2026']:.0f}% from gas, against "
                              f"{f['natural_gas_share_pct_2025']:.0f}%; imports fell from {f['imports_mwh_2025'] / 1e6:.1f} to {f['imports_mwh_2026'] / 1e6:.1f} "
@@ -434,6 +442,13 @@ def main():
     set_("q914", f, "places", len(es))
     set_("q914", f, "top_rise", nm[max(es, key=lambda e: (V[(e, last)] - V[(e, prev)], e))]); set_("q914", f, "top_fall", nm[min(es, key=lambda e: (V[(e, last)] - V[(e, prev)], e))])
     set_("q914", f, "dearest_now", nm[max(es, key=lambda e: (V[(e, last)], e))]); set_("q914", f, "cheapest_now", nm[min(es, key=lambda e: (V[(e, last)], e))])
+    for e in es:    # round Y46: every week from January 2025, the US and California
+        if nm[e] in ("U.S.", "CALIFORNIA"):
+            for (ee, d_), v_ in V[V.index.get_level_values(0) == e].items():
+                if d_ >= "2025-01-01":
+                    set_("q914", f, f"{nm[e]}_week_{d_}", float(v_))
+                    if d_ not in (prev, last):
+                        rows.append(row(T, e, "retail_price", d_ + "T00:00:00Z", float(v_), "week", nm[e]))
     A["q914"]["sentence"] = (f"Diesel at the pump cost ${f['U.S._now']:.2f} a gallon across the US in the week of 14 December 2026, ${f['U.S._change_usd']:.2f} more "
                              f"than a year before (${f['U.S._before']:.2f}); it rose in every fuel region, most in California, by "
                              f"${f['CALIFORNIA_change_usd']:.2f} to ${f['CALIFORNIA_now']:.2f}, and least in the Midwest (PADD 2), by ${f['PADD 2_change_usd']:.2f}.")
@@ -483,6 +498,16 @@ def main():
     lower = V[(V.index < last) & (V < V[last])]
     set_("q916", f, "first_week", V.index[0]); set_("q916", f, "last_week_lower_before", lower.index[-1] if len(lower) else "")
     set_("q916", f, "last_week_lower_before_kbbl", float(lower.iloc[-1]) if len(lower) else -1.0)
+    for y in range(1982, 2026):   # round Y46: the reserve at the last week held of each year
+        z = V[V.index.str[:4] == str(y)]; set_("q916", f, f"year_end_kbbl_{y}", float(z.iloc[-1])); set_("q916", f, f"year_end_week_{y}", z.index[-1])
+        rows.append(row(T, "eia:WCSSTUS1", "stocks", z.index[-1] + "T00:00:00Z", float(z.iloc[-1]), "year end", str(y)))
+    for m_ in range(1, 13):       # and at the last week held of each month of 2026
+        z = V[V.index.str[:7] == f"2026-{m_:02d}"]
+        if len(z):
+            set_("q916", f, f"month_end_kbbl_2026-{m_:02d}", float(z.iloc[-1])); set_("q916", f, f"month_end_week_2026-{m_:02d}", z.index[-1])
+            rows.append(row(T, "eia:WCSSTUS1", "stocks", z.index[-1] + "T00:00:00Z", float(z.iloc[-1]), "month end", f"2026-{m_:02d}"))
+    set_("q916", f, "fall_2026_03_to_09_kbbl", f["month_end_kbbl_2026-03"] - f["month_end_kbbl_2026-09"])
+    zz = V[V.index >= yb]; set_("q916", f, "weeks_falling_in_year", int((zz.diff() < 0).sum()))
     for d_, v_ in V[V.index >= "2019-01-01"].items():
         rows.append(row(T, "eia:WCSSTUS1", "stocks", d_ + "T00:00:00Z", float(v_), "week", ""))
     for d_ in (V.index[0], top):
