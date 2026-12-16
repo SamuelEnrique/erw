@@ -531,7 +531,12 @@ def main():
         set_("q819", f, f"{fu.lower()}_winter_mw", float(ws[fu])); set_("q819", f, f"{fu.lower()}_winter_share_pct", float(100 * ws[fu] / tot))
         set_("q819", f, f"{fu.lower()}_installed_mw", float(ins[fu])); set_("q819", f, f"{fu.lower()}_units", int(wn[fu]))
     # round Y41 (Y31's charts): installed and counted by fuel and ERCOT's status
-    cs = read(T, usecols=["capacity_mw", "x_fuel", "status", "x_winter_2026_2027"]); cs = cs[cs.x_fuel.isin(["STORAGE", "GAS"])]
+    cs = read(T, usecols=["capacity_mw", "x_fuel", "status"] + [f"x_winter_{y}_{y + 1}" for y in range(2026, 2031)]); cs = cs[cs.x_fuel.isin(["STORAGE", "GAS"])]
+    for fu in ("STORAGE", "GAS"):
+        for y in range(2026, 2031):
+            x_ = float(cs[cs.x_fuel == fu][f"x_winter_{y}_{y + 1}"].sum())
+            set_("q819", f, f"{fu.lower()}_winter_{y}_{y + 1}_mw", x_)
+            rows.append(row(T, f"ercot_cdr:{fu}", "winter_counted_mw", f"{y}-12-01T00:00:00Z", x_, "winter_by_season", f"{fu} {y}/{y + 1}"))
     wst = cs.groupby(["x_fuel", "status"]).x_winter_2026_2027.sum(); ist = cs.groupby(["x_fuel", "status"]).capacity_mw.sum()
     for fu in ("STORAGE", "GAS"):
         for stt in ("operating", "planned"):

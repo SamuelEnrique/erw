@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T18:33:23Z",
+ "built": "2026-12-16T18:34:59Z",
  "tables": {
   "eia_petroleum_stocks_state_monthly": [
    "# Retrieved: 20261024T074820Z (UTC) by warehouse/connectors/eia_petroleum_stocks_state.py; 0 requests of 12",
@@ -666,6 +666,16 @@
     "gas_winter_share_pct": 29.94716013515495,
     "gas_installed_mw": 62176.22,
     "gas_units": 435,
+    "storage_winter_2026_2027_mw": 24185.19,
+    "storage_winter_2027_2028_mw": 32706.690000000002,
+    "storage_winter_2028_2029_mw": 37186.35,
+    "storage_winter_2029_2030_mw": 38345.7,
+    "storage_winter_2030_2031_mw": 38345.7,
+    "gas_winter_2026_2027_mw": 54826.0,
+    "gas_winter_2027_2028_mw": 54608.8,
+    "gas_winter_2028_2029_mw": 56925.8,
+    "gas_winter_2029_2030_mw": 56459.8,
+    "gas_winter_2030_2031_mw": 56874.8,
     "storage_operating_installed_mw": 15592.57,
     "storage_operating_winter_mw": 15333.2,
     "storage_operating_counted_pct": 98.3365795375618,
