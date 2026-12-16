@@ -2188,3 +2188,60 @@ Stills (40) and films rendered under the build lock. They were mended on `check_
   - Y12 repeats item 75 (X1), to another day.
   - Both are put to his ruling.
 - **On Samuel's review page:** items 86 to 95.
+
+## Part AK: the 20 answers (q681 to q700)
+
+**Scored for round Y35 (nine sent):** q683 Texas's reserve prices in the cold week, q688 January's share of a battery's year, q687 batteries' offers at high prices, q682 last winter's coldest hour by grid, q684 Canada's power trade last winter, q697 Ontario's exports, q689 the most binding constraint, q694 the balancing areas in 2025, q690 battery sites against the hub.
+
+**Not sent:**
+- q685, q686, q691 and q696: refused as asked.
+- q693: the months are too uneven to post as a cut. California's and BPAT's first six months sit 42% to 87% below 2025's, the later months from 37% below to 92% above, and no power is held beside the CO2.
+- q681: one small area's rise, a measure readers would have to learn.
+- q692: SPP's reserves +6%, flat.
+- q698: Brazil's new plants: abroad, and 155 carry no date.
+- q699: the UK's imports, provisional, +3%.
+- q700: Luxembourg's solar: abroad and small.
+
+**Round Y35 kept two, both for the trade** (`docs/reviews/yearend-2026-12-15/round_y35.md`). The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T7: every investor and every engineer stopped in every draw; six pass-ons.
+- T3: every investor stopped in every draw and the engineer in two of three; three pass-ons.
+- No outsider stopped for either.
+
+## The findings kept from round Y35: two, both for the trade
+
+**Y20 (kept, for the trade). Canada sold the US hardly any power on balance last winter, the least of any winter held (q684).**
+- **Finding:** "From December 2025 to February 2026 Canada delivered 9.1 TWh of electricity to the US and bought 7.7 TWh back: 1.4 TWh on balance, the least of the 18 winters held since 2008-09, against about 10.5 TWh in the average winter of 2016 to 2025. The winter of 2023-24 was the next least (2.3 TWh)."
+- **The one number:** 1.4 TWh.
+- **Why now:** winter has begun, and New England's and New York's winter plans count on Canada's power.
+- **Source line:** "Source: Statistics Canada (table 25-10-0016-01, electric power supply and disposition) via ERW (statcan_electricity_trade_monthly). Canada's deliveries to the US less its purchased receipts from it, December to February, MWh."
+- **Be careful about:**
+  - No cause is in the table. Every reader who stopped guessed low water at the dams; the post names none.
+  - Physical deliveries and purchased receipts, not contracts or money.
+  - The average winter is three times the mean winter month of 2016 to 2025 (30 months).
+  - Two of the last three winters are the two least; 2024-25 was 6.5 TWh, so the fall is not one straight line.
+  - Quebec's exports to the US fell from 27.6 TWh in 2017 to 4.2 TWh in 2025 (the CER table; precheck only, not in the answer). It is the same story from another table: one post.
+- **Readers:** round Y35, T7: every investor and every engineer stopped in every draw; six pass-ons ("to colleagues in New York and New England planning on Canadian imports in winter", E d2).
+- **Charts:**
+  - `canwin_bars`: the net each winter, 2008-09 to 2025-26, TWh.
+  - `canwin_run`: deliveries and purchases each winter, two lines.
+  - No map: the table is Canada's total, and the provinces are another table.
+
+**Y21 (kept, for the trade). Last January paid a Texas battery more than a quarter of its year so far, in the leanest year of nine (q688).**
+- **Finding:** "A 2-hour battery at ERCOT's hub average, run on the day-ahead schedule, would have earned $11,330 for each MW of power in January 2026: 27% of its $41,330 from January to October, $7,001 of it from reserves. Those ten months are the least of the nine years held: $46,887 in 2025, $98,015 in 2024 and $403,871 in 2023."
+- **The one number:** 27% (January's share of January to October).
+- **Why now:** January is coming, and battery revenue for 2027 is being planned at the year's end.
+- **Source line:** "Source: the ERW's battery revenue model (battery_stack_monthly), from ERCOT's day-ahead energy and ancillary service prices. A 2-hour battery at ERCOT's hub average on the day-ahead schedule, US dollars a MW of power; not what any battery earned."
+- **Be careful about:**
+  - A model, not any battery's books: at the hub, not at a node; the day-ahead schedule, not real time.
+  - Ten months, not a year: the table ends with October 2026.
+  - 2021's $3.3 million holds February's storm. The charts begin in 2022 and say so.
+  - January's weight is the cold week (Y35's T1, dead on its own: 19 times on a near-zero base). The post names no cause.
+- **Readers:** round Y35, T3: every investor stopped in every draw and the engineer in two of three; three pass-ons ("to our storage deal team, as a reminder of how concentrated merchant revenue is", I d1).
+- **Charts:**
+  - `batjan_bars`: each month of 2026, January to October, $ a MW, January in red.
+  - `batrev_bars`: January to October of each year, 2022 to 2026, $ a MW.
+  - No map: one hub.
+
+**Dead in Part AK.**
+- **Failed the panel:** q683, q687, q682, q697, q689, q694 and q690.
+- **Not sent:** see above.
