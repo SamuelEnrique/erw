@@ -1,0 +1,361 @@
+# Chain 920, q709: How much battery power was offered a day ahead in Texas on the coldest day of last winter, against an ordinary winter day?
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Careful: The coldest day: the Central day of 1 December 2025 to 28 February 2026 with the lowest weighted mean temperature over Texas's 21 stations (as q703). ERCOT's storage fleet's day-ahead offers, each Central day, MWh offered to sell energy, MWh offered for reserves, and the number of storage resources; held from 6 December 2025. An ordinary winter day: the median day held to 28 February. An offer is not a sale. Rows: each day's temperature, computed from the tables, and the offers as held.
+# ercot_storage_dam_offers_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261121T153638Z-github (2026-11-21T15:36:38Z); that run's own header of the table follows
+# ercot_storage_dam_offers_daily: Retrieved: 20261121T152346Z (UTC) by warehouse/derived/ercot_storage_dam_offers.py; each row's source_url is its day's zip, retrieved_at when the zip was downloaded, vintage when ERCOT published it (the operating day plus 60 days)
+# ercot_storage_dam_offers_daily: Source: erw:ercot_storage_dam_offers ERW derived table, ERCOT storage resources' day-ahead offers (docs/methods/ercot_storage_dam_offers.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_storage_dam_offers.md; computed from ERCOT's 60-Day DAM Disclosure Reports (NP3-966-ER), the files 60d_DAM_ESR_Data and 60d_DAM_ESR_ASOffers, https://www.ercot.com/mp/data-products/data-prod
+# noaa_region_station_hourly_2025: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2025: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2025: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2026: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2026: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2026: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_stations: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_stations: Source: erw:noaa_region_stations the ERW's choice of counties and stations, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md
+# noaa_region_stations: File holds 271 rows, one snapshot; the previous file held 271 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-01T06:00:00Z,42.85158387431799,temp,2025-12-01
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-02T06:00:00Z,42.85081086400182,temp,2025-12-02
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-03T06:00:00Z,49.787637450986736,temp,2025-12-03
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-04T06:00:00Z,48.33388397714158,temp,2025-12-04
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-05T06:00:00Z,46.765982467187605,temp,2025-12-05
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-06T06:00:00Z,52.791722538677284,temp,2025-12-06
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-07T06:00:00Z,56.162211211174494,temp,2025-12-07
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-08T06:00:00Z,47.44187921159913,temp,2025-12-08
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-09T06:00:00Z,51.20940083915033,temp,2025-12-09
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-10T06:00:00Z,57.08537213750718,temp,2025-12-10
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-11T06:00:00Z,54.37516773345962,temp,2025-12-11
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-12T06:00:00Z,61.03265592390706,temp,2025-12-12
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-13T06:00:00Z,61.81481085022495,temp,2025-12-13
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-14T06:00:00Z,47.20190054838253,temp,2025-12-14
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-15T06:00:00Z,41.81696502818586,temp,2025-12-15
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-16T06:00:00Z,52.102411624999554,temp,2025-12-16
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-17T06:00:00Z,60.935225885345545,temp,2025-12-17
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-18T06:00:00Z,64.65886134110708,temp,2025-12-18
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-19T06:00:00Z,53.73953102905548,temp,2025-12-19
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-20T06:00:00Z,63.68368112242087,temp,2025-12-20
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-21T06:00:00Z,65.33829383631844,temp,2025-12-21
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-22T06:00:00Z,67.87129581936145,temp,2025-12-22
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-23T06:00:00Z,71.90367583662334,temp,2025-12-23
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-24T06:00:00Z,70.34146157865996,temp,2025-12-24
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-25T06:00:00Z,69.80657830991328,temp,2025-12-25
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-26T06:00:00Z,72.93341255369278,temp,2025-12-26
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-27T06:00:00Z,72.29182065611974,temp,2025-12-27
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-28T06:00:00Z,70.1718221220321,temp,2025-12-28
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-29T06:00:00Z,44.837478109858864,temp,2025-12-29
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-30T06:00:00Z,44.69130684924254,temp,2025-12-30
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-31T06:00:00Z,49.85488410963027,temp,2025-12-31
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-01T06:00:00Z,57.49176512811697,temp,2026-01-01
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-02T06:00:00Z,68.40394483083945,temp,2026-01-02
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-03T06:00:00Z,62.49556407234314,temp,2026-01-03
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-04T06:00:00Z,55.51917028407265,temp,2026-01-04
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-05T06:00:00Z,62.516606228631105,temp,2026-01-05
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-06T06:00:00Z,67.9501199478012,temp,2026-01-06
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-07T06:00:00Z,66.37083922296509,temp,2026-01-07
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-08T06:00:00Z,71.91295891233364,temp,2026-01-08
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-09T06:00:00Z,65.50540318646654,temp,2026-01-09
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-10T06:00:00Z,51.94256763215068,temp,2026-01-10
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-11T06:00:00Z,49.34415652107907,temp,2026-01-11
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-12T06:00:00Z,49.9259099183841,temp,2026-01-12
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-13T06:00:00Z,51.4538100840006,temp,2026-01-13
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-14T06:00:00Z,55.105639706318904,temp,2026-01-14
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-15T06:00:00Z,49.182766228327665,temp,2026-01-15
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-16T06:00:00Z,55.23428334834971,temp,2026-01-16
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-17T06:00:00Z,46.95628935268814,temp,2026-01-17
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-18T06:00:00Z,42.94312670685394,temp,2026-01-18
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-19T06:00:00Z,47.39413189212882,temp,2026-01-19
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-20T06:00:00Z,49.99995522083706,temp,2026-01-20
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-21T06:00:00Z,60.363633921223844,temp,2026-01-21
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-22T06:00:00Z,56.72340701194658,temp,2026-01-22
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-23T06:00:00Z,56.47176825934269,temp,2026-01-23
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-24T06:00:00Z,36.42270279490203,temp,2026-01-24
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-25T06:00:00Z,25.846860824513982,temp,2026-01-25
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-26T06:00:00Z,27.631317319089607,temp,2026-01-26
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-27T06:00:00Z,34.233700240012006,temp,2026-01-27
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-28T06:00:00Z,41.01555170593052,temp,2026-01-28
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-29T06:00:00Z,48.55769453518944,temp,2026-01-29
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-30T06:00:00Z,44.01420280264203,temp,2026-01-30
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-01-31T06:00:00Z,35.95700069049501,temp,2026-01-31
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-01T06:00:00Z,39.06937738460628,temp,2026-02-01
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-02T06:00:00Z,53.24589750650017,temp,2026-02-02
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-03T06:00:00Z,62.33848167050982,temp,2026-02-03
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-04T06:00:00Z,53.37445067261951,temp,2026-02-04
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-05T06:00:00Z,52.62685681818107,temp,2026-02-05
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-06T06:00:00Z,61.557170840109215,temp,2026-02-06
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-07T06:00:00Z,61.33136140728862,temp,2026-02-07
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-08T06:00:00Z,63.15689298636893,temp,2026-02-08
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-09T06:00:00Z,66.5912089083996,temp,2026-02-09
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-10T06:00:00Z,66.7026626628809,temp,2026-02-10
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-11T06:00:00Z,62.02535790386608,temp,2026-02-11
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-12T06:00:00Z,63.231302034588026,temp,2026-02-12
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-13T06:00:00Z,68.34881718627568,temp,2026-02-13
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-14T06:00:00Z,65.73175681648007,temp,2026-02-14
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-15T06:00:00Z,62.219036466365374,temp,2026-02-15
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-16T06:00:00Z,59.94921886496431,temp,2026-02-16
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-17T06:00:00Z,67.03364121028642,temp,2026-02-17
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-18T06:00:00Z,69.47005737847866,temp,2026-02-18
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-19T06:00:00Z,71.42548390517983,temp,2026-02-19
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-20T06:00:00Z,64.13979846434799,temp,2026-02-20
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-21T06:00:00Z,63.562165341296655,temp,2026-02-21
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-22T06:00:00Z,51.75965475875905,temp,2026-02-22
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-23T06:00:00Z,50.03343468173435,temp,2026-02-23
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-24T06:00:00Z,57.31957429234575,temp,2026-02-24
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-25T06:00:00Z,68.55047980304647,temp,2026-02-25
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-26T06:00:00Z,70.58249731207498,temp,2026-02-26
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-27T06:00:00Z,69.61655651484057,temp,2026-02-27
+noaa_region_station_hourly_2026,TEX stations (weighted),temperature_f_central_day_mean,2026-02-28T06:00:00Z,69.35084316590844,temp,2026-02-28
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-19T00:00:00Z,337672.1,as_offer_mwh,2025-12-19
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-30T00:00:00Z,343451.6,as_offer_mwh,2025-12-30
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-02T00:00:00Z,358515.1,as_offer_mwh,2026-01-02
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-15T00:00:00Z,343289.7,as_offer_mwh,2026-01-15
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-16T00:00:00Z,361140.0,as_offer_mwh,2026-01-16
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-02T00:00:00Z,380729.4,as_offer_mwh,2026-02-02
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-23T00:00:00Z,384801.8,as_offer_mwh,2026-02-23
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-25T00:00:00Z,386482.0,as_offer_mwh,2026-02-25
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-27T00:00:00Z,391629.8,as_offer_mwh,2026-02-27
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-24T00:00:00Z,174082.0,energy_offer_mwh,2026-01-24
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-28T00:00:00Z,195477.7,energy_offer_mwh,2026-01-28
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-09T00:00:00Z,207462.4,energy_offer_mwh,2026-02-09
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-11T00:00:00Z,200003.4,energy_offer_mwh,2026-02-11
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-08T00:00:00Z,310.0,resources,2026-02-08
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-22T00:00:00Z,310.0,resources,2026-02-22
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-17T00:00:00Z,269041.7,as_offer_mwh,2025-12-17
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-25T00:00:00Z,362640.8,as_offer_mwh,2026-01-25
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-03T00:00:00Z,366798.3,as_offer_mwh,2026-02-03
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-12T00:00:00Z,327690.8,as_offer_mwh,2026-02-12
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-20T00:00:00Z,383412.3,as_offer_mwh,2026-02-20
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-26T00:00:00Z,198741.8,energy_offer_mwh,2025-12-26
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-05T00:00:00Z,221087.2,energy_offer_mwh,2026-01-05
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-30T00:00:00Z,189513.4,energy_offer_mwh,2026-01-30
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-15T00:00:00Z,299.0,resources,2025-12-15
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-24T00:00:00Z,299.0,resources,2025-12-24
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-19T00:00:00Z,309.0,resources,2026-02-19
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-25T00:00:00Z,308.0,resources,2026-02-25
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-23T00:00:00Z,321424.1,as_offer_mwh,2025-12-23
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-10T00:00:00Z,354714.5,as_offer_mwh,2026-01-10
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-11T00:00:00Z,350634.4,as_offer_mwh,2026-01-11
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-17T00:00:00Z,378879.7,as_offer_mwh,2026-01-17
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-15T00:00:00Z,396596.3,as_offer_mwh,2026-02-15
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-16T00:00:00Z,396636.9,as_offer_mwh,2026-02-16
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-06T00:00:00Z,180927.0,energy_offer_mwh,2025-12-06
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-21T00:00:00Z,210663.5,energy_offer_mwh,2025-12-21
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-24T00:00:00Z,201136.0,energy_offer_mwh,2025-12-24
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-13T00:00:00Z,199909.2,energy_offer_mwh,2026-01-13
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-07T00:00:00Z,196150.6,energy_offer_mwh,2026-02-07
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-18T00:00:00Z,299.0,resources,2025-12-18
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-27T00:00:00Z,297.0,resources,2025-12-27
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-17T00:00:00Z,311.0,resources,2026-02-17
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-26T00:00:00Z,310.0,resources,2026-02-26
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-28T00:00:00Z,383123.8,as_offer_mwh,2026-01-28
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-08T00:00:00Z,402898.1,as_offer_mwh,2026-02-08
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-19T00:00:00Z,372537.6,as_offer_mwh,2026-02-19
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-14T00:00:00Z,225528.3,energy_offer_mwh,2025-12-14
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-31T00:00:00Z,212713.5,energy_offer_mwh,2025-12-31
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-02T00:00:00Z,218880.3,energy_offer_mwh,2026-01-02
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-12T00:00:00Z,200388.0,energy_offer_mwh,2026-01-12
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-15T00:00:00Z,200186.2,energy_offer_mwh,2026-01-15
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-08T00:00:00Z,206271.0,energy_offer_mwh,2026-02-08
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-23T00:00:00Z,190366.4,energy_offer_mwh,2026-02-23
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-19T00:00:00Z,298.0,resources,2025-12-19
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-30T00:00:00Z,299.0,resources,2025-12-30
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-02T00:00:00Z,301.0,resources,2026-01-02
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-04T00:00:00Z,302.0,resources,2026-01-04
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-07T00:00:00Z,299.0,resources,2026-01-07
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-14T00:00:00Z,305.0,resources,2026-01-14
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-16T00:00:00Z,304.0,resources,2026-01-16
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-21T00:00:00Z,304.0,resources,2026-01-21
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-23T00:00:00Z,310.0,resources,2026-02-23
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-06T00:00:00Z,352780.9,as_offer_mwh,2026-01-06
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-24T00:00:00Z,337979.0,as_offer_mwh,2026-01-24
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-11T00:00:00Z,399541.1,as_offer_mwh,2026-02-11
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-17T00:00:00Z,211986.4,energy_offer_mwh,2025-12-17
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-21T00:00:00Z,199567.6,energy_offer_mwh,2026-01-21
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-06T00:00:00Z,195314.7,energy_offer_mwh,2026-02-06
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-25T00:00:00Z,182194.6,energy_offer_mwh,2026-02-25
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-11T00:00:00Z,299.0,resources,2025-12-11
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-25T00:00:00Z,299.0,resources,2025-12-25
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-01T00:00:00Z,301.0,resources,2026-01-01
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-17T00:00:00Z,304.0,resources,2026-01-17
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-18T00:00:00Z,303.0,resources,2026-01-18
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-25T00:00:00Z,303.0,resources,2026-01-25
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-16T00:00:00Z,312.0,resources,2026-02-16
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-20T00:00:00Z,310.0,resources,2026-02-20
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-14T00:00:00Z,282959.1,as_offer_mwh,2025-12-14
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-16T00:00:00Z,283919.5,as_offer_mwh,2025-12-16
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-08T00:00:00Z,363790.8,as_offer_mwh,2026-01-08
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-10T00:00:00Z,217731.6,energy_offer_mwh,2025-12-10
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-15T00:00:00Z,228892.1,energy_offer_mwh,2025-12-15
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-22T00:00:00Z,210174.9,energy_offer_mwh,2025-12-22
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-08T00:00:00Z,210529.7,energy_offer_mwh,2026-01-08
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-19T00:00:00Z,199486.7,energy_offer_mwh,2026-01-19
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-21T00:00:00Z,176432.0,energy_offer_mwh,2026-02-21
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-22T00:00:00Z,188893.7,energy_offer_mwh,2026-02-22
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-12T00:00:00Z,299.0,resources,2025-12-12
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-13T00:00:00Z,305.0,resources,2026-01-13
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-11T00:00:00Z,343587.1,as_offer_mwh,2025-12-11
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-13T00:00:00Z,289631.5,as_offer_mwh,2025-12-13
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-15T00:00:00Z,293089.5,as_offer_mwh,2025-12-15
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-21T00:00:00Z,335239.6,as_offer_mwh,2025-12-21
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-20T00:00:00Z,371237.3,as_offer_mwh,2026-01-20
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-26T00:00:00Z,343020.0,as_offer_mwh,2026-01-26
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-01T00:00:00Z,378981.6,as_offer_mwh,2026-02-01
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-10T00:00:00Z,410103.0,as_offer_mwh,2026-02-10
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-17T00:00:00Z,411933.9,as_offer_mwh,2026-02-17
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-08T00:00:00Z,196535.7,energy_offer_mwh,2025-12-08
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-20T00:00:00Z,212605.9,energy_offer_mwh,2025-12-20
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-16T00:00:00Z,197009.0,energy_offer_mwh,2026-01-16
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-22T00:00:00Z,197880.3,energy_offer_mwh,2026-01-22
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-24T00:00:00Z,188519.8,energy_offer_mwh,2026-02-24
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-27T00:00:00Z,191965.1,energy_offer_mwh,2026-02-27
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-08T00:00:00Z,284.0,resources,2025-12-08
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-14T00:00:00Z,299.0,resources,2025-12-14
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-22T00:00:00Z,299.0,resources,2025-12-22
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-05T00:00:00Z,301.0,resources,2026-01-05
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-20T00:00:00Z,302.0,resources,2026-01-20
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-26T00:00:00Z,302.0,resources,2026-01-26
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-27T00:00:00Z,302.0,resources,2026-01-27
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-10T00:00:00Z,312.0,resources,2026-02-10
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-11T00:00:00Z,311.0,resources,2026-02-11
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-06T00:00:00Z,311995.9,as_offer_mwh,2025-12-06
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-08T00:00:00Z,356293.5,as_offer_mwh,2025-12-08
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-24T00:00:00Z,330065.6,as_offer_mwh,2025-12-24
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-04T00:00:00Z,371098.1,as_offer_mwh,2026-01-04
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-14T00:00:00Z,363501.0,as_offer_mwh,2026-01-14
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-04T00:00:00Z,375910.3,as_offer_mwh,2026-02-04
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-06T00:00:00Z,385514.4,as_offer_mwh,2026-02-06
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-07T00:00:00Z,191729.7,energy_offer_mwh,2025-12-07
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-19T00:00:00Z,214879.6,energy_offer_mwh,2025-12-19
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-07T00:00:00Z,213298.9,energy_offer_mwh,2026-01-07
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-20T00:00:00Z,200338.4,energy_offer_mwh,2026-01-20
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-03T00:00:00Z,193019.4,energy_offer_mwh,2026-02-03
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-10T00:00:00Z,201155.0,energy_offer_mwh,2026-02-10
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-14T00:00:00Z,179717.0,energy_offer_mwh,2026-02-14
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-07T00:00:00Z,279.0,resources,2025-12-07
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-23T00:00:00Z,305.0,resources,2026-01-23
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-28T00:00:00Z,302.0,resources,2026-01-28
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-20T00:00:00Z,342105.5,as_offer_mwh,2025-12-20
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-29T00:00:00Z,303730.8,as_offer_mwh,2025-12-29
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-21T00:00:00Z,386427.4,as_offer_mwh,2026-02-21
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-28T00:00:00Z,394845.2,as_offer_mwh,2026-02-28
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-30T00:00:00Z,196116.4,energy_offer_mwh,2025-12-30
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-08T00:00:00Z,299.0,resources,2026-01-08
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-12T00:00:00Z,304.0,resources,2026-01-12
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-15T00:00:00Z,305.0,resources,2026-01-15
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-22T00:00:00Z,301.0,resources,2026-01-22
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-03T00:00:00Z,305.0,resources,2026-02-03
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-06T00:00:00Z,308.0,resources,2026-02-06
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-21T00:00:00Z,308.0,resources,2026-02-21
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-09T00:00:00Z,335967.1,as_offer_mwh,2025-12-09
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-05T00:00:00Z,375745.2,as_offer_mwh,2026-01-05
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-12T00:00:00Z,358669.7,as_offer_mwh,2026-01-12
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-19T00:00:00Z,358635.2,as_offer_mwh,2026-01-19
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-24T00:00:00Z,396274.3,as_offer_mwh,2026-02-24
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-13T00:00:00Z,229474.3,energy_offer_mwh,2025-12-13
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-16T00:00:00Z,214457.9,energy_offer_mwh,2025-12-16
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-23T00:00:00Z,196885.1,energy_offer_mwh,2026-01-23
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-25T00:00:00Z,181265.5,energy_offer_mwh,2026-01-25
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-26T00:00:00Z,178613.5,energy_offer_mwh,2026-01-26
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-31T00:00:00Z,186038.0,energy_offer_mwh,2026-01-31
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-04T00:00:00Z,192984.4,energy_offer_mwh,2026-02-04
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-18T00:00:00Z,185095.2,energy_offer_mwh,2026-02-18
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-28T00:00:00Z,299.0,resources,2025-12-28
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-03T00:00:00Z,299.0,resources,2026-01-03
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-31T00:00:00Z,305.0,resources,2026-01-31
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-01T00:00:00Z,305.0,resources,2026-02-01
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-09T00:00:00Z,311.0,resources,2026-02-09
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-15T00:00:00Z,312.0,resources,2026-02-15
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-28T00:00:00Z,308.0,resources,2026-02-28
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-22T00:00:00Z,342669.2,as_offer_mwh,2025-12-22
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-27T00:00:00Z,326333.1,as_offer_mwh,2025-12-27
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-18T00:00:00Z,368213.4,as_offer_mwh,2026-01-18
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-05T00:00:00Z,372191.9,as_offer_mwh,2026-02-05
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-09T00:00:00Z,194399.2,energy_offer_mwh,2025-12-09
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-11T00:00:00Z,217916.3,energy_offer_mwh,2025-12-11
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-11T00:00:00Z,197944.8,energy_offer_mwh,2026-01-11
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-27T00:00:00Z,198406.2,energy_offer_mwh,2026-01-27
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-01T00:00:00Z,197518.0,energy_offer_mwh,2026-02-01
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-12T00:00:00Z,188354.9,energy_offer_mwh,2026-02-12
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-23T00:00:00Z,299.0,resources,2025-12-23
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-18T00:00:00Z,311.0,resources,2026-02-18
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-18T00:00:00Z,342134.8,as_offer_mwh,2025-12-18
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-31T00:00:00Z,370563.4,as_offer_mwh,2026-01-31
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-13T00:00:00Z,412155.4,as_offer_mwh,2026-02-13
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-10T00:00:00Z,196621.1,energy_offer_mwh,2026-01-10
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-17T00:00:00Z,198647.8,energy_offer_mwh,2026-01-17
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-29T00:00:00Z,189972.0,energy_offer_mwh,2026-01-29
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-02T00:00:00Z,192654.6,energy_offer_mwh,2026-02-02
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-26T00:00:00Z,185554.1,energy_offer_mwh,2026-02-26
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-10T00:00:00Z,291.0,resources,2025-12-10
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-16T00:00:00Z,299.0,resources,2025-12-16
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-20T00:00:00Z,299.0,resources,2025-12-20
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-09T00:00:00Z,300.0,resources,2026-01-09
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-02T00:00:00Z,304.0,resources,2026-02-02
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-24T00:00:00Z,310.0,resources,2026-02-24
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-10T00:00:00Z,323159.5,as_offer_mwh,2025-12-10
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-26T00:00:00Z,312626.4,as_offer_mwh,2025-12-26
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-28T00:00:00Z,329173.4,as_offer_mwh,2025-12-28
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-07T00:00:00Z,352299.1,as_offer_mwh,2026-01-07
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-09T00:00:00Z,370279.8,as_offer_mwh,2026-01-09
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-18T00:00:00Z,385437.5,as_offer_mwh,2026-02-18
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-12T00:00:00Z,227101.1,energy_offer_mwh,2025-12-12
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-23T00:00:00Z,207242.0,energy_offer_mwh,2025-12-23
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-27T00:00:00Z,194667.7,energy_offer_mwh,2025-12-27
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-06T00:00:00Z,215063.2,energy_offer_mwh,2026-01-06
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-05T00:00:00Z,186580.8,energy_offer_mwh,2026-02-05
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-01T00:00:00Z,372601.4,as_offer_mwh,2026-01-01
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-03T00:00:00Z,373579.9,as_offer_mwh,2026-01-03
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-22T00:00:00Z,361350.1,as_offer_mwh,2026-01-22
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-09T00:00:00Z,404946.2,as_offer_mwh,2026-02-09
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-14T00:00:00Z,416374.5,as_offer_mwh,2026-02-14
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-18T00:00:00Z,210053.5,energy_offer_mwh,2025-12-18
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-29T00:00:00Z,204436.0,energy_offer_mwh,2025-12-29
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-03T00:00:00Z,222475.3,energy_offer_mwh,2026-01-03
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-14T00:00:00Z,197750.2,energy_offer_mwh,2026-01-14
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-15T00:00:00Z,182621.1,energy_offer_mwh,2026-02-15
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-16T00:00:00Z,180780.1,energy_offer_mwh,2026-02-16
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-17T00:00:00Z,184263.8,energy_offer_mwh,2026-02-17
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-19T00:00:00Z,188496.1,energy_offer_mwh,2026-02-19
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-20T00:00:00Z,189684.5,energy_offer_mwh,2026-02-20
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-09T00:00:00Z,291.0,resources,2025-12-09
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-29T00:00:00Z,298.0,resources,2025-12-29
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-31T00:00:00Z,299.0,resources,2025-12-31
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-19T00:00:00Z,303.0,resources,2026-01-19
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-12T00:00:00Z,312.0,resources,2026-02-12
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-14T00:00:00Z,312.0,resources,2026-02-14
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-27T00:00:00Z,308.0,resources,2026-02-27
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-07T00:00:00Z,248082.6,as_offer_mwh,2025-12-07
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-25T00:00:00Z,310185.4,as_offer_mwh,2025-12-25
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-31T00:00:00Z,335756.5,as_offer_mwh,2025-12-31
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-13T00:00:00Z,360888.5,as_offer_mwh,2026-01-13
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-29T00:00:00Z,296634.4,as_offer_mwh,2026-01-29
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-07T00:00:00Z,386398.2,as_offer_mwh,2026-02-07
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-22T00:00:00Z,392811.6,as_offer_mwh,2026-02-22
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-02-26T00:00:00Z,387591.5,as_offer_mwh,2026-02-26
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-25T00:00:00Z,197101.5,energy_offer_mwh,2025-12-25
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-01T00:00:00Z,213792.7,energy_offer_mwh,2026-01-01
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-04T00:00:00Z,223404.0,energy_offer_mwh,2026-01-04
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-18T00:00:00Z,199435.7,energy_offer_mwh,2026-01-18
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-13T00:00:00Z,183618.8,energy_offer_mwh,2026-02-13
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-06T00:00:00Z,244.0,resources,2025-12-06
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-10T00:00:00Z,301.0,resources,2026-01-10
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-11T00:00:00Z,305.0,resources,2026-01-11
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-24T00:00:00Z,303.0,resources,2026-01-24
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-30T00:00:00Z,303.0,resources,2026-01-30
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-04T00:00:00Z,306.0,resources,2026-02-04
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-05T00:00:00Z,308.0,resources,2026-02-05
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2025-12-12T00:00:00Z,279614.2,as_offer_mwh,2025-12-12
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-21T00:00:00Z,354242.1,as_offer_mwh,2026-01-21
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-23T00:00:00Z,351013.2,as_offer_mwh,2026-01-23
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-27T00:00:00Z,384248.7,as_offer_mwh,2026-01-27
+ercot_storage_dam_offers_daily,ercot:esr_fleet,as_offer_mwh,2026-01-30T00:00:00Z,367722.4,as_offer_mwh,2026-01-30
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2025-12-28T00:00:00Z,197301.9,energy_offer_mwh,2025-12-28
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-01-09T00:00:00Z,216573.3,energy_offer_mwh,2026-01-09
+ercot_storage_dam_offers_daily,ercot:esr_fleet,energy_offer_mwh,2026-02-28T00:00:00Z,194110.0,energy_offer_mwh,2026-02-28
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-13T00:00:00Z,299.0,resources,2025-12-13
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-17T00:00:00Z,298.0,resources,2025-12-17
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-21T00:00:00Z,299.0,resources,2025-12-21
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2025-12-26T00:00:00Z,298.0,resources,2025-12-26
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-06T00:00:00Z,301.0,resources,2026-01-06
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-01-29T00:00:00Z,302.0,resources,2026-01-29
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-07T00:00:00Z,307.0,resources,2026-02-07
+ercot_storage_dam_offers_daily,ercot:esr_fleet,resources,2026-02-13T00:00:00Z,310.0,resources,2026-02-13

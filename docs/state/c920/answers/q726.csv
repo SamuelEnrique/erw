@@ -1,0 +1,31 @@
+# Chain 920, q726: In which state do homes buy the largest share of their gas from a supplier other than their utility?
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
+# Careful: EIA's share of the gas delivered to homes for the account of others (customer choice: bought from a marketer, carried by the utility), 2024, the newest year; EIA gives it in whole percents and only for the states with such a programme.
+# eia_gas_for_others_annual: Retrieved: 20261024T093008Z (UTC) by warehouse/connectors/eia_gas_for_others.py; 0 requests of 10
+# eia_gas_for_others_annual: Source: eia:natural-gas/cons/acct U.S. Energy Information Administration, Natural Gas Annual, natural gas delivered for the account of others (API v2, route natural-gas/cons/acct), https://api.eia.gov/v2/natural-gas/cons/acct/
+# eia_gas_for_others_annual: File holds 9245 rows, one snapshot; the previous file held 9245 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SAZ_PER,residential_share,2024-01-01T00:00:00Z,0.0,s24,AZ
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SCA_PER,residential_share,2024-01-01T00:00:00Z,0.04,s24,CA
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SCT_PER,residential_share,2024-01-01T00:00:00Z,0.03,s24,CT
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SDC_PER,residential_share,2024-01-01T00:00:00Z,0.28,s24,DC
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SFL_PER,residential_share,2024-01-01T00:00:00Z,0.07,s24,FL
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SGA_PER,residential_share,2024-01-01T00:00:00Z,0.88,s24,GA
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SIL_PER,residential_share,2024-01-01T00:00:00Z,0.1,s24,IL
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SIN_PER,residential_share,2024-01-01T00:00:00Z,0.03,s24,IN
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SKS_PER,residential_share,2024-01-01T00:00:00Z,0.0,s24,KS
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SKY_PER,residential_share,2024-01-01T00:00:00Z,0.02,s24,KY
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SMA_PER,residential_share,2024-01-01T00:00:00Z,0.01,s24,MA
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SMD_PER,residential_share,2024-01-01T00:00:00Z,0.18,s24,MD
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SMI_PER,residential_share,2024-01-01T00:00:00Z,0.04,s24,MI
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SMT_PER,residential_share,2024-01-01T00:00:00Z,0.0,s24,MT
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SNE_PER,residential_share,2024-01-01T00:00:00Z,0.12,s24,NE
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SNJ_PER,residential_share,2024-01-01T00:00:00Z,0.02,s24,NJ
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SNM_PER,residential_share,2024-01-01T00:00:00Z,0.0,s24,NM
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SNY_PER,residential_share,2024-01-01T00:00:00Z,0.19,s24,NY
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SOH_PER,residential_share,2024-01-01T00:00:00Z,0.84,s24,OH
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SPA_PER,residential_share,2024-01-01T00:00:00Z,0.11,s24,PA
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_STX_PER,residential_share,2024-01-01T00:00:00Z,0.0,s24,TX
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SVA_PER,residential_share,2024-01-01T00:00:00Z,0.1,s24,VA
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SWI_PER,residential_share,2024-01-01T00:00:00Z,0.0,s24,WI
+eia_gas_for_others_annual,eia_gas_for_others:NGA_EPG0_VF9_SWY_PER,residential_share,2024-01-01T00:00:00Z,0.33,s24,WY

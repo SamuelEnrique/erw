@@ -1,0 +1,134 @@
+{
+ "id": "elliott_run",
+ "kind": "run",
+ "title": "What a 2-hour Texas battery would have earned in Winter Storm Elliott, added up, 2022",
+ "titleLines": 3,
+ "source": "Source: the ERW's battery revenue model (battery_stack_stress_daily, battery_stack_monthly), from ERCOT's day-ahead prices. A 2-hour battery at ERCOT's hub average on the day-ahead schedule, $ a MW of power; not what any battery earned. January 2026 from battery_stack_monthly.",
+ "x": [
+  "19 December 2022",
+  "20 December 2022",
+  "21 December 2022",
+  "22 December 2022",
+  "23 December 2022",
+  "24 December 2022",
+  "25 December 2022",
+  "26 December 2022",
+  "27 December 2022",
+  "28 December 2022",
+  "29 December 2022"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "19 Dec"
+  },
+  {
+   "i": 5,
+   "label": "24 Dec"
+  },
+  {
+   "i": 10,
+   "label": "29 Dec"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 30000,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5000,
+   "label": "5,000"
+  },
+  {
+   "v": 10000,
+   "label": "10,000"
+  },
+  {
+   "v": 15000,
+   "label": "15,000"
+  },
+  {
+   "v": 20000,
+   "label": "20,000"
+  },
+  {
+   "v": 25000,
+   "label": "25,000"
+  },
+  {
+   "v": 30000,
+   "label": "$30,000"
+  }
+ ],
+ "series": [
+  {
+   "name": "Added up",
+   "tone": "cardinal",
+   "values": [
+    290.8177,
+    518.291,
+    707.019,
+    1044.5623,
+    6237.3664,
+    26854.3902,
+    27755.5138,
+    28387.1639,
+    28672.9533,
+    28877.095,
+    29122.3443
+   ]
+  }
+ ],
+ "ref": {
+  "v": 11329.8106,
+  "label": "All of January 2026: $11,330"
+ },
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "a MW of power,\nthe storm so far:"
+ },
+ "endWords": [
+  "11 days: $29,122,",
+  "71% of it on Christmas Eve"
+ ],
+ "endAt": {
+  "px": 0.44,
+  "py": 0.14
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q708",
+  "running_usd_per_mw": {
+   "2022-12-19": 290.8177,
+   "2022-12-20": 518.291,
+   "2022-12-21": 707.019,
+   "2022-12-22": 1044.5623,
+   "2022-12-23": 6237.3664,
+   "2022-12-24": 26854.3902,
+   "2022-12-25": 27755.5138,
+   "2022-12-26": 28387.1639,
+   "2022-12-27": 28672.9533,
+   "2022-12-28": 28877.095,
+   "2022-12-29": 29122.3443
+  },
+  "january_2026_usd_per_mw": 11329.8106
+ }
+}

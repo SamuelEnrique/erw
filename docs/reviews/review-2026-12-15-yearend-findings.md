@@ -635,6 +635,60 @@ Numbered on from item 95. Round Y35 was valid (Thanksgiving passed R4 in 3 of 3 
       - January's weight is the cold week; the post names no cause.
     - Films: `batjan_bars_x`, `batrev_bars_x` (square).
 
+## Added on 16 December: rounds Y36 and Y37 (Parts AL and AM)
+
+Numbered on from item 97. Both rounds were valid (Thanksgiving passed R4 in 3 of 3 draws, the negative control in none). Round Y36 kept three, round Y37 two, all for the trade.
+- Items 98 to 100: every film passes the film check, square and Reel; eleven first-five-second readers each said rightly what the chart measures (`docs/state/c920/posts/first5_y22y24.md`).
+- Items 101 and 102: six of their eight films pass the film check; seven first-five-second readers each said rightly what the chart measures (`docs/state/c920/posts/first5_y25y26.md`).
+- Stills and films are in `docs/research/motion/posts/c920/`.
+
+### For the trade
+
+98. **In February 2026, 41% of the energy Texas's batteries offered in real time was priced at $100 a MWh or less, against 9% of what they offered a day ahead. 48% of the real-time offers and 87% of the day-ahead were priced above $1,000.**
+    - Readers: every investor and engineer stopped in every draw; six would pass it on (round Y36).
+    - Careful:
+      - offers, not sales or awards;
+      - the day-ahead shares are each day's offered MWh summed over February's 28 days, the real-time shares the month's as the table gives them;
+      - why the batteries offer this way is not in the table (three engineers read the high day-ahead offers as a way to stay out of day-ahead energy while carrying reserves); the post says offers, not why;
+      - February 2026 is the one winter month both tables hold.
+    - Films: `offers_bars` and `offers_run`, square and Reel.
+
+99. **On 24 December 2022, in Winter Storm Elliott, a 2-hour battery at ERCOT's hub average, on the day-ahead schedule, would have earned $20,617 for each MW of power: $21,371 from reserves, less $754 lost on energy. That one day was 71% of its $29,122 over the storm's 11 days, and more than in any whole month of 2026 (January's $11,330 the most).**
+    - Readers: every investor and engineer stopped in every draw; three would pass it on (round Y36).
+    - Careful:
+      - a model, not any battery's books: at the hub, on the day-ahead schedule;
+      - nearly all of it reserves: the model lost $754 on energy that day;
+      - one day of a storm against ordinary months; the post says both;
+      - for Christmas Eve, the storm's fourth anniversary.
+    - Films: `elliott_bars` (Christmas Eve 2022 against each month of 2026) and `elliott_run` (the storm added up), square and Reel.
+
+100. **Of the batteries and gas-fired plants under construction or built and waiting to start in the US, batteries are 23.3 GW and gas 13.1 GW. Gas leads only among plants whose builders have not yet applied for approval: 39.7 GW against 20.2. Texas's grid has the most batteries planned, 24.2 GW against 17.4 GW of gas.**
+    - Readers: every investor and engineer stopped in every draw; four would pass it on (round Y36).
+    - Careful:
+      - nameplate GW: a 4-hour battery and a gas plant are not the same thing; the post makes no claim of equal worth;
+      - planned is not built; EIA's list of September 2026 is the newest held;
+      - the stages are EIA's statuses (under construction or built and waiting; approved; in review; not applied).
+    - Films: `pipe_bars`, `pipe_battery_map` and `pipe_gas_map`, square and Reel.
+
+101. **US batteries that began running in 2021 to 2025 had waited a median 50 months from asking to connect to the grid, against 26 months for those of 2016 to 2020 (88 and 15 completed projects). Gas plants: 45 months against 38.**
+    - Readers: every investor and engineer stopped in every draw; four would pass it on (round Y37).
+    - Careful:
+      - the early group is 15 batteries, and young: none waited over 52 months; the post says it is small;
+      - the grids are mixed: 8 of the 15 early batteries are PJM's; of the 88 later, 37 ERCOT's and 22 CAISO's;
+      - completed projects only: those still waiting or withdrawn are not in it;
+      - the gas plants' median rose too, so a longer queue is not batteries' alone.
+    - Films: `connwait_bars` (square and Reel) and `connwait_run` (square); the Reel of `connwait_run` stayed 27% empty and is not offered.
+
+102. **EIA's 2026 outlook, in its baseline case, has US electricity sales rising 5.4% from 2025 to 2030, from 4,069 to 4,290 TWh. The Texas Reliability Entity region adds the most, 41 TWh, three times the next, Florida's 14.**
+    - Readers: every investor stopped in every draw, the engineers in two of three; four would pass it on (round Y37).
+    - Careful:
+      - sales to customers, not use or demand;
+      - the Electricity Market Module's Texas Reliability Entity region, named so, not ERCOT;
+      - the Counterfactual Baseline case (AEO2026 names no Reference case); a projection;
+      - 32 of the region's 41 TWh come in 2026 in the outlook;
+      - four readers set it against the utilities' and grid operators' own, larger forecasts; no table the ERW holds carries those, and the post makes no comparison.
+    - Films: `outlook_run` (square and Reel) and `outlook_bars` (square); the Reel of `outlook_bars` stayed 34% to 45% empty and is not offered.
+
 ## Dropped, with the reason
 
 - **Texas added 3.6 times California's batteries.** It counts megawatts, not megawatt-hours: in stored energy, California's grid holds 1.8 times Texas's.
@@ -752,5 +806,8 @@ Numbered on from item 95. Round Y35 was valid (Thanksgiving passed R4 in 3 of 3 
 - **The SPP tile maps.** Four first-five-second readers took tiles not yet lit for zero. It is how every tile film of this chain moves.
 - **Canada twice, and not the same way.** Item 96 (the winter of 2025-26, the least of 18 on balance) and a dead finding of the seventh batch (Canada's net power to the US in 2026 almost three times 2025's, by calendar year) read the same table. Both are true: the winter was lean, the months since were not. Item 96 names its months in the title and the words under the figure; a post should not set it beside a calendar-year figure.
 - **No Reels for items 96 and 97 but `canwin_run`.** The other three were 32% to 40% empty.
+- **Batteries three times, in Texas.** Items 98 (offers), 99 (Elliott's Christmas Eve) and 97 (January's earnings) are Texas batteries; 99 and 97 read the same model and 99 draws January beside Christmas Eve. Post 99 on 24 December; 97 and 98 spaced from it.
+- **Planned batteries twice.** Item 100 (what is being built) and item 101 (how long the wait to connect has grown) are one subject from two ends; item 90 (Texas's connection agreements) is a third. Space them, or one post.
+- **The outlook's figure is sales.** Item 102 says sales, as EIA's Table 54 does; "demand" or "use" would be wrong (two engineers named it).
 
-How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of each later batch scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md`, `round_y9.md`, `round_y10.md`, `round_y11.md`, `round_y12.md`, `round_y13.md`, `round_y14.md`, `round_y15.md`, `round_y16.md` and `round_y17.md` to `round_y35.md`, and `docs/state/c920/posts/film_checks.md`.
+How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of each later batch scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md`, `round_y9.md`, `round_y10.md`, `round_y11.md`, `round_y12.md`, `round_y13.md`, `round_y14.md`, `round_y15.md`, `round_y16.md` and `round_y17.md` to `round_y37.md`, and `docs/state/c920/posts/film_checks.md`.

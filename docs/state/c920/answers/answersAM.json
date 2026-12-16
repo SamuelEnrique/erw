@@ -1,0 +1,2355 @@
+{
+ "built": "2026-12-16T16:39:49Z",
+ "tables": {
+  "ba_supply_monthly": [
+   "# Retrieved: 20261002T230348Z (UTC) by warehouse/derived/ba_supply.py",
+   "# Source: erw:ba_supply ERW derived table, who supplies a grid (docs/methods/grid_network.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_network.md",
+   "# File holds 158503 rows, 2019-01-01T00:00:00Z to 2026-09-01T00:00:00Z, rewritten by this run."
+  ],
+  "eia930_subba_demand_hourly_2024": [
+   "# Retrieved: 20261022T031528Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 726716 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_subba_demand_hourly_2019": [
+   "# Retrieved: 20261023T020315Z (UTC) by warehouse/connectors/eia930_subba.py; 56 requests of 89",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 687952 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2025": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1853441 rows, one snapshot; the previous file held 1856041 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2020": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1893320 rows, one snapshot; the previous file held 1928204 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_stations": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: erw:noaa_region_stations the ERW's choice of counties and stations, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md",
+   "# File holds 271 rows, one snapshot; the previous file held 271 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_wood_pellets_monthly": [
+   "# Retrieved: 20261021T235746Z (UTC) by warehouse/connectors/eia_wood_pellets.py; 0 requests of 13",
+   "# Source: eia:densified-biomass U.S. Energy Information Administration, Monthly Densified Biomass Fuel Report (API v2, routes densified-biomass/sales-and-price-by-region, export-sales-and-price, capacity-by-region), https://www.eia.gov/biofuels/biomass/",
+   "# File holds 2090 rows, one snapshot; the previous file held 1613 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_for_others_annual": [
+   "# Retrieved: 20261024T093008Z (UTC) by warehouse/connectors/eia_gas_for_others.py; 0 requests of 10",
+   "# Source: eia:natural-gas/cons/acct U.S. Energy Information Administration, Natural Gas Annual, natural gas delivered for the account of others (API v2, route natural-gas/cons/acct), https://api.eia.gov/v2/natural-gas/cons/acct/",
+   "# File holds 9245 rows, one snapshot; the previous file held 9245 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nuclear_fleet_status": [
+   "# Retrieved: 20261215T175632Z (UTC), computed from the tables held; no request was made.",
+   "# Source: eia:nuclear-outages U.S. Energy Information Administration, Status of U.S. Nuclear Outages (from the NRC's power reactor status reports); EIA-860M",
+   "# File holds 15048 rows, one snapshot; the previous file held 15048 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "node_basis_summary": [
+   "# Retrieved: 20261215T173222Z (UTC) by warehouse/derived/node_basis.py",
+   "# Source: erw:node_basis ERW derived table, the node basis (docs/methods/node_basis.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/node_basis.md",
+   "# File holds 1428 rows, 2025-10-01T00:00:00Z to 2026-12-01T00:00:00Z. This run wrote 1428 rows: 1428 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "predict_demand_backtest": [
+   "# Retrieved: 20261215T222703Z (UTC) by warehouse/predict/predict_backtest_tables.py, from runs/predict_out/predict_demand_backtest.csv (written by warehouse/predict/run.py and price_hubs.py in the data machine's daily run)",
+   "# Source: erw:predict the ERW's own forecast, from public EIA-930 demand and the operators' public hub prices, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict.md",
+   "# File holds 2222434 rows, one snapshot; the previous file held 2222244 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "predict_price_backtest": [
+   "# Retrieved: 20261215T222703Z (UTC) by warehouse/predict/predict_backtest_tables.py, from runs/predict_out/predict_price_backtest.csv, predict_price_hubs_backtest.csv (written by warehouse/predict/run.py and price_hubs.py in the data machine's daily run)",
+   "# Source: erw:predict the ERW's own forecast, from public EIA-930 demand and the operators' public hub prices, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict_price.md",
+   "# File holds 173606 rows, one snapshot; the previous file held 173606 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "constraints_binding_hourly": [
+   "# Retrieved: 20261216T025746Z (UTC) by warehouse/connectors/grid_congestion.py",
+   "# Source: spp:DA-BC Day-Ahead Binding Constraints, https://portal.spp.org/pages/da-binding-constraints; caiso:PRC_NOMOGRAM OASIS Nomogram/Branch Shadow Prices, day-ahead market (DAM), https://oasis.caiso.com/mrioasis/logon.do",
+   "# File holds 1819262 rows, 2014-03-01T06:00:00Z to 2026-12-16T07:00:00Z (caiso_dam: 493258 rows, 2015-01-01T13:00:00Z to 2026-12-16T07:00:00Z, 3824 entities; spp_dam: 1326004 rows, 2014-03-01T06:00:00Z to 2026-12-16T05:00:00Z, 12643 entities). This run wrote 4947 rows: 0 new, 4947 replacing earlier rows with the same (entity, variable, ts_utc); 1814315 rows are kept from earlier runs. Per row, sou"
+  ],
+  "ai_energy_published": [
+   "# Retrieved: the publications 2026-11-19T12:24:38Z to 2026-11-19T13:53:18Z; built 20261119T135356Z (UTC) by warehouse/connectors/ai_energy_published.py",
+   "# Source: erw:ai_energy_published the publications named per row (source_url), saved at warehouse/raw/ai_energy_published/ with their sha256: https://arxiv.org/abs/1906.02243; https://arxiv.org/abs/2104.10350; https://arxiv.org/abs/2204.05149; https://arxiv.org/abs/2211.02001; https://arxiv.org/abs/2311.16863; https://arxiv.org/abs/2508.15734; https://blog.samaltman.com/the-gentle-singularity; htt",
+   "# File holds 23 rows, one snapshot; the previous file held 22 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "interconnection_durations": [
+   "# Retrieved: 20261022T094656Z (UTC), computed from the tables held; no request was made.",
+   "# Source: lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics",
+   "# File holds 3098 rows, one snapshot; the previous file held 3098 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "caiso_interconnection_queue": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T153310Z (UTC) by warehouse/connectors/iso_queues.py via gridstatus 0.36.0 CAISO.get_interconnection_queue",
+   "# Source: caiso:interconnection_queue CAISO Public Queue Report, https://www.caiso.com/documents/publicqueuereport.xlsx",
+   "# File holds 2278 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_node_planned_generation": [
+   "# Source: ercot:interconnection_queue Electric Reliability Council of Texas (ERCOT), GIS report; eia:eia860m U.S. Energy Information Administration, Form EIA-860M; ercot:cdr ERCOT, Capacity, Demand and Reserves Report (the nodes' counties, through ercot_node_places)",
+   "# File holds 569 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_aeo_emm_regions": [
+   "# Retrieved: 20261023T081725Z (UTC) by warehouse/connectors/eia_aeo_regions.py; 0 requests of 17",
+   "# Source: eia:aeo_regions U.S. Energy Information Administration, Annual Energy Outlook 2026, Table 54 (API v2, route aeo/2026, tableId 62), https://www.eia.gov/outlooks/aeo/",
+   "# File holds 75712 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia861_short_form": [
+   "# Retrieved: 20261023T034323Z (UTC) by warehouse/connectors/eia861_short_form.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:short_form U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Short_Form_<year>.xlsx, Form EIA-861S), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 44170 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia861_distributed_generation": [
+   "# Retrieved: 20261023T053132Z (UTC) by warehouse/connectors/eia861_distributed_generation.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:distributed_generation U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Non_Net_Metering_Distributed_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 179161 rows, one snapshot; the previous file held 179161 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q721",
+   "question": "Which grid leaned most on its neighbours' power last December, and is that the same grid as in July?",
+   "status": "answered",
+   "sentence": "In December 2024 California's grid (CISO) leaned most on its neighbours of the seven ISO grids: 25.4% of its demand came in, net, from them; in July 2025 New York's (NYIS), 13.1%, against California's 9.6%.",
+   "figures": {
+    "top_iso_2024-12": "CISO",
+    "top_iso_2025-07": "NYIS",
+    "top_iso_share_pct_2024-12": 25.3942,
+    "top_iso_share_pct_2025-07": 13.1381,
+    "thin_bas_2025-11": 81,
+    "bas_2025-11": 81,
+    "thin_bas_2025-12": 81,
+    "bas_2025-12": 81,
+    "isos_2024-12": "CISO,ERCO,ISNE,MISO,NYIS,PJM,SWPP",
+    "share_pct_CISO_2024-12": 25.3942,
+    "share_pct_ERCO_2024-12": 0.0744,
+    "share_pct_ISNE_2024-12": 19.0789,
+    "share_pct_MISO_2024-12": 1.3952,
+    "share_pct_NYIS_2024-12": 11.811,
+    "share_pct_PJM_2024-12": -3.7686,
+    "share_pct_SWPP_2024-12": -0.3613,
+    "bas_whole_2024-12": 72,
+    "bas_thin_2024-12": 8,
+    "top_ba_mwh_2024-12": "CAL",
+    "top_ba_net_import_mwh_2024-12": 4901136.0,
+    "isos_2025-07": "CISO,ERCO,ISNE,MISO,NYIS,PJM,SWPP",
+    "share_pct_CISO_2025-07": 9.5664,
+    "share_pct_ERCO_2025-07": 0.069,
+    "share_pct_ISNE_2025-07": 3.7809,
+    "share_pct_MISO_2025-07": 3.5725,
+    "share_pct_NYIS_2025-07": 13.1381,
+    "share_pct_PJM_2025-07": -4.5175,
+    "share_pct_SWPP_2025-07": -1.185,
+    "bas_whole_2025-07": 71,
+    "bas_thin_2025-07": 10,
+    "top_ba_mwh_2025-07": "MIDW",
+    "top_ba_net_import_mwh_2025-07": 2837530.0
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_iso_2024-12",
+     "sh202412"
+    ],
+    [
+     "argmax",
+     "top_iso_2025-07",
+     "sh202507"
+    ],
+    [
+     "max",
+     "top_iso_share_pct_2024-12",
+     "sh202412"
+    ],
+    [
+     "max",
+     "top_iso_share_pct_2025-07",
+     "sh202507"
+    ]
+   ],
+   "tables": [
+    "ba_supply_monthly"
+   ],
+   "careful": "Answered in part. A share of demand is held for the seven ISO grids only (CISO, ERCO, ISNE, MISO, NYIS, PJM, SWPP): their net imports from their neighbours (the sum over the pairs, EIA's Eastern days held) over their demand. Elsewhere the net imports are in MWh only. November and December 2025 are thin months for every balancing area in the table (about ten days held of each), so last December is December 2024, set against July 2025.",
+   "note": ""
+  },
+  {
+   "id": "q722",
+   "question": "Which piece of a big grid empties most on Christmas Day, against the same hours of an ordinary December weekday?",
+   "status": "answered",
+   "sentence": "On Christmas Day 2024 the sub-region East (Electric Reliability Council of Texas, Inc.) used 27% less power than on an ordinary December weekday, the largest drop of 83 sub-regions; the median drop was 7%, and 11 used more.",
+   "figures": {
+    "xmas_mwh_all": 6755565.0,
+    "weekday_mwh_all": 7680754.533333333,
+    "all_change_pct": -12.045555281296238,
+    "weekdays": 15,
+    "subbas": 83,
+    "subbas_left_out": 0,
+    "top": "eia930_subba:ERCO:EAST",
+    "top_drop_pct": 26.777028475325228,
+    "top_mean_mw": 1684.6944444444443,
+    "big_subbas": 60,
+    "top_big": "eia930_subba:ERCO:EAST",
+    "top_big_drop_pct": 26.777028475325228,
+    "median_drop_pct": 7.444426948907701,
+    "rose": 11,
+    "top_name": "East (Electric Reliability Council of Texas, Inc.)",
+    "rank1": "eia930_subba:ERCO:EAST",
+    "rank1_drop_pct": 26.777028475325228,
+    "rank1_name": "East (Electric Reliability Council of Texas, Inc.)",
+    "rank2": "eia930_subba:PJM:EKPC",
+    "rank2_drop_pct": 24.93630946745814,
+    "rank2_name": "East Kentucky Power Cooperative zone (PJM Interconnection, LLC)",
+    "rank3": "eia930_subba:PJM:DAY",
+    "rank3_drop_pct": 24.357160207744542,
+    "rank3_name": "Dayton Power & Light zone (PJM Interconnection, LLC)",
+    "rank4": "eia930_subba:MISO:0006",
+    "rank4_drop_pct": 23.801403919716456,
+    "rank4_name": "Zone 6 (Midcontinent Independent System Operator, Inc.)",
+    "rank5": "eia930_subba:PJM:DEOK",
+    "rank5_drop_pct": 21.931025772558222,
+    "rank5_name": "Duke Energy Ohio/Kentucky zone (PJM Interconnection, LLC)"
+   },
+   "spec": [
+    [
+     "sum",
+     "xmas_mwh_all",
+     "x24"
+    ],
+    [
+     "sum",
+     "weekday_mwh_all",
+     "o24"
+    ],
+    [
+     "pct",
+     "all_change_pct",
+     "xmas_mwh_all",
+     "weekday_mwh_all"
+    ]
+   ],
+   "tables": [
+    "eia930_subba_demand_hourly_2024"
+   ],
+   "careful": "EIA-930's sub-regions of the balancing authorities: Christmas Day 2024 (the Eastern day, EIA's day) against the mean of the 15 weekdays of 2 to 20 December 2024, each day with all 24 hours held. A rise is a negative drop.",
+   "note": ""
+  },
+  {
+   "id": "q723",
+   "question": "Has the Christmas dip in those pieces of the grid grown or shrunk since 2019?",
+   "status": "answered",
+   "sentence": "Shrunk: in the 71 sub-regions whole in both years, the median Christmas Day drop against December weekdays was 11.8% in 2019 and 6.6% in 2024; 21 had a deeper dip in 2024.",
+   "figures": {
+    "subbas_both": 71,
+    "median_drop_pct_2019": 11.847214906101854,
+    "median_drop_pct_2024": 6.64263903489013,
+    "deeper_2024": 21
+   },
+   "spec": [
+    [
+     "count",
+     "subbas_both",
+     "d24"
+    ]
+   ],
+   "tables": [
+    "eia930_subba_demand_hourly_2019",
+    "eia930_subba_demand_hourly_2024"
+   ],
+   "careful": "The same measure as q722 for 2019 and 2024, for the sub-regions whole in both years. The dip depends on the weather of the days compared as well as on the holiday; no weather is held here.",
+   "note": ""
+  },
+  {
+   "id": "q724",
+   "question": "How cold was New Year's Day 2025 in each grid region, against New Year's Day 2020?",
+   "status": "answered",
+   "sentence": "On New Year's Day 2025 the Midwest region was the coldest of 13, 32.5 F (2020: 34.2 F), and Florida the warmest, 68.0 F; 6 regions were colder than in 2020.",
+   "figures": {
+    "coldest_2025": "MIDW",
+    "warmest_2025": "FLA",
+    "regions_both": 13,
+    "regions": 13,
+    "mean_f_CAL_2020": 54.56363943136362,
+    "mean_f_CAR_2020": 44.98724531303749,
+    "mean_f_CENT_2020": 41.99024719850248,
+    "mean_f_FLA_2020": 63.143740340900194,
+    "mean_f_MIDA_2020": 36.50010273830103,
+    "mean_f_MIDW_2020": 34.21212844378243,
+    "mean_f_NE_2020": 35.755878461316215,
+    "mean_f_NW_2020": 43.465197988625,
+    "mean_f_NY_2020": 36.59122361195,
+    "mean_f_SE_2020": 45.444772904235236,
+    "mean_f_SW_2020": 47.35663965365001,
+    "mean_f_TEN_2020": 42.396117628475,
+    "mean_f_TEX_2020": 52.50809361983094,
+    "mean_f_CAL_2025": 52.7248106503019,
+    "mean_f_CAR_2025": 48.905228514424984,
+    "mean_f_CENT_2025": 34.13435913459358,
+    "mean_f_FLA_2025": 67.99017595434648,
+    "mean_f_MIDA_2025": 39.37722567028476,
+    "mean_f_MIDW_2025": 32.52563547206229,
+    "mean_f_NE_2025": 43.390814015016865,
+    "mean_f_NW_2025": 36.88331897795,
+    "mean_f_NY_2025": 44.392368159425004,
+    "mean_f_SE_2025": 45.88111844028619,
+    "mean_f_SW_2025": 54.6236798876,
+    "mean_f_TEN_2025": 39.28513711782501,
+    "mean_f_TEX_2025": 50.0661102809611,
+    "colder_2025": 6
+   },
+   "spec": [
+    [
+     "argmin",
+     "coldest_2025",
+     "t2025"
+    ],
+    [
+     "argmax",
+     "warmest_2025",
+     "t2025"
+    ],
+    [
+     "count",
+     "regions_both",
+     "t2025"
+    ]
+   ],
+   "tables": [
+    "noaa_region_station_hourly_2025",
+    "noaa_region_station_hourly_2020",
+    "noaa_region_stations"
+   ],
+   "careful": "Answered with the ERW's region weather: each station's own local standard day of 1 January (its x_lst_offset), all 24 hours held, weighted by its counties' population weights in noaa_region_stations (the table that places each station in an EIA region), renormalized over the stations held.",
+   "note": ""
+  },
+  {
+   "id": "q725",
+   "question": "Does the price of wood pellets for home heating rise in winter: January against July?",
+   "status": "answered",
+   "sentence": "A little: January's price was above July's in 8 of 10 years, by $4.38 a ton on average; winter months averaged $193 a ton against $187 in summer.",
+   "figures": {
+    "jan_mean": 188.122,
+    "jul_mean": 183.73899999999998,
+    "mean_jan_minus_jul": 4.383000000000038,
+    "years_jan_jul": 10,
+    "months_held": 125,
+    "first_month": "2016-01",
+    "last_month": "2026-05",
+    "years_jan_higher": 8,
+    "jan_2016": 162.25,
+    "jul_2016": 160.7,
+    "jan_2017": 157.27,
+    "jul_2017": 146.92,
+    "jan_2018": 154.76,
+    "jul_2018": 146.83,
+    "jan_2019": 162.44,
+    "jul_2019": 163.68,
+    "jan_2020": 173.27,
+    "jul_2020": 168.57,
+    "jan_2021": 195.58,
+    "jul_2021": 190.67,
+    "jan_2022": 196.05,
+    "jul_2022": 200.87,
+    "jan_2023": 217.92,
+    "jul_2023": 216.77,
+    "jan_2024": 226.72,
+    "jul_2024": 216.96,
+    "jan_2025": 234.96,
+    "jul_2025": 225.42,
+    "jan_2026": 242.02,
+    "winter_mean": 193.168125,
+    "summer_mean": 187.09366666666668
+   },
+   "spec": [
+    [
+     "mean",
+     "jan_mean",
+     "jan"
+    ],
+    [
+     "mean",
+     "jul_mean",
+     "jul"
+    ],
+    [
+     "diff",
+     "mean_jan_minus_jul",
+     "jan_mean",
+     "jul_mean"
+    ],
+    [
+     "count",
+     "years_jan_jul",
+     "jan"
+    ]
+   ],
+   "tables": [
+    "eia_wood_pellets_monthly"
+   ],
+   "careful": "EIA's densified biomass survey: the average domestic price of pellets sold in the US, USD a short ton, each month held (January 2016 to May 2026; a figure EIA withholds has no row). It is the sellers' price, not a household's delivered price.",
+   "note": ""
+  },
+  {
+   "id": "q726",
+   "question": "In which state do homes buy the largest share of their gas from a supplier other than their utility?",
+   "status": "answered",
+   "sentence": "Georgia: 88% of the gas its homes used in 2024 was bought from a supplier other than the utility; 2 of the 24 states with a figure were over half.",
+   "figures": {
+    "top_state": "GA",
+    "top_share": 0.88,
+    "states_2024": 24,
+    "states_over_half": 2
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_state",
+     "s24"
+    ],
+    [
+     "max",
+     "top_share",
+     "s24"
+    ],
+    [
+     "count",
+     "states_2024",
+     "s24"
+    ]
+   ],
+   "tables": [
+    "eia_gas_for_others_annual"
+   ],
+   "careful": "EIA's share of the gas delivered to homes for the account of others (customer choice: bought from a marketer, carried by the utility), 2024, the newest year; EIA gives it in whole percents and only for the states with such a programme.",
+   "note": ""
+  },
+  {
+   "id": "q727",
+   "question": "Across the country, has that share of home gas grown or shrunk in ten years?",
+   "status": "answered",
+   "sentence": "Shrunk: 14% of the country's home gas was bought from other suppliers in 2014 and 12% in 2024; the volume fell 28%.",
+   "figures": {
+    "us_share_2014": 0.14,
+    "us_share_2024": 0.12,
+    "us_for_others_mmcf_2014": 733941.0,
+    "us_for_others_mmcf_2024": 532042.0,
+    "for_others_change_pct": -27.508886954128464,
+    "share_years": "2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024"
+   },
+   "spec": [
+    [
+     "val",
+     "us_share_2014",
+     "sh2014"
+    ],
+    [
+     "val",
+     "us_share_2024",
+     "sh2024"
+    ],
+    [
+     "val",
+     "us_for_others_mmcf_2014",
+     "vo2014"
+    ],
+    [
+     "val",
+     "us_for_others_mmcf_2024",
+     "vo2024"
+    ],
+    [
+     "pct",
+     "for_others_change_pct",
+     "us_for_others_mmcf_2024",
+     "us_for_others_mmcf_2014"
+    ]
+   ],
+   "tables": [
+    "eia_gas_for_others_annual"
+   ],
+   "careful": "EIA's US share (whole percents) and volume (MMcf) of home gas delivered for the account of others, 2014 and 2024.",
+   "note": ""
+  },
+  {
+   "id": "q728",
+   "question": "How much of the nuclear fleet's capacity was out in long outages in 2025, against 2020?",
+   "status": "answered",
+   "sentence": "In 2025 8.8% of the fleet's capacity was out over the year, against 9.1% in 2020, with 94 reactors against 95.",
+   "figures": {
+    "outage_share_2020": 0.0906,
+    "outage_share_2025": 0.0882,
+    "capacity_mw_2020": 99341.6,
+    "capacity_mw_2025": 99219.8,
+    "reactors_2020": 95.0,
+    "reactors_2025": 94.0
+   },
+   "spec": [
+    [
+     "val",
+     "outage_share_2020",
+     "outage_share_2020"
+    ],
+    [
+     "val",
+     "outage_share_2025",
+     "outage_share_2025"
+    ],
+    [
+     "val",
+     "capacity_mw_2020",
+     "capacity_mw_2020"
+    ],
+    [
+     "val",
+     "capacity_mw_2025",
+     "capacity_mw_2025"
+    ],
+    [
+     "val",
+     "reactors_2020",
+     "reactors_2020"
+    ],
+    [
+     "val",
+     "reactors_2025",
+     "reactors_2025"
+    ]
+   ],
+   "tables": [
+    "nuclear_fleet_status"
+   ],
+   "careful": "Answered in part: the fleet's share of capacity out over the year (outage_share) for the country; the table counts long outages (14 or more full-outage days in a row) by reactor, not the capacity out in them, so that share is not given.",
+   "note": ""
+  },
+  {
+   "id": "q729",
+   "question": "Which grid has gained the most nuclear capacity from uprates and restarts since 2015?",
+   "status": "answered",
+   "sentence": "The SOCO grid gained the most nuclear capacity, 2,262 MW from 2015 to 2025 (new reactors are in it); by rises in existing reactors' ratings PJM led, 971 MW of 2,340 MW in the country since 2015.",
+   "figures": {
+    "us_grids_2015_mw": 101207.2,
+    "us_grids_2025_mw": 99219.8,
+    "grids": 16,
+    "top_grid_net": "SOCO",
+    "top_grid_net_mw": 2262.0,
+    "grids_lower_2025": 3,
+    "top_grid_rises": "PJM",
+    "top_grid_rises_mw": 971.1,
+    "us_rises_mw": 2339.7
+   },
+   "spec": [
+    [
+     "sum",
+     "us_grids_2015_mw",
+     "c2015"
+    ],
+    [
+     "sum",
+     "us_grids_2025_mw",
+     "c2025"
+    ]
+   ],
+   "tables": [
+    "nuclear_fleet_status"
+   ],
+   "careful": "Answered in part: the table does not mark a restart. Each grid's capacity in 2025 against 2015 (new reactors and closures are in it), and each reactor's rises in rated capacity (its positive capacity_change_mw), 2015 to 2026, summed by its grid.",
+   "note": ""
+  },
+  {
+   "id": "q730",
+   "question": "How far do Texas's settlement points stray from the hub's price in December, against July?",
+   "status": "answered",
+   "sentence": "Further in December: the middle 80% of ERCOT's nodes ran from $-5.01 to $12.60 a MWh off the hub in December 2025, a span of $17.61, against $7.26 in July 2026 (2.4 times).",
+   "figures": {
+    "basis_p10_2025-12": -5.0056,
+    "basis_p10_2026-07": -4.9791,
+    "basis_p50_2025-12": -1.0206,
+    "basis_p50_2026-07": 0.1755,
+    "basis_p90_2025-12": 12.6001,
+    "basis_p90_2026-07": 2.2825,
+    "points_2025-12": 806.0,
+    "points_2026-07": 852.0,
+    "days_2025-12": 31.0,
+    "days_2026-07": 31.0,
+    "spread_4h_p50_2025-12": 41.5098,
+    "spread_4h_p50_2026-07": 37.4245,
+    "hub_spread_4h_2025-12": 38.9648,
+    "hub_spread_4h_2026-07": 35.4354,
+    "p90_minus_p10_2025-12": 17.6057,
+    "p90_minus_p10_2026-07": 7.2616,
+    "spread_dec_over_jul": 2.4244932246336894
+   },
+   "spec": [
+    [
+     "val",
+     "basis_p10_2025-12",
+     "basis_p10_2025-12"
+    ],
+    [
+     "val",
+     "basis_p10_2026-07",
+     "basis_p10_2026-07"
+    ],
+    [
+     "val",
+     "basis_p50_2025-12",
+     "basis_p50_2025-12"
+    ],
+    [
+     "val",
+     "basis_p50_2026-07",
+     "basis_p50_2026-07"
+    ],
+    [
+     "val",
+     "basis_p90_2025-12",
+     "basis_p90_2025-12"
+    ],
+    [
+     "val",
+     "basis_p90_2026-07",
+     "basis_p90_2026-07"
+    ],
+    [
+     "val",
+     "points_2025-12",
+     "points_2025-12"
+    ],
+    [
+     "val",
+     "points_2026-07",
+     "points_2026-07"
+    ],
+    [
+     "val",
+     "days_2025-12",
+     "days_2025-12"
+    ],
+    [
+     "val",
+     "days_2026-07",
+     "days_2026-07"
+    ],
+    [
+     "val",
+     "spread_4h_p50_2025-12",
+     "spread_4h_p50_2025-12"
+    ],
+    [
+     "val",
+     "spread_4h_p50_2026-07",
+     "spread_4h_p50_2026-07"
+    ],
+    [
+     "val",
+     "hub_spread_4h_2025-12",
+     "hub_spread_4h_2025-12"
+    ],
+    [
+     "val",
+     "hub_spread_4h_2026-07",
+     "hub_spread_4h_2026-07"
+    ],
+    [
+     "diff",
+     "p90_minus_p10_2025-12",
+     "basis_p90_2025-12",
+     "basis_p10_2025-12"
+    ],
+    [
+     "diff",
+     "p90_minus_p10_2026-07",
+     "basis_p90_2026-07",
+     "basis_p10_2026-07"
+    ],
+    [
+     "ratio",
+     "spread_dec_over_jul",
+     "p90_minus_p10_2025-12",
+     "p90_minus_p10_2026-07"
+    ]
+   ],
+   "tables": [
+    "node_basis_summary"
+   ],
+   "careful": "ERCOT's resource nodes in the day-ahead market: each node's mean daily basis to the hub average over the month, then the nodes' 10th, 50th and 90th percentiles; December 2025 and July 2026 (the table holds October 2025 to October 2026).",
+   "note": ""
+  },
+  {
+   "id": "q731",
+   "question": "How far off was the ERW's own forecast of demand on Thanksgiving and Christmas Day, against ordinary days?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds the ERW's forecasts of demand and their bands only, not what happened, so how far off they were cannot be measured from it.",
+   "figures": {
+    "refused": "the backtest holds the forecasts and their bands, not the demand that happened"
+   },
+   "spec": [],
+   "tables": [
+    "predict_demand_backtest"
+   ],
+   "careful": "Refused as asked: the backtest table holds the ERW's forecasts and their bands (x_lo, x_hi), not the demand that happened, so no error is measured from it.",
+   "note": ""
+  },
+  {
+   "id": "q732",
+   "question": "Is the ERW's own price forecast further off in winter than in summer?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds the ERW's forecasts of prices and their bands only, not what happened, so how far off they were cannot be measured from it.",
+   "figures": {
+    "refused": "the backtest holds the forecasts and their bands, not the prices that happened"
+   },
+   "spec": [],
+   "tables": [
+    "predict_price_backtest"
+   ],
+   "careful": "Refused as asked: the backtest table holds the ERW's forecasts and their bands (x_lo, x_hi), not the prices that happened, so no error is measured from it.",
+   "note": ""
+  },
+  {
+   "id": "q733",
+   "question": "Which of California's transmission limits bound for the most hours last December, and at what cost a MWh?",
+   "status": "answered",
+   "sentence": "CAISO's limit 22208_EL CAJON_69.0_22408_LOSCOCHS_69.0_BR_1 _1 (El Cajon to Loscochs, 69 kV) bound in 699 of December 2025's 744 hours, at a mean shadow price of $97.43 a MWh; 57 of CAISO's limits bound that month.",
+   "figures": {
+    "top_hours": 699,
+    "top_mean_usd": 97.42595389127324,
+    "constraints": 57,
+    "top": "22208_EL CAJON_69.0_22408_LOSCOCHS_69.0_BR_1 _1",
+    "all_hours_any": 744
+   },
+   "spec": [
+    [
+     "count",
+     "top_hours",
+     "top"
+    ],
+    [
+     "mean",
+     "top_mean_usd",
+     "top"
+    ]
+   ],
+   "tables": [
+    "constraints_binding_hourly"
+   ],
+   "careful": "CAISO's day-ahead binding constraints, the hours of December 2025 (Pacific days). A constraint the operator lists under several causes in an hour is counted once, at the highest of its shadow prices that hour. A shadow price is the value of a MW more on the limit, not a cost anyone paid.",
+   "note": ""
+  },
+  {
+   "id": "q734",
+   "question": "How much energy does one question to an AI chatbot use, from the lowest published figure to the highest?",
+   "status": "answered",
+   "sentence": "The published figures for the energy of one prompt or query run from 0.10 Wh (ai_energy:google_2025_3,ai_energy:luccioni_2024_3) to 0.34 Wh (ai_energy:openai_2025_1), 4 figures in all, each on its publisher's own basis.",
+   "figures": {
+    "lowest_wh": 0.1,
+    "highest_wh": 0.34,
+    "highest_id": "ai_energy:openai_2025_1",
+    "single_figures": 4,
+    "per1000_figures": 2,
+    "wh_per_inference_ai_energy:luccioni_2024_1": 0.047,
+    "wh_per_inference_ai_energy:luccioni_2024_2": 2.9,
+    "lowest_ids": "ai_energy:google_2025_3,ai_energy:luccioni_2024_3"
+   },
+   "spec": [
+    [
+     "min",
+     "lowest_wh",
+     "one"
+    ],
+    [
+     "max",
+     "highest_wh",
+     "one"
+    ],
+    [
+     "argmax",
+     "highest_id",
+     "one"
+    ],
+    [
+     "count",
+     "single_figures",
+     "one"
+    ],
+    [
+     "count",
+     "per1000_figures",
+     "k"
+    ]
+   ],
+   "tables": [
+    "ai_energy_published"
+   ],
+   "careful": "The figures printed for the energy of one prompt, query or inference, as each publisher measured it (their bases differ: a median prompt, an average query, a study's own models); the study figures per 1,000 inferences are divided by 1,000 and kept apart.",
+   "note": ""
+  },
+  {
+   "id": "q735",
+   "question": "How long do batteries wait from asking to connect to switching on, against gas plants, and is the wait longer than five years ago?",
+   "status": "answered",
+   "sentence": "Batteries that began running in 2021 to 2025 had waited a median 50 months from asking to connect, against 26 months for those of 2016 to 2020 (15 projects); gas plants 45 against 38.",
+   "figures": {
+    "n_Battery_2016_2020": 15,
+    "n_Battery_2021_2025": 88,
+    "n_Gas_2016_2020": 216,
+    "n_Gas_2021_2025": 100,
+    "median_months_Battery_2016_2020": 25.8,
+    "median_months_Battery_2021_2025": 50.2,
+    "median_months_Gas_2016_2020": 37.650000000000006,
+    "median_months_Gas_2021_2025": 45.15
+   },
+   "spec": [
+    [
+     "count",
+     "n_Battery_2016_2020",
+     "Battery_2016_2020"
+    ],
+    [
+     "count",
+     "n_Battery_2021_2025",
+     "Battery_2021_2025"
+    ],
+    [
+     "count",
+     "n_Gas_2016_2020",
+     "Gas_2016_2020"
+    ],
+    [
+     "count",
+     "n_Gas_2021_2025",
+     "Gas_2021_2025"
+    ]
+   ],
+   "tables": [
+    "interconnection_durations"
+   ],
+   "careful": "Berkeley Lab's Queued Up: every completed project with a request date and an operation date, months between them, by the year it began operating (2016 to 2020 against 2021 to 2025). Batteries alone and gas alone; hybrids are left out.",
+   "note": ""
+  },
+  {
+   "id": "q736",
+   "question": "How many GW of batteries does California's queue expect to switch on in 2027, against solar?",
+   "status": "answered",
+   "sentence": "Batteries alone: 2.5 GW in 11 positions; solar alone 0.1 GW; solar with storage 7.3 GW in 29, all proposed for 2027.",
+   "figures": {
+    "mw_storage": 2520.6034,
+    "n_storage": 11,
+    "mw_solar": 124.5,
+    "n_solar": 2,
+    "mw_hybrid_solar_storage": 7315.38,
+    "n_hybrid_solar_storage": 29,
+    "mw_other": 473.71,
+    "n_other": 8,
+    "active_no_date": 0
+   },
+   "spec": [
+    [
+     "sum",
+     "mw_storage",
+     "storage"
+    ],
+    [
+     "count",
+     "n_storage",
+     "storage"
+    ],
+    [
+     "sum",
+     "mw_solar",
+     "solar"
+    ],
+    [
+     "count",
+     "n_solar",
+     "solar"
+    ],
+    [
+     "sum",
+     "mw_hybrid_solar_storage",
+     "hybrid_solar_storage"
+    ],
+    [
+     "count",
+     "n_hybrid_solar_storage",
+     "hybrid_solar_storage"
+    ],
+    [
+     "sum",
+     "mw_other",
+     "other"
+    ],
+    [
+     "count",
+     "n_other",
+     "other"
+    ]
+   ],
+   "tables": [
+    "caiso_interconnection_queue"
+   ],
+   "careful": "Answered in part: CAISO's active queue positions whose proposed in-service date falls in 2027, by CAISO's fuel words. A hybrid's capacity is not split between its solar and its storage, so hybrids are counted apart. A queue position is not a plant.",
+   "note": ""
+  },
+  {
+   "id": "q737",
+   "question": "Which Texas county has the most batteries planned near ERCOT's price nodes?",
+   "status": "answered",
+   "sentence": "Harris County: 5.3 GW of storage in ERCOT's queue, the most of 148 counties; in EIA's planned list Brazoria County leads, 1,386 MW.",
+   "figures": {
+    "top_queue_county": "HARRIS",
+    "top_queue_storage_mw": 5280.63,
+    "top_eia_county": "BRAZORIA",
+    "top_eia_storage_mw": 1385.9,
+    "counties": 148,
+    "queue_storage_mw_all": 107098.35,
+    "node_rows_with_a_negative_mw": 7,
+    "top_queue_county_gas_mw": 25.5
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_queue_county",
+     "q"
+    ],
+    [
+     "max",
+     "top_queue_storage_mw",
+     "q"
+    ],
+    [
+     "argmax",
+     "top_eia_county",
+     "e"
+    ],
+    [
+     "max",
+     "top_eia_storage_mw",
+     "e"
+    ],
+    [
+     "count",
+     "counties",
+     "q"
+    ],
+    [
+     "sum",
+     "queue_storage_mw_all",
+     "q"
+    ]
+   ],
+   "tables": [
+    "ercot_node_planned_generation"
+   ],
+   "careful": "The counties of ERCOT's placed resource nodes (148): storage MW in ERCOT's active interconnection queue and in EIA-860M's planned generators, as the ERW's table gives each county once. A project in the queue is not a plant.",
+   "note": ""
+  },
+  {
+   "id": "q738",
+   "question": "Which region does the government's 2026 outlook expect to add the most electricity use by 2030?",
+   "status": "answered",
+   "sentence": "The Texas Reliability Entity region: 41 TWh more in 2030 than in 2025, the most of 25 regions; the fastest growth is the Southwest's, 10%. The country: 4,069 to 4,290 TWh.",
+   "figures": {
+    "us_2025_mwh": 4069278076.0,
+    "us_2030_mwh": 4290362305.0,
+    "us_growth_pct": 5.433008628825897,
+    "regions": 25,
+    "top_twh_region": "Texas Reliability Entity",
+    "top_twh": 41.027008,
+    "top_pct_region": "Western Electricity Coordinating Council / Southwest",
+    "top_pct": 10.258429498579291,
+    "us_2025_twh": 4069.278076,
+    "us_2030_twh": 4290.362305,
+    "regions_falling": 2,
+    "us_twh_2025": 4069.278076,
+    "us_twh_2026": 4183.967285,
+    "us_twh_2027": 4168.111816,
+    "us_twh_2028": 4207.558594,
+    "us_twh_2029": 4247.070312,
+    "us_twh_2030": 4290.362305,
+    "us_twh_2031": 4332.474609,
+    "us_twh_2032": 4391.912109,
+    "us_twh_2033": 4462.403809,
+    "us_twh_2034": 4550.30127,
+    "us_twh_2035": 4639.706543,
+    "us_twh_2036": 4730.009766,
+    "us_twh_2037": 4817.582031,
+    "us_twh_2038": 4882.761719,
+    "us_twh_2039": 4960.959473,
+    "us_twh_2040": 5032.803223,
+    "us_twh_2041": 5104.568848,
+    "us_twh_2042": 5170.961914,
+    "us_twh_2043": 5230.497559,
+    "us_twh_2044": 5285.983887,
+    "us_twh_2045": 5340.711426,
+    "us_twh_2046": 5396.395508,
+    "us_twh_2047": 5446.669434,
+    "us_twh_2048": 5492.556152,
+    "us_twh_2049": 5534.699219,
+    "us_twh_2050": 5574.815918,
+    "tre_twh_2025": 445.710266,
+    "tre_twh_2026": 477.805573,
+    "tre_twh_2027": 478.167236,
+    "tre_twh_2028": 481.04837,
+    "tre_twh_2029": 483.544403,
+    "tre_twh_2030": 486.737274,
+    "tre_twh_2031": 489.105927,
+    "tre_twh_2032": 494.028992,
+    "tre_twh_2033": 500.856873,
+    "tre_twh_2034": 509.194366,
+    "tre_twh_2035": 518.223999,
+    "tre_twh_2036": 526.824585,
+    "tre_twh_2037": 535.214661,
+    "tre_twh_2038": 541.466064,
+    "tre_twh_2039": 548.889709,
+    "tre_twh_2040": 556.51001,
+    "tre_twh_2041": 564.660278,
+    "tre_twh_2042": 572.482544,
+    "tre_twh_2043": 579.566956,
+    "tre_twh_2044": 586.179749,
+    "tre_twh_2045": 592.894226,
+    "tre_twh_2046": 599.290771,
+    "tre_twh_2047": 605.622742,
+    "tre_twh_2048": 611.316833,
+    "tre_twh_2049": 617.154358,
+    "tre_twh_2050": 622.428528,
+    "added_twh_5-2": 13.894104,
+    "added_twh_5-4": 5.283996,
+    "added_twh_5-5": 4.172775,
+    "added_twh_5-6": 11.532013,
+    "added_twh_5-3": 2.832108,
+    "added_twh_5-7": -0.36142,
+    "added_twh_5-8": 3.67469,
+    "added_twh_5-9": 2.584542,
+    "added_twh_5-12": 3.77092,
+    "added_twh_5-13": 8.111565,
+    "added_twh_5-10": 10.588226,
+    "added_twh_5-11": 10.50528,
+    "added_twh_5-16": 2.540665,
+    "added_twh_5-14": 11.20845,
+    "added_twh_5-15": 9.022277,
+    "added_twh_5-18": 0.516266,
+    "added_twh_5-19": -0.162197,
+    "added_twh_5-17": 11.903641,
+    "added_twh_5-1": 41.027008,
+    "added_twh_5-25": 9.747063,
+    "added_twh_5-21": 5.50531,
+    "added_twh_5-22": 8.154846,
+    "added_twh_5-23": 9.562652,
+    "added_twh_5-24": 6.610558,
+    "added_twh_5-20": 12.163628
+   },
+   "spec": [
+    [
+     "val",
+     "us_2025_mwh",
+     "us2025"
+    ],
+    [
+     "val",
+     "us_2030_mwh",
+     "us2030"
+    ],
+    [
+     "pct",
+     "us_growth_pct",
+     "us_2030_mwh",
+     "us_2025_mwh"
+    ],
+    [
+     "count",
+     "regions",
+     "r2025"
+    ]
+   ],
+   "tables": [
+    "eia_aeo_emm_regions"
+   ],
+   "careful": "EIA's Annual Energy Outlook 2026, Table 54, the Counterfactual Baseline case (AEO2026 names no Reference case): electricity sales to customers by Electricity Market Module region, 2025 against 2030. A projection, not a forecast of record.",
+   "note": ""
+  },
+  {
+   "id": "q739",
+   "question": "In which state do small utilities charge homes the most for a kWh?",
+   "status": "answered",
+   "sentence": "Alaska: its 49 small utilities took 29.3 cents a kWh on average in 2025, against 13.1 cents for small utilities in all; New York's the least, 8.4 cents.",
+   "figures": {
+    "rev_AK": 188576300.0,
+    "sal_AK": 643670.0,
+    "usd_mwh_AK": 292.9704662326969,
+    "cents_AK": 29.29704662326969,
+    "rev_AL": 186796200.0,
+    "sal_AL": 1435393.0,
+    "usd_mwh_AL": 130.13592793053888,
+    "cents_AL": 13.013592793053888,
+    "rev_AR": 80625400.0,
+    "sal_AR": 637936.0,
+    "usd_mwh_AR": 126.38477841037346,
+    "cents_AR": 12.638477841037346,
+    "rev_AZ": 149858100.0,
+    "sal_AZ": 1445398.0,
+    "usd_mwh_AZ": 103.67947098307872,
+    "cents_AZ": 10.367947098307873,
+    "rev_CA": 373537500.0,
+    "sal_CA": 1802651.0,
+    "usd_mwh_CA": 207.21565072773376,
+    "cents_CA": 20.721565072773377,
+    "rev_CO": 183718800.0,
+    "sal_CO": 1187322.0,
+    "usd_mwh_CO": 154.73376219761784,
+    "cents_CO": 15.473376219761784,
+    "rev_CT": 51845500.0,
+    "sal_CT": 320060.0,
+    "usd_mwh_CT": 161.98681497219272,
+    "cents_CT": 16.198681497219273,
+    "rev_DE": 62834700.0,
+    "sal_DE": 409478.0,
+    "usd_mwh_DE": 153.4507348380133,
+    "cents_DE": 15.345073483801329,
+    "rev_FL": 116010100.0,
+    "sal_FL": 1003702.0,
+    "usd_mwh_FL": 115.58221464139754,
+    "cents_FL": 11.558221464139756,
+    "rev_GA": 487034900.0,
+    "sal_GA": 3801795.0,
+    "usd_mwh_GA": 128.1065654513197,
+    "cents_GA": 12.810656545131971,
+    "rev_IA": 639038900.0,
+    "sal_IA": 5582710.0,
+    "usd_mwh_IA": 114.46750771578678,
+    "cents_IA": 11.446750771578678,
+    "rev_ID": 91933800.0,
+    "sal_ID": 961844.0,
+    "usd_mwh_ID": 95.58078025126736,
+    "cents_ID": 9.558078025126736,
+    "rev_IL": 495039700.0,
+    "sal_IL": 3194878.0,
+    "usd_mwh_IL": 154.94791976407237,
+    "cents_IL": 15.494791976407237,
+    "rev_IN": 503121300.0,
+    "sal_IN": 3931572.0,
+    "usd_mwh_IN": 127.96949922321149,
+    "cents_IN": 12.796949922321149,
+    "rev_KS": 581286700.0,
+    "sal_KS": 4153483.0,
+    "usd_mwh_KS": 139.95162614124098,
+    "cents_KS": 13.995162614124098,
+    "rev_KY": 88646600.0,
+    "sal_KY": 819256.0,
+    "usd_mwh_KY": 108.20378489751677,
+    "cents_KY": 10.820378489751677,
+    "rev_LA": 120044100.0,
+    "sal_LA": 1032075.0,
+    "usd_mwh_LA": 116.31334932054357,
+    "cents_LA": 11.631334932054358,
+    "rev_MA": 342076500.0,
+    "sal_MA": 1800683.0,
+    "usd_mwh_MA": 189.97041678074376,
+    "cents_MA": 18.99704167807438,
+    "rev_MD": 16250900.0,
+    "sal_MD": 142556.0,
+    "usd_mwh_MD": 113.99660484300907,
+    "cents_MD": 11.399660484300908,
+    "rev_ME": 5879600.0,
+    "sal_ME": 26809.0,
+    "usd_mwh_ME": 219.31440934014697,
+    "cents_ME": 21.9314409340147,
+    "rev_MI": 225210900.0,
+    "sal_MI": 1697118.0,
+    "usd_mwh_MI": 132.70196886722078,
+    "cents_MI": 13.27019688672208,
+    "rev_MN": 811723400.0,
+    "sal_MN": 6412763.0,
+    "usd_mwh_MN": 126.57935432823574,
+    "cents_MN": 12.657935432823574,
+    "rev_MO": 614846900.0,
+    "sal_MO": 4939169.0,
+    "usd_mwh_MO": 124.48387572889285,
+    "cents_MO": 12.448387572889287,
+    "rev_MS": 114389600.0,
+    "sal_MS": 870951.0,
+    "usd_mwh_MS": 131.33873202970088,
+    "cents_MS": 13.133873202970088,
+    "rev_MT": 226940900.0,
+    "sal_MT": 1924233.0,
+    "usd_mwh_MT": 117.93836817059056,
+    "cents_MT": 11.793836817059058,
+    "rev_NC": 424229500.0,
+    "sal_NC": 3323582.0,
+    "usd_mwh_NC": 127.64225465175825,
+    "cents_NC": 12.764225465175826,
+    "rev_ND": 78620700.0,
+    "sal_ND": 712305.0,
+    "usd_mwh_ND": 110.37505001368795,
+    "cents_ND": 11.037505001368796,
+    "rev_NE": 520381200.0,
+    "sal_NE": 4363284.0,
+    "usd_mwh_NE": 119.26365554018487,
+    "cents_NE": 11.926365554018489,
+    "rev_NH": 31838000.0,
+    "sal_NH": 191596.0,
+    "usd_mwh_NH": 166.17257145243116,
+    "cents_NH": 16.617257145243116,
+    "rev_NJ": 110431400.0,
+    "sal_NJ": 648051.0,
+    "usd_mwh_NJ": 170.40541562315312,
+    "cents_NJ": 17.040541562315312,
+    "rev_NM": 119602800.0,
+    "sal_NM": 760031.0,
+    "usd_mwh_NM": 157.3656863996337,
+    "cents_NM": 15.73656863996337,
+    "rev_NV": 36961100.0,
+    "sal_NV": 318770.0,
+    "usd_mwh_NV": 115.94911691815416,
+    "cents_NV": 11.594911691815417,
+    "rev_NY": 200071700.0,
+    "sal_NY": 2385902.0,
+    "usd_mwh_NY": 83.85579122696574,
+    "cents_NY": 8.385579122696575,
+    "rev_OH": 610856400.0,
+    "sal_OH": 4579159.0,
+    "usd_mwh_OH": 133.39925519074572,
+    "cents_OH": 13.339925519074573,
+    "rev_OK": 284750900.0,
+    "sal_OK": 2455014.0,
+    "usd_mwh_OK": 115.98748520375037,
+    "cents_OK": 11.598748520375038,
+    "rev_OR": 177602200.0,
+    "sal_OR": 1694249.0,
+    "usd_mwh_OR": 104.82650425055586,
+    "cents_OR": 10.482650425055587,
+    "rev_PA": 246352800.0,
+    "sal_PA": 1427456.0,
+    "usd_mwh_PA": 172.58171180057388,
+    "cents_PA": 17.25817118005739,
+    "rev_SC": 252073400.0,
+    "sal_SC": 1655733.0,
+    "usd_mwh_SC": 152.2427831057302,
+    "cents_SC": 15.224278310573021,
+    "rev_SD": 287992800.0,
+    "sal_SD": 2420364.0,
+    "usd_mwh_SD": 118.98739197905769,
+    "cents_SD": 11.898739197905769,
+    "rev_TX": 447482500.0,
+    "sal_TX": 3730020.0,
+    "usd_mwh_TX": 119.96785540023915,
+    "cents_TX": 11.996785540023915,
+    "rev_UT": 186640200.0,
+    "sal_UT": 1580503.0,
+    "usd_mwh_UT": 118.08911466792534,
+    "cents_UT": 11.808911466792535,
+    "rev_VA": 216618800.0,
+    "sal_VA": 1519454.0,
+    "usd_mwh_VA": 142.5635787592122,
+    "cents_VA": 14.25635787592122,
+    "rev_VT": 101657400.0,
+    "sal_VT": 540780.0,
+    "usd_mwh_VT": 187.9829135692888,
+    "cents_VT": 18.798291356928882,
+    "rev_WA": 159884400.0,
+    "sal_WA": 1506810.0,
+    "usd_mwh_WA": 106.10787026897884,
+    "cents_WA": 10.610787026897885,
+    "rev_WI": 418974700.0,
+    "sal_WI": 3150870.0,
+    "usd_mwh_WI": 132.9711159140174,
+    "cents_WI": 13.29711159140174,
+    "rev_WV": 25148500.0,
+    "sal_WV": 159615.0,
+    "usd_mwh_WV": 157.55724712589668,
+    "cents_WV": 15.755724712589668,
+    "rev_WY": 153499700.0,
+    "sal_WY": 1214498.0,
+    "usd_mwh_WY": 126.38942180225904,
+    "cents_WY": 12.638942180225904,
+    "states": 47,
+    "top_state": "AK",
+    "top_cents": 29.29704662326969,
+    "low_state": "NY",
+    "low_cents": 8.385579122696575,
+    "top_utilities": 49,
+    "all_cents": 13.090500216918526
+   },
+   "spec": [
+    [
+     "sum",
+     "rev_AK",
+     "rev_AK"
+    ],
+    [
+     "sum",
+     "sal_AK",
+     "sal_AK"
+    ],
+    [
+     "ratio",
+     "usd_mwh_AK",
+     "rev_AK",
+     "sal_AK"
+    ],
+    [
+     "scale",
+     "cents_AK",
+     "usd_mwh_AK",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_AL",
+     "rev_AL"
+    ],
+    [
+     "sum",
+     "sal_AL",
+     "sal_AL"
+    ],
+    [
+     "ratio",
+     "usd_mwh_AL",
+     "rev_AL",
+     "sal_AL"
+    ],
+    [
+     "scale",
+     "cents_AL",
+     "usd_mwh_AL",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_AR",
+     "rev_AR"
+    ],
+    [
+     "sum",
+     "sal_AR",
+     "sal_AR"
+    ],
+    [
+     "ratio",
+     "usd_mwh_AR",
+     "rev_AR",
+     "sal_AR"
+    ],
+    [
+     "scale",
+     "cents_AR",
+     "usd_mwh_AR",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_AZ",
+     "rev_AZ"
+    ],
+    [
+     "sum",
+     "sal_AZ",
+     "sal_AZ"
+    ],
+    [
+     "ratio",
+     "usd_mwh_AZ",
+     "rev_AZ",
+     "sal_AZ"
+    ],
+    [
+     "scale",
+     "cents_AZ",
+     "usd_mwh_AZ",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_CA",
+     "rev_CA"
+    ],
+    [
+     "sum",
+     "sal_CA",
+     "sal_CA"
+    ],
+    [
+     "ratio",
+     "usd_mwh_CA",
+     "rev_CA",
+     "sal_CA"
+    ],
+    [
+     "scale",
+     "cents_CA",
+     "usd_mwh_CA",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_CO",
+     "rev_CO"
+    ],
+    [
+     "sum",
+     "sal_CO",
+     "sal_CO"
+    ],
+    [
+     "ratio",
+     "usd_mwh_CO",
+     "rev_CO",
+     "sal_CO"
+    ],
+    [
+     "scale",
+     "cents_CO",
+     "usd_mwh_CO",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_CT",
+     "rev_CT"
+    ],
+    [
+     "sum",
+     "sal_CT",
+     "sal_CT"
+    ],
+    [
+     "ratio",
+     "usd_mwh_CT",
+     "rev_CT",
+     "sal_CT"
+    ],
+    [
+     "scale",
+     "cents_CT",
+     "usd_mwh_CT",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_DE",
+     "rev_DE"
+    ],
+    [
+     "sum",
+     "sal_DE",
+     "sal_DE"
+    ],
+    [
+     "ratio",
+     "usd_mwh_DE",
+     "rev_DE",
+     "sal_DE"
+    ],
+    [
+     "scale",
+     "cents_DE",
+     "usd_mwh_DE",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_FL",
+     "rev_FL"
+    ],
+    [
+     "sum",
+     "sal_FL",
+     "sal_FL"
+    ],
+    [
+     "ratio",
+     "usd_mwh_FL",
+     "rev_FL",
+     "sal_FL"
+    ],
+    [
+     "scale",
+     "cents_FL",
+     "usd_mwh_FL",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_GA",
+     "rev_GA"
+    ],
+    [
+     "sum",
+     "sal_GA",
+     "sal_GA"
+    ],
+    [
+     "ratio",
+     "usd_mwh_GA",
+     "rev_GA",
+     "sal_GA"
+    ],
+    [
+     "scale",
+     "cents_GA",
+     "usd_mwh_GA",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_IA",
+     "rev_IA"
+    ],
+    [
+     "sum",
+     "sal_IA",
+     "sal_IA"
+    ],
+    [
+     "ratio",
+     "usd_mwh_IA",
+     "rev_IA",
+     "sal_IA"
+    ],
+    [
+     "scale",
+     "cents_IA",
+     "usd_mwh_IA",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_ID",
+     "rev_ID"
+    ],
+    [
+     "sum",
+     "sal_ID",
+     "sal_ID"
+    ],
+    [
+     "ratio",
+     "usd_mwh_ID",
+     "rev_ID",
+     "sal_ID"
+    ],
+    [
+     "scale",
+     "cents_ID",
+     "usd_mwh_ID",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_IL",
+     "rev_IL"
+    ],
+    [
+     "sum",
+     "sal_IL",
+     "sal_IL"
+    ],
+    [
+     "ratio",
+     "usd_mwh_IL",
+     "rev_IL",
+     "sal_IL"
+    ],
+    [
+     "scale",
+     "cents_IL",
+     "usd_mwh_IL",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_IN",
+     "rev_IN"
+    ],
+    [
+     "sum",
+     "sal_IN",
+     "sal_IN"
+    ],
+    [
+     "ratio",
+     "usd_mwh_IN",
+     "rev_IN",
+     "sal_IN"
+    ],
+    [
+     "scale",
+     "cents_IN",
+     "usd_mwh_IN",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_KS",
+     "rev_KS"
+    ],
+    [
+     "sum",
+     "sal_KS",
+     "sal_KS"
+    ],
+    [
+     "ratio",
+     "usd_mwh_KS",
+     "rev_KS",
+     "sal_KS"
+    ],
+    [
+     "scale",
+     "cents_KS",
+     "usd_mwh_KS",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_KY",
+     "rev_KY"
+    ],
+    [
+     "sum",
+     "sal_KY",
+     "sal_KY"
+    ],
+    [
+     "ratio",
+     "usd_mwh_KY",
+     "rev_KY",
+     "sal_KY"
+    ],
+    [
+     "scale",
+     "cents_KY",
+     "usd_mwh_KY",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_LA",
+     "rev_LA"
+    ],
+    [
+     "sum",
+     "sal_LA",
+     "sal_LA"
+    ],
+    [
+     "ratio",
+     "usd_mwh_LA",
+     "rev_LA",
+     "sal_LA"
+    ],
+    [
+     "scale",
+     "cents_LA",
+     "usd_mwh_LA",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_MA",
+     "rev_MA"
+    ],
+    [
+     "sum",
+     "sal_MA",
+     "sal_MA"
+    ],
+    [
+     "ratio",
+     "usd_mwh_MA",
+     "rev_MA",
+     "sal_MA"
+    ],
+    [
+     "scale",
+     "cents_MA",
+     "usd_mwh_MA",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_MD",
+     "rev_MD"
+    ],
+    [
+     "sum",
+     "sal_MD",
+     "sal_MD"
+    ],
+    [
+     "ratio",
+     "usd_mwh_MD",
+     "rev_MD",
+     "sal_MD"
+    ],
+    [
+     "scale",
+     "cents_MD",
+     "usd_mwh_MD",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_ME",
+     "rev_ME"
+    ],
+    [
+     "sum",
+     "sal_ME",
+     "sal_ME"
+    ],
+    [
+     "ratio",
+     "usd_mwh_ME",
+     "rev_ME",
+     "sal_ME"
+    ],
+    [
+     "scale",
+     "cents_ME",
+     "usd_mwh_ME",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_MI",
+     "rev_MI"
+    ],
+    [
+     "sum",
+     "sal_MI",
+     "sal_MI"
+    ],
+    [
+     "ratio",
+     "usd_mwh_MI",
+     "rev_MI",
+     "sal_MI"
+    ],
+    [
+     "scale",
+     "cents_MI",
+     "usd_mwh_MI",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_MN",
+     "rev_MN"
+    ],
+    [
+     "sum",
+     "sal_MN",
+     "sal_MN"
+    ],
+    [
+     "ratio",
+     "usd_mwh_MN",
+     "rev_MN",
+     "sal_MN"
+    ],
+    [
+     "scale",
+     "cents_MN",
+     "usd_mwh_MN",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_MO",
+     "rev_MO"
+    ],
+    [
+     "sum",
+     "sal_MO",
+     "sal_MO"
+    ],
+    [
+     "ratio",
+     "usd_mwh_MO",
+     "rev_MO",
+     "sal_MO"
+    ],
+    [
+     "scale",
+     "cents_MO",
+     "usd_mwh_MO",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_MS",
+     "rev_MS"
+    ],
+    [
+     "sum",
+     "sal_MS",
+     "sal_MS"
+    ],
+    [
+     "ratio",
+     "usd_mwh_MS",
+     "rev_MS",
+     "sal_MS"
+    ],
+    [
+     "scale",
+     "cents_MS",
+     "usd_mwh_MS",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_MT",
+     "rev_MT"
+    ],
+    [
+     "sum",
+     "sal_MT",
+     "sal_MT"
+    ],
+    [
+     "ratio",
+     "usd_mwh_MT",
+     "rev_MT",
+     "sal_MT"
+    ],
+    [
+     "scale",
+     "cents_MT",
+     "usd_mwh_MT",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_NC",
+     "rev_NC"
+    ],
+    [
+     "sum",
+     "sal_NC",
+     "sal_NC"
+    ],
+    [
+     "ratio",
+     "usd_mwh_NC",
+     "rev_NC",
+     "sal_NC"
+    ],
+    [
+     "scale",
+     "cents_NC",
+     "usd_mwh_NC",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_ND",
+     "rev_ND"
+    ],
+    [
+     "sum",
+     "sal_ND",
+     "sal_ND"
+    ],
+    [
+     "ratio",
+     "usd_mwh_ND",
+     "rev_ND",
+     "sal_ND"
+    ],
+    [
+     "scale",
+     "cents_ND",
+     "usd_mwh_ND",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_NE",
+     "rev_NE"
+    ],
+    [
+     "sum",
+     "sal_NE",
+     "sal_NE"
+    ],
+    [
+     "ratio",
+     "usd_mwh_NE",
+     "rev_NE",
+     "sal_NE"
+    ],
+    [
+     "scale",
+     "cents_NE",
+     "usd_mwh_NE",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_NH",
+     "rev_NH"
+    ],
+    [
+     "sum",
+     "sal_NH",
+     "sal_NH"
+    ],
+    [
+     "ratio",
+     "usd_mwh_NH",
+     "rev_NH",
+     "sal_NH"
+    ],
+    [
+     "scale",
+     "cents_NH",
+     "usd_mwh_NH",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_NJ",
+     "rev_NJ"
+    ],
+    [
+     "sum",
+     "sal_NJ",
+     "sal_NJ"
+    ],
+    [
+     "ratio",
+     "usd_mwh_NJ",
+     "rev_NJ",
+     "sal_NJ"
+    ],
+    [
+     "scale",
+     "cents_NJ",
+     "usd_mwh_NJ",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_NM",
+     "rev_NM"
+    ],
+    [
+     "sum",
+     "sal_NM",
+     "sal_NM"
+    ],
+    [
+     "ratio",
+     "usd_mwh_NM",
+     "rev_NM",
+     "sal_NM"
+    ],
+    [
+     "scale",
+     "cents_NM",
+     "usd_mwh_NM",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_NV",
+     "rev_NV"
+    ],
+    [
+     "sum",
+     "sal_NV",
+     "sal_NV"
+    ],
+    [
+     "ratio",
+     "usd_mwh_NV",
+     "rev_NV",
+     "sal_NV"
+    ],
+    [
+     "scale",
+     "cents_NV",
+     "usd_mwh_NV",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_NY",
+     "rev_NY"
+    ],
+    [
+     "sum",
+     "sal_NY",
+     "sal_NY"
+    ],
+    [
+     "ratio",
+     "usd_mwh_NY",
+     "rev_NY",
+     "sal_NY"
+    ],
+    [
+     "scale",
+     "cents_NY",
+     "usd_mwh_NY",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_OH",
+     "rev_OH"
+    ],
+    [
+     "sum",
+     "sal_OH",
+     "sal_OH"
+    ],
+    [
+     "ratio",
+     "usd_mwh_OH",
+     "rev_OH",
+     "sal_OH"
+    ],
+    [
+     "scale",
+     "cents_OH",
+     "usd_mwh_OH",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_OK",
+     "rev_OK"
+    ],
+    [
+     "sum",
+     "sal_OK",
+     "sal_OK"
+    ],
+    [
+     "ratio",
+     "usd_mwh_OK",
+     "rev_OK",
+     "sal_OK"
+    ],
+    [
+     "scale",
+     "cents_OK",
+     "usd_mwh_OK",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_OR",
+     "rev_OR"
+    ],
+    [
+     "sum",
+     "sal_OR",
+     "sal_OR"
+    ],
+    [
+     "ratio",
+     "usd_mwh_OR",
+     "rev_OR",
+     "sal_OR"
+    ],
+    [
+     "scale",
+     "cents_OR",
+     "usd_mwh_OR",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_PA",
+     "rev_PA"
+    ],
+    [
+     "sum",
+     "sal_PA",
+     "sal_PA"
+    ],
+    [
+     "ratio",
+     "usd_mwh_PA",
+     "rev_PA",
+     "sal_PA"
+    ],
+    [
+     "scale",
+     "cents_PA",
+     "usd_mwh_PA",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_SC",
+     "rev_SC"
+    ],
+    [
+     "sum",
+     "sal_SC",
+     "sal_SC"
+    ],
+    [
+     "ratio",
+     "usd_mwh_SC",
+     "rev_SC",
+     "sal_SC"
+    ],
+    [
+     "scale",
+     "cents_SC",
+     "usd_mwh_SC",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_SD",
+     "rev_SD"
+    ],
+    [
+     "sum",
+     "sal_SD",
+     "sal_SD"
+    ],
+    [
+     "ratio",
+     "usd_mwh_SD",
+     "rev_SD",
+     "sal_SD"
+    ],
+    [
+     "scale",
+     "cents_SD",
+     "usd_mwh_SD",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_TX",
+     "rev_TX"
+    ],
+    [
+     "sum",
+     "sal_TX",
+     "sal_TX"
+    ],
+    [
+     "ratio",
+     "usd_mwh_TX",
+     "rev_TX",
+     "sal_TX"
+    ],
+    [
+     "scale",
+     "cents_TX",
+     "usd_mwh_TX",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_UT",
+     "rev_UT"
+    ],
+    [
+     "sum",
+     "sal_UT",
+     "sal_UT"
+    ],
+    [
+     "ratio",
+     "usd_mwh_UT",
+     "rev_UT",
+     "sal_UT"
+    ],
+    [
+     "scale",
+     "cents_UT",
+     "usd_mwh_UT",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_VA",
+     "rev_VA"
+    ],
+    [
+     "sum",
+     "sal_VA",
+     "sal_VA"
+    ],
+    [
+     "ratio",
+     "usd_mwh_VA",
+     "rev_VA",
+     "sal_VA"
+    ],
+    [
+     "scale",
+     "cents_VA",
+     "usd_mwh_VA",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_VT",
+     "rev_VT"
+    ],
+    [
+     "sum",
+     "sal_VT",
+     "sal_VT"
+    ],
+    [
+     "ratio",
+     "usd_mwh_VT",
+     "rev_VT",
+     "sal_VT"
+    ],
+    [
+     "scale",
+     "cents_VT",
+     "usd_mwh_VT",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_WA",
+     "rev_WA"
+    ],
+    [
+     "sum",
+     "sal_WA",
+     "sal_WA"
+    ],
+    [
+     "ratio",
+     "usd_mwh_WA",
+     "rev_WA",
+     "sal_WA"
+    ],
+    [
+     "scale",
+     "cents_WA",
+     "usd_mwh_WA",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_WI",
+     "rev_WI"
+    ],
+    [
+     "sum",
+     "sal_WI",
+     "sal_WI"
+    ],
+    [
+     "ratio",
+     "usd_mwh_WI",
+     "rev_WI",
+     "sal_WI"
+    ],
+    [
+     "scale",
+     "cents_WI",
+     "usd_mwh_WI",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_WV",
+     "rev_WV"
+    ],
+    [
+     "sum",
+     "sal_WV",
+     "sal_WV"
+    ],
+    [
+     "ratio",
+     "usd_mwh_WV",
+     "rev_WV",
+     "sal_WV"
+    ],
+    [
+     "scale",
+     "cents_WV",
+     "usd_mwh_WV",
+     0.1
+    ],
+    [
+     "sum",
+     "rev_WY",
+     "rev_WY"
+    ],
+    [
+     "sum",
+     "sal_WY",
+     "sal_WY"
+    ],
+    [
+     "ratio",
+     "usd_mwh_WY",
+     "rev_WY",
+     "sal_WY"
+    ],
+    [
+     "scale",
+     "cents_WY",
+     "usd_mwh_WY",
+     0.1
+    ]
+   ],
+   "tables": [
+    "eia861_short_form"
+   ],
+   "careful": "Answered in part: EIA-861's short form gives each small utility's revenue and sales for all its customers, not homes alone. Revenue over sales by state, 2025, cents a kWh.",
+   "note": ""
+  },
+  {
+   "id": "q740",
+   "question": "Which state has the most power from small generators that are not net metered, and of what kind?",
+   "status": "answered",
+   "sentence": "Texas: 2,711 MW of small generators that are not net metered, as its utilities reported them for 2025, 2,147 MW of it solar; 6,922 MW in the country.",
+   "figures": {
+    "top_state": "TX",
+    "top_mw": 2711.36,
+    "us_mw": 6922.488,
+    "states": 51,
+    "top_state_kind": "pv",
+    "top_state_kind_mw": 2147.435
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_state",
+     "tot"
+    ],
+    [
+     "max",
+     "top_mw",
+     "tot"
+    ],
+    [
+     "sum",
+     "us_mw",
+     "tot"
+    ],
+    [
+     "count",
+     "states",
+     "tot"
+    ]
+   ],
+   "tables": [
+    "eia861_distributed_generation"
+   ],
+   "careful": "Answered in part: EIA-861's distributed generation not net metered, the utilities' own rows for 2025 (the state-level sheets of 2023 on are not in the table), capacity in MW by state and technology.",
+   "note": ""
+  }
+ ]
+}

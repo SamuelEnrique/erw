@@ -1,0 +1,7 @@
+# Chain 920, q702: In the cold snap at the turn of 2018, what did power cost at the hubs of the Northeast, against the rest of that winter?
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Careful: Refused as asked: the table holds the central plains' two hubs (SPP North and South) from 1 July 2018, not the Northeast's hubs or January 2018.
+# iso_hub_prices_history_2018: Retrieved: 20261128T185849Z (UTC) by warehouse/connectors/hub_history.py (each ISO's pull in iso_prices.py, via gridstatus 0.36.0); earlier and later days by earlier runs and the daily append
+# iso_hub_prices_history_2018: Source: spp:DA-LMP-SL Day-Ahead LMP by Settlement Location, https://portal.spp.org/pages/da-lmp-by-location
+# iso_hub_prices_history_2018: Source: spp:RTBM-LMP-SL RTBM LMP by Settlement Location, 5-minute, https://portal.spp.org/pages/rtbm-lmp-by-location
+table,entity,variable,ts_utc,value,role,label

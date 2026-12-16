@@ -1,0 +1,39 @@
+# Chain 920, q724: How cold was New Year's Day 2025 in each grid region, against New Year's Day 2020?
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
+# Careful: Answered with the ERW's region weather: each station's own local standard day of 1 January (its x_lst_offset), all 24 hours held, weighted by its counties' population weights in noaa_region_stations (the table that places each station in an EIA region), renormalized over the stations held.
+# noaa_region_station_hourly_2025: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2025: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2025: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2020: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2020: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2020: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_stations: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_stations: Source: erw:noaa_region_stations the ERW's choice of counties and stations, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md
+# noaa_region_stations: File holds 271 rows, one snapshot; the previous file held 271 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+noaa_region_station_hourly_2020,region:CAL,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,54.56363943136362,t2020,CAL
+noaa_region_station_hourly_2020,region:CAR,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,44.98724531303749,t2020,CAR
+noaa_region_station_hourly_2020,region:CENT,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,41.99024719850248,t2020,CENT
+noaa_region_station_hourly_2020,region:FLA,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,63.143740340900194,t2020,FLA
+noaa_region_station_hourly_2020,region:MIDA,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,36.50010273830103,t2020,MIDA
+noaa_region_station_hourly_2020,region:MIDW,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,34.21212844378243,t2020,MIDW
+noaa_region_station_hourly_2020,region:NE,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,35.755878461316215,t2020,NE
+noaa_region_station_hourly_2020,region:NW,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,43.465197988625,t2020,NW
+noaa_region_station_hourly_2020,region:NY,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,36.59122361195,t2020,NY
+noaa_region_station_hourly_2020,region:SE,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,45.444772904235236,t2020,SE
+noaa_region_station_hourly_2020,region:SW,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,47.35663965365001,t2020,SW
+noaa_region_station_hourly_2020,region:TEN,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,42.396117628475,t2020,TEN
+noaa_region_station_hourly_2020,region:TEX,temperature_f_lst_day_mean_weighted,2020-01-01T00:00:00Z,52.50809361983094,t2020,TEX
+noaa_region_station_hourly_2025,region:CAL,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,52.7248106503019,t2025,CAL
+noaa_region_station_hourly_2025,region:CAR,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,48.905228514424984,t2025,CAR
+noaa_region_station_hourly_2025,region:CENT,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,34.13435913459358,t2025,CENT
+noaa_region_station_hourly_2025,region:FLA,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,67.99017595434648,t2025,FLA
+noaa_region_station_hourly_2025,region:MIDA,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,39.37722567028476,t2025,MIDA
+noaa_region_station_hourly_2025,region:MIDW,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,32.52563547206229,t2025,MIDW
+noaa_region_station_hourly_2025,region:NE,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,43.390814015016865,t2025,NE
+noaa_region_station_hourly_2025,region:NW,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,36.88331897795,t2025,NW
+noaa_region_station_hourly_2025,region:NY,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,44.392368159425004,t2025,NY
+noaa_region_station_hourly_2025,region:SE,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,45.88111844028619,t2025,SE
+noaa_region_station_hourly_2025,region:SW,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,54.6236798876,t2025,SW
+noaa_region_station_hourly_2025,region:TEN,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,39.28513711782501,t2025,TEN
+noaa_region_station_hourly_2025,region:TEX,temperature_f_lst_day_mean_weighted,2025-01-01T00:00:00Z,50.0661102809611,t2025,TEX

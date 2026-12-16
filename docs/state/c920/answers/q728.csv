@@ -1,0 +1,15 @@
+# Chain 920, q728: How much of the nuclear fleet's capacity was out in long outages in 2025, against 2020?
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
+# Careful: Answered in part: the fleet's share of capacity out over the year (outage_share) for the country; the table counts long outages (14 or more full-outage days in a row) by reactor, not the capacity out in them, so that share is not given.
+# nuclear_fleet_status: Retrieved: 20261215T175632Z (UTC), computed from the tables held; no request was made.
+# nuclear_fleet_status: Source: eia:nuclear-outages U.S. Energy Information Administration, Status of U.S. Nuclear Outages (from the NRC's power reactor status reports); EIA-860M
+# nuclear_fleet_status: File holds 15048 rows, one snapshot; the previous file held 15048 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nuclear_fleet_status,nuclear_fleet:US,available_mwh,2020-01-01T00:00:00Z,783699582.984,available_mwh_2020,US
+nuclear_fleet_status,nuclear_fleet:US,capacity_mw,2020-01-01T00:00:00Z,99341.6,capacity_mw_2020,US
+nuclear_fleet_status,nuclear_fleet:US,outage_share,2020-01-01T00:00:00Z,0.0906,outage_share_2020,US
+nuclear_fleet_status,nuclear_fleet:US,reactors,2020-01-01T00:00:00Z,95.0,reactors_2020,US
+nuclear_fleet_status,nuclear_fleet:US,available_mwh,2025-01-01T00:00:00Z,782932808.568,available_mwh_2025,US
+nuclear_fleet_status,nuclear_fleet:US,capacity_mw,2025-01-01T00:00:00Z,99219.8,capacity_mw_2025,US
+nuclear_fleet_status,nuclear_fleet:US,outage_share,2025-01-01T00:00:00Z,0.0882,outage_share_2025,US
+nuclear_fleet_status,nuclear_fleet:US,reactors,2025-01-01T00:00:00Z,94.0,reactors_2025,US

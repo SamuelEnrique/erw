@@ -1,0 +1,27 @@
+# Chain 920, q725: Does the price of wood pellets for home heating rise in winter: January against July?
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
+# Careful: EIA's densified biomass survey: the average domestic price of pellets sold in the US, USD a short ton, each month held (January 2016 to May 2026; a figure EIA withholds has no row). It is the sellers' price, not a household's delivered price.
+# eia_wood_pellets_monthly: Retrieved: 20261021T235746Z (UTC) by warehouse/connectors/eia_wood_pellets.py; 0 requests of 13
+# eia_wood_pellets_monthly: Source: eia:densified-biomass U.S. Energy Information Administration, Monthly Densified Biomass Fuel Report (API v2, routes densified-biomass/sales-and-price-by-region, export-sales-and-price, capacity-by-region), https://www.eia.gov/biofuels/biomass/
+# eia_wood_pellets_monthly: File holds 2090 rows, one snapshot; the previous file held 1613 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2016-01-01T00:00:00Z,162.25,jan,2016
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2017-01-01T00:00:00Z,157.27,jan,2017
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2018-01-01T00:00:00Z,154.76,jan,2018
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2019-01-01T00:00:00Z,162.44,jan,2019
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2020-01-01T00:00:00Z,173.27,jan,2020
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2021-01-01T00:00:00Z,195.58,jan,2021
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2022-01-01T00:00:00Z,196.05,jan,2022
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2023-01-01T00:00:00Z,217.92,jan,2023
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2024-01-01T00:00:00Z,226.72,jan,2024
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2025-01-01T00:00:00Z,234.96,jan,2025
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2016-07-01T00:00:00Z,160.7,jul,2016
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2017-07-01T00:00:00Z,146.92,jul,2017
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2018-07-01T00:00:00Z,146.83,jul,2018
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2019-07-01T00:00:00Z,163.68,jul,2019
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2020-07-01T00:00:00Z,168.57,jul,2020
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2021-07-01T00:00:00Z,190.67,jul,2021
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2022-07-01T00:00:00Z,200.87,jul,2022
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2023-07-01T00:00:00Z,216.77,jul,2023
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2024-07-01T00:00:00Z,216.96,jul,2024
+eia_wood_pellets_monthly,eia_wood_pellets:sales:US-TOTAL,domestic_price,2025-07-01T00:00:00Z,225.42,jul,2025
