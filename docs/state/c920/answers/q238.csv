@@ -1,0 +1,80 @@
+# Chain 920, q238: How many tons of CO2 did the country's power plants put out for each American in 2026?
+# Built by docs/state/c920/answers/build_n.py, 2026-12-15T23:52:05Z
+# Careful: EIA state electricity profiles, CO2 of US power plants, all fuels, metric tons, each year 1990 to 2024, over EIA SEDS's resident population. 2024 is the newest year held: 2026 is not in the annual tables yet, so the question's year is answered with the newest full year.
+# eia_power_co2_state_annual: Retrieved: 20261021T234830Z (UTC) by warehouse/connectors/eia_power_co2_state.py; 0 requests of 8
+# eia_power_co2_state_annual: Source: eia:electricity/state-electricity-profiles/emissions-by-state-by-fuel U.S. Energy Information Administration, State Electricity Profiles, emissions by state and fuel (API v2, route electricity/state-electricity-profiles/emissions-by-state-by-fuel), https://www.eia.gov/electricity/state/
+# eia_power_co2_state_annual: File holds 10640 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_seds_residential_annual: Retrieved: 20261023T230000Z (UTC) by warehouse/connectors/eia_seds_residential.py; 0 requests of 10
+# eia_seds_residential_annual: Source: eia:seds_residential U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/
+# eia_seds_residential_annual: File holds 20020 rows, one snapshot; the previous file held 20020 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,1990-01-01T00:00:00Z,1953699000.0,co21990,1990
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1990-01-01T00:00:00Z,249623000.0,pop1990,1990
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,1991-01-01T00:00:00Z,1950466000.0,co21991,1991
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1991-01-01T00:00:00Z,252981000.0,pop1991,1991
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,1992-01-01T00:00:00Z,1972275000.0,co21992,1992
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1992-01-01T00:00:00Z,256514000.0,pop1992,1992
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,1993-01-01T00:00:00Z,2057053000.0,co21993,1993
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1993-01-01T00:00:00Z,259919000.0,pop1993,1993
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,1994-01-01T00:00:00Z,2088138000.0,co21994,1994
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1994-01-01T00:00:00Z,263126000.0,pop1994,1994
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,1995-01-01T00:00:00Z,2108006000.0,co21995,1995
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1995-01-01T00:00:00Z,266278000.0,pop1995,1995
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,1996-01-01T00:00:00Z,2186980000.0,co21996,1996
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1996-01-01T00:00:00Z,269394000.0,pop1996,1996
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,1997-01-01T00:00:00Z,2259322000.0,co21997,1997
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1997-01-01T00:00:00Z,272647000.0,pop1997,1997
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,1998-01-01T00:00:00Z,2351600000.0,co21998,1998
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1998-01-01T00:00:00Z,275854000.0,pop1998,1998
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,1999-01-01T00:00:00Z,2366302000.0,co21999,1999
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,1999-01-01T00:00:00Z,279040000.0,pop1999,1999
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2000-01-01T00:00:00Z,2470834000.0,co22000,2000
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2000-01-01T00:00:00Z,282162000.0,pop2000,2000
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2001-01-01T00:00:00Z,2418607000.0,co22001,2001
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2001-01-01T00:00:00Z,284969000.0,pop2001,2001
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2002-01-01T00:00:00Z,2423963000.0,co22002,2002
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2002-01-01T00:00:00Z,287625000.0,pop2002,2002
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2003-01-01T00:00:00Z,2445094000.0,co22003,2003
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2003-01-01T00:00:00Z,290108000.0,pop2003,2003
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2004-01-01T00:00:00Z,2486982000.0,co22004,2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2004-01-01T00:00:00Z,292805000.0,pop2004,2004
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2005-01-01T00:00:00Z,2543838000.0,co22005,2005
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2005-01-01T00:00:00Z,295517000.0,pop2005,2005
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2006-01-01T00:00:00Z,2488918000.0,co22006,2006
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2006-01-01T00:00:00Z,298380000.0,pop2006,2006
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2007-01-01T00:00:00Z,2547032000.0,co22007,2007
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2007-01-01T00:00:00Z,301231000.0,pop2007,2007
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2008-01-01T00:00:00Z,2484012000.0,co22008,2008
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2008-01-01T00:00:00Z,304094000.0,pop2008,2008
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2009-01-01T00:00:00Z,2269508000.0,co22009,2009
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2009-01-01T00:00:00Z,306772000.0,pop2009,2009
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2010-01-01T00:00:00Z,2388596000.0,co22010,2010
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2010-01-01T00:00:00Z,309327000.0,pop2010,2010
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2011-01-01T00:00:00Z,2287071000.0,co22011,2011
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2011-01-01T00:00:00Z,311583000.0,pop2011,2011
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2012-01-01T00:00:00Z,2156875000.0,co22012,2012
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2012-01-01T00:00:00Z,313878000.0,pop2012,2012
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2013-01-01T00:00:00Z,2173806000.0,co22013,2013
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2013-01-01T00:00:00Z,316060000.0,pop2013,2013
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2014-01-01T00:00:00Z,2168284000.0,co22014,2014
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2014-01-01T00:00:00Z,318386000.0,pop2014,2014
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2015-01-01T00:00:00Z,2031452000.0,co22015,2015
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2015-01-01T00:00:00Z,320739000.0,pop2015,2015
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2016-01-01T00:00:00Z,1928401000.0,co22016,2016
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2016-01-01T00:00:00Z,323072000.0,pop2016,2016
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2017-01-01T00:00:00Z,1849750000.0,co22017,2017
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2017-01-01T00:00:00Z,325122000.0,pop2017,2017
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2018-01-01T00:00:00Z,1872330000.0,co22018,2018
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2018-01-01T00:00:00Z,326838000.0,pop2018,2018
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2019-01-01T00:00:00Z,1724873000.0,co22019,2019
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2019-01-01T00:00:00Z,328330000.0,pop2019,2019
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2020-01-01T00:00:00Z,1553586000.0,co22020,2020
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2020-01-01T00:00:00Z,331578000.0,pop2020,2020
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2021-01-01T00:00:00Z,1651911000.0,co22021,2021
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2021-01-01T00:00:00Z,332100000.0,pop2021,2021
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2022-01-01T00:00:00Z,1650367000.0,co22022,2022
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2022-01-01T00:00:00Z,333996000.0,pop2022,2022
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2023-01-01T00:00:00Z,1531554000.0,co22023,2023
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2023-01-01T00:00:00Z,336755000.0,pop2023,2023
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2024-01-01T00:00:00Z,1537073000.0,co22024,2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2024-01-01T00:00:00Z,340004000.0,pop2024,2024

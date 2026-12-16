@@ -781,3 +781,90 @@ The questions are in `questions_m.md`, committed before any table was opened for
 **Dead in Part M.**
 - **Failed the panel:** q204 (per resident), q208 (homes' gas dollars), q211 (Texas's crude), q212 (the imported crude bill) and q217 (coal exported): at most one reader stopped in any draw, none would pass any on.
 - **Not sent to the panel:** q201 (the table cannot tell lights from heat), q202 (small, and the markets disagree), and the others for the reasons in the table.
+
+## Part N: the 20 answers (q221 to q240)
+
+The questions are in `questions_n.md`, committed before any table was opened for them. Route 1 is `answers/build_n.py`. Route 2 is `count_csv_n.py`, which recounted 127 figures with the csv module before the round and 140 after the films' additions (q221's US bill and all home energy of 2024, q226's last days of December, q232's every year since 2001), 0 differ each time. Nineteen were answered; q239 was refused by name (no table holds any country's population, as q140). The nine for the panel were chosen before the round (`batch12.md`, registered in `preregistered_y12.md`). The answers were read in round Y12 (`docs/reviews/yearend-2026-12-15/round_y12.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y12) |
+|---|---|---|---|---|---|---|---|---|---|
+| q221 | a year's electricity bill, 2025: South $1,952 at 14.9 cents a kWh, New England $2,133 at 28.8; the South used 13.1 MWh a home against 7.4; Alabama $2,212 above Massachusetts $2,173 | y | y | y | y | y | y | yes | T4: **R0 survives, all nine readers stopped**, R4 3 of 3, three pass-ons; four professionals: heating fuel left out, true (all energy 2024: New England $3,529, South $2,173); mended |
+| q222 | homes' gas price, January to July 2026 against 2025, weighted: Texas +27% most; it fell in Rhode Island and Nevada (-20%); US +11% to $16.27 | y | part | part | y | y | y | no: q205 already carries homes' gas price, and the rise is a year's drift | |
+| q223 | per unit of energy bought, homes' gas $15.69 against electricity $53.32 a million Btu, 3.4 times | y | y | y | y | y | y | no: the tables hold no furnace or heat-pump efficiency; read as the cost of heating, it would mislead | |
+| q224 | homes paid 18.2 cents a kWh, factories 9.1, January to September 2026, 2.0 times; New York 2.8 times | y | part | part | y | y | n | no: a known gap (wires and volumes) | |
+| q225 | the Texas hub's average wholesale price, weighted by demand, 3.3 cents against homes' 16.0: 20.6% in 2026 (2025 21.2%, 2024 18.7%) | y | part | y | y | y | part | yes | T12: dead for the public (no outsider stopped); **all six professionals stopped, three pass-ons: for the trade, weaker**; every engineer: the spot average is not a retailer's cost |
+| q226 | the lower 48 used 10.53 million MWh on Christmas Eve 2025, 9.99 on Christmas Day, 12.11 on an ordinary December day; the Eve above the Day in 6 of 7 years (2020 the exception) | y | y | part | y | y | y | yes | T6: **R4 3 of 3 on the outsider alone**, one pass-on; no professional stopped ("standard forecasting knowledge") |
+| q227 | on last winter's coldest day (25 January 2026, 12 of 13 regions), coal made 22.1% of power against 17.6% on a median winter day; coal +47%, all power +17% | part | n | y | n | y | y | yes | T7: dead for the public (no outsider stopped); **all six professionals stopped, five pass-ons: for the trade**; every professional: the Carolinas left out |
+| q228 | gas's share of each state's power, winter against summer: higher in winter in 8 of 49 states; US 39% against 44% | part | n | part | n | part | part | no: mixed by state, no one line | |
+| q229 | the lower 48's power no dirtier in winter than in summer in any of 2019 to 2025: 363 against 365 kg a MWh in 2025 | part | n | part | n | y | part | no: a near tie | |
+| q230 | solar made 15.3 million MWh in December 2025, 3.0 times December 2020; 47% of June's | part | part | part | n | y | y | no: growth already told (Parts F and K) | |
+| q231 | gasoline supplied in January 8% below July (8.26 against 8.95 million barrels a day), in 9 of 10 years | y | part | n | y | y | y | no: known, and no belief it moves | |
+| q232 | 63.5% of imported crude came from Canada, January to September 2026, 6.9% from the Persian Gulf; in 2001 the Gulf 28.3%, Canada 14.4%; Canada passed the Gulf in 2009 | y | part | y | y | y | part | yes | T8: **R4 3 of 3 on the outsider alone**, two pass-ons ("to my dad over the holidays, he still thinks it all comes from Saudi Arabia", O d3); no professional stopped |
+| q233 | LNG exports 5.51 Tcf in 2025 against homes' 4.84 Tcf, 1.14 times, the first year above (2024 0.995) | y | y | y | part | y | part | yes | T3: dead for the public (one outsider stop); **all six professionals stopped, six pass-ons, the most of the round: for the trade**; three engineers: the weather, true in part (2025 colder; 2024 a near tie) |
+| q234 | US coal 5.3% of the world's in 2024 against 15.5% in 2008; China 50% | part | n | part | n | y | n | no: a world share, told in Part G | |
+| q235 | electricity sold for each American, 2024, 11.69 MWh against 11.91 in 2001 (-1.8%); most in 2007, 12.50 | y | part | y | y | y | part | yes | T10: dead (at most one stop a draw); retail sales leave out rooftop solar, true |
+| q236 | electric cars for each public charging port: New Jersey 33, Wyoming 5.3; US 21 | y | part | part | y | y | n | no: a count without a reason to say it now | |
+| q237 | 4.3% of electricity in 2024 was lost on the way (185 million of 4,342 million MWh) | y | part | y | n | y | n | no: a known figure | |
+| q238 | power plants' CO2 for each American, 4.52 metric tons in 2024 against 8.76 at most, in 2000 (-48%) | y | part | y | y | y | part | yes | T11: dead (no reader stopped); its "down from 2.47 billion" was 2000's total, while totals peaked in 2007: a fault, recorded |
+| q239 | refused: no table holds any country's population (electricity per person by country) | | | | | | | no: refused | |
+| q240 | December 23.5% of the solar farms switched on in 2023 to 2025 (19.0 of 80.7 GW), against 8% for an even month | y | part | y | n | y | y | yes | T1: dead (no outsider stopped, two professionals in a draw at most); the cause, year-end deadlines, not held |
+
+## The findings kept from Part N: three, filmed, and three for the trade
+
+**N1. A year's electricity bill, the South against New England (q221, mended).**
+- **Finding:** A cheap kilowatt-hour does not make a cheap electricity bill. In 2025 a kilowatt-hour cost Southern homes 14.9 cents and New England homes 28.8, nearly twice as much. But a Southern home used 1.8 times as much electricity, so its year's electricity bill came to $1,952 against $2,133 in New England, only 9% more, and Alabama's homes ($2,212) paid more than Massachusetts' ($2,173). Counting heating oil and gas too, New England homes still spent more on energy: $3,529 a year against $2,173 (2024, the newest year held).
+- **The one number:** $1,952 against $2,133.
+- **Why now:** the year's last bills arrive, and winter heating begins.
+- **Source line:** "Source: EIA, monthly retail sales of electricity (Form EIA-861M), residential sector, 2025, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices); all home energy: EIA State Energy Data System, 2024 (eia_seds_residential_annual). A year's bill: sales times price over customers, before taxes EIA does not count. South: the Census Bureau's 16 states and DC. New England: CT, ME, MA, NH, RI, VT."
+- **Be careful about:**
+  - It is the electricity bill, not the energy bill: New England homes heat with oil and gas. The all-energy line must stand beside it (round Y12's fault, true).
+  - A region's average hides its states: the map gives each.
+  - The price a kWh is the year's spending over the year's sales, not a tariff.
+  - Customers are accounts, roughly homes.
+- **Readers:** round Y12, T4 survives R0, all nine readers stopped, R4 3 of 3, three pass-ons ("to a friend in Boston who complains about rates, especially the Alabama-beats-Massachusetts line", E d2).
+- **Stills and films:**
+  - `rbill_bars`: the US $1,808, the South $1,952 and New England $2,133, each with its price a kWh; the South and New England rise first.
+  - `rbill_map`: each state's year's bill, filled from New Mexico ($1,136) to Hawaii ($2,495), ending on the US.
+  - `rbill_price_map` (stills only): each state's price a kWh, North Dakota and Idaho 11.8 cents to Hawaii 40.4.
+- **The map.** Measures proposed:
+  1. a year's bill per home;
+  2. the price a kWh;
+  3. the electricity a home used.
+
+  Measures 1 and 2 are drawn: side by side they carry the finding (the dear-price states are not all the dear-bill states). Measure 3 is their quotient, and the bars' labels carry it for the two regions.
+
+**N2. Christmas Eve against Christmas Day on the grid (q226).**
+- **Finding:** On Christmas Eve 2025 the lower 48 states used 10.5 million megawatt-hours of electricity, and on Christmas Day 10.0, both well below an ordinary December day (12.1, the median of 1 to 23 December). Christmas Eve used more than Christmas Day in 6 of the last 7 years; the exception was 2020.
+- **The one number:** 10.5 against 10.0, and 12.1 on an ordinary day.
+- **Why now:** 24 and 25 December.
+- **Source line:** "Source: EIA, hourly electric grid monitor (Form EIA-930), demand of the lower 48 states, each day of December 2025, via ERW (eia930_daily_demand). Million megawatt-hours over EIA's Eastern day. Ordinary day: the median of 1 to 23 December."
+- **Be careful about:**
+  - Single days follow the weather: the line says "6 of the last 7 years", not "always". 2022's Eve was the highest of the seven, in the cold of 23 and 24 December 2022.
+  - Use was already falling from mid-December (film 79's reader asked how much is the holiday): the bars set both days against the ordinary day.
+  - The day is EIA's Eastern day; western hours fall a few hours later.
+- **Readers:** round Y12, T6 passes R4 in all three draws on the outsider alone, one pass-on; no professional stopped. For Samuel: a public post for 24 December, read but seldom shared.
+- **Stills and films:** `xeve_bars` (an ordinary day, the Eve and the Day) and `xeve_run` (each day from 14 to 31 December 2025, the Eve and the Day named).
+- **The map: none.** EIA-930's regions are balancing areas, not states; a map would need a key a stranger would not read in a holiday post.
+
+**N3. Where America's imported crude comes from (q232).**
+- **Finding:** From January to September 2026, 63% of the crude oil the US imported came from Canada and 7% from the Persian Gulf. In 2001 it was the other way round: the Gulf 28%, Canada 14%. Canada passed the Gulf in 2009.
+- **The one number:** 63%.
+- **Why now:** the year's end, and the season's talk of oil prices and the Middle East.
+- **Source line:** "Source: EIA, US imports of crude oil by country of origin, January to September of each year, via ERW (eia_crude_imports_by_country). Shares of the months' barrels a day. Persian Gulf: EIA's group (Bahrain, Iran, Iraq, Kuwait, Qatar, Saudi Arabia, the UAE)."
+- **Be careful about:**
+  - Imports, not use: the US produces most of its own crude, and of all petroleum it is a net exporter (round Y11 and Y12's fault). The line is about where imports come from, never about dependence.
+  - January to September of each year, so the years compare like with like.
+  - Saudi Arabia 4% of 2026's imports, within the Gulf's 7%.
+- **Readers:** round Y12, T8 passes R4 in all three draws on the outsider alone, two pass-ons, both to a father; no professional stopped ("everyone in energy knows", E d2). For Samuel: a public post.
+- **Stills and films:** `crude_run` (Canada against the Gulf, 2001 to 2026, the crossing in 2009 named) and `crude_bars` (the two in 2001 and in 2026, Canada's 2026 bar first).
+- **The map: none.** A world map of origins would need country shapes the toolkit does not draw; the two series are the finding.
+
+**N4 (for the trade). Gas shipped abroad by sea against homes' gas (q233).** LNG exports were 5.51 Tcf in 2025 against homes' 4.84 Tcf, 1.14 times, the first year above; 2024 was a near tie (0.995); January to July 2026, winter included, 1.28 times. All six professionals stopped, six pass-ons. **Be careful about:** the "first year" depends in part on the weather: 2025 was colder (CONUS heating degree days 4,175 against 3,829) and homes burned 10% more, while LNG grew 26%. No films.
+
+**N5 (for the trade). Coal on last winter's coldest day (q227).** On 25 January 2026 coal made 22.1% of the power of 12 of the 13 lower-48 regions, against 17.6% on a median winter day (9 and 22 February, by heating degree days); coal burned 47% more, all power 17% more. All six professionals stopped, five pass-ons. **Be careful about:** the Carolinas have no rows on 25 January and are left out of all three days; one day is thin; "median winter day" must be said. No films.
+
+**N6 (for the trade, weaker). The wholesale part of a Texas home's price (q225).** The ERCOT hub's average real-time price, weighted by demand, was 3.3 cents a kWh in 2026, 20.6% of Texas homes' 16.0 cents (2025 21.2%, 2024 18.7%). All six professionals stopped, three pass-ons. **Be careful about:** the hub's spot average is not what a retailer pays (hedges, shape, ancillary services): never "the power itself"; Texas's retail price includes homes outside ERCOT. No films.
+
+**Dead in Part N.**
+- **Failed the panel:** q240 (the month solar farms switch on), q235 (electricity sold for each American) and q238 (CO2 for each American, which also carried a fault): at most two readers stopped in any draw, none would pass any on.
+- **Not sent to the panel:** q223 (no efficiency held), q229 (a near tie) and the others for the reasons in the table; q239 refused.

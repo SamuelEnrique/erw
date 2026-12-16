@@ -1,0 +1,502 @@
+{
+ "id": "rbill_map",
+ "kind": "tiles",
+ "title": "A year's household electricity bill in 2025: $1,136 in New Mexico, $2,495 in Hawaii, $1,808 across the US",
+ "titleLines": 3,
+ "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), residential sector, 2025, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). A year's bill: sales times price over customers, before taxes EIA does not count. South: the Census Bureau's 16 states and DC. New England: CT, ME, MA, NH, RI, VT.",
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "a home's electricity bill,\nall of 2025"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 1400.0,
+ "tiles": [
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 135.8,
+   "display": "$1,136"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": 188.64,
+   "display": "$1,189"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": 239.61,
+   "display": "$1,240"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": 324.2,
+   "display": "$1,324"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": 329.55,
+   "display": "$1,330"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": 339.09,
+   "display": "$1,339"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": 380.97,
+   "display": "$1,381"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": 406.83,
+   "display": "$1,407"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "col": 4,
+   "row": 3,
+   "value": 407.61,
+   "display": "$1,408"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "col": 4,
+   "row": 2,
+   "value": 411.98,
+   "display": "$1,412"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "col": 6,
+   "row": 2,
+   "value": 447.28,
+   "display": "$1,447"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "col": 0,
+   "row": 2,
+   "value": 492.79,
+   "display": "$1,493"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": 516.82,
+   "display": "$1,517"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 517.15,
+   "display": "$1,517"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": 519.01,
+   "display": "$1,519"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": 526.0,
+   "display": "$1,526"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 573.33,
+   "display": "$1,573"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "col": 0,
+   "row": 3,
+   "value": 606.65,
+   "display": "$1,607"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "col": 9,
+   "row": 1,
+   "value": 617.46,
+   "display": "$1,617"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 655.74,
+   "display": "$1,656"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 661.22,
+   "display": "$1,661"
+  },
+  {
+   "code": "DC",
+   "name": "Washington DC",
+   "col": 8,
+   "row": 5,
+   "value": 680.59,
+   "display": "$1,681"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 686.22,
+   "display": "$1,686"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": 724.74,
+   "display": "$1,725"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "col": 6,
+   "row": 5,
+   "value": 753.64,
+   "display": "$1,754"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "col": 0,
+   "row": 0,
+   "value": 766.32,
+   "display": "$1,766"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "col": 10,
+   "row": 0,
+   "value": 772.0,
+   "display": "$1,772"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "col": 6,
+   "row": 3,
+   "value": 772.99,
+   "display": "$1,773"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "col": 5,
+   "row": 3,
+   "value": 796.61,
+   "display": "$1,797"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "col": 8,
+   "row": 3,
+   "value": 807.16,
+   "display": "$1,807"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": 839.66,
+   "display": "$1,840"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "col": 0,
+   "row": 4,
+   "value": 856.8,
+   "display": "$1,857"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "col": 8,
+   "row": 2,
+   "value": 856.98,
+   "display": "$1,857"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": 872.4,
+   "display": "$1,872"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "col": 10,
+   "row": 1,
+   "value": 883.36,
+   "display": "$1,883"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": 886.0,
+   "display": "$1,886"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "col": 9,
+   "row": 4,
+   "value": 893.63,
+   "display": "$1,894"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "col": 7,
+   "row": 6,
+   "value": 904.24,
+   "display": "$1,904"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "col": 7,
+   "row": 5,
+   "value": 934.6,
+   "display": "$1,935"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": 942.93,
+   "display": "$1,943"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": 956.6,
+   "display": "$1,957"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "col": 6,
+   "row": 4,
+   "value": 981.32,
+   "display": "$1,981"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "col": 9,
+   "row": 2,
+   "value": 987.54,
+   "display": "$1,988"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": 992.65,
+   "display": "$1,993"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": 1014.19,
+   "display": "$2,014"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 1051.21,
+   "display": "$2,051"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "col": 10,
+   "row": 2,
+   "value": 1172.82,
+   "display": "$2,173"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "col": 6,
+   "row": 6,
+   "value": 1211.69,
+   "display": "$2,212"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "col": 8,
+   "row": 4,
+   "value": 1213.08,
+   "display": "$2,213"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "col": 9,
+   "row": 3,
+   "value": 1477.41,
+   "display": "$2,477"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "col": 0,
+   "row": 7,
+   "value": 1494.72,
+   "display": "$2,495"
+  }
+ ],
+ "missing": [],
+ "summary": {
+  "display": "$1,808",
+  "name": "United States"
+ },
+ "legend": {
+  "fall": "",
+  "rise": "lightest $1,000, darkest $2,400 and over"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q221",
+  "bill": {
+   "NM": 1135.8,
+   "UT": 1188.64,
+   "CO": 1239.61,
+   "ID": 1324.2,
+   "MT": 1329.55,
+   "WY": 1339.09,
+   "NV": 1380.97,
+   "NE": 1406.83,
+   "IA": 1407.61,
+   "MN": 1411.98,
+   "WI": 1447.28,
+   "WA": 1492.79,
+   "ND": 1516.82,
+   "KS": 1517.15,
+   "IL": 1519.01,
+   "MI": 1526.0,
+   "SD": 1573.33,
+   "OR": 1606.65,
+   "VT": 1617.46,
+   "MO": 1655.74,
+   "AR": 1661.22,
+   "DC": 1680.59,
+   "OK": 1686.22,
+   "KY": 1724.74,
+   "NC": 1753.64,
+   "AK": 1766.32,
+   "ME": 1772.0,
+   "OH": 1772.99,
+   "IN": 1796.61,
+   "NJ": 1807.16,
+   "LA": 1839.66,
+   "CA": 1856.8,
+   "NY": 1856.98,
+   "TN": 1872.4,
+   "NH": 1883.36,
+   "AZ": 1886.0,
+   "DE": 1893.63,
+   "GA": 1904.24,
+   "SC": 1934.6,
+   "PA": 1942.93,
+   "VA": 1956.6,
+   "WV": 1981.32,
+   "RI": 1987.54,
+   "MS": 1992.65,
+   "FL": 2014.19,
+   "TX": 2051.21,
+   "MA": 2172.82,
+   "AL": 2211.69,
+   "MD": 2213.08,
+   "CT": 2477.41,
+   "HI": 2494.72
+  },
+  "shade": "bill minus $1,000 over $1,400"
+ },
+ "frames": 300
+}
