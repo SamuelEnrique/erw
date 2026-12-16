@@ -1,0 +1,15 @@
+# Chain 920, q316: Does China make more electricity from the sun than the US, and by how much?
+# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:03:17Z
+# Careful: EIA International Energy Statistics, net generation from solar (EIA's product 116), China against the United States, 2015 and 2024, the newest year held. EIA's solar includes rooftops where the country reports them; the two countries' coverage of small panels may differ.
+# eia_world_electricity_annual: Retrieved: 20261023T075752Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_electricity_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_electricity_annual: File holds 332254 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_electricity_annual,eia_intl:CHN:116,generation,2015-01-01T00:00:00Z,38343100.0,sun_CHN_2015,"China, Solar"
+eia_world_electricity_annual,eia_intl:CHN:116,generation,2024-01-01T00:00:00Z,839040000.0,sun_CHN_2024,"China, Solar"
+eia_world_electricity_annual,eia_intl:CHN:2,generation,2015-01-01T00:00:00Z,5820769800.0,all_CHN_2015,"China, Electricity"
+eia_world_electricity_annual,eia_intl:CHN:2,generation,2024-01-01T00:00:00Z,10161504461.0,all_CHN_2024,"China, Electricity"
+eia_world_electricity_annual,eia_intl:USA:116,generation,2015-01-01T00:00:00Z,39032170.93,sun_USA_2015,"United States, Solar"
+eia_world_electricity_annual,eia_intl:USA:116,generation,2024-01-01T00:00:00Z,303751961.68,sun_USA_2024,"United States, Solar"
+eia_world_electricity_annual,eia_intl:USA:2,generation,2015-01-01T00:00:00Z,4092853040.19,all_USA_2015,"United States, Electricity"
+eia_world_electricity_annual,eia_intl:USA:2,generation,2024-01-01T00:00:00Z,4392552346.23,all_USA_2024,"United States, Electricity"
