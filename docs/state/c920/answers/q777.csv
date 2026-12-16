@@ -1,5 +1,5 @@
 # Chain 920, q777: Which nuclear reactor ran below full power on the most days held?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:47:06Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
 # Careful: NRC's Power Reactor Status reports, 1 January 2020 to the latest day held; a day below full power is a report under 100%; reactors still reported on the latest day.
 # nrc_reactor_status: Retrieved: 20261215T174326Z (UTC) by warehouse/connectors/nrc_reactor_status.py
 # nrc_reactor_status: Source: nrc:power_reactor_status U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, https://www.nrc.gov/reading-rm/doc-collections/event-status/reactor-status/index
@@ -100,3 +100,17 @@ nrc_reactor_status,nrc:waterford_3,days_below_full_power,2020-01-01T00:00:00Z,13
 nrc_reactor_status,nrc:watts_bar_1,days_below_full_power,2020-01-01T00:00:00Z,373.0,n,Watts Bar 1
 nrc_reactor_status,nrc:watts_bar_2,days_below_full_power,2020-01-01T00:00:00Z,813.0,n,Watts Bar 2
 nrc_reactor_status,nrc:wolf_creek_1,days_below_full_power,2020-01-01T00:00:00Z,348.0,n,Wolf Creek 1
+nrc_reactor_status,nrc:waterford_3,days_below_full_power_year,2020-01-01T00:00:00Z,84.0,n,Waterford 3 2020
+nrc_reactor_status,nrc:waterford_3,median_power_running_days_year,2020-01-01T00:00:00Z,100.0,percent,Waterford 3 2020
+nrc_reactor_status,nrc:waterford_3,days_below_full_power_year,2021-01-01T00:00:00Z,35.0,n,Waterford 3 2021
+nrc_reactor_status,nrc:waterford_3,median_power_running_days_year,2021-01-01T00:00:00Z,100.0,percent,Waterford 3 2021
+nrc_reactor_status,nrc:waterford_3,days_below_full_power_year,2022-01-01T00:00:00Z,92.0,n,Waterford 3 2022
+nrc_reactor_status,nrc:waterford_3,median_power_running_days_year,2022-01-01T00:00:00Z,100.0,percent,Waterford 3 2022
+nrc_reactor_status,nrc:waterford_3,days_below_full_power_year,2023-01-01T00:00:00Z,89.0,n,Waterford 3 2023
+nrc_reactor_status,nrc:waterford_3,median_power_running_days_year,2023-01-01T00:00:00Z,100.0,percent,Waterford 3 2023
+nrc_reactor_status,nrc:waterford_3,days_below_full_power_year,2024-01-01T00:00:00Z,330.0,n,Waterford 3 2024
+nrc_reactor_status,nrc:waterford_3,median_power_running_days_year,2024-01-01T00:00:00Z,94.0,percent,Waterford 3 2024
+nrc_reactor_status,nrc:waterford_3,days_below_full_power_year,2025-01-01T00:00:00Z,365.0,n,Waterford 3 2025
+nrc_reactor_status,nrc:waterford_3,median_power_running_days_year,2025-01-01T00:00:00Z,94.0,percent,Waterford 3 2025
+nrc_reactor_status,nrc:waterford_3,days_below_full_power_year,2026-01-01T00:00:00Z,348.0,n,Waterford 3 2026
+nrc_reactor_status,nrc:waterford_3,median_power_running_days_year,2026-01-01T00:00:00Z,94.0,percent,Waterford 3 2026

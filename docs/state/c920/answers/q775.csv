@@ -1,5 +1,5 @@
 # Chain 920, q775: Which wires company serves the most of ERCOT's price nodes?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:47:06Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
 # Careful: Counted by county: a node counts for each delivery-only company EIA-861 (2025) lists in the node's county; a company serving the county may not serve the node's site. 569 placed ERCOT resource nodes.
 # ercot_node_wires_utilities: Source: eia:eia861_territory and eia:eia861 U.S. Energy Information Administration, Form EIA-861 (service territories, delivery companies, utility data); ercot:cdr ERCOT, Capacity, Demand and Reserves Report (the nodes' counties, through ercot_node_places)
 # ercot_node_wires_utilities: File holds 569 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.

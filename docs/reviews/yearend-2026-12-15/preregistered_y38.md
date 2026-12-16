@@ -1,4 +1,4 @@
-# Round Y38, registered before any reader answers (chain 920, session 25001, 16 December 2026, 17:38 UTC)
+# Round Y38, registered before any reader answers (chain 920, session 25001, 16 December 2026, 17:37 UTC)
 
 The batch is `batch38.md`: twelve posts. Nine come from Part AN's answers (`docs/state/c920/questions_an.md`, `answers/q741` to `q760`).
 

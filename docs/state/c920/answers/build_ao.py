@@ -127,7 +127,7 @@ def main():
     # ---------------- q763: the winter events, the pair that carried the most
     T = "interchange_event_pairs"
     E = ["uri_2021", "elliott_2022", "cold_2025", "cold_2026"]
-    ev = read(T, usecols=["entity", "value", "x_level", "x_event", "x_role", "ts_utc"])
+    ev = read(T, usecols=["entity", "value", "x_level", "x_event", "x_role", "ts_utc", "x_year"])
     ev = ev[(ev.x_level == "ba") & ev.x_event.isin(E)]
     f = answer("q763", "In the winter events the ERW lists, which pair of grids carried the most power between them?", "", [], [], [T],
                "The ERW's events of /events that fall in winter: Winter Storm Uri (2021), Elliott (2022) and the cold of 2025 and 2026. Each pair of "
@@ -141,6 +141,16 @@ def main():
         if len(o):
             set_("q763", f, f"top_other_years_mean_mwh_{e}", float(o.mean())); set_("q763", f, f"top_other_years_{e}", int(len(o)))
         rows.append(row(T, t, "interchange_mwh_event_window", ev[(ev.x_event == e) & (ev.entity == t) & (ev.x_role == "event")].ts_utc.iloc[0], abs(x[t]), e, e))
+    for e in ("uri_2021", "elliott_2022"):
+        x = ev[(ev.x_event == e) & (ev.x_role == "event")].set_index("entity").value.abs().sort_values(ascending=False, kind="stable")
+        for i, p in enumerate(x.index[:5], 1):
+            o = ev[(ev.x_event == e) & (ev.x_role != "event") & (ev.entity == p)].value.abs()
+            set_("q763", f, f"rank{i}_{e}", p.split(":", 1)[1]); set_("q763", f, f"rank{i}_mwh_{e}", float(x[p]))
+            set_("q763", f, f"rank{i}_other_mean_mwh_{e}", float(o.mean()))
+        t = x.index[0]
+        for _, r in ev[(ev.x_event == e) & (ev.entity == t)].iterrows():
+            set_("q763", f, f"top_year_{r.x_year}_mwh_{e}", float(abs(r.value)))
+            rows.append(row(T, t, "interchange_mwh_window_by_year", r.ts_utc, abs(r.value), e, f"{e} {r.x_year}"))
     CSVROWS["q763"] = rows
     A["q763"]["sentence"] = (f"In Winter Storm Uri the pair MISO and PJM carried the most, {f['top_mwh_uri_2021'] / 1e6:.2f} million MWh over the event's window, "
                              f"against {f['top_other_years_mean_mwh_uri_2021'] / 1e6:.2f} million in the same hours of other years; in Elliott it was "
@@ -384,6 +394,25 @@ def main():
     set_("q777", f, "reactors", int(len(a))); set_("q777", f, "reactors_on_last_day", int(len(cur))); set_("q777", f, "last_day", lastday)
     set_("q777", f, "top", ac.loc[t, "name"]); set_("q777", f, "top_days_below", int(ac.loc[t, "below"])); set_("q777", f, "top_days_zero", int(ac.loc[t, "zero"]))
     set_("q777", f, "top_days_held", int(ac.loc[t, "held"])); set_("q777", f, "median_days_below", float(ac.below.median()))
+    nr["day"] = nr.ts_utc.str[:10]; nr["year"] = nr.day.str[:4]
+    w3 = nr[nr.entity == "nrc:waterford_3"]
+    for y in range(2020, 2027):
+        x = w3[w3.year == str(y)].value; on = x[x > 0]
+        set_("q777", f, f"w3_days_{y}", int(len(x))); set_("q777", f, f"w3_below100_{y}", int((x < 100).sum())); set_("q777", f, f"w3_zero_{y}", int((x == 0).sum()))
+        set_("q777", f, f"w3_at100_{y}", int((x == 100).sum())); set_("q777", f, f"w3_running_median_{y}", float(on.median()) if len(on) else 0.0)
+        rows.append(row(T, "nrc:waterford_3", "days_below_full_power_year", f"{y}-01-01T00:00:00Z", int((x < 100).sum()), "n", f"Waterford 3 {y}"))
+        rows.append(row(T, "nrc:waterford_3", "median_power_running_days_year", f"{y}-01-01T00:00:00Z", float(on.median()) if len(on) else 0.0, "percent", f"Waterford 3 {y}"))
+    set_("q777", f, "w3_last_day_at_100", w3[w3.value == 100].day.max())
+    rr = w3[w3.year.isin(["2025", "2026"]) & (w3.value > 0)].value
+    set_("q777", f, "w3_running_median_2025_2026", float(rr.median()))
+    n25 = nr[(nr.year == "2025") & nr.entity.isin(cur)]
+    med = n25[n25.value > 0].groupby("entity").value.median().reindex(cur).fillna(0.0)
+    set_("q777", f, "reactors_running_median_below_100_2025", int(((med > 0) & (med < 100)).sum()))
+    set_("q777", f, "reactors_no_running_day_2025", int((med == 0).sum()))
+    b25 = n25.groupby("entity").value.apply(lambda v: int((v < 100).sum())).reindex(cur).fillna(0).astype(int)
+    for i, e in enumerate(sorted(cur, key=lambda e: (-b25[e], e))[:5], 1):
+        set_("q777", f, f"below100_2025_rank{i}", ac.loc[e, "name"]); set_("q777", f, f"below100_2025_rank{i}_days", int(b25[e]))
+    set_("q777", f, "median_below100_2025", float(b25.median()))
     A["q777"]["sentence"] = (f"{f['top']}: below full power on {f['top_days_below']:,} of {f['top_days_held']:,} days reported since 2020 ({f['top_days_zero']} of "
                              f"them at zero); the median reactor, {f['median_days_below']:.0f}.")
 

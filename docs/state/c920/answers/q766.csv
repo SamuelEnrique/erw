@@ -1,5 +1,5 @@
 # Chain 920, q766: Which December had the highest single hour of demand in the lower 48 states, and how near did it come to that year's summer peak?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:47:06Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
 # Careful: Answered in part: the table holds July 2015 to June 2018, so Decembers 2015, 2016 and 2017, and no lower-48 series: the sum of the balancing authorities that report demand in every hour the table holds of that December and of that summer (June to September; July to September in 2015, from its first hour held), UTC months. A grid left out of a year is counted.
 # eia930_all_history: Retrieved: 20261127T103143Z (UTC) by warehouse/connectors/eia930_history.py; file downloaded 2026-11-27T10:31:44Z
 # eia930_all_history: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
