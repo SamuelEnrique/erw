@@ -1459,3 +1459,73 @@ The questions are in `questions_t.md`, committed before any table was opened for
   - q389, q392, q393, q395 and q397: for the trade.
   - q383 and q385: refused in part.
   - q387: folded into q386.
+
+## Part W: the 20 answers (q401 to q420)
+
+**The questions and the two routes.**
+- The questions are in `questions_w.md`, committed before any table was opened for them.
+- **Route 2 was written first** (`count_csv_w.py`, committed at 05:06 before route 1's code), from the questions: every unit counted, its own denominators, one level for any sum, superlatives over the whole table. It recounts 106 figures with the csv module alone, 0 differ (`count_check_w.txt`).
+- Route 1 is `answers/build_w.py`, with its body in `runs/c920/body_w.py`. Every answer is given, and every reprint agrees. Nine are refused in part by name:
+  - q401: Lake Powell (not held);
+  - q403: who uses Iceland's power;
+  - q404: December;
+  - q405: the markup;
+  - q411: a year's reports;
+  - q412: the next ten years;
+  - q416: winter against summer (the index is seasonally adjusted);
+  - q417: twenty years;
+  - q420: per person.
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y21.md`. **Every claim of its batch, not only its figures, was checked before it was sent** (`runs/c920/check_batch21.py`, 22 checks). Two faults were found and mended then:
+  - T11's "eight of the ten" became nine;
+  - T3's eight structures without a district are all removed.
+
+| Q | Finding, short | To panel? | Panel (Y21) |
+|---|---|---|---|
+| q401 | Flaming Gorge 2.44 million acre-feet on 22 October 2026, -18% on a year; Blue Mesa 140 thousand, -65% | yes | T10: dead; the words undersold it (Blue Mesa lowest on that day of 58 years held, since 1969) |
+| q402 | Alaska's utilities, December 2021: gas 40%, hydro 30%; December +29% on June | no: 2021 the newest year held | |
+| q403 | Iceland 19.5 TWh in 2019, 8 times 1976; the smelters' share refused | no: to 2019; refused in part | |
+| q404 | December refused; two rivers with every October day: the Missouri at Bismarck lowest October since 2015 | no: for Samuel | |
+| q405 | coal $52.47 a ton at the mine against $46.45 delivered to power plants (2024): different coal | no: not a fair pair | |
+| q406 | LNG export plants: 20 trains operating, 11.4 bcf a day; 15 under construction, 15.0 | no: for the trade | |
+| q407 | crude by train between regions 78 million barrels in 2025, 289 million in 2014 | yes | T4: dead (no reader stopped) |
+| q408 | a barrel at the lease in Texas $84.68 January to September 2026, +28% | no: for the trade | |
+| q409 | biodiesel and renewable diesel 4.1 billion gallons; renewable diesel six times | no: for the trade | |
+| q410 | James H Miller Jr (AL) 16.6 Mt CO2e in 2023, the most of 6,470 | yes | T11: dead (outsiders stopped in two draws, no pass-on) |
+| q411 | nuclear event reports: refused | no: refused | |
+| q412 | 200 hydro projects in relicensing, 18,930 MW; the next ten years refused | no: refused in part | |
+| q413 | 1,312 Gulf structures standing, 4,047 at the end of 2001; 2025: 2 in, 76 out | yes | T3: dead (five professionals stopped, no pass-on; a count is not output) |
+| q414 | power plants' toxic releases 195 million lb in 2023, 433 million in 2015 | yes | T12: dead (R4 3 of 3 on outsiders, no pass-on); "mostly closures" checked and not so |
+| q415 | solar contracts signed in 2024 $53 a MWh, $23 in 2021 | yes | T7: **trade**: every professional stopped, four pass-ons, every outsider "cannot say" |
+| q416 | utilities' output +8.7% September 2026 on a year | yes | T8: dead (the rise is August and September only) |
+| q417 | gas plants turn 44% of the fuel's energy into power, coal 32%, nuclear 33% | yes | T1: dead (no reader stopped) |
+| q418 | Spain's solar 18.5% of its power in 2025, 6.2% in 2020 | no: for Samuel | |
+| q419 | Brazil's grid 58% water in 2025, the US 5.5% | yes | T6: dead (no reader stopped) |
+| q420 | per person refused; the US's CO2 -20% since 2005, China +108% | no: refused in part | |
+
+## The finding kept from Part W: one, for the trade
+
+**W1 (kept, for the trade). Solar power on long contracts costs buyers more than twice what it did in 2021 (q415, mended).**
+- **Finding:** "Solar power sold on long contracts costs buyers more than twice what it did in 2021. Contracts signed in 2024 averaged $53 a megawatt-hour in 2024 dollars, against $23 in 2021, after a fall from $96 in 2012, and close to the $51 of 2015. (Berkeley Lab's sample: 24 contracts of 2024; the 5 of 2025 so far averaged $37.)"
+- **The one number:** $53, against $23.
+- **Why now:** contracts for 2027 are being priced, and the cheap-solar years are the benchmark many still quote.
+- **Source line:** "Source: Berkeley Lab (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_ppa_prices). Levelized price of the solar power purchase agreements in Berkeley Lab's sample, weighted by contract MW, by the year each was signed, in 2024 dollars."
+- **Be careful about:**
+  - "Buyers", not "companies": the table names no buyer, and three professionals took "companies" for corporate buyers.
+  - Solar only: wind holds 5 contracts of 2024.
+  - 2025's five contracts ($37) are named, not drawn.
+  - 2021 is not an outlier: 2019 was $25 and 2020 $26.
+  - No superlative of 2024: 2014 ($62) is above it.
+- **Readers:** round Y21, T7: every professional stopped in every draw; four pass-ons ("to our renewables deal team, for the 'back to 2015 levels' point", I d2); every outsider wrote "cannot say".
+- **Stills and films (specs written, `build_specs_w.py`, 46 checks, 0 differ):**
+  - `ppa_run`: the average by year signed, 2012 to 2024.
+  - `ppa_bars`: 2012, 2015, 2021 and 2024.
+
+**Offered for a later round: q401 with the stronger words** (`round_y21.md`): Blue Mesa held less on 22 October 2026 than on that day in any year since 1969, the first year held.
+
+**Dead in Part W.**
+- **Failed the panel:** q407, q410, q413, q414, q416, q417 and q419; q401 in its sent form.
+- **Not sent to the panel:**
+  - q404 and q418: for Samuel.
+  - q406, q408 and q409: for the trade.
+  - q402, q403, q411, q412 and q420: refused in part, or end too early.
+  - q405: not a fair pair.

@@ -1,0 +1,152 @@
+{
+ "id": "ppa_run",
+ "kind": "run",
+ "title": "What buyers agreed to pay for solar power on long contracts, by the year the contract was signed, 2012 to 2024",
+ "titleLines": 3,
+ "source": "Source: Berkeley Lab (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_ppa_prices). Levelized price of the solar power purchase agreements in Berkeley Lab's sample, weighted by contract MW, by the year each was signed, in 2024 dollars.",
+ "x": [
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2012"
+  },
+  {
+   "i": 3,
+   "label": "2015"
+  },
+  {
+   "i": 6,
+   "label": "2018"
+  },
+  {
+   "i": 9,
+   "label": "2021"
+  },
+  {
+   "i": 12,
+   "label": "2024"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 100,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 25,
+   "label": "$25"
+  },
+  {
+   "v": 50,
+   "label": "$50"
+  },
+  {
+   "v": 75,
+   "label": "$75"
+  },
+  {
+   "v": 100,
+   "label": "$100 a MWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "",
+   "tone": "cardinal",
+   "values": [
+    96.3776,
+    78.1567,
+    61.9101,
+    51.0971,
+    42.1182,
+    40.6311,
+    29.6929,
+    25.2171,
+    26.3939,
+    23.1922,
+    36.1269,
+    52.8484,
+    53.2807
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "a megawatt-hour,\nin 2024 dollars"
+ },
+ "endWords": [
+  "More than twice 2021's $23,",
+  "back near 2015's $51"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.95
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q415",
+  "usd_mwh_2024_dollars": {
+   "2012": 96.3776,
+   "2013": 78.1567,
+   "2014": 61.9101,
+   "2015": 51.0971,
+   "2016": 42.1182,
+   "2017": 40.6311,
+   "2018": 29.6929,
+   "2019": 25.2171,
+   "2020": 26.3939,
+   "2021": 23.1922,
+   "2022": 36.1269,
+   "2023": 52.8484,
+   "2024": 53.2807
+  },
+  "contracts": {
+   "2012": 19,
+   "2013": 24,
+   "2014": 43,
+   "2015": 60,
+   "2016": 25,
+   "2017": 48,
+   "2018": 62,
+   "2019": 53,
+   "2020": 41,
+   "2021": 29,
+   "2022": 23,
+   "2023": 17,
+   "2024": 24
+  },
+  "not_drawn": {
+   "2025": {
+    "usd": 37.1445,
+    "contracts": 5
+   }
+  }
+ },
+ "frames": 300
+}
