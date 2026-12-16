@@ -1,0 +1,126 @@
+ok   notrade: 34 years, four measures: said True, figure True
+ok   notrade: import 1993 as route 1: said 325611.0, figure 325611.0
+ok   notrade: export 1993 as route 1: said 5984586.0, figure 5984586.0
+ok   notrade: use 1993 as route 1: said 78996416.0, figure 78996416.0
+ok   notrade: import 1994 as route 1: said 3815022.0, figure 3815022.0
+ok   notrade: export 1994 as route 1: said 3653751.0, figure 3653751.0
+ok   notrade: use 1994 as route 1: said 82490376.0, figure 82490376.0
+ok   notrade: import 1995 as route 1: said 2146515.0, figure 2146515.0
+ok   notrade: export 1995 as route 1: said 6235567.0, figure 6235567.0
+ok   notrade: use 1995 as route 1: said 82833315.0, figure 82833315.0
+ok   notrade: import 1996 as route 1: said 8453745.0, figure 8453745.0
+ok   notrade: export 1996 as route 1: said 3820484.0, figure 3820484.0
+ok   notrade: use 1996 as route 1: said 82905596.0, figure 82905596.0
+ok   notrade: import 1997 as route 1: said 7335604.0, figure 7335604.0
+ok   notrade: export 1997 as route 1: said 3404916.0, figure 3404916.0
+ok   notrade: use 1997 as route 1: said 81845932.0, figure 81845932.0
+ok   notrade: import 1998 as route 1: said 5627818.0, figure 5627818.0
+ok   notrade: export 1998 as route 1: said 3329238.0, figure 3329238.0
+ok   notrade: use 1998 as route 1: said 85958664.0, figure 85958664.0
+ok   notrade: import 1999 as route 1: said 5115088.0, figure 5115088.0
+ok   notrade: export 1999 as route 1: said 6750797.0, figure 6750797.0
+ok   notrade: use 1999 as route 1: said 86808863.0, figure 86808863.0
+ok   notrade: import 2000 as route 1: said 853079.0, figure 853079.0
+ok   notrade: export 2000 as route 1: said 16055657.0, figure 16055657.0
+ok   notrade: use 2000 as route 1: said 90369458.0, figure 90369458.0
+ok   notrade: import 2001 as route 1: said 9214915.0, figure 9214915.0
+ok   notrade: export 2001 as route 1: said 3782205.0, figure 3782205.0
+ok   notrade: use 2001 as route 1: said 91283205.0, figure 91283205.0
+ok   notrade: import 2002 as route 1: said 3352746.0, figure 3352746.0
+ok   notrade: export 2002 as route 1: said 12562120.0, figure 12562120.0
+ok   notrade: use 2002 as route 1: said 85649237.0, figure 85649237.0
+ok   notrade: import 2003 as route 1: said 10464577.0, figure 10464577.0
+ok   notrade: export 2003 as route 1: said 4132182.0, figure 4132182.0
+ok   notrade: use 2003 as route 1: said 82242813.0, figure 82242813.0
+ok   notrade: import 2004 as route 1: said 11207047.0, figure 11207047.0
+ok   notrade: export 2004 as route 1: said 3053077.0, figure 3053077.0
+ok   notrade: use 2004 as route 1: said 87191928.0, figure 87191928.0
+ok   notrade: import 2005 as route 1: said 2886009.0, figure 2886009.0
+ok   notrade: export 2005 as route 1: said 10814604.0, figure 10814604.0
+ok   notrade: use 2005 as route 1: said 91170861.0, figure 91170861.0
+ok   notrade: import 2006 as route 1: said 5881339.0, figure 5881339.0
+ok   notrade: export 2006 as route 1: said 7812130.0, figure 7812130.0
+ok   notrade: use 2006 as route 1: said 90101002.0, figure 90101002.0
+ok   notrade: import 2007 as route 1: said 3767525.0, figure 3767525.0
+ok   notrade: export 2007 as route 1: said 12729295.0, figure 12729295.0
+ok   notrade: use 2007 as route 1: said 91844158.0, figure 91844158.0
+ok   notrade: import 2008 as route 1: said 2361791.0, figure 2361791.0
+ok   notrade: export 2008 as route 1: said 12885705.0, figure 12885705.0
+ok   notrade: use 2008 as route 1: said 93170172.0, figure 93170172.0
+ok   notrade: import 2009 as route 1: said 4327332.0, figure 4327332.0
+ok   notrade: export 2009 as route 1: said 9886251.0, figure 9886251.0
+ok   notrade: use 2009 as route 1: said 88141412.0, figure 88141412.0
+ok   notrade: import 2010 as route 1: said 11378687.0, figure 11378687.0
+ok   notrade: export 2010 as route 1: said 4583948.0, figure 4583948.0
+ok   notrade: use 2010 as route 1: said 93644532.0, figure 93644532.0
+ok   notrade: import 2011 as route 1: said 9996489.0, figure 9996489.0
+ok   notrade: export 2011 as route 1: said 8910598.0, figure 8910598.0
+ok   notrade: use 2011 as route 1: said 90958752.0, figure 90958752.0
+ok   notrade: import 2012 as route 1: said 1874854.0, figure 1874854.0
+ok   notrade: export 2012 as route 1: said 17767973.0, figure 17767973.0
+ok   notrade: use 2012 as route 1: said 92827472.0, figure 92827472.0
+ok   notrade: import 2013 as route 1: said 8057799.0, figure 8057799.0
+ok   notrade: export 2013 as route 1: said 11808989.0, figure 11808989.0
+ok   notrade: use 2013 as route 1: said 94255611.0, figure 94255611.0
+ok   notrade: import 2014 as route 1: said 4460578.0, figure 4460578.0
+ok   notrade: export 2014 as route 1: said 16315511.0, figure 16315511.0
+ok   notrade: use 2014 as route 1: said 91072709.0, figure 91072709.0
+ok   notrade: import 2015 as route 1: said 5707605.0, figure 5707605.0
+ok   notrade: export 2015 as route 1: said 16783986.0, figure 16783986.0
+ok   notrade: use 2015 as route 1: said 94857709.0, figure 94857709.0
+ok   notrade: import 2016 as route 1: said 3767286.0, figure 3767286.0
+ok   notrade: export 2016 as route 1: said 17631281.0, figure 17631281.0
+ok   notrade: use 2016 as route 1: said 96310849.0, figure 96310849.0
+ok   notrade: import 2017 as route 1: said 4079839.0, figure 4079839.0
+ok   notrade: export 2017 as route 1: said 15922890.0, figure 15922890.0
+ok   notrade: use 2017 as route 1: said 96372661.0, figure 96372661.0
+ok   notrade: import 2018 as route 1: said 6207666.0, figure 6207666.0
+ok   notrade: export 2018 as route 1: said 13253316.0, figure 13253316.0
+ok   notrade: use 2018 as route 1: said 99046995.0, figure 99046995.0
+ok   notrade: import 2019 as route 1: said 8587272.0, figure 8587272.0
+ok   notrade: export 2019 as route 1: said 9872299.0, figure 9872299.0
+ok   notrade: use 2019 as route 1: said 96588339.0, figure 96588339.0
+ok   notrade: import 2020 as route 1: said 3458471.0, figure 3458471.0
+ok   notrade: export 2020 as route 1: said 17063462.0, figure 17063462.0
+ok   notrade: use 2020 as route 1: said 97032927.0, figure 97032927.0
+ok   notrade: import 2021 as route 1: said 5688403.0, figure 5688403.0
+ok   notrade: export 2021 as route 1: said 18324703.0, figure 18324703.0
+ok   notrade: use 2021 as route 1: said 101634699.0, figure 101634699.0
+ok   notrade: import 2022 as route 1: said 9927373.0, figure 9927373.0
+ok   notrade: export 2022 as route 1: said 18704333.0, figure 18704333.0
+ok   notrade: use 2022 as route 1: said 96976149.0, figure 96976149.0
+ok   notrade: import 2023 as route 1: said 8637612.0, figure 8637612.0
+ok   notrade: export 2023 as route 1: said 24713597.0, figure 24713597.0
+ok   notrade: use 2023 as route 1: said 96286883.0, figure 96286883.0
+ok   notrade: import 2024 as route 1: said 11298101.0, figure 11298101.0
+ok   notrade: export 2024 as route 1: said 24234338.0, figure 24234338.0
+ok   notrade: use 2024 as route 1: said 100749489.0, figure 100749489.0
+ok   notrade: import 2025 as route 1: said 7930342.0, figure 7930342.0
+ok   notrade: export 2025 as route 1: said 25255745.0, figure 25255745.0
+ok   notrade: use 2025 as route 1: said 100629706.0, figure 100629706.0
+ok   notrade: import 2026 as route 1: said 13464623.0, figure 13464623.0
+ok   notrade: export 2026 as route 1: said 17270952.0, figure 17270952.0
+ok   notrade: use 2026 as route 1: said 104825851.0, figure 104825851.0
+ok   notrade: net export 2025-01 as route 1: said 2614742.0, figure 2614742.0
+ok   notrade: net export 2025-02 as route 1: said 2865000.0, figure 2865000.0
+ok   notrade: net export 2025-03 as route 1: said 1967002.0, figure 1967002.0
+ok   notrade: net export 2025-04 as route 1: said 2003187.0, figure 2003187.0
+ok   notrade: net export 2025-05 as route 1: said 1259083.0, figure 1259083.0
+ok   notrade: net export 2025-06 as route 1: said 1222249.0, figure 1222249.0
+ok   notrade: net export 2025-07 as route 1: said 2242018.0, figure 2242018.0
+ok   notrade: net export 2025-08 as route 1: said 1449755.0, figure 1449755.0
+ok   notrade: net export 2025-09 as route 1: said 1702367.0, figure 1702367.0
+ok   notrade: net export 2026-01 as route 1: said 1599589.0, figure 1599589.0
+ok   notrade: net export 2026-02 as route 1: said -783424.0, figure -783424.0
+ok   notrade: net export 2026-03 as route 1: said -594291.0, figure -594291.0
+ok   notrade: net export 2026-04 as route 1: said -662523.0, figure -662523.0
+ok   notrade: net export 2026-05 as route 1: said 721610.0, figure 721610.0
+ok   notrade: net export 2026-06 as route 1: said 1482126.0, figure 1482126.0
+ok   notrade: net export 2026-07 as route 1: said 918772.0, figure 918772.0
+ok   notrade: net export 2026-08 as route 1: said 481641.0, figure 481641.0
+ok   notrade: net export 2026-09 as route 1: said 642829.0, figure 642829.0
+ok   notrade: said: imported 13.5 TWh, the most of 34 years since 1993; 7.9 in 2025; next 2010, 11.4: said (13.5, '2026', 34, 7.9, '2010', 11.4), figure (13.5, '2026', 34, 7.9, '2010', 11.4)
+ok   notrade: said: used 104.8 TWh, the most; next 2021, 101.6: said (104.8, '2026', '2021', 101.6), figure (104.8, '2026', '2021', 101.6)
+ok   notrade: said: exports 25.3 to 17.3 TWh, 32% less; imports 70% more: said (25.3, 17.3, 32, 70), figure (25.3, 17.3, 32, 70)
+ok   notrade: said: net exports 17.3 to 3.8 TWh; hydro 10% less: said (17.3, 3.8, 10), figure (17.3, 3.8, 10)
+ok   notrade: said: a net importer in February, March and April 2026, in no month of 2025: said (['2026-02', '2026-03', '2026-04'], []), figure (['2026-02', '2026-03', '2026-04'], [])

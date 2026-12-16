@@ -2751,3 +2751,34 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y47.md`. The round is 
 - **Source line:** EIA, Annual Energy Outlook 2026, Table 54, the Counterfactual Baseline case, via ERW (eia_aeo_emm_regions); in 2025 dollars; a projection.
 - **Be careful about:** the Counterfactual Baseline case (AEO2026 names no Reference case); the Electricity Market Module's Texas Reliability Entity region, not the state and not ERCOT; 2026 is a low year in the case (9.2 cents against 9.7 in 2025), so both years are given.
 - **Two charts:** `trepr_bars` (the Texas region and the US, 2026 and 2030) and `trepr_run` (each year, 2025 to 2050, both, the axis from 0). The map proposes three measures: (1) the change 2026 to 2030 by region; (2) the 2030 price by region; (3) the generation part's change by region. None is drawn: the 25 regions cross state lines (Y26's reason).
+
+## Part AX: the 20 answers (q941 to q960)
+
+- **Answers:** questions in `questions_ax.md`, written before any table was opened. Each sets the year so far against the same span of 2025, the span each table holds, since every public table that reaches December was asked in Parts AR to AW. Four groups: the year's weather, Europe's year, the Americas' year, and fuel, credits and trade. Answers in `answers/q941` to `q960` (CSV, Python and Stata) and `answersAX.json`, built by `build_ax.py`.
+- **Route 2:** `count_csv_ax.py`, committed before route 1's code was written. After q949's extension: 472 figures, 0 differ.
+- **Faults found before any reader:**
+  - RTE's `physical_exchanges` is negative when France sends power out; both routes check the sign against the balance, which closes to within 0.15% (q944);
+  - Energy-Charts gives Italy's rows at 15 minutes and at one hour; each row is weighted by its own interval (q947);
+  - 2025 began on a Wednesday, so it holds 26 Wednesdays to June against 25 in 2026 (q959).
+- **Refused as asked:** q958 (`smard_germany_monthly` holds generation and load, no imports or exports).
+- **Answered in part, each by name in route 2's header:** q941 (September the newest month; NOAA's 1901 to 2000 mean), q942 (population-weighted degree days for the lower 48), q944 (physical flows), q957 (July the newest month).
+- **Scored for round Y48:** q949, q954, q947, q960, q942, q950, q956, q946 and q944.
+
+## Round Y48: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y48.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Seven readers called "this year" stale for spans that end before December; from Part AY on, a title names its span. T11 (q946, Spain's sun passing the wind) was not safe for the whole year: a fourth quarter like 2025's would put wind back ahead, 59.2 TWh against 58.4.
+
+### Y42 (q949): Norway imported more electricity than in any year held
+
+- **The one sentence:** From January to September 2026 Norway, which sent out more electricity than it took in over those months in 25 of the 34 years held, took in more than in those months of any year since 1993.
+- **The numbers:**
+  - Imports: 13.5 TWh, the most of the 34 years held (7.9 TWh in 2025; the next highest is 2010, with 11.4 TWh).
+  - Exports: 17.3 TWh, against 25.3 in 2025, 32% less.
+  - Net exports: 3.8 TWh, against 17.3, the lowest since 2019; a net importer in February, March and April 2026, in no month of 2025.
+  - Gross use: 104.8 TWh, 4.2% more, also the most of the 34 years (next 2021, 101.6).
+  - Hydro output: 95.9 TWh against 106.7, 10% less, the least since 2022.
+- **What the readers got right:** "sold far less" was net, not gross; the table does not say why hydro fell.
+- **Why now:** the winter, when Europe leans on Nordic hydro; the year's turn.
+- **Source line:** Statistics Norway (SSB), monthly electricity balance, via ERW (ssb_norway_electricity_monthly).
+- **Be careful about:** imports and exports are physical flows in Statistics Norway's balance, not sales contracts. The table holds no reservoir levels, rain or prices; nothing is said of why hydro output fell.
+- **Two charts:** `notrade_bars` (imports and exports, 2025 and 2026) and `notrade_run` (imports and exports, January to September of each year, 1993 to 2026, the axis from 0). No map: one country.
