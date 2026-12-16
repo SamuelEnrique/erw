@@ -353,7 +353,7 @@ def main():
     f = answer("q571", "What is waiting to connect to the grid of the central plains (the Southwest Power Pool): batteries, solar, wind or gas?", "", spec, rows, [T],
                "SPP's interconnection queue as the ERW last read it (7 December 2026), active positions only (withdrawn, completed, suspended and the 34 "
                "with no status left out), MW by the ISO's own fuel and technology words: battery, hybrid (solar or wind with storage, mostly), solar, wind, "
-               "thermal (gas in all but one coal and two diesel positions); and by the state the ISO gives (one 160 MW position names none). A position is a request, not a plant.")
+               "thermal (gas in all but one coal and two diesel positions); and by the state the ISO gives (four positions, 160 MW together, name none). A position is a request, not a plant.")
     for k_ in ("other_mw", "other_share_pct", "other_positions"):
         set_("q571", f, k_, 0.0)
     A["q571"]["sentence"] = (f"Of the {f['all_mw'] / 1000:.0f} GW waiting to connect to the Southwest Power Pool's grid, batteries are {f['battery_mw'] / 1000:.0f} GW "

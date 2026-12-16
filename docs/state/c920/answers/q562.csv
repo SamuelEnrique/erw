@@ -1,5 +1,5 @@
 # Chain 920, q562: Which state's mines sent the most coal to American power plants in 2025, and to how many states?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:49:16Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:56:13Z
 # Careful: EIA-923, coal receipts at power plants, each mine to each plant: the rows of rank All (EIA's sum of the ranks beside it; the rank rows are not added), short tons, by the state of the mine, 2025 (the newest year) and 2015. EIA splits Pennsylvania, Kentucky and West Virginia into two codes each; they are joined. Receipts at the plants EIA surveys; coal for other uses and for export is not in the table.
 # eia_coal_receipts_annual: Retrieved: 20261023T033959Z (UTC) by warehouse/connectors/eia_coal_receipts.py; 0 requests of 15
 # eia_coal_receipts_annual: Source: eia:coal/shipments/receipts U.S. Energy Information Administration, coal receipts at power plants (Form EIA-923; API v2, route coal/shipments/receipts), https://www.eia.gov/coal/data/browser/

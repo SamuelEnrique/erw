@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T10:49:16Z",
+ "built": "2026-12-16T10:56:14Z",
  "tables": {
   "caiso_curtailment_intervals": [
    "# Retrieved: 20261204T182855Z (UTC) by warehouse/connectors/caiso_curtailment_intervals.py",
@@ -1412,7 +1412,7 @@
    "tables": [
     "spp_interconnection_queue"
    ],
-   "careful": "SPP's interconnection queue as the ERW last read it (7 December 2026), active positions only (withdrawn, completed, suspended and the 34 with no status left out), MW by the ISO's own fuel and technology words: battery, hybrid (solar or wind with storage, mostly), solar, wind, thermal (gas in all but one coal and two diesel positions); and by the state the ISO gives (one 160 MW position names none). A position is a request, not a plant.",
+   "careful": "SPP's interconnection queue as the ERW last read it (7 December 2026), active positions only (withdrawn, completed, suspended and the 34 with no status left out), MW by the ISO's own fuel and technology words: battery, hybrid (solar or wind with storage, mostly), solar, wind, thermal (gas in all but one coal and two diesel positions); and by the state the ISO gives (four positions, 160 MW together, name none). A position is a request, not a plant.",
    "note": ""
   },
   {
