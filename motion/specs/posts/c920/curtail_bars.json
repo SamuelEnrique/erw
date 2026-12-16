@@ -54,15 +54,15 @@
   },
   {
    "v": 1.5,
-   "label": "1.5 bn kWh"
+   "label": "1.5"
   }
  ],
  "ticker": {
   "prefix": "",
   "decimals": 2,
-  "suffix": " bn kWh",
+  "suffix": "",
   "series": 0,
-  "words": "curtailed:"
+  "words": "billion kWh curtailed:"
  },
  "tickerIn": false,
  "shapes": {
@@ -80,7 +80,8 @@
    "2026_04": 1459998.034,
    "2025_05": 451682.969,
    "2026_05": 1448984.51
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

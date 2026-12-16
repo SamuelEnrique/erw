@@ -2,7 +2,7 @@
  "id": "nino_bars",
  "kind": "bars",
  "title": "The eight warmest Julys to Septembers in the El Nino zone of the Pacific since 1950: 2026 the warmest",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: NOAA (Climate Prediction Center, Oceanic Nino Index) via ERW (noaa_cpc_oni_monthly). The sea's warmth in the El Nino zone of the Pacific (Nino 3.4) against normal, July to September each year, degrees C. +0.5 or more is El Nino.",
  "rows": [
   {
@@ -104,7 +104,8 @@
    "1972": 1.26,
    "2023": 1.25,
    "1963": 1.09
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

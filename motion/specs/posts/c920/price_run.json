@@ -2,7 +2,7 @@
  "id": "price_run",
  "kind": "run",
  "title": "What American homes paid for a kilowatt-hour from January to September, each year from 2001 to 2026",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: EIA (Form EIA-861M) via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Homes, January to September, each month weighted by its sales. Dollars of each year, not adjusted for inflation.",
  "x": [
   "2001",
@@ -200,7 +200,8 @@
    "2024": 2.7722,
    "2025": 4.4247,
    "2026": 6.1091
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

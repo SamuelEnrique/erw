@@ -2,11 +2,11 @@
  "id": "bigload_bars",
  "kind": "bars",
  "title": "Power asked for by big new users on ERCOT's Texas grid, against its highest hour since 2015, and what they draw",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: ERCOT (Large Load Interconnection Status Updates; hourly load) via ERW (ercot_large_load_status, ercot_zone_load_hourly). New requests from the March 2026 report; large loads approved to switch on, and their combined peak drawn at one moment, 19 June 2026; ERCOT's highest hour since 2015, 22 July 2026.",
  "rows": [
   {
-   "label": "Requested, March 2026",
+   "label": "Requested",
    "value": 140.0,
    "display": "140 GW",
    "tone": "cardinal",
@@ -14,7 +14,7 @@
    "name": "New requests, March 2026 report"
   },
   {
-   "label": "Highest hour, July 2026",
+   "label": "Peak hour",
    "value": 91.134,
    "display": "91.1 GW",
    "tone": "mark",
@@ -22,7 +22,7 @@
    "name": "ERCOT's highest hour since 2015"
   },
   {
-   "label": "Approved, June 2026",
+   "label": "Approved",
    "value": 8.927,
    "display": "8.9 GW",
    "tone": "ink",
@@ -76,7 +76,8 @@
    "highest_hour_since_2015": 91133.727696,
    "approved": 8927.0,
    "drawn_at_once": 3675.0
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

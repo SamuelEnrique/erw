@@ -82,8 +82,8 @@
   "and 1.5 million, about $5,100 each"
  ],
  "endAt": {
-  "px": 0.97,
-  "py": 0.95
+  "px": 0.62,
+  "py": 0.2
  },
  "shapes": {
   "ig": {
@@ -109,7 +109,8 @@
   "returns_2023": {
    "home_improvement": 2612610.0,
    "clean_energy": 1518210.0
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

@@ -46,15 +46,15 @@
   },
   {
    "v": 900,
-   "label": "900 thousand acre-feet"
+   "label": "900"
   }
  ],
  "ticker": {
   "prefix": "",
   "decimals": 0,
-  "suffix": " thousand acre-feet",
+  "suffix": "",
   "series": 0,
-  "words": "held:"
+  "words": "thousand acre-feet held:"
  },
  "tickerIn": false,
  "shapes": {
@@ -71,7 +71,8 @@
    "1970": 785250.0,
    "2025": 396160.01,
    "2026": 139818.46
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

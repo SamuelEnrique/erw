@@ -2,7 +2,7 @@
  "id": "oilres_run",
  "kind": "run",
  "title": "How many years America's proved oil reserves would last at each year's rate of pumping, 1977 to 2021",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: EIA (U.S. Crude Oil and Natural Gas Proved Reserves) via ERW (eia_crude_reserves_annual). Proved reserves of crude oil and lease condensate at each year's end over that year's production, the US. 2021 is the newest year the ERW holds.",
  "x": [
   "1977",
@@ -159,7 +159,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.95
+  "py": 0.75
  },
  "shapes": {
   "ig": {
@@ -217,7 +217,8 @@
    "2019": 10.5999,
    "2020": 9.3175,
    "2021": 10.7332
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

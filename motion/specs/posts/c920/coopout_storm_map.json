@@ -2,7 +2,7 @@
  "id": "coopout_storm_map",
  "kind": "tiles",
  "title": "With the storms, a co-op customer was without power longer than an investor-owned utility's in 25 of 37 states in 2025",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: EIA (Form EIA-861, reliability) via ERW (eia861_utility_reliability). SAIDI (IEEE 1366): a customer's hours without power in a year, each utility weighted by its customers. Ordinary days: major event days left out. Here the major event days are counted. Grey: no co-op, or no investor-owned utility, reporting.",
  "ticker": {
   "prefix": "",
@@ -398,7 +398,7 @@
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.1,
-   "titleLines": 4
+   "titleLines": 5
   }
  },
  "facts": {
@@ -441,7 +441,8 @@
    "DE": 0.1249,
    "MD": 0.0831,
    "NC": -0.0607
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

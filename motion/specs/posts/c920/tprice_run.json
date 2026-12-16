@@ -2,7 +2,7 @@
  "id": "tprice_run",
  "kind": "run",
  "title": "The share of American homes on an electricity price that changes with the time of day, each year from 2015 to 2025",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: EIA (Form EIA-861, dynamic pricing; Form EIA-861M) via ERW (eia861_dynamic_pricing, eia_retail_sales_monthly). Homes enrolled at utilities whose programs include time-of-use, real-time, variable or critical peak pricing, over the year's home accounts. Peak-time rebates alone left out.",
  "x": [
   "2015",
@@ -128,7 +128,8 @@
    "2023": 13931255.0,
    "2024": 13751430.0,
    "2025": 16366868.0
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

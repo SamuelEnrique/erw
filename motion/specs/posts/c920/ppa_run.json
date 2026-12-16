@@ -2,7 +2,7 @@
  "id": "ppa_run",
  "kind": "run",
  "title": "What buyers agreed to pay for solar power on long contracts, by the year the contract was signed, 2012 to 2024",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: Berkeley Lab (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_ppa_prices). Levelized price of the solar power purchase agreements in Berkeley Lab's sample, weighted by contract MW, by the year each was signed, in 2024 dollars.",
  "x": [
   "2012",
@@ -99,7 +99,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.95
+  "py": 0.84
  },
  "shapes": {
   "ig": {
@@ -146,7 +146,8 @@
     "usd": 37.1445,
     "contracts": 5
    }
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

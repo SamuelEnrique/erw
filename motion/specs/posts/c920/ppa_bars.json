@@ -50,15 +50,15 @@
   },
   {
    "v": 100,
-   "label": "$100 a MWh"
+   "label": "$100"
   }
  ],
  "ticker": {
   "prefix": "$",
   "decimals": 0,
-  "suffix": " a MWh",
+  "suffix": "",
   "series": 0,
-  "words": "in 2024 dollars:"
+  "words": "a MWh, in 2024 dollars:"
  },
  "tickerIn": false,
  "shapes": {
@@ -82,7 +82,8 @@
    "2015": 60,
    "2021": 29,
    "2024": 24
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

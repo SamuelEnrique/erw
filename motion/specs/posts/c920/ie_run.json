@@ -75,7 +75,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.95
+  "py": 0.75
  },
  "shapes": {
   "ig": {
@@ -100,7 +100,8 @@
    "2022": 64.2227,
    "2023": 78.1859,
    "2024": 83.2517
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

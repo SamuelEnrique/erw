@@ -2,11 +2,11 @@
  "id": "quake_bars",
  "kind": "bars",
  "title": "Earthquakes of magnitude 2.5 or more in 2015 and in 2025: Oklahoma's almost gone, Texas's and New Mexico's up",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: USGS (ComCat) via ERW (usgs_comcat_earthquakes_south_central). Earthquakes of magnitude 2.5 or more, by the state the catalog's place names. The catalog does not say why.",
  "rows": [
   {
-   "label": "Oklahoma 2015",
+   "label": "Okla. 2015",
    "value": 2764,
    "display": "2,764",
    "tone": "ink",
@@ -14,7 +14,7 @@
    "name": "Oklahoma 2015"
   },
   {
-   "label": "Oklahoma 2025",
+   "label": "Okla. 2025",
    "value": 28,
    "display": "28",
    "tone": "cardinal",
@@ -38,7 +38,7 @@
    "name": "Texas 2025"
   },
   {
-   "label": "New Mexico 2015",
+   "label": "N. Mex. 2015",
    "value": 12,
    "display": "12",
    "tone": "ink",
@@ -46,7 +46,7 @@
    "name": "New Mexico 2015"
   },
   {
-   "label": "New Mexico 2025",
+   "label": "N. Mex. 2025",
    "value": 301,
    "display": "301",
    "tone": "cardinal",
@@ -86,7 +86,8 @@
    "Texas 2025": 255,
    "New Mexico 2015": 12,
    "New Mexico 2025": 301
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

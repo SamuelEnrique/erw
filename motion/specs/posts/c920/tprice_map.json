@@ -2,7 +2,7 @@
  "id": "tprice_map",
  "kind": "tiles",
  "title": "The share of each state's homes on an electricity price that changes with the time of day, 2025: Colorado the most",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: EIA (Form EIA-861, dynamic pricing; Form EIA-861M) via ERW (eia861_dynamic_pricing, eia_retail_sales_monthly). Homes enrolled at utilities whose programs include time-of-use, real-time, variable or critical peak pricing, over the year's home accounts. Peak-time rebates alone left out. Grey: not held.",
  "ticker": {
   "prefix": "",
@@ -495,7 +495,8 @@
    "RI": 0.0073,
    "DE": 0.0012,
    "DC": 0.0
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

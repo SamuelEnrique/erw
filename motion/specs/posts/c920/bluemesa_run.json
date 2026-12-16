@@ -179,9 +179,9 @@
  "ticker": {
   "prefix": "",
   "decimals": 0,
-  "suffix": " thousand acre-feet",
+  "suffix": "",
   "series": 0,
-  "words": "held on 22 October"
+  "words": "thousand acre-feet held\non 22 October"
  },
  "endWords": [
   "The least of the 58 years held,",
@@ -189,7 +189,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.95
+  "py": 0.02
  },
  "shapes": {
   "ig": {
@@ -260,7 +260,8 @@
    "2024": 527565.56,
    "2025": 396160.01,
    "2026": 139818.46
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }

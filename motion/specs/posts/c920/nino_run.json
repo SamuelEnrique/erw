@@ -2,7 +2,7 @@
  "id": "nino_run",
  "kind": "run",
  "title": "How far above or below normal the El Nino zone of the Pacific ran each July to September, 1950 to 2026",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: NOAA (Climate Prediction Center, Oceanic Nino Index) via ERW (noaa_cpc_oni_monthly). The sea's warmth in the El Nino zone of the Pacific (Nino 3.4) against normal, July to September each year, degrees C. +0.5 or more is El Nino.",
  "x": [
   "1950",
@@ -222,8 +222,8 @@
   "next 1997, +1.79"
  ],
  "endAt": {
-  "px": 0.97,
-  "py": 0.95
+  "px": 0.8,
+  "py": 0.0
  },
  "shapes": {
   "ig": {
@@ -313,7 +313,8 @@
    "2024": -0.04,
    "2025": -0.26,
    "2026": 2.16
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
  "frames": 300
 }
