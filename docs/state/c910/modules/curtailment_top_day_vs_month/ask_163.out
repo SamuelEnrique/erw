@@ -1,0 +1,30 @@
+====================================================================================================
+qd02 | Which day of 2025 saw CAISO's largest curtailment of renewables, and how did it compare with that month's daily average?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: On which day of 2025 did CAISO curtail the most wind and solar, and on how many days did it curtail any wind or solar? (the year named)
+sentence: CAISO curtailed the most wind and solar in a day of 2025 on 18 May 2025: 77,897 MWh. It curtailed some wind or solar on 364 of the 365 days. That was 5.3 times May 2025's daily average of 14,570 MWh; over all of 2025 the daily average was 10,317 MWh
+why: CAISO's own daily curtailment figures, as the ERW holds them (caiso_curtailment_daily): each day is CAISO's operating day (Pacific), and its wind and solar curtailed is the sum of the day's figures for each fuel. A day is counted when it is above zero. The period is 2025 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables. A month's daily average is its curtailed MWh over its days, every day counted, those with none too (May 2025: 451,683 MWh over 31 days).
+numbers: {"days": 364, "days_period": 365, "mwh_on_days": 3765627.878, "mwh_period": 3765627.878, "top_day": "2025-05-18", "top_day_mwh": 77896.872, "days_share_pct": 99.726027, "top_month": "2025-05", "top_month_days": 31, "top_month_mwh": 451682.969, "top_month_daily_mean_mwh": 14570.418355, "period_daily_mean_mwh": 10316.788707, "top_day_vs_month_mean": 5.346234}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_curtailment_daily", "publisher": "CAISO", "license": "public", "read": "2026-09-27"}
+seconds: 1.1
+====================================================================================================
+spp | What was SPP's largest single day of wind curtailment in 2024, against its month's average day?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: On which day of 2024 did the Southwest Power Pool curtail the most wind, and on how many days did it curtail any wind? (the year named)
+sentence: The Southwest Power Pool curtailed the most wind in a day of 2024 on 6 April 2024: 225,195 MWh. It curtailed some wind on 365 of the 366 days. That was 2.6 times April 2024's daily average of 85,331 MWh; over all of 2024 the daily average was 42,536 MWh
+why: The Southwest Power Pool's own daily curtailment figures, as the ERW holds them (spp_curtailment_daily): each day is the Central day, and its wind curtailed is the sum of the day's figures for that fuel. A day is counted when it is above zero. The period is 2024 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables. A month's daily average is its curtailed MWh over its days, every day counted, those with none too (April 2024: 2,559,933 MWh over 30 days).
+numbers: {"days": 365, "days_period": 366, "mwh_on_days": 15568332.363, "mwh_period": 15568332.363, "top_day": "2024-04-06", "top_day_mwh": 225194.923, "days_share_pct": 99.726776, "top_month": "2024-04", "top_month_days": 30, "top_month_mwh": 2559933.32, "top_month_daily_mean_mwh": 85331.110667, "period_daily_mean_mwh": 42536.427221, "top_day_vs_month_mean": 2.639072}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "spp_curtailment_daily", "publisher": "SPP", "license": "public", "read": "2026-09-27"}
+seconds: 0.8
+====================================================================================================
+base | What was CAISO's largest single day of wind curtailment in 2024?
+log: research: curtailment_days picked (its words: curtail, caiso, how many days) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: curtailment_days | answers: On which day of 2024 did CAISO curtail the most wind, and on how many days did it curtail any wind? (the year named)
+sentence: CAISO curtailed the most wind in a day of 2024 on 19 May 2024: 9,007 MWh. It curtailed some wind on 299 of the 366 days
+why: CAISO's own daily curtailment figures, as the ERW holds them (caiso_curtailment_daily): each day is CAISO's operating day (Pacific), and its wind curtailed is the sum of the day's figures for that fuel. A day is counted when it is above zero. The period is 2024 (the year named), and every one of its days is held: no day is filled or scaled. Curtailment here is every reason together (local and system); ERCOT's is not in these tables.
+numbers: {"days": 299, "days_period": 366, "mwh_on_days": 230776.644, "mwh_period": 230776.644, "top_day": "2024-05-19", "top_day_mwh": 9006.585, "days_share_pct": 81.693989}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_curtailment_daily", "publisher": "CAISO", "license": "public", "read": "2026-09-27"}
+seconds: 0.7

@@ -1,0 +1,5 @@
+====================================================================================================
+al | In July 2025, in how many hours was the day-ahead price at ERCOT's Houston hub at least $25 above the West hub's?
+log: research: not answered (measure: ['What was the mean day-ahead and real-time price at an ERCOT trading hub (North, Houston, South, West or the hub average) over a month or a year, and the gap between them?', 'a condition the answer does not apply (at least 25)'])
+REFUSED: The warehouse cannot answer this as it is asked: it asks for a condition the answer does not apply (at least 25), which the nearest answer it holds does not give ("What was the mean day-ahead and real-time price at an ERCOT trading hub (North, Houston, South, West or the hub average) over a month or a year, and the gap between them?").
+seconds: 0.1

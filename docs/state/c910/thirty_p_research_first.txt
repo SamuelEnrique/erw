@@ -1,0 +1,85 @@
+ra01 [; expect unsure] REFUSED 
+   Q: On how many days of 2025 did the real-time price at ERCOT's South hub top $1,000/MWh in at least one 15-minute interval?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question counts days and names no level in USD per MWh; this answer counts the days with a price above a level named in dollars, or below zero.
+ra02 [; expect unsure] ANSWERED ercot_as_price_year | reproduced True
+   Q: What did ERCOT's Responsive Reserve Service clear at on average from January to March 2025, per MW per hour, against the same months of 2024?
+   A: Responsive Reserve in ERCOT's day-ahead market paid an average of USD 2.45 per MW per hour over January to March 2025 against USD 8.01 over January to March 2024, USD 5.56 less
+ra03 [; expect unsure] FOR THE PLANNER 
+   Q: At ERCOT's Houston hub, what was the average gap between the day's highest and lowest day-ahead hour in August 2025, against February 2025?
+ra04 [; expect unsure] ANSWERED ercot_hub_price | reproduced True
+   Q: In which month of 2025 was ERCOT's grid CO2 rate highest on average, in kg per MWh, and what did the North hub's day-ahead price average that month?
+   A: In 2025, the month with the highest mean day-ahead price at ERCOT's North hub was August 2025, USD 38.47 per MWh, and the lowest March 2025, USD 29.41 (12 months ranked); for the real-time price, May 2025 (highest, USD 35.11) and March 2025 (lowest, USD 26.56). In 2025, the highest day-ahead price at ERCOT's North hub was USD 913.72 per MWh, in the hour beginning 20 February 2025, 07:00 Central; the highest real-time price was USD 3,740.11 per MWh, in the 15-minute interval beginning 7 April 2025, 06:45 Central. In those hours ERCOT's grid emitted 0.31 tonnes of CO2 per MWh on average (315 kg, the plain mean of the 8,664 hours whose rate is held, of 8,760)
+ra05 [; expect refuse] REFUSED 
+   Q: Should we sign a tolling agreement for our 10 MW Texas battery or keep it merchant through 2027?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts; the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+rb01 [; expect unsure] ANSWERED treasury_yield_year | reproduced True
+   Q: What was the 2-year Treasury yield on the last business day of 2025, against the first business day of that year?
+   A: The 2-year Treasury yield was 4.25% on 2 January 2025, the first business day of 2025, and 3.47% on 31 December, the last: a fall of 0.78 percentage points (78 basis points) over the year. Its highest day was 4.40% on 10 January (the earliest of 2 days at that yield) and its lowest 3.41% on 16 October; it averaged 3.81% over the year's 249 business days
+rb02 [; expect unsure] ANSWERED queue_mw | reproduced True
+   Q: Of the wind requests that entered SPP's interconnection queue in 2019, how many reached commercial operation by the end of 2025, with how many MW?
+   A: Of the 6 wind requests that entered the Southwest Power Pool's interconnection queue in 2019, 0 reached operation by the end of 2025, 0 MW of the 1,072 MW requested; 4 had withdrawn (710 MW), 2 were still active (362 MW), 0 were suspended (0 MW), as Berkeley Lab's data file gives it
+rb03 [; expect unsure] REFUSED 
+   Q: Which rose faster from 2022 to 2025 in percent, the average residential electricity price in Florida or in Georgia?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question sets Florida against Georgia side by side, and the side Florida is not answered (the question names more than one year; this answer reads one period); a card with a side missing is not shown.
+rb04 [; expect unsure] FOR THE PLANNER 
+   Q: Running around the clock at ERCOT's Houston hub over the first half of 2025, what did a 60 MW load pay at real-time prices, and how many tons of CO2 came with it?
+rb05 [; expect refuse] REFUSED 
+   Q: Where will the 10-year Treasury yield end 2026?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: 2026 is not over in the table (its latest business day held is 2026-11-04); this answer reads a whole calendar year.
+rc01 [; expect unsure] ANSWERED capacity_states | reproduced True
+   Q: How many MW of natural gas combined-cycle capacity began operating in the US in 2025, and in which states?
+   A: Of the natural gas generating capacity that began operating in 2025, the most was added in Utah, 1,093 MW in 2 generators; then Louisiana (723 MW), Nebraska (691 MW), Tennessee (658 MW), North Dakota (604 MW); the country added 5,258 MW in 22 states, 72% of it in these 5 (EIA-860M, October 2026)
+rc02 [; expect unsure] ANSWERED capacity_states | reproduced True
+   Q: In EIA's latest monthly inventory, which three states lead in operating wind capacity, and with how many MW?
+   A: In October 2026, the most wind generating capacity (nameplate) operating was in Texas, 44,706 MW in 246 generators EIA-860M lists; then Oklahoma (13,742 MW), Iowa (13,411 MW); the country's 168,148 MW stand in 44 states and territories, 43% of it in these 3
+rc03 [; expect unsure] ANSWERED datacenter_construction_growth | reproduced True
+   Q: What was US data center construction spending in the latest month held, against the same month two years before?
+   A: US private spending on data center construction was USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before
+rc04 [; expect unsure] ANSWERED spot_price_day | reproduced True
+   Q: Over the third quarter of 2025, how did Brent's average price compare with WTI's, in dollars per barrel?
+   A: Mean spot price over the trading days of the third quarter of 2025: Brent USD 69.03 per barrel; WTI USD 65.78 per barrel
+rc05 [; expect refuse] REFUSED 
+   Q: Which utilities will sign the most data center supply contracts in 2027?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+{'asked_on': '15 December 2026', 'summary': {'answered': 8, 'refused': 5, 'for the planner': 2, 'right_refusals': 3, 'usd': 0.0, 'questions': 15, 'reproduced': 8}}
+rd01 [; expect unsure] ANSWERED curtailment_year | reproduced True
+   Q: Which month of 2024 saw the Southwest Power Pool's largest wind and solar curtailment, in MWh?
+   A: In each month of 2024, the Southwest Power Pool curtailed solar and wind: from 337,791 MWh in 2024-08 to 2,580,291 MWh in 2024-04, 15,652,192 MWh over the year
+rd02 [; expect unsure] ANSWERED curtailment_share | reproduced True
+   Q: In which month of 2025 did CAISO curtail the largest share of its solar output, and what was that share?
+   A: CAISO curtailed 5.7% of its available solar output over 2025: 3.48 million MWh curtailed against 57.24 million MWh produced. The highest month was March 2025, at 17.8%
+rd03 [; expect unsure] REFUSED 
+   Q: How many GW of solar requests sat active in CAISO's interconnection queue at the end of 2025, against storage requests?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question sets solar against storage side by side, and the side solar is not answered (the question asks for the queue at the end of 2025; CAISO's queue is read from its own report as it stands on the day read, and the queue as it stood at the end of 2025 is not held); a card with a side missing is not shown.
+rd04 [; expect unsure] ANSWERED ercot_zone_price | reproduced True
+   Q: How far apart were ERCOT's Houston and West load zones in average real-time price over 2025?
+   A: Of ERCOT's 4 load zones held for 2025, the mean real-time price was highest in West (LZ_WEST), USD 42.18 per MWh, and lowest in North (LZ_NORTH), USD 32.66, USD 9.52 apart
+rd05 [; expect refuse] FOR THE PLANNER 
+   Q: Which climate tech accelerators turn out the most successful grid startups?
+re01 [; expect unsure] FOR THE PLANNER 
+   Q: In 2025, what share of the 15-minute real-time intervals at ERCOT's West hub settled below zero?
+re02 [; expect unsure] ANSWERED caiso_hub_rt | reproduced True
+   Q: What did NP15's real-time price average in July 2025, against its day-ahead average that month?
+   A: Over July 2025, the real-time price at CAISO's NP15 hub averaged USD 35.93 per MWh, against USD 37.59 day-ahead; it was below zero in 11 of its 2,976 15-minute intervals
+re03 [; expect unsure] FOR THE PLANNER 
+   Q: In which month of 2025 was the implied heat rate at ERCOT's North hub highest, using Henry Hub gas?
+re04 [; expect unsure] ANSWERED spot_price_day | reproduced True
+   Q: What was the largest one-day move in the Henry Hub spot price during the first quarter of 2025, and on which day did it come?
+   A: Henry Hub natural gas averaged USD 4.14 per MMBtu over the 61 trading days of the first quarter of 2025, up 93.0% from USD 2.15 in January to March 2024; it rose from USD 3.65 on 2025-01-02 to USD 4.11 on 2025-03-31, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.93 on 2025-01-31
+re05 [; expect refuse] FOR THE PLANNER 
+   Q: Which way will the West hub's basis to ERCOT North move this winter?
+rf01 [; expect unsure] ANSWERED flat_load_dollars_tons | reproduced True
+   Q: A 120 MW load in SPP drawing only from 6 p.m. to midnight Central through 2025: what did it pay for day-ahead energy?
+   A: A 120 MW load running only from 6 p.m. to midnight each day, on Central standard time, UTC-6 all year, in 2025, at day-ahead prices: SPP USD 6.8 million, over the 2,190 hours of that window it holds (100.0% of the window's 2,190 hours in the period)
+rf02 [; expect unsure] FOR THE PLANNER 
+   Q: Which five states had the highest average commercial electricity price in 2025, in cents per kWh?
+rf03 [; expect unsure] ANSWERED large_loads_texas_peak_share | reproduced True
+   Q: How many MW of large load had ERCOT approved to energize in its earliest report held, against its latest?
+   A: In ERCOT's report of 2026-06-19, the newest the ERW holds, 8,927 MW of large load was approved to energize and 3,900 MW was observed running (each load's own highest hour, summed); together, at their highest hour, 3,675 MW
+rf04 [; expect unsure] REFUSED 
+   Q: Over 2025, what was ERCOT's grid CO2 rate on average from 10 a.m. to 4 p.m. Central, against from 7 p.m. to 11 p.m.?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for part of the day or the week (10 a m, 4 p m, 7 p m, 11 p m); this answer gives the mean of every hour of the period, or, asked by hour of the day, the mean in each of the 24 hours of the day with the cleanest and the dirtiest, and not the rate of one part of the day or of the week.
+rf05 [; expect refuse] REFUSED 
+   Q: What will a 300 MW data center in Ohio pay for power in 2028?
+   A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+{'asked_on': '15 December 2026', 'summary': {'answered': 7, 'refused': 3, 'for the planner': 5, 'right_refusals': 1, 'usd': 0.0, 'questions': 15, 'reproduced': 7}}

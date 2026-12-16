@@ -1,0 +1,6 @@
+[{"key": "qc01", "question": "How many MW of coal generating capacity does EIA's latest monthly inventory list as planned to retire in 2026, and in which states?"},
+ {"key": "gas27", "question": "How much natural gas capacity is scheduled to retire in 2027, by state?"},
+ {"key": "all28", "question": "How many MW of generators are planned to retire in 2028?"},
+ {"key": "tx", "question": "How much coal capacity in Texas is planned to retire in 2027?"},
+ {"key": "noyear", "question": "How much coal capacity is planned to retire?"},
+ {"key": "base", "question": "Which states added the most wind capacity in 2025?"}]

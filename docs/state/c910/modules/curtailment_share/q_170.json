@@ -1,0 +1,7 @@
+[{"key": "qd01", "question": "What share of CAISO's solar output was curtailed from March to May 2025?"},
+ {"key": "both", "question": "What percent of CAISO's wind and solar was curtailed in 2025?"},
+ {"key": "spp", "question": "What share of SPP's wind and solar output was curtailed in the first half of 2024?"},
+ {"key": "spp_wind", "question": "What share of SPP's wind output was curtailed in 2024?"},
+ {"key": "ercot", "question": "What share of ERCOT's solar output was curtailed in 2025?"},
+ {"key": "caiso26", "question": "What share of CAISO's solar output was curtailed in March 2026?"},
+ {"key": "base", "question": "How much wind and solar did CAISO curtail in 2025, in MWh, against the year before?"}]

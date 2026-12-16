@@ -146,6 +146,14 @@ class EveryAnswerThatReadsTheRate(unittest.TestCase):
             hub = f.read()
         self.assertGreater(hub.count('_rate_rows_143("ERCOT"'), 0)
         self.assertEqual(hub.count("_rate_rows_143("), hub.count('_rate_rows_143("ERCOT"'))      # every read of the rate is ERCOT's
+        # session 23162: the ERCOT hour-of-day answer takes the rate only through the ERCOT hub answer's compute (it names CI_TABLE for its
+        # table line and intensity_demand in its reasoning), and reads no rate of its own
+        ercot_only |= {"q_ercot_hub_hour.py"}
+        with open(os.path.join(RESEARCH, "q_ercot_hub_hour.py"), encoding="utf-8") as f:
+            hour = f.read()
+        self.assertNotIn("_rate_rows", hour)
+        self.assertNotIn("_rates(", hour)
+        self.assertIn("hp.compute(", hour)
         self.assertEqual(reads - calls - ercot_only, set(), "an answer reads the average CO2 rate and does not say the caution on CAISO's")
 
 

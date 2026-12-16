@@ -1,0 +1,5 @@
+[{"key": "qf03", "question": "In how many hours of 2025 did ERCOT's grid emit less than 0.2 tons of CO2 per MWh?"},
+ {"key": "tonnes", "question": "In how many hours of 2025 was CAISO's grid rate below 0.1 tonnes of CO2 per MWh?"},
+ {"key": "lbs", "question": "In how many hours of 2025 was ERCOT's grid above 1,000 lbs of CO2 per MWh?"},
+ {"key": "base", "question": "In how many hours of 2025 did ERCOT's grid emit less than 200 kg of CO2 per MWh?"},
+ {"key": "kwh", "question": "In how many hours of 2025 did ERCOT's grid emit less than 0.2 tons of CO2 per kWh?"}]

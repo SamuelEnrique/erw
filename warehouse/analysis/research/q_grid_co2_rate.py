@@ -801,3 +801,44 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23166, the fifteenth thirty's qf03, "In how many hours of 2025 did ERCOT's grid emit less than 0.2 tons of CO2 per MWh?",
+# refused for its unit). A rate named in tons, tonnes or metric tons per MWh is read in kilograms: a ton as a metric ton (1,000 kg), the unit
+# of every CO2 tonnage the ERW gives, the card saying so and that a US short ton is 907.18474 kg; a rate in pounds per MWh at 0.45359237 kg a
+# pound, exact. Per kWh, a ton or a pound is still refused by name. The count is then made as before, against the rate in kilograms
+TON_166 = ("metric ton", "metric tons", "tonne", "tonnes", "ton", "tons", "t")
+LB_166 = ("lb", "lbs", "pound", "pounds")
+_cut_166 = _cut
+_card_166 = card
+
+
+def _cut(question):      # noqa: F811
+    q = (question or "").lower()
+    found = CUT.findall(q)
+    if len(found) != 1 or found[0][2] not in TON_166 + LB_166 or PER_KWH.search(q):
+        return _cut_166(question)
+    word, num, unit = found[0]
+    value = float(num.replace(",", ""))
+    places = len(num.split(".")[1]) if "." in num else 0
+    if unit in LB_166:
+        kg = value * 0.45359237
+        said = f"{fmt(value, places)} pounds of CO2 per MWh ({fmt(kg, 1)} kg)"
+        note = (f"The rate asked, {fmt(value, places)} pounds of CO2 per MWh, is {fmt(kg, 3)} kg at 0.45359237 kg a pound; EIA-930's rate is held in "
+                "kilograms. ")
+    else:
+        kg = value * 1000
+        metric = unit in ("metric ton", "metric tons", "tonne", "tonnes")
+        said = f"{fmt(value, places)} {'tonnes' if metric else 'tons'} of CO2 per MWh ({fmt(kg, 0 if kg == round(kg) else 1)} kg)"
+        note = (f"The rate asked is read in kilograms, {fmt(kg, 1)} kg per MWh: " + ("a tonne is 1,000 kg. " if metric else
+                f"a ton is read as a metric ton (1,000 kg), the unit of every CO2 tonnage the ERW gives; in US short tons (907.18474 kg) the rate "
+                f"would be {fmt(value * 907.18474, 1)} kg, and the count is not given for it. "))
+    op = CUT_OP[word]
+    return {"op": op, "value": round(kg, 9), "words": f"{CUT_SAID[op]} {said}", "grams_kwh": False, "note": note}
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_166(rows, meta, n)
+    if (meta.get("cut") or {}).get("note"):
+        out["why"] = out["why"] + (" " if not out["why"].endswith(" ") else "") + meta["cut"]["note"].strip()
+    return out

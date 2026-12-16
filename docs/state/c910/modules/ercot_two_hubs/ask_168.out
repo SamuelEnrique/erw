@@ -1,0 +1,45 @@
+====================================================================================================
+qe01 | In 2025, in how many hours did the day-ahead price at ERCOT's Houston hub exceed the West hub's by more than $20/MWh?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: the Python file printed 8 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: In how many day-ahead hours of 2025 was the day-ahead price at ERCOT's Houston hub more than USD 20.00 per MWh above ERCOT's West hub's (Central prevailing time)?
+sentence: In 2025, ERCOT's day-ahead price at the Houston hub was more than $20 per MWh above the West hub's in 583 of the 8,760 hours both hubs hold (6.7%; the period has 8,760). The Houston hub was above the West hub at all in 3,652 hours and below it in 5,095; on average it was $0.73 above ($34.47 against $33.74), and the widest gap was $118.33, in the hour beginning 2025-05-14 17:00 Central
+why: ERCOT's settlement point prices at its trading hubs (ercot_all_hub_prices_history, spp_dam, each hour): for each hour of 2025 in Central prevailing time that both hubs hold, the Houston hub's price less the West hub's. An hour is counted when that gap is more than the margin asked (a gap equal to it does not). Each hub holds at least 99 percent of the period's hours; none is filled. The gap is between two hubs' prices, not a cost of moving power between them.
+numbers: {"paired": 8760, "slots_period": 8760, "above_margin": 583, "above_zero": 3652, "below_zero": 5095, "gap_mean_usd": 0.730997, "hub_a_mean_usd": 34.466994, "hub_b_mean_usd": 33.735998, "gap_max_usd": 118.33, "gap_max_time": "2025-05-14 17:00"}
+python all matched: True | 8 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 9.1
+====================================================================================================
+rt | In July 2025, in how many real-time intervals was the price at ERCOT's North hub more than $10 above the South hub's?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: the Python file printed 8 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: In how many real-time intervals of July 2025 was the real-time price at ERCOT's North hub more than USD 10.00 per MWh above ERCOT's South hub's (Central prevailing time)?
+sentence: In July 2025, ERCOT's real-time price at the North hub was more than $10 per MWh above the South hub's in 233 of the 2,976 intervals both hubs hold (7.8%; the period has 2,976). The North hub was above the South hub at all in 1,758 intervals and below it in 994; on average it was $1.57 above ($33.48 against $31.91), and the widest gap was $64.42, in the interval beginning 2025-07-12 19:45 Central
+why: ERCOT's settlement point prices at its trading hubs (ercot_all_hub_prices_history, spp_rtm, each 15-minute interval): for each interval of July 2025 in Central prevailing time that both hubs hold, the North hub's price less the South hub's. An interval is counted when that gap is more than the margin asked (a gap equal to it does not). Each hub holds at least 99 percent of the period's intervals; none is filled. The gap is between two hubs' prices, not a cost of moving power between them.
+numbers: {"paired": 2976, "slots_period": 2976, "above_margin": 233, "above_zero": 1758, "below_zero": 994, "gap_mean_usd": 1.569765, "hub_a_mean_usd": 33.482382, "hub_b_mean_usd": 31.912618, "gap_max_usd": 64.42, "gap_max_time": "2025-07-12 19:45"}
+python all matched: True | 8 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 9.3
+====================================================================================================
+below | In 2025, in how many hours was the day-ahead price at ERCOT's West hub more than $20 below the Houston hub's?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: the Python file printed 8 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: In how many day-ahead hours of 2025 was the day-ahead price at ERCOT's Houston hub more than USD 20.00 per MWh above ERCOT's West hub's (Central prevailing time)?
+sentence: In 2025, ERCOT's day-ahead price at the Houston hub was more than $20 per MWh above the West hub's in 583 of the 8,760 hours both hubs hold (6.7%; the period has 8,760). The Houston hub was above the West hub at all in 3,652 hours and below it in 5,095; on average it was $0.73 above ($34.47 against $33.74), and the widest gap was $118.33, in the hour beginning 2025-05-14 17:00 Central
+why: ERCOT's settlement point prices at its trading hubs (ercot_all_hub_prices_history, spp_dam, each hour): for each hour of 2025 in Central prevailing time that both hubs hold, the Houston hub's price less the West hub's. An hour is counted when that gap is more than the margin asked (a gap equal to it does not). Each hub holds at least 99 percent of the period's hours; none is filled. The gap is between two hubs' prices, not a cost of moving power between them.
+numbers: {"paired": 8760, "slots_period": 8760, "above_margin": 583, "above_zero": 3652, "below_zero": 5095, "gap_mean_usd": 0.730997, "hub_a_mean_usd": 34.466994, "hub_b_mean_usd": 33.735998, "gap_max_usd": 118.33, "gap_max_time": "2025-05-14 17:00"}
+python all matched: True | 8 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 7.9
+====================================================================================================
+base | What was the mean day-ahead and real-time price at ERCOT's Houston hub over 2025?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: the Python file printed 15 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: What were the mean day-ahead and real-time prices at ERCOT's Houston hub over 2025, and the gap between them? (the year named)
+sentence: Over 2025, the day-ahead price at ERCOT's Houston hub averaged USD 34.47 per MWh and the real-time price USD 33.05, so day-ahead ran USD 1.42 above real-time
+why: ERCOT's settlement point prices at the hub (HB_HOUSTON), as the warehouse holds them: the plain mean of the 8,760 day-ahead hours and of the 35,040 real-time 15-minute intervals of 2025 in Central prevailing time (the year named); not weighted by load. The highest real-time interval was USD 3,777.15, beginning 7 April 2025, 06:45 Central; 591 intervals were below zero.
+numbers: {"dam_hours": 8760, "rtm_intervals": 35040, "dam_mean_usd": 34.466994292237445, "rtm_mean_usd": 33.050370148401825, "gap_usd": 1.4166241438356195, "rtm_max_usd": 3777.15, "rtm_max_interval_utc": "2025-04-07T11:45:00Z", "dam_max_usd": 772.08, "dam_max_hour_utc": "2025-02-20T12:00:00Z", "rtm_min_usd": -188.54, "rtm_min_interval_utc": "2025-09-17T04:30:00Z", "dam_min_usd": -0.1, "dam_min_hour_utc": "2025-01-05T08:00:00Z", "rtm_min_count": 1, "dam_min_count": 1, "rtm_negative_intervals": 591, "rtm_hours_any_negative": 188, "rtm_hours_mean_negative": 142, "dam_hours_negative": 2}
+python all matched: True | 15 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 9.5
+====================================================================================================
+sides | How much cheaper was day-ahead power at the West hub than at the Houston hub in 2025?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: side by side, West against Houston: ercot_hub_price is asked once a side || research: side by side not answered (the question sets West against Houston side by side, and the side West is not answered (no written answer takes it); a card with a side missing is not shown)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question sets West against Houston side by side, and the side West is not answered (no written answer takes it); a card with a side missing is not shown.
+seconds: 0.0

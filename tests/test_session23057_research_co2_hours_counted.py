@@ -92,7 +92,8 @@ class TheRefusals(Base):
     def test_what_the_count_does_not_read_is_refused_by_name(self):
         for question, words in (
                 ("In how many hours of 2019 was ERCOT's grid clean, in kg of CO2 per MWh?", "names no rate in kilograms of CO2 per MWh"),
-                ("In how many hours of 2019 was ERCOT's grid cleaner than 0.2 tons of CO2 per MWh?", "a rate in tons"),
+                # session 23166: tons per MWh are read in kilograms (test 23166); tons per kWh stay refused
+                ("In how many hours of 2019 was ERCOT's grid cleaner than 0.2 tons of CO2 per kWh?", "a rate in tons per kWh"),
                 ("In how many hours of 2019 was ERCOT's grid cleaner than 0.2 kg of CO2 per kWh?", "a rate in kg per kWh"),
                 ("In how many hours of 2019 was ERCOT's grid below 200 kg and above 150 kg of CO2 per MWh?", "more than one rate"),
                 ("In how many hours of 2019 was ERCOT's marginal CO2 rate below 500 kg per MWh?", "at the marginal rate"),

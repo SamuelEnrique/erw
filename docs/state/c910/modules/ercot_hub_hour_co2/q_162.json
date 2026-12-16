@@ -1,0 +1,3 @@
+[{"key": "qa04", "question": "Across 2025, at which hour of the day was the West hub's day-ahead price lowest on average, and what was ERCOT's grid CO2 rate in tons per MWh in that hour?"},
+ {"key": "high", "question": "On an average summer 2025 day, which hour carried the highest day-ahead price at ERCOT's North hub, and how much CO2 per MWh did the grid emit then?"},
+ {"key": "base", "question": "On an average summer 2025 day, which hour carried the highest day-ahead price at ERCOT's North hub?"}]

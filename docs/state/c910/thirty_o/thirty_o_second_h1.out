@@ -1,0 +1,16 @@
+qa01 answered ercot_hub_price
+qa02 answered ercot_as_price_year
+qa03 refused 
+qa04 answered ercot_hub_hour
+qa05 refused 
+qb01 answered treasury_yield_year
+qb02 answered queue_mw
+qb03 answered retail_power
+qb04 answered flat_load_dollars_tons
+qb05 refused 
+qc01 answered planned_retirements
+qc02 answered battery_states
+qc03 answered gas_storage_week
+qc04 answered retail_power
+qc05 refused 
+{"answered": 11, "refused": 4, "for the planner": 0, "right_refusals": 3, "usd": 0.0, "questions": 15, "reproduced": 11}

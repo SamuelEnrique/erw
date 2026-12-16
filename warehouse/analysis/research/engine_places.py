@@ -193,3 +193,37 @@ NOT_HELD_RE = NOT_HELD_RE + [
      "Held for Texas: ERCOT's large-load reports, the MW of large load approved to energize and observed running across ERCOT "
      "(ercot_large_load_status), not by county"),
 ]
+
+
+# chain 910 (session 23173, the fifteenth thirty's qc05, a growth investor's "Which battery storage developers are the best acquisition targets
+# right now?", and qd05, an early-stage investor's "Which seed-stage grid startups have the strongest founding teams?", each refused naming
+# nothing). Which company is the best to buy or back, or whose people are the strongest, is a judgment and advice, which the ERW does not
+# give and no table holds (checked against the coverage file on 15 December 2026: no table of private companies, their founders or teams;
+# companies' filed statement lines are held, equity_fundamentals_quarterly, and the deals tracker is held by license)
+JUDGED_173 = ("the ERW gives figures, not advice or a judgment of companies or their people: which company is the best to buy or back, or whose "
+              "team is the strongest, is neither a figure nor held. Held: the statement lines listed companies filed with the SEC (revenue, net "
+              "income, capital spending, debt; equity_fundamentals_quarterly); no table of private companies, their founders or their teams. "
+              + _TRACKERS[0].upper() + _TRACKERS[1:])
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"\b(?:acquisition|takeover|buyout|m ?a|merger) (?:targets?|candidates?)\b|\b(?:best|top|most attractive|ideal) targets?\b|"
+                r"\b(?:best|top|most attractive|most promising|smartest) (?:[a-z-]+ ){0,4}?(?:companies|firms|developers|startups|start-ups|teams|bets|founders) "
+                r"(?:to|for) (?:buy|acquire|back|invest in|fund|own|bet on)\b|"
+                r"\b(?:strongest|best|most experienced|weakest|top) (?:founding |management |leadership |executive )?(?:teams?|founders|management|leadership)\b|"
+                r"\bmost promising (?:[a-z-]+ ){0,3}?(?:startups|start-ups|companies|firms|developers)\b|\b(?:are|is) the (?:most promising|best bets?|strongest bets?)\b"),
+     JUDGED_173),
+]
+
+# chain 910 (session 23173, the fifteenth thirty's qf05, a data center developer's "How long will it take the local utility to connect a 500 MW
+# data center near Dallas?", refused for naming Dallas): how long one connection will take is a forecast, which the ERW does not make. The
+# reason names what is held: the waits public filings state for large loads (q_large_load_waits_stated), as each states it. "How long does
+# it take" and "how long did" are left to the answers that read stated waits and the queue's past durations (and "how long would", session 23173: thirty_d_c910's fc08, "How long would a 150 MW load wait for a grid connection in Texas?", stays with the stated waits)
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"\bhow (?:long|many (?:months|years|weeks)) (?:will|is going to|are going to) (?:it|they|we|the [a-z ]{1,40}?) (?:take|need|wait)\b|"
+                r"\bhow (?:long|many (?:months|years|weeks)) (?:is it|are they|are we) going to (?:take|need|wait)\b|"
+                r"\bhow (?:long|soon) (?:will|until|before) (?:it|they|we|a|an|the|our|my)\b[a-z0-9 ,'-]{0,60}\b(?:connect\w*|interconnect\w*|energi[sz]\w*|"
+                r"hook\w* up|powered|online|on line|in service)\b|\bwhen will (?:it|they|we|a|an|the|our|my)\b[a-z0-9 ,'-]{0,60}\b(?:be )?(?:connected|energi[sz]ed|"
+                r"hooked up|powered|online|in service)\b"),
+     "how long a connection will take is a forecast, which the ERW does not make. Held: the waits for a grid connection that public filings "
+     "state for large loads in ERCOT, in CAISO and in the Southwest Power Pool, each as written, asked as \"What waits for a grid connection do "
+     "public filings state for large loads in ERCOT?\", and how long projects took from interconnection request to operation, by grid"),
+]
