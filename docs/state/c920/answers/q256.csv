@@ -1,0 +1,103 @@
+# Chain 920, q256: What is the country's largest power plant, and how much electricity does it make?
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:48:20Z
+# Careful: By capacity: EIA-860M, its 2026-10 edition, the generators in operation (status OP) in the states and DC, nameplate MW summed by plant. By electricity made: EIA-923, 2024 (the newest full year held), each plant's net generation from all fuels. Homes: the plant's year over the average home's use of 2024 (EIA-861M, residential sales over customers).
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+# eia923_plant_fuel_annual: Retrieved: 20261021T211302Z (UTC) by warehouse/connectors/eia923_plant_fuel.py; 0 requests of 130
+# eia923_plant_fuel_annual: Source: eia:electricity/facility-fuel U.S. Energy Information Administration, Form EIA-923 (API v2, route electricity/facility-fuel), https://www.eia.gov/electricity/data/eia923/
+# eia923_plant_fuel_annual: File holds 872492 rows, one snapshot; the previous file held 268344 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_sales_monthly: Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860:6163:1,capacity_mw (nameplate),1942-04-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:8,capacity_mw (nameplate),1943-02-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:12,capacity_mw (nameplate),1951-04-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:18,capacity_mw (nameplate),1949-05-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:21,capacity_mw (nameplate),1976-12-01T00:00:00Z,600.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:23,capacity_mw (nameplate),1979-11-01T00:00:00Z,805.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:15,capacity_mw (nameplate),1950-04-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:6,capacity_mw (nameplate),1943-08-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:11,capacity_mw (nameplate),1951-06-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:2,capacity_mw (nameplate),1942-01-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:22,capacity_mw (nameplate),1978-05-01T00:00:00Z,805.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:LS1,capacity_mw (nameplate),1941-03-01T00:00:00Z,10.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:10,capacity_mw (nameplate),1951-09-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:4,capacity_mw (nameplate),1944-02-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:5,capacity_mw (nameplate),1943-11-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:19,capacity_mw (nameplate),1975-09-01T00:00:00Z,600.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:9,capacity_mw (nameplate),1948-04-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:LS3,capacity_mw (nameplate),1951-01-01T00:00:00Z,10.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:14,capacity_mw (nameplate),1950-07-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:PG7,capacity_mw (nameplate),1973-10-01T00:00:00Z,50.0,p0,Grand Coulee (WA) Hydroelectric Pumped Storage
+eia860m_operating_generators,eia860:6163:24,capacity_mw (nameplate),1980-05-01T00:00:00Z,805.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:PG10,capacity_mw (nameplate),1983-06-01T00:00:00Z,53.5,p0,Grand Coulee (WA) Hydroelectric Pumped Storage
+eia860m_operating_generators,eia860:6163:PG11,capacity_mw (nameplate),1983-11-01T00:00:00Z,53.5,p0,Grand Coulee (WA) Hydroelectric Pumped Storage
+eia860m_operating_generators,eia860:6163:PG9,capacity_mw (nameplate),1983-04-01T00:00:00Z,53.5,p0,Grand Coulee (WA) Hydroelectric Pumped Storage
+eia860m_operating_generators,eia860:6163:13,capacity_mw (nameplate),1950-10-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:16,capacity_mw (nameplate),1949-09-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:17,capacity_mw (nameplate),1949-07-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:20,capacity_mw (nameplate),1976-04-01T00:00:00Z,600.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:LS2,capacity_mw (nameplate),1941-03-01T00:00:00Z,10.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:3,capacity_mw (nameplate),1941-09-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:7,capacity_mw (nameplate),1947-10-01T00:00:00Z,125.0,p0,Grand Coulee (WA) Conventional Hydroelectric
+eia860m_operating_generators,eia860:6163:PG12,capacity_mw (nameplate),1984-04-01T00:00:00Z,53.5,p0,Grand Coulee (WA) Hydroelectric Pumped Storage
+eia860m_operating_generators,eia860:6163:PG8,capacity_mw (nameplate),1973-11-01T00:00:00Z,50.0,p0,Grand Coulee (WA) Hydroelectric Pumped Storage
+eia860m_operating_generators,eia860:649:1,capacity_mw (nameplate),1987-05-01T00:00:00Z,1215.0,p1,Vogtle (GA) Nuclear
+eia860m_operating_generators,eia860:649:4,capacity_mw (nameplate),2024-04-01T00:00:00Z,1114.0,p1,Vogtle (GA) Nuclear
+eia860m_operating_generators,eia860:649:2,capacity_mw (nameplate),1989-05-01T00:00:00Z,1215.0,p1,Vogtle (GA) Nuclear
+eia860m_operating_generators,eia860:649:3,capacity_mw (nameplate),2023-07-01T00:00:00Z,1114.0,p1,Vogtle (GA) Nuclear
+eia860m_operating_generators,eia860:56407:2B,capacity_mw (nameplate),2009-11-01T00:00:00Z,298.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:56407:1B,capacity_mw (nameplate),2009-08-01T00:00:00Z,298.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:56407:3C,capacity_mw (nameplate),2011-05-01T00:00:00Z,298.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:56407:1A,capacity_mw (nameplate),2009-08-01T00:00:00Z,298.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:56407:3A,capacity_mw (nameplate),2011-05-01T00:00:00Z,298.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:56407:1C,capacity_mw (nameplate),2009-08-01T00:00:00Z,298.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:56407:2C,capacity_mw (nameplate),2009-11-01T00:00:00Z,298.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:56407:3ST,capacity_mw (nameplate),2011-05-01T00:00:00Z,527.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:56407:1ST,capacity_mw (nameplate),2009-08-01T00:00:00Z,527.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:56407:3B,capacity_mw (nameplate),2011-05-01T00:00:00Z,298.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:56407:2A,capacity_mw (nameplate),2009-11-01T00:00:00Z,298.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:56407:2ST,capacity_mw (nameplate),2009-11-01T00:00:00Z,527.0,p2,West County Energy Center (FL) Natural Gas Fired Combined Cycle
+eia860m_operating_generators,eia860:6008:2,capacity_mw (nameplate),1986-09-01T00:00:00Z,1403.2,p3,Palo Verde (AZ) Nuclear
+eia860m_operating_generators,eia860:6008:3,capacity_mw (nameplate),1988-01-01T00:00:00Z,1403.2,p3,Palo Verde (AZ) Nuclear
+eia860m_operating_generators,eia860:6008:1,capacity_mw (nameplate),1986-01-01T00:00:00Z,1403.2,p3,Palo Verde (AZ) Nuclear
+eia860m_operating_generators,eia860:3470:6,capacity_mw (nameplate),1978-12-01T00:00:00Z,734.1,p4,W A Parish (TX) Conventional Steam Coal
+eia860m_operating_generators,eia860:3470:3,capacity_mw (nameplate),1961-03-01T00:00:00Z,299.2,p4,W A Parish (TX) Natural Gas Steam Turbine
+eia860m_operating_generators,eia860:3470:5,capacity_mw (nameplate),1977-12-01T00:00:00Z,734.1,p4,W A Parish (TX) Conventional Steam Coal
+eia860m_operating_generators,eia860:3470:7,capacity_mw (nameplate),1980-06-01T00:00:00Z,614.6,p4,W A Parish (TX) Conventional Steam Coal
+eia860m_operating_generators,eia860:3470:8,capacity_mw (nameplate),1982-12-01T00:00:00Z,654.0,p4,W A Parish (TX) Conventional Steam Coal
+eia860m_operating_generators,eia860:3470:GT1,capacity_mw (nameplate),1967-07-01T00:00:00Z,16.3,p4,W A Parish (TX) Natural Gas Fired Combustion Turbine
+eia860m_operating_generators,eia860:3470:2,capacity_mw (nameplate),1958-12-01T00:00:00Z,187.8,p4,W A Parish (TX) Natural Gas Steam Turbine
+eia860m_operating_generators,eia860:3470:1,capacity_mw (nameplate),1958-06-01T00:00:00Z,187.8,p4,W A Parish (TX) Natural Gas Steam Turbine
+eia860m_operating_generators,eia860:3470:4,capacity_mw (nameplate),1968-06-01T00:00:00Z,580.5,p4,W A Parish (TX) Natural Gas Steam Turbine
+eia923_plant_fuel_annual,eia923:649:ALL:ALL,net_generation,2024-01-01T00:00:00Z,33871811.0,g0,Vogtle: Total US-GA
+eia923_plant_fuel_annual,eia923:6008:ALL:ALL,net_generation,2024-01-01T00:00:00Z,32388118.0,g1,Palo Verde: Total US-AZ
+eia923_plant_fuel_annual,eia923:46:ALL:ALL,net_generation,2024-01-01T00:00:00Z,29403219.0,g2,Browns Ferry: Total US-AL
+eia923_plant_fuel_annual,eia923:3166:ALL:ALL,net_generation,2024-01-01T00:00:00Z,21838861.0,g3,Peach Bottom: Total US-PA
+eia923_plant_fuel_annual,eia923:3265:ALL:ALL,net_generation,2024-01-01T00:00:00Z,21698342.0,g4,Oconee: Total US-SC
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-01-01T00:00:00Z,142353526.86,us_mwh,2024-01
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-01-01T00:00:00Z,142467061.0,us_cus,2024-01
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-02-01T00:00:00Z,115477191.79,us_mwh,2024-02
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-02-01T00:00:00Z,142045696.0,us_cus,2024-02
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-03-01T00:00:00Z,102203044.97,us_mwh,2024-03
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-03-01T00:00:00Z,142551270.0,us_cus,2024-03
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-04-01T00:00:00Z,94674024.47,us_mwh,2024-04
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-04-01T00:00:00Z,142766432.0,us_cus,2024-04
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-05-01T00:00:00Z,107604715.43,us_mwh,2024-05
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-05-01T00:00:00Z,143062430.0,us_cus,2024-05
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-06-01T00:00:00Z,138920460.24,us_mwh,2024-06
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-06-01T00:00:00Z,142796555.0,us_cus,2024-06
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-07-01T00:00:00Z,164833249.43,us_mwh,2024-07
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-07-01T00:00:00Z,143567865.0,us_cus,2024-07
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-08-01T00:00:00Z,159098422.82,us_mwh,2024-08
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-08-01T00:00:00Z,143618347.0,us_cus,2024-08
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-09-01T00:00:00Z,127340054.11,us_mwh,2024-09
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-09-01T00:00:00Z,143191348.0,us_cus,2024-09
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-10-01T00:00:00Z,106083279.51,us_mwh,2024-10
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-10-01T00:00:00Z,144161699.0,us_cus,2024-10
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-11-01T00:00:00Z,98781892.53,us_mwh,2024-11
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-11-01T00:00:00Z,143213528.0,us_cus,2024-11
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2024-12-01T00:00:00Z,125503723.72,us_mwh,2024-12
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2024-12-01T00:00:00Z,144286646.0,us_cus,2024-12
