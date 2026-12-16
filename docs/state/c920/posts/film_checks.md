@@ -615,7 +615,7 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
 - Notes set high to keep the last frame under a quarter empty sometimes sit near a gridline of another value. Three readers named it (ie_run, tprice_run, curtail_run); each still read the chart rightly.
 - In bar films the big number names a bar a moment before the bar has grown (five readers). It is how every bar film of this chain moves.
 
-## Parts AA and AB: Y5, Y6 and Y7 (session 25001, 16 December 2026, 09:08 to 09:45 UTC)
+## Parts AA and AB: Y5, Y6 and Y7 (session 25001, 16 December 2026, 09:08 to 09:39 UTC)
 
 Rendered under the build lock, one at a time, once drive C had 4.0 GB free (the daily run still held the data lock; chain 900's rule allows renders above 3 GB). Specs from `build_specs_aa.py` (81 checks equal) and `build_specs_ab.py` (147 checks equal), each run again with `--remake` after every mend; a mend changes layout or words only, and the checks were run again each time.
 
