@@ -1,5 +1,5 @@
 # Chain 920, q537: By the national lab's estimate, what will power from a new solar farm cost against a new gas plant?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:50:04Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:51:56Z
 # Careful: Refused as to the gas plant: the table holds the lab's costs for gas plants (capital, fuel) but no levelized cost for them, and none is made here. Held: NLR's 2025 Annual Technology Baseline, levelized cost of energy, moderate scenario, R&D case (no tax credits), 30-year recovery, each technology's default class, 2023 dollars a MWh, for plants coming online in 2025 and 2030. Nuclear has no 2025 value in the default view.
 # nlr_atb_electricity_costs: Retrieved: 20261021T183100Z (UTC) by warehouse/connectors/nlr_atb_costs.py
 # nlr_atb_electricity_costs: Source: nlr:atb_electricity National Laboratory of the Rockies (NLR, formerly NREL), 2025 Electricity Annual Technology Baseline (ATB) v1.0.0, https://atb.nrel.gov/electricity/

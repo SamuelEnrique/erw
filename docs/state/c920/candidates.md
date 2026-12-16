@@ -1898,3 +1898,45 @@ Stills (16) and films rendered under the build lock, mended on `check_post_film.
 - Offered, square and Reels: Y5 (`permian_run`, `permian_map`), Y6 (`permits_run`, `permits_map`), Y7 (`france_run`).
 - Stills only: `permian_level_map`, `permits_level_map` (as planned) and `uklinks_bars` (one bar far above the rest; 36% to 38% of the last frame empty).
 - On Samuel's review page these are items 81 to 83.
+
+## Part AC: the 20 answers (q521 to q540)
+
+Questions in `questions_ac.md`, written before any table was opened; answers in `answers/q521` to `q540` (CSV, Python, Stata), `answersAC.json`; route 2 `count_csv_ac.py`, 359 figures, 0 differ (`count_check_ac.txt`; extended after round Y27 for the two kept findings' charts, before route 1 was). Seven refused in whole or part: q522 (no total of every fuel), q528 (Singapore's fuels), q531 (the cost to build), q532 (the owners' MW), q533 (costs), q537 (no gas LCOE in the ATB table), q539 (where Europe buys nuclear fuel).
+
+Scored for round Y27 (nine sent): q523 salt caverns, q529 Estonia, q527 EU coal and Russia, q525 Switzerland's winter, q522 homes' gas in January, q526 Ireland's wind, q531 the solar farm's cost, q530 Canada's crude, q540 chemicals' fuel. Not sent: q535 (shale's share of gas reserves peaked at 76% in 2019 and was 67% in 2021, the last year held: stale and turning), q521 (Britain's eleven regions within 20% of each other), and the rest as notes or refused.
+
+## The findings kept from round Y27: two, both for the trade
+
+**Y8 (kept, for the trade). Salt caverns hold a tenth of America's stored gas but give a quarter of what is drawn out (q523).**
+- **Finding:** "Salt caverns hold about a tenth of the natural gas America keeps in storage, but they give a quarter of what is drawn out. In 2025 they held 8% to 14% of the working gas in storage at each month's end, and gave 24% of all the gas taken out: the most in the 32 years held, against 19% in 2016."
+- **The one number:** 24%.
+- **Why now:** winter, when storage is drawn hardest; the line is about who can give gas fast.
+- **Source line:** "Source: EIA (underground natural gas storage by type: salt caverns and all fields) via ERW (eia_gas_storage_type_monthly). Gas withdrawn from storage in the US each year, the months summed; salt caverns' share."
+- **Be careful about:**
+  - The share held moves through the year (8.1% at the end of September 2025 to 13.8% at the end of April); never quote one month's share against a year's withdrawals (six readers faulted the batch for it).
+  - The table does not say how fast a field can be drawn; "fast" is the reader's inference from the cycling: in 2025 salt gave out 2.5 times the most it held at any month's end.
+  - Salt withdrawals are held from 1994: "the most in the 32 years held", not of all time.
+- **Readers:** round Y27, T1: every investor and every engineer stopped in every draw; four pass it on (midstream deal teams; colleagues who model winter deliverability).
+- **Stills and films (specs written, `build_specs_ac.py`):**
+  - `salt_run`: salt caverns' share of the gas drawn from US storage, each year 1994 to 2025.
+  - `salt_bars`: salt's share of the gas held (2025's month ends, averaged) and of the gas drawn out in 2025.
+- No map: the table is national.
+
+**Y9 (kept, for the trade). The cost of power from a big solar farm turned up after 2021 (q531).**
+- **Finding:** "By Berkeley Lab's estimate, power from a big American solar farm that began running in 2024 costs a median $60 a MWh before tax credits: less than half the $137 of farms that began in 2014, but up from $50 for farms of 2021, and higher each year since. All in 2024 dollars."
+- **The one number:** $60 a MWh.
+- **Why now:** the turn of the year, when next year's contracts are priced and the tax credits are argued over.
+- **Source line:** "Source: Lawrence Berkeley National Laboratory (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_solar_projects). Berkeley Lab's estimate of each photovoltaic project's levelized cost of energy before tax credits, the median of projects by the year they began running, 2024 dollars a MWh. An estimate of cost, not a price paid."
+- **Be careful about:**
+  - A cost estimate, not a price: of 2024's 227 farms, 30 have a known contract price (median $32 a MWh, after the credits a buyer shares). Item 74's $53 is the median of contracts signed in 2024, a third measure; do not set them side by side.
+  - Medians over projects, not weighted by size; farms that began in a year, not farms built since.
+  - The table holds no financing column: no cause of the rise is given (one engineer named interest rates).
+- **Readers:** round Y27, T10: every investor and every engineer stopped in every draw; four pass it on (renewables deal teams, an investment committee, a planning colleague).
+- **Stills and films (specs written, `build_specs_ac.py`):**
+  - `pvcost_run`: the median cost by the year farms began running, 2010 to 2024.
+  - `pvcost_bars`: farms of 2014, 2021 and 2024.
+- No map: by state, most years have too few farms for a median.
+
+**Dead in Part AC.**
+- **Failed the panel:** q522, q525, q526, q527, q529, q530 and q540.
+- **Not sent:** q535 (stale and turning); q521 (flat); q528, q532, q533, q537 and q539 (refused in whole or part); q524, q534, q536 and q538 (notes).

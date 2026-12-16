@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T09:50:04Z",
+ "built": "2026-12-16T09:51:56Z",
  "tables": {
   "desnz_gb_regional_gas_consumption_annual": [
    "# Retrieved: 20261025T131751Z (UTC) by warehouse/connectors/desnz_subnational_gas_consumption.py; the workbook retrieved 2026-10-25T13:14:17Z; last modified 2026-05-05T09:57:52Z",
@@ -1774,7 +1774,7 @@
    "tables": [
     "eia_gas_storage_type_monthly"
    ],
-   "careful": "EIA, underground storage by type, the US, MMcf: working gas at the end of July 2026 (the newest month held) and July 2016, and the gas withdrawn in January 2026 and over 2025. Salt against all fields; the table does not say how fast each can be drawn, so the question's premise is not tested here.",
+   "careful": "EIA, underground storage by type, the US, MMcf: working gas at the end of July 2026 (the newest month held) and July 2016, and the gas withdrawn in January 2026 and over 2025. Salt against all fields; the table does not say how fast each can be drawn, so the question's premise is not tested here. Added after round Y27 kept the finding: every whole year's withdrawals from 1994 (the first year salt's are held) to 2025, and the working gas at each month end of 2025 (salt held 8% to 14% of it; it is not at its most in July).",
    "note": ""
   },
   {
@@ -2631,7 +2631,7 @@
    "tables": [
     "lbnl_solar_projects"
    ],
-   "careful": "Refused as asked: the cost to build (dollars a watt) is not a column of the table held. Held instead: Berkeley Lab's estimate of each utility-scale PV project's levelized cost of energy without tax credits, and its power purchase price where one is known, both in 2024 dollars a MWh, by the year the project began operating (2024 and 2014). Medians over projects (not weighted by size). Price contracts are known for few projects.",
+   "careful": "Refused as asked: the cost to build (dollars a watt) is not a column of the table held. Held instead: Berkeley Lab's estimate of each utility-scale PV project's levelized cost of energy without tax credits, and its power purchase price where one is known, both in 2024 dollars a MWh, by the year the project began operating (2024 and 2014; after round Y27 kept the finding, the median of every year from 2010, the first with ten projects, to 2024). Medians over projects (not weighted by size). Price contracts are known for few projects. A cost estimate is not a price paid; the table holds no financing column, so no cause of the rise since 2021 is given.",
    "note": ""
   },
   {

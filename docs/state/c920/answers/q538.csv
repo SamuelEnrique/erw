@@ -1,5 +1,5 @@
 # Chain 920, q538: How many offshore wind leases has the government sold, and how many are still held?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:50:04Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:51:56Z
 # Careful: BOEM, every renewable energy lease and grant on the Outer Continental Shelf (BOEM's own status word for each). Leases, not wind farms: a lease is a right to study and build; the table does not say which are built. A few rows are grants, and two are marine hydrokinetic, not wind.
 # boem_renewable_leases: Retrieved: 20261021T183310Z (UTC) by warehouse/connectors/boem_leases.py
 # boem_renewable_leases: Source: boem:lease_and_grant_information Bureau of Ocean Energy Management (BOEM), Lease and Grant Information (renewable energy), https://www.boem.gov/renewable-energy/lease-and-grant-information

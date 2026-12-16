@@ -1,5 +1,5 @@
 # Chain 920, q527: Where does Europe buy its coal now, against before the war in Ukraine?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:50:04Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:51:56Z
 # Careful: Eurostat nrg_ti_sff, hard coal imports of the EU of 27 by partner, tonnes, 2024 (the newest year held) and 2021, the last full year before the war. TOTAL is Eurostat's own total; Eurostat's grouped partners (others of a continent, not specified) are not ranked. Imports from outside and inside the EU both count, as Eurostat reports them by member.
 # eurostat_hard_coal_imports_annual: Retrieved: 20261024T115231Z (UTC) by warehouse/connectors/eurostat_coal_imports.py; the answer retrieved 2026-10-24T11:22:52Z; Eurostat's update 2026-10-09T23:00:00+0200
 # eurostat_hard_coal_imports_annual: Source: eurostat:nrg_ti_sff_c0100 Eurostat, Solid fossil fuels imports (nrg_ti_sff), hard coal (C0100), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_sff/default/table

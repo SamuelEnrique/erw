@@ -1,0 +1,65 @@
+{
+ "id": "pvcost_bars",
+ "kind": "bars",
+ "title": "Estimated cost of power from big US solar farms that began running in 2014, 2021 and 2024",
+ "titleLines": 3,
+ "source": "Source: Lawrence Berkeley National Laboratory (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_solar_projects). Berkeley Lab's estimate of each photovoltaic project's levelized cost of energy before tax credits, the median of projects by the year they began running, 2024 dollars a MWh. An estimate of cost, not a price paid.",
+ "rows": [
+  {
+   "label": "2014",
+   "value": 137.43,
+   "display": "$137",
+   "tone": "ink",
+   "tick": true,
+   "name": "2014"
+  },
+  {
+   "label": "2021",
+   "value": 49.56,
+   "display": "$50",
+   "tone": "ink",
+   "tick": true,
+   "name": "2021"
+  },
+  {
+   "label": "2024",
+   "value": 59.89,
+   "display": "$60",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2024"
+  }
+ ],
+ "yMax": 150,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "a MWh, the median farm\nbegun in"
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q531",
+  "lcoe_median_2024usd": {
+   "2014": 137.43,
+   "2021": 49.56,
+   "2024": 59.89
+  }
+ }
+}

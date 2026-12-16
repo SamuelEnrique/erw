@@ -1,5 +1,5 @@
 # Chain 920, q528: How does Singapore make its electricity?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:50:04Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:51:56Z
 # Careful: Refused as asked: the fuels Singapore burns to make its electricity are not in the tables held (SingStat's two tables give generation and use, not fuel). Held instead: electricity generated in 2025 (the twelve months of M890831) and electricity consumed by user in 2024 (M890841, the newest year), MWh. Households, commerce and services, industry, transport and others are SingStat's own top rows; their parts are not added again.
 # singstat_singapore_electricity: Retrieved: 20261024T212900Z (UTC) by warehouse/connectors/singstat_electricity.py; the requests retrieved M890831 2026-10-24T06:06:34Z; M890841 2026-10-24T06:06:37Z
 # singstat_singapore_electricity: Source: singstat:M890831_M890841 Singapore Department of Statistics, SingStat Table Builder, https://tablebuilder.singstat.gov.sg/table/TS/M890831

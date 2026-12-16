@@ -167,7 +167,9 @@ def main():
         spec.append(["share", f"salt_wg_share_pct_{m}", f"salt_wg_{m}", f"all_wg_{m}"])
     f = answer("q523", "How much of the gas stored for winter sits in salt caverns, which can be drawn fastest on the coldest days?", "", spec, rows, [T],
                "EIA, underground storage by type, the US, MMcf: working gas at the end of July 2026 (the newest month held) and July 2016, and the gas withdrawn in January "
-               "2026 and over 2025. Salt against all fields; the table does not say how fast each can be drawn, so the question's premise is not tested here.")
+               "2026 and over 2025. Salt against all fields; the table does not say how fast each can be drawn, so the question's premise is not tested here. "
+               "Added after round Y27 kept the finding: every whole year's withdrawals from 1994 (the first year salt's are held) to 2025, and the working gas at each "
+               "month end of 2025 (salt held 8% to 14% of it; it is not at its most in July).")
     sh25 = [f[f"salt_wg_share_pct_2025-{k_:02d}"] for k_ in range(1, 13)]
     mx_ = max(f[f"salt_wg_2025-{k_:02d}"] for k_ in range(1, 13))
     for k_, v_ in (("salt_wg_max_2025", mx_), ("salt_wd_over_max_2025", f["salt_wd_2025"] / mx_), ("salt_wg_share_min_2025", min(sh25)), ("salt_wg_share_max_2025", max(sh25)), ("salt_wg_share_mean_2025", sum(sh25) / 12)):
@@ -356,7 +358,9 @@ def main():
     f = answer("q531", "What does a large solar farm cost to build now, against ten years ago?", "", spec, rows, [T],
                "Refused as asked: the cost to build (dollars a watt) is not a column of the table held. Held instead: Berkeley Lab's estimate of each utility-scale PV "
                "project's levelized cost of energy without tax credits, and its power purchase price where one is known, both in 2024 dollars a MWh, by the year the "
-               "project began operating (2024 and 2014). Medians over projects (not weighted by size). Price contracts are known for few projects.")
+               "project began operating (2024 and 2014; after round Y27 kept the finding, the median of every year from 2010, the first with ten projects, to 2024). "
+               "Medians over projects (not weighted by size). Price contracts are known for few projects. A cost estimate is not a price paid; the table holds no "
+               "financing column, so no cause of the rise since 2021 is given.")
     for y in ("2024", "2014"):
         f[f"lcoe_median_{y}"] = float(statistics.median(lb[(lb.y == y) & lb.lc.notna()].lc)); f[f"ppa_median_{y}"] = float(statistics.median(lb[(lb.y == y) & lb.pp.notna()].pp))
         for k in ("lcoe_median", "ppa_median"):
