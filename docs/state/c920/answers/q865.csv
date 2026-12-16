@@ -1,5 +1,5 @@
 # Chain 920, q865: Where did the price at a power plant's own node fall furthest below its hub in the first half of December 2026?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:47:30Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
 # Careful: In part: day-ahead basis ends 20 October 2026, so real-time only. Each ERCOT node's real-time price less ERCOT's hub average (rtm_basis, USD/MWh, wholesale), the mean of 1 to 15 December 2026, every node held; the typical node's beside the lowest.
 # node_basis_daily: Retrieved: 20261216T183237Z (UTC) by warehouse/derived/node_basis.py
 # node_basis_daily: Source: erw:node_basis ERW derived table, the node basis (docs/methods/node_basis.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/node_basis.md

@@ -393,6 +393,18 @@ def main():
                                 f"{y}-{MO[mk]}-01T00:00:00Z", v[(mk, st, y)], st, f"{mk} {y}"))
             set_("q872", f, f"{mk}_{st}_years", int(len(ys))); set_("q872", f, f"{mk}_{st}_rank_2026", sorted(ys, key=lambda y: -v[(mk, st, y)]).index("2026") + 1)
             set_("q872", f, f"{mk}_{st}_top_year", max(ys, key=lambda y: (v[(mk, st, y)], y)))
+    # round Y44: the day-ahead total's parts, ERCOT's Octobers, and the days held
+    bw = read(T, usecols=["entity", "variable", "ts_utc", "value"])
+    bw = bw[(bw.entity == "ercot:HB_HUBAVG") & (bw.ts_utc.str[5:7] == "10") & bw.value.notna()
+            & bw.variable.isin(["dayahead_4h_revenue_energy_usd_per_mw", "dayahead_4h_revenue_ancillary_usd_per_mw", "dayahead_4h_days_held"])]
+    for k_, t_, x_ in sorted(zip(bw.variable, bw.ts_utc, bw.value)):
+        part = k_.split("_4h_")[1].replace("revenue_", "").replace("_usd_per_mw", "")
+        set_("q872", f, f"ercot_dayahead_{part}_{t_[:4]}", float(x_))
+        if part in ("energy", "ancillary"):
+            rows.append(row(T, "ercot:HB_HUBAVG", k_, t_, x_, f"part_{part}", f"{part} {t_[:4]}"))
+    oc = {y: v[("ercot", "dayahead", y)] for y in {y for m_, s_, y in v if m_ == "ercot" and s_ == "dayahead"}}
+    set_("q872", f, "ercot_dayahead_median_2018_2025", float(pd.Series([oc[y] for y in oc if "2018" <= y <= "2025"]).median()))
+    set_("q872", f, "ercot_dayahead_min_2018_2023", float(min(oc[y] for y in oc if "2018" <= y <= "2023")))
     A["q872"]["sentence"] = (f"A four-hour battery trading California's day-ahead market at SP15 could have earned ${f['caiso_dayahead_2026']:,.0f} per MW in "
                              f"November 2026, against ${f['caiso_dayahead_2025']:,.0f} in 2025 and ${f['caiso_dayahead_2023']:,.0f} in 2023; in Texas (October, "
                              f"the last month held) ${f['ercot_dayahead_2026']:,.0f}, the least of {f['ercot_dayahead_years']} Octobers, against "
@@ -556,6 +568,10 @@ def main():
         rows.append(row(T, "eia:gas_pipelines", "capacity_mmcfd", f"{y}-01-01T00:00:00Z", float(z.c.sum()), "all", y))
         rows.append(row(T, "eia:gas_pipelines", "lng_capacity_mmcfd", f"{y}-01-01T00:00:00Z", float(z[z.lng].c.sum()), "lng", y))
     set_("q878", f, "change_pct_2027", pc(f["capacity_mmcfd_2027"], f["capacity_mmcfd_2026"]))
+    gs = gp[gp.y.isin(["2026", "2027"])].groupby(["y", "status"]).c.sum()   # round Y44: capacity by EIA's status
+    for (y, st), x_ in gs.items():
+        set_("q878", f, f"capacity_mmcfd_{y}_{st.replace(' ', '_')}", float(x_))
+        rows.append(row(T, "eia:gas_pipelines", "capacity_mmcfd_by_status", f"{y}-01-01T00:00:00Z", float(x_), "status", f"{st} {y}"))
     A["q878"]["sentence"] = (f"Gas pipeline projects due in 2027 would add {f['capacity_mmcfd_2027'] / 1e3:.1f} billion cubic feet a day of capacity, "
                              f"{f['change_pct_2027']:.0f}% more than 2026's {f['capacity_mmcfd_2026'] / 1e3:.1f} billion; {f['lng_mmcfd_2027'] / 1e3:.1f} billion "
                              f"of it serves LNG export (EIA's list, projects not cancelled).")

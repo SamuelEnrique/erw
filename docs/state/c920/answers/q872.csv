@@ -1,5 +1,5 @@
 # Chain 920, q872: What could a battery have earned in November 2026, against every November held?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:47:30Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
 # Careful: In part for Texas: the ERW's battery revenue stack, a 4-hour battery, USD per MW of battery in the month, by the day-ahead strategy and with perfect foresight: CAISO's SP15 each November held (from 2023); ERCOT's hub average ends October 2026, so each October held.
 # battery_stack_monthly: Retrieved: 20261216T044443Z (UTC) by warehouse/derived/battery_stack.py
 # battery_stack_monthly: Source: erw:battery_stack ERW derived table, the battery revenue stack (docs/methods/battery_stack.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/battery_stack.md
@@ -31,3 +31,21 @@ battery_stack_monthly,caiso:TH_SP15_GEN-APND,foresight_4h_revenue_total_usd_per_
 battery_stack_monthly,caiso:TH_SP15_GEN-APND,foresight_4h_revenue_total_usd_per_mw,2024-11-01T00:00:00Z,8576.7509,foresight,caiso 2024
 battery_stack_monthly,caiso:TH_SP15_GEN-APND,foresight_4h_revenue_total_usd_per_mw,2025-11-01T00:00:00Z,4948.8729,foresight,caiso 2025
 battery_stack_monthly,caiso:TH_SP15_GEN-APND,foresight_4h_revenue_total_usd_per_mw,2026-11-01T00:00:00Z,6011.0472,foresight,caiso 2026
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_ancillary_usd_per_mw,2018-10-01T00:00:00Z,15488.427,part_ancillary,ancillary 2018
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_ancillary_usd_per_mw,2019-10-01T00:00:00Z,21448.1851,part_ancillary,ancillary 2019
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_ancillary_usd_per_mw,2020-10-01T00:00:00Z,13455.1365,part_ancillary,ancillary 2020
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_ancillary_usd_per_mw,2021-10-01T00:00:00Z,27547.2113,part_ancillary,ancillary 2021
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_ancillary_usd_per_mw,2022-10-01T00:00:00Z,10262.6833,part_ancillary,ancillary 2022
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_ancillary_usd_per_mw,2023-10-01T00:00:00Z,12676.8553,part_ancillary,ancillary 2023
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_ancillary_usd_per_mw,2024-10-01T00:00:00Z,2134.5372,part_ancillary,ancillary 2024
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_ancillary_usd_per_mw,2025-10-01T00:00:00Z,1641.3281,part_ancillary,ancillary 2025
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_ancillary_usd_per_mw,2026-10-01T00:00:00Z,1842.6977,part_ancillary,ancillary 2026
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_energy_usd_per_mw,2018-10-01T00:00:00Z,-103.4988,part_energy,energy 2018
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_energy_usd_per_mw,2019-10-01T00:00:00Z,-77.7057,part_energy,energy 2019
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_energy_usd_per_mw,2020-10-01T00:00:00Z,315.0709,part_energy,energy 2020
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_energy_usd_per_mw,2021-10-01T00:00:00Z,1938.5911,part_energy,energy 2021
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_energy_usd_per_mw,2022-10-01T00:00:00Z,3398.4298,part_energy,energy 2022
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_energy_usd_per_mw,2023-10-01T00:00:00Z,2852.1551,part_energy,energy 2023
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_energy_usd_per_mw,2024-10-01T00:00:00Z,5866.8575,part_energy,energy 2024
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_energy_usd_per_mw,2025-10-01T00:00:00Z,4602.1306,part_energy,energy 2025
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_energy_usd_per_mw,2026-10-01T00:00:00Z,3988.4692,part_energy,energy 2026

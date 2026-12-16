@@ -1,5 +1,5 @@
 # Chain 920, q873: Which grid's power plants gave off the most carbon dioxide for each MWh in November 2026, against November 2025?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:47:30Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
 # Careful: In part: eia930_more_emissions holds tonnes of carbon dioxide, not MWh, so no rate per MWh. EIA-930's carbon dioxide given off by each area's plants (co2_emissions_generated, tCO2 an hour), November 2026 against November 2025, the hours held in both; the 13 regions named, and the balancing authorities beside them.
 # eia930_more_emissions: Retrieved: 20261214T090321Z (UTC) by warehouse/connectors/eia930_emissions.py
 # eia930_more_emissions: Source: eia:gridmonitor/knownissues/xls Form EIA-930, Hourly Electric Grid Monitor: per-balancing-authority workbooks, sheet Published Hourly Data (estimated CO2 emissions), https://www.eia.gov/electricity/gridmonitor/about

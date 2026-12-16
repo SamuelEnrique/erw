@@ -1,5 +1,5 @@
 # Chain 920, q870: How many hours of November 2026 were "shoulder" hours, against every November held?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:47:30Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
 # Careful: In part for California: the ERW's evening shoulder hours (shoulder_hours, hours a day, by the ERW's method), each November: ERCOT (iso:ercot) 2019 to 2026; CAISO's run (iso:caiso) ends in 2025 and its own-data series (iso:caiso_own) holds 2025 and 2026, given apart.
 # shoulder_hours_monthly: Retrieved: 20261204T183206Z (UTC) by warehouse/derived/shoulder_hours.py
 # shoulder_hours_monthly: Source: erw:shoulder_hours EIA Form EIA-930 hourly demand and net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx), and CAISO's supply by fuel (caiso_fuel_supply); read by this run from warehouse/raw/eia930_emissions/20261130T185957Z/20261130T190026.129174Z_00004_ERCO.xlsx; warehouse/raw/eia930_emissions/20261130T185957Z/20

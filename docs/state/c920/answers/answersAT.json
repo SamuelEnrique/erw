@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T19:47:30Z",
+ "built": "2026-12-16T19:53:15Z",
  "tables": {
   "caiso_reliability_daily": [
    "# Retrieved: 20261216T185151Z (UTC) by warehouse/derived/caiso_reliability.py",
@@ -862,7 +862,36 @@
     "caiso_foresight_2026": 6011.0472,
     "caiso_foresight_years": 4,
     "caiso_foresight_rank_2026": 3,
-    "caiso_foresight_top_year": "2023"
+    "caiso_foresight_top_year": "2023",
+    "ercot_dayahead_days_held_2018": 31.0,
+    "ercot_dayahead_days_held_2019": 31.0,
+    "ercot_dayahead_days_held_2020": 31.0,
+    "ercot_dayahead_days_held_2021": 31.0,
+    "ercot_dayahead_days_held_2022": 31.0,
+    "ercot_dayahead_days_held_2023": 31.0,
+    "ercot_dayahead_days_held_2024": 31.0,
+    "ercot_dayahead_days_held_2025": 31.0,
+    "ercot_dayahead_days_held_2026": 30.0,
+    "ercot_dayahead_ancillary_2018": 15488.427,
+    "ercot_dayahead_ancillary_2019": 21448.1851,
+    "ercot_dayahead_ancillary_2020": 13455.1365,
+    "ercot_dayahead_ancillary_2021": 27547.2113,
+    "ercot_dayahead_ancillary_2022": 10262.6833,
+    "ercot_dayahead_ancillary_2023": 12676.8553,
+    "ercot_dayahead_ancillary_2024": 2134.5372,
+    "ercot_dayahead_ancillary_2025": 1641.3281,
+    "ercot_dayahead_ancillary_2026": 1842.6977,
+    "ercot_dayahead_energy_2018": -103.4988,
+    "ercot_dayahead_energy_2019": -77.7057,
+    "ercot_dayahead_energy_2020": 315.0709,
+    "ercot_dayahead_energy_2021": 1938.5911,
+    "ercot_dayahead_energy_2022": 3398.4298,
+    "ercot_dayahead_energy_2023": 2852.1551,
+    "ercot_dayahead_energy_2024": 5866.8575,
+    "ercot_dayahead_energy_2025": 4602.1306,
+    "ercot_dayahead_energy_2026": 3988.4692,
+    "ercot_dayahead_median_2018_2025": 14577.5678,
+    "ercot_dayahead_min_2018_2023": 13661.1131
    },
    "spec": [],
    "tables": [
@@ -1173,7 +1202,17 @@
     "capacity_mmcfd_2028": 26046.0,
     "projects_2028": 39,
     "lng_mmcfd_2028": 12461.0,
-    "change_pct_2027": 71.61617033948782
+    "change_pct_2027": 71.61617033948782,
+    "capacity_mmcfd_2026_applied": 1622.0,
+    "capacity_mmcfd_2026_approved": 515.0,
+    "capacity_mmcfd_2026_completed": 1115.0,
+    "capacity_mmcfd_2026_construction": 8438.0,
+    "capacity_mmcfd_2026_part_completed": 5100.0,
+    "capacity_mmcfd_2027_announced": 300.0,
+    "capacity_mmcfd_2027_applied": 1934.0,
+    "capacity_mmcfd_2027_approved": 5994.3550000000005,
+    "capacity_mmcfd_2027_construction": 18480.0,
+    "capacity_mmcfd_2027_on_hold": 2106.0
    },
    "spec": [],
    "tables": [
