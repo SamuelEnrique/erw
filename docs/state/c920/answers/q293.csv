@@ -1,0 +1,815 @@
+# Chain 920, q293: How much more does a gallon of regular gasoline cost on the West Coast than on the Gulf Coast?
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:18:18Z
+# Careful: EIA's weekly retail price of regular gasoline, all formulations, by region (PADD: East Coast 1, Midwest 2, Gulf Coast 3, Rocky Mountain 4, West Coast 5, which includes Alaska, Hawaii, Arizona and Nevada), USD a gallon, taxes included, the average of the weeks of 2025 and of 2026 to the last week held. Not adjusted for inflation. q89 and q106 asked this before; it is answered again with this year's weeks.
+# eia_regional_retail_fuel_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261208T161423Z-github (2026-12-08T16:14:23Z); that run's own header of the table follows
+# eia_regional_retail_fuel_prices: Retrieved: 20261208T152158Z (UTC) by warehouse/connectors/eia_board.py
+# eia_regional_retail_fuel_prices: Source: eia:petroleum/pri/gnd:regional EIA, Gasoline and Diesel Fuel Update (weekly retail prices), https://www.eia.gov/petroleum/gasdiesel/
+table,entity,variable,ts_utc,value,role,label
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-03-31T00:00:00Z,3.162,US_2025,2025-03-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-04-14T00:00:00Z,3.168,US_2025,2025-04-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-09-01T00:00:00Z,3.177,US_2025,2025-09-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-04-07T00:00:00Z,3.243,US_2025,2025-04-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-06-02T00:00:00Z,3.127,US_2025,2025-06-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-08-18T00:00:00Z,3.125,US_2025,2025-08-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-09-29T00:00:00Z,3.118,US_2025,2025-09-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-05-12T00:00:00Z,3.12,US_2025,2025-05-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-09-08T00:00:00Z,3.192,US_2025,2025-09-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-10-27T00:00:00Z,3.035,US_2025,2025-10-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-12-01T00:00:00Z,2.985,US_2025,2025-12-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-09-15T00:00:00Z,3.168,US_2025,2025-09-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-09-22T00:00:00Z,3.173,US_2025,2025-09-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-10-06T00:00:00Z,3.124,US_2025,2025-10-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-11-24T00:00:00Z,3.061,US_2025,2025-11-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-12-15T00:00:00Z,2.895,US_2025,2025-12-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-02-24T00:00:00Z,3.125,US_2025,2025-02-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-03-10T00:00:00Z,3.069,US_2025,2025-03-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-08-25T00:00:00Z,3.147,US_2025,2025-08-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-12-08T00:00:00Z,2.94,US_2025,2025-12-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-03-24T00:00:00Z,3.115,US_2025,2025-03-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-07-21T00:00:00Z,3.121,US_2025,2025-07-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-07-28T00:00:00Z,3.123,US_2025,2025-07-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-01-27T00:00:00Z,3.103,US_2025,2025-01-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-04-28T00:00:00Z,3.133,US_2025,2025-04-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-08-04T00:00:00Z,3.14,US_2025,2025-08-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-05-19T00:00:00Z,3.173,US_2025,2025-05-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-06-09T00:00:00Z,3.108,US_2025,2025-06-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-06-23T00:00:00Z,3.213,US_2025,2025-06-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-07-07T00:00:00Z,3.125,US_2025,2025-07-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-08-11T00:00:00Z,3.118,US_2025,2025-08-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-01-20T00:00:00Z,3.109,US_2025,2025-01-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-02-03T00:00:00Z,3.082,US_2025,2025-02-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-03-17T00:00:00Z,3.058,US_2025,2025-03-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-05-05T00:00:00Z,3.147,US_2025,2025-05-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-03-03T00:00:00Z,3.078,US_2025,2025-03-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-05-26T00:00:00Z,3.16,US_2025,2025-05-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-06-16T00:00:00Z,3.139,US_2025,2025-06-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-11-03T00:00:00Z,3.019,US_2025,2025-11-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-12-22T00:00:00Z,2.841,US_2025,2025-12-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-11-17T00:00:00Z,3.062,US_2025,2025-11-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-01-06T00:00:00Z,3.047,US_2025,2025-01-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-02-17T00:00:00Z,3.148,US_2025,2025-02-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-04-21T00:00:00Z,3.141,US_2025,2025-04-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-10-20T00:00:00Z,3.019,US_2025,2025-10-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-11-10T00:00:00Z,3.056,US_2025,2025-11-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-01-13T00:00:00Z,3.043,US_2025,2025-01-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-02-10T00:00:00Z,3.128,US_2025,2025-02-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-06-30T00:00:00Z,3.164,US_2025,2025-06-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-07-14T00:00:00Z,3.13,US_2025,2025-07-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-10-13T00:00:00Z,3.061,US_2025,2025-10-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2025-12-29T00:00:00Z,2.811,US_2025,2025-12-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-03-24T00:00:00Z,2.961,East Coast_2025,2025-03-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-05-26T00:00:00Z,2.995,East Coast_2025,2025-05-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-10-27T00:00:00Z,2.91,East Coast_2025,2025-10-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-01-20T00:00:00Z,3.069,East Coast_2025,2025-01-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-01-27T00:00:00Z,3.076,East Coast_2025,2025-01-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-06-02T00:00:00Z,2.976,East Coast_2025,2025-06-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-08-11T00:00:00Z,3.005,East Coast_2025,2025-08-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-01-06T00:00:00Z,2.99,East Coast_2025,2025-01-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-12-15T00:00:00Z,2.842,East Coast_2025,2025-12-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-04-07T00:00:00Z,3.079,East Coast_2025,2025-04-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-04-21T00:00:00Z,2.983,East Coast_2025,2025-04-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-07-14T00:00:00Z,2.987,East Coast_2025,2025-07-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-10-13T00:00:00Z,2.952,East Coast_2025,2025-10-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-02-17T00:00:00Z,3.024,East Coast_2025,2025-02-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-05-12T00:00:00Z,2.947,East Coast_2025,2025-05-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-07-21T00:00:00Z,3.006,East Coast_2025,2025-07-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-12-08T00:00:00Z,2.892,East Coast_2025,2025-12-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-03-31T00:00:00Z,2.992,East Coast_2025,2025-03-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-06-30T00:00:00Z,3.031,East Coast_2025,2025-06-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-09-15T00:00:00Z,3.016,East Coast_2025,2025-09-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-10-20T00:00:00Z,2.902,East Coast_2025,2025-10-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-01-13T00:00:00Z,2.998,East Coast_2025,2025-01-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-06-23T00:00:00Z,3.072,East Coast_2025,2025-06-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-08-04T00:00:00Z,3.016,East Coast_2025,2025-08-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-09-29T00:00:00Z,2.983,East Coast_2025,2025-09-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-02-03T00:00:00Z,3.019,East Coast_2025,2025-02-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-04-28T00:00:00Z,2.987,East Coast_2025,2025-04-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-05-19T00:00:00Z,2.99,East Coast_2025,2025-05-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-12-29T00:00:00Z,2.781,East Coast_2025,2025-12-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-06-09T00:00:00Z,2.949,East Coast_2025,2025-06-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-08-18T00:00:00Z,2.997,East Coast_2025,2025-08-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-12-22T00:00:00Z,2.82,East Coast_2025,2025-12-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-02-10T00:00:00Z,3.05,East Coast_2025,2025-02-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-02-24T00:00:00Z,3.011,East Coast_2025,2025-02-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-05-05T00:00:00Z,2.998,East Coast_2025,2025-05-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-07-07T00:00:00Z,3.02,East Coast_2025,2025-07-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-07-28T00:00:00Z,2.999,East Coast_2025,2025-07-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-09-01T00:00:00Z,3.012,East Coast_2025,2025-09-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-10-06T00:00:00Z,2.984,East Coast_2025,2025-10-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-03-10T00:00:00Z,2.945,East Coast_2025,2025-03-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-06-16T00:00:00Z,2.983,East Coast_2025,2025-06-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-03-17T00:00:00Z,2.949,East Coast_2025,2025-03-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-08-25T00:00:00Z,2.987,East Coast_2025,2025-08-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-09-22T00:00:00Z,3.03,East Coast_2025,2025-09-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-11-03T00:00:00Z,2.917,East Coast_2025,2025-11-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-11-24T00:00:00Z,2.985,East Coast_2025,2025-11-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-04-14T00:00:00Z,3.016,East Coast_2025,2025-04-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-11-10T00:00:00Z,2.912,East Coast_2025,2025-11-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-11-17T00:00:00Z,2.953,East Coast_2025,2025-11-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-03-03T00:00:00Z,2.977,East Coast_2025,2025-03-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-09-08T00:00:00Z,3.063,East Coast_2025,2025-09-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2025-12-01T00:00:00Z,2.931,East Coast_2025,2025-12-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-03-17T00:00:00Z,2.894,Midwest_2025,2025-03-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-06-23T00:00:00Z,3.087,Midwest_2025,2025-06-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-06-30T00:00:00Z,3.051,Midwest_2025,2025-06-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-09-08T00:00:00Z,3.055,Midwest_2025,2025-09-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-04-07T00:00:00Z,3.103,Midwest_2025,2025-04-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-11-03T00:00:00Z,2.828,Midwest_2025,2025-11-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-06-09T00:00:00Z,2.966,Midwest_2025,2025-06-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-07-14T00:00:00Z,3.033,Midwest_2025,2025-07-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-10-06T00:00:00Z,2.933,Midwest_2025,2025-10-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-03-31T00:00:00Z,3.074,Midwest_2025,2025-03-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-08-11T00:00:00Z,2.997,Midwest_2025,2025-08-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-09-01T00:00:00Z,3.088,Midwest_2025,2025-09-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-09-29T00:00:00Z,2.928,Midwest_2025,2025-09-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-12-15T00:00:00Z,2.69,Midwest_2025,2025-12-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-01-20T00:00:00Z,2.985,Midwest_2025,2025-01-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-02-24T00:00:00Z,2.938,Midwest_2025,2025-02-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-07-21T00:00:00Z,2.986,Midwest_2025,2025-07-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-07-28T00:00:00Z,3.014,Midwest_2025,2025-07-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-10-13T00:00:00Z,2.812,Midwest_2025,2025-10-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-11-24T00:00:00Z,2.858,Midwest_2025,2025-11-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-09-22T00:00:00Z,3.008,Midwest_2025,2025-09-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-12-08T00:00:00Z,2.72,Midwest_2025,2025-12-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-03-03T00:00:00Z,2.882,Midwest_2025,2025-03-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-05-05T00:00:00Z,3.027,Midwest_2025,2025-05-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-05-12T00:00:00Z,2.978,Midwest_2025,2025-05-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-08-25T00:00:00Z,3.077,Midwest_2025,2025-08-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-11-17T00:00:00Z,2.907,Midwest_2025,2025-11-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-02-17T00:00:00Z,2.982,Midwest_2025,2025-02-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-04-14T00:00:00Z,3.008,Midwest_2025,2025-04-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-10-20T00:00:00Z,2.805,Midwest_2025,2025-10-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-01-13T00:00:00Z,2.899,Midwest_2025,2025-01-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-02-03T00:00:00Z,2.919,Midwest_2025,2025-02-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-06-02T00:00:00Z,2.967,Midwest_2025,2025-06-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-11-10T00:00:00Z,2.91,Midwest_2025,2025-11-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-04-21T00:00:00Z,3.012,Midwest_2025,2025-04-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-06-16T00:00:00Z,3.026,Midwest_2025,2025-06-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-12-29T00:00:00Z,2.606,Midwest_2025,2025-12-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-05-26T00:00:00Z,3.018,Midwest_2025,2025-05-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-08-18T00:00:00Z,2.994,Midwest_2025,2025-08-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-12-22T00:00:00Z,2.605,Midwest_2025,2025-12-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-02-10T00:00:00Z,2.985,Midwest_2025,2025-02-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-09-15T00:00:00Z,2.981,Midwest_2025,2025-09-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-01-06T00:00:00Z,2.938,Midwest_2025,2025-01-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-03-10T00:00:00Z,2.899,Midwest_2025,2025-03-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-03-24T00:00:00Z,3.02,Midwest_2025,2025-03-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-04-28T00:00:00Z,2.992,Midwest_2025,2025-04-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-05-19T00:00:00Z,3.027,Midwest_2025,2025-05-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-07-07T00:00:00Z,2.981,Midwest_2025,2025-07-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-08-04T00:00:00Z,3.043,Midwest_2025,2025-08-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-01-27T00:00:00Z,2.946,Midwest_2025,2025-01-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-10-27T00:00:00Z,2.873,Midwest_2025,2025-10-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2025-12-01T00:00:00Z,2.74,Midwest_2025,2025-12-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-02-03T00:00:00Z,2.709,Gulf Coast_2025,2025-02-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-07-28T00:00:00Z,2.748,Gulf Coast_2025,2025-07-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-09-08T00:00:00Z,2.733,Gulf Coast_2025,2025-09-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-12-01T00:00:00Z,2.551,Gulf Coast_2025,2025-12-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-02-17T00:00:00Z,2.74,Gulf Coast_2025,2025-02-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-02-24T00:00:00Z,2.704,Gulf Coast_2025,2025-02-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-07-14T00:00:00Z,2.738,Gulf Coast_2025,2025-07-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-08-25T00:00:00Z,2.694,Gulf Coast_2025,2025-08-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-11-24T00:00:00Z,2.643,Gulf Coast_2025,2025-11-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-01-27T00:00:00Z,2.696,Gulf Coast_2025,2025-01-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-11-17T00:00:00Z,2.6,Gulf Coast_2025,2025-11-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-05-05T00:00:00Z,2.722,Gulf Coast_2025,2025-05-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-05-12T00:00:00Z,2.692,Gulf Coast_2025,2025-05-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-09-29T00:00:00Z,2.672,Gulf Coast_2025,2025-09-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-10-27T00:00:00Z,2.58,Gulf Coast_2025,2025-10-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-12-29T00:00:00Z,2.39,Gulf Coast_2025,2025-12-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-03-17T00:00:00Z,2.629,Gulf Coast_2025,2025-03-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-03-24T00:00:00Z,2.74,Gulf Coast_2025,2025-03-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-03-31T00:00:00Z,2.73,Gulf Coast_2025,2025-03-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-09-01T00:00:00Z,2.765,Gulf Coast_2025,2025-09-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-05-19T00:00:00Z,2.786,Gulf Coast_2025,2025-05-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-05-26T00:00:00Z,2.726,Gulf Coast_2025,2025-05-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-06-09T00:00:00Z,2.716,Gulf Coast_2025,2025-06-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-08-18T00:00:00Z,2.745,Gulf Coast_2025,2025-08-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-03-03T00:00:00Z,2.636,Gulf Coast_2025,2025-03-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-06-23T00:00:00Z,2.844,Gulf Coast_2025,2025-06-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-08-04T00:00:00Z,2.731,Gulf Coast_2025,2025-08-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-09-15T00:00:00Z,2.774,Gulf Coast_2025,2025-09-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-11-03T00:00:00Z,2.511,Gulf Coast_2025,2025-11-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-11-10T00:00:00Z,2.599,Gulf Coast_2025,2025-11-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-08-11T00:00:00Z,2.68,Gulf Coast_2025,2025-08-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-10-20T00:00:00Z,2.556,Gulf Coast_2025,2025-10-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-12-15T00:00:00Z,2.492,Gulf Coast_2025,2025-12-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-04-28T00:00:00Z,2.686,Gulf Coast_2025,2025-04-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-01-13T00:00:00Z,2.665,Gulf Coast_2025,2025-01-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-03-10T00:00:00Z,2.68,Gulf Coast_2025,2025-03-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-06-30T00:00:00Z,2.739,Gulf Coast_2025,2025-06-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-12-08T00:00:00Z,2.493,Gulf Coast_2025,2025-12-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-04-21T00:00:00Z,2.684,Gulf Coast_2025,2025-04-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-06-16T00:00:00Z,2.735,Gulf Coast_2025,2025-06-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-09-22T00:00:00Z,2.716,Gulf Coast_2025,2025-09-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-04-07T00:00:00Z,2.841,Gulf Coast_2025,2025-04-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-04-14T00:00:00Z,2.747,Gulf Coast_2025,2025-04-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-07-07T00:00:00Z,2.685,Gulf Coast_2025,2025-07-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-06-02T00:00:00Z,2.702,Gulf Coast_2025,2025-06-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-01-06T00:00:00Z,2.655,Gulf Coast_2025,2025-01-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-01-20T00:00:00Z,2.691,Gulf Coast_2025,2025-01-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-02-10T00:00:00Z,2.692,Gulf Coast_2025,2025-02-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-10-13T00:00:00Z,2.623,Gulf Coast_2025,2025-10-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-07-21T00:00:00Z,2.739,Gulf Coast_2025,2025-07-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-10-06T00:00:00Z,2.719,Gulf Coast_2025,2025-10-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2025-12-22T00:00:00Z,2.443,Gulf Coast_2025,2025-12-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-09-22T00:00:00Z,3.184,Rocky Mountain_2025,2025-09-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-12-29T00:00:00Z,2.434,Rocky Mountain_2025,2025-12-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-04-21T00:00:00Z,3.13,Rocky Mountain_2025,2025-04-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-08-18T00:00:00Z,3.164,Rocky Mountain_2025,2025-08-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-10-06T00:00:00Z,3.066,Rocky Mountain_2025,2025-10-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-03-31T00:00:00Z,3.111,Rocky Mountain_2025,2025-03-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-05-19T00:00:00Z,3.131,Rocky Mountain_2025,2025-05-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-07-21T00:00:00Z,3.137,Rocky Mountain_2025,2025-07-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-08-04T00:00:00Z,3.127,Rocky Mountain_2025,2025-08-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-12-22T00:00:00Z,2.492,Rocky Mountain_2025,2025-12-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-02-17T00:00:00Z,3.046,Rocky Mountain_2025,2025-02-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-06-30T00:00:00Z,3.175,Rocky Mountain_2025,2025-06-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-10-13T00:00:00Z,3.049,Rocky Mountain_2025,2025-10-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-12-15T00:00:00Z,2.547,Rocky Mountain_2025,2025-12-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-03-17T00:00:00Z,2.998,Rocky Mountain_2025,2025-03-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-06-09T00:00:00Z,3.085,Rocky Mountain_2025,2025-06-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-08-25T00:00:00Z,3.158,Rocky Mountain_2025,2025-08-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-01-06T00:00:00Z,2.899,Rocky Mountain_2025,2025-01-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-01-27T00:00:00Z,2.92,Rocky Mountain_2025,2025-01-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-02-03T00:00:00Z,2.967,Rocky Mountain_2025,2025-02-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-02-24T00:00:00Z,3.019,Rocky Mountain_2025,2025-02-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-03-10T00:00:00Z,2.96,Rocky Mountain_2025,2025-03-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-07-07T00:00:00Z,3.133,Rocky Mountain_2025,2025-07-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-11-10T00:00:00Z,2.909,Rocky Mountain_2025,2025-11-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-03-03T00:00:00Z,2.964,Rocky Mountain_2025,2025-03-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-09-29T00:00:00Z,3.11,Rocky Mountain_2025,2025-09-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-10-27T00:00:00Z,2.972,Rocky Mountain_2025,2025-10-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-11-17T00:00:00Z,2.949,Rocky Mountain_2025,2025-11-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-01-20T00:00:00Z,2.911,Rocky Mountain_2025,2025-01-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-05-05T00:00:00Z,3.118,Rocky Mountain_2025,2025-05-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-05-26T00:00:00Z,3.118,Rocky Mountain_2025,2025-05-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-05-12T00:00:00Z,3.137,Rocky Mountain_2025,2025-05-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-06-16T00:00:00Z,3.114,Rocky Mountain_2025,2025-06-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-11-24T00:00:00Z,2.872,Rocky Mountain_2025,2025-11-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-04-28T00:00:00Z,3.134,Rocky Mountain_2025,2025-04-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-06-02T00:00:00Z,3.14,Rocky Mountain_2025,2025-06-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-10-20T00:00:00Z,2.997,Rocky Mountain_2025,2025-10-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-11-03T00:00:00Z,2.938,Rocky Mountain_2025,2025-11-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-03-24T00:00:00Z,3.043,Rocky Mountain_2025,2025-03-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-06-23T00:00:00Z,3.177,Rocky Mountain_2025,2025-06-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-08-11T00:00:00Z,3.159,Rocky Mountain_2025,2025-08-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-09-15T00:00:00Z,3.18,Rocky Mountain_2025,2025-09-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-02-10T00:00:00Z,3.02,Rocky Mountain_2025,2025-02-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-04-07T00:00:00Z,3.165,Rocky Mountain_2025,2025-04-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-04-14T00:00:00Z,3.098,Rocky Mountain_2025,2025-04-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-09-01T00:00:00Z,3.183,Rocky Mountain_2025,2025-09-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-01-13T00:00:00Z,2.879,Rocky Mountain_2025,2025-01-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-07-14T00:00:00Z,3.128,Rocky Mountain_2025,2025-07-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-07-28T00:00:00Z,3.121,Rocky Mountain_2025,2025-07-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-09-08T00:00:00Z,3.24,Rocky Mountain_2025,2025-09-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-12-01T00:00:00Z,2.783,Rocky Mountain_2025,2025-12-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2025-12-08T00:00:00Z,2.644,Rocky Mountain_2025,2025-12-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-06-16T00:00:00Z,4.127,West Coast_2025,2025-06-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-01-06T00:00:00Z,3.793,West Coast_2025,2025-01-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-01-13T00:00:00Z,3.81,West Coast_2025,2025-01-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-04-28T00:00:00Z,4.192,West Coast_2025,2025-04-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-09-08T00:00:00Z,4.194,West Coast_2025,2025-09-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-12-15T00:00:00Z,3.851,West Coast_2025,2025-12-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-07-28T00:00:00Z,3.995,West Coast_2025,2025-07-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-08-11T00:00:00Z,4.032,West Coast_2025,2025-08-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-04-07T00:00:00Z,4.32,West Coast_2025,2025-04-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-06-23T00:00:00Z,4.162,West Coast_2025,2025-06-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-08-04T00:00:00Z,4.023,West Coast_2025,2025-08-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-08-25T00:00:00Z,4.106,West Coast_2025,2025-08-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-11-24T00:00:00Z,4.07,West Coast_2025,2025-11-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-09-29T00:00:00Z,4.238,West Coast_2025,2025-09-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-02-03T00:00:00Z,3.924,West Coast_2025,2025-02-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-02-10T00:00:00Z,4.031,West Coast_2025,2025-02-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-05-05T00:00:00Z,4.156,West Coast_2025,2025-05-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-06-09T00:00:00Z,4.154,West Coast_2025,2025-06-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-07-14T00:00:00Z,4.041,West Coast_2025,2025-07-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-11-10T00:00:00Z,4.159,West Coast_2025,2025-11-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-11-17T00:00:00Z,4.12,West Coast_2025,2025-11-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-12-01T00:00:00Z,4.031,West Coast_2025,2025-12-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-08-18T00:00:00Z,4.044,West Coast_2025,2025-08-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-05-19T00:00:00Z,4.287,West Coast_2025,2025-05-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-04-21T00:00:00Z,4.22,West Coast_2025,2025-04-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-07-21T00:00:00Z,4.022,West Coast_2025,2025-07-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-11-03T00:00:00Z,4.128,West Coast_2025,2025-11-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-12-08T00:00:00Z,3.956,West Coast_2025,2025-12-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-12-22T00:00:00Z,3.768,West Coast_2025,2025-12-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-05-12T00:00:00Z,4.224,West Coast_2025,2025-05-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-09-15T00:00:00Z,4.273,West Coast_2025,2025-09-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-02-17T00:00:00Z,4.187,West Coast_2025,2025-02-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-10-20T00:00:00Z,4.166,West Coast_2025,2025-10-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-03-24T00:00:00Z,4.055,West Coast_2025,2025-03-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-05-26T00:00:00Z,4.258,West Coast_2025,2025-05-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-06-02T00:00:00Z,4.207,West Coast_2025,2025-06-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-06-30T00:00:00Z,4.109,West Coast_2025,2025-06-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-03-03T00:00:00Z,4.141,West Coast_2025,2025-03-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-03-17T00:00:00Z,4.061,West Coast_2025,2025-03-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-04-14T00:00:00Z,4.267,West Coast_2025,2025-04-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-09-01T00:00:00Z,4.148,West Coast_2025,2025-09-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-10-06T00:00:00Z,4.226,West Coast_2025,2025-10-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-12-29T00:00:00Z,3.731,West Coast_2025,2025-12-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-01-20T00:00:00Z,3.871,West Coast_2025,2025-01-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-07-07T00:00:00Z,4.075,West Coast_2025,2025-07-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-10-27T00:00:00Z,4.106,West Coast_2025,2025-10-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-01-27T00:00:00Z,3.881,West Coast_2025,2025-01-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-03-10T00:00:00Z,4.099,West Coast_2025,2025-03-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-03-31T00:00:00Z,4.181,West Coast_2025,2025-03-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-09-22T00:00:00Z,4.272,West Coast_2025,2025-09-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-10-13T00:00:00Z,4.213,West Coast_2025,2025-10-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2025-02-24T00:00:00Z,4.188,West Coast_2025,2025-02-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-08-25T00:00:00Z,4.352,California_2025,2025-08-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-10-13T00:00:00Z,4.457,California_2025,2025-10-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-03-10T00:00:00Z,4.481,California_2025,2025-03-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-05-12T00:00:00Z,4.648,California_2025,2025-05-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-06-16T00:00:00Z,4.427,California_2025,2025-06-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-02-10T00:00:00Z,4.392,California_2025,2025-02-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-03-17T00:00:00Z,4.432,California_2025,2025-03-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-07-07T00:00:00Z,4.328,California_2025,2025-07-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-07-14T00:00:00Z,4.28,California_2025,2025-07-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-10-27T00:00:00Z,4.358,California_2025,2025-10-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-12-29T00:00:00Z,4.042,California_2025,2025-12-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-04-14T00:00:00Z,4.666,California_2025,2025-04-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-07-21T00:00:00Z,4.257,California_2025,2025-07-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-11-03T00:00:00Z,4.434,California_2025,2025-11-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-12-08T00:00:00Z,4.273,California_2025,2025-12-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-06-02T00:00:00Z,4.549,California_2025,2025-06-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-11-24T00:00:00Z,4.404,California_2025,2025-11-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-09-22T00:00:00Z,4.468,California_2025,2025-09-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-01-06T00:00:00Z,4.154,California_2025,2025-01-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-02-17T00:00:00Z,4.603,California_2025,2025-02-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-10-06T00:00:00Z,4.452,California_2025,2025-10-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-01-20T00:00:00Z,4.212,California_2025,2025-01-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-01-27T00:00:00Z,4.221,California_2025,2025-01-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-06-09T00:00:00Z,4.479,California_2025,2025-06-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-06-23T00:00:00Z,4.444,California_2025,2025-06-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-08-11T00:00:00Z,4.266,California_2025,2025-08-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-08-18T00:00:00Z,4.271,California_2025,2025-08-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-12-15T00:00:00Z,4.163,California_2025,2025-12-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-03-03T00:00:00Z,4.533,California_2025,2025-03-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-05-19T00:00:00Z,4.691,California_2025,2025-05-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-02-03T00:00:00Z,4.253,California_2025,2025-02-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-04-21T00:00:00Z,4.614,California_2025,2025-04-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-01-13T00:00:00Z,4.161,California_2025,2025-01-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-03-24T00:00:00Z,4.418,California_2025,2025-03-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-03-31T00:00:00Z,4.585,California_2025,2025-03-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-08-04T00:00:00Z,4.27,California_2025,2025-08-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-11-17T00:00:00Z,4.476,California_2025,2025-11-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-12-01T00:00:00Z,4.357,California_2025,2025-12-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-02-24T00:00:00Z,4.606,California_2025,2025-02-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-05-05T00:00:00Z,4.552,California_2025,2025-05-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-05-26T00:00:00Z,4.626,California_2025,2025-05-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-06-30T00:00:00Z,4.36,California_2025,2025-06-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-07-28T00:00:00Z,4.234,California_2025,2025-07-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-09-15T00:00:00Z,4.468,California_2025,2025-09-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-12-22T00:00:00Z,4.076,California_2025,2025-12-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-04-28T00:00:00Z,4.588,California_2025,2025-04-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-11-10T00:00:00Z,4.5,California_2025,2025-11-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-04-07T00:00:00Z,4.731,California_2025,2025-04-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-09-01T00:00:00Z,4.397,California_2025,2025-09-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-09-08T00:00:00Z,4.422,California_2025,2025-09-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-09-29T00:00:00Z,4.446,California_2025,2025-09-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2025-10-20T00:00:00Z,4.426,California_2025,2025-10-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-04-14T00:00:00Z,3.83,West Coast without California_2025,2025-04-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-03-24T00:00:00Z,3.658,West Coast without California_2025,2025-03-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-05-05T00:00:00Z,3.721,West Coast without California_2025,2025-05-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-08-25T00:00:00Z,3.838,West Coast without California_2025,2025-08-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-11-24T00:00:00Z,3.702,West Coast without California_2025,2025-11-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-03-31T00:00:00Z,3.738,West Coast without California_2025,2025-03-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-07-21T00:00:00Z,3.765,West Coast without California_2025,2025-07-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-09-22T00:00:00Z,4.059,West Coast without California_2025,2025-09-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-10-13T00:00:00Z,3.949,West Coast without California_2025,2025-10-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-03-10T00:00:00Z,3.68,West Coast without California_2025,2025-03-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-08-04T00:00:00Z,3.754,West Coast without California_2025,2025-08-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-11-10T00:00:00Z,3.783,West Coast without California_2025,2025-11-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-01-06T00:00:00Z,3.399,West Coast without California_2025,2025-01-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-02-03T00:00:00Z,3.565,West Coast without California_2025,2025-02-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-04-07T00:00:00Z,3.869,West Coast without California_2025,2025-04-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-06-16T00:00:00Z,3.8,West Coast without California_2025,2025-06-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-06-23T00:00:00Z,3.855,West Coast without California_2025,2025-06-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-12-15T00:00:00Z,3.501,West Coast without California_2025,2025-12-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-01-20T00:00:00Z,3.5,West Coast without California_2025,2025-01-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-05-19T00:00:00Z,3.846,West Coast without California_2025,2025-05-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-12-01T00:00:00Z,3.672,West Coast without California_2025,2025-12-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-04-28T00:00:00Z,3.757,West Coast without California_2025,2025-04-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-09-01T00:00:00Z,3.877,West Coast without California_2025,2025-09-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-10-20T00:00:00Z,3.878,West Coast without California_2025,2025-10-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-01-27T00:00:00Z,3.511,West Coast without California_2025,2025-01-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-03-17T00:00:00Z,3.655,West Coast without California_2025,2025-03-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-11-17T00:00:00Z,3.746,West Coast without California_2025,2025-11-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-01-13T00:00:00Z,3.428,West Coast without California_2025,2025-01-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-03-03T00:00:00Z,3.711,West Coast without California_2025,2025-03-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-05-12T00:00:00Z,3.76,West Coast without California_2025,2025-05-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-07-14T00:00:00Z,3.78,West Coast without California_2025,2025-07-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-09-29T00:00:00Z,4.013,West Coast without California_2025,2025-09-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-11-03T00:00:00Z,3.791,West Coast without California_2025,2025-11-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-12-29T00:00:00Z,3.382,West Coast without California_2025,2025-12-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-02-17T00:00:00Z,3.729,West Coast without California_2025,2025-02-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-06-30T00:00:00Z,3.835,West Coast without California_2025,2025-06-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-10-06T00:00:00Z,3.982,West Coast without California_2025,2025-10-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-12-22T00:00:00Z,3.422,West Coast without California_2025,2025-12-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-04-21T00:00:00Z,3.787,West Coast without California_2025,2025-04-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-05-26T00:00:00Z,3.857,West Coast without California_2025,2025-05-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-06-09T00:00:00Z,3.8,West Coast without California_2025,2025-06-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-08-18T00:00:00Z,3.796,West Coast without California_2025,2025-08-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-09-15T00:00:00Z,4.063,West Coast without California_2025,2025-09-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-02-10T00:00:00Z,3.634,West Coast without California_2025,2025-02-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-09-08T00:00:00Z,3.946,West Coast without California_2025,2025-09-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-10-27T00:00:00Z,3.827,West Coast without California_2025,2025-10-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-02-24T00:00:00Z,3.73,West Coast without California_2025,2025-02-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-06-02T00:00:00Z,3.833,West Coast without California_2025,2025-06-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-07-07T00:00:00Z,3.798,West Coast without California_2025,2025-07-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-07-28T00:00:00Z,3.734,West Coast without California_2025,2025-07-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-08-11T00:00:00Z,3.777,West Coast without California_2025,2025-08-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2025-12-08T00:00:00Z,3.608,West Coast without California_2025,2025-12-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-07-06T00:00:00Z,3.777,US_2026,2026-07-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-08-10T00:00:00Z,4.006,US_2026,2026-08-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-10-19T00:00:00Z,4.284,US_2026,2026-10-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-01-05T00:00:00Z,2.796,US_2026,2026-01-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-01-19T00:00:00Z,2.806,US_2026,2026-01-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-02-16T00:00:00Z,2.924,US_2026,2026-02-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-03-23T00:00:00Z,3.961,US_2026,2026-03-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-05-25T00:00:00Z,4.475,US_2026,2026-05-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-06-01T00:00:00Z,4.305,US_2026,2026-06-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-09-07T00:00:00Z,4.157,US_2026,2026-09-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-03-02T00:00:00Z,3.015,US_2026,2026-03-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-03-09T00:00:00Z,3.502,US_2026,2026-03-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-04-20T00:00:00Z,4.044,US_2026,2026-04-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-10-05T00:00:00Z,4.354,US_2026,2026-10-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-03-16T00:00:00Z,3.72,US_2026,2026-03-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-06-15T00:00:00Z,4.052,US_2026,2026-06-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-08-24T00:00:00Z,4.085,US_2026,2026-08-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-12-07T00:00:00Z,3.464,US_2026,2026-12-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-05-11T00:00:00Z,4.5,US_2026,2026-05-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-09-14T00:00:00Z,4.319,US_2026,2026-09-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-09-28T00:00:00Z,4.465,US_2026,2026-09-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-10-26T00:00:00Z,4.269,US_2026,2026-10-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-11-30T00:00:00Z,3.505,US_2026,2026-11-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-01-26T00:00:00Z,2.853,US_2026,2026-01-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-06-29T00:00:00Z,3.831,US_2026,2026-06-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-07-13T00:00:00Z,3.855,US_2026,2026-07-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-07-27T00:00:00Z,4.096,US_2026,2026-07-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-02-23T00:00:00Z,2.937,US_2026,2026-02-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-04-13T00:00:00Z,4.123,US_2026,2026-04-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-04-27T00:00:00Z,4.123,US_2026,2026-04-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-03-30T00:00:00Z,3.99,US_2026,2026-03-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-05-18T00:00:00Z,4.49,US_2026,2026-05-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-06-22T00:00:00Z,3.914,US_2026,2026-06-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-07-20T00:00:00Z,4.001,US_2026,2026-07-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-08-17T00:00:00Z,4.049,US_2026,2026-08-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-08-31T00:00:00Z,4.071,US_2026,2026-08-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-11-16T00:00:00Z,3.805,US_2026,2026-11-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-01-12T00:00:00Z,2.779,US_2026,2026-01-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-02-09T00:00:00Z,2.902,US_2026,2026-02-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-08-03T00:00:00Z,4.079,US_2026,2026-08-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-09-21T00:00:00Z,4.478,US_2026,2026-09-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-11-23T00:00:00Z,3.642,US_2026,2026-11-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-02-02T00:00:00Z,2.867,US_2026,2026-02-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-04-06T00:00:00Z,4.12,US_2026,2026-04-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-06-08T00:00:00Z,4.146,US_2026,2026-06-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-10-12T00:00:00Z,4.331,US_2026,2026-10-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-11-02T00:00:00Z,4.153,US_2026,2026-11-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-05-04T00:00:00Z,4.452,US_2026,2026-05-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_NUS_DPG,retail_price,2026-11-09T00:00:00Z,3.995,US_2026,2026-11-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-05-25T00:00:00Z,4.304,East Coast_2026,2026-05-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-06-01T00:00:00Z,4.135,East Coast_2026,2026-06-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-09-14T00:00:00Z,4.191,East Coast_2026,2026-09-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-09-28T00:00:00Z,4.29,East Coast_2026,2026-09-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-04-06T00:00:00Z,4.0,East Coast_2026,2026-04-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-07-06T00:00:00Z,3.7,East Coast_2026,2026-07-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-07-13T00:00:00Z,3.765,East Coast_2026,2026-07-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-11-09T00:00:00Z,3.847,East Coast_2026,2026-11-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-01-26T00:00:00Z,2.801,East Coast_2026,2026-01-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-02-23T00:00:00Z,2.834,East Coast_2026,2026-02-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-07-20T00:00:00Z,3.924,East Coast_2026,2026-07-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-04-20T00:00:00Z,3.888,East Coast_2026,2026-04-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-08-10T00:00:00Z,3.884,East Coast_2026,2026-08-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-10-19T00:00:00Z,4.064,East Coast_2026,2026-10-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-11-16T00:00:00Z,3.707,East Coast_2026,2026-11-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-11-23T00:00:00Z,3.582,East Coast_2026,2026-11-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-06-15T00:00:00Z,3.913,East Coast_2026,2026-06-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-10-26T00:00:00Z,4.022,East Coast_2026,2026-10-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-03-16T00:00:00Z,3.577,East Coast_2026,2026-03-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-08-24T00:00:00Z,3.921,East Coast_2026,2026-08-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-01-12T00:00:00Z,2.741,East Coast_2026,2026-01-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-01-19T00:00:00Z,2.763,East Coast_2026,2026-01-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-04-13T00:00:00Z,3.954,East Coast_2026,2026-04-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-05-11T00:00:00Z,4.336,East Coast_2026,2026-05-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-03-09T00:00:00Z,3.363,East Coast_2026,2026-03-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-03-23T00:00:00Z,3.785,East Coast_2026,2026-03-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-05-18T00:00:00Z,4.305,East Coast_2026,2026-05-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-06-08T00:00:00Z,3.99,East Coast_2026,2026-06-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-06-22T00:00:00Z,3.777,East Coast_2026,2026-06-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-06-29T00:00:00Z,3.742,East Coast_2026,2026-06-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-09-21T00:00:00Z,4.285,East Coast_2026,2026-09-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-11-30T00:00:00Z,3.449,East Coast_2026,2026-11-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-01-05T00:00:00Z,2.778,East Coast_2026,2026-01-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-10-12T00:00:00Z,4.118,East Coast_2026,2026-10-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-11-02T00:00:00Z,3.936,East Coast_2026,2026-11-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-03-02T00:00:00Z,2.882,East Coast_2026,2026-03-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-10-05T00:00:00Z,4.147,East Coast_2026,2026-10-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-02-02T00:00:00Z,2.822,East Coast_2026,2026-02-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-02-16T00:00:00Z,2.833,East Coast_2026,2026-02-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-03-30T00:00:00Z,3.814,East Coast_2026,2026-03-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-05-04T00:00:00Z,4.251,East Coast_2026,2026-05-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-09-07T00:00:00Z,4.031,East Coast_2026,2026-09-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-02-09T00:00:00Z,2.822,East Coast_2026,2026-02-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-04-27T00:00:00Z,3.958,East Coast_2026,2026-04-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-07-27T00:00:00Z,3.997,East Coast_2026,2026-07-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-08-03T00:00:00Z,3.944,East Coast_2026,2026-08-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-08-17T00:00:00Z,3.863,East Coast_2026,2026-08-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-08-31T00:00:00Z,3.937,East Coast_2026,2026-08-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R10_DPG,retail_price,2026-12-07T00:00:00Z,3.425,East Coast_2026,2026-12-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-06-08T00:00:00Z,3.945,Midwest_2026,2026-06-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-07-20T00:00:00Z,3.78,Midwest_2026,2026-07-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-10-05T00:00:00Z,4.109,Midwest_2026,2026-10-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-11-09T00:00:00Z,3.868,Midwest_2026,2026-11-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-03-30T00:00:00Z,3.709,Midwest_2026,2026-03-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-05-11T00:00:00Z,4.405,Midwest_2026,2026-05-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-01-05T00:00:00Z,2.585,Midwest_2026,2026-01-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-05-25T00:00:00Z,4.352,Midwest_2026,2026-05-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-08-03T00:00:00Z,3.929,Midwest_2026,2026-08-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-08-10T00:00:00Z,3.816,Midwest_2026,2026-08-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-08-17T00:00:00Z,3.938,Midwest_2026,2026-08-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-08-24T00:00:00Z,3.934,Midwest_2026,2026-08-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-10-12T00:00:00Z,4.145,Midwest_2026,2026-10-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-07-06T00:00:00Z,3.531,Midwest_2026,2026-07-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-07-13T00:00:00Z,3.662,Midwest_2026,2026-07-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-08-31T00:00:00Z,3.847,Midwest_2026,2026-08-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-10-26T00:00:00Z,4.269,Midwest_2026,2026-10-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-04-06T00:00:00Z,3.771,Midwest_2026,2026-04-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-11-23T00:00:00Z,3.38,Midwest_2026,2026-11-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-01-19T00:00:00Z,2.648,Midwest_2026,2026-01-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-11-30T00:00:00Z,3.187,Midwest_2026,2026-11-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-02-09T00:00:00Z,2.688,Midwest_2026,2026-02-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-02-23T00:00:00Z,2.675,Midwest_2026,2026-02-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-03-09T00:00:00Z,3.276,Midwest_2026,2026-03-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-03-16T00:00:00Z,3.393,Midwest_2026,2026-03-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-09-21T00:00:00Z,4.386,Midwest_2026,2026-09-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-11-02T00:00:00Z,4.102,Midwest_2026,2026-11-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-01-26T00:00:00Z,2.693,Midwest_2026,2026-01-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-06-15T00:00:00Z,3.861,Midwest_2026,2026-06-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-07-27T00:00:00Z,3.882,Midwest_2026,2026-07-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-04-13T00:00:00Z,3.886,Midwest_2026,2026-04-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-04-27T00:00:00Z,3.884,Midwest_2026,2026-04-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-05-04T00:00:00Z,4.399,Midwest_2026,2026-05-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-06-29T00:00:00Z,3.625,Midwest_2026,2026-06-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-03-02T00:00:00Z,2.794,Midwest_2026,2026-03-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-03-23T00:00:00Z,3.684,Midwest_2026,2026-03-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-09-07T00:00:00Z,3.894,Midwest_2026,2026-09-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-10-19T00:00:00Z,4.145,Midwest_2026,2026-10-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-11-16T00:00:00Z,3.604,Midwest_2026,2026-11-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-12-07T00:00:00Z,3.166,Midwest_2026,2026-12-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-02-02T00:00:00Z,2.65,Midwest_2026,2026-02-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-05-18T00:00:00Z,4.399,Midwest_2026,2026-05-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-06-01T00:00:00Z,4.135,Midwest_2026,2026-06-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-09-14T00:00:00Z,4.091,Midwest_2026,2026-09-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-01-12T00:00:00Z,2.604,Midwest_2026,2026-01-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-09-28T00:00:00Z,4.291,Midwest_2026,2026-09-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-02-16T00:00:00Z,2.683,Midwest_2026,2026-02-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-04-20T00:00:00Z,3.789,Midwest_2026,2026-04-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R20_DPG,retail_price,2026-06-22T00:00:00Z,3.723,Midwest_2026,2026-06-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-02-02T00:00:00Z,2.444,Gulf Coast_2026,2026-02-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-03-02T00:00:00Z,2.644,Gulf Coast_2026,2026-03-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-06-08T00:00:00Z,3.643,Gulf Coast_2026,2026-06-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-02-16T00:00:00Z,2.482,Gulf Coast_2026,2026-02-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-08-17T00:00:00Z,3.622,Gulf Coast_2026,2026-08-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-11-16T00:00:00Z,3.293,Gulf Coast_2026,2026-11-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-02-09T00:00:00Z,2.476,Gulf Coast_2026,2026-02-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-09-28T00:00:00Z,3.924,Gulf Coast_2026,2026-09-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-07-06T00:00:00Z,3.343,Gulf Coast_2026,2026-07-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-01-05T00:00:00Z,2.372,Gulf Coast_2026,2026-01-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-06-15T00:00:00Z,3.521,Gulf Coast_2026,2026-06-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-02-23T00:00:00Z,2.532,Gulf Coast_2026,2026-02-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-03-16T00:00:00Z,3.412,Gulf Coast_2026,2026-03-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-05-11T00:00:00Z,3.953,Gulf Coast_2026,2026-05-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-05-18T00:00:00Z,3.951,Gulf Coast_2026,2026-05-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-08-31T00:00:00Z,3.618,Gulf Coast_2026,2026-08-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-04-06T00:00:00Z,3.787,Gulf Coast_2026,2026-04-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-05-04T00:00:00Z,3.902,Gulf Coast_2026,2026-05-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-07-27T00:00:00Z,3.69,Gulf Coast_2026,2026-07-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-09-07T00:00:00Z,3.685,Gulf Coast_2026,2026-09-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-06-22T00:00:00Z,3.437,Gulf Coast_2026,2026-06-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-11-30T00:00:00Z,3.065,Gulf Coast_2026,2026-11-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-03-30T00:00:00Z,3.59,Gulf Coast_2026,2026-03-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-04-20T00:00:00Z,3.617,Gulf Coast_2026,2026-04-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-11-02T00:00:00Z,3.636,Gulf Coast_2026,2026-11-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-03-09T00:00:00Z,3.109,Gulf Coast_2026,2026-03-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-08-10T00:00:00Z,3.543,Gulf Coast_2026,2026-08-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-12-07T00:00:00Z,3.003,Gulf Coast_2026,2026-12-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-05-25T00:00:00Z,3.989,Gulf Coast_2026,2026-05-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-09-21T00:00:00Z,3.972,Gulf Coast_2026,2026-09-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-01-12T00:00:00Z,2.375,Gulf Coast_2026,2026-01-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-10-19T00:00:00Z,3.784,Gulf Coast_2026,2026-10-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-01-26T00:00:00Z,2.455,Gulf Coast_2026,2026-01-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-08-24T00:00:00Z,3.638,Gulf Coast_2026,2026-08-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-10-12T00:00:00Z,3.851,Gulf Coast_2026,2026-10-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-10-26T00:00:00Z,3.702,Gulf Coast_2026,2026-10-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-11-09T00:00:00Z,3.481,Gulf Coast_2026,2026-11-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-03-23T00:00:00Z,3.604,Gulf Coast_2026,2026-03-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-06-29T00:00:00Z,3.321,Gulf Coast_2026,2026-06-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-09-14T00:00:00Z,3.852,Gulf Coast_2026,2026-09-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-01-19T00:00:00Z,2.397,Gulf Coast_2026,2026-01-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-07-13T00:00:00Z,3.423,Gulf Coast_2026,2026-07-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-07-20T00:00:00Z,3.588,Gulf Coast_2026,2026-07-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-08-03T00:00:00Z,3.604,Gulf Coast_2026,2026-08-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-10-05T00:00:00Z,3.911,Gulf Coast_2026,2026-10-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-04-13T00:00:00Z,3.741,Gulf Coast_2026,2026-04-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-04-27T00:00:00Z,3.675,Gulf Coast_2026,2026-04-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-06-01T00:00:00Z,3.804,Gulf Coast_2026,2026-06-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R30_DPG,retail_price,2026-11-23T00:00:00Z,3.125,Gulf Coast_2026,2026-11-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-05-25T00:00:00Z,4.557,Rocky Mountain_2026,2026-05-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-09-21T00:00:00Z,4.51,Rocky Mountain_2026,2026-09-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-01-12T00:00:00Z,2.422,Rocky Mountain_2026,2026-01-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-05-11T00:00:00Z,4.372,Rocky Mountain_2026,2026-05-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-06-29T00:00:00Z,3.715,Rocky Mountain_2026,2026-06-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-11-16T00:00:00Z,3.696,Rocky Mountain_2026,2026-11-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-03-02T00:00:00Z,2.758,Rocky Mountain_2026,2026-03-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-06-22T00:00:00Z,3.845,Rocky Mountain_2026,2026-06-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-07-06T00:00:00Z,3.661,Rocky Mountain_2026,2026-07-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-10-12T00:00:00Z,4.439,Rocky Mountain_2026,2026-10-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-11-23T00:00:00Z,3.502,Rocky Mountain_2026,2026-11-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-10-26T00:00:00Z,4.458,Rocky Mountain_2026,2026-10-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-02-16T00:00:00Z,2.737,Rocky Mountain_2026,2026-02-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-05-18T00:00:00Z,4.587,Rocky Mountain_2026,2026-05-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-07-13T00:00:00Z,3.823,Rocky Mountain_2026,2026-07-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-09-28T00:00:00Z,4.486,Rocky Mountain_2026,2026-09-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-10-05T00:00:00Z,4.417,Rocky Mountain_2026,2026-10-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-12-07T00:00:00Z,3.26,Rocky Mountain_2026,2026-12-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-02-02T00:00:00Z,2.569,Rocky Mountain_2026,2026-02-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-04-06T00:00:00Z,3.893,Rocky Mountain_2026,2026-04-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-06-01T00:00:00Z,4.329,Rocky Mountain_2026,2026-06-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-06-08T00:00:00Z,4.194,Rocky Mountain_2026,2026-06-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-01-05T00:00:00Z,2.403,Rocky Mountain_2026,2026-01-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-01-19T00:00:00Z,2.494,Rocky Mountain_2026,2026-01-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-06-15T00:00:00Z,4.104,Rocky Mountain_2026,2026-06-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-04-27T00:00:00Z,4.016,Rocky Mountain_2026,2026-04-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-02-23T00:00:00Z,2.662,Rocky Mountain_2026,2026-02-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-03-09T00:00:00Z,3.258,Rocky Mountain_2026,2026-03-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-03-16T00:00:00Z,3.637,Rocky Mountain_2026,2026-03-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-08-24T00:00:00Z,4.359,Rocky Mountain_2026,2026-08-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-11-30T00:00:00Z,3.362,Rocky Mountain_2026,2026-11-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-07-20T00:00:00Z,3.956,Rocky Mountain_2026,2026-07-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-07-27T00:00:00Z,4.083,Rocky Mountain_2026,2026-07-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-09-07T00:00:00Z,4.314,Rocky Mountain_2026,2026-09-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-05-04T00:00:00Z,4.359,Rocky Mountain_2026,2026-05-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-08-10T00:00:00Z,4.121,Rocky Mountain_2026,2026-08-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-08-31T00:00:00Z,4.266,Rocky Mountain_2026,2026-08-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-11-09T00:00:00Z,3.946,Rocky Mountain_2026,2026-11-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-01-26T00:00:00Z,2.536,Rocky Mountain_2026,2026-01-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-04-13T00:00:00Z,3.895,Rocky Mountain_2026,2026-04-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-03-23T00:00:00Z,3.85,Rocky Mountain_2026,2026-03-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-04-20T00:00:00Z,3.936,Rocky Mountain_2026,2026-04-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-08-03T00:00:00Z,4.139,Rocky Mountain_2026,2026-08-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-08-17T00:00:00Z,4.285,Rocky Mountain_2026,2026-08-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-03-30T00:00:00Z,3.917,Rocky Mountain_2026,2026-03-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-10-19T00:00:00Z,4.468,Rocky Mountain_2026,2026-10-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-11-02T00:00:00Z,4.213,Rocky Mountain_2026,2026-11-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-02-09T00:00:00Z,2.669,Rocky Mountain_2026,2026-02-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R40_DPG,retail_price,2026-09-14T00:00:00Z,4.438,Rocky Mountain_2026,2026-09-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-03-09T00:00:00Z,4.69,West Coast_2026,2026-03-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-03-16T00:00:00Z,4.987,West Coast_2026,2026-03-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-08-03T00:00:00Z,5.13,West Coast_2026,2026-08-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-06-08T00:00:00Z,5.358,West Coast_2026,2026-06-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-06-22T00:00:00Z,5.057,West Coast_2026,2026-06-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-08-31T00:00:00Z,5.206,West Coast_2026,2026-08-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-09-14T00:00:00Z,5.467,West Coast_2026,2026-09-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-02-16T00:00:00Z,4.045,West Coast_2026,2026-02-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-04-13T00:00:00Z,5.377,West Coast_2026,2026-04-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-08-24T00:00:00Z,5.147,West Coast_2026,2026-08-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-10-05T00:00:00Z,5.727,West Coast_2026,2026-10-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-10-19T00:00:00Z,5.557,West Coast_2026,2026-10-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-02-02T00:00:00Z,3.827,West Coast_2026,2026-02-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-05-25T00:00:00Z,5.569,West Coast_2026,2026-05-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-06-29T00:00:00Z,4.919,West Coast_2026,2026-06-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-08-10T00:00:00Z,5.075,West Coast_2026,2026-08-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-09-07T00:00:00Z,5.362,West Coast_2026,2026-09-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-11-16T00:00:00Z,4.933,West Coast_2026,2026-11-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-06-01T00:00:00Z,5.5,West Coast_2026,2026-06-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-03-02T00:00:00Z,4.16,West Coast_2026,2026-03-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-03-30T00:00:00Z,5.334,West Coast_2026,2026-03-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-05-18T00:00:00Z,5.605,West Coast_2026,2026-05-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-06-15T00:00:00Z,5.229,West Coast_2026,2026-06-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-11-30T00:00:00Z,4.693,West Coast_2026,2026-11-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-01-05T00:00:00Z,3.708,West Coast_2026,2026-01-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-01-26T00:00:00Z,3.705,West Coast_2026,2026-01-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-04-06T00:00:00Z,5.396,West Coast_2026,2026-04-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-07-13T00:00:00Z,4.832,West Coast_2026,2026-07-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-10-26T00:00:00Z,5.417,West Coast_2026,2026-10-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-07-06T00:00:00Z,4.831,West Coast_2026,2026-07-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-08-17T00:00:00Z,5.086,West Coast_2026,2026-08-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-04-27T00:00:00Z,5.412,West Coast_2026,2026-04-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-07-27T00:00:00Z,5.117,West Coast_2026,2026-07-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-11-23T00:00:00Z,4.805,West Coast_2026,2026-11-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-01-19T00:00:00Z,3.657,West Coast_2026,2026-01-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-10-12T00:00:00Z,5.639,West Coast_2026,2026-10-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-12-07T00:00:00Z,4.614,West Coast_2026,2026-12-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-02-09T00:00:00Z,3.938,West Coast_2026,2026-02-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-05-11T00:00:00Z,5.613,West Coast_2026,2026-05-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-01-12T00:00:00Z,3.649,West Coast_2026,2026-01-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-02-23T00:00:00Z,4.111,West Coast_2026,2026-02-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-04-20T00:00:00Z,5.32,West Coast_2026,2026-04-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-09-21T00:00:00Z,5.6,West Coast_2026,2026-09-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-11-02T00:00:00Z,5.296,West Coast_2026,2026-11-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-05-04T00:00:00Z,5.583,West Coast_2026,2026-05-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-07-20T00:00:00Z,4.983,West Coast_2026,2026-07-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-09-28T00:00:00Z,5.724,West Coast_2026,2026-09-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-03-23T00:00:00Z,5.262,West Coast_2026,2026-03-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R50_DPG,retail_price,2026-11-09T00:00:00Z,5.11,West Coast_2026,2026-11-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-02-09T00:00:00Z,4.314,California_2026,2026-02-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-04-27T00:00:00Z,5.785,California_2026,2026-04-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-08-31T00:00:00Z,5.52,California_2026,2026-08-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-09-07T00:00:00Z,5.678,California_2026,2026-09-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-10-19T00:00:00Z,6.031,California_2026,2026-10-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-08-24T00:00:00Z,5.45,California_2026,2026-08-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-04-20T00:00:00Z,5.648,California_2026,2026-04-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-06-08T00:00:00Z,5.696,California_2026,2026-06-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-01-05T00:00:00Z,4.034,California_2026,2026-01-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-09-14T00:00:00Z,5.827,California_2026,2026-09-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-10-12T00:00:00Z,6.104,California_2026,2026-10-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-11-30T00:00:00Z,5.187,California_2026,2026-11-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-01-19T00:00:00Z,3.977,California_2026,2026-01-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-06-29T00:00:00Z,5.245,California_2026,2026-06-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-10-26T00:00:00Z,5.888,California_2026,2026-10-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-03-23T00:00:00Z,5.65,California_2026,2026-03-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-01-12T00:00:00Z,3.978,California_2026,2026-01-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-02-16T00:00:00Z,4.417,California_2026,2026-02-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-08-03T00:00:00Z,5.495,California_2026,2026-08-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-12-07T00:00:00Z,5.132,California_2026,2026-12-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-02-02T00:00:00Z,4.177,California_2026,2026-02-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-04-06T00:00:00Z,5.769,California_2026,2026-04-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-05-11T00:00:00Z,5.969,California_2026,2026-05-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-07-06T00:00:00Z,5.175,California_2026,2026-07-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-11-09T00:00:00Z,5.562,California_2026,2026-11-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-04-13T00:00:00Z,5.731,California_2026,2026-04-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-05-04T00:00:00Z,5.959,California_2026,2026-05-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-10-05T00:00:00Z,6.227,California_2026,2026-10-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-11-16T00:00:00Z,5.387,California_2026,2026-11-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-03-02T00:00:00Z,4.475,California_2026,2026-03-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-03-09T00:00:00Z,5.093,California_2026,2026-03-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-03-16T00:00:00Z,5.383,California_2026,2026-03-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-06-01T00:00:00Z,5.853,California_2026,2026-06-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-06-15T00:00:00Z,5.554,California_2026,2026-06-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-08-10T00:00:00Z,5.428,California_2026,2026-08-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-11-02T00:00:00Z,5.748,California_2026,2026-11-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-06-22T00:00:00Z,5.387,California_2026,2026-06-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-07-20T00:00:00Z,5.354,California_2026,2026-07-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-11-23T00:00:00Z,5.274,California_2026,2026-11-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-01-26T00:00:00Z,4.04,California_2026,2026-01-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-02-23T00:00:00Z,4.441,California_2026,2026-02-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-05-25T00:00:00Z,5.911,California_2026,2026-05-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-09-28T00:00:00Z,6.189,California_2026,2026-09-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-07-27T00:00:00Z,5.489,California_2026,2026-07-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-08-17T00:00:00Z,5.397,California_2026,2026-08-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-09-21T00:00:00Z,6.003,California_2026,2026-09-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-03-30T00:00:00Z,5.711,California_2026,2026-03-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-05-18T00:00:00Z,5.957,California_2026,2026-05-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_SCA_DPG,retail_price,2026-07-13T00:00:00Z,5.2,California_2026,2026-07-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-05-25T00:00:00Z,5.162,West Coast without California_2026,2026-05-25
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-03-02T00:00:00Z,3.791,West Coast without California_2026,2026-03-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-03-16T00:00:00Z,4.521,West Coast without California_2026,2026-03-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-01-05T00:00:00Z,3.343,West Coast without California_2026,2026-01-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-02-09T00:00:00Z,3.497,West Coast without California_2026,2026-02-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-03-23T00:00:00Z,4.797,West Coast without California_2026,2026-03-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-06-29T00:00:00Z,4.534,West Coast without California_2026,2026-06-29
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-04-20T00:00:00Z,4.929,West Coast without California_2026,2026-04-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-05-04T00:00:00Z,5.135,West Coast without California_2026,2026-05-04
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-08-24T00:00:00Z,4.776,West Coast without California_2026,2026-08-24
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-11-30T00:00:00Z,4.131,West Coast without California_2026,2026-11-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-03-09T00:00:00Z,4.215,West Coast without California_2026,2026-03-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-05-18T00:00:00Z,5.186,West Coast without California_2026,2026-05-18
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-08-31T00:00:00Z,4.823,West Coast without California_2026,2026-08-31
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-07-20T00:00:00Z,4.541,West Coast without California_2026,2026-07-20
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-09-28T00:00:00Z,5.153,West Coast without California_2026,2026-09-28
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-11-02T00:00:00Z,4.771,West Coast without California_2026,2026-11-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-05-11T00:00:00Z,5.189,West Coast without California_2026,2026-05-11
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-07-27T00:00:00Z,4.662,West Coast without California_2026,2026-07-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-01-26T00:00:00Z,3.313,West Coast without California_2026,2026-01-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-02-23T00:00:00Z,3.723,West Coast without California_2026,2026-02-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-10-19T00:00:00Z,5.007,West Coast without California_2026,2026-10-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-12-07T00:00:00Z,4.037,West Coast without California_2026,2026-12-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-04-13T00:00:00Z,4.956,West Coast without California_2026,2026-04-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-06-08T00:00:00Z,4.955,West Coast without California_2026,2026-06-08
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-07-13T00:00:00Z,4.393,West Coast without California_2026,2026-07-13
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-08-03T00:00:00Z,4.685,West Coast without California_2026,2026-08-03
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-09-21T00:00:00Z,5.106,West Coast without California_2026,2026-09-21
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-04-27T00:00:00Z,4.967,West Coast without California_2026,2026-04-27
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-11-09T00:00:00Z,4.584,West Coast without California_2026,2026-11-09
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-11-23T00:00:00Z,4.272,West Coast without California_2026,2026-11-23
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-03-30T00:00:00Z,4.875,West Coast without California_2026,2026-03-30
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-07-06T00:00:00Z,4.422,West Coast without California_2026,2026-07-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-08-10T00:00:00Z,4.643,West Coast without California_2026,2026-08-10
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-01-12T00:00:00Z,3.28,West Coast without California_2026,2026-01-12
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-01-19T00:00:00Z,3.295,West Coast without California_2026,2026-01-19
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-04-06T00:00:00Z,4.951,West Coast without California_2026,2026-04-06
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-10-05T00:00:00Z,5.116,West Coast without California_2026,2026-10-05
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-02-02T00:00:00Z,3.415,West Coast without California_2026,2026-02-02
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-06-01T00:00:00Z,5.08,West Coast without California_2026,2026-06-01
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-09-14T00:00:00Z,5.026,West Coast without California_2026,2026-09-14
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-10-26T00:00:00Z,4.868,West Coast without California_2026,2026-10-26
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-11-16T00:00:00Z,4.405,West Coast without California_2026,2026-11-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-06-15T00:00:00Z,4.844,West Coast without California_2026,2026-06-15
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-09-07T00:00:00Z,4.975,West Coast without California_2026,2026-09-07
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-02-16T00:00:00Z,3.608,West Coast without California_2026,2026-02-16
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-06-22T00:00:00Z,4.665,West Coast without California_2026,2026-06-22
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-08-17T00:00:00Z,4.706,West Coast without California_2026,2026-08-17
+eia_regional_retail_fuel_prices,eia:EMM_EPMR_PTE_R5XCA_DPG,retail_price,2026-10-12T00:00:00Z,5.071,West Coast without California_2026,2026-10-12

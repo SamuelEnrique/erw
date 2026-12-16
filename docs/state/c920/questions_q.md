@@ -71,3 +71,8 @@ A question the tables cannot answer is refused by name in its answer; none is dr
 298. **How many tons of CO2 does an average home's electricity put out in a year, in the cleanest and dirtiest states?** Who: someone who wants a number for their own home. Against: the US average home. Belief: that a home's electricity is clean or dirty the same everywhere.
 299. **Was the busiest day of 2026 on the lower 48's grid busier than any day before it?** Who: someone who reads that demand is breaking records. Against: every year held. Belief: that each year sets a new record.
 300. **How much more electricity does the country use on the first working day after New Year than on New Year's Day itself?** Who: someone going back to work on 2 January. Against: New Year's Day and an ordinary January weekday. Belief: that the country is back to normal at once.
+
+## Found after these were committed, while the answers were being written (02:25 UTC)
+
+- q293 repeats q89 and q106 (the West Coast's gasoline against the Gulf Coast's): the topic search before writing missed them, because it looked for "California" and "region", not "West Coast". The question stands as committed; it is answered with this year's weeks and is not sent to the readers.
+- q297 (a business against a home) is near q224 (a home against a factory) and q86 (how businesses' prices moved). It asks a different comparison and stands.
