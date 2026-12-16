@@ -1,0 +1,231 @@
+ok   gas bill: AK gas as route 1: said 325.8473407885025, figure 325.8473407885025
+ok   gas bill: AK electricity as route 1: said 210.5803094382547, figure 210.5803094382547
+ok   gas bill: AL gas as route 1: said 151.26379111064412, figure 151.26379111064412
+ok   gas bill: AL electricity as route 1: said 216.8475572805437, figure 216.8475572805437
+ok   gas bill: AR gas as route 1: said 192.1598060229249, figure 192.1598060229249
+ok   gas bill: AR electricity as route 1: said 152.33838996304615, figure 152.33838996304615
+ok   gas bill: AZ gas as route 1: said 72.39005319636796, figure 72.39005319636796
+ok   gas bill: AZ electricity as route 1: said 117.84299543523281, figure 117.84299543523281
+ok   gas bill: CA gas as route 1: said 108.60592637651597, figure 108.60592637651597
+ok   gas bill: CA electricity as route 1: said 182.85718537422719, figure 182.85718537422719
+ok   gas bill: CO gas as route 1: said 110.73525526579222, figure 110.73525526579222
+ok   gas bill: CO electricity as route 1: said 112.55456906039186, figure 112.55456906039186
+ok   gas bill: CT gas as route 1: said 317.38515711818343, figure 317.38515711818343
+ok   gas bill: CT electricity as route 1: said 245.30519960056824, figure 245.30519960056824
+ok   gas bill: DC gas as route 1: said 255.51852358346196, figure 255.51852358346196
+ok   gas bill: DC electricity as route 1: said 188.03322517530523, figure 188.03322517530523
+ok   gas bill: DE gas as route 1: said 243.61147839935515, figure 243.61147839935515
+ok   gas bill: DE electricity as route 1: said 192.66829843426711, figure 192.66829843426711
+ok   gas bill: GA gas as route 1: said 220.95474519173536, figure 220.95474519173536
+ok   gas bill: GA electricity as route 1: said 180.3131684583112, figure 180.3131684583112
+ok   gas bill: HI gas as route 1: said 105.62954164337619, figure 105.62954164337619
+ok   gas bill: HI electricity as route 1: said 222.30578062146262, figure 222.30578062146262
+ok   gas bill: IA gas as route 1: said 134.8452814157248, figure 134.8452814157248
+ok   gas bill: IA electricity as route 1: said 138.35381519833044, figure 138.35381519833044
+ok   gas bill: ID gas as route 1: said 79.81140566708305, figure 79.81140566708305
+ok   gas bill: ID electricity as route 1: said 142.70980622667116, figure 142.70980622667116
+ok   gas bill: IL gas as route 1: said 203.90412343291035, figure 203.90412343291035
+ok   gas bill: IL electricity as route 1: said 132.89228400033096, figure 132.89228400033096
+ok   gas bill: IN gas as route 1: said 167.65399125439424, figure 167.65399125439424
+ok   gas bill: IN electricity as route 1: said 192.12454339091306, figure 192.12454339091306
+ok   gas bill: KS gas as route 1: said 177.68351108218639, figure 177.68351108218639
+ok   gas bill: KS electricity as route 1: said 143.53211947826807, figure 143.53211947826807
+ok   gas bill: KY gas as route 1: said 193.5186590606388, figure 193.5186590606388
+ok   gas bill: KY electricity as route 1: said 208.97627362105942, figure 208.97627362105942
+ok   gas bill: MA gas as route 1: said 402.14448359668114, figure 402.14448359668114
+ok   gas bill: MA electricity as route 1: said 223.3684546285349, figure 223.3684546285349
+ok   gas bill: MD gas as route 1: said 240.5956599510061, figure 240.5956599510061
+ok   gas bill: MD electricity as route 1: said 271.40852349298876, figure 271.40852349298876
+ok   gas bill: ME gas as route 1: said 315.92267789434504, figure 315.92267789434504
+ok   gas bill: ME electricity as route 1: said 181.29360514182528, figure 181.29360514182528
+ok   gas bill: MI gas as route 1: said 204.3558052423574, figure 204.3558052423574
+ok   gas bill: MI electricity as route 1: said 139.79656825868992, figure 139.79656825868992
+ok   gas bill: MN gas as route 1: said 198.16781347886538, figure 198.16781347886538
+ok   gas bill: MN electricity as route 1: said 133.270701596089, figure 133.270701596089
+ok   gas bill: MO gas as route 1: said 227.35248363285606, figure 227.35248363285606
+ok   gas bill: MO electricity as route 1: said 158.6905978873094, figure 158.6905978873094
+ok   gas bill: MS gas as route 1: said 148.48816500530523, figure 148.48816500530523
+ok   gas bill: MS electricity as route 1: said 180.50962122800308, figure 180.50962122800308
+ok   gas bill: MT gas as route 1: said 92.33051808472827, figure 92.33051808472827
+ok   gas bill: MT electricity as route 1: said 141.32359397928772, figure 141.32359397928772
+ok   gas bill: NC gas as route 1: said 223.95431726177742, figure 223.95431726177742
+ok   gas bill: NC electricity as route 1: said 184.8145369622306, figure 184.8145369622306
+ok   gas bill: ND gas as route 1: said 136.25801489177928, figure 136.25801489177928
+ok   gas bill: ND electricity as route 1: said 172.32501342457624, figure 172.32501342457624
+ok   gas bill: NE gas as route 1: said 137.0512406542848, figure 137.0512406542848
+ok   gas bill: NE electricity as route 1: said 133.63026546388696, figure 133.63026546388696
+ok   gas bill: NH gas as route 1: said 271.846399067631, figure 271.846399067631
+ok   gas bill: NH electricity as route 1: said 213.43078482406634, figure 213.43078482406634
+ok   gas bill: NJ gas as route 1: said 263.1585116270552, figure 263.1585116270552
+ok   gas bill: NJ electricity as route 1: said 174.18070151710523, figure 174.18070151710523
+ok   gas bill: NV gas as route 1: said 66.49099523124825, figure 66.49099523124825
+ok   gas bill: NV electricity as route 1: said 96.82112834786638, figure 96.82112834786638
+ok   gas bill: NY gas as route 1: said 318.70814366054304, figure 318.70814366054304
+ok   gas bill: NY electricity as route 1: said 191.07495877750043, figure 191.07495877750043
+ok   gas bill: OH gas as route 1: said 200.67495292676568, figure 200.67495292676568
+ok   gas bill: OH electricity as route 1: said 195.28396639319533, figure 195.28396639319533
+ok   gas bill: OK gas as route 1: said 142.94247646764586, figure 142.94247646764586
+ok   gas bill: OK electricity as route 1: said 152.01411756208384, figure 152.01411756208384
+ok   gas bill: OR gas as route 1: said 139.5965023619675, figure 139.5965023619675
+ok   gas bill: OR electricity as route 1: said 166.82935284601064, figure 166.82935284601064
+ok   gas bill: PA gas as route 1: said 269.58066712096036, figure 269.58066712096036
+ok   gas bill: PA electricity as route 1: said 228.01803850577087, figure 228.01803850577087
+ok   gas bill: RI gas as route 1: said 299.0234085205121, figure 299.0234085205121
+ok   gas bill: RI electricity as route 1: said 190.77903939801865, figure 190.77903939801865
+ok   gas bill: SC gas as route 1: said 169.37826304081355, figure 169.37826304081355
+ok   gas bill: SC electricity as route 1: said 197.60462155985968, figure 197.60462155985968
+ok   gas bill: SD gas as route 1: said 116.71494720198768, figure 116.71494720198768
+ok   gas bill: SD electricity as route 1: said 172.3072065902181, figure 172.3072065902181
+ok   gas bill: TN gas as route 1: said 164.6522369656741, figure 164.6522369656741
+ok   gas bill: TN electricity as route 1: said 179.4153413989932, figure 179.4153413989932
+ok   gas bill: TX gas as route 1: said 144.0716445912892, figure 144.0716445912892
+ok   gas bill: TX electricity as route 1: said 170.26898624476405, figure 170.26898624476405
+ok   gas bill: UT gas as route 1: said 125.81343753824952, figure 125.81343753824952
+ok   gas bill: UT electricity as route 1: said 96.72124037830451, figure 96.72124037830451
+ok   gas bill: VA gas as route 1: said 240.84366252272014, figure 240.84366252272014
+ok   gas bill: VA electricity as route 1: said 239.5127938927306, figure 239.5127938927306
+ok   gas bill: VT gas as route 1: said 259.6247822034928, figure 259.6247822034928
+ok   gas bill: VT electricity as route 1: said 183.95902334414762, figure 183.95902334414762
+ok   gas bill: WA gas as route 1: said 174.5496319460141, figure 174.5496319460141
+ok   gas bill: WA electricity as route 1: said 175.18685164458591, figure 175.18685164458591
+ok   gas bill: WI gas as route 1: said 179.91345156004914, figure 179.91345156004914
+ok   gas bill: WI electricity as route 1: said 142.73958874797478, figure 142.73958874797478
+ok   gas bill: WV gas as route 1: said 201.9758640876524, figure 201.9758640876524
+ok   gas bill: WV electricity as route 1: said 239.64001706580007, figure 239.64001706580007
+ok   gas bill: WY gas as route 1: said 129.42519784234457, figure 129.42519784234457
+ok   gas bill: WY electricity as route 1: said 142.93966660266082, figure 142.93966660266082
+ok   gas bill: US gas as route 1: said 184.45007277900328, figure 184.45007277900328
+ok   gas bill: US electricity as route 1: said 175.09527703183036, figure 175.09527703183036
+ok   gas bill: 47 states and DC: said 48, figure 48
+ok   gas bill: no January gas figure: said ['FL', 'LA', 'NM'], figure ['FL', 'LA', 'NM']
+ok   gas bill: US gas $184: said 184, figure 184
+ok   gas bill: US electricity $175: said 175, figure 175
+ok   gas bill: OH $201 and $195: said 201195, figure 201195
+ok   gas bill: MA $402 and $223: said 402223, figure 402223
+ok   gas bill: TX $144 and $170: said 144170, figure 144170
+ok   gas bill: 24 states and DC with gas the bigger: said (25, True), figure (25, True)
+ok   gas bill: the list as route 1: said 'AK,AR,CT,DC,DE,GA,IL,KS,MA,ME,MI,MN,MO,NC,NE,NH,NJ,NY,OH,PA,RI,UT,VA,VT,WI', figure 'AK,AR,CT,DC,DE,GA,IL,KS,MA,ME,MI,MN,MO,NC,NE,NH,NJ,NY,OH,PA,RI,UT,VA,VT,WI'
+ok   gas bill: 74 million homes with gas: said 74, figure 74
+ok   gas bill: about half of homes (51%): said 51, figure 51
+ok   gas bill: share as route 1: said 50.96921805250575, figure 50.96921805250575
+ok   gas bill: widest gap Massachusetts: said 'MA', figure 'MA'
+ok   gas bill: +$179: said 179, figure 179
+note gas bill: electricity the bigger by most in HI, -$117; gas the biggest bill MA
+note gas bill map: measure 3, gas as a share of the two bills together, is not drawn: it gives the same sign as measure 1, and the two drawn give the dollars
+ok   gas bill map: Massachusetts the largest gas bill: said 'MA', figure 'MA'
+ok   homes and businesses: 50 states and DC: said 51, figure 51
+ok   homes and businesses: RES AK as route 1: said 26.11127993939913, figure 26.11127993939913
+ok   homes and businesses: COM AK as route 1: said 22.345737712978014, figure 22.345737712978014
+ok   homes and businesses: RES AL as route 1: said 16.090653874023438, figure 16.090653874023438
+ok   homes and businesses: COM AL as route 1: said 14.601829965588442, figure 14.601829965588442
+ok   homes and businesses: RES AR as route 1: said 12.869541072206875, figure 12.869541072206875
+ok   homes and businesses: COM AR as route 1: said 10.759686043051005, figure 10.759686043051005
+ok   homes and businesses: RES AZ as route 1: said 15.259367043993663, figure 15.259367043993663
+ok   homes and businesses: COM AZ as route 1: said 12.451372621929341, figure 12.451372621929341
+ok   homes and businesses: RES CA as route 1: said 31.352352711953664, figure 31.352352711953664
+ok   homes and businesses: COM CA as route 1: said 26.16417141232366, figure 26.16417141232366
+ok   homes and businesses: RES CO as route 1: said 15.693459361174305, figure 15.693459361174305
+ok   homes and businesses: COM CO as route 1: said 12.370619066060005, figure 12.370619066060005
+ok   homes and businesses: RES CT as route 1: said 29.3110379087422, figure 29.3110379087422
+ok   homes and businesses: COM CT as route 1: said 22.921269692334793, figure 22.921269692334793
+ok   homes and businesses: RES DC as route 1: said 21.920332818314602, figure 21.920332818314602
+ok   homes and businesses: COM DC as route 1: said 20.425249453582484, figure 20.425249453582484
+ok   homes and businesses: RES DE as route 1: said 17.149242539806828, figure 17.149242539806828
+ok   homes and businesses: COM DE as route 1: said 12.678434208263067, figure 12.678434208263067
+ok   homes and businesses: RES FL as route 1: said 15.213687793409246, figure 15.213687793409246
+ok   homes and businesses: COM FL as route 1: said 11.53463123512805, figure 11.53463123512805
+ok   homes and businesses: RES GA as route 1: said 14.739997131750027, figure 14.739997131750027
+ok   homes and businesses: COM GA as route 1: said 11.53380848261684, figure 11.53380848261684
+ok   homes and businesses: RES HI as route 1: said 40.39573990810514, figure 40.39573990810514
+ok   homes and businesses: COM HI as route 1: said 36.30834220601944, figure 36.30834220601944
+ok   homes and businesses: RES IA as route 1: said 13.625144679395618, figure 13.625144679395618
+ok   homes and businesses: COM IA as route 1: said 10.841132505748265, figure 10.841132505748265
+ok   homes and businesses: RES ID as route 1: said 11.831014059274663, figure 11.831014059274663
+ok   homes and businesses: COM ID as route 1: said 9.288591650760157, figure 9.288591650760157
+ok   homes and businesses: RES IL as route 1: said 17.668134976422614, figure 17.668134976422614
+ok   homes and businesses: COM IL as route 1: said 13.098760318385512, figure 13.098760318385512
+ok   homes and businesses: RES IN as route 1: said 15.961796458268816, figure 15.961796458268816
+ok   homes and businesses: COM IN as route 1: said 13.70201693662816, figure 13.70201693662816
+ok   homes and businesses: RES KS as route 1: said 14.435897195316311, figure 14.435897195316311
+ok   homes and businesses: COM KS as route 1: said 11.187344769175304, figure 11.187344769175304
+ok   homes and businesses: RES KY as route 1: said 13.135284378576623, figure 13.135284378576623
+ok   homes and businesses: COM KY as route 1: said 11.752664183777801, figure 11.752664183777801
+ok   homes and businesses: RES LA as route 1: said 12.516220347350517, figure 12.516220347350517
+ok   homes and businesses: COM LA as route 1: said 11.18953477624946, figure 11.18953477624946
+ok   homes and businesses: RES MA as route 1: said 30.4050690579159, figure 30.4050690579159
+ok   homes and businesses: COM MA as route 1: said 23.09893927535186, figure 23.09893927535186
+ok   homes and businesses: RES MD as route 1: said 19.52636246940953, figure 19.52636246940953
+ok   homes and businesses: COM MD as route 1: said 14.718930920295886, figure 14.718930920295886
+ok   homes and businesses: RES ME as route 1: said 27.693850577385536, figure 27.693850577385536
+ok   homes and businesses: COM ME as route 1: said 20.863347286259305, figure 20.863347286259305
+ok   homes and businesses: RES MI as route 1: said 20.03151702787548, figure 20.03151702787548
+ok   homes and businesses: COM MI as route 1: said 14.48301503024733, figure 14.48301503024733
+ok   homes and businesses: RES MN as route 1: said 15.82582532346421, figure 15.82582532346421
+ok   homes and businesses: COM MN as route 1: said 12.352260553499871, figure 12.352260553499871
+ok   homes and businesses: RES MO as route 1: said 13.29951410630452, figure 13.29951410630452
+ok   homes and businesses: COM MO as route 1: said 10.459644579899322, figure 10.459644579899322
+ok   homes and businesses: RES MS as route 1: said 14.02762688499451, figure 14.02762688499451
+ok   homes and businesses: COM MS as route 1: said 13.198948292556526, figure 13.198948292556526
+ok   homes and businesses: RES MT as route 1: said 12.994418834816898, figure 12.994418834816898
+ok   homes and businesses: COM MT as route 1: said 11.881822479300952, figure 11.881822479300952
+ok   homes and businesses: RES NC as route 1: said 13.996939293040914, figure 13.996939293040914
+ok   homes and businesses: COM NC as route 1: said 10.218251718677621, figure 10.218251718677621
+ok   homes and businesses: RES ND as route 1: said 11.815060332795913, figure 11.815060332795913
+ok   homes and businesses: COM ND as route 1: said 7.365772824370444, figure 7.365772824370444
+ok   homes and businesses: RES NE as route 1: said 12.05442579150144, figure 12.05442579150144
+ok   homes and businesses: COM NE as route 1: said 8.504814310530891, figure 8.504814310530891
+ok   homes and businesses: RES NH as route 1: said 24.52791688228755, figure 24.52791688228755
+ok   homes and businesses: COM NH as route 1: said 20.10697317303063, figure 20.10697317303063
+ok   homes and businesses: RES NJ as route 1: said 22.4852491588652, figure 22.4852491588652
+ok   homes and businesses: COM NJ as route 1: said 16.52694211385724, figure 16.52694211385724
+ok   homes and businesses: RES NM as route 1: said 14.846840329969817, figure 14.846840329969817
+ok   homes and businesses: COM NM as route 1: said 11.004982772481807, figure 11.004982772481807
+ok   homes and businesses: RES NV as route 1: said 13.264056014563959, figure 13.264056014563959
+ok   homes and businesses: COM NV as route 1: said 9.20683958595607, figure 9.20683958595607
+ok   homes and businesses: RES NY as route 1: said 26.39362473355544, figure 26.39362473355544
+ok   homes and businesses: COM NY as route 1: said 20.966681418381178, figure 20.966681418381178
+ok   homes and businesses: RES OH as route 1: said 16.90400098769012, figure 16.90400098769012
+ok   homes and businesses: COM OH as route 1: said 11.582849638715823, figure 11.582849638715823
+ok   homes and businesses: RES OK as route 1: said 13.205132831079172, figure 13.205132831079172
+ok   homes and businesses: COM OK as route 1: said 9.083424051090656, figure 9.083424051090656
+ok   homes and businesses: RES OR as route 1: said 15.463070848448552, figure 15.463070848448552
+ok   homes and businesses: COM OR as route 1: said 9.796040551799486, figure 9.796040551799486
+ok   homes and businesses: RES PA as route 1: said 19.291692865798634, figure 19.291692865798634
+ok   homes and businesses: COM PA as route 1: said 12.421054821208008, figure 12.421054821208008
+ok   homes and businesses: RES RI as route 1: said 29.48041901018251, figure 29.48041901018251
+ok   homes and businesses: COM RI as route 1: said 23.394135256189326, figure 23.394135256189326
+ok   homes and businesses: RES SC as route 1: said 15.116651534121043, figure 15.116651534121043
+ok   homes and businesses: COM SC as route 1: said 11.178426317782801, figure 11.178426317782801
+ok   homes and businesses: RES SD as route 1: said 13.323570654423047, figure 13.323570654423047
+ok   homes and businesses: COM SD as route 1: said 10.607209544879623, figure 10.607209544879623
+ok   homes and businesses: RES TN as route 1: said 13.21870858839083, figure 13.21870858839083
+ok   homes and businesses: COM TN as route 1: said 12.8743566839441, figure 12.8743566839441
+ok   homes and businesses: RES TX as route 1: said 15.395832384043368, figure 15.395832384043368
+ok   homes and businesses: COM TX as route 1: said 8.56533783309717, figure 8.56533783309717
+ok   homes and businesses: RES UT as route 1: said 13.015629999085235, figure 13.015629999085235
+ok   homes and businesses: COM UT as route 1: said 10.062096347703164, figure 10.062096347703164
+ok   homes and businesses: RES VA as route 1: said 15.282303183252868, figure 15.282303183252868
+ok   homes and businesses: COM VA as route 1: said 9.947779004607593, figure 9.947779004607593
+ok   homes and businesses: RES VT as route 1: said 22.78801091999801, figure 22.78801091999801
+ok   homes and businesses: COM VT as route 1: said 19.78194239502432, figure 19.78194239502432
+ok   homes and businesses: RES WA as route 1: said 13.170652601427, figure 13.170652601427
+ok   homes and businesses: COM WA as route 1: said 10.968449591984946, figure 10.968449591984946
+ok   homes and businesses: RES WI as route 1: said 18.07980473247162, figure 18.07980473247162
+ok   homes and businesses: COM WI as route 1: said 13.06478212250558, figure 13.06478212250558
+ok   homes and businesses: RES WV as route 1: said 15.38688611653994, figure 15.38688611653994
+ok   homes and businesses: COM WV as route 1: said 11.731697606163143, figure 11.731697606163143
+ok   homes and businesses: RES WY as route 1: said 13.367609783729867, figure 13.367609783729867
+ok   homes and businesses: COM WY as route 1: said 9.533040160640317, figure 9.533040160640317
+ok   homes and businesses: RES US as route 1: said 17.235649681525917, figure 17.235649681525917
+ok   homes and businesses: COM US as route 1: said 13.366493507397752, figure 13.366493507397752
+ok   homes and businesses: business dearer in no state: said 0, figure 0
+ok   homes and businesses: US 17.2 and 13.4: said (17.2, 13.4), figure (17.2, 13.4)
+ok   homes and businesses: OH 16.9 and 11.6: said (16.9, 11.6), figure (16.9, 11.6)
+ok   homes and businesses: MA 30.4 and 23.1: said (30.4, 23.1), figure (30.4, 23.1)
+ok   homes and businesses: a business account 7.3 times a home's use: said 7.3, figure 7.3
+ok   homes and businesses: use ratio as route 1: said 7.327545036994906, figure 7.327545036994903
+ok   homes and businesses: 77 MWh and 10.5: said (77, 10.5), figure (77, 10.5)
+ok   homes and businesses: widest gap Massachusetts: said 'MA', figure 'MA'
+ok   homes and businesses: narrowest Tennessee: said 'TN', figure 'TN'
+note homes and businesses: by percent, widest TX +80%, narrowest TN +2.7%; US +29%
+note homes and businesses map: measure 3, the home price alone, is not drawn: it does not show the comparison

@@ -1032,3 +1032,25 @@ DRAW_ONLY_172 = (" drawing only ", " draws only ", " drew only ", " draw only ",
                  " drawing power only ", " draws power only ", " drew power only ")
 ONLY_WORDS = ONLY_WORDS + DRAW_ONLY_172
 MATCH[0] = tuple(MATCH[0]) + DRAW_ONLY_172
+
+
+# chain 910 (session 23186, the sixteenth thirty's rb04, "Running around the clock at ERCOT's Houston hub over the first half of 2025, what did
+# a 60 MW load pay at real-time prices, and how many tons of CO2 came with it?", refused for naming Houston). Two mends. Houston is a place
+# this answer reads since session 23147 (one of ERCOT's hubs named is the price read), so the engine no longer refuses the word. And the
+# first or the second half of a year named is a period: January to June, or July to December, on the UTC hours as a year is read, answered
+# only once it is over; every other part of a year stays refused (a quarter, a season, a month alone)
+PLACES = PLACES | {"houston"}
+HALF_186 = re.compile(r"\b(first|second|1st|2nd|latter) half of (?:the year )?((?:19|20)\d\d)\b", re.IGNORECASE)
+_period_186 = _period
+
+
+def _period(question, in_dir, grids, asked):      # noqa: F811
+    m = HALF_186.search(question or "")
+    if not m:
+        return _period_186(question, in_dir, grids, asked)
+    year, first = int(m.group(2)), m.group(1).lower() in ("first", "1st")
+    a = pd.Timestamp(f"{year}-{'01' if first else '07'}-01", tz="UTC")
+    b = a + pd.DateOffset(months=6)
+    if b > pd.Timestamp.now(tz="UTC"):
+        raise NoData(f"the {'first' if first else 'second'} half of {year} is not over; this answer reads a half of a year once it is over")
+    return a, b, f"in the {'first' if first else 'second'} half of {year}"

@@ -842,3 +842,278 @@ def card(rows, meta, n):      # noqa: F811
     if (meta.get("cut") or {}).get("note"):
         out["why"] = out["why"] + (" " if not out["why"].endswith(" ") else "") + meta["cut"]["note"].strip()
     return out
+
+
+# chain 910 (session 23175, the sixteenth thirty's ra04, a battery operator's "In which month of 2025 was ERCOT's grid CO2 rate highest on
+# average, in kg per MWh, and what did the North hub's day-ahead price average that month?", given the month of the highest price by
+# ercot_hub_price, with the year's rate). The months of the period ranked by each grid's average rate: the rows were already a month each
+# (the UTC clock, as the year is cut); a month is ranked when it holds 99 percent of its hours, and at least two must be. "Highest",
+# "dirtiest" or none asks the highest first; "lowest", "cleanest" or "least" the lowest. One of ERCOT's hubs named with a price beside a
+# single grid ERCOT gives that hub's mean day-ahead price over the same month's hours (the UTC clock too), from the hub tables the flat-load
+# answer reads. A part of the day, a count of hours against a rate, the marginal rate and "by hour" are not read by month: they keep their
+# own readings or refusals
+MONTHS_175 = re.compile(r"\b(?:in )?(?:which|what) months?(?: of)?\b|\b(?:in |for )?each month\b|\bby month\b|\bper month\b|\bmonth by month\b|"
+                        r"\b(?:in |for )?every month\b|\bmonthly\b|\b(?:highest|lowest|cleanest|dirtiest) months?\b")
+LOW_175 = re.compile(r"\b(lowest|cleanest|least|smallest)\b")
+THAT_MONTH_175 = re.compile(r"\b(?:in |over |for |during )?(?:that|this|the same) month\b")
+HUB_175 = {"HB_NORTH": "north hub", "HB_HOUSTON": "houston hub", "HB_SOUTH": "south hub", "HB_WEST": "west hub", "HB_HUBAVG": "hub average"}
+HUB_SAID_175 = {"HB_NORTH": "North hub", "HB_HOUSTON": "Houston hub", "HB_SOUTH": "South hub", "HB_WEST": "West hub", "HB_HUBAVG": "hub average"}
+PRICE_175 = re.compile(r"\b(prices?|day[- ]ahead|power cost|usd|dollars?)\b")
+_compute_175 = compute
+_numbers_175 = numbers
+_card_175 = card
+
+
+def _hub_175(question):
+    q = (question or "").lower()
+    named = [h for h, w in HUB_175.items() if re.search(rf"\b{w}\b", q)]
+    if not named or not PRICE_175.search(q):
+        return None
+    if len(named) > 1:
+        raise NoData("the question names more than one of ERCOT's hubs; this answer gives one hub's day-ahead price beside the month of a CO2 rate")
+    return named[0]
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    w = flat._words(question)
+    # session 23175: "price" is in COVERS so that the engine lets ra04 through; any price but the one below is refused here by name
+    priced = " price" in w
+    plain = not MONTHS_175.search(w) or HOURS_ASKED.search(w) or COUNT.search(w) or rm.asked(question)
+    if priced and (plain or _hub_175(question) is None):
+        raise NoData("the question asks for a price beside the CO2 rate; this answer gives a grid's CO2 rate, and a price only as one of ERCOT's "
+                     "hubs named, its mean day-ahead price in the month of the rate asked by month (\"in which month of 2025 was ERCOT's grid "
+                     "CO2 rate highest, and what did the North hub's day-ahead price average that month?\"); a load's dollars and tons are the "
+                     "flat-load answer's")
+    if plain:
+        return _compute_175(in_dir, question)
+    low = LOW_175.search(w) is not None
+    hub = _hub_175(question)
+    q2 = MONTHS_175.sub(" ", (question or "").lower())
+    if hub:
+        q2 = THAT_MONTH_175.sub(" ", q2)
+    rows, meta = _compute_175(in_dir, q2)
+    if meta.get("by_hour") or meta.get("cut"):
+        return rows, meta
+    grids = sorted({r["grid"] for r in rows if r["measure"] == "average"})
+    if hub and grids != ["ERCOT"]:
+        raise NoData("the question names one of ERCOT's hubs beside the CO2 rate of another grid; this answer gives an ERCOT hub's price beside "
+                     "ERCOT's own rate only")
+    for r in rows:
+        if r["measure"] in ("average", "marginal"):
+            r["ranked"] = "yes" if int(r["hours"]) >= 0.99 * int(r["hours_in_month"]) else "no"
+    for g in grids:
+        ranked = [r for r in rows if r["grid"] == g and r["measure"] == "average" and r["ranked"] == "yes"]
+        if len(ranked) < 2:
+            raise NoData(f"the question asks for the months, and {len(ranked)} of {g}'s months {meta['words']} hold 99 percent of their hours; "
+                         "a month under that is not ranked against a whole one, and fewer than two are left to rank")
+    meta.update({"by_month": True, "low_first": low, "hub": hub})
+    if hub:
+        mine = [r for r in rows if r["grid"] == "ERCOT" and r["measure"] == "average" and r["ranked"] == "yes"]
+        means = {r["month"]: float(r["sum"]) / int(r["hours"]) for r in sorted(mine, key=lambda r: r["month"])}
+        month = (min(means, key=means.get) if low else min(means, key=lambda m: -means[m]))      # a tie goes to the earlier month
+        a = pd.Timestamp(month + "-01", tz="UTC")
+        b = a + pd.DateOffset(months=1)
+        z = "%Y-%m-%dT%H:%M:%SZ"
+        d = flat._hub_rows("ERCOT", "ercot_dam", hub, in_dir, a.strftime(z), b.strftime(z), cols=("ts_utc", "value", "retrieved_at"))
+        in_month = pd.Period(month, "M").days_in_month * 24
+        if len(d) < 0.99 * in_month:
+            raise NoData(f"ERCOT's {HUB_SAID_175[hub]} holds a day-ahead price in {len(d):,} of the {in_month:,} hours of "
+                         f"{pd.Period(month, 'M').strftime('%B %Y')}, under 99 percent; its month's price is not given")
+        rows.append({"grid": "ERCOT", "measure": "hub_price", "month": month, "hours": len(d), "hours_in_month": in_month,
+                     "sum": round(float(d["value"].astype(float).sum()), 4), "unit": "USD per MWh summed over the hours (day-ahead)",
+                     "table": ", ".join(sorted(d["table"].unique())) if "table" in d.columns else "ercot_all_hub_prices_history",
+                     "tables": f"ercot_all_hub_prices_history ercot_dam {hub}", "read": d["retrieved_at"].max(), "ranked": ""})
+        meta["tables"] = list(meta["tables"]) + [table_line("ercot_all_hub_prices_history", in_dir)]
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    n = _numbers_175([r for r in rows if r["measure"] != "hub_price"])
+    if not any(r.get("ranked") == "yes" for r in rows):
+        return n
+    for g in sorted({r["grid"] for r in rows if r["measure"] == "average"}):
+        k = g.lower()
+        mm = {r["month"]: round(float(r["sum"]) / int(r["hours"]), 4)
+              for r in sorted(rows, key=lambda r: r["month"]) if r["grid"] == g and r["measure"] == "average" and r.get("ranked") == "yes"}
+        top, lo = min(mm, key=lambda m: -mm[m]), min(mm, key=mm.get)      # a tie goes to the earlier month
+        n.update({f"{k}_months_ranked": len(mm), f"{k}_top_month": top, f"{k}_top_month_kg_mwh": mm[top], f"{k}_low_month": lo,
+                  f"{k}_low_month_kg_mwh": mm[lo]})
+    hp = [r for r in rows if r["measure"] == "hub_price"]
+    if hp:
+        n.update({"hub_month": hp[0]["month"], "hub_hours": int(hp[0]["hours"]), "hub_usd_mwh": round(float(hp[0]["sum"]) / int(hp[0]["hours"]), 4)})
+    return n
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_175([r for r in rows if r["measure"] != "hub_price"], meta, n)
+    if not meta.get("by_month"):
+        return out
+    low = meta.get("low_first")
+    said = []
+    for g in sorted({r["grid"] for r in rows if r["measure"] == "average"}):
+        k = g.lower()
+        first, second = (("low", "lowest"), ("top", "highest")) if low else (("top", "highest"), ("low", "lowest"))
+        m1, m2 = n[f"{k}_{first[0]}_month"], n[f"{k}_{second[0]}_month"]
+        if n[f"{k}_top_month_kg_mwh"] == n[f"{k}_low_month_kg_mwh"]:      # every month ranked level: no highest or lowest is named
+            said.append(f"on {g}'s grid every one of the {fmt(n[f'{k}_months_ranked'], 0)} months ranked averaged the same CO2 rate, "
+                        f"{fmt(n[f'{k}_top_month_kg_mwh'], 1)} kg per MWh ({fmt(n[f'{k}_top_month_kg_mwh'] / 1000, 3)} t)")
+            continue
+        said.append(f"on {g}'s grid the month with the {first[1]} average CO2 rate was {pd.Period(m1, 'M').strftime('%B %Y')}, "
+                    f"{fmt(n[f'{k}_{first[0]}_month_kg_mwh'], 1)} kg per MWh ({fmt(n[f'{k}_{first[0]}_month_kg_mwh'] / 1000, 3)} t), and the "
+                    f"{second[1]} {pd.Period(m2, 'M').strftime('%B %Y')}, {fmt(n[f'{k}_{second[0]}_month_kg_mwh'], 1)} kg "
+                    f"({fmt(n[f'{k}_months_ranked'], 0)} months ranked; {fmt(n[f'{k}_kg_mwh'], 1)} kg over all the hours)")
+    words = meta["words"]
+    sub = (words[0].upper() + words[1:] + ", " + "; ".join(said))
+    if n.get("hub_month"):
+        sub += (f". In {pd.Period(n['hub_month'], 'M').strftime('%B %Y')} the day-ahead price at ERCOT's {HUB_SAID_175[meta['hub']]} averaged "
+                f"USD {fmt(n['hub_usd_mwh'], 2)} per MWh over {fmt(n['hub_hours'], 0)} hours")
+    out["subtitle"] = sub
+    out["why"] = (out["why"] + (" " if not out["why"].endswith(" ") else "")
+                  + "By month: each month's rate is the plain mean of its hours, on the UTC clock as the year is cut; a month is ranked when it "
+                  "holds 99 percent of its hours, and of two months level the earlier is named."
+                  + (f" The hub's price is the plain mean of ERCOT's day-ahead hourly settlement point prices at {HUB_SAID_175[meta['hub']]} "
+                     f"({meta['hub']}) over the same month's hours, on the same clock." if n.get("hub_month") else ""))
+    return out
+
+
+PY = PY + '''r = pd.read_csv(path, skiprows=skip)      # session 23175: the months ranked, and a hub's price in the month asked
+if "ranked" in r.columns and (r["ranked"] == "yes").any():
+    x = r[(r["measure"] == "average") & (r["ranked"] == "yes")].sort_values("month")
+    for g, y in x.groupby("grid"):
+        k = g.lower()
+        mm = {m: round(float(s) / int(h), 4) for m, s, h in zip(y["month"], y["sum"], y["hours"])}
+        top, lo = min(mm, key=lambda m: -mm[m]), min(mm, key=mm.get)      # a tie goes to the earlier month
+        print("%s_months_ranked=%d" % (k, len(mm)))
+        print("%s_top_month=%s" % (k, top))
+        print("%s_top_month_kg_mwh=%.4f" % (k, mm[top]))
+        print("%s_low_month=%s" % (k, lo))
+        print("%s_low_month_kg_mwh=%.4f" % (k, mm[lo]))
+    hp = r[r["measure"] == "hub_price"]
+    if len(hp):
+        print("hub_month=%s" % hp["month"].iloc[0])
+        print("hub_hours=%d" % int(hp["hours"].iloc[0]))
+        print("hub_usd_mwh=%.4f" % (float(hp["sum"].iloc[0]) / int(hp["hours"].iloc[0])))
+'''
+COVERS = set(COVERS) | {"price"}      # session 23175: compute refuses by name any price but an ERCOT hub's in the month asked by month
+# session 23175: "Houston" names ERCOT's Houston hub when the hub's price is asked beside the month of the rate; a Houston without its hub is
+# refused by name in compute (the rate is a grid's, not a city's)
+PLACES = set(PLACES) | {"houston"}
+_compute_175b = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = (question or "").lower()
+    if re.search(r"\bhouston\b", q) and not re.search(r"\bhouston hub\b", q):
+        raise NoData("the question names Houston; this answer gives a grid's CO2 rate (EIA-930 reports ERCOT's as one balancing authority), not a "
+                     "city's, and reads Houston only as ERCOT's Houston hub, whose day-ahead price it gives beside the month of the rate asked by month")
+    return _compute_175b(in_dir, question)
+
+
+# chain 910 (session 23184, the sixteenth thirty's rf04, a data center developer's "Over 2025, what was ERCOT's grid CO2 rate on average from
+# 10 a.m. to 4 p.m. Central, against from 7 p.m. to 11 p.m.?", refused as a part of the day). A daily window between two whole clock hours
+# (read as the flat-load answer reads one: "from 10 a.m. to 4 p.m." is the hours beginning 10 a.m. to 3 p.m.), or two set against each other,
+# is read from the 24 hours of the day this answer gives: each window's rate is the mean over every hour of the period that falls in it, on
+# the grid's local standard time all year (the clock the hours of the day are read on; the card says so), and the first window less the
+# second is given. One window alone is set against the mean of every hour
+_WINDOW_SPAN_184 = re.compile(r"(?:\b(?:from|between)\s+)?" + flat._CLOCK.pattern + r"\s*(?:to|until|till|through|-|and)\s*" + flat._CLOCK.pattern
+                              + r"(?:\s+(?:central|pacific|eastern|mountain|local)(?:\s+(?:standard|prevailing|daylight))?(?:\s+time)?)?")
+_AGAINST_184 = re.compile(r"\b(?:against|versus|vs|than|compared (?:with|to))\b")
+_compute_184 = compute
+_numbers_184 = numbers
+_card_184 = card
+
+
+def _windows_184(question):
+    q = (question or "").lower()
+    spans = list(_WINDOW_SPAN_184.finditer(q))
+    if not spans or len(spans) > 2 or len(list(flat._CLOCK.finditer(q))) != 2 * len(spans):
+        return None
+    if len(spans) == 2 and not _AGAINST_184.search(q[spans[0].end():spans[1].start()]):
+        return None
+    out = []
+    for s in spans:
+        w = flat._window("from " + re.sub(r"^(?:from|between)\s+", "", s.group(0)).replace(" and ", " to "))
+        if w is None:
+            return None
+        out.append(w)
+    return out, [s.span() for s in spans]
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    got = _windows_184(question)
+    if got is None:
+        return _compute_184(in_dir, question)
+    wins, spans = got
+    q = question
+    for a, b in sorted(spans, reverse=True):
+        q = q[:a] + " " + q[b:]
+    q = _AGAINST_184.sub(" ", q) + " by hour of the day"
+    rows, meta = _compute_184(in_dir, q)
+    if not meta.get("by_hour"):
+        raise NoData("the question names windows of the day; this answer reads them from the 24 hours of the day, which it could not read here")
+    for r in rows:
+        if r["measure"] == HOUR_MEASURE:
+            for i, w in enumerate(wins, 1):
+                r[f"window{i}"] = int(int(r["hour_of_day"]) in w["hours"])
+    meta.update({"windows": [w["words"] for w in wins],
+                 "asks": "How many kilograms of CO2 did a MWh carry on average " + " against ".join(w["words"] for w in wins)
+                         + f", {meta['words']}, on {', '.join(sorted({r['grid'] for r in rows if r['measure'] == HOUR_MEASURE}))}, on the grid's local "
+                         "standard time all year?"})
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    n = _numbers_184(rows)
+    hod = [r for r in rows if r["measure"] == HOUR_MEASURE and "window1" in r]
+    for g in sorted({r["grid"] for r in hod}):
+        k = g.lower()
+        for w in ("window1", "window2"):
+            part = [r for r in hod if r["grid"] == g and r.get(w) == 1 and int(float(r["hours"]))]
+            if part:
+                n[f"{k}_{w}_hours"] = sum(int(float(r["hours"])) for r in part)
+                n[f"{k}_{w}_kg_mwh"] = round(sum(float(r["sum"]) for r in part) / n[f"{k}_{w}_hours"], 4)
+        if f"{k}_window2_kg_mwh" in n:
+            n[f"{k}_window1_less_window2_kg"] = round(n[f"{k}_window1_kg_mwh"] - n[f"{k}_window2_kg_mwh"], 4)
+    return n
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_184(rows, meta, n)
+    if not meta.get("windows"):
+        return out
+    said = []
+    for g in sorted({r["grid"] for r in rows if r["measure"] == HOUR_MEASURE}):
+        k = g.lower()
+        if f"{k}_window1_kg_mwh" not in n:
+            raise NoData(f"{g} holds no hourly CO2 rate in the window of the day named")
+        a = f"{fmt(n[k + '_window1_kg_mwh'], 1)} kg of CO2 {meta['windows'][0]}"
+        if f"{k}_window2_kg_mwh" in n:
+            d = n[f"{k}_window1_less_window2_kg"]
+            b = (f" and {fmt(n[k + '_window2_kg_mwh'], 1)} kg {meta['windows'][1]}, "
+                 + (f"{fmt(abs(d), 1)} kg {'less' if d < 0 else 'more'} in the first" if round(d, 1) else "level to a tenth of a kg"))
+        else:
+            b = f", against {fmt(n[k + '_kg_mwh'], 1)} kg over every hour of the day"
+        said.append(f"on {g}'s grid a MWh carried on average {a}{b}")
+    out["subtitle"] = (f"{meta['words'][0].upper() + meta['words'][1:]}, " + "; ".join(said)
+                       + f" ({flat._list(sorted({ZONE[r['grid']] for r in rows if r['measure'] == HOUR_MEASURE}))} all year)")
+    out["why"] = ("Each window's rate is the mean over every hour of the period that falls in it (a window from 10 a.m. to 4 p.m. holds the hours "
+                  "beginning 10 a.m. to 3 p.m.), read from the same hourly rates as the 24 hours of the day, on the grid's local standard time all "
+                  "year, so in summer a window is an hour later on the clocks people keep. " + out["why"])
+    return out
+
+
+PY = PY.replace('''if len(hod):
+    print("grids=%d" % hod["grid"].nunique())''', '''if len(hod) and "window1" in hod.columns:      # session 23184: the windows of the day named, each the mean over its hours
+    for g, x in hod.groupby("grid"):
+        k = g.lower()
+        got = {}
+        for w in ("window1", "window2"):
+            if w in x.columns:
+                y = x[(x[w] == 1) & (x["hours"].astype(float) > 0)]
+                if len(y):
+                    got[w] = round(y["sum"].astype(float).sum() / y["hours"].astype(float).sum(), 4)
+                    print("%s_%s_kg_mwh=%.4f" % (k, w, got[w]))
+        if len(got) == 2:
+            print("%s_window1_less_window2_kg=%.4f" % (k, got["window1"] - got["window2"]))
+if len(hod):
+    print("grids=%d" % hod["grid"].nunique())''', 1)

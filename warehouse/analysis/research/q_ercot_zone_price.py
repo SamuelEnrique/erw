@@ -137,3 +137,54 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23178, the sixteenth thirty's rd04, an early-stage venture investor's "How far apart were ERCOT's Houston and West load
+# zones in average real-time price over 2025?", given the highest and lowest of the four zones, West and North). Two or more zones named are
+# set against each other alone: the file holds those zones only, so its highest and lowest are theirs, and the card names them as asked. A
+# zone named that is not ranked (the real-time price is held for the four competitive zones only, or one short of 99 percent) is refused by name
+ZONE_WORDS_178 = {"LZ_HOUSTON": r"\bhouston\b", "LZ_NORTH": r"\bnorth\b", "LZ_SOUTH": r"\bsouth\b", "LZ_WEST": r"\bwest\b",
+                  "LZ_AEN": r"\baustin\b|\baen\b", "LZ_CPS": r"\bsan antonio\b|\bcps\b", "LZ_LCRA": r"\blcra\b", "LZ_RAYBN": r"\brayburn\b|\braybn\b"}
+_compute_178 = compute
+_card_178 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_178(in_dir, question)
+    q = re.sub(r"[^a-z0-9]+", " ", (question or "").lower())
+    asked = [z for z, w in ZONE_WORDS_178.items() if re.search(w, q)]
+    if len(asked) < 2:
+        return rows, meta
+    held = {r["zone"] for r in rows}
+    missing = [z for z in asked if z not in held]
+    if missing:
+        why = ("the real-time price is held for the four competitive zones (Houston, North, South, West) only" if meta["rt"] else
+               "a zone is ranked only when the table holds 99 percent of the year's hours")
+        raise NoData(f"the question names {', '.join(ZONES[z] for z in missing)}, not ranked for {meta['year']}: {why}")
+    others = [r for r in rows if r["zone"] not in asked]
+    rows = [r for r in rows if r["zone"] in asked]
+    mk = "real-time" if meta["rt"] else "day-ahead"
+    meta.update({"pair": asked, "others": others,
+                 "asks": f"How far apart were the mean {mk} prices of ERCOT's load zones {' and '.join(ZONES[z] for z in asked)} in {meta['year']}?"})
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_178(rows, meta, n)
+    if not meta.get("pair"):
+        return out
+    mk = "real-time" if meta["rt"] else "day-ahead"
+    hi, lo = rows[0], rows[-1]
+    each = ", ".join(f"{r['zone_name']} USD {fmt(r['mean_usd_mwh'], 2)}" for r in rows)
+    if len(rows) == 2:
+        out["subtitle"] = (f"Over ERCOT's operating year {meta['year']}, the mean {mk} price was USD {fmt(hi['mean_usd_mwh'], 2)} per MWh in "
+                           f"{hi['zone_name']} and USD {fmt(lo['mean_usd_mwh'], 2)} in {lo['zone_name']}, USD {fmt(n['apart_usd'], 2)} apart, "
+                           f"{hi['zone_name'].split(' (')[0]} the higher")
+    else:
+        out["subtitle"] = (f"Over ERCOT's operating year {meta['year']}, of the {len(rows)} load zones asked the mean {mk} price was highest in "
+                           f"{hi['zone_name']}, USD {fmt(hi['mean_usd_mwh'], 2)} per MWh, and lowest in {lo['zone_name']}, USD "
+                           f"{fmt(lo['mean_usd_mwh'], 2)}, USD {fmt(n['apart_usd'], 2)} apart ({each})")
+    if meta["others"]:
+        out["why"] += (" The zones not asked, for comparison: " + "; ".join(f"{r['zone_name']} USD {fmt(r['mean_usd_mwh'], 2)}" for r in meta["others"])
+                       + " (not in the file).")
+    return out

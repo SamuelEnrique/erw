@@ -1,0 +1,16 @@
+rd01 answered curtailment_year
+rd02 answered curtailment_share
+rd03 answered queue_mw
+rd04 answered ercot_zone_price
+rd05 refused 
+re01 answered ercot_hub_price
+re02 answered caiso_hub_rt
+re03 answered implied_heat_rate
+re04 answered spot_price_day
+re05 refused 
+rf01 answered flat_load_dollars_tons
+rf02 answered retail_price_states
+rf03 answered large_loads_texas_peak_share
+rf04 answered grid_co2_rate
+rf05 refused 
+{"answered": 12, "refused": 3, "for the planner": 0, "right_refusals": 3, "usd": 0.0, "questions": 15, "reproduced": 12}

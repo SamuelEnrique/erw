@@ -1,0 +1,5 @@
+[{"key": "rd04", "question": "How far apart were ERCOT's Houston and West load zones in average real-time price over 2025?"},
+ {"key": "dam2", "question": "How far apart were ERCOT's North and South load zones in average day-ahead price in 2025?"},
+ {"key": "three", "question": "Rank ERCOT's Houston, North and West load zones by average day-ahead price in 2025."},
+ {"key": "rtaen", "question": "How far apart were ERCOT's Austin and Houston load zones in average real-time price over 2025?"},
+ {"key": "rank", "question": "Which ERCOT load zone had the highest average day-ahead price in 2025?"}]

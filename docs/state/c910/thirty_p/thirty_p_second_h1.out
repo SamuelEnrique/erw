@@ -1,0 +1,16 @@
+ra01 answered ercot_hub_price
+ra02 answered ercot_as_price_year
+ra03 answered battery_spread_hubs
+ra04 answered grid_co2_rate
+ra05 refused 
+rb01 answered treasury_yield_year
+rb02 answered queue_mw
+rb03 answered retail_power
+rb04 answered flat_load_dollars_tons
+rb05 refused 
+rc01 answered capacity_states
+rc02 answered capacity_states
+rc03 answered datacenter_construction_growth
+rc04 answered spot_price_day
+rc05 refused 
+{"answered": 12, "refused": 3, "for the planner": 0, "right_refusals": 3, "usd": 0.0, "questions": 15, "reproduced": 12}

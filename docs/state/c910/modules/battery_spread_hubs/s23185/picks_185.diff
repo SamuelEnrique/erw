@@ -1,0 +1,8 @@
+523c523
+< thirty_p_c910.json:ra03	none (period: At which ERCOT trading hub (North, Houston, South or West) was the average daily gap betwe | August)	At ERCOT's Houston hub, what was the average gap between the day's highest and lowest day-ahead hour in August 2025, against February 2025?
+---
+> thirty_p_c910.json:ra03	battery_spread_hubs	At ERCOT's Houston hub, what was the average gap between the day's highest and lowest day-ahead hour in August 2025, against February 2025?
+695c695
+< twenty_c910.json:n05	none (period: At which ERCOT trading hub (North, Houston, South or West) was the average daily gap betwe | July)	In July 2025, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours?
+---
+> twenty_c910.json:n05	battery_spread_hubs	In July 2025, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours?

@@ -1,0 +1,5 @@
+[{"key": "rd03", "question": "How many GW of solar requests sat active in CAISO's interconnection queue at the end of 2025, against storage requests?"},
+ {"key": "ercot", "question": "How many battery storage requests were still active in ERCOT's interconnection queue at the end of 2025, and how many MW?"},
+ {"key": "y24", "question": "How many solar requests were active in CAISO's interconnection queue at the end of 2024?"},
+ {"key": "now", "question": "How many MW of solar projects are active in CAISO's interconnection queue?"},
+ {"key": "spp", "question": "How many battery storage requests were still active in SPP's interconnection queue at the end of 2025, and how many MW?"}]
