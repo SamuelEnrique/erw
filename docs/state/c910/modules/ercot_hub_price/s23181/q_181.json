@@ -1,0 +1,4 @@
+[{"key": "ra01", "question": "On how many days of 2025 did the real-time price at ERCOT's South hub top $1,000/MWh in at least one 15-minute interval?"},
+ {"key": "surpass", "question": "On how many days of 2025 did the day-ahead price at ERCOT's North hub surpass $250/MWh in at least one hour?"},
+ {"key": "above", "question": "On how many days of 2025 did the day-ahead price at ERCOT's South hub go above $250/MWh in at least one hour?"},
+ {"key": "nolevel", "question": "On how many days of 2025 did the real-time price at ERCOT's South hub top out?"}]

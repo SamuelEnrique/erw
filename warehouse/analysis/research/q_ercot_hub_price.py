@@ -1369,3 +1369,14 @@ CONDITIONS_READ = tuple(CONDITIONS_READ) + (r"\bat least \d[\d .]*(?:usd |dollar
 AVOID = tuple(AVOID) + ("co2 rate highest", "co2 rate lowest", "co2 rate was highest", "co2 rate was lowest", "carbon intensity highest",
                         "carbon intensity lowest", "carbon intensity was highest", "carbon intensity was lowest", "cleanest month", "dirtiest month",
                         "grid cleanest", "grid dirtiest", "grid was cleanest", "grid was dirtiest")
+
+
+# chain 910 (session 23181, the sixteenth thirty's ra01, "On how many days of 2025 did the real-time price at ERCOT's South hub top $1,000/MWh in
+# at least one 15-minute interval?", refused as naming no level): "top", "surpass", "break (through)", "go past" and "cross" before a level in
+# dollars name it as "above" does (a level in dollars must follow, so "the top hubs" is no level). ABOVE_WORDS, which refuses a count of hours
+# whose level could not be read, keeps its words: "the top ten hours" names no level and is not refused for one
+_PAST_VERBS_181 = r"top|tops|topped|topping|surpass\w*|break|breaks|broke|breaking|(?:break|breaks|broke|breaking) (?:through|above)|" \
+                  r"(?:go|goes|went|gone|going) (?:past|beyond)|cross|crosses|crossed|crossing"
+ABOVE = re.compile(r"\b(?:above|over|more than|exceed\w*|higher than|" + _PAST_VERBS_181 + r")\s+(?:usd\s*|\$\s*)(\d[\d,]*(?:\.\d+)?)|"
+                   r"\b(?:above|over|more than|exceed\w*|higher than|" + _PAST_VERBS_181 + r")\s+(\d[\d,]*(?:\.\d+)?)\s*(?:usd\s*)?"
+                   r"(?:per mwh|/mwh|a mwh|dollars)")
