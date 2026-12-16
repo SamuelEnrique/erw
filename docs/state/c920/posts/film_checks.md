@@ -425,3 +425,63 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
    | mbill_map (88) | for each state in 2025, the months the average home's bill was over $200, months (0 to 8) | yes | Why the counter names those states (it walks them from the most months to none), and pale squares for none (the legend's "lightest none"): the grammar of the tile films. Left |
 
 4. **Every figure in words is a row's own value.** `build_specs_p.py` reads only `answers/q267.csv`, `answers/q275.csv` and `answers/q276.csv` and checks each figure it says against `answersP.json`: 1,175 checks, 1,171 equal and four notes. They include every state's bill in every month (sales over accounts, times the price) against route 1, the US July 2025 ($202), July 2026 ($212) and August 2026 ($209), the average month of 2025 ($151) and of January to September ($155, $168), the 25 states of 2025 and the 34 and DC of 2026 on the same months, Hawaii's 8 months and Connecticut's 7, New Jersey's $288, every state's gas share against route 1, Rhode Island first (88%), Texas 15th (48%), the US 41%, and Texas's gas (2.08 trillion cubic feet, 16% of the country's, 30 times Rhode Island's). Route 2 recounts q267, q275 and q276 with the csv module alone (162 figures in Part P, 0 differ).
+
+## Part Q: the January gas bill, and homes against businesses (session 25001, 16 December 2026, 02:28 to 02:50 UTC)
+
+**What was filmed.**
+- No candidate of round Y15 survived R0.
+- Two passed R4 in every draw on the outsider alone and are filmed, as Part N's crude imports were:
+  - Q1, T4 (q290), the January gas bill, mended on its base: the gas bill of a home with gas, the electricity bill of the average home, each named; Ohio drawn because every outsider asked for it.
+  - Q2, T7 (q297), homes pay more for a kilowatt-hour than businesses in every state, with a business account's use beside it (7.3 times a home's).
+- T10, T1, T3 and T12 go to the trade with no films. T8 is dead.
+
+**The files.**
+- Four films, square and Reels, each with a thumbnail from its last frame, in `docs/research/motion/posts/c920/films/`:
+  - `gbill_bars` (the US, Ohio and Massachusetts, gas and electricity) and `gbill_gap_map` (gas minus electricity, by state), for Q1;
+  - `hvb_bars` (the US, Ohio and Massachusetts, business and home) and `hvb_gap_map` (home minus business, cents, by state), for Q2.
+- Stills, square and 4:5, in `stills/`: the four above, and `gbill_map` (each state's January gas bill) and `hvb_pct_map` (home over business, percent).
+- The specs are built by `build_specs_q.py`, with 231 figure checks, 227 equal and four notes (`specs_check_q.txt`).
+- Every render ran through `runs/c920/render_locked.sh`. No render failed.
+- No change to `motion/src/PostFilm.tsx`.
+- Nothing was posted anywhere.
+
+**The maps: three measures proposed, two drawn, for each.**
+- Q1:
+  1. drawn: a home's gas bill minus the average home's electricity bill, dollars (`gbill_gap_map`, film and stills): Massachusetts +$179, Hawaii -$117, the US +$9. Florida, Louisiana and New Mexico are grey: no January gas price.
+  2. drawn: the January gas bill alone (`gbill_map`, stills): Massachusetts $402, the US $184.
+  3. not drawn: gas as a share of the two bills together. It gives the same sign as measure 1, and the two drawn give the dollars.
+- Q2:
+  1. drawn: home minus business, cents a kWh (`hvb_gap_map`, film and stills): every state above zero, Tennessee +0.3, Massachusetts +7.3, the US +3.9.
+  2. drawn: home over business, percent (`hvb_pct_map`, stills): Texas +80%, Tennessee +3%, the US +29%.
+  3. not drawn: the home price alone, which does not show the comparison.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.**
+   - `scripts/check_post_film.py --strict --grid` passes all eight films (`check_post_film_q_x.txt`, `check_post_film_q_ig.txt`, Reels with `--safe-bottom 0.13`): empty 15% to 24%, idle 1.0 s, final hold 1.5 s.
+   - The first Reels render of `gbill_bars` was 26% empty (limit 25%). Its type was raised to scale 1.2, as `mbill_run`'s was.
+   - Mended on the stills before any film:
+     - The sources ran off the foot; they were shortened to the table names and one line on each bill.
+     - The gap map's title ran to four lines and over the tiles; it was cut to three.
+     - US electricity was grey beside black electricity bars; all electricity and business bars are now one colour.
+2. **The header and title stand from frame one.**
+   - Twelve frames of each film, 0 to 9.95 s, are in `frames/sheet_gbill_*` and `frames/sheet_hvb_*`. "ERW Research" and the title are on screen from 0.00 s in all eight.
+   - **A fault the film check did not catch.** The first mend of `gbill_bars`'s title ("for its gas") made it four lines, and its last line lay under the big number. The film93 reader named it. Since then each mended film's frame is looked at before a reader sees it.
+   - The Reels bar labels ran into each other at scale 1.2 ("Electricity, OhioGas, Ohio"). They were shortened to eleven characters at most ("US electric", "OH gas", "MA business"), the same in both shapes.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** Nine fresh agents (films 89 to 97), each shown six frames of one square film and nothing else. Every one said correctly what the chart measures (`first5_q.md`, word for word).
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | gbill_bars (89, 93, 95) | household bills in January 2026, US dollars, electricity and gas, the US, Ohio and Massachusetts | yes | "for it": mended to "for its gas"; the four-line title under the number (93): cut to three lines; whether a gas home also pays electricity (95): two bills, left for Samuel's words |
+   | gbill_gap_map (90, 94, 96) | each state, January 2026, a home's gas bill above or below the state's average electricity bill, dollars | yes | whether the gas bill is of homes with gas: the words under the number name both bills; the grey tiles: the source line. Left after the mend |
+   | hvb_bars (91, 97) | 2025 prices, cents a kWh, businesses and homes, the US, Ohio and Massachusetts | yes | the number named before its bar has grown: the films' grammar. Left |
+   | hvb_gap_map (92) | each state in 2025, cents a kWh more for a home than a business | yes | the number steps quickly; pale tiles fading in: the films' grammar. Left |
+
+4. **Every figure in words is a row's own value.**
+   - `build_specs_q.py` reads only `answers/q290.csv` and `answers/q297.csv`, and checks each figure it says against `answersQ.json`: 231 checks, 227 equal and four notes.
+   - The checks include:
+     - every state's January gas bill and electricity bill, and every state's home and business price, each against route 1;
+     - the US $184 and $175, Ohio $201 and $195, Massachusetts $402 and $223, Texas $144 and $170;
+     - the 24 states and DC whose gas bill was the bigger, against route 1's list;
+     - 74 million homes with gas, 51% of accounts;
+     - the US 17.2 and 13.4 cents, Ohio 16.9 and 11.6, Massachusetts 30.4 and 23.1;
+     - business dearer in no state, and the use ratio 7.3 (77 MWh against 10.5).
+   - Route 2 recounted the headline figures with the csv module (`count_check_q.txt`: 166 figures, 0 differ).
