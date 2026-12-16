@@ -1,0 +1,135 @@
+ok   texprice: four zones, two years, means and medians: said (True, 8, 8), figure (True, 8, 8)
+ok   texprice: LZ_HOUSTON 2025 mean as route 1: said 38.18763888888889, figure 38.18763888888889
+ok   texprice: LZ_HOUSTON 2025 median as route 1: said 37.055, figure 37.055
+ok   texprice: LZ_HOUSTON 2026 mean as route 1: said 30.602378472222224, figure 30.602378472222224
+ok   texprice: LZ_HOUSTON 2026 median as route 1: said 28.475, figure 28.475
+ok   texprice: LZ_NORTH 2025 mean as route 1: said 45.14162326388889, figure 45.14162326388889
+ok   texprice: LZ_NORTH 2025 median as route 1: said 35.504999999999995, figure 35.504999999999995
+ok   texprice: LZ_NORTH 2026 mean as route 1: said 22.427170138888886, figure 22.427170138888886
+ok   texprice: LZ_NORTH 2026 median as route 1: said 20.735, figure 20.735
+ok   texprice: LZ_SOUTH 2025 mean as route 1: said 49.70608506944445, figure 49.70608506944445
+ok   texprice: LZ_SOUTH 2025 median as route 1: said 40.519999999999996, figure 40.519999999999996
+ok   texprice: LZ_SOUTH 2026 mean as route 1: said 23.698428819444445, figure 23.698428819444445
+ok   texprice: LZ_SOUTH 2026 median as route 1: said 21.21, figure 21.21
+ok   texprice: LZ_WEST 2025 mean as route 1: said 55.324878472222224, figure 55.324878472222224
+ok   texprice: LZ_WEST 2025 median as route 1: said 46.230000000000004, figure 46.230000000000004
+ok   texprice: LZ_WEST 2026 mean as route 1: said 26.36818576388889, figure 26.36818576388889
+ok   texprice: LZ_WEST 2026 median as route 1: said 26.950000000000003, figure 26.950000000000003
+ok   texprice: LZ_HOUSTON 2025-12-01 as route 1: said 44.580104166666665, figure 44.580104166666665
+ok   texprice: LZ_HOUSTON 2025-12-02 as route 1: said 30.731770833333332, figure 30.731770833333332
+ok   texprice: LZ_HOUSTON 2025-12-03 as route 1: said 44.40416666666667, figure 44.40416666666667
+ok   texprice: LZ_HOUSTON 2025-12-04 as route 1: said 46.605, figure 46.605
+ok   texprice: LZ_HOUSTON 2025-12-05 as route 1: said 40.598958333333336, figure 40.598958333333336
+ok   texprice: LZ_HOUSTON 2025-12-06 as route 1: said 44.91083333333333, figure 44.91083333333333
+ok   texprice: LZ_HOUSTON 2025-12-07 as route 1: said 45.702395833333334, figure 45.702395833333334
+ok   texprice: LZ_HOUSTON 2025-12-08 as route 1: said 40.282291666666666, figure 40.282291666666666
+ok   texprice: LZ_HOUSTON 2025-12-09 as route 1: said 25.74010416666667, figure 25.74010416666667
+ok   texprice: LZ_HOUSTON 2025-12-10 as route 1: said 28.170625, figure 28.170625
+ok   texprice: LZ_HOUSTON 2025-12-11 as route 1: said 31.8303125, figure 31.8303125
+ok   texprice: LZ_HOUSTON 2025-12-12 as route 1: said 34.69510416666667, figure 34.69510416666667
+ok   texprice: LZ_HOUSTON 2026-12-01 as route 1: said 40.62135416666667, figure 40.62135416666667
+ok   texprice: LZ_HOUSTON 2026-12-02 as route 1: said 27.082395833333333, figure 27.082395833333333
+ok   texprice: LZ_HOUSTON 2026-12-03 as route 1: said 38.1121875, figure 38.1121875
+ok   texprice: LZ_HOUSTON 2026-12-04 as route 1: said 37.24489583333334, figure 37.24489583333334
+ok   texprice: LZ_HOUSTON 2026-12-05 as route 1: said 38.30614583333333, figure 38.30614583333333
+ok   texprice: LZ_HOUSTON 2026-12-06 as route 1: said 22.077812499999997, figure 22.077812499999997
+ok   texprice: LZ_HOUSTON 2026-12-07 as route 1: said 34.953125, figure 34.953125
+ok   texprice: LZ_HOUSTON 2026-12-08 as route 1: said 36.53333333333333, figure 36.53333333333333
+ok   texprice: LZ_HOUSTON 2026-12-09 as route 1: said 25.7253125, figure 25.7253125
+ok   texprice: LZ_HOUSTON 2026-12-10 as route 1: said 21.2759375, figure 21.2759375
+ok   texprice: LZ_HOUSTON 2026-12-11 as route 1: said 22.810729166666665, figure 22.810729166666665
+ok   texprice: LZ_HOUSTON 2026-12-12 as route 1: said 22.485312500000003, figure 22.485312500000003
+ok   texprice: LZ_NORTH 2025-12-01 as route 1: said 101.56520833333333, figure 101.56520833333333
+ok   texprice: LZ_NORTH 2025-12-02 as route 1: said 54.396770833333335, figure 54.396770833333335
+ok   texprice: LZ_NORTH 2025-12-03 as route 1: said 39.180416666666666, figure 39.180416666666666
+ok   texprice: LZ_NORTH 2025-12-04 as route 1: said 53.768437500000005, figure 53.768437500000005
+ok   texprice: LZ_NORTH 2025-12-05 as route 1: said 36.46114583333333, figure 36.46114583333333
+ok   texprice: LZ_NORTH 2025-12-06 as route 1: said 47.556666666666665, figure 47.556666666666665
+ok   texprice: LZ_NORTH 2025-12-07 as route 1: said 46.39302083333333, figure 46.39302083333333
+ok   texprice: LZ_NORTH 2025-12-08 as route 1: said 43.24125, figure 43.24125
+ok   texprice: LZ_NORTH 2025-12-09 as route 1: said 25.723958333333332, figure 25.723958333333332
+ok   texprice: LZ_NORTH 2025-12-10 as route 1: said 28.5659375, figure 28.5659375
+ok   texprice: LZ_NORTH 2025-12-11 as route 1: said 30.34947916666667, figure 30.34947916666667
+ok   texprice: LZ_NORTH 2025-12-12 as route 1: said 34.4971875, figure 34.4971875
+ok   texprice: LZ_NORTH 2026-12-01 as route 1: said 23.515833333333333, figure 23.515833333333333
+ok   texprice: LZ_NORTH 2026-12-02 as route 1: said 21.080416666666668, figure 21.080416666666668
+ok   texprice: LZ_NORTH 2026-12-03 as route 1: said 19.044166666666666, figure 19.044166666666666
+ok   texprice: LZ_NORTH 2026-12-04 as route 1: said 22.80197916666667, figure 22.80197916666667
+ok   texprice: LZ_NORTH 2026-12-05 as route 1: said 29.308645833333333, figure 29.308645833333333
+ok   texprice: LZ_NORTH 2026-12-06 as route 1: said 6.794687499999999, figure 6.794687499999999
+ok   texprice: LZ_NORTH 2026-12-07 as route 1: said 35.51677083333333, figure 35.51677083333333
+ok   texprice: LZ_NORTH 2026-12-08 as route 1: said 37.254687499999996, figure 37.254687499999996
+ok   texprice: LZ_NORTH 2026-12-09 as route 1: said 20.94125, figure 20.94125
+ok   texprice: LZ_NORTH 2026-12-10 as route 1: said 19.690729166666667, figure 19.690729166666667
+ok   texprice: LZ_NORTH 2026-12-11 as route 1: said 15.469791666666666, figure 15.469791666666666
+ok   texprice: LZ_NORTH 2026-12-12 as route 1: said 17.707083333333333, figure 17.707083333333333
+ok   texprice: LZ_SOUTH 2025-12-01 as route 1: said 131.86166666666665, figure 131.86166666666665
+ok   texprice: LZ_SOUTH 2025-12-02 as route 1: said 71.2525, figure 71.2525
+ok   texprice: LZ_SOUTH 2025-12-03 as route 1: said 52.67489583333333, figure 52.67489583333333
+ok   texprice: LZ_SOUTH 2025-12-04 as route 1: said 48.79572916666667, figure 48.79572916666667
+ok   texprice: LZ_SOUTH 2025-12-05 as route 1: said 46.317499999999995, figure 46.317499999999995
+ok   texprice: LZ_SOUTH 2025-12-06 as route 1: said 43.7184375, figure 43.7184375
+ok   texprice: LZ_SOUTH 2025-12-07 as route 1: said 43.048125, figure 43.048125
+ok   texprice: LZ_SOUTH 2025-12-08 as route 1: said 36.3325, figure 36.3325
+ok   texprice: LZ_SOUTH 2025-12-09 as route 1: said 26.338125, figure 26.338125
+ok   texprice: LZ_SOUTH 2025-12-10 as route 1: said 29.5078125, figure 29.5078125
+ok   texprice: LZ_SOUTH 2025-12-11 as route 1: said 32.51479166666667, figure 32.51479166666667
+ok   texprice: LZ_SOUTH 2025-12-12 as route 1: said 34.1109375, figure 34.1109375
+ok   texprice: LZ_SOUTH 2026-12-01 as route 1: said 23.481666666666666, figure 23.481666666666666
+ok   texprice: LZ_SOUTH 2026-12-02 as route 1: said 10.137083333333333, figure 10.137083333333333
+ok   texprice: LZ_SOUTH 2026-12-03 as route 1: said 24.629375, figure 24.629375
+ok   texprice: LZ_SOUTH 2026-12-04 as route 1: said 30.1603125, figure 30.1603125
+ok   texprice: LZ_SOUTH 2026-12-05 as route 1: said 24.40614583333333, figure 24.40614583333333
+ok   texprice: LZ_SOUTH 2026-12-06 as route 1: said 15.635937499999999, figure 15.635937499999999
+ok   texprice: LZ_SOUTH 2026-12-07 as route 1: said 30.2684375, figure 30.2684375
+ok   texprice: LZ_SOUTH 2026-12-08 as route 1: said 36.7428125, figure 36.7428125
+ok   texprice: LZ_SOUTH 2026-12-09 as route 1: said 23.967916666666667, figure 23.967916666666667
+ok   texprice: LZ_SOUTH 2026-12-10 as route 1: said 20.781979166666666, figure 20.781979166666666
+ok   texprice: LZ_SOUTH 2026-12-11 as route 1: said 23.513958333333335, figure 23.513958333333335
+ok   texprice: LZ_SOUTH 2026-12-12 as route 1: said 20.655520833333334, figure 20.655520833333334
+ok   texprice: LZ_WEST 2025-12-01 as route 1: said 124.70437500000001, figure 124.70437500000001
+ok   texprice: LZ_WEST 2025-12-02 as route 1: said 82.99510416666666, figure 82.99510416666666
+ok   texprice: LZ_WEST 2025-12-03 as route 1: said 61.11989583333334, figure 61.11989583333334
+ok   texprice: LZ_WEST 2025-12-04 as route 1: said 72.48385416666666, figure 72.48385416666666
+ok   texprice: LZ_WEST 2025-12-05 as route 1: said 46.75864583333333, figure 46.75864583333333
+ok   texprice: LZ_WEST 2025-12-06 as route 1: said 55.94104166666667, figure 55.94104166666667
+ok   texprice: LZ_WEST 2025-12-07 as route 1: said 47.5328125, figure 47.5328125
+ok   texprice: LZ_WEST 2025-12-08 as route 1: said 46.56885416666666, figure 46.56885416666666
+ok   texprice: LZ_WEST 2025-12-09 as route 1: said 25.598854166666666, figure 25.598854166666666
+ok   texprice: LZ_WEST 2025-12-10 as route 1: said 30.846770833333334, figure 30.846770833333334
+ok   texprice: LZ_WEST 2025-12-11 as route 1: said 31.006770833333334, figure 31.006770833333334
+ok   texprice: LZ_WEST 2025-12-12 as route 1: said 38.3415625, figure 38.3415625
+ok   texprice: LZ_WEST 2026-12-01 as route 1: said 27.5709375, figure 27.5709375
+ok   texprice: LZ_WEST 2026-12-02 as route 1: said 16.928854166666667, figure 16.928854166666667
+ok   texprice: LZ_WEST 2026-12-03 as route 1: said 19.728437500000002, figure 19.728437500000002
+ok   texprice: LZ_WEST 2026-12-04 as route 1: said 35.631770833333334, figure 35.631770833333334
+ok   texprice: LZ_WEST 2026-12-05 as route 1: said 34.98229166666667, figure 34.98229166666667
+ok   texprice: LZ_WEST 2026-12-06 as route 1: said 6.691041666666667, figure 6.691041666666667
+ok   texprice: LZ_WEST 2026-12-07 as route 1: said 48.18395833333333, figure 48.18395833333333
+ok   texprice: LZ_WEST 2026-12-08 as route 1: said 40.491770833333334, figure 40.491770833333334
+ok   texprice: LZ_WEST 2026-12-09 as route 1: said 24.216250000000002, figure 24.216250000000002
+ok   texprice: LZ_WEST 2026-12-10 as route 1: said 22.116041666666664, figure 22.116041666666664
+ok   texprice: LZ_WEST 2026-12-11 as route 1: said 18.106770833333332, figure 18.106770833333332
+ok   texprice: LZ_WEST 2026-12-12 as route 1: said 21.770104166666666, figure 21.770104166666666
+ok   texprice: each zone holds 1 to 12 December, both years: said True, figure True
+ok   texprice: said: West $26.37 against $55.32 (52% less); North and South about half; Houston a fifth less, $30.60: said (26.37, 55.32, 52, 50, 52, 20, 30.6), figure (26.37, 55.32, 52, 50, 52, 20, 30.6)
+ok   texprice: said: the medians fell about 40% in West, North and South (42, 42, 48): said (42, 42, 48), figure (42, 42, 48)
+ok   texprice: said: quarter-hours above $100 in the West, 100 in 2025 and 7 in 2026: said (100, 7), figure (100, 7)
+ok   ercotq: gas 2025 as route 1: said 23418.670000000002, figure 23418.670000000002
+ok   ercotq: gas 2025 months add up to the year: said 23418.67, figure 23418.670000000002
+ok   ercotq: gas 2026 as route 1: said 46261.19, figure 46261.19
+ok   ercotq: gas 2026 months add up to the year: said 46261.19, figure 46261.19
+ok   ercotq: battery 2025 as route 1: said 31783.44, figure 31783.44
+ok   ercotq: battery 2025 months add up to the year: said 31783.440000000002, figure 31783.44
+ok   ercotq: battery 2026 as route 1: said 16725.42, figure 16725.42
+ok   ercotq: battery 2026 months add up to the year: said 16725.42, figure 16725.42
+ok   ercotq: solar 2025 as route 1: said 28377.47, figure 28377.47
+ok   ercotq: solar 2025 months add up to the year: said 28377.47, figure 28377.47
+ok   ercotq: solar 2026 as route 1: said 22721.69, figure 22721.69
+ok   ercotq: solar 2026 months add up to the year: said 22721.69, figure 22721.69
+ok   ercotq: wind 2025 as route 1: said 12642.5, figure 12642.5
+ok   ercotq: wind 2025 months add up to the year: said 12642.5, figure 12642.5
+ok   ercotq: wind 2026 as route 1: said 7864.5599999999995, figure 7864.5599999999995
+ok   ercotq: wind 2026 months add up to the year: said 7864.56, figure 7864.5599999999995
+ok   ercotq: said: gas 46.3 GW against 23.4; batteries 31.8 to 16.7; solar 28.4 to 22.7; wind 12.6 to 7.9; gas the largest of 2026: said (23.4, 46.3, 31.8, 16.7, 28.4, 22.7, 12.6, 7.9, 'gas'), figure (23.4, 46.3, 31.8, 16.7, 28.4, 22.7, 12.6, 7.9, 'gas')
+ok   ercotq: the running totals end at the years' totals: said (23.4, 46.3), figure (23.4, 46.3)
