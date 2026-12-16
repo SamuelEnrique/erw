@@ -1,5 +1,5 @@
 # Chain 920, q534: How many power stations does Britain have, and what fuels the largest?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:08:11Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
 # Careful: DESNZ, DUKES 2026 table 5.11: the major power producers' stations in the United Kingdom operational at 31 May 2026, MW as DESNZ gives them. Small producers, rooftop solar and other generators outside the major producers are not in it, so the count is not every station. Fossil fuel is DESNZ's own heading (gas, with any oil and coal left).
 # desnz_uk_power_stations: Retrieved: 20261025T182127Z (UTC) by warehouse/connectors/desnz_dukes_power_stations.py; the workbook retrieved 2026-10-25T17:09:21Z; last modified 2026-07-29T17:20:27Z
 # desnz_uk_power_stations: Source: desnz:dukes_5_11_power_stations Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.11, Power stations in the United Kingdom

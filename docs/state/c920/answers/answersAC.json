@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T09:08:11Z",
+ "built": "2026-12-16T09:40:29Z",
  "tables": {
   "desnz_gb_regional_gas_consumption_annual": [
    "# Retrieved: 20261025T131751Z (UTC) by warehouse/connectors/desnz_subnational_gas_consumption.py; the workbook retrieved 2026-10-25T13:14:17Z; last modified 2026-05-05T09:57:52Z",
@@ -1820,7 +1820,7 @@
    "id": "q534",
    "question": "How many power stations does Britain have, and what fuels the largest?",
    "status": "answered",
-   "sentence": "Britain's major power producers ran 1,364 stations at the end of May 2026 with 85.1 GW; fossil fuel stations had 41% of it and wind 35%, and the largest, Drax's biomass units at 2,580 MW, burn wood.",
+   "sentence": "Britain's major power producers ran 1,364 stations at the end of May 2026 with 85.1 GW; fossil fuel stations had 41% of it and wind 35%, and the largest, Drax's units at 2,580 MW, burn biomass (DESNZ's word for their fuel).",
    "figures": {
     "stations": 1364,
     "mw": 85099.538665,
@@ -2249,7 +2249,7 @@
    "id": "q540",
    "question": "Which American industry uses the most energy?",
    "status": "answered",
-   "sentence": "Chemical makers used 25% of the fuel burned by American manufacturing in 2022 (3,976 TBtu), the most of any industry; refineries' and coal products' plants used 23%, and primary metals, steel among them, 9%.",
+   "sentence": "Chemical makers used 25% of the fuel used by American manufacturing in 2022 (3,976 TBtu), the most of any industry; refineries' and coal products' plants used 23%, and primary metals, steel among them, 9%.",
    "figures": {
     "sum_3digit_tbtu": 15740.0,
     "top_tbtu": 3976.0,
@@ -2339,7 +2339,7 @@
    "tables": [
     "eia_mecs_manufacturing"
    ],
-   "careful": "EIA, 2022 Manufacturing Energy Consumption Survey (the newest held), Table 3.2, the US, fuel consumption for all purposes, TBtu, by three-digit NAICS industry, against EIA's own all-manufacturing row. Primary metals (331) is wider than steel. Fuel used as feedstock is counted in Table 3.2's total as EIA defines it; a refinery's own fuel is in petroleum and coal products (324).",
+   "careful": "EIA, 2022 Manufacturing Energy Consumption Survey (the newest held), Table 3.2, the US, fuel consumption for all purposes, TBtu, by three-digit NAICS industry, against EIA's own all-manufacturing row. Primary metals (331) is wider than steel. Table 3.2 counts energy used as fuel only: feedstock (nonfuel use, such as natural gas made into chemicals) is not in it, so chemicals' and refineries' whole use of energy is larger; some byproduct fuels are counted twice, as EIA's note to the table says (the header). Corrected 09:45 UTC: an earlier text said feedstock was counted.",
    "note": ""
   }
  ]

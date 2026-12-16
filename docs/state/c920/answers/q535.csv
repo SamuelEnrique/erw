@@ -1,5 +1,5 @@
 # Chain 920, q535: How much of America's proved natural gas reserves is shale gas, against ten years ago?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:08:11Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
 # Careful: EIA, proved reserves at the end of the year, bcf: shale gas (the shale series, 2007 to 2021, the last year EIA published in the table held) over all dry natural gas (the US row, eia_gas_reserves:R11:NUS). Ten years before 2021 is 2011. Shale's series is wet or dry as EIA's shale table gives it; the two series come from the same EIA survey.
 # eia_shale_gas_reserves_annual: Retrieved: 20261024T041041Z (UTC) by warehouse/connectors/eia_shale_gas_reserves.py; 0 requests of 10
 # eia_shale_gas_reserves_annual: Source: eia:natural-gas/enr/shalegas U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2, route natural-gas/enr/shalegas), https://api.eia.gov/v2/natural-gas/enr/shalegas/

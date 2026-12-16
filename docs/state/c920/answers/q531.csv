@@ -1,5 +1,5 @@
 # Chain 920, q531: What does a large solar farm cost to build now, against ten years ago?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:08:11Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
 # Careful: Refused as asked: the cost to build (dollars a watt) is not a column of the table held. Held instead: Berkeley Lab's estimate of each utility-scale PV project's levelized cost of energy without tax credits, and its power purchase price where one is known, both in 2024 dollars a MWh, by the year the project began operating (2024 and 2014). Medians over projects (not weighted by size). Price contracts are known for few projects.
 # lbnl_solar_projects: Retrieved: 20261023T111104Z (UTC) by warehouse/connectors/lbnl_solar_projects.py; the data file retrieved 2026-10-23T08:30:21Z, last modified 2025-10-15T19:03:15Z
 # lbnl_solar_projects: Source: lbnl:solar_projects Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update (October 2025), https://eta-publications.lbl.gov/publications/us-utility-scale-solar-2025-data

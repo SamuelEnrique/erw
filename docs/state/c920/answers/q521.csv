@@ -1,5 +1,5 @@
 # Chain 920, q521: Where in Britain does a home burn the most gas?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:08:11Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
 # Careful: DESNZ's subnational gas statistics, weather corrected, domestic consumption over domestic (consuming) meters: kWh a meter, which is close to a home but not the same (a flat with a meter counts once; a home on other heating has none). The eleven regions are England's nine, Scotland and Wales; from 2015 DESNZ gives Scotland and Great Britain only with the consumption it could not allocate included, so those rows are taken for them. DESNZ's gas year 2024 runs from mid-May 2024 to mid-May 2025; 2015 from October 2014 to September 2015.
 # desnz_gb_regional_gas_consumption_annual: Retrieved: 20261025T131751Z (UTC) by warehouse/connectors/desnz_subnational_gas_consumption.py; the workbook retrieved 2026-10-25T13:14:17Z; last modified 2026-05-05T09:57:52Z
 # desnz_gb_regional_gas_consumption_annual: Source: desnz:subnational_gas_consumption_2005_2024 Department for Energy Security and Net Zero, Subnational gas consumption statistics, 2005 to 2024 (weather corrected)

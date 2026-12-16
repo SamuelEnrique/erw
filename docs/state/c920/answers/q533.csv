@@ -1,5 +1,5 @@
 # Chain 920, q533: How many new high-voltage power line projects is Texas building, and what will they cost?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:08:11Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
 # Careful: Refused in part: ERCOT's project tracker gives no cost. Held: every phase the owners report, by the ERW's status (future, planned, completed, cancelled; ERCOT's own words differ), and the new circuit miles of the phases not yet in service and not cancelled (future or planned), all voltages and 345 kV and above (345 and 765 kV). A phase is ERCOT's unit; one line may run over several phases. Conceptual phases are among the future ones.
 # ercot_transmission_projects: Retrieved: 20261106T052312Z (UTC) by warehouse/connectors/ercot_tpit.py (the workbook retrieved 2026-11-06T05:23:12Z)
 # ercot_transmission_projects: Source: ercot:tpit Electric Reliability Council of Texas (ERCOT), Transmission Project and Information Tracking, https://www.ercot.com/gridinfo/planning

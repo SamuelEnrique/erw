@@ -1,5 +1,5 @@
 # Chain 920, q524: How much more natural gas does Europe use in a winter month than in a summer month?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:08:11Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
 # Careful: Eurostat nrg_cb_gasm, the EU of 27, inland consumption observed, MWh, a month. Winter is December 2025 to February 2026; summer June to August 2025. The table runs from January 2015; its most in a month was January 2017. Consumption includes the power stations', not homes' alone.
 # eurostat_gas_balance_monthly: Retrieved: 20261024T074642Z (UTC) by warehouse/connectors/eurostat_gas_balance.py; the file retrieved 2026-10-24T07:26:34Z
 # eurostat_gas_balance_monthly: Source: eurostat:nrg_cb_gasm Eurostat, Supply, transformation and consumption of gas, monthly data (nrg_cb_gasm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_gasm/default/table

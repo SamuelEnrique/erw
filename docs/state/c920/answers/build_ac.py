@@ -403,8 +403,8 @@ def main():
                "own heading (gas, with any oil and coal left).")
     assert f["largest"] == "Drax Power Station Biomass Units"
     A["q534"]["sentence"] = (f"Britain's major power producers ran {f['stations']:,.0f} stations at the end of May 2026 with {f['mw'] / 1000:.1f} GW; fossil fuel stations had "
-                             f"{f['share_pct_fossil_fuel']:.0f}% of it and wind {f['share_pct_wind']:.0f}%, and the largest, Drax's biomass units at {f['largest_mw']:,.0f} MW, "
-                             f"burn wood.")
+                             f"{f['share_pct_fossil_fuel']:.0f}% of it and wind {f['share_pct_wind']:.0f}%, and the largest, Drax's units at {f['largest_mw']:,.0f} MW, "
+                             f"burn biomass (DESNZ's word for their fuel).")
 
     # ---------------- q535: shale's share of gas reserves
     T1, T2 = "eia_shale_gas_reserves_annual", "eia_gas_reserves_annual"
@@ -510,10 +510,11 @@ def main():
     spec += [["val", f"tbtu_{k}", f"n{k}"] for k in ("324", "325", "322", "331", "311")] + [["share", f"share_of_all_pct_{k}", f"tbtu_{k}", "all_manufacturing_tbtu"] for k in ("324", "331")]
     f = answer("q540", "Which American industry uses the most energy?", "", spec, rows, [T],
                "EIA, 2022 Manufacturing Energy Consumption Survey (the newest held), Table 3.2, the US, fuel consumption for all purposes, TBtu, by three-digit NAICS "
-               "industry, against EIA's own all-manufacturing row. Primary metals (331) is wider than steel. Fuel used as feedstock is counted in Table 3.2's total as EIA "
-               "defines it; a refinery's own fuel is in petroleum and coal products (324).")
+               "industry, against EIA's own all-manufacturing row. Primary metals (331) is wider than steel. Table 3.2 counts energy used as fuel only: feedstock "
+               "(nonfuel use, such as natural gas made into chemicals) is not in it, so chemicals' and refineries' whole use of energy is larger; some byproduct fuels are "
+               "counted twice, as EIA's note to the table says (the header). Corrected 09:45 UTC: an earlier text said feedstock was counted.")
     assert f["top_code"] == "325"
-    A["q540"]["sentence"] = (f"Chemical makers used {f['top_share_of_all_pct']:.0f}% of the fuel burned by American manufacturing in 2022 ({f['top_tbtu']:,.0f} TBtu), the most of any "
+    A["q540"]["sentence"] = (f"Chemical makers used {f['top_share_of_all_pct']:.0f}% of the fuel used by American manufacturing in 2022 ({f['top_tbtu']:,.0f} TBtu), the most of any "
                              f"industry; refineries' and coal products' plants used {f['share_of_all_pct_324']:.0f}%, and primary metals, steel among them, "
                              f"{f['share_of_all_pct_331']:.0f}%.")
     # ================= write
