@@ -355,3 +355,78 @@ def compute(in_dir=None, question=None):      # noqa: F811
         raise NoData("the question names a price level in dollars; this answer counts a CAISO hub's real-time intervals below zero and gives its "
                      "mean, and no count of real-time intervals past another level")
     return _compute_161(in_dir, question)
+
+
+# chain 910 (session 23192, the seventeenth thirty's sd03, an early-stage investor's "During 2025, what was SP15's cheapest month for real-time
+# power on average?", given the year's mean). The months of the period named (a year, or a span of months) are ranked by the hub's mean
+# real-time price, each the plain mean of the month's 15-minute intervals on California standard time (UTC-8, the clock this answer keeps);
+# the cheapest leads, or the dearest when only it is asked, and every month's mean is given. "Which month", "by month" and "each month" leave
+# AVOID. One month named is not ranked (refused by name)
+MONTH_RANK_192 = re.compile(r"\b(?:cheapest|dearest|lowest|highest|least expensive|most expensive|priciest|costliest)(?:[- ]priced)? months?\b|"
+                            r"\b(?:which|what) months?\b|\bby month\b|\beach month\b|\bevery month\b|\bmonth by month\b", re.IGNORECASE)
+AVOID = tuple(a for a in AVOID if a not in ("by month", "each month", "which month"))
+# "cheapest in real time" names the price by its words: they join the third group
+MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("cheapest", "dearest", "most expensive", "least expensive", "priciest", "costliest")]
+_compute_192 = compute
+_numbers_192 = numbers
+_card_192 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    asked = MONTH_RANK_192.search(question or "") is not None
+    rows, meta = _compute_192(in_dir, question)
+    if not asked:
+        return rows, meta
+    for r in rows:
+        r["month"] = (pd.Timestamp(r["interval_start_utc"]).tz_localize(None) - LOCAL).strftime("%Y-%m") if r["market"] == "real-time" else None
+    if len({r["month"] for r in rows if r["month"]}) < 2:
+        raise NoData(f"the question asks which month, and names one month, {meta['words']}; this answer ranks the months of a year or a span of months")
+    ql = (question or "").lower()
+    high = re.search(r"\b(?:dearest|highest|most expensive|priciest|costliest)\b", ql)
+    low = re.search(r"\b(?:cheapest|lowest|least expensive)\b", ql)
+    meta["month_lead"] = "high" if high and not low else "low"
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    n = _numbers_192(rows)
+    by = {}
+    for r in rows:
+        if r.get("month"):
+            by.setdefault(r["month"], []).append(r["usd_mwh"])
+    if not by:
+        return n
+    means = {m: sum(v) / len(v) for m, v in sorted(by.items())}
+    lo, hi = min(means, key=means.get), max(means, key=means.get)
+    n.update({"months": len(means), "month_low": lo, "month_low_usd": round(means[lo], 4), "month_low_intervals": len(by[lo]),
+              "month_high": hi, "month_high_usd": round(means[hi], 4), "month_high_intervals": len(by[hi])})
+    for m, v in means.items():
+        n[f"rtm_mean_{m.replace('-', '_')}"] = round(v, 4)
+    return n
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_192(rows, meta, n)
+    if not meta.get("month_lead") or "month_low" not in n:
+        return out
+    name = lambda m: f"{calendar.month_name[int(m[5:])]} {m[:4]}"      # noqa: E731
+    first, second = ("low", "high") if meta["month_lead"] == "low" else ("high", "low")
+    word = {"low": "lowest", "high": "highest"}
+    out["subtitle"] = (f"Over {meta['words']}, the real-time price at CAISO's {meta['hub']} hub averaged {word[first]} in {name(n['month_' + first])}, USD "
+                       f"{fmt(n['month_' + first + '_usd'], 2)} per MWh (the mean of its {fmt(n['month_' + first + '_intervals'], 0)} 15-minute "
+                       f"intervals), and {word[second]} in {name(n['month_' + second])}, USD {fmt(n['month_' + second + '_usd'], 2)}; over the "
+                       f"period, USD {fmt(n['rtm_mean_usd'], 2)}" + ("; the question names no hub, so SP15 is read" if meta["caiso_alone"] else ""))
+    keys = sorted(k for k in n if re.fullmatch(r"rtm_mean_\d{4}_\d\d", k))
+    out["why"] = ("By month, USD per MWh, each the mean of the month's real-time intervals on California standard time: "
+                  + "; ".join(f"{calendar.month_abbr[int(k[-2:])]} {k[9:13]} {fmt(n[k], 2)}" for k in keys) + ". " + out["why"])
+    return out
+
+
+PY = PY + '''if "month" in d.columns and d["month"].notna().any():      # session 23192: the months ranked by their mean real-time price
+    m = d[d["market"] == "real-time"].groupby("month")["usd_mwh"].mean()
+    print("months=%d" % len(m))
+    print("month_low_usd=%.4f" % m.min())
+    print("month_high_usd=%.4f" % m.max())
+    for k, v in m.items():
+        print("rtm_mean_%s=%.4f" % (k.replace("-", "_"), v))
+'''

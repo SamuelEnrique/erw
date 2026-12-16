@@ -1,0 +1,6 @@
+[{"key": "sd03", "question": "During 2025, what was SP15's cheapest month for real-time power on average?"},
+ {"key": "high", "question": "Which month of 2025 had the highest average real-time price at CAISO's NP15 hub?"},
+ {"key": "span", "question": "Over March to May 2025, which month was cheapest in real time at SP15?"},
+ {"key": "one", "question": "Which month was cheapest in real time at SP15 in July 2025?"},
+ {"key": "plain", "question": "What did NP15's real-time price average in July 2025, against its day-ahead average that month?"},
+ {"key": "mb08", "question": "Which month of 2025 had the lowest average day-ahead price at CAISO's SP15 hub?"}]
