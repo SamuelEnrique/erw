@@ -2071,3 +2071,29 @@ Scored for round Y32 (nine sent): q638 Liechtenstein's own electricity, q629 Tex
 **Dead in Part AH.**
 - **Failed the panel:** q624, q625, q626, q631, q632, q633 and q638.
 - **Not sent:** see above.
+
+## Part AI: the 20 answers (q641 to q660)
+
+Scored for round Y33 (nine sent): q653 Austria a net exporter, q650 Texas's evening against midday, q642 last winter's gas withdrawal, q651 Canada's industry's own power, q644 Texas's batteries' winter morning, q656 France's reactors, q647 California's solar forecast in winter, q654 German industry's electricity, q657 the UK's solar by region. Not sent: q641 and q646 (refused as asked), q643 (2025 only, half the gas's cost withheld), q645 (less sun in December: not new), q648 (California's load not held), q649 (no megawatts), q652 (Wednesdays only), q655, q658, q659 and q660 (weaker).
+
+**Round Y33 kept one** (`docs/reviews/yearend-2026-12-15/round_y33.md`). Valid (Thanksgiving 3 of 3, the negative control 0). T3 (q650) is kept for the trade: every professional stopped in every draw, three pass-ons. Its measure is changed after the faults were checked: the ratio of the evening median to the midday median, not the dollar gap.
+
+## The finding kept from round Y33: one, for the trade
+
+**Y15 (kept, for the trade). In Texas, power in the evening now costs two thirds more than at midday; until 2020 the two cost the same (q650).**
+- **Finding:** "In Texas, power from 4 to 9 pm now costs 68% more than from noon to 4 pm: in 2026 to 14 December the median real-time price was $33.97 a MWh in the evening against $20.17 at midday. From 2015 to 2020 the two were within 4% every year. Since 2023 the gap has widened every year: 26%, 45%, 61%, 68%."
+- **The one number:** 68%.
+- **Why now:** the year's end; the evening is when batteries sell, and the midday is when solar floods in.
+- **Source line:** "Source: ERCOT real-time settlement point prices via ERW (ercot_peak_premium_annual). Median of 15-minute prices at ERCOT's hub average, by Central clock hour; 2026 to 14 December."
+- **Be careful about:**
+  - The ratio, not the dollars: the dollar gap was as wide in 2022 ($13.68) as in 2026 ($13.80), when every price was twice as high.
+  - Medians: the spikes batteries earn on are not in it.
+  - Four of five hubs: Houston's 2026 (1.40) is below its 2025 (1.48); West Texas is the widest (2.14).
+  - Over the same days of each year the ratio still rises: 1.24 (2023), 1.44, 1.62, 1.68.
+  - No cause is in the table; solar at midday and batteries in the evening are readers' reasons, not a finding.
+- **Readers:** round Y33, T3 (in dollars): every investor and every engineer stopped in every draw; three pass-ons ("to our storage deal team, as a check on the arbitrage spread they assume", I d1). The ratio was not shown to readers.
+- **Charts:** `ppratio_bars` (how much more the evening median costs than the midday median, %, each year from 2015 to 2026) and `ppratio_run` (the two medians each year, $ a MWh). No map: the five hubs are not areas.
+
+**Dead in Part AI.**
+- **Failed the panel:** q642, q644, q647, q651, q653, q654, q656 and q657.
+- **Not sent:** see above.
