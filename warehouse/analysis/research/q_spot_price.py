@@ -550,3 +550,45 @@ PY = PY.replace('''    sys.exit(0)
         print("largest_move_pct=%.6f" % (s[big] / prev[big] * 100))
     sys.exit(0)
 ''', 1)
+
+
+# chain 910 (session 23194, the seventeenth thirty's se03, a power trader's "On which day of 2024 did Henry Hub's daily spot price peak, and
+# at what level?", given the year's mean with the peak at the end). A month, a year or a span read by this answer leads, when the question
+# asks on which day (or when) the price peaked or was highest, with that day and its price, then the lowest day and the mean; the lowest
+# leads when only it is asked. A tie goes to the earliest day (as the high and low always have)
+DAY_ASKED_194 = re.compile(r"\b(?:which|what) (?:trading )?(?:day|date)\b|\bwhen\b|\bthe day (?:it|on which|when)\b")
+HIGH_194 = re.compile(r"\b(?:peak|peaked|peaks|highest|high|top|topped|maximum|max|dearest|spiked)\b")
+LOW_194 = re.compile(r"\b(?:lowest|low|bottom|bottomed|trough|minimum|min|cheapest)\b")
+_card_period_194 = card_period
+
+
+def card_period(rows, meta, n):      # noqa: F811
+    out = _card_period_194(rows, meta, n)
+    q = (meta.get("question_194") or "").lower()
+    if meta.get("move_asked") or not DAY_ASKED_194.search(q):
+        return out
+    high, low = bool(HIGH_194.search(q)), bool(LOW_194.search(q))
+    if not (high or low):
+        return out
+    name, unit, _ = WHICH[meta["entity"]]
+    u = unit[4:]
+    lo = f"USD {fmt(n['low_usd'], 2)} on {n['low_day']}"
+    if low and not high:
+        lead = f"{name} was at its lowest over the {fmt(n['days'], 0)} trading days of {meta['label']} on {n['low_day']}, USD {fmt(n['low_usd'], 2)} {u}; its highest USD {fmt(n['high_usd'], 2)} on {n['high_day']}"
+    else:
+        lead = f"{name} peaked over the {fmt(n['days'], 0)} trading days of {meta['label']} on {n['high_day']}, at USD {fmt(n['high_usd'], 2)} {u}; its lowest {lo}"
+    rest = out["subtitle"].split(" averaged ", 1)
+    tail = rest[1].split(", its highest USD ", 1)[0] if len(rest) == 2 else ""
+    tail = tail.replace(f" over the {n['days']} trading days of {meta['label']}", "", 1)
+    out["subtitle"] = lead + (f"; it averaged {tail}" if tail else "")
+    out["why"] += " The highest and lowest are of the daily prices EIA publishes; a tie goes to the earliest day."
+    return out
+
+
+_compute_194 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_194(in_dir, question)
+    meta["question_194"] = question or ""
+    return rows, meta

@@ -1,0 +1,60 @@
+====================================================================================================
+se03 | On which day of 2024 did Henry Hub's daily spot price peak, and at what level?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the mean spot price of Henry Hub natural gas over 2024, how did it move, and against 2023?
+sentence: Henry Hub natural gas peaked over the 251 trading days of 2024 on 2024-01-12, at USD 13.20 per MMBtu; its lowest USD 1.21 on 2024-11-08; it averaged USD 2.19 per MMBtu, down 13.5% from USD 2.53 in 2023; it rose from USD 2.56 on 2024-01-02 to USD 3.40 on 2024-12-31
+why: EIA's daily spot price, series RNGWHHD, USD per MMBtu, as the warehouse holds it: the plain mean of the trading days of 2024, and of 2023 (249 trading days). Days without a published value are not in the table and are not filled. The highest and lowest are of the daily prices EIA publishes; a tie goes to the earliest day.
+numbers: {"days": 251, "mean_usd": 2.190478087649402, "first_day": "2024-01-02", "first_usd": 2.56, "last_day": "2024-12-31", "last_usd": 3.4, "move_usd": 0.84, "high_usd": 13.2, "high_day": "2024-01-12", "low_usd": 1.21, "low_day": "2024-11-08", "days_before": 249, "mean_before_usd": 2.533574297188755, "mean_change_pct": -13.541983}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
+====================================================================================================
+low | On what day in 2025 was WTI's spot price at its lowest?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the mean spot price of WTI crude at Cushing over 2025, how did it move, and against 2024?
+sentence: WTI crude at Cushing was at its lowest over the 248 trading days of 2025 on 2025-12-16, USD 55.44 per barrel; its highest USD 80.73 on 2025-01-15; it averaged USD 65.39 per barrel, down 14.6% from USD 76.58 in 2024; it fell from USD 73.79 on 2025-01-02 to USD 57.26 on 2025-12-31
+why: EIA's daily spot price, series RWTC, USD per barrel, as the warehouse holds it: the plain mean of the trading days of 2025, and of 2024 (250 trading days). Days without a published value are not in the table and are not filled. The highest and lowest are of the daily prices EIA publishes; a tie goes to the earliest day.
+numbers: {"days": 248, "mean_usd": 65.38810483870968, "first_day": "2025-01-02", "first_usd": 73.79, "last_day": "2025-12-31", "last_usd": 57.26, "move_usd": -16.53, "high_usd": 80.73, "high_day": "2025-01-15", "low_usd": 55.44, "low_day": "2025-12-16", "days_before": 250, "mean_before_usd": 76.57952, "mean_change_pct": -14.61411}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 0.7
+====================================================================================================
+when | When did Brent hit its highest price in March 2025?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the mean spot price of Brent crude over March 2025, how did it move, and against March 2024?
+sentence: Brent crude peaked over the 21 trading days of March 2025 on 2025-03-31, at USD 77.23 per barrel; its lowest USD 70.82 on 2025-03-13; it averaged USD 72.73 per barrel, down 14.8% from USD 85.41 in March 2024; it rose from USD 72.85 on 2025-03-03 to USD 77.23 on 2025-03-31
+why: EIA's daily spot price, series RBRTE, USD per barrel, as the warehouse holds it: the plain mean of the trading days of March 2025, and of March 2024 (20 trading days). Days without a published value are not in the table and are not filled. The highest and lowest are of the daily prices EIA publishes; a tie goes to the earliest day.
+numbers: {"days": 21, "mean_usd": 72.73285714285714, "first_day": "2025-03-03", "first_usd": 72.85, "last_day": "2025-03-31", "last_usd": 77.23, "move_usd": 4.38, "high_usd": 77.23, "high_day": "2025-03-31", "low_usd": 70.82, "low_day": "2025-03-13", "days_before": 20, "mean_before_usd": 85.4085, "mean_change_pct": -14.841196}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+plain | What did WTI average in 2025?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the mean spot price of WTI crude at Cushing over 2025, how did it move, and against 2024?
+sentence: WTI crude at Cushing averaged USD 65.39 per barrel over the 248 trading days of 2025, down 14.6% from USD 76.58 in 2024; it fell from USD 73.79 on 2025-01-02 to USD 57.26 on 2025-12-31, its highest USD 80.73 on 2025-01-15 and its lowest USD 55.44 on 2025-12-16
+why: EIA's daily spot price, series RWTC, USD per barrel, as the warehouse holds it: the plain mean of the trading days of 2025, and of 2024 (250 trading days). Days without a published value are not in the table and are not filled.
+numbers: {"days": 248, "mean_usd": 65.38810483870968, "first_day": "2025-01-02", "first_usd": 73.79, "last_day": "2025-12-31", "last_usd": 57.26, "move_usd": -16.53, "high_usd": 80.73, "high_day": "2025-01-15", "low_usd": 55.44, "low_day": "2025-12-16", "days_before": 250, "mean_before_usd": 76.57952, "mean_change_pct": -14.61411}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+move | What was the largest one-day move in the Henry Hub spot price during the first quarter of 2025, and on which day did it come?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the mean spot price of Henry Hub natural gas over the first quarter of 2025, how did it move, and against January to March 2024?
+sentence: Henry Hub natural gas's largest one-day move over the 61 trading days of the first quarter of 2025 was a rise of USD 5.56 per MMBtu (129.3%) on 2025-01-17, from the trading day before, 2025-01-16; its largest fall USD 5.46 (55.4%) on 2025-01-21; it averaged USD 4.14 per MMBtu over the 61 trading days of the first quarter of 2025, up 93.0% from USD 2.15 in January to March 2024; it rose from USD 3.65 on 2025-01-02 to USD 4.11 on 2025-03-31, its highest USD 9.86 on 2025-01-17 and its lowest USD 2.93 on 2025-01-31
+why: EIA's daily spot price, series RNGWHHD, USD per MMBtu, as the warehouse holds it: the plain mean of the trading days of the first quarter of 2025, and of January to March 2024 (61 trading days). Days without a published value are not in the table and are not filled. A one-day move is the change from one trading day of the first quarter of 2025 to the next held (60 moves): a day after a weekend or a holiday is set against the last trading day before it, and the first trading day of the period is not set against the day before the period.
+numbers: {"days": 61, "mean_usd": 4.143606557377049, "first_day": "2025-01-02", "first_usd": 3.65, "last_day": "2025-03-31", "last_usd": 4.11, "move_usd": 0.46, "high_usd": 9.86, "high_day": "2025-01-17", "low_usd": 2.93, "low_day": "2025-01-31", "days_before": 61, "mean_before_usd": 2.147377049180328, "mean_change_pct": 92.961295, "largest_move_usd": 5.56, "largest_move_day": "2025-01-17", "largest_move_from_day": "2025-01-16", "largest_move_pct": 129.302326, "largest_rise_usd": 5.56, "largest_rise_day": "2025-01-17", "largest_rise_from_day": "2025-01-16", "largest_rise_pct": 129.302326, "largest_fall_usd": -5.46, "largest_fall_day": "2025-01-21", "largest_fall_from_day": "2025-01-17", "largest_fall_pct": -55.375254, "day_moves": 60}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+latest | What is the latest Henry Hub spot price?
+log: research: spot_price_day picked (its words: wti, spot) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: spot_price_day | answers: What was the spot price of Henry Hub natural gas on the latest trading day held, against a year before?
+sentence: Henry Hub natural gas was USD 3.09 per MMBtu on 2026-12-08, down 40.5% from USD 5.19 on 2025-12-08; its mean over the 21 trading days of the last 30 days held was USD 3.09
+why: EIA's daily spot price, series RNGWHHD, USD per MMBtu, as the warehouse holds it. The day a year before is the latest trading day held on or before the same date a year earlier. Days without a published value are not in the table and are not filled.
+numbers: {"latest_day": "2026-12-08", "latest_usd": 3.09, "days_30": 21, "mean_30_usd": 3.0857142857142854, "year_before_day": "2025-12-08", "year_before_usd": 5.19, "change_usd": -2.1, "change_pct": -40.462428}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia_fuel_spot_prices", "publisher": "EIA", "license": "public", "read": "2026-12-10"}
+seconds: 0.6

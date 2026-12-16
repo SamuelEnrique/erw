@@ -1,0 +1,6 @@
+[{"key": "se03", "question": "On which day of 2024 did Henry Hub's daily spot price peak, and at what level?"},
+ {"key": "low", "question": "On what day in 2025 was WTI's spot price at its lowest?"},
+ {"key": "when", "question": "When did Brent hit its highest price in March 2025?"},
+ {"key": "plain", "question": "What did WTI average in 2025?"},
+ {"key": "move", "question": "What was the largest one-day move in the Henry Hub spot price during the first quarter of 2025, and on which day did it come?"},
+ {"key": "latest", "question": "What is the latest Henry Hub spot price?"}]
