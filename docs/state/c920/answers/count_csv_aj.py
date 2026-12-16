@@ -117,12 +117,21 @@ def main():
     put("q664", "grids_peak_up", ",".join(up))
 
     # q665: operating batteries (status operating) by ISO, nameplate MW and EIA's energy MWh; the snapshot's vintage.
-    mw = collections.Counter(); mwh = collections.Counter(); vint = set()
+    mw = collections.Counter(); mwh = collections.Counter(); vint = set(); oy = collections.Counter()
     for r in rows("storage_capacity"):
         vint.add(r["vintage"])
         if r["status"] == "operating":
             k = r["iso"] or "none"
             mw[k] += float(r["capacity_mw"] or 0); mwh[k] += float(r["energy_capacity_mwh"] or 0)
+            if k in ("ERCOT", "CAISO"):
+                oy[(k, int(r["operating_year"][:4]))] += float(r["capacity_mw"] or 0)
+    # since round Y34: the batteries in service in October 2026, by the year each started: cumulative MW, ERCOT and CAISO, 2019 to 2026
+    cum = {}
+    for k in ("ERCOT", "CAISO"):
+        for y in range(2019, 2027):
+            cum[(k, y)] = sum(v for (k2, y2), v in oy.items() if k2 == k and y2 <= y)
+            put("q665", f"cum_mw_{k}_{y}", cum[(k, y)])
+    put("q665", "ercot_passes_caiso_year", min(y for y in range(2019, 2027) if cum[("ERCOT", y)] > cum[("CAISO", y)]))
     put("q665", "vintage", ",".join(sorted(vint)))
     for k in mw:
         put("q665", f"mw_{k}", mw[k]); put("q665", f"mwh_{k}", mwh[k])
