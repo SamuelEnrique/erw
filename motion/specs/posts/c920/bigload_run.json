@@ -2,7 +2,7 @@
  "id": "bigload_run",
  "kind": "run",
  "title": "Big new users approved to switch on in ERCOT's Texas grid, and what they drew at one moment, each monthly report",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: ERCOT (Large Load Interconnection Status Updates) via ERW (ercot_large_load_status). Large loads approved to switch on, and their combined peak drawn at one moment, each report from 28 May 2025 to 19 June 2026.",
  "x": [
   "28 May 2025",
@@ -99,7 +99,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.95
+  "py": 0.78
  },
  "shapes": {
   "ig": {
@@ -138,7 +138,8 @@
    "2026-04-24": 3701.0,
    "2026-05-21": 3701.0,
    "2026-06-19": 3675.0
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
  "frames": 300
 }

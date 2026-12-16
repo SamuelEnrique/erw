@@ -543,3 +543,74 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
      - every state's co-op and investor-owned price and bill, against route 1; the US 14.1 and 17.8 cents, 13.5 and 9.8 MWh, $159 and $146;
      - bigger bill in 30, cheaper kWh in 29, both in the 17 states route 1 lists.
    - Route 2 recounted the headline figures with the csv module (`count_check_r.txt`: 120 figures, 0 differ).
+
+## Parts S to Z: fifteen findings, 30 films (session 25001, 16 December 2026, 05:40 to 08:20 UTC)
+
+**What was filmed.**
+- Every finding kept from Parts S to Z with a film in its plan: the public S1 (price), S2 (co-op outages), T1 (Ireland's data centres), T2 (time-of-day prices), T3 (earthquakes), U1 (home energy tax credits) and Y1 (Blue Mesa), and the trade's U2 (El Nino), V2 (ERCOT's big new users), W1 (solar contract prices), X1 (California's curtailment), X2 (the 2026 outlook), Y2 (ERCOT's responsive reserve), Y3 (the utilities' peak forecasts) and Y4 (gas generators that can switch to oil).
+- V1 (oil reserves) waits for Samuel's ruling: stills only, no film.
+- Two films per finding, square and Reels, each with a thumbnail from its last frame, in `docs/research/motion/posts/c920/films/`. Stills, square and 4:5, in `stills/`, rendered again at 08:04 UTC from the mended specs, so each still matches its film.
+- The specs are built by `build_specs_s.py` to `build_specs_z.py` (`specs_check_s.txt` to `specs_check_z.txt`). After them `mend_layout_s_to_y.py` changes only layout and notes. It asserts that nothing else in a spec changes and that every number in a note is one the spec already holds.
+- Every render ran through `runs/c920/render_locked.sh`, one at a time under the build lock. One render failed once (`tcred_run`: FFmpeg lost its temp folder) and passed again. The wrapper now also removes the Chrome profiles its own renders leave in Temp (614 MB of this window's were removed by hand; older ones of other sessions were left).
+- Nothing was posted anywhere.
+
+**The films offered, and those not offered.**
+- Square, offered (25): `price_run`, `price_map`, `coopout_run`, `coopout_map`, `ie_run`, `tprice_run`, `tprice_map`, `quake_run`, `tcred_run`, `tcred_map`, `nino_run`, `nino_bars`, `bigload_run`, `ppa_run`, `curtail_run`, `curtail_bars`, `aeo_bars`, `aeo_scale`, `bluemesa_run`, `bluemesa_bars`, `reserve_run`, `forecast_run`, `forecast_bars`, `dualfuel_bars`, `dualfuel_map`.
+- Square, not offered (5). Each is a bar chart whose finding is one bar far above the rest, so most of the last frame stays empty however the notes are set. Its still stands.
+  - `ie_bars`: 41% empty, front load 51%. Ireland's 21.2% against seven countries from 1.1% to 4.7%.
+  - `quake_bars`: 35%. Oklahoma's 2,764 in 2015 against the rest.
+  - `bigload_bars`: 32%. 140 GW requested against 8.9 approved and 3.7 drawn.
+  - `reserve_bars`: 31%, front load 62%. 2023's $24.50 against $2.79 and $1.61.
+  - `ppa_bars`: 29%. 2012's $96 against the three later years.
+- Reels, offered (12): `price_run`, `price_map`, `coopout_run`, `coopout_map`, `ie_run`, `tprice_run`, `tprice_map`, `tcred_map`, `nino_run`, `bigload_run`, `bluemesa_run`, `dualfuel_map`. Every public finding but T3 has a Reels film. T3 (earthquakes) is offered square only: in the tall frame Oklahoma's spike leaves the right half empty (39%).
+- The other 18 Reels films fail the empty rule (26% to 50%) and are not offered. The trade findings need squares only, as in earlier parts.
+
+1. **Motion from the first frame, spread over the 10 seconds, no idle stretch.**
+   - `scripts/check_post_film.py --strict --grid` on all 30 (`check_post_film_sz6_x.txt`, `check_post_film_sz6_ig.txt`, Reels with `--safe-bottom 0.13`). Every offered film has idle 0.5 to 1.0 s, final hold 1.5 s, empty at most 25%, and front load at most 41%.
+   - The first renders passed 10 of 30 square: titles ran over the ticker, units wrapped, y-ticks were cut, bar labels overlapped, closing words lay on the x ticks, and a quarter or more of the last frame was empty.
+   - Seven rounds of mends followed (`check_post_film_sz_*.txt` to `sz6_*`; `mend_layout_s_to_y.py` names each round):
+     - titles given the lines they use;
+     - tickers and tick labels shortened;
+     - bar labels shortened, with the full name kept in the spec;
+     - closing words moved off the axis;
+     - notes added, each from figures the spec already held, none on a last bar (its note never fully appears).
+   - A commit message at 07:58 UTC said "square 25 of 30". The check run then gave 23; the two more passed at 08:02 UTC, after `ppa_run` and `reserve_run` were mended.
+2. **The header and title stand from frame one.** In every frame read (0 to 4.95 s, all 28 reader sets) "ERW Research" and the title are on screen from 0.00 s. The editor looked at the last frame of every film after each round, and at every still on contact sheets (`runs/c920/last/`, not in git), before a reader saw it.
+3. **An agent shown only the first 5 seconds can say what the chart measures.** 28 fresh agents (films 105 to 132), each shown six frames of one square film and nothing else. Every one said correctly what the chart measures (`first5_sz.md`, word for word).
+
+   | Film | "measures" (shortened) | Pass | Fault named, and what was done |
+   |---|---|---|---|
+   | price_run (105) | the average US home price a kWh, January to September, 2001 to 2026, cents | yes | the top tick "20 cents" read as part of the big number: the films' grammar (the unit sits on the top tick). Left |
+   | price_map (106) | each state's change in that price, 2026 against 2025, percent | yes | grey and still-blank tiles: grey is named in the source line ("not held"); blank tiles are still to fill. Left |
+   | coopout_run (107) | hours without power on ordinary days, co-op and investor-owned, 2015 to 2025 | yes | "ordinary days": defined in the source line. Left |
+   | coopout_map (108) | co-op minus investor-owned hours by state, 2025 | yes | the big number walks the states instead of staying on Maine: the maps' grammar. Left |
+   | ie_run (109) | Ireland's share of electricity used by data centres, 2020 to 2024, percent | yes | "2020: 10.5%" sits near the 20% line: the note fills the space the empty rule needs. For Samuel's eye |
+   | tprice_run (110, 130) | share of US homes on a time-of-day price, 2015 to 2025, percent | yes | the ticker's "changes with the time": mended to "on a time-of-day price"; notes far above their points: as ie_run |
+   | tprice_map (111, 131) | each state's share on such a price, 2025, percent | yes | the same words, mended; whether a blank tile is 0% or missing (blank tiles fill later, grey is "not held"). Left |
+   | quake_run (112, 132) | earthquakes of 2.5 or more a year, Oklahoma and Texas, 2010 to 2025 | yes | Oklahoma's area wore the Texas colour: mended (`noBand`, each line its own area, Oklahoma grey). The counter follows Texas, the finding: left. The series names stand at their places from frame one: the films' grammar |
+   | tcred_run (113) | home energy tax credits, billions of dollars, tax years 2015 to 2023 | yes | none of weight. Left |
+   | tcred_map (114) | those credits, dollars a home, by state, 2023 | yes | "each home": home accounts, named in the source line. Left |
+   | nino_run (115) | how far July to September ran above or below normal, El Nino zone, 1950 to 2026, C | yes | "sea surface" is in the source line, not the title. Left |
+   | nino_bars (116) | the eight warmest such seasons since 1950, C | yes | what "normal" is: the source line. Left |
+   | bigload_run (117) | ERCOT's approved big new users and their draw at one moment, GW, each monthly report | yes | the drawn figure gets no number in the ticker: the closing words give +7%. Left |
+   | curtail_run (118) | California's curtailed solar and wind, 1 January to 12 December, 2015 to 2026, bn kWh | yes | the moving dot ahead of the counter, and the 2017 note far from its point. Left |
+   | curtail_bars (119) | the same in April and May, 2025 against 2026 | yes | the counter one bar ahead of the bars: the bars' grammar. "Most of 2026's rise" needs the run beside it: for Samuel's words |
+   | aeo_bars (120) | the rise in US electricity use 2025 to 2050, each of the 11 outlook cases, percent | yes | the counter one bar ahead: as above; EIA named only in the source line. Left |
+   | aeo_scale (121) | US use in 2025, 2050 lowest and highest case, against double, trillion kWh | yes | as above. Left |
+   | bluemesa_run (122) | water in Blue Mesa on 22 October each year, 1969 to 2026, thousand acre-feet | yes | the top tick under the big number, as price_run. Left |
+   | bluemesa_bars (123) | the same, 1970 against 2025 and 2026 | yes | notes far above the 2026 bar; the 2026 bar has barely begun at 4.95 s. Left |
+   | forecast_run (124) | utilities' summer peak forecasts filed 2020 and 2025, first year = 100 | yes | no MW given: the index is the measure; the red line crosses its own name. Left |
+   | forecast_bars (125) | four-year forecast growth, all 82 areas and without three grids, percent | yes | the median note points at no bar: it describes all areas. Left |
+   | dualfuel_bars (126) | GW of dual-fuel gas generators, by switch and reported limits | yes | no year in the title: data year 2025 is in the source line. Left |
+   | dualfuel_map (127) | those that can switch to oil, GW, by state | yes | as above; the counter walking down read as a total going down at first: the maps' grammar. Left |
+   | ppa_run (128) | solar contract prices, 2024 dollars a MWh, by year signed, 2012 to 2024 | yes | whose contracts: Berkeley Lab's sample, in the source line. Left |
+   | reserve_run (129) | ERCOT's day-ahead responsive reserve price, dollars a MW an hour, January to October, 2022 to 2026 | yes | "$30 a MW an hour" under the number read as a cap: as price_run. Left |
+
+4. **Every figure in words is a row's own value.**
+   - The builders check each figure they say against the answers: `specs_check_s.txt` to `specs_check_z.txt`.
+   - The notes added by `mend_layout_s_to_y.py` carry only numbers the spec already held: the script asserts it for every note.
+   - Route 2 recounted the headline figures with the csv module for each part (`answers/count_check_s.txt` to `answers/count_check_z.txt`).
+
+**For Samuel's eye.**
+- Notes set high to keep the last frame under a quarter empty sometimes sit near a gridline of another value. Three readers named it (ie_run, tprice_run, curtail_run); each still read the chart rightly.
+- In bar films the big number names a bar a moment before the bar has grown (five readers). It is how every bar film of this chain moves.

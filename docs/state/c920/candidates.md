@@ -1750,3 +1750,12 @@ The questions are in `questions_t.md`, committed before any table was opened for
 **Dead in Part Z.**
 - **Failed the panel:** q462, q464, q469, q470, q477, q478 and q479.
 - **Not sent:** q461, q465 and q468 (refused in part or as asked); q466, q467, q474 and q480 (weak or flat); q472, q475 and q476 (old data); q473 (not fit).
+
+## The films of Parts S to Z, offered and not (16 December, 08:20 UTC)
+
+All 30 films were rendered, square and Reels, mended over seven rounds, and checked with `check_post_film.py --strict --grid` (`posts/check_post_film_sz6_*.txt`); 28 first-five-second readers each said rightly what the chart measures (`posts/first5_sz.md`). The details are in `posts/film_checks.md`, Parts S to Z.
+- Offered, square and Reels: S1 (`price_run`, `price_map`), S2 (`coopout_run`, `coopout_map`), T1 (`ie_run`), T2 (`tprice_run`, `tprice_map`), U1 (`tcred_map`), U2 (`nino_run`), V2 (`bigload_run`), Y1 (`bluemesa_run`), Y4 (`dualfuel_map`).
+- Offered, square only: T3 (`quake_run`), U1 (`tcred_run`), U2 (`nino_bars`), W1 (`ppa_run`), X1 (`curtail_run`, `curtail_bars`), X2 (`aeo_bars`, `aeo_scale`), Y1 (`bluemesa_bars`), Y2 (`reserve_run`), Y3 (`forecast_run`, `forecast_bars`), Y4 (`dualfuel_bars`).
+- Not offered as films, stills only: `ie_bars`, `quake_bars`, `bigload_bars`, `ppa_bars`, `reserve_bars`. In each, one bar stands far above the rest, and 29% to 41% of the last frame stays empty.
+- No films: V1 (Samuel's ruling on the year), X3 and S3 (for the trade, stills or none, as planned).
+- On Samuel's review page these are items 63 to 80.
