@@ -1,0 +1,5 @@
+CAISO 2020 battery requests 136 mw 31903.087 {'withdrawn': 99, 'active': 36, 'operating': 1}
+CAISO 2021 battery requests 348 mw 99236.075 {'withdrawn': 209, 'active': 138, 'operating': 1}
+CAISO 2022 battery requests 2 mw 376.9 {'withdrawn': 2}
+CAISO 2023 battery requests 540 mw 118597.933 {'withdrawn': 453, 'active': 87}
+CAISO 2024 battery requests 0 mw 0.0 {}

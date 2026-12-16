@@ -1,0 +1,5 @@
+[{"key": "sd01", "question": "In 2022, how many storage requests joined CAISO's queue, totaling how many MW?"},
+ {"key": "after", "question": "How many storage requests joined CAISO's interconnection queue in 2022, and how many MW?"},
+ {"key": "ercot", "question": "During 2021, how many solar projects entered ERCOT's interconnection queue, and how many MW?"},
+ {"key": "asof", "question": "In 2022, how many storage requests were active in CAISO's queue?"},
+ {"key": "now", "question": "How many battery requests are active in CAISO's interconnection queue?"}]

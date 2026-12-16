@@ -450,3 +450,22 @@ _MW_OF_183 = re.compile(r"\b(mw|megawatts?|gw|gigawatts?) of ((?:[a-z]+ ){0,3}?)
 
 def SIDE_NUMBER(question, meta, n):      # noqa: F811, N802
     return _side_number_183(_MW_OF_183.sub(r"\1 of \2capacity", question or ""), meta, n)
+
+
+# chain 910 (session 23197, the seventeenth thirty's sd01, a venture investor's "In 2022, how many storage requests joined CAISO's queue,
+# totaling how many MW?", refused as a queue "as of a year named"). A year of entry said before the word of entry ("in 2022, how many ...
+# joined") is the same year of entry as "joined ... in 2022" (session 23165): the year is moved after the word and the question read so. A
+# year said before with no word of entry after it is left as it was
+ENTRY_BEFORE_197 = re.compile(r"\b(?:in|during) ((?:19|20)\d\d)\b(?=[^.?;]{0,80}?\b(entered|entering|joined|joining|filed|submitted|applied|queued)\b)",
+                              re.IGNORECASE)
+_compute_197 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = question or ""
+    m = ENTRY_BEFORE_197.search(q)
+    if m and not ENTRY_165.search(q):
+        verb = re.search(rf"\b{m.group(2)}\b", q[m.end():])
+        at = m.end() + verb.end()
+        q = q[:m.start()] + q[m.end():at] + f" in {m.group(1)}" + q[at:]
+    return _compute_197(in_dir, q)

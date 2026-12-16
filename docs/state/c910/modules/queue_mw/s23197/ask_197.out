@@ -1,0 +1,45 @@
+====================================================================================================
+sd01 | In 2022, how many storage requests joined CAISO's queue, totaling how many MW?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: Of the battery requests that entered CAISO's interconnection queue in 2022, how many, and how many MW, had withdrawn, reached operation, or were still active or suspended at the end of 2025 (Berkeley Lab's data file)?
+sentence: 2 battery requests entered CAISO's interconnection queue in 2022, 377 MW requested (0.4 GW). By the end of 2025, as Berkeley Lab's data file gives it, 2 had withdrawn (377 MW), 0 reached operation (0 MW), 0 were still active (0 MW), 0 were suspended (0 MW)
+why: Berkeley Lab's Queued Up data file, 2026 edition (through 2025): the requests of region CAISO whose queue year (Berkeley Lab's q_year) is 2022, whose technology names battery, every status, their capacity summed as the file gives it. Berkeley Lab's file is read for CAISO because the operator's own report as held lists no withdrawn requests. A request is not a plant: the MW is what was asked for, not what was built.
+numbers: {"projects": 2, "mw": 376.9, "hybrids": 0, "unsplit": 0, "mw_unsplit": 0, "mw_single": 376.9, "largest_mw": 254.3, "operating_projects": 0, "operating_mw": 0, "withdrawn_projects": 2, "withdrawn_mw": 376.9, "active_projects": 0, "active_mw": 0, "suspended_projects": 0, "suspended_mw": 0, "other_projects": 0, "other_mw": 0}
+python all matched: True | 14 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "lbnl_interconnection_queue", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 1.1
+====================================================================================================
+after | How many storage requests joined CAISO's interconnection queue in 2022, and how many MW?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: Of the battery requests that entered CAISO's interconnection queue in 2022, how many, and how many MW, had withdrawn, reached operation, or were still active or suspended at the end of 2025 (Berkeley Lab's data file)?
+sentence: 2 battery requests entered CAISO's interconnection queue in 2022, 377 MW requested (0.4 GW). By the end of 2025, as Berkeley Lab's data file gives it, 2 had withdrawn (377 MW), 0 reached operation (0 MW), 0 were still active (0 MW), 0 were suspended (0 MW)
+why: Berkeley Lab's Queued Up data file, 2026 edition (through 2025): the requests of region CAISO whose queue year (Berkeley Lab's q_year) is 2022, whose technology names battery, every status, their capacity summed as the file gives it. Berkeley Lab's file is read for CAISO because the operator's own report as held lists no withdrawn requests. A request is not a plant: the MW is what was asked for, not what was built.
+numbers: {"projects": 2, "mw": 376.9, "hybrids": 0, "unsplit": 0, "mw_unsplit": 0, "mw_single": 376.9, "largest_mw": 254.3, "operating_projects": 0, "operating_mw": 0, "withdrawn_projects": 2, "withdrawn_mw": 376.9, "active_projects": 0, "active_mw": 0, "suspended_projects": 0, "suspended_mw": 0, "other_projects": 0, "other_mw": 0}
+python all matched: True | 14 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "lbnl_interconnection_queue", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 1.0
+====================================================================================================
+ercot | During 2021, how many solar projects entered ERCOT's interconnection queue, and how many MW?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: Of the solar requests that entered ERCOT's interconnection queue in 2021, how many, and how many MW, had withdrawn, reached operation, or were still active or suspended at the end of 2025 (Berkeley Lab's data file)?
+sentence: 130 solar requests entered ERCOT's interconnection queue in 2021, 27,017 MW requested (27.0 GW). By the end of 2025, as Berkeley Lab's data file gives it, 30 had withdrawn (6,739 MW), 5 reached operation (1,029 MW), 84 were still active (16,891 MW), 11 were suspended (2,358 MW)
+why: Berkeley Lab's Queued Up data file, 2026 edition (through 2025): the requests of region ERCOT whose queue year (Berkeley Lab's q_year) is 2021, whose technology names solar, every status, their capacity summed as the file gives it. Berkeley Lab's file is read for ERCOT because the operator's own report as held lists no withdrawn requests. 35 of them are hybrids, each counted with its whole MW (7,846 MW in all): Berkeley Lab's file does not split their MW between solar and the rest. A request is not a plant: the MW is what was asked for, not what was built.
+numbers: {"projects": 130, "mw": 27016.94, "hybrids": 35, "unsplit": 35, "mw_unsplit": 7845.98, "mw_single": 19170.96, "largest_mw": 773.0, "operating_projects": 5, "operating_mw": 1029.33, "withdrawn_projects": 30, "withdrawn_mw": 6739.03, "active_projects": 84, "active_mw": 16891.02, "suspended_projects": 11, "suspended_mw": 2357.56, "other_projects": 0, "other_mw": 0}
+python all matched: True | 14 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "lbnl_interconnection_queue", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 1.0
+====================================================================================================
+asof | In 2022, how many storage requests were active in CAISO's queue?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: queue_mw not answered (the queue is read as its report stands, not as of a year named)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the queue is read as its report stands, not as of a year named.
+seconds: 0.0
+====================================================================================================
+now | How many battery requests are active in CAISO's interconnection queue?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: How many battery projects, and how many MW, are active in CAISO's interconnection queue (CAISO's own queue report, the latest read)?
+sentence: 238 battery projects, 70.1 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07
+why: CAISO's own queue report, the latest read: the requests listed as active whose technology names battery, their capacity summed as the report gives it. 153 of them are hybrids, whose MW is the whole project's, as the report gives it; the 85 single-technology projects hold 23.3 GW. A request in the queue is not a plant: many withdraw before they are built.
+numbers: {"projects": 238, "mw": 70096.463, "hybrids": 153, "unsplit": 0, "mw_unsplit": 0, "mw_single": 23271.513, "largest_mw": 3200.0}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_interconnection_queue", "publisher": "CAISO", "license": "public", "read": "2026-12-07"}
+seconds: 0.6
