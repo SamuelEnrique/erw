@@ -121,10 +121,11 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 03:12 to 03:13: q318 extended in route 1 for the films (`4ca2caf9e`, `2a9a70696`); the recount still 120, 0 differ. A copy over `count_check_r.txt` was put right in the next commit.
 - 03:13 to 03:33: Part R specs, stills and films (`ed23d3339`, `647bf9d37`): six specs, 511 checks (503 equal, eight notes). Stills mended before any film (sources, two four-line titles, "-0%"). Four films, square and Reels, pass `check_post_film --strict` after `coop_bars` was refitted (27% empty). First-5 readers, films 98 to 104: every one said what the chart measures. The tile film gained an optional `fallScale` (falls shaded by size), set on Part R's maps only. Drive C fell to 0.5 GB during the stills: this window removed 127 MB of its own frames and told chain 900, whose answer named the data machine's 17:00 run; renders held unless 3 GB is free.
 - 03:34: records: `first5_r.md`, `film_checks.md` Part R, `candidates.md` Part R, the review page (items 14 and 15 with films; 61 and 62 for the trade; items after 13 renumbered with their references; the fifteenth batch's dead; two rulings, the bill three times and co-ops twice).
+- 03:35 to 03:50: row C920-16 (Part R, at 19f7a4755) on the branch (`b99c25715`), chain 900 told. Part S's twenty questions (`7ec567f92`), written before any table was opened for them. Route 1: all 20 answered (q332, the pipelines' own gas, refused in part: the warehouse holds only the remainder after the four sectors; q329's count of companies is a floor, EIA's imputed rows not held). Route 2 (`count_csv_s.py`): 87 figures, 0 differ.
 
 ## Where things are
 
-- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `questions_i.md`, `questions_j.md`, `questions_k.md`, `questions_l.md`, `questions_m.md`, `questions_n.md`, `questions_o.md`, `questions_p.md`, `questions_q.md`, `questions_r.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`, `answersI.json`, `answersJ.json`, `answersK.json`, `answersL.json`).
+- Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `questions_i.md`, `questions_j.md`, `questions_k.md`, `questions_l.md`, `questions_m.md`, `questions_n.md`, `questions_o.md`, `questions_p.md`, `questions_q.md`, `questions_r.md`, `questions_s.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`, `answersI.json`, `answersJ.json`, `answersK.json`, `answersL.json`).
 - Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y16.md`, `batch16.md` and `preregistered_y16.md`, `answers/`).
 - Scoring and the findings kept: `docs/state/c920/candidates.md`.
 - Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`, `build_specs_h.py`, `build_specs_i.py`, `build_specs_j.py`, `build_specs_k.py`, `build_specs_l.py`, `build_specs_m.py`, `build_specs_n.py`, `build_specs_o.py`, `build_specs_p.py`, `build_specs_q.py`, `build_specs_r.py`.
@@ -133,5 +134,4 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Row C920-16 (Part R): tree-walking tests, origin/main merged, held_public on the branch, the row, chain 900 told.
-- Part S (q321 to q340): questions before any table, route 1 (read() refuses a table not public), route 2, round Y17, specs and films from 105 (renders only with 3 GB free on drive C), records, row C920-17.
+- Part S (q321 to q340): round Y17, specs and films from 105 (renders only with 3 GB free on drive C), records, row C920-17.
