@@ -64,10 +64,32 @@ def main():
             rows += [row(T1, a_.entity, "retail_sales", a_.ts_utc, a_.value, f"{s_}_mwh", m_), row(T1, c_.entity, "customers", c_.ts_utc, c_.value, f"{s_}_cus", m_),
                      row(T8, p0.entity, "retail_price", p0.ts_utc, p0.value, f"{s_}_p", m_)]
         spec += [["sum", f"{s_}_mwh", f"{s_}_mwh"], ["mean", f"{s_}_cus", f"{s_}_cus"], ["ratio", f"{s_}_mwh_home", f"{s_}_mwh", f"{s_}_cus"]]
+    for m_ in m25:
+        a_, c_, p0 = SAL[("US", "RES", m_)], CUS[("US", "RES", m_)], PRI[("US", "RES", m_)]
+        rows += [row(T1, a_.entity, "retail_sales", a_.ts_utc, a_.value, "US_mwh", m_), row(T1, c_.entity, "customers", c_.ts_utc, c_.value, "US_cus", m_),
+                 row(T8, p0.entity, "retail_price", p0.ts_utc, p0.value, "US_p", m_)]
+    spec += [["sum", "US_mwh", "US_mwh"], ["mean", "US_cus", "US_cus"], ["ratio", "US_mwh_home", "US_mwh", "US_cus"]]
+    T2s = "eia_seds_residential_annual"
+    sx = read(T2s, usecols=["entity", "variable", "ts_utc", "value"])
+    sx = sx[sx.ts_utc.str[:4] == "2024"]
+    SX = {tuple(r.entity.split(":")[1:3]): r for r in sx.itertuples()}
+    m24 = [f"2024-{mm:02d}" for mm in range(1, 13)]
+    for k, grp in (("south", SOUTH), ("neng", NENG)):
+        for s_ in grp:
+            assert all((s_, "RES", m_) in CUS for m_ in m24), s_
+            for code_, kk in (("TERCV", "all"), ("ESRCV", "el"), ("NGRCV", "gas"), ("PARCV", "oil")):
+                r = SX[(code_, s_)]; rows.append(row(T2s, r.entity, "expenditures", r.ts_utc, r.value, f"{k}_{kk}24", s_))
+            for m_ in m24:
+                c_ = CUS[(s_, "RES", m_)]; rows.append(row(T1, c_.entity, "customers", c_.ts_utc, c_.value, f"{k}_cus24", m_))
+        spec += [["sum", f"{k}_cus24_sum", f"{k}_cus24"], ["scale", f"{k}_homes24", f"{k}_cus24_sum", 1 / 12]]
+        for kk in ("all", "el", "gas", "oil"):
+            spec += [["sum", f"{k}_{kk}24_usd", f"{k}_{kk}24"], ["ratio", f"{k}_{kk}24_home", f"{k}_{kk}24_usd", f"{k}_homes24"]]
+    spec += [["ratio", "neng_over_south_all24", "neng_all24_home", "south_all24_home"], ["share", "south_el_share24", "south_el24_usd", "south_all24_usd"], ["share", "neng_el_share24", "neng_el24_usd", "neng_all24_usd"]]
     f = answer("q221", "Does a home in the South pay more for electricity over a year than a home in New England, though its kilowatt-hour is cheaper?", "", spec, rows, [T1, T8],
                "EIA-861M, the residential sector, each state and DC, the twelve months of 2025 (the newest full year): sales (MWh), customers (the mean of the months) and EIA's average price (USD per MWh). "
                "A year's bill = the sum over the months of sales times price, over the customers; the price over the year = that sum over the sales. Before taxes EIA does not count; a customer is an account, most of them homes. "
-               "The South is the Census Bureau's South (DE, MD, DC, VA, WV, NC, SC, GA, FL, KY, TN, AL, MS, AR, LA, OK, TX); New England is CT, ME, MA, NH, RI and VT.")
+               "The South is the Census Bureau's South (DE, MD, DC, VA, WV, NC, SC, GA, FL, KY, TN, AL, MS, AR, LA, OK, TX); New England is CT, ME, MA, NH, RI and VT. "
+               "Beside it, after round Y12: all the energy homes buy (EIA SEDS residential expenditures, all sources, electricity, natural gas and petroleum, 2024, the newest year held) over the residential customers of 2024 (the mean of the months), for the two regions.")
     g = A["q221"]["figures"]
     for s_ in have:
         usd = sum(SAL[(s_, "RES", m_)].value * PRI[(s_, "RES", m_)].value for m_ in m25)
@@ -77,6 +99,8 @@ def main():
         assert len(gg) == len(grp), (k, gg)
         usd = sum(g[f"{s_}_usd"] for s_ in gg); mwh = sum(f[f"{s_}_mwh"] for s_ in gg); cus = sum(f[f"{s_}_cus"] for s_ in gg)
         g.update({f"{k}_bill": usd / cus, f"{k}_cents": usd / mwh / 10, f"{k}_mwh_home": mwh / cus})
+    usd_us = sum(SAL[("US", "RES", m_)].value * PRI[("US", "RES", m_)].value for m_ in m25)
+    g.update({"US_usd": usd_us, "US_bill": usd_us / f["US_cus"], "US_cents": usd_us / f["US_mwh"] / 10})
     ob = sorted(have, key=lambda s_: -g[f"{s_}_bill"]); oc = sorted(have, key=lambda s_: -g[f"{s_}_cents"])
     g.update({"states_held": len(have), "bill_order": ob, "cents_order": oc, "south_over_neng_bill": g["south_bill"] / g["neng_bill"], "neng_over_south_cents": g["neng_cents"] / g["south_cents"],
               "ma_bill_rank": ob.index("MA") + 1, "ma_cents_rank": oc.index("MA") + 1, "ga_bill_rank": ob.index("GA") + 1, "ga_cents_rank": oc.index("GA") + 1})
@@ -261,6 +285,10 @@ def main():
             role = f"eve{y}" if d_.endswith("12-24") else f"day{y}" if d_.endswith("12-25") else f"ord{y}"
             rows.append(row(T10, "eia930:US48", "demand_mwh", du.loc[d_].ts_utc, du.loc[d_].value, role, d_))
         spec += [["val", f"eve_{y}", f"eve{y}"], ["val", f"day_{y}", f"day{y}"], ["pct", f"day_vs_eve_{y}", f"day_{y}", f"eve_{y}"], ["mean", f"ord_mean_{y}", f"ord{y}"]]
+    for dd_ in range(26, 32):
+        d_ = f"2025-12-{dd_:02d}"
+        rows.append(row(T10, "eia930:US48", "demand_mwh", du.loc[d_].ts_utc, du.loc[d_].value, "after2025", d_))
+    spec += [["min", "after_min_2025", "after2025"], ["max", "after_max_2025", "after2025"]]
     f = answer("q226", "Did the lower 48 use more electricity on Christmas Eve or on Christmas Day last year?", "", spec, rows, [T10],
                "EIA-930, demand of the lower 48 states (EIA's US48), MWh over EIA's Eastern day, 24 and 25 December of each year 2019 to 2025, against an ordinary December day: the median of 1 to 23 December "
                "(the mean of those days beside it). The days of the week differ from year to year.")
@@ -442,7 +470,7 @@ def main():
     names = {"MCRIMUS2": "total", "MCRIMUSPG2": "gulf", "MCRIMUSCA2": "canada", "MCRIMUSMX2": "mexico", "MCRIMXX2": "opec", "MCRIMUSSA2": "saudi", "MCRIMIZ2": "iraq", "MCRIMUSVE2": "venezuela", "MCRIMUSBR2": "brazil", "MCRIMUSCO2": "colombia"}
     CI = {(r.entity, r.m): r for r in ci2[ci2.entity.isin([f"eia:{k}" for k in names])].itertuples()}
     rows = []; spec = []; yrs2 = []
-    for y in (2001, 2008, 2016, 2026):
+    for y in range(2001, 2027):
         ms = [f"{y}-{mm:02d}" for mm in range(1, nmc + 1)]
         yrs2.append(y)
         for k, nm in names.items():
@@ -456,10 +484,12 @@ def main():
             if nm != "total" and any(s[1] == f"{nm}_sum_{y}" for s in spec):
                 spec.append(["share", f"{nm}_pct_{y}", f"{nm}_sum_{y}", f"total_sum_{y}"])
     f = answer("q232", "Where does the crude oil the US imports come from: does most of it come from the Middle East?", "", spec, rows, [T17],
-               f"EIA, US imports of crude oil by country of origin, thousand barrels a day, January to {MON[nmc - 1]} of 2026 and of 2001, 2008 and 2016 for comparison ({lmc} the newest month held). "
+               f"EIA, US imports of crude oil by country of origin, thousand barrels a day, January to {MON[nmc - 1]} of each year 2001 to 2026 ({lmc} the newest month held). "
                "Shares are of the sum of the months' daily rates (months weigh alike). 'Persian Gulf' is EIA's own group (Bahrain, Iran, Iraq, Kuwait, Qatar, Saudi Arabia, the United Arab Emirates); a country with no imports in a month has no row, counted as none.")
     g = A["q232"]["figures"]
-    g.update({"months": nmc, "total_kbd_2026": f["total_sum_2026"] / nmc})
+    g.update({"months": nmc, "total_kbd_2026": f["total_sum_2026"] / nmc, "years": yrs2,
+              "canada_over_gulf_first": next(y for y in yrs2 if f[f"canada_pct_{y}"] > f[f"gulf_pct_{y}"]),
+              "gulf_pct_max_year": max(yrs2, key=lambda y: f[f"gulf_pct_{y}"]), "canada_over_half_first": next((y for y in yrs2 if f[f"canada_pct_{y}"] > 50), None)})
     A["q232"]["sentence"] = (f"No: January to {MON[nmc - 1]} 2026, {f['canada_pct_2026']:.0f}% of the crude the US imported came from Canada and {f['mexico_pct_2026']:.0f}% from Mexico; the Persian Gulf gave {f['gulf_pct_2026']:.0f}% "
                              f"(Saudi Arabia {f['saudi_pct_2026']:.0f}%, Iraq {f['iraq_pct_2026']:.0f}%). In the same months of 2001 the Gulf gave {f['gulf_pct_2001']:.0f}% and Canada {f['canada_pct_2001']:.0f}%. "
                              f"Imports averaged {g['total_kbd_2026'] / 1e3:.1f} million barrels a day.")

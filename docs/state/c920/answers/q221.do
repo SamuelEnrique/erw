@@ -564,3 +564,93 @@ display "WY_cus = " %20.6f f152
 * f153 = WY_mwh_home; expected 10.017395460969798
 scalar f153 = f151/f152
 display "WY_mwh_home = " %20.6f f153
+* f154 = US_mwh; expected 1519150969.1
+quietly summarize value if role == "US_mwh"
+scalar f154 = r(sum)
+display "US_mwh = " %20.6f f154
+* f155 = US_cus; expected 144800862.0
+quietly summarize value if role == "US_cus"
+scalar f155 = r(mean)
+display "US_cus = " %20.6f f155
+* f156 = US_mwh_home; expected 10.491311640810535
+scalar f156 = f154/f155
+display "US_mwh_home = " %20.6f f156
+* f157 = south_cus24_sum; expected 692481476.0
+quietly summarize value if role == "south_cus24"
+scalar f157 = r(sum)
+display "south_cus24_sum = " %20.6f f157
+* f158 = south_homes24; expected 57706789.666666664
+scalar f158 = f157*0.08333333333333333
+display "south_homes24 = " %20.6f f158
+* f159 = south_all24_usd; expected 125369700000.0
+quietly summarize value if role == "south_all24"
+scalar f159 = r(sum)
+display "south_all24_usd = " %20.6f f159
+* f160 = south_all24_home; expected 2172.5294497263926
+scalar f160 = f159/f158
+display "south_all24_home = " %20.6f f160
+* f161 = south_el24_usd; expected 105778600000.0
+quietly summarize value if role == "south_el24"
+scalar f161 = r(sum)
+display "south_el24_usd = " %20.6f f161
+* f162 = south_el24_home; expected 1833.0356031068766
+scalar f162 = f161/f158
+display "south_el24_home = " %20.6f f162
+* f163 = south_gas24_usd; expected 14982100000.0
+quietly summarize value if role == "south_gas24"
+scalar f163 = r(sum)
+display "south_gas24_usd = " %20.6f f163
+* f164 = south_gas24_home; expected 259.6245621449663
+scalar f164 = f163/f158
+display "south_gas24_home = " %20.6f f164
+* f165 = south_oil24_usd; expected 4303000000.0
+quietly summarize value if role == "south_oil24"
+scalar f165 = r(sum)
+display "south_oil24_usd = " %20.6f f165
+* f166 = south_oil24_home; expected 74.56661555521524
+scalar f166 = f165/f158
+display "south_oil24_home = " %20.6f f166
+* f167 = neng_cus24_sum; expected 79845296.0
+quietly summarize value if role == "neng_cus24"
+scalar f167 = r(sum)
+display "neng_cus24_sum = " %20.6f f167
+* f168 = neng_homes24; expected 6653774.666666666
+scalar f168 = f167*0.08333333333333333
+display "neng_homes24 = " %20.6f f168
+* f169 = neng_all24_usd; expected 23479300000.0
+quietly summarize value if role == "neng_all24"
+scalar f169 = r(sum)
+display "neng_all24_usd = " %20.6f f169
+* f170 = neng_all24_home; expected 3528.718836485997
+scalar f170 = f169/f168
+display "neng_all24_home = " %20.6f f170
+* f171 = neng_el24_usd; expected 13292800000.0
+quietly summarize value if role == "neng_el24"
+scalar f171 = r(sum)
+display "neng_el24_usd = " %20.6f f171
+* f172 = neng_el24_home; expected 1997.7833133713978
+scalar f172 = f171/f168
+display "neng_el24_home = " %20.6f f172
+* f173 = neng_gas24_usd; expected 3888500000.0
+quietly summarize value if role == "neng_gas24"
+scalar f173 = r(sum)
+display "neng_gas24_usd = " %20.6f f173
+* f174 = neng_gas24_home; expected 584.4051226261345
+scalar f174 = f173/f168
+display "neng_gas24_home = " %20.6f f174
+* f175 = neng_oil24_usd; expected 6091900000.0
+quietly summarize value if role == "neng_oil24"
+scalar f175 = r(sum)
+display "neng_oil24_usd = " %20.6f f175
+* f176 = neng_oil24_home; expected 915.5555012282754
+scalar f176 = f175/f168
+display "neng_oil24_home = " %20.6f f176
+* f177 = neng_over_south_all24; expected 1.6242444202219686
+scalar f177 = f170/f160
+display "neng_over_south_all24 = " %20.6f f177
+* f178 = south_el_share24; expected 84.37333741725472
+scalar f178 = f161/f159*100
+display "south_el_share24 = " %20.6f f178
+* f179 = neng_el_share24; expected 56.614975744592044
+scalar f179 = f171/f169*100
+display "neng_el_share24 = " %20.6f f179

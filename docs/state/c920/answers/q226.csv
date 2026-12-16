@@ -1,5 +1,5 @@
 # Chain 920, q226: Did the lower 48 use more electricity on Christmas Eve or on Christmas Day last year?
-# Built by docs/state/c920/answers/build_n.py, 2026-12-15T23:52:05Z
+# Built by docs/state/c920/answers/build_n.py, 2026-12-16T00:00:55Z
 # Careful: EIA-930, demand of the lower 48 states (EIA's US48), MWh over EIA's Eastern day, 24 and 25 December of each year 2019 to 2025, against an ordinary December day: the median of 1 to 23 December (the mean of those days beside it). The days of the week differ from year to year.
 # eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia930_daily_demand: Retrieved: 20261214T162116Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (330 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
@@ -180,3 +180,9 @@ eia930_daily_demand,eia930:US48,demand_mwh,2025-12-22T00:00:00Z,11690015.0,ord20
 eia930_daily_demand,eia930:US48,demand_mwh,2025-12-23T00:00:00Z,11263571.0,ord2025,2025-12-23
 eia930_daily_demand,eia930:US48,demand_mwh,2025-12-24T00:00:00Z,10531704.0,eve2025,2025-12-24
 eia930_daily_demand,eia930:US48,demand_mwh,2025-12-25T00:00:00Z,9992574.0,day2025,2025-12-25
+eia930_daily_demand,eia930:US48,demand_mwh,2025-12-26T00:00:00Z,10577324.0,after2025,2025-12-26
+eia930_daily_demand,eia930:US48,demand_mwh,2025-12-27T00:00:00Z,10574573.0,after2025,2025-12-27
+eia930_daily_demand,eia930:US48,demand_mwh,2025-12-28T00:00:00Z,10729309.0,after2025,2025-12-28
+eia930_daily_demand,eia930:US48,demand_mwh,2025-12-29T00:00:00Z,11851412.0,after2025,2025-12-29
+eia930_daily_demand,eia930:US48,demand_mwh,2025-12-30T00:00:00Z,12628074.0,after2025,2025-12-30
+eia930_daily_demand,eia930:US48,demand_mwh,2025-12-31T00:00:00Z,12293764.0,after2025,2025-12-31

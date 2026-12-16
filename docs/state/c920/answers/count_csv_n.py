@@ -71,6 +71,17 @@ def main():
         put("q221", f"{k}_cents", sum(usd[s] for s in grp) / sum(mwh[s] for s in grp) / 10)
         put("q221", f"{k}_mwh_home", sum(mwh[s] for s in grp) / sum(nc[s] for s in grp))
     ob = sorted(bill, key=lambda s: -bill[s])
+    uu = sum(sal[("US", "RES", m)] * pri[("US", "RES", m)] for m in m25)
+    put("q221", "US_bill", uu / mean([cus[("US", "RES", m)] for m in m25])); put("q221", "US_cents", uu / sum(sal[("US", "RES", m)] for m in m25) / 10)
+    sx = {}
+    for r in rows("eia_seds_residential_annual"):
+        p = r["entity"].split(":")
+        if r["ts_utc"][:4] == "2024" and p[1] in ("TERCV", "ESRCV", "NGRCV", "PARCV"):
+            sx[(p[1], p[2])] = float(r["value"])
+    for k, grp in (("south", SOUTH), ("neng", NENG)):
+        h24 = sum(mean([cus[(s, "RES", f"2024-{m:02d}")] for m in range(1, 13)]) for s in grp)
+        for code, kk in (("TERCV", "all"), ("ESRCV", "el"), ("PARCV", "oil")):
+            put("q221", f"{k}_{kk}24_home", sum(sx[(code, s)] for s in grp) / h24)
     put("q221", "states_held", len(bill)); put("q221", "HI_bill", bill["HI"]); put("q221", "NM_bill", bill["NM"]); put("q221", "ma_bill_rank", ob.index("MA") + 1)
 
     # q224
@@ -165,6 +176,7 @@ def main():
         if all(d in us48 for d in days):
             ny += 1; nmore += us48[f"{y}-12-24"] > us48[f"{y}-12-25"]
     put("q226", "eve_2025", us48["2025-12-24"]); put("q226", "day_2025", us48["2025-12-25"]); put("q226", "n_eve_more", nmore)
+    put("q226", "after_min_2025", min(us48[f"2025-12-{d:02d}"] for d in range(26, 32)))
     put("q226", "ord_med_2025", med([us48[f"2025-12-{d:02d}"] for d in range(1, 24)]))
 
     # q227
@@ -239,6 +251,8 @@ def main():
         return sum(im.get((code, f"{y}-{m:02d}"), 0) for m in range(1, nmc + 1)) / sum(im[("MCRIMUS2", f"{y}-{m:02d}")] for m in range(1, nmc + 1)) * 100
     put("q232", "canada_pct_2026", shr("MCRIMUSCA2", 2026)); put("q232", "gulf_pct_2026", shr("MCRIMUSPG2", 2026)); put("q232", "gulf_pct_2001", shr("MCRIMUSPG2", 2001))
     put("q232", "mexico_pct_2026", shr("MCRIMUSMX2", 2026)); put("q232", "saudi_pct_2026", shr("MCRIMUSSA2", 2026)); put("q232", "canada_pct_2001", shr("MCRIMUSCA2", 2001))
+    put("q232", "canada_over_gulf_first", next(y for y in range(2001, 2027) if shr("MCRIMUSCA2", y) > shr("MCRIMUSPG2", y)))
+    put("q232", "canada_over_half_first", next(y for y in range(2001, 2027) if shr("MCRIMUSCA2", y) > 50)); put("q232", "canada_pct_2019", shr("MCRIMUSCA2", 2019)); put("q232", "gulf_pct_2014", shr("MCRIMUSPG2", 2014))
     put("q232", "total_kbd_2026", mean([im[("MCRIMUS2", f"2026-{m:02d}")] for m in range(1, nmc + 1)]))
 
     # q234

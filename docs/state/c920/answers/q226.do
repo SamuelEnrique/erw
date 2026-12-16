@@ -122,3 +122,11 @@ display "day_vs_eve_2025 = " %20.6f f27
 quietly summarize value if role == "ord2025"
 scalar f28 = r(mean)
 display "ord_mean_2025 = " %20.6f f28
+* f29 = after_min_2025; expected 10574573.0
+quietly summarize value if role == "after2025"
+scalar f29 = r(min)
+display "after_min_2025 = " %20.6f f29
+* f30 = after_max_2025; expected 12628074.0
+quietly summarize value if role == "after2025"
+scalar f30 = r(max)
+display "after_max_2025 = " %20.6f f30
