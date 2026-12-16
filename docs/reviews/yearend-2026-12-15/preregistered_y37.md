@@ -1,4 +1,4 @@
-# Round Y37, registered before any reader answers (chain 920, session 25001, 16 December 2026, 15:27 UTC)
+# Round Y37, registered before any reader answers (chain 920, session 25001, 16 December 2026, 15:25 UTC)
 
 The batch is `batch37.md`: twelve posts. Nine come from Part AM's answers (`docs/state/c920/questions_am.md`, `answers/q721` to `q740`).
 
