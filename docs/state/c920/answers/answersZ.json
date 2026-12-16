@@ -1,0 +1,2889 @@
+{
+ "built": "2026-12-16T06:04:06Z",
+ "tables": {
+  "eia930_demand_weather": [
+   "# Retrieved: 20261215T055950Z (UTC) by warehouse/derived/demand_weather.py",
+   "# Source: erw:demand_weather ERW derived table, demand growth with the weather taken out (docs/methods/demand_weather.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/demand_weather.md",
+   "# File holds 1057 rows, 2019-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 1057 rows: 1057 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia923_plant_fuel_monthly": [
+   "# Retrieved: 20261023T063207Z (UTC) by warehouse/connectors/eia923_monthly.py",
+   "# Source: eia:eia923:monthly U.S. Energy Information Administration, Form EIA-923, Schedules 2, 3, 4 and 5, page 1, https://www.eia.gov/electricity/data/eia923/",
+   "# File holds 660531 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_multifuel_generators": [
+   "# Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:multifuel U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_5_Multifuel_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 3785 rows, one snapshot; the previous file held 3785 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "generation_outages_hourly": [
+   "# Retrieved: 20261216T025941Z (UTC) by warehouse/connectors/grid_outages.py",
+   "# Source: spp:CAP-GEN-OUTAGE Southwest Power Pool (SPP), Capacity of Generation on Outage, https://portal.spp.org/pages/capacity-of-generation-on-outage; caiso:CURTAILED-NONOP-GEN California Independent System Operator (CAISO), Curtailed and Non-Operational Generator Prior Trade Date Report, https://www.caiso.com/documents/curtailed-non-operational-generator-prior-trade-date-report-20261118.xlsx",
+   "# File holds 1195572 rows, 2016-10-07T05:00:00Z to 2026-12-16T05:00:00Z (: 1195572 rows, 2016-10-07T05:00:00Z to 2026-12-16T05:00:00Z, 4 entities). This run wrote 8568 rows: 72 new, 8496 replacing earlier rows with the same (entity, variable, ts_utc); 1187004 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/outp"
+  ],
+  "noaa_grid_weather_daily": [
+   "# Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py",
+   "# Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 NOAA National Centers for Environmental Information, Local Climatological Data version 2, https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 120580 rows, 2019-01-01T00:00:00Z to 2026-12-06T00:00:00Z. This run wrote 120580 rows: 120580 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_all_storage": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T150632Z (UTC) by warehouse/connectors/eia930_storage.py via the EIA API v2",
+   "# Source: eia:electricity/rto/fuel-type-data Form EIA-930, Hourly Electric Grid Monitor: hourly net generation by energy source, https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 79464 rows, 2024-11-01T00:00:00Z to 2026-12-13T23:00:00Z. This run wrote 840 rows: 120 new, 720 replacing earlier rows with the same (entity, variable, ts_utc); 78624 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "caiso_as_prices": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T160834Z (UTC) by warehouse/connectors/caiso_as_prices.py",
+   "# Source: caiso:PRC_AS CAISO, OASIS AS Clearing Prices (PRC_AS), day-ahead market (DAM), https://oasis.caiso.com/mrioasis/logon.do",
+   "# File holds 239432 rows, 2023-07-14T07:00:00Z to 2026-12-15T07:00:00Z. This run wrote 1344 rows: 192 new, 1152 replacing earlier rows with the same (entity, variable, ts_utc); 238088 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "spp_as_prices": [
+   "# Retrieved: 20261004T040948Z (UTC) by warehouse/connectors/spp_as_prices.py",
+   "# Source: spp:DA-MCP SPP, Day-Ahead Market Clearing Prices (MCP) for operating reserve, https://portal.spp.org/pages/da-mcp",
+   "# File holds 159432 rows, 2024-09-01T05:00:00Z to 2026-10-04T04:00:00Z. This run wrote 159432 rows: 159432 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_storage_rt_monthly": [
+   "# Retrieved: 20261215T044059Z (UTC) by warehouse/derived/ercot_storage_realtime.py",
+   "# Source: erw:ercot_storage_realtime ERW derived table (docs/methods/ercot_storage_realtime.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_storage_realtime.md",
+   "# File holds 1620 rows, rewritten whole by this run."
+  ],
+  "lbnl_interconnection_queue": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261004T023527Z-local (2026-10-04T02:35:27Z); that run's own header of the table follows",
+   "# Retrieved: 2026-10-02T09:16:25Z (UTC) from https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx (Last-Modified Thu, 07 May 2026 18:07:07 GMT); written by warehouse/connectors/lbnl_queues.py, run 20261002T091835Z",
+   "# Source: lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics",
+   "# File holds 38201 rows, one snapshot; the previous file held 38647 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "interconnection_agreements_signed": [
+   "# Retrieved: 20261023T015246Z (UTC), computed from the tables held; no request was made.",
+   "# Source: lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics",
+   "# File holds 2522 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ferc714_planning_area_forecasts": [
+   "# Retrieved: 20261112T112709Z (UTC) by warehouse/connectors/ferc714_forecasts.py; the file's Last-Modified Tue, 10 Nov 2026 20:43:30 GMT",
+   "# Source: pudl:core_ferc714__yearly_planning_area_demand_forecast Catalyst Cooperative (PUDL), from FERC Form 714, Part 3, Schedule 2 (stable release), https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/core_ferc714__yearly_planning_area_demand_forecast.parquet",
+   "# File holds 67215 rows, one snapshot; the previous file held 67215 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "census_qss_utilities_hosting_quarterly": [
+   "# Retrieved: 20261024T045158Z (UTC) by warehouse/connectors/census_qss.py; the dataset retrieved 2026-10-24T04:42:06Z",
+   "# Source: census:qss_benchmark U.S. Census Bureau, Quarterly Services Survey, Historical Annual Benchmark Dataset (2024), https://www.census.gov/services/qss/benchmark.html",
+   "# File holds 784 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "equity_universe": [
+   "# Retrieved: 20261216T034835Z (UTC) by warehouse/connectors/sec_edgar.py; the tickers file https://www.sec.gov/files/company_tickers_exchange.json (519,124 bytes)",
+   "# Source: sec:edgar U.S. Securities and Exchange Commission (SEC), EDGAR: company_tickers_exchange.json and each company's submissions file, https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+   "# File holds 303 rows, one snapshot; the previous file held 303 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "equity_fundamentals_quarterly": [
+   "# Retrieved: 20261216T034905Z (UTC) by warehouse/connectors/sec_edgar.py",
+   "# Source: sec:edgar U.S. Securities and Exchange Commission (SEC), EDGAR: data.sec.gov/api/xbrl/companyfacts, https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+   "# File holds 155422 rows, one snapshot; the previous file held 155417 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_pipeline_projects": [
+   "# Retrieved: 20261023T071304Z (UTC) by warehouse/connectors/eia_gas_pipeline_projects.py",
+   "# Source: eia:naturalgas:pipeline_projects U.S. Energy Information Administration, natural gas pipeline projects, https://www.eia.gov/naturalgas/data.php",
+   "# File holds 1334 rows, one snapshot; the previous file held 1334 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epa_ghg_inventory_annual": [
+   "# Retrieved: 20261023T233011Z (UTC) by warehouse/connectors/epa_ghg_inventory.py; the zip retrieved 2026-10-23T23:21:15Z",
+   "# Source: epa:ghg_inventory_1990_2022 EPA, Inventory of U.S. Greenhouse Gas Emissions and Sinks: 1990-2022, https://www.epa.gov/ghgemissions/inventory-us-greenhouse-gas-emissions-and-sinks-1990-2022",
+   "# File holds 5016 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_co2_state_annual": [
+   "# Retrieved: 20261021T214754Z (UTC) by warehouse/connectors/eia_co2_state.py; 0 requests of 17",
+   "# Source: eia:co2-emissions/co2-emissions-aggregates U.S. Energy Information Administration, State Energy-Related Carbon Dioxide Emissions (API v2, route co2-emissions/co2-emissions-aggregates), https://www.eia.gov/environment/emissions/state/",
+   "# File holds 66144 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "egrid_subregions_annual": [
+   "# Retrieved: 20261023T162042Z (UTC) by warehouse/connectors/egrid_subregions.py; the workbook retrieved 2026-10-21T16:59:48Z, last modified 2025-06-16T15:33:55Z",
+   "# Source: epa:egrid_subregions U.S. Environmental Protection Agency, Emissions & Generation Resource Integrated Database (eGRID2023), subregion sheet SRL23, https://www.epa.gov/egrid/download-data",
+   "# File holds 540 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_solar_generators": [
+   "# Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:solar U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_3_Solar_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 8520 rows, one snapshot; the previous file held 8520 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "lbnl_wind_capacity_factors": [
+   "# Retrieved: 20261023T112431Z (UTC) by warehouse/connectors/lbnl_wind_capacity_factors.py; the data file retrieved 2026-10-23T08:30:19Z",
+   "# Source: lbnl:wind_capacity_factors Lawrence Berkeley National Laboratory, Land-Based Wind Energy Technology Data Update, 2026 Edition (August 2026), sheet 'Capacity Factor in 2025 by COD', https://eta-publications.lbl.gov/publications/land-based-wind-energy-technology-0",
+   "# File holds 1210 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "interchange_pair_monthly": [
+   "# Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py",
+   "# Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md",
+   "# File holds 18465 rows, one build; rebuilt whole by each run."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q461",
+   "question": "How much more electricity does the country use for each degree colder on a winter day?",
+   "status": "answered",
+   "sentence": "Refused as asked: no table held gives the power a degree colder calls for. What is held: last winter's busiest hour against the mean of 2019 to 2021 in California +3% (weather +2 points); Texas +21% (weather -1 points); MISO +6% (weather +7 points); New York +6% (weather +8 points); PJM +16% (weather +9 points); SPP +21% (weather -1 points).",
+   "figures": {
+    "ciso_base_mw_2025": 29960.0,
+    "ciso_base_mw_2026": 29960.0,
+    "ciso_expected_mw_2025": 32661.5,
+    "ciso_expected_mw_2026": 34754.2,
+    "ciso_growth_pct_2025": 0.003,
+    "ciso_growth_pct_2026": 2.777,
+    "ciso_mw_2025": 29961.0,
+    "ciso_mw_2026": 30792.0,
+    "ciso_uncertainty_pct_2025": 6.971,
+    "ciso_uncertainty_pct_2026": 6.971,
+    "ciso_unexplained_pct_2025": 4.477,
+    "ciso_unexplained_pct_2026": 1.13,
+    "ciso_weather_pct_2025": -4.474,
+    "ciso_weather_pct_2026": 1.647,
+    "erco_base_mw_2025": 62687.5,
+    "erco_base_mw_2026": 62687.5,
+    "erco_expected_mw_2025": 71724.1,
+    "erco_expected_mw_2026": 71890.2,
+    "erco_growth_pct_2025": 27.856,
+    "erco_growth_pct_2026": 20.597,
+    "erco_mw_2025": 80150.0,
+    "erco_mw_2026": 75599.0,
+    "erco_uncertainty_pct_2025": 37.843,
+    "erco_uncertainty_pct_2026": 37.843,
+    "erco_unexplained_pct_2025": 29.479,
+    "erco_unexplained_pct_2026": 21.991,
+    "erco_weather_pct_2025": -1.623,
+    "erco_weather_pct_2026": -1.395,
+    "isne_base_mw_2025": 18812.0,
+    "isne_expected_mw_2025": 19479.3,
+    "isne_growth_pct_2025": 4.093,
+    "isne_mw_2025": 19582.0,
+    "isne_uncertainty_pct_2025": 5.097,
+    "isne_unexplained_pct_2025": 2.93,
+    "isne_weather_pct_2025": 1.163,
+    "miso_base_mw_2025": 95585.5,
+    "miso_base_mw_2026": 95585.5,
+    "miso_expected_mw_2025": 98716.8,
+    "miso_expected_mw_2026": 101856.5,
+    "miso_growth_pct_2025": 9.257,
+    "miso_growth_pct_2026": 5.678,
+    "miso_mw_2025": 104434.0,
+    "miso_mw_2026": 101013.0,
+    "miso_uncertainty_pct_2025": 5.438,
+    "miso_uncertainty_pct_2026": 5.438,
+    "miso_unexplained_pct_2025": 5.682,
+    "miso_unexplained_pct_2026": -1.192,
+    "miso_weather_pct_2025": 3.576,
+    "miso_weather_pct_2026": 6.87,
+    "nyis_base_mw_2025": 22897.0,
+    "nyis_base_mw_2026": 22897.0,
+    "nyis_expected_mw_2025": 24002.9,
+    "nyis_expected_mw_2026": 24642.4,
+    "nyis_growth_pct_2025": 2.725,
+    "nyis_growth_pct_2026": 6.202,
+    "nyis_mw_2025": 23521.0,
+    "nyis_mw_2026": 24317.0,
+    "nyis_uncertainty_pct_2025": 3.936,
+    "nyis_uncertainty_pct_2026": 3.936,
+    "nyis_unexplained_pct_2025": -2.203,
+    "nyis_unexplained_pct_2026": -1.523,
+    "nyis_weather_pct_2025": 4.929,
+    "nyis_weather_pct_2026": 7.724,
+    "pjm_base_mw_2025": 119706.5,
+    "pjm_base_mw_2026": 119706.5,
+    "pjm_expected_mw_2025": 136769.5,
+    "pjm_expected_mw_2026": 131905.1,
+    "pjm_growth_pct_2025": 20.645,
+    "pjm_growth_pct_2026": 16.46,
+    "pjm_mw_2025": 144420.0,
+    "pjm_mw_2026": 139410.0,
+    "pjm_uncertainty_pct_2025": 7.525,
+    "pjm_uncertainty_pct_2026": 7.525,
+    "pjm_unexplained_pct_2025": 7.256,
+    "pjm_unexplained_pct_2026": 7.103,
+    "pjm_weather_pct_2025": 13.389,
+    "pjm_weather_pct_2026": 9.357,
+    "swpp_base_mw_2025": 41245.5,
+    "swpp_base_mw_2026": 41245.5,
+    "swpp_expected_mw_2025": 42787.4,
+    "swpp_expected_mw_2026": 41484.1,
+    "swpp_growth_pct_2025": 16.245,
+    "swpp_growth_pct_2026": 21.041,
+    "swpp_mw_2025": 47946.0,
+    "swpp_mw_2026": 49924.0,
+    "swpp_uncertainty_pct_2025": 8.432,
+    "swpp_uncertainty_pct_2026": 8.432,
+    "swpp_unexplained_pct_2025": 14.648,
+    "swpp_unexplained_pct_2026": 22.539,
+    "swpp_weather_pct_2025": 1.597,
+    "swpp_weather_pct_2026": -1.497
+   },
+   "spec": [
+    [
+     "val",
+     "ciso_base_mw_2025",
+     "ciso_base_mw_2025"
+    ],
+    [
+     "val",
+     "ciso_base_mw_2026",
+     "ciso_base_mw_2026"
+    ],
+    [
+     "val",
+     "ciso_expected_mw_2025",
+     "ciso_expected_mw_2025"
+    ],
+    [
+     "val",
+     "ciso_expected_mw_2026",
+     "ciso_expected_mw_2026"
+    ],
+    [
+     "val",
+     "ciso_growth_pct_2025",
+     "ciso_growth_pct_2025"
+    ],
+    [
+     "val",
+     "ciso_growth_pct_2026",
+     "ciso_growth_pct_2026"
+    ],
+    [
+     "val",
+     "ciso_mw_2025",
+     "ciso_mw_2025"
+    ],
+    [
+     "val",
+     "ciso_mw_2026",
+     "ciso_mw_2026"
+    ],
+    [
+     "val",
+     "ciso_uncertainty_pct_2025",
+     "ciso_uncertainty_pct_2025"
+    ],
+    [
+     "val",
+     "ciso_uncertainty_pct_2026",
+     "ciso_uncertainty_pct_2026"
+    ],
+    [
+     "val",
+     "ciso_unexplained_pct_2025",
+     "ciso_unexplained_pct_2025"
+    ],
+    [
+     "val",
+     "ciso_unexplained_pct_2026",
+     "ciso_unexplained_pct_2026"
+    ],
+    [
+     "val",
+     "ciso_weather_pct_2025",
+     "ciso_weather_pct_2025"
+    ],
+    [
+     "val",
+     "ciso_weather_pct_2026",
+     "ciso_weather_pct_2026"
+    ],
+    [
+     "val",
+     "erco_base_mw_2025",
+     "erco_base_mw_2025"
+    ],
+    [
+     "val",
+     "erco_base_mw_2026",
+     "erco_base_mw_2026"
+    ],
+    [
+     "val",
+     "erco_expected_mw_2025",
+     "erco_expected_mw_2025"
+    ],
+    [
+     "val",
+     "erco_expected_mw_2026",
+     "erco_expected_mw_2026"
+    ],
+    [
+     "val",
+     "erco_growth_pct_2025",
+     "erco_growth_pct_2025"
+    ],
+    [
+     "val",
+     "erco_growth_pct_2026",
+     "erco_growth_pct_2026"
+    ],
+    [
+     "val",
+     "erco_mw_2025",
+     "erco_mw_2025"
+    ],
+    [
+     "val",
+     "erco_mw_2026",
+     "erco_mw_2026"
+    ],
+    [
+     "val",
+     "erco_uncertainty_pct_2025",
+     "erco_uncertainty_pct_2025"
+    ],
+    [
+     "val",
+     "erco_uncertainty_pct_2026",
+     "erco_uncertainty_pct_2026"
+    ],
+    [
+     "val",
+     "erco_unexplained_pct_2025",
+     "erco_unexplained_pct_2025"
+    ],
+    [
+     "val",
+     "erco_unexplained_pct_2026",
+     "erco_unexplained_pct_2026"
+    ],
+    [
+     "val",
+     "erco_weather_pct_2025",
+     "erco_weather_pct_2025"
+    ],
+    [
+     "val",
+     "erco_weather_pct_2026",
+     "erco_weather_pct_2026"
+    ],
+    [
+     "val",
+     "isne_base_mw_2025",
+     "isne_base_mw_2025"
+    ],
+    [
+     "val",
+     "isne_expected_mw_2025",
+     "isne_expected_mw_2025"
+    ],
+    [
+     "val",
+     "isne_growth_pct_2025",
+     "isne_growth_pct_2025"
+    ],
+    [
+     "val",
+     "isne_mw_2025",
+     "isne_mw_2025"
+    ],
+    [
+     "val",
+     "isne_uncertainty_pct_2025",
+     "isne_uncertainty_pct_2025"
+    ],
+    [
+     "val",
+     "isne_unexplained_pct_2025",
+     "isne_unexplained_pct_2025"
+    ],
+    [
+     "val",
+     "isne_weather_pct_2025",
+     "isne_weather_pct_2025"
+    ],
+    [
+     "val",
+     "miso_base_mw_2025",
+     "miso_base_mw_2025"
+    ],
+    [
+     "val",
+     "miso_base_mw_2026",
+     "miso_base_mw_2026"
+    ],
+    [
+     "val",
+     "miso_expected_mw_2025",
+     "miso_expected_mw_2025"
+    ],
+    [
+     "val",
+     "miso_expected_mw_2026",
+     "miso_expected_mw_2026"
+    ],
+    [
+     "val",
+     "miso_growth_pct_2025",
+     "miso_growth_pct_2025"
+    ],
+    [
+     "val",
+     "miso_growth_pct_2026",
+     "miso_growth_pct_2026"
+    ],
+    [
+     "val",
+     "miso_mw_2025",
+     "miso_mw_2025"
+    ],
+    [
+     "val",
+     "miso_mw_2026",
+     "miso_mw_2026"
+    ],
+    [
+     "val",
+     "miso_uncertainty_pct_2025",
+     "miso_uncertainty_pct_2025"
+    ],
+    [
+     "val",
+     "miso_uncertainty_pct_2026",
+     "miso_uncertainty_pct_2026"
+    ],
+    [
+     "val",
+     "miso_unexplained_pct_2025",
+     "miso_unexplained_pct_2025"
+    ],
+    [
+     "val",
+     "miso_unexplained_pct_2026",
+     "miso_unexplained_pct_2026"
+    ],
+    [
+     "val",
+     "miso_weather_pct_2025",
+     "miso_weather_pct_2025"
+    ],
+    [
+     "val",
+     "miso_weather_pct_2026",
+     "miso_weather_pct_2026"
+    ],
+    [
+     "val",
+     "nyis_base_mw_2025",
+     "nyis_base_mw_2025"
+    ],
+    [
+     "val",
+     "nyis_base_mw_2026",
+     "nyis_base_mw_2026"
+    ],
+    [
+     "val",
+     "nyis_expected_mw_2025",
+     "nyis_expected_mw_2025"
+    ],
+    [
+     "val",
+     "nyis_expected_mw_2026",
+     "nyis_expected_mw_2026"
+    ],
+    [
+     "val",
+     "nyis_growth_pct_2025",
+     "nyis_growth_pct_2025"
+    ],
+    [
+     "val",
+     "nyis_growth_pct_2026",
+     "nyis_growth_pct_2026"
+    ],
+    [
+     "val",
+     "nyis_mw_2025",
+     "nyis_mw_2025"
+    ],
+    [
+     "val",
+     "nyis_mw_2026",
+     "nyis_mw_2026"
+    ],
+    [
+     "val",
+     "nyis_uncertainty_pct_2025",
+     "nyis_uncertainty_pct_2025"
+    ],
+    [
+     "val",
+     "nyis_uncertainty_pct_2026",
+     "nyis_uncertainty_pct_2026"
+    ],
+    [
+     "val",
+     "nyis_unexplained_pct_2025",
+     "nyis_unexplained_pct_2025"
+    ],
+    [
+     "val",
+     "nyis_unexplained_pct_2026",
+     "nyis_unexplained_pct_2026"
+    ],
+    [
+     "val",
+     "nyis_weather_pct_2025",
+     "nyis_weather_pct_2025"
+    ],
+    [
+     "val",
+     "nyis_weather_pct_2026",
+     "nyis_weather_pct_2026"
+    ],
+    [
+     "val",
+     "pjm_base_mw_2025",
+     "pjm_base_mw_2025"
+    ],
+    [
+     "val",
+     "pjm_base_mw_2026",
+     "pjm_base_mw_2026"
+    ],
+    [
+     "val",
+     "pjm_expected_mw_2025",
+     "pjm_expected_mw_2025"
+    ],
+    [
+     "val",
+     "pjm_expected_mw_2026",
+     "pjm_expected_mw_2026"
+    ],
+    [
+     "val",
+     "pjm_growth_pct_2025",
+     "pjm_growth_pct_2025"
+    ],
+    [
+     "val",
+     "pjm_growth_pct_2026",
+     "pjm_growth_pct_2026"
+    ],
+    [
+     "val",
+     "pjm_mw_2025",
+     "pjm_mw_2025"
+    ],
+    [
+     "val",
+     "pjm_mw_2026",
+     "pjm_mw_2026"
+    ],
+    [
+     "val",
+     "pjm_uncertainty_pct_2025",
+     "pjm_uncertainty_pct_2025"
+    ],
+    [
+     "val",
+     "pjm_uncertainty_pct_2026",
+     "pjm_uncertainty_pct_2026"
+    ],
+    [
+     "val",
+     "pjm_unexplained_pct_2025",
+     "pjm_unexplained_pct_2025"
+    ],
+    [
+     "val",
+     "pjm_unexplained_pct_2026",
+     "pjm_unexplained_pct_2026"
+    ],
+    [
+     "val",
+     "pjm_weather_pct_2025",
+     "pjm_weather_pct_2025"
+    ],
+    [
+     "val",
+     "pjm_weather_pct_2026",
+     "pjm_weather_pct_2026"
+    ],
+    [
+     "val",
+     "swpp_base_mw_2025",
+     "swpp_base_mw_2025"
+    ],
+    [
+     "val",
+     "swpp_base_mw_2026",
+     "swpp_base_mw_2026"
+    ],
+    [
+     "val",
+     "swpp_expected_mw_2025",
+     "swpp_expected_mw_2025"
+    ],
+    [
+     "val",
+     "swpp_expected_mw_2026",
+     "swpp_expected_mw_2026"
+    ],
+    [
+     "val",
+     "swpp_growth_pct_2025",
+     "swpp_growth_pct_2025"
+    ],
+    [
+     "val",
+     "swpp_growth_pct_2026",
+     "swpp_growth_pct_2026"
+    ],
+    [
+     "val",
+     "swpp_mw_2025",
+     "swpp_mw_2025"
+    ],
+    [
+     "val",
+     "swpp_mw_2026",
+     "swpp_mw_2026"
+    ],
+    [
+     "val",
+     "swpp_uncertainty_pct_2025",
+     "swpp_uncertainty_pct_2025"
+    ],
+    [
+     "val",
+     "swpp_uncertainty_pct_2026",
+     "swpp_uncertainty_pct_2026"
+    ],
+    [
+     "val",
+     "swpp_unexplained_pct_2025",
+     "swpp_unexplained_pct_2025"
+    ],
+    [
+     "val",
+     "swpp_unexplained_pct_2026",
+     "swpp_unexplained_pct_2026"
+    ],
+    [
+     "val",
+     "swpp_weather_pct_2025",
+     "swpp_weather_pct_2025"
+    ],
+    [
+     "val",
+     "swpp_weather_pct_2026",
+     "swpp_weather_pct_2026"
+    ]
+   ],
+   "tables": [
+    "eia930_demand_weather"
+   ],
+   "careful": "Refused as asked: no table held gives the electricity a degree colder calls for. Held instead: the ERW's derived table of the seven ISOs' demand with the weather taken out (EIA-930 hourly demand and NOAA's airport weather): the winter peak hour (December of the year before to February), metered, against the mean of 2019 to 2021, and the part of the change the fit puts on the weather. The newest winter is 2025-26 (the row of 2026); ISO-NE holds no row of 2026.",
+   "note": ""
+  },
+  {
+   "id": "q462",
+   "question": "How much oil do power plants burn in the coldest month, against summer?",
+   "status": "answered",
+   "sentence": "In January 2025 the country's power plants burned 33.3 trillion Btu of oil for electricity, against 19.8 in July; in New England 4.67 against 0.99. Oil made 0.8% of the country's January generation.",
+   "figures": {
+    "tbtu_us_01": 33.27405199999997,
+    "mwh_us_01": 3171569.276,
+    "tbtu_us_02": 18.246891999999974,
+    "mwh_us_02": 1726788.885,
+    "tbtu_us_03": 13.81320899999998,
+    "mwh_us_03": 1287580.563,
+    "tbtu_us_04": 13.63124999999998,
+    "mwh_us_04": 1282512.017,
+    "tbtu_us_05": 13.277869999999977,
+    "mwh_us_05": 1203567.345,
+    "tbtu_us_06": 18.449619999999975,
+    "mwh_us_06": 1662827.19,
+    "tbtu_us_07": 19.772186999999978,
+    "mwh_us_07": 1766826.067,
+    "tbtu_us_08": 16.40995899999998,
+    "mwh_us_08": 1474646.636,
+    "tbtu_us_09": 14.214660999999978,
+    "mwh_us_09": 1314341.901,
+    "tbtu_us_10": 17.50889499999998,
+    "mwh_us_10": 1626949.2989999999,
+    "tbtu_us_11": 16.166827999999974,
+    "mwh_us_11": 1477954.103,
+    "tbtu_us_12": 25.466560999999974,
+    "mwh_us_12": 2374601.561,
+    "tbtu_isne_01": 4.672849999999997,
+    "mwh_isne_01": 476157.093,
+    "tbtu_isne_02": 1.1045569999999976,
+    "mwh_isne_02": 106965.592,
+    "tbtu_isne_03": 0.0597049999999986,
+    "mwh_isne_03": 5047.62,
+    "tbtu_isne_04": 0.0522809999999979,
+    "mwh_isne_04": 4050.239,
+    "tbtu_isne_05": 0.2175119999999986,
+    "mwh_isne_05": 4476.264,
+    "tbtu_isne_06": 0.7407019999999976,
+    "mwh_isne_06": 61882.317,
+    "tbtu_isne_07": 0.9927559999999982,
+    "mwh_isne_07": 82161.262,
+    "tbtu_isne_08": 0.7309899999999973,
+    "mwh_isne_08": 59266.705,
+    "tbtu_isne_09": 0.0549989999999986,
+    "mwh_isne_09": 4924.8640000000005,
+    "tbtu_isne_10": 0.099876999999998,
+    "mwh_isne_10": 10131.642,
+    "tbtu_isne_11": 0.1564629999999969,
+    "mwh_isne_11": 15594.696,
+    "tbtu_isne_12": 3.5787589999999976,
+    "mwh_isne_12": 352976.987,
+    "tbtu_us_year": 220.23198399999973,
+    "tbtu_isne_year": 12.461450999999974,
+    "mwh_all_01": 402859253.237,
+    "mwh_all_02": 338083358.671,
+    "mwh_all_03": 333914375.438,
+    "mwh_all_04": 320697513.487,
+    "mwh_all_05": 345788706.613,
+    "mwh_all_06": 394490154.355,
+    "mwh_all_07": 447368516.197,
+    "mwh_all_08": 421322695.336,
+    "mwh_all_09": 368878100.502,
+    "mwh_all_10": 342905714.084,
+    "mwh_all_11": 332130589.145,
+    "mwh_all_12": 380476989.867
+   },
+   "spec": [
+    [
+     "sum",
+     "tbtu_us_01",
+     "tbtu_us_01"
+    ],
+    [
+     "sum",
+     "mwh_us_01",
+     "mwh_us_01"
+    ],
+    [
+     "sum",
+     "tbtu_us_02",
+     "tbtu_us_02"
+    ],
+    [
+     "sum",
+     "mwh_us_02",
+     "mwh_us_02"
+    ],
+    [
+     "sum",
+     "tbtu_us_03",
+     "tbtu_us_03"
+    ],
+    [
+     "sum",
+     "mwh_us_03",
+     "mwh_us_03"
+    ],
+    [
+     "sum",
+     "tbtu_us_04",
+     "tbtu_us_04"
+    ],
+    [
+     "sum",
+     "mwh_us_04",
+     "mwh_us_04"
+    ],
+    [
+     "sum",
+     "tbtu_us_05",
+     "tbtu_us_05"
+    ],
+    [
+     "sum",
+     "mwh_us_05",
+     "mwh_us_05"
+    ],
+    [
+     "sum",
+     "tbtu_us_06",
+     "tbtu_us_06"
+    ],
+    [
+     "sum",
+     "mwh_us_06",
+     "mwh_us_06"
+    ],
+    [
+     "sum",
+     "tbtu_us_07",
+     "tbtu_us_07"
+    ],
+    [
+     "sum",
+     "mwh_us_07",
+     "mwh_us_07"
+    ],
+    [
+     "sum",
+     "tbtu_us_08",
+     "tbtu_us_08"
+    ],
+    [
+     "sum",
+     "mwh_us_08",
+     "mwh_us_08"
+    ],
+    [
+     "sum",
+     "tbtu_us_09",
+     "tbtu_us_09"
+    ],
+    [
+     "sum",
+     "mwh_us_09",
+     "mwh_us_09"
+    ],
+    [
+     "sum",
+     "tbtu_us_10",
+     "tbtu_us_10"
+    ],
+    [
+     "sum",
+     "mwh_us_10",
+     "mwh_us_10"
+    ],
+    [
+     "sum",
+     "tbtu_us_11",
+     "tbtu_us_11"
+    ],
+    [
+     "sum",
+     "mwh_us_11",
+     "mwh_us_11"
+    ],
+    [
+     "sum",
+     "tbtu_us_12",
+     "tbtu_us_12"
+    ],
+    [
+     "sum",
+     "mwh_us_12",
+     "mwh_us_12"
+    ],
+    [
+     "sum",
+     "tbtu_isne_01",
+     "tbtu_isne_01"
+    ],
+    [
+     "sum",
+     "mwh_isne_01",
+     "mwh_isne_01"
+    ],
+    [
+     "sum",
+     "tbtu_isne_02",
+     "tbtu_isne_02"
+    ],
+    [
+     "sum",
+     "mwh_isne_02",
+     "mwh_isne_02"
+    ],
+    [
+     "sum",
+     "tbtu_isne_03",
+     "tbtu_isne_03"
+    ],
+    [
+     "sum",
+     "mwh_isne_03",
+     "mwh_isne_03"
+    ],
+    [
+     "sum",
+     "tbtu_isne_04",
+     "tbtu_isne_04"
+    ],
+    [
+     "sum",
+     "mwh_isne_04",
+     "mwh_isne_04"
+    ],
+    [
+     "sum",
+     "tbtu_isne_05",
+     "tbtu_isne_05"
+    ],
+    [
+     "sum",
+     "mwh_isne_05",
+     "mwh_isne_05"
+    ],
+    [
+     "sum",
+     "tbtu_isne_06",
+     "tbtu_isne_06"
+    ],
+    [
+     "sum",
+     "mwh_isne_06",
+     "mwh_isne_06"
+    ],
+    [
+     "sum",
+     "tbtu_isne_07",
+     "tbtu_isne_07"
+    ],
+    [
+     "sum",
+     "mwh_isne_07",
+     "mwh_isne_07"
+    ],
+    [
+     "sum",
+     "tbtu_isne_08",
+     "tbtu_isne_08"
+    ],
+    [
+     "sum",
+     "mwh_isne_08",
+     "mwh_isne_08"
+    ],
+    [
+     "sum",
+     "tbtu_isne_09",
+     "tbtu_isne_09"
+    ],
+    [
+     "sum",
+     "mwh_isne_09",
+     "mwh_isne_09"
+    ],
+    [
+     "sum",
+     "tbtu_isne_10",
+     "tbtu_isne_10"
+    ],
+    [
+     "sum",
+     "mwh_isne_10",
+     "mwh_isne_10"
+    ],
+    [
+     "sum",
+     "tbtu_isne_11",
+     "tbtu_isne_11"
+    ],
+    [
+     "sum",
+     "mwh_isne_11",
+     "mwh_isne_11"
+    ],
+    [
+     "sum",
+     "tbtu_isne_12",
+     "tbtu_isne_12"
+    ],
+    [
+     "sum",
+     "mwh_isne_12",
+     "mwh_isne_12"
+    ]
+   ],
+   "tables": [
+    "eia923_plant_fuel_monthly"
+   ],
+   "careful": "EIA-923, each plant's monthly fuel burned for electricity (TBtu) and net generation (MWh), 2025 (the only year held): petroleum liquids (distillate, residual, jet fuel, kerosene, waste oil; petroleum coke left out), the country and the plants of ISO New England's balancing authority. The coldest month is not measured here: January is named as the month. All net generation of each month (every fuel) is summed for the share.",
+   "note": ""
+  },
+  {
+   "id": "q463",
+   "question": "How many of the country's gas power plants can switch to oil when gas runs short?",
+   "status": "answered",
+   "sentence": "Of the 162 GW of gas generators in EIA's multifuel schedule, 147 GW (91%) report they can switch to oil, 92 GW within an hour; in New England all 6.6 GW of them can. Set against every gas plant: refused.",
+   "figures": {
+    "n_gas": 1820,
+    "mw_gas": 162097.9,
+    "n_switch": 1629,
+    "mw_switch": 147098.8,
+    "n_switch_1h": 1255,
+    "mw_switch_1h": 91653.1,
+    "n_gas_ne": 97,
+    "mw_gas_ne": 6625.0,
+    "n_switch_ne": 97,
+    "mw_switch_ne": 6625.0,
+    "n_switch_1h_ne": 76,
+    "mw_switch_1h_ne": 3824.3,
+    "switch_share": 90.74688814599078,
+    "switch_1h_share": 56.54181824687428
+   },
+   "spec": [
+    [
+     "count",
+     "n_gas",
+     "gas"
+    ],
+    [
+     "sum",
+     "mw_gas",
+     "gas"
+    ],
+    [
+     "count",
+     "n_switch",
+     "switch"
+    ],
+    [
+     "sum",
+     "mw_switch",
+     "switch"
+    ],
+    [
+     "count",
+     "n_switch_1h",
+     "switch_1h"
+    ],
+    [
+     "sum",
+     "mw_switch_1h",
+     "switch_1h"
+    ],
+    [
+     "count",
+     "n_gas_ne",
+     "gas_ne"
+    ],
+    [
+     "sum",
+     "mw_gas_ne",
+     "gas_ne"
+    ],
+    [
+     "count",
+     "n_switch_ne",
+     "switch_ne"
+    ],
+    [
+     "sum",
+     "mw_switch_ne",
+     "switch_ne"
+    ],
+    [
+     "count",
+     "n_switch_1h_ne",
+     "switch_1h_ne"
+    ],
+    [
+     "sum",
+     "mw_switch_1h_ne",
+     "switch_1h_ne"
+    ],
+    [
+     "share",
+     "switch_share",
+     "mw_switch",
+     "mw_gas"
+    ],
+    [
+     "share",
+     "switch_1h_share",
+     "mw_switch_1h",
+     "mw_gas"
+    ]
+   ],
+   "tables": [
+    "eia860_multifuel_generators"
+   ],
+   "careful": "EIA-860, data year 2025, the multifuel schedule: operating generators whose first fuel is natural gas, their nameplate MW, those that report they can switch between oil and gas, and of those the ones that switch from gas to oil within an hour; New England's (CT, MA, ME, NH, RI, VT). Refused in part: the schedule holds only generators that report more than one fuel, so it is not set against every gas plant. 'Can switch' is the owner's report; the oil on site (storage limits) and air permits can stop it.",
+   "note": ""
+  },
+  {
+   "id": "q464",
+   "question": "How much power plant capacity was out of service in the coldest hour of last winter, against a summer peak?",
+   "status": "answered",
+   "sentence": "In SPP, more plant capacity was out of service in winter than in summer: 12.0 GW on average from December 2025 to February 2026, against 10.0 GW in summer 2026 (+20%); the most in one hour 21.6 GW against 17.5 GW. In February 2021 it averaged 18.3 GW. On the coldest day of last winter (24 January 2026, 5 F) it was 12.6 GW.",
+   "figures": {
+    "mean_winter": 11975.579096759258,
+    "max_winter": 21590.745,
+    "hours_winter": 2160,
+    "max_winter_hour": "2025-12-01T15:00:00Z",
+    "mean_summer": 10017.797322463768,
+    "max_summer": 17535.337,
+    "hours_summer": 2208,
+    "max_summer_hour": "2026-06-01T03:00:00Z",
+    "mean_feb2021": 18305.27050595238,
+    "max_feb2021": 26192.88,
+    "hours_feb2021": 672,
+    "max_feb2021_hour": "2021-02-18T06:00:00Z",
+    "mean_winter_before": 14781.274958796295,
+    "max_winter_before": 22650.737,
+    "hours_winter_before": 2160,
+    "max_winter_before_hour": "2024-12-04T07:00:00Z",
+    "coldest_temp": 4.578,
+    "coldest_mean": 12587.510958333332,
+    "coldest_hours": 24,
+    "winter_on_summer": 19.543036370933443,
+    "coldest_day": "2026-01-24"
+   },
+   "spec": [
+    [
+     "mean",
+     "mean_winter",
+     "winter"
+    ],
+    [
+     "max",
+     "max_winter",
+     "winter"
+    ],
+    [
+     "count",
+     "hours_winter",
+     "winter"
+    ],
+    [
+     "argmax",
+     "max_winter_hour",
+     "winter"
+    ],
+    [
+     "mean",
+     "mean_summer",
+     "summer"
+    ],
+    [
+     "max",
+     "max_summer",
+     "summer"
+    ],
+    [
+     "count",
+     "hours_summer",
+     "summer"
+    ],
+    [
+     "argmax",
+     "max_summer_hour",
+     "summer"
+    ],
+    [
+     "mean",
+     "mean_feb2021",
+     "feb2021"
+    ],
+    [
+     "max",
+     "max_feb2021",
+     "feb2021"
+    ],
+    [
+     "count",
+     "hours_feb2021",
+     "feb2021"
+    ],
+    [
+     "argmax",
+     "max_feb2021_hour",
+     "feb2021"
+    ],
+    [
+     "mean",
+     "mean_winter_before",
+     "winter_before"
+    ],
+    [
+     "max",
+     "max_winter_before",
+     "winter_before"
+    ],
+    [
+     "count",
+     "hours_winter_before",
+     "winter_before"
+    ],
+    [
+     "argmax",
+     "max_winter_before_hour",
+     "winter_before"
+    ],
+    [
+     "val",
+     "coldest_temp",
+     "coldest"
+    ],
+    [
+     "mean",
+     "coldest_mean",
+     "coldest_day"
+    ],
+    [
+     "count",
+     "coldest_hours",
+     "coldest_day"
+    ],
+    [
+     "pct",
+     "winter_on_summer",
+     "mean_winter",
+     "mean_summer"
+    ]
+   ],
+   "tables": [
+    "generation_outages_hourly",
+    "noaa_grid_weather_daily"
+   ],
+   "careful": "SPP's generation on outage (MW, every fuel, the SPP balancing area as SPP prints it; its western area SWPW, reported from 2026, is not added), hourly: winter 2025-26 (December to February, UTC hours) against summer 2026 (June to August), winter 2024-25 and February 2021. The coldest day is SPP's lowest daily mean temperature of winter 2025-26 in NOAA's airport weather (five stations, weighted, degrees F); its outage is the mean of the 24 hours of the Central day. Refused in part: the coldest hour and the summer's busiest hour are not held (temperature is daily, and demand is not read here); CAISO's outages are a different measure and are not added.",
+   "note": ""
+  },
+  {
+   "id": "q465",
+   "question": "How much electricity did the country's grid batteries give back this year, against last year?",
+   "status": "answered",
+   "sentence": "Refused against last year: Texas's grid began reporting its batteries' charging only in December 2025, so 2025 and 2026 are not alike. From 1 January to 13 December 2026 the Lower 48's batteries gave 15.0 billion kWh and took 11.1 billion; Texas's gave 7.4 billion.",
+   "figures": {
+    "us48_hours_2025": 8328,
+    "us48_dis_2025": 8615687.0,
+    "us48_chg_2025": -1316611.0,
+    "us48_negative_hours_2025": 2925,
+    "us48_hours_2026": 8328,
+    "us48_dis_2026": 14971669.0,
+    "us48_chg_2026": -11060003.0,
+    "us48_negative_hours_2026": 4197,
+    "erco_hours_2025": 8280,
+    "erco_dis_2025": 5181403.0,
+    "erco_hours_2026": 8328,
+    "erco_dis_2026": 7448334.0,
+    "erco_chg_2026": -9437314.0,
+    "erco_negative_hours_2026": 5333,
+    "erco_chg_2025": 0.0,
+    "erco_negative_hours_2025": 0
+   },
+   "spec": [
+    [
+     "count",
+     "us48_hours_2025",
+     "us48_2025"
+    ],
+    [
+     "sum",
+     "us48_dis_2025",
+     "us48_dis_2025"
+    ],
+    [
+     "sum",
+     "us48_chg_2025",
+     "us48_chg_2025"
+    ],
+    [
+     "count",
+     "us48_negative_hours_2025",
+     "us48_chg_2025"
+    ],
+    [
+     "count",
+     "us48_hours_2026",
+     "us48_2026"
+    ],
+    [
+     "sum",
+     "us48_dis_2026",
+     "us48_dis_2026"
+    ],
+    [
+     "sum",
+     "us48_chg_2026",
+     "us48_chg_2026"
+    ],
+    [
+     "count",
+     "us48_negative_hours_2026",
+     "us48_chg_2026"
+    ],
+    [
+     "count",
+     "erco_hours_2025",
+     "erco_2025"
+    ],
+    [
+     "sum",
+     "erco_dis_2025",
+     "erco_dis_2025"
+    ],
+    [
+     "count",
+     "erco_hours_2026",
+     "erco_2026"
+    ],
+    [
+     "sum",
+     "erco_dis_2026",
+     "erco_dis_2026"
+    ],
+    [
+     "sum",
+     "erco_chg_2026",
+     "erco_chg_2026"
+    ],
+    [
+     "count",
+     "erco_negative_hours_2026",
+     "erco_chg_2026"
+    ]
+   ],
+   "tables": [
+    "eia930_all_storage"
+   ],
+   "careful": "EIA-930, hourly battery net generation (MW, positive while discharging, negative while charging where the balancing authority reports charging), the Lower 48 and ERCOT, 1 January to 13 December (UTC hours) of 2025 and 2026. Refused against last year: ERCOT reported no charging hour until December 2025, and the Lower 48 had fewer charging hours in 2025, so the two years' positive hours are not alike. 2026's discharge and charging are given; the table begins in November 2024.",
+   "note": ""
+  },
+  {
+   "id": "q466",
+   "question": "What does California pay to keep power in reserve now, against three years ago?",
+   "status": "answered",
+   "sentence": "Less than three years ago, though more than last year: from 15 July to 14 December 2026, CAISO's day-ahead price for regulation up averaged $4.18 a MW an hour, against $5.75 in 2023 and $1.79 in 2025; spinning reserve $2.03 against $4.25 and $0.82.",
+   "figures": {
+    "nr_2023": 3.9459895152505444,
+    "nr_hours_2023": 3672,
+    "nr_2024": 2.347704994553377,
+    "nr_hours_2024": 3672,
+    "nr_2025": 0.7974915332244009,
+    "nr_hours_2025": 3672,
+    "nr_2026": 1.9902497739651417,
+    "nr_hours_2026": 3672,
+    "rd_2023": 5.521078265250544,
+    "rd_hours_2023": 3672,
+    "rd_2024": 5.33237315087146,
+    "rd_hours_2024": 3672,
+    "rd_2025": 3.7751236383442266,
+    "rd_hours_2025": 3672,
+    "rd_2026": 3.071627216775599,
+    "rd_hours_2026": 3672,
+    "ru_2023": 5.747463828976035,
+    "ru_hours_2023": 3672,
+    "ru_2024": 3.2695867347494554,
+    "ru_hours_2024": 3672,
+    "ru_2025": 1.7943293464052288,
+    "ru_hours_2025": 3672,
+    "ru_2026": 4.181851887254902,
+    "ru_hours_2026": 3672,
+    "sr_2023": 4.252199128540305,
+    "sr_hours_2023": 3672,
+    "sr_2024": 2.4017331944444447,
+    "sr_hours_2024": 3672,
+    "sr_2025": 0.8160655964052288,
+    "sr_hours_2025": 3672,
+    "sr_2026": 2.0342157080610024,
+    "sr_hours_2026": 3672,
+    "ru_2026_on_2023": -27.24004862506566,
+    "sr_2026_on_2023": -52.160854970136164
+   },
+   "spec": [
+    [
+     "mean",
+     "nr_2023",
+     "nr_2023"
+    ],
+    [
+     "count",
+     "nr_hours_2023",
+     "nr_2023"
+    ],
+    [
+     "mean",
+     "nr_2024",
+     "nr_2024"
+    ],
+    [
+     "count",
+     "nr_hours_2024",
+     "nr_2024"
+    ],
+    [
+     "mean",
+     "nr_2025",
+     "nr_2025"
+    ],
+    [
+     "count",
+     "nr_hours_2025",
+     "nr_2025"
+    ],
+    [
+     "mean",
+     "nr_2026",
+     "nr_2026"
+    ],
+    [
+     "count",
+     "nr_hours_2026",
+     "nr_2026"
+    ],
+    [
+     "mean",
+     "rd_2023",
+     "rd_2023"
+    ],
+    [
+     "count",
+     "rd_hours_2023",
+     "rd_2023"
+    ],
+    [
+     "mean",
+     "rd_2024",
+     "rd_2024"
+    ],
+    [
+     "count",
+     "rd_hours_2024",
+     "rd_2024"
+    ],
+    [
+     "mean",
+     "rd_2025",
+     "rd_2025"
+    ],
+    [
+     "count",
+     "rd_hours_2025",
+     "rd_2025"
+    ],
+    [
+     "mean",
+     "rd_2026",
+     "rd_2026"
+    ],
+    [
+     "count",
+     "rd_hours_2026",
+     "rd_2026"
+    ],
+    [
+     "mean",
+     "ru_2023",
+     "ru_2023"
+    ],
+    [
+     "count",
+     "ru_hours_2023",
+     "ru_2023"
+    ],
+    [
+     "mean",
+     "ru_2024",
+     "ru_2024"
+    ],
+    [
+     "count",
+     "ru_hours_2024",
+     "ru_2024"
+    ],
+    [
+     "mean",
+     "ru_2025",
+     "ru_2025"
+    ],
+    [
+     "count",
+     "ru_hours_2025",
+     "ru_2025"
+    ],
+    [
+     "mean",
+     "ru_2026",
+     "ru_2026"
+    ],
+    [
+     "count",
+     "ru_hours_2026",
+     "ru_2026"
+    ],
+    [
+     "mean",
+     "sr_2023",
+     "sr_2023"
+    ],
+    [
+     "count",
+     "sr_hours_2023",
+     "sr_2023"
+    ],
+    [
+     "mean",
+     "sr_2024",
+     "sr_2024"
+    ],
+    [
+     "count",
+     "sr_hours_2024",
+     "sr_2024"
+    ],
+    [
+     "mean",
+     "sr_2025",
+     "sr_2025"
+    ],
+    [
+     "count",
+     "sr_hours_2025",
+     "sr_2025"
+    ],
+    [
+     "mean",
+     "sr_2026",
+     "sr_2026"
+    ],
+    [
+     "count",
+     "sr_hours_2026",
+     "sr_2026"
+    ],
+    [
+     "pct",
+     "ru_2026_on_2023",
+     "ru_2026",
+     "ru_2023"
+    ],
+    [
+     "pct",
+     "sr_2026_on_2023",
+     "sr_2026",
+     "sr_2023"
+    ]
+   ],
+   "tables": [
+    "caiso_as_prices"
+   ],
+   "careful": "CAISO's day-ahead ancillary service prices (USD for a MW held for an hour), the expanded system region AS_CAISO_EXP (the internal region AS_CAISO's prices are nearly all zero), the mean of the hours of 15 July to 14 December (UTC days) of 2023 (the table begins on 14 July 2023), 2024, 2025 and 2026: regulation up (ru) and down (rd), spinning (sr) and non-spinning (nr) reserve. Prices, not what CAISO paid in all (the quantities are not read).",
+   "note": ""
+  },
+  {
+   "id": "q467",
+   "question": "And the grid of the central plains (the Southwest Power Pool)?",
+   "status": "answered",
+   "sentence": "Refused against three years ago (the table begins in September 2024). From 1 January to 3 October, SPP's regulation up averaged $14.18 a MW an hour in 2026 against $14.17 in 2025 (+0%), spinning reserve $5.36 against $6.48 (-17%).",
+   "figures": {
+    "regdn_2025": 3.984170138888889,
+    "regdn_hours_2025": 6624,
+    "regdn_2026": 3.2883717995169084,
+    "regdn_hours_2026": 6624,
+    "regup_2025": 14.16925175120773,
+    "regup_hours_2025": 6624,
+    "regup_2026": 14.179828094806762,
+    "regup_hours_2026": 6624,
+    "spin_2025": 6.481757336956522,
+    "spin_hours_2025": 6624,
+    "spin_2026": 5.3571251509661835,
+    "spin_hours_2026": 6624,
+    "supp_2025": 0.9854141002415459,
+    "supp_hours_2025": 6624,
+    "supp_2026": 1.443891470410628,
+    "supp_hours_2026": 6624,
+    "regup_change": 0.07464292246859294,
+    "spin_change": -17.35072955567332
+   },
+   "spec": [
+    [
+     "mean",
+     "regdn_2025",
+     "regdn_2025"
+    ],
+    [
+     "count",
+     "regdn_hours_2025",
+     "regdn_2025"
+    ],
+    [
+     "mean",
+     "regdn_2026",
+     "regdn_2026"
+    ],
+    [
+     "count",
+     "regdn_hours_2026",
+     "regdn_2026"
+    ],
+    [
+     "mean",
+     "regup_2025",
+     "regup_2025"
+    ],
+    [
+     "count",
+     "regup_hours_2025",
+     "regup_2025"
+    ],
+    [
+     "mean",
+     "regup_2026",
+     "regup_2026"
+    ],
+    [
+     "count",
+     "regup_hours_2026",
+     "regup_2026"
+    ],
+    [
+     "mean",
+     "spin_2025",
+     "spin_2025"
+    ],
+    [
+     "count",
+     "spin_hours_2025",
+     "spin_2025"
+    ],
+    [
+     "mean",
+     "spin_2026",
+     "spin_2026"
+    ],
+    [
+     "count",
+     "spin_hours_2026",
+     "spin_2026"
+    ],
+    [
+     "mean",
+     "supp_2025",
+     "supp_2025"
+    ],
+    [
+     "count",
+     "supp_hours_2025",
+     "supp_2025"
+    ],
+    [
+     "mean",
+     "supp_2026",
+     "supp_2026"
+    ],
+    [
+     "count",
+     "supp_hours_2026",
+     "supp_2026"
+    ],
+    [
+     "pct",
+     "regup_change",
+     "regup_2026",
+     "regup_2025"
+    ],
+    [
+     "pct",
+     "spin_change",
+     "spin_2026",
+     "spin_2025"
+    ]
+   ],
+   "tables": [
+    "spp_as_prices"
+   ],
+   "careful": "SPP's day-ahead operating reserve clearing prices (USD for a MW held for an hour), the SPP system rows, the mean of the hours of 1 January to 3 October (UTC days) of 2025 and 2026: regulation up and down, spinning and supplemental reserve. Refused against three years ago: the table begins on 1 September 2024 and ends on 3 October 2026.",
+   "note": ""
+  },
+  {
+   "id": "q468",
+   "question": "What did a megawatt of battery earn in Texas's real-time market this year, against two years ago?",
+   "status": "answered",
+   "sentence": "Refused against two years ago: only February to August 2026 is held. In those seven months Texas's battery fleet's market value at the hub price came to $9,063 a MW, the most in April ($2,125); a rough measure, not what any battery earned.",
+   "figures": {
+    "days_held_02": 28.0,
+    "days_held_03": 31.0,
+    "days_held_04": 30.0,
+    "days_held_05": 31.0,
+    "days_held_06": 30.0,
+    "days_held_07": 31.0,
+    "days_held_08": 27.0,
+    "mw_02": 17722.1,
+    "mw_03": 18970.2,
+    "mw_04": 19954.5,
+    "mw_05": 19708.6,
+    "mw_06": 20556.9,
+    "mw_07": 21365.1,
+    "mw_08": 21416.5,
+    "revenue_da_usd_per_mw_02": 446.3753,
+    "revenue_da_usd_per_mw_03": 704.218,
+    "revenue_da_usd_per_mw_04": 1130.9943,
+    "revenue_da_usd_per_mw_05": 724.4702,
+    "revenue_da_usd_per_mw_06": 483.7236,
+    "revenue_da_usd_per_mw_07": 681.5317,
+    "revenue_da_usd_per_mw_08": 900.7974,
+    "revenue_market_hub_usd_per_mw_02": 857.3676,
+    "revenue_market_hub_usd_per_mw_03": 1326.8501,
+    "revenue_market_hub_usd_per_mw_04": 2124.6116,
+    "revenue_market_hub_usd_per_mw_05": 1069.7042,
+    "revenue_market_hub_usd_per_mw_06": 666.5357,
+    "revenue_market_hub_usd_per_mw_07": 1123.6897,
+    "revenue_market_hub_usd_per_mw_08": 1893.8501,
+    "market_hub_per_mw_sum": 9062.609,
+    "da_per_mw_sum": 5072.1105,
+    "months": 7,
+    "market_hub_month_max": 2124.6116,
+    "market_hub_month_max_label": "2026-04"
+   },
+   "spec": [
+    [
+     "val",
+     "days_held_02",
+     "days_held_02"
+    ],
+    [
+     "val",
+     "days_held_03",
+     "days_held_03"
+    ],
+    [
+     "val",
+     "days_held_04",
+     "days_held_04"
+    ],
+    [
+     "val",
+     "days_held_05",
+     "days_held_05"
+    ],
+    [
+     "val",
+     "days_held_06",
+     "days_held_06"
+    ],
+    [
+     "val",
+     "days_held_07",
+     "days_held_07"
+    ],
+    [
+     "val",
+     "days_held_08",
+     "days_held_08"
+    ],
+    [
+     "val",
+     "mw_02",
+     "mw_02"
+    ],
+    [
+     "val",
+     "mw_03",
+     "mw_03"
+    ],
+    [
+     "val",
+     "mw_04",
+     "mw_04"
+    ],
+    [
+     "val",
+     "mw_05",
+     "mw_05"
+    ],
+    [
+     "val",
+     "mw_06",
+     "mw_06"
+    ],
+    [
+     "val",
+     "mw_07",
+     "mw_07"
+    ],
+    [
+     "val",
+     "mw_08",
+     "mw_08"
+    ],
+    [
+     "val",
+     "revenue_da_usd_per_mw_02",
+     "revenue_da_usd_per_mw_02"
+    ],
+    [
+     "val",
+     "revenue_da_usd_per_mw_03",
+     "revenue_da_usd_per_mw_03"
+    ],
+    [
+     "val",
+     "revenue_da_usd_per_mw_04",
+     "revenue_da_usd_per_mw_04"
+    ],
+    [
+     "val",
+     "revenue_da_usd_per_mw_05",
+     "revenue_da_usd_per_mw_05"
+    ],
+    [
+     "val",
+     "revenue_da_usd_per_mw_06",
+     "revenue_da_usd_per_mw_06"
+    ],
+    [
+     "val",
+     "revenue_da_usd_per_mw_07",
+     "revenue_da_usd_per_mw_07"
+    ],
+    [
+     "val",
+     "revenue_da_usd_per_mw_08",
+     "revenue_da_usd_per_mw_08"
+    ],
+    [
+     "val",
+     "revenue_market_hub_usd_per_mw_02",
+     "revenue_market_hub_usd_per_mw_02"
+    ],
+    [
+     "val",
+     "revenue_market_hub_usd_per_mw_03",
+     "revenue_market_hub_usd_per_mw_03"
+    ],
+    [
+     "val",
+     "revenue_market_hub_usd_per_mw_04",
+     "revenue_market_hub_usd_per_mw_04"
+    ],
+    [
+     "val",
+     "revenue_market_hub_usd_per_mw_05",
+     "revenue_market_hub_usd_per_mw_05"
+    ],
+    [
+     "val",
+     "revenue_market_hub_usd_per_mw_06",
+     "revenue_market_hub_usd_per_mw_06"
+    ],
+    [
+     "val",
+     "revenue_market_hub_usd_per_mw_07",
+     "revenue_market_hub_usd_per_mw_07"
+    ],
+    [
+     "val",
+     "revenue_market_hub_usd_per_mw_08",
+     "revenue_market_hub_usd_per_mw_08"
+    ],
+    [
+     "sum",
+     "market_hub_per_mw_sum",
+     "all_revenue_market_hub_usd_per_mw"
+    ],
+    [
+     "sum",
+     "da_per_mw_sum",
+     "all_revenue_da_usd_per_mw"
+    ],
+    [
+     "count",
+     "months",
+     "all_mw"
+    ],
+    [
+     "max",
+     "market_hub_month_max",
+     "all_revenue_market_hub_usd_per_mw"
+    ],
+    [
+     "argmax",
+     "market_hub_month_max_label",
+     "all_revenue_market_hub_usd_per_mw"
+    ]
+   ],
+   "tables": [
+    "ercot_storage_rt_monthly"
+   ],
+   "careful": "The ERW's derived table of ERCOT's storage disclosures (60 days old when published): the battery fleet's market value at the hub average price, a MW of the month's highest day-ahead capacity, February to August 2026 (August to the 27th; no other month is held), and the day-ahead awards at their own prices. Not what any battery earned: real-time energy is valued at the hub, not at each battery's node, and contracts, tolls and settlement charges are left out. Refused against two years ago: not held.",
+   "note": ""
+  },
+  {
+   "id": "q469",
+   "question": "How much battery capacity is waiting to connect to the grid, against solar?",
+   "status": "answered",
+   "sentence": "Counting every request's battery part, more batteries than solar on its own: 544 GW of batteries were waiting to connect at the end of 2025, against 397 GW of solar on its own; batteries on their own 385 GW, solar with batteries 504 GW.",
+   "figures": {
+    "battery_parts_mw": 544128.1977656098,
+    "mw_all": 1864769.8021490783,
+    "n_all": 8513,
+    "mw_Battery": 385329.80619320984,
+    "n_Battery": 2078,
+    "mw_Solar": 396614.7226106874,
+    "n_Solar": 2742,
+    "mw_Solar+Battery": 503794.2432052,
+    "n_Solar+Battery": 1716,
+    "mw_Wind": 177763.7903991417,
+    "n_Wind": 751,
+    "mw_Gas": 240023.853,
+    "n_Gas": 622,
+    "battery_parts_on_solar": 1.3719314154147526
+   },
+   "spec": [
+    [
+     "sum",
+     "battery_parts_mw",
+     "battery_parts"
+    ],
+    [
+     "sum",
+     "mw_all",
+     "all"
+    ],
+    [
+     "count",
+     "n_all",
+     "all"
+    ],
+    [
+     "sum",
+     "mw_Battery",
+     "Battery"
+    ],
+    [
+     "count",
+     "n_Battery",
+     "Battery"
+    ],
+    [
+     "sum",
+     "mw_Solar",
+     "Solar"
+    ],
+    [
+     "count",
+     "n_Solar",
+     "Solar"
+    ],
+    [
+     "sum",
+     "mw_Solar+Battery",
+     "Solar+Battery"
+    ],
+    [
+     "count",
+     "n_Solar+Battery",
+     "Solar+Battery"
+    ],
+    [
+     "sum",
+     "mw_Wind",
+     "Wind"
+    ],
+    [
+     "count",
+     "n_Wind",
+     "Wind"
+    ],
+    [
+     "sum",
+     "mw_Gas",
+     "Gas"
+    ],
+    [
+     "count",
+     "n_Gas",
+     "Gas"
+    ],
+    [
+     "ratio",
+     "battery_parts_on_solar",
+     "battery_parts_mw",
+     "mw_Solar"
+    ]
+   ],
+   "tables": [
+    "lbnl_interconnection_queue"
+   ],
+   "careful": "Berkeley Lab's Queued Up data file, 2026 edition (requests through 2025): requests still active, their capacity (MW) by Berkeley Lab's type; and the battery MW of every active request, counted from each of its parts (a solar and battery request's battery part counts). A request in the queue is not a plant: most are withdrawn.",
+   "note": ""
+  },
+  {
+   "id": "q470",
+   "question": "How much capacity signed agreements to connect to the grid in the newest year held, against five years before?",
+   "status": "answered",
+   "sentence": "About two and a half times as much: requests whose agreement to connect was dated in 2025 came to 114 GW (426 requests), against 46 GW in 2020, where a date is given. Signed but not yet running: 499 GW, Solar the most.",
+   "figures": {
+    "signed_mw": 499251.4652871611,
+    "signed_n": 2522,
+    "signed_top_mw": 142012.41399068738,
+    "signed_top_fuel": "Solar",
+    "mw_2015": 28002.36480236511,
+    "n_2015": 178,
+    "mw_2016": 22913.19600296974,
+    "n_2016": 130,
+    "mw_2017": 15533.162000231743,
+    "n_2017": 115,
+    "mw_2018": 31647.090000332,
+    "n_2018": 216,
+    "mw_2019": 40631.46499780655,
+    "n_2019": 270,
+    "mw_2020": 45695.867001714825,
+    "n_2020": 302,
+    "mw_2021": 62163.86499846673,
+    "n_2021": 338,
+    "mw_2022": 52326.888999523166,
+    "n_2022": 265,
+    "mw_2023": 74667.16000817204,
+    "n_2023": 363,
+    "mw_2024": 63089.31667366333,
+    "n_2024": 290,
+    "mw_2025": 114131.95540454278,
+    "n_2025": 426,
+    "mw_2025_on_2020": 2.4976428480995834
+   },
+   "spec": [
+    [
+     "sum",
+     "signed_mw",
+     "signed"
+    ],
+    [
+     "count",
+     "signed_n",
+     "signed"
+    ],
+    [
+     "max",
+     "signed_top_mw",
+     "signed_fuel"
+    ],
+    [
+     "argmax",
+     "signed_top_fuel",
+     "signed_fuel"
+    ],
+    [
+     "sum",
+     "mw_2015",
+     "y2015"
+    ],
+    [
+     "count",
+     "n_2015",
+     "y2015"
+    ],
+    [
+     "sum",
+     "mw_2016",
+     "y2016"
+    ],
+    [
+     "count",
+     "n_2016",
+     "y2016"
+    ],
+    [
+     "sum",
+     "mw_2017",
+     "y2017"
+    ],
+    [
+     "count",
+     "n_2017",
+     "y2017"
+    ],
+    [
+     "sum",
+     "mw_2018",
+     "y2018"
+    ],
+    [
+     "count",
+     "n_2018",
+     "y2018"
+    ],
+    [
+     "sum",
+     "mw_2019",
+     "y2019"
+    ],
+    [
+     "count",
+     "n_2019",
+     "y2019"
+    ],
+    [
+     "sum",
+     "mw_2020",
+     "y2020"
+    ],
+    [
+     "count",
+     "n_2020",
+     "y2020"
+    ],
+    [
+     "sum",
+     "mw_2021",
+     "y2021"
+    ],
+    [
+     "count",
+     "n_2021",
+     "y2021"
+    ],
+    [
+     "sum",
+     "mw_2022",
+     "y2022"
+    ],
+    [
+     "count",
+     "n_2022",
+     "y2022"
+    ],
+    [
+     "sum",
+     "mw_2023",
+     "y2023"
+    ],
+    [
+     "count",
+     "n_2023",
+     "y2023"
+    ],
+    [
+     "sum",
+     "mw_2024",
+     "y2024"
+    ],
+    [
+     "count",
+     "n_2024",
+     "y2024"
+    ],
+    [
+     "sum",
+     "mw_2025",
+     "y2025"
+    ],
+    [
+     "count",
+     "n_2025",
+     "y2025"
+    ],
+    [
+     "ratio",
+     "mw_2025_on_2020",
+     "mw_2025",
+     "mw_2020"
+    ]
+   ],
+   "tables": [
+    "lbnl_interconnection_queue",
+    "interconnection_agreements_signed"
+   ],
+   "careful": "Berkeley Lab's Queued Up, 2026 edition: requests of every status (active, operating, withdrawn, suspended) whose interconnection agreement is dated, by the year of the date, 2015 to 2025; 4,833 of 38,201 requests give a date, so the counts are a floor. And the ERW's table of signed requests not yet operating (2,522): their capacity and the largest fuel.",
+   "note": ""
+  },
+  {
+   "id": "q471",
+   "question": "How much do the utilities themselves forecast their summer peak to grow by 2030?",
+   "status": "answered",
+   "sentence": "Much more than five years ago: in their 2025 filings, 86 planning areas forecast their summer peaks to grow 18% from 2026 to 2030 (summed, 872 GW to 1,025 GW); in their 2020 filings, 95 areas forecast 2.6% from 2021 to 2025.",
+   "figures": {
+    "areas_2026": 86,
+    "first_2026": 871818.4569661365,
+    "fifth_2026": 1024664.6137747392,
+    "growth_2026": 17.53187898091719,
+    "areas_2021": 95,
+    "first_2021": 827673.0,
+    "fifth_2021": 849425.0,
+    "growth_2021": 2.6280910456182527
+   },
+   "spec": [
+    [
+     "count",
+     "areas_2026",
+     "first_2026"
+    ],
+    [
+     "sum",
+     "first_2026",
+     "first_2026"
+    ],
+    [
+     "sum",
+     "fifth_2026",
+     "fifth_2026"
+    ],
+    [
+     "pct",
+     "growth_2026",
+     "fifth_2026",
+     "first_2026"
+    ],
+    [
+     "count",
+     "areas_2021",
+     "first_2021"
+    ],
+    [
+     "sum",
+     "first_2021",
+     "first_2021"
+    ],
+    [
+     "sum",
+     "fifth_2021",
+     "fifth_2021"
+    ],
+    [
+     "pct",
+     "growth_2021",
+     "fifth_2021",
+     "first_2021"
+    ]
+   ],
+   "tables": [
+    "ferc714_planning_area_forecasts"
+   ],
+   "careful": "FERC Form 714, Part 3, Schedule 2, as PUDL publishes it: each planning area's own ten-year forecast of its summer peak (MW). The newest filing (due 1 June 2026, report year 2025): the areas that forecast both 2026 and 2030; the filing five years before (due 1 June 2021): those that forecast both 2021 and 2025. Each area's own peak is summed: areas peak at different hours, so the sum is not the country's peak.",
+   "note": ""
+  },
+  {
+   "id": "q472",
+   "question": "How much do the firms that host data and computers take in a quarter now, against five years ago?",
+   "status": "answered",
+   "sentence": "Data processing and hosting firms took in $99.8 billion in the last quarter of 2024, against $54.3 billion five years before (+84%) and $32.1 billion in 2014; the electric utilities took in $136.4 billion.",
+   "figures": {
+    "rev_2211_2014": 111013000000.0,
+    "rev_2211_2019": 111060000000.0,
+    "rev_2211_2024": 136368000000.0,
+    "rev_518_2014": 32080000000.0,
+    "rev_518_2019": 54339000000.0,
+    "rev_518_2024": 99816000000.0,
+    "hosting_change_5y": 83.69127146248552,
+    "hosting_on_2014": 3.1114713216957606,
+    "hosting_of_electric": 73.19605772615276
+   },
+   "spec": [
+    [
+     "val",
+     "rev_2211_2014",
+     "rev_2211_2014"
+    ],
+    [
+     "val",
+     "rev_2211_2019",
+     "rev_2211_2019"
+    ],
+    [
+     "val",
+     "rev_2211_2024",
+     "rev_2211_2024"
+    ],
+    [
+     "val",
+     "rev_518_2014",
+     "rev_518_2014"
+    ],
+    [
+     "val",
+     "rev_518_2019",
+     "rev_518_2019"
+    ],
+    [
+     "val",
+     "rev_518_2024",
+     "rev_518_2024"
+    ],
+    [
+     "pct",
+     "hosting_change_5y",
+     "rev_518_2024",
+     "rev_518_2019"
+    ],
+    [
+     "ratio",
+     "hosting_on_2014",
+     "rev_518_2024",
+     "rev_518_2014"
+    ],
+    [
+     "share",
+     "hosting_of_electric",
+     "rev_518_2024",
+     "rev_2211_2024"
+    ]
+   ],
+   "tables": [
+    "census_qss_utilities_hosting_quarterly"
+   ],
+   "careful": "The Census Bureau's Quarterly Services Survey, 2024 benchmark: total revenue (USD, not seasonally adjusted) of data processing, hosting and related services (NAICS 518) and of electric power generation, transmission and distribution (2211), the fourth quarter of 2024 (the newest held), 2019 and 2014. Quarters after 2024 are not held. Revenue of the firms, not their electricity use.",
+   "note": ""
+  },
+  {
+   "id": "q473",
+   "question": "How much do the largest listed utilities spend on building in a year now, against five years ago?",
+   "status": "answered",
+   "sentence": "The 34 listed electric companies that report both years spent $125 billion on plant and equipment in 2025, against $74 billion in 2020 (+68%); the five largest $58 billion.",
+   "figures": {
+    "companies_universe": 83,
+    "companies_both": 34,
+    "capex_2025": 124642440000.0,
+    "capex_2020": 74043896000.0,
+    "capex_change": 68.33587470869982,
+    "capex_top_2025": 14024000000.0,
+    "capex_top_2025_label": "Duke Energy CORP, filed 2026-02-26",
+    "top5_2025": 57985000000.0
+   },
+   "spec": [
+    [
+     "count",
+     "companies_universe",
+     "universe"
+    ],
+    [
+     "count",
+     "companies_both",
+     "c2025"
+    ],
+    [
+     "sum",
+     "capex_2025",
+     "c2025"
+    ],
+    [
+     "sum",
+     "capex_2020",
+     "c2020"
+    ],
+    [
+     "pct",
+     "capex_change",
+     "capex_2025",
+     "capex_2020"
+    ],
+    [
+     "max",
+     "capex_top_2025",
+     "c2025"
+    ],
+    [
+     "argmax",
+     "capex_top_2025_label",
+     "c2025"
+    ]
+   ],
+   "tables": [
+    "equity_universe",
+    "equity_fundamentals_quarterly"
+   ],
+   "careful": "SEC EDGAR, the ERW's universe of exchange-listed energy companies: those with SIC 4911 (electric services) or 4931 (electric and other services combined), their capital spending (payments to acquire property, plant and equipment) for the year to 31 December 2025 and 2020, the latest filing of each; only the companies that report both years. SIC 4911 holds independent producers beside regulated utilities; a company whose year ends on another day is left out.",
+   "note": ""
+  },
+  {
+   "id": "q474",
+   "question": "How much new gas pipeline capacity came into service this year, against last year?",
+   "status": "answered",
+   "sentence": "2026 is not yet whole in the tracker. In 2025, 17 completed projects added 7.9 billion cubic feet a day, against 26 projects and 18.7 billion in 2024 (-58%); by August 2026, 5 projects and 3.7 billion.",
+   "figures": {
+    "n_2023": 21,
+    "mmcfd_2023": 6803.0,
+    "miles_2023": 609.12,
+    "n_2024": 26,
+    "mmcfd_2024": 18696.5,
+    "miles_2024": 1441.98,
+    "n_2025": 17,
+    "mmcfd_2025": 7921.8,
+    "miles_2025": 790.39,
+    "n_2026": 5,
+    "mmcfd_2026": 3661.0,
+    "miles_2026": 109.62,
+    "mmcfd_2025_on_2024": -57.62950284812665
+   },
+   "spec": [
+    [
+     "count",
+     "n_2023",
+     "cap2023"
+    ],
+    [
+     "sum",
+     "mmcfd_2023",
+     "cap2023"
+    ],
+    [
+     "sum",
+     "miles_2023",
+     "mi2023"
+    ],
+    [
+     "count",
+     "n_2024",
+     "cap2024"
+    ],
+    [
+     "sum",
+     "mmcfd_2024",
+     "cap2024"
+    ],
+    [
+     "sum",
+     "miles_2024",
+     "mi2024"
+    ],
+    [
+     "count",
+     "n_2025",
+     "cap2025"
+    ],
+    [
+     "sum",
+     "mmcfd_2025",
+     "cap2025"
+    ],
+    [
+     "sum",
+     "miles_2025",
+     "mi2025"
+    ],
+    [
+     "count",
+     "n_2026",
+     "cap2026"
+    ],
+    [
+     "sum",
+     "mmcfd_2026",
+     "cap2026"
+    ],
+    [
+     "sum",
+     "miles_2026",
+     "mi2026"
+    ],
+    [
+     "pct",
+     "mmcfd_2025_on_2024",
+     "mmcfd_2025",
+     "mmcfd_2024"
+    ]
+   ],
+   "tables": [
+    "eia_gas_pipeline_projects"
+   ],
+   "careful": "EIA's natural gas pipeline projects tracker (August 2026): projects marked completed, by the year of their completion date (else their year in service), 2023 to 2026: count, capacity (million cubic feet a day, where given) and miles (where given). 2026 is to the tracker's August and is not set against a whole year. Capacity of expansions and new lines alike: a project's capacity is not all new pipe.",
+   "note": ""
+  },
+  {
+   "id": "q475",
+   "question": "Which part of the economy puts out the most greenhouse gas now, transport or power, against 2005?",
+   "status": "answered",
+   "sentence": "Transport: in 2022 it put out 1.80 billion tons of greenhouse gas, against 1.58 billion from power plants. In 2005 power was the largest (2.46 billion against 1.97); power has since fallen 36%, transport 8%.",
+   "figures": {
+    "agriculture_2005": 634300000.0,
+    "agriculture_2022": 634000000.0,
+    "commercial_2005": 418900000.0,
+    "commercial_2022": 463700000.0,
+    "electric_power_industry_2005": 2457400000.0,
+    "electric_power_industry_2022": 1577500000.0,
+    "industry_2005": 1587300000.0,
+    "industry_2022": 1452500000.0,
+    "residential_2005": 371200000.0,
+    "residential_2022": 391300000.0,
+    "transportation_2005": 1965900000.0,
+    "transportation_2022": 1801500000.0,
+    "u_s_territories_2005": 59700000.0,
+    "u_s_territories_2022": 22700000.0,
+    "largest_2022": "transportation",
+    "largest_2005": "electric_power_industry",
+    "power_change": -35.806136567103444,
+    "transport_change": -8.362582023500686
+   },
+   "spec": [
+    [
+     "val",
+     "agriculture_2005",
+     "agriculture_2005"
+    ],
+    [
+     "val",
+     "agriculture_2022",
+     "agriculture_2022"
+    ],
+    [
+     "val",
+     "commercial_2005",
+     "commercial_2005"
+    ],
+    [
+     "val",
+     "commercial_2022",
+     "commercial_2022"
+    ],
+    [
+     "val",
+     "electric_power_industry_2005",
+     "electric_power_industry_2005"
+    ],
+    [
+     "val",
+     "electric_power_industry_2022",
+     "electric_power_industry_2022"
+    ],
+    [
+     "val",
+     "industry_2005",
+     "industry_2005"
+    ],
+    [
+     "val",
+     "industry_2022",
+     "industry_2022"
+    ],
+    [
+     "val",
+     "residential_2005",
+     "residential_2005"
+    ],
+    [
+     "val",
+     "residential_2022",
+     "residential_2022"
+    ],
+    [
+     "val",
+     "transportation_2005",
+     "transportation_2005"
+    ],
+    [
+     "val",
+     "transportation_2022",
+     "transportation_2022"
+    ],
+    [
+     "val",
+     "u_s_territories_2005",
+     "u_s_territories_2005"
+    ],
+    [
+     "val",
+     "u_s_territories_2022",
+     "u_s_territories_2022"
+    ],
+    [
+     "argmax",
+     "largest_2022",
+     "all_2022"
+    ],
+    [
+     "argmax",
+     "largest_2005",
+     "all_2005"
+    ],
+    [
+     "pct",
+     "power_change",
+     "electric_power_industry_2022",
+     "electric_power_industry_2005"
+    ],
+    [
+     "pct",
+     "transport_change",
+     "transportation_2022",
+     "transportation_2005"
+    ]
+   ],
+   "tables": [
+    "epa_ghg_inventory_annual"
+   ],
+   "careful": "EPA's Inventory of U.S. Greenhouse Gas Emissions and Sinks, 1990 to 2022 (April 2024), Table 2-10: direct emissions by economic sector (tCO2e), 2005 and 2022 (the newest held). Direct: power's emissions stay with power, not with the homes and firms that use the electricity. 2023 to 2026 are not held.",
+   "note": ""
+  },
+  {
+   "id": "q476",
+   "question": "Which state cut its CO2 from energy the most since 2005, and did any rise?",
+   "status": "answered",
+   "sentence": "MD cut most: 40% from 2005 to 2022. 7 of the 51 rose (AR, ID, MS, ND, NE, SD, TX), ID most (+31%); the median state -19%, all together -17%.",
+   "figures": {
+    "states": 51,
+    "most_cut_pct": -40.38795331060151,
+    "most_cut_state": "MD",
+    "most_rise_pct": 31.233789612126284,
+    "most_rise_state": "ID",
+    "all_2005": 5979956207.0,
+    "all_2022": 4934407554.0,
+    "all_change": -17.4842192284971,
+    "rose": 7,
+    "median_pct": -18.908470994778128
+   },
+   "spec": [
+    [
+     "count",
+     "states",
+     "ch"
+    ],
+    [
+     "min",
+     "most_cut_pct",
+     "ch"
+    ],
+    [
+     "argmin",
+     "most_cut_state",
+     "ch"
+    ],
+    [
+     "max",
+     "most_rise_pct",
+     "ch"
+    ],
+    [
+     "argmax",
+     "most_rise_state",
+     "ch"
+    ],
+    [
+     "sum",
+     "all_2005",
+     "y2005"
+    ],
+    [
+     "sum",
+     "all_2022",
+     "y2022"
+    ],
+    [
+     "pct",
+     "all_change",
+     "all_2022",
+     "all_2005"
+    ]
+   ],
+   "tables": [
+    "eia_co2_state_annual"
+   ],
+   "careful": "EIA's state energy-related CO2 emissions (tCO2), all sectors and all fuels, the 50 states and DC, 2005 and 2022 (the newest held). Emissions where the fuel is burned: a state that imports its power has its power plants' CO2 counted where they stand.",
+   "note": ""
+  },
+  {
+   "id": "q477",
+   "question": "Which part of the country's grid gives off the most CO2 for each kilowatt-hour, and which the least?",
+   "status": "answered",
+   "sentence": "In 2023, Puerto Rico Miscellaneous (PRMS) gave off 700 g of CO2 for each kWh its plants made, the most of 27 subregions, and NPCC Upstate NY (NYUP) 110 g, the least: 6.4 times less. In the Lower 48 the most was MRO East (MROE), 634 g; the country's plants together 348 g.",
+   "figures": {
+    "rate_max": 699.926139,
+    "rate_max_label": "Puerto Rico Miscellaneous (PRMS)",
+    "rate_min": 109.809723,
+    "rate_min_label": "NPCC Upstate NY (NYUP)",
+    "subregions": 27,
+    "co2_all": 1458459438.825695,
+    "gen_all": 4190970937.357,
+    "rate_all_t_mwh": 0.34800037046915433,
+    "rate_all_kg_mwh": 348.00037046915435,
+    "max_on_min": 6.37399057094425,
+    "rate_max_lower48": 633.810515,
+    "rate_max_lower48_label": "MRO East (MROE)"
+   },
+   "spec": [
+    [
+     "max",
+     "rate_max",
+     "co2_rate"
+    ],
+    [
+     "argmax",
+     "rate_max_label",
+     "co2_rate"
+    ],
+    [
+     "min",
+     "rate_min",
+     "co2_rate"
+    ],
+    [
+     "argmin",
+     "rate_min_label",
+     "co2_rate"
+    ],
+    [
+     "count",
+     "subregions",
+     "co2_rate"
+    ],
+    [
+     "sum",
+     "co2_all",
+     "co2_emissions"
+    ],
+    [
+     "sum",
+     "gen_all",
+     "net_generation"
+    ],
+    [
+     "ratio",
+     "rate_all_t_mwh",
+     "co2_all",
+     "gen_all"
+    ],
+    [
+     "scale",
+     "rate_all_kg_mwh",
+     "rate_all_t_mwh",
+     1000
+    ],
+    [
+     "ratio",
+     "max_on_min",
+     "rate_max",
+     "rate_min"
+    ]
+   ],
+   "tables": [
+    "egrid_subregions_annual"
+   ],
+   "careful": "EPA's eGRID2023 (the newest held), its 27 subregions: the CO2 output emission rate (kg a MWh of net generation, the plants of the subregion), the most and the least; and all subregions' CO2 over their generation. A rate of the plants in a subregion, not of the power used there (trade between subregions is not counted).",
+   "note": ""
+  },
+  {
+   "id": "q478",
+   "question": "How much of the country's new solar follows the sun across the sky, against ten years ago?",
+   "status": "answered",
+   "sentence": "Nearly all of it: 91% of the solar capacity that began operating in 2025 tracks the sun, against 60% of 2015's and 84% of 2020's.",
+   "figures": {
+    "mw_all_2015": 3548.8,
+    "mw_track_2015": 2116.7,
+    "track_share_2015": 59.64551397655544,
+    "mw_all_2020": 10650.7,
+    "mw_track_2020": 8936.6,
+    "track_share_2020": 83.90622212624523,
+    "mw_all_2025": 29644.6,
+    "mw_track_2025": 26981.7,
+    "track_share_2025": 91.01725103391513
+   },
+   "spec": [
+    [
+     "sum",
+     "mw_all_2015",
+     "all_2015"
+    ],
+    [
+     "sum",
+     "mw_track_2015",
+     "track_2015"
+    ],
+    [
+     "share",
+     "track_share_2015",
+     "mw_track_2015",
+     "mw_all_2015"
+    ],
+    [
+     "sum",
+     "mw_all_2020",
+     "all_2020"
+    ],
+    [
+     "sum",
+     "mw_track_2020",
+     "track_2020"
+    ],
+    [
+     "share",
+     "track_share_2020",
+     "mw_track_2020",
+     "mw_all_2020"
+    ],
+    [
+     "sum",
+     "mw_all_2025",
+     "all_2025"
+    ],
+    [
+     "sum",
+     "mw_track_2025",
+     "track_2025"
+    ],
+    [
+     "share",
+     "track_share_2025",
+     "mw_track_2025",
+     "mw_all_2025"
+    ]
+   ],
+   "tables": [
+    "eia860_solar_generators"
+   ],
+   "careful": "EIA-860, data year 2025, the solar schedule: generators operating at the end of 2025, by the year they began operating (2015, 2020, 2025), their nameplate MW (AC), and the MW that report single-axis or dual-axis tracking. Generators that began in 2015 and have since retired are not in the operating sheet. Utility-scale only (1 MW and up).",
+   "note": ""
+  },
+  {
+   "id": "q479",
+   "question": "Do new wind farms run harder than old ones?",
+   "status": "answered",
+   "sentence": "Yes: in 2025 the median wind farm built from 2020 to 2024 ran at 37% of its full power over the year, against 28% for those built 2010 to 2014 and 22% for those built before 2006.",
+   "figures": {
+    "plants_new": 246,
+    "plants_mid": 299,
+    "plants_old": 69,
+    "median_new": 0.37383467278550997,
+    "median_mid": 0.277056506849315,
+    "median_old": 0.224197200876118
+   },
+   "spec": [
+    [
+     "count",
+     "plants_new",
+     "new"
+    ],
+    [
+     "count",
+     "plants_mid",
+     "mid"
+    ],
+    [
+     "count",
+     "plants_old",
+     "old"
+    ]
+   ],
+   "tables": [
+    "lbnl_wind_capacity_factors"
+   ],
+   "careful": "Berkeley Lab's Land-Based Wind data update, 2026 edition: each plant's capacity factor in calendar year 2025 (its output over what it would make at full power all year), by commercial operation year; the 123 repowered plants are left out. The median of the plants built 2020 to 2024, 2010 to 2014, and 1998 to 2005. Where a plant stands and how much it is curtailed differ too: the age alone is not the cause.",
+   "note": ""
+  },
+  {
+   "id": "q480",
+   "question": "Which two neighbouring grids sent each other the most power this year?",
+   "status": "answered",
+   "sentence": "SRP to AZPS: 27.3 billion kWh from January to November 2026, the most of 157 pairs, against 26.7 billion in the same months of 2025; next, MISO to TVA with 19.0 billion.",
+   "figures": {
+    "top_mwh_2026": 27302904.5,
+    "top_mwh_2025": 26713683.0,
+    "top_change": 2.2056917423179723,
+    "left_out_2026": 193,
+    "left_out_2025": 196,
+    "back_mwh_2026": 0.0,
+    "pairs_2026": 157,
+    "top_from": "SRP",
+    "top_to": "AZPS",
+    "second_mwh_2026": 19043574.5,
+    "second_pair": "MISO to TVA"
+   },
+   "spec": [
+    [
+     "sum",
+     "top_mwh_2026",
+     "top_2026"
+    ],
+    [
+     "sum",
+     "top_mwh_2025",
+     "top_2025"
+    ],
+    [
+     "pct",
+     "top_change",
+     "top_mwh_2026",
+     "top_mwh_2025"
+    ]
+   ],
+   "tables": [
+    "interchange_pair_monthly"
+   ],
+   "careful": "The ERW's derived table of EIA-930 interchange between pairs of balancing authorities, by Eastern month (MWh, the mean of the two sides' reports where both report): January to November of 2025 and 2026 (December 2026 is not whole); for each pair and direction, the sum of the months that ran that way. A month whose two reports differ by more than a tenth of the larger is left out and counted (one side of FPL and SEC reported 430 million MWh in May 2026). Monthly sums net the hours within a month.",
+   "note": ""
+  }
+ ]
+}

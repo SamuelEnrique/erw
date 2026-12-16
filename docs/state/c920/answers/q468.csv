@@ -1,0 +1,63 @@
+# Chain 920, q468: What did a megawatt of battery earn in Texas's real-time market this year, against two years ago?
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:04:06Z
+# Careful: The ERW's derived table of ERCOT's storage disclosures (60 days old when published): the battery fleet's market value at the hub average price, a MW of the month's highest day-ahead capacity, February to August 2026 (August to the 27th; no other month is held), and the day-ahead awards at their own prices. Not what any battery earned: real-time energy is valued at the hub, not at each battery's node, and contracts, tolls and settlement charges are left out. Refused against two years ago: not held.
+# ercot_storage_rt_monthly: Retrieved: 20261215T044059Z (UTC) by warehouse/derived/ercot_storage_realtime.py
+# ercot_storage_rt_monthly: Source: erw:ercot_storage_realtime ERW derived table (docs/methods/ercot_storage_realtime.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_storage_realtime.md
+# ercot_storage_rt_monthly: File holds 1620 rows, rewritten whole by this run.
+table,entity,variable,ts_utc,value,role,label
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-02-01T00:00:00Z,28.0,days_held_02,2026-02
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-02-01T00:00:00Z,28.0,all_days_held,2026-02
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-03-01T00:00:00Z,31.0,days_held_03,2026-03
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-03-01T00:00:00Z,31.0,all_days_held,2026-03
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-04-01T00:00:00Z,30.0,days_held_04,2026-04
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-04-01T00:00:00Z,30.0,all_days_held,2026-04
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-05-01T00:00:00Z,31.0,days_held_05,2026-05
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-05-01T00:00:00Z,31.0,all_days_held,2026-05
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-06-01T00:00:00Z,30.0,days_held_06,2026-06
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-06-01T00:00:00Z,30.0,all_days_held,2026-06
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-07-01T00:00:00Z,31.0,days_held_07,2026-07
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-07-01T00:00:00Z,31.0,all_days_held,2026-07
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-08-01T00:00:00Z,27.0,days_held_08,2026-08
+ercot_storage_rt_monthly,ercot:esr_fleet,days_held,2026-08-01T00:00:00Z,27.0,all_days_held,2026-08
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-02-01T00:00:00Z,17722.1,mw_02,2026-02
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-02-01T00:00:00Z,17722.1,all_mw,2026-02
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-03-01T00:00:00Z,18970.2,mw_03,2026-03
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-03-01T00:00:00Z,18970.2,all_mw,2026-03
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-04-01T00:00:00Z,19954.5,mw_04,2026-04
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-04-01T00:00:00Z,19954.5,all_mw,2026-04
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-05-01T00:00:00Z,19708.6,mw_05,2026-05
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-05-01T00:00:00Z,19708.6,all_mw,2026-05
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-06-01T00:00:00Z,20556.9,mw_06,2026-06
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-06-01T00:00:00Z,20556.9,all_mw,2026-06
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-07-01T00:00:00Z,21365.1,mw_07,2026-07
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-07-01T00:00:00Z,21365.1,all_mw,2026-07
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-08-01T00:00:00Z,21416.5,mw_08,2026-08
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-08-01T00:00:00Z,21416.5,all_mw,2026-08
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-02-01T00:00:00Z,446.3753,revenue_da_usd_per_mw_02,2026-02
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-02-01T00:00:00Z,446.3753,all_revenue_da_usd_per_mw,2026-02
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-03-01T00:00:00Z,704.218,revenue_da_usd_per_mw_03,2026-03
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-03-01T00:00:00Z,704.218,all_revenue_da_usd_per_mw,2026-03
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-04-01T00:00:00Z,1130.9943,revenue_da_usd_per_mw_04,2026-04
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-04-01T00:00:00Z,1130.9943,all_revenue_da_usd_per_mw,2026-04
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-05-01T00:00:00Z,724.4702,revenue_da_usd_per_mw_05,2026-05
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-05-01T00:00:00Z,724.4702,all_revenue_da_usd_per_mw,2026-05
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-06-01T00:00:00Z,483.7236,revenue_da_usd_per_mw_06,2026-06
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-06-01T00:00:00Z,483.7236,all_revenue_da_usd_per_mw,2026-06
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-07-01T00:00:00Z,681.5317,revenue_da_usd_per_mw_07,2026-07
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-07-01T00:00:00Z,681.5317,all_revenue_da_usd_per_mw,2026-07
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-08-01T00:00:00Z,900.7974,revenue_da_usd_per_mw_08,2026-08
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_da_usd_per_mw,2026-08-01T00:00:00Z,900.7974,all_revenue_da_usd_per_mw,2026-08
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-02-01T00:00:00Z,857.3676,revenue_market_hub_usd_per_mw_02,2026-02
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-02-01T00:00:00Z,857.3676,all_revenue_market_hub_usd_per_mw,2026-02
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-03-01T00:00:00Z,1326.8501,revenue_market_hub_usd_per_mw_03,2026-03
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-03-01T00:00:00Z,1326.8501,all_revenue_market_hub_usd_per_mw,2026-03
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-04-01T00:00:00Z,2124.6116,revenue_market_hub_usd_per_mw_04,2026-04
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-04-01T00:00:00Z,2124.6116,all_revenue_market_hub_usd_per_mw,2026-04
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-05-01T00:00:00Z,1069.7042,revenue_market_hub_usd_per_mw_05,2026-05
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-05-01T00:00:00Z,1069.7042,all_revenue_market_hub_usd_per_mw,2026-05
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-06-01T00:00:00Z,666.5357,revenue_market_hub_usd_per_mw_06,2026-06
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-06-01T00:00:00Z,666.5357,all_revenue_market_hub_usd_per_mw,2026-06
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-07-01T00:00:00Z,1123.6897,revenue_market_hub_usd_per_mw_07,2026-07
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-07-01T00:00:00Z,1123.6897,all_revenue_market_hub_usd_per_mw,2026-07
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-08-01T00:00:00Z,1893.8501,revenue_market_hub_usd_per_mw_08,2026-08
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd_per_mw,2026-08-01T00:00:00Z,1893.8501,all_revenue_market_hub_usd_per_mw,2026-08

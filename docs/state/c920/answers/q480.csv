@@ -1,0 +1,29 @@
+# Chain 920, q480: Which two neighbouring grids sent each other the most power this year?
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:04:06Z
+# Careful: The ERW's derived table of EIA-930 interchange between pairs of balancing authorities, by Eastern month (MWh, the mean of the two sides' reports where both report): January to November of 2025 and 2026 (December 2026 is not whole); for each pair and direction, the sum of the months that ran that way. A month whose two reports differ by more than a tenth of the larger is left out and counted (one side of FPL and SEC reported 430 million MWh in May 2026). Monthly sums net the hours within a month.
+# interchange_pair_monthly: Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py
+# interchange_pair_monthly: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md
+# interchange_pair_monthly: File holds 18465 rows, one build; rebuilt whole by each run.
+table,entity,variable,ts_utc,value,role,label
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2025-01-01T00:00:00Z,2291972.0,top_2025,"SRP to AZPS, 2025-01"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2025-02-01T00:00:00Z,2160834.5,top_2025,"SRP to AZPS, 2025-02"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2025-03-01T00:00:00Z,1756001.0,top_2025,"SRP to AZPS, 2025-03"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2025-04-01T00:00:00Z,1598510.0,top_2025,"SRP to AZPS, 2025-04"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2025-05-01T00:00:00Z,2316020.0,top_2025,"SRP to AZPS, 2025-05"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2025-06-01T00:00:00Z,2736902.0,top_2025,"SRP to AZPS, 2025-06"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2025-07-01T00:00:00Z,3120941.0,top_2025,"SRP to AZPS, 2025-07"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2025-08-01T00:00:00Z,3240767.5,top_2025,"SRP to AZPS, 2025-08"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2025-09-01T00:00:00Z,3179410.5,top_2025,"SRP to AZPS, 2025-09"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2025-10-01T00:00:00Z,2198499.0,top_2025,"SRP to AZPS, 2025-10"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2025-11-01T00:00:00Z,2113825.5,top_2025,"SRP to AZPS, 2025-11"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2026-01-01T00:00:00Z,2329815.5,top_2026,"SRP to AZPS, 2026-01"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2026-02-01T00:00:00Z,1943477.0,top_2026,"SRP to AZPS, 2026-02"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2026-03-01T00:00:00Z,1840065.5,top_2026,"SRP to AZPS, 2026-03"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2026-04-01T00:00:00Z,1646568.0,top_2026,"SRP to AZPS, 2026-04"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2026-05-01T00:00:00Z,2439707.0,top_2026,"SRP to AZPS, 2026-05"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2026-06-01T00:00:00Z,2665767.0,top_2026,"SRP to AZPS, 2026-06"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2026-07-01T00:00:00Z,3169887.5,top_2026,"SRP to AZPS, 2026-07"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2026-08-01T00:00:00Z,3180077.0,top_2026,"SRP to AZPS, 2026-08"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2026-09-01T00:00:00Z,3164034.0,top_2026,"SRP to AZPS, 2026-09"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2026-10-01T00:00:00Z,2387549.5,top_2026,"SRP to AZPS, 2026-10"
+interchange_pair_monthly,eia930:AZPS-SRP,interchange_mwh,2026-11-01T00:00:00Z,2535956.5,top_2026,"SRP to AZPS, 2026-11"

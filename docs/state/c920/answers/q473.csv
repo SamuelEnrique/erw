@@ -1,0 +1,161 @@
+# Chain 920, q473: How much do the largest listed utilities spend on building in a year now, against five years ago?
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:04:06Z
+# Careful: SEC EDGAR, the ERW's universe of exchange-listed energy companies: those with SIC 4911 (electric services) or 4931 (electric and other services combined), their capital spending (payments to acquire property, plant and equipment) for the year to 31 December 2025 and 2020, the latest filing of each; only the companies that report both years. SIC 4911 holds independent producers beside regulated utilities; a company whose year ends on another day is left out.
+# equity_universe: Retrieved: 20261216T034835Z (UTC) by warehouse/connectors/sec_edgar.py; the tickers file https://www.sec.gov/files/company_tickers_exchange.json (519,124 bytes)
+# equity_universe: Source: sec:edgar U.S. Securities and Exchange Commission (SEC), EDGAR: company_tickers_exchange.json and each company's submissions file, https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+# equity_universe: File holds 303 rows, one snapshot; the previous file held 303 rows. Per row, source, source_url and retrieved_at say where it came from.
+# equity_fundamentals_quarterly: Retrieved: 20261216T034905Z (UTC) by warehouse/connectors/sec_edgar.py
+# equity_fundamentals_quarterly: Source: sec:edgar U.S. Securities and Exchange Commission (SEC), EDGAR: data.sec.gov/api/xbrl/companyfacts, https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+# equity_fundamentals_quarterly: File holds 155422 rows, one snapshot; the previous file held 155417 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+equity_universe,sec:0000004904,sic,,0.0,universe,AMERICAN ELECTRIC POWER CO INC
+equity_universe,sec:0000007323,sic,,0.0,universe,"ENTERGY ARKANSAS, LLC"
+equity_universe,sec:0000041091,sic,,0.0,universe,GEORGIA POWER CO
+equity_universe,sec:0000065984,sic,,0.0,universe,ENTERGY CORP /DE/
+equity_universe,sec:0000066901,sic,,0.0,universe,"ENTERGY MISSISSIPPI, LLC"
+equity_universe,sec:0000071508,sic,,0.0,universe,"ENTERGY NEW ORLEANS, LLC"
+equity_universe,sec:0000072741,sic,,0.0,universe,EVERSOURCE ENERGY
+equity_universe,sec:0000072903,sic,,0.0,universe,XCEL ENERGY INC
+equity_universe,sec:0000075488,sic,,0.0,universe,PACIFIC GAS & ELECTRIC Co
+equity_universe,sec:0000092103,sic,,0.0,universe,SOUTHERN CALIFORNIA EDISON Co
+equity_universe,sec:0000092122,sic,,0.0,universe,SOUTHERN CO
+equity_universe,sec:0000104918,sic,,0.0,universe,AVISTA CORP
+equity_universe,sec:0000201533,sic,,0.0,universe,CONSUMERS ENERGY CO
+equity_universe,sec:0000352541,sic,,0.0,universe,ALLIANT ENERGY CORP
+equity_universe,sec:0000354707,sic,,0.0,universe,HAWAIIAN ELECTRIC INDUSTRIES INC
+equity_universe,sec:0000715957,sic,,0.0,universe,"DOMINION ENERGY, INC"
+equity_universe,sec:0000753308,sic,,0.0,universe,NEXTERA ENERGY INC
+equity_universe,sec:0000755001,sic,,0.0,universe,UNITIL CORP
+equity_universe,sec:0000764622,sic,,0.0,universe,PINNACLE WEST CAPITAL CORP
+equity_universe,sec:0000783325,sic,,0.0,universe,"WEC ENERGY GROUP, INC."
+equity_universe,sec:0000784977,sic,,0.0,universe,PORTLAND GENERAL ELECTRIC CO /OR/
+equity_universe,sec:0000788784,sic,,0.0,universe,PUBLIC SERVICE ENTERPRISE GROUP INC
+equity_universe,sec:0000788965,sic,,0.0,universe,HALLADOR ENERGY CO
+equity_universe,sec:0000811156,sic,,0.0,universe,CMS ENERGY CORP
+equity_universe,sec:0000827052,sic,,0.0,universe,EDISON INTERNATIONAL
+equity_universe,sec:0000887225,sic,,0.0,universe,KOREA ELECTRIC POWER CORP
+equity_universe,sec:0000922224,sic,,0.0,universe,PPL Corp
+equity_universe,sec:0000936340,sic,,0.0,universe,DTE ENERGY CO
+equity_universe,sec:0000946394,sic,,0.0,universe,Ellomay Capital Ltd.
+equity_universe,sec:0001002910,sic,,0.0,universe,AMEREN CORP
+equity_universe,sec:0001004980,sic,,0.0,universe,PG&E Corp
+equity_universe,sec:0001013871,sic,,0.0,universe,"NRG ENERGY, INC."
+equity_universe,sec:0001021635,sic,,0.0,universe,OGE ENERGY CORP.
+equity_universe,sec:0001031296,sic,,0.0,universe,FIRSTENERGY CORP
+equity_universe,sec:0001041792,sic,,0.0,universe,ENERGY CO OF PARANA
+equity_universe,sec:0001047862,sic,,0.0,universe,CONSOLIDATED EDISON INC
+equity_universe,sec:0001057877,sic,,0.0,universe,IDACORP INC
+equity_universe,sec:0001066764,sic,,0.0,universe,Bimergen Energy Corp
+equity_universe,sec:0001108426,sic,,0.0,universe,TXNM ENERGY INC
+equity_universe,sec:0001109357,sic,,0.0,universe,EXELON CORP
+equity_universe,sec:0001111711,sic,,0.0,universe,NISOURCE INC.
+equity_universe,sec:0001127248,sic,,0.0,universe,EMERA INC
+equity_universe,sec:0001130310,sic,,0.0,universe,CENTERPOINT ENERGY INC
+equity_universe,sec:0001130464,sic,,0.0,universe,Bright Horizon Energy Corp
+equity_universe,sec:0001144800,sic,,0.0,universe,TRANSALTA CORP
+equity_universe,sec:0001157557,sic,,0.0,universe,ENERGY CO OF MINAS GERAIS
+equity_universe,sec:0001174169,sic,,0.0,universe,ALGONQUIN POWER & UTILITIES CORP.
+equity_universe,sec:0001296445,sic,,0.0,universe,"ORMAT TECHNOLOGIES, INC."
+equity_universe,sec:0001326160,sic,,0.0,universe,Duke Energy CORP
+equity_universe,sec:0001348952,sic,,0.0,universe,"ENTERGY LOUISIANA, LLC"
+equity_universe,sec:0001376986,sic,,0.0,universe,Tennessee Valley Authority
+equity_universe,sec:0001378140,sic,,0.0,universe,"Ocean Power Technologies, Inc."
+equity_universe,sec:0001395213,sic,,0.0,universe,EDENOR
+equity_universe,sec:0001427437,sic,,0.0,universe,"ENTERGY TEXAS, INC."
+equity_universe,sec:0001466593,sic,,0.0,universe,Otter Tail Corp
+equity_universe,sec:0001469395,sic,,0.0,universe,Pampa Energy Inc.
+equity_universe,sec:0001528356,sic,,0.0,universe,Genie Energy Ltd.
+equity_universe,sec:0001533232,sic,,0.0,universe,Brookfield Renewable Partners L.P.
+equity_universe,sec:0001567683,sic,,0.0,universe,"Clearway Energy, Inc."
+equity_universe,sec:0001603145,sic,,0.0,universe,"XPLR Infrastructure, LP"
+equity_universe,sec:0001604191,sic,,0.0,universe,GridAI Power Corp.
+equity_universe,sec:0001611005,sic,,0.0,universe,Kenon Holdings Ltd.
+equity_universe,sec:0001622536,sic,,0.0,universe,Talen Energy Corp
+equity_universe,sec:0001659939,sic,,0.0,universe,Enel Chile S.A.
+equity_universe,sec:0001666175,sic,,0.0,universe,Fortis Inc.
+equity_universe,sec:0001692819,sic,,0.0,universe,Vistra Corp.
+equity_universe,sec:0001711269,sic,,0.0,universe,"Evergy, Inc."
+equity_universe,sec:0001717161,sic,,0.0,universe,CENTRAL PUERTO S.A.
+equity_universe,sec:0001772720,sic,,0.0,universe,SPRUCE POWER HOLDING CORP
+equity_universe,sec:0001791863,sic,,0.0,universe,Brookfield Renewable Corp
+equity_universe,sec:0001846416,sic,,0.0,universe,ONE Nuclear Energy Inc.
+equity_universe,sec:0001846715,sic,,0.0,universe,Eco Wave Power Global AB (publ)
+equity_universe,sec:0001848763,sic,,0.0,universe,ReNew Energy Global plc
+equity_universe,sec:0001849056,sic,,0.0,universe,Oklo Inc.
+equity_universe,sec:0001853868,sic,,0.0,universe,Fervo Energy Co
+equity_universe,sec:0001868275,sic,,0.0,universe,Constellation Energy Corp
+equity_universe,sec:0001918102,sic,,0.0,universe,"DEEP FISSION, INC."
+equity_universe,sec:0001922641,sic,,0.0,universe,Enlight Renewable Energy Ltd.
+equity_universe,sec:0001923891,sic,,0.0,universe,Nano Nuclear Energy Inc.
+equity_universe,sec:0002023730,sic,,0.0,universe,"Hadron Energy, Inc."
+equity_universe,sec:0002030482,sic,,0.0,universe,Plum Acquisition Corp. IV
+equity_universe,sec:0002074850,sic,,0.0,universe,General Fusion Group Ltd.
+equity_universe,sec:0002088375,sic,,0.0,universe,Turbogen Ltd.
+equity_fundamentals_quarterly,sec:0000004904,capex_12m_usd,2020-12-31T00:00:00Z,0.0,c2020,"AMERICAN ELECTRIC POWER CO INC, filed 2021-02-25"
+equity_fundamentals_quarterly,sec:0001772720,capex_12m_usd,2020-12-31T00:00:00Z,145000.0,c2020,"SPRUCE POWER HOLDING CORP, filed 2022-03-01"
+equity_fundamentals_quarterly,sec:0000788965,capex_12m_usd,2020-12-31T00:00:00Z,20688000.0,c2020,"HALLADOR ENERGY CO, filed 2022-03-28"
+equity_fundamentals_quarterly,sec:0001031296,capex_12m_usd,2020-12-31T00:00:00Z,2657000000.0,c2020,"FIRSTENERGY CORP, filed 2023-02-13"
+equity_fundamentals_quarterly,sec:0001109357,capex_12m_usd,2020-12-31T00:00:00Z,8048000000.0,c2020,"EXELON CORP, filed 2023-02-14"
+equity_fundamentals_quarterly,sec:0001130464,capex_12m_usd,2020-12-31T00:00:00Z,767404000.0,c2020,"Bright Horizon Energy Corp, filed 2023-02-14"
+equity_fundamentals_quarterly,sec:0000755001,capex_12m_usd,2020-12-31T00:00:00Z,122600000.0,c2020,"UNITIL CORP, filed 2023-02-14"
+equity_fundamentals_quarterly,sec:0000072741,capex_12m_usd,2020-12-31T00:00:00Z,2942996000.0,c2020,"EVERSOURCE ENERGY, filed 2023-02-15"
+equity_fundamentals_quarterly,sec:0001466593,capex_12m_usd,2020-12-31T00:00:00Z,371553000.0,c2020,"Otter Tail Corp, filed 2023-02-15"
+equity_fundamentals_quarterly,sec:0000092122,capex_12m_usd,2020-12-31T00:00:00Z,7522000000.0,c2020,"SOUTHERN CO, filed 2023-02-16"
+equity_fundamentals_quarterly,sec:0001057877,capex_12m_usd,2020-12-31T00:00:00Z,310938000.0,c2020,"IDACORP INC, filed 2023-02-16"
+equity_fundamentals_quarterly,sec:0000784977,capex_12m_usd,2020-12-31T00:00:00Z,784000000.0,c2020,"PORTLAND GENERAL ELECTRIC CO /OR/, filed 2023-02-16"
+equity_fundamentals_quarterly,sec:0001868275,capex_12m_usd,2020-12-31T00:00:00Z,1747000000.0,c2020,"Constellation Energy Corp, filed 2023-02-16"
+equity_fundamentals_quarterly,sec:0001130310,capex_12m_usd,2020-12-31T00:00:00Z,2596000000.0,c2020,"CENTERPOINT ENERGY INC, filed 2023-02-17"
+equity_fundamentals_quarterly,sec:0000922224,capex_12m_usd,2020-12-31T00:00:00Z,2270000000.0,c2020,"PPL Corp, filed 2023-02-17"
+equity_fundamentals_quarterly,sec:0000788784,capex_12m_usd,2020-12-31T00:00:00Z,2923000000.0,c2020,"PUBLIC SERVICE ENTERPRISE GROUP INC, filed 2023-02-22"
+equity_fundamentals_quarterly,sec:0001111711,capex_12m_usd,2020-12-31T00:00:00Z,1758100000.0,c2020,"NISOURCE INC., filed 2023-02-22"
+equity_fundamentals_quarterly,sec:0000104918,capex_12m_usd,2020-12-31T00:00:00Z,404306000.0,c2020,"AVISTA CORP, filed 2023-02-22"
+equity_fundamentals_quarterly,sec:0001002910,capex_12m_usd,2020-12-31T00:00:00Z,3233000000.0,c2020,"AMEREN CORP, filed 2023-02-22"
+equity_fundamentals_quarterly,sec:0001603145,capex_12m_usd,2020-12-31T00:00:00Z,334000000.0,c2020,"XPLR Infrastructure, LP, filed 2023-02-23"
+equity_fundamentals_quarterly,sec:0001567683,capex_12m_usd,2020-12-31T00:00:00Z,124000000.0,c2020,"Clearway Energy, Inc., filed 2023-02-23"
+equity_fundamentals_quarterly,sec:0001021635,capex_12m_usd,2020-12-31T00:00:00Z,650500000.0,c2020,"OGE ENERGY CORP., filed 2023-02-23"
+equity_fundamentals_quarterly,sec:0000072903,capex_12m_usd,2020-12-31T00:00:00Z,5369000000.0,c2020,"XCEL ENERGY INC, filed 2023-02-23"
+equity_fundamentals_quarterly,sec:0001004980,capex_12m_usd,2020-12-31T00:00:00Z,7690000000.0,c2020,"PG&E Corp, filed 2023-02-23"
+equity_fundamentals_quarterly,sec:0000827052,capex_12m_usd,2020-12-31T00:00:00Z,5484000000.0,c2020,"EDISON INTERNATIONAL, filed 2023-02-23"
+equity_fundamentals_quarterly,sec:0001013871,capex_12m_usd,2020-12-31T00:00:00Z,230000000.0,c2020,"NRG ENERGY, INC., filed 2023-02-23"
+equity_fundamentals_quarterly,sec:0001296445,capex_12m_usd,2020-12-31T00:00:00Z,320738000.0,c2020,"ORMAT TECHNOLOGIES, INC., filed 2023-02-24"
+equity_fundamentals_quarterly,sec:0001711269,capex_12m_usd,2020-12-31T00:00:00Z,1560300000.0,c2020,"Evergy, Inc., filed 2023-02-24"
+equity_fundamentals_quarterly,sec:0000065984,capex_12m_usd,2020-12-31T00:00:00Z,247121000.0,c2020,"ENTERGY CORP /DE/, filed 2023-02-24"
+equity_fundamentals_quarterly,sec:0001326160,capex_12m_usd,2020-12-31T00:00:00Z,9907000000.0,c2020,"Duke Energy CORP, filed 2023-02-27"
+equity_fundamentals_quarterly,sec:0000354707,capex_12m_usd,2020-12-31T00:00:00Z,383895000.0,c2020,"HAWAIIAN ELECTRIC INDUSTRIES INC, filed 2023-02-27"
+equity_fundamentals_quarterly,sec:0000764622,capex_12m_usd,2020-12-31T00:00:00Z,1326584000.0,c2020,"PINNACLE WEST CAPITAL CORP, filed 2023-02-27"
+equity_fundamentals_quarterly,sec:0001108426,capex_12m_usd,2020-12-31T00:00:00Z,679028000.0,c2020,"TXNM ENERGY INC, filed 2023-02-28"
+equity_fundamentals_quarterly,sec:0001692819,capex_12m_usd,2020-12-31T00:00:00Z,1259000000.0,c2020,"Vistra Corp., filed 2023-03-01"
+equity_fundamentals_quarterly,sec:0000755001,capex_12m_usd,2025-12-31T00:00:00Z,185100000.0,c2025,"UNITIL CORP, filed 2026-02-09"
+equity_fundamentals_quarterly,sec:0001130464,capex_12m_usd,2025-12-31T00:00:00Z,819800000.0,c2025,"Bright Horizon Energy Corp, filed 2026-02-11"
+equity_fundamentals_quarterly,sec:0001111711,capex_12m_usd,2025-12-31T00:00:00Z,2782300000.0,c2025,"NISOURCE INC., filed 2026-02-11"
+equity_fundamentals_quarterly,sec:0001004980,capex_12m_usd,2025-12-31T00:00:00Z,11787000000.0,c2025,"PG&E Corp, filed 2026-02-12"
+equity_fundamentals_quarterly,sec:0001109357,capex_12m_usd,2025-12-31T00:00:00Z,8529000000.0,c2025,"EXELON CORP, filed 2026-02-12"
+equity_fundamentals_quarterly,sec:0000004904,capex_12m_usd,2025-12-31T00:00:00Z,3453000000.0,c2025,"AMERICAN ELECTRIC POWER CO INC, filed 2026-02-12"
+equity_fundamentals_quarterly,sec:0001603145,capex_12m_usd,2025-12-31T00:00:00Z,958000000.0,c2025,"XPLR Infrastructure, LP, filed 2026-02-17"
+equity_fundamentals_quarterly,sec:0000784977,capex_12m_usd,2025-12-31T00:00:00Z,1189000000.0,c2025,"PORTLAND GENERAL ELECTRIC CO /OR/, filed 2026-02-17"
+equity_fundamentals_quarterly,sec:0000072741,capex_12m_usd,2025-12-31T00:00:00Z,4158669000.0,c2025,"EVERSOURCE ENERGY, filed 2026-02-17"
+equity_fundamentals_quarterly,sec:0001031296,capex_12m_usd,2025-12-31T00:00:00Z,4705000000.0,c2025,"FIRSTENERGY CORP, filed 2026-02-18"
+equity_fundamentals_quarterly,sec:0000827052,capex_12m_usd,2025-12-31T00:00:00Z,6515000000.0,c2025,"EDISON INTERNATIONAL, filed 2026-02-18"
+equity_fundamentals_quarterly,sec:0001021635,capex_12m_usd,2025-12-31T00:00:00Z,1054400000.0,c2025,"OGE ENERGY CORP., filed 2026-02-18"
+equity_fundamentals_quarterly,sec:0001002910,capex_12m_usd,2025-12-31T00:00:00Z,4128000000.0,c2025,"AMEREN CORP, filed 2026-02-18"
+equity_fundamentals_quarterly,sec:0001057877,capex_12m_usd,2025-12-31T00:00:00Z,1179327000.0,c2025,"IDACORP INC, filed 2026-02-19"
+equity_fundamentals_quarterly,sec:0000065984,capex_12m_usd,2025-12-31T00:00:00Z,7684922000.0,c2025,"ENTERGY CORP /DE/, filed 2026-02-19"
+equity_fundamentals_quarterly,sec:0000092122,capex_12m_usd,2025-12-31T00:00:00Z,12737000000.0,c2025,"SOUTHERN CO, filed 2026-02-19"
+equity_fundamentals_quarterly,sec:0001711269,capex_12m_usd,2025-12-31T00:00:00Z,2796900000.0,c2025,"Evergy, Inc., filed 2026-02-19"
+equity_fundamentals_quarterly,sec:0001130310,capex_12m_usd,2025-12-31T00:00:00Z,4870000000.0,c2025,"CENTERPOINT ENERGY INC, filed 2026-02-19"
+equity_fundamentals_quarterly,sec:0000922224,capex_12m_usd,2025-12-31T00:00:00Z,4030000000.0,c2025,"PPL Corp, filed 2026-02-20"
+equity_fundamentals_quarterly,sec:0001466593,capex_12m_usd,2025-12-31T00:00:00Z,288068000.0,c2025,"Otter Tail Corp, filed 2026-02-23"
+equity_fundamentals_quarterly,sec:0001868275,capex_12m_usd,2025-12-31T00:00:00Z,2949000000.0,c2025,"Constellation Energy Corp, filed 2026-02-24"
+equity_fundamentals_quarterly,sec:0001567683,capex_12m_usd,2025-12-31T00:00:00Z,319000000.0,c2025,"Clearway Energy, Inc., filed 2026-02-24"
+equity_fundamentals_quarterly,sec:0001013871,capex_12m_usd,2025-12-31T00:00:00Z,1147000000.0,c2025,"NRG ENERGY, INC., filed 2026-02-24"
+equity_fundamentals_quarterly,sec:0000104918,capex_12m_usd,2025-12-31T00:00:00Z,570000000.0,c2025,"AVISTA CORP, filed 2026-02-25"
+equity_fundamentals_quarterly,sec:0000764622,capex_12m_usd,2025-12-31T00:00:00Z,2624618000.0,c2025,"PINNACLE WEST CAPITAL CORP, filed 2026-02-25"
+equity_fundamentals_quarterly,sec:0000072903,capex_12m_usd,2025-12-31T00:00:00Z,10908000000.0,c2025,"XCEL ENERGY INC, filed 2026-02-25"
+equity_fundamentals_quarterly,sec:0001296445,capex_12m_usd,2025-12-31T00:00:00Z,619776000.0,c2025,"ORMAT TECHNOLOGIES, INC., filed 2026-02-26"
+equity_fundamentals_quarterly,sec:0001326160,capex_12m_usd,2025-12-31T00:00:00Z,14024000000.0,c2025,"Duke Energy CORP, filed 2026-02-26"
+equity_fundamentals_quarterly,sec:0000788784,capex_12m_usd,2025-12-31T00:00:00Z,3272000000.0,c2025,"PUBLIC SERVICE ENTERPRISE GROUP INC, filed 2026-02-26"
+equity_fundamentals_quarterly,sec:0001108426,capex_12m_usd,2025-12-31T00:00:00Z,1195922000.0,c2025,"TXNM ENERGY INC, filed 2026-02-27"
+equity_fundamentals_quarterly,sec:0000354707,capex_12m_usd,2025-12-31T00:00:00Z,341202000.0,c2025,"HAWAIIAN ELECTRIC INDUSTRIES INC, filed 2026-02-27"
+equity_fundamentals_quarterly,sec:0001692819,capex_12m_usd,2025-12-31T00:00:00Z,2752000000.0,c2025,"Vistra Corp., filed 2026-02-27"
+equity_fundamentals_quarterly,sec:0000788965,capex_12m_usd,2025-12-31T00:00:00Z,69215000.0,c2025,"HALLADOR ENERGY CO, filed 2026-03-12"
+equity_fundamentals_quarterly,sec:0001772720,capex_12m_usd,2025-12-31T00:00:00Z,221000.0,c2025,"SPRUCE POWER HOLDING CORP, filed 2026-07-24"

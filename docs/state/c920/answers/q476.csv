@@ -1,0 +1,160 @@
+# Chain 920, q476: Which state cut its CO2 from energy the most since 2005, and did any rise?
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:04:06Z
+# Careful: EIA's state energy-related CO2 emissions (tCO2), all sectors and all fuels, the 50 states and DC, 2005 and 2022 (the newest held). Emissions where the fuel is burned: a state that imports its power has its power plants' CO2 counted where they stand.
+# eia_co2_state_annual: Retrieved: 20261021T214754Z (UTC) by warehouse/connectors/eia_co2_state.py; 0 requests of 17
+# eia_co2_state_annual: Source: eia:co2-emissions/co2-emissions-aggregates U.S. Energy Information Administration, State Energy-Related Carbon Dioxide Emissions (API v2, route co2-emissions/co2-emissions-aggregates), https://www.eia.gov/environment/emissions/state/
+# eia_co2_state_annual: File holds 66144 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_co2_state_annual,eia_co2:AK:TT:TO,co2 change 2005 to 2022 (pct),,-13.025693385075577,ch,AK
+eia_co2_state_annual,eia_co2:AL:TT:TO,co2 change 2005 to 2022 (pct),,-23.85575355418551,ch,AL
+eia_co2_state_annual,eia_co2:AR:TT:TO,co2 change 2005 to 2022 (pct),,4.914794697330094,ch,AR
+eia_co2_state_annual,eia_co2:AZ:TT:TO,co2 change 2005 to 2022 (pct),,-16.299131491812503,ch,AZ
+eia_co2_state_annual,eia_co2:CA:TT:TO,co2 change 2005 to 2022 (pct),,-16.10933931506947,ch,CA
+eia_co2_state_annual,eia_co2:CO:TT:TO,co2 change 2005 to 2022 (pct),,-7.076985579730033,ch,CO
+eia_co2_state_annual,eia_co2:CT:TT:TO,co2 change 2005 to 2022 (pct),,-15.588761859133704,ch,CT
+eia_co2_state_annual,eia_co2:DC:TT:TO,co2 change 2005 to 2022 (pct),,-32.70083267369244,ch,DC
+eia_co2_state_annual,eia_co2:DE:TT:TO,co2 change 2005 to 2022 (pct),,-26.931550288391314,ch,DE
+eia_co2_state_annual,eia_co2:FL:TT:TO,co2 change 2005 to 2022 (pct),,-11.163301939229985,ch,FL
+eia_co2_state_annual,eia_co2:GA:TT:TO,co2 change 2005 to 2022 (pct),,-32.76377338229571,ch,GA
+eia_co2_state_annual,eia_co2:HI:TT:TO,co2 change 2005 to 2022 (pct),,-20.923590279092107,ch,HI
+eia_co2_state_annual,eia_co2:IA:TT:TO,co2 change 2005 to 2022 (pct),,-8.81500994495299,ch,IA
+eia_co2_state_annual,eia_co2:ID:TT:TO,co2 change 2005 to 2022 (pct),,31.233789612126284,ch,ID
+eia_co2_state_annual,eia_co2:IL:TT:TO,co2 change 2005 to 2022 (pct),,-24.591286780954835,ch,IL
+eia_co2_state_annual,eia_co2:IN:TT:TO,co2 change 2005 to 2022 (pct),,-31.426493065085705,ch,IN
+eia_co2_state_annual,eia_co2:KS:TT:TO,co2 change 2005 to 2022 (pct),,-14.893948046292449,ch,KS
+eia_co2_state_annual,eia_co2:KY:TT:TO,co2 change 2005 to 2022 (pct),,-29.672591352956356,ch,KY
+eia_co2_state_annual,eia_co2:LA:TT:TO,co2 change 2005 to 2022 (pct),,-4.70605437462056,ch,LA
+eia_co2_state_annual,eia_co2:MA:TT:TO,co2 change 2005 to 2022 (pct),,-29.820823200810274,ch,MA
+eia_co2_state_annual,eia_co2:MD:TT:TO,co2 change 2005 to 2022 (pct),,-40.38795331060151,ch,MD
+eia_co2_state_annual,eia_co2:ME:TT:TO,co2 change 2005 to 2022 (pct),,-35.25214567164593,ch,ME
+eia_co2_state_annual,eia_co2:MI:TT:TO,co2 change 2005 to 2022 (pct),,-18.908470994778128,ch,MI
+eia_co2_state_annual,eia_co2:MN:TT:TO,co2 change 2005 to 2022 (pct),,-17.005715307331958,ch,MN
+eia_co2_state_annual,eia_co2:MO:TT:TO,co2 change 2005 to 2022 (pct),,-21.750207856163307,ch,MO
+eia_co2_state_annual,eia_co2:MS:TT:TO,co2 change 2005 to 2022 (pct),,1.7263254956777496,ch,MS
+eia_co2_state_annual,eia_co2:MT:TT:TO,co2 change 2005 to 2022 (pct),,-17.610239324966294,ch,MT
+eia_co2_state_annual,eia_co2:NC:TT:TO,co2 change 2005 to 2022 (pct),,-24.363213186477918,ch,NC
+eia_co2_state_annual,eia_co2:ND:TT:TO,co2 change 2005 to 2022 (pct),,8.12852822940946,ch,ND
+eia_co2_state_annual,eia_co2:NE:TT:TO,co2 change 2005 to 2022 (pct),,9.792216069850701,ch,NE
+eia_co2_state_annual,eia_co2:NH:TT:TO,co2 change 2005 to 2022 (pct),,-35.0623900360382,ch,NH
+eia_co2_state_annual,eia_co2:NJ:TT:TO,co2 change 2005 to 2022 (pct),,-29.004295083565125,ch,NJ
+eia_co2_state_annual,eia_co2:NM:TT:TO,co2 change 2005 to 2022 (pct),,-21.886456743294037,ch,NM
+eia_co2_state_annual,eia_co2:NV:TT:TO,co2 change 2005 to 2022 (pct),,-19.516619365400256,ch,NV
+eia_co2_state_annual,eia_co2:NY:TT:TO,co2 change 2005 to 2022 (pct),,-21.396903109141242,ch,NY
+eia_co2_state_annual,eia_co2:OH:TT:TO,co2 change 2005 to 2022 (pct),,-27.805364759048224,ch,OH
+eia_co2_state_annual,eia_co2:OK:TT:TO,co2 change 2005 to 2022 (pct),,-18.090549707111926,ch,OK
+eia_co2_state_annual,eia_co2:OR:TT:TO,co2 change 2005 to 2022 (pct),,-8.404084661608524,ch,OR
+eia_co2_state_annual,eia_co2:PA:TT:TO,co2 change 2005 to 2022 (pct),,-24.10036396124727,ch,PA
+eia_co2_state_annual,eia_co2:RI:TT:TO,co2 change 2005 to 2022 (pct),,-9.204871194446284,ch,RI
+eia_co2_state_annual,eia_co2:SC:TT:TO,co2 change 2005 to 2022 (pct),,-23.885490982957215,ch,SC
+eia_co2_state_annual,eia_co2:SD:TT:TO,co2 change 2005 to 2022 (pct),,17.72590703408783,ch,SD
+eia_co2_state_annual,eia_co2:TN:TT:TO,co2 change 2005 to 2022 (pct),,-28.849962973263786,ch,TN
+eia_co2_state_annual,eia_co2:TX:TT:TO,co2 change 2005 to 2022 (pct),,3.008492502586879,ch,TX
+eia_co2_state_annual,eia_co2:UT:TT:TO,co2 change 2005 to 2022 (pct),,-11.01925591975499,ch,UT
+eia_co2_state_annual,eia_co2:VA:TT:TO,co2 change 2005 to 2022 (pct),,-25.60996729021121,ch,VA
+eia_co2_state_annual,eia_co2:VT:TT:TO,co2 change 2005 to 2022 (pct),,-19.219722787141148,ch,VT
+eia_co2_state_annual,eia_co2:WA:TT:TO,co2 change 2005 to 2022 (pct),,-5.252599231337774,ch,WA
+eia_co2_state_annual,eia_co2:WI:TT:TO,co2 change 2005 to 2022 (pct),,-18.30663592242456,ch,WI
+eia_co2_state_annual,eia_co2:WV:TT:TO,co2 change 2005 to 2022 (pct),,-30.871942825161682,ch,WV
+eia_co2_state_annual,eia_co2:WY:TT:TO,co2 change 2005 to 2022 (pct),,-11.78008535558691,ch,WY
+eia_co2_state_annual,eia_co2:AK:TT:TO,co2,2005-01-01T00:00:00Z,47490278.0,y2005,AK
+eia_co2_state_annual,eia_co2:AL:TT:TO,co2,2005-01-01T00:00:00Z,143531689.0,y2005,AL
+eia_co2_state_annual,eia_co2:AR:TT:TO,co2,2005-01-01T00:00:00Z,60222719.0,y2005,AR
+eia_co2_state_annual,eia_co2:AZ:TT:TO,co2,2005-01-01T00:00:00Z,97283251.0,y2005,AZ
+eia_co2_state_annual,eia_co2:CA:TT:TO,co2,2005-01-01T00:00:00Z,388845860.0,y2005,CA
+eia_co2_state_annual,eia_co2:CO:TT:TO,co2,2005-01-01T00:00:00Z,95439406.0,y2005,CO
+eia_co2_state_annual,eia_co2:CT:TT:TO,co2,2005-01-01T00:00:00Z,43882632.0,y2005,CT
+eia_co2_state_annual,eia_co2:DC:TT:TO,co2,2005-01-01T00:00:00Z,3931432.0,y2005,DC
+eia_co2_state_annual,eia_co2:DE:TT:TO,co2,2005-01-01T00:00:00Z,17333046.0,y2005,DE
+eia_co2_state_annual,eia_co2:FL:TT:TO,co2,2005-01-01T00:00:00Z,260029086.0,y2005,FL
+eia_co2_state_annual,eia_co2:GA:TT:TO,co2,2005-01-01T00:00:00Z,185548451.0,y2005,GA
+eia_co2_state_annual,eia_co2:HI:TT:TO,co2,2005-01-01T00:00:00Z,22878110.0,y2005,HI
+eia_co2_state_annual,eia_co2:IA:TT:TO,co2,2005-01-01T00:00:00Z,78395544.0,y2005,IA
+eia_co2_state_annual,eia_co2:ID:TT:TO,co2,2005-01-01T00:00:00Z,15787716.0,y2005,ID
+eia_co2_state_annual,eia_co2:IL:TT:TO,co2,2005-01-01T00:00:00Z,243594886.0,y2005,IL
+eia_co2_state_annual,eia_co2:IN:TT:TO,co2,2005-01-01T00:00:00Z,237972948.0,y2005,IN
+eia_co2_state_annual,eia_co2:KS:TT:TO,co2,2005-01-01T00:00:00Z,73022700.0,y2005,KS
+eia_co2_state_annual,eia_co2:KY:TT:TO,co2,2005-01-01T00:00:00Z,155843807.0,y2005,KY
+eia_co2_state_annual,eia_co2:LA:TT:TO,co2,2005-01-01T00:00:00Z,201240025.0,y2005,LA
+eia_co2_state_annual,eia_co2:MA:TT:TO,co2,2005-01-01T00:00:00Z,84360364.0,y2005,MA
+eia_co2_state_annual,eia_co2:MD:TT:TO,co2,2005-01-01T00:00:00Z,84822939.0,y2005,MD
+eia_co2_state_annual,eia_co2:ME:TT:TO,co2,2005-01-01T00:00:00Z,23074360.0,y2005,ME
+eia_co2_state_annual,eia_co2:MI:TT:TO,co2,2005-01-01T00:00:00Z,189864950.0,y2005,MI
+eia_co2_state_annual,eia_co2:MN:TT:TO,co2,2005-01-01T00:00:00Z,101709841.0,y2005,MN
+eia_co2_state_annual,eia_co2:MO:TT:TO,co2,2005-01-01T00:00:00Z,144247587.0,y2005,MO
+eia_co2_state_annual,eia_co2:MS:TT:TO,co2,2005-01-01T00:00:00Z,63963430.0,y2005,MS
+eia_co2_state_annual,eia_co2:MT:TT:TO,co2,2005-01-01T00:00:00Z,35804079.0,y2005,MT
+eia_co2_state_annual,eia_co2:NC:TT:TO,co2,2005-01-01T00:00:00Z,154169689.0,y2005,NC
+eia_co2_state_annual,eia_co2:ND:TT:TO,co2,2005-01-01T00:00:00Z,52739449.0,y2005,ND
+eia_co2_state_annual,eia_co2:NE:TT:TO,co2,2005-01-01T00:00:00Z,43779324.0,y2005,NE
+eia_co2_state_annual,eia_co2:NH:TT:TO,co2,2005-01-01T00:00:00Z,21253554.0,y2005,NH
+eia_co2_state_annual,eia_co2:NJ:TT:TO,co2,2005-01-01T00:00:00Z,130313879.0,y2005,NJ
+eia_co2_state_annual,eia_co2:NM:TT:TO,co2,2005-01-01T00:00:00Z,59468525.0,y2005,NM
+eia_co2_state_annual,eia_co2:NV:TT:TO,co2,2005-01-01T00:00:00Z,50180827.0,y2005,NV
+eia_co2_state_annual,eia_co2:NY:TT:TO,co2,2005-01-01T00:00:00Z,211266793.0,y2005,NY
+eia_co2_state_annual,eia_co2:OH:TT:TO,co2,2005-01-01T00:00:00Z,271756809.0,y2005,OH
+eia_co2_state_annual,eia_co2:OK:TT:TO,co2,2005-01-01T00:00:00Z,106318599.0,y2005,OK
+eia_co2_state_annual,eia_co2:OR:TT:TO,co2,2005-01-01T00:00:00Z,41060831.0,y2005,OR
+eia_co2_state_annual,eia_co2:PA:TT:TO,co2,2005-01-01T00:00:00Z,281306872.0,y2005,PA
+eia_co2_state_annual,eia_co2:RI:TT:TO,co2,2005-01-01T00:00:00Z,11203166.0,y2005,RI
+eia_co2_state_annual,eia_co2:SC:TT:TO,co2,2005-01-01T00:00:00Z,88408863.0,y2005,SC
+eia_co2_state_annual,eia_co2:SD:TT:TO,co2,2005-01-01T00:00:00Z,13282632.0,y2005,SD
+eia_co2_state_annual,eia_co2:TN:TT:TO,co2,2005-01-01T00:00:00Z,128058816.0,y2005,TN
+eia_co2_state_annual,eia_co2:TX:TT:TO,co2,2005-01-01T00:00:00Z,643637602.0,y2005,TX
+eia_co2_state_annual,eia_co2:UT:TT:TO,co2,2005-01-01T00:00:00Z,67487506.0,y2005,UT
+eia_co2_state_annual,eia_co2:VA:TT:TO,co2,2005-01-01T00:00:00Z,129364027.0,y2005,VA
+eia_co2_state_annual,eia_co2:VT:TT:TO,co2,2005-01-01T00:00:00Z,6815629.0,y2005,VT
+eia_co2_state_annual,eia_co2:WA:TT:TO,co2,2005-01-01T00:00:00Z,78843213.0,y2005,WA
+eia_co2_state_annual,eia_co2:WI:TT:TO,co2,2005-01-01T00:00:00Z,110892526.0,y2005,WI
+eia_co2_state_annual,eia_co2:WV:TT:TO,co2,2005-01-01T00:00:00Z,114540595.0,y2005,WV
+eia_co2_state_annual,eia_co2:WY:TT:TO,co2,2005-01-01T00:00:00Z,63685345.0,y2005,WY
+eia_co2_state_annual,eia_co2:AK:TT:TO,co2,2022-01-01T00:00:00Z,41304340.0,y2022,AK
+eia_co2_state_annual,eia_co2:AL:TT:TO,co2,2022-01-01T00:00:00Z,109291123.0,y2022,AL
+eia_co2_state_annual,eia_co2:AR:TT:TO,co2,2022-01-01T00:00:00Z,63182542.0,y2022,AR
+eia_co2_state_annual,eia_co2:AZ:TT:TO,co2,2022-01-01T00:00:00Z,81426926.0,y2022,AZ
+eia_co2_state_annual,eia_co2:CA:TT:TO,co2,2022-01-01T00:00:00Z,326205361.0,y2022,CA
+eia_co2_state_annual,eia_co2:CO:TT:TO,co2,2022-01-01T00:00:00Z,88685173.0,y2022,CO
+eia_co2_state_annual,eia_co2:CT:TT:TO,co2,2022-01-01T00:00:00Z,37041873.0,y2022,CT
+eia_co2_state_annual,eia_co2:DC:TT:TO,co2,2022-01-01T00:00:00Z,2645821.0,y2022,DC
+eia_co2_state_annual,eia_co2:DE:TT:TO,co2,2022-01-01T00:00:00Z,12664988.0,y2022,DE
+eia_co2_state_annual,eia_co2:FL:TT:TO,co2,2022-01-01T00:00:00Z,231001254.0,y2022,FL
+eia_co2_state_annual,eia_co2:GA:TT:TO,co2,2022-01-01T00:00:00Z,124755777.0,y2022,GA
+eia_co2_state_annual,eia_co2:HI:TT:TO,co2,2022-01-01T00:00:00Z,18091188.0,y2022,HI
+eia_co2_state_annual,eia_co2:IA:TT:TO,co2,2022-01-01T00:00:00Z,71484969.0,y2022,IA
+eia_co2_state_annual,eia_co2:ID:TT:TO,co2,2022-01-01T00:00:00Z,20718818.0,y2022,ID
+eia_co2_state_annual,eia_co2:IL:TT:TO,co2,2022-01-01T00:00:00Z,183691769.0,y2022,IL
+eia_co2_state_annual,eia_co2:IN:TT:TO,co2,2022-01-01T00:00:00Z,163186396.0,y2022,IN
+eia_co2_state_annual,eia_co2:KS:TT:TO,co2,2022-01-01T00:00:00Z,62146737.0,y2022,KS
+eia_co2_state_annual,eia_co2:KY:TT:TO,co2,2022-01-01T00:00:00Z,109600911.0,y2022,KY
+eia_co2_state_annual,eia_co2:LA:TT:TO,co2,2022-01-01T00:00:00Z,191769560.0,y2022,LA
+eia_co2_state_annual,eia_co2:MA:TT:TO,co2,2022-01-01T00:00:00Z,59203409.0,y2022,MA
+eia_co2_state_annual,eia_co2:MD:TT:TO,co2,2022-01-01T00:00:00Z,50564690.0,y2022,MD
+eia_co2_state_annual,eia_co2:ME:TT:TO,co2,2022-01-01T00:00:00Z,14940153.0,y2022,ME
+eia_co2_state_annual,eia_co2:MI:TT:TO,co2,2022-01-01T00:00:00Z,153964391.0,y2022,MI
+eia_co2_state_annual,eia_co2:MN:TT:TO,co2,2022-01-01T00:00:00Z,84413355.0,y2022,MN
+eia_co2_state_annual,eia_co2:MO:TT:TO,co2,2022-01-01T00:00:00Z,112873437.0,y2022,MO
+eia_co2_state_annual,eia_co2:MS:TT:TO,co2,2022-01-01T00:00:00Z,65067646.99999999,y2022,MS
+eia_co2_state_annual,eia_co2:MT:TT:TO,co2,2022-01-01T00:00:00Z,29498895.0,y2022,MT
+eia_co2_state_annual,eia_co2:NC:TT:TO,co2,2022-01-01T00:00:00Z,116608999.0,y2022,NC
+eia_co2_state_annual,eia_co2:ND:TT:TO,co2,2022-01-01T00:00:00Z,57026390.0,y2022,ND
+eia_co2_state_annual,eia_co2:NE:TT:TO,co2,2022-01-01T00:00:00Z,48066290.0,y2022,NE
+eia_co2_state_annual,eia_co2:NH:TT:TO,co2,2022-01-01T00:00:00Z,13801550.0,y2022,NH
+eia_co2_state_annual,eia_co2:NJ:TT:TO,co2,2022-01-01T00:00:00Z,92517257.0,y2022,NJ
+eia_co2_state_annual,eia_co2:NM:TT:TO,co2,2022-01-01T00:00:00Z,46452972.0,y2022,NM
+eia_co2_state_annual,eia_co2:NV:TT:TO,co2,2022-01-01T00:00:00Z,40387226.0,y2022,NV
+eia_co2_state_annual,eia_co2:NY:TT:TO,co2,2022-01-01T00:00:00Z,166062242.0,y2022,NY
+eia_co2_state_annual,eia_co2:OH:TT:TO,co2,2022-01-01T00:00:00Z,196193837.0,y2022,OH
+eia_co2_state_annual,eia_co2:OK:TT:TO,co2,2022-01-01T00:00:00Z,87084980.0,y2022,OK
+eia_co2_state_annual,eia_co2:OR:TT:TO,co2,2022-01-01T00:00:00Z,37610044.0,y2022,OR
+eia_co2_state_annual,eia_co2:PA:TT:TO,co2,2022-01-01T00:00:00Z,213510892.0,y2022,PA
+eia_co2_state_annual,eia_co2:RI:TT:TO,co2,2022-01-01T00:00:00Z,10171929.0,y2022,RI
+eia_co2_state_annual,eia_co2:SC:TT:TO,co2,2022-01-01T00:00:00Z,67291972.0,y2022,SC
+eia_co2_state_annual,eia_co2:SD:TT:TO,co2,2022-01-01T00:00:00Z,15637099.0,y2022,SD
+eia_co2_state_annual,eia_co2:TN:TT:TO,co2,2022-01-01T00:00:00Z,91113895.0,y2022,TN
+eia_co2_state_annual,eia_co2:TX:TT:TO,co2,2022-01-01T00:00:00Z,663001391.0,y2022,TX
+eia_co2_state_annual,eia_co2:UT:TT:TO,co2,2022-01-01T00:00:00Z,60050885.0,y2022,UT
+eia_co2_state_annual,eia_co2:VA:TT:TO,co2,2022-01-01T00:00:00Z,96233942.0,y2022,VA
+eia_co2_state_annual,eia_co2:VT:TT:TO,co2,2022-01-01T00:00:00Z,5505684.0,y2022,VT
+eia_co2_state_annual,eia_co2:WA:TT:TO,co2,2022-01-01T00:00:00Z,74701895.0,y2022,WA
+eia_co2_state_annual,eia_co2:WI:TT:TO,co2,2022-01-01T00:00:00Z,90591835.0,y2022,WI
+eia_co2_state_annual,eia_co2:WV:TT:TO,co2,2022-01-01T00:00:00Z,79179688.0,y2022,WV
+eia_co2_state_annual,eia_co2:WY:TT:TO,co2,2022-01-01T00:00:00Z,56183157.0,y2022,WY
