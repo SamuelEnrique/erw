@@ -1,0 +1,5645 @@
+{
+ "built": "2026-12-16T04:29:50Z",
+ "tables": {
+  "noaa_uscrn_solar_monthly": [
+   "# Retrieved: 20261023T225951Z (UTC) by warehouse/connectors/noaa_uscrn.py; the latest file retrieved 2026-10-23T21:31:03Z",
+   "# Source: noaa:uscrn_monthly01 National Oceanic and Atmospheric Administration, National Centers for Environmental Information, U.S. Climate Reference Network, monthly01 product, https://www.ncei.noaa.gov/pub/data/uscrn/products/monthly01/",
+   "# File holds 2025 rows, one snapshot; the previous file held 2025 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_ncei_billion_disasters": [
+   "# Retrieved: 20261023T203619Z (UTC) by warehouse/connectors/noaa_billion_disasters.py; the file retrieved 2026-10-23T20:19:06Z (NCEI gave no last-modified time)",
+   "# Source: noaa:billion_dollar_disasters NOAA National Centers for Environmental Information (NCEI) U.S. Billion-Dollar Weather and Climate Disasters (2025), https://www.ncei.noaa.gov/access/billions/, DOI: 10.25921/stkw-7w73",
+   "# File holds 403 rows, one snapshot; the previous file held 403 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "fema_disaster_declarations": [
+   "# Retrieved: 20261023T205346Z (UTC) by warehouse/connectors/fema_disasters.py; the file retrieved 2026-10-23T19:55:36Z",
+   "# Source: fema:openfema_disaster_declarations_v2 Federal Emergency Management Agency (FEMA), OpenFEMA Dataset: Disaster Declarations Summaries - v2, https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2",
+   "# File holds 26199 rows, one snapshot; the previous file held 26199 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "wfigs_wildfires": [
+   "# Retrieved: 20261023T231301Z (UTC) by warehouse/connectors/wfigs_wildfires.py; the latest page retrieved 2026-10-23T23:10:08Z",
+   "# Source: nifc:wfigs_incident_locations NIFC, WFIGS Incident Locations, https://data-nifc.opendata.arcgis.com/",
+   "# File holds 6222 rows, one snapshot; the previous file held 6222 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_cpc_oni_monthly": [
+   "# Retrieved: 20261023T213208Z (UTC) by warehouse/connectors/noaa_cpc_oni.py",
+   "# Source: noaa:cpc_oni NOAA Climate Prediction Center, Cold and Warm Episodes by Season (ONI), https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php",
+   "# File holds 1840 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nhc_hurdat2_track_points": [
+   "# Retrieved: 20261023T205529Z (UTC) by warehouse/connectors/nhc_hurdat2.py; the latest file retrieved 2026-10-23T20:09:46Z",
+   "# Source: nhc:hurdat2 NOAA National Hurricane Center, HURDAT2 (the best track data), https://www.nhc.noaa.gov/data/#hurdat",
+   "# File holds 27812 rows, one snapshot; the previous file held 27812 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nrc_rop_findings": [
+   "# Retrieved: 20261024T023813Z (UTC) by warehouse/connectors/nrc_rop_findings.py; the workbook retrieved 2026-10-24T01:29:36Z",
+   "# Source: nrc:rop_findings_violations U.S. Nuclear Regulatory Commission, NRC Data, Reactor Oversight Process: Findings and Violations, https://www.nrc.gov/documents-reports/nrc-data",
+   "# File holds 18240 rows, one snapshot; the previous file held 18240 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nrc_advanced_reactor_preapplicants": [
+   "# Retrieved: 20261023T162442Z (UTC) by warehouse/connectors/nrc_new_reactors.py",
+   "# Source: nrc:new_reactors U.S. Nuclear Regulatory Commission, Advanced Reactors: Who We're Working With, https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with",
+   "# File holds 43 rows, one snapshot; the previous file held 43 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_wells_annual": [
+   "# Retrieved: 20261022T003707Z (UTC) by warehouse/connectors/eia_gas_wells.py; 0 requests of 9",
+   "# Source: eia:natural-gas/prod/wells U.S. Energy Information Administration, Natural Gas Annual, number of producing gas wells (API v2, route natural-gas/prod/wells), https://www.eia.gov/naturalgas/annual/",
+   "# File holds 1062 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_balance_annual": [
+   "# Retrieved: 20261021T232138Z (UTC) by warehouse/connectors/eia_gas_balance.py; 0 requests of 16",
+   "# Source: eia:natural-gas/sum/snd U.S. Energy Information Administration, Natural Gas Annual, supply and disposition (API v2, route natural-gas/sum/snd), https://www.eia.gov/naturalgas/annual/",
+   "# File holds 11274 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "onrr_revenue_monthly": [
+   "# Retrieved: 20261023T121618Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:31Z, last modified 2026-10-21T17:11:24Z",
+   "# Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/",
+   "# File holds 413554 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "bsee_offshore_incidents": [
+   "# Retrieved: 20261024T023320Z (UTC) by warehouse/connectors/bsee_incidents.py",
+   "# Source: bsee:offshore_incidents Bureau of Safety and Environmental Enforcement, Offshore Incident Statistics, https://www.bsee.gov/stats-facts/offshore-incident-statistics",
+   "# File holds 4818 rows, one snapshot; the previous file held 4818 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "uswtdb_wind_turbines": [
+   "# Retrieved: 20261021T183312Z (UTC) by warehouse/connectors/uswtdb.py; 8 requests of 30",
+   "# Source: usgs:uswtdb U.S. Geological Survey, Lawrence Berkeley National Laboratory and American Clean Power Association, U.S. Wind Turbine Database (API v1), https://energywind.usgs.gov/uswtdb/",
+   "# File holds 77839 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "lbnl_tracking_the_sun": [
+   "# Retrieved: 20261023T185321Z (UTC) by warehouse/connectors/lbnl_tracking_the_sun.py; the latest file retrieved 2026-10-23T18:50:50Z",
+   "# Source: lbnl:tracking_the_sun Lawrence Berkeley National Laboratory, Tracking the Sun, public data file, on the Open Energy Data Initiative, https://data.openei.org/submissions/3",
+   "# File holds 8762 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia861_demand_response": [
+   "# Retrieved: 20261023T031259Z (UTC) by warehouse/connectors/eia861_programs.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:demand_response U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Demand_Response_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 77073 rows, one snapshot; the previous file held 77079 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_retail_sales_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/",
+   "# File holds 229691 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 229691 rows: 229691 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_meters_state_annual": [
+   "# Retrieved: 20261021T234823Z (UTC) by warehouse/connectors/eia_meters.py; 0 requests of 8",
+   "# Source: eia:electricity/state-electricity-profiles/meters U.S. Energy Information Administration, State Electricity Profiles, advanced metering (API v2, route electricity/state-electricity-profiles/meters), https://www.eia.gov/electricity/state/",
+   "# File holds 8578 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "irs_soi_energy_credits_annual": [
+   "# Retrieved: 20261023T211606Z (UTC) by warehouse/connectors/irs_soi_energy.py",
+   "# Source: irs:soi_historic_table_2 Internal Revenue Service, SOI Tax Stats, Historic Table 2, https://www.irs.gov/statistics/soi-tax-stats-historic-table-2",
+   "# File holds 1074 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "wb_commodity_prices_monthly": [
+   "# Retrieved: 20261023T100026Z (UTC) by warehouse/connectors/wb_pink_sheet.py (the workbook retrieved 2026-10-23T09:58:30Z, last modified 2026-10-02T18:57:55Z)",
+   "# Source: worldbank:pink_sheet World Bank, World Bank Commodity Price Data (The Pink Sheet), https://www.worldbank.org/en/research/commodity-markets",
+   "# File holds 11139 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "desnz_uk_fuel_used_generation_annual": [
+   "# Retrieved: 20261025T210701Z (UTC) by warehouse/connectors/desnz_dukes_fuel_used.py; the workbook retrieved 2026-10-25T21:04:25Z; last modified 2026-07-29T17:18:39Z",
+   "# Source: desnz:dukes_5_3_fuel_used Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.3, Fuel used in generation",
+   "# File holds 900 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "smard_germany_monthly": [
+   "# Retrieved: 20261024T024634Z (UTC) by warehouse/connectors/smard_germany.py; the answer retrieved 2026-10-24T02:45:34Z",
+   "# Source: smard:market_data_month Bundesnetzagentur, SMARD market data, https://www.smard.de/en/downloadcenter/download-market-data",
+   "# File holds 1800 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_state_generation_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/electric-power-operational-data Electric Power Operational Data: net generation by state, sector and energy source (Form EIA-923, Electric Power Monthly), https://www.eia.gov/electricity/data/browser/",
+   "# File holds 201776 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 201776 rows: 201776 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q361",
+   "question": "How much less sunlight reaches the ground in December than in June, and where is December darkest?",
+   "status": "answered",
+   "sentence": "About 66% less, at the eight stations held in California and Texas: 8.7 MJ a square meter a day in December against 25.7 in June. December is darkest at CA Redding 12 WNW (5.6, -80% on June) and brightest at TX Monahans 6 ENE (10.8).",
+   "figures": {
+    "dec_03047": 10.782608695652174,
+    "jun_03047": 25.670833333333334,
+    "dec_vs_jun_03047": -57.99665497554744,
+    "dec_03072": 9.61578947368421,
+    "jun_03072": 24.35,
+    "dec_vs_jun_03072": -60.51010483086567,
+    "dec_04222": 5.604347826086957,
+    "jun_04222": 27.40416666666667,
+    "dec_vs_jun_04222": -79.54928571900761,
+    "dec_12987": 9.476190476190476,
+    "jun_12987": 22.686956521739127,
+    "dec_vs_jun_12987": -58.23066673967401,
+    "dec_23907": 9.027777777777779,
+    "jun_23907": 22.889473684210525,
+    "dec_vs_jun_23907": -60.559260110881176,
+    "dec_53139": 9.054545454545455,
+    "jun_53139": 28.317391304347826,
+    "dec_vs_jun_53139": -68.02478958167582,
+    "dec_53151": 9.394444444444444,
+    "jun_53151": 25.210526315789473,
+    "dec_vs_jun_53151": -62.7360241243331,
+    "dec_93243": 7.1380952380952385,
+    "jun_93243": 28.127272727272725,
+    "dec_vs_jun_93243": -74.62215655492966,
+    "dec": 8.723030303030303,
+    "jun": 25.670114942528738,
+    "dec_vs_jun": -66.01873297973239,
+    "stations": {
+     "03047": "TX_Monahans_6_ENE",
+     "03072": "TX_Bronte_11_NNE",
+     "04222": "CA_Redding_12_WNW",
+     "12987": "TX_Edinburg_17_NNE",
+     "23907": "TX_Austin_33_NW",
+     "53139": "CA_Stovepipe_Wells_1_SW",
+     "53151": "CA_Fallbrook_5_NE",
+     "93243": "CA_Merced_23_WSW"
+    },
+    "darkest_december": "CA_Redding_12_WNW",
+    "brightest_december": "TX_Monahans_6_ENE",
+    "dec_vs_jun_by_station": {
+     "03047": -57.99665497554744,
+     "03072": -60.51010483086567,
+     "04222": -79.54928571900761,
+     "12987": -58.23066673967401,
+     "23907": -60.559260110881176,
+     "53139": -68.02478958167582,
+     "53151": -62.7360241243331,
+     "93243": -74.62215655492966
+    }
+   },
+   "spec": [
+    [
+     "mean",
+     "dec_03047",
+     "d_03047"
+    ],
+    [
+     "mean",
+     "jun_03047",
+     "j_03047"
+    ],
+    [
+     "pct",
+     "dec_vs_jun_03047",
+     "dec_03047",
+     "jun_03047"
+    ],
+    [
+     "mean",
+     "dec_03072",
+     "d_03072"
+    ],
+    [
+     "mean",
+     "jun_03072",
+     "j_03072"
+    ],
+    [
+     "pct",
+     "dec_vs_jun_03072",
+     "dec_03072",
+     "jun_03072"
+    ],
+    [
+     "mean",
+     "dec_04222",
+     "d_04222"
+    ],
+    [
+     "mean",
+     "jun_04222",
+     "j_04222"
+    ],
+    [
+     "pct",
+     "dec_vs_jun_04222",
+     "dec_04222",
+     "jun_04222"
+    ],
+    [
+     "mean",
+     "dec_12987",
+     "d_12987"
+    ],
+    [
+     "mean",
+     "jun_12987",
+     "j_12987"
+    ],
+    [
+     "pct",
+     "dec_vs_jun_12987",
+     "dec_12987",
+     "jun_12987"
+    ],
+    [
+     "mean",
+     "dec_23907",
+     "d_23907"
+    ],
+    [
+     "mean",
+     "jun_23907",
+     "j_23907"
+    ],
+    [
+     "pct",
+     "dec_vs_jun_23907",
+     "dec_23907",
+     "jun_23907"
+    ],
+    [
+     "mean",
+     "dec_53139",
+     "d_53139"
+    ],
+    [
+     "mean",
+     "jun_53139",
+     "j_53139"
+    ],
+    [
+     "pct",
+     "dec_vs_jun_53139",
+     "dec_53139",
+     "jun_53139"
+    ],
+    [
+     "mean",
+     "dec_53151",
+     "d_53151"
+    ],
+    [
+     "mean",
+     "jun_53151",
+     "j_53151"
+    ],
+    [
+     "pct",
+     "dec_vs_jun_53151",
+     "dec_53151",
+     "jun_53151"
+    ],
+    [
+     "mean",
+     "dec_93243",
+     "d_93243"
+    ],
+    [
+     "mean",
+     "jun_93243",
+     "j_93243"
+    ],
+    [
+     "pct",
+     "dec_vs_jun_93243",
+     "dec_93243",
+     "jun_93243"
+    ],
+    [
+     "mean",
+     "dec",
+     "d_all"
+    ],
+    [
+     "mean",
+     "jun",
+     "j_all"
+    ],
+    [
+     "pct",
+     "dec_vs_jun",
+     "dec",
+     "jun"
+    ]
+   ],
+   "tables": [
+    "noaa_uscrn_solar_monthly"
+   ],
+   "careful": "NOAA, U.S. Climate Reference Network: the month's average daily total of sunlight on the ground (global solar radiation, MJ a square meter a day) at the 8 stations the table holds, four in California and four in Texas, near the two grids' solar farms, every December and June held (2003-04 to 2026-09). Refused in part: the table holds no other station, so the rest of the country is not answered.",
+   "note": ""
+  },
+  {
+   "id": "q362",
+   "question": "How many billion-dollar weather disasters hit the US in 2025, against the 1980s?",
+   "status": "answered",
+   "sentence": "2025 is not held: NOAA retired the count. In 2024 there were 27, against 3.3 a year in the 1980s; 190 in the ten years 2015 to 2024 ($1,406 billion in 2024 dollars) against 33 in the 1980s ($220 billion).",
+   "figures": {
+    "n_1980": 3,
+    "usd_1980": 45673800000.0,
+    "n_1981": 2,
+    "usd_1981": 3485500000.0,
+    "n_1982": 5,
+    "usd_1982": 15180700000.0,
+    "n_1983": 4,
+    "usd_1983": 26755500000.0,
+    "n_1984": 2,
+    "usd_1984": 3213800000.0,
+    "n_1985": 7,
+    "usd_1985": 22528600000.0,
+    "n_1986": 3,
+    "usd_1986": 7869600000.0,
+    "n_1988": 1,
+    "usd_1988": 54610400000.0,
+    "n_1989": 6,
+    "usd_1989": 40330600000.0,
+    "n_1990": 4,
+    "usd_1990": 14589400000.0,
+    "n_1991": 4,
+    "usd_1991": 19611000000.0,
+    "n_1992": 7,
+    "usd_1992": 80029800000.0,
+    "n_1993": 5,
+    "usd_1993": 65718900000.0,
+    "n_1994": 6,
+    "usd_1994": 16580800000.0,
+    "n_1995": 7,
+    "usd_1995": 35519500000.0,
+    "n_1996": 5,
+    "usd_1996": 23203600000.0,
+    "n_1997": 4,
+    "usd_1997": 17157300000.0,
+    "n_1998": 10,
+    "usd_1998": 38196900000.0,
+    "n_1999": 5,
+    "usd_1999": 24500000000.0,
+    "n_2000": 5,
+    "usd_2000": 15541700000.0,
+    "n_2001": 3,
+    "usd_2001": 21787000000.0,
+    "n_2002": 6,
+    "usd_2002": 27205100000.0,
+    "n_2003": 7,
+    "usd_2003": 38429800000.0,
+    "n_2004": 6,
+    "usd_2004": 92309700000.0,
+    "n_2005": 6,
+    "usd_2005": 268618200000.0,
+    "n_2006": 8,
+    "usd_2006": 25227500000.0,
+    "n_2007": 5,
+    "usd_2007": 18868500000.0,
+    "n_2008": 12,
+    "usd_2008": 94135200000.0,
+    "n_2009": 9,
+    "usd_2009": 19812800000.0,
+    "n_2010": 7,
+    "usd_2010": 20182000000.0,
+    "n_2011": 18,
+    "usd_2011": 97935900000.0,
+    "n_2012": 11,
+    "usd_2012": 158808300000.0,
+    "n_2013": 10,
+    "usd_2013": 32317500000.0,
+    "n_2014": 10,
+    "usd_2014": 25537600000.0,
+    "n_2015": 11,
+    "usd_2015": 30909400000.0,
+    "n_2016": 15,
+    "usd_2016": 61209900000.0,
+    "n_2017": 19,
+    "usd_2017": 395936200000.0,
+    "n_2018": 16,
+    "usd_2018": 116033900000.0,
+    "n_2019": 14,
+    "usd_2019": 55515500000.0,
+    "n_2020": 22,
+    "usd_2020": 120584700000.0,
+    "n_2021": 20,
+    "usd_2021": 164298800000.0,
+    "n_2022": 19,
+    "usd_2022": 188463400000.0,
+    "n_2023": 27,
+    "usd_2023": 90468600000.0,
+    "n_2024": 27,
+    "usd_2024": 182713600000.0,
+    "n_1980s": 33,
+    "usd_1980s": 219648500000.0,
+    "n_2015_24": 190,
+    "usd_2015_24": 1406134000000.0,
+    "n_by_year": {
+     "1980": 3,
+     "1981": 2,
+     "1982": 5,
+     "1983": 4,
+     "1984": 2,
+     "1985": 7,
+     "1986": 3,
+     "1988": 1,
+     "1989": 6,
+     "1990": 4,
+     "1991": 4,
+     "1992": 7,
+     "1993": 5,
+     "1994": 6,
+     "1995": 7,
+     "1996": 5,
+     "1997": 4,
+     "1998": 10,
+     "1999": 5,
+     "2000": 5,
+     "2001": 3,
+     "2002": 6,
+     "2003": 7,
+     "2004": 6,
+     "2005": 6,
+     "2006": 8,
+     "2007": 5,
+     "2008": 12,
+     "2009": 9,
+     "2010": 7,
+     "2011": 18,
+     "2012": 11,
+     "2013": 10,
+     "2014": 10,
+     "2015": 11,
+     "2016": 15,
+     "2017": 19,
+     "2018": 16,
+     "2019": 14,
+     "2020": 22,
+     "2021": 20,
+     "2022": 19,
+     "2023": 27,
+     "2024": 27
+    },
+    "max_year": 2023,
+    "per_year_1980s": 3.3,
+    "per_year_2015_24": 19.0
+   },
+   "spec": [
+    [
+     "count",
+     "n_1980",
+     "y1980"
+    ],
+    [
+     "sum",
+     "usd_1980",
+     "y1980"
+    ],
+    [
+     "count",
+     "n_1981",
+     "y1981"
+    ],
+    [
+     "sum",
+     "usd_1981",
+     "y1981"
+    ],
+    [
+     "count",
+     "n_1982",
+     "y1982"
+    ],
+    [
+     "sum",
+     "usd_1982",
+     "y1982"
+    ],
+    [
+     "count",
+     "n_1983",
+     "y1983"
+    ],
+    [
+     "sum",
+     "usd_1983",
+     "y1983"
+    ],
+    [
+     "count",
+     "n_1984",
+     "y1984"
+    ],
+    [
+     "sum",
+     "usd_1984",
+     "y1984"
+    ],
+    [
+     "count",
+     "n_1985",
+     "y1985"
+    ],
+    [
+     "sum",
+     "usd_1985",
+     "y1985"
+    ],
+    [
+     "count",
+     "n_1986",
+     "y1986"
+    ],
+    [
+     "sum",
+     "usd_1986",
+     "y1986"
+    ],
+    [
+     "count",
+     "n_1988",
+     "y1988"
+    ],
+    [
+     "sum",
+     "usd_1988",
+     "y1988"
+    ],
+    [
+     "count",
+     "n_1989",
+     "y1989"
+    ],
+    [
+     "sum",
+     "usd_1989",
+     "y1989"
+    ],
+    [
+     "count",
+     "n_1990",
+     "y1990"
+    ],
+    [
+     "sum",
+     "usd_1990",
+     "y1990"
+    ],
+    [
+     "count",
+     "n_1991",
+     "y1991"
+    ],
+    [
+     "sum",
+     "usd_1991",
+     "y1991"
+    ],
+    [
+     "count",
+     "n_1992",
+     "y1992"
+    ],
+    [
+     "sum",
+     "usd_1992",
+     "y1992"
+    ],
+    [
+     "count",
+     "n_1993",
+     "y1993"
+    ],
+    [
+     "sum",
+     "usd_1993",
+     "y1993"
+    ],
+    [
+     "count",
+     "n_1994",
+     "y1994"
+    ],
+    [
+     "sum",
+     "usd_1994",
+     "y1994"
+    ],
+    [
+     "count",
+     "n_1995",
+     "y1995"
+    ],
+    [
+     "sum",
+     "usd_1995",
+     "y1995"
+    ],
+    [
+     "count",
+     "n_1996",
+     "y1996"
+    ],
+    [
+     "sum",
+     "usd_1996",
+     "y1996"
+    ],
+    [
+     "count",
+     "n_1997",
+     "y1997"
+    ],
+    [
+     "sum",
+     "usd_1997",
+     "y1997"
+    ],
+    [
+     "count",
+     "n_1998",
+     "y1998"
+    ],
+    [
+     "sum",
+     "usd_1998",
+     "y1998"
+    ],
+    [
+     "count",
+     "n_1999",
+     "y1999"
+    ],
+    [
+     "sum",
+     "usd_1999",
+     "y1999"
+    ],
+    [
+     "count",
+     "n_2000",
+     "y2000"
+    ],
+    [
+     "sum",
+     "usd_2000",
+     "y2000"
+    ],
+    [
+     "count",
+     "n_2001",
+     "y2001"
+    ],
+    [
+     "sum",
+     "usd_2001",
+     "y2001"
+    ],
+    [
+     "count",
+     "n_2002",
+     "y2002"
+    ],
+    [
+     "sum",
+     "usd_2002",
+     "y2002"
+    ],
+    [
+     "count",
+     "n_2003",
+     "y2003"
+    ],
+    [
+     "sum",
+     "usd_2003",
+     "y2003"
+    ],
+    [
+     "count",
+     "n_2004",
+     "y2004"
+    ],
+    [
+     "sum",
+     "usd_2004",
+     "y2004"
+    ],
+    [
+     "count",
+     "n_2005",
+     "y2005"
+    ],
+    [
+     "sum",
+     "usd_2005",
+     "y2005"
+    ],
+    [
+     "count",
+     "n_2006",
+     "y2006"
+    ],
+    [
+     "sum",
+     "usd_2006",
+     "y2006"
+    ],
+    [
+     "count",
+     "n_2007",
+     "y2007"
+    ],
+    [
+     "sum",
+     "usd_2007",
+     "y2007"
+    ],
+    [
+     "count",
+     "n_2008",
+     "y2008"
+    ],
+    [
+     "sum",
+     "usd_2008",
+     "y2008"
+    ],
+    [
+     "count",
+     "n_2009",
+     "y2009"
+    ],
+    [
+     "sum",
+     "usd_2009",
+     "y2009"
+    ],
+    [
+     "count",
+     "n_2010",
+     "y2010"
+    ],
+    [
+     "sum",
+     "usd_2010",
+     "y2010"
+    ],
+    [
+     "count",
+     "n_2011",
+     "y2011"
+    ],
+    [
+     "sum",
+     "usd_2011",
+     "y2011"
+    ],
+    [
+     "count",
+     "n_2012",
+     "y2012"
+    ],
+    [
+     "sum",
+     "usd_2012",
+     "y2012"
+    ],
+    [
+     "count",
+     "n_2013",
+     "y2013"
+    ],
+    [
+     "sum",
+     "usd_2013",
+     "y2013"
+    ],
+    [
+     "count",
+     "n_2014",
+     "y2014"
+    ],
+    [
+     "sum",
+     "usd_2014",
+     "y2014"
+    ],
+    [
+     "count",
+     "n_2015",
+     "y2015"
+    ],
+    [
+     "sum",
+     "usd_2015",
+     "y2015"
+    ],
+    [
+     "count",
+     "n_2016",
+     "y2016"
+    ],
+    [
+     "sum",
+     "usd_2016",
+     "y2016"
+    ],
+    [
+     "count",
+     "n_2017",
+     "y2017"
+    ],
+    [
+     "sum",
+     "usd_2017",
+     "y2017"
+    ],
+    [
+     "count",
+     "n_2018",
+     "y2018"
+    ],
+    [
+     "sum",
+     "usd_2018",
+     "y2018"
+    ],
+    [
+     "count",
+     "n_2019",
+     "y2019"
+    ],
+    [
+     "sum",
+     "usd_2019",
+     "y2019"
+    ],
+    [
+     "count",
+     "n_2020",
+     "y2020"
+    ],
+    [
+     "sum",
+     "usd_2020",
+     "y2020"
+    ],
+    [
+     "count",
+     "n_2021",
+     "y2021"
+    ],
+    [
+     "sum",
+     "usd_2021",
+     "y2021"
+    ],
+    [
+     "count",
+     "n_2022",
+     "y2022"
+    ],
+    [
+     "sum",
+     "usd_2022",
+     "y2022"
+    ],
+    [
+     "count",
+     "n_2023",
+     "y2023"
+    ],
+    [
+     "sum",
+     "usd_2023",
+     "y2023"
+    ],
+    [
+     "count",
+     "n_2024",
+     "y2024"
+    ],
+    [
+     "sum",
+     "usd_2024",
+     "y2024"
+    ],
+    [
+     "count",
+     "n_1980s",
+     "d1980s"
+    ],
+    [
+     "sum",
+     "usd_1980s",
+     "d1980s"
+    ],
+    [
+     "count",
+     "n_2015_24",
+     "d2015_24"
+    ],
+    [
+     "sum",
+     "usd_2015_24",
+     "d2015_24"
+    ]
+   ],
+   "tables": [
+    "noaa_ncei_billion_disasters"
+   ],
+   "careful": "NOAA NCEI, U.S. Billion-Dollar Weather and Climate Disasters: events of a billion dollars or more, costs adjusted by NCEI to the consumer price index, 1980 to 2024. Refused in part: NCEI retired the product in 2025, so 2025 is not held; 2024 is the newest year.",
+   "note": ""
+  },
+  {
+   "id": "q363",
+   "question": "How many disasters were declared for winter storms in 2025, against the winters before?",
+   "status": "answered",
+   "sentence": "Few in 2025, a flood of them in 2026: 3 winter-storm declarations in 2025, against 21 in 2026 to 2026-10-17 (16 states and territories), the most of any year from 2015; the next most 12 in 2021.",
+   "figures": {
+    "n_2015": 5,
+    "n_2016": 5,
+    "n_2017": 3,
+    "n_2018": 3,
+    "n_2020": 1,
+    "n_2021": 12,
+    "n_2022": 5,
+    "n_2023": 9,
+    "n_2024": 4,
+    "n_2025": 3,
+    "n_2026": 21,
+    "n_by_year": {
+     "2015": 5,
+     "2016": 5,
+     "2017": 3,
+     "2018": 3,
+     "2019": 0,
+     "2020": 1,
+     "2021": 12,
+     "2022": 5,
+     "2023": 9,
+     "2024": 4,
+     "2025": 3,
+     "2026": 21
+    },
+    "states_2026": [
+     "AK",
+     "AR",
+     "DE",
+     "GA",
+     "IN",
+     "KY",
+     "LA",
+     "MA",
+     "MD",
+     "MS",
+     "MT",
+     "NC",
+     "SC",
+     "TN",
+     "VA",
+     "WV"
+    ],
+    "n_states_2026": 16,
+    "held_to": "2026-10-17"
+   },
+   "spec": [
+    [
+     "count",
+     "n_2015",
+     "y2015"
+    ],
+    [
+     "count",
+     "n_2016",
+     "y2016"
+    ],
+    [
+     "count",
+     "n_2017",
+     "y2017"
+    ],
+    [
+     "count",
+     "n_2018",
+     "y2018"
+    ],
+    [
+     "count",
+     "n_2020",
+     "y2020"
+    ],
+    [
+     "count",
+     "n_2021",
+     "y2021"
+    ],
+    [
+     "count",
+     "n_2022",
+     "y2022"
+    ],
+    [
+     "count",
+     "n_2023",
+     "y2023"
+    ],
+    [
+     "count",
+     "n_2024",
+     "y2024"
+    ],
+    [
+     "count",
+     "n_2025",
+     "y2025"
+    ],
+    [
+     "count",
+     "n_2026",
+     "y2026"
+    ]
+   ],
+   "tables": [
+    "fema_disaster_declarations"
+   ],
+   "careful": "FEMA, OpenFEMA disaster declarations from 2015: each declaration (major disaster, emergency) whose incident type is winter storm, severe ice storm or snowstorm, counted once however many counties it names, by the year it was declared. 2026 is held to 2026-10-17. A declaration follows a governor's request, so it counts storms that overwhelmed a state, not every storm.",
+   "note": ""
+  },
+  {
+   "id": "q364",
+   "question": "How many acres burned in American wildfires in 2025, against 2020?",
+   "status": "answered",
+   "sentence": "About 4.5 million acres in fires of 1,000 acres or more found in 2025, under half of 2020's 10.3 million; the most of the years held was 2015 (11.8 million). 2026 has 8.3 million to 2026-10-21.",
+   "figures": {
+    "acres_2015": 11809194.37,
+    "n_2015": 630,
+    "max_2015": 498043.0,
+    "max_at_2015": "Tanana Area Fires; US-AK",
+    "acres_2016": 4213542.56,
+    "n_2016": 508,
+    "max_2016": 367740.0,
+    "max_at_2016": "Anderson Creek Fire; US-OK",
+    "acres_2017": 9908819.58,
+    "n_2017": 664,
+    "max_2017": 662700.0,
+    "max_at_2017": "OKS - Starbuck; US-OK",
+    "acres_2018": 7376714.9,
+    "n_2018": 552,
+    "max_2018": 416821.0,
+    "max_at_2018": "Martin; US-NV",
+    "acres_2019": 4393744.86,
+    "n_2019": 376,
+    "max_2019": 308923.0,
+    "max_at_2019": "Old Grouch Top; US-AK",
+    "acres_2020": 10267244.63,
+    "n_2020": 506,
+    "max_2020": 589368.0,
+    "max_at_2020": "DOE; US-CA",
+    "acres_2021": 6967132.08,
+    "n_2021": 419,
+    "max_2021": 963309.0,
+    "max_at_2021": "DIXIE; US-CA",
+    "acres_2022": 6852959.99,
+    "n_2022": 543,
+    "max_2022": 341735.0,
+    "max_at_2022": "Hermits Peak; US-NM",
+    "acres_2023": 2184947.27,
+    "n_2023": 365,
+    "max_2023": 135000.0,
+    "max_at_2023": "MILE 31; US-FL",
+    "acres_2024": 8389786.59,
+    "n_2024": 584,
+    "max_2024": 1054150.0,
+    "max_at_2024": "Smokehouse Creek; US-TX",
+    "acres_2025": 4467912.63,
+    "n_2025": 461,
+    "max_2025": 145504.0,
+    "max_at_2025": "Dragon Bravo; US-AZ",
+    "acres_2026": 8320364.38,
+    "n_2026": 590,
+    "max_2026": 642029.0,
+    "max_at_2026": "Morrill; US-NE",
+    "acres_by_year": {
+     "2015": 11809194.37,
+     "2016": 4213542.56,
+     "2017": 9908819.58,
+     "2018": 7376714.9,
+     "2019": 4393744.86,
+     "2020": 10267244.63,
+     "2021": 6967132.08,
+     "2022": 6852959.99,
+     "2023": 2184947.27,
+     "2024": 8389786.59,
+     "2025": 4467912.63,
+     "2026": 8320364.38
+    },
+    "max_year": 2015,
+    "min_year": 2023,
+    "held_to": "2026-10-21"
+   },
+   "spec": [
+    [
+     "sum",
+     "acres_2015",
+     "y2015"
+    ],
+    [
+     "count",
+     "n_2015",
+     "y2015"
+    ],
+    [
+     "max",
+     "max_2015",
+     "y2015"
+    ],
+    [
+     "argmax",
+     "max_at_2015",
+     "y2015"
+    ],
+    [
+     "sum",
+     "acres_2016",
+     "y2016"
+    ],
+    [
+     "count",
+     "n_2016",
+     "y2016"
+    ],
+    [
+     "max",
+     "max_2016",
+     "y2016"
+    ],
+    [
+     "argmax",
+     "max_at_2016",
+     "y2016"
+    ],
+    [
+     "sum",
+     "acres_2017",
+     "y2017"
+    ],
+    [
+     "count",
+     "n_2017",
+     "y2017"
+    ],
+    [
+     "max",
+     "max_2017",
+     "y2017"
+    ],
+    [
+     "argmax",
+     "max_at_2017",
+     "y2017"
+    ],
+    [
+     "sum",
+     "acres_2018",
+     "y2018"
+    ],
+    [
+     "count",
+     "n_2018",
+     "y2018"
+    ],
+    [
+     "max",
+     "max_2018",
+     "y2018"
+    ],
+    [
+     "argmax",
+     "max_at_2018",
+     "y2018"
+    ],
+    [
+     "sum",
+     "acres_2019",
+     "y2019"
+    ],
+    [
+     "count",
+     "n_2019",
+     "y2019"
+    ],
+    [
+     "max",
+     "max_2019",
+     "y2019"
+    ],
+    [
+     "argmax",
+     "max_at_2019",
+     "y2019"
+    ],
+    [
+     "sum",
+     "acres_2020",
+     "y2020"
+    ],
+    [
+     "count",
+     "n_2020",
+     "y2020"
+    ],
+    [
+     "max",
+     "max_2020",
+     "y2020"
+    ],
+    [
+     "argmax",
+     "max_at_2020",
+     "y2020"
+    ],
+    [
+     "sum",
+     "acres_2021",
+     "y2021"
+    ],
+    [
+     "count",
+     "n_2021",
+     "y2021"
+    ],
+    [
+     "max",
+     "max_2021",
+     "y2021"
+    ],
+    [
+     "argmax",
+     "max_at_2021",
+     "y2021"
+    ],
+    [
+     "sum",
+     "acres_2022",
+     "y2022"
+    ],
+    [
+     "count",
+     "n_2022",
+     "y2022"
+    ],
+    [
+     "max",
+     "max_2022",
+     "y2022"
+    ],
+    [
+     "argmax",
+     "max_at_2022",
+     "y2022"
+    ],
+    [
+     "sum",
+     "acres_2023",
+     "y2023"
+    ],
+    [
+     "count",
+     "n_2023",
+     "y2023"
+    ],
+    [
+     "max",
+     "max_2023",
+     "y2023"
+    ],
+    [
+     "argmax",
+     "max_at_2023",
+     "y2023"
+    ],
+    [
+     "sum",
+     "acres_2024",
+     "y2024"
+    ],
+    [
+     "count",
+     "n_2024",
+     "y2024"
+    ],
+    [
+     "max",
+     "max_2024",
+     "y2024"
+    ],
+    [
+     "argmax",
+     "max_at_2024",
+     "y2024"
+    ],
+    [
+     "sum",
+     "acres_2025",
+     "y2025"
+    ],
+    [
+     "count",
+     "n_2025",
+     "y2025"
+    ],
+    [
+     "max",
+     "max_2025",
+     "y2025"
+    ],
+    [
+     "argmax",
+     "max_at_2025",
+     "y2025"
+    ],
+    [
+     "sum",
+     "acres_2026",
+     "y2026"
+    ],
+    [
+     "count",
+     "n_2026",
+     "y2026"
+    ],
+    [
+     "max",
+     "max_2026",
+     "y2026"
+    ],
+    [
+     "argmax",
+     "max_at_2026",
+     "y2026"
+    ]
+   ],
+   "tables": [
+    "wfigs_wildfires"
+   ],
+   "careful": "NIFC, WFIGS incident locations: wildfires of 1,000 acres or more discovered from 2015, each fire's incident size in acres as the record gives it, by the year discovered; 2026 is held to 2026-10-21. Smaller fires are not in the table, and a fire's final size may differ. Refused in part: no table holds a state's area, so that comparison is not made.",
+   "note": ""
+  },
+  {
+   "id": "q365",
+   "question": "Is this winter an El Nino or a La Nina one, and how strong?",
+   "status": "answered",
+   "sentence": "El Nino, the warmest July to September since 1950: in July to September 2026 the index stood at +2.16 C, rank 1 from the top of 77 for those months since 1950 (next 1997, +1.79). The highest of any season held: +2.59, NDJ, centred on 2015-12. Last winter's index (December to February) was -0.39.",
+   "figures": {
+    "now": 2.16,
+    "rank_from_lowest": 77,
+    "n_same_season": 77,
+    "max_same": 2.16,
+    "max_same_at": "JAS 2026",
+    "max_all": 2.59,
+    "max_all_at": "NDJ, centred on 2015-12",
+    "last_winter": -0.39,
+    "season": "JAS",
+    "top5_same_season": [
+     [
+      "JAS 2026",
+      2.16
+     ],
+     [
+      "JAS 1997",
+      1.79
+     ],
+     [
+      "JAS 2015",
+      1.73
+     ],
+     [
+      "JAS 1987",
+      1.46
+     ],
+     [
+      "JAS 1965",
+      1.27
+     ]
+    ],
+    "rank_from_highest": 1
+   },
+   "spec": [
+    [
+     "val",
+     "now",
+     "now"
+    ],
+    [
+     "rank",
+     "rank_from_lowest",
+     "same",
+     "JAS 2026"
+    ],
+    [
+     "count",
+     "n_same_season",
+     "same"
+    ],
+    [
+     "max",
+     "max_same",
+     "same"
+    ],
+    [
+     "argmax",
+     "max_same_at",
+     "same"
+    ],
+    [
+     "max",
+     "max_all",
+     "all"
+    ],
+    [
+     "argmax",
+     "max_all_at",
+     "all"
+    ],
+    [
+     "val",
+     "last_winter",
+     "last_winter"
+    ]
+   ],
+   "tables": [
+    "noaa_cpc_oni_monthly"
+   ],
+   "careful": "NOAA Climate Prediction Center, the Oceanic Nino Index: the three-month mean of the sea's warmth in the Nino 3.4 region against normal, degrees C; the newest season held is JAS 2026 (July to September). CPC calls +0.5 or more El Nino and -0.5 or less La Nina; the season of December to February is not yet held, and CPC revises recent seasons.",
+   "note": ""
+  },
+  {
+   "id": "q366",
+   "question": "How many Atlantic hurricanes were there in 2025, and how many reached the US?",
+   "status": "answered",
+   "sentence": "5 hurricanes in 2025 of 13 named storms, against a middle year of 7 hurricanes and 15 named storms from 2000 to 2024; 4 reached category 3 or more, and 1 made landfall as a hurricane somewhere. Whether it was the US the table does not say.",
+   "figures": {
+    "named_2000": 15,
+    "hu_2000": 8,
+    "major_2000": 3,
+    "lf_2000": 2,
+    "named_2001": 15,
+    "hu_2001": 9,
+    "major_2001": 4,
+    "lf_2001": 2,
+    "named_2002": 12,
+    "hu_2002": 4,
+    "major_2002": 2,
+    "lf_2002": 3,
+    "named_2003": 16,
+    "hu_2003": 7,
+    "major_2003": 3,
+    "lf_2003": 4,
+    "named_2004": 15,
+    "hu_2004": 9,
+    "major_2004": 6,
+    "lf_2004": 5,
+    "named_2005": 28,
+    "hu_2005": 15,
+    "major_2005": 7,
+    "lf_2005": 8,
+    "named_2006": 10,
+    "hu_2006": 5,
+    "major_2006": 2,
+    "named_2007": 15,
+    "hu_2007": 6,
+    "major_2007": 2,
+    "lf_2007": 4,
+    "named_2008": 16,
+    "hu_2008": 8,
+    "major_2008": 5,
+    "lf_2008": 6,
+    "named_2009": 9,
+    "hu_2009": 3,
+    "major_2009": 2,
+    "lf_2009": 1,
+    "named_2010": 19,
+    "hu_2010": 12,
+    "major_2010": 5,
+    "lf_2010": 6,
+    "named_2011": 19,
+    "hu_2011": 7,
+    "major_2011": 4,
+    "lf_2011": 1,
+    "named_2012": 19,
+    "hu_2012": 10,
+    "major_2012": 2,
+    "lf_2012": 4,
+    "named_2013": 14,
+    "hu_2013": 2,
+    "named_2014": 8,
+    "hu_2014": 6,
+    "major_2014": 2,
+    "lf_2014": 3,
+    "named_2015": 11,
+    "hu_2015": 4,
+    "major_2015": 2,
+    "lf_2015": 1,
+    "named_2016": 15,
+    "hu_2016": 7,
+    "major_2016": 4,
+    "lf_2016": 4,
+    "named_2017": 17,
+    "hu_2017": 10,
+    "major_2017": 6,
+    "lf_2017": 6,
+    "named_2018": 15,
+    "hu_2018": 8,
+    "major_2018": 2,
+    "lf_2018": 2,
+    "named_2019": 18,
+    "hu_2019": 6,
+    "major_2019": 3,
+    "lf_2019": 2,
+    "named_2020": 30,
+    "hu_2020": 14,
+    "major_2020": 7,
+    "lf_2020": 11,
+    "named_2021": 21,
+    "hu_2021": 7,
+    "major_2021": 4,
+    "lf_2021": 4,
+    "named_2022": 14,
+    "hu_2022": 9,
+    "major_2022": 3,
+    "lf_2022": 5,
+    "named_2023": 20,
+    "hu_2023": 7,
+    "major_2023": 3,
+    "lf_2023": 2,
+    "named_2024": 18,
+    "hu_2024": 11,
+    "major_2024": 5,
+    "lf_2024": 8,
+    "named_2025": 13,
+    "hu_2025": 5,
+    "major_2025": 4,
+    "lf_2025": 1,
+    "hurricanes_by_year": {
+     "2000": 8,
+     "2001": 9,
+     "2002": 4,
+     "2003": 7,
+     "2004": 9,
+     "2005": 15,
+     "2006": 5,
+     "2007": 6,
+     "2008": 8,
+     "2009": 3,
+     "2010": 12,
+     "2011": 7,
+     "2012": 10,
+     "2013": 2,
+     "2014": 6,
+     "2015": 4,
+     "2016": 7,
+     "2017": 10,
+     "2018": 8,
+     "2019": 6,
+     "2020": 14,
+     "2021": 7,
+     "2022": 9,
+     "2023": 7,
+     "2024": 11,
+     "2025": 5
+    },
+    "named_by_year": {
+     "2000": 15,
+     "2001": 15,
+     "2002": 12,
+     "2003": 16,
+     "2004": 15,
+     "2005": 28,
+     "2006": 10,
+     "2007": 15,
+     "2008": 16,
+     "2009": 9,
+     "2010": 19,
+     "2011": 19,
+     "2012": 19,
+     "2013": 14,
+     "2014": 8,
+     "2015": 11,
+     "2016": 15,
+     "2017": 17,
+     "2018": 15,
+     "2019": 18,
+     "2020": 30,
+     "2021": 21,
+     "2022": 14,
+     "2023": 20,
+     "2024": 18,
+     "2025": 13
+    },
+    "median_hurricanes_2000_2024": 7,
+    "median_named_2000_2024": 15,
+    "hurricanes_2025": [
+     "ERIN",
+     "GABRIELLE",
+     "HUMBERTO",
+     "IMELDA",
+     "MELISSA"
+    ]
+   },
+   "spec": [
+    [
+     "count",
+     "named_2000",
+     "named2000"
+    ],
+    [
+     "count",
+     "hu_2000",
+     "hu2000"
+    ],
+    [
+     "count",
+     "major_2000",
+     "major2000"
+    ],
+    [
+     "count",
+     "lf_2000",
+     "lf2000"
+    ],
+    [
+     "count",
+     "named_2001",
+     "named2001"
+    ],
+    [
+     "count",
+     "hu_2001",
+     "hu2001"
+    ],
+    [
+     "count",
+     "major_2001",
+     "major2001"
+    ],
+    [
+     "count",
+     "lf_2001",
+     "lf2001"
+    ],
+    [
+     "count",
+     "named_2002",
+     "named2002"
+    ],
+    [
+     "count",
+     "hu_2002",
+     "hu2002"
+    ],
+    [
+     "count",
+     "major_2002",
+     "major2002"
+    ],
+    [
+     "count",
+     "lf_2002",
+     "lf2002"
+    ],
+    [
+     "count",
+     "named_2003",
+     "named2003"
+    ],
+    [
+     "count",
+     "hu_2003",
+     "hu2003"
+    ],
+    [
+     "count",
+     "major_2003",
+     "major2003"
+    ],
+    [
+     "count",
+     "lf_2003",
+     "lf2003"
+    ],
+    [
+     "count",
+     "named_2004",
+     "named2004"
+    ],
+    [
+     "count",
+     "hu_2004",
+     "hu2004"
+    ],
+    [
+     "count",
+     "major_2004",
+     "major2004"
+    ],
+    [
+     "count",
+     "lf_2004",
+     "lf2004"
+    ],
+    [
+     "count",
+     "named_2005",
+     "named2005"
+    ],
+    [
+     "count",
+     "hu_2005",
+     "hu2005"
+    ],
+    [
+     "count",
+     "major_2005",
+     "major2005"
+    ],
+    [
+     "count",
+     "lf_2005",
+     "lf2005"
+    ],
+    [
+     "count",
+     "named_2006",
+     "named2006"
+    ],
+    [
+     "count",
+     "hu_2006",
+     "hu2006"
+    ],
+    [
+     "count",
+     "major_2006",
+     "major2006"
+    ],
+    [
+     "count",
+     "named_2007",
+     "named2007"
+    ],
+    [
+     "count",
+     "hu_2007",
+     "hu2007"
+    ],
+    [
+     "count",
+     "major_2007",
+     "major2007"
+    ],
+    [
+     "count",
+     "lf_2007",
+     "lf2007"
+    ],
+    [
+     "count",
+     "named_2008",
+     "named2008"
+    ],
+    [
+     "count",
+     "hu_2008",
+     "hu2008"
+    ],
+    [
+     "count",
+     "major_2008",
+     "major2008"
+    ],
+    [
+     "count",
+     "lf_2008",
+     "lf2008"
+    ],
+    [
+     "count",
+     "named_2009",
+     "named2009"
+    ],
+    [
+     "count",
+     "hu_2009",
+     "hu2009"
+    ],
+    [
+     "count",
+     "major_2009",
+     "major2009"
+    ],
+    [
+     "count",
+     "lf_2009",
+     "lf2009"
+    ],
+    [
+     "count",
+     "named_2010",
+     "named2010"
+    ],
+    [
+     "count",
+     "hu_2010",
+     "hu2010"
+    ],
+    [
+     "count",
+     "major_2010",
+     "major2010"
+    ],
+    [
+     "count",
+     "lf_2010",
+     "lf2010"
+    ],
+    [
+     "count",
+     "named_2011",
+     "named2011"
+    ],
+    [
+     "count",
+     "hu_2011",
+     "hu2011"
+    ],
+    [
+     "count",
+     "major_2011",
+     "major2011"
+    ],
+    [
+     "count",
+     "lf_2011",
+     "lf2011"
+    ],
+    [
+     "count",
+     "named_2012",
+     "named2012"
+    ],
+    [
+     "count",
+     "hu_2012",
+     "hu2012"
+    ],
+    [
+     "count",
+     "major_2012",
+     "major2012"
+    ],
+    [
+     "count",
+     "lf_2012",
+     "lf2012"
+    ],
+    [
+     "count",
+     "named_2013",
+     "named2013"
+    ],
+    [
+     "count",
+     "hu_2013",
+     "hu2013"
+    ],
+    [
+     "count",
+     "named_2014",
+     "named2014"
+    ],
+    [
+     "count",
+     "hu_2014",
+     "hu2014"
+    ],
+    [
+     "count",
+     "major_2014",
+     "major2014"
+    ],
+    [
+     "count",
+     "lf_2014",
+     "lf2014"
+    ],
+    [
+     "count",
+     "named_2015",
+     "named2015"
+    ],
+    [
+     "count",
+     "hu_2015",
+     "hu2015"
+    ],
+    [
+     "count",
+     "major_2015",
+     "major2015"
+    ],
+    [
+     "count",
+     "lf_2015",
+     "lf2015"
+    ],
+    [
+     "count",
+     "named_2016",
+     "named2016"
+    ],
+    [
+     "count",
+     "hu_2016",
+     "hu2016"
+    ],
+    [
+     "count",
+     "major_2016",
+     "major2016"
+    ],
+    [
+     "count",
+     "lf_2016",
+     "lf2016"
+    ],
+    [
+     "count",
+     "named_2017",
+     "named2017"
+    ],
+    [
+     "count",
+     "hu_2017",
+     "hu2017"
+    ],
+    [
+     "count",
+     "major_2017",
+     "major2017"
+    ],
+    [
+     "count",
+     "lf_2017",
+     "lf2017"
+    ],
+    [
+     "count",
+     "named_2018",
+     "named2018"
+    ],
+    [
+     "count",
+     "hu_2018",
+     "hu2018"
+    ],
+    [
+     "count",
+     "major_2018",
+     "major2018"
+    ],
+    [
+     "count",
+     "lf_2018",
+     "lf2018"
+    ],
+    [
+     "count",
+     "named_2019",
+     "named2019"
+    ],
+    [
+     "count",
+     "hu_2019",
+     "hu2019"
+    ],
+    [
+     "count",
+     "major_2019",
+     "major2019"
+    ],
+    [
+     "count",
+     "lf_2019",
+     "lf2019"
+    ],
+    [
+     "count",
+     "named_2020",
+     "named2020"
+    ],
+    [
+     "count",
+     "hu_2020",
+     "hu2020"
+    ],
+    [
+     "count",
+     "major_2020",
+     "major2020"
+    ],
+    [
+     "count",
+     "lf_2020",
+     "lf2020"
+    ],
+    [
+     "count",
+     "named_2021",
+     "named2021"
+    ],
+    [
+     "count",
+     "hu_2021",
+     "hu2021"
+    ],
+    [
+     "count",
+     "major_2021",
+     "major2021"
+    ],
+    [
+     "count",
+     "lf_2021",
+     "lf2021"
+    ],
+    [
+     "count",
+     "named_2022",
+     "named2022"
+    ],
+    [
+     "count",
+     "hu_2022",
+     "hu2022"
+    ],
+    [
+     "count",
+     "major_2022",
+     "major2022"
+    ],
+    [
+     "count",
+     "lf_2022",
+     "lf2022"
+    ],
+    [
+     "count",
+     "named_2023",
+     "named2023"
+    ],
+    [
+     "count",
+     "hu_2023",
+     "hu2023"
+    ],
+    [
+     "count",
+     "major_2023",
+     "major2023"
+    ],
+    [
+     "count",
+     "lf_2023",
+     "lf2023"
+    ],
+    [
+     "count",
+     "named_2024",
+     "named2024"
+    ],
+    [
+     "count",
+     "hu_2024",
+     "hu2024"
+    ],
+    [
+     "count",
+     "major_2024",
+     "major2024"
+    ],
+    [
+     "count",
+     "lf_2024",
+     "lf2024"
+    ],
+    [
+     "count",
+     "named_2025",
+     "named2025"
+    ],
+    [
+     "count",
+     "hu_2025",
+     "hu2025"
+    ],
+    [
+     "count",
+     "major_2025",
+     "major2025"
+    ],
+    [
+     "count",
+     "lf_2025",
+     "lf2025"
+    ]
+   ],
+   "tables": [
+    "nhc_hurdat2_track_points"
+   ],
+   "careful": "NOAA NHC, HURDAT2 best tracks, the Atlantic, 2000 to 2025 (held to 2025-11-01): storms that reached tropical or subtropical storm strength at any fix, storms that reached hurricane strength, those with winds of 96 knots or more (category 3 and up), and storms with a landfall record at hurricane strength, anywhere. Refused in part: the table marks a landfall but does not name the country, so how many reached the US is not answered.",
+   "note": ""
+  },
+  {
+   "id": "q367",
+   "question": "How many safety findings did inspectors give America's nuclear plants this year, against ten years ago?",
+   "status": "answered",
+   "sentence": "Fewer: inspectors issued 523 findings in 2024, the newest full year held, against 894 in 2014 (-41%); the fewest was 2021 (281). Above green, the lowest level: 14 in 2024, 61 in 2014.",
+   "figures": {
+    "n_2010": 970,
+    "above_green_2010": 66,
+    "n_2011": 1075,
+    "above_green_2011": 56,
+    "n_2012": 1007,
+    "above_green_2012": 55,
+    "n_2013": 947,
+    "above_green_2013": 53,
+    "n_2014": 894,
+    "above_green_2014": 61,
+    "n_2015": 862,
+    "above_green_2015": 55,
+    "n_2016": 782,
+    "above_green_2016": 23,
+    "n_2017": 614,
+    "above_green_2017": 33,
+    "n_2018": 519,
+    "above_green_2018": 18,
+    "n_2019": 395,
+    "above_green_2019": 3,
+    "n_2020": 295,
+    "above_green_2020": 7,
+    "n_2021": 281,
+    "above_green_2021": 5,
+    "n_2022": 402,
+    "above_green_2022": 9,
+    "n_2023": 467,
+    "above_green_2023": 22,
+    "n_2024": 523,
+    "above_green_2024": 14,
+    "n_2025": 124,
+    "above_green_2025": 9,
+    "n_by_year": {
+     "2010": 970,
+     "2011": 1075,
+     "2012": 1007,
+     "2013": 947,
+     "2014": 894,
+     "2015": 862,
+     "2016": 782,
+     "2017": 614,
+     "2018": 519,
+     "2019": 395,
+     "2020": 295,
+     "2021": 281,
+     "2022": 402,
+     "2023": 467,
+     "2024": 523,
+     "2025": 124
+    },
+    "above_green_by_year": {
+     "2010": 66,
+     "2011": 56,
+     "2012": 55,
+     "2013": 53,
+     "2014": 61,
+     "2015": 55,
+     "2016": 23,
+     "2017": 33,
+     "2018": 18,
+     "2019": 3,
+     "2020": 7,
+     "2021": 5,
+     "2022": 9,
+     "2023": 22,
+     "2024": 14,
+     "2025": 9
+    },
+    "min_year_full": 2021,
+    "held_to": "2025-05-12"
+   },
+   "spec": [
+    [
+     "count",
+     "n_2010",
+     "y2010"
+    ],
+    [
+     "count",
+     "above_green_2010",
+     "g2010"
+    ],
+    [
+     "count",
+     "n_2011",
+     "y2011"
+    ],
+    [
+     "count",
+     "above_green_2011",
+     "g2011"
+    ],
+    [
+     "count",
+     "n_2012",
+     "y2012"
+    ],
+    [
+     "count",
+     "above_green_2012",
+     "g2012"
+    ],
+    [
+     "count",
+     "n_2013",
+     "y2013"
+    ],
+    [
+     "count",
+     "above_green_2013",
+     "g2013"
+    ],
+    [
+     "count",
+     "n_2014",
+     "y2014"
+    ],
+    [
+     "count",
+     "above_green_2014",
+     "g2014"
+    ],
+    [
+     "count",
+     "n_2015",
+     "y2015"
+    ],
+    [
+     "count",
+     "above_green_2015",
+     "g2015"
+    ],
+    [
+     "count",
+     "n_2016",
+     "y2016"
+    ],
+    [
+     "count",
+     "above_green_2016",
+     "g2016"
+    ],
+    [
+     "count",
+     "n_2017",
+     "y2017"
+    ],
+    [
+     "count",
+     "above_green_2017",
+     "g2017"
+    ],
+    [
+     "count",
+     "n_2018",
+     "y2018"
+    ],
+    [
+     "count",
+     "above_green_2018",
+     "g2018"
+    ],
+    [
+     "count",
+     "n_2019",
+     "y2019"
+    ],
+    [
+     "count",
+     "above_green_2019",
+     "g2019"
+    ],
+    [
+     "count",
+     "n_2020",
+     "y2020"
+    ],
+    [
+     "count",
+     "above_green_2020",
+     "g2020"
+    ],
+    [
+     "count",
+     "n_2021",
+     "y2021"
+    ],
+    [
+     "count",
+     "above_green_2021",
+     "g2021"
+    ],
+    [
+     "count",
+     "n_2022",
+     "y2022"
+    ],
+    [
+     "count",
+     "above_green_2022",
+     "g2022"
+    ],
+    [
+     "count",
+     "n_2023",
+     "y2023"
+    ],
+    [
+     "count",
+     "above_green_2023",
+     "g2023"
+    ],
+    [
+     "count",
+     "n_2024",
+     "y2024"
+    ],
+    [
+     "count",
+     "above_green_2024",
+     "g2024"
+    ],
+    [
+     "count",
+     "n_2025",
+     "y2025"
+    ],
+    [
+     "count",
+     "above_green_2025",
+     "g2025"
+    ]
+   ],
+   "tables": [
+    "nrc_rop_findings"
+   ],
+   "careful": "NRC, Reactor Oversight Process findings and violations, by the date issued, 2010 to 2025-05-12; 2025 is held only to 2025-05-12 and 2026 not at all. Green is the lowest safety significance; white, yellow and red higher. More findings may mean more problems or closer inspection; the table cannot tell.",
+   "note": ""
+  },
+  {
+   "id": "q368",
+   "question": "How many new kinds of reactor are talking to the government's nuclear regulator, and what do they run on?",
+   "status": "answered",
+   "sentence": "41 companies and designs are in talks with the NRC before applying: 11 high temperature gas reactors, 10 light water reactors, 9 other or unspecified designs; 9 are microreactors. The table gives their technology, not their fuel.",
+   "figures": {
+    "active": 41,
+    "micro": 9,
+    "t_high": 11,
+    "t_light": 10,
+    "t_liquid": 6,
+    "t_molten": 5,
+    "t_other": 9,
+    "technologies": {
+     "Liquid Metal Cooled Reactors": 6,
+     "Other Designs/ Not Specified": 9,
+     "High Temperature Gas Reactors": 11,
+     "Molten Salt Reactors / Molten Chloride Fast Reactors": 5,
+     "Light Water Reactors": 10
+    }
+   },
+   "spec": [
+    [
+     "count",
+     "active",
+     "active"
+    ],
+    [
+     "count",
+     "micro",
+     "micro"
+    ],
+    [
+     "count",
+     "t_high",
+     "t_high"
+    ],
+    [
+     "count",
+     "t_light",
+     "t_light"
+    ],
+    [
+     "count",
+     "t_liquid",
+     "t_liquid"
+    ],
+    [
+     "count",
+     "t_molten",
+     "t_molten"
+    ],
+    [
+     "count",
+     "t_other",
+     "t_other"
+    ]
+   ],
+   "tables": [
+    "nrc_advanced_reactor_preapplicants"
+   ],
+   "careful": "NRC, the applicants and vendors in pre-application engagement for advanced reactors, by the technology the NRC's table names, active only (2 inactive left out). A row is a company or design in talks, not an application filed. Refused in part: the fuel each design uses is not in the table; its technology is.",
+   "note": ""
+  },
+  {
+   "id": "q369",
+   "question": "How many gas wells are producing in the US, against 2010, and how much does each make?",
+   "status": "answered",
+   "sentence": "Fewer wells, more gas: 483,326 gas wells were producing in 2020, the newest year held, -1% on 2010 (peak 586,213 in 2014); the country's dry gas was +59% on 2010, so gas for each gas well rose 60% (an upper bound: oil wells give gas too).",
+   "figures": {
+    "wells_2000": 341678.0,
+    "mmcf_2000": 19181980.0,
+    "mmcf_per_well_2000": 56.14051826573557,
+    "wells_2010": 487627.0,
+    "mmcf_2010": 21315507.0,
+    "mmcf_per_well_2010": 43.71272919670158,
+    "wells_2014": 586213.0,
+    "mmcf_2014": 25889605.0,
+    "mmcf_per_well_2014": 44.16416046727043,
+    "wells_2020": 483326.0,
+    "mmcf_2020": 33811129.0,
+    "mmcf_per_well_2020": 69.95512138804865,
+    "wells_peak": 586213.0,
+    "wells_vs_2010": -0.8820266310110014,
+    "mmcf_vs_2010": 58.62221339609703,
+    "per_well_vs_2010": 60.03375372253637,
+    "newest_year": "2020",
+    "peak_year": "2014"
+   },
+   "spec": [
+    [
+     "val",
+     "wells_2000",
+     "w2000"
+    ],
+    [
+     "val",
+     "mmcf_2000",
+     "p2000"
+    ],
+    [
+     "ratio",
+     "mmcf_per_well_2000",
+     "mmcf_2000",
+     "wells_2000"
+    ],
+    [
+     "val",
+     "wells_2010",
+     "w2010"
+    ],
+    [
+     "val",
+     "mmcf_2010",
+     "p2010"
+    ],
+    [
+     "ratio",
+     "mmcf_per_well_2010",
+     "mmcf_2010",
+     "wells_2010"
+    ],
+    [
+     "val",
+     "wells_2014",
+     "w2014"
+    ],
+    [
+     "val",
+     "mmcf_2014",
+     "p2014"
+    ],
+    [
+     "ratio",
+     "mmcf_per_well_2014",
+     "mmcf_2014",
+     "wells_2014"
+    ],
+    [
+     "val",
+     "wells_2020",
+     "w2020"
+    ],
+    [
+     "val",
+     "mmcf_2020",
+     "p2020"
+    ],
+    [
+     "ratio",
+     "mmcf_per_well_2020",
+     "mmcf_2020",
+     "wells_2020"
+    ],
+    [
+     "val",
+     "wells_peak",
+     "peak"
+    ],
+    [
+     "pct",
+     "wells_vs_2010",
+     "wells_2020",
+     "wells_2010"
+    ],
+    [
+     "pct",
+     "mmcf_vs_2010",
+     "mmcf_2020",
+     "mmcf_2010"
+    ],
+    [
+     "pct",
+     "per_well_vs_2010",
+     "mmcf_per_well_2020",
+     "mmcf_per_well_2010"
+    ]
+   ],
+   "tables": [
+    "eia_gas_wells_annual",
+    "eia_gas_balance_annual"
+   ],
+   "careful": "EIA, producing natural gas and gas condensate wells, the US, a year (held 1989 to 2020: 2020 is the newest year, so not 2025); EIA's dry natural gas production, million cubic feet. Gas from oil wells is in the production but not in the well count, so gas a well is an upper bound, not a well's own output.",
+   "note": ""
+  },
+  {
+   "id": "q370",
+   "question": "How much did the federal government collect from oil, gas and coal on public land and offshore in 2025?",
+   "status": "answered",
+   "sentence": "$13.7 billion in 2025 from federal land and offshore, -7% on 2024: oil $11.2 billion, gas $1.0 billion, coal $0.35 billion. January to August 2026 brought $16.6 billion, +83% on those months of 2025, of which bonuses (paid for new leases) $5.0 billion against $0.1 billion.",
+   "figures": {
+    "usd_2024": 14605027217.630001,
+    "usd_2025": 13654047137.41,
+    "ytd_2025": 9061864217.55,
+    "ytd_2026": 16583759572.92,
+    "ytd_2025_bonus": 133640758.23,
+    "ytd_2026_bonus": 4997788405.8,
+    "ytd_2025_civil": 3055675.88,
+    "ytd_2026_civil": 1144168.22,
+    "ytd_2025_inspection": 17391794.68,
+    "ytd_2026_inspection": 15497378.82,
+    "ytd_2025_other": 95429891.38,
+    "ytd_2026_other": 196516594.47,
+    "ytd_2025_rents": 89706711.13,
+    "ytd_2026_rents": 89904058.54,
+    "ytd_2025_royalties": 8722639386.25,
+    "ytd_2026_royalties": 11282908967.07,
+    "usd_2025_carbon": 31154121.95,
+    "usd_2025_clay": 691.39,
+    "usd_2025_coal": 347152055.72,
+    "usd_2025_copper": 1489730.67,
+    "usd_2025_gas": 1024858434.24,
+    "usd_2025_geothermal": 37863687.93,
+    "usd_2025_gilsonite": 1583330.68,
+    "usd_2025_gold": 0.0,
+    "usd_2025_hardrock": 87773.75,
+    "usd_2025_lead": 4335238.27,
+    "usd_2025_mine": 37470.75,
+    "usd_2025_natural": 918887109.09,
+    "usd_2025_not": 33631341.12,
+    "usd_2025_oil": 11157275666.44,
+    "usd_2025_phosphate": 15625874.73,
+    "usd_2025_potassium": 16568142.75,
+    "usd_2025_quartz": 57.6,
+    "usd_2025_soda": 20616449.93,
+    "usd_2025_sodium": 12298918.9,
+    "usd_2025_sulfur": 1011054.9299999999,
+    "usd_2025_wind": 28572570.19,
+    "usd_2025_zinc": 997416.38,
+    "usd_2025_vs_2024": -6.5113201505852425,
+    "ytd_2026_vs_2025": 83.0060479255741,
+    "held_to": "2026-08",
+    "ytd_by_type": {
+     "2025_bonus": 133640758.23,
+     "2026_bonus": 4997788405.8,
+     "2025_civil": 3055675.88,
+     "2026_civil": 1144168.22,
+     "2025_inspection": 17391794.68,
+     "2026_inspection": 15497378.82,
+     "2025_other": 95429891.38,
+     "2026_other": 196516594.47,
+     "2025_rents": 89706711.13,
+     "2026_rents": 89904058.54,
+     "2025_royalties": 8722639386.25,
+     "2026_royalties": 11282908967.07
+    }
+   },
+   "spec": [
+    [
+     "sum",
+     "usd_2024",
+     "y2024"
+    ],
+    [
+     "sum",
+     "usd_2025",
+     "y2025"
+    ],
+    [
+     "sum",
+     "ytd_2025",
+     "ytd2025"
+    ],
+    [
+     "sum",
+     "ytd_2026",
+     "ytd2026"
+    ],
+    [
+     "sum",
+     "ytd_2025_bonus",
+     "rt2025_bonus"
+    ],
+    [
+     "sum",
+     "ytd_2026_bonus",
+     "rt2026_bonus"
+    ],
+    [
+     "sum",
+     "ytd_2025_civil",
+     "rt2025_civil"
+    ],
+    [
+     "sum",
+     "ytd_2026_civil",
+     "rt2026_civil"
+    ],
+    [
+     "sum",
+     "ytd_2025_inspection",
+     "rt2025_inspection"
+    ],
+    [
+     "sum",
+     "ytd_2026_inspection",
+     "rt2026_inspection"
+    ],
+    [
+     "sum",
+     "ytd_2025_other",
+     "rt2025_other"
+    ],
+    [
+     "sum",
+     "ytd_2026_other",
+     "rt2026_other"
+    ],
+    [
+     "sum",
+     "ytd_2025_rents",
+     "rt2025_rents"
+    ],
+    [
+     "sum",
+     "ytd_2026_rents",
+     "rt2026_rents"
+    ],
+    [
+     "sum",
+     "ytd_2025_royalties",
+     "rt2025_royalties"
+    ],
+    [
+     "sum",
+     "ytd_2026_royalties",
+     "rt2026_royalties"
+    ],
+    [
+     "sum",
+     "usd_2025_carbon",
+     "c2025_carbon"
+    ],
+    [
+     "sum",
+     "usd_2025_clay",
+     "c2025_clay"
+    ],
+    [
+     "sum",
+     "usd_2025_coal",
+     "c2025_coal"
+    ],
+    [
+     "sum",
+     "usd_2025_copper",
+     "c2025_copper"
+    ],
+    [
+     "sum",
+     "usd_2025_gas",
+     "c2025_gas"
+    ],
+    [
+     "sum",
+     "usd_2025_geothermal",
+     "c2025_geothermal"
+    ],
+    [
+     "sum",
+     "usd_2025_gilsonite",
+     "c2025_gilsonite"
+    ],
+    [
+     "sum",
+     "usd_2025_gold",
+     "c2025_gold"
+    ],
+    [
+     "sum",
+     "usd_2025_hardrock",
+     "c2025_hardrock"
+    ],
+    [
+     "sum",
+     "usd_2025_lead",
+     "c2025_lead"
+    ],
+    [
+     "sum",
+     "usd_2025_mine",
+     "c2025_mine"
+    ],
+    [
+     "sum",
+     "usd_2025_natural",
+     "c2025_natural"
+    ],
+    [
+     "sum",
+     "usd_2025_not",
+     "c2025_not"
+    ],
+    [
+     "sum",
+     "usd_2025_oil",
+     "c2025_oil"
+    ],
+    [
+     "sum",
+     "usd_2025_phosphate",
+     "c2025_phosphate"
+    ],
+    [
+     "sum",
+     "usd_2025_potassium",
+     "c2025_potassium"
+    ],
+    [
+     "sum",
+     "usd_2025_quartz",
+     "c2025_quartz"
+    ],
+    [
+     "sum",
+     "usd_2025_soda",
+     "c2025_soda"
+    ],
+    [
+     "sum",
+     "usd_2025_sodium",
+     "c2025_sodium"
+    ],
+    [
+     "sum",
+     "usd_2025_sulfur",
+     "c2025_sulfur"
+    ],
+    [
+     "sum",
+     "usd_2025_wind",
+     "c2025_wind"
+    ],
+    [
+     "sum",
+     "usd_2025_zinc",
+     "c2025_zinc"
+    ],
+    [
+     "pct",
+     "usd_2025_vs_2024",
+     "usd_2025",
+     "usd_2024"
+    ],
+    [
+     "pct",
+     "ytd_2026_vs_2025",
+     "ytd_2026",
+     "ytd_2025"
+    ]
+   ],
+   "tables": [
+    "onrr_revenue_monthly"
+   ],
+   "careful": "ONRR, revenue collected (royalties, rents, bonuses and the rest), federal onshore and offshore land, each commodity summed over the counties and offshore regions; Native American land is left out (its revenue goes to the tribes and owners). Each month as ONRR publishes it, held to 2026-08; a correction can be negative.",
+   "note": ""
+  },
+  {
+   "id": "q371",
+   "question": "How many fires, injuries and spills were there on offshore oil and gas platforms in 2025, against 2010?",
+   "status": "answered",
+   "sentence": "2010 and 2025 are not held. In 2024 operators reported 1,042 incidents offshore, 160 of them fires, and 223 people injured, against 503 incidents, 77 fires and 168 injured in 2018. Deaths in the six years held: 19.",
+   "figures": {
+    "n_2018": 503,
+    "fires_2018": 77,
+    "injuries_2018": 168.0,
+    "deaths_2018": 1.0,
+    "n_2020": 687,
+    "fires_2020": 87,
+    "injuries_2020": 160.0,
+    "deaths_2020": 6.0,
+    "n_2021": 773,
+    "fires_2021": 117,
+    "injuries_2021": 164.0,
+    "deaths_2021": 8.0,
+    "n_2022": 870,
+    "fires_2022": 126,
+    "injuries_2022": 199.0,
+    "deaths_2022": 1.0,
+    "n_2023": 943,
+    "fires_2023": 149,
+    "injuries_2023": 203.0,
+    "n_2024": 1042,
+    "fires_2024": 160,
+    "injuries_2024": 223.0,
+    "deaths_2024": 3.0,
+    "years_held": [
+     "2018",
+     "2020",
+     "2021",
+     "2022",
+     "2023",
+     "2024"
+    ]
+   },
+   "spec": [
+    [
+     "count",
+     "n_2018",
+     "n2018"
+    ],
+    [
+     "count",
+     "fires_2018",
+     "fire2018"
+    ],
+    [
+     "sum",
+     "injuries_2018",
+     "inj2018"
+    ],
+    [
+     "sum",
+     "deaths_2018",
+     "fat2018"
+    ],
+    [
+     "count",
+     "n_2020",
+     "n2020"
+    ],
+    [
+     "count",
+     "fires_2020",
+     "fire2020"
+    ],
+    [
+     "sum",
+     "injuries_2020",
+     "inj2020"
+    ],
+    [
+     "sum",
+     "deaths_2020",
+     "fat2020"
+    ],
+    [
+     "count",
+     "n_2021",
+     "n2021"
+    ],
+    [
+     "count",
+     "fires_2021",
+     "fire2021"
+    ],
+    [
+     "sum",
+     "injuries_2021",
+     "inj2021"
+    ],
+    [
+     "sum",
+     "deaths_2021",
+     "fat2021"
+    ],
+    [
+     "count",
+     "n_2022",
+     "n2022"
+    ],
+    [
+     "count",
+     "fires_2022",
+     "fire2022"
+    ],
+    [
+     "sum",
+     "injuries_2022",
+     "inj2022"
+    ],
+    [
+     "sum",
+     "deaths_2022",
+     "fat2022"
+    ],
+    [
+     "count",
+     "n_2023",
+     "n2023"
+    ],
+    [
+     "count",
+     "fires_2023",
+     "fire2023"
+    ],
+    [
+     "sum",
+     "injuries_2023",
+     "inj2023"
+    ],
+    [
+     "count",
+     "n_2024",
+     "n2024"
+    ],
+    [
+     "count",
+     "fires_2024",
+     "fire2024"
+    ],
+    [
+     "sum",
+     "injuries_2024",
+     "inj2024"
+    ],
+    [
+     "sum",
+     "deaths_2024",
+     "fat2024"
+    ]
+   ],
+   "tables": [
+    "bsee_offshore_incidents"
+   ],
+   "careful": "BSEE, offshore incidents for public use, the years the table holds (2018, 2020, 2021, 2022, 2023, 2024): incidents, fires, injuries and deaths as reported. Refused in part: 2010 and 2025 are not held, and the table has no spill volumes, so spills are not answered. More incidents may mean more reported, not more dangerous; the table cannot tell.",
+   "note": ""
+  },
+  {
+   "id": "q372",
+   "question": "How many wind turbines stand in the US, and which state has the most?",
+   "status": "answered",
+   "sentence": "77,839 turbines, 160 GW, in 47 states and territories. Texas has the most by far, 19,943 (26%), then Iowa (6,514), Oklahoma (5,849) and California (4,947).",
+   "figures": {
+    "n": 77839,
+    "mw": 159586.768,
+    "n_AK": 144,
+    "n_AR": 63,
+    "n_AZ": 537,
+    "n_CA": 4947,
+    "n_CO": 3320,
+    "n_CT": 3,
+    "n_DE": 1,
+    "n_GU": 1,
+    "n_HI": 128,
+    "n_IA": 6514,
+    "n_ID": 588,
+    "n_IL": 3951,
+    "n_IN": 1762,
+    "n_KS": 4415,
+    "n_KY": 1,
+    "n_MA": 91,
+    "n_MD": 90,
+    "n_ME": 466,
+    "n_MI": 1713,
+    "n_MN": 2726,
+    "n_MO": 1107,
+    "n_MS": 41,
+    "n_MT": 1031,
+    "n_NC": 152,
+    "n_ND": 2334,
+    "n_NE": 1505,
+    "n_NH": 84,
+    "n_NJ": 6,
+    "n_NM": 2866,
+    "n_NV": 68,
+    "n_NY": 1461,
+    "n_OH": 525,
+    "n_OK": 5849,
+    "n_OR": 2187,
+    "n_PA": 814,
+    "n_PR": 63,
+    "n_RI": 35,
+    "n_SD": 1502,
+    "n_TN": 15,
+    "n_TX": 19943,
+    "n_UT": 208,
+    "n_VA": 15,
+    "n_VT": 73,
+    "n_WA": 1825,
+    "n_WI": 480,
+    "n_WV": 367,
+    "n_WY": 1698,
+    "mw_AK": 67.95,
+    "mw_AR": 144.1,
+    "mw_AZ": 1234.86,
+    "mw_CA": 6022.631,
+    "mw_CO": 5385.02,
+    "mw_CT": 5.8,
+    "mw_DE": 2.0,
+    "mw_GU": 0.275,
+    "mw_HI": 236.46,
+    "mw_IA": 13654.495,
+    "mw_ID": 1132.3,
+    "mw_IL": 8478.853,
+    "mw_IN": 3622.48,
+    "mw_KS": 9696.635,
+    "mw_KY": 0.0,
+    "mw_MA": 122.87,
+    "mw_MD": 240.35,
+    "mw_ME": 1216.0,
+    "mw_MI": 3731.87,
+    "mw_MN": 4824.13,
+    "mw_MO": 2433.21,
+    "mw_MS": 184.5,
+    "mw_MT": 2138.38,
+    "mw_NC": 397.0,
+    "mw_ND": 4942.02,
+    "mw_NE": 3442.83,
+    "mw_NH": 214.15,
+    "mw_NJ": 9.0,
+    "mw_NM": 4322.2699999999995,
+    "mw_NV": 151.79999999999998,
+    "mw_NY": 2854.26,
+    "mw_OH": 1108.38,
+    "mw_OK": 12941.975,
+    "mw_OR": 4299.38,
+    "mw_PA": 1546.8,
+    "mw_PR": 128.525,
+    "mw_RI": 79.385,
+    "mw_SD": 3614.274,
+    "mw_TN": 27.0,
+    "mw_TX": 43928.365,
+    "mw_UT": 390.675,
+    "mw_VA": 0.0,
+    "mw_VT": 149.6,
+    "mw_WA": 3395.45,
+    "mw_WI": 827.77,
+    "mw_WV": 602.0,
+    "mw_WY": 4630.69,
+    "rank": "TX,IA,OK,CA,KS,IL,CO,NM,MN,ND,OR,WA,IN,MI,WY,NE,SD,NY,MO,MT,PA,ID,AZ,OH,WI,ME,WV,UT,NC,AK,HI,MA,MD,NH,VT,NV,AR,PR,MS,RI,TN,VA,NJ,CT,DE,GU,KY",
+    "top5": {
+     "TX": 19943,
+     "IA": 6514,
+     "OK": 5849,
+     "CA": 4947,
+     "KS": 4415
+    },
+    "n_states": 47,
+    "tx_share": 25.62083274451111
+   },
+   "spec": [
+    [
+     "count",
+     "n",
+     "all"
+    ],
+    [
+     "sum",
+     "mw",
+     "all"
+    ],
+    [
+     "count",
+     "n_AK",
+     "s_AK"
+    ],
+    [
+     "count",
+     "n_AR",
+     "s_AR"
+    ],
+    [
+     "count",
+     "n_AZ",
+     "s_AZ"
+    ],
+    [
+     "count",
+     "n_CA",
+     "s_CA"
+    ],
+    [
+     "count",
+     "n_CO",
+     "s_CO"
+    ],
+    [
+     "count",
+     "n_CT",
+     "s_CT"
+    ],
+    [
+     "count",
+     "n_DE",
+     "s_DE"
+    ],
+    [
+     "count",
+     "n_GU",
+     "s_GU"
+    ],
+    [
+     "count",
+     "n_HI",
+     "s_HI"
+    ],
+    [
+     "count",
+     "n_IA",
+     "s_IA"
+    ],
+    [
+     "count",
+     "n_ID",
+     "s_ID"
+    ],
+    [
+     "count",
+     "n_IL",
+     "s_IL"
+    ],
+    [
+     "count",
+     "n_IN",
+     "s_IN"
+    ],
+    [
+     "count",
+     "n_KS",
+     "s_KS"
+    ],
+    [
+     "count",
+     "n_KY",
+     "s_KY"
+    ],
+    [
+     "count",
+     "n_MA",
+     "s_MA"
+    ],
+    [
+     "count",
+     "n_MD",
+     "s_MD"
+    ],
+    [
+     "count",
+     "n_ME",
+     "s_ME"
+    ],
+    [
+     "count",
+     "n_MI",
+     "s_MI"
+    ],
+    [
+     "count",
+     "n_MN",
+     "s_MN"
+    ],
+    [
+     "count",
+     "n_MO",
+     "s_MO"
+    ],
+    [
+     "count",
+     "n_MS",
+     "s_MS"
+    ],
+    [
+     "count",
+     "n_MT",
+     "s_MT"
+    ],
+    [
+     "count",
+     "n_NC",
+     "s_NC"
+    ],
+    [
+     "count",
+     "n_ND",
+     "s_ND"
+    ],
+    [
+     "count",
+     "n_NE",
+     "s_NE"
+    ],
+    [
+     "count",
+     "n_NH",
+     "s_NH"
+    ],
+    [
+     "count",
+     "n_NJ",
+     "s_NJ"
+    ],
+    [
+     "count",
+     "n_NM",
+     "s_NM"
+    ],
+    [
+     "count",
+     "n_NV",
+     "s_NV"
+    ],
+    [
+     "count",
+     "n_NY",
+     "s_NY"
+    ],
+    [
+     "count",
+     "n_OH",
+     "s_OH"
+    ],
+    [
+     "count",
+     "n_OK",
+     "s_OK"
+    ],
+    [
+     "count",
+     "n_OR",
+     "s_OR"
+    ],
+    [
+     "count",
+     "n_PA",
+     "s_PA"
+    ],
+    [
+     "count",
+     "n_PR",
+     "s_PR"
+    ],
+    [
+     "count",
+     "n_RI",
+     "s_RI"
+    ],
+    [
+     "count",
+     "n_SD",
+     "s_SD"
+    ],
+    [
+     "count",
+     "n_TN",
+     "s_TN"
+    ],
+    [
+     "count",
+     "n_TX",
+     "s_TX"
+    ],
+    [
+     "count",
+     "n_UT",
+     "s_UT"
+    ],
+    [
+     "count",
+     "n_VA",
+     "s_VA"
+    ],
+    [
+     "count",
+     "n_VT",
+     "s_VT"
+    ],
+    [
+     "count",
+     "n_WA",
+     "s_WA"
+    ],
+    [
+     "count",
+     "n_WI",
+     "s_WI"
+    ],
+    [
+     "count",
+     "n_WV",
+     "s_WV"
+    ],
+    [
+     "count",
+     "n_WY",
+     "s_WY"
+    ],
+    [
+     "sum",
+     "mw_AK",
+     "s_AK"
+    ],
+    [
+     "sum",
+     "mw_AR",
+     "s_AR"
+    ],
+    [
+     "sum",
+     "mw_AZ",
+     "s_AZ"
+    ],
+    [
+     "sum",
+     "mw_CA",
+     "s_CA"
+    ],
+    [
+     "sum",
+     "mw_CO",
+     "s_CO"
+    ],
+    [
+     "sum",
+     "mw_CT",
+     "s_CT"
+    ],
+    [
+     "sum",
+     "mw_DE",
+     "s_DE"
+    ],
+    [
+     "sum",
+     "mw_GU",
+     "s_GU"
+    ],
+    [
+     "sum",
+     "mw_HI",
+     "s_HI"
+    ],
+    [
+     "sum",
+     "mw_IA",
+     "s_IA"
+    ],
+    [
+     "sum",
+     "mw_ID",
+     "s_ID"
+    ],
+    [
+     "sum",
+     "mw_IL",
+     "s_IL"
+    ],
+    [
+     "sum",
+     "mw_IN",
+     "s_IN"
+    ],
+    [
+     "sum",
+     "mw_KS",
+     "s_KS"
+    ],
+    [
+     "sum",
+     "mw_KY",
+     "s_KY"
+    ],
+    [
+     "sum",
+     "mw_MA",
+     "s_MA"
+    ],
+    [
+     "sum",
+     "mw_MD",
+     "s_MD"
+    ],
+    [
+     "sum",
+     "mw_ME",
+     "s_ME"
+    ],
+    [
+     "sum",
+     "mw_MI",
+     "s_MI"
+    ],
+    [
+     "sum",
+     "mw_MN",
+     "s_MN"
+    ],
+    [
+     "sum",
+     "mw_MO",
+     "s_MO"
+    ],
+    [
+     "sum",
+     "mw_MS",
+     "s_MS"
+    ],
+    [
+     "sum",
+     "mw_MT",
+     "s_MT"
+    ],
+    [
+     "sum",
+     "mw_NC",
+     "s_NC"
+    ],
+    [
+     "sum",
+     "mw_ND",
+     "s_ND"
+    ],
+    [
+     "sum",
+     "mw_NE",
+     "s_NE"
+    ],
+    [
+     "sum",
+     "mw_NH",
+     "s_NH"
+    ],
+    [
+     "sum",
+     "mw_NJ",
+     "s_NJ"
+    ],
+    [
+     "sum",
+     "mw_NM",
+     "s_NM"
+    ],
+    [
+     "sum",
+     "mw_NV",
+     "s_NV"
+    ],
+    [
+     "sum",
+     "mw_NY",
+     "s_NY"
+    ],
+    [
+     "sum",
+     "mw_OH",
+     "s_OH"
+    ],
+    [
+     "sum",
+     "mw_OK",
+     "s_OK"
+    ],
+    [
+     "sum",
+     "mw_OR",
+     "s_OR"
+    ],
+    [
+     "sum",
+     "mw_PA",
+     "s_PA"
+    ],
+    [
+     "sum",
+     "mw_PR",
+     "s_PR"
+    ],
+    [
+     "sum",
+     "mw_RI",
+     "s_RI"
+    ],
+    [
+     "sum",
+     "mw_SD",
+     "s_SD"
+    ],
+    [
+     "sum",
+     "mw_TN",
+     "s_TN"
+    ],
+    [
+     "sum",
+     "mw_TX",
+     "s_TX"
+    ],
+    [
+     "sum",
+     "mw_UT",
+     "s_UT"
+    ],
+    [
+     "sum",
+     "mw_VA",
+     "s_VA"
+    ],
+    [
+     "sum",
+     "mw_VT",
+     "s_VT"
+    ],
+    [
+     "sum",
+     "mw_WA",
+     "s_WA"
+    ],
+    [
+     "sum",
+     "mw_WI",
+     "s_WI"
+    ],
+    [
+     "sum",
+     "mw_WV",
+     "s_WV"
+    ],
+    [
+     "sum",
+     "mw_WY",
+     "s_WY"
+    ]
+   ],
+   "tables": [
+    "uswtdb_wind_turbines"
+   ],
+   "careful": "USGS U.S. Wind Turbine Database, every utility-scale turbine on land and offshore as the database lists them (installed turbines; small single turbines are not in it); a turbine with no capacity given counts in the number and as zero in the megawatts.",
+   "note": ""
+  },
+  {
+   "id": "q373",
+   "question": "How much taller is a wind turbine built in 2025 than one built in 2005?",
+   "status": "answered",
+   "sentence": "About 59 meters taller: a turbine built in 2025 stood 174 meters to the tip of its blade on average (1,536 turbines), against 115 meters in 2005 (+51%); its rotor 144 meters across, against 81.",
+   "figures": {
+    "height_2005": 114.72518050541517,
+    "rotor_2005": 80.61823104693141,
+    "n_2005": 1108,
+    "height_2015": 133.55528341497552,
+    "rotor_2015": 102.2922323303009,
+    "n_2015": 4287,
+    "height_2025": 173.73528645833335,
+    "rotor_2025": 144.40755208333334,
+    "n_2025": 1536,
+    "height_2026": 180.0,
+    "rotor_2026": 150.0,
+    "n_2026": 1,
+    "height_2025_vs_2005": 51.436054136461195,
+    "height_gain_m": 59.01010595291818,
+    "newest_project_year": 2026
+   },
+   "spec": [
+    [
+     "mean",
+     "height_2005",
+     "h2005"
+    ],
+    [
+     "mean",
+     "rotor_2005",
+     "r2005"
+    ],
+    [
+     "count",
+     "n_2005",
+     "h2005"
+    ],
+    [
+     "mean",
+     "height_2015",
+     "h2015"
+    ],
+    [
+     "mean",
+     "rotor_2015",
+     "r2015"
+    ],
+    [
+     "count",
+     "n_2015",
+     "h2015"
+    ],
+    [
+     "mean",
+     "height_2025",
+     "h2025"
+    ],
+    [
+     "mean",
+     "rotor_2025",
+     "r2025"
+    ],
+    [
+     "count",
+     "n_2025",
+     "h2025"
+    ],
+    [
+     "mean",
+     "height_2026",
+     "h2026"
+    ],
+    [
+     "mean",
+     "rotor_2026",
+     "r2026"
+    ],
+    [
+     "count",
+     "n_2026",
+     "h2026"
+    ],
+    [
+     "pct",
+     "height_2025_vs_2005",
+     "height_2025",
+     "height_2005"
+    ],
+    [
+     "diff",
+     "height_gain_m",
+     "height_2025",
+     "height_2005"
+    ]
+   ],
+   "tables": [
+    "uswtdb_wind_turbines"
+   ],
+   "careful": "USGS U.S. Wind Turbine Database: each turbine's total height to the tip of the blade, meters, and rotor diameter, the mean over turbines by the project's year online, where the database gives a height. Refused in part: no table holds the Statue of Liberty's height, so that comparison is not made.",
+   "note": ""
+  },
+  {
+   "id": "q374",
+   "question": "What does a home solar system cost a watt now, against 2010?",
+   "status": "answered",
+   "sentence": "About 55% less, in dollars of each year: in the middle one of 10 states with enough systems, the median home system cost 55% less a watt in 2023 than in 2010 (from -69% to -38%). California: $4.15 a watt in 2023, against $6.72 in 2010.",
+   "figures": {
+    "usd_kw_2010_AZ": 6979.754902,
+    "usd_kw_2023_AZ": 2593.305055,
+    "chg_AZ": -62.845327788560226,
+    "usd_kw_2010_CA": 6723.677249,
+    "usd_kw_2023_CA": 4150.0,
+    "chg_CA": -38.27782259154064,
+    "usd_kw_2010_CO": 5599.82737,
+    "usd_kw_2023_CO": 3415.503416,
+    "chg_CO": -39.006987352897625,
+    "usd_kw_2010_FL": 6567.603049,
+    "usd_kw_2023_FL": 2403.229519,
+    "chg_FL": -63.407814067478974,
+    "usd_kw_2010_MA": 6789.601449,
+    "usd_kw_2023_MA": 3916.317332,
+    "chg_MA": -42.31889218509561,
+    "usd_kw_2010_MN": 7645.434783,
+    "usd_kw_2023_MN": 2390.558246,
+    "chg_MN": -68.73221322460923,
+    "usd_kw_2010_NH": 6056.708295,
+    "usd_kw_2023_NH": 3519.179894,
+    "chg_NH": -41.8961633515487,
+    "usd_kw_2010_NY": 7206.777778,
+    "usd_kw_2023_NY": 2860.677083,
+    "chg_NY": -60.30574035829525,
+    "usd_kw_2010_OR": 6320.527893,
+    "usd_kw_2023_OR": 2886.130137,
+    "chg_OR": -54.337198002141626,
+    "usd_kw_2010_TX": 5773.369565,
+    "usd_kw_2023_TX": 2519.363583,
+    "chg_TX": -56.362336506687846,
+    "states": [
+     "AZ",
+     "CA",
+     "CO",
+     "FL",
+     "MA",
+     "MN",
+     "NH",
+     "NY",
+     "OR",
+     "TX"
+    ],
+    "median_change_pct": -55.349767254414736,
+    "range_change_pct": [
+     -68.73221322460923,
+     -38.27782259154064
+    ],
+    "ca": [
+     6723.677249,
+     4150.0
+    ]
+   },
+   "spec": [
+    [
+     "val",
+     "usd_kw_2010_AZ",
+     "p2010_AZ"
+    ],
+    [
+     "val",
+     "usd_kw_2023_AZ",
+     "p2023_AZ"
+    ],
+    [
+     "pct",
+     "chg_AZ",
+     "usd_kw_2023_AZ",
+     "usd_kw_2010_AZ"
+    ],
+    [
+     "val",
+     "usd_kw_2010_CA",
+     "p2010_CA"
+    ],
+    [
+     "val",
+     "usd_kw_2023_CA",
+     "p2023_CA"
+    ],
+    [
+     "pct",
+     "chg_CA",
+     "usd_kw_2023_CA",
+     "usd_kw_2010_CA"
+    ],
+    [
+     "val",
+     "usd_kw_2010_CO",
+     "p2010_CO"
+    ],
+    [
+     "val",
+     "usd_kw_2023_CO",
+     "p2023_CO"
+    ],
+    [
+     "pct",
+     "chg_CO",
+     "usd_kw_2023_CO",
+     "usd_kw_2010_CO"
+    ],
+    [
+     "val",
+     "usd_kw_2010_FL",
+     "p2010_FL"
+    ],
+    [
+     "val",
+     "usd_kw_2023_FL",
+     "p2023_FL"
+    ],
+    [
+     "pct",
+     "chg_FL",
+     "usd_kw_2023_FL",
+     "usd_kw_2010_FL"
+    ],
+    [
+     "val",
+     "usd_kw_2010_MA",
+     "p2010_MA"
+    ],
+    [
+     "val",
+     "usd_kw_2023_MA",
+     "p2023_MA"
+    ],
+    [
+     "pct",
+     "chg_MA",
+     "usd_kw_2023_MA",
+     "usd_kw_2010_MA"
+    ],
+    [
+     "val",
+     "usd_kw_2010_MN",
+     "p2010_MN"
+    ],
+    [
+     "val",
+     "usd_kw_2023_MN",
+     "p2023_MN"
+    ],
+    [
+     "pct",
+     "chg_MN",
+     "usd_kw_2023_MN",
+     "usd_kw_2010_MN"
+    ],
+    [
+     "val",
+     "usd_kw_2010_NH",
+     "p2010_NH"
+    ],
+    [
+     "val",
+     "usd_kw_2023_NH",
+     "p2023_NH"
+    ],
+    [
+     "pct",
+     "chg_NH",
+     "usd_kw_2023_NH",
+     "usd_kw_2010_NH"
+    ],
+    [
+     "val",
+     "usd_kw_2010_NY",
+     "p2010_NY"
+    ],
+    [
+     "val",
+     "usd_kw_2023_NY",
+     "p2023_NY"
+    ],
+    [
+     "pct",
+     "chg_NY",
+     "usd_kw_2023_NY",
+     "usd_kw_2010_NY"
+    ],
+    [
+     "val",
+     "usd_kw_2010_OR",
+     "p2010_OR"
+    ],
+    [
+     "val",
+     "usd_kw_2023_OR",
+     "p2023_OR"
+    ],
+    [
+     "pct",
+     "chg_OR",
+     "usd_kw_2023_OR",
+     "usd_kw_2010_OR"
+    ],
+    [
+     "val",
+     "usd_kw_2010_TX",
+     "p2010_TX"
+    ],
+    [
+     "val",
+     "usd_kw_2023_TX",
+     "p2023_TX"
+    ],
+    [
+     "pct",
+     "chg_TX",
+     "usd_kw_2023_TX",
+     "usd_kw_2010_TX"
+    ]
+   ],
+   "tables": [
+    "lbnl_tracking_the_sun"
+   ],
+   "careful": "Berkeley Lab, Tracking the Sun, the 2024 public data file: the median installed price of home systems over their DC size, dollars a kW (a thousand watts), by state and year installed, unscreened (not Berkeley Lab's own reported figure), in dollars of each year; 2023 is the last full year in the file (2024 holds few systems). States with 100 priced systems or more in both 2010 and 2023. The file holds 27 states; no national median can be made from state medians.",
+   "note": ""
+  },
+  {
+   "id": "q375",
+   "question": "How many American homes let the utility switch something off on a hot day, and what do they save the grid?",
+   "status": "answered",
+   "sentence": "About one home in 13: 11.5 million homes were enrolled in 2025 (7.9% of home accounts), against 8.1 million in 2015. Together they could cut 10.6 GW at the peak and did cut 5.0 GW; they were paid $306 million, about $27 a home.",
+   "figures": {
+    "enrolled_2015": 8122922.0,
+    "potential_mw_2015": 8668.9,
+    "actual_mw_2015": 3430.3,
+    "incentives_2015": 319049000.0,
+    "homes_2015": 129811667.41666667,
+    "share_2015": 6.25746680683734,
+    "usd_per_enrolled_2015": 39.27761463177906,
+    "enrolled_2025": 11487568.0,
+    "potential_mw_2025": 10586.226,
+    "actual_mw_2025": 4977.216,
+    "incentives_2025": 306240555.0,
+    "homes_2025": 144800862.0,
+    "share_2025": 7.933356087341524,
+    "usd_per_enrolled_2025": 26.65843240275052
+   },
+   "spec": [
+    [
+     "sum",
+     "enrolled_2015",
+     "customers2015"
+    ],
+    [
+     "sum",
+     "potential_mw_2015",
+     "potential2015"
+    ],
+    [
+     "sum",
+     "actual_mw_2015",
+     "actual2015"
+    ],
+    [
+     "sum",
+     "incentives_2015",
+     "customer2015"
+    ],
+    [
+     "mean",
+     "homes_2015",
+     "h2015"
+    ],
+    [
+     "share",
+     "share_2015",
+     "enrolled_2015",
+     "homes_2015"
+    ],
+    [
+     "ratio",
+     "usd_per_enrolled_2015",
+     "incentives_2015",
+     "enrolled_2015"
+    ],
+    [
+     "sum",
+     "enrolled_2025",
+     "customers2025"
+    ],
+    [
+     "sum",
+     "potential_mw_2025",
+     "potential2025"
+    ],
+    [
+     "sum",
+     "actual_mw_2025",
+     "actual2025"
+    ],
+    [
+     "sum",
+     "incentives_2025",
+     "customer2025"
+    ],
+    [
+     "mean",
+     "homes_2025",
+     "h2025"
+    ],
+    [
+     "share",
+     "share_2025",
+     "enrolled_2025",
+     "homes_2025"
+    ],
+    [
+     "ratio",
+     "usd_per_enrolled_2025",
+     "incentives_2025",
+     "enrolled_2025"
+    ]
+   ],
+   "tables": [
+    "eia861_demand_response",
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "EIA-861, demand response programs: homes enrolled, the peak savings they could give and gave (MW), and the incentives paid, summed over utilities, 2015 and 2025; against the year's average home accounts (EIA-861M). A home in two programs may count twice; what is switched off (air conditioner, water heater, thermostat) is not in the table.",
+   "note": ""
+  },
+  {
+   "id": "q376",
+   "question": "How many American homes have a smart meter, state by state?",
+   "status": "answered",
+   "sentence": "Most: 84 million of the 137 million home meters in 2019 were smart meters (61%), against 39% in 2013. Over 90% in 6 states; under half in 25, the fewest in Rhode Island (0%) and West Virginia (2%).",
+   "figures": {
+    "ami_2013": 47321995.0,
+    "all_2013": 121872759.0,
+    "share_2013": 38.8290175657712,
+    "ami_2019": 83539594.0,
+    "all_2019": 137069095.0,
+    "share_2019": 60.94706760849336,
+    "ami_AK": 197206.0,
+    "all_AK": 287026.0,
+    "sh_AK": 68.70666768864145,
+    "ami_AL": 1782479.0,
+    "all_AL": 2249848.0,
+    "sh_AL": 79.22664108864244,
+    "ami_AR": 645497.0,
+    "all_AR": 1429122.0,
+    "sh_AR": 45.16738249078805,
+    "ami_AZ": 2453258.0,
+    "all_AZ": 2938084.0,
+    "sh_AZ": 83.4985657319532,
+    "ami_CA": 11615373.0,
+    "all_CA": 13784218.0,
+    "sh_CA": 84.265737816973,
+    "ami_CO": 730278.0,
+    "all_CO": 2519633.0,
+    "sh_CO": 28.98350672498733,
+    "ami_CT": 271418.0,
+    "all_CT": 1533830.0,
+    "sh_CT": 17.695442128527933,
+    "ami_DC": 288218.0,
+    "all_DC": 289415.0,
+    "sh_DC": 99.58640706252268,
+    "ami_DE": 343168.0,
+    "all_DE": 444233.0,
+    "sh_DE": 77.24955147411382,
+    "ami_FL": 7176534.0,
+    "all_FL": 9677371.0,
+    "sh_FL": 74.15788854224975,
+    "ami_GA": 3944074.0,
+    "all_GA": 4421032.0,
+    "sh_GA": 89.21161393991267,
+    "ami_HI": 27676.0,
+    "all_HI": 439019.0,
+    "sh_HI": 6.3040551775663465,
+    "ami_IA": 618055.0,
+    "all_IA": 1403979.0,
+    "sh_IA": 44.02166983979105,
+    "ami_ID": 543246.0,
+    "all_ID": 766074.0,
+    "sh_ID": 70.91299273960479,
+    "ami_IL": 4971193.0,
+    "all_IL": 5355307.0,
+    "sh_IL": 92.82741400259593,
+    "ami_IN": 1587745.0,
+    "all_IN": 2923629.0,
+    "sh_IN": 54.30733516461904,
+    "ami_KS": 1111103.0,
+    "all_KS": 1286223.0,
+    "sh_KS": 86.38494257994142,
+    "ami_KY": 869026.0,
+    "all_KY": 2009073.0,
+    "sh_KY": 43.25507335970371,
+    "ami_LA": 744878.0,
+    "all_LA": 2109989.0,
+    "sh_LA": 35.302458922771635,
+    "ami_MA": 153289.0,
+    "all_MA": 3002152.0,
+    "sh_MA": 5.10597065038679,
+    "ami_MD": 2077050.0,
+    "all_MD": 2386875.0,
+    "sh_MD": 87.01963864886095,
+    "ami_ME": 668929.0,
+    "all_ME": 722349.0,
+    "sh_ME": 92.60468277799235,
+    "ami_MI": 4336436.0,
+    "all_MI": 4764134.0,
+    "sh_MI": 91.02254470592138,
+    "ami_MN": 835209.0,
+    "all_MN": 2577784.0,
+    "sh_MN": 32.400270930380515,
+    "ami_MO": 1164668.0,
+    "all_MO": 2837416.0,
+    "sh_MO": 41.04678341138557,
+    "ami_MS": 654202.0,
+    "all_MS": 1295514.0,
+    "sh_MS": 50.49748593994353,
+    "ami_MT": 131060.0,
+    "all_MT": 516890.0,
+    "sh_MT": 25.35549149722378,
+    "ami_NC": 2843840.0,
+    "all_NC": 4660748.0,
+    "sh_NC": 61.01681532663855,
+    "ami_ND": 109720.0,
+    "all_ND": 417083.0,
+    "sh_ND": 26.306514530680943,
+    "ami_NE": 215892.0,
+    "all_NE": 865542.0,
+    "sh_NE": 24.94298370269727,
+    "ami_NH": 140676.0,
+    "all_NH": 638016.0,
+    "sh_NH": 22.04897682816732,
+    "ami_NJ": 87369.0,
+    "all_NJ": 3109693.0,
+    "sh_NJ": 2.8095699479016094,
+    "ami_NM": 108834.0,
+    "all_NM": 921854.0,
+    "sh_NM": 11.80599097037058,
+    "ami_NV": 1176552.0,
+    "all_NV": 1223221.0,
+    "sh_NV": 96.1847450297207,
+    "ami_NY": 564270.0,
+    "all_NY": 7246970.0,
+    "sh_NY": 7.786288614414024,
+    "ami_OH": 1912945.0,
+    "all_OH": 5029346.0,
+    "sh_OH": 38.0356610978843,
+    "ami_OK": 1554176.0,
+    "all_OK": 1796414.0,
+    "sh_OK": 86.51546915132036,
+    "ami_OR": 1594364.0,
+    "all_OR": 1787064.0,
+    "sh_OR": 89.21695026031524,
+    "ami_PA": 5369299.0,
+    "all_PA": 5493944.0,
+    "sh_PA": 97.73122914976928,
+    "ami_RI": 1278.0,
+    "all_RI": 502187.0,
+    "sh_RI": 0.25448687441132484,
+    "ami_SC": 1117886.0,
+    "all_SC": 2344282.0,
+    "sh_SC": 47.68564532765256,
+    "ami_SD": 214398.0,
+    "all_SD": 418029.0,
+    "sh_SD": 51.287829313277314,
+    "ami_TN": 2530536.0,
+    "all_TN": 2929154.0,
+    "sh_TN": 86.39136078198688,
+    "ami_TX": 9713074.0,
+    "all_TX": 11487657.0,
+    "sh_TX": 84.5522633553561,
+    "ami_UT": 118274.0,
+    "all_UT": 1124046.0,
+    "sh_UT": 10.522167242265885,
+    "ami_VA": 1161913.0,
+    "all_VA": 3482622.0,
+    "sh_VA": 33.3631671769144,
+    "ami_VT": 258355.0,
+    "all_VT": 332796.0,
+    "sh_VT": 77.63164220723807,
+    "ami_WA": 1190537.0,
+    "all_WA": 3184689.0,
+    "sh_WA": 37.383147930614264,
+    "ami_WI": 1507432.0,
+    "all_WI": 2962926.0,
+    "sh_WI": 50.87646468389693,
+    "ami_WV": 15862.0,
+    "all_WV": 864398.0,
+    "sh_WV": 1.8350343244662761,
+    "ami_WY": 90844.0,
+    "all_WY": 276195.0,
+    "sh_WY": 32.891254367385365,
+    "rank": "DC,PA,NV,IL,ME,MI,OR,GA,MD,OK,TN,KS,TX,CA,AZ,AL,VT,DE,FL,ID,AK,NC,IN,SD,WI,MS,SC,AR,IA,KY,MO,OH,WA,LA,VA,WY,MN,CO,ND,MT,NE,NH,CT,NM,UT,NY,HI,MA,NJ,WV,RI",
+    "bottom5": {
+     "HI": 6.3040551775663465,
+     "MA": 5.10597065038679,
+     "NJ": 2.8095699479016094,
+     "WV": 1.8350343244662761,
+     "RI": 0.25448687441132484
+    },
+    "n_over_90": 6,
+    "n_under_50": 25,
+    "year": "2019"
+   },
+   "spec": [
+    [
+     "sum",
+     "ami_2013",
+     "ami2013"
+    ],
+    [
+     "sum",
+     "all_2013",
+     "all2013"
+    ],
+    [
+     "share",
+     "share_2013",
+     "ami_2013",
+     "all_2013"
+    ],
+    [
+     "sum",
+     "ami_2019",
+     "ami2019"
+    ],
+    [
+     "sum",
+     "all_2019",
+     "all2019"
+    ],
+    [
+     "share",
+     "share_2019",
+     "ami_2019",
+     "all_2019"
+    ],
+    [
+     "sum",
+     "ami_AK",
+     "ami_AK"
+    ],
+    [
+     "sum",
+     "all_AK",
+     "all_AK"
+    ],
+    [
+     "share",
+     "sh_AK",
+     "ami_AK",
+     "all_AK"
+    ],
+    [
+     "sum",
+     "ami_AL",
+     "ami_AL"
+    ],
+    [
+     "sum",
+     "all_AL",
+     "all_AL"
+    ],
+    [
+     "share",
+     "sh_AL",
+     "ami_AL",
+     "all_AL"
+    ],
+    [
+     "sum",
+     "ami_AR",
+     "ami_AR"
+    ],
+    [
+     "sum",
+     "all_AR",
+     "all_AR"
+    ],
+    [
+     "share",
+     "sh_AR",
+     "ami_AR",
+     "all_AR"
+    ],
+    [
+     "sum",
+     "ami_AZ",
+     "ami_AZ"
+    ],
+    [
+     "sum",
+     "all_AZ",
+     "all_AZ"
+    ],
+    [
+     "share",
+     "sh_AZ",
+     "ami_AZ",
+     "all_AZ"
+    ],
+    [
+     "sum",
+     "ami_CA",
+     "ami_CA"
+    ],
+    [
+     "sum",
+     "all_CA",
+     "all_CA"
+    ],
+    [
+     "share",
+     "sh_CA",
+     "ami_CA",
+     "all_CA"
+    ],
+    [
+     "sum",
+     "ami_CO",
+     "ami_CO"
+    ],
+    [
+     "sum",
+     "all_CO",
+     "all_CO"
+    ],
+    [
+     "share",
+     "sh_CO",
+     "ami_CO",
+     "all_CO"
+    ],
+    [
+     "sum",
+     "ami_CT",
+     "ami_CT"
+    ],
+    [
+     "sum",
+     "all_CT",
+     "all_CT"
+    ],
+    [
+     "share",
+     "sh_CT",
+     "ami_CT",
+     "all_CT"
+    ],
+    [
+     "sum",
+     "ami_DC",
+     "ami_DC"
+    ],
+    [
+     "sum",
+     "all_DC",
+     "all_DC"
+    ],
+    [
+     "share",
+     "sh_DC",
+     "ami_DC",
+     "all_DC"
+    ],
+    [
+     "sum",
+     "ami_DE",
+     "ami_DE"
+    ],
+    [
+     "sum",
+     "all_DE",
+     "all_DE"
+    ],
+    [
+     "share",
+     "sh_DE",
+     "ami_DE",
+     "all_DE"
+    ],
+    [
+     "sum",
+     "ami_FL",
+     "ami_FL"
+    ],
+    [
+     "sum",
+     "all_FL",
+     "all_FL"
+    ],
+    [
+     "share",
+     "sh_FL",
+     "ami_FL",
+     "all_FL"
+    ],
+    [
+     "sum",
+     "ami_GA",
+     "ami_GA"
+    ],
+    [
+     "sum",
+     "all_GA",
+     "all_GA"
+    ],
+    [
+     "share",
+     "sh_GA",
+     "ami_GA",
+     "all_GA"
+    ],
+    [
+     "sum",
+     "ami_HI",
+     "ami_HI"
+    ],
+    [
+     "sum",
+     "all_HI",
+     "all_HI"
+    ],
+    [
+     "share",
+     "sh_HI",
+     "ami_HI",
+     "all_HI"
+    ],
+    [
+     "sum",
+     "ami_IA",
+     "ami_IA"
+    ],
+    [
+     "sum",
+     "all_IA",
+     "all_IA"
+    ],
+    [
+     "share",
+     "sh_IA",
+     "ami_IA",
+     "all_IA"
+    ],
+    [
+     "sum",
+     "ami_ID",
+     "ami_ID"
+    ],
+    [
+     "sum",
+     "all_ID",
+     "all_ID"
+    ],
+    [
+     "share",
+     "sh_ID",
+     "ami_ID",
+     "all_ID"
+    ],
+    [
+     "sum",
+     "ami_IL",
+     "ami_IL"
+    ],
+    [
+     "sum",
+     "all_IL",
+     "all_IL"
+    ],
+    [
+     "share",
+     "sh_IL",
+     "ami_IL",
+     "all_IL"
+    ],
+    [
+     "sum",
+     "ami_IN",
+     "ami_IN"
+    ],
+    [
+     "sum",
+     "all_IN",
+     "all_IN"
+    ],
+    [
+     "share",
+     "sh_IN",
+     "ami_IN",
+     "all_IN"
+    ],
+    [
+     "sum",
+     "ami_KS",
+     "ami_KS"
+    ],
+    [
+     "sum",
+     "all_KS",
+     "all_KS"
+    ],
+    [
+     "share",
+     "sh_KS",
+     "ami_KS",
+     "all_KS"
+    ],
+    [
+     "sum",
+     "ami_KY",
+     "ami_KY"
+    ],
+    [
+     "sum",
+     "all_KY",
+     "all_KY"
+    ],
+    [
+     "share",
+     "sh_KY",
+     "ami_KY",
+     "all_KY"
+    ],
+    [
+     "sum",
+     "ami_LA",
+     "ami_LA"
+    ],
+    [
+     "sum",
+     "all_LA",
+     "all_LA"
+    ],
+    [
+     "share",
+     "sh_LA",
+     "ami_LA",
+     "all_LA"
+    ],
+    [
+     "sum",
+     "ami_MA",
+     "ami_MA"
+    ],
+    [
+     "sum",
+     "all_MA",
+     "all_MA"
+    ],
+    [
+     "share",
+     "sh_MA",
+     "ami_MA",
+     "all_MA"
+    ],
+    [
+     "sum",
+     "ami_MD",
+     "ami_MD"
+    ],
+    [
+     "sum",
+     "all_MD",
+     "all_MD"
+    ],
+    [
+     "share",
+     "sh_MD",
+     "ami_MD",
+     "all_MD"
+    ],
+    [
+     "sum",
+     "ami_ME",
+     "ami_ME"
+    ],
+    [
+     "sum",
+     "all_ME",
+     "all_ME"
+    ],
+    [
+     "share",
+     "sh_ME",
+     "ami_ME",
+     "all_ME"
+    ],
+    [
+     "sum",
+     "ami_MI",
+     "ami_MI"
+    ],
+    [
+     "sum",
+     "all_MI",
+     "all_MI"
+    ],
+    [
+     "share",
+     "sh_MI",
+     "ami_MI",
+     "all_MI"
+    ],
+    [
+     "sum",
+     "ami_MN",
+     "ami_MN"
+    ],
+    [
+     "sum",
+     "all_MN",
+     "all_MN"
+    ],
+    [
+     "share",
+     "sh_MN",
+     "ami_MN",
+     "all_MN"
+    ],
+    [
+     "sum",
+     "ami_MO",
+     "ami_MO"
+    ],
+    [
+     "sum",
+     "all_MO",
+     "all_MO"
+    ],
+    [
+     "share",
+     "sh_MO",
+     "ami_MO",
+     "all_MO"
+    ],
+    [
+     "sum",
+     "ami_MS",
+     "ami_MS"
+    ],
+    [
+     "sum",
+     "all_MS",
+     "all_MS"
+    ],
+    [
+     "share",
+     "sh_MS",
+     "ami_MS",
+     "all_MS"
+    ],
+    [
+     "sum",
+     "ami_MT",
+     "ami_MT"
+    ],
+    [
+     "sum",
+     "all_MT",
+     "all_MT"
+    ],
+    [
+     "share",
+     "sh_MT",
+     "ami_MT",
+     "all_MT"
+    ],
+    [
+     "sum",
+     "ami_NC",
+     "ami_NC"
+    ],
+    [
+     "sum",
+     "all_NC",
+     "all_NC"
+    ],
+    [
+     "share",
+     "sh_NC",
+     "ami_NC",
+     "all_NC"
+    ],
+    [
+     "sum",
+     "ami_ND",
+     "ami_ND"
+    ],
+    [
+     "sum",
+     "all_ND",
+     "all_ND"
+    ],
+    [
+     "share",
+     "sh_ND",
+     "ami_ND",
+     "all_ND"
+    ],
+    [
+     "sum",
+     "ami_NE",
+     "ami_NE"
+    ],
+    [
+     "sum",
+     "all_NE",
+     "all_NE"
+    ],
+    [
+     "share",
+     "sh_NE",
+     "ami_NE",
+     "all_NE"
+    ],
+    [
+     "sum",
+     "ami_NH",
+     "ami_NH"
+    ],
+    [
+     "sum",
+     "all_NH",
+     "all_NH"
+    ],
+    [
+     "share",
+     "sh_NH",
+     "ami_NH",
+     "all_NH"
+    ],
+    [
+     "sum",
+     "ami_NJ",
+     "ami_NJ"
+    ],
+    [
+     "sum",
+     "all_NJ",
+     "all_NJ"
+    ],
+    [
+     "share",
+     "sh_NJ",
+     "ami_NJ",
+     "all_NJ"
+    ],
+    [
+     "sum",
+     "ami_NM",
+     "ami_NM"
+    ],
+    [
+     "sum",
+     "all_NM",
+     "all_NM"
+    ],
+    [
+     "share",
+     "sh_NM",
+     "ami_NM",
+     "all_NM"
+    ],
+    [
+     "sum",
+     "ami_NV",
+     "ami_NV"
+    ],
+    [
+     "sum",
+     "all_NV",
+     "all_NV"
+    ],
+    [
+     "share",
+     "sh_NV",
+     "ami_NV",
+     "all_NV"
+    ],
+    [
+     "sum",
+     "ami_NY",
+     "ami_NY"
+    ],
+    [
+     "sum",
+     "all_NY",
+     "all_NY"
+    ],
+    [
+     "share",
+     "sh_NY",
+     "ami_NY",
+     "all_NY"
+    ],
+    [
+     "sum",
+     "ami_OH",
+     "ami_OH"
+    ],
+    [
+     "sum",
+     "all_OH",
+     "all_OH"
+    ],
+    [
+     "share",
+     "sh_OH",
+     "ami_OH",
+     "all_OH"
+    ],
+    [
+     "sum",
+     "ami_OK",
+     "ami_OK"
+    ],
+    [
+     "sum",
+     "all_OK",
+     "all_OK"
+    ],
+    [
+     "share",
+     "sh_OK",
+     "ami_OK",
+     "all_OK"
+    ],
+    [
+     "sum",
+     "ami_OR",
+     "ami_OR"
+    ],
+    [
+     "sum",
+     "all_OR",
+     "all_OR"
+    ],
+    [
+     "share",
+     "sh_OR",
+     "ami_OR",
+     "all_OR"
+    ],
+    [
+     "sum",
+     "ami_PA",
+     "ami_PA"
+    ],
+    [
+     "sum",
+     "all_PA",
+     "all_PA"
+    ],
+    [
+     "share",
+     "sh_PA",
+     "ami_PA",
+     "all_PA"
+    ],
+    [
+     "sum",
+     "ami_RI",
+     "ami_RI"
+    ],
+    [
+     "sum",
+     "all_RI",
+     "all_RI"
+    ],
+    [
+     "share",
+     "sh_RI",
+     "ami_RI",
+     "all_RI"
+    ],
+    [
+     "sum",
+     "ami_SC",
+     "ami_SC"
+    ],
+    [
+     "sum",
+     "all_SC",
+     "all_SC"
+    ],
+    [
+     "share",
+     "sh_SC",
+     "ami_SC",
+     "all_SC"
+    ],
+    [
+     "sum",
+     "ami_SD",
+     "ami_SD"
+    ],
+    [
+     "sum",
+     "all_SD",
+     "all_SD"
+    ],
+    [
+     "share",
+     "sh_SD",
+     "ami_SD",
+     "all_SD"
+    ],
+    [
+     "sum",
+     "ami_TN",
+     "ami_TN"
+    ],
+    [
+     "sum",
+     "all_TN",
+     "all_TN"
+    ],
+    [
+     "share",
+     "sh_TN",
+     "ami_TN",
+     "all_TN"
+    ],
+    [
+     "sum",
+     "ami_TX",
+     "ami_TX"
+    ],
+    [
+     "sum",
+     "all_TX",
+     "all_TX"
+    ],
+    [
+     "share",
+     "sh_TX",
+     "ami_TX",
+     "all_TX"
+    ],
+    [
+     "sum",
+     "ami_UT",
+     "ami_UT"
+    ],
+    [
+     "sum",
+     "all_UT",
+     "all_UT"
+    ],
+    [
+     "share",
+     "sh_UT",
+     "ami_UT",
+     "all_UT"
+    ],
+    [
+     "sum",
+     "ami_VA",
+     "ami_VA"
+    ],
+    [
+     "sum",
+     "all_VA",
+     "all_VA"
+    ],
+    [
+     "share",
+     "sh_VA",
+     "ami_VA",
+     "all_VA"
+    ],
+    [
+     "sum",
+     "ami_VT",
+     "ami_VT"
+    ],
+    [
+     "sum",
+     "all_VT",
+     "all_VT"
+    ],
+    [
+     "share",
+     "sh_VT",
+     "ami_VT",
+     "all_VT"
+    ],
+    [
+     "sum",
+     "ami_WA",
+     "ami_WA"
+    ],
+    [
+     "sum",
+     "all_WA",
+     "all_WA"
+    ],
+    [
+     "share",
+     "sh_WA",
+     "ami_WA",
+     "all_WA"
+    ],
+    [
+     "sum",
+     "ami_WI",
+     "ami_WI"
+    ],
+    [
+     "sum",
+     "all_WI",
+     "all_WI"
+    ],
+    [
+     "share",
+     "sh_WI",
+     "ami_WI",
+     "all_WI"
+    ],
+    [
+     "sum",
+     "ami_WV",
+     "ami_WV"
+    ],
+    [
+     "sum",
+     "all_WV",
+     "all_WV"
+    ],
+    [
+     "share",
+     "sh_WV",
+     "ami_WV",
+     "all_WV"
+    ],
+    [
+     "sum",
+     "ami_WY",
+     "ami_WY"
+    ],
+    [
+     "sum",
+     "all_WY",
+     "all_WY"
+    ],
+    [
+     "share",
+     "sh_WY",
+     "ami_WY",
+     "all_WY"
+    ]
+   ],
+   "tables": [
+    "eia_meters_state_annual"
+   ],
+   "careful": "EIA, state electricity profiles: homes' meters by technology, 2019 and 2013. The table gives meters by technology only to 2019, and all meters to 2024, so 2019 is the newest year answered. A smart meter here is advanced metering infrastructure (AMI), which sends readings both ways; automatic meter reading, read by a passing van, is not counted. The states summed, DC included.",
+   "note": ""
+  },
+  {
+   "id": "q377",
+   "question": "How many Americans claimed an energy tax credit on their tax return, and for how much?",
+   "status": "answered",
+   "sentence": "In tax year 2023, 2.6 million returns claimed the home improvement credit ($2.3 billion, about $890 each) and 1.5 million the clean energy credit for panels, batteries and the like ($7.8 billion, about $5,132 each): $10.1 billion together, against $2.2 billion in 2015.",
+   "figures": {
+    "energy_efficient_home_improvement_credit_amount_2023": 2324249000.0,
+    "energy_efficient_home_improvement_credit_returns_2023": 2612610.0,
+    "residential_clean_energy_credit_amount_2023": 7791024000.0,
+    "residential_clean_energy_credit_returns_2023": 1518210.0,
+    "residential_energy_credit_amount_2015": 2169448000.0,
+    "residential_energy_credit_amount_2016": 2411733000.0,
+    "residential_energy_credit_amount_2017": 2189071000.0,
+    "residential_energy_credit_amount_2018": 2396771000.0,
+    "residential_energy_credit_amount_2019": 3443881000.0,
+    "residential_energy_credit_amount_2020": 3572223000.0,
+    "residential_energy_credit_amount_2021": 5029606000.0,
+    "residential_energy_credit_amount_2022": 7983695000.0,
+    "residential_energy_credit_returns_2015": 2605570.0,
+    "residential_energy_credit_returns_2016": 2722810.0,
+    "residential_energy_credit_returns_2017": 1593770.0,
+    "residential_energy_credit_returns_2018": 726440.0,
+    "residential_energy_credit_returns_2019": 1938410.0,
+    "residential_energy_credit_returns_2020": 2270260.0,
+    "residential_energy_credit_returns_2021": 2625570.0,
+    "residential_energy_credit_returns_2022": 3220260.0,
+    "usd_per_return_hi_2023": 889.6272310065414,
+    "usd_per_return_ce_2023": 5131.716956152311,
+    "usd_per_return_2022": 2479.2082005800776,
+    "usd_2023_both": 10115273000.0,
+    "usd_2015": 2169448000.0
+   },
+   "spec": [
+    [
+     "val",
+     "energy_efficient_home_improvement_credit_amount_2023",
+     "energy_efficient_home_improvement_credit_amount_2023"
+    ],
+    [
+     "val",
+     "energy_efficient_home_improvement_credit_returns_2023",
+     "energy_efficient_home_improvement_credit_returns_2023"
+    ],
+    [
+     "val",
+     "residential_clean_energy_credit_amount_2023",
+     "residential_clean_energy_credit_amount_2023"
+    ],
+    [
+     "val",
+     "residential_clean_energy_credit_returns_2023",
+     "residential_clean_energy_credit_returns_2023"
+    ],
+    [
+     "val",
+     "residential_energy_credit_amount_2015",
+     "residential_energy_credit_amount_2015"
+    ],
+    [
+     "val",
+     "residential_energy_credit_amount_2016",
+     "residential_energy_credit_amount_2016"
+    ],
+    [
+     "val",
+     "residential_energy_credit_amount_2017",
+     "residential_energy_credit_amount_2017"
+    ],
+    [
+     "val",
+     "residential_energy_credit_amount_2018",
+     "residential_energy_credit_amount_2018"
+    ],
+    [
+     "val",
+     "residential_energy_credit_amount_2019",
+     "residential_energy_credit_amount_2019"
+    ],
+    [
+     "val",
+     "residential_energy_credit_amount_2020",
+     "residential_energy_credit_amount_2020"
+    ],
+    [
+     "val",
+     "residential_energy_credit_amount_2021",
+     "residential_energy_credit_amount_2021"
+    ],
+    [
+     "val",
+     "residential_energy_credit_amount_2022",
+     "residential_energy_credit_amount_2022"
+    ],
+    [
+     "val",
+     "residential_energy_credit_returns_2015",
+     "residential_energy_credit_returns_2015"
+    ],
+    [
+     "val",
+     "residential_energy_credit_returns_2016",
+     "residential_energy_credit_returns_2016"
+    ],
+    [
+     "val",
+     "residential_energy_credit_returns_2017",
+     "residential_energy_credit_returns_2017"
+    ],
+    [
+     "val",
+     "residential_energy_credit_returns_2018",
+     "residential_energy_credit_returns_2018"
+    ],
+    [
+     "val",
+     "residential_energy_credit_returns_2019",
+     "residential_energy_credit_returns_2019"
+    ],
+    [
+     "val",
+     "residential_energy_credit_returns_2020",
+     "residential_energy_credit_returns_2020"
+    ],
+    [
+     "val",
+     "residential_energy_credit_returns_2021",
+     "residential_energy_credit_returns_2021"
+    ],
+    [
+     "val",
+     "residential_energy_credit_returns_2022",
+     "residential_energy_credit_returns_2022"
+    ],
+    [
+     "ratio",
+     "usd_per_return_hi_2023",
+     "energy_efficient_home_improvement_credit_amount_2023",
+     "energy_efficient_home_improvement_credit_returns_2023"
+    ],
+    [
+     "ratio",
+     "usd_per_return_ce_2023",
+     "residential_clean_energy_credit_amount_2023",
+     "residential_clean_energy_credit_returns_2023"
+    ],
+    [
+     "ratio",
+     "usd_per_return_2022",
+     "residential_energy_credit_amount_2022",
+     "residential_energy_credit_returns_2022"
+    ]
+   ],
+   "tables": [
+    "irs_soi_energy_credits_annual"
+   ],
+   "careful": "IRS Statistics of Income, Historic Table 2, the US row: returns claiming the residential energy credits and the amounts, tax years 2015 to 2023 (2023 the newest; from 2023 the credit is split into the home improvement credit and the clean energy credit, and a return may claim both, so the returns are not summed). Refused in part: the table holds no count of all returns, so the share of filers is not given.",
+   "note": ""
+  },
+  {
+   "id": "q378",
+   "question": "Did the world prices of oil, natural gas and coal fall in 2026?",
+   "status": "answered",
+   "sentence": "No, every one rose: January to September 2026 against those months of 2025, oil +25% ($87 a barrel), Europe's gas +35%, Japan's LNG +6%, Australian coal +22%, US gas +2%. Against 2022 every one is lower: oil -14%, Europe's gas -59%, US gas -47%.",
+   "figures": {
+    "crude_oil_average_2022": 101.04444444444444,
+    "crude_oil_average_2025": 69.19999999999999,
+    "crude_oil_average_2026": 86.64444444444445,
+    "crude_oil_average_vs_2025": 25.208734746307027,
+    "crude_oil_average_vs_2022": -14.25115460743347,
+    "natural_gas_us_2022": 6.668888888888889,
+    "natural_gas_us_2025": 3.451111111111111,
+    "natural_gas_us_2026": 3.5233333333333334,
+    "natural_gas_us_vs_2025": 2.092723760463633,
+    "natural_gas_us_vs_2022": -47.16761079640119,
+    "natural_gas_europe_2022": 41.47555555555556,
+    "natural_gas_europe_2025": 12.527777777777779,
+    "natural_gas_europe_2026": 16.916666666666668,
+    "natural_gas_europe_vs_2025": 35.033259423503324,
+    "natural_gas_europe_vs_2022": -59.212923274753535,
+    "liquefied_natural_gas_japan_2022": 17.68,
+    "liquefied_natural_gas_japan_2025": 12.317777777777778,
+    "liquefied_natural_gas_japan_2026": 13.102222222222222,
+    "liquefied_natural_gas_japan_vs_2025": 6.368392567201875,
+    "liquefied_natural_gas_japan_vs_2022": -25.89240824534942,
+    "coal_australian_2022": 336.4111111111111,
+    "coal_australian_2025": 108.1,
+    "coal_australian_2026": 131.92222222222222,
+    "coal_australian_vs_2025": 22.037208346181526,
+    "coal_australian_vs_2022": -60.78541467120257,
+    "months": "January to September"
+   },
+   "spec": [
+    [
+     "mean",
+     "crude_oil_average_2022",
+     "crude_oil_average_2022"
+    ],
+    [
+     "mean",
+     "crude_oil_average_2025",
+     "crude_oil_average_2025"
+    ],
+    [
+     "mean",
+     "crude_oil_average_2026",
+     "crude_oil_average_2026"
+    ],
+    [
+     "pct",
+     "crude_oil_average_vs_2025",
+     "crude_oil_average_2026",
+     "crude_oil_average_2025"
+    ],
+    [
+     "pct",
+     "crude_oil_average_vs_2022",
+     "crude_oil_average_2026",
+     "crude_oil_average_2022"
+    ],
+    [
+     "mean",
+     "natural_gas_us_2022",
+     "natural_gas_us_2022"
+    ],
+    [
+     "mean",
+     "natural_gas_us_2025",
+     "natural_gas_us_2025"
+    ],
+    [
+     "mean",
+     "natural_gas_us_2026",
+     "natural_gas_us_2026"
+    ],
+    [
+     "pct",
+     "natural_gas_us_vs_2025",
+     "natural_gas_us_2026",
+     "natural_gas_us_2025"
+    ],
+    [
+     "pct",
+     "natural_gas_us_vs_2022",
+     "natural_gas_us_2026",
+     "natural_gas_us_2022"
+    ],
+    [
+     "mean",
+     "natural_gas_europe_2022",
+     "natural_gas_europe_2022"
+    ],
+    [
+     "mean",
+     "natural_gas_europe_2025",
+     "natural_gas_europe_2025"
+    ],
+    [
+     "mean",
+     "natural_gas_europe_2026",
+     "natural_gas_europe_2026"
+    ],
+    [
+     "pct",
+     "natural_gas_europe_vs_2025",
+     "natural_gas_europe_2026",
+     "natural_gas_europe_2025"
+    ],
+    [
+     "pct",
+     "natural_gas_europe_vs_2022",
+     "natural_gas_europe_2026",
+     "natural_gas_europe_2022"
+    ],
+    [
+     "mean",
+     "liquefied_natural_gas_japan_2022",
+     "liquefied_natural_gas_japan_2022"
+    ],
+    [
+     "mean",
+     "liquefied_natural_gas_japan_2025",
+     "liquefied_natural_gas_japan_2025"
+    ],
+    [
+     "mean",
+     "liquefied_natural_gas_japan_2026",
+     "liquefied_natural_gas_japan_2026"
+    ],
+    [
+     "pct",
+     "liquefied_natural_gas_japan_vs_2025",
+     "liquefied_natural_gas_japan_2026",
+     "liquefied_natural_gas_japan_2025"
+    ],
+    [
+     "pct",
+     "liquefied_natural_gas_japan_vs_2022",
+     "liquefied_natural_gas_japan_2026",
+     "liquefied_natural_gas_japan_2022"
+    ],
+    [
+     "mean",
+     "coal_australian_2022",
+     "coal_australian_2022"
+    ],
+    [
+     "mean",
+     "coal_australian_2025",
+     "coal_australian_2025"
+    ],
+    [
+     "mean",
+     "coal_australian_2026",
+     "coal_australian_2026"
+    ],
+    [
+     "pct",
+     "coal_australian_vs_2025",
+     "coal_australian_2026",
+     "coal_australian_2025"
+    ],
+    [
+     "pct",
+     "coal_australian_vs_2022",
+     "coal_australian_2026",
+     "coal_australian_2022"
+    ]
+   ],
+   "tables": [
+    "wb_commodity_prices_monthly"
+   ],
+   "careful": "World Bank, the Pink Sheet, monthly prices in dollars of each month: crude oil (the average of Brent, Dubai and WTI), natural gas in the US and in Europe, LNG in Japan, and Australian coal; January to September of 2026 against the same months of 2025 and of 2022, the mean of the months.",
+   "note": ""
+  },
+  {
+   "id": "q379",
+   "question": "Did Britain burn any coal to make electricity in 2025?",
+   "status": "answered",
+   "sentence": "No: in 2025 the UK's power stations burned no coal at all, the first year of the 30 held (from 1996). In 2012 coal was 22% of the fuel burned for power, and 0.5% in 2024; the most was 2006 (418 TWh of fuel).",
+   "figures": {
+    "coal_2012": 399257900.0,
+    "all_2012": 1796464003.0,
+    "coal_share_2012": 22.22465350450999,
+    "coal_2024": 4889252.0,
+    "all_2024": 1079162819.0,
+    "coal_share_2024": 0.4530597157276598,
+    "coal_2025": 0.0,
+    "all_2025": 1090141539.0,
+    "coal_share_2025": 0.0,
+    "coal_max": 417982200.0,
+    "coal_max_year": "2006",
+    "gas_2025": 192195054.0,
+    "gas_2012": 216550600.0,
+    "zero_years": [
+     2025
+    ]
+   },
+   "spec": [
+    [
+     "val",
+     "coal_2012",
+     "coal2012"
+    ],
+    [
+     "sum",
+     "all_2012",
+     "tot2012"
+    ],
+    [
+     "share",
+     "coal_share_2012",
+     "coal_2012",
+     "all_2012"
+    ],
+    [
+     "val",
+     "coal_2024",
+     "coal2024"
+    ],
+    [
+     "sum",
+     "all_2024",
+     "tot2024"
+    ],
+    [
+     "share",
+     "coal_share_2024",
+     "coal_2024",
+     "all_2024"
+    ],
+    [
+     "val",
+     "coal_2025",
+     "coal2025"
+    ],
+    [
+     "sum",
+     "all_2025",
+     "tot2025"
+    ],
+    [
+     "share",
+     "coal_share_2025",
+     "coal_2025",
+     "all_2025"
+    ],
+    [
+     "max",
+     "coal_max",
+     "coal_all"
+    ],
+    [
+     "argmax",
+     "coal_max_year",
+     "coal_all"
+    ],
+    [
+     "val",
+     "gas_2025",
+     "gas2025"
+    ],
+    [
+     "val",
+     "gas_2012",
+     "gas2012"
+    ]
+   ],
+   "tables": [
+    "desnz_uk_fuel_used_generation_annual"
+   ],
+   "careful": "DESNZ, Digest of UK Energy Statistics 2026, table 5.3: the fuel used to make electricity in the UK by all generating companies, MWh of fuel (DESNZ's tonnes of oil equivalent), 1996 to 2025. Fuel burned, not electricity made; the UK, not Britain alone (Northern Ireland is in it).",
+   "note": ""
+  },
+  {
+   "id": "q380",
+   "question": "How much of Germany's electricity came from wind and sun in 2026, against the US?",
+   "status": "answered",
+   "sentence": "Germany got 51% of its electricity from wind and sun from January to September 2026, the US 21%; in those months of 2015, Germany 23% and the US 5%.",
+   "figures": {
+    "de_2015": 368218973.43,
+    "de_ws_2015": 83559741.07,
+    "de_share_2015": 22.69294824534213,
+    "us_2015": 3152233386.27,
+    "us_ws_2015": 165287735.81,
+    "us_share_2015": 5.243511997872181,
+    "de_2025": 320333481.76,
+    "de_ws_2025": 154218425.98,
+    "de_share_2025": 48.14308673969442,
+    "us_2025": 3444883234.15,
+    "us_ws_2025": 650742361.79,
+    "us_share_2025": 18.89011375883589,
+    "de_2026": 342439873.32,
+    "de_ws_2026": 174840758.41,
+    "de_share_2026": 51.05735985558447,
+    "us_2026": 3551074042.75,
+    "us_ws_2026": 738442666.21,
+    "us_share_2026": 20.794910422035016,
+    "months": "January to September"
+   },
+   "spec": [
+    [
+     "sum",
+     "de_2015",
+     "de2015"
+    ],
+    [
+     "sum",
+     "de_ws_2015",
+     "dews2015"
+    ],
+    [
+     "share",
+     "de_share_2015",
+     "de_ws_2015",
+     "de_2015"
+    ],
+    [
+     "sum",
+     "us_2015",
+     "us2015"
+    ],
+    [
+     "sum",
+     "us_ws_2015",
+     "usws2015"
+    ],
+    [
+     "share",
+     "us_share_2015",
+     "us_ws_2015",
+     "us_2015"
+    ],
+    [
+     "sum",
+     "de_2025",
+     "de2025"
+    ],
+    [
+     "sum",
+     "de_ws_2025",
+     "dews2025"
+    ],
+    [
+     "share",
+     "de_share_2025",
+     "de_ws_2025",
+     "de_2025"
+    ],
+    [
+     "sum",
+     "us_2025",
+     "us2025"
+    ],
+    [
+     "sum",
+     "us_ws_2025",
+     "usws2025"
+    ],
+    [
+     "share",
+     "us_share_2025",
+     "us_ws_2025",
+     "us_2025"
+    ],
+    [
+     "sum",
+     "de_2026",
+     "de2026"
+    ],
+    [
+     "sum",
+     "de_ws_2026",
+     "dews2026"
+    ],
+    [
+     "share",
+     "de_share_2026",
+     "de_ws_2026",
+     "de_2026"
+    ],
+    [
+     "sum",
+     "us_2026",
+     "us2026"
+    ],
+    [
+     "sum",
+     "us_ws_2026",
+     "usws2026"
+    ],
+    [
+     "share",
+     "us_share_2026",
+     "us_ws_2026",
+     "us_2026"
+    ]
+   ],
+   "tables": [
+    "smard_germany_monthly",
+    "eia_state_generation_monthly"
+   ],
+   "careful": "January to September of each year. Germany: SMARD (Bundesnetzagentur), actual generation by source, wind on land and at sea and solar over all sources. The US: EIA-923, net generation, wind, utility-scale solar and EIA's estimate of rooftop solar, over all utility-scale generation plus that rooftop estimate. Two agencies' measures, not one; Germany's grid is about a tenth the size of the US's.",
+   "note": ""
+  }
+ ]
+}

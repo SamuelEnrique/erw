@@ -1,0 +1,27 @@
+# Chain 920, q377: How many Americans claimed an energy tax credit on their tax return, and for how much?
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:29:50Z
+# Careful: IRS Statistics of Income, Historic Table 2, the US row: returns claiming the residential energy credits and the amounts, tax years 2015 to 2023 (2023 the newest; from 2023 the credit is split into the home improvement credit and the clean energy credit, and a return may claim both, so the returns are not summed). Refused in part: the table holds no count of all returns, so the share of filers is not given.
+# irs_soi_energy_credits_annual: Retrieved: 20261023T211606Z (UTC) by warehouse/connectors/irs_soi_energy.py
+# irs_soi_energy_credits_annual: Source: irs:soi_historic_table_2 Internal Revenue Service, SOI Tax Stats, Historic Table 2, https://www.irs.gov/statistics/soi-tax-stats-historic-table-2
+# irs_soi_energy_credits_annual: File holds 1074 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+irs_soi_energy_credits_annual,irs_soi:US,energy_efficient_home_improvement_credit_amount,2023-01-01T00:00:00Z,2324249000.0,energy_efficient_home_improvement_credit_amount_2023,2023
+irs_soi_energy_credits_annual,irs_soi:US,energy_efficient_home_improvement_credit_returns,2023-01-01T00:00:00Z,2612610.0,energy_efficient_home_improvement_credit_returns_2023,2023
+irs_soi_energy_credits_annual,irs_soi:US,residential_clean_energy_credit_amount,2023-01-01T00:00:00Z,7791024000.0,residential_clean_energy_credit_amount_2023,2023
+irs_soi_energy_credits_annual,irs_soi:US,residential_clean_energy_credit_returns,2023-01-01T00:00:00Z,1518210.0,residential_clean_energy_credit_returns_2023,2023
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_amount,2015-01-01T00:00:00Z,2169448000.0,residential_energy_credit_amount_2015,2015
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_amount,2016-01-01T00:00:00Z,2411733000.0,residential_energy_credit_amount_2016,2016
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_amount,2017-01-01T00:00:00Z,2189071000.0,residential_energy_credit_amount_2017,2017
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_amount,2018-01-01T00:00:00Z,2396771000.0,residential_energy_credit_amount_2018,2018
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_amount,2019-01-01T00:00:00Z,3443881000.0,residential_energy_credit_amount_2019,2019
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_amount,2020-01-01T00:00:00Z,3572223000.0,residential_energy_credit_amount_2020,2020
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_amount,2021-01-01T00:00:00Z,5029606000.0,residential_energy_credit_amount_2021,2021
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_amount,2022-01-01T00:00:00Z,7983695000.0,residential_energy_credit_amount_2022,2022
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_returns,2015-01-01T00:00:00Z,2605570.0,residential_energy_credit_returns_2015,2015
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_returns,2016-01-01T00:00:00Z,2722810.0,residential_energy_credit_returns_2016,2016
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_returns,2017-01-01T00:00:00Z,1593770.0,residential_energy_credit_returns_2017,2017
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_returns,2018-01-01T00:00:00Z,726440.0,residential_energy_credit_returns_2018,2018
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_returns,2019-01-01T00:00:00Z,1938410.0,residential_energy_credit_returns_2019,2019
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_returns,2020-01-01T00:00:00Z,2270260.0,residential_energy_credit_returns_2020,2020
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_returns,2021-01-01T00:00:00Z,2625570.0,residential_energy_credit_returns_2021,2021
+irs_soi_energy_credits_annual,irs_soi:US,residential_energy_credit_returns,2022-01-01T00:00:00Z,3220260.0,residential_energy_credit_returns_2022,2022

@@ -1,0 +1,98 @@
+# Chain 920, q368: How many new kinds of reactor are talking to the government's nuclear regulator, and what do they run on?
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:29:49Z
+# Careful: NRC, the applicants and vendors in pre-application engagement for advanced reactors, by the technology the NRC's table names, active only (2 inactive left out). A row is a company or design in talks, not an application filed. Refused in part: the fuel each design uses is not in the table; its technology is.
+# nrc_advanced_reactor_preapplicants: Retrieved: 20261023T162442Z (UTC) by warehouse/connectors/nrc_new_reactors.py
+# nrc_advanced_reactor_preapplicants: Source: nrc:new_reactors U.S. Nuclear Regulatory Commission, Advanced Reactors: Who We're Working With, https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with
+# nrc_advanced_reactor_preapplicants: File holds 43 rows, one snapshot; the previous file held 43 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nrc_advanced_reactor_preapplicants,nrc_preapp:aalo-atomics-idaho-nuclear-project,preapplicant,,1.0,active,Aalo Atomics; Liquid Metal Cooled Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:aalo-atomics-idaho-nuclear-project,preapplicant,,1.0,t_liquid,Aalo Atomics
+nrc_advanced_reactor_preapplicants,nrc_preapp:aalo-atomics-idaho-nuclear-project,preapplicant,,1.0,micro,Aalo Atomics
+nrc_advanced_reactor_preapplicants,nrc_preapp:abilene-christian-university,preapplicant,,1.0,active,Abilene Christian University; Molten Salt Reactors / Molten Chloride Fast Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:abilene-christian-university,preapplicant,,1.0,t_molten,Abilene Christian University
+nrc_advanced_reactor_preapplicants,nrc_preapp:advanced-float-co-ltd,preapplicant,,1.0,active,Advanced Float; Light Water Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:advanced-float-co-ltd,preapplicant,,1.0,t_light,Advanced Float
+nrc_advanced_reactor_preapplicants,nrc_preapp:antares-nuclear-inc,preapplicant,,1.0,active,"Antares Nuclear, Inc.; Other Designs/ Not Specified"
+nrc_advanced_reactor_preapplicants,nrc_preapp:antares-nuclear-inc,preapplicant,,1.0,t_other,"Antares Nuclear, Inc."
+nrc_advanced_reactor_preapplicants,nrc_preapp:antares-nuclear-inc,preapplicant,,1.0,micro,"Antares Nuclear, Inc."
+nrc_advanced_reactor_preapplicants,nrc_preapp:apco-joshua-falls,preapplicant,,1.0,active,Appalachian Power Company; Other Designs/ Not Specified
+nrc_advanced_reactor_preapplicants,nrc_preapp:apco-joshua-falls,preapplicant,,1.0,t_other,Appalachian Power Company
+nrc_advanced_reactor_preapplicants,nrc_preapp:apollo-atomics,preapplicant,,1.0,active,Apollo Atomics; Other Designs/ Not Specified
+nrc_advanced_reactor_preapplicants,nrc_preapp:apollo-atomics,preapplicant,,1.0,t_other,Apollo Atomics
+nrc_advanced_reactor_preapplicants,nrc_preapp:arc-100,preapplicant,,1.0,active,ARC Clean Technology; Liquid Metal Cooled Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:arc-100,preapplicant,,1.0,t_liquid,ARC Clean Technology
+nrc_advanced_reactor_preapplicants,nrc_preapp:arc-100,preapplicant,,1.0,micro,ARC Clean Technology
+nrc_advanced_reactor_preapplicants,nrc_preapp:atkinsralis-enhanced-candu-6,preapplicant,,1.0,active,AtkinsRéalis - Enhanced CANDU 6; Other Designs/ Not Specified
+nrc_advanced_reactor_preapplicants,nrc_preapp:atkinsralis-enhanced-candu-6,preapplicant,,1.0,t_other,AtkinsRéalis - Enhanced CANDU 6
+nrc_advanced_reactor_preapplicants,nrc_preapp:blue-energy,preapplicant,,1.0,active,"Blue Energy, Inc.; Other Designs/ Not Specified"
+nrc_advanced_reactor_preapplicants,nrc_preapp:blue-energy,preapplicant,,1.0,t_other,"Blue Energy, Inc."
+nrc_advanced_reactor_preapplicants,nrc_preapp:bluecore-energy,preapplicant,,1.0,active,BlueCore Energy; Light Water Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:bluecore-energy,preapplicant,,1.0,t_light,BlueCore Energy
+nrc_advanced_reactor_preapplicants,nrc_preapp:deep-fission,preapplicant,,1.0,active,Deep Fission; Light Water Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:deep-fission,preapplicant,,1.0,t_light,Deep Fission
+nrc_advanced_reactor_preapplicants,nrc_preapp:deployable-energy,preapplicant,,1.0,active,Deployable Energy; High Temperature Gas Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:deployable-energy,preapplicant,,1.0,t_high,Deployable Energy
+nrc_advanced_reactor_preapplicants,nrc_preapp:deployable-energy,preapplicant,,1.0,micro,Deployable Energy
+nrc_advanced_reactor_preapplicants,nrc_preapp:duke-energy-belews-creek-nc,preapplicant,,1.0,active,"Duke Energy - Belews Creek, NC; Other Designs/ Not Specified"
+nrc_advanced_reactor_preapplicants,nrc_preapp:duke-energy-belews-creek-nc,preapplicant,,1.0,t_other,"Duke Energy - Belews Creek, NC"
+nrc_advanced_reactor_preapplicants,nrc_preapp:elyon-5,preapplicant,,1.0,active,ELYON-5; Other Designs/ Not Specified
+nrc_advanced_reactor_preapplicants,nrc_preapp:elyon-5,preapplicant,,1.0,t_other,ELYON-5
+nrc_advanced_reactor_preapplicants,nrc_preapp:energy-northwest-new-nuclear-llc,preapplicant,,1.0,active,Energy Northwest New Nuclear; High Temperature Gas Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:energy-northwest-new-nuclear-llc,preapplicant,,1.0,t_high,Energy Northwest New Nuclear
+nrc_advanced_reactor_preapplicants,nrc_preapp:fast-modular-reactor,preapplicant,,1.0,active,General Atomics Electromagnetic Systems; High Temperature Gas Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:fast-modular-reactor,preapplicant,,1.0,t_high,General Atomics Electromagnetic Systems
+nrc_advanced_reactor_preapplicants,nrc_preapp:first-american-nuclear-co,preapplicant,,1.0,active,First American Nuclear Co.; Liquid Metal Cooled Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:first-american-nuclear-co,preapplicant,,1.0,t_liquid,First American Nuclear Co.
+nrc_advanced_reactor_preapplicants,nrc_preapp:general-atomics,preapplicant,,1.0,active,General Atomics; High Temperature Gas Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:general-atomics,preapplicant,,1.0,t_high,General Atomics
+nrc_advanced_reactor_preapplicants,nrc_preapp:gvh-bwrx-300,preapplicant,,1.0,active,GVH BWRX-300; Light Water Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:gvh-bwrx-300,preapplicant,,1.0,t_light,GVH BWRX-300
+nrc_advanced_reactor_preapplicants,nrc_preapp:hadron-energy-inc,preapplicant,,1.0,active,"Hadron Energy, Inc.; Light Water Reactors"
+nrc_advanced_reactor_preapplicants,nrc_preapp:hadron-energy-inc,preapplicant,,1.0,t_light,"Hadron Energy, Inc."
+nrc_advanced_reactor_preapplicants,nrc_preapp:japan-atomic-energy-agency,preapplicant,,1.0,active,Japan Atomic Energy Agency; Other Designs/ Not Specified
+nrc_advanced_reactor_preapplicants,nrc_preapp:japan-atomic-energy-agency,preapplicant,,1.0,t_other,Japan Atomic Energy Agency
+nrc_advanced_reactor_preapplicants,nrc_preapp:kairos-power-llc,preapplicant,,1.0,active,"Kairos Power, LLC; Molten Salt Reactors / Molten Chloride Fast Reactors"
+nrc_advanced_reactor_preapplicants,nrc_preapp:kairos-power-llc,preapplicant,,1.0,t_molten,"Kairos Power, LLC"
+nrc_advanced_reactor_preapplicants,nrc_preapp:last-energy,preapplicant,,1.0,active,Last Energy; Light Water Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:last-energy,preapplicant,,1.0,t_light,Last Energy
+nrc_advanced_reactor_preapplicants,nrc_preapp:last-energy,preapplicant,,1.0,micro,Last Energy
+nrc_advanced_reactor_preapplicants,nrc_preapp:natrium,preapplicant,,1.0,active,TerraPower & GE - Hitachi Natrium; Liquid Metal Cooled Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:natrium,preapplicant,,1.0,t_liquid,TerraPower & GE - Hitachi Natrium
+nrc_advanced_reactor_preapplicants,nrc_preapp:natura-resources,preapplicant,,1.0,active,Natura Resources; Molten Salt Reactors / Molten Chloride Fast Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:natura-resources,preapplicant,,1.0,t_molten,Natura Resources
+nrc_advanced_reactor_preapplicants,nrc_preapp:newcleo-americas,preapplicant,,1.0,active,Newcleo Americas; Liquid Metal Cooled Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:newcleo-americas,preapplicant,,1.0,t_liquid,Newcleo Americas
+nrc_advanced_reactor_preapplicants,nrc_preapp:nuclear-vault-system-nvs,preapplicant,,1.0,active,Advance Energy Bridge (AEB); High Temperature Gas Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:nuclear-vault-system-nvs,preapplicant,,1.0,t_high,Advance Energy Bridge (AEB)
+nrc_advanced_reactor_preapplicants,nrc_preapp:oklo-aurora-powerhouse,preapplicant,,1.0,active,Oklo Inc.; Liquid Metal Cooled Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:oklo-aurora-powerhouse,preapplicant,,1.0,t_liquid,Oklo Inc.
+nrc_advanced_reactor_preapplicants,nrc_preapp:radiant-kaleidos,preapplicant,,1.0,active,"Radiant Industries, INC.; High Temperature Gas Reactors"
+nrc_advanced_reactor_preapplicants,nrc_preapp:radiant-kaleidos,preapplicant,,1.0,t_high,"Radiant Industries, INC."
+nrc_advanced_reactor_preapplicants,nrc_preapp:radiant-kaleidos,preapplicant,,1.0,micro,"Radiant Industries, INC."
+nrc_advanced_reactor_preapplicants,nrc_preapp:reploy-power-inc,preapplicant,,1.0,active,"REPLOY Power, Inc.; Light Water Reactors"
+nrc_advanced_reactor_preapplicants,nrc_preapp:reploy-power-inc,preapplicant,,1.0,t_light,"REPLOY Power, Inc."
+nrc_advanced_reactor_preapplicants,nrc_preapp:rolls-royce-smr-limited,preapplicant,,1.0,active,Rolls-Royce SMR Limited; Light Water Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:rolls-royce-smr-limited,preapplicant,,1.0,t_light,Rolls-Royce SMR Limited
+nrc_advanced_reactor_preapplicants,nrc_preapp:smr-300,preapplicant,,1.0,active,"SMR, LLC (Holtec); Light Water Reactors"
+nrc_advanced_reactor_preapplicants,nrc_preapp:smr-300,preapplicant,,1.0,t_light,"SMR, LLC (Holtec)"
+nrc_advanced_reactor_preapplicants,nrc_preapp:terra-innovatum-solo,preapplicant,,1.0,active,Terra Innovatum (SOLO); High Temperature Gas Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:terra-innovatum-solo,preapplicant,,1.0,t_high,Terra Innovatum (SOLO)
+nrc_advanced_reactor_preapplicants,nrc_preapp:terra-innovatum-solo,preapplicant,,1.0,micro,Terra Innovatum (SOLO)
+nrc_advanced_reactor_preapplicants,nrc_preapp:terrapower-llc,preapplicant,,1.0,active,"TerraPower, LLC; Molten Salt Reactors / Molten Chloride Fast Reactors"
+nrc_advanced_reactor_preapplicants,nrc_preapp:terrapower-llc,preapplicant,,1.0,t_molten,"TerraPower, LLC"
+nrc_advanced_reactor_preapplicants,nrc_preapp:terrestrial-energy-usa-inc,preapplicant,,1.0,active,"Terrestrial Energy USA, INC.; Molten Salt Reactors / Molten Chloride Fast Reactors"
+nrc_advanced_reactor_preapplicants,nrc_preapp:terrestrial-energy-usa-inc,preapplicant,,1.0,t_molten,"Terrestrial Energy USA, INC."
+nrc_advanced_reactor_preapplicants,nrc_preapp:texas-am-university-system,preapplicant,,1.0,active,Texas A&M University - RELLIS Campus; Other Designs/ Not Specified
+nrc_advanced_reactor_preapplicants,nrc_preapp:texas-am-university-system,preapplicant,,1.0,t_other,Texas A&M University - RELLIS Campus
+nrc_advanced_reactor_preapplicants,nrc_preapp:university-of-illinois-urbana-champaign,preapplicant,,1.0,active,University of Illinois Urbana-Champaign - NANO Nuclear Energy Inc.; High Temperature Gas Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:university-of-illinois-urbana-champaign,preapplicant,,1.0,t_high,University of Illinois Urbana-Champaign - NANO Nuclear Energy Inc.
+nrc_advanced_reactor_preapplicants,nrc_preapp:university-of-illinois-urbana-champaign,preapplicant,,1.0,micro,University of Illinois Urbana-Champaign - NANO Nuclear Energy Inc.
+nrc_advanced_reactor_preapplicants,nrc_preapp:valar-atomics,preapplicant,,1.0,active,Valar Atomics; High Temperature Gas Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:valar-atomics,preapplicant,,1.0,t_high,Valar Atomics
+nrc_advanced_reactor_preapplicants,nrc_preapp:westinghouse-ap300,preapplicant,,1.0,active,Westinghouse AP300; Light Water Reactors
+nrc_advanced_reactor_preapplicants,nrc_preapp:westinghouse-ap300,preapplicant,,1.0,t_light,Westinghouse AP300
+nrc_advanced_reactor_preapplicants,nrc_preapp:x-energy-llc-xe-100,preapplicant,,1.0,active,"X-Energy, LLC (XE-100); High Temperature Gas Reactors"
+nrc_advanced_reactor_preapplicants,nrc_preapp:x-energy-llc-xe-100,preapplicant,,1.0,t_high,"X-Energy, LLC (XE-100)"
+nrc_advanced_reactor_preapplicants,nrc_preapp:xenith,preapplicant,,1.0,active,"X-Energy, LLC (XENITH); High Temperature Gas Reactors"
+nrc_advanced_reactor_preapplicants,nrc_preapp:xenith,preapplicant,,1.0,t_high,"X-Energy, LLC (XENITH)"
+nrc_advanced_reactor_preapplicants,nrc_preapp:xenith,preapplicant,,1.0,micro,"X-Energy, LLC (XENITH)"

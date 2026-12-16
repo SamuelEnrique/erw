@@ -1,0 +1,633 @@
+# Chain 920, q362: How many billion-dollar weather disasters hit the US in 2025, against the 1980s?
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:29:49Z
+# Careful: NOAA NCEI, U.S. Billion-Dollar Weather and Climate Disasters: events of a billion dollars or more, costs adjusted by NCEI to the consumer price index, 1980 to 2024. Refused in part: NCEI retired the product in 2025, so 2025 is not held; 2024 is the newest year.
+# noaa_ncei_billion_disasters: Retrieved: 20261023T203619Z (UTC) by warehouse/connectors/noaa_billion_disasters.py; the file retrieved 2026-10-23T20:19:06Z (NCEI gave no last-modified time)
+# noaa_ncei_billion_disasters: Source: noaa:billion_dollar_disasters NOAA National Centers for Environmental Information (NCEI) U.S. Billion-Dollar Weather and Climate Disasters (2025), https://www.ncei.noaa.gov/access/billions/, DOI: 10.25921/stkw-7w73
+# noaa_ncei_billion_disasters: File holds 403 rows, one snapshot; the previous file held 403 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+noaa_ncei_billion_disasters,noaa_billion:1980-04-10:c84bdae69481,cost_cpi_adjusted,1980-04-10,2756400000.0,y1980,Southern Severe Storms and Flooding (April 1980); flooding
+noaa_ncei_billion_disasters,noaa_billion:1980-04-10:c84bdae69481,cost_cpi_adjusted,1980-04-10,2756400000.0,d1980s,Southern Severe Storms and Flooding (April 1980); flooding
+noaa_ncei_billion_disasters,noaa_billion:1980-06-01:976696562e71,cost_cpi_adjusted,1980-06-01,40681200000.0,y1980,Central/Eastern Drought/Heat Wave (Summer-Fall 1980); drought
+noaa_ncei_billion_disasters,noaa_billion:1980-06-01:976696562e71,cost_cpi_adjusted,1980-06-01,40681200000.0,d1980s,Central/Eastern Drought/Heat Wave (Summer-Fall 1980); drought
+noaa_ncei_billion_disasters,noaa_billion:1980-08-07:16808a4cc470,cost_cpi_adjusted,1980-08-07,2236200000.0,y1980,Hurricane Allen (August 1980); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1980-08-07:16808a4cc470,cost_cpi_adjusted,1980-08-07,2236200000.0,d1980s,Hurricane Allen (August 1980); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1981-01-12:5a8cb3e434b2,cost_cpi_adjusted,1981-01-12,2076400000.0,y1981,Florida Freeze (January 1981); freeze
+noaa_ncei_billion_disasters,noaa_billion:1981-01-12:5a8cb3e434b2,cost_cpi_adjusted,1981-01-12,2076400000.0,d1980s,Florida Freeze (January 1981); freeze
+noaa_ncei_billion_disasters,noaa_billion:1981-05-05:0d51df985f44,cost_cpi_adjusted,1981-05-05,1409100000.0,y1981,"Severe Storms, Flash Floods, Hail, Tornadoes (May 1981); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:1981-05-05:0d51df985f44,cost_cpi_adjusted,1981-05-05,1409100000.0,d1980s,"Severe Storms, Flash Floods, Hail, Tornadoes (May 1981); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:1982-01-08:81836e090b37,cost_cpi_adjusted,1982-01-08,2217800000.0,y1982,"Midwest/Southeast/Northeast Winter Storm, Cold Wave (January 1982); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:1982-01-08:81836e090b37,cost_cpi_adjusted,1982-01-08,2217800000.0,d1980s,"Midwest/Southeast/Northeast Winter Storm, Cold Wave (January 1982); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:1982-04-02:f49e3b3ec3ba,cost_cpi_adjusted,1982-04-02,1609000000.0,y1982,Midwest/Plains/Southeast Tornadoes (April 1982); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1982-04-02:f49e3b3ec3ba,cost_cpi_adjusted,1982-04-02,1609000000.0,d1980s,Midwest/Plains/Southeast Tornadoes (April 1982); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1982-05-31:09357d6469f9,cost_cpi_adjusted,1982-05-31,1579000000.0,y1982,Severe Storms (June 1982); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1982-05-31:09357d6469f9,cost_cpi_adjusted,1982-05-31,1579000000.0,d1980s,Severe Storms (June 1982); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1982-12-01:b01e872ae01f,cost_cpi_adjusted,1982-12-01,4946200000.0,y1982,Gulf States Storms and Flooding (December 1982-January 1983); flooding
+noaa_ncei_billion_disasters,noaa_billion:1982-12-01:b01e872ae01f,cost_cpi_adjusted,1982-12-01,4946200000.0,d1980s,Gulf States Storms and Flooding (December 1982-January 1983); flooding
+noaa_ncei_billion_disasters,noaa_billion:1982-12-13:1b35038c306e,cost_cpi_adjusted,1982-12-13,4828700000.0,y1982,Western Storms and Flooding (December 1982-March 1983); flooding
+noaa_ncei_billion_disasters,noaa_billion:1982-12-13:1b35038c306e,cost_cpi_adjusted,1982-12-13,4828700000.0,d1980s,Western Storms and Flooding (December 1982-March 1983); flooding
+noaa_ncei_billion_disasters,noaa_billion:1983-06-01:67ab90e4c8c5,cost_cpi_adjusted,1983-06-01,9574000000.0,y1983,Southeast Drought (Summer 1983); drought
+noaa_ncei_billion_disasters,noaa_billion:1983-06-01:67ab90e4c8c5,cost_cpi_adjusted,1983-06-01,9574000000.0,d1980s,Southeast Drought (Summer 1983); drought
+noaa_ncei_billion_disasters,noaa_billion:1983-08-17:5eeecab995d7,cost_cpi_adjusted,1983-08-17,9450000000.0,y1983,Hurricane Alicia (August 1983); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1983-08-17:5eeecab995d7,cost_cpi_adjusted,1983-08-17,9450000000.0,d1980s,Hurricane Alicia (August 1983); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1983-09-29:979ee0064379,cost_cpi_adjusted,1983-09-29,1252000000.0,y1983,Arizona Flooding (October 1983); flooding
+noaa_ncei_billion_disasters,noaa_billion:1983-09-29:979ee0064379,cost_cpi_adjusted,1983-09-29,1252000000.0,d1980s,Arizona Flooding (October 1983); flooding
+noaa_ncei_billion_disasters,noaa_billion:1983-12-15:9ebb66a7ec55,cost_cpi_adjusted,1983-12-15,6479500000.0,y1983,Freeze/Cold Wave (December 1983); freeze
+noaa_ncei_billion_disasters,noaa_billion:1983-12-15:9ebb66a7ec55,cost_cpi_adjusted,1983-12-15,6479500000.0,d1980s,Freeze/Cold Wave (December 1983); freeze
+noaa_ncei_billion_disasters,noaa_billion:1984-03-27:0990e31b4e64,cost_cpi_adjusted,1984-03-27,1857400000.0,y1984,"Tornadoes, Severe Storms, Floods (Spring 1984); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:1984-03-27:0990e31b4e64,cost_cpi_adjusted,1984-03-27,1857400000.0,d1980s,"Tornadoes, Severe Storms, Floods (Spring 1984); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:1984-06-13:13a7da5ac491,cost_cpi_adjusted,1984-06-13,1356400000.0,y1984,Severe Storms and Hail (June 1984); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1984-06-13:13a7da5ac491,cost_cpi_adjusted,1984-06-13,1356400000.0,d1980s,Severe Storms and Hail (June 1984); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1985-01-19:b1fcff1a44a0,cost_cpi_adjusted,1985-01-19,2502400000.0,y1985,"Winter Storm, Cold Wave (January 1985); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:1985-01-19:b1fcff1a44a0,cost_cpi_adjusted,1985-01-19,2502400000.0,d1980s,"Winter Storm, Cold Wave (January 1985); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:1985-01-20:0856aa649016,cost_cpi_adjusted,1985-01-20,3588000000.0,y1985,Florida Freeze (January 1985); freeze
+noaa_ncei_billion_disasters,noaa_billion:1985-01-20:0856aa649016,cost_cpi_adjusted,1985-01-20,3588000000.0,d1980s,Florida Freeze (January 1985); freeze
+noaa_ncei_billion_disasters,noaa_billion:1985-05-31:a60d2f34e423,cost_cpi_adjusted,1985-05-31,1758100000.0,y1985,Ohio and Pennsylvania Tornado Outbreak (June 1985); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1985-05-31:a60d2f34e423,cost_cpi_adjusted,1985-05-31,1758100000.0,d1980s,Ohio and Pennsylvania Tornado Outbreak (June 1985); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1985-08-30:97013fb77f73,cost_cpi_adjusted,1985-08-30,3788400000.0,y1985,Hurricane Elena (September 1985); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1985-08-30:97013fb77f73,cost_cpi_adjusted,1985-08-30,3788400000.0,d1980s,Hurricane Elena (September 1985); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1985-09-26:1a06e8f1951f,cost_cpi_adjusted,1985-09-26,2491300000.0,y1985,Hurricane Gloria (September 1985); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1985-09-26:1a06e8f1951f,cost_cpi_adjusted,1985-09-26,2491300000.0,d1980s,Hurricane Gloria (September 1985); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1985-10-27:934da2f829e9,cost_cpi_adjusted,1985-10-27,4340400000.0,y1985,Hurricane Juan (October 1985); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1985-10-27:934da2f829e9,cost_cpi_adjusted,1985-10-27,4340400000.0,d1980s,Hurricane Juan (October 1985); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1985-11-03:ffe5053ec305,cost_cpi_adjusted,1985-11-03,4060000000.0,y1985,"Virginia, West Virginia, Pennsylvania and Maryland Flooding (November 1985); flooding"
+noaa_ncei_billion_disasters,noaa_billion:1985-11-03:ffe5053ec305,cost_cpi_adjusted,1985-11-03,4060000000.0,d1980s,"Virginia, West Virginia, Pennsylvania and Maryland Flooding (November 1985); flooding"
+noaa_ncei_billion_disasters,noaa_billion:1986-02-14:5a26b81e00e4,cost_cpi_adjusted,1986-02-14,1531100000.0,y1986,Western Severe Storms and Flooding (February 1986); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1986-02-14:5a26b81e00e4,cost_cpi_adjusted,1986-02-14,1531100000.0,d1980s,Western Severe Storms and Flooding (February 1986); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1986-06-01:220ef6e5b4a2,cost_cpi_adjusted,1986-06-01,5194500000.0,y1986,Southeast Drought/Heat Wave (Summer 1986); drought
+noaa_ncei_billion_disasters,noaa_billion:1986-06-01:220ef6e5b4a2,cost_cpi_adjusted,1986-06-01,5194500000.0,d1980s,Southeast Drought/Heat Wave (Summer 1986); drought
+noaa_ncei_billion_disasters,noaa_billion:1986-09-10:c0d571c1915e,cost_cpi_adjusted,1986-09-10,1144000000.0,y1986,Michigan Flooding (September 1986); flooding
+noaa_ncei_billion_disasters,noaa_billion:1986-09-10:c0d571c1915e,cost_cpi_adjusted,1986-09-10,1144000000.0,d1980s,Michigan Flooding (September 1986); flooding
+noaa_ncei_billion_disasters,noaa_billion:1988-06-01:a18cb0735aa0,cost_cpi_adjusted,1988-06-01,54610400000.0,y1988,U.S. Drought/Heat Wave (Summer 1988); drought
+noaa_ncei_billion_disasters,noaa_billion:1988-06-01:a18cb0735aa0,cost_cpi_adjusted,1988-06-01,54610400000.0,d1980s,U.S. Drought/Heat Wave (Summer 1988); drought
+noaa_ncei_billion_disasters,noaa_billion:1989-05-01:38bcca223795,cost_cpi_adjusted,1989-05-01,1406300000.0,y1989,Southern Derecho and Severe Storms (May 1989); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1989-05-01:38bcca223795,cost_cpi_adjusted,1989-05-01,1406300000.0,d1980s,Southern Derecho and Severe Storms (May 1989); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1989-06-01:b0fd9343b215,cost_cpi_adjusted,1989-06-01,7838300000.0,y1989,Northern Plains Drought (Summer-Fall 1989); drought
+noaa_ncei_billion_disasters,noaa_billion:1989-06-01:b0fd9343b215,cost_cpi_adjusted,1989-06-01,7838300000.0,d1980s,Northern Plains Drought (Summer-Fall 1989); drought
+noaa_ncei_billion_disasters,noaa_billion:1989-06-26:e9139c0f9b3e,cost_cpi_adjusted,1989-06-26,1485900000.0,y1989,Tropical Storm Allison (June 1989); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1989-06-26:e9139c0f9b3e,cost_cpi_adjusted,1989-06-26,1485900000.0,d1980s,Tropical Storm Allison (June 1989); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1989-09-21:c6fa96a946d1,cost_cpi_adjusted,1989-09-21,22679700000.0,y1989,Hurricane Hugo (September 1989); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1989-09-21:c6fa96a946d1,cost_cpi_adjusted,1989-09-21,22679700000.0,d1980s,Hurricane Hugo (September 1989); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1989-12-21:77f4a89b82bc,cost_cpi_adjusted,1989-12-21,1700400000.0,y1989,"Winter Storm, Cold Wave (December 1989); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:1989-12-21:77f4a89b82bc,cost_cpi_adjusted,1989-12-21,1700400000.0,d1980s,"Winter Storm, Cold Wave (December 1989); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:1989-12-23:9d4fe30ca2ef,cost_cpi_adjusted,1989-12-23,5220000000.0,y1989,Florida Freeze (December 1989); freeze
+noaa_ncei_billion_disasters,noaa_billion:1989-12-23:9d4fe30ca2ef,cost_cpi_adjusted,1989-12-23,5220000000.0,d1980s,Florida Freeze (December 1989); freeze
+noaa_ncei_billion_disasters,noaa_billion:1990-05-11:6ff869595cff,cost_cpi_adjusted,1990-05-11,2456900000.0,y1990,Southern Flooding (May 1990); flooding
+noaa_ncei_billion_disasters,noaa_billion:1990-06-01:d37fd28244a6,cost_cpi_adjusted,1990-06-01,1716000000.0,y1990,Western Fire Season (Summer 1990); wildfire
+noaa_ncei_billion_disasters,noaa_billion:1990-07-11:0e11f31873e5,cost_cpi_adjusted,1990-07-11,1984500000.0,y1990,Colorado Hail Storm (July 1990); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1990-12-18:8919620c03d9,cost_cpi_adjusted,1990-12-18,8432000000.0,y1990,California Freeze (December 1990); freeze
+noaa_ncei_billion_disasters,noaa_billion:1991-03-01:15d38ddd2dfa,cost_cpi_adjusted,1991-03-01,7039800000.0,y1991,U.S. Drought (Spring-Summer 1991); drought
+noaa_ncei_billion_disasters,noaa_billion:1991-03-26:6cc7cf58f91f,cost_cpi_adjusted,1991-03-26,1509400000.0,y1991,"Severe Storms, Tornadoes (March 1991); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:1991-08-18:fd98d34a451c,cost_cpi_adjusted,1991-08-18,3471800000.0,y1991,Hurricane Bob (August 1991); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1991-10-01:9ce05ffa227f,cost_cpi_adjusted,1991-10-01,7590000000.0,y1991,Oakland Firestorm (October 1991); wildfire
+noaa_ncei_billion_disasters,noaa_billion:1992-03-24:e9b60d95287d,cost_cpi_adjusted,1992-03-24,1825800000.0,y1992,Severe Storms (March 1992); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1992-04-28:634675870878,cost_cpi_adjusted,1992-04-28,2157000000.0,y1992,"Hail, Tornadoes (April 1992); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:1992-06-19:70777a3be7ba,cost_cpi_adjusted,1992-06-19,1683100000.0,y1992,"Severe Storms, Hail (June 1992); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:1992-08-23:4eec96b68b77,cost_cpi_adjusted,1992-08-23,60480000000.0,y1992,Hurricane Andrew (August 1992); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1992-09-11:71f74118a4d9,cost_cpi_adjusted,1992-09-11,6913000000.0,y1992,Hurricane Iniki (September 1992); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1992-11-21:18568135f787,cost_cpi_adjusted,1992-11-21,1458500000.0,y1992,Southeast Severe Weather (November 1992); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1992-12-10:7556b886447f,cost_cpi_adjusted,1992-12-10,5512400000.0,y1992,Northeast Winter Storm (December 1992); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:1993-03-11:6a7d42c7892f,cost_cpi_adjusted,1993-03-11,12214800000.0,y1993,East Coast Blizzard and Severe Weather (March 1993); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:1993-06-01:cdc4afff5255,cost_cpi_adjusted,1993-06-01,2780200000.0,y1993,Southeast Drought and Heat Wave (Summer 1993); drought
+noaa_ncei_billion_disasters,noaa_billion:1993-06-27:b4cd9223280c,cost_cpi_adjusted,1993-06-27,46323600000.0,y1993,Midwest Flooding (Summer 1993); flooding
+noaa_ncei_billion_disasters,noaa_billion:1993-07-08:b5cad12e6be7,cost_cpi_adjusted,1993-07-08,1410400000.0,y1993,Northern Plains and Ohio Valley Severe Weather (July 1993); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1993-09-01:6dddd8bdb25e,cost_cpi_adjusted,1993-09-01,2989900000.0,y1993,California Wildfires (Fall 1993); wildfire
+noaa_ncei_billion_disasters,noaa_billion:1994-01-17:3ac869a83c06,cost_cpi_adjusted,1994-01-17,2246300000.0,y1994,"Winter Storm, Cold Wave (January 1994); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:1994-02-08:575d1ddbe495,cost_cpi_adjusted,1994-02-08,6444900000.0,y1994,Southeast Ice Storm (February 1994); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:1994-04-25:8bbf2ccd9d82,cost_cpi_adjusted,1994-04-25,2108400000.0,y1994,Midwest/Plains Tornadoes (April 1994); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1994-06-01:1db34f46884d,cost_cpi_adjusted,1994-06-01,1544400000.0,y1994,Western Fire Season (Summer-Fall 1994); wildfire
+noaa_ncei_billion_disasters,noaa_billion:1994-07-07:01584f8f50fd,cost_cpi_adjusted,1994-07-07,2126800000.0,y1994,Tropical Storm Alberto (July 1994); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1994-10-16:b84415a34dd0,cost_cpi_adjusted,1994-10-16,2110000000.0,y1994,Texas Flooding (October 1994); flooding
+noaa_ncei_billion_disasters,noaa_billion:1995-01-01:bdcb1f4768d0,cost_cpi_adjusted,1995-01-01,5250000000.0,y1995,California Flooding (January-March 1995); flooding
+noaa_ncei_billion_disasters,noaa_billion:1995-04-28:be7b96fd40ae,cost_cpi_adjusted,1995-04-28,1196000000.0,y1995,Texas Hail Storm (April 1995); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1995-05-05:77915e2a39b0,cost_cpi_adjusted,1995-05-05,11357000000.0,y1995,South Plains Severe Weather (May 1995); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1995-07-01:be007e8586c4,cost_cpi_adjusted,1995-07-01,2027000000.0,y1995,"Central, Southern and Northeast Drought/Heat Wave (September 1995); drought"
+noaa_ncei_billion_disasters,noaa_billion:1995-08-01:7d4326e35c1c,cost_cpi_adjusted,1995-08-01,1751000000.0,y1995,Hurricane Erin (August 1995); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1995-09-15:48c8212c2ace,cost_cpi_adjusted,1995-09-15,4326000000.0,y1995,Hurricane Marilyn (September 1995); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1995-10-04:0ab88e63730f,cost_cpi_adjusted,1995-10-04,9612500000.0,y1995,Hurricane Opal (October 1995); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1996-01-01:de721dbdb036,cost_cpi_adjusted,1996-01-01,6126200000.0,y1996,Blizzard/Floods (January 1996); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:1996-02-07:590c7bf6a912,cost_cpi_adjusted,1996-02-07,2056900000.0,y1996,Pacific Northwest Severe Flooding (February 1996); flooding
+noaa_ncei_billion_disasters,noaa_billion:1996-03-01:4c7fc957141a,cost_cpi_adjusted,1996-03-01,3654500000.0,y1996,Southern Plains Drought (Spring-Summer 1996); drought
+noaa_ncei_billion_disasters,noaa_billion:1996-09-05:029d76c90a93,cost_cpi_adjusted,1996-09-05,10014000000.0,y1996,Hurricane Fran (September 1996); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1996-10-19:11c7d8c0bb9a,cost_cpi_adjusted,1996-10-19,1352000000.0,y1996,New England Flooding (October 1996); flooding
+noaa_ncei_billion_disasters,noaa_billion:1997-01-01:f6ec5d02bf30,cost_cpi_adjusted,1997-01-01,5973600000.0,y1997,West Coast Flooding (December 1996-January 1997); flooding
+noaa_ncei_billion_disasters,noaa_billion:1997-02-03:cc35612cdc1d,cost_cpi_adjusted,1997-02-03,7279500000.0,y1997,Northern Plains Flooding (Spring 1997); flooding
+noaa_ncei_billion_disasters,noaa_billion:1997-02-28:5d435361087b,cost_cpi_adjusted,1997-02-28,1935500000.0,y1997,Mississippi and Ohio Valley Severe Weather and Flooding (March 1997); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1997-12-01:06bf5bac1fb8,cost_cpi_adjusted,1997-12-01,1968700000.0,y1997,Western/Eastern Severe Weather and Flooding (Winter-Spring 1998); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1998-01-05:35cb52ab76a0,cost_cpi_adjusted,1998-01-05,2733500000.0,y1998,Northeast Ice Storm (January 1998); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:1998-05-15:feeeb448b302,cost_cpi_adjusted,1998-05-15,3164600000.0,y1998,Minnesota Severe Storms/Hail (May 1998); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1998-05-30:1f8f752f3287,cost_cpi_adjusted,1998-05-30,2208300000.0,y1998,"Northern Plains and Great Lakes Derecho, Tornadoes (June 1998); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:1998-06-01:15ac9a4eceec,cost_cpi_adjusted,1998-06-01,6879700000.0,y1998,Southern Drought and Heat Wave (Summer 1998); drought
+noaa_ncei_billion_disasters,noaa_billion:1998-06-20:863803802d96,cost_cpi_adjusted,1998-06-20,1734500000.0,y1998,Central and Eastern Severe Storms and Flooding (June 1998); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1998-08-08:e2a1434de03c,cost_cpi_adjusted,1998-08-08,1351000000.0,y1998,Tropical Storm Frances (September 1998); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1998-08-27:a448147a9804,cost_cpi_adjusted,1998-08-27,1891400000.0,y1998,Hurricane Bonnie (August 1998); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1998-09-20:62c96d08ceaf,cost_cpi_adjusted,1998-09-20,11550100000.0,y1998,Hurricane Georges (September 1998); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:1998-10-16:83c312576c2a,cost_cpi_adjusted,1998-10-16,1808800000.0,y1998,Texas Flooding (October 1998); flooding
+noaa_ncei_billion_disasters,noaa_billion:1998-12-20:56f03a459fa1,cost_cpi_adjusted,1998-12-20,4875000000.0,y1998,California Freeze (December 1998); freeze
+noaa_ncei_billion_disasters,noaa_billion:1999-01-01:8845e198b743,cost_cpi_adjusted,1999-01-01,1982300000.0,y1999,Central and Eastern Winter Storm (January 1999); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:1999-01-13:9921ae92dac5,cost_cpi_adjusted,1999-01-13,1693400000.0,y1999,Central and Eastern Winter Storm (Mid-January 1999); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:1999-05-03:b1c04069ef55,cost_cpi_adjusted,1999-05-03,3823300000.0,y1999,Oklahoma and Kansas Tornadoes (May 1999); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:1999-06-01:07add60a5286,cost_cpi_adjusted,1999-06-01,4797800000.0,y1999,Eastern Drought/Heat Wave (Summer 1999); drought
+noaa_ncei_billion_disasters,noaa_billion:1999-09-14:704c4d0bd44f,cost_cpi_adjusted,1999-09-14,12203200000.0,y1999,Hurricane Floyd (September 1999); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2000-01-21:9dce9f29f797,cost_cpi_adjusted,2000-01-21,1320300000.0,y2000,Southeast Winter Storm (January 2000); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2000-03-01:3842ece0812a,cost_cpi_adjusted,2000-03-01,1978000000.0,y2000,Western Fire Season (Spring-Summer 2000); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2000-03-01:6ed3eb8dcf46,cost_cpi_adjusted,2000-03-01,9344800000.0,y2000,Western/Central/Southeast Drought/Heat Wave (Spring-Fall 2000); drought
+noaa_ncei_billion_disasters,noaa_billion:2000-03-28:3a3d69af4a46,cost_cpi_adjusted,2000-03-28,1269600000.0,y2000,Southern Severe Weather (March 2000); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2000-10-03:2ae2229259aa,cost_cpi_adjusted,2000-10-03,1629000000.0,y2000,South Florida Flooding (October 2000); flooding
+noaa_ncei_billion_disasters,noaa_billion:2001-04-06:e9add593b985,cost_cpi_adjusted,2001-04-06,5508700000.0,y2001,Midwest/Ohio Valley Hail and Tornadoes (April 2001); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2001-04-30:965e2b90da03,cost_cpi_adjusted,2001-04-30,1194300000.0,y2001,North Central Severe Weather (May 2001); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2001-06-05:a0cdc05617e7,cost_cpi_adjusted,2001-06-05,15084000000.0,y2001,Tropical Storm Allison (June 2001); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2002-03-01:f63ac3e6903c,cost_cpi_adjusted,2002-03-01,16031600000.0,y2002,U.S. Drought (Spring-Fall 2002); drought
+noaa_ncei_billion_disasters,noaa_billion:2002-04-27:3f3916b03845,cost_cpi_adjusted,2002-04-27,3685000000.0,y2002,Severe Storms and Tornadoes (April 2002); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2002-08-01:30d950592bd7,cost_cpi_adjusted,2002-08-01,1932900000.0,y2002,Hurricane Lili (October 2002); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2002-09-01:5f490b1e4311,cost_cpi_adjusted,2002-09-01,2301800000.0,y2002,Western Fire Season (Fall 2002); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2002-09-25:fda3242a3a66,cost_cpi_adjusted,2002-09-25,2001000000.0,y2002,Tropical Storm Isidore (September 2002); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2002-11-09:0efbed2a60b4,cost_cpi_adjusted,2002-11-09,1252800000.0,y2002,Eastern Tornadoes and Severe Storms (November 2002); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2003-03-01:13b34b7b752e,cost_cpi_adjusted,2003-03-01,8731100000.0,y2003,Western/Central Drought/Heat Wave (Spring-Fall 2003); drought
+noaa_ncei_billion_disasters,noaa_billion:2003-04-04:096eebabeb94,cost_cpi_adjusted,2003-04-04,3451000000.0,y2003,Severe Storms/Hail (April 2003); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2003-05-03:6b0616946a76,cost_cpi_adjusted,2003-05-03,7100900000.0,y2003,Severe Storms/Tornadoes (May 2003); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2003-07-04:cad1976723ed,cost_cpi_adjusted,2003-07-04,1476000000.0,y2003,Midwest/Plains Severe Weather (July 2003); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2003-07-21:7abed74c1fd9,cost_cpi_adjusted,2003-07-21,1734200000.0,y2003,Southern Derecho and Eastern Severe Weather (July 2003); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2003-09-01:be1d6d749fbb,cost_cpi_adjusted,2003-09-01,6613700000.0,y2003,California Wildfires (Fall 2003); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2003-09-18:5c7ee6340a9c,cost_cpi_adjusted,2003-09-18,9322900000.0,y2003,Hurricane Isabel (September 2003); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2004-05-21:d054c5becbd1,cost_cpi_adjusted,2004-05-21,1693300000.0,y2004,"Severe Storms, Hail, Tornadoes (May 2004); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2004-06-08:ca81cc1ba472,cost_cpi_adjusted,2004-06-08,1153700000.0,y2004,Colorado Hail Storms (June 2004); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2004-08-13:080e3d229641,cost_cpi_adjusted,2004-08-13,26719200000.0,y2004,Hurricane Charley (August 2004); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2004-09-03:ed37658dbebd,cost_cpi_adjusted,2004-09-03,16268000000.0,y2004,Hurricane Frances (September 2004); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2004-09-12:2480775b1ee7,cost_cpi_adjusted,2004-09-12,34031000000.0,y2004,Hurricane Ivan (September 2004); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2004-09-15:28bb253708d7,cost_cpi_adjusted,2004-09-15,12444500000.0,y2004,Hurricane Jeanne (September 2004); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2005-03-01:03d24efdc160,cost_cpi_adjusted,2005-03-01,2433600000.0,y2005,Midwest Drought (Spring-Summer 2005); drought
+noaa_ncei_billion_disasters,noaa_billion:2005-03-24:904ae84d6935,cost_cpi_adjusted,2005-03-24,1410000000.0,y2005,Southeast Severe Weather (March 2005); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2005-07-09:aea2cb2e7638,cost_cpi_adjusted,2005-07-09,4041900000.0,y2005,Hurricane Dennis (July 2005); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2005-08-25:18a1e9757406,cost_cpi_adjusted,2005-08-25,201297500000.0,y2005,Hurricane Katrina (August 2005); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2005-09-20:ff6dbe5d0170,cost_cpi_adjusted,2005-09-20,29415200000.0,y2005,Hurricane Rita (September 2005); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2005-10-24:14455d9bff0e,cost_cpi_adjusted,2005-10-24,30020000000.0,y2005,Hurricane Wilma (October 2005); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2006-01-01:51a048164366,cost_cpi_adjusted,2006-01-01,2332800000.0,y2006,Numerous Wildfires (2006); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2006-03-01:3825b6b63c43,cost_cpi_adjusted,2006-03-01,9536700000.0,y2006,Midwest/Plains/Southeast Drought (Spring-Summer 2006); drought
+noaa_ncei_billion_disasters,noaa_billion:2006-03-08:2a035e74ddc7,cost_cpi_adjusted,2006-03-08,2113300000.0,y2006,Severe Storms and Tornadoes (March 2006); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2006-04-06:221acdd19272,cost_cpi_adjusted,2006-04-06,2518200000.0,y2006,"Midwest/Southeast Tornadoes (April 6-8, 2006); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2006-04-13:8e9a7e794020,cost_cpi_adjusted,2006-04-13,3804900000.0,y2006,Midwest Tornadoes (April 2006); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2006-06-25:bb571971d210,cost_cpi_adjusted,2006-06-25,2373700000.0,y2006,Northeast Flooding (June 2006); flooding
+noaa_ncei_billion_disasters,noaa_billion:2006-08-23:fb03b7856645,cost_cpi_adjusted,2006-08-23,1176600000.0,y2006,North Central Severe Weather and Tornadoes (August 2006); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2006-10-02:3fb0730426e9,cost_cpi_adjusted,2006-10-02,1371300000.0,y2006,Central Severe Weather (October 2006); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2007-01-11:c2fbd96cc539,cost_cpi_adjusted,2007-01-11,2184000000.0,y2007,California Freeze (January 2007); freeze
+noaa_ncei_billion_disasters,noaa_billion:2007-04-04:808b16741d93,cost_cpi_adjusted,2007-04-04,3188500000.0,y2007,Spring Freeze (April 2007); freeze
+noaa_ncei_billion_disasters,noaa_billion:2007-04-13:59997c8ae582,cost_cpi_adjusted,2007-04-13,3836900000.0,y2007,East/South Severe Weather and Flooding (April 2007); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2007-06-01:b7bf437122f1,cost_cpi_adjusted,2007-06-01,4139400000.0,y2007,Western Wildfires (Summer 2007); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2007-06-01:f8c2652a0989,cost_cpi_adjusted,2007-06-01,5519700000.0,y2007,Western/Eastern Drought/Heat Wave (Summer-Fall 2007); drought
+noaa_ncei_billion_disasters,noaa_billion:2008-01-01:6a139f2aec74,cost_cpi_adjusted,2008-01-01,10514800000.0,y2008,U.S. Drought (2008); drought
+noaa_ncei_billion_disasters,noaa_billion:2008-01-04:f4aeebae23a6,cost_cpi_adjusted,2008-01-04,1473000000.0,y2008,"Western, Central and Northeast Severe Weather (January 2008); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2008-02-05:969257533ca1,cost_cpi_adjusted,2008-02-05,1805300000.0,y2008,Southeast Tornadoes and Severe Weather (February 2008); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2008-03-14:a312c169b838,cost_cpi_adjusted,2008-03-14,1673900000.0,y2008,Southeast Tornadoes (March 2008); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2008-04-01:9c6b73bef2d2,cost_cpi_adjusted,2008-04-01,14937800000.0,y2008,Midwest Flooding (Summer 2008); flooding
+noaa_ncei_billion_disasters,noaa_billion:2008-04-09:a40fe98286a6,cost_cpi_adjusted,2008-04-09,1528300000.0,y2008,Southern Severe Weather (April 2008); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2008-05-22:d3da38a0c1b1,cost_cpi_adjusted,2008-05-22,4423100000.0,y2008,Midwest Tornadoes and Severe Weather (May 2008); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2008-06-06:644b5622a74a,cost_cpi_adjusted,2008-06-06,2355700000.0,y2008,Midwest/Mid-Atlantic Severe Weather (June 2008); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2008-07-23:ad1d1e7b0878,cost_cpi_adjusted,2008-07-23,1812200000.0,y2008,Hurricane Dolly (July 2008); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2008-08-31:db5a9ba5f38d,cost_cpi_adjusted,2008-08-31,8635700000.0,y2008,Hurricane Gustav (September 2008); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2008-09-01:361b030f4d1e,cost_cpi_adjusted,2008-09-01,1777000000.0,y2008,U.S. Wildfires (Fall 2008); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2008-09-12:e6040e4be725,cost_cpi_adjusted,2008-09-12,43198400000.0,y2008,Hurricane Ike (September 2008); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2009-01-01:92e792674ca4,cost_cpi_adjusted,2009-01-01,5203200000.0,y2009,Southwest/Great Plains Drought (2009); drought
+noaa_ncei_billion_disasters,noaa_billion:2009-02-10:4f482a46e33a,cost_cpi_adjusted,2009-02-10,2592900000.0,y2009,Southeast/Ohio Valley Severe Weather (February 2009); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2009-03-25:73c52701b481,cost_cpi_adjusted,2009-03-25,2427900000.0,y2009,Midwest/Southeast Tornadoes (March 2009); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2009-04-09:e5bd5f578c6f,cost_cpi_adjusted,2009-04-09,2116400000.0,y2009,South/Southeast Severe Weather and Tornadoes (April 2009); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2009-05-07:7f1644ef927e,cost_cpi_adjusted,2009-05-07,1274200000.0,y2009,Central Derecho and Tornadoes (May 2009); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2009-06-01:1c9b4f5f7ba4,cost_cpi_adjusted,2009-06-01,1477400000.0,y2009,Western Wildfires (Summer-Fall 2009); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2009-06-09:9d23784af53f,cost_cpi_adjusted,2009-06-09,1939000000.0,y2009,"Midwest, South and East Severe Weather (June 2009); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2009-07-20:deb46f3c0cba,cost_cpi_adjusted,2009-07-20,1470000000.0,y2009,Colorado Hail Storm (July 2009); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2009-09-19:c96a618c2f88,cost_cpi_adjusted,2009-09-19,1311800000.0,y2009,Georgia Flooding (September 2009); flooding
+noaa_ncei_billion_disasters,noaa_billion:2010-02-09:42cc48ffcc59,cost_cpi_adjusted,2010-02-09,1192800000.0,y2010,Northeast Winter Storm (February 2010); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2010-03-01:9ce16faf537e,cost_cpi_adjusted,2010-03-01,2692600000.0,y2010,Northeast Flooding (March 2010); flooding
+noaa_ncei_billion_disasters,noaa_billion:2010-04-30:2eaf464873fd,cost_cpi_adjusted,2010-04-30,3308800000.0,y2010,East/South Flooding and Severe Weather (May 2010); flooding
+noaa_ncei_billion_disasters,noaa_billion:2010-05-10:b80277d11ff5,cost_cpi_adjusted,2010-05-10,4834000000.0,y2010,"Oklahoma, Kansas, and Texas Tornadoes and Severe Weather (May 2010); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2010-06-10:493a710b97cd,cost_cpi_adjusted,2010-06-10,1306700000.0,y2010,Rockies/Central/East Severe Weather (June 2010); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2010-07-20:3ee7d78a9fbb,cost_cpi_adjusted,2010-07-20,1375100000.0,y2010,Midwest/Northeast Severe Storms and Flooding (July 2010); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2010-10-05:b1f5e5a2a960,cost_cpi_adjusted,2010-10-05,5472000000.0,y2010,Arizona Severe Weather (October 2010); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2011-02-01:f5d031f96d31,cost_cpi_adjusted,2011-02-01,2565700000.0,y2011,Groundhog Day Blizzard (February 2011); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2011-03-01:3de920e4bcd9,cost_cpi_adjusted,2011-03-01,17109500000.0,y2011,Southern Plains/Southwest Drought and Heat Wave (Spring-Summer 2011); drought
+noaa_ncei_billion_disasters,noaa_billion:2011-04-01:d1df86e25904,cost_cpi_adjusted,2011-04-01,4270100000.0,y2011,Mississippi River flooding (April-May 2011); flooding
+noaa_ncei_billion_disasters,noaa_billion:2011-04-04:dc30753afbf5,cost_cpi_adjusted,2011-04-04,3885300000.0,y2011,Midwest/Southeast Tornadoes and Derecho (April 2011); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2011-04-08:567d13fea275,cost_cpi_adjusted,2011-04-08,3051000000.0,y2011,Southeast/Midwest Tornadoes (April 2011); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2011-04-14:79971b9a38a5,cost_cpi_adjusted,2011-04-14,2882900000.0,y2011,Midwest/Southeast Tornadoes (April 2011); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2011-04-19:49b1dc3048a8,cost_cpi_adjusted,2011-04-19,1452800000.0,y2011,Ohio Valley Derecho and Southern Tornadoes (April 2011); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2011-04-25:874382bd9528,cost_cpi_adjusted,2011-04-25,14310700000.0,y2011,Southeast/Ohio Valley/Midwest Tornadoes (April 2011); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2011-05-01:a14a9541f8e6,cost_cpi_adjusted,2011-05-01,2863300000.0,y2011,Missouri River flooding (May-June 2011); flooding
+noaa_ncei_billion_disasters,noaa_billion:2011-05-22:3f69a817d1d1,cost_cpi_adjusted,2011-05-22,12735600000.0,y2011,Midwest/Southeast Tornadoes (May 2011); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2011-06-01:d4de3f287e46,cost_cpi_adjusted,2011-06-01,2549100000.0,y2011,"Texas, New Mexico, Arizona Wildfires (Summer-Fall 2011); wildfire"
+noaa_ncei_billion_disasters,noaa_billion:2011-06-18:6bf8e0750af6,cost_cpi_adjusted,2011-06-18,2152300000.0,y2011,Midwest/Southeast Tornadoes and Severe Weather (June 2011); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2011-07-01:b61582d7afb3,cost_cpi_adjusted,2011-07-01,1243200000.0,y2011,"North Central Severe Weather (July 1, 2011); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2011-07-10:0adbbe4ead96,cost_cpi_adjusted,2011-07-10,1729100000.0,y2011,"Rockies and Midwest Derecho (July 10-11, 2011); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2011-08-17:7815aa56bab8,cost_cpi_adjusted,2011-08-17,1600400000.0,y2011,"Midwest/Southeast Severe Weather (August 17-18, 2011); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2011-08-26:adac647f5f54,cost_cpi_adjusted,2011-08-26,18756700000.0,y2011,Hurricane Irene (August 2011); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2011-09-01:56e67eafd6cf,cost_cpi_adjusted,2011-09-01,3492400000.0,y2011,Tropical Storm Lee (September 2011); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2011-10-29:ad597408fc48,cost_cpi_adjusted,2011-10-29,1285800000.0,y2011,Northeastern Winter Storm (October 2011); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2012-01-01:2cbe127403b1,cost_cpi_adjusted,2012-01-01,41705200000.0,y2012,U.S. Drought/Heat Wave (2012); drought
+noaa_ncei_billion_disasters,noaa_billion:2012-03-02:20a0c40402d1,cost_cpi_adjusted,2012-03-02,4317900000.0,y2012,Southeast/Ohio Valley Tornadoes (March 2012); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2012-04-02:e683e030ac63,cost_cpi_adjusted,2012-04-02,1390900000.0,y2012,Texas Tornadoes (April 2012); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2012-04-13:255b7dc97913,cost_cpi_adjusted,2012-04-13,1539400000.0,y2012,Midwest Tornadoes (April 2012); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2012-04-28:39fb9edffa4a,cost_cpi_adjusted,2012-04-28,4488600000.0,y2012,Midwest/Ohio Valley Severe Weather (April-May 2012); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2012-05-25:43ad01b6e05a,cost_cpi_adjusted,2012-05-25,3156100000.0,y2012,Southern Plains/Midwest/Northeast Severe Weather (May 2012); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2012-06-01:0a7ab0af7f27,cost_cpi_adjusted,2012-06-01,2399200000.0,y2012,Western Wildfires (Summer-Fall 2012); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2012-06-06:826bcce36198,cost_cpi_adjusted,2012-06-06,3585000000.0,y2012,Rockies/Southwest Severe Weather (June 2012); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2012-06-29:3c9cf82a70ef,cost_cpi_adjusted,2012-06-29,3986000000.0,y2012,Plains/East/Northeast Derecho (June-July 2012); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2012-08-26:09da6bc685fa,cost_cpi_adjusted,2012-08-26,3786100000.0,y2012,Hurricane Isaac (August 2012); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2012-10-30:843c67b5c2da,cost_cpi_adjusted,2012-10-30,88453900000.0,y2012,Hurricane Sandy (October 2012); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2013-02-24:ef19e9253896,cost_cpi_adjusted,2013-02-24,1253900000.0,y2013,Southern Severe Weather (February 2013); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2013-03-01:91adc681836e,cost_cpi_adjusted,2013-03-01,14283600000.0,y2013,Western/Plains Drought/Heat Wave (Spring-Fall 2013); drought
+noaa_ncei_billion_disasters,noaa_billion:2013-03-18:47dc7f3e57c1,cost_cpi_adjusted,2013-03-18,2747200000.0,y2013,Southeast Severe Weather (March 2013); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2013-04-07:e9e44efefd86,cost_cpi_adjusted,2013-04-07,1963800000.0,y2013,Midwest/Plains Severe Weather (April 2013); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2013-04-16:d59213272bd2,cost_cpi_adjusted,2013-04-16,1464700000.0,y2013,Illinois Flooding and Severe Weather (April 2013); flooding
+noaa_ncei_billion_disasters,noaa_billion:2013-05-18:f931b5ce67e2,cost_cpi_adjusted,2013-05-18,3240500000.0,y2013,Midwest/Plains/East Tornadoes (May 2013); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2013-05-27:4f16b274454c,cost_cpi_adjusted,2013-05-27,2448400000.0,y2013,Midwest/Plains/Northeast Tornadoes (May 2013); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2013-08-06:0c55abaf40f2,cost_cpi_adjusted,2013-08-06,1406700000.0,y2013,Midwest Severe Weather (August 2013); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2013-09-10:816d93607e42,cost_cpi_adjusted,2013-09-10,2036500000.0,y2013,Colorado Flooding (September 2013); flooding
+noaa_ncei_billion_disasters,noaa_billion:2013-11-17:0e25bc99be14,cost_cpi_adjusted,2013-11-17,1472200000.0,y2013,Ohio Valley Tornadoes (November 2013); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2014-01-01:a7b331e38912,cost_cpi_adjusted,2014-01-01,5334800000.0,y2014,Western Drought (2014); drought
+noaa_ncei_billion_disasters,noaa_billion:2014-01-05:f2550e7da44e,cost_cpi_adjusted,2014-01-05,2933400000.0,y2014,Midwest/Southeast/Northeast Winter Storm (January 2014); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2014-04-02:33b4cf0b5d47,cost_cpi_adjusted,2014-04-02,1908100000.0,y2014,Plains Severe Weather (April 2014); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2014-04-12:b1f18805778d,cost_cpi_adjusted,2014-04-12,1221100000.0,y2014,Central Severe Weather (April 2014); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2014-04-27:b125bf169dec,cost_cpi_adjusted,2014-04-27,2309200000.0,y2014,Midwest/Southeast/Northeast Tornadoes and Flooding (April 2014); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2014-05-10:0affc6d0a282,cost_cpi_adjusted,2014-05-10,1134500000.0,y2014,Center Severe Weather (May 2014); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2014-05-18:45a07780b581,cost_cpi_adjusted,2014-05-18,4938600000.0,y2014,Rockies/Midwest/Eastern Severe Weather (May 2014); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2014-06-03:a52cbbfe64b5,cost_cpi_adjusted,2014-06-03,2533400000.0,y2014,Rockies/Central Plains Severe Weather (June 2014); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2014-08-11:376b991009bf,cost_cpi_adjusted,2014-08-11,1361900000.0,y2014,Michigan and Northeast Flooding (August 2014); flooding
+noaa_ncei_billion_disasters,noaa_billion:2014-09-29:bf518e39bc09,cost_cpi_adjusted,2014-09-29,1862600000.0,y2014,Rockies/Plains Severe Weather (September 2014); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-01-01:2d0988c066f6,cost_cpi_adjusted,2015-01-01,6029300000.0,y2015,Western Drought (2015); drought
+noaa_ncei_billion_disasters,noaa_billion:2015-01-01:2d0988c066f6,cost_cpi_adjusted,2015-01-01,6029300000.0,d2015_24,Western Drought (2015); drought
+noaa_ncei_billion_disasters,noaa_billion:2015-02-14:29b1ed0fdb20,cost_cpi_adjusted,2015-02-14,3969300000.0,y2015,"Central and Eastern Winter storm, Cold Wave (February 2015); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:2015-02-14:29b1ed0fdb20,cost_cpi_adjusted,2015-02-14,3969300000.0,d2015_24,"Central and Eastern Winter storm, Cold Wave (February 2015); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:2015-04-07:8ca8c05c1eb0,cost_cpi_adjusted,2015-04-07,2069000000.0,y2015,Midwest/Ohio Valley Severe Weather (April 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-04-07:8ca8c05c1eb0,cost_cpi_adjusted,2015-04-07,2069000000.0,d2015_24,Midwest/Ohio Valley Severe Weather (April 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-04-18:3c593e83b90f,cost_cpi_adjusted,2015-04-18,1707600000.0,y2015,South/Southeast Severe Weather (April 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-04-18:3c593e83b90f,cost_cpi_adjusted,2015-04-18,1707600000.0,d2015_24,South/Southeast Severe Weather (April 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-04-24:dd0692b8a6a3,cost_cpi_adjusted,2015-04-24,1255800000.0,y2015,South and Southeast Severe Weather (April 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-04-24:dd0692b8a6a3,cost_cpi_adjusted,2015-04-24,1255800000.0,d2015_24,South and Southeast Severe Weather (April 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-05-06:b67a42db704d,cost_cpi_adjusted,2015-05-06,1691900000.0,y2015,Southern Plains Tornadoes (May 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-05-06:b67a42db704d,cost_cpi_adjusted,2015-05-06,1691900000.0,d2015_24,Southern Plains Tornadoes (May 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-05-23:d2da343e7781,cost_cpi_adjusted,2015-05-23,3375600000.0,y2015,Texas and Oklahoma Flooding and Severe Weather (May 2015); flooding
+noaa_ncei_billion_disasters,noaa_billion:2015-05-23:d2da343e7781,cost_cpi_adjusted,2015-05-23,3375600000.0,d2015_24,Texas and Oklahoma Flooding and Severe Weather (May 2015); flooding
+noaa_ncei_billion_disasters,noaa_billion:2015-06-01:c70afdb35a22,cost_cpi_adjusted,2015-06-01,3996900000.0,y2015,Western and Alaskan Wildfires (Summer-Fall 2015); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2015-06-01:c70afdb35a22,cost_cpi_adjusted,2015-06-01,3996900000.0,d2015_24,Western and Alaskan Wildfires (Summer-Fall 2015); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2015-06-21:3395b984e90a,cost_cpi_adjusted,2015-06-21,1547100000.0,y2015,Central and Northeast Severe Weather (June 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-06-21:3395b984e90a,cost_cpi_adjusted,2015-06-21,1547100000.0,d2015_24,Central and Northeast Severe Weather (June 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-10-01:ead94a2d9eff,cost_cpi_adjusted,2015-10-01,2657600000.0,y2015,South Carolina and East Coast Flooding (October 2015); flooding
+noaa_ncei_billion_disasters,noaa_billion:2015-10-01:ead94a2d9eff,cost_cpi_adjusted,2015-10-01,2657600000.0,d2015_24,South Carolina and East Coast Flooding (October 2015); flooding
+noaa_ncei_billion_disasters,noaa_billion:2015-12-26:1139e46e8e1e,cost_cpi_adjusted,2015-12-26,2609300000.0,y2015,Texas Tornadoes and Midwest Flooding (December 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2015-12-26:1139e46e8e1e,cost_cpi_adjusted,2015-12-26,2609300000.0,d2015_24,Texas Tornadoes and Midwest Flooding (December 2015); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-01-01:91ecc58b65b3,cost_cpi_adjusted,2016-01-01,4580000000.0,y2016,West/Northeast/Southeast Drought (2016); drought
+noaa_ncei_billion_disasters,noaa_billion:2016-01-01:91ecc58b65b3,cost_cpi_adjusted,2016-01-01,4580000000.0,d2015_24,West/Northeast/Southeast Drought (2016); drought
+noaa_ncei_billion_disasters,noaa_billion:2016-02-22:8be14d93c68d,cost_cpi_adjusted,2016-02-22,1383500000.0,y2016,Southeast and Eastern Tornadoes (February 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-02-22:8be14d93c68d,cost_cpi_adjusted,2016-02-22,1383500000.0,d2015_24,Southeast and Eastern Tornadoes (February 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-03-08:00a3e1b30552,cost_cpi_adjusted,2016-03-08,3052100000.0,y2016,Texas and Louisiana Flooding (March 2016); flooding
+noaa_ncei_billion_disasters,noaa_billion:2016-03-08:00a3e1b30552,cost_cpi_adjusted,2016-03-08,3052100000.0,d2015_24,Texas and Louisiana Flooding (March 2016); flooding
+noaa_ncei_billion_disasters,noaa_billion:2016-03-17:baf58f7b2684,cost_cpi_adjusted,2016-03-17,1609800000.0,y2016,Southern Severe Weather (March 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-03-17:baf58f7b2684,cost_cpi_adjusted,2016-03-17,1609800000.0,d2015_24,Southern Severe Weather (March 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-03-23:5defca1be06e,cost_cpi_adjusted,2016-03-23,2746100000.0,y2016,North Texas Hail Storm (March 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-03-23:5defca1be06e,cost_cpi_adjusted,2016-03-23,2746100000.0,d2015_24,North Texas Hail Storm (March 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-04-10:899e1e9baf6d,cost_cpi_adjusted,2016-04-10,4618100000.0,y2016,North/Central Texas Hail Storm (April 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-04-10:899e1e9baf6d,cost_cpi_adjusted,2016-04-10,4618100000.0,d2015_24,North/Central Texas Hail Storm (April 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-04-17:ac7b28a5dceb,cost_cpi_adjusted,2016-04-17,3559100000.0,y2016,Houston Flooding (April 2016); flooding
+noaa_ncei_billion_disasters,noaa_billion:2016-04-17:ac7b28a5dceb,cost_cpi_adjusted,2016-04-17,3559100000.0,d2015_24,Houston Flooding (April 2016); flooding
+noaa_ncei_billion_disasters,noaa_billion:2016-04-26:831b8976f874,cost_cpi_adjusted,2016-04-26,3160800000.0,y2016,South/Southeast Tornadoes (April 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-04-26:831b8976f874,cost_cpi_adjusted,2016-04-26,3160800000.0,d2015_24,South/Southeast Tornadoes (April 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-05-08:9a824371081d,cost_cpi_adjusted,2016-05-08,2252900000.0,y2016,Plains Tornadoes and Central Severe Weather (May 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-05-08:9a824371081d,cost_cpi_adjusted,2016-05-08,2252900000.0,d2015_24,Plains Tornadoes and Central Severe Weather (May 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-05-21:17f531c8cd49,cost_cpi_adjusted,2016-05-21,1501500000.0,y2016,Rockies/Central Tornadoes and Severe Weather (May 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-05-21:17f531c8cd49,cost_cpi_adjusted,2016-05-21,1501500000.0,d2015_24,Rockies/Central Tornadoes and Severe Weather (May 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-06-01:4f83c8986fff,cost_cpi_adjusted,2016-06-01,3137500000.0,y2016,Western/Southeast Wildfires (Summer-Fall 2016); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2016-06-01:4f83c8986fff,cost_cpi_adjusted,2016-06-01,3137500000.0,d2015_24,Western/Southeast Wildfires (Summer-Fall 2016); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2016-06-22:b088b7ffb08c,cost_cpi_adjusted,2016-06-22,1288500000.0,y2016,West Virginia Flooding and Ohio Valley Tornadoes (June 2016); flooding
+noaa_ncei_billion_disasters,noaa_billion:2016-06-22:b088b7ffb08c,cost_cpi_adjusted,2016-06-22,1288500000.0,d2015_24,West Virginia Flooding and Ohio Valley Tornadoes (June 2016); flooding
+noaa_ncei_billion_disasters,noaa_billion:2016-07-28:489d79234b6d,cost_cpi_adjusted,2016-07-28,1920000000.0,y2016,Rockies and Northeast Severe Weather (July 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-07-28:489d79234b6d,cost_cpi_adjusted,2016-07-28,1920000000.0,d2015_24,Rockies and Northeast Severe Weather (July 2016); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2016-08-12:396af6119334,cost_cpi_adjusted,2016-08-12,13300000000.0,y2016,Louisiana Flooding (August 2016); flooding
+noaa_ncei_billion_disasters,noaa_billion:2016-08-12:396af6119334,cost_cpi_adjusted,2016-08-12,13300000000.0,d2015_24,Louisiana Flooding (August 2016); flooding
+noaa_ncei_billion_disasters,noaa_billion:2016-10-08:93c25424cb60,cost_cpi_adjusted,2016-10-08,13100000000.0,y2016,Hurricane Matthew (October 2016); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2016-10-08:93c25424cb60,cost_cpi_adjusted,2016-10-08,13100000000.0,d2015_24,Hurricane Matthew (October 2016); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2017-01-20:a877ad3bfe32,cost_cpi_adjusted,2017-01-20,1436500000.0,y2017,Southern Tornado Outbreak and Western Storms (January 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-01-20:a877ad3bfe32,cost_cpi_adjusted,2017-01-20,1436500000.0,d2015_24,Southern Tornado Outbreak and Western Storms (January 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-02-08:8bc00e2f8045,cost_cpi_adjusted,2017-02-08,1950000000.0,y2017,California Flooding (February 2017); flooding
+noaa_ncei_billion_disasters,noaa_billion:2017-02-08:8bc00e2f8045,cost_cpi_adjusted,2017-02-08,1950000000.0,d2015_24,California Flooding (February 2017); flooding
+noaa_ncei_billion_disasters,noaa_billion:2017-02-28:499170f1c451,cost_cpi_adjusted,2017-02-28,2347800000.0,y2017,Central/Southeast Tornado Outbreak (March 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-02-28:499170f1c451,cost_cpi_adjusted,2017-02-28,2347800000.0,d2015_24,Central/Southeast Tornado Outbreak (March 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-03-01:dfbcc7b0913e,cost_cpi_adjusted,2017-03-01,3250000000.0,y2017,"North Dakota, South Dakota and Montana Drought (Spring-Fall 2017); drought"
+noaa_ncei_billion_disasters,noaa_billion:2017-03-01:dfbcc7b0913e,cost_cpi_adjusted,2017-03-01,3250000000.0,d2015_24,"North Dakota, South Dakota and Montana Drought (Spring-Fall 2017); drought"
+noaa_ncei_billion_disasters,noaa_billion:2017-03-06:eaa83a197e20,cost_cpi_adjusted,2017-03-06,2828800000.0,y2017,Midwest Tornado Outbreak (March 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-03-06:eaa83a197e20,cost_cpi_adjusted,2017-03-06,2828800000.0,d2015_24,Midwest Tornado Outbreak (March 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-03-14:214a7111c4b0,cost_cpi_adjusted,2017-03-14,1300000000.0,y2017,Southeast Freeze (March 2017); freeze
+noaa_ncei_billion_disasters,noaa_billion:2017-03-14:214a7111c4b0,cost_cpi_adjusted,2017-03-14,1300000000.0,d2015_24,Southeast Freeze (March 2017); freeze
+noaa_ncei_billion_disasters,noaa_billion:2017-03-26:072a3c9c3013,cost_cpi_adjusted,2017-03-26,3476600000.0,y2017,South/Southeast Severe Weather (March 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-03-26:072a3c9c3013,cost_cpi_adjusted,2017-03-26,3476600000.0,d2015_24,South/Southeast Severe Weather (March 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-04-04:4ce41acfc00f,cost_cpi_adjusted,2017-04-04,1259200000.0,y2017,Southeast Severe Weather and Tornadoes (April 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-04-04:4ce41acfc00f,cost_cpi_adjusted,2017-04-04,1259200000.0,d2015_24,Southeast Severe Weather and Tornadoes (April 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-04-20:8951c1e9ddb7,cost_cpi_adjusted,2017-04-20,1152000000.0,y2017,South and Southeast Severe Weather (April 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-04-20:8951c1e9ddb7,cost_cpi_adjusted,2017-04-20,1152000000.0,d2015_24,South and Southeast Severe Weather (April 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-04-25:e06286f2a6ca,cost_cpi_adjusted,2017-04-25,2156700000.0,y2017,Missouri and Arkansas Flooding and Central Severe Weather (May 2017); flooding
+noaa_ncei_billion_disasters,noaa_billion:2017-04-25:e06286f2a6ca,cost_cpi_adjusted,2017-04-25,2156700000.0,d2015_24,Missouri and Arkansas Flooding and Central Severe Weather (May 2017); flooding
+noaa_ncei_billion_disasters,noaa_billion:2017-05-08:dd67ea15312d,cost_cpi_adjusted,2017-05-08,4321500000.0,y2017,Colorado Hail Storm and Central Severe Weather (May 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-05-08:dd67ea15312d,cost_cpi_adjusted,2017-05-08,4321500000.0,d2015_24,Colorado Hail Storm and Central Severe Weather (May 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-05-15:93f7efb6b42d,cost_cpi_adjusted,2017-05-15,1214100000.0,y2017,North Central Severe Weather and Tornadoes (May 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-05-15:93f7efb6b42d,cost_cpi_adjusted,2017-05-15,1214100000.0,d2015_24,North Central Severe Weather and Tornadoes (May 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-06-01:0f76176c81c1,cost_cpi_adjusted,2017-06-01,23226500000.0,y2017,"Western Wildfires, California Firestorm (Summer-Fall 2017); wildfire"
+noaa_ncei_billion_disasters,noaa_billion:2017-06-01:0f76176c81c1,cost_cpi_adjusted,2017-06-01,23226500000.0,d2015_24,"Western Wildfires, California Firestorm (Summer-Fall 2017); wildfire"
+noaa_ncei_billion_disasters,noaa_billion:2017-06-09:bd81acd65798,cost_cpi_adjusted,2017-06-09,3031500000.0,y2017,Minnesota Hail Storm and Upper Midwest Severe Weather (June 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-06-09:bd81acd65798,cost_cpi_adjusted,2017-06-09,3031500000.0,d2015_24,Minnesota Hail Storm and Upper Midwest Severe Weather (June 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-06-12:bbd7721936c7,cost_cpi_adjusted,2017-06-12,1946700000.0,y2017,Midwest Severe Weather (June 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-06-12:bbd7721936c7,cost_cpi_adjusted,2017-06-12,1946700000.0,d2015_24,Midwest Severe Weather (June 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-06-27:bbd7721936c7,cost_cpi_adjusted,2017-06-27,1838300000.0,y2017,Midwest Severe Weather (June 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-06-27:bbd7721936c7,cost_cpi_adjusted,2017-06-27,1838300000.0,d2015_24,Midwest Severe Weather (June 2017); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2017-08-25:b17960997873,cost_cpi_adjusted,2017-08-25,160000000000.0,y2017,Hurricane Harvey (August 2017); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2017-08-25:b17960997873,cost_cpi_adjusted,2017-08-25,160000000000.0,d2015_24,Hurricane Harvey (August 2017); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2017-09-06:7ab1d26019cc,cost_cpi_adjusted,2017-09-06,64000000000.0,y2017,Hurricane Irma (September 2017); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2017-09-06:7ab1d26019cc,cost_cpi_adjusted,2017-09-06,64000000000.0,d2015_24,Hurricane Irma (September 2017); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2017-09-19:b5035ba12211,cost_cpi_adjusted,2017-09-19,115200000000.0,y2017,Hurricane Maria (September 2017); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2017-09-19:b5035ba12211,cost_cpi_adjusted,2017-09-19,115200000000.0,d2015_24,Hurricane Maria (September 2017); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2018-01-03:e13445b6e028,cost_cpi_adjusted,2018-01-03,1324600000.0,y2018,Central and Eastern Winter Storm (January 2018); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-01-03:e13445b6e028,cost_cpi_adjusted,2018-01-03,1324600000.0,d2015_24,Central and Eastern Winter Storm (January 2018); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-03-01:d59ab3908993,cost_cpi_adjusted,2018-03-01,2786400000.0,y2018,Northeast Winter Storm (March 2018); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-03-01:d59ab3908993,cost_cpi_adjusted,2018-03-01,2786400000.0,d2015_24,Northeast Winter Storm (March 2018); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-03-18:113dd467cc74,cost_cpi_adjusted,2018-03-18,1844100000.0,y2018,Southeastern Tornadoes and Severe Weather (March 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-03-18:113dd467cc74,cost_cpi_adjusted,2018-03-18,1844100000.0,d2015_24,Southeastern Tornadoes and Severe Weather (March 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-04-13:8ffd64ec7433,cost_cpi_adjusted,2018-04-13,1660700000.0,y2018,Southern and Eastern Tornadoes and Severe Weather (April 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-04-13:8ffd64ec7433,cost_cpi_adjusted,2018-04-13,1660700000.0,d2015_24,Southern and Eastern Tornadoes and Severe Weather (April 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-05-01:e79f749d2dde,cost_cpi_adjusted,2018-05-01,1751300000.0,y2018,Central and Northeast Severe Weather (May 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-05-01:e79f749d2dde,cost_cpi_adjusted,2018-05-01,1751300000.0,d2015_24,Central and Northeast Severe Weather (May 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-05-13:3a4697be05d3,cost_cpi_adjusted,2018-05-13,1726200000.0,y2018,Central and Eastern Severe Weather (May 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-05-13:3a4697be05d3,cost_cpi_adjusted,2018-05-13,1726200000.0,d2015_24,Central and Eastern Severe Weather (May 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-06-01:6b7e43e21fe1,cost_cpi_adjusted,2018-06-01,3797400000.0,y2018,Southwest/Southern Plains Drought (Summer-Fall 2018); drought
+noaa_ncei_billion_disasters,noaa_billion:2018-06-01:6b7e43e21fe1,cost_cpi_adjusted,2018-06-01,3797400000.0,d2015_24,Southwest/Southern Plains Drought (Summer-Fall 2018); drought
+noaa_ncei_billion_disasters,noaa_billion:2018-06-01:d143d31b460d,cost_cpi_adjusted,2018-06-01,30000000000.0,y2018,"Western Wildfires, California Firestorm (Summer-Fall 2018); wildfire"
+noaa_ncei_billion_disasters,noaa_billion:2018-06-01:d143d31b460d,cost_cpi_adjusted,2018-06-01,30000000000.0,d2015_24,"Western Wildfires, California Firestorm (Summer-Fall 2018); wildfire"
+noaa_ncei_billion_disasters,noaa_billion:2018-06-06:628555df8bbe,cost_cpi_adjusted,2018-06-06,1625000000.0,y2018,Texas Hail Storm (June 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-06-06:628555df8bbe,cost_cpi_adjusted,2018-06-06,1625000000.0,d2015_24,Texas Hail Storm (June 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-06-13:dc443f69c586,cost_cpi_adjusted,2018-06-13,1193800000.0,y2018,Colorado Hail Storm (June 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-06-13:dc443f69c586,cost_cpi_adjusted,2018-06-13,1193800000.0,d2015_24,Colorado Hail Storm (June 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-06-18:dc443f69c586,cost_cpi_adjusted,2018-06-18,2778800000.0,y2018,Colorado Hail Storm (June 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-06-18:dc443f69c586,cost_cpi_adjusted,2018-06-18,2778800000.0,d2015_24,Colorado Hail Storm (June 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-07-19:1302c5252ff5,cost_cpi_adjusted,2018-07-19,1981600000.0,y2018,Central and Eastern Tornadoes and Severe Weather (July 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-07-19:1302c5252ff5,cost_cpi_adjusted,2018-07-19,1981600000.0,d2015_24,Central and Eastern Tornadoes and Severe Weather (July 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-07-26:2b2b1cfc6463,cost_cpi_adjusted,2018-07-26,1063800000.0,y2018,Mountain West Severe Weather (July 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-07-26:2b2b1cfc6463,cost_cpi_adjusted,2018-07-26,1063800000.0,d2015_24,Mountain West Severe Weather (July 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-08-06:1a3c5d1e4296,cost_cpi_adjusted,2018-08-06,1281400000.0,y2018,Rockies and Plains Hail Storms (August 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-08-06:1a3c5d1e4296,cost_cpi_adjusted,2018-08-06,1281400000.0,d2015_24,Rockies and Plains Hail Storms (August 2018); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2018-09-13:79b9b3a794cd,cost_cpi_adjusted,2018-09-13,30000000000.0,y2018,Hurricane Florence (September 2018); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2018-09-13:79b9b3a794cd,cost_cpi_adjusted,2018-09-13,30000000000.0,d2015_24,Hurricane Florence (September 2018); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2018-10-10:264e82bbb227,cost_cpi_adjusted,2018-10-10,31218800000.0,y2018,Hurricane Michael (October 2018); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2018-10-10:264e82bbb227,cost_cpi_adjusted,2018-10-10,31218800000.0,d2015_24,Hurricane Michael (October 2018); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2019-02-23:fe74ecb0d4df,cost_cpi_adjusted,2019-02-23,1547200000.0,y2019,"Southeast, Ohio Valley and Northeast Severe Weather (February 2019); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2019-02-23:fe74ecb0d4df,cost_cpi_adjusted,2019-02-23,1547200000.0,d2015_24,"Southeast, Ohio Valley and Northeast Severe Weather (February 2019); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2019-03-14:d5c034ad59aa,cost_cpi_adjusted,2019-03-14,13408900000.0,y2019,Missouri River and North Central Flooding (March 2019); flooding
+noaa_ncei_billion_disasters,noaa_billion:2019-03-14:d5c034ad59aa,cost_cpi_adjusted,2019-03-14,13408900000.0,d2015_24,Missouri River and North Central Flooding (March 2019); flooding
+noaa_ncei_billion_disasters,noaa_billion:2019-03-15:1abc542ab1d1,cost_cpi_adjusted,2019-03-15,7649600000.0,y2019,"Mississippi River, Midwest and Southern Flooding (July 2019); flooding"
+noaa_ncei_billion_disasters,noaa_billion:2019-03-15:1abc542ab1d1,cost_cpi_adjusted,2019-03-15,7649600000.0,d2015_24,"Mississippi River, Midwest and Southern Flooding (July 2019); flooding"
+noaa_ncei_billion_disasters,noaa_billion:2019-03-22:98906e1da9f2,cost_cpi_adjusted,2019-03-22,1903400000.0,y2019,Texas Hail Storm (March 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2019-03-22:98906e1da9f2,cost_cpi_adjusted,2019-03-22,1903400000.0,d2015_24,Texas Hail Storm (March 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2019-04-13:bba83e462f15,cost_cpi_adjusted,2019-04-13,1552500000.0,y2019,Southern and Eastern Tornadoes and Severe Weather (April 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2019-04-13:bba83e462f15,cost_cpi_adjusted,2019-04-13,1552500000.0,d2015_24,Southern and Eastern Tornadoes and Severe Weather (April 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2019-05-07:7fdc00ec5811,cost_cpi_adjusted,2019-05-07,1862400000.0,y2019,South and Southeast Severe Weather (May 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2019-05-07:7fdc00ec5811,cost_cpi_adjusted,2019-05-07,1862400000.0,d2015_24,South and Southeast Severe Weather (May 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2019-05-16:2328e78ccb1c,cost_cpi_adjusted,2019-05-16,1196900000.0,y2019,Central Severe Weather (May 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2019-05-16:2328e78ccb1c,cost_cpi_adjusted,2019-05-16,1196900000.0,d2015_24,Central Severe Weather (May 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2019-05-20:d27249f6ffec,cost_cpi_adjusted,2019-05-20,3720800000.0,y2019,Arkansas River Flooding (June 2019); flooding
+noaa_ncei_billion_disasters,noaa_billion:2019-05-20:d27249f6ffec,cost_cpi_adjusted,2019-05-20,3720800000.0,d2015_24,Arkansas River Flooding (June 2019); flooding
+noaa_ncei_billion_disasters,noaa_billion:2019-05-26:54a0c1feb471,cost_cpi_adjusted,2019-05-26,5655600000.0,y2019,"Rockies, Central and Northeast Tornadoes and Severe Weather (May 2019); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2019-05-26:54a0c1feb471,cost_cpi_adjusted,2019-05-26,5655600000.0,d2015_24,"Rockies, Central and Northeast Tornadoes and Severe Weather (May 2019); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2019-06-01:b95bd5129af1,cost_cpi_adjusted,2019-06-01,5535000000.0,y2019,California and Alaska Wildfires (Summer-Fall 2019); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2019-06-01:b95bd5129af1,cost_cpi_adjusted,2019-06-01,5535000000.0,d2015_24,California and Alaska Wildfires (Summer-Fall 2019); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2019-07-04:d2ec6d59fca7,cost_cpi_adjusted,2019-07-04,1239800000.0,y2019,Colorado Hail Storms (July 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2019-07-04:d2ec6d59fca7,cost_cpi_adjusted,2019-07-04,1239800000.0,d2015_24,Colorado Hail Storms (July 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2019-08-28:2a3f7c062524,cost_cpi_adjusted,2019-08-28,1980300000.0,y2019,Hurricane Dorian (September 2019); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2019-08-28:2a3f7c062524,cost_cpi_adjusted,2019-08-28,1980300000.0,d2015_24,Hurricane Dorian (September 2019); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2019-09-17:df1a8da6e8ca,cost_cpi_adjusted,2019-09-17,6150000000.0,y2019,Tropical Storm Imelda (September 2019); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2019-09-17:df1a8da6e8ca,cost_cpi_adjusted,2019-09-17,6150000000.0,d2015_24,Tropical Storm Imelda (September 2019); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2019-10-20:8dd6b052ce1b,cost_cpi_adjusted,2019-10-20,2113100000.0,y2019,Texas Tornadoes and Central Severe Weather (October 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2019-10-20:8dd6b052ce1b,cost_cpi_adjusted,2019-10-20,2113100000.0,d2015_24,Texas Tornadoes and Central Severe Weather (October 2019); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-01-10:d9b7a1f9ce4c,cost_cpi_adjusted,2020-01-10,1401800000.0,y2020,Southeast Tornadoes and Northern Storms and Flooding (January 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-01-10:d9b7a1f9ce4c,cost_cpi_adjusted,2020-01-10,1401800000.0,d2015_24,Southeast Tornadoes and Northern Storms and Flooding (January 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-02-05:d09117ea905a,cost_cpi_adjusted,2020-02-05,1532200000.0,y2020,"South, East and Northeast Severe Weather (February 2020); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2020-02-05:d09117ea905a,cost_cpi_adjusted,2020-02-05,1532200000.0,d2015_24,"South, East and Northeast Severe Weather (February 2020); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2020-03-02:82442296f51f,cost_cpi_adjusted,2020-03-02,2850000000.0,y2020,Tennessee Tornadoes and Southeast Severe Weather (March 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-03-02:82442296f51f,cost_cpi_adjusted,2020-03-02,2850000000.0,d2015_24,Tennessee Tornadoes and Southeast Severe Weather (March 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-03-27:929f26078721,cost_cpi_adjusted,2020-03-27,3120900000.0,y2020,Midwest and Ohio Valley Severe Weather (March 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-03-27:929f26078721,cost_cpi_adjusted,2020-03-27,3120900000.0,d2015_24,Midwest and Ohio Valley Severe Weather (March 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-04-07:01ee971f456a,cost_cpi_adjusted,2020-04-07,3543900000.0,y2020,North Central and Ohio Valley Hail Storms and Severe Weather (April 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-04-07:01ee971f456a,cost_cpi_adjusted,2020-04-07,3543900000.0,d2015_24,North Central and Ohio Valley Hail Storms and Severe Weather (April 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-04-12:bd74e347493e,cost_cpi_adjusted,2020-04-12,4236200000.0,y2020,Southeast and Eastern Tornado Outbreak (April 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-04-12:bd74e347493e,cost_cpi_adjusted,2020-04-12,4236200000.0,d2015_24,Southeast and Eastern Tornado Outbreak (April 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-04-21:cc1dcbbd77bb,cost_cpi_adjusted,2020-04-21,1660600000.0,y2020,Southern Severe Weather (April 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-04-21:cc1dcbbd77bb,cost_cpi_adjusted,2020-04-21,1660600000.0,d2015_24,Southern Severe Weather (April 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-04-27:ca1e57bc0850,cost_cpi_adjusted,2020-04-27,1263300000.0,y2020,"Central, Southern and Eastern Severe Weather (April 2020); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2020-04-27:ca1e57bc0850,cost_cpi_adjusted,2020-04-27,1263300000.0,d2015_24,"Central, Southern and Eastern Severe Weather (April 2020); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2020-05-03:f3c6d8f880c8,cost_cpi_adjusted,2020-05-03,2598900000.0,y2020,Central and Eastern Severe Weather (May 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-05-03:f3c6d8f880c8,cost_cpi_adjusted,2020-05-03,2598900000.0,d2015_24,Central and Eastern Severe Weather (May 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-05-20:2f25611e66e2,cost_cpi_adjusted,2020-05-20,1948600000.0,y2020,"South, Central and Eastern Severe Weather (May 2020); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2020-05-20:2f25611e66e2,cost_cpi_adjusted,2020-05-20,1948600000.0,d2015_24,"South, Central and Eastern Severe Weather (May 2020); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2020-05-27:542307649fe0,cost_cpi_adjusted,2020-05-27,1722000000.0,y2020,South Texas Hail Storms (May 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-05-27:542307649fe0,cost_cpi_adjusted,2020-05-27,1722000000.0,d2015_24,South Texas Hail Storms (May 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-06-01:241b8fcb7b18,cost_cpi_adjusted,2020-06-01,5439100000.0,y2020,Western/Central Drought and Heat Wave (Summer-Fall 2020); drought
+noaa_ncei_billion_disasters,noaa_billion:2020-06-01:241b8fcb7b18,cost_cpi_adjusted,2020-06-01,5439100000.0,d2015_24,Western/Central Drought and Heat Wave (Summer-Fall 2020); drought
+noaa_ncei_billion_disasters,noaa_billion:2020-07-10:474ab2518f15,cost_cpi_adjusted,2020-07-10,1459100000.0,y2020,Central Severe Weather (July 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-07-10:474ab2518f15,cost_cpi_adjusted,2020-07-10,1459100000.0,d2015_24,Central Severe Weather (July 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-07-25:4bd31258993c,cost_cpi_adjusted,2020-07-25,1300800000.0,y2020,Hurricane Hanna (July 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-07-25:4bd31258993c,cost_cpi_adjusted,2020-07-25,1300800000.0,d2015_24,Hurricane Hanna (July 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-08-01:be7b9a126ed7,cost_cpi_adjusted,2020-08-01,19904500000.0,y2020,"Western Wildfires - California, Oregon, Washington Firestorms (Fall 2020); wildfire"
+noaa_ncei_billion_disasters,noaa_billion:2020-08-01:be7b9a126ed7,cost_cpi_adjusted,2020-08-01,19904500000.0,d2015_24,"Western Wildfires - California, Oregon, Washington Firestorms (Fall 2020); wildfire"
+noaa_ncei_billion_disasters,noaa_billion:2020-08-03:38460a64ad14,cost_cpi_adjusted,2020-08-03,5756100000.0,y2020,Hurricane Isaias (August 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-08-03:38460a64ad14,cost_cpi_adjusted,2020-08-03,5756100000.0,d2015_24,Hurricane Isaias (August 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-08-10:d2b80cfac7e2,cost_cpi_adjusted,2020-08-10,13452900000.0,y2020,Central Severe Weather - Derecho (August 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-08-10:d2b80cfac7e2,cost_cpi_adjusted,2020-08-10,13452900000.0,d2015_24,Central Severe Weather - Derecho (August 2020); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2020-08-27:95ffcef50a11,cost_cpi_adjusted,2020-08-27,28090300000.0,y2020,Hurricane Laura (August 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-08-27:95ffcef50a11,cost_cpi_adjusted,2020-08-27,28090300000.0,d2015_24,Hurricane Laura (August 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-09-15:d428670dc76d,cost_cpi_adjusted,2020-09-15,8801500000.0,y2020,Hurricane Sally (September 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-09-15:d428670dc76d,cost_cpi_adjusted,2020-09-15,8801500000.0,d2015_24,Hurricane Sally (September 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-10-09:884f5b083420,cost_cpi_adjusted,2020-10-09,3469300000.0,y2020,Hurricane Delta (October 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-10-09:884f5b083420,cost_cpi_adjusted,2020-10-09,3469300000.0,d2015_24,Hurricane Delta (October 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-10-28:07ae54477619,cost_cpi_adjusted,2020-10-28,5266000000.0,y2020,Hurricane Zeta (October 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-10-28:07ae54477619,cost_cpi_adjusted,2020-10-28,5266000000.0,d2015_24,Hurricane Zeta (October 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-11-08:545c6ed287f5,cost_cpi_adjusted,2020-11-08,1766700000.0,y2020,Tropical Storm Eta (November 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2020-11-08:545c6ed287f5,cost_cpi_adjusted,2020-11-08,1766700000.0,d2015_24,Tropical Storm Eta (November 2020); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2021-01-01:f0caa4fd21e9,cost_cpi_adjusted,2021-01-01,10201900000.0,y2021,Western Drought and Heat Wave (2021); drought
+noaa_ncei_billion_disasters,noaa_billion:2021-01-01:f0caa4fd21e9,cost_cpi_adjusted,2021-01-01,10201900000.0,d2015_24,Western Drought and Heat Wave (2021); drought
+noaa_ncei_billion_disasters,noaa_billion:2021-01-24:5c9d883de400,cost_cpi_adjusted,2021-01-24,1325000000.0,y2021,California Flooding and Severe Weather (January 2021); flooding
+noaa_ncei_billion_disasters,noaa_billion:2021-01-24:5c9d883de400,cost_cpi_adjusted,2021-01-24,1325000000.0,d2015_24,California Flooding and Severe Weather (January 2021); flooding
+noaa_ncei_billion_disasters,noaa_billion:2021-02-10:4478b1f281f3,cost_cpi_adjusted,2021-02-10,27223200000.0,y2021,"Northwest, Central, Eastern Winter Storm and Cold Wave (February 2021); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:2021-02-10:4478b1f281f3,cost_cpi_adjusted,2021-02-10,27223200000.0,d2015_24,"Northwest, Central, Eastern Winter Storm and Cold Wave (February 2021); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:2021-03-24:462e0744bc81,cost_cpi_adjusted,2021-03-24,1995800000.0,y2021,Southeast Tornadoes and Severe Weather (March 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-03-24:462e0744bc81,cost_cpi_adjusted,2021-03-24,1995800000.0,d2015_24,Southeast Tornadoes and Severe Weather (March 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-03-27:fd8064939af5,cost_cpi_adjusted,2021-03-27,1601900000.0,y2021,Eastern Severe Weather (March 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-03-27:fd8064939af5,cost_cpi_adjusted,2021-03-27,1601900000.0,d2015_24,Eastern Severe Weather (March 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-04-12:57413eb81e04,cost_cpi_adjusted,2021-04-12,1755300000.0,y2021,Texas Hail Storms (April 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-04-12:57413eb81e04,cost_cpi_adjusted,2021-04-12,1755300000.0,d2015_24,Texas Hail Storms (April 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-04-27:31b2ab2496c3,cost_cpi_adjusted,2021-04-27,3747400000.0,y2021,Texas and Oklahoma Severe Weather (April 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-04-27:31b2ab2496c3,cost_cpi_adjusted,2021-04-27,3747400000.0,d2015_24,Texas and Oklahoma Severe Weather (April 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-05-02:4511ecb07746,cost_cpi_adjusted,2021-05-02,1479100000.0,y2021,Southern Tornadoes and Southeast Severe Weather (May 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-05-02:4511ecb07746,cost_cpi_adjusted,2021-05-02,1479100000.0,d2015_24,Southern Tornadoes and Southeast Severe Weather (May 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-05-17:375fd4f1a3c5,cost_cpi_adjusted,2021-05-17,1569600000.0,y2021,Louisiana Flooding (May 2021); flooding
+noaa_ncei_billion_disasters,noaa_billion:2021-05-17:375fd4f1a3c5,cost_cpi_adjusted,2021-05-17,1569600000.0,d2015_24,Louisiana Flooding (May 2021); flooding
+noaa_ncei_billion_disasters,noaa_billion:2021-06-01:3a9c0eef6cdc,cost_cpi_adjusted,2021-06-01,12064000000.0,y2021,Western Wildfires (2021); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2021-06-01:3a9c0eef6cdc,cost_cpi_adjusted,2021-06-01,12064000000.0,d2015_24,Western Wildfires (2021); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2021-06-17:caa8204e1a88,cost_cpi_adjusted,2021-06-17,1980100000.0,y2021,Ohio Valley Hail Storms (June 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-06-17:caa8204e1a88,cost_cpi_adjusted,2021-06-17,1980100000.0,d2015_24,Ohio Valley Hail Storms (June 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-06-24:04a55da6b343,cost_cpi_adjusted,2021-06-24,1453600000.0,y2021,Central Severe Storms (June 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-06-24:04a55da6b343,cost_cpi_adjusted,2021-06-24,1453600000.0,d2015_24,Central Severe Storms (June 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-07-07:362891a3fa69,cost_cpi_adjusted,2021-07-07,1407100000.0,y2021,Tropical Storm Elsa (July 2021); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2021-07-07:362891a3fa69,cost_cpi_adjusted,2021-07-07,1407100000.0,d2015_24,Tropical Storm Elsa (July 2021); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2021-07-08:cb33f81543a6,cost_cpi_adjusted,2021-07-08,1252800000.0,y2021,Central Severe Storms (July 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-07-08:cb33f81543a6,cost_cpi_adjusted,2021-07-08,1252800000.0,d2015_24,Central Severe Storms (July 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-08-10:0f2cbcbd59a0,cost_cpi_adjusted,2021-08-10,1489500000.0,y2021,North Central Severe Weather (August 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-08-10:0f2cbcbd59a0,cost_cpi_adjusted,2021-08-10,1489500000.0,d2015_24,North Central Severe Weather (August 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-08-16:480a42c30eb5,cost_cpi_adjusted,2021-08-16,1481300000.0,y2021,Tropical Storm Fred (August 2021); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2021-08-16:480a42c30eb5,cost_cpi_adjusted,2021-08-16,1481300000.0,d2015_24,Tropical Storm Fred (August 2021); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2021-08-29:d387c7cd843c,cost_cpi_adjusted,2021-08-29,84608100000.0,y2021,Hurricane Ida (August 2021); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2021-08-29:d387c7cd843c,cost_cpi_adjusted,2021-08-29,84608100000.0,d2015_24,Hurricane Ida (August 2021); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2021-09-14:1dae90433f21,cost_cpi_adjusted,2021-09-14,1168500000.0,y2021,Hurricane Nicholas (September 2021); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2021-09-14:1dae90433f21,cost_cpi_adjusted,2021-09-14,1168500000.0,d2015_24,Hurricane Nicholas (September 2021); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2021-12-10:44861064741f,cost_cpi_adjusted,2021-12-10,4463100000.0,y2021,"Southeast, Central Tornado Outbreak (December 2021); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2021-12-10:44861064741f,cost_cpi_adjusted,2021-12-10,4463100000.0,d2015_24,"Southeast, Central Tornado Outbreak (December 2021); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2021-12-15:092ec1d2bed5,cost_cpi_adjusted,2021-12-15,2031500000.0,y2021,Midwest Derecho and Tornado Outbreak (December 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2021-12-15:092ec1d2bed5,cost_cpi_adjusted,2021-12-15,2031500000.0,d2015_24,Midwest Derecho and Tornado Outbreak (December 2021); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-01-01:c7583e3f1afd,cost_cpi_adjusted,2022-01-01,23480600000.0,y2022,Western/Central Drought and Heat Wave (2022); drought
+noaa_ncei_billion_disasters,noaa_billion:2022-01-01:c7583e3f1afd,cost_cpi_adjusted,2022-01-01,23480600000.0,d2015_24,Western/Central Drought and Heat Wave (2022); drought
+noaa_ncei_billion_disasters,noaa_billion:2022-02-21:b14b9cc53e2a,cost_cpi_adjusted,2022-02-21,1118900000.0,y2022,Texas Hail Storms (February 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-02-21:b14b9cc53e2a,cost_cpi_adjusted,2022-02-21,1118900000.0,d2015_24,Texas Hail Storms (February 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-03-30:54ad80486d99,cost_cpi_adjusted,2022-03-30,1381600000.0,y2022,Southern Tornado Outbreak (March 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-03-30:54ad80486d99,cost_cpi_adjusted,2022-03-30,1381600000.0,d2015_24,Southern Tornado Outbreak (March 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-04-01:69f2bc489a2f,cost_cpi_adjusted,2022-04-01,3327900000.0,y2022,Western Wildfires (Spring-Fall 2022); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2022-04-01:69f2bc489a2f,cost_cpi_adjusted,2022-04-01,3327900000.0,d2015_24,Western Wildfires (Spring-Fall 2022); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2022-04-04:58a6b076cff2,cost_cpi_adjusted,2022-04-04,1544800000.0,y2022,Southeast Tornado Outbreak (April 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-04-04:58a6b076cff2,cost_cpi_adjusted,2022-04-04,1544800000.0,d2015_24,Southeast Tornado Outbreak (April 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-04-11:7ddd5f4519c8,cost_cpi_adjusted,2022-04-11,2915700000.0,y2022,Southern Severe Weather (April 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-04-11:7ddd5f4519c8,cost_cpi_adjusted,2022-04-11,2915700000.0,d2015_24,Southern Severe Weather (April 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-05-01:302a649b34d0,cost_cpi_adjusted,2022-05-01,1230100000.0,y2022,Southern and Central Severe Weather (May 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-05-01:302a649b34d0,cost_cpi_adjusted,2022-05-01,1230100000.0,d2015_24,Southern and Central Severe Weather (May 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-05-09:6c1dbf386bf3,cost_cpi_adjusted,2022-05-09,2354400000.0,y2022,North Central Hail Storms (May 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-05-09:6c1dbf386bf3,cost_cpi_adjusted,2022-05-09,2354400000.0,d2015_24,North Central Hail Storms (May 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-05-11:3ac197e44c91,cost_cpi_adjusted,2022-05-11,2949600000.0,y2022,North Central Severe Weather (May 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-05-11:3ac197e44c91,cost_cpi_adjusted,2022-05-11,2949600000.0,d2015_24,North Central Severe Weather (May 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-05-19:6c1dbf386bf3,cost_cpi_adjusted,2022-05-19,2625400000.0,y2022,North Central Hail Storms (May 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-05-19:6c1dbf386bf3,cost_cpi_adjusted,2022-05-19,2625400000.0,d2015_24,North Central Hail Storms (May 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-06-07:bb0fbc181ac2,cost_cpi_adjusted,2022-06-07,2044800000.0,y2022,Central Severe Weather (June 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-06-07:bb0fbc181ac2,cost_cpi_adjusted,2022-06-07,2044800000.0,d2015_24,Central Severe Weather (June 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-06-13:8131889757c3,cost_cpi_adjusted,2022-06-13,3418600000.0,y2022,Central Derecho (June 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-06-13:8131889757c3,cost_cpi_adjusted,2022-06-13,3418600000.0,d2015_24,Central Derecho (June 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-07-22:5db7b62228c0,cost_cpi_adjusted,2022-07-22,1433800000.0,y2022,North Central and Eastern Severe Weather (July 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-07-22:5db7b62228c0,cost_cpi_adjusted,2022-07-22,1433800000.0,d2015_24,North Central and Eastern Severe Weather (July 2022); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-07-26:469db7b24dfb,cost_cpi_adjusted,2022-07-26,1567600000.0,y2022,Kentucky and Missouri Flooding (July 2022); flooding
+noaa_ncei_billion_disasters,noaa_billion:2022-07-26:469db7b24dfb,cost_cpi_adjusted,2022-07-26,1567600000.0,d2015_24,Kentucky and Missouri Flooding (July 2022); flooding
+noaa_ncei_billion_disasters,noaa_billion:2022-09-17:38d954e3082c,cost_cpi_adjusted,2022-09-17,2685700000.0,y2022,Hurricane Fiona (September 2022); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2022-09-17:38d954e3082c,cost_cpi_adjusted,2022-09-17,2685700000.0,d2015_24,Hurricane Fiona (September 2022); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2022-09-28:29a8ea00e55a,cost_cpi_adjusted,2022-09-28,119626000000.0,y2022,Hurricane Ian (September 2022); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2022-09-28:29a8ea00e55a,cost_cpi_adjusted,2022-09-28,119626000000.0,d2015_24,Hurricane Ian (September 2022); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2022-11-10:77240b7ab979,cost_cpi_adjusted,2022-11-10,1081200000.0,y2022,Hurricane Nicole (November 2022); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2022-11-10:77240b7ab979,cost_cpi_adjusted,2022-11-10,1081200000.0,d2015_24,Hurricane Nicole (November 2022); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2022-12-21:7a9d3bdd6a9a,cost_cpi_adjusted,2022-12-21,8951700000.0,y2022,Central and Eastern Winter Storm and Cold Wave (December 2022); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-12-21:7a9d3bdd6a9a,cost_cpi_adjusted,2022-12-21,8951700000.0,d2015_24,Central and Eastern Winter Storm and Cold Wave (December 2022); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2022-12-26:16b72cdb7a9f,cost_cpi_adjusted,2022-12-26,4725000000.0,y2022,California Flooding (December 2022 - March 2023); flooding
+noaa_ncei_billion_disasters,noaa_billion:2022-12-26:16b72cdb7a9f,cost_cpi_adjusted,2022-12-26,4725000000.0,d2015_24,California Flooding (December 2022 - March 2023); flooding
+noaa_ncei_billion_disasters,noaa_billion:2023-02-02:8c58a7df60ae,cost_cpi_adjusted,2023-02-02,1838800000.0,y2023,Northeastern Winter Storm/Cold Wave (February 2023); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-02-02:8c58a7df60ae,cost_cpi_adjusted,2023-02-02,1838800000.0,d2015_24,Northeastern Winter Storm/Cold Wave (February 2023); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-03-02:5e8b65a3b955,cost_cpi_adjusted,2023-03-02,6170000000.0,y2023,Southern and Eastern Severe Weather (March 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-03-02:5e8b65a3b955,cost_cpi_adjusted,2023-03-02,6170000000.0,d2015_24,Southern and Eastern Severe Weather (March 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-03-24:0b8a28c9783f,cost_cpi_adjusted,2023-03-24,2956000000.0,y2023,Southern and Eastern Severe Weather (April 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-03-24:0b8a28c9783f,cost_cpi_adjusted,2023-03-24,2956000000.0,d2015_24,Southern and Eastern Severe Weather (April 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-03-31:9f6df092956f,cost_cpi_adjusted,2023-03-31,5909800000.0,y2023,Central Tornado Outbreak and Eastern Severe Weather (March 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-03-31:9f6df092956f,cost_cpi_adjusted,2023-03-31,5909800000.0,d2015_24,Central Tornado Outbreak and Eastern Severe Weather (March 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-04-01:f10589125fa2,cost_cpi_adjusted,2023-04-01,14786700000.0,y2023,Southern/Midwestern Drought and Heatwave (Spring-Fall 2023); drought
+noaa_ncei_billion_disasters,noaa_billion:2023-04-01:f10589125fa2,cost_cpi_adjusted,2023-04-01,14786700000.0,d2015_24,Southern/Midwestern Drought and Heatwave (Spring-Fall 2023); drought
+noaa_ncei_billion_disasters,noaa_billion:2023-04-04:eba975b5b9b9,cost_cpi_adjusted,2023-04-04,2956100000.0,y2023,Central and Eastern Severe Weather (April 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-04-04:eba975b5b9b9,cost_cpi_adjusted,2023-04-04,2956100000.0,d2015_24,Central and Eastern Severe Weather (April 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-04-12:15cb4ef70e5c,cost_cpi_adjusted,2023-04-12,1144000000.0,y2023,Fort Lauderdale Flash Flood (April 2023); flooding
+noaa_ncei_billion_disasters,noaa_billion:2023-04-12:15cb4ef70e5c,cost_cpi_adjusted,2023-04-12,1144000000.0,d2015_24,Fort Lauderdale Flash Flood (April 2023); flooding
+noaa_ncei_billion_disasters,noaa_billion:2023-04-15:989a9356ff0b,cost_cpi_adjusted,2023-04-15,1401900000.0,y2023,Central and Southern Severe Weather (April 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-04-15:989a9356ff0b,cost_cpi_adjusted,2023-04-15,1401900000.0,d2015_24,Central and Southern Severe Weather (April 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-04-19:4383070b8bca,cost_cpi_adjusted,2023-04-19,3108300000.0,y2023,Central Severe Weather (April 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-04-19:4383070b8bca,cost_cpi_adjusted,2023-04-19,3108300000.0,d2015_24,Central Severe Weather (April 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-04-25:3075d5cd1e70,cost_cpi_adjusted,2023-04-25,1372800000.0,y2023,Southern Severe Weather (April 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-04-25:3075d5cd1e70,cost_cpi_adjusted,2023-04-25,1372800000.0,d2015_24,Southern Severe Weather (April 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-05-06:3cf08f046ba1,cost_cpi_adjusted,2023-05-06,2222500000.0,y2023,Central Severe Weather (May 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-05-06:3cf08f046ba1,cost_cpi_adjusted,2023-05-06,2222500000.0,d2015_24,Central Severe Weather (May 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-05-10:dd0c2f770b99,cost_cpi_adjusted,2023-05-10,3563000000.0,y2023,Central and Eastern Tornadoes and Hail Storms (May 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-05-10:dd0c2f770b99,cost_cpi_adjusted,2023-05-10,3563000000.0,d2015_24,Central and Eastern Tornadoes and Hail Storms (May 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-05-18:edc509303d57,cost_cpi_adjusted,2023-05-18,1690000000.0,y2023,Texas Hail Storms (May 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-05-18:edc509303d57,cost_cpi_adjusted,2023-05-18,1690000000.0,d2015_24,Texas Hail Storms (May 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-05-24:a5ef6c20f49d,cost_cpi_adjusted,2023-05-24,4420000000.0,y2023,Typhoon Mawar (May 2023); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2023-05-24:a5ef6c20f49d,cost_cpi_adjusted,2023-05-24,4420000000.0,d2015_24,Typhoon Mawar (May 2023); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2023-06-11:8c3d152f7d7f,cost_cpi_adjusted,2023-06-11,4193200000.0,y2023,Southern Severe Weather (June 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-06-11:8c3d152f7d7f,cost_cpi_adjusted,2023-06-11,4193200000.0,d2015_24,Southern Severe Weather (June 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-06-15:f5f1c6658a00,cost_cpi_adjusted,2023-06-15,3918700000.0,y2023,Central and Southern Severe Weather (June 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-06-15:f5f1c6658a00,cost_cpi_adjusted,2023-06-15,3918700000.0,d2015_24,Central and Southern Severe Weather (June 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-06-21:d01762bafd0b,cost_cpi_adjusted,2023-06-21,5453900000.0,y2023,Rockies Hail Storms and Central and Eastern Severe Weather (June 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-06-21:d01762bafd0b,cost_cpi_adjusted,2023-06-21,5453900000.0,d2015_24,Rockies Hail Storms and Central and Eastern Severe Weather (June 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-06-28:15e265fa0d3f,cost_cpi_adjusted,2023-06-28,1976800000.0,y2023,Central Severe Weather (June 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-06-28:15e265fa0d3f,cost_cpi_adjusted,2023-06-28,1976800000.0,d2015_24,Central Severe Weather (June 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-07-09:2d05785cf181,cost_cpi_adjusted,2023-07-09,2230400000.0,y2023,Northeastern Flooding and North Central Severe Weather (July 2023); flooding
+noaa_ncei_billion_disasters,noaa_billion:2023-07-09:2d05785cf181,cost_cpi_adjusted,2023-07-09,2230400000.0,d2015_24,Northeastern Flooding and North Central Severe Weather (July 2023); flooding
+noaa_ncei_billion_disasters,noaa_billion:2023-07-19:4609f3e1331d,cost_cpi_adjusted,2023-07-19,1887000000.0,y2023,North Central and Southeastern Severe Weather (July 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-07-19:4609f3e1331d,cost_cpi_adjusted,2023-07-19,1887000000.0,d2015_24,North Central and Southeastern Severe Weather (July 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-07-28:d4b3aad56547,cost_cpi_adjusted,2023-07-28,1526600000.0,y2023,North Central and Eastern Severe Weather (July 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-07-28:d4b3aad56547,cost_cpi_adjusted,2023-07-28,1526600000.0,d2015_24,North Central and Eastern Severe Weather (July 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-08-05:2834ca2653b2,cost_cpi_adjusted,2023-08-05,1680200000.0,y2023,Northeastern and Eastern Severe Weather (August 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-08-05:2834ca2653b2,cost_cpi_adjusted,2023-08-05,1680200000.0,d2015_24,Northeastern and Eastern Severe Weather (August 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-08-08:2c822923f2f1,cost_cpi_adjusted,2023-08-08,5665000000.0,y2023,Hawaii Firestorm (August 2023); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2023-08-08:2c822923f2f1,cost_cpi_adjusted,2023-08-08,5665000000.0,d2015_24,Hawaii Firestorm (August 2023); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2023-08-11:c5ccc631363e,cost_cpi_adjusted,2023-08-11,1828300000.0,y2023,Minnesota Hail Storms (August 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-08-11:c5ccc631363e,cost_cpi_adjusted,2023-08-11,1828300000.0,d2015_24,Minnesota Hail Storms (August 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-08-29:8dad46c414eb,cost_cpi_adjusted,2023-08-29,3559700000.0,y2023,Hurricane Idalia (August 2023); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2023-08-29:8dad46c414eb,cost_cpi_adjusted,2023-08-29,3559700000.0,d2015_24,Hurricane Idalia (August 2023); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2023-09-23:af0fa601ad0c,cost_cpi_adjusted,2023-09-23,1694500000.0,y2023,Southern Hail Storms (September 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-09-23:af0fa601ad0c,cost_cpi_adjusted,2023-09-23,1694500000.0,d2015_24,Southern Hail Storms (September 2023); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2023-12-16:38aa4ee7e9c2,cost_cpi_adjusted,2023-12-16,1314400000.0,y2023,East Coast Storm and Flooding (December 2023); flooding
+noaa_ncei_billion_disasters,noaa_billion:2023-12-16:38aa4ee7e9c2,cost_cpi_adjusted,2023-12-16,1314400000.0,d2015_24,East Coast Storm and Flooding (December 2023); flooding
+noaa_ncei_billion_disasters,noaa_billion:2024-01-01:23000de2e4ef,cost_cpi_adjusted,2024-01-01,5417000000.0,y2024,Southern/Eastern/Northwestern Drought and Heat Wave (2024); drought
+noaa_ncei_billion_disasters,noaa_billion:2024-01-01:23000de2e4ef,cost_cpi_adjusted,2024-01-01,5417000000.0,d2015_24,Southern/Eastern/Northwestern Drought and Heat Wave (2024); drought
+noaa_ncei_billion_disasters,noaa_billion:2024-01-08:4efefb816d30,cost_cpi_adjusted,2024-01-08,2780200000.0,y2024,Southern Tornado Outbreak and East Coast Storm (January 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-01-08:4efefb816d30,cost_cpi_adjusted,2024-01-08,2780200000.0,d2015_24,Southern Tornado Outbreak and East Coast Storm (January 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-01-12:d2213b045c7f,cost_cpi_adjusted,2024-01-12,1723800000.0,y2024,Northwest Winter Storm (January 2024); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-01-12:d2213b045c7f,cost_cpi_adjusted,2024-01-12,1723800000.0,d2015_24,Northwest Winter Storm (January 2024); winter_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-01-14:b9444435b45a,cost_cpi_adjusted,2024-01-14,1948300000.0,y2024,"Central, Southern, Northeastern Winter Storm and Cold Wave (January 2024); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:2024-01-14:b9444435b45a,cost_cpi_adjusted,2024-01-14,1948300000.0,d2015_24,"Central, Southern, Northeastern Winter Storm and Cold Wave (January 2024); winter_storm"
+noaa_ncei_billion_disasters,noaa_billion:2024-02-10:36a404be69a2,cost_cpi_adjusted,2024-02-10,1072000000.0,y2024,Southern Severe Weather (February 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-02-10:36a404be69a2,cost_cpi_adjusted,2024-02-10,1072000000.0,d2015_24,Southern Severe Weather (February 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-02-27:b7aa076d940e,cost_cpi_adjusted,2024-02-27,1534000000.0,y2024,Central and Eastern Severe Weather (February 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-02-27:b7aa076d940e,cost_cpi_adjusted,2024-02-27,1534000000.0,d2015_24,Central and Eastern Severe Weather (February 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-03-12:fb73e6cb6786,cost_cpi_adjusted,2024-03-12,6151600000.0,y2024,Central and Southern Severe Weather (March 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-03-12:fb73e6cb6786,cost_cpi_adjusted,2024-03-12,6151600000.0,d2015_24,Central and Southern Severe Weather (March 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-04-01:a1bea97007d9,cost_cpi_adjusted,2024-04-01,2465500000.0,y2024,Central Tornado Outbreak and Eastern Severe Weather (April 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-04-01:a1bea97007d9,cost_cpi_adjusted,2024-04-01,2465500000.0,d2015_24,Central Tornado Outbreak and Eastern Severe Weather (April 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-04-08:db3d0b26cb43,cost_cpi_adjusted,2024-04-08,2725100000.0,y2024,Southern and Eastern Severe Weather (April 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-04-08:db3d0b26cb43,cost_cpi_adjusted,2024-04-08,2725100000.0,d2015_24,Southern and Eastern Severe Weather (April 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-04-26:91d32de74e29,cost_cpi_adjusted,2024-04-26,1697800000.0,y2024,Central and Southern Tornado Outbreak (April 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-04-26:91d32de74e29,cost_cpi_adjusted,2024-04-26,1697800000.0,d2015_24,Central and Southern Tornado Outbreak (April 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-05-06:9c6e68f92a87,cost_cpi_adjusted,2024-05-06,6571000000.0,y2024,"Central, Southern, Southeastern Tornado Outbreak (May 2024); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2024-05-06:9c6e68f92a87,cost_cpi_adjusted,2024-05-06,6571000000.0,d2015_24,"Central, Southern, Southeastern Tornado Outbreak (May 2024); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2024-05-11:5b133adfbb11,cost_cpi_adjusted,2024-05-11,1124000000.0,y2024,Southern Severe Weather (May 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-05-11:5b133adfbb11,cost_cpi_adjusted,2024-05-11,1124000000.0,d2015_24,Southern Severe Weather (May 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-05-16:f4b7d2e623cd,cost_cpi_adjusted,2024-05-16,1551000000.0,y2024,Southern Derecho (May 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-05-16:f4b7d2e623cd,cost_cpi_adjusted,2024-05-16,1551000000.0,d2015_24,Southern Derecho (May 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-05-18:e25726527f35,cost_cpi_adjusted,2024-05-18,4907800000.0,y2024,"Central, Southern, Eastern Severe Weather (May 2024); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2024-05-18:e25726527f35,cost_cpi_adjusted,2024-05-18,4907800000.0,d2015_24,"Central, Southern, Eastern Severe Weather (May 2024); severe_storm"
+noaa_ncei_billion_disasters,noaa_billion:2024-05-25:810ad3a5cdb4,cost_cpi_adjusted,2024-05-25,3466400000.0,y2024,Central Tornado Outbreak (May 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-05-25:810ad3a5cdb4,cost_cpi_adjusted,2024-05-25,3466400000.0,d2015_24,Central Tornado Outbreak (May 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-05-27:e35cff4bdfa2,cost_cpi_adjusted,2024-05-27,2348300000.0,y2024,Texas Hail Storms (May 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-05-27:e35cff4bdfa2,cost_cpi_adjusted,2024-05-27,2348300000.0,d2015_24,Texas Hail Storms (May 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-05-31:0e095e41fbc9,cost_cpi_adjusted,2024-05-31,3012800000.0,y2024,Colorado Hail Storms and Southern Severe Weather (May 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-05-31:0e095e41fbc9,cost_cpi_adjusted,2024-05-31,3012800000.0,d2015_24,Colorado Hail Storms and Southern Severe Weather (May 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-06-12:242013eaba8e,cost_cpi_adjusted,2024-06-12,1228000000.0,y2024,Central and Eastern Severe Weather (June 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-06-12:242013eaba8e,cost_cpi_adjusted,2024-06-12,1228000000.0,d2015_24,Central and Eastern Severe Weather (June 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-06-16:c0add8c692fb,cost_cpi_adjusted,2024-06-16,1113000000.0,y2024,Upper Midwest Flooding (June 2024); flooding
+noaa_ncei_billion_disasters,noaa_billion:2024-06-16:c0add8c692fb,cost_cpi_adjusted,2024-06-16,1113000000.0,d2015_24,Upper Midwest Flooding (June 2024); flooding
+noaa_ncei_billion_disasters,noaa_billion:2024-06-17:e7987c4c901a,cost_cpi_adjusted,2024-06-17,1780000000.0,y2024,New Mexico Wildfires (June 2024); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2024-06-17:e7987c4c901a,cost_cpi_adjusted,2024-06-17,1780000000.0,d2015_24,New Mexico Wildfires (June 2024); wildfire
+noaa_ncei_billion_disasters,noaa_billion:2024-06-24:773e3bcde693,cost_cpi_adjusted,2024-06-24,1704000000.0,y2024,Central and Northeast Severe Weather (June 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-06-24:773e3bcde693,cost_cpi_adjusted,2024-06-24,1704000000.0,d2015_24,Central and Northeast Severe Weather (June 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-07-08:9aba7cd1c613,cost_cpi_adjusted,2024-07-08,7219000000.0,y2024,Hurricane Beryl (July 2024); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2024-07-08:9aba7cd1c613,cost_cpi_adjusted,2024-07-08,7219000000.0,d2015_24,Hurricane Beryl (July 2024); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2024-07-13:33f658b5d738,cost_cpi_adjusted,2024-07-13,2435000000.0,y2024,Central and Eastern Tornado Outbreak and Severe Weather (July 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-07-13:33f658b5d738,cost_cpi_adjusted,2024-07-13,2435000000.0,d2015_24,Central and Eastern Tornado Outbreak and Severe Weather (July 2024); severe_storm
+noaa_ncei_billion_disasters,noaa_billion:2024-08-05:15d049f7ee28,cost_cpi_adjusted,2024-08-05,2476000000.0,y2024,Hurricane Debby (August 2024); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2024-08-05:15d049f7ee28,cost_cpi_adjusted,2024-08-05,2476000000.0,d2015_24,Hurricane Debby (August 2024); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2024-09-11:f2e5547a500a,cost_cpi_adjusted,2024-09-11,1291000000.0,y2024,Hurricane Francine (September 2024); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2024-09-11:f2e5547a500a,cost_cpi_adjusted,2024-09-11,1291000000.0,d2015_24,Hurricane Francine (September 2024); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2024-09-24:73b632f397ed,cost_cpi_adjusted,2024-09-24,78721000000.0,y2024,Hurricane Helene (September 2024); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2024-09-24:73b632f397ed,cost_cpi_adjusted,2024-09-24,78721000000.0,d2015_24,Hurricane Helene (September 2024); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2024-10-09:491b38dcb23e,cost_cpi_adjusted,2024-10-09,34250000000.0,y2024,Hurricane Milton (October 2024); tropical_cyclone
+noaa_ncei_billion_disasters,noaa_billion:2024-10-09:491b38dcb23e,cost_cpi_adjusted,2024-10-09,34250000000.0,d2015_24,Hurricane Milton (October 2024); tropical_cyclone

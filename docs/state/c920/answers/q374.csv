@@ -1,0 +1,27 @@
+# Chain 920, q374: What does a home solar system cost a watt now, against 2010?
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:29:50Z
+# Careful: Berkeley Lab, Tracking the Sun, the 2024 public data file: the median installed price of home systems over their DC size, dollars a kW (a thousand watts), by state and year installed, unscreened (not Berkeley Lab's own reported figure), in dollars of each year; 2023 is the last full year in the file (2024 holds few systems). States with 100 priced systems or more in both 2010 and 2023. The file holds 27 states; no national median can be made from state medians.
+# lbnl_tracking_the_sun: Retrieved: 20261023T185321Z (UTC) by warehouse/connectors/lbnl_tracking_the_sun.py; the latest file retrieved 2026-10-23T18:50:50Z
+# lbnl_tracking_the_sun: Source: lbnl:tracking_the_sun Lawrence Berkeley National Laboratory, Tracking the Sun, public data file, on the Open Energy Data Initiative, https://data.openei.org/submissions/3
+# lbnl_tracking_the_sun: File holds 8762 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+lbnl_tracking_the_sun,tts:az_non_res,price_median,2010-01-01T00:00:00Z,6979.754902,p2010_AZ,AZ; 2010
+lbnl_tracking_the_sun,tts:az_non_res,price_median,2023-01-01T00:00:00Z,2593.305055,p2023_AZ,AZ; 2023
+lbnl_tracking_the_sun,tts:ca_res,price_median,2010-01-01T00:00:00Z,6723.677249,p2010_CA,CA; 2010
+lbnl_tracking_the_sun,tts:ca_res,price_median,2023-01-01T00:00:00Z,4150.0,p2023_CA,CA; 2023
+lbnl_tracking_the_sun,tts:co_non_res,price_median,2010-01-01T00:00:00Z,5599.82737,p2010_CO,CO; 2010
+lbnl_tracking_the_sun,tts:co_non_res,price_median,2023-01-01T00:00:00Z,3415.503416,p2023_CO,CO; 2023
+lbnl_tracking_the_sun,tts:fl_non_res,price_median,2010-01-01T00:00:00Z,6567.603049,p2010_FL,FL; 2010
+lbnl_tracking_the_sun,tts:fl_non_res,price_median,2023-01-01T00:00:00Z,2403.229519,p2023_FL,FL; 2023
+lbnl_tracking_the_sun,tts:ma_res,price_median,2010-01-01T00:00:00Z,6789.601449,p2010_MA,MA; 2010
+lbnl_tracking_the_sun,tts:ma_res,price_median,2023-01-01T00:00:00Z,3916.317332,p2023_MA,MA; 2023
+lbnl_tracking_the_sun,tts:mn_non_res,price_median,2010-01-01T00:00:00Z,7645.434783,p2010_MN,MN; 2010
+lbnl_tracking_the_sun,tts:mn_non_res,price_median,2023-01-01T00:00:00Z,2390.558246,p2023_MN,MN; 2023
+lbnl_tracking_the_sun,tts:nh_res,price_median,2010-01-01T00:00:00Z,6056.708295,p2010_NH,NH; 2010
+lbnl_tracking_the_sun,tts:nh_res,price_median,2023-01-01T00:00:00Z,3519.179894,p2023_NH,NH; 2023
+lbnl_tracking_the_sun,tts:ny_non_res,price_median,2010-01-01T00:00:00Z,7206.777778,p2010_NY,NY; 2010
+lbnl_tracking_the_sun,tts:ny_non_res,price_median,2023-01-01T00:00:00Z,2860.677083,p2023_NY,NY; 2023
+lbnl_tracking_the_sun,tts:or_non_res,price_median,2010-01-01T00:00:00Z,6320.527893,p2010_OR,OR; 2010
+lbnl_tracking_the_sun,tts:or_non_res,price_median,2023-01-01T00:00:00Z,2886.130137,p2023_OR,OR; 2023
+lbnl_tracking_the_sun,tts:tx_non_res,price_median,2010-01-01T00:00:00Z,5773.369565,p2010_TX,TX; 2010
+lbnl_tracking_the_sun,tts:tx_non_res,price_median,2023-01-01T00:00:00Z,2519.363583,p2023_TX,TX; 2023

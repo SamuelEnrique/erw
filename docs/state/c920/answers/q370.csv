@@ -1,0 +1,161 @@
+# Chain 920, q370: How much did the federal government collect from oil, gas and coal on public land and offshore in 2025?
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:29:49Z
+# Careful: ONRR, revenue collected (royalties, rents, bonuses and the rest), federal onshore and offshore land, each commodity summed over the counties and offshore regions; Native American land is left out (its revenue goes to the tribes and owners). Each month as ONRR publishes it, held to 2026-08; a correction can be negative.
+# onrr_revenue_monthly: Retrieved: 20261023T121618Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:31Z, last modified 2026-10-21T17:11:24Z
+# onrr_revenue_monthly: Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/
+# onrr_revenue_monthly: File holds 413554 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+onrr_revenue_monthly,onrr_federal:Carbon dioxide,revenue_year,2024-01-01T00:00:00Z,33060708.09,y2024,Carbon dioxide
+onrr_revenue_monthly,onrr_federal:Carbon dioxide,revenue_year,2024-01-01T00:00:00Z,33060708.09,c2024_carbon,Carbon dioxide
+onrr_revenue_monthly,onrr_federal:Clay,revenue_year,2024-01-01T00:00:00Z,4177.76,y2024,Clay
+onrr_revenue_monthly,onrr_federal:Clay,revenue_year,2024-01-01T00:00:00Z,4177.76,c2024_clay,Clay
+onrr_revenue_monthly,onrr_federal:Coal,revenue_year,2024-01-01T00:00:00Z,446309792.05,y2024,Coal
+onrr_revenue_monthly,onrr_federal:Coal,revenue_year,2024-01-01T00:00:00Z,446309792.05,c2024_coal,Coal
+onrr_revenue_monthly,onrr_federal:Copper,revenue_year,2024-01-01T00:00:00Z,1263179.0,y2024,Copper
+onrr_revenue_monthly,onrr_federal:Copper,revenue_year,2024-01-01T00:00:00Z,1263179.0,c2024_copper,Copper
+onrr_revenue_monthly,onrr_federal:Gas,revenue_year,2024-01-01T00:00:00Z,812067908.27,y2024,Gas
+onrr_revenue_monthly,onrr_federal:Gas,revenue_year,2024-01-01T00:00:00Z,812067908.27,c2024_gas,Gas
+onrr_revenue_monthly,onrr_federal:Geothermal,revenue_year,2024-01-01T00:00:00Z,20992794.65,y2024,Geothermal
+onrr_revenue_monthly,onrr_federal:Geothermal,revenue_year,2024-01-01T00:00:00Z,20992794.65,c2024_geothermal,Geothermal
+onrr_revenue_monthly,onrr_federal:Gilsonite,revenue_year,2024-01-01T00:00:00Z,1740380.78,y2024,Gilsonite
+onrr_revenue_monthly,onrr_federal:Gilsonite,revenue_year,2024-01-01T00:00:00Z,1740380.78,c2024_gilsonite,Gilsonite
+onrr_revenue_monthly,onrr_federal:Gold,revenue_year,2024-01-01T00:00:00Z,2604.0,y2024,Gold
+onrr_revenue_monthly,onrr_federal:Gold,revenue_year,2024-01-01T00:00:00Z,2604.0,c2024_gold,Gold
+onrr_revenue_monthly,onrr_federal:Hardrock,revenue_year,2024-01-01T00:00:00Z,-218533.90000000002,y2024,Hardrock
+onrr_revenue_monthly,onrr_federal:Hardrock,revenue_year,2024-01-01T00:00:00Z,-218533.90000000002,c2024_hardrock,Hardrock
+onrr_revenue_monthly,onrr_federal:Lead,revenue_year,2024-01-01T00:00:00Z,4886402.5,y2024,Lead
+onrr_revenue_monthly,onrr_federal:Lead,revenue_year,2024-01-01T00:00:00Z,4886402.5,c2024_lead,Lead
+onrr_revenue_monthly,onrr_federal:Mine water,revenue_year,2024-01-01T00:00:00Z,32686.8,y2024,Mine water
+onrr_revenue_monthly,onrr_federal:Mine water,revenue_year,2024-01-01T00:00:00Z,32686.8,c2024_mine,Mine water
+onrr_revenue_monthly,onrr_federal:Natural gas liquids,revenue_year,2024-01-01T00:00:00Z,812730055.07,y2024,Natural gas liquids
+onrr_revenue_monthly,onrr_federal:Natural gas liquids,revenue_year,2024-01-01T00:00:00Z,812730055.07,c2024_natural,Natural gas liquids
+onrr_revenue_monthly,onrr_federal:Not tied to a commodity,revenue_year,2024-01-01T00:00:00Z,36344660.59,y2024,Not tied to a commodity
+onrr_revenue_monthly,onrr_federal:Not tied to a commodity,revenue_year,2024-01-01T00:00:00Z,36344660.59,c2024_not,Not tied to a commodity
+onrr_revenue_monthly,onrr_federal:Oil,revenue_year,2024-01-01T00:00:00Z,11559594307.28,y2024,Oil
+onrr_revenue_monthly,onrr_federal:Oil,revenue_year,2024-01-01T00:00:00Z,11559594307.28,c2024_oil,Oil
+onrr_revenue_monthly,onrr_federal:Oil & gas (pre-production),revenue_year,2024-01-01T00:00:00Z,741805766.41,y2024,Oil & gas (pre-production)
+onrr_revenue_monthly,onrr_federal:Oil & gas (pre-production),revenue_year,2024-01-01T00:00:00Z,741805766.41,c2024_oil,Oil & gas (pre-production)
+onrr_revenue_monthly,onrr_federal:Oil shale,revenue_year,2024-01-01T00:00:00Z,2813.5,y2024,Oil shale
+onrr_revenue_monthly,onrr_federal:Oil shale,revenue_year,2024-01-01T00:00:00Z,2813.5,c2024_oil,Oil shale
+onrr_revenue_monthly,onrr_federal:Phosphate,revenue_year,2024-01-01T00:00:00Z,13736285.72,y2024,Phosphate
+onrr_revenue_monthly,onrr_federal:Phosphate,revenue_year,2024-01-01T00:00:00Z,13736285.72,c2024_phosphate,Phosphate
+onrr_revenue_monthly,onrr_federal:Potassium,revenue_year,2024-01-01T00:00:00Z,12108642.4,y2024,Potassium
+onrr_revenue_monthly,onrr_federal:Potassium,revenue_year,2024-01-01T00:00:00Z,12108642.4,c2024_potassium,Potassium
+onrr_revenue_monthly,onrr_federal:Quartz,revenue_year,2024-01-01T00:00:00Z,323.45000000000005,y2024,Quartz
+onrr_revenue_monthly,onrr_federal:Quartz,revenue_year,2024-01-01T00:00:00Z,323.45000000000005,c2024_quartz,Quartz
+onrr_revenue_monthly,onrr_federal:Soda ash,revenue_year,2024-01-01T00:00:00Z,16731993.31,y2024,Soda ash
+onrr_revenue_monthly,onrr_federal:Soda ash,revenue_year,2024-01-01T00:00:00Z,16731993.31,c2024_soda,Soda ash
+onrr_revenue_monthly,onrr_federal:Sodium,revenue_year,2024-01-01T00:00:00Z,9174516.99,y2024,Sodium
+onrr_revenue_monthly,onrr_federal:Sodium,revenue_year,2024-01-01T00:00:00Z,9174516.99,c2024_sodium,Sodium
+onrr_revenue_monthly,onrr_federal:Sulfur,revenue_year,2024-01-01T00:00:00Z,459571.59,y2024,Sulfur
+onrr_revenue_monthly,onrr_federal:Sulfur,revenue_year,2024-01-01T00:00:00Z,459571.59,c2024_sulfur,Sulfur
+onrr_revenue_monthly,onrr_federal:Wind,revenue_year,2024-01-01T00:00:00Z,81106139.1,y2024,Wind
+onrr_revenue_monthly,onrr_federal:Wind,revenue_year,2024-01-01T00:00:00Z,81106139.1,c2024_wind,Wind
+onrr_revenue_monthly,onrr_federal:Zinc,revenue_year,2024-01-01T00:00:00Z,1090042.22,y2024,Zinc
+onrr_revenue_monthly,onrr_federal:Zinc,revenue_year,2024-01-01T00:00:00Z,1090042.22,c2024_zinc,Zinc
+onrr_revenue_monthly,onrr_federal:Carbon dioxide,revenue_year,2025-01-01T00:00:00Z,31154121.95,y2025,Carbon dioxide
+onrr_revenue_monthly,onrr_federal:Carbon dioxide,revenue_year,2025-01-01T00:00:00Z,31154121.95,c2025_carbon,Carbon dioxide
+onrr_revenue_monthly,onrr_federal:Clay,revenue_year,2025-01-01T00:00:00Z,691.39,y2025,Clay
+onrr_revenue_monthly,onrr_federal:Clay,revenue_year,2025-01-01T00:00:00Z,691.39,c2025_clay,Clay
+onrr_revenue_monthly,onrr_federal:Coal,revenue_year,2025-01-01T00:00:00Z,347152055.72,y2025,Coal
+onrr_revenue_monthly,onrr_federal:Coal,revenue_year,2025-01-01T00:00:00Z,347152055.72,c2025_coal,Coal
+onrr_revenue_monthly,onrr_federal:Copper,revenue_year,2025-01-01T00:00:00Z,1489730.67,y2025,Copper
+onrr_revenue_monthly,onrr_federal:Copper,revenue_year,2025-01-01T00:00:00Z,1489730.67,c2025_copper,Copper
+onrr_revenue_monthly,onrr_federal:Gas,revenue_year,2025-01-01T00:00:00Z,1024858434.24,y2025,Gas
+onrr_revenue_monthly,onrr_federal:Gas,revenue_year,2025-01-01T00:00:00Z,1024858434.24,c2025_gas,Gas
+onrr_revenue_monthly,onrr_federal:Geothermal,revenue_year,2025-01-01T00:00:00Z,37863687.93,y2025,Geothermal
+onrr_revenue_monthly,onrr_federal:Geothermal,revenue_year,2025-01-01T00:00:00Z,37863687.93,c2025_geothermal,Geothermal
+onrr_revenue_monthly,onrr_federal:Gilsonite,revenue_year,2025-01-01T00:00:00Z,1583330.68,y2025,Gilsonite
+onrr_revenue_monthly,onrr_federal:Gilsonite,revenue_year,2025-01-01T00:00:00Z,1583330.68,c2025_gilsonite,Gilsonite
+onrr_revenue_monthly,onrr_federal:Gold,revenue_year,2025-01-01T00:00:00Z,0.0,y2025,Gold
+onrr_revenue_monthly,onrr_federal:Gold,revenue_year,2025-01-01T00:00:00Z,0.0,c2025_gold,Gold
+onrr_revenue_monthly,onrr_federal:Hardrock,revenue_year,2025-01-01T00:00:00Z,87773.75,y2025,Hardrock
+onrr_revenue_monthly,onrr_federal:Hardrock,revenue_year,2025-01-01T00:00:00Z,87773.75,c2025_hardrock,Hardrock
+onrr_revenue_monthly,onrr_federal:Lead,revenue_year,2025-01-01T00:00:00Z,4335238.27,y2025,Lead
+onrr_revenue_monthly,onrr_federal:Lead,revenue_year,2025-01-01T00:00:00Z,4335238.27,c2025_lead,Lead
+onrr_revenue_monthly,onrr_federal:Mine water,revenue_year,2025-01-01T00:00:00Z,37470.75,y2025,Mine water
+onrr_revenue_monthly,onrr_federal:Mine water,revenue_year,2025-01-01T00:00:00Z,37470.75,c2025_mine,Mine water
+onrr_revenue_monthly,onrr_federal:Natural gas liquids,revenue_year,2025-01-01T00:00:00Z,918887109.09,y2025,Natural gas liquids
+onrr_revenue_monthly,onrr_federal:Natural gas liquids,revenue_year,2025-01-01T00:00:00Z,918887109.09,c2025_natural,Natural gas liquids
+onrr_revenue_monthly,onrr_federal:Not tied to a commodity,revenue_year,2025-01-01T00:00:00Z,33631341.12,y2025,Not tied to a commodity
+onrr_revenue_monthly,onrr_federal:Not tied to a commodity,revenue_year,2025-01-01T00:00:00Z,33631341.12,c2025_not,Not tied to a commodity
+onrr_revenue_monthly,onrr_federal:Oil,revenue_year,2025-01-01T00:00:00Z,10716073970.49,y2025,Oil
+onrr_revenue_monthly,onrr_federal:Oil,revenue_year,2025-01-01T00:00:00Z,10716073970.49,c2025_oil,Oil
+onrr_revenue_monthly,onrr_federal:Oil & gas (pre-production),revenue_year,2025-01-01T00:00:00Z,441199451.95,y2025,Oil & gas (pre-production)
+onrr_revenue_monthly,onrr_federal:Oil & gas (pre-production),revenue_year,2025-01-01T00:00:00Z,441199451.95,c2025_oil,Oil & gas (pre-production)
+onrr_revenue_monthly,onrr_federal:Oil shale,revenue_year,2025-01-01T00:00:00Z,2244.0,y2025,Oil shale
+onrr_revenue_monthly,onrr_federal:Oil shale,revenue_year,2025-01-01T00:00:00Z,2244.0,c2025_oil,Oil shale
+onrr_revenue_monthly,onrr_federal:Phosphate,revenue_year,2025-01-01T00:00:00Z,15625874.73,y2025,Phosphate
+onrr_revenue_monthly,onrr_federal:Phosphate,revenue_year,2025-01-01T00:00:00Z,15625874.73,c2025_phosphate,Phosphate
+onrr_revenue_monthly,onrr_federal:Potassium,revenue_year,2025-01-01T00:00:00Z,16568142.75,y2025,Potassium
+onrr_revenue_monthly,onrr_federal:Potassium,revenue_year,2025-01-01T00:00:00Z,16568142.75,c2025_potassium,Potassium
+onrr_revenue_monthly,onrr_federal:Quartz,revenue_year,2025-01-01T00:00:00Z,57.6,y2025,Quartz
+onrr_revenue_monthly,onrr_federal:Quartz,revenue_year,2025-01-01T00:00:00Z,57.6,c2025_quartz,Quartz
+onrr_revenue_monthly,onrr_federal:Soda ash,revenue_year,2025-01-01T00:00:00Z,20616449.93,y2025,Soda ash
+onrr_revenue_monthly,onrr_federal:Soda ash,revenue_year,2025-01-01T00:00:00Z,20616449.93,c2025_soda,Soda ash
+onrr_revenue_monthly,onrr_federal:Sodium,revenue_year,2025-01-01T00:00:00Z,12298918.9,y2025,Sodium
+onrr_revenue_monthly,onrr_federal:Sodium,revenue_year,2025-01-01T00:00:00Z,12298918.9,c2025_sodium,Sodium
+onrr_revenue_monthly,onrr_federal:Sulfur,revenue_year,2025-01-01T00:00:00Z,1011054.9299999999,y2025,Sulfur
+onrr_revenue_monthly,onrr_federal:Sulfur,revenue_year,2025-01-01T00:00:00Z,1011054.9299999999,c2025_sulfur,Sulfur
+onrr_revenue_monthly,onrr_federal:Wind,revenue_year,2025-01-01T00:00:00Z,28572570.19,y2025,Wind
+onrr_revenue_monthly,onrr_federal:Wind,revenue_year,2025-01-01T00:00:00Z,28572570.19,c2025_wind,Wind
+onrr_revenue_monthly,onrr_federal:Zinc,revenue_year,2025-01-01T00:00:00Z,997416.38,y2025,Zinc
+onrr_revenue_monthly,onrr_federal:Zinc,revenue_year,2025-01-01T00:00:00Z,997416.38,c2025_zinc,Zinc
+onrr_revenue_monthly,onrr_federal:Carbon dioxide,revenue_ytd,2025-01-01T00:00:00Z,22200363.419999998,ytd2025,Carbon dioxide
+onrr_revenue_monthly,onrr_federal:Clay,revenue_ytd,2025-01-01T00:00:00Z,51.39,ytd2025,Clay
+onrr_revenue_monthly,onrr_federal:Coal,revenue_ytd,2025-01-01T00:00:00Z,260854412.21,ytd2025,Coal
+onrr_revenue_monthly,onrr_federal:Copper,revenue_ytd,2025-01-01T00:00:00Z,918988.42,ytd2025,Copper
+onrr_revenue_monthly,onrr_federal:Gas,revenue_ytd,2025-01-01T00:00:00Z,715853998.34,ytd2025,Gas
+onrr_revenue_monthly,onrr_federal:Geothermal,revenue_ytd,2025-01-01T00:00:00Z,25054909.13,ytd2025,Geothermal
+onrr_revenue_monthly,onrr_federal:Gilsonite,revenue_ytd,2025-01-01T00:00:00Z,1123956.0,ytd2025,Gilsonite
+onrr_revenue_monthly,onrr_federal:Hardrock,revenue_ytd,2025-01-01T00:00:00Z,58912.73,ytd2025,Hardrock
+onrr_revenue_monthly,onrr_federal:Lead,revenue_ytd,2025-01-01T00:00:00Z,2920904.9699999997,ytd2025,Lead
+onrr_revenue_monthly,onrr_federal:Mine water,revenue_ytd,2025-01-01T00:00:00Z,21478.1,ytd2025,Mine water
+onrr_revenue_monthly,onrr_federal:Natural gas liquids,revenue_ytd,2025-01-01T00:00:00Z,635625811.21,ytd2025,Natural gas liquids
+onrr_revenue_monthly,onrr_federal:Not tied to a commodity,revenue_ytd,2025-01-01T00:00:00Z,20995172.71,ytd2025,Not tied to a commodity
+onrr_revenue_monthly,onrr_federal:Oil,revenue_ytd,2025-01-01T00:00:00Z,7039612352.0,ytd2025,Oil
+onrr_revenue_monthly,onrr_federal:Oil & gas (pre-production),revenue_ytd,2025-01-01T00:00:00Z,266803673.59,ytd2025,Oil & gas (pre-production)
+onrr_revenue_monthly,onrr_federal:Oil shale,revenue_ytd,2025-01-01T00:00:00Z,2173.5,ytd2025,Oil shale
+onrr_revenue_monthly,onrr_federal:Phosphate,revenue_ytd,2025-01-01T00:00:00Z,10189816.35,ytd2025,Phosphate
+onrr_revenue_monthly,onrr_federal:Potassium,revenue_ytd,2025-01-01T00:00:00Z,11306436.6,ytd2025,Potassium
+onrr_revenue_monthly,onrr_federal:Quartz,revenue_ytd,2025-01-01T00:00:00Z,31.65,ytd2025,Quartz
+onrr_revenue_monthly,onrr_federal:Soda ash,revenue_ytd,2025-01-01T00:00:00Z,14820428.99,ytd2025,Soda ash
+onrr_revenue_monthly,onrr_federal:Sodium,revenue_ytd,2025-01-01T00:00:00Z,7663285.6899999995,ytd2025,Sodium
+onrr_revenue_monthly,onrr_federal:Sulfur,revenue_ytd,2025-01-01T00:00:00Z,388719.74,ytd2025,Sulfur
+onrr_revenue_monthly,onrr_federal:Wind,revenue_ytd,2025-01-01T00:00:00Z,24871153.45,ytd2025,Wind
+onrr_revenue_monthly,onrr_federal:Zinc,revenue_ytd,2025-01-01T00:00:00Z,577187.36,ytd2025,Zinc
+onrr_revenue_monthly,onrr_federal:Carbon dioxide,revenue_ytd,2026-01-01T00:00:00Z,21936330.22,ytd2026,Carbon dioxide
+onrr_revenue_monthly,onrr_federal:Clay,revenue_ytd,2026-01-01T00:00:00Z,616.0,ytd2026,Clay
+onrr_revenue_monthly,onrr_federal:Coal,revenue_ytd,2026-01-01T00:00:00Z,159600406.08,ytd2026,Coal
+onrr_revenue_monthly,onrr_federal:Copper,revenue_ytd,2026-01-01T00:00:00Z,1453710.65,ytd2026,Copper
+onrr_revenue_monthly,onrr_federal:Gas,revenue_ytd,2026-01-01T00:00:00Z,700178173.88,ytd2026,Gas
+onrr_revenue_monthly,onrr_federal:Geothermal,revenue_ytd,2026-01-01T00:00:00Z,24960755.56,ytd2026,Geothermal
+onrr_revenue_monthly,onrr_federal:Gilsonite,revenue_ytd,2026-01-01T00:00:00Z,292984.12,ytd2026,Gilsonite
+onrr_revenue_monthly,onrr_federal:Hardrock,revenue_ytd,2026-01-01T00:00:00Z,52907.83000000001,ytd2026,Hardrock
+onrr_revenue_monthly,onrr_federal:Lead,revenue_ytd,2026-01-01T00:00:00Z,2202593.86,ytd2026,Lead
+onrr_revenue_monthly,onrr_federal:Mine water,revenue_ytd,2026-01-01T00:00:00Z,2739.14,ytd2026,Mine water
+onrr_revenue_monthly,onrr_federal:Natural gas liquids,revenue_ytd,2026-01-01T00:00:00Z,650189985.42,ytd2026,Natural gas liquids
+onrr_revenue_monthly,onrr_federal:Not tied to a commodity,revenue_ytd,2026-01-01T00:00:00Z,16706307.1,ytd2026,Not tied to a commodity
+onrr_revenue_monthly,onrr_federal:Oil,revenue_ytd,2026-01-01T00:00:00Z,9717538224.17,ytd2026,Oil
+onrr_revenue_monthly,onrr_federal:Oil & gas (pre-production),revenue_ytd,2026-01-01T00:00:00Z,5242293253.46,ytd2026,Oil & gas (pre-production)
+onrr_revenue_monthly,onrr_federal:Oil shale,revenue_ytd,2026-01-01T00:00:00Z,2173.5,ytd2026,Oil shale
+onrr_revenue_monthly,onrr_federal:Phosphate,revenue_ytd,2026-01-01T00:00:00Z,7176611.21,ytd2026,Phosphate
+onrr_revenue_monthly,onrr_federal:Potassium,revenue_ytd,2026-01-01T00:00:00Z,8190890.92,ytd2026,Potassium
+onrr_revenue_monthly,onrr_federal:Quartz,revenue_ytd,2026-01-01T00:00:00Z,21.4,ytd2026,Quartz
+onrr_revenue_monthly,onrr_federal:Soda ash,revenue_ytd,2026-01-01T00:00:00Z,10702095.05,ytd2026,Soda ash
+onrr_revenue_monthly,onrr_federal:Sodium,revenue_ytd,2026-01-01T00:00:00Z,7157718.1,ytd2026,Sodium
+onrr_revenue_monthly,onrr_federal:Sulfur,revenue_ytd,2026-01-01T00:00:00Z,2057636.1099999999,ytd2026,Sulfur
+onrr_revenue_monthly,onrr_federal:Wind,revenue_ytd,2026-01-01T00:00:00Z,10203824.06,ytd2026,Wind
+onrr_revenue_monthly,onrr_federal:Zinc,revenue_ytd,2026-01-01T00:00:00Z,859615.0800000001,ytd2026,Zinc
+onrr_revenue_monthly,onrr_federal_type:Bonus,revenue_ytd,2025-01-01T00:00:00Z,133640758.23,rt2025_bonus,Bonus
+onrr_revenue_monthly,onrr_federal_type:Civil penalties,revenue_ytd,2025-01-01T00:00:00Z,3055675.88,rt2025_civil,Civil penalties
+onrr_revenue_monthly,onrr_federal_type:Inspection fees,revenue_ytd,2025-01-01T00:00:00Z,17391794.68,rt2025_inspection,Inspection fees
+onrr_revenue_monthly,onrr_federal_type:Other revenues,revenue_ytd,2025-01-01T00:00:00Z,95429891.38,rt2025_other,Other revenues
+onrr_revenue_monthly,onrr_federal_type:Rents,revenue_ytd,2025-01-01T00:00:00Z,89706711.13,rt2025_rents,Rents
+onrr_revenue_monthly,onrr_federal_type:Royalties,revenue_ytd,2025-01-01T00:00:00Z,8722639386.25,rt2025_royalties,Royalties
+onrr_revenue_monthly,onrr_federal_type:Bonus,revenue_ytd,2026-01-01T00:00:00Z,4997788405.8,rt2026_bonus,Bonus
+onrr_revenue_monthly,onrr_federal_type:Civil penalties,revenue_ytd,2026-01-01T00:00:00Z,1144168.22,rt2026_civil,Civil penalties
+onrr_revenue_monthly,onrr_federal_type:Inspection fees,revenue_ytd,2026-01-01T00:00:00Z,15497378.82,rt2026_inspection,Inspection fees
+onrr_revenue_monthly,onrr_federal_type:Other revenues,revenue_ytd,2026-01-01T00:00:00Z,196516594.47,rt2026_other,Other revenues
+onrr_revenue_monthly,onrr_federal_type:Rents,revenue_ytd,2026-01-01T00:00:00Z,89904058.54,rt2026_rents,Rents
+onrr_revenue_monthly,onrr_federal_type:Royalties,revenue_ytd,2026-01-01T00:00:00Z,11282908967.07,rt2026_royalties,Royalties
