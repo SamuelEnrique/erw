@@ -1,5 +1,5 @@
 # Chain 920, q602: How much of Britain's power plant capacity can its grid count on at the winter peak?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: DESNZ's de-rated capacity (DUKES table 5.7), all companies, MW: each plant's capacity scaled down for what it can be counted on to give (wind by 0.43, solar by 0.17, small hydro by 0.365, DESNZ's note; other plants as DESNZ gives them). Installed capacity is not in the table, so no share of it is given. Beside it, the UK's maximum load in DESNZ's year (table 5.10) and DESNZ's own share: that load over the major power producers' de-rated capacity. The UK, not Great Britain alone, in both tables.
 # desnz_uk_derated_capacity_annual: Retrieved: 20261025T194323Z (UTC) by warehouse/connectors/desnz_dukes_capacity.py; the workbook retrieved 2026-10-25T19:40:40Z; last modified 2026-07-29T17:19:30Z
 # desnz_uk_derated_capacity_annual: Source: desnz:dukes_5_7_plant_capacity Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.7, Plant capacity: United Kingdom

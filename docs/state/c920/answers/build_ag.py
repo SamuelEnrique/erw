@@ -113,6 +113,8 @@ def main():
                "table, so no share of it is given. Beside it, the UK's maximum load in DESNZ's year (table 5.10) and DESNZ's own share: that load over "
                "the major power producers' de-rated capacity. The UK, not Great Britain alone, in both tables.")
     set_("q602", f, "max_demand_share_first_year", min(sh.ts_utc.str[:4]))
+    v25 = float(sh[sh.ts_utc.str[:4] == "2025"].value.iloc[0]); ea = sh[(sh.ts_utc.str[:4] < "2025") & (sh.value >= v25)]
+    hs = max(ea.ts_utc.str[:4]); set_("q602", f, "share_highest_since_year", hs); set_("q602", f, "share_that_year", float(ea[ea.ts_utc.str[:4] == hs].value.iloc[0]))
     A["q602"]["sentence"] = (f"DESNZ counts {f['derated_all_mw_2025'] / 1000:.1f} GW of the UK's plants as reliable at the peak in 2025 (de-rated capacity), "
                              f"{f['derated_all_over_max_load_2025']:.2f} times the year's highest load of {f['uk_max_load_mw_2025'] / 1000:.1f} GW, and down from "
                              f"{f['derated_all_mw_2010'] / 1000:.1f} GW in 2010; the load was {f['max_demand_share_pct_2025']:.0f}% of the major producers' de-rated "

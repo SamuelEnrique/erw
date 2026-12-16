@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T11:28:03Z",
+ "built": "2026-12-16T11:29:01Z",
  "tables": {
   "ercot_as_quantities": [
    "# Retrieved: 20261011T200229Z (UTC) by warehouse/connectors/ercot_as_quantities.py",
@@ -175,7 +175,9 @@
     "max_demand_share_pct_2025": 83.2188,
     "max_demand_share_max_year": "2002",
     "max_demand_share_years": 30,
-    "max_demand_share_first_year": "1996"
+    "max_demand_share_first_year": "1996",
+    "share_highest_since_year": "2005",
+    "share_that_year": 83.44
    },
    "spec": [
     [

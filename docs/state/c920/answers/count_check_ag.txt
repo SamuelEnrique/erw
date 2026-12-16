@@ -19,6 +19,8 @@ q602 max_demand_share_first_year: route 2 '1996'  route 1 '1996'  equal
 q602 max_demand_share_max_year: route 2 '2002'  route 1 '2002'  equal
 q602 max_demand_share_pct_2025: route 2 83.2188  route 1 83.2188  equal
 q602 max_demand_share_years: route 2 30.0  route 1 30  equal
+q602 share_highest_since_year: route 2 '2005'  route 1 '2005'  equal
+q602 share_that_year: route 2 83.44  route 1 83.44  equal
 q602 uk_max_load_mw_2025: route 2 51538.393  route 1 51538.393  equal
 q603 capacity_mw_pjm: route 2 210667.4  route 1 210667.4  equal
 q603 capacity_over_peak_pct_caiso: route 2 105.89  route 1 105.89  equal
@@ -187,4 +189,4 @@ q619 territories_all_oil_2024: route 2 2.0  route 1 2.0  equal
 q620 generation_mwh_2011: route 2 837180.802  route 1 837180.802  equal
 q620 generation_mwh_2024: route 2 1218906.0  route 1 1218906.0  equal
 q620 pct_2024_on_2011: route 2 45.5965064043597  route 1 45.5965064043597  equal
-189 figures recounted, 0 differ
+191 figures recounted, 0 differ
