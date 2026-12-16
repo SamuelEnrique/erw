@@ -1,0 +1,629 @@
+{
+ "built": "2026-12-16T17:47:06Z",
+ "tables": {
+  "eia930_ba_interchange_hourly_2019": [
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py",
+   "# File holds 2649713 rows, 2019-01-01T00:00:00Z to 2019-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_ba_interchange_hourly_2020": [
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py",
+   "# File holds 2587992 rows, 2020-01-01T00:00:00Z to 2020-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_ba_interchange_hourly_2021": [
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py",
+   "# File holds 2649346 rows, 2021-01-01T00:00:00Z to 2021-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "interchange_event_pairs": [
+   "# Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py",
+   "# Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md",
+   "# File holds 13574 rows, one build; rebuilt whole by each run."
+  ],
+  "ba_trade_partners": [
+   "# Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py",
+   "# Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md",
+   "# File holds 5989 rows, one build; rebuilt whole by each run."
+  ],
+  "eia930_all_interchange": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T151155Z (UTC) by warehouse/connectors/eia930_interchange.py via the EIA API v2",
+   "# Source: eia:electricity/rto/interchange-data Form EIA-930, Hourly Electric Grid Monitor: hourly interchange between balancing authorities, https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 668208 rows, 2026-09-13T00:00:00Z to 2026-12-12T23:00:00Z. This run wrote 46992 rows: 8136 new, 38856 replacing earlier rows with the same (entity, variable, ts_utc); 621216 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_all_history": [
+   "# Retrieved: 20261127T103143Z (UTC) by warehouse/connectors/eia930_history.py; file downloaded 2026-11-27T10:31:44Z",
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# File holds 4593954 rows, 2015-07-01T04:00:00Z to 2018-07-01T06:00:00Z. This run wrote 761342 rows: 701258 new, 60084 replacing earlier rows with the same (entity, variable, ts_utc); 3832612 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_generation_latest": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows",
+   "# Retrieved: 20261211T144612Z (UTC) by warehouse/connectors/eia930.py via the EIA API v2",
+   "# Source: eia:electricity/rto/fuel-type-data Form EIA-930, Hourly Electric Grid Monitor: hourly net generation by energy source, https://www.eia.gov/electricity/gridmonitor/",
+   "# Source: eia:electricity/rto/region-data Form EIA-930, Hourly Electric Grid Monitor: hourly demand, day-ahead demand forecast, net generation and interchange by balancing authority, https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 3241 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_annual_crosscheck_ba": [
+   "# Source: erw:eia_annual_crosscheck_ba ERW cross-check of EIA's hourly and annual generation by balancing authority, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/eia_annual_crosscheck.md",
+   "# Retrieved: 20261019T230042Z (UTC) by warehouse/derived/eia_annual_crosscheck.py",
+   "# File holds 144 rows, 2023-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "predict_demand_forecasts": [
+   "# Retrieved: 20261215T222616Z (UTC) by warehouse/predict/predict_tables.py, from site/data/predict/ledger_demand.csv (written by warehouse/predict/run.py)",
+   "# Source: erw:predict the ERW's own forecast, from eia930_ba_demand_hourly (U.S. Energy Information Administration, Form EIA-930, public), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict.md",
+   "# File holds 7728 rows, one snapshot; the previous file held 7752 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "predict_price_forecasts": [
+   "# Retrieved: 20261215T222616Z (UTC) by warehouse/predict/predict_tables.py, from site/data/predict/ledger_price.csv (written by warehouse/predict/run.py)",
+   "# Source: erw:predict the ERW's own forecast, from the hubs' day-ahead prices (ERCOT, SPP, CAISO, public), eia930_ba_demand_hourly and eia_fuel_spot_prices (public), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict_price.md",
+   "# File holds 816 rows, one snapshot; the previous file held 816 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2019": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1886738 rows, one snapshot; the previous file held 1921440 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2020": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1893320 rows, one snapshot; the previous file held 1928204 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2024": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1887418 rows, one snapshot; the previous file held 1922776 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2025": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1853441 rows, one snapshot; the previous file held 1856041 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_stations": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: erw:noaa_region_stations the ERW's choice of counties and stations, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md",
+   "# File holds 271 rows, one snapshot; the previous file held 271 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "flex_alert_model": [
+   "# Retrieved: 20261130T055245Z (UTC) by warehouse/derived/flex_alert_scorecard.py",
+   "# Source: erw:flex_alert_scorecard ERW derived table, Flex Alert scorecard method (docs/methods/flex_alert_scorecard.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/flex_alert_scorecard.md",
+   "# File holds 881 rows, 2018-07-01T00:00:00Z to 2025-08-24T00:00:00Z. This run wrote 881 rows: 881 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "friction_index_weekly": [
+   "# Retrieved: 20261130T055427Z (UTC) by warehouse/derived/attention_index.py",
+   "# File holds 4610 rows, one snapshot; the previous file held 4610 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "utility_service_territories": [
+   "# Retrieved: 20261022T094654Z (UTC) by warehouse/connectors/eia861_territories.py (the zip as saved by an earlier run: 2026-10-21T16:56:34Z)",
+   "# Source: eia:eia861_territory U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Service_Territory_2025.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 11893 rows, one snapshot; the previous file held 11893 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_node_wires_utilities": [
+   "# Source: eia:eia861_territory and eia:eia861 U.S. Energy Information Administration, Form EIA-861 (service territories, delivery companies, utility data); ercot:cdr ERCOT, Capacity, Demand and Reserves Report (the nodes' counties, through ercot_node_places)",
+   "# File holds 569 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_node_transmission": [
+   "# Source: ercot:tpit Electric Reliability Council of Texas (ERCOT), Transmission Project and Information Tracking; ercot:cdr ERCOT, Capacity, Demand and Reserves Report (the nodes' counties, through ercot_node_places)",
+   "# File holds 569 rows, one snapshot; the previous file held 569 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nrc_reactor_status": [
+   "# Retrieved: 20261215T174326Z (UTC) by warehouse/connectors/nrc_reactor_status.py",
+   "# Source: nrc:power_reactor_status U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, https://www.nrc.gov/reading-rm/doc-collections/event-status/reactor-status/index",
+   "# File holds 239945 rows, 2020-01-01T00:00:00Z to 2026-12-15T00:00:00Z. This run wrote 34675 rows: 95 new, 34580 replacing earlier rows with the same (entity, variable, ts_utc); 205270 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "energy_companies": [
+   "# Retrieved: 20261214T155955Z (UTC) by warehouse/companies/seed_from_deals.py (deal rows) and warehouse/thesis/build.py (researched rows)",
+   "# Source: erw:thesis_builder (public web sources, each row's sources column); erw:energy_deals (the deals' stories)."
+  ],
+  "nlr_jedi_multipliers": [
+   "# Source: nlr:jedi National Laboratory of the Rockies (NLR, formerly NREL), Jobs and Economic Development Impact (JEDI) models, https://www.nlr.gov/analysis/jedi/models",
+   "# Retrieved: 20261126T215740Z (UTC) by warehouse/connectors/jedi_multipliers.py",
+   "# File holds 9774 rows, one snapshot; the previous file held 5562 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "known_data_faults": [
+   "# Retrieved: 20261116T204930Z (UTC) by warehouse/derived/data_faults.py",
+   "# Source: erw:known_data_faults the ERW's register of faults found in its sources' data (warehouse/faults/faults.yaml), each entry naming where it is recorded",
+   "# File holds 30 rows, 2018-07-20 to 2026-11-16. This run wrote 30 rows: 30 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q761",
+   "question": "On Christmas Day 2019, which grid took in the most power from its neighbours, against its ordinary December weekdays?",
+   "status": "answered",
+   "sentence": "CISO took in the most on Christmas Day 2019: 144,922 MWh net from its neighbours, against 174,727 on an ordinary December weekday; the largest swing toward imports was BPAT's: it sent out 151,230 MWh net on Christmas Day against 190,824 on its weekdays.",
+   "figures": {
+    "bas": 58,
+    "bas_left_out": 6,
+    "top_xmas_import": "CISO",
+    "top_xmas_import_mwh": 144922.0,
+    "top_xmas_ordinary_mwh": 174726.93333333332,
+    "top_rise": "BPAT",
+    "top_rise_mwh": 39594.20000000001,
+    "top_rise_xmas_mwh": -151230.0,
+    "top_rise_ordinary_mwh": -190824.2
+   },
+   "spec": [],
+   "tables": [
+    "eia930_ba_interchange_hourly_2019"
+   ],
+   "careful": "Each grid's net imports: minus the sum of its own interchange reports (positive: it sends power), a day's MWh on EIA's Eastern days; Christmas Day 2019 (a Wednesday) against the mean of 2 to 20 December 2019's weekdays. Grids with every pair whole (24 hours) on every day used.",
+   "note": ""
+  },
+  {
+   "id": "q762",
+   "question": "In December 2020, the first winter of the pandemic, did the grids trade more or less power with each other than in December 2021?",
+   "status": "answered",
+   "sentence": "Less: in December 2020 the grids traded 1.18 million MWh a day, and in December 2021 1.26 million, 7.3% more (126 pairs whole in both).",
+   "figures": {
+    "pairs_whole_2020": 133,
+    "pairs_left_out_2020": 15,
+    "pairs_whole_2021": 137,
+    "pairs_left_out_2021": 9,
+    "pairs_both": 126,
+    "traded_mwh_per_day_2020": 1179037.0,
+    "traded_mwh_per_day_2021": 1264593.7419354839,
+    "change_pct": 7.256493387017016
+   },
+   "spec": [],
+   "tables": [
+    "eia930_ba_interchange_hourly_2020",
+    "eia930_ba_interchange_hourly_2021"
+   ],
+   "careful": "The power traded: each hour's flow in either direction, summed over the pairs (each read from the report of the grid whose code sorts first), UTC months; pairs with all 744 hours of December in both years.",
+   "note": ""
+  },
+  {
+   "id": "q763",
+   "question": "In the winter events the ERW lists, which pair of grids carried the most power between them?",
+   "status": "answered",
+   "sentence": "In Winter Storm Uri the pair MISO and PJM carried the most, 2.92 million MWh over the event's window, against 1.69 million in the same hours of other years; in Elliott it was MISO-TVA, 0.92 million against 0.43.",
+   "figures": {
+    "top_uri_2021": "MISO-PJM",
+    "top_mwh_uri_2021": 2922539.0,
+    "pairs_uri_2021": 158,
+    "top_other_years_mean_mwh_uri_2021": 1685404.2857142857,
+    "top_other_years_uri_2021": 7,
+    "top_elliott_2022": "MISO-TVA",
+    "top_mwh_elliott_2022": 919181.0,
+    "pairs_elliott_2022": 153,
+    "top_other_years_mean_mwh_elliott_2022": 431731.14285714284,
+    "top_other_years_elliott_2022": 7,
+    "top_cold_2025": "MISO-PJM",
+    "top_mwh_cold_2025": 857220.5,
+    "pairs_cold_2025": 153,
+    "top_other_years_mean_mwh_cold_2025": 773866.2142857143,
+    "top_other_years_cold_2025": 7,
+    "top_cold_2026": "AZPS-SRP",
+    "top_mwh_cold_2026": 743693.0,
+    "pairs_cold_2026": 154,
+    "top_other_years_mean_mwh_cold_2026": 680186.7142857143,
+    "top_other_years_cold_2026": 7
+   },
+   "spec": [],
+   "tables": [
+    "interchange_event_pairs"
+   ],
+   "careful": "The ERW's events of /events that fall in winter: Winter Storm Uri (2021), Elliott (2022) and the cold of 2025 and 2026. Each pair of balancing authorities' net interchange over the event's window, MWh, as interchange_pairs gives it (either direction); beside it, the same pair's mean over the same calendar hours of the other years held.",
+   "note": ""
+  },
+  {
+   "id": "q764",
+   "question": "Which grid trades power with the most neighbours, and how many of its neighbours are across the border in Canada or Mexico?",
+   "status": "answered",
+   "sentence": "BPAT, the Bonneville Power Administration's grid, traded with 18 neighbours in 2025, 1 of them in Canada; 8 US grids traded across a border, none with more than 2 foreign neighbours (NYIS).",
+   "figures": {
+    "bas": 62,
+    "top": "BPAT",
+    "top_partners": 18,
+    "top_foreign": 1,
+    "most_foreign": "NYIS",
+    "most_foreign_n": 2,
+    "bas_with_foreign": 8
+   },
+   "spec": [],
+   "tables": [
+    "ba_trade_partners"
+   ],
+   "careful": "2025, the latest whole year: a partner counts when the gross exchange with it over the year is above zero. Canada's grids in EIA-930: AESO, BCHA, HQT, IESO, MHEB, NBSO and SPC; Mexico's: CEN.",
+   "note": ""
+  },
+  {
+   "id": "q765",
+   "question": "In which December of the years held did the lower 48 states take the most power from Canada, net?",
+   "status": "answered",
+   "sentence": "Answered in part (one December held, to the 12th): from 1 to 12 December 2026 the lower 48 took 53,169 MWh a day net from Canada, against 26,429 in November and 70,650 in October.",
+   "figures": {
+    "whole_days_oct": 29,
+    "hours_oct": 696,
+    "net_import_mwh_per_day_oct": 70650.44827586207,
+    "whole_days_nov": 25,
+    "hours_nov": 600,
+    "net_import_mwh_per_day_nov": 26428.72,
+    "whole_days_dec": 12,
+    "hours_dec": 288,
+    "net_import_mwh_per_day_dec": 53169.333333333336,
+    "last_day": "2026-12-12"
+   },
+   "spec": [],
+   "tables": [
+    "eia930_all_interchange"
+   ],
+   "careful": "Answered in part: the table holds 13 September to 12 December 2026 only, so one December, in part. The lower 48's net imports from Canada: its own report of the US48-CAN pair, sign turned (EIA: positive when the reporting side sends), a UTC day's MWh on average over the hours held, October and November 2026 and 1 to 12 December 2026.",
+   "note": ""
+  },
+  {
+   "id": "q766",
+   "question": "Which December had the highest single hour of demand in the lower 48 states, and how near did it come to that year's summer peak?",
+   "status": "answered",
+   "sentence": "Answered in part (2015 to 2017 held): December 2016 came nearest its summer, its highest hour 576,099 MW, 81% of that summer's peak; 2015: 71%; 2016: 81%; 2017: 79%.",
+   "figures": {
+    "dec_hours_held_2015": 744,
+    "summer_hours_held_2015": 2204,
+    "bas_2015": 17,
+    "bas_left_out_2015": 39,
+    "dec_peak_mw_2015": 198786.0,
+    "dec_peak_hour_2015": "2015-12-28T23:00:00Z",
+    "summer_peak_mw_2015": 281917.0,
+    "dec_over_summer_2015": 0.7051224296512804,
+    "dec_hours_held_2016": 744,
+    "summer_hours_held_2016": 2928,
+    "bas_2016": 53,
+    "bas_left_out_2016": 3,
+    "dec_peak_mw_2016": 576099.0,
+    "dec_peak_hour_2016": "2016-12-20T01:00:00Z",
+    "summer_peak_mw_2016": 713714.0,
+    "dec_over_summer_2016": 0.8071846706103565,
+    "dec_hours_held_2017": 744,
+    "summer_hours_held_2017": 2928,
+    "bas_2017": 54,
+    "bas_left_out_2017": 2,
+    "dec_peak_mw_2017": 566096.0,
+    "dec_peak_hour_2017": "2017-12-28T00:00:00Z",
+    "summer_peak_mw_2017": 713434.0,
+    "dec_over_summer_2017": 0.7934805462032928,
+    "top_dec_ratio_year": "2016"
+   },
+   "spec": [],
+   "tables": [
+    "eia930_all_history"
+   ],
+   "careful": "Answered in part: the table holds July 2015 to June 2018, so Decembers 2015, 2016 and 2017, and no lower-48 series: the sum of the balancing authorities that report demand in every hour the table holds of that December and of that summer (June to September; July to September in 2015, from its first hour held), UTC months. A grid left out of a year is counted.",
+   "note": ""
+  },
+  {
+   "id": "q767",
+   "question": "In the latest day held, what share of the lower 48's power came from gas, from coal and from the wind?",
+   "status": "answered",
+   "sentence": "On 10 December 2026 (UTC), gas made 41.4% of the lower 48's power, nuclear 19.6%, coal 13.9% and the wind 12.1%.",
+   "figures": {
+    "hours": 24,
+    "total_mwh": 11433139.0,
+    "share_pct_natural_gas": 41.43245350205223,
+    "share_pct_coal": 13.854952694968548,
+    "share_pct_wind": 12.118675369904976,
+    "share_pct_nuclear": 19.58509382244019,
+    "share_pct_solar": 5.469005493591918,
+    "share_pct_hydro": 5.667717325924228
+   },
+   "spec": [],
+   "tables": [
+    "eia930_generation_latest"
+   ],
+   "careful": "Answered in part: the table is a snapshot of 9 December 14:00 to 11 December 06:00 UTC; its one whole UTC day is 10 December 2026. EIA-930's US48 net generation by source, MWh, over that day's 24 hours.",
+   "note": ""
+  },
+  {
+   "id": "q768",
+   "question": "For which grids do EIA's hourly figures, added up over a year, differ most from their annual totals?",
+   "status": "answered",
+   "sentence": "In 2025 Texas's ERCOT: its hourly figures summed to 10.5% less generation than its plants' annual totals; California's in 2023 and 2024 (9.2% and 8.3% less); the lower 48 4.8% less in 2025.",
+   "figures": {
+    "gap_pct_CISO_2023": -9.179,
+    "gap_pct_CISO_2024": -8.347,
+    "gap_pct_CISO_2025": -8.718,
+    "gap_pct_ERCO_2023": -7.53,
+    "gap_pct_ERCO_2024": -7.619,
+    "gap_pct_ERCO_2025": -10.453,
+    "gap_pct_ISNE_2023": -6.508,
+    "gap_pct_ISNE_2024": -5.521,
+    "gap_pct_ISNE_2025": -4.914,
+    "gap_pct_MISO_2023": -6.295,
+    "gap_pct_MISO_2024": -5.522,
+    "gap_pct_MISO_2025": -6.681,
+    "gap_pct_NYIS_2023": -4.529,
+    "gap_pct_NYIS_2024": -3.096,
+    "gap_pct_NYIS_2025": -3.093,
+    "gap_pct_PJM_2023": 0.064,
+    "gap_pct_PJM_2024": -0.797,
+    "gap_pct_PJM_2025": -0.481,
+    "gap_pct_SWPP_2023": 3.038,
+    "gap_pct_SWPP_2024": 2.623,
+    "gap_pct_SWPP_2025": 3.054,
+    "gap_pct_US48_2023": -4.271,
+    "gap_pct_US48_2024": -4.38,
+    "gap_pct_US48_2025": -4.764,
+    "top_2023": "CISO",
+    "top_gap_pct_2023": -9.179,
+    "top_2024": "CISO",
+    "top_gap_pct_2024": -8.347,
+    "top_2025": "ERCO",
+    "top_gap_pct_2025": -10.453
+   },
+   "spec": [],
+   "tables": [
+    "eia_annual_crosscheck_ba"
+   ],
+   "careful": "Answered in part: the cross-check holds the seven ISOs and the lower 48 for 2023 to 2025. The gap: EIA-930's hourly net generation summed over the year less EIA-923's annual net generation of the plants coded to the grid, as a percent of EIA-923's; the ISOs compared (US48 given beside).",
+   "note": ""
+  },
+  {
+   "id": "q769",
+   "question": "What does the ERW's own demand forecast expect for Christmas Day 2026, against the days around it?",
+   "status": "answered",
+   "sentence": "Refused as asked: the ERW's demand forecasts held end with the target day 2026-12-16; none is held for Christmas Day.",
+   "figures": {
+    "target_days": 6,
+    "last_target_day": "2026-12-16"
+   },
+   "spec": [],
+   "tables": [
+    "predict_demand_forecasts"
+   ],
+   "careful": "Refused as asked: the ERW's demand forecasts held are for six target days, 27 November to 16 December 2026; no forecast of Christmas Day is held.",
+   "note": ""
+  },
+  {
+   "id": "q770",
+   "question": "What does the ERW's own price forecast expect for the last week of December 2026, against the first?",
+   "status": "answered",
+   "sentence": "Refused as asked: the ERW's price forecasts held end with the target day 2026-12-16; none is held for the last week of December.",
+   "figures": {
+    "target_days": 6,
+    "last_target_day": "2026-12-16"
+   },
+   "spec": [],
+   "tables": [
+    "predict_price_forecasts"
+   ],
+   "careful": "Refused as asked: the ERW's price forecasts held are for six target days, 27 November to 16 December 2026; no forecast of the last week of December is held.",
+   "note": ""
+  },
+  {
+   "id": "q771",
+   "question": "Was the week from Christmas to New Year's Day warmer in 2024 than in 2019, region by region?",
+   "status": "answered",
+   "sentence": "9 of 13 regions were warmer from Christmas to New Year's Day 2024 than in 2019; the most, SW, by 9.0 F; CAR was 4.4 F colder.",
+   "figures": {
+    "mean_f_CAL_2019": 52.1820982810337,
+    "mean_f_CAR_2019": 53.99160674797299,
+    "mean_f_CENT_2019": 43.422193492767256,
+    "mean_f_FLA_2019": 70.96703759156392,
+    "mean_f_MIDA_2019": 42.10054540898343,
+    "mean_f_MIDW_2019": 40.937034954142106,
+    "mean_f_NE_2019": 35.81289804849133,
+    "mean_f_NW_2019": 36.880133119132815,
+    "mean_f_NY_2019": 40.29334116997813,
+    "mean_f_SE_2019": 54.873321267593504,
+    "mean_f_SW_2019": 46.60252457992813,
+    "mean_f_TEN_2019": 52.36765921775469,
+    "mean_f_TEX_2019": 56.463296672962656,
+    "mean_f_CAL_2024": 54.48270274807524,
+    "mean_f_CAR_2024": 49.621066746101555,
+    "mean_f_CENT_2024": 44.282794579321695,
+    "mean_f_FLA_2024": 70.33392518232343,
+    "mean_f_MIDA_2024": 43.24303827218011,
+    "mean_f_MIDW_2024": 42.31602706234508,
+    "mean_f_NE_2024": 37.42128604015641,
+    "mean_f_NW_2024": 41.58545456826384,
+    "mean_f_NY_2024": 40.707648847477515,
+    "mean_f_SE_2024": 51.57987498382532,
+    "mean_f_SW_2024": 55.56958629044376,
+    "mean_f_TEN_2024": 51.5866740842375,
+    "mean_f_TEX_2024": 60.2153958125124,
+    "regions": 13,
+    "warmer_2024": 9,
+    "most_warmer": "SW",
+    "most_warmer_f": 8.96706171051563,
+    "most_colder": "CAR",
+    "most_colder_f": -4.370540001871433
+   },
+   "spec": [],
+   "tables": [
+    "noaa_region_station_hourly_2019",
+    "noaa_region_station_hourly_2020",
+    "noaa_region_station_hourly_2024",
+    "noaa_region_station_hourly_2025",
+    "noaa_region_stations"
+   ],
+   "careful": "Each station's own local standard days, 25 December to 1 January (192 hours, the last day read from the next year's table); a region's figure is its stations' mean temperature, F, weighted by the station weights of noaa_region_stations, as q724 and q749; stations with all 192 hours used.",
+   "note": ""
+  },
+  {
+   "id": "q772",
+   "question": "In which months does the ERW's model of California's Flex Alerts put the risk highest, and is December ever among them?",
+   "status": "answered",
+   "sentence": "Refused as asked: the model estimates demand on summer alert days (terms for June to October) and gives no risk by month; December is in none of its terms.",
+   "figures": {
+    "model_months": "6,7,8,9,10",
+    "december_in_model": false
+   },
+   "spec": [],
+   "tables": [
+    "flex_alert_model"
+   ],
+   "careful": "Refused as asked: the table holds a summer demand model's coefficients (with terms for June to October) and the alert days' estimated demand reduction; it gives no risk of an alert by month. December is in none of its terms.",
+   "note": ""
+  },
+  {
+   "id": "q773",
+   "question": "Which week of the year drew the most stories about friction in the energy news, and was any in December?",
+   "status": "answered",
+   "sentence": "Answered in part (5 October to 2 November 2026 held, no December): the week of 2026-10-05 drew the most energy stories reporting opposition, 69.",
+   "figures": {
+    "weeks": 5,
+    "first_week": "2026-10-05",
+    "last_week": "2026-11-02",
+    "top_week": "2026-10-05",
+    "top_week_stories": 69.0,
+    "december_weeks": 0
+   },
+   "spec": [],
+   "tables": [
+    "friction_index_weekly"
+   ],
+   "careful": "Answered in part: the friction index holds the five weeks of 5 October to 2 November 2026 only; no December week is held. The count is the week's energy stories, all places, that report opposition (a moratorium or ban, a lawsuit, a protest, a permit denied, a rate case and the like), as the ERW's classification gives them.",
+   "note": ""
+  },
+  {
+   "id": "q774",
+   "question": "Which state is split among the most electric utilities' service territories?",
+   "status": "answered",
+   "sentence": "Iowa: 182 electric utilities serve parts of it, the most of any state; Minnesota 170.",
+   "figures": {
+    "states": 56,
+    "top_state": "IA",
+    "top_utilities": 182,
+    "second_state": "MN",
+    "second_utilities": 170,
+    "utilities": 2909
+   },
+   "spec": [],
+   "tables": [
+    "utility_service_territories"
+   ],
+   "careful": "EIA-861, 2025: the utilities whose service territory lists at least one county of the state (a utility serving several states counts in each). EIA gives no share of a county.",
+   "note": ""
+  },
+  {
+   "id": "q775",
+   "question": "Which wires company serves the most of ERCOT's price nodes?",
+   "status": "answered",
+   "sentence": "Oncor: 290 of ERCOT's 569 placed price nodes sit in a county Oncor Electric Delivery serves, the most of 6 delivery companies; 52 are in counties with none.",
+   "figures": {
+    "nodes": 569,
+    "nodes_no_delivery_company": 52,
+    "companies": 6,
+    "top": "Oncor Electric Delivery Company LLC (44372)",
+    "top_nodes": 290
+   },
+   "spec": [],
+   "tables": [
+    "ercot_node_wires_utilities"
+   ],
+   "careful": "Counted by county: a node counts for each delivery-only company EIA-861 (2025) lists in the node's county; a company serving the county may not serve the node's site. 569 placed ERCOT resource nodes.",
+   "note": ""
+  },
+  {
+   "id": "q776",
+   "question": "How many of ERCOT's price nodes sit on the highest-voltage lines, against lower voltages?",
+   "status": "answered",
+   "sentence": "Answered in part: 131 of ERCOT's 569 placed nodes are in counties where an open project reaches 765 kV, 342 where the highest is 345 kV, 72 lower, 24 with none.",
+   "figures": {
+    "nodes_kv_345": 342,
+    "nodes_kv_765": 131,
+    "nodes_kv_138": 57,
+    "nodes_kv_none": 24,
+    "nodes_kv_69": 15,
+    "nodes": 569
+   },
+   "spec": [],
+   "tables": [
+    "ercot_node_transmission"
+   ],
+   "careful": "Answered in part: the table gives, for each placed node, the highest voltage of the open transmission projects (TPIT, October 2026) whose start or end county is the node's county, not the voltage the node itself sits on.",
+   "note": ""
+  },
+  {
+   "id": "q777",
+   "question": "Which nuclear reactor ran below full power on the most days held?",
+   "status": "answered",
+   "sentence": "Waterford 3: below full power on 1,343 of 2,540 days reported since 2020 (415 of them at zero); the median reactor, 348.",
+   "figures": {
+    "reactors": 99,
+    "reactors_on_last_day": 95,
+    "last_day": "2026-12-15",
+    "top": "Waterford 3",
+    "top_days_below": 1343,
+    "top_days_zero": 415,
+    "top_days_held": 2540,
+    "median_days_below": 348.0
+   },
+   "spec": [],
+   "tables": [
+    "nrc_reactor_status"
+   ],
+   "careful": "NRC's Power Reactor Status reports, 1 January 2020 to the latest day held; a day below full power is a report under 100%; reactors still reported on the latest day.",
+   "note": ""
+  },
+  {
+   "id": "q778",
+   "question": "Which state is home to the most of the energy companies the ERW lists, and of what kind are they?",
+   "status": "answered",
+   "sentence": "Answered in part: of the 53 companies whose location is a state code alone, Texas has the most, 12; 357 of 568 have no location, and the most frequent location of any kind is Canada (14).",
+   "figures": {
+    "companies_without_location": 357,
+    "locations": 93,
+    "top_location": "Canada",
+    "top_location_n": 14,
+    "top_location_sector": "lng",
+    "top_location_sector_n": 4,
+    "top_state_code": "TX",
+    "top_state_code_n": 12,
+    "state_codes": 22,
+    "companies_with_state_code": 53
+   },
+   "spec": [],
+   "tables": [
+    "energy_companies"
+   ],
+   "careful": "Answered in part: the location field is written as found (a state, a country, a city, 'not disclosed' or blank); a state is counted only where the field is a two-letter state code alone, and the most frequent location of any kind is given beside it. Most of the companies come from the deal tracker's deals, and their location is where a deal is.",
+   "note": ""
+  },
+  {
+   "id": "q779",
+   "question": "How many jobs does building a wind farm carry for each MW, against a solar farm, by the JEDI models' multipliers?",
+   "status": "answered",
+   "sentence": "By JEDI's models, building a wind farm carries 11.1 job-years a MW, a solar farm 8.3 (1.34 times); running them, 0.97 and 0.34 jobs a MW.",
+   "figures": {
+    "jobs_land_based_wind_construction": 11.121219,
+    "jobs_land_based_wind_operations": 0.966205,
+    "jobs_utility_pv_construction": 8.323236,
+    "jobs_utility_pv_operations": 0.344322,
+    "jobs_natural_gas_construction": 16.345007,
+    "jobs_natural_gas_operations": 2.778386,
+    "wind_over_pv_construction": 1.3361652847522287
+   },
+   "spec": [],
+   "tables": [
+    "nlr_jedi_multipliers"
+   ],
+   "careful": "JEDI's own models, the United States location: construction jobs are job-years over the build per MW (onsite, supply chain and induced, total); operations jobs are jobs a year per MW. The wind model's dollar year is 2017, the PV model's 2010; each model's own project (wind 100 MW, PV 100 MW DC) and multipliers (IMPLAN, 2014 to 2019 data).",
+   "note": ""
+  },
+  {
+   "id": "q780",
+   "question": "Which source has the most known data faults the ERW records?",
+   "status": "answered",
+   "sentence": "EIA's hourly grid monitor (Form EIA-930): 19 of the 30 faults the ERW has recorded in its sources' data; 6 still open, 5 fixed.",
+   "figures": {
+    "faults": 30,
+    "publishers": 7,
+    "top": "U.S. Energy Information Administration (EIA), Form EIA-930",
+    "top_faults": 19,
+    "top_open": 6,
+    "top_fixed": 5
+   },
+   "spec": [],
+   "tables": [
+    "known_data_faults"
+   ],
+   "careful": "The ERW's register of faults found in its sources' data (30 faults, 16 November 2026), counted by publisher as the register names it; a fault is one the ERW found, not every fault a source has.",
+   "note": ""
+  }
+ ]
+}

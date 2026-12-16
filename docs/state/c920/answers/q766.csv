@@ -1,0 +1,13 @@
+# Chain 920, q766: Which December had the highest single hour of demand in the lower 48 states, and how near did it come to that year's summer peak?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:47:06Z
+# Careful: Answered in part: the table holds July 2015 to June 2018, so Decembers 2015, 2016 and 2017, and no lower-48 series: the sum of the balancing authorities that report demand in every hour the table holds of that December and of that summer (June to September; July to September in 2015, from its first hour held), UTC months. A grid left out of a year is counted.
+# eia930_all_history: Retrieved: 20261127T103143Z (UTC) by warehouse/connectors/eia930_history.py; file downloaded 2026-11-27T10:31:44Z
+# eia930_all_history: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_all_history: File holds 4593954 rows, 2015-07-01T04:00:00Z to 2018-07-01T06:00:00Z. This run wrote 761342 rows: 701258 new, 60084 replacing earlier rows with the same (entity, variable, ts_utc); 3832612 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_all_history,sum_of_bas,december_peak_mw,2015-12-28T23:00:00Z,198786.0,dec2015,2015
+eia930_all_history,sum_of_bas,summer_peak_mw,2015-07-20T20:00:00Z,281917.0,sum2015,2015
+eia930_all_history,sum_of_bas,december_peak_mw,2016-12-20T01:00:00Z,576099.0,dec2016,2016
+eia930_all_history,sum_of_bas,summer_peak_mw,2016-07-25T20:00:00Z,713714.0,sum2016,2016
+eia930_all_history,sum_of_bas,december_peak_mw,2017-12-28T00:00:00Z,566096.0,dec2017,2017
+eia930_all_history,sum_of_bas,summer_peak_mw,2017-07-20T21:00:00Z,713434.0,sum2017,2017

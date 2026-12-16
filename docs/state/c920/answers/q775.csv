@@ -1,0 +1,12 @@
+# Chain 920, q775: Which wires company serves the most of ERCOT's price nodes?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:47:06Z
+# Careful: Counted by county: a node counts for each delivery-only company EIA-861 (2025) lists in the node's county; a company serving the county may not serve the node's site. 569 placed ERCOT resource nodes.
+# ercot_node_wires_utilities: Source: eia:eia861_territory and eia:eia861 U.S. Energy Information Administration, Form EIA-861 (service territories, delivery companies, utility data); ercot:cdr ERCOT, Capacity, Demand and Reserves Report (the nodes' counties, through ercot_node_places)
+# ercot_node_wires_utilities: File holds 569 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ercot_node_wires_utilities,Oncor Electric Delivery Company LLC (44372),nodes_in_its_counties,2025-01-01T00:00:00Z,290.0,n,Oncor Electric Delivery Company LLC (44372)
+ercot_node_wires_utilities,Texas-New Mexico Power Co (40051),nodes_in_its_counties,2025-01-01T00:00:00Z,156.0,n,Texas-New Mexico Power Co (40051)
+ercot_node_wires_utilities,AEP Texas Central Company (3278),nodes_in_its_counties,2025-01-01T00:00:00Z,130.0,n,AEP Texas Central Company (3278)
+ercot_node_wires_utilities,AEP Texas North Company (20404),nodes_in_its_counties,2025-01-01T00:00:00Z,102.0,n,AEP Texas North Company (20404)
+ercot_node_wires_utilities,CenterPoint Energy (8901),nodes_in_its_counties,2025-01-01T00:00:00Z,94.0,n,CenterPoint Energy (8901)
+ercot_node_wires_utilities,Nueces Electric Cooperative (13830),nodes_in_its_counties,2025-01-01T00:00:00Z,14.0,n,Nueces Electric Cooperative (13830)

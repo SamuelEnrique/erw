@@ -1,0 +1,102 @@
+# Chain 920, q777: Which nuclear reactor ran below full power on the most days held?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:47:06Z
+# Careful: NRC's Power Reactor Status reports, 1 January 2020 to the latest day held; a day below full power is a report under 100%; reactors still reported on the latest day.
+# nrc_reactor_status: Retrieved: 20261215T174326Z (UTC) by warehouse/connectors/nrc_reactor_status.py
+# nrc_reactor_status: Source: nrc:power_reactor_status U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, https://www.nrc.gov/reading-rm/doc-collections/event-status/reactor-status/index
+# nrc_reactor_status: File holds 239945 rows, 2020-01-01T00:00:00Z to 2026-12-15T00:00:00Z. This run wrote 34675 rows: 95 new, 34580 replacing earlier rows with the same (entity, variable, ts_utc); 205270 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+nrc_reactor_status,nrc:arkansas_nuclear_1,days_below_full_power,2020-01-01T00:00:00Z,319.0,n,Arkansas Nuclear 1
+nrc_reactor_status,nrc:arkansas_nuclear_2,days_below_full_power,2020-01-01T00:00:00Z,415.0,n,Arkansas Nuclear 2
+nrc_reactor_status,nrc:beaver_valley_1,days_below_full_power,2020-01-01T00:00:00Z,271.0,n,Beaver Valley 1
+nrc_reactor_status,nrc:beaver_valley_2,days_below_full_power,2020-01-01T00:00:00Z,435.0,n,Beaver Valley 2
+nrc_reactor_status,nrc:braidwood_1,days_below_full_power,2020-01-01T00:00:00Z,211.0,n,Braidwood 1
+nrc_reactor_status,nrc:braidwood_2,days_below_full_power,2020-01-01T00:00:00Z,223.0,n,Braidwood 2
+nrc_reactor_status,nrc:browns_ferry_1,days_below_full_power,2020-01-01T00:00:00Z,437.0,n,Browns Ferry 1
+nrc_reactor_status,nrc:browns_ferry_2,days_below_full_power,2020-01-01T00:00:00Z,424.0,n,Browns Ferry 2
+nrc_reactor_status,nrc:browns_ferry_3,days_below_full_power,2020-01-01T00:00:00Z,528.0,n,Browns Ferry 3
+nrc_reactor_status,nrc:brunswick_1,days_below_full_power,2020-01-01T00:00:00Z,422.0,n,Brunswick 1
+nrc_reactor_status,nrc:brunswick_2,days_below_full_power,2020-01-01T00:00:00Z,408.0,n,Brunswick 2
+nrc_reactor_status,nrc:byron_1,days_below_full_power,2020-01-01T00:00:00Z,277.0,n,Byron 1
+nrc_reactor_status,nrc:byron_2,days_below_full_power,2020-01-01T00:00:00Z,275.0,n,Byron 2
+nrc_reactor_status,nrc:callaway,days_below_full_power,2020-01-01T00:00:00Z,632.0,n,Callaway
+nrc_reactor_status,nrc:calvert_cliffs_1,days_below_full_power,2020-01-01T00:00:00Z,261.0,n,Calvert Cliffs 1
+nrc_reactor_status,nrc:calvert_cliffs_2,days_below_full_power,2020-01-01T00:00:00Z,181.0,n,Calvert Cliffs 2
+nrc_reactor_status,nrc:catawba_1,days_below_full_power,2020-01-01T00:00:00Z,290.0,n,Catawba 1
+nrc_reactor_status,nrc:catawba_2,days_below_full_power,2020-01-01T00:00:00Z,323.0,n,Catawba 2
+nrc_reactor_status,nrc:clinton,days_below_full_power,2020-01-01T00:00:00Z,1298.0,n,Clinton
+nrc_reactor_status,nrc:columbia_generating_station,days_below_full_power,2020-01-01T00:00:00Z,477.0,n,Columbia Generating Station
+nrc_reactor_status,nrc:comanche_peak_1,days_below_full_power,2020-01-01T00:00:00Z,236.0,n,Comanche Peak 1
+nrc_reactor_status,nrc:comanche_peak_2,days_below_full_power,2020-01-01T00:00:00Z,227.0,n,Comanche Peak 2
+nrc_reactor_status,nrc:cooper,days_below_full_power,2020-01-01T00:00:00Z,537.0,n,Cooper
+nrc_reactor_status,nrc:d_c_cook_1,days_below_full_power,2020-01-01T00:00:00Z,273.0,n,D.C. Cook 1
+nrc_reactor_status,nrc:d_c_cook_2,days_below_full_power,2020-01-01T00:00:00Z,245.0,n,D.C. Cook 2
+nrc_reactor_status,nrc:davis_besse,days_below_full_power,2020-01-01T00:00:00Z,292.0,n,Davis-Besse
+nrc_reactor_status,nrc:diablo_canyon_1,days_below_full_power,2020-01-01T00:00:00Z,294.0,n,Diablo Canyon 1
+nrc_reactor_status,nrc:diablo_canyon_2,days_below_full_power,2020-01-01T00:00:00Z,410.0,n,Diablo Canyon 2
+nrc_reactor_status,nrc:dresden_2,days_below_full_power,2020-01-01T00:00:00Z,274.0,n,Dresden 2
+nrc_reactor_status,nrc:dresden_3,days_below_full_power,2020-01-01T00:00:00Z,336.0,n,Dresden 3
+nrc_reactor_status,nrc:farley_1,days_below_full_power,2020-01-01T00:00:00Z,297.0,n,Farley 1
+nrc_reactor_status,nrc:farley_2,days_below_full_power,2020-01-01T00:00:00Z,382.0,n,Farley 2
+nrc_reactor_status,nrc:fermi_2,days_below_full_power,2020-01-01T00:00:00Z,706.0,n,Fermi 2
+nrc_reactor_status,nrc:fitzpatrick,days_below_full_power,2020-01-01T00:00:00Z,359.0,n,FitzPatrick
+nrc_reactor_status,nrc:ginna,days_below_full_power,2020-01-01T00:00:00Z,229.0,n,Ginna
+nrc_reactor_status,nrc:grand_gulf_1,days_below_full_power,2020-01-01T00:00:00Z,808.0,n,Grand Gulf 1
+nrc_reactor_status,nrc:harris_1,days_below_full_power,2020-01-01T00:00:00Z,235.0,n,Harris 1
+nrc_reactor_status,nrc:hatch_1,days_below_full_power,2020-01-01T00:00:00Z,635.0,n,Hatch 1
+nrc_reactor_status,nrc:hatch_2,days_below_full_power,2020-01-01T00:00:00Z,483.0,n,Hatch 2
+nrc_reactor_status,nrc:hope_creek_1,days_below_full_power,2020-01-01T00:00:00Z,619.0,n,Hope Creek 1
+nrc_reactor_status,nrc:lasalle_1,days_below_full_power,2020-01-01T00:00:00Z,381.0,n,LaSalle 1
+nrc_reactor_status,nrc:lasalle_2,days_below_full_power,2020-01-01T00:00:00Z,287.0,n,LaSalle 2
+nrc_reactor_status,nrc:limerick_1,days_below_full_power,2020-01-01T00:00:00Z,355.0,n,Limerick 1
+nrc_reactor_status,nrc:limerick_2,days_below_full_power,2020-01-01T00:00:00Z,324.0,n,Limerick 2
+nrc_reactor_status,nrc:mcguire_1,days_below_full_power,2020-01-01T00:00:00Z,309.0,n,McGuire 1
+nrc_reactor_status,nrc:mcguire_2,days_below_full_power,2020-01-01T00:00:00Z,275.0,n,McGuire 2
+nrc_reactor_status,nrc:millstone_2,days_below_full_power,2020-01-01T00:00:00Z,378.0,n,Millstone 2
+nrc_reactor_status,nrc:millstone_3,days_below_full_power,2020-01-01T00:00:00Z,426.0,n,Millstone 3
+nrc_reactor_status,nrc:monticello,days_below_full_power,2020-01-01T00:00:00Z,511.0,n,Monticello
+nrc_reactor_status,nrc:nine_mile_point_1,days_below_full_power,2020-01-01T00:00:00Z,336.0,n,Nine Mile Point 1
+nrc_reactor_status,nrc:nine_mile_point_2,days_below_full_power,2020-01-01T00:00:00Z,494.0,n,Nine Mile Point 2
+nrc_reactor_status,nrc:north_anna_1,days_below_full_power,2020-01-01T00:00:00Z,376.0,n,North Anna 1
+nrc_reactor_status,nrc:north_anna_2,days_below_full_power,2020-01-01T00:00:00Z,462.0,n,North Anna 2
+nrc_reactor_status,nrc:oconee_1,days_below_full_power,2020-01-01T00:00:00Z,150.0,n,Oconee 1
+nrc_reactor_status,nrc:oconee_2,days_below_full_power,2020-01-01T00:00:00Z,166.0,n,Oconee 2
+nrc_reactor_status,nrc:oconee_3,days_below_full_power,2020-01-01T00:00:00Z,213.0,n,Oconee 3
+nrc_reactor_status,nrc:palisades,days_below_full_power,2020-01-01T00:00:00Z,583.0,n,Palisades
+nrc_reactor_status,nrc:palo_verde_1,days_below_full_power,2020-01-01T00:00:00Z,319.0,n,Palo Verde 1
+nrc_reactor_status,nrc:palo_verde_2,days_below_full_power,2020-01-01T00:00:00Z,319.0,n,Palo Verde 2
+nrc_reactor_status,nrc:palo_verde_3,days_below_full_power,2020-01-01T00:00:00Z,255.0,n,Palo Verde 3
+nrc_reactor_status,nrc:peach_bottom_2,days_below_full_power,2020-01-01T00:00:00Z,367.0,n,Peach Bottom 2
+nrc_reactor_status,nrc:peach_bottom_3,days_below_full_power,2020-01-01T00:00:00Z,304.0,n,Peach Bottom 3
+nrc_reactor_status,nrc:perry_1,days_below_full_power,2020-01-01T00:00:00Z,717.0,n,Perry 1
+nrc_reactor_status,nrc:point_beach_1,days_below_full_power,2020-01-01T00:00:00Z,261.0,n,Point Beach 1
+nrc_reactor_status,nrc:point_beach_2,days_below_full_power,2020-01-01T00:00:00Z,276.0,n,Point Beach 2
+nrc_reactor_status,nrc:prairie_island_1,days_below_full_power,2020-01-01T00:00:00Z,493.0,n,Prairie Island 1
+nrc_reactor_status,nrc:prairie_island_2,days_below_full_power,2020-01-01T00:00:00Z,401.0,n,Prairie Island 2
+nrc_reactor_status,nrc:quad_cities_1,days_below_full_power,2020-01-01T00:00:00Z,328.0,n,Quad Cities 1
+nrc_reactor_status,nrc:quad_cities_2,days_below_full_power,2020-01-01T00:00:00Z,367.0,n,Quad Cities 2
+nrc_reactor_status,nrc:river_bend_station_1,days_below_full_power,2020-01-01T00:00:00Z,606.0,n,River Bend Station 1
+nrc_reactor_status,nrc:robinson_2,days_below_full_power,2020-01-01T00:00:00Z,271.0,n,Robinson 2
+nrc_reactor_status,nrc:saint_lucie_1,days_below_full_power,2020-01-01T00:00:00Z,525.0,n,Saint Lucie 1
+nrc_reactor_status,nrc:saint_lucie_2,days_below_full_power,2020-01-01T00:00:00Z,346.0,n,Saint Lucie 2
+nrc_reactor_status,nrc:salem_1,days_below_full_power,2020-01-01T00:00:00Z,400.0,n,Salem 1
+nrc_reactor_status,nrc:salem_2,days_below_full_power,2020-01-01T00:00:00Z,339.0,n,Salem 2
+nrc_reactor_status,nrc:seabrook_1,days_below_full_power,2020-01-01T00:00:00Z,250.0,n,Seabrook 1
+nrc_reactor_status,nrc:sequoyah_1,days_below_full_power,2020-01-01T00:00:00Z,309.0,n,Sequoyah 1
+nrc_reactor_status,nrc:sequoyah_2,days_below_full_power,2020-01-01T00:00:00Z,577.0,n,Sequoyah 2
+nrc_reactor_status,nrc:south_texas_1,days_below_full_power,2020-01-01T00:00:00Z,247.0,n,South Texas 1
+nrc_reactor_status,nrc:south_texas_2,days_below_full_power,2020-01-01T00:00:00Z,213.0,n,South Texas 2
+nrc_reactor_status,nrc:summer,days_below_full_power,2020-01-01T00:00:00Z,380.0,n,Summer
+nrc_reactor_status,nrc:surry_1,days_below_full_power,2020-01-01T00:00:00Z,322.0,n,Surry 1
+nrc_reactor_status,nrc:surry_2,days_below_full_power,2020-01-01T00:00:00Z,355.0,n,Surry 2
+nrc_reactor_status,nrc:susquehanna_1,days_below_full_power,2020-01-01T00:00:00Z,784.0,n,Susquehanna 1
+nrc_reactor_status,nrc:susquehanna_2,days_below_full_power,2020-01-01T00:00:00Z,735.0,n,Susquehanna 2
+nrc_reactor_status,nrc:turkey_point_3,days_below_full_power,2020-01-01T00:00:00Z,365.0,n,Turkey Point 3
+nrc_reactor_status,nrc:turkey_point_4,days_below_full_power,2020-01-01T00:00:00Z,230.0,n,Turkey Point 4
+nrc_reactor_status,nrc:vogtle_1,days_below_full_power,2020-01-01T00:00:00Z,270.0,n,Vogtle 1
+nrc_reactor_status,nrc:vogtle_2,days_below_full_power,2020-01-01T00:00:00Z,333.0,n,Vogtle 2
+nrc_reactor_status,nrc:vogtle_3,days_below_full_power,2020-01-01T00:00:00Z,422.0,n,Vogtle 3
+nrc_reactor_status,nrc:vogtle_4,days_below_full_power,2020-01-01T00:00:00Z,435.0,n,Vogtle 4
+nrc_reactor_status,nrc:waterford_3,days_below_full_power,2020-01-01T00:00:00Z,1343.0,n,Waterford 3
+nrc_reactor_status,nrc:watts_bar_1,days_below_full_power,2020-01-01T00:00:00Z,373.0,n,Watts Bar 1
+nrc_reactor_status,nrc:watts_bar_2,days_below_full_power,2020-01-01T00:00:00Z,813.0,n,Watts Bar 2
+nrc_reactor_status,nrc:wolf_creek_1,days_below_full_power,2020-01-01T00:00:00Z,348.0,n,Wolf Creek 1

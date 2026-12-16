@@ -1,0 +1,14 @@
+# Chain 920, q780: Which source has the most known data faults the ERW records?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:47:06Z
+# Careful: The ERW's register of faults found in its sources' data (30 faults, 16 November 2026), counted by publisher as the register names it; a fault is one the ERW found, not every fault a source has.
+# known_data_faults: Retrieved: 20261116T204930Z (UTC) by warehouse/derived/data_faults.py
+# known_data_faults: Source: erw:known_data_faults the ERW's register of faults found in its sources' data (warehouse/faults/faults.yaml), each entry naming where it is recorded
+# known_data_faults: File holds 30 rows, 2018-07-20 to 2026-11-16. This run wrote 30 rows: 30 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+known_data_faults,"U.S. Energy Information Administration (EIA), Form EIA-930",faults,2026-11-16T00:00:00Z,19.0,n,"U.S. Energy Information Administration (EIA), Form EIA-930"
+known_data_faults,California ISO (CAISO),faults,2026-11-16T00:00:00Z,5.0,n,California ISO (CAISO)
+known_data_faults,"Electric Reliability Council of Texas (ERCOT), Large Load Interconnection Status Update",faults,2026-11-16T00:00:00Z,2.0,n,"Electric Reliability Council of Texas (ERCOT), Large Load Interconnection Status Update"
+known_data_faults,"U.S. Energy Information Administration (EIA), Forms EIA-930 and EIA-860M",faults,2026-11-16T00:00:00Z,1.0,n,"U.S. Energy Information Administration (EIA), Forms EIA-930 and EIA-860M"
+known_data_faults,"Federal Energy Regulatory Commission (FERC), Electric Quarterly Reports",faults,2026-11-16T00:00:00Z,1.0,n,"Federal Energy Regulatory Commission (FERC), Electric Quarterly Reports"
+known_data_faults,ISO New England; New York ISO,faults,2026-11-16T00:00:00Z,1.0,n,ISO New England; New York ISO
+known_data_faults,"Lawrence Berkeley National Laboratory and GridTracker, Queued Up 2026 Edition",faults,2026-11-16T00:00:00Z,1.0,n,"Lawrence Berkeley National Laboratory and GridTracker, Queued Up 2026 Edition"

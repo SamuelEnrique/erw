@@ -1,0 +1,10 @@
+# Chain 920, q765: In which December of the years held did the lower 48 states take the most power from Canada, net?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:47:06Z
+# Careful: Answered in part: the table holds 13 September to 12 December 2026 only, so one December, in part. The lower 48's net imports from Canada: its own report of the US48-CAN pair, sign turned (EIA: positive when the reporting side sends), a UTC day's MWh on average over the hours held, October and November 2026 and 1 to 12 December 2026.
+# eia930_all_interchange: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia930_all_interchange: Retrieved: 20261214T151155Z (UTC) by warehouse/connectors/eia930_interchange.py via the EIA API v2
+# eia930_all_interchange: Source: eia:electricity/rto/interchange-data Form EIA-930, Hourly Electric Grid Monitor: hourly interchange between balancing authorities, https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_all_interchange,eia930:US48-CAN,net_import_mwh_per_day,2026-10-01T00:00:00Z,70650.44827586207,oct,2026-10
+eia930_all_interchange,eia930:US48-CAN,net_import_mwh_per_day,2026-11-01T00:00:00Z,26428.72,nov,2026-11
+eia930_all_interchange,eia930:US48-CAN,net_import_mwh_per_day,2026-12-01T00:00:00Z,53169.333333333336,dec,2026-12
