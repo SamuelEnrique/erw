@@ -478,14 +478,23 @@ q1027 expired_by_2026_10: route 2 4  route 1 4  equal
 q1027 expiring_before_2035: route 2 30  route 1 30  equal
 q1027 latest_expiry: route 2 '2062-08-03'  route 1 '2062-08-03'  equal
 q1027 reactors: route 2 95  route 1 95  equal
+q1027 renewals_issued_since_2023: route 2 4  route 1 4  equal
 q1027 soonest1: route 2 'Diablo Canyon 1'  route 1 'Diablo Canyon 1'  equal
 q1027 soonest1_date: route 2 '2024-11-02'  route 1 '2024-11-02'  equal
+q1027 soonest1_renewal_issued: route 2 '2026-04-02'  route 1 '2026-04-02'  equal
+q1027 soonest1_renewed_to: route 2 '11/02/44 (Unit 1) 08/26/45 (Unit 2)'  route 1 '11/02/44 (Unit 1) 08/26/45 (Unit 2)'  equal
 q1027 soonest2: route 2 'Diablo Canyon 2'  route 1 'Diablo Canyon 2'  equal
 q1027 soonest2_date: route 2 '2025-08-26'  route 1 '2025-08-26'  equal
+q1027 soonest2_renewal_issued: route 2 '2026-04-02'  route 1 '2026-04-02'  equal
+q1027 soonest2_renewed_to: route 2 '11/02/44 (Unit 1) 08/26/45 (Unit 2)'  route 1 '11/02/44 (Unit 1) 08/26/45 (Unit 2)'  equal
 q1027 soonest3: route 2 'Perry 1'  route 1 'Perry 1'  equal
 q1027 soonest3_date: route 2 '2026-03-18'  route 1 '2026-03-18'  equal
+q1027 soonest3_renewal_issued: route 2 '2025-07-07'  route 1 '2025-07-07'  equal
+q1027 soonest3_renewed_to: route 2 '11/07/26'  route 1 '11/07/26'  equal
 q1027 soonest4: route 2 'Clinton'  route 1 'Clinton'  equal
 q1027 soonest4_date: route 2 '2026-09-29'  route 1 '2026-09-29'  equal
+q1027 soonest4_renewal_issued: route 2 '2025-12-16'  route 1 '2025-12-16'  equal
+q1027 soonest4_renewed_to: route 2 '04/17/27'  route 1 '04/17/27'  equal
 q1027 soonest5: route 2 'Nine Mile Point 1'  route 1 'Nine Mile Point 1'  equal
 q1027 soonest5_date: route 2 '2029-08-22'  route 1 '2029-08-22'  equal
 q1027 subsequent_renewals: route 2 6  route 1 6  equal
@@ -1020,4 +1029,4 @@ q1040 Solar_share_pct: route 2 10.702157265492147  route 1 10.70215726549077  eq
 q1040 dataset_dates: route 2 '2026-10-01'  route 1 '2026-10-01'  equal
 q1040 top_source: route 2 'Hídrica'  route 1 'Hídrica'  equal
 q1040 total_mw: route 2 220658.88600000355  route 1 220658.886  equal
-1022 figures recounted, 0 differ
+1031 figures recounted, 0 differ

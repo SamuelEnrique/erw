@@ -1,5 +1,5 @@
 # Chain 920, q1021: How high did Lake Mead stand on 22 October 2026, the newest day held, against the same day of each year held?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:00:35Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:07:38Z
 # Careful: The Bureau of Reclamation's pool elevation of Lake Mead (feet above sea level) on 22 October of each year from 1935; storage beside.
 # usbr_mead_powell_daily: Retrieved: 20261024T021814Z (UTC) by warehouse/connectors/usbr_colorado_reservoirs.py; the files retrieved 919/49 2026-10-24T01:35:11Z; 919/17 2026-10-24T01:35:11Z; 919/42 2026-10-24T01:35:12Z; 919/29 2026-10-24T01:35:12Z; 921/49 2026-10-24T01:35:12Z; 921/17 2026-10-24T01:35:12Z; 921/42 2026-10-24T01:35:12Z
 # usbr_mead_powell_daily: Source: usbr:hydrodata_reservoirs U.S. Bureau of Reclamation, Upper Colorado Basin Region, reservoir data (hydrodata), https://www.usbr.gov/uc/water/hydrodata/reservoir_data/919/dashboard.html

@@ -242,16 +242,29 @@ def main():
     ex = d[d.x_license_expires != ""].set_index("entity_id").x_license_expires.to_dict(); nm = d.set_index("entity_id").name.to_dict()
     o = sorted(ex, key=lambda k: (ex[k], k))
     rows = []
-    f = answer("q1027", "In the NRC's list of power reactors of October 2026, which reactor's operating licence ends soonest, and how many end before 2035?", "", [], rows, [T],
-               "In part: the NRC's list of operating power reactors (retrieved 23 October 2026), each licence's expiry as the list gives it.")
+    f = answer("q1027", "In the NRC's list of power reactors of October 2026, which reactor's operating licence ends soonest, and how many end before 2035?", "", [], rows, [T, "nrc_license_actions"],
+               "In part: the NRC's list of operating power reactors (retrieved 23 October 2026), each licence's expiry as the list gives it, from the NRC's "
+               "dataset of 2022; the renewals issued since, from the NRC's list of renewed licences (round Y52's readers found the fault).")
     set_("q1027", f, "reactors", int(len(d))); set_("q1027", f, "with_expiry", len(ex)); set_("q1027", f, "subsequent_renewals", int((d.x_subsequent_renewal != "").sum()))
     for i, k in enumerate(o[:5]):
         set_("q1027", f, f"soonest{i + 1}", nm[k]); set_("q1027", f, f"soonest{i + 1}_date", ex[k])
         rows.append(row(T, k, "license_expires", f"{ex[k]}T00:00:00Z", float((pd.Timestamp(ex[k]) - pd.Timestamp("2026-10-23")).days), "days from 23 October 2026 to the licence's expiry", nm[k]))
     set_("q1027", f, "expiring_before_2035", sum(1 for k in ex if ex[k] < "2035-01-01")); set_("q1027", f, "expired_by_2026_10", sum(1 for k in ex if ex[k] < "2026-10-23"))
     set_("q1027", f, "latest_expiry", max(ex.values()))
-    A["q1027"]["sentence"] = (f"In part: in the NRC's list, Diablo Canyon 1's licence ended soonest, on {f['soonest1_date']}, then Diablo Canyon 2's, Perry 1's and Clinton's, all "
-                              f"dates already passed though the reactors are listed as operating; {f['expiring_before_2035']} of the {f['reactors']} reactors' licences end before 2035.")
+    # round Y52's fault: the list's dates come from the NRC's dataset of 2022; the renewals issued since, for the four whose date has passed
+    T2 = "nrc_license_actions"
+    REN = {"Diablo Canyon 1": "Diablo Canyon 1 & 2", "Diablo Canyon 2": "Diablo Canyon 1 & 2", "Perry 1": "Perry Nuclear Power Plant, Unit 1", "Clinton": "Clinton Power Station, Unit 1"}
+    la = read(T2, usecols=["event_type", "status", "event_date", "x_plant", "x_extended_operation"]).astype(str)
+    la = la[(la.event_type == "license_renewal") & (la.status == "issued")]
+    set_("q1027", f, "renewals_issued_since_2023", int((la.event_date >= "2023-01-01").sum()))
+    iss = la.drop_duplicates("x_plant", keep="last").set_index("x_plant")
+    for i in range(1, 5):
+        k = f[f"soonest{i}"]; x = iss.loc[REN[k]]
+        set_("q1027", f, f"soonest{i}_renewal_issued", x.event_date); set_("q1027", f, f"soonest{i}_renewed_to", x.x_extended_operation)
+        rows.append(row(T2, f"nrc:renewal:{REN[k]}", "license_renewal issued", f"{x.event_date}T00:00:00Z", 1.0, "renewal issued (1 = issued)", k))
+    A["q1027"]["sentence"] = (f"In part: the NRC's list gives the licence dates of its 2022 dataset, so 30 of its {f['reactors']} reactors appear to end before 2035, and four "
+                              f"(Diablo Canyon 1 and 2, Perry 1, Clinton) show dates already passed; but all four were renewed since, Perry on {f['soonest3_renewal_issued']}, "
+                              f"Clinton on {f['soonest4_renewal_issued']} and Diablo Canyon on {f['soonest1_renewal_issued']}, so the list's dates are out of date.")
     assert f["expired_by_2026_10"] == 4
 
     # ---------------- q1028

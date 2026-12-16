@@ -1,5 +1,5 @@
 # Chain 920, q1032: How many oil and gas platforms were removed from the Gulf in 2025, against each year held, in BOEM's list of October 2026?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:00:35Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:07:38Z
 # Careful: BOEM's list of offshore structures (October 2026), each counted in the year of its removal date; structures of every kind.
 # boem_offshore_platforms: Retrieved: 20261023T163216Z (UTC) by warehouse/connectors/boem_platforms.py; the structures file retrieved 2026-10-23T15:24:58Z, last modified 2026-10-01T15:03:11Z
 # boem_offshore_platforms: Source: boem:platforms Bureau of Ocean Energy Management, Data Center, Platform, https://www.data.boem.gov/Main/Platform.aspx

@@ -1,5 +1,5 @@
 # Chain 920, q1035: In which state did crude oil fetch the least at its first sale from January to September 2026, and how far below the country's price?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:00:35Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:07:38Z
 # Careful: Refused as asked: EIA's first purchase prices held are four states' (North Dakota, Texas, Louisiana, New Mexico) and the Mars blend's, not every state's, and no price for the country. The four are compared, the simple mean of January to September (dollars a barrel).
 # eia_crude_first_purchase_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261204T161524Z-github (2026-12-04T16:15:24Z); that run's own header of the table follows
 # eia_crude_first_purchase_prices: Retrieved: 20261204T145506Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

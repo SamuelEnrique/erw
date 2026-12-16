@@ -1,5 +1,5 @@
 # Chain 920, q1025: What did Texas's grid pay on average for its reserves from January to October 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:00:35Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:07:38Z
 # Careful: In part: ERCOT's day-ahead clearing price of each reserve product (dollars per MW an hour), the simple mean of the hours of January to October of each year from 2018 (ECRS from 2023).
 # ercot_as_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261030T153444Z-github (2026-10-30T15:34:44Z); that run's own header of the table follows
 # ercot_as_prices: Retrieved: 20261030T150344Z (UTC) by warehouse/connectors/ercot_as_prices.py

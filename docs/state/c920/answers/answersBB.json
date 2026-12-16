@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T23:00:35Z",
+ "built": "2026-12-16T23:07:38Z",
  "tables": {
   "usbr_mead_powell_daily": [
    "# Retrieved: 20261024T021814Z (UTC) by warehouse/connectors/usbr_colorado_reservoirs.py; the files retrieved 919/49 2026-10-24T01:35:11Z; 919/17 2026-10-24T01:35:11Z; 919/42 2026-10-24T01:35:12Z; 919/29 2026-10-24T01:35:12Z; 921/49 2026-10-24T01:35:12Z; 921/17 2026-10-24T01:35:12Z; 921/42 2026-10-24T01:35:12Z",
@@ -44,6 +44,11 @@
    "# Retrieved: 20261023T095524Z (UTC) by warehouse/connectors/nrc_reactors.py; the list retrieved 2026-10-23T09:53:52Z, the datasets 2026-10-23T09:52:19Z (last modified 2025-09-02T06:36:30Z and 2025-09-02T06:28:09Z)",
    "# Source: nrc:power_reactors U.S. Nuclear Regulatory Commission, List of Power Reactor Units and the operating and decommissioning reactors datasets, https://www.nrc.gov/reactors/operating/list-power-reactor-units.html",
    "# File holds 130 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nrc_license_actions": [
+   "# Retrieved: 20261023T205539Z (UTC) by warehouse/connectors/nrc_license_actions.py",
+   "# Source: nrc:license_renewals_uprates U.S. Nuclear Regulatory Commission, Status of License Renewal Applications and Approved Applications for Power Uprates",
+   "# File holds 236 rows, one snapshot; the previous file held 236 rows. Per row, source, source_url and retrieved_at say where it came from."
   ],
   "egrid_power_plants": [
    "# Retrieved: 20261021T183052Z (UTC) by warehouse/connectors/egrid.py",
@@ -680,7 +685,7 @@
    "id": "q1027",
    "question": "In the NRC's list of power reactors of October 2026, which reactor's operating licence ends soonest, and how many end before 2035?",
    "status": "answered",
-   "sentence": "In part: in the NRC's list, Diablo Canyon 1's licence ended soonest, on 2024-11-02, then Diablo Canyon 2's, Perry 1's and Clinton's, all dates already passed though the reactors are listed as operating; 30 of the 95 reactors' licences end before 2035.",
+   "sentence": "In part: the NRC's list gives the licence dates of its 2022 dataset, so 30 of its 95 reactors appear to end before 2035, and four (Diablo Canyon 1 and 2, Perry 1, Clinton) show dates already passed; but all four were renewed since, Perry on 2025-07-07, Clinton on 2025-12-16 and Diablo Canyon on 2026-04-02, so the list's dates are out of date.",
    "figures": {
     "reactors": 95,
     "with_expiry": 93,
@@ -697,13 +702,23 @@
     "soonest5_date": "2029-08-22",
     "expiring_before_2035": 30,
     "expired_by_2026_10": 4,
-    "latest_expiry": "2062-08-03"
+    "latest_expiry": "2062-08-03",
+    "renewals_issued_since_2023": 4,
+    "soonest1_renewal_issued": "2026-04-02",
+    "soonest1_renewed_to": "11/02/44 (Unit 1) 08/26/45 (Unit 2)",
+    "soonest2_renewal_issued": "2026-04-02",
+    "soonest2_renewed_to": "11/02/44 (Unit 1) 08/26/45 (Unit 2)",
+    "soonest3_renewal_issued": "2025-07-07",
+    "soonest3_renewed_to": "11/07/26",
+    "soonest4_renewal_issued": "2025-12-16",
+    "soonest4_renewed_to": "04/17/27"
    },
    "spec": [],
    "tables": [
-    "nrc_power_reactors"
+    "nrc_power_reactors",
+    "nrc_license_actions"
    ],
-   "careful": "In part: the NRC's list of operating power reactors (retrieved 23 October 2026), each licence's expiry as the list gives it.",
+   "careful": "In part: the NRC's list of operating power reactors (retrieved 23 October 2026), each licence's expiry as the list gives it, from the NRC's dataset of 2022; the renewals issued since, from the NRC's list of renewed licences (round Y52's readers found the fault).",
    "note": ""
   },
   {

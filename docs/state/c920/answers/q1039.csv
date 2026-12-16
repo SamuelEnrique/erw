@@ -1,5 +1,5 @@
 # Chain 920, q1039: How much natural gas did Peru produce from January to August 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:00:35Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:07:38Z
 # Careful: Peru's natural gas production as BCRP gives it (million cubic feet), January to August of each year from 2000.
 # bcrp_peru_hydrocarbons_monthly: Retrieved: 20261025T010114Z (UTC) by warehouse/connectors/bcrp_peru_hydrocarbons.py; the response retrieved 2026-10-25T00:59:38Z
 # bcrp_peru_hydrocarbons_monthly: Source: bcrp_pe:bcrpdata_produccion_hidrocarburos Banco Central de Reserva del Peru (BCRP), BCRPData, monthly series: Produccion minera e hidrocarburos (miles de unidades recuperables), Hidrocarburos (PN01882AM, PN01883AM, PN01884AM), sources: INEI and Ministerio de Energia y Minas (MINEM)
