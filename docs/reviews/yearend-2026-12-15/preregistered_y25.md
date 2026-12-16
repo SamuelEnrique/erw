@@ -1,4 +1,4 @@
-# Round Y25, registered before any reader answers (chain 920, session 25001, 16 December 2026, 08:40 UTC)
+# Round Y25, registered before any reader answers (chain 920, session 25001, 16 December 2026, 08:29 UTC)
 
 The batch is `batch25.md`: twelve posts. Nine come from Part AA's answers (`docs/state/c920/questions_aa.md`, `answers/q481` to `q500`).
 
