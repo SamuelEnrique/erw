@@ -99,7 +99,8 @@
     3519.0,
     3322.0,
     5740.0
-   ]
+   ],
+   "nameV": 7000
   },
   {
    "name": "Wells started",
@@ -151,17 +152,6 @@
  },
  "notes": [
   {
-   "i": 6,
-   "text": [
-    "2007: 7,124"
-   ],
-   "dx": 0,
-   "dy": -50,
-   "anchor": "center",
-   "tone": "ink",
-   "series": 0
-  },
-  {
    "i": 15,
    "text": [
     "2016: 2,184 permits"
@@ -169,7 +159,7 @@
    "dx": 0,
    "dy": 70,
    "anchor": "center",
-   "tone": "ink",
+   "tone": "cardinal",
    "series": 0
   },
   {
@@ -180,7 +170,7 @@
    "dx": 0,
    "dy": -80,
    "anchor": "center",
-   "tone": "ink",
+   "tone": "cardinal",
    "series": 0
   }
  ],

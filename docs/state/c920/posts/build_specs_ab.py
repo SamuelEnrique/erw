@@ -73,14 +73,14 @@ def permits():
          "titleLines": 3, "source": src,
          "x": [str(y) for y in ys], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(ys) if y in (2001, 2007, 2013, 2019, 2025)],
          "runYMin": 0, "yMax": 8000, "yTicks": [{"v": 0, "label": "0"}, {"v": 4000, "label": "4,000"}, {"v": 8000, "label": "8,000"}],
-         "series": [{"name": "Permits approved", "tone": "cardinal", "values": [AP[y] for y in ys]},
+         "series": [{"name": "Permits approved", "tone": "cardinal", "values": [AP[y] for y in ys], "nameV": 7000},   # first-five reader (film 135): the name sat on its own line; set above the 2007 peak
                     {"name": "Wells started", "tone": "mark", "values": [SP[y] for y in ys]}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "permits approved,\nfiscal year"},
          "endWords": ["Permits +73% in a year,", "the most since 2008;", "wells started -1%"],
          "endAt": {"px": 0.97, "py": 0.02},   # mended after the first stills: off the x ticks, into the free top right
          # mended after check_post_film (Reels 27% empty above the lines): notes carry values the series already hold
-         "notes": [{"i": k, "text": [f"{ys[k]}: {AP[ys[k]]:,.0f}" + (" permits" if k == 15 else "")], "dx": dx, "dy": dy, "anchor": an, "tone": "ink", "series": 0}
-                   for k, dx, dy, an in ((6, 0, -50, "center"), (15, 0, 70, "center"), (20, 0, -80, "center"))],
+         "notes": [{"i": k, "text": [f"{ys[k]}: {AP[ys[k]]:,.0f}" + (" permits" if k == 15 else "")], "dx": dx, "dy": dy, "anchor": an, "tone": "cardinal", "series": 0}
+                   for k, dx, dy, an in ((15, 0, 70, "center"), (20, 0, -80, "center"))],   # first-five reader (film 135): the 2016 note read as wells; set in the permits colour, the 2007 note gives way to the name
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1)},
          "facts": {"question": "q520", "permits": {str(y): AP[y] for y in ys}, "wells_started": {str(y): SP[y] for y in ys}}})
@@ -90,7 +90,7 @@ def permits():
     lv = {s_: ST[(s_, 2025)] for s_ in states}
     for s_ in states:
         check(f"permits: {s_} 2025 as route 1", lv[s_], f[f"st_apds_{s_.lower()}_fy2025"], tol=1e-6)
-    od_c = sorted(states, key=lambda s_: (-ch[s_], s_)); od_l = sorted(states, key=lambda s_: (-lv[s_], s_))
+    od_c = sorted(states, key=lambda s_: (-ch[s_], s_)); od_a = sorted(states, key=lambda s_: (-abs(ch[s_]), -ch[s_], s_)); od_l = sorted(states, key=lambda s_: (-lv[s_], s_))
     same("permits: New Mexico gained the most and approved the most", (od_c[0], od_l[0]), ("NM", "NM"))
     same("permits: the states sum to the total, both years", (sum(ST[(s_, 2025)] for s_ in states), sum(ST[(s_, 2024)] for s_ in states)), (AP[2025], AP[2024]))
     off = [s_ for s_ in states if s_ not in GRID]
@@ -105,10 +105,11 @@ def permits():
          "titleLines": 3, "source": src_m,
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "permits approved, fiscal 2025 against 2024"},
          "cols": 11, "rowsN": 8, "tileMax": 250.0,
-         "tiles": [{"code": s_, "name": GRID[s_][2], "col": GRID[s_][0], "row": GRID[s_][1], "value": round(ch[s_], 4), "display": sgn(ch[s_])} for s_ in od_c],
+         # first-five readers (films 134, 136): the headline spent seconds on +0 states; tiles now run by the size of the change, either way
+         "tiles": [{"code": s_, "name": GRID[s_][2], "col": GRID[s_][0], "row": GRID[s_][1], "value": round(ch[s_], 4), "display": sgn(ch[s_])} for s_ in od_a],
          "missing": [{"code": s_, "col": GRID[s_][0], "row": GRID[s_][1]} for s_ in GRID if s_ not in ch],
          "summary": {"display": sgn(AP[2025] - AP[2024]), "name": "Every state"},
-         "legend": {"fall": "fewer", "rise": "more permits: darkest +250 and over. Grey: not in the table"},
+         "legend": {"fall": "fewer", "rise": "more permits: palest +0, darkest +250 and over. Grey: not in the table"},
          "fallScale": True,
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
@@ -155,8 +156,11 @@ def france():
          "ticker": {"prefix": "", "decimals": 1, "suffix": " TWh", "series": 0, "words": "France to Britain,\non balance"},
          "endWords": ["2025: the most of 28 years;", "2022: 10.0 TWh the other way"],
          "endAt": {"px": 0.8, "py": 0.82},   # mended after the first stills: off the x ticks, left of the 2022 dip
+         # after the tint ran to zero (first-five reader, film 137), the Reels frame was 34% empty: notes carry values the series hold
+         "notes": [{"i": k, "text": [f"{ys[k]}: {FR[ys[k]]:.1f} TWh"], "dx": dx, "dy": dy, "anchor": an, "tone": "ink", "series": 0}
+                   for k, dx, dy, an in ((16, 0, -60, "center"), (10, 0, -60, "center"))],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3)},
          "facts": {"question": "q508", "france_net_twh": {str(y): FR[y] for y in ys}}})
 
     for k, v in IMP.items():

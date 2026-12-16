@@ -83,7 +83,7 @@ def permian():
         check(f"permian: {s_} 2026 as route 1", a26[s_], f[f"st_kbd_2026_{s_}"], tol=1e-6)
         check(f"permian: {s_} 2016 as route 1", a16[s_], f[f"st_kbd_2016_{s_}"], tol=1e-6)
     ch = {s_: a26[s_] - a16[s_] for s_ in a26}
-    od_c = sorted(ch, key=lambda s_: -ch[s_]); od_l = sorted(a26, key=lambda s_: -a26[s_])
+    od_c = sorted(ch, key=lambda s_: -ch[s_]); od_a = sorted(ch, key=lambda s_: (-abs(ch[s_]), -ch[s_], s_)); od_l = sorted(a26, key=lambda s_: -a26[s_])
     same("permian: Texas and New Mexico gained the most, and produce the most (of every state held)", (od_c[0], od_c[1], od_l[0], od_l[1]), ("TX", "NM", "TX", "NM"))
     same("permian: no state left out for a missing month", f["states_left_out"], 0.0)
     off = [s_ for s_ in a26 if s_ not in GRID]
@@ -98,10 +98,11 @@ def permian():
          "titleLines": 3, "source": src_m,
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "thousand barrels a day, 2026 against 2016"},
          "cols": 11, "rowsN": 8, "tileMax": 500.0,
-         "tiles": [{"code": s_, "name": GRID[s_][2], "col": GRID[s_][0], "row": GRID[s_][1], "value": round(ch[s_], 4), "display": sgn(ch[s_])} for s_ in od_c],
+         # first-five readers (films 134, 136): the headline spent seconds on +0 states; tiles now run by the size of the change, either way
+         "tiles": [{"code": s_, "name": GRID[s_][2], "col": GRID[s_][0], "row": GRID[s_][1], "value": round(ch[s_], 4), "display": sgn(ch[s_])} for s_ in od_a],
          "missing": [{"code": s_, "col": GRID[s_][0], "row": GRID[s_][1]} for s_ in GRID if s_ not in ch],
          "summary": {"display": sgn(us_ch), "name": "US with offshore"},   # mended after the second stills: a shorter name keeps the words clear of the tiles
-         "legend": {"fall": "less", "rise": "more, thousand barrels a day: darkest +500 and over. Grey: none reported"},
+         "legend": {"fall": "less", "rise": "more, thousand barrels a day: palest +0, darkest +500 and over. Grey: none reported"},
          "fallScale": True,
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
