@@ -942,3 +942,80 @@ The questions are in `questions_o.md`, committed before any table was opened for
 **Dead in Part O.**
 - **Failed the panel:** q258 (solar farms by count), q256 (the largest plant), q254 (no coal), q242 (January's gas) and q248 (gasoline against 2019): at most two readers stopped in any draw, none would pass any on.
 - **Not sent to the panel:** q243 (an account is not heat), q244 (the weather moved more than the price), q247 and q249 (no price index; industry counted), and the others for the reasons in the table; q241 refused.
+
+---
+
+## Part P: the 20 answers (q261 to q280)
+
+The questions are in `questions_p.md`, committed before any table was opened for them. Route 1 is `answers/build_p.py` (its body `runs/c920/body_p.py`); from Part P its `read()` refuses any table whose ERW verdict in `docs/licenses.md` is not public. Route 2 is `count_csv_p.py`, which recounted 162 figures with the csv module alone; 0 differ. 19 answered, q273 refused by name. The six tests were scored by the editor when the batch was chosen and are written down here after the round.
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y14) |
+|---|---|---|---|---|---|---|---|---|---|
+| q261 | the week after Christmas is not the quietest: 25 to 31 December 2025 used 11.2 million MWh a day, rank 153 of 359; the quietest, 14 to 20 April (10.2) | y | y | y | n | part | y | yes | T4: dead (no reader stopped) |
+| q262 | New Year's Eve used more power than Christmas Eve in 3 of 7 years (2025 +16.7%, 2022 -30.2%) | y | y | part | n | part | y | no: no pattern; 3 of 7 is chance | |
+| q263 | the most gas drawn from storage in a week, 359 Bcf, twice: to 5 January 2018 and to 30 January 2026; the median winter week 130 | y | part | part | n | y | part | yes | T3: for the trade (four professionals); a tie, old news (true) |
+| q264 | the windiest of 151 complete days of 2026: 16 October, 18%; the median day 10% | y | n | part | n | y | n | no: 151 complete days, a windier day may be missing | |
+| q265 | Texas's hub, December 2025: the dearest hour $61, the cheapest $15; July 2025 $89 against $19 | part | part | part | n | y | n | no: a trader's spread | |
+| q266 | 13 states with DC had a home price over 20 cents in 2025, against 6 in 2020; 15 from January to September 2026 | y | y | y | y | y | part | yes | T6: dead (three stops, no outsider); a fixed nominal line (true) |
+| q267 | the months a home's bill passed $200: 25 states in 2025; NJ's July $288 the highest; the US July $202 (2025) and $212 (2026) | y | y | y | y | y | y | yes | T1: **survives R0, R4 3 of 3**, three outsider pass-ons; summer peaks and nine months against twelve (true), mended |
+| q268 | electricity took 73% of what homes spent on energy in 2024 (FL 96%, VT 49%); gas 19% | y | y | y | y | part | part | yes, with q270 | T7: for the trade (every engineer, one pass-on); one outsider |
+| q269 | 2020 to 2025: homes' price +31%, shops' and offices' +26%, factories' +28% | y | part | part | y | part | n | no: told in Part M (q219) | |
+| q270 | in no state did homes spend more on gas than on electricity in 2024; Utah nearest (67%); four in 2006 | y | part | y | y | y | n | yes, with q268 | T7 |
+| q271 | 401 gallons of gasoline for each American in 2025; the most of the years held, 2018's 435 | y | y | part | y | y | part | no: only 2018 to 2025 held, so no "peak" can be said | |
+| q272 | crude net imports 1.7 million barrels a day, January to July 2026 (6.9 in 2015); a net seller of oil and fuels since 2020 | y | part | y | n | y | part | no: told widely; nothing the tables add | |
+| q273 | refused: no table holds the fuel ethanol blended into gasoline | | | | | | | no: refused | |
+| q274 | gas for each American, 2024: 12,909 cubic feet, -23% since 2001 | y | part | part | y | y | n | no: power plants and industry mixed in a per-person figure | |
+| q275 | Texas's power plants burned the most gas, 2.08 trillion cubic feet in 2025 (16%, +54% on 2010); Pennsylvania +307% | y | part | part | n | y | n | no: drawn in P2 as the volume beside the share | |
+| q276 | gas made 88% of Rhode Island's electricity in 2025, 86% of Delaware's; Texas 15th (48%); the US 41% | y | y | y | n | y | part | yes | T8: **R4 3 of 3**, no pass-on; share against volume (true), mended |
+| q277 | the largest plant planned for 2027: CVOW, 2,640 MW offshore wind; Sunstone 2,400 (solar and batteries); Kingston 1,831 | y | part | part | n | y | part | yes | T10: for the trade (five professionals); Sunstone adds two units (true) |
+| q278 | 12 generators, 1.4 GW, closed in 2026 at 50 years or more, 61% of the 2.2 GW closed; 277 GW still running at 50 or more | y | part | part | n | y | part | no: 2026's closings are small; Part K told the plants' age (q171 to q173) | |
+| q279 | 27.4 GW of batteries planned for 2027, 49% of the 56.3 GW running; 15.7 GW under construction; 13.1 GW switched on in January to October 2026 | y | part | part | n | y | y | yes | T11: for the trade (five professionals, four pass-ons); the outsider could not say |
+| q280 | one kind of plant made more than half the power in 25 of 51 in 2025 (gas 13, coal 5, nuclear 3, wind 2, oil 1, hydro 1) | y | part | part | n | part | n | yes | T12: dead (no reader stopped); "half" is 24 and DC (true) |
+
+## The findings kept from Part P: two, one filmed, and four for the trade
+
+**P1. What the average American home paid for electricity each month (q267, mended).**
+- **Finding:** In July 2025 the average American home paid $202 for its electricity, and in July 2026 $212: it used about the same (1,160 kWh) at a price up from 17.4 to 18.3 cents. Over all of 2025 the average month was $151. From January to September, 25 states had a month over $200 in 2025, and 34 states and DC in 2026.
+- **The one number:** $212, July 2026.
+- **Why now:** the winter bills arrive in January, and the year's bills are added up.
+- **Source line:** "Source: EIA, monthly retail sales of electricity (Form EIA-861M), residential sector, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). A month's bill: the month's sales over its accounts, times its average price. Electricity only, not gas. Not adjusted for inflation."
+- **Be careful about:**
+  - A single summer month is not a typical bill: the year's average month was $151, and only Connecticut and Hawaii averaged over $200 (every professional).
+  - Same months against same months: January to September 2025 against 2026, never nine months against twelve.
+  - Not adjusted for inflation: no price index is held. July's use was the same in both years (1,162 and 1,160 kWh), so the July rise is the price.
+  - It overlaps finding 10 (q48, `bill_run`, $168 against $155 a month). The two are one post for Samuel to choose between.
+- **Readers:** round Y14, T1, R0 survived, R4 3 of 3; the outsider would pass it on in every draw ("to my husband and the nurses at lunch, griping about our own bill", O d2).
+- **Stills and films:**
+  - `mbill_run`: each month, January 2025 to September 2026, July 2025 ($202), April 2025 ($116) and July 2026 ($212) named; it ends on the average month, January to September, $155 and $168.
+  - `mbill_map`: the months of 2025 each state's average bill passed $200 (none to 8; Hawaii 8, Connecticut 7; the US once, July).
+  - `mbill_top_map` (stills only): each state's dearest month of 2025 (New Jersey's July, $288, the highest).
+- **The map.** Measures proposed:
+  1. the months of 2025 a state's average bill passed $200;
+  2. each state's dearest month of 2025;
+  3. the states whose average month of 2025 passed $200.
+
+  Measures 1 and 2 are drawn. Measure 3 is two states, too few to carry a map.
+
+**P2. The states that make their electricity from gas, and the state that burns the most (q276 with q275, mended on share against volume).**
+- **Finding:** Rhode Island's power plants make 88% of the state's electricity from natural gas, the largest share; Delaware 86%. Texas, 15th at 48%, burns the most: its power plants burned 30 times Rhode Island's gas, 16% of the country's.
+- **The one number:** 88%, Rhode Island.
+- **Why now:** winter, when gas heats homes and runs the plants both.
+- **Source lines:** "Source: EIA, net generation by state and source (Form EIA-923), 2025, via ERW (eia_state_generation_monthly). Gas's share of the electricity made in each state, utility-scale plants; a state can also buy power from its neighbours." For the volume: "Source: EIA, natural gas delivered to the electric power sector by state, 2025, via ERW (eia_gas_consumption_state_monthly)."
+- **Be careful about:**
+  - The share is of the electricity made in the state, not what it uses; small states buy power from their neighbours (every professional). The table's interstate trade cannot be read with confidence, so no import share is given.
+  - Share is not volume: Texas burns far more (every professional). Both are drawn.
+- **Readers:** round Y14, T8, R4 3 of 3 on the outsider; the investors stopped in one draw; no pass-on.
+- **Stills:** `ngshare_bars` (the US, Texas 15th, and the first three), `ngshare_map` (each state's share), `ngburn_map` (the gas burned, billion cubic feet). No films: P1 took the round's films.
+- **The map.** Measures proposed: (1) the share; (2) the gas burned; (3) the change in the share since 2010. Measures 1 and 2 are drawn, because together they answer the readers' fault. Measure 3 is not drawn.
+
+**P3 (for the trade). Batteries planned for 2027 (q279).** 15.7 GW of batteries is under construction for 2027, within 27.4 GW planned in 226 units, against 56.3 GW running and 13.1 GW switched on from January to October 2026; Texas 9.6 GW of 2027's planned, California 4.2. Five professionals stopped, four pass-ons, three to "our storage deal team". **Be careful about:** plans slip; lead with what is under construction; ten months of 2026 against a planned year; nameplate MW.
+
+**P4 (for the trade). Electricity's share of what homes spend on energy (q268 with q270).** 73% in 2024 (Florida 96%, Vermont 49%); in no state did homes spend more on gas. Every engineer stopped. **Be careful about:** spending, not energy used; home energy, not cars' fuel; wood is 0.5%; Vermont's low share is heating oil (42.8%).
+
+**P5 (for the trade). The most gas drawn from storage in a week (q263).** 359 Bcf, a tie: the weeks to 5 January 2018 and 30 January 2026; the median winter week since 2010, 130. **Be careful about:** a tie, not a record; the series starts in 2010.
+
+**P6 (for the trade). The largest plant planned for 2027 (q277).** CVOW, 2,640 MW of offshore wind, under construction. **Be careful about:** Sunstone's 2,400 MW is two units, 1,200 MW of batteries and 1,200 MW of solar; nameplate MW; CVOW comes online in phases.
+
+**Dead in Part P.**
+- **Failed the panel:** q261 (Christmas week), q266 (states over 20 cents) and q280 (one kind over half): no outsider stopped for any of them, and no one would pass any on.
+- **Not sent to the panel:** q262 (no pattern), q264 (incomplete days), q265 (a trader's spread), q269 (told in Part M), q271 (too few years held), q272 (told widely), q274 (a mixed per-person figure), q278 (told in Part K), and q275 (drawn in P2); q273 refused.

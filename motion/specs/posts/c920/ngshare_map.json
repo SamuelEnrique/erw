@@ -1,0 +1,501 @@
+{
+ "id": "ngshare_map",
+ "kind": "tiles",
+ "title": "How much of each state's electricity was made from natural gas, 2025: Rhode Island 88%, Texas 48%",
+ "titleLines": 3,
+ "source": "Source: EIA, net generation by state and source (Form EIA-923), 2025, via ERW (eia_state_generation_monthly). Gas's share of the electricity made in each state, utility-scale plants; a state can also buy power from its neighbours.",
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of the electricity made in the\nstate came from natural gas"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 100.0,
+ "tiles": [
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "col": 9,
+   "row": 2,
+   "value": 88.26,
+   "display": "88%"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "col": 9,
+   "row": 4,
+   "value": 86.05,
+   "display": "86%"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "col": 10,
+   "row": 2,
+   "value": 78.8,
+   "display": "79%"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": 73.57,
+   "display": "74%"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": 72.95,
+   "display": "73%"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": 72.22,
+   "display": "72%"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": 58.25,
+   "display": "58%"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": 57.9,
+   "display": "58%"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "col": 9,
+   "row": 3,
+   "value": 56.46,
+   "display": "56%"
+  },
+  {
+   "code": "DC",
+   "name": "Washington DC",
+   "col": 8,
+   "row": 5,
+   "value": 56.45,
+   "display": "56%"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "col": 6,
+   "row": 3,
+   "value": 54.21,
+   "display": "54%"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": 50.62,
+   "display": "51%"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "col": 0,
+   "row": 0,
+   "value": 50.01,
+   "display": "50%"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "col": 8,
+   "row": 3,
+   "value": 49.32,
+   "display": "49%"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 48.3,
+   "display": "48%"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "col": 8,
+   "row": 2,
+   "value": 48.2,
+   "display": "48%"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "col": 6,
+   "row": 6,
+   "value": 45.87,
+   "display": "46%"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": 45.22,
+   "display": "45%"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 44.19,
+   "display": "44%"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "col": 8,
+   "row": 4,
+   "value": 42.57,
+   "display": "43%"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": 42.24,
+   "display": "42%"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "col": 6,
+   "row": 5,
+   "value": 40.63,
+   "display": "41%"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "col": 10,
+   "row": 0,
+   "value": 39.11,
+   "display": "39%"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "col": 7,
+   "row": 6,
+   "value": 38.62,
+   "display": "39%"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "col": 0,
+   "row": 4,
+   "value": 36.22,
+   "display": "36%"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "col": 6,
+   "row": 2,
+   "value": 35.7,
+   "display": "36%"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "col": 0,
+   "row": 3,
+   "value": 35.63,
+   "display": "36%"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "col": 5,
+   "row": 3,
+   "value": 35.45,
+   "display": "35%"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 33.86,
+   "display": "34%"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": 32.02,
+   "display": "32%"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": 31.38,
+   "display": "31%"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": 30.2,
+   "display": "30%"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "col": 10,
+   "row": 1,
+   "value": 27.83,
+   "display": "28%"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 26.64,
+   "display": "27%"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": 25.68,
+   "display": "26%"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": 23.73,
+   "display": "24%"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "col": 7,
+   "row": 5,
+   "value": 21.8,
+   "display": "22%"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "col": 4,
+   "row": 2,
+   "value": 19.29,
+   "display": "19%"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": 16.02,
+   "display": "16%"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "col": 0,
+   "row": 2,
+   "value": 15.72,
+   "display": "16%"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 12.35,
+   "display": "12%"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "col": 4,
+   "row": 3,
+   "value": 12.25,
+   "display": "12%"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 11.16,
+   "display": "11%"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": 10.23,
+   "display": "10%"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": 6.48,
+   "display": "6%"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "col": 6,
+   "row": 4,
+   "value": 6.2,
+   "display": "6%"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 5.74,
+   "display": "6%"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": 4.92,
+   "display": "5%"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": 3.89,
+   "display": "4%"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "col": 9,
+   "row": 1,
+   "value": 0.05,
+   "display": "0%"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "col": 0,
+   "row": 7,
+   "value": 0.0,
+   "display": "0%"
+  }
+ ],
+ "missing": [],
+ "summary": {
+  "display": "41%",
+  "name": "United States"
+ },
+ "legend": {
+  "fall": "",
+  "rise": "lightest 0%, darkest 100%"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q276",
+  "share_pct": {
+   "RI": 88.259,
+   "DE": 86.052,
+   "MA": 78.804,
+   "MS": 73.568,
+   "FL": 72.953,
+   "LA": 72.22,
+   "PA": 58.247,
+   "VA": 57.898,
+   "CT": 56.455,
+   "DC": 56.454,
+   "OH": 54.211,
+   "NV": 50.619,
+   "AK": 50.01,
+   "NJ": 49.316,
+   "TX": 48.295,
+   "NY": 48.202,
+   "AL": 45.872,
+   "AZ": 45.222,
+   "OK": 44.191,
+   "MD": 42.57,
+   "MI": 42.236,
+   "NC": 40.63,
+   "ME": 39.107,
+   "GA": 38.619,
+   "CA": 36.219,
+   "WI": 35.701,
+   "OR": 35.63,
+   "IN": 35.451,
+   "AR": 33.856,
+   "CO": 32.02,
+   "ID": 31.376,
+   "UT": 30.198,
+   "NH": 27.831,
+   "NM": 26.637,
+   "KY": 25.683,
+   "TN": 23.73,
+   "SC": 21.799,
+   "MN": 19.293,
+   "IL": 16.023,
+   "WA": 15.716,
+   "MO": 12.353,
+   "IA": 12.246,
+   "SD": 11.162,
+   "WY": 10.232,
+   "ND": 6.478,
+   "WV": 6.2,
+   "KS": 5.744,
+   "MT": 4.924,
+   "NE": 3.885,
+   "VT": 0.054,
+   "HI": 0.0
+  }
+ },
+ "frames": 300
+}
