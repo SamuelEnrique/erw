@@ -1,5 +1,5 @@
 # Chain 920, q466: What does California pay to keep power in reserve now, against three years ago?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:08:27Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:12:50Z
 # Careful: CAISO's day-ahead ancillary service prices (USD for a MW held for an hour), the expanded system region AS_CAISO_EXP (the internal region AS_CAISO's prices are nearly all zero), the mean of the hours of 15 July to 14 December (UTC days) of 2023 (the table begins on 14 July 2023), 2024, 2025 and 2026: regulation up (ru) and down (rd), spinning (sr) and non-spinning (nr) reserve. Prices, not what CAISO paid in all (the quantities are not read).
 # caiso_as_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # caiso_as_prices: Retrieved: 20261214T160834Z (UTC) by warehouse/connectors/caiso_as_prices.py

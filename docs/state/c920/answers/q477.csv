@@ -1,5 +1,5 @@
 # Chain 920, q477: Which part of the country's grid gives off the most CO2 for each kilowatt-hour, and which the least?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:08:28Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:12:50Z
 # Careful: EPA's eGRID2023 (the newest held), its 27 subregions: the CO2 output emission rate (kg a MWh of net generation, the plants of the subregion), the most and the least; and all subregions' CO2 over their generation. A rate of the plants in a subregion, not of the power used there (trade between subregions is not counted).
 # egrid_subregions_annual: Retrieved: 20261023T162042Z (UTC) by warehouse/connectors/egrid_subregions.py; the workbook retrieved 2026-10-21T16:59:48Z, last modified 2025-06-16T15:33:55Z
 # egrid_subregions_annual: Source: epa:egrid_subregions U.S. Environmental Protection Agency, Emissions & Generation Resource Integrated Database (eGRID2023), subregion sheet SRL23, https://www.epa.gov/egrid/download-data

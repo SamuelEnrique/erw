@@ -1,5 +1,5 @@
 # Chain 920, q479: Do new wind farms run harder than old ones?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:08:28Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:12:50Z
 # Careful: Berkeley Lab's Land-Based Wind data update, 2026 edition: each plant's capacity factor in calendar year 2025 (its output over what it would make at full power all year), by commercial operation year; the 123 repowered plants are left out. The median of the plants built 2020 to 2024, 2010 to 2014, and 1998 to 2005. Where a plant stands and how much it is curtailed differ too: the age alone is not the cause.
 # lbnl_wind_capacity_factors: Retrieved: 20261023T112431Z (UTC) by warehouse/connectors/lbnl_wind_capacity_factors.py; the data file retrieved 2026-10-23T08:30:19Z
 # lbnl_wind_capacity_factors: Source: lbnl:wind_capacity_factors Lawrence Berkeley National Laboratory, Land-Based Wind Energy Technology Data Update, 2026 Edition (August 2026), sheet 'Capacity Factor in 2025 by COD', https://eta-publications.lbl.gov/publications/land-based-wind-energy-technology-0

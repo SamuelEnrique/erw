@@ -138,6 +138,8 @@ def main():
                 ks.append("switch_air")
             if r.x_storage_limits == "Y":
                 ks.append("switch_storage")
+            if r.x_air_permit_limits != "Y" and r.x_storage_limits != "Y":
+                ks.append("switch_neither")
             if r.x_time_to_switch_from_gas_to_oil == "1H":
                 ks.append("switch_1h")
         if r.x_state in NE:
@@ -145,7 +147,7 @@ def main():
         for k in ks:
             rows.append(row(T3, r.entity_id, "capacity_mw", "", cap, k, f"{r.name}, {r.x_state}"))
     spec = []
-    for k in ("gas", "switch", "switch_1h", "gas_ne", "switch_ne", "switch_1h_ne", "switch_air", "switch_storage"):
+    for k in ("gas", "switch", "switch_1h", "gas_ne", "switch_ne", "switch_1h_ne", "switch_air", "switch_storage", "switch_neither"):
         spec += [["count", f"n_{k}", k], ["sum", f"mw_{k}", k]]
     spec += [["share", "switch_share", "mw_switch", "mw_gas"], ["share", "switch_1h_share", "mw_switch_1h", "mw_gas"]]
     f = answer("q463", "How many of the country's gas power plants can switch to oil when gas runs short?", "", spec, rows, [T3],
@@ -348,6 +350,19 @@ def main():
                "summed: areas peak at different hours, so the sum is not the country's peak.")
     assert f["growth_2026"] > 3 * f["growth_2021"]
     g = A["q471"]["figures"]; g.update(g71)
+    # added after round Y24: the areas that forecast both years in both filings; and those without ERCOT, PJM and MISO
+    BO = None
+    W = {}
+    for v, a, b in (("2026", "2026", "2030"), ("2021", "2021", "2025")):
+        x = fp[fp.vintage.str[:4] == v]
+        W[v] = x[x.ts_utc.str[:4].isin([a, b])].assign(yr=x.ts_utc.str[:4]).pivot_table(index="entity", columns="yr", values="value", aggfunc="first")[[a, b]].dropna()
+        BO = set(W[v].index) if BO is None else BO & set(W[v].index)
+    g["areas_both"] = len(BO)
+    for v, a, b in (("2026", "2026", "2030"), ("2021", "2021", "2025")):
+        w = W[v].loc[sorted(BO)]
+        g[f"both_growth_{v}"] = float(w[b].sum() / w[a].sum() * 100 - 100)
+        w3 = w.drop([e for e in ("ferc714:58", "ferc714:119", "ferc714:203") if e in w.index])
+        g[f"both_ex3_growth_{v}"] = float(w3[b].sum() / w3[a].sum() * 100 - 100)
     g["big3_share_2026"] = g["big3_rise_2026"] / (f["fifth_2026"] - f["first_2026"]) * 100
     A["q471"]["sentence"] = (f"Much more than five years ago: in their 2025 filings, {f['areas_2026']:.0f} planning areas forecast their summer peaks to grow {f['growth_2026']:.0f}% from 2026 to 2030 "
                              f"(summed, {f['first_2026'] / 1e3:,.0f} GW to {f['fifth_2026'] / 1e3:,.0f} GW); in their 2020 filings, {f['areas_2021']:.0f} areas forecast {f['growth_2021']:.1f}% from 2021 to 2025. "

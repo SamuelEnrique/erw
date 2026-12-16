@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T06:08:28Z",
+ "built": "2026-12-16T06:12:50Z",
  "tables": {
   "eia930_demand_weather": [
    "# Retrieved: 20261215T055950Z (UTC) by warehouse/derived/demand_weather.py",
@@ -1017,6 +1017,8 @@
     "mw_switch_air": 99831.1,
     "n_switch_storage": 742,
     "mw_switch_storage": 69100.8,
+    "n_switch_neither": 406,
+    "mw_switch_neither": 32986.6,
     "switch_share": 90.74688814599078,
     "switch_1h_share": 56.54181824687428
    },
@@ -1100,6 +1102,16 @@
      "sum",
      "mw_switch_storage",
      "switch_storage"
+    ],
+    [
+     "count",
+     "n_switch_neither",
+     "switch_neither"
+    ],
+    [
+     "sum",
+     "mw_switch_neither",
+     "switch_neither"
     ],
     [
      "share",
@@ -2223,6 +2235,11 @@
     "median_area_growth_2021": 2.305719947613561,
     "big3_rise_2021": 9385.0,
     "big3_n_2021": 3,
+    "areas_both": 82,
+    "both_growth_2026": 17.825509517812165,
+    "both_ex3_growth_2026": 13.07523272718285,
+    "both_growth_2021": 3.000182174249659,
+    "both_ex3_growth_2021": 3.2892773689453776,
     "big3_share_2026": 58.97439744780457
    },
    "spec": [
