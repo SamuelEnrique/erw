@@ -78,6 +78,9 @@ def permits():
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "permits approved,\nfiscal year"},
          "endWords": ["Permits +73% in a year,", "the most since 2008;", "wells started -1%"],
          "endAt": {"px": 0.97, "py": 0.02},   # mended after the first stills: off the x ticks, into the free top right
+         # mended after check_post_film (Reels 27% empty above the lines): notes carry values the series already hold
+         "notes": [{"i": k, "text": [f"{ys[k]}: {AP[ys[k]]:,.0f}" + (" permits" if k == 15 else "")], "dx": dx, "dy": dy, "anchor": an, "tone": "ink", "series": 0}
+                   for k, dx, dy, an in ((6, 0, -50, "center"), (15, 0, 70, "center"), (20, 0, -80, "center"))],
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1)},
          "facts": {"question": "q520", "permits": {str(y): AP[y] for y in ys}, "wells_started": {str(y): SP[y] for y in ys}}})

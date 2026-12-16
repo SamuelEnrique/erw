@@ -149,6 +149,41 @@
   "px": 0.97,
   "py": 0.02
  },
+ "notes": [
+  {
+   "i": 6,
+   "text": [
+    "2007: 7,124"
+   ],
+   "dx": 0,
+   "dy": -50,
+   "anchor": "center",
+   "tone": "ink",
+   "series": 0
+  },
+  {
+   "i": 15,
+   "text": [
+    "2016: 2,184 permits"
+   ],
+   "dx": 0,
+   "dy": 70,
+   "anchor": "center",
+   "tone": "ink",
+   "series": 0
+  },
+  {
+   "i": 20,
+   "text": [
+    "2021: 4,914"
+   ],
+   "dx": 0,
+   "dy": -80,
+   "anchor": "center",
+   "tone": "ink",
+   "series": 0
+  }
+ ],
  "frames": 300,
  "shapes": {
   "ig": {

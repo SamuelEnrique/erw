@@ -41,23 +41,19 @@
   }
  ],
  "runYMin": 0,
- "yMax": 60,
+ "yMax": 50,
  "yTicks": [
   {
    "v": 0,
    "label": "0"
   },
   {
-   "v": 20,
-   "label": "20"
+   "v": 25,
+   "label": "25"
   },
   {
-   "v": 40,
-   "label": "40"
-  },
-  {
-   "v": 60,
-   "label": "60%"
+   "v": 50,
+   "label": "50%"
   }
  ],
  "series": [
@@ -101,9 +97,9 @@
    "text": [
     "2016: 22%"
    ],
-   "dx": 0,
+   "dx": -10,
    "dy": -60,
-   "anchor": "center",
+   "anchor": "left",
    "tone": "ink",
    "series": 0
   },
