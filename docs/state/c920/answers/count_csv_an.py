@@ -14,11 +14,12 @@ is read from the report of the grid whose code sorts first, and a grid's own tot
 Refused as asked, by name, where the table does not hold what the question asks:
 - q753: price_years_by_window's windows are spans of years (a year, the last 12 months, all years less an event), not windows of
   the day; no price by time of day is held in it.
+- q760: the sectors' attention index begins in October 2026 (attention:<sector>:all); no December week of a sector is held.
 Answered in part:
 - q742: the interchange tables begin in July 2018, so New Year's Day 2018 is not held; the winters compared are December 2018's
   weekdays against New Year's Day 2019, and December 2023's against New Year's Day 2024.
 - q746: 31 December 2023 was a Sunday, so the evening is set against the other Sundays of December 2023 before Christmas
-  (3, 10 and 17 December), not Thursdays; hours 6 pm to midnight Eastern.
+  (3, 10 and 17 December), not Thursdays; hours 6 pm to midnight Eastern, the last five of them read from the 2024 table.
 - q748: the sub-region table holds the last 90 days only (from 16 September 2026); December's highest hour is set against each
   sub-region's highest from 16 September to 30 November, not last summer.
 - q749: the hours of 25 December to 1 January, each station's own local standard days, weighted as q724.
@@ -163,9 +164,10 @@ def q744():
 
 
 # ---- NB: pieces of the grid ---------------------------------------------------------------------------------------------------
-def subba_days(year, days, since, hours_et=None):
+def subba_days(year, days, since, hours_et=None, more=None):
     keep = set(days); h = collections.defaultdict(float); n = collections.Counter(); name = {}
-    for r in rows(f"eia930_subba_demand_hourly_{year}"):
+    tables = [(f"eia930_subba_demand_hourly_{year}", None)] + ([more] if more else [])
+    for r in (row for t, cut in tables for row in rows(t) if cut is None or row["ts_utc"] < cut):
         if r["ts_utc"] < since:
             continue
         t = utc(r["ts_utc"]).astimezone(ET)
@@ -190,7 +192,8 @@ def q745():
 
 def q746():
     sundays = ["2023-12-03", "2023-12-10", "2023-12-17"]; nye = "2023-12-31"
-    h, n, name = subba_days(2023, sundays + [nye], "2023-12-03", hours_et=set(range(18, 24)))
+    # 7 pm to midnight Eastern on 31 December are 00:00 to 04:00 UTC on 1 January: they are in the 2024 table
+    h, n, name = subba_days(2023, sundays + [nye], "2023-12-03", hours_et=set(range(18, 24)), more=("eia930_subba_demand_hourly_2024", "2024-01-01T06"))
     whole = [e for e in name if all(n[(e, d)] == 6 for d in sundays + [nye])]
     put("q746", "subbas", len(whole)); put("q746", "subbas_left_out", len(name) - len(whole))
     ch = {e: 100 * (h[(e, nye)] / (sum(h[(e, d)] for d in sundays) / 3) - 1) for e in whole if sum(h[(e, d)] for d in sundays) > 0}
@@ -276,7 +279,7 @@ def q750():
     fc = {}
     for r in rows("weather_forecast_issued_hourly"):
         if r["variable"] == "temperature_f_lead1d":
-            fc[(r["entity"][5:][1:], r["ts_utc"])] = float(r["value"])   # nws:KDFW -> DFW
+            fc[(r["entity"].split(":")[1][1:], r["ts_utc"])] = float(r["value"])   # nws:KDFW -> DFW
     ob = {}
     for r in rows("noaa_station_weather_hourly"):
         if r["variable"] == "temperature_f" and r["ts_utc"] >= "2026-11-27":
@@ -422,21 +425,14 @@ def q759():
 
 
 def q760():
-    wk = ["2025-12-01", "2025-12-08", "2025-12-15", "2025-12-22", "2025-12-29"]
-    a = collections.defaultdict(list); st = collections.Counter(); geos = collections.Counter()
+    # Refused as asked: the sectors' weekly index (attention:<sector>:all) is held from October 2026 only, so no December week of
+    # any sector is held; the figures are the first and last week held for a sector and the count of weeks.
+    wk = set()
     for r in rows("attention_index_weekly"):
         p = r["entity"].split(":")
-        if len(p) == 3:
-            geos[p[2]] += 1
-        if len(p) == 3 and p[2] == "all" and p[1] not in ("energy", "corpus") and r["ts_utc"][:10] in wk:
-            if r["variable"] == "attention_index":
-                a[p[1]].append(float(r["value"]))
-            elif r["variable"] == "stories":
-                st[p[1]] += float(r["value"])
-    full = {s: statistics.mean(v) for s, v in a.items() if len(v) == len(wk)}
-    put("q760", "sectors", len(full))
-    t = max(full, key=full.get); put("q760", "top", t); put("q760", "top_index_pct", full[t]); put("q760", "top_stories", st[t])
-    o = sorted(full, key=full.get, reverse=True); put("q760", "second", o[1]); put("q760", "second_index_pct", full[o[1]])
+        if len(p) == 3 and p[2] == "all" and p[1] not in ("energy", "corpus") and r["variable"] == "attention_index":
+            wk.add(r["ts_utc"][:10])
+    put("q760", "sector_weeks", len(wk)); put("q760", "first_sector_week", min(wk)); put("q760", "last_sector_week", max(wk))
 
 
 ALL = {f"q{k}": globals()[f"q{k}"] for k in range(741, 761)}
@@ -446,11 +442,11 @@ def main():
     only = sys.argv[sys.argv.index("--only") + 1].split(",") if "--only" in sys.argv else list(ALL)
     if only != list(ALL) and os.path.exists(CACHE):
         R2.update(json.load(open(CACHE, encoding="utf-8")))
+    os.makedirs(os.path.dirname(CACHE), exist_ok=True)
     for q in only:
         R2.pop(q, None)
         ALL[q]()
-    os.makedirs(os.path.dirname(CACHE), exist_ok=True)
-    json.dump(R2, open(CACHE, "w", encoding="utf-8"))
+        json.dump(R2, open(CACHE, "w", encoding="utf-8"))   # after each question, so a failure keeps the ones before it
 
     p = os.path.join(HERE, "answersAN.json")
     r1 = {a_["id"]: a_ for a_ in json.load(open(p, encoding="utf-8"))["answers"]} if os.path.exists(p) else {}
