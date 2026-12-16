@@ -71,10 +71,11 @@
  "notes": [
   {
    "i": 0,
-   "dx": 60,
-   "dy": -40,
+   "dx": 80,
+   "dy": 170,
    "tone": "ink",
    "series": 0,
+   "anchor": "left",
    "text": [
     "Peak: 51,104 MW,",
     "6 September 2022"

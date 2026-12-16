@@ -53,6 +53,8 @@ def batteries():
     NAME = {"ERCOT": "Texas (ERCOT)", "CAISO": "California (CAISO)", "MISO": "Midwest (MISO)", "PJM": "Mid-Atlantic (PJM)",
             "SPP": "Central (SPP)", "NYISO": "New York", "ISO-NE": "New England", "none": "Rest of the US"}
     same("batdur: the grids held", sorted(MW), sorted(NAME))
+    # the axis words: eight bars leave room for about eight letters each (12:24 stills: the full names ran into each other)
+    SHORT = {"ERCOT": "Texas", "CAISO": "California", "MISO": "Midwest", "PJM": "Mid-Atl.", "SPP": "Plains", "NYISO": "New York", "ISO-NE": "New Eng.", "none": "Others"}
     H = {k: MWH[k] / MW[k] for k in MW}
     for k in H:
         check(f"batdur: {k} MW as route 1", MW[k], f[f"mw_{k}"], tol=1e-6)
@@ -75,8 +77,8 @@ def batteries():
            "one California unit of 17.5 MW gives no energy and counts as none.")
     put({"id": "batdur_bars", "kind": "bars",
          "title": "How many hours America's batteries can run at full power, by grid, October 2026",
-         "titleLines": 3, "source": src,
-         "rows": [{"label": NAME[k], "value": round(H[k], 4), "display": f"{H[k]:.1f}",
+         "titleLines": 3, "source": src + " Mid-Atl.: PJM; Plains: SPP; Others: outside the seven grids.",
+         "rows": [{"label": SHORT[k], "value": round(H[k], 4), "display": f"{H[k]:.1f}",
                    "tone": "cardinal" if k in ("ERCOT", "CAISO") else "ink", "tick": True, "name": NAME[k]} for k in order],
          "yMax": 4.0, "yTicks": [{"v": 0, "label": "0"}, {"v": 1, "label": "1"}, {"v": 2, "label": "2"}, {"v": 3, "label": "3"}, {"v": 4, "label": "4 hours"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": " hours", "series": 0, "words": "at full power, then empty:"},
@@ -89,11 +91,11 @@ def batteries():
          "source": src[:src.index(" Each grid's")] + " Batteries still in service in October 2026, by the year each started; any since retired are not counted.",
          "x": [str(y) for y in ys], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(ys) if y in (2019, 2021, 2023, 2026)],
          "runYMin": 0, "yMax": 22, "yTicks": [{"v": 0, "label": "0"}, {"v": 5, "label": "5"}, {"v": 10, "label": "10"}, {"v": 15, "label": "15"}, {"v": 20, "label": "20 GW"}],
-         "series": [{"name": "Texas (ERCOT)", "tone": "cardinal", "values": [round(v / 1e3, 4) for v in CUM["ERCOT"]], "nameV": 21},
+         "series": [{"name": "Texas (ERCOT)", "tone": "cardinal", "values": [round(v / 1e3, 4) for v in CUM["ERCOT"]], "nameV": 3},
                     {"name": "California (CAISO)", "tone": "mark", "values": [round(v / 1e3, 4) for v in CUM["CAISO"]], "nameV": 13}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "of batteries in Texas's grid by"},
          "endWords": ["2026: Texas passes", "California"],
-         "endAt": {"px": 0.97, "py": 0.12},
+         "endAt": {"px": 0.6, "py": 0.04},
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
          "facts": {"question": "q665", "cum_mw": {k: dict(zip(map(str, ys), v)) for k, v in CUM.items()}}})
@@ -130,7 +132,7 @@ def february():
                    "tone": "cardinal" if y == 2026 else "ink", "tick": y in (2015, 2018, 2021, 2024, 2026), "name": str(y)} for y in ys],
          "yMax": 26, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "$20 a MWh"}],
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "a MWh at midday\nin February"},
-         "notes": [{"i": 11, "dx": -20, "dy": -120, "tone": "cardinal", "series": 0, "anchor": "right",
+         "notes": [{"i": 10, "dx": 104, "dy": -14, "tone": "cardinal", "series": 0, "anchor": "right",
                     "text": ["The lowest of any", "month since 2015"]}],
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
@@ -145,7 +147,7 @@ def february():
                     {"name": "Noon to 4 pm", "tone": "cardinal", "values": [round(MD[y], 4) for y in ys], "nameV": round(MD[2015] - 6, 1)}],
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 1, "words": "a MWh at midday in February"},
          "endWords": ["2026: $2.99", "at midday"],
-         "endAt": {"px": 0.97, "py": 0.82},
+         "endAt": {"px": 0.62, "py": 0.6},
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
          "facts": {"question": "q668", "february_midday_median": MD, "february_evening_median": PM}})
@@ -182,7 +184,7 @@ def west():
          "rows": [{"label": str(y), "value": round(R[y], 4), "display": f"${R[y]:.2f}" if y in (2016, 2020, 2025, 2026) else "",
                    "tone": "cardinal" if y == 2026 else "ink", "tick": y in (2015, 2018, 2021, 2024, 2026), "name": str(y)} for y in ys],
          "yMax": 1.5, "yTicks": [{"v": 0, "label": "0"}, {"v": 0.5, "label": "0.50"}, {"v": 1, "label": "$1.00"}],
-         "ref": {"v": 1.0, "label": "The same as Houston"},
+         "ref": {"v": 1.0, "label": "Same as Houston"},
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "in West Texas for each $1\nin Houston, in"},
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
@@ -193,7 +195,7 @@ def west():
          "titleLines": 3, "source": src,
          "x": [str(y) for y in y5], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(y5)],
          "runYMin": 0, "yMax": 75, "yTicks": [{"v": 0, "label": "0"}, {"v": 25, "label": "25"}, {"v": 50, "label": "50"}, {"v": 75, "label": "$75 a MWh"}],
-         "series": [{"name": "West Texas", "tone": "cardinal", "values": [round(W[y], 4) for y in y5], "nameV": 52},
+         "series": [{"name": "West Texas", "tone": "cardinal", "values": [round(W[y], 4) for y in y5], "nameI": 3, "nameV": 52},
                     {"name": "Houston", "tone": "mark", "values": [round(H[y], 4) for y in y5], "nameV": 22}],
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "a MWh in West Texas in"},
          "endWords": ["2026: the same", "as Houston"],
@@ -235,7 +237,7 @@ def california():
          "rows": [{"label": str(y), "value": EA[y], "display": f"{EA[y]:.0f}", "tone": "cardinal" if y == 2026 else "ink", "tick": True, "name": str(y)} for y in ys],
          "yMax": 12, "yTicks": [{"v": 0, "label": "0"}, {"v": 5, "label": "5"}, {"v": 10, "label": "10 alerts"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": " alerts", "series": 0, "words": "in"},
-         "notes": [{"i": 0, "dx": 60, "dy": -40, "tone": "ink", "series": 0, "text": ["Peak: 51,104 MW,", "6 September 2022"]},
+         "notes": [{"i": 0, "dx": 80, "dy": 170, "tone": "ink", "series": 0, "anchor": "left", "text": ["Peak: 51,104 MW,", "6 September 2022"]},
                    {"i": 4, "dx": -20, "dy": -150, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["Peak: 49,959 MW,", "9 September 2026,", "1,145 MW short"]}],
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
@@ -249,8 +251,8 @@ def california():
          "series": [{"name": "2022: 11 alerts", "tone": "mark", "values": [round(v / 1e3, 4) for v in v22], "nameV": 24},
                     {"name": "2026: none", "tone": "cardinal", "values": [round(v / 1e3, 4) for v in v26], "nameV": 53}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 1, "words": "at the day's peak in 2026,"},
-         "endWords": ["2026: 49,959 MW,", "no alert"],
-         "endAt": {"px": 0.97, "py": 0.1},
+         "endWords": ["2026's peak: 49,959 MW, no alert"],
+         "endAt": {"px": 0.98, "py": 0.86},
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": SQ},
          "facts": {"question": "q663", "days": md, "peak_2022": dict(zip(md, v22)), "peak_2026": dict(zip(md, v26))}})

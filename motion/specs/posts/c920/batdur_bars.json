@@ -3,10 +3,10 @@
  "kind": "bars",
  "title": "How many hours America's batteries can run at full power, by grid, October 2026",
  "titleLines": 3,
- "source": "Source: EIA-860M, October 2026, batteries in service, via ERW (storage_capacity). Each grid's stored energy (MWh) over its power (MW); one California unit of 17.5 MW gives no energy and counts as none.",
+ "source": "Source: EIA-860M, October 2026, batteries in service, via ERW (storage_capacity). Each grid's stored energy (MWh) over its power (MW); one California unit of 17.5 MW gives no energy and counts as none. Mid-Atl.: PJM; Plains: SPP; Others: outside the seven grids.",
  "rows": [
   {
-   "label": "Texas (ERCOT)",
+   "label": "Texas",
    "value": 1.6843,
    "display": "1.7",
    "tone": "cardinal",
@@ -14,7 +14,7 @@
    "name": "Texas (ERCOT)"
   },
   {
-   "label": "New England",
+   "label": "New Eng.",
    "value": 2.0756,
    "display": "2.1",
    "tone": "ink",
@@ -22,7 +22,7 @@
    "name": "New England"
   },
   {
-   "label": "Mid-Atlantic (PJM)",
+   "label": "Mid-Atl.",
    "value": 2.2526,
    "display": "2.3",
    "tone": "ink",
@@ -38,7 +38,7 @@
    "name": "New York"
   },
   {
-   "label": "Midwest (MISO)",
+   "label": "Midwest",
    "value": 2.9338,
    "display": "2.9",
    "tone": "ink",
@@ -46,7 +46,7 @@
    "name": "Midwest (MISO)"
   },
   {
-   "label": "Central (SPP)",
+   "label": "Plains",
    "value": 3.2813,
    "display": "3.3",
    "tone": "ink",
@@ -54,7 +54,7 @@
    "name": "Central (SPP)"
   },
   {
-   "label": "Rest of the US",
+   "label": "Others",
    "value": 3.3383,
    "display": "3.3",
    "tone": "ink",
@@ -62,7 +62,7 @@
    "name": "Rest of the US"
   },
   {
-   "label": "California (CAISO)",
+   "label": "California",
    "value": 3.4593,
    "display": "3.5",
    "tone": "cardinal",

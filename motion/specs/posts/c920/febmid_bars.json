@@ -126,9 +126,9 @@
  },
  "notes": [
   {
-   "i": 11,
-   "dx": -20,
-   "dy": -120,
+   "i": 10,
+   "dx": 104,
+   "dy": -14,
    "tone": "cardinal",
    "series": 0,
    "anchor": "right",

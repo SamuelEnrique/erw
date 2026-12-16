@@ -344,12 +344,11 @@
   "words": "at the day's peak in 2026,"
  },
  "endWords": [
-  "2026: 49,959 MW,",
-  "no alert"
+  "2026's peak: 49,959 MW, no alert"
  ],
  "endAt": {
-  "px": 0.97,
-  "py": 0.1
+  "px": 0.98,
+  "py": 0.86
  },
  "frames": 300,
  "shapes": {
