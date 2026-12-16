@@ -33,7 +33,9 @@ Answered in part, each by name, where the table does not hold what the question 
   against November 2025, the hours held in both.
 - q874: the attention index begins 5 October 2026: no 2025. The weekly count of stories in the corpus (stories_week) for the six weeks
   before Thanksgiving week, 2026 against 2025, and the energy index's weeks held.
-- q875: EIA's STEO of 10 November 2026: the mean of the monthly Henry Hub price and residential retail electricity price, 2027 against 2026.
+- q875: EIA's STEO of 10 November 2026 (vintage 2026-11-10; the table keeps each release, October's too), monthly rows: the mean of the
+  monthly Henry Hub price and residential retail electricity price, 2027 against 2026. (Mended after route 1: both routes first
+  averaged the October and November releases together; batch44's check found 24 months a year.)
 - q876: EIA-411's projected winter capacity margin of winter 2026/27 (dated October 2026) and summer 2027, each region.
 - q877: new circuit miles of projects not cancelled, by the year of their in-service date (actual if done, else projected).
 - q878: capacity (MMcf/d) of projects whose year in service is 2026 or 2027, not cancelled or denied.
@@ -316,7 +318,8 @@ def q874():
 def q875():
     v = collections.defaultdict(list)
     for r in rows("eia_steo_forecasts"):
-        if r["entity"] in ("eia_steo:NGHHUUS", "eia_steo:ESRCU_US", "eia_steo:NGEPSHR_US", "eia_steo:SOEPSHR_US") and r["value"] != "" and r["ts_utc"][:4] in ("2025", "2026", "2027"):
+        if r["entity"] in ("eia_steo:NGHHUUS", "eia_steo:ESRCU_US", "eia_steo:NGEPSHR_US", "eia_steo:SOEPSHR_US") and r["value"] != "" and r["ts_utc"][:4] in ("2025", "2026", "2027") \
+                and r["vintage"] == "2026-11-10T00:00:00Z" and r["freq"] == "P1M":
             v[(r["entity"].split(":")[1], r["ts_utc"][:4])].append(float(r["value"]))
     for k in ("NGHHUUS", "ESRCU_US", "NGEPSHR_US", "SOEPSHR_US"):
         for y in ("2025", "2026", "2027"):
