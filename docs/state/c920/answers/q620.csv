@@ -1,5 +1,5 @@
 # Chain 920, q620: How much of Fiji's electricity comes from water?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: Refused as asked: the Fiji Bureau of Statistics' tables hold Energy Fiji Limited's units produced and sold, with no split by source, so water's share is not held. Held: the units produced, 2024 against 2011, the first year held.
 # fbos_fiji_electricity_annual: Retrieved: 20261024T162915Z (UTC) by warehouse/connectors/fbos_fiji_electricity.py; the files retrieved 2026-10-24T15:00:20Z and 2026-10-24T15:00:42Z
 # fbos_fiji_electricity_annual: Source: fbos:electricity Fiji Bureau of Statistics, Key Statistics table 3.7[A] and Economic Surveys: Electricity 2024, Appendix III (source: Energy Fiji Ltd)

@@ -1,5 +1,5 @@
 # Chain 920, q612: How much of the electricity Denmark uses does it bring in from abroad?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: Statistics Denmark's energy account (ENE1HT): imports over total supply, which is production plus imports. Exports are not in the table, so what Denmark used is not held: the share is of supply, and much of what comes in may pass on to other countries.
 # dst_dk_electricity_supply_annual: Retrieved: 20261025T221830Z (UTC) by warehouse/connectors/dst_energy_account.py; the extract retrieved 2026-10-25T22:15:24Z
 # dst_dk_electricity_supply_annual: Source: dst:statbank_ene1ht Statistics Denmark, StatBank table ENE1HT, Energy Account in specific units (detailed table), supply

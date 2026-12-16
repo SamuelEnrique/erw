@@ -1,5 +1,5 @@
 # Chain 920, q619: Which of France's island territories leans most on oil for its electricity?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: EDF SEI's net production by source on the French island grids, 2024 (the newest year held): oil is diesel engines plus oil-fired turbines, over each territory's supply total (Corsica's includes its cable links to Sardinia and Italy). Réunion is also given for 2018, the first year held. The territories' own plants outside EDF's count are not in it.
 # edf_sei_islands_electricity_annual: Retrieved: 20261025T092016Z (UTC) by warehouse/connectors/edf_sei_islands_electricity.py; the answer retrieved 2026-10-25T09:17:20Z
 # edf_sei_islands_electricity_annual: Source: edf_sei:production-annuelle-delectricite-par-filiere EDF SA, Production annuelle d'electricite par filiere d'EDF SA en Corse & Outremer

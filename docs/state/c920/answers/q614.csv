@@ -1,5 +1,5 @@
 # Chain 920, q614: How much of the Åland Islands' electricity comes from their own wind?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: ASUB's table MI009: the islands' wind generation over their whole supply (production on the islands plus imports from Sweden and Finland), physical flows as ASUB counts them, not trade.
 # asub_aland_electricity_annual: Retrieved: 20261025T085607Z (UTC) by warehouse/connectors/asub_aland_electricity.py; the answer retrieved 2026-10-25T08:54:42Z
 # asub_aland_electricity_annual: Source: asub_ax:MI009 Statistics and Research Aland (ASUB), Anskaffning och produktion av el

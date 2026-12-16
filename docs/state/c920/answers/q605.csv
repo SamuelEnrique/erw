@@ -1,5 +1,5 @@
 # Chain 920, q605: How much new generating capacity does Texas's grid expect to add by 2030, and of what kind?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: ERCOT's Capacity, Demand and Reserves report of December 2025 (the newest held): the units it lists as planned (every status beginning PLAN; projects that meet ERCOT's planning conditions, not every request in its queue), installed MW, by ERCOT's fuel: solar (SOLAR-O, -W and -FW), storage, wind (WIND-O, -C and -P), gas and diesel. Their in-service dates fall from 2025 to 2029; one storage unit has no date and is counted. A unit's MW is not what it gives at the peak.
 # ercot_cdr_units: Retrieved: 20261023T033049Z (UTC) by warehouse/connectors/ercot_cdr_units.py (the workbook as saved: 2026-10-23T01:40:30Z)
 # ercot_cdr_units: Source: ercot:cdr:unit_details Electric Reliability Council of Texas (ERCOT), Capacity, Demand and Reserves Report, Unit Details, https://www.ercot.com/gridinfo/resource

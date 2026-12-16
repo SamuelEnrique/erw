@@ -1,5 +1,5 @@
 # Chain 920, q617: How fast is Oman's electricity use growing?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: NCSI's Energy Statistics 2026, tables 11 and 12: the electricity distributed (what reached the networks' users) and produced, 2025 against 2023, the first of the three years held; connections beside. Table 12's sources are rounded to 0.1 TWh.
 # ncsi_oman_electricity_annual: Retrieved: 20261024T181930Z (UTC) by warehouse/connectors/ncsi_oman_electricity.py; the bulletin retrieved 2026-10-24T17:36:17Z; last modified 2026-07-08T09:48:59Z
 # ncsi_oman_electricity_annual: Source: ncsi:energy_statistics National Centre for Statistics and Information (NCSI), Sultanate of Oman, Energy Statistics 2026 (Fifth Edition, data 2025), tables 11 and 12 (source: Public Services Regulatory Authority)

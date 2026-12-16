@@ -1,5 +1,5 @@
 # Chain 920, q613: How much of Serbia's electricity comes from coal, against ten years ago?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: SORS's energy balance of 2024, the one year the table holds (ten years ago is not held): gross production of the thermal power plants (Термоелектране) over the total, with and without the combined heat and power plants. The table does not name the plants' fuel, so 'coal' is not in it; the share is of thermal plants.
 # sors_serbia_electricity_annual: Retrieved: 20261024T192418Z (UTC) by warehouse/connectors/sors_serbia_electricity.py; the bulletin retrieved 2026-10-24T19:20:48Z; last modified 2026-02-26T07:42:33Z
 # sors_serbia_electricity_annual: Source: sors:energy_balances_2024 Statistical Office of the Republic of Serbia (SORS), Energy Balances, 2024 (final data), table 1, Balance of Electricity in 2024

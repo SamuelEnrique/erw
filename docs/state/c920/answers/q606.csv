@@ -1,5 +1,5 @@
 # Chain 920, q606: How many of America's uranium mills and processing plants are working?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: EIA's Domestic Uranium Production Report, tables 3 and 4: the 24 conventional mills, heap leach and in-situ recovery (ISR) plants it lists, by EIA's own status for the year 2025 and for the second quarter of 2026 (the newest quarter given; the third and fourth are empty). An ISR plant's capacity is pounds of U3O8 a year as EIA prints it, not its output; a mill's is tons of ore a day.
 # eia_uranium_facilities: Retrieved: 20261023T125503Z (UTC) by warehouse/connectors/eia_uranium_production.py; the workbooks retrieved 2026-10-23T12:52:16Z
 # eia_uranium_facilities: Source: eia:uranium_production_quarterly U.S. Energy Information Administration, Domestic Uranium Production Report (Quarterly), Forms EIA-851Q and EIA-851A, https://www.eia.gov/uranium/production/quarterly/ (Release Date: August 2026)

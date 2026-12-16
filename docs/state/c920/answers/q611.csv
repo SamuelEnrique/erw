@@ -1,5 +1,5 @@
 # Chain 920, q611: How much of Belgium's electricity came from gas in the newest year held, against ten years before?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: Statbel's gross electricity production, natural gas over the total, 2025 (the newest year) against 2018, the first year the table holds: ten years before is not held. Gross production, including what the plants use themselves; blast furnace and other made gases are not counted as natural gas.
 # statbel_be_electricity_production_annual: Retrieved: 20261026T000615Z (UTC) by warehouse/connectors/statbel_electricity_production.py; the export retrieved 2026-10-26T00:03:53Z
 # statbel_be_electricity_production_annual: Source: statbel:bestat_gross_electricity_production Statbel (Directorate-General Statistics, Statistics Belgium), beSTAT, Evolution Gross electricity production 2025

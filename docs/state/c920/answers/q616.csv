@@ -1,5 +1,5 @@
 # Chain 920, q616: How much of the electricity Tajikistan makes does it sell abroad?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: Tajikistan's statistics agency: exports over output, 2025 against 2015; imports beside. Its parts do not always add to its totals from 2015 (the header's note); each figure is a line as published. Exports are a flow abroad, not all of them sales for money.
 # stat_tj_tajikistan_electricity_annual: Retrieved: 20261025T101039Z (UTC) by warehouse/connectors/stat_tj_tajikistan_electricity.py; the workbook retrieved 2026-10-25T10:07:12Z; last modified 2026-09-26T05:32:16Z
 # stat_tj_tajikistan_electricity_annual: Source: stat_tj:analytical_table_11 Agency on Statistics under the President of the Republic of Tajikistan, analytical table: Electricity output, trade and consumption, 1991-2025 (www.stat.tj)

@@ -1,5 +1,5 @@
 # Chain 920, q607: Which state's power plant capacity grew the most since 2015?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: EIA's state electricity profiles, net summer capacity of all producers and all sources (<state>:TOT:ALL), 2015 against 2024 (the newest year held), the 50 states and DC; the US line is used only as the whole. Growth in MW and in percent; DC, not a state and with a base of 21 MW, is set aside for the fastest in percent.
 # eia_state_capacity_annual: Retrieved: 20261021T211401Z (UTC) by warehouse/connectors/eia_state_capacity.py; 0 requests of 20
 # eia_state_capacity_annual: Source: eia:electricity/state-electricity-profiles/capability U.S. Energy Information Administration, State Electricity Profiles, net summer capacity (API v2, route electricity/state-electricity-profiles/capability), https://www.eia.gov/electricity/state/

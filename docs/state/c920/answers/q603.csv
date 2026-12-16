@@ -1,5 +1,5 @@
 # Chain 920, q603: Which American grid came closest to the limit of its capacity at its peak this year?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: 2025, the one year the table holds (2026 is not held): each of seven grid operators' highest hour of demand (EIA-930) over the net summer capacity of the generators in its balancing area (EIA-860M, August 2026 vintage). Solar, wind and storage count at their summer ratings, and imports are not counted, so the ratio is not a planner's reserve margin; a grid near 1 is not short of power by it.
 # grid_peak_vs_capacity: Retrieved: 20261022T094659Z (UTC), computed from the tables held; no request was made.
 # grid_peak_vs_capacity: Source: eia:930 and eia:860m U.S. Energy Information Administration, Form EIA-930 Hourly Electric Grid Monitor and Form EIA-860M Monthly Update to the Annual Electric Generator Report

@@ -1,5 +1,5 @@
 # Chain 920, q615: Which region of Czechia makes the most electricity?
-# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
 # Careful: CZSO's Comparison of Regions 2025, table 14.101: gross electricity production by region, 2024 (the one year held), the 14 regions against Czechia. 'Steam plants' (parní elektrárny) are the table's own class; it does not name their fuel.
 # czso_cz_regional_electricity_annual: Retrieved: 20261026T050613Z (UTC) by warehouse/connectors/czso_regional_electricity.py; the zip retrieved 2026-10-26T05:01:44Z (last modified Thu, 12 Feb 2026 12:46:51 GMT)
 # czso_cz_regional_electricity_annual: Source: czso:comparison_of_regions_14_energy Czech Statistical Office (CZSO), Comparison of Regions in the Czech Republic 2025, 14. Energy (source: Energy Regulatory Office), https://csu.gov.cz/produkty/comparison-of-regions-in-the-czech-republic-2025
