@@ -312,6 +312,16 @@ def main():
         if pd.notna(r.ieee_saidi_without_med):
             rows.append(row(T24, r.entity, "ieee_saidi_without_med", f"{yr_}-01-01T00:00:00Z", r.ieee_saidi_without_med, f"wo_{k}", f"{r.node}; {r.x_state}"))
     spec = [["count", "n_coop", "cust_coop"], ["count", "n_iou", "cust_iou"], ["sum", "cust_coop", "cust_coop"], ["sum", "cust_iou", "cust_iou"]]
+    rla = read(T24, usecols=["entity", "variable", "ts_utc", "value", "node", "x_state", "x_ownership"])
+    rla = rla[rla.variable.isin(["ieee_customers", "ieee_saidi_with_med", "ieee_saidi_without_med"]) & rla.x_ownership.isin(OWN) & rla.x_state.isin(STATES)]
+    pva = rla.assign(y=rla.ts_utc.str[:4]).pivot_table(index=["entity", "node", "x_state", "x_ownership", "y"], columns="variable", values="value", aggfunc="first").reset_index()
+    pva = pva[pva.ieee_customers > 0]
+    YRS28 = sorted(pva.y.unique())
+    for r in pva.itertuples():
+        k = OWN[r.x_ownership]
+        for v in ("ieee_customers", "ieee_saidi_with_med", "ieee_saidi_without_med"):
+            if pd.notna(getattr(r, v)):
+                rows.append(row(T24, r.entity, v, f"{r.y}-01-01T00:00:00Z", getattr(r, v), f"yr_{v[5:]}_{k}_{r.y}", f"{r.node}; {r.x_state}"))
     f = answer("q328", "Do homes of a co-op spend longer without power than homes of investor-owned utilities?", "", spec, rows, [T24],
                f"EIA-861 reliability, {yr_}, the IEEE standard: SAIDI with and without major event days, co-ops against investor-owned utilities, each utility's service in a state weighted "
                "by its customers. All customers, not homes alone; co-ops serve mostly homes and farms. The national figures mix states; the comparison that holds is within each state with both.")
@@ -327,6 +337,16 @@ def main():
             bs[s_] = (wmean(a, "ieee_saidi_with_med")[0] / 60, wmean(b, "ieee_saidi_with_med")[0] / 60)
     g["by_state_coop_iou_h"] = bs; g["n_states_both"] = len(bs); g["n_states_coop_longer"] = sum(1 for s_ in bs if bs[s_][0] > bs[s_][1])
     g["median_state_gap_h"] = median([bs[s_][0] - bs[s_][1] for s_ in bs])
+    by_y = {}
+    for y in YRS28:
+        for o, k in OWN.items():
+            d_ = pva[(pva.y == y) & (pva.x_ownership == o)]
+            w1 = d_[d_.ieee_saidi_with_med.notna()]; w2 = d_[d_.ieee_saidi_without_med.notna()]
+            by_y[f"{k}_{y}"] = ((w1.ieee_saidi_with_med * w1.ieee_customers).sum() / w1.ieee_customers.sum() / 60,
+                                (w2.ieee_saidi_without_med * w2.ieee_customers).sum() / w2.ieee_customers.sum() / 60)
+    g["by_year_with_without_h"] = by_y; g["years"] = ",".join(YRS28)
+    g["n_years_coop_longer_ordinary"] = sum(1 for y in YRS28 if by_y[f"coop_{y}"][1] > by_y[f"iou_{y}"][1])
+    g["n_years_coop_longer_with"] = sum(1 for y in YRS28 if by_y[f"coop_{y}"][0] > by_y[f"iou_{y}"][0])
     A["q328"]["sentence"] = (f"Yes, mostly: in {yr_} a co-op customer was without power {g['saidi_with_h_coop']:.1f} hours on average, an investor-owned utility's {g['saidi_with_h_iou']:.1f} "
                              f"({g['saidi_without_h_coop']:.1f} against {g['saidi_without_h_iou']:.1f} without major event days). Within the {len(bs)} states with both, co-op customers waited longer in "
                              f"{g['n_states_coop_longer']}; the middle state's gap {g['median_state_gap_h']:+.1f} hours.")
@@ -558,6 +578,22 @@ def main():
                 s0 = SAL[("US", "RES", m_)]; e0 = ep.loc[m_]
                 rows.append(row(T1, s0.entity, "retail_sales", s0.ts_utc, s0.value, "s2025ytd", m_))
                 rows.append(row(T8, "eia:retail_price:US:RES", "retail_price", e0.ts_utc, e0.value, "p2025ytd", m_))
+    epa = read(T8, usecols=["entity", "variable", "ts_utc", "value"])
+    epa = epa[epa.entity.str.endswith(":RES")].assign(m=lambda x: x.ts_utc.str[:7]).drop_duplicates(["entity", "m"])
+    EPS = {(r.entity.split(":")[2], r.m): r for r in epa.itertuples()}
+    for y in range(2001, 2027):
+        for m_ in [f"{y}-{mi:02d}" for mi in range(1, kk + 1)]:
+            if ("US", "RES", m_) in SAL and ("US", m_) in EPS:
+                s0 = SAL[("US", "RES", m_)]; e0 = EPS[("US", m_)]
+                rows.append(row(T1, s0.entity, "retail_sales", s0.ts_utc, s0.value, f"s9_{y}", m_))
+                rows.append(row(T8, e0.entity, "retail_price", e0.ts_utc, e0.value, f"p9_{y}", m_))
+    st9 = [s_ for s_ in STATES if all((s_, "RES", f"{y}-{mi:02d}") in SAL and (s_, f"{y}-{mi:02d}") in EPS for y in (2025, 2026) for mi in range(1, kk + 1))]
+    for s_ in st9:
+        for y in (2025, 2026):
+            for mi in range(1, kk + 1):
+                m_ = f"{y}-{mi:02d}"; s0 = SAL[(s_, "RES", m_)]; e0 = EPS[(s_, m_)]
+                rows.append(row(T1, s0.entity, "retail_sales", s0.ts_utc, s0.value, f"st_s_{s_}_{y}", m_))
+                rows.append(row(T8, e0.entity, "retail_price", e0.ts_utc, e0.value, f"st_p_{s_}_{y}", m_))
     spec = [["count", "n_years", "s2001"]]
     f = answer("q337", "Is 2026's rise in what homes pay for a kilowatt-hour the largest of any year held?", "", spec, rows, [T1, T8],
                f"EIA-861M, the US residential price, cents a kWh: each year's months weighted by their sales, {yp[0]} to {yp[-1]}; 2026 is January to {MON[kk - 1]}, set against the same months of 2025. "
@@ -579,6 +615,16 @@ def main():
     g.update({f"cents_{y}": cents[y] for y in cents}); g.update({"cents_2025_same_months": c25y, "rise_2026_pct": r26, "rise_2026_cents": r26c,
               "rise_pct_by_year": rise, "rise_cents_by_year": rise_c, "top_rise_year": rk[0], "top_rise_pct": rise[rk[0]], "rank_2026_pct": 1 + sum(1 for y in rise if rise[y] > r26),
               "rank_2026_cents": 1 + sum(1 for y in rise_c if rise_c[y] > r26c), "months_2026": f"January to {MON[kk - 1]}"})
+    def wc(sr, pr):
+        return sum(by[sr][m_] * by[pr][m_] for m_ in by[sr]) / sum(by[sr].values()) / 10
+    c9 = {y: wc(f"s9_{y}", f"p9_{y}") for y in range(2001, 2027) if f"s9_{y}" in by and len(by[f"s9_{y}"]) == kk}
+    r9 = {y: (c9[y] / c9[y - 1] - 1) * 100 for y in c9 if y - 1 in c9}
+    d9 = {y: c9[y] - c9[y - 1] for y in r9}
+    stc = {s_: (wc(f"st_s_{s_}_2026", f"st_p_{s_}_2026") / wc(f"st_s_{s_}_2025", f"st_p_{s_}_2025") - 1) * 100 for s_ in st9}
+    g.update({"cents_jansep": c9, "rise_jansep_pct": r9, "rise_jansep_cents": d9, "rank_2026_jansep_pct": 1 + sum(1 for y in r9 if r9[y] > r9[2026]),
+              "rank_2026_jansep_cents": 1 + sum(1 for y in d9 if d9[y] > d9[2026]), "top_jansep_years": ",".join(str(y) for y in sorted(r9, key=lambda y: -r9[y])[:5]),
+              "state_change_pct": stc, "n_states_held": len(st9), "states_missing": ",".join(s_ for s_ in STATES if s_ not in st9),
+              "n_states_rose": sum(1 for v in stc.values() if v > 0), "n_states_over_10": sum(1 for v in stc.values() if v > 10), "median_state_pct": median(list(stc.values()))})
     A["q337"]["sentence"] = ((f"No: " if g["rank_2026_pct"] > 1 else "Yes: ") + f"from January to {MON[kk - 1]} 2026 homes paid {cents[2026]:.2f} cents a kWh, {r26:+.1f}% on the same months of 2025; "
                              f"the largest rise of a year held was {rk[0]} ({rise[rk[0]]:+.1f}%), then {rk[1]} ({rise[rk[1]]:+.1f}%). 2026 ranks {g['rank_2026_pct']} of {len(rise) + 1} in percent "
                              f"and {g['rank_2026_cents']} in cents ({r26c:+.2f}).")

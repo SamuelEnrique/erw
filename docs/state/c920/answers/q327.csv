@@ -1,5 +1,5 @@
 # Chain 920, q327: How many times a year does the average customer's power go out, state by state?
-# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:48:36Z
+# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:57:19Z
 # Careful: EIA-861 reliability, 2025, the IEEE standard: SAIFI, the number of sustained outages (more than five minutes) the average customer had in the year, major event days included. Each utility's service in a state is weighted by its customers; utilities that do not report by the IEEE standard are not in it. All customers, not homes alone.
 # eia861_utility_reliability: Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)
 # eia861_utility_reliability: Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
