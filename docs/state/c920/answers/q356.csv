@@ -1,0 +1,77 @@
+# Chain 920, q356: How much of Ireland's electricity do data centres use, against its homes?
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Careful: Eurostat: data centres' electricity consumption (isoc_env_ict_nrg) and the electricity balance (nrg_cb_e), Ireland, 2020 to 2024, MWh. Share of final consumption. Eurostat counts data centres by their industry code; a centre inside another firm may be counted with that firm.
+# eurostat_data_centre_electricity_annual: Retrieved: 20261026T032717Z (UTC) by warehouse/connectors/eurostat_data_centres.py; the file retrieved 2026-10-26T03:25:03Z
+# eurostat_data_centre_electricity_annual: Source: eurostat:isoc_env_ict_nrg Eurostat, Data centres' electricity consumption (isoc_env_ict_nrg), https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table
+# eurostat_data_centre_electricity_annual: File holds 85 rows, 2020-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 85 rows: 85 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+# eurostat_electricity_consumption_annual: Retrieved: 20261025T222857Z (UTC) by warehouse/connectors/eurostat_electricity_consumption.py; the file retrieved 2026-10-25T22:25:36Z
+# eurostat_electricity_consumption_annual: Source: eurostat:nrg_cb_e Eurostat, Supply, transformation and consumption of electricity (nrg_cb_e), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table
+# eurostat_electricity_consumption_annual: File holds 15667 rows, 1990-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 15667 rows: 15667 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_data_centre_electricity_annual,eurostat_data_centres:IE,electricity_consumption,2020-01-01T00:00:00Z,3027000.0,dc2020,2020
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:IE,households,2020-01-01T00:00:00Z,8682858.0,ho2020,2020
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:IE,final_consumption,2020-01-01T00:00:00Z,28759051.0,fi2020,2020
+eurostat_data_centre_electricity_annual,eurostat_data_centres:IE,electricity_consumption,2021-01-01T00:00:00Z,4010000.0,dc2021,2021
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:IE,households,2021-01-01T00:00:00Z,8741723.0,ho2021,2021
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:IE,final_consumption,2021-01-01T00:00:00Z,30025818.0,fi2021,2021
+eurostat_data_centre_electricity_annual,eurostat_data_centres:IE,electricity_consumption,2022-01-01T00:00:00Z,5271000.0,dc2022,2022
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:IE,households,2022-01-01T00:00:00Z,8207373.0,ho2022,2022
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:IE,final_consumption,2022-01-01T00:00:00Z,30405404.0,fi2022,2022
+eurostat_data_centre_electricity_annual,eurostat_data_centres:IE,electricity_consumption,2023-01-01T00:00:00Z,6336000.0,dc2023,2023
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:IE,households,2023-01-01T00:00:00Z,8103767.0,ho2023,2023
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:IE,final_consumption,2023-01-01T00:00:00Z,31642640.0,fi2023,2023
+eurostat_data_centre_electricity_annual,eurostat_data_centres:IE,electricity_consumption,2024-01-01T00:00:00Z,6969000.0,dc2024,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:IE,households,2024-01-01T00:00:00Z,8370999.0,ho2024,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:IE,final_consumption,2024-01-01T00:00:00Z,32917009.0,fi2024,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:AL,electricity_consumption,2024-01-01T00:00:00Z,12044.0,odc_AL,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:AL,final_consumption,2024-01-01T00:00:00Z,6975358.0,ofc_AL,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:AT,electricity_consumption,2024-01-01T00:00:00Z,207018.0,odc_AT,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:AT,final_consumption,2024-01-01T00:00:00Z,65385114.0,ofc_AT,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:BE,electricity_consumption,2024-01-01T00:00:00Z,1561500.0,odc_BE,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:BE,final_consumption,2024-01-01T00:00:00Z,78583800.0,ofc_BE,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:CY,electricity_consumption,2024-01-01T00:00:00Z,3400.0,odc_CY,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:CY,final_consumption,2024-01-01T00:00:00Z,5289145.0,ofc_CY,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:CZ,electricity_consumption,2024-01-01T00:00:00Z,329620.0,odc_CZ,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:CZ,final_consumption,2024-01-01T00:00:00Z,56039245.0,ofc_CZ,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:DE,electricity_consumption,2024-01-01T00:00:00Z,20000000.0,odc_DE,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:DE,final_consumption,2024-01-01T00:00:00Z,475388000.0,ofc_DE,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:EE,electricity_consumption,2024-01-01T00:00:00Z,0.0,odc_EE,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:EE,final_consumption,2024-01-01T00:00:00Z,7030061.0,ofc_EE,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:EL,electricity_consumption,2024-01-01T00:00:00Z,39800.0,odc_EL,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:EL,final_consumption,2024-01-01T00:00:00Z,50994075.0,ofc_EL,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:ES,electricity_consumption,2024-01-01T00:00:00Z,716263.0,odc_ES,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:ES,final_consumption,2024-01-01T00:00:00Z,236573447.0,ofc_ES,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:FI,electricity_consumption,2024-01-01T00:00:00Z,2347000.0,odc_FI,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:FI,final_consumption,2024-01-01T00:00:00Z,76684000.0,ofc_FI,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:FR,electricity_consumption,2024-01-01T00:00:00Z,4348256.0,odc_FR,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:FR,final_consumption,2024-01-01T00:00:00Z,408701048.0,ofc_FR,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:HU,electricity_consumption,2024-01-01T00:00:00Z,93068.0,odc_HU,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:HU,final_consumption,2024-01-01T00:00:00Z,42205000.0,ofc_HU,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:LT,electricity_consumption,2024-01-01T00:00:00Z,17300.0,odc_LT,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:LT,final_consumption,2024-01-01T00:00:00Z,11607600.0,ofc_LT,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:LV,electricity_consumption,2024-01-01T00:00:00Z,7773.0,odc_LV,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:LV,final_consumption,2024-01-01T00:00:00Z,6753587.0,ofc_LV,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:MD,electricity_consumption,2024-01-01T00:00:00Z,6820.0,odc_MD,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:MD,final_consumption,2024-01-01T00:00:00Z,4283500.0,ofc_MD,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:ME,electricity_consumption,2024-01-01T00:00:00Z,1960.0,odc_ME,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:ME,final_consumption,2024-01-01T00:00:00Z,2804900.0,ofc_ME,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:MK,electricity_consumption,2024-01-01T00:00:00Z,0.0,odc_MK,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:MK,final_consumption,2024-01-01T00:00:00Z,5700494.0,ofc_MK,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:NL,electricity_consumption,2024-01-01T00:00:00Z,5092643.0,odc_NL,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:NL,final_consumption,2024-01-01T00:00:00Z,108781571.0,ofc_NL,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:NO,electricity_consumption,2024-01-01T00:00:00Z,2026886.0,odc_NO,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:NO,final_consumption,2024-01-01T00:00:00Z,128970820.0,ofc_NO,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:PL,electricity_consumption,2024-01-01T00:00:00Z,459342.0,odc_PL,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:PL,final_consumption,2024-01-01T00:00:00Z,153840761.0,ofc_PL,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:PT,electricity_consumption,2024-01-01T00:00:00Z,79597.0,odc_PT,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:PT,final_consumption,2024-01-01T00:00:00Z,51324441.0,ofc_PT,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:RO,electricity_consumption,2024-01-01T00:00:00Z,1624.0,odc_RO,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:RO,final_consumption,2024-01-01T00:00:00Z,45805746.0,ofc_RO,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:SE,electricity_consumption,2024-01-01T00:00:00Z,2640097.0,odc_SE,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:SE,final_consumption,2024-01-01T00:00:00Z,124677630.0,ofc_SE,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:SI,electricity_consumption,2024-01-01T00:00:00Z,11703.0,odc_SI,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:SI,final_consumption,2024-01-01T00:00:00Z,12452507.0,ofc_SI,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:SK,electricity_consumption,2024-01-01T00:00:00Z,41620.0,odc_SK,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:SK,final_consumption,2024-01-01T00:00:00Z,22122000.0,ofc_SK,2024
+eurostat_data_centre_electricity_annual,eurostat_data_centres:TR,electricity_consumption,2024-01-01T00:00:00Z,644841.0,odc_TR,2024
+eurostat_electricity_consumption_annual,eurostat_electricity_consumption:TR,final_consumption,2024-01-01T00:00:00Z,308673931.0,ofc_TR,2024

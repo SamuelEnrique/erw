@@ -1,0 +1,70 @@
+# Chain 920, q351: How much of the uranium America's reactors burn comes from American mines?
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Careful: EIA, Uranium Marketing Annual Report: uranium (U3O8 equivalent, pounds) bought by the owners and operators of US reactors, by origin, 2003 to 2025. Bought, not loaded into reactors that year; a year EIA withholds has no row.
+# eia_uranium_marketing_annual: Retrieved: 20261023T070136Z (UTC) by warehouse/connectors/eia_uranium_marketing.py
+# eia_uranium_marketing_annual: Source: eia:uranium_marketing_annual U.S. Energy Information Administration, Uranium Marketing Annual Report (Form EIA-858), tables S1a to S3b, https://www.eia.gov/uranium/marketing/
+# eia_uranium_marketing_annual: File holds 763 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2003-01-01T00:00:00Z,46352000.0,foreign_origin_2003,2003
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2004-01-01T00:00:00Z,51760000.0,foreign_origin_2004,2004
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2005-01-01T00:00:00Z,54742000.0,foreign_origin_2005,2005
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2006-01-01T00:00:00Z,55732000.0,foreign_origin_2006,2006
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2007-01-01T00:00:00Z,47011000.0,foreign_origin_2007,2007
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2008-01-01T00:00:00Z,45633000.0,foreign_origin_2008,2008
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2009-01-01T00:00:00Z,42777000.0,foreign_origin_2009,2009
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2010-01-01T00:00:00Z,42895000.0,foreign_origin_2010,2010
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2011-01-01T00:00:00Z,49626000.0,foreign_origin_2011,2011
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2012-01-01T00:00:00Z,47713000.0,foreign_origin_2012,2012
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2013-01-01T00:00:00Z,47919000.0,foreign_origin_2013,2013
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2014-01-01T00:00:00Z,50033000.0,foreign_origin_2014,2014
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2015-01-01T00:00:00Z,53100000.0,foreign_origin_2015,2015
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2016-01-01T00:00:00Z,45200000.0,foreign_origin_2016,2016
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2017-01-01T00:00:00Z,40100000.0,foreign_origin_2017,2017
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2018-01-01T00:00:00Z,36400000.0,foreign_origin_2018,2018
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2021-01-01T00:00:00Z,44300000.0,foreign_origin_2021,2021
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2023-01-01T00:00:00Z,49200000.0,foreign_origin_2023,2023
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2024-01-01T00:00:00Z,51600000.0,foreign_origin_2024,2024
+eia_uranium_marketing_annual,eia_uranium:us,purchased_foreign_origin,2025-01-01T00:00:00Z,43500000.0,foreign_origin_2025,2025
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2003-01-01T00:00:00Z,56552000.0,total_2003,2003
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2004-01-01T00:00:00Z,64102000.00000001,total_2004,2004
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2005-01-01T00:00:00Z,65748999.99999999,total_2005,2005
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2006-01-01T00:00:00Z,66539000.0,total_2006,2006
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2007-01-01T00:00:00Z,50983000.0,total_2007,2007
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2008-01-01T00:00:00Z,53353000.0,total_2008,2008
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2009-01-01T00:00:00Z,49830000.0,total_2009,2009
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2010-01-01T00:00:00Z,46582000.0,total_2010,2010
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2011-01-01T00:00:00Z,54831000.0,total_2011,2011
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2012-01-01T00:00:00Z,57520000.0,total_2012,2012
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2013-01-01T00:00:00Z,57403000.0,total_2013,2013
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2014-01-01T00:00:00Z,53349000.0,total_2014,2014
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2015-01-01T00:00:00Z,56500000.0,total_2015,2015
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2016-01-01T00:00:00Z,50600000.0,total_2016,2016
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2017-01-01T00:00:00Z,43000000.0,total_2017,2017
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2018-01-01T00:00:00Z,40300000.0,total_2018,2018
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2019-01-01T00:00:00Z,48300000.0,total_2019,2019
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2020-01-01T00:00:00Z,48900000.0,total_2020,2020
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2021-01-01T00:00:00Z,46700000.0,total_2021,2021
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2022-01-01T00:00:00Z,40500000.0,total_2022,2022
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2023-01-01T00:00:00Z,51600000.0,total_2023,2023
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2024-01-01T00:00:00Z,55900000.0,total_2024,2024
+eia_uranium_marketing_annual,eia_uranium:us,purchased_total,2025-01-01T00:00:00Z,46900000.0,total_2025,2025
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2003-01-01T00:00:00Z,10200000.0,us_origin_2003,2003
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2004-01-01T00:00:00Z,12342000.0,us_origin_2004,2004
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2005-01-01T00:00:00Z,11007000.0,us_origin_2005,2005
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2006-01-01T00:00:00Z,10807000.0,us_origin_2006,2006
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2007-01-01T00:00:00Z,3973000.0,us_origin_2007,2007
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2008-01-01T00:00:00Z,7720000.0,us_origin_2008,2008
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2009-01-01T00:00:00Z,7053000.0,us_origin_2009,2009
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2010-01-01T00:00:00Z,3687000.0,us_origin_2010,2010
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2011-01-01T00:00:00Z,5205000.0,us_origin_2011,2011
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2012-01-01T00:00:00Z,9807000.0,us_origin_2012,2012
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2013-01-01T00:00:00Z,9484000.0,us_origin_2013,2013
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2014-01-01T00:00:00Z,3316000.0,us_origin_2014,2014
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2015-01-01T00:00:00Z,3400000.0,us_origin_2015,2015
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2016-01-01T00:00:00Z,5400000.0,us_origin_2016,2016
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2017-01-01T00:00:00Z,2900000.0,us_origin_2017,2017
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2018-01-01T00:00:00Z,3900000.0,us_origin_2018,2018
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2021-01-01T00:00:00Z,2500000.0,us_origin_2021,2021
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2023-01-01T00:00:00Z,2400000.0,us_origin_2023,2023
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2024-01-01T00:00:00Z,4300000.0,us_origin_2024,2024
+eia_uranium_marketing_annual,eia_uranium:us,purchased_us_origin,2025-01-01T00:00:00Z,3400000.0,us_origin_2025,2025

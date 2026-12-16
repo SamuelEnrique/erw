@@ -1,0 +1,1098 @@
+# Chain 920, q355: Which single American power plant put out the most CO2, and how much against a city's cars?
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Careful: EPA Greenhouse Gas Reporting Program, power plants (subpart D), CO2 not from biomass, metric tons, 2023 (the newest year held), as reported by each facility. Refused in part: no table of the warehouse holds a city's cars or their CO2, so that comparison is not made.
+# epa_ghgrp_power_co2: Retrieved: 20261021T183252Z (UTC) by warehouse/connectors/ghgrp_power.py
+# epa_ghgrp_power_co2: Source: epa:ghgrp U.S. Environmental Protection Agency, Greenhouse Gas Reporting Program, data summary spreadsheets (2023), https://www.epa.gov/ghgreporting/data-sets
+# epa_ghgrp_power_co2: File holds 17035 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_ghgrp_power_co2,ghgrp:1000112,co2_non_biogenic,2023-01-01T00:00:00Z,31883.8,p,23rd and 3rd; US-NY
+epa_ghgrp_power_co2,ghgrp:1001106,co2_non_biogenic,2023-01-01T00:00:00Z,39224.1,p,48th Street Peaking Station; US-MI
+epa_ghgrp_power_co2,ghgrp:1001033,co2_non_biogenic,2023-01-01T00:00:00Z,1966474.6,p,A B Brown Generating Station; US-IN
+epa_ghgrp_power_co2,ghgrp:1001444,co2_non_biogenic,2023-01-01T00:00:00Z,1517499.2,p,AES Alamitos; US-CA
+epa_ghgrp_power_co2,ghgrp:1001447,co2_non_biogenic,2023-01-01T00:00:00Z,1274321.3,p,AES Huntington Beach; US-CA
+epa_ghgrp_power_co2,ghgrp:1001450,co2_non_biogenic,2023-01-01T00:00:00Z,268676.8,p,AES Redondo Beach; US-CA
+epa_ghgrp_power_co2,ghgrp:1001223,co2_non_biogenic,2023-01-01T00:00:00Z,775115.5,p,AES Warrior Run; US-MD
+epa_ghgrp_power_co2,ghgrp:1007551,co2_non_biogenic,2023-01-01T00:00:00Z,5746.1,p,AG Energy; US-NY
+epa_ghgrp_power_co2,ghgrp:1000129,co2_non_biogenic,2023-01-01T00:00:00Z,66518.4,p,AL Sandersville; US-GA
+epa_ghgrp_power_co2,ghgrp:1001877,co2_non_biogenic,2023-01-01T00:00:00Z,4784116.4,p,ALCOA INC - WARRICK OPERATIONS; US-IN
+epa_ghgrp_power_co2,ghgrp:1007178,co2_non_biogenic,2023-01-01T00:00:00Z,28374.5,p,AMEA Sylacauga Plant; US-AL
+epa_ghgrp_power_co2,ghgrp:1008730,co2_non_biogenic,2023-01-01T00:00:00Z,1276265.0,p,AMP Fremont Energy Center; US-OH
+epa_ghgrp_power_co2,ghgrp:1001423,co2_non_biogenic,2023-01-01T00:00:00Z,127296.8,p,APS Saguaro Power Plant; US-AZ
+epa_ghgrp_power_co2,ghgrp:1001422,co2_non_biogenic,2023-01-01T00:00:00Z,1412475.2,p,APS West Phoenix Power Plant; US-AZ
+epa_ghgrp_power_co2,ghgrp:1004576,co2_non_biogenic,2023-01-01T00:00:00Z,3132974.2,p,ASTORIA ENERGY LLC & ASTORIA ENERGY II LLC; US-NY
+epa_ghgrp_power_co2,ghgrp:1010630,co2_non_biogenic,2023-01-01T00:00:00Z,22975.4,p,Aberdeen Generating Station; US-SD
+epa_ghgrp_power_co2,ghgrp:1001347,co2_non_biogenic,2023-01-01T00:00:00Z,2327968.8,p,Acadia Power Station; US-LA
+epa_ghgrp_power_co2,ghgrp:1000125,co2_non_biogenic,2023-01-01T00:00:00Z,926517.1,p,Ackerman Combined Cycle; US-MS
+epa_ghgrp_power_co2,ghgrp:1006556,co2_non_biogenic,2023-01-01T00:00:00Z,575052.5,p,Afton Generating Station; US-NM
+epa_ghgrp_power_co2,ghgrp:1007206,co2_non_biogenic,2023-01-01T00:00:00Z,97641.1,p,Agua Fria Generating Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1000423,co2_non_biogenic,2023-01-01T00:00:00Z,6113.9,p,Agua Mansa Power; US-CA
+epa_ghgrp_power_co2,ghgrp:1012844,co2_non_biogenic,2023-01-01T00:00:00Z,2502.4,p,Albany Green Energy; US-GA
+epa_ghgrp_power_co2,ghgrp:1000955,co2_non_biogenic,2023-01-01T00:00:00Z,3520.2,p,Alex Ty Cooke Generating Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1005044,co2_non_biogenic,2023-01-01T00:00:00Z,8228.4,p,"Algonquin Power Sanger, LLC; US-CA"
+epa_ghgrp_power_co2,ghgrp:1006409,co2_non_biogenic,2023-01-01T00:00:00Z,87546.9,p,"Algonquin Power Windsor Locks, LLC; US-CT"
+epa_ghgrp_power_co2,ghgrp:1001217,co2_non_biogenic,2023-01-01T00:00:00Z,5771.6,p,Allegany Generating Station; US-NY
+epa_ghgrp_power_co2,ghgrp:1000916,co2_non_biogenic,2023-01-01T00:00:00Z,1937921.2,p,Allen; US-TN
+epa_ghgrp_power_co2,ghgrp:1000691,co2_non_biogenic,2023-01-01T00:00:00Z,993737.7,p,Allen S King; US-MN
+epa_ghgrp_power_co2,ghgrp:1007315,co2_non_biogenic,2023-01-01T00:00:00Z,105959.1,p,Almond Power Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1012152,co2_non_biogenic,2023-01-01T00:00:00Z,481263.9,p,Alpine Power Plant; US-MI
+epa_ghgrp_power_co2,ghgrp:1000417,co2_non_biogenic,2023-01-01T00:00:00Z,11557.2,p,Alsey Station; US-IL
+epa_ghgrp_power_co2,ghgrp:1005802,co2_non_biogenic,2023-01-01T00:00:00Z,235953.2,p,Ames; US-IA
+epa_ghgrp_power_co2,ghgrp:1000865,co2_non_biogenic,2023-01-01T00:00:00Z,527023.2,p,Anadarko; US-OK
+epa_ghgrp_power_co2,ghgrp:1007246,co2_non_biogenic,2023-01-01T00:00:00Z,1148219.7,p,Anclote Power Plant; US-FL
+epa_ghgrp_power_co2,ghgrp:1001097,co2_non_biogenic,2023-01-01T00:00:00Z,161088.6,p,Angus Anson; US-SD
+epa_ghgrp_power_co2,ghgrp:1001055,co2_non_biogenic,2023-01-01T00:00:00Z,5348554.4,p,Antelope Valley; US-ND
+epa_ghgrp_power_co2,ghgrp:1005949,co2_non_biogenic,2023-01-01T00:00:00Z,1453674.3,p,Apache Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1000068,co2_non_biogenic,2023-01-01T00:00:00Z,864215.1,p,Apex Generating Station; US-NV
+epa_ghgrp_power_co2,ghgrp:1001360,co2_non_biogenic,2023-01-01T00:00:00Z,107446.6,p,Arapahoe Combustion Turbine Facility; US-CO
+epa_ghgrp_power_co2,ghgrp:1001399,co2_non_biogenic,2023-01-01T00:00:00Z,1384832.0,p,Arlington Valley Energy Facility; US-AZ
+epa_ghgrp_power_co2,ghgrp:1005709,co2_non_biogenic,2023-01-01T00:00:00Z,626600.6,p,"Armstrong Power, LLC; US-PA"
+epa_ghgrp_power_co2,ghgrp:1001609,co2_non_biogenic,2023-01-01T00:00:00Z,1437212.1,p,Arsenal Hill Power Plant; US-LA
+epa_ghgrp_power_co2,ghgrp:1000759,co2_non_biogenic,2023-01-01T00:00:00Z,634743.4,p,Arthur Kill; US-NY
+epa_ghgrp_power_co2,ghgrp:1007189,co2_non_biogenic,2023-01-01T00:00:00Z,702973.4,p,Arvah B Hopkins; US-FL
+epa_ghgrp_power_co2,ghgrp:1007180,co2_non_biogenic,2023-01-01T00:00:00Z,1453546.6,p,Asheville Steam Electric Plant; US-NC
+epa_ghgrp_power_co2,ghgrp:1000132,co2_non_biogenic,2023-01-01T00:00:00Z,3834.8,p,Astoria Gas Turbine Power; US-NY
+epa_ghgrp_power_co2,ghgrp:1007053,co2_non_biogenic,2023-01-01T00:00:00Z,488554.7,p,Astoria Generating Station; US-NY
+epa_ghgrp_power_co2,ghgrp:1014070,co2_non_biogenic,2023-01-01T00:00:00Z,227701.8,p,Astoria Station; US-SD
+epa_ghgrp_power_co2,ghgrp:1000101,co2_non_biogenic,2023-01-01T00:00:00Z,705141.4,p,Athens Generating Company; US-NY
+epa_ghgrp_power_co2,ghgrp:1007247,co2_non_biogenic,2023-01-01T00:00:00Z,1116899.3,p,Attala Generating Plant; US-MS
+epa_ghgrp_power_co2,ghgrp:1001379,co2_non_biogenic,2023-01-01T00:00:00Z,127824.4,p,Audrain Power Plant; US-MO
+epa_ghgrp_power_co2,ghgrp:1001397,co2_non_biogenic,2023-01-01T00:00:00Z,218112.0,p,Aurora Generating Station; US-IL
+epa_ghgrp_power_co2,ghgrp:1002728,co2_non_biogenic,2023-01-01T00:00:00Z,12063.9,p,BADGER CREEK LIMITED; US-CA
+epa_ghgrp_power_co2,ghgrp:1006139,co2_non_biogenic,2023-01-01T00:00:00Z,21180.8,p,BEAR MOUNTAIN LIMITED; US-CA
+epa_ghgrp_power_co2,ghgrp:1007339,co2_non_biogenic,2023-01-01T00:00:00Z,5182527.6,p,BP Whiting Business Unit; US-IN
+epa_ghgrp_power_co2,ghgrp:1006174,co2_non_biogenic,2023-01-01T00:00:00Z,9322.7,p,BUCKSPORT GENERATION LLC; US-ME
+epa_ghgrp_power_co2,ghgrp:1012447,co2_non_biogenic,2023-01-01T00:00:00Z,179833.1,p,Bacliff Generating Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1001409,co2_non_biogenic,2023-01-01T00:00:00Z,19911.0,p,Baconton; US-GA
+epa_ghgrp_power_co2,ghgrp:1007302,co2_non_biogenic,2023-01-01T00:00:00Z,6028050.6,p,Baldwin Energy Complex; US-IL
+epa_ghgrp_power_co2,ghgrp:1000997,co2_non_biogenic,2023-01-01T00:00:00Z,716820.6,p,Barney M. Davis; US-TX
+epa_ghgrp_power_co2,ghgrp:1001412,co2_non_biogenic,2023-01-01T00:00:00Z,4989301.6,p,Barry; US-AL
+epa_ghgrp_power_co2,ghgrp:1007300,co2_non_biogenic,2023-01-01T00:00:00Z,1152247.1,p,Bastrop Clean Energy Center; US-TX
+epa_ghgrp_power_co2,ghgrp:1007920,co2_non_biogenic,2023-01-01T00:00:00Z,3133.6,p,Batavia Energy; US-NY
+epa_ghgrp_power_co2,ghgrp:1010637,co2_non_biogenic,2023-01-01T00:00:00Z,1978787.4,p,Batesville Generation Facility; US-MS
+epa_ghgrp_power_co2,ghgrp:1000978,co2_non_biogenic,2023-01-01T00:00:00Z,10640.9,p,Bay Front; US-WI
+epa_ghgrp_power_co2,ghgrp:1007242,co2_non_biogenic,2023-01-01T00:00:00Z,1215905.7,p,Bay Shore; US-OH
+epa_ghgrp_power_co2,ghgrp:1000555,co2_non_biogenic,2023-01-01T00:00:00Z,396056.9,p,Bayonne Energy Center; US-NJ
+epa_ghgrp_power_co2,ghgrp:1007931,co2_non_biogenic,2023-01-01T00:00:00Z,105008.1,p,Bayou Cove Peaking Power Plant; US-LA
+epa_ghgrp_power_co2,ghgrp:1001172,co2_non_biogenic,2023-01-01T00:00:00Z,2362438.4,p,Bayside Power Station; US-FL
+epa_ghgrp_power_co2,ghgrp:1000131,co2_non_biogenic,2023-01-01T00:00:00Z,75440.8,p,Bayswater Peaking Facility; US-NY
+epa_ghgrp_power_co2,ghgrp:1006983,co2_non_biogenic,2023-01-01T00:00:00Z,2102377.3,p,Baytown Energy Center; US-TX
+epa_ghgrp_power_co2,ghgrp:1000550,co2_non_biogenic,2023-01-01T00:00:00Z,1145229.7,p,Bear Garden Generating Station; US-VA
+epa_ghgrp_power_co2,ghgrp:1000284,co2_non_biogenic,2023-01-01T00:00:00Z,278736.6,p,Beatrice; US-NE
+epa_ghgrp_power_co2,ghgrp:1001187,co2_non_biogenic,2023-01-01T00:00:00Z,5557621.0,p,Belews Creek; US-NC
+epa_ghgrp_power_co2,ghgrp:1001011,co2_non_biogenic,2023-01-01T00:00:00Z,5771473.6,p,Belle River; US-MI
+epa_ghgrp_power_co2,ghgrp:1001207,co2_non_biogenic,2023-01-01T00:00:00Z,47660.2,p,Bellingham; US-MA
+epa_ghgrp_power_co2,ghgrp:1006864,co2_non_biogenic,2023-01-01T00:00:00Z,1216301.8,p,Bellingham Power Generation LLC; US-MA
+epa_ghgrp_power_co2,ghgrp:1000244,co2_non_biogenic,2023-01-01T00:00:00Z,407007.6,p,Bennett Mountain Power Project; US-ID
+epa_ghgrp_power_co2,ghgrp:1000742,co2_non_biogenic,2023-01-01T00:00:00Z,1110042.3,p,Bergen; US-NJ
+epa_ghgrp_power_co2,ghgrp:1001298,co2_non_biogenic,2023-01-01T00:00:00Z,27777.7,p,Berkshire Power; US-MA
+epa_ghgrp_power_co2,ghgrp:1000777,co2_non_biogenic,2023-01-01T00:00:00Z,2270804.2,p,Bethlehem Energy Center (Albany); US-NY
+epa_ghgrp_power_co2,ghgrp:1000127,co2_non_biogenic,2023-01-01T00:00:00Z,2635333.7,p,Bethlehem Power Plant; US-PA
+epa_ghgrp_power_co2,ghgrp:1001238,co2_non_biogenic,2023-01-01T00:00:00Z,314906.0,p,Bethpage Energy Center; US-NY
+epa_ghgrp_power_co2,ghgrp:1001492,co2_non_biogenic,2023-01-01T00:00:00Z,2993379.3,p,Big Bend; US-FL
+epa_ghgrp_power_co2,ghgrp:1007930,co2_non_biogenic,2023-01-01T00:00:00Z,188673.5,p,Big Cajun 1; US-LA
+epa_ghgrp_power_co2,ghgrp:1001016,co2_non_biogenic,2023-01-01T00:00:00Z,2093897.4,p,Big Cajun 2; US-LA
+epa_ghgrp_power_co2,ghgrp:1001587,co2_non_biogenic,2023-01-01T00:00:00Z,640166.5,p,Big Sandy; US-KY
+epa_ghgrp_power_co2,ghgrp:1007358,co2_non_biogenic,2023-01-01T00:00:00Z,195399.3,p,Big Sandy Peaker Plant; US-WV
+epa_ghgrp_power_co2,ghgrp:1001027,co2_non_biogenic,2023-01-01T00:00:00Z,1904322.5,p,Big Stone; US-SD
+epa_ghgrp_power_co2,ghgrp:1013620,co2_non_biogenic,2023-01-01T00:00:00Z,1113011.6,p,Birdsboro Power Project; US-PA
+epa_ghgrp_power_co2,ghgrp:1000689,co2_non_biogenic,2023-01-01T00:00:00Z,823913.9,p,Black Dog; US-MN
+epa_ghgrp_power_co2,ghgrp:1000489,co2_non_biogenic,2023-01-01T00:00:00Z,54538.8,p,Black Mountain Generating Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1005822,co2_non_biogenic,2023-01-01T00:00:00Z,947850.7,p,Blackhawk Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1006657,co2_non_biogenic,2023-01-01T00:00:00Z,1079349.7,p,Blackstone Power Generation LLC; US-MA
+epa_ghgrp_power_co2,ghgrp:1000979,co2_non_biogenic,2023-01-01T00:00:00Z,12990.8,p,Blount Street; US-WI
+epa_ghgrp_power_co2,ghgrp:1000424,co2_non_biogenic,2023-01-01T00:00:00Z,48683.5,p,Blue Lake Generating Plant; US-MN
+epa_ghgrp_power_co2,ghgrp:1000141,co2_non_biogenic,2023-01-01T00:00:00Z,269519.9,p,Blue Spruce Energy Center; US-CO
+epa_ghgrp_power_co2,ghgrp:1014676,co2_non_biogenic,2023-01-01T00:00:00Z,2783434.1,p,Blue Water Energy; US-MI
+epa_ghgrp_power_co2,ghgrp:1001341,co2_non_biogenic,2023-01-01T00:00:00Z,23372.9,p,Bluegrass Generating Station; US-KY
+epa_ghgrp_power_co2,ghgrp:1000463,co2_non_biogenic,2023-01-01T00:00:00Z,195025.9,p,Bluffview Power Plant; US-NM
+epa_ghgrp_power_co2,ghgrp:1001405,co2_non_biogenic,2023-01-01T00:00:00Z,674224.7,p,Blythe Energy; US-CA
+epa_ghgrp_power_co2,ghgrp:1000811,co2_non_biogenic,2023-01-01T00:00:00Z,997067.9,p,Bobby C. Smith Jr. Energy Facility; US-GA
+epa_ghgrp_power_co2,ghgrp:1001149,co2_non_biogenic,2023-01-01T00:00:00Z,3507470.6,p,Bonanza; US-UT
+epa_ghgrp_power_co2,ghgrp:1008020,co2_non_biogenic,2023-01-01T00:00:00Z,1833359.6,p,Bosque County Power Plant; US-TX
+epa_ghgrp_power_co2,ghgrp:1000687,co2_non_biogenic,2023-01-01T00:00:00Z,5155302.4,p,Boswell Energy Center; US-MN
+epa_ghgrp_power_co2,ghgrp:1001505,co2_non_biogenic,2023-01-01T00:00:00Z,10141354.4,p,Bowen; US-GA
+epa_ghgrp_power_co2,ghgrp:1000780,co2_non_biogenic,2023-01-01T00:00:00Z,516216.8,p,Bowline Generating Station LLC; US-NY
+epa_ghgrp_power_co2,ghgrp:1014658,co2_non_biogenic,2023-01-01T00:00:00Z,163894.5,p,"Braes Bayou Generating, LLC; US-TX"
+epa_ghgrp_power_co2,ghgrp:1001041,co2_non_biogenic,2023-01-01T00:00:00Z,3973992.2,p,Brame Energy Center; US-LA
+epa_ghgrp_power_co2,ghgrp:1001481,co2_non_biogenic,2023-01-01T00:00:00Z,1226350.0,p,Brandon Shores LLC; US-MD
+epa_ghgrp_power_co2,ghgrp:1001167,co2_non_biogenic,2023-01-01T00:00:00Z,1758636.9,p,Brandy Branch; US-FL
+epa_ghgrp_power_co2,ghgrp:1001288,co2_non_biogenic,2023-01-01T00:00:00Z,298362.8,p,Brandywine Power Facility; US-MD
+epa_ghgrp_power_co2,ghgrp:1000798,co2_non_biogenic,2023-01-01T00:00:00Z,1314399.4,p,"Brazos Valley Energy, LP; US-TX"
+epa_ghgrp_power_co2,ghgrp:1000114,co2_non_biogenic,2023-01-01T00:00:00Z,20821.0,p,Brentwood; US-NY
+epa_ghgrp_power_co2,ghgrp:1001299,co2_non_biogenic,2023-01-01T00:00:00Z,1011847.5,p,Bridgeport Energy; US-CT
+epa_ghgrp_power_co2,ghgrp:1006949,co2_non_biogenic,2023-01-01T00:00:00Z,1066390.6,p,Bridgeport Harbor Station; US-CT
+epa_ghgrp_power_co2,ghgrp:1001343,co2_non_biogenic,2023-01-01T00:00:00Z,161375.1,p,Broad River Energy Center; US-SC
+epa_ghgrp_power_co2,ghgrp:1000870,co2_non_biogenic,2023-01-01T00:00:00Z,954541.9,p,Brooklyn Navy Yard Cogeneration Project; US-NY
+epa_ghgrp_power_co2,ghgrp:1014902,co2_non_biogenic,2023-01-01T00:00:00Z,133476.0,p,Brotman Power Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000739,co2_non_biogenic,2023-01-01T00:00:00Z,105632.2,p,Brownsville CT; US-TN
+epa_ghgrp_power_co2,ghgrp:1000886,co2_non_biogenic,2023-01-01T00:00:00Z,1666153.6,p,"Brunner Island, LLC; US-PA"
+epa_ghgrp_power_co2,ghgrp:1007427,co2_non_biogenic,2023-01-01T00:00:00Z,65408.7,p,Brunot Island Power Station; US-PA
+epa_ghgrp_power_co2,ghgrp:1011850,co2_non_biogenic,2023-01-01T00:00:00Z,2403147.3,p,Brunswick County Power Station; US-VA
+epa_ghgrp_power_co2,ghgrp:1001224,co2_non_biogenic,2023-01-01T00:00:00Z,78141.3,p,Brush Power Projects; US-CO
+epa_ghgrp_power_co2,ghgrp:1000174,co2_non_biogenic,2023-01-01T00:00:00Z,97633.3,p,"Buchanan Units 1, 2; US-VA"
+epa_ghgrp_power_co2,ghgrp:1000831,co2_non_biogenic,2023-01-01T00:00:00Z,1568832.3,p,Buck; US-NC
+epa_ghgrp_power_co2,ghgrp:1000917,co2_non_biogenic,2023-01-01T00:00:00Z,824172.6,p,Bull Run; US-TN
+epa_ghgrp_power_co2,ghgrp:1001553,co2_non_biogenic,2023-01-01T00:00:00Z,18555.4,p,Burlington (IA); US-IA
+epa_ghgrp_power_co2,ghgrp:1000743,co2_non_biogenic,2023-01-01T00:00:00Z,14338.4,p,Burlington Generating Station; US-NJ
+epa_ghgrp_power_co2,ghgrp:1001500,co2_non_biogenic,2023-01-01T00:00:00Z,698411.3,p,C D McIntosh Jr Power Plant; US-FL
+epa_ghgrp_power_co2,ghgrp:1000419,co2_non_biogenic,2023-01-01T00:00:00Z,72216.5,p,C. R. Wing Cogeneration Plant; US-TX
+epa_ghgrp_power_co2,ghgrp:1013577,co2_non_biogenic,2023-01-01T00:00:00Z,2465875.3,p,CPV Fairview LLC; US-PA
+epa_ghgrp_power_co2,ghgrp:1013223,co2_non_biogenic,2023-01-01T00:00:00Z,1936174.2,p,CPV Towantic Energy Center; US-CT
+epa_ghgrp_power_co2,ghgrp:1013330,co2_non_biogenic,2023-01-01T00:00:00Z,1587675.6,p,CPV Valley Energy Center; US-NY
+epa_ghgrp_power_co2,ghgrp:1000450,co2_non_biogenic,2023-01-01T00:00:00Z,897410.3,p,Caithness Long Island Energy Center; US-NY
+epa_ghgrp_power_co2,ghgrp:1001342,co2_non_biogenic,2023-01-01T00:00:00Z,64140.0,p,Calcasieu Plant; US-LA
+epa_ghgrp_power_co2,ghgrp:1001357,co2_non_biogenic,2023-01-01T00:00:00Z,1497551.7,p,Caledonia; US-MS
+epa_ghgrp_power_co2,ghgrp:1000812,co2_non_biogenic,2023-01-01T00:00:00Z,26901.3,p,Calhoun Generating Facility; US-AL
+epa_ghgrp_power_co2,ghgrp:1000453,co2_non_biogenic,2023-01-01T00:00:00Z,29344.0,p,"Calpine Gilroy Cogen, LP; US-CA"
+epa_ghgrp_power_co2,ghgrp:1007233,co2_non_biogenic,2023-01-01T00:00:00Z,1061149.7,p,Calpine Hidalgo Energy Center; US-TX
+epa_ghgrp_power_co2,ghgrp:1005164,co2_non_biogenic,2023-01-01T00:00:00Z,1324991.5,p,"California Resources Elk Hills, LLC - Gas Processing and Power Generation; US-CA"
+epa_ghgrp_power_co2,ghgrp:1001320,co2_non_biogenic,2023-01-01T00:00:00Z,840493.3,p,Calpine Sutter Energy Center; US-CA
+epa_ghgrp_power_co2,ghgrp:1000468,co2_non_biogenic,2023-01-01T00:00:00Z,31385.7,p,Cambridge Station; US-MN
+epa_ghgrp_power_co2,ghgrp:1001226,co2_non_biogenic,2023-01-01T00:00:00Z,42070.3,p,"Camden Plant Holding, LLC; US-NJ"
+epa_ghgrp_power_co2,ghgrp:1001130,co2_non_biogenic,2023-01-01T00:00:00Z,274760.3,p,Campbell Power Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1006660,co2_non_biogenic,2023-01-01T00:00:00Z,17000.5,p,Canaday; US-NE
+epa_ghgrp_power_co2,ghgrp:1000658,co2_non_biogenic,2023-01-01T00:00:00Z,59709.5,p,Canal Station; US-MA
+epa_ghgrp_power_co2,ghgrp:1001098,co2_non_biogenic,2023-01-01T00:00:00Z,1623694.0,p,Cane Island; US-FL
+epa_ghgrp_power_co2,ghgrp:1006509,co2_non_biogenic,2023-01-01T00:00:00Z,1804241.8,p,Cane Run; US-KY
+epa_ghgrp_power_co2,ghgrp:1000488,co2_non_biogenic,2023-01-01T00:00:00Z,429051.2,p,Cannon Falls Energy Center; US-MN
+epa_ghgrp_power_co2,ghgrp:1000566,co2_non_biogenic,2023-01-01T00:00:00Z,58267.2,p,Canyon Power Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1007650,co2_non_biogenic,2023-01-01T00:00:00Z,2519553.7,p,Cape Canaveral; US-FL
+epa_ghgrp_power_co2,ghgrp:1000839,co2_non_biogenic,2023-01-01T00:00:00Z,9193771.7,p,Cardinal; US-OH
+epa_ghgrp_power_co2,ghgrp:1000733,co2_non_biogenic,2023-01-01T00:00:00Z,4116.8,p,Carlls Corner Energy Center; US-NJ
+epa_ghgrp_power_co2,ghgrp:1013360,co2_non_biogenic,2023-01-01T00:00:00Z,162108.9,p,Carlsbad Energy Center Project; US-CA
+epa_ghgrp_power_co2,ghgrp:1001257,co2_non_biogenic,2023-01-01T00:00:00Z,89645.7,p,Carr Street Generating Station; US-NY
+epa_ghgrp_power_co2,ghgrp:1013063,co2_non_biogenic,2023-01-01T00:00:00Z,2190156.5,p,"Carroll County Energy, LLC; US-OH"
+epa_ghgrp_power_co2,ghgrp:1001127,co2_non_biogenic,2023-01-01T00:00:00Z,77215.9,p,Carson Power Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1001218,co2_non_biogenic,2023-01-01T00:00:00Z,1447.6,p,Carthage Energy; US-NY
+epa_ghgrp_power_co2,ghgrp:1012606,co2_non_biogenic,2023-01-01T00:00:00Z,1254360.8,p,Carty Generating Station; US-OR
+epa_ghgrp_power_co2,ghgrp:1005110,co2_non_biogenic,2023-01-01T00:00:00Z,1420728.8,p,Carville Energy Center; US-LA
+epa_ghgrp_power_co2,ghgrp:1008168,co2_non_biogenic,2023-01-01T00:00:00Z,134458.1,p,Cass County Station; US-NE
+epa_ghgrp_power_co2,ghgrp:1001206,co2_non_biogenic,2023-01-01T00:00:00Z,45864.5,p,"Castleton Power, LLC; US-NY"
+epa_ghgrp_power_co2,ghgrp:1001540,co2_non_biogenic,2023-01-01T00:00:00Z,4154828.4,p,Cayuga; US-IN
+epa_ghgrp_power_co2,ghgrp:1006950,co2_non_biogenic,2023-01-01T00:00:00Z,0.0,p,"Cayuga Operating Company, LLC; US-NY"
+epa_ghgrp_power_co2,ghgrp:1000929,co2_non_biogenic,2023-01-01T00:00:00Z,1703686.4,p,Cedar Bayou; US-TX
+epa_ghgrp_power_co2,ghgrp:1000547,co2_non_biogenic,2023-01-01T00:00:00Z,678168.2,p,Cedar Bayou 4; US-TX
+epa_ghgrp_power_co2,ghgrp:1000819,co2_non_biogenic,2023-01-01T00:00:00Z,1916364.7,p,Central Alabama Generating Station; US-AL
+epa_ghgrp_power_co2,ghgrp:1007310,co2_non_biogenic,2023-01-01T00:00:00Z,4501387.3,p,Centralia; US-WA
+epa_ghgrp_power_co2,ghgrp:1001396,co2_non_biogenic,2023-01-01T00:00:00Z,310080.6,p,Ceredo Generating Station; US-WV
+epa_ghgrp_power_co2,ghgrp:1000649,co2_non_biogenic,2023-01-01T00:00:00Z,470768.5,p,Chalk Point; US-MD
+epa_ghgrp_power_co2,ghgrp:1000148,co2_non_biogenic,2023-01-01T00:00:00Z,135138.5,p,"Chambersburg Units 12,13; US-PA"
+epa_ghgrp_power_co2,ghgrp:1012910,co2_non_biogenic,2023-01-01T00:00:00Z,64937.3,p,Chamon Power LLC; US-TX
+epa_ghgrp_power_co2,ghgrp:1005420,co2_non_biogenic,2023-01-01T00:00:00Z,1148269.2,p,COVE POINT LNG FACILITY; US-MD
+epa_ghgrp_power_co2,ghgrp:1001408,co2_non_biogenic,2023-01-01T00:00:00Z,2153917.3,p,Channel Energy Center; US-TX
+epa_ghgrp_power_co2,ghgrp:1007323,co2_non_biogenic,2023-01-01T00:00:00Z,2887087.2,p,Channelview Cogeneration Facility; US-TX
+epa_ghgrp_power_co2,ghgrp:1005778,co2_non_biogenic,2023-01-01T00:00:00Z,55996.3,p,Chanute 2; US-KS
+epa_ghgrp_power_co2,ghgrp:1011999,co2_non_biogenic,2023-01-01T00:00:00Z,142215.4,p,Charles D. Lamb Energy Center; US-OK
+epa_ghgrp_power_co2,ghgrp:1001499,co2_non_biogenic,2023-01-01T00:00:00Z,122335.0,p,Charles Larsen Memorial Power Plant; US-FL
+epa_ghgrp_power_co2,ghgrp:1001418,co2_non_biogenic,2023-01-01T00:00:00Z,608799.9,p,Charles R Lowman; US-AL
+epa_ghgrp_power_co2,ghgrp:1001178,co2_non_biogenic,2023-01-01T00:00:00Z,1309378.2,p,Chattahoochee Energy Facility; US-GA
+epa_ghgrp_power_co2,ghgrp:1000144,co2_non_biogenic,2023-01-01T00:00:00Z,913796.2,p,Chehalis Generation Facility; US-WA
+epa_ghgrp_power_co2,ghgrp:1007207,co2_non_biogenic,2023-01-01T00:00:00Z,1512817.8,p,Cherokee; US-CO
+epa_ghgrp_power_co2,ghgrp:1007184,co2_non_biogenic,2023-01-01T00:00:00Z,50805.9,p,Cherokee County Cogen; US-SC
+epa_ghgrp_power_co2,ghgrp:1000964,co2_non_biogenic,2023-01-01T00:00:00Z,1288507.4,p,Chesterfield Power Station; US-VA
+epa_ghgrp_power_co2,ghgrp:1000696,co2_non_biogenic,2023-01-01T00:00:00Z,791273.6,p,Chevron Cogenerating Station; US-MS
+epa_ghgrp_power_co2,ghgrp:1012045,co2_non_biogenic,2023-01-01T00:00:00Z,182273.2,p,Cheyenne Prairie Generating Station; US-WY
+epa_ghgrp_power_co2,ghgrp:1000171,co2_non_biogenic,2023-01-01T00:00:00Z,1948998.7,p,Choctaw County Gen; US-MS
+epa_ghgrp_power_co2,ghgrp:1001421,co2_non_biogenic,2023-01-01T00:00:00Z,2061384.9,p,Cholla; US-AZ
+epa_ghgrp_power_co2,ghgrp:1001142,co2_non_biogenic,2023-01-01T00:00:00Z,2603493.8,p,Chouteau Power Plant; US-OK
+epa_ghgrp_power_co2,ghgrp:1000150,co2_non_biogenic,2023-01-01T00:00:00Z,2775264.9,p,Chuck Lenzie Generating Station; US-NV
+epa_ghgrp_power_co2,ghgrp:1001572,co2_non_biogenic,2023-01-01T00:00:00Z,30992.7,p,Cimarron River; US-KS
+epa_ghgrp_power_co2,ghgrp:1000493,co2_non_biogenic,2023-01-01T00:00:00Z,51048.4,p,City Water & Light - City of Jonesboro; US-AR
+epa_ghgrp_power_co2,ghgrp:1001580,co2_non_biogenic,2023-01-01T00:00:00Z,7486.1,p,City of Coffeyville Light & Power; US-KS
+epa_ghgrp_power_co2,ghgrp:1000726,co2_non_biogenic,2023-01-01T00:00:00Z,308773.4,p,Clark; US-NV
+epa_ghgrp_power_co2,ghgrp:1012074,co2_non_biogenic,2023-01-01T00:00:00Z,45905.7,p,Clayville; US-NJ
+epa_ghgrp_power_co2,ghgrp:1000667,co2_non_biogenic,2023-01-01T00:00:00Z,31727.2,p,Cleary Flood; US-MA
+epa_ghgrp_power_co2,ghgrp:1000565,co2_non_biogenic,2023-01-01T00:00:00Z,355865.9,p,Cleveland County Generating Facility; US-NC
+epa_ghgrp_power_co2,ghgrp:1000832,co2_non_biogenic,2023-01-01T00:00:00Z,3691161.8,p,Cliffside; US-NC
+epa_ghgrp_power_co2,ghgrp:1001531,co2_non_biogenic,2023-01-01T00:00:00Z,5259530.3,p,Clifty Creek; US-IN
+epa_ghgrp_power_co2,ghgrp:1007359,co2_non_biogenic,2023-01-01T00:00:00Z,61794.7,p,Clinch River; US-VA
+epa_ghgrp_power_co2,ghgrp:1001093,co2_non_biogenic,2023-01-01T00:00:00Z,278490.5,p,Clover Power Station; US-VA
+epa_ghgrp_power_co2,ghgrp:1007429,co2_non_biogenic,2023-01-01T00:00:00Z,7658037.5,p,Coal Creek; US-ND
+epa_ghgrp_power_co2,ghgrp:1007829,co2_non_biogenic,2023-01-01T00:00:00Z,34076.0,p,Colbert; US-AL
+epa_ghgrp_power_co2,ghgrp:1001038,co2_non_biogenic,2023-01-01T00:00:00Z,2734030.5,p,Coleto Creek; US-TX
+epa_ghgrp_power_co2,ghgrp:1000483,co2_non_biogenic,2023-01-01T00:00:00Z,1111713.5,p,Colorado Bend I; US-TX
+epa_ghgrp_power_co2,ghgrp:1013024,co2_non_biogenic,2023-01-01T00:00:00Z,2828952.6,p,Colorado Bend II; US-TX
+epa_ghgrp_power_co2,ghgrp:1001020,co2_non_biogenic,2023-01-01T00:00:00Z,10879444.0,p,Colstrip; US-MT
+epa_ghgrp_power_co2,ghgrp:1001186,co2_non_biogenic,2023-01-01T00:00:00Z,4596893.4,p,Columbia; US-WI
+epa_ghgrp_power_co2,ghgrp:1000709,co2_non_biogenic,2023-01-01T00:00:00Z,3818.9,p,Columbia; US-MO
+epa_ghgrp_power_co2,ghgrp:1006999,co2_non_biogenic,2023-01-01T00:00:00Z,1117508.6,p,Columbia Energy Center (SC); US-SC
+epa_ghgrp_power_co2,ghgrp:1001204,co2_non_biogenic,2023-01-01T00:00:00Z,894990.2,p,Colver Green Energy; US-PA
+epa_ghgrp_power_co2,ghgrp:1001462,co2_non_biogenic,2023-01-01T00:00:00Z,6954674.5,p,Comanche (470); US-CO
+epa_ghgrp_power_co2,ghgrp:1001191,co2_non_biogenic,2023-01-01T00:00:00Z,268729.0,p,Comanche (8059); US-OK
+epa_ghgrp_power_co2,ghgrp:1007538,co2_non_biogenic,2023-01-01T00:00:00Z,17996.4,p,Commonwealth Chesapeake; US-VA
+epa_ghgrp_power_co2,ghgrp:1001086,co2_non_biogenic,2023-01-01T00:00:00Z,88614.5,p,Concord; US-WI
+epa_ghgrp_power_co2,ghgrp:1000877,co2_non_biogenic,2023-01-01T00:00:00Z,2789468.2,p,Conemaugh; US-PA
+epa_ghgrp_power_co2,ghgrp:1007962,co2_non_biogenic,2023-01-01T00:00:00Z,241157.1,p,Coolidge Generating Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1001092,co2_non_biogenic,2023-01-01T00:00:00Z,965856.7,p,Cope Station; US-SC
+epa_ghgrp_power_co2,ghgrp:1001354,co2_non_biogenic,2023-01-01T00:00:00Z,292998.9,p,Cordova Energy Company; US-IL
+epa_ghgrp_power_co2,ghgrp:1007103,co2_non_biogenic,2023-01-01T00:00:00Z,3634670.0,p,Coronado Generating Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1001363,co2_non_biogenic,2023-01-01T00:00:00Z,1364955.7,p,Corpus Christi Energy Center; US-TX
+epa_ghgrp_power_co2,ghgrp:1000323,co2_non_biogenic,2023-01-01T00:00:00Z,1116025.5,p,Cosumnes Power Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1001291,co2_non_biogenic,2023-01-01T00:00:00Z,473160.4,p,Cottage Grove Cogeneration; US-MN
+epa_ghgrp_power_co2,ghgrp:1007303,co2_non_biogenic,2023-01-01T00:00:00Z,2381677.0,p,Cottonwood Energy Project; US-TX
+epa_ghgrp_power_co2,ghgrp:1001603,co2_non_biogenic,2023-01-01T00:00:00Z,1624040.0,p,Coughlin Power Station; US-LA
+epa_ghgrp_power_co2,ghgrp:1001406,co2_non_biogenic,2023-01-01T00:00:00Z,2947613.0,p,Covert Generating Station; US-MI
+epa_ghgrp_power_co2,ghgrp:1007420,co2_non_biogenic,2023-01-01T00:00:00Z,2913336.9,p,Coyote; US-ND
+epa_ghgrp_power_co2,ghgrp:1001119,co2_non_biogenic,2023-01-01T00:00:00Z,1575070.2,p,Coyote Springs; US-OR
+epa_ghgrp_power_co2,ghgrp:1001008,co2_non_biogenic,2023-01-01T00:00:00Z,5265019.0,p,Craig; US-CO
+epa_ghgrp_power_co2,ghgrp:1007732,co2_non_biogenic,2023-01-01T00:00:00Z,156.5,p,Craven County Wood Energy; US-NC
+epa_ghgrp_power_co2,ghgrp:1001384,co2_non_biogenic,2023-01-01T00:00:00Z,40185.4,p,Crete Energy Park; US-IL
+epa_ghgrp_power_co2,ghgrp:1013598,co2_non_biogenic,2023-01-01T00:00:00Z,1966366.3,p,Cricket Valley Energy Center; US-NY
+epa_ghgrp_power_co2,ghgrp:1001427,co2_non_biogenic,2023-01-01T00:00:00Z,8443995.3,p,Cross; US-SC
+epa_ghgrp_power_co2,ghgrp:1000152,co2_non_biogenic,2023-01-01T00:00:00Z,138164.7,p,Crossroads Energy Center (CPU); US-MS
+epa_ghgrp_power_co2,ghgrp:1001487,co2_non_biogenic,2023-01-01T00:00:00Z,8344949.0,p,Crystal River Power Plant; US-FL
+epa_ghgrp_power_co2,ghgrp:1000563,co2_non_biogenic,2023-01-01T00:00:00Z,137816.3,p,Culbertson Station; US-MT
+epa_ghgrp_power_co2,ghgrp:1007639,co2_non_biogenic,2023-01-01T00:00:00Z,9379808.9,p,Cumberland; US-TN
+epa_ghgrp_power_co2,ghgrp:1006939,co2_non_biogenic,2023-01-01T00:00:00Z,36909.9,p,Cumberland Energy Center; US-NJ
+epa_ghgrp_power_co2,ghgrp:1000755,co2_non_biogenic,2023-01-01T00:00:00Z,865448.2,p,Cunningham; US-NM
+epa_ghgrp_power_co2,ghgrp:1000436,co2_non_biogenic,2023-01-01T00:00:00Z,1146801.0,p,Currant Creek Power Project; US-UT
+epa_ghgrp_power_co2,ghgrp:1001472,co2_non_biogenic,2023-01-01T00:00:00Z,3897068.4,p,Curtis H. Stanton Energy Center; US-FL
+epa_ghgrp_power_co2,ghgrp:1001066,co2_non_biogenic,2023-01-01T00:00:00Z,3196843.4,p,D B Wilson; US-KY
+epa_ghgrp_power_co2,ghgrp:1000173,co2_non_biogenic,2023-01-01T00:00:00Z,382973.8,p,DTE East China; US-MI
+epa_ghgrp_power_co2,ghgrp:1001147,co2_non_biogenic,2023-01-01T00:00:00Z,170534.1,p,Dahlberg (Jackson County); US-GA
+epa_ghgrp_power_co2,ghgrp:1001529,co2_non_biogenic,2023-01-01T00:00:00Z,745852.4,p,Dallman; US-IL
+epa_ghgrp_power_co2,ghgrp:1007374,co2_non_biogenic,2023-01-01T00:00:00Z,716360.2,p,Dan E Karn; US-MI
+epa_ghgrp_power_co2,ghgrp:1000833,co2_non_biogenic,2023-01-01T00:00:00Z,1468596.4,p,Dan River; US-NC
+epa_ghgrp_power_co2,ghgrp:1007370,co2_non_biogenic,2023-01-01T00:00:00Z,5058579.4,p,Daniel Electric Generating Plant; US-MS
+epa_ghgrp_power_co2,ghgrp:1000758,co2_non_biogenic,2023-01-01T00:00:00Z,11666.4,p,Danskammer Generating Station; US-NY
+epa_ghgrp_power_co2,ghgrp:1001382,co2_non_biogenic,2023-01-01T00:00:00Z,200501.4,p,Darby Electric Generating Station; US-OH
+epa_ghgrp_power_co2,ghgrp:1000303,co2_non_biogenic,2023-01-01T00:00:00Z,85220.9,p,Darbytown Combustion Turbine; US-VA
+epa_ghgrp_power_co2,ghgrp:1009167,co2_non_biogenic,2023-01-01T00:00:00Z,17589.5,p,Dartmouth Power; US-MA
+epa_ghgrp_power_co2,ghgrp:1007439,co2_non_biogenic,2023-01-01T00:00:00Z,329755.5,p,Dave Gates Generating Station; US-MT
+epa_ghgrp_power_co2,ghgrp:1000990,co2_non_biogenic,2023-01-01T00:00:00Z,4134072.9,p,Dave Johnston; US-WY
+epa_ghgrp_power_co2,ghgrp:1010949,co2_non_biogenic,2023-01-01T00:00:00Z,1400016.9,p,David M Ratcliffe; US-MS
+epa_ghgrp_power_co2,ghgrp:1000448,co2_non_biogenic,2023-01-01T00:00:00Z,1849.2,p,Dayton Avenue Substation; US-IA
+epa_ghgrp_power_co2,ghgrp:1007187,co2_non_biogenic,2023-01-01T00:00:00Z,997.4,p,De Moss Petrie Generating Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1001295,co2_non_biogenic,2023-01-01T00:00:00Z,88378.1,p,De Pere Energy Center; US-WI
+epa_ghgrp_power_co2,ghgrp:1001014,co2_non_biogenic,2023-01-01T00:00:00Z,83241.7,p,DeBary Power Plant; US-FL
+epa_ghgrp_power_co2,ghgrp:1006695,co2_non_biogenic,2023-01-01T00:00:00Z,3292608.4,p,Dearborn Industrial Generation; US-MI
+epa_ghgrp_power_co2,ghgrp:1006705,co2_non_biogenic,2023-01-01T00:00:00Z,839666.1,p,Decatur Energy Center; US-AL
+epa_ghgrp_power_co2,ghgrp:1005589,co2_non_biogenic,2023-01-01T00:00:00Z,460568.8,p,Deer Creek Station; US-SD
+epa_ghgrp_power_co2,ghgrp:1000825,co2_non_biogenic,2023-01-01T00:00:00Z,3660883.2,p,Deer Park Energy Center; US-TX
+epa_ghgrp_power_co2,ghgrp:1001495,co2_non_biogenic,2023-01-01T00:00:00Z,561875.9,p,Deerhaven; US-FL
+epa_ghgrp_power_co2,ghgrp:1011204,co2_non_biogenic,2023-01-01T00:00:00Z,605.3,p,Deerhaven Renewable; US-FL
+epa_ghgrp_power_co2,ghgrp:1007322,co2_non_biogenic,2023-01-01T00:00:00Z,3405472.5,p,Delaware City Refinery; US-DE
+epa_ghgrp_power_co2,ghgrp:1000794,co2_non_biogenic,2023-01-01T00:00:00Z,1692983.5,p,Dell Power Plant; US-AR
+epa_ghgrp_power_co2,ghgrp:1000674,co2_non_biogenic,2023-01-01T00:00:00Z,14126.4,p,Delray; US-MI
+epa_ghgrp_power_co2,ghgrp:1001263,co2_non_biogenic,2023-01-01T00:00:00Z,1628765.0,p,"Delta Energy Center, LLC; US-CA"
+epa_ghgrp_power_co2,ghgrp:1001329,co2_non_biogenic,2023-01-01T00:00:00Z,1239316.4,p,Desert Basin Generating Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1001306,co2_non_biogenic,2023-01-01T00:00:00Z,678724.2,p,Desert Star Energy Center; US-NV
+epa_ghgrp_power_co2,ghgrp:1000650,co2_non_biogenic,2023-01-01T00:00:00Z,198035.2,p,Dickerson; US-MD
+epa_ghgrp_power_co2,ghgrp:1001294,co2_non_biogenic,2023-01-01T00:00:00Z,151294.9,p,Dighton; US-MA
+epa_ghgrp_power_co2,ghgrp:1001351,co2_non_biogenic,2023-01-01T00:00:00Z,1047251.5,p,Dogwood Energy Facility; US-MO
+epa_ghgrp_power_co2,ghgrp:1000310,co2_non_biogenic,2023-01-01T00:00:00Z,379269.8,p,Donald Von Raesfeld; US-CA
+epa_ghgrp_power_co2,ghgrp:1001259,co2_non_biogenic,2023-01-01T00:00:00Z,2578751.9,p,Doswell Limited Partnership; US-VA
+epa_ghgrp_power_co2,ghgrp:1005702,co2_non_biogenic,2023-01-01T00:00:00Z,36278.1,p,Doyle Energy Facility; US-GA
+epa_ghgrp_power_co2,ghgrp:1010575,co2_non_biogenic,2023-01-01T00:00:00Z,1525158.5,p,Dresden Energy Facility; US-OH
+epa_ghgrp_power_co2,ghgrp:1000562,co2_non_biogenic,2023-01-01T00:00:00Z,2817810.7,p,Dry Fork Station; US-WY
+epa_ghgrp_power_co2,ghgrp:1001319,co2_non_biogenic,2023-01-01T00:00:00Z,394758.9,p,"Duke Energy Vermillion, II LLC; US-IN"
+epa_ghgrp_power_co2,ghgrp:1001175,co2_non_biogenic,2023-01-01T00:00:00Z,2417587.6,p,E B Harris Generating Plant; US-AL
+epa_ghgrp_power_co2,ghgrp:1001414,co2_non_biogenic,2023-01-01T00:00:00Z,2978598.8,p,E C Gaston; US-AL
+epa_ghgrp_power_co2,ghgrp:1000768,co2_non_biogenic,2023-01-01T00:00:00Z,857012.9,p,E F Barrett; US-NY
+epa_ghgrp_power_co2,ghgrp:1001579,co2_non_biogenic,2023-01-01T00:00:00Z,1054806.4,p,E.W. Brown; US-KY
+epa_ghgrp_power_co2,ghgrp:1005565,co2_non_biogenic,2023-01-01T00:00:00Z,3039.8,p,EF Oxnard LLC; US-CA
+epa_ghgrp_power_co2,ghgrp:1001253,co2_non_biogenic,2023-01-01T00:00:00Z,4633.7,p,"EFS Parlin Holdings, LLC; US-NJ"
+epa_ghgrp_power_co2,ghgrp:1001248,co2_non_biogenic,2023-01-01T00:00:00Z,110230.6,p,Eagle Point Power Generation; US-NJ
+epa_ghgrp_power_co2,ghgrp:1001570,co2_non_biogenic,2023-01-01T00:00:00Z,5994.9,p,Earl F Wisdom; US-IA
+epa_ghgrp_power_co2,ghgrp:1001006,co2_non_biogenic,2023-01-01T00:00:00Z,2474140.3,p,East Bend; US-KY
+epa_ghgrp_power_co2,ghgrp:1000761,co2_non_biogenic,2023-01-01T00:00:00Z,1993489.5,p,East River; US-NY
+epa_ghgrp_power_co2,ghgrp:1007438,co2_non_biogenic,2023-01-01T00:00:00Z,2208828.6,p,Eastman Chemical - Texas Operations; US-TX
+epa_ghgrp_power_co2,ghgrp:1008013,co2_non_biogenic,2023-01-01T00:00:00Z,394302.5,p,Ebensburg Power Company; US-PA
+epa_ghgrp_power_co2,ghgrp:1000682,co2_non_biogenic,2023-01-01T00:00:00Z,253907.7,p,Eckert Station; US-MI
+epa_ghgrp_power_co2,ghgrp:1011896,co2_non_biogenic,2023-01-01T00:00:00Z,267857.1,p,Ector County Energy Center; US-TX
+epa_ghgrp_power_co2,ghgrp:1000898,co2_non_biogenic,2023-01-01T00:00:00Z,30760.2,p,Eddystone Generating Station; US-PA
+epa_ghgrp_power_co2,ghgrp:1001477,co2_non_biogenic,2023-01-01T00:00:00Z,166349.9,p,Edge Moor; US-DE
+epa_ghgrp_power_co2,ghgrp:1000983,co2_non_biogenic,2023-01-01T00:00:00Z,2075819.6,p,Edgewater (4050); US-WI
+epa_ghgrp_power_co2,ghgrp:1000267,co2_non_biogenic,2023-01-01T00:00:00Z,54811.5,p,Edgewood Energy; US-NY
+epa_ghgrp_power_co2,ghgrp:1001392,co2_non_biogenic,2023-01-01T00:00:00Z,122052.3,p,Edward L Addison Generating Plant; US-GA
+epa_ghgrp_power_co2,ghgrp:1001541,co2_non_biogenic,2023-01-01T00:00:00Z,2814168.0,p,Edwardsport; US-IN
+epa_ghgrp_power_co2,ghgrp:1001454,co2_non_biogenic,2023-01-01T00:00:00Z,509660.8,p,El Centro; US-CA
+epa_ghgrp_power_co2,ghgrp:1000431,co2_non_biogenic,2023-01-01T00:00:00Z,71448.3,p,El Segundo; US-CA
+epa_ghgrp_power_co2,ghgrp:1000817,co2_non_biogenic,2023-01-01T00:00:00Z,134424.6,p,"Elgin Energy Center, LLC; US-IL"
+epa_ghgrp_power_co2,ghgrp:1000312,co2_non_biogenic,2023-01-01T00:00:00Z,70843.7,p,Elizabeth River Combustion Turbine Sta; US-VA
+epa_ghgrp_power_co2,ghgrp:1001169,co2_non_biogenic,2023-01-01T00:00:00Z,24099.4,p,Elk Mound Generating Station; US-WI
+epa_ghgrp_power_co2,ghgrp:1000211,co2_non_biogenic,2023-01-01T00:00:00Z,36810.8,p,Elk River; US-MN
+epa_ghgrp_power_co2,ghgrp:1012043,co2_non_biogenic,2023-01-01T00:00:00Z,492251.0,p,Elk Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000491,co2_non_biogenic,2023-01-01T00:00:00Z,5848465.0,p,Elm Road Generating Station; US-WI
+epa_ghgrp_power_co2,ghgrp:1001359,co2_non_biogenic,2023-01-01T00:00:00Z,563542.2,p,Elwood Energy Facility; US-IL
+epa_ghgrp_power_co2,ghgrp:1014861,co2_non_biogenic,2023-01-01T00:00:00Z,1559.0,p,Emerald People's Utility District; US-OR
+epa_ghgrp_power_co2,ghgrp:1000317,co2_non_biogenic,2023-01-01T00:00:00Z,1199897.1,p,Emery Station; US-IA
+epa_ghgrp_power_co2,ghgrp:1001046,co2_non_biogenic,2023-01-01T00:00:00Z,173319.0,p,Empire District Elec Co Energy Ctr; US-MO
+epa_ghgrp_power_co2,ghgrp:1007388,co2_non_biogenic,2023-01-01T00:00:00Z,1218121.6,p,"Empire Generating Co, LLC; US-NY"
+epa_ghgrp_power_co2,ghgrp:1000583,co2_non_biogenic,2023-01-01T00:00:00Z,794059.4,p,Emporia Energy Center; US-KS
+epa_ghgrp_power_co2,ghgrp:1006502,co2_non_biogenic,2023-01-01T00:00:00Z,426599.0,p,Encogen Generating Station; US-WA
+epa_ghgrp_power_co2,ghgrp:1000087,co2_non_biogenic,2023-01-01T00:00:00Z,55420.5,p,Energy Center Dover; US-DE
+epa_ghgrp_power_co2,ghgrp:1001370,co2_non_biogenic,2023-01-01T00:00:00Z,592020.1,p,"Ennis Power Company, LLC; US-TX"
+epa_ghgrp_power_co2,ghgrp:1000420,co2_non_biogenic,2023-01-01T00:00:00Z,30624.6,p,Equus Power I; US-NY
+epa_ghgrp_power_co2,ghgrp:1000683,co2_non_biogenic,2023-01-01T00:00:00Z,395954.4,p,Erickson; US-MI
+epa_ghgrp_power_co2,ghgrp:1000074,co2_non_biogenic,2023-01-01T00:00:00Z,12583.4,p,"Escondido Energy Center, LLC; US-CA"
+epa_ghgrp_power_co2,ghgrp:1006098,co2_non_biogenic,2023-01-01T00:00:00Z,49003.0,p,Essex Power Plant; US-MO
+epa_ghgrp_power_co2,ghgrp:1000120,co2_non_biogenic,2023-01-01T00:00:00Z,331384.0,p,Evander Andrews Power Complex; US-ID
+epa_ghgrp_power_co2,ghgrp:1000414,co2_non_biogenic,2023-01-01T00:00:00Z,131492.0,p,Exira Station; US-IA
+epa_ghgrp_power_co2,ghgrp:1007959,co2_non_biogenic,2023-01-01T00:00:00Z,5948714.2,p,Exxonmobil Beaumont Refinery; US-TX
+epa_ghgrp_power_co2,ghgrp:1001544,co2_non_biogenic,2023-01-01T00:00:00Z,1745251.6,p,F B Culley Generating Station; US-IN
+epa_ghgrp_power_co2,ghgrp:1006085,co2_non_biogenic,2023-01-01T00:00:00Z,4103824.4,p,FORNEY POWER PLANT; US-TX
+epa_ghgrp_power_co2,ghgrp:1001407,co2_non_biogenic,2023-01-01T00:00:00Z,2992158.0,p,"Fairless Energy, LLC; US-PA"
+epa_ghgrp_power_co2,ghgrp:1007314,co2_non_biogenic,2023-01-01T00:00:00Z,391644.3,p,Faribault Energy Park; US-MN
+epa_ghgrp_power_co2,ghgrp:1000265,co2_non_biogenic,2023-01-01T00:00:00Z,2109306.5,p,Fayette Energy Facility; US-PA
+epa_ghgrp_power_co2,ghgrp:1000279,co2_non_biogenic,2023-01-01T00:00:00Z,29181.9,p,Feather River Energy Center; US-CA
+epa_ghgrp_power_co2,ghgrp:1007203,co2_non_biogenic,2023-01-01T00:00:00Z,2260682.1,p,Flint Creek Power Plant; US-AR
+epa_ghgrp_power_co2,ghgrp:1001410,co2_non_biogenic,2023-01-01T00:00:00Z,885430.2,p,Fore River Energy Center; US-MA
+epa_ghgrp_power_co2,ghgrp:1007576,co2_non_biogenic,2023-01-01T00:00:00Z,267251.1,p,Fort Churchill; US-NV
+epa_ghgrp_power_co2,ghgrp:1001573,co2_non_biogenic,2023-01-01T00:00:00Z,69310.3,p,Fort Dodge aka Judson Large; US-KS
+epa_ghgrp_power_co2,ghgrp:1000971,co2_non_biogenic,2023-01-01T00:00:00Z,4045524.4,p,Fort Martin Power Station; US-WV
+epa_ghgrp_power_co2,ghgrp:1001483,co2_non_biogenic,2023-01-01T00:00:00Z,4122997.5,p,Fort Myers; US-FL
+epa_ghgrp_power_co2,ghgrp:1001029,co2_non_biogenic,2023-01-01T00:00:00Z,1671545.2,p,Fort St. Vrain; US-CO
+epa_ghgrp_power_co2,ghgrp:1001269,co2_non_biogenic,2023-01-01T00:00:00Z,34275.4,p,Fortistar North Tonawanda Inc; US-NY
+epa_ghgrp_power_co2,ghgrp:1007383,co2_non_biogenic,2023-01-01T00:00:00Z,48646.7,p,Fountain Valley Power Plant; US-CO
+epa_ghgrp_power_co2,ghgrp:1007245,co2_non_biogenic,2023-01-01T00:00:00Z,7127789.3,p,Four Corners Steam Elec Station; US-NM
+epa_ghgrp_power_co2,ghgrp:1000421,co2_non_biogenic,2023-01-01T00:00:00Z,1623983.1,p,Fox Energy Center; US-WI
+epa_ghgrp_power_co2,ghgrp:1000061,co2_non_biogenic,2023-01-01T00:00:00Z,174095.2,p,Frank Knutson Station; US-CO
+epa_ghgrp_power_co2,ghgrp:1000246,co2_non_biogenic,2023-01-01T00:00:00Z,262985.8,p,Frank M Tait Station; US-OH
+epa_ghgrp_power_co2,ghgrp:1000301,co2_non_biogenic,2023-01-01T00:00:00Z,707981.3,p,Frederickson Power LP; US-WA
+epa_ghgrp_power_co2,ghgrp:1004066,co2_non_biogenic,2023-01-01T00:00:00Z,640595.4,p,Fredonia Generating Station; US-WA
+epa_ghgrp_power_co2,ghgrp:1000288,co2_non_biogenic,2023-01-01T00:00:00Z,13399.4,p,Freeport Power Plant No. 2; US-NY
+epa_ghgrp_power_co2,ghgrp:1001372,co2_non_biogenic,2023-01-01T00:00:00Z,2856560.4,p,Freestone Power Generation; US-TX
+epa_ghgrp_power_co2,ghgrp:1001400,co2_non_biogenic,2023-01-01T00:00:00Z,870004.5,p,Front Range Power Plant; US-CO
+epa_ghgrp_power_co2,ghgrp:1001311,co2_non_biogenic,2023-01-01T00:00:00Z,535397.7,p,Frontera Generation Facility; US-TX
+epa_ghgrp_power_co2,ghgrp:1006791,co2_non_biogenic,2023-01-01T00:00:00Z,283380.1,p,Frontier Generating Station; US-OK
+epa_ghgrp_power_co2,ghgrp:1001152,co2_non_biogenic,2023-01-01T00:00:00Z,85618.9,p,Fulton; US-AR
+epa_ghgrp_power_co2,ghgrp:1000830,co2_non_biogenic,2023-01-01T00:00:00Z,139912.8,p,G G Allen; US-NC
+epa_ghgrp_power_co2,ghgrp:1001436,co2_non_biogenic,2023-01-01T00:00:00Z,825332.8,p,GOLDENDALE GENERATING STATION; US-WA
+epa_ghgrp_power_co2,ghgrp:1006811,co2_non_biogenic,2023-01-01T00:00:00Z,206364.3,p,Gadsby; US-UT
+epa_ghgrp_power_co2,ghgrp:1007790,co2_non_biogenic,2023-01-01T00:00:00Z,4176053.4,p,Gallatin; US-TN
+epa_ghgrp_power_co2,ghgrp:1005585,co2_non_biogenic,2023-01-01T00:00:00Z,6583676.9,p,Galveston Bay Refinery; US-TX
+epa_ghgrp_power_co2,ghgrp:1007454,co2_non_biogenic,2023-01-01T00:00:00Z,70949.8,p,Gans Generating Facility; US-PA
+epa_ghgrp_power_co2,ghgrp:1001586,co2_non_biogenic,2023-01-01T00:00:00Z,57394.2,p,Garden City; US-KS
+epa_ghgrp_power_co2,ghgrp:1012065,co2_non_biogenic,2023-01-01T00:00:00Z,322125.4,p,Garrison Energy Center; US-DE
+epa_ghgrp_power_co2,ghgrp:1001194,co2_non_biogenic,2023-01-01T00:00:00Z,13343426.4,p,Gen J M Gavin; US-OH
+epa_ghgrp_power_co2,ghgrp:1001612,co2_non_biogenic,2023-01-01T00:00:00Z,1312123.8,p,George Neal North; US-IA
+epa_ghgrp_power_co2,ghgrp:1001117,co2_non_biogenic,2023-01-01T00:00:00Z,956206.1,p,George Neal South; US-IA
+epa_ghgrp_power_co2,ghgrp:1001144,co2_non_biogenic,2023-01-01T00:00:00Z,225998.3,p,Georgetown Substation; US-IN
+epa_ghgrp_power_co2,ghgrp:1001189,co2_non_biogenic,2023-01-01T00:00:00Z,143006.5,p,Gerald Andrus; US-MS
+epa_ghgrp_power_co2,ghgrp:1006589,co2_non_biogenic,2023-01-01T00:00:00Z,7152736.1,p,Gerald Gentleman Station; US-NE
+epa_ghgrp_power_co2,ghgrp:1006654,co2_non_biogenic,2023-01-01T00:00:00Z,1089088.5,p,Gerald Whelan Energy Center; US-NE
+epa_ghgrp_power_co2,ghgrp:1006633,co2_non_biogenic,2023-01-01T00:00:00Z,13627.9,p,Germantown Power Plant; US-WI
+epa_ghgrp_power_co2,ghgrp:1006512,co2_non_biogenic,2023-01-01T00:00:00Z,9600329.9,p,Ghent; US-KY
+epa_ghgrp_power_co2,ghgrp:1001030,co2_non_biogenic,2023-01-01T00:00:00Z,8202420.2,p,Gibson; US-IN
+epa_ghgrp_power_co2,ghgrp:1001361,co2_non_biogenic,2023-01-01T00:00:00Z,48333.0,p,"Gibson City Energy Center, LLC; US-IL"
+epa_ghgrp_power_co2,ghgrp:1000097,co2_non_biogenic,2023-01-01T00:00:00Z,4045762.7,p,Gila River Power Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1000741,co2_non_biogenic,2023-01-01T00:00:00Z,21296.1,p,Gilbert Generating Station; US-NJ
+epa_ghgrp_power_co2,ghgrp:1000300,co2_non_biogenic,2023-01-01T00:00:00Z,15097.7,p,"Gilroy Energy Center, LLC; US-CA"
+epa_ghgrp_power_co2,ghgrp:1000122,co2_non_biogenic,2023-01-01T00:00:00Z,7287.0,p,"Gilroy Energy Center, LLC for King City; US-CA"
+epa_ghgrp_power_co2,ghgrp:1007660,co2_non_biogenic,2023-01-01T00:00:00Z,191048.8,p,Gleason Generating Facility; US-TN
+epa_ghgrp_power_co2,ghgrp:1001459,co2_non_biogenic,2023-01-01T00:00:00Z,23864.5,p,Glenarm; US-CA
+epa_ghgrp_power_co2,ghgrp:1001170,co2_non_biogenic,2023-01-01T00:00:00Z,85972.7,p,Glenwood Landing Energy Center; US-NY
+epa_ghgrp_power_co2,ghgrp:1000264,co2_non_biogenic,2023-01-01T00:00:00Z,4609.4,p,Goose Creek Power Plant; US-IL
+epa_ghgrp_power_co2,ghgrp:1006735,co2_non_biogenic,2023-01-01T00:00:00Z,279305.3,p,Gordon Evans Energy Center; US-KS
+epa_ghgrp_power_co2,ghgrp:1000263,co2_non_biogenic,2023-01-01T00:00:00Z,417319.0,p,Gordonsville Power Station; US-VA
+epa_ghgrp_power_co2,ghgrp:1007017,co2_non_biogenic,2023-01-01T00:00:00Z,9131.7,p,Gowanus Generating Station; US-NY
+epa_ghgrp_power_co2,ghgrp:1000941,co2_non_biogenic,2023-01-01T00:00:00Z,630750.4,p,Graham; US-TX
+epa_ghgrp_power_co2,ghgrp:1001428,co2_non_biogenic,2023-01-01T00:00:00Z,1961777.6,p,Grand River Dam Authority; US-OK
+epa_ghgrp_power_co2,ghgrp:1001515,co2_non_biogenic,2023-01-01T00:00:00Z,0.0,p,"Grand Tower Energy Center, LLC; US-IL"
+epa_ghgrp_power_co2,ghgrp:1001345,co2_non_biogenic,2023-01-01T00:00:00Z,1298268.4,p,Granite Ridge Energy; US-NH
+epa_ghgrp_power_co2,ghgrp:1000302,co2_non_biogenic,2023-01-01T00:00:00Z,64467.2,p,Gravel Neck Combustion Turbine; US-VA
+epa_ghgrp_power_co2,ghgrp:1001285,co2_non_biogenic,2023-01-01T00:00:00Z,697522.7,p,Grays Ferry Cogen Partnership; US-PA
+epa_ghgrp_power_co2,ghgrp:1000207,co2_non_biogenic,2023-01-01T00:00:00Z,1396393.3,p,Grays Harbor Energy Center; US-WA
+epa_ghgrp_power_co2,ghgrp:1006628,co2_non_biogenic,2023-01-01T00:00:00Z,28315.0,p,Grayson Power Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1000223,co2_non_biogenic,2023-01-01T00:00:00Z,838703.4,p,Greater Des Moines Energy Center; US-IA
+epa_ghgrp_power_co2,ghgrp:1006981,co2_non_biogenic,2023-01-01T00:00:00Z,1508491.5,p,"Green Country Energy, LLC; US-OK"
+epa_ghgrp_power_co2,ghgrp:1000364,co2_non_biogenic,2023-01-01T00:00:00Z,800193.7,p,Greene County; US-AL
+epa_ghgrp_power_co2,ghgrp:1000774,co2_non_biogenic,2023-01-01T00:00:00Z,352266.7,p,Greenidge Generation LLC; US-NY
+epa_ghgrp_power_co2,ghgrp:1000544,co2_non_biogenic,2023-01-01T00:00:00Z,320791.2,p,Greenland Energy Center; US-FL
+epa_ghgrp_power_co2,ghgrp:1013219,co2_non_biogenic,2023-01-01T00:00:00Z,3601531.7,p,Greensville County Power Station; US-VA
+epa_ghgrp_power_co2,ghgrp:1001373,co2_non_biogenic,2023-01-01T00:00:00Z,41559.6,p,Greenville Electric Gen Station; US-OH
+epa_ghgrp_power_co2,ghgrp:1001012,co2_non_biogenic,2023-01-01T00:00:00Z,618570.3,p,Greenwood; US-MI
+epa_ghgrp_power_co2,ghgrp:1006927,co2_non_biogenic,2023-01-01T00:00:00Z,245765.4,p,Gregory Power Facility; US-TX
+epa_ghgrp_power_co2,ghgrp:1001326,co2_non_biogenic,2023-01-01T00:00:00Z,1433718.1,p,Griffith Energy Project; US-AZ
+epa_ghgrp_power_co2,ghgrp:1000451,co2_non_biogenic,2023-01-01T00:00:00Z,89325.9,p,Groton Generating Station; US-SD
+epa_ghgrp_power_co2,ghgrp:1006040,co2_non_biogenic,2023-01-01T00:00:00Z,2860743.3,p,Guadalupe Generating Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1014824,co2_non_biogenic,2023-01-01T00:00:00Z,2933115.8,p,Guernsey Power Station; US-OH
+epa_ghgrp_power_co2,ghgrp:1006702,co2_non_biogenic,2023-01-01T00:00:00Z,1505810.7,p,Gulf Clean Energy Center; US-FL
+epa_ghgrp_power_co2,ghgrp:1005995,co2_non_biogenic,2023-01-01T00:00:00Z,79528.8,p,H A Wagner LLC; US-MD
+epa_ghgrp_power_co2,ghgrp:1000906,co2_non_biogenic,2023-01-01T00:00:00Z,16469.6,p,H B Robinson / Darlington Electric Power Plant; US-SC
+epa_ghgrp_power_co2,ghgrp:1000786,co2_non_biogenic,2023-01-01T00:00:00Z,2634310.4,p,H F Lee Steam Electric Plant; US-NC
+epa_ghgrp_power_co2,ghgrp:1007640,co2_non_biogenic,2023-01-01T00:00:00Z,7331542.7,p,H L Spurlock; US-KY
+epa_ghgrp_power_co2,ghgrp:1001176,co2_non_biogenic,2023-01-01T00:00:00Z,924052.7,p,H W Pirkey Power Plant; US-TX
+epa_ghgrp_power_co2,ghgrp:1003652,co2_non_biogenic,2023-01-01T00:00:00Z,1197851.4,p,"HERMISTON GENERATING COMPANY, L.P.; US-OR"
+epa_ghgrp_power_co2,ghgrp:1014433,co2_non_biogenic,2023-01-01T00:00:00Z,230965.9,p,"HO Clarke Generating, LLC; US-TX"
+epa_ghgrp_power_co2,ghgrp:1012196,co2_non_biogenic,2023-01-01T00:00:00Z,2265550.1,p,Hamilton Liberty LLC; US-PA
+epa_ghgrp_power_co2,ghgrp:1012122,co2_non_biogenic,2023-01-01T00:00:00Z,2271220.4,p,Hamilton Patriot; US-PA
+epa_ghgrp_power_co2,ghgrp:1000942,co2_non_biogenic,2023-01-01T00:00:00Z,1010176.0,p,Handley Generating Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1001378,co2_non_biogenic,2023-01-01T00:00:00Z,70712.7,p,Handsome Lake Energy; US-PA
+epa_ghgrp_power_co2,ghgrp:1000130,co2_non_biogenic,2023-01-01T00:00:00Z,2300.7,p,Hanford Energy Park Peaker; US-CA
+epa_ghgrp_power_co2,ghgrp:1000153,co2_non_biogenic,2023-01-01T00:00:00Z,4152840.5,p,"Hanging Rock Power Company, LLC; US-OH"
+epa_ghgrp_power_co2,ghgrp:1001455,co2_non_biogenic,2023-01-01T00:00:00Z,87156.4,p,Harbor Generating Station; US-CA
+epa_ghgrp_power_co2,ghgrp:1001254,co2_non_biogenic,2023-01-01T00:00:00Z,382768.5,p,Hardee Power Station; US-FL
+epa_ghgrp_power_co2,ghgrp:1000530,co2_non_biogenic,2023-01-01T00:00:00Z,85615.1,p,Hardin County Peaking Facility; US-TX
+epa_ghgrp_power_co2,ghgrp:1000157,co2_non_biogenic,2023-01-01T00:00:00Z,657882.9,p,Hardin Generating Station; US-MT
+epa_ghgrp_power_co2,ghgrp:1001533,co2_non_biogenic,2023-01-01T00:00:00Z,1698652.5,p,Harding Street Station (EW Stout); US-IN
+epa_ghgrp_power_co2,ghgrp:1007327,co2_non_biogenic,2023-01-01T00:00:00Z,27897.3,p,Hargis-Hebert Electric Generating Statio; US-LA
+epa_ghgrp_power_co2,ghgrp:1000116,co2_non_biogenic,2023-01-01T00:00:00Z,53801.9,p,Harlem River Yard; US-NY
+epa_ghgrp_power_co2,ghgrp:1000100,co2_non_biogenic,2023-01-01T00:00:00Z,878671.1,p,Harquahala Generating Company; US-AZ
+epa_ghgrp_power_co2,ghgrp:1001042,co2_non_biogenic,2023-01-01T00:00:00Z,3447886.7,p,Harrington Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000145,co2_non_biogenic,2023-01-01T00:00:00Z,1257916.1,p,Harrison County Power Project; US-TX
+epa_ghgrp_power_co2,ghgrp:1007793,co2_non_biogenic,2023-01-01T00:00:00Z,11090380.4,p,Harrison Power Station; US-WV
+epa_ghgrp_power_co2,ghgrp:1006804,co2_non_biogenic,2023-01-01T00:00:00Z,866094.0,p,Harry Allen; US-NV
+epa_ghgrp_power_co2,ghgrp:1000487,co2_non_biogenic,2023-01-01T00:00:00Z,120523.7,p,Harry D. Mattison Power Plant; US-AR
+epa_ghgrp_power_co2,ghgrp:1000085,co2_non_biogenic,2023-01-01T00:00:00Z,136445.2,p,Hartwell Energy Facility; US-GA
+epa_ghgrp_power_co2,ghgrp:1005921,co2_non_biogenic,2023-01-01T00:00:00Z,347294.8,p,Hawk Road Energy Facility; US-GA
+epa_ghgrp_power_co2,ghgrp:1000322,co2_non_biogenic,2023-01-01T00:00:00Z,12828.3,p,"Hawkeye Energy Greenport, LLC; US-NY"
+epa_ghgrp_power_co2,ghgrp:1000705,co2_non_biogenic,2023-01-01T00:00:00Z,2426129.0,p,Hawthorn Generating Station; US-MO
+epa_ghgrp_power_co2,ghgrp:1001082,co2_non_biogenic,2023-01-01T00:00:00Z,912963.8,p,Hay Road; US-DE
+epa_ghgrp_power_co2,ghgrp:1001466,co2_non_biogenic,2023-01-01T00:00:00Z,2654521.8,p,Hayden; US-CO
+epa_ghgrp_power_co2,ghgrp:1006097,co2_non_biogenic,2023-01-01T00:00:00Z,1073959.1,p,Haynes Generating Station; US-CA
+epa_ghgrp_power_co2,ghgrp:1001335,co2_non_biogenic,2023-01-01T00:00:00Z,1909337.3,p,Hays Energy Facility; US-TX
+epa_ghgrp_power_co2,ghgrp:1007864,co2_non_biogenic,2023-01-01T00:00:00Z,8158.1,p,Hazleton Generation; US-PA
+epa_ghgrp_power_co2,ghgrp:1007058,co2_non_biogenic,2023-01-01T00:00:00Z,1675334.5,p,"Helix Ironwood, LLC; US-PA"
+epa_ghgrp_power_co2,ghgrp:1005913,co2_non_biogenic,2023-01-01T00:00:00Z,60687.8,p,Hell Gate; US-NY
+epa_ghgrp_power_co2,ghgrp:1000283,co2_non_biogenic,2023-01-01T00:00:00Z,2045.7,p,Henrietta Peaker Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1001145,co2_non_biogenic,2023-01-01T00:00:00Z,141447.7,p,Henry County Generating Station; US-IN
+epa_ghgrp_power_co2,ghgrp:1000788,co2_non_biogenic,2023-01-01T00:00:00Z,1562099.7,p,"Hermiston Power, LLC; US-OR"
+epa_ghgrp_power_co2,ghgrp:1000688,co2_non_biogenic,2023-01-01T00:00:00Z,11464.2,p,Hibbard Energy Center; US-MN
+epa_ghgrp_power_co2,ghgrp:1013542,co2_non_biogenic,2023-01-01T00:00:00Z,2417038.6,p,Hickory Run Energy Station; US-PA
+epa_ghgrp_power_co2,ghgrp:1000690,co2_non_biogenic,2023-01-01T00:00:00Z,989247.3,p,High Bridge; US-MN
+epa_ghgrp_power_co2,ghgrp:1000070,co2_non_biogenic,2023-01-01T00:00:00Z,1583804.3,p,High Desert Power Project; US-CA
+epa_ghgrp_power_co2,ghgrp:1014275,co2_non_biogenic,2023-01-01T00:00:00Z,1439704.0,p,Hill Top Energy Center LLC; US-PA
+epa_ghgrp_power_co2,ghgrp:1000813,co2_non_biogenic,2023-01-01T00:00:00Z,1619805.6,p,Hillabee Energy Center; US-AL
+epa_ghgrp_power_co2,ghgrp:1007157,co2_non_biogenic,2023-01-01T00:00:00Z,968.5,p,Hillburn Gas Turbine; US-NY
+epa_ghgrp_power_co2,ghgrp:1001367,co2_non_biogenic,2023-01-01T00:00:00Z,1264552.5,p,Hinds Energy Facility; US-MS
+epa_ghgrp_power_co2,ghgrp:1001112,co2_non_biogenic,2023-01-01T00:00:00Z,4237478.8,p,Hines Energy Complex; US-FL
+epa_ghgrp_power_co2,ghgrp:1007328,co2_non_biogenic,2023-01-01T00:00:00Z,1598631.7,p,Hobbs Generating Station; US-NM
+epa_ghgrp_power_co2,ghgrp:1000398,co2_non_biogenic,2023-01-01T00:00:00Z,615266.7,p,Hog Bayou Energy Center; US-AL
+epa_ghgrp_power_co2,ghgrp:1001420,co2_non_biogenic,2023-01-01T00:00:00Z,1609393.2,p,Holcomb; US-KS
+epa_ghgrp_power_co2,ghgrp:1007746,co2_non_biogenic,2023-01-01T00:00:00Z,135781.0,p,Holden Power Plant; US-MO
+epa_ghgrp_power_co2,ghgrp:1000792,co2_non_biogenic,2023-01-01T00:00:00Z,998210.5,p,Holland Energy Facility; US-IL
+epa_ghgrp_power_co2,ghgrp:1013054,co2_non_biogenic,2023-01-01T00:00:00Z,376837.2,p,Holland Energy Park; US-MI
+epa_ghgrp_power_co2,ghgrp:1001183,co2_non_biogenic,2023-01-01T00:00:00Z,19822.0,p,Holtsville Facility; US-NY
+epa_ghgrp_power_co2,ghgrp:1006728,co2_non_biogenic,2023-01-01T00:00:00Z,1145278.0,p,Homer City; US-PA
+epa_ghgrp_power_co2,ghgrp:1000119,co2_non_biogenic,2023-01-01T00:00:00Z,25806.0,p,Hoosier Energy Lawrence Co Station; US-IN
+epa_ghgrp_power_co2,ghgrp:1000318,co2_non_biogenic,2023-01-01T00:00:00Z,494242.4,p,Hopewell Energy Facility; US-VA
+epa_ghgrp_power_co2,ghgrp:1000859,co2_non_biogenic,2023-01-01T00:00:00Z,520094.6,p,Horseshoe Lake; US-OK
+epa_ghgrp_power_co2,ghgrp:1000815,co2_non_biogenic,2023-01-01T00:00:00Z,862372.1,p,Hot Spring Energy Facility; US-AR
+epa_ghgrp_power_co2,ghgrp:1000529,co2_non_biogenic,2023-01-01T00:00:00Z,17201.2,p,Houma; US-LA
+epa_ghgrp_power_co2,ghgrp:1000751,co2_non_biogenic,2023-01-01T00:00:00Z,37753.4,p,Howard M Down; US-NJ
+epa_ghgrp_power_co2,ghgrp:1001064,co2_non_biogenic,2023-01-01T00:00:00Z,757066.1,p,Hugo; US-OK
+epa_ghgrp_power_co2,ghgrp:1013286,co2_non_biogenic,2023-01-01T00:00:00Z,2906149.6,p,Hummel Station LLC; US-PA
+epa_ghgrp_power_co2,ghgrp:1000901,co2_non_biogenic,2023-01-01T00:00:00Z,262057.4,p,Hunlock Creek Energy Center; US-PA
+epa_ghgrp_power_co2,ghgrp:1000484,co2_non_biogenic,2023-01-01T00:00:00Z,26276.2,p,Hunlock Unit 4; US-PA
+epa_ghgrp_power_co2,ghgrp:1001036,co2_non_biogenic,2023-01-01T00:00:00Z,4459637.3,p,Hunter; US-UT
+epa_ghgrp_power_co2,ghgrp:1000475,co2_non_biogenic,2023-01-01T00:00:00Z,1951028.2,p,Hunterstown Combined Cycle; US-PA
+epa_ghgrp_power_co2,ghgrp:1001193,co2_non_biogenic,2023-01-01T00:00:00Z,3681666.4,p,Huntington; US-UT
+epa_ghgrp_power_co2,ghgrp:1007306,co2_non_biogenic,2023-01-01T00:00:00Z,44045.7,p,Huron; US-SD
+epa_ghgrp_power_co2,ghgrp:1000422,co2_non_biogenic,2023-01-01T00:00:00Z,16253.9,p,ICEGEN; US-CA
+epa_ghgrp_power_co2,ghgrp:1001534,co2_non_biogenic,2023-01-01T00:00:00Z,1853885.6,p,IPL Eagle Valley Generating Station; US-IN
+epa_ghgrp_power_co2,ghgrp:1001018,co2_non_biogenic,2023-01-01T00:00:00Z,4639303.4,p,Iatan Generating Station; US-MO
+epa_ghgrp_power_co2,ghgrp:1001243,co2_non_biogenic,2023-01-01T00:00:00Z,226677.5,p,Indeck-Corinth Energy Center; US-NY
+epa_ghgrp_power_co2,ghgrp:1014572,co2_non_biogenic,2023-01-01T00:00:00Z,2625628.1,p,Indeck-Niles Energy Center; US-MI
+epa_ghgrp_power_co2,ghgrp:1006205,co2_non_biogenic,2023-01-01T00:00:00Z,17777.6,p,Indeck-Olean Energy Center; US-NY
+epa_ghgrp_power_co2,ghgrp:1001241,co2_non_biogenic,2023-01-01T00:00:00Z,16994.6,p,Indeck-Oswego Energy Center; US-NY
+epa_ghgrp_power_co2,ghgrp:1001240,co2_non_biogenic,2023-01-01T00:00:00Z,21295.2,p,Indeck-Silver Springs Energy Center; US-NY
+epa_ghgrp_power_co2,ghgrp:1001242,co2_non_biogenic,2023-01-01T00:00:00Z,32827.9,p,Indeck-Yerkes Energy Center; US-NY
+epa_ghgrp_power_co2,ghgrp:1000432,co2_non_biogenic,2023-01-01T00:00:00Z,1578752.4,p,Independence; US-NY
+epa_ghgrp_power_co2,ghgrp:1001059,co2_non_biogenic,2023-01-01T00:00:00Z,5522693.1,p,Independence; US-AR
+epa_ghgrp_power_co2,ghgrp:1001478,co2_non_biogenic,2023-01-01T00:00:00Z,29596.7,p,Indian River; US-DE
+epa_ghgrp_power_co2,ghgrp:1006591,co2_non_biogenic,2023-01-01T00:00:00Z,62863.5,p,Indian River (683); US-FL
+epa_ghgrp_power_co2,ghgrp:1000128,co2_non_biogenic,2023-01-01T00:00:00Z,15497.3,p,Indigo Generation Facility; US-CA
+epa_ghgrp_power_co2,ghgrp:1001188,co2_non_biogenic,2023-01-01T00:00:00Z,210813.7,p,Intercession City Power Plant; US-FL
+epa_ghgrp_power_co2,ghgrp:1005628,co2_non_biogenic,2023-01-01T00:00:00Z,4391844.5,p,Intermountain Generating Station; US-UT
+epa_ghgrp_power_co2,ghgrp:1001122,co2_non_biogenic,2023-01-01T00:00:00Z,27790.4,p,Interstate; US-IL
+epa_ghgrp_power_co2,ghgrp:1014834,co2_non_biogenic,2023-01-01T00:00:00Z,152305.7,p,Invenergy Nelson Expansion LLC; US-IL
+epa_ghgrp_power_co2,ghgrp:1001425,co2_non_biogenic,2023-01-01T00:00:00Z,750429.3,p,Irvington Generating Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1011082,co2_non_biogenic,2023-01-01T00:00:00Z,56360.5,p,Ivanpah Solar Electric Generating Facility; US-CA
+epa_ghgrp_power_co2,ghgrp:1001497,co2_non_biogenic,2023-01-01T00:00:00Z,103022.9,p,J D Kennedy; US-FL
+epa_ghgrp_power_co2,ghgrp:1000670,co2_non_biogenic,2023-01-01T00:00:00Z,6638589.0,p,J H Campbell; US-MI
+epa_ghgrp_power_co2,ghgrp:1007376,co2_non_biogenic,2023-01-01T00:00:00Z,5574356.2799087,p,J K Spruce; US-TX
+epa_ghgrp_power_co2,ghgrp:1000995,co2_non_biogenic,2023-01-01T00:00:00Z,1538432.4,p,J P Madgett; US-WI
+epa_ghgrp_power_co2,ghgrp:1001496,co2_non_biogenic,2023-01-01T00:00:00Z,328038.8,p,J R Kelly; US-FL
+epa_ghgrp_power_co2,ghgrp:1000395,co2_non_biogenic,2023-01-01T00:00:00Z,17068.5,p,J Robert Massengale Generating Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000559,co2_non_biogenic,2023-01-01T00:00:00Z,481690.8,p,J.M. Shafer Generating Station; US-CO
+epa_ghgrp_power_co2,ghgrp:1001296,co2_non_biogenic,2023-01-01T00:00:00Z,56613.7,p,JGT2 Cogen; US-ME
+epa_ghgrp_power_co2,ghgrp:1001375,co2_non_biogenic,2023-01-01T00:00:00Z,2437028.0,p,Jack County Generation Facility; US-TX
+epa_ghgrp_power_co2,ghgrp:1001508,co2_non_biogenic,2023-01-01T00:00:00Z,6461701.7,p,Jack McDonough; US-GA
+epa_ghgrp_power_co2,ghgrp:1001393,co2_non_biogenic,2023-01-01T00:00:00Z,891259.6,p,Jackson Generating Station; US-MI
+epa_ghgrp_power_co2,ghgrp:1014443,co2_non_biogenic,2023-01-01T00:00:00Z,2545877.0,p,Jackson Generation; US-IL
+epa_ghgrp_power_co2,ghgrp:1007227,co2_non_biogenic,2023-01-01T00:00:00Z,16428570.8,p,James H Miller Jr; US-AL
+epa_ghgrp_power_co2,ghgrp:1000713,co2_non_biogenic,2023-01-01T00:00:00Z,99336.3,p,James River; US-MO
+epa_ghgrp_power_co2,ghgrp:1000277,co2_non_biogenic,2023-01-01T00:00:00Z,2052137.0,p,Jasper County Generating Facility; US-SC
+epa_ghgrp_power_co2,ghgrp:1000581,co2_non_biogenic,2023-01-01T00:00:00Z,6085108.7,p,Jeffrey Energy Center; US-KS
+epa_ghgrp_power_co2,ghgrp:1001192,co2_non_biogenic,2023-01-01T00:00:00Z,8903507.5,p,Jim Bridger; US-WY
+epa_ghgrp_power_co2,ghgrp:1001203,co2_non_biogenic,2023-01-01T00:00:00Z,871565.6,p,"John B. Rich Memorial Power Station, Gilberton Power Company; US-PA"
+epa_ghgrp_power_co2,ghgrp:1000967,co2_non_biogenic,2023-01-01T00:00:00Z,8680904.4,p,John E Amos; US-WV
+epa_ghgrp_power_co2,ghgrp:1007788,co2_non_biogenic,2023-01-01T00:00:00Z,481635.7,p,John S. Cooper; US-KY
+epa_ghgrp_power_co2,ghgrp:1001158,co2_non_biogenic,2023-01-01T00:00:00Z,2629911.8,p,John S. Rainey Generating Station; US-SC
+epa_ghgrp_power_co2,ghgrp:1000918,co2_non_biogenic,2023-01-01T00:00:00Z,1712370.3,p,John Sevier; US-TN
+epa_ghgrp_power_co2,ghgrp:1001044,co2_non_biogenic,2023-01-01T00:00:00Z,1906257.2,p,John Twitty; US-MO
+epa_ghgrp_power_co2,ghgrp:1010604,co2_non_biogenic,2023-01-01T00:00:00Z,2879677.0,p,John W. Turk Power Plant; US-AR
+epa_ghgrp_power_co2,ghgrp:1001287,co2_non_biogenic,2023-01-01T00:00:00Z,480842.7,p,Johnson County Generation Facility; US-TX
+epa_ghgrp_power_co2,ghgrp:1000919,co2_non_biogenic,2023-01-01T00:00:00Z,476367.9,p,Johnsonville; US-TN
+epa_ghgrp_power_co2,ghgrp:1001453,co2_non_biogenic,2023-01-01T00:00:00Z,416928.7,p,Joliet 29; US-IL
+epa_ghgrp_power_co2,ghgrp:1001519,co2_non_biogenic,2023-01-01T00:00:00Z,546.1,p,Joliet 9; US-IL
+epa_ghgrp_power_co2,ghgrp:1000937,co2_non_biogenic,2023-01-01T00:00:00Z,1074529.5,p,Jones Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1001268,co2_non_biogenic,2023-01-01T00:00:00Z,223662.2,p,KIAC Cogeneration; US-NY
+epa_ghgrp_power_co2,ghgrp:1002802,co2_non_biogenic,2023-01-01T00:00:00Z,1013284.4,p,KLEEN ENERGY SYSTEMS POWER PLANT; US-CT
+epa_ghgrp_power_co2,ghgrp:1001313,co2_non_biogenic,2023-01-01T00:00:00Z,124794.9,p,Kalamazoo River Generating Station; US-MI
+epa_ghgrp_power_co2,ghgrp:1000182,co2_non_biogenic,2023-01-01T00:00:00Z,32295.7,p,Kalkaska Ct Project #1; US-MI
+epa_ghgrp_power_co2,ghgrp:1000747,co2_non_biogenic,2023-01-01T00:00:00Z,85157.9,p,Kearny Generating Station; US-NJ
+epa_ghgrp_power_co2,ghgrp:1001179,co2_non_biogenic,2023-01-01T00:00:00Z,42063.8,p,Kemper County; US-MS
+epa_ghgrp_power_co2,ghgrp:1001330,co2_non_biogenic,2023-01-01T00:00:00Z,2392829.2,p,Kendall Energy Facility; US-IL
+epa_ghgrp_power_co2,ghgrp:1000657,co2_non_biogenic,2023-01-01T00:00:00Z,787246.7,p,Kendall Green Energy; US-MA
+epa_ghgrp_power_co2,ghgrp:1013136,co2_non_biogenic,2023-01-01T00:00:00Z,1653696.4,p,Keys Energy Center; US-MD
+epa_ghgrp_power_co2,ghgrp:1000883,co2_non_biogenic,2023-01-01T00:00:00Z,2763599.2,p,Keystone; US-PA
+epa_ghgrp_power_co2,ghgrp:1001520,co2_non_biogenic,2023-01-01T00:00:00Z,2363282.4,p,"Kincaid Generation, LLC; US-IL"
+epa_ghgrp_power_co2,ghgrp:1013259,co2_non_biogenic,2023-01-01T00:00:00Z,1236369.5,p,Kings Mountain Energy Center; US-NC
+epa_ghgrp_power_co2,ghgrp:1005871,co2_non_biogenic,2023-01-01T00:00:00Z,2902575.5,p,Kingston; US-TN
+epa_ghgrp_power_co2,ghgrp:1007209,co2_non_biogenic,2023-01-01T00:00:00Z,3614.8,p,Kinmundy Power Plant; US-IL
+epa_ghgrp_power_co2,ghgrp:1001314,co2_non_biogenic,2023-01-01T00:00:00Z,1144465.2,p,Klamath Cogeneration Project; US-OR
+epa_ghgrp_power_co2,ghgrp:1000076,co2_non_biogenic,2023-01-01T00:00:00Z,100725.8,p,Klamath Energy LLC; US-OR
+epa_ghgrp_power_co2,ghgrp:1000934,co2_non_biogenic,2023-01-01T00:00:00Z,273411.9,p,Knox Lee Power Plant; US-TX
+epa_ghgrp_power_co2,ghgrp:1000853,co2_non_biogenic,2023-01-01T00:00:00Z,4841292.5,p,Kyger Creek; US-OH
+epa_ghgrp_power_co2,ghgrp:1000241,co2_non_biogenic,2023-01-01T00:00:00Z,484789.7,p,Kyrene Generating Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1000828,co2_non_biogenic,2023-01-01T00:00:00Z,1494130.2,p,L V Sutton Steam Electric Plant; US-NC
+epa_ghgrp_power_co2,ghgrp:1000595,co2_non_biogenic,2023-01-01T00:00:00Z,160419.4,p,LAS VEGAS GENERATING STATION; US-NV
+epa_ghgrp_power_co2,ghgrp:1013523,co2_non_biogenic,2023-01-01T00:00:00Z,82276.2,p,LEPA Unit No. 1; US-LA
+epa_ghgrp_power_co2,ghgrp:1006860,co2_non_biogenic,2023-01-01T00:00:00Z,15136.4,p,LIVE OAK LIMITED; US-CA
+epa_ghgrp_power_co2,ghgrp:1010767,co2_non_biogenic,2023-01-01T00:00:00Z,427087.9,p,LODI ENERGY CENTER; US-CA
+epa_ghgrp_power_co2,ghgrp:1000135,co2_non_biogenic,2023-01-01T00:00:00Z,105222.9,p,"LSP University Park, LLC; US-IL"
+epa_ghgrp_power_co2,ghgrp:1006539,co2_non_biogenic,2023-01-01T00:00:00Z,6660183.1,p,La Cygne Generating Station; US-KS
+epa_ghgrp_power_co2,ghgrp:1011838,co2_non_biogenic,2023-01-01T00:00:00Z,36226.6,p,La Luz Energy Center; US-NM
+epa_ghgrp_power_co2,ghgrp:1001339,co2_non_biogenic,2023-01-01T00:00:00Z,942080.4,p,La Paloma Generating Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1014274,co2_non_biogenic,2023-01-01T00:00:00Z,135017.0,p,LaPorte Generating Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000192,co2_non_biogenic,2023-01-01T00:00:00Z,15268074.4,p,Labadie; US-MO
+epa_ghgrp_power_co2,ghgrp:1013233,co2_non_biogenic,2023-01-01T00:00:00Z,3708298.0,p,Lackawanna Energy Center; US-PA
+epa_ghgrp_power_co2,ghgrp:1001161,co2_non_biogenic,2023-01-01T00:00:00Z,470691.4,p,Ladysmith Combustion Turbine Sta; US-VA
+epa_ghgrp_power_co2,ghgrp:1007457,co2_non_biogenic,2023-01-01T00:00:00Z,1213973.4,p,Lagoon Creek; US-TN
+epa_ghgrp_power_co2,ghgrp:1001432,co2_non_biogenic,2023-01-01T00:00:00Z,100321.1,p,Lake Catherine; US-AR
+epa_ghgrp_power_co2,ghgrp:1013878,co2_non_biogenic,2023-01-01T00:00:00Z,2098563.9,p,Lake Charles Power Station; US-LA
+epa_ghgrp_power_co2,ghgrp:1007503,co2_non_biogenic,2023-01-01T00:00:00Z,563634.3,p,Lake Hubbard; US-TX
+epa_ghgrp_power_co2,ghgrp:1001338,co2_non_biogenic,2023-01-01T00:00:00Z,2156832.9,p,Lake Road Generating Company; US-CT
+epa_ghgrp_power_co2,ghgrp:1006852,co2_non_biogenic,2023-01-01T00:00:00Z,288593.3,p,Lake Road Generating Station; US-MO
+epa_ghgrp_power_co2,ghgrp:1000454,co2_non_biogenic,2023-01-01T00:00:00Z,2495229.8,p,Lake Side Power Plant; US-UT
+epa_ghgrp_power_co2,ghgrp:1000203,co2_non_biogenic,2023-01-01T00:00:00Z,62133.3,p,Lakefield Junction Generating; US-MN
+epa_ghgrp_power_co2,ghgrp:1001283,co2_non_biogenic,2023-01-01T00:00:00Z,108961.8,p,Lakewood Cogeneration; US-NJ
+epa_ghgrp_power_co2,ghgrp:1001310,co2_non_biogenic,2023-01-01T00:00:00Z,2174798.9,p,Lamar Power (Paris); US-TX
+epa_ghgrp_power_co2,ghgrp:1000049,co2_non_biogenic,2023-01-01T00:00:00Z,23745.1,p,Lange; US-SD
+epa_ghgrp_power_co2,ghgrp:1007379,co2_non_biogenic,2023-01-01T00:00:00Z,606839.4,p,Langley Gulch Power Plant; US-ID
+epa_ghgrp_power_co2,ghgrp:1007419,co2_non_biogenic,2023-01-01T00:00:00Z,1087.4,p,Lansing; US-IA
+epa_ghgrp_power_co2,ghgrp:1001491,co2_non_biogenic,2023-01-01T00:00:00Z,1600773.4,p,Lansing Smith Generating Plant; US-FL
+epa_ghgrp_power_co2,ghgrp:1001045,co2_non_biogenic,2023-01-01T00:00:00Z,10893557.8,p,Laramie River; US-WY
+epa_ghgrp_power_co2,ghgrp:1006725,co2_non_biogenic,2023-01-01T00:00:00Z,21846.8,p,Laredo; US-TX
+epa_ghgrp_power_co2,ghgrp:1000147,co2_non_biogenic,2023-01-01T00:00:00Z,22121.7,p,Larkspur Energy Faciity; US-CA
+epa_ghgrp_power_co2,ghgrp:1000686,co2_non_biogenic,2023-01-01T00:00:00Z,76379.1,p,Laskin Energy Center; US-MN
+epa_ghgrp_power_co2,ghgrp:1007471,co2_non_biogenic,2023-01-01T00:00:00Z,2312695.1,p,Lauderdale; US-FL
+epa_ghgrp_power_co2,ghgrp:1000582,co2_non_biogenic,2023-01-01T00:00:00Z,1815907.8,p,Lawrence Energy Center; US-KS
+epa_ghgrp_power_co2,ghgrp:1000138,co2_non_biogenic,2023-01-01T00:00:00Z,3417333.3,p,Lawrenceburg Energy Facility; US-IN
+epa_ghgrp_power_co2,ghgrp:1001380,co2_non_biogenic,2023-01-01T00:00:00Z,51258.1,p,"Lee County Generating Station, LLC; US-IL"
+epa_ghgrp_power_co2,ghgrp:1000836,co2_non_biogenic,2023-01-01T00:00:00Z,3757258.1,p,Leland Olds; US-ND
+epa_ghgrp_power_co2,ghgrp:1000956,co2_non_biogenic,2023-01-01T00:00:00Z,123131.5431,p,Leon Creek; US-TX
+epa_ghgrp_power_co2,ghgrp:1000928,co2_non_biogenic,2023-01-01T00:00:00Z,1003758.8,p,Lewis Creek; US-TX
+epa_ghgrp_power_co2,ghgrp:1001376,co2_non_biogenic,2023-01-01T00:00:00Z,1589733.9,p,Liberty Electric Power Plant; US-PA
+epa_ghgrp_power_co2,ghgrp:1001610,co2_non_biogenic,2023-01-01T00:00:00Z,89667.3,p,Lieberman Power Plant; US-LA
+epa_ghgrp_power_co2,ghgrp:1005713,co2_non_biogenic,2023-01-01T00:00:00Z,6564457.3,p,Limestone; US-TX
+epa_ghgrp_power_co2,ghgrp:1000060,co2_non_biogenic,2023-01-01T00:00:00Z,95817.4,p,Limon Generating Station; US-CO
+epa_ghgrp_power_co2,ghgrp:1001109,co2_non_biogenic,2023-01-01T00:00:00Z,19505.1,p,Lincoln; US-NC
+epa_ghgrp_power_co2,ghgrp:1001369,co2_non_biogenic,2023-01-01T00:00:00Z,9729.8,p,Lincoln Generating Facility; US-IL
+epa_ghgrp_power_co2,ghgrp:1001232,co2_non_biogenic,2023-01-01T00:00:00Z,2809176.9,p,Linden Cogeneration Facility; US-NJ
+epa_ghgrp_power_co2,ghgrp:1007330,co2_non_biogenic,2023-01-01T00:00:00Z,1859815.1,p,Linden Generating Station; US-NJ
+epa_ghgrp_power_co2,ghgrp:1001605,co2_non_biogenic,2023-01-01T00:00:00Z,350819.9,p,Little Gypsy; US-LA
+epa_ghgrp_power_co2,ghgrp:1007295,co2_non_biogenic,2023-01-01T00:00:00Z,8463.8,p,Livingston Generating Station; US-MI
+epa_ghgrp_power_co2,ghgrp:1001265,co2_non_biogenic,2023-01-01T00:00:00Z,47973.4,p,Lockport; US-NY
+epa_ghgrp_power_co2,ghgrp:1000722,co2_non_biogenic,2023-01-01T00:00:00Z,600624.0,p,Lon D Wright Power Plant; US-NE
+epa_ghgrp_power_co2,ghgrp:1011323,co2_non_biogenic,2023-01-01T00:00:00Z,594286.3,p,Lonesome Creek Station; US-ND
+epa_ghgrp_power_co2,ghgrp:1000490,co2_non_biogenic,2023-01-01T00:00:00Z,9306.9,p,Long Beach Generating Station; US-CA
+epa_ghgrp_power_co2,ghgrp:1014297,co2_non_biogenic,2023-01-01T00:00:00Z,1340707.9,p,Long Ridge Energy Generation; US-OH
+epa_ghgrp_power_co2,ghgrp:1000782,co2_non_biogenic,2023-01-01T00:00:00Z,3473677.1,p,Longview Power; US-WV
+epa_ghgrp_power_co2,ghgrp:1000162,co2_non_biogenic,2023-01-01T00:00:00Z,63625.7,p,Lordsburg Generating Station; US-NM
+epa_ghgrp_power_co2,ghgrp:1013257,co2_non_biogenic,2023-01-01T00:00:00Z,2265883.3,p,Lordstown Energy Center; US-OH
+epa_ghgrp_power_co2,ghgrp:1000175,co2_non_biogenic,2023-01-01T00:00:00Z,88142.8,p,Los Esteros Critical Energy Fac; US-CA
+epa_ghgrp_power_co2,ghgrp:1001366,co2_non_biogenic,2023-01-01T00:00:00Z,1287501.5,p,"Los Medanos Energy Center, LLC; US-CA"
+epa_ghgrp_power_co2,ghgrp:1001340,co2_non_biogenic,2023-01-01T00:00:00Z,1246481.3,p,Lost Pines 1; US-TX
+epa_ghgrp_power_co2,ghgrp:1001060,co2_non_biogenic,2023-01-01T00:00:00Z,3662309.7,p,Louisa; US-IA
+epa_ghgrp_power_co2,ghgrp:1007183,co2_non_biogenic,2023-01-01T00:00:00Z,157839.2,p,Louisa Generation Facility; US-VA
+epa_ghgrp_power_co2,ghgrp:1001209,co2_non_biogenic,2023-01-01T00:00:00Z,2078133.1,p,Louisiana 1; US-LA
+epa_ghgrp_power_co2,ghgrp:1000146,co2_non_biogenic,2023-01-01T00:00:00Z,1656995.9,p,Lower Mount Bethel Energy; US-PA
+epa_ghgrp_power_co2,ghgrp:1000795,co2_non_biogenic,2023-01-01T00:00:00Z,1349126.5,p,Luna Energy Facility; US-NM
+epa_ghgrp_power_co2,ghgrp:1007435,co2_non_biogenic,2023-01-01T00:00:00Z,283144.2,p,MASSPOWER; US-MA
+epa_ghgrp_power_co2,ghgrp:1002541,co2_non_biogenic,2023-01-01T00:00:00Z,19947.7,p,MCKITTRICK LIMITED; US-CA
+epa_ghgrp_power_co2,ghgrp:1001146,co2_non_biogenic,2023-01-01T00:00:00Z,29346.8,p,"MPC Generating, LLC; US-GA"
+epa_ghgrp_power_co2,ghgrp:1000753,co2_non_biogenic,2023-01-01T00:00:00Z,447705.0,p,Maddox; US-NM
+epa_ghgrp_power_co2,ghgrp:1001318,co2_non_biogenic,2023-01-01T00:00:00Z,633871.6,p,Madison Generating Station; US-OH
+epa_ghgrp_power_co2,ghgrp:1001325,co2_non_biogenic,2023-01-01T00:00:00Z,1135038.1,p,Magic Valley Generating Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000185,co2_non_biogenic,2023-01-01T00:00:00Z,1262985.0,p,Magnet Cove Generating Station; US-AR
+epa_ghgrp_power_co2,ghgrp:1000457,co2_non_biogenic,2023-01-01T00:00:00Z,610536.7,p,Magnolia; US-CA
+epa_ghgrp_power_co2,ghgrp:1000821,co2_non_biogenic,2023-01-01T00:00:00Z,2319497.6,p,Magnolia Facility; US-MS
+epa_ghgrp_power_co2,ghgrp:1007422,co2_non_biogenic,2023-01-01T00:00:00Z,380034.3,p,Maine Independence Station; US-ME
+epa_ghgrp_power_co2,ghgrp:1000458,co2_non_biogenic,2023-01-01T00:00:00Z,6023.0,p,"Malaga Power, LLC; US-CA"
+epa_ghgrp_power_co2,ghgrp:1007318,co2_non_biogenic,2023-01-01T00:00:00Z,147253.2,p,Malburg Generating Station; US-CA
+epa_ghgrp_power_co2,ghgrp:1007255,co2_non_biogenic,2023-01-01T00:00:00Z,2420373.2,p,Manatee; US-FL
+epa_ghgrp_power_co2,ghgrp:1000905,co2_non_biogenic,2023-01-01T00:00:00Z,814899.1,p,Manchester Street; US-RI
+epa_ghgrp_power_co2,ghgrp:1001327,co2_non_biogenic,2023-01-01T00:00:00Z,205861.2,p,Manchief Generating Station; US-CO
+epa_ghgrp_power_co2,ghgrp:1000987,co2_non_biogenic,2023-01-01T00:00:00Z,72318.3,p,Manitowoc; US-WI
+epa_ghgrp_power_co2,ghgrp:1000437,co2_non_biogenic,2023-01-01T00:00:00Z,1074093.0,p,Mankato Energy Center; US-MN
+epa_ghgrp_power_co2,ghgrp:1000269,co2_non_biogenic,2023-01-01T00:00:00Z,2233108.8,p,Marcus Hook Energy Center - MH750; US-PA
+epa_ghgrp_power_co2,ghgrp:1001530,co2_non_biogenic,2023-01-01T00:00:00Z,1039407.2,p,Marion; US-IL
+epa_ghgrp_power_co2,ghgrp:1000051,co2_non_biogenic,2023-01-01T00:00:00Z,47630.8,p,"Mariposa Energy, LLC; US-CA"
+epa_ghgrp_power_co2,ghgrp:1014659,co2_non_biogenic,2023-01-01T00:00:00Z,60381.4,p,"Mark One Generating, LLC; US-TX"
+epa_ghgrp_power_co2,ghgrp:1011303,co2_non_biogenic,2023-01-01T00:00:00Z,118800.1,p,Marsh Landing Generating Station; US-CA
+epa_ghgrp_power_co2,ghgrp:1001160,co2_non_biogenic,2023-01-01T00:00:00Z,130730.0,p,Marsh Run Generation Facility; US-VA
+epa_ghgrp_power_co2,ghgrp:1001377,co2_non_biogenic,2023-01-01T00:00:00Z,92676.8,p,Marshall; US-KY
+epa_ghgrp_power_co2,ghgrp:1000834,co2_non_biogenic,2023-01-01T00:00:00Z,5126072.6,p,Marshall; US-NC
+epa_ghgrp_power_co2,ghgrp:1001013,co2_non_biogenic,2023-01-01T00:00:00Z,3282879.7,p,Martin; US-FL
+epa_ghgrp_power_co2,ghgrp:1001465,co2_non_biogenic,2023-01-01T00:00:00Z,81970.0,p,Martin Drake; US-CO
+epa_ghgrp_power_co2,ghgrp:1007504,co2_non_biogenic,2023-01-01T00:00:00Z,12687797.0,p,Martin Lake; US-TX
+epa_ghgrp_power_co2,ghgrp:1000892,co2_non_biogenic,2023-01-01T00:00:00Z,383877.6,p,Martins Creek; US-PA
+epa_ghgrp_power_co2,ghgrp:1001280,co2_non_biogenic,2023-01-01T00:00:00Z,10456.8,p,Massena Energy Facility; US-NY
+epa_ghgrp_power_co2,ghgrp:1001049,co2_non_biogenic,2023-01-01T00:00:00Z,1358532.4,p,Mayo Electric Generating Plant; US-NC
+epa_ghgrp_power_co2,ghgrp:1001177,co2_non_biogenic,2023-01-01T00:00:00Z,57741.7,p,McCartney Generating Station; US-MO
+epa_ghgrp_power_co2,ghgrp:1007445,co2_non_biogenic,2023-01-01T00:00:00Z,961308.7,p,McClain Energy Facility; US-OK
+epa_ghgrp_power_co2,ghgrp:1006593,co2_non_biogenic,2023-01-01T00:00:00Z,27316.1,p,McClellan; US-AR
+epa_ghgrp_power_co2,ghgrp:1001031,co2_non_biogenic,2023-01-01T00:00:00Z,19279.6,p,McIntosh (6124); US-GA
+epa_ghgrp_power_co2,ghgrp:1006426,co2_non_biogenic,2023-01-01T00:00:00Z,462858.0,p,McIntosh (7063); US-AL
+epa_ghgrp_power_co2,ghgrp:1000460,co2_non_biogenic,2023-01-01T00:00:00Z,3475457.0,p,McIntosh Combined Cycle Facility; US-GA
+epa_ghgrp_power_co2,ghgrp:1001762,co2_non_biogenic,2023-01-01T00:00:00Z,283174.1,p,McKinley Paper WI Company; US-WI
+epa_ghgrp_power_co2,ghgrp:1000909,co2_non_biogenic,2023-01-01T00:00:00Z,365462.7,p,McMeekin; US-SC
+epa_ghgrp_power_co2,ghgrp:1001126,co2_non_biogenic,2023-01-01T00:00:00Z,11156.9,p,McPherson Municipal Power Plant #3; US-KS
+epa_ghgrp_power_co2,ghgrp:1006443,co2_non_biogenic,2023-01-01T00:00:00Z,1477058.4,p,McWilliams; US-AL
+epa_ghgrp_power_co2,ghgrp:1000655,co2_non_biogenic,2023-01-01T00:00:00Z,96648.0,p,Medway Station; US-MA
+epa_ghgrp_power_co2,ghgrp:1000707,co2_non_biogenic,2023-01-01T00:00:00Z,0.0,p,Meramec; US-MO
+epa_ghgrp_power_co2,ghgrp:1006549,co2_non_biogenic,2023-01-01T00:00:00Z,4604386.4,p,Merom; US-IN
+epa_ghgrp_power_co2,ghgrp:1000729,co2_non_biogenic,2023-01-01T00:00:00Z,170462.1,p,Merrimack; US-NH
+epa_ghgrp_power_co2,ghgrp:1000052,co2_non_biogenic,2023-01-01T00:00:00Z,3006034.7,p,Mesquite Generating Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1000806,co2_non_biogenic,2023-01-01T00:00:00Z,929133.3,p,Metcalf Energy Center; US-CA
+epa_ghgrp_power_co2,ghgrp:1000841,co2_non_biogenic,2023-01-01T00:00:00Z,2839711.5,p,Miami Fort Generating Station; US-OH
+epa_ghgrp_power_co2,ghgrp:1001539,co2_non_biogenic,2023-01-01T00:00:00Z,1466195.6,p,Michigan City Generating Station; US-IN
+epa_ghgrp_power_co2,ghgrp:1007825,co2_non_biogenic,2023-01-01T00:00:00Z,534677.0,p,Michigan Power Limited Partnership; US-MI
+epa_ghgrp_power_co2,ghgrp:1005799,co2_non_biogenic,2023-01-01T00:00:00Z,83977.1,p,Mid-Georgia Cogeneration; US-GA
+epa_ghgrp_power_co2,ghgrp:1006408,co2_non_biogenic,2023-01-01T00:00:00Z,132666.1,p,Middletown; US-CT
+epa_ghgrp_power_co2,ghgrp:1013248,co2_non_biogenic,2023-01-01T00:00:00Z,1229819.5,p,Middletown Energy Center; US-OH
+epa_ghgrp_power_co2,ghgrp:1001309,co2_non_biogenic,2023-01-01T00:00:00Z,2194247.5,p,Midlothian Energy; US-TX
+epa_ghgrp_power_co2,ghgrp:1000110,co2_non_biogenic,2023-01-01T00:00:00Z,1068525.1,p,Midulla Generating Station; US-FL
+epa_ghgrp_power_co2,ghgrp:1000545,co2_non_biogenic,2023-01-01T00:00:00Z,12265.9,p,"Midway Peaking, LLC; US-CA"
+epa_ghgrp_power_co2,ghgrp:1007307,co2_non_biogenic,2023-01-01T00:00:00Z,1424525.1,p,Milford Power Company LLC; US-CT
+epa_ghgrp_power_co2,ghgrp:1006775,co2_non_biogenic,2023-01-01T00:00:00Z,97607.5,p,"Milford Power, LLC; US-MA"
+epa_ghgrp_power_co2,ghgrp:1006510,co2_non_biogenic,2023-01-01T00:00:00Z,7156238.7,p,Mill Creek; US-KY
+epa_ghgrp_power_co2,ghgrp:1000163,co2_non_biogenic,2023-01-01T00:00:00Z,29388.6,p,Mill Creek Combustion Turbine Sta; US-SC
+epa_ghgrp_power_co2,ghgrp:1001307,co2_non_biogenic,2023-01-01T00:00:00Z,243560.0,p,Millennium Power; US-MA
+epa_ghgrp_power_co2,ghgrp:1000837,co2_non_biogenic,2023-01-01T00:00:00Z,4955485.5,p,Milton R Young; US-ND
+epa_ghgrp_power_co2,ghgrp:1001435,co2_non_biogenic,2023-01-01T00:00:00Z,797939.4,p,Mint Farm Generation Station; US-WA
+epa_ghgrp_power_co2,ghgrp:1000447,co2_non_biogenic,2023-01-01T00:00:00Z,12777.7,p,Miramar Energy Facility; US-CA
+epa_ghgrp_power_co2,ghgrp:1000976,co2_non_biogenic,2023-01-01T00:00:00Z,3552549.5,p,Mitchell (WV); US-WV
+epa_ghgrp_power_co2,ghgrp:1000676,co2_non_biogenic,2023-01-01T00:00:00Z,11324129.7,p,Monroe; US-MI
+epa_ghgrp_power_co2,ghgrp:1012008,co2_non_biogenic,2023-01-01T00:00:00Z,608955.6,p,Montana Power Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1013863,co2_non_biogenic,2023-01-01T00:00:00Z,2331102.6,p,Montgomery County Power Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000893,co2_non_biogenic,2023-01-01T00:00:00Z,490252.7,p,"Montour, LLC; US-PA"
+epa_ghgrp_power_co2,ghgrp:1001374,co2_non_biogenic,2023-01-01T00:00:00Z,91577.1,p,Montpelier Electric Gen Station; US-IN
+epa_ghgrp_power_co2,ghgrp:1001469,co2_non_biogenic,2023-01-01T00:00:00Z,38689.0,p,Montville; US-CT
+epa_ghgrp_power_co2,ghgrp:1000866,co2_non_biogenic,2023-01-01T00:00:00Z,60736.9,p,Mooreland; US-OK
+epa_ghgrp_power_co2,ghgrp:1006706,co2_non_biogenic,2023-01-01T00:00:00Z,2218233.7,p,Morgan Energy Center; US-AL
+epa_ghgrp_power_co2,ghgrp:1000651,co2_non_biogenic,2023-01-01T00:00:00Z,469.1,p,Morgantown; US-MD
+epa_ghgrp_power_co2,ghgrp:1000703,co2_non_biogenic,2023-01-01T00:00:00Z,1026848.1,p,Moselle Generating Plant; US-MS
+epa_ghgrp_power_co2,ghgrp:1001440,co2_non_biogenic,2023-01-01T00:00:00Z,2024865.2,p,Moss Landing; US-CA
+epa_ghgrp_power_co2,ghgrp:1000977,co2_non_biogenic,2023-01-01T00:00:00Z,3533294.4,p,Mount Storm Power Station; US-WV
+epa_ghgrp_power_co2,ghgrp:1000926,co2_non_biogenic,2023-01-01T00:00:00Z,402626.4,p,Mountain Creek Generating Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1001052,co2_non_biogenic,2023-01-01T00:00:00Z,4831193.9,p,Mountaineer (1301); US-WV
+epa_ghgrp_power_co2,ghgrp:1001451,co2_non_biogenic,2023-01-01T00:00:00Z,1055222.8,p,Mountainview Generating Station; US-CA
+epa_ghgrp_power_co2,ghgrp:1013374,co2_non_biogenic,2023-01-01T00:00:00Z,2527611.7,p,Moxie Freedom; US-PA
+epa_ghgrp_power_co2,ghgrp:1001210,co2_non_biogenic,2023-01-01T00:00:00Z,248546.4,p,Mt. Carmel Cogeneration; US-PA
+epa_ghgrp_power_co2,ghgrp:1001275,co2_non_biogenic,2023-01-01T00:00:00Z,188581.1,p,Mulberry Cogeneration Facility; US-FL
+epa_ghgrp_power_co2,ghgrp:1001564,co2_non_biogenic,2023-01-01T00:00:00Z,674764.7,p,Muscatine; US-IA
+epa_ghgrp_power_co2,ghgrp:1000860,co2_non_biogenic,2023-01-01T00:00:00Z,1519174.0,p,Muskogee; US-OK
+epa_ghgrp_power_co2,ghgrp:1006566,co2_non_biogenic,2023-01-01T00:00:00Z,302449.2,p,Mustang; US-OK
+epa_ghgrp_power_co2,ghgrp:1001305,co2_non_biogenic,2023-01-01T00:00:00Z,890247.0,p,Mustang Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000470,co2_non_biogenic,2023-01-01T00:00:00Z,510268.7,p,"Mustang Station Units 4, 5 & 6; US-TX"
+epa_ghgrp_power_co2,ghgrp:1000653,co2_non_biogenic,2023-01-01T00:00:00Z,527821.1,p,Mystic; US-MA
+epa_ghgrp_power_co2,ghgrp:1000459,co2_non_biogenic,2023-01-01T00:00:00Z,52852.6,p,NCEMC Anson Plant; US-NC
+epa_ghgrp_power_co2,ghgrp:1000462,co2_non_biogenic,2023-01-01T00:00:00Z,43469.4,p,NCEMC Hamlet Plant; US-NC
+epa_ghgrp_power_co2,ghgrp:1013171,co2_non_biogenic,2023-01-01T00:00:00Z,0.0,p,NET Power La Porte Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1007749,co2_non_biogenic,2023-01-01T00:00:00Z,3100.7,p,NPCA COMBUSTION TURBINE PROJECT #2; US-CA
+epa_ghgrp_power_co2,ghgrp:1000763,co2_non_biogenic,2023-01-01T00:00:00Z,25591.4,p,Narrows Generating Station; US-NY
+epa_ghgrp_power_co2,ghgrp:1000991,co2_non_biogenic,2023-01-01T00:00:00Z,2632801.1,p,Naughton; US-WY
+epa_ghgrp_power_co2,ghgrp:1007019,co2_non_biogenic,2023-01-01T00:00:00Z,895144.5,p,Nearman Creek; US-KS
+epa_ghgrp_power_co2,ghgrp:1000444,co2_non_biogenic,2023-01-01T00:00:00Z,344092.1,p,Nebo Power Station; US-UT
+epa_ghgrp_power_co2,ghgrp:1001026,co2_non_biogenic,2023-01-01T00:00:00Z,5878700.4,p,Nebraska City Station; US-NE
+epa_ghgrp_power_co2,ghgrp:1001332,co2_non_biogenic,2023-01-01T00:00:00Z,368127.7,p,Neenah Energy Facility; US-WI
+epa_ghgrp_power_co2,ghgrp:1001125,co2_non_biogenic,2023-01-01T00:00:00Z,829630.5,p,Neil Simpson II; US-WY
+epa_ghgrp_power_co2,ghgrp:1000827,co2_non_biogenic,2023-01-01T00:00:00Z,11741.9,p,Neil Simpson II (CT2); US-WY
+epa_ghgrp_power_co2,ghgrp:1001353,co2_non_biogenic,2023-01-01T00:00:00Z,1115204.4,p,Nelson Energy Center; US-IL
+epa_ghgrp_power_co2,ghgrp:1000884,co2_non_biogenic,2023-01-01T00:00:00Z,545840.1,p,New Castle; US-PA
+epa_ghgrp_power_co2,ghgrp:1001234,co2_non_biogenic,2023-01-01T00:00:00Z,24881.1,p,New Gulf Power Facility; US-TX
+epa_ghgrp_power_co2,ghgrp:1005996,co2_non_biogenic,2023-01-01T00:00:00Z,28731.2,p,New Haven Harbor Station; US-CT
+epa_ghgrp_power_co2,ghgrp:1000715,co2_non_biogenic,2023-01-01T00:00:00Z,4305295.2,p,New Madrid Power Plant; US-MO
+epa_ghgrp_power_co2,ghgrp:1010973,co2_non_biogenic,2023-01-01T00:00:00Z,1305493.5,p,"Newark Energy Center, LLC; US-NJ"
+epa_ghgrp_power_co2,ghgrp:1001181,co2_non_biogenic,2023-01-01T00:00:00Z,48264.4,p,Newington; US-NH
+epa_ghgrp_power_co2,ghgrp:1000170,co2_non_biogenic,2023-01-01T00:00:00Z,342582.4,p,Newington Energy; US-NH
+epa_ghgrp_power_co2,ghgrp:1006966,co2_non_biogenic,2023-01-01T00:00:00Z,1654219.3,p,Newman; US-TX
+epa_ghgrp_power_co2,ghgrp:1001005,co2_non_biogenic,2023-01-01T00:00:00Z,3442127.5,p,Newton; US-IL
+epa_ghgrp_power_co2,ghgrp:1000939,co2_non_biogenic,2023-01-01T00:00:00Z,739975.6,p,Nichols Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000541,co2_non_biogenic,2023-01-01T00:00:00Z,46232.2,p,Niland Gas Turbine Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1001606,co2_non_biogenic,2023-01-01T00:00:00Z,3708401.4,p,Ninemile Point; US-LA
+epa_ghgrp_power_co2,ghgrp:1001270,co2_non_biogenic,2023-01-01T00:00:00Z,169570.5,p,Nissequogue Cogen; US-NY
+epa_ghgrp_power_co2,ghgrp:1001542,co2_non_biogenic,2023-01-01T00:00:00Z,512891.7,p,Noblesville; US-IN
+epa_ghgrp_power_co2,ghgrp:1000108,co2_non_biogenic,2023-01-01T00:00:00Z,18733.9,p,North 1st; US-NY
+epa_ghgrp_power_co2,ghgrp:1006069,co2_non_biogenic,2023-01-01T00:00:00Z,1576379.8,p,North Omaha Station; US-NE
+epa_ghgrp_power_co2,ghgrp:1001197,co2_non_biogenic,2023-01-01T00:00:00Z,1224683.2,p,North Valmy; US-NV
+epa_ghgrp_power_co2,ghgrp:1006645,co2_non_biogenic,2023-01-01T00:00:00Z,601902.0,p,Northampton Generating Plant; US-PA
+epa_ghgrp_power_co2,ghgrp:1000862,co2_non_biogenic,2023-01-01T00:00:00Z,3124561.8,p,Northeastern; US-OK
+epa_ghgrp_power_co2,ghgrp:1000771,co2_non_biogenic,2023-01-01T00:00:00Z,1432852.6,p,Northport; US-NY
+epa_ghgrp_power_co2,ghgrp:1001498,co2_non_biogenic,2023-01-01T00:00:00Z,2840434.3,p,Northside; US-FL
+epa_ghgrp_power_co2,ghgrp:1000922,co2_non_biogenic,2023-01-01T00:00:00Z,447305.8,p,Nueces Bay; US-TX
+epa_ghgrp_power_co2,ghgrp:1000570,co2_non_biogenic,2023-01-01T00:00:00Z,1127041.0175557,p,O W Sommers; US-TX
+epa_ghgrp_power_co2,ghgrp:1001709,co2_non_biogenic,2023-01-01T00:00:00Z,2555376.9,p,OCCIDENTAL CHEMICAL CORPORATION - Taft Facility; US-LA
+epa_ghgrp_power_co2,ghgrp:1007505,co2_non_biogenic,2023-01-01T00:00:00Z,12187743.3,p,Oak Grove; US-TX
+epa_ghgrp_power_co2,ghgrp:1000373,co2_non_biogenic,2023-01-01T00:00:00Z,132174.1,p,"Ocean Peaking Power, LP; US-NJ"
+epa_ghgrp_power_co2,ghgrp:1001258,co2_non_biogenic,2023-01-01T00:00:00Z,582567.0,p,Ocean State Power; US-RI
+epa_ghgrp_power_co2,ghgrp:1001271,co2_non_biogenic,2023-01-01T00:00:00Z,489029.6,p,Ocean State Power II; US-RI
+epa_ghgrp_power_co2,ghgrp:1007299,co2_non_biogenic,2023-01-01T00:00:00Z,326901.6,p,Ocotillo Power Plant; US-AZ
+epa_ghgrp_power_co2,ghgrp:1001365,co2_non_biogenic,2023-01-01T00:00:00Z,2585078.7,p,Odessa-Ector Generating Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000255,co2_non_biogenic,2023-01-01T00:00:00Z,2161482.0,p,"Odyssey Energy Altura Cogen, LLC; US-TX"
+epa_ghgrp_power_co2,ghgrp:1013640,co2_non_biogenic,2023-01-01T00:00:00Z,3809207.2,p,Okeechobee Clean Energy Center; US-FL
+epa_ghgrp_power_co2,ghgrp:1006808,co2_non_biogenic,2023-01-01T00:00:00Z,216836.7,p,Oleander Power Project; US-FL
+epa_ghgrp_power_co2,ghgrp:1007570,co2_non_biogenic,2023-01-01T00:00:00Z,2277634.4,p,Oneta Energy Center; US-OK
+epa_ghgrp_power_co2,ghgrp:1001356,co2_non_biogenic,2023-01-01T00:00:00Z,1577203.4,p,Ontelaunee Energy Center; US-PA
+epa_ghgrp_power_co2,ghgrp:1001272,co2_non_biogenic,2023-01-01T00:00:00Z,185847.8,p,Orange Cogeneration Facility; US-FL
+epa_ghgrp_power_co2,ghgrp:1000548,co2_non_biogenic,2023-01-01T00:00:00Z,10436.0,p,Orange Grove Project; US-CA
+epa_ghgrp_power_co2,ghgrp:1012932,co2_non_biogenic,2023-01-01T00:00:00Z,2365614.9,p,Oregon Clean Energy Center; US-OH
+epa_ghgrp_power_co2,ghgrp:1001276,co2_non_biogenic,2023-01-01T00:00:00Z,436123.4,p,Orlando CoGen; US-FL
+epa_ghgrp_power_co2,ghgrp:1001449,co2_non_biogenic,2023-01-01T00:00:00Z,169717.0,p,"Ormond Beach Power, LLC; US-CA"
+epa_ghgrp_power_co2,ghgrp:1007436,co2_non_biogenic,2023-01-01T00:00:00Z,26296.9,p,Osawatomie Generating Station; US-KS
+epa_ghgrp_power_co2,ghgrp:1000107,co2_non_biogenic,2023-01-01T00:00:00Z,846806.2,p,Osprey Energy Center; US-FL
+epa_ghgrp_power_co2,ghgrp:1001368,co2_non_biogenic,2023-01-01T00:00:00Z,389714.0,p,Oswald Generating Station; US-AR
+epa_ghgrp_power_co2,ghgrp:1006915,co2_non_biogenic,2023-01-01T00:00:00Z,64514.9,p,Oswego Harbor Power; US-NY
+epa_ghgrp_power_co2,ghgrp:1000796,co2_non_biogenic,2023-01-01T00:00:00Z,838243.9,p,"Otay Mesa Energy Center, LLC; US-CA"
+epa_ghgrp_power_co2,ghgrp:1001050,co2_non_biogenic,2023-01-01T00:00:00Z,3408800.2,p,Ottumwa; US-IA
+epa_ghgrp_power_co2,ghgrp:1000826,co2_non_biogenic,2023-01-01T00:00:00Z,1519523.6,p,Ouachita Plant; US-LA
+epa_ghgrp_power_co2,ghgrp:1001489,co2_non_biogenic,2023-01-01T00:00:00Z,2697050.9,p,P L Bartow Power Plant; US-FL
+epa_ghgrp_power_co2,ghgrp:1001236,co2_non_biogenic,2023-01-01T00:00:00Z,65048.1,p,PEI Power Corporation; US-PA
+epa_ghgrp_power_co2,ghgrp:1007173,co2_non_biogenic,2023-01-01T00:00:00Z,1164145.4,p,PG&E COLUSA GENERATING STATION; US-CA
+epa_ghgrp_power_co2,ghgrp:1007469,co2_non_biogenic,2023-01-01T00:00:00Z,1218625.6,p,PG&E GATEWAY GENERATING STATION; US-CA
+epa_ghgrp_power_co2,ghgrp:1001887,co2_non_biogenic,2023-01-01T00:00:00Z,11280426.0,p,PRAIRIE STATE GENERATING STATION; US-IL
+epa_ghgrp_power_co2,ghgrp:1000001,co2_non_biogenic,2023-01-01T00:00:00Z,714523.1,p,PSE Ferndale Generating Station; US-WA
+epa_ghgrp_power_co2,ghgrp:1004367,co2_non_biogenic,2023-01-01T00:00:00Z,389218.5,p,PUGET SOUND ENERGY - SUMAS; US-WA
+epa_ghgrp_power_co2,ghgrp:1001585,co2_non_biogenic,2023-01-01T00:00:00Z,15897.0,p,Paddys Run; US-KY
+epa_ghgrp_power_co2,ghgrp:1000410,co2_non_biogenic,2023-01-01T00:00:00Z,487510.3,p,Palomar Energy Center; US-CA
+epa_ghgrp_power_co2,ghgrp:1000546,co2_non_biogenic,2023-01-01T00:00:00Z,325132.1,p,Panoche Energy Center; US-CA
+epa_ghgrp_power_co2,ghgrp:1005830,co2_non_biogenic,2023-01-01T00:00:00Z,2532358.8,p,Paradise; US-KY
+epa_ghgrp_power_co2,ghgrp:1001108,co2_non_biogenic,2023-01-01T00:00:00Z,117973.1,p,Paris; US-WI
+epa_ghgrp_power_co2,ghgrp:1000472,co2_non_biogenic,2023-01-01T00:00:00Z,387921.9,p,Paris Energy Center; US-TX
+epa_ghgrp_power_co2,ghgrp:1001300,co2_non_biogenic,2023-01-01T00:00:00Z,1898408.2,p,Pasadena Power Plant; US-TX
+epa_ghgrp_power_co2,ghgrp:1000133,co2_non_biogenic,2023-01-01T00:00:00Z,1798481.0,p,Pastoria Energy Facility; US-CA
+epa_ghgrp_power_co2,ghgrp:1001048,co2_non_biogenic,2023-01-01T00:00:00Z,3083728.3,p,Pawnee; US-CO
+epa_ghgrp_power_co2,ghgrp:1000151,co2_non_biogenic,2023-01-01T00:00:00Z,85039.0,p,Peno Creek Energy Center; US-MO
+epa_ghgrp_power_co2,ghgrp:1000644,co2_non_biogenic,2023-01-01T00:00:00Z,152570.1,p,Perryman; US-MD
+epa_ghgrp_power_co2,ghgrp:1007305,co2_non_biogenic,2023-01-01T00:00:00Z,1570687.4,p,Perryville Power Station; US-LA
+epa_ghgrp_power_co2,ghgrp:1001536,co2_non_biogenic,2023-01-01T00:00:00Z,4840035.3,p,Petersburg; US-IN
+epa_ghgrp_power_co2,ghgrp:1001362,co2_non_biogenic,2023-01-01T00:00:00Z,25857.5,p,Pinckneyville Power Plant; US-IL
+epa_ghgrp_power_co2,ghgrp:1007025,co2_non_biogenic,2023-01-01T00:00:00Z,675617.5,p,Pine Bluff Energy Center; US-AR
+epa_ghgrp_power_co2,ghgrp:1000456,co2_non_biogenic,2023-01-01T00:00:00Z,35840.5,p,Pinelawn Power; US-NY
+epa_ghgrp_power_co2,ghgrp:1012414,co2_non_biogenic,2023-01-01T00:00:00Z,52872.1,p,Pio Pico Energy Center; US-CA
+epa_ghgrp_power_co2,ghgrp:1011315,co2_non_biogenic,2023-01-01T00:00:00Z,259775.4,p,Pioneer Generating Station; US-ND
+epa_ghgrp_power_co2,ghgrp:1005731,co2_non_biogenic,2023-01-01T00:00:00Z,10618.8,p,Pittsfield Generating; US-MA
+epa_ghgrp_power_co2,ghgrp:1001163,co2_non_biogenic,2023-01-01T00:00:00Z,5073266.1,p,Plant H. Allen Franklin; US-AL
+epa_ghgrp_power_co2,ghgrp:1001153,co2_non_biogenic,2023-01-01T00:00:00Z,1674509.9,p,Plant Rowan County; US-NC
+epa_ghgrp_power_co2,ghgrp:1006577,co2_non_biogenic,2023-01-01T00:00:00Z,387068.2,p,Plant X; US-TX
+epa_ghgrp_power_co2,ghgrp:1000816,co2_non_biogenic,2023-01-01T00:00:00Z,2714276.0,p,Plaquemine Cogen Facility; US-LA
+epa_ghgrp_power_co2,ghgrp:1007597,co2_non_biogenic,2023-01-01T00:00:00Z,441914.9,p,Platte; US-NE
+epa_ghgrp_power_co2,ghgrp:1001079,co2_non_biogenic,2023-01-01T00:00:00Z,13359.5,p,Pleasant Hill Energy Center; US-IA
+epa_ghgrp_power_co2,ghgrp:1001165,co2_non_biogenic,2023-01-01T00:00:00Z,68914.0,p,Pleasant Valley Station; US-MN
+epa_ghgrp_power_co2,ghgrp:1006933,co2_non_biogenic,2023-01-01T00:00:00Z,1240320.2,p,"Pleasants Energy, LLC; US-WV"
+epa_ghgrp_power_co2,ghgrp:1001001,co2_non_biogenic,2023-01-01T00:00:00Z,4546762.6,p,Pleasants Power Station; US-WV
+epa_ghgrp_power_co2,ghgrp:1000539,co2_non_biogenic,2023-01-01T00:00:00Z,3349890.2,p,Plum Point Energy Station; US-AR
+epa_ghgrp_power_co2,ghgrp:1000467,co2_non_biogenic,2023-01-01T00:00:00Z,1282261.7,p,Poletti 500 MW CC; US-NY
+epa_ghgrp_power_co2,ghgrp:1001100,co2_non_biogenic,2023-01-01T00:00:00Z,2146662.7,p,Polk; US-FL
+epa_ghgrp_power_co2,ghgrp:1001513,co2_non_biogenic,2023-01-01T00:00:00Z,15745.9,p,Ponca; US-OK
+epa_ghgrp_power_co2,ghgrp:1012911,co2_non_biogenic,2023-01-01T00:00:00Z,40855.2,p,"Port Comfort Power, LLC; US-TX"
+epa_ghgrp_power_co2,ghgrp:1001484,co2_non_biogenic,2023-01-01T00:00:00Z,2025418.2,p,Port Everglades; US-FL
+epa_ghgrp_power_co2,ghgrp:1005784,co2_non_biogenic,2023-01-01T00:00:00Z,236249.4,p,Port Jefferson Energy Center; US-NY
+epa_ghgrp_power_co2,ghgrp:1006630,co2_non_biogenic,2023-01-01T00:00:00Z,3151111.3,p,Port Washington Generating Station; US-WI
+epa_ghgrp_power_co2,ghgrp:1000455,co2_non_biogenic,2023-01-01T00:00:00Z,1732003.6,p,Port Westward; US-OR
+epa_ghgrp_power_co2,ghgrp:1000966,co2_non_biogenic,2023-01-01T00:00:00Z,741820.0,p,Possum Point Power Station; US-VA
+epa_ghgrp_power_co2,ghgrp:1012160,co2_non_biogenic,2023-01-01T00:00:00Z,1653940.3,p,Potomac Energy Center; US-VA
+epa_ghgrp_power_co2,ghgrp:1000665,co2_non_biogenic,2023-01-01T00:00:00Z,18321.5,p,Potter; US-MA
+epa_ghgrp_power_co2,ghgrp:1000113,co2_non_biogenic,2023-01-01T00:00:00Z,24742.5,p,Pouch Terminal; US-NY
+epa_ghgrp_power_co2,ghgrp:1000992,co2_non_biogenic,2023-01-01T00:00:00Z,49337.4,p,Power Lane Steam Plant; US-TX
+epa_ghgrp_power_co2,ghgrp:1001521,co2_non_biogenic,2023-01-01T00:00:00Z,1688158.0,p,Powerton; US-IL
+epa_ghgrp_power_co2,ghgrp:1001548,co2_non_biogenic,2023-01-01T00:00:00Z,591878.4,p,Prairie Creek; US-IA
+epa_ghgrp_power_co2,ghgrp:1001281,co2_non_biogenic,2023-01-01T00:00:00Z,93498.9,p,"Pratt & Whitney, East Hartford; US-CT"
+epa_ghgrp_power_co2,ghgrp:1001129,co2_non_biogenic,2023-01-01T00:00:00Z,316613.1,p,Procter & Gamble Power Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1000558,co2_non_biogenic,2023-01-01T00:00:00Z,726337.4,p,Pueblo Airport Generating Station; US-CO
+epa_ghgrp_power_co2,ghgrp:1000790,co2_non_biogenic,2023-01-01T00:00:00Z,70841.4,p,Pulliam; US-WI
+epa_ghgrp_power_co2,ghgrp:1000181,co2_non_biogenic,2023-01-01T00:00:00Z,157822.3,p,Pyramid Generating Station; US-NM
+epa_ghgrp_power_co2,ghgrp:1000481,co2_non_biogenic,2023-01-01T00:00:00Z,1097756.1,p,Quail Run Energy Center; US-TX
+epa_ghgrp_power_co2,ghgrp:1007455,co2_non_biogenic,2023-01-01T00:00:00Z,8556.1,p,Quindaro; US-KS
+epa_ghgrp_power_co2,ghgrp:1007309,co2_non_biogenic,2023-01-01T00:00:00Z,107642.7,p,R D Green; US-KY
+epa_ghgrp_power_co2,ghgrp:1000535,co2_non_biogenic,2023-01-01T00:00:00Z,1009224.5,p,R D Morrow Senior Generating Plant; US-MS
+epa_ghgrp_power_co2,ghgrp:1007772,co2_non_biogenic,2023-01-01T00:00:00Z,21495.3,p,R M Heskett; US-ND
+epa_ghgrp_power_co2,ghgrp:1001023,co2_non_biogenic,2023-01-01T00:00:00Z,1786170.1,p,R M Schahfer Generating Station; US-IN
+epa_ghgrp_power_co2,ghgrp:1001602,co2_non_biogenic,2023-01-01T00:00:00Z,1739869.9,p,R S Nelson; US-LA
+epa_ghgrp_power_co2,ghgrp:1000959,co2_non_biogenic,2023-01-01T00:00:00Z,314964.8,p,R W Miller; US-TX
+epa_ghgrp_power_co2,ghgrp:1000169,co2_non_biogenic,2023-01-01T00:00:00Z,898.2,p,Raccoon Creek Power Plant; US-IL
+epa_ghgrp_power_co2,ghgrp:1001124,co2_non_biogenic,2023-01-01T00:00:00Z,435733.8,p,Rathdrum Combustion Turbine Project; US-ID
+epa_ghgrp_power_co2,ghgrp:1001352,co2_non_biogenic,2023-01-01T00:00:00Z,694925.8,p,"Rathdrum Power, LLC; US-ID"
+epa_ghgrp_power_co2,ghgrp:1001249,co2_non_biogenic,2023-01-01T00:00:00Z,350422.6,p,Rausch Creek Generation LLC; US-PA
+epa_ghgrp_power_co2,ghgrp:1000764,co2_non_biogenic,2023-01-01T00:00:00Z,1284871.3,p,Ravenswood Generating Station; US-NY
+epa_ghgrp_power_co2,ghgrp:1001062,co2_non_biogenic,2023-01-01T00:00:00Z,1440772.5,p,Rawhide Energy Station; US-CO
+epa_ghgrp_power_co2,ghgrp:1001195,co2_non_biogenic,2023-01-01T00:00:00Z,1061142.6,p,Ray D Nixon; US-CO
+epa_ghgrp_power_co2,ghgrp:1007434,co2_non_biogenic,2023-01-01T00:00:00Z,75498.5,p,Ray Olinger; US-TX
+epa_ghgrp_power_co2,ghgrp:1011453,co2_non_biogenic,2023-01-01T00:00:00Z,1240787.2,p,Rayburn Energy Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000482,co2_non_biogenic,2023-01-01T00:00:00Z,11896.1,p,ReEnergy Black River LLC; US-NY
+epa_ghgrp_power_co2,ghgrp:1006935,co2_non_biogenic,2023-01-01T00:00:00Z,3135236.4,p,Red Hills Generation Facility; US-MS
+epa_ghgrp_power_co2,ghgrp:1000095,co2_non_biogenic,2023-01-01T00:00:00Z,1227122.5,p,Red Oak Power LLC; US-NJ
+epa_ghgrp_power_co2,ghgrp:1000824,co2_non_biogenic,2023-01-01T00:00:00Z,2085257.8,p,Redbud Power Plant; US-OK
+epa_ghgrp_power_co2,ghgrp:1000161,co2_non_biogenic,2023-01-01T00:00:00Z,169231.7,p,Redding Power Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1000822,co2_non_biogenic,2023-01-01T00:00:00Z,1668872.2,p,Redhawk Generating Facility; US-AZ
+epa_ghgrp_power_co2,ghgrp:1007870,co2_non_biogenic,2023-01-01T00:00:00Z,109230.7,p,Reedy Creek Improvement District/Walt Disney World Resort; US-FL
+epa_ghgrp_power_co2,ghgrp:1000754,co2_non_biogenic,2023-01-01T00:00:00Z,289129.8,p,Reeves Generating Station; US-NM
+epa_ghgrp_power_co2,ghgrp:1001162,co2_non_biogenic,2023-01-01T00:00:00Z,165599.8,p,Remington Combustion Turbine Station; US-VA
+epa_ghgrp_power_co2,ghgrp:1000809,co2_non_biogenic,2023-01-01T00:00:00Z,900663.4,p,Renaissance Power; US-MI
+epa_ghgrp_power_co2,ghgrp:1001264,co2_non_biogenic,2023-01-01T00:00:00Z,11890.2,p,Rensselaer Cogen; US-NY
+epa_ghgrp_power_co2,ghgrp:1001245,co2_non_biogenic,2023-01-01T00:00:00Z,289843.8,p,"Reworld Niagara I, LLC; US-NY"
+epa_ghgrp_power_co2,ghgrp:1001315,co2_non_biogenic,2023-01-01T00:00:00Z,1360465.0,p,Rhode Island State Energy Center; US-RI
+epa_ghgrp_power_co2,ghgrp:1001113,co2_non_biogenic,2023-01-01T00:00:00Z,188247.0,p,Richard M Flynn (Holtsville); US-NY
+epa_ghgrp_power_co2,ghgrp:1007887,co2_non_biogenic,2023-01-01T00:00:00Z,170155.2,p,Richland Peaking Station; US-OH
+epa_ghgrp_power_co2,ghgrp:1001150,co2_non_biogenic,2023-01-01T00:00:00Z,3482295.1,p,Richmond County Combustion Turbine Plant; US-NC
+epa_ghgrp_power_co2,ghgrp:1007161,co2_non_biogenic,2023-01-01T00:00:00Z,345565.3,p,Rio Bravo Generating Station; US-NM
+epa_ghgrp_power_co2,ghgrp:1000752,co2_non_biogenic,2023-01-01T00:00:00Z,532389.8,p,Rio Grande; US-NM
+epa_ghgrp_power_co2,ghgrp:1001333,co2_non_biogenic,2023-01-01T00:00:00Z,1675002.54,p,"Rio Nogales Power Project, LP; US-TX"
+epa_ghgrp_power_co2,ghgrp:1000438,co2_non_biogenic,2023-01-01T00:00:00Z,7239.2,p,Ripon Generation Station; US-CA
+epa_ghgrp_power_co2,ghgrp:1001133,co2_non_biogenic,2023-01-01T00:00:00Z,699538.5,p,River Road; US-WA
+epa_ghgrp_power_co2,ghgrp:1007781,co2_non_biogenic,2023-01-01T00:00:00Z,668154.6,p,River Valley Generating Station; US-OK
+epa_ghgrp_power_co2,ghgrp:1000693,co2_non_biogenic,2023-01-01T00:00:00Z,949810.8,p,Riverside (1927); US-MN
+epa_ghgrp_power_co2,ghgrp:1000998,co2_non_biogenic,2023-01-01T00:00:00Z,818205.9,p,Riverside (4940); US-OK
+epa_ghgrp_power_co2,ghgrp:1000136,co2_non_biogenic,2023-01-01T00:00:00Z,2864984.3,p,Riverside Energy Center; US-WI
+epa_ghgrp_power_co2,ghgrp:1000471,co2_non_biogenic,2023-01-01T00:00:00Z,30662.8,p,Riverside Energy Resource Center; US-CA
+epa_ghgrp_power_co2,ghgrp:1001358,co2_non_biogenic,2023-01-01T00:00:00Z,283879.6,p,Riverside Generating Company; US-KY
+epa_ghgrp_power_co2,ghgrp:1001575,co2_non_biogenic,2023-01-01T00:00:00Z,467591.2,p,Riverton; US-KS
+epa_ghgrp_power_co2,ghgrp:1001485,co2_non_biogenic,2023-01-01T00:00:00Z,2507670.8,p,Riviera; US-FL
+epa_ghgrp_power_co2,ghgrp:1001171,co2_non_biogenic,2023-01-01T00:00:00Z,112150.2,p,Robert P Mone; US-OH
+epa_ghgrp_power_co2,ghgrp:1001159,co2_non_biogenic,2023-01-01T00:00:00Z,119603.8,p,Rock Springs Generating Facility; US-MD
+epa_ghgrp_power_co2,ghgrp:1006554,co2_non_biogenic,2023-01-01T00:00:00Z,59970.7,p,Rockford Energy Center; US-IL
+epa_ghgrp_power_co2,ghgrp:1000823,co2_non_biogenic,2023-01-01T00:00:00Z,24818.6,p,Rockford Energy Center II; US-IL
+epa_ghgrp_power_co2,ghgrp:1007308,co2_non_biogenic,2023-01-01T00:00:00Z,349522.4,p,Rockgen Energy Center; US-WI
+epa_ghgrp_power_co2,ghgrp:1001322,co2_non_biogenic,2023-01-01T00:00:00Z,455683.5,p,Rockingham County Combustion Turbine; US-NC
+epa_ghgrp_power_co2,ghgrp:1001037,co2_non_biogenic,2023-01-01T00:00:00Z,3088187.9,p,Rockport; US-IN
+epa_ghgrp_power_co2,ghgrp:1000271,co2_non_biogenic,2023-01-01T00:00:00Z,1073338.8,p,Rocky Mountain Energy Center; US-CO
+epa_ghgrp_power_co2,ghgrp:1001317,co2_non_biogenic,2023-01-01T00:00:00Z,11924.7,p,"Rocky Road Power, LLC; US-IL"
+epa_ghgrp_power_co2,ghgrp:1001054,co2_non_biogenic,2023-01-01T00:00:00Z,62866.3,p,Rokeby; US-NE
+epa_ghgrp_power_co2,ghgrp:1001047,co2_non_biogenic,2023-01-01T00:00:00Z,100742.6,p,Roland C. Dansby Power Plant; US-TX
+epa_ghgrp_power_co2,ghgrp:1000808,co2_non_biogenic,2023-01-01T00:00:00Z,1339416.7,p,Rolling Hills Generating LLC; US-OH
+epa_ghgrp_power_co2,ghgrp:1001182,co2_non_biogenic,2023-01-01T00:00:00Z,124630.4,p,Roseton Generating Facility; US-NY
+epa_ghgrp_power_co2,ghgrp:1000485,co2_non_biogenic,2023-01-01T00:00:00Z,153749.5,p,Roseville Energy Park; US-CA
+epa_ghgrp_power_co2,ghgrp:1010794,co2_non_biogenic,2023-01-01T00:00:00Z,36376.1,p,Rothschild Biomass Cogeneration Plant; US-WI
+epa_ghgrp_power_co2,ghgrp:1000787,co2_non_biogenic,2023-01-01T00:00:00Z,4086421.5,p,Roxboro Steam Electric Plant; US-NC
+epa_ghgrp_power_co2,ghgrp:1001312,co2_non_biogenic,2023-01-01T00:00:00Z,160654.8,p,Rumford Power LLC; US-ME
+epa_ghgrp_power_co2,ghgrp:1001035,co2_non_biogenic,2023-01-01T00:00:00Z,784059.8,p,Rush Island; US-MO
+epa_ghgrp_power_co2,ghgrp:1000501,co2_non_biogenic,2023-01-01T00:00:00Z,716666.7,p,Russell City Energy Company LLC; US-CA
+epa_ghgrp_power_co2,ghgrp:1000784,co2_non_biogenic,2023-01-01T00:00:00Z,27113.8,p,S A Carlson; US-NY
+epa_ghgrp_power_co2,ghgrp:1001501,co2_non_biogenic,2023-01-01T00:00:00Z,589904.9,p,S O Purdom; US-FL
+epa_ghgrp_power_co2,ghgrp:1001136,co2_non_biogenic,2023-01-01T00:00:00Z,403670.1,p,SABIC Innovative Plastics - Burkville; US-AL
+epa_ghgrp_power_co2,ghgrp:1005210,co2_non_biogenic,2023-01-01T00:00:00Z,83626.9,p,SILAS RAY POWER PLANT; US-TX
+epa_ghgrp_power_co2,ghgrp:1014345,co2_non_biogenic,2023-01-01T00:00:00Z,89150.1,p,SJRR Power LLC; US-TX
+epa_ghgrp_power_co2,ghgrp:1003190,co2_non_biogenic,2023-01-01T00:00:00Z,144020.6,p,SOUTH TEXAS ELECTRIC COOP; US-TX
+epa_ghgrp_power_co2,ghgrp:1001324,co2_non_biogenic,2023-01-01T00:00:00Z,1229234.9,p,SRW Cogen Limited Partnership; US-TX
+epa_ghgrp_power_co2,ghgrp:1005399,co2_non_biogenic,2023-01-01T00:00:00Z,65415.0,p,ST. GEORGE CITY POWER: MILLCREEK GENERATION STATION; US-UT
+epa_ghgrp_power_co2,ghgrp:1001148,co2_non_biogenic,2023-01-01T00:00:00Z,2900130.2,p,SWEENY COGENERATION FACILITY; US-TX
+epa_ghgrp_power_co2,ghgrp:1006721,co2_non_biogenic,2023-01-01T00:00:00Z,2135694.2,p,Sabine; US-TX
+epa_ghgrp_power_co2,ghgrp:1012869,co2_non_biogenic,2023-01-01T00:00:00Z,278610.9,p,Salem Harbor Station NGCC; US-MA
+epa_ghgrp_power_co2,ghgrp:1000507,co2_non_biogenic,2023-01-01T00:00:00Z,153864.8,p,Salinas River Cogeneration Facility; US-CA
+epa_ghgrp_power_co2,ghgrp:1007153,co2_non_biogenic,2023-01-01T00:00:00Z,8389830.6,p,Sam Seymour; US-TX
+epa_ghgrp_power_co2,ghgrp:1000531,co2_non_biogenic,2023-01-01T00:00:00Z,78686.5,p,San Jacinto County Peaking Facility; US-TX
+epa_ghgrp_power_co2,ghgrp:1005714,co2_non_biogenic,2023-01-01T00:00:00Z,531111.3,p,San Jacinto Steam Electric Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1001040,co2_non_biogenic,2023-01-01T00:00:00Z,1789141.3,p,San Miguel; US-TX
+epa_ghgrp_power_co2,ghgrp:1000669,co2_non_biogenic,2023-01-01T00:00:00Z,837133.6,p,Sand Hill Energy Center; US-TX
+epa_ghgrp_power_co2,ghgrp:1007324,co2_non_biogenic,2023-01-01T00:00:00Z,3431892.4,p,Sandy Creek Energy Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1006802,co2_non_biogenic,2023-01-01T00:00:00Z,3024071.6,p,Sanford; US-FL
+epa_ghgrp_power_co2,ghgrp:1006707,co2_non_biogenic,2023-01-01T00:00:00Z,461877.1,p,Santa Rosa Energy Center; US-FL
+epa_ghgrp_power_co2,ghgrp:1000250,co2_non_biogenic,2023-01-01T00:00:00Z,2327013.9,p,Santan; US-AZ
+epa_ghgrp_power_co2,ghgrp:1001278,co2_non_biogenic,2023-01-01T00:00:00Z,164022.8,p,"Saranac Power Partners, LP; US-NY"
+epa_ghgrp_power_co2,ghgrp:1000725,co2_non_biogenic,2023-01-01T00:00:00Z,119631.5,p,Sarpy County Station; US-NE
+epa_ghgrp_power_co2,ghgrp:1001208,co2_non_biogenic,2023-01-01T00:00:00Z,438917.0,p,Sayreville Power LP; US-NJ
+epa_ghgrp_power_co2,ghgrp:1001456,co2_non_biogenic,2023-01-01T00:00:00Z,569176.3,p,Scattergood Generating Station; US-CA
+epa_ghgrp_power_co2,ghgrp:1001051,co2_non_biogenic,2023-01-01T00:00:00Z,7552919.9,p,Scherer; US-GA
+epa_ghgrp_power_co2,ghgrp:1000730,co2_non_biogenic,2023-01-01T00:00:00Z,685.2,p,Schiller; US-NH
+epa_ghgrp_power_co2,ghgrp:1001256,co2_non_biogenic,2023-01-01T00:00:00Z,448641.2,p,Scrubgrass Generating Plant; US-PA
+epa_ghgrp_power_co2,ghgrp:1001225,co2_non_biogenic,2023-01-01T00:00:00Z,70295.4,p,Selkirk Cogen Partners; US-NY
+epa_ghgrp_power_co2,ghgrp:1000084,co2_non_biogenic,2023-01-01T00:00:00Z,5855675.6,p,Seminole (136); US-FL
+epa_ghgrp_power_co2,ghgrp:1000861,co2_non_biogenic,2023-01-01T00:00:00Z,1588204.8,p,Seminole (2956); US-OK
+epa_ghgrp_power_co2,ghgrp:1010962,co2_non_biogenic,2023-01-01T00:00:00Z,285871.7,p,Sentinel Energy Center; US-CA
+epa_ghgrp_power_co2,ghgrp:1001174,co2_non_biogenic,2023-01-01T00:00:00Z,2260961.6,p,Seward Generation LLC; US-PA
+epa_ghgrp_power_co2,ghgrp:1005737,co2_non_biogenic,2023-01-01T00:00:00Z,1205844.1,p,Sewaren Generating Station; US-NJ
+epa_ghgrp_power_co2,ghgrp:1001151,co2_non_biogenic,2023-01-01T00:00:00Z,263253.7,p,Sewell Creek Energy; US-GA
+epa_ghgrp_power_co2,ghgrp:1006678,co2_non_biogenic,2023-01-01T00:00:00Z,85522.6,p,Shady Hills; US-FL
+epa_ghgrp_power_co2,ghgrp:1001598,co2_non_biogenic,2023-01-01T00:00:00Z,5783111.5,p,Shawnee; US-KY
+epa_ghgrp_power_co2,ghgrp:1000879,co2_non_biogenic,2023-01-01T00:00:00Z,955372.2,p,Shawville Station; US-PA
+epa_ghgrp_power_co2,ghgrp:1000445,co2_non_biogenic,2023-01-01T00:00:00Z,333763.5,p,Sheboygan Falls Energy Facility; US-WI
+epa_ghgrp_power_co2,ghgrp:1001381,co2_non_biogenic,2023-01-01T00:00:00Z,93527.5,p,Shelby County Energy Center; US-IL
+epa_ghgrp_power_co2,ghgrp:1007179,co2_non_biogenic,2023-01-01T00:00:00Z,821882.7,p,Sheldon; US-NE
+epa_ghgrp_power_co2,ghgrp:1013733,co2_non_biogenic,2023-01-01T00:00:00Z,1542993.7,p,Shell Chemical Appalachia LLC; US-PA
+epa_ghgrp_power_co2,ghgrp:1001024,co2_non_biogenic,2023-01-01T00:00:00Z,7139597.9,p,Sherburne County; US-MN
+epa_ghgrp_power_co2,ghgrp:1001110,co2_non_biogenic,2023-01-01T00:00:00Z,24320.8,p,Sherman Avenue; US-NJ
+epa_ghgrp_power_co2,ghgrp:1007156,co2_non_biogenic,2023-01-01T00:00:00Z,913.7,p,Shoemaker Gas Turbine; US-NY
+epa_ghgrp_power_co2,ghgrp:1000268,co2_non_biogenic,2023-01-01T00:00:00Z,9655.3,p,Shoreham Energy; US-NY
+epa_ghgrp_power_co2,ghgrp:1001063,co2_non_biogenic,2023-01-01T00:00:00Z,1455074.1,p,Sikeston; US-MO
+epa_ghgrp_power_co2,ghgrp:1000190,co2_non_biogenic,2023-01-01T00:00:00Z,131719.1,p,Silver Creek Generating Plant; US-MS
+epa_ghgrp_power_co2,ghgrp:1000404,co2_non_biogenic,2023-01-01T00:00:00Z,1012309.9,p,Silverhawk; US-NV
+epa_ghgrp_power_co2,ghgrp:1000954,co2_non_biogenic,2023-01-01T00:00:00Z,702508.3,p,Sim Gideon; US-TX
+epa_ghgrp_power_co2,ghgrp:1007202,co2_non_biogenic,2023-01-01T00:00:00Z,3207950.2,p,Sioux; US-MO
+epa_ghgrp_power_co2,ghgrp:1001156,co2_non_biogenic,2023-01-01T00:00:00Z,111259.8,p,Smarr Energy Facility; US-GA
+epa_ghgrp_power_co2,ghgrp:1001417,co2_non_biogenic,2023-01-01T00:00:00Z,278477.7,p,Smith Generating Facility; US-KY
+epa_ghgrp_power_co2,ghgrp:1000118,co2_non_biogenic,2023-01-01T00:00:00Z,88120.7,p,Solway Plant; US-MN
+epa_ghgrp_power_co2,ghgrp:1001022,co2_non_biogenic,2023-01-01T00:00:00Z,0.0,p,"Somerset Operating Compnay, LLC; US-NY"
+epa_ghgrp_power_co2,ghgrp:1001025,co2_non_biogenic,2023-01-01T00:00:00Z,1060340.5,p,Sooner; US-OK
+epa_ghgrp_power_co2,ghgrp:1014284,co2_non_biogenic,2023-01-01T00:00:00Z,2968390.0,p,South Field Energy; US-OH
+epa_ghgrp_power_co2,ghgrp:1001091,co2_non_biogenic,2023-01-01T00:00:00Z,20941.6,p,South Fond Du Lac; US-WI
+epa_ghgrp_power_co2,ghgrp:1000449,co2_non_biogenic,2023-01-01T00:00:00Z,126630.7,p,South Harper Generating Station; US-MO
+epa_ghgrp_power_co2,ghgrp:1000982,co2_non_biogenic,2023-01-01T00:00:00Z,3931143.2,p,South Oak Creek; US-WI
+epa_ghgrp_power_co2,ghgrp:1001350,co2_non_biogenic,2023-01-01T00:00:00Z,1106942.2,p,"South Point Energy Center, LLC; US-AZ"
+epa_ghgrp_power_co2,ghgrp:1005831,co2_non_biogenic,2023-01-01T00:00:00Z,1680134.2,p,Southaven Combined Cycle; US-MS
+epa_ghgrp_power_co2,ghgrp:1000863,co2_non_biogenic,2023-01-01T00:00:00Z,711006.3,p,Southwestern; US-OK
+epa_ghgrp_power_co2,ghgrp:1007293,co2_non_biogenic,2023-01-01T00:00:00Z,42055.8,p,Sowega Power Project; US-GA
+epa_ghgrp_power_co2,ghgrp:1000486,co2_non_biogenic,2023-01-01T00:00:00Z,148684.7,p,Spindle Hill Energy Center; US-CO
+epa_ghgrp_power_co2,ghgrp:1000561,co2_non_biogenic,2023-01-01T00:00:00Z,277362.5,p,Spiritwood Station; US-ND
+epa_ghgrp_power_co2,ghgrp:1000586,co2_non_biogenic,2023-01-01T00:00:00Z,132751.8,p,Spring Creek Energy Center; US-OK
+epa_ghgrp_power_co2,ghgrp:1007659,co2_non_biogenic,2023-01-01T00:00:00Z,71421.4,p,Springdale Generating Station (55196); US-PA
+epa_ghgrp_power_co2,ghgrp:1007360,co2_non_biogenic,2023-01-01T00:00:00Z,1523393.0,p,Springdale Generating Station (55710); US-PA
+epa_ghgrp_power_co2,ghgrp:1001196,co2_non_biogenic,2023-01-01T00:00:00Z,6967243.0,p,Springerville Generating Station; US-AZ
+epa_ghgrp_power_co2,ghgrp:1013345,co2_non_biogenic,2023-01-01T00:00:00Z,321038.2,p,"Spruance Operating Services, LLC; US-VA"
+epa_ghgrp_power_co2,ghgrp:1012885,co2_non_biogenic,2023-01-01T00:00:00Z,1603250.9,p,St Charles Energy Center; US-MD
+epa_ghgrp_power_co2,ghgrp:1000678,co2_non_biogenic,2023-01-01T00:00:00Z,448.0,p,St. Clair; US-MI
+epa_ghgrp_power_co2,ghgrp:1006116,co2_non_biogenic,2023-01-01T00:00:00Z,798923.4,p,St. Francis Power Plant; US-MO
+epa_ghgrp_power_co2,ghgrp:1012942,co2_non_biogenic,2023-01-01T00:00:00Z,1815871.9,p,St. Joseph Energy Center LLC; US-IN
+epa_ghgrp_power_co2,ghgrp:1001282,co2_non_biogenic,2023-01-01T00:00:00Z,1128028.1,p,St. Nicholas Cogeneration Project; US-PA
+epa_ghgrp_power_co2,ghgrp:1013578,co2_non_biogenic,2023-01-01T00:00:00Z,1939011.4,p,St.Charles; US-LA
+epa_ghgrp_power_co2,ghgrp:1007317,co2_non_biogenic,2023-01-01T00:00:00Z,1329790.1,p,Stanton A; US-FL
+epa_ghgrp_power_co2,ghgrp:1013939,co2_non_biogenic,2023-01-01T00:00:00Z,1632.1,p,"Stanton Energy Reliability Center, LLC; US-CA"
+epa_ghgrp_power_co2,ghgrp:1001111,co2_non_biogenic,2023-01-01T00:00:00Z,887371.3,p,State Line (MO); US-MO
+epa_ghgrp_power_co2,ghgrp:1007919,co2_non_biogenic,2023-01-01T00:00:00Z,983.3,p,Sterling Power Plant; US-NY
+epa_ghgrp_power_co2,ghgrp:1001021,co2_non_biogenic,2023-01-01T00:00:00Z,17028.9,p,Stony Brook; US-MA
+epa_ghgrp_power_co2,ghgrp:1001556,co2_non_biogenic,2023-01-01T00:00:00Z,10485.4,p,Streeter Station; US-IA
+epa_ghgrp_power_co2,ghgrp:1007619,co2_non_biogenic,2023-01-01T00:00:00Z,639958.4,p,Stryker Creek; US-TX
+epa_ghgrp_power_co2,ghgrp:1000799,co2_non_biogenic,2023-01-01T00:00:00Z,1177854.4,p,Sugar Creek Generating Station; US-IN
+epa_ghgrp_power_co2,ghgrp:1000498,co2_non_biogenic,2023-01-01T00:00:00Z,36003.6,p,Summit Lake; US-IA
+epa_ghgrp_power_co2,ghgrp:1000222,co2_non_biogenic,2023-01-01T00:00:00Z,78104.2,p,Sumpter Plant; US-MI
+epa_ghgrp_power_co2,ghgrp:1011465,co2_non_biogenic,2023-01-01T00:00:00Z,22930.3,p,Sun Peak Generating Station; US-NV
+epa_ghgrp_power_co2,ghgrp:1000237,co2_non_biogenic,2023-01-01T00:00:00Z,287658.8,p,Sundance Power Plant; US-AZ
+epa_ghgrp_power_co2,ghgrp:1000102,co2_non_biogenic,2023-01-01T00:00:00Z,1081158.3,p,Sunrise Power Company; US-CA
+epa_ghgrp_power_co2,ghgrp:1001549,co2_non_biogenic,2023-01-01T00:00:00Z,1521036.8,p,Sutherland; US-IA
+epa_ghgrp_power_co2,ghgrp:1000298,co2_non_biogenic,2023-01-01T00:00:00Z,151078.6,p,Sylvarena Generating Plant; US-MS
+epa_ghgrp_power_co2,ghgrp:1000996,co2_non_biogenic,2023-01-01T00:00:00Z,1355314.2,p,T C Ferguson Power Plant; US-TX
+epa_ghgrp_power_co2,ghgrp:1006210,co2_non_biogenic,2023-01-01T00:00:00Z,27923.1,p,T J Labbe Electric Generating Station; US-LA
+epa_ghgrp_power_co2,ghgrp:1002818,co2_non_biogenic,2023-01-01T00:00:00Z,715454.1,p,TREASURE COAST ENERGY CENTER; US-FL
+epa_ghgrp_power_co2,ghgrp:1000446,co2_non_biogenic,2023-01-01T00:00:00Z,1080316.3,p,TS Power Plant; US-NV
+epa_ghgrp_power_co2,ghgrp:1001383,co2_non_biogenic,2023-01-01T00:00:00Z,614356.9,p,Tait Electric Generating Station; US-OH
+epa_ghgrp_power_co2,ghgrp:1005807,co2_non_biogenic,2023-01-01T00:00:00Z,333713.7,p,Talbot Energy Facility; US-GA
+epa_ghgrp_power_co2,ghgrp:1001604,co2_non_biogenic,2023-01-01T00:00:00Z,105624.5,p,Teche Power Station; US-LA
+epa_ghgrp_power_co2,ghgrp:1013187,co2_non_biogenic,2023-01-01T00:00:00Z,61424.4,p,Tejas Power Generation; US-TX
+epa_ghgrp_power_co2,ghgrp:1011554,co2_non_biogenic,2023-01-01T00:00:00Z,3061441.7,p,Temple Power Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1001303,co2_non_biogenic,2023-01-01T00:00:00Z,1660868.6,p,Tenaska Frontier Generation Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1001331,co2_non_biogenic,2023-01-01T00:00:00Z,1261649.8,p,Tenaska Gateway Generating Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1001302,co2_non_biogenic,2023-01-01T00:00:00Z,132795.3,p,Tenaska Georgia Generating Station; US-GA
+epa_ghgrp_power_co2,ghgrp:1000059,co2_non_biogenic,2023-01-01T00:00:00Z,2199237.3,p,Tenaska Kiamichi Generating Station; US-OK
+epa_ghgrp_power_co2,ghgrp:1001394,co2_non_biogenic,2023-01-01T00:00:00Z,1067999.6,p,Tenaska Lindsay Hill; US-AL
+epa_ghgrp_power_co2,ghgrp:1000818,co2_non_biogenic,2023-01-01T00:00:00Z,1527889.6,p,Tenaska Virginia Generating Station; US-VA
+epa_ghgrp_power_co2,ghgrp:1013277,co2_non_biogenic,2023-01-01T00:00:00Z,2413989.8,p,Tenaska Westmoreland Generating Station; US-PA
+epa_ghgrp_power_co2,ghgrp:1007144,co2_non_biogenic,2023-01-01T00:00:00Z,37179.5,p,Terry Bundy Generating Station; US-NE
+epa_ghgrp_power_co2,ghgrp:1000504,co2_non_biogenic,2023-01-01T00:00:00Z,1227296.6,p,Texas City Cogeneration; US-TX
+epa_ghgrp_power_co2,ghgrp:1001140,co2_non_biogenic,2023-01-01T00:00:00Z,748163.0,p,Theodore Cogeneration; US-AL
+epa_ghgrp_power_co2,ghgrp:1000801,co2_non_biogenic,2023-01-01T00:00:00Z,3429508.3,p,Thomas A. Smith Energy Facility; US-GA
+epa_ghgrp_power_co2,ghgrp:1001433,co2_non_biogenic,2023-01-01T00:00:00Z,192808.4,p,Thomas Fitzhugh; US-AR
+epa_ghgrp_power_co2,ghgrp:1000716,co2_non_biogenic,2023-01-01T00:00:00Z,5926916.9,p,Thomas Hill Energy Center; US-MO
+epa_ghgrp_power_co2,ghgrp:1014605,co2_non_biogenic,2023-01-01T00:00:00Z,1346411.9,p,Three Rivers Energy Center; US-IL
+epa_ghgrp_power_co2,ghgrp:1001137,co2_non_biogenic,2023-01-01T00:00:00Z,441557.8,p,Tiger Bay Cogeneration Facility; US-FL
+epa_ghgrp_power_co2,ghgrp:1006768,co2_non_biogenic,2023-01-01T00:00:00Z,43078.2,p,Tilton Power Station; US-IL
+epa_ghgrp_power_co2,ghgrp:1001301,co2_non_biogenic,2023-01-01T00:00:00Z,629933.5,p,Tiverton Power; US-RI
+epa_ghgrp_power_co2,ghgrp:1001043,co2_non_biogenic,2023-01-01T00:00:00Z,2816675.8,p,Tolk Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1004420,co2_non_biogenic,2023-01-01T00:00:00Z,696.3,p,Tom G.Smith Power Plant; US-FL
+epa_ghgrp_power_co2,ghgrp:1014434,co2_non_biogenic,2023-01-01T00:00:00Z,397897.1,p,"Topaz Generating, LLC; US-TX"
+epa_ghgrp_power_co2,ghgrp:1007549,co2_non_biogenic,2023-01-01T00:00:00Z,1668711.3,p,Tracy; US-NV
+epa_ghgrp_power_co2,ghgrp:1007312,co2_non_biogenic,2023-01-01T00:00:00Z,384024.1,p,Tracy Combined Cycle Power Plant; US-CA
+epa_ghgrp_power_co2,ghgrp:1000679,co2_non_biogenic,2023-01-01T00:00:00Z,1075.2,p,Trenton Channel; US-MI
+epa_ghgrp_power_co2,ghgrp:1013540,co2_non_biogenic,2023-01-01T00:00:00Z,21604.6,p,Tres City Power LLC; US-TX
+epa_ghgrp_power_co2,ghgrp:1013541,co2_non_biogenic,2023-01-01T00:00:00Z,27806.7,p,Tres Port Power LLC; US-TX
+epa_ghgrp_power_co2,ghgrp:1006542,co2_non_biogenic,2023-01-01T00:00:00Z,6940800.8,p,Trimble County; US-KY
+epa_ghgrp_power_co2,ghgrp:1000947,co2_non_biogenic,2023-01-01T00:00:00Z,228062.4,p,Trinidad; US-TX
+epa_ghgrp_power_co2,ghgrp:1006715,co2_non_biogenic,2023-01-01T00:00:00Z,475593.7,p,"Troy Energy, LLC; US-OH"
+epa_ghgrp_power_co2,ghgrp:1000864,co2_non_biogenic,2023-01-01T00:00:00Z,152640.4,p,Tulsa; US-OK
+epa_ghgrp_power_co2,ghgrp:1007159,co2_non_biogenic,2023-01-01T00:00:00Z,2445087.5,p,Turkey Point; US-FL
+epa_ghgrp_power_co2,ghgrp:1001070,co2_non_biogenic,2023-01-01T00:00:00Z,2658342.7,p,Twin Oaks; US-TX
+epa_ghgrp_power_co2,ghgrp:1000800,co2_non_biogenic,2023-01-01T00:00:00Z,5254697.3,p,Union Power Station; US-AR
+epa_ghgrp_power_co2,ghgrp:1006403,co2_non_biogenic,2023-01-01T00:00:00Z,46039.9,p,University Park Energy; US-IL
+epa_ghgrp_power_co2,ghgrp:1000402,co2_non_biogenic,2023-01-01T00:00:00Z,203351.3,p,University of Florida Cogeneration Plant; US-FL
+epa_ghgrp_power_co2,ghgrp:1000910,co2_non_biogenic,2023-01-01T00:00:00Z,870249.2,p,Urquhart; US-SC
+epa_ghgrp_power_co2,ghgrp:1001104,co2_non_biogenic,2023-01-01T00:00:00Z,2075066.0941344,p,V H Braunig; US-TX
+epa_ghgrp_power_co2,ghgrp:1000270,co2_non_biogenic,2023-01-01T00:00:00Z,146424.3,p,Valencia Power Plant; US-NM
+epa_ghgrp_power_co2,ghgrp:1006631,co2_non_biogenic,2023-01-01T00:00:00Z,416539.2,p,Valley (WEPCO); US-WI
+epa_ghgrp_power_co2,ghgrp:1001457,co2_non_biogenic,2023-01-01T00:00:00Z,570637.8,p,Valley Generating Station; US-CA
+epa_ghgrp_power_co2,ghgrp:1001463,co2_non_biogenic,2023-01-01T00:00:00Z,21314.1,p,Valmont; US-CO
+epa_ghgrp_power_co2,ghgrp:1000814,co2_non_biogenic,2023-01-01T00:00:00Z,408961.5,p,Vandolah Power Project; US-FL
+epa_ghgrp_power_co2,ghgrp:1001528,co2_non_biogenic,2023-01-01T00:00:00Z,9173.8,p,Venice; US-IL
+epa_ghgrp_power_co2,ghgrp:1000111,co2_non_biogenic,2023-01-01T00:00:00Z,71015.9,p,Vernon Boulevard; US-NY
+epa_ghgrp_power_co2,ghgrp:1014329,co2_non_biogenic,2023-01-01T00:00:00Z,70074.0,p,Victoria Port II Power LLC; US-TX
+epa_ghgrp_power_co2,ghgrp:1000924,co2_non_biogenic,2023-01-01T00:00:00Z,412883.7,p,Victoria Power Station; US-TX
+epa_ghgrp_power_co2,ghgrp:1000552,co2_non_biogenic,2023-01-01T00:00:00Z,716846.6,p,Virginia City Hybrid Energy Center; US-VA
+epa_ghgrp_power_co2,ghgrp:1006868,co2_non_biogenic,2023-01-01T00:00:00Z,10035914.4,p,W A Parish; US-TX
+epa_ghgrp_power_co2,ghgrp:1006794,co2_non_biogenic,2023-01-01T00:00:00Z,1070594.9,p,W H Sammis; US-OH
+epa_ghgrp_power_co2,ghgrp:1000908,co2_non_biogenic,2023-01-01T00:00:00Z,2336010.1,p,W S Lee; US-SC
+epa_ghgrp_power_co2,ghgrp:1008434,co2_non_biogenic,2023-01-01T00:00:00Z,8211.8,p,WYANDOTTE DEPT MUNI POWER; US-MI
+epa_ghgrp_power_co2,ghgrp:1012853,co2_non_biogenic,2023-01-01T00:00:00Z,243830.6,p,Wabash River Highland Plant; US-IN
+epa_ghgrp_power_co2,ghgrp:1001080,co2_non_biogenic,2023-01-01T00:00:00Z,15319.8,p,Wading River Facility; US-NY
+epa_ghgrp_power_co2,ghgrp:1000069,co2_non_biogenic,2023-01-01T00:00:00Z,91270.3,p,"Wallingford Energy, LLC; US-CT"
+epa_ghgrp_power_co2,ghgrp:1010417,co2_non_biogenic,2023-01-01T00:00:00Z,186214.5,p,"Walnut Creek Energy, LLC.; US-CA"
+epa_ghgrp_power_co2,ghgrp:1000464,co2_non_biogenic,2023-01-01T00:00:00Z,706619.2,p,Walnut Energy Center; US-CA
+epa_ghgrp_power_co2,ghgrp:1000278,co2_non_biogenic,2023-01-01T00:00:00Z,870223.3,p,Walter M. Higgins III Generating Station; US-NV
+epa_ghgrp_power_co2,ghgrp:1001551,co2_non_biogenic,2023-01-01T00:00:00Z,5707750.5,p,Walter Scott Jr. Energy Center; US-IA
+epa_ghgrp_power_co2,ghgrp:1001328,co2_non_biogenic,2023-01-01T00:00:00Z,139256.0,p,"Walton County Power, LLC; US-GA"
+epa_ghgrp_power_co2,ghgrp:1007100,co2_non_biogenic,2023-01-01T00:00:00Z,1148301.6,p,Wansley (7946); US-GA
+epa_ghgrp_power_co2,ghgrp:1010612,co2_non_biogenic,2023-01-01T00:00:00Z,3385203.1,p,Wansley CC; US-GA
+epa_ghgrp_power_co2,ghgrp:1011685,co2_non_biogenic,2023-01-01T00:00:00Z,3133656.5,p,Warren County Power Station; US-VA
+epa_ghgrp_power_co2,ghgrp:1000121,co2_non_biogenic,2023-01-01T00:00:00Z,11033.2,p,Warren F. Sam Beasley Pwr Station; US-DE
+epa_ghgrp_power_co2,ghgrp:1001135,co2_non_biogenic,2023-01-01T00:00:00Z,441928.8,p,Washington County Cogen (Olin); US-AL
+epa_ghgrp_power_co2,ghgrp:1000791,co2_non_biogenic,2023-01-01T00:00:00Z,82406.8,p,"Washington County Power, LLC; US-GA"
+epa_ghgrp_power_co2,ghgrp:1013864,co2_non_biogenic,2023-01-01T00:00:00Z,169330.1,p,Washington Parish Energy Center; US-LA
+epa_ghgrp_power_co2,ghgrp:1000168,co2_non_biogenic,2023-01-01T00:00:00Z,2072589.7,p,Washington Power Generation LLC; US-OH
+epa_ghgrp_power_co2,ghgrp:1000538,co2_non_biogenic,2023-01-01T00:00:00Z,21341.5,p,Waterbury Generation; US-CT
+epa_ghgrp_power_co2,ghgrp:1000911,co2_non_biogenic,2023-01-01T00:00:00Z,1628501.7,p,Wateree; US-SC
+epa_ghgrp_power_co2,ghgrp:1001190,co2_non_biogenic,2023-01-01T00:00:00Z,144064.1,p,Waterford 1 & 2; US-LA
+epa_ghgrp_power_co2,ghgrp:1000106,co2_non_biogenic,2023-01-01T00:00:00Z,2061394.5,p,Waterford Plant; US-OH
+epa_ghgrp_power_co2,ghgrp:1000698,co2_non_biogenic,2023-01-01T00:00:00Z,1837510.1,p,Watson Electric Generating Plant; US-MS
+epa_ghgrp_power_co2,ghgrp:1001522,co2_non_biogenic,2023-01-01T00:00:00Z,1591.6,p,Waukegan; US-IL
+epa_ghgrp_power_co2,ghgrp:1000375,co2_non_biogenic,2023-01-01T00:00:00Z,3966396.6,p,Welsh Power Plant; US-TX
+epa_ghgrp_power_co2,ghgrp:1000249,co2_non_biogenic,2023-01-01T00:00:00Z,211546.9,p,West Campus Cogeneration Facility; US-WI
+epa_ghgrp_power_co2,ghgrp:1007171,co2_non_biogenic,2023-01-01T00:00:00Z,7140630.3,p,West County Energy Center; US-FL
+epa_ghgrp_power_co2,ghgrp:1011543,co2_non_biogenic,2023-01-01T00:00:00Z,882742.8,p,West Deptford Energy Station; US-NJ
+epa_ghgrp_power_co2,ghgrp:1001180,co2_non_biogenic,2023-01-01T00:00:00Z,168035.9,p,West Gardner Generating Station; US-KS
+epa_ghgrp_power_co2,ghgrp:1000109,co2_non_biogenic,2023-01-01T00:00:00Z,717026.5,p,West Lorain; US-OH
+epa_ghgrp_power_co2,ghgrp:1000985,co2_non_biogenic,2023-01-01T00:00:00Z,136083.6,p,West Marinette; US-WI
+epa_ghgrp_power_co2,ghgrp:1000117,co2_non_biogenic,2023-01-01T00:00:00Z,463916.8,p,"West Valley Power, LLC; US-UT"
+epa_ghgrp_power_co2,ghgrp:1001404,co2_non_biogenic,2023-01-01T00:00:00Z,870174.7,p,Westbrook Energy Center; US-ME
+epa_ghgrp_power_co2,ghgrp:1008459,co2_non_biogenic,2023-01-01T00:00:00Z,2686854.4,p,Westlake US 2 LLC; US-LA
+epa_ghgrp_power_co2,ghgrp:1000986,co2_non_biogenic,2023-01-01T00:00:00Z,3015141.0,p,Weston; US-WI
+epa_ghgrp_power_co2,ghgrp:1001371,co2_non_biogenic,2023-01-01T00:00:00Z,64372.0,p,Wheatland Generating Facility LLC; US-IN
+epa_ghgrp_power_co2,ghgrp:1001002,co2_non_biogenic,2023-01-01T00:00:00Z,3947941.1,p,White Bluff; US-AR
+epa_ghgrp_power_co2,ghgrp:1001292,co2_non_biogenic,2023-01-01T00:00:00Z,284835.6,p,Whitewater Generating Station; US-WI
+epa_ghgrp_power_co2,ghgrp:1005667,co2_non_biogenic,2023-01-01T00:00:00Z,24663.1,p,Whitewater Valley; US-IN
+epa_ghgrp_power_co2,ghgrp:1013046,co2_non_biogenic,2023-01-01T00:00:00Z,1650822.6,p,Wildcat Point Generation Facility; US-MD
+epa_ghgrp_power_co2,ghgrp:1000936,co2_non_biogenic,2023-01-01T00:00:00Z,665385.7,p,Wilkes Power Plant; US-TX
+epa_ghgrp_power_co2,ghgrp:1001615,co2_non_biogenic,2023-01-01T00:00:00Z,52552.1,p,William F Wyman; US-ME
+epa_ghgrp_power_co2,ghgrp:1000912,co2_non_biogenic,2023-01-01T00:00:00Z,2007892.1,p,Williams; US-SC
+epa_ghgrp_power_co2,ghgrp:1000542,co2_non_biogenic,2023-01-01T00:00:00Z,45651.4,p,Winchester Power Park; US-TX
+epa_ghgrp_power_co2,ghgrp:1008028,co2_non_biogenic,2023-01-01T00:00:00Z,2881957.6,p,Winyah; US-SC
+epa_ghgrp_power_co2,ghgrp:1000098,co2_non_biogenic,2023-01-01T00:00:00Z,1277796.2,p,"Wise County Power Company, LLC; US-TX"
+epa_ghgrp_power_co2,ghgrp:1001401,co2_non_biogenic,2023-01-01T00:00:00Z,45672.7,p,Wolf Hills Energy; US-VA
+epa_ghgrp_power_co2,ghgrp:1001334,co2_non_biogenic,2023-01-01T00:00:00Z,1262264.1,p,"Wolf Hollow I, LP; US-TX"
+epa_ghgrp_power_co2,ghgrp:1013006,co2_non_biogenic,2023-01-01T00:00:00Z,2583363.2,p,Wolf Hollow II; US-TX
+epa_ghgrp_power_co2,ghgrp:1012054,co2_non_biogenic,2023-01-01T00:00:00Z,1440215.4,p,Woodbridge Energy Center; US-NJ
+epa_ghgrp_power_co2,ghgrp:1001107,co2_non_biogenic,2023-01-01T00:00:00Z,148164.3,p,Woodland Generation Station; US-CA
+epa_ghgrp_power_co2,ghgrp:1001085,co2_non_biogenic,2023-01-01T00:00:00Z,182158.4,p,Woodsdale; US-OH
+epa_ghgrp_power_co2,ghgrp:1001337,co2_non_biogenic,2023-01-01T00:00:00Z,35724.8,p,Worthington Generation; US-IN
+epa_ghgrp_power_co2,ghgrp:1000050,co2_non_biogenic,2023-01-01T00:00:00Z,792939.7,p,Wygen I; US-WY
+epa_ghgrp_power_co2,ghgrp:1000465,co2_non_biogenic,2023-01-01T00:00:00Z,804599.3,p,Wygen II; US-WY
+epa_ghgrp_power_co2,ghgrp:1000528,co2_non_biogenic,2023-01-01T00:00:00Z,867860.2,p,Wygen III; US-WY
+epa_ghgrp_power_co2,ghgrp:1001028,co2_non_biogenic,2023-01-01T00:00:00Z,2215552.2,p,Wyodak; US-WY
+epa_ghgrp_power_co2,ghgrp:1009168,co2_non_biogenic,2023-01-01T00:00:00Z,81020.6,p,YUMA COGENERATION ASSOCIATES; US-AZ
+epa_ghgrp_power_co2,ghgrp:1001511,co2_non_biogenic,2023-01-01T00:00:00Z,1305566.7,p,Yates; US-GA
+epa_ghgrp_power_co2,ghgrp:1000071,co2_non_biogenic,2023-01-01T00:00:00Z,3562790.2,p,York Energy Center; US-PA
+epa_ghgrp_power_co2,ghgrp:1001205,co2_non_biogenic,2023-01-01T00:00:00Z,1730.5,p,Yorktown Power Station; US-VA
+epa_ghgrp_power_co2,ghgrp:1000123,co2_non_biogenic,2023-01-01T00:00:00Z,28642.7,p,Yuba City Energy Center; US-CA
+epa_ghgrp_power_co2,ghgrp:1001424,co2_non_biogenic,2023-01-01T00:00:00Z,149042.3,p,Yucca Power Plant; US-AZ
+epa_ghgrp_power_co2,ghgrp:1001308,co2_non_biogenic,2023-01-01T00:00:00Z,2179508.5,p,Zeeland Generating Station; US-MI
+epa_ghgrp_power_co2,ghgrp:1000805,co2_non_biogenic,2023-01-01T00:00:00Z,188909.9,p,Zion Energy Center; US-IL

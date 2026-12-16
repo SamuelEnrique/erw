@@ -1,0 +1,40 @@
+# Chain 920, q342: How full are Norway's hydropower lakes going into this winter, against the usual?
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Careful: NVE, Norway's reservoir statistics: the whole country's filling share, percent of the reservoirs' capacity, in ISO week 42 of each year held (1995 to 2026); 2026-10-18 is the newest week held. The mean includes 2026 itself.
+# nve_norway_reservoirs_weekly: Retrieved: 20261024T182250Z (UTC) by warehouse/connectors/nve_norway_reservoirs.py; the answer retrieved 2026-10-24T17:57:48Z
+# nve_norway_reservoirs_weekly: Source: nve:magasinstatistikk NVE, reservoir statistics (magasinstatistikk), https://api.nve.no/doc/magasinstatistikk/
+# nve_norway_reservoirs_weekly: File holds 44793 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,1995-10-22T00:00:00Z,94.763875,wk,1995
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,1996-10-20T00:00:00Z,63.75397,wk,1996
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,1997-10-19T00:00:00Z,89.83243,wk,1997
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,1998-10-18T00:00:00Z,88.86439,wk,1998
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,1999-10-24T00:00:00Z,88.517016,wk,1999
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2000-10-22T00:00:00Z,93.73971,wk,2000
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2001-10-21T00:00:00Z,87.0737,wk,2001
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2002-10-20T00:00:00Z,75.81227,wk,2002
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2003-10-19T00:00:00Z,71.63529,wk,2003
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2004-10-17T00:00:00Z,79.831254,wk,2004
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2005-10-23T00:00:00Z,87.103736,wk,2005
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2006-10-22T00:00:00Z,64.18634,wk,2006
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2007-10-21T00:00:00Z,91.5917,wk,2007
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2008-10-19T00:00:00Z,83.5025,wk,2008
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2009-10-18T00:00:00Z,86.663324,wk,2009
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2010-10-24T00:00:00Z,68.74716,wk,2010
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2011-10-23T00:00:00Z,87.4213,wk,2011
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2012-10-21T00:00:00Z,89.890313,wk,2012
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2013-10-20T00:00:00Z,74.64528,wk,2013
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2014-10-19T00:00:00Z,78.73509,wk,2014
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2015-10-18T00:00:00Z,89.86103,wk,2015
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2016-10-23T00:00:00Z,80.57332,wk,2016
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2017-10-22T00:00:00Z,86.243516,wk,2017
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2018-10-21T00:00:00Z,81.331587,wk,2018
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2019-10-20T00:00:00Z,80.820346,wk,2019
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2020-10-18T00:00:00Z,93.35173,wk,2020
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2021-10-24T00:00:00Z,68.32935,wk,2021
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2022-10-23T00:00:00Z,75.35362,wk,2022
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2023-10-22T00:00:00Z,85.99374,wk,2023
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2024-10-20T00:00:00Z,82.048154,wk,2024
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2025-10-19T00:00:00Z,80.82479,wk,2025
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2026-10-18T00:00:00Z,69.25853,wk,2026
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2026-10-18T00:00:00Z,69.25853,now,2026-10-18
