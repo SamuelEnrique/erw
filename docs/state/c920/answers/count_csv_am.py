@@ -267,7 +267,8 @@ def q734():
             per1000.append((wh / 1000, r["event_id"]))
     put("q734", "single_figures", len(one)); put("q734", "per1000_figures", len(per1000))
     lo = min(one); hi = max(one)
-    put("q734", "lowest_wh", lo[0]); put("q734", "lowest_id", lo[1]); put("q734", "highest_wh", hi[0]); put("q734", "highest_id", hi[1])
+    put("q734", "lowest_wh", lo[0]); put("q734", "highest_wh", hi[0]); put("q734", "highest_id", hi[1])
+    put("q734", "lowest_ids", ",".join(sorted(i for wh, i in one if wh == lo[0])))   # two figures tie at the lowest
     for wh, i in per1000:
         put("q734", f"wh_per_inference_{i}", wh)
 
