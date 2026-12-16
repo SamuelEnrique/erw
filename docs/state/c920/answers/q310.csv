@@ -1,5 +1,5 @@
 # Chain 920, q310: Is the country building new gas power plants again: how much gas capacity is planned for 2027 to 2030, against what switched on from 2021 to 2026?
-# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:03:17Z
+# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:12:13Z
 # Careful: EIA-860M, vintage 2026-10: units whose energy source is natural gas, nameplate MW. Switched on: units of the operating list that began in 2021 to 2026 (2026 to 2026-10); units since retired are not in that list. Planned: units not yet running whose planned start, as the owner reported it, falls in 2027 to 2030, with those under construction. Plans slip and are dropped, and projects not yet reported to EIA are not in the list, so the later years are a floor of what may come and a ceiling of what is firm.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py

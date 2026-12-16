@@ -1,5 +1,5 @@
 # Chain 920, q308: Do businesses pay less than homes for natural gas, and in how many states?
-# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:03:16Z
+# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:12:13Z
 # Careful: EIA, natural gas prices delivered to residential and commercial consumers by state, USD per thousand cubic feet, each month of 2025; the year's price of each is weighted by that sector's own monthly volumes (figures 'wr' and 'wc'), since homes buy most of their gas in winter. Commercial is shops, offices, schools and hospitals; factories are industrial and not counted. A state whose price is withheld in any month is left out.
 # eia_gas_prices_state_monthly: Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30
 # eia_gas_prices_state_monthly: Source: eia:natural-gas/pri/sum U.S. Energy Information Administration, Natural Gas Monthly, prices by state (API v2, route natural-gas/pri/sum), https://www.eia.gov/naturalgas/monthly/

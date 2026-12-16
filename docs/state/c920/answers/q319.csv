@@ -1,5 +1,5 @@
 # Chain 920, q319: Do American planes burn more jet fuel in December, the month of holiday flights, than in an ordinary month?
-# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:03:17Z
+# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:12:13Z
 # Careful: EIA, US product supplied of kerosene-type jet fuel, thousand barrels a day, by month (product supplied is the fuel that leaves the country's refineries, terminals and imports for use: a measure of use, airlines' and the military's together). Each complete year from 2017; 2020 and 2021 were the pandemic's.
 # eia_product_supplied_monthly: Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19
 # eia_product_supplied_monthly: Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/

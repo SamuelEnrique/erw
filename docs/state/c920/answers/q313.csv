@@ -1,5 +1,5 @@
 # Chain 920, q313: How much electricity do the country's trains, subways and trams buy, and in which states?
-# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:03:17Z
+# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:12:13Z
 # Careful: EIA-861M, retail sales to the transportation sector (electrified rail: subways, commuter and light rail, trams), MWh, 2025, by state. Electric cars charged at home or at a business are counted in those sectors, not here. A state with no sales row in any month is left out.
 # eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

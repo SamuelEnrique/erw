@@ -1,5 +1,5 @@
 # Chain 920, q320: How much of what American homes use do their own rooftop panels make, state by state?
-# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:03:17Z
+# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:12:13Z
 # Careful: EIA's estimate of small-scale solar generation by state (EIA-923's 'DPV': panels under 1 MW, on homes and on businesses' roofs together; the table does not part them), 2025, against electricity sold to homes by the state's utilities and suppliers in 2025. Panels on homes alone would be a smaller share; and power a home makes and uses itself is not in the sales, so this is a share of homes' purchases, not of all they use.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

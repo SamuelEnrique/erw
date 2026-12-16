@@ -1,5 +1,5 @@
 # Chain 920, q317: Which large utility's customers spent the most hours without power in 2025?
-# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:03:17Z
+# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:12:13Z
 # Careful: EIA-861, reliability, 2025: SAIDI by the IEEE standard, the average customer's minutes without power in the year, with major event days (big storms) and without. A large utility here is a utility's service in one state with at least 500,000 customers; a utility serving several states counts each apart. Only utilities that report by the IEEE standard are in it.
 # eia861_utility_reliability: Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)
 # eia861_utility_reliability: Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

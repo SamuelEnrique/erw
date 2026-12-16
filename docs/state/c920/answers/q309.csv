@@ -1,5 +1,5 @@
 # Chain 920, q309: Do homes of a co-op pay bigger electricity bills than other homes, although their kilowatt-hour is cheaper?
-# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:03:16Z
+# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:12:13Z
 # Careful: EIA-861, 2025, residential, bundled service, co-ops against investor-owned utilities. The bill is a year's revenue over the number of residential customers, divided by 12: the average month, every charge included. Price is revenue over sales. The national figures mix states; the comparison that holds is within each state with both, given beside.
 # eia861_utility_sales: Retrieved: 20261023T002436Z (UTC) by warehouse/connectors/eia861_sales.py
 # eia861_utility_sales: Source: eia:eia861 U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Sales_Ult_Cust), https://www.eia.gov/electricity/data/eia861/

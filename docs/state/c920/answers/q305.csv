@@ -1,5 +1,5 @@
 # Chain 920, q305: On last winter's coldest days, how much of New England's power came from burning oil?
-# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:03:16Z
+# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:12:13Z
 # Careful: Asked by the day, answered by the month: EIA-930's hourly generation by source in the warehouse (eia930_region_fuel_hourly) holds coal, gas, nuclear, hydro, wind, solar, storage and 'other', and no oil column, so oil on a single day is not held. EIA's monthly net generation by state (EIA-923), the six New England states summed (CT, MA, ME, NH, RI, VT): oil ('PET', petroleum liquids and coke) over all sources. Power made in the six states, not what they use: they also buy from New York and Canada. Months with every state reported.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

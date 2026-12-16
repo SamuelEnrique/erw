@@ -612,10 +612,46 @@ def main():
                 rows.append(row(T1, b.entity, "customers", b.ts_utc, b.value, f"c_{s_}_{y}", k[2]))
             spec += [["sum", f"mwh_{s_}_{y}", f"s_{s_}_{y}"], ["mean", f"acc_{s_}_{y}", f"c_{s_}_{y}"], ["ratio", f"per_{s_}_{y}", f"mwh_{s_}_{y}", f"acc_{s_}_{y}"]]
         spec += [["pct", f"pct_{s_}", f"mwh_{s_}_2025", f"mwh_{s_}_2010"], ["pct", f"per_pct_{s_}", f"per_{s_}_2025", f"per_{s_}_2010"]]
+        k15 = [(s_, "RES", m_) for m_ in mm12(2015)]
+        if s_ != "US" and all(k in SAL and k in CUS for k in k15):
+            for k in k15:
+                a, b = SAL[k], CUS[k]
+                rows.append(row(T1, a.entity, "retail_sales", a.ts_utc, a.value, f"s_{s_}_2015", k[2]))
+                rows.append(row(T1, b.entity, "customers", b.ts_utc, b.value, f"c_{s_}_2015", k[2]))
+            spec += [["sum", f"mwh_{s_}_2015", f"s_{s_}_2015"], ["mean", f"acc_{s_}_2015", f"c_{s_}_2015"], ["ratio", f"per_{s_}_2015", f"mwh_{s_}_2015", f"acc_{s_}_2015"],
+                     ["pct", f"per_pct15_{s_}", f"per_{s_}_2025", f"per_{s_}_2015"]]
+    # the US each year from the first with every month held: use a home, and the year's bill a home (the price weighted by each month's sales)
+    T8 = "eia_retail_electricity_prices"
+    ep = read(T8, usecols=["entity", "variable", "ts_utc", "value"])
+    ep = ep[ep.entity == "eia:retail_price:US:RES"].assign(m=lambda x: x.ts_utc.str[:7]).drop_duplicates("m").set_index("m")
+    yus = [y for y in range(2001, 2026) if all(("US", "RES", m_) in SAL and ("US", "RES", m_) in CUS and CUS[("US", "RES", m_)].value > 0 and m_ in ep.index for m_ in mm12(y))]
+    for y in yus:
+        if y in (2010, 2025):
+            continue
+        for m_ in mm12(y):
+            a, b = SAL[("US", "RES", m_)], CUS[("US", "RES", m_)]
+            rows.append(row(T1, a.entity, "retail_sales", a.ts_utc, a.value, f"s_US_{y}", m_))
+            rows.append(row(T1, b.entity, "customers", b.ts_utc, b.value, f"c_US_{y}", m_))
+        spec += [["sum", f"mwh_US_{y}", f"s_US_{y}"], ["mean", f"acc_US_{y}", f"c_US_{y}"], ["ratio", f"per_US_{y}", f"mwh_US_{y}", f"acc_US_{y}"]]
+    for y in yus:
+        for m_ in mm12(y):
+            e0 = ep.loc[m_]; rows.append(row(T8, "eia:retail_price:US:RES", "retail_price", e0.ts_utc, e0.value, f"p_US_{y}", m_))
     f = answer("q318", "In how many states do homes buy less electricity than in 2010?", "", spec, rows, [T1],
-               "EIA-861M, residential retail sales and accounts by state, the twelve months of 2010 against 2025. The total moves with the number of homes and with the weather of each year "
+               "EIA-861M, residential retail sales and accounts by state, the twelve months of 2010 against 2025, and 2015 by state; the US each year with every month held, with the year's bill a home "
+               "(each month's sales times its price, over the year's average accounts) and the price weighted by sales (figures cents_US_ and bill_US_). The total moves with the number of homes and with the weather of each year "
                "(2010 had a hot summer and a cold winter in much of the country); each home's use is the total over the year's average number of accounts.")
     g = A["q318"]["figures"]
+    byr = {}
+    for x in rows:
+        byr.setdefault(x["role"], {})[x["label"]] = x["value"]
+    for y in yus:
+        sv, pv_ = byr[f"s_US_{y}"], byr[f"p_US_{y}"]
+        g[f"cents_US_{y}"] = sum(sv[m_] * pv_[m_] for m_ in sv) / sum(sv.values()) / 10
+        g[f"bill_US_{y}"] = sum(sv[m_] * pv_[m_] for m_ in sv) / f[f"acc_US_{y}"]
+    g["years_us"] = f"{yus[0]} to {yus[-1]}"
+    g["per_min_year"] = min(yus, key=lambda y: f[f"per_US_{y}"]); g["per_max_year"] = max(yus, key=lambda y: f[f"per_US_{y}"])
+    p15 = [s_ for s_ in STATES if f"per_pct15_{s_}" in f]
+    g["n_less_per_home_2015"] = sum(1 for s_ in p15 if f[f"per_pct15_{s_}"] < 0); g["n_states_2015"] = len(p15)
     s8 = [s_ for s_ in okr if s_ != "US"]
     less = sorted([s_ for s_ in s8 if f[f"pct_{s_}"] < 0], key=lambda s_: f[f"pct_{s_}"])
     lessp = [s_ for s_ in s8 if f[f"per_pct_{s_}"] < 0]
@@ -676,7 +712,7 @@ def main():
     rk = sorted([s_ for s_ in okd if s_ != "US"], key=lambda s_: -f[f"share_{s_}"])
     g.update({"rank": ",".join(rk), "n_states": len(rk), "n_over_10": sum(1 for s_ in rk if f[f"share_{s_}"] >= 10)})
     A["q320"]["sentence"] = (f"In 2025 small rooftop panels made {f['dpv_US'] / 1e6:,.0f} million MWh, as much as {f['share_US']:.1f}% of what the country's homes bought; {rk[0]} {f[f'share_{rk[0]}']:.0f}%, "
-                             f"{rk[1]} {f[f'share_{rk[1]}']:.0f}%, {rk[2]} {f[f'share_{rk[2]}']:.0f}%. In {g['n_over_10']} states it passed 10%. The panels include businesses' roofs.")
+                             f"{rk[1]} {f[f'share_{rk[1]}']:.0f}%, {rk[2]} {f[f'share_{rk[2]}']:.0f}%. In {g['n_over_10']} (states and DC) it passed 10%. The panels include businesses' roofs.")
 
     # ================= write
     meta = {}
