@@ -66,10 +66,14 @@ def connwait():
          "yMax": 60, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20"}, {"v": 40, "label": "40"}, {"v": 60, "label": "60"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "months, the median wait:"},   # " months" after the figure wrapped it into the title
          "holdRow": 1,
-         "notes": [{"i": 0, "dx": 0, "dy": -60, "tone": "cardinal", "series": 0, "anchor": "left", "text": ["Batteries"]},
-                   {"i": 2, "dx": 0, "dy": -60, "tone": "ink", "series": 0, "anchor": "left", "text": ["Gas plants"]}],
+         "notes": [{"i": 0, "dx": -80, "dy": -45, "tone": "cardinal", "series": 0, "anchor": "left", "text": ["Batteries:", f"{md['Battery_2016_2020']:.0f} months,", f"then {md['Battery_2021_2025']:.0f}"]},
+                   {"i": 2, "dx": -80, "dy": -45, "tone": "ink", "series": 0, "anchor": "left", "text": ["Gas plants:", f"{md['Gas_2016_2020']:.0f} months,", f"then {md['Gas_2021_2025']:.0f}"]}],   # narrow, each over its own short bar: wide notes met the tall bar or the header
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, tickerIn=True, yMax=80,
+                               yTicks=[{"v": v, "label": ""} for v in (0, 20, 40, 60, 80)],   # the bars carry their figures; inside labels met the first bar
+                               notes=[{"i": 0, "dx": -90, "dy": -60, "tone": "cardinal", "series": 0, "anchor": "left", "text": ["Batteries:", f"{md['Battery_2016_2020']:.0f} months,", f"then {md['Battery_2021_2025']:.0f}"]},
+                                      {"i": 2, "dx": -90, "dy": -60, "tone": "ink", "series": 0, "anchor": "left", "text": ["Gas plants:", f"{md['Gas_2016_2020']:.0f} months,", f"then {md['Gas_2021_2025']:.0f}"]}]),
+                    "x": SQ},
          "facts": {"question": "q735", "median_months": md, "projects": {g: len(W[g]) for g in groups}}})
     # the run: the share of each group that had waited longer than each number of months
     N = list(range(0, 121, 6))
@@ -77,6 +81,9 @@ def connwait():
     i48 = N.index(48)
     same("connwait_run: said: more than 48 months, 56% of the later batteries against 20% of the earlier",
          (round(share["Battery_2021_2025"][i48]), round(share["Battery_2016_2020"][i48])), (56, 20))
+    i72 = N.index(72)
+    same("connwait_run: said (Reel): more than 72 months, 23% of the later batteries against none of the earlier",
+         (round(share["Battery_2021_2025"][i72]), share["Battery_2016_2020"][i72]), (23, 0.0))
     S.CHECKS.append("note connwait_run: " + str({g: [round(x) for x in share[g]] for g in ("Battery_2016_2020", "Battery_2021_2025")}))
     put({"id": "connwait_run", "kind": "run",
          "title": "Share of US batteries that waited longer than each number of months to connect",
@@ -90,7 +97,10 @@ def connwait():
          "endWords": [f"Longer than 4 years: {share['Battery_2021_2025'][i48]:.0f}%", f"against {share['Battery_2016_2020'][i48]:.0f}% for 2016 to 2020"],
          "endAt": {"px": 0.98, "py": 0.04},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, endAt={"px": 0.98, "py": 0.06}, ref={"v": 50, "label": ""},
+                               endWords=[f"Longer than 4 years: {share['Battery_2021_2025'][i48]:.0f}%,", f"against {share['Battery_2016_2020'][i48]:.0f}% for 2016 to 2020.", "", "", "",
+                                         f"Longer than 6 years: {share['Battery_2021_2025'][i72]:.0f}%,", "against none for 2016 to 2020"]),
+                    "x": SQ},
          "facts": {"question": "q735", "share_waited_longer_pct": {g: dict(zip(N, share[g])) for g in groups}}})
 
 
@@ -123,21 +133,48 @@ def outlook():
     same("outlook: said: the US 4,069 TWh in 2025, 4,290 in 2030 (5.4%), 5,575 in 2050",
          (round(path["uspath"][2025]), round(path["uspath"][2030]), round(100 * (path["uspath"][2030] / path["uspath"][2025] - 1), 1), round(path["uspath"][2050])),
          (4069, 4290, 5.4, 5575))
+    ORG = {"Western Electricity Coordinating Council": "WECC", "SERC Reliability Corporation": "SERC", "Northeast Power Coordinating Council": "NPCC",
+           "Southwest Power Pool": "SPP", "Florida Reliability Coordinating Council": "Florida"}
+    LONG = {"Northwest Power Pool Area": "Northwest", "New York City and Long Island": "New York City"}   # the two longest parts
+
+    def short(n):   # the ticker's line of names: the longest full name ran past the frame's edge
+        a, _, b = n.partition(" / ")
+        return ORG.get(a, a) + (" / " + LONG.get(b, b) if b else "")
+    same("outlook: every short name under 33 characters, and every one distinct", (max(len(short(n)) for n in nm.values()) <= 32, len({short(n) for n in nm.values()})), (True, 25))
+    us = path["uspath"]
+    us_words = [f"The US: {us[2025]:,.0f} TWh in 2025,", f"{us[2030]:,.0f} in 2030, up {100 * (us[2030] / us[2025] - 1):.1f}%"]
+    pc = {c: 100 * add[c] / v[c]["2025"] for c in add}
+    fast = max(pc, key=pc.get)
+    same("outlook: said: the Texas region up 9.2%; the fastest WECC / Southwest, 10.3%, as route 1",
+         (round(pc[od[0]], 1), short(nm[fast]), round(pc[fast], 1), nm[fast] == f["top_pct_region"], round(f["top_pct"], 1)),
+         (9.2, "WECC / Southwest", 10.3, True, 10.3))
+    pace_words = [f"Growth: the Texas region {pc[od[0]]:.1f}%;", f"the fastest, the {nm[fast].split(' / ')[1]} region, {pc[fast]:.1f}%"]   # "WECC" means nothing to a stranger
     src = ("Source: EIA's Annual Energy Outlook 2026 via ERW (eia_aeo_emm_regions), Table 54, the Counterfactual Baseline case: electricity "
            "sales to customers by Electricity Market Module region. A projection.")
     put({"id": "outlook_bars", "kind": "bars",
          "title": "Electricity sales added from 2025 to 2030 in EIA's 2026 outlook, by region",
          "titleLines": 3, "source": src + " The 25 regions, the most added first.",
          "rows": [{"label": "", "value": round(add[c], 4), "display": f"{add[c]:.0f}" if k < 2 else "", "tone": "cardinal" if k == 0 else "ink",
-                   "tick": False, "name": nm[c]} for k, c in enumerate(od)],
+                   "tick": False, "name": short(nm[c])} for k, c in enumerate(od)],
          "barYMin": -2, "yMax": 44, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20"}, {"v": 40, "label": "40 TWh"}],
-         "ticker": {"prefix": "+", "decimals": 1, "suffix": " TWh", "series": 0, "words": "by 2030:"},
+         "ticker": {"prefix": "+", "decimals": 0, "suffix": "", "series": 0, "words": "TWh more in 2030 than in 2025:"},
          "holdRow": 0,
          "notes": [{"i": 0, "dx": 40, "dy": 0, "tone": "cardinal", "series": 0, "anchor": "left", "text": ["Texas Reliability Entity region"]},
                    {"i": 1, "dx": 30, "dy": -10, "tone": "ink", "series": 0, "anchor": "left", "text": ["Florida, the next"]},
-                   {"i": 24, "dx": 0, "dy": -150, "tone": "ink", "series": 0, "anchor": "right", "text": ["Two regions fall: New England", "and Southwest Power Pool / North"]}],
+                   {"i": 10, "dx": 0, "dy": -140, "tone": "ink", "series": 0, "anchor": "left", "text": [us_words[0], us_words[1]]},
+                   {"i": 24, "dx": 0, "dy": -100, "tone": "ink", "series": 0, "anchor": "right", "text": ["Two regions fall: New England", "and Southwest Power Pool / North"]}],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3,
+                               notes=[{"i": 0, "dx": 40, "dy": 0, "tone": "cardinal", "series": 0, "anchor": "left", "text": ["Texas Reliability Entity region"]},
+                                      {"i": 1, "dx": 30, "dy": -10, "tone": "ink", "series": 0, "anchor": "left", "text": ["Florida, the next"]},
+                                      {"i": 6, "dx": 0, "dy": -555, "tone": "ink", "series": 0, "anchor": "left", "text": [us_words[0], us_words[1]]},
+                                      {"i": 24, "dx": 0, "dy": -400, "tone": "ink", "series": 0, "anchor": "right", "text": pace_words},
+                                      {"i": 24, "dx": 0, "dy": -185, "tone": "ink", "series": 0, "anchor": "right", "text": ["Two regions fall: New England", "and Southwest Power", "Pool / North"]}]),
+                    "x": dict(SQ, notes=[{"i": 0, "dx": 40, "dy": 0, "tone": "cardinal", "series": 0, "anchor": "left", "text": ["Texas Reliability Entity region"]},
+                                         {"i": 1, "dx": 30, "dy": -10, "tone": "ink", "series": 0, "anchor": "left", "text": ["Florida, the next"]},
+                                         {"i": 6, "dx": 0, "dy": -250, "tone": "ink", "series": 0, "anchor": "left", "text": [us_words[0], us_words[1]]},
+                                         {"i": 24, "dx": 0, "dy": -246, "tone": "ink", "series": 0, "anchor": "right", "text": pace_words},
+                                         {"i": 24, "dx": 0, "dy": -120, "tone": "ink", "series": 0, "anchor": "right", "text": ["Two regions fall: New England", "and Southwest Power Pool / North"]}])},
          "facts": {"question": "q738", "twh_added": {nm[c]: add[c] for c in od}}})
     ys = list(range(2025, 2051))
     put({"id": "outlook_run", "kind": "run",

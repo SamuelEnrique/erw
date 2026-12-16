@@ -10,6 +10,7 @@ ok   connwait: projects, Gas_2021_2025, as route 1: said 100, figure 100
 ok   connwait: said: batteries 50 against 26 months (88 and 15 projects), about twice; gas 45 against 38 (100 and 216): said (50, 26, 88, 15, 1.9, 45, 38, 100, 216), figure (50, 26, 88, 15, 1.9, 45, 38, 100, 216)
 ok   connwait: said: 8 of the 15 early batteries are PJM's; of the 88 later, 37 ERCOT's and 22 CAISO's; none of the 15 waited over 52 months: said (8, 37, 22, True), figure (8, 37, 22, True)
 ok   connwait_run: said: more than 48 months, 56% of the later batteries against 20% of the earlier: said (56, 20), figure (56, 20)
+ok   connwait_run: said (Reel): more than 72 months, 23% of the later batteries against none of the earlier: said (23, 0.0), figure (23, 0.0)
 note connwait_run: {'Battery_2016_2020': [100, 100, 87, 67, 53, 47, 33, 33, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'Battery_2021_2025': [100, 100, 98, 94, 84, 74, 70, 64, 56, 44, 33, 27, 23, 19, 16, 12, 10, 5, 5, 1, 0]}
 ok   outlook: 25 regions, as route 1: said 25, figure 25
 ok   outlook: TWh added, PJM / East, as route 1: said 10.58822600000002, figure 10.588226
@@ -93,3 +94,5 @@ ok   outlook: said: the Texas Reliability Entity region adds the most, 41 TWh, t
 ok   outlook: the two regions that fall, and the next after Texas's: said (['Northeast Power Coordinating Council / New England', 'Southwest Power Pool / North'], True), figure (['Northeast Power Coordinating Council / New England', 'Southwest Power Pool / North'], True)
 ok   outlook: said: the Texas region 446 TWh in 2025, 478 in 2026 (32 of the 41 added by 2030), 487 in 2030, 622 in 2050: said (446, 478, 32, 487, 622), figure (446, 478, 32, 487, 622)
 ok   outlook: said: the US 4,069 TWh in 2025, 4,290 in 2030 (5.4%), 5,575 in 2050: said (4069, 4290, 5.4, 5575), figure (4069, 4290, 5.4, 5575)
+ok   outlook: every short name under 33 characters, and every one distinct: said (True, 25), figure (True, 25)
+ok   outlook: said: the Texas region up 9.2%; the fastest WECC / Southwest, 10.3%, as route 1: said (9.2, 'WECC / Southwest', 10.3, True, 10.3), figure (9.2, 'WECC / Southwest', 10.3, True, 10.3)

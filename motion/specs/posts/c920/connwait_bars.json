@@ -68,24 +68,28 @@
  "notes": [
   {
    "i": 0,
-   "dx": 0,
-   "dy": -60,
+   "dx": -80,
+   "dy": -45,
    "tone": "cardinal",
    "series": 0,
    "anchor": "left",
    "text": [
-    "Batteries"
+    "Batteries:",
+    "26 months,",
+    "then 50"
    ]
   },
   {
    "i": 2,
-   "dx": 0,
-   "dy": -60,
+   "dx": -80,
+   "dy": -45,
    "tone": "ink",
    "series": 0,
    "anchor": "left",
    "text": [
-    "Gas plants"
+    "Gas plants:",
+    "38 months,",
+    "then 45"
    ]
   }
  ],
@@ -95,7 +99,59 @@
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.3,
-   "titleLines": 3
+   "titleLines": 3,
+   "tickerIn": true,
+   "yMax": 80,
+   "yTicks": [
+    {
+     "v": 0,
+     "label": ""
+    },
+    {
+     "v": 20,
+     "label": ""
+    },
+    {
+     "v": 40,
+     "label": ""
+    },
+    {
+     "v": 60,
+     "label": ""
+    },
+    {
+     "v": 80,
+     "label": ""
+    }
+   ],
+   "notes": [
+    {
+     "i": 0,
+     "dx": -90,
+     "dy": -60,
+     "tone": "cardinal",
+     "series": 0,
+     "anchor": "left",
+     "text": [
+      "Batteries:",
+      "26 months,",
+      "then 50"
+     ]
+    },
+    {
+     "i": 2,
+     "dx": -90,
+     "dy": -60,
+     "tone": "ink",
+     "series": 0,
+     "anchor": "left",
+     "text": [
+      "Gas plants:",
+      "38 months,",
+      "then 45"
+     ]
+    }
+   ]
   },
   "x": {
    "scale": 1.08
