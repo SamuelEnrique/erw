@@ -1,0 +1,45 @@
+# Chain 920, q934: By the national lab's estimate, how much cheaper will a new grid battery be to build in 2030 than in 2026?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Careful: The national lab's Annual Technology Baseline (2025 edition), utility-scale four-hour battery, Moderate scenario, overnight capital cost (USD a kW of power, in 2023 dollars); the table holds the R&D case only for batteries.
+# nlr_atb_electricity_costs: Retrieved: 20261021T183100Z (UTC) by warehouse/connectors/nlr_atb_costs.py
+# nlr_atb_electricity_costs: Source: nlr:atb_electricity National Laboratory of the Rockies (NLR, formerly NREL), 2025 Electricity Annual Technology Baseline (ATB) v1.0.0, https://atb.nrel.gov/electricity/
+# nlr_atb_electricity_costs: File holds 95000 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2023-01-01T00:00:00Z,1686.594,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2024-01-01T00:00:00Z,1297.38,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2025-01-01T00:00:00Z,1246.8238410731944,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2026-01-01T00:00:00Z,1196.2676821463888,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2027-01-01T00:00:00Z,1168.2555360781744,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2028-01-01T00:00:00Z,1140.2433900099602,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2029-01-01T00:00:00Z,1112.2312439417458,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2030-01-01T00:00:00Z,1084.2190978735316,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2031-01-01T00:00:00Z,1056.2069518053172,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2032-01-01T00:00:00Z,1028.1948057371028,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2033-01-01T00:00:00Z,1000.1826596688886,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2034-01-01T00:00:00Z,972.1705136006744,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2035-01-01T00:00:00Z,944.1583675324604,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2036-01-01T00:00:00Z,927.4662445958102,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2037-01-01T00:00:00Z,910.7741216591602,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2038-01-01T00:00:00Z,894.0819987225102,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2039-01-01T00:00:00Z,877.3898757858601,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2040-01-01T00:00:00Z,860.69775284921,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2041-01-01T00:00:00Z,844.0056299125599,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2042-01-01T00:00:00Z,827.3135069759101,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2043-01-01T00:00:00Z,810.6213840392601,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2044-01-01T00:00:00Z,793.9292611026101,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2045-01-01T00:00:00Z,777.23713816596,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2046-01-01T00:00:00Z,760.5450152293099,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2047-01-01T00:00:00Z,743.8528922926598,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2048-01-01T00:00:00Z,727.16076935601,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2049-01-01T00:00:00Z,710.4686464193599,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2050-01-01T00:00:00Z,693.7765234827098,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2051-01-01T00:00:00Z,685.4304620143846,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2052-01-01T00:00:00Z,677.0844005460597,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2053-01-01T00:00:00Z,668.7383390777345,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2054-01-01T00:00:00Z,660.3922776094093,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2055-01-01T00:00:00Z,652.0462161410843,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2056-01-01T00:00:00Z,643.7001546727593,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2057-01-01T00:00:00Z,635.3540932044341,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2058-01-01T00:00:00Z,627.008031736109,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2059-01-01T00:00:00Z,618.6619702677839,year,R&D
+nlr_atb_electricity_costs,nlr_atb_2025:battery 4Hr moderate,occ,2060-01-01T00:00:00Z,610.3159087994588,year,R&D

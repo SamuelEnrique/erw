@@ -1,0 +1,830 @@
+{
+ "built": "2026-12-16T21:04:45Z",
+ "tables": {
+  "eia860m_planned_generators": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py",
+   "# Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Planned, Planned_PR (Inventory of Planned Generators as of October 2026; Inventory of Planned Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "# File holds 2328 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860m_retired_generators": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py",
+   "# Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Retired, Retired_PR (Inventory of Retired Generators as of October 2026; Inventory of Retired Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "# File holds 265 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_nuclear_outages_generator_daily": [
+   "# Retrieved: 20261216T185952Z (UTC) by warehouse/connectors/eia_nuclear_outages_generator.py; 1 requests of 98",
+   "# Source: eia:nuclear-outages/generator-nuclear-outages U.S. Energy Information Administration, Status of U.S. Nuclear Outages (API v2), https://www.eia.gov/nuclear/outages/",
+   "# File holds 2157081 rows, one snapshot; the previous file held 2156796 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_interconnection_queue": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T153310Z (UTC) by warehouse/connectors/iso_queues.py via gridstatus 0.36.0 Ercot.get_interconnection_queue",
+   "# Source: ercot:interconnection_queue ERCOT Generation Interconnection Status (GIS) report, https://www.ercot.com/misdownload/servlets/mirDownload?doclookupId=1305373207",
+   "# File holds 1747 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_region_fuel_hourly": [
+   "# Retrieved: 20261216T192504Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)",
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# File holds 6798843 rows, 2018-07-01T04:00:00Z to 2026-12-16T07:00:00Z. Merged by this run: 844640 rows written (2328 new), 5954203 kept from earlier runs; the header's file lines name only this run's files, earlier runs' logs the rest."
+  ],
+  "eia930_ba_wind_solar_hourly": [
+   "# Retrieved: 20261216T192631Z (UTC) by warehouse/connectors/eia930_ba_wind_solar_hourly.py, from the saved six-month files:",
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# File holds 5095930 rows, one snapshot; the previous file held 5094227 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_subba_demand_hourly_2026": [
+   "# Retrieved: 20261128T080246Z (UTC) by warehouse/connectors/eia930_subba.py; 56 requests of 89",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 678568 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_subba_demand_hourly_2025": [
+   "# Retrieved: 20261022T015855Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 723617 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_all_hub_prices_history": [
+   "# Retrieved: 20260926T000958Z (UTC), the newest retrieval of its members (ercot_rtm_hub_prices_2026); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.",
+   "# Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER",
+   "# Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER",
+   "# File holds 3144096 rows, the sum of its members' rows. Columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage, year. Written by warehouse/consolidate.py build from the members the connectors write."
+  ],
+  "spp_curtailment_daily": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T083219Z (UTC) by warehouse/connectors/curtailment.py",
+   "# Source: spp:ver_curtailments VER Curtailments (5-minute, by BAA), https://portal.spp.org/pages/ver-curtailments (files https://portal.spp.org/file-browser-api/download/ver-curtailments)",
+   "# File holds 39264 rows, 2014-03-01T00:00:00Z to 2026-12-15T00:00:00Z. This run wrote 152 rows: 32 new, 120 replacing earlier rows with the same (entity, variable, ts_utc); 39112 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "equity_fundamentals_quarterly": [
+   "# Retrieved: 20261216T034905Z (UTC) by warehouse/connectors/sec_edgar.py",
+   "# Source: sec:edgar U.S. Securities and Exchange Commission (SEC), EDGAR: data.sec.gov/api/xbrl/companyfacts, https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+   "# File holds 155422 rows, one snapshot; the previous file held 155417 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "equity_universe": [
+   "# Retrieved: 20261216T034835Z (UTC) by warehouse/connectors/sec_edgar.py; the tickers file https://www.sec.gov/files/company_tickers_exchange.json (519,124 bytes)",
+   "# Source: sec:edgar U.S. Securities and Exchange Commission (SEC), EDGAR: company_tickers_exchange.json and each company's submissions file, https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+   "# File holds 303 rows, one snapshot; the previous file held 303 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "imf_commodity_prices": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T161115Z (UTC) by warehouse/connectors/imf_pcps.py",
+   "# Source: imf:pcps International Monetary Fund, Primary Commodity Price System (PCPS), monthly prices, https://www.imf.org/en/Research/commodity-prices",
+   "# File holds 760 rows, 2019-01-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 760 rows: 760 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_gas_pipeline_projects": [
+   "# Retrieved: 20261023T071304Z (UTC) by warehouse/connectors/eia_gas_pipeline_projects.py",
+   "# Source: eia:naturalgas:pipeline_projects U.S. Energy Information Administration, natural gas pipeline projects, https://www.eia.gov/naturalgas/data.php",
+   "# File holds 1334 rows, one snapshot; the previous file held 1334 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nlr_atb_electricity_costs": [
+   "# Retrieved: 20261021T183100Z (UTC) by warehouse/connectors/nlr_atb_costs.py",
+   "# Source: nlr:atb_electricity National Laboratory of the Rockies (NLR, formerly NREL), 2025 Electricity Annual Technology Baseline (ATB) v1.0.0, https://atb.nrel.gov/electricity/",
+   "# File holds 95000 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_ieo_projections": [
+   "# Retrieved: 20261023T134653Z (UTC) by warehouse/connectors/eia_ieo.py via the EIA API v2; the pages retrieved 2026-10-23T13:45:18Z to 2026-10-23T13:45:26Z",
+   "# Source: eia:ieo/2023 U.S. Energy Information Administration, International Energy Outlook 2023 (World Energy Projection System), https://www.eia.gov/ieo/",
+   "# File holds 17856 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_aeo_electricity": [
+   "# Retrieved: 20261021T183105Z (UTC) by warehouse/connectors/eia_aeo.py; 24 requests of 40",
+   "# Source: eia:aeo U.S. Energy Information Administration, Annual Energy Outlook 2026 (API v2, route aeo/2026), https://www.eia.gov/outlooks/aeo/",
+   "# File holds 34034 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ferc714_planning_area_forecasts": [
+   "# Retrieved: 20261112T112709Z (UTC) by warehouse/connectors/ferc714_forecasts.py; the file's Last-Modified Tue, 10 Nov 2026 20:43:30 GMT",
+   "# Source: pudl:core_ferc714__yearly_planning_area_demand_forecast Catalyst Cooperative (PUDL), from FERC Form 714, Part 3, Schedule 2 (stable release), https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/core_ferc714__yearly_planning_area_demand_forecast.parquet",
+   "# File holds 67215 rows, one snapshot; the previous file held 67215 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_aeo_emm_regions": [
+   "# Retrieved: 20261023T081725Z (UTC) by warehouse/connectors/eia_aeo_regions.py; 0 requests of 17",
+   "# Source: eia:aeo_regions U.S. Energy Information Administration, Annual Energy Outlook 2026, Table 54 (API v2, route aeo/2026, tableId 62), https://www.eia.gov/outlooks/aeo/",
+   "# File holds 75712 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_transmission_projects": [
+   "# Retrieved: 20261106T052312Z (UTC) by warehouse/connectors/ercot_tpit.py (the workbook retrieved 2026-11-06T05:23:12Z)",
+   "# Source: ercot:tpit Electric Reliability Council of Texas (ERCOT), Transmission Project and Information Tracking, https://www.ercot.com/gridinfo/planning",
+   "# File holds 2203 rows, one snapshot; the previous file held 2122 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q921",
+   "question": "Which state has the most new generating capacity planned to switch on in 2027, and of what kind?",
+   "status": "answered",
+   "sentence": "Texas has 27.0 GW of new generating capacity planned to switch on in 2027, 29% of the 94.3 GW planned across 49 states, more than three times California's 7.8 GW; solar leads it (13.0 GW), then batteries (9.6 GW) and gas (3.0 GW).",
+   "figures": {
+    "generators": 918,
+    "total_mw": 94302.9,
+    "states": 49,
+    "top_state": "TX",
+    "top_state_mw": 26978.5,
+    "top_state_share_pct": 28.60834608479697,
+    "rank1_state": "TX",
+    "rank1_mw": 26978.5,
+    "rank1_lead_kind": "solar",
+    "rank1_lead_kind_mw": 12998.7,
+    "rank2_state": "CA",
+    "rank2_mw": 7795.7,
+    "rank2_lead_kind": "storage",
+    "rank2_lead_kind_mw": 4752.0,
+    "rank3_state": "AZ",
+    "rank3_mw": 6216.6,
+    "rank3_lead_kind": "storage",
+    "rank3_lead_kind_mw": 2954.0,
+    "rank4_state": "OR",
+    "rank4_mw": 3923.0,
+    "rank4_lead_kind": "solar",
+    "rank4_lead_kind_mw": 1971.0,
+    "rank5_state": "CO",
+    "rank5_mw": 3553.4,
+    "rank5_lead_kind": "solar",
+    "rank5_lead_kind_mw": 1284.8,
+    "top_state_natural_gas_mw": 3017.3,
+    "top_state_petroleum_mw": 9.9,
+    "top_state_solar_mw": 12998.7,
+    "top_state_storage_mw": 9579.7,
+    "top_state_wind_mw": 1372.9
+   },
+   "spec": [],
+   "tables": [
+    "eia860m_planned_generators"
+   ],
+   "careful": "EIA-860M (October 2026): every generator planned or under construction with a planned operation date in 2027, nameplate MW, by state and technology group. Plans move: a date is the owner's report, not a promise.",
+   "note": ""
+  },
+  {
+   "id": "q922",
+   "question": "Which state lost the most generating capacity to closures in 2026, and what did it burn?",
+   "status": "answered",
+   "sentence": "Texas closed the most generating capacity in 2026 to October, 1,304 MW, all of it gas, of 2,234 MW closed across 19 states, less than half the 5,710 MW closed in the whole of 2025, when Utah led with 1,690 MW, nearly all coal.",
+   "figures": {
+    "total_mw_2025": 5710.2,
+    "states_2025": 37,
+    "top_state_2025": "UT",
+    "top_state_mw_2025": 1690.3000000000002,
+    "top_state_lead_kind_2025": "coal",
+    "top_state_lead_kind_mw_2025": 1640.0,
+    "kind_biomass_mw_2025": 338.3,
+    "kind_coal_mw_2025": 2626.0,
+    "kind_geothermal_mw_2025": 30.0,
+    "kind_hydro_mw_2025": 27.4,
+    "kind_natural_gas_mw_2025": 1160.8,
+    "kind_other_mw_2025": 90.5,
+    "kind_petroleum_mw_2025": 1076.5,
+    "kind_solar_mw_2025": 10.3,
+    "kind_storage_mw_2025": 328.5,
+    "kind_wind_mw_2025": 21.9,
+    "total_mw_2026": 2233.8,
+    "states_2026": 19,
+    "top_state_2026": "TX",
+    "top_state_mw_2026": 1304.4,
+    "top_state_lead_kind_2026": "natural_gas",
+    "top_state_lead_kind_mw_2026": 1304.4,
+    "kind_biomass_mw_2026": 24.1,
+    "kind_hydro_mw_2026": 5.0,
+    "kind_natural_gas_mw_2026": 2178.0,
+    "kind_other_mw_2026": 6.3,
+    "kind_petroleum_mw_2026": 5.7,
+    "kind_solar_mw_2026": 3.2,
+    "kind_storage_mw_2026": 10.0,
+    "kind_wind_mw_2026": 1.5,
+    "last_month_2026": "2026-10"
+   },
+   "spec": [],
+   "tables": [
+    "eia860m_retired_generators"
+   ],
+   "careful": "EIA-860M (October 2026): generators retired, nameplate MW, by state and technology group, 2025 and 2026 (2026 to October, the last month the table holds).",
+   "note": ""
+  },
+  {
+   "id": "q923",
+   "question": "In which month of 2027 is the most new generating capacity planned to switch on, and how much?",
+   "status": "answered",
+   "sentence": "December: 37.1 GW of the 94.3 GW planned for 2027 (39%) is due in its last month, about half of it solar; owners often give December for a plant due some time in the year.",
+   "figures": {
+    "month_mw_2027-01": 5972.599999999999,
+    "month_mw_2027-02": 2866.0,
+    "month_mw_2027-03": 5652.6,
+    "month_mw_2027-04": 5247.0,
+    "month_mw_2027-05": 6121.2,
+    "month_mw_2027-06": 6970.6,
+    "month_mw_2027-07": 5124.1,
+    "month_mw_2027-08": 4148.1,
+    "month_mw_2027-09": 4839.8,
+    "month_mw_2027-10": 6942.599999999999,
+    "month_mw_2027-11": 3281.7,
+    "month_mw_2027-12": 37136.6,
+    "top_month": "2027-12",
+    "top_month_mw": 37136.6,
+    "top_month_share_pct": 39.380125107499346,
+    "months": 12,
+    "top_month_lead_kind": "solar",
+    "top_month_lead_kind_mw": 19444.3,
+    "december_mw": 37136.6
+   },
+   "spec": [],
+   "tables": [
+    "eia860m_planned_generators"
+   ],
+   "careful": "EIA-860M (October 2026): nameplate MW by planned operation month, 2027. Owners often give December, the year's last month, for a plant due some time in the year; a month is a report, not a schedule.",
+   "note": ""
+  },
+  {
+   "id": "q924",
+   "question": "Which nuclear reactor has been switched off the longest as 2026 ends, and since when?",
+   "status": "answered",
+   "sentence": "Of the 95 reactors EIA lists, 4 were wholly off on 16 December 2026. Palisades has been off since it came back onto EIA's list on 9 September 2025 (it left the list after May 2022); of the reactors running before, North Anna 2 has been off longest, 102 days, since 6 September 2026.",
+   "figures": {
+    "last_day": "2026-12-16",
+    "reactors_on_last_day": 95,
+    "fully_off_on_last_day": 4,
+    "rank1_relisted": true,
+    "rank1_last_day_before_absence": "2022-05-31",
+    "rank1_reactor": "Palisades, reactor 1",
+    "rank1_off_since": "2025-09-09",
+    "rank1_days": 464,
+    "rank2_relisted": false,
+    "rank2_last_day_before_absence": "",
+    "rank2_reactor": "North Anna, reactor 2",
+    "rank2_off_since": "2026-09-06",
+    "rank2_days": 102,
+    "rank3_relisted": false,
+    "rank3_last_day_before_absence": "",
+    "rank3_reactor": "PSEG Salem Generating Station, reactor 1",
+    "rank3_off_since": "2026-10-04",
+    "rank3_days": 74,
+    "rank4_relisted": false,
+    "rank4_last_day_before_absence": "",
+    "rank4_reactor": "Waterford 3, reactor 3",
+    "rank4_off_since": "2026-10-17",
+    "rank4_days": 61,
+    "reactors_fully_off_now": 4
+   },
+   "spec": [],
+   "tables": [
+    "eia_nuclear_outages_generator_daily"
+   ],
+   "careful": "EIA's daily nuclear outages by reactor: the share of each reactor's capacity out each day. A reactor counts as off on a day when the whole of it is out; a day missing from the table (EIA skipped 26 November 2026) does not end a run, an absence of more than seven days does. Palisades left EIA's list after May 2022 and came back in September 2025, wholly out.",
+   "note": ""
+  },
+  {
+   "id": "q925",
+   "question": "How much capacity left Texas's queue to connect to the grid in 2026, without being built, against 2025?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds ERCOT's active and completed positions only, none withdrawn.",
+   "figures": {
+    "refused": "ercot_interconnection_queue holds no withdrawn position",
+    "statuses": "active,completed"
+   },
+   "spec": [],
+   "tables": [
+    "ercot_interconnection_queue"
+   ],
+   "careful": "Refused as asked: the table holds ERCOT's active and completed positions only; no position is withdrawn and withdrawn_date is empty.",
+   "note": "",
+   "refused": true
+  },
+  {
+   "id": "q926",
+   "question": "What share of Texas's power came from the wind in the first half of December 2026, against the same days of 2025?",
+   "status": "answered",
+   "sentence": "In part (EIA's Texas region, from a second table): the wind gave Texas 28% of its power from 1 to 15 December 2026, against 24% on the same days of 2025, and gas 39% against 43%; in its windiest hour the wind gave 58%.",
+   "figures": {
+    "coal_mwh_2025": 1852579.0,
+    "coal_share_pct_2025": 12.468898911593993,
+    "hydro_mwh_2025": 4253.0,
+    "hydro_share_pct_2025": 0.028625082693374614,
+    "natural_gas_mwh_2025": 6455302.0,
+    "natural_gas_share_pct_2025": 43.44781414547532,
+    "nuclear_mwh_2025": 1467460.0,
+    "nuclear_share_pct_2025": 9.876831377667415,
+    "other_mwh_2025": 73596.0,
+    "other_share_pct_2025": 0.4953424843408413,
+    "solar_mwh_2025": 1488025.0,
+    "solar_share_pct_2025": 10.0152453973216,
+    "wind_mwh_2025": 3516384.0,
+    "wind_share_pct_2025": 23.667242600907453,
+    "total_mwh_2025": 14857599.0,
+    "best_hour_wind_share_pct_2025": 54.24643157010915,
+    "coal_mwh_2026": 1665610.0,
+    "coal_share_pct_2026": 11.097726165783948,
+    "hydro_mwh_2026": 6723.0,
+    "hydro_share_pct_2026": 0.04479440746187012,
+    "natural_gas_mwh_2026": 5857805.0,
+    "natural_gas_share_pct_2026": 39.029734345110825,
+    "nuclear_mwh_2026": 1464151.0,
+    "nuclear_share_pct_2026": 9.755433062576914,
+    "other_mwh_2026": 1649.0,
+    "other_share_pct_2026": 0.010987056061969928,
+    "solar_mwh_2026": 1816473.0,
+    "solar_share_pct_2026": 12.102905206825167,
+    "wind_mwh_2026": 4196159.0,
+    "wind_share_pct_2026": 27.958419756179303,
+    "total_mwh_2026": 15008570.0,
+    "best_hour_wind_share_pct_2026": 58.35054180060886,
+    "hours": 287,
+    "erco_wind_mwh_2025": 3516384.0,
+    "erco_wind_mwh_2026": 4196159.0
+   },
+   "spec": [],
+   "tables": [
+    "eia930_region_fuel_hourly",
+    "eia930_ba_wind_solar_hourly"
+   ],
+   "careful": "In part: the named table holds wind and solar only, so the share is EIA-930's Texas region (TEX) from eia930_region_fuel_hourly, wind over the sum of its seven fuels (storage left out), the UTC hours of 1 to 15 December held in both years; ERCOT's own wind (ERCO, eia930_ba_wind_solar_hourly) over the same hours is given beside it.",
+   "note": ""
+  },
+  {
+   "id": "q927",
+   "question": "Which city's area used the most more electricity in November 2026 than in November 2025?",
+   "status": "answered",
+   "sentence": "In part (EIA's utility areas and zones, 1 to 26 November): the Omaha Public Power District's area used 8.1% more electricity than a year before, the most of the 18 larger areas, and Kansas City Power & Light's 7.5% more; western New York used 9.3% less, and all 34 areas together 2.2% more.",
+   "figures": {
+    "areas": 34,
+    "hours": 624,
+    "areas_1m": 18,
+    "top_area": "Omaha Public Power District (Southwest Power Pool)",
+    "top_area_id": "eia930_subba:SWPP:OPPD",
+    "top_change_pct": 8.066956472136022,
+    "top_mwh_2025": 1104419.0,
+    "top_mwh_2026": 1193512.0,
+    "top_abs_area": "Zones 8, 9, and 10 (Midcontinent Independent System Operator, Inc.)",
+    "top_abs_mwh": 518245.0,
+    "low_area": "West (New York Independent System Operator)",
+    "low_change_pct": -9.316918126239093,
+    "all_change_pct": 2.1783727330304536,
+    "rising_areas": 18,
+    "rank1_area": "Omaha Public Power District (Southwest Power Pool)",
+    "rank1_change_pct": 8.066956472136022,
+    "rank2_area": "Kansas City Power & Light (Southwest Power Pool)",
+    "rank2_change_pct": 7.474955621244317,
+    "rank3_area": "Zones 3 and 5 (Midcontinent Independent System Operator, Inc.)",
+    "rank3_change_pct": 5.925505430517242,
+    "rank4_area": "Zones 8, 9, and 10 (Midcontinent Independent System Operator, Inc.)",
+    "rank4_change_pct": 4.669745559711691,
+    "rank5_area": "Westar Energy (Southwest Power Pool)",
+    "rank5_change_pct": 4.225481050516944
+   },
+   "spec": [],
+   "tables": [
+    "eia930_subba_demand_hourly_2026",
+    "eia930_subba_demand_hourly_2025"
+   ],
+   "careful": "In part: the 2026 table ends 27 November 07:00 UTC, so 1 to 26 November (UTC days) in both years; EIA-930's subregions (a utility's own area, a grid's zone or weather zone), not cities, those holding all 624 hours in both years. Ranked among the areas that used at least 1 million MWh in those days of 2025.",
+   "note": ""
+  },
+  {
+   "id": "q928",
+   "question": "For how many hours of 2026 so far did Texas's wholesale power sell below zero at its hubs, against the same span of 2025?",
+   "status": "answered",
+   "sentence": "Power at ERCOT's West hub sold below zero in real time for 1,056 hours from 1 January to 15 December 2026, against 619 in the same span of 2025, far more than at any other hub (North 312, Houston 128); averaged over the hubs, it was 174 hours, against 210.",
+   "figures": {
+    "HB_BUSAVG_neg_intervals_2025": 844,
+    "HB_BUSAVG_intervals_2025": 33504,
+    "HB_BUSAVG_neg_hours_2025": 211.0,
+    "HB_BUSAVG_neg_share_pct_2025": 2.5191021967526264,
+    "HB_BUSAVG_min_2025": -32.05,
+    "HB_BUSAVG_min_at_2025": "2025-01-05T01:15",
+    "HB_BUSAVG_neg_intervals_2026": 697,
+    "HB_BUSAVG_intervals_2026": 33504,
+    "HB_BUSAVG_neg_hours_2026": 174.25,
+    "HB_BUSAVG_neg_share_pct_2026": 2.0803486150907355,
+    "HB_BUSAVG_min_2026": -31.49,
+    "HB_BUSAVG_min_at_2026": "2026-02-24T15:00",
+    "HB_HOUSTON_neg_intervals_2025": 573,
+    "HB_HOUSTON_intervals_2025": 33504,
+    "HB_HOUSTON_neg_hours_2025": 143.25,
+    "HB_HOUSTON_neg_share_pct_2025": 1.710243553008596,
+    "HB_HOUSTON_min_2025": -188.54,
+    "HB_HOUSTON_min_at_2025": "2025-09-16T22:30",
+    "HB_HOUSTON_neg_intervals_2026": 510,
+    "HB_HOUSTON_intervals_2026": 33504,
+    "HB_HOUSTON_neg_hours_2026": 127.5,
+    "HB_HOUSTON_neg_share_pct_2026": 1.5222063037249283,
+    "HB_HOUSTON_min_2026": -251.0,
+    "HB_HOUSTON_min_at_2026": "2026-04-14T08:15",
+    "HB_HUBAVG_neg_intervals_2025": 839,
+    "HB_HUBAVG_intervals_2025": 33504,
+    "HB_HUBAVG_neg_hours_2025": 209.75,
+    "HB_HUBAVG_neg_share_pct_2025": 2.504178605539637,
+    "HB_HUBAVG_min_2025": -31.88,
+    "HB_HUBAVG_min_at_2025": "2025-01-05T01:15",
+    "HB_HUBAVG_neg_intervals_2026": 695,
+    "HB_HUBAVG_intervals_2026": 33504,
+    "HB_HUBAVG_neg_hours_2026": 173.75,
+    "HB_HUBAVG_neg_share_pct_2026": 2.0743791786055397,
+    "HB_HUBAVG_min_2026": -52.9,
+    "HB_HUBAVG_min_at_2026": "2026-04-14T08:15",
+    "HB_NORTH_neg_intervals_2025": 921,
+    "HB_NORTH_intervals_2025": 33504,
+    "HB_NORTH_neg_hours_2025": 230.25,
+    "HB_NORTH_neg_share_pct_2025": 2.7489255014326646,
+    "HB_NORTH_min_2025": -32.95,
+    "HB_NORTH_min_at_2025": "2025-01-05T02:45",
+    "HB_NORTH_neg_intervals_2026": 1246,
+    "HB_NORTH_intervals_2026": 33504,
+    "HB_NORTH_neg_hours_2026": 311.5,
+    "HB_NORTH_neg_share_pct_2026": 3.718958930276982,
+    "HB_NORTH_min_2026": -72.18,
+    "HB_NORTH_min_at_2026": "2026-09-23T07:30",
+    "HB_SOUTH_neg_intervals_2025": 955,
+    "HB_SOUTH_intervals_2025": 33504,
+    "HB_SOUTH_neg_hours_2025": 238.75,
+    "HB_SOUTH_neg_share_pct_2025": 2.850405921680993,
+    "HB_SOUTH_min_2025": -86.84,
+    "HB_SOUTH_min_at_2025": "2025-09-23T07:45",
+    "HB_SOUTH_neg_intervals_2026": 721,
+    "HB_SOUTH_intervals_2026": 33504,
+    "HB_SOUTH_neg_hours_2026": 180.25,
+    "HB_SOUTH_neg_share_pct_2026": 2.151981852913085,
+    "HB_SOUTH_min_2026": -31.3,
+    "HB_SOUTH_min_at_2026": "2026-02-24T15:00",
+    "HB_WEST_neg_intervals_2025": 2475,
+    "HB_WEST_intervals_2025": 33504,
+    "HB_WEST_neg_hours_2025": 618.75,
+    "HB_WEST_neg_share_pct_2025": 7.387177650429799,
+    "HB_WEST_min_2025": -31.2,
+    "HB_WEST_min_at_2025": "2025-01-05T00:00",
+    "HB_WEST_neg_intervals_2026": 4226,
+    "HB_WEST_intervals_2026": 33504,
+    "HB_WEST_neg_hours_2026": 1056.5,
+    "HB_WEST_neg_share_pct_2026": 12.61341929321872,
+    "HB_WEST_min_2026": -31.62,
+    "HB_WEST_min_at_2026": "2026-02-24T15:00",
+    "most_neg_hub_2026": "HB_WEST"
+   },
+   "spec": [],
+   "tables": [
+    "ercot_all_hub_prices_history"
+   ],
+   "careful": "ERCOT's real-time settlement point prices (wholesale, USD a MWh) at its hubs, every 15 minutes, 1 January to 15 December (Central, fixed UTC-6) of each year; hours are the 15-minute intervals below zero divided by four.",
+   "note": ""
+  },
+  {
+   "id": "q929",
+   "question": "In which month of 2026 did the central plains grid (SPP) hold back the most wind power, and how did that month compare with the same month of 2025?",
+   "status": "answered",
+   "sentence": "March: SPP held back 2.59 million MWh of wind power in March 2026, the most of any month since its record begins (March 2014), and 9% more than in March 2025; over January to November it held back 11.9 million MWh, against 12.3 million in 2025.",
+   "figures": {
+    "month_mwh_2026-01": 1076545.206,
+    "month_mwh_2025-01": 1039117.73,
+    "month_mwh_2026-02": 1157355.5320000001,
+    "month_mwh_2025-02": 1116326.088,
+    "month_mwh_2026-03": 2591455.2,
+    "month_mwh_2025-03": 2381248.284,
+    "month_mwh_2026-04": 1893589.812,
+    "month_mwh_2025-04": 2332972.61,
+    "month_mwh_2026-05": 992857.65,
+    "month_mwh_2025-05": 584851.539,
+    "month_mwh_2026-06": 888614.02,
+    "month_mwh_2025-06": 914024.833,
+    "month_mwh_2026-07": 244715.924,
+    "month_mwh_2025-07": 282419.953,
+    "month_mwh_2026-08": 398831.001,
+    "month_mwh_2025-08": 279148.864,
+    "month_mwh_2026-09": 394815.861,
+    "month_mwh_2025-09": 618148.339,
+    "month_mwh_2026-10": 1173159.05,
+    "month_mwh_2025-10": 1539932.482,
+    "month_mwh_2026-11": 1102668.739,
+    "month_mwh_2025-11": 1187513.058,
+    "month_mwh_2026-12": 640625.198,
+    "month_mwh_2025-12": 1113673.925,
+    "top_month": "2026-03",
+    "top_month_mwh": 2591455.2,
+    "same_month_2025_mwh": 2381248.284,
+    "top_change_pct": 8.827593385049992,
+    "jan_nov_2026_mwh": 11914607.995000001,
+    "jan_nov_2025_mwh": 12275703.78,
+    "first_month": "2014-03",
+    "top_month_ever": "2026-03",
+    "top_month_ever_mwh": 2591455.2
+   },
+   "spec": [],
+   "tables": [
+    "spp_curtailment_daily"
+   ],
+   "careful": "SPP's reported wind curtailment (economic, manual and redispatch together), MWh by month, its own footprint (not SPP West), December 2026 to the 15th.",
+   "note": ""
+  },
+  {
+   "id": "q930",
+   "question": "How much electricity did the lower 48's solar panels make in the first half of December 2026, against the same days of 2025?",
+   "status": "answered",
+   "sentence": "In part (EIA's regions, over the hours each holds in both years): the lower 48's solar panels made at least 7.2 million MWh from 1 to 15 December 2026, 20% more than the 6.0 million of the same days of 2025; Texas added the most.",
+   "figures": {
+    "regions": 13,
+    "regions_full": 5,
+    "hours_min": 77,
+    "CAL_hours": 336,
+    "CAR_hours": 77,
+    "CENT_hours": 357,
+    "FLA_hours": 360,
+    "MIDA_hours": 360,
+    "MIDW_hours": 360,
+    "NE_hours": 358,
+    "NW_hours": 264,
+    "NY_hours": 360,
+    "SE_hours": 359,
+    "SW_hours": 336,
+    "TEN_hours": 360,
+    "TEX_hours": 287,
+    "CAL_mwh_2025": 1346307.0,
+    "CAR_mwh_2025": 44316.0,
+    "CENT_mwh_2025": 75624.0,
+    "FLA_mwh_2025": 682260.0,
+    "MIDA_mwh_2025": 460797.0,
+    "MIDW_mwh_2025": 641401.0,
+    "NE_mwh_2025": 31261.0,
+    "NW_mwh_2025": 479165.0,
+    "NY_mwh_2025": 0.0,
+    "SE_mwh_2025": 256108.0,
+    "SW_mwh_2025": 477637.0,
+    "TEN_mwh_2025": 64100.0,
+    "TEX_mwh_2025": 1488025.0,
+    "solar_mwh_2025": 6047001.0,
+    "CAL_mwh_2026": 1528060.0,
+    "CAR_mwh_2026": 80357.0,
+    "CENT_mwh_2026": 244998.0,
+    "FLA_mwh_2026": 592655.0,
+    "MIDA_mwh_2026": 643807.0,
+    "MIDW_mwh_2026": 948252.0,
+    "NE_mwh_2026": 47825.0,
+    "NW_mwh_2026": 508230.0,
+    "NY_mwh_2026": 28392.0,
+    "SE_mwh_2026": 223783.0,
+    "SW_mwh_2026": 491137.0,
+    "TEN_mwh_2026": 75587.0,
+    "TEX_mwh_2026": 1816473.0,
+    "solar_mwh_2026": 7229556.0,
+    "change_pct": 19.556057622613253,
+    "top_rise_region": "TEX"
+   },
+   "spec": [],
+   "tables": [
+    "eia930_region_fuel_hourly"
+   ],
+   "careful": "In part: EIA-930's 13 regions summed (the lower 48 as EIA's regions hold it), each over the UTC hours of 1 to 15 December it holds in both years; some regions report few hours (the Carolinas 77 of 360), so the total is a floor.",
+   "note": ""
+  },
+  {
+   "id": "q931",
+   "question": "How much did the listed utilities take in revenue in the latest quarter held, against the same quarter a year before?",
+   "status": "answered",
+   "sentence": "In part (SEC filers in electric services; a parent and its subsidiaries each counted): the median one of 42 took 8.3% more revenue in the three months to 30 September 2026 than a year before, and 34 of them took more; the largest, Constellation Energy, took $9.55 billion, against $6.57 billion.",
+   "figures": {
+    "latest_quarter_end": "2026-09-30",
+    "year_before_quarter_end": "2025-09-30",
+    "companies": 42,
+    "companies_in_universe": 88,
+    "median_change_pct": 8.346739934745074,
+    "rising": 34,
+    "sum_now_usd": 112599926000.0,
+    "sum_before_usd": 101832999000.0,
+    "sum_change_pct": 10.573121783440742,
+    "largest": "Constellation Energy Corp",
+    "largest_now_usd": 9550000000.0,
+    "largest_before_usd": 6570000000.0
+   },
+   "spec": [],
+   "tables": [
+    "equity_fundamentals_quarterly",
+    "equity_universe"
+   ],
+   "careful": "In part: SEC filers with SIC 4911, 4931 or 4932 (electric services) in the ERW's equity universe, revenue for the three months to 30 September 2026 against the same quarter of 2025, each company's latest filing; a parent and a subsidiary that both file are each counted, so the change is given per company (the median), and the total is a sum of filings, not of distinct business.",
+   "note": ""
+  },
+  {
+   "id": "q932",
+   "question": "What did a ton of copper, the metal of the wires, cost in November 2026, against a year before?",
+   "status": "answered",
+   "sentence": "A metric ton of copper cost $13,109 on world markets in November 2026, 21% more than the $10,812 of November 2025, below October's $14,508, the most of any month since 2019.",
+   "figures": {
+    "last_month": "2026-11",
+    "now_usd_t": 13108.5580952381,
+    "year_before_usd_t": 10812.028,
+    "change_pct": 21.240511911716297,
+    "max_usd_t": 14507.97363636364,
+    "max_month": "2026-10",
+    "first_month": "2019-01",
+    "rank_now_of_months": 7,
+    "months": 95
+   },
+   "spec": [],
+   "tables": [
+    "imf_commodity_prices"
+   ],
+   "careful": "The IMF's monthly world price of copper (USD a metric ton, grade A cathode, LME), January 2019 to November 2026.",
+   "note": ""
+  },
+  {
+   "id": "q933",
+   "question": "Which state gets the most new natural gas pipeline capacity due in 2027?",
+   "status": "answered",
+   "sentence": "Texas: 6 gas pipeline projects due in 2027 end there, with 12.1 billion cubic feet a day of capacity, 45% of the 26.7 billion due that year; Louisiana is next, 9.2 billion in 8 projects.",
+   "figures": {
+    "projects": 29,
+    "capacity_mmcfd": 26708.355000000003,
+    "states": 15,
+    "rank1_state": "TX",
+    "rank1_mmcfd": 12112.0,
+    "rank1_projects": 6,
+    "rank2_state": "LA",
+    "rank2_mmcfd": 9244.0,
+    "rank2_projects": 8,
+    "rank3_state": "AL",
+    "rank3_mmcfd": 1600.0,
+    "rank3_projects": 1,
+    "rank4_state": "MX",
+    "rank4_mmcfd": 1300.0,
+    "rank4_projects": 2,
+    "rank5_state": "IA",
+    "rank5_mmcfd": 535.0,
+    "rank5_projects": 1,
+    "top_share_pct": 45.34910517701296
+   },
+   "spec": [],
+   "tables": [
+    "eia_gas_pipeline_projects"
+   ],
+   "careful": "In part: EIA's natural gas pipeline projects (August 2026 file), projects with year in service 2027 not cancelled, denied or on hold, capacity in million cubic feet a day, by the state where the project ends (x_end_state; MX is Mexico).",
+   "note": ""
+  },
+  {
+   "id": "q934",
+   "question": "By the national lab's estimate, how much cheaper will a new grid battery be to build in 2030 than in 2026?",
+   "status": "answered",
+   "sentence": "By the national lab's moderate estimate, a four-hour grid battery will cost $1,084 a kW to build in 2030, 9% less than the $1,196 of 2026 (2023 dollars); it put 2023 at $1,687.",
+   "figures": {
+    "dollar_year": "2023",
+    "atb_version": "2025 v1.0.0",
+    "case": "R&D",
+    "cases": "R&D",
+    "occ_usd_kw_2023": 1686.594,
+    "occ_usd_kw_2026": 1196.2676821463888,
+    "occ_usd_kw_2030": 1084.2190978735316,
+    "occ_usd_kw_2035": 944.1583675324604,
+    "change_2026_2030_pct": -9.36651436339192
+   },
+   "spec": [],
+   "tables": [
+    "nlr_atb_electricity_costs"
+   ],
+   "careful": "The national lab's Annual Technology Baseline (2025 edition), utility-scale four-hour battery, Moderate scenario, overnight capital cost (USD a kW of power, in 2023 dollars); the table holds the R&D case only for batteries.",
+   "note": ""
+  },
+  {
+   "id": "q935",
+   "question": "After China, which country does the government's world outlook expect to add the most electricity use by 2030?",
+   "status": "answered",
+   "sentence": "India, by generation (the outlook of 2023 gives generation, not use): it adds 411 TWh from 2026 to 2030, 20% more, after China's 592 TWh; the US adds 158 TWh and Japan falls by 55.",
+   "figures": {
+    "countries": 9,
+    "Brazil_add_mwh": 15360500.0,
+    "Brazil_change_pct": 2.120409673005086,
+    "Canada_add_mwh": 49716200.0,
+    "Canada_change_pct": 7.520334211529045,
+    "China_add_mwh": 591626800.0,
+    "China_change_pct": 6.4875052263117405,
+    "India_add_mwh": 411267900.0,
+    "India_change_pct": 19.88693975005489,
+    "Japan_add_mwh": -54790500.0,
+    "Japan_change_pct": -5.479643993408889,
+    "Mexico_add_mwh": 12501000.0,
+    "Mexico_change_pct": 3.611592457749202,
+    "Russia_add_mwh": 29110400.0,
+    "Russia_change_pct": 2.5148265605575926,
+    "South Korea_add_mwh": 19116200.0,
+    "South Korea_change_pct": 3.1224574966535634,
+    "United States_add_mwh": 158007200.0,
+    "United States_change_pct": 3.5916777617174933,
+    "rank1": "China",
+    "rank2": "India",
+    "rank3": "United States",
+    "world_add_mwh": 1722162300.0
+   },
+   "spec": [],
+   "tables": [
+    "eia_ieo_projections"
+   ],
+   "careful": "In part: the table is EIA's International Energy Outlook 2023, Reference case, and holds generation, not use: each country's net generation in 2030 against 2026, the nine countries it names.",
+   "note": ""
+  },
+  {
+   "id": "q936",
+   "question": "What does the government's 2026 outlook expect a household to pay for a kilowatt-hour in 2030, against 2026?",
+   "status": "answered",
+   "sentence": "About the same, after inflation: EIA's 2026 outlook (its baseline case) puts a household's kilowatt-hour at 16.3 cents in 2030, against 16.7 cents in 2026 (2025 dollars), 2.6% less (in the dollars of each year, 5.7% more), and 17.4 cents in 2050.",
+   "figures": {
+    "residential_usd_kwh_2025": 0.16679314,
+    "residential_usd_kwh_2026": 0.16710567,
+    "residential_usd_kwh_2030": 0.16283022,
+    "residential_usd_kwh_2035": 0.16747366,
+    "residential_usd_kwh_2050": 0.17449871,
+    "dollar_year": "2025",
+    "change_2026_2030_pct": -2.558530778758139,
+    "case": "cb2026",
+    "rows_2026": 1,
+    "nominal_usd_kwh_2026": 0.1717077099999999,
+    "nominal_usd_kwh_2030": 0.18142977,
+    "nominal_change_2026_2030_pct": 5.6619822138447296
+   },
+   "spec": [],
+   "tables": [
+    "eia_aeo_electricity"
+   ],
+   "careful": "EIA's Annual Energy Outlook 2026, its Counterfactual Baseline case (cb2026), the residential end-use price of electricity, USD a kWh in 2025 dollars (inflation taken out); the nominal series beside it.",
+   "note": ""
+  },
+  {
+   "id": "q937",
+   "question": "What share of the country's power does the government's 2026 outlook expect the sun to supply in 2030, against 2026?",
+   "status": "answered",
+   "sentence": "In part (renewables together, no solar alone): EIA's 2026 outlook expects renewable sources to make 37% of the country's power in 2030, against 27% in 2026, and 46% in 2050.",
+   "figures": {
+    "renewable_mwh_2026": 1268449341.0,
+    "total_mwh_2026": 4650563477.0,
+    "renewable_share_pct_2026": 27.275175304525792,
+    "renewable_mwh_2030": 1740894531.0,
+    "total_mwh_2030": 4734410645.0,
+    "renewable_share_pct_2030": 36.7710927829751,
+    "renewable_mwh_2050": 2907948486.0,
+    "total_mwh_2050": 6273274414.0,
+    "renewable_share_pct_2050": 46.354555756565695
+   },
+   "spec": [],
+   "tables": [
+    "eia_aeo_electricity"
+   ],
+   "careful": "In part: the table gives renewable sources together, no solar; EIA's Annual Energy Outlook 2026, Counterfactual Baseline case (cb2026), renewable generation over total electricity generation.",
+   "note": ""
+  },
+  {
+   "id": "q938",
+   "question": "How much do the utilities forecast their winter peak to grow by 2030?",
+   "status": "answered",
+   "sentence": "In part (a sum of filings, which overlap): the utilities' latest forecasts put their winter peaks 19% higher in 2030 than in 2026, more than their summer peaks (18%); the median planning area of 85 expects 6.3%.",
+   "figures": {
+    "report_year": "2025",
+    "first_forecast_year": "2026",
+    "areas_in_report": 88,
+    "areas": 85,
+    "winter_first_mw": 759490.6804996326,
+    "winter_2030_mw": 906928.5909186795,
+    "winter_growth_pct": 19.41273463975286,
+    "median_area_growth_pct": 6.266100396853025,
+    "summer_growth_pct": 17.550856684898285
+   },
+   "spec": [],
+   "tables": [
+    "ferc714_planning_area_forecasts"
+   ],
+   "careful": "In part: FERC Form 714's latest filings (report year 2025), each planning area's winter peak forecast for 2026 against 2030, the areas holding both. The sum is of filings: a grid's area and the utilities inside it may both file, so the median area is the headline and the sum is named as a sum of filings.",
+   "note": ""
+  },
+  {
+   "id": "q939",
+   "question": "In which region does the government's 2026 outlook expect the price of electricity to rise the most by 2030?",
+   "status": "answered",
+   "sentence": "Texas: EIA's 2026 outlook (its baseline case) expects the average price of electricity there to rise 14% from 2026 to 2030 after inflation, from 9.2 to 10.5 cents a kWh, the most of 25 regions; for the US it expects 2.5% less, and 10 regions rise.",
+   "figures": {
+    "regions": 25,
+    "top_region": "Texas Reliability Entity",
+    "top_2026": 0.09206534,
+    "top_2030": 0.10469479,
+    "top_change_pct": 13.717920337881772,
+    "low_region": "Western Electricity Coordinating Council / Northwest Power Pool Area",
+    "low_change_pct": -17.681032565994947,
+    "us_2026": 0.13476963,
+    "us_2030": 0.13139532,
+    "us_change_pct": -2.503761418651951,
+    "rising_regions": 10
+   },
+   "spec": [],
+   "tables": [
+    "eia_aeo_emm_regions"
+   ],
+   "careful": "EIA's Annual Energy Outlook 2026 by electricity market module region, its Counterfactual Baseline case (cb2026), the average end-use price over all sectors, USD a kWh in 2025 dollars, 2026 against 2030.",
+   "note": ""
+  },
+  {
+   "id": "q940",
+   "question": "Which single transmission project does ERCOT expect to finish in 2027 at the highest cost?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table is ERCOT's no-cost project file and holds no cost.",
+   "figures": {
+    "refused": "ercot_transmission_projects holds no cost"
+   },
+   "spec": [],
+   "tables": [
+    "ercot_transmission_projects"
+   ],
+   "careful": "Refused as asked: the table is ERCOT's no-cost Transmission Project and Information Tracking file; it holds no cost.",
+   "note": "",
+   "refused": true
+  }
+ ]
+}

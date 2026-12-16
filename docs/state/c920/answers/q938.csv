@@ -1,0 +1,17 @@
+# Chain 920, q938: How much do the utilities forecast their winter peak to grow by 2030?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Careful: In part: FERC Form 714's latest filings (report year 2025), each planning area's winter peak forecast for 2026 against 2030, the areas holding both. The sum is of filings: a grid's area and the utilities inside it may both file, so the median area is the headline and the sum is named as a sum of filings.
+# ferc714_planning_area_forecasts: Retrieved: 20261112T112709Z (UTC) by warehouse/connectors/ferc714_forecasts.py; the file's Last-Modified Tue, 10 Nov 2026 20:43:30 GMT
+# ferc714_planning_area_forecasts: Source: pudl:core_ferc714__yearly_planning_area_demand_forecast Catalyst Cooperative (PUDL), from FERC Form 714, Part 3, Schedule 2 (stable release), https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/core_ferc714__yearly_planning_area_demand_forecast.parquet
+# ferc714_planning_area_forecasts: File holds 67215 rows, one snapshot; the previous file held 67215 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ferc714_planning_area_forecasts,ferc714:areas with 2026 and 2030,"winter_peak_forecast_mw, sum",2026-01-01T00:00:00Z,759490.6804996326,year,report year 2025
+ferc714_planning_area_forecasts,ferc714:areas with 2026 and 2030,"winter_peak_forecast_mw, sum",2027-01-01T00:00:00Z,795204.203958031,year,report year 2025
+ferc714_planning_area_forecasts,ferc714:areas with 2026 and 2030,"winter_peak_forecast_mw, sum",2028-01-01T00:00:00Z,837307.1008447907,year,report year 2025
+ferc714_planning_area_forecasts,ferc714:areas with 2026 and 2030,"winter_peak_forecast_mw, sum",2029-01-01T00:00:00Z,876020.5117275966,year,report year 2025
+ferc714_planning_area_forecasts,ferc714:areas with 2026 and 2030,"winter_peak_forecast_mw, sum",2030-01-01T00:00:00Z,906928.5909186795,year,report year 2025
+ferc714_planning_area_forecasts,ferc714:areas with 2026 and 2030,"winter_peak_forecast_mw, sum",2031-01-01T00:00:00Z,942384.5071665278,year,report year 2025
+ferc714_planning_area_forecasts,ferc714:areas with 2026 and 2030,"winter_peak_forecast_mw, sum",2032-01-01T00:00:00Z,967535.6976831208,year,report year 2025
+ferc714_planning_area_forecasts,ferc714:areas with 2026 and 2030,"winter_peak_forecast_mw, sum",2033-01-01T00:00:00Z,988119.0862384912,year,report year 2025
+ferc714_planning_area_forecasts,ferc714:areas with 2026 and 2030,"winter_peak_forecast_mw, sum",2034-01-01T00:00:00Z,1005225.8138352077,year,report year 2025
+ferc714_planning_area_forecasts,ferc714:areas with 2026 and 2030,"winter_peak_forecast_mw, sum",2035-01-01T00:00:00Z,989592.9208797483,year,report year 2025

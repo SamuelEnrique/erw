@@ -1,0 +1,81 @@
+# Chain 920, q922: Which state lost the most generating capacity to closures in 2026, and what did it burn?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Careful: EIA-860M (October 2026): generators retired, nameplate MW, by state and technology group, 2025 and 2026 (2026 to October, the last month the table holds).
+# eia860m_retired_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia860m_retired_generators: Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_retired_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Retired, Retired_PR (Inventory of Retired Generators as of October 2026; Inventory of Retired Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_retired_generators,US,"capacity_mw retired, biomass",2025-01-01T00:00:00Z,338.3,kind,2025
+eia860m_retired_generators,US,"capacity_mw retired, coal",2025-01-01T00:00:00Z,2626.0,kind,2025
+eia860m_retired_generators,US,"capacity_mw retired, geothermal",2025-01-01T00:00:00Z,30.0,kind,2025
+eia860m_retired_generators,US,"capacity_mw retired, hydro",2025-01-01T00:00:00Z,27.4,kind,2025
+eia860m_retired_generators,US,"capacity_mw retired, natural_gas",2025-01-01T00:00:00Z,1160.8,kind,2025
+eia860m_retired_generators,US,"capacity_mw retired, other",2025-01-01T00:00:00Z,90.5,kind,2025
+eia860m_retired_generators,US,"capacity_mw retired, petroleum",2025-01-01T00:00:00Z,1076.5,kind,2025
+eia860m_retired_generators,US,"capacity_mw retired, solar",2025-01-01T00:00:00Z,10.3,kind,2025
+eia860m_retired_generators,US,"capacity_mw retired, storage",2025-01-01T00:00:00Z,328.5,kind,2025
+eia860m_retired_generators,US,"capacity_mw retired, wind",2025-01-01T00:00:00Z,21.9,kind,2025
+eia860m_retired_generators,state:AK,capacity_mw retired,2025-01-01T00:00:00Z,2.1,state,2025
+eia860m_retired_generators,state:AZ,capacity_mw retired,2025-01-01T00:00:00Z,425.9,state,2025
+eia860m_retired_generators,state:CA,capacity_mw retired,2025-01-01T00:00:00Z,426.1,state,2025
+eia860m_retired_generators,state:CO,capacity_mw retired,2025-01-01T00:00:00Z,69.1,state,2025
+eia860m_retired_generators,state:CT,capacity_mw retired,2025-01-01T00:00:00Z,9.0,state,2025
+eia860m_retired_generators,state:DE,capacity_mw retired,2025-01-01T00:00:00Z,445.5,state,2025
+eia860m_retired_generators,state:FL,capacity_mw retired,2025-01-01T00:00:00Z,210.2,state,2025
+eia860m_retired_generators,state:GA,capacity_mw retired,2025-01-01T00:00:00Z,219.4,state,2025
+eia860m_retired_generators,state:IA,capacity_mw retired,2025-01-01T00:00:00Z,31.1,state,2025
+eia860m_retired_generators,state:ID,capacity_mw retired,2025-01-01T00:00:00Z,18.0,state,2025
+eia860m_retired_generators,state:IL,capacity_mw retired,2025-01-01T00:00:00Z,3.0999999999999996,state,2025
+eia860m_retired_generators,state:IN,capacity_mw retired,2025-01-01T00:00:00Z,6.8,state,2025
+eia860m_retired_generators,state:KS,capacity_mw retired,2025-01-01T00:00:00Z,5.1,state,2025
+eia860m_retired_generators,state:MA,capacity_mw retired,2025-01-01T00:00:00Z,23.3,state,2025
+eia860m_retired_generators,state:MD,capacity_mw retired,2025-01-01T00:00:00Z,176.20000000000002,state,2025
+eia860m_retired_generators,state:ME,capacity_mw retired,2025-01-01T00:00:00Z,163.5,state,2025
+eia860m_retired_generators,state:MI,capacity_mw retired,2025-01-01T00:00:00Z,2.1,state,2025
+eia860m_retired_generators,state:MN,capacity_mw retired,2025-01-01T00:00:00Z,228.3,state,2025
+eia860m_retired_generators,state:MT,capacity_mw retired,2025-01-01T00:00:00Z,3.0,state,2025
+eia860m_retired_generators,state:NC,capacity_mw retired,2025-01-01T00:00:00Z,2.0,state,2025
+eia860m_retired_generators,state:NE,capacity_mw retired,2025-01-01T00:00:00Z,14.3,state,2025
+eia860m_retired_generators,state:NH,capacity_mw retired,2025-01-01T00:00:00Z,150.0,state,2025
+eia860m_retired_generators,state:NJ,capacity_mw retired,2025-01-01T00:00:00Z,2.4,state,2025
+eia860m_retired_generators,state:NM,capacity_mw retired,2025-01-01T00:00:00Z,83.60000000000001,state,2025
+eia860m_retired_generators,state:NY,capacity_mw retired,2025-01-01T00:00:00Z,27.799999999999997,state,2025
+eia860m_retired_generators,state:OH,capacity_mw retired,2025-01-01T00:00:00Z,27.8,state,2025
+eia860m_retired_generators,state:OK,capacity_mw retired,2025-01-01T00:00:00Z,6.7,state,2025
+eia860m_retired_generators,state:OR,capacity_mw retired,2025-01-01T00:00:00Z,25.0,state,2025
+eia860m_retired_generators,state:PR,capacity_mw retired,2025-01-01T00:00:00Z,0.8,state,2025
+eia860m_retired_generators,state:SC,capacity_mw retired,2025-01-01T00:00:00Z,58.400000000000006,state,2025
+eia860m_retired_generators,state:TN,capacity_mw retired,2025-01-01T00:00:00Z,909.6,state,2025
+eia860m_retired_generators,state:TX,capacity_mw retired,2025-01-01T00:00:00Z,2.5,state,2025
+eia860m_retired_generators,state:UT,capacity_mw retired,2025-01-01T00:00:00Z,1690.3000000000002,state,2025
+eia860m_retired_generators,state:VT,capacity_mw retired,2025-01-01T00:00:00Z,13.2,state,2025
+eia860m_retired_generators,state:WA,capacity_mw retired,2025-01-01T00:00:00Z,18.0,state,2025
+eia860m_retired_generators,state:WI,capacity_mw retired,2025-01-01T00:00:00Z,194.0,state,2025
+eia860m_retired_generators,state:WV,capacity_mw retired,2025-01-01T00:00:00Z,16.0,state,2025
+eia860m_retired_generators,US,"capacity_mw retired, biomass",2026-01-01T00:00:00Z,24.1,kind,2026
+eia860m_retired_generators,US,"capacity_mw retired, hydro",2026-01-01T00:00:00Z,5.0,kind,2026
+eia860m_retired_generators,US,"capacity_mw retired, natural_gas",2026-01-01T00:00:00Z,2178.0,kind,2026
+eia860m_retired_generators,US,"capacity_mw retired, other",2026-01-01T00:00:00Z,6.3,kind,2026
+eia860m_retired_generators,US,"capacity_mw retired, petroleum",2026-01-01T00:00:00Z,5.7,kind,2026
+eia860m_retired_generators,US,"capacity_mw retired, solar",2026-01-01T00:00:00Z,3.2,kind,2026
+eia860m_retired_generators,US,"capacity_mw retired, storage",2026-01-01T00:00:00Z,10.0,kind,2026
+eia860m_retired_generators,US,"capacity_mw retired, wind",2026-01-01T00:00:00Z,1.5,kind,2026
+eia860m_retired_generators,state:AK,capacity_mw retired,2026-01-01T00:00:00Z,2.6,state,2026
+eia860m_retired_generators,state:CO,capacity_mw retired,2026-01-01T00:00:00Z,5.0,state,2026
+eia860m_retired_generators,state:FL,capacity_mw retired,2026-01-01T00:00:00Z,1.6,state,2026
+eia860m_retired_generators,state:GA,capacity_mw retired,2026-01-01T00:00:00Z,5.0,state,2026
+eia860m_retired_generators,state:IL,capacity_mw retired,2026-01-01T00:00:00Z,768.0,state,2026
+eia860m_retired_generators,state:IN,capacity_mw retired,2026-01-01T00:00:00Z,1.0,state,2026
+eia860m_retired_generators,state:KS,capacity_mw retired,2026-01-01T00:00:00Z,32.6,state,2026
+eia860m_retired_generators,state:MA,capacity_mw retired,2026-01-01T00:00:00Z,21.3,state,2026
+eia860m_retired_generators,state:MI,capacity_mw retired,2026-01-01T00:00:00Z,43.5,state,2026
+eia860m_retired_generators,state:MN,capacity_mw retired,2026-01-01T00:00:00Z,6.0,state,2026
+eia860m_retired_generators,state:NC,capacity_mw retired,2026-01-01T00:00:00Z,3.2,state,2026
+eia860m_retired_generators,state:ND,capacity_mw retired,2026-01-01T00:00:00Z,5.3,state,2026
+eia860m_retired_generators,state:NE,capacity_mw retired,2026-01-01T00:00:00Z,1.5,state,2026
+eia860m_retired_generators,state:NY,capacity_mw retired,2026-01-01T00:00:00Z,10.600000000000001,state,2026
+eia860m_retired_generators,state:OH,capacity_mw retired,2026-01-01T00:00:00Z,10.0,state,2026
+eia860m_retired_generators,state:OR,capacity_mw retired,2026-01-01T00:00:00Z,8.0,state,2026
+eia860m_retired_generators,state:PA,capacity_mw retired,2026-01-01T00:00:00Z,3.2,state,2026
+eia860m_retired_generators,state:TX,capacity_mw retired,2026-01-01T00:00:00Z,1304.4,state,2026
+eia860m_retired_generators,state:WY,capacity_mw retired,2026-01-01T00:00:00Z,1.0,state,2026

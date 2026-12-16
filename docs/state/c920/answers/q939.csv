@@ -1,0 +1,33 @@
+# Chain 920, q939: In which region does the government's 2026 outlook expect the price of electricity to rise the most by 2030?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Careful: EIA's Annual Energy Outlook 2026 by electricity market module region, its Counterfactual Baseline case (cb2026), the average end-use price over all sectors, USD a kWh in 2025 dollars, 2026 against 2030.
+# eia_aeo_emm_regions: Retrieved: 20261023T081725Z (UTC) by warehouse/connectors/eia_aeo_regions.py; 0 requests of 17
+# eia_aeo_emm_regions: Source: eia:aeo_regions U.S. Energy Information Administration, Annual Energy Outlook 2026, Table 54 (API v2, route aeo/2026, tableId 62), https://www.eia.gov/outlooks/aeo/
+# eia_aeo_emm_regions: File holds 75712 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2030-01-01T00:00:00Z,-2.503761418651951,change 2026 to 2030 (%),United States
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2030-01-01T00:00:00Z,13.717920337881772,change 2026 to 2030 (%),Texas Reliability Entity
+eia_aeo_emm_regions,aeo2026_emm:5-10,all sectors average price,2030-01-01T00:00:00Z,4.307959432683073,change 2026 to 2030 (%),PJM / East
+eia_aeo_emm_regions,aeo2026_emm:5-11,all sectors average price,2030-01-01T00:00:00Z,-4.9834218882060295,change 2026 to 2030 (%),PJM / West
+eia_aeo_emm_regions,aeo2026_emm:5-12,all sectors average price,2030-01-01T00:00:00Z,8.586015106009004,change 2026 to 2030 (%),PJM / Commonwealth Edison
+eia_aeo_emm_regions,aeo2026_emm:5-13,all sectors average price,2030-01-01T00:00:00Z,1.0282025104578985,change 2026 to 2030 (%),PJM / Dominion
+eia_aeo_emm_regions,aeo2026_emm:5-14,all sectors average price,2030-01-01T00:00:00Z,-4.022904374417735,change 2026 to 2030 (%),SERC Reliability Corporation / East
+eia_aeo_emm_regions,aeo2026_emm:5-15,all sectors average price,2030-01-01T00:00:00Z,-9.011931447253453,change 2026 to 2030 (%),SERC Reliability Corporation / Southeastern
+eia_aeo_emm_regions,aeo2026_emm:5-16,all sectors average price,2030-01-01T00:00:00Z,-9.858268961013438,change 2026 to 2030 (%),SERC Reliability Corporation / Central
+eia_aeo_emm_regions,aeo2026_emm:5-17,all sectors average price,2030-01-01T00:00:00Z,5.256224625214312,change 2026 to 2030 (%),Southwest Power Pool / South
+eia_aeo_emm_regions,aeo2026_emm:5-18,all sectors average price,2030-01-01T00:00:00Z,2.8214816613926663,change 2026 to 2030 (%),Southwest Power Pool / Central
+eia_aeo_emm_regions,aeo2026_emm:5-19,all sectors average price,2030-01-01T00:00:00Z,3.570721082359851,change 2026 to 2030 (%),Southwest Power Pool / North
+eia_aeo_emm_regions,aeo2026_emm:5-2,all sectors average price,2030-01-01T00:00:00Z,-2.8952455066248217,change 2026 to 2030 (%),Florida Reliability Coordinating Council
+eia_aeo_emm_regions,aeo2026_emm:5-20,all sectors average price,2030-01-01T00:00:00Z,-5.709340987366273,change 2026 to 2030 (%),Western Electricity Coordinating Council / Southwest
+eia_aeo_emm_regions,aeo2026_emm:5-21,all sectors average price,2030-01-01T00:00:00Z,-7.5495288481779,change 2026 to 2030 (%),Western Electricity Coordinating Council / California North
+eia_aeo_emm_regions,aeo2026_emm:5-22,all sectors average price,2030-01-01T00:00:00Z,-7.695659590154769,change 2026 to 2030 (%),Western Electricity Coordinating Council / California South
+eia_aeo_emm_regions,aeo2026_emm:5-23,all sectors average price,2030-01-01T00:00:00Z,-17.681032565994947,change 2026 to 2030 (%),Western Electricity Coordinating Council / Northwest Power Pool Area
+eia_aeo_emm_regions,aeo2026_emm:5-24,all sectors average price,2030-01-01T00:00:00Z,11.237323873988991,change 2026 to 2030 (%),Western Electricity Coordinating Council / Rockies
+eia_aeo_emm_regions,aeo2026_emm:5-25,all sectors average price,2030-01-01T00:00:00Z,3.7471724044367827,change 2026 to 2030 (%),Western Electricity Coordinating Council / Basin
+eia_aeo_emm_regions,aeo2026_emm:5-3,all sectors average price,2030-01-01T00:00:00Z,-6.338836197226449,change 2026 to 2030 (%),Midcontinent / West
+eia_aeo_emm_regions,aeo2026_emm:5-4,all sectors average price,2030-01-01T00:00:00Z,-3.6998229022890183,change 2026 to 2030 (%),Midcontinent / Central
+eia_aeo_emm_regions,aeo2026_emm:5-5,all sectors average price,2030-01-01T00:00:00Z,-6.193153182396138,change 2026 to 2030 (%),Midcontinent / East
+eia_aeo_emm_regions,aeo2026_emm:5-6,all sectors average price,2030-01-01T00:00:00Z,0.581248348940866,change 2026 to 2030 (%),Midcontinent / South
+eia_aeo_emm_regions,aeo2026_emm:5-7,all sectors average price,2030-01-01T00:00:00Z,-7.137535843081122,change 2026 to 2030 (%),Northeast Power Coordinating Council / New England
+eia_aeo_emm_regions,aeo2026_emm:5-8,all sectors average price,2030-01-01T00:00:00Z,-4.290828095096555,change 2026 to 2030 (%),Northeast Power Coordinating Council / New York City and Long Island
+eia_aeo_emm_regions,aeo2026_emm:5-9,all sectors average price,2030-01-01T00:00:00Z,-7.683149227968755,change 2026 to 2030 (%),Northeast Power Coordinating Council / Upstate New York

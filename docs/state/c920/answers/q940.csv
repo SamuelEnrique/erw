@@ -1,0 +1,7 @@
+# Chain 920, q940: Which single transmission project does ERCOT expect to finish in 2027 at the highest cost?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Careful: Refused as asked: the table is ERCOT's no-cost Transmission Project and Information Tracking file; it holds no cost.
+# ercot_transmission_projects: Retrieved: 20261106T052312Z (UTC) by warehouse/connectors/ercot_tpit.py (the workbook retrieved 2026-11-06T05:23:12Z)
+# ercot_transmission_projects: Source: ercot:tpit Electric Reliability Council of Texas (ERCOT), Transmission Project and Information Tracking, https://www.ercot.com/gridinfo/planning
+# ercot_transmission_projects: File holds 2203 rows, one snapshot; the previous file held 2122 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label

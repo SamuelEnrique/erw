@@ -1,0 +1,78 @@
+# Chain 920, q927: Which city's area used the most more electricity in November 2026 than in November 2025?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Careful: In part: the 2026 table ends 27 November 07:00 UTC, so 1 to 26 November (UTC days) in both years; EIA-930's subregions (a utility's own area, a grid's zone or weather zone), not cities, those holding all 624 hours in both years. Ranked among the areas that used at least 1 million MWh in those days of 2025.
+# eia930_subba_demand_hourly_2026: Retrieved: 20261128T080246Z (UTC) by warehouse/connectors/eia930_subba.py; 56 requests of 89
+# eia930_subba_demand_hourly_2026: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/
+# eia930_subba_demand_hourly_2026: File holds 678568 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia930_subba_demand_hourly_2025: Retrieved: 20261022T015855Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89
+# eia930_subba_demand_hourly_2025: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/
+# eia930_subba_demand_hourly_2025: File holds 723617 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:0001,"demand_mw, sum",2025-11-01T00:00:00Z,6592831.0,1 to 26 November (MWh),"Zone 1 (Midcontinent Independent System Operator, Inc.) 2025"
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:0001,"demand_mw, sum",2026-11-01T00:00:00Z,6683942.0,1 to 26 November (MWh),"Zone 1 (Midcontinent Independent System Operator, Inc.) 2026"
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:0004,"demand_mw, sum",2025-11-01T00:00:00Z,2750497.0,1 to 26 November (MWh),"Zone 4 (Midcontinent Independent System Operator, Inc.) 2025"
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:0004,"demand_mw, sum",2026-11-01T00:00:00Z,2735302.0,1 to 26 November (MWh),"Zone 4 (Midcontinent Independent System Operator, Inc.) 2026"
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:0006,"demand_mw, sum",2025-11-01T00:00:00Z,5836881.0,1 to 26 November (MWh),"Zone 6 (Midcontinent Independent System Operator, Inc.) 2025"
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:0006,"demand_mw, sum",2026-11-01T00:00:00Z,5918369.0,1 to 26 November (MWh),"Zone 6 (Midcontinent Independent System Operator, Inc.) 2026"
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:0027,"demand_mw, sum",2025-11-01T00:00:00Z,10382596.0,1 to 26 November (MWh),"Zones 2 and 7 (Midcontinent Independent System Operator, Inc.) 2025"
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:0027,"demand_mw, sum",2026-11-01T00:00:00Z,10710147.0,1 to 26 November (MWh),"Zones 2 and 7 (Midcontinent Independent System Operator, Inc.) 2026"
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:0035,"demand_mw, sum",2025-11-01T00:00:00Z,5894282.0,1 to 26 November (MWh),"Zones 3 and 5 (Midcontinent Independent System Operator, Inc.) 2025"
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:0035,"demand_mw, sum",2026-11-01T00:00:00Z,6243548.0,1 to 26 November (MWh),"Zones 3 and 5 (Midcontinent Independent System Operator, Inc.) 2026"
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:8910,"demand_mw, sum",2025-11-01T00:00:00Z,11097928.0,1 to 26 November (MWh),"Zones 8, 9, and 10 (Midcontinent Independent System Operator, Inc.) 2025"
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:8910,"demand_mw, sum",2026-11-01T00:00:00Z,11616173.0,1 to 26 November (MWh),"Zones 8, 9, and 10 (Midcontinent Independent System Operator, Inc.) 2026"
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONA,"demand_mw, sum",2025-11-01T00:00:00Z,1011826.0,1 to 26 November (MWh),West (New York Independent System Operator) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONA,"demand_mw, sum",2026-11-01T00:00:00Z,917555.0,1 to 26 November (MWh),West (New York Independent System Operator) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONB,"demand_mw, sum",2025-11-01T00:00:00Z,648678.0,1 to 26 November (MWh),Genesee (New York Independent System Operator) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONB,"demand_mw, sum",2026-11-01T00:00:00Z,613185.0,1 to 26 November (MWh),Genesee (New York Independent System Operator) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONC,"demand_mw, sum",2025-11-01T00:00:00Z,1060406.0,1 to 26 November (MWh),Central (New York Independent System Operator) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONC,"demand_mw, sum",2026-11-01T00:00:00Z,983792.0,1 to 26 November (MWh),Central (New York Independent System Operator) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZOND,"demand_mw, sum",2025-11-01T00:00:00Z,407679.0,1 to 26 November (MWh),North (New York Independent System Operator) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZOND,"demand_mw, sum",2026-11-01T00:00:00Z,371592.0,1 to 26 November (MWh),North (New York Independent System Operator) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONE,"demand_mw, sum",2025-11-01T00:00:00Z,521018.0,1 to 26 November (MWh),Mohawk Valley (New York Independent System Operator) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONE,"demand_mw, sum",2026-11-01T00:00:00Z,472285.0,1 to 26 November (MWh),Mohawk Valley (New York Independent System Operator) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONF,"demand_mw, sum",2025-11-01T00:00:00Z,798535.0,1 to 26 November (MWh),Capital (New York Independent System Operator) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONF,"demand_mw, sum",2026-11-01T00:00:00Z,765629.0,1 to 26 November (MWh),Capital (New York Independent System Operator) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONG,"demand_mw, sum",2025-11-01T00:00:00Z,638309.0,1 to 26 November (MWh),Hudson Valley (New York Independent System Operator) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONG,"demand_mw, sum",2026-11-01T00:00:00Z,626602.0,1 to 26 November (MWh),Hudson Valley (New York Independent System Operator) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONH,"demand_mw, sum",2025-11-01T00:00:00Z,180292.0,1 to 26 November (MWh),Millwood (New York Independent System Operator) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONH,"demand_mw, sum",2026-11-01T00:00:00Z,153757.0,1 to 26 November (MWh),Millwood (New York Independent System Operator) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONI,"demand_mw, sum",2025-11-01T00:00:00Z,371327.0,1 to 26 November (MWh),Dunwoodie (New York Independent System Operator) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONI,"demand_mw, sum",2026-11-01T00:00:00Z,359551.0,1 to 26 November (MWh),Dunwoodie (New York Independent System Operator) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,"demand_mw, sum",2025-11-01T00:00:00Z,3172662.0,1 to 26 November (MWh),New York City (New York Independent System Operator) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONJ,"demand_mw, sum",2026-11-01T00:00:00Z,3150584.0,1 to 26 November (MWh),New York City (New York Independent System Operator) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONK,"demand_mw, sum",2025-11-01T00:00:00Z,1230346.0,1 to 26 November (MWh),Long Island (New York Independent System Operator) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONK,"demand_mw, sum",2026-11-01T00:00:00Z,1185861.0,1 to 26 November (MWh),Long Island (New York Independent System Operator) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:CSWS,"demand_mw, sum",2025-11-01T00:00:00Z,2986986.0,1 to 26 November (MWh),AEPW American Electric Power West (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:CSWS,"demand_mw, sum",2026-11-01T00:00:00Z,3018778.0,1 to 26 November (MWh),AEPW American Electric Power West (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:EDE,"demand_mw, sum",2025-11-01T00:00:00Z,341928.0,1 to 26 November (MWh),Empire District Electric Company (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:EDE,"demand_mw, sum",2026-11-01T00:00:00Z,371224.0,1 to 26 November (MWh),Empire District Electric Company (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:GRDA,"demand_mw, sum",2025-11-01T00:00:00Z,556813.0,1 to 26 November (MWh),Grand River Dam Authority (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:GRDA,"demand_mw, sum",2026-11-01T00:00:00Z,750281.0,1 to 26 November (MWh),Grand River Dam Authority (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:INDN,"demand_mw, sum",2025-11-01T00:00:00Z,57643.0,1 to 26 November (MWh),Independence Power & Light (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:INDN,"demand_mw, sum",2026-11-01T00:00:00Z,57034.0,1 to 26 November (MWh),Independence Power & Light (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:KACY,"demand_mw, sum",2025-11-01T00:00:00Z,140827.0,1 to 26 November (MWh),Kansas City Board of Public Utilities (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:KACY,"demand_mw, sum",2026-11-01T00:00:00Z,144944.0,1 to 26 November (MWh),Kansas City Board of Public Utilities (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:KCPL,"demand_mw, sum",2025-11-01T00:00:00Z,1029772.0,1 to 26 November (MWh),Kansas City Power & Light (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:KCPL,"demand_mw, sum",2026-11-01T00:00:00Z,1106747.0,1 to 26 November (MWh),Kansas City Power & Light (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:LES,"demand_mw, sum",2025-11-01T00:00:00Z,224249.0,1 to 26 November (MWh),Lincoln Electric System (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:LES,"demand_mw, sum",2026-11-01T00:00:00Z,303695.0,1 to 26 November (MWh),Lincoln Electric System (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:MPS,"demand_mw, sum",2025-11-01T00:00:00Z,564541.0,1 to 26 November (MWh),KCP&L Greater Missouri Operations (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:MPS,"demand_mw, sum",2026-11-01T00:00:00Z,647369.0,1 to 26 November (MWh),KCP&L Greater Missouri Operations (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:NPPD,"demand_mw, sum",2025-11-01T00:00:00Z,1237671.0,1 to 26 November (MWh),Nebraska Public Power District (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:NPPD,"demand_mw, sum",2026-11-01T00:00:00Z,1259396.0,1 to 26 November (MWh),Nebraska Public Power District (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:OKGE,"demand_mw, sum",2025-11-01T00:00:00Z,2549061.0,1 to 26 November (MWh),Oklahoma Gas and Electric Co. (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:OKGE,"demand_mw, sum",2026-11-01T00:00:00Z,2518742.0,1 to 26 November (MWh),Oklahoma Gas and Electric Co. (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:OPPD,"demand_mw, sum",2025-11-01T00:00:00Z,1104419.0,1 to 26 November (MWh),Omaha Public Power District (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:OPPD,"demand_mw, sum",2026-11-01T00:00:00Z,1193512.0,1 to 26 November (MWh),Omaha Public Power District (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:SECI,"demand_mw, sum",2025-11-01T00:00:00Z,425357.0,1 to 26 November (MWh),Sunflower Electric (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:SECI,"demand_mw, sum",2026-11-01T00:00:00Z,429981.0,1 to 26 November (MWh),Sunflower Electric (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:SPRM,"demand_mw, sum",2025-11-01T00:00:00Z,200027.0,1 to 26 November (MWh),City of Springfield (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:SPRM,"demand_mw, sum",2026-11-01T00:00:00Z,209863.0,1 to 26 November (MWh),City of Springfield (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:SPS,"demand_mw, sum",2025-11-01T00:00:00Z,2524631.0,1 to 26 November (MWh),Southwestern Public Service Company (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:SPS,"demand_mw, sum",2026-11-01T00:00:00Z,2513930.0,1 to 26 November (MWh),Southwestern Public Service Company (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:WAUE,"demand_mw, sum",2025-11-01T00:00:00Z,2590619.0,1 to 26 November (MWh),Western Area Power Upper Great Plains East (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:WAUE,"demand_mw, sum",2026-11-01T00:00:00Z,2573030.0,1 to 26 November (MWh),Western Area Power Upper Great Plains East (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:WFEC,"demand_mw, sum",2025-11-01T00:00:00Z,615287.0,1 to 26 November (MWh),Western Farmers Electric Cooperative (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:WFEC,"demand_mw, sum",2026-11-01T00:00:00Z,618823.0,1 to 26 November (MWh),Western Farmers Electric Cooperative (Southwest Power Pool) 2026
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:WR,"demand_mw, sum",2025-11-01T00:00:00Z,1955304.0,1 to 26 November (MWh),Westar Energy (Southwest Power Pool) 2025
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:WR,"demand_mw, sum",2026-11-01T00:00:00Z,2037925.0,1 to 26 November (MWh),Westar Energy (Southwest Power Pool) 2026
