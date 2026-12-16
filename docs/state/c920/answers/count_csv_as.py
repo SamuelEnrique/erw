@@ -274,13 +274,17 @@ def q851():
 
 
 def q852():
-    v = collections.defaultdict(list)
+    v = collections.defaultdict(list); dy = collections.defaultdict(list)
     for r in rows("ercot_zone_prices_history"):
         if r["variable"] != "spp_rtm" or r["value"] == "":
             continue
         d = loc(r["ts_utc"], CT).date().isoformat()
         if "12-01" <= d[5:] <= "12-12" and d[:4] in ("2025", "2026"):
-            v[(r["entity"], d[:4])].append(float(r["value"]))
+            v[(r["entity"], d[:4])].append(float(r["value"])); dy[(r["entity"], d)].append(float(r["value"]))
+    for (e, d), x in dy.items():   # round Y43's charts: each day's mean, and each year's median and quarter-hours above $100
+        put("q852", f"{e.split(':')[1]}_day_{d}", statistics.mean(x))
+    for (e, y), x in v.items():
+        put("q852", f"{e.split(':')[1]}_median_{y}", statistics.median(x)); put("q852", f"{e.split(':')[1]}_above100_{y}", sum(z > 100 for z in x))
     es = sorted({e for e, _ in v})
     for e in es:
         k = e.split(":")[1]
@@ -304,11 +308,12 @@ def kind_spp(f):
 
 
 def queue(q, table, kind, last_md):
-    v = collections.defaultdict(float); n = collections.Counter(); kinds = set()
+    v = collections.defaultdict(float); n = collections.Counter(); kinds = set(); mo = collections.defaultdict(float)
     for r in rows(table):
         d = r["queue_date"]
         if d[:4] in ("2025", "2026") and d[5:10] <= last_md:
             k = kind(r["fuel_technology"]); kinds.add(k)
+            mo[(k, d[:7])] += float(r["capacity_mw"] or 0)   # round Y43's charts: MW requested each month, by kind
             v[(k, d[:4])] += float(r["capacity_mw"] or 0); n[(k, d[:4])] += 1
             v[("all", d[:4])] += float(r["capacity_mw"] or 0); n[("all", d[:4])] += 1
     for k in sorted(kinds) + ["all"]:
@@ -317,6 +322,10 @@ def queue(q, table, kind, last_md):
     put(q, "top_kind_2026", max(kinds, key=lambda k: (v[(k, "2026")], k)))
     put(q, "top_kind_2025", max(kinds, key=lambda k: (v[(k, "2025")], k)))
     put(q, "all_change_pct", pct(v[("all", "2026")], v[("all", "2025")]))
+    for k in sorted(kinds):
+        for y in ("2025", "2026"):
+            for m in range(1, 13):
+                put(q, f"{k}_mw_{y}-{m:02d}", mo[(k, f"{y}-{m:02d}")])
 
 
 def q853():
