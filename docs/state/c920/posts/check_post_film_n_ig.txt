@@ -1,0 +1,127 @@
+PASS rbill_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 23%  front load 42%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 26% empty
+     ####........
+     ###########.
+     ##########..
+     ############
+     ##########..
+     .#######....
+     .#######....
+     .#####......
+     .###########
+     .........#..
+     ....########
+     .###########
+     .###########
+     .###########
+     .###########
+     .###########
+     .###########
+     ############
+     ###########.
+PASS rbill_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 17%  front load 19%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 24% empty
+     ####........
+     ############
+     ###########.
+     ###########.
+     #######...##
+     #######...##
+     #####....###
+     ############
+     ############
+     ############
+     ###########.
+     ###########.
+     ###########.
+     .#########..
+     .###########
+     ...#########
+     ##.########.
+     ##.##...##..
+     ###########.
+PASS xeve_run_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 28%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 32% empty
+     ####........
+     #########...
+     ###########.
+     ##########..
+     ##########..
+     ##########..
+     ######......
+     ###.........
+     ###.......##
+     ####......##
+     #######..###
+     #######..###
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+PASS xeve_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 24%  front load 26%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 29% empty
+     ####........
+     ###########.
+     ############
+     ############
+     #######.....
+     ###########.
+     ###########.
+     ..##.###....
+     ..######....
+     ..#########.
+     ..#########.
+     ..#########.
+     ..#########.
+     ..#########.
+     ..#########.
+     ..#########.
+     ..#########.
+     .###########
+     ###########.
+PASS crude_run_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 23%  front load 13%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 35% empty
+     ####........
+     ##########..
+     ###########.
+     ###########.
+     ########....
+     ##########..
+     .####..##..#
+     .......#####
+     ##......####
+     ##.....#####
+     ......######
+     .....#######
+     ####.#######
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+PASS crude_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 28%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 30% empty
+     ####........
+     ##########..
+     ##########..
+     ############
+     ############
+     ..###...####
+     .####...####
+     .######.####
+     .###########
+     .######.####
+     ........####
+     .##.....####
+     ####....####
+     ####....####
+     ######..####
+     ######.#####
+     ############
+     ############
+     ############
+6 films read, 6 pass, 0 fail
