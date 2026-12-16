@@ -1,0 +1,15 @@
+# Chain 920, q535: How much of America's proved natural gas reserves is shale gas, against ten years ago?
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:08:11Z
+# Careful: EIA, proved reserves at the end of the year, bcf: shale gas (the shale series, 2007 to 2021, the last year EIA published in the table held) over all dry natural gas (the US row, eia_gas_reserves:R11:NUS). Ten years before 2021 is 2011. Shale's series is wet or dry as EIA's shale table gives it; the two series come from the same EIA survey.
+# eia_shale_gas_reserves_annual: Retrieved: 20261024T041041Z (UTC) by warehouse/connectors/eia_shale_gas_reserves.py; 0 requests of 10
+# eia_shale_gas_reserves_annual: Source: eia:natural-gas/enr/shalegas U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves, shale gas (API v2, route natural-gas/enr/shalegas), https://api.eia.gov/v2/natural-gas/enr/shalegas/
+# eia_shale_gas_reserves_annual: File holds 4455 rows, one snapshot; the previous file held 4455 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_gas_reserves_annual: Retrieved: 20261021T221659Z (UTC) by warehouse/connectors/eia_gas_reserves.py; 0 requests of 9
+# eia_gas_reserves_annual: Source: eia:natural-gas/enr/dry U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves (API v2, route natural-gas/enr/dry), https://www.eia.gov/naturalgas/crudeoilreserves/
+# eia_gas_reserves_annual: File holds 19232 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_shale_gas_reserves_annual,eia_shale_gas_reserves:RES_EPG0_R5301_NUS_BCF,proved_reserves,2021-01-01T00:00:00Z,393779.0,sh2021,shale
+eia_shale_gas_reserves_annual,eia_shale_gas_reserves:RES_EPG0_R5301_NUS_BCF,proved_reserves,2011-01-01T00:00:00Z,131616.0,sh2011,shale
+eia_shale_gas_reserves_annual,eia_shale_gas_reserves:RES_EPG0_R5301_NUS_BCF,proved_reserves,2007-01-01T00:00:00Z,23304.0,sh2007,shale
+eia_gas_reserves_annual,eia_gas_reserves:R11:NUS,proved_reserves,2021-01-01T00:00:00Z,589236.0,t2021,all dry gas
+eia_gas_reserves_annual,eia_gas_reserves:R11:NUS,proved_reserves,2011-01-01T00:00:00Z,334067.0,t2011,all dry gas

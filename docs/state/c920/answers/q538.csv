@@ -1,0 +1,144 @@
+# Chain 920, q538: How many offshore wind leases has the government sold, and how many are still held?
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:08:11Z
+# Careful: BOEM, every renewable energy lease and grant on the Outer Continental Shelf (BOEM's own status word for each). Leases, not wind farms: a lease is a right to study and build; the table does not say which are built. A few rows are grants, and two are marine hydrokinetic, not wind.
+# boem_renewable_leases: Retrieved: 20261021T183310Z (UTC) by warehouse/connectors/boem_leases.py
+# boem_renewable_leases: Source: boem:lease_and_grant_information Bureau of Ocean Energy Management (BOEM), Lease and Grant Information (renewable energy), https://www.boem.gov/renewable-energy/lease-and-grant-information
+# boem_renewable_leases: File holds 52 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+boem_renewable_leases,boem:ocs-a_0472,lease,,1.0,s_expired,Deepwater Wind
+boem_renewable_leases,boem:ocs-a_0473,lease,,1.0,s_expired,Fishermen's Energy of New Jersey LLC
+boem_renewable_leases,boem:ocs-a_0474,lease,,1.0,s_relinquished,Bluewater Wind Delaware LLC
+boem_renewable_leases,boem:ocs-a_0475,lease,,1.0,s_relinquished,Bluewater Wind New Jersey Energy LLC
+boem_renewable_leases,boem:ocs-a_0478,lease,,1.0,s_relinquished,Cape Wind
+boem_renewable_leases,boem:ocs-a_0482,lease,,1.0,s_active,GSOE I
+boem_renewable_leases,boem:ocs-a_0483,lease,,1.0,s_active,Coastal Virginia Offshore Wind Commercial
+boem_renewable_leases,boem:ocs-a_0486,lease,,1.0,s_active,Revolution Wind
+boem_renewable_leases,boem:ocs-a_0487,lease,,1.0,s_active,Sunrise Wind
+boem_renewable_leases,boem:ocs-a_0489,lease,,1.0,s_consolidated,US Wind
+boem_renewable_leases,boem:ocs-a_0490,lease,,1.0,s_active,US Wind
+boem_renewable_leases,boem:ocs-a_0495,lease,,1.0,s_relinquished,Florida Atlantic University Board of Trustees
+boem_renewable_leases,boem:ocs-a_0497,lease,,1.0,s_active,Coastal Virginia Offshore Wind Pilot Project
+boem_renewable_leases,boem:ocs-a_0498,lease,,1.0,s_active,Ocean Wind 1
+boem_renewable_leases,boem:ocs-a_0499,lease,,1.0,s_active,Atlantic Shores South
+boem_renewable_leases,boem:ocs-a_0500,lease,,1.0,s_active,Bay State Wind
+boem_renewable_leases,boem:ocs-a_0501,lease,,1.0,s_active,Vineyard Wind 1
+boem_renewable_leases,boem:ocs-a_0506,lease,,1.0,s_active,sea2shore: The Renewable Link
+boem_renewable_leases,boem:ocs-a_0508,lease,,1.0,s_active,Kitty Hawk North
+boem_renewable_leases,boem:ocs-a_0512,lease,,1.0,s_active,Empire Wind
+boem_renewable_leases,boem:ocs-a_0517,lease,,1.0,s_active,South Fork Wind
+boem_renewable_leases,boem:ocs-a_0519,lease,,1.0,s_active,Skipjack
+boem_renewable_leases,boem:ocs-a_0520,lease,,1.0,s_active,Beacon Wind
+boem_renewable_leases,boem:ocs-a_0521,lease,,1.0,s_active,SouthCoast Wind
+boem_renewable_leases,boem:ocs-a_0522,lease,,1.0,s_active,Vineyard Northeast
+boem_renewable_leases,boem:ocs-a_0530,lease,,1.0,s_consolidated,Sunrise Wind LLC
+boem_renewable_leases,boem:ocs-a_0532,lease,,1.0,s_active,Ocean Wind 2
+boem_renewable_leases,boem:ocs-a_0534,lease,,1.0,s_active,New England Wind 1
+boem_renewable_leases,boem:ocs-a_0537,lease,,1.0,s_cancelled,Bluepoint Wind
+boem_renewable_leases,boem:ocs-a_0538,lease,,1.0,s_cancelled,Attentive Energy
+boem_renewable_leases,boem:ocs-a_0539,lease,,1.0,s_relinquished,Community Offshore Wind
+boem_renewable_leases,boem:ocs-a_0541,lease,,1.0,s_active,Atlantic Offshore Wind
+boem_renewable_leases,boem:ocs-a_0542,lease,,1.0,s_active,Invenergy Wind
+boem_renewable_leases,boem:ocs-a_0544,lease,,1.0,s_active,Vineyard Mid-Atlantic LLC
+boem_renewable_leases,boem:ocs-a_0545,lease,,1.0,s_cancelled,"TotalEnergies Carolina Long Bay, LLC"
+boem_renewable_leases,boem:ocs-a_0546,lease,,1.0,s_cancelled,Cinergy Corp
+boem_renewable_leases,boem:ocs-a_0549,lease,,1.0,s_active,Atlantic Shores North
+boem_renewable_leases,boem:ocs-a_0553,lease,,1.0,s_active,State of Maine
+boem_renewable_leases,boem:ocs-a_0557,lease,,1.0,s_active,Central Atlantic
+boem_renewable_leases,boem:ocs-a_0558,lease,,1.0,s_active,Central Atlantic
+boem_renewable_leases,boem:ocs-a_0561,lease,,1.0,s_active,New England Wind 2
+boem_renewable_leases,boem:ocs-a_0562,lease,,1.0,s_cancelled,Gulf of Maine
+boem_renewable_leases,boem:ocs-a_0564,lease,,1.0,s_active,Gulf of Maine
+boem_renewable_leases,boem:ocs-a_0567,lease,,1.0,s_cancelled,Gulf of Maine
+boem_renewable_leases,boem:ocs-a_0568,lease,,1.0,s_active,Gulf of Maine
+boem_renewable_leases,boem:ocs-g_37334,lease,,1.0,s_relinquished,Gulf of America
+boem_renewable_leases,boem:ocs-p_0560,lease,,1.0,s_active,PacWave South
+boem_renewable_leases,boem:ocs-p_0561,lease,,1.0,s_relinquished,California
+boem_renewable_leases,boem:ocs-p_0562,lease,,1.0,s_active,California
+boem_renewable_leases,boem:ocs-p_0563,lease,,1.0,s_active,California
+boem_renewable_leases,boem:ocs-p_0564,lease,,1.0,s_active,California
+boem_renewable_leases,boem:ocs-p_0565,lease,,1.0,s_cancelled,California
+boem_renewable_leases,boem:ocs-a_0472,lease,,1.0,all,Deepwater Wind
+boem_renewable_leases,boem:ocs-a_0473,lease,,1.0,all,Fishermen's Energy of New Jersey LLC
+boem_renewable_leases,boem:ocs-a_0474,lease,,1.0,all,Bluewater Wind Delaware LLC
+boem_renewable_leases,boem:ocs-a_0475,lease,,1.0,all,Bluewater Wind New Jersey Energy LLC
+boem_renewable_leases,boem:ocs-a_0478,lease,,1.0,all,Cape Wind
+boem_renewable_leases,boem:ocs-a_0482,lease,,1.0,all,GSOE I
+boem_renewable_leases,boem:ocs-a_0483,lease,,1.0,all,Coastal Virginia Offshore Wind Commercial
+boem_renewable_leases,boem:ocs-a_0486,lease,,1.0,all,Revolution Wind
+boem_renewable_leases,boem:ocs-a_0487,lease,,1.0,all,Sunrise Wind
+boem_renewable_leases,boem:ocs-a_0489,lease,,1.0,all,US Wind
+boem_renewable_leases,boem:ocs-a_0490,lease,,1.0,all,US Wind
+boem_renewable_leases,boem:ocs-a_0495,lease,,1.0,all,Florida Atlantic University Board of Trustees
+boem_renewable_leases,boem:ocs-a_0497,lease,,1.0,all,Coastal Virginia Offshore Wind Pilot Project
+boem_renewable_leases,boem:ocs-a_0498,lease,,1.0,all,Ocean Wind 1
+boem_renewable_leases,boem:ocs-a_0499,lease,,1.0,all,Atlantic Shores South
+boem_renewable_leases,boem:ocs-a_0500,lease,,1.0,all,Bay State Wind
+boem_renewable_leases,boem:ocs-a_0501,lease,,1.0,all,Vineyard Wind 1
+boem_renewable_leases,boem:ocs-a_0506,lease,,1.0,all,sea2shore: The Renewable Link
+boem_renewable_leases,boem:ocs-a_0508,lease,,1.0,all,Kitty Hawk North
+boem_renewable_leases,boem:ocs-a_0512,lease,,1.0,all,Empire Wind
+boem_renewable_leases,boem:ocs-a_0517,lease,,1.0,all,South Fork Wind
+boem_renewable_leases,boem:ocs-a_0519,lease,,1.0,all,Skipjack
+boem_renewable_leases,boem:ocs-a_0520,lease,,1.0,all,Beacon Wind
+boem_renewable_leases,boem:ocs-a_0521,lease,,1.0,all,SouthCoast Wind
+boem_renewable_leases,boem:ocs-a_0522,lease,,1.0,all,Vineyard Northeast
+boem_renewable_leases,boem:ocs-a_0530,lease,,1.0,all,Sunrise Wind LLC
+boem_renewable_leases,boem:ocs-a_0532,lease,,1.0,all,Ocean Wind 2
+boem_renewable_leases,boem:ocs-a_0534,lease,,1.0,all,New England Wind 1
+boem_renewable_leases,boem:ocs-a_0537,lease,,1.0,all,Bluepoint Wind
+boem_renewable_leases,boem:ocs-a_0538,lease,,1.0,all,Attentive Energy
+boem_renewable_leases,boem:ocs-a_0539,lease,,1.0,all,Community Offshore Wind
+boem_renewable_leases,boem:ocs-a_0541,lease,,1.0,all,Atlantic Offshore Wind
+boem_renewable_leases,boem:ocs-a_0542,lease,,1.0,all,Invenergy Wind
+boem_renewable_leases,boem:ocs-a_0544,lease,,1.0,all,Vineyard Mid-Atlantic LLC
+boem_renewable_leases,boem:ocs-a_0545,lease,,1.0,all,"TotalEnergies Carolina Long Bay, LLC"
+boem_renewable_leases,boem:ocs-a_0546,lease,,1.0,all,Cinergy Corp
+boem_renewable_leases,boem:ocs-a_0549,lease,,1.0,all,Atlantic Shores North
+boem_renewable_leases,boem:ocs-a_0553,lease,,1.0,all,State of Maine
+boem_renewable_leases,boem:ocs-a_0557,lease,,1.0,all,Central Atlantic
+boem_renewable_leases,boem:ocs-a_0558,lease,,1.0,all,Central Atlantic
+boem_renewable_leases,boem:ocs-a_0561,lease,,1.0,all,New England Wind 2
+boem_renewable_leases,boem:ocs-a_0562,lease,,1.0,all,Gulf of Maine
+boem_renewable_leases,boem:ocs-a_0564,lease,,1.0,all,Gulf of Maine
+boem_renewable_leases,boem:ocs-a_0567,lease,,1.0,all,Gulf of Maine
+boem_renewable_leases,boem:ocs-a_0568,lease,,1.0,all,Gulf of Maine
+boem_renewable_leases,boem:ocs-g_37334,lease,,1.0,all,Gulf of America
+boem_renewable_leases,boem:ocs-p_0560,lease,,1.0,all,PacWave South
+boem_renewable_leases,boem:ocs-p_0561,lease,,1.0,all,California
+boem_renewable_leases,boem:ocs-p_0562,lease,,1.0,all,California
+boem_renewable_leases,boem:ocs-p_0563,lease,,1.0,all,California
+boem_renewable_leases,boem:ocs-p_0564,lease,,1.0,all,California
+boem_renewable_leases,boem:ocs-p_0565,lease,,1.0,all,California
+boem_renewable_leases,boem:ocs-a_0482,lease,,1.0,active_wind,GSOE I
+boem_renewable_leases,boem:ocs-a_0483,lease,,1.0,active_wind,Coastal Virginia Offshore Wind Commercial
+boem_renewable_leases,boem:ocs-a_0486,lease,,1.0,active_wind,Revolution Wind
+boem_renewable_leases,boem:ocs-a_0487,lease,,1.0,active_wind,Sunrise Wind
+boem_renewable_leases,boem:ocs-a_0490,lease,,1.0,active_wind,US Wind
+boem_renewable_leases,boem:ocs-a_0497,lease,,1.0,active_wind,Coastal Virginia Offshore Wind Pilot Project
+boem_renewable_leases,boem:ocs-a_0498,lease,,1.0,active_wind,Ocean Wind 1
+boem_renewable_leases,boem:ocs-a_0499,lease,,1.0,active_wind,Atlantic Shores South
+boem_renewable_leases,boem:ocs-a_0500,lease,,1.0,active_wind,Bay State Wind
+boem_renewable_leases,boem:ocs-a_0501,lease,,1.0,active_wind,Vineyard Wind 1
+boem_renewable_leases,boem:ocs-a_0506,lease,,1.0,active_wind,sea2shore: The Renewable Link
+boem_renewable_leases,boem:ocs-a_0508,lease,,1.0,active_wind,Kitty Hawk North
+boem_renewable_leases,boem:ocs-a_0512,lease,,1.0,active_wind,Empire Wind
+boem_renewable_leases,boem:ocs-a_0517,lease,,1.0,active_wind,South Fork Wind
+boem_renewable_leases,boem:ocs-a_0519,lease,,1.0,active_wind,Skipjack
+boem_renewable_leases,boem:ocs-a_0520,lease,,1.0,active_wind,Beacon Wind
+boem_renewable_leases,boem:ocs-a_0521,lease,,1.0,active_wind,SouthCoast Wind
+boem_renewable_leases,boem:ocs-a_0522,lease,,1.0,active_wind,Vineyard Northeast
+boem_renewable_leases,boem:ocs-a_0532,lease,,1.0,active_wind,Ocean Wind 2
+boem_renewable_leases,boem:ocs-a_0534,lease,,1.0,active_wind,New England Wind 1
+boem_renewable_leases,boem:ocs-a_0541,lease,,1.0,active_wind,Atlantic Offshore Wind
+boem_renewable_leases,boem:ocs-a_0542,lease,,1.0,active_wind,Invenergy Wind
+boem_renewable_leases,boem:ocs-a_0544,lease,,1.0,active_wind,Vineyard Mid-Atlantic LLC
+boem_renewable_leases,boem:ocs-a_0549,lease,,1.0,active_wind,Atlantic Shores North
+boem_renewable_leases,boem:ocs-a_0553,lease,,1.0,active_wind,State of Maine
+boem_renewable_leases,boem:ocs-a_0557,lease,,1.0,active_wind,Central Atlantic
+boem_renewable_leases,boem:ocs-a_0558,lease,,1.0,active_wind,Central Atlantic
+boem_renewable_leases,boem:ocs-a_0561,lease,,1.0,active_wind,New England Wind 2
+boem_renewable_leases,boem:ocs-a_0564,lease,,1.0,active_wind,Gulf of Maine
+boem_renewable_leases,boem:ocs-a_0568,lease,,1.0,active_wind,Gulf of Maine
+boem_renewable_leases,boem:ocs-p_0562,lease,,1.0,active_wind,California
+boem_renewable_leases,boem:ocs-p_0563,lease,,1.0,active_wind,California
+boem_renewable_leases,boem:ocs-p_0564,lease,,1.0,active_wind,California

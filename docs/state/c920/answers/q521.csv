@@ -1,0 +1,55 @@
+# Chain 920, q521: Where in Britain does a home burn the most gas?
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:08:11Z
+# Careful: DESNZ's subnational gas statistics, weather corrected, domestic consumption over domestic (consuming) meters: kWh a meter, which is close to a home but not the same (a flat with a meter counts once; a home on other heating has none). The eleven regions are England's nine, Scotland and Wales; from 2015 DESNZ gives Scotland and Great Britain only with the consumption it could not allocate included, so those rows are taken for them. DESNZ's gas year 2024 runs from mid-May 2024 to mid-May 2025; 2015 from October 2014 to September 2015.
+# desnz_gb_regional_gas_consumption_annual: Retrieved: 20261025T131751Z (UTC) by warehouse/connectors/desnz_subnational_gas_consumption.py; the workbook retrieved 2026-10-25T13:14:17Z; last modified 2026-05-05T09:57:52Z
+# desnz_gb_regional_gas_consumption_annual: Source: desnz:subnational_gas_consumption_2005_2024 Department for Energy Security and Net Zero, Subnational gas consumption statistics, 2005 to 2024 (weather corrected)
+# desnz_gb_regional_gas_consumption_annual: File holds 1966 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_midlands:consumption_domestic,consumption,2024-01-01T00:00:00Z,22034497.776,c_east_midlands_2024,the East Midlands
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_midlands:meters_domestic,meters,2024-01-01T00:00:00Z,1931236.0,m_east_midlands_2024,the East Midlands
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_of_england:consumption_domestic,consumption,2024-01-01T00:00:00Z,25690772.274,c_east_of_england_2024,the East of England
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_of_england:meters_domestic,meters,2024-01-01T00:00:00Z,2244616.0,m_east_of_england_2024,the East of England
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:london:consumption_domestic,consumption,2024-01-01T00:00:00Z,35792918.711,c_london_2024,London
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:london:meters_domestic,meters,2024-01-01T00:00:00Z,2998751.0,m_london_2024,London
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_east:consumption_domestic,consumption,2024-01-01T00:00:00Z,13471171.946,c_north_east_2024,the North East
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_east:meters_domestic,meters,2024-01-01T00:00:00Z,1170949.0,m_north_east_2024,the North East
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_west:consumption_domestic,consumption,2024-01-01T00:00:00Z,33841192.833,c_north_west_2024,the North West
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_west:meters_domestic,meters,2024-01-01T00:00:00Z,3040306.0,m_north_west_2024,the North West
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_east:consumption_domestic,consumption,2024-01-01T00:00:00Z,40478814.245,c_south_east_2024,the South East
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_east:meters_domestic,meters,2024-01-01T00:00:00Z,3460481.0,m_south_east_2024,the South East
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_west:consumption_domestic,consumption,2024-01-01T00:00:00Z,19971805.297,c_south_west_2024,the South West
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_west:meters_domestic,meters,2024-01-01T00:00:00Z,2013841.0,m_south_west_2024,the South West
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:west_midlands:consumption_domestic,consumption,2024-01-01T00:00:00Z,25818367.615,c_west_midlands_2024,the West Midlands
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:west_midlands:meters_domestic,meters,2024-01-01T00:00:00Z,2240399.0,m_west_midlands_2024,the West Midlands
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:yorkshire_humber:consumption_domestic,consumption,2024-01-01T00:00:00Z,25872386.684,c_yorkshire_humber_2024,Yorkshire and the Humber
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:yorkshire_humber:meters_domestic,meters,2024-01-01T00:00:00Z,2230332.0,m_yorkshire_humber_2024,Yorkshire and the Humber
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:scotland_inc_unallocated:consumption_domestic,consumption,2024-01-01T00:00:00Z,25084558.286,c_scotland_2024,Scotland
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:scotland_inc_unallocated:meters_domestic,meters,2024-01-01T00:00:00Z,2177615.0,m_scotland_2024,Scotland
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:wales:consumption_domestic,consumption,2024-01-01T00:00:00Z,12349653.172,c_wales_2024,Wales
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:wales:meters_domestic,meters,2024-01-01T00:00:00Z,1175740.0,m_wales_2024,Wales
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:great_britain_inc_unallocated:consumption_domestic,consumption,2024-01-01T00:00:00Z,280605464.567,c_great_britain_2024,Great Britain
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:great_britain_inc_unallocated:meters_domestic,meters,2024-01-01T00:00:00Z,24702708.0,m_great_britain_2024,Great Britain
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_midlands:consumption_domestic,consumption,2015-01-01T00:00:00Z,23896249.55,c_east_midlands_2015,the East Midlands
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_midlands:meters_domestic,meters,2015-01-01T00:00:00Z,1761317.0,m_east_midlands_2015,the East Midlands
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_of_england:consumption_domestic,consumption,2015-01-01T00:00:00Z,28093954.963,c_east_of_england_2015,the East of England
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_of_england:meters_domestic,meters,2015-01-01T00:00:00Z,2059484.0,m_east_of_england_2015,the East of England
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:london:consumption_domestic,consumption,2015-01-01T00:00:00Z,40065782.698,c_london_2015,London
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:london:meters_domestic,meters,2015-01-01T00:00:00Z,2969156.0,m_london_2015,London
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_east:consumption_domestic,consumption,2015-01-01T00:00:00Z,14799529.64,c_north_east_2015,the North East
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_east:meters_domestic,meters,2015-01-01T00:00:00Z,1092894.0,m_north_east_2015,the North East
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_west:consumption_domestic,consumption,2015-01-01T00:00:00Z,37473786.488,c_north_west_2015,the North West
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_west:meters_domestic,meters,2015-01-01T00:00:00Z,2869201.0,m_north_west_2015,the North West
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_east:consumption_domestic,consumption,2015-01-01T00:00:00Z,44008266.075,c_south_east_2015,the South East
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_east:meters_domestic,meters,2015-01-01T00:00:00Z,3191121.0,m_south_east_2015,the South East
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_west:consumption_domestic,consumption,2015-01-01T00:00:00Z,21791727.176,c_south_west_2015,the South West
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_west:meters_domestic,meters,2015-01-01T00:00:00Z,1844375.0,m_south_west_2015,the South West
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:west_midlands:consumption_domestic,consumption,2015-01-01T00:00:00Z,28000774.782,c_west_midlands_2015,the West Midlands
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:west_midlands:meters_domestic,meters,2015-01-01T00:00:00Z,2093516.0,m_west_midlands_2015,the West Midlands
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:yorkshire_humber:consumption_domestic,consumption,2015-01-01T00:00:00Z,29091883.444,c_yorkshire_humber_2015,Yorkshire and the Humber
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:yorkshire_humber:meters_domestic,meters,2015-01-01T00:00:00Z,2101608.0,m_yorkshire_humber_2015,Yorkshire and the Humber
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:scotland_inc_unallocated:consumption_domestic,consumption,2015-01-01T00:00:00Z,27475056.679,c_scotland_2015,Scotland
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:scotland_inc_unallocated:meters_domestic,meters,2015-01-01T00:00:00Z,1987216.0,m_scotland_2015,Scotland
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:wales:consumption_domestic,consumption,2015-01-01T00:00:00Z,13871002.852,c_wales_2015,Wales
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:wales:meters_domestic,meters,2015-01-01T00:00:00Z,1111936.0,m_wales_2015,Wales
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:great_britain_inc_unallocated:consumption_domestic,consumption,2015-01-01T00:00:00Z,308683488.534,c_great_britain_2015,Great Britain
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:great_britain_inc_unallocated:meters_domestic,meters,2015-01-01T00:00:00Z,23090318.0,m_great_britain_2015,Great Britain

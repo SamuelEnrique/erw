@@ -1,0 +1,25 @@
+# Chain 920, q528: How does Singapore make its electricity?
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:08:11Z
+# Careful: Refused as asked: the fuels Singapore burns to make its electricity are not in the tables held (SingStat's two tables give generation and use, not fuel). Held instead: electricity generated in 2025 (the twelve months of M890831) and electricity consumed by user in 2024 (M890841, the newest year), MWh. Households, commerce and services, industry, transport and others are SingStat's own top rows; their parts are not added again.
+# singstat_singapore_electricity: Retrieved: 20261024T212900Z (UTC) by warehouse/connectors/singstat_electricity.py; the requests retrieved M890831 2026-10-24T06:06:34Z; M890841 2026-10-24T06:06:37Z
+# singstat_singapore_electricity: Source: singstat:M890831_M890841 Singapore Department of Statistics, SingStat Table Builder, https://tablebuilder.singstat.gov.sg/table/TS/M890831
+# singstat_singapore_electricity: File holds 1009 rows, one snapshot; the previous file held 1009 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+singstat_singapore_electricity,singstat:sg,m890841_electricity_consumption,2024-01-01T00:00:00Z,57639700.0,cons,2024
+singstat_singapore_electricity,singstat:sg,m890841_households,2024-01-01T00:00:00Z,8422300.0,households,2024
+singstat_singapore_electricity,singstat:sg,m890841_commerce_and_service_related,2024-01-01T00:00:00Z,23195000.0,commerce_and_service_related,2024
+singstat_singapore_electricity,singstat:sg,m890841_industrial_related,2024-01-01T00:00:00Z,22704000.0,industrial_related,2024
+singstat_singapore_electricity,singstat:sg,m890841_transport_related,2024-01-01T00:00:00Z,3199800.0,transport_related,2024
+singstat_singapore_electricity,singstat:sg,m890841_others,2024-01-01T00:00:00Z,118600.0,others,2024
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-01-01T00:00:00Z,4833500.0,gen25,2025-01
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-02-01T00:00:00Z,4460500.0,gen25,2025-02
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-03-01T00:00:00Z,4991200.0,gen25,2025-03
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-04-01T00:00:00Z,4921200.0,gen25,2025-04
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-05-01T00:00:00Z,5252800.0,gen25,2025-05
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-06-01T00:00:00Z,5148600.0,gen25,2025-06
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-07-01T00:00:00Z,5352500.0,gen25,2025-07
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-08-01T00:00:00Z,5182400.0,gen25,2025-08
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-09-01T00:00:00Z,4940800.0,gen25,2025-09
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-10-01T00:00:00Z,5195700.0,gen25,2025-10
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-11-01T00:00:00Z,5093100.0,gen25,2025-11
+singstat_singapore_electricity,singstat:sg,m890831_electricity_generation,2025-12-01T00:00:00Z,5038100.0,gen25,2025-12
