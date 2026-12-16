@@ -151,7 +151,9 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Stills, films, frames: `docs/research/motion/posts/c920/`. Film checks: `docs/state/c920/posts/film_checks.md`.
 - Review page: `docs/reviews/review-2026-12-15-yearend-findings.md`.
 
+- 08:43 to 08:52 UTC. Part AB: shapes of the twenty tables read (runs/c920/shapes_ab1.txt to shapes_ab4.txt); route 2 `count_csv_ab.py` written and committed first, then amended before route 1 (q518's series ran the wrong way: the Gulf Coast's receipts from the Midwest is the flow asked; q520 counted by state); route 1 `build_ab.py` (via runs/c920/body_ab.py and assemble_ab.py) writes q501 to q520 as CSV, Python and Stata; route 2 recounts 242 figures, 0 differ. q519 refused as asked (NAICS 2371 not held); q507 and q515 refused in part. Round Y26 registered (preregistered_y26.md, batch26.md, check_batch26.py 9 checks equal, precheck_y26.py); nine readers launched. Renders of Y5 still held: 1.7 GB free on C, the daily run holds the data lock to 12:34 UTC.
+
 ## Next
 
 - Part AA: candidates.md, specs for Y5 (`permian_run`, `permian_map`, `permian_level_map`), stills and films under the build lock, first-five-second readers from film 133, records, the review page from item 81; then row C920-19 after a merge, tests and held_public, and a message to chain 900.
-- Then Part AB (q501 to q520) the same way.
+- Part AB: round Y26's readers, round_y26.md, candidates.md, then specs, stills and films of anything kept, the same way.
