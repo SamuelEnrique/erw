@@ -26,7 +26,7 @@ M = {
     "coopout_map": {}, "coopout_storm_map": {}, "tcred_hi_map": {},
     # the first-five-second readers (07:50): "changes with the time" read as a cut phrase; quake_run's Oklahoma area wore the Texas colour
     "tprice_run": {"ticker": {"words": "of American homes on a\ntime-of-day price, in"}},
-    "tprice_map": {"ticker": {"words": "of a state's homes on a\ntime-of-day price, 2025"}},
+    "tprice_map": {"ticker": {"words": "of homes on a time-of-day price, 2025"}},
     "quake_run": {"noBand": True},
     # the second look (06:35): two titles of 99 and 101 characters wrap to four lines in the stills; four run charts' closing words on the x ticks
     "price_run": {"lines": 4}, "nino_bars": {"lines": 4},
