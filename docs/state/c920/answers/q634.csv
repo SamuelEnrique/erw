@@ -1,0 +1,9 @@
+# Chain 920, q634: What do Europe's mid-sized factories pay for electricity now, against before the gas crisis?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: Refused as asked: Eurostat's table nrg_pc_205_v holds each consumption band's share of non-household electricity consumption, not prices. Held: the share used in Germany by the largest band (150,000 MWh a year and over), 2025 against 2021.
+# eurostat_nonhousehold_bands_annual: Retrieved: 20261026T063158Z (UTC) by warehouse/connectors/eurostat_nonhousehold_bands.py; the file retrieved 2026-10-26T06:30:20Z
+# eurostat_nonhousehold_bands_annual: Source: eurostat:nrg_pc_205_v Eurostat, Non-household consumption volumes of electricity by consumption bands (nrg_pc_205_v), https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205_v/default/table
+# eurostat_nonhousehold_bands_annual: File holds 2013 rows, 2017-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 2013 rows: 2013 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_nonhousehold_bands_annual,eurostat_nonhh_bands:DE:MWH_GE150000,consumption_share,2021-01-01T00:00:00Z,19.3,de2021,2021
+eurostat_nonhousehold_bands_annual,eurostat_nonhh_bands:DE:MWH_GE150000,consumption_share,2025-01-01T00:00:00Z,22.1774,de2025,2025

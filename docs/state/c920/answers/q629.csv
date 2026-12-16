@@ -1,0 +1,42 @@
+# Chain 920, q629: Which grid signed the most agreements to connect new power plants this year?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: Berkeley Lab's Queued Up (2026 edition, through 2025): the megawatts of generation and storage whose interconnection agreement was signed in 2025, by grid (the seven ISOs, the non-ISO West and Southeast); 2026 is not held. Not every grid's agreements carry a year: 97% of ERCOT's signed megawatts do, 5% of PJM's (none after 2022), so PJM's 2025 is not counted and the ranking is of what is dated. Signing is not building.
+# interconnection_agreements_by_grid: Retrieved: 20261023T015246Z (UTC), computed from the tables held; no request was made.
+# interconnection_agreements_by_grid: Source: lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics
+# interconnection_agreements_by_grid: File holds 438 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+interconnection_agreements_by_grid,interconnection_agreements:caiso,mw_signed_in_year,2025-01-01T00:00:00Z,30959.97,g25,caiso
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2025-01-01T00:00:00Z,54644.89,g25,ercot
+interconnection_agreements_by_grid,interconnection_agreements:iso_ne,mw_signed_in_year,2025-01-01T00:00:00Z,1797.93,g25,iso_ne
+interconnection_agreements_by_grid,interconnection_agreements:miso,mw_signed_in_year,2025-01-01T00:00:00Z,24271.06,g25,miso
+interconnection_agreements_by_grid,interconnection_agreements:us,mw_signed_in_year,2025-01-01T00:00:00Z,112118.13,us25,us
+interconnection_agreements_by_grid,interconnection_agreements:west,mw_signed_in_year,2025-01-01T00:00:00Z,444.27,g25,west
+interconnection_agreements_by_grid,interconnection_agreements:ercot,projects_signed_in_year,2025-01-01T00:00:00Z,214.0,ep,ercot
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2024-01-01T00:00:00Z,29014.6,e24,ercot
+interconnection_agreements_by_grid,interconnection_agreements:caiso,mw_signed_in_year,2025-01-01T00:00:00Z,30959.97,c25,caiso
+interconnection_agreements_by_grid,interconnection_agreements:miso,mw_signed_in_year,2025-01-01T00:00:00Z,24271.06,m25,miso
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2025-01-01T00:00:00Z,54644.89,e25,ercot
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2015-01-01T00:00:00Z,752.8,d_ercot,2015
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2016-01-01T00:00:00Z,484.0,d_ercot,2016
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2017-01-01T00:00:00Z,197.01,d_ercot,2017
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2018-01-01T00:00:00Z,1064.22,d_ercot,2018
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2019-01-01T00:00:00Z,1937.6,d_ercot,2019
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2020-01-01T00:00:00Z,7430.87,d_ercot,2020
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2021-01-01T00:00:00Z,4823.61,d_ercot,2021
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2022-01-01T00:00:00Z,10002.54,d_ercot,2022
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2023-01-01T00:00:00Z,18896.35,d_ercot,2023
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2024-01-01T00:00:00Z,29014.6,d_ercot,2024
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed_in_year,2025-01-01T00:00:00Z,54644.89,d_ercot,2025
+interconnection_agreements_by_grid,interconnection_agreements:ercot,mw_signed,2025-01-01T00:00:00Z,132566.07,a_ercot,ercot
+interconnection_agreements_by_grid,interconnection_agreements:pjm,mw_signed_in_year,2018-01-01T00:00:00Z,247.8,d_pjm,2018
+interconnection_agreements_by_grid,interconnection_agreements:pjm,mw_signed_in_year,2019-01-01T00:00:00Z,99.9,d_pjm,2019
+interconnection_agreements_by_grid,interconnection_agreements:pjm,mw_signed_in_year,2020-01-01T00:00:00Z,1339.9,d_pjm,2020
+interconnection_agreements_by_grid,interconnection_agreements:pjm,mw_signed_in_year,2021-01-01T00:00:00Z,425.7,d_pjm,2021
+interconnection_agreements_by_grid,interconnection_agreements:pjm,mw_signed_in_year,2022-01-01T00:00:00Z,180.0,d_pjm,2022
+interconnection_agreements_by_grid,interconnection_agreements:pjm,mw_signed,2025-01-01T00:00:00Z,44065.82,a_pjm,pjm
+interconnection_agreements_by_grid,interconnection_agreements:nyiso,mw_signed_in_year,2019-01-01T00:00:00Z,78.0,d_nyiso,2019
+interconnection_agreements_by_grid,interconnection_agreements:nyiso,mw_signed_in_year,2020-01-01T00:00:00Z,160.0,d_nyiso,2020
+interconnection_agreements_by_grid,interconnection_agreements:nyiso,mw_signed_in_year,2021-01-01T00:00:00Z,2942.9,d_nyiso,2021
+interconnection_agreements_by_grid,interconnection_agreements:nyiso,mw_signed_in_year,2022-01-01T00:00:00Z,127.5,d_nyiso,2022
+interconnection_agreements_by_grid,interconnection_agreements:nyiso,mw_signed_in_year,2023-01-01T00:00:00Z,3623.0,d_nyiso,2023
+interconnection_agreements_by_grid,interconnection_agreements:nyiso,mw_signed,2025-01-01T00:00:00Z,6931.4,a_nyiso,nyiso

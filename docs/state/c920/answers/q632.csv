@@ -1,0 +1,14 @@
+# Chain 920, q632: How much of the UK's power plant capacity is connected to local networks rather than the national grid?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: DUKES table 5.12: the UK's installed capacity at the end of each year (not de-rated) by connection, the distribution networks against the transmission grid, 2025 against 2011 (the first year held). Rooftop solar and other small plants are in the distribution figure as DESNZ estimates them. Installed megawatts are not output: solar's are many, its hours of sun few.
+# desnz_uk_capacity_by_connection_annual: Retrieved: 20261025T205604Z (UTC) by warehouse/connectors/desnz_dukes_connection.py; the workbook retrieved 2026-10-25T20:54:18Z; last modified 2026-07-29T17:20:40Z
+# desnz_uk_capacity_by_connection_annual: Source: desnz:dukes_5_12_capacity_by_connection Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.12, Plant installed capacity, by connection
+# desnz_uk_capacity_by_connection_annual: File holds 1245 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_capacity_by_connection_annual,desnz_conn:uk:distribution:total,installed_capacity,2011-01-01T00:00:00Z,15040.9721,dist2011,2011
+desnz_uk_capacity_by_connection_annual,desnz_conn:uk:all:total,installed_capacity,2011-01-01T00:00:00Z,95931.0218,all2011,2011
+desnz_uk_capacity_by_connection_annual,desnz_conn:uk:transmission:total,installed_capacity,2011-01-01T00:00:00Z,80890.0497,trans2011,2011
+desnz_uk_capacity_by_connection_annual,desnz_conn:uk:distribution:total,installed_capacity,2025-01-01T00:00:00Z,42436.5755,dist2025,2025
+desnz_uk_capacity_by_connection_annual,desnz_conn:uk:all:total,installed_capacity,2025-01-01T00:00:00Z,111103.434,all2025,2025
+desnz_uk_capacity_by_connection_annual,desnz_conn:uk:transmission:total,installed_capacity,2025-01-01T00:00:00Z,68666.8586,trans2025,2025
+desnz_uk_capacity_by_connection_annual,desnz_conn:uk:distribution:solar,installed_capacity,2025-01-01T00:00:00Z,21331.4937,dsol,2025

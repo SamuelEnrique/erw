@@ -1,0 +1,306 @@
+# Chain 920, q625: How much more electricity does the government's outlook expect America's industry to use by 2050?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: EIA's Annual Energy Outlook 2026, purchased electricity of every industry in its industrial tables, trillion Btu, summed over the 23 rows that do not overlap (bulk chemicals' heat and power row, not its hydrogen part; refining's total row, not its refinery-only part). Electricity a plant makes for itself is not purchased and not in it. AEO2026 names no Reference case: the Counterfactual Baseline case is counted, with the lowest and highest 2050 sums of its 11 cases beside it. A projection, not a measurement.
+# eia_aeo_industrial: Retrieved: 20261119T114805Z (UTC) by warehouse/connectors/eia_aeo_industrial.py; 42 requests of 60
+# eia_aeo_industrial: Source: eia:aeo_industrial U.S. Energy Information Administration, Annual Energy Outlook 2026 (API v2, route aeo/2026), https://www.eia.gov/outlooks/aeo/
+# eia_aeo_industrial: File holds 75504 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:altelec,consumption,2050-01-01T00:00:00Z,76.890465,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:alttrnp,consumption,2050-01-01T00:00:00Z,77.193169,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:cb2026,consumption,2025-01-01T00:00:00Z,73.791504,cb2025,Aluminum Industry : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:cb2026,consumption,2050-01-01T00:00:00Z,77.138794,cb2050,Aluminum Industry : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:cb2026,consumption,2050-01-01T00:00:00Z,77.138794,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:electrnp,consumption,2050-01-01T00:00:00Z,76.999443,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:highZTC,consumption,2050-01-01T00:00:00Z,77.07724,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:higheldmd,consumption,2050-01-01T00:00:00Z,77.389702,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:highogs,consumption,2050-01-01T00:00:00Z,77.431969,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:hm2026,consumption,2050-01-01T00:00:00Z,85.400711,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:lm2026,consumption,2050-01-01T00:00:00Z,63.711006,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:lowZTC,consumption,2050-01-01T00:00:00Z,76.123207,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_aap_prc_NA_NA_trlbtu.117dcf:lowogs,consumption,2050-01-01T00:00:00Z,75.726746,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:altelec,consumption,2050-01-01T00:00:00Z,222.493195,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:alttrnp,consumption,2050-01-01T00:00:00Z,222.37439,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:cb2026,consumption,2025-01-01T00:00:00Z,178.061951,cb2025,Nonmanufacturing : Energy Use : Agriculture : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:cb2026,consumption,2050-01-01T00:00:00Z,221.991028,cb2050,Nonmanufacturing : Energy Use : Agriculture : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:cb2026,consumption,2050-01-01T00:00:00Z,221.991028,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:electrnp,consumption,2050-01-01T00:00:00Z,222.905365,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:highZTC,consumption,2050-01-01T00:00:00Z,221.776154,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:higheldmd,consumption,2050-01-01T00:00:00Z,221.941162,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:highogs,consumption,2050-01-01T00:00:00Z,225.483521,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:hm2026,consumption,2050-01-01T00:00:00Z,243.839127,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:lm2026,consumption,2050-01-01T00:00:00Z,195.034195,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:lowZTC,consumption,2050-01-01T00:00:00Z,223.199829,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_agg_prc_NA_NA_trlbtu.9d8f70:lowogs,consumption,2050-01-01T00:00:00Z,213.230164,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:altelec,consumption,2050-01-01T00:00:00Z,545.676941,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:alttrnp,consumption,2050-01-01T00:00:00Z,535.583374,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:cb2026,consumption,2025-01-01T00:00:00Z,334.130676,cb2025,Bulk Chemical : Energy Use : Heat and Power : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:cb2026,consumption,2050-01-01T00:00:00Z,529.861938,cb2050,Bulk Chemical : Energy Use : Heat and Power : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:cb2026,consumption,2050-01-01T00:00:00Z,529.861938,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:electrnp,consumption,2050-01-01T00:00:00Z,552.868652,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:highZTC,consumption,2050-01-01T00:00:00Z,530.530457,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:higheldmd,consumption,2050-01-01T00:00:00Z,538.619629,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:highogs,consumption,2050-01-01T00:00:00Z,520.730164,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:hm2026,consumption,2050-01-01T00:00:00Z,634.356506,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:lm2026,consumption,2050-01-01T00:00:00Z,461.499207,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:lowZTC,consumption,2050-01-01T00:00:00Z,526.682373,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_bch_hap_prc_NA_trlbtu.14f786:lowogs,consumption,2050-01-01T00:00:00Z,653.761047,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:altelec,consumption,2050-01-01T00:00:00Z,58.0424,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:alttrnp,consumption,2050-01-01T00:00:00Z,57.911324,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:cb2026,consumption,2025-01-01T00:00:00Z,55.606285,cb2025,Cement Industry : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:cb2026,consumption,2050-01-01T00:00:00Z,58.039883,cb2050,Cement Industry : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:cb2026,consumption,2050-01-01T00:00:00Z,58.039883,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:electrnp,consumption,2050-01-01T00:00:00Z,57.908585,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:highZTC,consumption,2050-01-01T00:00:00Z,58.027649,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:higheldmd,consumption,2050-01-01T00:00:00Z,58.143452,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:highogs,consumption,2050-01-01T00:00:00Z,58.488766,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:hm2026,consumption,2050-01-01T00:00:00Z,66.822624,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:lm2026,consumption,2050-01-01T00:00:00Z,50.711182,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:lowZTC,consumption,2050-01-01T00:00:00Z,57.975861,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cem_prc_NA_NA_trlbtu.81489a:lowogs,consumption,2050-01-01T00:00:00Z,56.125313,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:altelec,consumption,2050-01-01T00:00:00Z,64.712662,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:alttrnp,consumption,2050-01-01T00:00:00Z,71.58535,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:cb2026,consumption,2025-01-01T00:00:00Z,47.203407,cb2025,Metal-based Durables : Computers : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:cb2026,consumption,2050-01-01T00:00:00Z,63.958366,cb2050,Metal-based Durables : Computers : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:cb2026,consumption,2050-01-01T00:00:00Z,63.958366,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:electrnp,consumption,2050-01-01T00:00:00Z,72.403313,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:highZTC,consumption,2050-01-01T00:00:00Z,62.867409,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:higheldmd,consumption,2050-01-01T00:00:00Z,65.212364,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:highogs,consumption,2050-01-01T00:00:00Z,51.162003,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:hm2026,consumption,2050-01-01T00:00:00Z,70.306679,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:lm2026,consumption,2050-01-01T00:00:00Z,53.118118,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:lowZTC,consumption,2050-01-01T00:00:00Z,63.526848,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cmpr_elc_NA_NA_trlbtu.80f61c:lowogs,consumption,2050-01-01T00:00:00Z,81.433205,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:altelec,consumption,2050-01-01T00:00:00Z,404.736328,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:alttrnp,consumption,2050-01-01T00:00:00Z,404.410034,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:cb2026,consumption,2025-01-01T00:00:00Z,366.941284,cb2025,Nonmanufacturing : Energy Use : Construction : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:cb2026,consumption,2050-01-01T00:00:00Z,403.539673,cb2050,Nonmanufacturing : Energy Use : Construction : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:cb2026,consumption,2050-01-01T00:00:00Z,403.539673,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:electrnp,consumption,2050-01-01T00:00:00Z,405.626404,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:highZTC,consumption,2050-01-01T00:00:00Z,403.114899,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:higheldmd,consumption,2050-01-01T00:00:00Z,404.38916,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:highogs,consumption,2050-01-01T00:00:00Z,412.143402,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:hm2026,consumption,2050-01-01T00:00:00Z,444.783386,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:lm2026,consumption,2050-01-01T00:00:00Z,366.87262,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:lowZTC,consumption,2050-01-01T00:00:00Z,406.682678,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_cns_prc_NA_NA_trlbtu.2271a8:lowogs,consumption,2050-01-01T00:00:00Z,382.922974,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:altelec,consumption,2050-01-01T00:00:00Z,32.646309,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:alttrnp,consumption,2050-01-01T00:00:00Z,33.417583,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:cb2026,consumption,2025-01-01T00:00:00Z,31.19508,cb2025,Metal-based Durables : Electrical Equipment : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:cb2026,consumption,2050-01-01T00:00:00Z,32.480793,cb2050,Metal-based Durables : Electrical Equipment : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:cb2026,consumption,2050-01-01T00:00:00Z,32.480793,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:electrnp,consumption,2050-01-01T00:00:00Z,33.583817,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:highZTC,consumption,2050-01-01T00:00:00Z,32.360813,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:higheldmd,consumption,2050-01-01T00:00:00Z,32.669445,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:highogs,consumption,2050-01-01T00:00:00Z,31.533962,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:hm2026,consumption,2050-01-01T00:00:00Z,40.387398,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:lm2026,consumption,2050-01-01T00:00:00Z,24.933487,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:lowZTC,consumption,2050-01-01T00:00:00Z,32.611374,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_eei_elc_NA_NA_trlbtu.91e4de:lowogs,consumption,2050-01-01T00:00:00Z,33.710777,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:altelec,consumption,2050-01-01T00:00:00Z,147.903976,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:alttrnp,consumption,2050-01-01T00:00:00Z,147.231827,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:cb2026,consumption,2025-01-01T00:00:00Z,122.634827,cb2025,Metal-based Durables : Fabricated Metal Products : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:cb2026,consumption,2050-01-01T00:00:00Z,146.906021,cb2050,Metal-based Durables : Fabricated Metal Products : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:cb2026,consumption,2050-01-01T00:00:00Z,146.906021,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:electrnp,consumption,2050-01-01T00:00:00Z,148.260056,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:highZTC,consumption,2050-01-01T00:00:00Z,146.723511,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:higheldmd,consumption,2050-01-01T00:00:00Z,148.368896,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:highogs,consumption,2050-01-01T00:00:00Z,148.95314,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:hm2026,consumption,2050-01-01T00:00:00Z,168.147522,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:lm2026,consumption,2050-01-01T00:00:00Z,129.9104,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:lowZTC,consumption,2050-01-01T00:00:00Z,147.255417,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fbp_elc_NA_NA_trlbtu.03b273:lowogs,consumption,2050-01-01T00:00:00Z,139.762329,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:altelec,consumption,2050-01-01T00:00:00Z,298.621429,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:alttrnp,consumption,2050-01-01T00:00:00Z,297.285278,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:cb2026,consumption,2025-01-01T00:00:00Z,234.624039,cb2025,Food Industry : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:cb2026,consumption,2050-01-01T00:00:00Z,296.312317,cb2050,Food Industry : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:cb2026,consumption,2050-01-01T00:00:00Z,296.312317,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:electrnp,consumption,2050-01-01T00:00:00Z,299.785706,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:highZTC,consumption,2050-01-01T00:00:00Z,296.03476,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:higheldmd,consumption,2050-01-01T00:00:00Z,296.809235,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:highogs,consumption,2050-01-01T00:00:00Z,295.019592,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:hm2026,consumption,2050-01-01T00:00:00Z,326.04129,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:lm2026,consumption,2050-01-01T00:00:00Z,271.056671,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:lowZTC,consumption,2050-01-01T00:00:00Z,299.028809,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_fdp_prc_NA_NA_trlbtu.c65246:lowogs,consumption,2050-01-01T00:00:00Z,325.368927,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:altelec,consumption,2050-01-01T00:00:00Z,30.05723,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:alttrnp,consumption,2050-01-01T00:00:00Z,29.637543,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:cb2026,consumption,2025-01-01T00:00:00Z,38.110249,cb2025,Glass Industry : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:cb2026,consumption,2050-01-01T00:00:00Z,29.951672,cb2050,Glass Industry : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:cb2026,consumption,2050-01-01T00:00:00Z,29.951672,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:electrnp,consumption,2050-01-01T00:00:00Z,29.87991,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:highZTC,consumption,2050-01-01T00:00:00Z,30.005663,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:higheldmd,consumption,2050-01-01T00:00:00Z,30.04237,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:highogs,consumption,2050-01-01T00:00:00Z,29.316624,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:hm2026,consumption,2050-01-01T00:00:00Z,33.791203,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:lm2026,consumption,2050-01-01T00:00:00Z,26.723328,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:lowZTC,consumption,2050-01-01T00:00:00Z,29.730261,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ggr_prc_NA_NA_trlbtu.0a5c02:lowogs,consumption,2050-01-01T00:00:00Z,29.549307,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:altelec,consumption,2050-01-01T00:00:00Z,292.498077,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:alttrnp,consumption,2050-01-01T00:00:00Z,294.212494,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:cb2026,consumption,2025-01-01T00:00:00Z,237.577484,cb2025,Iron and Steel : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:cb2026,consumption,2050-01-01T00:00:00Z,292.053253,cb2050,Iron and Steel : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:cb2026,consumption,2050-01-01T00:00:00Z,292.053253,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:electrnp,consumption,2050-01-01T00:00:00Z,294.7612,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:highZTC,consumption,2050-01-01T00:00:00Z,291.98761,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:higheldmd,consumption,2050-01-01T00:00:00Z,294.292847,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:highogs,consumption,2050-01-01T00:00:00Z,288.556458,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:hm2026,consumption,2050-01-01T00:00:00Z,328.540192,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:lm2026,consumption,2050-01-01T00:00:00Z,258.817535,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:lowZTC,consumption,2050-01-01T00:00:00Z,292.936462,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ism_prc_NA_NA_trlbtu.f3d24d:lowogs,consumption,2050-01-01T00:00:00Z,284.845642,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:altelec,consumption,2050-01-01T00:00:00Z,142.368896,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:alttrnp,consumption,2050-01-01T00:00:00Z,143.38092,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:cb2026,consumption,2025-01-01T00:00:00Z,96.17231,cb2025,Other Manufacturing : Light Chemicals : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:cb2026,consumption,2050-01-01T00:00:00Z,139.50087,cb2050,Other Manufacturing : Light Chemicals : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:cb2026,consumption,2050-01-01T00:00:00Z,139.50087,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:electrnp,consumption,2050-01-01T00:00:00Z,146.820343,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:highZTC,consumption,2050-01-01T00:00:00Z,138.551941,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:higheldmd,consumption,2050-01-01T00:00:00Z,142.055878,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:highogs,consumption,2050-01-01T00:00:00Z,139.151642,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:hm2026,consumption,2050-01-01T00:00:00Z,201.058777,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:lm2026,consumption,2050-01-01T00:00:00Z,125.074265,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:lowZTC,consumption,2050-01-01T00:00:00Z,139.438019,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_litechem_elc_NA_NA_trlbtu.e5d827:lowogs,consumption,2050-01-01T00:00:00Z,174.007751,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:altelec,consumption,2050-01-01T00:00:00Z,50.466267,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:alttrnp,consumption,2050-01-01T00:00:00Z,50.887806,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:cb2026,consumption,2025-01-01T00:00:00Z,44.380348,cb2025,Metal-based Durables : Machinery : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:cb2026,consumption,2050-01-01T00:00:00Z,50.279537,cb2050,Metal-based Durables : Machinery : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:cb2026,consumption,2050-01-01T00:00:00Z,50.279537,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:electrnp,consumption,2050-01-01T00:00:00Z,51.08596,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:highZTC,consumption,2050-01-01T00:00:00Z,50.163822,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:higheldmd,consumption,2050-01-01T00:00:00Z,50.483501,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:highogs,consumption,2050-01-01T00:00:00Z,50.302029,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:hm2026,consumption,2050-01-01T00:00:00Z,55.844627,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:lm2026,consumption,2050-01-01T00:00:00Z,45.385952,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:lowZTC,consumption,2050-01-01T00:00:00Z,50.513355,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_mchi_elc_NA_NA_trlbtu.c61c64:lowogs,consumption,2050-01-01T00:00:00Z,49.564709,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:altelec,consumption,2050-01-01T00:00:00Z,517.922852,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:alttrnp,consumption,2050-01-01T00:00:00Z,509.574585,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:cb2026,consumption,2025-01-01T00:00:00Z,444.153809,cb2025,Nonmanufacturing : Energy Use : Mining : Purchased Electricity excluding Oil Shale
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:cb2026,consumption,2050-01-01T00:00:00Z,513.30481,cb2050,Nonmanufacturing : Energy Use : Mining : Purchased Electricity excluding Oil Shale
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:cb2026,consumption,2050-01-01T00:00:00Z,513.30481,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:electrnp,consumption,2050-01-01T00:00:00Z,513.558899,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:highZTC,consumption,2050-01-01T00:00:00Z,515.812134,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:higheldmd,consumption,2050-01-01T00:00:00Z,520.088867,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:highogs,consumption,2050-01-01T00:00:00Z,631.015015,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:hm2026,consumption,2050-01-01T00:00:00Z,533.447998,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:lm2026,consumption,2050-01-01T00:00:00Z,494.023132,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:lowZTC,consumption,2050-01-01T00:00:00Z,495.976471,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_peo_NA_NA_trlbtu.a27210:lowogs,consumption,2050-01-01T00:00:00Z,325.594604,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:altelec,consumption,2050-01-01T00:00:00Z,0.0,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:alttrnp,consumption,2050-01-01T00:00:00Z,0.0,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:cb2026,consumption,2025-01-01T00:00:00Z,0.0,cb2025,Nonmanufacturing : Energy Use : Mining : Purchased Electricity for Oil Shale
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:cb2026,consumption,2050-01-01T00:00:00Z,0.0,cb2050,Nonmanufacturing : Energy Use : Mining : Purchased Electricity for Oil Shale
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:cb2026,consumption,2050-01-01T00:00:00Z,0.0,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:electrnp,consumption,2050-01-01T00:00:00Z,0.0,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:highZTC,consumption,2050-01-01T00:00:00Z,0.0,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:higheldmd,consumption,2050-01-01T00:00:00Z,0.0,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:highogs,consumption,2050-01-01T00:00:00Z,0.0,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:hm2026,consumption,2050-01-01T00:00:00Z,0.0,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:lm2026,consumption,2050-01-01T00:00:00Z,0.0,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:lowZTC,consumption,2050-01-01T00:00:00Z,0.0,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ming_pes_NA_NA_trlbtu.38ceaf:lowogs,consumption,2050-01-01T00:00:00Z,0.0,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:altelec,consumption,2050-01-01T00:00:00Z,174.685913,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:alttrnp,consumption,2050-01-01T00:00:00Z,175.977493,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:cb2026,consumption,2025-01-01T00:00:00Z,174.163696,cb2025,Other Manufacturing : Miscellaneous Finished Goods : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:cb2026,consumption,2050-01-01T00:00:00Z,172.85704,cb2050,Other Manufacturing : Miscellaneous Finished Goods : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:cb2026,consumption,2050-01-01T00:00:00Z,172.85704,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:electrnp,consumption,2050-01-01T00:00:00Z,177.945404,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:highZTC,consumption,2050-01-01T00:00:00Z,172.618835,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:higheldmd,consumption,2050-01-01T00:00:00Z,173.852951,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:highogs,consumption,2050-01-01T00:00:00Z,170.39473,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:hm2026,consumption,2050-01-01T00:00:00Z,200.538086,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:lm2026,consumption,2050-01-01T00:00:00Z,143.878662,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:lowZTC,consumption,2050-01-01T00:00:00Z,174.019028,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_misfingds_elc_NA_NA_trlbtu.3972df:lowogs,consumption,2050-01-01T00:00:00Z,190.045685,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:altelec,consumption,2050-01-01T00:00:00Z,267.396759,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:alttrnp,consumption,2050-01-01T00:00:00Z,267.088196,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:cb2026,consumption,2025-01-01T00:00:00Z,253.336212,cb2025,Other Manufacturing : Other Primary Metals : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:cb2026,consumption,2050-01-01T00:00:00Z,266.664001,cb2050,Other Manufacturing : Other Primary Metals : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:cb2026,consumption,2050-01-01T00:00:00Z,266.664001,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:electrnp,consumption,2050-01-01T00:00:00Z,267.842834,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:highZTC,consumption,2050-01-01T00:00:00Z,266.298492,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:higheldmd,consumption,2050-01-01T00:00:00Z,266.8237,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:highogs,consumption,2050-01-01T00:00:00Z,269.650635,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:hm2026,consumption,2050-01-01T00:00:00Z,313.522217,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:lm2026,consumption,2050-01-01T00:00:00Z,259.93103,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:lowZTC,consumption,2050-01-01T00:00:00Z,268.201172,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_othprimet_elc_NA_NA_trlbtu.f41076:lowogs,consumption,2050-01-01T00:00:00Z,256.923431,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:altelec,consumption,2050-01-01T00:00:00Z,126.516586,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:alttrnp,consumption,2050-01-01T00:00:00Z,125.87912,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:cb2026,consumption,2025-01-01T00:00:00Z,121.841904,cb2025,Other Manufacturing : Other Non-Metallic Minerals : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:cb2026,consumption,2050-01-01T00:00:00Z,125.895821,cb2050,Other Manufacturing : Other Non-Metallic Minerals : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:cb2026,consumption,2050-01-01T00:00:00Z,125.895821,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:electrnp,consumption,2050-01-01T00:00:00Z,126.571053,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:highZTC,consumption,2050-01-01T00:00:00Z,125.768463,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:higheldmd,consumption,2050-01-01T00:00:00Z,126.141251,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:highogs,consumption,2050-01-01T00:00:00Z,126.716003,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:hm2026,consumption,2050-01-01T00:00:00Z,143.963928,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:lm2026,consumption,2050-01-01T00:00:00Z,110.501076,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:lowZTC,consumption,2050-01-01T00:00:00Z,126.657684,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_otnonmetmin_elc_NA_NA_trlbtu.c1bbe4:lowogs,consumption,2050-01-01T00:00:00Z,121.123444,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:altelec,consumption,2050-01-01T00:00:00Z,238.271942,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:alttrnp,consumption,2050-01-01T00:00:00Z,236.772659,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:cb2026,consumption,2025-01-01T00:00:00Z,195.197266,cb2025,Other Manufacturing : Plastics : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:cb2026,consumption,2050-01-01T00:00:00Z,236.972961,cb2050,Other Manufacturing : Plastics : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:cb2026,consumption,2050-01-01T00:00:00Z,236.972961,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:electrnp,consumption,2050-01-01T00:00:00Z,238.15921,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:highZTC,consumption,2050-01-01T00:00:00Z,236.730453,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:higheldmd,consumption,2050-01-01T00:00:00Z,238.175476,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:highogs,consumption,2050-01-01T00:00:00Z,242.066864,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:hm2026,consumption,2050-01-01T00:00:00Z,270.390442,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:lm2026,consumption,2050-01-01T00:00:00Z,209.317841,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:lowZTC,consumption,2050-01-01T00:00:00Z,238.183777,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_pli_elc_NA_NA_trlbtu.ee5d79:lowogs,consumption,2050-01-01T00:00:00Z,226.345261,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:altelec,consumption,2050-01-01T00:00:00Z,209.745453,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:alttrnp,consumption,2050-01-01T00:00:00Z,204.924683,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:cb2026,consumption,2025-01-01T00:00:00Z,187.856155,cb2025,Paper Industry : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:cb2026,consumption,2050-01-01T00:00:00Z,209.402451,cb2050,Paper Industry : Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:cb2026,consumption,2050-01-01T00:00:00Z,209.402451,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:electrnp,consumption,2050-01-01T00:00:00Z,205.255066,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:highZTC,consumption,2050-01-01T00:00:00Z,209.588364,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:higheldmd,consumption,2050-01-01T00:00:00Z,209.692322,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:highogs,consumption,2050-01-01T00:00:00Z,216.581451,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:hm2026,consumption,2050-01-01T00:00:00Z,258.323334,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:lm2026,consumption,2050-01-01T00:00:00Z,164.51413,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:lowZTC,consumption,2050-01-01T00:00:00Z,209.879547,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_ppm_prc_NA_NA_trlbtu.a7f05c:lowogs,consumption,2050-01-01T00:00:00Z,186.422531,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:altelec,consumption,2050-01-01T00:00:00Z,153.333817,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:alttrnp,consumption,2050-01-01T00:00:00Z,191.434464,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:cb2026,consumption,2025-01-01T00:00:00Z,180.330994,cb2025,Refining Industry : Total Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:cb2026,consumption,2050-01-01T00:00:00Z,152.992996,cb2050,Refining Industry : Total Energy Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:cb2026,consumption,2050-01-01T00:00:00Z,152.992996,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:electrnp,consumption,2050-01-01T00:00:00Z,190.756622,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:highZTC,consumption,2050-01-01T00:00:00Z,152.916992,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:higheldmd,consumption,2050-01-01T00:00:00Z,152.72934,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:highogs,consumption,2050-01-01T00:00:00Z,128.558807,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:hm2026,consumption,2050-01-01T00:00:00Z,167.532288,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:lm2026,consumption,2050-01-01T00:00:00Z,144.437042,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:lowZTC,consumption,2050-01-01T00:00:00Z,150.622223,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_refliq_prc_NA_NA_trlbtu.f593ab:lowogs,consumption,2050-01-01T00:00:00Z,146.054306,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:altelec,consumption,2050-01-01T00:00:00Z,176.987885,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:alttrnp,consumption,2050-01-01T00:00:00Z,176.53009,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:cb2026,consumption,2025-01-01T00:00:00Z,126.961227,cb2025,Metal-based Durables : Transportation Equipment : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:cb2026,consumption,2050-01-01T00:00:00Z,176.371689,cb2050,Metal-based Durables : Transportation Equipment : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:cb2026,consumption,2050-01-01T00:00:00Z,176.371689,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:electrnp,consumption,2050-01-01T00:00:00Z,177.145187,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:highZTC,consumption,2050-01-01T00:00:00Z,176.218552,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:higheldmd,consumption,2050-01-01T00:00:00Z,176.730225,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:highogs,consumption,2050-01-01T00:00:00Z,177.103775,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:hm2026,consumption,2050-01-01T00:00:00Z,216.982361,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:lm2026,consumption,2050-01-01T00:00:00Z,161.541168,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:lowZTC,consumption,2050-01-01T00:00:00Z,176.983093,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_teq_elc_NA_NA_trlbtu.23ce43:lowogs,consumption,2050-01-01T00:00:00Z,177.353394,all50,lowogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:altelec,consumption,2050-01-01T00:00:00Z,66.682732,all50,altelec
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:alttrnp,consumption,2050-01-01T00:00:00Z,65.897079,all50,alttrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:cb2026,consumption,2025-01-01T00:00:00Z,69.193626,cb2025,Other Manufacturing : Wood Products : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:cb2026,consumption,2050-01-01T00:00:00Z,66.364128,cb2050,Other Manufacturing : Wood Products : Use : Purchased Electricity
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:cb2026,consumption,2050-01-01T00:00:00Z,66.364128,all50,cb2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:electrnp,consumption,2050-01-01T00:00:00Z,66.232124,all50,electrnp
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:highZTC,consumption,2050-01-01T00:00:00Z,66.362366,all50,highZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:higheldmd,consumption,2050-01-01T00:00:00Z,66.683525,all50,higheldmd
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:highogs,consumption,2050-01-01T00:00:00Z,68.164444,all50,highogs
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:hm2026,consumption,2050-01-01T00:00:00Z,87.420128,all50,hm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:lm2026,consumption,2050-01-01T00:00:00Z,57.670067,all50,lm2026
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:lowZTC,consumption,2050-01-01T00:00:00Z,66.715218,all50,lowZTC
+eia_aeo_industrial,eia_aeo_2026:cnsm_NA_idal_wdp_elc_NA_NA_trlbtu.0554d3:lowogs,consumption,2050-01-01T00:00:00Z,62.004543,all50,lowogs

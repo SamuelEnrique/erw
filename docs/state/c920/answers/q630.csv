@@ -1,0 +1,717 @@
+# Chain 920, q630: Which state leans most on power plants that stand in other states?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: Refused as asked: the table holds natural gas pipelines' capacity at state borders (EIA's state-to-state capacity, 2026-01 issue), not power plants or electricity. Held: the pipeline capacity entering each state from another state or from abroad, 2025, billion cubic feet a day, and the state with the most. Capacity is what the pipes can carry, not what they carried.
+# eia_state_to_state_capacity: Retrieved: 20261023T212419Z (UTC) by warehouse/connectors/eia_state_to_state.py
+# eia_state_to_state_capacity: Source: eia:state_to_state_capacity EIA, Natural Gas Data, Pipelines, https://www.eia.gov/naturalgas/data.php
+# eia_state_to_state_capacity: File holds 19311 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:connecticut:fairfield:new_york:putnam:1,capacity,2025-01-01T00:00:00Z,0.275,in,New York
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:connecticut:windham:rhode_island:providence:1,capacity,2025-01-01T00:00:00Z,1.235,in,Rhode Island
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:massachusetts:worcester:rhode_island:providence:1,capacity,2025-01-01T00:00:00Z,0.275,in,Rhode Island
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:new_jersey:bergen:new_york:rockland:1,capacity,2025-01-01T00:00:00Z,1.625,in,New York
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:new_york:putnam:connecticut:fairfield:1,capacity,2025-01-01T00:00:00Z,1.83,in,Connecticut
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:new_york:rockland:new_jersey:bergen:1,capacity,2025-01-01T00:00:00Z,0.275,in,New Jersey
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:rhode_island:providence:connecticut:windham:1,capacity,2025-01-01T00:00:00Z,0.275,in,Connecticut
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:rhode_island:providence:massachusetts:worcester:1,capacity,2025-01-01T00:00:00Z,1.18,in,Massachusetts
+eia_state_to_state_capacity,eia_s2s:alliance_pipeline_co:iowa:scott:illinois:rock_island:1,capacity,2025-01-01T00:00:00Z,1.875,in,Illinois
+eia_state_to_state_capacity,eia_s2s:alliance_pipeline_co:minnesota:mower:iowa:mitchell:1,capacity,2025-01-01T00:00:00Z,1.875,in,Iowa
+eia_state_to_state_capacity,eia_s2s:alliance_pipeline_co:north_dakota:roberts:minnesota:traverse:1,capacity,2025-01-01T00:00:00Z,1.875,in,Minnesota
+eia_state_to_state_capacity,eia_s2s:alliance_pipeline_co:saskatchewan:saskatchewan:north_dakota:renville:1,capacity,2025-01-01T00:00:00Z,1.875,in,North Dakota
+eia_state_to_state_capacity,eia_s2s:american_midstream_alatenn_llc:mississippi:alcorn:tennessee:mcnairy:1,capacity,2025-01-01T00:00:00Z,0.091,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:american_midstream_alatenn_llc:mississippi:tishomingo:alabama:colbert:1,capacity,2025-01-01T00:00:00Z,0.035,in,Alabama
+eia_state_to_state_capacity,eia_s2s:american_midstream_midla:louisiana:concordia:mississippi:adams:1,capacity,2025-01-01T00:00:00Z,0.07,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:american_midstream_midla:mississippi:wilkinson:louisiana:west_feliciana:1,capacity,2025-01-01T00:00:00Z,0.07,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:anaconda_gathering_system:gulf_of_america_deepwater:green_canyon_608:gulf_of_america:ship_shoal_207:1,capacity,2025-01-01T00:00:00Z,0.55,in,Gulf of America
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:arkansas:chicot:louisiana:west_carroll:1,capacity,2025-01-01T00:00:00Z,1.315,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:arkansas:chicot:mississippi:washington:1,capacity,2025-01-01T00:00:00Z,1.43,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:illinois:cook:indiana:lake:1,capacity,2025-01-01T00:00:00Z,1.384,in,Indiana
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:illinois:mc_herny:wisconsin:walworth:1,capacity,2025-01-01T00:00:00Z,1.892,in,Wisconsin
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:elkhart:michigan:cass:1,capacity,2025-01-01T00:00:00Z,1.52,in,Michigan
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:lake:illinois:cook:1,capacity,2025-01-01T00:00:00Z,1.384,in,Illinois
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:spencer:kentucky:daviees:1,capacity,2025-01-01T00:00:00Z,0.915,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:steuben:ohio:williams:1,capacity,2025-01-01T00:00:00Z,1.748,in,Ohio
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:iowa:louisa:illinois:mercer:1,capacity,2025-01-01T00:00:00Z,0.653,in,Illinois
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:kansas:brown:nebraska:richardson:1,capacity,2025-01-01T00:00:00Z,0.693,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:kentucky:calloway:tennessee:henry:1,capacity,2025-01-01T00:00:00Z,0.915,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:kentucky:daviees:indiana:spencer:1,capacity,2025-01-01T00:00:00Z,1.386,in,Indiana
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:louisiana:west_carroll:arkansas:chicot:1,capacity,2025-01-01T00:00:00Z,1.43,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:michigan:cass:indiana:elkhart:1,capacity,2025-01-01T00:00:00Z,1.567,in,Indiana
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:michigan:iron:wisconsin:florence:1,capacity,2025-01-01T00:00:00Z,0.86,in,Wisconsin
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:michigan:lawnee:ohio:fulton:1,capacity,2025-01-01T00:00:00Z,0.1,in,Ohio
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:michigan:st_clair:ontario:ontario:1,capacity,2025-01-01T00:00:00Z,0.15,in,Ontario
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:mississippi:marshall:tennessee:fayette:1,capacity,2025-01-01T00:00:00Z,1.753,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:mississippi:washington:arkansas:chicot:1,capacity,2025-01-01T00:00:00Z,1.315,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:missouri:harrison:iowa:decatur:1,capacity,2025-01-01T00:00:00Z,0.68,in,Iowa
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:nebraska:richardson:missouri:holt:1,capacity,2025-01-01T00:00:00Z,0.693,in,Missouri
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:ohio:fulton:michigan:lawnee:1,capacity,2025-01-01T00:00:00Z,0.932,in,Michigan
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:ohio:williams:indiana:steuben:1,capacity,2025-01-01T00:00:00Z,0.617,in,Indiana
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:oklahoma:beaver:kansas:meade:1,capacity,2025-01-01T00:00:00Z,0.853,in,Kansas
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:oklahoma:beckham:texas:wheeler:1,capacity,2025-01-01T00:00:00Z,0.18,in,Texas
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:tennessee:fayette:mississippi:marshall:1,capacity,2025-01-01T00:00:00Z,1.54,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:tennessee:henry:kentucky:calloway:1,capacity,2025-01-01T00:00:00Z,1.398,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:texas:wheeler:oklahoma:roger_mills:1,capacity,2025-01-01T00:00:00Z,0.58,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:wisconsin:marinette:michigan:menominee:1,capacity,2025-01-01T00:00:00Z,0.148,in,Michigan
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:wisconsin:walworth:illinois:mc_herny:1,capacity,2025-01-01T00:00:00Z,0.7,in,Illinois
+eia_state_to_state_capacity,eia_s2s:arkansas_oklahoma_gas_corp:arkansas:le_flore:oklahoma:sebastian:1,capacity,2025-01-01T00:00:00Z,0.02,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:arkansas_oklahoma_gas_corp:oklahoma:sequoyah:arkansas:sebastian:1,capacity,2025-01-01T00:00:00Z,0.018,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:b_r_pipeline_co:tennessee:marion:alabama:jackson:1,capacity,2025-01-01T00:00:00Z,0.021,in,Alabama
+eia_state_to_state_capacity,eia_s2s:bison_pipeline_llc:montana:fallon:north_dakota:bowman:1,capacity,2025-01-01T00:00:00Z,0.477,in,North Dakota
+eia_state_to_state_capacity,eia_s2s:bison_pipeline_llc:wyoming:campbell:montana:powder_river:1,capacity,2025-01-01T00:00:00Z,0.477,in,Montana
+eia_state_to_state_capacity,eia_s2s:black_marlin_pipeline_co:gulf_of_america:gulf_of_america:texas:galveston:1,capacity,2025-01-01T00:00:00Z,0.163,in,Texas
+eia_state_to_state_capacity,eia_s2s:blue_dolphin_pipeline_co:gulf_of_america:galveston_area_350:texas:brazoria:1,capacity,2025-01-01T00:00:00Z,0.235,in,Texas
+eia_state_to_state_capacity,eia_s2s:bluefield_gas_co:west_virginia:mercer:virginia:tazwell:1,capacity,2025-01-01T00:00:00Z,0.012,in,Virginia
+eia_state_to_state_capacity,eia_s2s:bluewater_pipeline_co:michigan:st_clair:ontario:sarnia:1,capacity,2025-01-01T00:00:00Z,0.5,in,Ontario
+eia_state_to_state_capacity,eia_s2s:bluewater_pipeline_co:ontario:sarnia:michigan:st_clair:1,capacity,2025-01-01T00:00:00Z,0.25,in,Michigan
+eia_state_to_state_capacity,eia_s2s:canyon_chief:gulf_of_america_deepwater:gulf_of_america:gulf_of_america:main_pass_261a:1,capacity,2025-01-01T00:00:00Z,0.5,in,Gulf of America
+eia_state_to_state_capacity,eia_s2s:centra_minnesota_pipeline_inc:manitoba:manitoba:minnesota:roseau:1,capacity,2025-01-01T00:00:00Z,0.063,in,Minnesota
+eia_state_to_state_capacity,eia_s2s:centra_minnesota_pipeline_inc:minnesota:lake_of_the_woods:ontario:ontario:1,capacity,2025-01-01T00:00:00Z,0.063,in,Ontario
+eia_state_to_state_capacity,eia_s2s:centra_minnesota_pipeline_inc:ontario:ontario:minnesota:koochiching:1,capacity,2025-01-01T00:00:00Z,0.025,in,Minnesota
+eia_state_to_state_capacity,eia_s2s:central_new_york_oil_and_gas_company:new_york:tioga:pennsylvania:bradford:1,capacity,2025-01-01T00:00:00Z,0.812,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:central_new_york_oil_and_gas_company:pennsylvania:bradford:new_york:tioga:1,capacity,2025-01-01T00:00:00Z,0.812,in,New York
+eia_state_to_state_capacity,eia_s2s:chandeleur_pipeline_co:gulf_of_america:gulf_of_america:mississippi:jackson:1,capacity,2025-01-01T00:00:00Z,0.322,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:chandeleur_pipeline_co:gulf_of_america:mobile:alabama:gulf_of_america:1,capacity,2025-01-01T00:00:00Z,0.075,in,Alabama
+eia_state_to_state_capacity,eia_s2s:cheyenne_plains_pipeline:colorado:kit_carson:kansas:sherman:1,capacity,2025-01-01T00:00:00Z,0.82,in,Kansas
+eia_state_to_state_capacity,eia_s2s:chinook_pipeline_co:montana:blaine:saskatchewan:saskatchewan:1,capacity,2025-01-01T00:00:00Z,0.015,in,Saskatchewan
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:colorado:baca:kansas:morton:1,capacity,2025-01-01T00:00:00Z,0.463,in,Kansas
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:colorado:baca:oklahoma:cimarron:1,capacity,2025-01-01T00:00:00Z,0.514,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:colorado:moffat:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,0.18,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:kansas:baca:oklahoma:cimarron:1,capacity,2025-01-01T00:00:00Z,0.323,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:kansas:morton:colorado:baca:1,capacity,2025-01-01T00:00:00Z,0.34,in,Colorado
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:oklahoma:cimarron:colorado:baca:1,capacity,2025-01-01T00:00:00Z,0.2,in,Colorado
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:oklahoma:cimarron:texas:sherman:1,capacity,2025-01-01T00:00:00Z,0.284,in,Texas
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:texas:sherman:oklahoma:cimarron:1,capacity,2025-01-01T00:00:00Z,0.2,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:utah:uintah:colorado:rio_blanco:1,capacity,2025-01-01T00:00:00Z,0.165,in,Colorado
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:wyoming:laramie:colorado:weld:1,capacity,2025-01-01T00:00:00Z,0.625,in,Colorado
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:wyoming:park:montana:carbon:1,capacity,2025-01-01T00:00:00Z,0.06,in,Montana
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:delaware:new_castle:new_jersey:gloucester:1,capacity,2025-01-01T00:00:00Z,0.141,in,New Jersey
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:kentucky:boyd:west_virginia:wayne:1,capacity,2025-01-01T00:00:00Z,2.162,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:kentucky:mason:ohio:adams:1,capacity,2025-01-01T00:00:00Z,0.057,in,Ohio
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:maryland:allegany:west_virginia:mineral:1,capacity,2025-01-01T00:00:00Z,0.052,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:maryland:cecil:pennsylvania:lancaster:1,capacity,2025-01-01T00:00:00Z,0.206,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:ohio:columbiana:pennsylvania:beaver:1,capacity,2025-01-01T00:00:00Z,0.007,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:ohio:gallia:west_virginia:mason:1,capacity,2025-01-01T00:00:00Z,0.015,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:ohio:lawrence:west_virginia:wayne:1,capacity,2025-01-01T00:00:00Z,1.5,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:delaware:delaware:new_castle:1,capacity,2025-01-01T00:00:00Z,0.174,in,Delaware
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:fayette:west_virginia:monongalia:1,capacity,2025-01-01T00:00:00Z,1.285,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:fulton:maryland:washington:1,capacity,2025-01-01T00:00:00Z,0.104,in,Maryland
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:greene:west_virginia:marshall:1,capacity,2025-01-01T00:00:00Z,1.5,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:northampton:new_jersey:warren:1,capacity,2025-01-01T00:00:00Z,0.423,in,New Jersey
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:pike:new_york:orange:1,capacity,2025-01-01T00:00:00Z,0.281,in,New York
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:washington:west_virginia:brooke:1,capacity,2025-01-01T00:00:00Z,1.095,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:virginia:fairfax:maryland:montgomery:1,capacity,2025-01-01T00:00:00Z,1.68,in,Maryland
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:virginia:greenville:north_carolina:northampton:1,capacity,2025-01-01T00:00:00Z,0.037,in,North Carolina
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:hardy:virginia:shenandoah:1,capacity,2025-01-01T00:00:00Z,2.644,in,Virginia
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:marshall:ohio:monroe:1,capacity,2025-01-01T00:00:00Z,2.23,in,Ohio
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:mason:ohio:gallia:1,capacity,2025-01-01T00:00:00Z,0.896,in,Ohio
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:mineral:maryland:garret:1,capacity,2025-01-01T00:00:00Z,0.004,in,Maryland
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:mingo:kentucky:martin:1,capacity,2025-01-01T00:00:00Z,0.076,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:monongalia:pennsylvania:fayette:1,capacity,2025-01-01T00:00:00Z,1.275,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:wayne:kentucky:boyd:1,capacity,2025-01-01T00:00:00Z,3.05,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:gulf_of_america:gulf_of_america:louisiana:vermillion:1,capacity,2025-01-01T00:00:00Z,0.0,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:kentucky:macon:tennessee:monroe:1,capacity,2025-01-01T00:00:00Z,2.545,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:louisiana:richland:mississippi:warren:1,capacity,2025-01-01T00:00:00Z,2.576,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:mississippi:tishomingo:tennessee:hardin:1,capacity,2025-01-01T00:00:00Z,2.268,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:mississippi:warren:louisiana:richland:1,capacity,2025-01-01T00:00:00Z,2.823,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:tennessee:monroe:kentucky:macon:1,capacity,2025-01-01T00:00:00Z,2.317,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:tennessee:monroe:mississippi:corinth:1,capacity,2025-01-01T00:00:00Z,2.591,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:comanche_trail_pipeline:texas:el_paso:mexico:mexico:1,capacity,2025-01-01T00:00:00Z,1.1,in,Mexico
+eia_state_to_state_capacity,eia_s2s:connector_pipeline_co:alberta:alberta:montana:glacier:1,capacity,2025-01-01T00:00:00Z,0.02,in,Montana
+eia_state_to_state_capacity,eia_s2s:crossroads_pipeline_co:indiana:de_kalb:ohio:defiance:1,capacity,2025-01-01T00:00:00Z,0.25,in,Ohio
+eia_state_to_state_capacity,eia_s2s:dauphin_island_gathering_system:gulf_of_america:gulf_of_america:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,1.1,in,Alabama
+eia_state_to_state_capacity,eia_s2s:delfin_lng_utos_pipeline:gulf_of_america:gulf_of_america:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,1.04,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:delta_natural_gas_co:kentucky:whitley:tennessee:campbell:1,capacity,2025-01-01T00:00:00Z,0.005,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:destin_pipeline_co:gulf_of_america:viosca_knoll_900:mississippi:jackson:1,capacity,2025-01-01T00:00:00Z,1.0,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:discovery_pl_co:gulf_of_america:ewing_bank_873:louisiana:lafourche:1,capacity,2025-01-01T00:00:00Z,0.75,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:dominion_carolina_gas_transmission:georgia:effingham:south_carolina:jasper:1,capacity,2025-01-01T00:00:00Z,0.19,in,South Carolina
+eia_state_to_state_capacity,eia_s2s:dominion_carolina_gas_transmission:south_carolina:jasper:georgia:chatham:1,capacity,2025-01-01T00:00:00Z,0.19,in,Georgia
+eia_state_to_state_capacity,eia_s2s:dominion_cove_point_lng_lp:maryland:charles:virginia:fairfax:1,capacity,2025-01-01T00:00:00Z,1.535,in,Virginia
+eia_state_to_state_capacity,eia_s2s:dominion_cove_point_lng_lp:virginia:fairfax:maryland:charles:1,capacity,2025-01-01T00:00:00Z,1.257,in,Maryland
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:maryland:frederick:virginia:loudoun:1,capacity,2025-01-01T00:00:00Z,0.622,in,Virginia
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:maryland:washington:pennsylvania:franklin:1,capacity,2025-01-01T00:00:00Z,0.7,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:new_york:allegany:pennsylvania:potter:1,capacity,2025-01-01T00:00:00Z,0.15,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:ohio:columbiana:pennsylvania:beaver:1,capacity,2025-01-01T00:00:00Z,0.56,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:beaver:ohio:columbiana:1,capacity,2025-01-01T00:00:00Z,0.15,in,Ohio
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:buchanan:west_virginia:mcdowell:1,capacity,2025-01-01T00:00:00Z,0.245,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:crawford:ohio:ashtabula:1,capacity,2025-01-01T00:00:00Z,0.595,in,Ohio
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:franklin:maryland:washington:1,capacity,2025-01-01T00:00:00Z,0.924,in,Maryland
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:potter:new_york:allegany:1,capacity,2025-01-01T00:00:00Z,0.125,in,New York
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:tioga:new_york:steuben:1,capacity,2025-01-01T00:00:00Z,0.998,in,New York
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:virginia:loudoun:maryland:montgomery:1,capacity,2025-01-01T00:00:00Z,0.7,in,Maryland
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:west_virginia:marshall:pennsylvania:greene:1,capacity,2025-01-01T00:00:00Z,0.185,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:west_virginia:monongalia:pennsylvania:greene:1,capacity,2025-01-01T00:00:00Z,1.284,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:west_virginia:wetzel:ohio:monroe:1,capacity,2025-01-01T00:00:00Z,0.959,in,Ohio
+eia_state_to_state_capacity,eia_s2s:double_e_pipeline:new_mexico:eddy:texas:loving:1,capacity,2025-01-01T00:00:00Z,1.35,in,Texas
+eia_state_to_state_capacity,eia_s2s:east_breaks_gathering:gulf_of_america_deepwater:alimos_canyon_ac25:gulf_of_america:hi_a573:1,capacity,2025-01-01T00:00:00Z,0.4,in,Gulf of America
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:tennessee:hamilton:georgia:catoosa:1,capacity,2025-01-01T00:00:00Z,0.222,in,Georgia
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:tennessee:washington:virginia:sullivan:1,capacity,2025-01-01T00:00:00Z,0.07,in,Virginia
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:virginia:henry:north_carolina:rockingham:1,capacity,2025-01-01T00:00:00Z,0.57,in,North Carolina
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:virginia:sullivan:tennessee:washington:1,capacity,2025-01-01T00:00:00Z,0.22,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:delaware:sussex:maryland:dorchester:1,capacity,2025-01-01T00:00:00Z,0.022,in,Maryland
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:delaware:sussex:maryland:wicomico:1,capacity,2025-01-01T00:00:00Z,0.014,in,Maryland
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:maryland:cecil:delaware:new_castle:1,capacity,2025-01-01T00:00:00Z,0.206,in,Delaware
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:pennsylvania:chester:delaware:new_castle:1,capacity,2025-01-01T00:00:00Z,0.08,in,Delaware
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:pennsylvania:chester:maryland:cecil:1,capacity,2025-01-01T00:00:00Z,0.206,in,Maryland
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:arizona:cochise:mexico:sonora:1,capacity,2025-01-01T00:00:00Z,0.503,in,Mexico
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:arizona:lapaz:california:riverside:1,capacity,2025-01-01T00:00:00Z,2.424,in,California
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:arizona:mohave:california:san_bernardino:1,capacity,2025-01-01T00:00:00Z,2.08,in,California
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:arizona:santa_cruz:mexico:sonora:1,capacity,2025-01-01T00:00:00Z,0.009,in,Mexico
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:colorado:laplata:new_mexico:san_juan:1,capacity,2025-01-01T00:00:00Z,0.79,in,New Mexico
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:new_mexico:eddy:texas:winkler:1,capacity,2025-01-01T00:00:00Z,0.159,in,Texas
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:new_mexico:hidalgo:arizona:cochise:1,capacity,2025-01-01T00:00:00Z,2.672,in,Arizona
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:new_mexico:lea:texas:yoakum:1,capacity,2025-01-01T00:00:00Z,0.7,in,Texas
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:new_mexico:mckinley:arizona:apache:1,capacity,2025-01-01T00:00:00Z,2.247,in,Arizona
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:oklahoma:beckham:texas:wheeler:1,capacity,2025-01-01T00:00:00Z,0.25,in,Texas
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:texas:el_paso:mexico:chihuahua:1,capacity,2025-01-01T00:00:00Z,0.91,in,Mexico
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:texas:el_paso:new_mexico:dona_ana:1,capacity,2025-01-01T00:00:00Z,2.822,in,New Mexico
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:texas:wheeler:oklahoma:roger_mills:1,capacity,2025-01-01T00:00:00Z,0.152,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:texas:yoakum:new_mexico:lea:1,capacity,2025-01-01T00:00:00Z,0.7,in,New Mexico
+eia_state_to_state_capacity,eia_s2s:empire_pipeline_inc:new_york:erie:ontario:ontario:1,capacity,2025-01-01T00:00:00Z,0.65,in,Ontario
+eia_state_to_state_capacity,eia_s2s:empire_pipeline_inc:ontario:ontario:new_york:erie:1,capacity,2025-01-01T00:00:00Z,0.75,in,New York
+eia_state_to_state_capacity,eia_s2s:empire_pipeline_inc:pennsylvania:tioga:new_york:steuben:1,capacity,2025-01-01T00:00:00Z,0.65,in,New York
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:arkansas:benton:missouri:mc_donald:1,capacity,2025-01-01T00:00:00Z,0.1,in,Missouri
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:arkansas:columbia:louisiana:webster:1,capacity,2025-01-01T00:00:00Z,0.156,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:arkansas:miller:texas:bowie:1,capacity,2025-01-01T00:00:00Z,0.15,in,Texas
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:louisiana:caddo:texas:harrison:1,capacity,2025-01-01T00:00:00Z,0.025,in,Texas
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:louisiana:webster:arkansas:columbia:1,capacity,2025-01-01T00:00:00Z,0.135,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:mississippi:de_soto:tennessee:shelby:1,capacity,2025-01-01T00:00:00Z,0.025,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:missouri:mc_donald:arkansas:benton:1,capacity,2025-01-01T00:00:00Z,0.025,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:oklahoma:kay:kansas:sumner:1,capacity,2025-01-01T00:00:00Z,0.04,in,Kansas
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:oklahoma:le_flore:arkansas:sebastian:1,capacity,2025-01-01T00:00:00Z,1.786,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:oklahoma:roger_mills:texas:hemphill:1,capacity,2025-01-01T00:00:00Z,0.512,in,Texas
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:tennessee:shelby:arkansas:crittenden:1,capacity,2025-01-01T00:00:00Z,0.025,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:texas:panola:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,2.087,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:texas:wheeler:oklahoma:beckham:1,capacity,2025-01-01T00:00:00Z,0.1,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:arkansas:ashley:louisiana:morehouse:1,capacity,2025-01-01T00:00:00Z,0.55,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:arkansas:clay:missouri:ripley:1,capacity,2025-01-01T00:00:00Z,0.73,in,Missouri
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:illinois:st_clair:missouri:st_louis:1,capacity,2025-01-01T00:00:00Z,0.87,in,Missouri
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:louisiana:morehouse:arkansas:ashley:1,capacity,2025-01-01T00:00:00Z,0.73,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:missouri:st_louis:illinois:st_clair:1,capacity,2025-01-01T00:00:00Z,0.715,in,Illinois
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:texas:harrison:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,0.085,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:encana_pipeline_ltd:alberta:alberta:montana:toole:1,capacity,2025-01-01T00:00:00Z,0.1,in,Montana
+eia_state_to_state_capacity,eia_s2s:encana_pipeline_ltd:montana:toole:saskatchewan:saskatchewan:1,capacity,2025-01-01T00:00:00Z,0.006,in,Saskatchewan
+eia_state_to_state_capacity,eia_s2s:encana_pipeline_ltd:saskatchewan:saskatchewan:montana:phillips:1,capacity,2025-01-01T00:00:00Z,0.01,in,Montana
+eia_state_to_state_capacity,eia_s2s:encinal_gathering_ltd:mexico:tamaulipas:texas:webb:1,capacity,2025-01-01T00:00:00Z,0.06,in,Texas
+eia_state_to_state_capacity,eia_s2s:encinal_gathering_ltd:texas:webb:mexico:tamaulipas:1,capacity,2025-01-01T00:00:00Z,0.06,in,Mexico
+eia_state_to_state_capacity,eia_s2s:equitrans_inc:pennsylvania:greene:west_virginia:monongalia:1,capacity,2025-01-01T00:00:00Z,0.67,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:equitrans_inc:west_virginia:monongalia:pennsylvania:greene:1,capacity,2025-01-01T00:00:00Z,0.334,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:equitrans_inc:west_virginia:wetzel:ohio:monroe:1,capacity,2025-01-01T00:00:00Z,1.15,in,Ohio
+eia_state_to_state_capacity,eia_s2s:equitrans_inc:west_virginia:wetzel:pennsylvania:greene:1,capacity,2025-01-01T00:00:00Z,0.6,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:etc_tiger_pipeline_llc:texas:panola:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,1.0,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:fayetteville_express_pipeline:arkansas:phillips:mississippi:coahoma:1,capacity,2025-01-01T00:00:00Z,2.0,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:ferndale_p_l_co:british_columbia:british_columbia:washington:whatcom:1,capacity,2025-01-01T00:00:00Z,0.105,in,Washington
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:alabama:escambia:florida:santa_rosa:1,capacity,2025-01-01T00:00:00Z,3.235,in,Florida
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:alabama:mobile:mississippi:greene:1,capacity,2025-01-01T00:00:00Z,0.075,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:gulf_of_america:gulf_of_america:texas:matagorda:1,capacity,2025-01-01T00:00:00Z,0.0,in,Texas
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:louisiana:calcasieu:texas:orange:1,capacity,2025-01-01T00:00:00Z,0.275,in,Texas
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:louisiana:washington:mississippi:pearl_river:1,capacity,2025-01-01T00:00:00Z,1.3,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:mississippi:greene:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,2.127,in,Alabama
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:mississippi:pearl_river:louisiana:washington:1,capacity,2025-01-01T00:00:00Z,0.075,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,0.32,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:gas_transmission_northwest:british_columbia:alberta:idaho:boundary:1,capacity,2025-01-01T00:00:00Z,2.891,in,Idaho
+eia_state_to_state_capacity,eia_s2s:gas_transmission_northwest:idaho:kootenai:washington:spokane:1,capacity,2025-01-01T00:00:00Z,2.711,in,Washington
+eia_state_to_state_capacity,eia_s2s:gas_transmission_northwest:oregon:klamath:california:modoc:1,capacity,2025-01-01T00:00:00Z,2.071,in,California
+eia_state_to_state_capacity,eia_s2s:gas_transmission_northwest:washington:walla_walla:oregon:umatilla:1,capacity,2025-01-01T00:00:00Z,2.281,in,Oregon
+eia_state_to_state_capacity,eia_s2s:gas_transport_inc:west_virginia:wood:ohio:washington:1,capacity,2025-01-01T00:00:00Z,0.03,in,Ohio
+eia_state_to_state_capacity,eia_s2s:golden_pass_pipeline:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,2.5,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:granite_state_gas_trans_inc:maine:york:new_hampshire:rockingham:1,capacity,2025-01-01T00:00:00Z,0.031,in,New Hampshire
+eia_state_to_state_capacity,eia_s2s:granite_state_gas_trans_inc:massachusetts:essex:new_hampshire:rockingham:1,capacity,2025-01-01T00:00:00Z,0.031,in,New Hampshire
+eia_state_to_state_capacity,eia_s2s:granite_state_gas_trans_inc:new_hampshire:rockingham:maine:york:1,capacity,2025-01-01T00:00:00Z,0.031,in,Maine
+eia_state_to_state_capacity,eia_s2s:granite_state_gas_trans_inc:quebec:quebec:vermont:orleans:1,capacity,2025-01-01T00:00:00Z,0.0,in,Vermont
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:manitoba:manitoba:minnesota:kittson:1,capacity,2025-01-01T00:00:00Z,2.412,in,Minnesota
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:michigan:chippewa:ontario:ontario:1,capacity,2025-01-01T00:00:00Z,0.317,in,Ontario
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:michigan:gogebic:wisconsin:iron:1,capacity,2025-01-01T00:00:00Z,2.226,in,Wisconsin
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:michigan:st_clair:ontario:ontario:1,capacity,2025-01-01T00:00:00Z,1.482,in,Ontario
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:minnesota:kittson:manitoba:manitoba:1,capacity,2025-01-01T00:00:00Z,0.713,in,Manitoba
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:minnesota:st_louis:wisconsin:douglas:1,capacity,2025-01-01T00:00:00Z,2.226,in,Wisconsin
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:ontario:ontario:michigan:st_clair:1,capacity,2025-01-01T00:00:00Z,1.482,in,Michigan
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:wisconsin:douglas:minnesota:st_louis:1,capacity,2025-01-01T00:00:00Z,2.226,in,Minnesota
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:wisconsin:iron:michigan:gogebic:1,capacity,2025-01-01T00:00:00Z,2.226,in,Michigan
+eia_state_to_state_capacity,eia_s2s:guarden_banks_pipeline:gulf_of_america_deepwater:guarden_banks_128a:gulf_of_america:south_marsh_island_76:1,capacity,2025-01-01T00:00:00Z,1.0,in,Gulf of America
+eia_state_to_state_capacity,eia_s2s:guardian_pipeline_co:illinois:mchenry:wisconsin:walworth:1,capacity,2025-01-01T00:00:00Z,1.287,in,Wisconsin
+eia_state_to_state_capacity,eia_s2s:gulf_crossing_pipeline:oklahoma:bryan:texas:lamar:1,capacity,2025-01-01T00:00:00Z,1.726,in,Texas
+eia_state_to_state_capacity,eia_s2s:gulf_crossing_pipeline:texas:cass:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,1.726,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:alabama:baldwin:florida:escambia:1,capacity,2025-01-01T00:00:00Z,0.19,in,Florida
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:alabama:mobile:mississippi:george:1,capacity,2025-01-01T00:00:00Z,0.2,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:gulf_of_america:gulf_of_america:louisiana:st_mary:1,capacity,2025-01-01T00:00:00Z,0.0,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:louisiana:caddo:texas:harrison:1,capacity,2025-01-01T00:00:00Z,0.02,in,Texas
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:louisiana:madison:mississippi:warren:1,capacity,2025-01-01T00:00:00Z,2.346,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:louisiana:sabine:texas:sabine:1,capacity,2025-01-01T00:00:00Z,0.575,in,Texas
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:louisiana:st_tammany:mississippi:hancock:1,capacity,2025-01-01T00:00:00Z,0.95,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:clarke:alabama:choctaw:1,capacity,2025-01-01T00:00:00Z,1.272,in,Alabama
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:george:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,0.611,in,Alabama
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:hancock:louisiana:st_tammany:1,capacity,2025-01-01T00:00:00Z,0.31,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:jackson:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,1.2,in,Alabama
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:texas:panola:louisiana:de_soto:1,capacity,2025-01-01T00:00:00Z,3.203,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:gulf_states_transmission_corp:texas:harrison:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,0.155,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:gulfstream_natural_gas_system_via_the_gulf_of_america:alabama:mobile:florida:manatee:1,capacity,2025-01-01T00:00:00Z,1.435,in,Florida
+eia_state_to_state_capacity,eia_s2s:havre_pipeline_co:montana:blaine:saskatchewan:saskatchewan:1,capacity,2025-01-01T00:00:00Z,0.06,in,Saskatchewan
+eia_state_to_state_capacity,eia_s2s:high_island_offshore_sys:gulf_of_america_deepwater:high_island_south:gulf_of_america:wc167:1,capacity,2025-01-01T00:00:00Z,0.5,in,Gulf of America
+eia_state_to_state_capacity,eia_s2s:high_point_gas_transmission:gulf_of_america:gulf_of_america:louisiana:plaquemines:1,capacity,2025-01-01T00:00:00Z,0.65,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:houston_pipeline_co:gulf_of_america:gulf_of_america:texas:kleberg:1,capacity,2025-01-01T00:00:00Z,0.23,in,Texas
+eia_state_to_state_capacity,eia_s2s:houston_pipeline_co:texas:hidalgo:mexico:reynosa:1,capacity,2025-01-01T00:00:00Z,0.14,in,Mexico
+eia_state_to_state_capacity,eia_s2s:impulsora_pipeline:texas:webb:mexico:mexico:1,capacity,2025-01-01T00:00:00Z,0.6,in,Mexico
+eia_state_to_state_capacity,eia_s2s:independence_trail:gulf_of_america_deepwater:mississippi_canyon_920:gulf_of_america:west_delta_68:1,capacity,2025-01-01T00:00:00Z,1.0,in,Gulf of America
+eia_state_to_state_capacity,eia_s2s:interenergy_sheffield_pipeline:saskatchewan:saskatchewan:north_dakota:burke:1,capacity,2025-01-01T00:00:00Z,0.003,in,North Dakota
+eia_state_to_state_capacity,eia_s2s:international_paper_pipeline:louisiana:concorde:mississippi:adams:1,capacity,2025-01-01T00:00:00Z,0.015,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:interstate_power_co:illinois:carroll:iowa:clinton:1,capacity,2025-01-01T00:00:00Z,0.075,in,Iowa
+eia_state_to_state_capacity,eia_s2s:interstate_power_co:iowa:clinton:illinois:carroll:1,capacity,2025-01-01T00:00:00Z,0.075,in,Illinois
+eia_state_to_state_capacity,eia_s2s:iroquois_pipeline_co:connecticut:new_haven:new_york:suffolk:1,capacity,2025-01-01T00:00:00Z,0.62,in,New York
+eia_state_to_state_capacity,eia_s2s:iroquois_pipeline_co:new_york:dutchess:connecticut:litchfield:1,capacity,2025-01-01T00:00:00Z,0.866,in,Connecticut
+eia_state_to_state_capacity,eia_s2s:iroquois_pipeline_co:ontario:ontario:new_york:st_lawrence:1,capacity,2025-01-01T00:00:00Z,1.15,in,New York
+eia_state_to_state_capacity,eia_s2s:kelso_beaver_pipeline_co:washington:cowlitz:oregon:columbia:1,capacity,2025-01-01T00:00:00Z,0.2,in,Oregon
+eia_state_to_state_capacity,eia_s2s:kern_river_gas_trans_co:nevada:clark:california:san_bernardino:1,capacity,2025-01-01T00:00:00Z,2.146,in,California
+eia_state_to_state_capacity,eia_s2s:kern_river_gas_trans_co:utah:washington:nevada:lincoln:1,capacity,2025-01-01T00:00:00Z,2.445,in,Nevada
+eia_state_to_state_capacity,eia_s2s:kern_river_gas_trans_co:wyoming:uinta:utah:summit:1,capacity,2025-01-01T00:00:00Z,2.276,in,Utah
+eia_state_to_state_capacity,eia_s2s:kinder_morgan_border_pipeline_lp:mexico:tamaulipas:texas:hidalgo:1,capacity,2025-01-01T00:00:00Z,0.3,in,Texas
+eia_state_to_state_capacity,eia_s2s:kinder_morgan_border_pipeline_lp:texas:hidalgo:mexico:tamaulipas:1,capacity,2025-01-01T00:00:00Z,0.45,in,Mexico
+eia_state_to_state_capacity,eia_s2s:kinder_morgan_texas_pipeline_co:texas:starr:mexico:tamaulipas:1,capacity,2025-01-01T00:00:00Z,0.64,in,Mexico
+eia_state_to_state_capacity,eia_s2s:kinetica_partners_llc:gulf_of_america:gulf_of_america:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,1.919,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:kinetica_partners_llc:gulf_of_america:main_pass_27:louisiana:plaquemines:1,capacity,2025-01-01T00:00:00Z,3.217,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:ko_transmission_co:kentucky:campbell:ohio:hamilton:1,capacity,2025-01-01T00:00:00Z,0.219,in,Ohio
+eia_state_to_state_capacity,eia_s2s:ko_transmission_co:ohio:hamilton:kentucky:campbell:1,capacity,2025-01-01T00:00:00Z,0.219,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:kpc_pipeline_llc:kansas:wyandotte:missouri:jackson:1,capacity,2025-01-01T00:00:00Z,0.05,in,Missouri
+eia_state_to_state_capacity,eia_s2s:kpc_pipeline_llc:oklahoma:osage:kansas:cowley:1,capacity,2025-01-01T00:00:00Z,0.05,in,Kansas
+eia_state_to_state_capacity,eia_s2s:manta_ray_gathering:gulf_of_america_deepwater:green_canyon_ship_shoal:gulf_of_america:ship_shoal_207:1,capacity,2025-01-01T00:00:00Z,0.8,in,Gulf of America
+eia_state_to_state_capacity,eia_s2s:marion_natural_gas_system_co:tennessee:marion:alabama:jackson:1,capacity,2025-01-01T00:00:00Z,0.01,in,Alabama
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:maine:washington:new_brunswick:new_brunswick:1,capacity,2025-01-01T00:00:00Z,0.926,in,New Brunswick
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:maine:york:new_hampshire:rockingham:1,capacity,2025-01-01T00:00:00Z,0.896,in,New Hampshire
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:massachusetts:essex:new_hampshire:rockingham:1,capacity,2025-01-01T00:00:00Z,0.846,in,New Hampshire
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:new_brunswick:new_brunswick:maine:washington:1,capacity,2025-01-01T00:00:00Z,0.833,in,Maine
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:new_hampshire:rockingham:maine:york:1,capacity,2025-01-01T00:00:00Z,0.896,in,Maine
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:new_hampshire:rockingham:massachusetts:essex:1,capacity,2025-01-01T00:00:00Z,0.846,in,Massachusetts
+eia_state_to_state_capacity,eia_s2s:matagorda_offshore_pipeline_system_mops:gulf_of_america:gulf_of_america:texas:calhoun:1,capacity,2025-01-01T00:00:00Z,0.0,in,Texas
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:louisiana:madison:mississippi:warren:1,capacity,2025-01-01T00:00:00Z,1.533,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:mississippi:clarke:alabama:choctaw:1,capacity,2025-01-01T00:00:00Z,1.533,in,Alabama
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:oklahoma:bryan:texas:fannin:1,capacity,2025-01-01T00:00:00Z,1.833,in,Texas
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:texas:cass:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,1.833,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:illinois:clark:indiana:vigo:1,capacity,2025-01-01T00:00:00Z,0.715,in,Indiana
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:indiana:spencer:kentucky:davees:1,capacity,2025-01-01T00:00:00Z,0.35,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:indiana:vigo:illinois:clark:1,capacity,2025-01-01T00:00:00Z,0.5,in,Illinois
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:kentucky:davees:indiana:spencer:1,capacity,2025-01-01T00:00:00Z,0.664,in,Indiana
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:kentucky:simpson:tennessee:sumner:1,capacity,2025-01-01T00:00:00Z,0.35,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:tennessee:sumner:kentucky:simpson:1,capacity,2025-01-01T00:00:00Z,0.665,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:mississippi_canyon_gas_pl_co:gulf_of_america:west_delta_143:louisiana:plaquemines:1,capacity,2025-01-01T00:00:00Z,0.8,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:missouri_interstate_pipeline_co:illinois:madison:missouri:st_charles:1,capacity,2025-01-01T00:00:00Z,0.02,in,Missouri
+eia_state_to_state_capacity,eia_s2s:mobile_bay_producers:gulf_of_america:gulf_of_america:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,0.6,in,Alabama
+eia_state_to_state_capacity,eia_s2s:mohave_pipeline_co:arizona:mohave:california:san_bernardino:1,capacity,2025-01-01T00:00:00Z,0.4,in,California
+eia_state_to_state_capacity,eia_s2s:mountain_valley_pipeline:west_virginia:wetzel:virginia:pittsylvania:1,capacity,2025-01-01T00:00:00Z,2.0,in,Virginia
+eia_state_to_state_capacity,eia_s2s:mustang_island:gulf_of_america:gulf_of_america:texas:nueces:1,capacity,2025-01-01T00:00:00Z,0.2,in,Texas
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:arkansas:clay:missouri:butler:1,capacity,2025-01-01T00:00:00Z,1.574,in,Missouri
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:arkansas:miller:texas:cass:1,capacity,2025-01-01T00:00:00Z,0.76,in,Texas
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:arkansas:miller:texas:cass:2,capacity,2025-01-01T00:00:00Z,0.6,in,Texas
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:gulf_of_america:gulf_of_america:texas:jefferson:1,capacity,2025-01-01T00:00:00Z,0.15,in,Texas
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:illinois:cook:indiana:lake:1,capacity,2025-01-01T00:00:00Z,0.71,in,Indiana
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:illinois:jackson:missouri:perry:1,capacity,2025-01-01T00:00:00Z,0.76,in,Missouri
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:illinois:mchenry:wisconsin:kenosha:1,capacity,2025-01-01T00:00:00Z,0.055,in,Wisconsin
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:iowa:muscatine:illinois:rock_island:1,capacity,2025-01-01T00:00:00Z,1.777,in,Illinois
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:kansas:meade:oklahoma:beaver:1,capacity,2025-01-01T00:00:00Z,0.3,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:kansas:washington:nebraska:jefferson:1,capacity,2025-01-01T00:00:00Z,1.224,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:louisiana:cameron:texas:jefferson:1,capacity,2025-01-01T00:00:00Z,0.14,in,Texas
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:missouri:butler:arkansas:clay:1,capacity,2025-01-01T00:00:00Z,0.76,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:missouri:perry:illinois:jackson:1,capacity,2025-01-01T00:00:00Z,1.65,in,Illinois
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:nebraska:cass:iowa:mills:1,capacity,2025-01-01T00:00:00Z,1.389,in,Iowa
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:new_mexico:roosevelt:texas:cochran:1,capacity,2025-01-01T00:00:00Z,0.656,in,Texas
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:oklahoma:beaver:kansas:meade:1,capacity,2025-01-01T00:00:00Z,1.202,in,Kansas
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:oklahoma:beaver:texas:ochiltree:1,capacity,2025-01-01T00:00:00Z,1.39,in,Texas
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:cass:arkansas:miller:1,capacity,2025-01-01T00:00:00Z,1.805,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:cochran:new_mexico:roosevelt:1,capacity,2025-01-01T00:00:00Z,0.55,in,New Mexico
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:jefferson:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,0.996,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:wheeler:oklahoma:beckham:1,capacity,2025-01-01T00:00:00Z,1.433,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:new_york:allegany:pennsylvania:potter:1,capacity,2025-01-01T00:00:00Z,0.368,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:new_york:steuben:pennsylvania:potter:1,capacity,2025-01-01T00:00:00Z,0.116,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:pennsylvania:mckean:new_york:cattaraugus:1,capacity,2025-01-01T00:00:00Z,0.05,in,New York
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:pennsylvania:potter:new_york:allegany:1,capacity,2025-01-01T00:00:00Z,0.621,in,New York
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:pennsylvania:potter:new_york:steuben:1,capacity,2025-01-01T00:00:00Z,0.116,in,New York
+eia_state_to_state_capacity,eia_s2s:nautilus_pipeline_co:gulf_of_america:ship_shoal_207:louisiana:st_mary:1,capacity,2025-01-01T00:00:00Z,0.6,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:net_mexico_pipeline:texas:nueces:mexico:rio_grande:1,capacity,2025-01-01T00:00:00Z,2.1,in,Mexico
+eia_state_to_state_capacity,eia_s2s:nexus_pipeline:ohio:fulton:michigan:lenawee:1,capacity,2025-01-01T00:00:00Z,1.5,in,Michigan
+eia_state_to_state_capacity,eia_s2s:noark_pipeline_system:arkansas:clay:missouri:dunklin:1,capacity,2025-01-01T00:00:00Z,0.033,in,Missouri
+eia_state_to_state_capacity,eia_s2s:nora_transmission_co:kentucky:pike:virginia:wise:1,capacity,2025-01-01T00:00:00Z,0.05,in,Virginia
+eia_state_to_state_capacity,eia_s2s:norse_pipeline_co:new_york:chautauqua:pennsylvania:warren:1,capacity,2025-01-01T00:00:00Z,0.002,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:norse_pipeline_co:pennsylvania:warren:new_york:chautauqua:1,capacity,2025-01-01T00:00:00Z,0.01,in,New York
+eia_state_to_state_capacity,eia_s2s:north_baja_pipeline_co:arizona:la_paz:california:riverside:1,capacity,2025-01-01T00:00:00Z,0.995,in,California
+eia_state_to_state_capacity,eia_s2s:north_baja_pipeline_co:california:imperial:mexico:baja_california:1,capacity,2025-01-01T00:00:00Z,0.995,in,Mexico
+eia_state_to_state_capacity,eia_s2s:north_baja_pipeline_co:california:none:arizona:la_paz:1,capacity,2025-01-01T00:00:00Z,0.081,in,Arizona
+eia_state_to_state_capacity,eia_s2s:north_baja_pipeline_co:california:riverside:arizona:la_paz:1,capacity,2025-01-01T00:00:00Z,0.614,in,Arizona
+eia_state_to_state_capacity,eia_s2s:north_baja_pipeline_co:mexico:baja_california:california:riverside:1,capacity,2025-01-01T00:00:00Z,0.614,in,California
+eia_state_to_state_capacity,eia_s2s:north_country_p_l_co:ontario:ontario:new_york:franklin:1,capacity,2025-01-01T00:00:00Z,0.056,in,New York
+eia_state_to_state_capacity,eia_s2s:north_shore_gas_co:illinois:lake:wisconsin:kenosha:1,capacity,2025-01-01T00:00:00Z,0.04,in,Wisconsin
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:illinois:will:indiana:lake:1,capacity,2025-01-01T00:00:00Z,0.917,in,Indiana
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:iowa:scott:illinois:rock_island:1,capacity,2025-01-01T00:00:00Z,0.988,in,Illinois
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:minnesota:martin:iowa:kossuth:1,capacity,2025-01-01T00:00:00Z,2.25,in,Iowa
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:montana:roosevelt:north_dakota:williams:1,capacity,2025-01-01T00:00:00Z,2.18,in,North Dakota
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:north_dakota:mcintosh:south_dakota:mcpherson:1,capacity,2025-01-01T00:00:00Z,2.375,in,South Dakota
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:saskatchewan:saskatchewan:montana:phillips:1,capacity,2025-01-01T00:00:00Z,2.373,in,Montana
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:south_dakota:deuel:minnesota:lincoln:1,capacity,2025-01-01T00:00:00Z,2.355,in,Minnesota
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:illinois:jo_daviess:wisconsin:lafayette:1,capacity,2025-01-01T00:00:00Z,0.335,in,Wisconsin
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:iowa:dubuque:illinois:jo_daviess:1,capacity,2025-01-01T00:00:00Z,0.575,in,Illinois
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:iowa:lyon:south_dakota:lincoln:1,capacity,2025-01-01T00:00:00Z,0.094,in,South Dakota
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:iowa:worth:minnesota:freeborn:1,capacity,2025-01-01T00:00:00Z,1.93,in,Minnesota
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:kansas:washington:nebraska:jefferson:1,capacity,2025-01-01T00:00:00Z,2.172,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:minnesota:chisago:wisconsin:burnett:1,capacity,2025-01-01T00:00:00Z,0.31,in,Wisconsin
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:nebraska:dakota:iowa:woodbury:1,capacity,2025-01-01T00:00:00Z,1.913,in,Iowa
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:nebraska:dakota:south_dakota:union:1,capacity,2025-01-01T00:00:00Z,0.125,in,South Dakota
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:new_mexico:lea:texas:winkler:1,capacity,2025-01-01T00:00:00Z,0.245,in,Texas
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:oklahoma:harper:kansas:clark:1,capacity,2025-01-01T00:00:00Z,1.566,in,Kansas
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:oklahoma:roger_mills:texas:hemphill:1,capacity,2025-01-01T00:00:00Z,0.913,in,Texas
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:south_dakota:lincoln:iowa:lyon:1,capacity,2025-01-01T00:00:00Z,0.02,in,Iowa
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:south_dakota:moody:minnesota:pipestone:1,capacity,2025-01-01T00:00:00Z,0.02,in,Minnesota
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:south_dakota:union:nebraska:dakota:1,capacity,2025-01-01T00:00:00Z,0.125,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:texas:hemphill:oklahoma:roger_mills:1,capacity,2025-01-01T00:00:00Z,1.23,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:wisconsin:iron:michigan:gogebic:1,capacity,2025-01-01T00:00:00Z,0.082,in,Michigan
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:british_columbia:british_columbia:washington:whatcom:1,capacity,2025-01-01T00:00:00Z,1.562,in,Washington
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:colorado:rio_blanco:utah:uintah:1,capacity,2025-01-01T00:00:00Z,0.308,in,Utah
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:idaho:bear_lake:utah:rich:1,capacity,2025-01-01T00:00:00Z,0.298,in,Utah
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:idaho:owyhee:nevada:elko:1,capacity,2025-01-01T00:00:00Z,0.158,in,Nevada
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:idaho:payette:oregon:malheur:1,capacity,2025-01-01T00:00:00Z,0.429,in,Oregon
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:oregon:columbia:washington:cowlitz:1,capacity,2025-01-01T00:00:00Z,0.883,in,Washington
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:oregon:malheur:idaho:payette:1,capacity,2025-01-01T00:00:00Z,0.561,in,Idaho
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:utah:rich:idaho:bear_lake:1,capacity,2025-01-01T00:00:00Z,0.68,in,Idaho
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:utah:rich:wyoming:lincoln:1,capacity,2025-01-01T00:00:00Z,0.51,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:utah:san_juan:colorado:san_miguel:1,capacity,2025-01-01T00:00:00Z,0.337,in,Colorado
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:washington:cowlitz:oregon:columbia:1,capacity,2025-01-01T00:00:00Z,1.289,in,Oregon
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:washington:whatcom:british_columbia:british_columbia:1,capacity,2025-01-01T00:00:00Z,0.051,in,British Columbia
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:washington:whitman:idaho:kootena:1,capacity,2025-01-01T00:00:00Z,0.059,in,Idaho
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:wyoming:lincoln:utah:rich:1,capacity,2025-01-01T00:00:00Z,0.625,in,Utah
+eia_state_to_state_capacity,eia_s2s:northwestern_energy_co:wyoming:park:montana:carbon:1,capacity,2025-01-01T00:00:00Z,0.002,in,Montana
+eia_state_to_state_capacity,eia_s2s:oneok_westex_transmission:texas:el_paso:mexico:chihuahua:1,capacity,2025-01-01T00:00:00Z,0.09,in,Mexico
+eia_state_to_state_capacity,eia_s2s:ozark_gas_tranmission_llc:oklahoma:le_flore:arkansas:sebastian:1,capacity,2025-01-01T00:00:00Z,0.355,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:paiute_pipeline_co:nevada:douglas:california:el_dorado:1,capacity,2025-01-01T00:00:00Z,0.043,in,California
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:illinois:edgar:indiana:vermillion:1,capacity,2025-01-01T00:00:00Z,1.573,in,Indiana
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:indiana:randolph:ohio:darke:1,capacity,2025-01-01T00:00:00Z,1.314,in,Ohio
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:indiana:vermillion:illinois:edgar:1,capacity,2025-01-01T00:00:00Z,1.1,in,Illinois
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:kansas:miami:missouri:cass:1,capacity,2025-01-01T00:00:00Z,1.559,in,Missouri
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:kansas:morton:colorado:baca:1,capacity,2025-01-01T00:00:00Z,0.045,in,Colorado
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:michigan:wayne:ontario:ontario:1,capacity,2025-01-01T00:00:00Z,0.15,in,Ontario
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:missouri:pike:illinois:pike:1,capacity,2025-01-01T00:00:00Z,1.422,in,Illinois
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:ohio:darke:indiana:randolph:1,capacity,2025-01-01T00:00:00Z,1.1,in,Indiana
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:ohio:fulton:michigan:lenawee:1,capacity,2025-01-01T00:00:00Z,0.96,in,Michigan
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:ohio:preble:indiana:wayne:1,capacity,2025-01-01T00:00:00Z,0.15,in,Indiana
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:oklahoma:texas:kansas:morton:1,capacity,2025-01-01T00:00:00Z,1.395,in,Kansas
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:texas:hansford:oklahoma:texas:1,capacity,2025-01-01T00:00:00Z,0.445,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:panther_interstate_pipeline_energy_fish_hook:gulf_of_america:high_island_area:texas:jefferson:1,capacity,2025-01-01T00:00:00Z,0.15,in,Texas
+eia_state_to_state_capacity,eia_s2s:penn_jersey_pipeline_co:pennsylvania:northhampton:new_jersey:warren:1,capacity,2025-01-01T00:00:00Z,0.01,in,New Jersey
+eia_state_to_state_capacity,eia_s2s:penn_york_energy_corp:new_york:allegany:pennsylvania:potter:1,capacity,2025-01-01T00:00:00Z,0.06,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:penn_york_energy_corp:pennsylvania:potter:new_york:allegany:1,capacity,2025-01-01T00:00:00Z,0.095,in,New York
+eia_state_to_state_capacity,eia_s2s:peridido_norte:gulf_of_america_deepwater:alimos_canyon:gulf_of_america:east_breaks_602:1,capacity,2025-01-01T00:00:00Z,0.3,in,Gulf of America
+eia_state_to_state_capacity,eia_s2s:portland_gas_trans_co:maine:oxford:new_hampshire:coos:1,capacity,2025-01-01T00:00:00Z,0.251,in,New Hampshire
+eia_state_to_state_capacity,eia_s2s:portland_gas_trans_co:new_hampshire:coos:maine:oxford:1,capacity,2025-01-01T00:00:00Z,0.432,in,Maine
+eia_state_to_state_capacity,eia_s2s:portland_gas_trans_co:new_hampshire:coos:quebec:quebec:1,capacity,2025-01-01T00:00:00Z,0.216,in,Quebec
+eia_state_to_state_capacity,eia_s2s:portland_gas_trans_co:quebec:quebec:new_hampshire:coos:1,capacity,2025-01-01T00:00:00Z,0.555,in,New Hampshire
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:colorado:moffat:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,0.165,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:colorado:rio_blanco:utah:uintah:1,capacity,2025-01-01T00:00:00Z,0.255,in,Utah
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:utah:daggett:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,0.354,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:utah:uintah:colorado:rio_blanco:1,capacity,2025-01-01T00:00:00Z,0.221,in,Colorado
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:wyoming:summit:utah:uinta:1,capacity,2025-01-01T00:00:00Z,1.423,in,Utah
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:wyoming:sweetwater:colorado:moffat:1,capacity,2025-01-01T00:00:00Z,0.145,in,Colorado
+eia_state_to_state_capacity,eia_s2s:questar_southern_trails_pipeline_co:arizona:mohave:california:san_bernardino:1,capacity,2025-01-01T00:00:00Z,0.08,in,California
+eia_state_to_state_capacity,eia_s2s:questar_southern_trails_pipeline_co:new_mexico:san_juan:arizona:apache:1,capacity,2025-01-01T00:00:00Z,0.087,in,Arizona
+eia_state_to_state_capacity,eia_s2s:raton_gas_transmission_co:colorado:las_animas:new_mexico:colfax:1,capacity,2025-01-01T00:00:00Z,0.01,in,New Mexico
+eia_state_to_state_capacity,eia_s2s:risberg_line:pennsylvania:crawford:ohio:ashtabula:1,capacity,2025-01-01T00:00:00Z,0.055,in,Ohio
+eia_state_to_state_capacity,eia_s2s:roadrunner_gas_transmission_llc:texas:el_paso:mexico:chihuahua:1,capacity,2025-01-01T00:00:00Z,0.57,in,Mexico
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:colorado:moffat:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,1.4,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:colorado:sedgwick:nebraska:perkins:1,capacity,2025-01-01T00:00:00Z,1.8,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:colorado:weld:wyoming:larimie:1,capacity,2025-01-01T00:00:00Z,1.8,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:illinois:edgar:indiana:vermillion:1,capacity,2025-01-01T00:00:00Z,1.8,in,Indiana
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:illinois:pike:missouri:pike:1,capacity,2025-01-01T00:00:00Z,2.0,in,Missouri
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:indiana:franklin:ohio:butler:1,capacity,2025-01-01T00:00:00Z,1.8,in,Ohio
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:indiana:vermillion:illinois:edgar:1,capacity,2025-01-01T00:00:00Z,2.0,in,Illinois
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:kansas:doniphan:missouri:buchanan:1,capacity,2025-01-01T00:00:00Z,1.8,in,Missouri
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:missouri:pike:illinois:pike:1,capacity,2025-01-01T00:00:00Z,1.8,in,Illinois
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:nebraska:gage:kansas:marshall:1,capacity,2025-01-01T00:00:00Z,1.8,in,Kansas
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:nebraska:kimball:colorado:logon:1,capacity,2025-01-01T00:00:00Z,1.8,in,Colorado
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:ohio:butler:indiana:franklin:1,capacity,2025-01-01T00:00:00Z,2.0,in,Indiana
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:wyoming:laramie:colorado:weld:1,capacity,2025-01-01T00:00:00Z,1.8,in,Colorado
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:wyoming:laramie:nebraska:kimball:1,capacity,2025-01-01T00:00:00Z,1.8,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:rover_pipeline:ohio:fulton:michigan:lenawee:1,capacity,2025-01-01T00:00:00Z,1.62,in,Michigan
+eia_state_to_state_capacity,eia_s2s:rover_pipeline:pennsylvania:washington:west_virginia:hancock:1,capacity,2025-01-01T00:00:00Z,0.4,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:rover_pipeline:west_virginia:hancock:ohio:jefferson:1,capacity,2025-01-01T00:00:00Z,0.4,in,Ohio
+eia_state_to_state_capacity,eia_s2s:rover_pipeline:west_virginia:marshall:ohio:belmont:1,capacity,2025-01-01T00:00:00Z,0.4,in,Ohio
+eia_state_to_state_capacity,eia_s2s:rover_pipeline:west_virginia:wetzel:ohio:monroe:1,capacity,2025-01-01T00:00:00Z,0.8,in,Ohio
+eia_state_to_state_capacity,eia_s2s:ruby_pipeline_llc:nevada:washoe:oregon:lake:1,capacity,2025-01-01T00:00:00Z,1.5,in,Oregon
+eia_state_to_state_capacity,eia_s2s:ruby_pipeline_llc:utah:box_elder:nevada:elko:1,capacity,2025-01-01T00:00:00Z,1.5,in,Nevada
+eia_state_to_state_capacity,eia_s2s:ruby_pipeline_llc:wyoming:uinta:utah:rich:1,capacity,2025-01-01T00:00:00Z,1.5,in,Utah
+eia_state_to_state_capacity,eia_s2s:sabal_trail:alabama:russell:georgia:stewart:1,capacity,2025-01-01T00:00:00Z,1.052,in,Georgia
+eia_state_to_state_capacity,eia_s2s:sabal_trail:georgia:lowndes:florida:hamilton:1,capacity,2025-01-01T00:00:00Z,1.052,in,Florida
+eia_state_to_state_capacity,eia_s2s:sabine_llc:louisiana:cameron:texas:orange:1,capacity,2025-01-01T00:00:00Z,0.14,in,Texas
+eia_state_to_state_capacity,eia_s2s:sabine_llc:texas:orange:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,0.18,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:san_diego_gas_electric_co:california:san_diego:mexico:baja_calif_norte:1,capacity,2025-01-01T00:00:00Z,0.4,in,Mexico
+eia_state_to_state_capacity,eia_s2s:sea_robin_pipeline_co:gulf_of_america:gulf_of_america:louisiana:terrebonne:1,capacity,2025-01-01T00:00:00Z,1.455,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:sea_robin_pipeline_co:gulf_of_america:gulf_of_america:louisiana:vermilion:1,capacity,2025-01-01T00:00:00Z,1.338,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:seahawk:gulf_of_america_deepwater:east_breaks_602:gulf_of_america:baa_538:1,capacity,2025-01-01T00:00:00Z,0.36,in,Gulf of America
+eia_state_to_state_capacity,eia_s2s:sendero_carlsbad_gateway:new_mexico:eddy:texas:culberson:1,capacity,2025-01-01T00:00:00Z,0.4,in,Texas
+eia_state_to_state_capacity,eia_s2s:shoshone_pipeline_co:wyoming:park:montana:carbon:1,capacity,2025-01-01T00:00:00Z,0.014,in,Montana
+eia_state_to_state_capacity,eia_s2s:sierra_production_co:alberta:saskatchewan:montana:toole:1,capacity,2025-01-01T00:00:00Z,0.024,in,Montana
+eia_state_to_state_capacity,eia_s2s:sierrita_gas_pipeline:arizona:pima:mexico:sonora:1,capacity,2025-01-01T00:00:00Z,0.524,in,Mexico
+eia_state_to_state_capacity,eia_s2s:south_saskatchewan_access_pipeline:north_dakota:burke:saskatchewan:estevan:1,capacity,2025-01-01T00:00:00Z,0.03,in,Saskatchewan
+eia_state_to_state_capacity,eia_s2s:southeast_supply_header_pipeline:louisiana:madison:mississippi:warren:1,capacity,2025-01-01T00:00:00Z,1.545,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:southeast_supply_header_pipeline:mississippi:jackson:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,1.07,in,Alabama
+eia_state_to_state_capacity,eia_s2s:southern_california_gas_co:california:imperial:mexico:baja_calif_norte:1,capacity,2025-01-01T00:00:00Z,0.025,in,Mexico
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:alabama:russell:georgia:muscogee:1,capacity,2025-01-01T00:00:00Z,2.76,in,Georgia
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:georgia:catoosa:tennessee:hamilton:1,capacity,2025-01-01T00:00:00Z,0.151,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:georgia:decatur:florida:gadsden:1,capacity,2025-01-01T00:00:00Z,0.646,in,Florida
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:georgia:richmond:south_carolina:aiken:1,capacity,2025-01-01T00:00:00Z,0.454,in,South Carolina
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:gulf_of_america:gulf_of_america:texas:brazoria:1,capacity,2025-01-01T00:00:00Z,0.0,in,Texas
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:louisiana:east_carroll:mississippi:issaquena:1,capacity,2025-01-01T00:00:00Z,1.853,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:mississippi:clarke:louisiana:plaquemines:1,capacity,2025-01-01T00:00:00Z,1.1,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:mississippi:lauderdale:alabama:choctaw:1,capacity,2025-01-01T00:00:00Z,3.126,in,Alabama
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:texas:shelby:louisiana:de_soto:1,capacity,2025-01-01T00:00:00Z,0.11,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:southern_pines_energy_center:mississippi:greene:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,1.0,in,Alabama
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:colorado:yuma:kansas:cheyenne:1,capacity,2025-01-01T00:00:00Z,0.216,in,Kansas
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:kansas:barber:oklahoma:woods:1,capacity,2025-01-01T00:00:00Z,0.259,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:kansas:brown:nebraska:richardson:1,capacity,2025-01-01T00:00:00Z,0.006,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:kansas:leavenworth:missouri:platte:1,capacity,2025-01-01T00:00:00Z,1.27,in,Missouri
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:oklahoma:osage:kansas:cowley:1,capacity,2025-01-01T00:00:00Z,0.401,in,Kansas
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:oklahoma:ottawa:missouri:newton:1,capacity,2025-01-01T00:00:00Z,0.08,in,Missouri
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:oklahoma:washington:kansas:montgomery:1,capacity,2025-01-01T00:00:00Z,0.496,in,Kansas
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:texas:hemphill:oklahoma:ellis:1,capacity,2025-01-01T00:00:00Z,0.145,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:wyoming:laramie:colorado:larimer:1,capacity,2025-01-01T00:00:00Z,0.208,in,Colorado
+eia_state_to_state_capacity,eia_s2s:southwest_gas_transmission_co:arizona:mohave:nevada:clark:1,capacity,2025-01-01T00:00:00Z,0.165,in,Nevada
+eia_state_to_state_capacity,eia_s2s:spire_st_louis_pipeline:illinois:jersey:missouri:st_charles:1,capacity,2025-01-01T00:00:00Z,0.4,in,Missouri
+eia_state_to_state_capacity,eia_s2s:st_lawrence_gas:ontario:ontario:new_york:st_lawrence:1,capacity,2025-01-01T00:00:00Z,0.062,in,New York
+eia_state_to_state_capacity,eia_s2s:stingray_pipeline_co:gulf_of_america:gulf_of_america:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,0.56,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:sumas_cascade_pl_co:british_columbia:british_columbia:washington:whatcom:1,capacity,2025-01-01T00:00:00Z,0.12,in,Washington
+eia_state_to_state_capacity,eia_s2s:sumas_energy_usa_inc:british_columbia:british_columbia:washington:whatcom:1,capacity,2025-01-01T00:00:00Z,0.045,in,Washington
+eia_state_to_state_capacity,eia_s2s:sumas_international_pl_co:british_columbia:british_columbia:washington:whatcom:1,capacity,2025-01-01T00:00:00Z,0.0,in,Washington
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:colorado:logan:nebraska:cheyenne:1,capacity,2025-01-01T00:00:00Z,0.222,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:colorado:yuma:kansas:cheyenne:1,capacity,2025-01-01T00:00:00Z,0.02,in,Kansas
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:kansas:decatur:nebraska:red_wallow:1,capacity,2025-01-01T00:00:00Z,0.21,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:kansas:miami:missouri:cass:1,capacity,2025-01-01T00:00:00Z,0.255,in,Missouri
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:kansas:seward:oklahoma:texas:1,capacity,2025-01-01T00:00:00Z,0.005,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:nebraska:cheyenne:colorado:logan:1,capacity,2025-01-01T00:00:00Z,0.097,in,Colorado
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:nebraska:dundy:kansas:rawlins:1,capacity,2025-01-01T00:00:00Z,0.04,in,Kansas
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:oklahoma:roger_mills:texas:hemphill:1,capacity,2025-01-01T00:00:00Z,0.035,in,Texas
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:texas:hemphill:oklahoma:roger_mills:1,capacity,2025-01-01T00:00:00Z,0.135,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:wyoming:goshen:nebraska:banner:1,capacity,2025-01-01T00:00:00Z,0.12,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:alabama:lamar:mississippi:lowndes:1,capacity,2025-01-01T00:00:00Z,1.45,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:alabama:lauderdale:tennessee:wayne:1,capacity,2025-01-01T00:00:00Z,1.832,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:arkansas:ashley:louisiana:morehouse:1,capacity,2025-01-01T00:00:00Z,1.707,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:arkansas:chicot:mississippi:washington:1,capacity,2025-01-01T00:00:00Z,1.573,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:connecticut:hartford:massachusetts:hampden:1,capacity,2025-01-01T00:00:00Z,0.125,in,Massachusetts
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:kentucky:boyd:west_virginia:wayne:1,capacity,2025-01-01T00:00:00Z,0.681,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:kentucky:greenup:ohio:scioto:1,capacity,2025-01-01T00:00:00Z,1.777,in,Ohio
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:kentucky:simpson:tennessee:sumner:1,capacity,2025-01-01T00:00:00Z,2.636,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:louisiana:morehouse:arkansas:ashley:1,capacity,2025-01-01T00:00:00Z,1.581,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:louisiana:sabine:texas:sabine:1,capacity,2025-01-01T00:00:00Z,1.317,in,Texas
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:louisiana:st_bernard:mississippi:hancock:1,capacity,2025-01-01T00:00:00Z,2.52,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:massachusetts:essex:new_hampshire:rockingham:1,capacity,2025-01-01T00:00:00Z,0.201,in,New Hampshire
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:massachusetts:hampden:connecticut:hartford:1,capacity,2025-01-01T00:00:00Z,0.164,in,Connecticut
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:massachusetts:norfolk:rhode_island:providence:1,capacity,2025-01-01T00:00:00Z,0.173,in,Rhode Island
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:mexico:tamaulipas:texas:hidalgo:1,capacity,2025-01-01T00:00:00Z,0.215,in,Texas
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:mississippi:alcorn:tennessee:mcnairy:1,capacity,2025-01-01T00:00:00Z,2.332,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:mississippi:lowndes:alabama:lamar:1,capacity,2025-01-01T00:00:00Z,1.899,in,Alabama
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:mississippi:washington:arkansas:chicot:1,capacity,2025-01-01T00:00:00Z,1.707,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_jersey:bergen:new_york:rockland:1,capacity,2025-01-01T00:00:00Z,0.377,in,New York
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_york:columbia:massachusetts:berkshire:1,capacity,2025-01-01T00:00:00Z,1.169,in,Massachusetts
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_york:niagara:ontario:ontario:1,capacity,2025-01-01T00:00:00Z,0.7,in,Ontario
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_york:tioga:pennsylvania:bradford:1,capacity,2025-01-01T00:00:00Z,0.0,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_york:westchester:connecticut:fairfield:1,capacity,2025-01-01T00:00:00Z,0.222,in,Connecticut
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:ohio:mahoning:pennsylvania:lawrence:1,capacity,2025-01-01T00:00:00Z,1.575,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:ohio:scioto:kentucky:greenup:1,capacity,2025-01-01T00:00:00Z,1.777,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:ontario:ontario:new_york:niagara:1,capacity,2025-01-01T00:00:00Z,1.297,in,New York
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:bradford:new_york:tioga:1,capacity,2025-01-01T00:00:00Z,0.0,in,New York
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:erie:new_york:chautauqua:1,capacity,2025-01-01T00:00:00Z,0.575,in,New York
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:lawrence:ohio:mahoning:1,capacity,2025-01-01T00:00:00Z,1.575,in,Ohio
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:pike:new_jersey:sussex:1,capacity,2025-01-01T00:00:00Z,1.586,in,New Jersey
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:potter:new_york:steuben:1,capacity,2025-01-01T00:00:00Z,0.655,in,New York
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:susquehanna:new_jersey:passaic:1,capacity,2025-01-01T00:00:00Z,0.115,in,New Jersey
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:tennessee:mcnairy:mississippi:alcorn:1,capacity,2025-01-01T00:00:00Z,1.5,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:tennessee:sumner:kentucky:simpson:1,capacity,2025-01-01T00:00:00Z,2.771,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:tennessee:wayne:alabama:lauderdale:1,capacity,2025-01-01T00:00:00Z,1.753,in,Alabama
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:texas:hidalgo:mexico:tamaulipas:1,capacity,2025-01-01T00:00:00Z,0.468,in,Mexico
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:texas:sabine:louisiana:sabine:1,capacity,2025-01-01T00:00:00Z,1.407,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:texas:webb:mexico:tamaulipas:1,capacity,2025-01-01T00:00:00Z,0.42,in,Mexico
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:west_virginia:wayne:kentucky:boyd:1,capacity,2025-01-01T00:00:00Z,0.902,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:alabama:franklin:mississippi:itawamba:1,capacity,2025-01-01T00:00:00Z,1.82,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:alabama:lauderdale:tennessee:lawrence:1,capacity,2025-01-01T00:00:00Z,2.308,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:arkansas:clay:missouri:butler:1,capacity,2025-01-01T00:00:00Z,0.324,in,Missouri
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:gulf_of_america:gulf_of_america:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,0.99,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:illinois:white:indiana:posey:1,capacity,2025-01-01T00:00:00Z,0.4,in,Indiana
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:indiana:randolph:ohio:darke:1,capacity,2025-01-01T00:00:00Z,0.976,in,Ohio
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:kentucky:greenup:ohio:scioto:1,capacity,2025-01-01T00:00:00Z,2.066,in,Ohio
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:kentucky:monroe:tennessee:macon:1,capacity,2025-01-01T00:00:00Z,1.92,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:louisiana:calcasieu:texas:orange:1,capacity,2025-01-01T00:00:00Z,1.04,in,Texas
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:louisiana:de_soto:texas:shelby:1,capacity,2025-01-01T00:00:00Z,0.433,in,Texas
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:louisiana:east_carroll:mississippi:issaquena:1,capacity,2025-01-01T00:00:00Z,2.202,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:maryland:garrett:pennsylvania:fayette:1,capacity,2025-01-01T00:00:00Z,0.3,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:mexico:tamaulipas:texas:hidalgo:1,capacity,2025-01-01T00:00:00Z,0.35,in,Texas
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:mississippi:issaquena:louisiana:east_carroll:1,capacity,2025-01-01T00:00:00Z,1.386,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:mississippi:itawamba:alabama:franklin:1,capacity,2025-01-01T00:00:00Z,2.222,in,Alabama
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:missouri:scott:illinois:alexander:1,capacity,2025-01-01T00:00:00Z,0.3,in,Illinois
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:new_jersey:hudson:new_york:richmond:1,capacity,2025-01-01T00:00:00Z,0.7,in,New York
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:new_jersey:linden:new_york:manhattan:1,capacity,2025-01-01T00:00:00Z,0.8,in,New York
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:ohio:darke:indiana:randolph:1,capacity,2025-01-01T00:00:00Z,0.716,in,Indiana
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:ohio:monroe:west_virginia:marshall:1,capacity,2025-01-01T00:00:00Z,3.34,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:ohio:scioto:kentucky:greenup:1,capacity,2025-01-01T00:00:00Z,2.247,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:delaware:delaware:new_castle:1,capacity,2025-01-01T00:00:00Z,0.295,in,Delaware
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:delaware:new_jersey:gloucester:1,capacity,2025-01-01T00:00:00Z,3.85,in,New Jersey
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:fayette:maryland:garrett:1,capacity,2025-01-01T00:00:00Z,0.3,in,Maryland
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:greene:west_virginia:marshall:1,capacity,2025-01-01T00:00:00Z,2.921,in,West Virginia
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:tennessee:lawrence:alabama:lauderdale:1,capacity,2025-01-01T00:00:00Z,1.82,in,Alabama
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:tennessee:macon:kentucky:monroe:1,capacity,2025-01-01T00:00:00Z,2.2,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:cass:arkansas:miller:1,capacity,2025-01-01T00:00:00Z,0.379,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:hidalgo:mexico:tamaulipas:1,capacity,2025-01-01T00:00:00Z,0.431,in,Mexico
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,0.746,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:shelby:louisiana:de_soto:1,capacity,2025-01-01T00:00:00Z,0.199,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:west_virginia:marshall:ohio:monroe:1,capacity,2025-01-01T00:00:00Z,2.92,in,Ohio
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:west_virginia:marshall:pennsylvania:greene:1,capacity,2025-01-01T00:00:00Z,3.225,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:arkansas:ashley:louisiana:morehouse:1,capacity,2025-01-01T00:00:00Z,1.042,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:arkansas:phillips:mississippi:de_soto:1,capacity,2025-01-01T00:00:00Z,4.81,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:gulf_of_america:gulf_of_america:louisiana:vermilion:1,capacity,2025-01-01T00:00:00Z,0.501,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:indiana:dearborn:ohio:hamilton:1,capacity,2025-01-01T00:00:00Z,1.007,in,Ohio
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:indiana:jefferson:kentucky:trimble:1,capacity,2025-01-01T00:00:00Z,1.042,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:indiana:knox:illinois:crawford:1,capacity,2025-01-01T00:00:00Z,0.044,in,Illinois
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:kentucky:graves:tennessee:weakley:1,capacity,2025-01-01T00:00:00Z,1.042,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:kentucky:hancock:indiana:perry:1,capacity,2025-01-01T00:00:00Z,1.51,in,Indiana
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:kentucky:henderson:indiana:posey:1,capacity,2025-01-01T00:00:00Z,0.274,in,Indiana
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:kentucky:simpson:tennessee:sumner:1,capacity,2025-01-01T00:00:00Z,0.025,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:louisiana:morehouse:arkansas:ashley:1,capacity,2025-01-01T00:00:00Z,2.002,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:mississippi:de_soto:tennessee:shelby:1,capacity,2025-01-01T00:00:00Z,1.98,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:mississippi:washington:arkansas:chicot:1,capacity,2025-01-01T00:00:00Z,1.042,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:ohio:hamilton:indiana:dearborn:1,capacity,2025-01-01T00:00:00Z,1.042,in,Indiana
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:tennessee:shelby:mississippi:de_soto:1,capacity,2025-01-01T00:00:00Z,1.042,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:tennessee:weakley:kentucky:graves:1,capacity,2025-01-01T00:00:00Z,1.675,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:texas:panola:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,0.26,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:tidelands_oil_gas_co:texas:maverick:mexico:coahuila:1,capacity,2025-01-01T00:00:00Z,0.015,in,Mexico
+eia_state_to_state_capacity,eia_s2s:tomcat_matagorda_gathering:gulf_of_america:matagorda_island:texas:calhoun:1,capacity,2025-01-01T00:00:00Z,0.45,in,Texas
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:colorado:sedgwick:nebraska:perkins:1,capacity,2025-01-01T00:00:00Z,0.816,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:colorado:weld:wyoming:laramie:1,capacity,2025-01-01T00:00:00Z,0.816,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:nebraska:kimball:colorado:logan:1,capacity,2025-01-01T00:00:00Z,0.816,in,Colorado
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:wyoming:laramie:nebraska:kimball:1,capacity,2025-01-01T00:00:00Z,0.816,in,Nebraska
+eia_state_to_state_capacity,eia_s2s:trans_pecos_pipeline:texas:presidio:mexico:mexico:1,capacity,2025-01-01T00:00:00Z,1.4,in,Mexico
+eia_state_to_state_capacity,eia_s2s:trans_union_pipeline_co:louisiana:union:arkansas:clairborne:1,capacity,2025-01-01T00:00:00Z,0.427,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:transcolorado_gas_trans_co:colorado:laplata:new_mexico:san_juan:1,capacity,2025-01-01T00:00:00Z,0.692,in,New Mexico
+eia_state_to_state_capacity,eia_s2s:transcolorado_gas_trans_co:new_mexico:san_juan:colorado:la_plata:1,capacity,2025-01-01T00:00:00Z,0.25,in,Colorado
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:alabama:randolph:georgia:heard:1,capacity,2025-01-01T00:00:00Z,5.118,in,Georgia
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:georgia:hart:south_carolina:anderson:1,capacity,2025-01-01T00:00:00Z,4.495,in,South Carolina
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:georgia:heard:alabama:randolph:1,capacity,2025-01-01T00:00:00Z,1.996,in,Alabama
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:gulf_of_america:gulf_of_america:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,0.612,in,Alabama
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:gulf_of_america:gulf_of_america:louisiana:vermillion:1,capacity,2025-01-01T00:00:00Z,2.644,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:gulf_of_america:gulf_of_america:texas:kenedy:1,capacity,2025-01-01T00:00:00Z,0.2,in,Texas
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:gulf_of_america:gulf_of_america:texas:matagorda:1,capacity,2025-01-01T00:00:00Z,0.4,in,Texas
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:louisiana:calcasieu:texas:orange:1,capacity,2025-01-01T00:00:00Z,0.475,in,Texas
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:louisiana:st_helena:mississippi:amite:1,capacity,2025-01-01T00:00:00Z,4.052,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:maryland:harford:pennsylvania:york:1,capacity,2025-01-01T00:00:00Z,2.1,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:maryland:montgomery:virginia:fairfax:1,capacity,2025-01-01T00:00:00Z,2.251,in,Virginia
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:mississippi:amite:louisiana:st_helena:1,capacity,2025-01-01T00:00:00Z,1.971,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:mississippi:clarke:alabama:choctaw:1,capacity,2025-01-01T00:00:00Z,4.343,in,Alabama
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:new_jersey:bergen:new_york:new_york:1,capacity,2025-01-01T00:00:00Z,1.696,in,New York
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:new_jersey:burlington:pennsylvania:philadelphia:1,capacity,2025-01-01T00:00:00Z,1.921,in,Pennsylvania
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:north_carolina:cleveland:south_carolina:cherokee:1,capacity,2025-01-01T00:00:00Z,1.996,in,South Carolina
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:north_carolina:rockingham:virginia:pittsylvania:1,capacity,2025-01-01T00:00:00Z,3.754,in,Virginia
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:bucks:new_jersey:mercer:1,capacity,2025-01-01T00:00:00Z,2.017,in,New Jersey
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:chester:delaware:new_castle:1,capacity,2025-01-01T00:00:00Z,0.18,in,Delaware
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:lancaster:maryland:cecil:1,capacity,2025-01-01T00:00:00Z,0.192,in,Maryland
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:luzerne:new_jersey:middlesex:1,capacity,2025-01-01T00:00:00Z,0.829,in,New Jersey
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:northhampton:new_jersey:warren:1,capacity,2025-01-01T00:00:00Z,2.795,in,New Jersey
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:york:maryland:harford:1,capacity,2025-01-01T00:00:00Z,2.551,in,Maryland
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:south_carolina:anderson:georgia:hart:1,capacity,2025-01-01T00:00:00Z,1.996,in,Georgia
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:south_carolina:cherokee:north_carolina:cleveland:1,capacity,2025-01-01T00:00:00Z,4.302,in,North Carolina
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,1.174,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:virginia:fairfax:maryland:montgomery:1,capacity,2025-01-01T00:00:00Z,2.265,in,Maryland
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:virginia:mecklenburg:north_carolina:warren:1,capacity,2025-01-01T00:00:00Z,0.69,in,North Carolina
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:virginia:pittsylvania:north_carolina:rockingham:1,capacity,2025-01-01T00:00:00Z,2.119,in,North Carolina
+eia_state_to_state_capacity,eia_s2s:transok_inc:oklahoma:roger_mills:texas:wheeler:1,capacity,2025-01-01T00:00:00Z,0.05,in,Texas
+eia_state_to_state_capacity,eia_s2s:transok_inc:texas:hemphill:oklahoma:roger_mills:1,capacity,2025-01-01T00:00:00Z,0.03,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:arizona:mohave:california:san_bernardino:1,capacity,2025-01-01T00:00:00Z,1.285,in,California
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:colorado:la_plata:new_mexico:san_juan:1,capacity,2025-01-01T00:00:00Z,0.5,in,New Mexico
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:new_mexico:curry:texas:parmer:1,capacity,2025-01-01T00:00:00Z,0.795,in,Texas
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:new_mexico:mckinlely:arizona:apache:1,capacity,2025-01-01T00:00:00Z,1.226,in,Arizona
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:new_mexico:san_juan:colorado:la_plata:1,capacity,2025-01-01T00:00:00Z,0.0,in,Colorado
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:oklahoma:harper:kansas:clark:1,capacity,2025-01-01T00:00:00Z,0.005,in,Kansas
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:oklahoma:texas:texas:sherman:1,capacity,2025-01-01T00:00:00Z,0.115,in,Texas
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:texas:loving:new_mexico:lea:1,capacity,2025-01-01T00:00:00Z,0.95,in,New Mexico
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:arkansas:chicot:mississippi:washington:1,capacity,2025-01-01T00:00:00Z,1.598,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:gulf_of_america:gulf_of_america:louisiana:vermilion:1,capacity,2025-01-01T00:00:00Z,0.0,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:illinois:vermillion:indiana:benton:1,capacity,2025-01-01T00:00:00Z,0.745,in,Indiana
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:illinois:vermillion:kentucky:mccracken:1,capacity,2025-01-01T00:00:00Z,0.75,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:indiana:elkhart:michigan:st_joseph:1,capacity,2025-01-01T00:00:00Z,0.739,in,Michigan
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:kentucky:fulton:tennessee:obion:1,capacity,2025-01-01T00:00:00Z,0.75,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:kentucky:mccracken:illinois:massac:1,capacity,2025-01-01T00:00:00Z,1.544,in,Illinois
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:louisiana:west_carroll:arkansas:chicot:1,capacity,2025-01-01T00:00:00Z,1.598,in,Arkansas
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:mississippi:marshall:tennessee:shelby:1,capacity,2025-01-01T00:00:00Z,1.58,in,Tennessee
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:tennessee:obion:kentucky:fulton:1,capacity,2025-01-01T00:00:00Z,1.57,in,Kentucky
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:tennessee:shelby:mississippi:marshall:1,capacity,2025-01-01T00:00:00Z,0.75,in,Mississippi
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:texas:newton:louisiana:beauregard:1,capacity,2025-01-01T00:00:00Z,0.96,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:tuscarora_pipeline_co:california:sierra:nevada:washoe:1,capacity,2025-01-01T00:00:00Z,0.177,in,Nevada
+eia_state_to_state_capacity,eia_s2s:tuscarora_pipeline_co:oregon:klamath:california:modoc:1,capacity,2025-01-01T00:00:00Z,0.199,in,California
+eia_state_to_state_capacity,eia_s2s:union_light_heat_power:kentucky:kenton:ohio:hamilton:1,capacity,2025-01-01T00:00:00Z,0.045,in,Ohio
+eia_state_to_state_capacity,eia_s2s:valley_crossing_pipeline:texas:cameron:mexico:veracruz:1,capacity,2025-01-01T00:00:00Z,2.6,in,Mexico
+eia_state_to_state_capacity,eia_s2s:vector_pipeline_co:illinois:will:indiana:lake:1,capacity,2025-01-01T00:00:00Z,1.35,in,Indiana
+eia_state_to_state_capacity,eia_s2s:vector_pipeline_co:indiana:st_joseph:michigan:berrien:1,capacity,2025-01-01T00:00:00Z,1.35,in,Michigan
+eia_state_to_state_capacity,eia_s2s:vector_pipeline_co:michigan:st_clair:ontario:lambton:1,capacity,2025-01-01T00:00:00Z,1.56,in,Ontario
+eia_state_to_state_capacity,eia_s2s:vector_pipeline_co:ontario:lambton:michigan:st_clair:1,capacity,2025-01-01T00:00:00Z,1.35,in,Michigan
+eia_state_to_state_capacity,eia_s2s:venice_gathering_system:gulf_of_america:gulf_of_america:louisiana:plaquemines:1,capacity,2025-01-01T00:00:00Z,0.32,in,Louisiana
+eia_state_to_state_capacity,eia_s2s:vermont_gas_sys_inc:quebec:quebec:vermont:franklin:1,capacity,2025-01-01T00:00:00Z,0.062,in,Vermont
+eia_state_to_state_capacity,eia_s2s:viking_gas_transmission_co:manitoba:manitoba:minnesota:kittson:1,capacity,2025-01-01T00:00:00Z,0.516,in,Minnesota
+eia_state_to_state_capacity,eia_s2s:viking_gas_transmission_co:minnesota:chisago:wisconsin:polk:1,capacity,2025-01-01T00:00:00Z,0.437,in,Wisconsin
+eia_state_to_state_capacity,eia_s2s:viking_gas_transmission_co:minnesota:polk:north_dakota:grand_forks:1,capacity,2025-01-01T00:00:00Z,0.101,in,North Dakota
+eia_state_to_state_capacity,eia_s2s:viosca_knoll_gathering:gulf_of_america_deepwater:viosca_knoll_817:gulf_of_america:viosca_knoll:1,capacity,2025-01-01T00:00:00Z,0.6,in,Gulf of America
+eia_state_to_state_capacity,eia_s2s:washington_gas_light_co:maryland:montgomery:district_of_columbia:district_columbia:1,capacity,2025-01-01T00:00:00Z,0.08,in,District of Columbia
+eia_state_to_state_capacity,eia_s2s:washington_gas_light_co:virginia:arlington:district_of_columbia:district_columbia:1,capacity,2025-01-01T00:00:00Z,0.18,in,District of Columbia
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:minnesota:clay:north_dakota:cass:1,capacity,2025-01-01T00:00:00Z,0.033,in,North Dakota
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:montana:carbon:wyoming:park:1,capacity,2025-01-01T00:00:00Z,0.275,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:montana:fallon:wyoming:sheridan:1,capacity,2025-01-01T00:00:00Z,0.094,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:montana:wibaux:north_dakota:golden_valley:1,capacity,2025-01-01T00:00:00Z,0.542,in,North Dakota
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:north_dakota:bowman:montana:fallon:1,capacity,2025-01-01T00:00:00Z,0.268,in,Montana
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:north_dakota:bowman:south_dakota:harding:1,capacity,2025-01-01T00:00:00Z,0.054,in,South Dakota
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:north_dakota:dunn:montana:fallon:1,capacity,2025-01-01T00:00:00Z,0.094,in,Montana
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:saskatchewan:saskatchewan:north_dakota:burke:1,capacity,2025-01-01T00:00:00Z,0.046,in,North Dakota
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:south_dakota:butte:wyoming:crook:1,capacity,2025-01-01T00:00:00Z,0.085,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:south_dakota:harding:north_dakota:bowman:1,capacity,2025-01-01T00:00:00Z,0.053,in,North Dakota
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:wyoming:crook:south_dakota:butte:1,capacity,2025-01-01T00:00:00Z,0.027,in,South Dakota
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:wyoming:park:montana:carbon:1,capacity,2025-01-01T00:00:00Z,0.421,in,Montana
+eia_state_to_state_capacity,eia_s2s:west_texas_gas_co:texas:maverick:mexico:coahuila:1,capacity,2025-01-01T00:00:00Z,0.038,in,Mexico
+eia_state_to_state_capacity,eia_s2s:west_texas_gas_co:texas:val_verde:mexico:coahuila:1,capacity,2025-01-01T00:00:00Z,0.025,in,Mexico
+eia_state_to_state_capacity,eia_s2s:western_gas_interstate_co:texas:sherman:oklahoma:texas:1,capacity,2025-01-01T00:00:00Z,0.091,in,Oklahoma
+eia_state_to_state_capacity,eia_s2s:westgas_interstate_gas:colorado:larimer:wyoming:laramie:1,capacity,2025-01-01T00:00:00Z,0.013,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:wyoming_interstate_co:colorado:moffet:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,0.341,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:wyoming_interstate_co:utah:daggett:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,0.586,in,Wyoming
+eia_state_to_state_capacity,eia_s2s:wyoming_interstate_co:wyoming:laramine:colorado:weld:1,capacity,2025-01-01T00:00:00Z,2.477,in,Colorado
+eia_state_to_state_capacity,eia_s2s:american_midstream_midla:mississippi:wilkinson:louisiana:west_feliciana:1,capacity,2025-01-01T00:00:00Z,0.07,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:arkansas:chicot:louisiana:west_carroll:1,capacity,2025-01-01T00:00:00Z,1.315,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:gulf_of_america:gulf_of_america:louisiana:vermillion:1,capacity,2025-01-01T00:00:00Z,0.0,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:mississippi:warren:louisiana:richland:1,capacity,2025-01-01T00:00:00Z,2.823,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:delfin_lng_utos_pipeline:gulf_of_america:gulf_of_america:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,1.04,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:discovery_pl_co:gulf_of_america:ewing_bank_873:louisiana:lafourche:1,capacity,2025-01-01T00:00:00Z,0.75,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:arkansas:columbia:louisiana:webster:1,capacity,2025-01-01T00:00:00Z,0.156,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:texas:panola:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,2.087,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:arkansas:ashley:louisiana:morehouse:1,capacity,2025-01-01T00:00:00Z,0.55,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:texas:harrison:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,0.085,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:etc_tiger_pipeline_llc:texas:panola:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,1.0,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:mississippi:pearl_river:louisiana:washington:1,capacity,2025-01-01T00:00:00Z,0.075,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,0.32,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:golden_pass_pipeline:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,2.5,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:gulf_crossing_pipeline:texas:cass:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,1.726,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:gulf_of_america:gulf_of_america:louisiana:st_mary:1,capacity,2025-01-01T00:00:00Z,0.0,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:hancock:louisiana:st_tammany:1,capacity,2025-01-01T00:00:00Z,0.31,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:texas:panola:louisiana:de_soto:1,capacity,2025-01-01T00:00:00Z,3.203,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:gulf_states_transmission_corp:texas:harrison:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,0.155,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:high_point_gas_transmission:gulf_of_america:gulf_of_america:louisiana:plaquemines:1,capacity,2025-01-01T00:00:00Z,0.65,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:kinetica_partners_llc:gulf_of_america:gulf_of_america:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,1.919,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:kinetica_partners_llc:gulf_of_america:main_pass_27:louisiana:plaquemines:1,capacity,2025-01-01T00:00:00Z,3.217,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:texas:cass:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,1.833,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:mississippi_canyon_gas_pl_co:gulf_of_america:west_delta_143:louisiana:plaquemines:1,capacity,2025-01-01T00:00:00Z,0.8,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:jefferson:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,0.996,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:nautilus_pipeline_co:gulf_of_america:ship_shoal_207:louisiana:st_mary:1,capacity,2025-01-01T00:00:00Z,0.6,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:sabine_llc:texas:orange:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,0.18,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:sea_robin_pipeline_co:gulf_of_america:gulf_of_america:louisiana:terrebonne:1,capacity,2025-01-01T00:00:00Z,1.455,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:sea_robin_pipeline_co:gulf_of_america:gulf_of_america:louisiana:vermilion:1,capacity,2025-01-01T00:00:00Z,1.338,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:mississippi:clarke:louisiana:plaquemines:1,capacity,2025-01-01T00:00:00Z,1.1,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:texas:shelby:louisiana:de_soto:1,capacity,2025-01-01T00:00:00Z,0.11,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:stingray_pipeline_co:gulf_of_america:gulf_of_america:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,0.56,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:arkansas:ashley:louisiana:morehouse:1,capacity,2025-01-01T00:00:00Z,1.707,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:texas:sabine:louisiana:sabine:1,capacity,2025-01-01T00:00:00Z,1.407,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:gulf_of_america:gulf_of_america:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,0.99,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:mississippi:issaquena:louisiana:east_carroll:1,capacity,2025-01-01T00:00:00Z,1.386,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,0.746,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:shelby:louisiana:de_soto:1,capacity,2025-01-01T00:00:00Z,0.199,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:arkansas:ashley:louisiana:morehouse:1,capacity,2025-01-01T00:00:00Z,1.042,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:gulf_of_america:gulf_of_america:louisiana:vermilion:1,capacity,2025-01-01T00:00:00Z,0.501,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:texas:panola:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,0.26,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:gulf_of_america:gulf_of_america:louisiana:vermillion:1,capacity,2025-01-01T00:00:00Z,2.644,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:mississippi:amite:louisiana:st_helena:1,capacity,2025-01-01T00:00:00Z,1.971,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,1.174,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:gulf_of_america:gulf_of_america:louisiana:vermilion:1,capacity,2025-01-01T00:00:00Z,0.0,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:texas:newton:louisiana:beauregard:1,capacity,2025-01-01T00:00:00Z,0.96,top,Louisiana
+eia_state_to_state_capacity,eia_s2s:venice_gathering_system:gulf_of_america:gulf_of_america:louisiana:plaquemines:1,capacity,2025-01-01T00:00:00Z,0.32,top,Louisiana
