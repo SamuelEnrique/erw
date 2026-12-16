@@ -247,6 +247,37 @@ def q988():
     for y in YRS:
         top = max(bs[y], key=lambda k: (bs[y][k], k)); put("q988", f"bonus_top_place_{y}", top); put("q988", f"bonus_top_place_usd_{y}", bs[y][top])
     put("q988", "royalties_change_pct", pct(ty["2026"]["Royalties"], ty["2025"]["Royalties"]))
+    # Round Y50's kept finding (Y44): every month since 2003, revenue without bonuses, July 2026's bonuses by county, royalties by commodity
+    mo = collections.Counter(); jc = collections.Counter(); rc = collections.defaultdict(collections.Counter)
+    for r in rows("onrr_revenue_monthly"):
+        if r["x_land_class"] == "Federal" and r["x_commodity"] in keep and r["value"]:
+            ym = r["ts_utc"][:7]; v = float(r["value"])
+            mo[ym] += v
+            if ym == "2026-07" and r["x_revenue_type"] == "Bonus":
+                jc[(r["x_state"], r["x_county"])] += v
+            if r["x_revenue_type"] == "Royalties" and ym[:4] in YRS and ym[5:7] <= "08":
+                rc[ym[:4]][r["x_commodity"]] += v
+    for k in sorted(mo):
+        if k >= "2025-01":
+            put("q988", f"month_usd_{k}", mo[k])
+    order = sorted(mo, key=lambda k: (-mo[k], k))
+    put("q988", "months_compared", len(mo)); put("q988", "first_month", min(mo)); put("q988", "month_rank_2026_07", order.index("2026-07") + 1)
+    put("q988", "month_max", order[0]); put("q988", "month_second", order[1]); put("q988", "month_second_usd", mo[order[1]])
+    put("q988", "months_2003_2025_median_usd", sorted(v for k, v in mo.items() if k < "2026")[len([k for k in mo if k < "2026"]) // 2])
+    put("q988", "jul_2026_times_jul_2025", mo["2026-07"] / mo["2025-07"])
+    nb = {y: t[y] - ty[y]["Bonus"] for y in yy}
+    for y in yy:
+        put("q988", f"nobonus_usd_{y}", nb[y]); put("q988", f"bonus_jan_aug_usd_{y}", ty[y]["Bonus"])
+    put("q988", "nobonus_rank_2026", ranks(nb, "2026")[0]); o2 = sorted(nb, key=lambda y: (-nb[y], y)); put("q988", "nobonus_second_year", o2[1]); put("q988", "nobonus_second_usd", nb[o2[1]])
+    put("q988", "nobonus_change_pct", pct(nb["2026"], nb["2025"]))
+    put("q988", "bonus_jan_aug_rank_2026", ranks({y: ty[y]["Bonus"] for y in yy}, "2026")[0])
+    for (st, co), v in sorted(jc.items(), key=lambda t_: -t_[1])[:4]:
+        put("q988", f"jul_2026_bonus_{st}_{co}", v)
+    put("q988", "jul_2026_bonus_lea_eddy", jc[("New Mexico", "Lea")] + jc[("New Mexico", "Eddy")])
+    for y in YRS:
+        for k, v in rc[y].items():
+            put("q988", f"royalties_{k}_{y}", v)
+    put("q988", "royalties_oil_change_pct", pct(rc["2026"]["Oil"], rc["2025"]["Oil"])); put("q988", "royalties_gas_change_pct", pct(rc["2026"]["Gas"], rc["2025"]["Gas"]))
 
 
 def q989():
