@@ -79,16 +79,16 @@ def main():
     put("q583", "change_pct_2025_26_vs_2016_17", 100 * (R2["q583"]["winter_t_2025_2026"] / R2["q583"]["winter_t_2016_2017"] - 1))
 
     # q584: the EU27's oil products (O4600), gross inland deliveries observed (GID_OBS), tonnes: the months 2026 holds (January to June)
-    # against the same months of 2021 and of 2019. Crude oil (O4100_TOT) beside it, not added.
+    # against the same months of 2021 and of 2019. (Crude oil's GID_OBS is zero in every month: crude goes to the refineries, not to
+    # users; the first dry run, 11:04 UTC, read it as 0 and it was dropped before route 1 was written.)
     oil = collections.defaultdict(dict)
     for r in rows("eurostat_oil_monthly"):
-        if r["x_geo_code"] == "EU27_2020" and r["x_nrg_bal"] == "GID_OBS" and r["x_siec"] in ("O4600", "O4100_TOT"):
+        if r["x_geo_code"] == "EU27_2020" and r["x_nrg_bal"] == "GID_OBS" and r["x_siec"] == "O4600":
             oil[r["x_siec"]][r["ts_utc"][:7]] = float(r["value"])
     mo26 = sorted(m[5:] for m in oil["O4600"] if m[:4] == "2026")
     put("q584", "months_2026", float(len(mo26))); put("q584", "last_month_2026", float(mo26[-1]))
     for y in ("2026", "2021", "2019"):
         put("q584", f"products_t_{y}", sum(oil["O4600"][f"{y}-{m}"] for m in mo26))
-        put("q584", f"crude_t_{y}", sum(oil["O4100_TOT"][f"{y}-{m}"] for m in mo26))
     for b in ("2021", "2019"):
         put("q584", f"products_change_pct_vs_{b}", 100 * (R2["q584"]["products_t_2026"] / R2["q584"][f"products_t_{b}"] - 1))
 
