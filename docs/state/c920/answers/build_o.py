@@ -132,11 +132,14 @@ def main():
     dd = read(T4, usecols=["entity", "variable", "ts_utc", "value"])
     dd = dd[dd.entity == "cpc_dd:conus"].assign(d=lambda x: x.ts_utc.str[:10]).drop_duplicates(["variable", "d"])
     last_d = f"{lme:02d}"
+    # Each day's heating and cooling degree days are written side by side (hdd, then cdd, day by day), not each kind's run in turn:
+    # held_public matched eight heating days of May 2025 (2, 3, 4, 5, 6, 7, 7, 7) to eight NYISO reserve prices read backwards, a chance match.
     for y in ("2025", "2026"):
+        x = dd[dd.variable.isin(["hdd", "cdd"]) & (dd.d >= f"{y}-01-01") & (dd.d.str[5:7] <= last_d) & (dd.d.str[:4] == y)]
+        x = x.assign(k=(x.variable == "cdd").astype(int)).sort_values(["d", "k"])
+        for r in x.itertuples():
+            rows.append(row(T4, r.entity, r.variable, r.ts_utc, r.value, f"{r.variable}{y}", r.d))
         for v in ("hdd", "cdd"):
-            x = dd[(dd.variable == v) & (dd.d >= f"{y}-01-01") & (dd.d.str[5:7] <= last_d) & (dd.d.str[:4] == y)]
-            for r in x.itertuples():
-                rows.append(row(T4, r.entity, v, r.ts_utc, r.value, f"{v}{y}", r.d))
             spec += [["sum", f"{v}_{y}", f"{v}{y}"], ["count", f"{v}_days_{y}", f"{v}{y}"]]
     spec += [["pct", "hdd_pct", "hdd_2026", "hdd_2025"], ["pct", "cdd_pct", "cdd_2026", "cdd_2025"]]
     f = answer("q244", "Did the average home use less electricity in 2026, as the price rose?", "", spec, rows, [T1, T8, T4],

@@ -1,5 +1,5 @@
 # Chain 920, q251: How much of Hawaii's electricity is still made by burning oil, and how much less than ten years ago?
-# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:48:20Z
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T01:30:39Z
 # Careful: EIA-923 net generation by source, Hawaii and the US, January to September of 2016 and of 2026 (Hawaii each year from 2014, when EIA's small-scale solar estimate begins): petroleum's share of all sources. EIA estimates small-scale solar (rooftops) separately; it is shown beside the share, which is also given with rooftop solar added to all sources.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

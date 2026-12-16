@@ -1,5 +1,5 @@
 # Chain 920, q252: In which state does nuclear power make the largest share of the electricity?
-# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:48:20Z
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T01:30:39Z
 # Careful: EIA-923 net generation, January to September 2026, each state and DC: nuclear over all sources made in the state (not the power the state uses, which can come from next door).
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

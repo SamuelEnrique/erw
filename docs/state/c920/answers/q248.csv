@@ -1,5 +1,5 @@
 # Chain 920, q248: Did Americans buy more gasoline in 2026 than in 2019, before the pandemic?
-# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:48:20Z
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T01:30:39Z
 # Careful: EIA, product supplied of finished motor gasoline, US, thousand barrels a day, January to July of each year 2017 to 2026, the mean of the months (each month's daily rate weighted alike). Product supplied is EIA's measure of what is used; it includes the ethanol blended in.
 # eia_product_supplied_monthly: Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19
 # eia_product_supplied_monthly: Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/

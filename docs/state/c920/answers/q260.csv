@@ -1,5 +1,5 @@
 # Chain 920, q260: How much of the country's power plant capacity was switched on in the last five years?
-# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:48:20Z
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T01:30:39Z
 # Careful: EIA-860M, its 2026-10 edition, the generators in operation (status OP) in the states and DC, nameplate MW by the year each began operating: since January 2021 (2021 to October 2026), and 1976 or before (50 years and older, as in q172). Batteries count as capacity, as EIA counts them; nameplate is not what a plant gives on a hot afternoon.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
