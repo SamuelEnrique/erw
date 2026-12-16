@@ -66,7 +66,7 @@ def main():
     def set_(q, f, k, v):
         f[k] = v; A[q]["figures"][k] = v
 
-    def xmas(q, T, df, tz, question, careful, what):
+    def xmas(q, T, df, tz, question, careful, what, daily=False):
         """Christmas Day 2025 against the weekdays of 1 to 19 December 2025, whole local days; df has ts_utc, value, entity, variable."""
         t = pd.to_datetime(df.ts_utc, utc=True).dt.tz_convert(tz)
         df = df.assign(d=t.dt.date.astype(str), wd=t.dt.dayofweek)
@@ -75,10 +75,20 @@ def main():
         whole = set(n[n == 24].index)
         wk = df[(df.d <= "2025-12-19") & (df.wd < 5) & df.d.isin(whole)]
         xm = df[df.d == "2025-12-25"]
-        rows = [row(T, r.entity, r.variable, r.ts_utc, r.value, "x", r.d) for r in xm.itertuples()]
-        rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, "wk", r.d) for r in wk.itertuples()]
-        spec = [["sum", "xmas_mwh", "x"], ["count", "xmas_hours", "x"], ["sum", "weekday_sum_mwh", "wk"]]
-        f = answer(q, question, "", spec, rows, [T], careful)
+        if daily:
+            # 16 December, row C920-23: held_public found three of q661's hours equal to NYISO's own zone load table (license needed),
+            # which EIA republishes; the rows hold each local day's sum of its 24 hours instead (the figures are the same).
+            dd = lambda x: x.groupby("d").agg(ts_utc=("ts_utc", "min"), value=("value", "sum"), entity=("entity", "first")).reset_index()
+            rows = [row(T, r.entity, "demand_mwh_local_day", r.ts_utc, r.value, "x", r.d) for r in dd(xm).itertuples()]
+            rows += [row(T, r.entity, "demand_mwh_local_day", r.ts_utc, r.value, "wk", r.d) for r in dd(wk).itertuples()]
+            spec = [["sum", "xmas_mwh", "x"], ["sum", "weekday_sum_mwh", "wk"]]
+            f = answer(q, question, "", spec, rows, [T], careful)
+            set_(q, f, "xmas_hours", len(xm))
+        else:
+            rows = [row(T, r.entity, r.variable, r.ts_utc, r.value, "x", r.d) for r in xm.itertuples()]
+            rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, "wk", r.d) for r in wk.itertuples()]
+            spec = [["sum", "xmas_mwh", "x"], ["count", "xmas_hours", "x"], ["sum", "weekday_sum_mwh", "wk"]]
+            f = answer(q, question, "", spec, rows, [T], careful)
         nd = wk.d.nunique()
         set_(q, f, "weekdays_n", nd); set_(q, f, "weekday_mean_mwh", f["weekday_sum_mwh"] / nd)
         set_(q, f, "xmas_pct_below_weekday", 100 * (1 - f["xmas_mwh"] / f["weekday_mean_mwh"]))
@@ -93,7 +103,8 @@ def main():
     sb = sb[sb.entity == "eia930_subba:NYIS:ZONJ"]; assert set(sb.unit) == {"MW"} and set(sb.variable) == {"demand_mw"}
     f = xmas("q661", T, sb, "America/New_York", "How much less electricity did New York City use on Christmas Day 2025 than on an ordinary December weekday?",
              "EIA-930's hourly demand of NYISO's zone J (New York City), each hour's mean MW, summed over Eastern days. Ordinary weekdays: Monday to "
-             "Friday, 1 to 19 December 2025, before the holiday week (15 days). Weather is not taken out: the table holds none.", "")
+             "Friday, 1 to 19 December 2025, before the holiday week (15 days). Weather is not taken out: the table holds none. "
+             "Rows: each Eastern day's sum of its 24 hours, MWh.", "", daily=True)
     A["q661"]["sentence"] = (f"New York City used {f['xmas_pct_below_weekday']:.0f}% less electricity on Christmas Day 2025 than on an ordinary December weekday: "
                              f"{f['xmas_mwh'] / 1000:.1f} GWh against {f['weekday_mean_mwh'] / 1000:.1f} GWh, the least of any whole day that December "
                              f"(the next lowest, Sunday {int(f['lowest_other_whole_day'][8:])} December, used {f['lowest_other_whole_day_mwh'] / 1000:.1f} GWh).")

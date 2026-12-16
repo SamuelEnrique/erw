@@ -7,11 +7,7 @@ destring value, replace force
 quietly summarize value if role == "x"
 scalar f1 = r(sum)
 display "xmas_mwh = " %20.6f f1
-* f2 = xmas_hours; expected 24.0
-quietly summarize value if role == "x"
-scalar f2 = r(N)
-display "xmas_hours = " %20.6f f2
-* f3 = weekday_sum_mwh; expected 2148026.0
+* f2 = weekday_sum_mwh; expected 2148026.0
 quietly summarize value if role == "wk"
-scalar f3 = r(sum)
-display "weekday_sum_mwh = " %20.6f f3
+scalar f2 = r(sum)
+display "weekday_sum_mwh = " %20.6f f2

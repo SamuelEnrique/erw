@@ -6,8 +6,8 @@ Usage: python q661.py [q661.csv]
 """
 import csv, os, sys
 
-SPEC = [["sum", "xmas_mwh", "x"], ["count", "xmas_hours", "x"], ["sum", "weekday_sum_mwh", "wk"]]
-EXPECTED = {"xmas_mwh": 122794.0, "xmas_hours": 24.0, "weekday_sum_mwh": 2148026.0}
+SPEC = [["sum", "xmas_mwh", "x"], ["sum", "weekday_sum_mwh", "wk"]]
+EXPECTED = {"xmas_mwh": 122794.0, "weekday_sum_mwh": 2148026.0}
 
 
 def rows(path):
