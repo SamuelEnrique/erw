@@ -176,9 +176,14 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Drive C still at 1.2 GB free at 11:13: no render since 10:53.
 - 11:13 to 11:32 UTC. Row C920-21 on the branch (head 2a672b89c; tests 937 pass, 32 skipped, the same 5 fail; held_public "nothing new"); chain 900 told, and C920-21 is in its landing Z. Three of the seven Y10 to Y12 stills rendered again at 11:18 with 3.6 GB free (stopped below 3 GB after the third): `rrs_bars` kept; `rrs_run` and `sppq_bars` mended in the specs (a name over the line; the counter ending on the wrong bar). Chain 900: the drive is low only while its landing worktree `erw-land3` stands (3.6 to 4 GB between landings).
 - Part AG (q601 to q620): questions written before any table was opened; route 2 first (amended before route 1 for q607, DC set aside, and q608, losses over the reporting utilities); 191 of 191 figures agree; the 20 reprints exit 0; q601 and q620 refused as asked. Round Y31 registered at 11:31 (`batch31.md`, `preregistered_y31.md`); nine readers sent.
+- 11:32 to 11:35 UTC. Round Y31 (`round_y31.md`): valid (Thanksgiving 3 of 3, the negative control 0); nothing kept. T4 (q603, PJM's peak against its capacity) stopped every professional, with two pass-ons, but did not survive the readers' fault: without solar, wind and storage, PJM's 89% is fifth of seven grids.
+- 11:35 to 11:48 UTC. Part AH (q621 to q640): questions written before any table was opened (`questions_ah.md`); route 2 first; route 1; 157 of 157 figures agree; the 20 reprints exit 0; seven refused as asked, each with what is held. Round Y32 registered at 11:48 (`batch32.md`, `preregistered_y32.md`; 10 checks, 0 differ).
+- 11:48 to 11:56 UTC. Round Y32 (`round_y32.md`): valid (Thanksgiving 3 of 3, the negative control 0); two kept. **Y13, q627, survives R0** (the first since round Y23): California now turns away the most solar between 2 and 3 pm, not at noon as in 2019; all nine readers stopped, five pass-ons. Faults checked (`runs/c920/faults_y32.py`): 98.7% of 2026's is CAISO's economic category and 82.7% local congestion (so "turns away", with the reason); the shift holds in the standard-time months and the daylight-time months taken apart. **Y14, q629, kept for the trade**: Texas's grid signed 54.6 GW of agreements in 2025, nearly twice 2024. The share of the US is dropped: 177 GW of agreements carry no year, not PJM's alone. Specs `curtailhr_share`, `curtailhr_bars`, `ercotia_bars`, `ercotia_grids` (`build_specs_ah.py`, 19 checks). PostFilm gained an optional `holdRow`, which no other spec sets. Renders held: `erw-land3` exists and drive C has 1.2 GB free.
 
 ## Next
 
-- Round Y31: save the readers, tally, check every named fault (`runs/c920/faults_y31.py`), `round_y31.md`, candidates.
-- Renders when `erw-land3` is gone and 3 GB is free: `rrs_run`, `sppq_bars`, `sppq_gas_map`, `sppq_storage_map`, `curtail26_run`, `curtail26_bars` stills; then the square films, `check_post_film.py`, first-five readers from film 145.
-- Part AH: the next twenty questions.
+- Renders when `erw-land3` is gone and 3 GB is free:
+  - stills of `rrs_run`, `sppq_bars`, `sppq_gas_map`, `sppq_storage_map`, `curtail26_run` and `curtail26_bars` (Y10 to Y12, specs already mended), and of `curtailhr_share`, `curtailhr_bars`, `ercotia_bars` and `ercotia_grids` (Y13 and Y14);
+  - then the square films, `check_post_film.py`, and first-five readers from film 145.
+- Row C920-22: Parts AF to AH and rounds Y30 to Y32.
+- Part AI: the next twenty questions (q641 to q660).
