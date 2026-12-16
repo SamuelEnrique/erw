@@ -1,0 +1,113 @@
+{
+ "id": "rbill_bars",
+ "kind": "bars",
+ "title": "New England's homes paid nearly twice the South's price for electricity in 2025, and only 9% more a year",
+ "titleLines": 3,
+ "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), residential sector, 2025, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). A year's bill: sales times price over customers, before taxes EIA does not count. South: the Census Bureau's 16 states and DC. New England: CT, ME, MA, NH, RI, VT.",
+ "rows": [
+  {
+   "label": "US: 17.2¢ a kWh",
+   "value": 1808.25,
+   "display": "$1,808",
+   "tone": "mark",
+   "tick": true,
+   "name": "the average US home"
+  },
+  {
+   "label": "the South: 14.9¢ a kWh",
+   "value": 1951.61,
+   "display": "$1,952",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "a home in the South"
+  },
+  {
+   "label": "New England: 28.8¢ a kWh",
+   "value": 2132.5,
+   "display": "$2,133",
+   "tone": "ink",
+   "tick": true,
+   "name": "a home in New England"
+  }
+ ],
+ "yMax": 2400,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "a year's electricity bill,\n2025, for"
+ },
+ "notes": [],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4,
+   "tickerIn": true,
+   "yMax": 3700,
+   "rows": [
+    {
+     "label": "US",
+     "value": 1808.25,
+     "display": "$1,808",
+     "tone": "mark",
+     "tick": true,
+     "name": "the average US home, at 17.2¢ a kWh"
+    },
+    {
+     "label": "the South",
+     "value": 1951.61,
+     "display": "$1,952",
+     "tone": "cardinal",
+     "tick": true,
+     "name": "a home in the South, at 14.9¢ a kWh"
+    },
+    {
+     "label": "New England",
+     "value": 2132.5,
+     "display": "$2,133",
+     "tone": "ink",
+     "tick": true,
+     "name": "a home in New England, at 28.8¢ a kWh"
+    }
+   ],
+   "ticker": {
+    "prefix": "$",
+    "decimals": 0,
+    "suffix": "",
+    "series": 0,
+    "words": "a year's electricity\nbill, 2025, for"
+   }
+  }
+ },
+ "facts": {
+  "question": "q221",
+  "bill": {
+   "south": 1951.61,
+   "neng": 2132.5,
+   "US": 1808.25
+  },
+  "cents": {
+   "south": 14.891,
+   "neng": 28.844,
+   "US": 17.236
+  },
+  "mwh_a_home": {
+   "south": 13.106,
+   "neng": 7.393
+  },
+  "all_energy_2024_a_home": {
+   "south": 2172.53,
+   "neng": 3528.72
+  }
+ },
+ "frames": 300
+}
