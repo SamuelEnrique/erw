@@ -1,0 +1,16 @@
+sa01 answered ercot_hub_price
+sa02 answered ercot_as_price_year
+sa03 for the planner 
+sa04 answered battery_capacity
+sa05 refused 
+sb01 refused 
+sb02 refused 
+sb03 answered retail_power
+sb04 for the planner 
+sb05 for the planner 
+sc01 answered capacity_states
+sc02 answered capacity_by_technology
+sc03 refused 
+sc04 answered spot_price_day
+sc05 refused 
+{"answered": 7, "refused": 5, "for the planner": 3, "right_refusals": 2, "usd": 0.0, "questions": 15, "reproduced": 7}

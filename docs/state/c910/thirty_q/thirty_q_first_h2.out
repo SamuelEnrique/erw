@@ -1,0 +1,16 @@
+sd01 refused 
+sd02 refused 
+sd03 answered caiso_hub_rt
+sd04 refused 
+sd05 refused 
+se01 refused 
+se02 for the planner 
+se03 answered spot_price_day
+se04 refused 
+se05 refused 
+sf01 answered flat_load_dollars_tons
+sf02 refused 
+sf03 answered large_load_waits_stated
+sf04 answered grid_co2_rate
+sf05 for the planner 
+{"answered": 5, "refused": 8, "for the planner": 2, "right_refusals": 2, "usd": 0.0, "questions": 15, "reproduced": 5}

@@ -1,0 +1,110 @@
+{
+ "_about": "Chain 910 (session 23191, written 02:23 UTC 16 December 2026): a seventeenth thirty of decision questions for Research, in the words of the same six people who decide (the owner's word of 15 December): a battery operator with sites of about 10 MW in Texas (sa), a private credit lender (sb), a growth investor (sc), an early-stage venture investor (sd), a power trader at a bank (se) and a data center developer (sf), five each. Where a question asks dollars on a grid whose CO2 rate the warehouse holds, it asks the tons beside them (sb04, sf01); sf04 asks the CO2 rate itself. No person or firm is named. Nothing is built for it: no answer was written, mended or planned from these questions, and none will be before its first asking is read and scored. Written after the sixteenth thirty's mends (sessions 23175 to 23190). Checked against the 1,960 earlier questions of every stored set (warehouse/analysis/research/*.json and docs/state/c910/*.json on wip/c910-notes) by word overlap before it was committed (docs/state/c910/thirty_q/): sa03 (0.69), sb02 (0.67), sd01 (0.67), sd03 (0.69), se01 (0.62), se02 (0.67) and se03 (0.60) were replaced, and se05 (0.55, the same forward question as qe05 in other words); se02's replacement was the sixty's s10 in other words (0.50) and was replaced again. None is at 0.60 or more; seven are between 0.50 and 0.59, each on another hub, year, measure or period than its neighbour. expect: answer (a written answer should give the figure asked), refuse (no table held answers it, or it asks for a forecast, advice, a judgment, or a held publisher's rows), unsure (the writer did not know).",
+ "questions": [
+  {
+   "id": "sa01",
+   "persona": "battery operator",
+   "subject": "price spikes",
+   "expect": "unsure",
+   "question": "In 2024, how many 15-minute intervals at ERCOT's North hub settled above $500/MWh in real time?"
+  },
+  {
+   "id": "sa02",
+   "persona": "battery operator",
+   "subject": "ancillary services",
+   "expect": "unsure",
+   "question": "Over June to August 2025, what did ERCOT's ECRS average per MW per hour in the day-ahead market?"
+  },
+  {
+   "id": "sa03",
+   "persona": "battery operator",
+   "subject": "daily shape",
+   "expect": "unsure",
+   "question": "For a battery at ERCOT's South hub, which clock hour carried the dearest mean real-time settlement across July 2025?"
+  },
+  {
+   "id": "sa04",
+   "persona": "battery operator",
+   "subject": "fleet",
+   "expect": "unsure",
+   "question": "How many MW of battery storage were operating in Texas in EIA's latest monthly inventory, against a year before?"
+  },
+  {
+   "id": "sa05",
+   "persona": "battery operator",
+   "subject": "suppliers",
+   "expect": "refuse",
+   "question": "Which battery integrator gives the best warranty terms for a 10 MW site?"
+  },
+  {
+   "id": "sb01",
+   "persona": "private credit lender",
+   "subject": "rates",
+   "expect": "unsure",
+   "question": "What did the 5-year Treasury yield average in 2025, against 2024?"
+  },
+  {
+   "id": "sb02",
+   "persona": "private credit lender",
+   "subject": "queue attrition",
+   "expect": "unsure",
+   "question": "What fraction of the wind MW that sought ERCOT interconnection during 2020 had been withdrawn as of year-end 2025?"
+  },
+  {
+   "id": "sb03",
+   "persona": "private credit lender",
+   "subject": "retail price",
+   "expect": "unsure",
+   "question": "How much did the average industrial electricity price in Texas change from 2021 to 2025, in cents per kWh?"
+  },
+  {
+   "id": "sb04",
+   "persona": "private credit lender",
+   "subject": "offtake cost",
+   "expect": "unsure",
+   "question": "What would a 40 MW load running every hour have paid for day-ahead energy at NP15 in 2025, with its tons of CO2 at CAISO's average rate?"
+  },
+  {
+   "id": "sb05",
+   "persona": "private credit lender",
+   "subject": "rates outlook",
+   "expect": "refuse",
+   "question": "What will the Fed do with rates at its next meeting?"
+  },
+  {
+   "id": "sc01",
+   "persona": "growth investor",
+   "subject": "solar build",
+   "expect": "unsure",
+   "question": "Which three states added the most solar capacity that began operating in 2025, per EIA's latest monthly inventory?"
+  },
+  {
+   "id": "sc02",
+   "persona": "growth investor",
+   "subject": "nuclear fleet",
+   "expect": "unsure",
+   "question": "How much nuclear generating capacity was operating in the US in EIA's latest monthly inventory, in GW?"
+  },
+  {
+   "id": "sc03",
+   "persona": "growth investor",
+   "subject": "data center construction",
+   "expect": "unsure",
+   "question": "How did US data center construction spending over January to August 2026 compare with the same months of 2025, in percent?"
+  },
+  {
+   "id": "sc04",
+   "persona": "growth investor",
+   "subject": "oil",
+   "expect": "unsure",
+   "question": "By what percent did WTI's average spot price in 2025 differ from its 2024 average?"
+  },
+  {
+   "id": "sc05",
+   "persona": "growth investor",
+   "subject": "management",
+   "expect": "refuse",
+   "question": "Which listed utilities have the best management teams for the AI load boom?"
+  }
+ ]
+}

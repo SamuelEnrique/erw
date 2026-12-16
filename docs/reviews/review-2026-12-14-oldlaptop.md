@@ -4,9 +4,18 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 02:00 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 02:25 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **A seventeenth thirty, written then asked once: 9 of 24 as asked** (02:25 UTC 16 December, research branch at `6c8fc0642`, no model). Same six voices; none repeats an earlier question (eight drafts replaced on word overlap).
+  - 1 wrong: SP15's cheapest real-time month of 2025 given the year's mean.
+  - 2 partial: Texas batteries without the year before; Henry Hub's 2024 peak given at the end of the year's summary.
+  - 7 held but refused, 3 with no answer; 2 refused by name as not held (the 5-year Treasury yield; SPP's wind alone, whose table is not on this machine).
+  - Of 6 to refuse, 3 with the right reason; one refused for its "10 MW", two went to the planner.
+  - Next: these, then the set asked again.
+
+- **Row C910-51 written for chain 900** (02:22 UTC): `wip/c910-research-land-no8` at `2393a130d`, the sixteenth thirty and its mends. 384 test files in twenty batches: 3,720 passed, 0 failed. The method note's sixteen new paragraphs are held with the others for AF14.
 
 - **The sixteenth thirty asked again: 24 of 24 as asked, 0 wrong, 6 of 6 refusals with the right reason** (02:00 UTC 16 December, research branch at `30cc6656a`, no model). At its first asking: 9 as asked, 5 wrong, 1 partial, 4 held but refused, 5 with no answer, 3 refusals by name.
   - New answers: a CO2 rate in two windows of the day (ERCOT 2025, 255.3 kg per MWh from 10 a.m. to 4 p.m. against 356.9 from 7 to 11 p.m.); the month of the highest implied heat rate (North hub, August 2025, 13.21); the share of a hub's real-time intervals below zero (West 2025, 7.56%); a month's daily high-low gap against another month (Houston day-ahead, August 2025 USD 76.39 against February 62.83).

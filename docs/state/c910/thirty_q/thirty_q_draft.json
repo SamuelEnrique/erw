@@ -1,0 +1,215 @@
+{
+ "_about": "draft (chain 910, session 23191): the seventeenth thirty before its overlap check",
+ "questions": [
+  {
+   "id": "sa01",
+   "persona": "battery operator",
+   "subject": "price spikes",
+   "expect": "unsure",
+   "question": "In 2024, how many 15-minute intervals at ERCOT's North hub settled above $500/MWh in real time?"
+  },
+  {
+   "id": "sa02",
+   "persona": "battery operator",
+   "subject": "ancillary services",
+   "expect": "unsure",
+   "question": "Over June to August 2025, what did ERCOT's ECRS average per MW per hour in the day-ahead market?"
+  },
+  {
+   "id": "sa03",
+   "persona": "battery operator",
+   "subject": "daily shape",
+   "expect": "unsure",
+   "question": "For a battery at ERCOT's South hub, which clock hour carried the dearest mean real-time settlement across July 2025?"
+  },
+  {
+   "id": "sa04",
+   "persona": "battery operator",
+   "subject": "fleet",
+   "expect": "unsure",
+   "question": "How many MW of battery storage were operating in Texas in EIA's latest monthly inventory, against a year before?"
+  },
+  {
+   "id": "sa05",
+   "persona": "battery operator",
+   "subject": "suppliers",
+   "expect": "refuse",
+   "question": "Which battery integrator gives the best warranty terms for a 10 MW site?"
+  },
+  {
+   "id": "sb01",
+   "persona": "private credit lender",
+   "subject": "rates",
+   "expect": "unsure",
+   "question": "What did the 5-year Treasury yield average in 2025, against 2024?"
+  },
+  {
+   "id": "sb02",
+   "persona": "private credit lender",
+   "subject": "queue attrition",
+   "expect": "unsure",
+   "question": "What fraction of the wind MW that sought ERCOT interconnection during 2020 had been withdrawn as of year-end 2025?"
+  },
+  {
+   "id": "sb03",
+   "persona": "private credit lender",
+   "subject": "retail price",
+   "expect": "unsure",
+   "question": "How much did the average industrial electricity price in Texas change from 2021 to 2025, in cents per kWh?"
+  },
+  {
+   "id": "sb04",
+   "persona": "private credit lender",
+   "subject": "offtake cost",
+   "expect": "unsure",
+   "question": "What would a 40 MW load running every hour have paid for day-ahead energy at NP15 in 2025, with its tons of CO2 at CAISO's average rate?"
+  },
+  {
+   "id": "sb05",
+   "persona": "private credit lender",
+   "subject": "rates outlook",
+   "expect": "refuse",
+   "question": "What will the Fed do with rates at its next meeting?"
+  },
+  {
+   "id": "sc01",
+   "persona": "growth investor",
+   "subject": "solar build",
+   "expect": "unsure",
+   "question": "Which three states added the most solar capacity that began operating in 2025, per EIA's latest monthly inventory?"
+  },
+  {
+   "id": "sc02",
+   "persona": "growth investor",
+   "subject": "nuclear fleet",
+   "expect": "unsure",
+   "question": "How much nuclear generating capacity was operating in the US in EIA's latest monthly inventory, in GW?"
+  },
+  {
+   "id": "sc03",
+   "persona": "growth investor",
+   "subject": "data center construction",
+   "expect": "unsure",
+   "question": "How did US data center construction spending over January to August 2026 compare with the same months of 2025, in percent?"
+  },
+  {
+   "id": "sc04",
+   "persona": "growth investor",
+   "subject": "oil",
+   "expect": "unsure",
+   "question": "By what percent did WTI's average spot price in 2025 differ from its 2024 average?"
+  },
+  {
+   "id": "sc05",
+   "persona": "growth investor",
+   "subject": "management",
+   "expect": "refuse",
+   "question": "Which listed utilities have the best management teams for the AI load boom?"
+  },
+  {
+   "id": "sd01",
+   "persona": "early-stage venture investor",
+   "subject": "queue",
+   "expect": "unsure",
+   "question": "In 2022, how many storage requests joined CAISO's queue, totaling how many MW?"
+  },
+  {
+   "id": "sd02",
+   "persona": "early-stage venture investor",
+   "subject": "curtailment",
+   "expect": "unsure",
+   "question": "What share of the Southwest Power Pool's available wind output was curtailed over 2024?"
+  },
+  {
+   "id": "sd03",
+   "persona": "early-stage venture investor",
+   "subject": "prices",
+   "expect": "unsure",
+   "question": "During 2025, what was SP15's cheapest month for real-time power on average?"
+  },
+  {
+   "id": "sd04",
+   "persona": "early-stage venture investor",
+   "subject": "evening premium",
+   "expect": "unsure",
+   "question": "In which year was the evening price premium in Texas at its widest, and how wide was it?"
+  },
+  {
+   "id": "sd05",
+   "persona": "early-stage venture investor",
+   "subject": "fundraising",
+   "expect": "refuse",
+   "question": "Which grid software startups will raise a Series B next year?"
+  },
+  {
+   "id": "se01",
+   "persona": "power trader",
+   "subject": "hub spread",
+   "expect": "unsure",
+   "question": "Through June, July and August of 2025, how far did ERCOT North's day-ahead price sit above or below South's on average?"
+  },
+  {
+   "id": "se02",
+   "persona": "power trader",
+   "subject": "negative prices",
+   "expect": "unsure",
+   "question": "For how many hours of 2024 did ZP26 clear negative in the day-ahead market?"
+  },
+  {
+   "id": "se03",
+   "persona": "power trader",
+   "subject": "gas",
+   "expect": "unsure",
+   "question": "On which day of 2024 did Henry Hub's daily spot price peak, and at what level?"
+  },
+  {
+   "id": "se04",
+   "persona": "power trader",
+   "subject": "gas storage",
+   "expect": "unsure",
+   "question": "By how many Bcf did working gas in Lower 48 storage change over October 2025?"
+  },
+  {
+   "id": "se05",
+   "persona": "power trader",
+   "subject": "forward view",
+   "expect": "refuse",
+   "question": "Which way will SP15's real-time premium to day-ahead trend over the coming quarter?"
+  },
+  {
+   "id": "sf01",
+   "persona": "data center developer",
+   "subject": "power cost",
+   "expect": "unsure",
+   "question": "A 200 MW data center in ERCOT running every hour of 2024: what did it pay for day-ahead energy at the hub average, and how many tons of CO2 came with it?"
+  },
+  {
+   "id": "sf02",
+   "persona": "data center developer",
+   "subject": "retail price",
+   "expect": "unsure",
+   "question": "In which three states did commercial customers pay the least for electricity in 2024, in cents per kWh?"
+  },
+  {
+   "id": "sf03",
+   "persona": "data center developer",
+   "subject": "connection waits",
+   "expect": "unsure",
+   "question": "What waits for a grid connection do public filings state for large loads in the Southwest Power Pool?"
+  },
+  {
+   "id": "sf04",
+   "persona": "data center developer",
+   "subject": "emissions",
+   "expect": "unsure",
+   "question": "In CAISO over 2025, what was the grid's average CO2 rate in kg per MWh from midnight to 6 a.m. Pacific?"
+  },
+  {
+   "id": "sf05",
+   "persona": "data center developer",
+   "subject": "siting",
+   "expect": "refuse",
+   "question": "Which Virginia county will approve the next big data center campus?"
+  }
+ ]
+}
