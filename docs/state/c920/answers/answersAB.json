@@ -1,0 +1,2096 @@
+{
+ "built": "2026-12-16T08:48:42Z",
+ "tables": {
+  "eia861_net_metering": [
+   "# Retrieved: 20261023T032005Z (UTC) by warehouse/connectors/eia861_meters_netmetering.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:net_metering U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Net_Metering_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 507206 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_storage_state_monthly": [
+   "# Retrieved: 20261021T211351Z (UTC) by warehouse/connectors/eia_gas_storage_state.py; 0 requests of 30",
+   "# Source: eia:natural-gas/stor/sum U.S. Energy Information Administration, Natural Gas Monthly, underground storage by state (API v2, route natural-gas/stor/sum), https://www.eia.gov/naturalgas/monthly/",
+   "# File holds 55015 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_storage_capacity_monthly": [
+   "# Retrieved: 20261022T035930Z (UTC) by warehouse/connectors/eia_gas_storage_capacity.py; 0 requests of 13",
+   "# Source: eia:natural-gas/stor/cap U.S. Energy Information Administration, Natural Gas Monthly, underground storage capacity (API v2, route natural-gas/stor/cap), https://www.eia.gov/dnav/ng/ng_stor_cap_dcu_nus_m.htm",
+   "# File holds 23980 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_other_uses_state_annual": [
+   "# Retrieved: 20261024T010033Z (UTC) by warehouse/connectors/eia_gas_other_uses_state.py; 0 requests of 15",
+   "# Source: eia:natural-gas/cons/sum:annual U.S. Energy Information Administration, Natural Gas Annual, consumption by end use and state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/annual/",
+   "# File holds 3838 rows, one snapshot; the previous file held 3838 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "statfi_finland_electricity_monthly": [
+   "# Retrieved: 20261024T041229Z (UTC) by warehouse/connectors/statfi_electricity.py; the query answered 2026-10-24T04:09:36Z; updated 2026-09-23T05:00:00Z",
+   "# Source: statfi:12su Statistics Finland, StatFin, table 12su, https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ehk/statfin_ehk_pxt_12su.px/",
+   "# File holds 6350 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "cer_gas_trade": [
+   "# Retrieved: 20261023T080430Z (UTC) by warehouse/connectors/cer_gas_trade.py (the workbook retrieved 2026-10-23T08:01:13Z, last modified 2026-04-01T18:56:47Z)",
+   "# Source: cer:natural_gas_trade_summary Canada Energy Regulator, Natural Gas Trade Summary (compiled from the CER's monthly Commodity Statistics), https://www.cer-rec.gc.ca/en/data-analysis/energy-commodities/natural-gas/statistics/natural-gas-trade-summary/index.html",
+   "# File holds 1427 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_electricity_trade_annual": [
+   "# Retrieved: 20261024T115247Z (UTC) by warehouse/connectors/eurostat_electricity_trade.py; the answers retrieved nrg_ti_eh 2026-10-24T11:43:38Z, nrg_te_eh 2026-10-24T11:43:45Z; Eurostat's update nrg_ti_eh 2026-10-22T23:00:00+0200, nrg_te_eh 2026-10-22T23:00:00+0200",
+   "# Source: eurostat:nrg_ti_eh_nrg_te_eh Eurostat, Electricity and derived heat imports (nrg_ti_eh) and exports (nrg_te_eh), electricity (E7000), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_eh/default/table",
+   "# File holds 198783 rows, 2010-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 198783 rows: 0 new, 198783 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "scb_sweden_electricity_monthly": [
+   "# Retrieved: 20261024T030141Z (UTC) by warehouse/connectors/scb_electricity.py; the data retrieved 2026-10-24T03:00:52Z; SCB's updated 2026-10-09T06:00:00Z",
+   "# Source: scb:TAB1011 Swedish Energy Agency, via Statistics Sweden, table TAB1011, https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__EN__EN0108/",
+   "# File holds 6059 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epra_kenya_electricity_annual": [
+   "# Retrieved: 20261024T073947Z (UTC) by warehouse/connectors/epra_kenya_electricity.py; the reports retrieved 2026-10-24T07:12:08Z; 2026-10-24T07:12:01Z; 2026-10-24T07:11:19Z",
+   "# Source: epra:energy_petroleum_statistics_report Energy and Petroleum Regulatory Authority (EPRA), Energy and Petroleum Statistics Reports for the fiscal years 2023/24, 2024/25 and 2025/26, tables 2.1 and 2.2, https://www.epra.go.ke/index.php/statistics-0",
+   "# File holds 129 rows, 2023-07-01T00:00:00Z to 2025-07-01T00:00:00Z. This run wrote 129 rows: 0 new, 129 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "desnz_uk_interconnector_flows_annual": [
+   "# Retrieved: 20261025T182339Z (UTC) by warehouse/connectors/desnz_dukes_interconnectors.py; the workbook retrieved 2026-10-25T17:13:14Z; last modified 2026-07-29T17:20:53Z",
+   "# Source: desnz:dukes_5_13_interconnectors Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.13, Net imports and utilisation of interconnectors",
+   "# File holds 642 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "cbs_netherlands_electricity_monthly": [
+   "# Retrieved: 20261024T025350Z (UTC) by warehouse/connectors/cbs_electricity.py; the zip retrieved 2026-10-24T02:51:52Z",
+   "# Source: cbs:84575NED Statistics Netherlands (CBS), table 84575NED, https://dataportal.cbs.nl/detail/CBS/84575NED",
+   "# File holds 8880 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_cooling_systems": [
+   "# Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:cooling U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 1797 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_boilers": [
+   "# Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:boilers U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 4384 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_emission_controls": [
+   "# Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:emission_controls U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 5375 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "wapa_energy_sales_annual": [
+   "# Retrieved: 20261025T220440Z (UTC) by warehouse/connectors/wapa_rates_sales.py; the workbook retrieved 2026-10-25T21:59:36Z; last modified 2026-03-20T21:16:04Z",
+   "# Source: wapa:rates_and_sales_data Western Area Power Administration, Rates and Sales Data FY 2008-2025 (workbook, March 2026)",
+   "# File holds 307 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_retail_electricity_prices": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+   "# File holds 114946 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 114946 rows: 114946 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ornl_eha_hydropower_units": [
+   "# Retrieved: 20261023T111946Z (UTC) by warehouse/connectors/ornl_eha_units.py; the workbook retrieved 2026-10-23T11:18:37Z, last modified 2026-06-24T16:53:31Z",
+   "# Source: ornl:eha_unit M.M. Johnson, S.-C. Kao and R. Uria-Martinez, Existing Hydropower Assets (EHA) Unit Database, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/FY2026/3374522, https://hydrosource.ornl.gov/data/datasets/eha-unit-2026/",
+   "# File holds 5362 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_biofuel_plants": [
+   "# Retrieved: 20261023T185742Z (UTC) by warehouse/connectors/eia_biofuels_capacity.py",
+   "# Source: eia:biofuels_capacity EIA, U.S. Biofuels Plant Production Capacity, https://www.eia.gov/biofuels/capacity/",
+   "# File holds 511 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_coal_trade_price_annual": [
+   "# Retrieved: 20261021T234844Z (UTC) by warehouse/connectors/eia_coal_trade_price.py; 0 requests of 18",
+   "# Source: eia:coal/exports-imports-quantity-price U.S. Energy Information Administration, Quarterly Coal Report, exports and imports (API v2, route coal/exports-imports-quantity-price), https://www.eia.gov/coal/production/quarterly/",
+   "# File holds 24623 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "doe_grip_selections": [
+   "# Retrieved: 20261023T192455Z (UTC) by warehouse/connectors/doe_grip.py; the projects page retrieved 2026-10-23T19:08:05Z",
+   "# Source: doe:grip_selections U.S. Department of Energy, Office of Electricity, GRIP Program Projects, https://www.energy.gov/oe/grid-resilience-and-innovation-partnerships-grip-program-projects",
+   "# File holds 105 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_lng_storage_annual": [
+   "# Retrieved: 20261024T055429Z (UTC) by warehouse/connectors/eia_lng_storage.py; 0 requests of 10",
+   "# Source: eia:natural-gas/stor/lng U.S. Energy Information Administration, Natural Gas Annual, LNG additions to and withdrawals from storage (API v2, route natural-gas/stor/lng), https://api.eia.gov/v2/natural-gas/stor/lng/",
+   "# File holds 3074 rows, one snapshot; the previous file held 3074 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_padd_crude_pipeline_flows": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows",
+   "# Retrieved: 20261202T133045Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:petroleum/move/pipe Movements by Pipeline between PAD Districts (crude oil), https://www.eia.gov/dnav/pet/pet_move_pipe_dc_r10-r20_mbbl_m.htm",
+   "# File holds 4574 rows, 1986-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 4574 rows: 4574 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "census_cbp_construction_annual": [
+   "# Retrieved: 20261126T114852Z (UTC) by warehouse/connectors/census_cbp_construction.py; the latest file retrieved 2026-10-24T00:25:35Z",
+   "# Source: census:cbp_state_construction U.S. Census Bureau, County Business Patterns, state files, https://www2.census.gov/programs-surveys/cbp/datasets/",
+   "# File holds 3672 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "blm_oil_gas_statistics_annual": [
+   "# Retrieved: 20261023T225941Z (UTC) by warehouse/connectors/blm_oil_gas_stats.py; the workbook retrieved 2026-10-23T21:20:34Z; its sheets as of 2025-10-01",
+   "# Source: blm:oil_gas_statistics U.S. Department of the Interior, Bureau of Land Management, Oil and Gas Statistics, https://www.blm.gov/programs/energy-and-minerals/oil-and-gas/oil-and-gas-statistics",
+   "# File holds 12500 rows, one snapshot; the previous file held 12500 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q501",
+   "question": "How many American homes send power from their own solar panels back to the grid, against five years ago?",
+   "status": "answered",
+   "sentence": "In 2025 5.7 million American homes sent power from their own solar panels back to the grid under net metering, against 2.7 million in 2020 and 3.2 million in 2021 (EIA's new count); California had 2.2 million of them.",
+   "figures": {
+    "pv_homes_2015": 963385.0,
+    "pv_homes_2020": 2685828.0,
+    "pv_homes_2021": 3200617.0,
+    "pv_homes_2025": 5705742.0,
+    "change_25_20": 112.43884567440654,
+    "top_state_homes_2025": 2241381.0,
+    "ca_homes_2025": 2241381.0,
+    "states_2025": 56.0
+   },
+   "spec": [
+    [
+     "sum",
+     "pv_homes_2015",
+     "pv_2015"
+    ],
+    [
+     "sum",
+     "pv_homes_2020",
+     "pv_2020"
+    ],
+    [
+     "sum",
+     "pv_homes_2021",
+     "pv_2021"
+    ],
+    [
+     "sum",
+     "pv_homes_2025",
+     "pv_2025"
+    ],
+    [
+     "pct",
+     "change_25_20",
+     "pv_homes_2025",
+     "pv_homes_2020"
+    ]
+   ],
+   "tables": [
+    "eia861_net_metering"
+   ],
+   "careful": "EIA-861's net metering file, every utility in every state and territory, residential: the count of homes with solar panels on net metering. EIA counted customers to 2020 and installations from 2021 (its own change of heading; the table holds no 2020 count under the new heading), so 2025 is set against 2020 across that change and against 2021 within the new one. Homes on other arrangements (a buy-all, sell-all tariff, or none) are not in it.",
+   "note": ""
+  },
+  {
+   "id": "q502",
+   "question": "Which state stores the most natural gas for the winter, and how full was it going into December?",
+   "status": "answered",
+   "sentence": "Michigan stores the most: 0.60 trillion cubic feet of working gas at the end of November 2025, 87% of its capacity and 15% of the country's; the country's storage was 81% full.",
+   "figures": {
+    "us_working_gas": 3901202.0,
+    "us_working_capacity": 4819020.0,
+    "us_full_pct": 80.95426040979287,
+    "top_working_gas": 601745.0,
+    "top_capacity": 688390.0,
+    "top_full_pct": 87.41338485451561,
+    "top_share_pct": 15.424605031987577,
+    "states_held": 31,
+    "sum_states_working_gas": 3901204.0,
+    "top_state": "SMI"
+   },
+   "spec": [
+    [
+     "val",
+     "us_working_gas",
+     "us_wg"
+    ],
+    [
+     "val",
+     "us_working_capacity",
+     "us_wc"
+    ],
+    [
+     "share",
+     "us_full_pct",
+     "us_working_gas",
+     "us_working_capacity"
+    ],
+    [
+     "val",
+     "top_working_gas",
+     "top_wg"
+    ],
+    [
+     "val",
+     "top_capacity",
+     "top_wc"
+    ],
+    [
+     "share",
+     "top_full_pct",
+     "top_working_gas",
+     "top_capacity"
+    ],
+    [
+     "share",
+     "top_share_pct",
+     "top_working_gas",
+     "us_working_gas"
+    ],
+    [
+     "count",
+     "states_held",
+     "st_wg"
+    ],
+    [
+     "sum",
+     "sum_states_working_gas",
+     "st_wg"
+    ],
+    [
+     "argmax",
+     "top_state",
+     "st_wg"
+    ]
+   ],
+   "tables": [
+    "eia_gas_storage_state_monthly",
+    "eia_gas_storage_capacity_monthly"
+   ],
+   "careful": "EIA: working gas in underground storage by state at the end of November 2025 (the month's row), MMcf, and the state's working capacity (design) the same month. 31 states hold storage; the states sum to the US row within 2 MMcf. End of November 2025 is the newest start of a December held; the table goes on to July 2026. Working gas is the gas that can be drawn; base gas stays in the ground.",
+   "note": ""
+  },
+  {
+   "id": "q503",
+   "question": "How much natural gas do America's cars, buses and trucks run on?",
+   "status": "answered",
+   "sentence": "Very little: in 2024 vehicles ran on 63.6 billion cubic feet of natural gas, 0.21% of the gas delivered to consumers, against 0.14% in 2014.",
+   "figures": {
+    "vehicle_mmcf_2024": 63626.0,
+    "delivered_mmcf_2024": 29826721.0,
+    "vehicle_share_pct_2024": 0.21331878888061478,
+    "vehicle_mmcf_2014": 35282.0,
+    "delivered_mmcf_2014": 24381082.0,
+    "vehicle_share_pct_2014": 0.14471055878488084,
+    "vehicle_change": 80.3355818831132
+   },
+   "spec": [
+    [
+     "val",
+     "vehicle_mmcf_2024",
+     "vehicle_2024"
+    ],
+    [
+     "val",
+     "delivered_mmcf_2024",
+     "delivered_2024"
+    ],
+    [
+     "share",
+     "vehicle_share_pct_2024",
+     "vehicle_mmcf_2024",
+     "delivered_mmcf_2024"
+    ],
+    [
+     "val",
+     "vehicle_mmcf_2014",
+     "vehicle_2014"
+    ],
+    [
+     "val",
+     "delivered_mmcf_2014",
+     "delivered_2014"
+    ],
+    [
+     "share",
+     "vehicle_share_pct_2014",
+     "vehicle_mmcf_2014",
+     "delivered_mmcf_2014"
+    ],
+    [
+     "pct",
+     "vehicle_change",
+     "vehicle_mmcf_2024",
+     "vehicle_mmcf_2014"
+    ]
+   ],
+   "tables": [
+    "eia_gas_other_uses_state_annual"
+   ],
+   "careful": "EIA: natural gas consumed as vehicle fuel in the US, MMcf, against all gas delivered to consumers (homes, businesses, industry, power plants, vehicles), 2024 and 2014. 2025 is held, but the table's header says the latest year may be partial (97 rows against 2024's 157), so 2024 is taken. Homes alone are not set against it here (homes' gas is another table's).",
+   "note": ""
+  },
+  {
+   "id": "q504",
+   "question": "How much of Finland's electricity comes from nuclear power now, against before its newest reactor opened?",
+   "status": "answered",
+   "sentence": "Nuclear made 39.7% of Finland's electricity in 2025, against 35.1% in 2022, the last year before its newest reactor; its net imports fell from 12.5 TWh to 5.6 TWh.",
+   "figures": {
+    "nuclear_mwh_2015": 22324000.0,
+    "gen_mwh_2015": 66156000.0,
+    "nuclear_share_pct_2015": 33.74448273777133,
+    "net_imports_mwh_2015": 16337000.0,
+    "months_2015": 12,
+    "nuclear_mwh_2016": 22279000.0,
+    "gen_mwh_2016": 66204000.0,
+    "nuclear_share_pct_2016": 33.652045193643886,
+    "net_imports_mwh_2016": 18951000.0,
+    "months_2016": 12,
+    "nuclear_mwh_2017": 21573000.0,
+    "gen_mwh_2017": 65041000.0,
+    "nuclear_share_pct_2017": 33.16830922033794,
+    "net_imports_mwh_2017": 20426000.0,
+    "months_2017": 12,
+    "nuclear_mwh_2018": 21880000.0,
+    "gen_mwh_2018": 67531000.0,
+    "nuclear_share_pct_2018": 32.39993484473797,
+    "net_imports_mwh_2018": 19936000.0,
+    "months_2018": 12,
+    "nuclear_mwh_2019": 22914000.0,
+    "gen_mwh_2019": 66050000.0,
+    "nuclear_share_pct_2019": 34.691900075700225,
+    "net_imports_mwh_2019": 20043000.0,
+    "months_2019": 12,
+    "nuclear_mwh_2020": 22356000.0,
+    "gen_mwh_2020": 66595000.0,
+    "nuclear_share_pct_2020": 33.57008784443277,
+    "net_imports_mwh_2020": 15105000.0,
+    "months_2020": 12,
+    "nuclear_mwh_2021": 22645000.0,
+    "gen_mwh_2021": 69325000.0,
+    "nuclear_share_pct_2021": 32.66498377208799,
+    "net_imports_mwh_2021": 17770000.0,
+    "months_2021": 12,
+    "nuclear_mwh_2022": 24242000.0,
+    "gen_mwh_2022": 69143000.0,
+    "nuclear_share_pct_2022": 35.06067136224925,
+    "net_imports_mwh_2022": 12517000.0,
+    "months_2022": 12,
+    "nuclear_mwh_2023": 32759000.0,
+    "gen_mwh_2023": 78282000.0,
+    "nuclear_share_pct_2023": 41.847423417899385,
+    "net_imports_mwh_2023": 1723000.0,
+    "months_2023": 12,
+    "nuclear_mwh_2024": 31128000.0,
+    "gen_mwh_2024": 79872000.0,
+    "nuclear_share_pct_2024": 38.972355769230774,
+    "net_imports_mwh_2024": 3183000.0,
+    "months_2024": 12,
+    "nuclear_mwh_2025": 31328000.0,
+    "gen_mwh_2025": 78912000.0,
+    "nuclear_share_pct_2025": 39.699918896999186,
+    "net_imports_mwh_2025": 5562000.0,
+    "months_2025": 12
+   },
+   "spec": [
+    [
+     "sum",
+     "nuclear_mwh_2015",
+     "nuc_2015"
+    ],
+    [
+     "sum",
+     "gen_mwh_2015",
+     "gen_2015"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_2015",
+     "nuclear_mwh_2015",
+     "gen_mwh_2015"
+    ],
+    [
+     "sum",
+     "net_imports_mwh_2015",
+     "imp_2015"
+    ],
+    [
+     "count",
+     "months_2015",
+     "nuc_2015"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_2016",
+     "nuc_2016"
+    ],
+    [
+     "sum",
+     "gen_mwh_2016",
+     "gen_2016"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_2016",
+     "nuclear_mwh_2016",
+     "gen_mwh_2016"
+    ],
+    [
+     "sum",
+     "net_imports_mwh_2016",
+     "imp_2016"
+    ],
+    [
+     "count",
+     "months_2016",
+     "nuc_2016"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_2017",
+     "nuc_2017"
+    ],
+    [
+     "sum",
+     "gen_mwh_2017",
+     "gen_2017"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_2017",
+     "nuclear_mwh_2017",
+     "gen_mwh_2017"
+    ],
+    [
+     "sum",
+     "net_imports_mwh_2017",
+     "imp_2017"
+    ],
+    [
+     "count",
+     "months_2017",
+     "nuc_2017"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_2018",
+     "nuc_2018"
+    ],
+    [
+     "sum",
+     "gen_mwh_2018",
+     "gen_2018"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_2018",
+     "nuclear_mwh_2018",
+     "gen_mwh_2018"
+    ],
+    [
+     "sum",
+     "net_imports_mwh_2018",
+     "imp_2018"
+    ],
+    [
+     "count",
+     "months_2018",
+     "nuc_2018"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_2019",
+     "nuc_2019"
+    ],
+    [
+     "sum",
+     "gen_mwh_2019",
+     "gen_2019"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_2019",
+     "nuclear_mwh_2019",
+     "gen_mwh_2019"
+    ],
+    [
+     "sum",
+     "net_imports_mwh_2019",
+     "imp_2019"
+    ],
+    [
+     "count",
+     "months_2019",
+     "nuc_2019"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_2020",
+     "nuc_2020"
+    ],
+    [
+     "sum",
+     "gen_mwh_2020",
+     "gen_2020"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_2020",
+     "nuclear_mwh_2020",
+     "gen_mwh_2020"
+    ],
+    [
+     "sum",
+     "net_imports_mwh_2020",
+     "imp_2020"
+    ],
+    [
+     "count",
+     "months_2020",
+     "nuc_2020"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_2021",
+     "nuc_2021"
+    ],
+    [
+     "sum",
+     "gen_mwh_2021",
+     "gen_2021"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_2021",
+     "nuclear_mwh_2021",
+     "gen_mwh_2021"
+    ],
+    [
+     "sum",
+     "net_imports_mwh_2021",
+     "imp_2021"
+    ],
+    [
+     "count",
+     "months_2021",
+     "nuc_2021"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_2022",
+     "nuc_2022"
+    ],
+    [
+     "sum",
+     "gen_mwh_2022",
+     "gen_2022"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_2022",
+     "nuclear_mwh_2022",
+     "gen_mwh_2022"
+    ],
+    [
+     "sum",
+     "net_imports_mwh_2022",
+     "imp_2022"
+    ],
+    [
+     "count",
+     "months_2022",
+     "nuc_2022"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_2023",
+     "nuc_2023"
+    ],
+    [
+     "sum",
+     "gen_mwh_2023",
+     "gen_2023"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_2023",
+     "nuclear_mwh_2023",
+     "gen_mwh_2023"
+    ],
+    [
+     "sum",
+     "net_imports_mwh_2023",
+     "imp_2023"
+    ],
+    [
+     "count",
+     "months_2023",
+     "nuc_2023"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_2024",
+     "nuc_2024"
+    ],
+    [
+     "sum",
+     "gen_mwh_2024",
+     "gen_2024"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_2024",
+     "nuclear_mwh_2024",
+     "gen_mwh_2024"
+    ],
+    [
+     "sum",
+     "net_imports_mwh_2024",
+     "imp_2024"
+    ],
+    [
+     "count",
+     "months_2024",
+     "nuc_2024"
+    ],
+    [
+     "sum",
+     "nuclear_mwh_2025",
+     "nuc_2025"
+    ],
+    [
+     "sum",
+     "gen_mwh_2025",
+     "gen_2025"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_2025",
+     "nuclear_mwh_2025",
+     "gen_mwh_2025"
+    ],
+    [
+     "sum",
+     "net_imports_mwh_2025",
+     "imp_2025"
+    ],
+    [
+     "count",
+     "months_2025",
+     "nuc_2025"
+    ]
+   ],
+   "tables": [
+    "statfi_finland_electricity_monthly"
+   ],
+   "careful": "Statistics Finland: nuclear power and total electricity generation, MWh, the twelve months of each year 2015 to 2025, and net imports. Olkiluoto 3, the newest reactor, began regular production in April 2023 (a date the table does not hold: it is the operator's, and the step in 2023 shows it); 2022 is the last full year before it. The share is of Finland's own generation, not of its use.",
+   "note": ""
+  },
+  {
+   "id": "q505",
+   "question": "How much natural gas does Canada send the US, against ten years ago?",
+   "status": "answered",
+   "sentence": "Canada sent the US 3.20 trillion cubic feet of natural gas in 2025, 19% more than in 2015 and close to 2010's 3.24, the first year held and the most.",
+   "figures": {
+    "exports_mcf_2025": 3200286677.1317544,
+    "exports_mcf_2015": 2682080876.98815,
+    "change_25_15": 19.32103556569573,
+    "exports_mcf_max": 3242857892.3631315,
+    "exports_max_year": 2010.0,
+    "exports_mcf_min": 2503539827.141321,
+    "exports_min_year": 2020.0,
+    "years_held": 16.0
+   },
+   "spec": [
+    [
+     "sum",
+     "exports_mcf_2025",
+     "y2025"
+    ],
+    [
+     "sum",
+     "exports_mcf_2015",
+     "y2015"
+    ],
+    [
+     "pct",
+     "change_25_15",
+     "exports_mcf_2025",
+     "exports_mcf_2015"
+    ]
+   ],
+   "tables": [
+    "cer_gas_trade"
+   ],
+   "careful": "Canada Energy Regulator: Canada's pipeline exports of natural gas to the US (the CA row: the three US border regions sum to it), Mcf, each full year 2010 to 2025; 2010 is the first year held. Canada's small LNG exports are a separate row and are not added. The US's own use is not set against it here.",
+   "note": ""
+  },
+  {
+   "id": "q506",
+   "question": "Does Sweden make more electricity than it uses, and how much does it sell abroad?",
+   "status": "answered",
+   "sentence": "Yes: in 2024 Sweden sold 33.4 TWh more electricity abroad than it bought, 20% of what it made, against 10% in 2014.",
+   "figures": {
+    "exports_mwh_2024": 42156540.0,
+    "imports_mwh_2024": 8718170.0,
+    "net_exports_mwh_2024": 33438370.0,
+    "supply_2024": 175416000.0,
+    "scb_import_2024": 5704000.0,
+    "generation_mwh_2024": 169712000.0,
+    "net_exports_share_pct_2024": 19.703008626378807,
+    "exports_mwh_2014": 29475000.0,
+    "imports_mwh_2014": 13852000.0,
+    "net_exports_mwh_2014": 15623000.0,
+    "supply_2014": 165043000.0,
+    "scb_import_2014": 13851000.0,
+    "generation_mwh_2014": 151192000.0,
+    "net_exports_share_pct_2014": 10.333218688819516
+   },
+   "spec": [
+    [
+     "val",
+     "exports_mwh_2024",
+     "exports_2024"
+    ],
+    [
+     "val",
+     "imports_mwh_2024",
+     "imports_2024"
+    ],
+    [
+     "diff",
+     "net_exports_mwh_2024",
+     "exports_mwh_2024",
+     "imports_mwh_2024"
+    ],
+    [
+     "sum",
+     "supply_2024",
+     "scb_sum_of_supply_2024"
+    ],
+    [
+     "sum",
+     "scb_import_2024",
+     "scb_import_2024"
+    ],
+    [
+     "diff",
+     "generation_mwh_2024",
+     "supply_2024",
+     "scb_import_2024"
+    ],
+    [
+     "share",
+     "net_exports_share_pct_2024",
+     "net_exports_mwh_2024",
+     "generation_mwh_2024"
+    ],
+    [
+     "val",
+     "exports_mwh_2014",
+     "exports_2014"
+    ],
+    [
+     "val",
+     "imports_mwh_2014",
+     "imports_2014"
+    ],
+    [
+     "diff",
+     "net_exports_mwh_2014",
+     "exports_mwh_2014",
+     "imports_mwh_2014"
+    ],
+    [
+     "sum",
+     "supply_2014",
+     "scb_sum_of_supply_2014"
+    ],
+    [
+     "sum",
+     "scb_import_2014",
+     "scb_import_2014"
+    ],
+    [
+     "diff",
+     "generation_mwh_2014",
+     "supply_2014",
+     "scb_import_2014"
+    ],
+    [
+     "share",
+     "net_exports_share_pct_2014",
+     "net_exports_mwh_2014",
+     "generation_mwh_2014"
+    ]
+   ],
+   "tables": [
+    "eurostat_electricity_trade_annual",
+    "scb_sweden_electricity_monthly"
+   ],
+   "careful": "Eurostat: Sweden's electricity exports and imports with all partners, MWh, 2024 (the newest year held) and 2014. Statistics Sweden: the sum of supply less imports, the twelve months, as Sweden's own generation (net). Net exports over generation is the share of what Sweden makes that it sells abroad on balance.",
+   "note": ""
+  },
+  {
+   "id": "q507",
+   "question": "How much of Kenya's electricity comes from the heat under the ground?",
+   "status": "answered",
+   "sentence": "Refused as to the power made: generation is not held. Of Kenya's capacity, geothermal is 25% (1014 MW of 3987 MW at 30 June 2026), more than hydropower's 873 MW.",
+   "figures": {
+    "geo_mw_2024": 943.7,
+    "total_mw_2024": 3778.5,
+    "hydro_mw_2024": 872.4,
+    "geo_share_pct_2024": 24.975519385999736,
+    "geo_mw_2025": 943.7,
+    "total_mw_2025": 3840.8,
+    "hydro_mw_2025": 872.5,
+    "geo_share_pct_2025": 24.570401999583417,
+    "geo_mw_2026": 1013.68,
+    "total_mw_2026": 3987.2,
+    "hydro_mw_2026": 872.57,
+    "geo_share_pct_2026": 25.423354735152486
+   },
+   "spec": [
+    [
+     "val",
+     "geo_mw_2024",
+     "geo_2024"
+    ],
+    [
+     "val",
+     "total_mw_2024",
+     "total_2024"
+    ],
+    [
+     "val",
+     "hydro_mw_2024",
+     "hydro_2024"
+    ],
+    [
+     "share",
+     "geo_share_pct_2024",
+     "geo_mw_2024",
+     "total_mw_2024"
+    ],
+    [
+     "val",
+     "geo_mw_2025",
+     "geo_2025"
+    ],
+    [
+     "val",
+     "total_mw_2025",
+     "total_2025"
+    ],
+    [
+     "val",
+     "hydro_mw_2025",
+     "hydro_2025"
+    ],
+    [
+     "share",
+     "geo_share_pct_2025",
+     "geo_mw_2025",
+     "total_mw_2025"
+    ],
+    [
+     "val",
+     "geo_mw_2026",
+     "geo_2026"
+    ],
+    [
+     "val",
+     "total_mw_2026",
+     "total_2026"
+    ],
+    [
+     "val",
+     "hydro_mw_2026",
+     "hydro_2026"
+    ],
+    [
+     "share",
+     "geo_share_pct_2026",
+     "geo_mw_2026",
+     "total_mw_2026"
+    ]
+   ],
+   "tables": [
+    "epra_kenya_electricity_annual"
+   ],
+   "careful": "EPRA (Kenya's regulator): installed capacity by technology as at 30 June 2024, 2025 and 2026, MW, all of it (the interconnected grid, captive plants and off-grid). Refused in part: generation by technology is not held, so the share is of capacity, not of the power made; geothermal plants run nearly all the time, so their share of the power made is larger, but no table held says by how much.",
+   "note": ""
+  },
+  {
+   "id": "q508",
+   "question": "Does Britain now buy more electricity from its neighbours than it sells them?",
+   "status": "answered",
+   "sentence": "Yes: in 2025 the UK bought 43.9 TWh of electricity over its undersea cables and sold 14.2 TWh; 21.9 TWh of the 29.7 TWh it took on balance came from France.",
+   "figures": {
+    "imports_mwh_2025": 43929487.9,
+    "exports_mwh_2025": 14199730.8,
+    "net_imports_mwh_2025": 29729757.1,
+    "imports_mwh_2015": 22960871.44,
+    "exports_mwh_2015": 1855312.622,
+    "net_imports_mwh_2015": 21105558.818,
+    "net_imports_mwh_2025_belgium": 1990198.5,
+    "net_imports_mwh_2025_denmark": 2542211.5,
+    "net_imports_mwh_2025_france": 21936444.5,
+    "net_imports_mwh_2025_ireland_northern_ireland": -1640883.4,
+    "net_imports_mwh_2025_ireland_wales": -4499424.0,
+    "net_imports_mwh_2025_netherlands": 440946.5,
+    "net_imports_mwh_2025_norway": 8960263.5,
+    "imports_over_exports_2025": 3.0936845577382353
+   },
+   "spec": [
+    [
+     "val",
+     "imports_mwh_2025",
+     "imports_2025"
+    ],
+    [
+     "val",
+     "exports_mwh_2025",
+     "exports_2025"
+    ],
+    [
+     "val",
+     "net_imports_mwh_2025",
+     "net_imports_2025"
+    ],
+    [
+     "val",
+     "imports_mwh_2015",
+     "imports_2015"
+    ],
+    [
+     "val",
+     "exports_mwh_2015",
+     "exports_2015"
+    ],
+    [
+     "val",
+     "net_imports_mwh_2015",
+     "net_imports_2015"
+    ],
+    [
+     "val",
+     "net_imports_mwh_2025_belgium",
+     "link_belgium"
+    ],
+    [
+     "val",
+     "net_imports_mwh_2025_denmark",
+     "link_denmark"
+    ],
+    [
+     "val",
+     "net_imports_mwh_2025_france",
+     "link_france"
+    ],
+    [
+     "val",
+     "net_imports_mwh_2025_ireland_northern_ireland",
+     "link_ireland_northern_ireland"
+    ],
+    [
+     "val",
+     "net_imports_mwh_2025_ireland_wales",
+     "link_ireland_wales"
+    ],
+    [
+     "val",
+     "net_imports_mwh_2025_netherlands",
+     "link_netherlands"
+    ],
+    [
+     "val",
+     "net_imports_mwh_2025_norway",
+     "link_norway"
+    ],
+    [
+     "ratio",
+     "imports_over_exports_2025",
+     "imports_mwh_2025",
+     "exports_mwh_2025"
+    ]
+   ],
+   "tables": [
+    "desnz_uk_interconnector_flows_annual"
+   ],
+   "careful": "DESNZ, Digest of UK Energy Statistics table 5.13: the UK's imports, exports and net imports over all its interconnectors, MWh, 2025 and 2015, and each link's net imports in 2025 (negative: the UK sends more than it takes). The transfers within the UK are not counted with the links abroad.",
+   "note": ""
+  },
+  {
+   "id": "q509",
+   "question": "How much of the Netherlands' electricity comes from wind and sun now, against five years ago?",
+   "status": "answered",
+   "sentence": "From January to July 2026 wind and sun made 46% of the Netherlands' electricity, against 25% in the same months of 2021, and more than natural gas's 34%.",
+   "figures": {
+    "wind_2026_jj": 18048000.0,
+    "solar_2026_jj": 18772000.0,
+    "tot_2026_jj": 79491000.0,
+    "gas_2026_jj": 27422000.0,
+    "months_2026_jj": 7,
+    "wind_share_pct_2026_jj": 22.70445710835189,
+    "solar_share_pct_2026_jj": 23.615252041111574,
+    "gas_share_pct_2026_jj": 34.496987080298396,
+    "wind_2021_jj": 9550000.0,
+    "solar_2021_jj": 7669000.0,
+    "tot_2021_jj": 69780000.0,
+    "gas_2021_jj": 35702000.0,
+    "months_2021_jj": 7,
+    "wind_share_pct_2021_jj": 13.685869876755518,
+    "solar_share_pct_2021_jj": 10.990255087417598,
+    "gas_share_pct_2021_jj": 51.16365720836916,
+    "wind_2025_year": 32037000.0,
+    "solar_2025_year": 25880000.0,
+    "tot_2025_year": 131543000.0,
+    "gas_2025_year": 47932000.0,
+    "months_2025_year": 12,
+    "wind_share_pct_2025_year": 24.35477372418145,
+    "solar_share_pct_2025_year": 19.674174984605795,
+    "gas_share_pct_2025_year": 36.43827493671271,
+    "wind_2020_year": 15278000.0,
+    "solar_2020_year": 8566000.0,
+    "tot_2020_year": 119838000.0,
+    "gas_2020_year": 71197000.0,
+    "months_2020_year": 12,
+    "wind_share_pct_2020_year": 12.748877651496187,
+    "solar_share_pct_2020_year": 7.147983110532552,
+    "gas_share_pct_2020_year": 59.41103823495052,
+    "wind_sun_share_pct_2026_jj": 46.31970914946346,
+    "wind_sun_share_pct_2021_jj": 24.676124964173116,
+    "wind_sun_share_pct_2025_year": 44.02894870878724,
+    "wind_sun_share_pct_2020_year": 19.896860762028737
+   },
+   "spec": [
+    [
+     "sum",
+     "wind_2026_jj",
+     "wind_2026_jj"
+    ],
+    [
+     "sum",
+     "solar_2026_jj",
+     "solar_2026_jj"
+    ],
+    [
+     "sum",
+     "tot_2026_jj",
+     "tot_2026_jj"
+    ],
+    [
+     "sum",
+     "gas_2026_jj",
+     "gas_2026_jj"
+    ],
+    [
+     "count",
+     "months_2026_jj",
+     "tot_2026_jj"
+    ],
+    [
+     "share",
+     "wind_share_pct_2026_jj",
+     "wind_2026_jj",
+     "tot_2026_jj"
+    ],
+    [
+     "share",
+     "solar_share_pct_2026_jj",
+     "solar_2026_jj",
+     "tot_2026_jj"
+    ],
+    [
+     "share",
+     "gas_share_pct_2026_jj",
+     "gas_2026_jj",
+     "tot_2026_jj"
+    ],
+    [
+     "sum",
+     "wind_2021_jj",
+     "wind_2021_jj"
+    ],
+    [
+     "sum",
+     "solar_2021_jj",
+     "solar_2021_jj"
+    ],
+    [
+     "sum",
+     "tot_2021_jj",
+     "tot_2021_jj"
+    ],
+    [
+     "sum",
+     "gas_2021_jj",
+     "gas_2021_jj"
+    ],
+    [
+     "count",
+     "months_2021_jj",
+     "tot_2021_jj"
+    ],
+    [
+     "share",
+     "wind_share_pct_2021_jj",
+     "wind_2021_jj",
+     "tot_2021_jj"
+    ],
+    [
+     "share",
+     "solar_share_pct_2021_jj",
+     "solar_2021_jj",
+     "tot_2021_jj"
+    ],
+    [
+     "share",
+     "gas_share_pct_2021_jj",
+     "gas_2021_jj",
+     "tot_2021_jj"
+    ],
+    [
+     "sum",
+     "wind_2025_year",
+     "wind_2025_year"
+    ],
+    [
+     "sum",
+     "solar_2025_year",
+     "solar_2025_year"
+    ],
+    [
+     "sum",
+     "tot_2025_year",
+     "tot_2025_year"
+    ],
+    [
+     "sum",
+     "gas_2025_year",
+     "gas_2025_year"
+    ],
+    [
+     "count",
+     "months_2025_year",
+     "tot_2025_year"
+    ],
+    [
+     "share",
+     "wind_share_pct_2025_year",
+     "wind_2025_year",
+     "tot_2025_year"
+    ],
+    [
+     "share",
+     "solar_share_pct_2025_year",
+     "solar_2025_year",
+     "tot_2025_year"
+    ],
+    [
+     "share",
+     "gas_share_pct_2025_year",
+     "gas_2025_year",
+     "tot_2025_year"
+    ],
+    [
+     "sum",
+     "wind_2020_year",
+     "wind_2020_year"
+    ],
+    [
+     "sum",
+     "solar_2020_year",
+     "solar_2020_year"
+    ],
+    [
+     "sum",
+     "tot_2020_year",
+     "tot_2020_year"
+    ],
+    [
+     "sum",
+     "gas_2020_year",
+     "gas_2020_year"
+    ],
+    [
+     "count",
+     "months_2020_year",
+     "tot_2020_year"
+    ],
+    [
+     "share",
+     "wind_share_pct_2020_year",
+     "wind_2020_year",
+     "tot_2020_year"
+    ],
+    [
+     "share",
+     "solar_share_pct_2020_year",
+     "solar_2020_year",
+     "tot_2020_year"
+    ],
+    [
+     "share",
+     "gas_share_pct_2020_year",
+     "gas_2020_year",
+     "tot_2020_year"
+    ]
+   ],
+   "tables": [
+    "cbs_netherlands_electricity_monthly"
+   ],
+   "careful": "Statistics Netherlands (CBS), the electricity balance: net production from wind (onshore and offshore) and sun, and from natural gas, over all net production, January to July of 2026 (July the newest month held) and of 2021, and the full years 2025 and 2020. 2026's months are provisional (CBS's status). A share of the months to July is set only against the same months of another year: sun makes most in summer.",
+   "note": ""
+  },
+  {
+   "id": "q510",
+   "question": "How many of the country's power plants are cooled with water from rivers, lakes or the sea, against cooling towers?",
+   "status": "answered",
+   "sentence": "205 of the 754 plants with a cooling system on EIA's 2025 list draw water from a river, lake or the sea and send it back warmer; by system, 369 are once-through against 782 recirculating through towers or ponds.",
+   "figures": {
+    "systems_type_DC": 99,
+    "systems_type_HRI": 7,
+    "systems_type_OC": 47,
+    "systems_type_ON": 322,
+    "systems_type_OT": 1,
+    "systems_type_RC": 68,
+    "systems_type_RF": 9,
+    "systems_type_RI": 631,
+    "systems_type_RN": 74,
+    "systems_water_BE": 94,
+    "systems_water_BR": 63,
+    "systems_water_FR": 917,
+    "systems_water_OT": 29,
+    "systems_water_SA": 63,
+    "systems_water_blank": 92,
+    "plants": 754,
+    "plants_once_through": 205,
+    "systems": 1258.0,
+    "once_systems": 369.0,
+    "tower_systems": 782
+   },
+   "spec": [
+    [
+     "count",
+     "systems_type_DC",
+     "type_DC"
+    ],
+    [
+     "count",
+     "systems_type_HRI",
+     "type_HRI"
+    ],
+    [
+     "count",
+     "systems_type_OC",
+     "type_OC"
+    ],
+    [
+     "count",
+     "systems_type_ON",
+     "type_ON"
+    ],
+    [
+     "count",
+     "systems_type_OT",
+     "type_OT"
+    ],
+    [
+     "count",
+     "systems_type_RC",
+     "type_RC"
+    ],
+    [
+     "count",
+     "systems_type_RF",
+     "type_RF"
+    ],
+    [
+     "count",
+     "systems_type_RI",
+     "type_RI"
+    ],
+    [
+     "count",
+     "systems_type_RN",
+     "type_RN"
+    ],
+    [
+     "count",
+     "systems_water_BE",
+     "water_BE"
+    ],
+    [
+     "count",
+     "systems_water_BR",
+     "water_BR"
+    ],
+    [
+     "count",
+     "systems_water_FR",
+     "water_FR"
+    ],
+    [
+     "count",
+     "systems_water_OT",
+     "water_OT"
+    ],
+    [
+     "count",
+     "systems_water_SA",
+     "water_SA"
+    ],
+    [
+     "count",
+     "systems_water_blank",
+     "water_blank"
+    ],
+    [
+     "count",
+     "plants",
+     "plant"
+    ],
+    [
+     "count",
+     "plants_once_through",
+     "plant_once"
+    ]
+   ],
+   "tables": [
+    "eia860_cooling_systems"
+   ],
+   "careful": "EIA-860, 2025, cooling systems in operation at steam plants (coal, gas, nuclear and others that boil water; most wind, solar and gas turbines have none), by the first cooling type EIA gives: once-through (ON, OC; water taken from a river, lake or the sea and returned warmer) against recirculating (RI, RN, RC, RF: towers or ponds) and dry (DC). A plant may have several systems; a plant is counted once-through if any of its systems is.",
+   "note": ""
+  },
+  {
+   "id": "q511",
+   "question": "How many coal-burning units still run without scrubbers for sulfur?",
+   "status": "answered",
+   "sentence": "33 of the country's 191 coal-burning plants on EIA's 2025 list report no equipment for sulfur dioxide; they hold 62 of 415 coal boilers.",
+   "figures": {
+    "coal_boilers_so2_plant": 353,
+    "coal_boilers_no_so2_plant": 62,
+    "coal_plants_with_so2": 158,
+    "coal_plants_no_so2": 33,
+    "coal_boilers": 415,
+    "coal_plants": 191
+   },
+   "spec": [
+    [
+     "count",
+     "coal_boilers_so2_plant",
+     "coal_boiler"
+    ],
+    [
+     "count",
+     "coal_boilers_no_so2_plant",
+     "coal_boiler_no"
+    ],
+    [
+     "count",
+     "coal_plants_with_so2",
+     "coal_plant_so2"
+    ],
+    [
+     "count",
+     "coal_plants_no_so2",
+     "coal_plant_no"
+    ]
+   ],
+   "tables": [
+    "eia860_boilers",
+    "eia860_emission_controls"
+   ],
+   "careful": "EIA-860, 2025: boilers in operation whose first fuel is coal (bituminous, subbituminous, lignite, refined, waste coal, synthesis gas from coal), and the plants holding any operating sulfur dioxide control (a scrubber, dry sorbent injection or other device EIA lists with an SO2 control id). EIA ties controls to boilers through ids this table keeps only in part, so a plant is the unit counted here: a coal plant with any SO2 control is counted as controlled, even if one of its boilers is not. Plants that burn low-sulfur coal and meet their limit that way are among those without.",
+   "note": ""
+  },
+  {
+   "id": "q512",
+   "question": "What does the power from the federal government's dams in the West sell for, against a home's price?",
+   "status": "answered",
+   "sentence": "WAPA's dams sold power at $18 to $40 a MWh in fiscal 2025 (the Central Valley Project $18.24, Loveland $39.84), wholesale, against $170 a MWh that the average American home paid.",
+   "figures": {
+    "energy_sold_boulder_canyon_project_fy2008": 3871372.0,
+    "energy_sold_boulder_canyon_project_fy2025": 2939453.0,
+    "power_rate_boulder_canyon_project_fy2008": 17.64,
+    "power_rate_boulder_canyon_project_fy2025": 24.39,
+    "energy_sold_central_arizona_project_fy2008": 4441233.0,
+    "energy_sold_central_valley_project_fy2008": 7006479.0,
+    "energy_sold_central_valley_project_fy2025": 6403372.0,
+    "power_rate_central_valley_project_fy2008": 28.5,
+    "power_rate_central_valley_project_fy2025": 18.24,
+    "energy_sold_falcon_amistad_project_fy2008": 200268.0,
+    "energy_sold_falcon_amistad_project_fy2025": 41849.0,
+    "energy_sold_loveland_area_projects_fy2008": 2657748.0,
+    "energy_sold_loveland_area_projects_fy2025": 2178058.0,
+    "power_rate_loveland_area_projects_fy2008": 32.42,
+    "power_rate_loveland_area_projects_fy2025": 39.84,
+    "energy_sold_olmsted_fy2025": 20850.0,
+    "energy_sold_parker_davis_project_fy2008": 1343545.0,
+    "energy_sold_parker_davis_project_fy2025": 1422239.0,
+    "power_rate_parker_davis_project_fy2008": 9.11,
+    "power_rate_parker_davis_project_fy2025": 30.62,
+    "energy_sold_pick_sloan_missouri_basin_program_eastern_division_fy2008": 10684148.0,
+    "energy_sold_pick_sloan_missouri_basin_program_eastern_division_fy2025": 10084903.0,
+    "power_rate_pick_sloan_missouri_basin_program_eastern_division_fy2008": 24.49,
+    "power_rate_pick_sloan_missouri_basin_program_eastern_division_fy2025": 30.0,
+    "energy_sold_provo_river_project_fy2008": 18909.0,
+    "energy_sold_provo_river_project_fy2025": 20911.0,
+    "energy_sold_salt_lake_city_area_integrated_projects_fy2008": 6222445.0,
+    "energy_sold_salt_lake_city_area_integrated_projects_fy2025": 4694297.0,
+    "power_rate_salt_lake_city_area_integrated_projects_fy2008": 25.28,
+    "power_rate_salt_lake_city_area_integrated_projects_fy2025": 31.38,
+    "energy_sold_wapa_total_fy2008": 36446147.0,
+    "energy_sold_wapa_total_fy2025": 27821288.0,
+    "energy_sold_washoe_project_fy2008": 0.0,
+    "energy_sold_washoe_project_fy2025": 15356.0,
+    "home_price_fy2025": 170.45000000000002,
+    "home_months": 12
+   },
+   "spec": [
+    [
+     "val",
+     "energy_sold_boulder_canyon_project_fy2008",
+     "energy_sold_boulder_canyon_project_fy2008"
+    ],
+    [
+     "val",
+     "energy_sold_boulder_canyon_project_fy2025",
+     "energy_sold_boulder_canyon_project_fy2025"
+    ],
+    [
+     "val",
+     "power_rate_boulder_canyon_project_fy2008",
+     "power_rate_boulder_canyon_project_fy2008"
+    ],
+    [
+     "val",
+     "power_rate_boulder_canyon_project_fy2025",
+     "power_rate_boulder_canyon_project_fy2025"
+    ],
+    [
+     "val",
+     "energy_sold_central_arizona_project_fy2008",
+     "energy_sold_central_arizona_project_fy2008"
+    ],
+    [
+     "val",
+     "energy_sold_central_valley_project_fy2008",
+     "energy_sold_central_valley_project_fy2008"
+    ],
+    [
+     "val",
+     "energy_sold_central_valley_project_fy2025",
+     "energy_sold_central_valley_project_fy2025"
+    ],
+    [
+     "val",
+     "power_rate_central_valley_project_fy2008",
+     "power_rate_central_valley_project_fy2008"
+    ],
+    [
+     "val",
+     "power_rate_central_valley_project_fy2025",
+     "power_rate_central_valley_project_fy2025"
+    ],
+    [
+     "val",
+     "energy_sold_falcon_amistad_project_fy2008",
+     "energy_sold_falcon_amistad_project_fy2008"
+    ],
+    [
+     "val",
+     "energy_sold_falcon_amistad_project_fy2025",
+     "energy_sold_falcon_amistad_project_fy2025"
+    ],
+    [
+     "val",
+     "energy_sold_loveland_area_projects_fy2008",
+     "energy_sold_loveland_area_projects_fy2008"
+    ],
+    [
+     "val",
+     "energy_sold_loveland_area_projects_fy2025",
+     "energy_sold_loveland_area_projects_fy2025"
+    ],
+    [
+     "val",
+     "power_rate_loveland_area_projects_fy2008",
+     "power_rate_loveland_area_projects_fy2008"
+    ],
+    [
+     "val",
+     "power_rate_loveland_area_projects_fy2025",
+     "power_rate_loveland_area_projects_fy2025"
+    ],
+    [
+     "val",
+     "energy_sold_olmsted_fy2025",
+     "energy_sold_olmsted_fy2025"
+    ],
+    [
+     "val",
+     "energy_sold_parker_davis_project_fy2008",
+     "energy_sold_parker_davis_project_fy2008"
+    ],
+    [
+     "val",
+     "energy_sold_parker_davis_project_fy2025",
+     "energy_sold_parker_davis_project_fy2025"
+    ],
+    [
+     "val",
+     "power_rate_parker_davis_project_fy2008",
+     "power_rate_parker_davis_project_fy2008"
+    ],
+    [
+     "val",
+     "power_rate_parker_davis_project_fy2025",
+     "power_rate_parker_davis_project_fy2025"
+    ],
+    [
+     "val",
+     "energy_sold_pick_sloan_missouri_basin_program_eastern_division_fy2008",
+     "energy_sold_pick_sloan_missouri_basin_program_eastern_division_fy2008"
+    ],
+    [
+     "val",
+     "energy_sold_pick_sloan_missouri_basin_program_eastern_division_fy2025",
+     "energy_sold_pick_sloan_missouri_basin_program_eastern_division_fy2025"
+    ],
+    [
+     "val",
+     "power_rate_pick_sloan_missouri_basin_program_eastern_division_fy2008",
+     "power_rate_pick_sloan_missouri_basin_program_eastern_division_fy2008"
+    ],
+    [
+     "val",
+     "power_rate_pick_sloan_missouri_basin_program_eastern_division_fy2025",
+     "power_rate_pick_sloan_missouri_basin_program_eastern_division_fy2025"
+    ],
+    [
+     "val",
+     "energy_sold_provo_river_project_fy2008",
+     "energy_sold_provo_river_project_fy2008"
+    ],
+    [
+     "val",
+     "energy_sold_provo_river_project_fy2025",
+     "energy_sold_provo_river_project_fy2025"
+    ],
+    [
+     "val",
+     "energy_sold_salt_lake_city_area_integrated_projects_fy2008",
+     "energy_sold_salt_lake_city_area_integrated_projects_fy2008"
+    ],
+    [
+     "val",
+     "energy_sold_salt_lake_city_area_integrated_projects_fy2025",
+     "energy_sold_salt_lake_city_area_integrated_projects_fy2025"
+    ],
+    [
+     "val",
+     "power_rate_salt_lake_city_area_integrated_projects_fy2008",
+     "power_rate_salt_lake_city_area_integrated_projects_fy2008"
+    ],
+    [
+     "val",
+     "power_rate_salt_lake_city_area_integrated_projects_fy2025",
+     "power_rate_salt_lake_city_area_integrated_projects_fy2025"
+    ],
+    [
+     "val",
+     "energy_sold_wapa_total_fy2008",
+     "energy_sold_wapa_total_fy2008"
+    ],
+    [
+     "val",
+     "energy_sold_wapa_total_fy2025",
+     "energy_sold_wapa_total_fy2025"
+    ],
+    [
+     "val",
+     "energy_sold_washoe_project_fy2008",
+     "energy_sold_washoe_project_fy2008"
+    ],
+    [
+     "val",
+     "energy_sold_washoe_project_fy2025",
+     "energy_sold_washoe_project_fy2025"
+    ],
+    [
+     "mean",
+     "home_price_fy2025",
+     "home"
+    ],
+    [
+     "count",
+     "home_months",
+     "home"
+    ]
+   ],
+   "tables": [
+    "wapa_energy_sales_annual",
+    "eia_retail_electricity_prices"
+   ],
+   "careful": "WAPA (the Western Area Power Administration), Rates and Sales Data: each project's power rate (USD a MWh, WAPA's cents a kWh times 10) and energy sold, federal fiscal year 2025 (October 2024 to September 2025) and 2008. A home's price: EIA's average US residential retail price, the mean of the same twelve months (not weighted by sales). WAPA sells at wholesale to utilities, cooperatives and tribes, who add the cost of delivery before a home pays; the two are not the same kind of price.",
+   "note": ""
+  },
+  {
+   "id": "q513",
+   "question": "How old is the typical hydropower generator running in the US?",
+   "status": "answered",
+   "sentence": "The median American hydropower unit first ran in 1965; 2378 of 5219 units, 29% of the capacity, began before 1960.",
+   "figures": {
+    "cap_pre": 29428.3277,
+    "cap_post_": 73217.68025,
+    "units_before_1960": 2378,
+    "units_after": 2841,
+    "units_refurbished": 164,
+    "units_dated": 5219,
+    "cap_before_1960_pct": 28.66972451021657,
+    "median_first_year": 1965.0
+   },
+   "spec": [
+    [
+     "sum",
+     "cap_pre",
+     "cap_pre1960"
+    ],
+    [
+     "sum",
+     "cap_post_",
+     "cap_post"
+    ],
+    [
+     "count",
+     "units_before_1960",
+     "cap_pre1960"
+    ],
+    [
+     "count",
+     "units_after",
+     "cap_post"
+    ],
+    [
+     "count",
+     "units_refurbished",
+     "refurbished"
+    ]
+   ],
+   "tables": [
+    "ornl_eha_hydropower_units"
+   ],
+   "careful": "Oak Ridge National Laboratory's Existing Hydropower Assets unit database, 2026: every hydropower and pumped storage unit with a first year of operation given. The median is of units, not weighted by size. A refurbished year is given for few units; 'Unknown' is not counted. Refused in part: the age of other kinds of plant is not set against it here.",
+   "note": ""
+  },
+  {
+   "id": "q514",
+   "question": "How many ethanol plants does the country have, and in which states?",
+   "status": "answered",
+   "sentence": "On 1 January 2026 the country had 189 ethanol plants in 21 states, able to make 18.4 billion gallons a year; Iowa's 42 plants held 28% of it.",
+   "figures": {
+    "plants": 189,
+    "capacity_mmgal": 18439.0,
+    "ia_plants": 42,
+    "ne_plants": 24,
+    "top_capacity_mmgal": 5079.0,
+    "top_share_pct": 27.54487770486469,
+    "states": 21.0,
+    "top_plants": 42,
+    "top4_share_pct": 59.43380877487933
+   },
+   "spec": [
+    [
+     "count",
+     "plants",
+     "cap"
+    ],
+    [
+     "sum",
+     "capacity_mmgal",
+     "cap"
+    ],
+    [
+     "count",
+     "ia_plants",
+     "st_IA"
+    ],
+    [
+     "count",
+     "ne_plants",
+     "st_NE"
+    ],
+    [
+     "sum",
+     "top_capacity_mmgal",
+     "st_IA"
+    ],
+    [
+     "share",
+     "top_share_pct",
+     "top_capacity_mmgal",
+     "capacity_mmgal"
+    ]
+   ],
+   "tables": [
+    "eia_biofuel_plants"
+   ],
+   "careful": "EIA, U.S. Biofuels Plant Production Capacity as of 1 January 2026: fuel ethanol plants, nameplate capacity in million gallons a year, by state. Capacity, not what the plants made.",
+   "note": ""
+  },
+  {
+   "id": "q515",
+   "question": "What did America's coal sell for abroad this year, against ten years ago?",
+   "status": "answered",
+   "sentence": "Refused as to this year: 2025 is the newest held. In 2025 US coal sold abroad for $107.59 a short ton on average, against $76.89 in 2015 and $206.74 at the peak in 2022.",
+   "figures": {
+    "price_2025": 107.59,
+    "price_2015": 76.89,
+    "price_max": 206.74,
+    "price_max_label": "2022",
+    "years_held": 26,
+    "change_25_15": 39.9271686825335,
+    "price_max_year": 2022.0
+   },
+   "spec": [
+    [
+     "val",
+     "price_2025",
+     "p2025"
+    ],
+    [
+     "val",
+     "price_2015",
+     "p2015"
+    ],
+    [
+     "max",
+     "price_max",
+     "price"
+    ],
+    [
+     "argmax",
+     "price_max_label",
+     "price"
+    ],
+    [
+     "count",
+     "years_held",
+     "price"
+    ],
+    [
+     "pct",
+     "change_25_15",
+     "price_2025",
+     "price_2015"
+    ]
+   ],
+   "tables": [
+    "eia_coal_trade_price_annual"
+   ],
+   "careful": "EIA: the average price of US coal exports, every rank, country and customs district together, USD a short ton, 2000 to 2025. This year (2026) is not held: 2025 is the newest. The price is the declared value at the port, not what the buyer paid on arrival.",
+   "note": ""
+  },
+  {
+   "id": "q516",
+   "question": "How much grid money has the Energy Department awarded to make the grid stronger, and which states got the most?",
+   "status": "answered",
+   "sentence": "The Energy Department chose 104 grid projects for $7.6 billion of federal money in two rounds; California's own projects had the most, $0.95 billion, and 31 projects span several states.",
+   "figures": {
+    "federal_usd": 7641680026.0,
+    "projects": 104,
+    "projects_multistate": 31,
+    "top_state_usd": 947057594.0,
+    "top_state_projects": 8,
+    "multistate_usd": 3507961942.0,
+    "states_single": 33.0
+   },
+   "spec": [
+    [
+     "sum",
+     "federal_usd",
+     "fed"
+    ],
+    [
+     "count",
+     "projects",
+     "fed"
+    ],
+    [
+     "count",
+     "projects_multistate",
+     "multi"
+    ],
+    [
+     "sum",
+     "top_state_usd",
+     "one_CA"
+    ],
+    [
+     "count",
+     "top_state_projects",
+     "one_CA"
+    ],
+    [
+     "sum",
+     "multistate_usd",
+     "multi"
+    ]
+   ],
+   "tables": [
+    "doe_grip_selections"
+   ],
+   "careful": "DOE's Grid Resilience and Innovation Partnerships (GRIP) program, the projects of its first two rounds (October 2023, and August and October 2024), withdrawn projects left out: the federal share in USD. 'Selected' projects are not all signed: 60 are awarded, 44 selected. A project of more than one state is not split among them, so a state's total counts only its own projects.",
+   "note": ""
+  },
+  {
+   "id": "q517",
+   "question": "How much natural gas does the country keep as a liquid in tanks for the coldest days?",
+   "status": "answered",
+   "sentence": "Little: in 2024 the country drew 45.4 billion cubic feet of gas from its LNG tanks, 1.2% of all gas drawn from storage; the rest came from underground.",
+   "figures": {
+    "lng_withdrawals_mmcf_2024": 45435.0,
+    "lng_additions_mmcf_2024": 44470.0,
+    "lng_withdrawals_mmcf_2014": 64056.0,
+    "lng_additions_mmcf_2014": 64615.0,
+    "underground_withdrawals_mmcf_2024": 3668387.0,
+    "ug_months": 12,
+    "lng_share_pct_2024": 1.2234027371263352
+   },
+   "spec": [
+    [
+     "val",
+     "lng_withdrawals_mmcf_2024",
+     "lng_withdrawals_2024"
+    ],
+    [
+     "val",
+     "lng_additions_mmcf_2024",
+     "lng_additions_2024"
+    ],
+    [
+     "val",
+     "lng_withdrawals_mmcf_2014",
+     "lng_withdrawals_2014"
+    ],
+    [
+     "val",
+     "lng_additions_mmcf_2014",
+     "lng_additions_2014"
+    ],
+    [
+     "sum",
+     "underground_withdrawals_mmcf_2024",
+     "ug_2024"
+    ],
+    [
+     "count",
+     "ug_months",
+     "ug_2024"
+    ]
+   ],
+   "tables": [
+    "eia_lng_storage_annual",
+    "eia_gas_storage_state_monthly"
+   ],
+   "careful": "EIA: LNG storage additions and withdrawals (peak-shaving tanks), the US, MMcf, 2024 (the newest year held) and 2014, against withdrawals from underground storage the twelve months of 2024. What sits in the tanks at a time is not held; what goes in and out over a year is.",
+   "note": ""
+  },
+  {
+   "id": "q518",
+   "question": "How much crude oil flows by pipeline from the middle of the country to the Gulf Coast, against ten years ago?",
+   "status": "answered",
+   "sentence": "In 2025 pipelines carried 1.9 million barrels of crude a day from the Midwest to the Gulf Coast, against 0.9 million in 2015; in 1999 they carried 32 thousand a day that way, and 2.1 million the other way.",
+   "figures": {
+    "south_kbbl_2025": 693829.0,
+    "south_kbbl_2015": 331694.0,
+    "south_kbd_2025": 1900.9013698630138,
+    "south_kbd_2015": 908.7506849315068,
+    "south_kbbl_jan_sep_2026": 491185.0,
+    "south_kbbl_jan_sep_2025": 519089.0,
+    "north_kbbl_2025": 258217.0,
+    "north_kbbl_2015": 302907.0,
+    "north_kbd_2025": 707.4438356164384,
+    "north_kbd_2015": 829.8821917808219,
+    "north_kbbl_jan_sep_2026": 202899.0,
+    "north_kbbl_jan_sep_2025": 192426.0,
+    "south_kbbl_max": 751273.0,
+    "south_max_year": 2024.0,
+    "south_first_year": 1986.0,
+    "south_kbbl_1999": 11550.0,
+    "north_kbbl_max": 753339.0,
+    "north_max_year": 1999.0,
+    "north_first_year": 1986.0,
+    "north_kbbl_1999": 753339.0,
+    "south_over_north_2025": 2.6869996940557748
+   },
+   "spec": [
+    [
+     "sum",
+     "south_kbbl_2025",
+     "south_2025"
+    ],
+    [
+     "sum",
+     "south_kbbl_2015",
+     "south_2015"
+    ],
+    [
+     "scale",
+     "south_kbd_2025",
+     "south_kbbl_2025",
+     0.0027397260273972603
+    ],
+    [
+     "scale",
+     "south_kbd_2015",
+     "south_kbbl_2015",
+     0.0027397260273972603
+    ],
+    [
+     "sum",
+     "south_kbbl_jan_sep_2026",
+     "south_js_2026"
+    ],
+    [
+     "sum",
+     "south_kbbl_jan_sep_2025",
+     "south_js_2025"
+    ],
+    [
+     "sum",
+     "north_kbbl_2025",
+     "north_2025"
+    ],
+    [
+     "sum",
+     "north_kbbl_2015",
+     "north_2015"
+    ],
+    [
+     "scale",
+     "north_kbd_2025",
+     "north_kbbl_2025",
+     0.0027397260273972603
+    ],
+    [
+     "scale",
+     "north_kbd_2015",
+     "north_kbbl_2015",
+     0.0027397260273972603
+    ],
+    [
+     "sum",
+     "north_kbbl_jan_sep_2026",
+     "north_js_2026"
+    ],
+    [
+     "sum",
+     "north_kbbl_jan_sep_2025",
+     "north_js_2025"
+    ]
+   ],
+   "tables": [
+    "eia_padd_crude_pipeline_flows"
+   ],
+   "careful": "EIA, movements of crude oil by pipeline between PAD districts: the Gulf Coast's (PADD 3) receipts from the Midwest (PADD 2), thousand barrels, each full year 1986 to 2025, and the other way (the Midwest's receipts from the Gulf Coast) beside it. A barrel a day is the year's barrels over 365. The Midwest's crude comes in part from Canada and North Dakota; where a barrel was produced is not in the table.",
+   "note": ""
+  },
+  {
+   "id": "q519",
+   "question": "How many people work for companies that build power lines and power plants, against five years ago?",
+   "status": "answered",
+   "sentence": "Refused as asked: the firms that build power lines and plants are not held. Held: specialty trade contractors, electricians among them, employed 4.99 million people in 2023, 13% more than in 2018.",
+   "figures": {
+    "census_cbp_2362_2023": 716082.0,
+    "census_cbp_2362_2018": 671149.0,
+    "census_cbp_238_2023": 4986759.0,
+    "census_cbp_238_2018": 4423714.0,
+    "change_238": 12.727879786080209,
+    "change_2362": 6.694936593811507
+   },
+   "spec": [
+    [
+     "sum",
+     "census_cbp_2362_2023",
+     "census_cbp_2362_2023"
+    ],
+    [
+     "sum",
+     "census_cbp_2362_2018",
+     "census_cbp_2362_2018"
+    ],
+    [
+     "sum",
+     "census_cbp_238_2023",
+     "census_cbp_238_2023"
+    ],
+    [
+     "sum",
+     "census_cbp_238_2018",
+     "census_cbp_238_2018"
+    ],
+    [
+     "pct",
+     "change_238",
+     "census_cbp_238_2023",
+     "census_cbp_238_2018"
+    ],
+    [
+     "pct",
+     "change_2362",
+     "census_cbp_2362_2023",
+     "census_cbp_2362_2018"
+    ]
+   ],
+   "tables": [
+    "census_cbp_construction_annual"
+   ],
+   "careful": "Refused as asked: the firms that build power lines and plants (NAICS 2371, utility system construction) are not in the table held. Held instead: County Business Patterns, employment in mid-March, the states summed, 2023 (the newest year held) and 2018, of specialty trade contractors (NAICS 238: electricians among them, with plumbers, roofers and others) and nonresidential building construction (NAICS 2362). Neither is the grid's builders alone.",
+   "note": ""
+  },
+  {
+   "id": "q520",
+   "question": "How many new permits to drill for oil and gas did the government approve on federal land this year, against earlier years?",
+   "status": "answered",
+   "sentence": "In fiscal 2025 the government approved 5,740 permits to drill on federal land, 73% more than in fiscal 2024 and the most since fiscal 2008; New Mexico's rose from 2,241 to 4,327.",
+   "figures": {
+    "apds_fy2025": 5740.0,
+    "apds_fy2024": 3322.0,
+    "apds_fy2015": 3508.0,
+    "change_25_24": 72.78747742323901,
+    "apds_max": 7124.0,
+    "apds_max_fy": 2007.0,
+    "apds_min": 2184.0,
+    "apds_min_fy": 2016.0,
+    "years_held": 25.0,
+    "apds_nm_fy2025": 4327.0,
+    "apds_nm_fy2024": 2241.0,
+    "apds_wy_fy2025": 685.0,
+    "apds_wy_fy2024": 622.0,
+    "apds_ut_fy2025": 203.0,
+    "apds_ut_fy2024": 162.0,
+    "apds_nd_fy2025": 196.0,
+    "apds_nd_fy2024": 110.0,
+    "apds_co_fy2025": 179.0,
+    "apds_co_fy2024": 130.0,
+    "states_rose": 10.0,
+    "states_fell": 6.0
+   },
+   "spec": [
+    [
+     "sum",
+     "apds_fy2025",
+     "fy2025"
+    ],
+    [
+     "sum",
+     "apds_fy2024",
+     "fy2024"
+    ],
+    [
+     "sum",
+     "apds_fy2015",
+     "fy2015"
+    ],
+    [
+     "pct",
+     "change_25_24",
+     "apds_fy2025",
+     "apds_fy2024"
+    ]
+   ],
+   "tables": [
+    "blm_oil_gas_statistics_annual"
+   ],
+   "careful": "Bureau of Land Management, Oil and Gas Statistics: applications for permit to drill (APDs) approved on federal onshore land, the states summed, each federal fiscal year 2001 to 2025 (fiscal 2025 runs October 2024 to September 2025, across the change of administration in January 2025). This year (fiscal 2026) is not held. A permit is not a well: wells spud are a separate count.",
+   "note": ""
+  }
+ ]
+}
