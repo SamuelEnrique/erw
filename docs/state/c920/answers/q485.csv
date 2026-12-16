@@ -1,0 +1,130 @@
+# Chain 920, q485: How much of America's oil and gas comes from federal land and water?
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Careful: ONRR's production on federal and Native American land and water (oil, barrels: federal onshore, federal offshore and Native American onshore), over the country's field production of crude oil (EIA, thousand barrels times 1,000), 2025 and 2015. Oil only: gas is held by ONRR too but is not set against a US total here. ONRR counts oil reported for royalties (with condensate); EIA's is crude with lease condensate, so the share is near, not exact.
+# onrr_production_monthly: Retrieved: 20261023T121559Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:09Z, last modified 2026-10-21T17:11:27Z
+# onrr_production_monthly: Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/
+# onrr_production_monthly: File holds 2264 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_petroleum_snd_monthly: Retrieved: 20261022T023332Z (UTC) by warehouse/connectors/eia_petroleum_snd.py; 0 requests of 14
+# eia_petroleum_snd_monthly: Source: eia:petroleum/sum/snd U.S. Energy Information Administration, Petroleum Supply Monthly, supply and disposition (API v2, route petroleum/sum/snd), https://www.eia.gov/petroleum/supply/monthly/
+# eia_petroleum_snd_monthly: File holds 523835 rows, one snapshot; the previous file held 475869 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-01-01T00:00:00Z,56399996.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-01-01T00:00:00Z,56399996.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-02-01T00:00:00Z,50021034.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-02-01T00:00:00Z,50021034.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-03-01T00:00:00Z,56530144.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-03-01T00:00:00Z,56530144.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-04-01T00:00:00Z,55276569.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-04-01T00:00:00Z,55276569.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-05-01T00:00:00Z,57591800.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-05-01T00:00:00Z,57591800.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-06-01T00:00:00Z,58900217.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-06-01T00:00:00Z,58900217.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-07-01T00:00:00Z,60527872.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-07-01T00:00:00Z,60527872.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-08-01T00:00:00Z,63458119.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-08-01T00:00:00Z,63458119.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-09-01T00:00:00Z,62297957.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-09-01T00:00:00Z,62297957.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-10-01T00:00:00Z,66889701.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-10-01T00:00:00Z,66889701.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-11-01T00:00:00Z,62437206.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-11-01T00:00:00Z,62437206.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-12-01T00:00:00Z,65490155.0,onrr_2025,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2025-12-01T00:00:00Z,65490155.0,off_2025,offshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-01-01T00:00:00Z,52545564.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-02-01T00:00:00Z,49009672.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-03-01T00:00:00Z,55319815.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-04-01T00:00:00Z,53042496.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-05-01T00:00:00Z,54750070.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-06-01T00:00:00Z,53442615.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-07-01T00:00:00Z,55112178.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-08-01T00:00:00Z,54174720.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-09-01T00:00:00Z,52201779.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-10-01T00:00:00Z,54233154.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-11-01T00:00:00Z,52122961.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2025-12-01T00:00:00Z,55048322.0,onrr_2025,federal onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-01-01T00:00:00Z,6514934.0,onrr_2025,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-02-01T00:00:00Z,5775279.0,onrr_2025,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-03-01T00:00:00Z,6469590.0,onrr_2025,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-04-01T00:00:00Z,6066601.0,onrr_2025,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-05-01T00:00:00Z,5798762.0,onrr_2025,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-06-01T00:00:00Z,5806415.0,onrr_2025,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-07-01T00:00:00Z,5801824.0,onrr_2025,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-08-01T00:00:00Z,5560731.0,onrr_2025,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-09-01T00:00:00Z,5623248.0,onrr_2025,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-10-01T00:00:00Z,5526308.0,onrr_2025,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-11-01T00:00:00Z,5309911.0,onrr_2025,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2025-12-01T00:00:00Z,5470169.0,onrr_2025,native_american onshore
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-01-01T00:00:00Z,408165.0,us_2025,2025-01
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-02-01T00:00:00Z,371533.0,us_2025,2025-02
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-03-01T00:00:00Z,419327.0,us_2025,2025-03
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-04-01T00:00:00Z,406736.0,us_2025,2025-04
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-05-01T00:00:00Z,419593.0,us_2025,2025-05
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-06-01T00:00:00Z,409691.0,us_2025,2025-06
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-07-01T00:00:00Z,425444.0,us_2025,2025-07
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-08-01T00:00:00Z,428883.0,us_2025,2025-08
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-09-01T00:00:00Z,417498.0,us_2025,2025-09
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-10-01T00:00:00Z,433840.0,us_2025,2025-10
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-11-01T00:00:00Z,417798.0,us_2025,2025-11
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2025-12-01T00:00:00Z,428098.0,us_2025,2025-12
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-01-01T00:00:00Z,46704429.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-01-01T00:00:00Z,46704429.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-02-01T00:00:00Z,42327937.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-02-01T00:00:00Z,42327937.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-03-01T00:00:00Z,44235910.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-03-01T00:00:00Z,44235910.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-04-01T00:00:00Z,46465840.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-04-01T00:00:00Z,46465840.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-05-01T00:00:00Z,45003548.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-05-01T00:00:00Z,45003548.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-06-01T00:00:00Z,43143757.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-06-01T00:00:00Z,43143757.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-07-01T00:00:00Z,49229102.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-07-01T00:00:00Z,49229102.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-08-01T00:00:00Z,51147545.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-08-01T00:00:00Z,51147545.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-09-01T00:00:00Z,50452460.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-09-01T00:00:00Z,50452460.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-10-01T00:00:00Z,49587310.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-10-01T00:00:00Z,49587310.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-11-01T00:00:00Z,46342274.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-11-01T00:00:00Z,46342274.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-12-01T00:00:00Z,50386866.0,onrr_2015,federal offshore
+onrr_production_monthly,onrr_production:federal:offshore:oil,production,2015-12-01T00:00:00Z,50386866.0,off_2015,offshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-01-01T00:00:00Z,15213125.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-02-01T00:00:00Z,14107715.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-03-01T00:00:00Z,16289223.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-04-01T00:00:00Z,15976001.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-05-01T00:00:00Z,16179716.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-06-01T00:00:00Z,15587058.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-07-01T00:00:00Z,15594969.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-08-01T00:00:00Z,15580842.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-09-01T00:00:00Z,14922003.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-10-01T00:00:00Z,15150112.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-11-01T00:00:00Z,14861144.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:federal:onshore:oil,production,2015-12-01T00:00:00Z,14329276.0,onrr_2015,federal onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-01-01T00:00:00Z,5444012.0,onrr_2015,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-02-01T00:00:00Z,5086028.0,onrr_2015,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-03-01T00:00:00Z,5631604.0,onrr_2015,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-04-01T00:00:00Z,5064374.0,onrr_2015,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-05-01T00:00:00Z,5115999.0,onrr_2015,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-06-01T00:00:00Z,5147593.0,onrr_2015,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-07-01T00:00:00Z,5582066.0,onrr_2015,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-08-01T00:00:00Z,5548380.0,onrr_2015,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-09-01T00:00:00Z,5252280.0,onrr_2015,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-10-01T00:00:00Z,5434836.0,onrr_2015,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-11-01T00:00:00Z,5361240.0,onrr_2015,native_american onshore
+onrr_production_monthly,onrr_production:native_american:onshore:oil,production,2015-12-01T00:00:00Z,5382272.0,onrr_2015,native_american onshore
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-01-01T00:00:00Z,290697.0,us_2015,2015-01
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-02-01T00:00:00Z,265570.0,us_2015,2015-02
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-03-01T00:00:00Z,296966.0,us_2015,2015-03
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-04-01T00:00:00Z,289565.0,us_2015,2015-04
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-05-01T00:00:00Z,293440.0,us_2015,2015-05
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-06-01T00:00:00Z,280507.0,us_2015,2015-06
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-07-01T00:00:00Z,292509.0,us_2015,2015-07
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-08-01T00:00:00Z,291406.0,us_2015,2015-08
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-09-01T00:00:00Z,284127.0,us_2015,2015-09
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-10-01T00:00:00Z,291219.0,us_2015,2015-10
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-11-01T00:00:00Z,279838.0,us_2015,2015-11
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS1,field_production,2015-12-01T00:00:00Z,287375.0,us_2015,2015-12

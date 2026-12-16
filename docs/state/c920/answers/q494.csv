@@ -1,0 +1,237 @@
+# Chain 920, q494: How many of the country's reactors are licensed to run for 80 years?
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Careful: Refused as asked: the NRC table held lists initial renewals only (a 40-year licence renewed to 60 years); the subsequent renewals to 80 years are not taken. Held: each initial renewal (a row is a plant's application), the units it covers (each unit named in its extended-operation dates, else one), those whose plant the NRC notes as permanently shut down, and the units the NRC lists as operating. A unit counted as renewed may since have closed.
+# nrc_license_actions: Retrieved: 20261023T205539Z (UTC) by warehouse/connectors/nrc_license_actions.py
+# nrc_license_actions: Source: nrc:license_renewals_uprates U.S. Nuclear Regulatory Commission, Status of License Renewal Applications and Approved Applications for Power Uprates
+# nrc_license_actions: File holds 236 rows, one snapshot; the previous file held 236 rows. Per row, source, source_url and retrieved_at say where it came from.
+# nrc_power_reactors: Retrieved: 20261023T095524Z (UTC) by warehouse/connectors/nrc_reactors.py; the list retrieved 2026-10-23T09:53:52Z, the datasets 2026-10-23T09:52:19Z (last modified 2025-09-02T06:36:30Z and 2025-09-02T06:28:09Z)
+# nrc_power_reactors: Source: nrc:power_reactors U.S. Nuclear Regulatory Commission, List of Power Reactor Units and the operating and decommissioning reactors datasets, https://www.nrc.gov/reactors/operating/list-power-reactor-units.html
+# nrc_power_reactors: File holds 130 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nrc_license_actions,nrc:renewal:calvert_cliffs_1_2:19980410,license_renewal,2000-03-23,1.0,renewal_issued,Calvert Cliffs 1 & 2
+nrc_license_actions,nrc:renewal:calvert_cliffs_1_2:19980410,units_in_x_extended_operation,2000-03-23,2.0,units,Calvert Cliffs 1 & 2
+nrc_license_actions,nrc:renewal:oconee_1_2_3:19980707,license_renewal,2000-05-23,1.0,renewal_issued,"Oconee 1, 2 & 3"
+nrc_license_actions,nrc:renewal:oconee_1_2_3:19980707,units_in_x_extended_operation,2000-05-23,3.0,units,"Oconee 1, 2 & 3"
+nrc_license_actions,nrc:renewal:arkansas_nuclear_one_1:20000201,license_renewal,2001-06-20,1.0,renewal_issued,Arkansas Nuclear One 1
+nrc_license_actions,nrc:renewal:arkansas_nuclear_one_1:20000201,units_in_x_extended_operation,2001-06-20,1.0,units,Arkansas Nuclear One 1
+nrc_license_actions,nrc:renewal:turkey_point_3_4:20000911,license_renewal,2002-06-06,1.0,renewal_issued,Turkey Point 3 & 4
+nrc_license_actions,nrc:renewal:turkey_point_3_4:20000911,units_in_x_extended_operation,2002-06-06,2.0,units,Turkey Point 3 & 4
+nrc_license_actions,nrc:renewal:edwin_i_hatch_1_2:20000301,license_renewal,2002-06-15,1.0,renewal_issued,Edwin I. Hatch 1 & 2
+nrc_license_actions,nrc:renewal:edwin_i_hatch_1_2:20000301,units_in_x_extended_operation,2002-06-15,2.0,units,Edwin I. Hatch 1 & 2
+nrc_license_actions,nrc:renewal:north_anna_1_2:20010529,license_renewal,2003-03-20,1.0,renewal_issued,North Anna 1 & 2
+nrc_license_actions,nrc:renewal:north_anna_1_2:20010529,units_in_x_extended_operation,2003-03-20,2.0,units,North Anna 1 & 2
+nrc_license_actions,nrc:renewal:surry_1_2:20010529,license_renewal,2003-03-20,1.0,renewal_issued,Surry 1 & 2
+nrc_license_actions,nrc:renewal:surry_1_2:20010529,units_in_x_extended_operation,2003-03-20,2.0,units,Surry 1 & 2
+nrc_license_actions,nrc:renewal:peach_bottom_2_3:20010702,license_renewal,2003-05-07,1.0,renewal_issued,Peach Bottom 2 & 3
+nrc_license_actions,nrc:renewal:peach_bottom_2_3:20010702,units_in_x_extended_operation,2003-05-07,2.0,units,Peach Bottom 2 & 3
+nrc_license_actions,nrc:renewal:st_lucie_1_2:20011130,license_renewal,2003-10-02,1.0,renewal_issued,St. Lucie 1 & 2
+nrc_license_actions,nrc:renewal:st_lucie_1_2:20011130,units_in_x_extended_operation,2003-10-02,2.0,units,St. Lucie 1 & 2
+nrc_license_actions,nrc:renewal:fort_calhoun:20020111,license_renewal,2003-11-04,1.0,renewal_issued,Fort Calhoun
+nrc_license_actions,nrc:renewal:fort_calhoun:20020111,units_in_x_extended_operation,2003-11-04,1.0,units,Fort Calhoun
+nrc_license_actions,nrc:renewal:fort_calhoun:20020111,x_note_permanently_shut,2003-11-04,1.0,shut,Fort Calhoun
+nrc_license_actions,nrc:renewal:catawba_1_2:20010614,license_renewal,2003-12-05,1.0,renewal_issued,Catawba 1 & 2
+nrc_license_actions,nrc:renewal:catawba_1_2:20010614,units_in_x_extended_operation,2003-12-05,2.0,units,Catawba 1 & 2
+nrc_license_actions,nrc:renewal:mcguire_1_2:20010614,license_renewal,2003-12-05,1.0,renewal_issued,McGuire 1 & 2
+nrc_license_actions,nrc:renewal:mcguire_1_2:20010614,units_in_x_extended_operation,2003-12-05,2.0,units,McGuire 1 & 2
+nrc_license_actions,nrc:renewal:h_b_robinson_2:20020617,license_renewal,2004-04-19,1.0,renewal_issued,H.B. Robinson 2
+nrc_license_actions,nrc:renewal:h_b_robinson_2:20020617,units_in_x_extended_operation,2004-04-19,1.0,units,H.B. Robinson 2
+nrc_license_actions,nrc:renewal:v_c_summer:20020806,license_renewal,2004-04-23,1.0,renewal_issued,V.C. Summer
+nrc_license_actions,nrc:renewal:v_c_summer:20020806,units_in_x_extended_operation,2004-04-23,1.0,units,V.C. Summer
+nrc_license_actions,nrc:renewal:r_e_ginna:20020801,license_renewal,2004-05-19,1.0,renewal_issued,R.E. Ginna
+nrc_license_actions,nrc:renewal:r_e_ginna:20020801,units_in_x_extended_operation,2004-05-19,1.0,units,R.E. Ginna
+nrc_license_actions,nrc:renewal:dresden_2_3:20030103,license_renewal,2004-10-28,1.0,renewal_issued,Dresden 2 & 3
+nrc_license_actions,nrc:renewal:dresden_2_3:20030103,units_in_x_extended_operation,2004-10-28,2.0,units,Dresden 2 & 3
+nrc_license_actions,nrc:renewal:quad_cities_1_2:20030303,license_renewal,2004-10-28,1.0,renewal_issued,Quad Cities 1 & 2
+nrc_license_actions,nrc:renewal:quad_cities_1_2:20030303,units_in_x_extended_operation,2004-10-28,2.0,units,Quad Cities 1 & 2
+nrc_license_actions,nrc:renewal:joseph_m_farley_1_2:20030915,license_renewal,2005-05-12,1.0,renewal_issued,Joseph M. Farley 1 & 2
+nrc_license_actions,nrc:renewal:joseph_m_farley_1_2:20030915,units_in_x_extended_operation,2005-05-12,2.0,units,Joseph M. Farley 1 & 2
+nrc_license_actions,nrc:renewal:arkansas_nuclear_one_2:20031015,license_renewal,2005-06-30,1.0,renewal_issued,Arkansas Nuclear One 2
+nrc_license_actions,nrc:renewal:arkansas_nuclear_one_2:20031015,units_in_x_extended_operation,2005-06-30,1.0,units,Arkansas Nuclear One 2
+nrc_license_actions,nrc:renewal:d_c_cook_1_2:20031031,license_renewal,2005-08-30,1.0,renewal_issued,D.C. Cook 1 & 2
+nrc_license_actions,nrc:renewal:d_c_cook_1_2:20031031,units_in_x_extended_operation,2005-08-30,2.0,units,D.C. Cook 1 & 2
+nrc_license_actions,nrc:renewal:millstone_2_3:20040122,license_renewal,2005-11-28,1.0,renewal_issued,Millstone 2 & 3
+nrc_license_actions,nrc:renewal:millstone_2_3:20040122,units_in_x_extended_operation,2005-11-28,2.0,units,Millstone 2 & 3
+nrc_license_actions,nrc:renewal:point_beach_1_2:20040226,license_renewal,2005-12-22,1.0,renewal_issued,Point Beach 1 & 2
+nrc_license_actions,nrc:renewal:point_beach_1_2:20040226,units_in_x_extended_operation,2005-12-22,2.0,units,Point Beach 1 & 2
+nrc_license_actions,nrc:renewal:browns_ferry_1_2_3:20040102,license_renewal,2006-05-04,1.0,renewal_issued,"Browns Ferry 1, 2 & 3"
+nrc_license_actions,nrc:renewal:browns_ferry_1_2_3:20040102,units_in_x_extended_operation,2006-05-04,3.0,units,"Browns Ferry 1, 2 & 3"
+nrc_license_actions,nrc:renewal:brunswick_1_2:20041018,license_renewal,2006-06-26,1.0,renewal_issued,Brunswick 1 & 2
+nrc_license_actions,nrc:renewal:brunswick_1_2:20041018,units_in_x_extended_operation,2006-06-26,2.0,units,Brunswick 1 & 2
+nrc_license_actions,nrc:renewal:nine_mile_point_1_2:20040527,license_renewal,2006-10-31,1.0,renewal_issued,Nine Mile Point 1 & 2
+nrc_license_actions,nrc:renewal:nine_mile_point_1_2:20040527,units_in_x_extended_operation,2006-10-31,2.0,units,Nine Mile Point 1 & 2
+nrc_license_actions,nrc:renewal:monticello:20050324,license_renewal,2006-11-08,1.0,renewal_issued,Monticello
+nrc_license_actions,nrc:renewal:monticello:20050324,units_in_x_extended_operation,2006-11-08,1.0,units,Monticello
+nrc_license_actions,nrc:renewal:palisades:20050331,license_renewal,2007-01-17,1.0,renewal_issued,Palisades
+nrc_license_actions,nrc:renewal:palisades:20050331,units_in_x_extended_operation,2007-01-17,1.0,units,Palisades
+nrc_license_actions,nrc:renewal:fitzpatrick:20060701,license_renewal,2008-09-08,1.0,renewal_issued,FitzPatrick
+nrc_license_actions,nrc:renewal:fitzpatrick:20060701,units_in_x_extended_operation,2008-09-08,1.0,units,FitzPatrick
+nrc_license_actions,nrc:renewal:wolf_creek_1:20061004,license_renewal,2008-11-20,1.0,renewal_issued,Wolf Creek 1
+nrc_license_actions,nrc:renewal:wolf_creek_1:20061004,units_in_x_extended_operation,2008-11-20,1.0,units,Wolf Creek 1
+nrc_license_actions,nrc:renewal:harris_1:20061116,license_renewal,2008-12-17,1.0,renewal_issued,Harris 1
+nrc_license_actions,nrc:renewal:harris_1:20061116,units_in_x_extended_operation,2008-12-17,1.0,units,Harris 1
+nrc_license_actions,nrc:renewal:crystal_river_3:20081218,license_renewal,2008-12-18,1.0,renewal_withdrawn,Crystal River 3
+nrc_license_actions,nrc:renewal:oyster_creek:20050722,license_renewal,2009-04-08,1.0,renewal_issued,Oyster Creek
+nrc_license_actions,nrc:renewal:oyster_creek:20050722,units_in_x_extended_operation,2009-04-08,1.0,units,Oyster Creek
+nrc_license_actions,nrc:renewal:oyster_creek:20050722,x_note_permanently_shut,2009-04-08,1.0,shut,Oyster Creek
+nrc_license_actions,nrc:renewal:vogtle_1_2:20070629,license_renewal,2009-06-03,1.0,renewal_issued,Vogtle 1 & 2
+nrc_license_actions,nrc:renewal:vogtle_1_2:20070629,units_in_x_extended_operation,2009-06-03,2.0,units,Vogtle 1 & 2
+nrc_license_actions,nrc:renewal:three_mile_island_1:20080108,license_renewal,2009-10-22,1.0,renewal_issued,Three Mile Island 1
+nrc_license_actions,nrc:renewal:three_mile_island_1:20080108,units_in_x_extended_operation,2009-10-22,1.0,units,Three Mile Island 1
+nrc_license_actions,nrc:renewal:beaver_valley_1_2:20070828,license_renewal,2009-11-05,1.0,renewal_issued,Beaver Valley 1 & 2
+nrc_license_actions,nrc:renewal:beaver_valley_1_2:20070828,units_in_x_extended_operation,2009-11-05,2.0,units,Beaver Valley 1 & 2
+nrc_license_actions,nrc:renewal:susquehanna_1_2:20060913,license_renewal,2009-11-17,1.0,renewal_issued,Susquehanna 1 & 2
+nrc_license_actions,nrc:renewal:susquehanna_1_2:20060913,units_in_x_extended_operation,2009-11-17,2.0,units,Susquehanna 1 & 2
+nrc_license_actions,nrc:renewal:cooper:20080930,license_renewal,2010-11-29,1.0,renewal_issued,Cooper
+nrc_license_actions,nrc:renewal:cooper:20080930,units_in_x_extended_operation,2010-11-29,1.0,units,Cooper
+nrc_license_actions,nrc:renewal:duane_arnold:20081001,license_renewal,2010-12-16,1.0,renewal_issued,Duane Arnold
+nrc_license_actions,nrc:renewal:duane_arnold:20081001,units_in_x_extended_operation,2010-12-16,1.0,units,Duane Arnold
+nrc_license_actions,nrc:renewal:kewaunee:20080814,license_renewal,2011-02-24,1.0,renewal_issued,Kewaunee
+nrc_license_actions,nrc:renewal:kewaunee:20080814,units_in_x_extended_operation,2011-02-24,1.0,units,Kewaunee
+nrc_license_actions,nrc:renewal:kewaunee:20080814,x_note_permanently_shut,2011-02-24,1.0,shut,Kewaunee
+nrc_license_actions,nrc:renewal:vermont_yankee:20060127,license_renewal,2011-03-21,1.0,renewal_issued,Vermont Yankee
+nrc_license_actions,nrc:renewal:vermont_yankee:20060127,units_in_x_extended_operation,2011-03-21,1.0,units,Vermont Yankee
+nrc_license_actions,nrc:renewal:vermont_yankee:20060127,x_note_permanently_shut,2011-03-21,1.0,shut,Vermont Yankee
+nrc_license_actions,nrc:renewal:palo_verde_1_2_3:20081215,license_renewal,2011-04-22,1.0,renewal_issued,"Palo Verde 1, 2 & 3"
+nrc_license_actions,nrc:renewal:palo_verde_1_2_3:20081215,units_in_x_extended_operation,2011-04-22,3.0,units,"Palo Verde 1, 2 & 3"
+nrc_license_actions,nrc:renewal:prairie_island_1_2:20080415,license_renewal,2011-06-27,1.0,renewal_issued,Prairie Island 1 & 2
+nrc_license_actions,nrc:renewal:prairie_island_1_2:20080415,units_in_x_extended_operation,2011-06-27,2.0,units,Prairie Island 1 & 2
+nrc_license_actions,nrc:renewal:salem_1_2:20090818,license_renewal,2011-06-30,1.0,renewal_issued,Salem 1 & 2
+nrc_license_actions,nrc:renewal:salem_1_2:20090818,units_in_x_extended_operation,2011-06-30,2.0,units,Salem 1 & 2
+nrc_license_actions,nrc:renewal:hope_creek_1:20090818,license_renewal,2011-07-20,1.0,renewal_issued,Hope Creek 1
+nrc_license_actions,nrc:renewal:hope_creek_1:20090818,units_in_x_extended_operation,2011-07-20,1.0,units,Hope Creek 1
+nrc_license_actions,nrc:renewal:columbia_generating_station:20100120,license_renewal,2012-05-22,1.0,renewal_issued,Columbia Generating Station
+nrc_license_actions,nrc:renewal:columbia_generating_station:20100120,units_in_x_extended_operation,2012-05-22,1.0,units,Columbia Generating Station
+nrc_license_actions,nrc:renewal:pilgrim_1:20060127,license_renewal,2012-05-29,1.0,renewal_issued,Pilgrim 1
+nrc_license_actions,nrc:renewal:pilgrim_1:20060127,units_in_x_extended_operation,2012-05-29,1.0,units,Pilgrim 1
+nrc_license_actions,nrc:renewal:pilgrim_1:20060127,x_note_permanently_shut,2012-05-29,1.0,shut,Pilgrim 1
+nrc_license_actions,nrc:renewal:limerick_1_2:20110622,license_renewal,2014-10-20,1.0,renewal_issued,Limerick 1 & 2
+nrc_license_actions,nrc:renewal:limerick_1_2:20110622,units_in_x_extended_operation,2014-10-20,2.0,units,Limerick 1 & 2
+nrc_license_actions,nrc:renewal:callaway_1:20111219,license_renewal,2015-03-06,1.0,renewal_issued,Callaway 1
+nrc_license_actions,nrc:renewal:callaway_1:20111219,units_in_x_extended_operation,2015-03-06,1.0,units,Callaway 1
+nrc_license_actions,nrc:renewal:sequoyah_1_2:20130115,license_renewal,2015-09-24,1.0,renewal_issued,Sequoyah 1 & 2
+nrc_license_actions,nrc:renewal:sequoyah_1_2:20130115,units_in_x_extended_operation,2015-09-24,2.0,units,Sequoyah 1 & 2
+nrc_license_actions,nrc:renewal:byron_1_2:20130529,license_renewal,2015-11-19,1.0,renewal_issued,Byron 1 & 2
+nrc_license_actions,nrc:renewal:byron_1_2:20130529,units_in_x_extended_operation,2015-11-19,2.0,units,Byron 1 & 2
+nrc_license_actions,nrc:renewal:davis_besse_1:20100830,license_renewal,2015-12-08,1.0,renewal_issued,Davis-Besse 1
+nrc_license_actions,nrc:renewal:davis_besse_1:20100830,units_in_x_extended_operation,2015-12-08,1.0,units,Davis-Besse 1
+nrc_license_actions,nrc:renewal:braidwood_1_2:20130529,license_renewal,2016-01-27,1.0,renewal_issued,Braidwood 1 & 2
+nrc_license_actions,nrc:renewal:braidwood_1_2:20130529,units_in_x_extended_operation,2016-01-27,2.0,units,Braidwood 1 & 2
+nrc_license_actions,nrc:renewal:lasalle_1_2:20141209,license_renewal,2016-10-19,1.0,renewal_issued,LaSalle 1 & 2
+nrc_license_actions,nrc:renewal:lasalle_1_2:20141209,units_in_x_extended_operation,2016-10-19,2.0,units,LaSalle 1 & 2
+nrc_license_actions,nrc:renewal:grand_gulf_1:20111101,license_renewal,2016-12-01,1.0,renewal_issued,Grand Gulf 1
+nrc_license_actions,nrc:renewal:grand_gulf_1:20111101,units_in_x_extended_operation,2016-12-01,1.0,units,Grand Gulf 1
+nrc_license_actions,nrc:renewal:fermi_unit_2:20140430,license_renewal,2016-12-15,1.0,renewal_issued,"Fermi, Unit 2"
+nrc_license_actions,nrc:renewal:fermi_unit_2:20140430,units_in_x_extended_operation,2016-12-15,1.0,units,"Fermi, Unit 2"
+nrc_license_actions,nrc:renewal:south_texas_project_1_2:20101028,license_renewal,2017-09-28,1.0,renewal_issued,South Texas Project 1 & 2
+nrc_license_actions,nrc:renewal:south_texas_project_1_2:20101028,units_in_x_extended_operation,2017-09-28,2.0,units,South Texas Project 1 & 2
+nrc_license_actions,nrc:renewal:indian_point_2_3:20070430,license_renewal,2018-09-17,1.0,renewal_issued,Indian Point 2 & 3
+nrc_license_actions,nrc:renewal:indian_point_2_3:20070430,units_in_x_extended_operation,2018-09-17,2.0,units,Indian Point 2 & 3
+nrc_license_actions,nrc:renewal:river_bend:20170531,license_renewal,2018-12-20,1.0,renewal_issued,River Bend
+nrc_license_actions,nrc:renewal:river_bend:20170531,units_in_x_extended_operation,2018-12-20,1.0,units,River Bend
+nrc_license_actions,nrc:renewal:waterford_3:20160323,license_renewal,2018-12-27,1.0,renewal_issued,Waterford 3
+nrc_license_actions,nrc:renewal:waterford_3:20160323,units_in_x_extended_operation,2018-12-27,1.0,units,Waterford 3
+nrc_license_actions,nrc:renewal:seabrook_1:20100601,license_renewal,2019-03-12,1.0,renewal_issued,Seabrook 1
+nrc_license_actions,nrc:renewal:seabrook_1:20100601,units_in_x_extended_operation,2019-03-12,1.0,units,Seabrook 1
+nrc_license_actions,nrc:renewal:comanche_peak_1_2:20221003,license_renewal,2024-07-30,1.0,renewal_issued,Comanche Peak 1 & 2
+nrc_license_actions,nrc:renewal:comanche_peak_1_2:20221003,units_in_x_extended_operation,2024-07-30,2.0,units,Comanche Peak 1 & 2
+nrc_license_actions,nrc:renewal:perry_nuclear_power_plant_unit_1:20230703,license_renewal,2025-07-07,1.0,renewal_issued,"Perry Nuclear Power Plant, Unit 1"
+nrc_license_actions,nrc:renewal:perry_nuclear_power_plant_unit_1:20230703,units_in_x_extended_operation,2025-07-07,1.0,units,"Perry Nuclear Power Plant, Unit 1"
+nrc_license_actions,nrc:renewal:clinton_power_station_unit_1:20240214,license_renewal,2025-12-16,1.0,renewal_issued,"Clinton Power Station, Unit 1"
+nrc_license_actions,nrc:renewal:clinton_power_station_unit_1:20240214,units_in_x_extended_operation,2025-12-16,1.0,units,"Clinton Power Station, Unit 1"
+nrc_license_actions,nrc:renewal:diablo_canyon_1_2:20091124,license_renewal,2026-04-02,1.0,renewal_issued,Diablo Canyon 1 & 2
+nrc_license_actions,nrc:renewal:diablo_canyon_1_2:20091124,units_in_x_extended_operation,2026-04-02,2.0,units,Diablo Canyon 1 & 2
+nrc_power_reactors,nrc_reactor:05000220,status_operating,,1.0,operating,Nine Mile Point 1
+nrc_power_reactors,nrc_reactor:05000237,status_operating,,1.0,operating,Dresden 2
+nrc_power_reactors,nrc_reactor:05000244,status_operating,,1.0,operating,Ginna
+nrc_power_reactors,nrc_reactor:05000249,status_operating,,1.0,operating,Dresden 3
+nrc_power_reactors,nrc_reactor:05000250,status_operating,,1.0,operating,Turkey Point 3
+nrc_power_reactors,nrc_reactor:05000251,status_operating,,1.0,operating,Turkey Point 4
+nrc_power_reactors,nrc_reactor:05000254,status_operating,,1.0,operating,Quad Cities 1
+nrc_power_reactors,nrc_reactor:05000255,status_operating,,1.0,operating,Palisades
+nrc_power_reactors,nrc_reactor:05000259,status_operating,,1.0,operating,Browns Ferry 1
+nrc_power_reactors,nrc_reactor:05000260,status_operating,,1.0,operating,Browns Ferry 2
+nrc_power_reactors,nrc_reactor:05000261,status_operating,,1.0,operating,Robinson 2
+nrc_power_reactors,nrc_reactor:05000263,status_operating,,1.0,operating,Monticello
+nrc_power_reactors,nrc_reactor:05000265,status_operating,,1.0,operating,Quad Cities 2
+nrc_power_reactors,nrc_reactor:05000266,status_operating,,1.0,operating,Point Beach 1
+nrc_power_reactors,nrc_reactor:05000269,status_operating,,1.0,operating,Oconee 1
+nrc_power_reactors,nrc_reactor:05000270,status_operating,,1.0,operating,Oconee 2
+nrc_power_reactors,nrc_reactor:05000272,status_operating,,1.0,operating,Salem 1
+nrc_power_reactors,nrc_reactor:05000275,status_operating,,1.0,operating,Diablo Canyon 1
+nrc_power_reactors,nrc_reactor:05000277,status_operating,,1.0,operating,Peach Bottom 2
+nrc_power_reactors,nrc_reactor:05000278,status_operating,,1.0,operating,Peach Bottom 3
+nrc_power_reactors,nrc_reactor:05000280,status_operating,,1.0,operating,Surry 1
+nrc_power_reactors,nrc_reactor:05000281,status_operating,,1.0,operating,Surry 2
+nrc_power_reactors,nrc_reactor:05000282,status_operating,,1.0,operating,Prairie Island 1
+nrc_power_reactors,nrc_reactor:05000287,status_operating,,1.0,operating,Oconee 3
+nrc_power_reactors,nrc_reactor:05000296,status_operating,,1.0,operating,Browns Ferry 3
+nrc_power_reactors,nrc_reactor:05000298,status_operating,,1.0,operating,Cooper
+nrc_power_reactors,nrc_reactor:05000301,status_operating,,1.0,operating,Point Beach 2
+nrc_power_reactors,nrc_reactor:05000306,status_operating,,1.0,operating,Prairie Island 2
+nrc_power_reactors,nrc_reactor:05000311,status_operating,,1.0,operating,Salem 2
+nrc_power_reactors,nrc_reactor:05000313,status_operating,,1.0,operating,Arkansas Nuclear 1
+nrc_power_reactors,nrc_reactor:05000315,status_operating,,1.0,operating,D.C. Cook 1
+nrc_power_reactors,nrc_reactor:05000316,status_operating,,1.0,operating,D.C. Cook 2
+nrc_power_reactors,nrc_reactor:05000317,status_operating,,1.0,operating,Calvert Cliffs 1
+nrc_power_reactors,nrc_reactor:05000318,status_operating,,1.0,operating,Calvert Cliffs 2
+nrc_power_reactors,nrc_reactor:05000321,status_operating,,1.0,operating,Hatch 1
+nrc_power_reactors,nrc_reactor:05000323,status_operating,,1.0,operating,Diablo Canyon 2
+nrc_power_reactors,nrc_reactor:05000324,status_operating,,1.0,operating,Brunswick 2
+nrc_power_reactors,nrc_reactor:05000325,status_operating,,1.0,operating,Brunswick 1
+nrc_power_reactors,nrc_reactor:05000327,status_operating,,1.0,operating,Sequoyah 1
+nrc_power_reactors,nrc_reactor:05000328,status_operating,,1.0,operating,Sequoyah 2
+nrc_power_reactors,nrc_reactor:05000333,status_operating,,1.0,operating,FitzPatrick
+nrc_power_reactors,nrc_reactor:05000334,status_operating,,1.0,operating,Beaver Valley 1
+nrc_power_reactors,nrc_reactor:05000335,status_operating,,1.0,operating,Saint Lucie 1
+nrc_power_reactors,nrc_reactor:05000336,status_operating,,1.0,operating,Millstone 2
+nrc_power_reactors,nrc_reactor:05000338,status_operating,,1.0,operating,North Anna 1
+nrc_power_reactors,nrc_reactor:05000339,status_operating,,1.0,operating,North Anna 2
+nrc_power_reactors,nrc_reactor:05000341,status_operating,,1.0,operating,Fermi 2
+nrc_power_reactors,nrc_reactor:05000346,status_operating,,1.0,operating,Davis-Besse
+nrc_power_reactors,nrc_reactor:05000348,status_operating,,1.0,operating,Farley 1
+nrc_power_reactors,nrc_reactor:05000352,status_operating,,1.0,operating,Limerick 1
+nrc_power_reactors,nrc_reactor:05000353,status_operating,,1.0,operating,Limerick 2
+nrc_power_reactors,nrc_reactor:05000354,status_operating,,1.0,operating,Hope Creek 1
+nrc_power_reactors,nrc_reactor:05000364,status_operating,,1.0,operating,Farley 2
+nrc_power_reactors,nrc_reactor:05000366,status_operating,,1.0,operating,Hatch 2
+nrc_power_reactors,nrc_reactor:05000368,status_operating,,1.0,operating,Arkansas Nuclear 2
+nrc_power_reactors,nrc_reactor:05000369,status_operating,,1.0,operating,McGuire 1
+nrc_power_reactors,nrc_reactor:05000370,status_operating,,1.0,operating,McGuire 2
+nrc_power_reactors,nrc_reactor:05000373,status_operating,,1.0,operating,La Salle 1
+nrc_power_reactors,nrc_reactor:05000374,status_operating,,1.0,operating,La Salle 2
+nrc_power_reactors,nrc_reactor:05000382,status_operating,,1.0,operating,Waterford 3
+nrc_power_reactors,nrc_reactor:05000387,status_operating,,1.0,operating,Susquehanna 1
+nrc_power_reactors,nrc_reactor:05000388,status_operating,,1.0,operating,Susquehanna 2
+nrc_power_reactors,nrc_reactor:05000389,status_operating,,1.0,operating,Saint Lucie 2
+nrc_power_reactors,nrc_reactor:05000390,status_operating,,1.0,operating,Watts Bar 1
+nrc_power_reactors,nrc_reactor:05000391,status_operating,,1.0,operating,Watts Bar 2
+nrc_power_reactors,nrc_reactor:05000395,status_operating,,1.0,operating,Summer
+nrc_power_reactors,nrc_reactor:05000397,status_operating,,1.0,operating,Columbia Generating Station
+nrc_power_reactors,nrc_reactor:05000400,status_operating,,1.0,operating,Shearon Harris 1
+nrc_power_reactors,nrc_reactor:05000410,status_operating,,1.0,operating,Nine Mile Point 2
+nrc_power_reactors,nrc_reactor:05000412,status_operating,,1.0,operating,Beaver Valley 2
+nrc_power_reactors,nrc_reactor:05000413,status_operating,,1.0,operating,Catawba 1
+nrc_power_reactors,nrc_reactor:05000414,status_operating,,1.0,operating,Catawba 2
+nrc_power_reactors,nrc_reactor:05000416,status_operating,,1.0,operating,Grand Gulf 1
+nrc_power_reactors,nrc_reactor:05000423,status_operating,,1.0,operating,Millstone 3
+nrc_power_reactors,nrc_reactor:05000424,status_operating,,1.0,operating,Vogtle 1
+nrc_power_reactors,nrc_reactor:05000425,status_operating,,1.0,operating,Vogtle 2
+nrc_power_reactors,nrc_reactor:05000440,status_operating,,1.0,operating,Perry 1
+nrc_power_reactors,nrc_reactor:05000443,status_operating,,1.0,operating,Seabrook 1
+nrc_power_reactors,nrc_reactor:05000445,status_operating,,1.0,operating,Comanche Peak 1
+nrc_power_reactors,nrc_reactor:05000446,status_operating,,1.0,operating,Comanche Peak 2
+nrc_power_reactors,nrc_reactor:05000454,status_operating,,1.0,operating,Byron 1
+nrc_power_reactors,nrc_reactor:05000455,status_operating,,1.0,operating,Byron 2
+nrc_power_reactors,nrc_reactor:05000456,status_operating,,1.0,operating,Braidwood 1
+nrc_power_reactors,nrc_reactor:05000457,status_operating,,1.0,operating,Braidwood 2
+nrc_power_reactors,nrc_reactor:05000458,status_operating,,1.0,operating,River Bend 1
+nrc_power_reactors,nrc_reactor:05000461,status_operating,,1.0,operating,Clinton
+nrc_power_reactors,nrc_reactor:05000482,status_operating,,1.0,operating,Wolf Creek 1
+nrc_power_reactors,nrc_reactor:05000483,status_operating,,1.0,operating,Callaway
+nrc_power_reactors,nrc_reactor:05000498,status_operating,,1.0,operating,South Texas 1
+nrc_power_reactors,nrc_reactor:05000499,status_operating,,1.0,operating,South Texas 2
+nrc_power_reactors,nrc_reactor:05000528,status_operating,,1.0,operating,Palo Verde 1
+nrc_power_reactors,nrc_reactor:05000529,status_operating,,1.0,operating,Palo Verde 2
+nrc_power_reactors,nrc_reactor:05000530,status_operating,,1.0,operating,Palo Verde 3
+nrc_power_reactors,nrc_reactor:05200025,status_operating,,1.0,operating,Vogtle 3
+nrc_power_reactors,nrc_reactor:05200026,status_operating,,1.0,operating,Vogtle 4

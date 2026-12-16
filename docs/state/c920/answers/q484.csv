@@ -1,0 +1,38 @@
+# Chain 920, q484: How much of America's oil comes from one basin in Texas and New Mexico, the Permian?
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Careful: The Permian's crude oil (EIA's Short-Term Energy Outlook basin series, kbbl/d) over the country's field production of crude (EIA's supply and disposition, kbbl/d), the months both hold of 2026 (01 to 07) against the same months of 2016. The basin series is EIA's estimate; lease condensate is in both.
+# eia_basin_production_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
+# eia_basin_production_monthly: Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py
+# eia_basin_production_monthly: Source: eia:steo:basin_production EIA, Short-Term Energy Outlook: crude oil and natural gas production by region, https://www.eia.gov/outlooks/steo/
+# eia_petroleum_snd_monthly: Retrieved: 20261022T023332Z (UTC) by warehouse/connectors/eia_petroleum_snd.py; 0 requests of 14
+# eia_petroleum_snd_monthly: Source: eia:petroleum/sum/snd U.S. Energy Information Administration, Petroleum Supply Monthly, supply and disposition (API v2, route petroleum/sum/snd), https://www.eia.gov/petroleum/supply/monthly/
+# eia_petroleum_snd_monthly: File holds 523835 rows, one snapshot; the previous file held 475869 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_basin_production_monthly,eia:COPRPM,crude_production,2026-03-01T00:00:00Z,6752.973359,permian_2026,2026-03
+eia_basin_production_monthly,eia:COPRPM,crude_production,2026-01-01T00:00:00Z,6359.662584,permian_2026,2026-01
+eia_basin_production_monthly,eia:COPRPM,crude_production,2026-07-01T00:00:00Z,6847.976292,permian_2026,2026-07
+eia_basin_production_monthly,eia:COPRPM,crude_production,2026-04-01T00:00:00Z,6846.029733,permian_2026,2026-04
+eia_basin_production_monthly,eia:COPRPM,crude_production,2026-06-01T00:00:00Z,6782.345633,permian_2026,2026-06
+eia_basin_production_monthly,eia:COPRPM,crude_production,2026-02-01T00:00:00Z,6790.244182,permian_2026,2026-02
+eia_basin_production_monthly,eia:COPRPM,crude_production,2026-05-01T00:00:00Z,6853.875428,permian_2026,2026-05
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2026-01-01T00:00:00Z,13305.0,us_2026,2026-01
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2026-02-01T00:00:00Z,13711.0,us_2026,2026-02
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2026-03-01T00:00:00Z,13726.0,us_2026,2026-03
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2026-04-01T00:00:00Z,13981.0,us_2026,2026-04
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2026-05-01T00:00:00Z,13811.0,us_2026,2026-05
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2026-06-01T00:00:00Z,13844.0,us_2026,2026-06
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2026-07-01T00:00:00Z,13948.0,us_2026,2026-07
+eia_basin_production_monthly,eia:COPRPM,crude_production,2016-01-01T00:00:00Z,1952.837803,permian_2016,2016-01
+eia_basin_production_monthly,eia:COPRPM,crude_production,2016-07-01T00:00:00Z,2052.824558,permian_2016,2016-07
+eia_basin_production_monthly,eia:COPRPM,crude_production,2016-04-01T00:00:00Z,2012.496483,permian_2016,2016-04
+eia_basin_production_monthly,eia:COPRPM,crude_production,2016-06-01T00:00:00Z,2020.410493,permian_2016,2016-06
+eia_basin_production_monthly,eia:COPRPM,crude_production,2016-02-01T00:00:00Z,1994.648648,permian_2016,2016-02
+eia_basin_production_monthly,eia:COPRPM,crude_production,2016-03-01T00:00:00Z,2008.729671,permian_2016,2016-03
+eia_basin_production_monthly,eia:COPRPM,crude_production,2016-05-01T00:00:00Z,2010.861068,permian_2016,2016-05
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2016-01-01T00:00:00Z,9213.0,us_2016,2016-01
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2016-02-01T00:00:00Z,9073.0,us_2016,2016-02
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2016-03-01T00:00:00Z,9116.0,us_2016,2016-03
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2016-04-01T00:00:00Z,8886.0,us_2016,2016-04
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2016-05-01T00:00:00Z,8846.0,us_2016,2016-05
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2016-06-01T00:00:00Z,8686.0,us_2016,2016-06
+eia_petroleum_snd_monthly,eia_petroleum_snd:MCRFPUS2,field_production_per_day,2016-07-01T00:00:00Z,8675.0,us_2016,2016-07

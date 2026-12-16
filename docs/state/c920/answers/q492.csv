@@ -1,0 +1,24 @@
+# Chain 920, q492: Is Britain's electricity cleaner than America's now, for each kilowatt-hour?
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:26:29Z
+# Careful: The UK: DESNZ's CO2 for each MWh of electricity supplied, all fuels, 2025 and 2015 (DUKES). The lower 48: the ERW's carbon intensity of generation (EIA-930's CO2 over net generation), the mean of 2025's twelve months. Not the same measure: supplied against generated, and the UK figure counts only fuel burned in plants; near enough to compare, not exact. kg of CO2 a MWh equals grams a kWh.
+# desnz_uk_co2_intensity_annual: Retrieved: 20261025T193527Z (UTC) by warehouse/connectors/desnz_dukes_co2_intensity.py; the workbook retrieved 2026-10-25T19:33:21Z; last modified 2026-07-29T17:21:08Z
+# desnz_uk_co2_intensity_annual: Source: desnz:dukes_5_14_co2_intensity Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.14, Estimated carbon dioxide intensity of electricity supplied
+# desnz_uk_co2_intensity_annual: File holds 119 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# carbon_intensity_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows
+# carbon_intensity_monthly: Retrieved: 20261202T131906Z (UTC) by warehouse/derived/carbon_intensity.py
+# carbon_intensity_monthly: Source: erw:carbon_intensity ERW derived table, emissions method (docs/methods/emissions.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/emissions.md
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2015-01-01T00:00:00Z,337.95,uk_2015,2015
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2025-01-01T00:00:00Z,147.25,uk_2025,2025
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-12-01T00:00:00Z,348.8174,us48,2025-12
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-04-01T00:00:00Z,299.8092,us48,2025-04
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-06-01T00:00:00Z,348.0055,us48,2025-06
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-05-01T00:00:00Z,313.624,us48,2025-05
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-11-01T00:00:00Z,336.6379,us48,2025-11
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-10-01T00:00:00Z,341.1222,us48,2025-10
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-03-01T00:00:00Z,303.8556,us48,2025-03
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-08-01T00:00:00Z,367.8568,us48,2025-08
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-02-01T00:00:00Z,356.369,us48,2025-02
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-01-01T00:00:00Z,382.8671,us48,2025-01
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-07-01T00:00:00Z,379.6637,us48,2025-07
+carbon_intensity_monthly,eia930:US48,intensity_generation,2025-09-01T00:00:00Z,358.4251,us48,2025-09
