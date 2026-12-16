@@ -465,11 +465,23 @@ def main():
         spec += [["sum", f"top_kbbl_{y}", f"top{y}"], ["sum", f"second_kbbl_{y}", f"sec{y}"], ["sum", f"total_kbbl_{y}", f"tot{y}"],
                  ["share", f"top_share_pct_{y}", f"top_kbbl_{y}", f"total_kbbl_{y}"], ["sum", f"_un{y}", f"un{y}"], ["share", f"unnamed_share_pct_{y}", f"_un{y}", f"total_kbbl_{y}"]]
     spec.append(["count", "months_2025", "tot2025"])
+    # corrected 10:41 UTC (round Y29's precheck): the table holds eleven months of 2021, October missing
+    m21 = set(ec[(ec.ts_utc.str[:4] == "2021") & (ec.x_crudeoil == "TOTAL")].ts_utc.str[5:7]); assert len(m21) == 11 and "10" not in m21
+    s = ec[(ec.ts_utc.str[:4] == "2025") & ec.ts_utc.str[5:7].isin(m21)]
+    nm_ = s[(s.x_crudeoil != "TOTAL") & ~s.x_crudeoil.str.endswith("_MSC") & ~s.x_crudeoil.str.endswith("_OTH")]
+    t25 = nm_.groupby("x_crudeoil").value.sum().sort_values(ascending=False).index[0]
+    t25w = ec[(ec.ts_utc.str[:4] == "2025") & (ec.x_crudeoil != "TOTAL") & ~ec.x_crudeoil.str.endswith("_MSC") & ~ec.x_crudeoil.str.endswith("_OTH")].groupby("x_crudeoil").value.sum().idxmax()
+    assert t25 == t25w
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, "top2025m", r.node) for r in nm_[nm_.x_crudeoil == t25].itertuples()]
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, "tot2025m", "TOTAL") for r in s[s.x_crudeoil == "TOTAL"].itertuples()]
+    spec += [["count", "months_2021", "tot2021"], ["sum", "top_kbbl_2025_months_of_2021", "top2025m"], ["sum", "total_kbbl_2025_months_of_2021", "tot2025m"],
+             ["share", "top_share_pct_2025_months_of_2021", "top_kbbl_2025_months_of_2021", "total_kbbl_2025_months_of_2021"]]
     f = answer("q576", "Which oil field sends the most crude oil to the European Union?", "", spec, rows, [T],
-               "Eurostat (nrg_ti_coifpm), crude oil imported into the EU by stream, thousand barrels, the twelve months of 2025 and of 2021: the named "
+               "Eurostat (nrg_ti_coifpm), crude oil imported into the EU by stream, thousand barrels, the twelve months of 2025 and the eleven of 2021 the table holds "
+               "(October 2021 is missing), with 2025's top stream also over those same eleven months: the named "
                "streams ranked; TOTAL is their whole; codes ending _MSC (a country's miscellaneous streams) and _OTH (a region's other) gather streams not "
                "named, are not ranked, and their share is given. A stream is a blend sold under one name, often from many fields; the table does not say "
-               "by what route it travels.")
+               "by what route it travels. Corrected at 10:41 UTC: a first draft called 2021's eleven months the year.")
     for y in ("2025", "2021"):
         s = ec[ec.ts_utc.str[:4] == y]
         nm_ = s[(s.x_crudeoil != "TOTAL") & ~s.x_crudeoil.str.endswith("_MSC") & ~s.x_crudeoil.str.endswith("_OTH")]
@@ -478,7 +490,8 @@ def main():
         set_("q576", f, f"top_name_{y}", nm_[nm_.x_crudeoil == g.index[0]].node.iloc[0])
     A["q576"]["sentence"] = (f"The crude oil stream the EU bought most of in 2025 was Kazakhstan's CPC Blend, {f['top_kbbl_2025'] / 1000:.0f} million barrels "
                              f"({f['top_share_pct_2025']:.0f}% of its crude imports), ahead of America's West Texas Intermediate ({f['second_kbbl_2025'] / 1000:.0f} "
-                             f"million); in 2021 it was Russia's Urals, with {f['top_kbbl_2021'] / 1000:.0f} million.")
+                             f"million); in the eleven months of 2021 the table holds (October is missing) it was Russia's Urals, with {f['top_kbbl_2021'] / 1000:.0f} "
+                             f"million ({f['top_share_pct_2021']:.0f}%), against CPC Blend's {f['top_kbbl_2025_months_of_2021'] / 1000:.0f} million over the same months of 2025.")
     assert f["top_stream_2025"] == "KZ_CPC_BLN" and f["second_stream_2025"] == "US_TXA_WTI" and f["top_stream_2021"] == "RU_URL"
 
     # ---------------- q577: what Texas pays to keep power in reserve

@@ -1,5 +1,5 @@
 # Chain 920, q578: How much of the energy Canada produces does it send abroad?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:23:40Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
 # Careful: Statistics Canada 25-10-0029-01, supply and demand of primary and secondary energy, the fuel 'Primary energy' (crude oil, natural gas, coal, NGLs and primary electricity), Canada: exports against production, terajoules written as MWh, 2024 (the newest year) and 2014. Secondary energy (refined products, electricity from fuels) is another line and not added. Canada also imports energy (given beside it).
 # statcan_energy_balance_annual: Retrieved: 20261024T093033Z (UTC) by warehouse/connectors/statcan_energy_balance.py; the file retrieved 2026-10-24T09:09:49Z
 # statcan_energy_balance_annual: Source: statcan:25-10-0029-01 Statistics Canada, Table 25-10-0029-01, Supply and demand of primary and secondary energy in terajoules, annual, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002901

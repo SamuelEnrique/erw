@@ -1,5 +1,5 @@
 # Chain 920, q566: How much of Northern Ireland's electricity comes from wind in winter, against summer?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:23:39Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
 # Careful: Department for the Economy (Northern Ireland), wind's renewable generation against all generation (the total's renewable and non-renewable generation; the fuels' own rows are its parts and not added), MWh, 2025: winter is January, February and December 2025, summer June to August; and the years 2025 and 2018 (the first held). A share of what Northern Ireland made, not of what it used: it trades power with Ireland and Great Britain.
 # dfe_ni_electricity_monthly: Retrieved: 20261024T215950Z (UTC) by warehouse/connectors/dfe_ni_electricity.py; the page retrieved 2026-10-24T21:58:24Z; last modified 2026-09-03T08:30:10Z
 # dfe_ni_electricity_monthly: Source: dfe_ni:electricity_consumption_renewable_generation_2026 Department for the Economy (Northern Ireland), Electricity Consumption and Renewable Generation in Northern Ireland, April 2025 to March 2026 (4 June 2026), figures 6 to 9

@@ -1,6 +1,6 @@
 # Chain 920, q576: Which oil field sends the most crude oil to the European Union?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:23:40Z
-# Careful: Eurostat (nrg_ti_coifpm), crude oil imported into the EU by stream, thousand barrels, the twelve months of 2025 and of 2021: the named streams ranked; TOTAL is their whole; codes ending _MSC (a country's miscellaneous streams) and _OTH (a region's other) gather streams not named, are not ranked, and their share is given. A stream is a blend sold under one name, often from many fields; the table does not say by what route it travels.
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Careful: Eurostat (nrg_ti_coifpm), crude oil imported into the EU by stream, thousand barrels, the twelve months of 2025 and the eleven of 2021 the table holds (October 2021 is missing), with 2025's top stream also over those same eleven months: the named streams ranked; TOTAL is their whole; codes ending _MSC (a country's miscellaneous streams) and _OTH (a region's other) gather streams not named, are not ranked, and their share is given. A stream is a blend sold under one name, often from many fields; the table does not say by what route it travels. Corrected at 10:41 UTC: a first draft called 2021's eleven months the year.
 # eurostat_crude_imports_by_field_monthly: Retrieved: 20261024T115307Z (UTC) by warehouse/connectors/eurostat_crude_by_field.py; the answer retrieved 2026-10-24T11:31:26Z; Eurostat's update 2026-10-23T23:00:00+0200
 # eurostat_crude_imports_by_field_monthly: Source: eurostat:nrg_ti_coifpm_eu Eurostat, Crude oil imports by field of production - monthly data (nrg_ti_coifpm), the EU (EU_V), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_coifpm/default/table
 # eurostat_crude_imports_by_field_monthly: File holds 51718 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 51718 rows: 0 new, 51718 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
@@ -1956,3 +1956,25 @@ eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:YE_MSC,volume,20
 eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:YE_MSC,volume,2021-09-01T00:00:00Z,0.0,un2021,YE_MSC
 eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:YE_MSC,volume,2021-11-01T00:00:00Z,0.0,un2021,YE_MSC
 eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:YE_MSC,volume,2021-12-01T00:00:00Z,0.0,un2021,YE_MSC
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:KZ_CPC_BLN,volume,2025-01-01T00:00:00Z,33871.226,top2025m,Kazakhstan - Caspian Pipeline Consortium (CPC) Blend
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:KZ_CPC_BLN,volume,2025-02-01T00:00:00Z,30564.826,top2025m,Kazakhstan - Caspian Pipeline Consortium (CPC) Blend
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:KZ_CPC_BLN,volume,2025-03-01T00:00:00Z,35677.494,top2025m,Kazakhstan - Caspian Pipeline Consortium (CPC) Blend
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:KZ_CPC_BLN,volume,2025-04-01T00:00:00Z,33318.245,top2025m,Kazakhstan - Caspian Pipeline Consortium (CPC) Blend
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:KZ_CPC_BLN,volume,2025-05-01T00:00:00Z,36370.967,top2025m,Kazakhstan - Caspian Pipeline Consortium (CPC) Blend
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:KZ_CPC_BLN,volume,2025-06-01T00:00:00Z,41801.204,top2025m,Kazakhstan - Caspian Pipeline Consortium (CPC) Blend
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:KZ_CPC_BLN,volume,2025-07-01T00:00:00Z,39866.606,top2025m,Kazakhstan - Caspian Pipeline Consortium (CPC) Blend
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:KZ_CPC_BLN,volume,2025-08-01T00:00:00Z,41580.228,top2025m,Kazakhstan - Caspian Pipeline Consortium (CPC) Blend
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:KZ_CPC_BLN,volume,2025-09-01T00:00:00Z,35995.536,top2025m,Kazakhstan - Caspian Pipeline Consortium (CPC) Blend
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:KZ_CPC_BLN,volume,2025-11-01T00:00:00Z,38324.758,top2025m,Kazakhstan - Caspian Pipeline Consortium (CPC) Blend
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:KZ_CPC_BLN,volume,2025-12-01T00:00:00Z,34038.9,top2025m,Kazakhstan - Caspian Pipeline Consortium (CPC) Blend
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-01-01T00:00:00Z,317806.659,tot2025m,TOTAL
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-02-01T00:00:00Z,277297.915,tot2025m,TOTAL
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-03-01T00:00:00Z,302765.848,tot2025m,TOTAL
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-04-01T00:00:00Z,289309.639,tot2025m,TOTAL
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-05-01T00:00:00Z,312938.729,tot2025m,TOTAL
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-06-01T00:00:00Z,298864.775,tot2025m,TOTAL
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-07-01T00:00:00Z,327978.107,tot2025m,TOTAL
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-08-01T00:00:00Z,330551.393,tot2025m,TOTAL
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-09-01T00:00:00Z,317315.911,tot2025m,TOTAL
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-11-01T00:00:00Z,296363.728,tot2025m,TOTAL
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-12-01T00:00:00Z,318741.065,tot2025m,TOTAL

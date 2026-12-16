@@ -1,5 +1,5 @@
 # Chain 920, q561: How much solar and wind power did California's grid turn away in 2026, against five years ago?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:23:39Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
 # Careful: CAISO, wind and solar curtailment, its day rows (MWh a Pacific day, every day held, zero included; they equal the sums of the five-minute rows to 2025 and of the hourly rows by reason from 2026, which are not added again): 1 January to 3 December 2026, the newest day held, against the same days of 2021; whole years 2019 to 2025. Curtailment is what the grid turned down, for congestion or oversupply; the table does not say which plants.
 # caiso_curtailment_intervals: Retrieved: 20261204T182855Z (UTC) by warehouse/connectors/caiso_curtailment_intervals.py
 # caiso_curtailment_intervals: Source: caiso:production_curtailments California ISO, Production and curtailments data (5-minute), https://www.caiso.com/library/production-curtailments-data; 0 workbooks

@@ -1,5 +1,5 @@
 # Chain 920, q574: How much wind and solar capacity has Canada built, against ten years ago?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:23:40Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
 # Careful: Statistics Canada 25-10-0022-01, installed generating capacity, all classes of producer, Canada, MW: wind power turbines, solar power and the total, 2025 and 2015. Capacity installed, not power made.
 # statcan_generating_capacity_annual: Retrieved: 20261024T112258Z (UTC) by warehouse/connectors/statcan_generating_capacity.py; the file retrieved 2026-10-24T11:01:55Z
 # statcan_generating_capacity_annual: Source: statcan:25-10-0022-01 Statistics Canada, Table 25-10-0022-01, Installed plants, annual generating capacity by type of electricity generation, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002201

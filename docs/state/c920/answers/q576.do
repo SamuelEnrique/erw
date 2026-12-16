@@ -51,3 +51,18 @@ display "unnamed_share_pct_2021 = " %20.6f f12
 quietly summarize value if role == "tot2025"
 scalar f13 = r(N)
 display "months_2025 = " %20.6f f13
+* f14 = months_2021; expected 11.0
+quietly summarize value if role == "tot2021"
+scalar f14 = r(N)
+display "months_2021 = " %20.6f f14
+* f15 = top_kbbl_2025_months_of_2021; expected 401409.99
+quietly summarize value if role == "top2025m"
+scalar f15 = r(sum)
+display "top_kbbl_2025_months_of_2021 = " %20.6f f15
+* f16 = total_kbbl_2025_months_of_2021; expected 3389933.769
+quietly summarize value if role == "tot2025m"
+scalar f16 = r(sum)
+display "total_kbbl_2025_months_of_2021 = " %20.6f f16
+* f17 = top_share_pct_2025_months_of_2021; expected 11.841233999046901
+scalar f17 = f15/f16*100
+display "top_share_pct_2025_months_of_2021 = " %20.6f f17

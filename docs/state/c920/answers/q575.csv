@@ -1,5 +1,5 @@
 # Chain 920, q575: Which American utility sold the most electricity in 2025, and how much of the country's total?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:23:40Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
 # Careful: Refused in part: the country's total is not in the table held (EIA's state and US totals, and its estimate for utilities outside the monthly sample, are not taken). Held: EIA-861M, each sampled utility's total retail sales, MWh, the twelve months of 2025, summed over its states; every ownership but 'Behind the Meter' (owners of panels at customers' premises). The monthly form gives a utility's bundled sales: power it delivers for others to sell is not counted.
 # eia861m_utility_sales_monthly: Retrieved: 20261023T001808Z (UTC) by warehouse/connectors/eia861m_sales.py; files' Last-Modified 2017: Tue, 29 Jan 2019 17:09:19 GMT; 2018: Tue, 29 Oct 2019 13:27:31 GMT; 2019: Thu, 29 Oct 2020 17:20:25 GMT; 2020: Mon, 29 Nov 2021 19:11:20 GMT; 2021: Wed, 23 Nov 2022 16:44:36 GMT; 2022: Wed, 01 Nov 2023 13:37:25 GMT; 2023: Mon, 25 Nov 2024 18:08:15 GMT; 2024: Mon, 27 Oct 2025 14:30:51 GMT; 2025:
 # eia861m_utility_sales_monthly: Source: eia:eia861m U.S. Energy Information Administration, Form EIA-861M, sales to ultimate customers, https://www.eia.gov/electricity/data/eia861m/

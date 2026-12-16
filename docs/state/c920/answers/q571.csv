@@ -1,5 +1,5 @@
 # Chain 920, q571: What is waiting to connect to the grid of the central plains (the Southwest Power Pool): batteries, solar, wind or gas?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:23:40Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
 # Careful: SPP's interconnection queue as the ERW last read it (7 December 2026), active positions only (withdrawn, completed, suspended and the 34 with no status left out), MW by the ISO's own fuel and technology words: battery, hybrid (solar or wind with storage, mostly), solar, wind, thermal (gas in all but one coal and two diesel positions). A position is a request, not a plant.
 # spp_interconnection_queue: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261207T161138Z-github (2026-12-07T16:11:38Z); that run's own header of the table follows
 # spp_interconnection_queue: Retrieved: 20261207T145333Z (UTC) by warehouse/connectors/iso_queues.py via gridstatus 0.36.0 SPP.get_interconnection_queue
