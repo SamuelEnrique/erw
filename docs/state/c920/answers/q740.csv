@@ -1,0 +1,58 @@
+# Chain 920, q740: Which state has the most power from small generators that are not net metered, and of what kind?
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Careful: Answered in part: EIA-861's distributed generation not net metered, the utilities' own rows for 2025 (the state-level sheets of 2023 on are not in the table), capacity in MW by state and technology.
+# eia861_distributed_generation: Retrieved: 20261023T053132Z (UTC) by warehouse/connectors/eia861_distributed_generation.py (the zips as saved by earlier runs)
+# eia861_distributed_generation: Source: eia:eia861:distributed_generation U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Non_Net_Metering_Distributed_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_distributed_generation: File holds 179161 rows, one snapshot; the previous file held 179161 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_distributed_generation,state:AK,total_capacity_total,2025-01-01T00:00:00Z,42.143,tot,AK
+eia861_distributed_generation,state:AL,total_capacity_total,2025-01-01T00:00:00Z,21.436,tot,AL
+eia861_distributed_generation,state:AR,total_capacity_total,2025-01-01T00:00:00Z,27.791,tot,AR
+eia861_distributed_generation,state:AS,total_capacity_total,2025-01-01T00:00:00Z,4.679,tot,AS
+eia861_distributed_generation,state:AZ,total_capacity_total,2025-01-01T00:00:00Z,10.450000000000001,tot,AZ
+eia861_distributed_generation,state:CA,total_capacity_total,2025-01-01T00:00:00Z,743.563,tot,CA
+eia861_distributed_generation,state:CO,total_capacity_total,2025-01-01T00:00:00Z,26.267,tot,CO
+eia861_distributed_generation,state:CT,total_capacity_total,2025-01-01T00:00:00Z,119.318,tot,CT
+eia861_distributed_generation,state:FL,total_capacity_total,2025-01-01T00:00:00Z,511.151,tot,FL
+eia861_distributed_generation,state:GA,total_capacity_total,2025-01-01T00:00:00Z,428.902,tot,GA
+eia861_distributed_generation,state:HI,total_capacity_total,2025-01-01T00:00:00Z,368.572,tot,HI
+eia861_distributed_generation,state:IA,total_capacity_total,2025-01-01T00:00:00Z,81.988,tot,IA
+eia861_distributed_generation,state:ID,total_capacity_total,2025-01-01T00:00:00Z,11.865,tot,ID
+eia861_distributed_generation,state:IL,total_capacity_total,2025-01-01T00:00:00Z,58.954,tot,IL
+eia861_distributed_generation,state:IN,total_capacity_total,2025-01-01T00:00:00Z,53.427,tot,IN
+eia861_distributed_generation,state:KS,total_capacity_total,2025-01-01T00:00:00Z,25.125999999999998,tot,KS
+eia861_distributed_generation,state:KY,total_capacity_total,2025-01-01T00:00:00Z,38.589,tot,KY
+eia861_distributed_generation,state:LA,total_capacity_total,2025-01-01T00:00:00Z,5.177,tot,LA
+eia861_distributed_generation,state:MA,total_capacity_total,2025-01-01T00:00:00Z,295.347,tot,MA
+eia861_distributed_generation,state:MD,total_capacity_total,2025-01-01T00:00:00Z,0.5,tot,MD
+eia861_distributed_generation,state:MI,total_capacity_total,2025-01-01T00:00:00Z,69.027,tot,MI
+eia861_distributed_generation,state:MN,total_capacity_total,2025-01-01T00:00:00Z,49.231,tot,MN
+eia861_distributed_generation,state:MO,total_capacity_total,2025-01-01T00:00:00Z,43.083,tot,MO
+eia861_distributed_generation,state:MS,total_capacity_total,2025-01-01T00:00:00Z,9.770999999999999,tot,MS
+eia861_distributed_generation,state:MT,total_capacity_total,2025-01-01T00:00:00Z,6.504,tot,MT
+eia861_distributed_generation,state:NC,total_capacity_total,2025-01-01T00:00:00Z,244.32500000000002,tot,NC
+eia861_distributed_generation,state:ND,total_capacity_total,2025-01-01T00:00:00Z,1.852,tot,ND
+eia861_distributed_generation,state:NE,total_capacity_total,2025-01-01T00:00:00Z,25.533,tot,NE
+eia861_distributed_generation,state:NH,total_capacity_total,2025-01-01T00:00:00Z,6.97,tot,NH
+eia861_distributed_generation,state:NJ,total_capacity_total,2025-01-01T00:00:00Z,45.382999999999996,tot,NJ
+eia861_distributed_generation,state:NM,total_capacity_total,2025-01-01T00:00:00Z,0.798,tot,NM
+eia861_distributed_generation,state:NV,total_capacity_total,2025-01-01T00:00:00Z,1.21,tot,NV
+eia861_distributed_generation,state:NY,total_capacity_total,2025-01-01T00:00:00Z,138.89800000000002,tot,NY
+eia861_distributed_generation,state:OH,total_capacity_total,2025-01-01T00:00:00Z,8.027000000000001,tot,OH
+eia861_distributed_generation,state:OK,total_capacity_total,2025-01-01T00:00:00Z,8.158,tot,OK
+eia861_distributed_generation,state:OR,total_capacity_total,2025-01-01T00:00:00Z,71.303,tot,OR
+eia861_distributed_generation,state:PA,total_capacity_total,2025-01-01T00:00:00Z,1.355,tot,PA
+eia861_distributed_generation,state:PR,total_capacity_total,2025-01-01T00:00:00Z,33.963,tot,PR
+eia861_distributed_generation,state:RI,total_capacity_total,2025-01-01T00:00:00Z,107.256,tot,RI
+eia861_distributed_generation,state:SC,total_capacity_total,2025-01-01T00:00:00Z,67.039,tot,SC
+eia861_distributed_generation,state:SD,total_capacity_total,2025-01-01T00:00:00Z,18.028000000000002,tot,SD
+eia861_distributed_generation,state:TN,total_capacity_total,2025-01-01T00:00:00Z,59.688,tot,TN
+eia861_distributed_generation,state:TX,total_capacity_total,2025-01-01T00:00:00Z,2711.36,tot,TX
+eia861_distributed_generation,state:UT,total_capacity_total,2025-01-01T00:00:00Z,7.86,tot,UT
+eia861_distributed_generation,state:VA,total_capacity_total,2025-01-01T00:00:00Z,16.728,tot,VA
+eia861_distributed_generation,state:VI,total_capacity_total,2025-01-01T00:00:00Z,0.224,tot,VI
+eia861_distributed_generation,state:VT,total_capacity_total,2025-01-01T00:00:00Z,63.266999999999996,tot,VT
+eia861_distributed_generation,state:WA,total_capacity_total,2025-01-01T00:00:00Z,144.514,tot,WA
+eia861_distributed_generation,state:WI,total_capacity_total,2025-01-01T00:00:00Z,83.412,tot,WI
+eia861_distributed_generation,state:WV,total_capacity_total,2025-01-01T00:00:00Z,0.315,tot,WV
+eia861_distributed_generation,state:WY,total_capacity_total,2025-01-01T00:00:00Z,2.161,tot,WY

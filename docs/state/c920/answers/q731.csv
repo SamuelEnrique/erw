@@ -1,0 +1,7 @@
+# Chain 920, q731: How far off was the ERW's own forecast of demand on Thanksgiving and Christmas Day, against ordinary days?
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Careful: Refused as asked: the backtest table holds the ERW's forecasts and their bands (x_lo, x_hi), not the demand that happened, so no error is measured from it.
+# predict_demand_backtest: Retrieved: 20261215T222703Z (UTC) by warehouse/predict/predict_backtest_tables.py, from runs/predict_out/predict_demand_backtest.csv (written by warehouse/predict/run.py and price_hubs.py in the data machine's daily run)
+# predict_demand_backtest: Source: erw:predict the ERW's own forecast, from public EIA-930 demand and the operators' public hub prices, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict.md
+# predict_demand_backtest: File holds 2222434 rows, one snapshot; the previous file held 2222244 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label

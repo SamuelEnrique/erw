@@ -1,0 +1,38 @@
+# Chain 920, q729: Which grid has gained the most nuclear capacity from uprates and restarts since 2015?
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Careful: Answered in part: the table does not mark a restart. Each grid's capacity in 2025 against 2015 (new reactors and closures are in it), and each reactor's rises in rated capacity (its positive capacity_change_mw), 2015 to 2026, summed by its grid.
+# nuclear_fleet_status: Retrieved: 20261215T175632Z (UTC), computed from the tables held; no request was made.
+# nuclear_fleet_status: Source: eia:nuclear-outages U.S. Energy Information Administration, Status of U.S. Nuclear Outages (from the NRC's power reactor status reports); EIA-860M
+# nuclear_fleet_status: File holds 15048 rows, one snapshot; the previous file held 15048 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nuclear_fleet_status,nuclear_fleet:grid:BPAT,capacity_mw,2015-01-01T00:00:00Z,1166.0,c2015,BPAT
+nuclear_fleet_status,nuclear_fleet:grid:BPAT,capacity_mw,2025-01-01T00:00:00Z,1172.0,c2025,BPAT
+nuclear_fleet_status,nuclear_fleet:grid:CISO,capacity_mw,2015-01-01T00:00:00Z,2240.0,c2015,CISO
+nuclear_fleet_status,nuclear_fleet:grid:CISO,capacity_mw,2025-01-01T00:00:00Z,2240.0,c2025,CISO
+nuclear_fleet_status,nuclear_fleet:grid:CPLE,capacity_mw,2015-01-01T00:00:00Z,3698.0,c2015,CPLE
+nuclear_fleet_status,nuclear_fleet:grid:CPLE,capacity_mw,2025-01-01T00:00:00Z,3729.9,c2025,CPLE
+nuclear_fleet_status,nuclear_fleet:grid:DUK,capacity_mw,2015-01-01T00:00:00Z,7357.7,c2015,DUK
+nuclear_fleet_status,nuclear_fleet:grid:DUK,capacity_mw,2025-01-01T00:00:00Z,7453.7,c2025,DUK
+nuclear_fleet_status,nuclear_fleet:grid:ERCO,capacity_mw,2015-01-01T00:00:00Z,5020.0,c2015,ERCO
+nuclear_fleet_status,nuclear_fleet:grid:ERCO,capacity_mw,2025-01-01T00:00:00Z,5120.0,c2025,ERCO
+nuclear_fleet_status,nuclear_fleet:grid:FPL,capacity_mw,2015-01-01T00:00:00Z,3665.0,c2015,FPL
+nuclear_fleet_status,nuclear_fleet:grid:FPL,capacity_mw,2025-01-01T00:00:00Z,3737.0,c2025,FPL
+nuclear_fleet_status,nuclear_fleet:grid:ISNE,capacity_mw,2015-01-01T00:00:00Z,3350.4,c2015,ISNE
+nuclear_fleet_status,nuclear_fleet:grid:ISNE,capacity_mw,2025-01-01T00:00:00Z,3370.8,c2025,ISNE
+nuclear_fleet_status,nuclear_fleet:grid:MISO,capacity_mw,2015-01-01T00:00:00Z,11686.6,c2015,MISO
+nuclear_fleet_status,nuclear_fleet:grid:MISO,capacity_mw,2025-01-01T00:00:00Z,11781.6,c2025,MISO
+nuclear_fleet_status,nuclear_fleet:grid:NYIS,capacity_mw,2015-01-01T00:00:00Z,3374.3,c2015,NYIS
+nuclear_fleet_status,nuclear_fleet:grid:NYIS,capacity_mw,2025-01-01T00:00:00Z,3354.6,c2025,NYIS
+nuclear_fleet_status,nuclear_fleet:grid:PJM,capacity_mw,2015-01-01T00:00:00Z,34297.2,c2015,PJM
+nuclear_fleet_status,nuclear_fleet:grid:PJM,capacity_mw,2025-01-01T00:00:00Z,33723.1,c2025,PJM
+nuclear_fleet_status,nuclear_fleet:grid:SCEG,capacity_mw,2015-01-01T00:00:00Z,992.0,c2015,SCEG
+nuclear_fleet_status,nuclear_fleet:grid:SCEG,capacity_mw,2025-01-01T00:00:00Z,999.3,c2025,SCEG
+nuclear_fleet_status,nuclear_fleet:grid:SOCO,capacity_mw,2015-01-01T00:00:00Z,5818.0,c2015,SOCO
+nuclear_fleet_status,nuclear_fleet:grid:SOCO,capacity_mw,2025-01-01T00:00:00Z,8080.0,c2025,SOCO
+nuclear_fleet_status,nuclear_fleet:grid:SRP,capacity_mw,2015-01-01T00:00:00Z,4003.0,c2015,SRP
+nuclear_fleet_status,nuclear_fleet:grid:SRP,capacity_mw,2025-01-01T00:00:00Z,4003.0,c2025,SRP
+nuclear_fleet_status,nuclear_fleet:grid:SWPP,capacity_mw,2015-01-01T00:00:00Z,1969.0,c2015,SWPP
+nuclear_fleet_status,nuclear_fleet:grid:SWPP,capacity_mw,2025-01-01T00:00:00Z,2023.5,c2025,SWPP
+nuclear_fleet_status,nuclear_fleet:grid:TVA,capacity_mw,2015-01-01T00:00:00Z,8076.6,c2015,TVA
+nuclear_fleet_status,nuclear_fleet:grid:TVA,capacity_mw,2025-01-01T00:00:00Z,8431.3,c2025,TVA
+nuclear_fleet_status,nuclear_fleet:grid:none,capacity_mw,2015-01-01T00:00:00Z,4493.4,c2015,none

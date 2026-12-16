@@ -1,0 +1,21 @@
+# Chain 920, q721: Which grid leaned most on its neighbours' power last December, and is that the same grid as in July?
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Careful: Answered in part. A share of demand is held for the seven ISO grids only (CISO, ERCO, ISNE, MISO, NYIS, PJM, SWPP): their net imports from their neighbours (the sum over the pairs, EIA's Eastern days held) over their demand. Elsewhere the net imports are in MWh only. November and December 2025 are thin months for every balancing area in the table (about ten days held of each), so last December is December 2024, set against July 2025.
+# ba_supply_monthly: Retrieved: 20261002T230348Z (UTC) by warehouse/derived/ba_supply.py
+# ba_supply_monthly: Source: erw:ba_supply ERW derived table, who supplies a grid (docs/methods/grid_network.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_network.md
+# ba_supply_monthly: File holds 158503 rows, 2019-01-01T00:00:00Z to 2026-09-01T00:00:00Z, rewritten by this run.
+table,entity,variable,ts_utc,value,role,label
+ba_supply_monthly,eia930:SWPP,net_import_pairs_share_pct,2024-12-01T00:00:00Z,-0.3613,sh202412,SWPP
+ba_supply_monthly,eia930:PJM,net_import_pairs_share_pct,2025-07-01T00:00:00Z,-4.5175,sh202507,PJM
+ba_supply_monthly,eia930:CISO,net_import_pairs_share_pct,2024-12-01T00:00:00Z,25.3942,sh202412,CISO
+ba_supply_monthly,eia930:PJM,net_import_pairs_share_pct,2024-12-01T00:00:00Z,-3.7686,sh202412,PJM
+ba_supply_monthly,eia930:CISO,net_import_pairs_share_pct,2025-07-01T00:00:00Z,9.5664,sh202507,CISO
+ba_supply_monthly,eia930:SWPP,net_import_pairs_share_pct,2025-07-01T00:00:00Z,-1.185,sh202507,SWPP
+ba_supply_monthly,eia930:MISO,net_import_pairs_share_pct,2025-07-01T00:00:00Z,3.5725,sh202507,MISO
+ba_supply_monthly,eia930:NYIS,net_import_pairs_share_pct,2025-07-01T00:00:00Z,13.1381,sh202507,NYIS
+ba_supply_monthly,eia930:ERCO,net_import_pairs_share_pct,2025-07-01T00:00:00Z,0.069,sh202507,ERCO
+ba_supply_monthly,eia930:MISO,net_import_pairs_share_pct,2024-12-01T00:00:00Z,1.3952,sh202412,MISO
+ba_supply_monthly,eia930:ERCO,net_import_pairs_share_pct,2024-12-01T00:00:00Z,0.0744,sh202412,ERCO
+ba_supply_monthly,eia930:NYIS,net_import_pairs_share_pct,2024-12-01T00:00:00Z,11.811,sh202412,NYIS
+ba_supply_monthly,eia930:ISNE,net_import_pairs_share_pct,2025-07-01T00:00:00Z,3.7809,sh202507,ISNE
+ba_supply_monthly,eia930:ISNE,net_import_pairs_share_pct,2024-12-01T00:00:00Z,19.0789,sh202412,ISNE
