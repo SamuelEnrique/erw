@@ -1,0 +1,35 @@
+# Chain 920, q692: How much reserve power did the central plains' grid buy in 2026, against 2025?
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T13:30:27Z
+# Careful: SPP's day-ahead market, the operating reserves cleared, MW for each hour, summed over the Central days of 1 January to 4 October (the newest day held) of each year, SPP's own region only (SWPW, in the files from 1 April 2026, apart). Rows: each product's sums.
+# spp_as_quantities: Retrieved: 20261004T113434Z (UTC) by warehouse/connectors/spp_as_quantities.py
+# spp_as_quantities: Source: spp:DA-MC SPP, Day-Ahead Market Clearing (operating reserve cleared, by hour), https://portal.spp.org/pages/market-clearing
+# spp_as_quantities: File holds 159768 rows, 2024-09-01T05:00:00Z to 2026-10-05T04:00:00Z. This run wrote 159768 rows: 159768 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+spp_as_quantities,spp:SPP,quantity_mw_dam_rampdn,2025-01-01T00:00:00Z,3656604.0,rampdn_2025,"2025, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_rampdn,2026-01-01T00:00:00Z,3999733.0,rampdn_2026,"2026, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_rampup,2025-01-01T00:00:00Z,3821056.0,rampup_2025,"2025, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_rampup,2026-01-01T00:00:00Z,4161959.0,rampup_2026,"2026, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_regdn,2025-01-01T00:00:00Z,2914020.0,regdn_2025,"2025, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_regdn,2026-01-01T00:00:00Z,3123782.0,regdn_2026,"2026, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-01-01T00:00:00Z,3289896.0,regup_2025,"2025, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-01-01T00:00:00Z,3224945.0,regup_2026,"2026, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_spin,2025-01-01T00:00:00Z,4428455.0,spin_2025,"2025, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_spin,2026-01-01T00:00:00Z,4519293.0,spin_2026,"2026, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_supp,2025-01-01T00:00:00Z,4706668.0,supp_2025,"2025, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_supp,2026-01-01T00:00:00Z,4640988.0,supp_2026,"2026, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_uncup,2025-01-01T00:00:00Z,5425772.0,uncup_2025,"2025, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_uncup,2026-01-01T00:00:00Z,6179549.0,uncup_2026,"2026, 1 January to 4 October"
+spp_as_quantities,spp:SPP,quantity_mw_dam_rampdn,2025-01-01T00:00:00Z,3656604.0,all_2025,2025
+spp_as_quantities,spp:SPP,quantity_mw_dam_rampdn,2026-01-01T00:00:00Z,3999733.0,all_2026,2026
+spp_as_quantities,spp:SPP,quantity_mw_dam_rampup,2025-01-01T00:00:00Z,3821056.0,all_2025,2025
+spp_as_quantities,spp:SPP,quantity_mw_dam_rampup,2026-01-01T00:00:00Z,4161959.0,all_2026,2026
+spp_as_quantities,spp:SPP,quantity_mw_dam_regdn,2025-01-01T00:00:00Z,2914020.0,all_2025,2025
+spp_as_quantities,spp:SPP,quantity_mw_dam_regdn,2026-01-01T00:00:00Z,3123782.0,all_2026,2026
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-01-01T00:00:00Z,3289896.0,all_2025,2025
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-01-01T00:00:00Z,3224945.0,all_2026,2026
+spp_as_quantities,spp:SPP,quantity_mw_dam_spin,2025-01-01T00:00:00Z,4428455.0,all_2025,2025
+spp_as_quantities,spp:SPP,quantity_mw_dam_spin,2026-01-01T00:00:00Z,4519293.0,all_2026,2026
+spp_as_quantities,spp:SPP,quantity_mw_dam_supp,2025-01-01T00:00:00Z,4706668.0,all_2025,2025
+spp_as_quantities,spp:SPP,quantity_mw_dam_supp,2026-01-01T00:00:00Z,4640988.0,all_2026,2026
+spp_as_quantities,spp:SPP,quantity_mw_dam_uncup,2025-01-01T00:00:00Z,5425772.0,all_2025,2025
+spp_as_quantities,spp:SPP,quantity_mw_dam_uncup,2026-01-01T00:00:00Z,6179549.0,all_2026,2026

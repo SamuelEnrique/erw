@@ -1,0 +1,11 @@
+# Chain 920, q699: How much electricity did the UK bring in from abroad in the newest quarter held, against a year earlier?
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T13:30:27Z
+# Careful: DESNZ Energy Trends table 5.1, electricity supplied: net imports, and the total of all generating companies, the newest quarter held (April to June 2026, provisional) against the same quarter of 2025.
+# desnz_uk_electricity_quarterly: Retrieved: 20261024T003727Z (UTC) by warehouse/connectors/desnz_energy_trends.py; the workbook retrieved 2026-10-24T00:35:36Z, last modified 2026-09-28T13:38:33Z
+# desnz_uk_electricity_quarterly: Source: desnz:energy_trends_5_1 UK Department for Energy Security and Net Zero, Energy Trends section 5: electricity, table ET 5.1, https://www.gov.uk/government/statistics/electricity-section-5-energy-trends
+# desnz_uk_electricity_quarterly: File holds 7862 rows, 1998-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 7862 rows: 7862 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_electricity_quarterly,desnz_et51:all_generating_companies:net_imports,supplied,2025-04-01T00:00:00Z,7382000.0,ni0,2025-04
+desnz_uk_electricity_quarterly,desnz_et51:all_generating_companies:net_imports,supplied,2026-04-01T00:00:00Z,7615000.0,ni1,2026-04
+desnz_uk_electricity_quarterly,desnz_et51:all_generating_companies:total_all_generating_companies,supplied,2025-04-01T00:00:00Z,70668700.0,tot0,2025-04
+desnz_uk_electricity_quarterly,desnz_et51:all_generating_companies:total_all_generating_companies,supplied,2026-04-01T00:00:00Z,72162900.0,tot1,2026-04

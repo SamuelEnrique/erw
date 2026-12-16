@@ -1,0 +1,27 @@
+# Chain 920, q688: In which month of 2026 did a Texas battery earn the most, and from what?
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T13:30:27Z
+# Careful: The ERW's battery revenue stack: a 2-hour battery at ERCOT's hub average, per MW of power, energy and ancillary services co-optimized; dayahead is the day-ahead schedule, foresight the upper bound with perfect foresight. Not what any battery earned.
+# battery_stack_monthly: Retrieved: 20261216T044443Z (UTC) by warehouse/derived/battery_stack.py
+# battery_stack_monthly: Source: erw:battery_stack ERW derived table, the battery revenue stack (docs/methods/battery_stack.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/battery_stack.md
+# battery_stack_monthly: File holds 11712 rows, 2018-01-01T00:00:00Z to 2026-12-01T00:00:00Z, rewritten by this run.
+table,entity,variable,ts_utc,value,role,label
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_2h_revenue_total_usd_per_mw,2026-01-01T00:00:00Z,11329.8106,dayahead_t,2026-01
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_2h_revenue_total_usd_per_mw,2026-02-01T00:00:00Z,2199.2104,dayahead_t,2026-02
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_2h_revenue_total_usd_per_mw,2026-03-01T00:00:00Z,2800.1354,dayahead_t,2026-03
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_2h_revenue_total_usd_per_mw,2026-04-01T00:00:00Z,5118.0426,dayahead_t,2026-04
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_2h_revenue_total_usd_per_mw,2026-05-01T00:00:00Z,3529.6884,dayahead_t,2026-05
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_2h_revenue_total_usd_per_mw,2026-06-01T00:00:00Z,2286.7254,dayahead_t,2026-06
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_2h_revenue_total_usd_per_mw,2026-07-01T00:00:00Z,2874.3123,dayahead_t,2026-07
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_2h_revenue_total_usd_per_mw,2026-08-01T00:00:00Z,3573.4009,dayahead_t,2026-08
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_2h_revenue_total_usd_per_mw,2026-09-01T00:00:00Z,3858.1099,dayahead_t,2026-09
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_2h_revenue_total_usd_per_mw,2026-10-01T00:00:00Z,3760.7723,dayahead_t,2026-10
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_2h_revenue_total_usd_per_mw,2026-01-01T00:00:00Z,11334.0013,foresight_t,2026-01
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_2h_revenue_total_usd_per_mw,2026-02-01T00:00:00Z,2765.878,foresight_t,2026-02
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_2h_revenue_total_usd_per_mw,2026-03-01T00:00:00Z,3980.0092,foresight_t,2026-03
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_2h_revenue_total_usd_per_mw,2026-04-01T00:00:00Z,6327.9747,foresight_t,2026-04
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_2h_revenue_total_usd_per_mw,2026-05-01T00:00:00Z,3669.1363,foresight_t,2026-05
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_2h_revenue_total_usd_per_mw,2026-06-01T00:00:00Z,2558.3953,foresight_t,2026-06
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_2h_revenue_total_usd_per_mw,2026-07-01T00:00:00Z,2688.6509,foresight_t,2026-07
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_2h_revenue_total_usd_per_mw,2026-08-01T00:00:00Z,5164.3412,foresight_t,2026-08
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_2h_revenue_total_usd_per_mw,2026-09-01T00:00:00Z,4889.0649,foresight_t,2026-09
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_2h_revenue_total_usd_per_mw,2026-10-01T00:00:00Z,4325.3552,foresight_t,2026-10

@@ -1,0 +1,12 @@
+# Chain 920, q700: How much solar capacity does Luxembourg have, against ten years ago?
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T13:30:27Z
+# Careful: STATEC, LUSTAT DF_A4201: the net maximum power (MWe) and the number of Luxembourg's solar power stations, 2024 the newest year.
+# statec_lu_power_capacity_annual: Retrieved: 20261026T015617Z (UTC) by warehouse/connectors/statec_power_capacity.py; the file retrieved 2026-10-26T01:53:49Z
+# statec_lu_power_capacity_annual: Source: statec:lustat_df_a4201 STATEC, LUSTAT, DF_A4201 Net maximum power (in MWe) and units of the power stations
+# statec_lu_power_capacity_annual: File holds 951 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statec_lu_power_capacity_annual,statec_cap:lu:l01,net_maximum_power,2024-01-01T00:00:00Z,2266.861,l01_net_maximum_power_2024,2024
+statec_lu_power_capacity_annual,statec_cap:lu:ssl03,net_maximum_power,2014-01-01T00:00:00Z,109.933,ssl03_net_maximum_power_2014,2014
+statec_lu_power_capacity_annual,statec_cap:lu:ssl03,net_maximum_power,2024-01-01T00:00:00Z,549.797,ssl03_net_maximum_power_2024,2024
+statec_lu_power_capacity_annual,statec_cap:lu:ssl03,power_stations,2014-01-01T00:00:00Z,5500.0,ssl03_power_stations_2014,2014
+statec_lu_power_capacity_annual,statec_cap:lu:ssl03,power_stations,2024-01-01T00:00:00Z,22610.0,ssl03_power_stations_2024,2024
