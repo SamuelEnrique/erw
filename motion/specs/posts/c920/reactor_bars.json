@@ -1,0 +1,135 @@
+{
+ "id": "reactor_bars",
+ "kind": "bars",
+ "title": "Days US nuclear reactors reported below full power in 2025",
+ "titleLines": 2,
+ "source": "Source: U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, via ERW (nrc_reactor_status). Each reactor's power on the morning of each report, percent of licensed power. The five reactors with the most days, and the median of the 95 reporting on 15 December 2026.",
+ "rows": [
+  {
+   "label": "",
+   "value": 365,
+   "display": "365",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Waterford 3"
+  },
+  {
+   "label": "",
+   "value": 198,
+   "display": "198",
+   "tone": "ink",
+   "tick": false,
+   "name": "Clinton"
+  },
+  {
+   "label": "",
+   "value": 191,
+   "display": "191",
+   "tone": "ink",
+   "tick": false,
+   "name": "Sequoyah 2"
+  },
+  {
+   "label": "",
+   "value": 185,
+   "display": "185",
+   "tone": "ink",
+   "tick": false,
+   "name": "Susquehanna 2"
+  },
+  {
+   "label": "",
+   "value": 157,
+   "display": "157",
+   "tone": "ink",
+   "tick": false,
+   "name": "Beaver Valley 2"
+  },
+  {
+   "label": "",
+   "value": 47,
+   "display": "47",
+   "tone": "mark",
+   "tick": false,
+   "name": "the median reactor"
+  }
+ ],
+ "yMax": 400,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 100,
+   "label": "100"
+  },
+  {
+   "v": 200,
+   "label": "200"
+  },
+  {
+   "v": 300,
+   "label": "300 days"
+  }
+ ],
+ "ref": {
+  "v": 365,
+  "label": "every day of the year"
+ },
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "days below full power:"
+ },
+ "holdRow": 0,
+ "notes": [
+  {
+   "i": 0,
+   "dx": 30,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "Waterford 3"
+   ]
+  },
+  {
+   "i": 5,
+   "dx": 0,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "the median reactor"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q777",
+  "days_below_full_power_2025": {
+   "Waterford 3": 365,
+   "Clinton": 198,
+   "Sequoyah 2": 191,
+   "Susquehanna 2": 185,
+   "Beaver Valley 2": 157
+  },
+  "median": 47
+ }
+}

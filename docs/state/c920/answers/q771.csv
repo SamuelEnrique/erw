@@ -1,5 +1,5 @@
 # Chain 920, q771: Was the week from Christmas to New Year's Day warmer in 2024 than in 2019, region by region?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
 # Careful: Each station's own local standard days, 25 December to 1 January (192 hours, the last day read from the next year's table); a region's figure is its stations' mean temperature, F, weighted by the station weights of noaa_region_stations, as q724 and q749; stations with all 192 hours used.
 # noaa_region_station_hourly_2019: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
 # noaa_region_station_hourly_2019: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database

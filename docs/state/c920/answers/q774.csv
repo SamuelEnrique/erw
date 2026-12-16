@@ -1,5 +1,5 @@
 # Chain 920, q774: Which state is split among the most electric utilities' service territories?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
 # Careful: EIA-861, 2025: the utilities whose service territory lists at least one county of the state (a utility serving several states counts in each). EIA gives no share of a county.
 # utility_service_territories: Retrieved: 20261022T094654Z (UTC) by warehouse/connectors/eia861_territories.py (the zip as saved by an earlier run: 2026-10-21T16:56:34Z)
 # utility_service_territories: Source: eia:eia861_territory U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Service_Territory_2025.xlsx), https://www.eia.gov/electricity/data/eia861/

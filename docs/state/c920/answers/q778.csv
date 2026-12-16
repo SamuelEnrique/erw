@@ -1,5 +1,5 @@
 # Chain 920, q778: Which state is home to the most of the energy companies the ERW lists, and of what kind are they?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
 # Careful: Answered in part: the location field is written as found (a state, a country, a city, 'not disclosed' or blank); a state is counted only where the field is a two-letter state code alone, and the most frequent location of any kind is given beside it. Most of the companies come from the deal tracker's deals, and their location is where a deal is.
 # energy_companies: Retrieved: 20261214T155955Z (UTC) by warehouse/companies/seed_from_deals.py (deal rows) and warehouse/thesis/build.py (researched rows)
 # energy_companies: Source: erw:thesis_builder (public web sources, each row's sources column); erw:energy_deals (the deals' stories).

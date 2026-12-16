@@ -1,5 +1,5 @@
 # Chain 920, q761: On Christmas Day 2019, which grid took in the most power from its neighbours, against its ordinary December weekdays?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
 # Careful: Each grid's net imports: minus the sum of its own interchange reports (positive: it sends power), a day's MWh on EIA's Eastern days; Christmas Day 2019 (a Wednesday) against the mean of 2 to 20 December 2019's weekdays. Grids with every pair whole (24 hours) on every day used.
 # eia930_ba_interchange_hourly_2019: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
 # eia930_ba_interchange_hourly_2019: Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py

@@ -1,0 +1,141 @@
+{
+ "id": "crosscheck_bars",
+ "kind": "bars",
+ "title": "How much less generation EIA's hourly data counts than its annual plant survey, 2025",
+ "titleLines": 3,
+ "source": "Source: EIA's Hourly Electric Grid Monitor (Form EIA-930) and Form EIA-923 via ERW (eia_annual_crosscheck_ba). EIA-930's hourly net generation summed over the year, less EIA-923's net generation of plants coded to the grid, as a percent of EIA-923's. SPP, the one grid above: 3.1% more.",
+ "rows": [
+  {
+   "label": "",
+   "value": 10.453,
+   "display": "10.5%",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "ERCOT"
+  },
+  {
+   "label": "",
+   "value": 8.718,
+   "display": "8.7%",
+   "tone": "ink",
+   "tick": false,
+   "name": "California ISO"
+  },
+  {
+   "label": "",
+   "value": 6.681,
+   "display": "6.7%",
+   "tone": "ink",
+   "tick": false,
+   "name": "MISO"
+  },
+  {
+   "label": "",
+   "value": 4.914,
+   "display": "4.9%",
+   "tone": "ink",
+   "tick": false,
+   "name": "ISO New England"
+  },
+  {
+   "label": "",
+   "value": 4.764,
+   "display": "4.8%",
+   "tone": "mark",
+   "tick": false,
+   "name": "Lower 48"
+  },
+  {
+   "label": "",
+   "value": 3.093,
+   "display": "3.1%",
+   "tone": "ink",
+   "tick": false,
+   "name": "New York ISO"
+  },
+  {
+   "label": "",
+   "value": 0.481,
+   "display": "0.5%",
+   "tone": "ink",
+   "tick": false,
+   "name": "PJM"
+  }
+ ],
+ "yMax": 12,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 4,
+   "label": "4"
+  },
+  {
+   "v": 8,
+   "label": "8"
+  },
+  {
+   "v": 12,
+   "label": "12% less"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "%",
+  "series": 0,
+  "words": "less in the hourly data:"
+ },
+ "holdRow": 0,
+ "notes": [
+  {
+   "i": 0,
+   "dx": 30,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "ERCOT"
+   ]
+  },
+  {
+   "i": 4,
+   "dx": 0,
+   "dy": -40,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "Lower 48"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q768",
+  "gap_pct_2025": {
+   "California ISO": -8.718,
+   "ERCOT": -10.453,
+   "ISO New England": -4.914,
+   "MISO": -6.681,
+   "New York ISO": -3.093,
+   "PJM": -0.481,
+   "SPP": 3.054,
+   "Lower 48": -4.764
+  }
+ }
+}

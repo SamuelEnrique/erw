@@ -1,5 +1,5 @@
 # Chain 920, q762: In December 2020, the first winter of the pandemic, did the grids trade more or less power with each other than in December 2021?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
 # Careful: The power traded: each hour's flow in either direction, summed over the pairs (each read from the report of the grid whose code sorts first), UTC months; pairs with all 744 hours of December in both years.
 # eia930_ba_interchange_hourly_2020: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
 # eia930_ba_interchange_hourly_2020: Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py

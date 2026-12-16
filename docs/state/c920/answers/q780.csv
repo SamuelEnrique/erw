@@ -1,5 +1,5 @@
 # Chain 920, q780: Which source has the most known data faults the ERW records?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
 # Careful: The ERW's register of faults found in its sources' data (30 faults, 16 November 2026), counted by publisher as the register names it; a fault is one the ERW found, not every fault a source has.
 # known_data_faults: Retrieved: 20261116T204930Z (UTC) by warehouse/derived/data_faults.py
 # known_data_faults: Source: erw:known_data_faults the ERW's register of faults found in its sources' data (warehouse/faults/faults.yaml), each entry naming where it is recorded

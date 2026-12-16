@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T17:53:49Z",
+ "built": "2026-12-16T17:57:35Z",
  "tables": {
   "eia930_ba_interchange_hourly_2019": [
    "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",

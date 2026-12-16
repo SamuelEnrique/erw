@@ -147,6 +147,9 @@ def main():
             o = ev[(ev.x_event == e) & (ev.x_role != "event") & (ev.entity == p)].value.abs()
             set_("q763", f, f"rank{i}_{e}", p.split(":", 1)[1]); set_("q763", f, f"rank{i}_mwh_{e}", float(x[p]))
             set_("q763", f, f"rank{i}_other_mean_mwh_{e}", float(o.mean()))
+            t0 = ev[(ev.x_event == e) & (ev.x_role == "event") & (ev.entity == p)].ts_utc.iloc[0]
+            rows.append(row(T, p, "interchange_mwh_event_rank", t0, float(x[p]), f"{e}_rank", f"{e} rank {i}"))
+            rows.append(row(T, p, "interchange_mwh_other_years_mean", t0, float(o.mean()), f"{e}_rank_other", f"{e} rank {i}"))
         t = x.index[0]
         for _, r in ev[(ev.x_event == e) & (ev.entity == t)].iterrows():
             set_("q763", f, f"top_year_{r.x_year}_mwh_{e}", float(abs(r.value)))
@@ -402,6 +405,7 @@ def main():
         set_("q777", f, f"w3_at100_{y}", int((x == 100).sum())); set_("q777", f, f"w3_running_median_{y}", float(on.median()) if len(on) else 0.0)
         rows.append(row(T, "nrc:waterford_3", "days_below_full_power_year", f"{y}-01-01T00:00:00Z", int((x < 100).sum()), "n", f"Waterford 3 {y}"))
         rows.append(row(T, "nrc:waterford_3", "median_power_running_days_year", f"{y}-01-01T00:00:00Z", float(on.median()) if len(on) else 0.0, "percent", f"Waterford 3 {y}"))
+        rows.append(row(T, "nrc:waterford_3", "days_at_full_power_year", f"{y}-01-01T00:00:00Z", int((x == 100).sum()), "n", f"Waterford 3 {y}"))
     set_("q777", f, "w3_last_day_at_100", w3[w3.value == 100].day.max())
     rr = w3[w3.year.isin(["2025", "2026"]) & (w3.value > 0)].value
     set_("q777", f, "w3_running_median_2025_2026", float(rr.median()))
@@ -413,6 +417,8 @@ def main():
     for i, e in enumerate(sorted(cur, key=lambda e: (-b25[e], e))[:5], 1):
         set_("q777", f, f"below100_2025_rank{i}", ac.loc[e, "name"]); set_("q777", f, f"below100_2025_rank{i}_days", int(b25[e]))
     set_("q777", f, "median_below100_2025", float(b25.median()))
+    for e in cur:
+        rows.append(row(T, e, "days_below_full_power_2025", "2025-01-01T00:00:00Z", int(b25[e]), "n2025", ac.loc[e, "name"]))
     A["q777"]["sentence"] = (f"{f['top']}: below full power on {f['top_days_below']:,} of {f['top_days_held']:,} days reported since 2020 ({f['top_days_zero']} of "
                              f"them at zero); the median reactor, {f['median_days_below']:.0f}.")
 

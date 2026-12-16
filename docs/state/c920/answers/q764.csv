@@ -1,5 +1,5 @@
 # Chain 920, q764: Which grid trades power with the most neighbours, and how many of its neighbours are across the border in Canada or Mexico?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
 # Careful: 2025, the latest whole year: a partner counts when the gross exchange with it over the year is above zero. Canada's grids in EIA-930: AESO, BCHA, HQT, IESO, MHEB, NBSO and SPC; Mexico's: CEN.
 # ba_trade_partners: Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py
 # ba_trade_partners: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md

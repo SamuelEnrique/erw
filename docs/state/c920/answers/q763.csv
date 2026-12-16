@@ -1,5 +1,5 @@
 # Chain 920, q763: In the winter events the ERW lists, which pair of grids carried the most power between them?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
 # Careful: The ERW's events of /events that fall in winter: Winter Storm Uri (2021), Elliott (2022) and the cold of 2025 and 2026. Each pair of balancing authorities' net interchange over the event's window, MWh, as interchange_pairs gives it (either direction); beside it, the same pair's mean over the same calendar hours of the other years held.
 # interchange_event_pairs: Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py
 # interchange_event_pairs: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md
@@ -9,6 +9,16 @@ interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_event_window,2021-02-07T
 interchange_event_pairs,eia930:MISO-TVA,interchange_mwh_event_window,2022-12-19T05:00:00Z,919181.0,elliott_2022,elliott_2022
 interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_event_window,2025-01-17T05:00:00Z,857220.5,cold_2025,cold_2025
 interchange_event_pairs,eia930:AZPS-SRP,interchange_mwh_event_window,2026-01-23T05:00:00Z,743693.0,cold_2026,cold_2026
+interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_event_rank,2021-02-07T05:00:00Z,2922539.0,uri_2021_rank,uri_2021 rank 1
+interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_other_years_mean,2021-02-07T05:00:00Z,1685404.2857142857,uri_2021_rank_other,uri_2021 rank 1
+interchange_event_pairs,eia930:BPAT-PSEI,interchange_mwh_event_rank,2021-02-07T05:00:00Z,1133791.5,uri_2021_rank,uri_2021 rank 2
+interchange_event_pairs,eia930:BPAT-PSEI,interchange_mwh_other_years_mean,2021-02-07T05:00:00Z,1085278.857142857,uri_2021_rank_other,uri_2021 rank 2
+interchange_event_pairs,eia930:AZPS-SRP,interchange_mwh_event_rank,2021-02-07T05:00:00Z,1124367.0,uri_2021_rank,uri_2021 rank 3
+interchange_event_pairs,eia930:AZPS-SRP,interchange_mwh_other_years_mean,2021-02-07T05:00:00Z,1146480.7142857143,uri_2021_rank_other,uri_2021 rank 3
+interchange_event_pairs,eia930:NYIS-PJM,interchange_mwh_event_rank,2021-02-07T05:00:00Z,1076576.0,uri_2021_rank,uri_2021 rank 4
+interchange_event_pairs,eia930:NYIS-PJM,interchange_mwh_other_years_mean,2021-02-07T05:00:00Z,923872.6428571428,uri_2021_rank_other,uri_2021 rank 4
+interchange_event_pairs,eia930:BPAT-PGE,interchange_mwh_event_rank,2021-02-07T05:00:00Z,790800.0,uri_2021_rank,uri_2021 rank 5
+interchange_event_pairs,eia930:BPAT-PGE,interchange_mwh_other_years_mean,2021-02-07T05:00:00Z,801312.7142857143,uri_2021_rank_other,uri_2021 rank 5
 interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_window_by_year,2019-02-07T05:00:00Z,674626.0,uri_2021,uri_2021 2019
 interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_window_by_year,2020-02-07T05:00:00Z,2142009.5,uri_2021,uri_2021 2020
 interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_window_by_year,2021-02-07T05:00:00Z,2922539.0,uri_2021,uri_2021 2021
@@ -17,6 +27,16 @@ interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_window_by_year,2023-02-0
 interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_window_by_year,2024-02-07T05:00:00Z,2423518.0,uri_2021,uri_2021 2024
 interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_window_by_year,2025-02-07T05:00:00Z,1536730.0,uri_2021,uri_2021 2025
 interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_window_by_year,2026-02-07T05:00:00Z,505200.5,uri_2021,uri_2021 2026
+interchange_event_pairs,eia930:MISO-TVA,interchange_mwh_event_rank,2022-12-19T05:00:00Z,919181.0,elliott_2022_rank,elliott_2022 rank 1
+interchange_event_pairs,eia930:MISO-TVA,interchange_mwh_other_years_mean,2022-12-19T05:00:00Z,431731.14285714284,elliott_2022_rank_other,elliott_2022 rank 1
+interchange_event_pairs,eia930:AZPS-SRP,interchange_mwh_event_rank,2022-12-19T05:00:00Z,813506.5,elliott_2022_rank,elliott_2022 rank 2
+interchange_event_pairs,eia930:AZPS-SRP,interchange_mwh_other_years_mean,2022-12-19T05:00:00Z,722831.4285714285,elliott_2022_rank_other,elliott_2022 rank 2
+interchange_event_pairs,eia930:BPAT-PSEI,interchange_mwh_event_rank,2022-12-19T05:00:00Z,732665.0,elliott_2022_rank,elliott_2022 rank 3
+interchange_event_pairs,eia930:BPAT-PSEI,interchange_mwh_other_years_mean,2022-12-19T05:00:00Z,609643.7857142857,elliott_2022_rank_other,elliott_2022 rank 3
+interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_event_rank,2022-12-19T05:00:00Z,590937.5,elliott_2022_rank,elliott_2022 rank 4
+interchange_event_pairs,eia930:MISO-PJM,interchange_mwh_other_years_mean,2022-12-19T05:00:00Z,819860.6428571428,elliott_2022_rank_other,elliott_2022 rank 4
+interchange_event_pairs,eia930:BPAT-PGE,interchange_mwh_event_rank,2022-12-19T05:00:00Z,542104.5,elliott_2022_rank,elliott_2022 rank 5
+interchange_event_pairs,eia930:BPAT-PGE,interchange_mwh_other_years_mean,2022-12-19T05:00:00Z,468259.0,elliott_2022_rank_other,elliott_2022 rank 5
 interchange_event_pairs,eia930:MISO-TVA,interchange_mwh_window_by_year,2018-12-19T05:00:00Z,223220.0,elliott_2022,elliott_2022 2018
 interchange_event_pairs,eia930:MISO-TVA,interchange_mwh_window_by_year,2019-12-19T05:00:00Z,481206.5,elliott_2022,elliott_2022 2019
 interchange_event_pairs,eia930:MISO-TVA,interchange_mwh_window_by_year,2020-12-19T05:00:00Z,306676.0,elliott_2022,elliott_2022 2020

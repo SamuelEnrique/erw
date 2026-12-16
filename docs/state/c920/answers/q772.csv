@@ -1,5 +1,5 @@
 # Chain 920, q772: In which months does the ERW's model of California's Flex Alerts put the risk highest, and is December ever among them?
-# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:53:49Z
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
 # Careful: Refused as asked: the table holds a summer demand model's coefficients (with terms for June to October) and the alert days' estimated demand reduction; it gives no risk of an alert by month. December is in none of its terms.
 # flex_alert_model: Retrieved: 20261130T055245Z (UTC) by warehouse/derived/flex_alert_scorecard.py
 # flex_alert_model: Source: erw:flex_alert_scorecard ERW derived table, Flex Alert scorecard method (docs/methods/flex_alert_scorecard.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/flex_alert_scorecard.md
