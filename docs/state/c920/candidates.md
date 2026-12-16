@@ -2850,7 +2850,7 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y50.md`. The round is 
 - **Why now:** the turn of the year; the reviews of federal leasing and of the Permian's year.
 - **Source line:** US Office of Natural Resources Revenue, monthly revenue data, via ERW (onrr_revenue_monthly). Federal land and offshore; oil, gas, gas liquids and leases not yet producing; dollars of each year.
 - **Be careful about:**
-  - Revenue is booked when ONRR receives it, not when the oil is produced.
+  - Revenue is counted in the month ONRR collects it (the table's own description), not the month the oil and gas were produced.
   - Native American land is left out.
   - The table names counties, not the sale or the bidders.
   - August 2026 is the newest month held.
