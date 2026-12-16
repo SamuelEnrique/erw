@@ -1,0 +1,164 @@
+ok   ireland: 2020 to 2024: said (2020, 2024), figure (2020, 2024)
+ok   ireland: share 2020 as route 1: said 10.525382078845368, figure 10.525382078845368
+ok   ireland: against homes 2020 as route 1: said 34.86179320219218, figure 34.86179320219218
+ok   ireland: share 2021 as route 1: said 13.355173204606782, figure 13.355173204606782
+ok   ireland: against homes 2021 as route 1: said 45.87196368496234, figure 45.87196368496234
+ok   ireland: share 2022 as route 1: said 17.335734134629487, figure 17.335734134629487
+ok   ireland: against homes 2022 as route 1: said 64.22274216122503, figure 64.22274216122503
+ok   ireland: share 2023 as route 1: said 20.023613706062452, figure 20.023613706062452
+ok   ireland: against homes 2023 as route 1: said 78.18586097058319, figure 78.18586097058319
+ok   ireland: share 2024 as route 1: said 21.17142538679623, figure 21.17142538679623
+ok   ireland: against homes 2024 as route 1: said 83.25171225083172, figure 83.25171225083172
+ok   ireland: 21.2% in 2024, 10.5% in 2020: said (21.2, 10.5), figure (21.2, 10.5)
+ok   ireland: 83% of homes: said 83, figure 83
+ok   ireland: AL share as route 1: said 0.17266497289458116, figure 0.17266497289458116
+ok   ireland: AT share as route 1: said 0.316613350249722, figure 0.316613350249722
+ok   ireland: BE share as route 1: said 1.9870507661884511, figure 1.9870507661884511
+ok   ireland: CY share as route 1: said 0.06428260144125374, figure 0.06428260144125374
+ok   ireland: CZ share as route 1: said 0.5881949337468768, figure 0.5881949337468768
+ok   ireland: DE share as route 1: said 4.207089787710249, figure 4.207089787710249
+ok   ireland: EE share as route 1: said 0.0, figure 0.0
+ok   ireland: EL share as route 1: said 0.07804828306033593, figure 0.07804828306033593
+ok   ireland: ES share as route 1: said 0.3027655931309992, figure 0.3027655931309992
+ok   ireland: FI share as route 1: said 3.060612383287257, figure 3.060612383287257
+ok   ireland: FR share as route 1: said 1.0639209322507048, figure 1.0639209322507048
+ok   ireland: HU share as route 1: said 0.22051415709039213, figure 0.22051415709039213
+ok   ireland: LT share as route 1: said 0.1490402839518936, figure 0.1490402839518936
+ok   ireland: LV share as route 1: said 0.11509439354227613, figure 0.11509439354227613
+ok   ireland: MD share as route 1: said 0.1592155947239407, figure 0.1592155947239407
+ok   ireland: ME share as route 1: said 0.06987771400049912, figure 0.06987771400049912
+ok   ireland: MK share as route 1: said 0.0, figure 0.0
+ok   ireland: NL share as route 1: said 4.681531028817372, figure 4.681531028817372
+ok   ireland: NO share as route 1: said 1.5715849523171213, figure 1.5715849523171213
+ok   ireland: PL share as route 1: said 0.298582766371001, figure 0.298582766371001
+ok   ireland: PT share as route 1: said 0.15508595602629166, figure 0.15508595602629166
+ok   ireland: RO share as route 1: said 0.0035454067269202424, figure 0.0035454067269202424
+ok   ireland: SE share as route 1: said 2.1175386474702798, figure 2.1175386474702798
+ok   ireland: SI share as route 1: said 0.09398107545733561, figure 0.09398107545733561
+ok   ireland: SK share as route 1: said 0.18813850465599857, figure 0.18813850465599857
+ok   ireland: TR share as route 1: said 0.20890685452799057, figure 0.20890685452799057
+ok   ireland: next the Netherlands at 4.7%: said ('NL', 4.7), figure ('NL', 4.7)
+ok   ireland: 27 report for 2024: said 27, figure 27
+ok   ireland: 27: said 27, figure 27
+note ireland: of the 26 others, 24 above zero; the eight largest [('NL', 4.68), ('DE', 4.21), ('FI', 3.06), ('SE', 2.12), ('BE', 1.99), ('NO', 1.57), ('FR', 1.06)]
+ok   timeprice: 2015 to 2025: said (2015, 2025, 11), figure (2015, 2025, 11)
+ok   timeprice: 2015 share as route 1: said 3.3968834140665636, figure 3.3968834140665636
+ok   timeprice: 2016 share as route 1: said 3.499982337191577, figure 3.499982337191577
+ok   timeprice: 2017 share as route 1: said 3.7975093400591615, figure 3.7975093400591615
+ok   timeprice: 2018 share as route 1: said 4.210225895718342, figure 4.210225895718342
+ok   timeprice: 2019 share as route 1: said 5.326649575405846, figure 5.326649575405846
+ok   timeprice: 2020 share as route 1: said 6.104155747809891, figure 6.104155747809891
+ok   timeprice: 2021 share as route 1: said 7.774352917140007, figure 7.774352917140007
+ok   timeprice: 2022 share as route 1: said 8.328519273045472, figure 8.328519273045472
+ok   timeprice: 2023 share as route 1: said 9.860558353882476, figure 9.860558353882476
+ok   timeprice: 2024 share as route 1: said 9.606705820082688, figure 9.606705820082688
+ok   timeprice: 2025 share as route 1: said 11.303018348053758, figure 11.303018348053758
+ok   timeprice: 16.4 million, 11.3%, 4.4 million in 2015: said (16.4, 11.3, 4.4), figure (16.4, 11.3, 4.4)
+ok   timeprice: rebates only 2.0 million in 2025: said 2.0, figure 2.0
+ok   timeprice: AK as route 1: said 0.1363308050953224, figure 0.1363308050953224
+ok   timeprice: AL as route 1: said 0.24932119542792833, figure 0.24932119542792833
+ok   timeprice: AR as route 1: said 7.815675851169682, figure 7.815675851169682
+ok   timeprice: AZ as route 1: said 37.71337360963154, figure 37.71337360963154
+ok   timeprice: CA as route 1: said 48.7081718872424, figure 48.7081718872424
+ok   timeprice: CO as route 1: said 58.21671493875484, figure 58.21671493875484
+ok   timeprice: CT as route 1: said 4.531767614468953, figure 4.531767614468953
+ok   timeprice: DC as route 1: said 0.0, figure 0.0
+ok   timeprice: DE as route 1: said 0.0012453278585030812, figure 0.0012453278585030812
+ok   timeprice: FL as route 1: said 0.08950695679763541, figure 0.08950695679763541
+ok   timeprice: GA as route 1: said 1.6809077649329283, figure 1.6809077649329283
+ok   timeprice: HI as route 1: said 4.267392837589742, figure 4.267392837589742
+ok   timeprice: IA as route 1: said 5.485533614734622, figure 5.485533614734622
+ok   timeprice: ID as route 1: said 1.1843495539633395, figure 1.1843495539633395
+ok   timeprice: IL as route 1: said 10.162778192859669, figure 10.162778192859669
+ok   timeprice: IN as route 1: said 3.8930717654293345, figure 3.8930717654293345
+ok   timeprice: KS as route 1: said 0.6989125138352345, figure 0.6989125138352345
+ok   timeprice: KY as route 1: said 0.30211605705434535, figure 0.30211605705434535
+ok   timeprice: LA as route 1: said 9.770758549796257, figure 9.770758549796257
+ok   timeprice: MA as route 1: said 0.0332969466751283, figure 0.0332969466751283
+ok   timeprice: MD as route 1: said 0.16591005611199494, figure 0.16591005611199494
+ok   timeprice: ME as route 1: said 1.3333686288214504, figure 1.3333686288214504
+ok   timeprice: MI as route 1: said 39.03457519476498, figure 39.03457519476498
+ok   timeprice: MN as route 1: said 2.9417580908757968, figure 2.9417580908757968
+ok   timeprice: MO as route 1: said 53.10557833796465, figure 53.10557833796465
+ok   timeprice: MS as route 1: said 2.157054503350182, figure 2.157054503350182
+ok   timeprice: MT as route 1: said 13.995339599035878, figure 13.995339599035878
+ok   timeprice: NC as route 1: said 4.846063568029394, figure 4.846063568029394
+ok   timeprice: ND as route 1: said 8.733499322354957, figure 8.733499322354957
+ok   timeprice: NE as route 1: said 0.04247867239406813, figure 0.04247867239406813
+ok   timeprice: NH as route 1: said 0.12444839968956277, figure 0.12444839968956277
+ok   timeprice: NJ as route 1: said 0.38026258737563895, figure 0.38026258737563895
+ok   timeprice: NM as route 1: said 1.0696325845887629, figure 1.0696325845887629
+ok   timeprice: NV as route 1: said 1.6244650100973745, figure 1.6244650100973745
+ok   timeprice: NY as route 1: said 1.761733396046651, figure 1.761733396046651
+ok   timeprice: OH as route 1: said 0.7166192542483267, figure 0.7166192542483267
+ok   timeprice: OK as route 1: said 33.09175896694195, figure 33.09175896694195
+ok   timeprice: OR as route 1: said 1.402485211699339, figure 1.402485211699339
+ok   timeprice: PA as route 1: said 0.15323419553394813, figure 0.15323419553394813
+ok   timeprice: RI as route 1: said 0.007313715367406642, figure 0.007313715367406642
+ok   timeprice: SC as route 1: said 7.655108413297887, figure 7.655108413297887
+ok   timeprice: SD as route 1: said 2.686456733517931, figure 2.686456733517931
+ok   timeprice: TN as route 1: said 0.31730080118035564, figure 0.31730080118035564
+ok   timeprice: TX as route 1: said 2.6716740939759163, figure 2.6716740939759163
+ok   timeprice: UT as route 1: said 0.40535885116154163, figure 0.40535885116154163
+ok   timeprice: VA as route 1: said 0.5942192675611078, figure 0.5942192675611078
+ok   timeprice: VT as route 1: said 2.956481716683243, figure 2.956481716683243
+ok   timeprice: WA as route 1: said 0.010094724364504943, figure 0.010094724364504943
+ok   timeprice: WI as route 1: said 1.4372102783568348, figure 1.4372102783568348
+ok   timeprice: WV as route 1: said 0.30802361129804456, figure 0.30802361129804456
+ok   timeprice: WY as route 1: said 0.2642137362659273, figure 0.2642137362659273
+ok   timeprice: Colorado 58, Missouri 53, California 49: said [('CO', 58), ('MO', 53), ('CA', 49)], figure [('CO', 58), ('MO', 53), ('CA', 49)]
+ok   timeprice: Maryland 0.2%, rebates included 69%: said (0.2, 69), figure (0.2, 69)
+note timeprice: states held 51; not held []; over 25% 6; under 1% 21
+note timeprice map: three measures proposed: (1) each state's share of homes at utilities whose programs include a price that changes, 2025; (2) the same with peak-time rebates counted; (3) the change in (1) from 2015, in points. Drawn: (1) and (2); (2) shows what the rebates add (Maryland, Delaware); (3) is the run film's measure for the country, and a state's change says less than its level where the programs began after 2015
+ok   quakes: ok 2010 as route 1: said 141, figure 141
+ok   quakes: ok 2011 as route 1: said 149, figure 149
+ok   quakes: ok 2012 as route 1: said 80, figure 80
+ok   quakes: ok 2013 as route 1: said 254, figure 254
+ok   quakes: ok 2014 as route 1: said 1883, figure 1883
+ok   quakes: ok 2015 as route 1: said 2764, figure 2764
+ok   quakes: ok 2016 as route 1: said 2003, figure 2003
+ok   quakes: ok 2017 as route 1: said 924, figure 924
+ok   quakes: ok 2018 as route 1: said 572, figure 572
+ok   quakes: ok 2019 as route 1: said 217, figure 217
+ok   quakes: ok 2020 as route 1: said 126, figure 126
+ok   quakes: ok 2021 as route 1: said 117, figure 117
+ok   quakes: ok 2022 as route 1: said 75, figure 75
+ok   quakes: ok 2023 as route 1: said 53, figure 53
+ok   quakes: ok 2024 as route 1: said 65, figure 65
+ok   quakes: ok 2025 as route 1: said 28, figure 28
+ok   quakes: te 2010 as route 1: said 17, figure 17
+ok   quakes: te 2011 as route 1: said 41, figure 41
+ok   quakes: te 2012 as route 1: said 28, figure 28
+ok   quakes: te 2013 as route 1: said 49, figure 49
+ok   quakes: te 2014 as route 1: said 37, figure 37
+ok   quakes: te 2015 as route 1: said 61, figure 61
+ok   quakes: te 2016 as route 1: said 16, figure 16
+ok   quakes: te 2017 as route 1: said 57, figure 57
+ok   quakes: te 2018 as route 1: said 103, figure 103
+ok   quakes: te 2019 as route 1: said 120, figure 120
+ok   quakes: te 2020 as route 1: said 166, figure 166
+ok   quakes: te 2021 as route 1: said 327, figure 327
+ok   quakes: te 2022 as route 1: said 456, figure 456
+ok   quakes: te 2023 as route 1: said 443, figure 443
+ok   quakes: te 2024 as route 1: said 414, figure 414
+ok   quakes: te 2025 as route 1: said 255, figure 255
+ok   quakes: nm 2010 as route 1: said 7, figure 7
+ok   quakes: nm 2011 as route 1: said 10, figure 10
+ok   quakes: nm 2012 as route 1: said 5, figure 5
+ok   quakes: nm 2013 as route 1: said 7, figure 7
+ok   quakes: nm 2014 as route 1: said 5, figure 5
+ok   quakes: nm 2015 as route 1: said 12, figure 12
+ok   quakes: nm 2016 as route 1: said 3, figure 3
+ok   quakes: nm 2017 as route 1: said 9, figure 9
+ok   quakes: nm 2018 as route 1: said 19, figure 19
+ok   quakes: nm 2019 as route 1: said 45, figure 45
+ok   quakes: nm 2020 as route 1: said 141, figure 141
+ok   quakes: nm 2021 as route 1: said 355, figure 355
+ok   quakes: nm 2022 as route 1: said 392, figure 392
+ok   quakes: nm 2023 as route 1: said 322, figure 322
+ok   quakes: nm 2024 as route 1: said 253, figure 253
+ok   quakes: nm 2025 as route 1: said 301, figure 301
+ok   quakes: Oklahoma 2,764 in 2015, 28 in 2025: said (2764, 28), figure (2764, 28)
+ok   quakes: Texas 17, 456, 255: said (17, 456, 255), figure (17, 456, 255)
+ok   quakes: to 22 October, Texas 232 against 206: said (232, 206), figure (232, 206)
+ok   quakes: New Mexico 12 in 2015, 301 in 2025: said (12, 301), figure (12, 301)
