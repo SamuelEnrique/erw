@@ -1,0 +1,5 @@
+PASS pfall_run_x.mp4  idle 0.5 s  final hold 1.5 s  empty 21%  front load 18%
+PASS pfall_map_x.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 21%
+PASS hioil_run_x.mp4  idle 0.5 s  final hold 1.5 s  empty 19%  front load 22%
+PASS hioil_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 17%  front load 39%
+4 films read, 4 pass, 0 fail

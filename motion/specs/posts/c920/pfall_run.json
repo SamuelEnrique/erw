@@ -1,0 +1,260 @@
+{
+ "id": "pfall_run",
+ "kind": "run",
+ "title": "The price of electricity on American homes' bills, 2001 to 2025: it went down only in 2002, 2016 and 2018",
+ "titleLines": 3,
+ "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), residential sector, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Each year's price: the year's spending over its sales. The price on the bill, not adjusted for inflation.",
+ "x": [
+  "2001",
+  "2002",
+  "2003",
+  "2004",
+  "2005",
+  "2006",
+  "2007",
+  "2008",
+  "2009",
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2001"
+  },
+  {
+   "i": 9,
+   "label": "2010"
+  },
+  {
+   "i": 17,
+   "label": "2018"
+  },
+  {
+   "i": 24,
+   "label": "2025"
+  }
+ ],
+ "runYMin": 6,
+ "yMax": 19,
+ "yTicks": [
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 15,
+   "label": "15"
+  }
+ ],
+ "series": [
+  {
+   "name": "",
+   "tone": "cardinal",
+   "values": [
+    8.584,
+    8.446,
+    8.72,
+    8.946,
+    9.447,
+    10.403,
+    10.651,
+    11.263,
+    11.508,
+    11.536,
+    11.717,
+    11.878,
+    12.126,
+    12.518,
+    12.651,
+    12.549,
+    12.887,
+    12.869,
+    13.014,
+    13.156,
+    13.658,
+    15.039,
+    15.999,
+    16.478,
+    17.236
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "i": 1,
+   "series": 0,
+   "text": [
+    "down in 2002"
+   ],
+   "anchor": "left",
+   "dx": 12,
+   "dy": 46,
+   "tone": "ink"
+  },
+  {
+   "i": 17,
+   "series": 0,
+   "text": [
+    "down in 2016",
+    "and in 2018,",
+    "the last fall"
+   ],
+   "anchor": "left",
+   "dx": 12,
+   "dy": 56,
+   "tone": "ink"
+  },
+  {
+   "i": 7,
+   "series": 0,
+   "text": [
+    "it went up in",
+    "21 of 24 years"
+   ],
+   "anchor": "center",
+   "dy": -120,
+   "tone": "ink"
+  },
+  {
+   "i": 0,
+   "series": 0,
+   "at": "plot",
+   "px": 0.02,
+   "py": 0.1,
+   "text": [
+    "the price on the bill,",
+    "not adjusted for inflation"
+   ],
+   "anchor": "left",
+   "tone": "ink"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "cents a kilowatt-hour on US\nhomes' bills, the year's average, in"
+ },
+ "endWords": [
+  "January to September 2026:",
+  "18.2 cents, against 17.1"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.7
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4,
+   "yMax": 18,
+   "notes": [
+    {
+     "i": 1,
+     "series": 0,
+     "text": [
+      "down in 2002"
+     ],
+     "anchor": "left",
+     "dx": 12,
+     "dy": 46,
+     "tone": "ink"
+    },
+    {
+     "i": 17,
+     "series": 0,
+     "text": [
+      "down in 2016",
+      "and in 2018,",
+      "the last fall"
+     ],
+     "anchor": "left",
+     "dx": 12,
+     "dy": 56,
+     "tone": "ink"
+    },
+    {
+     "i": 7,
+     "series": 0,
+     "text": [
+      "it went up in",
+      "21 of 24 years"
+     ],
+     "anchor": "center",
+     "dy": -120,
+     "tone": "ink"
+    },
+    {
+     "i": 0,
+     "series": 0,
+     "at": "plot",
+     "px": 0.02,
+     "py": 0.1,
+     "text": [
+      "the price on the bill, not adjusted for inflation"
+     ],
+     "anchor": "left",
+     "tone": "ink"
+    }
+   ]
+  }
+ },
+ "facts": {
+  "question": "q245",
+  "cents": {
+   "2001": 8.5837,
+   "2002": 8.4457,
+   "2003": 8.72,
+   "2004": 8.946,
+   "2005": 9.4472,
+   "2006": 10.4027,
+   "2007": 10.6511,
+   "2008": 11.263,
+   "2009": 11.5078,
+   "2010": 11.5361,
+   "2011": 11.7169,
+   "2012": 11.8785,
+   "2013": 12.1264,
+   "2014": 12.5179,
+   "2015": 12.6513,
+   "2016": 12.5489,
+   "2017": 12.8871,
+   "2018": 12.8693,
+   "2019": 13.0144,
+   "2020": 13.1558,
+   "2021": 13.6579,
+   "2022": 15.0387,
+   "2023": 15.9986,
+   "2024": 16.478,
+   "2025": 17.2356
+  },
+  "fell": [
+   2002,
+   2016,
+   2018
+  ],
+  "jan_sep": {
+   "2025": 17.1387,
+   "2026": 18.1857
+  }
+ },
+ "frames": 300
+}
