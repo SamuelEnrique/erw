@@ -1,0 +1,21 @@
+# Chain 920, q781: How much solar and wind power does California throw away in December, against April?
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Careful: CAISO's daily curtailment of solar and of wind (curtailed_solar_day_mwh and curtailed_wind_day_mwh, every reason), MWh summed over the month; 2019 to 2025, every day of each month held.
+# caiso_curtailment_intervals: Retrieved: 20261204T182855Z (UTC) by warehouse/connectors/caiso_curtailment_intervals.py
+# caiso_curtailment_intervals: Source: caiso:production_curtailments California ISO, Production and curtailments data (5-minute), https://www.caiso.com/library/production-curtailments-data; 0 workbooks
+# caiso_curtailment_intervals: Source: caiso:daily_renewable_report California ISO, Daily Renewable Report, https://www.caiso.com/library/daily-renewable-reports; 337 daily reports (0 not written)
+table,entity,variable,ts_utc,value,role,label
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2019-12-01T00:00:00Z,69313.043,dec,2019
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2019-04-01T00:00:00Z,193969.027,apr,2019
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2020-12-01T00:00:00Z,56130.640999999996,dec,2020
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2020-04-01T00:00:00Z,318443.992,apr,2020
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2021-12-01T00:00:00Z,63494.774,dec,2021
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2021-04-01T00:00:00Z,192518.997,apr,2021
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2022-12-01T00:00:00Z,16588.05,dec,2022
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2022-04-01T00:00:00Z,596175.211,apr,2022
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2023-12-01T00:00:00Z,34113.09,dec,2023
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2023-04-01T00:00:00Z,702883.248,apr,2023
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2024-12-01T00:00:00Z,22396.714,dec,2024
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2024-04-01T00:00:00Z,839582.64,apr,2024
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2025-12-01T00:00:00Z,29285.683,dec,2025
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_wind_mwh_month,2025-04-01T00:00:00Z,738184.8,apr,2025

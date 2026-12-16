@@ -1,0 +1,25 @@
+# Chain 920, q793: Which grid operator's queue of projects waiting to connect grew the most over the latest year held?
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Careful: Answered in part: Berkeley Lab's Queued Up (2026 edition) as the ERW sums it gives the MW of requests entered each year, the newest 2025, not the change in a queue's size. Nine grids (the US total left out).
+# interconnection_queue_summary: Retrieved: 20261120T113505Z (UTC) by warehouse/derived/queue_summary.py
+# interconnection_queue_summary: Source: erw:interconnection_queue_summary from lbnl:queued_up, Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics
+# interconnection_queue_summary: File holds 17296 rows, 1995-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 17296 rows: 17296 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+interconnection_queue_summary,queue:caiso:all,mw_entered,2024-01-01T00:00:00Z,0.0,2024,caiso
+interconnection_queue_summary,queue:caiso:all,mw_entered,2025-01-01T00:00:00Z,0.0,2025,caiso
+interconnection_queue_summary,queue:ercot:all,mw_entered,2024-01-01T00:00:00Z,114756.9,2024,ercot
+interconnection_queue_summary,queue:ercot:all,mw_entered,2025-01-01T00:00:00Z,106525.0,2025,ercot
+interconnection_queue_summary,queue:isone:all,mw_entered,2024-01-01T00:00:00Z,16530.2,2024,isone
+interconnection_queue_summary,queue:isone:all,mw_entered,2025-01-01T00:00:00Z,5.0,2025,isone
+interconnection_queue_summary,queue:miso:all,mw_entered,2024-01-01T00:00:00Z,141466.0,2024,miso
+interconnection_queue_summary,queue:miso:all,mw_entered,2025-01-01T00:00:00Z,143349.6,2025,miso
+interconnection_queue_summary,queue:nyiso:all,mw_entered,2024-01-01T00:00:00Z,78915.5,2024,nyiso
+interconnection_queue_summary,queue:nyiso:all,mw_entered,2025-01-01T00:00:00Z,1088.8,2025,nyiso
+interconnection_queue_summary,queue:pjm:all,mw_entered,2024-01-01T00:00:00Z,95.0,2024,pjm
+interconnection_queue_summary,queue:pjm:all,mw_entered,2025-01-01T00:00:00Z,45590.8,2025,pjm
+interconnection_queue_summary,queue:southeast:all,mw_entered,2024-01-01T00:00:00Z,67868.4,2024,southeast
+interconnection_queue_summary,queue:southeast:all,mw_entered,2025-01-01T00:00:00Z,50616.6,2025,southeast
+interconnection_queue_summary,queue:spp:all,mw_entered,2024-01-01T00:00:00Z,25533.3,2024,spp
+interconnection_queue_summary,queue:spp:all,mw_entered,2025-01-01T00:00:00Z,97803.9,2025,spp
+interconnection_queue_summary,queue:west:all,mw_entered,2024-01-01T00:00:00Z,91566.9,2024,west
+interconnection_queue_summary,queue:west:all,mw_entered,2025-01-01T00:00:00Z,105008.4,2025,west

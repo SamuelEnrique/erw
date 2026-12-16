@@ -1,0 +1,19 @@
+# Chain 920, q787: In Belgium, how much less electricity is used in the week between Christmas and New Year than in the first week of December?
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Careful: Energy-Charts' hourly load for Belgium, MW; the mean of 25 to 31 December against 1 to 7 December, Brussels days, 2020 to 2025.
+# energy_charts_belgium_hourly: Retrieved: 20261024T041237Z (UTC) by warehouse/connectors/energy_charts_belgium.py; the years retrieved 2020 2026-10-24T03:46:18Z, 2021 2026-10-24T03:46:55Z, 2022 2026-10-24T03:47:33Z, 2023 2026-10-24T03:48:10Z, 2024 2026-10-24T03:48:47Z, 2025 2026-10-24T03:46:02Z, 2026 2026-10-24T03:49:24Z
+# energy_charts_belgium_hourly: Source: energy_charts:public_power_be Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, Belgium, https://energy-charts.info/charts/power/chart.htm?l=en&c=BE
+# energy_charts_belgium_hourly: File holds 908600 rows, one snapshot; the previous file held 908600 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2020-12-01T00:00:00Z,10503.431547619048,first,2020
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2020-12-25T00:00:00Z,9244.0125,xmas,2020
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2021-12-01T00:00:00Z,10517.041071428572,first,2021
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2021-12-25T00:00:00Z,8920.965476190477,xmas,2021
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2022-12-01T00:00:00Z,10078.604761904762,first,2022
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2022-12-25T00:00:00Z,8459.739285714286,xmas,2022
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2023-12-01T00:00:00Z,10630.220238095239,first,2023
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2023-12-25T00:00:00Z,8251.793452380953,xmas,2023
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2024-12-01T00:00:00Z,9865.492857142857,first,2024
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2024-12-25T00:00:00Z,9004.698809523808,xmas,2024
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2025-12-01T00:00:00Z,9882.688095238096,first,2025
+energy_charts_belgium_hourly,energy_charts:be:load,load_mean_week,2025-12-25T00:00:00Z,9554.8125,xmas,2025

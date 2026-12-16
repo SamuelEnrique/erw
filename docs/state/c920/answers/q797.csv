@@ -1,0 +1,19 @@
+# Chain 920, q797: Which state holds the most of the energy resources the ERW maps, and of which kind are most of them?
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Careful: The table carries no state: geo is US on every row. The rows of each layer and kind.
+# resource_layer_features: Source: erw:resource_layer_features the ERW's reduction of each publisher's file (warehouse/connectors/resource_layers.py): wind_speed_100m: National Laboratory of the Rockies (NLR), until 2025 the National Renewable Energy Laboratory (NREL), https://www.nlr.gov/docs/libraries/gis/us-wind-data.zip (sha256 3c9f29dedc92e6ef8107ba0272575d255d91fee6d96a7c455c8365bbeae6d109); solar_ghi: National Labo
+# resource_layer_features: File holds 1371628 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+resource_layer_features,resource:solar_ghi,rows,,436141.0,layer,solar_ghi
+resource_layer_features,resource:solar_dni,rows,,436141.0,layer,solar_dni
+resource_layer_features,resource:wind_speed_100m,rows,,433080.0,layer,wind_speed_100m
+resource_layer_features,resource:wind_capacity_factor,rows,,56528.0,layer,wind_capacity_factor
+resource_layer_features,resource:biomass,rows,,3141.0,layer,biomass
+resource_layer_features,resource:hydropower_npd,rows,,2616.0,layer,hydropower_npd
+resource_layer_features,resource:hydropower_nsd,rows,,2027.0,layer,hydropower_nsd
+resource_layer_features,resource:geothermal_egs_favorability,rows,,1007.0,layer,geothermal_egs_favorability
+resource_layer_features,resource:coal_fields,rows,,602.0,layer,coal_fields
+resource_layer_features,resource:geothermal_hydrothermal_sites,rows,,253.0,layer,geothermal_hydrothermal_sites
+resource_layer_features,resource:oil_gas_plays,rows,,50.0,layer,oil_gas_plays
+resource_layer_features,resource:oil_gas_basins,rows,,32.0,layer,oil_gas_basins
+resource_layer_features,resource:geothermal_hydrothermal_favorability,rows,,10.0,layer,geothermal_hydrothermal_favorability

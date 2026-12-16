@@ -1,0 +1,19 @@
+# Chain 920, q786: In Ireland, which month uses the most electricity, and how far above the year's lightest month is December?
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Careful: CSO's net electricity output (not use: the table holds output), MWh a month, the mean of each calendar month over the whole years 2015 to 2025.
+# cso_ireland_electricity_monthly: Retrieved: 20261024T065859Z (UTC) by warehouse/connectors/cso_ireland_electricity.py; the answer retrieved 2026-10-24T06:48:25Z; updated 2026-10-09T11:00:00.000Z
+# cso_ireland_electricity_monthly: Source: cso:MSM01 Central Statistics Office, Ireland, PxStat, table MSM01, https://data.cso.ie/table/MSM01
+# cso_ireland_electricity_monthly: File holds 644 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-01-01T00:00:00Z,2675545.4545454546,mean,January
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-02-01T00:00:00Z,2515909.090909091,mean,February
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-03-01T00:00:00Z,2549818.1818181816,mean,March
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-04-01T00:00:00Z,2325727.272727273,mean,April
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-05-01T00:00:00Z,2257363.6363636362,mean,May
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-06-01T00:00:00Z,2187000.0,mean,June
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-07-01T00:00:00Z,2258727.272727273,mean,July
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-08-01T00:00:00Z,2282818.1818181816,mean,August
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-09-01T00:00:00Z,2287545.4545454546,mean,September
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-10-01T00:00:00Z,2472272.727272727,mean,October
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-11-01T00:00:00Z,2630090.909090909,mean,November
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output_month_mean,2025-12-01T00:00:00Z,2720636.3636363638,mean,December
