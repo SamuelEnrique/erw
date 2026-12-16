@@ -1,0 +1,80 @@
+====================================================================================================
+rc03 | What was US data center construction spending in the latest month held, against the same month two years before?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: How much US private spending on data center construction was put in place in August 2026, against August 2024?
+sentence: US private spending on data center construction was USD 7.54 billion put in place in August 2026 (the latest month held), USD 4.30 billion (132.9%) more than the USD 3.23 billion of August 2024, two years before
+why: Census Bureau, construction spending (C30), private data centers, value put in place in the month, not seasonally adjusted: August 2026 USD 7.535 billion against August 2024 USD 3.235 billion. The same month of two years has the same season, so the months are compared as put in place. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 7535000000.0, "later_from": "2026-08", "later_to": "2026-08", "earlier_usd": 3235000000.0, "earlier_from": "2024-08", "earlier_to": "2024-08", "growth_pct": 132.921175, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0, "earlier_month": "2024-08", "later_month": "2026-08", "years_apart": 2}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.8
+====================================================================================================
+named | How much US data center construction spending was put in place in August 2025, against the same month of 2024?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: How much US private spending on data center construction was put in place in August 2025, against August 2024?
+sentence: US private spending on data center construction was USD 4.31 billion put in place in August 2025, USD 1.08 billion (33.3%) more than the USD 3.23 billion of August 2024, a year before
+why: Census Bureau, construction spending (C30), private data centers, value put in place in the month, not seasonally adjusted: August 2025 USD 4.312 billion against August 2024 USD 3.235 billion. The same month of two years has the same season, so the months are compared as put in place. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 4312000000.0, "later_from": "2025-08", "later_to": "2025-08", "earlier_usd": 3235000000.0, "earlier_from": "2024-08", "earlier_to": "2024-08", "growth_pct": 33.292117, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0, "earlier_month": "2024-08", "later_month": "2025-08", "years_apart": 1}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.8
+====================================================================================================
+yoy | How did US data center construction spending in the latest month compare with the same month a year earlier?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: How much US private spending on data center construction was put in place in August 2026, against August 2025?
+sentence: US private spending on data center construction was USD 7.54 billion put in place in August 2026 (the latest month held), USD 3.22 billion (74.7%) more than the USD 4.31 billion of August 2025, a year before
+why: Census Bureau, construction spending (C30), private data centers, value put in place in the month, not seasonally adjusted: August 2026 USD 7.535 billion against August 2025 USD 4.312 billion. The same month of two years has the same season, so the months are compared as put in place. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 7535000000.0, "later_from": "2026-08", "later_to": "2026-08", "earlier_usd": 4312000000.0, "earlier_from": "2025-08", "earlier_to": "2025-08", "growth_pct": 74.744898, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0, "earlier_month": "2025-08", "later_month": "2026-08", "years_apart": 1}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.7
+====================================================================================================
+saar | What was US data center construction spending at its seasonally adjusted annual rate in the latest month, against the same month a year before?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: datacenter_construction_growth not answered (the question sets one month against the same month of another year at the seasonally adjusted annual rate; this answer sets the value put in place in the two months, not seasonally adjusted (the same month of two years has the same season))
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question sets one month against the same month of another year at the seasonally adjusted annual rate; this answer sets the value put in place in the two months, not seasonally adjusted (the same month of two years has the same season).
+seconds: 0.0
+====================================================================================================
+noyear | Was US data center construction spending in the latest month above the same month?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: datacenter_construction_growth not answered (the question sets a month against the same month of another year but names no year to set it against)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question sets a month against the same month of another year but names no year to set it against.
+seconds: 0.2
+====================================================================================================
+march | How much was spent on US data center construction in March 2025?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: datacenter_construction_growth not answered (the question names march; this answer reads a month only against the same month of another year (it otherwise reads whole calendar years, the months of one year ranked, or the latest twelve months))
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names march; this answer reads a month only against the same month of another year (it otherwise reads whole calendar years, the months of one year ranked, or the latest twelve months).
+seconds: 0.0
+====================================================================================================
+notheld | How much US data center construction spending was put in place in August 2027, against the same month of 2026?
+log: research: not answered (none: ['the ERW answers from what was published, not forecasts'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+seconds: 0.0
+====================================================================================================
+twelve | How fast is US private spending on data center construction growing?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: How fast is US private spending on data center construction growing?
+sentence: US private spending on data center construction was USD 63.0 billion in the twelve months to 2026-08, 38% more than the USD 45.5 billion of the twelve months before
+why: Census Bureau, construction spending (C30), private data centers, value put in place, not seasonally adjusted: 2025-09 to 2026-08 USD 63.04 billion against 2024-09 to 2025-08 USD 45.53 billion. Whole years: USD 1.80 billion in 2014, USD 49.74 billion in 2025. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 63043000000.0, "later_from": "2025-09", "later_to": "2026-08", "earlier_usd": 45532000000.0, "earlier_from": "2024-09", "earlier_to": "2025-08", "growth_pct": 38.458666, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.7
+====================================================================================================
+years | How much did US data center construction spending grow from 2024 to 2025, in dollars and percent?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 5 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: How much did US private spending on data center construction change from 2024 to 2025, in dollars and percent?
+sentence: US private spending on data center construction was USD 49.7 billion in 2025, USD 14.9 billion (42.9%) more than the USD 34.8 billion of 2024
+why: Census Bureau, construction spending (C30), private data centers, value put in place, not seasonally adjusted: the calendar year 2025 (2025-01 to 2025-12) USD 49.74 billion against 2024-01 to 2024-12 USD 34.80 billion. Whole years: USD 1.80 billion in 2014, USD 49.74 billion in 2025. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 49737000000.0, "later_from": "2025-01", "later_to": "2025-12", "earlier_usd": 34797000000.0, "earlier_from": "2024-01", "earlier_to": "2024-12", "growth_pct": 42.934736, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0}
+python all matched: True | 5 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 0.7
+====================================================================================================
+rank | In which month of 2025 did US data center construction spending peak, at its seasonally adjusted annual rate?
+log: research: datacenter_construction_growth picked (its words: data center, construction) || research: the Python file printed 10 numbers, all matched; Stata not run here (no Stata on this machine)
+id: datacenter_construction_growth | answers: In which month of 2025 was US private spending on data center construction highest, and lowest, at its seasonally adjusted annual rate?
+sentence: In 2025, US private spending on data center construction peaked in December, at a seasonally adjusted annual rate of USD 55.5 billion; its lowest month was January, USD 45.3 billion (12 months held). Over the whole year it was USD 49.7 billion
+why: The months are ranked at the seasonally adjusted annual rate the Census Bureau publishes (what a month's pace would come to over a year, with the seasons taken out); a month's own spending is about a twelfth of it. Census Bureau, construction spending (C30), private data centers, value put in place, not seasonally adjusted: the calendar year 2025 (2025-01 to 2025-12) USD 49.74 billion against 2024-01 to 2024-12 USD 34.80 billion. Whole years: USD 1.80 billion in 2014, USD 49.74 billion in 2025. Spending put in place is not capacity built; the Census Bureau revises recent months.
+numbers: {"later_usd": 49737000000.0, "later_from": "2025-01", "later_to": "2025-12", "earlier_usd": 34797000000.0, "earlier_from": "2024-01", "earlier_to": "2024-12", "growth_pct": 42.934736, "first_year": 2014, "first_year_usd": 1797000000.0, "last_full_year": 2025, "last_full_year_usd": 49737000000.0, "rank_months": 12, "peak_month": "2025-12", "peak_usd": 55461000000.0, "low_month": "2025-01", "low_usd": 45341000000.0}
+python all matched: True | 10 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "census_c30_construction_monthly", "publisher": "Census Bureau", "license": "public", "read": "2026-10-24"}
+seconds: 1.0
