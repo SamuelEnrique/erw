@@ -2479,3 +2479,37 @@ Scored for round Y40 (nine sent): q781 California's curtailment, December agains
 - **No candidate survives R0**, and no candidate was passed on by any reader (`docs/reviews/yearend-2026-12-15/round_y40.md`). The round is valid (Thanksgiving 3 of 3, the negative control 0).
 - **q788 (ERCOT's peaks)** stopped every investor; **q787 (Belgium)** and **q795 (Florida)** every engineer. The readers' faults that hold: 2021 is not held, and the post said "seven years" beside "2018 to 2025"; Ireland's December is 20.4% above June per day, not 24%.
 - **Dead:** all nine.
+
+## Part AQ: the 20 answers (q801 to q820)
+
+- **Answers:** questions in `questions_aq.md`, written before any table was opened. Answers in `answers/q801` to `q820` (CSV, Python, Stata) and `answersAQ.json`.
+- **Route 2:** `count_csv_aq.py`, committed before route 1's code was written. 283 figures, 0 differ.
+- **Refused as asked:** q812 (the table counts no homes, and holds only panels outside net metering) and q818 (CAISO's demand table holds 56 days of June to October, 2018 to 2024).
+- **Answered in part:** q801, q802, q805, q806, q807, q808, q809, q810, q811, q813, q814, q819 and q820, each by name in route 2's header.
+- **Scored for round Y41:** q811, q815, q802, q803, q807, q816, q814, q819 and q817.
+
+## Round Y41: two kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y41.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). Both kept findings were mended by the faults the readers named.
+
+### Y30 (q807): Texas's evening spikes have nearly gone; its typical evening premium has not
+
+- **The one sentence:** In Texas, the price spikes of the evening have nearly gone, but the evening's typical premium over the rest of the day has not.
+- **The numbers** (ERCOT's real-time hub average, year to date, 4 to 9 pm against all hours):
+  - by mean: $13.36/MWh in 2026, against $82.69 in 2023;
+  - by median: $8.95, against $7.05;
+  - intervals at or above $1,000/MWh: 236 in 2023, 4 in 2026.
+- **Why now:** the year's prices to mid-December are in, and battery owners set next year's revenue cases now.
+- **Source line:** ERCOT real-time settlement point prices, hub average; ERW peak premium method.
+- **Two charts:** the run of the mean and median premium, 2015 to 2026; bars of the intervals at or above $1,000, by year.
+
+### Y31 (q819): ERCOT counts its operating batteries at 98% of nameplate for the winter peak
+
+- **The one sentence:** For the winter peak of 2026/27, Texas's grid counts its operating batteries at 98% of their nameplate, more than the 93% it counts for its operating gas plants.
+- **The numbers:**
+  - operating batteries: 15,333 MW of 15,593 MW;
+  - operating gas: 53,663 MW of 57,828 MW;
+  - in all, 24.2 GW of batteries and 54.8 GW of gas, of the 183 GW counted.
+- **Why now:** winter, and the argument over how much a short battery is worth in a long freeze.
+- **Source line:** ERCOT, Capacity, Demand and Reserves report, December 2025 (the newest the ERW holds), unit details.
+- **Two charts:** bars of the share of installed MW counted, operating and planned, batteries and gas; bars of the winter MW counted by fuel.
