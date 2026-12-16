@@ -1,5 +1,5 @@
 # Chain 920, q809: How far off is the central plains grid's own forecast of demand in its coldest hours, against its mildest?
-# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:34:59Z
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:36:09Z
 # Careful: In part: the table holds no temperature. SPP's mid-term load forecast made the morning before (the file published at 09:00 Central, horizons 15 to 38 hours) against its actual load, the mean absolute error in percent: in each winter (December to February, Central) all hours and its 50 hours of highest load, against all hours of April, May and October.
 # spp_mtlf_hourly: Retrieved: 20261216T032053Z (UTC) by warehouse/connectors/spp_mtlf.py; 1 requests of 120
 # spp_mtlf_hourly: Source: spp:MTLF-VS-ACTUAL Southwest Power Pool (SPP), Marketplace portal, Mid-Term Load Forecast vs Actual, https://portal.spp.org/pages/mtlf-vs-actual

@@ -253,7 +253,7 @@ def main():
     rows = [row(T, "ercot:HB_HUBAVG", "ytd_peak_mean_less_ytd_all_mean", f"{yy}-01-01T00:00:00Z", ytd[yy], "ytd_extra", str(yy)) for yy in sorted(ytd)]
     f = answer("q807", "Did the extra that Texas pays for power in its peak hours rise or fall in 2026?", "", [], rows, [T],
                "The ERW's peak premium table, ERCOT's hub average (HB_HUBAVG), real-time: the mean price of the peak block (16:00 to 21:00 local) "
-               "less the mean of all intervals, USD/MWh, year to date (1 January to the local day and time of the last interval held, 15 December), "
+               "less the mean of all intervals, USD/MWh, year to date (1 January to the local day and time of the last interval held, 23:45 Central on 14 December), "
                "so 2026 is set against the same span of every year from 2015.")
     for yy in (2026, 2025, 2024):
         set_("q807", f, f"ytd_extra_{yy}", ytd[yy])

@@ -1,5 +1,5 @@
 # Chain 920, q812: In which state do the most homes have their own solar panels, as a share of homes?
-# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:34:59Z
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:36:09Z
 # Careful: Refused as asked: eia861_distributed_generation holds distributed generation that is not net metered, by utility, and counts no homes; most home panels are net metered. What it holds: residential solar capacity outside net metering (pv_capacity_residential, MW, AC and DC as EIA gives them), by state, the newest year.
 # eia861_distributed_generation: Retrieved: 20261023T053132Z (UTC) by warehouse/connectors/eia861_distributed_generation.py (the zips as saved by earlier runs)
 # eia861_distributed_generation: Source: eia:eia861:distributed_generation U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Non_Net_Metering_Distributed_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

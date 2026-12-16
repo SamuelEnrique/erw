@@ -1,5 +1,5 @@
 # Chain 920, q818: At what hour did California's demand peak on the shortest day of 2025, against the longest day?
-# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:34:59Z
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:36:09Z
 # Careful: Refused as asked: caiso_outlook_demand holds 56 days of 2018 to 2024, all from June to October; no day of 2025 and no shortest day. The figures are the days held.
 # caiso_outlook_demand: Retrieved: 20261117T092317Z (UTC) by warehouse/connectors/caiso_outlook_demand.py
 # caiso_outlook_demand: Source: caiso:todays_outlook_demand California ISO, Today's Outlook, demand history files (https://www.caiso.com/outlook/history/YYYYMMDD/demand.csv)

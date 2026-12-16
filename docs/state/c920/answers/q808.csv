@@ -1,5 +1,5 @@
 # Chain 920, q808: Which pair of neighbouring grids sent the most power between them in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:34:59Z
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:36:09Z
 # Careful: The ERW's interchange between pairs of balancing authorities (x_level ba, EIA-930 as the two sides report it), MWh: a pair's flow is the sum of its daily net flows, 1 to 14 December (Eastern days); a negative flow runs from the second to the first.
 # interchange_pair_daily: Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py
 # interchange_pair_daily: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md
