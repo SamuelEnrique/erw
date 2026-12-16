@@ -212,7 +212,7 @@ def main():
     # q572: Belgium's nuclear (energy_charts:be:nuclear, public_net_power, MW an hour = MWh) against its load (energy_charts:be:load),
     # January to March (the months of 2026 whose every hour has a nuclear figure), 2026 against 2021; whole years 2025 and 2021; and,
     # month by month in 2026, the hours with a nuclear figure and with a zero. Corrected before route 1 was committed (16 December,
-    # 10:25 UTC): Energy-Charts gives no nuclear figure in most hours of May, June, August and September 2026, so a span to October
+    # 10:22 UTC): Energy-Charts gives no nuclear figure in most hours of May, June, August and September 2026, so a span to October
     # would read blanks as zero.
     be = collections.Counter(); bh = collections.Counter(); bz = collections.Counter()
     for r in rows("energy_charts_belgium_hourly"):
