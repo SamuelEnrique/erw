@@ -1,5 +1,5 @@
 # Chain 920, q661: How much less electricity did New York City use on Christmas Day 2025 than on an ordinary December weekday?
-# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:03:07Z
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:11:49Z
 # Careful: EIA-930's hourly demand of NYISO's zone J (New York City), each hour's mean MW, summed over Eastern days. Ordinary weekdays: Monday to Friday, 1 to 19 December 2025, before the holiday week (15 days). Weather is not taken out: the table holds none.
 # eia930_subba_demand_hourly_2025: Retrieved: 20261022T015855Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89
 # eia930_subba_demand_hourly_2025: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/

@@ -2155,6 +2155,7 @@ Scored for round Y34 (nine sent): q665 battery power against stored energy, q668
   - EIA's hourly figure, not CAISO's own record (about 52 GW in 2022).
   - 2022's heat covered the whole West and cut imports; no weather or imports are in the table, and no cause is claimed.
   - 2026's six notices were restricted-maintenance notices, not alerts.
+  - Alerts each year: 2022 eleven (one at stage 3), 2023 one, 2024 none, 2025 none, 2026 none. 2026 is not the only year with none; it is the year with none closest to 2022's peak (2024 47,571 MW, 2025 43,860 MW).
 - **Readers:** round Y34, T4: every investor and every engineer stopped in every draw; two pass-ons ("to an ops colleague, as a quiet sign that the batteries worked", E d3).
 - **Charts:** `caalert_bars` (the year's highest hour, 2022 to 2026) and `caalert_count` (the alerts each year).
 

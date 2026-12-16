@@ -1,5 +1,5 @@
 # Chain 920, q674: How many utilities sell electricity in America, and how many of them serve fewer than a thousand customers?
-# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:03:07Z
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:11:49Z
 # Careful: Answered in part: EIA-861's utility data counts the utilities that report, by ownership; it holds no customers. The count's base changed between 2019 (3,339) and 2020 (1,696): the years are not one series.
 # eia861_utility_data: Retrieved: 20261023T030550Z (UTC) by warehouse/connectors/eia861_utility_data.py (the zips as saved by earlier runs)
 # eia861_utility_data: Source: eia:eia861:utility_data U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Utility_Data_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

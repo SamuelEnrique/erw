@@ -43,3 +43,15 @@ display "peak_mw_2026 = " %20.6f f9
 quietly summarize value if role == "p2026"
 levelsof label if role == "p2026" & value == r(max), local(f10) clean
 display "peak_day_2026 = `f10'"
+* f11 = eea_alerts_2022; expected 11.0
+quietly summarize value if role == "eea2022"
+scalar f11 = r(sum)
+display "eea_alerts_2022 = " %20.6f f11
+* f12 = eea3_2022; expected 1.0
+quietly summarize value if role == "eeathree2022"
+scalar f12 = r(sum)
+display "eea3_2022 = " %20.6f f12
+* f13 = eea_alerts_2023; expected 1.0
+quietly summarize value if role == "eea2023"
+scalar f13 = r(sum)
+display "eea_alerts_2023 = " %20.6f f13

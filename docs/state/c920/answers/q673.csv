@@ -1,5 +1,5 @@
 # Chain 920, q673: Between which two American grids did the most power flow in 2026?
-# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:03:07Z
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:11:49Z
 # Careful: EIA-930's interchange, the ERW's pairs table: each day's net flow between two of EIA's regions, the sum of its absolute values over 2026 to 14 December. Between balancing authorities the largest pair, Florida Power & Light with Seminole, reports 226 TWh, more than FPL's own demand: a reporting fault, not a flow, so the regions are ranked.
 # interchange_pair_daily: Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py
 # interchange_pair_daily: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md

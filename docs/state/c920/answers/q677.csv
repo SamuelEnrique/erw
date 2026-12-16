@@ -1,5 +1,5 @@
 # Chain 920, q677: Which American grid's demand for electricity grew the most in the newest year held?
-# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:03:07Z
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:11:49Z
 # Careful: EIA-930's demand, the ERW's growth table: the mean hourly demand of 2025 (the newest whole year) over 2024's, the seven grid operators and the Lower 48.
 # eia930_demand_growth: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261203T165327Z-github (2026-12-03T16:53:27Z); that run's own header of the table follows
 # eia930_demand_growth: Retrieved: 20261203T163926Z (UTC) by warehouse/derived/demand_growth.py

@@ -187,3 +187,136 @@ quietly summarize value if role == "n2026-12"
 assert r(N) == 1
 scalar f42 = r(mean)
 display "n_intervals_2026_12 = " %20.6f f42
+* f43 = feb_md_2015; expected 20.565
+quietly summarize value if role == "febmd2015"
+assert r(N) == 1
+scalar f43 = r(mean)
+display "feb_md_2015 = " %20.6f f43
+* f44 = feb_pm_2015; expected 21.395
+quietly summarize value if role == "febpm2015"
+assert r(N) == 1
+scalar f44 = r(mean)
+display "feb_pm_2015 = " %20.6f f44
+* f45 = feb_md_2016; expected 14.875
+quietly summarize value if role == "febmd2016"
+assert r(N) == 1
+scalar f45 = r(mean)
+display "feb_md_2016 = " %20.6f f45
+* f46 = feb_pm_2016; expected 16.295
+quietly summarize value if role == "febpm2016"
+assert r(N) == 1
+scalar f46 = r(mean)
+display "feb_pm_2016 = " %20.6f f46
+* f47 = feb_md_2017; expected 20.37
+quietly summarize value if role == "febmd2017"
+assert r(N) == 1
+scalar f47 = r(mean)
+display "feb_md_2017 = " %20.6f f47
+* f48 = feb_pm_2017; expected 20.22
+quietly summarize value if role == "febpm2017"
+assert r(N) == 1
+scalar f48 = r(mean)
+display "feb_pm_2017 = " %20.6f f48
+* f49 = feb_md_2018; expected 19.655
+quietly summarize value if role == "febmd2018"
+assert r(N) == 1
+scalar f49 = r(mean)
+display "feb_md_2018 = " %20.6f f49
+* f50 = feb_pm_2018; expected 19.82
+quietly summarize value if role == "febpm2018"
+assert r(N) == 1
+scalar f50 = r(mean)
+display "feb_pm_2018 = " %20.6f f50
+* f51 = feb_md_2019; expected 18.67
+quietly summarize value if role == "febmd2019"
+assert r(N) == 1
+scalar f51 = r(mean)
+display "feb_md_2019 = " %20.6f f51
+* f52 = feb_pm_2019; expected 19.86
+quietly summarize value if role == "febpm2019"
+assert r(N) == 1
+scalar f52 = r(mean)
+display "feb_pm_2019 = " %20.6f f52
+* f53 = feb_md_2020; expected 15.94
+quietly summarize value if role == "febmd2020"
+assert r(N) == 1
+scalar f53 = r(mean)
+display "feb_md_2020 = " %20.6f f53
+* f54 = feb_pm_2020; expected 17.415
+quietly summarize value if role == "febpm2020"
+assert r(N) == 1
+scalar f54 = r(mean)
+display "feb_pm_2020 = " %20.6f f54
+* f55 = feb_md_2021; expected 18.72
+quietly summarize value if role == "febmd2021"
+assert r(N) == 1
+scalar f55 = r(mean)
+display "feb_md_2021 = " %20.6f f55
+* f56 = feb_pm_2021; expected 22.415
+quietly summarize value if role == "febpm2021"
+assert r(N) == 1
+scalar f56 = r(mean)
+display "feb_pm_2021 = " %20.6f f56
+* f57 = feb_md_2022; expected 23.12
+quietly summarize value if role == "febmd2022"
+assert r(N) == 1
+scalar f57 = r(mean)
+display "feb_md_2022 = " %20.6f f57
+* f58 = feb_pm_2022; expected 28.385
+quietly summarize value if role == "febpm2022"
+assert r(N) == 1
+scalar f58 = r(mean)
+display "feb_pm_2022 = " %20.6f f58
+* f59 = feb_md_2023; expected 10.625
+quietly summarize value if role == "febmd2023"
+assert r(N) == 1
+scalar f59 = r(mean)
+display "feb_md_2023 = " %20.6f f59
+* f60 = feb_pm_2023; expected 16.38
+quietly summarize value if role == "febpm2023"
+assert r(N) == 1
+scalar f60 = r(mean)
+display "feb_pm_2023 = " %20.6f f60
+* f61 = feb_md_2024; expected 4.925
+quietly summarize value if role == "febmd2024"
+assert r(N) == 1
+scalar f61 = r(mean)
+display "feb_md_2024 = " %20.6f f61
+* f62 = feb_pm_2024; expected 17.69
+quietly summarize value if role == "febpm2024"
+assert r(N) == 1
+scalar f62 = r(mean)
+display "feb_pm_2024 = " %20.6f f62
+* f63 = feb_md_2025; expected 17.48
+quietly summarize value if role == "febmd2025"
+assert r(N) == 1
+scalar f63 = r(mean)
+display "feb_md_2025 = " %20.6f f63
+* f64 = feb_pm_2025; expected 28.995
+quietly summarize value if role == "febpm2025"
+assert r(N) == 1
+scalar f64 = r(mean)
+display "feb_pm_2025 = " %20.6f f64
+* f65 = feb_md_2026; expected 2.99
+quietly summarize value if role == "febmd2026"
+assert r(N) == 1
+scalar f65 = r(mean)
+display "feb_md_2026 = " %20.6f f65
+* f66 = feb_pm_2026; expected 25.89
+quietly summarize value if role == "febpm2026"
+assert r(N) == 1
+scalar f66 = r(mean)
+display "feb_pm_2026 = " %20.6f f66
+* f67 = months_held_all; expected 144.0
+quietly summarize value if role == "mdall"
+scalar f67 = r(N)
+display "months_held_all = " %20.6f f67
+* f68 = midday_low_month_all; expected 2026-02
+quietly summarize value if role == "mdall"
+levelsof label if role == "mdall" & value == r(min), local(f68) clean
+display "midday_low_month_all = `f68'"
+* f69 = midday_q1_2026_02; expected -1.02
+quietly summarize value if role == "q1feb26"
+assert r(N) == 1
+scalar f69 = r(mean)
+display "midday_q1_2026_02 = " %20.6f f69

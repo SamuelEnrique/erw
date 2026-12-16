@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T13:03:07Z",
+ "built": "2026-12-16T13:11:49Z",
  "tables": {
   "eia930_subba_demand_hourly_2025": [
    "# Retrieved: 20261022T015855Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89",
@@ -194,6 +194,16 @@
     "peak_day_2025": "2025-08-21",
     "peak_mw_2026": 49959.0,
     "peak_day_2026": "2026-09-09",
+    "eea_alerts_2022": 11.0,
+    "eea3_2022": 1.0,
+    "eea_alerts_2023": 1.0,
+    "eea3_2023": 0.0,
+    "eea_alerts_2024": 0.0,
+    "eea3_2024": 0.0,
+    "eea_alerts_2025": 0.0,
+    "eea3_2025": 0.0,
+    "eea_alerts_2026": 0.0,
+    "eea3_2026": 0.0,
     "peak_2026_pct_below_2022": 2.2405291170945474,
     "peak_newest_day": "2026-12-13",
     "notices_2022": "eea1=6,eea2=4,eea3=1,eea_watch=9,flex_alert=11,rmo=16,transmission_emergency=13",
@@ -251,6 +261,21 @@
      "argmax",
      "peak_day_2026",
      "p2026"
+    ],
+    [
+     "sum",
+     "eea_alerts_2022",
+     "eea2022"
+    ],
+    [
+     "sum",
+     "eea3_2022",
+     "eeathree2022"
+    ],
+    [
+     "sum",
+     "eea_alerts_2023",
+     "eea2023"
     ]
    ],
    "tables": [
@@ -597,6 +622,12 @@
     "mwh_none": 54231.5,
     "hours_ERCOT": 1.6843034139424327,
     "hours_CAISO": 3.459285859083143,
+    "hours_ISO-NE": 2.075589323982077,
+    "hours_MISO": 2.9338379113870228,
+    "hours_NYISO": 2.8306661704503164,
+    "hours_PJM": 2.2526270332517635,
+    "hours_SPP": 3.2813455657492354,
+    "hours_none": 3.33826806357492,
     "vintage": "2026-10",
     "top_mw_iso": "ERCOT",
     "top_mwh_iso": "CAISO",
@@ -695,6 +726,42 @@
      "hours_CAISO",
      "mwh_CAISO",
      "mw_CAISO"
+    ],
+    [
+     "ratio",
+     "hours_ISO-NE",
+     "mwh_ISO-NE",
+     "mw_ISO-NE"
+    ],
+    [
+     "ratio",
+     "hours_MISO",
+     "mwh_MISO",
+     "mw_MISO"
+    ],
+    [
+     "ratio",
+     "hours_NYISO",
+     "mwh_NYISO",
+     "mw_NYISO"
+    ],
+    [
+     "ratio",
+     "hours_PJM",
+     "mwh_PJM",
+     "mw_PJM"
+    ],
+    [
+     "ratio",
+     "hours_SPP",
+     "mwh_SPP",
+     "mw_SPP"
+    ],
+    [
+     "ratio",
+     "hours_none",
+     "mwh_none",
+     "mw_none"
     ]
    ],
    "tables": [
@@ -806,12 +873,48 @@
     "spp_rtm_LZ_SOUTH_2026": 33.64924042630057,
     "spp_dam_LZ_WEST_2026": 36.43564065510597,
     "spp_rtm_LZ_WEST_2026": 34.141297567437384,
+    "rtm_year_LZ_HOUSTON_2015": 24.980367294520548,
+    "rtm_year_LZ_WEST_2015": 25.398306221461187,
+    "rtm_year_LZ_HOUSTON_2016": 23.653759392076502,
+    "rtm_year_LZ_WEST_2016": 21.07354365892532,
+    "rtm_year_LZ_HOUSTON_2017": 29.099077910958904,
+    "rtm_year_LZ_WEST_2017": 23.661359589041098,
+    "rtm_year_LZ_HOUSTON_2018": 31.06884617579909,
+    "rtm_year_LZ_WEST_2018": 37.53591723744292,
+    "rtm_year_LZ_HOUSTON_2019": 36.833759988584475,
+    "rtm_year_LZ_WEST_2019": 46.56001084474886,
+    "rtm_year_LZ_HOUSTON_2020": 22.45958390255009,
+    "rtm_year_LZ_WEST_2020": 30.795749943078324,
+    "rtm_year_LZ_HOUSTON_2021": 151.7610031392694,
+    "rtm_year_LZ_WEST_2021": 147.97396974885845,
+    "rtm_year_LZ_HOUSTON_2022": 70.05109046803653,
+    "rtm_year_LZ_WEST_2022": 62.352066210045656,
+    "rtm_year_LZ_HOUSTON_2023": 49.75227597031964,
+    "rtm_year_LZ_WEST_2023": 59.422867579908676,
+    "rtm_year_LZ_HOUSTON_2024": 27.1974743852459,
+    "rtm_year_LZ_WEST_2024": 35.711317452185796,
+    "rtm_year_LZ_HOUSTON_2025": 33.19358105022831,
+    "rtm_year_LZ_WEST_2025": 42.17506592465754,
+    "rtm_year_LZ_HOUSTON_2026": 34.15286277697495,
+    "rtm_year_LZ_WEST_2026": 34.141297567437384,
     "last_interval_2026": "2026-12-13T05:45:00Z",
     "dam_top_zone_2026": "LZ_AEN",
     "dam_zones": 8,
     "dam_top_pct_over_houston_2026": 6.202954758913037,
     "rtm_west_pct_over_houston_2025": 25.25264879146818,
-    "rtm_west_pct_over_houston_2026": -0.03386307500219399
+    "rtm_west_pct_over_houston_2026": -0.03386307500219399,
+    "rtm_year_west_pct_over_houston_2015": 1.673069583057396,
+    "rtm_year_west_pct_over_houston_2016": -10.908269127044123,
+    "rtm_year_west_pct_over_houston_2017": -18.686909387839833,
+    "rtm_year_west_pct_over_houston_2018": 20.815292029355504,
+    "rtm_year_west_pct_over_houston_2019": 26.40580505269825,
+    "rtm_year_west_pct_over_houston_2020": 37.116297776031985,
+    "rtm_year_west_pct_over_houston_2021": -2.4953929613496517,
+    "rtm_year_west_pct_over_houston_2022": -10.990584452791419,
+    "rtm_year_west_pct_over_houston_2023": 19.437485865688142,
+    "rtm_year_west_pct_over_houston_2024": 31.30380029536304,
+    "rtm_year_west_pct_over_houston_2025": 27.057896708518747,
+    "rtm_year_west_pct_over_houston_2026": -0.03386307500219399
    },
    "spec": [
     [
@@ -933,6 +1036,126 @@
      "val",
      "spp_rtm_LZ_WEST_2026",
      "spp_rtm_LZ_WEST_2026"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2015",
+     "rtm_year_LZ_HOUSTON_2015"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2015",
+     "rtm_year_LZ_WEST_2015"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2016",
+     "rtm_year_LZ_HOUSTON_2016"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2016",
+     "rtm_year_LZ_WEST_2016"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2017",
+     "rtm_year_LZ_HOUSTON_2017"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2017",
+     "rtm_year_LZ_WEST_2017"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2018",
+     "rtm_year_LZ_HOUSTON_2018"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2018",
+     "rtm_year_LZ_WEST_2018"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2019",
+     "rtm_year_LZ_HOUSTON_2019"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2019",
+     "rtm_year_LZ_WEST_2019"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2020",
+     "rtm_year_LZ_HOUSTON_2020"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2020",
+     "rtm_year_LZ_WEST_2020"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2021",
+     "rtm_year_LZ_HOUSTON_2021"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2021",
+     "rtm_year_LZ_WEST_2021"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2022",
+     "rtm_year_LZ_HOUSTON_2022"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2022",
+     "rtm_year_LZ_WEST_2022"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2023",
+     "rtm_year_LZ_HOUSTON_2023"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2023",
+     "rtm_year_LZ_WEST_2023"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2024",
+     "rtm_year_LZ_HOUSTON_2024"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2024",
+     "rtm_year_LZ_WEST_2024"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2025",
+     "rtm_year_LZ_HOUSTON_2025"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2025",
+     "rtm_year_LZ_WEST_2025"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_HOUSTON_2026",
+     "rtm_year_LZ_HOUSTON_2026"
+    ],
+    [
+     "val",
+     "rtm_year_LZ_WEST_2026",
+     "rtm_year_LZ_WEST_2026"
     ]
    ],
    "tables": [
@@ -989,7 +1212,37 @@
     "peak_median_2026_02": 25.89,
     "gap_2026_11": 23.66,
     "n_intervals_2026_12": 1344.0,
-    "top_ratio_month": "2026-02"
+    "feb_md_2015": 20.565,
+    "feb_pm_2015": 21.395,
+    "feb_md_2016": 14.875,
+    "feb_pm_2016": 16.295,
+    "feb_md_2017": 20.37,
+    "feb_pm_2017": 20.22,
+    "feb_md_2018": 19.655,
+    "feb_pm_2018": 19.82,
+    "feb_md_2019": 18.67,
+    "feb_pm_2019": 19.86,
+    "feb_md_2020": 15.94,
+    "feb_pm_2020": 17.415,
+    "feb_md_2021": 18.72,
+    "feb_pm_2021": 22.415,
+    "feb_md_2022": 23.12,
+    "feb_pm_2022": 28.385,
+    "feb_md_2023": 10.625,
+    "feb_pm_2023": 16.38,
+    "feb_md_2024": 4.925,
+    "feb_pm_2024": 17.69,
+    "feb_md_2025": 17.48,
+    "feb_pm_2025": 28.995,
+    "feb_md_2026": 2.99,
+    "feb_pm_2026": 25.89,
+    "months_held_all": 144,
+    "midday_low_month_all": "2026-02",
+    "midday_q1_2026_02": -1.02,
+    "top_ratio_month": "2026-02",
+    "first_month_held": "2015-01",
+    "midday_second_low_month_all": "2024-02",
+    "midday_third_low_month_all": "2024-03"
    },
    "spec": [
     [
@@ -1213,6 +1466,141 @@
      "val",
      "n_intervals_2026_12",
      "n2026-12"
+    ],
+    [
+     "val",
+     "feb_md_2015",
+     "febmd2015"
+    ],
+    [
+     "val",
+     "feb_pm_2015",
+     "febpm2015"
+    ],
+    [
+     "val",
+     "feb_md_2016",
+     "febmd2016"
+    ],
+    [
+     "val",
+     "feb_pm_2016",
+     "febpm2016"
+    ],
+    [
+     "val",
+     "feb_md_2017",
+     "febmd2017"
+    ],
+    [
+     "val",
+     "feb_pm_2017",
+     "febpm2017"
+    ],
+    [
+     "val",
+     "feb_md_2018",
+     "febmd2018"
+    ],
+    [
+     "val",
+     "feb_pm_2018",
+     "febpm2018"
+    ],
+    [
+     "val",
+     "feb_md_2019",
+     "febmd2019"
+    ],
+    [
+     "val",
+     "feb_pm_2019",
+     "febpm2019"
+    ],
+    [
+     "val",
+     "feb_md_2020",
+     "febmd2020"
+    ],
+    [
+     "val",
+     "feb_pm_2020",
+     "febpm2020"
+    ],
+    [
+     "val",
+     "feb_md_2021",
+     "febmd2021"
+    ],
+    [
+     "val",
+     "feb_pm_2021",
+     "febpm2021"
+    ],
+    [
+     "val",
+     "feb_md_2022",
+     "febmd2022"
+    ],
+    [
+     "val",
+     "feb_pm_2022",
+     "febpm2022"
+    ],
+    [
+     "val",
+     "feb_md_2023",
+     "febmd2023"
+    ],
+    [
+     "val",
+     "feb_pm_2023",
+     "febpm2023"
+    ],
+    [
+     "val",
+     "feb_md_2024",
+     "febmd2024"
+    ],
+    [
+     "val",
+     "feb_pm_2024",
+     "febpm2024"
+    ],
+    [
+     "val",
+     "feb_md_2025",
+     "febmd2025"
+    ],
+    [
+     "val",
+     "feb_pm_2025",
+     "febpm2025"
+    ],
+    [
+     "val",
+     "feb_md_2026",
+     "febmd2026"
+    ],
+    [
+     "val",
+     "feb_pm_2026",
+     "febpm2026"
+    ],
+    [
+     "count",
+     "months_held_all",
+     "mdall"
+    ],
+    [
+     "argmin",
+     "midday_low_month_all",
+     "mdall"
+    ],
+    [
+     "val",
+     "midday_q1_2026_02",
+     "q1feb26"
     ]
    ],
    "tables": [

@@ -1,5 +1,5 @@
 # Chain 920, q670: On Christmas Day, how much power does California buy a day ahead, against an ordinary December day?
-# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:03:07Z
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:11:49Z
 # Careful: CAISO's day-ahead market, the cleared system load (ISO_TOT_LOAD_MW), each hour's MW summed over Pacific days. Ordinary weekdays: Monday to Friday, 1 to 19 December 2025 (15 days).
 # caiso_dam_cleared_energy: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # caiso_dam_cleared_energy: Retrieved: 20261212T160432Z (UTC) by warehouse/connectors/caiso_dam_cleared.py

@@ -6,8 +6,8 @@ Usage: python q663.py [q663.csv]
 """
 import csv, os, sys
 
-SPEC = [["max", "peak_mw_2022", "p2022"], ["argmax", "peak_day_2022", "p2022"], ["max", "peak_mw_2023", "p2023"], ["argmax", "peak_day_2023", "p2023"], ["max", "peak_mw_2024", "p2024"], ["argmax", "peak_day_2024", "p2024"], ["max", "peak_mw_2025", "p2025"], ["argmax", "peak_day_2025", "p2025"], ["max", "peak_mw_2026", "p2026"], ["argmax", "peak_day_2026", "p2026"]]
-EXPECTED = {"peak_mw_2022": 51104.0, "peak_day_2022": "2022-09-06", "peak_mw_2023": 44007.0, "peak_day_2023": "2023-08-16", "peak_mw_2024": 47571.0, "peak_day_2024": "2024-09-05", "peak_mw_2025": 43860.0, "peak_day_2025": "2025-08-21", "peak_mw_2026": 49959.0, "peak_day_2026": "2026-09-09"}
+SPEC = [["max", "peak_mw_2022", "p2022"], ["argmax", "peak_day_2022", "p2022"], ["max", "peak_mw_2023", "p2023"], ["argmax", "peak_day_2023", "p2023"], ["max", "peak_mw_2024", "p2024"], ["argmax", "peak_day_2024", "p2024"], ["max", "peak_mw_2025", "p2025"], ["argmax", "peak_day_2025", "p2025"], ["max", "peak_mw_2026", "p2026"], ["argmax", "peak_day_2026", "p2026"], ["sum", "eea_alerts_2022", "eea2022"], ["sum", "eea3_2022", "eeathree2022"], ["sum", "eea_alerts_2023", "eea2023"]]
+EXPECTED = {"peak_mw_2022": 51104.0, "peak_day_2022": "2022-09-06", "peak_mw_2023": 44007.0, "peak_day_2023": "2023-08-16", "peak_mw_2024": 47571.0, "peak_day_2024": "2024-09-05", "peak_mw_2025": 43860.0, "peak_day_2025": "2025-08-21", "peak_mw_2026": 49959.0, "peak_day_2026": "2026-09-09", "eea_alerts_2022": 11.0, "eea3_2022": 1.0, "eea_alerts_2023": 1.0}
 
 
 def rows(path):

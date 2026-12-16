@@ -122,9 +122,25 @@ def main():
     spec = []
     for y in ("2022", "2023", "2024", "2025", "2026"):
         spec += [["max", f"peak_mw_{y}", f"p{y}"], ["argmax", f"peak_day_{y}", f"p{y}"]]
+    # since round Y34: the energy emergency alerts (stages 1 to 3, not the watch) each year, a row a day a stage
+    ea = rc[(rc.entity == "caiso:ISO") & rc.variable.isin(["notices_eea1", "notices_eea2", "notices_eea3"]) & (rc.ts_utc >= "2022")]
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, "eea" + r.ts_utc[:4], r.ts_utc[:10]) for r in ea.itertuples()]
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, "eeathree" + r.ts_utc[:4], r.ts_utc[:10]) for r in ea[ea.variable == "notices_eea3"].itertuples()]
+    zero = []  # a year with no alert has no row: the table writes a notice row only on a day with a notice
+    for y in ("2022", "2023", "2024", "2025", "2026"):
+        if (ea.ts_utc.str[:4] == y).any():
+            spec += [["sum", f"eea_alerts_{y}", f"eea{y}"]]
+        else:
+            zero.append(f"eea_alerts_{y}")
+        if (ea[ea.variable == "notices_eea3"].ts_utc.str[:4] == y).any():
+            spec += [["sum", f"eea3_{y}", f"eeathree{y}"]]
+        else:
+            zero.append(f"eea3_{y}")
     f = answer("q663", "How tight was California's grid on its tightest day of 2026, against 2022?", "", spec, rows, [T],
                "EIA-930's hourly demand of the CAISO balancing area, the day's highest hour (the ERW's California reliability table); CAISO's notices as "
                "the table counts them, one a day a kind; the batteries' share of the evening peak from CAISO's own five-minute figures (from August 2025).")
+    for k in zero:
+        set_("q663", f, k, 0.0)
     set_("q663", f, "peak_2026_pct_below_2022", 100 * (1 - f["peak_mw_2026"] / f["peak_mw_2022"])); set_("q663", f, "peak_newest_day", pk.ts_utc.str[:10].max())
     no = rc[(rc.entity == "caiso:ISO") & rc.variable.str.startswith("notices_") & (rc.ts_utc >= "2022")]
     for y in ("2022", "2026"):
@@ -175,6 +191,7 @@ def main():
     ks = sorted(op.k.unique())
     spec = [["sum", f"mw_{k}", f"mw_{k}"] for k in ks] + [["sum", f"mwh_{k}", f"mwh_{k}"] for k in ks]
     spec += [["ratio", "hours_ERCOT", "mwh_ERCOT", "mw_ERCOT"], ["ratio", "hours_CAISO", "mwh_CAISO", "mw_CAISO"]]
+    spec += [["ratio", f"hours_{k}", f"mwh_{k}", f"mw_{k}"] for k in ks if k not in ("ERCOT", "CAISO") and op[op.k == k].capacity_mw.sum() > 0]  # since round Y34
     f = answer("q665", "Which American grid has the most batteries running at the end of 2026?", "", spec, rows, [T],
                "EIA-860M, October 2026 (the snapshot's vintage), battery units operating: nameplate MW, and EIA's nameplate energy (MWh) where it gives it. "
                "The grid is the ISO of the unit's balancing authority; 16.2 GW operate outside the seven ISOs (Arizona's and Nevada's utilities among them).")
@@ -214,11 +231,15 @@ def main():
     # ---------------- q667: Texas's load zones
     T = "ercot_zone_prices_history"
     zp = read(T, usecols=["entity", "variable", "ts_utc", "value", "year"])
-    zp = zp[zp.year.astype(str).isin(["2025", "2026"])]; zp["year"] = zp.year.astype(str)
+    zp["year"] = zp.year.astype(str)
+    # since round Y34: West Texas and Houston, the real-time mean of every year held, by the table's own year column
+    gf = zp[(zp.variable == "spp_rtm") & zp.entity.isin(["ercot:LZ_WEST", "ercot:LZ_HOUSTON"])].groupby(["year", "entity"]).value.mean()
+    zp = zp[zp.year.isin(["2025", "2026"])]
     last = zp[zp.year == "2026"].ts_utc.max()
     zp = zp[((zp.year == "2025") & (zp.ts_utc.str[:4] == "2025") & (zp.ts_utc.str[5:] <= last[5:])) | ((zp.year == "2026") & (zp.ts_utc.str[:4] == "2026"))]
     g = zp.groupby(["year", "entity", "variable"]).value.mean()
     rows = [row(T, e, v, y + "-01-01T00:00:00Z", float(x), f"{v}_{e[6:]}_{y}", y) for (y, e, v), x in g.items()]
+    rows += [row(T, e, "spp_rtm", y + "-01-01T00:00:00Z", float(x), f"rtm_year_{e[6:]}_{y}", y) for (y, e), x in gf.items()]
     f = answer("q667", "Which part of Texas paid the most for its power in 2026, and by how much more than Houston?", "", [["val", r_["role"], r_["role"]] for r_ in rows], rows, [T],
                "ERCOT's settlement point prices at its eight load zones, day-ahead (hourly) and, for the four with them in the table, real-time (15-minute), "
                "plain means of 2026 to 13 December, and of 2025 over the same days. A zone's price is not what its customers pay. Rows: each zone's "
@@ -229,6 +250,8 @@ def main():
     set_("q667", f, "dam_top_pct_over_houston_2026", 100 * (max(dam.values()) / dam["LZ_HOUSTON"] - 1))
     for y in ("2025", "2026"):
         set_("q667", f, f"rtm_west_pct_over_houston_{y}", 100 * (f[f"spp_rtm_LZ_WEST_{y}"] / f[f"spp_rtm_LZ_HOUSTON_{y}"] - 1))
+    for y in sorted({k[0] for k in gf.index}):
+        set_("q667", f, f"rtm_year_west_pct_over_houston_{y}", 100 * (f[f"rtm_year_LZ_WEST_{y}"] / f[f"rtm_year_LZ_HOUSTON_{y}"] - 1))
     A["q667"]["sentence"] = (f"Austin's zone paid the most a day ahead in 2026, ${f['spp_dam_LZ_AEN_2026']:.2f} a MWh, {f['dam_top_pct_over_houston_2026']:.0f}% "
                              f"more than Houston's; and West Texas, which paid {f['rtm_west_pct_over_houston_2025']:.0f}% more than Houston in real time "
                              f"in 2025, paid the same as Houston in 2026 (${f['spp_rtm_LZ_WEST_2026']:.2f} against ${f['spp_rtm_LZ_HOUSTON_2026']:.2f}).")
@@ -236,22 +259,37 @@ def main():
     # ---------------- q668: the month of the widest evening price
     T = "ercot_peak_premium_monthly"
     pm = read(T, usecols=["entity", "variable", "ts_utc", "value"])
+    pa = pm[(pm.entity == "ercot:HB_BUSAVG") & pm.variable.isin(["midday_median", "peak_median", "midday_q1"])]
     pm = pm[(pm.entity == "ercot:HB_BUSAVG") & (pm.ts_utc.str[:4] == "2026") & pm.variable.isin(["peak_median", "midday_median", "peak_minus_midday_median", "n_intervals"])]
     ab = {"peak_median": "pm", "midday_median": "md", "peak_minus_midday_median": "gap", "n_intervals": "n"}
     rows = [row(T, r.entity, r.variable, r.ts_utc, r.value, ab[r.variable] + r.ts_utc[:7], r.ts_utc[:7]) for r in pm.itertuples()]
     rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, "gaps", r.ts_utc[:7]) for r in pm[pm.variable == "peak_minus_midday_median"].itertuples()]
     rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, "mds", r.ts_utc[:7]) for r in pm[pm.variable == "midday_median"].itertuples()]
     ms = sorted(pm.ts_utc.str[:7].unique())
+    # since round Y34: every February's midday and evening medians; every month's midday median; February 2026's first quartile
+    ab2 = {"midday_median": "febmd", "peak_median": "febpm"}
+    fe = pa[(pa.ts_utc.str[5:7] == "02") & pa.variable.isin(list(ab2))]
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, ab2[r.variable] + r.ts_utc[:4], r.ts_utc[:7]) for r in fe.itertuples()]
+    ma = pa[pa.variable == "midday_median"]
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, "mdall", r.ts_utc[:7]) for r in ma.itertuples()]
+    q1 = pa[(pa.variable == "midday_q1") & (pa.ts_utc.str[:7] == "2026-02")]
+    rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, "q1feb26", r.ts_utc[:7]) for r in q1.itertuples()]
+    fy = sorted(fe.ts_utc.str[:4].unique())
     spec = []
     for mm in ms:
         spec += [["val", f"pm_{mm}", f"pm{mm}"], ["val", f"md_{mm}", f"md{mm}"], ["ratio", f"ratio_{mm}", f"pm_{mm}", f"md_{mm}"]]
     spec += [["argmax", "top_gap_month", "gaps"], ["argmin", "midday_low_month", "mds"], ["val", "midday_median_2026_02", "md2026-02"],
              ["val", "peak_median_2026_02", "pm2026-02"], ["val", "gap_2026_11", "gap2026-11"], ["val", "n_intervals_2026_12", "n2026-12"]]
+    for y in fy:
+        spec += [["val", f"feb_md_{y}", f"febmd{y}"], ["val", f"feb_pm_{y}", f"febpm{y}"]]
+    spec += [["count", "months_held_all", "mdall"], ["argmin", "midday_low_month_all", "mdall"], ["val", "midday_q1_2026_02", "q1feb26"]]
     f = answer("q668", "In which month of 2026 did Texas's evening power cost the most over its midday power?", "", spec, rows, [T],
                "The ERW's peak premium table, by Central month, at ERCOT's hub average: the median real-time price from 4 to 9 pm over the median from "
                "noon to 4 pm (a ratio, as round Y33 asked), and the dollar gap. December runs to 14 December (1,344 of its 2,976 intervals).")
     rat = {mm: f[f"ratio_{mm}"] for mm in ms}
     set_("q668", f, "top_ratio_month", max(rat, key=rat.get))
+    lo = ma.sort_values("value").ts_utc.str[:7].tolist()
+    set_("q668", f, "first_month_held", min(lo)); set_("q668", f, "midday_second_low_month_all", lo[1]); set_("q668", f, "midday_third_low_month_all", lo[2])
     A["q668"]["sentence"] = (f"February: Texas's evening power cost {f['ratio_2026-02']:.1f} times its midday power, because midday power was nearly free "
                              f"(a median of ${f['midday_median_2026_02']:.2f} a MWh, against ${f['peak_median_2026_02']:.2f} from 4 to 9 pm); in dollars the "
                              f"widest month was November (${f['gap_2026_11']:.2f}).")
