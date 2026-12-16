@@ -1,0 +1,170 @@
+ok   pricefall: US 2001 twelve months: said True, figure True
+ok   pricefall: US 2002 twelve months: said True, figure True
+ok   pricefall: US 2003 twelve months: said True, figure True
+ok   pricefall: US 2004 twelve months: said True, figure True
+ok   pricefall: US 2005 twelve months: said True, figure True
+ok   pricefall: US 2006 twelve months: said True, figure True
+ok   pricefall: US 2007 twelve months: said True, figure True
+ok   pricefall: US 2008 twelve months: said True, figure True
+ok   pricefall: US 2009 twelve months: said True, figure True
+ok   pricefall: US 2010 twelve months: said True, figure True
+ok   pricefall: US 2011 twelve months: said True, figure True
+ok   pricefall: US 2012 twelve months: said True, figure True
+ok   pricefall: US 2013 twelve months: said True, figure True
+ok   pricefall: US 2014 twelve months: said True, figure True
+ok   pricefall: US 2015 twelve months: said True, figure True
+ok   pricefall: US 2016 twelve months: said True, figure True
+ok   pricefall: US 2017 twelve months: said True, figure True
+ok   pricefall: US 2018 twelve months: said True, figure True
+ok   pricefall: US 2019 twelve months: said True, figure True
+ok   pricefall: US 2020 twelve months: said True, figure True
+ok   pricefall: US 2021 twelve months: said True, figure True
+ok   pricefall: US 2022 twelve months: said True, figure True
+ok   pricefall: US 2023 twelve months: said True, figure True
+ok   pricefall: US 2024 twelve months: said True, figure True
+ok   pricefall: US 2025 twelve months: said True, figure True
+ok   pricefall: US 2001 as route 1: said 8.583747625754196, figure 8.583747625754196
+ok   pricefall: US 2017 as route 1: said 12.887100191621604, figure 12.887100191621604
+ok   pricefall: US 2018 as route 1: said 12.869278030072678, figure 12.869278030072678
+ok   pricefall: US 2025 as route 1: said 17.235649681525917, figure 17.235649681525917
+ok   pricefall: the falls: said [2002, 2016, 2018], figure [2002, 2016, 2018]
+ok   pricefall: three falls: said [2002, 2016, 2018], figure [2002, 2016, 2018]
+ok   pricefall: 2018 by 0.1%: said -0.1, figure -0.1
+ok   pricefall: 17.2 cents in 2025: said 17.2, figure 17.2
+ok   pricefall: January to September: said (9, 9), figure (9, 9)
+ok   pricefall: 2026 January to September as route 1: said 18.185691282153634, figure 18.185691282153634
+ok   pricefall: 2025 same months as route 1: said 17.138668362669968, figure 17.138668362669968
+ok   pricefall: 18.2 cents: said 18.2, figure 18.2
+ok   pricefall: 17.1 cents: said 17.1, figure 17.1
+ok   pricefall: 50 states held (Alaska lacks a month): said 50, figure 50
+ok   pricefall: Alaska the one missing: said ['AK'], figure ['AK']
+ok   pricefall: AL falls as route 1: said [2013, 2018], figure [2013, 2018]
+ok   pricefall: AR falls as route 1: said [2002, 2003, 2007, 2009, 2010, 2014, 2018, 2019], figure [2002, 2003, 2007, 2009, 2010, 2014, 2018, 2019]
+ok   pricefall: AZ falls as route 1: said [2002, 2019, 2020], figure [2002, 2019, 2020]
+ok   pricefall: CA falls as route 1: said [2003, 2004, 2008, 2025], figure [2003, 2004, 2008, 2025]
+ok   pricefall: CO falls as route 1: said [2002, 2006, 2009, 2015, 2016, 2018], figure [2002, 2006, 2009, 2015, 2016, 2018]
+ok   pricefall: CT falls as route 1: said [2010, 2011, 2012, 2016, 2021, 2024], figure [2010, 2011, 2012, 2016, 2021, 2024]
+ok   pricefall: DC falls as route 1: said [2003, 2011, 2012, 2016, 2018, 2020], figure [2003, 2011, 2012, 2016, 2018, 2020]
+ok   pricefall: DE falls as route 1: said [2003, 2010, 2011, 2012, 2013, 2016, 2017, 2018, 2021], figure [2003, 2010, 2011, 2012, 2013, 2016, 2017, 2018, 2021]
+ok   pricefall: FL falls as route 1: said [2002, 2007, 2010, 2012, 2013, 2015, 2016, 2018, 2020, 2024], figure [2002, 2007, 2010, 2012, 2013, 2015, 2016, 2018, 2020, 2024]
+ok   pricefall: GA falls as route 1: said [2002, 2010, 2015, 2016, 2018, 2023], figure [2002, 2010, 2015, 2016, 2018, 2023]
+ok   pricefall: HI falls as route 1: said [2002, 2009, 2013, 2015, 2016, 2019, 2020, 2023, 2025], figure [2002, 2009, 2013, 2015, 2016, 2019, 2020, 2023, 2025]
+ok   pricefall: IA falls as route 1: said [2002, 2007, 2018, 2020], figure [2002, 2007, 2018, 2020]
+ok   pricefall: ID falls as route 1: said [2003, 2004, 2006, 2011, 2019], figure [2003, 2004, 2006, 2011, 2019]
+ok   pricefall: IL falls as route 1: said [2002, 2003, 2004, 2005, 2012, 2013, 2018], figure [2002, 2003, 2004, 2005, 2012, 2013, 2018]
+ok   pricefall: IN falls as route 1: said [2002, 2018, 2024], figure [2002, 2018, 2024]
+ok   pricefall: KS falls as route 1: said [2007, 2019, 2023], figure [2007, 2019, 2023]
+ok   pricefall: KY falls as route 1: said [2018, 2023], figure [2018, 2023]
+ok   pricefall: LA falls as route 1: said [2002, 2009, 2011, 2012, 2015, 2018, 2020, 2023], figure [2002, 2009, 2011, 2012, 2015, 2018, 2020, 2023]
+ok   pricefall: MA falls as route 1: said [2002, 2007, 2009, 2010, 2016, 2024], figure [2002, 2007, 2009, 2010, 2016, 2024]
+ok   pricefall: MD falls as route 1: said [2003, 2010, 2011, 2012, 2017, 2018, 2019, 2020], figure [2003, 2010, 2011, 2012, 2017, 2018, 2019, 2020]
+ok   pricefall: ME falls as route 1: said [2002, 2003, 2004, 2008, 2009, 2011, 2012, 2013, 2020, 2024], figure [2002, 2003, 2004, 2008, 2009, 2011, 2012, 2013, 2020, 2024]
+ok   pricefall: MI_2001 twelve months: said True, figure True
+ok   pricefall: MI_2002 twelve months: said True, figure True
+ok   pricefall: MI_2003 twelve months: said True, figure True
+ok   pricefall: MI_2004 twelve months: said True, figure True
+ok   pricefall: MI_2005 twelve months: said True, figure True
+ok   pricefall: MI_2006 twelve months: said True, figure True
+ok   pricefall: MI_2007 twelve months: said True, figure True
+ok   pricefall: MI_2008 twelve months: said True, figure True
+ok   pricefall: MI_2009 twelve months: said True, figure True
+ok   pricefall: MI_2010 twelve months: said True, figure True
+ok   pricefall: MI_2011 twelve months: said True, figure True
+ok   pricefall: MI_2012 twelve months: said True, figure True
+ok   pricefall: MI_2013 twelve months: said True, figure True
+ok   pricefall: MI_2014 twelve months: said True, figure True
+ok   pricefall: MI_2015 twelve months: said True, figure True
+ok   pricefall: MI_2016 twelve months: said True, figure True
+ok   pricefall: MI_2017 twelve months: said True, figure True
+ok   pricefall: MI_2018 twelve months: said True, figure True
+ok   pricefall: MI_2019 twelve months: said True, figure True
+ok   pricefall: MI_2020 twelve months: said True, figure True
+ok   pricefall: MI_2021 twelve months: said True, figure True
+ok   pricefall: MI_2022 twelve months: said True, figure True
+ok   pricefall: MI_2023 twelve months: said True, figure True
+ok   pricefall: MI_2024 twelve months: said True, figure True
+ok   pricefall: MI_2025 twelve months: said True, figure True
+ok   pricefall: MI falls as route 1: said [2004, 2014, 2015], figure [2004, 2014, 2015]
+ok   pricefall: MN falls as route 1: said [2002, 2019], figure [2002, 2019]
+ok   pricefall: MO falls as route 1: said [2003, 2018, 2019], figure [2003, 2018, 2019]
+ok   pricefall: MS falls as route 1: said [2002, 2007, 2009, 2010, 2015, 2016, 2020], figure [2002, 2007, 2009, 2010, 2015, 2016, 2020]
+ok   pricefall: MT falls as route 1: said [2009, 2014, 2021], figure [2009, 2014, 2021]
+ok   pricefall: NC falls as route 1: said [2016, 2017, 2020, 2021, 2025], figure [2016, 2017, 2020, 2021, 2025]
+ok   pricefall: ND falls as route 1: said [2002, 2018], figure [2002, 2018]
+ok   pricefall: NE falls as route 1: said [2018, 2021], figure [2018, 2021]
+ok   pricefall: NH falls as route 1: said [2002, 2010, 2012, 2016, 2020, 2024], figure [2002, 2010, 2012, 2016, 2020, 2024]
+ok   pricefall: NJ falls as route 1: said [2011, 2012, 2013, 2016, 2017, 2018], figure [2011, 2012, 2013, 2016, 2017, 2018]
+ok   pricefall: NM falls as route 1: said [2002, 2004, 2006, 2016, 2018, 2019], figure [2002, 2004, 2006, 2016, 2018, 2019]
+ok   pricefall: NV falls as route 1: said [2003, 2010, 2011, 2015, 2016, 2018, 2020, 2024, 2025], figure [2003, 2010, 2011, 2015, 2016, 2018, 2020, 2024, 2025]
+ok   pricefall: NY falls as route 1: said [2002, 2009, 2011, 2012, 2015, 2016, 2019], figure [2002, 2009, 2011, 2012, 2015, 2016, 2019]
+ok   pricefall: OH falls as route 1: said [2002, 2016, 2018, 2019, 2020], figure [2002, 2016, 2018, 2019, 2020]
+ok   pricefall: OK falls as route 1: said [2002, 2009, 2018, 2019, 2020, 2023], figure [2002, 2009, 2018, 2019, 2020, 2023]
+ok   pricefall: OR falls as route 1: said [2003, 2016, 2017], figure [2003, 2016, 2017]
+ok   pricefall: PA falls as route 1: said [2003, 2004, 2012, 2018, 2019, 2020, 2024], figure [2003, 2004, 2012, 2018, 2019, 2020, 2024]
+ok   pricefall: RI falls as route 1: said [2002, 2007, 2009, 2011, 2016, 2017], figure [2002, 2007, 2009, 2011, 2016, 2017]
+ok   pricefall: SC falls as route 1: said [2018, 2020], figure [2018, 2020]
+ok   pricefall: SD falls as route 1: said [2002, 2018, 2019, 2022], figure [2002, 2018, 2019, 2022]
+ok   pricefall: TN falls as route 1: said [2010, 2013, 2015, 2018, 2020, 2023], figure [2010, 2013, 2015, 2018, 2020, 2023]
+ok   pricefall: TX falls as route 1: said [2002, 2007, 2009, 2010, 2011, 2012, 2015, 2016, 2020], figure [2002, 2007, 2009, 2010, 2011, 2012, 2015, 2016, 2020]
+ok   pricefall: UT falls as route 1: said [2017, 2018, 2019, 2021], figure [2017, 2018, 2019, 2021]
+ok   pricefall: VA falls as route 1: said [2003, 2010, 2013, 2016, 2020, 2021], figure [2003, 2010, 2013, 2016, 2020, 2021]
+ok   pricefall: VT falls as route 1: said [2015, 2019, 2021], figure [2015, 2019, 2021]
+ok   pricefall: WA falls as route 1: said [2014, 2019], figure [2014, 2019]
+ok   pricefall: WI falls as route 1: said [2016, 2018], figure [2016, 2018]
+ok   pricefall: WV falls as route 1: said [2002, 2004, 2005, 2013, 2014, 2018], figure [2002, 2004, 2005, 2013, 2014, 2018]
+ok   pricefall: WY falls as route 1: said [2018, 2019, 2020, 2022], figure [2018, 2019, 2020, 2022]
+ok   pricefall map: longest run, Michigan: said ('MI', 10), figure ('MI', 10)
+ok   pricefall map: fell in 2025: said ['CA', 'HI', 'NC', 'NV'], figure ['CA', 'HI', 'NC', 'NV']
+ok   pricefall map: the four: said ['CA', 'HI', 'NC', 'NV'], figure ['CA', 'HI', 'NC', 'NV']
+ok   pricefall: every state fell at least twice: said 2, figure 2
+ok   pricefall count map: most falls: said ('FL', 10), figure ('FL', 10)
+note pricefall: states with the most falls (10): ['FL', 'ME']
+ok   hawaii: oil 2014 as route 1: said 64.4969399488415, figure 64.49693994884149
+ok   hawaii: sun 2014 as route 1: said 5.595046824957713, figure 5.595046824957712
+ok   hawaii: coal 2014 as route 1: said 13.897740411032839, figure 13.897740411032839
+ok   hawaii: oil 2015 as route 1: said 65.59834535227698, figure 65.59834535227698
+ok   hawaii: sun 2015 as route 1: said 6.60975471425594, figure 6.6097547142559385
+ok   hawaii: coal 2015 as route 1: said 12.049264722374737, figure 12.049264722374737
+ok   hawaii: oil 2016 as route 1: said 62.42700228212246, figure 62.42700228212246
+ok   hawaii: sun 2016 as route 1: said 8.163991690576564, figure 8.163991690576564
+ok   hawaii: coal 2016 as route 1: said 13.922726417337113, figure 13.922726417337113
+ok   hawaii: oil 2017 as route 1: said 61.469722607855346, figure 61.469722607855346
+ok   hawaii: sun 2017 as route 1: said 10.993125667483135, figure 10.993125667483135
+ok   hawaii: coal 2017 as route 1: said 12.586245493848484, figure 12.586245493848484
+ok   hawaii: oil 2018 as route 1: said 61.556063775699776, figure 61.556063775699776
+ok   hawaii: sun 2018 as route 1: said 11.670441912372699, figure 11.670441912372699
+ok   hawaii: coal 2018 as route 1: said 12.37262359638641, figure 12.37262359638641
+ok   hawaii: oil 2019 as route 1: said 62.892840280229535, figure 62.89284028022954
+ok   hawaii: sun 2019 as route 1: said 12.983050389016382, figure 12.983050389016382
+ok   hawaii: coal 2019 as route 1: said 11.91081798965009, figure 11.91081798965009
+ok   hawaii: oil 2020 as route 1: said 58.991867906637616, figure 58.99186790663763
+ok   hawaii: sun 2020 as route 1: said 17.22832766154641, figure 17.228327661546412
+ok   hawaii: coal 2020 as route 1: said 11.128567927589625, figure 11.128567927589625
+ok   hawaii: oil 2021 as route 1: said 58.43039942331282, figure 58.43039942331282
+ok   hawaii: sun 2021 as route 1: said 17.594290577102967, figure 17.594290577102967
+ok   hawaii: coal 2021 as route 1: said 10.382616556910403, figure 10.382616556910403
+ok   hawaii: oil 2022 as route 1: said 59.38728239726254, figure 59.38728239726254
+ok   hawaii: sun 2022 as route 1: said 18.256631914314042, figure 18.256631914314042
+ok   hawaii: coal 2022 as route 1: said 8.145958271346522, figure 8.145958271346524
+ok   hawaii: oil 2023 as route 1: said 66.9749393563261, figure 66.9749393563261
+ok   hawaii: sun 2023 as route 1: said 20.01422923470448, figure 20.014229234704484
+ok   hawaii: coal 2023 as route 1: said 0.0, figure 0.0
+ok   hawaii: oil 2024 as route 1: said 64.60680353262048, figure 64.60680353262049
+ok   hawaii: sun 2024 as route 1: said 21.913437286162473, figure 21.91343728616248
+ok   hawaii: coal 2024 as route 1: said 0.0, figure 0.0
+ok   hawaii: oil 2025 as route 1: said 62.28524154460566, figure 62.285241544605654
+ok   hawaii: sun 2025 as route 1: said 24.76853992574802, figure 24.768539925748016
+ok   hawaii: coal 2025 as route 1: said 0.0, figure 0.0
+ok   hawaii: oil 2026 as route 1: said 63.5162989062109, figure 63.51629890621091
+ok   hawaii: sun 2026 as route 1: said 24.6131562746635, figure 24.6131562746635
+ok   hawaii: coal 2026 as route 1: said 0.0, figure 0.0
+ok   hawaii: oil 63.5% (2026): said 63.5, figure 63.5
+ok   hawaii: oil 62.4% (2016): said 62.4, figure 62.4
+ok   hawaii: coal 13.9% (2016): said 13.9, figure 13.9
+ok   hawaii: coal none (2026): said 0.0, figure 0.0
+ok   hawaii: sun 25% (2026): said 25, figure 25
+ok   hawaii: sun 8% (2016): said 8, figure 8
+ok   hawaii: oil's MWh +6.5%: said 6.5, figure 6.5
+ok   hawaii: coal's last year 2022: said 2022, figure 2022
+ok   hawaii: as route 1: said 2022, figure 2022
+ok   hawaii: 2023 oil 67.0%: said 67.0, figure 67.0

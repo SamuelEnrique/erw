@@ -1,0 +1,194 @@
+{
+ "id": "hioil_run",
+ "kind": "run",
+ "title": "Where Hawaii's electricity came from, 2014 to 2026: oil, coal and the sun, rooftop panels counted",
+ "titleLines": 3,
+ "source": "Source: EIA, net generation by state and source (Form EIA-923) with EIA's estimate of small-scale solar, Hawaii, January to September of each year, via ERW (eia_state_generation_monthly). Shares of all the electricity made, rooftop panels counted. Sun: solar farms and rooftops.",
+ "x": [
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2014"
+  },
+  {
+   "i": 4,
+   "label": "2018"
+  },
+  {
+   "i": 8,
+   "label": "2022"
+  },
+  {
+   "i": 12,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 72,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 50,
+   "label": "50%"
+  }
+ ],
+ "series": [
+  {
+   "name": "oil",
+   "tone": "ink",
+   "values": [
+    64.497,
+    65.598,
+    62.427,
+    61.47,
+    61.556,
+    62.893,
+    58.992,
+    58.43,
+    59.387,
+    66.975,
+    64.607,
+    62.285,
+    63.516
+   ],
+   "nameI": 2
+  },
+  {
+   "name": "sun",
+   "tone": "cardinal",
+   "values": [
+    5.595,
+    6.61,
+    8.164,
+    10.993,
+    11.67,
+    12.983,
+    17.228,
+    17.594,
+    18.257,
+    20.014,
+    21.913,
+    24.769,
+    24.613
+   ],
+   "nameI": 12
+  },
+  {
+   "name": "coal",
+   "tone": "mark",
+   "values": [
+    13.898,
+    12.049,
+    13.923,
+    12.586,
+    12.373,
+    11.911,
+    11.129,
+    10.383,
+    8.146,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "nameI": 6
+  }
+ ],
+ "noBand": true,
+ "notes": [
+  {
+   "i": 9,
+   "series": 2,
+   "text": [
+    "no coal",
+    "from 2023"
+   ],
+   "anchor": "left",
+   "dx": 12,
+   "dy": -50,
+   "tone": "ink"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of Hawaii's electricity came\nfrom oil, January to September"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q251",
+  "oil": {
+   "2014": 64.497,
+   "2015": 65.598,
+   "2016": 62.427,
+   "2017": 61.47,
+   "2018": 61.556,
+   "2019": 62.893,
+   "2020": 58.992,
+   "2021": 58.43,
+   "2022": 59.387,
+   "2023": 66.975,
+   "2024": 64.607,
+   "2025": 62.285,
+   "2026": 63.516
+  },
+  "sun": {
+   "2014": 5.595,
+   "2015": 6.61,
+   "2016": 8.164,
+   "2017": 10.993,
+   "2018": 11.67,
+   "2019": 12.983,
+   "2020": 17.228,
+   "2021": 17.594,
+   "2022": 18.257,
+   "2023": 20.014,
+   "2024": 21.913,
+   "2025": 24.769,
+   "2026": 24.613
+  },
+  "coal": {
+   "2014": 13.898,
+   "2015": 12.049,
+   "2016": 13.923,
+   "2017": 12.586,
+   "2018": 12.373,
+   "2019": 11.911,
+   "2020": 11.129,
+   "2021": 10.383,
+   "2022": 8.146,
+   "2023": 0.0,
+   "2024": 0.0,
+   "2025": 0.0,
+   "2026": 0.0
+  },
+  "oil_mwh_pct_2016_2026": 6.493
+ },
+ "frames": 300
+}

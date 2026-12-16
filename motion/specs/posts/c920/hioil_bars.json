@@ -1,0 +1,94 @@
+{
+ "id": "hioil_bars",
+ "kind": "bars",
+ "title": "Hawaii's electricity from coal, the sun and oil, January to September of 2016 and of 2026",
+ "titleLines": 3,
+ "source": "Source: EIA, net generation by state and source (Form EIA-923) with EIA's estimate of small-scale solar, Hawaii, January to September of each year, via ERW (eia_state_generation_monthly). Shares of all the electricity made, rooftop panels counted. Sun: solar farms and rooftops.",
+ "rows": [
+  {
+   "label": "coal, 2016",
+   "value": 13.923,
+   "display": "14%",
+   "tone": "mark",
+   "tick": true,
+   "name": "from coal in 2016"
+  },
+  {
+   "label": "coal, 2026",
+   "value": 0.0,
+   "display": "0%",
+   "tone": "mark",
+   "tick": true,
+   "name": "from coal in 2026"
+  },
+  {
+   "label": "sun, 2016",
+   "value": 8.164,
+   "display": "8%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "from the sun in 2016"
+  },
+  {
+   "label": "sun, 2026",
+   "value": 24.613,
+   "display": "25%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "from the sun in 2026"
+  },
+  {
+   "label": "oil, 2016",
+   "value": 62.427,
+   "display": "62%",
+   "tone": "ink",
+   "tick": true,
+   "name": "from oil in 2016"
+  },
+  {
+   "label": "oil, 2026",
+   "value": 63.516,
+   "display": "64%",
+   "tone": "ink",
+   "tick": true,
+   "name": "from oil in 2026"
+  }
+ ],
+ "yMax": 70,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of Hawaii's electricity, January\nto September, came"
+ },
+ "notes": [],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q251",
+  "2016": {
+   "oil": 62.427,
+   "coal": 13.923,
+   "sun": 8.164
+  },
+  "2026": {
+   "oil": 63.516,
+   "coal": 0.0,
+   "sun": 24.613
+  }
+ },
+ "frames": 300
+}
