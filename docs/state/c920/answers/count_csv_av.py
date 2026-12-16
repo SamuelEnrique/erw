@@ -100,6 +100,13 @@ def q902():
     put("q902", "gas_share_change_pts", R2["q902"]["natural_gas_share_pct_2026"] - R2["q902"]["natural_gas_share_pct_2025"])
     put("q902", "imports_share_change_pts", R2["q902"]["imports_share_pct_2026"] - R2["q902"]["imports_share_pct_2025"])
     put("q902", "top_share_2026", max((k for k in ks if k != "batteries"), key=lambda k: (R2["q902"][f"{k}_share_pct_2026"], k)))
+    for y in YRS:                 # round Y46: each day's wind and imports, the hours held in both years
+        for t in both:
+            for k in ("wind", "imports"):
+                kk = f"{k}_day_mwh_{y}{t[:6]}"
+                R2["q902"][kk] = R2["q902"].get(kk, 0.0) + v[y + t][k]
+    put("q902", "wind_ratio", R2["q902"]["wind_mwh_2026"] / R2["q902"]["wind_mwh_2025"]); put("q902", "imports_ratio", R2["q902"]["imports_mwh_2026"] / R2["q902"]["imports_mwh_2025"])
+    put("q902", "imports_hours_below_zero_2025", sum(v["2025" + t]["imports"] < 0 for t in both)); put("q902", "imports_hours_below_zero_2026", sum(v["2026" + t]["imports"] < 0 for t in both))
 
 
 def q903():
@@ -318,6 +325,11 @@ def q914():
     put("q914", "places", len(es))
     put("q914", "top_rise", nm[max(es, key=lambda e: (v[(e, last)] - v[(e, prev)], e))]); put("q914", "top_fall", nm[min(es, key=lambda e: (v[(e, last)] - v[(e, prev)], e))])
     put("q914", "dearest_now", nm[max(es, key=lambda e: (v[(e, last)], e))]); put("q914", "cheapest_now", nm[min(es, key=lambda e: (v[(e, last)], e))])
+    for e in es:                  # round Y46: every week from January 2025, the US and California
+        if nm[e] in ("U.S.", "CALIFORNIA"):
+            for (ee, d) in v:
+                if ee == e and d >= "2025-01-01":
+                    put("q914", f"{nm[e]}_week_{d}", v[(e, d)])
 
 
 def q915():
@@ -352,6 +364,14 @@ def q916():
     lower = [d for d in v if d < last and v[d] < v[last]]
     put("q916", "first_week", min(v)); put("q916", "last_week_lower_before", max(lower) if lower else "")
     put("q916", "last_week_lower_before_kbbl", v[max(lower)] if lower else -1.0)
+    for y in range(1982, 2026):   # round Y46: the reserve at the last week held of each year
+        d = max(x for x in v if x[:4] == str(y)); put("q916", f"year_end_kbbl_{y}", v[d]); put("q916", f"year_end_week_{y}", d)
+    for m in range(1, 13):        # and at the last week held of each month of 2026
+        ds = [x for x in v if x[:7] == f"2026-{m:02d}"]
+        if ds:
+            put("q916", f"month_end_kbbl_2026-{m:02d}", v[max(ds)]); put("q916", f"month_end_week_2026-{m:02d}", max(ds))
+    put("q916", "fall_2026_03_to_09_kbbl", R2["q916"]["month_end_kbbl_2026-03"] - R2["q916"]["month_end_kbbl_2026-09"])
+    put("q916", "weeks_falling_in_year", sum(v[b] < v[a] for a, b in zip([d for d in sorted(v) if d >= yb][:-1], [d for d in sorted(v) if d >= yb][1:])))
 
 
 def q917():
