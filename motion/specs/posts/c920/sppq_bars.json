@@ -3,31 +3,15 @@
  "kind": "bars",
  "title": "Projects waiting to connect to the Southwest Power Pool's grid, by kind, 7 December 2026",
  "titleLines": 3,
- "source": "Source: Southwest Power Pool (generation interconnection queue) via ERW (spp_interconnection_queue). Active requests on 7 December 2026, GW by SPP's own fuel words; a request is not a plant.",
+ "source": "Source: Southwest Power Pool (generation interconnection queue) via ERW (spp_interconnection_queue). Active requests on 7 December 2026, GW by SPP's own fuel words; a request is not a plant. Hybrids: mostly solar or wind with storage.",
  "rows": [
   {
-   "label": "Gas and other fuels",
-   "value": 34.9405,
-   "display": "35",
-   "tone": "cardinal",
-   "tick": true,
-   "name": "Gas and other fuels"
-  },
-  {
-   "label": "Batteries",
-   "value": 30.4129,
-   "display": "30",
+   "label": "Hybrids",
+   "value": 19.2618,
+   "display": "19",
    "tone": "ink",
    "tick": true,
-   "name": "Batteries"
-  },
-  {
-   "label": "Solar",
-   "value": 26.5163,
-   "display": "27",
-   "tone": "ink",
-   "tick": true,
-   "name": "Solar"
+   "name": "Hybrids"
   },
   {
    "label": "Wind",
@@ -38,12 +22,28 @@
    "name": "Wind"
   },
   {
-   "label": "Hybrids, mostly with storage",
-   "value": 19.2618,
-   "display": "19",
+   "label": "Solar",
+   "value": 26.5163,
+   "display": "27",
    "tone": "ink",
    "tick": true,
-   "name": "Hybrids, mostly with storage"
+   "name": "Solar"
+  },
+  {
+   "label": "Batteries",
+   "value": 30.4129,
+   "display": "30",
+   "tone": "ink",
+   "tick": true,
+   "name": "Batteries"
+  },
+  {
+   "label": "Gas and other fuels",
+   "value": 34.9405,
+   "display": "35",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Gas and other fuels"
   }
  ],
  "yMax": 36,
@@ -72,11 +72,11 @@
  "facts": {
   "question": "q571",
   "gw_by_kind": {
-   "Gas and other fuels": 34.940474,
-   "Batteries": 30.412869999999998,
-   "Solar": 26.516305000000003,
+   "Hybrids": 19.261800000000004,
    "Wind": 22.841459999999998,
-   "Hybrids, mostly with storage": 19.261800000000004
+   "Solar": 26.516305000000003,
+   "Batteries": 30.412869999999998,
+   "Gas and other fuels": 34.940474
   },
   "all_gw": 133.972909
  }

@@ -71,7 +71,7 @@ def reserve():
          "titleLines": 3, "source": src,
          "x": [str(y) for y in yr], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(yr)],
          "runYMin": 0, "yMax": 35, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20"}, {"v": 30, "label": "$30"}],
-         "series": [{"name": "Responsive reserve", "tone": "cardinal", "values": [round(RR[y], 4) for y in yr], "nameV": 14},   # first stills: the name sat on its line
+         "series": [{"name": "Responsive reserve", "tone": "cardinal", "values": [round(RR[y], 4) for y in yr], "nameV": 8},   # first stills: the name sat on its line; second (11:18): at 14 it still crossed the fall after 2023
                     {"name": "Regulation up", "tone": "mark", "values": [round(RU[y], 4) for y in yr], "nameV": 31}],
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "a MW for each hour,\nresponsive reserve"},
          "endWords": ["2026: $1.57, 94% below 2023", "and 92% below 2022"],
@@ -119,12 +119,13 @@ def sppq():
     S.CHECKS.append(f"note sppq: gas {[(s_, round(gas[s_], 1)) for s_ in og]}; storage {[(s_, round(sto[s_], 1)) for s_ in os_]}")
     src = ("Source: Southwest Power Pool (generation interconnection queue) via ERW (spp_interconnection_queue). Active requests on 7 December 2026, "
            "GW by SPP's own fuel words; a request is not a plant.")
-    bars = [("Gas and other fuels", K["thermal"]), ("Batteries", K["battery"]), ("Solar", K["solar"]), ("Wind", K["wind"]), ("Hybrids, mostly with storage", K["hybrid"])]
+    # second stills (11:18): the counter ends on the last bar, so gas comes last; "Hybrids" alone (the long name ran into "Wind"), said in the source line
+    bars = [("Hybrids", K["hybrid"]), ("Wind", K["wind"]), ("Solar", K["solar"]), ("Batteries", K["battery"]), ("Gas and other fuels", K["thermal"])]
     put({"id": "sppq_bars", "kind": "bars",
          "title": "Projects waiting to connect to the Southwest Power Pool's grid, by kind, 7 December 2026",
-         "titleLines": 3, "source": src,
-         "rows": [{"label": n, "value": round(v / 1000, 4), "display": f"{v / 1000:.0f}", "tone": "cardinal" if i == 0 else "ink", "tick": True, "name": n}
-                  for i, (n, v) in enumerate(bars)],
+         "titleLines": 3, "source": src + " Hybrids: mostly solar or wind with storage.",
+         "rows": [{"label": n, "value": round(v / 1000, 4), "display": f"{v / 1000:.0f}", "tone": "cardinal" if n.startswith("Gas") else "ink", "tick": True, "name": n}
+                  for n, v in bars],
          "yMax": 36, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": " GW", "series": 0, "words": "waiting to connect:"},
          "frames": 300,
