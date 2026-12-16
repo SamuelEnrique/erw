@@ -2810,3 +2810,52 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y49.md`. The round is 
 - **Source line:** US Energy Information Administration, international energy statistics, crude oil including lease condensate, via ERW (eia_world_oil_monthly).
 - **Be careful about:** crude oil including lease condensate, not all liquids; EIA's 2026 estimates are subject to revision; nothing is said of why.
 - **Two charts:** `worldoil_run` (the world and the eight Gulf producers each month, January 2025 to June 2026, the axis from 0) and `worldoil_bars` (each Gulf producer's cut, February to May 2026; Oman's rise named in the source line). Specs `build_specs_ay.py`, 41 checks, 0 differ. A map could show the cuts by country, but seven bars carry them, and no map is drawn.
+
+## Part AZ: the 20 answers (q981 to q1000)
+
+- **Answers:** questions in `questions_az.md`, written before any table was opened; each names its span. Three groups: the year's weather and air, oil and gas at home and abroad, power abroad and at home. Answers in `answers/q981` to `q1000` (CSV, Python and Stata) and `answersAZ.json`, built by `build_az.py`.
+- **Route 2:** `count_csv_az.py`, committed before route 1's code was written. After q988's and q991's extensions: 1,195 figures, 0 differ.
+- **Faults found before any reader:**
+  - pandas reads Namibia's partner code, `NA`, as missing. Route 1 keeps it, as the csv module does (q991).
+  - The EU27 crude total ends in June 2026, so q991 covers January to June.
+  - NOAA's storm events end on 1 July, so q984 covers January to June.
+- **Refused as asked:** q987 (`rrc_lease_production_monthly` holds Martin County alone; Martin County's oil is given instead).
+- **Answered in part, each by name:** q982, q984, q986, q988, q990, q991, q995, q997, q998, q1000.
+- **Scored for round Y50:** q988, q991, q981, q982, q1000, q989, q983, q992 and q986.
+
+## Round Y50: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y50.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. T4 (carbon dioxide) and T10 (disasters declared) pass R4 in every draw, and R4 alone keeps nothing. Six readers of nine called one of the writer's phrases garbled: "sent the most less" (T3). From this round a fall is named as a fall.
+
+### Y44 (q988): a July of lease bids made the largest month of federal oil and gas revenue since 2003
+
+- **The one sentence:** In July 2026 companies bid $4.0 billion to win federal oil and gas leases in two New Mexico counties, which made July the largest month for federal oil and gas revenue since at least 2003.
+- **The numbers:**
+  - July 2026:
+    - $5.81 billion, the largest of the 284 months held from January 2003;
+    - the next largest is May 2008, at $3.85 billion;
+    - 4.5 times July 2025 ($1.28 billion);
+    - the median month from 2003 to 2025 is $0.78 billion.
+  - Lease bids (bonuses) in July 2026: Lea County $2.25 billion and Eddy County $1.76 billion, both in New Mexico; then Uintah, Utah, $0.12 billion.
+  - January to August 2026:
+    - $16.31 billion against $8.66 billion in 2025 (88% more), the second most of 24 years after 2008 ($17.89 billion, $9.06 billion of it bids);
+    - bids $4.97 billion against $0.10 billion;
+    - without any bids, $11.34 billion against $8.56 billion (32% more), the most of 24 years (2022 next, $10.96 billion).
+  - Royalties, January to August: on oil, $9.71 billion against $7.04 billion (38% more); on gas, $0.70 billion against $0.72 billion (2% less).
+- **What the readers got right:**
+  - The 88% rests on one lumpy month. The kept form leads with that month as the record, and adds that the year without bids is a record too.
+  - The figures are in dollars of each year; no claim across 2008 depends on inflation.
+  - "Bonus" means nothing to an outsider; the kept form says "bid to win a lease".
+  - The table gives no reason, and none is given.
+- **Why now:** the turn of the year; the reviews of federal leasing and of the Permian's year.
+- **Source line:** US Office of Natural Resources Revenue, monthly revenue data, via ERW (onrr_revenue_monthly). Federal land and offshore; oil, gas, gas liquids and leases not yet producing; dollars of each year.
+- **Be careful about:**
+  - Revenue is booked when ONRR receives it, not when the oil is produced.
+  - Native American land is left out.
+  - The table names counties, not the sale or the bidders.
+  - August 2026 is the newest month held.
+- **Two charts:**
+  - `fedrev_run`: each month, January 2025 to August 2026, the axis from 0. The source line names the July bids.
+  - `fedrev_bars`: January to August of each year from 2015 to 2026, without bids; 2022 and 2026 are marked.
+  - Specs `build_specs_az.py`, 50 checks, 0 differ.
+  - A map could show the bids by county, but two counties carry nearly all of it, so no map is drawn.
