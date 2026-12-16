@@ -451,6 +451,16 @@ def q819():
                 ws[k] += float(r["x_winter_2026_2027"])
             if r["capacity_mw"] != "":
                 iss[k] += float(r["capacity_mw"])
+    sea = collections.defaultdict(float)
+    for r in rows("ercot_cdr_units"):
+        if r["x_fuel"] in ("STORAGE", "GAS"):
+            for y in range(2026, 2031):
+                c = f"x_winter_{y}_{y + 1}"
+                if r[c] != "":
+                    sea[(r["x_fuel"].lower(), y)] += float(r[c])
+    for fu in ("storage", "gas"):
+        for y in range(2026, 2031):
+            put("q819", f"{fu}_winter_{y}_{y + 1}_mw", sea[(fu, y)])
     for fu in ("storage", "gas"):
         for stt in ("operating", "planned"):
             put("q819", f"{fu}_{stt}_installed_mw", iss[(fu, stt)]); put("q819", f"{fu}_{stt}_winter_mw", ws[(fu, stt)])
