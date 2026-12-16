@@ -1,0 +1,83 @@
+{
+ "id": "sppq_bars",
+ "kind": "bars",
+ "title": "Projects waiting to connect to the Southwest Power Pool's grid, by kind, 7 December 2026",
+ "titleLines": 3,
+ "source": "Source: Southwest Power Pool (generation interconnection queue) via ERW (spp_interconnection_queue). Active requests on 7 December 2026, GW by SPP's own fuel words; a request is not a plant.",
+ "rows": [
+  {
+   "label": "Gas and other fuels",
+   "value": 34.9405,
+   "display": "35",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Gas and other fuels"
+  },
+  {
+   "label": "Batteries",
+   "value": 30.4129,
+   "display": "30",
+   "tone": "ink",
+   "tick": true,
+   "name": "Batteries"
+  },
+  {
+   "label": "Solar",
+   "value": 26.5163,
+   "display": "27",
+   "tone": "ink",
+   "tick": true,
+   "name": "Solar"
+  },
+  {
+   "label": "Wind",
+   "value": 22.8415,
+   "display": "23",
+   "tone": "ink",
+   "tick": true,
+   "name": "Wind"
+  },
+  {
+   "label": "Hybrids, mostly with storage",
+   "value": 19.2618,
+   "display": "19",
+   "tone": "ink",
+   "tick": true,
+   "name": "Hybrids, mostly with storage"
+  }
+ ],
+ "yMax": 36,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " GW",
+  "series": 0,
+  "words": "waiting to connect:"
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q571",
+  "gw_by_kind": {
+   "Gas and other fuels": 34.940474,
+   "Batteries": 30.412869999999998,
+   "Solar": 26.516305000000003,
+   "Wind": 22.841459999999998,
+   "Hybrids, mostly with storage": 19.261800000000004
+  },
+  "all_gw": 133.972909
+ }
+}

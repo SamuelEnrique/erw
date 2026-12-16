@@ -95,10 +95,14 @@ def main():
         s = cu[cu.ts_utc.str[:4] == str(y)]
         rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, f"y{y}", r.ts_utc[:10]) for r in s.itertuples()]
         spec.append(["sum", f"total_mwh_year_{y}", f"y{y}"])
+    for y in (2019, 2020, 2022, 2023, 2024, 2025):   # added 10:52 UTC for round Y29's posts: each year's span to the newest day of 2026
+        s = cu[(cu.ts_utc.str[:4] == str(y)) & (cu.ts_utc.str[5:10] <= md)]
+        rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, f"span{y}", r.ts_utc[:10]) for r in s.itertuples()]
+        spec.append(["sum", f"total_mwh_span_{y}", f"span{y}"])
     f = answer("q561", "How much solar and wind power did California's grid turn away in 2026, against five years ago?", "", spec, rows, [T],
                f"CAISO, wind and solar curtailment, its day rows (MWh a Pacific day, every day held, zero included; they equal the sums of the five-minute "
                f"rows to 2025 and of the hourly rows by reason from 2026, which are not added again): 1 January to {newest[8:].lstrip('0')} "
-               f"{MONTH[int(newest[5:7])]} 2026, the newest day held, against the same days of 2021; whole years 2019 to 2025. Curtailment is what "
+               f"{MONTH[int(newest[5:7])]} 2026, the newest day held, against the same days of 2021; whole years 2019 to 2025; and the same days of each year 2019 to 2025. Curtailment is what "
                f"the grid turned down, for congestion or oversupply; the table does not say which plants.")
     for y in ("2026", "2021"):
         set_("q561", f, f"total_mwh_span_{y}", f[f"solar_mwh_span_{y}"] + f[f"wind_mwh_span_{y}"])
@@ -339,10 +343,17 @@ def main():
     for k in ("battery", "hybrid", "solar", "wind", "thermal"):
         spec += [["sum", f"{k}_mw", k], ["share", f"{k}_share_pct", f"{k}_mw", "all_mw"], ["count", f"{k}_positions", k]]
     assert (sq.k == "other").sum() == 0
+    sq = sq.assign(sx=sq.state.fillna("").replace("", "none"))   # added 10:52 UTC for round Y29's posts: each state's MW by kind
+    for (sx, k), g_ in sq.groupby(["sx", "k"]):
+        rows += [row(T, r.entity_id, "capacity_mw", "2026-12-07T00:00:00Z", r.mw, f"st_{k}_{sx}", r.state) for r in g_.itertuples()]
+        spec.append(["sum", f"state_{k}_mw_{sx}", f"st_{k}_{sx}"])
+    for sx, g_ in sq.groupby("sx"):
+        rows += [row(T, r.entity_id, "capacity_mw", "2026-12-07T00:00:00Z", r.mw, f"st_all_{sx}", r.state) for r in g_.itertuples()]
+        spec.append(["sum", f"state_all_mw_{sx}", f"st_all_{sx}"])
     f = answer("q571", "What is waiting to connect to the grid of the central plains (the Southwest Power Pool): batteries, solar, wind or gas?", "", spec, rows, [T],
                "SPP's interconnection queue as the ERW last read it (7 December 2026), active positions only (withdrawn, completed, suspended and the 34 "
                "with no status left out), MW by the ISO's own fuel and technology words: battery, hybrid (solar or wind with storage, mostly), solar, wind, "
-               "thermal (gas in all but one coal and two diesel positions). A position is a request, not a plant.")
+               "thermal (gas in all but one coal and two diesel positions); and by the state the ISO gives (four positions, 160 MW together, name none). A position is a request, not a plant.")
     for k_ in ("other_mw", "other_share_pct", "other_positions"):
         set_("q571", f, k_, 0.0)
     A["q571"]["sentence"] = (f"Of the {f['all_mw'] / 1000:.0f} GW waiting to connect to the Southwest Power Pool's grid, batteries are {f['battery_mw'] / 1000:.0f} GW "
@@ -506,10 +517,15 @@ def main():
             spec += [["mean", f"{sv.lower()}_mean_{y}", f"{sv}{y}"], ["count", f"{sv.lower()}_days_{y}", f"{sv}{y}"]]
         if sv != "ECRS":
             spec.append(["pct", f"{sv.lower()}_change_pct", f"{sv.lower()}_mean_2026", f"{sv.lower()}_mean_2023"])
+    for sv in ("RRS", "REGUP"):   # added 10:52 UTC for round Y29's posts: the same days of each year 2018 to 2025 (2021 holds February's storm)
+        for y in ("2018", "2019", "2020", "2021", "2022", "2024", "2025"):
+            s = asd[(asd.entity == f"ercot:{sv}") & (asd.ts_utc.str[:4] == y) & (asd.ts_utc.str[5:10] <= md)]
+            rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, f"{sv}{y}", r.ts_utc[:10]) for r in s.itertuples()]
+            spec += [["mean", f"{sv.lower()}_mean_{y}", f"{sv}{y}"], ["count", f"{sv.lower()}_days_{y}", f"{sv}{y}"]]
     f = answer("q577", "Did Texas pay more or less in 2026 to keep power in reserve than in 2023?", "", spec, rows, [T],
                f"ERCOT's reserve (ancillary service) prices, the day-ahead clearing price for capacity, the day's mean of its hours (USD a MW-hour, the ERW's "
                f"daily summary), the mean of the days, each service, 1 January to {newest[8:].lstrip('0')} {MONTH[int(newest[5:7])]} 2026 (the newest day "
-               f"held) against the same days of 2023. ECRS began in June 2023: its 2023 figure covers its own days and is not compared. Prices, not the "
+               f"held) against the same days of 2023; for the responsive reserve and regulation up, the same days of each year from 2018 (2021 holds February's storm). ECRS began in June 2023: its 2023 figure covers its own days and is not compared. Prices, not the "
                f"amounts bought or the cost in all.")
     set_("q577", f, "newest_day", float(newest.replace("-", "")))
     A["q577"]["sentence"] = (f"From January to {MONTH[int(newest[5:7])]} 2026, Texas paid on average ${f['rrs_mean_2026']:.2f} a MW-hour for its main reserve "

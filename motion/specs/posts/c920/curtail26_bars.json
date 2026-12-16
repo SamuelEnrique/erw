@@ -1,0 +1,113 @@
+{
+ "id": "curtail26_bars",
+ "kind": "bars",
+ "title": "Solar and wind power curtailed in California, 1 January to 3 December of each year, 2019 to 2026",
+ "titleLines": 3,
+ "source": "Source: California ISO (production and curtailments data; daily renewable reports) via ERW (caiso_curtailment_intervals). Solar and wind power curtailed, million MWh, 1 January to 3 December of each year.",
+ "rows": [
+  {
+   "label": "2019",
+   "value": 0.8994,
+   "display": "0.9",
+   "tone": "ink",
+   "tick": true,
+   "name": "2019"
+  },
+  {
+   "label": "2020",
+   "value": 1.5424,
+   "display": "1.5",
+   "tone": "ink",
+   "tick": true,
+   "name": "2020"
+  },
+  {
+   "label": "2021",
+   "value": 1.4484,
+   "display": "1.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "2021"
+  },
+  {
+   "label": "2022",
+   "value": 2.4328,
+   "display": "2.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 2.6333,
+   "display": "2.6",
+   "tone": "ink",
+   "tick": true,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 3.4013,
+   "display": "3.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 3.7374,
+   "display": "3.7",
+   "tone": "ink",
+   "tick": true,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 5.612,
+   "display": "5.6",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "yMax": 6,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "million MWh curtailed,\n1 Jan to 3 Dec"
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4,
+   "tickerIn": true
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q561",
+  "span_mwh": {
+   "2019": 899401.0509999995,
+   "2020": 1542421.7819999985,
+   "2021": 1448403.687,
+   "2022": 2432765.690999997,
+   "2023": 2633337.205000003,
+   "2024": 3401299.064999998,
+   "2025": 3737420.608,
+   "2026": 5611991.903000013
+  }
+ }
+}

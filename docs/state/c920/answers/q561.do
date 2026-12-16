@@ -55,3 +55,27 @@ display "total_mwh_year_2024 = " %20.6f f12
 quietly summarize value if role == "y2025"
 scalar f13 = r(sum)
 display "total_mwh_year_2025 = " %20.6f f13
+* f14 = total_mwh_span_2019; expected 899401.051
+quietly summarize value if role == "span2019"
+scalar f14 = r(sum)
+display "total_mwh_span_2019 = " %20.6f f14
+* f15 = total_mwh_span_2020; expected 1542421.782
+quietly summarize value if role == "span2020"
+scalar f15 = r(sum)
+display "total_mwh_span_2020 = " %20.6f f15
+* f16 = total_mwh_span_2022; expected 2432765.691
+quietly summarize value if role == "span2022"
+scalar f16 = r(sum)
+display "total_mwh_span_2022 = " %20.6f f16
+* f17 = total_mwh_span_2023; expected 2633337.205
+quietly summarize value if role == "span2023"
+scalar f17 = r(sum)
+display "total_mwh_span_2023 = " %20.6f f17
+* f18 = total_mwh_span_2024; expected 3401299.065
+quietly summarize value if role == "span2024"
+scalar f18 = r(sum)
+display "total_mwh_span_2024 = " %20.6f f18
+* f19 = total_mwh_span_2025; expected 3737420.608
+quietly summarize value if role == "span2025"
+scalar f19 = r(sum)
+display "total_mwh_span_2025 = " %20.6f f19

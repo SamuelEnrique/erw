@@ -1,0 +1,63 @@
+# Chain 920, q598: Which European Union country gets the most of its energy from renewables, and which rose the most in ten years?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: Eurostat nrg_ind_ren, the overall share of energy from renewable sources (REN, the Renewable Energy Directive's measure), %, the 27 members, 2024 (the newest year every member holds; 2025 is partial and provisional) and 2014; the EU27's own line beside.
+# eurostat_renewable_shares_annual: Retrieved: 20261025T223442Z (UTC) by warehouse/connectors/eurostat_renewable_shares.py; the file retrieved 2026-10-25T22:32:49Z
+# eurostat_renewable_shares_annual: Source: eurostat:nrg_ind_ren Eurostat, Share of energy from renewable sources (nrg_ind_ren), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table
+# eurostat_renewable_shares_annual: File holds 3095 rows, 2004-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 3095 rows: 3095 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_renewable_shares_annual,eurostat_renewable_shares:AT,renewable_share_overall,2014-01-01T00:00:00Z,33.55,m14,AT
+eurostat_renewable_shares_annual,eurostat_renewable_shares:AT,renewable_share_overall,2024-01-01T00:00:00Z,42.951,m24,AT
+eurostat_renewable_shares_annual,eurostat_renewable_shares:BE,renewable_share_overall,2014-01-01T00:00:00Z,8.038,m14,BE
+eurostat_renewable_shares_annual,eurostat_renewable_shares:BE,renewable_share_overall,2024-01-01T00:00:00Z,14.336,m24,BE
+eurostat_renewable_shares_annual,eurostat_renewable_shares:BG,renewable_share_overall,2014-01-01T00:00:00Z,18.05,m14,BG
+eurostat_renewable_shares_annual,eurostat_renewable_shares:BG,renewable_share_overall,2024-01-01T00:00:00Z,23.21,m24,BG
+eurostat_renewable_shares_annual,eurostat_renewable_shares:CY,renewable_share_overall,2014-01-01T00:00:00Z,9.144,m14,CY
+eurostat_renewable_shares_annual,eurostat_renewable_shares:CY,renewable_share_overall,2024-01-01T00:00:00Z,20.844,m24,CY
+eurostat_renewable_shares_annual,eurostat_renewable_shares:CZ,renewable_share_overall,2014-01-01T00:00:00Z,15.074,m14,CZ
+eurostat_renewable_shares_annual,eurostat_renewable_shares:CZ,renewable_share_overall,2024-01-01T00:00:00Z,19.211,m24,CZ
+eurostat_renewable_shares_annual,eurostat_renewable_shares:DE,renewable_share_overall,2014-01-01T00:00:00Z,14.381,m14,DE
+eurostat_renewable_shares_annual,eurostat_renewable_shares:DE,renewable_share_overall,2024-01-01T00:00:00Z,22.474,m24,DE
+eurostat_renewable_shares_annual,eurostat_renewable_shares:DK,renewable_share_overall,2014-01-01T00:00:00Z,29.31,m14,DK
+eurostat_renewable_shares_annual,eurostat_renewable_shares:DK,renewable_share_overall,2024-01-01T00:00:00Z,46.461,m24,DK
+eurostat_renewable_shares_annual,eurostat_renewable_shares:EE,renewable_share_overall,2014-01-01T00:00:00Z,26.13,m14,EE
+eurostat_renewable_shares_annual,eurostat_renewable_shares:EE,renewable_share_overall,2024-01-01T00:00:00Z,42.232,m24,EE
+eurostat_renewable_shares_annual,eurostat_renewable_shares:EL,renewable_share_overall,2014-01-01T00:00:00Z,15.683,m14,EL
+eurostat_renewable_shares_annual,eurostat_renewable_shares:EL,renewable_share_overall,2024-01-01T00:00:00Z,25.364,m24,EL
+eurostat_renewable_shares_annual,eurostat_renewable_shares:ES,renewable_share_overall,2014-01-01T00:00:00Z,15.879,m14,ES
+eurostat_renewable_shares_annual,eurostat_renewable_shares:ES,renewable_share_overall,2024-01-01T00:00:00Z,25.417,m24,ES
+eurostat_renewable_shares_annual,eurostat_renewable_shares:FI,renewable_share_overall,2014-01-01T00:00:00Z,38.633,m14,FI
+eurostat_renewable_shares_annual,eurostat_renewable_shares:FI,renewable_share_overall,2024-01-01T00:00:00Z,52.124,m24,FI
+eurostat_renewable_shares_annual,eurostat_renewable_shares:FR,renewable_share_overall,2014-01-01T00:00:00Z,14.362,m14,FR
+eurostat_renewable_shares_annual,eurostat_renewable_shares:FR,renewable_share_overall,2024-01-01T00:00:00Z,23.229,m24,FR
+eurostat_renewable_shares_annual,eurostat_renewable_shares:HR,renewable_share_overall,2014-01-01T00:00:00Z,27.817,m14,HR
+eurostat_renewable_shares_annual,eurostat_renewable_shares:HR,renewable_share_overall,2024-01-01T00:00:00Z,26.477,m24,HR
+eurostat_renewable_shares_annual,eurostat_renewable_shares:HU,renewable_share_overall,2014-01-01T00:00:00Z,14.618,m14,HU
+eurostat_renewable_shares_annual,eurostat_renewable_shares:HU,renewable_share_overall,2024-01-01T00:00:00Z,18.264,m24,HU
+eurostat_renewable_shares_annual,eurostat_renewable_shares:IE,renewable_share_overall,2014-01-01T00:00:00Z,8.516,m14,IE
+eurostat_renewable_shares_annual,eurostat_renewable_shares:IE,renewable_share_overall,2024-01-01T00:00:00Z,16.064,m24,IE
+eurostat_renewable_shares_annual,eurostat_renewable_shares:IT,renewable_share_overall,2014-01-01T00:00:00Z,17.082,m14,IT
+eurostat_renewable_shares_annual,eurostat_renewable_shares:IT,renewable_share_overall,2024-01-01T00:00:00Z,19.385,m24,IT
+eurostat_renewable_shares_annual,eurostat_renewable_shares:LT,renewable_share_overall,2014-01-01T00:00:00Z,23.592,m14,LT
+eurostat_renewable_shares_annual,eurostat_renewable_shares:LT,renewable_share_overall,2024-01-01T00:00:00Z,35.408,m24,LT
+eurostat_renewable_shares_annual,eurostat_renewable_shares:LU,renewable_share_overall,2014-01-01T00:00:00Z,4.471,m14,LU
+eurostat_renewable_shares_annual,eurostat_renewable_shares:LU,renewable_share_overall,2024-01-01T00:00:00Z,14.742,m24,LU
+eurostat_renewable_shares_annual,eurostat_renewable_shares:LV,renewable_share_overall,2014-01-01T00:00:00Z,38.629,m14,LV
+eurostat_renewable_shares_annual,eurostat_renewable_shares:LV,renewable_share_overall,2024-01-01T00:00:00Z,45.535,m24,LV
+eurostat_renewable_shares_annual,eurostat_renewable_shares:MT,renewable_share_overall,2014-01-01T00:00:00Z,4.744,m14,MT
+eurostat_renewable_shares_annual,eurostat_renewable_shares:MT,renewable_share_overall,2024-01-01T00:00:00Z,17.21,m24,MT
+eurostat_renewable_shares_annual,eurostat_renewable_shares:NL,renewable_share_overall,2014-01-01T00:00:00Z,5.415,m14,NL
+eurostat_renewable_shares_annual,eurostat_renewable_shares:NL,renewable_share_overall,2024-01-01T00:00:00Z,20.18,m24,NL
+eurostat_renewable_shares_annual,eurostat_renewable_shares:PL,renewable_share_overall,2014-01-01T00:00:00Z,11.605,m14,PL
+eurostat_renewable_shares_annual,eurostat_renewable_shares:PL,renewable_share_overall,2024-01-01T00:00:00Z,17.77,m24,PL
+eurostat_renewable_shares_annual,eurostat_renewable_shares:PT,renewable_share_overall,2014-01-01T00:00:00Z,29.508,m14,PT
+eurostat_renewable_shares_annual,eurostat_renewable_shares:PT,renewable_share_overall,2024-01-01T00:00:00Z,36.319,m24,PT
+eurostat_renewable_shares_annual,eurostat_renewable_shares:RO,renewable_share_overall,2014-01-01T00:00:00Z,24.845,m14,RO
+eurostat_renewable_shares_annual,eurostat_renewable_shares:RO,renewable_share_overall,2024-01-01T00:00:00Z,25.378,m24,RO
+eurostat_renewable_shares_annual,eurostat_renewable_shares:SE,renewable_share_overall,2014-01-01T00:00:00Z,51.151,m14,SE
+eurostat_renewable_shares_annual,eurostat_renewable_shares:SE,renewable_share_overall,2024-01-01T00:00:00Z,62.846,m24,SE
+eurostat_renewable_shares_annual,eurostat_renewable_shares:SI,renewable_share_overall,2014-01-01T00:00:00Z,22.459,m14,SI
+eurostat_renewable_shares_annual,eurostat_renewable_shares:SI,renewable_share_overall,2024-01-01T00:00:00Z,25.001,m24,SI
+eurostat_renewable_shares_annual,eurostat_renewable_shares:SK,renewable_share_overall,2014-01-01T00:00:00Z,11.713,m14,SK
+eurostat_renewable_shares_annual,eurostat_renewable_shares:SK,renewable_share_overall,2024-01-01T00:00:00Z,18.092,m24,SK
+eurostat_renewable_shares_annual,eurostat_renewable_shares:EU27_2020,renewable_share_overall,2014-01-01T00:00:00Z,17.416,eu14,EU27_2020
+eurostat_renewable_shares_annual,eurostat_renewable_shares:EU27_2020,renewable_share_overall,2024-01-01T00:00:00Z,25.241,eu24,EU27_2020
