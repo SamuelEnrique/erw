@@ -98,8 +98,10 @@ def ym_sum(m, last_mm, first=None):
 
 # ---------------- BB1. Water, heat and the grid
 def q1021():
-    e = {}; s = {}
+    e = {}; s = {}; alld = {}
     for r in rows("usbr_mead_powell_daily"):
+        if r["entity"] == "usbr_hydrodata:921" and r["variable"] == "pool_elevation" and r["value"] and r["ts_utc"] >= "1938":
+            alld[r["ts_utc"][:10]] = float(r["value"])
         if r["entity"] == "usbr_hydrodata:921" and r["ts_utc"][5:10] == "10-22" and r["value"]:
             if r["variable"] == "pool_elevation":
                 e[r["ts_utc"][:4]] = float(r["value"])
@@ -111,6 +113,12 @@ def q1021():
     lo = [y for y in e if e[y] < e["2026"]]; put("q1021", "years_lower", ",".join(sorted(lo)))
     put("q1021", "storage_af_2026", s["2026"]); put("q1021", "storage_af_2025", s["2025"]); put("q1021", "storage_change_pct", pct(s["2026"], s["2025"]))
     put("q1021", "ft_below_2000", e["2000"] - e["2026"])
+    # every day from 1938 (the lake was filling in 1935 to 1937): the lowest, and the lowest before 2026
+    lo_d = min(alld, key=lambda k: (alld[k], k)); put("q1021", "alldays_min_ft", alld[lo_d]); put("q1021", "alldays_min_date", lo_d)
+    pre = {k: v for k, v in alld.items() if k < "2026"}; pd_ = min(pre, key=lambda k: (pre[k], k))
+    put("q1021", "pre2026_min_ft", pre[pd_]); put("q1021", "pre2026_min_date", pd_)
+    below = sorted(k for k in alld if k >= "2026" and alld[k] < pre[pd_])
+    put("q1021", "days_2026_below_pre2026_min", len(below)); put("q1021", "first_day_below_pre2026_min", below[0]); put("q1021", "ft_below_pre2026_min", pre[pd_] - alld[lo_d])
 
 
 def q1022():
@@ -339,6 +347,11 @@ def q1034():
     put("q1034", "last_month", max(m)); put("q1034", "rank_2026", ranks(s, "2026")[0]); put("q1034", "max_year", ranks(s, "2026")[1]); put("q1034", "change_pct", pct(s["2026"], s["2025"]))
     put("q1034", "bcf_d_2026", s["2026"] / 61 / 1e3); put("q1034", "jul_2026_mmcf", m["2026-07"])
     J = {y: m[f"{y}-07"] for y in s}; put("q1034", "jul_rank_2026", ranks(J, "2026")[0]); put("q1034", "jul_max_year", ranks(J, "2026")[1])
+    # every month held: July 2026's rank, and the month before it with the most
+    put("q1034", "months_held", len(m)); put("q1034", "first_month", min(m)); put("q1034", "jul_2026_rank_all_months", ranks(m, "2026-07")[0])
+    o = sorted((k for k in m if k != "2026-07"), key=lambda k: (-m[k], k)); put("q1034", "next_month", o[0]); put("q1034", "next_month_mmcf", m[o[0]])
+    put("q1034", "jul_2026_vs_next_pct", pct(m["2026-07"], m[o[0]])); put("q1034", "jul_2026_bcf_d", m["2026-07"] / 31 / 1e3); put("q1034", "jul_2025_mmcf", m["2025-07"])
+    put("q1034", "jul_2026_vs_2025_pct", pct(m["2026-07"], m["2025-07"])); put("q1034", "jul_2001_mmcf", m["2001-07"]); put("q1034", "jul_2026_vs_2001_pct", pct(m["2026-07"], m["2001-07"]))
 
 
 def q1035():
