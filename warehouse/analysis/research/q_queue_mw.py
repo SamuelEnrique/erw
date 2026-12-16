@@ -416,3 +416,37 @@ PY = PY + '''if "cohort" in d.columns:      # session 23165: the requests that e
         print("%s_projects=%d" % (s, len(g)))
         print("%s_mw=%.3f" % (s, g["mw"].sum()))
 '''
+
+
+# chain 910 (session 23183, the sixteenth thirty's rd03, a venture investor's "How many GW of solar requests sat active in CAISO's interconnection
+# queue at the end of 2025, against storage requests?", refused: CAISO's own report stands on the day read). Berkeley Lab's file holds ERCOT's
+# and CAISO's queues too, as they stood at the end of the year it names; a year's end asked of either is read from it when it is that year,
+# and the card says that the grid's own report, as held, stands on the day it was read. Any other year's end stays refused as before
+_compute_183 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    m = YEAR_END.search(question or "")
+    if not m or ENTRY_165.search(question or ""):
+        return _compute_183(in_dir, question)
+    grid, _fuel, status = read_question(YEAR_END.sub(" ", question, count=1))
+    if grid not in ("ERCOT", "CAISO") or status == "withdrawn":
+        return _compute_183(in_dir, question)
+    keep = GRIDS[grid]
+    GRIDS[grid] = (keep[0], "lbnl_interconnection_queue")
+    try:
+        rows, meta = _compute_183(in_dir, question)
+    finally:
+        GRIDS[grid] = keep
+    year = next(g for g in m.groups() if g)
+    meta["switched"] = (f"{grid}'s own queue report, as held, stands on the day it was read, so {poss(grid)} queue at the end of {year} is read "
+                        "from Berkeley Lab's file, which gives it as it stood then")
+    return rows, meta
+# session 23183: "how many GW of solar requests" asks for GW; the requests are what the GW belongs to, not a count asked beside it. Side by
+# side, "MW (or GW) of ... requests (projects)" is read as the MW alone; a count asked in its own words ("how many requests") stays a count
+_side_number_183 = SIDE_NUMBER
+_MW_OF_183 = re.compile(r"\b(mw|megawatts?|gw|gigawatts?) of ((?:[a-z]+ ){0,3}?)(?:projects?|requests?)\b", re.IGNORECASE)
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: F811, N802
+    return _side_number_183(_MW_OF_183.sub(r"\1 of \2capacity", question or ""), meta, n)

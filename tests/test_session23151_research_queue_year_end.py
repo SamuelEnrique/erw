@@ -67,8 +67,11 @@ class YearEnd(unittest.TestCase):
     def test_what_stays_refused(self):
         for q, said in (("How many battery storage requests were active in SPP's interconnection queue at the end of 2024?",
                          "gives the queues at the end of 2025"),
+                        # chain 910 (session 23183, the sixteenth thirty's rd03): ERCOT's and CAISO's queues at the end of the year Berkeley
+                        # Lab's file names are read from that file since then (pinned in tests/test_session23183_research_queue_year_end_isos.py);
+                        # the file written here holds SPP's requests only, so ERCOT's is refused as holding none
                         ("How many battery storage requests were active in ERCOT's interconnection queue at the end of 2025?",
-                         "the queue as it stood at the end of 2025 is not held"),
+                         "no active battery projects are listed in ERCOT's queue"),
                         ("How many battery storage requests were active in SPP's interconnection queue in 2025?", "not as of a year named")):
             self.assertIn(said, self.ask(q).get("refusal") or "", q)
 
