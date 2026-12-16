@@ -118,8 +118,9 @@ def main():
     first = d.ts_utc.min()
     d = d[d.value.notna() & (d.ts_utc.str[:10] <= "2026-12-13")].copy(); d["y"] = d.ts_utc.str[:4]
     rows = []
-    f = answer("q1042", "What was the most power California's batteries gave to the grid at one moment from 1 January to 13 December 2026, and when, against the most in 2025?", "", [], rows, [T],
-               "In part: CAISO's Total batteries, five-minute values (MW, positive a discharge); the table begins on 24 August 2025, so 2025's most is from that day. The most charging beside.")
+    f = answer("q1042", "What was the most power California's batteries gave to the grid at one moment from 1 January to 13 December 2026, and when, against the most in 2025?", "", [], rows, [T, "caiso_fuel_supply_history", "caiso_fuel_supply"],
+               "CAISO's Total batteries, five-minute values (MW, positive a discharge), held from 24 August 2025, so 2025's most at one moment is from that day; the most charging beside. "
+               "Each year's highest hour (the mean of the hour's five-minute values) from CAISO's supply by fuel, held from June 2018, so 2025's highest hour is the whole year's.")
     for y in sorted(d.y.unique()):
         z = d[d.y == y].sort_values("ts_utc")
         hi = z.loc[z.value == z.value.max()].iloc[0]; lo = z.loc[z.value == z.value.min()].iloc[0]
@@ -128,6 +129,15 @@ def main():
         rows.append(row(T, "caiso:ISO", "batteries_mw", hi.ts_utc, float(hi.value), "the most discharge (MW)", y))
         rows.append(row(T, "caiso:ISO", "batteries_mw", lo.ts_utc, float(lo.value), "the most charging (MW, negative)", y))
     set_("q1042", f, "first_ts_2025", first); set_("q1042", f, "change_pct", pc(f["max_mw_2026"], f["max_mw_2025"]))
+    # extended for round Y53: each year's highest hour from CAISO's fuel supply (hourly means), June 2018 on
+    hs = pd.concat([read(t_, usecols=["variable", "ts_utc", "value"]) for t_ in ("caiso_fuel_supply_history", "caiso_fuel_supply")])
+    hs = hs[(hs.variable == "batteries_mw") & hs.value.notna() & (hs.ts_utc.str[:10] <= "2026-12-13")].copy(); hs["y"] = hs.ts_utc.str[:4]
+    hs = hs.sort_values("ts_utc").sort_values("value", ascending=False, kind="mergesort").drop_duplicates("y", keep="first").set_index("y")
+    hb = {y: float(hs.value[y]) for y in sorted(hs.index)}
+    for y in sorted(hb):
+        set_("q1042", f, f"hr_max_mw_{y}", hb[y]); set_("q1042", f, f"hr_max_ts_{y}", hs.ts_utc[y])
+        rows.append(row("caiso_fuel_supply_history" if y < "2025" or hs.ts_utc[y] < "2025-06-01T07" else "caiso_fuel_supply", "caiso:ISO", "batteries_mw", hs.ts_utc[y], hb[y], "the year's highest hour (MW)", y))
+    set_("q1042", f, "hr_years", len(hb)); set_("q1042", f, "hr_change_pct", pc(hb["2026"], hb["2025"])); set_("q1042", f, "hr_x_2019", hb["2026"] / hb["2019"])
     A["q1042"]["sentence"] = (f"California's batteries gave the grid {f['max_mw_2026']:,.0f} MW at their most in 2026 (to 13 December), at {f['max_ts_2026'][:16]} UTC, "
                               f"{f['change_pct']:.1f}% more than their most from 24 August 2025, when the table begins ({f['max_mw_2025']:,.0f} MW).")
 

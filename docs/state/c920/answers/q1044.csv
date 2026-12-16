@@ -1,5 +1,5 @@
 # Chain 920, q1044: On which day from 1 January to 15 December 2026 was the most of America's nuclear capacity out of service, and how much, against the most on any day of 2025?
-# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:32:43Z
 # Careful: EIA's daily US nuclear outages (MW) and their share of the fleet's capacity, each year's days from 1 January to 15 December, from 2007.
 # eia_nuclear_outages_daily: Retrieved: 20261216T190203Z (UTC) by warehouse/connectors/eia_nuclear_outages.py; 3 requests of 4
 # eia_nuclear_outages_daily: Source: eia:nuclear-outages/us-nuclear-outages U.S. Energy Information Administration, Status of U.S. Nuclear Outages (API v2), https://www.eia.gov/nuclear/outages/

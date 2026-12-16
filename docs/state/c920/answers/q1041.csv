@@ -1,5 +1,5 @@
 # Chain 920, q1041: How much electricity did the Northwest's federal grid (Bonneville) take from the wind from 1 January to 22 October 2026, against the same span of each year held?
-# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:32:43Z
 # Careful: BPA's balancing authority's wind, the sum of its hourly means (MWh) over the UTC hours from 1 January to 22 October of each year from 2020; the share of the load over the hours holding both.
 # bpa_ba_hourly: Retrieved: 20261024T001849Z (UTC) by warehouse/connectors/bpa_ba.py; the latest file retrieved 2026-10-23T23:27:26Z; formats 2020 old, 2021 old, 2022 new, 2023 new, 2024 new, 2025 new, 2026 new
 # bpa_ba_hourly: Source: bpa:ba_load_generation Bonneville Power Administration, Transmission Services, VER and Balancing Authority Monitoring, https://transmission.bpa.gov/Business/Operations/Wind/default.aspx

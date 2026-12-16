@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T23:24:53Z",
+ "built": "2026-12-16T23:32:43Z",
  "tables": {
   "bpa_ba_hourly": [
    "# Retrieved: 20261024T001849Z (UTC) by warehouse/connectors/bpa_ba.py; the latest file retrieved 2026-10-23T23:27:26Z; formats 2020 old, 2021 old, 2022 new, 2023 new, 2024 new, 2025 new, 2026 new",
@@ -11,6 +11,17 @@
    "# Retrieved: 20261216T083411Z (UTC) by warehouse/connectors/caiso_outlook.py",
    "# Source: caiso:todays_outlook_storage California ISO, Today's Outlook, storage history files (https://www.caiso.com/outlook/history/YYYYMMDD/storage.csv)",
    "# File holds 412092 rows, 2025-08-24T07:00:00Z to 2026-12-16T07:55:00Z. This run wrote 25920 rows: 1728 new, 24192 replacing earlier rows with the same (entity, variable, ts_utc); 386172 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "caiso_fuel_supply_history": [
+   "# Retrieved: 20261006T091710Z (UTC) by warehouse/connectors/caiso_fuel_supply_history.py",
+   "# Source: caiso:todays_outlook_fuelsource_history California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)",
+   "# File holds 782808 rows, 2018-06-01T07:00:00Z to 2025-06-01T06:00:00Z. This run wrote 782808 rows: 782808 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "caiso_fuel_supply": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T081016Z (UTC) by warehouse/connectors/caiso_fuel_supply.py",
+   "# Source: caiso:todays_outlook_fuelsource California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)",
+   "# File holds 174083 rows, 2025-06-01T07:00:00Z to 2026-12-16T07:00:00Z. This run wrote 936 rows: 624 new, 312 replacing earlier rows with the same (entity, variable, ts_utc); 173147 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
   ],
   "eia930_forecast_error_daily": [
    "# Source: erw:forecast_error ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/forecast_error.md",
@@ -166,13 +177,36 @@
     "charge_max_mw_2026": 11838.0,
     "charge_max_ts_2026": "2026-10-06T16:40:00Z",
     "first_ts_2025": "2025-08-24T07:00:00Z",
-    "change_pct": 22.1798018361967
+    "change_pct": 22.1798018361967,
+    "hr_max_mw_2018": 87.5833,
+    "hr_max_ts_2018": "2018-09-14T01:00:00Z",
+    "hr_max_mw_2019": 78.1667,
+    "hr_max_ts_2019": "2019-03-23T20:00:00Z",
+    "hr_max_mw_2020": 234.0,
+    "hr_max_ts_2020": "2020-12-16T17:00:00Z",
+    "hr_max_mw_2021": 1362.3333,
+    "hr_max_ts_2021": "2021-08-18T02:00:00Z",
+    "hr_max_mw_2022": 2962.5,
+    "hr_max_ts_2022": "2022-09-06T01:00:00Z",
+    "hr_max_mw_2023": 4780.75,
+    "hr_max_ts_2023": "2023-09-25T01:00:00Z",
+    "hr_max_mw_2024": 7848.75,
+    "hr_max_ts_2024": "2024-10-08T01:00:00Z",
+    "hr_max_mw_2025": 10707.3333,
+    "hr_max_ts_2025": "2025-08-07T02:00:00Z",
+    "hr_max_mw_2026": 12680.5,
+    "hr_max_ts_2026": "2026-08-20T02:00:00Z",
+    "hr_years": 9,
+    "hr_change_pct": 18.428180432190345,
+    "hr_x_2019": 162.22381141841728
    },
    "spec": [],
    "tables": [
-    "caiso_battery_storage"
+    "caiso_battery_storage",
+    "caiso_fuel_supply_history",
+    "caiso_fuel_supply"
    ],
-   "careful": "In part: CAISO's Total batteries, five-minute values (MW, positive a discharge); the table begins on 24 August 2025, so 2025's most is from that day. The most charging beside.",
+   "careful": "CAISO's Total batteries, five-minute values (MW, positive a discharge), held from 24 August 2025, so 2025's most at one moment is from that day; the most charging beside. Each year's highest hour (the mean of the hour's five-minute values) from CAISO's supply by fuel, held from June 2018, so 2025's highest hour is the whole year's.",
    "note": ""
   },
   {

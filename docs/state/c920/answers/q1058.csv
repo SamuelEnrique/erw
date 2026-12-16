@@ -1,5 +1,5 @@
 # Chain 920, q1058: How much electricity did India make from coal in 2024, the newest year held, against 2014?
-# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:32:43Z
 # Careful: Refused as asked: EIA's international electricity held is the US's, Canada's and Mexico's, not India's. Their generation from coal (MWh) and its share of all generation are given.
 # eia_international_electricity_annual: Retrieved: 20261023T045557Z (UTC) by warehouse/connectors/eia_international_electricity.py; 0 requests of 20
 # eia_international_electricity_annual: Source: eia:international U.S. Energy Information Administration, International Energy Statistics (API v2, route international), https://www.eia.gov/international/data/world

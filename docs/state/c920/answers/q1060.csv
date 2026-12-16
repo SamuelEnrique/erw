@@ -1,5 +1,5 @@
 # Chain 920, q1060: Which pair of US regions traded the most electricity with each other from 1 January to 14 December 2026, against the same span of 2025?
-# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:32:43Z
 # Careful: The ERW's EIA-930 region pairs: the hourly flow between each pair, its absolute value summed (MWh) over the UTC hours from 1 January to 14 December; pairs with Canada or Mexico are left out of the ranking.
 # eia930_region_pair_hourly: Source: erw:eia930_ba_interchange_hourly the ERW's eia930_ba_interchange_hourly, summed by region pair, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/eia930_region_hourly.md
 # eia930_region_pair_hourly: Retrieved: 20261216T192905Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py

@@ -1,5 +1,5 @@
 # Chain 920, q1048: How much crude oil does EIA's newest Short-Term Energy Outlook expect the US to produce in 2027, against 2026?
-# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:32:43Z
 # Careful: Refused as asked: the Outlook's series held are electricity prices and the shares of US generation, not crude oil production. The shares are given, the release of 10 November 2026, the simple mean of each year's twelve months (a ratio).
 # eia_steo_forecasts: Retrieved: 20261128T053738Z (UTC) by warehouse/connectors/eia_steo.py; 6 requests of 20
 # eia_steo_forecasts: Source: eia:steo U.S. Energy Information Administration, Short-Term Energy Outlook (API v2, route steo), https://www.eia.gov/outlooks/steo/
