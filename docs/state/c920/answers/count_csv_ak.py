@@ -130,6 +130,15 @@ def q684():
         if None not in w26 and None not in s25:
             put("q684", f"{ab}_winter2526", sum(w26)); put("q684", f"{ab}_summer2025", sum(s25))
     put("q684", "newest_month", max(k for (vv, k) in m))
+    # Round Y35 (kept, Y20): each winter held whole (December of the year before, January, February), deliveries, purchased
+    # receipts and the net, named by the year of its January.
+    nets = {}
+    for y in range(2000, 2027):
+        ks = (f"{y - 1}-12", f"{y}-01", f"{y}-02")
+        if all(("deliveries_us", k) in m and ("receipts_us_purchased", k) in m for k in ks):
+            e = sum(m[("deliveries_us", k)] for k in ks); i = sum(m[("receipts_us_purchased", k)] for k in ks)
+            put("q684", f"exp_w{y}", e); put("q684", f"imp_w{y}", i); put("q684", f"net_w{y}", e - i); nets[y] = e - i
+    put("q684", "winters_held", len(nets)); put("q684", "first_winter", min(nets)); put("q684", "least_net_winter", min(nets, key=nets.get))
 
 
 def q685():
@@ -199,6 +208,15 @@ def q688():
             if k in m[top]:
                 put("q688", f"{st}_top_{part}", m[top][k])
     put("q688", "months_2026", len(ms)); put("q688", "last_month", ms[-1]); put("q688", "last_month_days_held", m[ms[-1]]["dayahead_2h_days_held"])
+    # Round Y35 (kept, Y21): January to October of each year held, day-ahead schedule, total, and the months held.
+    jo = collections.defaultdict(list)
+    for r in rows("battery_stack_monthly"):
+        if r["entity"] == "ercot:HB_HUBAVG" and r["variable"] == "dayahead_2h_revenue_total_usd_per_mw" and "01" <= r["ts_utc"][5:7] <= "10":
+            jo[r["ts_utc"][:4]].append(float(r["value"]))
+    for y in sorted(jo):
+        put("q688", f"dayahead_janoct_{y}", sum(jo[y])); put("q688", f"dayahead_janoct_months_{y}", len(jo[y]))
+    whole = {y: sum(v) for y, v in jo.items() if len(v) == 10}
+    put("q688", "janoct_years", len(whole)); put("q688", "janoct_least_year", min(whole, key=whole.get)); put("q688", "janoct_most_year", max(whole, key=whole.get))
 
 
 def q689():
