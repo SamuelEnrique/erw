@@ -1,6 +1,6 @@
 # Chain 920, q1069: In the federal map of transmission lines of November 2026, which owner holds the most miles of line of 345 kV or more?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:53:10Z
-# Careful: HIFLD's electric power transmission lines: the length (km on a sphere, given in miles) of lines of 345 kV or more, summed by HIFLD's owner as printed; an owner given as NOT AVAILABLE is left out of the ranking but counted in the total.
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
+# Careful: HIFLD's electric power transmission lines: the length (km on a sphere, given in miles) of lines of 345 kV or more, summed by HIFLD's owner as printed; an owner given as NOT AVAILABLE is left out of the ranking but counted in the total. HIFLD prints owners as each source wrote them: American Electric Power's names and Oncor's two spellings are also summed (mended after round Y54).
 # hifld_transmission_lines: Retrieved: 20261120T024853Z (UTC) by warehouse/connectors/hifld_lines.py get; built 20261120T030904Z (UTC) by its build
 # hifld_transmission_lines: Source: hifld:transmission_lines Homeland Infrastructure Foundation-Level Data (HIFLD), Electric Power Transmission Lines (ORNL, NGA HSIP), as served by Penn State's PASDA: https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/178/query where VOLTAGE>=230, in batches (sha256 ba039a3a2b7259dc6b474d2ffcf408f3bd3f628dfd7cab5ef5e7cf513094de10, saved at warehouse/raw/hifld
 # hifld_transmission_lines: File holds 10692 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
@@ -10,3 +10,4 @@ hifld_transmission_lines,hifld,"x_length_km, sum, in miles",2026-11-20T00:00:00Z
 hifld_transmission_lines,hifld,"x_length_km, sum, in miles",2026-11-20T00:00:00Z,3335.4397816750175,miles of 345 kV or more,PACIFICORP
 hifld_transmission_lines,hifld,"x_length_km, sum, in miles",2026-11-20T00:00:00Z,1876.814403881333,miles of 345 kV or more,TENNESSEE VALLEY AUTHORITY
 hifld_transmission_lines,hifld,"x_length_km, sum, in miles",2026-11-20T00:00:00Z,1811.7941223256184,miles of 345 kV or more,"AMERICAN ELECTRIC POWER CO., INC"
+hifld_transmission_lines,hifld,"x_length_km, sum, in miles",2026-11-20T00:00:00Z,6470.033752883162,miles of 345 kV or more,American Electric Power's names together

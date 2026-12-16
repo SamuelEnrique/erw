@@ -308,15 +308,21 @@ def main():
     rows = []
     f = answer("q1069", "In the federal map of transmission lines of November 2026, which owner holds the most miles of line of 345 kV or more?", "", [], rows, [T],
                "HIFLD's electric power transmission lines: the length (km on a sphere, given in miles) of lines of 345 kV or more, summed by HIFLD's owner as printed; "
-               "an owner given as NOT AVAILABLE is left out of the ranking but counted in the total.")
+               "an owner given as NOT AVAILABLE is left out of the ranking but counted in the total. HIFLD prints owners as each source wrote them: "
+               "American Electric Power's names and Oncor's two spellings are also summed (mended after round Y54).")
     set_("q1069", f, "lines_ge345", int(len(d))); set_("q1069", f, "miles_ge345", tot / 1.609344)
     set_("q1069", f, "not_available_miles", float(km.get("NOT AVAILABLE", 0.0)) / 1.609344)
     o = sorted((k for k in km.index if k not in ("NOT AVAILABLE", "(none)")), key=lambda k: (-km[k], k))
     for i, k in enumerate(o[:5]):
         set_("q1069", f, f"top{i + 1}", k); set_("q1069", f, f"top{i + 1}_miles", float(km[k]) / 1.609344); set_("q1069", f, f"top{i + 1}_share_pct", float(100 * km[k] / tot))
         rows.append(row(T, "hifld", "x_length_km, sum, in miles", "2026-11-20T00:00:00Z", km[k] / 1.609344, "miles of 345 kV or more", k))
-    A["q1069"]["sentence"] = (f"The Bonneville Power Administration owns the most high-voltage line in the federal map, {f['top1_miles']:,.0f} miles of 345 kV or more, "
-                              f"{f['top1_share_pct']:.1f}% of the {f['miles_ge345']:,.0f} miles; Texas's Oncor is second.")
+    aep = [k for k in km.index if k.upper().startswith("AEP") or k.upper().startswith("AMERICAN ELECTRIC POWER") or k in ("APPALACHIAN POWER CO", "INDIANA MICHIGAN POWER CO", "OHIO POWER CO", "PUBLIC SERVICE CO OF OKLAHOMA", "SOUTHWESTERN ELECTRIC POWER CO", "SOUTHWESTERN ELECTRIC POWER CO.", "KENTUCKY POWER CO")]
+    set_("q1069", f, "aep_names", len(aep)); set_("q1069", f, "aep_group_miles", float(km[aep].sum()) / 1.609344)
+    onc = [k for k in km.index if k.upper().startswith("ONCOR")]
+    set_("q1069", f, "oncor_names", len(onc)); set_("q1069", f, "oncor_all_miles", float(km[onc].sum()) / 1.609344)
+    rows.append(row(T, "hifld", "x_length_km, sum, in miles", "2026-11-20T00:00:00Z", f["aep_group_miles"], "miles of 345 kV or more", "American Electric Power's names together"))
+    A["q1069"]["sentence"] = (f"Under one owner's name as printed, the Bonneville Power Administration holds the most line of 345 kV or more in the federal map, {f['top1_miles']:,.0f} miles "
+                              f"of {f['miles_ge345']:,.0f}; but American Electric Power's companies, printed under {f['aep_names']} names, hold {f['aep_group_miles']:,.0f} together, and Oncor's two spellings {f['oncor_all_miles']:,.0f}.")
 
     # ---------------- q1070
     T = "boem_renewable_leases"

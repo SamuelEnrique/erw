@@ -1,5 +1,5 @@
 # Chain 920, q1076: What was the strongest earthquake in the oil fields of Texas and Oklahoma from 1 January to 21 October 2026, against each year's strongest since 2010?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:53:10Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
 # Careful: USGS ComCat earthquakes of magnitude 2.5 and up whose place names Texas or Oklahoma, 1 January to 21 October of each year (UTC); a tie goes to the earlier quake.
 # usgs_comcat_earthquakes_south_central: Retrieved: 20261023T233030Z (UTC) by warehouse/connectors/usgs_earthquakes.py; the answer retrieved 2026-10-23T22:27:51Z, last modified 2026-10-23T22:27:43Z
 # usgs_comcat_earthquakes_south_central: Source: usgs:comcat U.S. Geological Survey (USGS) Earthquake Hazards Program, ANSS Comprehensive Earthquake Catalog (ComCat), FDSN event web service, https://earthquake.usgs.gov/fdsnws/event/1/

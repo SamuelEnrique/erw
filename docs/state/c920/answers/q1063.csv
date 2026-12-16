@@ -1,5 +1,5 @@
 # Chain 920, q1063: Which river gauge held ran furthest below its own usual flow from 1 January to 21 October 2026, against the same span of each year held?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:53:10Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
 # Careful: USGS daily mean discharge (ft3/s) at the gauges held below the dams: each gauge's mean over 1 January to 21 October 2026, against the mean of its 2015 to 2025 means over the same span (years holding at least 290 of the days); gauges with fewer than 290 days in 2026 or fewer than eight such years are left out.
 # usgs_streamflow_daily: Retrieved: 20261023T230029Z (UTC) by warehouse/connectors/usgs_streamflow.py; the latest answer retrieved 2026-10-23T22:38:29Z
 # usgs_streamflow_daily: Source: usgs:nwis_daily_values U.S. Geological Survey, National Water Information System, daily values service, https://waterservices.usgs.gov/nwis/dv/

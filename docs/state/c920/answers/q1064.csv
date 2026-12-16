@@ -1,5 +1,5 @@
 # Chain 920, q1064: Which state had the largest share of its land in severe drought or worse on 20 October 2026, and how much against a year before?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:53:10Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
 # Careful: The US Drought Monitor's state statistics: D2, the share of each state's area in severe drought or worse, on the newest map (20 October 2026) and on the map a year before (14 October 2025, the latest on or before 20 October 2025).
 # usdm_drought_state_weekly: Retrieved: 20261023T205510Z (UTC) by warehouse/connectors/usdm_drought.py; the latest answer retrieved 2026-10-23T20:06:50Z
 # usdm_drought_state_weekly: Source: usdm:state_statistics the U.S. Drought Monitor's data services (National Drought Mitigation Center, USDA, NOAA), https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx

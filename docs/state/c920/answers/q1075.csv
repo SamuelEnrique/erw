@@ -1,5 +1,5 @@
 # Chain 920, q1075: How much crude oil did the European Union take from American oil fields from January to September 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:53:10Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
 # Careful: Eurostat's EU imports of crude oil by stream (thousand barrels): the American streams summed (US codes, North America - Other left out), against the EU total; the total is held to August 2026, so January to August.
 # eurostat_crude_imports_by_field_monthly: Retrieved: 20261024T115307Z (UTC) by warehouse/connectors/eurostat_crude_by_field.py; the answer retrieved 2026-10-24T11:31:26Z; Eurostat's update 2026-10-23T23:00:00+0200
 # eurostat_crude_imports_by_field_monthly: Source: eurostat:nrg_ti_coifpm_eu Eurostat, Crude oil imports by field of production - monthly data (nrg_ti_coifpm), the EU (EU_V), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_coifpm/default/table

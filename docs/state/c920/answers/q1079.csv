@@ -1,5 +1,5 @@
 # Chain 920, q1079: How much of Estonia's electricity came from oil shale from January to August 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:53:10Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
 # Careful: Refused as asked: Statistics Estonia's monthly table held gives total production, hydro, wind, the sun, imports and exports, not oil shale. Production other than hydro, wind and the sun (oil shale, with gas, biomass and waste) is given for January to August of each year held, with imports, exports and use.
 # statee_estonia_electricity_monthly: Retrieved: 20261024T050510Z (UTC) by warehouse/connectors/statee_electricity.py; the query answered 2026-10-24T05:03:06Z; updated not given (the answer says 9999-12-31)
 # statee_estonia_electricity_monthly: Source: statee:KE21 Statistics Estonia, table KE21, https://andmed.stat.ee/en/stat/majandus__energeetika__energia-tarbimine-ja-tootmine__luhiajastatistika/KE21

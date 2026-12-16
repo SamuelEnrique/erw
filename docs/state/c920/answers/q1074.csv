@@ -1,5 +1,5 @@
 # Chain 920, q1074: To which country did America ship the most liquefied natural gas from January to September 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:53:10Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
 # Careful: Refused as asked: EIA's LNG exports held are by terminal (port of exit), not by country of destination. Each terminal's exports (MMcf) from January to September of 2025 and 2026 are given.
 # eia_lng_exports_monthly: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
 # eia_lng_exports_monthly: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

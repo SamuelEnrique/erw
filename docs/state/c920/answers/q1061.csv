@@ -1,5 +1,5 @@
 # Chain 920, q1061: On how many days from 1 January to 7 October 2026 did California's grid operator issue an emergency notice of any kind, against the same span of each year held since 1998?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:53:10Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
 # Careful: CAISO's grid emergencies history: a Pacific day counts once when any notice of any type covers it, 1 January to 7 October of each year from 1999 (1998 is held from 30 May only). The table ends on 8 October 2026.
 # caiso_grid_emergencies: Retrieved: 20261216T185004Z (UTC) by warehouse/connectors/caiso_emergencies.py; the report's revision date 10/09/2026
 # caiso_grid_emergencies: Source: caiso:grid_emergencies_history California ISO, Grid Emergencies History Report (1998 to present), https://www.caiso.com/documents/grid-emergencies-history-report-1998-to-present.pdf

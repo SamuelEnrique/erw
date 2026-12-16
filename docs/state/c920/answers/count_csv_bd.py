@@ -18,6 +18,7 @@ Answered in part, by name:
 - q1064: severe drought or worse is the Monitor's D2 (cumulative), percent of the state's area, on the newest map and the map a year before.
   Extended after the fault check: Arkansas's every map from 2025, and its highest of each year and of all maps held (a tie to the later map).
 - q1065: the mean of each grid's hourly CO2 for each MWh generated (the table holds hours only), grids holding nine in ten hours in both years.
+- q1069 (mended after round Y54): HIFLD prints owners as each source wrote them, a company's subsidiaries and spellings apart; American Electric Power's names (AEP..., American Electric Power..., and its operating companies by name) and Oncor's two spellings are also summed.
 - q1072 (mended after the fault check): MSHA's active coal list holds preparation plants (Facility) beside mines; the mines alone (Underground and Surface) are counted apart.
 - q1067, q1068, q1069, q1071, q1072: the lists as they stand; q1069 leaves out owners HIFLD gives as NOT AVAILABLE from the ranking.
 - q1073: World Bank's monthly prices; the US is Henry Hub, Europe the TTF, Japan LNG.
@@ -259,6 +260,10 @@ def q1069():
     o = sorted((k for k in km if k not in ("NOT AVAILABLE", "(none)")), key=lambda k: (-km[k], k))
     for i, k in enumerate(o[:5]):
         put("q1069", f"top{i + 1}", k); put("q1069", f"top{i + 1}_miles", km[k] / 1.609344); put("q1069", f"top{i + 1}_share_pct", 100 * km[k] / tot)
+    aep = [k for k in km if k.upper().startswith("AEP") or k.upper().startswith("AMERICAN ELECTRIC POWER") or k in ("APPALACHIAN POWER CO", "INDIANA MICHIGAN POWER CO", "OHIO POWER CO", "PUBLIC SERVICE CO OF OKLAHOMA", "SOUTHWESTERN ELECTRIC POWER CO", "SOUTHWESTERN ELECTRIC POWER CO.", "KENTUCKY POWER CO")]
+    put("q1069", "aep_names", len(aep)); put("q1069", "aep_group_miles", sum(km[k] for k in aep) / 1.609344)
+    onc = [k for k in km if k.upper().startswith("ONCOR")]
+    put("q1069", "oncor_names", len(onc)); put("q1069", "oncor_all_miles", sum(km[k] for k in onc) / 1.609344)
 
 
 def q1070():

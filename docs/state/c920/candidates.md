@@ -2981,3 +2981,27 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y53.md`. The round is 
 - **Dead in Part BC.**
   - **Failed the panel:** q1049 (federal acres; engineers only, no pass-on, "acres are not output"), q1060 (engineers only, no pass-on), q1050, q1052, q1053, q1054, q1055, q1057 (few or no stops).
   - **Not sent to the panel:** q1043 and q1046 (the faults above), q1041, q1044, q1045, q1051, q1056, q1047, q1048, q1058, q1059 (refused).
+
+## Part BD: the 20 answers (q1061 to q1080)
+
+- **Answers:** questions in `questions_bd.md`, written before any table was opened; each names its span. Four groups: water, weather and the grid at home; plants, lines and land; fuel prices and the world's markets; abroad. Answers in `answers/q1061` to `q1080` (CSV, Python and Stata) and `answersBD.json`, built by `build_bd.py`.
+- **Route 2:** `count_csv_bd.py`, committed before route 1's code was written. After the mends and extensions: 864 figures, 0 differ.
+- **Faults found before any reader** (`runs/c920/faults_bd1.py` to `faults_bd4.py` and their outputs):
+  - q1065 (California's carbon intensity 38% lower) is EIA's reporting break of 16 December 2025, which the ERW's own fault record names (`eia930_ciso_generation_break`): not sent.
+  - q1075: Eurostat's two crude tables disagree (US crude to the EU +24.0% by field, -1.8% by partner in tonnes, January to August): not sent.
+  - q1067: the solar database lists projects to 2025 only; EIA's October 2026 list gives Texas 35.1 GW and California 26.0: not sent.
+  - q1072 counted 175 preparation plants among 605 "mines": mended in both routes (430 mines).
+  - q1064 extended with Arkansas's every map from 2025 and its highest of each year.
+- **Found by the readers (round Y54):** HIFLD prints owners as each source wrote them; American Electric Power's 14 names hold 6,470 miles of line of 345 kV or more, more than Bonneville's 6,222: q1069 mended in both routes. EIA lists Plaquemines as commissioning while it shipped 20.6% of America's LNG from January to September 2026: q1071's "seven operating terminals" misleads.
+- **Refused as asked:** q1062 (no Lake Powell; Flaming Gorge given), q1066 (no states; the grids given), q1070 (no acres or state; the leases by status given), q1074 (no destinations; the terminals given), q1079 (no oil shale; production other than hydro, wind and the sun given).
+- **Answered in part, each by name:** q1061, q1063, q1064, q1065, q1073, q1075, q1077, q1078 (distillate, not diesel alone), q1080 (output, not use).
+- **Checked against the kept findings' bodies before sending:** q1061 repeats Y19 (q663, California's 2026 with no emergency alert); q1066 is close to Y16 (q665, Texas's battery power against California's); q1073 repeats Y32 (q827, gas in Europe and Asia); q1074 repeats q54 and N4 (q233, LNG exports). None was sent.
+- **Scored for round Y54:** q1064, q1077, q1079, q1063, q1076, q1072, q1071, q1069 and q1068.
+
+## Round Y54: nothing kept
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y54.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). None survives R0, and none meets the trade rule.
+- **Closest:** T10 (q1071, Sabine Pass): every investor and two engineers stopped, one passed it on. T3 (q1077, Canada to the US) and T6 (q1063, Lees Ferry): every engineer and one investor stopped.
+- **Dead in Part BD.**
+  - **Failed the panel:** q1071 (one pass-on; its count of operating terminals misleads), q1077 (one investor; gross, not net), q1063 (one investor; a release, not a river's flow), q1064 (two engineers; an eight-week-old map), q1069 (owner names split; mended), q1072, q1076, q1079, q1068 (few or no stops).
+  - **Not sent to the panel:** q1061, q1066, q1073, q1074 (repeats), q1065, q1067, q1075 (faults), q1062, q1070 (refused), q1078, q1080.

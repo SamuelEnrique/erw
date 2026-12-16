@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T23:53:10Z",
+ "built": "2026-12-16T23:57:20Z",
  "tables": {
   "caiso_grid_emergencies": [
    "# Retrieved: 20261216T185004Z (UTC) by warehouse/connectors/caiso_emergencies.py; the report's revision date 10/09/2026",
@@ -648,7 +648,7 @@
    "id": "q1069",
    "question": "In the federal map of transmission lines of November 2026, which owner holds the most miles of line of 345 kV or more?",
    "status": "answered",
-   "sentence": "The Bonneville Power Administration owns the most high-voltage line in the federal map, 6,222 miles of 345 kV or more, 6.3% of the 98,626 miles; Texas's Oncor is second.",
+   "sentence": "Under one owner's name as printed, the Bonneville Power Administration holds the most line of 345 kV or more in the federal map, 6,222 miles of 98,626; but American Electric Power's companies, printed under 14 names, hold 6,470 together, and Oncor's two spellings 6,056.",
    "figures": {
     "lines_ge345": 3467,
     "miles_ge345": 98626.17314881094,
@@ -667,13 +667,17 @@
     "top4_share_pct": 1.902957748395574,
     "top5": "AMERICAN ELECTRIC POWER CO., INC",
     "top5_miles": 1811.7941223256184,
-    "top5_share_pct": 1.8370317578802475
+    "top5_share_pct": 1.8370317578802475,
+    "aep_names": 14,
+    "aep_group_miles": 6470.033752883162,
+    "oncor_names": 2,
+    "oncor_all_miles": 6056.194325141175
    },
    "spec": [],
    "tables": [
     "hifld_transmission_lines"
    ],
-   "careful": "HIFLD's electric power transmission lines: the length (km on a sphere, given in miles) of lines of 345 kV or more, summed by HIFLD's owner as printed; an owner given as NOT AVAILABLE is left out of the ranking but counted in the total.",
+   "careful": "HIFLD's electric power transmission lines: the length (km on a sphere, given in miles) of lines of 345 kV or more, summed by HIFLD's owner as printed; an owner given as NOT AVAILABLE is left out of the ranking but counted in the total. HIFLD prints owners as each source wrote them: American Electric Power's names and Oncor's two spellings are also summed (mended after round Y54).",
    "note": ""
   },
   {
