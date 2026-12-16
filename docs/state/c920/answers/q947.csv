@@ -1,0 +1,43 @@
+# Chain 920, q947: How much of Italy's electricity came from natural gas in 2026 so far, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Careful: Energy-Charts (Fraunhofer ISE) public net generation for Italy, MW each 15 minutes or hour weighted by its own interval, 1 January to 21 October (UTC days) of each year; the share is gas over the sum of every generating source (load and cross-border trading left out).
+# energy_charts_italy_power: Retrieved: 20261024T050358Z (UTC) by warehouse/connectors/energy_charts_italy.py; the answers retrieved 2020 2026-10-24T04:58:12Z; 2021 2026-10-24T04:58:47Z; 2022 2026-10-24T04:59:21Z; 2023 2026-10-24T04:59:55Z; 2024 2026-10-24T05:00:30Z; 2025 2026-10-24T05:01:04Z; 2026 2026-10-24T05:01:39Z
+# energy_charts_italy_power: Source: energy_charts:public_power_it Energy-Charts.info (Fraunhofer ISE), API, public_power, country it, https://api.energy-charts.info/
+# energy_charts_italy_power: File holds 1329375 rows, 2019-12-31T23:00:00Z to 2026-10-22T21:45:00Z. This run wrote 1329375 rows: 1329375 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+energy_charts_italy_power,energy_charts:IT,"battery, sum",2025-01-01T00:00:00Z,998704.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"biomass, sum",2025-01-01T00:00:00Z,4765998.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"fossil_coal_derived_gas, sum",2025-01-01T00:00:00Z,3395673.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"fossil_gas, sum",2025-01-01T00:00:00Z,76482496.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"fossil_hard_coal, sum",2025-01-01T00:00:00Z,2505629.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"fossil_oil, sum",2025-01-01T00:00:00Z,526578.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"geothermal, sum",2025-01-01T00:00:00Z,1278059.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"hydro_pumped_storage, sum",2025-01-01T00:00:00Z,2183979.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"hydro_run_of_river, sum",2025-01-01T00:00:00Z,21909263.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"hydro_water_reservoir, sum",2025-01-01T00:00:00Z,4049996.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"other_renewables, sum",2025-01-01T00:00:00Z,441043.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"others, sum",2025-01-01T00:00:00Z,11893855.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"solar, sum",2025-01-01T00:00:00Z,30286483.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"waste, sum",2025-01-01T00:00:00Z,34917.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"wind_offshore, sum",2025-01-01T00:00:00Z,37950.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"wind_onshore, sum",2025-01-01T00:00:00Z,16988165.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"load, sum",2025-01-01T00:00:00Z,222891130.0,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"cross_border_electricity_trading, sum",2025-01-01T00:00:00Z,39440836.6,1 January to 21 October (MWh),2025
+energy_charts_italy_power,energy_charts:IT,"battery, sum",2026-01-01T00:00:00Z,1570460.0,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"biomass, sum",2026-01-01T00:00:00Z,3529311.75,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"fossil_coal_derived_gas, sum",2026-01-01T00:00:00Z,2623423.25,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"fossil_gas, sum",2026-01-01T00:00:00Z,86881010.5,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"fossil_hard_coal, sum",2026-01-01T00:00:00Z,1880612.0,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"fossil_oil, sum",2026-01-01T00:00:00Z,553950.75,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"geothermal, sum",2026-01-01T00:00:00Z,3615809.5,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"hydro_pumped_storage, sum",2026-01-01T00:00:00Z,1606584.75,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"hydro_run_of_river, sum",2026-01-01T00:00:00Z,17639398.75,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"hydro_water_reservoir, sum",2026-01-01T00:00:00Z,2978894.0,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"other_renewables, sum",2026-01-01T00:00:00Z,0.0,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"others, sum",2026-01-01T00:00:00Z,12465226.5,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"solar, sum",2026-01-01T00:00:00Z,33256309.75,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"waste, sum",2026-01-01T00:00:00Z,15536.0,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"wind_offshore, sum",2026-01-01T00:00:00Z,40245.25,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"wind_onshore, sum",2026-01-01T00:00:00Z,17898199.5,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"load, sum",2026-01-01T00:00:00Z,231707293.5,1 January to 21 October (MWh),2026
+energy_charts_italy_power,energy_charts:IT,"cross_border_electricity_trading, sum",2026-01-01T00:00:00Z,42700456.025,1 January to 21 October (MWh),2026

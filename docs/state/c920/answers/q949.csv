@@ -1,0 +1,27 @@
+# Chain 920, q949: Did Norway use more electricity in 2026 so far than in the same months of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Careful: Statistics Norway's monthly electricity balance (MWh), January to September of each year; gross consumption, with its parts beside it.
+# ssb_norway_electricity_monthly: Retrieved: 20261024T023926Z (UTC) by warehouse/connectors/ssb_electricity.py; the query answered 2026-10-24T02:25:07Z
+# ssb_norway_electricity_monthly: Source: ssb:14091 Statistics Norway, table 14091, https://www.ssb.no/en/statbank/table/14091
+# ssb_norway_electricity_monthly: File holds 5550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2025-01-01T00:00:00Z,100629706.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"net_electricity_consumption, sum",2025-01-01T00:00:00Z,94090858.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"consumption_in_households, sum",2025-01-01T00:00:00Z,28282817.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"consumption_in_power_intensive_manufacturing, sum",2025-01-01T00:00:00Z,28036654.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"consumption_in_extraction_of_crude_petroleum_and_natural_gas, sum",2025-01-01T00:00:00Z,7974323.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2025-01-01T00:00:00Z,25255745.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2025-01-01T00:00:00Z,7930342.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"total_electricity_generation, sum",2025-01-01T00:00:00Z,117955109.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2025-01-01T00:00:00Z,106686519.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"wind_power_generation, sum",2025-01-01T00:00:00Z,9498947.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2026-01-01T00:00:00Z,104825851.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"net_electricity_consumption, sum",2026-01-01T00:00:00Z,98652356.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"consumption_in_households, sum",2026-01-01T00:00:00Z,31151322.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"consumption_in_power_intensive_manufacturing, sum",2026-01-01T00:00:00Z,28406689.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"consumption_in_extraction_of_crude_petroleum_and_natural_gas, sum",2026-01-01T00:00:00Z,8587431.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2026-01-01T00:00:00Z,17270952.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2026-01-01T00:00:00Z,13464623.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"total_electricity_generation, sum",2026-01-01T00:00:00Z,108632180.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2026-01-01T00:00:00Z,95900999.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"wind_power_generation, sum",2026-01-01T00:00:00Z,10646651.0,January to September (MWh),2026

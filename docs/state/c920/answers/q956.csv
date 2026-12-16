@@ -1,0 +1,17 @@
+# Chain 920, q956: How many renewable fuel credits were made in 2026 so far, against the same months of 2025, and for which fuel most?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Careful: EPA's Renewable Fuel Standard: RINs generated each month by D code (D3 cellulosic biofuel, D4 biomass-based diesel, D5 advanced biofuel, D6 renewable fuel, mostly corn ethanol, D7 cellulosic diesel), January to September of each year.
+# epa_rfs_rins_monthly: Retrieved: 20261023T184631Z (UTC) by warehouse/connectors/epa_rfs_rins.py
+# epa_rfs_rins_monthly: Source: epa:rfs_emts U.S. Environmental Protection Agency, Public Data for the Renewable Fuel Standard (EMTS), https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard
+# epa_rfs_rins_monthly: File holds 1632 rows, one snapshot; the previous file held 1632 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_rfs_rins_monthly,epa_rfs:d3,"rins_generated, sum",2025-01-01T00:00:00Z,947972552.0,January to September (RINs),Cellulosic Biofuel
+epa_rfs_rins_monthly,epa_rfs:d4,"rins_generated, sum",2025-01-01T00:00:00Z,5180928103.0,January to September (RINs),Biomass-Based Diesel
+epa_rfs_rins_monthly,epa_rfs:d5,"rins_generated, sum",2025-01-01T00:00:00Z,196273412.0,January to September (RINs),Advanced Biofuel
+epa_rfs_rins_monthly,epa_rfs:d6,"rins_generated, sum",2025-01-01T00:00:00Z,10925529143.0,January to September (RINs),Renewable Fuel
+epa_rfs_rins_monthly,epa_rfs:d7,"rins_generated, sum",2025-01-01T00:00:00Z,189071.0,January to September (RINs),Cellulosic Diesel
+epa_rfs_rins_monthly,epa_rfs:d3,"rins_generated, sum",2026-01-01T00:00:00Z,1009136915.0,January to September (RINs),Cellulosic Biofuel
+epa_rfs_rins_monthly,epa_rfs:d4,"rins_generated, sum",2026-01-01T00:00:00Z,6161503721.0,January to September (RINs),Biomass-Based Diesel
+epa_rfs_rins_monthly,epa_rfs:d5,"rins_generated, sum",2026-01-01T00:00:00Z,217982754.0,January to September (RINs),Advanced Biofuel
+epa_rfs_rins_monthly,epa_rfs:d6,"rins_generated, sum",2026-01-01T00:00:00Z,11135841206.0,January to September (RINs),Renewable Fuel
+epa_rfs_rins_monthly,epa_rfs:d7,"rins_generated, sum",2026-01-01T00:00:00Z,9226.0,January to September (RINs),Cellulosic Diesel

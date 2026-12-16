@@ -1,0 +1,9 @@
+# Chain 920, q952: What was Brazil's busiest hour of 2026 so far, against the busiest of the same months of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Careful: ONS's hourly load of Brazil's national interconnected system (SIN), MW, 1 January to 21 October (UTC days) of each year; hours given in Brasília time (UTC less 3 hours).
+# ons_brazil_balance_hourly: Retrieved: 20261024T032831Z (UTC) by warehouse/connectors/ons_balance.py; the files retrieved 2020 2026-10-24T03:25:26Z; 2021 2026-10-24T03:25:27Z; 2022 2026-10-24T03:25:27Z; 2023 2026-10-24T03:25:28Z; 2024 2026-10-24T03:25:28Z; 2025 2026-10-24T03:25:29Z; 2026 2026-10-24T03:25:29Z
+# ons_brazil_balance_hourly: Source: ons:balanco_energia_subsistema ONS, open data, Balanco de Energia nos Subsistemas (hourly), https://dados.ons.org.br/dataset/balanco-energia-subsistema
+# ons_brazil_balance_hourly: File holds 1790640 rows, 2020-01-01T03:00:00Z to 2026-10-23T02:00:00Z. This run wrote 1790640 rows: 1790640 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ons_brazil_balance_hourly,ons:SIN,"load, highest hour",2025-02-26T17:00:00Z,106148.66,1 January to 21 October,2025
+ons_brazil_balance_hourly,ons:SIN,"load, highest hour",2026-10-09T17:00:00Z,101570.09,1 January to 21 October,2026

@@ -1,0 +1,686 @@
+{
+ "built": "2026-12-16T21:28:22Z",
+ "tables": {
+  "noaa_climdiv_state_monthly": [
+   "# Retrieved: 20261023T185222Z (UTC) by warehouse/connectors/noaa_climdiv_states.py; the files: climdiv-norm-pcpnst-v1.0.0-20261006, climdiv-norm-tmpcst-v1.0.0-20261006, climdiv-pcpnst-v1.0.0-20261006, climdiv-tmpcst-v1.0.0-20261006",
+   "# Source: noaa:climdiv NOAA National Centers for Environmental Information, nClimDiv (Vose et al. 2014), statewide files, https://www.ncei.noaa.gov/pub/data/cirs/climdiv/",
+   "# File holds 31458 rows, 2000-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 31458 rows: 31458 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "noaa_cpc_degree_days_daily": [
+   "# Retrieved: 20261023T163023Z (UTC) by warehouse/connectors/noaa_cpc_degree_days.py; the latest file retrieved 2026-10-23T15:22:04Z",
+   "# Source: noaa:cpc_degree_days NOAA Climate Prediction Center, Degree Days Statistics, https://ftp.cpc.ncep.noaa.gov/htdocs/degree_days/weighted/daily_data/",
+   "# File holds 118900 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "rte_eco2mix_france_halfhourly": [
+   "# Retrieved: 20261024T040826Z (UTC) by warehouse/connectors/rte_eco2mix.py; the files retrieved 2020 2026-10-24T03:06:36Z; 2021 2026-10-24T03:06:38Z; 2022 2026-10-24T03:06:39Z; 2023 2026-10-24T03:06:41Z; 2024 2026-10-24T03:06:43Z; 2025 2026-10-24T03:06:45Z; En-cours-Consolide 2026-10-24T03:06:47Z",
+   "# Source: rte:eco2mix_national RTE (Reseau de Transport d'Electricite), eco2mix, national definitive and consolidated files, https://www.rte-france.com/eco2mix/telecharger-les-indicateurs",
+   "# File holds 1448927 rows, 2019-12-31T23:00:00Z to 2026-08-31T21:30:00Z. This run wrote 1448927 rows: 1448927 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "elexon_gb_demand_daily": [
+   "# Retrieved: 20261024T002105Z (UTC) by warehouse/connectors/elexon_demand.py; the windows retrieved 2020-01-01 to 2021-12-31 2026-10-24T00:17:29Z; 2022-01-01 to 2023-12-31 2026-10-24T00:17:30Z; 2024-01-01 to 2025-12-31 2026-10-24T00:17:31Z; 2026-01-01 to 2026-10-23 2026-10-24T00:17:31Z",
+   "# Source: elexon:indod Elexon Limited, Balancing Mechanism Reporting Service (BMRS), Insights API, demand/outturn/daily (INDOD), https://bmrs.elexon.co.uk/",
+   "# File holds 1932 rows, 2021-04-27T00:00:00Z to 2026-10-23T00:00:00Z. This run wrote 1932 rows: 1932 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ree_spain_balance_monthly": [
+   "# Retrieved: 20261024T040931Z (UTC) by warehouse/connectors/ree_balance.py; the answers retrieved 2020 2026-10-24T03:18:54Z; 2021 2026-10-24T03:19:23Z; 2022 2026-10-24T03:19:46Z; 2023 2026-10-24T03:20:09Z; 2024 2026-10-24T03:20:34Z; 2025 2026-10-24T03:18:21Z; 2026 2026-10-24T03:21:03Z; REE's latest update in the answers 2026-10-23T07:50:22.000+02:00",
+   "# Source: ree:redata_balance_electrico Red Electrica (REE), REData API, balance-electrico, https://www.ree.es/en/datos/balance",
+   "# File holds 1890 rows, 2020-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 1890 rows: 0 new, 1890 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "energy_charts_italy_power": [
+   "# Retrieved: 20261024T050358Z (UTC) by warehouse/connectors/energy_charts_italy.py; the answers retrieved 2020 2026-10-24T04:58:12Z; 2021 2026-10-24T04:58:47Z; 2022 2026-10-24T04:59:21Z; 2023 2026-10-24T04:59:55Z; 2024 2026-10-24T05:00:30Z; 2025 2026-10-24T05:01:04Z; 2026 2026-10-24T05:01:39Z",
+   "# Source: energy_charts:public_power_it Energy-Charts.info (Fraunhofer ISE), API, public_power, country it, https://api.energy-charts.info/",
+   "# File holds 1329375 rows, 2019-12-31T23:00:00Z to 2026-10-22T21:45:00Z. This run wrote 1329375 rows: 1329375 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "energy_charts_portugal_power": [
+   "# Retrieved: 20261024T051350Z (UTC) by warehouse/connectors/energy_charts_portugal.py; the answers retrieved 2020 2026-10-24T05:08:12Z; 2021 2026-10-24T05:08:46Z; 2022 2026-10-24T05:09:20Z; 2023 2026-10-24T05:09:55Z; 2024 2026-10-24T05:10:29Z; 2025 2026-10-24T05:11:03Z; 2026 2026-10-24T05:11:38Z",
+   "# Source: energy_charts:public_power_pt Energy-Charts.info (Fraunhofer ISE), API, public_power, country pt, https://api.energy-charts.info/",
+   "# File holds 725799 rows, 2020-01-01T00:00:00Z to 2026-10-22T22:00:00Z. This run wrote 725799 rows: 725799 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ssb_norway_electricity_monthly": [
+   "# Retrieved: 20261024T023926Z (UTC) by warehouse/connectors/ssb_electricity.py; the query answered 2026-10-24T02:25:07Z",
+   "# Source: ssb:14091 Statistics Norway, table 14091, https://www.ssb.no/en/statbank/table/14091",
+   "# File holds 5550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "statfi_finland_electricity_monthly": [
+   "# Retrieved: 20261024T041229Z (UTC) by warehouse/connectors/statfi_electricity.py; the query answered 2026-10-24T04:09:36Z; updated 2026-09-23T05:00:00Z",
+   "# Source: statfi:12su Statistics Finland, StatFin, table 12su, https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ehk/statfin_ehk_pxt_12su.px/",
+   "# File holds 6350 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ons_brazil_balance_hourly": [
+   "# Retrieved: 20261024T032831Z (UTC) by warehouse/connectors/ons_balance.py; the files retrieved 2020 2026-10-24T03:25:26Z; 2021 2026-10-24T03:25:27Z; 2022 2026-10-24T03:25:27Z; 2023 2026-10-24T03:25:28Z; 2024 2026-10-24T03:25:28Z; 2025 2026-10-24T03:25:29Z; 2026 2026-10-24T03:25:29Z",
+   "# Source: ons:balanco_energia_subsistema ONS, open data, Balanco de Energia nos Subsistemas (hourly), https://dados.ons.org.br/dataset/balanco-energia-subsistema",
+   "# File holds 1790640 rows, 2020-01-01T03:00:00Z to 2026-10-23T02:00:00Z. This run wrote 1790640 rows: 1790640 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ieso_ontario_demand_hourly": [
+   "# Retrieved: 20261023T200639Z (UTC) by warehouse/connectors/ieso_demand.py; the files created PUB_Demand_2025.csv 2026-01-31T12:30:13Z, PUB_Demand_2026.csv 2026-10-23T12:30:09Z",
+   "# Source: ieso:demand Independent Electricity System Operator, Hourly Demand Report, https://reports-public.ieso.ca/public/Demand/",
+   "# File holds 31680 rows, 2025-01-01T05:00:00Z to 2026-10-23T05:00:00Z. This run wrote 31680 rows: 31680 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ieso_generation_fuel_hourly": [
+   "# Retrieved: 20261024T020132Z (UTC) by warehouse/connectors/ieso_genfuel.py; one file a year",
+   "# Source: ieso:gen_output_by_fuel_hourly IESO, Generator Output by Fuel Type Hourly Report, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/",
+   "# File holds 371781 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "msha_coal_production_quarterly": [
+   "# Retrieved: 20261023T193441Z (UTC) by warehouse/connectors/msha_mines.py",
+   "# Source: msha:open_government_data Mine Safety and Health Administration (MSHA), U.S. Department of Labor, Open Government Data, https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp",
+   "# File holds 294323 rows, one snapshot; the previous file held 294323 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epa_rfs_rins_monthly": [
+   "# Retrieved: 20261023T184631Z (UTC) by warehouse/connectors/epa_rfs_rins.py",
+   "# Source: epa:rfs_emts U.S. Environmental Protection Agency, Public Data for the Renewable Fuel Standard (EMTS), https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard",
+   "# File holds 1632 rows, one snapshot; the previous file held 1632 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "cbs_netherlands_electricity_monthly": [
+   "# Retrieved: 20261024T025350Z (UTC) by warehouse/connectors/cbs_electricity.py; the zip retrieved 2026-10-24T02:51:52Z",
+   "# Source: cbs:84575NED Statistics Netherlands (CBS), table 84575NED, https://dataportal.cbs.nl/detail/CBS/84575NED",
+   "# File holds 8880 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "smard_germany_monthly": [
+   "# Retrieved: 20261024T024634Z (UTC) by warehouse/connectors/smard_germany.py; the answer retrieved 2026-10-24T02:45:34Z",
+   "# Source: smard:market_data_month Bundesnetzagentur, SMARD market data, https://www.smard.de/en/downloadcenter/download-market-data",
+   "# File holds 1800 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "bfe_ch_electricity_wednesdays": [
+   "# Retrieved: 20261026T045710Z (UTC) by warehouse/connectors/bfe_weekly_balance.py; the file retrieved 2026-10-26T04:52:40Z (last modified Fri, 18 Sep 2026 09:25:46 GMT)",
+   "# Source: bfe:ogd51 Swiss Federal Office of Energy (SFOE), ENSTAT: Wochenstatistik Elektrizitaetsbilanz, https://opendata.swiss/de/dataset/enstat-wochenstatistik-elektrizitatsbilanz-erzeugung-und-abgabe-elektrischer-energie-in-der-sch",
+   "# File holds 11154 rows, 2003-01-01T00:00:00Z to 2026-06-24T00:00:00Z. This run wrote 11154 rows: 11154 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "energinet_dk_production_hourly": [
+   "# Retrieved: 20261024T021832Z (UTC) by warehouse/connectors/energinet_production.py; the answer retrieved 2026-10-24T01:51:11Z",
+   "# Source: energinet:production_consumption_settlement Energinet, Energi Data Service, Production and Consumption - Settlement, https://www.energidataservice.dk/tso-electricity/ProductionConsumptionSettlement",
+   "# File holds 607311 rows, 2024-12-31T23:00:00Z to 2026-10-13T23:00:00Z. This run wrote 607311 rows: 607311 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q941",
+   "question": "In which state was the newest month held furthest from its usual temperature for that month, and was it warmer or colder?",
+   "status": "answered",
+   "sentence": "Oklahoma: September 2026 averaged 82.8 F there, 9.7 F above NOAA's 1901 to 2000 mean for the month, the furthest of 49 states and the warmest September the table holds since 2000; 47 states were warmer than that mean.",
+   "figures": {
+    "last_month": "2026-09",
+    "states": 49,
+    "warmer_than_1901_2000": 47,
+    "top_state": "Oklahoma",
+    "top_anomaly_f": 9.700000000000003,
+    "top_temp_f": 82.8,
+    "top_mean_1901_2000_f": 73.1,
+    "top_mean_2000_2025_f": 73.83461538461539,
+    "top_anomaly_vs_2000_2025_f": 8.965384615384608,
+    "top_state_vs_2000_2025": "Oklahoma",
+    "top2_anomaly_f": 8.965384615384608,
+    "warmer_than_2000_2025": 37,
+    "top_rank_since_2000": 1,
+    "rank1_state": "Oklahoma",
+    "rank1_anomaly_f": 9.700000000000003,
+    "rank2_state": "Missouri",
+    "rank2_anomaly_f": 8.799999999999997,
+    "rank3_state": "Kansas",
+    "rank3_anomaly_f": 8.700000000000003,
+    "rank4_state": "Arkansas",
+    "rank4_anomaly_f": 8.699999999999989,
+    "rank5_state": "Texas",
+    "rank5_anomaly_f": 8.199999999999989
+   },
+   "spec": [],
+   "tables": [
+    "noaa_climdiv_state_monthly"
+   ],
+   "careful": "In part: the newest month held is September 2026. NOAA's statewide average temperature (degrees F, the 48 contiguous states and the District it lists as 49 entities), set against NOAA's own 1901 to 2000 mean for that state and month (x_mean_1901_2000), with the table's 2000 to 2025 mean beside it.",
+   "note": ""
+  },
+  {
+   "id": "q942",
+   "question": "Was the autumn of 2026 so far colder or warmer than the autumn of 2025 where the grids measure their weather, counted in heating degree days?",
+   "status": "answered",
+   "sentence": "In part (population-weighted, the lower 48): colder. From 1 September to 21 October 2026 the lower 48 had 155 heating degree days, 11% more than the 140 of the same days of 2025; 38 of 46 states had more, Maine the most.",
+   "figures": {
+    "last_day": "2026-10-21",
+    "conus_hdd_2025": 140.0,
+    "conus_hdd_2026": 155.0,
+    "conus_change_pct": 10.71428571428572,
+    "states": 46,
+    "states_colder": 38,
+    "top_state": "ME",
+    "top_state_add_hdd": 128.0
+   },
+   "spec": [],
+   "tables": [
+    "noaa_cpc_degree_days_daily"
+   ],
+   "careful": "In part: CPC's population-weighted heating degree days (65 F) for the lower 48 (cpc_dd:conus), not the grids' weather cities; 1 September to 21 October, the autumn the table holds, in each year; by state beside it.",
+   "note": ""
+  },
+  {
+   "id": "q943",
+   "question": "How much electricity did France's nuclear plants make in 2026 so far, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "France's nuclear plants made 245.9 TWh from January to August 2026, 2.4% more than the 240.0 TWh of the same months of 2025, 67% of the country's output.",
+   "figures": {
+    "nuclear_mwh_2025": 239999475.5,
+    "consumption_mwh_2025": 292523303.0,
+    "half_hours_2025": 11662,
+    "production_mwh_2025": 354269110.0,
+    "nuclear_share_pct_2025": 67.74496243830008,
+    "nuclear_mwh_2026": 245864140.5,
+    "consumption_mwh_2026": 295414357.0,
+    "half_hours_2026": 11661,
+    "production_mwh_2026": 368326826.0,
+    "nuclear_share_pct_2026": 66.75162468345437,
+    "change_pct": 2.4436157569852623
+   },
+   "spec": [],
+   "tables": [
+    "rte_eco2mix_france_halfhourly"
+   ],
+   "careful": "RTE's eco2mix, France's output by source each half hour (MW, times half an hour), 1 January to 31 August (French local days), the span the table holds, in each year. One half hour of 2026 is missing (11,661 against 11,662).",
+   "note": ""
+  },
+  {
+   "id": "q944",
+   "question": "How much electricity did France sell its neighbours, net, in 2026 so far, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "In part (physical flows): France sent its neighbours 66.9 TWh more than it took from them from January to August 2026, 19% more than the 56.1 TWh of the same months of 2025, 18% of its output.",
+   "figures": {
+    "net_exchange_mwh_2025": -56149617.0,
+    "net_export_mwh_2025": 56149617.0,
+    "balance_gap_mwh_2025": -440346.0,
+    "net_export_share_of_production_pct_2025": 15.849425031722353,
+    "net_exchange_mwh_2026": -66860205.5,
+    "net_export_mwh_2026": 66860205.5,
+    "balance_gap_mwh_2026": -422906.0,
+    "net_export_share_of_production_pct_2026": 18.15241268905024,
+    "change_pct": 19.0750873688061
+   },
+   "spec": [],
+   "tables": [
+    "rte_eco2mix_france_halfhourly"
+   ],
+   "careful": "In part: RTE's net physical exchanges (negative when France sends power out; the balance of consumption, production, pumping and exchanges closes to within 0.15%), 1 January to 31 August (French local days), each year. Physical flows, not sales contracts.",
+   "note": ""
+  },
+  {
+   "id": "q945",
+   "question": "On Britain's busiest day of 2026 so far, how much electricity did it use, against the busiest day of the same months of 2025?",
+   "status": "answered",
+   "sentence": "Britain's busiest day of 2026 so far was 6 January, 901 thousand MWh through the transmission grid, 0.9% less than 10 January 2025's 909 thousand; over 1 January to 23 October it used 0.3% less than a year before.",
+   "figures": {
+    "last_day": "2026-10-23",
+    "top_day_2025": "2025-01-10",
+    "top_mwh_2025": 909318.0,
+    "days_2025": 296,
+    "mean_mwh_2025": 607588.8513513514,
+    "total_mwh_2025": 179846300.0,
+    "top_day_2026": "2026-01-06",
+    "top_mwh_2026": 901195.0,
+    "days_2026": 296,
+    "mean_mwh_2026": 605502.1858108108,
+    "total_mwh_2026": 179228647.0,
+    "top_change_pct": -0.8933068519483833,
+    "total_change_pct": -0.34343380986987526
+   },
+   "spec": [],
+   "tables": [
+    "elexon_gb_demand_daily"
+   ],
+   "careful": "Elexon's initial national demand out-turn for Great Britain, MWh a day (demand met through the transmission grid; power made and used on the local networks, rooftop solar among it, is not in it), 1 January to 23 October of each year.",
+   "note": ""
+  },
+  {
+   "id": "q946",
+   "question": "How much of Spain's electricity came from the wind in 2026 so far, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "The wind gave Spain 19.7% of its electricity from January to September 2026, against 20.3% a year before, about the same amount (42.0 TWh against 41.6); the sun passed it, 23.0% against 20.0%.",
+   "figures": {
+    "last_month": "2026-09",
+    "wind_mwh_2025": 41605913.867,
+    "solar_photovoltaic_mwh_2025": 40853645.614,
+    "combined_cycle_mwh_2025": 31459383.466000002,
+    "nuclear_mwh_2025": 39648226.432,
+    "hydro_mwh_2025": 26662761.66600001,
+    "demand_at_busbars_mwh_2025": 191953727.89000002,
+    "generation_mwh_2025": 204454981.0000001,
+    "wind_share_pct_2025": 20.349669968177484,
+    "solar_share_pct_2025": 19.981731633136384,
+    "wind_of_demand_pct_2025": 21.67497048603425,
+    "wind_mwh_2026": 42008651.36999999,
+    "solar_photovoltaic_mwh_2026": 48990842.42,
+    "combined_cycle_mwh_2026": 35779937.74,
+    "nuclear_mwh_2026": 39943240.81,
+    "hydro_mwh_2026": 24336580.79999999,
+    "demand_at_busbars_mwh_2026": 198272474.66000003,
+    "generation_mwh_2026": 213417504.06,
+    "wind_share_pct_2026": 19.683789085167877,
+    "solar_share_pct_2026": 22.955400324720674,
+    "wind_of_demand_pct_2026": 21.18733396657147,
+    "wind_change_pct": 0.9679813891058986
+   },
+   "spec": [],
+   "tables": [
+    "ree_spain_balance_monthly"
+   ],
+   "careful": "Red Eléctrica's monthly national balance (MWh), January to September of each year; the share is wind over renewable and non-renewable generation together, with wind over demand at busbars beside it.",
+   "note": ""
+  },
+  {
+   "id": "q947",
+   "question": "How much of Italy's electricity came from natural gas in 2026 so far, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "Natural gas made 46.6% of Italy's electricity from 1 January to 21 October 2026, against 43.0% in the same days of 2025: 14% more gas-fired power, 86.9 TWh against 76.5.",
+   "figures": {
+    "generation_mwh_2025": 177778788.0,
+    "gas_mwh_2025": 76482496.0,
+    "gas_share_pct_2025": 43.02115953226096,
+    "solar_share_pct_2025": 17.036049880146557,
+    "load_mwh_2025": 222891130.0,
+    "net_import_mwh_2025": 39440836.6,
+    "generation_mwh_2026": 186554972.25,
+    "gas_mwh_2026": 86881010.5,
+    "gas_share_pct_2026": 46.57126500148805,
+    "solar_share_pct_2026": 17.826546968382935,
+    "load_mwh_2026": 231707293.5,
+    "net_import_mwh_2026": 42700456.025,
+    "gas_change_pct": 13.595940305086284,
+    "rows_15min": 448022,
+    "rows_1h": 130886
+   },
+   "spec": [],
+   "tables": [
+    "energy_charts_italy_power"
+   ],
+   "careful": "Energy-Charts (Fraunhofer ISE) public net generation for Italy, MW each 15 minutes or hour weighted by its own interval, 1 January to 21 October (UTC days) of each year; the share is gas over the sum of every generating source (load and cross-border trading left out).",
+   "note": ""
+  },
+  {
+   "id": "q948",
+   "question": "How much of Portugal's electricity came from renewable sources in 2026 so far, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "Renewable sources made 68% of Portugal's electricity from 1 January to 21 October 2026, against 71% in the same days of 2025; less water and wind, more sun.",
+   "figures": {
+    "generation_mwh_2025": 39084510.3,
+    "renewable_mwh_2025": 27752164.200000003,
+    "renewable_share_pct_2025": 71.00553131402546,
+    "gas_share_pct_2025": 15.643046447482291,
+    "load_mwh_2025": 42076461.8,
+    "renewable_of_load_pct_2025": 65.95650635244242,
+    "solar_mwh_2025": 5407301.6,
+    "wind_onshore_mwh_2025": 10246985.6,
+    "hydro_water_reservoir_mwh_2025": 2617927.2,
+    "generation_mwh_2026": 38259611.800000004,
+    "renewable_mwh_2026": 25863062.700000003,
+    "renewable_share_pct_2026": 67.59886335281635,
+    "gas_share_pct_2026": 15.679902167747555,
+    "load_mwh_2026": 43415889.6,
+    "renewable_of_load_pct_2026": 59.57050042802763,
+    "solar_mwh_2026": 5904231.7,
+    "wind_onshore_mwh_2026": 9842672.6,
+    "hydro_water_reservoir_mwh_2026": 2354049.2
+   },
+   "spec": [],
+   "tables": [
+    "energy_charts_portugal_power"
+   ],
+   "careful": "Energy-Charts (Fraunhofer ISE) public net generation for Portugal, MW each hour, 1 January to 21 October (UTC days) of each year; renewable is biomass, run-of-river and reservoir hydro, solar and wind (pumped storage counted in generation, not as renewable).",
+   "note": ""
+  },
+  {
+   "id": "q949",
+   "question": "Did Norway use more electricity in 2026 so far than in the same months of 2025?",
+   "status": "answered",
+   "sentence": "Yes: Norway used 104.8 TWh from January to September 2026, 4.2% more than the 100.6 TWh of the same months of 2025, and its net exports fell from 17.3 to 3.8 TWh.",
+   "figures": {
+    "gross_electricity_consumption_mwh_2025": 100629706.0,
+    "net_electricity_consumption_mwh_2025": 94090858.0,
+    "consumption_in_households_mwh_2025": 28282817.0,
+    "consumption_in_power_intensive_manufacturing_mwh_2025": 28036654.0,
+    "consumption_in_extraction_of_crude_petroleum_and_natural_gas_mwh_2025": 7974323.0,
+    "export_mwh_2025": 25255745.0,
+    "import_mwh_2025": 7930342.0,
+    "total_electricity_generation_mwh_2025": 117955109.0,
+    "hydro_power_generation_mwh_2025": 106686519.0,
+    "wind_power_generation_mwh_2025": 9498947.0,
+    "gross_electricity_consumption_mwh_2026": 104825851.0,
+    "net_electricity_consumption_mwh_2026": 98652356.0,
+    "consumption_in_households_mwh_2026": 31151322.0,
+    "consumption_in_power_intensive_manufacturing_mwh_2026": 28406689.0,
+    "consumption_in_extraction_of_crude_petroleum_and_natural_gas_mwh_2026": 8587431.0,
+    "export_mwh_2026": 17270952.0,
+    "import_mwh_2026": 13464623.0,
+    "total_electricity_generation_mwh_2026": 108632180.0,
+    "hydro_power_generation_mwh_2026": 95900999.0,
+    "wind_power_generation_mwh_2026": 10646651.0,
+    "gross_change_pct": 4.169886971546943,
+    "net_export_mwh_2026": 3806329.0,
+    "net_export_mwh_2025": 17325403.0
+   },
+   "spec": [],
+   "tables": [
+    "ssb_norway_electricity_monthly"
+   ],
+   "careful": "Statistics Norway's monthly electricity balance (MWh), January to September of each year; gross consumption, with its parts beside it.",
+   "note": ""
+  },
+  {
+   "id": "q950",
+   "question": "How much electricity did Finland's nuclear plants make in 2026 so far, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "Finland's nuclear plants made 16.6 TWh from January to June 2026, 18% more than the 14.1 TWh of the same months of 2025, 39% of its output.",
+   "figures": {
+    "nuclear_power_mwh_2025": 14111000.0,
+    "wind_power_mwh_2025": 11230000.0,
+    "hydro_power_mwh_2025": 6735000.0,
+    "solar_power_mwh_2025": 517000.0,
+    "total_electricity_generation_mwh_2025": 39433000.0,
+    "total_electricity_consumption_mwh_2025": 43362000.0,
+    "net_imports_of_electricity_mwh_2025": 3930000.0,
+    "nuclear_share_pct_2025": 35.784748814444754,
+    "nuclear_power_mwh_2026": 16613000.0,
+    "wind_power_mwh_2026": 10515000.0,
+    "hydro_power_mwh_2026": 6213000.0,
+    "solar_power_mwh_2026": 666000.0,
+    "total_electricity_generation_mwh_2026": 42402000.0,
+    "total_electricity_consumption_mwh_2026": 46199000.0,
+    "net_imports_of_electricity_mwh_2026": 3796000.0,
+    "nuclear_share_pct_2026": 39.17975567190227,
+    "nuclear_change_pct": 17.73084827439586,
+    "wind_change_pct": -6.366874443455028
+   },
+   "spec": [],
+   "tables": [
+    "statfi_finland_electricity_monthly"
+   ],
+   "careful": "Statistics Finland's monthly electricity supply (MWh), January to June of each year, the months the table holds for 2026.",
+   "note": ""
+  },
+  {
+   "id": "q951",
+   "question": "How much electricity did Brazil make from the sun in 2026 so far, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "Brazil's national grid took 83.1 TWh from the sun from 1 January to 21 October 2026, 17% more than the 70.9 TWh of the same days of 2025, 14.6% of its output against 12.6%.",
+   "figures": {
+    "solar_mwh_2025": 70889848.729,
+    "generation_mwh_2025": 562511278.4495,
+    "solar_share_pct_2025": 12.602387088913137,
+    "load_mwh_2025": 559479106.72,
+    "hydro_share_pct_2025": 58.64574692480875,
+    "wind_share_pct_2025": 16.650416840025805,
+    "hours_2025": 7056,
+    "solar_mwh_2026": 83113283.589,
+    "generation_mwh_2026": 570322609.995,
+    "solar_share_pct_2026": 14.573029743591729,
+    "load_mwh_2026": 569313511.73,
+    "hydro_share_pct_2026": 59.12210603450495,
+    "wind_share_pct_2026": 14.931458337018512,
+    "hours_2026": 7056,
+    "solar_change_pct": 17.242856458515156
+   },
+   "spec": [],
+   "tables": [
+    "ons_brazil_balance_hourly"
+   ],
+   "careful": "ONS's hourly balance of Brazil's national interconnected system (SIN), MW each hour, 1 January to 21 October (UTC days) of each year; the share is solar over hydro, solar, thermal and wind. The system's own solar; rooftop panels are not in it.",
+   "note": ""
+  },
+  {
+   "id": "q952",
+   "question": "What was Brazil's busiest hour of 2026 so far, against the busiest of the same months of 2025?",
+   "status": "answered",
+   "sentence": "Brazil's national grid peaked at 101.6 GW at 2 pm Brasília time on 9 October 2026, 4.3% below 2025's peak of 106.1 GW, at 2 pm on 26 February 2025 (to 21 October in each year).",
+   "figures": {
+    "peak_mw_2025": 106148.66,
+    "peak_hour_utc_2025": "2025-02-26T17",
+    "peak_hour_brasilia_2025": "2025-02-26T14",
+    "peak_mw_2026": 101570.09,
+    "peak_hour_utc_2026": "2026-10-09T17",
+    "peak_hour_brasilia_2026": "2026-10-09T14",
+    "peak_change_pct": -4.3133563815125004
+   },
+   "spec": [],
+   "tables": [
+    "ons_brazil_balance_hourly"
+   ],
+   "careful": "ONS's hourly load of Brazil's national interconnected system (SIN), MW, 1 January to 21 October (UTC days) of each year; hours given in Brasília time (UTC less 3 hours).",
+   "note": ""
+  },
+  {
+   "id": "q953",
+   "question": "What was Ontario's busiest hour of 2026 so far, against the busiest of the same months of 2025?",
+   "status": "answered",
+   "sentence": "Ontario's busiest hour of 2026 so far came in summer heat, 25,646 MW on 14 July, 3.2% above 2025's 24,862 MW on 24 June; on average it used 2.1% more each hour.",
+   "figures": {
+    "peak_mw_2025": 24862.0,
+    "peak_hour_est_2025": "2025-06-24T18",
+    "hours_2025": 7055,
+    "mean_mw_2025": 16500.31452870305,
+    "summer_peak_mw_2025": 24862.0,
+    "summer_peak_hour_est_2025": "2025-06-24T18",
+    "peak_mw_2026": 25646.0,
+    "peak_hour_est_2026": "2026-07-14T16",
+    "hours_2026": 7056,
+    "mean_mw_2026": 16844.407596371882,
+    "summer_peak_mw_2026": 25646.0,
+    "summer_peak_hour_est_2026": "2026-07-14T16",
+    "peak_change_pct": 3.1534068055667275,
+    "mean_change_pct": 2.085372779229555
+   },
+   "spec": [],
+   "tables": [
+    "ieso_ontario_demand_hourly"
+   ],
+   "careful": "IESO's hourly Ontario demand, MW, 1 January to 21 October of each year in Eastern Standard Time (UTC less 5 hours, the hour's start; daylight time not applied).",
+   "note": ""
+  },
+  {
+   "id": "q954",
+   "question": "How much of Ontario's electricity came from gas in 2026 so far, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "Gas made 22.5% of Ontario's electricity from 1 January to 21 October 2026, against 18.6% in the same days of 2025, 25% more gas-fired power, while its nuclear share fell from 49.0% to 46.6%.",
+   "figures": {
+    "total_mwh_2025": 130422544.0,
+    "biofuel_mwh_2025": 241379.0,
+    "biofuel_share_pct_2025": 0.18507459875955187,
+    "gas_mwh_2025": 24303628.0,
+    "gas_share_pct_2025": 18.634529932187185,
+    "hydro_mwh_2025": 30778636.0,
+    "hydro_share_pct_2025": 23.59916856091996,
+    "nuclear_mwh_2025": 63885803.0,
+    "nuclear_share_pct_2025": 48.98371174235031,
+    "other_mwh_2025": 106677.0,
+    "other_share_pct_2025": 0.08179337461781147,
+    "solar_mwh_2025": 613342.0,
+    "solar_share_pct_2025": 0.47027299206799705,
+    "wind_mwh_2025": 10493079.0,
+    "wind_share_pct_2025": 8.045448799097187,
+    "total_mwh_2026": 134835860.0,
+    "biofuel_mwh_2026": 209345.0,
+    "biofuel_share_pct_2026": 0.15525914248627926,
+    "gas_mwh_2026": 30352994.0,
+    "gas_share_pct_2026": 22.511069384657763,
+    "hydro_mwh_2026": 30032881.0,
+    "hydro_share_pct_2026": 22.273659989263983,
+    "nuclear_mwh_2026": 62777662.0,
+    "nuclear_share_pct_2026": 46.55858018779277,
+    "other_mwh_2026": 602876.0,
+    "other_share_pct_2026": 0.44711844460368333,
+    "solar_mwh_2026": 585878.0,
+    "solar_share_pct_2026": 0.4345120059307665,
+    "wind_mwh_2026": 10274224.0,
+    "wind_share_pct_2026": 7.619800845264754,
+    "gas_change_pct": 24.890794082266243
+   },
+   "spec": [],
+   "tables": [
+    "ieso_generation_fuel_hourly"
+   ],
+   "careful": "IESO's hourly output by fuel of the plants on Ontario's grid (MWh), 1 January to 21 October of each year in Eastern Standard Time.",
+   "note": ""
+  },
+  {
+   "id": "q955",
+   "question": "How much coal did America's mines dig in 2026 so far, against the same quarters of 2025?",
+   "status": "answered",
+   "sentence": "America's coal mines dug 257.3 million short tons in the first half of 2026, 0.9% less than the 259.7 million of the first half of 2025, from 406 producing mines against 444; Wyoming dug 37%.",
+   "figures": {
+    "tons_2025": 259652827.0,
+    "mines_producing_2025": 444,
+    "top_state_2025": "US-WY",
+    "top_state_tons_2025": 101003078.0,
+    "tons_2026": 257252917.0,
+    "mines_producing_2026": 406,
+    "top_state_2026": "US-WY",
+    "top_state_tons_2026": 96058699.0,
+    "change_pct": -0.9242764762965594,
+    "wy_tons_2026": 96058699.0,
+    "wy_tons_2025": 101003078.0
+   },
+   "spec": [],
+   "tables": [
+    "msha_coal_production_quarterly"
+   ],
+   "careful": "MSHA's quarterly coal production by mine (short tons), the first two quarters of each year, the quarters the table holds for 2026.",
+   "note": ""
+  },
+  {
+   "id": "q956",
+   "question": "How many renewable fuel credits were made in 2026 so far, against the same months of 2025, and for which fuel most?",
+   "status": "answered",
+   "sentence": "18.5 billion renewable fuel credits were made from January to September 2026, 7.4% more than the 17.3 billion of the same months of 2025; renewable fuel, mostly ethanol, made 60% of them, and biomass-based diesel rose most, 19%.",
+   "figures": {
+    "last_month": "2026-09",
+    "total_2025": 17250892281.0,
+    "d3_2025": 947972552.0,
+    "d4_2025": 5180928103.0,
+    "d5_2025": 196273412.0,
+    "d6_2025": 10925529143.0,
+    "d7_2025": 189071.0,
+    "total_2026": 18524473822.0,
+    "d3_2026": 1009136915.0,
+    "d4_2026": 6161503721.0,
+    "d5_2026": 217982754.0,
+    "d6_2026": 11135841206.0,
+    "d7_2026": 9226.0,
+    "total_change_pct": 7.382699516376401,
+    "top_fuel": "Renewable Fuel",
+    "top_share_pct_2026": 60.1142106005455,
+    "top_change_pct": 1.9249599744534773,
+    "d4_change_pct": 18.926640140638142
+   },
+   "spec": [],
+   "tables": [
+    "epa_rfs_rins_monthly"
+   ],
+   "careful": "EPA's Renewable Fuel Standard: RINs generated each month by D code (D3 cellulosic biofuel, D4 biomass-based diesel, D5 advanced biofuel, D6 renewable fuel, mostly corn ethanol, D7 cellulosic diesel), January to September of each year.",
+   "note": ""
+  },
+  {
+   "id": "q957",
+   "question": "How much electricity did the Netherlands make from the wind in the newest month held, against the same month a year before?",
+   "status": "answered",
+   "sentence": "In part (July, the newest month held): the Netherlands made 1.84 TWh from the wind in July 2026, 15% more than in July 2025, 16% of its output; the sun made more, 4.12 TWh.",
+   "figures": {
+    "last_month": "2026-07",
+    "net_wind_mwh_now": 1845000.0,
+    "net_wind_offshore_mwh_now": 851000.0,
+    "net_wind_onshore_mwh_now": 993000.0,
+    "net_solar_mwh_now": 4116000.0,
+    "net_natural_gas_mwh_now": 2977000.0,
+    "net_production_mwh_now": 11350000.0,
+    "net_consumption_mwh_now": 9729000.0,
+    "wind_share_pct_now": 16.255506607929515,
+    "net_wind_mwh_year_before": 1605000.0,
+    "net_wind_offshore_mwh_year_before": 737000.0,
+    "net_wind_onshore_mwh_year_before": 868000.0,
+    "net_solar_mwh_year_before": 3606000.0,
+    "net_natural_gas_mwh_year_before": 3662000.0,
+    "net_production_mwh_year_before": 10684000.0,
+    "net_consumption_mwh_year_before": 9245000.0,
+    "wind_share_pct_year_before": 15.022463496817672,
+    "wind_change_pct": 14.953271028037385,
+    "offshore_change_pct": 15.468113975576658
+   },
+   "spec": [],
+   "tables": [
+    "cbs_netherlands_electricity_monthly"
+   ],
+   "careful": "In part: the newest month held is July 2026. Statistics Netherlands (CBS), monthly electricity balance, net production by source (MWh).",
+   "note": ""
+  },
+  {
+   "id": "q958",
+   "question": "Did Germany bring in more electricity from its neighbours than it sent them in 2026 so far, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds Germany's generation by source and its grid load, no imports or exports.",
+   "figures": {
+    "refused": "smard_germany_monthly holds no imports or exports",
+    "variables": "generation_biomass,generation_fossil_gas,generation_hard_coal,generation_hydro_pumped_storage,generation_hydropower,generation_lignite,generation_nuclear,generation_other_conventional,generation_other_renewable,generation_photovoltaics,generation_wind_offshore,generation_wind_onshore,grid_load"
+   },
+   "spec": [],
+   "tables": [
+    "smard_germany_monthly"
+   ],
+   "careful": "Refused as asked: the table holds Germany's generation by source and its grid load, no imports or exports.",
+   "note": "",
+   "refused": true
+  },
+  {
+   "id": "q959",
+   "question": "On the Wednesdays held in 2026, did Switzerland bring in electricity or send it out, against the same Wednesdays of 2025?",
+   "status": "answered",
+   "sentence": "Both, by season: on the 25 Wednesdays of January to June 2026 Switzerland brought in 121 thousand MWh more than it sent out, against a net 145 thousand sent out on the 26 of 2025; it brought power in on winter Wednesdays and sent it out in spring in both years.",
+   "figures": {
+    "wednesdays_2025": 26,
+    "net_import_mwh_2025": -144937.0,
+    "days_net_import_2025": 11,
+    "imports_mwh_2025": 2075459.0,
+    "exports_mwh_2025": 2220396.0,
+    "first_2025": "2025-01-01",
+    "last_2025": "2025-06-25",
+    "net_import_q1_mwh_2025": 229481.0,
+    "net_import_q2_mwh_2025": -374418.0,
+    "wednesdays_2026": 25,
+    "net_import_mwh_2026": 120683.0,
+    "days_net_import_2026": 13,
+    "imports_mwh_2026": 2231938.0,
+    "exports_mwh_2026": 2111255.0,
+    "first_2026": "2026-01-07",
+    "last_2026": "2026-06-24",
+    "net_import_q1_mwh_2026": 418870.0,
+    "net_import_q2_mwh_2026": -298187.0
+   },
+   "spec": [],
+   "tables": [
+    "bfe_ch_electricity_wednesdays"
+   ],
+   "careful": "The Swiss Federal Office of Energy's weekly balance, one Wednesday a week (MWh a day), the Wednesdays of January to June of each year (25 in 2026, 26 in 2025, which began on a Wednesday, New Year's Day).",
+   "note": ""
+  },
+  {
+   "id": "q960",
+   "question": "How much of Denmark's electricity came from offshore wind in 2026 so far, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "Offshore wind made 25% of the electricity Denmark used from 1 January to 12 October 2026, against 21% in the same days of 2025: 8.4 TWh, 28% more; all wind made 49%.",
+   "figures": {
+    "offshore_mwh_2025": 6577320.334923,
+    "onshore_mwh_2025": 7323046.436043,
+    "solar_mwh_2025": 4232521.261612,
+    "consumption_mwh_2025": 30863086.034148,
+    "offshore_of_consumption_pct_2025": 21.311285357678173,
+    "wind_of_consumption_pct_2025": 45.03881029779766,
+    "offshore_mwh_2026": 8407990.810269,
+    "onshore_mwh_2026": 7877086.447605999,
+    "solar_mwh_2026": 5147882.225385999,
+    "consumption_mwh_2026": 33414482.562075,
+    "offshore_of_consumption_pct_2026": 25.16271438484569,
+    "wind_of_consumption_pct_2026": 48.73658368829074,
+    "offshore_change_pct": 27.83307459765727
+   },
+   "spec": [],
+   "tables": [
+    "energinet_dk_production_hourly"
+   ],
+   "careful": "Energinet's hourly production and consumption for Denmark's two price areas (DK1 and DK2, MWh), 1 January to 12 October (UTC days) of each year; offshore wind (both size classes) over gross consumption.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+# Chain 920, q955: How much coal did America's mines dig in 2026 so far, against the same quarters of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Careful: MSHA's quarterly coal production by mine (short tons), the first two quarters of each year, the quarters the table holds for 2026.
+# msha_coal_production_quarterly: Retrieved: 20261023T193441Z (UTC) by warehouse/connectors/msha_mines.py
+# msha_coal_production_quarterly: Source: msha:open_government_data Mine Safety and Health Administration (MSHA), U.S. Department of Labor, Open Government Data, https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp
+# msha_coal_production_quarterly: File holds 294323 rows, one snapshot; the previous file held 294323 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+msha_coal_production_quarterly,state:US-AK,"coal_production, sum",2025-01-01T00:00:00Z,507625.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-AL,"coal_production, sum",2025-01-01T00:00:00Z,6933364.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-AR,"coal_production, sum",2025-01-01T00:00:00Z,0.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-AZ,"coal_production, sum",2025-01-01T00:00:00Z,0.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-CO,"coal_production, sum",2025-01-01T00:00:00Z,4847156.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-IL,"coal_production, sum",2025-01-01T00:00:00Z,18145924.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-IN,"coal_production, sum",2025-01-01T00:00:00Z,9659121.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-KY,"coal_production, sum",2025-01-01T00:00:00Z,11808678.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-LA,"coal_production, sum",2025-01-01T00:00:00Z,126509.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-MD,"coal_production, sum",2025-01-01T00:00:00Z,559451.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-MO,"coal_production, sum",2025-01-01T00:00:00Z,50153.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-MS,"coal_production, sum",2025-01-01T00:00:00Z,1240727.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-MT,"coal_production, sum",2025-01-01T00:00:00Z,12051558.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-ND,"coal_production, sum",2025-01-01T00:00:00Z,11597706.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-NM,"coal_production, sum",2025-01-01T00:00:00Z,3413698.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-OH,"coal_production, sum",2025-01-01T00:00:00Z,851161.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-PA,"coal_production, sum",2025-01-01T00:00:00Z,21026262.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-TN,"coal_production, sum",2025-01-01T00:00:00Z,0.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-TX,"coal_production, sum",2025-01-01T00:00:00Z,6257247.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-UT,"coal_production, sum",2025-01-01T00:00:00Z,4146383.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-VA,"coal_production, sum",2025-01-01T00:00:00Z,4599645.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-WA,"coal_production, sum",2025-01-01T00:00:00Z,0.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-WV,"coal_production, sum",2025-01-01T00:00:00Z,40827381.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-WY,"coal_production, sum",2025-01-01T00:00:00Z,101003078.0,January to June (short tons),2025
+msha_coal_production_quarterly,state:US-AK,"coal_production, sum",2026-01-01T00:00:00Z,494428.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-AL,"coal_production, sum",2026-01-01T00:00:00Z,9064521.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-AR,"coal_production, sum",2026-01-01T00:00:00Z,0.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-AZ,"coal_production, sum",2026-01-01T00:00:00Z,0.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-CO,"coal_production, sum",2026-01-01T00:00:00Z,5278911.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-IL,"coal_production, sum",2026-01-01T00:00:00Z,17365768.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-IN,"coal_production, sum",2026-01-01T00:00:00Z,9995102.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-KY,"coal_production, sum",2026-01-01T00:00:00Z,12056586.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-LA,"coal_production, sum",2026-01-01T00:00:00Z,142888.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-MD,"coal_production, sum",2026-01-01T00:00:00Z,535674.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-MO,"coal_production, sum",2026-01-01T00:00:00Z,64755.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-MS,"coal_production, sum",2026-01-01T00:00:00Z,1101741.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-MT,"coal_production, sum",2026-01-01T00:00:00Z,10812058.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-ND,"coal_production, sum",2026-01-01T00:00:00Z,12900498.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-NM,"coal_production, sum",2026-01-01T00:00:00Z,3684719.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-OH,"coal_production, sum",2026-01-01T00:00:00Z,697548.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-PA,"coal_production, sum",2026-01-01T00:00:00Z,21107985.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-TN,"coal_production, sum",2026-01-01T00:00:00Z,0.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-TX,"coal_production, sum",2026-01-01T00:00:00Z,6689368.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-UT,"coal_production, sum",2026-01-01T00:00:00Z,2906770.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-VA,"coal_production, sum",2026-01-01T00:00:00Z,4431555.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-WA,"coal_production, sum",2026-01-01T00:00:00Z,0.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-WV,"coal_production, sum",2026-01-01T00:00:00Z,41863343.0,January to June (short tons),2026
+msha_coal_production_quarterly,state:US-WY,"coal_production, sum",2026-01-01T00:00:00Z,96058699.0,January to June (short tons),2026
