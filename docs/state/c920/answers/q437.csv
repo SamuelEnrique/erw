@@ -1,5 +1,5 @@
 # Chain 920, q437: What is a California low-carbon fuel credit worth now, against its highest?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:54Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: California Air Resources Board, LCFS credit price, the volume-weighted average of each week's credit transfers (USD a credit, one credit a ton of CO2), weekly from 2019 to 2026-11-09. What a credit adds to a gallon is not in the table.
 # carb_lcfs_credit_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261204T161524Z-github (2026-12-04T16:15:24Z); that run's own header of the table follows
 # carb_lcfs_credit_prices: Retrieved: 20261204T152521Z (UTC) by warehouse/connectors/carb_lcfs.py

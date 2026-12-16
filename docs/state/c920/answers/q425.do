@@ -69,3 +69,27 @@ display "solar_share_2025 = " %20.6f f16
 quietly summarize value if role == "g2025"
 scalar f17 = r(sum)
 display "gen_2025 = " %20.6f f17
+* f18 = local_2026; expected 4667286.605
+quietly summarize value if role == "loc2026"
+scalar f18 = r(sum)
+display "local_2026 = " %20.6f f18
+* f19 = system_2026; expected 996117.83
+quietly summarize value if role == "sys2026"
+scalar f19 = r(sum)
+display "system_2026 = " %20.6f f19
+* f20 = mwh_2025_04; expected 738184.8
+quietly summarize value if role == "m2025_04"
+scalar f20 = r(sum)
+display "mwh_2025_04 = " %20.6f f20
+* f21 = mwh_2025_05; expected 451682.969
+quietly summarize value if role == "m2025_05"
+scalar f21 = r(sum)
+display "mwh_2025_05 = " %20.6f f21
+* f22 = mwh_2026_04; expected 1459998.034
+quietly summarize value if role == "m2026_04"
+scalar f22 = r(sum)
+display "mwh_2026_04 = " %20.6f f22
+* f23 = mwh_2026_05; expected 1448984.51
+quietly summarize value if role == "m2026_05"
+scalar f23 = r(sum)
+display "mwh_2026_05 = " %20.6f f23

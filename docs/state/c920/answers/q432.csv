@@ -1,5 +1,5 @@
 # Chain 920, q432: Where does America's liquefied natural gas go: how much to Europe, and how much to Asia?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:53Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: EIA, US LNG exports by vessel by country of destination (MMcf), 2025 and January to July of 2025 and 2026 (the newest month held); re-exports of foreign LNG and trucks are not counted. Europe here is the European countries named, Turkiye and the UK among them; Asia includes the Middle East. A cargo's first destination, not where the gas is burned.
 # eia_gas_trade_country_monthly: Retrieved: 20261022T035426Z (UTC) by warehouse/connectors/eia_gas_trade.py; 0 requests of 20
 # eia_gas_trade_country_monthly: Source: eia:natural-gas/move/expc U.S. Energy Information Administration, Natural Gas Monthly, exports by country (API v2, route natural-gas/move/expc), https://www.eia.gov/naturalgas/monthly/

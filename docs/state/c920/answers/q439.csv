@@ -1,5 +1,5 @@
 # Chain 920, q439: How many emergency notices did the Texas grid post this year, against the year of the 2021 winter storm?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:54Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: The ERW's table of ERCOT's grid notices (from ERCOT's news releases, and since May 2026 also the control room's operations messages): the notices the table marks as counting (grid conditions, not updates or statements), and the conservation appeals, each year 2019 to 2026 (to 15 October 2026). The control room's messages, held for 2026 only, add to 2026's count; the years are not fully alike.
 # ercot_grid_notices: Retrieved: 2026-10-19T21:02:01Z (UTC) by warehouse/connectors/ercot_grid_notices.py
 # ercot_grid_notices: Source: ercot:news_releases ERCOT, News Releases, https://www.ercot.com/news/releases; ercot:operations_messages ERCOT, Operations Messages, https://www.ercot.com/services/comm/mkt_notices/opsmessages

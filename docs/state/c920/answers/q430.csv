@@ -1,5 +1,5 @@
 # Chain 920, q430: What does it cost to build a wind farm now, for each kilowatt, against ten years ago?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:53Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: Berkeley Lab, Land-Based Wind Energy Technology Data (2026 edition): the capacity-weighted average installed cost of US wind projects (USD/kW) and their levelized cost (USD/MWh), by year of commercial operation, in 2025 dollars; 2025 against 2015. A sample of projects, not all of them.
 # lbnl_wind_costs: Retrieved: 20261023T122301Z (UTC) by warehouse/connectors/lbnl_wind_costs.py; the data file retrieved 2026-10-23T08:30:19Z
 # lbnl_wind_costs: Source: lbnl:wind_costs Lawrence Berkeley National Laboratory, Land-Based Wind Energy Technology Data Update, 2026 Edition (August 2026), https://eta-publications.lbl.gov/publications/land-based-wind-energy-technology-0

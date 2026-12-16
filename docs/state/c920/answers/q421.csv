@@ -1,5 +1,5 @@
 # Chain 920, q421: How much more electricity does France use on a cold December evening than on a summer evening?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:53Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: RTE eco2mix, France's consumption every half hour (MW), by RTE's local date and time: the mean of the four half hours from 18:00 to 19:30 of every day of December, against the same of July, each year held (December 2020 to 2025, July 2020 to 2026; the table ends 31 August 2026); and each month's highest half hour. A mean over every evening of the month, cold or mild, not the coldest evening alone; temperature is not in the table.
 # rte_eco2mix_france_halfhourly: Retrieved: 20261024T040826Z (UTC) by warehouse/connectors/rte_eco2mix.py; the files retrieved 2020 2026-10-24T03:06:36Z; 2021 2026-10-24T03:06:38Z; 2022 2026-10-24T03:06:39Z; 2023 2026-10-24T03:06:41Z; 2024 2026-10-24T03:06:43Z; 2025 2026-10-24T03:06:45Z; En-cours-Consolide 2026-10-24T03:06:47Z
 # rte_eco2mix_france_halfhourly: Source: rte:eco2mix_national RTE (Reseau de Transport d'Electricite), eco2mix, national definitive and consolidated files, https://www.rte-france.com/eco2mix/telecharger-les-indicateurs

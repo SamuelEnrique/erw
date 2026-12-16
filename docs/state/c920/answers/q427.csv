@@ -1,5 +1,5 @@
 # Chain 920, q427: On how many days this year did Portugal make all the electricity it used from renewables?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:53Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: Energy-Charts (Fraunhofer ISE), Portugal's public net production by type and load an hour (MW): a day counts when the day's renewable production (biomass, run-of-river and reservoir hydro, onshore and offshore wind, solar; not pumped storage, not 'others') summed to at least the day's load; UTC days with all 24 hours of load only, 2020 to 2026-10-21. Over a day, not every hour: on such a day Portugal may still import or burn gas at some hours and export at others.
 # energy_charts_portugal_power: Retrieved: 20261024T051350Z (UTC) by warehouse/connectors/energy_charts_portugal.py; the answers retrieved 2020 2026-10-24T05:08:12Z; 2021 2026-10-24T05:08:46Z; 2022 2026-10-24T05:09:20Z; 2023 2026-10-24T05:09:55Z; 2024 2026-10-24T05:10:29Z; 2025 2026-10-24T05:11:03Z; 2026 2026-10-24T05:11:38Z
 # energy_charts_portugal_power: Source: energy_charts:public_power_pt Energy-Charts.info (Fraunhofer ISE), API, public_power, country pt, https://api.energy-charts.info/

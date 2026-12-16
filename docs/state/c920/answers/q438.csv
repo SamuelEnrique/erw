@@ -1,5 +1,5 @@
 # Chain 920, q438: How many times did California ask people to cut their power use this year, and how much did they cut?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:54Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: The ERW's Flex Alert scorecard (derived from CAISO's grid emergencies list and EIA-930 demand, with a weather model): alert days a year, 2018 to 2024, and the estimated reduction over each year's alert hours (predicted less actual demand; positive is a cut). Refused in part: no Flex Alert is listed after 24 July 2024 to the table's window end, so 'this year' has none; and the scorecard's own method finds the estimate turns on the model chosen.
 # flex_alert_effects: Retrieved: 20261130T055245Z (UTC) by warehouse/derived/flex_alert_scorecard.py
 # flex_alert_effects: Source: erw:flex_alert_scorecard ERW derived table, Flex Alert scorecard method (docs/methods/flex_alert_scorecard.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/flex_alert_scorecard.md

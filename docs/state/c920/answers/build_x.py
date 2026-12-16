@@ -172,15 +172,22 @@ def main():
             rows.append(row(T5, r.entity, r.variable, r.ts_utc, r.value, "s2025", "solar"))
     for r in cu[cu.variable.isin(["solar_generation_mwh", "wind_generation_mwh"]) & cu.ts_utc.str.startswith("2025")].itertuples():
         rows.append(row(T5, r.entity, r.variable, r.ts_utc, r.value, "g2025", r.variable))
+    for r in cu[cu.ts_utc.str.startswith("2026") & cu.variable.str.endswith(("_local_mwh", "_system_mwh"))].itertuples():
+        rows.append(row(T5, r.entity, r.variable, r.ts_utc, r.value, "loc2026" if "_local_" in r.variable else "sys2026", f"{r.variable}: a part of the total, never added to it"))
+    for r in cu[cu.variable.isin(["curtailed_solar_mwh", "curtailed_wind_mwh"]) & cu.ts_utc.str[:7].isin(["2025-04", "2025-05", "2026-04", "2026-05"])].itertuples():
+        rows.append(row(T5, r.entity, r.variable, r.ts_utc, r.value, f"m{r.ts_utc[:4]}_{r.ts_utc[5:7]}", r.variable))
     for y in range(2015, 2026):
         spec += [["sum", f"mwh_{y}", f"c{y}"]]
     spec += [["sum", "mwh_2026_ytd", "c2026_ytd"], ["sum", "mwh_2025_ytd", "c2025_ytd"], ["pct", "change_ytd", "mwh_2026_ytd", "mwh_2025_ytd"],
-             ["sum", "solar_2025", "s2025"], ["share", "solar_share_2025", "solar_2025", "mwh_2025"], ["sum", "gen_2025", "g2025"]]
+             ["sum", "solar_2025", "s2025"], ["share", "solar_share_2025", "solar_2025", "mwh_2025"], ["sum", "gen_2025", "g2025"],
+             ["sum", "local_2026", "loc2026"], ["sum", "system_2026", "sys2026"], ["sum", "mwh_2025_04", "m2025_04"], ["sum", "mwh_2025_05", "m2025_05"],
+             ["sum", "mwh_2026_04", "m2026_04"], ["sum", "mwh_2026_05", "m2026_05"]]
     f = answer("q425", "How much solar and wind power did California throw away this year, against last year?", "", spec, rows, [T5],
                f"CAISO's production and curtailment data, daily: curtailed solar and curtailed wind (MWh; their local and system parts, a lower level, are not added), each full year 2015 to 2025, "
                f"and 2026 to {newest} against the same days of 2025. The share of output: curtailed over curtailed plus the solar and wind delivered, 2025. CAISO's area, not all of California.")
     g = A["q425"]["figures"]
     g["share_of_output_2025"] = f["mwh_2025"] / (f["gen_2025"] + f["mwh_2025"]) * 100
+    g["local_share_2026"] = f["local_2026"] / (f["local_2026"] + f["system_2026"]) * 100
     A["q425"]["sentence"] = (f"Half as much again: from 1 January to {day(newest)} CAISO's grid curtailed {f['mwh_2026_ytd'] / 1e6:.1f} TWh of solar and wind, {f['change_ytd']:+.0f}% on the same days of 2025 "
                              f"({f['mwh_2025_ytd'] / 1e6:.1f} TWh); in all of 2025, {f['mwh_2025'] / 1e6:.1f} TWh, {g['share_of_output_2025']:.1f}% of what solar and wind could have delivered, "
                              f"{f['solar_share_2025']:.0f}% of it solar. In 2015 it was {f['mwh_2015'] / 1e6:.2f} TWh.")

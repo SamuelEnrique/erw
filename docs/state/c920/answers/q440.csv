@@ -1,5 +1,5 @@
 # Chain 920, q440: How much more electricity does the government's outlook expect the country to use in 2050 than now?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:54Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: EIA, Annual Energy Outlook 2026, table 8, total electricity use (billion kWh, held as MWh), 2050 against 2025, in each of its 11 cases. AEO2026 names no reference case, so no single figure is the government's expectation; these are projections, not data.
 # eia_aeo_electricity: Retrieved: 20261021T183105Z (UTC) by warehouse/connectors/eia_aeo.py; 24 requests of 40
 # eia_aeo_electricity: Source: eia:aeo U.S. Energy Information Administration, Annual Energy Outlook 2026 (API v2, route aeo/2026), https://www.eia.gov/outlooks/aeo/

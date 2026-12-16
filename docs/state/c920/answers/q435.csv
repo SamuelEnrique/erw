@@ -1,5 +1,5 @@
 # Chain 920, q435: Are the money managers betting on the price of oil to rise or to fall, and how does that compare with a year ago?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:53Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: CFTC Commitments of Traders, disaggregated, futures only: managed money's long, short and net (long less short) contracts in NYMEX WTI and Brent last day, the report of 2026-12-01 against the report 52 weeks before, and every week held from 2015. Positions, not a forecast; the CFTC does not say why.
 # cftc_cot_positions: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
 # cftc_cot_positions: Retrieved: 20261205T152838Z (UTC) by warehouse/connectors/cftc_cot.py

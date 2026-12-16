@@ -1,5 +1,5 @@
 # Chain 920, q433: How much of Europe's imported gas came from Russia in the newest year held, against 2021?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:53Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: Eurostat nrg_ind_idogas, natural gas import dependency by country of origin (percent), Russia, each country reported, 2015 and 2020. Refused in part: Eurostat's table ends with 2020 (its last update was 29 September 2022), so 2021 and every year since the war are not held; nor is a figure for Europe as a whole.
 # eurostat_gas_import_origin_annual: Retrieved: 20261026T063828Z (UTC) by warehouse/connectors/eurostat_gas_import_origin.py; the file retrieved 2026-10-26T06:35:59Z
 # eurostat_gas_import_origin_annual: Source: eurostat:nrg_ind_idogas Eurostat, Natural gas import dependency by country of origin (nrg_ind_idogas), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_idogas/default/table

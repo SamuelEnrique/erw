@@ -1,5 +1,5 @@
 # Chain 920, q429: How much of America's coal comes from its single largest mine?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:53Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: EIA, coal production by mine (short tons), 2024 (the newest year held) and 2014: each mine's rows (by rank and type) summed by its MSHA id; the country's total is every mine's production that year (preparation plants report none).
 # eia_coal_mine_production_annual: Retrieved: 20261023T003518Z (UTC) by warehouse/connectors/eia_coal_mine_production.py; 0 requests of 12
 # eia_coal_mine_production_annual: Source: eia:coal/mine-production U.S. Energy Information Administration, Annual Coal Report, mine-level production (Form EIA-7A and MSHA Form 7000-2; API v2, route coal/mine-production), https://www.eia.gov/coal/data.php

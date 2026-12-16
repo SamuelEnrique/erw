@@ -1,5 +1,5 @@
 # Chain 920, q426: Which country makes the largest share of its electricity from the sun?
-# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:26:53Z
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
 # Careful: Refused: the ERW's copy of Our World in Data's energy dataset takes only Ember's demand and the power sector's emissions; generation by source, and so the sun's share, is not taken. The rows are the demand of the countries and regions held in 2025, given only to show what the table holds.
 # owid_ember_electricity_annual: Retrieved: 20261023T233120Z (UTC) by warehouse/connectors/owid_energy.py; the data retrieved 2026-10-23T23:07:14Z, last modified 2026-09-30T14:42:02Z
 # owid_ember_electricity_annual: Source: owid:energy Our World in Data, energy dataset (based on Ember's Yearly Electricity Data and Yearly Electricity Data Europe, 2026), https://ourworldindata.org/energy
