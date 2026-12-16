@@ -1,4 +1,4 @@
-# Round Y52: nine readers on Part BB's candidates (chain 920, session 25001, 16 December 2026, about 23:30 UTC)
+# Round Y52: nine readers on Part BB's candidates (chain 920, session 25001, 16 December 2026, about 23:09 UTC)
 
 **One candidate survives R0 and is kept for every reader: T1 (q1021, Lake Mead's lowest day).**
 - Every reader of every draw stopped for it (nine of nine), and none wrote "cannot say". Six passed it on: every investor and every engineer, to colleagues on western hydro and Hoover Dam's output.

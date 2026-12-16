@@ -1,4 +1,4 @@
-# Round Y52, registered before any reader answers (chain 920, session 25001, 16 December 2026, about 23:10 UTC)
+# Round Y52, registered before any reader answers (chain 920, session 25001, 16 December 2026, about 23:03 UTC)
 
 The batch is `batch52.md`, twelve posts. Nine come from Part BB's answers (`docs/state/c920/questions_bb.md`, `answers/q1021` to `q1040`). Every post is dated between 17 and 31 December 2026, and every candidate names its span in its first sentence, the title (round Y48's ruling).
 - Three are about power at home (T1 Lake Mead, T3 gas burned for power, T7 the wind by grid).
