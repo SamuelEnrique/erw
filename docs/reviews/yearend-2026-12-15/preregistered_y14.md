@@ -1,4 +1,4 @@
-# Round Y14, registered before any reader answers (chain 920, session 25001, 16 December 2026, 01:52 UTC)
+# Round Y14, registered before any reader answers (chain 920, session 25001, 16 December 2026, 01:48 UTC)
 
 The batch is `batch14.md`: twelve posts from Part P's answers (`docs/state/c920/questions_p.md`, `answers/q261` to `q280`).
 
