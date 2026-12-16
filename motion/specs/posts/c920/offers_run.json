@@ -99,7 +99,7 @@
   "in real time, 9% day ahead"
  ],
  "endAt": {
-  "px": 0.02,
+  "px": 0.45,
   "py": 0.04
  },
  "frames": 300,

@@ -143,8 +143,8 @@
   },
   {
    "i": 1,
-   "dx": 30,
-   "dy": -60,
+   "dx": 0,
+   "dy": -160,
    "tone": "ink",
    "series": 0,
    "anchor": "left",

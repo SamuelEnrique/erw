@@ -76,7 +76,7 @@ def offers():
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of real-time offers at or\nbelow this price, $ a MWh"},
          "holdI": 3,
          "endWords": ["At $100 or less: 41%", "in real time, 9% day ahead"],
-         "endAt": {"px": 0.02, "py": 0.04},
+         "endAt": {"px": 0.45, "py": 0.04},   # anchored at its right edge: 0.02 cut it at the left (first stills, 15:35 UTC)
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
          "facts": {"question": "q710", "rt_share_pct": RT, "da_share_pct": DS}})
@@ -94,7 +94,7 @@ def offers():
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of the energy offered at\nor below the price:"},
          "holdRow": 6,
          "notes": [{"i": 0, "dx": 0, "dy": -250, "tone": "cardinal", "series": 0, "anchor": "left", "text": ["Real time"]},
-                   {"i": 1, "dx": 30, "dy": -60, "tone": "ink", "series": 0, "anchor": "left", "text": ["Day ahead"]}],
+                   {"i": 1, "dx": 0, "dy": -160, "tone": "ink", "series": 0, "anchor": "left", "text": ["Day ahead"]}],
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
          "facts": {"question": "q710", "rt_share_pct": RT, "da_share_pct": DS}})
@@ -136,13 +136,13 @@ def elliott():
          "yMax": 22000, "yTicks": [{"v": 0, "label": "0"}, {"v": 10000, "label": "10,000"}, {"v": 20000, "label": "$20,000"}],
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a MW of power,\nthat day:"},
          "holdRow": 5,
-         "notes": [{"i": 5, "dx": 40, "dy": 40, "tone": "cardinal", "series": 0, "anchor": "left",
+         "notes": [{"i": 5, "dx": 40, "dy": 160, "tone": "cardinal", "series": 0, "anchor": "left",   # dy 40 ran into the bar's $20,617
                     "text": ["Christmas Eve: more than", f"all of January 2026 (${jan:,.0f});", f"${f['elliott_top_ancillary_usd_per_mw']:,.0f} from reserves"]}],
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
          "facts": {"question": "q708", "usd_per_mw": D, "january_2026_usd_per_mw": jan}})
     put({"id": "elliott_run", "kind": "run",
-         "title": "What a 2-hour battery in Texas would have earned through Winter Storm Elliott, added up, December 2022",
+         "title": "What a 2-hour battery in Texas would have earned in Winter Storm Elliott, added up, 2022",
          "titleLines": 3, "source": src + " January 2026 from battery_stack_monthly.",
          "x": [f"{int(d[8:])} December 2022" for d in ds], "xTicks": [{"i": i, "label": f"{int(d[8:])} Dec"} for i, d in enumerate(ds) if i in (0, 5, 10)],
          "runYMin": 0, "yMax": 30000, "yTicks": [{"v": 0, "label": "0"}, {"v": 10000, "label": "10,000"}, {"v": 20000, "label": "20,000"}, {"v": 30000, "label": "$30,000"}],
@@ -150,7 +150,7 @@ def elliott():
          "ref": {"v": round(jan, 4), "label": f"All of January 2026: ${jan:,.0f}"},
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a MW of power,\nthe storm so far:"},
          "endWords": [f"11 days: ${tot:,.0f},", f"{100 * D[top] / tot:.0f}% of it on Christmas Eve"],
-         "endAt": {"px": 0.02, "py": 0.04},
+         "endAt": {"px": 0.44, "py": 0.14},
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
          "facts": {"question": "q708", "running_usd_per_mw": dict(zip(ds, cum)), "january_2026_usd_per_mw": jan}})
@@ -183,7 +183,7 @@ def pipeline():
           round(built["battery"], 1), round(built["gas"], 1), round(ST[("gas", "P")], 1), round(ST[("battery", "P")], 1),
           round(alls["battery"], 1), round(alls["gas"], 1)),
          (24.2, 17.4, "ERCO", 23.3, 13.1, 39.7, 20.2, 64.7, 71.1))
-    STAGES = [("Being built\nor built", ("U", "V", "TS")), ("Approved,\nnot started", ("T",)), ("Waiting for\napproval", ("L",)), ("Not yet\napplied", ("P",))]
+    STAGES = [("Being built\nor built, waiting", ("U", "V", "TS")), ("Approved\nnot started", ("T",)), ("In review\nawaiting approval", ("L",)), ("Not applied\nno approval sought", ("P",))]
     S.CHECKS.append("note pipe: by stage " + str({n.replace(chr(10), " "): (round(sum(ST[("battery", s_)] for s_ in ss), 1), round(sum(ST[("gas", s_)] for s_ in ss), 1)) for n, ss in STAGES}))
     src = ("Source: EIA's monthly list of planned generators (EIA-860M), September 2026, via ERW (generator_pipeline_by_grid). "
            "Nameplate GW of batteries and of gas-fired plants not yet running. Planned is not built.")
@@ -193,10 +193,11 @@ def pipeline():
             v = sum(ST[(k, s_)] for s_ in ss)
             bars.append({"label": n.split(chr(10))[0] if k == "battery" else "", "value": round(v, 4), "display": f"{v:.1f}",
                          "tone": "cardinal" if k == "battery" else "ink", "tick": k == "battery",
-                         "name": ("batteries, " if k == "battery" else "gas, ") + n.replace(chr(10), " ").lower()})
+                         "name": ("batteries, " if k == "battery" else "gas, ") + (n.replace(chr(10), " ").lower() if ss != ("U", "V", "TS") else "built or being built")})
     put({"id": "pipe_bars", "kind": "bars",
          "title": "Batteries and gas plants planned in the US, by how far along they are, September 2026",
-         "titleLines": 3, "source": src + " Each pair: batteries, then gas.",
+         "titleLines": 3, "source": ("Source: EIA's monthly list of planned generators (EIA-860M), September 2026, via ERW (generator_pipeline_by_grid). "
+                                     "Nameplate GW not yet running; planned is not built. Each pair: batteries, then gas. In review: approvals pending; not applied: none sought."),
          "rows": bars,
          "yMax": 42, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20"}, {"v": 40, "label": "40 GW"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "planned, nameplate:"},

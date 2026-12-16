@@ -34,7 +34,7 @@ ok   pipe: gas TS as route 1: said 2492.2000000000003, figure 2492.2000000000003
 ok   pipe: batteries in all statuses as route 1: said 64734.799999999996, figure 64734.8
 ok   pipe: gas in all statuses as route 1: said 71102.49999999997, figure 71102.5
 ok   pipe: said: Texas's grid 24.2 GW of batteries against 17.4 of gas, the most batteries of any grid; under construction or built and waiting, batteries 23.3 against gas 13.1; planned with no approval sought, gas 39.7 against 20.2; in all, 64.7 against 71.1: said (24.2, 17.4, 'ERCO', 23.3, 13.1, 39.7, 20.2, 64.7, 71.1), figure (24.2, 17.4, 'ERCO', 23.3, 13.1, 39.7, 20.2, 64.7, 71.1)
-note pipe: by stage {'Being built or built': (23.3, 13.1), 'Approved, not started': (5.4, 5.5), 'Waiting for approval': (15.8, 12.7), 'Not yet applied': (20.2, 39.7)}
+note pipe: by stage {'Being built or built, waiting': (23.3, 13.1), 'Approved not started': (5.4, 5.5), 'In review awaiting approval': (15.8, 12.7), 'Not applied no approval sought': (20.2, 39.7)}
 ok   pipe_battery_map: states off the tile grid (said in the source line): said ['PR'], figure ['PR']
 note pipe_battery_map: [('TX', 8.35), ('CA', 4.35), ('AZ', 3.38), ('CO', 1.05), ('NV', 0.83), ('MN', 0.82), ('AR', 0.75), ('NM', 0.75), ('MI', 0.42), ('MA', 0.25), ('ND', 0.24), ('WA', 0.23), ('OH', 0.22), ('OK', 0.2), ('UT', 0.2), ('OR', 0.17), ('VA', 0.16), ('FL', 0.15), ('WI', 0.14), ('NC', 0.13), ('KY', 0.12), ('NY', 0.11), ('NJ', 0.06), ('GA', 0.06), ('NE', 0.05), ('HI', 0.04), ('MO', 0.03), ('CT', 0.02), ('TN', 0.02), ('VT', 0.02), ('SC', 0.0), ('IL', 0.0)]
 ok   pipe_gas_map: states off the tile grid (said in the source line): said [], figure []

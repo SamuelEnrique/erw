@@ -121,7 +121,7 @@
   {
    "i": 5,
    "dx": 40,
-   "dy": 40,
+   "dy": 160,
    "tone": "cardinal",
    "series": 0,
    "anchor": "left",
