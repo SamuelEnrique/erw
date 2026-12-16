@@ -73,6 +73,7 @@ export type FilmSpec = {
   // bars: one bar a row, in order
   rows?: { label: string; value: number; display: string; tone?: Tone; tick?: boolean; name?: string }[];
   barYMin?: number;                                           // bars: the value at the axis line (default 0), chain 920
+  holdRow?: number;                                           // bars: once the sweep ends, the figure names this row, not the last (chain 920: hours of the day, whose last row is not the point)
   barWords?: string;
 };
 
@@ -244,7 +245,8 @@ const Bars: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   const posL = interpolate(f, [0, LEAD_END], [0.3, lead], cl);
   const pos = lead ? interpolate(f, [LEAD_END, HEAD_END], [0, n - lead], cl) : interpolate(f, [0, HEAD_END], [0.6, n], cl);
   const rise = (k: number) => (lead && k >= n - lead ? Math.max(0, Math.min(1, posL - (k - (n - lead)))) : Math.max(0, Math.min(1, pos - k)));
-  const cur = lead ? (f < LEAD_END ? Math.min(n - 1, n - lead + Math.floor(posL)) : n - 1) : Math.min(n - 1, Math.floor(pos));
+  const cur0 = lead ? (f < LEAD_END ? Math.min(n - 1, n - lead + Math.floor(posL)) : n - 1) : Math.min(n - 1, Math.floor(pos));
+  const cur = spec.holdRow !== undefined && f >= HEAD_END ? spec.holdRow : cur0;
   const shown = rows[cur].value;                        // the figure is the row's own value, never a count on the way to it: the bar's height is what moves
   const endO = interpolate(f, [END0, END1], [0, 1], { ...cl, easing: OUT });
   // the figure, its words and the row it belongs to: above the plot, or (tall frames) in the plot's free upper left corner
