@@ -2032,3 +2032,42 @@ Scored for round Y31 (nine sent): q619 Réunion's bioenergy, q605 Texas's planne
 **Dead in Part AG.**
 - **Failed the panel:** q602, q603, q604, q605, q606, q607, q614, q617 and q619.
 - **Not sent:** see above.
+
+## Part AH: the 20 answers (q621 to q640)
+
+Questions in `questions_ah.md`, written before any table was opened (eight repeats of earlier questions replaced first, three turned to a measure not asked before); answers in `answers/q621` to `q640` (CSV, Python, Stata), `answersAH.json`; route 2 `count_csv_ah.py`, 157 figures, 0 differ (`count_check_ah.txt`). Route 2 was written from each table's whole list of parts (`runs/c920/parts_ah.py`, modes a to j) before route 1. Refused as asked, with what is held: q623 (the EIA-860 plant table holds no year of operation), q628 (the stocks table holds products, not crude), q630 (gas pipelines, not power plants), q634 (Eurostat's bands are shares of use, not prices), q636 (Poland is not in Energy-Charts' table: Czechia instead), q637 (the census table does not say how homes are heated), q639 (Curaçao's table has no split by source). Answered as far as the tables reach: q626 (November not held: September, the newest whole month), q633 (renewables only, no share), q635 (all energy, not electricity).
+
+Scored for round Y32 (nine sent): q638 Liechtenstein's own electricity, q629 Texas's connection agreements, q626 the Northwest's federal grid's exports, q631 the British home's electricity, q632 the UK's capacity on local networks, q633 the UK's best renewable quarter, q627 the hour California turns away the most solar, q624 Texas's industry, q625 industry's electricity by 2050. Not sent: q621 (Palisades, wholly out since it came back to EIA's list, is a restart; Fermi's 50 days one plant's spring outage), q622 (diesel against gasoline: the seasons differ by 0.02), the seven refused, q635 (all energy), q640 (two tables of one publication).
+
+**Round Y32 kept two** (`docs/reviews/yearend-2026-12-15/round_y32.md`). Valid (Thanksgiving 3 of 3, the negative control 0). T10 (q627) survives R0, the first since round Y23: all nine readers stopped, five pass-ons. T3 (q629) is kept for the trade with its share dropped: every professional stopped in every draw, four pass-ons; 177 GW of the US's signed agreements carry no year, so only the ranking holds.
+
+## The findings kept from round Y32: two
+
+**Y13 (kept, survives R0). California now turns away the most solar power between 2 and 3 in the afternoon, not at noon as in 2019 (q627).**
+- **Finding:** "California now turns away the most solar power between 2 and 3 in the afternoon, not at noon as in 2019, mostly to relieve crowded local lines. From January to November 2026 it turned away 5.1 TWh of solar, 49% more than in the same months of 2025."
+- **The one number:** 2 to 3 pm (12% of the year's turned-away solar in that hour; 24% from 2 to 4 pm).
+- **Why now:** the year's curtailment is a record (Y12), and more batteries charge at midday: the hour that matters for them has moved.
+- **Source line:** "Source: California ISO (production and curtailments data to 2025; daily renewable reports in 2026) via ERW (caiso_curtailment_profile). Solar curtailed, MWh, by Pacific clock hour, January to November."
+- **Be careful about:**
+  - "Turns away", not "throws away": 98.7% of 2026's was CAISO's economic category (plants that bid to be turned down), 82.7% to relieve local congestion, 17.3% system-wide oversupply.
+  - The clock: Pacific clock hours, named by the hour they begin. The shift holds under both clocks: in standard-time months the top hour was noon in 2019 and 2 pm from 2024; in daylight-time months 11 am in 2019, 2 pm or 3 pm from 2024.
+  - Why the peak moved is not in the table; the readers asked (batteries charging at midday is a guess, not a finding). In 2026, 84% to 99% of each month's curtailed energy came in hours the batteries were charging on balance.
+  - The total (5.1 TWh) overlaps Y12 (5.6 million MWh of solar and wind to 3 December): Y13's is solar only, January to November.
+- **Readers:** round Y32, T10: survives R0, R4 3 of 3, all nine stopped; five pass-ons ("to our storage and solar deal teams working in California", I d1; "to planning and storage colleagues, as a question about why the curtailment peak moved later despite all the batteries", E d3).
+- **Charts:** `curtailhr_bars` (turned-away solar by hour of the day, 2019 against 2026, GWh) and `curtailhr_share` (each hour's share of the year's turned-away solar, 2019 against 2026, %: the shift with the growth taken out). No map: one grid.
+
+**Y14 (kept, for the trade). Texas's grid signed connection agreements for more new plants and batteries in 2025 than any other American grid (q629).**
+- **Finding:** "Texas's grid signed connection agreements for 54.6 GW of new plants and batteries in 2025, nearly twice its 29.0 GW of 2024 and more than any other American grid; California's grid came next with 31.0 GW among the agreements that carry a year."
+- **The one number:** 54.6 GW.
+- **Why now:** the year's end, and Texas's demand growth: what was signed in 2025 is what can connect in 2026 and 2027.
+- **Source line:** "Source: Berkeley Lab and GridTracker, Queued Up (2026 edition, through 2025) via ERW (interconnection_agreements_by_grid). Generation and storage with an interconnection agreement signed in each year, MW."
+- **Be careful about:**
+  - No share of the US: 177 GW of the 499 GW signed carry no year (PJM 41.8 GW, SPP 34.2, the Southeast 37.8, the West 50.3). ERCOT's 2025 is 49% of the dated total and would be 19% if every undated megawatt were of 2025. The ranking holds either way: no other grid's 2025 can reach 54.6 GW (the West at most 50.8).
+  - Plants and batteries: the table does not split a year by fuel; of all ERCOT's signed megawatts, 27.5 GW are batteries alone and 37.3 GW pair solar or wind with batteries.
+  - An agreement is not a built plant; readers say ERCOT's agreements are lighter to sign than elsewhere (not in the table).
+- **Readers:** round Y32, T3: every investor and every engineer stopped in every draw; four pass-ons ("to our deal team and anyone underwriting Texas generation or storage", I d1; "to a planning colleague, caveats attached", E d2). Every professional named the PJM fault.
+- **Charts:** `ercotia_bars` (ERCOT's gigawatts signed each year, 2015 to 2025) and `ercotia_grids` (2025 by grid: the dated gigawatts, and beside each the most its 2025 could be if every undated megawatt were of 2025). No map: the grids' areas are not in the table.
+
+**Dead in Part AH.**
+- **Failed the panel:** q624, q625, q626, q631, q632, q633 and q638.
+- **Not sent:** see above.
