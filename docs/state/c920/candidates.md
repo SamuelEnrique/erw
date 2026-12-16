@@ -2653,3 +2653,41 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y44.md`. The round is 
 - **Why now:** the turn of the year, with 2027's build the largest since 2008.
 - **Source line:** EIA's natural gas pipeline projects, the tracker of August 2026. Capacity, not flow; cancelled and denied projects left out.
 - **Two charts:** `pipes27_bars` (2027 by stage against all of 2026's) and `pipes27_run` (capacity by year in service, 2005 to 2031).
+
+## Part AU: the 20 answers (q881 to q900)
+
+- **Answers:** questions in `questions_au.md`, written before any table was opened, in four groups: Christmas week as forecast, this December on the grid, 2026 in review, and 2027 ahead. Answers in `answers/q881` to `q900` (CSV, Python and Stata) and `answersAU.json`.
+- **Route 2:** `count_csv_au.py`, committed before route 1's code was written. After the chart rows: 825 figures, 0 differ.
+- **Faults found before any reader, mended in route 2 first:**
+  - q887: CAISO's AS_CAISO region clears at $0 in nearly every hour, so both regions are reported by name;
+  - q888: CAISO changed publications at the new year, so curtailment only is compared;
+  - q893: CAISO's records mix two sources, so each record's source is named;
+  - q885: December is set against every November day held.
+- **Refused as asked:** none.
+- **Answered in part, each by name in route 2's header:**
+  - q881: forecasts kept from 26 November 2026;
+  - q884: market transfers from 10 November 2026, so no December 2025;
+  - q885: day-ahead energy from 23 September 2026;
+  - q890: CAISO and SPP only;
+  - q893: shares and carbon, no MW and no batteries;
+  - q894: demand from 26 August 2026;
+  - q895 and q896: two grids, or nine places;
+  - q897: one report, ERCOT's CDR of December 2025;
+  - q898: revisions between filings, not growth.
+- **Scored for round Y45:** q891, q889, q886, q895, q893, q897, q881, q890 and q899.
+
+## Round Y45: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y45.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). T3 (q889, the lower 48's batteries) was stopped and passed on enough, but is not kept: EIA-930's lower-48 battery output leaves out most of California's batteries, and regions began reporting during the year.
+
+### Y39 (q895): California's curtailment in 2026
+
+- **The one sentence:** California's grid operator cut back 5.6 million MWh of wind and solar from January to November 2026, the most of any year since at least 2015 and 50% more than in 2025.
+- **The numbers:**
+  - Share: over the ten months both years hold (January to October), 6.5% of what wind and solar could have given was cut back, against 5.0%, while their output rose 6.7%.
+  - Reasons: local limits made up 82% of 2026's cut-backs, against 84% in 2025.
+  - Earlier years: 0.18 million MWh in 2015, 1.53 million in 2020, 3.74 million in 2025; 2026's largest month was April, with 1.46 million.
+- **What the readers got right:** a total without a share could be fleet growth. The share answers it.
+- **Why now:** the year in review; 2026 is the most of the twelve years held.
+- **Source line:** CAISO's reported wind and solar curtailments: to 2025 its production and curtailments workbook, from 2026 its Daily Renewable Report.
+- **Two charts:** `cutback_bars` (January to November of each year, 2015 to 2026) and `cutback_run` (each month, 2026 against 2025).
