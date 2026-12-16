@@ -1,0 +1,22 @@
+# Chain 920, q1046: Which cities' areas used more electricity in one hour from 1 January to 27 November 2026 than in any hour of 2025, and by how much?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Careful: In part: the sub-regions EIA-930 lists (zones of the larger grids, not cities); each one's highest hourly demand (MW) from 1 January to 26 November 2026 against its highest of 2025.
+# eia930_subba_demand_hourly_2025: Retrieved: 20261022T015855Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89
+# eia930_subba_demand_hourly_2025: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/
+# eia930_subba_demand_hourly_2025: File holds 723617 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia930_subba_demand_hourly_2026: Retrieved: 20261128T080246Z (UTC) by warehouse/connectors/eia930_subba.py; 56 requests of 89
+# eia930_subba_demand_hourly_2026: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/
+# eia930_subba_demand_hourly_2026: File holds 678568 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia930_subba_demand_hourly_2026,eia930_subba:CISO:SDGE,demand_mw,2026-09-08T17:00:00Z,5395.0,2026's highest hour (MW),CISO:SDGE
+eia930_subba_demand_hourly_2025,eia930_subba:CISO:SDGE,"demand_mw, max",2025-01-01T00:00:00Z,4006.0,2025's highest hour (MW),CISO:SDGE
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:GRDA,demand_mw,2026-09-08T20:00:00Z,1691.0,2026's highest hour (MW),SWPP:GRDA
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:GRDA,"demand_mw, max",2025-01-01T00:00:00Z,1332.0,2025's highest hour (MW),SWPP:GRDA
+eia930_subba_demand_hourly_2026,eia930_subba:ERCO:WEST,demand_mw,2026-08-22T22:00:00Z,3034.0,2026's highest hour (MW),ERCO:WEST
+eia930_subba_demand_hourly_2025,eia930_subba:ERCO:WEST,"demand_mw, max",2025-01-01T00:00:00Z,2507.0,2025's highest hour (MW),ERCO:WEST
+eia930_subba_demand_hourly_2026,eia930_subba:CISO:SCE,demand_mw,2026-09-09T22:00:00Z,26031.0,2026's highest hour (MW),CISO:SCE
+eia930_subba_demand_hourly_2025,eia930_subba:CISO:SCE,"demand_mw, max",2025-01-01T00:00:00Z,22157.0,2025's highest hour (MW),CISO:SCE
+eia930_subba_demand_hourly_2026,eia930_subba:CISO:VEA,demand_mw,2026-07-15T16:00:00Z,280.0,2026's highest hour (MW),CISO:VEA
+eia930_subba_demand_hourly_2025,eia930_subba:CISO:VEA,"demand_mw, max",2025-01-01T00:00:00Z,244.0,2025's highest hour (MW),CISO:VEA
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:LES,demand_mw,2026-07-27T22:00:00Z,915.0,2026's highest hour (MW),SWPP:LES
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:LES,"demand_mw, max",2025-01-01T00:00:00Z,799.0,2025's highest hour (MW),SWPP:LES

@@ -1,0 +1,11 @@
+# Chain 920, q1055: How much of Denmark's electricity came from the sun from 1 January to 12 October 2026, against the same span of 2025?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Careful: Energinet's settlement data for DK1 and DK2: the sun's four measures and gross consumption (MWh) over the UTC hours from 1 January to 12 October.
+# energinet_dk_production_hourly: Retrieved: 20261024T021832Z (UTC) by warehouse/connectors/energinet_production.py; the answer retrieved 2026-10-24T01:51:11Z
+# energinet_dk_production_hourly: Source: energinet:production_consumption_settlement Energinet, Energi Data Service, Production and Consumption - Settlement, https://www.energidataservice.dk/tso-electricity/ProductionConsumptionSettlement
+# energinet_dk_production_hourly: File holds 607311 rows, 2024-12-31T23:00:00Z to 2026-10-13T23:00:00Z. This run wrote 607311 rows: 607311 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+energinet_dk_production_hourly,energinet:DK,"solar, sum",2025-01-01T00:00:00Z,4232521.261612,the sun (MWh),2025
+energinet_dk_production_hourly,energinet:DK,"gross_consumption, sum",2025-01-01T00:00:00Z,30863086.034148,gross consumption (MWh),2025
+energinet_dk_production_hourly,energinet:DK,"solar, sum",2026-01-01T00:00:00Z,5147882.225386,the sun (MWh),2026
+energinet_dk_production_hourly,energinet:DK,"gross_consumption, sum",2026-01-01T00:00:00Z,33414482.562075,gross consumption (MWh),2026

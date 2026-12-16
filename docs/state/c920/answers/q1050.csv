@@ -1,0 +1,9 @@
+# Chain 920, q1050: How much electricity did Alberta use from 1 January to 22 October 2026, against the same span of 2025?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Careful: The AESO's Alberta internal load, the sum of its hourly values (MWh) over the UTC hours from 1 January to 22 October held in both years.
+# aeso_alberta_load_hourly: Retrieved: 20261023T201137Z (UTC) by warehouse/connectors/aeso_load.py
+# aeso_alberta_load_hourly: Source: aeso:historical_pool_price Alberta Electric System Operator, Historical Pool Price report (Energy Trading System), http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet
+# aeso_alberta_load_hourly: File holds 15853 rows, 2025-01-01T07:00:00Z to 2026-10-23T19:00:00Z. This run wrote 15853 rows: 15853 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+aeso_alberta_load_hourly,aeso:alberta,"ail_demand, sum",2025-01-01T00:00:00Z,71810752.0,1 January to 22 October (MWh),2025
+aeso_alberta_load_hourly,aeso:alberta,"ail_demand, sum",2026-01-01T00:00:00Z,73758431.0,1 January to 22 October (MWh),2026

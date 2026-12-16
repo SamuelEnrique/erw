@@ -1,0 +1,31 @@
+# Chain 920, q1048: How much crude oil does EIA's newest Short-Term Energy Outlook expect the US to produce in 2027, against 2026?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Careful: Refused as asked: the Outlook's series held are electricity prices and the shares of US generation, not crude oil production. The shares are given, the release of 10 November 2026, the simple mean of each year's twelve months (a ratio).
+# eia_steo_forecasts: Retrieved: 20261128T053738Z (UTC) by warehouse/connectors/eia_steo.py; 6 requests of 20
+# eia_steo_forecasts: Source: eia:steo U.S. Energy Information Administration, Short-Term Energy Outlook (API v2, route steo), https://www.eia.gov/outlooks/steo/
+# eia_steo_forecasts: File holds 10650 rows, 1990-01-01T00:00:00Z to 2027-12-01T00:00:00Z. This run wrote 5562 rows: 455 new, 5107 replacing earlier rows with the same (entity, variable, ts_utc, vintage); 5088 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia_steo_forecasts,eia_steo:CLEPSHR_US,"value, mean",2025-01-01T00:00:00Z,0.169930571225,the year's mean share,CLEPSHR_US 2025
+eia_steo_forecasts,eia_steo:CLEPSHR_US,"value, mean",2026-01-01T00:00:00Z,0.15369778948333332,the year's mean share,CLEPSHR_US 2026
+eia_steo_forecasts,eia_steo:CLEPSHR_US,"value, mean",2027-01-01T00:00:00Z,0.14443066666666668,the year's mean share,CLEPSHR_US 2027
+eia_steo_forecasts,eia_steo:HVEPSHR_US,"value, mean",2025-01-01T00:00:00Z,0.05685442659,the year's mean share,HVEPSHR_US 2025
+eia_steo_forecasts,eia_steo:HVEPSHR_US,"value, mean",2026-01-01T00:00:00Z,0.057482990620833334,the year's mean share,HVEPSHR_US 2026
+eia_steo_forecasts,eia_steo:HVEPSHR_US,"value, mean",2027-01-01T00:00:00Z,0.05717553999999999,the year's mean share,HVEPSHR_US 2027
+eia_steo_forecasts,eia_steo:NGEPSHR_US,"value, mean",2025-01-01T00:00:00Z,0.39657908276666665,the year's mean share,NGEPSHR_US 2025
+eia_steo_forecasts,eia_steo:NGEPSHR_US,"value, mean",2026-01-01T00:00:00Z,0.39995275475,the year's mean share,NGEPSHR_US 2026
+eia_steo_forecasts,eia_steo:NGEPSHR_US,"value, mean",2027-01-01T00:00:00Z,0.39181438333333335,the year's mean share,NGEPSHR_US 2027
+eia_steo_forecasts,eia_steo:NUEPSHR_US,"value, mean",2025-01-01T00:00:00Z,0.18462603394166666,the year's mean share,NUEPSHR_US 2025
+eia_steo_forecasts,eia_steo:NUEPSHR_US,"value, mean",2026-01-01T00:00:00Z,0.1805554125583333,the year's mean share,NUEPSHR_US 2026
+eia_steo_forecasts,eia_steo:NUEPSHR_US,"value, mean",2027-01-01T00:00:00Z,0.18132499166666663,the year's mean share,NUEPSHR_US 2027
+eia_steo_forecasts,eia_steo:RTEPSHR_US,"value, mean",2025-01-01T00:00:00Z,0.24532128511666665,the year's mean share,RTEPSHR_US 2025
+eia_steo_forecasts,eia_steo:RTEPSHR_US,"value, mean",2026-01-01T00:00:00Z,0.2622528302166667,the year's mean share,RTEPSHR_US 2026
+eia_steo_forecasts,eia_steo:RTEPSHR_US,"value, mean",2027-01-01T00:00:00Z,0.28091236666666664,the year's mean share,RTEPSHR_US 2027
+eia_steo_forecasts,eia_steo:SOEPSHR_US,"value, mean",2025-01-01T00:00:00Z,0.06992124319083333,the year's mean share,SOEPSHR_US 2025
+eia_steo_forecasts,eia_steo:SOEPSHR_US,"value, mean",2026-01-01T00:00:00Z,0.08124062063166665,the year's mean share,SOEPSHR_US 2026
+eia_steo_forecasts,eia_steo:SOEPSHR_US,"value, mean",2027-01-01T00:00:00Z,0.09561313749999999,the year's mean share,SOEPSHR_US 2027
+eia_steo_forecasts,eia_steo:WNEPSHR_US,"value, mean",2025-01-01T00:00:00Z,0.11023655644499998,the year's mean share,WNEPSHR_US 2025
+eia_steo_forecasts,eia_steo:WNEPSHR_US,"value, mean",2026-01-01T00:00:00Z,0.1152026096025,the year's mean share,WNEPSHR_US 2026
+eia_steo_forecasts,eia_steo:WNEPSHR_US,"value, mean",2027-01-01T00:00:00Z,0.11997267500000001,the year's mean share,WNEPSHR_US 2027
+eia_steo_forecasts,eia_steo:XXEPSHR_US,"value, mean",2025-01-01T00:00:00Z,0.011852085864166667,the year's mean share,XXEPSHR_US 2025
+eia_steo_forecasts,eia_steo:XXEPSHR_US,"value, mean",2026-01-01T00:00:00Z,0.011867831613333317,the year's mean share,XXEPSHR_US 2026
+eia_steo_forecasts,eia_steo:XXEPSHR_US,"value, mean",2027-01-01T00:00:00Z,0.009668651083333334,the year's mean share,XXEPSHR_US 2027

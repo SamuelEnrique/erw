@@ -1,0 +1,19 @@
+# Chain 920, q1056: In which central European country did power from the wind grow the most from 1 January to 22 October 2026, against the same span of 2025?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Careful: Energy-Charts' onshore wind for Austria, Switzerland and Czechia, hourly means summed (MWh) over the UTC hours from 1 January to 22 October, 2023 to 2026; the share of the load beside.
+# energy_charts_central_europe: Retrieved: 20261024T052929Z (UTC) by warehouse/connectors/energy_charts_central.py; the requests retrieved at 2023 2026-10-24T04:07:03Z; at 2024 2026-10-24T04:07:43Z; at 2025 2026-10-24T04:08:23Z; at 2026 2026-10-24T04:09:04Z; ch 2023 2026-10-24T04:09:42Z; ch 2024 2026-10-24T04:10:20Z; ch 2025 2026-10-24T04:10:57Z; ch 2026 2026-10-24T04:11:34Z; cz 2023 2026-10-24T04:12:12Z; cz 2024 2026-10-24T04
+# energy_charts_central_europe: Source: energy_charts:public_power_at_ch_cz Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, https://energy-charts.info/charts/power/chart.htm?l=en
+# energy_charts_central_europe: File holds 1419805 rows, one snapshot; the previous file held 1419805 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+energy_charts_central_europe,energy_charts:at:wind_onshore,"public_net_power, sum",2023-01-01T00:00:00Z,6302540.0,"wind, 1 January to 22 October (MWh)",at 2023
+energy_charts_central_europe,energy_charts:at:wind_onshore,"public_net_power, sum",2024-01-01T00:00:00Z,7578287.0,"wind, 1 January to 22 October (MWh)",at 2024
+energy_charts_central_europe,energy_charts:at:wind_onshore,"public_net_power, sum",2025-01-01T00:00:00Z,6755342.0,"wind, 1 January to 22 October (MWh)",at 2025
+energy_charts_central_europe,energy_charts:at:wind_onshore,"public_net_power, sum",2026-01-01T00:00:00Z,6888781.0,"wind, 1 January to 22 October (MWh)",at 2026
+energy_charts_central_europe,energy_charts:ch:wind_onshore,"public_net_power, sum",2023-01-01T00:00:00Z,112551.9,"wind, 1 January to 22 October (MWh)",ch 2023
+energy_charts_central_europe,energy_charts:ch:wind_onshore,"public_net_power, sum",2024-01-01T00:00:00Z,137223.6,"wind, 1 January to 22 October (MWh)",ch 2024
+energy_charts_central_europe,energy_charts:ch:wind_onshore,"public_net_power, sum",2025-01-01T00:00:00Z,121464.6,"wind, 1 January to 22 October (MWh)",ch 2025
+energy_charts_central_europe,energy_charts:ch:wind_onshore,"public_net_power, sum",2026-01-01T00:00:00Z,116428.0,"wind, 1 January to 22 October (MWh)",ch 2026
+energy_charts_central_europe,energy_charts:cz:wind_onshore,"public_net_power, sum",2023-01-01T00:00:00Z,513987.0,"wind, 1 January to 22 October (MWh)",cz 2023
+energy_charts_central_europe,energy_charts:cz:wind_onshore,"public_net_power, sum",2024-01-01T00:00:00Z,559147.8,"wind, 1 January to 22 October (MWh)",cz 2024
+energy_charts_central_europe,energy_charts:cz:wind_onshore,"public_net_power, sum",2025-01-01T00:00:00Z,428344.075,"wind, 1 January to 22 October (MWh)",cz 2025
+energy_charts_central_europe,energy_charts:cz:wind_onshore,"public_net_power, sum",2026-01-01T00:00:00Z,555755.35,"wind, 1 January to 22 October (MWh)",cz 2026

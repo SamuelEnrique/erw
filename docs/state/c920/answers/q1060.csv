@@ -1,0 +1,43 @@
+# Chain 920, q1060: Which pair of US regions traded the most electricity with each other from 1 January to 14 December 2026, against the same span of 2025?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Careful: The ERW's EIA-930 region pairs: the hourly flow between each pair, its absolute value summed (MWh) over the UTC hours from 1 January to 14 December; pairs with Canada or Mexico are left out of the ranking.
+# eia930_region_pair_hourly: Source: erw:eia930_ba_interchange_hourly the ERW's eia930_ba_interchange_hourly, summed by region pair, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/eia930_region_hourly.md
+# eia930_region_pair_hourly: Retrieved: 20261216T192905Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_region_pair_hourly: File holds 1837463 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_region_pair_hourly,eia930:CAL-NW,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,18443771.0,1 January to 14 December (MWh),CAL-NW 2025
+eia930_region_pair_hourly,eia930:CAL-NW,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,23442012.0,1 January to 14 December (MWh),CAL-NW 2026
+eia930_region_pair_hourly,eia930:CAL-SW,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,24692834.0,1 January to 14 December (MWh),CAL-SW 2025
+eia930_region_pair_hourly,eia930:CAL-SW,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,24161647.0,1 January to 14 December (MWh),CAL-SW 2026
+eia930_region_pair_hourly,eia930:CAR-MIDA,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,7728305.0,1 January to 14 December (MWh),CAR-MIDA 2025
+eia930_region_pair_hourly,eia930:CAR-MIDA,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,10047695.0,1 January to 14 December (MWh),CAR-MIDA 2026
+eia930_region_pair_hourly,eia930:CAR-SE,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,8961455.0,1 January to 14 December (MWh),CAR-SE 2025
+eia930_region_pair_hourly,eia930:CAR-SE,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,13430788.0,1 January to 14 December (MWh),CAR-SE 2026
+eia930_region_pair_hourly,eia930:CAR-TEN,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,841114.0,1 January to 14 December (MWh),CAR-TEN 2025
+eia930_region_pair_hourly,eia930:CAR-TEN,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,835051.0,1 January to 14 December (MWh),CAR-TEN 2026
+eia930_region_pair_hourly,eia930:CENT-MIDW,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,6051549.0,1 January to 14 December (MWh),CENT-MIDW 2025
+eia930_region_pair_hourly,eia930:CENT-MIDW,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,14409268.0,1 January to 14 December (MWh),CENT-MIDW 2026
+eia930_region_pair_hourly,eia930:CENT-NW,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,2500541.0,1 January to 14 December (MWh),CENT-NW 2025
+eia930_region_pair_hourly,eia930:CENT-NW,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,1356306.0,1 January to 14 December (MWh),CENT-NW 2026
+eia930_region_pair_hourly,eia930:CENT-SW,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,181219.0,1 January to 14 December (MWh),CENT-SW 2025
+eia930_region_pair_hourly,eia930:CENT-SW,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,37884.0,1 January to 14 December (MWh),CENT-SW 2026
+eia930_region_pair_hourly,eia930:CENT-TEX,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,1439239.0,1 January to 14 December (MWh),CENT-TEX 2025
+eia930_region_pair_hourly,eia930:CENT-TEX,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,3073615.0,1 January to 14 December (MWh),CENT-TEX 2026
+eia930_region_pair_hourly,eia930:FLA-SE,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,3661144.0,1 January to 14 December (MWh),FLA-SE 2025
+eia930_region_pair_hourly,eia930:FLA-SE,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,3907430.0,1 January to 14 December (MWh),FLA-SE 2026
+eia930_region_pair_hourly,eia930:MIDA-MIDW,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,23013389.0,1 January to 14 December (MWh),MIDA-MIDW 2025
+eia930_region_pair_hourly,eia930:MIDA-MIDW,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,15317936.0,1 January to 14 December (MWh),MIDA-MIDW 2026
+eia930_region_pair_hourly,eia930:MIDA-NY,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,18458397.0,1 January to 14 December (MWh),MIDA-NY 2025
+eia930_region_pair_hourly,eia930:MIDA-NY,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,17886142.0,1 January to 14 December (MWh),MIDA-NY 2026
+eia930_region_pair_hourly,eia930:MIDA-TEN,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,6012362.0,1 January to 14 December (MWh),MIDA-TEN 2025
+eia930_region_pair_hourly,eia930:MIDA-TEN,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,5812195.0,1 January to 14 December (MWh),MIDA-TEN 2026
+eia930_region_pair_hourly,eia930:MIDW-SE,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,5831419.0,1 January to 14 December (MWh),MIDW-SE 2025
+eia930_region_pair_hourly,eia930:MIDW-SE,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,3217059.0,1 January to 14 December (MWh),MIDW-SE 2026
+eia930_region_pair_hourly,eia930:MIDW-TEN,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,14862111.0,1 January to 14 December (MWh),MIDW-TEN 2025
+eia930_region_pair_hourly,eia930:MIDW-TEN,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,18798732.0,1 January to 14 December (MWh),MIDW-TEN 2026
+eia930_region_pair_hourly,eia930:NE-NY,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,5991064.0,1 January to 14 December (MWh),NE-NY 2025
+eia930_region_pair_hourly,eia930:NE-NY,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,6800427.0,1 January to 14 December (MWh),NE-NY 2026
+eia930_region_pair_hourly,eia930:NW-SW,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,10686449.0,1 January to 14 December (MWh),NW-SW 2025
+eia930_region_pair_hourly,eia930:NW-SW,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,7967899.0,1 January to 14 December (MWh),NW-SW 2026
+eia930_region_pair_hourly,eia930:SE-TEN,"interchange_mw, absolute sum",2025-01-01T00:00:00Z,4997096.0,1 January to 14 December (MWh),SE-TEN 2025
+eia930_region_pair_hourly,eia930:SE-TEN,"interchange_mw, absolute sum",2026-01-01T00:00:00Z,6089000.0,1 January to 14 December (MWh),SE-TEN 2026

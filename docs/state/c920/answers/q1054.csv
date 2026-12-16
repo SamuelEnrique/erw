@@ -1,0 +1,21 @@
+# Chain 920, q1054: How much of Belgium's electricity came from the wind from 1 January to 22 October 2026, against the same span of 2025?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Careful: Energy-Charts' public net power from onshore and offshore wind and the load in Belgium, hourly means summed (MWh) over the UTC hours from 1 January to 22 October of each year from 2020.
+# energy_charts_belgium_hourly: Retrieved: 20261024T041237Z (UTC) by warehouse/connectors/energy_charts_belgium.py; the years retrieved 2020 2026-10-24T03:46:18Z, 2021 2026-10-24T03:46:55Z, 2022 2026-10-24T03:47:33Z, 2023 2026-10-24T03:48:10Z, 2024 2026-10-24T03:48:47Z, 2025 2026-10-24T03:46:02Z, 2026 2026-10-24T03:49:24Z
+# energy_charts_belgium_hourly: Source: energy_charts:public_power_be Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, Belgium, https://energy-charts.info/charts/power/chart.htm?l=en&c=BE
+# energy_charts_belgium_hourly: File holds 908600 rows, one snapshot; the previous file held 908600 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+energy_charts_belgium_hourly,energy_charts,"wind, sum",2020-01-01T00:00:00Z,8104896.6,wind (MWh),2020
+energy_charts_belgium_hourly,energy_charts,"load, sum",2020-01-01T00:00:00Z,64654835.5,load (MWh),2020
+energy_charts_belgium_hourly,energy_charts,"wind, sum",2021-01-01T00:00:00Z,8228345.4,wind (MWh),2021
+energy_charts_belgium_hourly,energy_charts,"load, sum",2021-01-01T00:00:00Z,67651349.9,load (MWh),2021
+energy_charts_belgium_hourly,energy_charts,"wind, sum",2022-01-01T00:00:00Z,7825158.7,wind (MWh),2022
+energy_charts_belgium_hourly,energy_charts,"load, sum",2022-01-01T00:00:00Z,66129230.0,load (MWh),2022
+energy_charts_belgium_hourly,energy_charts,"wind, sum",2023-01-01T00:00:00Z,10107875.2,wind (MWh),2023
+energy_charts_belgium_hourly,energy_charts,"load, sum",2023-01-01T00:00:00Z,62859238.7,load (MWh),2023
+energy_charts_belgium_hourly,energy_charts,"wind, sum",2024-01-01T00:00:00Z,9902810.8,wind (MWh),2024
+energy_charts_belgium_hourly,energy_charts,"load, sum",2024-01-01T00:00:00Z,64807183.6,load (MWh),2024
+energy_charts_belgium_hourly,energy_charts,"wind, sum",2025-01-01T00:00:00Z,8338470.6,wind (MWh),2025
+energy_charts_belgium_hourly,energy_charts,"load, sum",2025-01-01T00:00:00Z,64080102.8,load (MWh),2025
+energy_charts_belgium_hourly,energy_charts,"wind, sum",2026-01-01T00:00:00Z,9908945.7,wind (MWh),2026
+energy_charts_belgium_hourly,energy_charts,"load, sum",2026-01-01T00:00:00Z,66564625.2,load (MWh),2026

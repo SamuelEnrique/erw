@@ -1,0 +1,24 @@
+# Chain 920, q1043: On which day from 1 January to 11 December 2026 was the lower 48's next-day forecast of its electricity use furthest off, and by how much?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:24:53Z
+# Careful: In part: the lower 48 is not held as one; the thirteen EIA regions, each day's mean over its hours of the day-ahead forecast's absolute miss over the demand (percent).
+# eia930_forecast_error_daily: Source: erw:forecast_error ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/forecast_error.md
+# eia930_forecast_error_daily: File holds 197508 rows, one build; rebuilt whole by each run.
+table,entity,variable,ts_utc,value,role,label
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2026-01-25T00:00:00Z,24.438,the furthest-off days (percent),CENT 2026-01-25
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2026-01-16T00:00:00Z,20.646,the furthest-off days (percent),CENT 2026-01-16
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2026-01-24T00:00:00Z,20.557,the furthest-off days (percent),CENT 2026-01-24
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2026-06-18T00:00:00Z,19.153,the furthest-off days (percent),NW 2026-06-18
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-02-01T00:00:00Z,17.58,the furthest-off days (percent),FLA 2026-02-01
+eia930_forecast_error_daily,eia930:CAL,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,8.163565868263472,2026's mean (percent),CAL
+eia930_forecast_error_daily,eia930:CAR,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,2.2426735395189006,2026's mean (percent),CAR
+eia930_forecast_error_daily,eia930:CENT,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,11.393692307692307,2026's mean (percent),CENT
+eia930_forecast_error_daily,eia930:FLA,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,6.30708832807571,2026's mean (percent),FLA
+eia930_forecast_error_daily,eia930:MIDA,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,3.514667638483965,2026's mean (percent),MIDA
+eia930_forecast_error_daily,eia930:MIDW,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,2.0195203488372093,2026's mean (percent),MIDW
+eia930_forecast_error_daily,eia930:NE,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,3.1575739130434783,2026's mean (percent),NE
+eia930_forecast_error_daily,eia930:NW,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,6.337379746835444,2026's mean (percent),NW
+eia930_forecast_error_daily,eia930:NY,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,2.6451524926686214,2026's mean (percent),NY
+eia930_forecast_error_daily,eia930:SE,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,1.2174767441860466,2026's mean (percent),SE
+eia930_forecast_error_daily,eia930:SW,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,4.715993902439024,2026's mean (percent),SW
+eia930_forecast_error_daily,eia930:TEN,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,2.365017391304348,2026's mean (percent),TEN
+eia930_forecast_error_daily,eia930:TEX,"demand_forecast_ape_pct, mean",2026-01-01T00:00:00Z,1.6909130434782609,2026's mean (percent),TEX
