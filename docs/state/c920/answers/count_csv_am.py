@@ -316,17 +316,24 @@ def q737():
 
 
 def q738():
-    s = {}; nm = {}
+    s = {}; nm = {}; path = {}
     for r in rows("eia_aeo_emm_regions"):
         sid = r["entity"].split(":")[2]   # Total Sales: cnsm_NA_elep_NA_elc_NA_<region code, NA for the US>_blnkwh
-        if sid.startswith("cnsm_NA_elep_NA_elc_NA_") and sid.endswith("_blnkwh") and r["ts_utc"][:4] in ("2025", "2030"):
-            g = r["x_region"]; s[(g, r["ts_utc"][:4])] = float(r["value"]); nm[g] = r["x_region_name"]
+        if sid.startswith("cnsm_NA_elep_NA_elc_NA_") and sid.endswith("_blnkwh"):
+            if r["x_region"] in ("5-0", "5-1"):   # round Y37 (Y26's run): the US and the Texas Reliability Entity region, every year held
+                path[(r["x_region"], r["ts_utc"][:4])] = float(r["value"])
+            if r["ts_utc"][:4] in ("2025", "2030"):
+                g = r["x_region"]; s[(g, r["ts_utc"][:4])] = float(r["value"]); nm[g] = r["x_region_name"]
+    for (g, y), v in path.items():
+        put("q738", ("us" if g == "5-0" else "tre") + f"_twh_{y}", v / 1e6)
     regs = [g for g in nm if g != "5-0"]; put("q738", "regions", len(regs))
     gr = {g: s[(g, "2030")] - s[(g, "2025")] for g in regs}
     t = max(regs, key=gr.get); put("q738", "top_twh_region", nm[t]); put("q738", "top_twh", gr[t] / 1e6)
     p = max(regs, key=lambda g: s[(g, "2030")] / s[(g, "2025")]); put("q738", "top_pct_region", nm[p]); put("q738", "top_pct", 100 * (s[(p, "2030")] / s[(p, "2025")] - 1))
     put("q738", "us_2025_twh", s[("5-0", "2025")] / 1e6); put("q738", "us_2030_twh", s[("5-0", "2030")] / 1e6)
     put("q738", "regions_falling", sum(1 for g in regs if gr[g] < 0))
+    for g in regs:   # round Y37 (Y26's bars): each region's TWh added, 2025 to 2030
+        put("q738", f"added_twh_{g}", gr[g] / 1e6)
 
 
 # ---- MF ------------------------------------------------------------------------------------------------------------------------

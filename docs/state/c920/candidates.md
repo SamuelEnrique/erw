@@ -2297,7 +2297,7 @@ Stills (8) and films rendered under the build lock, mended on `check_post_film.p
   - Elliott's days are held from 19 to 29 December 2022 (the table's own window).
 - **Readers:** round Y36, T7: every investor and every engineer stopped in every draw; three pass-ons ("to the investment committee and our storage underwriting team", I d1).
 - **Charts:**
-  - `elliott_bars`: each day of the storm, $ a MW, Christmas Eve in red.
+  - `elliott_bars`: Christmas Eve 2022 against each whole month of 2026 (q688, the same model), $ a MW, the one day last and in red. The first cut, each day of the storm, was one spike and nine days under $1,000, and failed the film check's empty rule (Part AL in `posts/film_checks.md`).
   - `elliott_run`: the storm's earnings added up day by day, with a line at all of January 2026.
   - No map: one hub.
 
@@ -2315,6 +2315,12 @@ Stills (8) and films rendered under the build lock, mended on `check_post_film.p
 - **Charts:**
   - `pipe_bars`: batteries and gas at each stage, GW, a pair of bars each.
   - **The map's measures, proposed:** (1) batteries under construction or built, by state, drawn (`pipe_battery_map`); (2) gas under construction or built, by state, drawn (`pipe_gas_map`); (3) batteries less gas in all stages, by state, not drawn (it is led by plants nobody has applied for).
+
+## The films of Y22 to Y24, offered (16 December, 16:37 UTC)
+
+Stills (14) and films (14) rendered under the build lock, mended on `check_post_film.py --strict --grid` and on eleven first-five-second readers, each of whom said rightly what the chart measures (`posts/first5_y22y24.md`; details in `posts/film_checks.md`, Part AL).
+- **Offered, square and Reel, with stills square and 4:5:** Y22 `offers_bars`, `offers_run`; Y23 `elliott_bars`, `elliott_run`; Y24 `pipe_bars`, `pipe_battery_map`, `pipe_gas_map`.
+- **For Samuel's eye:** the big figure names a step as it starts to grow; a map tile not yet lit reads as zero in the first seconds; the `offers_bars` Reel shows "Offered above $1,000 a MWh" from the first second.
 
 **Dead in Part AL.**
 - **Failed the panel:** q716, q703, q705, q713, q712 and q709.
