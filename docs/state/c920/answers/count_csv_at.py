@@ -19,7 +19,7 @@ Answered in part, each by name, where the table does not hold what the question 
 - q865: real-time basis only (day-ahead ends 20 October 2026): node less ERCOT's hub average, mean of 1 to 15 December 2026, every
   node; the typical node's beside the lowest.
 - q866: NRC's daily power level of 95 reactors, 16 December 2026 against 16 December 2025.
-- q867: a pair's flow from the first BA to the second is its positive daily values; 1 to 13 December, the days held in both years.
+- q867: a pair's flow from the first BA to the second is its positive daily values; 1 to 13 December, pairs holding every day in both years.
 - q868: Henry Hub, the trading days of 1 to 8 December, each year from 1997 held.
 - q869: the hub average (HB_HUBAVG), the median evening less midday price, each November 2015 to 2026.
 - q870: ERCOT (iso:ercot), the ERW's evening shoulder hours (shoulder_hours), each November 2019 to 2026; CAISO's run (iso:caiso)
@@ -173,15 +173,16 @@ def q867():
     for r in rows("eia930_daily_interchange"):
         if r["value"] != "" and dec(r["ts_utc"], "12-13"):
             v[(r["entity"].split(":")[1], r["ts_utc"][:10])] = float(r["value"])
-    ps = sorted({p for p, _ in v}); sent = {}
-    for p in ps:
+    ps0 = sorted({p for p, _ in v}); sent = {}; ps = []
+    for p in ps0:
         both = [d[4:] for (pp, d) in v if pp == p and d[:4] == "2026" and (p, "2025" + d[4:]) in v]
-        for y in YRS:
-            sent[(p, y)] = sum(max(0.0, v[(p, y + d)]) for d in both)
+        if len(both) == 13:   # every day of 1 to 13 December held in both years (a pair with few days is no comparison)
+            ps.append(p)
+            for y in YRS:
+                sent[(p, y)] = sum(max(0.0, v[(p, y + d)]) for d in both)
     top = max(ps, key=lambda p: (sent[(p, "2026")], p))
-    put("q867", "pairs", len(ps)); put("q867", "top_2026", top); put("q867", "top_sent_2026", sent[(top, "2026")]); put("q867", "top_sent_2025", sent[(top, "2025")])
-    t25 = max(ps, key=lambda p: (sent[(p, "2025")], p)); put("q867", "top_2025", t25); put("q867", "top2025_sent_2025", sent[(t25, "2025")])
-    put("q867", "top_days", sum(1 for (pp, d) in v if pp == top and d[:4] == "2026" and (top, "2025" + d[4:]) in v))
+    put("q867", "pairs", len(ps0)); put("q867", "pairs_whole", len(ps)); put("q867", "top_2026", top); put("q867", "top_sent_2026", sent[(top, "2026")]); put("q867", "top_sent_2025", sent[(top, "2025")])
+    t25 = max(ps, key=lambda p: (sent[(p, "2025")], p)); put("q867", "top_2025", t25); put("q867", "top2025_sent_2025", sent[(t25, "2025")]); put("q867", "top2025_sent_2026", sent[(t25, "2026")])
 
 
 def q868():
