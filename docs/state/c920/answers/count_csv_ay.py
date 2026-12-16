@@ -152,6 +152,34 @@ def q964():
         for y in YRS:
             put("q964", f"{c}_kbbl_d_{y}", avg[c][y])
     put("q964", "world_change_kbbl_d", avg["WORL"]["2026"] - avg["WORL"]["2025"])
+    # Round Y49 (Y43): the fall month by month, the eight Gulf producers, and how it ranks in the whole record from 1973.
+    w = v["WORL"]; ks = sorted(w); GULF = ("IRQ", "SAU", "KWT", "ARE", "QAT", "IRN", "OMN", "BHR")
+    put("q964", "world_first_month", ks[0])
+    for k in ks:
+        if k >= "2025-01":
+            put("q964", f"world_kbbl_d_{k}", w[k]); put("q964", f"gulf8_kbbl_d_{k}", sum(v[c][k] for c in GULF))
+    for c in GULF:
+        for k in ("2026-02", "2026-05", "2026-06"):
+            put("q964", f"{c}_kbbl_d_{k}", v[c][k])
+    tr = sorted((w[ks[i]] - w[ks[i - 3]], ks[i - 3], ks[i]) for i in range(3, len(ks)))
+    put("q964", "fall3m_1_kbbl_d", tr[0][0]); put("q964", "fall3m_1_from", tr[0][1]); put("q964", "fall3m_1_to", tr[0][2])
+    t2 = [t for t in tr if t[1][:4] != tr[0][1][:4]][0]
+    put("q964", "fall3m_other_year_kbbl_d", t2[0]); put("q964", "fall3m_other_year_from", t2[1]); put("q964", "fall3m_other_year_to", t2[2])
+    mo = sorted((w[ks[i]] - w[ks[i - 1]], ks[i]) for i in range(1, len(ks)))
+    for i in range(2):
+        put("q964", f"fall1m_{i + 1}_kbbl_d", mo[i][0]); put("q964", f"fall1m_{i + 1}_month", mo[i][1])
+    put("q964", "may_2026_lowest_since", max(k for k in ks if k < "2026-05" and w[k] <= w["2026-05"]))
+    g = {k: sum(v[c][k] for c in GULF) for k in ("2026-02", "2026-05")}
+    put("q964", "gulf8_feb_may_change_kbbl_d", g["2026-05"] - g["2026-02"])
+    put("q964", "rest_feb_may_change_kbbl_d", (w["2026-05"] - g["2026-05"]) - (w["2026-02"] - g["2026-02"]))
+
+    def h1(y):
+        ms = [f"{y}-{m:02d}" for m in range(1, 7)]
+        return sum(w[m] * days(m) for m in ms) / sum(days(m) for m in ms) if all(m in w for m in ms) else None
+    hc = {y: h1(str(y)) - h1(str(y - 1)) for y in range(1974, 2027) if h1(str(y)) is not None and h1(str(y - 1)) is not None}
+    put("q964", "h1_years_compared", len(hc)); put("q964", "h1_rank_2026", sorted(hc, key=lambda y: hc[y]).index(2026) + 1)
+    put("q964", "h1_larger_falls", ",".join(str(y) for y in sorted(hc) if hc[y] < hc[2026]))
+    put("q964", "h1_change_2020_kbbl_d", hc[2020])
 
 
 def q965():
