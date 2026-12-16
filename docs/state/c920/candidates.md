@@ -2097,3 +2097,67 @@ Scored for round Y33 (nine sent): q653 Austria a net exporter, q650 Texas's even
 **Dead in Part AI.**
 - **Failed the panel:** q642, q644, q647, q651, q653, q654, q656 and q657.
 - **Not sent:** see above.
+
+## Part AJ: the 20 answers (q661 to q680)
+
+Scored for round Y34 (nine sent): q665 battery power against stored energy, q668 February's midday price in Texas, q663 California's 2026 peak with no emergency, q661 New York City on Christmas Day, q671 California's power from other states, q676 the Gulf Coast's refineries, q667 West Texas against Houston, q666 California's batteries this December, q677 Texas's demand growth. Not sent: q662 and q669 (refused as asked), q664 (California's wind and solar change source at 16 December 2025, so "the first time" crosses a break), q670 (Christmas again), q672 (two grids only), q673 (one balancing pair's figure a fault), q674 (counts on two bases), q675 (one grid's month), q678 (five grids), q679 (Panama, 2021), q680 (England and Wales one line).
+
+**Round Y34 kept four, all for the trade** (`docs/reviews/yearend-2026-12-15/round_y34.md`). Valid (Thanksgiving 3 of 3, the negative control 0). Every investor and every engineer stopped in every draw for T1, T3, T4 and T10; pass-ons 6, 4, 2 and 6. No outsider stopped for any of them.
+
+## The findings kept from round Y34: four, all for the trade
+
+**Y16 (kept, for the trade). Texas's grid now runs more battery power than California's, but California's batteries hold nearly twice the energy (q665).**
+- **Finding:** "Texas's grid now has more battery power than California's, but California's batteries hold nearly twice the energy: 19.6 GW against 17.3 GW of power, 33.0 GWh against 59.7 GWh stored. Texas's run about 1.7 hours at full power, California's about 3.5."
+- **The one number:** 1.7 hours against 3.5.
+- **Why now:** the year's end; the two fleets have just crossed on power.
+- **Source line:** "Source: EIA-860M, October 2026, batteries in service, via ERW (storage_capacity). ERCOT and CAISO; Texas the state holds 19.8 GW."
+- **Be careful about:**
+  - "Texas's grid" is ERCOT; "California" is CAISO's area.
+  - One CAISO unit (17.5 MW) gives no energy and is counted as none; every ERCOT unit gives its energy.
+  - Hours are the fleet's energy over its power, not any one battery's.
+  - No reason is in the table; fast-response services against the evening ramp are readers' reasons.
+- **Readers:** round Y34, T1: every investor and every engineer stopped in every draw; six pass-ons ("to planning colleagues who keep quoting Texas's megawatt total as if it settled the matter", E d1).
+- **Charts:** `batdur_bars` (power and stored energy, the two grids side by side) and `batdur_grids` (hours of storage at full power, the seven grids and the rest of the country).
+
+**Y17 (kept, for the trade). Last February, power at midday in Texas cost less than in any month since 2015 (q668).**
+- **Finding:** "Last February, the median real-time price of power in Texas from noon to 4 pm was $2.99 a MWh, the lowest of any month since 2015, as far back as the table goes. From 4 to 9 pm it was $25.89. At least a quarter of the midday prices were below zero."
+- **The one number:** $2.99.
+- **Why now:** February is coming back; the year's lowest month was not in spring.
+- **Source line:** "Source: ERCOT real-time settlement point prices via ERW (ercot_peak_premium_monthly). Median of 15-minute prices at ERCOT's hub average, noon to 4 pm Central; January 2015 to November 2026."
+- **Be careful about:**
+  - Wholesale, not a bill.
+  - The lowest of 144 months, spring months included (next February 2024, $4.93; March 2024, $7.88).
+  - "At least a quarter": the first quartile was -$1.02.
+  - Same table as Y15: if both are drawn, they are one story.
+- **Readers:** round Y34, T3: every investor and every engineer stopped in every draw; four pass-ons ("to a Texas storage developer, because February, not spring, holding the low is new to me", E d3).
+- **Charts:** `febmid_bars` (the midday median each month, 2015 to 2026) and `febmid_run` (February's midday and evening medians each year).
+
+**Y18 (kept, for the trade). West Texas's power has lost its premium over Houston's in 2026 (q667).**
+- **Finding:** "In 2025, real-time power in ERCOT's West load zone cost 25% more than in Houston's: $42.16 against $33.66 a MWh, 1 January to 13 December. Over the same days of 2026 the two were level, $34.14 and $34.15."
+- **The one number:** 25% to 0.
+- **Why now:** the year's end; the gap closed in a year.
+- **Source line:** "Source: ERCOT NP6-785-ER real-time load zone prices via ERW (ercot_zone_prices_history). Mean of 15-minute prices, 1 January to 13 December each year."
+- **Be careful about:**
+  - Load zones, not hubs: at the hubs West Texas was not dearer than Houston in 2025 ($32.88 against $33.05).
+  - The premium has come and gone before: below Houston in 2016, 2017, 2021 and 2022. Never "for the first time".
+  - No cause is in the table (new lines, load, weather are readers' reasons).
+  - Means: a few spikes move them.
+- **Readers:** round Y34, T10: every investor and every engineer stopped in every draw; six pass-ons ("to an ERCOT transmission colleague, asking whether the new Permian lines did it", E d3).
+- **Charts:** `westprem_bars` (the West zone's premium over Houston each year, 2015 to 2026, %) and `westprem_run` (the two zones' mean price each year). Bars cannot draw negative values: the premium chart must be drawn as the two prices, or the negative years shown another way.
+
+**Y19 (kept, for the trade). California came within 3% of its 2022 peak in 2026 with no emergency alert (q663).**
+- **Finding:** "On 9 September 2026 California's grid met 49,959 MW of demand, 1,145 MW short of its 2022 peak (51,104 MW on 6 September 2022). In 2022 the operator issued eleven energy emergency alerts, one at the highest stage; in 2026 it issued none."
+- **The one number:** eleven alerts against none.
+- **Why now:** the year's end; the first summer this close to 2022.
+- **Source line:** "Source: EIA-930 hourly demand of the CAISO balancing area and CAISO's notices via ERW (caiso_reliability_daily)."
+- **Be careful about:**
+  - 2.2% short, not "within 2%" (round Y34's readers caught it).
+  - EIA's hourly figure, not CAISO's own record (about 52 GW in 2022).
+  - 2022's heat covered the whole West and cut imports; no weather or imports are in the table, and no cause is claimed.
+  - 2026's six notices were restricted-maintenance notices, not alerts.
+- **Readers:** round Y34, T4: every investor and every engineer stopped in every draw; two pass-ons ("to an ops colleague, as a quiet sign that the batteries worked", E d3).
+- **Charts:** `caalert_bars` (the year's highest hour, 2022 to 2026) and `caalert_count` (the alerts each year).
+
+**Dead in Part AJ.**
+- **Failed the panel:** q661, q666, q671, q676 and q677.
+- **Not sent:** see above.
