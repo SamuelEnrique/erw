@@ -128,7 +128,7 @@
     "the most since 1950"
    ],
    "dx": 0,
-   "dy": -110,
+   "dy": -50,
    "anchor": "center",
    "tone": "ink",
    "mended": true
@@ -140,7 +140,7 @@
     "since 1950"
    ],
    "dx": 0,
-   "dy": -270,
+   "dy": -110,
    "anchor": "center",
    "tone": "ink",
    "mended": true

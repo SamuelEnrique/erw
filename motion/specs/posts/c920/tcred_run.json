@@ -119,8 +119,8 @@
    "text": [
     "2016: $2.4 bn"
    ],
-   "dx": 0,
-   "dy": -120,
+   "dx": 30,
+   "dy": -60,
    "anchor": "center",
    "tone": "ink",
    "mended": true,
