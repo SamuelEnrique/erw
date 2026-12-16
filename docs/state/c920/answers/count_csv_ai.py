@@ -207,6 +207,11 @@ def main():
     put("q650", "peak_mean_2026", pp["peak_mean"]["2026"]); put("q650", "all_mean_2026", pp["all_mean"]["2026"])
     put("q650", "n_intervals_2026", pp["n_intervals"]["2026"])
     gm = max(pp["peak_minus_midday_median"], key=pp["peak_minus_midday_median"].get); put("q650", "gap_max_year", gm)
+    # round Y33: the evening median over the midday median, each year 2015 to 2026
+    for y in range(2015, 2027):
+        put("q650", f"pm_{y}", pp["peak_median"][str(y)]); put("q650", f"md_{y}", pp["midday_median"][str(y)])
+        put("q650", f"medratio_{y}", pp["peak_median"][str(y)] / pp["midday_median"][str(y)])
+    put("q650", "peak_median_2026", pp["peak_median"]["2026"]); put("q650", "midday_median_2026", pp["midday_median"]["2026"])
 
     # q651: Canada's generation by class of producer: industries over all classes, Canada, each year; Alberta's industries.
     sc = {}

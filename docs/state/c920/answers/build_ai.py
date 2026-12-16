@@ -292,21 +292,26 @@ def main():
     T = "ercot_peak_premium_annual"
     pp = read(T, usecols=["entity", "variable", "ts_utc", "value"]); pp = pp[pp.entity == "ercot:HB_BUSAVG"]
     rows = []; spec = []
-    for r in pp[pp.variable.isin(["peak_mean", "all_mean", "peak_minus_midday_median", "n_intervals"])].itertuples():
+    # round Y33 (12:47): the readers' faults (the dollar gap not new; dollars across years) are answered by the ratio of the two medians
+    for r in pp[pp.variable.isin(["peak_mean", "all_mean", "peak_minus_midday_median", "n_intervals", "peak_median", "midday_median"])].itertuples():
         y = r.ts_utc[:4]
-        ro = {"peak_mean": "p", "all_mean": "a", "peak_minus_midday_median": "g", "n_intervals": "n"}[r.variable]
+        ro = {"peak_mean": "p", "all_mean": "a", "peak_minus_midday_median": "g", "n_intervals": "n", "peak_median": "pm", "midday_median": "md"}[r.variable]
         rows.append(row(T, r.entity, r.variable, r.ts_utc, r.value, f"{ro}{y}", y))
         if ro == "g":
             rows.append(row(T, r.entity, r.variable, r.ts_utc, r.value, "gap", y))
     for y in ("2015", "2020", "2021", "2023", "2024", "2025", "2026"):
         spec += [["val", f"p{y}", f"p{y}"], ["val", f"a{y}", f"a{y}"], ["ratio", f"ratio_{y}", f"p{y}", f"a{y}"]]
     spec += [["val", f"gap_{y}", f"g{y}"] for y in ("2015", "2020", "2024", "2025", "2026")]
+    for y in [str(k) for k in range(2015, 2027)]:
+        spec += [["val", f"pm_{y}", f"pm{y}"], ["val", f"md_{y}", f"md{y}"], ["ratio", f"medratio_{y}", f"pm_{y}", f"md_{y}"]]
+    spec += [["val", "peak_median_2026", "pm2026"], ["val", "midday_median_2026", "md2026"]]
     spec += [["argmax", "gap_max_year", "gap"], ["scale", "peak_mean_2026", "p2026", 1], ["scale", "all_mean_2026", "a2026", 1], ["val", "n_intervals_2026", "n2026"]]
     f = answer("q650", "How much more did power cost in Texas's busiest hours than in all hours this year, against earlier years?", "", spec, rows, [T],
                "The ERW's derived peak-premium table, from ERCOT's real-time prices at the bus-average hub, by ERCOT operating year (Central): the mean "
                "price in the peak block (16:00 to 21:00) over the mean of every interval, and the peak block's median less the midday block's (12:00 to "
                "16:00). 2026 runs to the last interval held (33,408 of the year's 35,040). A mean carries the year's spikes (2021's February storm).")
     assert round(f["gap_2015"], 2) == -0.14
+    assert round(f["medratio_2026"], 3) == 1.684 and all(abs(f[f"medratio_{y}"] - 1) < 0.04 for y in range(2015, 2021))
     A["q650"]["sentence"] = (f"Texas's evening hours (4 to 9 pm) cost {f['ratio_2026']:.2f} times the year's average in 2026 (${f['peak_mean_2026']:.2f} against "
                              f"${f['all_mean_2026']:.2f} a MWh), about as in 2025; the typical evening price now sits ${f['gap_2026']:.2f} above midday's, "
                              f"against about nothing in 2015 (14 cents below).")

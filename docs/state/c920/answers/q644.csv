@@ -1,5 +1,5 @@
 # Chain 920, q644: On winter days, do Texas's grid batteries give the most power back in the morning or in the evening, against summer days?
-# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
 # Careful: ERCOT's 60-day SCED disclosure: every storage resource's telemetered net output (positive is discharge), summed over resources each hour and set on the Central clock; the mean for each hour of the day, MWh. Winter is February 2026, the one winter month held (the table begins on 1 February 2026); summer is June to 27 August 2026. Telemetry, not the settlement meter. Rows: each hour's mean, built from the table.
 # ercot_sced_esr_hourly: Retrieved: 20261215T043734Z (UTC) by warehouse/connectors/ercot_sced_esr.py; each row's retrieved_at is when its zip was downloaded, vintage the day ERCOT published it (the operating day plus 60 days), source_url the zip. The zips are kept under warehouse/raw/ercot_60d_sced/zips/ with a manifest.
 # ercot_sced_esr_hourly: Source: ercot:NP3-965-ER ERCOT, 60-Day SCED Disclosure Reports (report type 13052), https://www.ercot.com/mp/data-products/data-product-details?id=NP3-965-ER; document list https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13052

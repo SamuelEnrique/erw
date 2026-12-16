@@ -1,5 +1,5 @@
 # Chain 920, q654: Did Germany's industry use less electricity after the gas crisis, and has it come back?
-# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
 # Careful: Eurostat, energy consumption in industry by activity (nrg_d_indq_n), electricity: Germany's TOTAL of the activities it lists, 2021 to 2024 (2024 the newest). 2020 is held but set aside: its construction (F) is zero, a split not reported. Chemicals (C20) and aluminium (C2442) beside it. Use, not output: a fall can be less made or made with less.
 # eurostat_industry_electricity_annual: Retrieved: 20261026T053156Z (UTC) by warehouse/connectors/eurostat_industry_electricity.py; the file retrieved 2026-10-26T05:28:27Z
 # eurostat_industry_electricity_annual: Source: eurostat:nrg_d_indq_n Eurostat, Energy consumption in industry by NACE Rev. 2 activity, quantities (nrg_d_indq_n), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_indq_n/default/table

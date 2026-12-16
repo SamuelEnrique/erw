@@ -1,5 +1,5 @@
 # Chain 920, q660: On Åland, the Finnish islands, how much of the electricity sold goes to homes, against ten years ago?
-# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
 # Careful: Statistics and Research Åland (ASUB), table MI010: electricity sales by sector, the whole of Åland (both distributors), 1980 to 2025 (1980, 1985, 1990 and every year from 1994), GWh as given; the exports row beside it (held from 2018).
 # asub_aland_electricity_sales_annual: Retrieved: 20261025T104743Z (UTC) by warehouse/connectors/asub_aland_sales.py; the answer retrieved 2026-10-25T10:46:02Z
 # asub_aland_electricity_sales_annual: Source: asub_ax:MI010 Statistics and Research Aland (ASUB), Elforsaljningen efter ar, region, sald effekt och bransch

@@ -1,5 +1,5 @@
 # Chain 920, q653: Does Austria bring in more electricity than it sends out, and how has that changed in twenty years?
-# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
 # Careful: Statistics Austria's energy balance, sheet Electricity: exports less imports, each year 1970 to 2024 (2024 the newest). Physical trade across the border.
 # statat_austria_electricity_annual: Retrieved: 20261025T234002Z (UTC) by warehouse/connectors/statat_energy_balance.py; the file retrieved 2026-10-25T23:33:09Z; last modified 2025-11-07T08:00:30Z
 # statat_austria_electricity_annual: Source: statat:energy_balances_1970_2024 STATISTIK AUSTRIA, Energy balances Austria 1970-2024, sheet Electricity
