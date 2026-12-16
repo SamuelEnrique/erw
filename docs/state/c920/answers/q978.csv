@@ -1,5 +1,5 @@
 # Chain 920, q978: Did Switzerland bring in more electricity than it sent out from January to August 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
 # Careful: The Swiss Federal Office of Energy's monthly balance (MWh), January to August of each year from 2000.
 # bfe_switzerland_electricity_monthly: Retrieved: 20261024T075439Z (UTC) by warehouse/connectors/bfe_switzerland_electricity.py; the file retrieved 2026-10-24T07:53:13Z; last modified 2026-10-07T07:18:58Z
 # bfe_switzerland_electricity_monthly: Source: bfe:ogd35 Swiss Federal Office of Energy, ENSTAT: Elektrizitaetsbilanz der Schweiz - Monatswerte-CSV, https://opendata.swiss/en/dataset/enstat-elektrizitatsbilanz-der-schweiz-monatswerte-csv

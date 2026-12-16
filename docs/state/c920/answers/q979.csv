@@ -1,5 +1,5 @@
 # Chain 920, q979: How much of Northern Ireland's electricity came from the wind from January to June 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
 # Careful: Northern Ireland's Department for the Economy, electricity generated in Northern Ireland (GWh, here MWh), January to June of each year from 2018; the share is wind over renewable and non-renewable generation together.
 # dfe_ni_electricity_monthly: Retrieved: 20261024T215950Z (UTC) by warehouse/connectors/dfe_ni_electricity.py; the page retrieved 2026-10-24T21:58:24Z; last modified 2026-09-03T08:30:10Z
 # dfe_ni_electricity_monthly: Source: dfe_ni:electricity_consumption_renewable_generation_2026 Department for the Economy (Northern Ireland), Electricity Consumption and Renewable Generation in Northern Ireland, April 2025 to March 2026 (4 June 2026), figures 6 to 9

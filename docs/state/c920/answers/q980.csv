@@ -1,5 +1,5 @@
 # Chain 920, q980: Did Peru make more electricity from January to June 2026 than in the same months of 2025?
-# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
 # Careful: The Central Reserve Bank of Peru's monthly electricity production (MWh): the national total (bcrp_pe:total), January to June of each year from 2005; the 24 regions beside it, their sum checked against it.
 # bcrp_peru_electricity_monthly: Retrieved: 20261025T005601Z (UTC) by warehouse/connectors/bcrp_peru_electricity.py; the three responses retrieved 2026-10-25T00:53:45Z, 2026-10-25T00:53:51Z, 2026-10-25T00:53:57Z
 # bcrp_peru_electricity_monthly: Source: bcrp_pe:bcrpdata_produccion_electricidad_departamento Banco Central de Reserva del Peru (BCRP), BCRPData, monthly series: Produccion de electricidad por departamento (RD13043DM to RD13067DM), source: Ministerio de Energia y Minas (MINEM)

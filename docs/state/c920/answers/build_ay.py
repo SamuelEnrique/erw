@@ -196,6 +196,36 @@ def main():
         for y in YRS:
             set_("q964", f, f"{k}_kbbl_d_{y}", avg[k][y])
     set_("q964", f, "world_change_kbbl_d", avg["WORL"]["2026"] - avg["WORL"]["2025"])
+    # Round Y49 (Y43): the fall month by month, the eight Gulf producers, its rank in the record
+    WM = wo.drop_duplicates(["code", "ym"], keep="last").pivot(index="ym", columns="code", values="value").sort_index()
+    GULF = ["IRQ", "SAU", "KWT", "ARE", "QAT", "IRN", "OMN", "BHR"]
+    ww = WM["WORL"].dropna(); g8 = WM[GULF].sum(axis=1)
+    set_("q964", f, "world_first_month", ww.index[0])
+    for k in ww.index[ww.index >= "2025-01"]:
+        set_("q964", f, f"world_kbbl_d_{k}", float(ww[k])); set_("q964", f, f"gulf8_kbbl_d_{k}", float(g8[k]))
+    for c_ in GULF:
+        for k in ("2026-02", "2026-05", "2026-06"):
+            set_("q964", f, f"{c_}_kbbl_d_{k}", float(WM.loc[k, c_]))
+    d3 = (ww - ww.shift(3)).dropna(); st = pd.Series(ww.index, index=ww.index).shift(3)
+    t1 = min(d3.index, key=lambda k: (d3[k], k))
+    set_("q964", f, "fall3m_1_kbbl_d", float(d3[t1])); set_("q964", f, "fall3m_1_from", st[t1]); set_("q964", f, "fall3m_1_to", t1)
+    t2 = min([k for k in d3.index if st[k][:4] != st[t1][:4]], key=lambda k: (d3[k], k))
+    set_("q964", f, "fall3m_other_year_kbbl_d", float(d3[t2])); set_("q964", f, "fall3m_other_year_from", st[t2]); set_("q964", f, "fall3m_other_year_to", t2)
+    d1 = (ww - ww.shift(1)).dropna().sort_values()
+    for i in range(2):
+        set_("q964", f, f"fall1m_{i + 1}_kbbl_d", float(d1.iloc[i])); set_("q964", f, f"fall1m_{i + 1}_month", d1.index[i])
+    set_("q964", f, "may_2026_lowest_since", max(k for k in ww.index if k < "2026-05" and ww[k] <= ww["2026-05"]))
+    set_("q964", f, "gulf8_feb_may_change_kbbl_d", float(g8["2026-05"] - g8["2026-02"]))
+    set_("q964", f, "rest_feb_may_change_kbbl_d", float((ww["2026-05"] - g8["2026-05"]) - (ww["2026-02"] - g8["2026-02"])))
+    wd = pd.DataFrame({"v": ww}); wd["y"] = wd.index.str[:4].astype(int); wd["m"] = wd.index.str[5:7].astype(int); wd["d"] = [ndays(k) for k in wd.index]
+    wd = wd[wd.m <= 6]; gg = wd.groupby("y").apply(lambda z: pd.Series({"n": len(z), "a": (z.v * z.d).sum() / z.d.sum()}))
+    gg = gg[gg.n == 6].a
+    hc = {y: float(gg[y] - gg[y - 1]) for y in gg.index if y - 1 in gg.index}
+    set_("q964", f, "h1_years_compared", len(hc)); set_("q964", f, "h1_rank_2026", sorted(hc, key=lambda y: hc[y]).index(2026) + 1)
+    set_("q964", f, "h1_larger_falls", ",".join(str(y) for y in sorted(hc) if hc[y] < hc[2026])); set_("q964", f, "h1_change_2020_kbbl_d", hc[2020])
+    for k in ww.index[ww.index >= "2025-01"]:
+        rows.append(row(T, "eia_intl:WORL:57", "production", f"{k}-01T00:00:00Z", float(ww[k]), "world, each month (thousand barrels a day)", k))
+        rows.append(row(T, "eia_intl:GULF8:57", "production, sum of eight", f"{k}-01T00:00:00Z", float(g8[k]), "Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)", k))
     for k in order[:10] + order[::-1][:10] + ["WORL"]:
         for y in YRS:
             rows.append(row(T, f"eia_intl:{k}:57", "production, mean", f"{y}-01-01T00:00:00Z", avg[k][y], "January to June (thousand barrels a day)", nmw[k]))

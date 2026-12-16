@@ -1,5 +1,5 @@
 # Chain 920, q965: Which state added the most natural gas output from January to July 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
 # Careful: In part: EIA's marketed production by state (MMcf), January to July of each year; the states whose monthly series reach 2026; the federal offshore Gulf is not a state and is left out (the US total includes it).
 # eia_gas_production_state_monthly: Retrieved: 20261021T211419Z (UTC) by warehouse/connectors/eia_gas_production_state.py; 0 requests of 30
 # eia_gas_production_state_monthly: Source: eia:natural-gas/prod/sum U.S. Energy Information Administration, Natural Gas Monthly, production by state (API v2, route natural-gas/prod/sum), https://www.eia.gov/naturalgas/monthly/

@@ -1,5 +1,5 @@
 # Chain 920, q967: Did the US make more fuel ethanol from January to July 2026 than in the same months of 2025?
-# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
 # Careful: EIA's US oxygenate plant production of fuel ethanol (thousand barrels), January to July of each year from 1981.
 # eia_oxygenate_production_monthly: Retrieved: 20261022T050700Z (UTC) by warehouse/connectors/eia_oxygenate_production.py; 0 requests of 7
 # eia_oxygenate_production_monthly: Source: eia:petroleum/pnp/oxy U.S. Energy Information Administration, Petroleum Supply Monthly, oxygenate plant production (API v2, route petroleum/pnp/oxy), https://www.eia.gov/dnav/pet/pet_pnp_oxy_dc_nus_mbbl_m.htm

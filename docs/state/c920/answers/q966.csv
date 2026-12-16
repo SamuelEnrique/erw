@@ -1,5 +1,5 @@
 # Chain 920, q966: Did the US make more natural gas liquids from January to July 2026 than in the same months of any year held?
-# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
 # Careful: EIA's US field production of natural gas liquids (thousand barrels), January to July of each year from 1981.
 # eia_ngl_production_monthly: Retrieved: 20261022T065502Z (UTC) by warehouse/connectors/eia_ngl_production.py; 0 requests of 18
 # eia_ngl_production_monthly: Source: eia:petroleum/pnp/gp U.S. Energy Information Administration, Petroleum Supply Monthly, natural gas plant field production (API v2, route petroleum/pnp/gp), https://www.eia.gov/dnav/pet/pet_pnp_gp_dc_nus_mbbl_m.htm

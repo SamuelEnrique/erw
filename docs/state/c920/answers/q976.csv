@@ -1,5 +1,5 @@
 # Chain 920, q976: How much electricity did Germany make from coal from January to July 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
 # Careful: Refused as asked: the table holds July 2026 alone, nothing of 2025.
 # destatis_de_electricity_monthly: Retrieved: 20261026T044655Z (UTC) by warehouse/connectors/destatis_electricity_monthly.py; the page retrieved 2026-10-26T04:45:04Z
 # destatis_de_electricity_monthly: Source: destatis:monatsbericht_elektrizitaet_waerme Statistisches Bundesamt (Destatis), Elektrizitaets- und Waermeerzeugung nach Energietraegern (Monatsbericht), https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Energie/Erzeugung/Tabellen/elekrizitaet-waermeerzeugung-energietraeger-monatsbericht.html

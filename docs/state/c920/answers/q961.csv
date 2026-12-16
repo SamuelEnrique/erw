@@ -1,5 +1,5 @@
 # Chain 920, q961: What share of the crude oil the US imported from January to September 2026 came from Canada, against the same months of each year held?
-# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
 # Careful: In part: EIA's monthly imports of crude oil by country of origin (thousand barrels a day, weighted by each month's days), January to September of each year from 1973; Canada's series MCRIMUSCA2 over the US total MCRIMUS2.
 # eia_crude_imports_by_country: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
 # eia_crude_imports_by_country: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
