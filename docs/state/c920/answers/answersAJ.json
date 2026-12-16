@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T13:11:49Z",
+ "built": "2026-12-16T13:13:48Z",
  "tables": {
   "eia930_subba_demand_hourly_2025": [
    "# Retrieved: 20261022T015855Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89",
@@ -620,6 +620,31 @@
     "mwh_PJM": 1564.9,
     "mwh_SPP": 1609.5,
     "mwh_none": 54231.5,
+    "mw_started_CAISO_2012": 1.5,
+    "mw_started_CAISO_2014": 2.0,
+    "mw_started_CAISO_2015": 3.0,
+    "mw_started_CAISO_2016": 62.0,
+    "mw_started_CAISO_2017": 43.5,
+    "mw_started_CAISO_2018": 52.1,
+    "mw_started_CAISO_2019": 17.1,
+    "mw_started_CAISO_2020": 361.1,
+    "mw_started_CAISO_2021": 1646.1,
+    "mw_started_CAISO_2022": 2492.8,
+    "mw_started_CAISO_2023": 3121.7,
+    "mw_started_CAISO_2024": 3638.9,
+    "mw_started_CAISO_2025": 4335.5,
+    "mw_started_CAISO_2026": 1488.2,
+    "mw_started_ERCOT_2012": 36.0,
+    "mw_started_ERCOT_2017": 30.0,
+    "mw_started_ERCOT_2018": 21.3,
+    "mw_started_ERCOT_2019": 19.9,
+    "mw_started_ERCOT_2020": 111.2,
+    "mw_started_ERCOT_2021": 602.5,
+    "mw_started_ERCOT_2022": 1309.1000000000001,
+    "mw_started_ERCOT_2023": 2043.5,
+    "mw_started_ERCOT_2024": 4120.3,
+    "mw_started_ERCOT_2025": 5615.5,
+    "mw_started_ERCOT_2026": 5695.6,
     "hours_ERCOT": 1.6843034139424327,
     "hours_CAISO": 3.459285859083143,
     "hours_ISO-NE": 2.075589323982077,
@@ -629,6 +654,23 @@
     "hours_SPP": 3.2813455657492354,
     "hours_none": 3.33826806357492,
     "vintage": "2026-10",
+    "cum_mw_ERCOT_2019": 107.2,
+    "cum_mw_ERCOT_2020": 218.4,
+    "cum_mw_ERCOT_2021": 820.9,
+    "cum_mw_ERCOT_2022": 2130.0,
+    "cum_mw_ERCOT_2023": 4173.5,
+    "cum_mw_ERCOT_2024": 8293.800000000001,
+    "cum_mw_ERCOT_2025": 13909.300000000001,
+    "cum_mw_ERCOT_2026": 19604.9,
+    "cum_mw_CAISO_2019": 181.2,
+    "cum_mw_CAISO_2020": 542.3000000000001,
+    "cum_mw_CAISO_2021": 2188.4,
+    "cum_mw_CAISO_2022": 4681.2,
+    "cum_mw_CAISO_2023": 7802.9,
+    "cum_mw_CAISO_2024": 11441.8,
+    "cum_mw_CAISO_2025": 15777.3,
+    "cum_mw_CAISO_2026": 17265.5,
+    "ercot_passes_caiso_year": 2026,
     "top_mw_iso": "ERCOT",
     "top_mwh_iso": "CAISO",
     "us_mw": 56772.200000000004,
@@ -714,6 +756,131 @@
      "sum",
      "mwh_none",
      "mwh_none"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2012",
+     "oy_CAISO_2012"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2014",
+     "oy_CAISO_2014"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2015",
+     "oy_CAISO_2015"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2016",
+     "oy_CAISO_2016"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2017",
+     "oy_CAISO_2017"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2018",
+     "oy_CAISO_2018"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2019",
+     "oy_CAISO_2019"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2020",
+     "oy_CAISO_2020"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2021",
+     "oy_CAISO_2021"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2022",
+     "oy_CAISO_2022"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2023",
+     "oy_CAISO_2023"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2024",
+     "oy_CAISO_2024"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2025",
+     "oy_CAISO_2025"
+    ],
+    [
+     "sum",
+     "mw_started_CAISO_2026",
+     "oy_CAISO_2026"
+    ],
+    [
+     "sum",
+     "mw_started_ERCOT_2012",
+     "oy_ERCOT_2012"
+    ],
+    [
+     "sum",
+     "mw_started_ERCOT_2017",
+     "oy_ERCOT_2017"
+    ],
+    [
+     "sum",
+     "mw_started_ERCOT_2018",
+     "oy_ERCOT_2018"
+    ],
+    [
+     "sum",
+     "mw_started_ERCOT_2019",
+     "oy_ERCOT_2019"
+    ],
+    [
+     "sum",
+     "mw_started_ERCOT_2020",
+     "oy_ERCOT_2020"
+    ],
+    [
+     "sum",
+     "mw_started_ERCOT_2021",
+     "oy_ERCOT_2021"
+    ],
+    [
+     "sum",
+     "mw_started_ERCOT_2022",
+     "oy_ERCOT_2022"
+    ],
+    [
+     "sum",
+     "mw_started_ERCOT_2023",
+     "oy_ERCOT_2023"
+    ],
+    [
+     "sum",
+     "mw_started_ERCOT_2024",
+     "oy_ERCOT_2024"
+    ],
+    [
+     "sum",
+     "mw_started_ERCOT_2025",
+     "oy_ERCOT_2025"
+    ],
+    [
+     "sum",
+     "mw_started_ERCOT_2026",
+     "oy_ERCOT_2026"
     ],
     [
      "ratio",

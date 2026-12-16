@@ -1,5 +1,5 @@
 # Chain 920, q680: How much power station capacity does Scotland have, against Wales and Northern Ireland?
-# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:11:49Z
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:13:48Z
 # Careful: Answered in part: DUKES 2026, table 5.8, gives the major power producers' de-rated capacity for England and Wales together, Scotland and Northern Ireland, 2025 the newest year; Wales alone is not given, and capacity outside the major producers is not in it.
 # desnz_uk_mpp_capacity_countries_annual: Retrieved: 20261025T210025Z (UTC) by warehouse/connectors/desnz_dukes_mpp_countries.py; the workbook retrieved 2026-10-25T20:58:43Z; last modified 2026-07-29T17:19:45Z
 # desnz_uk_mpp_capacity_countries_annual: Source: desnz:dukes_5_8_mpp_capacity_countries Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.8, Major power producers plant capacity, England and Wales, Scotland, and Northern Ireland

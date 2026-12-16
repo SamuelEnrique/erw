@@ -1,5 +1,5 @@
 # Chain 920, q666: How often do California's batteries fill and empty in a winter day, against a summer day?
-# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:11:49Z
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:13:48Z
 # Careful: Answered in part: the table gives the energy the batteries send out and take in each Pacific day (CAISO's own five-minute figures, from 24 August 2025), not how many times they fill. Winter: December 2025 to February 2026; summer: June to August 2026.
 # storage_daily_cycle: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # storage_daily_cycle: Retrieved: 20261214T153229Z (UTC) by warehouse/derived/storage_daily_cycle.py

@@ -1,5 +1,5 @@
 # Chain 920, q663: How tight was California's grid on its tightest day of 2026, against 2022?
-# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:11:49Z
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:13:48Z
 # Careful: EIA-930's hourly demand of the CAISO balancing area, the day's highest hour (the ERW's California reliability table); CAISO's notices as the table counts them, one a day a kind; the batteries' share of the evening peak from CAISO's own five-minute figures (from August 2025).
 # caiso_reliability_daily: Retrieved: 20261215T174605Z (UTC) by warehouse/derived/caiso_reliability.py
 # caiso_reliability_daily: Source: erw:caiso_reliability ERW derived table, California reliability method (docs/methods/california_reliability.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/california_reliability.md

@@ -190,12 +190,23 @@ def main():
              for r in op.itertuples()]
     ks = sorted(op.k.unique())
     spec = [["sum", f"mw_{k}", f"mw_{k}"] for k in ks] + [["sum", f"mwh_{k}", f"mwh_{k}"] for k in ks]
+    # since round Y34: the batteries in service in October 2026 by the year each started, ERCOT and CAISO (a row a unit, role oy_<grid>_<year>)
+    o2 = op[op.k.isin(["ERCOT", "CAISO"])].copy(); o2["oy"] = o2.operating_year.astype(int)
+    rows += [row(T, r.entity_id, "capacity_mw", r.status_date, r.capacity_mw, f"oy_{r.k}_{r.oy}", f"{r.k} {r.oy}") for r in o2.itertuples()]
+    oyk = sorted({(r.k, r.oy) for r in o2.itertuples()})
+    spec += [["sum", f"mw_started_{k}_{y}", f"oy_{k}_{y}"] for k, y in oyk]
     spec += [["ratio", "hours_ERCOT", "mwh_ERCOT", "mw_ERCOT"], ["ratio", "hours_CAISO", "mwh_CAISO", "mw_CAISO"]]
     spec += [["ratio", f"hours_{k}", f"mwh_{k}", f"mw_{k}"] for k in ks if k not in ("ERCOT", "CAISO") and op[op.k == k].capacity_mw.sum() > 0]  # since round Y34
     f = answer("q665", "Which American grid has the most batteries running at the end of 2026?", "", spec, rows, [T],
                "EIA-860M, October 2026 (the snapshot's vintage), battery units operating: nameplate MW, and EIA's nameplate energy (MWh) where it gives it. "
                "The grid is the ISO of the unit's balancing authority; 16.2 GW operate outside the seven ISOs (Arizona's and Nevada's utilities among them).")
     set_("q665", f, "vintage", ",".join(sorted(sc.vintage.astype(str).unique())))
+    cum = {}
+    for k in ("ERCOT", "CAISO"):
+        for y in range(2019, 2027):
+            cum[(k, y)] = sum(f[f"mw_started_{k2}_{y2}"] for k2, y2 in oyk if k2 == k and y2 <= y)
+            set_("q665", f, f"cum_mw_{k}_{y}", cum[(k, y)])
+    set_("q665", f, "ercot_passes_caiso_year", min(y for y in range(2019, 2027) if cum[("ERCOT", y)] > cum[("CAISO", y)]))
     iso = {k: f[f"mw_{k}"] for k in ks if k != "none"}; isoe = {k: f[f"mwh_{k}"] for k in ks if k != "none"}
     set_("q665", f, "top_mw_iso", max(iso, key=iso.get)); set_("q665", f, "top_mwh_iso", max(isoe, key=isoe.get))
     set_("q665", f, "us_mw", sum(f[f"mw_{k}"] for k in ks)); set_("q665", f, "us_mwh", sum(f[f"mwh_{k}"] for k in ks))

@@ -1,5 +1,5 @@
 # Chain 920, q662: How cold was the coldest hour of last winter in Texas, against the storm of February 2021?
-# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:11:49Z
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:13:48Z
 # Careful: Refused as asked: the ERW writes the Texas region's temperature only for an hour every one of its 21 stations holds.
 # region_weather_hourly: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
 # region_weather_hourly: Source: erw:region_weather_hourly the ERW's weighted means of noaa_region_station_hourly_<year>, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md

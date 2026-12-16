@@ -88,6 +88,23 @@ q664 pjm_peak_demand_mw_2026: route 2 162648.0  route 1 162648.0  equal
 q664 spp_evening_ramp_3h_max_mw_2025: route 2 10933.0  route 1 10933.0  equal
 q664 spp_months_held_2025: route 2 12.0  route 1 12.0  equal
 q664 spp_peak_demand_mw_2025: route 2 54411.0  route 1 54411.0  equal
+q665 cum_mw_CAISO_2019: route 2 181.2  route 1 181.2  equal
+q665 cum_mw_CAISO_2020: route 2 542.3000000000001  route 1 542.3000000000001  equal
+q665 cum_mw_CAISO_2021: route 2 2188.4  route 1 2188.4  equal
+q665 cum_mw_CAISO_2022: route 2 4681.200000000001  route 1 4681.2  equal
+q665 cum_mw_CAISO_2023: route 2 7802.900000000001  route 1 7802.9  equal
+q665 cum_mw_CAISO_2024: route 2 11441.800000000001  route 1 11441.8  equal
+q665 cum_mw_CAISO_2025: route 2 15777.300000000001  route 1 15777.3  equal
+q665 cum_mw_CAISO_2026: route 2 17265.5  route 1 17265.5  equal
+q665 cum_mw_ERCOT_2019: route 2 107.2  route 1 107.2  equal
+q665 cum_mw_ERCOT_2020: route 2 218.4  route 1 218.4  equal
+q665 cum_mw_ERCOT_2021: route 2 820.8999999999997  route 1 820.9  equal
+q665 cum_mw_ERCOT_2022: route 2 2129.9999999999995  route 1 2130.0  equal
+q665 cum_mw_ERCOT_2023: route 2 4173.5  route 1 4173.5  equal
+q665 cum_mw_ERCOT_2024: route 2 8293.8  route 1 8293.800000000001  equal
+q665 cum_mw_ERCOT_2025: route 2 13909.3  route 1 13909.300000000001  equal
+q665 cum_mw_ERCOT_2026: route 2 19604.899999999998  route 1 19604.9  equal
+q665 ercot_passes_caiso_year: route 2 2026  route 1 2026  equal
 q665 hours_CAISO: route 2 3.459285859083142  route 1 3.459285859083143  equal
 q665 hours_ERCOT: route 2 1.6843034139424335  route 1 1.6843034139424327  equal
 q665 hours_ISO-NE: route 2 2.0755893239820784  route 1 2.075589323982077  equal
@@ -349,4 +366,4 @@ q680 northern_ireland_capacity_share: route 2 0.0367  route 1 0.0367  equal
 q680 northern_ireland_derated_capacity: route 2 2275.9475  route 1 2275.9475  equal
 q680 scotland_capacity_share: route 2 0.1656  route 1 0.1656  equal
 q680 scotland_derated_capacity: route 2 10255.5258  route 1 10255.5258  equal
-351 figures recounted, 0 differ
+368 figures recounted, 0 differ
