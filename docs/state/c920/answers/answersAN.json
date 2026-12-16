@@ -1,0 +1,697 @@
+{
+ "built": "2026-12-16T17:33:20Z",
+ "tables": {
+  "eia930_ba_interchange_hourly_2023": [
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py",
+   "# File holds 2579265 rows, 2023-01-01T00:00:00Z to 2023-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_ba_interchange_hourly_2018": [
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py",
+   "# File holds 1304086 rows, 2018-07-01T04:00:00Z to 2018-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_ba_interchange_hourly_2019": [
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py",
+   "# File holds 2649713 rows, 2019-01-01T00:00:00Z to 2019-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_ba_interchange_hourly_2024": [
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py",
+   "# File holds 2578905 rows, 2024-01-01T00:00:00Z to 2024-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_ba_interchange_hourly_2022": [
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py",
+   "# File holds 2610602 rows, 2022-01-01T00:00:00Z to 2022-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_ba_interchange_hourly_2026": [
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py",
+   "# File holds 2428530 rows, 2026-01-01T00:00:00Z to 2026-12-14T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_subba_demand_hourly_2020": [
+   "# Retrieved: 20261023T005651Z (UTC) by warehouse/connectors/eia930_subba.py; 62 requests of 89",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 719312 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_subba_demand_hourly_2023": [
+   "# Retrieved: 20261022T043925Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 717332 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_subba_demand_hourly_2024": [
+   "# Retrieved: 20261022T031528Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 726716 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_subba_demand_hourly_2021": [
+   "# Retrieved: 20261022T104503Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 710831 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_subba_demand_hourly_2022": [
+   "# Retrieved: 20261022T055853Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 712831 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_subba_demand_hourly": [
+   "# Retrieved: 20261215T184335Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 59",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 187211 rows, one snapshot; the previous file held 187211 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2021": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1887351 rows, one snapshot; the previous file held 1922244 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2022": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1887706 rows, one snapshot; the previous file held 1922784 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2023": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1888010 rows, one snapshot; the previous file held 1923009 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_station_hourly_2024": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 1887418 rows, one snapshot; the previous file held 1922776 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_region_stations": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: erw:noaa_region_stations the ERW's choice of counties and stations, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md",
+   "# File holds 271 rows, one snapshot; the previous file held 271 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "weather_forecast_issued_hourly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Source: nws:forecast_hourly National Weather Service API, https://api.weather.gov/points/<lat,lon> then its forecastHourly (units=si)",
+   "# Retrieved: 20261214T151247Z (UTC) by warehouse/connectors/weather_nws.py",
+   "# File holds 40932 rows, 2026-11-26T12:00:00Z to 2026-12-21T02:00:00Z. This run wrote 2184 rows: 2184 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 38748 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "noaa_station_weather_hourly": [
+   "# Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py",
+   "# Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 NOAA National Centers for Environmental Information, Local Climatological Data version 2, https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 4826489 rows, 2019-01-01T00:00:00Z to 2026-12-07T19:00:00Z. This run wrote 4826489 rows: 4826489 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "noaa_grid_weather_stations": [
+   "# Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py",
+   "# Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 NOAA National Centers for Environmental Information, Local Climatological Data version 2, https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 245 rows, 2019-01-01T00:00:00Z to 2019-01-01T00:00:00Z. This run wrote 245 rows: 245 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "shoulder_hours_monthly": [
+   "# Retrieved: 20261204T183206Z (UTC) by warehouse/derived/shoulder_hours.py",
+   "# Source: erw:shoulder_hours EIA Form EIA-930 hourly demand and net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx), and CAISO's supply by fuel (caiso_fuel_supply); read by this run from warehouse/raw/eia930_emissions/20261130T185957Z/20261130T190026.129174Z_00004_ERCO.xlsx; warehouse/raw/eia930_emissions/20261130T185957Z/20",
+   "# File holds 27795 rows, 2019-01-01T00:00:00Z to 2026-11-29T00:00:00Z. This run wrote 27795 rows: 27795 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "price_years_by_window": [
+   "# Retrieved: 20261127T020330Z (UTC) by warehouse/derived/price_years.py",
+   "# Source: erw:price_years ERW derived table, the price years (docs/methods/price_years.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/price_years.md",
+   "# File holds 2754 rows, 2015-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 2754 rows: 2754 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "node_basis_daily": [
+   "# Retrieved: 20261215T173222Z (UTC) by warehouse/derived/node_basis.py",
+   "# Source: erw:node_basis ERW derived table, the node basis (docs/methods/node_basis.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/node_basis.md",
+   "# File holds 1104075 rows, 2025-10-01T00:00:00Z to 2026-12-14T00:00:00Z. This run wrote 1104075 rows: 1104075 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_node_places": [
+   "# Source: ercot:cdr Electric Reliability Council of Texas (ERCOT), Capacity, Demand and Reserves Report (the units' county and zone), and ERCOT's settlement points as node_basis_daily holds them",
+   "# File holds 569 rows, one snapshot; the previous file held 569 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "msha_coal_mines": [
+   "# Retrieved: 20261023T193441Z (UTC) by warehouse/connectors/msha_mines.py",
+   "# Source: msha:open_government_data Mine Safety and Health Administration (MSHA), U.S. Department of Labor, Open Government Data, https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp",
+   "# File holds 35736 rows, one snapshot; the previous file held 35736 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "census_metro_population": [
+   "# Retrieved: 20261006T004024Z (UTC) by warehouse/connectors/census_metro_population.py",
+   "# Source: census:popest_cbsa U.S. Census Bureau, Population Estimates Program, Metropolitan and Micropolitan Statistical Areas Totals, vintage 2025, https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-metro-and-micro-statistical-areas.html",
+   "# File holds 1650 rows, 2020-04-01T00:00:00Z to 2025-07-01T00:00:00Z. This run wrote 1650 rows: 1650 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia861_distribution_systems": [
+   "# Retrieved: 20261023T043627Z (UTC) by warehouse/connectors/eia861_distribution_systems.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:distribution_systems U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Distribution_Systems_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 34947 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "iso_queue_snapshot_summary": [
+   "# Retrieved: 20261106T083533Z (UTC), computed from the tables held; no request was made.",
+   "# Source: the ISOs' interconnection queues as gridstatus reads them (CAISO, ERCOT, SPP)",
+   "# File holds 570 rows, one snapshot; the previous file held 1039 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ilr_luxembourg_electricity": [
+   "# Retrieved: 20261024T095143Z (UTC) by warehouse/connectors/ilr_luxembourg_electricity.py; the workbook retrieved 2026-10-24T09:35:06Z; last modified 2026-09-01T13:53:32Z",
+   "# Source: ilr:donnees-statistiques-electricite ILR, Donnees statistiques du secteur d'electricite (Tableau de bord), data.public.lu, https://data.public.lu/fr/datasets/donnees-statistiques-du-secteur-delectricite-ilr/",
+   "# File holds 668 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "attention_index_weekly": [
+   "# Retrieved: 20261106T205223Z (UTC) by warehouse/derived/attention_index.py",
+   "# File holds 1785 rows, one snapshot; the previous file held 1785 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q741",
+   "question": "On Christmas Day 2023, which pair of neighbouring grids sent the most power between them, and is it the same pair as on an ordinary December weekday?",
+   "status": "answered",
+   "sentence": "On Christmas Day 2023 the most power between two neighbouring grids flowed between MISO-PJM: 111,476 MWh net, against 75,773 on an ordinary December weekday; on ordinary weekdays the top pair was AZPS-SRP (91,068 MWh).",
+   "figures": {
+    "pairs": 141,
+    "pairs_left_out": 2,
+    "weekdays": 13,
+    "top_xmas": "MISO-PJM",
+    "top_xmas_mwh": 111476.0,
+    "top_xmas_ordinary_mwh": 75773.23076923077,
+    "top_ordinary": "AZPS-SRP",
+    "top_ordinary_mwh": 91068.46153846153
+   },
+   "spec": [],
+   "tables": [
+    "eia930_ba_interchange_hourly_2023"
+   ],
+   "careful": "EIA-930 hourly interchange, each pair read from the report of the grid whose code sorts first; the day's net flow between the two, in MWh, on EIA's Eastern days. Ordinary weekdays: the weekdays of 2 to 20 December 2023. Pairs with all 24 hours on every day used; the pairs include those with Canada's and Mexico's grids.",
+   "note": ""
+  },
+  {
+   "id": "q742",
+   "question": "Is the power traded between grids on New Year's Day higher or lower than on December weekdays, and has that changed from 2018 to 2024?",
+   "status": "answered",
+   "sentence": "Lower: on New Year's Day 2024 the grids traded 1.39 million MWh, 3% less than on an ordinary December 2023 weekday; in the winter of 2018-19 New Year's Day was 13% below.",
+   "figures": {
+    "pairs_2018": 133,
+    "ordinary_mwh_2018": 1421797.142857143,
+    "nyd_mwh_2018": 1232323.0,
+    "ratio_2018": 0.8667361628843977,
+    "pairs_2023": 143,
+    "ordinary_mwh_2023": 1429163.3076923077,
+    "nyd_mwh_2023": 1386851.0,
+    "ratio_2023": 0.9703936509812653
+   },
+   "spec": [],
+   "tables": [
+    "eia930_ba_interchange_hourly_2018",
+    "eia930_ba_interchange_hourly_2019",
+    "eia930_ba_interchange_hourly_2023",
+    "eia930_ba_interchange_hourly_2024"
+   ],
+   "careful": "Answered in part: the interchange tables begin in July 2018, so New Year's Day 2018 is not held. The winters compared are December 2018's weekdays (2 to 20 December) against New Year's Day 2019, and December 2023's against New Year's Day 2024. The power traded is the sum over the pairs (each read from the grid whose code sorts first) of each hour's flow in either direction, MWh, on Eastern days; pairs with all 24 hours on every day compared.",
+   "note": ""
+  },
+  {
+   "id": "q743",
+   "question": "In Winter Storm Elliott (23 to 25 December 2022), which grid's net imports swung furthest from its ordinary December?",
+   "status": "answered",
+   "sentence": "MISO swung furthest: in Elliott's three days it exported 29,065 MWh a day net, against having imported 57,671 MWh a day net on December's weekdays (a swing of 86,736 MWh a day toward exports); the furthest toward imports was TVA, 81,337 MWh a day more.",
+   "figures": {
+    "bas": 61,
+    "bas_left_out": 1,
+    "top": "MISO",
+    "top_swing_mwh": -86735.84615384616,
+    "top_storm_import_mwh": -29065.0,
+    "top_ordinary_import_mwh": 57670.846153846156,
+    "top_more_imports": "TVA",
+    "top_more_imports_mwh": 81337.46153846153,
+    "top_less_imports": "MISO",
+    "top_less_imports_mwh": -86735.84615384616
+   },
+   "spec": [],
+   "tables": [
+    "eia930_ba_interchange_hourly_2022"
+   ],
+   "careful": "Each grid's net imports: minus the sum of its own interchange reports (positive: it sends power), a day's MWh on Eastern days, the mean of 23 to 25 December 2022 against the mean of 2 to 20 December's weekdays. Grids with every pair whole (24 hours) on every day used.",
+   "note": ""
+  },
+  {
+   "id": "q744",
+   "question": "So far this December, which grid has taken power from its neighbours in the largest share of its hours?",
+   "status": "answered",
+   "sentence": "13 of 55 grids took power from their neighbours in every hour of 1 to 13 December 2026; of the big grids, California's imported in 99% of hours, New England's in 96%, Texas's in 57%.",
+   "figures": {
+    "hours_in_window": 312,
+    "bas": 55,
+    "bas_left_out": 5,
+    "bas_importing_every_hour": 13,
+    "bas_exporting_every_hour": 7,
+    "import_share_pct_CISO": 99.35691318327974,
+    "import_share_pct_ERCO": 57.05128205128205,
+    "import_share_pct_MISO": 85.57692307692307,
+    "import_share_pct_NYIS": 97.75641025641025,
+    "import_share_pct_ISNE": 95.51282051282051
+   },
+   "spec": [],
+   "tables": [
+    "eia930_ba_interchange_hourly_2026"
+   ],
+   "careful": "Eastern days 1 to 13 December 2026 (312 hours; the table ends early on 14 December). An hour counts for a grid when every pair it reported in the window is present; grids with at least 90% of the hours held. Importing: the sum of its own reports below zero.",
+   "note": ""
+  },
+  {
+   "id": "q745",
+   "question": "On Christmas Day 2020, the first Christmas of the pandemic, which piece of a big grid fell furthest below its December weekdays?",
+   "status": "answered",
+   "sentence": "Western/Central Mass. (ISO New England) (ISNE:4007): 20% below its December weekdays on Christmas Day 2020; it is also the furthest of the big sub-regions; the median drop was 7.8%.",
+   "figures": {
+    "subbas": 82,
+    "subbas_left_out": 0,
+    "top": "eia930_subba:ISNE:4007",
+    "top_drop_pct": 20.303150982982366,
+    "big_subbas": 59,
+    "top_big": "eia930_subba:ISNE:4007",
+    "top_big_drop_pct": 20.303150982982366,
+    "median_drop_pct": 7.849173648703883
+   },
+   "spec": [],
+   "tables": [
+    "eia930_subba_demand_hourly_2020"
+   ],
+   "careful": "EIA-930 demand by sub-region, Eastern days; Christmas Day's energy against the mean of 2 to 20 December 2020's weekdays (as q722 for 2024). Sub-regions with all 24 hours on every day used. 'Big': a mean of at least 1,000 MW on those weekdays.",
+   "note": ""
+  },
+  {
+   "id": "q746",
+   "question": "Which piece of a big grid ran furthest above or below its other December Thursdays on New Year's Eve 2023, from 6 pm to midnight?",
+   "status": "answered",
+   "sentence": "New Year's Eve 2023 was a Sunday: against the other December Sundays' evenings, Delmarva Power & Light zone (PJM Interconnection, LLC) (PJM:DPL) ran +18% and West (Electric Reliability Council of Texas, Inc.) (ERCO:WEST) -13%; the median sub-region +1.7%.",
+   "figures": {
+    "subbas": 82,
+    "subbas_left_out": 0,
+    "top_above": "eia930_subba:PJM:DPL",
+    "top_above_pct": 18.059203730484306,
+    "top_below": "eia930_subba:ERCO:WEST",
+    "top_below_pct": -13.42998715360616,
+    "big_subbas": 60,
+    "big_above": 39,
+    "median_pct": 1.6854054826284104
+   },
+   "spec": [],
+   "tables": [
+    "eia930_subba_demand_hourly_2023",
+    "eia930_subba_demand_hourly_2024"
+   ],
+   "careful": "Answered in part: 31 December 2023 was a Sunday, so its evening is set against the other Sundays of December before Christmas (3, 10 and 17 December), not Thursdays. Hours 6 pm to midnight Eastern; the last five fall on 1 January in UTC and are read from the 2024 table. Sub-regions with all six hours on every evening used; 'big': a mean of at least 1,000 MW on the Sunday evenings.",
+   "note": ""
+  },
+  {
+   "id": "q747",
+   "question": "Which pieces of the big grids peak in winter rather than in summer, in 2021 and in 2022?",
+   "status": "answered",
+   "sentence": "13 of 81 sub-regions peaked in winter in 2021 and 22 of 81 in 2022; 12 did in both.",
+   "figures": {
+    "subbas_2021": 81,
+    "subbas_left_out_2021": 1,
+    "winter_peaking_2021": 13,
+    "top_2021": "eia930_subba:PNM:KCEC",
+    "top_ratio_2021": 1.8,
+    "subbas_2022": 81,
+    "subbas_left_out_2022": 1,
+    "winter_peaking_2022": 22,
+    "top_2022": "eia930_subba:PNM:KCEC",
+    "top_ratio_2022": 1.6756756756756757,
+    "winter_peaking_both": 12
+   },
+   "spec": [],
+   "tables": [
+    "eia930_subba_demand_hourly_2021",
+    "eia930_subba_demand_hourly_2022"
+   ],
+   "careful": "Each sub-region's highest hour in January, February and December (winter) against June to September (summer), UTC months of the year named; sub-regions with at least 90% of the hours of each season held.",
+   "note": ""
+  },
+  {
+   "id": "q748",
+   "question": "What is the highest hour of demand so far this December in any piece of a big grid, against its highest hour of last summer?",
+   "status": "answered",
+   "sentence": "Zones 8, 9, and 10 (Midcontinent Independent System Operator, Inc.) (MISO:8910): 23,680 MW, the highest December hour of any sub-region (its autumn high 31,065 MW); 10 of 81 have already passed their autumn highs.",
+   "figures": {
+    "subbas": 81,
+    "subbas_left_out": 8,
+    "top_mw": "eia930_subba:MISO:8910",
+    "top_mw_dec": 23680.0,
+    "top_mw_autumn": 31065.0,
+    "top_ratio": "eia930_subba:NYIS:ZONB",
+    "top_ratio_value": 1.2644092219020173,
+    "above_autumn": 10
+   },
+   "spec": [],
+   "tables": [
+    "eia930_subba_demand_hourly"
+   ],
+   "careful": "Answered in part: the table holds the last 90 days only (from 16 September 2026), so December's highest hour (Eastern days 1 to 13 December) is set against each sub-region's highest from 16 September to 30 November, not last summer. Sub-regions with at least 90% of each window's hours.",
+   "note": ""
+  },
+  {
+   "id": "q749",
+   "question": "How many hours below freezing did each grid region have from Christmas to New Year's Day, in 2021, 2022 and 2023?",
+   "status": "answered",
+   "sentence": "From Christmas to New Year's Day the most hours below freezing were in NW (2021), MIDW (2022) and CENT (2023), weighted by its stations.",
+   "figures": {
+    "regions": 13,
+    "hours_below_32_CAL_2021": 0.026005479739945204,
+    "hours_below_32_CAR_2021": 0.0,
+    "hours_below_32_CENT_2021": 42.40580927405809,
+    "hours_below_32_FLA_2021": 0.0,
+    "hours_below_32_MIDA_2021": 5.027655520276556,
+    "hours_below_32_MIDW_2021": 53.882757632876064,
+    "hours_below_32_NE_2021": 29.829177421708227,
+    "hours_below_32_NW_2021": 98.67499566000001,
+    "hours_below_32_NY_2021": 4.85011541,
+    "hours_below_32_SE_2021": 0.0,
+    "hours_below_32_SW_2021": 1.68052817,
+    "hours_below_32_TEN_2021": 0.0,
+    "hours_below_32_TEX_2021": 1.6408472891996517,
+    "regions_2021": 13,
+    "coldest_2021": "NW",
+    "none_below_2021": 4,
+    "hours_below_32_CAL_2022": 0.0,
+    "hours_below_32_CAR_2022": 51.98803665416222,
+    "hours_below_32_CENT_2022": 52.68147487056181,
+    "hours_below_32_FLA_2022": 2.6283089556752945,
+    "hours_below_32_MIDA_2022": 80.71087203710874,
+    "hours_below_32_MIDW_2022": 84.75414293491713,
+    "hours_below_32_NE_2022": 83.13082410869175,
+    "hours_below_32_NW_2022": 24.592618304824573,
+    "hours_below_32_NY_2022": 67.26543329,
+    "hours_below_32_SE_2022": 40.05927159337362,
+    "hours_below_32_SW_2022": 2.37848614,
+    "hours_below_32_TEN_2022": 58.834510671563066,
+    "hours_below_32_TEX_2022": 17.484142657965375,
+    "regions_2022": 13,
+    "coldest_2022": "MIDW",
+    "none_below_2022": 1,
+    "hours_below_32_CAL_2023": 0.0,
+    "hours_below_32_CAR_2023": 4.683552412185408,
+    "hours_below_32_CENT_2023": 60.83919290408007,
+    "hours_below_32_FLA_2023": 0.0,
+    "hours_below_32_MIDA_2023": 7.018174150181742,
+    "hours_below_32_MIDW_2023": 28.403736751925262,
+    "hours_below_32_NE_2023": 15.336954186630459,
+    "hours_below_32_NW_2023": 39.600325250000004,
+    "hours_below_32_NY_2023": 4.52856139,
+    "hours_below_32_SE_2023": 6.029655995896237,
+    "hours_below_32_SW_2023": 10.99873934,
+    "hours_below_32_TEN_2023": 3.59581625,
+    "hours_below_32_TEX_2023": 4.019069158679487,
+    "regions_2023": 13,
+    "coldest_2023": "CENT",
+    "none_below_2023": 2
+   },
+   "spec": [],
+   "tables": [
+    "noaa_region_station_hourly_2021",
+    "noaa_region_station_hourly_2022",
+    "noaa_region_station_hourly_2023",
+    "noaa_region_station_hourly_2024",
+    "noaa_region_stations"
+   ],
+   "careful": "Each station's own local standard days, 25 December to 1 January (192 hours, the last day read from the next year's table); a region's figure is its stations' hours below 32 F weighted by the station weights of noaa_region_stations, as q724; stations with all 192 hours used.",
+   "note": ""
+  },
+  {
+   "id": "q750",
+   "question": "How far off was the forecast temperature a day ahead on the coldest days held, against ordinary days?",
+   "status": "answered",
+   "sentence": "On each airport's three coldest days of 27 November to 6 December 2026 the day-ahead forecast was off by 1.9 F an hour on average, against 2.2 F on the other days (7 airports).",
+   "figures": {
+    "stations": 7,
+    "stations_left_out": "",
+    "mae_cold_BOS": 1.78,
+    "mae_other_BOS": 1.9377108433734938,
+    "mae_cold_DFW": 2.1498591549295782,
+    "mae_other_DFW": 2.4728571428571424,
+    "mae_cold_IND": 1.5849999999999997,
+    "mae_other_IND": 1.9843373493975902,
+    "mae_cold_LAX": 2.1449999999999996,
+    "mae_other_LAX": 2.2451497005988017,
+    "mae_cold_LGA": 1.310000000000001,
+    "mae_other_LGA": 2.2157142857142857,
+    "mae_cold_OKC": 2.332394366197183,
+    "mae_other_OKC": 2.4137349397590357,
+    "mae_cold_PHL": 2.1075,
+    "mae_other_PHL": 2.31,
+    "mae_cold_all": 1.914382470119522,
+    "mae_other_all": 2.2262104362703163,
+    "hours_cold": 502,
+    "hours_other": 1169
+   },
+   "spec": [],
+   "tables": [
+    "weather_forecast_issued_hourly",
+    "noaa_station_weather_hourly"
+   ],
+   "careful": "Answered in part: the forecast table begins on 26 November 2026 and the measured hours end on 7 December 2026. The days compared are the whole UTC days of 27 November to 6 December; a station's 'coldest days' are its three coldest of them by measured mean, set against its other days; a day counts with at least 20 measured hours and 20 forecast hours. The error is the absolute difference between the day-ahead forecast (lead 1 day) and the measured temperature, F, each hour.",
+   "note": ""
+  },
+  {
+   "id": "q751",
+   "question": "Which weather station among those the grids are measured by recorded the lowest temperature on 24 December 2022, and in which grid?",
+   "status": "answered",
+   "sentence": "MSP (MISO): -5.1 F on Christmas Eve 2022, the lowest of 35 stations; 5 fell below 0 F.",
+   "figures": {
+    "stations": 35,
+    "coldest": "MSP",
+    "coldest_f": -5.08,
+    "coldest_ba": "miso",
+    "warmest_low": "LAX",
+    "warmest_low_f": 48.92,
+    "below_0f": 5
+   },
+   "spec": [],
+   "tables": [
+    "noaa_station_weather_hourly",
+    "noaa_grid_weather_stations"
+   ],
+   "careful": "The lowest measured hourly temperature of 24 December 2022 at each airport station with hours held that day, in the station's grid's standard time (Central for ERCOT, SPP and MISO; Eastern for PJM, NYISO and ISO-NE; Pacific for CAISO).",
+   "note": ""
+  },
+  {
+   "id": "q752",
+   "question": "How did December's price in the hours between peak and off-peak compare with July's, and how many such hours does December hold?",
+   "status": "answered",
+   "sentence": "Answered in part (the table holds hours, not prices): ERCOT's evening shoulder ran 6.0 hours in December 2025 against 5.0 in July 2025.",
+   "figures": {
+    "evening_peak_mw_caiso_2024-07": 34428.0968,
+    "evening_peak_mw_caiso_2024-12": 25400.8387,
+    "evening_peak_mw_caiso_2025-07": 28700.2,
+    "shoulder_hours_caiso_2024-07": 6.0,
+    "shoulder_hours_caiso_2024-12": 8.0,
+    "shoulder_hours_caiso_2025-07": 5.0,
+    "evening_peak_mw_caiso_own_2025-07": 28417.3118,
+    "evening_peak_mw_caiso_own_2025-12": 25408.25,
+    "shoulder_hours_caiso_own_2025-07": 5.0,
+    "shoulder_hours_caiso_own_2025-12": 8.0,
+    "evening_peak_mw_ercot_2024-07": 53075.6452,
+    "evening_peak_mw_ercot_2024-12": 39457.3548,
+    "evening_peak_mw_ercot_2025-07": 56126.6452,
+    "evening_peak_mw_ercot_2025-12": 40258.6,
+    "shoulder_hours_ercot_2024-07": 4.0,
+    "shoulder_hours_ercot_2024-12": 6.0,
+    "shoulder_hours_ercot_2025-07": 5.0,
+    "shoulder_hours_ercot_2025-12": 6.0
+   },
+   "spec": [],
+   "tables": [
+    "shoulder_hours_monthly"
+   ],
+   "careful": "Answered in part: the table holds the evening 'shoulder' of net load (the hours, as docs/methods/shoulder_hours.md defines them, and the evening peak, MW), for ERCOT and California, not prices; the price in those hours is not given. iso:caiso is EIA-930's California to November 2025; iso:caiso_own is CAISO's own supply from June 2025, never mixed with it.",
+   "note": ""
+  },
+  {
+   "id": "q753",
+   "question": "In which window of the day did power cost most in winter, against summer?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table's windows are spans of years, not windows of the day; it holds no price by time of day.",
+   "figures": {
+    "refused": "the windows are spans of years, not times of day"
+   },
+   "spec": [],
+   "tables": [
+    "price_years_by_window"
+   ],
+   "careful": "Refused as asked: the table's windows are spans of years (a year, the last 12 months, all years, all years less an event), not windows of the day, and it holds no price by time of day.",
+   "note": ""
+  },
+  {
+   "id": "q754",
+   "question": "How many ERCOT nodes averaged below the hub across December 2025, and in which counties are most of them?",
+   "status": "answered",
+   "sentence": "443 of 735 ERCOT points averaged below the hub in the day-ahead market across December 2025; Harris County had the most of those with a county, 25.",
+   "figures": {
+    "points": 735,
+    "points_left_out": 80,
+    "below_hub": 443,
+    "below_no_county": 125,
+    "top_county": "HARRIS",
+    "top_county_points": 25,
+    "counties": 90
+   },
+   "spec": [],
+   "tables": [
+    "node_basis_daily",
+    "ercot_node_places"
+   ],
+   "careful": "Day-ahead: each settlement point's mean daily basis against HB_HUBAVG over the 31 operating days of December 2025 (all held), hubs and load zones left out. A point's county: its station (the name before the first underscore) in ercot_node_places; points not matched are counted apart.",
+   "note": ""
+  },
+  {
+   "id": "q755",
+   "question": "Which state had the most coal mines close in the last ten years held?",
+   "status": "answered",
+   "sentence": "PA: 407 coal mines closed from 2017 to 2026, the most of 25 states; 1543 in all.",
+   "figures": {
+    "latest_status_year": 2026,
+    "closed_no_date": 0,
+    "closed_ten_years": 1543,
+    "top_state": "US-PA",
+    "top_state_count": 407,
+    "states": 25
+   },
+   "spec": [],
+   "tables": [
+    "msha_coal_mines"
+   ],
+   "careful": "MSHA's current status: Abandoned or Abandoned and Sealed, with the current status date in the ten years to the newest status date's year. A mine reopened and closed again counts by its current status date only.",
+   "note": ""
+  },
+  {
+   "id": "q756",
+   "question": "Which metro area grew fastest in people in the latest year held, and by how many?",
+   "status": "answered",
+   "sentence": "Myrtle Beach-Conway-North Myrtle Beach, SC: 21.8% more people in July 2025 than in April 2020 (76,515); the most people added, Dallas-Fort Worth-Arlington, TX, 838,863.",
+   "figures": {
+    "metros": 387,
+    "fastest": "Myrtle Beach-Conway-North Myrtle Beach, SC",
+    "fastest_pct": 21.79690971866133,
+    "fastest_people": 76515.0,
+    "most_people": "Dallas-Fort Worth-Arlington, TX",
+    "most_people_n": 838863.0,
+    "shrank": 95
+   },
+   "spec": [],
+   "tables": [
+    "census_metro_population"
+   ],
+   "careful": "Answered in part: the table holds the estimates base of 1 April 2020 and the estimate of 1 July 2025 only, so growth is over those five years and a quarter, not one year. Whole metropolitan areas (387).",
+   "note": ""
+  },
+  {
+   "id": "q757",
+   "question": "Which state has the most electricity distribution systems listed, and how many utilities run them?",
+   "status": "answered",
+   "sentence": "TX: 16,321 distribution circuits in 2025, run by 87 utilities; the most utilities reporting circuits: TN and TX, 87 each.",
+   "figures": {
+    "states": 56,
+    "top_state": "TX",
+    "top_circuits": 16321.0,
+    "top_utilities": 87,
+    "most_utilities_state": "TN",
+    "most_utilities": 87,
+    "circuits_all": 206255.0
+   },
+   "spec": [],
+   "tables": [
+    "eia861_distribution_systems"
+   ],
+   "careful": "EIA-861, 2025: distribution circuits by state, summed over the utilities that report them, and the count of those utilities. A utility serving several states is counted in each.",
+   "note": ""
+  },
+  {
+   "id": "q758",
+   "question": "How much storage was waiting in each grid operator's queue at the newest snapshot, against a year before?",
+   "status": "answered",
+   "sentence": "At the newest snapshot: ERCOT 118.9 GW of storage alone; CAISO 24.3 GW of storage alone; SPP 31.5 GW of storage alone.",
+   "figures": {
+    "active_count_caiso_solar_storage": 137.0,
+    "snapshot_caiso": "2026-10-19",
+    "active_mw_caiso_solar_storage": 42455.88,
+    "active_count_caiso_storage": 94.0,
+    "active_mw_caiso_storage": 24339.693,
+    "active_count_caiso_wind_storage": 10.0,
+    "active_mw_caiso_wind_storage": 3448.89,
+    "active_count_ercot_storage": 628.0,
+    "snapshot_ercot": "2026-10-19",
+    "active_mw_ercot_storage": 118905.95,
+    "active_count_spp_solar_storage": 82.0,
+    "snapshot_spp": "2026-10-26",
+    "active_mw_spp_solar_storage": 17521.8,
+    "active_count_spp_storage": 192.0,
+    "active_mw_spp_storage": 31471.89,
+    "active_count_spp_wind_storage": 1.0,
+    "active_mw_spp_wind_storage": 330.0
+   },
+   "spec": [],
+   "tables": [
+    "iso_queue_snapshot_summary"
+   ],
+   "careful": "Answered in part: the table holds two snapshots a week apart (19 and 26 October 2026), not one a year before; the newest for each grid is given. Storage alone and storage paired with solar or wind are kept apart.",
+   "note": ""
+  },
+  {
+   "id": "q759",
+   "question": "How much more electricity does Luxembourg use in December than in June?",
+   "status": "answered",
+   "sentence": "Not more: in 2025 Luxembourg drew about the same electricity from the grid in December as in June, and 2.0% less on average over 9 years (2017 to 2025).",
+   "figures": {
+    "years": 9,
+    "dec_mwh_2017": 511720.73719600006,
+    "jun_mwh_2017": 541663.886974,
+    "ratio_2017": 0.9447200551890637,
+    "dec_mwh_2018": 516323.41921,
+    "jun_mwh_2018": 546399.794619,
+    "ratio_2018": 0.9449553683855756,
+    "dec_mwh_2019": 489066.274511,
+    "jun_mwh_2019": 533536.968783,
+    "ratio_2019": 0.9166492729202292,
+    "dec_mwh_2020": 490793.33651199995,
+    "jun_mwh_2020": 489387.017529,
+    "ratio_2020": 1.002873633612311,
+    "dec_mwh_2021": 514267.58067,
+    "jun_mwh_2021": 530686.236857,
+    "ratio_2021": 0.9690614622224992,
+    "dec_mwh_2022": 475768.325846,
+    "jun_mwh_2022": 488152.01005499996,
+    "ratio_2022": 0.9746315001189799,
+    "dec_mwh_2023": 475539.68585300003,
+    "jun_mwh_2023": 474217.499992,
+    "ratio_2023": 1.0027881422786429,
+    "dec_mwh_2024": 502696.64008,
+    "jun_mwh_2024": 475836.28121700004,
+    "ratio_2024": 1.0564487407187653,
+    "dec_mwh_2025": 475239.830496,
+    "jun_mwh_2025": 473432.041982,
+    "ratio_2025": 1.0038184752059278,
+    "ratio_mean": 0.9795496278502216
+   },
+   "spec": [],
+   "tables": [
+    "ilr_luxembourg_electricity"
+   ],
+   "careful": "ILR's monthly withdrawals from the grid, the sum of its three customer classes (industrial over 2 GWh a year, professional, residential), MWh; each year with both months held.",
+   "note": ""
+  },
+  {
+   "id": "q760",
+   "question": "Which energy stories drew the most attention in the weeks of December held?",
+   "status": "answered",
+   "sentence": "Refused as asked: the sectors' attention index begins in the week of 2026-10-05; no December week of any sector is held.",
+   "figures": {
+    "sector_weeks": 6,
+    "first_sector_week": "2026-10-05",
+    "last_sector_week": "2026-11-16"
+   },
+   "spec": [],
+   "tables": [
+    "attention_index_weekly"
+   ],
+   "careful": "Refused as asked: the sectors' weekly attention index (attention:<sector>:all) is held from October 2026 only, so no December week of any sector is held.",
+   "note": ""
+  }
+ ]
+}

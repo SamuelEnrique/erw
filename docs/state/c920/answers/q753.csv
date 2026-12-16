@@ -1,0 +1,7 @@
+# Chain 920, q753: In which window of the day did power cost most in winter, against summer?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: Refused as asked: the table's windows are spans of years (a year, the last 12 months, all years, all years less an event), not windows of the day, and it holds no price by time of day.
+# price_years_by_window: Retrieved: 20261127T020330Z (UTC) by warehouse/derived/price_years.py
+# price_years_by_window: Source: erw:price_years ERW derived table, the price years (docs/methods/price_years.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/price_years.md
+# price_years_by_window: File holds 2754 rows, 2015-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 2754 rows: 2754 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label

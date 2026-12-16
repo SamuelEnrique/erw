@@ -1,0 +1,40 @@
+# Chain 920, q814: How much more electricity will American factories use by 2030 in EIA's 2026 outlook?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:36:09Z
+# Careful: In part: AEO2026 names no Reference case, so every case is given. Factories are the manufacturing industries: the purchased electricity series of each (18 series, trillion Btu; the bulk chemical hydrogen line and nonmanufacturing left out), 2030 against 2025.
+# eia_aeo_industrial: Retrieved: 20261119T114805Z (UTC) by warehouse/connectors/eia_aeo_industrial.py; 42 requests of 60
+# eia_aeo_industrial: Source: eia:aeo_industrial U.S. Energy Information Administration, Annual Energy Outlook 2026 (API v2, route aeo/2026), https://www.eia.gov/outlooks/aeo/
+# eia_aeo_industrial: File holds 75504 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:altelec,purchased_electricity_tbtu,2025-01-01T00:00:00Z,2555.11308,altelec,2025
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:altelec,purchased_electricity_tbtu,2030-01-01T00:00:00Z,2549.007192,altelec,2030
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:altelec,purchased_electricity_tbtu,2050-01-01T00:00:00Z,3086.823007,altelec,2050
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:alttrnp,purchased_electricity_tbtu,2025-01-01T00:00:00Z,2555.111317,alttrnp,2025
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:alttrnp,purchased_electricity_tbtu,2030-01-01T00:00:00Z,2558.866414,alttrnp,2030
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:alttrnp,purchased_electricity_tbtu,2050-01-01T00:00:00Z,3116.933373,alttrnp,2050
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:cb2026,purchased_electricity_tbtu,2025-01-01T00:00:00Z,2555.113663,cb2026,2025
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:cb2026,purchased_electricity_tbtu,2030-01-01T00:00:00Z,2547.390925,cb2026,2030
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:cb2026,purchased_electricity_tbtu,2050-01-01T00:00:00Z,3057.640403,cb2026,2050
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:electrnp,purchased_electricity_tbtu,2025-01-01T00:00:00Z,2555.111993,electrnp,2025
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:electrnp,purchased_electricity_tbtu,2030-01-01T00:00:00Z,2560.838324,electrnp,2030
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:electrnp,purchased_electricity_tbtu,2050-01-01T00:00:00Z,3148.032361,electrnp,2050
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:highZTC,purchased_electricity_tbtu,2025-01-01T00:00:00Z,2555.124703,highZTC,2025
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:highZTC,purchased_electricity_tbtu,2030-01-01T00:00:00Z,2500.056353,highZTC,2030
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:highZTC,purchased_electricity_tbtu,2050-01-01T00:00:00Z,3054.471026,highZTC,2050
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:higheldmd,purchased_electricity_tbtu,2025-01-01T00:00:00Z,2555.11323,higheldmd,2025
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:higheldmd,purchased_electricity_tbtu,2030-01-01T00:00:00Z,2547.728613,higheldmd,2030
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:higheldmd,purchased_electricity_tbtu,2050-01-01T00:00:00Z,3078.232584,higheldmd,2050
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:highogs,purchased_electricity_tbtu,2025-01-01T00:00:00Z,2555.596887,highogs,2025
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:highogs,purchased_electricity_tbtu,2030-01-01T00:00:00Z,2525.086058,highogs,2030
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:highogs,purchased_electricity_tbtu,2050-01-01T00:00:00Z,3021.718614,highogs,2050
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:hm2026,purchased_electricity_tbtu,2025-01-01T00:00:00Z,2553.509072,hm2026,2025
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:hm2026,purchased_electricity_tbtu,2030-01-01T00:00:00Z,2593.043373,hm2026,2030
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:hm2026,purchased_electricity_tbtu,2050-01-01T00:00:00Z,3581.950185,hm2026,2050
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:lm2026,purchased_electricity_tbtu,2025-01-01T00:00:00Z,2550.915161,lm2026,2025
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:lm2026,purchased_electricity_tbtu,2030-01-01T00:00:00Z,2376.62651,lm2026,2030
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:lm2026,purchased_electricity_tbtu,2050-01-01T00:00:00Z,2705.0621,lm2026,2050
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:lowZTC,purchased_electricity_tbtu,2025-01-01T00:00:00Z,2555.106807,lowZTC,2025
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:lowZTC,purchased_electricity_tbtu,2030-01-01T00:00:00Z,2500.579104,lowZTC,2030
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:lowZTC,purchased_electricity_tbtu,2050-01-01T00:00:00Z,3060.36851,lowZTC,2050
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:lowogs,purchased_electricity_tbtu,2025-01-01T00:00:00Z,2555.639547,lowogs,2025
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:lowogs,purchased_electricity_tbtu,2030-01-01T00:00:00Z,2378.562173,lowogs,2030
+eia_aeo_industrial,eia_aeo_2026:manufacturing_purchased_electricity:lowogs,purchased_electricity_tbtu,2050-01-01T00:00:00Z,3208.1238049999997,lowogs,2050

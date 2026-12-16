@@ -1,0 +1,55 @@
+# Chain 920, q822: Are the funds that trade natural gas futures betting on a higher or a lower price going into this winter, against last December and every December held?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
+# Careful: CFTC's disaggregated Commitments of Traders, NYMEX natural gas (contract 023651): managed money (funds) long, short and net (long less short) contracts, and open interest, in the first report dated in December of each year, 2015 to 2026.
+# cftc_cot_positions: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
+# cftc_cot_positions: Retrieved: 20261205T152838Z (UTC) by warehouse/connectors/cftc_cot.py
+# cftc_cot_positions: Source: cftc:disaggregated_cot_futures Commodity Futures Trading Commission, Commitments of Traders, Disaggregated report, futures only, https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+table,entity,variable,ts_utc,value,role,label
+cftc_cot_positions,cftc:023651,managed_money_net,2015-12-01T00:00:00Z,-183548.0,managed_money_net,2015
+cftc_cot_positions,cftc:023651,managed_money_long,2015-12-01T00:00:00Z,185228.0,managed_money_long,2015
+cftc_cot_positions,cftc:023651,managed_money_short,2015-12-01T00:00:00Z,368776.0,managed_money_short,2015
+cftc_cot_positions,cftc:023651,open_interest,2015-12-01T00:00:00Z,1005820.0,open_interest,2015
+cftc_cot_positions,cftc:023651,managed_money_net,2016-12-06T00:00:00Z,101107.0,managed_money_net,2016
+cftc_cot_positions,cftc:023651,managed_money_long,2016-12-06T00:00:00Z,240190.0,managed_money_long,2016
+cftc_cot_positions,cftc:023651,managed_money_short,2016-12-06T00:00:00Z,139083.0,managed_money_short,2016
+cftc_cot_positions,cftc:023651,open_interest,2016-12-06T00:00:00Z,1200726.0,open_interest,2016
+cftc_cot_positions,cftc:023651,managed_money_net,2017-12-05T00:00:00Z,-14052.0,managed_money_net,2017
+cftc_cot_positions,cftc:023651,managed_money_long,2017-12-05T00:00:00Z,253029.0,managed_money_long,2017
+cftc_cot_positions,cftc:023651,managed_money_short,2017-12-05T00:00:00Z,267081.0,managed_money_short,2017
+cftc_cot_positions,cftc:023651,open_interest,2017-12-05T00:00:00Z,1516674.0,open_interest,2017
+cftc_cot_positions,cftc:023651,managed_money_net,2018-12-04T00:00:00Z,230839.0,managed_money_net,2018
+cftc_cot_positions,cftc:023651,managed_money_long,2018-12-04T00:00:00Z,269545.0,managed_money_long,2018
+cftc_cot_positions,cftc:023651,managed_money_short,2018-12-04T00:00:00Z,38706.0,managed_money_short,2018
+cftc_cot_positions,cftc:023651,open_interest,2018-12-04T00:00:00Z,1277468.0,open_interest,2018
+cftc_cot_positions,cftc:023651,managed_money_net,2019-12-03T00:00:00Z,-228542.0,managed_money_net,2019
+cftc_cot_positions,cftc:023651,managed_money_long,2019-12-03T00:00:00Z,113077.0,managed_money_long,2019
+cftc_cot_positions,cftc:023651,managed_money_short,2019-12-03T00:00:00Z,341619.0,managed_money_short,2019
+cftc_cot_positions,cftc:023651,open_interest,2019-12-03T00:00:00Z,1304990.0,open_interest,2019
+cftc_cot_positions,cftc:023651,managed_money_net,2020-12-01T00:00:00Z,78194.0,managed_money_net,2020
+cftc_cot_positions,cftc:023651,managed_money_long,2020-12-01T00:00:00Z,238078.0,managed_money_long,2020
+cftc_cot_positions,cftc:023651,managed_money_short,2020-12-01T00:00:00Z,159884.0,managed_money_short,2020
+cftc_cot_positions,cftc:023651,open_interest,2020-12-01T00:00:00Z,1209723.0,open_interest,2020
+cftc_cot_positions,cftc:023651,managed_money_net,2021-12-07T00:00:00Z,-43714.0,managed_money_net,2021
+cftc_cot_positions,cftc:023651,managed_money_long,2021-12-07T00:00:00Z,181768.0,managed_money_long,2021
+cftc_cot_positions,cftc:023651,managed_money_short,2021-12-07T00:00:00Z,225482.0,managed_money_short,2021
+cftc_cot_positions,cftc:023651,open_interest,2021-12-07T00:00:00Z,1205626.0,open_interest,2021
+cftc_cot_positions,cftc:023651,managed_money_net,2022-12-06T00:00:00Z,-71927.0,managed_money_net,2022
+cftc_cot_positions,cftc:023651,managed_money_long,2022-12-06T00:00:00Z,120867.0,managed_money_long,2022
+cftc_cot_positions,cftc:023651,managed_money_short,2022-12-06T00:00:00Z,192794.0,managed_money_short,2022
+cftc_cot_positions,cftc:023651,open_interest,2022-12-06T00:00:00Z,1010479.0,open_interest,2022
+cftc_cot_positions,cftc:023651,managed_money_net,2023-12-05T00:00:00Z,-122449.0,managed_money_net,2023
+cftc_cot_positions,cftc:023651,managed_money_long,2023-12-05T00:00:00Z,218078.0,managed_money_long,2023
+cftc_cot_positions,cftc:023651,managed_money_short,2023-12-05T00:00:00Z,340527.0,managed_money_short,2023
+cftc_cot_positions,cftc:023651,open_interest,2023-12-05T00:00:00Z,1339392.0,open_interest,2023
+cftc_cot_positions,cftc:023651,managed_money_net,2024-12-03T00:00:00Z,-73046.0,managed_money_net,2024
+cftc_cot_positions,cftc:023651,managed_money_long,2024-12-03T00:00:00Z,169476.0,managed_money_long,2024
+cftc_cot_positions,cftc:023651,managed_money_short,2024-12-03T00:00:00Z,242522.0,managed_money_short,2024
+cftc_cot_positions,cftc:023651,open_interest,2024-12-03T00:00:00Z,1638982.0,open_interest,2024
+cftc_cot_positions,cftc:023651,managed_money_net,2025-12-02T00:00:00Z,-39973.0,managed_money_net,2025
+cftc_cot_positions,cftc:023651,managed_money_long,2025-12-02T00:00:00Z,162521.0,managed_money_long,2025
+cftc_cot_positions,cftc:023651,managed_money_short,2025-12-02T00:00:00Z,202494.0,managed_money_short,2025
+cftc_cot_positions,cftc:023651,open_interest,2025-12-02T00:00:00Z,1524306.0,open_interest,2025
+cftc_cot_positions,cftc:023651,managed_money_net,2026-12-01T00:00:00Z,-250649.0,managed_money_net,2026
+cftc_cot_positions,cftc:023651,managed_money_long,2026-12-01T00:00:00Z,169901.0,managed_money_long,2026
+cftc_cot_positions,cftc:023651,managed_money_short,2026-12-01T00:00:00Z,420550.0,managed_money_short,2026
+cftc_cot_positions,cftc:023651,open_interest,2026-12-01T00:00:00Z,1596726.0,open_interest,2026

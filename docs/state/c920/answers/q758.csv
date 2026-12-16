@@ -1,0 +1,21 @@
+# Chain 920, q758: How much storage was waiting in each grid operator's queue at the newest snapshot, against a year before?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: Answered in part: the table holds two snapshots a week apart (19 and 26 October 2026), not one a year before; the newest for each grid is given. Storage alone and storage paired with solar or wind are kept apart.
+# iso_queue_snapshot_summary: Retrieved: 20261106T083533Z (UTC), computed from the tables held; no request was made.
+# iso_queue_snapshot_summary: Source: the ISOs' interconnection queues as gridstatus reads them (CAISO, ERCOT, SPP)
+# iso_queue_snapshot_summary: File holds 570 rows, one snapshot; the previous file held 1039 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+iso_queue_snapshot_summary,iso_queue:caiso:solar_storage,active_count,2026-10-19T00:00:00Z,137.0,latest,2026-10-19
+iso_queue_snapshot_summary,iso_queue:caiso:solar_storage,active_mw,2026-10-19T00:00:00Z,42455.88,latest,2026-10-19
+iso_queue_snapshot_summary,iso_queue:caiso:storage,active_count,2026-10-19T00:00:00Z,94.0,latest,2026-10-19
+iso_queue_snapshot_summary,iso_queue:caiso:storage,active_mw,2026-10-19T00:00:00Z,24339.693,latest,2026-10-19
+iso_queue_snapshot_summary,iso_queue:caiso:wind_storage,active_count,2026-10-19T00:00:00Z,10.0,latest,2026-10-19
+iso_queue_snapshot_summary,iso_queue:caiso:wind_storage,active_mw,2026-10-19T00:00:00Z,3448.89,latest,2026-10-19
+iso_queue_snapshot_summary,iso_queue:ercot:storage,active_count,2026-10-19T00:00:00Z,628.0,latest,2026-10-19
+iso_queue_snapshot_summary,iso_queue:ercot:storage,active_mw,2026-10-19T00:00:00Z,118905.95,latest,2026-10-19
+iso_queue_snapshot_summary,iso_queue:spp:solar_storage,active_count,2026-10-26T00:00:00Z,82.0,latest,2026-10-26
+iso_queue_snapshot_summary,iso_queue:spp:solar_storage,active_mw,2026-10-26T00:00:00Z,17521.8,latest,2026-10-26
+iso_queue_snapshot_summary,iso_queue:spp:storage,active_count,2026-10-26T00:00:00Z,192.0,latest,2026-10-26
+iso_queue_snapshot_summary,iso_queue:spp:storage,active_mw,2026-10-26T00:00:00Z,31471.89,latest,2026-10-26
+iso_queue_snapshot_summary,iso_queue:spp:wind_storage,active_count,2026-10-26T00:00:00Z,1.0,latest,2026-10-26
+iso_queue_snapshot_summary,iso_queue:spp:wind_storage,active_mw,2026-10-26T00:00:00Z,330.0,latest,2026-10-26

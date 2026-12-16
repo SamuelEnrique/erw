@@ -1,0 +1,122 @@
+{
+ "id": "reactor_run",
+ "kind": "run",
+ "title": "Days the Waterford 3 reactor reported full power, each year",
+ "titleLines": 2,
+ "source": "Source: U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, via ERW (nrc_reactor_status). Each reactor's power on the morning of each report, percent of licensed power. 2026 to 15 December.",
+ "x": [
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2020"
+  },
+  {
+   "i": 1,
+   "label": "2021"
+  },
+  {
+   "i": 2,
+   "label": "2022"
+  },
+  {
+   "i": 3,
+   "label": "2023"
+  },
+  {
+   "i": 4,
+   "label": "2024"
+  },
+  {
+   "i": 5,
+   "label": "2025"
+  },
+  {
+   "i": 6,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 366,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 100,
+   "label": "100"
+  },
+  {
+   "v": 200,
+   "label": "200"
+  },
+  {
+   "v": 300,
+   "label": "300 days"
+  }
+ ],
+ "series": [
+  {
+   "name": "Waterford 3",
+   "tone": "cardinal",
+   "values": [
+    282,
+    330,
+    273,
+    276,
+    36,
+    0,
+    0
+   ],
+   "nameI": 1
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " days",
+  "series": 0,
+  "words": "at full power\nin the year"
+ },
+ "holdI": 5,
+ "endWords": [
+  "None since 16 March 2024;",
+  "94% on a median running day"
+ ],
+ "endAt": {
+  "px": 0.98,
+  "py": 0.04
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q777",
+  "waterford3_days_at_full_power": {
+   "2020": 282,
+   "2021": 330,
+   "2022": 273,
+   "2023": 276,
+   "2024": 36,
+   "2025": 0,
+   "2026": 0
+  }
+ }
+}

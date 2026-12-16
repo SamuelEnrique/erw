@@ -1,0 +1,173 @@
+{
+ "id": "ties_bars",
+ "kind": "bars",
+ "title": "Power between neighbouring grids in Winter Storm Elliott, the five pairs that carried the most",
+ "titleLines": 3,
+ "source": "Source: EIA's Hourly Electric Grid Monitor (Form EIA-930) via ERW (interchange_event_pairs). Net interchange between the two balancing authorities summed over the event's window, 19 to 30 December 2022, against the mean of the same calendar hours each year. Pairs of balancing authorities.",
+ "rows": [
+  {
+   "label": "",
+   "value": 0.9192,
+   "display": "0.92",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "MISO and TVA, Elliott 2022"
+  },
+  {
+   "label": "",
+   "value": 0.4317,
+   "display": "0.43",
+   "tone": "mark",
+   "tick": false,
+   "name": "MISO and TVA, other years' mean"
+  },
+  {
+   "label": "",
+   "value": 0.8135,
+   "display": "0.81",
+   "tone": "ink",
+   "tick": false,
+   "name": "AZPS and SRP, Elliott 2022"
+  },
+  {
+   "label": "",
+   "value": 0.7228,
+   "display": "0.72",
+   "tone": "mark",
+   "tick": false,
+   "name": "AZPS and SRP, other years' mean"
+  },
+  {
+   "label": "",
+   "value": 0.7327,
+   "display": "0.73",
+   "tone": "ink",
+   "tick": false,
+   "name": "BPAT and PSEI, Elliott 2022"
+  },
+  {
+   "label": "",
+   "value": 0.6096,
+   "display": "0.61",
+   "tone": "mark",
+   "tick": false,
+   "name": "BPAT and PSEI, other years' mean"
+  },
+  {
+   "label": "",
+   "value": 0.5909,
+   "display": "0.59",
+   "tone": "ink",
+   "tick": false,
+   "name": "MISO and PJM, Elliott 2022"
+  },
+  {
+   "label": "",
+   "value": 0.8199,
+   "display": "0.82",
+   "tone": "mark",
+   "tick": false,
+   "name": "MISO and PJM, other years' mean"
+  },
+  {
+   "label": "",
+   "value": 0.5421,
+   "display": "0.54",
+   "tone": "ink",
+   "tick": false,
+   "name": "BPAT and PGE, Elliott 2022"
+  },
+  {
+   "label": "",
+   "value": 0.4683,
+   "display": "0.47",
+   "tone": "mark",
+   "tick": false,
+   "name": "BPAT and PGE, other years' mean"
+  }
+ ],
+ "yMax": 1.0,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 0.5,
+   "label": "0.5"
+  },
+  {
+   "v": 1.0,
+   "label": "1 million MWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "million MWh, net:"
+ },
+ "holdRow": 0,
+ "notes": [
+  {
+   "i": 0,
+   "dx": 30,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "MISO to TVA in the storm"
+   ]
+  },
+  {
+   "i": 1,
+   "dx": 30,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "other years' mean"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q763",
+  "pairs": {
+   "MISO-TVA": {
+    "elliott": 0.919181,
+    "other_years_mean": 0.4317311428571428
+   },
+   "AZPS-SRP": {
+    "elliott": 0.8135065,
+    "other_years_mean": 0.7228314285714286
+   },
+   "BPAT-PSEI": {
+    "elliott": 0.732665,
+    "other_years_mean": 0.6096437857142857
+   },
+   "MISO-PJM": {
+    "elliott": 0.5909375,
+    "other_years_mean": 0.8198606428571429
+   },
+   "BPAT-PGE": {
+    "elliott": 0.5421045,
+    "other_years_mean": 0.468259
+   }
+  }
+ }
+}

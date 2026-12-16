@@ -1,0 +1,110 @@
+{
+ "id": "accredit_bars",
+ "kind": "bars",
+ "title": "Share of installed capacity ERCOT counts for the winter peak of 2026/27",
+ "titleLines": 2,
+ "source": "Source: ERCOT, Capacity, Demand and Reserves report of December 2025 (the newest the ERW holds), unit details, via ERW (ercot_cdr_units). The capability ERCOT counts for each winter's peak, against each unit's installed MW. Planned units count only where ERCOT expects them in service by then.",
+ "rows": [
+  {
+   "label": "",
+   "value": 98.34,
+   "display": "98%",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Batteries in operation"
+  },
+  {
+   "label": "",
+   "value": 92.8,
+   "display": "93%",
+   "tone": "ink",
+   "tick": false,
+   "name": "Gas plants in operation"
+  },
+  {
+   "label": "",
+   "value": 38.11,
+   "display": "38%",
+   "tone": "mark",
+   "tick": false,
+   "name": "Batteries planned"
+  },
+  {
+   "label": "",
+   "value": 34.25,
+   "display": "34%",
+   "tone": "mark",
+   "tick": false,
+   "name": "Gas plants planned"
+  }
+ ],
+ "yMax": 110,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 25,
+   "label": "25"
+  },
+  {
+   "v": 50,
+   "label": "50"
+  },
+  {
+   "v": 75,
+   "label": "75"
+  },
+  {
+   "v": 100,
+   "label": "100%"
+  }
+ ],
+ "ref": {
+  "v": 100,
+  "label": "the full nameplate"
+ },
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "counted for the winter peak:"
+ },
+ "holdRow": 0,
+ "notes": [
+  {
+   "i": 0,
+   "dx": 30,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "batteries in operation"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q819",
+  "counted_pct": {
+   "Batteries in operation": 98.3365795375618,
+   "Gas plants in operation": 92.79681152543358,
+   "Batteries planned": 38.10871358996075,
+   "Gas plants planned": 34.25216210884013
+  }
+ }
+}

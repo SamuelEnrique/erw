@@ -2391,3 +2391,179 @@ Stills (8) and films rendered under the build lock, mended on `check_post_film.p
 **Dead in Part AM.**
 - **Failed the panel:** q723, q722, q730, q726 and q727, q733, q734, q739.
 - **Not sent:** see above.
+
+
+## Part AN: the 20 answers (q741 to q760)
+
+Questions in `questions_an.md`, written before any table was opened; answers in `answers/q741` to `q760` (CSV, Python, Stata), `answersAN.json`; route 2 `count_csv_an.py`, 242 figures, 0 differ (`count_check_an.txt`). Route 2 was committed before route 1's code was written. Refused as asked: q753 (the windows are spans of years, not times of day) and q760 (the sectors' attention index begins in October 2026). Answered in part: q742 (the interchange tables begin in July 2018), q746 (New Year's Eve 2023 was a Sunday: set against Sundays), q748 (90 days held: the autumn, not last summer), q750 (ten days held), q752 (hours, not prices), q756 (2020 and 2025 only), q758 (two snapshots a week apart).
+
+Scored for round Y38 (nine sent): q743 Elliott's swing in net imports, q744 the hours each grid took power from its neighbours, q747 the parts that peak in winter, q749 hours below freezing from Christmas to New Year's Day, q750 the forecast on the coldest days, q755 coal mines marked abandoned, q756 the metro areas that grew fastest, q758 the storage in the queues, q759 Luxembourg's December against June.
+
+## Round Y38: nothing kept
+
+- **No candidate survives R0**; the outsider stopped only for q749 and q756, and R4 alone keeps nothing.
+- **q743 (Elliott) met half the rule for the trade:** every engineer and two investors stopped, but one reader passed it on. The engineers named a fault that holds: the storm's days were a Friday, a Saturday and Christmas Day, set against weekdays.
+- **q758 (the storage queue):** every investor stopped, no engineer; two readers called the comparison unfair to California, rightly (its storage paired with solar or wind is 46 GW more).
+- **Dead:** all nine. No stills, films or review items are made for Part AN.
+
+## Part AO: the 20 answers (q761 to q780)
+
+Questions in `questions_ao.md`, written before any table was opened; answers in `answers/q761` to `q780` (CSV, Python, Stata), `answersAO.json`; route 2 `count_csv_ao.py`, 305 figures, 0 differ (`count_check_ao.txt`), with the charts' figures of q763 and q777 added to route 2 before route 1. Refused as asked: q769 and q770 (the ERW's forecasts' target days run to 16 December 2026 only) and q772 (the alert model covers June to October). Answered in part: q765, q766, q767, q768, q773, q776, q778.
+
+Scored for round Y39 (nine sent): q763 the wires between grids in Uri and Elliott, q767 yesterday's mix, q768 EIA's hourly count against its annual count, q771 Christmas week 2024 against 2019, q774 the states split among the most utilities, q776 ERCOT's price points by planned voltage, q777 the reactor below full power on the most days, q779 jobs per MW, q765 power from Canada.
+
+**Round Y39 kept three, all for the trade** (`docs/reviews/yearend-2026-12-15/round_y39.md`). The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T1 (q763): every professional stopped in every draw; three pass-ons.
+- T4 (q768): the investors stopped in two draws, every engineer in every draw; five pass-ons.
+- T10 (q777): every professional stopped in every draw; three pass-ons.
+- No outsider stopped for any of them. T7 (q774) passed R4 in three draws, with no pass-on, and R4 alone keeps nothing.
+
+**Y27 (kept, for the trade). In Elliott, MISO sent TVA more than in the same days of any other year held (q763).**
+- **Finding:** "From 19 to 29 December 2022, in Winter Storm Elliott, the Midwest's grid MISO sent the Tennessee Valley Authority 0.92 million MWh net, more than in the same days of any other year since 2018: 0.22 to 0.58 million, a mean of 0.43."
+- **The one number:** 0.92 million MWh against 0.43 million.
+- **Why now:** Elliott's fourth anniversary, 23 and 24 December; the post is set for Monday 21 December.
+- **Source line:** "Source: EIA's Hourly Electric Grid Monitor (Form EIA-930) via ERW (interchange_event_pairs). Net interchange between the two balancing authorities summed over the event's window, the same calendar hours each year, 2018 to 2025."
+- **Be careful about:**
+  - **Uri is not the finding.** Over Uri's window PJM sent MISO 2.92 million MWh, but 2.57 million in 2023 and 2.42 million in 2024 over the same days; the readers' "1.69 million either way" was a mean that mixes 2019, when the flow ran the other way (0.67 million from MISO to PJM), with 2026's 0.51 million. The post drops Uri.
+  - MISO sent TVA power in every year held; Elliott's 0.92 million is 60% above the next year (2023, 0.58 million).
+  - The window is the ERW's event window, 267 hours from 19 December, and holds Christmas in every year; the storm's worst days were 23 and 24 December (round Y38's fault on weekdays does not arise: each year is set against the same calendar hours).
+  - Net flow over the window, not the peak hour's MW (two engineers asked for the peak); EIA-930 holds the hours, and no hourly figure is given here.
+  - The pair carried the most in Elliott of the ERW's pairs of balancing authorities; four other pairs follow (AZPS-SRP 0.81 million, BPAT-PSEI 0.73, MISO-PJM 0.59, BPAT-PGE 0.54), and of them only MISO-PJM carried less than its usual.
+- **Readers:** round Y39, T1: every professional stopped in every draw; three pass-ons, all investors (their transmission teams).
+- **Charts:**
+  - `ties_run`: MISO to TVA over the same 267 hours each year 2018 to 2025, MWh, 2022 marked.
+  - `ties_bars`: the five pairs that carried the most in Elliott, the storm against the mean of the other years.
+  - **The map's measures, proposed:** (1) net imports of each grid over Elliott's window; (2) the change against its other years; (3) the number of neighbours that sent it power. None drawn: balancing authorities cross state lines, and a map of state tiles would misdraw them.
+
+**Y28 (kept, for the trade). EIA's hourly count of ERCOT's generation in 2025 came to 10.5% less than its annual count (q768).**
+- **Finding:** "Summed over 2025, EIA's hourly grid data (Form EIA-930) counts 10.5% less electricity generated in ERCOT than EIA's annual plant survey (Form EIA-923) counts for the same grid. California's grid: 8.7% less. The lower 48: 4.8% less. SPP is the one above, 3.1%. The two forms count different things."
+- **The one number:** 10.5%.
+- **Why now:** the turn of the year, when a year of hourly data is summed and set beside annual figures.
+- **Source line:** "Source: EIA's Hourly Electric Grid Monitor (Form EIA-930) and Form EIA-923 via ERW (eia_annual_crosscheck_ba). EIA-930's hourly net generation summed over 2025, less EIA-923's net generation of plants coded to the balancing authority, as a percent of EIA-923's."
+- **Be careful about:**
+  - **Not an error** (four readers). The table's own likely reason for ERCOT: EIA-930 counts what the balancing authority meters, EIA-923 each plant's own net generation, industrial generation used on site among it; or plants coded to ERCOT are scheduled into a neighbour. For SPP: plants EIA-923 codes elsewhere metered by SPP (dynamic schedules, pseudo-ties). The post gives this as likely, as the table does.
+  - One year for every grid, 2025 (three readers said the mixed years looked picked). ERCOT in 2023 and 2024: 7.5% and 7.6% less.
+  - EIA-930 lacks 48 of 2025's 8,760 hours for ERCOT, about 0.5%, part of the gap.
+  - The other ISOs in 2025: MISO 6.7% less, ISO New England 4.9%, New York 3.1%, PJM 0.5%.
+- **Readers:** round Y39, T4: the investors stopped in two draws, every engineer in every draw; five pass-ons (to analysts who sum EIA-930).
+- **Charts:**
+  - `crosscheck_bars`: the gap of each ISO and of the lower 48 in 2025, percent, from the most below to the one above.
+  - `crosscheck_years`: the gap of each ISO in 2023, 2024 and 2025, side by side.
+  - No map: the grids cross state lines.
+
+**Y29 (kept, for the trade). Waterford 3 has reported no day at full power since 16 March 2024 (q777).**
+- **Finding:** "The Waterford 3 reactor has reported no day at full power since 16 March 2024. On the days it ran in 2025 and 2026 its median was 94% of its licensed power, and it reported below full power on all 365 days of 2025: the next reactor, Clinton, 198; the median US reactor, 47."
+- **The one number:** 365 of 365 days.
+- **Why now:** the year's end, when a fleet's year is counted; Waterford 3 has reported zero since 17 October 2026 (to 15 December, the last day held).
+- **Source line:** "Source: U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, via ERW (nrc_reactor_status). Each reactor's power on the morning of each report, percent of licensed power; days below 100% in 2025."
+- **Be careful about:**
+  - **The level, not the count** (every professional): a day below 100% counts 99% and a refuelling outage alike. Waterford 3 ran at a median 100% on its running days in 2020 to 2023 and 94% in each of 2024, 2025 and 2026; in 2025 it was the one reactor of those reporting whose running median was below 100%.
+  - The morning's report, once a day; not energy over the day.
+  - No reason is in the table. Readers named Hurricane Ida: the table shows 12 days at zero in 2021; Waterford 3's long stretches at zero are of 2020, 2022 to 2024, 2025 and October to December 2026.
+  - Ranked by days at zero since 2020 it is fourth (415; Callaway 576), and by the mean shortfall fifth; the finding is about the running level.
+  - The median of 47 is over the 95 reactors reporting on 15 December 2026, one of which (Palisades) reported no day in 2025.
+- **Readers:** round Y39, T10: every professional stopped in every draw; three pass-ons (to people in nuclear operations).
+- **Charts:**
+  - `reactor_run`: Waterford 3's days at full power each year 2020 to 2026 (282, 330, 273, 276, 36, 0, 0; 2026 to 15 December).
+  - `reactor_bars`: days below full power in 2025, the five reactors with the most and the median reactor.
+  - No map: one plant.
+
+## Part AP: the 20 answers (q781 to q800)
+
+Questions in `questions_ap.md`, written before any table was opened; answers in `answers/q781` to `q800` (CSV, Python, Stata), `answersAP.json`; route 2 `count_csv_ap.py`, 405 figures, 0 differ (`count_check_ap.txt`). Route 2 was committed before route 1's code was written. Refused as asked: q794 (costs, not earnings), q797 (no state in the resource map), q798 (no links between stories), q799 (no temperature in the forecast tool's parameters). Answered in part: q784 (the seven ISO grids, 2024), q786 (output, not use), q789 (no point named), q791 (SPP and CAISO only), q792 (filing years from docket numbers), q793 (requests entered, not the queue's size).
+
+Scored for round Y40 (nine sent): q781 California's curtailment, December against April; q782 the batteries' peak hour; q783 Texas's wind against its sun; q785 Brazil's homes; q786 Ireland's biggest month; q787 Belgium between Christmas and New Year; q790 Texas's cheapest day for reserves; q795 the state split among the most grids; q788 ERCOT's four summer peaks.
+
+## Round Y40: nothing kept
+
+- **No candidate survives R0**, and no candidate was passed on by any reader (`docs/reviews/yearend-2026-12-15/round_y40.md`). The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- **q788 (ERCOT's peaks)** stopped every investor; **q787 (Belgium)** and **q795 (Florida)** every engineer. The readers' faults that hold: 2021 is not held, and the post said "seven years" beside "2018 to 2025"; Ireland's December is 20.4% above June per day, not 24%.
+- **Dead:** all nine.
+
+## Part AQ: the 20 answers (q801 to q820)
+
+- **Answers:** questions in `questions_aq.md`, written before any table was opened. Answers in `answers/q801` to `q820` (CSV, Python, Stata) and `answersAQ.json`.
+- **Route 2:** `count_csv_aq.py`, committed before route 1's code was written. 283 figures, 0 differ.
+- **Refused as asked:** q812 (the table counts no homes, and holds only panels outside net metering) and q818 (CAISO's demand table holds 56 days of June to October, 2018 to 2024).
+- **Answered in part:** q801, q802, q805, q806, q807, q808, q809, q810, q811, q813, q814, q819 and q820, each by name in route 2's header.
+- **Scored for round Y41:** q811, q815, q802, q803, q807, q816, q814, q819 and q817.
+
+## Round Y41: two kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y41.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). Both kept findings were mended by the faults the readers named.
+
+### Y30 (q807): Texas's evening spikes have nearly gone; its typical evening premium has not
+
+- **The one sentence:** In Texas, the price spikes of the evening have nearly gone, but the evening's typical premium over the rest of the day has not.
+- **The numbers** (ERCOT's real-time hub average, year to date, 4 to 9 pm against all hours):
+  - by mean: $13.36/MWh in 2026, against $82.69 in 2023;
+  - by median: $8.95, against $7.05;
+  - intervals at or above $1,000/MWh: 236 in 2023, 4 in 2026.
+- **Why now:** the year's prices to mid-December are in, and battery owners set next year's revenue cases now.
+- **Source line:** ERCOT real-time settlement point prices, hub average; ERW peak premium method.
+- **Two charts:** the run of the mean and median premium, 2015 to 2026; bars of the intervals at or above $1,000, by year.
+
+### Y31 (q819): ERCOT counts its operating batteries at 98% of nameplate for the winter peak
+
+- **The one sentence:** For the winter peak of 2026/27, Texas's grid counts its operating batteries at 98% of their nameplate, more than the 93% it counts for its operating gas plants.
+- **The numbers:**
+  - operating batteries: 15,333 MW of 15,593 MW;
+  - operating gas: 53,663 MW of 57,828 MW;
+  - in all, 24.2 GW of batteries and 54.8 GW of gas, of the 183 GW counted.
+- **Why now:** winter, and the argument over how much a short battery is worth in a long freeze.
+- **Source line:** ERCOT, Capacity, Demand and Reserves report, December 2025 (the newest the ERW holds), unit details.
+- **Two charts:** bars of the share of installed MW counted, operating and planned, batteries and gas; bars of the winter MW counted by fuel.
+
+## Part AR: the 20 answers (q821 to q840)
+
+- **Answers:** questions in `questions_ar.md`, written before any table was opened. Every table is held to late November or December 2026. Answers in `answers/q821` to `q840` (CSV, Python, Stata) and `answersAR.json`.
+- **Route 2:** `count_csv_ar.py`, committed before route 1's code was written. After the chart rows: 1,131 figures, 0 differ.
+- **Refused as asked:** none.
+- **Answered in part, each by name in route 2's header:**
+  - q823: no distillate series;
+  - q824 and q840: no December 2025 held;
+  - q825: no floor price;
+  - q827: no US gas price;
+  - q828: two grids;
+  - q832: no California series;
+  - q835: CAISO and SPP;
+  - q837: held to 29 November.
+- **Mended on a reader's fault:** q834. Its share of output had been counted over days that held no generation. Now: 7.3% on 281 days in 2026, against 4.6%.
+- **Scored for round Y42:** q821, q827, q833, q834, q830, q822, q838, q835 and q831.
+
+## Round Y42: three kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y42.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+
+### Y32 (q827): gas in Europe and Asia nearly tripled in a year
+
+- **The one sentence:** Gas in Europe cost 2.7 times as much in November 2026 as a year before, and LNG in Asia 2.6 times, though both stayed well below 2022's peak.
+- **The numbers:**
+  - Europe: $28.43 per million Btu, against $10.36;
+  - Asia: $29.16, against $11.07;
+  - Europe's highest month since 2019: $69.98, in August 2022.
+- **Why now:** winter, and the pull on American LNG.
+- **Source line:** IMF Primary Commodity Prices, monthly.
+- **Two charts:** `lngprice_run` (each month from 2019) and `lngprice_bars` (November 2025 against November 2026).
+
+### Y33 (q833): the central plains grid held back twice the wind
+
+- **The one sentence:** SPP held back 2.1 times as much wind power on 1 to 15 December 2026 as on the same days of 2025, the most for those days in 13 years, while its wind and solar output over the year rose only 11%.
+- **The numbers:**
+  - 641 thousand MWh held back, against 311 thousand;
+  - 11.6% of what the wind could have made on 1 to 14 December 2026; the 2025 share for the same days is not held.
+- **Why now:** this month, and the winter's transmission limits.
+- **Source line:** Southwest Power Pool, daily wind and solar curtailments.
+- **Two charts:** `sppwind_bars` (each year from 2014) and `sppwind_run` (day by day, 2026 against 2025).
+
+### Y34 (q830): ERCOT's West weather zone grew 31%
+
+- **The one sentence:** ERCOT's West weather zone used 31% more electricity from January to November 2026 than in 2025, and 47% more by October and November, while its Far West zone grew 2%.
+- **The numbers:**
+  - West: 14.5 TWh, against 11.1 TWh;
+  - North Central (Dallas and Fort Worth) added the most energy, 9.3 TWh;
+  - ERCOT as a whole: +4.9%.
+  - No weather adjustment.
+- **Why now:** the turn of the year, and Texas's load growth.
+- **Source line:** ERCOT, hourly native load by weather zone.
+- **Two charts:** `westzone_run` (each month, West against Far West) and `westzone_bars` (the eight zones).

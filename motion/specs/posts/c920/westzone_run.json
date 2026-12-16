@@ -1,0 +1,163 @@
+{
+ "id": "westzone_run",
+ "kind": "run",
+ "title": "Electricity used in ERCOT's West and Far West weather zones, each month of 2026 against 2025",
+ "titleLines": 2,
+ "source": "Source: ERCOT, hourly native load by weather zone, via ERW (ercot_zone_load_hourly). Electricity used, January to November (Central time), 2026 against 2025; no weather adjustment.",
+ "x": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Jan"
+  },
+  {
+   "i": 2,
+   "label": "Mar"
+  },
+  {
+   "i": 4,
+   "label": "May"
+  },
+  {
+   "i": 6,
+   "label": "Jul"
+  },
+  {
+   "i": 8,
+   "label": "Sep"
+  },
+  {
+   "i": 10,
+   "label": "Nov"
+  }
+ ],
+ "runYMin": -10,
+ "yMax": 60,
+ "yTicks": [
+  {
+   "v": -10,
+   "label": "-10%"
+  },
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 25,
+   "label": "+25%"
+  },
+  {
+   "v": 50,
+   "label": "+50% on 2025"
+  }
+ ],
+ "series": [
+  {
+   "name": "West",
+   "tone": "cardinal",
+   "values": [
+    7.733,
+    6.968,
+    25.798,
+    19.622,
+    18.267,
+    26.21,
+    35.115,
+    43.695,
+    52.237,
+    46.573,
+    47.482
+   ],
+   "nameI": 6
+  },
+  {
+   "name": "Far West",
+   "tone": "ink",
+   "values": [
+    1.994,
+    6.998,
+    8.266,
+    5.13,
+    2.678,
+    2.928,
+    0.926,
+    -0.326,
+    -0.241,
+    -2.056,
+    -1.874
+   ],
+   "nameI": 5
+  }
+ ],
+ "ticker": {
+  "prefix": "+",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "West zone,\non 2025"
+ },
+ "holdI": 10,
+ "endWords": [
+  "January to November: West +31%,",
+  "Far West +2%, all ERCOT +4.9%"
+ ],
+ "endAt": {
+  "px": 0.62,
+  "py": 0.04
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q830",
+  "month_change_pct": {
+   "WEST": {
+    "1": 7.733495151583125,
+    "2": 6.968468466204292,
+    "3": 25.797630215251523,
+    "4": 19.622300213788748,
+    "5": 18.266789809789152,
+    "6": 26.2099272010639,
+    "7": 35.114617837897754,
+    "8": 43.69469405270034,
+    "9": 52.2369203352431,
+    "10": 46.57321881343144,
+    "11": 47.48227124419919
+   },
+   "FWEST": {
+    "1": 1.9939880862761994,
+    "2": 6.9978653682889025,
+    "3": 8.265753850034852,
+    "4": 5.129655012145262,
+    "5": 2.678093176375018,
+    "6": 2.927776042551855,
+    "7": 0.9262826329247353,
+    "8": -0.32645353988880466,
+    "9": -0.24085303401855107,
+    "10": -2.055576091973199,
+    "11": -1.8743480637074872
+   }
+  }
+ }
+}

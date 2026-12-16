@@ -1,0 +1,154 @@
+{
+ "id": "westzone_bars",
+ "kind": "bars",
+ "title": "Electricity used in ERCOT's eight weather zones, January to November 2026 against 2025",
+ "titleLines": 2,
+ "source": "Source: ERCOT, hourly native load by weather zone, via ERW (ercot_zone_load_hourly). Electricity used, January to November (Central time), 2026 against 2025; no weather adjustment. North Central (Dallas and Fort Worth) added the most energy, 9.3 TWh.",
+ "rows": [
+  {
+   "label": "",
+   "value": 30.659,
+   "display": "+31%",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "West"
+  },
+  {
+   "label": "",
+   "value": 7.67,
+   "display": "+8%",
+   "tone": "ink",
+   "tick": false,
+   "name": "South"
+  },
+  {
+   "label": "",
+   "value": 7.502,
+   "display": "+8%",
+   "tone": "ink",
+   "tick": false,
+   "name": "North Central"
+  },
+  {
+   "label": "",
+   "value": 5.008,
+   "display": "+5%",
+   "tone": "ink",
+   "tick": false,
+   "name": "East"
+  },
+  {
+   "label": "",
+   "value": 4.073,
+   "display": "+4%",
+   "tone": "ink",
+   "tick": false,
+   "name": "South Central"
+  },
+  {
+   "label": "",
+   "value": 2.077,
+   "display": "+2%",
+   "tone": "mark",
+   "tick": false,
+   "name": "Far West"
+  },
+  {
+   "label": "",
+   "value": 1.838,
+   "display": "+2%",
+   "tone": "ink",
+   "tick": false,
+   "name": "Coast"
+  },
+  {
+   "label": "",
+   "value": -3.886,
+   "display": "-4%",
+   "tone": "ink",
+   "tick": false,
+   "name": "North"
+  }
+ ],
+ "barYMin": -5,
+ "yMax": 35,
+ "yTicks": [
+  {
+   "v": -5,
+   "label": "-5%"
+  },
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "+10%"
+  },
+  {
+   "v": 20,
+   "label": "+20%"
+  },
+  {
+   "v": 30,
+   "label": "+30% on 2025"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "change on 2025:"
+ },
+ "holdRow": 0,
+ "notes": [
+  {
+   "i": 0,
+   "dx": 30,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "West"
+   ]
+  },
+  {
+   "i": 5,
+   "dx": 0,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "Far West"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q830",
+  "change_pct": {
+   "WEST": 30.658819634424272,
+   "SOUTH": 7.669871747794432,
+   "NCENT": 7.501711710541281,
+   "EAST": 5.007743824863198,
+   "SCENT": 4.072856674071712,
+   "FWEST": 2.076712907447731,
+   "COAST": 1.8380632827842858,
+   "NORTH": -3.885716566115216
+  }
+ }
+}

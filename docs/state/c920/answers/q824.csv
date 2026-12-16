@@ -1,0 +1,23 @@
+# Chain 920, q824: In the first two weeks of December 2026, which of the country's large grids used the most more power than in the same days of 2025?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
+# Careful: In part: eia930_all_demand holds 26 August to 15 December 2026 only, so no December 2025. EIA-930 hourly demand, MW: the mean of the hours held from 1 to 15 December 2026 (UTC days) against 1 to 15 November 2026, for the seven ISO grids and the lower 48.
+# eia930_all_demand: Rebuilt from the ERW archive by warehouse/archive/restore.py through the session 29 map (warehouse/metadata/table_migrations.csv), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia930_all_demand: Retrieved: 20261216T080357Z (UTC), the newest retrieval of its members (eia930_us48_demand); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.
+# eia930_all_demand: Source: eia:electricity/rto/region-data Form EIA-930, Hourly Electric Grid Monitor: hourly demand, day-ahead demand forecast, net generation and interchange by balancing authority, https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_all_demand,eia930:CISO,demand_mw_mean_1_to_15_december,2026-12-01T00:00:00Z,26000.955555555556,dec_mean,CISO
+eia930_all_demand,eia930:CISO,demand_mw_mean_1_to_15_november,2026-11-01T00:00:00Z,24621.61858974359,nov_mean,CISO
+eia930_all_demand,eia930:ERCO,demand_mw_mean_1_to_15_december,2026-12-01T00:00:00Z,52055.60555555556,dec_mean,ERCO
+eia930_all_demand,eia930:ERCO,demand_mw_mean_1_to_15_november,2026-11-01T00:00:00Z,50624.78888888889,nov_mean,ERCO
+eia930_all_demand,eia930:ISNE,demand_mw_mean_1_to_15_december,2026-12-01T00:00:00Z,13178.33888888889,dec_mean,ISNE
+eia930_all_demand,eia930:ISNE,demand_mw_mean_1_to_15_november,2026-11-01T00:00:00Z,12061.158333333333,nov_mean,ISNE
+eia930_all_demand,eia930:MISO,demand_mw_mean_1_to_15_december,2026-12-01T00:00:00Z,74727.21388888889,dec_mean,MISO
+eia930_all_demand,eia930:MISO,demand_mw_mean_1_to_15_november,2026-11-01T00:00:00Z,69874.46111111112,nov_mean,MISO
+eia930_all_demand,eia930:NYIS,demand_mw_mean_1_to_15_december,2026-12-01T00:00:00Z,16240.680555555555,dec_mean,NYIS
+eia930_all_demand,eia930:NYIS,demand_mw_mean_1_to_15_november,2026-11-01T00:00:00Z,15187.880555555555,nov_mean,NYIS
+eia930_all_demand,eia930:PJM,demand_mw_mean_1_to_15_december,2026-12-01T00:00:00Z,96068.07222222222,dec_mean,PJM
+eia930_all_demand,eia930:PJM,demand_mw_mean_1_to_15_november,2026-11-01T00:00:00Z,88789.92948717948,nov_mean,PJM
+eia930_all_demand,eia930:SWPP,demand_mw_mean_1_to_15_december,2026-12-01T00:00:00Z,33247.180555555555,dec_mean,SWPP
+eia930_all_demand,eia930:SWPP,demand_mw_mean_1_to_15_november,2026-11-01T00:00:00Z,30893.608974358973,nov_mean,SWPP
+eia930_all_demand,eia930:US48,demand_mw_mean_1_to_15_december,2026-12-01T00:00:00Z,476259.13333333336,dec_mean,US48
+eia930_all_demand,eia930:US48,demand_mw_mean_1_to_15_november,2026-11-01T00:00:00Z,443531.2638888889,nov_mean,US48

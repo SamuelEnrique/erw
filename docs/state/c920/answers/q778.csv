@@ -1,0 +1,99 @@
+# Chain 920, q778: Which state is home to the most of the energy companies the ERW lists, and of what kind are they?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
+# Careful: Answered in part: the location field is written as found (a state, a country, a city, 'not disclosed' or blank); a state is counted only where the field is a two-letter state code alone, and the most frequent location of any kind is given beside it. Most of the companies come from the deal tracker's deals, and their location is where a deal is.
+# energy_companies: Retrieved: 20261214T155955Z (UTC) by warehouse/companies/seed_from_deals.py (deal rows) and warehouse/thesis/build.py (researched rows)
+# energy_companies: Source: erw:thesis_builder (public web sources, each row's sources column); erw:energy_deals (the deals' stories).
+table,entity,variable,ts_utc,value,role,label
+energy_companies,Canada,companies,2026-12-14T00:00:00Z,14.0,n,Canada
+energy_companies,TX,companies,2026-12-14T00:00:00Z,12.0,n,TX
+energy_companies,United States,companies,2026-12-14T00:00:00Z,12.0,n,United States
+energy_companies,US,companies,2026-12-14T00:00:00Z,11.0,n,US
+energy_companies,Brazil,companies,2026-12-14T00:00:00Z,8.0,n,Brazil
+energy_companies,India,companies,2026-12-14T00:00:00Z,8.0,n,India
+energy_companies,Australia,companies,2026-12-14T00:00:00Z,7.0,n,Australia
+energy_companies,IN,companies,2026-12-14T00:00:00Z,7.0,n,IN
+energy_companies,LA,companies,2026-12-14T00:00:00Z,7.0,n,LA
+energy_companies,Mozambique,companies,2026-12-14T00:00:00Z,6.0,n,Mozambique
+energy_companies,Saudi Arabia,companies,2026-12-14T00:00:00Z,4.0,n,Saudi Arabia
+energy_companies,Bahamas,companies,2026-12-14T00:00:00Z,4.0,n,Bahamas
+energy_companies,Japan,companies,2026-12-14T00:00:00Z,4.0,n,Japan
+energy_companies,Azerbaijan,companies,2026-12-14T00:00:00Z,3.0,n,Azerbaijan
+energy_companies,Egypt,companies,2026-12-14T00:00:00Z,3.0,n,Egypt
+energy_companies,Malaysia,companies,2026-12-14T00:00:00Z,3.0,n,Malaysia
+energy_companies,"WV, United States",companies,2026-12-14T00:00:00Z,3.0,n,"WV, United States"
+energy_companies,Germany,companies,2026-12-14T00:00:00Z,3.0,n,Germany
+energy_companies,UK,companies,2026-12-14T00:00:00Z,3.0,n,UK
+energy_companies,Norway,companies,2026-12-14T00:00:00Z,3.0,n,Norway
+energy_companies,PA,companies,2026-12-14T00:00:00Z,2.0,n,PA
+energy_companies,"Houston, Texas",companies,2026-12-14T00:00:00Z,2.0,n,"Houston, Texas"
+energy_companies,AK,companies,2026-12-14T00:00:00Z,2.0,n,AK
+energy_companies,Zambia,companies,2026-12-14T00:00:00Z,2.0,n,Zambia
+energy_companies,UT,companies,2026-12-14T00:00:00Z,2.0,n,UT
+energy_companies,South Korea,companies,2026-12-14T00:00:00Z,2.0,n,South Korea
+energy_companies,CA,companies,2026-12-14T00:00:00Z,2.0,n,CA
+energy_companies,NC,companies,2026-12-14T00:00:00Z,2.0,n,NC
+energy_companies,UAE,companies,2026-12-14T00:00:00Z,2.0,n,UAE
+energy_companies,OH,companies,2026-12-14T00:00:00Z,2.0,n,OH
+energy_companies,NV,companies,2026-12-14T00:00:00Z,2.0,n,NV
+energy_companies,Iraq,companies,2026-12-14T00:00:00Z,2.0,n,Iraq
+energy_companies,AZ,companies,2026-12-14T00:00:00Z,2.0,n,AZ
+energy_companies,VA; WV,companies,2026-12-14T00:00:00Z,1.0,n,VA; WV
+energy_companies,Venezuela,companies,2026-12-14T00:00:00Z,1.0,n,Venezuela
+energy_companies,VA,companies,2026-12-14T00:00:00Z,1.0,n,VA
+energy_companies,WY,companies,2026-12-14T00:00:00Z,1.0,n,WY
+energy_companies,IN; MD; Spain,companies,2026-12-14T00:00:00Z,1.0,n,IN; MD; Spain
+energy_companies,OH; TX,companies,2026-12-14T00:00:00Z,1.0,n,OH; TX
+energy_companies,Australia; India,companies,2026-12-14T00:00:00Z,1.0,n,Australia; India
+energy_companies,IN; WY,companies,2026-12-14T00:00:00Z,1.0,n,IN; WY
+energy_companies,Nigeria,companies,2026-12-14T00:00:00Z,1.0,n,Nigeria
+energy_companies,Japan; KY,companies,2026-12-14T00:00:00Z,1.0,n,Japan; KY
+energy_companies,"Austin, Texas",companies,2026-12-14T00:00:00Z,1.0,n,"Austin, Texas"
+energy_companies,MN,companies,2026-12-14T00:00:00Z,1.0,n,MN
+energy_companies,US; VT,companies,2026-12-14T00:00:00Z,1.0,n,US; VT
+energy_companies,Brazil; UK; US,companies,2026-12-14T00:00:00Z,1.0,n,Brazil; UK; US
+energy_companies,AL,companies,2026-12-14T00:00:00Z,1.0,n,AL
+energy_companies,"Canada, per its Canada Growth Fund link",companies,2026-12-14T00:00:00Z,1.0,n,"Canada, per its Canada Growth Fund link"
+energy_companies,VT,companies,2026-12-14T00:00:00Z,1.0,n,VT
+energy_companies,Brazil; United States,companies,2026-12-14T00:00:00Z,1.0,n,Brazil; United States
+energy_companies,Azerbaijan; Iraq,companies,2026-12-14T00:00:00Z,1.0,n,Azerbaijan; Iraq
+energy_companies,Australia; United States,companies,2026-12-14T00:00:00Z,1.0,n,Australia; United States
+energy_companies,"Durham, North Carolina",companies,2026-12-14T00:00:00Z,1.0,n,"Durham, North Carolina"
+energy_companies,Indonesia; Malaysia; Mozambique; Pakistan; United States,companies,2026-12-14T00:00:00Z,1.0,n,Indonesia; Malaysia; Mozambique; Pakistan; United States
+energy_companies,Finland; IL; KY; NV; OK; TX; UT; WY,companies,2026-12-14T00:00:00Z,1.0,n,Finland; IL; KY; NV; OK; TX; UT; WY
+energy_companies,LA; PA; United States,companies,2026-12-14T00:00:00Z,1.0,n,LA; PA; United States
+energy_companies,Kenya,companies,2026-12-14T00:00:00Z,1.0,n,Kenya
+energy_companies,Turkey,companies,2026-12-14T00:00:00Z,1.0,n,Turkey
+energy_companies,MD,companies,2026-12-14T00:00:00Z,1.0,n,MD
+energy_companies,Angola; TX; United States; Venezuela,companies,2026-12-14T00:00:00Z,1.0,n,Angola; TX; United States; Venezuela
+energy_companies,Indonesia,companies,2026-12-14T00:00:00Z,1.0,n,Indonesia
+energy_companies,OK,companies,2026-12-14T00:00:00Z,1.0,n,OK
+energy_companies,"Oxford, Oxfordshire, United Kingdom",companies,2026-12-14T00:00:00Z,1.0,n,"Oxford, Oxfordshire, United Kingdom"
+energy_companies,"Cupertino, California",companies,2026-12-14T00:00:00Z,1.0,n,"Cupertino, California"
+energy_companies,"Dublin, Ireland",companies,2026-12-14T00:00:00Z,1.0,n,"Dublin, Ireland"
+energy_companies,TN,companies,2026-12-14T00:00:00Z,1.0,n,TN
+energy_companies,Canada; US; United States,companies,2026-12-14T00:00:00Z,1.0,n,Canada; US; United States
+energy_companies,China,companies,2026-12-14T00:00:00Z,1.0,n,China
+energy_companies,IN; Japan; NC; TX,companies,2026-12-14T00:00:00Z,1.0,n,IN; Japan; NC; TX
+energy_companies,France,companies,2026-12-14T00:00:00Z,1.0,n,France
+energy_companies,"Birmingham, United Kingdom",companies,2026-12-14T00:00:00Z,1.0,n,"Birmingham, United Kingdom"
+energy_companies,IA,companies,2026-12-14T00:00:00Z,1.0,n,IA
+energy_companies,Germany; Malaysia,companies,2026-12-14T00:00:00Z,1.0,n,Germany; Malaysia
+energy_companies,India; Japan; Malaysia; TX,companies,2026-12-14T00:00:00Z,1.0,n,India; Japan; Malaysia; TX
+energy_companies,MI; TX,companies,2026-12-14T00:00:00Z,1.0,n,MI; TX
+energy_companies,Japan; US,companies,2026-12-14T00:00:00Z,1.0,n,Japan; US
+energy_companies,Qatar,companies,2026-12-14T00:00:00Z,1.0,n,Qatar
+energy_companies,Guyana; Malaysia,companies,2026-12-14T00:00:00Z,1.0,n,Guyana; Malaysia
+energy_companies,Guyana; Japan; Qatar; United States,companies,2026-12-14T00:00:00Z,1.0,n,Guyana; Japan; Qatar; United States
+energy_companies,Poland,companies,2026-12-14T00:00:00Z,1.0,n,Poland
+energy_companies,Houston,companies,2026-12-14T00:00:00Z,1.0,n,Houston
+energy_companies,MI,companies,2026-12-14T00:00:00Z,1.0,n,MI
+energy_companies,Poland; UK,companies,2026-12-14T00:00:00Z,1.0,n,Poland; UK
+energy_companies,Angola; United States,companies,2026-12-14T00:00:00Z,1.0,n,Angola; United States
+energy_companies,France; Japan,companies,2026-12-14T00:00:00Z,1.0,n,France; Japan
+energy_companies,KY,companies,2026-12-14T00:00:00Z,1.0,n,KY
+energy_companies,Azerbaijan; China; Guyana; Mozambique; Namibia; Nigeria; TX; US; United States,companies,2026-12-14T00:00:00Z,1.0,n,Azerbaijan; China; Guyana; Mozambique; Namibia; Nigeria; TX; US; United States
+energy_companies,"San Francisco, California",companies,2026-12-14T00:00:00Z,1.0,n,"San Francisco, California"
+energy_companies,Colombia,companies,2026-12-14T00:00:00Z,1.0,n,Colombia
+energy_companies,"Palo Alto, California",companies,2026-12-14T00:00:00Z,1.0,n,"Palo Alto, California"
+energy_companies,Argentina,companies,2026-12-14T00:00:00Z,1.0,n,Argentina
+energy_companies,"Salt Lake City, Utah",companies,2026-12-14T00:00:00Z,1.0,n,"Salt Lake City, Utah"

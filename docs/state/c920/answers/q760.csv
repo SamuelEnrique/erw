@@ -1,0 +1,6 @@
+# Chain 920, q760: Which energy stories drew the most attention in the weeks of December held?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: Refused as asked: the sectors' weekly attention index (attention:<sector>:all) is held from October 2026 only, so no December week of any sector is held.
+# attention_index_weekly: Retrieved: 20261106T205223Z (UTC) by warehouse/derived/attention_index.py
+# attention_index_weekly: File holds 1785 rows, one snapshot; the previous file held 1785 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label

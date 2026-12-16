@@ -1,0 +1,178 @@
+# Chain 920, q825: At California's newest carbon allowance auction, how far above the floor price did allowances sell, and how much of what was offered sold, against the same auction a year earlier?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
+# Careful: In part: the table holds no floor (reserve) price. CARB's quarterly auction results, the current-vintage auction: the settlement price (USD per allowance, a metric ton of CO2), the allowances offered and sold; November 2026 against November 2025.
+# carb_auction_allowance_prices: Retrieved: 20261216T183930Z (UTC) by warehouse/connectors/carbon_auctions.py
+# carb_auction_allowance_prices: Source: carb:auction-results-summary California Air Resources Board, Summary of Joint Auction Settlement Prices and Results (PDF, Last updated November 2026; linked from https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/auction-information), https://ww2.arb.ca.gov/sites/default/files/2020-08/results_summary.pdf
+# carb_auction_allowance_prices: File holds 342 rows, 2012-11-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 342 rows: 0 new, 342 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2012-11-01T00:00:00Z,23126110.0,allowances_offered,Auction #1
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2013-02-01T00:00:00Z,12924822.0,allowances_offered,Auction #2
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2013-05-01T00:00:00Z,14522048.0,allowances_offered,Auction #3
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2013-08-01T00:00:00Z,13865422.0,allowances_offered,Auction #4
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2013-11-01T00:00:00Z,16614526.0,allowances_offered,Auction #5
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2014-02-01T00:00:00Z,19538695.0,allowances_offered,Auction #6
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2014-05-01T00:00:00Z,16947080.0,allowances_offered,Auction #7
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2014-08-01T00:00:00Z,22473043.0,allowances_offered,Auction #8
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2014-11-01T00:00:00Z,23070987.0,allowances_offered,Joint Auction #1
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2015-02-01T00:00:00Z,73610528.0,allowances_offered,Joint Auction #2
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2015-05-01T00:00:00Z,76931627.0,allowances_offered,Joint Auction #3
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2015-08-01T00:00:00Z,73429360.0,allowances_offered,Joint Auction #4
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2015-11-01T00:00:00Z,75113008.0,allowances_offered,Joint Auction #5
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2016-02-01T00:00:00Z,71555827.0,allowances_offered,Joint Auction #6
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2016-05-01T00:00:00Z,67675951.0,allowances_offered,Joint Auction #7
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2016-08-01T00:00:00Z,86278410.0,allowances_offered,Joint Auction #8
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2016-11-01T00:00:00Z,87069495.0,allowances_offered,Joint Auction #9
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2017-02-01T00:00:00Z,65104273.0,allowances_offered,Joint Auction #10
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2017-05-01T00:00:00Z,75311960.0,allowances_offered,Joint Auction #11
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2017-08-01T00:00:00Z,63887833.0,allowances_offered,Joint Auction #12
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2017-11-01T00:00:00Z,79548286.0,allowances_offered,Joint Auction #13
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2018-02-01T00:00:00Z,98215920.0,allowances_offered,Joint Auction #14
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2018-05-01T00:00:00Z,90587738.0,allowances_offered,Joint Auction #15
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2018-08-01T00:00:00Z,79421265.0,allowances_offered,Joint Auction #16
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2018-11-01T00:00:00Z,78825717.0,allowances_offered,Joint Auction #17
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2019-02-01T00:00:00Z,80847404.0,allowances_offered,Joint Auction #18
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2019-05-01T00:00:00Z,66321122.0,allowances_offered,Joint Auction #19
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2019-08-01T00:00:00Z,66289515.0,allowances_offered,Joint Auction #20
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2019-11-01T00:00:00Z,67435661.0,allowances_offered,Joint Auction #21
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2020-02-01T00:00:00Z,57090077.0,allowances_offered,Joint Auction #22
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2020-05-01T00:00:00Z,57540731.0,allowances_offered,Joint Auction #23
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2020-08-01T00:00:00Z,59250484.0,allowances_offered,Joint Auction #24
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2020-11-01T00:00:00Z,56366432.0,allowances_offered,Joint Auction #25
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2021-02-01T00:00:00Z,54773607.0,allowances_offered,Joint Auction #26
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2021-05-01T00:00:00Z,71647138.0,allowances_offered,Joint Auction #27
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2021-08-01T00:00:00Z,71261536.0,allowances_offered,Joint Auction #28
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2021-11-01T00:00:00Z,68598217.0,allowances_offered,Joint Auction #29
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2022-02-01T00:00:00Z,58527697.0,allowances_offered,Joint Auction #30
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2022-05-01T00:00:00Z,58331300.0,allowances_offered,Joint Auction #31
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2022-08-01T00:00:00Z,56956085.0,allowances_offered,Joint Auction #32
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2022-11-01T00:00:00Z,58020854.0,allowances_offered,Joint Auction #33
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2023-02-01T00:00:00Z,56395720.0,allowances_offered,Joint Auction #34
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2023-05-01T00:00:00Z,56084237.0,allowances_offered,Joint Auction #35
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2023-08-01T00:00:00Z,55760384.0,allowances_offered,Joint Auction #36
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2023-11-01T00:00:00Z,57617565.0,allowances_offered,Joint Auction #37
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2024-02-01T00:00:00Z,51216056.0,allowances_offered,Joint Auction #38
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2024-05-01T00:00:00Z,51589488.0,allowances_offered,Joint Auction #39
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2024-08-01T00:00:00Z,51179715.0,allowances_offered,Joint Auction #40
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2024-11-01T00:00:00Z,52629612.0,allowances_offered,Joint Auction #41
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2025-02-01T00:00:00Z,51466028.0,allowances_offered,Joint Auction #42
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2025-05-01T00:00:00Z,51069285.0,allowances_offered,Joint Auction #43
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2025-08-01T00:00:00Z,51883970.0,allowances_offered,Joint Auction #44
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2025-11-01T00:00:00Z,51253305.0,allowances_offered,Joint Auction #45
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2026-02-01T00:00:00Z,54975757.0,allowances_offered,Joint Auction #46
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2026-05-01T00:00:00Z,49647415.0,allowances_offered,Joint Auction #47
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2026-08-01T00:00:00Z,49016180.0,allowances_offered,Joint Auction #48
+carb_auction_allowance_prices,carb:current_auction,allowances_offered,2026-11-01T00:00:00Z,49359205.0,allowances_offered,Joint Auction #49
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2012-11-01T00:00:00Z,23126110.0,allowances_sold,Auction #1
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2013-02-01T00:00:00Z,12924822.0,allowances_sold,Auction #2
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2013-05-01T00:00:00Z,14522048.0,allowances_sold,Auction #3
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2013-08-01T00:00:00Z,13865422.0,allowances_sold,Auction #4
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2013-11-01T00:00:00Z,16614526.0,allowances_sold,Auction #5
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2014-02-01T00:00:00Z,19538695.0,allowances_sold,Auction #6
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2014-05-01T00:00:00Z,16947080.0,allowances_sold,Auction #7
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2014-08-01T00:00:00Z,22473043.0,allowances_sold,Auction #8
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2014-11-01T00:00:00Z,23070987.0,allowances_sold,Joint Auction #1
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2015-02-01T00:00:00Z,73610528.0,allowances_sold,Joint Auction #2
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2015-05-01T00:00:00Z,76931627.0,allowances_sold,Joint Auction #3
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2015-08-01T00:00:00Z,73429360.0,allowances_sold,Joint Auction #4
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2015-11-01T00:00:00Z,75113008.0,allowances_sold,Joint Auction #5
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2016-02-01T00:00:00Z,68026000.0,allowances_sold,Joint Auction #6
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2016-05-01T00:00:00Z,7260000.0,allowances_sold,Joint Auction #7
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2016-08-01T00:00:00Z,30021000.0,allowances_sold,Joint Auction #8
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2016-11-01T00:00:00Z,76960000.0,allowances_sold,Joint Auction #9
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2017-02-01T00:00:00Z,11673000.0,allowances_sold,Joint Auction #10
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2017-05-01T00:00:00Z,75311960.0,allowances_sold,Joint Auction #11
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2017-08-01T00:00:00Z,63887833.0,allowances_sold,Joint Auction #12
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2017-11-01T00:00:00Z,79548286.0,allowances_sold,Joint Auction #13
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2018-02-01T00:00:00Z,98215920.0,allowances_sold,Joint Auction #14
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2018-05-01T00:00:00Z,90587738.0,allowances_sold,Joint Auction #15
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2018-08-01T00:00:00Z,79421265.0,allowances_sold,Joint Auction #16
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2018-11-01T00:00:00Z,78825717.0,allowances_sold,Joint Auction #17
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2019-02-01T00:00:00Z,80847404.0,allowances_sold,Joint Auction #18
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2019-05-01T00:00:00Z,66321122.0,allowances_sold,Joint Auction #19
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2019-08-01T00:00:00Z,66289515.0,allowances_sold,Joint Auction #20
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2019-11-01T00:00:00Z,67435661.0,allowances_sold,Joint Auction #21
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2020-02-01T00:00:00Z,57090077.0,allowances_sold,Joint Auction #22
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2020-05-01T00:00:00Z,21161000.0,allowances_sold,Joint Auction #23
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2020-08-01T00:00:00Z,52627000.0,allowances_sold,Joint Auction #24
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2020-11-01T00:00:00Z,56366432.0,allowances_sold,Joint Auction #25
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2021-02-01T00:00:00Z,54773607.0,allowances_sold,Joint Auction #26
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2021-05-01T00:00:00Z,71647138.0,allowances_sold,Joint Auction #27
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2021-08-01T00:00:00Z,71261536.0,allowances_sold,Joint Auction #28
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2021-11-01T00:00:00Z,68598217.0,allowances_sold,Joint Auction #29
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2022-02-01T00:00:00Z,58527697.0,allowances_sold,Joint Auction #30
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2022-05-01T00:00:00Z,58331300.0,allowances_sold,Joint Auction #31
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2022-08-01T00:00:00Z,56956085.0,allowances_sold,Joint Auction #32
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2022-11-01T00:00:00Z,58020854.0,allowances_sold,Joint Auction #33
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2023-02-01T00:00:00Z,56395720.0,allowances_sold,Joint Auction #34
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2023-05-01T00:00:00Z,56084237.0,allowances_sold,Joint Auction #35
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2023-08-01T00:00:00Z,55760384.0,allowances_sold,Joint Auction #36
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2023-11-01T00:00:00Z,57617565.0,allowances_sold,Joint Auction #37
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2024-02-01T00:00:00Z,51216056.0,allowances_sold,Joint Auction #38
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2024-05-01T00:00:00Z,51589488.0,allowances_sold,Joint Auction #39
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2024-08-01T00:00:00Z,51179715.0,allowances_sold,Joint Auction #40
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2024-11-01T00:00:00Z,52629612.0,allowances_sold,Joint Auction #41
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2025-02-01T00:00:00Z,51466028.0,allowances_sold,Joint Auction #42
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2025-05-01T00:00:00Z,43865000.0,allowances_sold,Joint Auction #43
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2025-08-01T00:00:00Z,51883970.0,allowances_sold,Joint Auction #44
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2025-11-01T00:00:00Z,51253305.0,allowances_sold,Joint Auction #45
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2026-02-01T00:00:00Z,54975757.0,allowances_sold,Joint Auction #46
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2026-05-01T00:00:00Z,49647415.0,allowances_sold,Joint Auction #47
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2026-08-01T00:00:00Z,49016180.0,allowances_sold,Joint Auction #48
+carb_auction_allowance_prices,carb:current_auction,allowances_sold,2026-11-01T00:00:00Z,49359205.0,allowances_sold,Joint Auction #49
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2012-11-01T00:00:00Z,10.09,settlement_price,Auction #1
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2013-02-01T00:00:00Z,13.62,settlement_price,Auction #2
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2013-05-01T00:00:00Z,14.0,settlement_price,Auction #3
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2013-08-01T00:00:00Z,12.22,settlement_price,Auction #4
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2013-11-01T00:00:00Z,11.48,settlement_price,Auction #5
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2014-02-01T00:00:00Z,11.48,settlement_price,Auction #6
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2014-05-01T00:00:00Z,11.5,settlement_price,Auction #7
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2014-08-01T00:00:00Z,11.5,settlement_price,Auction #8
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2014-11-01T00:00:00Z,12.1,settlement_price,Joint Auction #1
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2015-02-01T00:00:00Z,12.21,settlement_price,Joint Auction #2
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2015-05-01T00:00:00Z,12.29,settlement_price,Joint Auction #3
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2015-08-01T00:00:00Z,12.52,settlement_price,Joint Auction #4
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2015-11-01T00:00:00Z,12.73,settlement_price,Joint Auction #5
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2016-02-01T00:00:00Z,12.73,settlement_price,Joint Auction #6
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2016-05-01T00:00:00Z,12.73,settlement_price,Joint Auction #7
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2016-08-01T00:00:00Z,12.73,settlement_price,Joint Auction #8
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2016-11-01T00:00:00Z,12.73,settlement_price,Joint Auction #9
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2017-02-01T00:00:00Z,13.57,settlement_price,Joint Auction #10
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2017-05-01T00:00:00Z,13.8,settlement_price,Joint Auction #11
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2017-08-01T00:00:00Z,14.75,settlement_price,Joint Auction #12
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2017-11-01T00:00:00Z,15.06,settlement_price,Joint Auction #13
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2018-02-01T00:00:00Z,14.61,settlement_price,Joint Auction #14
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2018-05-01T00:00:00Z,14.65,settlement_price,Joint Auction #15
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2018-08-01T00:00:00Z,15.05,settlement_price,Joint Auction #16
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2018-11-01T00:00:00Z,15.31,settlement_price,Joint Auction #17
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2019-02-01T00:00:00Z,15.73,settlement_price,Joint Auction #18
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2019-05-01T00:00:00Z,17.45,settlement_price,Joint Auction #19
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2019-08-01T00:00:00Z,17.16,settlement_price,Joint Auction #20
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2019-11-01T00:00:00Z,17.0,settlement_price,Joint Auction #21
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2020-02-01T00:00:00Z,17.87,settlement_price,Joint Auction #22
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2020-05-01T00:00:00Z,16.68,settlement_price,Joint Auction #23
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2020-08-01T00:00:00Z,16.68,settlement_price,Joint Auction #24
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2020-11-01T00:00:00Z,16.93,settlement_price,Joint Auction #25
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2021-02-01T00:00:00Z,17.8,settlement_price,Joint Auction #26
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2021-05-01T00:00:00Z,18.8,settlement_price,Joint Auction #27
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2021-08-01T00:00:00Z,23.3,settlement_price,Joint Auction #28
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2021-11-01T00:00:00Z,28.26,settlement_price,Joint Auction #29
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2022-02-01T00:00:00Z,29.15,settlement_price,Joint Auction #30
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2022-05-01T00:00:00Z,30.85,settlement_price,Joint Auction #31
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2022-08-01T00:00:00Z,27.0,settlement_price,Joint Auction #32
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2022-11-01T00:00:00Z,26.8,settlement_price,Joint Auction #33
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2023-02-01T00:00:00Z,27.85,settlement_price,Joint Auction #34
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2023-05-01T00:00:00Z,30.33,settlement_price,Joint Auction #35
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2023-08-01T00:00:00Z,35.2,settlement_price,Joint Auction #36
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2023-11-01T00:00:00Z,38.73,settlement_price,Joint Auction #37
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2024-02-01T00:00:00Z,41.76,settlement_price,Joint Auction #38
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2024-05-01T00:00:00Z,37.02,settlement_price,Joint Auction #39
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2024-08-01T00:00:00Z,30.24,settlement_price,Joint Auction #40
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2024-11-01T00:00:00Z,31.91,settlement_price,Joint Auction #41
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2025-02-01T00:00:00Z,29.27,settlement_price,Joint Auction #42
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2025-05-01T00:00:00Z,25.87,settlement_price,Joint Auction #43
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2025-08-01T00:00:00Z,28.76,settlement_price,Joint Auction #44
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2025-11-01T00:00:00Z,28.32,settlement_price,Joint Auction #45
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2026-02-01T00:00:00Z,27.94,settlement_price,Joint Auction #46
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2026-05-01T00:00:00Z,28.81,settlement_price,Joint Auction #47
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2026-08-01T00:00:00Z,32.48,settlement_price,Joint Auction #48
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2026-11-01T00:00:00Z,32.88,settlement_price,Joint Auction #49

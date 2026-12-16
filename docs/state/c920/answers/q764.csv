@@ -1,0 +1,69 @@
+# Chain 920, q764: Which grid trades power with the most neighbours, and how many of its neighbours are across the border in Canada or Mexico?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
+# Careful: 2025, the latest whole year: a partner counts when the gross exchange with it over the year is above zero. Canada's grids in EIA-930: AESO, BCHA, HQT, IESO, MHEB, NBSO and SPC; Mexico's: CEN.
+# ba_trade_partners: Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py
+# ba_trade_partners: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md
+# ba_trade_partners: File holds 5989 rows, one build; rebuilt whole by each run.
+table,entity,variable,ts_utc,value,role,label
+ba_trade_partners,AECI,trading_partners_2025,2025-01-01T00:00:00Z,5.0,n,AECI
+ba_trade_partners,AVA,trading_partners_2025,2025-01-01T00:00:00Z,6.0,n,AVA
+ba_trade_partners,AVRN,trading_partners_2025,2025-01-01T00:00:00Z,2.0,n,AVRN
+ba_trade_partners,AZPS,trading_partners_2025,2025-01-01T00:00:00Z,9.0,n,AZPS
+ba_trade_partners,BANC,trading_partners_2025,2025-01-01T00:00:00Z,3.0,n,BANC
+ba_trade_partners,BPAT,trading_partners_2025,2025-01-01T00:00:00Z,18.0,n,BPAT
+ba_trade_partners,CHPD,trading_partners_2025,2025-01-01T00:00:00Z,4.0,n,CHPD
+ba_trade_partners,CISO,trading_partners_2025,2025-01-01T00:00:00Z,11.0,n,CISO
+ba_trade_partners,CPLE,trading_partners_2025,2025-01-01T00:00:00Z,5.0,n,CPLE
+ba_trade_partners,CPLW,trading_partners_2025,2025-01-01T00:00:00Z,3.0,n,CPLW
+ba_trade_partners,DEAA,trading_partners_2025,2025-01-01T00:00:00Z,1.0,n,DEAA
+ba_trade_partners,DOPD,trading_partners_2025,2025-01-01T00:00:00Z,2.0,n,DOPD
+ba_trade_partners,DUK,trading_partners_2025,2025-01-01T00:00:00Z,9.0,n,DUK
+ba_trade_partners,EPE,trading_partners_2025,2025-01-01T00:00:00Z,3.0,n,EPE
+ba_trade_partners,ERCO,trading_partners_2025,2025-01-01T00:00:00Z,2.0,n,ERCO
+ba_trade_partners,FMPP,trading_partners_2025,2025-01-01T00:00:00Z,4.0,n,FMPP
+ba_trade_partners,FPC,trading_partners_2025,2025-01-01T00:00:00Z,7.0,n,FPC
+ba_trade_partners,FPL,trading_partners_2025,2025-01-01T00:00:00Z,8.0,n,FPL
+ba_trade_partners,GCPD,trading_partners_2025,2025-01-01T00:00:00Z,4.0,n,GCPD
+ba_trade_partners,GRID,trading_partners_2025,2025-01-01T00:00:00Z,4.0,n,GRID
+ba_trade_partners,GVL,trading_partners_2025,2025-01-01T00:00:00Z,2.0,n,GVL
+ba_trade_partners,GWA,trading_partners_2025,2025-01-01T00:00:00Z,1.0,n,GWA
+ba_trade_partners,HGMA,trading_partners_2025,2025-01-01T00:00:00Z,1.0,n,HGMA
+ba_trade_partners,HST,trading_partners_2025,2025-01-01T00:00:00Z,1.0,n,HST
+ba_trade_partners,IID,trading_partners_2025,2025-01-01T00:00:00Z,3.0,n,IID
+ba_trade_partners,IPCO,trading_partners_2025,2025-01-01T00:00:00Z,6.0,n,IPCO
+ba_trade_partners,ISNE,trading_partners_2025,2025-01-01T00:00:00Z,3.0,n,ISNE
+ba_trade_partners,JEA,trading_partners_2025,2025-01-01T00:00:00Z,3.0,n,JEA
+ba_trade_partners,LDWP,trading_partners_2025,2025-01-01T00:00:00Z,6.0,n,LDWP
+ba_trade_partners,LGEE,trading_partners_2025,2025-01-01T00:00:00Z,3.0,n,LGEE
+ba_trade_partners,MISO,trading_partners_2025,2025-01-01T00:00:00Z,10.0,n,MISO
+ba_trade_partners,NEVP,trading_partners_2025,2025-01-01T00:00:00Z,6.0,n,NEVP
+ba_trade_partners,NWMT,trading_partners_2025,2025-01-01T00:00:00Z,8.0,n,NWMT
+ba_trade_partners,NYIS,trading_partners_2025,2025-01-01T00:00:00Z,4.0,n,NYIS
+ba_trade_partners,PACE,trading_partners_2025,2025-01-01T00:00:00Z,6.0,n,PACE
+ba_trade_partners,PACW,trading_partners_2025,2025-01-01T00:00:00Z,7.0,n,PACW
+ba_trade_partners,PGE,trading_partners_2025,2025-01-01T00:00:00Z,2.0,n,PGE
+ba_trade_partners,PJM,trading_partners_2025,2025-01-01T00:00:00Z,7.0,n,PJM
+ba_trade_partners,PNM,trading_partners_2025,2025-01-01T00:00:00Z,6.0,n,PNM
+ba_trade_partners,PSCO,trading_partners_2025,2025-01-01T00:00:00Z,3.0,n,PSCO
+ba_trade_partners,PSEI,trading_partners_2025,2025-01-01T00:00:00Z,5.0,n,PSEI
+ba_trade_partners,SC,trading_partners_2025,2025-01-01T00:00:00Z,5.0,n,SC
+ba_trade_partners,SCEG,trading_partners_2025,2025-01-01T00:00:00Z,5.0,n,SCEG
+ba_trade_partners,SCL,trading_partners_2025,2025-01-01T00:00:00Z,2.0,n,SCL
+ba_trade_partners,SEC,trading_partners_2025,2025-01-01T00:00:00Z,4.0,n,SEC
+ba_trade_partners,SEPA,trading_partners_2025,2025-01-01T00:00:00Z,4.0,n,SEPA
+ba_trade_partners,SIKE,trading_partners_2025,2025-01-01T00:00:00Z,4.0,n,SIKE
+ba_trade_partners,SOCO,trading_partners_2025,2025-01-01T00:00:00Z,9.0,n,SOCO
+ba_trade_partners,SPA,trading_partners_2025,2025-01-01T00:00:00Z,4.0,n,SPA
+ba_trade_partners,SRP,trading_partners_2025,2025-01-01T00:00:00Z,7.0,n,SRP
+ba_trade_partners,SWPP,trading_partners_2025,2025-01-01T00:00:00Z,10.0,n,SWPP
+ba_trade_partners,TAL,trading_partners_2025,2025-01-01T00:00:00Z,2.0,n,TAL
+ba_trade_partners,TEC,trading_partners_2025,2025-01-01T00:00:00Z,4.0,n,TEC
+ba_trade_partners,TEPC,trading_partners_2025,2025-01-01T00:00:00Z,5.0,n,TEPC
+ba_trade_partners,TIDC,trading_partners_2025,2025-01-01T00:00:00Z,2.0,n,TIDC
+ba_trade_partners,TPWR,trading_partners_2025,2025-01-01T00:00:00Z,2.0,n,TPWR
+ba_trade_partners,TVA,trading_partners_2025,2025-01-01T00:00:00Z,7.0,n,TVA
+ba_trade_partners,WACM,trading_partners_2025,2025-01-01T00:00:00Z,7.0,n,WACM
+ba_trade_partners,WALC,trading_partners_2025,2025-01-01T00:00:00Z,9.0,n,WALC
+ba_trade_partners,WAUW,trading_partners_2025,2025-01-01T00:00:00Z,2.0,n,WAUW
+ba_trade_partners,WWA,trading_partners_2025,2025-01-01T00:00:00Z,1.0,n,WWA
+ba_trade_partners,YAD,trading_partners_2025,2025-01-01T00:00:00Z,2.0,n,YAD

@@ -1,0 +1,16 @@
+# Chain 920, q802: How much natural gas did the European Union import in the newest December held, against December 2020?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:36:08Z
+# Careful: Eurostat's imports of natural gas (G3000, LNG included) of the EU27_2020 aggregate, MWh (gross calorific value); the total sums the members' imports from every partner, other members included. In part: the aggregate holds no partner row for December 2019 or 2020, so December 2020 is compared as a total only and the partners against December 2021, the last before the war in Ukraine.
+# eurostat_gas_imports_monthly: Retrieved: 20261024T014631Z (UTC) by warehouse/connectors/eurostat_gas_imports.py; job 7330e3ef-4d8a-41e6-af23-bdfd15c46fd7's result retrieved 2026-10-24T01:40:51Z
+# eurostat_gas_imports_monthly: Source: eurostat:nrg_ti_gasm Eurostat, Imports of natural gas by partner country, monthly data (nrg_ti_gasm), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_gasm/default/table
+# eurostat_gas_imports_monthly: File holds 34905 rows, 2015-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 34905 rows: 34905 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:RU,imports_mwh,2025-12-01T00:00:00Z,35472783.889,dec2025,RU
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:RU,imports_mwh,2021-12-01T00:00:00Z,88131441.667,dec2021,RU
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:US,imports_mwh,2025-12-01T00:00:00Z,46847761.389,dec2025,US
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:US,imports_mwh,2021-12-01T00:00:00Z,24318659.722,dec2021,US
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:NO,imports_mwh,2025-12-01T00:00:00Z,85394951.389,dec2025,NO
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:NO,imports_mwh,2021-12-01T00:00:00Z,82995865.0,dec2021,NO
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:TOTAL,imports_mwh,2020-12-01T00:00:00Z,589189569.722,dec2020,TOTAL
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:TOTAL,imports_mwh,2021-12-01T00:00:00Z,592259980.0,dec2021,TOTAL
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:TOTAL,imports_mwh,2025-12-01T00:00:00Z,451624290.833,dec2025,TOTAL

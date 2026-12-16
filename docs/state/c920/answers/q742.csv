@@ -1,0 +1,20 @@
+# Chain 920, q742: Is the power traded between grids on New Year's Day higher or lower than on December weekdays, and has that changed from 2018 to 2024?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: Answered in part: the interchange tables begin in July 2018, so New Year's Day 2018 is not held. The winters compared are December 2018's weekdays (2 to 20 December) against New Year's Day 2019, and December 2023's against New Year's Day 2024. The power traded is the sum over the pairs (each read from the grid whose code sorts first) of each hour's flow in either direction, MWh, on Eastern days; pairs with all 24 hours on every day compared.
+# eia930_ba_interchange_hourly_2018: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_interchange_hourly_2018: Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_ba_interchange_hourly_2018: File holds 1304086 rows, 2018-07-01T04:00:00Z to 2018-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+# eia930_ba_interchange_hourly_2019: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_interchange_hourly_2019: Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_ba_interchange_hourly_2019: File holds 2649713 rows, 2019-01-01T00:00:00Z to 2019-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+# eia930_ba_interchange_hourly_2023: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_interchange_hourly_2023: Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_ba_interchange_hourly_2023: File holds 2579265 rows, 2023-01-01T00:00:00Z to 2023-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+# eia930_ba_interchange_hourly_2024: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_interchange_hourly_2024: Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_ba_interchange_hourly_2024: File holds 2578905 rows, 2024-01-01T00:00:00Z to 2024-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_ba_interchange_hourly_2018,all_pairs,traded_mwh_ordinary_weekday,2018-12-02T05:00:00Z,1421797.142857143,ordinary2018,December 2018 weekdays
+eia930_ba_interchange_hourly_2019,all_pairs,traded_mwh_new_years_day,2019-01-01T05:00:00Z,1232323.0,nyd2018,2019-01-01
+eia930_ba_interchange_hourly_2023,all_pairs,traded_mwh_ordinary_weekday,2023-12-02T05:00:00Z,1429163.3076923077,ordinary2023,December 2023 weekdays
+eia930_ba_interchange_hourly_2024,all_pairs,traded_mwh_new_years_day,2024-01-01T05:00:00Z,1386851.0,nyd2023,2024-01-01

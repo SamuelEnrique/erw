@@ -1,0 +1,20 @@
+# Chain 920, q836: Which grid's own day-ahead forecast of demand missed by the most in the first days of December 2026, and was it further off than in the same days of 2025?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
+# Careful: EIA-930: each grid's own day-ahead forecast of demand against its demand, the seven ISO grids, unscreened hours; the miss is the mean of |forecast less demand| over demand, percent, 1 to 14 December (UTC), each year. ERCOT's 2025 span holds 288 hours.
+# eia930_forecast_error_hourly: Source: erw:forecast_error ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/forecast_error.md
+# eia930_forecast_error_hourly: File holds 4837814 rows, one build; rebuilt whole by each run.
+table,entity,variable,ts_utc,value,role,label
+eia930_forecast_error_hourly,eia930:CISO,mean_absolute_miss_pct_1_to_14_december,2025-12-01T00:00:00Z,7.955778054569469,mape,CISO 2025
+eia930_forecast_error_hourly,eia930:CISO,mean_absolute_miss_pct_1_to_14_december,2026-12-01T00:00:00Z,10.35649951141228,mape,CISO 2026
+eia930_forecast_error_hourly,eia930:ERCO,mean_absolute_miss_pct_1_to_14_december,2025-12-01T00:00:00Z,3.905734391120821,mape,ERCO 2025
+eia930_forecast_error_hourly,eia930:ERCO,mean_absolute_miss_pct_1_to_14_december,2026-12-01T00:00:00Z,1.0555472919886395,mape,ERCO 2026
+eia930_forecast_error_hourly,eia930:ISNE,mean_absolute_miss_pct_1_to_14_december,2025-12-01T00:00:00Z,2.426091086868807,mape,ISNE 2025
+eia930_forecast_error_hourly,eia930:ISNE,mean_absolute_miss_pct_1_to_14_december,2026-12-01T00:00:00Z,2.6402035777379327,mape,ISNE 2026
+eia930_forecast_error_hourly,eia930:MISO,mean_absolute_miss_pct_1_to_14_december,2025-12-01T00:00:00Z,2.332966428600821,mape,MISO 2025
+eia930_forecast_error_hourly,eia930:MISO,mean_absolute_miss_pct_1_to_14_december,2026-12-01T00:00:00Z,2.9166232561302046,mape,MISO 2026
+eia930_forecast_error_hourly,eia930:NYIS,mean_absolute_miss_pct_1_to_14_december,2025-12-01T00:00:00Z,3.0850110563741975,mape,NYIS 2025
+eia930_forecast_error_hourly,eia930:NYIS,mean_absolute_miss_pct_1_to_14_december,2026-12-01T00:00:00Z,2.2849807853219843,mape,NYIS 2026
+eia930_forecast_error_hourly,eia930:PJM,mean_absolute_miss_pct_1_to_14_december,2025-12-01T00:00:00Z,3.267402501890394,mape,PJM 2025
+eia930_forecast_error_hourly,eia930:PJM,mean_absolute_miss_pct_1_to_14_december,2026-12-01T00:00:00Z,3.251067705417364,mape,PJM 2026
+eia930_forecast_error_hourly,eia930:SWPP,mean_absolute_miss_pct_1_to_14_december,2025-12-01T00:00:00Z,14.361771571140292,mape,SWPP 2025
+eia930_forecast_error_hourly,eia930:SWPP,mean_absolute_miss_pct_1_to_14_december,2026-12-01T00:00:00Z,6.536590732783604,mape,SWPP 2026

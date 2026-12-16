@@ -1,0 +1,11 @@
+# Chain 920, q776: How many of ERCOT's price nodes sit on the highest-voltage lines, against lower voltages?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
+# Careful: Answered in part: the table gives, for each placed node, the highest voltage of the open transmission projects (TPIT, October 2026) whose start or end county is the node's county, not the voltage the node itself sits on.
+# ercot_node_transmission: Source: ercot:tpit Electric Reliability Council of Texas (ERCOT), Transmission Project and Information Tracking; ercot:cdr ERCOT, Capacity, Demand and Reserves Report (the nodes' counties, through ercot_node_places)
+# ercot_node_transmission: File holds 569 rows, one snapshot; the previous file held 569 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ercot_node_transmission,kv_345,nodes,2026-10-01T00:00:00Z,342.0,n,345
+ercot_node_transmission,kv_765,nodes,2026-10-01T00:00:00Z,131.0,n,765
+ercot_node_transmission,kv_138,nodes,2026-10-01T00:00:00Z,57.0,n,138
+ercot_node_transmission,kv_none,nodes,2026-10-01T00:00:00Z,24.0,n,none
+ercot_node_transmission,kv_69,nodes,2026-10-01T00:00:00Z,15.0,n,69
