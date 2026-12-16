@@ -14,7 +14,7 @@ Answered in part, each by name, where the table does not hold what the question 
   its evening peak (EIA-930's CISO), and the batteries' share of the evening peak (CAISO's own), 1 to 13 December, each year.
 - q862: the table holds each balancing authority's net generation and total interchange: the share of demand (generation less
   interchange) met by net imports, the seven ISO grids, 1 to 14 December (UTC), the hours holding both, each year.
-- q863: the seven ISO grids (x_level ba), the mean of each day's absolute percentage miss, 1 to 13 December, each year.
+- q863: the seven ISO grids (x_level ba), the mean of each day's absolute percentage miss, 1 to 13 December, the days held in both years.
 - q864: the 25 region pairs; power traded is the sum of |MW| over the hours held in both years, 1 to 13 December (UTC).
 - q865: real-time basis only (day-ahead ends 20 October 2026): node less ERCOT's hub average, mean of 1 to 15 December 2026, every
   node; the typical node's beside the lowest.
@@ -98,8 +98,9 @@ def q862():
         if b in ISO7 and r["value"] != "" and dec(r["ts_utc"], "12-14"):
             v[(b, r["ts_utc"])][r["variable"]] = float(r["value"])
     for b in ISO7:
+        both = [k[1][4:] for k in v if k[0] == b and k[1][:4] == "2026" and len(v[k]) == 2 and len(v.get((b, "2025" + k[1][4:]), {})) == 2]
         for y in YRS:
-            hs = [k for k in v if k[0] == b and k[1][:4] == y and len(v[k]) == 2]
+            hs = [(b, y + t) for t in both]
             g = sum(v[k]["net_generation_mw"] for k in hs); ti = sum(v[k]["total_interchange_mw"] for k in hs)
             put("q862", f"{b}_hours_{y}", len(hs)); put("q862", f"{b}_gen_mwh_{y}", g); put("q862", f"{b}_interchange_mwh_{y}", ti)
             put("q862", f"{b}_import_share_pct_{y}", 100 * -ti / (g - ti))
@@ -108,13 +109,15 @@ def q862():
 
 
 def q863():
-    v = collections.defaultdict(list)
+    v = {}; d = {}
     for r in rows("eia930_forecast_error_daily"):
         b = r["entity"].split(":")[1]
         if b in ISO7 and r["x_level"] == "ba" and r["value"] != "" and dec(r["ts_utc"], "12-13"):
-            v[(b, r["ts_utc"][:4])].append(float(r["value"]))
+            d[(b, r["ts_utc"][:10])] = float(r["value"])
     for b in ISO7:
+        both = [k[1][4:] for k in d if k[0] == b and k[1][:4] == "2026" and (b, "2025" + k[1][4:]) in d]
         for y in YRS:
+            v[(b, y)] = [d[(b, y + t)] for t in both]
             put("q863", f"{b}_ape_{y}", statistics.mean(v[(b, y)])); put("q863", f"{b}_days_{y}", len(v[(b, y)]))
             put("q863", f"{b}_worst_day_ape_{y}", max(v[(b, y)]))
     put("q863", "worst_2026", max(ISO7, key=lambda b: (R2["q863"][f"{b}_ape_2026"], b)))
