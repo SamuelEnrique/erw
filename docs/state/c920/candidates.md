@@ -1937,6 +1937,12 @@ Scored for round Y27 (nine sent): q523 salt caverns, q529 Estonia, q527 EU coal 
   - `pvcost_bars`: farms of 2014, 2021 and 2024.
 - No map: by state, most years have too few farms for a median.
 
+**Y8 and Y9 rendered (10:24 to 10:35 UTC, 16 December, at 3.7 GB free, one at a time under the build lock).**
+- Stills: all four, square and 4:5. Mended before the films: pvcost's source line ran off the frame (shortened), and the 2010 start ran into the top tick label (top tick now $200, yMax 340).
+- Films, square: `salt_run` and `salt_bars` pass (empty 22% and 19%), with salt_run's yMax 30 to 26 and salt_bars' 30 to 25, the figure inside the plot. `pvcost_run` (28%, 30%) and `pvcost_bars` (32%; 23% with the figure inside the plot, but then it covered the tall 2014 bar, film 144's reader) are withdrawn: Y9 is stills only.
+- Reels: none offered (32% to 40% empty).
+- First-5 readers, films 142 to 144: each said rightly what the chart measures (`posts/first5_y8y9.md`). Review page items 84 and 85.
+
 **Dead in Part AC.**
 - **Failed the panel:** q522, q525, q526, q527, q529, q530 and q540.
 - **Not sent:** q535 (stale and turning); q521 (flat); q528, q532, q533, q537 and q539 (refused in whole or part); q524, q534, q536 and q538 (notes).

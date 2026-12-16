@@ -131,7 +131,7 @@ def pvcost():
          "yMax": 140, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a MWh, the median farm\nbegun in"},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True), "x": {"tickerIn": True, "scale": 1.08}},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True), "x": {"scale": 1.08}},
          "facts": {"question": "q531", "lcoe_median_2024usd": {str(y): M[y] for y in (2014, 2021, 2024)}}})
 
 

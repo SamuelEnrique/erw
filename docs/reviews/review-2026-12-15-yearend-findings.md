@@ -517,6 +517,16 @@ Numbered on from item 80, so no earlier reference changes. No candidate of these
 
 83. **France sent Britain more electricity in 2025 than in any year since at least 1998: 21.9 TWh on balance over the undersea cables. In 2022 it ran the other way: Britain sent France 10.0 TWh.** Every investor stopped in every draw, the engineer in two of three (round Y26, on the batch's line about all of Britain's cables; this line is sharper and checked against the table, not read by the panel). Careful: the net, imports less exports; DESNZ's table begins in 1998; Britain's net imports over all cables were higher in 2024. Films: `france_run_*` (square and Reels). `uklinks_bars` (each cable's imports in 2025) is a still only.
 
+## Added on 16 December: the twenty-sixth batch (Part AC, round Y27)
+
+Numbered on from item 83. No candidate stopped every reader; two stopped every professional in every draw. One film passes as a square for 84 (both chart types); 85 is stills only (`docs/state/c920/posts/first5_y8y9.md`). Stills and films are in `docs/research/motion/posts/c920/`.
+
+### For the trade
+
+84. **Salt caverns hold about a tenth of the natural gas America keeps in storage, but gave 24% of all the gas drawn out in 2025: the most in the 32 years held, against 19% in 2016.** Every investor and engineer stopped in every draw; four would pass it on (round Y27). Careful: the share held moves through the year (8% at the end of September 2025 to 14% at the end of April), so never set one month's share against a year's withdrawals; the table does not say how fast a field can be drawn; held from 1994, not of all time. Films: `salt_run_x`, `salt_bars_x` (square). Stills: `salt_run`, `salt_bars` (square and 4:5).
+
+85. **By Berkeley Lab's estimate, power from a big American solar farm that began running in 2024 costs a median $60 a MWh before tax credits: less than half the $137 of farms of 2014, but up from $50 for farms of 2021, and higher each year since (2024 dollars).** Every investor and engineer stopped in every draw; four would pass it on (round Y27). Careful: an estimate of cost, not a price paid (2024's farms with a known contract price have a median of $32); medians over farms, not weighted by size; no cause of the rise is held. Stills only: `pvcost_run`, `pvcost_bars` (square and 4:5); neither film meets the empty rule.
+
 ## Dropped, with the reason
 
 - **Texas added 3.6 times California's batteries.** It counts megawatts, not megawatt-hours: in stored energy, California's grid holds 1.8 times Texas's.
