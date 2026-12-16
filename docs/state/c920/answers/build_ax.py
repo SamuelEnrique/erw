@@ -266,9 +266,37 @@ def main():
             set_("q949", f, f"{k}_mwh_{y}", float(Nw[(y, k)])); rows.append(row(T, "ssb:norway", f"{k}, sum", f"{y}-01-01T00:00:00Z", float(Nw[(y, k)]), "January to September (MWh)", y))
     set_("q949", f, "gross_change_pct", pc(Nw[("2026", "gross_electricity_consumption")], Nw[("2025", "gross_electricity_consumption")]))
     set_("q949", f, "net_export_mwh_2026", float(Nw[("2026", "export")] - Nw[("2026", "import")])); set_("q949", f, "net_export_mwh_2025", float(Nw[("2025", "export")] - Nw[("2025", "import")]))
+    # extended after round Y48: every year held, January to September, and each month of 2025 and 2026
+    na = read(T, usecols=["variable", "ts_utc", "value"]); na = na[na.variable.isin(["export", "import", "hydro_power_generation", "gross_electricity_consumption"]) & na.value.notna()].copy()
+    na["m"] = na.ts_utc.str[:7]; na["y"] = na.m.str[:4]
+    full = na[na.variable == "import"].groupby("y").m.nunique(); full_y = full[full >= 9].index
+    js = na[(na.m.str[5:7] <= "09") & na.y.isin(full_y)]
+    js = js[js.groupby("y").m.transform("nunique") >= 9]
+    Wy = js.groupby(["y", "variable"]).value.sum().unstack()
+    ys = sorted(Wy.index); set_("q949", f, "first_year", ys[0]); set_("q949", f, "years", len(ys))
+    for y in ys:
+        set_("q949", f, f"jan_sep_import_mwh_{y}", float(Wy.loc[y, "import"])); set_("q949", f, f"jan_sep_export_mwh_{y}", float(Wy.loc[y, "export"]))
+        set_("q949", f, f"jan_sep_hydro_mwh_{y}", float(Wy.loc[y, "hydro_power_generation"])); set_("q949", f, f"jan_sep_gross_use_mwh_{y}", float(Wy.loc[y, "gross_electricity_consumption"]))
+        for k in ("import", "export", "hydro_power_generation", "gross_electricity_consumption"):
+            rows.append(row(T, "ssb:norway", f"{k}, sum", f"{y}-01-01T00:00:00Z", float(Wy.loc[y, k]), "January to September (MWh)", y))
+    Wy["net"] = Wy.export - Wy["import"]
+    set_("q949", f, "import_record_year", max(ys, key=lambda y: (Wy.loc[y, "import"], y))); set_("q949", f, "use_record_year", max(ys, key=lambda y: (Wy.loc[y, "gross_electricity_consumption"], y)))
+    set_("q949", f, "import_second_year", sorted(ys, key=lambda y: (Wy.loc[y, "import"], y))[-2])
+    set_("q949", f, "last_year_lower_net_export", max(y for y in ys if y != "2026" and Wy.loc[y, "net"] < Wy.loc["2026", "net"]))
+    set_("q949", f, "last_year_less_hydro", max(y for y in ys if y != "2026" and Wy.loc[y, "hydro_power_generation"] < Wy.loc["2026", "hydro_power_generation"]))
+    set_("q949", f, "import_change_pct", pc(Wy.loc["2026", "import"], Wy.loc["2025", "import"])); set_("q949", f, "export_change_pct", pc(Wy.loc["2026", "export"], Wy.loc["2025", "export"]))
+    set_("q949", f, "hydro_change_pct", pc(Wy.loc["2026", "hydro_power_generation"], Wy.loc["2025", "hydro_power_generation"]))
+    Mo = na[na.y.isin(YRS) & (na.m.str[5:7] <= "09")].pivot_table(index="m", columns="variable", values="value", aggfunc="last")
+    for mth, x in Mo.iterrows():
+        set_("q949", f, f"net_export_mwh_{mth}", float(x.export - x["import"]))
+        rows.append(row(T, "ssb:norway", "export less import", mth + "-01T00:00:00Z", float(x.export - x["import"]), "month (MWh)", mth[:4]))
+    for y in YRS:
+        set_("q949", f, f"net_import_months_{y}", ",".join(mth for mth, x in Mo.iterrows() if mth[:4] == y and x["import"] > x.export))
+    assert f["import_record_year"] == "2026" and f["use_record_year"] == "2026" and f["first_year"] == "1993"
     A["q949"]["sentence"] = (f"Yes: Norway used {f['gross_electricity_consumption_mwh_2026'] / 1e6:.1f} TWh from January to September 2026, {f['gross_change_pct']:.1f}% more "
                              f"than the {f['gross_electricity_consumption_mwh_2025'] / 1e6:.1f} TWh of the same months of 2025, and its net exports fell from "
-                             f"{f['net_export_mwh_2025'] / 1e6:.1f} to {f['net_export_mwh_2026'] / 1e6:.1f} TWh.")
+                             f"{f['net_export_mwh_2025'] / 1e6:.1f} to {f['net_export_mwh_2026'] / 1e6:.1f} TWh; it used more, and imported more "
+                             f"({f['jan_sep_import_mwh_2026'] / 1e6:.1f} TWh), than in those months of any year since 1993.")
 
     # ---------------- q950
     T = "statfi_finland_electricity_monthly"

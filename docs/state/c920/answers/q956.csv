@@ -1,5 +1,5 @@
 # Chain 920, q956: How many renewable fuel credits were made in 2026 so far, against the same months of 2025, and for which fuel most?
-# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
 # Careful: EPA's Renewable Fuel Standard: RINs generated each month by D code (D3 cellulosic biofuel, D4 biomass-based diesel, D5 advanced biofuel, D6 renewable fuel, mostly corn ethanol, D7 cellulosic diesel), January to September of each year.
 # epa_rfs_rins_monthly: Retrieved: 20261023T184631Z (UTC) by warehouse/connectors/epa_rfs_rins.py
 # epa_rfs_rins_monthly: Source: epa:rfs_emts U.S. Environmental Protection Agency, Public Data for the Renewable Fuel Standard (EMTS), https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard

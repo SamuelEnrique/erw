@@ -1,5 +1,5 @@
 # Chain 920, q959: On the Wednesdays held in 2026, did Switzerland bring in electricity or send it out, against the same Wednesdays of 2025?
-# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
 # Careful: The Swiss Federal Office of Energy's weekly balance, one Wednesday a week (MWh a day), the Wednesdays of January to June of each year (25 in 2026, 26 in 2025, which began on a Wednesday, New Year's Day).
 # bfe_ch_electricity_wednesdays: Retrieved: 20261026T045710Z (UTC) by warehouse/connectors/bfe_weekly_balance.py; the file retrieved 2026-10-26T04:52:40Z (last modified Fri, 18 Sep 2026 09:25:46 GMT)
 # bfe_ch_electricity_wednesdays: Source: bfe:ogd51 Swiss Federal Office of Energy (SFOE), ENSTAT: Wochenstatistik Elektrizitaetsbilanz, https://opendata.swiss/de/dataset/enstat-wochenstatistik-elektrizitatsbilanz-erzeugung-und-abgabe-elektrischer-energie-in-der-sch

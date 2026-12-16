@@ -1,5 +1,5 @@
 # Chain 920, q947: How much of Italy's electricity came from natural gas in 2026 so far, against the same months of 2025?
-# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
 # Careful: Energy-Charts (Fraunhofer ISE) public net generation for Italy, MW each 15 minutes or hour weighted by its own interval, 1 January to 21 October (UTC days) of each year; the share is gas over the sum of every generating source (load and cross-border trading left out).
 # energy_charts_italy_power: Retrieved: 20261024T050358Z (UTC) by warehouse/connectors/energy_charts_italy.py; the answers retrieved 2020 2026-10-24T04:58:12Z; 2021 2026-10-24T04:58:47Z; 2022 2026-10-24T04:59:21Z; 2023 2026-10-24T04:59:55Z; 2024 2026-10-24T05:00:30Z; 2025 2026-10-24T05:01:04Z; 2026 2026-10-24T05:01:39Z
 # energy_charts_italy_power: Source: energy_charts:public_power_it Energy-Charts.info (Fraunhofer ISE), API, public_power, country it, https://api.energy-charts.info/

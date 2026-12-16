@@ -1,5 +1,5 @@
 # Chain 920, q944: How much electricity did France sell its neighbours, net, in 2026 so far, against the same months of 2025?
-# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
 # Careful: In part: RTE's net physical exchanges (negative when France sends power out; the balance of consumption, production, pumping and exchanges closes to within 0.15%), 1 January to 31 August (French local days), each year. Physical flows, not sales contracts.
 # rte_eco2mix_france_halfhourly: Retrieved: 20261024T040826Z (UTC) by warehouse/connectors/rte_eco2mix.py; the files retrieved 2020 2026-10-24T03:06:36Z; 2021 2026-10-24T03:06:38Z; 2022 2026-10-24T03:06:39Z; 2023 2026-10-24T03:06:41Z; 2024 2026-10-24T03:06:43Z; 2025 2026-10-24T03:06:45Z; En-cours-Consolide 2026-10-24T03:06:47Z
 # rte_eco2mix_france_halfhourly: Source: rte:eco2mix_national RTE (Reseau de Transport d'Electricite), eco2mix, national definitive and consolidated files, https://www.rte-france.com/eco2mix/telecharger-les-indicateurs

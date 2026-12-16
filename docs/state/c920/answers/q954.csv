@@ -1,5 +1,5 @@
 # Chain 920, q954: How much of Ontario's electricity came from gas in 2026 so far, against the same months of 2025?
-# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
 # Careful: IESO's hourly output by fuel of the plants on Ontario's grid (MWh), 1 January to 21 October of each year in Eastern Standard Time.
 # ieso_generation_fuel_hourly: Retrieved: 20261024T020132Z (UTC) by warehouse/connectors/ieso_genfuel.py; one file a year
 # ieso_generation_fuel_hourly: Source: ieso:gen_output_by_fuel_hourly IESO, Generator Output by Fuel Type Hourly Report, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/

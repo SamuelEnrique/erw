@@ -1,5 +1,5 @@
 # Chain 920, q949: Did Norway use more electricity in 2026 so far than in the same months of 2025?
-# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
 # Careful: Statistics Norway's monthly electricity balance (MWh), January to September of each year; gross consumption, with its parts beside it.
 # ssb_norway_electricity_monthly: Retrieved: 20261024T023926Z (UTC) by warehouse/connectors/ssb_electricity.py; the query answered 2026-10-24T02:25:07Z
 # ssb_norway_electricity_monthly: Source: ssb:14091 Statistics Norway, table 14091, https://www.ssb.no/en/statbank/table/14091
@@ -25,3 +25,157 @@ ssb_norway_electricity_monthly,ssb:norway,"import, sum",2026-01-01T00:00:00Z,134
 ssb_norway_electricity_monthly,ssb:norway,"total_electricity_generation, sum",2026-01-01T00:00:00Z,108632180.0,January to September (MWh),2026
 ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2026-01-01T00:00:00Z,95900999.0,January to September (MWh),2026
 ssb_norway_electricity_monthly,ssb:norway,"wind_power_generation, sum",2026-01-01T00:00:00Z,10646651.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",1993-01-01T00:00:00Z,325611.0,January to September (MWh),1993
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",1993-01-01T00:00:00Z,5984586.0,January to September (MWh),1993
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",1993-01-01T00:00:00Z,84289978.0,January to September (MWh),1993
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",1993-01-01T00:00:00Z,78996416.0,January to September (MWh),1993
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",1994-01-01T00:00:00Z,3815022.0,January to September (MWh),1994
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",1994-01-01T00:00:00Z,3653751.0,January to September (MWh),1994
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",1994-01-01T00:00:00Z,81868522.0,January to September (MWh),1994
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",1994-01-01T00:00:00Z,82490376.0,January to September (MWh),1994
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",1995-01-01T00:00:00Z,2146515.0,January to September (MWh),1995
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",1995-01-01T00:00:00Z,6235567.0,January to September (MWh),1995
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",1995-01-01T00:00:00Z,86361229.0,January to September (MWh),1995
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",1995-01-01T00:00:00Z,82833315.0,January to September (MWh),1995
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",1996-01-01T00:00:00Z,8453745.0,January to September (MWh),1996
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",1996-01-01T00:00:00Z,3820484.0,January to September (MWh),1996
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",1996-01-01T00:00:00Z,77656697.0,January to September (MWh),1996
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",1996-01-01T00:00:00Z,82905596.0,January to September (MWh),1996
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",1997-01-01T00:00:00Z,7335604.0,January to September (MWh),1997
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",1997-01-01T00:00:00Z,3404916.0,January to September (MWh),1997
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",1997-01-01T00:00:00Z,77395612.0,January to September (MWh),1997
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",1997-01-01T00:00:00Z,81845932.0,January to September (MWh),1997
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",1998-01-01T00:00:00Z,5627818.0,January to September (MWh),1998
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",1998-01-01T00:00:00Z,3329238.0,January to September (MWh),1998
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",1998-01-01T00:00:00Z,83142439.0,January to September (MWh),1998
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",1998-01-01T00:00:00Z,85958664.0,January to September (MWh),1998
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",1999-01-01T00:00:00Z,5115088.0,January to September (MWh),1999
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",1999-01-01T00:00:00Z,6750797.0,January to September (MWh),1999
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",1999-01-01T00:00:00Z,87833485.0,January to September (MWh),1999
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",1999-01-01T00:00:00Z,86808863.0,January to September (MWh),1999
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2000-01-01T00:00:00Z,853079.0,January to September (MWh),2000
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2000-01-01T00:00:00Z,16055657.0,January to September (MWh),2000
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2000-01-01T00:00:00Z,104987273.0,January to September (MWh),2000
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2000-01-01T00:00:00Z,90369458.0,January to September (MWh),2000
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2001-01-01T00:00:00Z,9214915.0,January to September (MWh),2001
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2001-01-01T00:00:00Z,3782205.0,January to September (MWh),2001
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2001-01-01T00:00:00Z,85160537.0,January to September (MWh),2001
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2001-01-01T00:00:00Z,91283205.0,January to September (MWh),2001
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2002-01-01T00:00:00Z,3352746.0,January to September (MWh),2002
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2002-01-01T00:00:00Z,12562120.0,January to September (MWh),2002
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2002-01-01T00:00:00Z,94218944.0,January to September (MWh),2002
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2002-01-01T00:00:00Z,85649237.0,January to September (MWh),2002
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2003-01-01T00:00:00Z,10464577.0,January to September (MWh),2003
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2003-01-01T00:00:00Z,4132182.0,January to September (MWh),2003
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2003-01-01T00:00:00Z,75063929.0,January to September (MWh),2003
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2003-01-01T00:00:00Z,82242813.0,January to September (MWh),2003
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2004-01-01T00:00:00Z,11207047.0,January to September (MWh),2004
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2004-01-01T00:00:00Z,3053077.0,January to September (MWh),2004
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2004-01-01T00:00:00Z,78069189.0,January to September (MWh),2004
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2004-01-01T00:00:00Z,87191928.0,January to September (MWh),2004
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2005-01-01T00:00:00Z,2886009.0,January to September (MWh),2005
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2005-01-01T00:00:00Z,10814604.0,January to September (MWh),2005
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2005-01-01T00:00:00Z,98035063.0,January to September (MWh),2005
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2005-01-01T00:00:00Z,91170861.0,January to September (MWh),2005
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2006-01-01T00:00:00Z,5881339.0,January to September (MWh),2006
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2006-01-01T00:00:00Z,7812130.0,January to September (MWh),2006
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2006-01-01T00:00:00Z,90763593.0,January to September (MWh),2006
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2006-01-01T00:00:00Z,90101002.0,January to September (MWh),2006
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2007-01-01T00:00:00Z,3767525.0,January to September (MWh),2007
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2007-01-01T00:00:00Z,12729295.0,January to September (MWh),2007
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2007-01-01T00:00:00Z,99226194.0,January to September (MWh),2007
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2007-01-01T00:00:00Z,91844158.0,January to September (MWh),2007
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2008-01-01T00:00:00Z,2361791.0,January to September (MWh),2008
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2008-01-01T00:00:00Z,12885705.0,January to September (MWh),2008
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2008-01-01T00:00:00Z,102157796.0,January to September (MWh),2008
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2008-01-01T00:00:00Z,93170172.0,January to September (MWh),2008
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2009-01-01T00:00:00Z,4327332.0,January to September (MWh),2009
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2009-01-01T00:00:00Z,9886251.0,January to September (MWh),2009
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2009-01-01T00:00:00Z,89482318.0,January to September (MWh),2009
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2009-01-01T00:00:00Z,88141412.0,January to September (MWh),2009
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2010-01-01T00:00:00Z,11378687.0,January to September (MWh),2010
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2010-01-01T00:00:00Z,4583948.0,January to September (MWh),2010
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2010-01-01T00:00:00Z,81969757.0,January to September (MWh),2010
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2010-01-01T00:00:00Z,93644532.0,January to September (MWh),2010
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2011-01-01T00:00:00Z,9996489.0,January to September (MWh),2011
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2011-01-01T00:00:00Z,8910598.0,January to September (MWh),2011
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2011-01-01T00:00:00Z,85123898.0,January to September (MWh),2011
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2011-01-01T00:00:00Z,90958752.0,January to September (MWh),2011
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2012-01-01T00:00:00Z,1874854.0,January to September (MWh),2012
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2012-01-01T00:00:00Z,17767973.0,January to September (MWh),2012
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2012-01-01T00:00:00Z,105215356.0,January to September (MWh),2012
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2012-01-01T00:00:00Z,92827472.0,January to September (MWh),2012
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2013-01-01T00:00:00Z,8057799.0,January to September (MWh),2013
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2013-01-01T00:00:00Z,11808989.0,January to September (MWh),2013
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2013-01-01T00:00:00Z,94406283.0,January to September (MWh),2013
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2013-01-01T00:00:00Z,94255611.0,January to September (MWh),2013
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2014-01-01T00:00:00Z,4460578.0,January to September (MWh),2014
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2014-01-01T00:00:00Z,16315511.0,January to September (MWh),2014
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2014-01-01T00:00:00Z,98901377.0,January to September (MWh),2014
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2014-01-01T00:00:00Z,91072709.0,January to September (MWh),2014
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2015-01-01T00:00:00Z,5707605.0,January to September (MWh),2015
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2015-01-01T00:00:00Z,16783986.0,January to September (MWh),2015
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2015-01-01T00:00:00Z,101524505.0,January to September (MWh),2015
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2015-01-01T00:00:00Z,94857709.0,January to September (MWh),2015
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2016-01-01T00:00:00Z,3767286.0,January to September (MWh),2016
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2016-01-01T00:00:00Z,17631281.0,January to September (MWh),2016
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2016-01-01T00:00:00Z,106189498.0,January to September (MWh),2016
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2016-01-01T00:00:00Z,96310849.0,January to September (MWh),2016
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2017-01-01T00:00:00Z,4079839.0,January to September (MWh),2017
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2017-01-01T00:00:00Z,15922890.0,January to September (MWh),2017
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2017-01-01T00:00:00Z,103929165.0,January to September (MWh),2017
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2017-01-01T00:00:00Z,96372661.0,January to September (MWh),2017
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2018-01-01T00:00:00Z,6207666.0,January to September (MWh),2018
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2018-01-01T00:00:00Z,13253316.0,January to September (MWh),2018
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2018-01-01T00:00:00Z,101110156.0,January to September (MWh),2018
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2018-01-01T00:00:00Z,99046995.0,January to September (MWh),2018
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2019-01-01T00:00:00Z,8587272.0,January to September (MWh),2019
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2019-01-01T00:00:00Z,9872299.0,January to September (MWh),2019
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2019-01-01T00:00:00Z,91630493.0,January to September (MWh),2019
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2019-01-01T00:00:00Z,96588339.0,January to September (MWh),2019
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2020-01-01T00:00:00Z,3458471.0,January to September (MWh),2020
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2020-01-01T00:00:00Z,17063462.0,January to September (MWh),2020
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2020-01-01T00:00:00Z,102014440.0,January to September (MWh),2020
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2020-01-01T00:00:00Z,97032927.0,January to September (MWh),2020
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2021-01-01T00:00:00Z,5688403.0,January to September (MWh),2021
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2021-01-01T00:00:00Z,18324703.0,January to September (MWh),2021
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2021-01-01T00:00:00Z,105441313.0,January to September (MWh),2021
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2021-01-01T00:00:00Z,101634699.0,January to September (MWh),2021
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2022-01-01T00:00:00Z,9927373.0,January to September (MWh),2022
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2022-01-01T00:00:00Z,18704333.0,January to September (MWh),2022
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2022-01-01T00:00:00Z,93813957.0,January to September (MWh),2022
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2022-01-01T00:00:00Z,96976149.0,January to September (MWh),2022
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2023-01-01T00:00:00Z,8637612.0,January to September (MWh),2023
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2023-01-01T00:00:00Z,24713597.0,January to September (MWh),2023
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2023-01-01T00:00:00Z,100574497.0,January to September (MWh),2023
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2023-01-01T00:00:00Z,96286883.0,January to September (MWh),2023
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2024-01-01T00:00:00Z,11298101.0,January to September (MWh),2024
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2024-01-01T00:00:00Z,24234338.0,January to September (MWh),2024
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2024-01-01T00:00:00Z,101590495.0,January to September (MWh),2024
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2024-01-01T00:00:00Z,100749489.0,January to September (MWh),2024
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2025-01-01T00:00:00Z,7930342.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2025-01-01T00:00:00Z,25255745.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2025-01-01T00:00:00Z,106686519.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2025-01-01T00:00:00Z,100629706.0,January to September (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,"import, sum",2026-01-01T00:00:00Z,13464623.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"export, sum",2026-01-01T00:00:00Z,17270952.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"hydro_power_generation, sum",2026-01-01T00:00:00Z,95900999.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,"gross_electricity_consumption, sum",2026-01-01T00:00:00Z,104825851.0,January to September (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,export less import,2025-01-01T00:00:00Z,2614742.0,month (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,export less import,2025-02-01T00:00:00Z,2865000.0,month (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,export less import,2025-03-01T00:00:00Z,1967002.0,month (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,export less import,2025-04-01T00:00:00Z,2003187.0,month (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,export less import,2025-05-01T00:00:00Z,1259083.0,month (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,export less import,2025-06-01T00:00:00Z,1222249.0,month (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,export less import,2025-07-01T00:00:00Z,2242018.0,month (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,export less import,2025-08-01T00:00:00Z,1449755.0,month (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,export less import,2025-09-01T00:00:00Z,1702367.0,month (MWh),2025
+ssb_norway_electricity_monthly,ssb:norway,export less import,2026-01-01T00:00:00Z,1599589.0,month (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,export less import,2026-02-01T00:00:00Z,-783424.0,month (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,export less import,2026-03-01T00:00:00Z,-594291.0,month (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,export less import,2026-04-01T00:00:00Z,-662523.0,month (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,export less import,2026-05-01T00:00:00Z,721610.0,month (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,export less import,2026-06-01T00:00:00Z,1482126.0,month (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,export less import,2026-07-01T00:00:00Z,918772.0,month (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,export less import,2026-08-01T00:00:00Z,481641.0,month (MWh),2026
+ssb_norway_electricity_monthly,ssb:norway,export less import,2026-09-01T00:00:00Z,642829.0,month (MWh),2026

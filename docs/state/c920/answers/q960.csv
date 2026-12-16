@@ -1,5 +1,5 @@
 # Chain 920, q960: How much of Denmark's electricity came from offshore wind in 2026 so far, against the same months of 2025?
-# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
 # Careful: Energinet's hourly production and consumption for Denmark's two price areas (DK1 and DK2, MWh), 1 January to 12 October (UTC days) of each year; offshore wind (both size classes) over gross consumption.
 # energinet_dk_production_hourly: Retrieved: 20261024T021832Z (UTC) by warehouse/connectors/energinet_production.py; the answer retrieved 2026-10-24T01:51:11Z
 # energinet_dk_production_hourly: Source: energinet:production_consumption_settlement Energinet, Energi Data Service, Production and Consumption - Settlement, https://www.energidataservice.dk/tso-electricity/ProductionConsumptionSettlement

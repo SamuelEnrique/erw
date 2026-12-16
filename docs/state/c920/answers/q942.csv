@@ -1,5 +1,5 @@
 # Chain 920, q942: Was the autumn of 2026 so far colder or warmer than the autumn of 2025 where the grids measure their weather, counted in heating degree days?
-# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
 # Careful: In part: CPC's population-weighted heating degree days (65 F) for the lower 48 (cpc_dd:conus), not the grids' weather cities; 1 September to 21 October, the autumn the table holds, in each year; by state beside it.
 # noaa_cpc_degree_days_daily: Retrieved: 20261023T163023Z (UTC) by warehouse/connectors/noaa_cpc_degree_days.py; the latest file retrieved 2026-10-23T15:22:04Z
 # noaa_cpc_degree_days_daily: Source: noaa:cpc_degree_days NOAA Climate Prediction Center, Degree Days Statistics, https://ftp.cpc.ncep.noaa.gov/htdocs/degree_days/weighted/daily_data/

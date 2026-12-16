@@ -1,5 +1,5 @@
 # Chain 920, q945: On Britain's busiest day of 2026 so far, how much electricity did it use, against the busiest day of the same months of 2025?
-# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:28:22Z
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
 # Careful: Elexon's initial national demand out-turn for Great Britain, MWh a day (demand met through the transmission grid; power made and used on the local networks, rooftop solar among it, is not in it), 1 January to 23 October of each year.
 # elexon_gb_demand_daily: Retrieved: 20261024T002105Z (UTC) by warehouse/connectors/elexon_demand.py; the windows retrieved 2020-01-01 to 2021-12-31 2026-10-24T00:17:29Z; 2022-01-01 to 2023-12-31 2026-10-24T00:17:30Z; 2024-01-01 to 2025-12-31 2026-10-24T00:17:31Z; 2026-01-01 to 2026-10-23 2026-10-24T00:17:31Z
 # elexon_gb_demand_daily: Source: elexon:indod Elexon Limited, Balancing Mechanism Reporting Service (BMRS), Insights API, demand/outturn/daily (INDOD), https://bmrs.elexon.co.uk/
