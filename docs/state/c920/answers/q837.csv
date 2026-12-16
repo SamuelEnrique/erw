@@ -1,0 +1,23 @@
+# Chain 920, q837: Which grid's power gave off the least carbon dioxide for each MWh in the first days of December 2026, and which the most, against the same days of 2025?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Careful: In part: carbon_intensity_hourly ends 29 November 2026, so no December. The ERW's hourly carbon intensity of the power used in each grid (intensity_demand, imports counted), kg CO2 per MWh, the mean of the hours of 1 to 29 November (UTC), 2026 against 2025.
+# carbon_intensity_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows
+# carbon_intensity_hourly: Retrieved: 20261202T131906Z (UTC) by warehouse/derived/carbon_intensity.py
+# carbon_intensity_hourly: Source: erw:carbon_intensity ERW derived table, emissions method (docs/methods/emissions.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/emissions.md
+table,entity,variable,ts_utc,value,role,label
+carbon_intensity_hourly,eia930:CISO,intensity_demand_mean_1_to_29_november,2025-11-01T00:00:00Z,241.11087083333334,mean,CISO 2025
+carbon_intensity_hourly,eia930:CISO,intensity_demand_mean_1_to_29_november,2026-11-01T00:00:00Z,184.2630690705128,mean,CISO 2026
+carbon_intensity_hourly,eia930:ERCO,intensity_demand_mean_1_to_29_november,2025-11-01T00:00:00Z,295.0175037356322,mean,ERCO 2025
+carbon_intensity_hourly,eia930:ERCO,intensity_demand_mean_1_to_29_november,2026-11-01T00:00:00Z,330.9512133620689,mean,ERCO 2026
+carbon_intensity_hourly,eia930:ISNE,intensity_demand_mean_1_to_29_november,2025-11-01T00:00:00Z,226.42045416666667,mean,ISNE 2025
+carbon_intensity_hourly,eia930:ISNE,intensity_demand_mean_1_to_29_november,2026-11-01T00:00:00Z,230.3611856321839,mean,ISNE 2026
+carbon_intensity_hourly,eia930:MISO,intensity_demand_mean_1_to_29_november,2025-11-01T00:00:00Z,448.16586609195406,mean,MISO 2025
+carbon_intensity_hourly,eia930:MISO,intensity_demand_mean_1_to_29_november,2026-11-01T00:00:00Z,401.96037183908044,mean,MISO 2026
+carbon_intensity_hourly,eia930:NYIS,intensity_demand_mean_1_to_29_november,2025-11-01T00:00:00Z,242.57219798850574,mean,NYIS 2025
+carbon_intensity_hourly,eia930:NYIS,intensity_demand_mean_1_to_29_november,2026-11-01T00:00:00Z,234.67374439655174,mean,NYIS 2026
+carbon_intensity_hourly,eia930:PJM,intensity_demand_mean_1_to_29_november,2025-11-01T00:00:00Z,316.53000801282053,mean,PJM 2025
+carbon_intensity_hourly,eia930:PJM,intensity_demand_mean_1_to_29_november,2026-11-01T00:00:00Z,308.04045432098764,mean,PJM 2026
+carbon_intensity_hourly,eia930:SWPP,intensity_demand_mean_1_to_29_november,2025-11-01T00:00:00Z,416.9028642857143,mean,SWPP 2025
+carbon_intensity_hourly,eia930:SWPP,intensity_demand_mean_1_to_29_november,2026-11-01T00:00:00Z,396.8947162037037,mean,SWPP 2026
+carbon_intensity_hourly,eia930:US48,intensity_demand_mean_1_to_29_november,2025-11-01T00:00:00Z,336.03144755747127,mean,US48 2025
+carbon_intensity_hourly,eia930:US48,intensity_demand_mean_1_to_29_november,2026-11-01T00:00:00Z,322.9750587643678,mean,US48 2026

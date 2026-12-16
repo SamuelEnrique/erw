@@ -1,0 +1,21 @@
+# Chain 920, q826: How many California low-carbon fuel credits changed hands in 2026 so far, and at what average price, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Careful: CARB's weekly LCFS credit activity: credit_volume (credits, a ton of CO2 each) and the Type 1 weekly average price, USD per credit, both from 21 October 2019; each year the weeks dated 1 January to 9 November (the last week held); the price is weighted by the week's credits.
+# carb_lcfs_credit_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261204T161524Z-github (2026-12-04T16:15:24Z); that run's own header of the table follows
+# carb_lcfs_credit_prices: Retrieved: 20261204T152521Z (UTC) by warehouse/connectors/carb_lcfs.py
+# carb_lcfs_credit_prices: Source: carb:lcfs_weekly_credit_price California Air Resources Board, Weekly LCFS Credit Transfer Activity Report, weekly average credit price, https://ww2.arb.ca.gov/resources/documents/weekly-lcfs-credit-transfer-activity-reports
+table,entity,variable,ts_utc,value,role,label
+carb_lcfs_credit_prices,carb:lcfs_credit,credit_volume_to_9_november,2020-01-01T00:00:00Z,16655354.0,volume,2020
+carb_lcfs_credit_prices,carb:lcfs_credit,volume_weighted_type1_price,2020-01-01T00:00:00Z,197.2327148273162,price,2020
+carb_lcfs_credit_prices,carb:lcfs_credit,credit_volume_to_9_november,2021-01-01T00:00:00Z,20075518.0,volume,2021
+carb_lcfs_credit_prices,carb:lcfs_credit,volume_weighted_type1_price,2021-01-01T00:00:00Z,183.47882797943248,price,2021
+carb_lcfs_credit_prices,carb:lcfs_credit,credit_volume_to_9_november,2022-01-01T00:00:00Z,25798545.0,volume,2022
+carb_lcfs_credit_prices,carb:lcfs_credit,volume_weighted_type1_price,2022-01-01T00:00:00Z,104.59850423308755,price,2022
+carb_lcfs_credit_prices,carb:lcfs_credit,credit_volume_to_9_november,2023-01-01T00:00:00Z,29163142.0,volume,2023
+carb_lcfs_credit_prices,carb:lcfs_credit,volume_weighted_type1_price,2023-01-01T00:00:00Z,72.46717735112355,price,2023
+carb_lcfs_credit_prices,carb:lcfs_credit,credit_volume_to_9_november,2024-01-01T00:00:00Z,36668079.0,volume,2024
+carb_lcfs_credit_prices,carb:lcfs_credit,volume_weighted_type1_price,2024-01-01T00:00:00Z,59.505403590954415,price,2024
+carb_lcfs_credit_prices,carb:lcfs_credit,credit_volume_to_9_november,2025-01-01T00:00:00Z,62022841.0,volume,2025
+carb_lcfs_credit_prices,carb:lcfs_credit,volume_weighted_type1_price,2025-01-01T00:00:00Z,57.3258252281607,price,2025
+carb_lcfs_credit_prices,carb:lcfs_credit,credit_volume_to_9_november,2026-01-01T00:00:00Z,65826736.0,volume,2026
+carb_lcfs_credit_prices,carb:lcfs_credit,volume_weighted_type1_price,2026-01-01T00:00:00Z,73.71357766075474,price,2026

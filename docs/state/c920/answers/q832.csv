@@ -1,0 +1,15 @@
+# Chain 920, q832: Which grids' batteries sent out the most power in the first days of December 2026, and by how much more than in the same days of 2025?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Careful: In part: EIA-930's battery series is held for ERCOT, ISO New England, MISO, SPP (from 2026) and the lower 48 only, not California. Net generation of batteries, hourly MW: the sum of the hours sending power (discharge, MWh), 1 to 14 December (UTC), only the hours held in both years. ERCOT's 2025 hours hold no negative value (no charging shown); its 2026 hours do.
+# eia930_all_storage: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia930_all_storage: Retrieved: 20261216T080557Z (UTC) by warehouse/connectors/eia930_storage.py via the EIA API v2
+# eia930_all_storage: Source: eia:electricity/rto/fuel-type-data Form EIA-930, Hourly Electric Grid Monitor: hourly net generation by energy source, https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_all_storage,eia930:ERCO,battery_discharge_mwh_1_to_14_december,2025-12-01T00:00:00Z,249686.0,discharge,ERCO 2025
+eia930_all_storage,eia930:ERCO,battery_discharge_mwh_1_to_14_december,2026-12-01T00:00:00Z,300232.0,discharge,ERCO 2026
+eia930_all_storage,eia930:ISNE,battery_discharge_mwh_1_to_14_december,2025-12-01T00:00:00Z,8655.0,discharge,ISNE 2025
+eia930_all_storage,eia930:ISNE,battery_discharge_mwh_1_to_14_december,2026-12-01T00:00:00Z,15020.0,discharge,ISNE 2026
+eia930_all_storage,eia930:MISO,battery_discharge_mwh_1_to_14_december,2025-12-01T00:00:00Z,16096.0,discharge,MISO 2025
+eia930_all_storage,eia930:MISO,battery_discharge_mwh_1_to_14_december,2026-12-01T00:00:00Z,25870.0,discharge,MISO 2026
+eia930_all_storage,eia930:US48,battery_discharge_mwh_1_to_14_december,2025-12-01T00:00:00Z,454569.0,discharge,US48 2025
+eia930_all_storage,eia930:US48,battery_discharge_mwh_1_to_14_december,2026-12-01T00:00:00Z,667165.0,discharge,US48 2026

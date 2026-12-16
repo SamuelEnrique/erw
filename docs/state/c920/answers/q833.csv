@@ -1,0 +1,20 @@
+# Chain 920, q833: How much wind power did the central plains grid hold back in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Careful: SPP's daily curtailment of wind and solar (every kind together), MWh, 1 to 15 December of each year, SPP's own footprint (spp:SPP); its western part (spp:SWPW) apart, from 2026.
+# spp_curtailment_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# spp_curtailment_daily: Retrieved: 20261216T083219Z (UTC) by warehouse/connectors/curtailment.py
+# spp_curtailment_daily: Source: spp:ver_curtailments VER Curtailments (5-minute, by BAA), https://portal.spp.org/pages/ver-curtailments (files https://portal.spp.org/file-browser-api/download/ver-curtailments)
+table,entity,variable,ts_utc,value,role,label
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2014-12-01T00:00:00Z,7652.089,wind_curtailed,2014
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2015-12-01T00:00:00Z,20563.919,wind_curtailed,2015
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2016-12-01T00:00:00Z,40552.058999999994,wind_curtailed,2016
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2017-12-01T00:00:00Z,112893.532,wind_curtailed,2017
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2018-12-01T00:00:00Z,43928.128,wind_curtailed,2018
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2019-12-01T00:00:00Z,41249.577,wind_curtailed,2019
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2020-12-01T00:00:00Z,64870.772,wind_curtailed,2020
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2021-12-01T00:00:00Z,579121.667,wind_curtailed,2021
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2022-12-01T00:00:00Z,583151.661,wind_curtailed,2022
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2023-12-01T00:00:00Z,444147.871,wind_curtailed,2023
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2024-12-01T00:00:00Z,530700.731,wind_curtailed,2024
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2025-12-01T00:00:00Z,311302.964,wind_curtailed,2025
+spp_curtailment_daily,spp:SPP,curtailed_wind_mwh_1_to_15_december,2026-12-01T00:00:00Z,640625.198,wind_curtailed,2026

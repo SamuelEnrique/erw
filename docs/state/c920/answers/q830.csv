@@ -1,0 +1,25 @@
+# Chain 920, q830: Which of Texas's weather zones used the most more power from January to November 2026 than in the same months of 2025?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Careful: ERCOT's hourly native load by weather zone, MW, summed over the hours of 1 January to 30 November (Central time) of each year, as TWh; the eight zones and the system.
+# ercot_zone_load_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# ercot_zone_load_hourly: Retrieved: 20261212T160552Z (UTC) by warehouse/connectors/ercot_zone_load.py
+# ercot_zone_load_hourly: Source: ercot:load_hist Electric Reliability Council of Texas (ERCOT), Hourly Load Data Archives, native load by weather zone, https://www.ercot.com/gridinfo/load/load_hist
+table,entity,variable,ts_utc,value,role,label
+ercot_zone_load_hourly,ercot:COAST,load_twh_january_to_november,2025-01-01T00:00:00Z,119.714444488048,twh,COAST 2025
+ercot_zone_load_hourly,ercot:COAST,load_twh_january_to_november,2026-01-01T00:00:00Z,121.91487173637199,twh,COAST 2026
+ercot_zone_load_hourly,ercot:EAST,load_twh_january_to_november,2025-01-01T00:00:00Z,14.651515223985,twh,EAST 2025
+ercot_zone_load_hourly,ercot:EAST,load_twh_january_to_november,2026-01-01T00:00:00Z,15.385225572863,twh,EAST 2026
+ercot_zone_load_hourly,ercot:FWEST,load_twh_january_to_november,2025-01-01T00:00:00Z,59.875998670186995,twh,FWEST 2025
+ercot_zone_load_hourly,ercot:FWEST,load_twh_january_to_november,2026-01-01T00:00:00Z,61.119451263034,twh,FWEST 2026
+ercot_zone_load_hourly,ercot:NCENT,load_twh_january_to_november,2025-01-01T00:00:00Z,123.612646482584,twh,NCENT 2025
+ercot_zone_load_hourly,ercot:NCENT,load_twh_january_to_november,2026-01-01T00:00:00Z,132.885710859478,twh,NCENT 2026
+ercot_zone_load_hourly,ercot:NORTH,load_twh_january_to_november,2025-01-01T00:00:00Z,13.542069654017,twh,NORTH 2025
+ercot_zone_load_hourly,ercot:NORTH,load_twh_january_to_november,2026-01-01T00:00:00Z,13.015863210076,twh,NORTH 2026
+ercot_zone_load_hourly,ercot:SCENT,load_twh_january_to_november,2025-01-01T00:00:00Z,72.029590958087,twh,SCENT 2025
+ercot_zone_load_hourly,ercot:SCENT,load_twh_january_to_november,2026-01-01T00:00:00Z,74.96325296073,twh,SCENT 2026
+ercot_zone_load_hourly,ercot:SOUTH,load_twh_january_to_november,2025-01-01T00:00:00Z,35.932649409301,twh,SOUTH 2025
+ercot_zone_load_hourly,ercot:SOUTH,load_twh_january_to_november,2026-01-01T00:00:00Z,38.688637534579,twh,SOUTH 2026
+ercot_zone_load_hourly,ercot:WEST,load_twh_january_to_november,2025-01-01T00:00:00Z,11.10230985874,twh,WEST 2025
+ercot_zone_load_hourly,ercot:WEST,load_twh_january_to_november,2026-01-01T00:00:00Z,14.506147013586,twh,WEST 2026
+ercot_zone_load_hourly,ercot:system,load_twh_january_to_november,2025-01-01T00:00:00Z,450.46122474565,twh,system 2025
+ercot_zone_load_hourly,ercot:system,load_twh_january_to_november,2026-01-01T00:00:00Z,472.479160151288,twh,system 2026

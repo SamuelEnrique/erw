@@ -1,0 +1,11 @@
+# Chain 920, q834: How much solar and wind power did California hold back in 2026 so far, against the same span of 2025, and how much of it in December?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Careful: CAISO's daily production and curtailment data, MWh: solar and wind curtailed together, 1 January to 14 December (the last day held) and 1 to 14 December of each year; the share is curtailed over curtailed plus produced.
+# caiso_curtailment_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# caiso_curtailment_daily: Retrieved: 20261216T083219Z (UTC) by warehouse/connectors/curtailment.py
+# caiso_curtailment_daily: Source: caiso:production_curtailments Production and curtailments data (5-minute), https://www.caiso.com/library/production-curtailments-data (days before 2026-01-01)
+table,entity,variable,ts_utc,value,role,label
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_and_wind_mwh_ytd,2025-01-01T00:00:00Z,3745718.165,ytd,2025
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_and_wind_mwh_dec,2025-12-01T00:00:00Z,9375.97,dec,2025
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_and_wind_mwh_ytd,2026-01-01T00:00:00Z,5680686.351,ytd,2026
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_and_wind_mwh_dec,2026-12-01T00:00:00Z,81564.735,dec,2026
