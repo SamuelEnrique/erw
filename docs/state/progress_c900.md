@@ -251,6 +251,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 14:54 **Landing AB pushed:** `task/c900-land-32` at `04e6dad6e`, from a fresh `erw-land3`: C920-23 (`067a410af`, head `618d22400`; 309 files, documents and specs only), AA's mark, main and these notes. `held_public` nothing new; tree-walking, readers and singles: 1,134 passed, 58 skipped; scv_freeze 0; freeze 0; 0 em dashes. Before snapshot c900-before-land32 (29 pages, 0 failed). For Samuel: q661's first CSV (commit `ebd48b674`, in the branch's history, so in main's after this landing) held EIA-930 hourly demand for New York, three hours of which equal `nyiso_zone_load_hourly`; chain 920 replaced it with daily sums in `5deb8778d`. The hours are EIA's own public figures (EIA-930 is NYISO's report to EIA), so I land it; a history rewrite would need a force push, which is not this window's to do.
 - 15:24 Gate AB still in its suite (run 49825391976).
 - 15:34 **Landing AB landed:** merge `fb83cad99` (run 49825391976, checks passed 15:28), Vercel success 15:33:59; after snapshot c900-after-land32 against c900-before-land32: 29 pages, 0 differences (expected). C920-23 marked landed on `wip/c900-land33` (landing AC, cut from AB's merge). `erw-land3` removed again.
+- 16:07 No row waiting; the row watch re-armed. The data machine's run starts at 17:00 UTC.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
