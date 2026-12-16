@@ -76,7 +76,8 @@ def _not_read(question):
     ql = (question or "").lower()
     # chain 910 (session 23021, the fifth twenty's e05 to e07): one period's figures are not a figure for each month, the second-highest
     # price is not the highest, and a count of how often something happened needs a level in USD per MWh
-    each = re.search(r"\b(?:each|every) (?:month|day|week|hour|quarter)\b|\bmonth by month\b|\bby month\b|\bmonthly\b|\bdaily\b|\bday by day\b", ql)
+    # session 23146: "each day-ahead hour" is not "each day" (the fourteenth thirty's pb03 was refused for it)
+    each = re.search(r"\b(?:each|every) (?:month|day(?![- ]ahead)|week|hour|quarter)\b|\bmonth by month\b|\bby month\b|\bmonthly\b|\bdaily\b|\bday by day\b", ql)
     if each:
         raise NoData(f"the question asks for \"{each.group(0)}\"; this answer gives one period's figures (a month or a year), not a figure for each "
                      "part of it")
@@ -873,3 +874,351 @@ PY = PY + '''if "day_local" in d.columns:      # session 23134: the months ranke
         print("%s_month_mean_max_usd=%.6f" % (tag, mm.max()))
         print("%s_month_mean_min_usd=%.6f" % (tag, mm.min()))
 '''
+
+
+# chain 910 (session 23141, the fourteenth thirty's pa01, a battery operator's "On how many days of 2025 did the real-time price at ERCOT's hub
+# average swing more than $200/MWh between the day's highest and lowest 15-minute interval?", given the days with an interval above $200).
+# A count of days whose swing within the day passed a level in dollars is read: each day's highest price less its lowest, over ERCOT's
+# operating day on Central prevailing time (real-time 15-minute intervals, day-ahead hours), on the days with 99 percent of their intervals
+# held; the widest day is named. The market asked leads. A swing within the day asked with no level is refused by name
+DAY_SWING = re.compile(r"\b(?:swing\w*|swung|spread|range|gap|difference)\b")
+INTRADAY = re.compile(r"\b(?:the|each|a|that) day'?s (?:highest|dearest|top|maximum|max|peak)\b|\bwithin (?:the|a|each|one) day\b|\bintra-?day\b|"
+                      r"\b(?:highest|dearest|top) and (?:lowest|cheapest|bottom) (?:15-minute |five-minute )?(?:intervals?|hours?|prices?) "
+                      r"(?:of|in) (?:the|each|a|that) day\b")
+_compute_141 = compute
+_numbers_141 = numbers
+_card_141 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    ql = (question or "").lower()
+    try:
+        rows, meta = _compute_141(in_dir, question)
+    except NoData as e:
+        if "names no level in USD per MWh" in str(e) and DAY_SWING.search(ql) and INTRADAY.search(ql):
+            raise NoData("the question counts the days whose price swung within the day and names no swing in USD per MWh; this answer counts "
+                         "the days whose highest price less their lowest passed a level named in dollars") from e
+        raise
+    if meta.get("days") and DAY_SWING.search(ql) and INTRADAY.search(ql):
+        if meta.get("above") is None:
+            raise NoData("the question counts the days whose price swung within the day and names no swing in USD per MWh; this answer counts "
+                         "the days whose highest price less their lowest passed a level named in dollars")
+        for r in rows:
+            r["day_swing"] = True
+        meta["day_swing"] = True
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_141(rows)
+    if not rows or "day_swing" not in rows[0]:
+        return out
+    x = rows[0]["threshold_usd"]
+    for mk, tag, per in (("day-ahead", "dam", 1), ("real-time", "rtm", 4)):
+        by = {}
+        for r in rows:
+            if r["market"] == mk:
+                by.setdefault(r["day_central"], []).append(r["usd_mwh"])
+        held = {d: max(v) - min(v) for d, v in by.items() if len(v) >= 0.99 * _hours_134(d) / pd.Timedelta(hours=1) * per}
+        if not held:
+            continue
+        w = min(held, key=lambda d: (-round(held[d], 6), d))
+        out.update({f"{tag}_swing_days_held": len(held), f"{tag}_swing_days_past": sum(1 for v in held.values() if v > x),
+                    f"{tag}_swing_widest_day": w, f"{tag}_swing_widest_usd": round(held[w], 6),
+                    f"{tag}_swing_mean_usd": round(sum(held.values()) / len(held), 6)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_141(rows, meta, n)
+    if not meta.get("day_swing"):
+        return out
+    lvl = f"more than USD {fmt(meta['above'], 0 if float(meta['above']).is_integer() else 2)} per MWh"
+    unit = {"rtm": "15-minute interval", "dam": "hour"}
+    names = {"rtm": "real-time", "dam": "day-ahead"}
+    first = ["rtm", "dam"] if meta.get("lead") == "rtm" else ["dam", "rtm"]
+    parts = []
+    for i, tag in enumerate(first):
+        if f"{tag}_swing_days_held" not in n:
+            parts.append(f"no day of the {names[tag]} price is held whole")
+            continue
+        wd = pd.Timestamp(n[f"{tag}_swing_widest_day"]).strftime("%d %B").lstrip("0")
+        if i == 0:
+            parts.append(f"In {meta['label']}, the {names[tag]} price at {meta['words']} swung {lvl} between the day's highest and lowest "
+                         f"{unit[tag]} on {fmt(n[f'{tag}_swing_days_past'], 0)} of the {fmt(n[f'{tag}_swing_days_held'], 0)} days held (widest "
+                         f"{wd}, USD {fmt(n[f'{tag}_swing_widest_usd'], 2)}; USD {fmt(n[f'{tag}_swing_mean_usd'], 2)} on an average day)")
+        else:
+            k = n[f"{tag}_swing_days_past"]
+            parts.append(f"the {names[tag]} price, between its highest and lowest {unit[tag]}, on {fmt(k, 0)} day{'' if k == 1 else 's'} "
+                         f"(widest {wd}, USD {fmt(n[f'{tag}_swing_widest_usd'], 2)})")
+    out["subtitle"] = "; ".join(parts)
+    out["why"] = ("A day's swing is its highest price less its lowest, over ERCOT's operating day on Central prevailing time (real-time "
+                  "15-minute intervals, day-ahead hours), on the days with 99 percent of their intervals held; a day is counted when its swing "
+                  "is above the level. " + out["why"].replace("A day is ERCOT's operating day on Central prevailing time; it is counted when "
+                                                                    "it holds at least one price past the level. ", ""))
+    return out
+
+
+PY = PY + '''if "day_swing" in d.columns:      # session 23141: the days whose swing within the day passed the level
+    x = float(d["threshold_usd"].dropna().iloc[0])
+    for mk, tag, per in (("day-ahead", "dam", 1), ("real-time", "rtm", 4)):
+        p = d[d["market"] == mk]
+        g = p.groupby("day_central")["usd_mwh"].agg(["max", "min", "count"])
+        need = pd.Series([((pd.Timestamp(i) + pd.Timedelta(days=1)).tz_localize("America/Chicago") - pd.Timestamp(i).tz_localize("America/Chicago"))
+                          / pd.Timedelta(hours=1) * per for i in g.index], index=g.index)
+        g = g[g["count"] >= 0.99 * need]
+        if not len(g):
+            continue
+        s = (g["max"] - g["min"]).round(6)
+        print("%s_swing_days_held=%d" % (tag, len(s)))
+        print("%s_swing_days_past=%d" % (tag, (s > x).sum()))
+        w = s[s == s.max()].index.min()
+        print("%s_swing_widest_day=%s" % (tag, w))
+        print("%s_swing_widest_usd=%.4f" % (tag, s.max()))
+        print("%s_swing_mean_usd=%.4f" % (tag, s.mean()))
+'''
+
+
+# chain 910 (session 23143, the fourteenth thirty's pa03, a data center developer's "From 6 p.m. to 9 p.m. Central in September 2025, what did
+# real-time power average at ERCOT's South hub, and how many tons of CO2 per MWh did the grid emit on average in those hours?", given the
+# price without the CO2). When the question asks for CO2 or emissions, the grid's average CO2 rate over the same day-ahead hours is given
+# beside the price: ERCOT's balancing authority in EIA-930 (carbon_intensity_hourly, intensity_demand, kg per MWh), the rate the flat-load
+# answer reads, each hour once (the plain mean, not weighted by demand), in tonnes per MWh and kilograms. It is given when the rate is held in
+# 95 percent of the hours read (the flat-load answer's floor); under it, the count is said and no rate is given. No missing hour is filled
+from q_flat_load_dollars_tons import _rate_rows as _rate_rows_143, CI_TABLE as _CI_143, FLOOR as _FLOOR_143      # noqa: E402
+
+CO2_ASKED = re.compile(r"\bco2\b|\bco₂\b|\bemit\w*|\bemission\w*|\bemitted\b")
+COVERS = set(COVERS) | {"emission"}      # the engine's measure check: emissions asked beside the price are given (compute)
+_compute_143 = compute
+_numbers_143 = numbers
+_card_143 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_143(in_dir, question)
+    if not CO2_ASKED.search((question or "").lower()):
+        return rows, meta
+    hrs = sorted({pd.Timestamp(r["interval_start_utc"]) for r in rows if r["market"] == "day-ahead"})
+    if not hrs:
+        return rows, meta
+    z = "%Y-%m-%dT%H:%M:%SZ"
+    ci = _rate_rows_143("ERCOT", in_dir, hrs[0].strftime(z), (hrs[-1] + pd.Timedelta(hours=1)).strftime(z))
+    rate = {pd.Timestamp(t): float(v) for t, v in zip(ci["ts_utc"], ci["value"])}
+    for r in rows:
+        r["co2_kg_mwh"] = rate.get(pd.Timestamp(r["interval_start_utc"])) if r["market"] == "day-ahead" else None
+    meta["co2"] = True
+    meta["tables"] = list(meta.get("tables") or []) + [table_line(_CI_143, in_dir)]
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_143(rows)
+    if not rows or "co2_kg_mwh" not in rows[0]:
+        return out
+    d = [r for r in rows if r["market"] == "day-ahead"]
+    held = [r["co2_kg_mwh"] for r in d if r["co2_kg_mwh"] is not None]
+    out.update({"co2_hours": len(d), "co2_hours_held": len(held)})
+    if held and len(held) >= _FLOOR_143 * len(d):
+        out["co2_kg_mwh_mean"] = round(sum(held) / len(held), 6)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_143(rows, meta, n)
+    if not meta.get("co2"):
+        return out
+    h, k = n["co2_hours"], n["co2_hours_held"]
+    if "co2_kg_mwh_mean" in n:
+        kg = n["co2_kg_mwh_mean"]
+        out["subtitle"] += (f". In those hours ERCOT's grid emitted {fmt(kg / 1000, 2)} tonnes of CO2 per MWh on average ({fmt(kg, 0)} kg, the plain "
+                            f"mean of the {fmt(k, 0)} hours whose rate is held, of {fmt(h, 0)})")
+        out["why"] += (" The CO2 rate is EIA-930's CO2 of the electricity consumed over demand for ERCOT's balancing authority "
+                       "(carbon_intensity_hourly, intensity_demand), in the same day-ahead hours as the price, each hour once, not weighted by "
+                       "demand; it is the grid's average, not the marginal plant's, and a load added in those hours would not change emissions by it.")
+    else:
+        out["subtitle"] += (f". The CO2 rate is not given: ERCOT's hourly rate is held in {fmt(k, 0)} of the {fmt(h, 0)} hours read, under the 95 "
+                            "percent this answer needs, and no missing hour is filled")
+    return out
+
+
+PY = PY + '''if "co2_kg_mwh" in d.columns:      # session 23143: the grid's average CO2 rate in the same day-ahead hours
+    c = d.loc[d["market"] == "day-ahead", "co2_kg_mwh"]
+    print("co2_hours=%d" % len(c))
+    print("co2_hours_held=%d" % c.notna().sum())
+    if c.notna().sum() >= 0.95 * len(c) and c.notna().any():
+        print("co2_kg_mwh_mean=%.6f" % c.mean())
+'''
+
+
+# chain 910 (session 23146, the fourteenth thirty's pb03, a solar developer's "Weighting each day-ahead hour by ERCOT's solar output, what price
+# did solar capture at the West hub in 2025, against the plain average?", refused for "each day", read in "each day-ahead hour"). A price
+# weighted by ERCOT's solar or wind output is read: each day-ahead hour's price (and each real-time interval's) times ERCOT's system-wide
+# output in that hour (ercot_wind_solar_output_hourly, ERCOT PG7-126-M, hour starts in UTC), summed and over the output summed, beside the
+# plain mean of the same hours. The output must be held in 99 percent of the period's hours. The weight is ERCOT's whole fleet, not a plant at
+# the hub, and the figure is not what any plant was paid (curtailment, location and contracts are not in it)
+WEIGHTED = re.compile(r"\bweight\w*|\bcaptur\w*|\b(?:solar|wind)[- ]weighted\b")
+WEIGHT_FUEL = re.compile(r"\b(solar|wind)\b")
+OUTPUT_TABLE = "ercot_wind_solar_output_hourly"
+_compute_146 = compute
+_numbers_146 = numbers
+_card_146 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    ql = (question or "").lower()
+    fuels = set(WEIGHT_FUEL.findall(ql))
+    if not (WEIGHTED.search(ql) and fuels):
+        return _compute_146(in_dir, question)
+    if len(fuels) > 1:
+        raise NoData("the question names solar and wind; this answer weights the price by one fleet's output at a time")
+    fuel = fuels.pop()
+    rows, meta = _compute_146(in_dir, question)
+    var = f"{fuel}_generation_mw"
+    hrs = sorted({pd.Timestamp(r["interval_start_utc"]).floor("h") for r in rows})
+    if not hrs:
+        return rows, meta
+    z = "%Y-%m-%dT%H:%M:%SZ"
+    lo, hi = hrs[0].strftime(z), (hrs[-1] + pd.Timedelta(hours=1)).strftime(z)
+    w = read_table(OUTPUT_TABLE, in_dir, usecols=["entity", "variable", "ts_utc", "value", "retrieved_at"],
+                   keep=lambda c: (c["entity"] == "ercot:system") & (c["variable"] == var) & (c["ts_utc"] >= lo) & (c["ts_utc"] < hi))
+    mw = {pd.Timestamp(t): float(v) for t, v in zip(w["ts_utc"], w["value"])}
+    held = sum(1 for h in hrs if h in mw)
+    if held < 0.99 * len(hrs):
+        raise NoData(f"ERCOT's hourly {fuel} output is held in {held:,} of the {len(hrs):,} hours of {meta['label']} ({OUTPUT_TABLE} holds "
+                     f"ERCOT's yearly workbooks, 2023 to 2025), under 99 percent")
+    for r in rows:
+        r["weight_mw"] = mw.get(pd.Timestamp(r["interval_start_utc"]).floor("h"))
+    meta.update({"weight": fuel, "tables": list(meta.get("tables") or []) + [table_line(OUTPUT_TABLE, in_dir)]})
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_146(rows)
+    if not rows or "weight_mw" not in rows[0]:
+        return out
+    for mk, tag in (("day-ahead", "dam"), ("real-time", "rtm")):
+        p = [(r["usd_mwh"], r["weight_mw"]) for r in rows if r["market"] == mk and r["weight_mw"] is not None]
+        if not p:
+            continue
+        sw = sum(x for _, x in p)
+        out.update({f"{tag}_weighted_usd": round(sum(v * x for v, x in p) / sw, 6) if sw else None,
+                    f"{tag}_weighted_plain_usd": round(sum(v for v, _ in p) / len(p), 6), f"{tag}_weighted_count": len(p)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_146(rows, meta, n)
+    fuel = meta.get("weight")
+    if not fuel:
+        return out
+    names = {"dam": ("day-ahead", "hours"), "rtm": ("real-time", "15-minute intervals")}
+    order = ["rtm", "dam"] if meta.get("lead") == "rtm" else ["dam", "rtm"]
+    parts = []
+    for i, tag in enumerate(order):
+        if n.get(f"{tag}_weighted_usd") is None:
+            continue
+        wv, pv = n[f"{tag}_weighted_usd"], n[f"{tag}_weighted_plain_usd"]
+        ratio = wv / pv * 100 if pv else None
+        if i == 0:
+            parts.append(f"Weighted by ERCOT's {fuel} output in each hour, the {names[tag][0]} price at {meta['words']} over {meta['label']} was USD "
+                         f"{fmt(wv, 2)} per MWh, against a plain average of USD {fmt(pv, 2)} over the same {fmt(n[f'{tag}_weighted_count'], 0)} "
+                         f"{names[tag][1]}" + (f": {fuel}'s hours captured {fmt(ratio, 1)}% of the average" if ratio is not None else ""))
+        else:
+            parts.append(f"the {names[tag][0]} price, weighted the same way, USD {fmt(wv, 2)} against USD {fmt(pv, 2)}")
+    out["subtitle"] = "; ".join(parts)
+    out["why"] = (f"Each price is weighted by ERCOT's system-wide {fuel} output in its hour (ERCOT PG7-126-M, Hourly Aggregated Wind and Solar "
+                  f"Output, {OUTPUT_TABLE}, {fuel}_generation_mw, MW, hour starts in UTC; a real-time interval takes its hour's output): the sum "
+                  f"of price times MW over the sum of MW. The plain average is the unweighted mean of the same hours. The weight is ERCOT's whole "
+                  f"{fuel} fleet, not a plant at the hub, and the figure is not what any plant was paid: curtailment, a plant's location and its "
+                  "contracts are not in it. " + out["why"])
+    return out
+
+
+PY = PY + '''if "weight_mw" in d.columns:      # session 23146: the price weighted by ERCOT's solar or wind output in each hour
+    for mk, tag in (("day-ahead", "dam"), ("real-time", "rtm")):
+        p = d[(d["market"] == mk) & d["weight_mw"].notna()]
+        if len(p):
+            print("%s_weighted_usd=%.6f" % (tag, (p["usd_mwh"] * p["weight_mw"]).sum() / p["weight_mw"].sum()))
+            print("%s_weighted_plain_usd=%.6f" % (tag, p["usd_mwh"].mean()))
+            print("%s_weighted_count=%d" % (tag, len(p)))
+'''
+
+
+# chain 910 (session 23150, the fourteenth thirty's pe01, a trader's "What was ERCOT North's average day-ahead on-peak price, weekdays from
+# 7 a.m. to 10 p.m. Central, in the fourth quarter of 2025?", refused for asking on-peak). Weekdays (Monday to Friday) or weekends (Saturday
+# and Sunday), named, keep the day-ahead hours and real-time intervals of those days on Central prevailing time, with the clock window, if
+# one is named, read as before (session 23126); the days kept must hold 99 percent of their hours. On-peak is read only as the question
+# defines it, with its days and its clock hours both named; on-peak with either missing, and off-peak, are refused by name, because the
+# tables hold no definition of their own. A weekday holiday is a weekday here, and the card says so
+DOW_WORDS = re.compile(r"\b(?:on |only on |on the )?(?:weekdays?|weekends?|week-?days?|week-?ends?|business days|working days|"
+                       r"mondays? (?:to|through|thru|-) fridays?|saturdays? and sundays?)(?: only)?\b,?", re.IGNORECASE)
+ONPEAK = re.compile(r"\bon[- ]?peak\b", re.IGNORECASE)
+OFFPEAK = re.compile(r"\boff[- ]?peak\b", re.IGNORECASE)
+# on-peak passes the engine's list only beside weekdays or weekends named (test 15806 keeps "on-peak hours" alone refused there)
+CONDITIONS_READ = tuple(CONDITIONS_READ) + (r"\bweekdays?\b", r"\bweekends?\b", r"\bbusiness days\b",
+                                            r"\bon[- ]peak\b(?=.*\b(?:weekdays?|weekends?)\b)|\b(?:weekdays?|weekends?)\b.*\bon[- ]peak\b")
+_compute_150 = compute
+_card_150 = card
+
+
+def _days_150(question):
+    m = DOW_WORDS.search(question or "")
+    if not m:
+        return None
+    t = m.group(0).lower()
+    return "weekends" if ("weekend" in t or "week-end" in t or "saturday" in t) else "weekdays"
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = question or ""
+    if OFFPEAK.search(q):
+        raise NoData("the question asks for off-peak hours; the tables hold no definition of ERCOT's off-peak, and this answer reads the days and "
+                     "clock hours a question names (as \"weekdays from 7 a.m. to 10 p.m. Central\")")
+    days = _days_150(q)
+    onpeak = bool(ONPEAK.search(q))
+    if onpeak and not (days and _window_126(q)):
+        raise NoData("the question asks for on-peak and does not name both its days and its clock hours; the tables hold no definition of ERCOT's "
+                     "on-peak, and this answer reads on-peak as the question defines it (as \"weekdays from 7 a.m. to 10 p.m. Central\")")
+    if not days:
+        return _compute_150(in_dir, question)
+    q2 = ONPEAK.sub(" ", DOW_WORDS.sub(" ", q, count=1))
+    rows, meta = _compute_150(in_dir, q2)
+    if meta.get("days") or meta.get("month_rank") or meta.get("day_swing"):
+        raise NoData(f"the question names {days} and a figure of days or months; this answer reads {days} for a period's mean prices and counts")
+    keep = (0, 1, 2, 3, 4) if days == "weekdays" else (5, 6)
+    local = {r["interval_start_utc"]: pd.Timestamp(r["interval_start_utc"]).tz_convert(TZ) for r in rows}
+    alld = sorted({local[r["interval_start_utc"]].date() for r in rows if r["market"] == "day-ahead"})
+    if not alld:
+        raise NoData(f"no day-ahead hour is held for {meta['label']}")
+    span = pd.date_range(alld[0], alld[-1], freq="D")
+    kept = [d for d in span if d.weekday() in keep]
+    rows = [r for r in rows if local[r["interval_start_utc"]].weekday() in keep]
+    per = meta.get("window_hours") or 24
+    nd = sum(1 for r in rows if r["market"] == "day-ahead")
+    nr = sum(1 for r in rows if r["market"] == "real-time")
+    need = len(kept) * per      # a change of clock falls on a Sunday: a weekday has its 24 hours
+    if not kept or nd < 0.99 * need or nr < 0.99 * need * 4:
+        raise NoData(f"{meta['label']} holds {nd:,} day-ahead hours and {nr:,} real-time intervals on its {len(kept)} {days}, of {need:,} hours, under "
+                     "99 percent")
+    words = "weekdays (Monday to Friday)" if days == "weekdays" else "weekends (Saturday and Sunday)"
+    meta.update({"dow": days, "dow_words": words, "dow_days": len(kept), "onpeak": onpeak,
+                 "asks": meta["asks"].replace(f"over {meta['label']}", f"on {words}, over {meta['label']}", 1)})
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_150(rows, meta, n)
+    if not meta.get("dow"):
+        return out
+    words, lab = meta["dow_words"], meta["label"]
+    if meta.get("window") and f" {meta['window']} each day," in out["subtitle"]:
+        out["subtitle"] = out["subtitle"].replace(f" {meta['window']} each day,", f" {meta['window']} on {words},", 1)
+    else:
+        out["subtitle"] = out["subtitle"].replace(f" over {lab}", f" on {words} over {lab}", 1)
+    if meta.get("onpeak"):
+        out["subtitle"] = out["subtitle"].replace(" day-ahead price at ", " on-peak day-ahead price at ", 1)
+    out["why"] += (f" Only {words} on Central prevailing time are read: {fmt(meta['dow_days'], 0)} days of {lab}; a holiday that falls on a "
+                   f"{'weekday is a weekday here' if meta['dow'] == 'weekdays' else 'weekday is not read'}." +
+                   (" On-peak is read as the question defines it, the days and the clock hours it names; the tables hold no definition of "
+                    "their own." if meta.get("onpeak") else ""))
+    return out

@@ -872,3 +872,135 @@ def card(rows, meta, n):      # noqa: F811
     out["subtitle"] = re.sub(r"\bCAISO (USD|\d)", rf"CAISO at its {h} hub \1", out["subtitle"], count=1)
     out["why"] = out["why"].replace("the plain mean of CAISO's SP15 and NP15", f"CAISO's {h} hub alone, the hub the question names")
     return out
+
+
+# chain 910 (session 23147, the fourteenth thirty's pb04, a buyer's "For a flat 100 MW load at ERCOT's North hub through 2025, how far apart
+# were its day-ahead and real-time energy bills in dollars, and how many tons of CO2 did it carry at the grid's average rate?", refused for
+# asking real time). Two mends, for ERCOT alone. One of ERCOT's hubs named (North, Houston, South, West, or the hub average) is the price read,
+# as SP15 or NP15 is for CAISO (session 23127): the hub average was read for "ERCOT's North hub" and the card did not say so. And real time
+# asked for ERCOT is read beside day-ahead: the same hours the day-ahead answer counts are priced at the hub's real-time 15-minute
+# intervals, each hour the mean of its four (what a flat load pays for the hour's MWh), and every one of those hours must hold its four
+# intervals, or the count is said. The real-time bill and the day-ahead bill are set one against the other. Real time is not read for CAISO
+# or SPP here, in a daily window, or by month: those stay refused by name
+_ERCOT_HUBS_147 = {"HB_NORTH": ("north hub", "North hub"), "HB_HOUSTON": ("houston hub", "Houston hub"), "HB_SOUTH": ("south hub", "South hub"),
+                   "HB_WEST": ("west hub", "West hub"), "HB_HUBAVG": ("hub average", "hub average")}
+_RT_147 = re.compile(r"\b(?:real[- ]?time|realtime|rtm)\b", re.IGNORECASE)
+_compute_147 = compute
+_numbers_147 = numbers
+_card_147 = card
+
+
+def _ercot_hub_147(question):
+    if _grids(question) != ["ERCOT"]:
+        return None
+    ql = (question or "").lower()
+    named = [h for h, (w, _) in _ERCOT_HUBS_147.items() if re.search(rf"\b{w}\b", ql)]
+    if len(named) > 1:
+        raise NoData("the question names more than one of ERCOT's hubs; this answer prices a load at one")
+    return named[0] if named else None
+
+
+def compute(in_dir=None, question=None, _co2_out=None):      # noqa: F811
+    hub = _ercot_hub_147(question)
+    rt = _RT_147.search(question or "") is not None and _grids(question) == ["ERCOT"]
+    if hub is None and not rt:
+        return _compute_147(in_dir, question, _co2_out) if _co2_out is not None else _compute_147(in_dir, question)
+    node = hub or "HB_HUBAVG"
+    if rt and (BY_MONTH.search(_words(question)) or _window(question)):
+        raise NoData("the question asks for real-time prices by month or in a daily window; this answer prices those at the day-ahead hourly "
+                     "prices only, and reads real time beside day-ahead for a load in every hour of the period, as a whole")
+    q2 = _RT_147.sub(" ", question) if rt else question
+    keep = HUBS["ERCOT"]
+    HUBS["ERCOT"] = [("ercot_dam", node)]
+    try:
+        rows, meta = _compute_147(in_dir, q2, _co2_out) if _co2_out is not None else _compute_147(in_dir, q2)
+        if rt:
+            if meta.get("window") or meta.get("by_month"):
+                raise NoData("the question asks for real-time prices in a daily window or by month; this answer reads real time beside day-ahead "
+                             "for a load in every hour of the period, as a whole")
+            if "price" not in meta["asked"]:
+                raise NoData("the question asks for real time and for no dollars; this answer sets a real-time bill beside the day-ahead one")
+            a = pd.Timestamp(meta["first"])
+            b = pd.Timestamp(meta["last"]) + pd.Timedelta(hours=1)
+            price, _r, _c = _prices("ERCOT", in_dir, a, b)
+            own = price.index
+            if "co2" in meta["asked"] and not meta.get("co2_out"):
+                rate, _cr = _rates("ERCOT", in_dir, a, b)
+                own = own.intersection(rate.index)
+    finally:
+        HUBS["ERCOT"] = keep
+    meta["ercot_hub"] = node
+    if not rt:
+        return rows, meta
+    z = "%Y-%m-%dT%H:%M:%SZ"
+    lo, hi = a.strftime(z), b.strftime(z)
+    d = read_table("ercot_all_hub_prices_history", in_dir, usecols=["ts_utc", "value", "market", "node", "retrieved_at"],
+                   keep=lambda c: (c["market"] == "ercot_rtm") & (c["node"] == node) & (c["ts_utc"] >= lo) & (c["ts_utc"] < hi))
+    d["value"] = d["value"].astype(float)
+    d["hour"] = d["ts_utc"].str[:13] + ":00:00Z"
+    g = d.groupby("hour")["value"].agg(["count", "sum"])
+    hours = sorted(own)
+    short = [h for h in hours if h not in g.index or g.loc[h, "count"] != 4]
+    figured = sum(int(r["hours"]) for r in rows if r["measure"] == "price")
+    if len(hours) != figured:
+        raise NoData(f"the day-ahead hours read again ({len(hours):,}) are not the {figured:,} the answer counts; real time is not set beside them")
+    if short:
+        raise NoData(f"{len(short):,} of the {len(hours):,} hours the day-ahead answer counts lack one of their four real-time 15-minute intervals "
+                     f"at {_ERCOT_HUBS_147[node][1]}; this answer sets real time beside day-ahead over the same hours only, and fills none")
+    months = {}
+    for h in hours:
+        months.setdefault(h[:7], []).append(h)
+    mw = rows[0]["mw"]
+    read = d["retrieved_at"].max()
+    for m, hs in sorted(months.items()):
+        base = next(r for r in rows if r["measure"] == "price" and r["month"] == m)
+        rows.append({"grid": "ERCOT", "measure": "price_rt", "month": m, "mw": mw, "hours": len(hs), "hours_in_month": base["hours_in_month"],
+                     "sum": round(float(sum(g.loc[h, "sum"] / 4 for h in hs)), 4),
+                     "unit": "USD per MWh summed over the hours, each hour the mean of its four real-time 15-minute prices",
+                     "table": "ercot_all_hub_prices_history", "tables": f"ercot_all_hub_prices_history {node} {4 * len(hs)} real-time intervals",
+                     "read": read})
+    meta["rt"] = True
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_147([r for r in rows if r["measure"] != "price_rt"])
+    rt = [r for r in rows if r["measure"] == "price_rt"]
+    if rt:
+        s = sum(float(r["sum"]) for r in rt)
+        h = sum(int(r["hours"]) for r in rt)
+        out["ercot_usd_rt"] = round(out["mw"] * s, 2)
+        out["ercot_usd_mwh_rt"] = round(s / h, 4)
+        out["usd_rt_less_dam"] = round(out["ercot_usd_rt"] - out["ercot_usd"], 2)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_147([r for r in rows if r["measure"] != "price_rt"], meta, n)
+    node = meta.get("ercot_hub")
+    if not node:
+        return out
+    name = _ERCOT_HUBS_147[node][1]
+    if node != "HB_HUBAVG":
+        out["subtitle"] = re.sub(r"\bERCOT (USD|\d)", rf"ERCOT at its {name} \1", out["subtitle"], count=1)
+        out["why"] = out["why"].replace("(ERCOT's hub average;", f"(ERCOT's {name} ({node}) alone, the hub the question names;", 1)
+    if meta.get("rt"):
+        d = n["usd_rt_less_dam"]
+        way = "more" if d > 0 else "less" if d < 0 else "the same"
+        out["subtitle"] += (f". At real-time prices over the same hours it paid USD {fmt(n['ercot_usd_rt'] / 1e6, 1)} million, USD "
+                            f"{fmt(abs(d) / 1e6, 2)} million {way} than day-ahead (USD {fmt(n['ercot_usd_mwh_rt'], 2)} per MWh against "
+                            f"{fmt(n['ercot_usd_mwh'], 2)})")
+        out["why"] += (f" Real time: each of the same hours is priced at the mean of its four real-time 15-minute settlement point prices at "
+                       f"ERCOT's {name} ({node}, ercot_all_hub_prices_history), what a load drawing the same MW through the hour pays for its MWh; "
+                       "every hour counted holds its four intervals.")
+    return out
+
+
+PY = PY + '''r = pd.read_csv(path, skiprows=skip)      # session 23147: real time over the same hours
+r = r[r["measure"] == "price_rt"]
+if len(r):
+    s = r["sum"].astype(float).sum()
+    print("ercot_usd_rt=%.2f" % (mw * s))
+    print("ercot_usd_mwh_rt=%.4f" % (s / r["hours"].astype(int).sum()))
+    print("usd_rt_less_dam=%.2f" % (mw * s - usd["ERCOT"]))
+'''

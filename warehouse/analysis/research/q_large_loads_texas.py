@@ -194,3 +194,76 @@ AVOID = tuple(globals().get("AVOID", ())) + ("spend", "spent", "spending", "inve
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before?'
+
+
+# chain 910 (session 23152, the fourteenth thirty's pf04, a utility planner's "Between ERCOT's large-load reports of mid-2025 and mid-2026, how
+# many MW were newly approved to energize?", refused for naming 2025). Two times named are two reports: "mid-2025" (the middle of 2025) is the
+# report nearest 1 July of that year, within 45 days, and a month named with its year ("June 2026") is the report of that month; the card names
+# each report read and the nearest one passed over. The approved MW of the later report less the earlier's is the change asked; the report
+# gives the approved total, not each load, so the change is new approvals less any taken off the list, and the card says so. A year named in
+# any other way stays refused by name: the card reads the latest report and the one about a year before, or two reports named so
+ANY_YEAR = True
+ANY_MONTH = True
+_MONTHS_152 =("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december")
+_TIME_152 = re.compile(r"\b(?:mid-?|the middle of |middle of )((?:19|20)\d\d)\b|\b(" + "|".join(_MONTHS_152) + r") ((?:19|20)\d\d)\b", re.IGNORECASE)
+_compute_152 = compute
+_card_152 = card
+
+
+def _pick_152(rows, m):
+    import datetime as dt
+    if m.group(1):
+        aim = dt.date(int(m.group(1)), 7, 1)
+        near = sorted(rows, key=lambda r: (abs((dt.date.fromisoformat(r["report_day"]) - aim).days), r["report_day"]))
+        if not near or abs((dt.date.fromisoformat(near[0]["report_day"]) - aim).days) > 45:
+            raise NoData(f"no report of ERCOT's held lies within 45 days of 1 July {m.group(1)}, the middle of the year named")
+        other = near[1] if len(near) > 1 and abs((dt.date.fromisoformat(near[1]["report_day"]) - aim).days) <= 45 else None
+        return near[0], f"the middle of {m.group(1)}", other
+    mon = f"{m.group(3)}-{_MONTHS_152.index(m.group(2).lower()) + 1:02d}"
+    inmon = [r for r in rows if r["report_day"].startswith(mon)]
+    if len(inmon) != 1:
+        raise NoData(f"the table holds {len(inmon)} reports of ERCOT's dated in {m.group(2).title()} {m.group(3)}; this answer reads one report for a month named")
+    return inmon[0], f"{m.group(2).title()} {m.group(3)}", None
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = question or ""
+    times = list(_TIME_152.finditer(q))
+    years = re.findall(r"\b(?:19|20)\d\d\b", q)
+    if not years:
+        bare = re.search(r"\b(" + "|".join(m for m in _MONTHS_152 if m != "may") + r")\b", q, re.IGNORECASE)
+        if bare:      # ANY_MONTH lets a month through the engine; one with no year is not a report named
+            raise NoData(f"the question names {bare.group(1).title()} and no year; this answer reads two reports named by month and year")
+        return _compute_152(in_dir, question)
+    if len(times) != 2 or len(years) != 2:
+        raise NoData("the question names a year; this answer reads ERCOT's latest report and the one about a year before, or two reports named "
+                     "by their times (\"mid-2025 and mid-2026\", \"June 2025 and June 2026\")")
+    rows, meta = _compute_152(in_dir, _TIME_152.sub(" ", q))
+    picked = [_pick_152(rows, m) for m in times]
+    (r1, w1, o1), (r2, w2, o2) = sorted(picked, key=lambda p: p[0]["report_day"])
+    if r1["report_day"] == r2["report_day"]:
+        raise NoData(f"the two times named fall to the same report of ERCOT's ({r1['report_day']}); this answer sets one report against another")
+    meta.update({"growth_asked": True, "mw_asked": False, "running_year": False, "two_named": ((w1, o1), (w2, o2)), "held_reports": len(rows),
+                 "asks": f"How much did the MW of large load ERCOT had approved to energize change between its report nearest {w1} and its report "
+                         f"nearest {w2}?"})
+    return [r1, r2], meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_152(rows, meta, n)
+    if not meta.get("two_named"):
+        return out
+    (w1, o1), (w2, o2) = meta["two_named"]
+
+    def said(day, w, other):
+        tail = f", the nearest to {w}" if w.startswith("the middle") else f", of {w}"
+        if other is not None:
+            tail += f" (the next nearest, {other['report_day']}, is passed over)"
+        return f"{day}{tail}"
+    out["subtitle"] = out["subtitle"].replace(", the newest the ERW holds,", ",", 1)
+    out["why"] = (f"The two reports are read as the question names them: {said(n['earlier_report'], w1, o1)}, and {said(n['latest_report'], w2, o2)}. "
+                  "ERCOT's report gives the total MW approved to energize, not each load, so the change is the loads newly approved less any taken off "
+                  "the list between the two reports. " + out["why"].replace(f"The warehouse holds {n['reports']} reports with both figures; the last it "
+                                                                          "holds is the one above, and later reports are not in it. ",
+                                                                          f"The warehouse holds {meta['held_reports']} reports with both figures. "))
+    return out

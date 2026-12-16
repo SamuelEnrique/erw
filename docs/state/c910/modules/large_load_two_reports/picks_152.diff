@@ -1,0 +1,4 @@
+489c489
+< thirty_n_c910.json:pf04	none (period)	Between ERCOT's large-load reports of mid-2025 and mid-2026, how many MW were newly approved to energize?
+---
+> thirty_n_c910.json:pf04	large_loads_texas_peak_share	Between ERCOT's large-load reports of mid-2025 and mid-2026, how many MW were newly approved to energize?

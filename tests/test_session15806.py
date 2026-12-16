@@ -680,12 +680,14 @@ class SixthTwenty(unittest.TestCase):
         for q, want in (("What was ERCOT's lowest hourly demand in 2025, in MW?", "peak_demand_year"),
                         ("How much solar did CAISO curtail in April 2025, in MWh?", "curtailment_year"),
                         ("How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?", "ercot_hub_price"),
-                        ("How many US nuclear reactors were running with no outage on 1 November 2026?", "nuclear_reactors_day")):
+                        ("How many US nuclear reactors were running with no outage on 1 November 2026?", "nuclear_reactors_day"),
+                        # chain 910 (session 23140): the battery answer reads a size since then (the fourteenth thirty's pa04)
+                        ("How many battery generators of 100 MW or more were operating in California in the latest month of EIA-860M?",
+                         "battery_capacity")):
             m, why = engine.pick(q)
             self.assertIsNotNone(m, (q, why))
             self.assertEqual(m.NAME, want, q)
-        for q in ("What was the median real-time price at ERCOT's West hub in October 2026?",
-                  "How many battery generators of 100 MW or more were operating in California in the latest month of EIA-860M?"):
+        for q in ("What was the median real-time price at ERCOT's West hub in October 2026?",):
             self.assertIsNone(engine.pick(q)[0], q)
 
     def test_threshold_and_month_read(self):
@@ -815,7 +817,8 @@ class Bw57and58(unittest.TestCase):
     apply sends the question on, naming it."""
 
     CONDITIONED = ["How many MW of wind capacity were operating in the United States excluding Texas?",
-                   "What did the real-time price at ERCOT's Houston hub average on weekdays in 2025?",
+                   # session 23150: weekdays are read now (test 23150); holidays left out are not
+                   "What did the real-time price at ERCOT's Houston hub average in 2025, excluding holidays?",
                    "What was the day-ahead price at ERCOT's North hub in on-peak hours in 2025?",
                    "How much crude oil did the US import from countries other than Canada in 2025?",
                    "What did residential customers in Texas pay for electricity in 2025, adjusted for inflation?",

@@ -1,0 +1,6 @@
+variables ['spp_dam', 'spp_rtm']
+spp_dam days held 365 days past 8 widest 2025-02-20 774.85 mean 63.6509
+spp_rtm days held 365 days past 35 widest 2025-04-07 3553.09 mean 113.7618
+variables ['spp_dam', 'spp_rtm']
+spp_dam days held 366 days past 146 widest 2024-05-08 2219.0 mean 89.3905
+spp_rtm days held 366 days past 245 widest 2024-05-08 4976.28 mean 176.7561

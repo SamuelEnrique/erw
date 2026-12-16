@@ -445,3 +445,184 @@ PY = PY + '''if "day_local" in d.columns:      # session 23130: each whole day's
     print("gap_max_usd=%.6f" % g.max())
     print("gap_min_usd=%.6f" % g.min())
 '''
+
+
+# chain 910 (session 23149, the fourteenth thirty's pe02, a trader's "In how many hours of 2025 did NP15's day-ahead price exceed SP15's by
+# more than $10/MWh?", refused for naming two hubs; and, found beside it, "In how many hours of 2025 did NP15's day-ahead price exceed
+# $100/MWh?" given the year's hours below zero, a figure it did not ask for). A price level in dollars named is counted: the hours of the
+# period whose price is above it (exceed, above, over, more than, higher than), at or above it (at least, or more), below it (below, under,
+# less than, lower than) or at or below it (at most, or less); two levels named are refused. Two hubs named with a level after "by" ("NP15's
+# price exceeded SP15's by more than $10") are one hub's price less the other's, each hour both hubs hold, the first hub named first; the
+# year (or summer) must have 99 percent of its hours held at both. Such a gap below a level, a level with no word saying which side, months
+# or a daily gap with it are refused by name
+_LEVEL_149 = re.compile(r"(?:\$|\busd ?)(-?\d[\d,]*(?:\.\d+)?)|(?<![\w.])(-?\d[\d,]*(?:\.\d+)?) ?(?:dollars|usd)\b")
+_SIDES_149 = ((">=", r"\bat least\b|\bor more\b|\bor above\b|\bor higher\b"), ("<=", r"\bat most\b|\bor less\b|\bor below\b|\bor lower\b"),
+              ("<", r"\bbelow\b|\bunder\b|\bless than\b|\blower than\b|\bbeneath\b|\bfell short\b"),
+              (">", r"\bexceed(?:s|ed|ing)?\b|\babove\b|\bover\b|\bmore than\b|\bhigher than\b|\bgreater than\b|\btop(?:s|ped)?\b|\bbeyond\b"))
+_WORDS_149 = {">": "above", ">=": "at or above", "<": "below", "<=": "at or below"}
+_ABOVE_149 = re.compile(r"\b(?:exceed(?:s|ed|ing)?|above|over|higher than|greater than|more than|top(?:s|ped)?|beyond|outpriced?)\b")
+_EITHER_149 = re.compile(r"\b(?:differ\w*|apart|gap|spread|difference|separat\w*|diverg\w*)\b")
+# the engine's list refuses "at least 45" and "greater than" for an answer that does not read them: this one reads them beside a level
+# in dollars, and refuses them, below, when no level in dollars is named
+CONDITIONS_READ = tuple(CONDITIONS_READ) + (r"\bat least \d[\d,]*", r"\bgreater than\b")
+_compute_149 = compute
+_numbers_149 = numbers
+_card_149 = card
+_side_number_149 = SIDE_NUMBER
+
+
+def _level_149(question):
+    ql = (question or "").lower()
+    found = [(m.start(), float((m.group(1) or m.group(2)).replace(",", ""))) for m in _LEVEL_149.finditer(ql)]
+    if not found:
+        return None
+    if len({x for _, x in found}) > 1:
+        raise NoData("the question names more than one price level; this answer counts the hours past one")
+    at, x = found[0]
+    before = ql[max(0, at - 45):at]
+    for op, rx in _SIDES_149:
+        if re.search(rx, before):
+            return op, x, before
+    raise NoData(f"the question names a price of USD {fmt(x, 2)} per MWh and does not say whether the hours above it or below it are counted")
+
+
+def _hubs_149(question):
+    ql = (question or "").lower()
+    return [h for _, h in sorted((m.start(), h) for h in HUBS for m in [re.search(rf"\b{h}\b", ql)] if m)]
+
+
+def _x_149(x):
+    return fmt(x, 0) if float(x).is_integer() else fmt(x, 2)
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    level = _level_149(question)
+    ql = (question or "").lower()
+    if level is None:
+        if re.search(r"\bat (?:least|most) \d|\bgreater than\b", ql):
+            raise NoData("the question names a level with no dollar sign; this answer counts the hours past a price in dollars per MWh, named as "
+                         "\"$45\" or \"USD 45\"")
+        return _compute_149(in_dir, question)
+    op, x, before = level
+    hubs = _hubs_149(question)
+    if len(hubs) < 2:
+        rows, meta = _compute_149(in_dir, question)
+        if meta.get("daily_gap") or meta.get("by_month"):
+            raise NoData("the question asks for a price level and for months or a daily gap; this answer counts the hours past a level over the "
+                         "year (or summer) named, as a whole")
+        for r in rows:
+            r["level_op"], r["level_usd"] = op, x
+        meta["level"] = (op, x)
+        return rows, meta
+    if len(hubs) > 2:
+        raise NoData("the question names three hubs; this answer sets one hub's price against one other's")
+    a, b = hubs
+    between = ql[re.search(rf"\b{a}\b", ql).end():re.search(rf"\b{b}\b", ql).start()]
+    if not re.search(r"\bby\b", before) or op not in (">", ">=") or not _ABOVE_149.search(between) or _EITHER_149.search(ql):
+        raise NoData("the question names two hubs and a price level, and does not ask by how much more one hub's price was than the other's "
+                     "(as \"NP15's price exceeded SP15's by more than $10\"); this answer counts those hours, and no gap either way")
+    got = {}
+    for h, o in ((a, b), (b, a)):
+        rows, meta = _compute_149(in_dir, re.sub(rf"\b{o}\b(?:'s)?", " ", question, flags=re.IGNORECASE))
+        if meta.get("daily_gap") or meta.get("by_month"):
+            raise NoData("the question sets one hub against another by a level and asks for months or a daily gap; this answer counts those hours "
+                         "over the year (or summer) named, as a whole")
+        got[h] = ({r["hour_utc"]: r for r in rows}, meta)
+    (ra, ma), (rb, mb) = got[a], got[b]
+    if (ma["year"], ma.get("summer")) != (mb["year"], mb.get("summer")):
+        raise NoData("the two hubs' periods read are not the same; this answer sets them hour by hour")
+    both = sorted(set(ra) & set(rb))
+    if len(both) < 0.99 * ma["hours_in_year"]:
+        raise NoData(f"the table holds both hubs' prices for {len(both):,} of the {ma['hours_in_year']:,} hours of {ma.get('when') or ma['year']}, "
+                     "under 99 percent")
+    rows = [{"hub": f"{a.upper()} less {b.upper()}", "entity": f"{HUBS[a]} less {HUBS[b]}", "hour_utc": h, "month_local": ra[h]["month_local"],
+             "usd_per_mwh": round(ra[h]["usd_per_mwh"] - rb[h]["usd_per_mwh"], 5), "usd_a": ra[h]["usd_per_mwh"], "usd_b": rb[h]["usd_per_mwh"],
+             "level_op": op, "level_usd": x, "table": TABLES[0], "read": max(ra[h]["read"], rb[h]["read"])} for h in both]
+    span = pd.DatetimeIndex([pd.Timestamp(h) for h in both]).tz_localize(None) + pd.Timedelta(hours=OFFSET)
+    if ma.get("summer"):
+        need = pd.date_range(f"{ma['year']}-{SUMMER_MONTHS[0]:02d}-01", f"{ma['year']}-{SUMMER_MONTHS[-1] + 1:02d}-01", freq="h", inclusive="left")
+    else:
+        need = pd.date_range(f"{ma['year']}-01-01", f"{int(ma['year']) + 1}-01-01", freq="h", inclusive="left")
+    meta = dict(ma)
+    meta.update({"level": (op, x), "pair": (a.upper(), b.upper()), "hub": f"{a.upper()} and {b.upper()}",
+                 "lacking": sorted({t.strftime("%d %B").lstrip("0") for t in need.difference(span)}),
+                 "words": f"CAISO's {a.upper()} and {b.upper()} hubs",
+                 "asks": f"In how many hours of {ma.get('when') or ma['year']} did the day-ahead price at CAISO's {a.upper()} hub exceed {b.upper()}'s "
+                         f"by {'more than ' if op == '>' else ''}USD {_x_149(x)} per MWh{' or more' if op == '>=' else ''}? ({ma['kind']})"})
+    return rows, meta
+
+
+def _count_149(v, op, x):
+    return sum(1 for y in v if (y > x if op == ">" else y >= x if op == ">=" else y < x if op == "<" else y <= x))
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_149(rows)
+    if rows and "level_op" in rows[0]:
+        op, x = rows[0]["level_op"], rows[0]["level_usd"]
+        out["level_usd"] = x
+        out["level_hours"] = _count_149([r["usd_per_mwh"] for r in rows], op, x)
+        if "usd_a" in rows[0]:
+            out["above_hours"] = sum(1 for r in rows if r["usd_per_mwh"] > 0)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_149(rows, meta, n)
+    if not meta.get("level"):
+        return out
+    op, x = meta["level"]
+    when = meta.get("when") or meta["year"]
+    month = {}
+    for r in rows:
+        month.setdefault(r["month_local"], []).append(r["usd_per_mwh"])
+    ms = sorted(month)
+    whole = n["hours"] == meta["hours_in_year"]
+    if meta.get("pair"):
+        a, b = meta["pair"]
+        by = f"by more than USD {_x_149(x)} per MWh" if op == ">" else f"by USD {_x_149(x)} per MWh or more"
+        span = (f"all {fmt(n['hours'], 0)} hours, both hubs held in each" if whole else
+                f"the {fmt(n['hours'], 0)} of {fmt(meta['hours_in_year'], 0)} hours both hubs hold")
+        wide = (f"the widest gap of {a} over {b} was USD {fmt(n['max_usd'], 2)}, on {local_day(n['max_hour_utc'])}" if n["max_usd"] > 0 else
+                f"{a} was never above {b}")
+        tie = n["hours"] - n["above_hours"] - n["negative_hours"]
+        eq = f", equal in {fmt(tie, 0)}" if tie else ""
+        under = (f"; the widest of {b} over {a}, USD {fmt(-n['min_usd'], 2)}, on {local_day(n['min_hour_utc'])}" if n["min_usd"] < 0 else "")
+        out["subtitle"] = (f"In {when}, the day-ahead price at CAISO's {a} hub exceeded {b}'s {by} in {fmt(n['level_hours'], 0)} of {span}; {a} was above "
+                           f"{b} in {fmt(n['above_hours'], 0)} hours and below it in {fmt(n['negative_hours'], 0)}{eq}; {wide}{under}; and the mean gap, {a} "
+                           f"less {b}, was USD {fmt(n['mean_usd'], 2)}")
+        gap = "" if whole else (f" The table lacks one hub's price or both for {meta['hours_in_year'] - n['hours']} hours of {when}, on "
+                                f"{', '.join(meta['lacking'][:8])}{' and other days' if len(meta['lacking']) > 8 else ''}; an hour not held is not filled.")
+        out["why"] = (f"CAISO's day-ahead locational marginal price (OASIS PRC_LMP) at its {a} and {b} hubs, each hour of {when} in California's local "
+                      f"standard time ({meta['kind']}). An hour's gap is {a}'s price less {b}'s, over the hours both hubs hold; it is counted when it is "
+                      f"{'more than' if op == '>' else 'at least'} USD {_x_149(x)}.{gap}")
+        name = f"Hours {a} exceeded {b} {by}"
+        out["callouts"] = [callout(f"CAISO {a} less {b}, day-ahead", f"summer {meta['year']}" if meta.get("summer") else meta["year"],
+                                   f"{fmt(n['level_hours'], 0)} hours", "mean gap", f"USD {fmt(n['mean_usd'], 2)}")]
+    else:
+        w = f"{_WORDS_149[op]} USD {_x_149(x)} per MWh"
+        out["subtitle"] = re.sub(r"was below zero in [\d,]+ of ", f"was {w} in {fmt(n['level_hours'], 0)} of ", out["subtitle"], count=1)
+        out["why"] += f" An hour is counted when its price is {w}; {fmt(n['negative_hours'], 0)} hours were below zero."
+        name = f"Hours with a day-ahead price {w}"
+        out["callouts"] = [callout(f"CAISO {meta['hub']}, day-ahead", f"summer {meta['year']}" if meta.get("summer") else meta["year"],
+                                   f"{fmt(n['level_hours'], 0)} hours {w}", "highest hour", f"USD {fmt(n['max_usd'], 2)}")]
+    out["chart"] = {"kind": "bars_free", "x": ms, "x_label": f"Month of {when}, CAISO {meta['hub']}",
+                    "series": [{"name": name, "type": "bar", "unit": "hours", "values": [_count_149(month[m], op, x) for m in ms]}],
+                    "y_left_label": "hours", "decimals": 0}
+    return out
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: F811,N802
+    if meta.get("level") and not meta.get("pair"):      # session 23149: the hours past the level named are the figure set side by side
+        op, x = meta["level"]
+        return ("level_hours", f"Hours of {meta.get('when') or meta['year']} with a day-ahead price {_WORDS_149[op]} USD {_x_149(x)} per MWh", "hours", 0)
+    return _side_number_149(question, meta, n)
+
+
+PY = PY + '''if "level_op" in d.columns:      # session 23149: the hours past the level named (a hub's price, or one hub's price less another's)
+    op, x = d["level_op"].iloc[0], float(d["level_usd"].iloc[0])
+    v = d["usd_per_mwh"]
+    print("level_hours=%d" % {">": v > x, ">=": v >= x, "<": v < x, "<=": v <= x}[op].sum())
+    if "usd_a" in d.columns:
+        print("above_hours=%d" % (v > 0).sum())
+'''

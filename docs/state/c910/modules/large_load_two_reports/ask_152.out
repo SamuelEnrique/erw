@@ -1,0 +1,40 @@
+====================================================================================================
+pf04 | Between ERCOT's large-load reports of mid-2025 and mid-2026, how many MW were newly approved to energize?
+log: research: large_loads_texas_peak_share picked (its words: large load, texas) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: large_loads_texas_peak_share | answers: How much did the MW of large load ERCOT had approved to energize change between its report nearest the middle of 2025 and its report nearest the middle of 2026?
+sentence: In ERCOT's report of 2026-06-19, 8,927 MW of large load was approved to energize, up 1,777 MW (24.9%) from 7,150 MW in the report of 2025-07-30, 324 days before
+why: The two reports are read as the question names them: 2025-07-30, the nearest to the middle of 2025 (the next nearest, 2025-05-28, is passed over), and 2026-06-19, the nearest to the middle of 2026 (the next nearest, 2026-05-21, is passed over). ERCOT's report gives the total MW approved to energize, not each load, so the change is the loads newly approved less any taken off the list between the two reports. ERCOT counted 8,927 MW of large loads with its approval to energize in the report of 2026-06-19; their highest hour drawing together was 3,675 MW. In the report of 2025-07-30 the figures were 7,150 MW and 3,632 MW. The warehouse holds 12 reports with both figures. This stands in for New York's large-load waits against its rules, which the warehouse cannot answer honestly: NYISO's queue is held under a license the ERW does not have, and no New York rule stating a connection time is among the rules it may show.
+numbers: {"latest_report": "2026-06-19", "approved_latest_mw": 8927.0, "peak_latest_mw": 3675.0, "share_latest_pct": 41.1672, "earlier_report": "2025-07-30", "approved_earlier_mw": 7150.0, "peak_earlier_mw": 3632.0, "share_earlier_pct": 50.7972, "reports": 2, "approved_change_mw": 1777.0, "approved_change_pct": 24.853147, "days_between": 324, "nonsimultaneous_latest_mw": 3900.0, "nonsimultaneous_earlier_mw": 3820.0, "observed_change_mw": 80.0}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_large_load_status", "publisher": "ERCOT", "license": "public", "read": "2026-10-13"}
+seconds: 0.6
+====================================================================================================
+months | How much did the MW of large load ERCOT had approved to energize grow between its reports of May 2025 and May 2026?
+log: research: large_loads_texas_peak_share picked (its words: large load, texas) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: large_loads_texas_peak_share | answers: How much did the MW of large load ERCOT had approved to energize change between its report nearest May 2025 and its report nearest May 2026?
+sentence: In ERCOT's report of 2026-05-21, 9,062 MW of large load was approved to energize, up 2,188 MW (31.8%) from 6,874 MW in the report of 2025-05-28, 358 days before
+why: The two reports are read as the question names them: 2025-05-28, of May 2025, and 2026-05-21, of May 2026. ERCOT's report gives the total MW approved to energize, not each load, so the change is the loads newly approved less any taken off the list between the two reports. ERCOT counted 9,062 MW of large loads with its approval to energize in the report of 2026-05-21; their highest hour drawing together was 3,701 MW. In the report of 2025-05-28 the figures were 6,874 MW and 3,441 MW. The warehouse holds 12 reports with both figures. This stands in for New York's large-load waits against its rules, which the warehouse cannot answer honestly: NYISO's queue is held under a license the ERW does not have, and no New York rule stating a connection time is among the rules it may show.
+numbers: {"latest_report": "2026-05-21", "approved_latest_mw": 9062.0, "peak_latest_mw": 3701.0, "share_latest_pct": 40.8409, "earlier_report": "2025-05-28", "approved_earlier_mw": 6874.0, "peak_earlier_mw": 3441.0, "share_earlier_pct": 50.0582, "reports": 2, "approved_change_mw": 2188.0, "approved_change_pct": 31.830084, "days_between": 358, "nonsimultaneous_latest_mw": 3900.0, "nonsimultaneous_earlier_mw": 3489.0, "observed_change_mw": 411.0}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_large_load_status", "publisher": "ERCOT", "license": "public", "read": "2026-10-13"}
+seconds: 0.6
+====================================================================================================
+plain | How much did the MW of large loads ERCOT had cleared to energize grow over the year to its latest report?
+log: research: large_loads_texas_peak_share picked (its words: large load, texas) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: large_loads_texas_peak_share | answers: How much did the MW of large load ERCOT had approved to energize change between its latest report held and the report about a year before it?
+sentence: In ERCOT's report of 2026-06-19, the newest the ERW holds, 8,927 MW of large load was approved to energize, up 2,053 MW (29.9%) from 6,874 MW in the report of 2025-05-28, 387 days before
+why: ERCOT counted 8,927 MW of large loads with its approval to energize in the report of 2026-06-19; their highest hour drawing together was 3,675 MW. In the report of 2025-05-28 the figures were 6,874 MW and 3,441 MW. The warehouse holds 12 reports with both figures; the last it holds is the one above, and later reports are not in it. This stands in for New York's large-load waits against its rules, which the warehouse cannot answer honestly: NYISO's queue is held under a license the ERW does not have, and no New York rule stating a connection time is among the rules it may show.
+numbers: {"latest_report": "2026-06-19", "approved_latest_mw": 8927.0, "peak_latest_mw": 3675.0, "share_latest_pct": 41.1672, "earlier_report": "2025-05-28", "approved_earlier_mw": 6874.0, "peak_earlier_mw": 3441.0, "share_earlier_pct": 50.0582, "reports": 12, "approved_change_mw": 2053.0, "approved_change_pct": 29.866162, "days_between": 387, "nonsimultaneous_latest_mw": 3900.0, "nonsimultaneous_earlier_mw": 3489.0, "observed_change_mw": 411.0}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_large_load_status", "publisher": "ERCOT", "license": "public", "read": "2026-10-13"}
+seconds: 0.5
+====================================================================================================
+oneyear | How many MW of large load had ERCOT approved to energize in 2025?
+log: research: large_loads_texas_peak_share picked (its words: large load, texas) || research: large_loads_texas_peak_share not answered (the question names a year; this answer reads ERCOT's latest report and the one about a year before, or two reports named by their times ("mid-2025 and mid-2026", "June 2025 and June 2026"))
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a year; this answer reads ERCOT's latest report and the one about a year before, or two reports named by their times ("mid-2025 and mid-2026", "June 2025 and June 2026").
+seconds: 0.0
+====================================================================================================
+mid24 | Between ERCOT's large-load reports of mid-2024 and mid-2026, how many MW were newly approved to energize?
+log: research: large_loads_texas_peak_share picked (its words: large load, texas) || research: large_loads_texas_peak_share not answered (no report of ERCOT's held lies within 45 days of 1 July 2024, the middle of the year named)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: no report of ERCOT's held lies within 45 days of 1 July 2024, the middle of the year named.
+seconds: 0.0

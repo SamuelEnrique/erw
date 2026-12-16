@@ -1,0 +1,35 @@
+====================================================================================================
+pd03 | How many battery storage requests were still active in SPP's interconnection queue at the end of 2025, and how many MW?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: How many battery projects, and how many MW, are active in the Southwest Power Pool's interconnection queue (Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025))?
+sentence: 279 battery projects, 50.9 GW in all, were active in the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it
+why: Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025): the requests listed as active whose technology names battery, their capacity summed as the report gives it. 86 of them are hybrids, of which 86 are counted with their whole MW (20.0 GW): Berkeley Lab's file gives their MW under one type, not split between battery and the rest. A request in the queue is not a plant: many withdraw before they are built.
+numbers: {"projects": 279, "mw": 50876.32, "hybrids": 86, "unsplit": 86, "mw_unsplit": 20034.2, "mw_single": 30842.12, "largest_mw": 650.0}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "lbnl_interconnection_queue", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 0.8
+====================================================================================================
+now | How many battery storage requests are active in SPP's interconnection queue, and how many MW?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: How many battery projects, and how many MW, are active in the Southwest Power Pool's interconnection queue (Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025))?
+sentence: 279 battery projects, 50.9 GW in all, were active in the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it
+why: Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025): the requests listed as active whose technology names battery, their capacity summed as the report gives it. 86 of them are hybrids, of which 86 are counted with their whole MW (20.0 GW): Berkeley Lab's file gives their MW under one type, not split between battery and the rest. A request in the queue is not a plant: many withdraw before they are built.
+numbers: {"projects": 279, "mw": 50876.32, "hybrids": 86, "unsplit": 86, "mw_unsplit": 20034.2, "mw_single": 30842.12, "largest_mw": 650.0}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "lbnl_interconnection_queue", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 0.8
+====================================================================================================
+y2024 | How many battery storage requests were active in SPP's interconnection queue at the end of 2024?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: queue_mw not answered (the question asks for the queue at the end of 2024; Berkeley Lab's file as held gives the queues at the end of 2025)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for the queue at the end of 2024; Berkeley Lab's file as held gives the queues at the end of 2025.
+seconds: 0.3
+====================================================================================================
+ercot | How many battery storage requests were active in ERCOT's interconnection queue at the end of 2025?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: queue_mw not answered (the question asks for the queue at the end of 2025; ERCOT's queue is read from its own report as it stands on the day read, and the queue as it stood at the end of 2025 is not held)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for the queue at the end of 2025; ERCOT's queue is read from its own report as it stands on the day read, and the queue as it stood at the end of 2025 is not held.
+seconds: 0.0
+====================================================================================================
+inyear | How many battery storage requests were active in SPP's interconnection queue in 2025?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: queue_mw not answered (the queue is read as its report stands, not as of a year named)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the queue is read as its report stands, not as of a year named.
+seconds: 0.0

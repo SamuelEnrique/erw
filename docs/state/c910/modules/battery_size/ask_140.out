@@ -1,0 +1,30 @@
+====================================================================================================
+pa04 | How many battery sites of 20 MW or smaller came online in Texas in 2025, and what is their combined capacity?
+log: research: battery_capacity picked (its words: batter, mw) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_capacity | answers: How many MW of battery storage that began operating in 2025 were operating in Texas in October 2026 (EIA-860M's latest month held)?
+sentence: In Texas, 20 battery sites of 20 MW or less (each site's battery generators summed) began operating in 2025 and were still operating in October 2026, 210 MW in all (376 MWh), in 20 battery generators (EIA-860M); of all 56 battery generators that began operating in 2025, 5,816 MW
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs. The size is each site's: the nameplate MW of its battery generators in the rows read, summed (a site's solar or other generators are not in it), with the site taken as EIA's plant.
+numbers: {"month": "2026-10", "generators": 20, "nameplate_mw": 210.1, "energy_mwh": 375.6, "with_energy": 20, "hours": 1.78772, "largest_mw": 13.0, "plants": 20, "all_generators": 56, "all_nameplate_mw": 5815.5}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7
+====================================================================================================
+gen | How many batteries of 100 MW or more began operating in California in 2025?
+log: research: battery_capacity picked (its words: batter, mw) || research: the Python file printed 6 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_capacity | answers: How many MW of battery storage that began operating in 2025 were operating in California in October 2026 (EIA-860M's latest month held)?
+sentence: In California, 11 battery generators of 100 MW or more began operating in 2025 and were still operating in October 2026, 2,146 MW in all (7,790 MWh), at 10 sites (EIA-860M); of all 53 battery generators that began operating in 2025, 3,406 MW
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs. The size is each battery generator's nameplate MW as EIA-860M lists it; a site built as several smaller batteries is not counted by its whole size (asked for sites of a size, each site's batteries are summed).
+numbers: {"month": "2026-10", "generators": 11, "nameplate_mw": 2146.5, "energy_mwh": 7790.0, "with_energy": 11, "hours": 3.629164, "largest_mw": 500.0, "plants": 10, "all_generators": 53, "all_nameplate_mw": 3406.5}
+python all matched: True | 6 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7
+====================================================================================================
+plain | How many MW of battery storage began operating in Texas in 2025?
+log: research: battery_capacity picked (its words: batter, mw) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_capacity | answers: How many MW of battery storage that began operating in 2025 were operating in Texas in October 2026 (EIA-860M's latest month held)?
+sentence: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.
+numbers: {"month": "2026-10", "generators": 56, "nameplate_mw": 5815.5, "energy_mwh": 9884.2, "with_energy": 56, "hours": 1.69963, "largest_mw": 304.0}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7
