@@ -1,0 +1,4 @@
+[{"key": "sb02", "question": "What fraction of the wind MW that sought ERCOT interconnection during 2020 had been withdrawn as of year-end 2025?"},
+ {"key": "solar", "question": "What share of the solar MW that requested interconnection in CAISO in 2019 reached operation by the end of 2025?"},
+ {"key": "share", "question": "What share of ERCOT's electricity came from wind in 2025?"},
+ {"key": "queue", "question": "Of the wind projects that entered ERCOT's interconnection queue in 2020, what share of the MW has been withdrawn?"}]

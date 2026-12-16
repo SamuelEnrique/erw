@@ -1,0 +1,4 @@
+557c557
+< thirty_q_c910.json:sb02	wind_solar_share	What fraction of the wind MW that sought ERCOT interconnection during 2020 had been withdrawn as of year-end 2025?
+---
+> thirty_q_c910.json:sb02	queue_outcomes	What fraction of the wind MW that sought ERCOT interconnection during 2020 had been withdrawn as of year-end 2025?

@@ -375,3 +375,34 @@ def card(rows, meta, n):      # noqa: F811
             out[k] = out[k].replace(f"1 of the projects that left are hybrids, counted here because they name {meta['fuel']}: their MW",
                                     f"1 of the projects that left is a hybrid, counted here because it names {meta['fuel']}: its MW")
     return out
+
+
+# chain 910 (session 23195, the seventeenth thirty's sb02, an early-stage investor's "What fraction of the wind MW that sought ERCOT
+# interconnection during 2020 had been withdrawn as of year-end 2025?", given to the wind and solar share answer, whose table is not on this
+# machine): a question that names interconnection without the word "queue" asks of the same queue
+MATCH = [tuple(MATCH[0]) + ("interconnection",)] + MATCH[1:]
+# "as of year-end 2025" names the day the file stands at, as "by the end of 2025" does (session 23032): it is read as that, and another
+# year's end is refused by name as before. When the withdrawn share alone is asked of the MW that entered in a year, it leads
+AS_OF = re.compile(r"\b(?:by|at|as of|as at|through|to|until|up to) (?:the )?(?:(?:end|close) of|year ?end(?: of)?|end of the year) ((?:19|20)\d\d)\b|"
+                   r"\b(?:as of|as at) ((?:19|20)\d\d)\b")
+_card_195 = card
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_195(rows, meta, n)
+    ql = (meta.get("question_text") or "").lower()
+    if not (meta.get("of_entered") and meta.get("by_mw") and n.get("operating_mw_of_entered_pct") is not None and "withdr" in ql
+            and not re.search(r"operat|built|complet|online|in service|reached", ql)):
+        return out
+    what = f"{meta['fuel']} projects" if meta["fuel"] else "projects"
+    waiting = "still active or suspended" + (" or of unknown status" if n["unknown"] else "")
+    out["subtitle"] = (f"Of the {fmt(n['entered_mw'], 0)} MW of {what} that entered {QUEUE[meta['grid']]} in {meta['year']}, "
+                       f"{fmt(n['withdrawn_mw_of_entered_pct'], 1)}% had withdrawn by the end of 2025; {fmt(n['operating_mw_of_entered_pct'], 1)}% had "
+                       f"reached operation and {fmt(n['still_mw_of_entered_pct'], 1)}% were {waiting}, by MW; by count, "
+                       f"{fmt(n['withdrawn_of_entered_pct'], 1)}% had withdrawn, {fmt(n['operating_of_entered_pct'], 1)}% reached operation and "
+                       f"{fmt(n['still_of_entered_pct'], 1)}% were still waiting, of {fmt(n['entered'], 0)} "
+                       f"{'project' if n['entered'] == 1 else 'projects'} (Berkeley Lab's Queued Up file)")
+    return out
+# "the wind MW that sought ERCOT interconnection during 2020" says the projects entered the queue in 2020: "sought" and "seeking" join the
+# words of entry
+ENTRY = r"(?:entered|entering|enter|joined|joining|filed|submitted|applied|queued|requested|requesting|sought|seeking)"

@@ -237,3 +237,9 @@ PY = PY + '''if "period" in d.columns:      # session 23148: two years, each its
         print("share_pct_%s=%.6f" % (tag, s[tag]))
     print("change_pp=%.6f" % (s["b"] - s["a"]))
 '''
+
+
+# chain 910 (session 23195, the seventeenth thirty's sb02, "What fraction of the wind MW that sought ERCOT interconnection during 2020 had
+# been withdrawn as of year-end 2025?"): a share of what sought interconnection, or withdrew from a queue, is the queue's, not a share of
+# the grid's output
+AVOID = AVOID + ("interconnect", "queue", "withdr")
