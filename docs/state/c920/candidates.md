@@ -2391,3 +2391,17 @@ Stills (8) and films rendered under the build lock, mended on `check_post_film.p
 **Dead in Part AM.**
 - **Failed the panel:** q723, q722, q730, q726 and q727, q733, q734, q739.
 - **Not sent:** see above.
+
+
+## Part AN: the 20 answers (q741 to q760)
+
+Questions in `questions_an.md`, written before any table was opened; answers in `answers/q741` to `q760` (CSV, Python, Stata), `answersAN.json`; route 2 `count_csv_an.py`, 242 figures, 0 differ (`count_check_an.txt`). Route 2 was committed before route 1's code was written. Refused as asked: q753 (the windows are spans of years, not times of day) and q760 (the sectors' attention index begins in October 2026). Answered in part: q742 (the interchange tables begin in July 2018), q746 (New Year's Eve 2023 was a Sunday: set against Sundays), q748 (90 days held: the autumn, not last summer), q750 (ten days held), q752 (hours, not prices), q756 (2020 and 2025 only), q758 (two snapshots a week apart).
+
+Scored for round Y38 (nine sent): q743 Elliott's swing in net imports, q744 the hours each grid took power from its neighbours, q747 the parts that peak in winter, q749 hours below freezing from Christmas to New Year's Day, q750 the forecast on the coldest days, q755 coal mines marked abandoned, q756 the metro areas that grew fastest, q758 the storage in the queues, q759 Luxembourg's December against June.
+
+## Round Y38: nothing kept
+
+- **No candidate survives R0**; the outsider stopped only for q749 and q756, and R4 alone keeps nothing.
+- **q743 (Elliott) met half the rule for the trade:** every engineer and two investors stopped, but one reader passed it on. The engineers named a fault that holds: the storm's days were a Friday, a Saturday and Christmas Day, set against weekdays.
+- **q758 (the storage queue):** every investor stopped, no engineer; two readers called the comparison unfair to California, rightly (its storage paired with solar or wind is 46 GW more).
+- **Dead:** all nine. No stills, films or review items are made for Part AN.
