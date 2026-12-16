@@ -1,5 +1,5 @@
 # Chain 920, q249: In which state does energy cost each resident the most, and in which the least?
-# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:40:31Z
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:42:50Z
 # Careful: EIA SEDS, 2024 (the newest year held): each state's total energy expenditures (USD; homes, businesses, industry and transport, every fuel) over its resident population. A state with heavy industry or long drives spends much per resident that no household pays directly; jet fuel bought in a state counts there.
 # eia_seds_state_energy: Retrieved: 20261021T215413Z (UTC) by warehouse/connectors/eia_seds.py; 0 requests of 20
 # eia_seds_state_energy: Source: eia:seds U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/

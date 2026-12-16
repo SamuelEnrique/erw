@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T00:40:31Z",
+ "built": "2026-12-16T00:42:50Z",
  "tables": {
   "eia_petroleum_supply_weekly": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows",
@@ -13548,7 +13548,7 @@
    "tables": [
     "eia860m_operating_generators"
    ],
-   "careful": "EIA-860M, its 2026-10 edition: plants in the states and DC with at least one generator in operation (status OP), 1 MW and up; each plant is classed by the kind of generator holding most of its capacity. Rooftop panels are not plants in EIA-860M. A row here is a plant, its value the plant's nameplate MW summed from its generators.",
+   "careful": "EIA-860M, its 2026-10 edition: plants in the states and DC with at least one generator in operation (status OP), 1 MW and up; each plant is classed by the kind of generator holding most of its capacity (on a tie, such as a solar farm with a battery of the same MW, by the kind that is not storage). Rooftop panels are not plants in EIA-860M. A row here is a plant, its value the plant's nameplate MW summed from its generators.",
    "note": ""
   },
   {

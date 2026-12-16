@@ -1,5 +1,5 @@
 # Chain 920, q243: In which states do most homes heat with electricity, and in which with gas?
-# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:40:31Z
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:42:50Z
 # Careful: Not held: the heating fuel of homes by state (EIA's RECS in the warehouse, eia_recs_households, gives the main heating fuel for the US and Census divisions only, 2020). Answered instead: EIA's count of residential natural gas consumers in 2024 over EIA-861M's residential electricity customers of 2024 (the mean of the months), each state and DC: the share of homes that buy gas at all, for heat, hot water or cooking. A gas account is not gas heat, and a building on one gas meter is one consumer; the remaining homes heat with electricity, propane, oil or wood, which these tables cannot tell apart.
 # eia_gas_consumers_state_annual: Retrieved: 20261023T022047Z (UTC) by warehouse/connectors/eia_gas_consumers.py; 0 requests of 6
 # eia_gas_consumers_state_annual: Source: eia:natural-gas/cons/num U.S. Energy Information Administration, Natural Gas Annual, number of consumers (API v2, route natural-gas/cons/num), https://www.eia.gov/dnav/ng/ng_cons_num_dcu_nus_a.htm

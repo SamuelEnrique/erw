@@ -1,0 +1,119 @@
+q242 jan25_share_of_year: route 2 21.398054876221742  route 1 21.398054876221742  equal
+q242 jan26_mcf_home: route 2 13.212755929728027  route 1 13.212755929728027  equal
+q242 jan_2026: route 2 974032.0  route 1 974032.0  equal
+q242 jan_over_jul_2026: route 2 8.791061210491165  route 1 8.791061210491165  equal
+q242 jul_2026: route 2 110798.0  route 1 110798.0  equal
+q242 ratio_max: route 2 9.348417595900544  route 1 9.348417595900544  equal
+q242 ratio_max_year: route 2 2025  route 1 2025  equal
+q242 ratio_min: route 2 6.174605921132317  route 1 6.174605921132317  equal
+q243 FL_gas_pct: route 2 9.05747842798065  route 1 9.05747842798065  equal
+q243 US_gas_pct: route 2 51.49990664097102  route 1 51.49990664097102  equal
+q243 UT_gas_pct: route 2 86.65190634770096  route 1 86.65190634770096  equal
+q243 order: route 2 ['UT', 'CA', 'MI', 'NJ', 'CO', 'IL', 'NV', 'OH', 'KS', 'IA', 'WI', 'NM', 'MN', 'NY', 'NE', 'IN', 'WY', 'RI', 'MA', 'ID', 'MT', 'OK', 'PA', 'MO', 'MD', 'SD', 'DC', 'AK', 'AZ', 'OR', 'LA', 'DE', 'TX', 'ND', 'GA', 'TN', 'WV', 'AR', 'CT', 'KY', 'WA', 'VA', 'AL', 'SC', 'MS', 'NC', 'NH', 'VT', 'FL', 'HI', 'ME']  route 1 ['UT', 'CA', 'MI', 'NJ', 'CO', 'IL', 'NV', 'OH', 'KS', 'IA', 'WI', 'NM', 'MN', 'NY', 'NE', 'IN', 'WY', 'RI', 'MA', 'ID', 'MT', 'OK', 'PA', 'MO', 'MD', 'SD', 'DC', 'AK', 'AZ', 'OR', 'LA', 'DE', 'TX', 'ND', 'GA', 'TN', 'WV', 'AR', 'CT', 'KY', 'WA', 'VA', 'AL', 'SC', 'MS', 'NC', 'NH', 'VT', 'FL', 'HI', 'ME']  equal
+q243 under_half: route 2 ['AK', 'AL', 'AR', 'AZ', 'CT', 'DC', 'DE', 'FL', 'GA', 'HI', 'KY', 'LA', 'MD', 'ME', 'MO', 'MS', 'NC', 'ND', 'NH', 'OR', 'SC', 'SD', 'TN', 'TX', 'VA', 'VT', 'WA', 'WV']  route 1 ['AK', 'AL', 'AR', 'AZ', 'CT', 'DC', 'DE', 'FL', 'GA', 'HI', 'KY', 'LA', 'MD', 'ME', 'MO', 'MS', 'NC', 'ND', 'NH', 'OR', 'SC', 'SD', 'TN', 'TX', 'VA', 'VT', 'WA', 'WV']  equal
+q244 cdd_pct: route 2 11.826226870474654  route 1 11.826226870474654  equal
+q244 hdd_pct: route 2 -7.297096053611318  route 1 -7.297096053611318  equal
+q244 price_2025: route 2 17.138668362669968  route 1 17.138668362669968  equal
+q244 price_2026: route 2 18.185691282153634  route 1 18.185691282153634  equal
+q244 use_2025: route 2 8.164284680072129  route 1 8.164284680072129  equal
+q244 use_2026: route 2 8.294986656073247  route 1 8.294986656073247  equal
+q244 use_pct_26_25: route 2 1.600899296421443  route 1 1.600899296421443  equal
+q244 use_peak_year: route 2 2010  route 1 2010  equal
+q245 fell_861m: route 2 [2002, 2016, 2018]  route 1 [2002, 2016, 2018]  equal
+q245 fell_seds: route 2 ['1996', '1998', '1999', '2002', '2016', '2018']  route 1 ['1996', '1998', '1999', '2002', '2016', '2018']  equal
+q245 p26_ytd: route 2 18.185691282153634  route 1 18.185691282153634  equal
+q245 price_2017: route 2 12.887100191621604  route 1 12.887100191621604  equal
+q245 price_2018: route 2 12.869278030072678  route 1 12.869278030072678  equal
+q245 price_2025: route 2 17.235649681525917  route 1 17.235649681525917  equal
+q246 eia861:11018:NE:A:SWPP_usd_mwh: route 2 111.51673144580211  route 1 111.51673144580211  equal
+q246 eia861:11501:TX:A:ERCO_usd_mwh: route 2 105.11031267487847  route 1 105.11031267487847  equal
+q246 eia861:14328:CA:A:CISO_usd_mwh: route 2 375.16393170598667  route 1 375.16393170598667  equal
+q246 eia861:16609:CA:A:CISO_usd_mwh: route 2 457.6952019721906  route 1 457.6952019721906  equal
+q246 eia861:19547:HI:A:HECO_usd_mwh: route 2 405.38153560071527  route 1 405.38153560071527  equal
+q246 eia861:3660:WA:A:BPAT_usd_mwh: route 2 106.27988860706793  route 1 106.27988860706793  equal
+q246 n_utilities: route 2 176  route 1 176  equal
+q246 widest_state: route 2 'CA'  route 1 'CA'  equal
+q247 peak_pp: route 2 5148.298782021341  route 1 5148.298782021341  equal
+q247 peak_year: route 2 '2022'  route 1 '2022'  equal
+q247 pp_2001: route 2 2443.22049064986  route 1 2443.22049064986  equal
+q247 pp_2024: route 2 4440.099234126657  route 1 4440.099234126657  equal
+q247 pp_pct_2001: route 2 81.73141765627783  route 1 81.73141765627783  equal
+q247 usd_2024: route 2 1509651500000.0  route 1 1509651500000.0  equal
+q248 kbd_2019: route 2 9311.142857142857  route 1 9311.142857142857  equal
+q248 kbd_2020: route 2 7909.857142857143  route 1 7909.857142857143  equal
+q248 kbd_2026: route 2 8766.42857142857  route 1 8766.42857142857  equal
+q248 max_year: route 2 2018  route 1 2018  equal
+q248 pct_26_19: route 2 -5.850133480622299  route 1 -5.850133480622299  equal
+q249 AK_pp: route 2 11308.276797829038  route 1 11308.276797829038  equal
+q249 CO_pp: route 2 3667.2566371681414  route 1 3667.2566371681414  equal
+q249 FL_pp: route 2 3487.733172870283  route 1 3487.733172870283  equal
+q249 ND_pp: route 2 8638.083228247162  route 1 8638.083228247162  equal
+q249 NY_pp: route 2 3592.3853807309633  route 1 3592.3853807309633  equal
+q249 US_pp: route 2 4440.099234126657  route 1 4440.099234126657  equal
+q249 WY_pp: route 2 9429.301533219761  route 1 9429.301533219761  equal
+q249 order: route 2 ['AK', 'WY', 'ND', 'LA', 'HI', 'IA', 'WV', 'TX', 'SD', 'AL', 'NE', 'ME', 'MT', 'MS', 'OK', 'CA', 'KY', 'KS', 'VT', 'NH', 'AR', 'IN', 'CT', 'NV', 'NM', 'OR', 'MA', 'VA', 'SC', 'MO', 'OH', 'RI', 'MN', 'TN', 'WI', 'DE', 'ID', 'PA', 'GA', 'AZ', 'MI', 'NC', 'WA', 'IL', 'UT', 'NJ', 'DC', 'MD', 'CO', 'NY', 'FL']  route 1 ['AK', 'WY', 'ND', 'LA', 'HI', 'IA', 'WV', 'TX', 'SD', 'AL', 'NE', 'ME', 'MT', 'MS', 'OK', 'CA', 'KY', 'KS', 'VT', 'NH', 'AR', 'IN', 'CT', 'NV', 'NM', 'OR', 'MA', 'VA', 'SC', 'MO', 'OH', 'RI', 'MN', 'TN', 'WI', 'DE', 'ID', 'PA', 'GA', 'AZ', 'MI', 'NC', 'WA', 'IL', 'UT', 'NJ', 'DC', 'MD', 'CO', 'NY', 'FL']  equal
+q250 PR_COW_pct: route 2 19.156578580985506  route 1 19.156578580985506  equal
+q250 PR_NG_pct: route 2 46.76801648473654  route 1 46.76801648473654  equal
+q250 PR_PET_pct: route 2 31.418703286357374  route 1 31.418703286357374  equal
+q250 US_PET_pct: route 2 0.5573273159229225  route 1 0.5573273159229225  equal
+q250 pr_cents: route 2 23.886186916230567  route 1 23.886186916230567  equal
+q250 us_cents: route 2 17.235649681525917  route 1 17.235649681525917  equal
+q251 HI_COW_pct_2016: route 2 15.022841552234755  route 1 15.022841552234755  equal
+q251 HI_PET_pct_2016: route 2 67.35972077261391  route 1 67.35972077261391  equal
+q251 HI_PET_pct_2026: route 2 75.80789282653646  route 1 75.80789282653646  equal
+q251 HI_PET_pct_with_roofs_2016: route 2 62.42700228212246  route 1 62.42700228212246  equal
+q251 HI_PET_pct_with_roofs_2026: route 2 63.51629890621091  route 1 63.51629890621091  equal
+q251 HI_sun_pct_with_roofs_2016: route 2 8.163991690576564  route 1 8.163991690576564  equal
+q251 HI_sun_pct_with_roofs_2026: route 2 24.6131562746635  route 1 24.6131562746635  equal
+q251 US_PET_pct_2026: route 2 0.5573273159229225  route 1 0.5573273159229225  equal
+q251 pet_mwh_pct: route 2 6.493195383543471  route 1 6.493195383543471  equal
+q252 NH_NUC_pct: route 2 51.78958523165904  route 1 51.78958523165904  equal
+q252 US_NUC_pct: route 2 17.178388704048107  route 1 17.178388704048107  equal
+q252 n_states_nuclear: route 2 28  route 1 28  equal
+q252 order: route 2 ['NH', 'SC', 'IL', 'NJ', 'TN', 'CT', 'MD', 'GA', 'AL', 'PA', 'NC', 'VA', 'AZ', 'MN', 'AR', 'MI', 'NY', 'NE', 'LA', 'KS', 'WI', 'MO', 'MS', 'OH', 'FL', 'CA', 'WA', 'TX']  route 1 ['NH', 'SC', 'IL', 'NJ', 'TN', 'CT', 'MD', 'GA', 'AL', 'PA', 'NC', 'VA', 'AZ', 'MN', 'AR', 'MI', 'NY', 'NE', 'LA', 'KS', 'WI', 'MO', 'MS', 'OH', 'FL', 'CA', 'WA', 'TX']  equal
+q253 n_2025: route 2 16  route 1 16  equal
+q253 n_2026: route 2 20  route 1 20  equal
+q253 n_roof_2025: route 2 20  route 1 20  equal
+q253 n_roof_2026: route 2 24  route 1 24  equal
+q253 n_with_coal_2025: route 2 6  route 1 6  equal
+q253 n_with_coal_2026: route 2 9  route 1 9  equal
+q253 sun_beats_coal_2025: route 2 ['AZ', 'CA', 'CT', 'DC', 'FL', 'HI', 'ID', 'MA', 'ME', 'NJ', 'NV', 'NY', 'OR', 'RI', 'VA', 'VT']  route 1 ['AZ', 'CA', 'CT', 'DC', 'FL', 'HI', 'ID', 'MA', 'ME', 'NJ', 'NV', 'NY', 'OR', 'RI', 'VA', 'VT']  equal
+q253 sun_beats_coal_2026: route 2 ['AZ', 'CA', 'CT', 'DC', 'DE', 'FL', 'HI', 'ID', 'MA', 'ME', 'MS', 'NJ', 'NV', 'NY', 'OR', 'RI', 'TX', 'VA', 'VT', 'WA']  route 1 ['AZ', 'CA', 'CT', 'DC', 'DE', 'FL', 'HI', 'ID', 'MA', 'ME', 'MS', 'NJ', 'NV', 'NY', 'OR', 'RI', 'TX', 'VA', 'VT', 'WA']  equal
+q253 us_sun_over_coal_2026: route 2 0.5515024178880442  route 1 0.5515024178880442  equal
+q254 US_COW_pct_2010: route 2 44.857815266751686  route 1 44.857815266751686  equal
+q254 US_COW_pct_2026: route 2 15.077573975413932  route 1 15.077573975413932  equal
+q254 n_none_2010: route 2 3  route 1 3  equal
+q254 n_none_2026: route 2 12  route 1 12  equal
+q254 none_2010: route 2 ['DC', 'RI', 'VT']  route 1 ['DC', 'RI', 'VT']  equal
+q254 none_2026: route 2 ['CT', 'DC', 'DE', 'HI', 'ID', 'MA', 'NH', 'NJ', 'NY', 'OR', 'RI', 'VT']  route 1 ['CT', 'DC', 'DE', 'HI', 'ID', 'MA', 'NH', 'NJ', 'NY', 'OR', 'RI', 'VT']  equal
+q254 under1pct_2010: route 2 ['ID', 'ME']  route 1 ['ID', 'ME']  equal
+q254 under1pct_2026: route 2 ['CA', 'ME', 'WA']  route 1 ['CA', 'ME', 'WA']  equal
+q255 TX_pct: route 2 -55.73552610353993  route 1 -55.73552610353993  equal
+q255 US_pct: route 2 -62.983001053374174  route 1 -62.983001053374174  equal
+q255 order_2026: route 2 ['TX', 'WV', 'IN', 'KY', 'MO', 'OH', 'IL', 'ND', 'GA', 'MI']  route 1 ['TX', 'WV', 'IN', 'KY', 'MO', 'OH', 'IL', 'ND', 'GA', 'MI']  equal
+q255 top_share_2026: route 2 9.60419276737852  route 1 9.60419276737852  equal
+q256 g0_homes: route 2 3269698.12896864  route 1 3269698.12896864  equal
+q256 g0_mwh: route 2 33871811.0  route 1 33871811.0  equal
+q256 mwh_home: route 2 10.359308310423193  route 1 10.359308310423193  equal
+q256 p0_mw: route 2 6809.0  route 1 6809.0  equal
+q257 all_b_mw: route 2 56226.0  route 1 56226.0  equal
+q257 b0_mw: route 2 680.0  route 1 680.0  equal
+q257 b0_mwh: route 2 2720.0  route 1 2720.0  equal
+q257 n_battery_plants: route 2 1080  route 1 1080  equal
+q258 n_coal: route 2 187  route 1 187  equal
+q258 n_natural_gas: route 2 1907  route 1 1907  equal
+q258 n_plants: route 2 14340  route 1 14340  equal
+q258 n_solar: route 2 7598  route 1 7598  equal
+q258 n_wind: route 2 1371  route 1 1371  equal
+q258 pct_mw_natural_gas: route 2 41.172413758501506  route 1 41.172413758501506  equal
+q258 pct_mw_solar: route 2 13.629077176598333  route 1 13.629077176598456  equal
+q259 TX_2025: route 2 12094.099999999999  route 1 12094.1  equal
+q259 TX_2026: route 2 13246.999999999993  route 1 13247.0  equal
+q259 US_2026: route 2 47026.10000000002  route 1 47026.1  equal
+q259 ca_2026: route 2 2928.399999999999  route 1 2928.4  equal
+q259 top_share: route 2 28.169463340570424  route 1 28.16946334057045  equal
+q260 over50: route 2 273520.1  route 1 273520.1  equal
+q260 since2021: route 2 270861.8  route 1 270861.8  equal
+q260 since2021_pct: route 2 19.414137879601174  route 1 19.414137879601178  equal
+q260 total_mw: route 2 1395178.1  route 1 1395178.0999999999  equal
+118 figures recounted, 0 differ

@@ -1,5 +1,5 @@
 # Chain 920, q250: What does a kilowatt-hour cost in Puerto Rico, and how much of its power comes from oil?
-# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:40:31Z
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:42:50Z
 # Careful: Price: EIA-861, 2025, Puerto Rico's utilities with residential customers selling bundled service (the Puerto Rico Electric Power Authority, and others where held): residential revenue over residential sales; the US beside it from EIA-861M, the same year. Power: EIA-923 net generation by source, January to September 2026, Puerto Rico, Hawaii and the US, petroleum's share of all sources (small-scale solar on roofs is not in 'all sources').
 # eia861_utility_sales: Retrieved: 20261023T002436Z (UTC) by warehouse/connectors/eia861_sales.py
 # eia861_utility_sales: Source: eia:eia861 U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Sales_Ult_Cust), https://www.eia.gov/electricity/data/eia861/

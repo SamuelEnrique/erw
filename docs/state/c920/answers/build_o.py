@@ -453,7 +453,10 @@ def main():
     op = og[og.eia_status == "OP"]
     GRP = {"solar": "solar", "natural_gas": "natural gas", "hydro": "hydro", "petroleum": "petroleum", "biomass": "biomass", "wind": "wind", "storage": "storage", "coal": "coal", "geothermal": "geothermal", "other": "other", "nuclear": "nuclear", "": "unknown"}
     plant_cap = op.groupby("plant_id").capacity_mw.sum()
-    plant_main = op.groupby(["plant_id", "technology_group"]).capacity_mw.sum().reset_index().sort_values(["plant_id", "capacity_mw"], ascending=[True, False]).drop_duplicates("plant_id").set_index("plant_id").technology_group
+    pm = op.groupby(["plant_id", "technology_group"]).capacity_mw.sum().reset_index()
+    pm = pm.assign(c3=pm.capacity_mw.round(3), st_=(pm.technology_group == "storage").astype(int))
+    # the kind holding most of the plant's capacity; on a tie (a solar farm with a battery of the same MW) the kind that is not storage, then the first alphabetically
+    plant_main = pm.sort_values(["plant_id", "c3", "st_", "technology_group"], ascending=[True, False, True, True]).drop_duplicates("plant_id").set_index("plant_id").technology_group
     pname = op.drop_duplicates("plant_id").set_index("plant_id")
 
     # ---------------- q256: the largest plant
@@ -522,7 +525,7 @@ def main():
     for k in sorted(set(plant_main.values)):
         spec += [["count", f"n_{k or 'unknown'}", f"pl_{k or 'unknown'}"], ["sum", f"mw_{k or 'unknown'}", f"pl_{k or 'unknown'}"]]
     f = answer("q258", "How many power plants does the country have, and what share of them are solar farms?", "", spec, rows, [T11],
-               f"EIA-860M, its {vint} edition: plants in the states and DC with at least one generator in operation (status OP), 1 MW and up; each plant is classed by the kind of generator holding most of its capacity. "
+               f"EIA-860M, its {vint} edition: plants in the states and DC with at least one generator in operation (status OP), 1 MW and up; each plant is classed by the kind of generator holding most of its capacity (on a tie, such as a solar farm with a battery of the same MW, by the kind that is not storage). "
                "Rooftop panels are not plants in EIA-860M. A row here is a plant, its value the plant's nameplate MW summed from its generators.")
     g = A["q258"]["figures"]
     nall = len(plant_cap); mwall = float(plant_cap.sum())
