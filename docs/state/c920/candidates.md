@@ -2513,3 +2513,57 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y41.md`. The round is 
 - **Why now:** winter, and the argument over how much a short battery is worth in a long freeze.
 - **Source line:** ERCOT, Capacity, Demand and Reserves report, December 2025 (the newest the ERW holds), unit details.
 - **Two charts:** bars of the share of installed MW counted, operating and planned, batteries and gas; bars of the winter MW counted by fuel.
+
+## Part AR: the 20 answers (q821 to q840)
+
+- **Answers:** questions in `questions_ar.md`, written before any table was opened. Every table is held to late November or December 2026. Answers in `answers/q821` to `q840` (CSV, Python, Stata) and `answersAR.json`.
+- **Route 2:** `count_csv_ar.py`, committed before route 1's code was written. After the chart rows: 1,131 figures, 0 differ.
+- **Refused as asked:** none.
+- **Answered in part, each by name in route 2's header:**
+  - q823: no distillate series;
+  - q824 and q840: no December 2025 held;
+  - q825: no floor price;
+  - q827: no US gas price;
+  - q828: two grids;
+  - q832: no California series;
+  - q835: CAISO and SPP;
+  - q837: held to 29 November.
+- **Mended on a reader's fault:** q834. Its share of output had been counted over days that held no generation. Now: 7.3% on 281 days in 2026, against 4.6%.
+- **Scored for round Y42:** q821, q827, q833, q834, q830, q822, q838, q835 and q831.
+
+## Round Y42: three kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y42.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+
+### Y32 (q827): gas in Europe and Asia nearly tripled in a year
+
+- **The one sentence:** Gas in Europe cost 2.7 times as much in November 2026 as a year before, and LNG in Asia 2.6 times, though both stayed well below 2022's peak.
+- **The numbers:**
+  - Europe: $28.43 per million Btu, against $10.36;
+  - Asia: $29.16, against $11.07;
+  - Europe's highest month since 2019: $69.98, in August 2022.
+- **Why now:** winter, and the pull on American LNG.
+- **Source line:** IMF Primary Commodity Prices, monthly.
+- **Two charts:** `lngprice_run` (each month from 2019) and `lngprice_bars` (November 2025 against November 2026).
+
+### Y33 (q833): the central plains grid held back twice the wind
+
+- **The one sentence:** SPP held back 2.1 times as much wind power on 1 to 15 December 2026 as on the same days of 2025, the most for those days in 13 years, while its wind and solar output over the year rose only 11%.
+- **The numbers:**
+  - 641 thousand MWh held back, against 311 thousand;
+  - 11.6% of what the wind could have made on 1 to 14 December 2026; the 2025 share for the same days is not held.
+- **Why now:** this month, and the winter's transmission limits.
+- **Source line:** Southwest Power Pool, daily wind and solar curtailments.
+- **Two charts:** `sppwind_bars` (each year from 2014) and `sppwind_run` (day by day, 2026 against 2025).
+
+### Y34 (q830): ERCOT's West weather zone grew 31%
+
+- **The one sentence:** ERCOT's West weather zone used 31% more electricity from January to November 2026 than in 2025, and 47% more by October and November, while its Far West zone grew 2%.
+- **The numbers:**
+  - West: 14.5 TWh, against 11.1 TWh;
+  - North Central (Dallas and Fort Worth) added the most energy, 9.3 TWh;
+  - ERCOT as a whole: +4.9%.
+  - No weather adjustment.
+- **Why now:** the turn of the year, and Texas's load growth.
+- **Source line:** ERCOT, hourly native load by weather zone.
+- **Two charts:** `westzone_run` (each month, West against Far West) and `westzone_bars` (the eight zones).
