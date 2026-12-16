@@ -109,13 +109,12 @@ def pvcost():
     same("pvcost: $60 in 2024, $137 in 2014, less than half; $50 in 2021 the least; risen every year since",
          (round(M[2024]), round(M[2014]), M[2024] < M[2014] / 2, low, round(M[low]), M[2021] < M[2022] < M[2023] < M[2024]), (60, 137, True, 2021, 50, True))
     src = ("Source: Lawrence Berkeley National Laboratory (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_solar_projects). "
-           "Berkeley Lab's estimate of each photovoltaic project's levelized cost of energy before tax credits, the median of projects by the year they began running, "
-           "2024 dollars a MWh. An estimate of cost, not a price paid.")
+           "Median of Berkeley Lab's cost estimates (levelized, before tax credits) by the year farms began running, 2024 dollars a MWh; a cost, not a price paid.")
     put({"id": "pvcost_run", "kind": "run",
          "title": "Estimated cost of power from big US solar farms, by the year they began running, 2010 to 2024",
          "titleLines": 3, "source": src,
          "x": [str(y) for y in ys], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(ys) if y in (2010, 2014, 2018, 2021, 2024)],
-         "yMax": 350, "yTicks": [{"v": 0, "label": "0"}, {"v": 100, "label": "100"}, {"v": 200, "label": "200"}, {"v": 300, "label": "$300"}],
+         "yMax": 400, "yTicks": [{"v": 0, "label": "0"}, {"v": 100, "label": "100"}, {"v": 200, "label": "200"}, {"v": 300, "label": "300"}, {"v": 400, "label": "$400"}],
          "series": [{"name": "", "tone": "cardinal", "values": [round(M[y], 4) for y in ys]}],
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a MWh, the median farm,\nbefore tax credits"},
          "endWords": ["2024: $60, up from", "$50 for farms of 2021"],

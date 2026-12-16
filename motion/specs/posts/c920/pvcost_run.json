@@ -3,7 +3,7 @@
  "kind": "run",
  "title": "Estimated cost of power from big US solar farms, by the year they began running, 2010 to 2024",
  "titleLines": 3,
- "source": "Source: Lawrence Berkeley National Laboratory (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_solar_projects). Berkeley Lab's estimate of each photovoltaic project's levelized cost of energy before tax credits, the median of projects by the year they began running, 2024 dollars a MWh. An estimate of cost, not a price paid.",
+ "source": "Source: Lawrence Berkeley National Laboratory (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_solar_projects). Median of Berkeley Lab's cost estimates (levelized, before tax credits) by the year farms began running, 2024 dollars a MWh; a cost, not a price paid.",
  "x": [
   "2010",
   "2011",
@@ -43,7 +43,7 @@
    "label": "2024"
   }
  ],
- "yMax": 350,
+ "yMax": 400,
  "yTicks": [
   {
    "v": 0,
@@ -59,7 +59,11 @@
   },
   {
    "v": 300,
-   "label": "$300"
+   "label": "300"
+  },
+  {
+   "v": 400,
+   "label": "$400"
   }
  ],
  "series": [
