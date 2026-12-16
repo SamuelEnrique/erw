@@ -1,0 +1,26 @@
+# Chain 920, q615: Which region of Czechia makes the most electricity?
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
+# Careful: CZSO's Comparison of Regions 2025, table 14.101: gross electricity production by region, 2024 (the one year held), the 14 regions against Czechia. 'Steam plants' (parní elektrárny) are the table's own class; it does not name their fuel.
+# czso_cz_regional_electricity_annual: Retrieved: 20261026T050613Z (UTC) by warehouse/connectors/czso_regional_electricity.py; the zip retrieved 2026-10-26T05:01:44Z (last modified Thu, 12 Feb 2026 12:46:51 GMT)
+# czso_cz_regional_electricity_annual: Source: czso:comparison_of_regions_14_energy Czech Statistical Office (CZSO), Comparison of Regions in the Czech Republic 2025, 14. Energy (source: Energy Regulatory Office), https://csu.gov.cz/produkty/comparison-of-regions-in-the-czech-republic-2025
+# czso_cz_regional_electricity_annual: File holds 360 rows, 2024-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 360 rows: 360 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+czso_cz_regional_electricity_annual,czso_regions:CZ-42:total,gross_production,2024-01-01T00:00:00Z,20104249.693,reg,Ústecký
+czso_cz_regional_electricity_annual,czso_regions:CZ-31:total,gross_production,2024-01-01T00:00:00Z,16373620.421,reg,Jihočeský
+czso_cz_regional_electricity_annual,czso_regions:CZ-63:total,gross_production,2024-01-01T00:00:00Z,15970110.527,reg,Vysočina
+czso_cz_regional_electricity_annual,czso_regions:CZ-20:total,gross_production,2024-01-01T00:00:00Z,6145137.406,reg,Středočeský
+czso_cz_regional_electricity_annual,czso_regions:CZ-53:total,gross_production,2024-01-01T00:00:00Z,4185338.437,reg,Pardubický
+czso_cz_regional_electricity_annual,czso_regions:CZ-80:total,gross_production,2024-01-01T00:00:00Z,3008804.235,reg,Moravskoslezský
+czso_cz_regional_electricity_annual,czso_regions:CZ-64:total,gross_production,2024-01-01T00:00:00Z,1756582.813,reg,Jihomoravský
+czso_cz_regional_electricity_annual,czso_regions:CZ-41:total,gross_production,2024-01-01T00:00:00Z,1327376.311,reg,Karlovarský
+czso_cz_regional_electricity_annual,czso_regions:CZ-32:total,gross_production,2024-01-01T00:00:00Z,1299776.388,reg,Plzeňský
+czso_cz_regional_electricity_annual,czso_regions:CZ-71:total,gross_production,2024-01-01T00:00:00Z,1265812.588,reg,Olomoucký
+czso_cz_regional_electricity_annual,czso_regions:CZ-52:total,gross_production,2024-01-01T00:00:00Z,1046946.066,reg,Královéhradecký
+czso_cz_regional_electricity_annual,czso_regions:CZ-72:total,gross_production,2024-01-01T00:00:00Z,633186.378,reg,Zlínský
+czso_cz_regional_electricity_annual,czso_regions:CZ-51:total,gross_production,2024-01-01T00:00:00Z,473503.531,reg,Liberecký
+czso_cz_regional_electricity_annual,czso_regions:CZ-10:total,gross_production,2024-01-01T00:00:00Z,291330.424,reg,Hl. m. Praha
+czso_cz_regional_electricity_annual,czso_regions:CZ-42:total,gross_production,2024-01-01T00:00:00Z,20104249.693,r1,Ústecký
+czso_cz_regional_electricity_annual,czso_regions:CZ-31:total,gross_production,2024-01-01T00:00:00Z,16373620.421,r2,Jihočeský
+czso_cz_regional_electricity_annual,czso_regions:CZ-63:total,gross_production,2024-01-01T00:00:00Z,15970110.527,r3,Vysočina
+czso_cz_regional_electricity_annual,czso_regions:CZ:total,gross_production,2024-01-01T00:00:00Z,73881775.218,cz,Česko Czechia
+czso_cz_regional_electricity_annual,czso_regions:CZ-42:steam,gross_production,2024-01-01T00:00:00Z,17547108.824,steam,Ústecký

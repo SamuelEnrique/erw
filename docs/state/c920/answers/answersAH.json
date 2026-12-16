@@ -1,0 +1,2546 @@
+{
+ "built": "2026-12-16T11:45:20Z",
+ "tables": {
+  "eia_nuclear_outages_facility_daily": [
+   "# Retrieved: 20261021T205458Z (UTC) by warehouse/connectors/eia_nuclear_outages_facility.py; 0 requests of 98",
+   "# Source: eia:nuclear-outages/facility-nuclear-outages U.S. Energy Information Administration, Status of U.S. Nuclear Outages (API v2), https://www.eia.gov/nuclear/outages/",
+   "# File holds 1312872 rows, one snapshot; the previous file held 741501 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_refinery_production_monthly": [
+   "# Retrieved: 20261022T064909Z (UTC) by warehouse/connectors/eia_refinery_production.py; 0 requests of 37",
+   "# Source: eia:petroleum/pnp/refp U.S. Energy Information Administration, Petroleum Supply Monthly, refinery and blender net production (API v2, route petroleum/pnp/refp), https://www.eia.gov/dnav/pet/pet_pnp_refp_dc_nus_mbbl_m.htm",
+   "# File holds 326819 rows, one snapshot; the previous file held 175413 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_plants_annual": [
+   "# Retrieved: 20261023T033416Z (UTC) by warehouse/connectors/eia860_plants.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:plant U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, plant file, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 17349 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_seds_industrial_annual": [
+   "# Retrieved: 20261119T115233Z (UTC) by warehouse/connectors/eia_seds_industrial.py; 0 requests of 12",
+   "# Source: eia:seds_industrial U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/",
+   "# File holds 30940 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_aeo_industrial": [
+   "# Retrieved: 20261119T114805Z (UTC) by warehouse/connectors/eia_aeo_industrial.py; 42 requests of 60",
+   "# Source: eia:aeo_industrial U.S. Energy Information Administration, Annual Energy Outlook 2026 (API v2, route aeo/2026), https://www.eia.gov/outlooks/aeo/",
+   "# File holds 75504 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "bpa_ba_hourly": [
+   "# Retrieved: 20261024T001849Z (UTC) by warehouse/connectors/bpa_ba.py; the latest file retrieved 2026-10-23T23:27:26Z; formats 2020 old, 2021 old, 2022 new, 2023 new, 2024 new, 2025 new, 2026 new",
+   "# Source: bpa:ba_load_generation Bonneville Power Administration, Transmission Services, VER and Balancing Authority Monitoring, https://transmission.bpa.gov/Business/Operations/Wind/default.aspx",
+   "# File holds 400261 rows, one snapshot; the previous file held 400261 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "caiso_curtailment_profile": [
+   "# Retrieved: 20261215T051021Z (UTC) by warehouse/derived/curtailment_profile.py",
+   "# Source: erw:caiso_curtailment_profile from California ISO, Production and curtailments data and the Daily Renewable Report (curtailment), and Today's Outlook (batteries)",
+   "# File holds 6356 rows, 2019-01-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 6356 rows: 6356 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_petroleum_stocks_state_monthly": [
+   "# Retrieved: 20261024T074820Z (UTC) by warehouse/connectors/eia_petroleum_stocks_state.py; 0 requests of 12",
+   "# Source: eia:petroleum/stoc/st U.S. Energy Information Administration, petroleum stocks at refineries, bulk terminals and natural gas plants by state (API v2, route petroleum/stoc/st), https://www.eia.gov/petroleum/supply/monthly/",
+   "# File holds 73997 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "interconnection_agreements_by_grid": [
+   "# Retrieved: 20261023T015246Z (UTC), computed from the tables held; no request was made.",
+   "# Source: lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics",
+   "# File holds 438 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_state_to_state_capacity": [
+   "# Retrieved: 20261023T212419Z (UTC) by warehouse/connectors/eia_state_to_state.py",
+   "# Source: eia:state_to_state_capacity EIA, Natural Gas Data, Pipelines, https://www.eia.gov/naturalgas/data.php",
+   "# File holds 19311 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "desnz_gb_regional_consumption_annual": [
+   "# Retrieved: 20261025T130818Z (UTC) by warehouse/connectors/desnz_subnational_consumption.py; the workbook retrieved 2026-10-25T13:03:48Z; last modified 2025-12-17T08:49:20Z",
+   "# Source: desnz:subnational_electricity_consumption_2005_2024 Department for Energy Security and Net Zero, Subnational electricity consumption statistics, 2005 to 2024",
+   "# File holds 2608 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "desnz_uk_capacity_by_connection_annual": [
+   "# Retrieved: 20261025T205604Z (UTC) by warehouse/connectors/desnz_dukes_connection.py; the workbook retrieved 2026-10-25T20:54:18Z; last modified 2026-07-29T17:20:40Z",
+   "# Source: desnz:dukes_5_12_capacity_by_connection Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.12, Plant installed capacity, by connection",
+   "# File holds 1245 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "desnz_uk_renewables_quarterly": [
+   "# Retrieved: 20261024T015904Z (UTC) by warehouse/connectors/desnz_renewables.py; the workbook retrieved 2026-10-24T00:55:17Z, last modified 2026-09-28T13:57:33Z",
+   "# Source: desnz:energy_trends_6_1 UK Department for Energy Security and Net Zero, Energy Trends section 6: renewables, table ET 6.1, https://www.gov.uk/government/statistics/energy-trends-section-6-renewables",
+   "# File holds 1982 rows, 2010-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 1982 rows: 0 new, 1982 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_nonhousehold_bands_annual": [
+   "# Retrieved: 20261026T063158Z (UTC) by warehouse/connectors/eurostat_nonhousehold_bands.py; the file retrieved 2026-10-26T06:30:20Z",
+   "# Source: eurostat:nrg_pc_205_v Eurostat, Non-household consumption volumes of electricity by consumption bands (nrg_pc_205_v), https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205_v/default/table",
+   "# File holds 2013 rows, 2017-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 2013 rows: 2013 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_fossil_share_annual": [
+   "# Retrieved: 20261026T065619Z (UTC) by warehouse/connectors/eurostat_fossil_share.py; the file retrieved 2026-10-26T06:54:40Z",
+   "# Source: eurostat:nrg_ind_ffgae Eurostat, Share of fossil fuels in gross available energy (nrg_ind_ffgae), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ffgae/default/table",
+   "# File holds 1279 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 1279 rows: 1279 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "energy_charts_central_europe": [
+   "# Retrieved: 20261024T052929Z (UTC) by warehouse/connectors/energy_charts_central.py; the requests retrieved at 2023 2026-10-24T04:07:03Z; at 2024 2026-10-24T04:07:43Z; at 2025 2026-10-24T04:08:23Z; at 2026 2026-10-24T04:09:04Z; ch 2023 2026-10-24T04:09:42Z; ch 2024 2026-10-24T04:10:20Z; ch 2025 2026-10-24T04:10:57Z; ch 2026 2026-10-24T04:11:34Z; cz 2023 2026-10-24T04:12:12Z; cz 2024 2026-10-24T04",
+   "# Source: energy_charts:public_power_at_ch_cz Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, https://energy-charts.info/charts/power/chart.htm?l=en",
+   "# File holds 1419805 rows, one snapshot; the previous file held 1419805 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ine_es_dwellings_electricity_2021": [
+   "# Retrieved: 20261025T235036Z (UTC) by warehouse/connectors/ine_es_dwellings_electricity.py; the file retrieved 2026-10-25T23:46:30Z; last modified 2026-03-02T13:17:24Z; INE: data updated 22 November 2024",
+   "# Source: ine_es:jaxi_tpx_59531 Instituto Nacional de Estadistica (INE), Censo de Poblacion y Viviendas 2021, Viviendas segun su intensidad de uso (viviendas por intensidad de uso a partir del consumo electrico), data updated 22 November 2024",
+   "# File holds 58626 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "asli_liechtenstein_electricity_annual": [
+   "# Retrieved: 20261025T065201Z (UTC) by warehouse/connectors/asli_liechtenstein_electricity.py; the workbook retrieved 2026-10-25T06:49:03Z",
+   "# Source: asli_li:energie_2025_tabelle5 Amt fuer Statistik Liechtenstein, Energie 2025, Tabelle 5: Stromproduktion und -verbrauch seit 1985 (CC BY 4.0)",
+   "# File holds 164 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "cbs_curacao_electricity_annual": [
+   "# Retrieved: 20261025T033828Z (UTC) by warehouse/connectors/cbs_curacao_electricity.py; the page retrieved 2026-10-25T03:36:57Z",
+   "# Source: cbs_cw:manufacturing_electricity_production Central Bureau of Statistics Curacao (CBS Curacao), Manufacturing: electricity production (source: Curacao Water and Power Company, Aqualectra)",
+   "# File holds 3 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "abs_suriname_electricity_annual": [
+   "# Retrieved: 20261025T003517Z (UTC) by warehouse/connectors/abs_suriname_electricity.py; the publication retrieved 2026-10-25T00:27:21Z; last modified 2024-12-31T08:40:24Z",
+   "# Source: abs_sr:milieustatistieken_2024_tables_7_1_7_4_7_8_7_9 Algemeen Bureau voor de Statistiek in Suriname (ABS), Milieustatistieken Publicatie / Environment Statistics Publication, December 2024, tables 7.1, 7.4, 7.8 and 7.9 (sources: N.V. EnergieBedrijven Suriname; Staatsolie)",
+   "# File holds 56 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q621",
+   "question": "Which American nuclear plant was out of service the longest this year?",
+   "status": "answered",
+   "sentence": "Palisades in Michigan, listed as wholly out on every one of the 294 days held this year to 21 October: it left EIA's list in May 2022 and came back, wholly out, in September 2025. Of the plants in service, Fermi (Michigan, 1,141 MW) was out longest, 50 days in a row from 23 March to 11 May.",
+   "figures": {
+    "longest_days": 294,
+    "longest_plant": "Palisades",
+    "longest_plant_capacity_mw": 815.6,
+    "second_days": 50,
+    "second_plant": "Fermi",
+    "second_capacity_mw": 1141.0,
+    "longest_from": "2026-01-01",
+    "longest_to": "2026-10-21",
+    "second_from": "2026-03-23",
+    "second_to": "2026-05-11",
+    "newest_day": "2026-10-21",
+    "plants_2026": 55,
+    "longest_plant_years_held": "2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2025 2026"
+   },
+   "spec": [
+    [
+     "count",
+     "longest_days",
+     "run_top"
+    ],
+    [
+     "argmax",
+     "longest_plant",
+     "run_top"
+    ],
+    [
+     "val",
+     "longest_plant_capacity_mw",
+     "cap_top"
+    ],
+    [
+     "count",
+     "second_days",
+     "run_sec"
+    ],
+    [
+     "argmax",
+     "second_plant",
+     "run_sec"
+    ],
+    [
+     "val",
+     "second_capacity_mw",
+     "cap_sec"
+    ]
+   ],
+   "tables": [
+    "eia_nuclear_outages_facility_daily"
+   ],
+   "careful": "EIA's daily status of nuclear outages, from the NRC's reactor reports: each plant's longest run of consecutive days in 2026, to 21 October (the newest day held), on which its outage equals its capacity (within 0.5 MW), that is the whole plant out. Palisades (Michigan) closed in May 2022 and returned to EIA's list on 9 September 2025 as wholly out, its restart pending; it is named with that history, and the longest run of a plant in service is given beside it. A plant with several reactors is out whole only when every reactor is.",
+   "note": ""
+  },
+  {
+   "id": "q622",
+   "question": "Do America's refineries make more diesel, against gasoline, in winter than in summer?",
+   "status": "answered",
+   "sentence": "Slightly: last winter America's refineries made 0.55 barrels of diesel and heating oil for each barrel of gasoline, against 0.54 in the summer before; the swing is small beside April 2020, when gasoline output fell and the ratio reached 0.80, the most held since 2005.",
+   "figures": {
+    "w_d": 15174.0,
+    "w_g": 27352.0,
+    "winter_ratio": 0.5547674758701374,
+    "winter_distillate_kbd": 5058.0,
+    "s_d": 15624.0,
+    "s_g": 28998.0,
+    "summer_ratio": 0.5387957790192427,
+    "summer_distillate_kbd": 5208.0,
+    "max_distillate_month": "2018-12",
+    "max_distillate_kbd": 5576.0,
+    "max_ratio_month": "2020-04",
+    "max_ratio": 0.7979575805184603,
+    "first_month": "2005-01",
+    "last_month": "2026-07"
+   },
+   "spec": [
+    [
+     "sum",
+     "w_d",
+     "w_d"
+    ],
+    [
+     "sum",
+     "w_g",
+     "w_g"
+    ],
+    [
+     "ratio",
+     "winter_ratio",
+     "w_d",
+     "w_g"
+    ],
+    [
+     "mean",
+     "winter_distillate_kbd",
+     "w_d"
+    ],
+    [
+     "sum",
+     "s_d",
+     "s_d"
+    ],
+    [
+     "sum",
+     "s_g",
+     "s_g"
+    ],
+    [
+     "ratio",
+     "summer_ratio",
+     "s_d",
+     "s_g"
+    ],
+    [
+     "mean",
+     "summer_distillate_kbd",
+     "s_d"
+    ],
+    [
+     "argmax",
+     "max_distillate_month",
+     "d_all"
+    ],
+    [
+     "max",
+     "max_distillate_kbd",
+     "d_all"
+    ]
+   ],
+   "tables": [
+    "eia_refinery_production_monthly"
+   ],
+   "careful": "EIA's US refinery and blender net production, thousand barrels a day: distillate fuel oil (diesel and heating oil) over finished motor gasoline. Winter is December 2025 to February 2026, the newest held; summer June to August 2025. Gasoline blended at terminals outside the refineries' count is not in it. The ratio's highest month over all months held (2005-01 to 2026-07) is given beside.",
+   "note": ""
+  },
+  {
+   "id": "q623",
+   "question": "How many of America's power plants are more than fifty years old, and what do they burn?",
+   "status": "answered",
+   "sentence": "Refused as asked: the plant table holds no year a plant began operating and no fuel. Held: EIA lists 17,349 power plants in 2025, the most in California (2,250).",
+   "figures": {
+    "plants_2025": 17349.0,
+    "most_plants_state": "CA",
+    "most_plants_n": 2250.0
+   },
+   "spec": [
+    [
+     "sum",
+     "plants_2025",
+     "n"
+    ],
+    [
+     "argmax",
+     "most_plants_state",
+     "n"
+    ],
+    [
+     "max",
+     "most_plants_n",
+     "n"
+    ]
+   ],
+   "tables": [
+    "eia860_plants_annual"
+   ],
+   "careful": "Refused as asked: the EIA-860 plant table holds each plant's place, operator, grid and connection, not the year it began operating or its fuel (those are on the generator schedule, not in this table). Held: the plants of 2025 counted by state (rows built from the table's count of plants in each state).",
+   "note": ""
+  },
+  {
+   "id": "q624",
+   "question": "Which state's industry uses the most energy, and how much of it is natural gas?",
+   "status": "answered",
+   "sentence": "Texas: its industry used 8,113 trillion Btu in 2024, 26% of all American industry's energy and more than twice Louisiana's (2,997). How much was natural gas is not held; natural gas took 8% of the Texan industry's energy spending, against 17% nationally.",
+   "figures": {
+    "top_state": "US-TX",
+    "top_tbtu_2024": 8113.456,
+    "us_tbtu_2024": 31356.63,
+    "top_share_of_us_pct": 25.8747703436243,
+    "top_tbtu_2014": 6254.663,
+    "second_tbtu_2024": 2997.206,
+    "second_state": "US-LA",
+    "tng": 4062000000.0,
+    "tall": 51475400000.0,
+    "top_gas_spend_share_pct_2024": 7.891148004677963,
+    "ung": 39680300000.0,
+    "uall": 230504400000.0,
+    "us_gas_spend_share_pct_2024": 17.214552086641298
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_state",
+     "st24"
+    ],
+    [
+     "val",
+     "top_tbtu_2024",
+     "t24"
+    ],
+    [
+     "val",
+     "us_tbtu_2024",
+     "us24"
+    ],
+    [
+     "share",
+     "top_share_of_us_pct",
+     "top_tbtu_2024",
+     "us_tbtu_2024"
+    ],
+    [
+     "val",
+     "top_tbtu_2014",
+     "t14"
+    ],
+    [
+     "val",
+     "second_tbtu_2024",
+     "s24"
+    ],
+    [
+     "argmax",
+     "second_state",
+     "s24"
+    ],
+    [
+     "val",
+     "tng",
+     "tng"
+    ],
+    [
+     "val",
+     "tall",
+     "tall"
+    ],
+    [
+     "share",
+     "top_gas_spend_share_pct_2024",
+     "tng",
+     "tall"
+    ],
+    [
+     "val",
+     "ung",
+     "ung"
+    ],
+    [
+     "val",
+     "uall",
+     "uall"
+    ],
+    [
+     "share",
+     "us_gas_spend_share_pct_2024",
+     "ung",
+     "uall"
+    ]
+   ],
+   "tables": [
+    "eia_seds_industrial_annual"
+   ],
+   "careful": "EIA's State Energy Data System, total energy consumed by the industrial sector (TEICB, trillion Btu, feedstocks included), 2024, the newest year; the nation's row is not a state. Natural gas consumed by industry is not in the table, only its cost: the share of each industrial energy dollar spent on natural gas (NGICV over TEICV, nominal dollars) is given instead, which is not a share of energy.",
+   "note": ""
+  },
+  {
+   "id": "q625",
+   "question": "How much more electricity does the government's outlook expect America's industry to use by 2050?",
+   "status": "answered",
+   "sentence": "About 18% more: in EIA's baseline case American industry buys 4,263 trillion Btu of electricity in 2050 against 3,613 in 2025 (from 3,819 to 4,891 across its eleven cases), and bulk chemicals add the most.",
+   "figures": {
+    "rows_summed": 23,
+    "cb_2025_tbtu": 3613.464333,
+    "cb_2050_tbtu": 4262.840042,
+    "cb_pct_2050_on_2025": 17.97100093308157,
+    "low_case": "lm2026",
+    "low_2050_tbtu": 3818.662114,
+    "high_case": "hm2026",
+    "high_2050_tbtu": 4891.440824,
+    "most_growth_row": "Bulk Chemical : Energy Use : Heat and Power : Purchased Electricity",
+    "most_growth_tbtu": 195.73126200000002
+   },
+   "spec": [
+    [
+     "count",
+     "rows_summed",
+     "cb2025"
+    ],
+    [
+     "sum",
+     "cb_2025_tbtu",
+     "cb2025"
+    ],
+    [
+     "sum",
+     "cb_2050_tbtu",
+     "cb2050"
+    ],
+    [
+     "pct",
+     "cb_pct_2050_on_2025",
+     "cb_2050_tbtu",
+     "cb_2025_tbtu"
+    ]
+   ],
+   "tables": [
+    "eia_aeo_industrial"
+   ],
+   "careful": "EIA's Annual Energy Outlook 2026, purchased electricity of every industry in its industrial tables, trillion Btu, summed over the 23 rows that do not overlap (bulk chemicals' heat and power row, not its hydrogen part; refining's total row, not its refinery-only part). Electricity a plant makes for itself is not purchased and not in it. AEO2026 names no Reference case: the Counterfactual Baseline case is counted, with the lowest and highest 2050 sums of its 11 cases beside it. A projection, not a measurement.",
+   "note": ""
+  },
+  {
+   "id": "q626",
+   "question": "How much power did the Northwest's federal grid send to its neighbours this November, against last November?",
+   "status": "answered",
+   "sentence": "November is not held yet. This September the Northwest's federal grid sent its neighbours 888 MW on average, 40% less than last September (1,491 MW) and the least of any September since 2020; in October, to the 23rd, 332 MW.",
+   "figures": {
+    "sep_2020_mw": 3608.7705583333336,
+    "sep_2021_mw": 2503.8271194444446,
+    "sep_2022_mw": 3281.2077222222224,
+    "sep_2023_mw": 1849.2940041666666,
+    "sep_2024_mw": 1907.0699208333335,
+    "sep_2025_mw": 1491.3422777777778,
+    "sep_2026_mw": 888.2725763888889,
+    "sep_pct_2026_on_2025": -40.43804768195214,
+    "sep_hydro_2026_mw": 4457.627305980528,
+    "sep_hydro_2025_mw": 4754.499884722222,
+    "oct_2026_hours": 535,
+    "oct_2026_mw": 332.3744093457944,
+    "newest_day": "2026-10-23",
+    "sep_lowest_year": "2026"
+   },
+   "spec": [
+    [
+     "mean",
+     "sep_2020_mw",
+     "s2020"
+    ],
+    [
+     "mean",
+     "sep_2021_mw",
+     "s2021"
+    ],
+    [
+     "mean",
+     "sep_2022_mw",
+     "s2022"
+    ],
+    [
+     "mean",
+     "sep_2023_mw",
+     "s2023"
+    ],
+    [
+     "mean",
+     "sep_2024_mw",
+     "s2024"
+    ],
+    [
+     "mean",
+     "sep_2025_mw",
+     "s2025"
+    ],
+    [
+     "mean",
+     "sep_2026_mw",
+     "s2026"
+    ],
+    [
+     "pct",
+     "sep_pct_2026_on_2025",
+     "sep_2026_mw",
+     "sep_2025_mw"
+    ],
+    [
+     "mean",
+     "sep_hydro_2026_mw",
+     "h2026"
+    ],
+    [
+     "mean",
+     "sep_hydro_2025_mw",
+     "h2025"
+    ],
+    [
+     "count",
+     "oct_2026_hours",
+     "o26"
+    ],
+    [
+     "mean",
+     "oct_2026_mw",
+     "o26"
+    ]
+   ],
+   "tables": [
+    "bpa_ba_hourly"
+   ],
+   "careful": "BPA's balancing authority, net interchange (positive an export), the mean MW over the month's hours. November 2026 is not held: the table ends on 23 October 2026, so September, the newest whole month, is set against each September held (from 2020), with October 2026's 535 hours beside. BPA's area includes some loads and plants that are not BPA's, and leaves out Seattle's and Tacoma's.",
+   "note": ""
+  },
+  {
+   "id": "q627",
+   "question": "At what hour of the day does California throw away the most solar power?",
+   "status": "answered",
+   "sentence": "Between 2 and 3 in the afternoon: this year 12% of California's discarded solar went in that hour, and 24% between 2 and 4; in 2019 the worst hour was noon. In all, 5.1 TWh of solar was turned away from January to November, 49% more than in those months of 2025.",
+   "figures": {
+    "solar_mwh_2026": 5137254.8,
+    "months_2026": 11,
+    "solar_mwh_2025": 3482322.8,
+    "solar_mwh_2025_jan_nov": 3458397.6,
+    "pct_2026_on_2025_jan_nov": 48.54436632734187,
+    "h2026_all": 5137254.6,
+    "h1415": 1247209.3,
+    "h14_h15_share_pct_2026": 24.27773970945493,
+    "top_hour_2019": "h12",
+    "top_hour_share_pct_2019": 14.090326609735373,
+    "top_hour_2026": "h14",
+    "top_hour_share_pct_2026": 12.313246067267137
+   },
+   "spec": [
+    [
+     "sum",
+     "solar_mwh_2026",
+     "t26"
+    ],
+    [
+     "count",
+     "months_2026",
+     "t26"
+    ],
+    [
+     "sum",
+     "solar_mwh_2025",
+     "t25"
+    ],
+    [
+     "sum",
+     "solar_mwh_2025_jan_nov",
+     "t25p"
+    ],
+    [
+     "pct",
+     "pct_2026_on_2025_jan_nov",
+     "solar_mwh_2026",
+     "solar_mwh_2025_jan_nov"
+    ],
+    [
+     "sum",
+     "h2026_all",
+     "h2026"
+    ],
+    [
+     "sum",
+     "h1415",
+     "h1415"
+    ],
+    [
+     "share",
+     "h14_h15_share_pct_2026",
+     "h1415",
+     "h2026_all"
+    ]
+   ],
+   "tables": [
+    "caiso_curtailment_profile"
+   ],
+   "careful": "CAISO's wind and solar curtailment by local hour (Pacific, the hour beginning), summed over each year's months; 2026 holds January to November, set against the same eleven months of 2025. The whole system: the data does not say where a curtailment was.",
+   "note": ""
+  },
+  {
+   "id": "q628",
+   "question": "Which state holds the most crude oil in its tanks?",
+   "status": "answered",
+   "sentence": "Refused as asked: crude oil is not in the table. Held: Texas holds the most diesel and heating oil, 22.8 million barrels at the end of July 2026, 27% of the country's stocks at refineries and terminals.",
+   "figures": {
+    "top_state_2025-12": "STX",
+    "top_kbbl_2025-12": 29003.0,
+    "us_kbbl_2025-12": 100195.0,
+    "top_share_pct_2025-12": 28.946554219272418,
+    "top_state_2026-07": "STX",
+    "top_kbbl_2026-07": 22802.0,
+    "us_kbbl_2026-07": 83315.0,
+    "top_share_pct_2026-07": 27.368421052631582
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_state_2025-12",
+     "st2025-12"
+    ],
+    [
+     "max",
+     "top_kbbl_2025-12",
+     "st2025-12"
+    ],
+    [
+     "val",
+     "us_kbbl_2025-12",
+     "us2025-12"
+    ],
+    [
+     "share",
+     "top_share_pct_2025-12",
+     "top_kbbl_2025-12",
+     "us_kbbl_2025-12"
+    ],
+    [
+     "argmax",
+     "top_state_2026-07",
+     "st2026-07"
+    ],
+    [
+     "max",
+     "top_kbbl_2026-07",
+     "st2026-07"
+    ],
+    [
+     "val",
+     "us_kbbl_2026-07",
+     "us2026-07"
+    ],
+    [
+     "share",
+     "top_share_pct_2026-07",
+     "top_kbbl_2026-07",
+     "us_kbbl_2026-07"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_stocks_state_monthly"
+   ],
+   "careful": "Refused as asked: the table holds petroleum products (distillate, gasoline, propane, jet fuel, residual oil) at refineries, bulk terminals and natural gas plants by state; crude oil is not in it. Held: distillate fuel oil (diesel and heating oil) by state at the month's end, July 2026 (the newest month) and December 2025; stocks in pipelines and at retail are not in it.",
+   "note": ""
+  },
+  {
+   "id": "q629",
+   "question": "Which grid signed the most agreements to connect new power plants this year?",
+   "status": "answered",
+   "sentence": "Texas's grid: ERCOT signed agreements for 54.6 GW of new plants and batteries in 2025 (214 projects), 49% of all the dated agreements in the US and nearly twice its 2024; California's grid came next with 31.0 GW. PJM's agreements mostly carry no year, so it cannot be ranked.",
+   "figures": {
+    "top_grid": "ercot",
+    "top_mw_2025": 54644.89,
+    "us_mw_2025": 112118.13,
+    "top_share_us_pct": 48.73867411095779,
+    "top_projects_2025": 214.0,
+    "top_mw_2024": 29014.6,
+    "caiso_mw_2025": 30959.97,
+    "miso_mw_2025": 24271.06,
+    "ercot_dated": 129248.48999999999,
+    "ercot_all": 132566.07,
+    "ercot_dated_share_pct": 97.49741393103075,
+    "pjm_dated": 2293.3,
+    "pjm_all": 44065.82,
+    "pjm_dated_share_pct": 5.204260354170194,
+    "nyiso_dated": 6931.4,
+    "nyiso_all": 6931.4,
+    "nyiso_dated_share_pct": 100.0,
+    "pjm_last_year_dated": "2022"
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_grid",
+     "g25"
+    ],
+    [
+     "max",
+     "top_mw_2025",
+     "g25"
+    ],
+    [
+     "val",
+     "us_mw_2025",
+     "us25"
+    ],
+    [
+     "share",
+     "top_share_us_pct",
+     "top_mw_2025",
+     "us_mw_2025"
+    ],
+    [
+     "val",
+     "top_projects_2025",
+     "ep"
+    ],
+    [
+     "val",
+     "top_mw_2024",
+     "e24"
+    ],
+    [
+     "val",
+     "caiso_mw_2025",
+     "c25"
+    ],
+    [
+     "val",
+     "miso_mw_2025",
+     "m25"
+    ],
+    [
+     "sum",
+     "ercot_dated",
+     "d_ercot"
+    ],
+    [
+     "val",
+     "ercot_all",
+     "a_ercot"
+    ],
+    [
+     "share",
+     "ercot_dated_share_pct",
+     "ercot_dated",
+     "ercot_all"
+    ],
+    [
+     "sum",
+     "pjm_dated",
+     "d_pjm"
+    ],
+    [
+     "val",
+     "pjm_all",
+     "a_pjm"
+    ],
+    [
+     "share",
+     "pjm_dated_share_pct",
+     "pjm_dated",
+     "pjm_all"
+    ],
+    [
+     "sum",
+     "nyiso_dated",
+     "d_nyiso"
+    ],
+    [
+     "val",
+     "nyiso_all",
+     "a_nyiso"
+    ],
+    [
+     "share",
+     "nyiso_dated_share_pct",
+     "nyiso_dated",
+     "nyiso_all"
+    ]
+   ],
+   "tables": [
+    "interconnection_agreements_by_grid"
+   ],
+   "careful": "Berkeley Lab's Queued Up (2026 edition, through 2025): the megawatts of generation and storage whose interconnection agreement was signed in 2025, by grid (the seven ISOs, the non-ISO West and Southeast); 2026 is not held. Not every grid's agreements carry a year: 97% of ERCOT's signed megawatts do, 5% of PJM's (none after 2022), so PJM's 2025 is not counted and the ranking is of what is dated. Signing is not building.",
+   "note": ""
+  },
+  {
+   "id": "q630",
+   "question": "Which state leans most on power plants that stand in other states?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds gas pipelines, not power plants. Held: Louisiana has the most gas pipeline capacity coming in from elsewhere, 48.2 billion cubic feet a day in 2025.",
+   "figures": {
+    "top_bcfd_in": 48.230000000000004,
+    "top_state_in": "Louisiana"
+   },
+   "spec": [
+    [
+     "sum",
+     "top_bcfd_in",
+     "top"
+    ],
+    [
+     "argmax",
+     "top_state_in",
+     "top"
+    ]
+   ],
+   "tables": [
+    "eia_state_to_state_capacity"
+   ],
+   "careful": "Refused as asked: the table holds natural gas pipelines' capacity at state borders (EIA's state-to-state capacity, 2026-01 issue), not power plants or electricity. Held: the pipeline capacity entering each state from another state or from abroad, 2025, billion cubic feet a day, and the state with the most. Capacity is what the pipes can carry, not what they carried.",
+   "note": ""
+  },
+  {
+   "id": "q631",
+   "question": "Which part of Britain uses the most electricity for each home?",
+   "status": "answered",
+   "sentence": "The South East: 3,640 kWh a home meter in 2024, against 2,823 in the North East, the least. Across Great Britain a home meter used 3,323 kWh, 28% less than in 2005.",
+   "figures": {
+    "c_east_midlands_2024": 7221973.229,
+    "m_east_midlands_2024": 2172086.0,
+    "mwh_east_midlands_2024": 3.3249020660323763,
+    "kwh_east_midlands_2024": 3324.9020660323763,
+    "c_east_of_england_2024": 10141982.685,
+    "m_east_of_england_2024": 2799166.0,
+    "mwh_east_of_england_2024": 3.623215873942453,
+    "kwh_east_of_england_2024": 3623.215873942453,
+    "c_london_2024": 12084705.37,
+    "m_london_2024": 3729075.0,
+    "mwh_london_2024": 3.2406710430870924,
+    "kwh_london_2024": 3240.6710430870926,
+    "c_north_east_2024": 3552926.076,
+    "m_north_east_2024": 1258553.0,
+    "mwh_north_east_2024": 2.8230245972954653,
+    "kwh_north_east_2024": 2823.0245972954654,
+    "c_north_west_2024": 10618209.039,
+    "m_north_west_2024": 3362999.0,
+    "mwh_north_west_2024": 3.1573631270779448,
+    "kwh_north_west_2024": 3157.3631270779447,
+    "c_south_east_2024": 14829042.482,
+    "m_south_east_2024": 4074216.0,
+    "mwh_south_east_2024": 3.6397290870194414,
+    "kwh_south_east_2024": 3639.7290870194415,
+    "c_south_west_2024": 9357420.047,
+    "m_south_west_2024": 2653568.0,
+    "mwh_south_west_2024": 3.526353968317375,
+    "kwh_south_west_2024": 3526.353968317375,
+    "c_west_midlands_2024": 8592949.245,
+    "m_west_midlands_2024": 2559236.0,
+    "mwh_west_midlands_2024": 3.3576228393942564,
+    "kwh_west_midlands_2024": 3357.6228393942565,
+    "c_yorkshire_humber_2024": 7699333.742,
+    "m_yorkshire_humber_2024": 2473868.0,
+    "mwh_yorkshire_humber_2024": 3.112265384410162,
+    "kwh_yorkshire_humber_2024": 3112.2653844101624,
+    "c_wales_2024": 4553868.16,
+    "m_wales_2024": 1443291.0,
+    "mwh_wales_2024": 3.155197503483359,
+    "kwh_wales_2024": 3155.197503483359,
+    "c_scotland_inc_unallocated_2024": 8800067.133,
+    "m_scotland_inc_unallocated_2024": 2802662.0,
+    "mwh_scotland_inc_unallocated_2024": 3.139895974969511,
+    "kwh_scotland_inc_unallocated_2024": 3139.895974969511,
+    "c_great_britain_inc_unallocated_2024": 97503554.566,
+    "m_great_britain_inc_unallocated_2024": 29344362.0,
+    "mwh_great_britain_inc_unallocated_2024": 3.3227355417030364,
+    "kwh_great_britain_inc_unallocated_2024": 3322.7355417030362,
+    "c_great_britain_2005": 119424904.276,
+    "m_great_britain_2005": 25948940.0,
+    "mwh_great_britain_2005": 4.602303765625879,
+    "kwh_great_britain_2005": 4602.303765625879,
+    "gb_kwh_2024": 3322.7355417030362,
+    "gb_kwh_2005": 4602.303765625879,
+    "gb_pct_2024_on_2005": -27.802776372124825,
+    "gb_meters_2024": 29344362.0,
+    "scotland_kwh": 3139.895974969511,
+    "london_kwh": 3240.6710430870926,
+    "highest_region": "south_east",
+    "highest_kwh": 3639.7290870194415,
+    "lowest_region": "north_east",
+    "lowest_kwh": 2823.0245972954654
+   },
+   "spec": [
+    [
+     "val",
+     "c_east_midlands_2024",
+     "c_east_midlands_2024"
+    ],
+    [
+     "val",
+     "m_east_midlands_2024",
+     "m_east_midlands_2024"
+    ],
+    [
+     "ratio",
+     "mwh_east_midlands_2024",
+     "c_east_midlands_2024",
+     "m_east_midlands_2024"
+    ],
+    [
+     "scale",
+     "kwh_east_midlands_2024",
+     "mwh_east_midlands_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_east_of_england_2024",
+     "c_east_of_england_2024"
+    ],
+    [
+     "val",
+     "m_east_of_england_2024",
+     "m_east_of_england_2024"
+    ],
+    [
+     "ratio",
+     "mwh_east_of_england_2024",
+     "c_east_of_england_2024",
+     "m_east_of_england_2024"
+    ],
+    [
+     "scale",
+     "kwh_east_of_england_2024",
+     "mwh_east_of_england_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_london_2024",
+     "c_london_2024"
+    ],
+    [
+     "val",
+     "m_london_2024",
+     "m_london_2024"
+    ],
+    [
+     "ratio",
+     "mwh_london_2024",
+     "c_london_2024",
+     "m_london_2024"
+    ],
+    [
+     "scale",
+     "kwh_london_2024",
+     "mwh_london_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_north_east_2024",
+     "c_north_east_2024"
+    ],
+    [
+     "val",
+     "m_north_east_2024",
+     "m_north_east_2024"
+    ],
+    [
+     "ratio",
+     "mwh_north_east_2024",
+     "c_north_east_2024",
+     "m_north_east_2024"
+    ],
+    [
+     "scale",
+     "kwh_north_east_2024",
+     "mwh_north_east_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_north_west_2024",
+     "c_north_west_2024"
+    ],
+    [
+     "val",
+     "m_north_west_2024",
+     "m_north_west_2024"
+    ],
+    [
+     "ratio",
+     "mwh_north_west_2024",
+     "c_north_west_2024",
+     "m_north_west_2024"
+    ],
+    [
+     "scale",
+     "kwh_north_west_2024",
+     "mwh_north_west_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_south_east_2024",
+     "c_south_east_2024"
+    ],
+    [
+     "val",
+     "m_south_east_2024",
+     "m_south_east_2024"
+    ],
+    [
+     "ratio",
+     "mwh_south_east_2024",
+     "c_south_east_2024",
+     "m_south_east_2024"
+    ],
+    [
+     "scale",
+     "kwh_south_east_2024",
+     "mwh_south_east_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_south_west_2024",
+     "c_south_west_2024"
+    ],
+    [
+     "val",
+     "m_south_west_2024",
+     "m_south_west_2024"
+    ],
+    [
+     "ratio",
+     "mwh_south_west_2024",
+     "c_south_west_2024",
+     "m_south_west_2024"
+    ],
+    [
+     "scale",
+     "kwh_south_west_2024",
+     "mwh_south_west_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_west_midlands_2024",
+     "c_west_midlands_2024"
+    ],
+    [
+     "val",
+     "m_west_midlands_2024",
+     "m_west_midlands_2024"
+    ],
+    [
+     "ratio",
+     "mwh_west_midlands_2024",
+     "c_west_midlands_2024",
+     "m_west_midlands_2024"
+    ],
+    [
+     "scale",
+     "kwh_west_midlands_2024",
+     "mwh_west_midlands_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_yorkshire_humber_2024",
+     "c_yorkshire_humber_2024"
+    ],
+    [
+     "val",
+     "m_yorkshire_humber_2024",
+     "m_yorkshire_humber_2024"
+    ],
+    [
+     "ratio",
+     "mwh_yorkshire_humber_2024",
+     "c_yorkshire_humber_2024",
+     "m_yorkshire_humber_2024"
+    ],
+    [
+     "scale",
+     "kwh_yorkshire_humber_2024",
+     "mwh_yorkshire_humber_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_wales_2024",
+     "c_wales_2024"
+    ],
+    [
+     "val",
+     "m_wales_2024",
+     "m_wales_2024"
+    ],
+    [
+     "ratio",
+     "mwh_wales_2024",
+     "c_wales_2024",
+     "m_wales_2024"
+    ],
+    [
+     "scale",
+     "kwh_wales_2024",
+     "mwh_wales_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_scotland_inc_unallocated_2024",
+     "c_scotland_inc_unallocated_2024"
+    ],
+    [
+     "val",
+     "m_scotland_inc_unallocated_2024",
+     "m_scotland_inc_unallocated_2024"
+    ],
+    [
+     "ratio",
+     "mwh_scotland_inc_unallocated_2024",
+     "c_scotland_inc_unallocated_2024",
+     "m_scotland_inc_unallocated_2024"
+    ],
+    [
+     "scale",
+     "kwh_scotland_inc_unallocated_2024",
+     "mwh_scotland_inc_unallocated_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_great_britain_inc_unallocated_2024",
+     "c_great_britain_inc_unallocated_2024"
+    ],
+    [
+     "val",
+     "m_great_britain_inc_unallocated_2024",
+     "m_great_britain_inc_unallocated_2024"
+    ],
+    [
+     "ratio",
+     "mwh_great_britain_inc_unallocated_2024",
+     "c_great_britain_inc_unallocated_2024",
+     "m_great_britain_inc_unallocated_2024"
+    ],
+    [
+     "scale",
+     "kwh_great_britain_inc_unallocated_2024",
+     "mwh_great_britain_inc_unallocated_2024",
+     1000
+    ],
+    [
+     "val",
+     "c_great_britain_2005",
+     "c_great_britain_2005"
+    ],
+    [
+     "val",
+     "m_great_britain_2005",
+     "m_great_britain_2005"
+    ],
+    [
+     "ratio",
+     "mwh_great_britain_2005",
+     "c_great_britain_2005",
+     "m_great_britain_2005"
+    ],
+    [
+     "scale",
+     "kwh_great_britain_2005",
+     "mwh_great_britain_2005",
+     1000
+    ],
+    [
+     "scale",
+     "gb_kwh_2024",
+     "kwh_great_britain_inc_unallocated_2024",
+     1
+    ],
+    [
+     "scale",
+     "gb_kwh_2005",
+     "kwh_great_britain_2005",
+     1
+    ],
+    [
+     "pct",
+     "gb_pct_2024_on_2005",
+     "gb_kwh_2024",
+     "gb_kwh_2005"
+    ],
+    [
+     "scale",
+     "gb_meters_2024",
+     "m_great_britain_inc_unallocated_2024",
+     1
+    ],
+    [
+     "scale",
+     "scotland_kwh",
+     "kwh_scotland_inc_unallocated_2024",
+     1
+    ],
+    [
+     "scale",
+     "london_kwh",
+     "kwh_london_2024",
+     1
+    ]
+   ],
+   "tables": [
+    "desnz_gb_regional_consumption_annual"
+   ],
+   "careful": "DESNZ's subnational statistics: domestic electricity consumption over domestic meters, 2024 (the newest year), for the nine English regions, Wales and Scotland (Scotland's and Great Britain's rows include the unallocated consumption, as DESNZ gives them from 2015). A meter is not quite a home: a home with two meters (Economy 7) counts twice. Northern Ireland is not in it.",
+   "note": ""
+  },
+  {
+   "id": "q632",
+   "question": "How much of the UK's power plant capacity is connected to local networks rather than the national grid?",
+   "status": "answered",
+   "sentence": "Nearly two in five of the UK's power plant megawatts, 38% at the end of 2025, plug into local networks, against 16% in 2011; half of them are solar panels, while the national grid's own capacity fell from 80.9 GW to 68.7 GW.",
+   "figures": {
+    "dist_mw_2011": 15040.9721,
+    "all_mw_2011": 95931.0218,
+    "trans_mw_2011": 80890.0497,
+    "dist_share_pct_2011": 15.678944952090564,
+    "dist_mw_2025": 42436.5755,
+    "all_mw_2025": 111103.434,
+    "trans_mw_2025": 68666.8586,
+    "dist_share_pct_2025": 38.19555703381769,
+    "dist_solar_mw_2025": 21331.4937,
+    "dist_solar_share_pct_2025": 50.266765045638515
+   },
+   "spec": [
+    [
+     "val",
+     "dist_mw_2011",
+     "dist2011"
+    ],
+    [
+     "val",
+     "all_mw_2011",
+     "all2011"
+    ],
+    [
+     "val",
+     "trans_mw_2011",
+     "trans2011"
+    ],
+    [
+     "share",
+     "dist_share_pct_2011",
+     "dist_mw_2011",
+     "all_mw_2011"
+    ],
+    [
+     "val",
+     "dist_mw_2025",
+     "dist2025"
+    ],
+    [
+     "val",
+     "all_mw_2025",
+     "all2025"
+    ],
+    [
+     "val",
+     "trans_mw_2025",
+     "trans2025"
+    ],
+    [
+     "share",
+     "dist_share_pct_2025",
+     "dist_mw_2025",
+     "all_mw_2025"
+    ],
+    [
+     "val",
+     "dist_solar_mw_2025",
+     "dsol"
+    ],
+    [
+     "share",
+     "dist_solar_share_pct_2025",
+     "dist_solar_mw_2025",
+     "dist_mw_2025"
+    ]
+   ],
+   "tables": [
+    "desnz_uk_capacity_by_connection_annual"
+   ],
+   "careful": "DUKES table 5.12: the UK's installed capacity at the end of each year (not de-rated) by connection, the distribution networks against the transmission grid, 2025 against 2011 (the first year held). Rooftop solar and other small plants are in the distribution figure as DESNZ estimates them. Installed megawatts are not output: solar's are many, its hours of sun few.",
+   "note": ""
+  },
+  {
+   "id": "q633",
+   "question": "How much of the UK's electricity came from renewables in the newest quarter held, against the same quarter a year earlier?",
+   "status": "answered",
+   "sentence": "How much of all of it is not in the table, which holds renewables only. UK renewables made 38.3 TWh from April to June 2026, +5% on a year before; the quarter before, January to March 2026, was the most held (44.1 TWh).",
+   "figures": {
+    "q2_2026_mwh": 38255640.0,
+    "q2_2025_mwh": 36421690.0,
+    "pct_q2_2026_on_2025": 5.035323731545671,
+    "max_quarter": "2026-01",
+    "max_quarter_mwh": 44054300.0,
+    "newest_quarter": "2026-04"
+   },
+   "spec": [
+    [
+     "val",
+     "q2_2026_mwh",
+     "q26"
+    ],
+    [
+     "val",
+     "q2_2025_mwh",
+     "q25"
+    ],
+    [
+     "pct",
+     "pct_q2_2026_on_2025",
+     "q2_2026_mwh",
+     "q2_2025_mwh"
+    ],
+    [
+     "argmax",
+     "max_quarter",
+     "all"
+    ],
+    [
+     "max",
+     "max_quarter_mwh",
+     "all"
+    ]
+   ],
+   "tables": [
+    "desnz_uk_renewables_quarterly"
+   ],
+   "careful": "Answered as far as the table reaches: Energy Trends table 6.1 holds renewable generation only, not all generation, so no share is given. DESNZ's renewable total, April to June 2026 (the newest quarter held) against April to June 2025; the highest quarter held (from 2010). DESNZ's estimates where no actual figure exists.",
+   "note": ""
+  },
+  {
+   "id": "q634",
+   "question": "What do Europe's mid-sized factories pay for electricity now, against before the gas crisis?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds how much each size of business uses, not what it pays. Held: Germany's largest users took 22.2% of its business electricity in 2025, against 19.3% in 2021.",
+   "figures": {
+    "de_ge150000_2021": 19.3,
+    "de_ge150000_2025": 22.1774
+   },
+   "spec": [
+    [
+     "val",
+     "de_ge150000_2021",
+     "de2021"
+    ],
+    [
+     "val",
+     "de_ge150000_2025",
+     "de2025"
+    ]
+   ],
+   "tables": [
+    "eurostat_nonhousehold_bands_annual"
+   ],
+   "careful": "Refused as asked: Eurostat's table nrg_pc_205_v holds each consumption band's share of non-household electricity consumption, not prices. Held: the share used in Germany by the largest band (150,000 MWh a year and over), 2025 against 2021.",
+   "note": ""
+  },
+  {
+   "id": "q635",
+   "question": "In which EU country does fossil fuel make the largest share of electricity?",
+   "status": "answered",
+   "sentence": "For electricity alone the table cannot say; for all energy, Malta: fossil fuels were 95% of the energy it had available in 2024, against 68% for the EU and 32% in Sweden, the least.",
+   "figures": {
+    "members_held": 27,
+    "highest": "MT",
+    "highest_pct": 94.91,
+    "lowest": "SE",
+    "lowest_pct": 32.06,
+    "eu27_pct": 68.12,
+    "pl_pct": 84.78
+   },
+   "spec": [
+    [
+     "count",
+     "members_held",
+     "eu"
+    ],
+    [
+     "argmax",
+     "highest",
+     "eu"
+    ],
+    [
+     "max",
+     "highest_pct",
+     "eu"
+    ],
+    [
+     "argmin",
+     "lowest",
+     "eu"
+    ],
+    [
+     "min",
+     "lowest_pct",
+     "eu"
+    ],
+    [
+     "val",
+     "eu27_pct",
+     "eu27"
+    ],
+    [
+     "val",
+     "pl_pct",
+     "pl"
+    ]
+   ],
+   "tables": [
+    "eurostat_fossil_share_annual"
+   ],
+   "careful": "Answered as far as the table reaches: Eurostat's nrg_ind_ffgae is fossil fuels' share of gross available energy, all energy (heat, transport, industry and power), not electricity. The 27 members, 2024 (the newest year).",
+   "note": ""
+  },
+  {
+   "id": "q636",
+   "question": "How much of Poland's electricity came from coal this year, against five years ago?",
+   "status": "answered",
+   "sentence": "Refused as asked: Poland is not in the table. Held: in Czechia coal made 33% of public electricity in 2025, against 38% in 2023, and nuclear 42%.",
+   "figures": {
+    "c2023": 26907933.7,
+    "a2023": 71553970.6,
+    "cz_coal_share_pct_2023": 37.60508812350939,
+    "cz_coal_twh_2023": 26.907933699999997,
+    "cz_all_twh_2023": 71.55397059999999,
+    "c2025": 23720295.650000002,
+    "a2025": 71424463.675,
+    "cz_coal_share_pct_2025": 33.21032378756606,
+    "cz_coal_twh_2025": 23.72029565,
+    "cz_all_twh_2025": 71.424463675,
+    "n2025": 30285957.975,
+    "cz_nuclear_share_pct_2025": 42.4027796873758
+   },
+   "spec": [
+    [
+     "sum",
+     "c2023",
+     "coal2023"
+    ],
+    [
+     "sum",
+     "a2023",
+     "all2023"
+    ],
+    [
+     "share",
+     "cz_coal_share_pct_2023",
+     "c2023",
+     "a2023"
+    ],
+    [
+     "scale",
+     "cz_coal_twh_2023",
+     "c2023",
+     1e-06
+    ],
+    [
+     "scale",
+     "cz_all_twh_2023",
+     "a2023",
+     1e-06
+    ],
+    [
+     "sum",
+     "c2025",
+     "coal2025"
+    ],
+    [
+     "sum",
+     "a2025",
+     "all2025"
+    ],
+    [
+     "share",
+     "cz_coal_share_pct_2025",
+     "c2025",
+     "a2025"
+    ],
+    [
+     "scale",
+     "cz_coal_twh_2025",
+     "c2025",
+     1e-06
+    ],
+    [
+     "scale",
+     "cz_all_twh_2025",
+     "a2025",
+     1e-06
+    ],
+    [
+     "val",
+     "n2025",
+     "nuc2025"
+    ],
+    [
+     "share",
+     "cz_nuclear_share_pct_2025",
+     "n2025",
+     "a2025"
+    ]
+   ],
+   "tables": [
+    "energy_charts_central_europe"
+   ],
+   "careful": "Refused as asked: Energy-Charts' table in the ERW holds Austria, Switzerland and Czechia, not Poland, and begins at the end of 2022. Held: Czechia's coal (lignite and hard coal) as a share of its public net production (every production type; pumped storage's consumption left out), 2025 against 2023, the first whole year held. Each row of the csv is a type's hourly MW summed over the year (MWh), from the table's hours; an hour Energy-Charts gave in part is not in the table. Plants of industry that do not feed the public grid are not in it.",
+   "note": ""
+  },
+  {
+   "id": "q637",
+   "question": "How many of Spain's homes heat with electricity?",
+   "status": "answered",
+   "sentence": "Refused as asked: the census table does not say how homes are heated. Held: of Spain's 26.6 million dwellings in 2021, 14% used so little electricity that INE counts them empty; the median home used 2,196 kWh a year.",
+   "figures": {
+    "dwellings": 26623708.0,
+    "empty": 3828307.0,
+    "empty_pct": 14.379315608479478,
+    "median_mwh": 2.196
+   },
+   "spec": [
+    [
+     "val",
+     "dwellings",
+     "tot"
+    ],
+    [
+     "val",
+     "empty",
+     "emp"
+    ],
+    [
+     "share",
+     "empty_pct",
+     "empty",
+     "dwellings"
+    ],
+    [
+     "val",
+     "median_mwh",
+     "med"
+    ]
+   ],
+   "tables": [
+    "ine_es_dwellings_electricity_2021"
+   ],
+   "careful": "Refused as asked: INE's 2021 census table sorts dwellings by their yearly electricity use, not by how they are heated. Held: Spain's dwellings, those INE counts as empty from their electricity use, and the median yearly use (MWh).",
+   "note": ""
+  },
+  {
+   "id": "q638",
+   "question": "How much of Liechtenstein's electricity does it make itself?",
+   "status": "answered",
+   "sentence": "A third: Liechtenstein made 33% of the electricity it used in 2025, nearly twice the 18% of 2015, and imported the rest; its own production almost doubled in those ten years.",
+   "figures": {
+    "g1985": 48878.0,
+    "c1985": 172982.0,
+    "own_share_pct_1985": 28.256119133782704,
+    "g1986": 44351.0,
+    "c1986": 183170.0,
+    "own_share_pct_1986": 24.213026150570506,
+    "g1987": 48776.0,
+    "c1987": 196823.0,
+    "own_share_pct_1987": 24.78165661533459,
+    "g1988": 61133.0,
+    "c1988": 204672.0,
+    "own_share_pct_1988": 29.868765634771734,
+    "g1989": 64759.0,
+    "c1989": 215127.0,
+    "own_share_pct_1989": 30.102683531123475,
+    "g1990": 55535.0,
+    "c1990": 221915.0,
+    "own_share_pct_1990": 25.025347542978167,
+    "g1991": 55724.0,
+    "c1991": 225761.0,
+    "own_share_pct_1991": 24.68273971146478,
+    "g1992": 64896.0,
+    "c1992": 233791.0,
+    "own_share_pct_1992": 27.75812584744494,
+    "g1993": 70669.0,
+    "c1993": 235382.0,
+    "own_share_pct_1993": 30.023111367904086,
+    "g1994": 67173.0,
+    "c1994": 242003.0,
+    "own_share_pct_1994": 27.7570939203233,
+    "g1995": 73064.0,
+    "c1995": 252593.0,
+    "own_share_pct_1995": 28.92558384436623,
+    "g1996": 68461.0,
+    "c1996": 259303.0,
+    "own_share_pct_1996": 26.40193133129968,
+    "g1997": 66898.0,
+    "c1997": 263372.0,
+    "own_share_pct_1997": 25.400574092918006,
+    "g1998": 72916.0,
+    "c1998": 283639.0,
+    "own_share_pct_1998": 25.70732515627259,
+    "g1999": 76579.0,
+    "c1999": 295031.0,
+    "own_share_pct_1999": 25.956255444343135,
+    "g2000": 81035.0,
+    "c2000": 302018.0,
+    "own_share_pct_2000": 26.831182247415718,
+    "g2001": 80603.0,
+    "c2001": 313450.0,
+    "own_share_pct_2001": 25.714787047375975,
+    "g2002": 80857.0,
+    "c2002": 318340.0,
+    "own_share_pct_2002": 25.399572783816044,
+    "g2003": 59249.0,
+    "c2003": 329582.0,
+    "own_share_pct_2003": 17.977013307765592,
+    "g2004": 68915.0,
+    "c2004": 344715.0,
+    "own_share_pct_2004": 19.991877347954105,
+    "g2005": 67756.0,
+    "c2005": 353128.0,
+    "own_share_pct_2005": 19.187376815205816,
+    "g2006": 67135.0,
+    "c2006": 369497.0,
+    "own_share_pct_2006": 18.169295014573866,
+    "g2007": 72273.0,
+    "c2007": 379013.0,
+    "own_share_pct_2007": 19.068739066997704,
+    "g2008": 71393.0,
+    "c2008": 386290.0,
+    "own_share_pct_2008": 18.481710631908673,
+    "g2009": 71000.0,
+    "c2009": 377558.0,
+    "own_share_pct_2009": 18.805057765959138,
+    "g2010": 78972.0,
+    "c2010": 396580.0,
+    "own_share_pct_2010": 19.913258358969184,
+    "g2011": 72239.0,
+    "c2011": 398241.0,
+    "own_share_pct_2011": 18.139518532747758,
+    "g2012": 85862.0,
+    "c2012": 404008.0,
+    "own_share_pct_2012": 21.252549454466248,
+    "g2013": 85303.4,
+    "c2013": 403893.4,
+    "own_share_pct_2013": 21.120275795544067,
+    "g2014": 41445.954,
+    "c2014": 396366.954,
+    "own_share_pct_2014": 10.456460505029892,
+    "g2015": 70048.48,
+    "c2015": 395207.48,
+    "own_share_pct_2015": 17.724482340263396,
+    "g2016": 89845.1,
+    "c2016": 398915.1,
+    "own_share_pct_2016": 22.522361274366403,
+    "g2017": 92762.803,
+    "c2017": 406592.803,
+    "own_share_pct_2017": 22.814669201117166,
+    "g2018": 88958.0,
+    "c2018": 409647.0,
+    "own_share_pct_2018": 21.71576991897902,
+    "g2019": 102582.107,
+    "c2019": 409973.107,
+    "own_share_pct_2019": 25.021667335852836,
+    "g2020": 103715.9,
+    "c2020": 402322.9,
+    "own_share_pct_2020": 25.779268343909827,
+    "g2021": 106776.639,
+    "c2021": 417594.639,
+    "own_share_pct_2021": 25.56944678592964,
+    "g2022": 103291.88,
+    "c2022": 412116.88,
+    "own_share_pct_2022": 25.063734346431044,
+    "g2023": 125494.137,
+    "c2023": 401452.137,
+    "own_share_pct_2023": 31.260049563517455,
+    "g2024": 142309.084,
+    "c2024": 409996.084,
+    "own_share_pct_2024": 34.70986420445909,
+    "g2025": 136358.697,
+    "c2025": 407584.697,
+    "own_share_pct_2025": 33.455303401638744,
+    "imp": 271226.0,
+    "imports_share_pct_2025": 66.54469659836126,
+    "production_mwh_2025": 136358.697,
+    "consumption_mwh_2025": 407584.697,
+    "production_mwh_2015": 70048.48,
+    "highest_year": "2024",
+    "highest_pct": 34.70986420445909
+   },
+   "spec": [
+    [
+     "val",
+     "g1985",
+     "gen1985"
+    ],
+    [
+     "val",
+     "c1985",
+     "con1985"
+    ],
+    [
+     "share",
+     "own_share_pct_1985",
+     "g1985",
+     "c1985"
+    ],
+    [
+     "val",
+     "g1986",
+     "gen1986"
+    ],
+    [
+     "val",
+     "c1986",
+     "con1986"
+    ],
+    [
+     "share",
+     "own_share_pct_1986",
+     "g1986",
+     "c1986"
+    ],
+    [
+     "val",
+     "g1987",
+     "gen1987"
+    ],
+    [
+     "val",
+     "c1987",
+     "con1987"
+    ],
+    [
+     "share",
+     "own_share_pct_1987",
+     "g1987",
+     "c1987"
+    ],
+    [
+     "val",
+     "g1988",
+     "gen1988"
+    ],
+    [
+     "val",
+     "c1988",
+     "con1988"
+    ],
+    [
+     "share",
+     "own_share_pct_1988",
+     "g1988",
+     "c1988"
+    ],
+    [
+     "val",
+     "g1989",
+     "gen1989"
+    ],
+    [
+     "val",
+     "c1989",
+     "con1989"
+    ],
+    [
+     "share",
+     "own_share_pct_1989",
+     "g1989",
+     "c1989"
+    ],
+    [
+     "val",
+     "g1990",
+     "gen1990"
+    ],
+    [
+     "val",
+     "c1990",
+     "con1990"
+    ],
+    [
+     "share",
+     "own_share_pct_1990",
+     "g1990",
+     "c1990"
+    ],
+    [
+     "val",
+     "g1991",
+     "gen1991"
+    ],
+    [
+     "val",
+     "c1991",
+     "con1991"
+    ],
+    [
+     "share",
+     "own_share_pct_1991",
+     "g1991",
+     "c1991"
+    ],
+    [
+     "val",
+     "g1992",
+     "gen1992"
+    ],
+    [
+     "val",
+     "c1992",
+     "con1992"
+    ],
+    [
+     "share",
+     "own_share_pct_1992",
+     "g1992",
+     "c1992"
+    ],
+    [
+     "val",
+     "g1993",
+     "gen1993"
+    ],
+    [
+     "val",
+     "c1993",
+     "con1993"
+    ],
+    [
+     "share",
+     "own_share_pct_1993",
+     "g1993",
+     "c1993"
+    ],
+    [
+     "val",
+     "g1994",
+     "gen1994"
+    ],
+    [
+     "val",
+     "c1994",
+     "con1994"
+    ],
+    [
+     "share",
+     "own_share_pct_1994",
+     "g1994",
+     "c1994"
+    ],
+    [
+     "val",
+     "g1995",
+     "gen1995"
+    ],
+    [
+     "val",
+     "c1995",
+     "con1995"
+    ],
+    [
+     "share",
+     "own_share_pct_1995",
+     "g1995",
+     "c1995"
+    ],
+    [
+     "val",
+     "g1996",
+     "gen1996"
+    ],
+    [
+     "val",
+     "c1996",
+     "con1996"
+    ],
+    [
+     "share",
+     "own_share_pct_1996",
+     "g1996",
+     "c1996"
+    ],
+    [
+     "val",
+     "g1997",
+     "gen1997"
+    ],
+    [
+     "val",
+     "c1997",
+     "con1997"
+    ],
+    [
+     "share",
+     "own_share_pct_1997",
+     "g1997",
+     "c1997"
+    ],
+    [
+     "val",
+     "g1998",
+     "gen1998"
+    ],
+    [
+     "val",
+     "c1998",
+     "con1998"
+    ],
+    [
+     "share",
+     "own_share_pct_1998",
+     "g1998",
+     "c1998"
+    ],
+    [
+     "val",
+     "g1999",
+     "gen1999"
+    ],
+    [
+     "val",
+     "c1999",
+     "con1999"
+    ],
+    [
+     "share",
+     "own_share_pct_1999",
+     "g1999",
+     "c1999"
+    ],
+    [
+     "val",
+     "g2000",
+     "gen2000"
+    ],
+    [
+     "val",
+     "c2000",
+     "con2000"
+    ],
+    [
+     "share",
+     "own_share_pct_2000",
+     "g2000",
+     "c2000"
+    ],
+    [
+     "val",
+     "g2001",
+     "gen2001"
+    ],
+    [
+     "val",
+     "c2001",
+     "con2001"
+    ],
+    [
+     "share",
+     "own_share_pct_2001",
+     "g2001",
+     "c2001"
+    ],
+    [
+     "val",
+     "g2002",
+     "gen2002"
+    ],
+    [
+     "val",
+     "c2002",
+     "con2002"
+    ],
+    [
+     "share",
+     "own_share_pct_2002",
+     "g2002",
+     "c2002"
+    ],
+    [
+     "val",
+     "g2003",
+     "gen2003"
+    ],
+    [
+     "val",
+     "c2003",
+     "con2003"
+    ],
+    [
+     "share",
+     "own_share_pct_2003",
+     "g2003",
+     "c2003"
+    ],
+    [
+     "val",
+     "g2004",
+     "gen2004"
+    ],
+    [
+     "val",
+     "c2004",
+     "con2004"
+    ],
+    [
+     "share",
+     "own_share_pct_2004",
+     "g2004",
+     "c2004"
+    ],
+    [
+     "val",
+     "g2005",
+     "gen2005"
+    ],
+    [
+     "val",
+     "c2005",
+     "con2005"
+    ],
+    [
+     "share",
+     "own_share_pct_2005",
+     "g2005",
+     "c2005"
+    ],
+    [
+     "val",
+     "g2006",
+     "gen2006"
+    ],
+    [
+     "val",
+     "c2006",
+     "con2006"
+    ],
+    [
+     "share",
+     "own_share_pct_2006",
+     "g2006",
+     "c2006"
+    ],
+    [
+     "val",
+     "g2007",
+     "gen2007"
+    ],
+    [
+     "val",
+     "c2007",
+     "con2007"
+    ],
+    [
+     "share",
+     "own_share_pct_2007",
+     "g2007",
+     "c2007"
+    ],
+    [
+     "val",
+     "g2008",
+     "gen2008"
+    ],
+    [
+     "val",
+     "c2008",
+     "con2008"
+    ],
+    [
+     "share",
+     "own_share_pct_2008",
+     "g2008",
+     "c2008"
+    ],
+    [
+     "val",
+     "g2009",
+     "gen2009"
+    ],
+    [
+     "val",
+     "c2009",
+     "con2009"
+    ],
+    [
+     "share",
+     "own_share_pct_2009",
+     "g2009",
+     "c2009"
+    ],
+    [
+     "val",
+     "g2010",
+     "gen2010"
+    ],
+    [
+     "val",
+     "c2010",
+     "con2010"
+    ],
+    [
+     "share",
+     "own_share_pct_2010",
+     "g2010",
+     "c2010"
+    ],
+    [
+     "val",
+     "g2011",
+     "gen2011"
+    ],
+    [
+     "val",
+     "c2011",
+     "con2011"
+    ],
+    [
+     "share",
+     "own_share_pct_2011",
+     "g2011",
+     "c2011"
+    ],
+    [
+     "val",
+     "g2012",
+     "gen2012"
+    ],
+    [
+     "val",
+     "c2012",
+     "con2012"
+    ],
+    [
+     "share",
+     "own_share_pct_2012",
+     "g2012",
+     "c2012"
+    ],
+    [
+     "val",
+     "g2013",
+     "gen2013"
+    ],
+    [
+     "val",
+     "c2013",
+     "con2013"
+    ],
+    [
+     "share",
+     "own_share_pct_2013",
+     "g2013",
+     "c2013"
+    ],
+    [
+     "val",
+     "g2014",
+     "gen2014"
+    ],
+    [
+     "val",
+     "c2014",
+     "con2014"
+    ],
+    [
+     "share",
+     "own_share_pct_2014",
+     "g2014",
+     "c2014"
+    ],
+    [
+     "val",
+     "g2015",
+     "gen2015"
+    ],
+    [
+     "val",
+     "c2015",
+     "con2015"
+    ],
+    [
+     "share",
+     "own_share_pct_2015",
+     "g2015",
+     "c2015"
+    ],
+    [
+     "val",
+     "g2016",
+     "gen2016"
+    ],
+    [
+     "val",
+     "c2016",
+     "con2016"
+    ],
+    [
+     "share",
+     "own_share_pct_2016",
+     "g2016",
+     "c2016"
+    ],
+    [
+     "val",
+     "g2017",
+     "gen2017"
+    ],
+    [
+     "val",
+     "c2017",
+     "con2017"
+    ],
+    [
+     "share",
+     "own_share_pct_2017",
+     "g2017",
+     "c2017"
+    ],
+    [
+     "val",
+     "g2018",
+     "gen2018"
+    ],
+    [
+     "val",
+     "c2018",
+     "con2018"
+    ],
+    [
+     "share",
+     "own_share_pct_2018",
+     "g2018",
+     "c2018"
+    ],
+    [
+     "val",
+     "g2019",
+     "gen2019"
+    ],
+    [
+     "val",
+     "c2019",
+     "con2019"
+    ],
+    [
+     "share",
+     "own_share_pct_2019",
+     "g2019",
+     "c2019"
+    ],
+    [
+     "val",
+     "g2020",
+     "gen2020"
+    ],
+    [
+     "val",
+     "c2020",
+     "con2020"
+    ],
+    [
+     "share",
+     "own_share_pct_2020",
+     "g2020",
+     "c2020"
+    ],
+    [
+     "val",
+     "g2021",
+     "gen2021"
+    ],
+    [
+     "val",
+     "c2021",
+     "con2021"
+    ],
+    [
+     "share",
+     "own_share_pct_2021",
+     "g2021",
+     "c2021"
+    ],
+    [
+     "val",
+     "g2022",
+     "gen2022"
+    ],
+    [
+     "val",
+     "c2022",
+     "con2022"
+    ],
+    [
+     "share",
+     "own_share_pct_2022",
+     "g2022",
+     "c2022"
+    ],
+    [
+     "val",
+     "g2023",
+     "gen2023"
+    ],
+    [
+     "val",
+     "c2023",
+     "con2023"
+    ],
+    [
+     "share",
+     "own_share_pct_2023",
+     "g2023",
+     "c2023"
+    ],
+    [
+     "val",
+     "g2024",
+     "gen2024"
+    ],
+    [
+     "val",
+     "c2024",
+     "con2024"
+    ],
+    [
+     "share",
+     "own_share_pct_2024",
+     "g2024",
+     "c2024"
+    ],
+    [
+     "val",
+     "g2025",
+     "gen2025"
+    ],
+    [
+     "val",
+     "c2025",
+     "con2025"
+    ],
+    [
+     "share",
+     "own_share_pct_2025",
+     "g2025",
+     "c2025"
+    ],
+    [
+     "val",
+     "imp",
+     "imp2025"
+    ],
+    [
+     "share",
+     "imports_share_pct_2025",
+     "imp",
+     "c2025"
+    ],
+    [
+     "scale",
+     "production_mwh_2025",
+     "g2025",
+     1
+    ],
+    [
+     "scale",
+     "consumption_mwh_2025",
+     "c2025",
+     1
+    ],
+    [
+     "scale",
+     "production_mwh_2015",
+     "g2015",
+     1
+    ]
+   ],
+   "tables": [
+    "asli_liechtenstein_electricity_annual"
+   ],
+   "careful": "Liechtenstein's statistics office, Energie 2025, table 5: own production over consumption (production plus imports less exports), each year from 1985 (the first held). Solar is counted by the new method from 2022, as the table gives it.",
+   "note": ""
+  },
+  {
+   "id": "q639",
+   "question": "How much of Curaçao's electricity comes from wind?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table has no split by source. Held: Aqualectra produced 983 GWh in 2024, +13% on 2022.",
+   "figures": {
+    "production_mwh_2022": 866900.0,
+    "production_mwh_2024": 982800.0,
+    "pct_2024_on_2022": 13.369477448379286
+   },
+   "spec": [
+    [
+     "val",
+     "production_mwh_2022",
+     "p2022"
+    ],
+    [
+     "val",
+     "production_mwh_2024",
+     "p2024"
+    ],
+    [
+     "pct",
+     "pct_2024_on_2022",
+     "production_mwh_2024",
+     "production_mwh_2022"
+    ]
+   ],
+   "tables": [
+    "cbs_curacao_electricity_annual"
+   ],
+   "careful": "Refused as asked: CBS Curaçao's table holds Aqualectra's production only, with no split by source. Held: production 2024 against 2022, the first year held.",
+   "note": ""
+  },
+  {
+   "id": "q640",
+   "question": "How much of Suriname's electricity comes from its dam?",
+   "status": "answered",
+   "sentence": "About two thirds: the Afobaka dam made 937 GWh in 2023, 64% of the national grid's 1,470 GWh, up from 49% in 2019 (the most, 70%, in 2022).",
+   "figures": {
+    "a2019": 663000.0,
+    "e2019": 1366000.0,
+    "sh2019": 48.535871156661784,
+    "a2020": 676000.0,
+    "e2020": 1379000.0,
+    "sh2020": 49.02102973168963,
+    "a2021": 850000.0,
+    "e2021": 1348000.0,
+    "sh2021": 63.05637982195845,
+    "a2022": 960000.0,
+    "e2022": 1377000.0,
+    "sh2022": 69.71677559912854,
+    "a2023": 937000.0,
+    "e2023": 1470000.0,
+    "sh2023": 63.74149659863946,
+    "afobaka_mwh_2023": 937000.0,
+    "ebs_net_mwh_2023": 1470000.0,
+    "afobaka_share_pct_2023": 63.74149659863946,
+    "afobaka_share_pct_2019": 48.535871156661784,
+    "thermal_mwh_2023": 327000.0,
+    "highest_year": "2022",
+    "highest_pct": 69.71677559912854
+   },
+   "spec": [
+    [
+     "val",
+     "a2019",
+     "afo2019"
+    ],
+    [
+     "val",
+     "e2019",
+     "ebs2019"
+    ],
+    [
+     "share",
+     "sh2019",
+     "a2019",
+     "e2019"
+    ],
+    [
+     "val",
+     "a2020",
+     "afo2020"
+    ],
+    [
+     "val",
+     "e2020",
+     "ebs2020"
+    ],
+    [
+     "share",
+     "sh2020",
+     "a2020",
+     "e2020"
+    ],
+    [
+     "val",
+     "a2021",
+     "afo2021"
+    ],
+    [
+     "val",
+     "e2021",
+     "ebs2021"
+    ],
+    [
+     "share",
+     "sh2021",
+     "a2021",
+     "e2021"
+    ],
+    [
+     "val",
+     "a2022",
+     "afo2022"
+    ],
+    [
+     "val",
+     "e2022",
+     "ebs2022"
+    ],
+    [
+     "share",
+     "sh2022",
+     "a2022",
+     "e2022"
+    ],
+    [
+     "val",
+     "a2023",
+     "afo2023"
+    ],
+    [
+     "val",
+     "e2023",
+     "ebs2023"
+    ],
+    [
+     "share",
+     "sh2023",
+     "a2023",
+     "e2023"
+    ],
+    [
+     "scale",
+     "afobaka_mwh_2023",
+     "a2023",
+     1
+    ],
+    [
+     "scale",
+     "ebs_net_mwh_2023",
+     "e2023",
+     1
+    ],
+    [
+     "scale",
+     "afobaka_share_pct_2023",
+     "sh2023",
+     1
+    ],
+    [
+     "scale",
+     "afobaka_share_pct_2019",
+     "sh2019",
+     1
+    ],
+    [
+     "val",
+     "thermal_mwh_2023",
+     "th2023"
+    ]
+   ],
+   "tables": [
+    "abs_suriname_electricity_annual"
+   ],
+   "careful": "Suriname's statistics office (ABS), Environment Statistics, December 2024: the Afobaka dam's generation (Staatsolie's figure, table 7.9) over the national utility EBS's net generation (table 7.8), 2019 to 2023 (2023 the newest year). Two tables of one publication: the dam's figure may not be net of its own use. Power made outside EBS's system (mines, the interior) is not in it.",
+   "note": ""
+  }
+ ]
+}

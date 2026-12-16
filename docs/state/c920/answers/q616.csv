@@ -1,0 +1,48 @@
+# Chain 920, q616: How much of the electricity Tajikistan makes does it sell abroad?
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
+# Careful: Tajikistan's statistics agency: exports over output, 2025 against 2015; imports beside. Its parts do not always add to its totals from 2015 (the header's note); each figure is a line as published. Exports are a flow abroad, not all of them sales for money.
+# stat_tj_tajikistan_electricity_annual: Retrieved: 20261025T101039Z (UTC) by warehouse/connectors/stat_tj_tajikistan_electricity.py; the workbook retrieved 2026-10-25T10:07:12Z; last modified 2026-09-26T05:32:16Z
+# stat_tj_tajikistan_electricity_annual: Source: stat_tj:analytical_table_11 Agency on Statistics under the President of the Republic of Tajikistan, analytical table: Electricity output, trade and consumption, 1991-2025 (www.stat.tj)
+# stat_tj_tajikistan_electricity_annual: File holds 475 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,1991-01-01T00:00:00Z,5400000.0,ex_y,1991
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,1992-01-01T00:00:00Z,5600000.0,ex_y,1992
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,1993-01-01T00:00:00Z,6300000.0,ex_y,1993
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,1994-01-01T00:00:00Z,6100000.0,ex_y,1994
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,1995-01-01T00:00:00Z,4200000.0,ex_y,1995
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,1996-01-01T00:00:00Z,4900000.0,ex_y,1996
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,1997-01-01T00:00:00Z,4200000.0,ex_y,1997
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,1998-01-01T00:00:00Z,3700000.0,ex_y,1998
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,1999-01-01T00:00:00Z,3800000.0,ex_y,1999
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2000-01-01T00:00:00Z,3900000.0,ex_y,2000
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2001-01-01T00:00:00Z,4100000.0,ex_y,2001
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2002-01-01T00:00:00Z,3900000.0,ex_y,2002
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2003-01-01T00:00:00Z,4600000.0,ex_y,2003
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2004-01-01T00:00:00Z,4500000.0,ex_y,2004
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2005-01-01T00:00:00Z,4300000.0,ex_y,2005
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2006-01-01T00:00:00Z,4200000.0,ex_y,2006
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2007-01-01T00:00:00Z,4300000.0,ex_y,2007
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2008-01-01T00:00:00Z,4400000.0,ex_y,2008
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2009-01-01T00:00:00Z,4200000.0,ex_y,2009
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2010-01-01T00:00:00Z,200000.0,ex_y,2010
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2011-01-01T00:00:00Z,200000.0,ex_y,2011
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2012-01-01T00:00:00Z,700000.0,ex_y,2012
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2013-01-01T00:00:00Z,1000000.0,ex_y,2013
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2014-01-01T00:00:00Z,1500000.0,ex_y,2014
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2015-01-01T00:00:00Z,1400000.0,ex_y,2015
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2016-01-01T00:00:00Z,1400000.0,ex_y,2016
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2017-01-01T00:00:00Z,1400000.0,ex_y,2017
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2018-01-01T00:00:00Z,2900000.0,ex_y,2018
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2019-01-01T00:00:00Z,3175000.0,ex_y,2019
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2020-01-01T00:00:00Z,1900000.0,ex_y,2020
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2021-01-01T00:00:00Z,3300000.0,ex_y,2021
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2022-01-01T00:00:00Z,3300000.0,ex_y,2022
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2023-01-01T00:00:00Z,3500000.0,ex_y,2023
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2024-01-01T00:00:00Z,3900000.0,ex_y,2024
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2025-01-01T00:00:00Z,5400000.0,ex_y,2025
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2015-01-01T00:00:00Z,1400000.0,ex_2015,2015
+stat_tj_tajikistan_electricity_annual,tajstat:tj:exports,exports,2025-01-01T00:00:00Z,5400000.0,ex_2025,2025
+stat_tj_tajikistan_electricity_annual,tajstat:tj:output,generation,2015-01-01T00:00:00Z,17200000.0,out_2015,2015
+stat_tj_tajikistan_electricity_annual,tajstat:tj:output,generation,2025-01-01T00:00:00Z,24000000.0,out_2025,2025
+stat_tj_tajikistan_electricity_annual,tajstat:tj:imports,imports,2015-01-01T00:00:00Z,60000.0,imp_2015,2015
+stat_tj_tajikistan_electricity_annual,tajstat:tj:imports,imports,2025-01-01T00:00:00Z,2700000.0,imp_2025,2025

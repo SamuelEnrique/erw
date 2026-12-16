@@ -1,0 +1,75 @@
+# Chain 920, q633: How much of the UK's electricity came from renewables in the newest quarter held, against the same quarter a year earlier?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: Answered as far as the table reaches: Energy Trends table 6.1 holds renewable generation only, not all generation, so no share is given. DESNZ's renewable total, April to June 2026 (the newest quarter held) against April to June 2025; the highest quarter held (from 2010). DESNZ's estimates where no actual figure exists.
+# desnz_uk_renewables_quarterly: Retrieved: 20261024T015904Z (UTC) by warehouse/connectors/desnz_renewables.py; the workbook retrieved 2026-10-24T00:55:17Z, last modified 2026-09-28T13:57:33Z
+# desnz_uk_renewables_quarterly: Source: desnz:energy_trends_6_1 UK Department for Energy Security and Net Zero, Energy Trends section 6: renewables, table ET 6.1, https://www.gov.uk/government/statistics/energy-trends-section-6-renewables
+# desnz_uk_renewables_quarterly: File holds 1982 rows, 2010-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 1982 rows: 0 new, 1982 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2010-01-01T00:00:00Z,6248680.0,all,2010-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2010-04-01T00:00:00Z,5252750.0,all,2010-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2010-07-01T00:00:00Z,6756780.0,all,2010-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2010-10-01T00:00:00Z,7922050.0,all,2010-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2011-01-01T00:00:00Z,8075460.0,all,2011-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2011-04-01T00:00:00Z,7983780.0,all,2011-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2011-07-01T00:00:00Z,7698030.0,all,2011-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2011-10-01T00:00:00Z,11454900.0,all,2011-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2012-01-01T00:00:00Z,11002340.0,all,2012-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2012-04-01T00:00:00Z,8134070.0,all,2012-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2012-07-01T00:00:00Z,9508300.0,all,2012-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2012-10-01T00:00:00Z,12603830.0,all,2012-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2013-01-01T00:00:00Z,12313250.0,all,2013-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2013-04-01T00:00:00Z,13221800.0,all,2013-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2013-07-01T00:00:00Z,10797070.0,all,2013-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2013-10-01T00:00:00Z,16881650.0,all,2013-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2014-01-01T00:00:00Z,18333000.0,all,2014-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2014-04-01T00:00:00Z,13164910.0,all,2014-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2014-07-01T00:00:00Z,13381410.0,all,2014-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2014-10-01T00:00:00Z,19643010.0,all,2014-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2015-01-01T00:00:00Z,21744580.0,all,2015-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2015-04-01T00:00:00Z,19883040.0,all,2015-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2015-07-01T00:00:00Z,18004820.0,all,2015-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2015-10-01T00:00:00Z,23731390.0,all,2015-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2016-01-01T00:00:00Z,23539580.0,all,2016-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2016-04-01T00:00:00Z,19717860.0,all,2016-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2016-07-01T00:00:00Z,19291020.0,all,2016-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2016-10-01T00:00:00Z,20442030.0,all,2016-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2017-01-01T00:00:00Z,25277810.0,all,2017-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2017-04-01T00:00:00Z,23446530.0,all,2017-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2017-07-01T00:00:00Z,22577640.0,all,2017-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2017-10-01T00:00:00Z,27576640.0,all,2017-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2018-01-01T00:00:00Z,28625340.0,all,2018-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2018-04-01T00:00:00Z,24699330.0,all,2018-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2018-07-01T00:00:00Z,24764160.0,all,2018-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2018-10-01T00:00:00Z,32041500.0,all,2018-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2019-01-01T00:00:00Z,31223640.0,all,2019-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2019-04-01T00:00:00Z,26564700.0,all,2019-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2019-07-01T00:00:00Z,28969460.0,all,2019-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2019-10-01T00:00:00Z,32968180.0,all,2019-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2020-01-01T00:00:00Z,40857090.0,all,2020-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2020-04-01T00:00:00Z,29332810.0,all,2020-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2020-07-01T00:00:00Z,29027720.0,all,2020-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2020-10-01T00:00:00Z,34405930.0,all,2020-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2021-01-01T00:00:00Z,35065870.0,all,2021-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2021-04-01T00:00:00Z,27167900.0,all,2021-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2021-07-01T00:00:00Z,24060030.0,all,2021-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2021-10-01T00:00:00Z,36183950.0,all,2021-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2022-01-01T00:00:00Z,38514020.0,all,2022-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2022-04-01T00:00:00Z,30720250.0,all,2022-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2022-07-01T00:00:00Z,28280240.0,all,2022-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2022-10-01T00:00:00Z,37715350.0,all,2022-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2023-01-01T00:00:00Z,38538270.0,all,2023-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2023-04-01T00:00:00Z,27903170.0,all,2023-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2023-07-01T00:00:00Z,30653960.0,all,2023-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2023-10-01T00:00:00Z,40269190.0,all,2023-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2024-01-01T00:00:00Z,39929970.0,all,2024-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2024-04-01T00:00:00Z,33844900.0,all,2024-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2024-07-01T00:00:00Z,33297820.0,all,2024-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2024-10-01T00:00:00Z,37412040.0,all,2024-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2025-01-01T00:00:00Z,37035150.0,all,2025-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2025-04-01T00:00:00Z,36421690.0,all,2025-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2025-07-01T00:00:00Z,36054810.0,all,2025-07
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2025-10-01T00:00:00Z,43482050.0,all,2025-10
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2026-01-01T00:00:00Z,44054300.0,all,2026-01
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2026-04-01T00:00:00Z,38255640.0,all,2026-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2026-04-01T00:00:00Z,38255640.0,q26,2026-04
+desnz_uk_renewables_quarterly,desnz_et61:total,generated,2025-04-01T00:00:00Z,36421690.0,q25,2025-04

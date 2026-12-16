@@ -1,0 +1,22 @@
+# Chain 920, q654: Did Germany's industry use less electricity after the gas crisis, and has it come back?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Careful: Eurostat, energy consumption in industry by activity (nrg_d_indq_n), electricity: Germany's TOTAL of the activities it lists, 2021 to 2024 (2024 the newest). 2020 is held but set aside: its construction (F) is zero, a split not reported. Chemicals (C20) and aluminium (C2442) beside it. Use, not output: a fall can be less made or made with less.
+# eurostat_industry_electricity_annual: Retrieved: 20261026T053156Z (UTC) by warehouse/connectors/eurostat_industry_electricity.py; the file retrieved 2026-10-26T05:28:27Z
+# eurostat_industry_electricity_annual: Source: eurostat:nrg_d_indq_n Eurostat, Energy consumption in industry by NACE Rev. 2 activity, quantities (nrg_d_indq_n), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_indq_n/default/table
+# eurostat_industry_electricity_annual: File holds 8307 rows, 2017-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 8307 rows: 8307 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:C20,electricity_consumption,2020-01-01T00:00:00Z,49132000.0,C20_2020,2020
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:C20,electricity_consumption,2021-01-01T00:00:00Z,50462000.0,C20_2021,2021
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:C20,electricity_consumption,2022-01-01T00:00:00Z,46189000.0,C20_2022,2022
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:C20,electricity_consumption,2023-01-01T00:00:00Z,41732000.0,C20_2023,2023
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:C20,electricity_consumption,2024-01-01T00:00:00Z,43345000.0,C20_2024,2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:C2442,electricity_consumption,2020-01-01T00:00:00Z,10202000.0,C2442_2020,2020
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:C2442,electricity_consumption,2021-01-01T00:00:00Z,9989000.0,C2442_2021,2021
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:C2442,electricity_consumption,2022-01-01T00:00:00Z,7456000.0,C2442_2022,2022
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:C2442,electricity_consumption,2023-01-01T00:00:00Z,4972000.0,C2442_2023,2023
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:C2442,electricity_consumption,2024-01-01T00:00:00Z,5140000.0,C2442_2024,2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:TOTAL,electricity_consumption,2020-01-01T00:00:00Z,206136000.0,TOTAL_2020,2020
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:TOTAL,electricity_consumption,2021-01-01T00:00:00Z,219328000.0,TOTAL_2021,2021
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:TOTAL,electricity_consumption,2022-01-01T00:00:00Z,206135000.0,TOTAL_2022,2022
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:TOTAL,electricity_consumption,2023-01-01T00:00:00Z,190458000.0,TOTAL_2023,2023
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,190603000.0,TOTAL_2024,2024

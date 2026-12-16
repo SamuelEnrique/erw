@@ -1,0 +1,71 @@
+# Chain 920, q658: How much of the electricity Luxembourg's suppliers sell comes from renewable sources, against ten years ago?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Careful: STATEC (LUSTAT DF_A4209): the mix of the electricity supplied to Luxembourg's end users by source, as suppliers disclose it, per cent, 2009 to 2024 (2024 the newest). The suppliers' disclosed mix, largely bought with certificates of origin: not the generation in Luxembourg.
+# statec_lu_supplier_mix_annual: Retrieved: 20261026T020104Z (UTC) by warehouse/connectors/statec_supplier_mix.py; the file retrieved 2026-10-26T01:59:35Z
+# statec_lu_supplier_mix_annual: Source: statec:lustat_df_a4209 STATEC, LUSTAT, DF_A4209 National mix of electricity provided to the end-users (in %)
+# statec_lu_supplier_mix_annual: File holds 196 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2009-01-01T00:00:00Z,52.6,l01_2009,2009
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2010-01-01T00:00:00Z,59.2,l01_2010,2010
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2011-01-01T00:00:00Z,54.8,l01_2011,2011
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2012-01-01T00:00:00Z,37.0,l01_2012,2012
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2013-01-01T00:00:00Z,32.1,l01_2013,2013
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2014-01-01T00:00:00Z,29.3,l01_2014,2014
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2015-01-01T00:00:00Z,35.1,l01_2015,2015
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2016-01-01T00:00:00Z,34.1,l01_2016,2016
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2017-01-01T00:00:00Z,36.2,l01_2017,2017
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2018-01-01T00:00:00Z,34.0,l01_2018,2018
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2019-01-01T00:00:00Z,30.2,l01_2019,2019
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2020-01-01T00:00:00Z,26.9,l01_2020,2020
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2021-01-01T00:00:00Z,35.1,l01_2021,2021
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2022-01-01T00:00:00Z,30.3,l01_2022,2022
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2023-01-01T00:00:00Z,20.3,l01_2023,2023
+statec_lu_supplier_mix_annual,statec_mix:lu:l01,supply_mix_share,2024-01-01T00:00:00Z,20.9,l01_2024,2024
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2009-01-01T00:00:00Z,21.3,l03_2009,2009
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2009-01-01T00:00:00Z,21.3,r,2009
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2010-01-01T00:00:00Z,21.8,l03_2010,2010
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2010-01-01T00:00:00Z,21.8,r,2010
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2011-01-01T00:00:00Z,20.2,l03_2011,2011
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2011-01-01T00:00:00Z,20.2,r,2011
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2012-01-01T00:00:00Z,50.6,l03_2012,2012
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2012-01-01T00:00:00Z,50.6,r,2012
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2013-01-01T00:00:00Z,57.9,l03_2013,2013
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2013-01-01T00:00:00Z,57.9,r,2013
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2014-01-01T00:00:00Z,60.4,l03_2014,2014
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2014-01-01T00:00:00Z,60.4,r,2014
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2015-01-01T00:00:00Z,55.0,l03_2015,2015
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2015-01-01T00:00:00Z,55.0,r,2015
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2016-01-01T00:00:00Z,55.2,l03_2016,2016
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2016-01-01T00:00:00Z,55.2,r,2016
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2017-01-01T00:00:00Z,53.9,l03_2017,2017
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2017-01-01T00:00:00Z,53.9,r,2017
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2018-01-01T00:00:00Z,55.5,l03_2018,2018
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2018-01-01T00:00:00Z,55.5,r,2018
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2019-01-01T00:00:00Z,59.0,l03_2019,2019
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2019-01-01T00:00:00Z,59.0,r,2019
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2020-01-01T00:00:00Z,64.3,l03_2020,2020
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2020-01-01T00:00:00Z,64.3,r,2020
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2021-01-01T00:00:00Z,56.3,l03_2021,2021
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2021-01-01T00:00:00Z,56.3,r,2021
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2022-01-01T00:00:00Z,62.3,l03_2022,2022
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2022-01-01T00:00:00Z,62.3,r,2022
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2023-01-01T00:00:00Z,68.1,l03_2023,2023
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2023-01-01T00:00:00Z,68.1,r,2023
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2024-01-01T00:00:00Z,66.5,l03_2024,2024
+statec_lu_supplier_mix_annual,statec_mix:lu:l03,supply_mix_share,2024-01-01T00:00:00Z,66.5,r,2024
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2009-01-01T00:00:00Z,11.9,sl07_2009,2009
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2010-01-01T00:00:00Z,12.0,sl07_2010,2010
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2011-01-01T00:00:00Z,16.3,sl07_2011,2011
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2012-01-01T00:00:00Z,45.8,sl07_2012,2012
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2013-01-01T00:00:00Z,51.1,sl07_2013,2013
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2014-01-01T00:00:00Z,52.5,sl07_2014,2014
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2015-01-01T00:00:00Z,46.6,sl07_2015,2015
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2016-01-01T00:00:00Z,45.0,sl07_2016,2016
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2017-01-01T00:00:00Z,41.6,sl07_2017,2017
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2018-01-01T00:00:00Z,44.3,sl07_2018,2018
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2019-01-01T00:00:00Z,46.9,sl07_2019,2019
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2020-01-01T00:00:00Z,54.2,sl07_2020,2020
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2021-01-01T00:00:00Z,45.7,sl07_2021,2021
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2022-01-01T00:00:00Z,50.2,sl07_2022,2022
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2023-01-01T00:00:00Z,50.9,sl07_2023,2023
+statec_lu_supplier_mix_annual,statec_mix:lu:sl07,supply_mix_share,2024-01-01T00:00:00Z,48.8,sl07_2024,2024

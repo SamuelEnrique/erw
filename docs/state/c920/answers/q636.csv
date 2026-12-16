@@ -1,0 +1,42 @@
+# Chain 920, q636: How much of Poland's electricity came from coal this year, against five years ago?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: Refused as asked: Energy-Charts' table in the ERW holds Austria, Switzerland and Czechia, not Poland, and begins at the end of 2022. Held: Czechia's coal (lignite and hard coal) as a share of its public net production (every production type; pumped storage's consumption left out), 2025 against 2023, the first whole year held. Each row of the csv is a type's hourly MW summed over the year (MWh), from the table's hours; an hour Energy-Charts gave in part is not in the table. Plants of industry that do not feed the public grid are not in it.
+# energy_charts_central_europe: Retrieved: 20261024T052929Z (UTC) by warehouse/connectors/energy_charts_central.py; the requests retrieved at 2023 2026-10-24T04:07:03Z; at 2024 2026-10-24T04:07:43Z; at 2025 2026-10-24T04:08:23Z; at 2026 2026-10-24T04:09:04Z; ch 2023 2026-10-24T04:09:42Z; ch 2024 2026-10-24T04:10:20Z; ch 2025 2026-10-24T04:10:57Z; ch 2026 2026-10-24T04:11:34Z; cz 2023 2026-10-24T04:12:12Z; cz 2024 2026-10-24T04
+# energy_charts_central_europe: Source: energy_charts:public_power_at_ch_cz Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, https://energy-charts.info/charts/power/chart.htm?l=en
+# energy_charts_central_europe: File holds 1419805 rows, one snapshot; the previous file held 1419805 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+energy_charts_central_europe,energy_charts:cz:biomass,public_net_power,2023-01-01T00:00:00Z,2242514.2,all2023,biomass
+energy_charts_central_europe,energy_charts:cz:fossil_brown_coal_lignite,public_net_power,2023-01-01T00:00:00Z,25134417.4,all2023,fossil_brown_coal_lignite
+energy_charts_central_europe,energy_charts:cz:fossil_brown_coal_lignite,public_net_power,2023-01-01T00:00:00Z,25134417.4,coal2023,fossil_brown_coal_lignite
+energy_charts_central_europe,energy_charts:cz:fossil_coal_derived_gas,public_net_power,2023-01-01T00:00:00Z,181595.9,all2023,fossil_coal_derived_gas
+energy_charts_central_europe,energy_charts:cz:fossil_gas,public_net_power,2023-01-01T00:00:00Z,3309707.1,all2023,fossil_gas
+energy_charts_central_europe,energy_charts:cz:fossil_hard_coal,public_net_power,2023-01-01T00:00:00Z,1773516.3,all2023,fossil_hard_coal
+energy_charts_central_europe,energy_charts:cz:fossil_hard_coal,public_net_power,2023-01-01T00:00:00Z,1773516.3,coal2023,fossil_hard_coal
+energy_charts_central_europe,energy_charts:cz:fossil_oil,public_net_power,2023-01-01T00:00:00Z,85287.0,all2023,fossil_oil
+energy_charts_central_europe,energy_charts:cz:hydro_pumped_storage,public_net_power,2023-01-01T00:00:00Z,1050345.9,all2023,hydro_pumped_storage
+energy_charts_central_europe,energy_charts:cz:hydro_run_of_river,public_net_power,2023-01-01T00:00:00Z,1071099.1,all2023,hydro_run_of_river
+energy_charts_central_europe,energy_charts:cz:hydro_water_reservoir,public_net_power,2023-01-01T00:00:00Z,1239934.8,all2023,hydro_water_reservoir
+energy_charts_central_europe,energy_charts:cz:nuclear,public_net_power,2023-01-01T00:00:00Z,28715705.8,all2023,nuclear
+energy_charts_central_europe,energy_charts:cz:other_renewables,public_net_power,2023-01-01T00:00:00Z,2364499.3,all2023,other_renewables
+energy_charts_central_europe,energy_charts:cz:others,public_net_power,2023-01-01T00:00:00Z,660658.9,all2023,others
+energy_charts_central_europe,energy_charts:cz:solar,public_net_power,2023-01-01T00:00:00Z,2780354.9,all2023,solar
+energy_charts_central_europe,energy_charts:cz:waste,public_net_power,2023-01-01T00:00:00Z,236156.7,all2023,waste
+energy_charts_central_europe,energy_charts:cz:wind_onshore,public_net_power,2023-01-01T00:00:00Z,708177.3,all2023,wind_onshore
+energy_charts_central_europe,energy_charts:cz:biomass,public_net_power,2025-01-01T00:00:00Z,2905045.2,all2025,biomass
+energy_charts_central_europe,energy_charts:cz:fossil_brown_coal_lignite,public_net_power,2025-01-01T00:00:00Z,22972607.175,all2025,fossil_brown_coal_lignite
+energy_charts_central_europe,energy_charts:cz:fossil_brown_coal_lignite,public_net_power,2025-01-01T00:00:00Z,22972607.175,coal2025,fossil_brown_coal_lignite
+energy_charts_central_europe,energy_charts:cz:fossil_coal_derived_gas,public_net_power,2025-01-01T00:00:00Z,31270.725,all2025,fossil_coal_derived_gas
+energy_charts_central_europe,energy_charts:cz:fossil_gas,public_net_power,2025-01-01T00:00:00Z,3682106.6,all2025,fossil_gas
+energy_charts_central_europe,energy_charts:cz:fossil_hard_coal,public_net_power,2025-01-01T00:00:00Z,747688.475,all2025,fossil_hard_coal
+energy_charts_central_europe,energy_charts:cz:fossil_hard_coal,public_net_power,2025-01-01T00:00:00Z,747688.475,coal2025,fossil_hard_coal
+energy_charts_central_europe,energy_charts:cz:fossil_oil,public_net_power,2025-01-01T00:00:00Z,10536.625,all2025,fossil_oil
+energy_charts_central_europe,energy_charts:cz:hydro_pumped_storage,public_net_power,2025-01-01T00:00:00Z,1030589.0,all2025,hydro_pumped_storage
+energy_charts_central_europe,energy_charts:cz:hydro_run_of_river,public_net_power,2025-01-01T00:00:00Z,904566.9,all2025,hydro_run_of_river
+energy_charts_central_europe,energy_charts:cz:hydro_water_reservoir,public_net_power,2025-01-01T00:00:00Z,723153.075,all2025,hydro_water_reservoir
+energy_charts_central_europe,energy_charts:cz:nuclear,public_net_power,2025-01-01T00:00:00Z,30285957.975,all2025,nuclear
+energy_charts_central_europe,energy_charts:cz:nuclear,public_net_power,2025-01-01T00:00:00Z,30285957.975,nuc2025,nuclear
+energy_charts_central_europe,energy_charts:cz:other_renewables,public_net_power,2025-01-01T00:00:00Z,2277705.725,all2025,other_renewables
+energy_charts_central_europe,energy_charts:cz:others,public_net_power,2025-01-01T00:00:00Z,286616.05,all2025,others
+energy_charts_central_europe,energy_charts:cz:solar,public_net_power,2025-01-01T00:00:00Z,4707075.2,all2025,solar
+energy_charts_central_europe,energy_charts:cz:waste,public_net_power,2025-01-01T00:00:00Z,252039.8,all2025,waste
+energy_charts_central_europe,energy_charts:cz:wind_onshore,public_net_power,2025-01-01T00:00:00Z,607505.15,all2025,wind_onshore

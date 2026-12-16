@@ -70,12 +70,12 @@ def reserve():
          "title": "Day-ahead price of two of Texas's grid reserves, 1 January to 30 October of each year, 2022 to 2026",
          "titleLines": 3, "source": src,
          "x": [str(y) for y in yr], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(yr)],
-         "runYMin": 0, "yMax": 35, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20"}, {"v": 30, "label": "$30"}],
-         "series": [{"name": "Responsive reserve", "tone": "cardinal", "values": [round(RR[y], 4) for y in yr], "nameV": 14},   # first stills: the name sat on its line
-                    {"name": "Regulation up", "tone": "mark", "values": [round(RU[y], 4) for y in yr], "nameV": 31}],
+         "runYMin": 0, "yMax": 38, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20"}, {"v": 30, "label": "$30"}],   # 38 (was 35): room for the name above the 2023 peak
+         "series": [{"name": "Responsive reserve", "tone": "cardinal", "values": [round(RR[y], 4) for y in yr], "nameV": 8},   # first stills: the name sat on its line; second (11:18): at 14 it still crossed the fall after 2023
+                    {"name": "Regulation up", "tone": "mark", "values": [round(RU[y], 4) for y in yr], "nameV": 38}],   # stills of 12:12 (35.5 touched the peak in the square): at 31 the rising line crossed the name, at 25.5 (between the lines) the red line did in 4:5; at the top, above the 2023 peak
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "a MW for each hour,\nresponsive reserve"},
          "endWords": ["2026: $1.57, 94% below 2023", "and 92% below 2022"],
-         "endAt": {"px": 0.97, "py": 0.1},
+         "endAt": {"px": 0.97, "py": 0.22},   # 0.1 sat on the $30 line once yMax was 38
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": {"scale": 1.08}},
          "facts": {"question": "q577", "rrs_mean": {str(y): RR[y] for y in ys}, "regup_mean": {str(y): RU[y] for y in ys}}})
@@ -84,6 +84,8 @@ def reserve():
          "titleLines": 3, "source": src,
          "rows": [{"label": str(y), "value": round(RR[y], 4), "display": f"${RR[y]:.2f}", "tone": "cardinal" if y == 2026 else "ink", "tick": True, "name": str(y)}
                   for y in (2023, 2026)],
+         # first film (12:20): 38% empty over the 2026 bar; it holds the falls checked above
+         "notes": [{"i": 1, "dy": -40, "tone": "cardinal", "series": 0, "text": ["94% below 2023,", "92% below 2022"]}],
          "yMax": 26, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "$", "decimals": 2, "suffix": "", "series": 0, "words": "a MW for each hour,\nthe same days of"},
          "frames": 300,
@@ -119,12 +121,15 @@ def sppq():
     S.CHECKS.append(f"note sppq: gas {[(s_, round(gas[s_], 1)) for s_ in og]}; storage {[(s_, round(sto[s_], 1)) for s_ in os_]}")
     src = ("Source: Southwest Power Pool (generation interconnection queue) via ERW (spp_interconnection_queue). Active requests on 7 December 2026, "
            "GW by SPP's own fuel words; a request is not a plant.")
-    bars = [("Gas and other fuels", K["thermal"]), ("Batteries", K["battery"]), ("Solar", K["solar"]), ("Wind", K["wind"]), ("Hybrids, mostly with storage", K["hybrid"])]
+    # second stills (11:18): the counter ends on the last bar, so gas comes last; "Hybrids" alone (the long name ran into "Wind"), said in the source line
+    bars = [("Hybrids", K["hybrid"]), ("Wind", K["wind"]), ("Solar", K["solar"]), ("Batteries", K["battery"]), ("Gas and other fuels", K["thermal"])]
     put({"id": "sppq_bars", "kind": "bars",
          "title": "Projects waiting to connect to the Southwest Power Pool's grid, by kind, 7 December 2026",
-         "titleLines": 3, "source": src,
-         "rows": [{"label": n, "value": round(v / 1000, 4), "display": f"{v / 1000:.0f}", "tone": "cardinal" if i == 0 else "ink", "tick": True, "name": n}
-                  for i, (n, v) in enumerate(bars)],
+         "titleLines": 3, "source": src + " Hybrids: mostly solar or wind with storage.",
+         "rows": [{"label": n, "value": round(v / 1000, 4), "display": f"{v / 1000:.0f}", "tone": "cardinal" if n.startswith("Gas") else "ink", "tick": True, "name": n}
+                  for n, v in bars],
+         # first film (12:20): 26% empty over the short bars; the total, checked above
+         "notes": [{"i": 0, "dy": -60, "tone": "ink", "series": 0, "text": ["134 GW", "waiting in all"]}],
          "yMax": 36, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": " GW", "series": 0, "words": "waiting to connect:"},
          "frames": 300,
@@ -180,6 +185,7 @@ def curtail():
     same("curtail26: 337 days, 1 January to 3 December, in both years", (len(days), days[0], days[-1], sorted(D[2025]) == days), (337, "01-01", "12-03", True))
     ys = list(range(2019, 2027))
     best = max(f[f"total_mwh_year_{y}"] for y in range(2019, 2026))
+    same("curtail26: the most curtailed whole year, 2019 to 2025, is 2025 (the bars' reference line)", max(range(2019, 2026), key=lambda y: f[f"total_mwh_year_{y}"]), 2025)
     same("curtail26: 5.6 million MWh; more than any whole year (3.8 million, 2025); 1.5 times the same days of 2025; 92% solar; the most of the spans",
          (round(SP[2026] / 1e6, 1), round(best / 1e6, 1), SP[2026] > best, round(SP[2026] / SP[2025], 1), round(f["solar_share_2026_pct"]), max(ys, key=lambda y: SP[y])),
          (5.6, 3.8, True, 1.5, 92, 2026))
@@ -209,9 +215,13 @@ def curtail():
     put({"id": "curtail26_bars", "kind": "bars",
          "title": "Solar and wind power curtailed in California, 1 January to 3 December of each year, 2019 to 2026",
          "titleLines": 3, "source": src,
-         "rows": [{"label": str(y), "value": round(SP[y] / 1e6, 4), "display": f"{SP[y] / 1e6:.1f}", "tone": "cardinal" if y == 2026 else "ink", "tick": True, "name": str(y)}
+         "rows": [{"label": str(y), "value": round(SP[y] / 1e6, 4), "display": "" if y in (2024, 2025) else f"{SP[y] / 1e6:.1f}", "tone": "cardinal" if y == 2026 else "ink", "tick": True, "name": str(y)}
                   for y in ys],
-         "yMax": 6, "yTicks": [{"v": 0, "label": "0"}],
+         # first film (12:20): 31% empty over the early bars; the comparison with the whole of 2025, checked above
+         "notes": [{"i": 1, "dy": -60, "tone": "cardinal", "series": 0, "text": ["2026 to 3 Dec.:", "1.5 times the", "same days of 2025"]}],
+         # second film (12:24): 29% empty; the line of 2025's whole year, the most of any whole year, checked above
+         "ref": {"v": round(best / 1e6, 4), "label": "All of 2025, the most of any whole year: 3.8"},   # the line crossed the 2024 and 2025 labels: those two unlabelled, yMax 5.8
+         "yMax": 5.8, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "million MWh curtailed,\n1 Jan to 3 Dec"},
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True), "x": {"scale": 1.08}},

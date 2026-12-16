@@ -1,0 +1,62 @@
+# Chain 920, q606: How many of America's uranium mills and processing plants are working?
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
+# Careful: EIA's Domestic Uranium Production Report, tables 3 and 4: the 24 conventional mills, heap leach and in-situ recovery (ISR) plants it lists, by EIA's own status for the year 2025 and for the second quarter of 2026 (the newest quarter given; the third and fourth are empty). An ISR plant's capacity is pounds of U3O8 a year as EIA prints it, not its output; a mill's is tons of ore a day.
+# eia_uranium_facilities: Retrieved: 20261023T125503Z (UTC) by warehouse/connectors/eia_uranium_production.py; the workbooks retrieved 2026-10-23T12:52:16Z
+# eia_uranium_facilities: Source: eia:uranium_production_quarterly U.S. Energy Information Administration, Domestic Uranium Production Report (Quarterly), Forms EIA-851Q and EIA-851A, https://www.eia.gov/uranium/production/quarterly/ (Release Date: August 2026)
+# eia_uranium_facilities: File holds 24 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_uranium_facilities,eia_uranium_facility:alta_mesa_project,facility,2026-04-01T00:00:00Z,1.0,all,Alta Mesa Project
+eia_uranium_facilities,eia_uranium_facility:burke_hollow,facility,2026-04-01T00:00:00Z,1.0,all,Burke Hollow
+eia_uranium_facilities,eia_uranium_facility:crow_butte_operation,facility,2026-04-01T00:00:00Z,1.0,all,Crow Butte Operation
+eia_uranium_facilities,eia_uranium_facility:dewey_burdock_project,facility,2026-04-01T00:00:00Z,1.0,all,Dewey Burdock Project
+eia_uranium_facilities,eia_uranium_facility:goliad_isr_uranium_project,facility,2026-04-01T00:00:00Z,1.0,all,Goliad Isr Uranium Project
+eia_uranium_facilities,eia_uranium_facility:hobson_isr_plant,facility,2026-04-01T00:00:00Z,1.0,all,Hobson Isr Plant
+eia_uranium_facilities,eia_uranium_facility:jab_and_antelope,facility,2026-04-01T00:00:00Z,1.0,all,Jab And Antelope
+eia_uranium_facilities,eia_uranium_facility:kingsville_dome_project,facility,2026-04-01T00:00:00Z,1.0,all,Kingsville Dome Project
+eia_uranium_facilities,eia_uranium_facility:la_palangana,facility,2026-04-01T00:00:00Z,1.0,all,La Palangana
+eia_uranium_facilities,eia_uranium_facility:lost_creek_project,facility,2026-04-01T00:00:00Z,1.0,all,Lost Creek Project
+eia_uranium_facilities,eia_uranium_facility:moore_ranch,facility,2026-04-01T00:00:00Z,1.0,all,Moore Ranch
+eia_uranium_facilities,eia_uranium_facility:nichols_ranch_isr_project,facility,2026-04-01T00:00:00Z,1.0,all,Nichols Ranch Isr Project
+eia_uranium_facilities,eia_uranium_facility:pathfinder_shirley_basin,facility,2026-04-01T00:00:00Z,1.0,all,Pathfinder Shirley Basin
+eia_uranium_facilities,eia_uranium_facility:reno_creek,facility,2026-04-01T00:00:00Z,1.0,all,Reno Creek
+eia_uranium_facilities,eia_uranium_facility:rosita_project,facility,2026-04-01T00:00:00Z,1.0,all,Rosita Project
+eia_uranium_facilities,eia_uranium_facility:ross_cpp,facility,2026-04-01T00:00:00Z,1.0,all,Ross Cpp
+eia_uranium_facilities,eia_uranium_facility:sheep_mountain,facility,2026-04-01T00:00:00Z,1.0,all,Sheep Mountain
+eia_uranium_facilities,eia_uranium_facility:shootaring_canyon_uranium_mill,facility,2026-04-01T00:00:00Z,1.0,all,Shootaring Canyon Uranium Mill
+eia_uranium_facilities,eia_uranium_facility:smith_ranch_highland_operation,facility,2026-04-01T00:00:00Z,1.0,all,Smith Ranch-Highland Operation
+eia_uranium_facilities,eia_uranium_facility:sweetwater_uranium_inc,facility,2026-04-01T00:00:00Z,1.0,all,Sweetwater Uranium Inc.
+eia_uranium_facilities,eia_uranium_facility:sweetwater_uranium_inc_isr,facility,2026-04-01T00:00:00Z,1.0,all,Sweetwater Uranium Inc. Isr
+eia_uranium_facilities,eia_uranium_facility:vasquez_project,facility,2026-04-01T00:00:00Z,1.0,all,Vasquez Project
+eia_uranium_facilities,eia_uranium_facility:white_mesa_mill,facility,2026-04-01T00:00:00Z,1.0,all,White Mesa Mill
+eia_uranium_facilities,eia_uranium_facility:willow_creek_project_ludeman_christensen_ranch_and_irigaray,facility,2026-04-01T00:00:00Z,1.0,all,"Willow Creek Project (Ludeman, Christensen Ranch And Irigaray)"
+eia_uranium_facilities,eia_uranium_facility:alta_mesa_project,facility,2025-01-01T00:00:00Z,1.0,op25,Alta Mesa Project
+eia_uranium_facilities,eia_uranium_facility:lost_creek_project,facility,2025-01-01T00:00:00Z,1.0,op25,Lost Creek Project
+eia_uranium_facilities,eia_uranium_facility:ross_cpp,facility,2025-01-01T00:00:00Z,1.0,op25,Ross Cpp
+eia_uranium_facilities,eia_uranium_facility:smith_ranch_highland_operation,facility,2025-01-01T00:00:00Z,1.0,op25,Smith Ranch-Highland Operation
+eia_uranium_facilities,eia_uranium_facility:white_mesa_mill,facility,2025-01-01T00:00:00Z,1.0,op25,White Mesa Mill
+eia_uranium_facilities,eia_uranium_facility:willow_creek_project_ludeman_christensen_ranch_and_irigaray,facility,2025-01-01T00:00:00Z,1.0,op25,"Willow Creek Project (Ludeman, Christensen Ranch And Irigaray)"
+eia_uranium_facilities,eia_uranium_facility:alta_mesa_project,facility,2026-04-01T00:00:00Z,1.0,op26,Alta Mesa Project
+eia_uranium_facilities,eia_uranium_facility:burke_hollow,facility,2026-04-01T00:00:00Z,1.0,op26,Burke Hollow
+eia_uranium_facilities,eia_uranium_facility:hobson_isr_plant,facility,2026-04-01T00:00:00Z,1.0,op26,Hobson Isr Plant
+eia_uranium_facilities,eia_uranium_facility:lost_creek_project,facility,2026-04-01T00:00:00Z,1.0,op26,Lost Creek Project
+eia_uranium_facilities,eia_uranium_facility:ross_cpp,facility,2026-04-01T00:00:00Z,1.0,op26,Ross Cpp
+eia_uranium_facilities,eia_uranium_facility:smith_ranch_highland_operation,facility,2026-04-01T00:00:00Z,1.0,op26,Smith Ranch-Highland Operation
+eia_uranium_facilities,eia_uranium_facility:white_mesa_mill,facility,2026-04-01T00:00:00Z,1.0,op26,White Mesa Mill
+eia_uranium_facilities,eia_uranium_facility:willow_creek_project_ludeman_christensen_ranch_and_irigaray,facility,2026-04-01T00:00:00Z,1.0,op26,"Willow Creek Project (Ludeman, Christensen Ranch And Irigaray)"
+eia_uranium_facilities,eia_uranium_facility:la_palangana,facility,2026-04-01T00:00:00Z,1.0,sb26,La Palangana
+eia_uranium_facilities,eia_uranium_facility:nichols_ranch_isr_project,facility,2026-04-01T00:00:00Z,1.0,sb26,Nichols Ranch Isr Project
+eia_uranium_facilities,eia_uranium_facility:rosita_project,facility,2026-04-01T00:00:00Z,1.0,sb26,Rosita Project
+eia_uranium_facilities,eia_uranium_facility:shootaring_canyon_uranium_mill,facility,2026-04-01T00:00:00Z,1.0,sb26,Shootaring Canyon Uranium Mill
+eia_uranium_facilities,eia_uranium_facility:sweetwater_uranium_inc,facility,2026-04-01T00:00:00Z,1.0,sb26,Sweetwater Uranium Inc.
+eia_uranium_facilities,eia_uranium_facility:sheep_mountain,facility,2026-04-01T00:00:00Z,1.0,mill,Sheep Mountain
+eia_uranium_facilities,eia_uranium_facility:shootaring_canyon_uranium_mill,facility,2026-04-01T00:00:00Z,1.0,mill,Shootaring Canyon Uranium Mill
+eia_uranium_facilities,eia_uranium_facility:sweetwater_uranium_inc,facility,2026-04-01T00:00:00Z,1.0,mill,Sweetwater Uranium Inc.
+eia_uranium_facilities,eia_uranium_facility:white_mesa_mill,facility,2026-04-01T00:00:00Z,1.0,mill,White Mesa Mill
+eia_uranium_facilities,eia_uranium_facility:white_mesa_mill,facility,2026-04-01T00:00:00Z,1.0,mill26,White Mesa Mill
+eia_uranium_facilities,eia_uranium_facility:alta_mesa_project,x_capacity,2026-04-01T00:00:00Z,1500000.0,isrcap,Alta Mesa Project
+eia_uranium_facilities,eia_uranium_facility:burke_hollow,x_capacity,2026-04-01T00:00:00Z,1000000.0,isrcap,Burke Hollow
+eia_uranium_facilities,eia_uranium_facility:hobson_isr_plant,x_capacity,2026-04-01T00:00:00Z,4000000.0,isrcap,Hobson Isr Plant
+eia_uranium_facilities,eia_uranium_facility:lost_creek_project,x_capacity,2026-04-01T00:00:00Z,2000000.0,isrcap,Lost Creek Project
+eia_uranium_facilities,eia_uranium_facility:ross_cpp,x_capacity,2026-04-01T00:00:00Z,3000000.0,isrcap,Ross Cpp
+eia_uranium_facilities,eia_uranium_facility:smith_ranch_highland_operation,x_capacity,2026-04-01T00:00:00Z,5500000.0,isrcap,Smith Ranch-Highland Operation
+eia_uranium_facilities,eia_uranium_facility:willow_creek_project_ludeman_christensen_ranch_and_irigaray,x_capacity,2026-04-01T00:00:00Z,1300000.0,isrcap,"Willow Creek Project (Ludeman, Christensen Ranch And Irigaray)"

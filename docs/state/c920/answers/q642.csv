@@ -1,0 +1,23 @@
+# Chain 920, q642: In the coldest week of last winter, how much more natural gas did the country use than in an ordinary week of that winter?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Careful: Answered in part: the warehouse holds no weekly use of gas. Held: the Lower 48's weekly net change in working gas in storage (EIA's Weekly Natural Gas Storage Report, the report's week, dated by its last day), 1 December 2025 to 28 February 2026: the largest withdrawal against the median week of that winter, and its place among every week held from 8 January 2010. A withdrawal is gas taken out of storage, not the gas burned. Monthly U.S. consumption beside it.
+# gas_balance_weekly: Retrieved: 20261106T082834Z (UTC), computed from the tables held; no request was made.
+# gas_balance_weekly: Source: eia:natural-gas U.S. Energy Information Administration, Weekly Natural Gas Storage Report and Natural Gas Monthly
+# gas_balance_weekly: File holds 40507 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2025-12-05T00:00:00Z,-178.0,win,2025-12-05
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2025-12-12T00:00:00Z,-166.0,win,2025-12-12
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2025-12-19T00:00:00Z,-168.0,win,2025-12-19
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2025-12-26T00:00:00Z,-37.0,win,2025-12-26
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2026-01-02T00:00:00Z,-120.0,win,2026-01-02
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2026-01-09T00:00:00Z,-70.0,win,2026-01-09
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2026-01-16T00:00:00Z,-120.0,win,2026-01-16
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2026-01-23T00:00:00Z,-241.0,win,2026-01-23
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2026-01-30T00:00:00Z,-359.0,win,2026-01-30
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2026-02-06T00:00:00Z,-252.0,win,2026-02-06
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2026-02-13T00:00:00Z,-143.0,win,2026-02-13
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2026-02-20T00:00:00Z,-52.0,win,2026-02-20
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2026-02-27T00:00:00Z,-131.0,win,2026-02-27
+gas_balance_weekly,gas_balance:US,consumption,2025-01-01T00:00:00Z,3921586.0,c2025,2025-01
+gas_balance_weekly,gas_balance:US,consumption,2026-01-01T00:00:00Z,3789096.0,c2026,2026-01
+gas_balance_weekly,gas_storage:lower48,net_change_bcf,2018-01-05T00:00:00Z,-359.0,rec,2018-01-05

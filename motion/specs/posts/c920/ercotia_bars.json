@@ -1,0 +1,174 @@
+{
+ "id": "ercotia_bars",
+ "kind": "bars",
+ "title": "New power plants and batteries signing to connect to Texas's grid each year, 2015 to 2025",
+ "titleLines": 3,
+ "source": "Source: Lawrence Berkeley National Laboratory, Queued Up (2026 edition, through 2025) via ERW (interconnection_agreements_by_grid). Power plants and batteries with a grid connection agreement signed in each year, GW; an agreement is not a built plant.",
+ "rows": [
+  {
+   "label": "2015",
+   "value": 0.7528,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "2015"
+  },
+  {
+   "label": "2016",
+   "value": 0.484,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2016"
+  },
+  {
+   "label": "2017",
+   "value": 0.197,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2017"
+  },
+  {
+   "label": "2018",
+   "value": 1.0642,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "2018"
+  },
+  {
+   "label": "2019",
+   "value": 1.9376,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2019"
+  },
+  {
+   "label": "2020",
+   "value": 7.4309,
+   "display": "7.4",
+   "tone": "ink",
+   "tick": false,
+   "name": "2020"
+  },
+  {
+   "label": "2021",
+   "value": 4.8236,
+   "display": "4.8",
+   "tone": "ink",
+   "tick": true,
+   "name": "2021"
+  },
+  {
+   "label": "2022",
+   "value": 10.0025,
+   "display": "10.0",
+   "tone": "ink",
+   "tick": false,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 18.8963,
+   "display": "18.9",
+   "tone": "ink",
+   "tick": true,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 29.0146,
+   "display": "29.0",
+   "tone": "ink",
+   "tick": false,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 54.6449,
+   "display": "54.6",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2025"
+  }
+ ],
+ "yMax": 57,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40 GW"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "signed to connect\nto Texas's grid in"
+ },
+ "notes": [
+  {
+   "i": 2,
+   "dy": -60,
+   "tone": "ink",
+   "series": 0,
+   "text": [
+    "2015 to 2019:",
+    "under 2 GW a year"
+   ]
+  },
+  {
+   "i": 6,
+   "dy": -330,
+   "tone": "cardinal",
+   "series": 0,
+   "text": [
+    "2025: nearly twice",
+    "2024's 29.0 GW"
+   ]
+  }
+ ],
+ "ref": {
+  "v": 29.0146,
+  "label": "2024: 29.0 GW"
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3,
+   "tickerIn": true
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q629",
+  "ercot_mw": {
+   "2015": 752.8,
+   "2016": 484.0,
+   "2017": 197.01,
+   "2018": 1064.22,
+   "2019": 1937.6,
+   "2020": 7430.87,
+   "2021": 4823.61,
+   "2022": 10002.54,
+   "2023": 18896.35,
+   "2024": 29014.6,
+   "2025": 54644.89
+  }
+ }
+}

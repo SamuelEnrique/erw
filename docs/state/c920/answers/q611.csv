@@ -1,0 +1,13 @@
+# Chain 920, q611: How much of Belgium's electricity came from gas in the newest year held, against ten years before?
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
+# Careful: Statbel's gross electricity production, natural gas over the total, 2025 (the newest year) against 2018, the first year the table holds: ten years before is not held. Gross production, including what the plants use themselves; blast furnace and other made gases are not counted as natural gas.
+# statbel_be_electricity_production_annual: Retrieved: 20261026T000615Z (UTC) by warehouse/connectors/statbel_electricity_production.py; the export retrieved 2026-10-26T00:03:53Z
+# statbel_be_electricity_production_annual: Source: statbel:bestat_gross_electricity_production Statbel (Directorate-General Statistics, Statistics Belgium), beSTAT, Evolution Gross electricity production 2025
+# statbel_be_electricity_production_annual: File holds 200 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statbel_be_electricity_production_annual,statbel_gep:be:natural_gas:natural_gas,gross_electricity_production,2018-01-01T00:00:00Z,23980500.0,gas_2018,2018
+statbel_be_electricity_production_annual,statbel_gep:be:natural_gas:natural_gas,gross_electricity_production,2025-01-01T00:00:00Z,15550900.0,gas_2025,2025
+statbel_be_electricity_production_annual,statbel_gep:be:total,gross_electricity_production,2018-01-01T00:00:00Z,75039900.0,total_2018,2018
+statbel_be_electricity_production_annual,statbel_gep:be:total,gross_electricity_production,2025-01-01T00:00:00Z,73054100.0,total_2025,2025
+statbel_be_electricity_production_annual,statbel_gep:be:nuclear_energy:nuclear_energy,gross_electricity_production,2025-01-01T00:00:00Z,23835300.0,nuc,2025
+statbel_be_electricity_production_annual,statbel_gep:be:renewables_and_biofuels:solar_photovoltaic,gross_electricity_production,2025-01-01T00:00:00Z,10460000.0,sol,2025

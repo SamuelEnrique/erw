@@ -1,0 +1,24 @@
+# Chain 920, q610: Which part of Britain makes the most electricity from renewables?
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
+# Careful: DESNZ's Regional Renewable Statistics, generation from all renewables (each area's total line), 2025: Scotland, Wales, Northern Ireland and England's nine regions, against the UK's total. Generation not allotted to an area (other sites) is left out. Where a wind farm sits at sea DESNZ allots it to the area it lands its power in.
+# desnz_regional_renewables_annual: Retrieved: 20261025T120249Z (UTC) by warehouse/connectors/desnz_regional_renewables.py; the workbook retrieved 2026-10-25T12:00:30Z; last modified 2026-09-28T13:43:18Z
+# desnz_regional_renewables_annual: Source: desnz:regional_renewable_generation_2003_2025 Department for Energy Security and Net Zero, Regional Renewable Statistics: Regional generation GWh 2003-2025
+# desnz_regional_renewables_annual: File holds 3002 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_regional_renewables_annual,desnz_re:east_midlands:total,generation,2025-01-01T00:00:00Z,9336546.461,reg,east_midlands
+desnz_regional_renewables_annual,desnz_re:east_of_england:total,generation,2025-01-01T00:00:00Z,18543751.341,reg,east_of_england
+desnz_regional_renewables_annual,desnz_re:london:total,generation,2025-01-01T00:00:00Z,1502791.724,reg,london
+desnz_regional_renewables_annual,desnz_re:north_east:total,generation,2025-01-01T00:00:00Z,7114467.119,reg,north_east
+desnz_regional_renewables_annual,desnz_re:north_west:total,generation,2025-01-01T00:00:00Z,10587879.678,reg,north_west
+desnz_regional_renewables_annual,desnz_re:northern_ireland:total,generation,2025-01-01T00:00:00Z,4063926.255,reg,northern_ireland
+desnz_regional_renewables_annual,desnz_re:scotland:total,generation,2025-01-01T00:00:00Z,39023152.259,reg,scotland
+desnz_regional_renewables_annual,desnz_re:south_east:total,generation,2025-01-01T00:00:00Z,10655481.973,reg,south_east
+desnz_regional_renewables_annual,desnz_re:south_west:total,generation,2025-01-01T00:00:00Z,6114364.355,reg,south_west
+desnz_regional_renewables_annual,desnz_re:wales:total,generation,2025-01-01T00:00:00Z,8251933.272,reg,wales
+desnz_regional_renewables_annual,desnz_re:west_midlands:total,generation,2025-01-01T00:00:00Z,2862558.077,reg,west_midlands
+desnz_regional_renewables_annual,desnz_re:yorkshire_humber:total,generation,2025-01-01T00:00:00Z,34840108.308,reg,yorkshire_humber
+desnz_regional_renewables_annual,desnz_re:scotland:total,generation,2025-01-01T00:00:00Z,39023152.259,top,scotland
+desnz_regional_renewables_annual,desnz_re:yorkshire_humber:total,generation,2025-01-01T00:00:00Z,34840108.308,second,yorkshire_humber
+desnz_regional_renewables_annual,desnz_re:uk:total,generation,2025-01-01T00:00:00Z,152909011.524,uk,2025
+desnz_regional_renewables_annual,desnz_re:scotland:total,generation,2015-01-01T00:00:00Z,21717019.101,sco15,2015
+desnz_regional_renewables_annual,desnz_re:scotland:onshore_wind,generation,2025-01-01T00:00:00Z,21979770.966,scow,2025
