@@ -330,7 +330,7 @@ Two findings passed round Y4 (the month bills peak, the gas price homes paid). T
 
 4. **Every figure in words is a row's own value.** `build_specs_m.py` reads only `answers/q219.csv` and `answers/q205.csv` and checks each figure it says against `answersM.json`: 53 checks, all equal. They include the order of the 51 by business growth, each group's mean rise and 2021 price against route 1, DC among the ten slowest growers, each state's rise for the map, the weighted prices of homes and power plants, the city-gate price both ways, and January's and July's shares of homes' gas. q205's file holds every input: each month's prices and volumes for both buyers and the city-gate price (route 2 recounts 211 figures, 0 differ).
 
-## Part N: a year's electricity bill, Christmas Eve, and imported crude (session 25001, 16 December 2026, 00:02 to 00:35 UTC)
+## Part N: a year's electricity bill, Christmas Eve, and imported crude (session 25001, 16 December 2026, 00:02 to 00:25 UTC)
 
 **What was filmed.** Round Y12 kept T4 (q221) for the public, mended with all home energy (2024): it is N1. T6 (q226, Christmas Eve) and T8 (q232, imported crude), which passed R4 in every draw on the outsider alone, are N2 and N3. T3 (LNG), T7 (coal on the coldest day) and T12 (the Texas wholesale share) go to the trade with no films.
 
