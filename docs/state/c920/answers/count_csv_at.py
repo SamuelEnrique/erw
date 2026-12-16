@@ -19,7 +19,9 @@ Answered in part, each by name, where the table does not hold what the question 
 - q865: real-time basis only (day-ahead ends 20 October 2026): node less ERCOT's hub average, mean of 1 to 15 December 2026, every
   node; the typical node's beside the lowest.
 - q866: NRC's daily power level of 95 reactors, 16 December 2026 against 16 December 2025.
-- q867: a pair's flow from the first BA to the second is its positive daily values; 1 to 13 December, pairs holding every day in both years.
+- q867: the table holds only 11 to 13 December of 1 to 13 December 2025 (a gap from 5 November 2025): the same days of 2025 are
+  refused by name and 2024 stands in. A pair's flow from the first BA to the second is its positive daily values; 1 to 13 December,
+  the pairs of two balancing authorities (the table also holds pairs of regions, left out) holding every day in 2026 and 2024.
 - q868: Henry Hub, the trading days of 1 to 8 December, each year from 1997 held.
 - q869: the hub average (HB_HUBAVG), the median evening less midday price, each November 2015 to 2026.
 - q870: ERCOT (iso:ercot), the ERW's evening shoulder hours (shoulder_hours), each November 2019 to 2026; CAISO's run (iso:caiso)
@@ -169,20 +171,26 @@ def q866():
 
 
 def q867():
-    v = {}
+    v = {}; held = collections.defaultdict(set)
     for r in rows("eia930_daily_interchange"):
-        if r["value"] != "" and dec(r["ts_utc"], "12-13"):
-            v[(r["entity"].split(":")[1], r["ts_utc"][:10])] = float(r["value"])
-    ps0 = sorted({p for p, _ in v}); sent = {}; ps = []
+        d = r["ts_utc"][:10]
+        if r["value"] != "" and d[:4] in ("2024", "2025", "2026") and "12-01" <= d[5:10] <= "12-13":
+            v[(r["entity"].split(":")[1], d)] = float(r["value"]); held[d[:4]].add(d)
+    put("q867", "days_held_2025", len(held["2025"])); put("q867", "days_held_2024", len(held["2024"])); put("q867", "days_held_2026", len(held["2026"]))
+    REG = {"CAL", "CAR", "CENT", "FLA", "MIDA", "MIDW", "NE", "NW", "NY", "SE", "SW", "TEN", "TEX"}
+    put("q867", "region_pairs", len({p for p, _ in v if REG & set(p.split("-"))}))
+    ps0 = sorted({p for p, _ in v if not REG & set(p.split("-"))}); sent = {}; ps = []   # balancing authorities only, not regions
     for p in ps0:
-        both = [d[4:] for (pp, d) in v if pp == p and d[:4] == "2026" and (p, "2025" + d[4:]) in v]
-        if len(both) == 13:   # every day of 1 to 13 December held in both years (a pair with few days is no comparison)
+        both = [d[4:] for (pp, d) in v if pp == p and d[:4] == "2026" and (p, "2024" + d[4:]) in v]
+        if len(both) == 13:   # every day of 1 to 13 December held in 2026 and 2024
             ps.append(p)
-            for y in YRS:
+            for y in ("2024", "2026"):
                 sent[(p, y)] = sum(max(0.0, v[(p, y + d)]) for d in both)
     top = max(ps, key=lambda p: (sent[(p, "2026")], p))
-    put("q867", "pairs", len(ps0)); put("q867", "pairs_whole", len(ps)); put("q867", "top_2026", top); put("q867", "top_sent_2026", sent[(top, "2026")]); put("q867", "top_sent_2025", sent[(top, "2025")])
-    t25 = max(ps, key=lambda p: (sent[(p, "2025")], p)); put("q867", "top_2025", t25); put("q867", "top2025_sent_2025", sent[(t25, "2025")]); put("q867", "top2025_sent_2026", sent[(t25, "2026")])
+    put("q867", "pairs", len(ps0)); put("q867", "pairs_whole", len(ps)); put("q867", "top_2026", top); put("q867", "top_sent_2026", sent[(top, "2026")]); put("q867", "top_sent_2024", sent[(top, "2024")])
+    t24 = max(ps, key=lambda p: (sent[(p, "2024")], p)); put("q867", "top_2024", t24); put("q867", "top2024_sent_2024", sent[(t24, "2024")]); put("q867", "top2024_sent_2026", sent[(t24, "2026")])
+    rise = max(ps, key=lambda p: (sent[(p, "2026")] - sent[(p, "2024")], p)); put("q867", "top_rise", rise)
+    put("q867", "top_rise_2026", sent[(rise, "2026")]); put("q867", "top_rise_2024", sent[(rise, "2024")])
 
 
 def q868():
