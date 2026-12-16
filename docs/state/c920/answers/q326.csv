@@ -1,5 +1,5 @@
 # Chain 920, q326: Of the hours a home spends without power in a year, how many come from big storms?
-# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:57:19Z
+# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:58:38Z
 # Careful: EIA-861 reliability, 2025, the IEEE standard: SAIDI, a customer's minutes without power in the year, with major event days and without. A major event day is a day of outages far above the utility's usual (by the IEEE 2.5-beta rule): mostly big storms, but the rule counts any such day. Each utility's service in a state is weighted by its customers; only utilities that report both figures are in it. All customers, not homes alone.
 # eia861_utility_reliability: Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)
 # eia861_utility_reliability: Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

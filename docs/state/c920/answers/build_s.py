@@ -337,6 +337,13 @@ def main():
             bs[s_] = (wmean(a, "ieee_saidi_with_med")[0] / 60, wmean(b, "ieee_saidi_with_med")[0] / 60)
     g["by_state_coop_iou_h"] = bs; g["n_states_both"] = len(bs); g["n_states_coop_longer"] = sum(1 for s_ in bs if bs[s_][0] > bs[s_][1])
     g["median_state_gap_h"] = median([bs[s_][0] - bs[s_][1] for s_ in bs])
+    bo = {}
+    for s_ in STATES:
+        a_ = ow[(ow.x_state == s_) & (ow.x_ownership == "Cooperative") & ow.ieee_saidi_without_med.notna()]
+        b_ = ow[(ow.x_state == s_) & (ow.x_ownership == "Investor Owned") & ow.ieee_saidi_without_med.notna()]
+        if len(a_) and len(b_):
+            bo[s_] = (wmean(a_, "ieee_saidi_without_med")[0] / 60, wmean(b_, "ieee_saidi_without_med")[0] / 60)
+    g["by_state_coop_iou_ordinary_h"] = bo; g["n_states_both_ordinary"] = len(bo); g["n_states_coop_longer_ordinary"] = sum(1 for s_ in bo if bo[s_][0] > bo[s_][1])
     by_y = {}
     for y in YRS28:
         for o, k in OWN.items():

@@ -1,5 +1,5 @@
 # Chain 920, q325: Does road work stop in winter: how much less asphalt does the country use in December than in summer?
-# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:57:19Z
+# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:58:38Z
 # Careful: EIA product supplied of asphalt and road oil (MAPUPUS1), thousand barrels a month, 2017 to 2025; each calendar month's total over those years, divided by its days, gives its average day. Product supplied is what leaves the refineries and terminals, not what is laid that day.
 # eia_product_supplied_monthly: Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19
 # eia_product_supplied_monthly: Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/

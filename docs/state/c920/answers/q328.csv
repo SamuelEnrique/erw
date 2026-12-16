@@ -1,5 +1,5 @@
 # Chain 920, q328: Do homes of a co-op spend longer without power than homes of investor-owned utilities?
-# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:57:19Z
+# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:58:38Z
 # Careful: EIA-861 reliability, 2025, the IEEE standard: SAIDI with and without major event days, co-ops against investor-owned utilities, each utility's service in a state weighted by its customers. All customers, not homes alone; co-ops serve mostly homes and farms. The national figures mix states; the comparison that holds is within each state with both.
 # eia861_utility_reliability: Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)
 # eia861_utility_reliability: Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

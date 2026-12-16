@@ -1,5 +1,5 @@
 # Chain 920, q332: How much natural gas do the pipelines burn just to move the country's gas?
-# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:57:19Z
+# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:58:38Z
 # Careful: Refused as asked: no table of the warehouse holds the gas the pipelines burn apart. eia_gas_consumption_state_monthly holds the country's total and four sectors (homes, businesses, industry, power plants); what is left of the total after the four, given here for 2025, is the gas burned in the fields (lease fuel), in processing plants, by the pipelines and distribution systems, and as vehicle fuel, together. MMcf.
 # eia_gas_consumption_state_monthly: Retrieved: 20261021T202219Z (UTC) by warehouse/connectors/eia_gas_consumption_state.py; 0 requests of 30
 # eia_gas_consumption_state_monthly: Source: eia:natural-gas/cons/sum U.S. Energy Information Administration, Natural Gas Monthly, consumption by state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/monthly/

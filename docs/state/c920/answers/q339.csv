@@ -1,5 +1,5 @@
 # Chain 920, q339: Does the price homes pay for a kilowatt-hour jump in January, when new rates start?
-# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:57:20Z
+# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:58:39Z
 # Careful: EIA-861M, the US residential price, cents a kWh, each month from January 2001 to 2026-09: the change from each month to the next, in percent. The national price moves with the season as well as with rates: summer's price is higher where rates rise with use, and the mix of states shifts with the weather. A utility's new rate may start in any month.
 # eia_retail_electricity_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
 # eia_retail_electricity_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
