@@ -153,7 +153,7 @@ def main():
 
     # q469: the queue (Berkeley Lab, through 2025), requests still active: capacity_mw by type_clean (Battery, Solar,
     # Solar+Battery, Wind, Gas, all); and battery MW in every request, counted from each part (mw_1 to mw_3 whose type is Battery)
-    C = collections.defaultdict(float); N = collections.Counter(); BP = 0.0
+    C = collections.defaultdict(float); N = collections.Counter(); BP = 0.0; SP = 0.0
     for r in rows("lbnl_interconnection_queue"):
         if r["status"] != "active":
             continue
@@ -164,9 +164,11 @@ def main():
         for i in (1, 2, 3):
             if r[f"type_{i}"] == "Battery" and r[f"mw_{i}"]:
                 BP += float(r[f"mw_{i}"])
+            if r[f"type_{i}"] == "Solar" and r[f"mw_{i}"]:
+                SP += float(r[f"mw_{i}"])
     for k in C:
         put("q469", f"mw_{k}", C[k]); put("q469", f"n_{k}", N[k])
-    put("q469", "battery_parts_mw", BP)
+    put("q469", "battery_parts_mw", BP); put("q469", "solar_parts_mw", SP)
 
     # q470: requests with an interconnection agreement dated in each year (ia_date), every status, 2015 to 2025: MW and count;
     # and the signed requests not yet operating (interconnection_agreements_signed): MW, count, and the MW of the largest fuel
@@ -190,6 +192,11 @@ def main():
     for v, a, b in (("2026", "2026", "2030"), ("2021", "2021", "2025")):
         ks = [k for k in FC if k[0] == v and a in FC[k] and b in FC[k]]
         put("q471", f"areas_{v}", len(ks)); put("q471", f"first_{v}", sum(FC[k][a] for k in ks)); put("q471", f"fifth_{v}", sum(FC[k][b] for k in ks))
+        # added after the check before round Y24: each area's own growth, the median; the rise of ERCOT, PJM and MISO (ferc714:58,
+        # 119 and 203) as a share of the summed rise
+        put("q471", f"median_area_growth_{v}", statistics.median(FC[k][b] / FC[k][a] * 100 - 100 for k in ks))
+        big = [k for k in ks if k[1] in ("ferc714:58", "ferc714:119", "ferc714:203")]
+        put("q471", f"big3_rise_{v}", sum(FC[k][b] - FC[k][a] for k in big)); put("q471", f"big3_n_{v}", len(big))
 
     # q472: Census QSS, data processing and hosting (NAICS 518) and the electric utilities (2211): total revenue, not seasonally
     # adjusted, the fourth quarter of 2024 (the newest held), of 2019 and of 2014
