@@ -639,7 +639,7 @@ Numbered on from item 95. Round Y35 was valid (Thanksgiving passed R4 in 3 of 3 
 
 Numbered on from item 97. Both rounds were valid (Thanksgiving passed R4 in 3 of 3 draws, the negative control in none). Round Y36 kept three, round Y37 two, all for the trade.
 - Items 98 to 100: every film passes the film check, square and Reel; eleven first-five-second readers each said rightly what the chart measures (`docs/state/c920/posts/first5_y22y24.md`).
-- Items 101 and 102: stills square and 4:5; films and their readers in `docs/state/c920/posts/film_checks.md` (Part AM).
+- Items 101 and 102: six of their eight films pass the film check; seven first-five-second readers each said rightly what the chart measures (`docs/state/c920/posts/first5_y25y26.md`).
 - Stills and films are in `docs/research/motion/posts/c920/`.
 
 ### For the trade
@@ -677,7 +677,7 @@ Numbered on from item 97. Both rounds were valid (Thanksgiving passed R4 in 3 of
       - the grids are mixed: 8 of the 15 early batteries are PJM's; of the 88 later, 37 ERCOT's and 22 CAISO's;
       - completed projects only: those still waiting or withdrawn are not in it;
       - the gas plants' median rose too, so a longer queue is not batteries' alone.
-    - Films: `connwait_bars` and `connwait_run` (see Part AM of `film_checks.md` for the Reels).
+    - Films: `connwait_bars` (square and Reel) and `connwait_run` (square); the Reel of `connwait_run` stayed 27% empty and is not offered.
 
 102. **EIA's 2026 outlook, in its baseline case, has US electricity sales rising 5.4% from 2025 to 2030, from 4,069 to 4,290 TWh. The Texas Reliability Entity region adds the most, 41 TWh, three times the next, Florida's 14.**
     - Readers: every investor stopped in every draw, the engineers in two of three; four would pass it on (round Y37).
@@ -687,7 +687,7 @@ Numbered on from item 97. Both rounds were valid (Thanksgiving passed R4 in 3 of
       - the Counterfactual Baseline case (AEO2026 names no Reference case); a projection;
       - 32 of the region's 41 TWh come in 2026 in the outlook;
       - four readers set it against the utilities' and grid operators' own, larger forecasts; no table the ERW holds carries those, and the post makes no comparison.
-    - Films: `outlook_bars` and `outlook_run` (see Part AM of `film_checks.md` for the Reels).
+    - Films: `outlook_run` (square and Reel) and `outlook_bars` (square); the Reel of `outlook_bars` stayed 34% to 45% empty and is not offered.
 
 ## Dropped, with the reason
 

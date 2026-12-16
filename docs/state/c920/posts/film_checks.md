@@ -720,3 +720,29 @@ Rendered under the build lock, one at a time, with erw-land3 absent and at least
 - Bar and run films: the big figure names a step as it starts to grow (films 174 to 177, 181), as in every film of this chain.
 - Tile maps: tiles not yet lit read as zero or as grey "none" (films 179, 180, 183, 184).
 - `offers_bars` Reel: "Offered above $1,000 a MWh" is on screen from the first second, before the bars it speaks of.
+
+## Part AM: Y25 and Y26 (session 25001, 16 December 2026, 16:41 to 17:12 UTC)
+
+Specs from `build_specs_am.py` (98 checks, 0 differ; every figure said is checked against `answersAM.json` and recounted from the answer CSVs). Every render ran one at a time under the build lock, with `erw-land3` absent and at least 3,072 MB free on drive C, checked before each render; renders waited from 16:59 to 17:04, when drive C was at 1.5 to 3.0 GB.
+
+**Stills (square and 4:5), looked at, and mended:**
+- `outlook_run`: the axis began at 400 TWh under a filled area, which tripled the rise to the eye; it begins at 0. The 2025 reference line's label sat on the line; the end words carry both years instead.
+- `connwait_bars`: the figure's unit wrapped it into the title; "months" moved into its words.
+- `outlook_bars`: the notes are measured for each shape (square, 4:5 and the square film), so the growth note and the falls note stand clear of the bars.
+
+**Films:**
+
+| Film | Square | Reel |
+|---|---|---|
+| `connwait_bars` | pass, 22% empty | pass, 25% (the figure inside the plot, no axis words) |
+| `connwait_run` | pass, 24% | not offered: 27% to 33% in five renders |
+| `outlook_bars` | pass, 25% | not offered: 34% to 45% in four renders (one tall bar and 24 short ones) |
+| `outlook_run` | pass, 17% | pass, 18% |
+
+**Mends on the empty rule** (each a figure checked in `specs_check_am.txt`): notes over the short bars ("Batteries: 26 months, then 50"); the Reel's end words spread with the 72-month share (23% against none); in `outlook_bars` the US note (4,069 to 4,290 TWh, up 5.4%) and a growth note (the Texas region 9.2%; the fastest, the Southwest region, 10.3%). The ticker of `outlook_bars` names regions in short forms (WECC, SERC, NPCC, SPP; "Northwest", "New York City"), each distinct and under 33 characters, because the longest full name ran past the frame's edge while the bars rose.
+
+**A fault found by a reader, mended:** `outlook_bars` set `barYMin` -2, so every bar began below the zero line and the two regions whose sales fall (by 0.2 and 0.4 TWh) drew as small gains (film 187). The bars begin at 0; the falls are in a note.
+
+**First-five readers:** films 185 to 191, each right on what the chart measures (`first5_y25y26.md`).
+
+**For Samuel's eye:** see `first5_y25y26.md` (the figure names a bar as it starts to grow; which pair is gas shows near 5 s; the red line crosses its name in `connwait_run`).

@@ -2380,6 +2380,14 @@ Stills (14) and films (14) rendered under the build lock, mended on `check_post_
   - `outlook_run`: the Texas Reliability Entity region's sales each year 2025 to 2050, the axis from 0.
   - **The map's measures, proposed:** (1) TWh added by region; (2) growth in per cent by region; (3) 2030 sales by region. None drawn: the films' maps are tiles of states, and the 25 regions cross state lines (Texas's region is not the state), so a state map would misdraw them.
 
+## The films of Y25 and Y26, offered and not (16 December, 17:12 UTC)
+
+Stills (8) and films rendered under the build lock, mended on `check_post_film.py --strict --grid` and on seven first-five-second readers, each of whom said rightly what the chart measures (`posts/first5_y25y26.md`; details in `posts/film_checks.md`, Part AM).
+- **Offered, square and Reel:** Y25 `connwait_bars`; Y26 `outlook_run`.
+- **Offered, square only:** Y25 `connwait_run`; Y26 `outlook_bars`.
+- **Reels not offered:** `connwait_run` (27% empty), `outlook_bars` (34% to 45%).
+- **On Samuel's review page:** items 101 and 102.
+
 **Dead in Part AM.**
 - **Failed the panel:** q723, q722, q730, q726 and q727, q733, q734, q739.
 - **Not sent:** see above.
