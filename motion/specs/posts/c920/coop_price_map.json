@@ -1,0 +1,471 @@
+{
+ "id": "coop_price_map",
+ "kind": "tiles",
+ "title": "A co-op home's kWh was cheaper than an investor-owned utility home's in 29 of 43 states in 2025",
+ "titleLines": 3,
+ "source": "Source: EIA (Form EIA-861), 2025, via ERW (eia861_utility_sales). Homes on full (bundled) service. Monthly bill: the year's home revenue over home customers, by twelve. Grey: no co-op, or no investor-owned utility.",
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "a co-op home's kWh, cents more (+) or less (-)\nthan an investor-owned utility home's"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 20.4,
+ "tiles": [
+  {
+   "code": "CA",
+   "name": "California",
+   "col": 0,
+   "row": 4,
+   "value": -20.397,
+   "display": "-20.4"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "col": 0,
+   "row": 0,
+   "value": 9.359,
+   "display": "+9.4"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "col": 10,
+   "row": 0,
+   "value": -8.554,
+   "display": "-8.6"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "col": 0,
+   "row": 2,
+   "value": -5.559,
+   "display": "-5.6"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "col": 0,
+   "row": 3,
+   "value": -5.44,
+   "display": "-5.4"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": -5.333,
+   "display": "-5.3"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "col": 9,
+   "row": 4,
+   "value": -4.276,
+   "display": "-4.3"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": -3.825,
+   "display": "-3.8"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "col": 8,
+   "row": 4,
+   "value": -3.414,
+   "display": "-3.4"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "col": 0,
+   "row": 7,
+   "value": -3.293,
+   "display": "-3.3"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": -3.219,
+   "display": "-3.2"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": -3.138,
+   "display": "-3.1"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "col": 7,
+   "row": 6,
+   "value": -2.935,
+   "display": "-2.9"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "col": 6,
+   "row": 6,
+   "value": -2.713,
+   "display": "-2.7"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "col": 6,
+   "row": 2,
+   "value": -2.649,
+   "display": "-2.6"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": -2.418,
+   "display": "-2.4"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "col": 5,
+   "row": 3,
+   "value": -1.632,
+   "display": "-1.6"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "col": 4,
+   "row": 2,
+   "value": -1.441,
+   "display": "-1.4"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": -1.264,
+   "display": "-1.3"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": -1.177,
+   "display": "-1.2"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": -1.071,
+   "display": "-1.1"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "col": 9,
+   "row": 1,
+   "value": 1.043,
+   "display": "+1.0"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "col": 7,
+   "row": 5,
+   "value": 1.001,
+   "display": "+1.0"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": 0.892,
+   "display": "+0.9"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 0.851,
+   "display": "+0.9"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "col": 10,
+   "row": 1,
+   "value": 0.847,
+   "display": "+0.8"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": -0.846,
+   "display": "-0.8"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": 0.779,
+   "display": "+0.8"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "col": 6,
+   "row": 3,
+   "value": -0.719,
+   "display": "-0.7"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": -0.559,
+   "display": "-0.6"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": -0.533,
+   "display": "-0.5"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 0.482,
+   "display": "+0.5"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": -0.414,
+   "display": "-0.4"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 0.413,
+   "display": "+0.4"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": -0.329,
+   "display": "-0.3"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": 0.323,
+   "display": "+0.3"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": -0.226,
+   "display": "-0.2"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 0.207,
+   "display": "+0.2"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 0.206,
+   "display": "+0.2"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": -0.158,
+   "display": "-0.2"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 0.04,
+   "display": "0.0"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "col": 4,
+   "row": 3,
+   "value": -0.025,
+   "display": "0.0"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "col": 6,
+   "row": 5,
+   "value": 0.02,
+   "display": "0.0"
+  }
+ ],
+ "missing": [
+  {
+   "code": "CT",
+   "col": 9,
+   "row": 3
+  },
+  {
+   "code": "DC",
+   "col": 8,
+   "row": 5
+  },
+  {
+   "code": "MA",
+   "col": 10,
+   "row": 2
+  },
+  {
+   "code": "NE",
+   "col": 3,
+   "row": 4
+  },
+  {
+   "code": "NJ",
+   "col": 8,
+   "row": 3
+  },
+  {
+   "code": "NY",
+   "col": 8,
+   "row": 2
+  },
+  {
+   "code": "RI",
+   "col": 9,
+   "row": 2
+  },
+  {
+   "code": "WV",
+   "col": 6,
+   "row": 4
+  }
+ ],
+ "summary": {
+  "display": "-3.7",
+  "name": "United States"
+ },
+ "legend": {
+  "fall": "co-op cheaper",
+  "rise": "co-op dearer. Grey: a state without both kinds"
+ },
+ "fallScale": true,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q309",
+  "coop_minus_iou_cents": {
+   "CA": -20.3971,
+   "AK": 9.3594,
+   "ME": -8.5543,
+   "WA": -5.5594,
+   "OR": -5.4397,
+   "WY": -5.3331,
+   "DE": -4.2756,
+   "UT": -3.8253,
+   "MD": -3.4136,
+   "HI": -3.2931,
+   "AZ": -3.2186,
+   "MT": -3.138,
+   "GA": -2.9353,
+   "AL": -2.7132,
+   "WI": -2.6494,
+   "PA": -2.4182,
+   "IN": -1.6322,
+   "MN": -1.4412,
+   "FL": -1.2642,
+   "MI": -1.1773,
+   "VA": -1.0711,
+   "VT": 1.0431,
+   "SC": 1.0015,
+   "TN": 0.8923,
+   "NM": 0.8507,
+   "NH": 0.8466,
+   "IL": -0.8461,
+   "KY": 0.7789,
+   "OH": -0.7189,
+   "CO": -0.5585,
+   "TX": -0.5331,
+   "AR": 0.4823,
+   "MS": -0.4141,
+   "KS": 0.4129,
+   "ND": -0.3293,
+   "NV": 0.3235,
+   "LA": -0.2265,
+   "SD": 0.2069,
+   "OK": 0.2061,
+   "ID": -0.1583,
+   "MO": 0.0401,
+   "IA": -0.0252,
+   "NC": 0.0199
+  }
+ },
+ "frames": 300
+}

@@ -54,7 +54,7 @@ export type FilmSpec = {
   lead?: number;   // bars: this many of the last rows rise first
   tiles?: { code: string; name: string; col: number; row: number; value: number; display: string }[];
   missing?: { code: string; col: number; row: number }[];   // chain 920: states with no figure, grey from frame 0, never in the fill order
-  cols?: number; rowsN?: number; tileMax?: number; summary?: { display: string; name: string }; legend?: { fall: string; rise: string };
+  cols?: number; rowsN?: number; tileMax?: number; summary?: { display: string; name: string }; legend?: { fall: string; rise: string }; fallScale?: boolean;
   panels?: PanelSpec[]; split?: number; tickerIn?: boolean;
   title: string; titleLines: number; source: string;
   safeTop?: number; safeBottom?: number; scale?: number; tickerScale?: number;      // Reels: clear of the app's own controls; larger type
@@ -392,7 +392,8 @@ const Tiles: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   const cur = Math.min(n - 1, Math.floor(pos));
   const done = interpolate(f, [END0, END1], [0, 1], { ...cl, easing: OUT });
   const shown = f >= END0 && spec.summary ? spec.summary : { display: tiles[cur].display, name: tiles[cur].name };
-  const fill = (v: number) => (v < 0 ? { bg: BLUE, a: 1, fg: "#FFFFFF" } : (() => { const a = 0.14 + 0.86 * Math.pow(Math.min(1, v / spec.tileMax!), 0.85); return { bg: P.cardinal, a, fg: a > 0.5 ? "#FFFFFF" : P.ink }; })());
+  // a fall is one solid blue, unless the spec asks for falls graded by size as rises are (fallScale, chain 920 Part R)
+  const fill = (v: number) => (v < 0 ? (spec.fallScale ? (() => { const a = 0.14 + 0.86 * Math.pow(Math.min(1, -v / spec.tileMax!), 0.85); return { bg: BLUE, a, fg: a > 0.5 ? "#FFFFFF" : P.ink }; })() : { bg: BLUE, a: 1, fg: "#FFFFFF" }) : (() => { const a = 0.14 + 0.86 * Math.pow(Math.min(1, v / spec.tileMax!), 0.85); return { bg: P.cardinal, a, fg: a > 0.5 ? "#FFFFFF" : P.ink }; })());
   const numColor = f >= END0 && spec.summary ? P.cardinal : tiles[cur].value < 0 ? BLUE : P.cardinal;
   // the figure and its words stand in the map's empty upper band (the grid's first two rows hold four states)
   const bandLeft = x0 + w * 1 + 14 * g.K, bandTop = gridTop - (gridTop - top) + 2 * g.K;
@@ -424,7 +425,7 @@ const Tiles: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
       ))}
       {spec.legend && spec.legend.fall ? (
         <div style={{ position: "absolute", left: x0 + 6, top: gridTop + 5 * h + 10 * g.K, width: w - 10, fontSize: 19 * g.K, lineHeight: 1.2, color: P.ink }}>
-          <div style={{ width: 26 * g.K, height: 26 * g.K, background: BLUE, marginBottom: 6 * g.K }} />
+          <div style={{ width: spec.fallScale ? w - 20 : 26 * g.K, height: (spec.fallScale ? 22 : 26) * g.K, background: spec.fallScale ? "linear-gradient(90deg, rgba(60,110,158,1), rgba(60,110,158,0.14))" : BLUE, marginBottom: 6 * g.K }} />
           {spec.legend.fall}
         </div>
       ) : null}
