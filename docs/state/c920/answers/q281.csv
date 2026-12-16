@@ -1,5 +1,5 @@
 # Chain 920, q281: How much generating capacity is set to close in the last month of 2026, and what does it burn?
-# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:19:05Z
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:26:10Z
 # Careful: EIA-860M, vintage 2026-10: units running with a planned retirement in November or December 2026 (as their owners reported them), units retired from January 2026, and every unit retired from 2012 to 2025 with its month (the table of all retirements, vintage 2026-08). Nameplate MW. A planned retirement is an owner's plan and can move; 'December' is the month EIA records, not the day.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py

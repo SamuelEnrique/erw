@@ -1,5 +1,5 @@
 # Chain 920, q284: Over a year, how much of the time do the country's nuclear plants run at full power, against gas, coal, wind and sun?
-# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:19:06Z
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:26:10Z
 # Careful: EIA, Electric Power Annual, Tables 4.8.A and 4.8.B: capacity factors of US utility-scale plants by kind, 2025 and 2015. A capacity factor is the power made over what the plants would make at full power all year: it counts time off for repairs and refuelling, time held back because power was not needed or was cheaper elsewhere, and for wind and sun the weather and the night.
 # eia_capacity_factors_annual: Retrieved: 20261023T140941Z (UTC) by warehouse/connectors/eia_epa_tables.py; the workbooks retrieved 2026-10-23T14:07:24Z, last modified 2026-10-19T22:48:21Z
 # eia_capacity_factors_annual: Source: eia:electric_power_annual U.S. Energy Information Administration, Electric Power Annual, https://www.eia.gov/electricity/annual/

@@ -1,6 +1,6 @@
 # Chain 920, q297: In how many states does a business pay more for a kilowatt-hour than a home?
-# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:19:06Z
-# Careful: EIA-861M, 2025, each state's residential and commercial price: the months' prices weighted by the months' sales, cents per kWh. Commercial is shops, offices, schools, hospitals and the like (data centers among them); factories are industrial and not counted here. An average over all of each kind, not one bill.
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:26:10Z
+# Careful: EIA-861M, 2025, each state's residential and commercial price: the months' prices weighted by the months' sales, cents per kWh. Commercial is shops, offices, schools, hospitals and the like (data centers among them); factories are industrial and not counted here. An average over all of each kind, not one bill: revenue over kWh, so fixed and demand charges are inside it. Beside it, the MWh a year of an average home's account and of an average business's (the year's sales over the average month's accounts).
 # eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
 # eia_retail_sales_monthly: Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/
@@ -2504,3 +2504,27 @@ eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2025-11-01T00:00:0
 eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price,2025-11-01T00:00:00Z,131.2,p_COM_US,2025-11
 eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales,2025-12-01T00:00:00Z,123732815.22,s_COM_US,2025-12
 eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price,2025-12-01T00:00:00Z,135.5,p_COM_US,2025-12
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-01-01T00:00:00Z,144155681.0,c_RES_US,2025-01
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-02-01T00:00:00Z,143388959.0,c_RES_US,2025-02
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-03-01T00:00:00Z,144154376.0,c_RES_US,2025-03
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-04-01T00:00:00Z,144508406.0,c_RES_US,2025-04
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-05-01T00:00:00Z,144335376.0,c_RES_US,2025-05
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-06-01T00:00:00Z,144324652.0,c_RES_US,2025-06
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-07-01T00:00:00Z,145008963.0,c_RES_US,2025-07
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-08-01T00:00:00Z,144959597.0,c_RES_US,2025-08
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-09-01T00:00:00Z,145593076.0,c_RES_US,2025-09
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-10-01T00:00:00Z,146117297.0,c_RES_US,2025-10
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-11-01T00:00:00Z,144618739.0,c_RES_US,2025-11
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2025-12-01T00:00:00Z,146445222.0,c_RES_US,2025-12
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-01-01T00:00:00Z,19519482.0,c_COM_US,2025-01
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-02-01T00:00:00Z,19408120.0,c_COM_US,2025-02
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-03-01T00:00:00Z,19500801.0,c_COM_US,2025-03
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-04-01T00:00:00Z,19551492.0,c_COM_US,2025-04
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-05-01T00:00:00Z,19525536.0,c_COM_US,2025-05
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-06-01T00:00:00Z,19516622.0,c_COM_US,2025-06
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-07-01T00:00:00Z,19585993.0,c_COM_US,2025-07
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-08-01T00:00:00Z,19629180.0,c_COM_US,2025-08
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-09-01T00:00:00Z,19607463.0,c_COM_US,2025-09
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-10-01T00:00:00Z,19659289.0,c_COM_US,2025-10
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-11-01T00:00:00Z,19465638.0,c_COM_US,2025-11
+eia_retail_sales_monthly,eia:customers:US:COM,customers,2025-12-01T00:00:00Z,19691702.0,c_COM_US,2025-12

@@ -93,8 +93,10 @@ q289 usd_mwh_iou: route 2 177.82141736454298  route 1 177.82141736454298  equal
 q289 usd_mwh_muni: route 2 140.9426068211152  route 1 140.9426068211152  equal
 q290 el_bill_MA: route 2 223.3684546285349  route 1 223.3684546285349  equal
 q290 el_bill_US: route 2 175.09527703183036  route 1 175.09527703183036  equal
+q290 gap_US: route 2 9.354795747172915  route 1 9.354795747172915  equal
 q290 gas_bill_MA: route 2 402.14448359668114  route 1 402.14448359668114  equal
 q290 gas_bill_US: route 2 184.45007277900328  route 1 184.45007277900328  equal
+q290 gas_homes_share_pct: route 2 50.96921805250575  route 1 50.96921805250575  equal
 q290 n_gas_more: route 2 25  route 1 25  equal
 q290 states: route 2 48  route 1 48  equal
 q291 chg_2023: route 2 -3.923050454828869  route 1 -3.923050454828869  equal
@@ -142,8 +144,11 @@ q297 cents_COM_MA: route 2 23.09893927535186  route 1 23.09893927535186  equal
 q297 cents_COM_US: route 2 13.366493507397752  route 1 13.366493507397752  equal
 q297 cents_RES_MA: route 2 30.4050690579159  route 1 30.4050690579159  equal
 q297 cents_RES_US: route 2 17.235649681525917  route 1 17.235649681525917  equal
+q297 mwh_acct_COM_US: route 2 76.87555854518808  route 1 76.87555854518808  equal
+q297 mwh_acct_RES_US: route 2 10.491311640810535  route 1 10.491311640810535  equal
 q297 n_com_more: route 2 0  route 1 0  equal
 q297 n_states: route 2 51  route 1 51  equal
+q297 use_com_over_res: route 2 7.327545036994903  route 1 7.327545036994903  equal
 q298 t_home_CA: route 2 1.1147805499543706  route 1 1.1147805499543706  equal
 q298 t_home_KY: route 2 9.934211293501573  route 1 9.934211293501573  equal
 q298 t_home_NH: route 2 0.9433741165594987  route 1 0.9433741165594987  equal
@@ -159,4 +164,4 @@ q300 fw_vs_nyd_2026: route 2 0.9742533103983542  route 1 0.9742533103983542  equ
 q300 fw_vs_ow_2026: route 2 -9.764459670064852  route 1 -9.764459670064852  equal
 q300 median_fw_vs_nyd: route 2 8.076069084134353  route 1 8.076069084134353  equal
 q300 median_fw_vs_ow: route 2 -5.481323493303031  route 1 -5.481323493303031  equal
-161 figures recounted, 0 differ
+166 figures recounted, 0 differ

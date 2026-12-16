@@ -1,5 +1,5 @@
 # Chain 920, q298: How many tons of CO2 does an average home's electricity put out in a year, in the cleanest and dirtiest states?
-# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:19:06Z
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:26:10Z
 # Careful: 2024, the newest year of EIA's state electricity profiles: each state's power plants' CO2 for each MWh they made (kg per MWh), times the average home's use that year (EIA-861M residential sales over the average number of accounts). The rate is of the plants in the state: a state that buys much of its power from its neighbours (Vermont, Maryland, Delaware) is described by its own plants, not the power it buys. Losses on the wires are not added. Metric tons.
 # eia_power_co2_state_annual: Retrieved: 20261021T234830Z (UTC) by warehouse/connectors/eia_power_co2_state.py; 0 requests of 8
 # eia_power_co2_state_annual: Source: eia:electricity/state-electricity-profiles/emissions-by-state-by-fuel U.S. Energy Information Administration, State Electricity Profiles, emissions by state and fuel (API v2, route electricity/state-electricity-profiles/emissions-by-state-by-fuel), https://www.eia.gov/electricity/state/

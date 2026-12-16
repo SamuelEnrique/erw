@@ -1,5 +1,5 @@
 # Chain 920, q290: What does a home's natural gas bill come to in January, against its electricity bill in the same month?
-# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:19:06Z
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:26:10Z
 # Careful: January 2026. Gas: EIA's residential deliveries (MMcf, times 1,000 for Mcf) times the residential price (USD per Mcf), over the number of residential gas customers of 2024, the newest year held, so a state whose gas customers grew since then is overstated a little. Electricity: EIA-861M's residential sales over accounts times the residential price (USD per MWh). The gas bill is that of a home with gas; the electricity bill of every home, those that heat with electricity among them. A state whose January gas price EIA withholds is left out.
 # eia_gas_prices_state_monthly: Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30
 # eia_gas_prices_state_monthly: Source: eia:natural-gas/pri/sum U.S. Energy Information Administration, Natural Gas Monthly, prices by state (API v2, route natural-gas/pri/sum), https://www.eia.gov/naturalgas/monthly/

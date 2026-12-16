@@ -1,5 +1,5 @@
 # Chain 920, q300: How much more electricity does the country use on the first working day after New Year than on New Year's Day itself?
-# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:19:06Z
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:26:10Z
 # Careful: EIA-930 daily demand of the lower 48 states (US48, Eastern-time days), MWh. The first working day is 2 January, or the Monday after if 2 January falls on a weekend; an ordinary January weekday is the average of the weekdays from 8 to 31 January, Martin Luther King Day left out. Each year 2019 to 2026. A cold snap on either day moves the comparison as much as work does.
 # eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia930_daily_demand: Retrieved: 20261214T162116Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (330 rows pulled this run and merged; the earlier days as the earlier runs wrote them)

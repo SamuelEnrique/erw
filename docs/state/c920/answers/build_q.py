@@ -393,7 +393,9 @@ def main():
         g[f"gas_bill_{st}"], g[f"el_bill_{st}"] = gb[st], eb[st]
     gm = [st for st in ok if st != "US" and gb[st] > eb[st]]
     rk = sorted([s_ for s_ in ok if s_ != "US"], key=lambda s_: -gb[s_])
-    g.update({"states": len(ok) - 1, "gas_more": ",".join(gm), "n_gas_more": len(gm), "ranked_gas": rk[:5]})
+    g.update({"states": len(ok) - 1, "gas_more": ",".join(gm), "n_gas_more": len(gm), "ranked_gas": rk[:5],
+              "gas_homes_share_pct": f["gn_US"] / f["ec_US"] * 100, "gap_US": gb["US"] - eb["US"],
+              "gap_by_state": {s_: gb[s_] - eb[s_] for s_ in ok if s_ != "US"}})
     A["q290"]["sentence"] = (f"In January 2026 an American home with gas paid about ${gb['US']:.0f} for it, and the average home ${eb['US']:.0f} for electricity. The gas bill was the larger in "
                              f"{len(gm)} of {len(ok) - 1} states" + (f" ({', '.join(gm[:12])}{', ...' if len(gm) > 12 else ''})" if gm else "") +
                              f"; the largest January gas bill: {rk[0]} ${gb[rk[0]]:.0f} (electricity ${eb[rk[0]]:.0f}), then {rk[1]} ${gb[rk[1]]:.0f}.")
@@ -572,9 +574,15 @@ def main():
             for m_ in mm12(2025):
                 a_, p0 = SAL[(st, sec, m_)], PRI[(st, sec, m_)]
                 rows += [row(T1, a_.entity, "retail_sales", a_.ts_utc, a_.value, f"s_{sec}_{st}", m_), row(T8, p0.entity, "retail_price", p0.ts_utc, p0.value, f"p_{sec}_{st}", m_)]
+    for sec in ("RES", "COM"):
+        for m_ in mm12(2025):
+            c = CUS[("US", sec, m_)]; rows.append(row(T1, c.entity, "customers", c.ts_utc, c.value, f"c_{sec}_US", m_))
+        spec += [["sum", f"mwh_{sec}_US", f"s_{sec}_US"], ["mean", f"accts_{sec}_US", f"c_{sec}_US"], ["ratio", f"mwh_acct_{sec}_US", f"mwh_{sec}_US", f"accts_{sec}_US"]]
+    spec.append(["ratio", "use_com_over_res", "mwh_acct_COM_US", "mwh_acct_RES_US"])
     f = answer("q297", "In how many states does a business pay more for a kilowatt-hour than a home?", "", spec, rows, [T1, T8],
                "EIA-861M, 2025, each state's residential and commercial price: the months' prices weighted by the months' sales, cents per kWh. Commercial is shops, offices, schools, hospitals and the like "
-               "(data centers among them); factories are industrial and not counted here. An average over all of each kind, not one bill.")
+               "(data centers among them); factories are industrial and not counted here. An average over all of each kind, not one bill: revenue over kWh, so fixed and demand charges are inside it. "
+               "Beside it, the MWh a year of an average home's account and of an average business's (the year's sales over the average month's accounts).")
     g = A["q297"]["figures"]
     pc = {}
     for st in okk:

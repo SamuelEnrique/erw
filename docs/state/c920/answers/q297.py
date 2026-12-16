@@ -6,8 +6,8 @@ Usage: python q297.py [q297.csv]
 """
 import csv, os, sys
 
-SPEC = []
-EXPECTED = {}
+SPEC = [["sum", "mwh_RES_US", "s_RES_US"], ["mean", "accts_RES_US", "c_RES_US"], ["ratio", "mwh_acct_RES_US", "mwh_RES_US", "accts_RES_US"], ["sum", "mwh_COM_US", "s_COM_US"], ["mean", "accts_COM_US", "c_COM_US"], ["ratio", "mwh_acct_COM_US", "mwh_COM_US", "accts_COM_US"], ["ratio", "use_com_over_res", "mwh_acct_COM_US", "mwh_acct_RES_US"]]
+EXPECTED = {"mwh_RES_US": 1519150969.1, "accts_RES_US": 144800862.0, "mwh_acct_RES_US": 10.491311640810535, "mwh_COM_US": 1503309990.85, "accts_COM_US": 19555109.833333332, "mwh_acct_COM_US": 76.87555854518808, "use_com_over_res": 7.327545036994903}
 
 
 def rows(path):

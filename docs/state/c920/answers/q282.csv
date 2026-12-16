@@ -1,5 +1,5 @@
 # Chain 920, q282: Of the power plants planned to switch on in 2026, how much has not switched on with the year nearly over?
-# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:19:06Z
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:26:10Z
 # Careful: EIA-860M, vintage 2026-10: units running that began in 2026, and units not yet running whose planned start, as the owner reported it to EIA for 2026-10, falls in 2026. Only this one vintage is held, so a unit whose start was already moved from 2026 into 2027 before it cannot be seen: the slippage counted here is a floor. Nameplate MW.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py

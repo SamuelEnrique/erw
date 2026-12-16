@@ -163,6 +163,7 @@ def main():
             gb[st] = gv[a] * 1000 * gp[a] / gn[a]; eb[st] = sal[k] / cus[k] * pri[k]
     put("q290", "gas_bill_US", gb["US"]); put("q290", "el_bill_US", eb["US"]); put("q290", "gas_bill_MA", gb["MA"]); put("q290", "el_bill_MA", eb["MA"])
     put("q290", "n_gas_more", sum(1 for s_ in gb if s_ != "US" and gb[s_] > eb[s_])); put("q290", "states", len(gb) - 1)
+    put("q290", "gas_homes_share_pct", gn["NUS"] / cus[("US", "RES", "2026-01")] * 100); put("q290", "gap_US", gb["US"] - eb["US"])
 
     # ---------------- q291: homes' sales a year
     yt = {y: sum(sal[("US", "RES", m)] for m in mon(y)) for y in range(2001, 2026)}
@@ -226,6 +227,9 @@ def main():
     w = lambda st, sec: sum(sal[(st, sec, m)] * pri[(st, sec, m)] for m in mon(2025)) / sum(sal[(st, sec, m)] for m in mon(2025)) / 10
     ok = [st for st in STATES if all((st, sec, m) in sal and (st, sec, m) in pri for sec in ("RES", "COM") for m in mon(2025))]
     put("q297", "n_com_more", sum(1 for st in ok if w(st, "COM") > w(st, "RES"))); put("q297", "n_states", len(ok))
+    for sec in ("RES", "COM"):
+        put("q297", f"mwh_acct_{sec}_US", sum(sal[("US", sec, m)] for m in mon(2025)) / (sum(cus[("US", sec, m)] for m in mon(2025)) / 12))
+    put("q297", "use_com_over_res", R2["q297"]["mwh_acct_COM_US"] / R2["q297"]["mwh_acct_RES_US"])
     put("q297", "cents_RES_US", w("US", "RES")); put("q297", "cents_COM_US", w("US", "COM")); put("q297", "cents_COM_MA", w("MA", "COM")); put("q297", "cents_RES_MA", w("MA", "RES"))
 
     # ---------------- q298: CO2 of a home's electricity

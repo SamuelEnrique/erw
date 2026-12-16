@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T02:19:06Z",
+ "built": "2026-12-16T02:26:10Z",
  "tables": {
   "eia860m_operating_generators": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
@@ -6945,7 +6945,59 @@
      "NY",
      "CT",
      "ME"
-    ]
+    ],
+    "gas_homes_share_pct": 50.96921805250575,
+    "gap_US": 9.354795747172915,
+    "gap_by_state": {
+     "AK": 115.2670313502478,
+     "AL": -65.58376616989958,
+     "AR": 39.82141605987874,
+     "AZ": -45.45294223886485,
+     "CA": -74.25125899771122,
+     "CO": -1.819313794599637,
+     "CT": 72.07995751761518,
+     "DC": 67.48529840815672,
+     "DE": 50.943179965088035,
+     "GA": 40.64157673342416,
+     "HI": -116.67623897808643,
+     "IA": -3.508533782605639,
+     "ID": -62.89840055958811,
+     "IL": 71.0118394325794,
+     "IN": -24.47055213651882,
+     "KS": 34.15139160391831,
+     "KY": -15.457614560420609,
+     "MA": 178.77602896814625,
+     "MD": -30.812863541982665,
+     "ME": 134.62907275251976,
+     "MI": 64.55923698366749,
+     "MN": 64.89711188277639,
+     "MO": 68.66188574554667,
+     "MS": -32.02145622269785,
+     "MT": -48.99307589455945,
+     "NC": 39.13978029954683,
+     "ND": -36.06699853279696,
+     "NE": 3.4209751903978542,
+     "NH": 58.415614243564676,
+     "NJ": 88.97781010994996,
+     "NV": -30.33013311661813,
+     "NY": 127.63318488304262,
+     "OH": 5.390986533570356,
+     "OK": -9.071641094437979,
+     "OR": -27.232850484043126,
+     "PA": 41.56262861518948,
+     "RI": 108.24436912249342,
+     "SC": -28.22635851904613,
+     "SD": -55.59225938823042,
+     "TN": -14.763104433319114,
+     "TX": -26.197341653474837,
+     "UT": 29.092197159945,
+     "VA": 1.3308686299895385,
+     "VT": 75.6657588593452,
+     "WA": -0.6372196985718119,
+     "WI": 37.17386281207436,
+     "WV": -37.664152978147655,
+     "WY": -13.514468760316248
+    }
    },
    "spec": [
     [
@@ -10844,6 +10896,13 @@
    "status": "answered",
    "sentence": "In none of 51 in 2025. Across the country a business paid 13.4 cents a kWh and a home 17.2. The widest gap the other way: MA, business 23.1 against home 30.4.",
    "figures": {
+    "mwh_RES_US": 1519150969.1,
+    "accts_RES_US": 144800862.0,
+    "mwh_acct_RES_US": 10.491311640810535,
+    "mwh_COM_US": 1503309990.85,
+    "accts_COM_US": 19555109.833333332,
+    "mwh_acct_COM_US": 76.87555854518808,
+    "use_com_over_res": 7.327545036994903,
     "cents_RES_AK": 26.11127993939913,
     "cents_COM_AK": 22.345737712978014,
     "cents_RES_AL": 16.090653874023438,
@@ -10952,12 +11011,51 @@
     "n_com_more": 0,
     "n_states": 51
    },
-   "spec": [],
+   "spec": [
+    [
+     "sum",
+     "mwh_RES_US",
+     "s_RES_US"
+    ],
+    [
+     "mean",
+     "accts_RES_US",
+     "c_RES_US"
+    ],
+    [
+     "ratio",
+     "mwh_acct_RES_US",
+     "mwh_RES_US",
+     "accts_RES_US"
+    ],
+    [
+     "sum",
+     "mwh_COM_US",
+     "s_COM_US"
+    ],
+    [
+     "mean",
+     "accts_COM_US",
+     "c_COM_US"
+    ],
+    [
+     "ratio",
+     "mwh_acct_COM_US",
+     "mwh_COM_US",
+     "accts_COM_US"
+    ],
+    [
+     "ratio",
+     "use_com_over_res",
+     "mwh_acct_COM_US",
+     "mwh_acct_RES_US"
+    ]
+   ],
    "tables": [
     "eia_retail_sales_monthly",
     "eia_retail_electricity_prices"
    ],
-   "careful": "EIA-861M, 2025, each state's residential and commercial price: the months' prices weighted by the months' sales, cents per kWh. Commercial is shops, offices, schools, hospitals and the like (data centers among them); factories are industrial and not counted here. An average over all of each kind, not one bill.",
+   "careful": "EIA-861M, 2025, each state's residential and commercial price: the months' prices weighted by the months' sales, cents per kWh. Commercial is shops, offices, schools, hospitals and the like (data centers among them); factories are industrial and not counted here. An average over all of each kind, not one bill: revenue over kWh, so fixed and demand charges are inside it. Beside it, the MWh a year of an average home's account and of an average business's (the year's sales over the average month's accounts).",
    "note": ""
   },
   {
