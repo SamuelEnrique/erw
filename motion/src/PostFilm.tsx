@@ -284,7 +284,8 @@ const Bars: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
       {rows.map((r, k) => (r.tick ? <Txt key={k} x={x0 + k * slot + slot / 2} y={g.axisY + 12 * g.K} anchor="center" style={{ fontSize: 23 * g.K, color: r.tone === "cardinal" ? P.cardinal : P.captions }}>{r.label}</Txt> : null))}
       {spec.ref ? <Txt x={x0 + 14} y={Y(spec.ref.v) - 8} v="bottom" style={{ fontSize: 24 * g.K, color: P.ink, textShadow: HALO }}>{spec.ref.label}</Txt> : null}
       {(spec.notes ?? []).map((nt, k) => {
-        const o = interpolate(pos, [nt.i + 0.6, nt.i + 1.6], [0, 1], cl);
+        // capped at the sweep's end (pos runs to n): a note on the last row came only part way in (chain 920, 12:24)
+        const o = interpolate(pos, [Math.min(nt.i + 0.6, n - 1), Math.min(nt.i + 1.6, n)], [0, 1], cl);
         return (
           <Txt key={k} x={x0 + nt.i * slot + slot / 2 + (nt.dx ?? 0)} y={Y(rows[nt.i].value) + (nt.dy ?? -12)} anchor={nt.anchor ?? "center"} v="bottom" o={o}
             style={{ fontSize: 25 * g.K, lineHeight: 1.22, color: tone(nt.tone ?? "ink"), textAlign: nt.anchor === "right" ? "right" : nt.anchor === "left" ? "left" : "center", textShadow: HALO, whiteSpace: "pre" }}>

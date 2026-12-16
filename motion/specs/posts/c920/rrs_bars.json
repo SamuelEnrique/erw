@@ -22,6 +22,18 @@
    "name": "2026"
   }
  ],
+ "notes": [
+  {
+   "i": 1,
+   "dy": -40,
+   "tone": "cardinal",
+   "series": 0,
+   "text": [
+    "94% below 2023,",
+    "92% below 2022"
+   ]
+  }
+ ],
  "yMax": 26,
  "yTicks": [
   {

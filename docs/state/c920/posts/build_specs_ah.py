@@ -84,24 +84,34 @@ def curtail_hour():
                     {"name": "", "tone": "mark", "values": [round(SH[2019][h], 4) for h in hrs]}],
          # first stills (12:10): "2026" met the closing words, and the figure ended on 11 pm (0.0%): holdI names 2 pm at the end
          "notes": [{"i": 16, "text": ["2026"], "dx": 24, "dy": -6, "anchor": "left", "tone": "cardinal", "series": 0},
-                   {"i": 9, "text": ["2019"], "dx": -24, "dy": -6, "anchor": "right", "tone": "ink", "series": 1}],
+                   {"i": 9, "text": ["2019"], "dx": -24, "dy": -6, "anchor": "right", "tone": "ink", "series": 1},
+                   # first films (12:20): 28% empty (Reels 37%); the evening space holds the 2 pm to 4 pm share, checked above (24)
+                   {"i": 15, "at": "plot", "px": 0.8, "py": 0.62, "text": ["2 pm to 4 pm:", "24% of 2026's"], "anchor": "left", "tone": "cardinal", "series": 0}],
          "holdI": top[2026],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "%", "series": 0, "words": "of 2026's turned-away solar\nwas in the hour"},
          "endWords": ["Most in 2026: 2 pm to 3 pm", "Most in 2019: noon to 1 pm"],
          "endAt": {"px": 0.37, "py": 0.11},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3), "x": {"scale": 1.08}},
+         # first Reels film (12:22): the closing words ran off the left edge at px 0.37
+         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, endAt={"px": 0.47, "py": 0.0}), "x": {"scale": 1.08}},
          "facts": {"question": "q627", "share_2019": SH[2019], "share_2026": SH[2026]}})
+    # first films (12:20 and 12:24): the night hours left a third of the frame empty, and in Reels the figure ran into the tall bars.
+    # The bars run from 5 am to 9 pm: every hour outside them is exactly zero in 2026 (checked here), as the source line says.
+    hb = list(range(5, 21))
+    same("curtailhr: 2026's hours before 5 am and from 9 pm hold nothing", sum(H[2026][h] for h in hrs if h not in hb), 0.0)
     put({"id": "curtailhr_bars", "kind": "bars",
          "title": "Solar power California turned away in each hour of the day, January to November 2026",
-         "titleLines": 3, "source": src.replace("; 2019 the whole year, 2026 January to November.", ", January to November 2026."),
+         "titleLines": 3, "source": src.replace("; 2019 the whole year, 2026 January to November.", ", January to November 2026; none before 5 am or from 9 pm."),
          "rows": [{"label": hl(h), "value": round(H[2026][h] / 1e3, 4), "display": f"{H[2026][h] / 1e3:.0f}" if h == top[2026] else "",
-                   "tone": "cardinal" if h == top[2026] else "ink", "tick": h in (6, 12, 18), "name": f"from {hl(h)} to {hl(h + 1)}"} for h in hrs],
-         "holdRow": top[2026],
+                   "tone": "cardinal" if h == top[2026] else "ink", "tick": h in (6, 12, 18), "name": f"from {hl(h)} to {hl(h + 1)}"} for h in hb],
+         "holdRow": hb.index(top[2026]),
+         # first films (12:20): 33% empty (Reels 38%) over the night hours; they hold 2019's hour and the total, both checked above
+         "notes": [{"i": 0, "dx": -24, "dy": -300, "anchor": "left", "tone": "ink", "series": 0, "text": ["In 2019 the most", "was from noon", "to 1 pm"]},
+                   {"i": len(hb) - 1, "dx": 24, "dy": -300, "anchor": "right", "tone": "ink", "series": 0, "text": ["5.1 TWh in all,", "49% more than", "Jan. to Nov. 2025"]}],
          "yMax": 700, "yTicks": [{"v": 0, "label": "0"}, {"v": 200, "label": "200"}, {"v": 400, "label": "400"}, {"v": 600, "label": "600 GWh"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": " GWh", "series": 0, "words": "of solar turned away in 2026,\nJanuary to November,"},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, tickerIn=True), "x": {"scale": 1.08}},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": {"scale": 1.08}},
          "facts": {"question": "q627", "gwh_2026": {str(h): H[2026][h] / 1e3 for h in hrs}}})
 
 
@@ -127,6 +137,7 @@ def agreements():
           round(G["caiso"] / 1e3, 1), sorted(G, key=lambda k: -G[k])[:2], f["top_grid"]),
          (54.6, 29.0, 1.9, 2025, 31.0, ["ercot", "caiso"], "ercot"))
     check("ercotia: the dated grids' 2025 add to the US's dated 2025", sum(G.values()), US, tol=0.02)
+    same("ercotia: said (a note): 2015 to 2019 each under 2 GW", max(E[y] for y in range(2015, 2020)) < 2000, True)
     src = ("Source: Lawrence Berkeley National Laboratory, Queued Up (2026 edition, through 2025) via ERW (interconnection_agreements_by_grid). "
            "Power plants and batteries with a grid connection agreement signed in each year, GW; an agreement is not a built plant.")
     put({"id": "ercotia_bars", "kind": "bars",
@@ -134,8 +145,13 @@ def agreements():
          "titleLines": 3, "source": src,
          "rows": [{"label": str(y), "value": round(E[y] / 1e3, 4), "display": f"{E[y] / 1e3:.1f}" if y >= 2020 else "",
                    "tone": "cardinal" if y == 2025 else "ink", "tick": y in (2015, 2018, 2021, 2023, 2025), "name": str(y)} for y in ys],
-         "yMax": 60, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20"}, {"v": 40, "label": "40 GW"}],
+         "yMax": 57, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20"}, {"v": 40, "label": "40 GW"}],   # 57 (was 60): 26% empty
          "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "signed to connect\nto Texas's grid in"},
+         # first film (12:20): 40% empty over the short early bars; they hold two checked comparisons
+         "notes": [{"i": 2, "dy": -60, "tone": "ink", "series": 0, "text": ["2015 to 2019:", "under 2 GW a year"]},
+                   {"i": 6, "dy": -330, "tone": "cardinal", "series": 0, "text": ["2025: nearly twice", "2024's 29.0 GW"]}],
+         # second film (12:24): 31% empty; 2024's level drawn across, checked above
+         "ref": {"v": round(E[2024] / 1e3, 4), "label": "2024: 29.0 GW"},
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, tickerIn=True), "x": {"scale": 1.08}},
          "facts": {"question": "q629", "ercot_mw": {str(y): E[y] for y in ys}}})
@@ -150,8 +166,12 @@ def agreements():
                     "connection agreement signed in 2025, only those that carry a year: PJM, SPP and the Southeast give none. Not built plants."),
          "rows": [{"label": names[k], "value": round(G[k] / 1e3, 4), "display": f"{G[k] / 1e3:.1f}", "tone": "cardinal" if k == "ercot" else "ink", "tick": True,
                    "name": names[k]} for k in order],
-         "yMax": 60, "yTicks": [{"v": 0, "label": "0"}],
+         "yMax": 57, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "signed to connect in 2025,"},
+         # first film (12:20): 37% empty over New England; it holds what is not drawn (the source line says it too)
+         "notes": [{"i": 0, "dy": -150, "tone": "ink", "series": 0, "text": ["Not drawn: PJM,", "SPP and the", "Southeast, whose", "agreements", "carry no year"]},
+                   # second film (12:24): 33% empty over the Midwest and California; Texas's 2024, checked above
+                   {"i": 1, "dx": 110, "dy": -150, "tone": "cardinal", "series": 0, "text": ["Texas in 2024:", "29.0 GW"]}],
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3)},
          "facts": {"question": "q629", "mw_2025_dated": {k: G[k] for k in order}}})

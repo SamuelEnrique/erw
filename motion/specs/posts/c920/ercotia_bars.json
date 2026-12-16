@@ -94,7 +94,7 @@
    "name": "2025"
   }
  ],
- "yMax": 60,
+ "yMax": 57,
  "yTicks": [
   {
    "v": 0,
@@ -115,6 +115,32 @@
   "suffix": " GW",
   "series": 0,
   "words": "signed to connect\nto Texas's grid in"
+ },
+ "notes": [
+  {
+   "i": 2,
+   "dy": -60,
+   "tone": "ink",
+   "series": 0,
+   "text": [
+    "2015 to 2019:",
+    "under 2 GW a year"
+   ]
+  },
+  {
+   "i": 6,
+   "dy": -330,
+   "tone": "cardinal",
+   "series": 0,
+   "text": [
+    "2025: nearly twice",
+    "2024's 29.0 GW"
+   ]
+  }
+ ],
+ "ref": {
+  "v": 29.0146,
+  "label": "2024: 29.0 GW"
  },
  "frames": 300,
  "shapes": {

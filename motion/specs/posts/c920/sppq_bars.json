@@ -46,6 +46,18 @@
    "name": "Gas and other fuels"
   }
  ],
+ "notes": [
+  {
+   "i": 0,
+   "dy": -60,
+   "tone": "ink",
+   "series": 0,
+   "text": [
+    "134 GW",
+    "waiting in all"
+   ]
+  }
+ ],
  "yMax": 36,
  "yTicks": [
   {

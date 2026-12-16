@@ -109,4 +109,5 @@ ok   curtail26: span 2025 as route 1: said 3737420.608, figure 3737420.608
 ok   curtail26: span 2026 as route 1: said 5611991.903000013, figure 5611991.903000001
 ok   curtail26: span 2021 as route 1: said 1448403.687, figure 1448403.687
 ok   curtail26: 337 days, 1 January to 3 December, in both years: said (337, '01-01', '12-03', True), figure (337, '01-01', '12-03', True)
+ok   curtail26: the most curtailed whole year, 2019 to 2025, is 2025 (the bars' reference line): said 2025, figure 2025
 ok   curtail26: 5.6 million MWh; more than any whole year (3.8 million, 2025); 1.5 times the same days of 2025; 92% solar; the most of the spans: said (5.6, 3.8, True, 1.5, 92, 2026), figure (5.6, 3.8, True, 1.5, 92, 2026)

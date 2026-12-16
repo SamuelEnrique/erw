@@ -38,7 +38,7 @@
    "name": "Texas"
   }
  ],
- "yMax": 60,
+ "yMax": 57,
  "yTicks": [
   {
    "v": 0,
@@ -52,6 +52,32 @@
   "series": 0,
   "words": "signed to connect in 2025,"
  },
+ "notes": [
+  {
+   "i": 0,
+   "dy": -150,
+   "tone": "ink",
+   "series": 0,
+   "text": [
+    "Not drawn: PJM,",
+    "SPP and the",
+    "Southeast, whose",
+    "agreements",
+    "carry no year"
+   ]
+  },
+  {
+   "i": 1,
+   "dx": 110,
+   "dy": -150,
+   "tone": "cardinal",
+   "series": 0,
+   "text": [
+    "Texas in 2024:",
+    "29.0 GW"
+   ]
+  }
+ ],
  "frames": 300,
  "shapes": {
   "ig": {
