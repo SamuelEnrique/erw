@@ -2884,3 +2884,52 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y51.md`. The round is 
 - **Dead in Part BA.**
   - **Failed the panel:** q1007 (the Gulf's record; engineers only, no pass-on), q1012 (no pass-on), q1002 (outsiders only), q1003, q1011, q1019, q1020 (few or no stops).
   - **Not sent to the panel:** q1001, q1004, q1005, q1006 and q1014 (refused), q1008, q1009, q1010, q1013, q1017, q1018.
+
+## Part BB: the 20 answers (q1021 to q1040)
+
+- **Answers:** questions in `questions_bb.md`, written before any table was opened; each names its span. Four groups: water, heat and the grid; plants, owners and what they give off; fuels at home; abroad. Answers in `answers/q1021` to `q1040` (CSV, Python and Stata) and `answersBB.json`, built by `build_bb.py`.
+- **Route 2:** `count_csv_bb.py`, committed before route 1's code was written. After the extensions and the mending of round Y52: 1,031 figures, 0 differ.
+- **Faults found before any reader:**
+  - The hourly weather holds spikes (165.2 degrees F at Waukegan, Illinois, on 28 July 2026) and many stations at exactly 100.04 degrees F for a single hour; q1022 leaves out a reading more than 15 degrees above both neighbouring hours, and is not sent.
+  - EIA prints "(s)" for a biofuel capacity under half a unit; that plant is counted and not summed (q1031).
+  - The EU27 oil total ends in June 2026 (q1037, q1038 January to June); the power burn ends in July (q1034 June and July).
+- **Found by the readers (round Y52):** the NRC reactor list's licence dates come from its dataset of 2022; the four reactors past their listed dates were renewed since (q1027, mended in both routes, route 2 first).
+- **Refused as asked:** q1035 (`eia_crude_first_purchase_prices` holds four states and the Mars blend, not every state, and no price for the country; the four are compared).
+- **Answered in part, each by name:** q1022 to q1030, q1034, q1036 to q1038.
+- **Checked against the kept findings' bodies before sending** (round Y51's lesson): q1025 is Y10 (q577, ERCOT's responsive reserve at $1.57); q1040 repeats q419 (dead); q1032 repeats q413 (dead); q1033 stands beside Y8 (q523); q1024 beside kept finding 5 (q16).
+- **Scored for round Y52:** q1021, q1034, q1037, q1038, q1023, q1036, q1027, q1031 and q1028.
+
+## Round Y52: one kept for every reader
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y52.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). T1 survives R0, with all nine readers stopping, and is kept. T10 survives R0 too but is not kept: the readers' fault (timely renewal) was right, and the renewals table shows all four reactors renewed.
+
+### Y45 (q1021): Lake Mead at its lowest since 1937
+
+- **The one sentence:** On 22 October 2026, the newest day held, Lake Mead stood lower than on any day since 1937, when it was still filling.
+- **The one number:** 1,037.16 feet above sea level.
+- **The numbers:**
+  - 22 October 2026: 1,037.16 feet, the lowest day from 1938 on.
+  - The earlier low: 1,040.58 feet on 28 July 2022, 3.4 feet higher.
+  - 2026 has been below that low every day since 6 August: 78 days to 22 October.
+  - 20.5 feet under 22 October 2025 (1,057.69 feet), and 159.4 feet under 22 October 2000 (1,196.60 feet); on 22 October, the highest year was 1983 (1,216.35 feet).
+  - Water held on 22 October: 6.78 million acre-feet against 8.25 million a year before, 18% less.
+  - On 22 October of the 92 years held, only 1935 and 1936 were lower, the lake still filling.
+- **What the readers got right:**
+  - A December post with an October reading: the first sentence says "the newest day held", and the source line gives the retrieval date (24 October 2026).
+  - "Since the lake first filled" is loose: the kept form says "since 1937, when it was still filling" (the lake passed 1,037 feet during 1937).
+  - No cause is given: the table holds the level and the water, not the river's flow into it or the rules that share it.
+- **Why now:** the turn of the year, when the West plans its water and its hydro power for 2027; the lake has been below its old low since August.
+- **Source line:** "Source: U.S. Bureau of Reclamation, Lake Mead (Hoover Dam) daily pool elevation, provisional, via ERW (usbr_mead_powell_daily). Feet above mean sea level at the end of each day, 1938 to 22 October 2026 (the newest day held, retrieved 24 October 2026)."
+- **Be careful about:**
+  - The figures are Reclamation's provisional data.
+  - 22 October 2026 is the newest day held; the level since is not known here.
+  - 1935 to 1937 are left out of "since": the lake was filling.
+- **Two charts:**
+  - `mead_run`: the level each day, 1938 to 22 October 2026, the axis not from 0 (a level above sea level has no natural zero; the axis names its range), the 2022 low drawn as a line.
+  - `mead_bars`: the lowest day of each year, 2000 to 2026, 2022 and 2026 marked.
+  - Specs `build_specs_bb.py`, to be written.
+  - A map would show one lake, so none is drawn.
+- **Dead in Part BB.**
+  - **Survived R0, not kept:** q1027 (the reactor list's dates were out of date; see round Y52).
+  - **Failed the panel:** q1034 (gas burned for power; investors only, no pass-on, "a tie"), q1023 (engineers only, no pass-on), q1037, q1038, q1036, q1031, q1028 (few or no stops).
+  - **Not sent to the panel:** q1022 (the weather's artifacts), q1024, q1025, q1032, q1033, q1040 (told before), q1026, q1029, q1030, q1035 (refused), q1039.
