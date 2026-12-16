@@ -305,6 +305,38 @@ def main():
         bp = on2[on2.y == y].groupby("place").value.sum(); t_ = max(bp.index, key=lambda k: (bp[k], k))
         set_("q988", f, f"bonus_top_place_{y}", t_); set_("q988", f, f"bonus_top_place_usd_{y}", float(bp[t_]))
     set_("q988", f, "royalties_change_pct", pc(f["type_Royalties_2026"], f["type_Royalties_2025"]))
+    # Round Y50's kept finding (Y44): every month since 2003, revenue without bonuses, July 2026's bonuses by county, royalties by commodity
+    o3 = read(T, usecols=["ts_utc", "value", "x_land_class", "x_revenue_type", "x_commodity", "x_state", "x_county"])
+    o3 = o3[(o3.x_land_class == "Federal") & o3.x_commodity.isin(["Oil", "Gas", "Natural gas liquids", "Oil & gas (pre-production)"]) & o3.value.notna()].copy()
+    o3["ym"] = o3.ts_utc.str[:7]
+    mo = o3.groupby("ym").value.sum()
+    for k, v in mo.items():
+        if k >= "2025-01":
+            set_("q988", f, f"month_usd_{k}", float(v))
+            rows.append(row(T, "onrr_revenue:federal:oil_gas", "revenue, each month", f"{k}-01T00:00:00Z", float(v), "each month (USD)", k))
+    order = sorted(mo.index, key=lambda k: (-mo[k], k))
+    set_("q988", f, "months_compared", len(mo)); set_("q988", f, "first_month", mo.index.min()); set_("q988", f, "month_rank_2026_07", order.index("2026-07") + 1)
+    set_("q988", f, "month_max", order[0]); set_("q988", f, "month_second", order[1]); set_("q988", f, "month_second_usd", float(mo[order[1]]))
+    old = sorted(float(v) for k, v in mo.items() if k < "2026"); set_("q988", f, "months_2003_2025_median_usd", old[len(old) // 2])
+    set_("q988", f, "jul_2026_times_jul_2025", float(mo["2026-07"] / mo["2025-07"]))
+    o8 = o3[o3.ym.str[5:7] <= "08"].copy(); o8["y"] = o8.ym.str[:4]; o8 = o8[o8.y <= "2026"]
+    tt = o8.groupby("y").value.sum(); bb = o8[o8.x_revenue_type == "Bonus"].groupby("y").value.sum().reindex(tt.index, fill_value=0.0)
+    nb = {y: float(tt[y] - bb[y]) for y in tt.index}
+    for y in tt.index:
+        set_("q988", f, f"nobonus_usd_{y}", nb[y]); set_("q988", f, f"bonus_jan_aug_usd_{y}", float(bb[y]))
+        rows.append(row(T, "onrr_revenue:federal:oil_gas", "revenue without bonuses, sum", f"{y}-01-01T00:00:00Z", nb[y], "January to August (USD)", y))
+    o2 = sorted(nb, key=lambda y: (-nb[y], y)); set_("q988", f, "nobonus_rank_2026", o2.index("2026") + 1); set_("q988", f, "nobonus_second_year", o2[1]); set_("q988", f, "nobonus_second_usd", nb[o2[1]])
+    set_("q988", f, "nobonus_change_pct", pc(nb["2026"], nb["2025"]))
+    ob = sorted(bb.index, key=lambda y: (-bb[y], y)); set_("q988", f, "bonus_jan_aug_rank_2026", ob.index("2026") + 1)
+    jc = o3[(o3.ym == "2026-07") & (o3.x_revenue_type == "Bonus")].groupby(["x_state", "x_county"]).value.sum()
+    for (st, co), v in sorted(jc.items(), key=lambda t_: -t_[1])[:4]:
+        set_("q988", f, f"jul_2026_bonus_{st}_{co}", float(v))
+        rows.append(row(T, f"onrr_revenue:federal:{st}:{co}:bonus", "bonus, July 2026", "2026-07-01T00:00:00Z", float(v), "July 2026 (USD)", f"{co}, {st}"))
+    set_("q988", f, "jul_2026_bonus_lea_eddy", float(jc[("New Mexico", "Lea")] + jc[("New Mexico", "Eddy")]))
+    rc = o8[(o8.x_revenue_type == "Royalties") & o8.y.isin(YRS)].groupby(["y", "x_commodity"]).value.sum()
+    for (y, k), v in rc.items():
+        set_("q988", f, f"royalties_{k}_{y}", float(v))
+    set_("q988", f, "royalties_oil_change_pct", pc(rc[("2026", "Oil")], rc[("2025", "Oil")])); set_("q988", f, "royalties_gas_change_pct", pc(rc[("2026", "Gas")], rc[("2025", "Gas")]))
     A["q988"]["sentence"] = (f"In part (federal land and offshore): the government collected ${f['usd_2026'] / 1e9:.1f} billion from oil and gas from January to August 2026, "
                              f"{f['change_pct']:.0f}% more than the ${f['usd_2025'] / 1e9:.1f} billion of the same months of 2025 and the most since 2008; "
                              f"${f['type_Bonus_2026'] / 1e9:.1f} billion of it was bonuses paid for new leases, against ${f['type_Bonus_2025'] / 1e9:.2f} billion.")

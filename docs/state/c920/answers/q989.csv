@@ -1,5 +1,5 @@
 # Chain 920, q989: How much natural gas did Canada produce from January to August 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:08:05Z
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
 # Careful: Statistics Canada's marketable production of natural gas (cubic metres), January to August of each year from 2016; billion cubic feet a day at 35.3147 cubic feet a cubic metre.
 # statcan_oil_gas_supply_monthly: Retrieved: 20261024T023308Z (UTC) by warehouse/connectors/statcan_oil_gas.py; the files retrieved 25-10-0063-01 2026-10-24T01:35:55Z, 25-10-0086-01 2026-10-24T01:37:35Z
 # statcan_oil_gas_supply_monthly: Source: statcan:25-10-0063-01 Statistics Canada, Table 25-10-0063-01, Supply and disposition of crude oil and equivalent, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510006301

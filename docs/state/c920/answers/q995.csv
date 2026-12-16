@@ -1,5 +1,5 @@
 # Chain 920, q995: Did Singapore use more electricity from January to June 2026 than in the same months of any year held?
-# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:08:05Z
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
 # Careful: In part: the table holds Singapore's monthly generation, not its use (use is held by year to 2024 only); generation (MWh), January to June of each year from 1975.
 # singstat_singapore_electricity: Retrieved: 20261024T212900Z (UTC) by warehouse/connectors/singstat_electricity.py; the requests retrieved M890831 2026-10-24T06:06:34Z; M890841 2026-10-24T06:06:37Z
 # singstat_singapore_electricity: Source: singstat:M890831_M890841 Singapore Department of Statistics, SingStat Table Builder, https://tablebuilder.singstat.gov.sg/table/TS/M890831

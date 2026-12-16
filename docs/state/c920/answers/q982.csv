@@ -1,5 +1,5 @@
 # Chain 920, q982: How many acres burned in American wildfires from 1 January to 21 October 2026, against the same span of each year held?
-# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:08:04Z
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
 # Careful: In part: the table holds wildfires of 1,000 acres or more (NIFC's WFIGS incident locations), by the day each was discovered; acres are the final acres where given, else the incident size.
 # wfigs_wildfires: Retrieved: 20261023T231301Z (UTC) by warehouse/connectors/wfigs_wildfires.py; the latest page retrieved 2026-10-23T23:10:08Z
 # wfigs_wildfires: Source: nifc:wfigs_incident_locations NIFC, WFIGS Incident Locations, https://data-nifc.opendata.arcgis.com/

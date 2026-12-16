@@ -1,5 +1,5 @@
 # Chain 920, q994: Did Hong Kong use more electricity from January to August 2026 than in the same months of any year held?
-# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:08:05Z
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
 # Careful: Hong Kong's Census and Statistics Department, electricity consumption by sector (MWh), January to August of each year from 1979.
 # censtatd_hk_electricity: Retrieved: 20261024T065035Z (UTC) by warehouse/connectors/censtatd_hk_electricity.py; the tables retrieved 915-91201 2026-10-24T06:44:05Z; 915-91203 2026-10-24T06:44:04Z
 # censtatd_hk_electricity: Source: censtatd:hong_kong_energy_statistics Census and Statistics Department, Hong Kong Energy Statistics, tables 915-91201 and 915-91203 (figures from CLP Power and HK Electric), listed on DATA.GOV.HK, https://data.gov.hk/en-data/dataset/hk-censtatd-tablechart-915-91201

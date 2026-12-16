@@ -372,6 +372,31 @@ q988 bonus_2026-05: route 2 342670330.0  route 1 342670330.0  equal
 q988 bonus_2026-06: route 2 37426260.0  route 1 37426260.0  equal
 q988 bonus_2026-07: route 2 4187320344.2  route 1 4187320344.2  equal
 q988 bonus_2026-08: route 2 1805155.0  route 1 1805155.0  equal
+q988 bonus_jan_aug_rank_2026: route 2 2  route 1 2  equal
+q988 bonus_jan_aug_usd_2003: route 2 1245079434.64  route 1 1245079434.64  equal
+q988 bonus_jan_aug_usd_2004: route 2 439731178.74  route 1 439731178.74  equal
+q988 bonus_jan_aug_usd_2005: route 2 541630317.99  route 1 541630317.99  equal
+q988 bonus_jan_aug_usd_2006: route 2 1112550307.25  route 1 1112550307.25  equal
+q988 bonus_jan_aug_usd_2007: route 2 165109801.00000006  route 1 165109801.0  equal
+q988 bonus_jan_aug_usd_2008: route 2 9060883869.75  route 1 9060883869.75  equal
+q988 bonus_jan_aug_usd_2009: route 2 414690490.5  route 1 414690490.5  equal
+q988 bonus_jan_aug_usd_2010: route 2 974518147.4  route 1 974518147.4  equal
+q988 bonus_jan_aug_usd_2011: route 2 163521227.85  route 1 163521227.85  equal
+q988 bonus_jan_aug_usd_2012: route 2 786829508.24  route 1 786829508.24  equal
+q988 bonus_jan_aug_usd_2013: route 2 1432317344.47  route 1 1432317344.47  equal
+q988 bonus_jan_aug_usd_2014: route 2 993421819.5  route 1 993421819.5  equal
+q988 bonus_jan_aug_usd_2015: route 2 579485999.2  route 1 579485999.2  equal
+q988 bonus_jan_aug_usd_2016: route 2 183616782.25  route 1 183616782.25  equal
+q988 bonus_jan_aug_usd_2017: route 2 573030006.49  route 1 573030006.49  equal
+q988 bonus_jan_aug_usd_2018: route 2 308947103.85  route 1 308947103.85  equal
+q988 bonus_jan_aug_usd_2019: route 2 350005179.4  route 1 350005179.4  equal
+q988 bonus_jan_aug_usd_2020: route 2 213034451.14  route 1 213034451.14  equal
+q988 bonus_jan_aug_usd_2021: route 2 176461285.0  route 1 176461285.0  equal
+q988 bonus_jan_aug_usd_2022: route 2 -8114173.92  route 1 -8114173.92  equal
+q988 bonus_jan_aug_usd_2023: route 2 318028553.0  route 1 318028553.0  equal
+q988 bonus_jan_aug_usd_2024: route 2 452387238.0  route 1 452387238.0  equal
+q988 bonus_jan_aug_usd_2025: route 2 99810401.23  route 1 99810401.23  equal
+q988 bonus_jan_aug_usd_2026: route 2 4973947009.2  route 1 4973947009.2  equal
 q988 bonus_top_place_2025: route 2 'North Dakota'  route 1 'North Dakota'  equal
 q988 bonus_top_place_2026: route 2 'New Mexico'  route 1 'New Mexico'  equal
 q988 bonus_top_place_usd_2025: route 2 36766710.0  route 1 36766710.0  equal
@@ -385,14 +410,84 @@ q988 commodity_Oil & gas (pre-production)_2025: route 2 266803673.59000036  rout
 q988 commodity_Oil & gas (pre-production)_2026: route 2 5242293253.460003  route 1 5242293253.46  equal
 q988 commodity_Oil_2025: route 2 7039612352.000018  route 1 7039612352.0  equal
 q988 commodity_Oil_2026: route 2 9717538224.170038  route 1 9717538224.17  equal
+q988 first_month: route 2 '2003-01'  route 1 '2003-01'  equal
 q988 first_year: route 2 '2003'  route 1 '2003'  equal
+q988 jul_2026_bonus_New Mexico_Eddy: route 2 1757108092.0  route 1 1757108092.0  equal
+q988 jul_2026_bonus_New Mexico_Lea: route 2 2245435776.0  route 1 2245435776.0  equal
+q988 jul_2026_bonus_North Dakota_Mckenzie: route 2 47575506.0  route 1 47575506.0  equal
+q988 jul_2026_bonus_Utah_Uintah: route 2 119385437.0  route 1 119385437.0  equal
+q988 jul_2026_bonus_lea_eddy: route 2 4002543868.0  route 1 4002543868.0  equal
+q988 jul_2026_times_jul_2025: route 2 4.523433982832608  route 1 4.5234339828326116  equal
 q988 land_Offshore_2025: route 2 3792861289.3799987  route 1 3792861289.38  equal
 q988 land_Offshore_2026: route 2 5713847482.900003  route 1 5713847482.9  equal
 q988 land_Onshore_2025: route 2 4865034545.7599945  route 1 4865034545.76  equal
 q988 land_Onshore_2026: route 2 10596352154.029972  route 1 10596352154.03  equal
 q988 max_year: route 2 '2008'  route 1 '2008'  equal
+q988 month_max: route 2 '2026-07'  route 1 '2026-07'  equal
+q988 month_rank_2026_07: route 2 1  route 1 1  equal
+q988 month_second: route 2 '2008-05'  route 1 '2008-05'  equal
+q988 month_second_usd: route 2 3849468065.539999  route 1 3849468065.54  equal
+q988 month_usd_2025-01: route 2 861383022.6299993  route 1 861383022.63  equal
+q988 month_usd_2025-02: route 2 1401659541.8700025  route 1 1401659541.8700001  equal
+q988 month_usd_2025-03: route 2 991195632.5100005  route 1 991195632.51  equal
+q988 month_usd_2025-04: route 2 1143812348.7399986  route 1 1143812348.74  equal
+q988 month_usd_2025-05: route 2 998399889.9200015  route 1 998399889.9200001  equal
+q988 month_usd_2025-06: route 2 954005786.7099996  route 1 954005786.71  equal
+q988 month_usd_2025-07: route 2 1284268049.950001  route 1 1284268049.95  equal
+q988 month_usd_2025-08: route 2 1023171562.8100011  route 1 1023171562.81  equal
+q988 month_usd_2025-09: route 2 1370962984.7400012  route 1 1370962984.74  equal
+q988 month_usd_2025-10: route 2 980533177.6500024  route 1 980533177.65  equal
+q988 month_usd_2025-11: route 2 1028251908.8  route 1 1028251908.8000001  equal
+q988 month_usd_2025-12: route 2 1063375059.4400011  route 1 1063375059.44  equal
+q988 month_usd_2026-01: route 2 1095188017.0899992  route 1 1095188017.09  equal
+q988 month_usd_2026-02: route 2 1123985877.5299995  route 1 1123985877.53  equal
+q988 month_usd_2026-03: route 2 1291968564.6199973  route 1 1291968564.6200001  equal
+q988 month_usd_2026-04: route 2 1663601278.560002  route 1 1663601278.56  equal
+q988 month_usd_2026-05: route 2 1963362699.7100027  route 1 1963362699.71  equal
+q988 month_usd_2026-06: route 2 1933457522.67  route 1 1933457522.67  equal
+q988 month_usd_2026-07: route 2 5809301740.21  route 1 5809301740.21  equal
+q988 month_usd_2026-08: route 2 1429333936.539999  route 1 1429333936.54  equal
+q988 months_2003_2025_median_usd: route 2 777744367.059998  route 1 777744367.0600001  equal
+q988 months_compared: route 2 284  route 1 284  equal
+q988 nobonus_change_pct: route 2 32.462484924628974  route 1 32.46248492463011  equal
+q988 nobonus_rank_2026: route 2 1  route 1 1  equal
+q988 nobonus_second_usd: route 2 10956995825.370007  route 1 10956995825.37  equal
+q988 nobonus_second_year: route 2 '2022'  route 1 '2022'  equal
+q988 nobonus_usd_2003: route 2 4379554687.200007  route 1 4379554687.2  equal
+q988 nobonus_usd_2004: route 2 4571230264.549987  route 1 4571230264.55  equal
+q988 nobonus_usd_2005: route 2 5404355955.830012  route 1 5404355955.83  equal
+q988 nobonus_usd_2006: route 2 6913917726.579972  route 1 6913917726.58  equal
+q988 nobonus_usd_2007: route 2 6517632979.490002  route 1 6517632979.49  equal
+q988 nobonus_usd_2008: route 2 8829717139.12999  route 1 8829717139.130001  equal
+q988 nobonus_usd_2009: route 2 4244980272.6000032  route 1 4244980272.6000004  equal
+q988 nobonus_usd_2010: route 2 5634510795.709959  route 1 5634510795.71  equal
+q988 nobonus_usd_2011: route 2 6575059110.379985  route 1 6575059110.38  equal
+q988 nobonus_usd_2012: route 2 5840305048.170036  route 1 5840305048.17  equal
+q988 nobonus_usd_2013: route 2 6091307743.380026  route 1 6091307743.38  equal
+q988 nobonus_usd_2014: route 2 6350930063.649987  route 1 6350930063.65  equal
+q988 nobonus_usd_2015: route 2 3826645325.25998  route 1 3826645325.26  equal
+q988 nobonus_usd_2016: route 2 2562124476.450013  route 1 2562124476.45  equal
+q988 nobonus_usd_2017: route 2 3547948755.3400173  route 1 3547948755.34  equal
+q988 nobonus_usd_2018: route 2 4905666311.690023  route 1 4905666311.69  equal
+q988 nobonus_usd_2019: route 2 5269783534.049977  route 1 5269783534.05  equal
+q988 nobonus_usd_2020: route 2 3510983805.8600125  route 1 3510983805.86  equal
+q988 nobonus_usd_2021: route 2 5497922218.180011  route 1 5497922218.18  equal
+q988 nobonus_usd_2022: route 2 10956995825.370007  route 1 10956995825.37  equal
+q988 nobonus_usd_2023: route 2 9360025293.559973  route 1 9360025293.56  equal
+q988 nobonus_usd_2024: route 2 9108744463.999968  route 1 9108744464.0  equal
+q988 nobonus_usd_2025: route 2 8558085433.910025  route 1 8558085433.91  equal
+q988 nobonus_usd_2026: route 2 11336252627.729935  route 1 11336252627.73  equal
 q988 rank_2026: route 2 2  route 1 2  equal
+q988 royalties_Gas_2025: route 2 715819985.97  route 1 715819985.97  equal
+q988 royalties_Gas_2026: route 2 700144882.8299984  route 1 700144882.83  equal
+q988 royalties_Natural gas liquids_2025: route 2 635624731.5000004  route 1 635624731.5  equal
+q988 royalties_Natural gas liquids_2026: route 2 650187151.4  route 1 650187151.4  equal
+q988 royalties_Oil & gas (pre-production)_2025: route 2 45055.69  route 1 45055.69  equal
+q988 royalties_Oil_2025: route 2 7037073748.510019  route 1 7037073748.51  equal
+q988 royalties_Oil_2026: route 2 9714112840.89004  route 1 9714112840.89  equal
 q988 royalties_change_pct: route 2 31.899160643385404  route 1 31.899160643386114  equal
+q988 royalties_gas_change_pct: route 2 -2.1898107690805135  route 1 -2.1898107690802804  equal
+q988 royalties_oil_change_pct: route 2 38.04193600993364  route 1 38.041936009933444  equal
 q988 type_Bonus_2025: route 2 99810401.23  route 1 99810401.23  equal
 q988 type_Bonus_2026: route 2 4973947009.2  route 1 4973947009.2  equal
 q988 type_Other revenues_2025: route 2 88914070.71000001  route 1 88914070.71  equal
@@ -1098,4 +1193,4 @@ q1000 utilization_pct_2024: route 2 89.58571428571429  route 1 89.58571428571429
 q1000 utilization_pct_2025: route 2 91.18571428571428  route 1 91.18571428571428  equal
 q1000 utilization_pct_2026: route 2 92.72857142857141  route 1 92.72857142857141  equal
 q1000 years: route 2 42  route 1 42  equal
-1100 figures recounted, 0 differ
+1195 figures recounted, 0 differ

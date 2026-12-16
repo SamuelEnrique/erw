@@ -1,5 +1,5 @@
 # Chain 920, q988: How much did the federal government collect from oil and gas on public land and offshore from January to August 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:08:05Z
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
 # Careful: In part: ONRR's revenue on federal land and offshore (Native American land left out), the commodities oil, gas, natural gas liquids and oil and gas before production; royalties, rents, bonuses and other revenue together, USD, January to August of each year from 2003.
 # onrr_revenue_monthly: Retrieved: 20261023T121618Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:31Z, last modified 2026-10-21T17:11:24Z
 # onrr_revenue_monthly: Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/
@@ -45,3 +45,51 @@ onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-05
 onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-06-01T00:00:00Z,37426260.0,month (USD),2026-06
 onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-07-01T00:00:00Z,4187320344.2,month (USD),2026-07
 onrr_revenue_monthly,onrr_revenue:federal:oil_gas:bonus,"revenue, bonus",2026-08-01T00:00:00Z,1805155.0,month (USD),2026-08
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-01-01T00:00:00Z,861383022.63,each month (USD),2025-01
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-02-01T00:00:00Z,1401659541.8700001,each month (USD),2025-02
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-03-01T00:00:00Z,991195632.51,each month (USD),2025-03
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-04-01T00:00:00Z,1143812348.74,each month (USD),2025-04
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-05-01T00:00:00Z,998399889.9200001,each month (USD),2025-05
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-06-01T00:00:00Z,954005786.71,each month (USD),2025-06
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-07-01T00:00:00Z,1284268049.95,each month (USD),2025-07
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-08-01T00:00:00Z,1023171562.81,each month (USD),2025-08
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-09-01T00:00:00Z,1370962984.74,each month (USD),2025-09
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-10-01T00:00:00Z,980533177.65,each month (USD),2025-10
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-11-01T00:00:00Z,1028251908.8000001,each month (USD),2025-11
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2025-12-01T00:00:00Z,1063375059.44,each month (USD),2025-12
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2026-01-01T00:00:00Z,1095188017.09,each month (USD),2026-01
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2026-02-01T00:00:00Z,1123985877.53,each month (USD),2026-02
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2026-03-01T00:00:00Z,1291968564.6200001,each month (USD),2026-03
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2026-04-01T00:00:00Z,1663601278.56,each month (USD),2026-04
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2026-05-01T00:00:00Z,1963362699.71,each month (USD),2026-05
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2026-06-01T00:00:00Z,1933457522.67,each month (USD),2026-06
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2026-07-01T00:00:00Z,5809301740.21,each month (USD),2026-07
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue, each month",2026-08-01T00:00:00Z,1429333936.54,each month (USD),2026-08
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2003-01-01T00:00:00Z,4379554687.2,January to August (USD),2003
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2004-01-01T00:00:00Z,4571230264.55,January to August (USD),2004
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2005-01-01T00:00:00Z,5404355955.83,January to August (USD),2005
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2006-01-01T00:00:00Z,6913917726.58,January to August (USD),2006
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2007-01-01T00:00:00Z,6517632979.49,January to August (USD),2007
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2008-01-01T00:00:00Z,8829717139.130001,January to August (USD),2008
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2009-01-01T00:00:00Z,4244980272.6000004,January to August (USD),2009
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2010-01-01T00:00:00Z,5634510795.71,January to August (USD),2010
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2011-01-01T00:00:00Z,6575059110.38,January to August (USD),2011
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2012-01-01T00:00:00Z,5840305048.17,January to August (USD),2012
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2013-01-01T00:00:00Z,6091307743.38,January to August (USD),2013
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2014-01-01T00:00:00Z,6350930063.65,January to August (USD),2014
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2015-01-01T00:00:00Z,3826645325.26,January to August (USD),2015
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2016-01-01T00:00:00Z,2562124476.45,January to August (USD),2016
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2017-01-01T00:00:00Z,3547948755.34,January to August (USD),2017
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2018-01-01T00:00:00Z,4905666311.69,January to August (USD),2018
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2019-01-01T00:00:00Z,5269783534.05,January to August (USD),2019
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2020-01-01T00:00:00Z,3510983805.86,January to August (USD),2020
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2021-01-01T00:00:00Z,5497922218.18,January to August (USD),2021
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2022-01-01T00:00:00Z,10956995825.37,January to August (USD),2022
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2023-01-01T00:00:00Z,9360025293.56,January to August (USD),2023
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2024-01-01T00:00:00Z,9108744464.0,January to August (USD),2024
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2025-01-01T00:00:00Z,8558085433.91,January to August (USD),2025
+onrr_revenue_monthly,onrr_revenue:federal:oil_gas,"revenue without bonuses, sum",2026-01-01T00:00:00Z,11336252627.73,January to August (USD),2026
+onrr_revenue_monthly,onrr_revenue:federal:New Mexico:Lea:bonus,"bonus, July 2026",2026-07-01T00:00:00Z,2245435776.0,July 2026 (USD),"Lea, New Mexico"
+onrr_revenue_monthly,onrr_revenue:federal:New Mexico:Eddy:bonus,"bonus, July 2026",2026-07-01T00:00:00Z,1757108092.0,July 2026 (USD),"Eddy, New Mexico"
+onrr_revenue_monthly,onrr_revenue:federal:Utah:Uintah:bonus,"bonus, July 2026",2026-07-01T00:00:00Z,119385437.0,July 2026 (USD),"Uintah, Utah"
+onrr_revenue_monthly,onrr_revenue:federal:North Dakota:Mckenzie:bonus,"bonus, July 2026",2026-07-01T00:00:00Z,47575506.0,July 2026 (USD),"Mckenzie, North Dakota"

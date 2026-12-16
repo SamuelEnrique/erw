@@ -1,5 +1,5 @@
 # Chain 920, q999: How much electricity did Canada's nuclear plants make from January to July 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:08:05Z
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
 # Careful: Statistics Canada's monthly generation by type (MWh), nuclear steam turbines, all classes of producer, January to July of each year from 2008.
 # statcan_electricity_generation_monthly: Retrieved: 20261024T023256Z (UTC) by warehouse/connectors/statcan_electricity.py; the file retrieved 2026-10-24T00:49:55Z
 # statcan_electricity_generation_monthly: Source: statcan:25-10-0015-01 Statistics Canada, Table 25-10-0015-01, Electric power generation, monthly generation by type of electricity, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001501
