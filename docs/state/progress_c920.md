@@ -197,8 +197,12 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
   - `caalert_bars` is a still only (34% empty, 73% front-loaded).
 - 13:58 to 14:16 UTC. First-five readers, films 145 to 168 (24): each said rightly what its chart measures. Five films were mended, rendered again and read again (14:12, `51ba099e9`): `curtail26_bars`, the two SPP maps, `batdur_bars` and `westprem_run`. All 21 offered films pass `check_post_film --strict`. Recorded in `first5_y10y19.md`, `film_checks.md`, `candidates.md` and the review page (items 86 to 95, with rulings: the reserve twice, curtailment three times, Texas's price three times).
 
+- 14:16 to 14:22 UTC. Round Y35 on Part AK: q693 not sent (BPAT's and California's 2026 CO2 months are uneven, and no power is held beside them, so no cut per unit can be measured); registered at 14:20 (`preregistered_y35.md`, 10 claim checks, 0 differ); nine readers; valid (Thanksgiving 3/3, negative 0). None survives R0. **Two kept for the trade:** Y20 (q684, Canada's net winter sales to the US the least of 18 winters, 1.4 TWh) and Y21 (q688, January 27% of a modelled 2-hour Texas battery's January to October, the leanest of nine years).
+- 14:22 to 14:26 UTC. q684 and q688 extended (route 2 first, `402d40c65`; route 1 `5357b7c9e`): 485 figures, 0 differ; reprints exit 0. `round_y35.md`, candidates Part AK. Specs `build_specs_ak.py` (37 checks, 0 differ): `canwin_bars`, `canwin_run`, `batjan_bars`, `batrev_bars`.
+- 14:27 to 14:34 UTC. Drive C at 1.2 to 3.0 GB (not this window's files): renders waited. Row C920-23 checks meanwhile: origin/main merged (`bd11a71b0`, cleanly; C920-22's head is in main); the 67 tree-walking test files: 941 pass, 32 skipped, the same 5 fail. **held_public found one new thing:** three of q661's EIA-930 hours (New York City, zone J) equal NYISO's own zone load table, whose verdict is license needed (EIA republishes NYISO's hours). q661's rows now hold each Eastern day's sum instead; the figures and the sentence are unchanged (368 figures, 0 differ) and held_public says "nothing new" (`5deb8778d`).
+- 14:34 to 14:47 UTC. 3.7 GB free: stills (8) and films of Y20 and Y21 under the build lock, mended on the stills and on `check_post_film --strict --grid`. Four square films pass, and the Reel of `canwin_run`; the other three Reels 32% to 40% empty, not offered. Five first-five readers (films 169 to 173), each right on what the chart measures; `canwin_run` mended once (the 20 TWh tick, the months named). Review page items 96 and 97, with a ruling (item 96 against the seventh batch's dead calendar-year Canada finding).
+
 ## Next
 
-- Round Y35 on Part AK: q693 checked first (CAL -31.7% and BPAT -33.6%: a source change or the CAISO break of 16 December 2025?).
-- Row C920-23 for chain 900 once Y35 is in.
+- Row C920-23 for chain 900 (held_public again on the head first).
 - Part AL (q701 to q720), then on.

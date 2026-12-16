@@ -671,3 +671,24 @@ Rendered under the build lock, one at a time, with erw-land3 absent and at least
 - Bar films: the big figure names a bar as it starts to grow (six readers). It is how every bar film of this chain moves.
 - Tile maps: tiles not yet lit read as zero (four readers).
 - rrs_run (145): the figure holds one year while the line runs on to the next (the frames' spacing). Left.
+
+## Part AK: Y20 and Y21 (session 25001, 16 December 2026, 14:34 to 14:47 UTC)
+
+Rendered under the build lock, one at a time, with erw-land3 absent and at least 3 GB free on drive C (the first stills waited from 14:27 to 14:34: drive C was at 1.2 GB, another session's files). Specs from `build_specs_ak.py`, 37 checks against the answers, 0 differ.
+
+1. **Stills: 8** (4 charts, square and 4:5), all looked at. The mends before the films:
+   - `canwin_bars`: the dashed average line crossed the bars and its words sat on them; the line is gone and the average is in the note, lifted clear of the bars in each shape;
+   - `batjan_bars` and `batrev_bars`: "$12,000 a MW" and "$400,000 a MW" ran off the left edge (the unit is in the words under the figure); batrev's source ran off the foot of the square and is shorter;
+   - `batjan_bars`: the figure ended on October; it now returns to January, the point, once the sweep ends (`holdRow`).
+2. **Films offered: 4 square and 1 Reel.** All pass `check_post_film.py --strict --grid` (`check_post_film_y20y21_x.txt`, `check_post_film_y20y21_ig.txt`).
+   - Square: `canwin_bars`, `canwin_run`, `batjan_bars` (scale 1.15, the note moved to the low months), `batrev_bars` (scale 1.15, the note says 90% below 2023).
+   - Reel: `canwin_run`. The Reels of the other three were 32%, 40% and 37% empty and are not offered (deleted).
+3. **First five seconds: 5 readers** (films 169 to 173, `posts/first5_y20y21.md`). Each said rightly what the chart measures; one film was mended and read again:
+
+   | Film | Reader said | Mended |
+   |---|---|---|
+   | canwin_run (170, 173) | the line climbed past the top labelled tick; "winter" not defined | the 20 TWh tick back; "December to February of the winter" |
+
+**For Samuel's eye.**
+- Bar films: the big figure names a bar as it starts to grow (films 169, 171 and 172), as in every bar film of this chain.
+- canwin_run (173): the "20 TWh" tick under the big figure was read at first as part of it, the trade-off of film 162.

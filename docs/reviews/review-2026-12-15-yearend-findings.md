@@ -608,6 +608,33 @@ Numbered on from item 85. Round Y28 kept nothing. Item 89 survives R0; the rest 
       - no cause is claimed.
     - Film: `caalert_run_x` (square). Stills: `caalert_run`, `caalert_bars` (the bars are a still only).
 
+## Added on 16 December: round Y35 (Part AK)
+
+Numbered on from item 95. Round Y35 was valid (Thanksgiving passed R4 in 3 of 3 draws, the negative control in none) and kept two, both for the trade.
+- Four square films pass, and the Reel of `canwin_run` (`docs/state/c920/posts/first5_y20y21.md`).
+- Stills and films are in `docs/research/motion/posts/c920/`.
+- Item 96 sits beside a dead finding of the seventh batch: see "For your ruling".
+
+### For the trade
+
+96. **From December 2025 to February 2026 Canada delivered 9.1 TWh of electricity to the US and bought 7.7 TWh back: 1.4 TWh on balance, the least of the 18 winters held since 2008-09, against about 10.5 TWh in the average winter of 2016 to 2025. The winter of 2023-24 was the next least (2.3 TWh).**
+    - Readers: every investor and engineer stopped in every draw; six would pass it on (round Y35).
+    - Careful:
+      - no cause is in the table (every reader who stopped guessed low water at the dams; the post names none);
+      - physical deliveries and purchased receipts, not contracts or money;
+      - 2024-25 was 6.5 TWh between the two least winters, so the fall is not one straight line;
+      - Quebec's exports to the US (another table, 27.6 TWh in 2017 to 4.2 TWh in 2025) tell the same story: one post.
+    - Films: `canwin_bars_x`, `canwin_run_x` (square) and `canwin_run_ig` (Reel).
+
+97. **A 2-hour battery at ERCOT's hub average, run on the day-ahead schedule, would have earned $11,330 for each MW of power in January 2026: 27% of its $41,330 from January to October, $7,001 of it from reserves. Those ten months are the least of the nine years held: $46,887 in 2025, $98,015 in 2024 and $403,871 in 2023.**
+    - Readers: every investor stopped in every draw, the engineer in two of three; three would pass it on (round Y35).
+    - Careful:
+      - a model, not any battery's books: at the hub, not a node, on the day-ahead schedule, not real time;
+      - ten months, not a year: the table ends with October 2026;
+      - 2021's $3.3 million holds February's storm; the charts begin in 2022 and say so;
+      - January's weight is the cold week; the post names no cause.
+    - Films: `batjan_bars_x`, `batrev_bars_x` (square).
+
 ## Dropped, with the reason
 
 - **Texas added 3.6 times California's batteries.** It counts megawatts, not megawatt-hours: in stored energy, California's grid holds 1.8 times Texas's.
@@ -723,5 +750,7 @@ Numbered on from item 85. Round Y28 kept nothing. Item 89 survives R0; the rest 
 - **Texas's price, three times.** Items 91 (evening against midday), 93 (February's midday) and 94 (West Texas against Houston) are all Texas wholesale prices; 91 and 93 read the same table. Space them, or post one.
 - **No Reels for items 86 to 95 but 89.** As with the earlier trade findings, their Reels stayed 25% to 40% empty.
 - **The SPP tile maps.** Four first-five-second readers took tiles not yet lit for zero. It is how every tile film of this chain moves.
+- **Canada twice, and not the same way.** Item 96 (the winter of 2025-26, the least of 18 on balance) and a dead finding of the seventh batch (Canada's net power to the US in 2026 almost three times 2025's, by calendar year) read the same table. Both are true: the winter was lean, the months since were not. Item 96 names its months in the title and the words under the figure; a post should not set it beside a calendar-year figure.
+- **No Reels for items 96 and 97 but `canwin_run`.** The other three were 32% to 40% empty.
 
-How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of each later batch scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md`, `round_y9.md`, `round_y10.md`, `round_y11.md`, `round_y12.md`, `round_y13.md`, `round_y14.md`, `round_y15.md`, `round_y16.md` and `round_y17.md` to `round_y24.md`, and `docs/state/c920/posts/film_checks.md`.
+How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of each later batch scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md`, `round_y9.md`, `round_y10.md`, `round_y11.md`, `round_y12.md`, `round_y13.md`, `round_y14.md`, `round_y15.md`, `round_y16.md` and `round_y17.md` to `round_y35.md`, and `docs/state/c920/posts/film_checks.md`.

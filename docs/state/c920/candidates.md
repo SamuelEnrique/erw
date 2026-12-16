@@ -2245,3 +2245,11 @@ Stills (40) and films rendered under the build lock. They were mended on `check_
 **Dead in Part AK.**
 - **Failed the panel:** q683, q687, q682, q697, q689, q694 and q690.
 - **Not sent:** see above.
+
+## The films of Y20 and Y21, offered and not (16 December, 14:50 UTC)
+
+Stills (8) and films rendered under the build lock, mended on `check_post_film.py --strict --grid` and on five first-five-second readers, each of whom said rightly what the chart measures (`posts/first5_y20y21.md`; details in `posts/film_checks.md`, Part AK).
+- **Offered, square and Reel:** Y20 `canwin_run`.
+- **Offered, square only:** Y20 `canwin_bars`; Y21 `batjan_bars`, `batrev_bars`.
+- **Reels not offered:** `canwin_bars`, `batjan_bars`, `batrev_bars` (32% to 40% empty).
+- **On Samuel's review page:** items 96 and 97, with a ruling: item 96 and the seventh batch's dead calendar-year Canada finding read the same table in opposite directions.
