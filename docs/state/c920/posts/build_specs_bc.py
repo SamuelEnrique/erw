@@ -61,6 +61,23 @@ def battpeak():
     lo = min(d5.values()); hi = max(d5.values())
     same("battpeak: the day's axis, -12 to 14 GW, holds every value; the bars' 0 to 14 GW every bar", (lo > -12000, hi < 14000, max(hr[y][1] for y in Y) < 14000), (True, True, True))
     MN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    import datetime as dt
+
+    def pacific(ts):
+        """a UTC time as California's local time: PDT (UTC-7) from 10:00 UTC on the second Sunday of March to 09:00 UTC on the first Sunday of November, else PST (UTC-8)."""
+        t = dt.datetime.strptime(ts, "%Y-%m-%dT%H:%M:%SZ"); y = t.year
+        mar = dt.datetime(y, 3, 8) + dt.timedelta(days=(6 - dt.datetime(y, 3, 8).weekday()) % 7)
+        nov = dt.datetime(y, 11, 1) + dt.timedelta(days=(6 - dt.datetime(y, 11, 1).weekday()) % 7)
+        return t - dt.timedelta(hours=7 if mar + dt.timedelta(hours=10) <= t < nov + dt.timedelta(hours=9) else 8)
+
+    def hourname(ts):
+        t = pacific(ts)
+        return f"the hour from {(t.hour % 12) or 12} {'am' if t.hour < 12 else 'pm'} on {t.day} {MN[t.month - 1]}"
+    same("battpeak: California time: 2026's highest hour from 7 pm on 19 August, 2025's from 7 pm on 6 August, 2020's from 9 am on 16 December; the five-minute peak 8:10 pm on 18 August",
+         (hourname(hr["2026"][0]), hourname(hr["2025"][0]), hourname(hr["2020"][0]), pacific(T5[242]).strftime("%H:%M %d")),
+         ("the hour from 7 pm on 19 Aug", "the hour from 7 pm on 6 Aug", "the hour from 9 am on 16 Dec", "20:10 18"))
+    same("battpeak: the day's points are California's 18 August, midnight to 11:55 pm", (pacific(T5[0]).strftime("%d %H:%M"), pacific(T5[-1]).strftime("%d %H:%M")), ("18 00:00", "18 23:55"))
+
     def clock(i):
         m = i * 5; h = m // 60; mm = m % 60
         return f"{(h % 12) or 12}:{mm:02d} {'am' if h < 12 else 'pm'}"
@@ -70,7 +87,7 @@ def battpeak():
          "source": ("The mean of the hour's five-minute values, CAISO's grid; 2026 to 13 December. Source: California ISO (CAISO), Today's Outlook, "
                     "supply by fuel, batteries, via ERW (caiso_fuel_supply, caiso_fuel_supply_history)."),
          "rows": [{"label": y, "value": round(hr[y][1] / 1e3, 3), "display": f"{hr[y][1] / 1e3:.1f}", "tone": "cardinal" if y == "2026" else "ink", "tick": True,
-                   "name": f"{y}, from {(int(hr[y][0][11:13]) - (7 if '03-09' <= hr[y][0][5:10] <= '11-02' else 8)) % 24 % 12 or 12} pm on {MN[int(hr[y][0][5:7]) - 1]}"} for y in Y],
+                   "name": f"{y}, {hourname(hr[y][0])}"} for y in Y],
          "yMax": 14,
          "yTicks": [{"v": x, "label": f"{x} GW" if x == 12 else str(x)} for x in (0, 4, 8, 12)],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "GW in the year's highest hour:"},
@@ -88,7 +105,7 @@ def battpeak():
          "yTicks": [{"v": x, "label": f"{x} GW" if x == 10 else str(x)} for x in (-10, -5, 0, 5, 10)],
          "series": [{"name": "All batteries", "tone": "cardinal", "values": [round(d5[t] / 1e3, 3) for t in T5], "nameI": 60}],
          "ref": {"v": 0, "label": ""},
-         "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "GW given to the grid at"},
+         "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "GW (below 0: charging) at"},
          "notes": [{"i": 242, "dx": -8, "dy": -14, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["8:10 pm: 13.4 GW,", "the most at one moment"]}],
          "holdI": 242,
          "frames": 300,

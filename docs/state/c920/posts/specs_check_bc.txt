@@ -310,4 +310,6 @@ ok   battpeak: said: 13,441 MW at 8:10 pm on 18 August (03:10 UTC on 19 August),
 ok   battpeak: said: 12,681 MW in 2026's highest hour, from 7 pm on 19 August (02:00 UTC on 20 August); 18.4% above 2025's 10,707 (from 7 pm on 6 August); 54 times 2020's 234: said (12681, '2026-08-20T02:00:00Z', 18.4, 10707, '2025-08-07T02:00:00Z', 54, 234), figure (12681, '2026-08-20T02:00:00Z', 18.4, 10707, '2025-08-07T02:00:00Z', 54, 234)
 ok   battpeak: said: each year from 2020 above the year before: said True, figure True
 ok   battpeak: the day's axis, -12 to 14 GW, holds every value; the bars' 0 to 14 GW every bar: said (True, True, True), figure (True, True, True)
+ok   battpeak: California time: 2026's highest hour from 7 pm on 19 August, 2025's from 7 pm on 6 August, 2020's from 9 am on 16 December; the five-minute peak 8:10 pm on 18 August: said ('the hour from 7 pm on 19 Aug', 'the hour from 7 pm on 6 Aug', 'the hour from 9 am on 16 Dec', '20:10 18'), figure ('the hour from 7 pm on 19 Aug', 'the hour from 7 pm on 6 Aug', 'the hour from 9 am on 16 Dec', '20:10 18')
+ok   battpeak: the day's points are California's 18 August, midnight to 11:55 pm: said ('18 00:00', '18 23:55'), figure ('18 00:00', '18 23:55')
 ok   battpeak: bars 2020 to 2026, 2026 at row 6; the day's peak at point 242: said ('2020', '2026', '8:10 pm'), figure ('2020', '2026', '8:10 pm')

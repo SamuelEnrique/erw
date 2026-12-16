@@ -11,7 +11,7 @@
    "display": "0.2",
    "tone": "ink",
    "tick": true,
-   "name": "2020, from 9 pm on Dec"
+   "name": "2020, the hour from 9 am on 16 Dec"
   },
   {
    "label": "2021",
@@ -19,7 +19,7 @@
    "display": "1.4",
    "tone": "ink",
    "tick": true,
-   "name": "2021, from 7 pm on Aug"
+   "name": "2021, the hour from 7 pm on 17 Aug"
   },
   {
    "label": "2022",
@@ -27,7 +27,7 @@
    "display": "3.0",
    "tone": "ink",
    "tick": true,
-   "name": "2022, from 6 pm on Sep"
+   "name": "2022, the hour from 6 pm on 5 Sep"
   },
   {
    "label": "2023",
@@ -35,7 +35,7 @@
    "display": "4.8",
    "tone": "ink",
    "tick": true,
-   "name": "2023, from 6 pm on Sep"
+   "name": "2023, the hour from 6 pm on 24 Sep"
   },
   {
    "label": "2024",
@@ -43,7 +43,7 @@
    "display": "7.8",
    "tone": "ink",
    "tick": true,
-   "name": "2024, from 6 pm on Oct"
+   "name": "2024, the hour from 6 pm on 7 Oct"
   },
   {
    "label": "2025",
@@ -51,7 +51,7 @@
    "display": "10.7",
    "tone": "ink",
    "tick": true,
-   "name": "2025, from 7 pm on Aug"
+   "name": "2025, the hour from 7 pm on 6 Aug"
   },
   {
    "label": "2026",
@@ -59,7 +59,7 @@
    "display": "12.7",
    "tone": "cardinal",
    "tick": true,
-   "name": "2026, from 7 pm on Aug"
+   "name": "2026, the hour from 7 pm on 19 Aug"
   }
  ],
  "yMax": 14,
