@@ -36,6 +36,23 @@ def main():
     for site, d in S.items():
         nd = max(d); yb = f"{int(nd[:4]) - 1}{nd[4:]}"
         put("q401", f"af_{site}_newest", d[nd]); put("q401", f"af_{site}_year_before", d[yb]); put("q401", f"af_{site}_max", max(d.values()))
+    # q401, extended after round Y23 for the kept Blue Mesa line: Blue Mesa's (913) storage on the newest day's date (22 October) of
+    # every year held; the years held, the least and its year; and Blue Mesa's total release, the mean a day over the 365 or 366 days
+    # from 23 October to the newest day's date, the year to it and the year before
+    bm = S["913"]; md = max(bm)[5:]
+    BD = {int(k[:4]): v for k, v in bm.items() if k[5:] == md}
+    for y, v in BD.items():
+        put("q401", f"bm_{y}", v)
+    put("q401", "bm_years", len(BD)); put("q401", "bm_first_year", min(BD)); put("q401", "bm_least_year", min(BD, key=BD.get))
+    put("q401", "bm_years_more_than_newest", sum(1 for v in BD.values() if v > bm[max(bm)]))
+    RL = collections.defaultdict(list); ny_ = int(max(bm)[:4])
+    for r in rows("usbr_crsp_reservoirs_daily"):
+        if r["entity"] == "usbr_hydrodata:913" and r["variable"] == "total_release":
+            d_ = r["ts_utc"][:10]; ye = int(d_[:4]) if d_[5:] <= md else int(d_[:4]) + 1
+            if ye in (ny_, ny_ - 1):
+                RL[ye].append(float(r["value"]))
+    for ye, xs in RL.items():
+        put("q401", f"bm_release_mean_{ye}", sum(xs) / len(xs)); put("q401", f"bm_release_days_{ye}", len(xs))
     # q402: Alaska's generation by fuel, December and June of the newest year held; oil = distillate, waste oil and jet fuel
     A = collections.defaultdict(float)
     ny = max(r["ts_utc"][:4] for r in rows("aedg_alaska_generation_monthly"))
