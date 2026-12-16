@@ -156,13 +156,17 @@ q463 mw_gas_ne: route 2 6625.0  route 1 6625.0  equal
 q463 mw_switch: route 2 147098.79999999976  route 1 147098.8  equal
 q463 mw_switch_1h: route 2 91653.09999999996  route 1 91653.1  equal
 q463 mw_switch_1h_ne: route 2 3824.3  route 1 3824.3  equal
+q463 mw_switch_air: route 2 99831.09999999979  route 1 99831.1  equal
 q463 mw_switch_ne: route 2 6625.0  route 1 6625.0  equal
+q463 mw_switch_storage: route 2 69100.79999999993  route 1 69100.8  equal
 q463 n_gas: route 2 1820  route 1 1820  equal
 q463 n_gas_ne: route 2 97  route 1 97  equal
 q463 n_switch: route 2 1629  route 1 1629  equal
 q463 n_switch_1h: route 2 1255  route 1 1255  equal
 q463 n_switch_1h_ne: route 2 76  route 1 76  equal
+q463 n_switch_air: route 2 1050  route 1 1050  equal
 q463 n_switch_ne: route 2 97  route 1 97  equal
+q463 n_switch_storage: route 2 742  route 1 742  equal
 q464 coldest_hours: route 2 24  route 1 24  equal
 q464 coldest_mean: route 2 12587.510958333332  route 1 12587.510958333332  equal
 q464 coldest_temp: route 2 4.578  route 1 4.578  equal
@@ -390,4 +394,4 @@ q480 left_out_2026: route 2 193  route 1 193  equal
 q480 pairs_2026: route 2 157  route 1 157  equal
 q480 top_mwh_2025: route 2 26713683.0  route 1 26713683.0  equal
 q480 top_mwh_2026: route 2 27302904.5  route 1 27302904.5  equal
-392 figures recounted, 0 differ
+396 figures recounted, 0 differ

@@ -1,5 +1,5 @@
 # Chain 920, q468: What did a megawatt of battery earn in Texas's real-time market this year, against two years ago?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:07:22Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:08:28Z
 # Careful: The ERW's derived table of ERCOT's storage disclosures (60 days old when published): the battery fleet's market value at the hub average price, a MW of the month's highest day-ahead capacity, February to August 2026 (August to the 27th; no other month is held), and the day-ahead awards at their own prices. Not what any battery earned: real-time energy is valued at the hub, not at each battery's node, and contracts, tolls and settlement charges are left out. Refused against two years ago: not held.
 # ercot_storage_rt_monthly: Retrieved: 20261215T044059Z (UTC) by warehouse/derived/ercot_storage_realtime.py
 # ercot_storage_rt_monthly: Source: erw:ercot_storage_realtime ERW derived table (docs/methods/ercot_storage_realtime.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_storage_realtime.md

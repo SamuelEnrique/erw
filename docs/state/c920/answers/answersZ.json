@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T06:07:22Z",
+ "built": "2026-12-16T06:08:28Z",
  "tables": {
   "eia930_demand_weather": [
    "# Retrieved: 20261215T055950Z (UTC) by warehouse/derived/demand_weather.py",
@@ -999,7 +999,7 @@
    "id": "q463",
    "question": "How many of the country's gas power plants can switch to oil when gas runs short?",
    "status": "answered",
-   "sentence": "Of the 162 GW of gas generators in EIA's multifuel schedule, 147 GW (91%) report they can switch to oil, 92 GW within an hour; in New England all 6.6 GW of them can. Set against every gas plant: refused.",
+   "sentence": "Of the 162 GW of gas generators in EIA's multifuel schedule, 147 GW (91%) report they can switch to oil, 92 GW within an hour; in New England all 6.6 GW of them can. Of the switchers, 100 GW report air permit limits and 69 GW limits on the oil they can store. Set against every gas plant: refused.",
    "figures": {
     "n_gas": 1820,
     "mw_gas": 162097.9,
@@ -1013,6 +1013,10 @@
     "mw_switch_ne": 6625.0,
     "n_switch_1h_ne": 76,
     "mw_switch_1h_ne": 3824.3,
+    "n_switch_air": 1050,
+    "mw_switch_air": 99831.1,
+    "n_switch_storage": 742,
+    "mw_switch_storage": 69100.8,
     "switch_share": 90.74688814599078,
     "switch_1h_share": 56.54181824687428
    },
@@ -1076,6 +1080,26 @@
      "sum",
      "mw_switch_1h_ne",
      "switch_1h_ne"
+    ],
+    [
+     "count",
+     "n_switch_air",
+     "switch_air"
+    ],
+    [
+     "sum",
+     "mw_switch_air",
+     "switch_air"
+    ],
+    [
+     "count",
+     "n_switch_storage",
+     "switch_storage"
+    ],
+    [
+     "sum",
+     "mw_switch_storage",
+     "switch_storage"
     ],
     [
      "share",

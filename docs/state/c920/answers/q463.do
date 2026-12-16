@@ -51,9 +51,25 @@ display "n_switch_1h_ne = " %20.6f f11
 quietly summarize value if role == "switch_1h_ne"
 scalar f12 = r(sum)
 display "mw_switch_1h_ne = " %20.6f f12
-* f13 = switch_share; expected 90.74688814599078
-scalar f13 = f4/f2*100
-display "switch_share = " %20.6f f13
-* f14 = switch_1h_share; expected 56.54181824687428
-scalar f14 = f6/f2*100
-display "switch_1h_share = " %20.6f f14
+* f13 = n_switch_air; expected 1050.0
+quietly summarize value if role == "switch_air"
+scalar f13 = r(N)
+display "n_switch_air = " %20.6f f13
+* f14 = mw_switch_air; expected 99831.1
+quietly summarize value if role == "switch_air"
+scalar f14 = r(sum)
+display "mw_switch_air = " %20.6f f14
+* f15 = n_switch_storage; expected 742.0
+quietly summarize value if role == "switch_storage"
+scalar f15 = r(N)
+display "n_switch_storage = " %20.6f f15
+* f16 = mw_switch_storage; expected 69100.8
+quietly summarize value if role == "switch_storage"
+scalar f16 = r(sum)
+display "mw_switch_storage = " %20.6f f16
+* f17 = switch_share; expected 90.74688814599078
+scalar f17 = f4/f2*100
+display "switch_share = " %20.6f f17
+* f18 = switch_1h_share; expected 56.54181824687428
+scalar f18 = f6/f2*100
+display "switch_1h_share = " %20.6f f18

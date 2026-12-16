@@ -1,5 +1,5 @@
 # Chain 920, q480: Which two neighbouring grids sent each other the most power this year?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:07:22Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:08:28Z
 # Careful: The ERW's derived table of EIA-930 interchange between pairs of balancing authorities, by Eastern month (MWh, the mean of the two sides' reports where both report): January to November of 2025 and 2026 (December 2026 is not whole); for each pair and direction, the sum of the months that ran that way. A month whose two reports differ by more than a tenth of the larger is left out and counted (one side of FPL and SEC reported 430 million MWh in May 2026). Monthly sums net the hours within a month.
 # interchange_pair_monthly: Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py
 # interchange_pair_monthly: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md

@@ -1,5 +1,5 @@
 # Chain 920, q476: Which state cut its CO2 from energy the most since 2005, and did any rise?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:07:22Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:08:28Z
 # Careful: EIA's state energy-related CO2 emissions (tCO2), all sectors and all fuels, the 50 states and DC, 2005 and 2022 (the newest held). Emissions where the fuel is burned: a state that imports its power has its power plants' CO2 counted where they stand.
 # eia_co2_state_annual: Retrieved: 20261021T214754Z (UTC) by warehouse/connectors/eia_co2_state.py; 0 requests of 17
 # eia_co2_state_annual: Source: eia:co2-emissions/co2-emissions-aggregates U.S. Energy Information Administration, State Energy-Related Carbon Dioxide Emissions (API v2, route co2-emissions/co2-emissions-aggregates), https://www.eia.gov/environment/emissions/state/

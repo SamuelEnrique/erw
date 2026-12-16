@@ -1,5 +1,5 @@
 # Chain 920, q467: And the grid of the central plains (the Southwest Power Pool)?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:07:21Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:08:28Z
 # Careful: SPP's day-ahead operating reserve clearing prices (USD for a MW held for an hour), the SPP system rows, the mean of the hours of 1 January to 3 October (UTC days) of 2025 and 2026: regulation up and down, spinning and supplemental reserve. Refused against three years ago: the table begins on 1 September 2024 and ends on 3 October 2026.
 # spp_as_prices: Retrieved: 20261004T040948Z (UTC) by warehouse/connectors/spp_as_prices.py
 # spp_as_prices: Source: spp:DA-MCP SPP, Day-Ahead Market Clearing Prices (MCP) for operating reserve, https://portal.spp.org/pages/da-mcp

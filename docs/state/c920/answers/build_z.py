@@ -124,7 +124,8 @@ def main():
 
     # ---------------- q463: gas plants that can burn oil
     T3 = "eia860_multifuel_generators"
-    mf = read(T3, usecols=["entity_id", "name", "status", "capacity_mw", "x_energy_source_1", "x_switch_between_oil_and_natural_gas", "x_time_to_switch_from_gas_to_oil", "x_state"])
+    mf = read(T3, usecols=["entity_id", "name", "status", "capacity_mw", "x_energy_source_1", "x_switch_between_oil_and_natural_gas", "x_time_to_switch_from_gas_to_oil", "x_state",
+                           "x_air_permit_limits", "x_storage_limits"])
     mf = mf[(mf.status == "operating") & (mf.x_energy_source_1 == "NG")]
     rows = []
     NE = {"CT", "MA", "ME", "NH", "RI", "VT"}
@@ -133,6 +134,10 @@ def main():
         ks = ["gas"]
         if r.x_switch_between_oil_and_natural_gas == "Y":
             ks.append("switch")
+            if r.x_air_permit_limits == "Y":
+                ks.append("switch_air")
+            if r.x_storage_limits == "Y":
+                ks.append("switch_storage")
             if r.x_time_to_switch_from_gas_to_oil == "1H":
                 ks.append("switch_1h")
         if r.x_state in NE:
@@ -140,7 +145,7 @@ def main():
         for k in ks:
             rows.append(row(T3, r.entity_id, "capacity_mw", "", cap, k, f"{r.name}, {r.x_state}"))
     spec = []
-    for k in ("gas", "switch", "switch_1h", "gas_ne", "switch_ne", "switch_1h_ne"):
+    for k in ("gas", "switch", "switch_1h", "gas_ne", "switch_ne", "switch_1h_ne", "switch_air", "switch_storage"):
         spec += [["count", f"n_{k}", k], ["sum", f"mw_{k}", k]]
     spec += [["share", "switch_share", "mw_switch", "mw_gas"], ["share", "switch_1h_share", "mw_switch_1h", "mw_gas"]]
     f = answer("q463", "How many of the country's gas power plants can switch to oil when gas runs short?", "", spec, rows, [T3],
@@ -150,7 +155,8 @@ def main():
                "permits can stop it.")
     assert f["mw_switch_ne"] == f["mw_gas_ne"]
     A["q463"]["sentence"] = (f"Of the {f['mw_gas'] / 1e3:,.0f} GW of gas generators in EIA's multifuel schedule, {f['mw_switch'] / 1e3:,.0f} GW ({f['switch_share']:.0f}%) report they can switch "
-                             f"to oil, {f['mw_switch_1h'] / 1e3:,.0f} GW within an hour; in New England all {f['mw_gas_ne'] / 1e3:.1f} GW of them can. Set against every gas plant: refused.")
+                             f"to oil, {f['mw_switch_1h'] / 1e3:,.0f} GW within an hour; in New England all {f['mw_gas_ne'] / 1e3:.1f} GW of them can. Of the switchers, {f['mw_switch_air'] / 1e3:,.0f} GW report "
+                             f"air permit limits and {f['mw_switch_storage'] / 1e3:,.0f} GW limits on the oil they can store. Set against every gas plant: refused.")
 
     # ---------------- q464: plants out of service in the cold
     T4 = "generation_outages_hourly"

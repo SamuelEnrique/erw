@@ -1,5 +1,5 @@
 # Chain 920, q474: How much new gas pipeline capacity came into service this year, against last year?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:07:22Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:08:28Z
 # Careful: EIA's natural gas pipeline projects tracker (August 2026): projects marked completed, by the year of their completion date (else their year in service), 2023 to 2026: count, capacity (million cubic feet a day, where given) and miles (where given). 2026 is to the tracker's August and is not set against a whole year. Capacity of expansions and new lines alike: a project's capacity is not all new pipe.
 # eia_gas_pipeline_projects: Retrieved: 20261023T071304Z (UTC) by warehouse/connectors/eia_gas_pipeline_projects.py
 # eia_gas_pipeline_projects: Source: eia:naturalgas:pipeline_projects U.S. Energy Information Administration, natural gas pipeline projects, https://www.eia.gov/naturalgas/data.php
