@@ -1,0 +1,7 @@
+[{"key": "rc01", "question": "How many MW of natural gas combined-cycle capacity began operating in the US in 2025, and in which states?"},
+ {"key": "ct", "question": "Which three states added the most gas peaker capacity in 2025?"},
+ {"key": "ccnow", "question": "Which five states have the most combined-cycle capacity operating?"},
+ {"key": "two", "question": "Which states have the most combined-cycle and combustion turbine capacity?"},
+ {"key": "gasall", "question": "Which five states have the most natural gas capacity operating?"},
+ {"key": "coal", "question": "Which three states have the most coal capacity operating?"},
+ {"key": "techcc", "question": "How many MW of natural gas combined-cycle capacity is operating in the US?"}]
