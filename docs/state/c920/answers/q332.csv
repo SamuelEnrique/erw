@@ -1,0 +1,67 @@
+# Chain 920, q332: How much natural gas do the pipelines burn just to move the country's gas?
+# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:48:36Z
+# Careful: Refused as asked: no table of the warehouse holds the gas the pipelines burn apart. eia_gas_consumption_state_monthly holds the country's total and four sectors (homes, businesses, industry, power plants); what is left of the total after the four, given here for 2025, is the gas burned in the fields (lease fuel), in processing plants, by the pipelines and distribution systems, and as vehicle fuel, together. MMcf.
+# eia_gas_consumption_state_monthly: Retrieved: 20261021T202219Z (UTC) by warehouse/connectors/eia_gas_consumption_state.py; 0 requests of 30
+# eia_gas_consumption_state_monthly: Source: eia:natural-gas/cons/sum U.S. Energy Information Administration, Natural Gas Monthly, consumption by state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/monthly/
+# eia_gas_consumption_state_monthly: File holds 63420 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-01-01T00:00:00Z,3921586.0,total,2025-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-02-01T00:00:00Z,3232380.0,total,2025-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-03-01T00:00:00Z,2752029.0,total,2025-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-04-01T00:00:00Z,2376688.0,total,2025-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-05-01T00:00:00Z,2309890.0,total,2025-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-06-01T00:00:00Z,2417597.0,total,2025-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-07-01T00:00:00Z,2719968.0,total,2025-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-08-01T00:00:00Z,2639655.0,total,2025-08
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-09-01T00:00:00Z,2424022.0,total,2025-09
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-10-01T00:00:00Z,2443238.0,total,2025-10
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-11-01T00:00:00Z,2780954.0,total,2025-11
+eia_gas_consumption_state_monthly,eia_gas_consumption:VC0:NUS,consumption_total,2025-12-01T00:00:00Z,3497693.0,total,2025-12
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-01-01T00:00:00Z,1036216.0,residential,2025-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-02-01T00:00:00Z,795645.0,residential,2025-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-03-01T00:00:00Z,527628.0,residential,2025-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-04-01T00:00:00Z,325383.0,residential,2025-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-05-01T00:00:00Z,189284.0,residential,2025-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-06-01T00:00:00Z,130009.0,residential,2025-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-07-01T00:00:00Z,110844.0,residential,2025-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-08-01T00:00:00Z,104398.0,residential,2025-08
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-09-01T00:00:00Z,112441.0,residential,2025-09
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-10-01T00:00:00Z,216066.0,residential,2025-10
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-11-01T00:00:00Z,470346.0,residential,2025-11
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-12-01T00:00:00Z,824311.0,residential,2025-12
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-01-01T00:00:00Z,609069.0,commercial,2025-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-02-01T00:00:00Z,492020.0,commercial,2025-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-03-01T00:00:00Z,365040.0,commercial,2025-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-04-01T00:00:00Z,261327.0,commercial,2025-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-05-01T00:00:00Z,191007.0,commercial,2025-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-06-01T00:00:00Z,155704.0,commercial,2025-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-07-01T00:00:00Z,153232.0,commercial,2025-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-08-01T00:00:00Z,151465.0,commercial,2025-08
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-09-01T00:00:00Z,153968.0,commercial,2025-09
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-10-01T00:00:00Z,226228.0,commercial,2025-10
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-11-01T00:00:00Z,340154.0,commercial,2025-11
+eia_gas_consumption_state_monthly,eia_gas_consumption:VCS:NUS,consumption_commercial,2025-12-01T00:00:00Z,506442.0,commercial,2025-12
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-01-01T00:00:00Z,828708.0,industrial,2025-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-02-01T00:00:00Z,732153.0,industrial,2025-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-03-01T00:00:00Z,745624.0,industrial,2025-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-04-01T00:00:00Z,697337.0,industrial,2025-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-05-01T00:00:00Z,691962.0,industrial,2025-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-06-01T00:00:00Z,655451.0,industrial,2025-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-07-01T00:00:00Z,678437.0,industrial,2025-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-08-01T00:00:00Z,692685.0,industrial,2025-08
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-09-01T00:00:00Z,669086.0,industrial,2025-09
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-10-01T00:00:00Z,693260.0,industrial,2025-10
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-11-01T00:00:00Z,740522.0,industrial,2025-11
+eia_gas_consumption_state_monthly,eia_gas_consumption:VIN:NUS,consumption_industrial,2025-12-01T00:00:00Z,800868.0,industrial,2025-12
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-01-01T00:00:00Z,1124945.0,electric_power,2025-01
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-02-01T00:00:00Z,931879.0,electric_power,2025-02
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-03-01T00:00:00Z,830485.0,electric_power,2025-03
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-04-01T00:00:00Z,830132.0,electric_power,2025-04
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-05-01T00:00:00Z,972309.0,electric_power,2025-05
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-06-01T00:00:00Z,1211356.0,electric_power,2025-06
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-07-01T00:00:00Z,1493789.0,electric_power,2025-07
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-08-01T00:00:00Z,1409494.0,electric_power,2025-08
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-09-01T00:00:00Z,1221271.0,electric_power,2025-09
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-10-01T00:00:00Z,1035432.0,electric_power,2025-10
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-11-01T00:00:00Z,946039.0,electric_power,2025-11
+eia_gas_consumption_state_monthly,eia_gas_consumption:VEU:NUS,consumption_electric_power,2025-12-01T00:00:00Z,1047134.0,electric_power,2025-12
