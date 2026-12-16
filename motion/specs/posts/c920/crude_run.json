@@ -51,8 +51,7 @@
   }
  ],
  "runYMin": 0,
- "yMax": 75,
- "noBand": true,
+ "yMax": 66,
  "yTicks": [
   {
    "v": 0,

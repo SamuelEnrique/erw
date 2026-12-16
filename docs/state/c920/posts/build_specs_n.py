@@ -146,7 +146,7 @@ def xmas():
          "yMax": 15, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "million megawatt-hours used by\nthe lower 48 states, December 2025, on"},
          "notes": [{"i": 1, "text": ["more than", "Christmas Day in", "6 of the last 7 years"], "dy": -60, "tone": "cardinal"}],
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, yMax=13.6)},
          "facts": {"question": "q226", "ordinary": med, "eve": day[24], "day": day[25]}})
     xs = [f"{d} Dec" for d in range(1, 32)]
     vals = [round(day[d] / 1e6, 4) for d in range(1, 32)]
@@ -187,7 +187,7 @@ def crude():
          "title": "Where the crude oil the US imports comes from: Canada against the Persian Gulf, 2001 to 2026",
          "titleLines": 3, "source": src,
          "x": [str(y) for y in yrs], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(yrs) if y in (2001, 2009, 2017, 2026)],
-         "runYMin": 0, "yMax": 75, "noBand": True,
+         "runYMin": 0, "yMax": 66,
          "yTicks": [{"v": 0, "label": "0"}, {"v": 50, "label": "50%"}],
          "series": [{"name": "Canada", "tone": "cardinal", "values": [round(x, 3) for x in ca], "nameI": yrs.index(2020)}, {"name": "Persian Gulf", "tone": "ink", "values": [round(x, 3) for x in pg], "nameI": yrs.index(2020)}],
          "notes": [{"i": yrs.index(cross), "series": 0, "text": [f"Canada passes", f"the Gulf, {cross}"], "anchor": "right", "dx": -10, "dy": -60, "tone": "ink"}],
@@ -195,17 +195,18 @@ def crude():
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.2)},
          "facts": {"question": "q232", "canada": dict(zip(yrs, [round(x, 3) for x in ca])), "gulf": dict(zip(yrs, [round(x, 3) for x in pg]))}})
     put({"id": "crude_bars", "kind": "bars",
-         "title": "Where the crude oil the US imported came from, January to September 2026",
+         "title": "The Persian Gulf's and Canada's shares of the crude oil the US imported, 2001 and 2026",
          "titleLines": 3, "source": src,
-         "rows": [{"label": "Mexico", "value": round(mx, 3), "display": f"{mx:.0f}%", "tone": "mark", "tick": True, "name": "from Mexico"},
-                  {"label": "Persian Gulf", "value": round(pg[-1], 3), "display": f"{pg[-1]:.0f}%", "tone": "ink", "tick": True, "name": "from the Persian Gulf"},
-                  {"label": "all others", "value": round(rest, 3), "display": f"{rest:.0f}%", "tone": "mark", "tick": True, "name": "from every other country"},
-                  {"label": "Canada", "value": round(ca[-1], 3), "display": f"{ca[-1]:.0f}%", "tone": "cardinal", "tick": True, "name": "from Canada"}],
-         "yMax": 70, "tickerIn": True, "yTicks": [{"v": 0, "label": "0"}],
-         "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of the crude oil the US imported,\nJanuary to September 2026,"},
-         "notes": [{"i": 1, "text": ["of which", f"Saudi Arabia {sa:.0f}%"], "dy": -50, "tone": "ink"}],
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3)},
-         "facts": {"question": "q232", "shares_2026": {"Canada": round(ca[-1], 3), "Persian Gulf": round(pg[-1], 3), "Mexico": round(mx, 3), "others": round(rest, 3)}}})
+         "rows": [{"label": "Gulf, 2001", "value": round(pg[0], 3), "display": f"{pg[0]:.0f}%", "tone": "ink", "tick": True, "name": "from the Persian Gulf in 2001"},
+                  {"label": "Canada, 2001", "value": round(ca[0], 3), "display": f"{ca[0]:.0f}%", "tone": "cardinal", "tick": True, "name": "from Canada in 2001"},
+                  {"label": "Gulf, 2026", "value": round(pg[-1], 3), "display": f"{pg[-1]:.0f}%", "tone": "ink", "tick": True, "name": "from the Persian Gulf in 2026"},
+                  {"label": "Canada, 2026", "value": round(ca[-1], 3), "display": f"{ca[-1]:.0f}%", "tone": "cardinal", "tick": True, "name": "from Canada in 2026"}],
+         "yMax": 66, "tickerIn": True, "lead": 1, "yTicks": [{"v": 0, "label": "0"}],
+         "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of US crude oil imports,\nJanuary to September, came"},
+         "notes": [],
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.4, yMax=64.5)},
+         "facts": {"question": "q232", "shares": {"Persian Gulf 2001": round(pg[0], 3), "Canada 2001": round(ca[0], 3), "Persian Gulf 2026": round(pg[-1], 3), "Canada 2026": round(ca[-1], 3)},
+                   "also_2026": {"Mexico": round(mx, 3), "Saudi Arabia": round(sa, 3), "others": round(rest, 3)}}})
 
 
 def main():
