@@ -272,3 +272,38 @@ def card(rows, meta, n):      # noqa: F811
                                                                           "holds is the one above, and later reports are not in it. ",
                                                                           f"The warehouse holds {meta['held_reports']} reports with both figures. "))
     return out
+
+
+# chain 910 (session 23180, the sixteenth thirty's rf03, a data center developer's "How many MW of large load had ERCOT approved to energize in
+# its earliest report held, against its latest?", given the latest alone). The earliest report held (earliest, first or oldest) is set
+# against the latest, as two reports named are: the approved MW of each and the change between them, the change being new approvals less any
+# taken off the list
+EARLIEST_180 = re.compile(r"\b(?:earliest|first|oldest)\b(?: \w+){0,3} (?:report|update|filing)s?\b|\b(?:report|update|filing)s? (?:\w+ ){0,3}"
+                          r"(?:earliest|first|oldest)\b", re.IGNORECASE)
+_compute_180 = compute
+_card_180 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = question or ""
+    if not EARLIEST_180.search(q) or re.search(r"\b(?:19|20)\d\d\b", q):
+        return _compute_180(in_dir, question)
+    rows, meta = _compute_180(in_dir, EARLIEST_180.sub(" report ", q))
+    if len(rows) < 2:
+        raise NoData("the table holds one report of ERCOT's with both figures; this answer sets the earliest against the latest")
+    meta.update({"growth_asked": True, "mw_asked": False, "running_year": False, "earliest": True, "held_reports": len(rows),
+                 "asks": "How much did the MW of large load ERCOT had approved to energize change between its earliest report held and its latest?"})
+    return [rows[0], rows[-1]], meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_180(rows, meta, n)
+    if not meta.get("earliest"):
+        return out
+    out["subtitle"] = out["subtitle"].replace(f"in the report of {n['earlier_report']}", f"in the report of {n['earlier_report']}, the earliest it holds", 1)
+    out["why"] = (f"The two reports are the earliest and the latest the warehouse holds with both figures, {n['earlier_report']} and "
+                  f"{n['latest_report']}, of the {meta['held_reports']} it holds. ERCOT's report gives the total MW approved to energize, not each load, "
+                  "so the change is the loads newly approved less any taken off the list between the two reports. "
+                  + out["why"].replace(f"The warehouse holds {n['reports']} reports with both figures; the last it holds is the one above, and later "
+                                       "reports are not in it. ", ""))
+    return out
