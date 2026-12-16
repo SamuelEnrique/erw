@@ -247,6 +247,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 13:16 Gate AA still in its suite (run 49799755139).
 - 13:22 **Landing AA landed:** merge `ef34c4a92` (run 49799755139, checks passed 13:16), Vercel success 13:21:53; after snapshot c900-after-land31 against c900-before-land31: 29 pages, 0 differences (expected). C920-22 marked landed on `wip/c900-land32` (landing AB, cut from AA's merge). `erw-land3` removed again.
 - 14:07 **GitHub's daily of 16 December:** the 06:50 UTC `schedule` run (49738304636) refreshed, success, 06:50 to 11:12, its commit, package tests and health steps all success; the 14:00 dispatch (49814011730) skipped by the once gate as meant (refresh skipped, note-skip success). No row waiting; chain 920 renders Y15 to Y19. Next: the data machine's 17:00 UTC run.
+- 14:37 No row waiting; the row watch re-armed.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
