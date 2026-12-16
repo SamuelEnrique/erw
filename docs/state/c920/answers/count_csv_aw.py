@@ -389,6 +389,20 @@ def q939():
     put("q939", "low_region", nm[low]); put("q939", "low_change_pct", ch[low][2])
     put("q939", "us_2026", ch["5-0"][0]); put("q939", "us_2030", ch["5-0"][1]); put("q939", "us_change_pct", ch["5-0"][2])
     put("q939", "rising_regions", sum(ch[g][2] > 0 for g in reg))
+    # extended after round Y47 (kept as Y41): each year for the Texas region and the US; the price by service category; the gas price
+    for g, tag in (("5-1", "tre"), ("5-0", "us")):
+        for k in sorted(v):
+            if k[0] == g and k[1].endswith(node):
+                put("q939", f"{tag}_all_{k[2]}", v[k][0])
+        for cat in ("Generation", "Transmission", "Distribution"):
+            kk = [k for k in v if k[0] == g and k[1].endswith("Electricity : Prices by Service Category : " + cat)]
+            for y in ("2026", "2030"):
+                put("q939", f"{tag}_{cat.lower()}_{y}", [v[k][0] for k in kk if k[2] == y][0])
+            put("q939", f"{tag}_{cat.lower()}_change", R2["q939"][f"{tag}_{cat.lower()}_2030"] - R2["q939"][f"{tag}_{cat.lower()}_2026"])
+        kk = [k for k in v if k[0] == g and k[1].endswith("Electricity : Fuel Prices : Natural Gas")]
+        for y in ("2026", "2030"):
+            put("q939", f"{tag}_gas_{y}", [v[k][0] for k in kk if k[2] == y][0])
+    put("q939", "tre_all_change", R2["q939"]["top_2030"] - R2["q939"]["top_2026"])
 
 
 def q940():
