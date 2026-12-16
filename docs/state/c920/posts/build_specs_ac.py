@@ -70,14 +70,14 @@ def salt():
          "title": "Share of the natural gas drawn from US storage that came from salt caverns, 1994 to 2025",
          "titleLines": 3, "source": src,
          "x": [str(y) for y in ys], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(ys) if y in (1994, 2002, 2010, 2018, 2025)],
-         "yMax": 30, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20"}, {"v": 30, "label": "30%"}],
+         "yMax": 26, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20%"}],
          "series": [{"name": "", "tone": "cardinal", "values": [round(SH[y], 4) for y in ys]}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of the gas drawn from\nstorage came from salt"},
          "endWords": ["2025: 24%, the most of 32 years;", f"salt held {round(min(HS.values()))}% to {round(max(HS.values()))}% of the gas stored"],
          "endAt": {"px": 0.97, "py": 0.82},
-         "notes": [{"i": ys.index(y), "text": [f"{y}: {SH[y]:.0f}%"], "dx": 0, "dy": -60, "anchor": "center", "tone": "ink", "series": 0} for y in (2016,)],
+         "notes": [{"i": ys.index(y), "text": [f"{y}: {SH[y]:.0f}%"], "dx": -20, "dy": -50, "anchor": "end", "tone": "ink", "series": 0} for y in (2016,)],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": {"scale": 1.08}},
          "facts": {"question": "q523", "salt_share_of_withdrawals_pct": {str(y): SH[y] for y in ys}}})
     put({"id": "salt_bars", "kind": "bars",
          "title": "Salt caverns' share of the natural gas in US storage, and of the gas drawn out, 2025",
@@ -86,10 +86,10 @@ def salt():
                     "Working gas held: the average of salt's share at the twelve month ends of 2025. Drawn out: the year's withdrawals."),
          "rows": [{"label": "Gas held in storage", "value": round(mean, 4), "display": f"{mean:.0f}%", "tone": "ink", "tick": True, "name": "Gas held in storage"},
                   {"label": "Gas drawn out", "value": round(SH[2025], 4), "display": f"{SH[2025]:.0f}%", "tone": "cardinal", "tick": True, "name": "Gas drawn out"}],
-         "yMax": 30, "yTicks": [{"v": 0, "label": "0"}],
+         "yMax": 25, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "salt caverns' share,\n2025:"},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True), "x": {"tickerIn": True, "scale": 1.08}},
          "facts": {"question": "q523", "held_mean_pct_2025": mean, "drawn_pct_2025": SH[2025]}})
 
 
@@ -114,24 +114,24 @@ def pvcost():
          "title": "Estimated cost of power from big US solar farms, by the year they began running, 2010 to 2024",
          "titleLines": 3, "source": src,
          "x": [str(y) for y in ys], "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(ys) if y in (2010, 2014, 2018, 2021, 2024)],
-         "yMax": 400, "yTicks": [{"v": 0, "label": "0"}, {"v": 100, "label": "100"}, {"v": 200, "label": "200"}, {"v": 300, "label": "300"}, {"v": 400, "label": "$400"}],
+         "yMax": 340, "yTicks": [{"v": 0, "label": "0"}, {"v": 100, "label": "100"}, {"v": 200, "label": "$200"}],
          "series": [{"name": "", "tone": "cardinal", "values": [round(M[y], 4) for y in ys]}],
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a MWh, the median farm,\nbefore tax credits"},
          "endWords": ["2024: $60, up from", "$50 for farms of 2021"],
          "endAt": {"px": 0.97, "py": 0.3},
          "notes": [{"i": ys.index(y), "text": [f"{y}: ${M[y]:.0f}"], "dx": 0, "dy": -60, "anchor": "center", "tone": "ink", "series": 0} for y in (2014, 2021)],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": {"scale": 1.08}},
          "facts": {"question": "q531", "lcoe_median_2024usd": {str(y): M[y] for y in ys}, "projects": {str(y): len(LC[y]) for y in ys}}})
     put({"id": "pvcost_bars", "kind": "bars",
          "title": "Estimated cost of power from big US solar farms that began running in 2014, 2021 and 2024",
          "titleLines": 3, "source": src,
          "rows": [{"label": str(y), "value": round(M[y], 4), "display": f"${M[y]:.0f}", "tone": "cardinal" if y == 2024 else "ink", "tick": True, "name": str(y)}
                   for y in (2014, 2021, 2024)],
-         "yMax": 150, "yTicks": [{"v": 0, "label": "0"}],
+         "yMax": 140, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a MWh, the median farm\nbegun in"},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True), "x": {"tickerIn": True, "scale": 1.08}},
          "facts": {"question": "q531", "lcoe_median_2024usd": {str(y): M[y] for y in (2014, 2021, 2024)}}})
 
 

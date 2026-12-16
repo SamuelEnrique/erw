@@ -1,0 +1,41 @@
+PASS salt_run_x.mp4  idle 0.5 s  final hold 1.5 s  empty 22%  front load 26%
+     ####........
+     ###########.
+     ###########.
+     #########...
+     #######.....
+     .......#####
+     ##.....#####
+     ############
+     ############
+     ############
+     ############
+     ###########.
+PASS salt_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 12%
+     ####........
+     ###########.
+     ###########.
+     ###########.
+     .###..#####.
+     .####.#####.
+     .####.#####.
+     .##########.
+     .##########.
+     .##########.
+     ############
+     ###########.
+PASS pvcost_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 23%  front load 34%
+     ####........
+     ###########.
+     ###########.
+     ###########.
+     ####........
+     ######......
+     ####........
+     ############
+     ############
+     ############
+     ############
+     ############
+3 films read, 3 pass, 0 fail
+pvcost_run_x.mp4 (not offered: last frame 28% and 30% empty in two tries; the upper right above a falling line is the data's own shape)
