@@ -1,5 +1,5 @@
 # Chain 920, q817: On New Year's Day 2026, how much of the nuclear fleet's capacity was out, against the year's median day?
-# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:28:12Z
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:33:23Z
 # Careful: EIA's daily nuclear outages by plant: the sum of the MW out over the sum of capacity, each day; New Year's Day 2026 against the median day of 2026 held (to 21 October) and of 2025.
 # eia_nuclear_outages_facility_daily: Retrieved: 20261021T205458Z (UTC) by warehouse/connectors/eia_nuclear_outages_facility.py; 0 requests of 98
 # eia_nuclear_outages_facility_daily: Source: eia:nuclear-outages/facility-nuclear-outages U.S. Energy Information Administration, Status of U.S. Nuclear Outages (API v2), https://www.eia.gov/nuclear/outages/

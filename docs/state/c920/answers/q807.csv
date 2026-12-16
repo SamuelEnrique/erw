@@ -1,5 +1,5 @@
 # Chain 920, q807: Did the extra that Texas pays for power in its peak hours rise or fall in 2026?
-# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:28:12Z
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:33:23Z
 # Careful: The ERW's peak premium table, ERCOT's hub average (HB_HUBAVG), real-time: the mean price of the peak block (16:00 to 21:00 local) less the mean of all intervals, USD/MWh, year to date (1 January to the local day and time of the last interval held, 15 December), so 2026 is set against the same span of every year from 2015.
 # ercot_peak_premium_annual: Retrieved: 20261215T175752Z (UTC) by warehouse/derived/ercot_peak_premium.py
 # ercot_peak_premium_annual: Source: erw:ercot_peak_premium ERW derived metrics, ERCOT peak premium method (docs/methods/ercot_peak_premium.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_peak_premium.md
@@ -17,3 +17,27 @@ ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2023-0
 ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2024-01-01T00:00:00Z,24.903197999999996,ytd_extra,2024
 ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2025-01-01T00:00:00Z,16.087717999999995,ytd_extra,2025
 ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2026-01-01T00:00:00Z,13.357293000000002,ytd_extra,2026
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2015-01-01T00:00:00Z,3.599999999999998,ytd_median_extra,2015
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2015-01-01T00:00:00Z,5.0,ytd_n_scarcity,2015
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2016-01-01T00:00:00Z,3.585000000000001,ytd_median_extra,2016
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2016-01-01T00:00:00Z,1.0,ytd_n_scarcity,2016
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2017-01-01T00:00:00Z,3.674999999999997,ytd_median_extra,2017
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2017-01-01T00:00:00Z,1.0,ytd_n_scarcity,2017
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2018-01-01T00:00:00Z,6.75,ytd_median_extra,2018
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2018-01-01T00:00:00Z,42.0,ytd_n_scarcity,2018
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2019-01-01T00:00:00Z,4.204999999999998,ytd_median_extra,2019
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2019-01-01T00:00:00Z,105.0,ytd_n_scarcity,2019
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2020-01-01T00:00:00Z,2.84,ytd_median_extra,2020
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2020-01-01T00:00:00Z,20.0,ytd_n_scarcity,2020
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2021-01-01T00:00:00Z,7.8799999999999955,ytd_median_extra,2021
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2021-01-01T00:00:00Z,645.0,ytd_n_scarcity,2021
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2022-01-01T00:00:00Z,15.330000000000005,ytd_median_extra,2022
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2022-01-01T00:00:00Z,120.0,ytd_n_scarcity,2022
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2023-01-01T00:00:00Z,7.055,ytd_median_extra,2023
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2023-01-01T00:00:00Z,236.0,ytd_n_scarcity,2023
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2024-01-01T00:00:00Z,7.75,ytd_median_extra,2024
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2024-01-01T00:00:00Z,32.0,ytd_n_scarcity,2024
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2025-01-01T00:00:00Z,11.815000000000001,ytd_median_extra,2025
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2025-01-01T00:00:00Z,9.0,ytd_n_scarcity,2025
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_median_less_ytd_all_median,2026-01-01T00:00:00Z,8.945,ytd_median_extra,2026
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_n_scarcity,2026-01-01T00:00:00Z,4.0,ytd_n_scarcity,2026

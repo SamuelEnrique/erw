@@ -1,5 +1,5 @@
 # Chain 920, q813: Which region of Great Britain cut its electricity use the most since the earliest year held?
-# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:28:12Z
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:33:23Z
 # Careful: DESNZ's subnational electricity consumption, all meters (consumption_total, MWh), 2005 (the earliest year held) against 2024. Scotland's and Great Britain's series include the unallocated consumption from 2015 and not before: the nine regions of England and Wales are compared from 2005; Scotland and Great Britain from 2015 only.
 # desnz_gb_regional_consumption_annual: Retrieved: 20261025T130818Z (UTC) by warehouse/connectors/desnz_subnational_consumption.py; the workbook retrieved 2026-10-25T13:03:48Z; last modified 2025-12-17T08:49:20Z
 # desnz_gb_regional_consumption_annual: Source: desnz:subnational_electricity_consumption_2005_2024 Department for Energy Security and Net Zero, Subnational electricity consumption statistics, 2005 to 2024

@@ -1,5 +1,5 @@
 # Chain 920, q819: In Texas's newest plan of capacity for the winter, how much comes from batteries, against gas?
-# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:28:12Z
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:33:23Z
 # Careful: ERCOT's Capacity, Demand and Reserves report of December 2025 (the one held): each unit's capability counted for winter 2026/27 (x_winter_2026_2027, MW), summed by ERCOT's fuel; installed capacity beside it.
 # ercot_cdr_units: Retrieved: 20261023T033049Z (UTC) by warehouse/connectors/ercot_cdr_units.py (the workbook as saved: 2026-10-23T01:40:30Z)
 # ercot_cdr_units: Source: ercot:cdr:unit_details Electric Reliability Council of Texas (ERCOT), Capacity, Demand and Reserves Report, Unit Details, https://www.ercot.com/gridinfo/resource
@@ -19,3 +19,11 @@ ercot_cdr_units,ercot_cdr:MWH,winter_2026_2027_mw,2026-12-01T00:00:00Z,1220.0,wi
 ercot_cdr_units,ercot_cdr:HYDRO,winter_2026_2027_mw,2026-12-01T00:00:00Z,568.7,winter,HYDRO
 ercot_cdr_units,ercot_cdr:DIESEL,winter_2026_2027_mw,2026-12-01T00:00:00Z,353.8,winter,DIESEL
 ercot_cdr_units,ercot_cdr:BIOMASS,winter_2026_2027_mw,2026-12-01T00:00:00Z,130.79999999999998,winter,BIOMASS
+ercot_cdr_units,ercot_cdr:STORAGE:operating,installed_mw,2026-12-01T00:00:00Z,15592.57,installed,STORAGE operating
+ercot_cdr_units,ercot_cdr:STORAGE:operating,winter_2026_2027_mw,2026-12-01T00:00:00Z,15333.2,winter_counted,STORAGE operating
+ercot_cdr_units,ercot_cdr:STORAGE:planned,installed_mw,2026-12-01T00:00:00Z,22965.85,installed,STORAGE planned
+ercot_cdr_units,ercot_cdr:STORAGE:planned,winter_2026_2027_mw,2026-12-01T00:00:00Z,8751.99,winter_counted,STORAGE planned
+ercot_cdr_units,ercot_cdr:GAS:operating,installed_mw,2026-12-01T00:00:00Z,57828.28,installed,GAS operating
+ercot_cdr_units,ercot_cdr:GAS:operating,winter_2026_2027_mw,2026-12-01T00:00:00Z,53662.8,winter_counted,GAS operating
+ercot_cdr_units,ercot_cdr:GAS:planned,installed_mw,2026-12-01T00:00:00Z,3395.99,installed,GAS planned
+ercot_cdr_units,ercot_cdr:GAS:planned,winter_2026_2027_mw,2026-12-01T00:00:00Z,1163.2,winter_counted,GAS planned

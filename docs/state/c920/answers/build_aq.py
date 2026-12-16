@@ -246,7 +246,7 @@ def main():
     # ---------------- q807
     T = "ercot_peak_premium_annual"
     pp_ = read(T, usecols=["entity", "variable", "ts_utc", "value"])
-    pp_ = pp_[(pp_.entity == "ercot:HB_HUBAVG") & pp_.variable.isin(["ytd_peak_mean", "ytd_all_mean", "peak_mean", "all_mean"]) & pp_.value.notna()].copy()
+    pp_ = pp_[(pp_.entity == "ercot:HB_HUBAVG") & pp_.variable.isin(["ytd_peak_mean", "ytd_all_mean", "peak_mean", "all_mean", "ytd_peak_median", "ytd_all_median", "ytd_n_scarcity"]) & pp_.value.notna()].copy()
     pp_["y"] = pp_.ts_utc.str[:4].astype(int); v = pp_.set_index(["variable", "y"]).value; ys = sorted(pp_.y.unique())
     ytd = {int(yy): float(v[("ytd_peak_mean", yy)] - v[("ytd_all_mean", yy)]) for yy in ys if ("ytd_peak_mean", yy) in v.index}
     full = {int(yy): float(v[("peak_mean", yy)] - v[("all_mean", yy)]) for yy in ys if yy < max(ys)}
@@ -264,6 +264,12 @@ def main():
     ft = max(full, key=lambda yy: (full[yy], yy)); set_("q807", f, "full_top_year", ft); set_("q807", f, "full_top_extra", full[ft])
     set_("q807", f, "full_extra_2025", full[2025])
     set_("q807", f, "ytd_rank_2026", sorted(ytd, key=lambda yy: -ytd[yy]).index(2026) + 1); set_("q807", f, "years", len(ytd))
+    # round Y41 (Y30's charts): the premium by median, and the intervals at or above 1,000 USD/MWh, year to date, every year
+    for yy in sorted(ytd):
+        md = float(v[("ytd_peak_median", yy)] - v[("ytd_all_median", yy)]); ns = float(v[("ytd_n_scarcity", yy)])
+        set_("q807", f, f"ytd_extra_{yy}", ytd[yy]); set_("q807", f, f"ytd_median_extra_{yy}", md); set_("q807", f, f"ytd_n_scarcity_{yy}", ns)
+        rows.append(row(T, "ercot:HB_HUBAVG", "ytd_peak_median_less_ytd_all_median", f"{yy}-01-01T00:00:00Z", md, "ytd_median_extra", str(yy)))
+        rows.append(row(T, "ercot:HB_HUBAVG", "ytd_n_scarcity", f"{yy}-01-01T00:00:00Z", ns, "ytd_n_scarcity", str(yy)))
     A["q807"]["sentence"] = (f"It fell: to mid-December 2026, power in ERCOT's peak hours (4 to 9 pm) averaged ${f['ytd_extra_2026']:.2f}/MWh more than the "
                              f"mean of all hours, against ${f['ytd_extra_2025']:.2f} in the same span of 2025 and ${f['ytd_extra_2024']:.2f} in 2024; the most was "
                              f"${f['ytd_top_extra']:.2f} in {f['ytd_top_year']}.")
@@ -524,6 +530,16 @@ def main():
     for fu in ("STORAGE", "GAS"):
         set_("q819", f, f"{fu.lower()}_winter_mw", float(ws[fu])); set_("q819", f, f"{fu.lower()}_winter_share_pct", float(100 * ws[fu] / tot))
         set_("q819", f, f"{fu.lower()}_installed_mw", float(ins[fu])); set_("q819", f, f"{fu.lower()}_units", int(wn[fu]))
+    # round Y41 (Y31's charts): installed and counted by fuel and ERCOT's status
+    cs = read(T, usecols=["capacity_mw", "x_fuel", "status", "x_winter_2026_2027"]); cs = cs[cs.x_fuel.isin(["STORAGE", "GAS"])]
+    wst = cs.groupby(["x_fuel", "status"]).x_winter_2026_2027.sum(); ist = cs.groupby(["x_fuel", "status"]).capacity_mw.sum()
+    for fu in ("STORAGE", "GAS"):
+        for stt in ("operating", "planned"):
+            k_ = f"{fu.lower()}_{stt}"
+            set_("q819", f, f"{k_}_installed_mw", float(ist[(fu, stt)])); set_("q819", f, f"{k_}_winter_mw", float(wst[(fu, stt)]))
+            set_("q819", f, f"{k_}_counted_pct", float(100 * wst[(fu, stt)] / ist[(fu, stt)]))
+            rows.append(row(T, f"ercot_cdr:{fu}:{stt}", "installed_mw", "2026-12-01T00:00:00Z", ist[(fu, stt)], "installed", f"{fu} {stt}"))
+            rows.append(row(T, f"ercot_cdr:{fu}:{stt}", "winter_2026_2027_mw", "2026-12-01T00:00:00Z", wst[(fu, stt)], "winter_counted", f"{fu} {stt}"))
     set_("q819", f, "storage_counted_of_installed_pct", float(100 * ws["STORAGE"] / ins["STORAGE"])); set_("q819", f, "gas_counted_of_installed_pct", float(100 * ws["GAS"] / ins["GAS"]))
     A["q819"]["sentence"] = (f"ERCOT's December 2025 report counts {f['storage_winter_mw'] / 1e3:.1f} GW of batteries for winter 2026/27, {f['storage_winter_share_pct']:.0f}% "
                              f"of the {tot / 1e3:.0f} GW it counts, against {f['gas_winter_mw'] / 1e3:.1f} GW of gas, {f['gas_winter_share_pct']:.0f}%; it counts "
