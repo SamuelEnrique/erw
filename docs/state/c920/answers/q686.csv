@@ -1,5 +1,5 @@
 # Chain 920, q686: How much energy did Texas's batteries sell a day ahead in 2026, against 2025?
-# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T13:30:27Z
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T14:23:21Z
 # Careful: Refused as asked: ERCOT's 60-day disclosures of storage resources' day-ahead awards are held from 6 December 2025 to 2 September 2026 only. What is held: each Central month's energy awards, sold (positive) and bought (negative), MWh. Rows: each month's sums, computed from the table's 2.1 million resource-hours (route 2 recounts them).
 # ercot_dam_esr_awards: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261121T153638Z-github (2026-11-21T15:36:38Z); that run's own header of the table follows
 # ercot_dam_esr_awards: Retrieved: 20261121T152311Z (UTC) by warehouse/connectors/ercot_dam_esr.py; each row's retrieved_at is when its zip was downloaded, vintage when ERCOT published it (the operating day plus 60 days), source_url the zip. 246 zips in warehouse/raw/ercot_60d_dam/zips/manifest.csv.

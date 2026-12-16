@@ -173,10 +173,23 @@ def main():
         spec += [["count", f"{ab}_winter_months", f"{ab}_w"], ["count", f"{ab}_summer_months", f"{ab}_s"], ["mean", f"{ab}_winter_mean", f"{ab}_w"],
                  ["mean", f"{ab}_summer_mean", f"{ab}_s"], ["ratio", f"{ab}_winter_over_summer", f"{ab}_winter_mean", f"{ab}_summer_mean"],
                  ["sum", f"{ab}_winter2526", f"{ab}_w26"], ["sum", f"{ab}_summer2025", f"{ab}_s25"]]
+    # Round Y35 (kept, Y20): each winter held whole, named by the year of its January: deliveries, purchased receipts, the net.
+    whole = []
+    for y in range(2000, 2027):
+        ks = [f"{y - 1}-12", f"{y}-01", f"{y}-02"]
+        x = st[st.m.isin(ks)]
+        if len(x) == 6:
+            whole.append(y)
+            for v, ab in (("deliveries_us", "exp"), ("receipts_us_purchased", "imp")):
+                rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, f"{ab}_w{y}", r.m) for r in x[x.variable == v].itertuples()]
+                spec += [["sum", f"{ab}_w{y}", f"{ab}_w{y}"]]
+            spec += [["diff", f"net_w{y}", f"exp_w{y}", f"imp_w{y}"]]
     f = answer("q684", "Does Canada sell the US more electricity in winter or in summer, and by how much?", "", spec, rows, [T],
                "Statistics Canada, table 25-10-0016-01: Canada's deliveries to the United States and its purchased receipts from it, MWh a month. "
                "Winter: December, January, February; summer: June, July, August; the mean month of 2016 to 2025, and the newest winter held.")
     set_("q684", f, "newest_month", st.m.max())
+    set_("q684", f, "winters_held", len(whole)); set_("q684", f, "first_winter", whole[0])
+    set_("q684", f, "least_net_winter", min(whole, key=lambda y: f[f"net_w{y}"]))
     A["q684"]["sentence"] = (f"In summer: from 2016 to 2025 Canada sold the US {f['exp_summer_mean'] / 1e6:.1f} TWh in a summer month against "
                              f"{f['exp_winter_mean'] / 1e6:.1f} TWh in a winter month ({100 * (1 - f['exp_winter_over_summer']):.0f}% less), and bought "
                              f"{100 * (f['imp_winter_over_summer'] - 1):.0f}% more from it in winter. Last winter broke the pattern: "
@@ -252,6 +265,13 @@ def main():
         tv = bs[bs.variable == f"{st}_2h_revenue_total_usd_per_mw"]
         rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, f"{st}_t", r.m) for r in tv.itertuples()]
         spec += [["argmax", f"{st}_top_month", f"{st}_t"], ["max", f"{st}_top_usd_per_mw", f"{st}_t"], ["sum", f"{st}_year_usd_per_mw", f"{st}_t"]]
+    # Round Y35 (kept, Y21): January to October of each year held, day-ahead schedule, total, and the months held.
+    ba = read(T, usecols=["entity", "variable", "ts_utc", "value"])
+    ba = ba[(ba.entity == "ercot:HB_HUBAVG") & (ba.variable == "dayahead_2h_revenue_total_usd_per_mw") & ba.ts_utc.str[5:7].between("01", "10")]
+    jy = sorted(ba.ts_utc.str[:4].unique())
+    for y in jy:
+        rows += [row(T, r.entity, r.variable, r.ts_utc, r.value, f"jo{y}", r.ts_utc[:7]) for r in ba[ba.ts_utc.str[:4] == y].itertuples()]
+        spec += [["sum", f"dayahead_janoct_{y}", f"jo{y}"], ["count", f"dayahead_janoct_months_{y}", f"jo{y}"]]
     f = answer("q688", "In which month of 2026 did a Texas battery earn the most, and from what?", "", spec, rows, [T],
                "The ERW's battery revenue stack: a 2-hour battery at ERCOT's hub average, per MW of power, energy and ancillary services "
                "co-optimized; dayahead is the day-ahead schedule, foresight the upper bound with perfect foresight. Not what any battery earned.")
@@ -264,6 +284,9 @@ def main():
                 set_("q688", f, f"{st}_top_{part}", float(x[k]))
     set_("q688", f, "months_2026", len(ms)); set_("q688", f, "last_month", ms[-1])
     set_("q688", f, "last_month_days_held", float(bs[(bs.m == ms[-1]) & (bs.variable == "dayahead_2h_days_held")].value.iloc[0]))
+    wy = [y for y in jy if f[f"dayahead_janoct_months_{y}"] == 10]
+    set_("q688", f, "janoct_years", len(wy)); set_("q688", f, "janoct_least_year", min(wy, key=lambda y: f[f"dayahead_janoct_{y}"]))
+    set_("q688", f, "janoct_most_year", max(wy, key=lambda y: f[f"dayahead_janoct_{y}"]))
     A["q688"]["sentence"] = (f"January: a 2-hour battery at ERCOT's hub average, run on the day-ahead schedule, would have earned ${f['dayahead_top_usd_per_mw']:,.0f} "
                              f"a MW in January 2026, {100 * f['dayahead_top_usd_per_mw'] / f['dayahead_year_usd_per_mw']:.0f}% of its January to October; "
                              f"${f['dayahead_top_ancillary']:,.0f} of it from reserves and ${f['dayahead_top_energy']:,.0f} from energy.")

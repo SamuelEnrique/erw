@@ -1,5 +1,5 @@
 # Chain 920, q694: Which balancing area made the most electricity in the newest year held, and which grew the most?
-# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T13:30:27Z
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T14:23:21Z
 # Careful: Form EIA-923's annual plant files summed by balancing authority (plants with no code apart), 2023 to 2025: 2025 is the newest year. Growth from 2024 in MWh, and in percent for authorities of at least 10 TWh in 2024.
 # eia_annual_generation_ba: Retrieved: 20261019T225937Z (UTC) by warehouse/connectors/eia923_annual_ba.py from the files saved in warehouse/raw/eia923_annual/s323
 # eia_annual_generation_ba: Source: eia:eia923_annual U.S. Energy Information Administration, Form EIA-923 Power Plant Operations Report, annual files, https://www.eia.gov/electricity/data/eia923/

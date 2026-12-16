@@ -1,5 +1,5 @@
 # Chain 920, q681: On the coldest night of last winter, which American city's use of electricity rose the most above its December average?
-# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T13:30:27Z
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T14:23:21Z
 # Careful: Answered in part: the tables hold no temperature by city, so each of EIA-930's sub-regions (a utility's or an operator's zone, not a city) is taken at its own highest hour of January and February 2026, against its mean hour of December 2025. A sub-region is compared only when it holds at least 90% of the hours of both. Rows: each sub-region's December mean and its highest hour, computed from the tables (route 2 recounts each from them).
 # eia930_subba_demand_hourly_2025: Retrieved: 20261022T015855Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89
 # eia930_subba_demand_hourly_2025: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/

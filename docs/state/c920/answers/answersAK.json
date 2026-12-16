@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T13:30:27Z",
+ "built": "2026-12-16T14:23:21Z",
  "tables": {
   "eia930_subba_demand_hourly_2025": [
    "# Retrieved: 20261022T015855Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89",
@@ -1443,7 +1443,64 @@
     "imp_winter_over_summer": 1.1664769512587114,
     "imp_winter2526": 7655058.0,
     "imp_summer2025": 6113531.0,
-    "newest_month": "2026-07"
+    "exp_w2009": 10817152.0,
+    "imp_w2009": 5109611.0,
+    "net_w2009": 5707541.0,
+    "exp_w2010": 14183856.0,
+    "imp_w2010": 3440828.0,
+    "net_w2010": 10743028.0,
+    "exp_w2011": 11786833.0,
+    "imp_w2011": 4222918.0,
+    "net_w2011": 7563915.0,
+    "exp_w2012": 11672246.0,
+    "imp_w2012": 2580482.0,
+    "net_w2012": 9091764.0,
+    "exp_w2013": 13572790.0,
+    "imp_w2013": 2808649.0,
+    "net_w2013": 10764141.0,
+    "exp_w2014": 13446817.0,
+    "imp_w2014": 3558595.0,
+    "net_w2014": 9888222.0,
+    "exp_w2015": 15733289.0,
+    "imp_w2015": 2888536.0,
+    "net_w2015": 12844753.0,
+    "exp_w2016": 16889703.0,
+    "imp_w2016": 2317675.0,
+    "net_w2016": 14572028.0,
+    "exp_w2017": 18537865.0,
+    "imp_w2017": 2065916.0,
+    "net_w2017": 16471949.0,
+    "exp_w2018": 15439111.0,
+    "imp_w2018": 3562053.0,
+    "net_w2018": 11877058.0,
+    "exp_w2019": 14579032.0,
+    "imp_w2019": 3123580.0,
+    "net_w2019": 11455452.0,
+    "exp_w2020": 15414217.0,
+    "imp_w2020": 2855317.0,
+    "net_w2020": 12558900.0,
+    "exp_w2021": 15882388.0,
+    "imp_w2021": 2752984.0,
+    "net_w2021": 13129404.0,
+    "exp_w2022": 14598879.0,
+    "imp_w2022": 4849897.0,
+    "net_w2022": 9748982.0,
+    "exp_w2023": 15170482.0,
+    "imp_w2023": 3579063.0,
+    "net_w2023": 11591419.0,
+    "exp_w2024": 9827853.0,
+    "imp_w2024": 7554310.0,
+    "net_w2024": 2273543.0,
+    "exp_w2025": 11701311.0,
+    "imp_w2025": 5238634.0,
+    "net_w2025": 6462677.0,
+    "exp_w2026": 9066882.0,
+    "imp_w2026": 7655058.0,
+    "net_w2026": 1411824.0,
+    "newest_month": "2026-07",
+    "winters_held": 18,
+    "first_winter": 2009,
+    "least_net_winter": 2026
    },
    "spec": [
     [
@@ -1517,6 +1574,294 @@
      "sum",
      "imp_summer2025",
      "imp_s25"
+    ],
+    [
+     "sum",
+     "exp_w2009",
+     "exp_w2009"
+    ],
+    [
+     "sum",
+     "imp_w2009",
+     "imp_w2009"
+    ],
+    [
+     "diff",
+     "net_w2009",
+     "exp_w2009",
+     "imp_w2009"
+    ],
+    [
+     "sum",
+     "exp_w2010",
+     "exp_w2010"
+    ],
+    [
+     "sum",
+     "imp_w2010",
+     "imp_w2010"
+    ],
+    [
+     "diff",
+     "net_w2010",
+     "exp_w2010",
+     "imp_w2010"
+    ],
+    [
+     "sum",
+     "exp_w2011",
+     "exp_w2011"
+    ],
+    [
+     "sum",
+     "imp_w2011",
+     "imp_w2011"
+    ],
+    [
+     "diff",
+     "net_w2011",
+     "exp_w2011",
+     "imp_w2011"
+    ],
+    [
+     "sum",
+     "exp_w2012",
+     "exp_w2012"
+    ],
+    [
+     "sum",
+     "imp_w2012",
+     "imp_w2012"
+    ],
+    [
+     "diff",
+     "net_w2012",
+     "exp_w2012",
+     "imp_w2012"
+    ],
+    [
+     "sum",
+     "exp_w2013",
+     "exp_w2013"
+    ],
+    [
+     "sum",
+     "imp_w2013",
+     "imp_w2013"
+    ],
+    [
+     "diff",
+     "net_w2013",
+     "exp_w2013",
+     "imp_w2013"
+    ],
+    [
+     "sum",
+     "exp_w2014",
+     "exp_w2014"
+    ],
+    [
+     "sum",
+     "imp_w2014",
+     "imp_w2014"
+    ],
+    [
+     "diff",
+     "net_w2014",
+     "exp_w2014",
+     "imp_w2014"
+    ],
+    [
+     "sum",
+     "exp_w2015",
+     "exp_w2015"
+    ],
+    [
+     "sum",
+     "imp_w2015",
+     "imp_w2015"
+    ],
+    [
+     "diff",
+     "net_w2015",
+     "exp_w2015",
+     "imp_w2015"
+    ],
+    [
+     "sum",
+     "exp_w2016",
+     "exp_w2016"
+    ],
+    [
+     "sum",
+     "imp_w2016",
+     "imp_w2016"
+    ],
+    [
+     "diff",
+     "net_w2016",
+     "exp_w2016",
+     "imp_w2016"
+    ],
+    [
+     "sum",
+     "exp_w2017",
+     "exp_w2017"
+    ],
+    [
+     "sum",
+     "imp_w2017",
+     "imp_w2017"
+    ],
+    [
+     "diff",
+     "net_w2017",
+     "exp_w2017",
+     "imp_w2017"
+    ],
+    [
+     "sum",
+     "exp_w2018",
+     "exp_w2018"
+    ],
+    [
+     "sum",
+     "imp_w2018",
+     "imp_w2018"
+    ],
+    [
+     "diff",
+     "net_w2018",
+     "exp_w2018",
+     "imp_w2018"
+    ],
+    [
+     "sum",
+     "exp_w2019",
+     "exp_w2019"
+    ],
+    [
+     "sum",
+     "imp_w2019",
+     "imp_w2019"
+    ],
+    [
+     "diff",
+     "net_w2019",
+     "exp_w2019",
+     "imp_w2019"
+    ],
+    [
+     "sum",
+     "exp_w2020",
+     "exp_w2020"
+    ],
+    [
+     "sum",
+     "imp_w2020",
+     "imp_w2020"
+    ],
+    [
+     "diff",
+     "net_w2020",
+     "exp_w2020",
+     "imp_w2020"
+    ],
+    [
+     "sum",
+     "exp_w2021",
+     "exp_w2021"
+    ],
+    [
+     "sum",
+     "imp_w2021",
+     "imp_w2021"
+    ],
+    [
+     "diff",
+     "net_w2021",
+     "exp_w2021",
+     "imp_w2021"
+    ],
+    [
+     "sum",
+     "exp_w2022",
+     "exp_w2022"
+    ],
+    [
+     "sum",
+     "imp_w2022",
+     "imp_w2022"
+    ],
+    [
+     "diff",
+     "net_w2022",
+     "exp_w2022",
+     "imp_w2022"
+    ],
+    [
+     "sum",
+     "exp_w2023",
+     "exp_w2023"
+    ],
+    [
+     "sum",
+     "imp_w2023",
+     "imp_w2023"
+    ],
+    [
+     "diff",
+     "net_w2023",
+     "exp_w2023",
+     "imp_w2023"
+    ],
+    [
+     "sum",
+     "exp_w2024",
+     "exp_w2024"
+    ],
+    [
+     "sum",
+     "imp_w2024",
+     "imp_w2024"
+    ],
+    [
+     "diff",
+     "net_w2024",
+     "exp_w2024",
+     "imp_w2024"
+    ],
+    [
+     "sum",
+     "exp_w2025",
+     "exp_w2025"
+    ],
+    [
+     "sum",
+     "imp_w2025",
+     "imp_w2025"
+    ],
+    [
+     "diff",
+     "net_w2025",
+     "exp_w2025",
+     "imp_w2025"
+    ],
+    [
+     "sum",
+     "exp_w2026",
+     "exp_w2026"
+    ],
+    [
+     "sum",
+     "imp_w2026",
+     "imp_w2026"
+    ],
+    [
+     "diff",
+     "net_w2026",
+     "exp_w2026",
+     "imp_w2026"
     ]
    ],
    "tables": [
@@ -1949,6 +2294,24 @@
     "foresight_top_month": "2026-01",
     "foresight_top_usd_per_mw": 11334.0013,
     "foresight_year_usd_per_mw": 47702.807,
+    "dayahead_janoct_2018": 180917.8975,
+    "dayahead_janoct_months_2018": 10,
+    "dayahead_janoct_2019": 292018.9326,
+    "dayahead_janoct_months_2019": 10,
+    "dayahead_janoct_2020": 133577.2988,
+    "dayahead_janoct_months_2020": 10,
+    "dayahead_janoct_2021": 3344423.5531,
+    "dayahead_janoct_months_2021": 10,
+    "dayahead_janoct_2022": 255778.2866,
+    "dayahead_janoct_months_2022": 10,
+    "dayahead_janoct_2023": 403871.0164,
+    "dayahead_janoct_months_2023": 10,
+    "dayahead_janoct_2024": 98015.17109999999,
+    "dayahead_janoct_months_2024": 10,
+    "dayahead_janoct_2025": 46886.6098,
+    "dayahead_janoct_months_2025": 10,
+    "dayahead_janoct_2026": 41330.2082,
+    "dayahead_janoct_months_2026": 10,
     "dayahead_top_energy": 4328.5056,
     "dayahead_top_ancillary": 7001.305,
     "dayahead_top_regup": 1738.7859,
@@ -1965,7 +2328,10 @@
     "foresight_top_nspin": 236.9251,
     "months_2026": 10,
     "last_month": "2026-10",
-    "last_month_days_held": 30.0
+    "last_month_days_held": 30.0,
+    "janoct_years": 9,
+    "janoct_least_year": "2026",
+    "janoct_most_year": "2021"
    },
    "spec": [
     [
@@ -1997,6 +2363,96 @@
      "sum",
      "foresight_year_usd_per_mw",
      "foresight_t"
+    ],
+    [
+     "sum",
+     "dayahead_janoct_2018",
+     "jo2018"
+    ],
+    [
+     "count",
+     "dayahead_janoct_months_2018",
+     "jo2018"
+    ],
+    [
+     "sum",
+     "dayahead_janoct_2019",
+     "jo2019"
+    ],
+    [
+     "count",
+     "dayahead_janoct_months_2019",
+     "jo2019"
+    ],
+    [
+     "sum",
+     "dayahead_janoct_2020",
+     "jo2020"
+    ],
+    [
+     "count",
+     "dayahead_janoct_months_2020",
+     "jo2020"
+    ],
+    [
+     "sum",
+     "dayahead_janoct_2021",
+     "jo2021"
+    ],
+    [
+     "count",
+     "dayahead_janoct_months_2021",
+     "jo2021"
+    ],
+    [
+     "sum",
+     "dayahead_janoct_2022",
+     "jo2022"
+    ],
+    [
+     "count",
+     "dayahead_janoct_months_2022",
+     "jo2022"
+    ],
+    [
+     "sum",
+     "dayahead_janoct_2023",
+     "jo2023"
+    ],
+    [
+     "count",
+     "dayahead_janoct_months_2023",
+     "jo2023"
+    ],
+    [
+     "sum",
+     "dayahead_janoct_2024",
+     "jo2024"
+    ],
+    [
+     "count",
+     "dayahead_janoct_months_2024",
+     "jo2024"
+    ],
+    [
+     "sum",
+     "dayahead_janoct_2025",
+     "jo2025"
+    ],
+    [
+     "count",
+     "dayahead_janoct_months_2025",
+     "jo2025"
+    ],
+    [
+     "sum",
+     "dayahead_janoct_2026",
+     "jo2026"
+    ],
+    [
+     "count",
+     "dayahead_janoct_months_2026",
+     "jo2026"
     ]
    ],
    "tables": [

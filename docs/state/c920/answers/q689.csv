@@ -1,5 +1,5 @@
 # Chain 920, q689: Which single power line held back the most power in 2026, counted in hours?
-# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T13:30:27Z
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T14:23:21Z
 # Careful: Answered for the two grids the table holds (CAISO and SPP, day-ahead): hours bound in 2026 by constraint and contingency (the table's entity), and by constraint alone (summed over its contingencies, so an hour can count twice). A constraint is a line, a transformer or a group of them. December 2026 is part of a month. Texas's grid is not in the table.
 # constraints_binding_monthly: Retrieved: 20261216T030107Z (UTC) by warehouse/derived/congestion_page.py
 # constraints_binding_monthly: Source: erw:constraints_binding_monthly ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_congestion.md

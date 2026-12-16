@@ -1,5 +1,5 @@
 # Chain 920, q691: How much more power did Texas buy a day ahead in 2026 than in 2025?
-# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T13:30:27Z
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T14:23:21Z
 # Careful: Refused as asked: ERCOT lists only the last 31 days of its day-ahead purchases, and the ERW has kept them from 23 September 2026. What is held: the mean whole Central day of October and of November 2026, MWh.
 # ercot_dam_cleared_energy: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # ercot_dam_cleared_energy: Retrieved: 20261212T160358Z (UTC) by warehouse/connectors/ercot_dam_cleared.py
