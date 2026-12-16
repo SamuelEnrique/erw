@@ -1,0 +1,163 @@
+ok   lngprice: months January 2019 to November 2026, both series every month: said ('2019-01', '2026-11', 95, True), figure ('2019-01', '2026-11', 95, True)
+ok   lngprice: PNGASEU 2025-11 as route 1: said 10.355, figure 10.355
+ok   lngprice: PNGASEU 2026-11 as route 1: said 28.425, figure 28.425
+ok   lngprice: PNGASJP 2025-11 as route 1: said 11.067, figure 11.067
+ok   lngprice: PNGASJP 2026-11 as route 1: said 29.159, figure 29.159
+ok   lngprice: said: Europe $28.43 against $10.36 (2.7 times), Asia $29.16 against $11.07 (2.6 times); Europe's top August 2022, $69.98: said (28.43, 10.36, 2.7, 29.16, 11.07, 2.6, '2022-08', 69.98), figure (28.43, 10.36, 2.7, 29.16, 11.07, 2.6, '2022-08', 69.98)
+ok   sppwind: years 2014 to 2026, 13: said (2014, 2026, 13), figure (2014, 2026, 13)
+ok   sppwind: 2014 as route 1: said 7652.089, figure 7652.089
+ok   sppwind: 2015 as route 1: said 20563.919, figure 20563.919
+ok   sppwind: 2016 as route 1: said 40552.058999999994, figure 40552.058999999994
+ok   sppwind: 2017 as route 1: said 112893.532, figure 112893.532
+ok   sppwind: 2018 as route 1: said 43928.128, figure 43928.128
+ok   sppwind: 2019 as route 1: said 41249.577, figure 41249.577
+ok   sppwind: 2020 as route 1: said 64870.772, figure 64870.772
+ok   sppwind: 2021 as route 1: said 579121.667, figure 579121.667
+ok   sppwind: 2022 as route 1: said 583151.661, figure 583151.661
+ok   sppwind: 2023 as route 1: said 444147.871, figure 444147.871
+ok   sppwind: 2024 as route 1: said 530700.731, figure 530700.731
+ok   sppwind: 2025 as route 1: said 311302.964, figure 311302.964
+ok   sppwind: 2026 as route 1: said 640625.198, figure 640625.198
+ok   sppwind: day 2025-12-01 as route 1: said 212.424, figure 212.424
+ok   sppwind: day 2025-12-05 as route 1: said 4110.827, figure 4110.827
+ok   sppwind: day 2025-12-09 as route 1: said 28366.863, figure 28366.863
+ok   sppwind: day 2025-12-12 as route 1: said 3460.72, figure 3460.72
+ok   sppwind: day 2026-12-04 as route 1: said 59.043, figure 59.043
+ok   sppwind: day 2025-12-02 as route 1: said 44269.047, figure 44269.047
+ok   sppwind: day 2025-12-07 as route 1: said 10999.928, figure 10999.928
+ok   sppwind: day 2026-12-11 as route 1: said 103024.939, figure 103024.939
+ok   sppwind: day 2025-12-06 as route 1: said 9590.789, figure 9590.789
+ok   sppwind: day 2025-12-13 as route 1: said 22733.645, figure 22733.645
+ok   sppwind: day 2026-12-03 as route 1: said 57393.058, figure 57393.058
+ok   sppwind: day 2025-12-14 as route 1: said 17026.327, figure 17026.327
+ok   sppwind: day 2026-12-08 as route 1: said 436.068, figure 436.068
+ok   sppwind: day 2026-12-14 as route 1: said 15205.055, figure 15205.055
+ok   sppwind: day 2025-12-15 as route 1: said 41716.465, figure 41716.465
+ok   sppwind: day 2026-12-06 as route 1: said 155804.072, figure 155804.072
+ok   sppwind: day 2026-12-12 as route 1: said 134237.352, figure 134237.352
+ok   sppwind: day 2026-12-07 as route 1: said 1491.798, figure 1491.798
+ok   sppwind: day 2026-12-13 as route 1: said 4313.462, figure 4313.462
+ok   sppwind: day 2026-12-15 as route 1: said 10384.243, figure 10384.243
+ok   sppwind: day 2025-12-10 as route 1: said 62535.51, figure 62535.51
+ok   sppwind: day 2026-12-02 as route 1: said 42081.648, figure 42081.648
+ok   sppwind: day 2026-12-09 as route 1: said 39084.902, figure 39084.902
+ok   sppwind: day 2025-12-03 as route 1: said 23383.121, figure 23383.121
+ok   sppwind: day 2026-12-05 as route 1: said 196.467, figure 196.467
+ok   sppwind: day 2025-12-04 as route 1: said 10452.105, figure 10452.105
+ok   sppwind: day 2025-12-08 as route 1: said 6442.551, figure 6442.551
+ok   sppwind: day 2025-12-11 as route 1: said 26002.642, figure 26002.642
+ok   sppwind: day 2026-12-01 as route 1: said 21845.091, figure 21845.091
+ok   sppwind: day 2026-12-10 as route 1: said 55068.0, figure 55068.0
+ok   sppwind: said: 641 thousand MWh in 2026, 311 thousand in 2025, 2.1 times; the most of 13: said (641, 311, 2.1, 2026), figure (641, 311, 2.1, 2026)
+ok   sppwind: the days 1 to 15 December held in both years: said (True, True), figure (True, True)
+ok   westzone: eight zones and the system, eleven months each: said (8, True), figure (8, True)
+ok   westzone: COAST month 1 as route 1: said -2.25369672001412, figure -2.25369672001412
+ok   westzone: COAST month 2 as route 1: said -2.5091647884611823, figure -2.5091647884611823
+ok   westzone: COAST month 3 as route 1: said 5.433835997146863, figure 5.433835997146863
+ok   westzone: COAST month 4 as route 1: said -0.5011119423671273, figure -0.5011119423671273
+ok   westzone: COAST month 5 as route 1: said -1.9409175204447182, figure -1.9409175204447182
+ok   westzone: COAST month 6 as route 1: said 1.0732786378448766, figure 1.0732786378448766
+ok   westzone: COAST month 7 as route 1: said 2.8972009974502777, figure 2.8972009974502777
+ok   westzone: COAST month 8 as route 1: said 6.011915839289794, figure 6.011915839289794
+ok   westzone: COAST month 9 as route 1: said 8.133238929765207, figure 8.133238929765207
+ok   westzone: COAST month 10 as route 1: said 1.1505926881085982, figure 1.1505926881085982
+ok   westzone: COAST month 11 as route 1: said 0.27299908176390275, figure 0.27299908176390275
+ok   westzone: EAST month 1 as route 1: said -3.3253147623787505, figure -3.3253147623787505
+ok   westzone: EAST month 2 as route 1: said -9.233540391115868, figure -9.233540391115868
+ok   westzone: EAST month 3 as route 1: said 10.241261396954716, figure 10.241261396954716
+ok   westzone: EAST month 4 as route 1: said 4.75398353063341, figure 4.75398353063341
+ok   westzone: EAST month 5 as route 1: said 4.5407714768314955, figure 4.5407714768314955
+ok   westzone: EAST month 6 as route 1: said 8.92309026536886, figure 8.92309026536886
+ok   westzone: EAST month 7 as route 1: said 7.663935793564369, figure 7.663935793564369
+ok   westzone: EAST month 8 as route 1: said 13.23777862801212, figure 13.23777862801212
+ok   westzone: EAST month 9 as route 1: said 15.718250433829372, figure 15.718250433829372
+ok   westzone: EAST month 10 as route 1: said -1.0315555174350233, figure -1.0315555174350233
+ok   westzone: EAST month 11 as route 1: said 0.16880197457997959, figure 0.16880197457997959
+ok   westzone: FWEST month 1 as route 1: said 1.9939880862761994, figure 1.9939880862761994
+ok   westzone: FWEST month 2 as route 1: said 6.9978653682889025, figure 6.9978653682889025
+ok   westzone: FWEST month 3 as route 1: said 8.265753850034852, figure 8.265753850034852
+ok   westzone: FWEST month 4 as route 1: said 5.129655012145262, figure 5.129655012145262
+ok   westzone: FWEST month 5 as route 1: said 2.678093176375018, figure 2.678093176375018
+ok   westzone: FWEST month 6 as route 1: said 2.927776042551855, figure 2.927776042551855
+ok   westzone: FWEST month 7 as route 1: said 0.9262826329247353, figure 0.9262826329247353
+ok   westzone: FWEST month 8 as route 1: said -0.32645353988880466, figure -0.32645353988880466
+ok   westzone: FWEST month 9 as route 1: said -0.24085303401855107, figure -0.24085303401855107
+ok   westzone: FWEST month 10 as route 1: said -2.055576091973199, figure -2.055576091973199
+ok   westzone: FWEST month 11 as route 1: said -1.8743480637074872, figure -1.8743480637074872
+ok   westzone: NCENT month 1 as route 1: said -3.4295657724498496, figure -3.4295657724498496
+ok   westzone: NCENT month 2 as route 1: said -9.77165260296614, figure -9.77165260296614
+ok   westzone: NCENT month 3 as route 1: said 9.837920713234261, figure 9.837920713234261
+ok   westzone: NCENT month 4 as route 1: said 5.085046303873231, figure 5.085046303873231
+ok   westzone: NCENT month 5 as route 1: said 5.30923180214411, figure 5.30923180214411
+ok   westzone: NCENT month 6 as route 1: said 6.8725201675643, figure 6.8725201675643
+ok   westzone: NCENT month 7 as route 1: said 11.803083303413398, figure 11.803083303413398
+ok   westzone: NCENT month 8 as route 1: said 17.27557975928169, figure 17.27557975928169
+ok   westzone: NCENT month 9 as route 1: said 24.845447581405324, figure 24.845447581405324
+ok   westzone: NCENT month 10 as route 1: said 2.696653967425977, figure 2.696653967425977
+ok   westzone: NCENT month 11 as route 1: said 5.668254615508483, figure 5.668254615508483
+ok   westzone: NORTH month 1 as route 1: said 4.508378275210423, figure 4.508378275210423
+ok   westzone: NORTH month 2 as route 1: said 0.9641162055652241, figure 0.9641162055652241
+ok   westzone: NORTH month 3 as route 1: said 13.53215281453377, figure 13.53215281453377
+ok   westzone: NORTH month 4 as route 1: said 4.44837729373484, figure 4.44837729373484
+ok   westzone: NORTH month 5 as route 1: said 1.2805380778175168, figure 1.2805380778175168
+ok   westzone: NORTH month 6 as route 1: said -6.103306687668264, figure -6.103306687668264
+ok   westzone: NORTH month 7 as route 1: said -9.92414565891112, figure -9.92414565891112
+ok   westzone: NORTH month 8 as route 1: said -5.575845149000203, figure -5.575845149000203
+ok   westzone: NORTH month 9 as route 1: said -4.340573903954958, figure -4.340573903954958
+ok   westzone: NORTH month 10 as route 1: said -16.339891056897095, figure -16.339891056897095
+ok   westzone: NORTH month 11 as route 1: said -19.71349466484188, figure -19.71349466484188
+ok   westzone: SCENT month 1 as route 1: said -3.1955328130710225, figure -3.1955328130710225
+ok   westzone: SCENT month 2 as route 1: said -9.513889607685066, figure -9.513889607685066
+ok   westzone: SCENT month 3 as route 1: said 10.84275858815067, figure 10.84275858815067
+ok   westzone: SCENT month 4 as route 1: said 3.5892058276350003, figure 3.5892058276350003
+ok   westzone: SCENT month 5 as route 1: said -1.9204404497532135, figure -1.9204404497532135
+ok   westzone: SCENT month 6 as route 1: said 3.6645135525394057, figure 3.6645135525394057
+ok   westzone: SCENT month 7 as route 1: said 10.041086146588917, figure 10.041086146588917
+ok   westzone: SCENT month 8 as route 1: said 8.731551545013083, figure 8.731551545013083
+ok   westzone: SCENT month 9 as route 1: said 16.00978200030998, figure 16.00978200030998
+ok   westzone: SCENT month 10 as route 1: said -2.1415496918542054, figure -2.1415496918542054
+ok   westzone: SCENT month 11 as route 1: said 4.817129396983089, figure 4.817129396983089
+ok   westzone: SOUTH month 1 as route 1: said -1.0380353440606616, figure -1.0380353440606616
+ok   westzone: SOUTH month 2 as route 1: said -4.869379294268139, figure -4.869379294268139
+ok   westzone: SOUTH month 3 as route 1: said 12.886504648239239, figure 12.886504648239239
+ok   westzone: SOUTH month 4 as route 1: said 7.403288731158386, figure 7.403288731158386
+ok   westzone: SOUTH month 5 as route 1: said 2.30375818552615, figure 2.30375818552615
+ok   westzone: SOUTH month 6 as route 1: said 9.617160910878164, figure 9.617160910878164
+ok   westzone: SOUTH month 7 as route 1: said 14.166429394475832, figure 14.166429394475832
+ok   westzone: SOUTH month 8 as route 1: said 11.064824812510189, figure 11.064824812510189
+ok   westzone: SOUTH month 9 as route 1: said 17.565151138316914, figure 17.565151138316914
+ok   westzone: SOUTH month 10 as route 1: said 6.393815530760927, figure 6.393815530760927
+ok   westzone: SOUTH month 11 as route 1: said 4.243132105310221, figure 4.243132105310221
+ok   westzone: WEST month 1 as route 1: said 7.733495151583125, figure 7.733495151583125
+ok   westzone: WEST month 2 as route 1: said 6.968468466204292, figure 6.968468466204292
+ok   westzone: WEST month 3 as route 1: said 25.797630215251523, figure 25.797630215251523
+ok   westzone: WEST month 4 as route 1: said 19.622300213788748, figure 19.622300213788748
+ok   westzone: WEST month 5 as route 1: said 18.266789809789152, figure 18.266789809789152
+ok   westzone: WEST month 6 as route 1: said 26.2099272010639, figure 26.2099272010639
+ok   westzone: WEST month 7 as route 1: said 35.114617837897754, figure 35.114617837897754
+ok   westzone: WEST month 8 as route 1: said 43.69469405270034, figure 43.69469405270034
+ok   westzone: WEST month 9 as route 1: said 52.2369203352431, figure 52.2369203352431
+ok   westzone: WEST month 10 as route 1: said 46.57321881343144, figure 46.57321881343144
+ok   westzone: WEST month 11 as route 1: said 47.48227124419919, figure 47.48227124419919
+ok   westzone: system month 1 as route 1: said -1.6577235307241867, figure -1.6577235307241867
+ok   westzone: system month 2 as route 1: said -4.477366754734325, figure -4.477366754734325
+ok   westzone: system month 3 as route 1: said 9.325745682054087, figure 9.325745682054087
+ok   westzone: system month 4 as route 1: said 3.8187672288310326, figure 3.8187672288310326
+ok   westzone: system month 5 as route 1: said 1.672260541020787, figure 1.672260541020787
+ok   westzone: system month 6 as route 1: said 4.67325384884949, figure 4.67325384884949
+ok   westzone: system month 7 as route 1: said 7.736552619608039, figure 7.736552619608039
+ok   westzone: system month 8 as route 1: said 10.119350461040089, figure 10.119350461040089
+ok   westzone: system month 9 as route 1: said 14.564325094760378, figure 14.564325094760378
+ok   westzone: system month 10 as route 1: said 1.5799040631947925, figure 1.5799040631947925
+ok   westzone: system month 11 as route 1: said 2.979226393335721, figure 2.979226393335721
+ok   westzone: COAST change as route 1: said 1.8380632827842858, figure 1.8380632827842858
+ok   westzone: EAST change as route 1: said 5.007743824863198, figure 5.007743824863198
+ok   westzone: FWEST change as route 1: said 2.076712907447731, figure 2.076712907447731
+ok   westzone: NCENT change as route 1: said 7.501711710541281, figure 7.501711710541281
+ok   westzone: NORTH change as route 1: said -3.885716566115216, figure -3.885716566115205
+ok   westzone: SCENT change as route 1: said 4.072856674071712, figure 4.072856674071712
+ok   westzone: SOUTH change as route 1: said 7.669871747794432, figure 7.669871747794432
+ok   westzone: WEST change as route 1: said 30.658819634424272, figure 30.65881963442425
+ok   westzone: system change as route 1: said 4.887864747530779, figure 4.887864747530779
+ok   westzone: said: West 31% (14.5 against 11.1 TWh), 47% in October and November; Far West 2%; North Central 9.3 TWh the most; ERCOT 4.9%: said (31, 14.5, 11.1, 47, 47, 2, 'NCENT', 9.3, 4.9), figure (31, 14.5, 11.1, 47, 47, 2, 'NCENT', 9.3, 4.9)
+ok   westzone: said: the West zone the fastest of the eight: said 'WEST', figure 'WEST'

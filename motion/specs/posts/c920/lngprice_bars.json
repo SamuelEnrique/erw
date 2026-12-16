@@ -1,0 +1,113 @@
+{
+ "id": "lngprice_bars",
+ "kind": "bars",
+ "title": "Price of gas in Europe and of LNG in Asia, November 2025 and November 2026",
+ "titleLines": 2,
+ "source": "Source: IMF Primary Commodity Prices via ERW (imf_commodity_prices). Natural gas, EU, and LNG, Asia, monthly averages, US dollars per million Btu.",
+ "rows": [
+  {
+   "label": "",
+   "value": 10.355,
+   "display": "$10.36",
+   "tone": "mark",
+   "tick": false,
+   "name": "Europe, Nov 2025"
+  },
+  {
+   "label": "",
+   "value": 28.425,
+   "display": "$28.43",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Europe, Nov 2026"
+  },
+  {
+   "label": "",
+   "value": 11.067,
+   "display": "$11.07",
+   "tone": "mark",
+   "tick": false,
+   "name": "Asia (LNG), Nov 2025"
+  },
+  {
+   "label": "",
+   "value": 29.159,
+   "display": "$29.16",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Asia (LNG), Nov 2026"
+  }
+ ],
+ "yMax": 32,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 10,
+   "label": "$10"
+  },
+  {
+   "v": 20,
+   "label": "$20"
+  },
+  {
+   "v": 30,
+   "label": "$30 per million Btu"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "per million Btu:"
+ },
+ "holdRow": 1,
+ "notes": [
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2.7 times"
+   ]
+  },
+  {
+   "i": 3,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2.6 times"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q827",
+  "prices": {
+   "PNGASEU 2025-11": 10.355,
+   "PNGASEU 2026-11": 28.425,
+   "PNGASJP 2025-11": 11.067,
+   "PNGASJP 2026-11": 29.159
+  }
+ }
+}

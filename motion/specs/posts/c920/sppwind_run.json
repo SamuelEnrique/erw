@@ -1,0 +1,175 @@
+{
+ "id": "sppwind_run",
+ "kind": "run",
+ "title": "Wind power SPP held back so far this December, day by day, against last December",
+ "titleLines": 2,
+ "source": "Source: Southwest Power Pool, wind and solar curtailments (daily), via ERW (spp_curtailment_daily). SPP's own footprint, every kind of curtailment, 1 to 15 December 2025 and 2026, added up day by day.",
+ "x": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "15"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "1 Dec"
+  },
+  {
+   "i": 4,
+   "label": "5 Dec"
+  },
+  {
+   "i": 9,
+   "label": "10 Dec"
+  },
+  {
+   "i": 14,
+   "label": "15 Dec"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 700,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 200,
+   "label": "200"
+  },
+  {
+   "v": 400,
+   "label": "400"
+  },
+  {
+   "v": 600,
+   "label": "600 thousand MWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "2026",
+   "tone": "cardinal",
+   "values": [
+    21.845,
+    63.927,
+    121.32,
+    121.379,
+    121.575,
+    277.379,
+    278.871,
+    279.307,
+    318.392,
+    373.46,
+    476.485,
+    610.722,
+    615.036,
+    630.241,
+    640.625
+   ],
+   "nameI": 9
+  },
+  {
+   "name": "2025",
+   "tone": "ink",
+   "values": [
+    0.212,
+    44.481,
+    67.865,
+    78.317,
+    82.428,
+    92.018,
+    103.018,
+    109.461,
+    137.828,
+    200.363,
+    226.366,
+    229.827,
+    252.56,
+    269.586,
+    311.303
+   ],
+   "nameI": 11
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " thousand MWh",
+  "series": 0,
+  "words": "held back, 2026"
+ },
+ "holdI": 14,
+ "endWords": [
+  "15 Dec: 641 thousand MWh,",
+  "against 311 in 2025"
+ ],
+ "endAt": {
+  "px": 0.98,
+  "py": 0.86
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q833",
+  "cumulative_thousand_mwh": {
+   "2025": [
+    0.212,
+    44.481,
+    67.865,
+    78.317,
+    82.428,
+    92.018,
+    103.018,
+    109.461,
+    137.828,
+    200.363,
+    226.366,
+    229.827,
+    252.56,
+    269.586,
+    311.303
+   ],
+   "2026": [
+    21.845,
+    63.927,
+    121.32,
+    121.379,
+    121.575,
+    277.379,
+    278.871,
+    279.307,
+    318.392,
+    373.46,
+    476.485,
+    610.722,
+    615.036,
+    630.241,
+    640.625
+   ]
+  }
+ }
+}
