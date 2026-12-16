@@ -138,6 +138,9 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 06:23 to 07:40: Parts S to Z stills (76) and films (30, square and Reels) rendered under the build lock, one at a time. The first stills ran titles over tickers, cut ticks and set closing words on the x ticks: mended by `build_specs_z.py --remake` and `mend_layout_s_to_y.py` (layout and notes only; it asserts nothing else changes and that each note's numbers are already in the spec). Drive C fell to 2.08 GB: 614 MB of this window's own Chrome profiles removed, and `render_locked.sh` now removes them after each render.
 - 07:40 to 08:07: seven rounds of mends after `check_post_film --strict --grid`: square 10 of 30 at first, then 17, 19, 23, 25; Reels 13 at most. A commit at 07:58 said "square 25 of 30" while the check gave 23; ppa_run and reserve_run passed at 08:02, making it 25. Five bar films with one dominant bar are not offered (stills only); every public finding but T3 has a Reels film.
 - 07:48 to 08:10: first-five-second readers, films 105 to 132 (28): each said rightly what its chart measures. Mended on them: the tprice ticker ("on a time-of-day price"), quake_run's areas (`noBand`; Oklahoma grey); read again as films 130 to 132. Stills rendered again at 08:04 from the mended specs. Records: `film_checks.md` Parts S to Z, `first5_sz.md`, `candidates.md` (films offered), the review page (items 63 to 80, six rulings).
+- 08:10 to 08:20: row C920-18 (Parts S to Z, stills and films with their records): origin/main merged clean; tests 937 pass, 32 skipped, the same 5 fail; held_public "nothing new"; the row on this branch (`2099b1f26`) and chain 900 told.
+- 08:15 to 08:28: Part AA's twenty questions (q481 to q500; `questions_aa.md`, `5d00b2d6d`), written before any table was opened. Shapes read; route 2 written and committed first (`feedd67d0`), amended twice before route 1 on what the first runs found (no lower-48 row in the forecast table, crude held from 2015, efficiency ending in 2019, renewals to 80 years not held). Route 1: all twenty answered; q482 and q494 refused as asked, q495 and q498 in part, each with what is held; every reprint agrees; route 2 138 figures, 0 differ.
+- 08:29 to 08:35: round Y25 registered (`preregistered_y25.md`), nine candidates, 9 claim checks equal; valid (Thanksgiving 3/3, negative 0); none survives R0; kept for the trade: Y5, the Permian's share of the country's crude (49% in January to July 2026, 22% in 2016, higher every year since 2015). Wyoming's coal stopped every outsider and no professional (for Samuel's eye). Both routes extended for Y5 (each year's share, each state's crude): 227 figures, 0 differ.
 
 ## Where things are
 
@@ -150,5 +153,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Row C920-18 (Parts S to Z films and records): merge origin/main, tree-walking tests, held_public, then the row and a message to chain 900.
-- Part AA (q481 to q500): twenty questions written before any table is opened, route 2 first, route 1, a round, findings, stills and films the same way.
+- Part AA: candidates.md, specs for Y5 (`permian_run`, `permian_map`, `permian_level_map`), stills and films under the build lock, first-five-second readers from film 133, records, the review page from item 81; then row C920-19 after a merge, tests and held_public, and a message to chain 900.
+- Then Part AB (q501 to q520) the same way.
