@@ -174,9 +174,11 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 10:50 to 10:56 UTC. q561, q571 and q577 gained the figures the posts draw (route 2 first); 361 of 361 agree. `build_specs_ae.py`: seven specs, 112 checks. **Seven stills rendered at 10:53 with drive C at 1.3 GB free, below chain 900's 3 GB:** the free space fell between my reading of 3.7 GB and the renders, and the command did not gate on it. Nothing else is rendered until 3 GB is free again; the stills' mends (labels, a cut source line, the counter's date, GW on the maps) wait for that.
 - 10:58 to 11:13 UTC. Part AF (q581 to q600): questions written before any table was opened (eight repeats replaced); route 2 first (amended once before route 1: q584's crude oil dropped); route 1; 202 of 202 figures agree; the 20 reprints exit 0; q585, q586 and q592 refused as asked. Round Y30 (`batch30.md`, `preregistered_y30.md`, `round_y30.md`): valid (Thanksgiving 3 of 3, the negative control 0); nothing kept. T11, a 33-hour wind lull in Texas, stopped every professional but no one would pass it on.
 - Drive C still at 1.2 GB free at 11:13: no render since 10:53.
+- 11:13 to 11:32 UTC. Row C920-21 on the branch (head 2a672b89c; tests 937 pass, 32 skipped, the same 5 fail; held_public "nothing new"); chain 900 told, and C920-21 is in its landing Z. Three of the seven Y10 to Y12 stills rendered again at 11:18 with 3.6 GB free (stopped below 3 GB after the third): `rrs_bars` kept; `rrs_run` and `sppq_bars` mended in the specs (a name over the line; the counter ending on the wrong bar). Chain 900: the drive is low only while its landing worktree `erw-land3` stands (3.6 to 4 GB between landings).
+- Part AG (q601 to q620): questions written before any table was opened; route 2 first (amended before route 1 for q607, DC set aside, and q608, losses over the reporting utilities); 191 of 191 figures agree; the 20 reprints exit 0; q601 and q620 refused as asked. Round Y31 registered at 11:31 (`batch31.md`, `preregistered_y31.md`); nine readers sent.
 
 ## Next
 
-- Row C920-21 (Parts AE and AF, rounds Y29 and Y30, the Y8 and Y9 stills and films, the Y10 to Y12 specs): merge origin/main, tests, held_public, the row on the branch, a message to chain 900.
-- When drive C has 3 GB free: the seven Y10 to Y12 stills again (mended specs), the square films, `check_post_film.py`, first-five readers from film 145, records, review page items 86 to 88.
-- Part AG: the next twenty questions (q601 to q620), written before any table is opened.
+- Round Y31: save the readers, tally, check every named fault (`runs/c920/faults_y31.py`), `round_y31.md`, candidates.
+- Renders when `erw-land3` is gone and 3 GB is free: `rrs_run`, `sppq_bars`, `sppq_gas_map`, `sppq_storage_map`, `curtail26_run`, `curtail26_bars` stills; then the square films, `check_post_film.py`, first-five readers from film 145.
+- Part AH: the next twenty questions.
