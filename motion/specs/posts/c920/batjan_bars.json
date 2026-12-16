@@ -3,7 +3,7 @@
  "kind": "bars",
  "title": "What a 2-hour battery in Texas would have earned each month of 2026, January to October",
  "titleLines": 3,
- "source": "Source: the ERW's battery revenue model (battery_stack_monthly), from ERCOT's day-ahead energy and ancillary service prices. A 2-hour battery at ERCOT's hub average on the day-ahead schedule, US dollars a MW of power; not what any battery earned.",
+ "source": "Source: the ERW's battery revenue model (battery_stack_monthly), from ERCOT's day-ahead prices. A 2-hour battery at ERCOT's hub average on the day-ahead schedule, $ a MW of power; not what any battery earned.",
  "rows": [
   {
    "label": "Jan",
@@ -102,7 +102,7 @@
   },
   {
    "v": 12000,
-   "label": "$12,000 a MW"
+   "label": "$12,000"
   }
  ],
  "ticker": {
@@ -112,6 +112,7 @@
   "series": 0,
   "words": "a MW of power,\nday-ahead schedule:"
  },
+ "holdRow": 0,
  "notes": [
   {
    "i": 0,
@@ -135,7 +136,21 @@
    "titleLines": 4
   },
   "x": {
-   "scale": 1.08
+   "scale": 1.15,
+   "notes": [
+    {
+     "i": 6,
+     "dx": 0,
+     "dy": -170,
+     "tone": "cardinal",
+     "series": 0,
+     "text": [
+      "January: 27% of",
+      "January to October,",
+      "$7,001 of it from reserves"
+     ]
+    }
+   ]
   }
  },
  "facts": {

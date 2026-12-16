@@ -1,0 +1,23 @@
+# check_post_film.py --strict --grid --safe-bottom 0.13, Y20 and Y21 Reels; only canwin_run passed and is kept (canwin_bars 32%, batjan_bars 40%, batrev_bars 37% empty: not offered, deleted)
+PASS canwin_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 16%  front load 17%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 23% empty
+     ####........
+     ############
+     ###########.
+     #########...
+     ##########..
+     ##########..
+     .....#..####
+     .....##.####
+     ##########..
+     .#.#######..
+     ###########.
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+1 films read, 1 pass, 0 fail

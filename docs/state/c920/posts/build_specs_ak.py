@@ -77,16 +77,19 @@ def canada():
          "notes": [{"i": len(ys) - 1, "dx": 24, "dy": -330, "tone": "cardinal", "series": 0, "anchor": "right",
                     "text": ["The least of 18 winters.", "Average winter of", f"2016 to 2025: {avg / 1e6:.1f}"]}],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
+         # 14:36 stills: the 4:5 plot is taller, so the note needs a larger lift to clear the bars
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ,
+                    "p45": {"notes": [{"i": len(ys) - 1, "dx": 24, "dy": -530, "tone": "cardinal", "series": 0, "anchor": "right",
+                                       "text": ["The least of 18 winters.", "Average winter of", f"2016 to 2025: {avg / 1e6:.1f}"]}]}},
          "facts": {"question": "q684", "net_mwh": {winter(y): NET[y] for y in ys}, "average_winter_mwh": avg}})
     put({"id": "canwin_run", "kind": "run",
          "title": "Canada's electricity sold to the US and bought back from it, each winter, 2008-09 to 2025-26",
          "titleLines": 3, "source": src + " TWh.",
          "x": [winter(y) for y in ys], "xTicks": [{"i": i, "label": winter(y)} for i, y in enumerate(ys) if y in ticks],
-         "runYMin": 0, "yMax": 20, "yTicks": [{"v": 0, "label": "0"}, {"v": 5, "label": "5"}, {"v": 10, "label": "10"}, {"v": 15, "label": "15 TWh"}],   # the unit off the top tick (film 162's reader)
+         "runYMin": 0, "yMax": 20, "yTicks": [{"v": 0, "label": "0"}, {"v": 5, "label": "5"}, {"v": 10, "label": "10"}, {"v": 15, "label": "15"}, {"v": 20, "label": "20 TWh"}],   # film 170's reader: the line climbed past the top labelled tick
          "series": [{"name": "Sold to the US", "tone": "cardinal", "values": [round(E[y] / 1e6, 4) for y in ys], "nameV": round(E[2009] / 1e6 + 4, 1)},
                     {"name": "Bought back", "tone": "mark", "values": [round(I[y] / 1e6, 4) for y in ys], "nameV": round(I[2009] / 1e6 - 1, 1)}],
-         "ticker": {"prefix": "", "decimals": 1, "suffix": " TWh", "series": 0, "words": "sold to the US in the winter of"},
+         "ticker": {"prefix": "", "decimals": 1, "suffix": " TWh", "series": 0, "words": "sold to the US, December\nto February of the winter"},   # film 170's reader: "winter" was not defined
          "endWords": ["2025-26: 9.1 sold,", "7.7 bought back"],
          "endAt": {"px": 0.98, "py": 0.04},
          "frames": 300,
@@ -124,35 +127,43 @@ def battery():
           round(min(early)), round(max(early)), round(JO[2021] / 1e6, 1)),
          (2026, 9, 46887, 98015, 403871, 90, 255778, 133577, 292019, 3.3))
     S.CHECKS.append("note batrev: " + str({y: round(JO[y]) for y in ys}))
-    src = ("Source: the ERW's battery revenue model (battery_stack_monthly), from ERCOT's day-ahead energy and ancillary service prices. "
-           "A 2-hour battery at ERCOT's hub average on the day-ahead schedule, US dollars a MW of power; not what any battery earned.")
+    # 14:36 stills: batrev's source ran off the foot of the square; shortened for both
+    src = ("Source: the ERW's battery revenue model (battery_stack_monthly), from ERCOT's day-ahead prices. A 2-hour battery at ERCOT's "
+           "hub average on the day-ahead schedule, $ a MW of power; not what any battery earned.")
     MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct"]
     put({"id": "batjan_bars", "kind": "bars",
          "title": "What a 2-hour battery in Texas would have earned each month of 2026, January to October",
          "titleLines": 3, "source": src,
          "rows": [{"label": MON[i], "value": round(M[m], 4), "display": f"${M[m]:,.0f}" if i in (0, 9) else "",
                    "tone": "cardinal" if i == 0 else "ink", "tick": True, "name": MON[i] + " 2026"} for i, m in enumerate(ms)],
-         "yMax": 12500, "yTicks": [{"v": 0, "label": "0"}, {"v": 4000, "label": "4,000"}, {"v": 8000, "label": "8,000"}, {"v": 12000, "label": "$12,000 a MW"}],
+         "yMax": 12500, "yTicks": [{"v": 0, "label": "0"}, {"v": 4000, "label": "4,000"}, {"v": 8000, "label": "8,000"}, {"v": 12000, "label": "$12,000"}],
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a MW of power,\nday-ahead schedule:"},
+         "holdRow": 0,   # once the sweep ends the figure names January, the point (14:38 stills: it ended on October)
          "notes": [{"i": 0, "dx": 70, "dy": 40, "tone": "cardinal", "series": 0, "anchor": "left",
                     "text": ["January: 27% of", "January to October"]}],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
+         # 14:37 film: 28% empty at 1.08, the upper right over the low months; the note moves there with the reserves' part
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": {"scale": 1.15, "notes": [
+             {"i": 6, "dx": 0, "dy": -170, "tone": "cardinal", "series": 0,
+              "text": ["January: 27% of", "January to October,", f"${f['dayahead_top_ancillary']:,.0f} of it from reserves"]}]}},
          "facts": {"question": "q688", "usd_per_mw": M}})
     ry = [y for y in ys if y >= 2022]
     put({"id": "batrev_bars", "kind": "bars",
          "title": "What a 2-hour battery in Texas would have earned from January to October, 2022 to 2026",
          "titleLines": 3,
-         "source": src + " 2018 to 2020: $133,577 to $292,019; 2021: $3.3 million, with February's storm.",
+         "source": src + " 2018 to 2020: $133,577 to $292,019; 2021: $3.3 million (February's storm).",
          "rows": [{"label": str(y), "value": round(JO[y], 4), "display": f"${JO[y]:,.0f}",
                    "tone": "cardinal" if y == 2026 else "ink", "tick": True, "name": str(y)} for y in ry],
          "yMax": 420000, "yTicks": [{"v": 0, "label": "0"}, {"v": 100000, "label": "100,000"}, {"v": 200000, "label": "200,000"},
-                                    {"v": 300000, "label": "300,000"}, {"v": 400000, "label": "$400,000 a MW"}],
+                                    {"v": 300000, "label": "300,000"}, {"v": 400000, "label": "$400,000"}],
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a MW of power,\nJanuary to October"},
          "notes": [{"i": len(ry) - 1, "dx": 0, "dy": -60, "tone": "cardinal", "series": 0, "anchor": "right",
                     "text": ["The least of", "nine years held"]}],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
+         # 14:37 film: 27% empty at 1.08; the note says how far below 2023 (checked above: 90%)
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": {"scale": 1.15, "notes": [
+             {"i": len(ry) - 1, "dx": 0, "dy": -60, "tone": "cardinal", "series": 0, "anchor": "right",
+              "text": ["The least of", "nine years held,", f"{100 * (1 - JO[2026] / JO[2023]):.0f}% below 2023"]}]}},
          "facts": {"question": "q688", "janoct_usd_per_mw": {str(y): JO[y] for y in ys}}})
 
 

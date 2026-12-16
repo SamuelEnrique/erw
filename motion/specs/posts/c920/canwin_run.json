@@ -59,7 +59,11 @@
   },
   {
    "v": 15,
-   "label": "15 TWh"
+   "label": "15"
+  },
+  {
+   "v": 20,
+   "label": "20 TWh"
   }
  ],
  "series": [
@@ -119,7 +123,7 @@
   "decimals": 1,
   "suffix": " TWh",
   "series": 0,
-  "words": "sold to the US in the winter of"
+  "words": "sold to the US, December\nto February of the winter"
  },
  "endWords": [
   "2025-26: 9.1 sold,",

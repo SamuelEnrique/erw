@@ -201,6 +201,23 @@
   },
   "x": {
    "scale": 1.08
+  },
+  "p45": {
+   "notes": [
+    {
+     "i": 17,
+     "dx": 24,
+     "dy": -530,
+     "tone": "cardinal",
+     "series": 0,
+     "anchor": "right",
+     "text": [
+      "The least of 18 winters.",
+      "Average winter of",
+      "2016 to 2025: 10.5"
+     ]
+    }
+   ]
   }
  },
  "facts": {
