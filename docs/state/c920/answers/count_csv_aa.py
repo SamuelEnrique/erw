@@ -95,6 +95,32 @@ def main():
         put("q484", f"permian_kbd_{y}", sum(pm[m] for m in ms) / len(ms)); put("q484", f"us_kbd_{y}", sum(us[m] for m in ms) / len(ms))
         put("q484", f"share_pct_{y}", 100 * sum(pm[m] for m in ms) / sum(us[m] for m in ms))
 
+    # q484, extended for round Y25's kept finding (Y5) before route 1 was extended: the same months (January to July) of each year
+    # 2015 (the basin series' first) to 2026, the Permian's mean and the US mean, and the share; and each state's mean of the same
+    # months, 2016 and 2026 (EIA's crude by state, kbbl/d; states only: no region, no federal offshore area, and Alaska's North
+    # Slope, which is within Alaska, not added); a state missing a month in either year is left out and counted
+    ms7 = [m[5:] for m in us if m[:4] == "2026" and m in pm]
+    for y in range(2015, 2027):
+        mm = [f"{y}-{m}" for m in ms7]
+        put("q484", f"yr_share_pct_{y}", 100 * sum(pm[m] for m in mm) / sum(us[m] for m in mm))
+        put("q484", f"yr_permian_kbd_{y}", sum(pm[m] for m in mm) / len(mm))
+    sd = collections.defaultdict(dict)
+    for r in rows("eia_crude_production_state_monthly"):
+        e = r["entity"].split(":")
+        if r["variable"] != "field_production_per_day" or r["value"] == "" or not (e[1].startswith("S") and len(e[1]) == 3) or e[2] == "MANFPAK":
+            continue
+        if r["ts_utc"][:4] in ("2016", "2026") and r["ts_utc"][5:7] in ms7:
+            sd[e[1][1:]][r["ts_utc"][:7]] = float(r["value"])
+    left = 0
+    for st_, d in sd.items():
+        n16 = sum(1 for m in d if m[:4] == "2016"); n26 = sum(1 for m in d if m[:4] == "2026")
+        if n16 != len(ms7) or n26 != len(ms7):
+            left += 1
+            continue
+        a16 = sum(v for m, v in d.items() if m[:4] == "2016") / n16; a26 = sum(v for m, v in d.items() if m[:4] == "2026") / n26
+        put("q484", f"st_kbd_2016_{st_}", a16); put("q484", f"st_kbd_2026_{st_}", a26)
+    put("q484", "states_left_out", float(left))
+
     # q485: crude oil from federal and Native American land and water (ONRR, every oil series, bbl) over US field production
     # (kbbl, times 1,000), 2025 and 2015; the federal offshore part apart
     on = collections.defaultdict(float); off = collections.defaultdict(float)
