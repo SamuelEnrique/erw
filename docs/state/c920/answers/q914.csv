@@ -1,0 +1,29 @@
+# Chain 920, q914: Where in the country did diesel at the pump get dearer or cheaper the most in the year to early December 2026?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:30:55Z
+# Careful: EIA's weekly retail price of on-highway diesel (USD a gallon, all types, including taxes) for the US, its fuel regions (PADDs) and the states and cities EIA prices, the week of 14 December 2026 against the week of 15 December 2025.
+# eia_regional_retail_fuel_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia_regional_retail_fuel_prices: Retrieved: 20261216T085310Z (UTC) by warehouse/connectors/eia_board.py
+# eia_regional_retail_fuel_prices: Source: eia:petroleum/pri/gnd:regional EIA, Gasoline and Diesel Fuel Update (weekly retail prices), https://www.eia.gov/petroleum/gasdiesel/
+table,entity,variable,ts_utc,value,role,label
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2025-12-15T00:00:00Z,3.607,week,U.S.
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2026-12-14T00:00:00Z,5.015,week,U.S.
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R10_DPG,retail_price,2025-12-15T00:00:00Z,3.703,week,PADD 1
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R10_DPG,retail_price,2026-12-14T00:00:00Z,5.155,week,PADD 1
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R1X_DPG,retail_price,2025-12-15T00:00:00Z,4.064,week,PADD 1A
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R1X_DPG,retail_price,2026-12-14T00:00:00Z,5.636,week,PADD 1A
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R1Y_DPG,retail_price,2025-12-15T00:00:00Z,3.944,week,PADD 1B
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R1Y_DPG,retail_price,2026-12-14T00:00:00Z,5.675,week,PADD 1B
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R1Z_DPG,retail_price,2025-12-15T00:00:00Z,3.58,week,PADD 1C
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R1Z_DPG,retail_price,2026-12-14T00:00:00Z,4.913,week,PADD 1C
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R20_DPG,retail_price,2025-12-15T00:00:00Z,3.567,week,PADD 2
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R20_DPG,retail_price,2026-12-14T00:00:00Z,4.828,week,PADD 2
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R30_DPG,retail_price,2025-12-15T00:00:00Z,3.267,week,PADD 3
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R30_DPG,retail_price,2026-12-14T00:00:00Z,4.713,week,PADD 3
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R40_DPG,retail_price,2025-12-15T00:00:00Z,3.385,week,PADD 4
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R40_DPG,retail_price,2026-12-14T00:00:00Z,4.892,week,PADD 4
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R50_DPG,retail_price,2025-12-15T00:00:00Z,4.294,week,PADD 5
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R50_DPG,retail_price,2026-12-14T00:00:00Z,5.894,week,PADD 5
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R5XCA_DPG,retail_price,2025-12-15T00:00:00Z,3.871,week,PADD 5 EXCEPT CALIFORNIA
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_R5XCA_DPG,retail_price,2026-12-14T00:00:00Z,5.35,week,PADD 5 EXCEPT CALIFORNIA
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_SCA_DPG,retail_price,2025-12-15T00:00:00Z,4.781,week,CALIFORNIA
+eia_regional_retail_fuel_prices,eia:EMD_EPD2D_PTE_SCA_DPG,retail_price,2026-12-14T00:00:00Z,6.522,week,CALIFORNIA

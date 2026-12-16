@@ -1,0 +1,18 @@
+# Chain 920, q911: How much power did the lower 48 take from Canada and from Mexico from mid-September to mid-December 2026, and how much did it send back?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:30:55Z
+# Careful: In part: eia930_all_interchange begins 13 September 2026. The US balancing authorities' own hourly reports of interchange with Canadian and Mexican neighbours (MW as MWh, positive when the US side exports), 13 September to the last hour held; EIA's region rows left out.
+# eia930_all_interchange: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia930_all_interchange: Retrieved: 20261216T081047Z (UTC) by warehouse/connectors/eia930_interchange.py via the EIA API v2
+# eia930_all_interchange: Source: eia:electricity/rto/interchange-data Form EIA-930, Hourly Electric Grid Monitor: hourly interchange between balancing authorities, https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_all_interchange,eia930:BPAT-BCHA,"interchange_mw, sum",2026-09-13T00:00:00Z,-1521111.0,13 September to the last hour (MWh),canada
+eia930_all_interchange,eia930:ISNE-HQT,"interchange_mw, sum",2026-09-13T00:00:00Z,353812.0,13 September to the last hour (MWh),canada
+eia930_all_interchange,eia930:ISNE-NBSO,"interchange_mw, sum",2026-09-13T00:00:00Z,103163.0,13 September to the last hour (MWh),canada
+eia930_all_interchange,eia930:MISO-IESO,"interchange_mw, sum",2026-09-13T00:00:00Z,-1353366.0,13 September to the last hour (MWh),canada
+eia930_all_interchange,eia930:MISO-MHEB,"interchange_mw, sum",2026-09-13T00:00:00Z,-1731593.0,13 September to the last hour (MWh),canada
+eia930_all_interchange,eia930:NWMT-AESO,"interchange_mw, sum",2026-09-13T00:00:00Z,0.0,13 September to the last hour (MWh),canada
+eia930_all_interchange,eia930:NYIS-HQT,"interchange_mw, sum",2026-09-13T00:00:00Z,236308.0,13 September to the last hour (MWh),canada
+eia930_all_interchange,eia930:NYIS-IESO,"interchange_mw, sum",2026-09-13T00:00:00Z,-783721.0,13 September to the last hour (MWh),canada
+eia930_all_interchange,eia930:SWPP-SPC,"interchange_mw, sum",2026-09-13T00:00:00Z,-96250.0,13 September to the last hour (MWh),canada
+eia930_all_interchange,eia930:CISO-CEN,"interchange_mw, sum",2026-09-13T00:00:00Z,117591.0,13 September to the last hour (MWh),mexico
+eia930_all_interchange,eia930:ERCO-CEN,"interchange_mw, sum",2026-09-13T00:00:00Z,56338.0,13 September to the last hour (MWh),mexico

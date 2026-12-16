@@ -1,0 +1,24 @@
+# Chain 920, q905: On how many days of 2026 did California's batteries meet more than a fifth of the evening peak, and since when?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:30:55Z
+# Careful: CAISO's batteries' share of the evening peak (the ERW's caiso_reliability_daily, from CAISO's own battery output), each day held from 24 August 2025 to 13 December 2026; a day counts when the share is above 20%.
+# caiso_reliability_daily: Retrieved: 20261216T185151Z (UTC) by warehouse/derived/caiso_reliability.py
+# caiso_reliability_daily: Source: erw:caiso_reliability ERW derived table, California reliability method (docs/methods/california_reliability.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/california_reliability.md
+# caiso_reliability_daily: File holds 20986 rows, 1998-05-30T00:00:00Z to 2026-12-13T00:00:00Z. This run wrote 20986 rows: 20986 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2025-08-01T00:00:00Z,6.0,month,of 8 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2025-09-01T00:00:00Z,21.0,month,of 30 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2025-10-01T00:00:00Z,24.0,month,of 31 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2025-11-01T00:00:00Z,13.0,month,of 28 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2025-12-01T00:00:00Z,17.0,month,of 31 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-01-01T00:00:00Z,22.0,month,of 29 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-02-01T00:00:00Z,23.0,month,of 26 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-03-01T00:00:00Z,28.0,month,of 30 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-04-01T00:00:00Z,30.0,month,of 30 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-05-01T00:00:00Z,28.0,month,of 31 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-06-01T00:00:00Z,18.0,month,of 30 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-07-01T00:00:00Z,5.0,month,of 31 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-08-01T00:00:00Z,6.0,month,of 31 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-09-01T00:00:00Z,9.0,month,of 30 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-10-01T00:00:00Z,18.0,month,of 30 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-11-01T00:00:00Z,21.0,month,of 28 days
+caiso_reliability_daily,caiso:ISO,"battery_share_pct > 20, days",2026-12-01T00:00:00Z,8.0,month,of 13 days

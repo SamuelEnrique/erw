@@ -1,0 +1,19 @@
+# Chain 920, q915: Are the funds that trade crude oil futures betting on a higher or a lower price going into 2027, against a year before and every December held?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:30:55Z
+# Careful: The CFTC's Commitments of Traders for NYMEX light sweet crude oil (WTI, code 067651): managed money's long, short and net positions (contracts), the latest week held against the same week a year before and the first report of each December from 2015.
+# cftc_cot_positions: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
+# cftc_cot_positions: Retrieved: 20261205T152838Z (UTC) by warehouse/connectors/cftc_cot.py
+# cftc_cot_positions: Source: cftc:disaggregated_cot_futures Commodity Futures Trading Commission, Commitments of Traders, Disaggregated report, futures only, https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm
+table,entity,variable,ts_utc,value,role,label
+cftc_cot_positions,cftc:067651,managed_money_net,2015-12-01T00:00:00Z,79252.0,first report of December,2015
+cftc_cot_positions,cftc:067651,managed_money_net,2016-12-06T00:00:00Z,242525.0,first report of December,2016
+cftc_cot_positions,cftc:067651,managed_money_net,2017-12-05T00:00:00Z,395080.0,first report of December,2017
+cftc_cot_positions,cftc:067651,managed_money_net,2018-12-04T00:00:00Z,103980.0,first report of December,2018
+cftc_cot_positions,cftc:067651,managed_money_net,2019-12-03T00:00:00Z,151189.0,first report of December,2019
+cftc_cot_positions,cftc:067651,managed_money_net,2020-12-01T00:00:00Z,338534.0,first report of December,2020
+cftc_cot_positions,cftc:067651,managed_money_net,2021-12-07T00:00:00Z,226493.0,first report of December,2021
+cftc_cot_positions,cftc:067651,managed_money_net,2022-12-06T00:00:00Z,144081.0,first report of December,2022
+cftc_cot_positions,cftc:067651,managed_money_net,2023-12-05T00:00:00Z,62777.0,first report of December,2023
+cftc_cot_positions,cftc:067651,managed_money_net,2024-12-03T00:00:00Z,114821.0,first report of December,2024
+cftc_cot_positions,cftc:067651,managed_money_net,2025-12-02T00:00:00Z,-34768.0,first report of December,2025
+cftc_cot_positions,cftc:067651,managed_money_net,2026-12-01T00:00:00Z,11962.0,first report of December,2026

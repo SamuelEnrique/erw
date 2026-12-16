@@ -1,0 +1,37 @@
+# Chain 920, q901: How far off was CAISO's day-ahead forecast of solar power in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:30:55Z
+# Careful: CAISO's day-ahead solar forecast against its actual solar output, its three zones (NP15, SP15, ZP26) summed, the Pacific hours of 1 to 15 December held in both years with all six series. The miss is the sum of each hour's absolute difference over the actual energy; the bias the forecast's total over the actual's.
+# caiso_wind_solar_forecast: Retrieved: 20261216T184453Z (UTC) by warehouse/connectors/caiso_wind_solar_forecast.py
+# caiso_wind_solar_forecast: Source: caiso:SLD_REN_FCST California ISO, OASIS, Wind and Solar Forecast (SLD_REN_FCST), https://oasis.caiso.com/mrioasis/logon.do
+# caiso_wind_solar_forecast: File holds 360157 rows, 2023-06-01T07:00:00Z to 2026-12-16T06:00:00Z. This run wrote 2880 rows: 288 new, 2592 replacing earlier rows with the same (entity, variable, ts_utc); 357277 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-01T08:00:00Z,9417.498170000006,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-02T08:00:00Z,10143.885580000002,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-03T08:00:00Z,7235.08991,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-04T08:00:00Z,12338.475179999998,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-05T08:00:00Z,10135.870029999998,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-06T08:00:00Z,10690.539750000002,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-07T08:00:00Z,10562.200640000003,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-08T08:00:00Z,11844.23846,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-09T08:00:00Z,8297.700920000007,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-10T08:00:00Z,9972.430919999995,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-11T08:00:00Z,8142.021729999999,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-12T08:00:00Z,7147.195290000005,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-13T08:00:00Z,2740.073109999996,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-14T08:00:00Z,2509.551609999996,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2025-12-15T08:00:00Z,4028.6421700000024,day (MWh),2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-01T08:00:00Z,10883.005119999998,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-02T08:00:00Z,10076.800070000001,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-03T08:00:00Z,17477.320639999998,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-04T08:00:00Z,18011.740660000003,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-05T08:00:00Z,11009.875869999996,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-06T08:00:00Z,14056.529789999999,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-07T08:00:00Z,13834.254450000008,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-08T08:00:00Z,14950.300739999993,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-09T08:00:00Z,21649.07408,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-10T08:00:00Z,20217.2707,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-11T08:00:00Z,21037.55398,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-12T08:00:00Z,6447.224980000004,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-13T08:00:00Z,12221.976169999998,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-14T08:00:00Z,7120.937420000004,day (MWh),2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,"solar_forecast_dam_mw less solar_actual_mw, day",2026-12-15T08:00:00Z,3768.0688399999967,day (MWh),2026

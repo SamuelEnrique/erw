@@ -1,0 +1,7 @@
+# Chain 920, q917: How much jet fuel did the country use in Thanksgiving week 2026, against the Thanksgiving weeks before?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:30:55Z
+# Careful: Refused as asked: eia_petroleum_supply_weekly holds no jet fuel supplied; its 30 series are crude oil, refinery inputs and use, stocks and trade.
+# eia_petroleum_supply_weekly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
+# eia_petroleum_supply_weekly: Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py
+# eia_petroleum_supply_weekly: Source: eia:petroleum/stoc/wstk:supply EIA, Weekly Petroleum Status Report: stocks, https://www.eia.gov/petroleum/supply/weekly/
+table,entity,variable,ts_utc,value,role,label
