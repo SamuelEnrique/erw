@@ -1,5 +1,5 @@
 # Chain 920, q929: In which month of 2026 did the central plains grid (SPP) hold back the most wind power, and how did that month compare with the same month of 2025?
-# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
 # Careful: SPP's reported wind curtailment (economic, manual and redispatch together), MWh by month, its own footprint (not SPP West), December 2026 to the 15th.
 # spp_curtailment_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # spp_curtailment_daily: Retrieved: 20261216T083219Z (UTC) by warehouse/connectors/curtailment.py

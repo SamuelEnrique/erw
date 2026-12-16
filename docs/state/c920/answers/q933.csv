@@ -1,5 +1,5 @@
 # Chain 920, q933: Which state gets the most new natural gas pipeline capacity due in 2027?
-# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
 # Careful: In part: EIA's natural gas pipeline projects (August 2026 file), projects with year in service 2027 not cancelled, denied or on hold, capacity in million cubic feet a day, by the state where the project ends (x_end_state; MX is Mexico).
 # eia_gas_pipeline_projects: Retrieved: 20261023T071304Z (UTC) by warehouse/connectors/eia_gas_pipeline_projects.py
 # eia_gas_pipeline_projects: Source: eia:naturalgas:pipeline_projects U.S. Energy Information Administration, natural gas pipeline projects, https://www.eia.gov/naturalgas/data.php

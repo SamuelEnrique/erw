@@ -514,6 +514,28 @@ def main():
     set_("q939", f, "rising_regions", int(sum(ch_[g][2] > 0 for g in reg)))
     for g in sorted(ch_):
         rows.append(row(T, f"aeo2026_emm:{g}", "all sectors average price", "2030-01-01T00:00:00Z", ch_[g][2], "change 2026 to 2030 (%)", ch_[g][3]))
+    # extended after round Y47 (kept as Y41): each year for the Texas region and the US; the price by service category; the gas price
+    ex = read(T, usecols=["entity", "ts_utc", "value", "node", "x_scenario", "x_region", "x_dollar_year", "unit"])
+    ex = ex[(ex.x_scenario == "cb2026") & ex.x_region.isin(["5-1", "5-0"]) & ex.value.notna() & ex.x_dollar_year.fillna("").astype(str).isin(["2025", ""])].copy()
+    ex["y"] = ex.ts_utc.str[:4]; ex["s"] = ex.node.str.split(": ", n=1).str[1]
+    for g, tag in (("5-1", "tre"), ("5-0", "us")):
+        z = ex[(ex.x_region == g) & (ex.s == "Electricity : End-Use Prices : All Sectors Average")]
+        assert z.y.is_unique
+        for y, v_ in zip(z.y, z.value):
+            set_("q939", f, f"{tag}_all_{y}", float(v_)); rows.append(row(T, f"aeo2026_emm:{g}", "all sectors average price", y + "-01-01T00:00:00Z", float(v_), "year (USD/kWh, 2025 dollars)", tag))
+        for cat in ("Generation", "Transmission", "Distribution"):
+            z = ex[(ex.x_region == g) & (ex.s == "Electricity : Prices by Service Category : " + cat)].set_index("y").value
+            assert z.index.is_unique
+            for y in ("2026", "2030"):
+                set_("q939", f, f"{tag}_{cat.lower()}_{y}", float(z[y])); rows.append(row(T, f"aeo2026_emm:{g}", f"price, {cat.lower()}", y + "-01-01T00:00:00Z", float(z[y]), "service category (USD/kWh)", tag))
+            set_("q939", f, f"{tag}_{cat.lower()}_change", float(z["2030"]) - float(z["2026"]))
+        z = ex[(ex.x_region == g) & (ex.s == "Electricity : Fuel Prices : Natural Gas")]
+        assert z.y.is_unique and set(z.unit) == {"USD/MMBtu"}, (len(z), set(z.unit))
+        z = z.set_index("y").value
+        for y in ("2026", "2030"):
+            set_("q939", f, f"{tag}_gas_{y}", float(z[y])); rows.append(row(T, f"aeo2026_emm:{g}", "natural gas price to power", y + "-01-01T00:00:00Z", float(z[y]), "USD/MMBtu", tag))
+    set_("q939", f, "tre_all_change", f["top_2030"] - f["top_2026"])
+    assert f["tre_generation_change"] > 0.75 * f["tre_all_change"] and f["us_generation_change"] < 0
     A["q939"]["sentence"] = (f"Texas: EIA's 2026 outlook (its baseline case) expects the average price of electricity there to rise {f['top_change_pct']:.0f}% from "
                              f"2026 to 2030 after inflation, from {100 * f['top_2026']:.1f} to {100 * f['top_2030']:.1f} cents a kWh, the most of "
                              f"{f['regions']} regions; for the US it expects {abs(f['us_change_pct']):.1f}% less, and {f['rising_regions']} regions rise.")

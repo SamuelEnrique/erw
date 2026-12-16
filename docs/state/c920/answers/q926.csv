@@ -1,5 +1,5 @@
 # Chain 920, q926: What share of Texas's power came from the wind in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
 # Careful: In part: the named table holds wind and solar only, so the share is EIA-930's Texas region (TEX) from eia930_region_fuel_hourly, wind over the sum of its seven fuels (storage left out), the UTC hours of 1 to 15 December held in both years; ERCOT's own wind (ERCO, eia930_ba_wind_solar_hourly) over the same hours is given beside it.
 # eia930_region_fuel_hourly: Retrieved: 20261216T192504Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)
 # eia930_region_fuel_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about

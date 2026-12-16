@@ -1,5 +1,5 @@
 # Chain 920, q927: Which city's area used the most more electricity in November 2026 than in November 2025?
-# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
 # Careful: In part: the 2026 table ends 27 November 07:00 UTC, so 1 to 26 November (UTC days) in both years; EIA-930's subregions (a utility's own area, a grid's zone or weather zone), not cities, those holding all 624 hours in both years. Ranked among the areas that used at least 1 million MWh in those days of 2025.
 # eia930_subba_demand_hourly_2026: Retrieved: 20261128T080246Z (UTC) by warehouse/connectors/eia930_subba.py; 56 requests of 89
 # eia930_subba_demand_hourly_2026: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/

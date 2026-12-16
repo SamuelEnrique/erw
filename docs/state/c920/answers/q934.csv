@@ -1,5 +1,5 @@
 # Chain 920, q934: By the national lab's estimate, how much cheaper will a new grid battery be to build in 2030 than in 2026?
-# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
 # Careful: The national lab's Annual Technology Baseline (2025 edition), utility-scale four-hour battery, Moderate scenario, overnight capital cost (USD a kW of power, in 2023 dollars); the table holds the R&D case only for batteries.
 # nlr_atb_electricity_costs: Retrieved: 20261021T183100Z (UTC) by warehouse/connectors/nlr_atb_costs.py
 # nlr_atb_electricity_costs: Source: nlr:atb_electricity National Laboratory of the Rockies (NLR, formerly NREL), 2025 Electricity Annual Technology Baseline (ATB) v1.0.0, https://atb.nrel.gov/electricity/

@@ -1,5 +1,5 @@
 # Chain 920, q932: What did a ton of copper, the metal of the wires, cost in November 2026, against a year before?
-# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
 # Careful: The IMF's monthly world price of copper (USD a metric ton, grade A cathode, LME), January 2019 to November 2026.
 # imf_commodity_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # imf_commodity_prices: Retrieved: 20261214T161115Z (UTC) by warehouse/connectors/imf_pcps.py

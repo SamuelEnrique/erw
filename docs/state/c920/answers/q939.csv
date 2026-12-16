@@ -1,5 +1,5 @@
 # Chain 920, q939: In which region does the government's 2026 outlook expect the price of electricity to rise the most by 2030?
-# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
 # Careful: EIA's Annual Energy Outlook 2026 by electricity market module region, its Counterfactual Baseline case (cb2026), the average end-use price over all sectors, USD a kWh in 2025 dollars, 2026 against 2030.
 # eia_aeo_emm_regions: Retrieved: 20261023T081725Z (UTC) by warehouse/connectors/eia_aeo_regions.py; 0 requests of 17
 # eia_aeo_emm_regions: Source: eia:aeo_regions U.S. Energy Information Administration, Annual Energy Outlook 2026, Table 54 (API v2, route aeo/2026, tableId 62), https://www.eia.gov/outlooks/aeo/
@@ -31,3 +31,71 @@ eia_aeo_emm_regions,aeo2026_emm:5-6,all sectors average price,2030-01-01T00:00:0
 eia_aeo_emm_regions,aeo2026_emm:5-7,all sectors average price,2030-01-01T00:00:00Z,-7.137535843081122,change 2026 to 2030 (%),Northeast Power Coordinating Council / New England
 eia_aeo_emm_regions,aeo2026_emm:5-8,all sectors average price,2030-01-01T00:00:00Z,-4.290828095096555,change 2026 to 2030 (%),Northeast Power Coordinating Council / New York City and Long Island
 eia_aeo_emm_regions,aeo2026_emm:5-9,all sectors average price,2030-01-01T00:00:00Z,-7.683149227968755,change 2026 to 2030 (%),Northeast Power Coordinating Council / Upstate New York
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2025-01-01T00:00:00Z,0.09712134,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2026-01-01T00:00:00Z,0.09206534,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2027-01-01T00:00:00Z,0.09547376,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2028-01-01T00:00:00Z,0.09713155,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2029-01-01T00:00:00Z,0.10195607,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2030-01-01T00:00:00Z,0.10469479,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2031-01-01T00:00:00Z,0.11363784,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2032-01-01T00:00:00Z,0.11173459,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2033-01-01T00:00:00Z,0.10915743,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2034-01-01T00:00:00Z,0.1095407499999999,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2035-01-01T00:00:00Z,0.10738248,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2036-01-01T00:00:00Z,0.10790975,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2037-01-01T00:00:00Z,0.10910151,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2038-01-01T00:00:00Z,0.11488608,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2039-01-01T00:00:00Z,0.11465072,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2040-01-01T00:00:00Z,0.11302303,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2041-01-01T00:00:00Z,0.10758893,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2042-01-01T00:00:00Z,0.10798123,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2043-01-01T00:00:00Z,0.10814513,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2044-01-01T00:00:00Z,0.1076379599999999,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2045-01-01T00:00:00Z,0.10722521,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2046-01-01T00:00:00Z,0.10726231,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2047-01-01T00:00:00Z,0.10732716,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2048-01-01T00:00:00Z,0.10659606,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2049-01-01T00:00:00Z,0.10608363,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,all sectors average price,2050-01-01T00:00:00Z,0.10564864,"year (USD/kWh, 2025 dollars)",tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,"price, generation",2026-01-01T00:00:00Z,0.05440149,service category (USD/kWh),tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,"price, generation",2030-01-01T00:00:00Z,0.06455244,service category (USD/kWh),tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,"price, transmission",2026-01-01T00:00:00Z,0.02490326,service category (USD/kWh),tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,"price, transmission",2030-01-01T00:00:00Z,0.02621547,service category (USD/kWh),tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,"price, distribution",2026-01-01T00:00:00Z,0.0127606,service category (USD/kWh),tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,"price, distribution",2030-01-01T00:00:00Z,0.01392687,service category (USD/kWh),tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,natural gas price to power,2026-01-01T00:00:00Z,3.763586,USD/MMBtu,tre
+eia_aeo_emm_regions,aeo2026_emm:5-1,natural gas price to power,2030-01-01T00:00:00Z,4.353528,USD/MMBtu,tre
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2025-01-01T00:00:00Z,0.13537404,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2026-01-01T00:00:00Z,0.13476963,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2027-01-01T00:00:00Z,0.13100933,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2028-01-01T00:00:00Z,0.12805821,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2029-01-01T00:00:00Z,0.12912724,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2030-01-01T00:00:00Z,0.13139532,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2031-01-01T00:00:00Z,0.13619605,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2032-01-01T00:00:00Z,0.13709163,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2033-01-01T00:00:00Z,0.137939,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2034-01-01T00:00:00Z,0.13722288,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2035-01-01T00:00:00Z,0.13632535,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2036-01-01T00:00:00Z,0.13635524,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2037-01-01T00:00:00Z,0.13720943,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2038-01-01T00:00:00Z,0.13966853,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2039-01-01T00:00:00Z,0.139265,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2040-01-01T00:00:00Z,0.13956967,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2041-01-01T00:00:00Z,0.13907455,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2042-01-01T00:00:00Z,0.13956203,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2043-01-01T00:00:00Z,0.13969563,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2044-01-01T00:00:00Z,0.13983682,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2045-01-01T00:00:00Z,0.13981838,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2046-01-01T00:00:00Z,0.13983314,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2047-01-01T00:00:00Z,0.14005122,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2048-01-01T00:00:00Z,0.14009642,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2049-01-01T00:00:00Z,0.14046062,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,all sectors average price,2050-01-01T00:00:00Z,0.14045839,"year (USD/kWh, 2025 dollars)",us
+eia_aeo_emm_regions,aeo2026_emm:5-0,"price, generation",2026-01-01T00:00:00Z,0.07473351,service category (USD/kWh),us
+eia_aeo_emm_regions,aeo2026_emm:5-0,"price, generation",2030-01-01T00:00:00Z,0.06786227,service category (USD/kWh),us
+eia_aeo_emm_regions,aeo2026_emm:5-0,"price, transmission",2026-01-01T00:00:00Z,0.01930744,service category (USD/kWh),us
+eia_aeo_emm_regions,aeo2026_emm:5-0,"price, transmission",2030-01-01T00:00:00Z,0.02108624,service category (USD/kWh),us
+eia_aeo_emm_regions,aeo2026_emm:5-0,"price, distribution",2026-01-01T00:00:00Z,0.04049008,service category (USD/kWh),us
+eia_aeo_emm_regions,aeo2026_emm:5-0,"price, distribution",2030-01-01T00:00:00Z,0.04213268,service category (USD/kWh),us
+eia_aeo_emm_regions,aeo2026_emm:5-0,natural gas price to power,2026-01-01T00:00:00Z,4.121755,USD/MMBtu,us
+eia_aeo_emm_regions,aeo2026_emm:5-0,natural gas price to power,2030-01-01T00:00:00Z,4.679072,USD/MMBtu,us

@@ -1,5 +1,5 @@
 # Chain 920, q936: What does the government's 2026 outlook expect a household to pay for a kilowatt-hour in 2030, against 2026?
-# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:04:45Z
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
 # Careful: EIA's Annual Energy Outlook 2026, its Counterfactual Baseline case (cb2026), the residential end-use price of electricity, USD a kWh in 2025 dollars (inflation taken out); the nominal series beside it.
 # eia_aeo_electricity: Retrieved: 20261021T183105Z (UTC) by warehouse/connectors/eia_aeo.py; 24 requests of 40
 # eia_aeo_electricity: Source: eia:aeo U.S. Energy Information Administration, Annual Energy Outlook 2026 (API v2, route aeo/2026), https://www.eia.gov/outlooks/aeo/
