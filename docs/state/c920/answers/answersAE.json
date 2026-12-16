@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T10:40:08Z",
+ "built": "2026-12-16T10:49:16Z",
  "tables": {
   "caiso_curtailment_intervals": [
    "# Retrieved: 20261204T182855Z (UTC) by warehouse/connectors/caiso_curtailment_intervals.py",
@@ -125,6 +125,12 @@
     "total_mwh_year_2023": 2659525.801,
     "total_mwh_year_2024": 3423376.593,
     "total_mwh_year_2025": 3765627.878,
+    "total_mwh_span_2019": 899401.051,
+    "total_mwh_span_2020": 1542421.782,
+    "total_mwh_span_2022": 2432765.691,
+    "total_mwh_span_2023": 2633337.205,
+    "total_mwh_span_2024": 3401299.065,
+    "total_mwh_span_2025": 3737420.608,
     "total_mwh_span_2026": 5611991.903000001,
     "total_mwh_span_2021": 1448403.687,
     "ratio_26_21": 3.8746048172687377,
@@ -196,12 +202,42 @@
      "sum",
      "total_mwh_year_2025",
      "y2025"
+    ],
+    [
+     "sum",
+     "total_mwh_span_2019",
+     "span2019"
+    ],
+    [
+     "sum",
+     "total_mwh_span_2020",
+     "span2020"
+    ],
+    [
+     "sum",
+     "total_mwh_span_2022",
+     "span2022"
+    ],
+    [
+     "sum",
+     "total_mwh_span_2023",
+     "span2023"
+    ],
+    [
+     "sum",
+     "total_mwh_span_2024",
+     "span2024"
+    ],
+    [
+     "sum",
+     "total_mwh_span_2025",
+     "span2025"
     ]
    ],
    "tables": [
     "caiso_curtailment_intervals"
    ],
-   "careful": "CAISO, wind and solar curtailment, its day rows (MWh a Pacific day, every day held, zero included; they equal the sums of the five-minute rows to 2025 and of the hourly rows by reason from 2026, which are not added again): 1 January to 3 December 2026, the newest day held, against the same days of 2021; whole years 2019 to 2025. Curtailment is what the grid turned down, for congestion or oversupply; the table does not say which plants.",
+   "careful": "CAISO, wind and solar curtailment, its day rows (MWh a Pacific day, every day held, zero included; they equal the sums of the five-minute rows to 2025 and of the hourly rows by reason from 2026, which are not added again): 1 January to 3 December 2026, the newest day held, against the same days of 2021; whole years 2019 to 2025; and the same days of each year 2019 to 2025. Curtailment is what the grid turned down, for congestion or oversupply; the table does not say which plants.",
    "note": ""
   },
   {
@@ -857,6 +893,76 @@
     "thermal_mw": 34940.474,
     "thermal_share_pct": 26.080253284639802,
     "thermal_positions": 97,
+    "state_battery_mw_AR": 322.5,
+    "state_hybrid_mw_AR": 150.0,
+    "state_solar_mw_AR": 710.74,
+    "state_thermal_mw_AR": 102.2,
+    "state_battery_mw_CO": 1634.0,
+    "state_hybrid_mw_CO": 3806.7,
+    "state_solar_mw_CO": 2190.31,
+    "state_thermal_mw_CO": 662.0,
+    "state_wind_mw_CO": 2727.5,
+    "state_thermal_mw_IA": 4.0,
+    "state_wind_mw_IA": 252.0,
+    "state_battery_mw_KS": 6741.46,
+    "state_hybrid_mw_KS": 2780.0,
+    "state_solar_mw_KS": 8015.98,
+    "state_thermal_mw_KS": 4003.084,
+    "state_wind_mw_KS": 4308.78,
+    "state_battery_mw_LA": 271.5,
+    "state_hybrid_mw_LA": 205.0,
+    "state_solar_mw_LA": 438.5,
+    "state_thermal_mw_LA": 1350.0,
+    "state_battery_mw_MO": 3886.78,
+    "state_hybrid_mw_MO": 325.0,
+    "state_solar_mw_MO": 1235.0,
+    "state_thermal_mw_MO": 2444.1,
+    "state_hybrid_mw_MT": 74.5,
+    "state_battery_mw_ND": 1072.0,
+    "state_thermal_mw_ND": 2990.0,
+    "state_wind_mw_ND": 989.86,
+    "state_battery_mw_NE": 2295.0,
+    "state_hybrid_mw_NE": 905.0,
+    "state_solar_mw_NE": 2577.7,
+    "state_thermal_mw_NE": 6077.0,
+    "state_wind_mw_NE": 1564.0,
+    "state_battery_mw_NM": 589.79,
+    "state_hybrid_mw_NM": 2851.0,
+    "state_solar_mw_NM": 1105.99,
+    "state_thermal_mw_NM": 1637.5,
+    "state_wind_mw_NM": 770.0,
+    "state_battery_mw_OK": 9997.28,
+    "state_hybrid_mw_OK": 4294.6,
+    "state_solar_mw_OK": 6686.002,
+    "state_thermal_mw_OK": 11867.53,
+    "state_wind_mw_OK": 5713.89,
+    "state_hybrid_mw_SD": 270.0,
+    "state_thermal_mw_SD": 137.96,
+    "state_wind_mw_SD": 830.6,
+    "state_battery_mw_TX": 3602.56,
+    "state_hybrid_mw_TX": 2490.0,
+    "state_solar_mw_TX": 3246.083,
+    "state_thermal_mw_TX": 3665.1,
+    "state_wind_mw_TX": 4080.83,
+    "state_hybrid_mw_WY": 950.0,
+    "state_solar_mw_WY": 310.0,
+    "state_wind_mw_WY": 1604.0,
+    "state_hybrid_mw_none": 160.0,
+    "state_all_mw_AR": 1285.44,
+    "state_all_mw_CO": 11020.51,
+    "state_all_mw_IA": 256.0,
+    "state_all_mw_KS": 25849.304,
+    "state_all_mw_LA": 2265.0,
+    "state_all_mw_MO": 7890.88,
+    "state_all_mw_MT": 74.5,
+    "state_all_mw_ND": 5051.86,
+    "state_all_mw_NE": 13418.7,
+    "state_all_mw_NM": 6954.28,
+    "state_all_mw_OK": 38559.302,
+    "state_all_mw_SD": 1238.56,
+    "state_all_mw_TX": 17084.573,
+    "state_all_mw_WY": 2864.0,
+    "state_all_mw_none": 160.0,
     "other_mw": 0.0,
     "other_share_pct": 0.0,
     "other_positions": 0.0
@@ -951,12 +1057,362 @@
      "count",
      "thermal_positions",
      "thermal"
+    ],
+    [
+     "sum",
+     "state_battery_mw_AR",
+     "st_battery_AR"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_AR",
+     "st_hybrid_AR"
+    ],
+    [
+     "sum",
+     "state_solar_mw_AR",
+     "st_solar_AR"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_AR",
+     "st_thermal_AR"
+    ],
+    [
+     "sum",
+     "state_battery_mw_CO",
+     "st_battery_CO"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_CO",
+     "st_hybrid_CO"
+    ],
+    [
+     "sum",
+     "state_solar_mw_CO",
+     "st_solar_CO"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_CO",
+     "st_thermal_CO"
+    ],
+    [
+     "sum",
+     "state_wind_mw_CO",
+     "st_wind_CO"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_IA",
+     "st_thermal_IA"
+    ],
+    [
+     "sum",
+     "state_wind_mw_IA",
+     "st_wind_IA"
+    ],
+    [
+     "sum",
+     "state_battery_mw_KS",
+     "st_battery_KS"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_KS",
+     "st_hybrid_KS"
+    ],
+    [
+     "sum",
+     "state_solar_mw_KS",
+     "st_solar_KS"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_KS",
+     "st_thermal_KS"
+    ],
+    [
+     "sum",
+     "state_wind_mw_KS",
+     "st_wind_KS"
+    ],
+    [
+     "sum",
+     "state_battery_mw_LA",
+     "st_battery_LA"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_LA",
+     "st_hybrid_LA"
+    ],
+    [
+     "sum",
+     "state_solar_mw_LA",
+     "st_solar_LA"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_LA",
+     "st_thermal_LA"
+    ],
+    [
+     "sum",
+     "state_battery_mw_MO",
+     "st_battery_MO"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_MO",
+     "st_hybrid_MO"
+    ],
+    [
+     "sum",
+     "state_solar_mw_MO",
+     "st_solar_MO"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_MO",
+     "st_thermal_MO"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_MT",
+     "st_hybrid_MT"
+    ],
+    [
+     "sum",
+     "state_battery_mw_ND",
+     "st_battery_ND"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_ND",
+     "st_thermal_ND"
+    ],
+    [
+     "sum",
+     "state_wind_mw_ND",
+     "st_wind_ND"
+    ],
+    [
+     "sum",
+     "state_battery_mw_NE",
+     "st_battery_NE"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_NE",
+     "st_hybrid_NE"
+    ],
+    [
+     "sum",
+     "state_solar_mw_NE",
+     "st_solar_NE"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_NE",
+     "st_thermal_NE"
+    ],
+    [
+     "sum",
+     "state_wind_mw_NE",
+     "st_wind_NE"
+    ],
+    [
+     "sum",
+     "state_battery_mw_NM",
+     "st_battery_NM"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_NM",
+     "st_hybrid_NM"
+    ],
+    [
+     "sum",
+     "state_solar_mw_NM",
+     "st_solar_NM"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_NM",
+     "st_thermal_NM"
+    ],
+    [
+     "sum",
+     "state_wind_mw_NM",
+     "st_wind_NM"
+    ],
+    [
+     "sum",
+     "state_battery_mw_OK",
+     "st_battery_OK"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_OK",
+     "st_hybrid_OK"
+    ],
+    [
+     "sum",
+     "state_solar_mw_OK",
+     "st_solar_OK"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_OK",
+     "st_thermal_OK"
+    ],
+    [
+     "sum",
+     "state_wind_mw_OK",
+     "st_wind_OK"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_SD",
+     "st_hybrid_SD"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_SD",
+     "st_thermal_SD"
+    ],
+    [
+     "sum",
+     "state_wind_mw_SD",
+     "st_wind_SD"
+    ],
+    [
+     "sum",
+     "state_battery_mw_TX",
+     "st_battery_TX"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_TX",
+     "st_hybrid_TX"
+    ],
+    [
+     "sum",
+     "state_solar_mw_TX",
+     "st_solar_TX"
+    ],
+    [
+     "sum",
+     "state_thermal_mw_TX",
+     "st_thermal_TX"
+    ],
+    [
+     "sum",
+     "state_wind_mw_TX",
+     "st_wind_TX"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_WY",
+     "st_hybrid_WY"
+    ],
+    [
+     "sum",
+     "state_solar_mw_WY",
+     "st_solar_WY"
+    ],
+    [
+     "sum",
+     "state_wind_mw_WY",
+     "st_wind_WY"
+    ],
+    [
+     "sum",
+     "state_hybrid_mw_none",
+     "st_hybrid_none"
+    ],
+    [
+     "sum",
+     "state_all_mw_AR",
+     "st_all_AR"
+    ],
+    [
+     "sum",
+     "state_all_mw_CO",
+     "st_all_CO"
+    ],
+    [
+     "sum",
+     "state_all_mw_IA",
+     "st_all_IA"
+    ],
+    [
+     "sum",
+     "state_all_mw_KS",
+     "st_all_KS"
+    ],
+    [
+     "sum",
+     "state_all_mw_LA",
+     "st_all_LA"
+    ],
+    [
+     "sum",
+     "state_all_mw_MO",
+     "st_all_MO"
+    ],
+    [
+     "sum",
+     "state_all_mw_MT",
+     "st_all_MT"
+    ],
+    [
+     "sum",
+     "state_all_mw_ND",
+     "st_all_ND"
+    ],
+    [
+     "sum",
+     "state_all_mw_NE",
+     "st_all_NE"
+    ],
+    [
+     "sum",
+     "state_all_mw_NM",
+     "st_all_NM"
+    ],
+    [
+     "sum",
+     "state_all_mw_OK",
+     "st_all_OK"
+    ],
+    [
+     "sum",
+     "state_all_mw_SD",
+     "st_all_SD"
+    ],
+    [
+     "sum",
+     "state_all_mw_TX",
+     "st_all_TX"
+    ],
+    [
+     "sum",
+     "state_all_mw_WY",
+     "st_all_WY"
+    ],
+    [
+     "sum",
+     "state_all_mw_none",
+     "st_all_none"
     ]
    ],
    "tables": [
     "spp_interconnection_queue"
    ],
-   "careful": "SPP's interconnection queue as the ERW last read it (7 December 2026), active positions only (withdrawn, completed, suspended and the 34 with no status left out), MW by the ISO's own fuel and technology words: battery, hybrid (solar or wind with storage, mostly), solar, wind, thermal (gas in all but one coal and two diesel positions). A position is a request, not a plant.",
+   "careful": "SPP's interconnection queue as the ERW last read it (7 December 2026), active positions only (withdrawn, completed, suspended and the 34 with no status left out), MW by the ISO's own fuel and technology words: battery, hybrid (solar or wind with storage, mostly), solar, wind, thermal (gas in all but one coal and two diesel positions); and by the state the ISO gives (one 160 MW position names none). A position is a request, not a plant.",
    "note": ""
   },
   {
@@ -1453,6 +1909,34 @@
     "ecrs_days_2026": 303,
     "ecrs_mean_2023": 80.60496643356643,
     "ecrs_days_2023": 143,
+    "rrs_mean_2018": 19.046827722772278,
+    "rrs_days_2018": 303,
+    "rrs_mean_2019": 31.680881518151814,
+    "rrs_days_2019": 303,
+    "rrs_mean_2020": 11.30475625,
+    "rrs_days_2020": 304,
+    "rrs_mean_2021": 372.73057788778874,
+    "rrs_days_2021": 303,
+    "rrs_mean_2022": 19.902051485148515,
+    "rrs_days_2022": 303,
+    "rrs_mean_2024": 6.402617434210526,
+    "rrs_days_2024": 304,
+    "rrs_mean_2025": 2.791816501650165,
+    "rrs_days_2025": 303,
+    "regup_mean_2018": 14.66703498349835,
+    "regup_days_2018": 303,
+    "regup_mean_2019": 26.120781848184816,
+    "regup_days_2019": 303,
+    "regup_mean_2020": 10.457431249999999,
+    "regup_days_2020": 304,
+    "regup_mean_2021": 291.2852118811881,
+    "regup_days_2021": 303,
+    "regup_mean_2022": 21.657004620462047,
+    "regup_days_2022": 303,
+    "regup_mean_2024": 6.680958552631579,
+    "regup_days_2024": 304,
+    "regup_mean_2025": 2.9668247524752474,
+    "regup_days_2025": 303,
     "newest_day": 20261030.0
    },
    "spec": [
@@ -1579,12 +2063,152 @@
      "count",
      "ecrs_days_2023",
      "ECRS2023"
+    ],
+    [
+     "mean",
+     "rrs_mean_2018",
+     "RRS2018"
+    ],
+    [
+     "count",
+     "rrs_days_2018",
+     "RRS2018"
+    ],
+    [
+     "mean",
+     "rrs_mean_2019",
+     "RRS2019"
+    ],
+    [
+     "count",
+     "rrs_days_2019",
+     "RRS2019"
+    ],
+    [
+     "mean",
+     "rrs_mean_2020",
+     "RRS2020"
+    ],
+    [
+     "count",
+     "rrs_days_2020",
+     "RRS2020"
+    ],
+    [
+     "mean",
+     "rrs_mean_2021",
+     "RRS2021"
+    ],
+    [
+     "count",
+     "rrs_days_2021",
+     "RRS2021"
+    ],
+    [
+     "mean",
+     "rrs_mean_2022",
+     "RRS2022"
+    ],
+    [
+     "count",
+     "rrs_days_2022",
+     "RRS2022"
+    ],
+    [
+     "mean",
+     "rrs_mean_2024",
+     "RRS2024"
+    ],
+    [
+     "count",
+     "rrs_days_2024",
+     "RRS2024"
+    ],
+    [
+     "mean",
+     "rrs_mean_2025",
+     "RRS2025"
+    ],
+    [
+     "count",
+     "rrs_days_2025",
+     "RRS2025"
+    ],
+    [
+     "mean",
+     "regup_mean_2018",
+     "REGUP2018"
+    ],
+    [
+     "count",
+     "regup_days_2018",
+     "REGUP2018"
+    ],
+    [
+     "mean",
+     "regup_mean_2019",
+     "REGUP2019"
+    ],
+    [
+     "count",
+     "regup_days_2019",
+     "REGUP2019"
+    ],
+    [
+     "mean",
+     "regup_mean_2020",
+     "REGUP2020"
+    ],
+    [
+     "count",
+     "regup_days_2020",
+     "REGUP2020"
+    ],
+    [
+     "mean",
+     "regup_mean_2021",
+     "REGUP2021"
+    ],
+    [
+     "count",
+     "regup_days_2021",
+     "REGUP2021"
+    ],
+    [
+     "mean",
+     "regup_mean_2022",
+     "REGUP2022"
+    ],
+    [
+     "count",
+     "regup_days_2022",
+     "REGUP2022"
+    ],
+    [
+     "mean",
+     "regup_mean_2024",
+     "REGUP2024"
+    ],
+    [
+     "count",
+     "regup_days_2024",
+     "REGUP2024"
+    ],
+    [
+     "mean",
+     "regup_mean_2025",
+     "REGUP2025"
+    ],
+    [
+     "count",
+     "regup_days_2025",
+     "REGUP2025"
     ]
    ],
    "tables": [
     "ercot_as_prices_daily"
    ],
-   "careful": "ERCOT's reserve (ancillary service) prices, the day-ahead clearing price for capacity, the day's mean of its hours (USD a MW-hour, the ERW's daily summary), the mean of the days, each service, 1 January to 30 October 2026 (the newest day held) against the same days of 2023. ECRS began in June 2023: its 2023 figure covers its own days and is not compared. Prices, not the amounts bought or the cost in all.",
+   "careful": "ERCOT's reserve (ancillary service) prices, the day-ahead clearing price for capacity, the day's mean of its hours (USD a MW-hour, the ERW's daily summary), the mean of the days, each service, 1 January to 30 October 2026 (the newest day held) against the same days of 2023; for the responsive reserve and regulation up, the same days of each year from 2018 (2021 holds February's storm). ECRS began in June 2023: its 2023 figure covers its own days and is not compared. Prices, not the amounts bought or the cost in all.",
    "note": ""
   },
   {

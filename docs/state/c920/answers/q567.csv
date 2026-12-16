@@ -1,5 +1,5 @@
 # Chain 920, q567: Which European country's homes pay the most for electricity, and which the least?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:49:16Z
 # Careful: Refused as asked: Eurostat's table held here gives homes' electricity by end use (MWh), not its price. Held: the share of homes' electricity used to heat space, 2024 (the newest year), each area that splits it (36 of Eurostat's areas, members and neighbours; the EU27 kept apart). A share of electricity only: homes heated by gas or oil use little electricity for heat.
 # eurostat_household_electricity_annual: Retrieved: 20261026T031957Z (UTC) by warehouse/connectors/eurostat_household_electricity.py; the file retrieved 2026-10-26T03:16:41Z
 # eurostat_household_electricity_annual: Source: eurostat:nrg_d_hhq Eurostat, Disaggregated final energy consumption in households, quantities (nrg_d_hhq), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table

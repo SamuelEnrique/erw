@@ -1,5 +1,5 @@
 # Chain 920, q564: How much power could America get from the dams it already has that make none?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:49:16Z
 # Careful: Oak Ridge National Laboratory, the 2012 national assessment of hydropower potential at existing dams that make no power, every dam with more than 1 MW of potential: ORNL's potential capacity (MW) and yearly energy (MWh). Estimates from flows and heads not measured at the dams (ORNL's caution); a potential, not a plan. Dams on a state border (geo empty) are not given to a state.
 # ornl_npd_potential: Retrieved: 20261023T113110Z (UTC) by warehouse/connectors/ornl_npd.py; the workbook retrieved 2026-10-23T11:05:59Z, last modified 2024-08-29T14:41:15Z
 # ornl_npd_potential: Source: ornl:npd_potential Oak Ridge National Laboratory, HydroSource, U.S. Hydropower Potential from Existing Non-powered Dams (greater than 1MW), NHAAP_NPD_FY11_1MW (B. Hadjerioua, Y. Wei and S.-C. Kao, 2012, DOE/EE-0711), https://hydrosource.ornl.gov/data/datasets/us-hydropower-potential-existing-non-powered-dams-greater-1mw/

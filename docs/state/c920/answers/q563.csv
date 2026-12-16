@@ -1,5 +1,5 @@
 # Chain 920, q563: When did the Texas grid set its four official peaks this year: which months and hours, and did any come in winter?
-# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:49:16Z
 # Careful: Refused in part: ERCOT takes its four coincident peaks from the summer months, June to September, so no winter peak can be among them, and 2026's are not held (ERCOT names them after the summer; 2021 is not held either). Held: the 28 intervals of 2018, 2019, 2020 and 2022 to 2025, ERCOT's load in each (MW, the Total row of its calculation) and the Central time each began.
 # ercot_4cp_intervals: Retrieved: 20261020T102319Z (UTC) by warehouse/connectors/ercot_4cp.py
 # ercot_4cp_intervals: Source: ercot:NP9-83-M ERCOT, Four Coincident Peak Calculations (report type 13037; prior years: the page's Key Documents), https://www.ercot.com/mktinfo/data_agg/4cp
