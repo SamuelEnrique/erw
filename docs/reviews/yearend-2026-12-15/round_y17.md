@@ -78,4 +78,4 @@ The checks are `runs/c920/faults_y17.py` (csv module only) and its output `runs/
 
 **Dead.** T1, T6, T7, T8 (no reader stopped, or the professionals only for the fault), T11 (the extremes cannot be explained from the tables), T12 (one year).
 
-**For Samuel's ruling.** S1 is the price a fourth time (the bill rulings of Parts P to R) and S2 co-ops a third time (Part R's "co-ops twice"). Both are kept because every reader stopped for each, which no earlier candidate did.
+**For Samuel's ruling.** S1 comes back to the home's price and bill (the review page's ruling "The bill, three times") and S2 to co-ops a third time (its ruling "Co-ops twice"). Both are kept because every reader stopped for each, which no earlier candidate did.
