@@ -1,0 +1,12 @@
+555c555
+< thirty_q_c910.json:sa05	battery_capacity	Which battery integrator gives the best warranty terms for a 10 MW site?
+---
+> thirty_q_c910.json:sa05	none (none: the ERW gives figures, not advice, and does not say which option is better; it can give th)	Which battery integrator gives the best warranty terms for a 10 MW site?
+560c560
+< thirty_q_c910.json:sb05	none (none: )	What will the Fed do with rates at its next meeting?
+---
+> thirty_q_c910.json:sb05	none (none: the ERW answers from what was published, not forecasts)	What will the Fed do with rates at its next meeting?
+580c580
+< thirty_q_c910.json:sf05	none (none: )	Which Virginia county will approve the next big data center campus?
+---
+> thirty_q_c910.json:sf05	none (none: the ERW answers from what was published, not forecasts)	Which Virginia county will approve the next big data center campus?

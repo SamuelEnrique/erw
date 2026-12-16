@@ -1131,5 +1131,33 @@ def main(argv=None):
     return 0 if card.get("id") != "research_refusal" else 4
 
 
+# chain 910 (session 23206, the seventeenth thirty's refusals): "What will the Fed do with rates at its next meeting?" (sb05) and "Which
+# Virginia county will approve the next big data center campus?" (sf05) were refused with no reason and, with the planner on, sent to it;
+# "Which battery integrator gives the best warranty terms for a 10 MW site?" (sa05) was refused for its "10 MW" by the battery capacity
+# answer. A question that asks what someone will do ("what, which, who, where, when or how ... will", not "will have") or about the next
+# meeting, decision, auction, campus or the like is a forecast, named when no other reason is; one that asks who gives the best (or better)
+# terms, warranty, deal, vendor or the like asks for advice, refused before any answer as pick's own advice rule is. Of the asked questions
+# these words reach, every other was already refused, and keeps its reason
+FORECAST_206 = re.compile(r"\b(what|which|who|where|when|how|whether)\b[^?]*\bwill\b(?!\s+have\b)|\bnext\s+(?:\w+\s+){0,2}(meeting|decision|"
+                          r"auction|election|campus|project|announcement|deal|ruling|order|filing|rate case|hike|cut)\b", re.I)
+ADVICE_206 = re.compile(r"\b(which|who|what)\b[^?]*\b(gives|offers|provides|has|makes|sells|writes)\s+the\s+(best|better|strongest|most generous)\b"
+                        r"|\b(best|better)\s+(warranty|warranties|terms|deal|vendor|supplier|integrator|contractor|developer|installer|partner)\b", re.I)
+FORECAST_REASON_206 = "the ERW answers from what was published, not forecasts"
+ADVICE_REASON_206 = ("the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each")
+_pick_206 = pick
+
+
+def pick(question):      # noqa: F811
+    mod, why = _pick_206(question)
+    if why and why[0] == "held":
+        return mod, why
+    q = common.places_written_whole(common.dates_written_whole(question or ""))
+    if ADVICE_206.search(q):
+        return None, ("none", sorted(set(why[1]) | {ADVICE_REASON_206}) if (mod is None and why[0] == "none") else [ADVICE_REASON_206])
+    if mod is None and why[0] == "none" and not why[1] and FORECAST_206.search(q):
+        return None, ("none", [FORECAST_REASON_206])
+    return mod, why
+
+
 if __name__ == "__main__":
     sys.exit(main())
