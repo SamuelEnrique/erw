@@ -2325,3 +2325,61 @@ Stills (14) and films (14) rendered under the build lock, mended on `check_post_
 **Dead in Part AL.**
 - **Failed the panel:** q716, q703, q705, q713, q712 and q709.
 - **Not sent:** see above.
+
+## Part AM: the 20 answers (q721 to q740)
+
+**Scored for round Y37 (nine sent):** q723 the Christmas dip in 2019 against 2024, q722 the part that emptied most on Christmas Day, q730 ERCOT's nodes around the hub, q726 and q727 home gas from other suppliers, q735 the wait to connect, q733 California's most binding limit, q738 the outlook to 2030, q734 the energy of one AI question, q739 small utilities' cents a kWh.
+
+**Not sent** (`preregistered_y37.md`):
+- q731 and q732: refused as asked (the tables hold the ERW's forecasts and their bands only, not what happened).
+- q721: December 2025 is thin for every grid in the table, so its December is 2024's.
+- q724: one day's weather.
+- q725: pellets in January $4.38 a ton above July on average, about 2%.
+- q728: the fleet's outage share, 9.1% against 8.8%.
+- q729: the grid that gained most did so by new reactors; restarts are not marked.
+- q736: a hybrid's capacity is not split.
+- q737: one county's queue.
+- q740: the utilities' own rows only.
+
+**Round Y37 kept two, both for the trade** (`docs/reviews/yearend-2026-12-15/round_y37.md`). The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T7 (q735): every investor and every engineer stopped in every draw; four pass-ons.
+- T10 (q738): every investor stopped in every draw, the engineers in two of three; four pass-ons.
+- No outsider stopped for either. T4 (q730) stopped every professional, with no pass-on; T11 (q734) passed R4 in three draws, and R4 alone keeps nothing.
+
+**Y25 (kept, for the trade). Batteries now wait about twice as long to connect as those of five years before (q735).**
+- **Finding:** "US batteries that began running in 2021 to 2025 had waited a median 50 months from asking to connect to the grid, against 26 months for those of 2016 to 2020 (88 and 15 completed projects). Gas plants: 45 months against 38."
+- **The one number:** 50 months against 26.
+- **Why now:** the year's end, when next year's build is counted; Berkeley Lab's Queued Up, 2026 edition, is the newest held.
+- **Source line:** "Source: Berkeley Lab's Queued Up, 2026 edition, via ERW (interconnection_durations). Completed projects with both dates; months from the request to connect to the start of operation, by the years they began running. Hybrids left out."
+- **Be careful about:**
+  - The early group is 15 batteries, and young: their waits imply requests from 2013 at the earliest, and none waited over 52 months. The post says the group is small.
+  - The grids are mixed: 8 of the 15 early batteries are PJM's; of the 88 later, 37 are ERCOT's and 22 CAISO's.
+  - Completed projects only: those still waiting or withdrawn are not in it.
+  - Gas plants of 2016 to 2020 waited up to 146 months, and their median still rose, 38 to 45.
+  - More than 48 months: 56% of the later batteries, 20% of the earlier; more than 72 months: 23% against none (the run's figures, `specs_check_am.txt`).
+- **Readers:** round Y37, T7: every investor and every engineer stopped in every draw; four pass-ons.
+- **Charts:**
+  - `connwait_bars`: the median wait of each group, batteries and gas plants, months.
+  - `connwait_run`: the share of batteries that waited longer than each number of months, 2016 to 2020 against 2021 to 2025.
+  - No map: the early group is too small to split by grid.
+
+**Y26 (kept, for the trade). In EIA's 2026 outlook the Texas region adds the most electricity sales by 2030 (q738).**
+- **Finding:** "EIA's 2026 outlook, in its baseline case, has US electricity sales rising 5.4% from 2025 to 2030, from 4,069 to 4,290 TWh. The Texas Reliability Entity region adds the most, 41 TWh, three times the next, Florida's 14."
+- **The one number:** 41 TWh.
+- **Why now:** the turn of the year, when the years ahead are read; 32 of the region's 41 TWh are in 2026, the year now ending, in the outlook.
+- **Source line:** "Source: EIA's Annual Energy Outlook 2026 via ERW (eia_aeo_emm_regions), Table 54, the Counterfactual Baseline case: electricity sales to customers by Electricity Market Module region. A projection."
+- **Be careful about:**
+  - Sales to customers, not use or demand (two engineers).
+  - The Electricity Market Module's Texas Reliability Entity region, named so; not ERCOT.
+  - The Counterfactual Baseline case: AEO2026 names no Reference case.
+  - A projection; no comparison with the utilities' or grid operators' own forecasts, which no table the ERW holds carries beside it (four readers raised them).
+  - Growth in per cent: the Texas region 9.2%; the fastest, the Southwest region (WECC), 10.3%. Two regions fall: New England and Southwest Power Pool / North.
+- **Readers:** round Y37, T10: every investor stopped in every draw, the engineers in two of three; four pass-ons.
+- **Charts:**
+  - `outlook_bars`: TWh added 2025 to 2030 by each of the 25 regions, the most first.
+  - `outlook_run`: the Texas Reliability Entity region's sales each year 2025 to 2050, the axis from 0.
+  - **The map's measures, proposed:** (1) TWh added by region; (2) growth in per cent by region; (3) 2030 sales by region. None drawn: the films' maps are tiles of states, and the 25 regions cross state lines (Texas's region is not the state), so a state map would misdraw them.
+
+**Dead in Part AM.**
+- **Failed the panel:** q723, q722, q730, q726 and q727, q733, q734, q739.
+- **Not sent:** see above.
