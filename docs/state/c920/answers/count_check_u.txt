@@ -52,7 +52,7 @@ q378 natural_gas_europe_vs_2025: route 2 35.033259423503324  route 1 35.03325942
 q378 natural_gas_us_vs_2025: route 2 2.092723760463633  route 1 2.092723760463633  equal
 q379 coal_2025: route 2 0.0  route 1 0.0  equal
 q379 coal_max: route 2 417982200.0  route 1 417982200.0  equal
-q379 coal_share_2012: route 2 22.22465350450999  route 1 22.22465350450999  equal
+q379 coal_share_2012: route 2 44.45169552207112  route 1 44.45169552207112  equal
 q380 de_share_2026: route 2 51.05735985558446  route 1 51.05735985558447  equal
 q380 us_share_2026: route 2 20.794910422035016  route 1 20.794910422035016  equal
 57 figures recounted, 0 differ

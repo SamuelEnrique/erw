@@ -1,5 +1,5 @@
 # Chain 920, q380: How much of Germany's electricity came from wind and sun in 2026, against the US?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:29:50Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:33:49Z
 # Careful: January to September of each year. Germany: SMARD (Bundesnetzagentur), actual generation by source, wind on land and at sea and solar over all sources. The US: EIA-923, net generation, wind, utility-scale solar and EIA's estimate of rooftop solar, over all utility-scale generation plus that rooftop estimate. Two agencies' measures, not one; Germany's grid is about a tenth the size of the US's.
 # smard_germany_monthly: Retrieved: 20261024T024634Z (UTC) by warehouse/connectors/smard_germany.py; the answer retrieved 2026-10-24T02:45:34Z
 # smard_germany_monthly: Source: smard:market_data_month Bundesnetzagentur, SMARD market data, https://www.smard.de/en/downloadcenter/download-market-data

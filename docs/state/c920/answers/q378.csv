@@ -1,5 +1,5 @@
 # Chain 920, q378: Did the world prices of oil, natural gas and coal fall in 2026?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:29:50Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:33:49Z
 # Careful: World Bank, the Pink Sheet, monthly prices in dollars of each month: crude oil (the average of Brent, Dubai and WTI), natural gas in the US and in Europe, LNG in Japan, and Australian coal; January to September of 2026 against the same months of 2025 and of 2022, the mean of the months.
 # wb_commodity_prices_monthly: Retrieved: 20261023T100026Z (UTC) by warehouse/connectors/wb_pink_sheet.py (the workbook retrieved 2026-10-23T09:58:30Z, last modified 2026-10-02T18:57:55Z)
 # wb_commodity_prices_monthly: Source: worldbank:pink_sheet World Bank, World Bank Commodity Price Data (The Pink Sheet), https://www.worldbank.org/en/research/commodity-markets

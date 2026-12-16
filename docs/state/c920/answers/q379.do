@@ -8,11 +8,12 @@ quietly summarize value if role == "coal2012"
 assert r(N) == 1
 scalar f1 = r(mean)
 display "coal_2012 = " %20.6f f1
-* f2 = all_2012; expected 1796464003.0
+* f2 = all_2012; expected 898183737.0
 quietly summarize value if role == "tot2012"
-scalar f2 = r(sum)
+assert r(N) == 1
+scalar f2 = r(mean)
 display "all_2012 = " %20.6f f2
-* f3 = coal_share_2012; expected 22.22465350450999
+* f3 = coal_share_2012; expected 44.45169552207112
 scalar f3 = f1/f2*100
 display "coal_share_2012 = " %20.6f f3
 * f4 = coal_2024; expected 4889252.0
@@ -20,11 +21,12 @@ quietly summarize value if role == "coal2024"
 assert r(N) == 1
 scalar f4 = r(mean)
 display "coal_2024 = " %20.6f f4
-* f5 = all_2024; expected 1079162819.0
+* f5 = all_2024; expected 539581991.0
 quietly summarize value if role == "tot2024"
-scalar f5 = r(sum)
+assert r(N) == 1
+scalar f5 = r(mean)
 display "all_2024 = " %20.6f f5
-* f6 = coal_share_2024; expected 0.4530597157276598
+* f6 = coal_share_2024; expected 0.9061184549430227
 scalar f6 = f4/f5*100
 display "coal_share_2024 = " %20.6f f6
 * f7 = coal_2025; expected 0.0
@@ -32,9 +34,10 @@ quietly summarize value if role == "coal2025"
 assert r(N) == 1
 scalar f7 = r(mean)
 display "coal_2025 = " %20.6f f7
-* f8 = all_2025; expected 1090141539.0
+* f8 = all_2025; expected 545071351.0
 quietly summarize value if role == "tot2025"
-scalar f8 = r(sum)
+assert r(N) == 1
+scalar f8 = r(mean)
 display "all_2025 = " %20.6f f8
 * f9 = coal_share_2025; expected 0.0
 scalar f9 = f7/f8*100

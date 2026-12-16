@@ -1,6 +1,6 @@
 # Chain 920, q379: Did Britain burn any coal to make electricity in 2025?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:29:50Z
-# Careful: DESNZ, Digest of UK Energy Statistics 2026, table 5.3: the fuel used to make electricity in the UK by all generating companies, MWh of fuel (DESNZ's tonnes of oil equivalent), 1996 to 2025. Fuel burned, not electricity made; the UK, not Britain alone (Northern Ireland is in it).
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:33:49Z
+# Careful: DESNZ, Digest of UK Energy Statistics 2026, table 5.3: the fuel used to make electricity in the UK by all generating companies, MWh of fuel (DESNZ's tonnes of oil equivalent), 1996 to 2025; coal's share is over DESNZ's own total for all fuels. Fuel burned, not electricity made (nuclear's fuel is its heat); the UK, not Britain alone (Northern Ireland is in it).
 # desnz_uk_fuel_used_generation_annual: Retrieved: 20261025T210701Z (UTC) by warehouse/connectors/desnz_dukes_fuel_used.py; the workbook retrieved 2026-10-25T21:04:25Z; last modified 2026-07-29T17:18:39Z
 # desnz_uk_fuel_used_generation_annual: Source: desnz:dukes_5_3_fuel_used Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.3, Fuel used in generation
 # desnz_uk_fuel_used_generation_annual: File holds 900 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
@@ -95,30 +95,6 @@ desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2022-01-01T00:
 desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2023-01-01T00:00:00Z,208744544.0,gas2023,2023
 desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2024-01-01T00:00:00Z,179592786.0,gas2024,2024
 desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2025-01-01T00:00:00Z,192195054.0,gas2025,2025
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2012-01-01T00:00:00Z,399257900.0,tot2012,coal
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2012-01-01T00:00:00Z,216550600.0,tot2012,gas
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:hydro_natural_flow,fuel_used,2012-01-01T00:00:00Z,5309095.0,tot2012,hydro_natural_flow
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:nuclear,fuel_used,2012-01-01T00:00:00Z,176892300.0,tot2012,nuclear
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:oil,fuel_used,2012-01-01T00:00:00Z,8456173.0,tot2012,oil
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:other_fuels,fuel_used,2012-01-01T00:00:00Z,12931397.0,tot2012,other_fuels
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:other_renewables,fuel_used,2012-01-01T00:00:00Z,57677822.0,tot2012,other_renewables
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:total,fuel_used,2012-01-01T00:00:00Z,898183737.0,tot2012,total
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:wind_wave_and_solar_photovoltaics,fuel_used,2012-01-01T00:00:00Z,21204979.0,tot2012,wind_wave_and_solar_photovoltaics
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2024-01-01T00:00:00Z,4889252.0,tot2024,coal
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2024-01-01T00:00:00Z,179592786.0,tot2024,gas
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:hydro_natural_flow,fuel_used,2024-01-01T00:00:00Z,5730101.0,tot2024,hydro_natural_flow
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:nuclear,fuel_used,2024-01-01T00:00:00Z,102542873.0,tot2024,nuclear
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:oil,fuel_used,2024-01-01T00:00:00Z,4728758.0,tot2024,oil
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:other_fuels,fuel_used,2024-01-01T00:00:00Z,28627245.0,tot2024,other_fuels
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:other_renewables,fuel_used,2024-01-01T00:00:00Z,114846250.0,tot2024,other_renewables
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:total,fuel_used,2024-01-01T00:00:00Z,539581991.0,tot2024,total
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:wind_wave_and_solar_photovoltaics,fuel_used,2024-01-01T00:00:00Z,98623563.0,tot2024,wind_wave_and_solar_photovoltaics
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2025-01-01T00:00:00Z,0.0,tot2025,coal
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2025-01-01T00:00:00Z,192195054.0,tot2025,gas
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:hydro_natural_flow,fuel_used,2025-01-01T00:00:00Z,5385853.0,tot2025,hydro_natural_flow
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:nuclear,fuel_used,2025-01-01T00:00:00Z,91472276.0,tot2025,nuclear
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:oil,fuel_used,2025-01-01T00:00:00Z,4649674.0,tot2025,oil
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:other_fuels,fuel_used,2025-01-01T00:00:00Z,28032952.0,tot2025,other_fuels
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:other_renewables,fuel_used,2025-01-01T00:00:00Z,116752407.0,tot2025,other_renewables
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:total,fuel_used,2025-01-01T00:00:00Z,545071351.0,tot2025,total
-desnz_uk_fuel_used_generation_annual,desnz_fuel:all:wind_wave_and_solar_photovoltaics,fuel_used,2025-01-01T00:00:00Z,106581972.0,tot2025,wind_wave_and_solar_photovoltaics
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:total,fuel_used,2012-01-01T00:00:00Z,898183737.0,tot2012,"DESNZ's total, all fuels"
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:total,fuel_used,2024-01-01T00:00:00Z,539581991.0,tot2024,"DESNZ's total, all fuels"
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:total,fuel_used,2025-01-01T00:00:00Z,545071351.0,tot2025,"DESNZ's total, all fuels"

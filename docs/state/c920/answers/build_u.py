@@ -521,15 +521,14 @@ def main():
         rows.append(row(T19, r.entity, "fuel_used", r.ts_utc, r.value, f"{r.entity.split(':')[-1]}{r.ts_utc[:4]}", r.ts_utc[:4]))
         if r.entity.endswith(":coal"):
             rows.append(row(T19, r.entity, "fuel_used", r.ts_utc, r.value, "coal_all", r.ts_utc[:4]))
-    tot = uk[uk.entity.str.startswith("desnz_fuel:all:")].groupby("ts_utc").value.sum()
     for y in ("2012", "2024", "2025"):
-        for r in uk[uk.entity.str.startswith("desnz_fuel:all:") & uk.ts_utc.str.startswith(y)].itertuples():
-            rows.append(row(T19, r.entity, "fuel_used", r.ts_utc, r.value, f"tot{y}", r.entity.split(":")[-1]))
-        spec += [["val", f"coal_{y}", f"coal{y}"], ["sum", f"all_{y}", f"tot{y}"], ["share", f"coal_share_{y}", f"coal_{y}", f"all_{y}"]]
+        for r in uk[(uk.entity == "desnz_fuel:all:total") & uk.ts_utc.str.startswith(y)].itertuples():
+            rows.append(row(T19, r.entity, "fuel_used", r.ts_utc, r.value, f"tot{y}", "DESNZ's total, all fuels"))
+        spec += [["val", f"coal_{y}", f"coal{y}"], ["val", f"all_{y}", f"tot{y}"], ["share", f"coal_share_{y}", f"coal_{y}", f"all_{y}"]]
     spec += [["max", "coal_max", "coal_all"], ["argmax", "coal_max_year", "coal_all"], ["val", "gas_2025", "gas2025"], ["val", "gas_2012", "gas2012"]]
     f = answer("q379", "Did Britain burn any coal to make electricity in 2025?", "", spec, rows, [T19],
                "DESNZ, Digest of UK Energy Statistics 2026, table 5.3: the fuel used to make electricity in the UK by all generating companies, MWh of fuel (DESNZ's tonnes of oil equivalent), "
-               "1996 to 2025. Fuel burned, not electricity made; the UK, not Britain alone (Northern Ireland is in it).")
+               "1996 to 2025; coal's share is over DESNZ's own total for all fuels. Fuel burned, not electricity made (nuclear's fuel is its heat); the UK, not Britain alone (Northern Ireland is in it).")
     g = A["q379"]["figures"]
     zero = sorted(int(x["label"]) for x in rows if x["role"] == "coal_all" and float(x["value"]) == 0)
     g["zero_years"] = zero

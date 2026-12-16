@@ -6,8 +6,8 @@ Usage: python q379.py [q379.csv]
 """
 import csv, os, sys
 
-SPEC = [["val", "coal_2012", "coal2012"], ["sum", "all_2012", "tot2012"], ["share", "coal_share_2012", "coal_2012", "all_2012"], ["val", "coal_2024", "coal2024"], ["sum", "all_2024", "tot2024"], ["share", "coal_share_2024", "coal_2024", "all_2024"], ["val", "coal_2025", "coal2025"], ["sum", "all_2025", "tot2025"], ["share", "coal_share_2025", "coal_2025", "all_2025"], ["max", "coal_max", "coal_all"], ["argmax", "coal_max_year", "coal_all"], ["val", "gas_2025", "gas2025"], ["val", "gas_2012", "gas2012"]]
-EXPECTED = {"coal_2012": 399257900.0, "all_2012": 1796464003.0, "coal_share_2012": 22.22465350450999, "coal_2024": 4889252.0, "all_2024": 1079162819.0, "coal_share_2024": 0.4530597157276598, "coal_2025": 0.0, "all_2025": 1090141539.0, "coal_share_2025": 0.0, "coal_max": 417982200.0, "coal_max_year": "2006", "gas_2025": 192195054.0, "gas_2012": 216550600.0}
+SPEC = [["val", "coal_2012", "coal2012"], ["val", "all_2012", "tot2012"], ["share", "coal_share_2012", "coal_2012", "all_2012"], ["val", "coal_2024", "coal2024"], ["val", "all_2024", "tot2024"], ["share", "coal_share_2024", "coal_2024", "all_2024"], ["val", "coal_2025", "coal2025"], ["val", "all_2025", "tot2025"], ["share", "coal_share_2025", "coal_2025", "all_2025"], ["max", "coal_max", "coal_all"], ["argmax", "coal_max_year", "coal_all"], ["val", "gas_2025", "gas2025"], ["val", "gas_2012", "gas2012"]]
+EXPECTED = {"coal_2012": 399257900.0, "all_2012": 898183737.0, "coal_share_2012": 44.45169552207112, "coal_2024": 4889252.0, "all_2024": 539581991.0, "coal_share_2024": 0.9061184549430227, "coal_2025": 0.0, "all_2025": 545071351.0, "coal_share_2025": 0.0, "coal_max": 417982200.0, "coal_max_year": "2006", "gas_2025": 192195054.0, "gas_2012": 216550600.0}
 
 
 def rows(path):

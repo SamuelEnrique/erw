@@ -160,7 +160,7 @@ def main():
         put("q378", f"{s_}_vs_2025", (a / b - 1) * 100)
     # q379
     C = {r["ts_utc"][:4]: float(r["value"]) for r in rows("desnz_uk_fuel_used_generation_annual") if r["entity"] == "desnz_fuel:all:coal" and r["variable"] == "fuel_used"}
-    tot12 = sum(float(r["value"]) for r in rows("desnz_uk_fuel_used_generation_annual") if r["entity"].startswith("desnz_fuel:all:") and r["variable"] == "fuel_used" and r["ts_utc"][:4] == "2012")
+    tot12 = sum(float(r["value"]) for r in rows("desnz_uk_fuel_used_generation_annual") if r["entity"] == "desnz_fuel:all:total" and r["variable"] == "fuel_used" and r["ts_utc"][:4] == "2012")
     put("q379", "coal_2025", C["2025"]); put("q379", "coal_share_2012", C["2012"] / tot12 * 100); put("q379", "coal_max", max(C.values()))
     # q380
     de = {}; dews = {}

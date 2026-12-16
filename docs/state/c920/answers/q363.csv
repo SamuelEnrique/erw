@@ -1,5 +1,5 @@
 # Chain 920, q363: How many disasters were declared for winter storms in 2025, against the winters before?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:29:49Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:33:48Z
 # Careful: FEMA, OpenFEMA disaster declarations from 2015: each declaration (major disaster, emergency) whose incident type is winter storm, severe ice storm or snowstorm, counted once however many counties it names, by the year it was declared. 2026 is held to 2026-10-17. A declaration follows a governor's request, so it counts storms that overwhelmed a state, not every storm.
 # fema_disaster_declarations: Retrieved: 20261023T205346Z (UTC) by warehouse/connectors/fema_disasters.py; the file retrieved 2026-10-23T19:55:36Z
 # fema_disaster_declarations: Source: fema:openfema_disaster_declarations_v2 Federal Emergency Management Agency (FEMA), OpenFEMA Dataset: Disaster Declarations Summaries - v2, https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2

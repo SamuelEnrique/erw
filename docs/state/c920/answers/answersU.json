@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T04:29:50Z",
+ "built": "2026-12-16T04:33:49Z",
  "tables": {
   "noaa_uscrn_solar_monthly": [
    "# Retrieved: 20261023T225951Z (UTC) by warehouse/connectors/noaa_uscrn.py; the latest file retrieved 2026-10-23T21:31:03Z",
@@ -2407,10 +2407,10 @@
     "t_molten": 5,
     "t_other": 9,
     "technologies": {
+     "Molten Salt Reactors / Molten Chloride Fast Reactors": 5,
+     "High Temperature Gas Reactors": 11,
      "Liquid Metal Cooled Reactors": 6,
      "Other Designs/ Not Specified": 9,
-     "High Temperature Gas Reactors": 11,
-     "Molten Salt Reactors / Molten Chloride Fast Reactors": 5,
      "Light Water Reactors": 10
     }
    },
@@ -5415,16 +5415,16 @@
    "id": "q379",
    "question": "Did Britain burn any coal to make electricity in 2025?",
    "status": "answered",
-   "sentence": "No: in 2025 the UK's power stations burned no coal at all, the first year of the 30 held (from 1996). In 2012 coal was 22% of the fuel burned for power, and 0.5% in 2024; the most was 2006 (418 TWh of fuel).",
+   "sentence": "No: in 2025 the UK's power stations burned no coal at all, the first year of the 30 held (from 1996). In 2012 coal was 44% of the fuel burned for power, and 0.9% in 2024; the most was 2006 (418 TWh of fuel).",
    "figures": {
     "coal_2012": 399257900.0,
-    "all_2012": 1796464003.0,
-    "coal_share_2012": 22.22465350450999,
+    "all_2012": 898183737.0,
+    "coal_share_2012": 44.45169552207112,
     "coal_2024": 4889252.0,
-    "all_2024": 1079162819.0,
-    "coal_share_2024": 0.4530597157276598,
+    "all_2024": 539581991.0,
+    "coal_share_2024": 0.9061184549430227,
     "coal_2025": 0.0,
-    "all_2025": 1090141539.0,
+    "all_2025": 545071351.0,
     "coal_share_2025": 0.0,
     "coal_max": 417982200.0,
     "coal_max_year": "2006",
@@ -5441,7 +5441,7 @@
      "coal2012"
     ],
     [
-     "sum",
+     "val",
      "all_2012",
      "tot2012"
     ],
@@ -5457,7 +5457,7 @@
      "coal2024"
     ],
     [
-     "sum",
+     "val",
      "all_2024",
      "tot2024"
     ],
@@ -5473,7 +5473,7 @@
      "coal2025"
     ],
     [
-     "sum",
+     "val",
      "all_2025",
      "tot2025"
     ],
@@ -5507,7 +5507,7 @@
    "tables": [
     "desnz_uk_fuel_used_generation_annual"
    ],
-   "careful": "DESNZ, Digest of UK Energy Statistics 2026, table 5.3: the fuel used to make electricity in the UK by all generating companies, MWh of fuel (DESNZ's tonnes of oil equivalent), 1996 to 2025. Fuel burned, not electricity made; the UK, not Britain alone (Northern Ireland is in it).",
+   "careful": "DESNZ, Digest of UK Energy Statistics 2026, table 5.3: the fuel used to make electricity in the UK by all generating companies, MWh of fuel (DESNZ's tonnes of oil equivalent), 1996 to 2025; coal's share is over DESNZ's own total for all fuels. Fuel burned, not electricity made (nuclear's fuel is its heat); the UK, not Britain alone (Northern Ireland is in it).",
    "note": ""
   },
   {
