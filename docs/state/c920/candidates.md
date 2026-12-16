@@ -1288,3 +1288,99 @@ The questions are in `questions_t.md`, committed before any table was opened for
 **Dead in Part T.**
 - **Failed the panel:** q341 (the baselines), q346 ("for show"), q359 (no investor), q345, q352 and q353 (no reader stopped).
 - **Not sent to the panel:** q342, q350 and q351 (for the trade), q344 (reports, not storms), q349 (for Samuel), q358 (economies, not people), q347, q354 and q357 (refused), q355 and q360 (refused in part).
+
+## Part U: the 20 answers (q361 to q380)
+
+**The questions and the two routes.**
+- The questions are in `questions_u.md`, committed before any table was opened for them.
+- Route 1 is `answers/build_u.py`, with its body in `runs/c920/body_u.py`. Its `read()` refuses any table whose ERW verdict in `docs/licenses.md` is not public.
+- Route 2 is `count_csv_u.py`. It now recounts 68 figures with the csv module alone, and 0 differ.
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y19.md`.
+
+**Two of the answers sent to the panel were wrong, and the readers found both.**
+- **q379:** coal's share in 2012 is 44%, not 22%. The total row was summed with the fuels.
+- **q374:** the change in home solar prices is 24% to 46% less over 11 states, not 38% to 69%. The filter took non-residential rows.
+- **Why the recount missed them:** route 2 had copied route 1's denominator for q379, and had recounted only California for q374. Both are now mended (`da6a19495`, `48b893f58`), and route 2 recounts every state for q374.
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y19) |
+|---|---|---|---|---|---|---|---|---|---|
+| q361 | December's sunlight 66% under June's at the eight stations held (California and Texas); darkest at Redding | y | y | n | n | y | y | no: eight stations in two states | |
+| q362 | 27 billion-dollar disasters in 2024, 3.3 a year in the 1980s; 2025 refused (NOAA retired the count) | y | part | part | n | y | n | yes | T12: dead (R4 3 of 3 on outsiders; no professional stopped, no pass-on; exposure not answerable) |
+| q363 | 21 winter-storm declarations in 2026 (to 17 October), 3 in 2025 | y | n | part | n | y | y | yes | T4: dead (R4 2 of 3; 17 of the 21 are one January storm, true) |
+| q364 | 4.5 million acres in fires of 1,000 acres or more found in 2025, 10.3 million in 2020 | y | n | part | n | y | part | no: for Samuel | |
+| q365 | the El Nino zone +2.16 C in July to September 2026, the most of 77 such seasons; 1997 next at 1.79 | y | part | y | n | y | y | yes | T1: **trade**: every engineer stopped, four pass-ons; "the Pacific" and "this time of year" (true): mended |
+| q366 | 5 Atlantic hurricanes in 2025 of 13 named storms; the US part refused | y | n | n | n | y | n | no: refused in part | |
+| q367 | 523 inspection findings at nuclear plants in 2024, 894 in 2014 | part | n | part | n | y | n | no: for the trade | |
+| q368 | 41 companies and designs in talks with the NRC; 11 high temperature gas, 9 microreactors | part | n | part | n | y | part | no: for the trade | |
+| q369 | gas wells 483,326 in 2020, -1% on 2010; dry gas +59%; gas a well +60% (upper bound) | part | n | part | n | n | n | no: ends in 2020 | |
+| q370 | $13.7 billion from federal land and offshore in 2025; 2026 to August $16.6 billion, bonuses $5.0 billion | part | n | part | n | y | part | no: for the trade | |
+| q371 | 1,042 offshore incidents in 2024, 503 in 2018; 2010 and 2025 not held | part | n | n | n | y | n | no: refused in part; reported, not occurred | |
+| q372 | 77,839 turbines; Texas 19,943 (26%) | y | n | n | n | y | n | no: folded into q373 | |
+| q373 | a 2025 turbine 174 meters to the tip, 115 in 2005; the Statue refused | y | part | n | n | y | n | yes | T7: dead (no reader stopped) |
+| q374 | home solar 41% less a watt in 2023 than 2010, the middle of 11 states (batch said "about half, 38% to 69%": wrong, mended) | y | y | part | y | y | n | yes | T11: dead (one outsider stopped; the range was ours and wrong) |
+| q375 | 11.5 million homes in demand response in 2025, one in 13; 5.0 GW cut at the peak | y | part | part | y | part | part | no: for Samuel | |
+| q376 | 61% of home meters smart in 2019 (the newest by kind), 39% in 2013 | part | n | n | n | y | n | no: ends in 2019 | |
+| q377 | $10.1 billion in home energy tax credits, tax year 2023; 2.6 million and 1.5 million claims | y | y | part | y | y | part | yes | T10: **kept: R4 3 of 3, every outsider stopped, three pass-ons (all outsiders)**; can they still be claimed? (not held: for Samuel's ruling) |
+| q378 | January to September 2026 against 2025: oil +25%, Europe's gas +35%, coal +22%, US gas +2%; all below 2022 | part | n | part | n | n | part | yes | T6: dead (one outsider "cannot say"; "American gas" read as gasoline) |
+| q379 | the UK's power stations burned no coal in 2025; coal 44% of the fuel in 2012 (batch said 22%: wrong, mended) | y | n | part | n | y | n | yes | T3: dead (no reader stopped; four named the 22%) |
+| q380 | Germany 51% wind and sun, January to September 2026; the US 21% | y | part | part | n | y | n | yes | T8: dead (one investor stopped) |
+
+## The findings kept from Part U: two, for films
+
+**U1 (kept). Americans claimed $10 billion in home energy tax credits in tax year 2023 (q377, mended).**
+- **Finding:** In tax year 2023, the newest the IRS has published:
+  - 2,612,610 returns claimed the home improvement credit, $2.32 billion, about $890 each;
+  - 1,518,210 returns claimed the clean energy credit, $7.79 billion, about $5,100 each;
+  - together $10.1 billion, against $5.0 billion in 2021 and $2.2 billion in 2015, in dollars of each year.
+  - For each home electricity account: $72 in the US; Hawaii $210, California $152, Nevada $144; North Dakota $17.
+  - Home improvement claims per 100 homes: New Hampshire 3.1, Massachusetts 3.1, Rhode Island 3.1; Hawaii 0.8.
+- **The one number:** $10.1 billion.
+- **Why now:** tax season.
+- **Source line:** "Source: IRS (Statistics of Income, Historic Table 2) via ERW (irs_soi_energy_credits_annual). The residential energy credits claimed on individual returns, dollars of each tax year; for 2023 the home improvement credit and the clean energy credit together. 2023 is the newest year the IRS has published."
+- **Be careful about:**
+  - **For Samuel's ruling: whether the credits can still be claimed.** Four readers said both ended after 2025 (I d1, I d2, I d3, E d3). The tables hold no law and cannot say. Every outsider's pass-on was "ask whether we qualify", so the post must say what holds now, or it misleads.
+  - A return may claim both credits, so the claims are not summed.
+  - What was bought is not in the table. Name the two credits, not the goods.
+  - The amounts are in dollars of each year; the rules changed in 2022 and 2023 (E d2, E d3), so the rise mixes policy and demand.
+  - Home accounts stand in for homes in the map.
+- **Readers:** round Y19, T10: R4 3 of 3; every outsider stopped; three pass-ons, all outsiders ("to my husband, to ask whether we could claim it", O d3). Two engineers stopped and no investor did.
+- **Stills and films:**
+  - `tcred_run`: the US total each tax year, 2015 to 2023.
+  - `tcred_map`: dollars for each home, each state, 2023.
+  - `tcred_hi_map`: stills only, home improvement claims per 100 homes.
+- **The map.** Measures proposed:
+  1. both credits' dollars over home accounts;
+  2. home improvement claims per 100 homes;
+  3. clean energy claims per 100 homes.
+  
+  Measures 1 and 2 are drawn. Measure 3 follows measure 1: the sunny states lead both.
+
+**U2 (kept, for the trade). This summer the El Nino zone of the Pacific ran warmer than in any July to September since 1950 (q365, mended).**
+- **Finding:** From July to September 2026, the sea in the El Nino zone of the Pacific (Nino 3.4) ran 2.16 C above normal. That is the most of the 77 such seasons since the index began in 1950. The next were 1997 at 1.79 and 2015 at 1.73. Last winter (December to February) it was -0.39. The highest of any season held is +2.59, November to January 2015-16.
+- **The one number:** +2.16 C.
+- **Why now:** the winter outlook, for heating demand and gas.
+- **Source line:** "Source: NOAA (Climate Prediction Center, Oceanic Nino Index) via ERW (noaa_cpc_oni_monthly). The sea's warmth in the El Nino zone of the Pacific (Nino 3.4) against normal, July to September each year, degrees C. +0.5 or more is El Nino."
+- **Be careful about:**
+  - The El Nino zone, not "the Pacific" (all six professionals).
+  - July to September is the newest season held: "this summer", never "now" (all three outsiders, I d2, E d2, E d3).
+  - Since the index began in 1950, not "since records began" (E d2).
+  - The tables do not hold what an El Nino winter does to US weather or demand. The readers' "mild northern winter" is their own.
+  - CPC revises recent seasons.
+- **Readers:** round Y19, T1: every engineer and two investors stopped; one outsider stopped. Four pass-ons, all to gas and power desks ("to the load forecasting and gas desk people, as a mild-winter signal", E d1).
+- **Stills and films:**
+  - `nino_run`: each July to September, 1950 to 2026, with the El Nino line at +0.5.
+  - `nino_bars`: the eight warmest.
+
+**Dead in Part U.**
+- **Failed the panel:**
+  - q362: familiar, with no pass-on.
+  - q363: one storm.
+  - q374 and q379: the figures sent were wrong, and they are now mended.
+  - q378, q380 and q373.
+- **Not sent to the panel:**
+  - q361: eight stations.
+  - q364 and q375: for Samuel.
+  - q367, q368 and q370: for the trade.
+  - q369 and q376: they end in 2020 and 2019.
+  - q366 and q371: refused in part.
+  - q372: folded into q373.
