@@ -1,5 +1,5 @@
 # Chain 920, q1078: How much diesel did Canadians buy from January to July 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:51:49Z
 # Careful: Statistics Canada's supply and disposition of refined petroleum products (25-10-0081): products supplied (m3) in Canada, January to July. Diesel is held only within distillate fuel oil (diesel and light heating oil together); motor gasoline is given beside it.
 # statcan_petroleum_products_monthly: Retrieved: 20261024T093019Z (UTC) by warehouse/connectors/statcan_petroleum_products.py; the file retrieved 2026-10-24T09:05:20Z
 # statcan_petroleum_products_monthly: Source: statcan:25-10-0081-01 Statistics Canada, Table 25-10-0081-01, Petroleum products by supply and disposition, monthly, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008101

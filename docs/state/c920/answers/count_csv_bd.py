@@ -17,6 +17,7 @@ Answered in part, by name:
   of those years' span means.
 - q1064: severe drought or worse is the Monitor's D2 (cumulative), percent of the state's area, on the newest map and the map a year before.
 - q1065: the mean of each grid's hourly CO2 for each MWh generated (the table holds hours only), grids holding nine in ten hours in both years.
+- q1072 (mended after the fault check): MSHA's active coal list holds preparation plants (Facility) beside mines; the mines alone (Underground and Surface) are counted apart.
 - q1067, q1068, q1069, q1071, q1072: the lists as they stand; q1069 leaves out owners HIFLD gives as NOT AVAILABLE from the ranking.
 - q1073: World Bank's monthly prices; the US is Henry Hub, Europe the TTF, Japan LNG.
 - q1075: Eurostat's EU total of imports by crude stream ends in August 2026 (January to August); US streams by their code.
@@ -304,6 +305,18 @@ def q1072():
     for i, s in enumerate(o[:4]):
         put("q1072", f"top{i + 1}", s); put("q1072", f"top{i + 1}_mines", st[s]); put("q1072", f"top{i + 1}_employees", emp[s])
     e = max(emp, key=lambda s: (emp[s], s)); put("q1072", "most_employees", e); put("q1072", "most_employees_n", emp[e])
+    mt = collections.Counter(); ms = collections.Counter()
+    for r in rows("msha_coal_mines"):
+        if "Coal" in r["x_primary_sic"] and r["x_mine_status"] in ("Active", "New Mine"):
+            mt[r["x_mine_type"]] += 1
+            if r["x_mine_type"] in ("Underground", "Surface"):
+                ms[r["geo"].split("-")[-1]] += 1
+    for k in sorted(mt):
+        put("q1072", f"active_type_{k}", mt[k])
+    put("q1072", "mines_active", sum(ms.values()))
+    o = sorted(ms, key=lambda s: (-ms[s], s))
+    for i, s in enumerate(o[:3]):
+        put("q1072", f"mines_top{i + 1}", s); put("q1072", f"mines_top{i + 1}_n", ms[s])
 
 
 # ---------------- BD3. Fuel prices and the world's markets

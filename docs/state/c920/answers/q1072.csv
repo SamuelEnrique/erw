@@ -1,6 +1,6 @@
 # Chain 920, q1072: How many coal mines are active in the Mine Safety and Health Administration's list of October 2026, and which state has the most?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
-# Careful: MSHA's mines list: mines whose primary industry is coal, active being MSHA's Active and New Mine, by the mine's state; the employees as MSHA gives them.
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:51:49Z
+# Careful: MSHA's mines list: mines whose primary industry is coal, active being MSHA's Active and New Mine, by the mine's state; the employees as MSHA gives them. The list holds preparation plants (Facility) beside mines: the mines alone (Underground and Surface) are counted apart.
 # msha_coal_mines: Retrieved: 20261023T193441Z (UTC) by warehouse/connectors/msha_mines.py
 # msha_coal_mines: Source: msha:open_government_data Mine Safety and Health Administration (MSHA), U.S. Department of Labor, Open Government Data, https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp
 # msha_coal_mines: File holds 35736 rows, one snapshot; the previous file held 35736 rows. Per row, source, source_url and retrieved_at say where it came from.
@@ -9,3 +9,6 @@ msha_coal_mines,msha:WV,active coal mines,2026-10-23T00:00:00Z,186.0,active coal
 msha_coal_mines,msha:PA,active coal mines,2026-10-23T00:00:00Z,176.0,active coal mines,PA
 msha_coal_mines,msha:KY,active coal mines,2026-10-23T00:00:00Z,80.0,active coal mines,KY
 msha_coal_mines,msha:VA,active coal mines,2026-10-23T00:00:00Z,40.0,active coal mines,VA
+msha_coal_mines,msha:WV,"active coal mines, underground and surface",2026-10-23T00:00:00Z,127.0,"active mines, preparation plants left out",WV
+msha_coal_mines,msha:PA,"active coal mines, underground and surface",2026-10-23T00:00:00Z,117.0,"active mines, preparation plants left out",PA
+msha_coal_mines,msha:KY,"active coal mines, underground and surface",2026-10-23T00:00:00Z,55.0,"active mines, preparation plants left out",KY

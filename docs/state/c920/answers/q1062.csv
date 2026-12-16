@@ -1,5 +1,5 @@
 # Chain 920, q1062: How low did Lake Powell fall at its lowest from 1 January to 21 October 2026, against each year's lowest since it first filled?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:51:49Z
 # Careful: Refused as asked: Reclamation's daily data held is Flaming Gorge, Blue Mesa, Morrow Point and Crystal, not Lake Powell. Flaming Gorge's lowest daily pool elevation (feet above sea level) is given for each year from 1965 holding at least 360 days, and 2026 to 21 October.
 # usbr_crsp_reservoirs_daily: Retrieved: 20261024T021907Z (UTC) by warehouse/connectors/usbr_crsp_reservoirs.py; the files retrieved 917/49 2026-10-24T02:09:29Z; 917/17 2026-10-24T02:09:29Z; 917/39 2026-10-24T02:09:29Z; 917/42 2026-10-24T02:09:29Z; 913/49 2026-10-24T02:09:29Z; 913/17 2026-10-24T02:09:29Z; 913/39 2026-10-24T02:09:30Z; 913/42 2026-10-24T02:09:30Z; 914/49 2026-10-24T02:09:30Z; 914/17 2026-10-24T02:09:30Z; 914/3
 # usbr_crsp_reservoirs_daily: Source: usbr:hydrodata_crsp_reservoirs U.S. Bureau of Reclamation, Upper Colorado Basin Region, reservoir data (hydrodata), https://www.usbr.gov/uc/water/hydrodata/reservoir_data/site_map.html

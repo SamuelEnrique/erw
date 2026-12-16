@@ -1,5 +1,5 @@
 # Chain 920, q1080: Did Ireland use more electricity from January to August 2026 than in the same months of any year held?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:51:49Z
 # Careful: Answered in part: the CSO's monthly table held gives net electricity output (MWh), not use. Net output from January to August of each year held (from 2007, when net output begins in the table).
 # cso_ireland_electricity_monthly: Retrieved: 20261024T065859Z (UTC) by warehouse/connectors/cso_ireland_electricity.py; the answer retrieved 2026-10-24T06:48:25Z; updated 2026-10-09T11:00:00.000Z
 # cso_ireland_electricity_monthly: Source: cso:MSM01 Central Statistics Office, Ireland, PxStat, table MSM01, https://data.cso.ie/table/MSM01

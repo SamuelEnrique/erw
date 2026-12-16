@@ -1,5 +1,5 @@
 # Chain 920, q1077: How much electricity did Canada sell to the US from January to July 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:51:49Z
 # Careful: Statistics Canada's electricity supply and disposition (table 25-10-0016): Canada's deliveries to the US (MWh), January to July of each year held.
 # statcan_electricity_trade_monthly: Retrieved: 20261024T074632Z (UTC) by warehouse/connectors/statcan_electricity_trade.py; the file retrieved 2026-10-24T07:22:19Z
 # statcan_electricity_trade_monthly: Source: statcan:25-10-0016-01 Statistics Canada, Table 25-10-0016-01, Electric power generation, monthly receipts, deliveries and availability, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001601

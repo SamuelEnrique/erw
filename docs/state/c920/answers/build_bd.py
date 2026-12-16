@@ -356,13 +356,14 @@ def main():
 
     # ---------------- q1072
     T = "msha_coal_mines"
-    d = S(read(T, usecols=["geo", "x_mine_status", "x_primary_sic", "x_employees"]), ["geo", "x_mine_status", "x_primary_sic"])
+    d = S(read(T, usecols=["geo", "x_mine_status", "x_primary_sic", "x_employees", "x_mine_type"]), ["geo", "x_mine_status", "x_primary_sic", "x_mine_type"])
     d = d[d.x_primary_sic.str.contains("Coal", regex=False)].copy(); d["e"] = num(d.x_employees).fillna(0.0)
     a = d[d.x_mine_status.isin(["Active", "New Mine"])].copy(); a["s"] = a.geo.str.split("-").str[-1]
     n_ = a.groupby("s").size(); em = a.groupby("s").e.sum()
     rows = []
     f = answer("q1072", "How many coal mines are active in the Mine Safety and Health Administration's list of October 2026, and which state has the most?", "", [], rows, [T],
-               "MSHA's mines list: mines whose primary industry is coal, active being MSHA's Active and New Mine, by the mine's state; the employees as MSHA gives them.")
+               "MSHA's mines list: mines whose primary industry is coal, active being MSHA's Active and New Mine, by the mine's state; the employees as MSHA gives them. "
+               "The list holds preparation plants (Facility) beside mines: the mines alone (Underground and Surface) are counted apart.")
     set_("q1072", f, "active", int(len(a))); set_("q1072", f, "employees_active", float(a.e.sum()))
     k_ = d.x_mine_status.value_counts()
     for k in sorted(k_.index):
@@ -372,8 +373,17 @@ def main():
         set_("q1072", f, f"top{i + 1}", s); set_("q1072", f, f"top{i + 1}_mines", int(n_[s])); set_("q1072", f, f"top{i + 1}_employees", float(em[s]))
         rows.append(row(T, f"msha:{s}", "active coal mines", "2026-10-23T00:00:00Z", n_[s], "active coal mines", s))
     e_ = max(em.index, key=lambda s: (em[s], s)); set_("q1072", f, "most_employees", e_); set_("q1072", f, "most_employees_n", float(em[e_]))
-    A["q1072"]["sentence"] = (f"MSHA lists {f['active']} active coal mines in October 2026, {f['top1_mines']} of them in West Virginia, the most of any state, "
-                              f"with {f['top1_employees']:,.0f} of their {f['employees_active']:,.0f} employees.")
+    mt = a.x_mine_type.astype(str).value_counts()
+    for k in sorted(mt.index):
+        set_("q1072", f, f"active_type_{k}", int(mt[k]))
+    mn = a[a.x_mine_type.isin(["Underground", "Surface"])].groupby("s").size()
+    set_("q1072", f, "mines_active", int(mn.sum()))
+    o = sorted(mn.index, key=lambda s: (-mn[s], s))
+    for i, s in enumerate(o[:3]):
+        set_("q1072", f, f"mines_top{i + 1}", s); set_("q1072", f, f"mines_top{i + 1}_n", int(mn[s]))
+        rows.append(row(T, f"msha:{s}", "active coal mines, underground and surface", "2026-10-23T00:00:00Z", mn[s], "active mines, preparation plants left out", s))
+    A["q1072"]["sentence"] = (f"MSHA lists {f['mines_active']} active coal mines in October 2026 (and {f['active_type_Facility']} preparation plants), {f['mines_top1_n']} of them in West Virginia, "
+                              f"the most of any state; its mines and plants have {f['top1_employees']:,.0f} of the {f['employees_active']:,.0f} employees.")
 
     # ================= BD3
     # ---------------- q1073

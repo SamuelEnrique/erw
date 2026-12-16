@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T23:47:36Z",
+ "built": "2026-12-16T23:51:49Z",
  "tables": {
   "caiso_grid_emergencies": [
    "# Retrieved: 20261216T185004Z (UTC) by warehouse/connectors/caiso_emergencies.py; the report's revision date 10/09/2026",
@@ -629,7 +629,7 @@
    "id": "q1072",
    "question": "How many coal mines are active in the Mine Safety and Health Administration's list of October 2026, and which state has the most?",
    "status": "answered",
-   "sentence": "MSHA lists 605 active coal mines in October 2026, 186 of them in West Virginia, the most of any state, with 11,668 of their 36,077 employees.",
+   "sentence": "MSHA lists 430 active coal mines in October 2026 (and 175 preparation plants), 127 of them in West Virginia, the most of any state; its mines and plants have 11,668 of the 36,077 employees.",
    "figures": {
     "active": 605,
     "employees_active": 36077.0,
@@ -652,13 +652,23 @@
     "top4_mines": 40,
     "top4_employees": 1701.0,
     "most_employees": "WV",
-    "most_employees_n": 11668.0
+    "most_employees_n": 11668.0,
+    "active_type_Facility": 175,
+    "active_type_Surface": 292,
+    "active_type_Underground": 138,
+    "mines_active": 430,
+    "mines_top1": "WV",
+    "mines_top1_n": 127,
+    "mines_top2": "PA",
+    "mines_top2_n": 117,
+    "mines_top3": "KY",
+    "mines_top3_n": 55
    },
    "spec": [],
    "tables": [
     "msha_coal_mines"
    ],
-   "careful": "MSHA's mines list: mines whose primary industry is coal, active being MSHA's Active and New Mine, by the mine's state; the employees as MSHA gives them.",
+   "careful": "MSHA's mines list: mines whose primary industry is coal, active being MSHA's Active and New Mine, by the mine's state; the employees as MSHA gives them. The list holds preparation plants (Facility) beside mines: the mines alone (Underground and Surface) are counted apart.",
    "note": ""
   },
   {
