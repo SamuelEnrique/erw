@@ -312,3 +312,107 @@ PY = PY.replace('d = pd.read_csv(path, skiprows=skip)\n',
                 '    print("plants=%d" % d["plant_id"].nunique())\n'
                 '    print("all_generators=%d" % len(all_))\n'
                 '    print("all_nameplate_mw=%.3f" % all_["nameplate_mw"].sum())\n', 1)
+
+
+# chain 910 (session 23193, the seventeenth thirty's sa04, a battery operator's "How many MW of battery storage were operating in Texas in
+# EIA's latest monthly inventory, against a year before?", given the latest month alone). The ERW holds one EIA-860M inventory, its newest
+# month, so the fleet a year before is rebuilt from it as storage_buildout_monthly rebuilds every month (docs/methods/storage_buildout.md): a
+# battery counts at a month's end when its first operating month (EIA's operating year and month) is that month or earlier and it had not
+# retired by then; a battery of EIA's retired lists (eia860m_retired_generators, and eia860m_retired_generators_all for those retired
+# earlier) counts from its first operating month to the month before its retirement month. Each at its MW of the newest list. Read only when
+# the question names no year (a year named keeps its own reading)
+YEAR_BEFORE_193 = re.compile(r"\b(?:a|one) year (?:before|earlier|ago|prior|back)\b|\b(?:twelve|12) months (?:before|earlier|ago|prior|back)\b|"
+                             r"\b(?:a|one) year on\b|\bthe same month (?:a|one|the) (?:year|prior year) (?:before|earlier)\b|\byear[- ]on[- ]year\b",
+                             re.IGNORECASE)
+RETIRED_193 = ("eia860m_retired_generators", "eia860m_retired_generators_all")
+_compute_193 = compute
+_numbers_193 = numbers
+_card_193 = card
+
+
+def _ym_193(year, month):
+    y, m = str(year).strip()[:4], str(month).strip()
+    if not y.isdigit() or not m.isdigit():
+        return None
+    return int(y) * 12 + int(m) - 1
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = question or ""
+    if not YEAR_BEFORE_193.search(q) or re.search(r"\b(?:19|20)\d\d\b", q):
+        return _compute_193(in_dir, question)
+    rows, meta = _compute_193(in_dir, YEAR_BEFORE_193.sub(" ", q))
+    if meta.get("size"):
+        raise NoData("the question asks for batteries of a size and a year before; this answer reads one of the two")
+    ids = {r["entity"] for r in rows}
+    op = read_table("eia860m_operating_generators", in_dir, usecols=["entity_id", "operating_year", "operating_month"],
+                    keep=lambda c: c["entity_id"].isin(ids))
+    first = {r.entity_id: _ym_193(r.operating_year, r.operating_month) for r in op.itertuples()}
+    if any(first.get(i) is None for i in ids):
+        raise NoData("a battery of the newest list has no first operating month, so the fleet a year before is not rebuilt")
+    month = _ym_193(rows[0]["month"][:4], rows[0]["month"][5:7])
+    back = month - 12
+    for r in rows:
+        r.update({"list": "operating", "first_month": f"{first[r['entity']] // 12}-{first[r['entity']] % 12 + 1:02d}", "retired_month": None,
+                  "operating_year_before": first[r["entity"]] <= back})
+    place = {r["state"] for r in rows}
+    bas = {r["balancing_authority"] for r in rows}
+    by_ba = meta["where"] in [w for _, w in BAS.values()]
+    seen = set(ids)
+    for t in RETIRED_193:
+        d = read_table(t, in_dir, keep=lambda c: (c["technology"] == "Batteries") & ~c["entity_id"].isin(seen))
+        for r in d.itertuples():
+            if (by_ba and r.balancing_authority not in bas) or (not by_ba and meta["where"] != "the US" and r.state not in place):
+                continue
+            a, z = _ym_193(r.operating_year, r.operating_month), _ym_193(str(r.retirement_date)[:4], str(r.retirement_date)[5:7])
+            if a is None or z is None:
+                raise NoData(f"a retired battery of {t} has no first operating month or retirement month, so the fleet a year before is not rebuilt")
+            seen.add(r.entity_id)
+            rows.append({"entity": r.entity_id, "name": r.name, "state": r.state, "balancing_authority": r.balancing_authority,
+                         "nameplate_mw": float(r.nameplate_mw), "energy_mwh": None, "operating_year": r.operating_year, "month": rows[0]["month"],
+                         "table": t, "read": r.retrieved_at, "list": "retired", "first_month": f"{a // 12}-{a % 12 + 1:02d}",
+                         "retired_month": f"{z // 12}-{z % 12 + 1:02d}", "operating_year_before": a <= back < z})
+        meta["tables"].append(table_line(t, in_dir))
+    meta["year_before"] = f"{back // 12}-{back % 12 + 1:02d}"
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    listed = [r for r in rows if r.get("list", "operating") == "operating"]
+    n = _numbers_193(listed)
+    if not any("operating_year_before" in r for r in rows):
+        return n
+    then = [r for r in rows if r["operating_year_before"]]
+    mw = sum(r["nameplate_mw"] for r in then)
+    n.update({"year_before_generators": len(then), "year_before_mw": round(mw, 6),
+              "year_before_retired_since": sum(1 for r in then if r["list"] == "retired"),
+              "added_mw": round(n["nameplate_mw"] - mw, 6), "added_pct": round(100 * (n["nameplate_mw"] - mw) / mw, 6) if mw else None})
+    return n
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_193([r for r in rows if r.get("list", "operating") == "operating"], meta, n)
+    if not meta.get("year_before"):
+        return out
+    then = pd.Period(meta["year_before"], "M").strftime("%B %Y")
+    pct = f", {fmt(n['added_pct'], 0)}% more" if n["added_pct"] is not None and n["added_mw"] > 0 else ""
+    gone = (f", {fmt(n['year_before_retired_since'], 0)} of them retired since" if n["year_before_retired_since"] else "")
+    out["subtitle"] += (f"; a year before, at the end of {then}, {fmt(n['year_before_mw'], 0)} MW was operating there "
+                        f"({fmt(n['year_before_generators'], 0)} battery generators{gone}), so {fmt(n['added_mw'], 0)} MW was added net of retirements{pct}")
+    out["why"] += (f" EIA-860M is held for its newest month only, so the fleet at the end of {then} is rebuilt from it as the ERW's "
+                   "storage_buildout_monthly rebuilds every month: a battery counts when its first operating month (EIA's operating year and "
+                   "month) is that month or earlier and it had not retired by then (EIA's retired lists, eia860m_retired_generators and "
+                   "eia860m_retired_generators_all), each at its MW of the newest list. A battery that began then but was reported to EIA "
+                   "late is in it; one whose MW changed since is counted at its MW of now.")
+    return out
+
+
+PY = PY.replace('d = pd.read_csv(path, skiprows=skip)\n',
+                'd = pd.read_csv(path, skiprows=skip)\n'
+                'if "list" in d.columns:      # session 23193: the fleet a year before, and the newest list alone\n'
+                '    then = d[d["operating_year_before"].astype(str) == "True"]\n'
+                '    print("year_before_generators=%d" % len(then))\n'
+                '    print("year_before_mw=%.3f" % then["nameplate_mw"].sum())\n'
+                '    print("year_before_retired_since=%d" % (then["list"] == "retired").sum())\n'
+                '    d = d[d["list"] == "operating"]\n'
+                '    print("added_mw=%.3f" % (d["nameplate_mw"].sum() - then["nameplate_mw"].sum()))\n', 1)

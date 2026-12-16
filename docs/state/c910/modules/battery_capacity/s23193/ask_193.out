@@ -1,0 +1,68 @@
+====================================================================================================
+sa04 | How many MW of battery storage were operating in Texas in EIA's latest monthly inventory, against a year before?
+log: research: battery_capacity picked (its words: batter, mw) || research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_capacity | answers: How many MW of battery storage were operating in Texas in October 2026 (EIA-860M's latest month held), and how many MWh?
+sentence: In October 2026, 19,805 MW of battery storage was operating in Texas (271 battery generators EIA-860M lists), 33,221 MWh of energy, 1.68 hours at full power; a year before, at the end of October 2025, 12,618 MW was operating there (193 battery generators), so 7,187 MW was added net of retirements, 57% more
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. EIA-860M is held for its newest month only, so the fleet at the end of October 2025 is rebuilt from it as the ERW's storage_buildout_monthly rebuilds every month: a battery counts when its first operating month (EIA's operating year and month) is that month or earlier and it had not retired by then (EIA's retired lists, eia860m_retired_generators and eia860m_retired_generators_all), each at its MW of the newest list. A battery that began then but was reported to EIA late is in it; one whose MW changed since is counted at its MW of now.
+numbers: {"month": "2026-10", "generators": 271, "nameplate_mw": 19804.9, "energy_mwh": 33220.6, "with_energy": 271, "hours": 1.677393, "largest_mw": 348.0, "year_before_generators": 193, "year_before_mw": 12617.6, "year_before_retired_since": 0, "added_mw": 7187.3, "added_pct": 56.962497}
+python all matched: True | 7 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+table: {"table": "eia860m_retired_generators", "publisher": "EIA", "license": "public", "read": "2026-11-05"}
+table: {"table": "eia860m_retired_generators_all", "publisher": "EIA", "license": "public", "read": "2026-10-06"}
+seconds: 1.0
+====================================================================================================
+us | How many MW of battery storage were operating in the US in the latest month, against twelve months earlier?
+log: research: battery_capacity picked (its words: batter, mw) || research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_capacity | answers: How many MW of battery storage were operating in the US in October 2026 (EIA-860M's latest month held), and how many MWh?
+sentence: In October 2026, 56,772 MW of battery storage was operating in the US (1,168 battery generators EIA-860M lists), 156,494 MWh for the 1166 that state it; a year before, at the end of October 2025, 39,485 MW was operating there (970 battery generators, 1 of them retired since), so 17,287 MW was added net of retirements, 44% more
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. EIA-860M is held for its newest month only, so the fleet at the end of October 2025 is rebuilt from it as the ERW's storage_buildout_monthly rebuilds every month: a battery counts when its first operating month (EIA's operating year and month) is that month or earlier and it had not retired by then (EIA's retired lists, eia860m_retired_generators and eia860m_retired_generators_all), each at its MW of the newest list. A battery that began then but was reported to EIA late is in it; one whose MW changed since is counted at its MW of now.
+numbers: {"month": "2026-10", "generators": 1168, "nameplate_mw": 56772.2, "energy_mwh": 156494.1, "with_energy": 1166, "hours": null, "largest_mw": 500.0, "year_before_generators": 970, "year_before_mw": 39484.8, "year_before_retired_since": 1, "added_mw": 17287.4, "added_pct": 43.782418}
+python all matched: True | 7 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+table: {"table": "eia860m_retired_generators", "publisher": "EIA", "license": "public", "read": "2026-10-24"}
+table: {"table": "eia860m_retired_generators_all", "publisher": "EIA", "license": "public", "read": "2026-10-06"}
+seconds: 0.9
+====================================================================================================
+ca | How much battery capacity was operating in California a year ago, and now?
+log: research: battery_capacity picked (its words: batter, mw) || research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_capacity | answers: How many MW of battery storage were operating in California in October 2026 (EIA-860M's latest month held), and how many MWh?
+sentence: In October 2026, 16,508 MW of battery storage was operating in California (313 battery generators EIA-860M lists), 56,503 MWh for the 312 that state it; a year before, at the end of October 2025, 14,169 MW was operating there (274 battery generators), so 2,339 MW was added net of retirements, 17% more
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. EIA-860M is held for its newest month only, so the fleet at the end of October 2025 is rebuilt from it as the ERW's storage_buildout_monthly rebuilds every month: a battery counts when its first operating month (EIA's operating year and month) is that month or earlier and it had not retired by then (EIA's retired lists, eia860m_retired_generators and eia860m_retired_generators_all), each at its MW of the newest list. A battery that began then but was reported to EIA late is in it; one whose MW changed since is counted at its MW of now.
+numbers: {"month": "2026-10", "generators": 313, "nameplate_mw": 16507.6, "energy_mwh": 56502.9, "with_energy": 312, "hours": null, "largest_mw": 500.0, "year_before_generators": 274, "year_before_mw": 14168.8, "year_before_retired_since": 0, "added_mw": 2338.8, "added_pct": 16.506691}
+python all matched: True | 7 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+table: {"table": "eia860m_retired_generators", "publisher": "EIA", "license": "public", "read": "2026-10-24"}
+table: {"table": "eia860m_retired_generators_all", "publisher": "EIA", "license": "public", "read": "2026-10-06"}
+seconds: 0.9
+====================================================================================================
+ercot | How many MW of batteries were operating in ERCOT in the latest month, against a year before?
+log: research: battery_capacity picked (its words: batter, mw) || research: the Python file printed 7 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_capacity | answers: How many MW of battery storage were operating in ERCOT's balancing area in October 2026 (EIA-860M's latest month held), and how many MWh?
+sentence: In October 2026, 19,605 MW of battery storage was operating in ERCOT's balancing area (270 battery generators EIA-860M lists), 33,021 MWh of energy, 1.68 hours at full power; a year before, at the end of October 2025, 12,418 MW was operating there (192 battery generators), so 7,187 MW was added net of retirements, 58% more
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. ERCOT's balancing area is read by the balancing authority EIA-860M lists for each generator, so it holds the batteries that area balances in whichever state: here in TX. EIA-860M is held for its newest month only, so the fleet at the end of October 2025 is rebuilt from it as the ERW's storage_buildout_monthly rebuilds every month: a battery counts when its first operating month (EIA's operating year and month) is that month or earlier and it had not retired by then (EIA's retired lists, eia860m_retired_generators and eia860m_retired_generators_all), each at its MW of the newest list. A battery that began then but was reported to EIA late is in it; one whose MW changed since is counted at its MW of now.
+numbers: {"month": "2026-10", "generators": 270, "nameplate_mw": 19604.9, "energy_mwh": 33020.6, "with_energy": 270, "hours": 1.684303, "largest_mw": 348.0, "year_before_generators": 192, "year_before_mw": 12417.6, "year_before_retired_since": 0, "added_mw": 7187.3, "added_pct": 57.879945}
+python all matched: True | 7 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+table: {"table": "eia860m_retired_generators", "publisher": "EIA", "license": "public", "read": "2026-11-05"}
+table: {"table": "eia860m_retired_generators_all", "publisher": "EIA", "license": "public", "read": "2026-10-06"}
+seconds: 1.1
+====================================================================================================
+plain | How many MW of battery storage were operating in Texas in EIA's latest monthly inventory?
+log: research: battery_capacity picked (its words: batter, mw) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_capacity | answers: How many MW of battery storage were operating in Texas in October 2026 (EIA-860M's latest month held), and how many MWh?
+sentence: In October 2026, 19,805 MW of battery storage was operating in Texas (271 battery generators EIA-860M lists), 33,221 MWh of energy, 1.68 hours at full power
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it.
+numbers: {"month": "2026-10", "generators": 271, "nameplate_mw": 19804.9, "energy_mwh": 33220.6, "with_energy": 271, "hours": 1.677393, "largest_mw": 348.0}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.8
+====================================================================================================
+added | How many MW of battery storage were added in Texas in 2025?
+log: research: battery_capacity picked (its words: batter, mw) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: battery_capacity | answers: How many MW of battery storage that began operating in 2025 were operating in Texas in October 2026 (EIA-860M's latest month held)?
+sentence: 5,816 MW of battery storage in Texas began operating in 2025 and was still operating in October 2026 (56 battery generators EIA-860M lists), 9,884 MWh of energy, 1.70 hours at full power
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, technology "Batteries": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it. Only those whose operating year is 2025: a battery that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs.
+numbers: {"month": "2026-10", "generators": 56, "nameplate_mw": 5815.5, "energy_mwh": 9884.2, "with_energy": 56, "hours": 1.69963, "largest_mw": 304.0}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7

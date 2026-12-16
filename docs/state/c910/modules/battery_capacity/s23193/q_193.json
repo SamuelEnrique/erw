@@ -1,0 +1,6 @@
+[{"key": "sa04", "question": "How many MW of battery storage were operating in Texas in EIA's latest monthly inventory, against a year before?"},
+ {"key": "us", "question": "How many MW of battery storage were operating in the US in the latest month, against twelve months earlier?"},
+ {"key": "ca", "question": "How much battery capacity was operating in California a year ago, and now?"},
+ {"key": "ercot", "question": "How many MW of batteries were operating in ERCOT in the latest month, against a year before?"},
+ {"key": "plain", "question": "How many MW of battery storage were operating in Texas in EIA's latest monthly inventory?"},
+ {"key": "added", "question": "How many MW of battery storage were added in Texas in 2025?"}]

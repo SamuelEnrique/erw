@@ -1,0 +1,14 @@
+TX 2025-10 generators 193 mw 12617.6
+CA 2025-10 generators 274 mw 14168.8
+ERCO 2025-10 generators 192 mw 12417.6
+US 2025-10 generators 970 mw 39484.8
+         entity   value
+       us:total 39484.8
+        iso:pjm   436.9
+      iso:isone   595.5
+       iso:miso   728.9
+      iso:caiso 15039.3
+      iso:ercot 12417.6
+      iso:nyiso   253.7
+us:outside_isos  9813.4
+        iso:spp   199.5
