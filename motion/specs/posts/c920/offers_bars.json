@@ -11,7 +11,7 @@
    "display": "",
    "tone": "cardinal",
    "tick": true,
-   "name": "real time, $0 or less"
+   "name": "real time, up to $0"
   },
   {
    "label": "",
@@ -19,7 +19,7 @@
    "display": "",
    "tone": "ink",
    "tick": false,
-   "name": "day ahead, $0 or less"
+   "name": "day ahead, up to $0"
   },
   {
    "label": "$25",
@@ -27,7 +27,7 @@
    "display": "8%",
    "tone": "cardinal",
    "tick": true,
-   "name": "real time, $25 or less"
+   "name": "real time, up to $25"
   },
   {
    "label": "",
@@ -35,7 +35,7 @@
    "display": "4%",
    "tone": "ink",
    "tick": false,
-   "name": "day ahead, $25 or less"
+   "name": "day ahead, up to $25"
   },
   {
    "label": "$50",
@@ -43,7 +43,7 @@
    "display": "27%",
    "tone": "cardinal",
    "tick": true,
-   "name": "real time, $50 or less"
+   "name": "real time, up to $50"
   },
   {
    "label": "",
@@ -51,7 +51,7 @@
    "display": "7%",
    "tone": "ink",
    "tick": false,
-   "name": "day ahead, $50 or less"
+   "name": "day ahead, up to $50"
   },
   {
    "label": "$100",
@@ -59,7 +59,7 @@
    "display": "41%",
    "tone": "cardinal",
    "tick": true,
-   "name": "real time, $100 or less"
+   "name": "real time, up to $100"
   },
   {
    "label": "",
@@ -67,7 +67,7 @@
    "display": "9%",
    "tone": "ink",
    "tick": false,
-   "name": "day ahead, $100 or less"
+   "name": "day ahead, up to $100"
   },
   {
    "label": "$250",
@@ -75,7 +75,7 @@
    "display": "48%",
    "tone": "cardinal",
    "tick": true,
-   "name": "real time, $250 or less"
+   "name": "real time, up to $250"
   },
   {
    "label": "",
@@ -83,7 +83,7 @@
    "display": "10%",
    "tone": "ink",
    "tick": false,
-   "name": "day ahead, $250 or less"
+   "name": "day ahead, up to $250"
   },
   {
    "label": "$1,000",
@@ -91,7 +91,7 @@
    "display": "52%",
    "tone": "cardinal",
    "tick": true,
-   "name": "real time, $1,000 or less"
+   "name": "real time, up to $1,000"
   },
   {
    "label": "",
@@ -99,7 +99,7 @@
    "display": "13%",
    "tone": "ink",
    "tick": false,
-   "name": "day ahead, $1,000 or less"
+   "name": "day ahead, up to $1,000"
   }
  ],
  "yMax": 60,
@@ -143,9 +143,9 @@
  "holdRow": 6,
  "notes": [
   {
-   "i": 6,
+   "i": 4,
    "dx": -40,
-   "dy": 40,
+   "dy": -10,
    "tone": "cardinal",
    "series": 0,
    "anchor": "right",
@@ -156,7 +156,7 @@
   {
    "i": 1,
    "dx": 0,
-   "dy": -160,
+   "dy": -105,
    "tone": "ink",
    "series": 0,
    "anchor": "left",
@@ -214,7 +214,42 @@
   },
   "x": {
    "scale": 1.08,
-   "tickerIn": true
+   "tickerIn": true,
+   "yMax": 70,
+   "yTicks": [
+    {
+     "v": 0,
+     "label": "0"
+    },
+    {
+     "v": 10,
+     "label": "10"
+    },
+    {
+     "v": 20,
+     "label": "20"
+    },
+    {
+     "v": 30,
+     "label": "30"
+    },
+    {
+     "v": 40,
+     "label": "40"
+    },
+    {
+     "v": 50,
+     "label": "50"
+    },
+    {
+     "v": 60,
+     "label": "60"
+    },
+    {
+     "v": 70,
+     "label": "70%"
+    }
+   ]
   }
  },
  "facts": {

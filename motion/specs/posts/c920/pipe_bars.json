@@ -3,7 +3,7 @@
  "kind": "bars",
  "title": "Batteries and gas plants planned in the US, by how far along they are, September 2026",
  "titleLines": 3,
- "source": "Source: EIA's monthly list of planned generators (EIA-860M), September 2026, via ERW (generator_pipeline_by_grid). Nameplate GW not yet running; planned is not built. Each pair: batteries, then gas. In review: approvals pending; not applied: none sought.",
+ "source": "Source: EIA's monthly list of planned generators (EIA-860M), September 2026, via ERW (generator_pipeline_by_grid). Nameplate GW not yet running. Each pair: batteries, then gas. Being built: under construction or finished, not yet running; in review: approvals pending; not applied: none sought.",
  "rows": [
   {
    "label": "Being built",
@@ -11,7 +11,7 @@
    "display": "23.3",
    "tone": "cardinal",
    "tick": true,
-   "name": "batteries, building or built"
+   "name": "batteries, being built"
   },
   {
    "label": "",
@@ -19,7 +19,7 @@
    "display": "13.1",
    "tone": "ink",
    "tick": false,
-   "name": "gas, building or built"
+   "name": "gas, being built"
   },
   {
    "label": "Approved",
@@ -27,7 +27,7 @@
    "display": "5.4",
    "tone": "cardinal",
    "tick": true,
-   "name": "batteries, approved not started"
+   "name": "batteries, approved"
   },
   {
    "label": "",
@@ -35,7 +35,7 @@
    "display": "5.5",
    "tone": "ink",
    "tick": false,
-   "name": "gas, approved not started"
+   "name": "gas, approved"
   },
   {
    "label": "In review",
@@ -43,7 +43,7 @@
    "display": "15.8",
    "tone": "cardinal",
    "tick": true,
-   "name": "batteries, in review awaiting approval"
+   "name": "batteries, in review"
   },
   {
    "label": "",
@@ -51,7 +51,7 @@
    "display": "12.7",
    "tone": "ink",
    "tick": false,
-   "name": "gas, in review awaiting approval"
+   "name": "gas, in review"
   },
   {
    "label": "Not applied",
@@ -59,7 +59,7 @@
    "display": "20.2",
    "tone": "cardinal",
    "tick": true,
-   "name": "batteries, not applied no approval sought"
+   "name": "batteries, not applied"
   },
   {
    "label": "",
@@ -67,7 +67,7 @@
    "display": "39.7",
    "tone": "ink",
    "tick": false,
-   "name": "gas, not applied no approval sought"
+   "name": "gas, not applied"
   }
  ],
  "yMax": 42,

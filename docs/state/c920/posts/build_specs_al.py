@@ -83,9 +83,9 @@ def offers():
     bars = []
     for p in STEPS:
         bars.append({"label": lab[p], "value": round(RT[p], 4), "display": f"{RT[p]:.0f}%" if p > 0 else "", "tone": "cardinal", "tick": True,
-                     "name": f"real time, {lab[p]} or less"})
+                     "name": f"real time, up to {lab[p]}"})   # "or less" met the $100 bar's label (16:34 UTC)
         bars.append({"label": "", "value": round(DS[p], 4), "display": f"{DS[p]:.0f}%" if p > 0 else "", "tone": "ink", "tick": False,
-                     "name": f"day ahead, {lab[p]} or less"})
+                     "name": f"day ahead, up to {lab[p]}"})
     put({"id": "offers_bars", "kind": "bars",
          "title": "Share of Texas batteries' energy offered at or below each price, Feb 2026",   # three lines in Reels (15:49 UTC: a fourth held only 2026)
          "titleLines": 3, "source": src + " Each pair: real time, then day ahead; price steps in $ a MWh.",
@@ -93,15 +93,16 @@ def offers():
          "yMax": 60, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20"}, {"v": 30, "label": "30"}, {"v": 40, "label": "40"}, {"v": 50, "label": "50"}, {"v": 60, "label": "60%"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of the energy offered at\nor below the price:"},
          "holdRow": 6,
-         "notes": [{"i": 6, "dx": -40, "dy": 40, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["Real time"]},
-                   {"i": 1, "dx": 0, "dy": -160, "tone": "ink", "series": 0, "anchor": "left", "text": ["Day ahead"]}],
+         # "Real time" left of the $100 bar sat on the figure's words in the square film from 4 s (film 174)
+         "notes": [{"i": 4, "dx": -40, "dy": -10, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["Real time"]},
+                   {"i": 1, "dx": 0, "dy": -105, "tone": "ink", "series": 0, "anchor": "left", "text": ["Day ahead"]}],   # -100 sat on the $25 bar's 8% (16:31 UTC)
          "frames": 300,
          "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, tickerIn=True,
                                notes=[{"i": 6, "dx": -40, "dy": 40, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["Real time"]},
                                       {"i": 1, "dx": 0, "dy": -300, "tone": "ink", "series": 0, "anchor": "left", "text": ["Day ahead"]},
                                       {"i": 0, "dx": 30, "dy": -500, "tone": "ink", "series": 0, "anchor": "left", "text": ["Offered above", "$1,000 a MWh:", "48% real time,", "87% day ahead"]}]),
                                # 26% empty with the default notes (16:14 UTC); at yMax 55 the figure's line ran into the $100 bar (16:15)
-                    "x": dict(SQ, tickerIn=True)},   # empty 28% and 39% before (15:39 UTC); Reels 29% with the figure inside (15:56), 36% without (15:59)
+                    "x": dict(SQ, tickerIn=True, yMax=70, yTicks=[{"v": v, "label": f"{v}%" if v == 70 else str(v)} for v in range(0, 71, 10)])},   # yMax 70: at 60 the figure's words met the $100 bar (film 174); empty 28% and 39% before (15:39 UTC); Reels 29% with the figure inside (15:56), 36% without (15:59)
          "facts": {"question": "q710", "rt_share_pct": RT, "da_share_pct": DS}})
 
 
@@ -216,11 +217,11 @@ def pipeline():
             v = sum(ST[(k, s_)] for s_ in ss)
             bars.append({"label": n.split(chr(10))[0] if k == "battery" else "", "value": round(v, 4), "display": f"{v:.1f}",
                          "tone": "cardinal" if k == "battery" else "ink", "tick": k == "battery",
-                         "name": ("batteries, " if k == "battery" else "gas, ") + (n.replace(chr(10), " ").lower() if ss != ("U", "V", "TS") else "building or built")})
+                         "name": ("batteries, " if k == "battery" else "gas, ") + n.split(chr(10))[0].lower()})   # the stage's short name: the long ones wrapped the square film's figure into the title (first-five reader, film 178)
     put({"id": "pipe_bars", "kind": "bars",
          "title": "Batteries and gas plants planned in the US, by how far along they are, September 2026",
          "titleLines": 3, "source": ("Source: EIA's monthly list of planned generators (EIA-860M), September 2026, via ERW (generator_pipeline_by_grid). "
-                                     "Nameplate GW not yet running; planned is not built. Each pair: batteries, then gas. In review: approvals pending; not applied: none sought."),
+                                     "Nameplate GW not yet running. Each pair: batteries, then gas. Being built: under construction or finished, not yet running; in review: approvals pending; not applied: none sought."),
          "rows": bars,
          "yMax": 42, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20"}, {"v": 40, "label": "40 GW"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "planned:"},
@@ -237,7 +238,7 @@ def pipeline():
                                       {"i": 2, "dx": 0, "dy": -540, "tone": "ink", "series": 0, "anchor": "left", "text": [f"In all: batteries {alls['battery']:.1f} GW,", f"gas {alls['gas']:.1f} GW"]}]),
                     "x": SQ},
          "facts": {"question": "q714", "gw_by_stage": {n.replace(chr(10), " "): {k: sum(ST[(k, s_)] for s_ in ss) for k in ("battery", "gas")} for n, ss in STAGES}}})
-    for k, word, words in (("battery", "Batteries", "GW of batteries being\nbuilt or built, waiting"), ("gas", "Gas-fired plants", "GW of gas being built\nor built, waiting")):
+    for k, word, words in (("battery", "Batteries", "GW of batteries being\nbuilt or ready to start"), ("gas", "Gas-fired plants", "GW of gas being built\nor ready to start")):   # "built or built, waiting" read as a typo (film 179)
         vals = {st: v for (k2, st), v in BY.items() if k2 == k and v > 0}
         off = sorted(s_ for s_ in vals if s_ not in GRID)
         same(f"pipe_{k}_map: states off the tile grid (said in the source line)", off, ["PR"] if k == "battery" else [])
