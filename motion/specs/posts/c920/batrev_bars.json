@@ -1,0 +1,119 @@
+{
+ "id": "batrev_bars",
+ "kind": "bars",
+ "title": "What a 2-hour battery in Texas would have earned from January to October, 2022 to 2026",
+ "titleLines": 3,
+ "source": "Source: the ERW's battery revenue model (battery_stack_monthly), from ERCOT's day-ahead energy and ancillary service prices. A 2-hour battery at ERCOT's hub average on the day-ahead schedule, US dollars a MW of power; not what any battery earned. 2018 to 2020: $133,577 to $292,019; 2021: $3.3 million, with February's storm.",
+ "rows": [
+  {
+   "label": "2022",
+   "value": 255778.2866,
+   "display": "$255,778",
+   "tone": "ink",
+   "tick": true,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 403871.0164,
+   "display": "$403,871",
+   "tone": "ink",
+   "tick": true,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 98015.1711,
+   "display": "$98,015",
+   "tone": "ink",
+   "tick": true,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 46886.6098,
+   "display": "$46,887",
+   "tone": "ink",
+   "tick": true,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 41330.2082,
+   "display": "$41,330",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "yMax": 420000,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 100000,
+   "label": "100,000"
+  },
+  {
+   "v": 200000,
+   "label": "200,000"
+  },
+  {
+   "v": 300000,
+   "label": "300,000"
+  },
+  {
+   "v": 400000,
+   "label": "$400,000 a MW"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "a MW of power,\nJanuary to October"
+ },
+ "notes": [
+  {
+   "i": 4,
+   "dx": 0,
+   "dy": -60,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "The least of",
+    "nine years held"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q688",
+  "janoct_usd_per_mw": {
+   "2018": 180917.8975,
+   "2019": 292018.9326,
+   "2020": 133577.2988,
+   "2021": 3344423.5531,
+   "2022": 255778.2866,
+   "2023": 403871.01639999996,
+   "2024": 98015.17109999999,
+   "2025": 46886.60979999999,
+   "2026": 41330.2082
+  }
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "id": "canwin_bars",
+ "kind": "bars",
+ "title": "Canada's electricity sold to the US less what it bought back, each winter, 2008-09 to 2025-26",
+ "titleLines": 3,
+ "source": "Source: Statistics Canada (table 25-10-0016-01) via ERW (statcan_electricity_trade_monthly). Canada's deliveries of electricity to the US and its purchased receipts from it, December to February of each winter. Sold less bought, TWh. The average winter: three times the mean winter month of 2016 to 2025.",
+ "rows": [
+  {
+   "label": "2008-09",
+   "value": 5.7075,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "winter 2008-09"
+  },
+  {
+   "label": "2009-10",
+   "value": 10.743,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2009-10"
+  },
+  {
+   "label": "2010-11",
+   "value": 7.5639,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2010-11"
+  },
+  {
+   "label": "2011-12",
+   "value": 9.0918,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2011-12"
+  },
+  {
+   "label": "2012-13",
+   "value": 10.7641,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2012-13"
+  },
+  {
+   "label": "2013-14",
+   "value": 9.8882,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "winter 2013-14"
+  },
+  {
+   "label": "2014-15",
+   "value": 12.8448,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2014-15"
+  },
+  {
+   "label": "2015-16",
+   "value": 14.572,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2015-16"
+  },
+  {
+   "label": "2016-17",
+   "value": 16.4719,
+   "display": "16.5",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2016-17"
+  },
+  {
+   "label": "2017-18",
+   "value": 11.8771,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2017-18"
+  },
+  {
+   "label": "2018-19",
+   "value": 11.4555,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "winter 2018-19"
+  },
+  {
+   "label": "2019-20",
+   "value": 12.5589,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2019-20"
+  },
+  {
+   "label": "2020-21",
+   "value": 13.1294,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2020-21"
+  },
+  {
+   "label": "2021-22",
+   "value": 9.749,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2021-22"
+  },
+  {
+   "label": "2022-23",
+   "value": 11.5914,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2022-23"
+  },
+  {
+   "label": "2023-24",
+   "value": 2.2735,
+   "display": "2.3",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2023-24"
+  },
+  {
+   "label": "2024-25",
+   "value": 6.4627,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "winter 2024-25"
+  },
+  {
+   "label": "2025-26",
+   "value": 1.4118,
+   "display": "1.4",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "winter 2025-26"
+  }
+ ],
+ "yMax": 19,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 15,
+   "label": "15 TWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " TWh",
+  "series": 0,
+  "words": "sold to the US on balance,\nDecember to February:"
+ },
+ "notes": [
+  {
+   "i": 17,
+   "dx": 24,
+   "dy": -330,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "The least of 18 winters.",
+    "Average winter of",
+    "2016 to 2025: 10.5"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q684",
+  "net_mwh": {
+   "2008-09": 5707541.0,
+   "2009-10": 10743028.0,
+   "2010-11": 7563915.0,
+   "2011-12": 9091764.0,
+   "2012-13": 10764141.0,
+   "2013-14": 9888222.0,
+   "2014-15": 12844753.0,
+   "2015-16": 14572028.0,
+   "2016-17": 16471949.0,
+   "2017-18": 11877058.0,
+   "2018-19": 11455452.0,
+   "2019-20": 12558900.0,
+   "2020-21": 13129404.0,
+   "2021-22": 9748982.0,
+   "2022-23": 11591419.0,
+   "2023-24": 2273543.0,
+   "2024-25": 6462677.0,
+   "2025-26": 1411824.0
+  },
+  "average_winter_mwh": 10485778.399999999
+ }
+}
