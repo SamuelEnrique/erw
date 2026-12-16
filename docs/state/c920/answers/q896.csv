@@ -1,0 +1,25 @@
+# Chain 920, q896: In which grid did congestion add the most to power prices in 2026 so far, against the same months of 2025?
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:10:40Z
+# Careful: In part: nine places only, CAISO's seven price points and SPP's two hubs. The congestion part of the day-ahead price (USD a MWh), the mean over the hours held, January to November of each year (the months held in both).
+# price_congestion_monthly: Retrieved: 20261216T030107Z (UTC) by warehouse/derived/congestion_page.py
+# price_congestion_monthly: Source: erw:price_congestion_monthly ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_congestion.md
+# price_congestion_monthly: File holds 3857 rows, 2014-03-01T00:00:00Z to 2026-12-01T00:00:00Z (caiso_dam: 2009 rows, 2023-08-01T00:00:00Z to 2026-12-01T00:00:00Z, 7 entities; spp_dam: 1848 rows, 2014-03-01T00:00:00Z to 2026-12-01T00:00:00Z, 2 entities). This run wrote 3857 rows: 0 new, 3857 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and r
+table,entity,variable,ts_utc,value,role,label
+price_congestion_monthly,caiso:DLAP_PGAE-APND,"congestion_mean, hour-weighted",2025-01-01T00:00:00Z,2.844330586327345,January to November,DLAP_PGAE-APND 2025
+price_congestion_monthly,caiso:DLAP_PGAE-APND,"congestion_mean, hour-weighted",2026-01-01T00:00:00Z,1.471142994011976,January to November,DLAP_PGAE-APND 2026
+price_congestion_monthly,caiso:DLAP_SCE-APND,"congestion_mean, hour-weighted",2025-01-01T00:00:00Z,-2.5445625511477044,January to November,DLAP_SCE-APND 2025
+price_congestion_monthly,caiso:DLAP_SCE-APND,"congestion_mean, hour-weighted",2026-01-01T00:00:00Z,-1.6074816367265468,January to November,DLAP_SCE-APND 2026
+price_congestion_monthly,caiso:DLAP_SDGE-APND,"congestion_mean, hour-weighted",2025-01-01T00:00:00Z,0.23703129615768456,January to November,DLAP_SDGE-APND 2025
+price_congestion_monthly,caiso:DLAP_SDGE-APND,"congestion_mean, hour-weighted",2026-01-01T00:00:00Z,2.1292775636227548,January to November,DLAP_SDGE-APND 2026
+price_congestion_monthly,caiso:DLAP_VEA-APND,"congestion_mean, hour-weighted",2025-01-01T00:00:00Z,-3.534176097804391,January to November,DLAP_VEA-APND 2025
+price_congestion_monthly,caiso:DLAP_VEA-APND,"congestion_mean, hour-weighted",2026-01-01T00:00:00Z,-2.5438625873253495,January to November,DLAP_VEA-APND 2026
+price_congestion_monthly,caiso:TH_NP15_GEN-APND,"congestion_mean, hour-weighted",2025-01-01T00:00:00Z,1.457861007984032,January to November,TH_NP15_GEN-APND 2025
+price_congestion_monthly,caiso:TH_NP15_GEN-APND,"congestion_mean, hour-weighted",2026-01-01T00:00:00Z,0.2860347804391218,January to November,TH_NP15_GEN-APND 2026
+price_congestion_monthly,caiso:TH_SP15_GEN-APND,"congestion_mean, hour-weighted",2025-01-01T00:00:00Z,-3.7943690456586823,January to November,TH_SP15_GEN-APND 2025
+price_congestion_monthly,caiso:TH_SP15_GEN-APND,"congestion_mean, hour-weighted",2026-01-01T00:00:00Z,-3.2614500823353296,January to November,TH_SP15_GEN-APND 2026
+price_congestion_monthly,caiso:TH_ZP26_GEN-APND,"congestion_mean, hour-weighted",2025-01-01T00:00:00Z,-3.529870219560878,January to November,TH_ZP26_GEN-APND 2025
+price_congestion_monthly,caiso:TH_ZP26_GEN-APND,"congestion_mean, hour-weighted",2026-01-01T00:00:00Z,-3.2536352407684634,January to November,TH_ZP26_GEN-APND 2026
+price_congestion_monthly,spp:SPPNORTH_HUB,"congestion_mean, hour-weighted",2025-01-01T00:00:00Z,-4.036630847055888,January to November,SPPNORTH_HUB 2025
+price_congestion_monthly,spp:SPPNORTH_HUB,"congestion_mean, hour-weighted",2026-01-01T00:00:00Z,2.1510161963572854,January to November,SPPNORTH_HUB 2026
+price_congestion_monthly,spp:SPPSOUTH_HUB,"congestion_mean, hour-weighted",2025-01-01T00:00:00Z,-2.832583380738524,January to November,SPPSOUTH_HUB 2025
+price_congestion_monthly,spp:SPPSOUTH_HUB,"congestion_mean, hour-weighted",2026-01-01T00:00:00Z,-3.1417575736027947,January to November,SPPSOUTH_HUB 2026

@@ -1,0 +1,34 @@
+# Chain 920, q893: Which records did America's grids set in 2026: the most solar, wind and battery power in an hour, and when?
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:10:40Z
+# Careful: In part: the table holds each grid's yearly records of the wind and solar shares of an hour's power and of its cleanest hour (kg CO2 a MWh), not MW, and nothing of batteries. A 2026 record is one above every year 2019 to 2025 held (below, for the cleanest hour). For CAISO the 2026 rows come from CAISO's own data and earlier years mostly from EIA-930: the side is named for each.
+# generation_mix_records: Retrieved: 20261215T050636Z (UTC) by warehouse/derived/mix_profile.py
+# generation_mix_records: Source: erw:generation_mix_hourly EIA Form EIA-930 hourly net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx); California from 2025-12-16T08:00:00Z is CAISO's own supply by fuel (caiso_fuel_supply; source erw:generation_mix_hourly_caiso), the warehouse's one join (docs/methods/eia930_caiso_break.md); read by this run from 
+# generation_mix_records: File holds 308 rows, 2019-01-14T05:00:00Z to 2026-12-08T18:00:00Z. This run wrote 308 rows: 308 new, 0 replacing earlier rows with the same (entity, variable, x_period); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+generation_mix_records,iso:caiso,year_wind_solar_share_max_pct,2026-09-13T20:00:00Z,87.69,2026,best before 79.88
+generation_mix_records,iso:caiso,year_solar_share_max_pct,2026-04-29T18:00:00Z,79.8,2026,best before 72.36
+generation_mix_records,iso:caiso,year_wind_share_max_pct,2026-05-17T10:00:00Z,50.57,2026,best before 44.93
+generation_mix_records,iso:caiso,year_cleanest_hour_kgco2_per_mwh,2026-05-16T14:00:00Z,11.36,2026,best before 29.49
+generation_mix_records,iso:ercot,year_wind_solar_share_max_pct,2026-03-14T19:00:00Z,78.27,2026,best before 75.91
+generation_mix_records,iso:ercot,year_solar_share_max_pct,2026-05-02T16:00:00Z,64.93,2026,best before 56.07
+generation_mix_records,iso:ercot,year_wind_share_max_pct,2026-03-15T09:00:00Z,62.12,2026,best before 68.74
+generation_mix_records,iso:ercot,year_cleanest_hour_kgco2_per_mwh,2026-03-14T18:00:00Z,84.64,2026,best before 92.09
+generation_mix_records,iso:isone,year_wind_solar_share_max_pct,2026-10-06T18:00:00Z,32.03,2026,best before 22.41
+generation_mix_records,iso:isone,year_solar_share_max_pct,2026-04-26T18:00:00Z,14.49,2026,best before 11.75
+generation_mix_records,iso:isone,year_wind_share_max_pct,2026-10-31T06:00:00Z,26.45,2026,best before 16.63
+generation_mix_records,iso:isone,year_cleanest_hour_kgco2_per_mwh,2026-10-06T18:00:00Z,55.1,2026,best before 74.63
+generation_mix_records,iso:miso,year_wind_solar_share_max_pct,2026-10-18T15:00:00Z,56.23,2026,best before 47.39
+generation_mix_records,iso:miso,year_solar_share_max_pct,2026-10-17T20:00:00Z,28.17,2026,best before 22.97
+generation_mix_records,iso:miso,year_wind_share_max_pct,2026-04-05T08:00:00Z,38.87,2026,best before 39.59
+generation_mix_records,iso:miso,year_cleanest_hour_kgco2_per_mwh,2026-10-18T16:00:00Z,215.52,2026,best before 242.48
+generation_mix_records,iso:nyiso,year_wind_solar_share_max_pct,2026-04-13T07:00:00Z,19.2,2026,best before 20.52
+generation_mix_records,iso:nyiso,year_wind_share_max_pct,2026-04-13T07:00:00Z,19.2,2026,best before 20.52
+generation_mix_records,iso:nyiso,year_cleanest_hour_kgco2_per_mwh,2026-10-18T18:00:00Z,135.53,2026,best before 66.42
+generation_mix_records,iso:pjm,year_wind_solar_share_max_pct,2026-05-03T16:00:00Z,26.75,2026,best before 22.92
+generation_mix_records,iso:pjm,year_solar_share_max_pct,2026-05-03T16:00:00Z,17.55,2026,best before 16.44
+generation_mix_records,iso:pjm,year_wind_share_max_pct,2026-12-07T07:00:00Z,12.63,2026,best before 12.39
+generation_mix_records,iso:pjm,year_cleanest_hour_kgco2_per_mwh,2026-05-03T19:00:00Z,206.54,2026,best before 198.7
+generation_mix_records,iso:spp,year_wind_solar_share_max_pct,2026-03-30T09:00:00Z,74.04,2026,best before 78.51
+generation_mix_records,iso:spp,year_solar_share_max_pct,2026-10-17T20:00:00Z,10.45,2026,best before 3.5
+generation_mix_records,iso:spp,year_wind_share_max_pct,2026-03-30T09:00:00Z,74.04,2026,best before 78.51
+generation_mix_records,iso:spp,year_cleanest_hour_kgco2_per_mwh,2026-03-30T10:00:00Z,136.02,2026,best before 129.54
