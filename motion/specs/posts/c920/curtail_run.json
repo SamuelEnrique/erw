@@ -93,7 +93,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.95
+  "py": 0.75
  },
  "shapes": {
   "ig": {
@@ -119,7 +119,34 @@
    "2025": 3745477.443,
    "2026": 5663404.437
   },
-  "local_share_2026_pct": 82.411
+  "local_share_2026_pct": 82.411,
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
- "frames": 300
+ "frames": 300,
+ "notes": [
+  {
+   "i": 2,
+   "text": [
+    "2017: 0.37 bn kWh"
+   ],
+   "dx": 0,
+   "dy": -200,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 6,
+   "text": [
+    "2021: 1.47 bn kWh"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  }
+ ]
 }

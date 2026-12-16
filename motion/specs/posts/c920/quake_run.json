@@ -194,7 +194,74 @@
    "2023": 322,
    "2024": 253,
    "2025": 301
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
- "frames": 300
+ "frames": 300,
+ "notes": [
+  {
+   "i": 1,
+   "text": [
+    "2011:",
+    "Oklahoma 149,",
+    "Texas 41"
+   ],
+   "dx": 40,
+   "dy": -230,
+   "anchor": "left",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 11,
+   "text": [
+    "2021: Texas 327"
+   ],
+   "dx": 0,
+   "dy": -70,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 1
+  },
+  {
+   "i": 8,
+   "text": [
+    "2018: Oklahoma 572"
+   ],
+   "dx": 0,
+   "dy": -110,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 14,
+   "text": [
+    "2024: Texas 414"
+   ],
+   "dx": 0,
+   "dy": -90,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 1
+  },
+  {
+   "i": 12,
+   "text": [
+    "Oklahoma's most:",
+    "2,764 in 2015"
+   ],
+   "dx": 0,
+   "dy": -420,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  }
+ ],
+ "noBand": true
 }

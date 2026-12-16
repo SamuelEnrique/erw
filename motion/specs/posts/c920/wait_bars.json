@@ -2,7 +2,7 @@
  "id": "wait_bars",
  "kind": "bars",
  "title": "How long America's new power plants waited from asking to connect to the grid to switching on: 2008, 2015 and 2025",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: Berkeley Lab (Queued Up) via ERW (interconnection_durations_summary). Median months from an interconnection request to commercial operation, US, by the year the plant began operating. Finished plants only; the wait includes building.",
  "rows": [
   {
@@ -52,9 +52,9 @@
  "ticker": {
   "prefix": "",
   "decimals": 0,
-  "suffix": " months",
+  "suffix": "",
   "series": 0,
-  "words": "median wait:"
+  "words": "months, the median wait:"
  },
  "tickerIn": false,
  "shapes": {
@@ -76,7 +76,8 @@
    "2008": 117.0,
    "2015": 158.0,
    "2025": 163.0
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
  "frames": 300
 }

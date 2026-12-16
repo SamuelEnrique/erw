@@ -2,7 +2,7 @@
 
 Nothing here is posted, and no post text is written: the words are yours. Every figure is a row's own value, read from public tables only and recounted by a second route. Readers are subagents of this session (three personas, nine draws a round, sixteen rounds: Y1 and Y2 on the first forty questions, Y3 on the next twenty, Y4 on the third twenty, Y5 on the fourth twenty, Y6 on the fifth twenty, Y7 on the sixth twenty, Y8 on the seventh twenty, Y9 on the eighth twenty, Y10 on the ninth twenty, Y11 on the tenth twenty, Y12 on the eleventh twenty, Y13 on the twelfth twenty, Y14 on the thirteenth twenty, Y15 on the fourteenth twenty, Y16 on the fifteenth twenty), not people.
 
-Ranked, the best first, across all fifteen batches of questions. Each finding has its suggested day, the one number and two chart types (square shown, a 4:5 beside it in the same folder). Thirty have films: two from the fifteenth batch, each home's electricity and the co-op bill; two from the fourteenth batch, the January gas bill and homes against businesses; one from the thirteenth batch, what the average home paid each month; one from the twelfth batch, the years the household price went down; three from the eleventh batch, a year's electricity bill, imported crude and Christmas Eve; one from the tenth batch, household prices against businesses' growth; one from the ninth, homes' electricity bill; one from the seventh, the emergency oil reserve; and three from each of the first six: the map, Easter and gasoline; diesel, the bill and the shortest day; the month bills peak, the gas price homes paid and West Texas below zero; the household price since 2020, California's batteries at 7 pm and Texas above 80 GW; hours without power, oil and energy jobs; home energy as a share of income, Christmas the quietest day of winter and gasoline at Christmas. Two items for the trade have films too: Hawaii's oil (twelfth batch, item 32) and wind and solar farms against nuclear plants (eighth batch, item 43). Item 18, the gas price homes paid, has a second pair of films for its second line from the tenth batch: homes against power plants and the city gate.
+Ranked, the best first, across the first fifteen batches of questions; the sixteenth to twenty-third batches follow item 62, numbered on (items 63 to 80). Each finding has its suggested day, the one number and two chart types (square shown, a 4:5 beside it in the same folder). Thirty have films: two from the fifteenth batch, each home's electricity and the co-op bill; two from the fourteenth batch, the January gas bill and homes against businesses; one from the thirteenth batch, what the average home paid each month; one from the twelfth batch, the years the household price went down; three from the eleventh batch, a year's electricity bill, imported crude and Christmas Eve; one from the tenth batch, household prices against businesses' growth; one from the ninth, homes' electricity bill; one from the seventh, the emergency oil reserve; and three from each of the first six: the map, Easter and gasoline; diesel, the bill and the shortest day; the month bills peak, the gas price homes paid and West Texas below zero; the household price since 2020, California's batteries at 7 pm and Texas above 80 GW; hours without power, oil and energy jobs; home energy as a share of income, Christmas the quietest day of winter and gasoline at Christmas. Two items for the trade have films too: Hawaii's oil (twelfth batch, item 32) and wind and solar farms against nuclear plants (eighth batch, item 43). Item 18, the gas price homes paid, has a second pair of films for its second line from the tenth batch: homes against power plants and the city gate.
 
 ## For everyone
 
@@ -410,6 +410,101 @@ Ranked, the best first, across all fifteen batches of questions. Each finding ha
 
 62. **Owners plan 64.3 GW of gas power units for 2027 to 2030, 9.7 GW of it under construction, against 37.0 GW switched on from 2021 to 2026: a year's average 16.1 GW planned against 6.2 GW built.** Every professional stopped in every draw (round Y16), four would pass it on ("to the deal team looking at gas generation and turbine supply"). Careful: lead with the 9.7 GW under construction; four planned years against six built; owners' dates slip. No stills.
 
+## Added on 16 December: the sixteenth to twenty-third batches (Parts S to Z, rounds Y17 to Y24)
+
+Numbered on from item 62, so no earlier reference changes. Twelve films of these batches pass as squares for everyone and thirteen for the trade; twelve pass as Reels, nine of them for everyone. Five bar films are not offered: in each, one bar far above the rest leaves most of the last frame empty, so its still stands alone (`docs/state/c920/posts/film_checks.md`, Parts S to Z). 28 fresh readers each saw the first five seconds of one square film, and every one said correctly what it measures (`first5_sz.md`).
+
+### For everyone
+
+63. **From January to September 2026 American homes paid 18.19 cents a kWh, 6.1% more than in the same months of 2025 (17.14): the fourth-largest such rise since 2002, after 2006 (+11.3%), 2022 (+9.9%) and 2023 (+7.0%). It rose in 48 of the 49 states held; Connecticut fell (-9.2%).** For the turn of the year and the first winter bills.
+   - Round Y17: survived R0 and passed R4 in 3 of 3 draws; all nine readers stopped; six would pass it on, the most of any candidate ("to coworkers in the break room").
+   - Careful: nine months, ranked only against the same nine months of other years; dollars of each year, not adjusted for inflation (no table holds a price index), so lead with percent; revenue over sales, every charge included, not a tariff; Colorado and New Mexico lack a month and are grey. It is item 2's subject read again, like with like (see the rulings).
+
+   ![each year, January to September](../research/motion/posts/c920/stills/price_run_sq.png)
+   ![each state's change](../research/motion/posts/c920/stills/price_map_sq.png)
+
+   - Films: `price_run_*`, `price_map_*`, square and Reels. The maps: each state's change, percent, and each state's cents in 2026 (`price_level_map_sq.png`, stills only). Proposed and not drawn: the change in cents.
+
+64. **On ordinary days a co-op customer was without power longer than an investor-owned utility's customer in every year from 2015 to 2025: 2.3 to 3.1 hours a year against 1.9 to 2.2 (2.7 against 2.1 in 2025), and in 22 of the 37 states with both. With the storms counted the order changes in 2019, 2020 and 2024.** For winter storms and the co-ops' annual meetings.
+   - Round Y17: survived R0 and passed R4 in 3 of 3 draws; all nine readers stopped; no one would pass it on.
+   - Careful: co-ops serve the country with long lines, and the tables hold no line length or density, so no claim that ownership causes it; hours a customer was without power in the year (SAIDI), not a wait for one outage; only utilities that report IEEE figures; all customers, not homes alone. It sits beside items 6 and 15.
+
+   ![both kinds, ordinary days, 2015 to 2025](../research/motion/posts/c920/stills/coopout_run_sq.png)
+   ![co-op minus investor-owned, by state, 2025](../research/motion/posts/c920/stills/coopout_map_sq.png)
+
+   - Films: `coopout_run_*`, `coopout_map_*`, square and Reels. The maps: co-op minus investor-owned hours, ordinary days, and the same with the storms (`coopout_storm_map_sq.png`, stills only: 25 of 37). Proposed and not drawn: the ratio, which swells where both are small.
+
+65. **In 2024 Ireland's data centres used 21.2% of the country's electricity, up from 10.5% in 2020, and 83% as much as all of Ireland's homes together. Of the 27 European countries that report it for 2024, the next is the Netherlands at 4.7%.** For the year's AI and data-centre build.
+   - Round Y18: survived R0 and passed R4 in 3 of 3 draws; all nine stopped; three investors would pass it on.
+   - Careful: 2024 is the newest year, "in 2024", never "now"; 27 countries report it for 2024, 5 for 2020; Eurostat counts data centres by industry code, so one inside another firm may be counted with that firm; Ireland, not the US.
+
+   ![each year, 2020 to 2024](../research/motion/posts/c920/stills/ie_run_sq.png)
+   ![the eight largest shares, 2024](../research/motion/posts/c920/stills/ie_bars_sq.png)
+
+   - Films: `ie_run_*`, square and Reels. `ie_bars` is a still only (Ireland alone above the rest: its film stays 41% empty).
+
+66. **In 2025 one American home in nine (11.3%, 16.4 million) was at a utility whose programs include a price that changes with the time of day, against 3.4% in 2015. Colorado 58%, Missouri 53%, California 49%; under 1% in 21 states.** For the new year's rates.
+   - Round Y18: survived R0 and passed R4 in 3 of 3 draws; all nine stopped; five would pass it on.
+   - Careful: peak-time rebates, which leave the price unchanged, are left out and said apart (2.0 million homes, nearly all of Maryland's 69% and Delaware's 55%); "with the time of day", not "by the hour"; "at utilities whose programs include"; whether these homes pay more or less is not held.
+
+   ![each year, 2015 to 2025](../research/motion/posts/c920/stills/tprice_run_sq.png)
+   ![each state, 2025](../research/motion/posts/c920/stills/tprice_map_sq.png)
+
+   - Films: `tprice_run_*`, `tprice_map_*`, square and Reels.
+
+67. **Earthquakes of magnitude 2.5 or more in Oklahoma: 2,764 in 2015, 28 in 2025. In Texas: 17 in 2010, 456 in 2022, 255 in 2025, and 232 from 1 January to 22 October 2026 against 206 by the same day of 2025. New Mexico: 12 in 2015, 301 in 2025.** For the year's count.
+   - Round Y18: survived R0 and passed R4 in 3 of 3 draws; all nine stopped; two would pass it on.
+   - Careful: every reader asked why, and the tables do not say (see the rulings); Texas fell from 2022 to 2025, said with 2026 to date; magnitude 3 or more given beside, for a newer network.
+
+   ![Oklahoma and Texas, 2010 to 2025](../research/motion/posts/c920/stills/quake_run_sq.png)
+   ![2015 against 2025, three states](../research/motion/posts/c920/stills/quake_bars_sq.png)
+
+   - Films: `quake_run_*`, square only (in the tall frame Oklahoma's spike leaves the right half empty). `quake_bars` is a still only.
+
+68. **In tax year 2023, the newest the IRS has published, Americans claimed $10.1 billion in home energy tax credits, up from $2.4 billion in 2016.** For tax season.
+   - Round Y19: passed R4 in 3 of 3 draws; every outsider stopped, and three would pass it on ("to my husband, to ask whether we could claim it").
+   - Careful: whether the credits can still be claimed (see the rulings); a return may claim both credits, so the claims are not summed; what was bought is not in the table; dollars of each year, and the rules changed in 2022 and 2023; home accounts stand in for homes in the map.
+
+   ![each tax year, 2015 to 2023](../research/motion/posts/c920/stills/tcred_run_sq.png)
+   ![dollars a home, by state, 2023](../research/motion/posts/c920/stills/tcred_map_sq.png)
+
+   - Films: `tcred_run_*` (square), `tcred_map_*` (square and Reels). The maps: both credits' dollars a home, and home improvement claims per 100 homes (`tcred_hi_map_sq.png`, stills only). Proposed and not drawn: clean energy claims per 100 homes, which follow the first map.
+
+69. **On 22 October, the newest day held, Colorado's Blue Mesa reservoir held 140 thousand acre-feet of water: less than on that day in any of the 58 years held, from 1969, and 65% less than a year before (396).** For the water year's low going into winter.
+   - Round Y23: survived R0; every reader of draw 1 stopped; all three engineers would pass it on.
+   - Careful: the data stop at 22 October and Reclamation calls them provisional; inflow is not in the table, only releases, which were lower than the year before.
+
+   ![22 October each year, 1969 to 2026](../research/motion/posts/c920/stills/bluemesa_run_sq.png)
+   ![1970, 2025 and 2026](../research/motion/posts/c920/stills/bluemesa_bars_sq.png)
+
+   - Films: `bluemesa_run_*` (square and Reels), `bluemesa_bars_*` (square).
+
+### For the trade
+
+70. **America used 20.74 million barrels a day of oil and other liquids in 2025, 0.3% under 2005's record (20.80); January to July 2026 level with 2025.** Every professional stopped (round Y17). Careful: the liquids include gas liquids used as feedstock and biofuels; motor gasoline peaked in 2018 and was 4.2% under it in 2025. Lead with both. No stills.
+
+71. **From July to September 2026 the El Nino zone of the Pacific ran 2.16 C above normal, the most of the 77 such seasons since 1950 (1997 1.79, 2015 1.73).** Every engineer and two investors stopped (round Y19). Careful: the El Nino zone, not "the Pacific"; "this summer", never "now"; since the index began, not "since records began"; what El Nino does to US demand is not in the tables. Films: `nino_run_*` (square and Reels), `nino_bars_*` (square).
+
+72. **America has had "about ten years of oil left" for more than four decades: proved reserves were 11.1 years of production at the end of 1977 and 10.7 at the end of 2021, never under 9 or over 15, while 111.4 billion barrels were pumped, 3.5 times the 1977 reserves.** Eight of nine readers stopped (round Y20). It waits on your ruling on the year (below). Stills `oilres_run_sq.png`, `oilres_bars_sq.png`; no films until then.
+
+73. **Big new users have asked ERCOT for 140 GW (March 2026), 1.5 times its highest hour since 2015 (91.1 GW); 8.9 GW is approved to switch on, and drawn at one moment those loads use 3.7 GW.** Every professional stopped in every draw (round Y20); six would pass it on. Careful: each figure has its own date; a request is not a facility, and the table names no data centre; ERCOT, not all of Texas. Films: `bigload_run_*` (square and Reels). `bigload_bars` is a still only.
+
+74. **Solar power on long contracts cost buyers $53 a MWh in 2024 (2024 dollars), more than twice 2021's $23 and near 2015's $51.** Every professional stopped in every draw (round Y21). Careful: "buyers", not "companies"; solar only; Berkeley Lab's sample (24 contracts of 2024); 2014 ($62) is above 2024. Films: `ppa_run_*` (square). `ppa_bars` is a still only.
+
+75. **California's grid curtailed 51% more solar and wind power from 1 January to 12 December 2026 than on the same days of 2025: 5.7 billion kWh against 3.7, more than in any full year since 2015.** Every professional stopped in every draw (round Y22). Careful: CAISO's area, not all of California; whether curtailment was bid or ordered is not held. Films: `curtail_run_*`, `curtail_bars_*` (square).
+
+76. **In none of the 11 cases of EIA's 2026 outlook does America's electricity use double by 2050: it is 27% to 51% above 2025.** Every professional stopped in every draw (round Y22). Careful: projections, not what the government expects; earlier outlooks are not held. Films: `aeo_bars_*`, `aeo_scale_*` (square).
+
+77. **Power plants that started up in 2025 had waited a median of 65 months from asking to connect, the most of any year held, against 38 in 2015 and 22 in 2008.** Every investor stopped (round Y22). Careful: finished plants only, and the wait includes building. Stills `wait_bars_sq.png`, `wait_run_sq.png`; no films.
+
+78. **ERCOT's day-ahead price for responsive reserve averaged $1.61 a MW an hour from January to October 2026, the least of the nine years held, against $24.50 in 2023; January to October 2025, before the market changed on 5 December 2025, was already $2.79.** Every professional stopped in every draw (round Y23). Careful: the tables read do not say why; the price is not the total cost. Films: `reserve_run_*` (square). `reserve_bars` is a still only.
+
+79. **The 82 planning areas that filed both years forecast their summer peaks to grow 17.8% from 2026 to 2030 in their 2025 filings, against 3.0% in their 2020 filings; without Texas's grid, PJM and MISO, 13.1% against 3.3%.** Every professional stopped in every draw (round Y24). Careful: the sum adds each area's own peak, not one system peak, so the median area (4.9% against 2.3%) is given beside it; forecasts, not load. Films: `forecast_run_*`, `forecast_bars_*` (square).
+
+80. **Of 162 GW of gas generators on EIA's list of those that can burn more than one fuel, 147 GW report they can switch to oil, but 114 GW of those report limits in their air permits or oil storage; 33 GW report neither.** Every professional stopped in every draw (round Y24). Careful: the list is not the whole gas fleet; limits are self-reported; how long the oil lasts is not reported. Films: `dualfuel_bars_*` (square), `dualfuel_map_*` (square and Reels).
+
+The dead of these batches, each with its reason, are in `candidates.md` (Parts S to Z).
+
 ## Dropped, with the reason
 
 - **Texas added 3.6 times California's batteries.** It counts megawatts, not megawatt-hours: in stored energy, California's grid holds 1.8 times Texas's.
@@ -505,6 +600,12 @@ Ranked, the best first, across all fifteen batches of questions. Each finding ha
 - **Businesses three times.** Item 30 (homes pay more a kWh than businesses in every state), item 13 (household prices against businesses' growth) and item 44 (where businesses' use grew) read the same sales table. Item 30 is the only one the outsider stopped for.
 - **The bill, three times.** Item 14 (each home bought less electricity in 2025 than in 2008, 2010 or 2015, and paid more), item 10 (the household's bill) and item 12 (the country's homes' bill, +59% since 2017 with 12% more use) do not disagree: item 12 is all homes together, which grew in number; item 14 is one home. Posted together, item 14's use and item 10's bill make one post.
 - **Co-ops twice.** Item 15 (the co-op home's bill is bigger) and item 60 (its kWh is cheaper in 29 of 43 states) read the same table. Item 15 is the one the outsider stopped for, and it carries item 60's point inside it.
+- **The household price, a fourth time.** Item 63 (January to September 2026 against the same months of 2025, +6.1%, 48 of 49 states) reads item 2's subject again, like with like, and round Y17's readers stopped for it more than for any other candidate. Item 2's map and item 63's map are one post; choose which.
+- **Outages twice.** Item 64 (co-op against investor-owned, ordinary days) and item 6 (all customers, storms included) read the same table; item 15 is the co-op bill. Posted together, item 64 goes beside item 15.
+- **The tax credits' future.** Item 68's readers asked whether the credits can still be claimed, and four said both ended after 2025. The tables hold no law. The post must say what holds now, in your words, or be posted as the 2023 record only.
+- **The earthquakes' cause.** Every reader of item 67 asked why. The tables do not say. Name a cause in your own words, or leave it out.
+- **Oil reserves' year.** Item 72 ends at 2021, the newest year the warehouse holds; EIA has published later years. Either a data chain refreshes `eia_crude_reserves_annual` (it needs your word), or the post says "at the end of 2021". No film is rendered until you rule.
+- **Notes set high, and bar figures ahead of their bars.** To keep the last frame under a quarter empty, some notes sit high above their points, near a gridline of another value (three first-five-second readers named it: items 65, 66 and 75). In the bar films the big number names a bar a moment before it has grown (five readers), as in every earlier batch.
 - Chain 880's unlanded branch also holds a state price map and an Easter film. This chain's figures are its own (January to September against the same months, not the twelve months to September), and so are its words.
 
-How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of each later batch scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md`, `round_y9.md`, `round_y10.md`, `round_y11.md`, `round_y12.md`, `round_y13.md`, `round_y14.md`, `round_y15.md` and `round_y16.md`, and `docs/state/c920/posts/film_checks.md`.
+How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of each later batch scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md`, `round_y9.md`, `round_y10.md`, `round_y11.md`, `round_y12.md`, `round_y13.md`, `round_y14.md`, `round_y15.md`, `round_y16.md` and `round_y17.md` to `round_y24.md`, and `docs/state/c920/posts/film_checks.md`.

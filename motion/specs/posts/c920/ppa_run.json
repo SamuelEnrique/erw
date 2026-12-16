@@ -99,7 +99,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.95
+  "py": 0.84
  },
  "shapes": {
   "ig": {
@@ -146,7 +146,58 @@
     "usd": 37.1445,
     "contracts": 5
    }
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
- "frames": 300
+ "frames": 300,
+ "notes": [
+  {
+   "i": 9,
+   "text": [
+    "2021: $23"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 3,
+   "text": [
+    "2015: $51"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 11,
+   "text": [
+    "2023: $53"
+   ],
+   "dx": 0,
+   "dy": -130,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 6,
+   "text": [
+    "2018: $30"
+   ],
+   "dx": 0,
+   "dy": -110,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  }
+ ]
 }

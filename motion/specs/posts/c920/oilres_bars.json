@@ -38,19 +38,19 @@
   },
   {
    "v": 50,
-   "label": "50 bn"
+   "label": "50"
   },
   {
    "v": 100,
-   "label": "100 bn barrels"
+   "label": "100"
   }
  ],
  "ticker": {
   "prefix": "",
   "decimals": 1,
-  "suffix": " bn barrels",
+  "suffix": "",
   "series": 0,
-  "words": "of oil:"
+  "words": "billion barrels of oil:"
  },
  "tickerIn": false,
  "shapes": {
@@ -67,7 +67,8 @@
    "reserves_1977": 31780000.0,
    "production_1978_2021": 111355000.0,
    "reserves_2021": 41151000.0
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
  "frames": 300
 }

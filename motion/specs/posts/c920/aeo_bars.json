@@ -2,11 +2,11 @@
  "id": "aeo_bars",
  "kind": "bars",
  "title": "How much more electricity America uses in 2050 than in 2025, in each of the 11 cases of the government's 2026 outlook",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: EIA (Annual Energy Outlook 2026, table 8) via ERW (eia_aeo_electricity). Total electricity use, 2050 against 2025, in each of the outlook's 11 cases. Projections, not data; EIA names no reference case.",
  "rows": [
   {
-   "label": "Alternative Transportation",
+   "label": "Lowest case",
    "value": 26.544,
    "display": "+27%",
    "tone": "ink",
@@ -86,7 +86,7 @@
    "name": "High Economic Growth"
   },
   {
-   "label": "High Electricity Demand",
+   "label": "Highest case",
    "value": 50.516,
    "display": "+51%",
    "tone": "cardinal",
@@ -106,7 +106,7 @@
   },
   {
    "v": 100,
-   "label": "+100%: double"
+   "label": "+100%"
   }
  ],
  "ticker": {
@@ -122,7 +122,7 @@
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.1,
-   "titleLines": 4
+   "titleLines": 5
   }
  },
  "facts": {
@@ -139,7 +139,50 @@
    "Low Economic Growth": 32.129,
    "Low Zero-Carbon Technology Cost": 40.172,
    "Low Oil and Gas Supply": 34.815
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
- "frames": 300
+ "frames": 300,
+ "ref": {
+  "v": 100,
+  "label": "+100%: double 2025"
+ },
+ "notes": [
+  {
+   "i": 5,
+   "text": [
+    "No case comes",
+    "near double"
+   ],
+   "dx": 0,
+   "dy": -200,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  },
+  {
+   "i": 1,
+   "text": [
+    "Lowest case:",
+    "+27%"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  },
+  {
+   "i": 9,
+   "text": [
+    "Highest case:",
+    "+51%"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  }
+ ]
 }

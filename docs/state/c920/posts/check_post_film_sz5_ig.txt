@@ -1,0 +1,651 @@
+PASS price_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 21%  front load 20%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 28% empty
+     ####........
+     ############
+     ###########.
+     ###########.
+     ##########..
+     ##########..
+     ............
+     ..........##
+     .....#######
+     .###.#######
+     ....########
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+PASS price_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 18%  front load 22%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 26% empty
+     ####........
+     ##########..
+     ############
+     ###########.
+     ######....##
+     ######....##
+     #######..###
+     ############
+     ############
+     ############
+     ###########.
+     ###########.
+     ###########.
+     ##########..
+     .###########
+     ...#########
+     ##.#######..
+     ##.##...##..
+     ###########.
+PASS coopout_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 21%  front load 20%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 31% empty
+     ####........
+     #########...
+     ###########.
+     ###########.
+     ###########.
+     #########...
+     #####.##....
+     ............
+     ##.......##.
+     ....#.######
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+PASS coopout_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 24%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 29% empty
+     ####........
+     ############
+     ###########.
+     ###########.
+     #########...
+     #####.....##
+     ######...###
+     .###########
+     ############
+     ############
+     ###########.
+     ###########.
+     ##########..
+     ##########..
+     ##########..
+     ...#########
+     ##.#######..
+     ##.##...##..
+     ###########.
+PASS ie_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 23%  front load 16%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 29% empty
+     ####........
+     ###########.
+     ###########.
+     #######.....
+     #########...
+     #########...
+     ............
+     ..........##
+     ##...#######
+     .....#######
+     ###.########
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+FAIL ie_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 50%  front load 51%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 52% empty
+     empty: 50% of the final frame is empty (limit 25%)
+     front load: 51% of the change of 0 to 8 s is in the first 1.5 s (limit 50%)
+     ####........
+     ##########..
+     ############
+     ############
+     #########...
+     #########...
+     ............
+     .##.........
+     .##.........
+     .##.........
+     .##.........
+     .##.........
+     .##.........
+     .##..###....
+     .##.........
+     .#####......
+     .##########.
+     .###########
+     ############
+PASS tprice_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 25%  front load 12%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 31% empty
+     ####........
+     ############
+     ###########.
+     ###########.
+     #########...
+     ########....
+     ........##.#
+     ##......####
+     ........####
+     .....#######
+     .....#######
+     .##..#######
+     ############
+     ...#########
+     ############
+     ############
+     ############
+     ############
+     ############
+PASS tprice_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 21%  front load 27%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 30% empty
+     ####........
+     ###########.
+     ##########..
+     ##########..
+     #########.##
+     #####.....##
+     .####....###
+     .##########.
+     ############
+     ###########.
+     ###########.
+     ###########.
+     ###########.
+     .#########..
+     .###########
+     ...#########
+     ##.########.
+     ##.##...#...
+     ###########.
+FAIL quake_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 39%  front load 11%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 43% empty
+     empty: 39% of the final frame is empty (limit 25%)
+     ####........
+     ############
+     ###########.
+     ##########..
+     #######.....
+     ########....
+     ..###.......
+     ....#.......
+     ...##.......
+     ##.##.#####.
+     ...########.
+     ...#.#......
+     ...#.#.####.
+     ####.###....
+     .#######.###
+     ..##..######
+     ..#...######
+     ############
+     ############
+FAIL quake_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 49%  front load 37%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 54% empty
+     empty: 49% of the final frame is empty (limit 25%)
+     ####........
+     ############
+     ###########.
+     ###########.
+     ########....
+     #######.....
+     .##.........
+     .##.........
+     .##.........
+     .##.........
+     .##.........
+     .##.........
+     .##.........
+     .#####......
+     .#########..
+     .##....###..
+     .##...##.###
+     .###########
+     ############
+FAIL tcred_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 31%  front load 12%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 36% empty
+     empty: 31% of the final frame is empty (limit 25%)
+     ####........
+     ############
+     ###########.
+     #########...
+     ##########..
+     ##########..
+     ............
+     ##.........#
+     ########..##
+     .#######..##
+     .........###
+     .......#####
+     ##...##.####
+     .......#####
+     .###.#######
+     ############
+     ############
+     ############
+     ############
+PASS tcred_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 22%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 22% empty
+     ####........
+     ############
+     ###########.
+     ###########.
+     #####.....##
+     #####.....##
+     ######...###
+     ############
+     ############
+     ############
+     ###########.
+     ###########.
+     ###########.
+     .#########..
+     .###########
+     ...#########
+     ##.########.
+     ##.##...##..
+     ##########..
+PASS nino_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 15%  front load 18%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 22% empty
+     ####........
+     ###########.
+     ############
+     ###########.
+     ##########..
+     ##########..
+     .#.#######.#
+     ##.....#.#.#
+     .....#.#.#.#
+     ####.#.#.###
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+FAIL nino_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 26%  front load 26%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 30% empty
+     empty: 26% of the final frame is empty (limit 25%)
+     ####........
+     ##########..
+     ############
+     ###########.
+     ###########.
+     ##########..
+     ............
+     .##.........
+     .#####......
+     .########...
+     .######.###.
+     .#########..
+     .###########
+     .###########
+     .###########
+     .###########
+     .###########
+     .###########
+     ############
+FAIL bigload_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 38%  front load 45%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 39% empty
+     empty: 38% of the final frame is empty (limit 25%)
+     ####........
+     ############
+     ############
+     ##########..
+     #######.....
+     ###########.
+     .###........
+     .###........
+     .###........
+     ####........
+     #######.....
+     .######.....
+     .######.....
+     .########...
+     .######.###.
+     .######.....
+     .########...
+     .###########
+     ###########.
+PASS bigload_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 17%  front load 19%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 22% empty
+     ####........
+     ############
+     ###########.
+     ###########.
+     ########....
+     ########....
+     ............
+     .....#######
+     ....########
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+FAIL ppa_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 34%  front load 32%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 39% empty
+     empty: 34% of the final frame is empty (limit 25%)
+     ####........
+     ###########.
+     ############
+     ############
+     ######......
+     ######......
+     #...........
+     ##..........
+     ##..........
+     #####.......
+     ####........
+     ####......##
+     ######...###
+     ######..####
+     ############
+     ############
+     ############
+     ############
+     ############
+FAIL ppa_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 33%  front load 33%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 38% empty
+     empty: 33% of the final frame is empty (limit 25%)
+     ####........
+     ###########.
+     ###########.
+     ###########.
+     #######.....
+     #########...
+     ####........
+     .###........
+     .#####......
+     .#####......
+     .###........
+     #######..##.
+     #######..##.
+     .##########.
+     .#######.##.
+     .##########.
+     .##########.
+     .###########
+     ###########.
+FAIL curtail_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 40%  front load 7%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 42% empty
+     empty: 39% of the final frame is empty (limit 25%)
+     ####........
+     ########....
+     ###########.
+     ###########.
+     ############
+     ###########.
+     ...........#
+     ...........#
+     ..........##
+     #.........##
+     .........###
+     ........####
+     .....#######
+     #....#######
+     .###.#######
+     ....########
+     ..##########
+     ############
+     ############
+FAIL curtail_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 31%  front load 22%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 35% empty
+     empty: 31% of the final frame is empty (limit 25%)
+     ####........
+     ########....
+     ###########.
+     ###########.
+     ########....
+     ########....
+     ##..##...##.
+     ....###..##.
+     ....###..##.
+     ....###..##.
+     ##..###..##.
+     ....###..##.
+     .##########.
+     .##########.
+     ###########.
+     .##########.
+     .##########.
+     .###########
+     ############
+FAIL aeo_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 34%  front load 24%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 40% empty
+     empty: 34% of the final frame is empty (limit 25%)
+     ####........
+     ##########..
+     ###########.
+     ###########.
+     ###########.
+     ########....
+     ############
+     ............
+     ............
+     ............
+     .....######.
+     .....###..#.
+     ####....####
+     ...#########
+     .###########
+     .###########
+     .###########
+     .###########
+     ############
+FAIL aeo_scale_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 29%  front load 19%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 39% empty
+     empty: 29% of the final frame is empty (limit 25%)
+     ####........
+     ############
+     ###########.
+     ###########.
+     ##########..
+     ########....
+     ########....
+     ............
+     ........####
+     .........##.
+     .###..#####.
+     .##########.
+     .##########.
+     .##########.
+     .##########.
+     .##########.
+     .##########.
+     .###########
+     ############
+PASS bluemesa_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 20%  front load 22%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 26% empty
+     ####........
+     ##########..
+     ###########.
+     ########....
+     ########....
+     ######......
+     ......#####.
+     #..#....###.
+     #######..##.
+     ###########.
+     ###########.
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ##########.#
+FAIL bluemesa_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 32%  front load 41%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 39% empty
+     empty: 32% of the final frame is empty (limit 25%)
+     ####........
+     ##########..
+     ############
+     ###########.
+     ########....
+     ########....
+     ##..........
+     .####.......
+     .####.......
+     #####..###..
+     ##########..
+     .####..###..
+     .#########..
+     ########....
+     .#######....
+     .###########
+     .##########.
+     .###########
+     ###########.
+FAIL reserve_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 38%  front load 40%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 40% empty
+     empty: 38% of the final frame is empty (limit 25%)
+     ####........
+     ##########..
+     ###########.
+     ###########.
+     ########....
+     ########....
+     ............
+     ..###.......
+     ..##........
+     #####.......
+     #####.#####.
+     #####.......
+     ######......
+     #######.....
+     ######......
+     ##########..
+     ###########.
+     ############
+     ############
+FAIL reserve_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 43%  front load 67%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 48% empty
+     empty: 43% of the final frame is empty (limit 25%)
+     front load: 67% of the change of 0 to 8 s is in the first 1.5 s (limit 50%)
+     ####........
+     ##########..
+     ###########.
+     ###########.
+     ###########.
+     ###########.
+     ##..........
+     ..##........
+     .####.......
+     .####.......
+     .####.......
+     .####.......
+     .####.......
+     .#######....
+     .#######....
+     .####.......
+     .#######.#..
+     .###########
+     ###########.
+FAIL forecast_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 33%  front load 11%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 35% empty
+     empty: 33% of the final frame is empty (limit 25%)
+     ####........
+     ############
+     ############
+     ######......
+     #######.....
+     #######.....
+     ............
+     ..........##
+     .....##..###
+     .....#######
+     ##....######
+     .....#######
+     ....########
+     ...#########
+     .###########
+     ############
+     ############
+     ############
+     #########.##
+FAIL forecast_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 31%  front load 23%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 36% empty
+     empty: 31% of the final frame is empty (limit 25%)
+     ####........
+     ############
+     ###########.
+     ###########.
+     .#######....
+     ############
+     ##..........
+     ....###.....
+     ....###.....
+     ....###..##.
+     ....###..##.
+     .##########.
+     .##########.
+     .##########.
+     .##########.
+     ..#########.
+     .##########.
+     .###########
+     ############
+FAIL dualfuel_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 30%  front load 21%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 36% empty
+     empty: 30% of the final frame is empty (limit 25%)
+     ####........
+     ############
+     ###########.
+     #########...
+     #######.....
+     ###########.
+     ##..#.......
+     ...###......
+     ...####.....
+     ...#####....
+     ...#####....
+     .#.#####.###
+     .###########
+     .###########
+     .###########
+     .###########
+     .###########
+     .###########
+     ###########.
+PASS dualfuel_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 18%  front load 24%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 27% empty
+     ####........
+     ###########.
+     ###########.
+     ##########..
+     #######...##
+     #######...##
+     #####....###
+     ############
+     ############
+     ############
+     ###########.
+     ###########.
+     ###########.
+     .#########..
+     .###########
+     ...#########
+     ##.#########
+     ##.##...##..
+     ###########.
+30 films read, 12 pass, 18 fail

@@ -2,7 +2,7 @@
  "id": "tcred_hi_map",
  "kind": "tiles",
  "title": "Claims of the home improvement tax credit in each state in tax year 2023, for every 100 homes: New Hampshire the most",
- "titleLines": 3,
+ "titleLines": 4,
  "source": "Source: IRS (Statistics of Income, Historic Table 2) and EIA (Form EIA-861M) via ERW (irs_soi_energy_credits_annual, eia_retail_sales_monthly). The residential energy credits claimed on individual returns, dollars of each tax year; for 2023 the home improvement credit alone. 2023 is the newest year the IRS has published. Over the year's average home electricity accounts.",
  "ticker": {
   "prefix": "",
@@ -438,7 +438,7 @@
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.1,
-   "titleLines": 4
+   "titleLines": 5
   }
  },
  "facts": {
@@ -495,7 +495,8 @@
    "LA": 0.8483,
    "OK": 0.8319,
    "HI": 0.7889
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
  "frames": 300
 }

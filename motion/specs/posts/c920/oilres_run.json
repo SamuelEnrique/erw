@@ -159,7 +159,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.95
+  "py": 0.75
  },
  "shapes": {
   "ig": {
@@ -217,7 +217,8 @@
    "2019": 10.5999,
    "2020": 9.3175,
    "2021": 10.7332
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
  "frames": 300
 }
