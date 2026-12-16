@@ -1216,3 +1216,75 @@ The questions are in `questions_s.md`, committed before any table was opened for
 **Dead in Part S.**
 - **Failed the panel:** q339 (revenue per kWh is not a tariff), q330 (the extremes cannot be explained from the tables), q327 (one year), q325, q326 and q335 (no reader stopped).
 - **Not sent to the panel:** q322, q323 and q338 (for the trade), q321 (the week), q329 (a floor), q331 (which buyers), q332 (refused in part), q333, q334, q336 and q340 (kept for Samuel or the trade).
+
+## Part T: the 20 answers (q341 to q360)
+
+The questions are in `questions_t.md`, committed before any table was opened for them. Route 1 is `answers/build_t.py` (its body `runs/c920/body_t.py`); its `read()` refuses any table whose ERW verdict in `docs/licenses.md` is not public. Route 2 is `count_csv_t.py`, which recounted 59 figures with the csv module alone; 0 differ. The panel's round is `docs/reviews/yearend-2026-12-15/round_y18.md`.
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y18) |
+|---|---|---|---|---|---|---|---|---|---|
+| q341 | Hoover Dam made 2.94 million MWh in 2024, 22% less than in 2014; Lake Mead 144 feet lower than in 2000 | y | part | part | n | y | part | yes | T8: dead (no engineer stopped); power from 2014, the lake from 2000 (true) |
+| q342 | Norway's reservoirs 69.3% full in week 42 of 2026, against 82.8% in the middle year; rank 5 of 32 from the lowest | part | n | part | n | y | y | no: for the trade | |
+| q343 | Oklahoma's earthquakes 2,764 in 2015, 28 in 2025; Texas's 17 in 2010, 456 in 2022, 255 in 2025 | y | y | y | part | y | part | yes | T4: **survives R0, R4 3 of 3, all nine stopped**; why (all nine): the tables say where, not why; Texas 2026 up again (checked) |
+| q344 | 19 winter weather reports of 50,000 customers or more in winter 2025, 28 in winter 2021 | y | part | n | part | part | y | no: reports, not storms; winter 2026 not complete | |
+| q345 | CO2 at Mauna Loa 425.6 ppm in September 2026, 74.8 more than in September 1990 | y | y | n | part | y | part | yes | T6: dead (no reader stopped) |
+| q346 | 2.25 million homes (1.8%) heated mainly with wood in 2020 | y | y | part | y | y | y | yes | T7: dead (outsiders only); a main-fuel count cannot say "for show" (true) |
+| q347 | refused: no table counts homes by air conditioning | | | | | | | no: refused | |
+| q348 | 18.4 million homes on time-based programs in 2025; 16.4 million (11.3%) on a price that changes, rebates apart | y | y | y | y | y | y | yes | T12: **survives R0, R4 3 of 3, all nine stopped, five pass-ons**; Maryland's and Delaware's are rebates (true): mended |
+| q349 | utilities spent $3.46 billion on homes' efficiency in 2025, $24 a home account; New Jersey $106 | y | y | part | n | y | n | no: for Samuel | |
+| q350 | permits 2016 to 2025 against homes' sales growth: rank correlation 0.69; Utah 27 new homes for every 100 | part | part | part | n | n | n | no: for the trade | |
+| q351 | 7.2% of the uranium US reactor owners bought in 2025 was of US origin; 19.3% in 2004 | y | part | y | n | y | n | no: for the trade | |
+| q352 | 551 rigs in February 2026, 69% fewer than in February 2014; crude 13.7 million barrels a day, 68% more | y | part | part | n | y | n | yes | T3: dead (no reader stopped) |
+| q353 | 473 coal mines produced coal in 2025, 1,287 in 2010 (2008 not held) | y | part | n | n | y | part | yes | T11: dead (no reader stopped) |
+| q354 | refused: pellet tonnage not held | | | | | | | no: refused | |
+| q355 | James H Miller Jr (Alabama) put out 16.4 million tons of CO2 in 2023, the most of 1,091 plants; refused in part (a city's cars) | y | n | part | n | y | n | no: refused in part; 2023 the newest | |
+| q356 | Ireland's data centres used 21.2% of its electricity in 2024, 83% as much as its homes; 10.5% in 2020 | y | y | y | part | y | y | yes | T1: **survives R0, R4 3 of 3, all nine stopped**; "now" on 2024, few countries report (true): mended |
+| q357 | refused: European homes' prices not held | | | | | | | no: refused | |
+| q358 | 15 of 215 economies under half with electricity, 52 in 2000; 14 in Africa south of the Sahara | y | part | part | n | y | n | no: economies, not people | |
+| q359 | Alabama's pumps sold 671 gallons of gasoline per resident in 2025, the US 414, DC 148 | y | y | part | y | y | y | yes | T10: dead (no investor stopped); through traffic and taxes (true, said in the post) |
+| q360 | 176 of 415 agencies ran battery buses in 2025, 94 thousand MWh; refused in part (a gallon's energy) | part | n | n | n | part | n | no: refused in part | |
+
+## The findings kept from Part T: three, for films
+
+**T1 (kept). In 2024 Ireland's data centres used 21% of its electricity, 83% as much as all its homes (q356, mended).**
+- **Finding:** In 2024, the newest year Eurostat gives, Ireland's data centres used 6.97 million MWh, 21.2% of the electricity the country used (final consumption), up from 10.5% in 2020, and 83% as much as all of Ireland's homes together (8.37 million). Of the 27 European countries that report it for 2024, the next is the Netherlands at 4.7%, then Germany at 4.2%.
+- **The one number:** 21%.
+- **Why now:** the year's AI and data-centre build; Europe's first counts of it.
+- **Source line:** "Source: Eurostat (isoc_env_ict_nrg; nrg_cb_e) via ERW (eurostat_data_centre_electricity_annual, eurostat_electricity_consumption_annual). Data centres' electricity over the country's final consumption of electricity."
+- **Be careful about:**
+  - 2024 is the newest year: "in 2024", never "now" (I d1, I d2, E d2).
+  - 27 countries report it for 2024, 5 for 2020 (I d2, E d1, E d2): name the count.
+  - Eurostat counts data centres by their industry code; a centre inside another firm may be counted with that firm.
+  - Ireland, not the US: the warehouse's AI lens abroad.
+- **Readers:** round Y18, T1: survived R0 (the fourteenth of the chain) and R4 3 of 3; all nine stopped; three pass-ons, all investors ("to our European data centre and grid deal team", I d1).
+- **Stills and films:** `ie_run` (Ireland's share each year, 2020 to 2024) and `ie_bars` (the eight largest shares of 2024).
+
+**T2 (kept). One American home in nine is on an electricity price that changes with the time of day (q348, mended).**
+- **Finding:** In 2025, 16.4 million American homes, 11.3% of the country's 144.8 million home accounts, were at utilities whose programs include a price that changes with the time of day or on peak days (time of use, real-time, variable or critical peak pricing), against 4.4 million (3.4%) in 2015. Colorado 58%, Missouri 53%, California 49%, Michigan 39%, Arizona 38%, Oklahoma 33%; under 1% in 21 states. Another 2.0 million homes were in peak-time rebates only, which pay a credit and leave the price unchanged: nearly all of Maryland's 69% and Delaware's 55%.
+- **The one number:** one in nine (11.3%).
+- **Why now:** new year's rates.
+- **Source line:** "Source: EIA (Form EIA-861, dynamic pricing; Form EIA-861M) via ERW (eia861_dynamic_pricing, eia_retail_sales_monthly). Homes enrolled at utilities whose programs include time-of-use, real-time, variable or critical peak pricing, over the year's home accounts. Peak-time rebates alone left out."
+- **Be careful about:**
+  - Rebates are not a price that changes (I d1, I d3, E d1, E d2, E d3): left out and said apart.
+  - "With the time of day", not "by the hour": most are time-of-use blocks (E d2).
+  - A utility reports one enrolment with its kinds marked: "at utilities whose programs include". 1.6 million homes are at utilities marking time of use, critical peak and a rebate together.
+  - Whether these homes pay more or less is not held (every outsider asked).
+- **Readers:** round Y18, T12: survived R0 (the sixteenth) and R4 3 of 3; all nine stopped; five pass-ons ("to our team on distributed energy and virtual power plant deals", I d3; "to a rate-design colleague, with a caveat about what is being counted", E d1).
+- **Stills and films:** `tprice_run` (the share each year, 2015 to 2025) and `tprice_map` (each state, 2025); `tprice_rebate_map` (stills only: rebates counted).
+- **The map.** Measures proposed: (1) each state's share on a price that changes; (2) the same with rebates counted; (3) the change since 2015, in points. Measures 1 and 2 are drawn.
+
+**T3 (kept). Oklahoma's earthquakes almost stopped; Texas's rose, and in 2026 rose again (q343, mended).**
+- **Finding:** Earthquakes of magnitude 2.5 or more located in Oklahoma: 2,764 in 2015, 28 in 2025. In Texas: 17 in 2010, 456 in 2022, 255 in 2025, and 232 from 1 January to 22 October 2026 against 206 by the same day of 2025. New Mexico: 12 in 2015, 301 in 2025. 220 of Texas's 255 in 2025 were west of longitude 100 W, the most around Toyah (65) and Mentone (30). Magnitude 3 or more alone: Texas 67 in 2010 to 2014, 530 in 2021 to 2025.
+- **The one number:** 2,764 to 28.
+- **Why now:** the year's count, and Texas up again in 2026.
+- **Source line:** "Source: USGS (ComCat) via ERW (usgs_comcat_earthquakes_south_central). Earthquakes of magnitude 2.5 or more, by the state the catalog's place names. The catalog does not say why."
+- **Be careful about:**
+  - Why: every reader asked, and the tables do not say. Samuel may name a cause in his own words or leave it out.
+  - Texas fell from 2022 to 2025 (I d1, E d1, E d2, E d3): said, with 2026 to date.
+  - Small quakes and a newer network (E d2): magnitude 3 or more given beside.
+- **Readers:** round Y18, T4: survived R0 (the fifteenth) and R4 3 of 3; all nine stopped; two pass-ons ("to the colleague looking at Permian produced-water and disposal assets", I d3).
+- **Stills and films:** `quake_run` (Oklahoma and Texas each year, 2010 to 2025) and `quake_bars` (2015 against 2025, the three states).
+
+**Dead in Part T.**
+- **Failed the panel:** q341 (the baselines), q346 ("for show"), q359 (no investor), q345, q352 and q353 (no reader stopped).
+- **Not sent to the panel:** q342, q350 and q351 (for the trade), q344 (reports, not storms), q349 (for Samuel), q358 (economies, not people), q347, q354 and q357 (refused), q355 and q360 (refused in part).
