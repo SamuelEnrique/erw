@@ -1,0 +1,90 @@
+PASS connwait_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 19%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 29% empty
+     ####........
+     ############
+     ############
+     ##########..
+     .###........
+     .###........
+     .##########.
+     .##########.
+     ....#.......
+     ...########.
+     ...#########
+     .###########
+     .###########
+     ############
+     ############
+     ############
+     ############
+     ############
+     ########....
+1 films read, 1 pass, 0 fail
+FAIL connwait_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 27%  front load 37%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 31% empty
+     empty: 27% of the final frame is empty (limit 25%)
+     ####........
+     ###########.
+     ##########..
+     #########...
+     ####........
+     #########...
+     #########...
+     ###...#####.
+     ###..#######
+     ####........
+     #####.######
+     ############
+     ############
+     ######......
+     ########....
+     #########...
+     ###########.
+     ############
+     ########....
+1 films read, 0 pass, 1 fail
+FAIL outlook_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 40%  front load 28%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 38% empty
+     empty: 40% of the final frame is empty (limit 25%)
+     ####........
+     ############
+     ###########.
+     ########....
+     .#########..
+     ##########..
+     .######.....
+     ##..........
+     .#....######
+     .#..........
+     .#..#######.
+     .#..........
+     .#....#####.
+     .#####.#####
+     .####.......
+     .######.....
+     .##########.
+     .###########
+     ###########.
+1 films read, 0 pass, 1 fail
+PASS outlook_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 18%  front load 19%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 26% empty
+     ####........
+     ############
+     ##########..
+     #########...
+     ###########.
+     ###.#####...
+     ............
+     ###......###
+     .....#######
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ###########.
+1 films read, 1 pass, 0 fail

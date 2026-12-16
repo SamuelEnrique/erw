@@ -11,7 +11,7 @@
    "display": "26",
    "tone": "mark",
    "tick": true,
-   "name": "batteries running 2016 to 2020 (15)"
+   "name": "batteries running 2016 to 2020, 15 projects"
   },
   {
    "label": "2021 to 2025",
@@ -19,7 +19,7 @@
    "display": "50",
    "tone": "cardinal",
    "tick": true,
-   "name": "batteries running 2021 to 2025 (88)"
+   "name": "batteries running 2021 to 2025, 88 projects"
   },
   {
    "label": "2016 to 2020",
@@ -27,7 +27,7 @@
    "display": "38",
    "tone": "mark",
    "tick": true,
-   "name": "gas plants running 2016 to 2020 (216)"
+   "name": "gas plants running 2016 to 2020, 216 projects"
   },
   {
    "label": "2021 to 2025",
@@ -35,7 +35,7 @@
    "display": "45",
    "tone": "ink",
    "tick": true,
-   "name": "gas plants running 2021 to 2025 (100)"
+   "name": "gas plants running 2021 to 2025, 100 projects"
   }
  ],
  "yMax": 60,

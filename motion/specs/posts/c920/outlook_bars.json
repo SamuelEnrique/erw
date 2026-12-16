@@ -206,7 +206,6 @@
    "name": "NPCC / New England"
   }
  ],
- "barYMin": -2,
  "yMax": 44,
  "yTicks": [
   {
@@ -254,9 +253,9 @@
    ]
   },
   {
-   "i": 10,
+   "i": 2,
    "dx": 0,
-   "dy": -140,
+   "dy": -209,
    "tone": "ink",
    "series": 0,
    "anchor": "left",
@@ -268,7 +267,19 @@
   {
    "i": 24,
    "dx": 0,
-   "dy": -100,
+   "dy": -282,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "Growth: the Texas region 9.2%;",
+    "the fastest, the Southwest region, 10.3%"
+   ]
+  },
+  {
+   "i": 24,
+   "dx": 0,
+   "dy": -138,
    "tone": "ink",
    "series": 0,
    "anchor": "right",
@@ -309,12 +320,12 @@
      ]
     },
     {
-     "i": 6,
+     "i": 24,
      "dx": 0,
-     "dy": -510,
+     "dy": -760,
      "tone": "ink",
      "series": 0,
-     "anchor": "left",
+     "anchor": "right",
      "text": [
       "The US: 4,069 TWh in 2025,",
       "4,290 in 2030, up 5.4%"
@@ -347,6 +358,68 @@
     }
    ]
   },
+  "p45": {
+   "notes": [
+    {
+     "i": 0,
+     "dx": 40,
+     "dy": 0,
+     "tone": "cardinal",
+     "series": 0,
+     "anchor": "left",
+     "text": [
+      "Texas Reliability Entity region"
+     ]
+    },
+    {
+     "i": 1,
+     "dx": 30,
+     "dy": -10,
+     "tone": "ink",
+     "series": 0,
+     "anchor": "left",
+     "text": [
+      "Florida, the next"
+     ]
+    },
+    {
+     "i": 2,
+     "dx": 0,
+     "dy": -323,
+     "tone": "ink",
+     "series": 0,
+     "anchor": "left",
+     "text": [
+      "The US: 4,069 TWh in 2025,",
+      "4,290 in 2030, up 5.4%"
+     ]
+    },
+    {
+     "i": 24,
+     "dx": 0,
+     "dy": -437,
+     "tone": "ink",
+     "series": 0,
+     "anchor": "right",
+     "text": [
+      "Growth: the Texas region 9.2%;",
+      "the fastest, the Southwest region, 10.3%"
+     ]
+    },
+    {
+     "i": 24,
+     "dx": 0,
+     "dy": -230,
+     "tone": "ink",
+     "series": 0,
+     "anchor": "right",
+     "text": [
+      "Two regions fall: New England",
+      "and Southwest Power Pool / North"
+     ]
+    }
+   ]
+  },
   "x": {
    "scale": 1.08,
    "notes": [
@@ -373,9 +446,9 @@
      ]
     },
     {
-     "i": 6,
+     "i": 2,
      "dx": 0,
-     "dy": -250,
+     "dy": -182,
      "tone": "ink",
      "series": 0,
      "anchor": "left",
