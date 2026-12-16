@@ -140,7 +140,7 @@
    "Low Zero-Carbon Technology Cost": 40.172,
    "Low Oil and Gas Supply": 34.815
   },
-  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
  "frames": 300,
  "ref": {

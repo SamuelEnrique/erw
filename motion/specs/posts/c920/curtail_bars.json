@@ -81,7 +81,7 @@
    "2025_05": 451682.969,
    "2026_05": 1448984.51
   },
-  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
  "frames": 300,
  "notes": [

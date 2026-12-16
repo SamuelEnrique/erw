@@ -83,7 +83,7 @@
   "decimals": 1,
   "suffix": "%",
   "series": 0,
-  "words": "of American homes, on a price\nthat changes with the time, in"
+  "words": "of American homes on a\ntime-of-day price, in"
  },
  "endWords": [
   "2025: 16.4 million homes,",
@@ -129,7 +129,7 @@
    "2024": 13751430.0,
    "2025": 16366868.0
   },
-  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
  "frames": 300,
  "notes": [
@@ -164,6 +164,18 @@
    ],
    "dx": 0,
    "dy": -110,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 8,
+   "text": [
+    "2023: 9.9%"
+   ],
+   "dx": 0,
+   "dy": -90,
    "anchor": "center",
    "tone": "ink",
    "mended": true,

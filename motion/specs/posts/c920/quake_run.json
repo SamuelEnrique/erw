@@ -195,7 +195,7 @@
    "2024": 253,
    "2025": 301
   },
-  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
  },
  "frames": 300,
  "notes": [
@@ -248,6 +248,20 @@
    "tone": "ink",
    "mended": true,
    "series": 1
+  },
+  {
+   "i": 12,
+   "text": [
+    "Oklahoma's most:",
+    "2,764 in 2015"
+   ],
+   "dx": 0,
+   "dy": -420,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
   }
- ]
+ ],
+ "noBand": true
 }

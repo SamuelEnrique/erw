@@ -23,7 +23,11 @@ OUT = os.path.normpath(os.path.join(HERE, "..", "..", "..", "..", "motion", "spe
 
 # per id: the layout fields to set. "lines" sets the least titleLines; "ticks" gives the y-tick labels in order; "labels" maps an old bar label to a new one.
 M = {
-    "coopout_map": {}, "coopout_storm_map": {}, "tprice_run": {}, "tprice_map": {}, "tcred_hi_map": {},
+    "coopout_map": {}, "coopout_storm_map": {}, "tcred_hi_map": {},
+    # the first-five-second readers (07:50): "changes with the time" read as a cut phrase; quake_run's Oklahoma area wore the Texas colour
+    "tprice_run": {"ticker": {"words": "of American homes on a\ntime-of-day price, in"}},
+    "tprice_map": {"ticker": {"words": "of a state's homes on a\ntime-of-day price, 2025"}},
+    "quake_run": {"noBand": True},
     # the second look (06:35): two titles of 99 and 101 characters wrap to four lines in the stills; four run charts' closing words on the x ticks
     "price_run": {"lines": 4}, "nino_bars": {"lines": 4},
     "coopout_run": {"endAt": {"px": 0.97, "py": 0.72}}, "ie_run": {"endAt": {"px": 0.97, "py": 0.75}},
@@ -54,11 +58,13 @@ M = {
 }
 N = {   # notes per id: (kind of anchor, index, series or None, dx, dy, anchor, text lines)
     "price_run": [(5, 0, 0, -150, "center", ["2006: 10.5 cents"]), (13, 0, 0, -120, "center", ["2014: 12.6 cents"])],
-    "tprice_run": [(1, 0, 0, -190, "center", ["2016: 3.5%"]), (5, 0, 0, -150, "center", ["2020: 6.1%"]), (3, 0, 0, -110, "center", ["2018: 4.2%"])],
+    "tprice_run": [(1, 0, 0, -190, "center", ["2016: 3.5%"]), (5, 0, 0, -150, "center", ["2020: 6.1%"]), (3, 0, 0, -110, "center", ["2018: 4.2%"]),
+                   (8, 0, 0, -90, "center", ["2023: 9.9%"])],
     "tcred_run": [(1, 0, 30, -60, "center", ["2016: $2.4 bn"]), (4, 0, 0, -120, "center", ["2019: $3.4 bn"]), (6, 0, 0, -120, "center", ["2021: $5.0 bn"])],
     "ie_run": [(0, 0, 10, -150, "left", ["2020: 10.5%"]), (2, 0, 0, -100, "center", ["2022: 17.3%"])],
     "quake_run": [(1, 0, 40, -230, "left", ["2011:", "Oklahoma 149,", "Texas 41"]), (11, 1, 0, -70, "center", ["2021: Texas 327"]),
-                  (8, 0, 0, -110, "center", ["2018: Oklahoma 572"]), (14, 1, 0, -90, "center", ["2024: Texas 414"])],
+                  (8, 0, 0, -110, "center", ["2018: Oklahoma 572"]), (14, 1, 0, -90, "center", ["2024: Texas 414"]),
+                  (12, 0, 0, -420, "center", ["Oklahoma's most:", "2,764 in 2015"])],
     "curtail_run": [(2, 0, 0, -200, "center", ["2017: 0.37 bn kWh"]), (6, 0, 0, -150, "center", ["2021: 1.47 bn kWh"])],
     "ppa_run": [(9, 0, 0, -150, "center", ["2021: $23"]), (3, 0, 0, -150, "center", ["2015: $51"])],
     "reserve_run": [(1, 0, 0, -60, "center", ["2023: $24.50"]), (2, 0, 0, -150, "center", ["2024: $6.40"]), (3, 0, 0, -110, "center", ["2025: $2.79"])],
@@ -124,7 +130,7 @@ def strip(d):
         r.pop("label", None)
     d.get("shapes", {}).get("ig", {}).pop("titleLines", None)
     d.get("facts", {}).pop("layout_mended", None)
-    d.pop("ref", None)
+    d.pop("ref", None); d.pop("noBand", None)
     d["notes"] = [n for n in d.get("notes", []) if not n.get("mended")]   # the builder's own notes stay compared
     return d
 
@@ -154,6 +160,8 @@ def main():
             hit[0].setdefault("name", old); hit[0]["label"] = new
         if "endAt" in m:
             d["endAt"] = m["endAt"]
+        if m.get("noBand"):
+            d["noBand"] = True
         if i in EXACT:
             d["titleLines"] = EXACT[i]
         if i in REF:
@@ -170,7 +178,7 @@ def main():
                 nt["series"] = ser
             if not any(n.get("text") == text for n in d.get("notes", [])):
                 d.setdefault("notes", []).append(nt)
-        d.setdefault("facts", {})["layout_mended"] = "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
+        d.setdefault("facts", {})["layout_mended"] = "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
         assert strip(d) == before, i                       # nothing but layout changed
         assert chr(0x2014) not in json.dumps(d, ensure_ascii=False), i
         if json.dumps(d, ensure_ascii=False) != was:
