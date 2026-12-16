@@ -1,0 +1,21 @@
+# Chain 920, q730: How far do Texas's settlement points stray from the hub's price in December, against July?
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
+# Careful: ERCOT's resource nodes in the day-ahead market: each node's mean daily basis to the hub average over the month, then the nodes' 10th, 50th and 90th percentiles; December 2025 and July 2026 (the table holds October 2025 to October 2026).
+# node_basis_summary: Retrieved: 20261215T173222Z (UTC) by warehouse/derived/node_basis.py
+# node_basis_summary: Source: erw:node_basis ERW derived table, the node basis (docs/methods/node_basis.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/node_basis.md
+# node_basis_summary: File holds 1428 rows, 2025-10-01T00:00:00Z to 2026-12-01T00:00:00Z. This run wrote 1428 rows: 1428 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2025-12-01T00:00:00Z,-5.0056,basis_p10_2025-12,2025-12
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2026-07-01T00:00:00Z,-4.9791,basis_p10_2026-07,2026-07
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p50,2025-12-01T00:00:00Z,-1.0206,basis_p50_2025-12,2025-12
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p50,2026-07-01T00:00:00Z,0.1755,basis_p50_2026-07,2026-07
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p90,2025-12-01T00:00:00Z,12.6001,basis_p90_2025-12,2025-12
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p90,2026-07-01T00:00:00Z,2.2825,basis_p90_2026-07,2026-07
+node_basis_summary,ercot:HB_HUBAVG,dam_all_days,2025-12-01T00:00:00Z,31.0,days_2025-12,2025-12
+node_basis_summary,ercot:HB_HUBAVG,dam_all_days,2026-07-01T00:00:00Z,31.0,days_2026-07,2026-07
+node_basis_summary,ercot:HB_HUBAVG,dam_all_hub_spread_4h,2025-12-01T00:00:00Z,38.9648,hub_spread_4h_2025-12,2025-12
+node_basis_summary,ercot:HB_HUBAVG,dam_all_hub_spread_4h,2026-07-01T00:00:00Z,35.4354,hub_spread_4h_2026-07,2026-07
+node_basis_summary,ercot:HB_HUBAVG,dam_all_points,2025-12-01T00:00:00Z,806.0,points_2025-12,2025-12
+node_basis_summary,ercot:HB_HUBAVG,dam_all_points,2026-07-01T00:00:00Z,852.0,points_2026-07,2026-07
+node_basis_summary,ercot:HB_HUBAVG,dam_all_spread_4h_p50,2025-12-01T00:00:00Z,41.5098,spread_4h_p50_2025-12,2025-12
+node_basis_summary,ercot:HB_HUBAVG,dam_all_spread_4h_p50,2026-07-01T00:00:00Z,37.4245,spread_4h_p50_2026-07,2026-07

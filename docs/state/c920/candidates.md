@@ -2253,3 +2253,141 @@ Stills (8) and films rendered under the build lock, mended on `check_post_film.p
 - **Offered, square only:** Y20 `canwin_bars`; Y21 `batjan_bars`, `batrev_bars`.
 - **Reels not offered:** `canwin_bars`, `batjan_bars`, `batrev_bars` (32% to 40% empty).
 - **On Samuel's review page:** items 96 and 97, with a ruling: item 96 and the seventh batch's dead calendar-year Canada finding read the same table in opposite directions.
+
+## Part AL: the 20 answers (q701 to q720)
+
+**Scored for round Y36 (nine sent):** q716 New York's and Boston's December, q703 Texas's coldest Christmas Day, q710 batteries' offers in real time against a day ahead, q705 Christmas Day's top exporter, q708 a battery's Christmas Eve in Elliott, q713 California's winter notices, q712 congestion at the hubs, q714 batteries against gas, planned, q709 batteries' offers on the coldest day.
+
+**Not sent:**
+- q701, q702, q704, q706, q707, q711, q717 and q719: refused as asked. q708 was refused as asked too (Texas stress days 2021 to 2023 only); its Elliott answer was sent.
+- q715: a forecast, and the days it covers (15 to 19 December) pass before any post could go out.
+- q718: the pipelines' miles; a count with no turn of the year in it.
+- q720: Canada's unallocated electricity is a residual, from -0.5% (2018) to 11.5% (2009), not losses.
+
+**Round Y36 kept three, all for the trade** (`docs/reviews/yearend-2026-12-15/round_y36.md`). The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T4 (q710), T7 (q708) and T11 (q714): every investor and every engineer stopped in every draw; six, three and four pass-ons.
+- No outsider stopped for any of the three. T1 (q716) passed R4 in two draws, with no pass-on, and is not kept.
+
+**Y22 (kept, for the trade). Texas's batteries price their real-time offers far lower than their day-ahead offers (q710).**
+- **Finding:** "In February 2026, 41% of the energy Texas's batteries offered in real time was priced at $100 a MWh or less, against 9% of what they offered a day ahead. 48% of the real-time offers and 87% of the day-ahead were priced above $1,000."
+- **The one number:** 41% against 9%.
+- **Why now:** winter is here, and February 2026 is the one winter month both tables hold (the real-time table begins with February 2026, the day-ahead with 6 December 2025). No market rule change is named: none is in the tables.
+- **Source line:** "Source: ERCOT's 60-day disclosures of storage offers via ERW (ercot_storage_rt_offers_monthly, ercot_storage_dam_offers_daily). Share of the energy offered, February 2026. Offers, not sales."
+- **Be careful about:**
+  - Offers, not sales or awards; an offer is counted at any price.
+  - The day-ahead shares are each day's offered MWh summed over February's 28 days; the real-time shares are the month's, as the table gives them.
+  - Why the batteries offer this way is not in the table. Three engineers read the high day-ahead offers as a way to stay out of day-ahead energy while carrying reserves; the post says offers, not why.
+  - "Far cheaper" is dropped: nearly half the real-time offers were still above $1,000.
+  - At $0 both shares are about 0.5%; the real-time share is the larger from $25 up.
+- **Readers:** round Y36, T4: every investor and every engineer stopped in every draw; six pass-ons ("to a friend on an ERCOT trading desk", E d2).
+- **Charts:**
+  - `offers_run`: the share at or below each price step, real time against day ahead, two lines.
+  - `offers_bars`: the same, a pair of bars at each step.
+  - No map: one grid.
+
+**Y23 (kept, for the trade). On Christmas Eve 2022 a Texas battery could have earned more in one day than in all of last January (q708).**
+- **Finding:** "On 24 December 2022, in Winter Storm Elliott, a 2-hour battery at ERCOT's hub average, on the day-ahead schedule, would have earned $20,617 for each MW of power: $21,371 from reserves, less $754 lost on energy. That one day was 71% of its $29,122 over the storm's 11 days, and more than in all of January 2026 ($11,330)."
+- **The one number:** $20,617.
+- **Why now:** Christmas Eve; the fourth anniversary of the storm's worst day.
+- **Source line:** "Source: the ERW's battery revenue model (battery_stack_stress_daily, battery_stack_monthly), from ERCOT's day-ahead prices. A 2-hour battery at ERCOT's hub average on the day-ahead schedule, $ a MW of power; not what any battery earned."
+- **Be careful about:**
+  - A model, not any battery's books: at the hub, on the day-ahead schedule.
+  - Nearly all of it was reserves, not energy: the hub's day-ahead price that day ran from $52 to $2,539 a MWh, and the model lost $754 on energy. An engineer's doubt (a 2-hour battery cannot make $20,617 on energy under the cap) is answered by this.
+  - The best day of a storm against an ordinary month; the post says both, and the storm's 11 days in full.
+  - Elliott's days are held from 19 to 29 December 2022 (the table's own window).
+- **Readers:** round Y36, T7: every investor and every engineer stopped in every draw; three pass-ons ("to the investment committee and our storage underwriting team", I d1).
+- **Charts:**
+  - `elliott_bars`: Christmas Eve 2022 against each whole month of 2026 (q688, the same model), $ a MW, the one day last and in red. The first cut, each day of the storm, was one spike and nine days under $1,000, and failed the film check's empty rule (Part AL in `posts/film_checks.md`).
+  - `elliott_run`: the storm's earnings added up day by day, with a line at all of January 2026.
+  - No map: one hub.
+
+**Y24 (kept, for the trade). Of the plants already being built, batteries lead gas by 23.3 GW to 13.1 (q714).**
+- **Finding:** "Of the batteries and gas-fired plants under construction or built and waiting to start in the US, batteries are 23.3 GW and gas 13.1 GW. Gas leads only among plants whose builders have not yet applied for approval: 39.7 GW against 20.2. Texas's grid has the most batteries planned, 24.2 GW against 17.4 GW of gas."
+- **The one number:** 23.3 GW against 13.1.
+- **Why now:** the year's end, when next year's build is counted; EIA's list of September 2026 is the newest held.
+- **Source line:** "Source: EIA's monthly list of planned generators (EIA-860M), September 2026, via ERW (generator_pipeline_by_grid). Nameplate GW of batteries and of gas-fired plants not yet running. Planned is not built."
+- **Be careful about:**
+  - Nameplate GW: a 4-hour battery and a gas plant are not the same thing (two engineers and an investor). The post says nameplate and makes no claim of equal worth.
+  - The stages are EIA's statuses: under construction or built and waiting (U, V, TS), approved (T), waiting for approval (L), planned with no application (P).
+  - The table's data-center column is zero for every planned gas and battery cell; the post names no cause.
+  - The count of grid areas (32 of 47) is dropped: it weighs a tiny area the same as Texas.
+- **Readers:** round Y36, T11: every investor and every engineer stopped in every draw; four pass-ons ("to a planning colleague tracking the gas build-out", E d1).
+- **Charts:**
+  - `pipe_bars`: batteries and gas at each stage, GW, a pair of bars each.
+  - **The map's measures, proposed:** (1) batteries under construction or built, by state, drawn (`pipe_battery_map`); (2) gas under construction or built, by state, drawn (`pipe_gas_map`); (3) batteries less gas in all stages, by state, not drawn (it is led by plants nobody has applied for).
+
+## The films of Y22 to Y24, offered (16 December, 16:37 UTC)
+
+Stills (14) and films (14) rendered under the build lock, mended on `check_post_film.py --strict --grid` and on eleven first-five-second readers, each of whom said rightly what the chart measures (`posts/first5_y22y24.md`; details in `posts/film_checks.md`, Part AL).
+- **Offered, square and Reel, with stills square and 4:5:** Y22 `offers_bars`, `offers_run`; Y23 `elliott_bars`, `elliott_run`; Y24 `pipe_bars`, `pipe_battery_map`, `pipe_gas_map`.
+- **For Samuel's eye:** the big figure names a step as it starts to grow; a map tile not yet lit reads as zero in the first seconds; the `offers_bars` Reel shows "Offered above $1,000 a MWh" from the first second.
+
+**Dead in Part AL.**
+- **Failed the panel:** q716, q703, q705, q713, q712 and q709.
+- **Not sent:** see above.
+
+## Part AM: the 20 answers (q721 to q740)
+
+**Scored for round Y37 (nine sent):** q723 the Christmas dip in 2019 against 2024, q722 the part that emptied most on Christmas Day, q730 ERCOT's nodes around the hub, q726 and q727 home gas from other suppliers, q735 the wait to connect, q733 California's most binding limit, q738 the outlook to 2030, q734 the energy of one AI question, q739 small utilities' cents a kWh.
+
+**Not sent** (`preregistered_y37.md`):
+- q731 and q732: refused as asked (the tables hold the ERW's forecasts and their bands only, not what happened).
+- q721: December 2025 is thin for every grid in the table, so its December is 2024's.
+- q724: one day's weather.
+- q725: pellets in January $4.38 a ton above July on average, about 2%.
+- q728: the fleet's outage share, 9.1% against 8.8%.
+- q729: the grid that gained most did so by new reactors; restarts are not marked.
+- q736: a hybrid's capacity is not split.
+- q737: one county's queue.
+- q740: the utilities' own rows only.
+
+**Round Y37 kept two, both for the trade** (`docs/reviews/yearend-2026-12-15/round_y37.md`). The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T7 (q735): every investor and every engineer stopped in every draw; four pass-ons.
+- T10 (q738): every investor stopped in every draw, the engineers in two of three; four pass-ons.
+- No outsider stopped for either. T4 (q730) stopped every professional, with no pass-on; T11 (q734) passed R4 in three draws, and R4 alone keeps nothing.
+
+**Y25 (kept, for the trade). Batteries now wait about twice as long to connect as those of five years before (q735).**
+- **Finding:** "US batteries that began running in 2021 to 2025 had waited a median 50 months from asking to connect to the grid, against 26 months for those of 2016 to 2020 (88 and 15 completed projects). Gas plants: 45 months against 38."
+- **The one number:** 50 months against 26.
+- **Why now:** the year's end, when next year's build is counted; Berkeley Lab's Queued Up, 2026 edition, is the newest held.
+- **Source line:** "Source: Berkeley Lab's Queued Up, 2026 edition, via ERW (interconnection_durations). Completed projects with both dates; months from the request to connect to the start of operation, by the years they began running. Hybrids left out."
+- **Be careful about:**
+  - The early group is 15 batteries, and young: their waits imply requests from 2013 at the earliest, and none waited over 52 months. The post says the group is small.
+  - The grids are mixed: 8 of the 15 early batteries are PJM's; of the 88 later, 37 are ERCOT's and 22 CAISO's.
+  - Completed projects only: those still waiting or withdrawn are not in it.
+  - Gas plants of 2016 to 2020 waited up to 146 months, and their median still rose, 38 to 45.
+  - More than 48 months: 56% of the later batteries, 20% of the earlier; more than 72 months: 23% against none (the run's figures, `specs_check_am.txt`).
+- **Readers:** round Y37, T7: every investor and every engineer stopped in every draw; four pass-ons.
+- **Charts:**
+  - `connwait_bars`: the median wait of each group, batteries and gas plants, months.
+  - `connwait_run`: the share of batteries that waited longer than each number of months, 2016 to 2020 against 2021 to 2025.
+  - No map: the early group is too small to split by grid.
+
+**Y26 (kept, for the trade). In EIA's 2026 outlook the Texas region adds the most electricity sales by 2030 (q738).**
+- **Finding:** "EIA's 2026 outlook, in its baseline case, has US electricity sales rising 5.4% from 2025 to 2030, from 4,069 to 4,290 TWh. The Texas Reliability Entity region adds the most, 41 TWh, three times the next, Florida's 14."
+- **The one number:** 41 TWh.
+- **Why now:** the turn of the year, when the years ahead are read; 32 of the region's 41 TWh are in 2026, the year now ending, in the outlook.
+- **Source line:** "Source: EIA's Annual Energy Outlook 2026 via ERW (eia_aeo_emm_regions), Table 54, the Counterfactual Baseline case: electricity sales to customers by Electricity Market Module region. A projection."
+- **Be careful about:**
+  - Sales to customers, not use or demand (two engineers).
+  - The Electricity Market Module's Texas Reliability Entity region, named so; not ERCOT.
+  - The Counterfactual Baseline case: AEO2026 names no Reference case.
+  - A projection; no comparison with the utilities' or grid operators' own forecasts, which no table the ERW holds carries beside it (four readers raised them).
+  - Growth in per cent: the Texas region 9.2%; the fastest, the Southwest region (WECC), 10.3%. Two regions fall: New England and Southwest Power Pool / North.
+- **Readers:** round Y37, T10: every investor stopped in every draw, the engineers in two of three; four pass-ons.
+- **Charts:**
+  - `outlook_bars`: TWh added 2025 to 2030 by each of the 25 regions, the most first.
+  - `outlook_run`: the Texas Reliability Entity region's sales each year 2025 to 2050, the axis from 0.
+  - **The map's measures, proposed:** (1) TWh added by region; (2) growth in per cent by region; (3) 2030 sales by region. None drawn: the films' maps are tiles of states, and the 25 regions cross state lines (Texas's region is not the state), so a state map would misdraw them.
+
+## The films of Y25 and Y26, offered and not (16 December, 17:12 UTC)
+
+Stills (8) and films rendered under the build lock, mended on `check_post_film.py --strict --grid` and on seven first-five-second readers, each of whom said rightly what the chart measures (`posts/first5_y25y26.md`; details in `posts/film_checks.md`, Part AM).
+- **Offered, square and Reel:** Y25 `connwait_bars`; Y26 `outlook_run`.
+- **Offered, square only:** Y25 `connwait_run`; Y26 `outlook_bars`.
+- **Reels not offered:** `connwait_run` (27% empty), `outlook_bars` (34% to 45%).
+- **On Samuel's review page:** items 101 and 102.
+
+**Dead in Part AM.**
+- **Failed the panel:** q723, q722, q730, q726 and q727, q733, q734, q739.
+- **Not sent:** see above.

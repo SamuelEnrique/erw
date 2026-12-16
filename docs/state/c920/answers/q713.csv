@@ -1,0 +1,7 @@
+# Chain 920, q713: Does California's grid declare more emergencies in winter or in summer?
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Careful: CAISO's Grid Emergencies History Report, 1998 to 8 October 2026: days with any notice, counted once a day. Winter: December to February; summer: June to September. A system notice: every type but Restricted Maintenance Operations and transmission emergencies (Flex Alerts, alerts, warnings, Energy Emergency Alerts and their watch, the stages, load interruptions).
+# caiso_grid_emergencies: Retrieved: 20261215T174440Z (UTC) by warehouse/connectors/caiso_emergencies.py; the report's revision date 10/09/2026
+# caiso_grid_emergencies: Source: caiso:grid_emergencies_history California ISO, Grid Emergencies History Report (1998 to present), https://www.caiso.com/documents/grid-emergencies-history-report-1998-to-present.pdf
+# caiso_grid_emergencies: File holds 1906 rows, 1998-05-30 to 2026-10-08. This run wrote 1906 rows: 1906 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label

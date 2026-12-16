@@ -1,0 +1,39 @@
+# Chain 920, q703: Which Christmas Day of those held was the coldest where Texas's grid measures its weather?
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Careful: The ERW's 21 weather stations of EIA's Texas region (noaa_region_stations, each weighted by the people of the counties it stands for), hourly temperature (NOAA ISD-Lite, and Local Climatological Data from August 2025). Christmas Day is the Central day; a station counts only when it holds all 24 hours, and the weights are taken over those stations. Rows: each Christmas Day's weighted mean, computed from the tables (route 2 recounts each from them). 2026's Christmas is not yet held.
+# noaa_region_station_hourly_2018: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2018: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2018: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2019: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2019: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2019: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2020: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2020: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2020: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2021: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2021: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2021: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2022: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2022: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2022: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2023: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2023: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2023: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2024: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2024: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2024: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2025: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2025: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2025: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_stations: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_stations: Source: erw:noaa_region_stations the ERW's choice of counties and stations, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md
+# noaa_region_stations: File holds 271 rows, one snapshot; the previous file held 271 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+noaa_region_station_hourly_2018,TEX stations (weighted),temperature_f_central_day_mean,2018-12-25T06:00:00Z,63.26336251538363,xm,2018-12-25
+noaa_region_station_hourly_2019,TEX stations (weighted),temperature_f_central_day_mean,2019-12-25T06:00:00Z,58.63822409174474,xm,2019-12-25
+noaa_region_station_hourly_2020,TEX stations (weighted),temperature_f_central_day_mean,2020-12-25T06:00:00Z,48.130595116305955,xm,2020-12-25
+noaa_region_station_hourly_2021,TEX stations (weighted),temperature_f_central_day_mean,2021-12-25T06:00:00Z,70.3441913373919,xm,2021-12-25
+noaa_region_station_hourly_2022,TEX stations (weighted),temperature_f_central_day_mean,2022-12-25T06:00:00Z,36.49745765218919,xm,2022-12-25
+noaa_region_station_hourly_2023,TEX stations (weighted),temperature_f_central_day_mean,2023-12-25T06:00:00Z,48.60529519570392,xm,2023-12-25
+noaa_region_station_hourly_2024,TEX stations (weighted),temperature_f_central_day_mean,2024-12-25T06:00:00Z,59.416653885691545,xm,2024-12-25
+noaa_region_station_hourly_2025,TEX stations (weighted),temperature_f_central_day_mean,2025-12-25T06:00:00Z,69.80657830991328,xm,2025-12-25

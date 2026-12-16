@@ -1,0 +1,45 @@
+ok   offers: real-time steps held, and February's 28 days for every day-ahead variable: said ([0, 25, 50, 100, 250, 1000], {28}), figure ([0, 25, 50, 100, 250, 1000], {28})
+ok   offers: real time at or below $0 as route 1: said 0.4713, figure 0.4713
+ok   offers: day ahead at or below $0 as route 1: said 0.5076341103289133, figure 0.5076341103289131
+ok   offers: real time at or below $25 as route 1: said 8.2823, figure 8.2823
+ok   offers: day ahead at or below $25 as route 1: said 3.517605697344253, figure 3.517605697344253
+ok   offers: real time at or below $50 as route 1: said 27.0733, figure 27.0733
+ok   offers: day ahead at or below $50 as route 1: said 7.041928874570189, figure 7.041928874570186
+ok   offers: real time at or below $100 as route 1: said 40.7167, figure 40.7167
+ok   offers: day ahead at or below $100 as route 1: said 8.710843896696328, figure 8.710843896696328
+ok   offers: real time at or below $250 as route 1: said 48.165, figure 48.165
+ok   offers: day ahead at or below $250 as route 1: said 9.74324875982252, figure 9.743248759822517
+ok   offers: real time at or below $1000 as route 1: said 52.172, figure 52.172
+ok   offers: day ahead at or below $1000 as route 1: said 12.60876748136861, figure 12.608767481368607
+ok   offers: said: 41% real time and 9% day ahead at $100 or less; above $1,000 48% real time, 87% day ahead; the real-time share above the day-ahead at every step from $25 (at $0 both about 0.5%): said (41, 9, 48, 87, True), figure (41, 9, 48, 87, True)
+note offers: real time {0: 0.5, 25: 8.3, 50: 27.1, 100: 40.7, 250: 48.2, 1000: 52.2}; day ahead {0: 0.5, 25: 3.5, 50: 7.0, 100: 8.7, 250: 9.7, 1000: 12.6}
+ok   elliott: the storm's days held, 19 to 29 December 2022: said ('2022-12-19', '2022-12-29', 11), figure ('2022-12-19', '2022-12-29', 11)
+ok   elliott: the storm's sum as route 1: said 29122.3443, figure 29122.3443
+ok   elliott: January 2026 held once in q688: said 1, figure 1
+ok   elliott: said: 24 December the top day, $20,617, 71% of $29,122; $21,371 from reserves, -$754 on energy; 23 December $5,193; the other nine days $189 to $901; January 2026 $11,330, less than the top day: said ('2022-12-24', 20617, 71, 29122, 21371, -754, 5193, 189, 901, 11330, True), figure ('2022-12-24', 20617, 71, 29122, 21371, -754, 5193, 189, 901, 11330, True)
+ok   elliott_run: the running sum first passes January 2026 on 24 December: said '2022-12-24', figure '2022-12-24'
+ok   elliott_bars: Christmas Eve's reserves less its energy loss make the day: said 20617, figure 20617
+ok   elliott_bars: the energy part of Christmas Eve is a loss: said True, figure True
+ok   elliott_bars: months of 2026 held, January to October: said ('2026-01', '2026-10', 10), figure ('2026-01', '2026-10', 10)
+ok   elliott_bars: said: one day, Christmas Eve 2022, above every whole month of 2026 (the most, January, $11,330; the least, February, $2,199): said (True, '2026-01', 11330, '2026-02', 2199), figure (True, '2026-01', 11330, '2026-02', 2199)
+ok   pipe: one snapshot, September 2026: said ['2026-09-01T00:00:00Z'], figure ['2026-09-01T00:00:00Z']
+ok   pipe: gas U as route 1: said 8709.8, figure 8709.8
+ok   pipe: gas V as route 1: said 1943.7999999999997, figure 1943.8
+ok   pipe: battery U as route 1: said 12356.999999999996, figure 12357.0
+ok   pipe: battery L as route 1: said 15838.099999999999, figure 15838.1
+ok   pipe: battery P as route 1: said 20235.699999999997, figure 20235.7
+ok   pipe: battery TS as route 1: said 2982.7999999999997, figure 2982.8
+ok   pipe: battery V as route 1: said 7958.799999999998, figure 7958.8
+ok   pipe: gas P as route 1: said 39707.099999999984, figure 39707.1
+ok   pipe: battery T as route 1: said 5362.4, figure 5362.4
+ok   pipe: gas L as route 1: said 12710.3, figure 12710.3
+ok   pipe: gas T as route 1: said 5539.300000000001, figure 5539.3
+ok   pipe: gas TS as route 1: said 2492.2000000000003, figure 2492.2000000000003
+ok   pipe: batteries in all statuses as route 1: said 64734.799999999996, figure 64734.8
+ok   pipe: gas in all statuses as route 1: said 71102.49999999997, figure 71102.5
+ok   pipe: said: Texas's grid 24.2 GW of batteries against 17.4 of gas, the most batteries of any grid; under construction or built and waiting, batteries 23.3 against gas 13.1; planned with no approval sought, gas 39.7 against 20.2; in all, 64.7 against 71.1: said (24.2, 17.4, 'ERCO', 23.3, 13.1, 39.7, 20.2, 64.7, 71.1), figure (24.2, 17.4, 'ERCO', 23.3, 13.1, 39.7, 20.2, 64.7, 71.1)
+note pipe: by stage {'Being built or built, waiting': (23.3, 13.1), 'Approved not started': (5.4, 5.5), 'In review awaiting approval': (15.8, 12.7), 'Not applied no approval sought': (20.2, 39.7)}
+ok   pipe_battery_map: states off the tile grid (said in the source line): said ['PR'], figure ['PR']
+note pipe_battery_map: [('TX', 8.35), ('CA', 4.35), ('AZ', 3.38), ('CO', 1.05), ('NV', 0.83), ('MN', 0.82), ('AR', 0.75), ('NM', 0.75), ('MI', 0.42), ('MA', 0.25), ('ND', 0.24), ('WA', 0.23), ('OH', 0.22), ('OK', 0.2), ('UT', 0.2), ('OR', 0.17), ('VA', 0.16), ('FL', 0.15), ('WI', 0.14), ('NC', 0.13), ('KY', 0.12), ('NY', 0.11), ('NJ', 0.06), ('GA', 0.06), ('NE', 0.05), ('HI', 0.04), ('MO', 0.03), ('CT', 0.02), ('TN', 0.02), ('VT', 0.02), ('SC', 0.0), ('IL', 0.0)]
+ok   pipe_gas_map: states off the tile grid (said in the source line): said [], figure []
+note pipe_gas_map: [('TX', 5.38), ('MS', 1.65), ('OK', 0.87), ('KY', 0.82), ('TN', 0.78), ('AZ', 0.69), ('MO', 0.62), ('FL', 0.61), ('GA', 0.49), ('CO', 0.48), ('NV', 0.42), ('SD', 0.13), ('AR', 0.07), ('NM', 0.06), ('KS', 0.03), ('MI', 0.01), ('IL', 0.01), ('MN', 0.01), ('NE', 0.01), ('UT', 0.01), ('DC', 0.01), ('NY', 0.0), ('PA', 0.0)]

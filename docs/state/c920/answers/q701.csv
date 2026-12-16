@@ -1,0 +1,7 @@
+# Chain 920, q701: In the winter storm of Christmas 2022, how much power did the grids hit hardest bring in from their neighbours on the worst day, against the week before?
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Careful: Refused as asked: the table holds the interchange of two events only, Winter Storm Uri (February 2021) and the eastern heat of June 2025.
+# eia930_event_hourly_interchange: Retrieved: 20261002T225619Z (UTC) by warehouse/connectors/eia930_event_hourly.py
+# eia930_event_hourly_interchange: Source: eia:electricity/rto/interchange-data U.S. Energy Information Administration, Form EIA-930, hourly interchange between balancing authorities, https://www.eia.gov/electricity/gridmonitor/
+# eia930_event_hourly_interchange: Source: eia:electricity/rto/region-data U.S. Energy Information Administration, Form EIA-930, hourly demand by balancing authority (type D), https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
