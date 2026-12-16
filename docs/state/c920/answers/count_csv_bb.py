@@ -120,6 +120,16 @@ def q1021():
     put("q1021", "pre2026_min_ft", pre[pd_]); put("q1021", "pre2026_min_date", pd_)
     below = sorted(k for k in alld if k >= "2026" and alld[k] < pre[pd_])
     put("q1021", "days_2026_below_pre2026_min", len(below)); put("q1021", "first_day_below_pre2026_min", below[0]); put("q1021", "ft_below_pre2026_min", pre[pd_] - alld[lo_d])
+    # for the charts (Y45): the last day held of each month from January 2000, and each year's lowest day from 2000
+    me = {}
+    for k in sorted(alld):
+        if k >= "2000":
+            me[k[:7]] = (k, alld[k])
+    for m_, (k, v) in me.items():
+        put("q1021", f"monthend_ft_{m_}", v); put("q1021", f"monthend_day_{m_}", k)
+    for y in range(2000, 2027):
+        z = {k: v for k, v in alld.items() if k[:4] == str(y)}; k = min(z, key=lambda k: (z[k], k))
+        put("q1021", f"yearmin_ft_{y}", z[k]); put("q1021", f"yearmin_date_{y}", k)
 
 
 def q1022():
