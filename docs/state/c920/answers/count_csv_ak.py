@@ -380,7 +380,8 @@ def q699():
     # total supplied by all generating companies beside it.
     v = {}; prov = {}
     for r in rows("desnz_uk_electricity_quarterly"):
-        if r["variable"] == "supplied" and r["x_fuel"] in ("Net imports", "Total all generating companies"):
+        # all generating companies only: DESNZ repeats net imports under the major power producers
+        if r["variable"] == "supplied" and r["x_generator_type"] == "All generating companies" and r["x_fuel"] in ("Net imports", "Total all generating companies"):
             v[(r["x_fuel"], r["ts_utc"][:7])] = float(r["value"]); prov[r["ts_utc"][:7]] = r["x_provisional"]
     q = max(k for f, k in v if f == "Net imports"); q0 = f"{int(q[:4]) - 1}{q[4:]}"
     put("q699", "quarter", q); put("q699", "net_imports", v[("Net imports", q)]); put("q699", "net_imports_year_before", v[("Net imports", q0)])
