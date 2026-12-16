@@ -1,5 +1,5 @@
 # Chain 920, q555: Which state processes the most natural gas, and how has it changed?
-# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:47Z
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:27Z
 # Careful: EIA, natural gas processed at plants, MMcf, each state's own row (its onshore and offshore parts not added again), 2024 (the newest year with most states' rows) and 2014. Alaska's processing feeds the North Slope's oil fields, where most of it is put back underground.
 # eia_gas_plant_processing_annual: Retrieved: 20261024T055418Z (UTC) by warehouse/connectors/eia_gas_plant_processing.py; 0 requests of 10
 # eia_gas_plant_processing_annual: Source: eia:natural-gas/prod/pp U.S. Energy Information Administration, Natural Gas Annual, natural gas plant processing (API v2, route natural-gas/prod/pp), https://api.eia.gov/v2/natural-gas/prod/pp/

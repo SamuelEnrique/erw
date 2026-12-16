@@ -20,9 +20,13 @@ q543 ow_usd_mmbtu_2024-12: route 2 2.3925  route 1 2.3925  equal
 q543 ow_usd_mmbtu_2025-12: route 2 2.3637  route 1 2.3637  equal
 q544 coal_mw_active: route 2 154003.8  route 1 154003.8  equal
 q544 coal_mw_active_retiring_by_2030: route 2 13046.0  route 1 13046.0  equal
-q544 coal_mw_closing_by_2030: route 2 18071.5  route 1 18071.5  equal
+q544 coal_mw_closing_by_2030: route 2 23857.0  route 1 23857.0  equal
+q544 coal_mw_dropped_planned_2025: route 2 6470.1  route 1 6470.1  equal
+q544 coal_mw_dropped_planned_2026_2030: route 2 9511.0  route 1 9511.0  equal
 q544 coal_mw_retired_by_2028_sheet: route 2 5025.5  route 1 5025.5  equal
-q544 share_closing_pct: route 2 11.363629218012028  route 1 11.363629218012028  equal
+q544 coal_mw_retired_sheet_2026_2030: route 2 1300.0  route 1 1300.0  equal
+q544 coal_mw_running_into_2026: route 2 164814.8  route 1 164814.8  equal
+q544 share_closing_pct: route 2 14.475035008991911  route 1 14.475035008991911  equal
 q545 oil_gen_mwh: route 2 23216289.593  route 1 23216289.593  equal
 q545 oil_mw: route 2 35585.0  route 1 35585.0  equal
 q545 oil_plants: route 2 878.0  route 1 878  equal
@@ -165,4 +169,4 @@ q560 martin_bbl_jj_2025: route 2 148560931.0  route 1 148560931.0  equal
 q560 martin_bbl_jj_2026: route 2 147584482.0  route 1 147584482.0  equal
 q560 martin_bpd_jj_2026: route 2 696153.216981132  route 1 696153.216981132  equal
 q560 martin_change_pct: route 2 -0.6572717291331465  route 1 -0.6572717291331465  equal
-167 figures recounted, 0 differ
+171 figures recounted, 0 differ

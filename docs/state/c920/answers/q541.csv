@@ -1,5 +1,5 @@
 # Chain 920, q541: Which state sends the most natural gas to the other states, against ten years ago?
-# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:46Z
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:26Z
 # Careful: EIA, natural gas interstate movements by state, MMcf: each state's net interstate receipts (EIA's MIN series, the state against all others), 2024 (the newest year held) and 2014. The net sent is minus the net receipts. Gross deliveries are not used: they count gas that only passes through a state on its way elsewhere. International flows are not in these series.
 # eia_gas_interstate_annual: Retrieved: 20261021T221643Z (UTC) by warehouse/connectors/eia_gas_interstate.py; 0 requests of 19
 # eia_gas_interstate_annual: Source: eia:natural-gas/move/ist U.S. Energy Information Administration, Natural Gas Annual, interstate movements (API v2, route natural-gas/move/ist), https://www.eia.gov/naturalgas/annual/

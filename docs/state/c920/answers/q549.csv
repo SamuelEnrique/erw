@@ -1,5 +1,5 @@
 # Chain 920, q549: How much of Austria's electricity comes from its dams in winter, against summer?
-# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:47Z
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:27Z
 # Careful: Statistics Austria, monthly electricity statistics: hydro (its total row: run of river and storage) against Austria's net production, MWh, 2025: winter is January, February and December 2025; summer June to August. Share of production, not of use: Austria buys and sells across its borders.
 # statat_austria_electricity_monthly: Retrieved: 20261026T030737Z (UTC) by warehouse/connectors/statat_electricity_monthly.py; the files retrieved 2023 2026-10-26T03:04:45Z, 2024 2026-10-26T03:04:51Z, 2025 2026-10-26T03:04:56Z, 2026 2026-10-26T03:05:01Z
 # statat_austria_electricity_monthly: Source: statat:monthly_electricity_statistics STATISTIK AUSTRIA, Monthly electricity statistics (MEle2023 to MEle2026)

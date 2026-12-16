@@ -1,5 +1,5 @@
 # Chain 920, q548: Do Canadians buy more or less gasoline than before the pandemic?
-# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:47Z
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:27Z
 # Careful: Statistics Canada 25-10-0081-01, finished motor gasoline, products supplied (the disposition item for what is sold for use), Canada, cubic metres, the twelve months of 2025, 2024 and 2019. 2019 is the first year the table holds. The table does not split cars from trucks.
 # statcan_petroleum_products_monthly: Retrieved: 20261024T093019Z (UTC) by warehouse/connectors/statcan_petroleum_products.py; the file retrieved 2026-10-24T09:05:20Z
 # statcan_petroleum_products_monthly: Source: statcan:25-10-0081-01 Statistics Canada, Table 25-10-0081-01, Petroleum products by supply and disposition, monthly, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008101

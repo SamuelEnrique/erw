@@ -1,5 +1,5 @@
 # Chain 920, q560: Which Texas county produced the most oil this year?
-# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:47Z
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:27Z
 # Careful: Refused as asked: the Railroad Commission's lease table held covers one county, Martin (the ERW's pilot), so no county can be ranked from rows. Held: Martin County's oil (oil leases' oil and gas leases' condensate), barrels, January to July 2026 against January to July 2025; a day is over the 212 days of January to July 2026. Recent months may still be revised by late reports.
 # rrc_lease_production_monthly: Retrieved: 20261001T044613Z (UTC) by warehouse/connectors/rrc_production.py; dump downloaded 2026-10-01T04:38:43Z
 # rrc_lease_production_monthly: Source: rrc:pdq_dump RRC Production Data Query dump (PDQ_DSV.zip), https://mft.rrc.texas.gov/link/1f5ddb8d-329a-4459-b7f8-177b4f5ee60d

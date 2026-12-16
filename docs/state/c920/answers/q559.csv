@@ -1,5 +1,5 @@
 # Chain 920, q559: How much oil comes from federal land and waters, against ten years ago?
-# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:47Z
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:27Z
 # Careful: ONRR, production on federal lands and waters reported to ONRR, oil, barrels, calendar 2025 and 2015, land class Federal (onshore and offshore). Native American lands and mixed exploratory units are other classes and not counted. The country's own production is not in this table, so no share of it is given here.
 # onrr_production_annual: Retrieved: 20261023T121608Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:37Z, last modified 2026-10-21T17:11:22Z
 # onrr_production_annual: Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/

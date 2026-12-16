@@ -6,8 +6,8 @@ Usage: python q544.py [q544.csv]
 """
 import csv, os, sys
 
-SPEC = [["sum", "coal_mw_retired_by_2028_sheet", "r28"], ["sum", "coal_mw_active", "active"], ["sum", "coal_mw_active_retiring_by_2030", "active_ret"], ["sum", "_r28", "r28"], ["sum", "_ar", "active_ret"], ["sum", "_act", "active"]]
-EXPECTED = {"coal_mw_retired_by_2028_sheet": 5025.5, "coal_mw_active": 154003.8, "coal_mw_active_retiring_by_2030": 13046.0, "_r28": 5025.5, "_ar": 13046.0, "_act": 154003.8}
+SPEC = [["sum", "coal_mw_retired_by_2028_sheet", "r28"], ["sum", "coal_mw_active", "active"], ["sum", "coal_mw_active_retiring_by_2030", "active_ret"], ["sum", "coal_mw_retired_sheet_2026_2030", "r28_p"], ["sum", "coal_mw_dropped_planned_2026_2030", "drop_p"], ["sum", "coal_mw_dropped_planned_2025", "drop_25"]]
+EXPECTED = {"coal_mw_retired_by_2028_sheet": 5025.5, "coal_mw_active": 154003.8, "coal_mw_active_retiring_by_2030": 13046.0, "coal_mw_retired_sheet_2026_2030": 1300.0, "coal_mw_dropped_planned_2026_2030": 9511.0, "coal_mw_dropped_planned_2025": 6470.1}
 
 
 def rows(path):

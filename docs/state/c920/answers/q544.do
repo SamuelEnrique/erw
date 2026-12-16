@@ -15,15 +15,15 @@ display "coal_mw_active = " %20.6f f2
 quietly summarize value if role == "active_ret"
 scalar f3 = r(sum)
 display "coal_mw_active_retiring_by_2030 = " %20.6f f3
-* f4 = _r28; expected 5025.5
-quietly summarize value if role == "r28"
+* f4 = coal_mw_retired_sheet_2026_2030; expected 1300.0
+quietly summarize value if role == "r28_p"
 scalar f4 = r(sum)
-display "_r28 = " %20.6f f4
-* f5 = _ar; expected 13046.0
-quietly summarize value if role == "active_ret"
+display "coal_mw_retired_sheet_2026_2030 = " %20.6f f4
+* f5 = coal_mw_dropped_planned_2026_2030; expected 9511.0
+quietly summarize value if role == "drop_p"
 scalar f5 = r(sum)
-display "_ar = " %20.6f f5
-* f6 = _act; expected 154003.8
-quietly summarize value if role == "active"
+display "coal_mw_dropped_planned_2026_2030 = " %20.6f f5
+* f6 = coal_mw_dropped_planned_2025; expected 6470.1
+quietly summarize value if role == "drop_25"
 scalar f6 = r(sum)
-display "_act = " %20.6f f6
+display "coal_mw_dropped_planned_2025 = " %20.6f f6

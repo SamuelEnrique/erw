@@ -1,5 +1,5 @@
 # Chain 920, q545: How many power plants still run mainly on oil, and where are they?
-# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:46Z
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:26Z
 # Careful: EPA eGRID2023 (data year 2023, the newest eGRID held): plants whose primary fuel category is oil, their nameplate MW and net generation, against every plant. Puerto Rico is among eGRID's areas and is counted with the states. A plant's primary fuel is the one it burned most that year; plants that keep oil as a second fuel are not counted.
 # egrid_power_plants: Retrieved: 20261021T183052Z (UTC) by warehouse/connectors/egrid.py
 # egrid_power_plants: Source: epa:egrid U.S. Environmental Protection Agency, Emissions & Generation Resource Integrated Database (eGRID2023), plant sheet PLNT23, https://www.epa.gov/egrid/download-data

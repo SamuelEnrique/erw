@@ -134,29 +134,46 @@ def main():
     A["q543"]["sentence"] = (f"Power plants paid ${f['ng_usd_mmbtu_2025-12']:.2f} a million Btu for natural gas in December 2025, {f['ng_change_pct']:.0f}% more than the "
                              f"${f['ng_usd_mmbtu_2024-12']:.2f} of December 2024; coal cost them ${f['ow_usd_mmbtu_2025-12']:.2f}.")
 
-    # ---------------- q544: coal set to close by 2030
+    # ---------------- q544: coal set to close by 2030 (corrected after round Y28, 16 December 10:08 UTC: the dropped_capacity sheet was missed)
     T = "epa_needs_units"
-    nd = read(T, usecols=["entity_id", "capacity_mw", "x_needs_sheet", "x_plant_type", "x_retirement_year", "name"])
+    DROP = "Dropped - Retired/Planned Retirement by 06/2028"
+    nd = read(T, usecols=["entity_id", "capacity_mw", "x_needs_sheet", "x_plant_type", "x_retirement_year", "x_drop_reason", "name"])
     nd = nd[(nd.x_plant_type == "Coal Steam") & num(nd.capacity_mw).notna()]
-    ry = num(nd.x_retirement_year)
+    nd = nd.assign(y=num(nd.x_retirement_year), mw=num(nd.capacity_mw))
     rows = []
-    for r in nd[nd.x_needs_sheet == "retired_by_2028"].itertuples():
-        rows.append(row(T, r.entity_id, "capacity_mw", "2025-01-01T00:00:00Z", float(r.capacity_mw), "r28", r.name))
-    act = nd[nd.x_needs_sheet == "active"]
-    for r, y in zip(act.itertuples(), ry[act.index]):
-        rows.append(row(T, r.entity_id, "capacity_mw", "2025-01-01T00:00:00Z", float(r.capacity_mw), "active", r.name))
-        if pd.notna(y) and y <= 2030:
-            rows.append(row(T, r.entity_id, "capacity_mw", "2025-01-01T00:00:00Z", float(r.capacity_mw), "active_ret", f"{r.name} ({int(y)})"))
+    def put_(r, role, lab=None):
+        rows.append(row(T, r.entity_id, "capacity_mw", "2025-01-01T00:00:00Z", float(r.mw), role, lab or r.name))
+    for r in nd.itertuples():
+        yy = int(r.y) if pd.notna(r.y) else None
+        plan = yy is not None and 2026 <= yy <= 2030
+        if r.x_needs_sheet == "retired_by_2028":
+            put_(r, "r28")
+            if plan:
+                put_(r, "r28_p", f"{r.name} ({yy})")
+        elif r.x_needs_sheet == "active":
+            put_(r, "active")
+            if plan:
+                put_(r, "active_ret", f"{r.name} ({yy})")
+        elif r.x_needs_sheet == "dropped_capacity" and r.x_drop_reason == DROP and yy is not None:
+            if plan:
+                put_(r, "drop_p", f"{r.name} ({yy})")
+            elif yy == 2025:
+                put_(r, "drop_25", f"{r.name} ({yy})")
     spec = [["sum", "coal_mw_retired_by_2028_sheet", "r28"], ["sum", "coal_mw_active", "active"], ["sum", "coal_mw_active_retiring_by_2030", "active_ret"],
-            ["sum", "_r28", "r28"], ["sum", "_ar", "active_ret"], ["sum", "_act", "active"]]
+            ["sum", "coal_mw_retired_sheet_2026_2030", "r28_p"], ["sum", "coal_mw_dropped_planned_2026_2030", "drop_p"], ["sum", "coal_mw_dropped_planned_2025", "drop_25"]]
     f = answer("q544", "How much of America's coal power is set to close by 2030?", "", spec, rows, [T],
-               "EPA, NEEDS for the 2025 reference case (the plant list behind EPA's power sector model), coal steam units, MW: those on the sheet of units "
-               "retired by 2028, and the active units whose retirement year is 2030 or before. A planned retirement can be put off; EPA's list is as of its "
-               "file (December 2025). The share is of the coal on those two sheets.")
-    for k_, v_ in (("coal_mw_closing_by_2030", f["_r28"] + f["_ar"]), ("share_closing_pct", 100 * (f["_r28"] + f["_ar"]) / (f["_r28"] + f["_act"]))):
+               "EPA, NEEDS for the 2025 reference case (the plant list behind EPA's power sector model), coal steam units, MW, planned to close from 2026 to "
+               "2030 on any of three sheets: units EPA dropped from the model with its reason 'Retired/Planned Retirement by 06/2028' and a year 2026 to 2028; "
+               "the sheet of units retired by 2028, years 2026 to 2028; active units with a year 2026 to 2030. Against the coal still running into 2026: every "
+               "active unit and those two sheets' units of 2026 or later. A planned retirement can be put off; EPA's list is as of its file. Corrected after "
+               "round Y28 (16 December 2026, 10:08 UTC): the first answer missed the dropped sheet and counted units already closed in 2024 and 2025 "
+               "(18.1 GW, 11% of 159 GW). EIA's monthly generator survey (eia860m_operating_generators, October 2026) is another measure and gives more.")
+    for k_, v_ in (("coal_mw_closing_by_2030", f["coal_mw_dropped_planned_2026_2030"] + f["coal_mw_retired_sheet_2026_2030"] + f["coal_mw_active_retiring_by_2030"]),
+                   ("coal_mw_running_into_2026", f["coal_mw_active"] + f["coal_mw_retired_sheet_2026_2030"] + f["coal_mw_dropped_planned_2026_2030"])):
         f[k_] = v_; A["q544"]["figures"][k_] = v_
-    A["q544"]["sentence"] = (f"On EPA's list for its 2025 model, {f['coal_mw_closing_by_2030'] / 1000:.1f} GW of coal power is set to close by 2030: "
-                             f"{f['share_closing_pct']:.0f}% of the {(f['coal_mw_retired_by_2028_sheet'] + f['coal_mw_active']) / 1000:.0f} GW it lists.")
+    f["share_closing_pct"] = 100 * f["coal_mw_closing_by_2030"] / f["coal_mw_running_into_2026"]; A["q544"]["figures"]["share_closing_pct"] = f["share_closing_pct"]
+    A["q544"]["sentence"] = (f"On EPA's list for its 2025 model, {f['coal_mw_closing_by_2030'] / 1000:.1f} GW of coal power is planned to close from 2026 to 2030: "
+                             f"{f['share_closing_pct']:.0f}% of the {f['coal_mw_running_into_2026'] / 1000:.0f} GW still running into 2026.")
 
     # ---------------- q545: plants that run on oil
     T = "egrid_power_plants"

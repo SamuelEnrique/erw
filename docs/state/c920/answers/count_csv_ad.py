@@ -64,7 +64,7 @@ def main():
     put("q543", "ng_change_pct", 100 * (c[("NG", "2025-12")] / c[("NG", "2024-12")] - 1))
     put("q543", "ng_newest_month", float(max(m for f_, m in c if f_ == "NG").replace("-", "")))
 
-    # q544: coal set to close by 2030 on EPA's NEEDS list (2025 reference case), corrected after round Y28 (16 December, 10:20 UTC): coal steam
+    # q544: coal set to close by 2030 on EPA's NEEDS list (2025 reference case), corrected after round Y28 (16 December, 10:08 UTC): coal steam
     # units planned to close from 2026 to 2030, on any of three sheets: dropped_capacity with EPA's reason "Retired/Planned Retirement by
     # 06/2028" and a retirement year 2026 to 2028; retired_by_2028 with a year 2026 to 2028; active with a year 2026 to 2030. Against the
     # coal steam MW still running into 2026: all active, and those two sheets' units with a year 2026 or later. The first answer counted

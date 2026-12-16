@@ -1,5 +1,5 @@
 # Chain 920, q556: What is the cheapest coal America mines, and where does it come from?
-# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:47Z
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:27Z
 # Careful: EIA, the average sales price of coal by state, all ranks, dollars a short ton, 2024 (the newest year held). A ton, not a unit of heat: Wyoming's subbituminous coal gives less heat a ton than Appalachia's bituminous, and much of the dearest coal is sold to make steel. EIA withholds some states' prices.
 # eia_coal_price_rank_annual: Retrieved: 20261021T234837Z (UTC) by warehouse/connectors/eia_coal_price_rank.py; 0 requests of 8
 # eia_coal_price_rank_annual: Source: eia:coal/price-by-rank U.S. Energy Information Administration, Annual Coal Report, average sales price by rank (API v2, route coal/price-by-rank), https://www.eia.gov/coal/annual/

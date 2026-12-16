@@ -1,5 +1,5 @@
 # Chain 920, q547: How much of Italy's electricity comes from the sun, against five years ago?
-# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:02:46Z
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:27Z
 # Careful: Energy-Charts (Fraunhofer ISE), Italy's public net solar production and its load, MW in each interval (an hour to 2025, a quarter hour in 2026), times the interval's hours, summed over June to August of 2026 and of 2021. The share is of load (what was used), not of production; solar on rooftops that is used where it is made may not be in the public figures. A null interval has no row (one of 8,832 in 2026's solar).
 # energy_charts_italy_power: Retrieved: 20261024T050358Z (UTC) by warehouse/connectors/energy_charts_italy.py; the answers retrieved 2020 2026-10-24T04:58:12Z; 2021 2026-10-24T04:58:47Z; 2022 2026-10-24T04:59:21Z; 2023 2026-10-24T04:59:55Z; 2024 2026-10-24T05:00:30Z; 2025 2026-10-24T05:01:04Z; 2026 2026-10-24T05:01:39Z
 # energy_charts_italy_power: Source: energy_charts:public_power_it Energy-Charts.info (Fraunhofer ISE), API, public_power, country it, https://api.energy-charts.info/
