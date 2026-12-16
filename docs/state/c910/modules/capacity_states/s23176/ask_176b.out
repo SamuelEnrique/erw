@@ -1,0 +1,10 @@
+====================================================================================================
+ct2 | Which two states added the most gas peaker capacity in 2025?
+log: research: capacity_by_technology picked (its words: solar, mw) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_by_technology | answers: How many MW of natural gas combustion-turbine generators that began operating in 2025 were operating in the US in October 2026 (EIA-860M's latest month held)?
+sentence: 2,700 MW of natural gas combustion-turbine generating capacity (nameplate) in the US began operating in 2025 and was still operating in October 2026, 33 generators EIA-860M lists; 2,260 MW net in summer
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Natural Gas Fired Combustion Turbine: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. Only those whose operating year is 2025: a generator that began operating that year and has retired since is not in this month's list, so the figure is what was added and still runs; a unit added at an older plant carries its own year.
+numbers: {"month": "2026-10", "generators": 33, "nameplate_mw": 2700.0, "net_summer_mw": 2259.5, "with_net_summer": 33, "largest_mw": 264.0}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.8
