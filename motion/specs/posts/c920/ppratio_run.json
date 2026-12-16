@@ -1,0 +1,161 @@
+{
+ "id": "ppratio_run",
+ "kind": "run",
+ "title": "Texas's typical power price in the evening and at midday, each year from 2015 to 2026",
+ "titleLines": 3,
+ "source": "Source: ERCOT real-time prices via ERW (ercot_peak_premium_annual). Median of the year's 15-minute prices at ERCOT's hub average, 4 to 9 pm against noon to 4 pm, Central clock; 2026 to 14 December. The typical price is the median.",
+ "x": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2015"
+  },
+  {
+   "i": 3,
+   "label": "2018"
+  },
+  {
+   "i": 6,
+   "label": "2021"
+  },
+  {
+   "i": 9,
+   "label": "2024"
+  },
+  {
+   "i": 11,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 66,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40"
+  },
+  {
+   "v": 60,
+   "label": "$60 a MWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "4 to 9 pm",
+   "tone": "cardinal",
+   "values": [
+    24.07,
+    21.65,
+    23.48,
+    27.38,
+    23.05,
+    19.385,
+    32.175,
+    59.5,
+    27.795,
+    26.765,
+    36.115,
+    33.97
+   ],
+   "nameV": 64
+  },
+  {
+   "name": "Noon to 4 pm",
+   "tone": "mark",
+   "values": [
+    24.21,
+    21.585,
+    23.06,
+    27.13,
+    22.535,
+    18.76,
+    29.2,
+    45.82,
+    22.11,
+    18.48,
+    22.465,
+    20.17
+   ],
+   "nameV": 8
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a MWh from 4 to 9 pm in"
+ },
+ "endWords": [
+  "2026: 68% more",
+  "in the evening"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.22
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q650",
+  "peak_median": {
+   "2015": 24.07,
+   "2016": 21.65,
+   "2017": 23.48,
+   "2018": 27.38,
+   "2019": 23.05,
+   "2020": 19.385,
+   "2021": 32.175,
+   "2022": 59.5,
+   "2023": 27.795,
+   "2024": 26.765,
+   "2025": 36.115,
+   "2026": 33.97
+  },
+  "midday_median": {
+   "2015": 24.21,
+   "2016": 21.585,
+   "2017": 23.06,
+   "2018": 27.13,
+   "2019": 22.535,
+   "2020": 18.76,
+   "2021": 29.2,
+   "2022": 45.82,
+   "2023": 22.11,
+   "2024": 18.48,
+   "2025": 22.465,
+   "2026": 20.17
+  }
+ }
+}

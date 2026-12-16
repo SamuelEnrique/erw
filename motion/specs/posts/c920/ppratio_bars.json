@@ -1,0 +1,164 @@
+{
+ "id": "ppratio_bars",
+ "kind": "bars",
+ "title": "What power costs in Texas from 4 to 9 pm for each $1 it costs from noon to 4 pm, 2015 to 2026",
+ "titleLines": 3,
+ "source": "Source: ERCOT real-time prices via ERW (ercot_peak_premium_annual). Median of the year's 15-minute prices at ERCOT's hub average, 4 to 9 pm against noon to 4 pm, Central clock; 2026 to 14 December.",
+ "rows": [
+  {
+   "label": "2015",
+   "value": 0.9942,
+   "display": "$0.99",
+   "tone": "ink",
+   "tick": true,
+   "name": "2015"
+  },
+  {
+   "label": "2016",
+   "value": 1.003,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2016"
+  },
+  {
+   "label": "2017",
+   "value": 1.0182,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2017"
+  },
+  {
+   "label": "2018",
+   "value": 1.0092,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "2018"
+  },
+  {
+   "label": "2019",
+   "value": 1.0229,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2019"
+  },
+  {
+   "label": "2020",
+   "value": 1.0333,
+   "display": "$1.03",
+   "tone": "ink",
+   "tick": false,
+   "name": "2020"
+  },
+  {
+   "label": "2021",
+   "value": 1.1019,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "2021"
+  },
+  {
+   "label": "2022",
+   "value": 1.2986,
+   "display": "$1.30",
+   "tone": "ink",
+   "tick": false,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 1.2571,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 1.4483,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 1.6076,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 1.6842,
+   "display": "$1.68",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "yMax": 1.85,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 0.5,
+   "label": "0.50"
+  },
+  {
+   "v": 1,
+   "label": "1.00"
+  },
+  {
+   "v": 1.5,
+   "label": "$1.50"
+  }
+ ],
+ "ref": {
+  "v": 1.0,
+  "label": "The same as midday"
+ },
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "in the evening for each $1\nat midday, in"
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q650",
+  "ratio": {
+   "2015": 0.9942172655927303,
+   "2016": 1.0030113504748668,
+   "2017": 1.018213356461405,
+   "2018": 1.009214891264283,
+   "2019": 1.0228533392500554,
+   "2020": 1.033315565031983,
+   "2021": 1.1018835616438356,
+   "2022": 1.2985595809690091,
+   "2023": 1.257123473541384,
+   "2024": 1.4483225108225108,
+   "2025": 1.6076118406409972,
+   "2026": 1.6841844323252353
+  }
+ }
+}
