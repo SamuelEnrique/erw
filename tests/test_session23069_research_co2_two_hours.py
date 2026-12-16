@@ -74,11 +74,13 @@ class TwoHours(unittest.TestCase):
         self.assertIn("the hour from 12:00 carried 100.0 kg of CO2 per MWh and the hour from 20:00 180.0 kg, 80.0 kg less", card["subtitle"])
 
     def test_a_window_stays_refused(self):
+        # chain 910 (session 23184, the sixteenth thirty's rf04): a window between two clock hours was refused here as a part of the day; it
+        # is read from the 24 hours of the day since then (tests/test_session23184_research_co2_windows.py). It is still not two hours named
         with mock.patch.dict(os.environ, {"RESEARCH_GENERAL": "off"}), tempfile.TemporaryDirectory() as d:
             tables(d)
-            with self.assertRaises(NoData) as e:
-                q.compute(d, f"What was ERCOT's carbon intensity from 10 a.m. to 4 p.m. in {YEAR}?")
-        self.assertIn("part of the day", str(e.exception))
+            rows, meta = q.compute(d, f"What was ERCOT's carbon intensity from 10 a.m. to 4 p.m. in {YEAR}?")
+        self.assertEqual(meta["windows"], ["from 10 a.m. to 4 p.m."])
+        self.assertIsNone(meta.get("named"))
 
 
 if __name__ == "__main__":

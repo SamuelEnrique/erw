@@ -1,0 +1,5 @@
+[{"key": "rf04", "question": "Over 2025, what was ERCOT's grid CO2 rate on average from 10 a.m. to 4 p.m. Central, against from 7 p.m. to 11 p.m.?"},
+ {"key": "one", "question": "How many kilograms of CO2 per MWh did CAISO's grid emit on average between 10 a.m. and 4 p.m. in 2025?"},
+ {"key": "night", "question": "How many kilograms of CO2 per MWh did ERCOT's grid emit on average at night in 2025?"},
+ {"key": "twohours", "question": "On ERCOT's grid in 2025, how much higher was the CO2 rate at 7 p.m. than at noon?"},
+ {"key": "year", "question": "How many kilograms of CO2 per MWh did ERCOT's grid emit on average in 2025?"}]
