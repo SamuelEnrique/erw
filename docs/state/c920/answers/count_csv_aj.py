@@ -87,6 +87,9 @@ def main():
     put("q663", "peak_newest_day", max(pk["2026"]))
     for y in ("2022", "2026"):
         put("q663", f"notices_{y}", ",".join(f"{k[1]}={int(v)}" for k, v in sorted(no.items()) if k[0] == y))
+    for y in ("2022", "2023", "2024", "2025", "2026"):
+        # since round Y34: the energy emergency alerts (stages 1 to 3, not the watch) each year
+        put("q663", f"eea_alerts_{y}", sum(no[(y, k)] for k in ("eea1", "eea2", "eea3"))); put("q663", f"eea3_{y}", no[(y, "eea3")])
     d26 = max(pk["2026"], key=pk["2026"].get)
     put("q663", "battery_share_pct_peak_day_2026", bs[("battery_share_pct", d26)]); put("q663", "battery_mw_peak_day_2026", bs[("battery_mw_evening_peak", d26)])
 
@@ -127,6 +130,9 @@ def main():
     put("q665", "top_mw_iso", max(isos, key=mw.get)); put("q665", "top_mwh_iso", max(isos, key=mwh.get))
     put("q665", "us_mw", sum(mw.values())); put("q665", "us_mwh", sum(mwh.values()))
     put("q665", "hours_ERCOT", mwh["ERCOT"] / mw["ERCOT"]); put("q665", "hours_CAISO", mwh["CAISO"] / mw["CAISO"])
+    for k in mw:  # since round Y34: every grid's hours at full power
+        if k not in ("ERCOT", "CAISO") and mw[k] > 0:
+            put("q665", f"hours_{k}", mwh[k] / mw[k])
 
     # q666: California's batteries (caiso:ISO): mean MWh discharged a day, December 2025 to February 2026 against June to August 2026;
     # the most common hour of the day's top discharge in each season; December 2025 against December 2026 (1 to 13 December).
@@ -148,10 +154,17 @@ def main():
 
     # q667: ERCOT load zones: the mean day-ahead price (spp_dam) of 2026 (to the newest hour held) and of 2025 over the same hours of the
     # year; the real-time (spp_rtm) means of the four zones that have them; against Houston.
-    zd = collections.defaultdict(lambda: [0.0, 0]); last = ""
+    zd = collections.defaultdict(lambda: [0.0, 0]); last = ""; zf = collections.defaultdict(lambda: [0.0, 0])
     for r in rows("ercot_zone_prices_history"):
         if r["year"] == "2026":
             last = max(last, r["ts_utc"])
+        # since round Y34: the real-time mean of West Texas and Houston in every year held, by the table's own year column
+        if r["variable"] == "spp_rtm" and r["entity"] in ("ercot:LZ_WEST", "ercot:LZ_HOUSTON"):
+            k = (r["year"], r["entity"][6:]); zf[k][0] += float(r["value"]); zf[k][1] += 1
+    for y in sorted({k[0] for k in zf}):
+        w, h = zf[(y, "LZ_WEST")], zf[(y, "LZ_HOUSTON")]
+        put("q667", f"rtm_year_LZ_WEST_{y}", w[0] / w[1]); put("q667", f"rtm_year_LZ_HOUSTON_{y}", h[0] / h[1])
+        put("q667", f"rtm_year_west_pct_over_houston_{y}", 100 * ((w[0] / w[1]) / (h[0] / h[1]) - 1))
     for r in rows("ercot_zone_prices_history"):
         y = r["year"]
         # 2025 over the same span as 2026: intervals stamped in 2025 up to 2026's newest month, day and time (UTC)
@@ -169,10 +182,20 @@ def main():
 
     # q668: ERCOT's hub average, each month of 2026: the evening (16:00 to 21:00 Central) median over the midday (12:00 to 16:00) median,
     # and the dollar gap; December partial.
-    pm = collections.defaultdict(dict)
+    pm = collections.defaultdict(dict); pa = collections.defaultdict(dict)
     for r in rows("ercot_peak_premium_monthly"):
         if r["entity"] == "ercot:HB_BUSAVG" and r["ts_utc"][:4] == "2026":
             pm[r["variable"]][r["ts_utc"][:7]] = float(r["value"])
+        if r["entity"] == "ercot:HB_BUSAVG" and r["variable"] in ("midday_median", "peak_median", "midday_q1"):
+            pa[r["variable"]][r["ts_utc"][:7]] = float(r["value"])
+    # since round Y34: every February's midday and evening medians; the lowest midday median of every month held
+    for m in sorted(pa["midday_median"]):
+        if m[5:] == "02":
+            put("q668", f"feb_md_{m[:4]}", pa["midday_median"][m]); put("q668", f"feb_pm_{m[:4]}", pa["peak_median"][m])
+    lo = sorted(pa["midday_median"], key=pa["midday_median"].get)
+    put("q668", "months_held_all", len(lo)); put("q668", "first_month_held", min(lo))
+    put("q668", "midday_low_month_all", lo[0]); put("q668", "midday_second_low_month_all", lo[1]); put("q668", "midday_third_low_month_all", lo[2])
+    put("q668", "midday_q1_2026_02", pa["midday_q1"]["2026-02"])
     rat = {m: pm["peak_median"][m] / pm["midday_median"][m] for m in pm["peak_median"]}
     for m in sorted(rat):
         put("q668", f"ratio_{m}", rat[m])
