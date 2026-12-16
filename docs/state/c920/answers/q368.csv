@@ -1,5 +1,5 @@
 # Chain 920, q368: How many new kinds of reactor are talking to the government's nuclear regulator, and what do they run on?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:33:48Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:36:02Z
 # Careful: NRC, the applicants and vendors in pre-application engagement for advanced reactors, by the technology the NRC's table names, active only (2 inactive left out). A row is a company or design in talks, not an application filed. Refused in part: the fuel each design uses is not in the table; its technology is.
 # nrc_advanced_reactor_preapplicants: Retrieved: 20261023T162442Z (UTC) by warehouse/connectors/nrc_new_reactors.py
 # nrc_advanced_reactor_preapplicants: Source: nrc:new_reactors U.S. Nuclear Regulatory Commission, Advanced Reactors: Who We're Working With, https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with

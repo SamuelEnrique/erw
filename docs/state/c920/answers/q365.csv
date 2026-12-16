@@ -1,5 +1,5 @@
 # Chain 920, q365: Is this winter an El Nino or a La Nina one, and how strong?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:33:48Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:36:02Z
 # Careful: NOAA Climate Prediction Center, the Oceanic Nino Index: the three-month mean of the sea's warmth in the Nino 3.4 region against normal, degrees C; the newest season held is JAS 2026 (July to September). CPC calls +0.5 or more El Nino and -0.5 or less La Nina; the season of December to February is not yet held, and CPC revises recent seasons.
 # noaa_cpc_oni_monthly: Retrieved: 20261023T213208Z (UTC) by warehouse/connectors/noaa_cpc_oni.py
 # noaa_cpc_oni_monthly: Source: noaa:cpc_oni NOAA Climate Prediction Center, Cold and Warm Episodes by Season (ONI), https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php

@@ -399,7 +399,7 @@ def main():
     # ---------------- q374: home solar price
     T14 = "lbnl_tracking_the_sun"
     ts_ = read(T14, usecols=["entity", "variable", "ts_utc", "value"])
-    ts_ = ts_[ts_.entity.str.endswith("_res")].assign(y=lambda x: x.ts_utc.str[:4], st=lambda x: x.entity.str[4:6].str.upper())
+    ts_ = ts_[ts_.entity.str.endswith("_res") & ~ts_.entity.str.endswith("_non_res")].assign(y=lambda x: x.ts_utc.str[:4], st=lambda x: x.entity.str[4:6].str.upper())
     pv = ts_.pivot_table(index=["st", "y"], columns="variable", values="value")
     rows = []; spec = []; both = []
     for s_ in sorted(set(ts_.st)):
@@ -416,8 +416,9 @@ def main():
                "both 2010 and 2023. The file holds 27 states; no national median can be made from state medians.")
     g = A["q374"]["figures"]
     ch = {s_: f[f"chg_{s_}"] for s_ in both}
-    g.update({"states": both, "median_change_pct": median(list(ch.values())), "range_change_pct": [min(ch.values()), max(ch.values())], "ca": [f.get("usd_kw_2010_CA"), f.get("usd_kw_2023_CA")]})
-    A["q374"]["sentence"] = (f"About {abs(g['median_change_pct']):.0f}% less, in dollars of each year: in the middle one of {len(both)} states with enough systems, the median home system cost {abs(g['median_change_pct']):.0f}% less a watt in 2023 than in 2010 "
+    g.update({"states": both, "n_states": len(both), "median_change_pct": median(list(ch.values())), "range_change_pct": [min(ch.values()), max(ch.values())],
+              "change_min": min(ch.values()), "change_max": max(ch.values()), "ca": [f.get("usd_kw_2010_CA"), f.get("usd_kw_2023_CA")]})
+    A["q374"]["sentence"] = (f"About {abs(g['median_change_pct']):.0f}% less, in dollars of each year, homes only: in the middle one of {len(both)} states with enough systems, the median home system cost {abs(g['median_change_pct']):.0f}% less a watt in 2023 than in 2010 "
                              f"(from {min(ch.values()):+.0f}% to {max(ch.values()):+.0f}%). California: ${f['usd_kw_2023_CA'] / 1e3:.2f} a watt in 2023, against ${f['usd_kw_2010_CA'] / 1e3:.2f} in 2010.")
 
     # ---------------- q375: demand response for homes

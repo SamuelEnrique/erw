@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T04:33:49Z",
+ "built": "2026-12-16T04:36:02Z",
  "tables": {
   "noaa_uscrn_solar_monthly": [
    "# Retrieved: 20261023T225951Z (UTC) by warehouse/connectors/noaa_uscrn.py; the latest file retrieved 2026-10-23T21:31:03Z",
@@ -2407,11 +2407,11 @@
     "t_molten": 5,
     "t_other": 9,
     "technologies": {
-     "Molten Salt Reactors / Molten Chloride Fast Reactors": 5,
-     "High Temperature Gas Reactors": 11,
      "Liquid Metal Cooled Reactors": 6,
+     "Molten Salt Reactors / Molten Chloride Fast Reactors": 5,
      "Other Designs/ Not Specified": 9,
-     "Light Water Reactors": 10
+     "Light Water Reactors": 10,
+     "High Temperature Gas Reactors": 11
     }
    },
    "spec": [
@@ -3718,42 +3718,46 @@
    "id": "q374",
    "question": "What does a home solar system cost a watt now, against 2010?",
    "status": "answered",
-   "sentence": "About 55% less, in dollars of each year: in the middle one of 10 states with enough systems, the median home system cost 55% less a watt in 2023 than in 2010 (from -69% to -38%). California: $4.15 a watt in 2023, against $6.72 in 2010.",
+   "sentence": "About 41% less, in dollars of each year, homes only: in the middle one of 11 states with enough systems, the median home system cost 41% less a watt in 2023 than in 2010 (from -46% to -24%). California: $4.15 a watt in 2023, against $6.72 in 2010.",
    "figures": {
-    "usd_kw_2010_AZ": 6979.754902,
-    "usd_kw_2023_AZ": 2593.305055,
-    "chg_AZ": -62.845327788560226,
+    "usd_kw_2010_AZ": 5600.0,
+    "usd_kw_2023_AZ": 4088.525731,
+    "chg_AZ": -26.990611946428565,
     "usd_kw_2010_CA": 6723.677249,
     "usd_kw_2023_CA": 4150.0,
     "chg_CA": -38.27782259154064,
-    "usd_kw_2010_CO": 5599.82737,
-    "usd_kw_2023_CO": 3415.503416,
-    "chg_CO": -39.006987352897625,
-    "usd_kw_2010_FL": 6567.603049,
-    "usd_kw_2023_FL": 2403.229519,
-    "chg_FL": -63.407814067478974,
+    "usd_kw_2010_CO": 5789.306294,
+    "usd_kw_2023_CO": 4410.795455,
+    "chg_CO": -23.81133021807258,
+    "usd_kw_2010_DE": 7849.206349,
+    "usd_kw_2023_DE": 4214.837398,
+    "chg_DE": -46.302374907789556,
+    "usd_kw_2010_FL": 7142.857143,
+    "usd_kw_2023_FL": 4389.02439,
+    "chg_FL": -38.55365854122893,
     "usd_kw_2010_MA": 6789.601449,
     "usd_kw_2023_MA": 3916.317332,
     "chg_MA": -42.31889218509561,
-    "usd_kw_2010_MN": 7645.434783,
-    "usd_kw_2023_MN": 2390.558246,
-    "chg_MN": -68.73221322460923,
+    "usd_kw_2010_MN": 7333.333333,
+    "usd_kw_2023_MN": 4142.1875,
+    "chg_MN": -43.515624997432525,
     "usd_kw_2010_NH": 6056.708295,
     "usd_kw_2023_NH": 3519.179894,
     "chg_NH": -41.8961633515487,
-    "usd_kw_2010_NY": 7206.777778,
-    "usd_kw_2023_NY": 2860.677083,
-    "chg_NY": -60.30574035829525,
-    "usd_kw_2010_OR": 6320.527893,
-    "usd_kw_2023_OR": 2886.130137,
-    "chg_OR": -54.337198002141626,
-    "usd_kw_2010_TX": 5773.369565,
-    "usd_kw_2023_TX": 2519.363583,
-    "chg_TX": -56.362336506687846,
+    "usd_kw_2010_NY": 7000.0,
+    "usd_kw_2023_NY": 4120.0,
+    "chg_NY": -41.142857142857146,
+    "usd_kw_2010_OR": 6761.160714,
+    "usd_kw_2023_OR": 3891.818182,
+    "chg_OR": -42.43860859657713,
+    "usd_kw_2010_TX": 5783.783784,
+    "usd_kw_2023_TX": 4063.360882,
+    "chg_TX": -29.74562961290671,
     "states": [
      "AZ",
      "CA",
      "CO",
+     "DE",
      "FL",
      "MA",
      "MN",
@@ -3762,11 +3766,14 @@
      "OR",
      "TX"
     ],
-    "median_change_pct": -55.349767254414736,
+    "n_states": 11,
+    "median_change_pct": -41.142857142857146,
     "range_change_pct": [
-     -68.73221322460923,
-     -38.27782259154064
+     -46.302374907789556,
+     -23.81133021807258
     ],
+    "change_min": -46.302374907789556,
+    "change_max": -23.81133021807258,
     "ca": [
      6723.677249,
      4150.0
@@ -3820,6 +3827,22 @@
      "chg_CO",
      "usd_kw_2023_CO",
      "usd_kw_2010_CO"
+    ],
+    [
+     "val",
+     "usd_kw_2010_DE",
+     "p2010_DE"
+    ],
+    [
+     "val",
+     "usd_kw_2023_DE",
+     "p2023_DE"
+    ],
+    [
+     "pct",
+     "chg_DE",
+     "usd_kw_2023_DE",
+     "usd_kw_2010_DE"
     ],
     [
      "val",

@@ -1,5 +1,5 @@
 # Chain 920, q373: How much taller is a wind turbine built in 2025 than one built in 2005?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:33:49Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:36:02Z
 # Careful: USGS U.S. Wind Turbine Database: each turbine's total height to the tip of the blade, meters, and rotor diameter, the mean over turbines by the project's year online, where the database gives a height. Refused in part: no table holds the Statue of Liberty's height, so that comparison is not made.
 # uswtdb_wind_turbines: Retrieved: 20261021T183312Z (UTC) by warehouse/connectors/uswtdb.py; 8 requests of 30
 # uswtdb_wind_turbines: Source: usgs:uswtdb U.S. Geological Survey, Lawrence Berkeley National Laboratory and American Clean Power Association, U.S. Wind Turbine Database (API v1), https://energywind.usgs.gov/uswtdb/

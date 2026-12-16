@@ -128,9 +128,14 @@ def main():
     # q374
     P = {}
     for r in rows("lbnl_tracking_the_sun"):
-        if r["entity"] == "tts:ca_res" and r["variable"] == "price_median":
-            P[r["ts_utc"][:4]] = float(r["value"])
-    put("q374", "usd_kw_2010_CA", P["2010"]); put("q374", "usd_kw_2023_CA", P["2023"])
+        e = r["entity"]
+        if e.endswith("_res") and not e.endswith("_non_res") and r["variable"] in ("price_median", "systems_priced") and r["ts_utc"][:4] in ("2010", "2023") and r["value"] != "":
+            P[(e[4:6].upper(), r["variable"], r["ts_utc"][:4])] = float(r["value"])
+    put("q374", "usd_kw_2010_CA", P[("CA", "price_median", "2010")]); put("q374", "usd_kw_2023_CA", P[("CA", "price_median", "2023")])
+    ch = sorted((P[(s_, "price_median", "2023")] / P[(s_, "price_median", "2010")] - 1) * 100 for s_ in {k[0] for k in P}
+                if all((s_, v, y) in P for v in ("price_median", "systems_priced") for y in ("2010", "2023")) and P[(s_, "systems_priced", "2010")] >= 100 and P[(s_, "systems_priced", "2023")] >= 100)
+    put("q374", "n_states", len(ch)); put("q374", "median_change_pct", ch[len(ch) // 2] if len(ch) % 2 else (ch[len(ch) // 2 - 1] + ch[len(ch) // 2]) / 2)
+    put("q374", "change_min", ch[0]); put("q374", "change_max", ch[-1])
     # q375
     E = {}
     for r in rows("eia861_demand_response"):

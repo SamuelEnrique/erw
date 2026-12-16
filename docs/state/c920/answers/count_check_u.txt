@@ -37,6 +37,10 @@ q372 n_TX: route 2 19943  route 1 19943  equal
 q373 height_2005: route 2 114.72518050541517  route 1 114.72518050541517  equal
 q373 height_2025: route 2 173.73528645833335  route 1 173.73528645833335  equal
 q373 n_2025: route 2 1536  route 1 1536  equal
+q374 change_max: route 2 -23.81133021807258  route 1 -23.81133021807258  equal
+q374 change_min: route 2 -46.302374907789556  route 1 -46.302374907789556  equal
+q374 median_change_pct: route 2 -41.142857142857146  route 1 -41.142857142857146  equal
+q374 n_states: route 2 11  route 1 11  equal
 q374 usd_kw_2010_CA: route 2 6723.677249  route 1 6723.677249  equal
 q374 usd_kw_2023_CA: route 2 4150.0  route 1 4150.0  equal
 q375 actual_mw_2025: route 2 4977.216000000001  route 1 4977.216  equal
@@ -55,4 +59,4 @@ q379 coal_max: route 2 417982200.0  route 1 417982200.0  equal
 q379 coal_share_2012: route 2 44.45169552207112  route 1 44.45169552207112  equal
 q380 de_share_2026: route 2 51.05735985558446  route 1 51.05735985558447  equal
 q380 us_share_2026: route 2 20.794910422035016  route 1 20.794910422035016  equal
-57 figures recounted, 0 differ
+61 figures recounted, 0 differ

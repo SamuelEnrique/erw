@@ -1,5 +1,5 @@
 # Chain 920, q371: How many fires, injuries and spills were there on offshore oil and gas platforms in 2025, against 2010?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:33:48Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:36:02Z
 # Careful: BSEE, offshore incidents for public use, the years the table holds (2018, 2020, 2021, 2022, 2023, 2024): incidents, fires, injuries and deaths as reported. Refused in part: 2010 and 2025 are not held, and the table has no spill volumes, so spills are not answered. More incidents may mean more reported, not more dangerous; the table cannot tell.
 # bsee_offshore_incidents: Retrieved: 20261024T023320Z (UTC) by warehouse/connectors/bsee_incidents.py
 # bsee_offshore_incidents: Source: bsee:offshore_incidents Bureau of Safety and Environmental Enforcement, Offshore Incident Statistics, https://www.bsee.gov/stats-facts/offshore-incident-statistics
