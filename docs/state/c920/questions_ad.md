@@ -1,6 +1,6 @@
 # Twenty more year-end questions (Part AD), written before any table was opened for them (chain 920, session 25001)
 
-Energy Research Warehouse (ERW), chain 920, lab-desktop window 3, 16 December 2026. Written from about 10:05 UTC, after Part AC's round (Y27) kept two findings for the trade. The brief says to do the next twenty questions the same way.
+Energy Research Warehouse (ERW), chain 920, lab-desktop window 3, 16 December 2026. Written from about 09:51 UTC, after Part AC's round (Y27) kept two findings for the trade. The brief says to do the next twenty questions the same way.
 
 **No table of `warehouse/output` has been opened for these twenty.**
 - Each was chosen from `docs/licenses.md`, where the ERW verdict is public, and from the 259 public tables that no earlier part has read (`runs/c920/unused_after_ac.txt`: `unused_after_ab.txt` less the tables Part AC read).
