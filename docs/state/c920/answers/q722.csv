@@ -1,5 +1,5 @@
 # Chain 920, q722: Which piece of a big grid empties most on Christmas Day, against the same hours of an ordinary December weekday?
-# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
 # Careful: EIA-930's sub-regions of the balancing authorities: Christmas Day 2024 (the Eastern day, EIA's day) against the mean of the 15 weekdays of 2 to 20 December 2024, each day with all 24 hours held. A rise is a negative drop.
 # eia930_subba_demand_hourly_2024: Retrieved: 20261022T031528Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89
 # eia930_subba_demand_hourly_2024: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/

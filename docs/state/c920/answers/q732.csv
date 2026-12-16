@@ -1,5 +1,5 @@
 # Chain 920, q732: Is the ERW's own price forecast further off in winter than in summer?
-# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
 # Careful: Refused as asked: the backtest table holds the ERW's forecasts and their bands (x_lo, x_hi), not the prices that happened, so no error is measured from it.
 # predict_price_backtest: Retrieved: 20261215T222703Z (UTC) by warehouse/predict/predict_backtest_tables.py, from runs/predict_out/predict_price_backtest.csv, predict_price_hubs_backtest.csv (written by warehouse/predict/run.py and price_hubs.py in the data machine's daily run)
 # predict_price_backtest: Source: erw:predict the ERW's own forecast, from public EIA-930 demand and the operators' public hub prices, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict_price.md

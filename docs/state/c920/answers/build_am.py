@@ -396,8 +396,12 @@ def main():
     T = "eia_aeo_emm_regions"
     ae = read(T, usecols=["entity", "ts_utc", "value", "x_region", "x_region_name"])
     sid = ae.entity.str.split(":").str[2]
-    ae = ae[sid.str.startswith("cnsm_NA_elep_NA_elc_NA_") & sid.str.endswith("_blnkwh") & ae.ts_utc.str[:4].isin(["2025", "2030"])]
+    ae = ae[sid.str.startswith("cnsm_NA_elep_NA_elc_NA_") & sid.str.endswith("_blnkwh")]
+    path = ae[ae.x_region.isin(["5-0", "5-1"])]   # round Y37 (Y26's run): the US and the Texas Reliability Entity region, every year held
+    ae = ae[ae.ts_utc.str[:4].isin(["2025", "2030"])]
     rows = [row(T, r.entity, "total_sales_mwh", r.ts_utc, r.value, ("us" if r.x_region == "5-0" else "r") + r.ts_utc[:4], r.x_region_name) for r in ae.itertuples()]
+    rows += [row(T, r.entity, "total_sales_mwh", r.ts_utc, r.value, ("uspath" if r.x_region == "5-0" else "trepath"), r.ts_utc[:4])
+             for r in path.itertuples()]
     f = answer("q738", "Which region does the government's 2026 outlook expect to add the most electricity use by 2030?", "",
                [["val", "us_2025_mwh", "us2025"], ["val", "us_2030_mwh", "us2030"], ["pct", "us_growth_pct", "us_2030_mwh", "us_2025_mwh"], ["count", "regions", "r2025"]], rows, [T],
                "EIA's Annual Energy Outlook 2026, Table 54, the Counterfactual Baseline case (AEO2026 names no Reference case): electricity "
@@ -408,6 +412,11 @@ def main():
     set_("q738", f, "top_pct_region", pc.idxmax()); set_("q738", f, "top_pct", float(100 * (pc.max() - 1)))
     set_("q738", f, "us_2025_twh", f["us_2025_mwh"] / 1e6); set_("q738", f, "us_2030_twh", f["us_2030_mwh"] / 1e6)
     set_("q738", f, "regions_falling", int((gr < 0).sum()))
+    for r in path.itertuples():
+        set_("q738", f, ("us" if r.x_region == "5-0" else "tre") + f"_twh_{r.ts_utc[:4]}", float(r.value) / 1e6)
+    code = ae[ae.x_region != "5-0"].drop_duplicates("x_region_name").set_index("x_region_name").x_region
+    for name, v in gr.items():
+        set_("q738", f, f"added_twh_{code[name]}", float(v) / 1e6)
     A["q738"]["sentence"] = (f"The Texas Reliability Entity region: {f['top_twh']:.0f} TWh more in 2030 than in 2025, the most of {f['regions']} regions; the fastest growth is "
                              f"the Southwest's, {f['top_pct']:.0f}%. The country: {f['us_2025_twh']:,.0f} to {f['us_2030_twh']:,.0f} TWh.")
 

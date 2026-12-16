@@ -1,5 +1,5 @@
 # Chain 920, q739: In which state do small utilities charge homes the most for a kWh?
-# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
 # Careful: Answered in part: EIA-861's short form gives each small utility's revenue and sales for all its customers, not homes alone. Revenue over sales by state, 2025, cents a kWh.
 # eia861_short_form: Retrieved: 20261023T034323Z (UTC) by warehouse/connectors/eia861_short_form.py (the zips as saved by earlier runs)
 # eia861_short_form: Source: eia:eia861:short_form U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Short_Form_<year>.xlsx, Form EIA-861S), https://www.eia.gov/electricity/data/eia861/

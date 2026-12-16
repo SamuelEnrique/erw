@@ -1,5 +1,5 @@
 # Chain 920, q728: How much of the nuclear fleet's capacity was out in long outages in 2025, against 2020?
-# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
 # Careful: Answered in part: the fleet's share of capacity out over the year (outage_share) for the country; the table counts long outages (14 or more full-outage days in a row) by reactor, not the capacity out in them, so that share is not given.
 # nuclear_fleet_status: Retrieved: 20261215T175632Z (UTC), computed from the tables held; no request was made.
 # nuclear_fleet_status: Source: eia:nuclear-outages U.S. Energy Information Administration, Status of U.S. Nuclear Outages (from the NRC's power reactor status reports); EIA-860M

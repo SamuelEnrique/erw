@@ -1,5 +1,5 @@
 # Chain 920, q725: Does the price of wood pellets for home heating rise in winter: January against July?
-# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
 # Careful: EIA's densified biomass survey: the average domestic price of pellets sold in the US, USD a short ton, each month held (January 2016 to May 2026; a figure EIA withholds has no row). It is the sellers' price, not a household's delivered price.
 # eia_wood_pellets_monthly: Retrieved: 20261021T235746Z (UTC) by warehouse/connectors/eia_wood_pellets.py; 0 requests of 13
 # eia_wood_pellets_monthly: Source: eia:densified-biomass U.S. Energy Information Administration, Monthly Densified Biomass Fuel Report (API v2, routes densified-biomass/sales-and-price-by-region, export-sales-and-price, capacity-by-region), https://www.eia.gov/biofuels/biomass/

@@ -1,5 +1,5 @@
 # Chain 920, q730: How far do Texas's settlement points stray from the hub's price in December, against July?
-# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
 # Careful: ERCOT's resource nodes in the day-ahead market: each node's mean daily basis to the hub average over the month, then the nodes' 10th, 50th and 90th percentiles; December 2025 and July 2026 (the table holds October 2025 to October 2026).
 # node_basis_summary: Retrieved: 20261215T173222Z (UTC) by warehouse/derived/node_basis.py
 # node_basis_summary: Source: erw:node_basis ERW derived table, the node basis (docs/methods/node_basis.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/node_basis.md

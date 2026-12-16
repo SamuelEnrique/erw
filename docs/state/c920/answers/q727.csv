@@ -1,5 +1,5 @@
 # Chain 920, q727: Across the country, has that share of home gas grown or shrunk in ten years?
-# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
 # Careful: EIA's US share (whole percents) and volume (MMcf) of home gas delivered for the account of others, 2014 and 2024.
 # eia_gas_for_others_annual: Retrieved: 20261024T093008Z (UTC) by warehouse/connectors/eia_gas_for_others.py; 0 requests of 10
 # eia_gas_for_others_annual: Source: eia:natural-gas/cons/acct U.S. Energy Information Administration, Natural Gas Annual, natural gas delivered for the account of others (API v2, route natural-gas/cons/acct), https://api.eia.gov/v2/natural-gas/cons/acct/

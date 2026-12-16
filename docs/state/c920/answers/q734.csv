@@ -1,5 +1,5 @@
 # Chain 920, q734: How much energy does one question to an AI chatbot use, from the lowest published figure to the highest?
-# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
 # Careful: The figures printed for the energy of one prompt, query or inference, as each publisher measured it (their bases differ: a median prompt, an average query, a study's own models); the study figures per 1,000 inferences are divided by 1,000 and kept apart.
 # ai_energy_published: Retrieved: the publications 2026-11-19T12:24:38Z to 2026-11-19T13:53:18Z; built 20261119T135356Z (UTC) by warehouse/connectors/ai_energy_published.py
 # ai_energy_published: Source: erw:ai_energy_published the publications named per row (source_url), saved at warehouse/raw/ai_energy_published/ with their sha256: https://arxiv.org/abs/1906.02243; https://arxiv.org/abs/2104.10350; https://arxiv.org/abs/2204.05149; https://arxiv.org/abs/2211.02001; https://arxiv.org/abs/2311.16863; https://arxiv.org/abs/2508.15734; https://blog.samaltman.com/the-gentle-singularity; htt

@@ -1,5 +1,5 @@
 # Chain 920, q721: Which grid leaned most on its neighbours' power last December, and is that the same grid as in July?
-# Built by docs/state/c920/answers/build_am.py, 2026-12-16T15:22:56Z
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
 # Careful: Answered in part. A share of demand is held for the seven ISO grids only (CISO, ERCO, ISNE, MISO, NYIS, PJM, SWPP): their net imports from their neighbours (the sum over the pairs, EIA's Eastern days held) over their demand. Elsewhere the net imports are in MWh only. November and December 2025 are thin months for every balancing area in the table (about ten days held of each), so last December is December 2024, set against July 2025.
 # ba_supply_monthly: Retrieved: 20261002T230348Z (UTC) by warehouse/derived/ba_supply.py
 # ba_supply_monthly: Source: erw:ba_supply ERW derived table, who supplies a grid (docs/methods/grid_network.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_network.md
