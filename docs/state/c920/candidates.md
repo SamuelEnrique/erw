@@ -2976,7 +2976,7 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y53.md`. The round is 
 - **Two charts:**
   - `battpeak_bars`: the highest hour of each year, 2020 to 2026, the axis from 0.
   - `battpeak_day`: the batteries every five minutes through 18 August 2026, California time, the five-minute peak named.
-  - Specs to be written.
+  - Specs `build_specs_bc.py` (`599d7967f`): 315 checks, 0 differ.
   - A map would show one grid, so none is drawn.
 - **Dead in Part BC.**
   - **Failed the panel:** q1049 (federal acres; engineers only, no pass-on, "acres are not output"), q1060 (engineers only, no pass-on), q1050, q1052, q1053, q1054, q1055, q1057 (few or no stops).
