@@ -71,14 +71,14 @@ def gas_bill():
     S.CHECKS.append("note gas bill map: measure 3, gas as a share of the two bills together, is not drawn: it gives the same sign as measure 1, and the two drawn give the dollars")
     src = ("Source: EIA via ERW (eia_gas_consumption_state_monthly, eia_gas_prices_state_monthly, eia_gas_consumers_state_annual, eia_retail_sales_monthly, "
            "eia_retail_electricity_prices), January 2026. Gas: a home with gas (customers of 2024). Electricity: the average home.")
-    rw = [("Electricity, US", eb["US"], "ink", "the average US home's electricity"),
-          ("Gas, US", gb["US"], "cardinal", "a US home's gas"),
-          ("Electricity, Ohio", eb["OH"], "ink", "an Ohio home's electricity"),
-          ("Gas, Ohio", gb["OH"], "cardinal", "an Ohio home's gas"),
-          ("Electricity, Mass.", eb["MA"], "ink", "a Massachusetts home's electricity"),
-          ("Gas, Mass.", gb["MA"], "cardinal", "a Massachusetts home's gas")]
+    rw = [("US electric", eb["US"], "ink", "the average US home's electricity"),
+          ("US gas", gb["US"], "cardinal", "a US home with gas: its gas"),
+          ("OH electric", eb["OH"], "ink", "an Ohio home's electricity"),
+          ("OH gas", gb["OH"], "cardinal", "an Ohio home with gas: its gas"),
+          ("MA electric", eb["MA"], "ink", "a Massachusetts home's electricity"),
+          ("MA gas", gb["MA"], "cardinal", "a Mass. home with gas: its gas")]
     put({"id": "gbill_bars", "kind": "bars",
-         "title": f"In January 2026 an American home with gas paid ${gb['US']:.0f} for its gas; the average home paid ${eb['US']:.0f} for electricity",
+         "title": f"In January 2026 a home with gas paid ${gb['US']:.0f} for its gas; the average home, ${eb['US']:.0f} for electricity",
          "titleLines": 3, "source": src,
          "rows": [{"label": a, "value": round(b, 2), "display": f"${b:.0f}", "tone": t, "tick": True, "name": n} for a, b, t, n in rw],
          "yMax": 420, "yTicks": [{"v": 0, "label": "0"}],
@@ -90,7 +90,7 @@ def gas_bill():
     put({"id": "gbill_gap_map", "kind": "tiles",
          "title": "In January 2026 a home's gas bill was bigger than its state's average electricity bill in 24 states and DC",
          "titleLines": 3, "source": src + " Grey: no January gas price.",
-         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "a home with gas: its gas bill, more (+)\nor less (-) than the electricity bill, dollars"},
+         "ticker": {"prefix": "", "decimals": 0, "suffix": "", "series": 0, "words": "a home with gas: its gas bill, more (+) or less (-)\nthan the average home's electricity bill, dollars"},
          "cols": 11, "rowsN": 8, "tileMax": round(gap[hi]),
          "tiles": [tile(s, round(gap[s], 2), usd(gap[s])) for s in og],
          "missing": [{"code": s, "col": GRID[s][0], "row": GRID[s][1]} for s in missing],
@@ -156,9 +156,9 @@ def home_biz():
     S.CHECKS.append("note homes and businesses map: measure 3, the home price alone, is not drawn: it does not show the comparison")
     src = ("Source: EIA via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices), 2025. Revenue over kWh, every charge inside it. "
            "Businesses: shops, offices, schools, hospitals; factories not counted.")
-    rw = [("Business, US", cents[("COM", "US")], "ink", "US businesses"), ("Home, US", cents[("RES", "US")], "cardinal", "US homes"),
-          ("Business, Ohio", cents[("COM", "OH")], "ink", "Ohio businesses"), ("Home, Ohio", cents[("RES", "OH")], "cardinal", "Ohio homes"),
-          ("Business, Mass.", cents[("COM", "MA")], "ink", "Massachusetts businesses"), ("Home, Mass.", cents[("RES", "MA")], "cardinal", "Massachusetts homes")]
+    rw = [("US business", cents[("COM", "US")], "ink", "US businesses"), ("US home", cents[("RES", "US")], "cardinal", "US homes"),
+          ("OH business", cents[("COM", "OH")], "ink", "Ohio businesses"), ("OH home", cents[("RES", "OH")], "cardinal", "Ohio homes"),
+          ("MA business", cents[("COM", "MA")], "ink", "Massachusetts businesses"), ("MA home", cents[("RES", "MA")], "cardinal", "Massachusetts homes")]
     put({"id": "hvb_bars", "kind": "bars",
          "title": f"In 2025 American homes paid {cents[('RES', 'US')]:.1f} cents for a kilowatt-hour of electricity; businesses paid {cents[('COM', 'US')]:.1f}",
          "titleLines": 3, "source": src,

@@ -1,12 +1,12 @@
 {
  "id": "gbill_bars",
  "kind": "bars",
- "title": "In January 2026 an American home with gas paid $184 for its gas; the average home paid $175 for electricity",
+ "title": "In January 2026 a home with gas paid $184 for its gas; the average home, $175 for electricity",
  "titleLines": 3,
  "source": "Source: EIA via ERW (eia_gas_consumption_state_monthly, eia_gas_prices_state_monthly, eia_gas_consumers_state_annual, eia_retail_sales_monthly, eia_retail_electricity_prices), January 2026. Gas: a home with gas (customers of 2024). Electricity: the average home.",
  "rows": [
   {
-   "label": "Electricity, US",
+   "label": "US electric",
    "value": 175.1,
    "display": "$175",
    "tone": "ink",
@@ -14,15 +14,15 @@
    "name": "the average US home's electricity"
   },
   {
-   "label": "Gas, US",
+   "label": "US gas",
    "value": 184.45,
    "display": "$184",
    "tone": "cardinal",
    "tick": true,
-   "name": "a US home's gas"
+   "name": "a US home with gas: its gas"
   },
   {
-   "label": "Electricity, Ohio",
+   "label": "OH electric",
    "value": 195.28,
    "display": "$195",
    "tone": "ink",
@@ -30,15 +30,15 @@
    "name": "an Ohio home's electricity"
   },
   {
-   "label": "Gas, Ohio",
+   "label": "OH gas",
    "value": 200.67,
    "display": "$201",
    "tone": "cardinal",
    "tick": true,
-   "name": "an Ohio home's gas"
+   "name": "an Ohio home with gas: its gas"
   },
   {
-   "label": "Electricity, Mass.",
+   "label": "MA electric",
    "value": 223.37,
    "display": "$223",
    "tone": "ink",
@@ -46,12 +46,12 @@
    "name": "a Massachusetts home's electricity"
   },
   {
-   "label": "Gas, Mass.",
+   "label": "MA gas",
    "value": 402.14,
    "display": "$402",
    "tone": "cardinal",
    "tick": true,
-   "name": "a Massachusetts home's gas"
+   "name": "a Mass. home with gas: its gas"
   }
  ],
  "yMax": 420,

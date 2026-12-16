@@ -6,7 +6,7 @@
  "source": "Source: EIA via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices), 2025. Revenue over kWh, every charge inside it. Businesses: shops, offices, schools, hospitals; factories not counted.",
  "rows": [
   {
-   "label": "Business, US",
+   "label": "US business",
    "value": 13.366,
    "display": "13.4",
    "tone": "ink",
@@ -14,7 +14,7 @@
    "name": "US businesses"
   },
   {
-   "label": "Home, US",
+   "label": "US home",
    "value": 17.236,
    "display": "17.2",
    "tone": "cardinal",
@@ -22,7 +22,7 @@
    "name": "US homes"
   },
   {
-   "label": "Business, Ohio",
+   "label": "OH business",
    "value": 11.583,
    "display": "11.6",
    "tone": "ink",
@@ -30,7 +30,7 @@
    "name": "Ohio businesses"
   },
   {
-   "label": "Home, Ohio",
+   "label": "OH home",
    "value": 16.904,
    "display": "16.9",
    "tone": "cardinal",
@@ -38,7 +38,7 @@
    "name": "Ohio homes"
   },
   {
-   "label": "Business, Mass.",
+   "label": "MA business",
    "value": 23.099,
    "display": "23.1",
    "tone": "ink",
@@ -46,7 +46,7 @@
    "name": "Massachusetts businesses"
   },
   {
-   "label": "Home, Mass.",
+   "label": "MA home",
    "value": 30.405,
    "display": "30.4",
    "tone": "cardinal",
