@@ -1,0 +1,4 @@
+541c541
+< thirty_p_c910.json:re01	none (none: )	In 2025, what share of the 15-minute real-time intervals at ERCOT's West hub settled below zero?
+---
+> thirty_p_c910.json:re01	ercot_hub_price	In 2025, what share of the 15-minute real-time intervals at ERCOT's West hub settled below zero?

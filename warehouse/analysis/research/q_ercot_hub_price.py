@@ -1380,3 +1380,54 @@ _PAST_VERBS_181 = r"top|tops|topped|topping|surpass\w*|break|breaks|broke|breaki
 ABOVE = re.compile(r"\b(?:above|over|more than|exceed\w*|higher than|" + _PAST_VERBS_181 + r")\s+(?:usd\s*|\$\s*)(\d[\d,]*(?:\.\d+)?)|"
                    r"\b(?:above|over|more than|exceed\w*|higher than|" + _PAST_VERBS_181 + r")\s+(\d[\d,]*(?:\.\d+)?)\s*(?:usd\s*)?"
                    r"(?:per mwh|/mwh|a mwh|dollars)")
+
+
+# chain 910 (session 23187, the sixteenth thirty's re01, "In 2025, what share of the 15-minute real-time intervals at ERCOT's West hub settled
+# below zero?", taken by no answer: it names no word of the price group). Below zero at a hub is a price this answer counts (chain 840), so
+# "below zero", "negative" and "under zero" join the third group, beside ERCOT and a hub or a market. The counts below zero are given as a
+# share of the period's intervals and hours too, and a question that asks for a share (share, percent, proportion, fraction) is led by it
+MATCH = MATCH[:2] + [tuple(MATCH[2]) + ("below zero", "under zero", "less than zero", "negative")]
+SHARE_187 = re.compile(r"\b(share|percent(?:age)?|proportion|fraction|what part|how much of)\b|%", re.IGNORECASE)
+_compute_187 = compute
+_numbers_187 = numbers
+_card_187 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_187(in_dir, question)
+    meta["share"] = bool(meta.get("negative") and SHARE_187.search(question or ""))
+    ql = (question or "").lower()
+    meta["share_dam"] = bool(re.search(r"\bday[- ]ahead\b", ql) and not re.search(r"\breal[- ]time\b", ql))
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    n = _numbers_187(rows)
+    if "rtm_negative_intervals" in n and n.get("rtm_intervals"):
+        n["rtm_negative_share_pct"] = round(100.0 * n["rtm_negative_intervals"] / n["rtm_intervals"], 4)
+    if "dam_hours_negative" in n and n.get("dam_hours"):
+        n["dam_negative_share_pct"] = round(100.0 * n["dam_hours_negative"] / n["dam_hours"], 4)
+    return n
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_187(rows, meta, n)
+    if not meta.get("share") or "rtm_negative_share_pct" not in n:
+        return out
+    rn = f"{fmt(n['rtm_negative_intervals'], 0)} of {fmt(n['rtm_intervals'], 0)}"
+    da = (f"{fmt(n['dam_negative_share_pct'], 2)}% of its hours, {fmt(n['dam_hours_negative'], 0)} of {fmt(n['dam_hours'], 0)}")
+    if meta.get("share_dam"):      # day-ahead named and real time not: the day-ahead share leads
+        out["subtitle"] = (f"In {meta['label']}, the day-ahead price at {meta['words']} was below zero in {da}; the real-time price was below zero "
+                           f"in {fmt(n['rtm_negative_share_pct'], 2)}% of its 15-minute intervals, {rn}")
+    else:
+        rt = f"{fmt(n['rtm_negative_share_pct'], 2)}% of the real-time 15-minute intervals at {meta['words']} settled below zero, {rn}"
+        out["subtitle"] = (f"In {meta['label']}, {rt}: {fmt(n['rtm_hours_any_negative'], 0)} clock hours held at least one such interval, and in "
+                           f"{fmt(n['rtm_hours_mean_negative'], 0)} the hour's mean was below zero; the day-ahead price was below zero in {da}")
+    return out
+
+
+PY = PY.replace('''print("dam_hours_negative=%d" % (da < 0).sum())
+''', '''print("dam_hours_negative=%d" % (da < 0).sum())
+print("rtm_negative_share_pct=%.4f" % (100.0 * (rt < 0).sum() / len(rt)))      # session 23187
+print("dam_negative_share_pct=%.4f" % (100.0 * (da < 0).sum() / len(da)))
+''', 1)
