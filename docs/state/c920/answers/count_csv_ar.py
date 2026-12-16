@@ -234,13 +234,14 @@ def q829():
 
 
 def q830():
-    s = collections.defaultdict(float); n = collections.Counter()
+    s = collections.defaultdict(float); n = collections.Counter(); mo = collections.defaultdict(float)
     for r in rows("ercot_zone_load_hourly"):
         if r["value"] == "" or r["ts_utc"][:4] not in ("2024", "2025", "2026"):
             continue
         lt = utc(r["ts_utc"]).astimezone(CT)
         if lt.year in (2025, 2026) and lt.month <= 11:
             k = (r["entity"].split(":")[1], lt.year); s[k] += float(r["value"]); n[k] += 1
+            mo[(r["entity"].split(":")[1], lt.year, lt.month)] += float(r["value"])
     zs = sorted({z for z, _ in s})
     for z in zs:
         put("q830", f"{z}_hours_2025", n[(z, 2025)]); put("q830", f"{z}_hours_2026", n[(z, 2026)])
@@ -252,6 +253,11 @@ def q830():
     put("q830", "top_pct", max(zz, key=lambda z: (R2["q830"][f"{z}_change_pct"], z)))
     put("q830", "zones_down", sum(R2["q830"][f"{z}_change_twh"] < 0 for z in zz))
     put("q830", "top_twh_share_of_system_growth_pct", 100 * R2["q830"][f"{R2['q830']['top_twh']}_change_twh"] / R2["q830"]["system_change_twh"])
+    # round Y42 (Y34's charts): each zone's month, 2026 against 2025, Central time
+    for z in zs:
+        for m in range(1, 12):
+            put("q830", f"{z}_m{m:02d}_twh_2025", mo[(z, 2025, m)] / 1e6); put("q830", f"{z}_m{m:02d}_twh_2026", mo[(z, 2026, m)] / 1e6)
+            put("q830", f"{z}_m{m:02d}_change_pct", 100 * (mo[(z, 2026, m)] / mo[(z, 2025, m)] - 1))
 
 
 # ---------------- AR3
@@ -305,11 +311,17 @@ def q833():
             for fu in ("wind", "solar"):
                 put("q833", f"{e}_{fu}_{y}_mwh", sum(v[(e, f"curtailed_{fu}_mwh", d)] for d in ds))
     put("q833", "SPP_wind_change_pct", 100 * (R2["q833"]["SPP_wind_2026_mwh"] / R2["q833"]["SPP_wind_2025_mwh"] - 1))
+    # round Y42 (Y33's charts): each day's wind curtailed, 1 to 15 December, 2025 and 2026
+    for (e, k, d), x in v.items():
+        if e == "SPP" and k == "curtailed_wind_mwh":
+            put("q833", f"SPP_wind_day_{d}", x)
     yrs = {}
     for r in rows("spp_curtailment_daily"):
         if r["entity"] == "spp:SPP" and r["variable"] == "curtailed_wind_mwh" and r["value"] != "" and r["ts_utc"][5:7] == "12" and "01" <= r["ts_utc"][8:10] <= "15":
             yrs[r["ts_utc"][:4]] = yrs.get(r["ts_utc"][:4], 0.0) + float(r["value"])
     put("q833", "years", len(yrs)); put("q833", "top_year", max(yrs, key=lambda y: (yrs[y], y)))
+    for y in yrs:
+        put("q833", f"SPP_wind_1_to_15_dec_{y}_mwh", yrs[y])
     put("q833", "rank_2026", sorted(yrs, key=lambda y: -yrs[y]).index("2026") + 1)
 
 
