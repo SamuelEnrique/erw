@@ -27,6 +27,8 @@ Answered in part, each by name, where the table does not hold what the question 
 - q832: EIA-930's battery series is held for ERCOT, ISO New England, MISO, SPP and the lower 48 only (no California).
   1 to 14 December UTC, the hours held in both years only; discharge is the sum of the positive hours. SPP's series begins
   after December 2025.
+- q834: CAISO's generation rows miss days in 2026 (its curtailment rows do not): the share of output curtailed is taken over
+  the days holding both, each year (round Y42's investors found the share could not be right as first counted).
 - q835: the outage table holds CAISO and SPP: SPP's own footprint (spp:SPP) is compared, its western part (spp:SWPW, from
   April 2026) given apart. 1 to 14 December UTC, each year.
 - q836: the seven ISO grids, balancing-authority level, unscreened hours; the miss is the mean of |forecast less demand| over
@@ -325,8 +327,13 @@ def q834():
             c = sum(v["curtailed_solar_mwh"][d] + v["curtailed_wind_mwh"].get(d, 0.0) for d in ds)
             put("q834", f"curtailed_{span}_{y}_mwh", c)
             if span == "ytd":
-                g = sum(v["solar_generation_mwh"].get(d, 0.0) + v["wind_generation_mwh"].get(d, 0.0) for d in ds)
-                put("q834", f"share_of_output_ytd_{y}_pct", 100 * c / (c + g))
+                # round Y42: 2026's generation rows miss 89 of the days its curtailment holds; the share is taken over the days
+                # that hold both curtailment and generation (solar and wind), each year
+                db = [d for d in ds if d in v["solar_generation_mwh"] and d in v["wind_generation_mwh"] and d in v["curtailed_wind_mwh"]]
+                cb = sum(v["curtailed_solar_mwh"][d] + v["curtailed_wind_mwh"][d] for d in db)
+                g = sum(v["solar_generation_mwh"][d] + v["wind_generation_mwh"][d] for d in db)
+                put("q834", f"days_with_generation_ytd_{y}", len(db))
+                put("q834", f"share_of_output_ytd_{y}_pct", 100 * cb / (cb + g))
     put("q834", "ytd_change_pct", 100 * (R2["q834"]["curtailed_ytd_2026_mwh"] / R2["q834"]["curtailed_ytd_2025_mwh"] - 1))
     put("q834", "dec_share_of_ytd_2026_pct", 100 * R2["q834"]["curtailed_dec_2026_mwh"] / R2["q834"]["curtailed_ytd_2026_mwh"])
 
