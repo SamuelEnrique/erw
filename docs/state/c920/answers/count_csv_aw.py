@@ -20,7 +20,8 @@ Answered in part, each by name:
 - q937: the table gives renewable sources together, no solar: the renewable share of total generation.
 - q938: FERC-714's latest filings (report year 2025), each planning area's winter peak forecast for 2026 against 2030, the areas
   holding both, summed (planning areas do not overlap in the form, but a utility's area and its holding company's may: named).
-- q936, q937, q939: AEO2026's Counterfactual Baseline case (cb2026), the only case of the regional table; prices in the table's dollar year.
+- q936, q937, q939: AEO2026's Counterfactual Baseline case (cb2026), the only case of the regional table; prices in 2025 dollars (the tables also hold
+  a nominal series, given beside it for q936).
 
 Usage: python count_csv_aw.py [--only q921,q925,...]   Writes count_check_aw.txt beside it; exit 1 if any figure differs or is
 missing from route 1. --only counts those questions and keeps the rest from the last run's cache (runs/c920/count_aw_cache.json).
@@ -321,13 +322,15 @@ def q935():
 def aeo(table, region=None):
     v = {}
     for r in rows(table):
-        if r["x_scenario"] == "cb2026" and r["value"] != "" and (region is None or True):
+        if r["x_scenario"] == "cb2026" and r["value"] != "" and r["x_dollar_year"] in ("2025", ""):   # prices in 2025 dollars (the nominal series set aside)
             v[(r.get("x_region", ""), r["node"].split(": ", 1)[-1] if table == "eia_aeo_emm_regions" else r["node"], r["ts_utc"][:4])] = (float(r["value"]), r["x_dollar_year"])
     return v
 
 
 def q936():
     v = aeo("eia_aeo_electricity")
+    nom = {r["ts_utc"][:4]: float(r["value"]) for r in rows("eia_aeo_electricity") if r["x_scenario"] == "cb2026" and r["x_dollar_year"] == "nominal" and r["node"] == "Electricity : End-Use Prices : Residential"}
+    put("q936", "nominal_usd_kwh_2026", nom["2026"]); put("q936", "nominal_usd_kwh_2030", nom["2030"]); put("q936", "nominal_change_2026_2030_pct", pct(nom["2030"], nom["2026"]))
     k = ("0-0", "Electricity : End-Use Prices : Residential")
     vals = {y: v[k + (y,)] for y in ("2025", "2026", "2030", "2035", "2050") if k + (y,) in v}
     for y, (x, dy) in vals.items():
