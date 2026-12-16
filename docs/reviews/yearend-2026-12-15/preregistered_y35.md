@@ -1,4 +1,4 @@
-# Round Y35, registered before any reader answers (chain 920, session 25001, 16 December 2026, 14:21 UTC)
+# Round Y35, registered before any reader answers (chain 920, session 25001, 16 December 2026, 14:20 UTC)
 
 The batch is `batch35.md`: twelve posts. Nine come from Part AK's answers (`docs/state/c920/questions_ak.md`, `answers/q681` to `q700`).
 
