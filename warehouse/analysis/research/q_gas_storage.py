@@ -293,3 +293,51 @@ def card(rows, meta, n):      # noqa: F811
         if n.get("year_before_bcf") is not None and out["subtitle"].startswith("Working gas in"):
             out["subtitle"] = out["subtitle"].replace(" a year before and ", f" a year before ({fmt(n['year_before_bcf'], 0)} Bcf in the week of {n['year_before_week']}) and ", 1)
     return out
+
+
+# chain 910 (session 23201, the seventeenth thirty's se04, a gas buyer's "By how many Bcf did working gas in Lower 48 storage change over
+# October 2025?", refused as a month, not a week). A change over (during, in, across) a month named with its year is read as the change over
+# the report weeks dated in that month: from the last report week dated before the month to the last dated in it, through session 23105's
+# span of weeks. EIA dates each week by its last day, so the first week read can begin in the month before; the card says which weeks
+MONTH_CHANGE_201 = re.compile(rf"\b(?:over|during|in|across|through|for)\s+(?:the\s+month\s+of\s+)?({_MON_167})[\s,]+((?:19|20)\d\d)\b", re.IGNORECASE)
+_compute_201 = compute
+_card_201 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = question or ""
+    m = MONTH_CHANGE_201.search(q)
+    if not m or not CHANGE.search(q.lower()) or EDGE_167.search(q) or re.search(r"\bweeks?\b", q, re.IGNORECASE):
+        return _compute_201(in_dir, question)
+    month, year = m.group(1).lower(), m.group(2)
+    key = f"{year}-{MONTHS.index(month) + 1:02d}"
+    ent, region = region_of(question)
+    d = read_table("eia_gas_storage_weekly", in_dir, keep=lambda c: (c["entity"] == ent) & (c["variable"] == "working_gas"))
+    held = sorted(set(d["ts_utc"].str[:10]))
+    weeks = [w for w in held if w[:7] == key]
+    if not weeks:
+        raise NoData(f"no report week dated in {month.title()} {year} is held")
+    after = [w for w in held if w[:7] > key]
+    if not after and (pd.Timestamp(weeks[-1]) + pd.Timedelta(days=7)).strftime("%Y-%m") == key:
+        raise NoData(f"{month.title()} {year} is not over in the table: its last report week held is {weeks[-1]}, and another week dated in it is to come")
+    before = [w for w in held if w < key]
+    if not before or (pd.Timestamp(weeks[0]) - pd.Timedelta(days=7)).strftime("%Y-%m-%d") != before[-1]:
+        raise NoData(f"the report week before {weeks[0]} is not held, so the change over {month.title()} {year} is not given")
+    k = len(weeks)
+    rows, meta = _compute_201(in_dir, q[:m.start()] + f" over {k} report weeks to the last week of {month} {year} " + q[m.end():])
+    meta["month_change"] = (f"{month.title()} {year}", k, weeks[0], before[-1])
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_201(rows, meta, n)
+    if not meta.get("month_change"):
+        return out
+    label, k, first, start = meta["month_change"]
+    out["subtitle"] = out["subtitle"].replace(f"Over the {k} report weeks to {n['latest_week']}",
+                                              f"Over {label} (the {k} report weeks dated in it, to {n['latest_week']})", 1).replace(
+        "; in the latest week alone,", "; in its last week alone,", 1)
+    out["why"] += (f" {label} is read as the {k} report weeks dated in it, the first ending {first} and the last {n['latest_week']}: the change is "
+                   f"the level of the last less that of the week before the first ({start}). EIA dates each week by its last day, so the first "
+                   "week read began in the days before it.")
+    return out
