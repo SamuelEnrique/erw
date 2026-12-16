@@ -1153,3 +1153,66 @@ The questions are in `questions_r.md`, committed before any table was opened for
 - **Failed the panel:** q306 (homes with gas were a smaller share of homes in 2024 than in 2014, so "not leaving" misleads), q320 (the ratio), q301 and q319 (no reader stopped).
 - **For everyone if Samuel wants it, no film:** q315 (the US against Russia in gas).
 - **Not sent to the panel:** q302 and q312 (for the trade), q303 (by the day), q304 (three summers), q307, q308, q311, q313, q314, q316 and q317 (kept for Samuel or the trade).
+
+## Part S: the 20 answers (q321 to q340)
+
+The questions are in `questions_s.md`, committed before any table was opened for them. Route 1 is `answers/build_s.py` (its body `runs/c920/body_s.py`); its `read()` refuses any table whose ERW verdict in `docs/licenses.md` is not public. Route 2 is `count_csv_s.py`, which recounted 87 figures with the csv module alone; 0 differ. The panel's round is `docs/reviews/yearend-2026-12-15/round_y17.md`.
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y17) |
+|---|---|---|---|---|---|---|---|---|---|
+| q321 | the biggest jump of 2026: Sunday 28 to Monday 29 June, +10.4%, 4.0 times the average day-to-day change | y | part | part | n | y | n | no: a Sunday to a Monday, the week as much as the weather | |
+| q322 | last winter's busiest day (27 January 2026, 14.50 million MWh) ranks 2 of 7 winters; winter 2025's 15.15 | y | part | part | n | y | y | no: for the trade | |
+| q323 | the sun never beat coal across the lower 48 on a whole day held (151 of 2026's days, 285 of 2025's); its best day 73% | part | part | y | n | y | n | no: for the trade; days held only, big solar farms only | |
+| q324 | Americans used 20.74 million barrels a day of oil and other liquids in 2025, 0.3% under 2005, the most since 1973 | y | part | y | y | y | y | yes | T4: for the trade (every professional, three pass-ons); the liquids include feedstock gas liquids (true): gasoline 4.2% under its 2018 peak |
+| q325 | December's asphalt 56% under August's, 2017 to 2025 | y | y | n | y | y | y | yes | T7: dead (no reader stopped) |
+| q326 | 2.4 of a customer's 4.5 hours without power in 2025 (53%) fell on major event days; Nebraska 84% | y | part | part | y | y | y | yes | T6: dead (no reader stopped) |
+| q327 | a customer lost power 1.3 times in 2025; Hawaii 3.5, West Virginia 3.1; DC 0.3 | y | y | part | y | y | part | yes | T12: dead; one year is luck (true: Hawaii 1.2 to 1.9 from 2015 to 2020, 3.5 to 4.4 from 2023) |
+| q328 | a co-op customer was without power 5.8 hours in 2025, an investor-owned utility's 4.4; on ordinary days longer in every year 2015 to 2025 | y | y | y | y | y | y | yes | T3: **survives R0, R4 3 of 3, all nine stopped**; density (all nine): the tables hold none; Michigan one storm (true): mended |
+| q329 | at least 1,449 companies sold power to homes in 2025; 65 of those held served under 1,000 homes | part | part | y | n | y | n | no: a floor, EIA's imputed small utilities not held | |
+| q330 | homes of Douglas County PUD (WA) bought 27.6 MWh each in 2025, Bear Valley (CA) 3.6 | y | y | part | y | y | n | yes | T11: dead: vacation cabins and electric heat (every reader who stopped); the tables cannot explain the extremes |
+| q331 | factories bought 0.4% more power January to September 2026; Oregon +30% | part | part | y | n | y | y | no: which buyers are new is not held | |
+| q332 | refused in part: the pipelines' own gas is not held apart; fields, plants, pipelines and vehicles together 3.39 Tcf in 2025, 10.1% of the total | part | n | n | n | part | n | no: refused in part | |
+| q333 | summer burned 74% of winter's gas in 2025, 69% in 2010; the most 80% in 2023 | y | part | part | n | y | n | no: kept for Samuel | |
+| q334 | France got 67% of its power from nuclear in 2024; the US 18%, rank 18 of 31 | y | part | n | n | y | n | no: told widely | |
+| q335 | the US used 20.5 million barrels a day in 2024, 1.25 times China's; 3.0 times in 2005 | y | y | y | n | y | n | yes | T8: dead (no reader stopped) |
+| q336 | China's power use grew 4,284 million MWh from 2015 to 2024, 15 times the US's growth | y | part | part | n | y | n | no: told widely | |
+| q337 | homes paid 18.19 cents a kWh January to September 2026, +6.1% on 2025; fourth-largest rise of those months since 2002; 48 of 49 states | y | y | y | y | y | y | yes | T10: **survives R0, R4 3 of 3, all nine stopped, six pass-ons**; nine months, inflation, the states (true): mended |
+| q338 | 27 GW of 1,428 GW stood idle in October 2026 (1.9%): standby 8.9, out of service 17.7 | y | part | y | n | y | n | no: for the trade | |
+| q339 | the home price rose from December to January in only 8 of 25 years | y | y | y | y | part | y | yes | T1: dead: revenue per kWh is not a tariff (four professionals, true); "the middle year" (every outsider) |
+| q340 | a weekend day used 6.9% less than a weekday in 2019, 5.8% in 2025, 5.0% in 2024: not steady | y | y | y | y | part | n | no: the gap is not steady from year to year | |
+
+## The findings kept from Part S: two, filmed, and one for the trade
+
+**S1. What American homes pay for a kilowatt-hour rose 6.1% in 2026, and in 48 of the 49 states held (q337, mended on the months, inflation and the states).**
+- **Finding:** From January to September 2026 American homes paid 18.19 cents a kWh, 6.1% more than in the same months of 2025 (17.14). Set like with like, January to September against January to September, it is the fourth-largest rise since 2002, after 2006 (+11.3%), 2022 (+9.9%) and 2023 (+7.0%); in dollars of each year. The price rose in 48 of the 49 states held: Ohio +12.7%, DC +16.4%, Hawaii +15.6%; Connecticut the only fall (-9.2%); the middle state +6.9%.
+- **The one number:** +6.1%.
+- **Why now:** the turn of the year and the first winter bills.
+- **Source line:** "Source: EIA (Form EIA-861M) via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Homes, January to September, each month weighted by its sales. Dollars of each year, not adjusted for inflation."
+- **Be careful about:**
+  - Nine months: rank only against the same nine months of other years (five readers named it).
+  - Not adjusted for inflation: no table of the warehouse holds a price index (all six professionals). Lead with percent, not cents.
+  - The price is revenue over sales, every charge included, not a tariff.
+  - Colorado and New Mexico lack a month and are grey.
+- **Readers:** round Y17, T10: survived R0 (the twelfth of the chain) and R4 3 of 3; all nine readers stopped; six pass-ons, the most of any candidate ("to our utilities team, as context for affordability backlash and rate-case risk", I d1; "to coworkers in the break room", O d2).
+- **Stills and films:** `price_run` (each year, January to September, cents) and `price_map` (each state's change); `price_level_map` (stills only: each state's cents, January to September 2026).
+- **The map.** Measures proposed: (1) each state's change, percent; (2) the same in cents; (3) each state's price in 2026. Measures 1 and 3 are drawn.
+
+**S2. On ordinary days a co-op customer is without power longer than an investor-owned utility's customer, every year from 2015 to 2025 (q328, mended).**
+- **Finding:** With the major event days left out, a co-op customer was without power for longer than an investor-owned utility's customer in every year from 2015 to 2025: 2.3 to 3.1 hours a year against 1.9 to 2.2 (2.7 against 2.1 in 2025). With the storms counted, the order changes: co-op customers had fewer hours in 2019, 2020 and 2024 (2024: 11.5 against 12.0). In 2025, on ordinary days, co-op customers had the longer hours in 22 of the 37 states with both.
+- **The one number:** 11 years of 11.
+- **Why now:** winter storms, and the co-ops' annual meetings.
+- **Source line:** "Source: EIA (Form EIA-861, reliability) via ERW (eia861_utility_reliability). SAIDI (IEEE 1366): a customer's hours without power in a year, each utility weighted by its customers. Ordinary days: major event days left out."
+- **Be careful about:**
+  - Density: co-ops serve the country with long lines (all nine readers). The tables hold no line length or customer density; the post makes no claim that ownership causes it.
+  - Hours a customer (SAIDI), not the time to restore one outage: "were without power for", never "waited" (E d3).
+  - Michigan's 40.8 hours in 2025 were 36.4 hours of major event days: left out.
+  - Only utilities that report IEEE figures; all customers, not homes alone.
+- **Readers:** round Y17, T3: survived R0 (the thirteenth of the chain) and R4 3 of 3; all nine readers stopped; no pass-ons.
+- **Stills and films:** `coopout_run` (both lines, ordinary days, 2015 to 2025, the 2024 storms in the end words) and `coopout_map` (each state, ordinary days, 2025); `coopout_storm_map` (stills only: with the storms, 25 of 37).
+- **The map.** Measures proposed: (1) co-op minus investor-owned hours, ordinary days; (2) the same with the storms; (3) the ratio. Measures 1 and 2 are drawn.
+
+**S3 (for the trade). The country's oil use near its record (q324).** Oil and other liquids 20.74 million barrels a day in 2025, 0.3% under 2005 (20.80); January to July 2026 level with 2025. Every professional stopped, three pass-ons. **Be careful about:** the liquids include gas liquids used as chemical feedstock and biofuels (1,253 thousand barrels a day in 2024, 270 in 2005); motor gasoline peaked in 2018 (9,329) and was 4.2% under it in 2025 (8,935). Lead with both.
+
+**Dead in Part S.**
+- **Failed the panel:** q339 (revenue per kWh is not a tariff), q330 (the extremes cannot be explained from the tables), q327 (one year), q325, q326 and q335 (no reader stopped).
+- **Not sent to the panel:** q322, q323 and q338 (for the trade), q321 (the week), q329 (a floor), q331 (which buyers), q332 (refused in part), q333, q334, q336 and q340 (kept for Samuel or the trade).
