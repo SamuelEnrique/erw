@@ -1,4 +1,4 @@
-# Round Y38: nine readers on Part AN's candidates (chain 920, session 25001, 16 December 2026, about 17:45 UTC)
+# Round Y38: nine readers on Part AN's candidates (chain 920, session 25001, 16 December 2026, about 17:40 UTC)
 
 **None is kept.** No candidate survives R0: no outsider stopped for any candidate but T6 (hours below freezing) and T10 (the metro areas), and R4 alone keeps nothing. T1 (Elliott) was stopped for by every engineer and two investors but passed on by one reader only; T11 (the storage queue) by every investor and no engineer.
 
