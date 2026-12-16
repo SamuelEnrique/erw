@@ -159,6 +159,30 @@
    "anchor": "center",
    "tone": "ink",
    "mended": true
+  },
+  {
+   "i": 1,
+   "text": [
+    "Lowest case:",
+    "+27%"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  },
+  {
+   "i": 9,
+   "text": [
+    "Highest case:",
+    "+51%"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
   }
  ]
 }

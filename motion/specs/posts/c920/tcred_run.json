@@ -137,6 +137,18 @@
    "tone": "ink",
    "mended": true,
    "series": 0
+  },
+  {
+   "i": 6,
+   "text": [
+    "2021: $5.0 bn"
+   ],
+   "dx": 0,
+   "dy": -120,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
   }
  ]
 }

@@ -114,6 +114,18 @@
    "anchor": "center",
    "tone": "ink",
    "mended": true
+  },
+  {
+   "i": 1,
+   "text": [
+    "Oklahoma:",
+    "2,764, then 28"
+   ],
+   "dx": 0,
+   "dy": -300,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
   }
  ]
 }

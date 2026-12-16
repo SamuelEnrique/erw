@@ -120,6 +120,18 @@
    "anchor": "center",
    "tone": "ink",
    "mended": true
+  },
+  {
+   "i": 2,
+   "text": [
+    "2026: +2.16 C,",
+    "the most since 1950"
+   ],
+   "dx": 0,
+   "dy": -110,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
   }
  ]
 }

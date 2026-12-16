@@ -117,6 +117,30 @@
    "tone": "ink",
    "mended": true,
    "series": 0
+  },
+  {
+   "i": 2,
+   "text": [
+    "2024: $6.40"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 3,
+   "text": [
+    "2025: $2.79"
+   ],
+   "dx": 0,
+   "dy": -110,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
   }
  ]
 }

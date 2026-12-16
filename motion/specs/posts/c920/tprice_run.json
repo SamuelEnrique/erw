@@ -156,6 +156,18 @@
    "tone": "ink",
    "mended": true,
    "series": 0
+  },
+  {
+   "i": 3,
+   "text": [
+    "2018: 4.2%"
+   ],
+   "dx": 0,
+   "dy": -110,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
   }
  ]
 }

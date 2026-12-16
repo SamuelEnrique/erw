@@ -98,6 +98,18 @@
    "anchor": "center",
    "tone": "ink",
    "mended": true
+  },
+  {
+   "i": 1,
+   "text": [
+    "2015: $51,",
+    "60 contracts"
+   ],
+   "dx": 0,
+   "dy": -200,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
   }
  ]
 }

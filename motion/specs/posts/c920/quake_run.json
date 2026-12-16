@@ -216,16 +216,26 @@
   {
    "i": 11,
    "text": [
-    "2021:",
-    "Texas 327,",
-    "Oklahoma 117"
+    "2021: Texas 327"
    ],
    "dx": 0,
-   "dy": -200,
+   "dy": -70,
    "anchor": "center",
    "tone": "ink",
    "mended": true,
    "series": 1
+  },
+  {
+   "i": 8,
+   "text": [
+    "2018: Oklahoma 572"
+   ],
+   "dx": 0,
+   "dy": -110,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
   }
  ]
 }

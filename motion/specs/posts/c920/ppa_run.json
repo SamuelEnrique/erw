@@ -162,6 +162,18 @@
    "tone": "ink",
    "mended": true,
    "series": 0
+  },
+  {
+   "i": 3,
+   "text": [
+    "2015: $51"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
   }
  ]
 }

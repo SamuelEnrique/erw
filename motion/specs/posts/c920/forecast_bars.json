@@ -108,6 +108,18 @@
    "anchor": "center",
    "tone": "ink",
    "mended": true
+  },
+  {
+   "i": 2,
+   "text": [
+    "Texas's grid, PJM",
+    "and MISO left out"
+   ],
+   "dx": 0,
+   "dy": -290,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
   }
  ]
 }

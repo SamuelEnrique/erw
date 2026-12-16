@@ -82,13 +82,25 @@
  "frames": 300,
  "notes": [
   {
-   "i": 3,
+   "i": 2,
    "text": [
-    "Approved: 8.9 GW;",
-    "drawn at once: 3.7 GW"
+    "Approved:",
+    "8.9 GW"
    ],
-   "dx": -60,
-   "dy": -250,
+   "dx": 0,
+   "dy": -300,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  },
+  {
+   "i": 2,
+   "text": [
+    "Drawn at once:",
+    "3.7 GW"
+   ],
+   "dx": 200,
+   "dy": -200,
    "anchor": "center",
    "tone": "ink",
    "mended": true

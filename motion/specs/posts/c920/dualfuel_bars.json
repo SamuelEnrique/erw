@@ -102,6 +102,18 @@
    "anchor": "center",
    "tone": "ink",
    "mended": true
+  },
+  {
+   "i": 0,
+   "text": [
+    "Cannot switch",
+    "to oil: 15 GW"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
   }
  ]
 }

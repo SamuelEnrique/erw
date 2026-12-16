@@ -77,13 +77,25 @@
  "frames": 300,
  "notes": [
   {
-   "i": 2,
+   "i": 1,
    "text": [
     "The least of",
     "58 years held"
    ],
+   "dx": 190,
+   "dy": -40,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  },
+  {
+   "i": 1,
+   "text": [
+    "2025: 396,",
+    "against 785 in 1970"
+   ],
    "dx": 0,
-   "dy": -160,
+   "dy": -170,
    "anchor": "center",
    "tone": "ink",
    "mended": true
