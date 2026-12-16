@@ -1019,3 +1019,72 @@ The questions are in `questions_p.md`, committed before any table was opened for
 **Dead in Part P.**
 - **Failed the panel:** q261 (Christmas week), q266 (states over 20 cents) and q280 (one kind over half): no outsider stopped for any of them, and no one would pass any on.
 - **Not sent to the panel:** q262 (no pattern), q264 (incomplete days), q265 (a trader's spread), q269 (told in Part M), q271 (too few years held), q272 (told widely), q274 (a mixed per-person figure), q278 (told in Part K), and q275 (drawn in P2); q273 refused.
+
+## Part Q: the 20 answers (q281 to q300)
+
+The questions are in `questions_q.md`, committed before any table was opened for them; a note added after says q293 repeats q89 and q106. Route 1 is `answers/build_q.py` (its body `runs/c920/body_q.py`); its `read()` refuses any table whose ERW verdict in `docs/licenses.md` is not public. Route 2 is `count_csv_q.py`, which recounted 161 figures with the csv module alone, and 166 after q290 and q297 added the share of homes with gas and a business account's use; 0 differ each time. All 20 answered. The six tests were scored by the editor when the batch was chosen and are written down here after the round (`round_y15.md`).
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y15) |
+|---|---|---|---|---|---|---|---|---|---|
+| q281 | 3.9 GW at 10 plants set to close in December 2026 (coal 2.6, gas 1.3), against 2.2 GW closed January to October; December a median 17% of a year's closures, 2012 to 2025 | part | n | part | n | y | y | yes | T10: for the trade (five professionals, no pass-on); plans against actuals (true) |
+| q282 | 47.0 GW switched on January to October 2026; 31.4 GW due in November and December (31.1 under construction), 40% of the year if it all comes | part | n | part | n | y | y | yes | T1: for the trade (four professionals); the year-end rush is usual (true: 25% to 43% each year) |
+| q283 | 6.0 GW planned for January 2027 against 4.0 GW switched on in January 2026; offshore wind 2.6 | part | n | n | n | y | y | no: led by Y14's offshore wind farm | |
+| q284 | capacity factors 2025: nuclear 91%, combined-cycle gas 59%, coal 49%, wind 34%, solar 24%, gas peakers 14% | y | part | part | n | y | n | no: told widely; for the trade | |
+| q285 | grid batteries for each resident: Arizona 902 watts, New Mexico 711, Nevada 641; Texas 19.6 GW and California 16.3 in all; the US 165 | part | part | y | n | y | n | yes | T3: for the trade (every engineer); the outsider could not say (two draws) |
+| q286 | homes' accounts January to September 2026 against 2020: Idaho +16.1%, the US +6.4% (8.8 million); Texas +1.4 million | y | part | part | y | y | n | no: kept for Samuel; accounts are not people | |
+| q287 | Florida Power & Light bills 5.34 million homes, 3.7% of the country's; the ten largest of 1,227 utilities bill 23% | y | part | part | y | y | n | no: trivia; a holding company counts its utilities apart | |
+| q288 | 8.2 million homes buy from a retail supplier, 5.7 million through a town's aggregator; supplier homes paid more in 13 of 14 states (23.2 cents against 21.1) | y | y | y | y | part | n | no: averages, not offers; for the trade | |
+| q289 | co-op homes 14.1 cents, town utilities' 14.1, investor-owned 17.8; within states co-ops lower in 29 of 43, the middle gap 0.7 cents | y | y | y | y | part | n | yes | T12: for the trade (every engineer, one pass-on); the national gap is geography (true) |
+| q290 | January 2026: a home with gas paid $184 for it, the average home $175 for electricity; gas the bigger in 24 states and DC (MA $402 against $223) | y | y | y | y | y | y | yes | T4: **R4 3 of 3 on the outsider**, one pass-on; the base (all nine, true), mended |
+| q291 | homes bought less electricity than the year before in 9 of 24 years; the last and largest fall 2023 (-3.9%) | y | part | part | y | y | n | no: weather years | |
+| q292 | the oil companies' crude 425 million barrels against the reserve's 267; the reserve last held more in September 2022 | y | part | part | n | y | n | no: the reserve of Y8 and Y9 again | |
+| q293 | regular gasoline 2026: West Coast $4.99, Gulf Coast $3.40, $1.59 a gallon apart | y | y | n | y | y | n | no: repeats q89 and q106 | |
+| q294 | Texas pumped 29% of the country's marketed gas, January to July 2026; Pennsylvania 17%, New Mexico 10% | part | n | n | n | y | n | no: well known | |
+| q295 | the dams make the most in May (27.1 million MWh in an average May), the least in October (17.1) | y | part | part | n | y | n | no: little moves | |
+| q296 | Texas made 13.6% of America's electricity in 2025 with 9.3% of its people; California 4.6% with 11.5% | y | y | part | n | y | n | yes | T6: dead (no reader stopped) |
+| q297 | homes paid more for a kWh than businesses in all 50 states and DC in 2025: 17.2 cents against 13.4; a business account used 7.3 times a home's | y | y | y | y | y | part | yes | T7: **R4 3 of 3 on the outsider**, two pass-ons; no reason given (all nine): the use added |
+| q298 | a home's electricity came with 3.7 tons of CO2 in 2024; West Virginia 10.7, Vermont 0.0 | y | y | y | y | y | n | no: a state's own plants, not the power it buys (Vermont 0.0 would mislead) | |
+| q299 | 2026's busiest day (2 July, 15.29 million MWh) 0.4% short of 29 July 2025 | part | n | y | n | y | y | yes | T8: dead: the year's average day grew 3.1%, so its point misleads |
+| q300 | the first working day of the year used a median 8% more than New Year's Day and 5% less than an ordinary January weekday, 2019 to 2026 | y | y | n | y | y | y | yes | T11: dead (no reader stopped) |
+
+## The findings kept from Part Q: two, filmed, and four for the trade
+
+**Q1. The January gas bill against the electricity bill (q290, mended on the base).**
+- **Finding:** In January 2026 the 74 million American homes with gas, about half of all homes, paid about $184 each for it. The average home's electricity bill that month was $175. In 24 states and DC the gas bill was the bigger one: Ohio $201 against $195, Massachusetts $402 against $223. In Texas it went the other way, $144 against $170.
+- **The one number:** $184.
+- **Why now:** the January bills arrive in the first weeks of the new year.
+- **Source line:** "Source: EIA via ERW (eia_gas_consumption_state_monthly, eia_gas_prices_state_monthly, eia_gas_consumers_state_annual, eia_retail_sales_monthly, eia_retail_electricity_prices), January 2026. Gas: a home with gas (customers of 2024). Electricity: the average home."
+- **Be careful about:**
+  - The two bills are of two groups: the gas bill of a home with gas, the electricity bill of the average home, those heated by electricity among them. The tables do not hold the electricity bill of gas homes alone (all nine readers). Never "a home pays more for gas than for electricity".
+  - Gas customers are 2024's, the newest year held: a state whose gas customers grew since then is overstated a little.
+  - Florida, Louisiana and New Mexico have no January gas price and are left out.
+  - January 2026 is last January: the post says so.
+- **Readers:** round Y15, T4, R4 3 of 3 on the outsider ("I'll expect January's gas bill to be the big one and budget for it", O d2); one pass-on, to "coworkers in the break room complaining about heating bills" (O d2); no professional stopped but one engineer (E d3).
+- **Stills and films:** `gbill_bars` (the US, Ohio and Massachusetts, electricity and gas) and `gbill_gap_map` (gas minus electricity, by state; Massachusetts +$179, Hawaii -$117); `gbill_map` (stills only: the January gas bill, Massachusetts $402).
+- **The map.** Measures proposed: (1) gas minus electricity, dollars; (2) the gas bill alone; (3) gas as a share of the two bills. Measures 1 and 2 are drawn.
+
+**Q2. Homes pay more for a kilowatt-hour than businesses, in every state (q297).**
+- **Finding:** In 2025 homes paid more for a kilowatt-hour of electricity than shops, offices, schools and hospitals in all 50 states and DC: 17.2 cents against 13.4 across the US; Ohio 16.9 against 11.6, Massachusetts 30.4 against 23.1. The average business account used 7.3 times as much electricity as a home (77 MWh a year against 10.5).
+- **The one number:** 17.2 against 13.4.
+- **Why now:** the year's bills are added up at the turn of the year.
+- **Source line:** "Source: EIA via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices), 2025. Revenue over kWh, every charge inside it. Businesses: shops, offices, schools, hospitals; factories not counted."
+- **Be careful about:**
+  - The tables give no cost of serving each: never say why as a figure. The use is what they hold (all nine readers asked why).
+  - Every charge is inside the price, demand and fixed charges included (E d2 thought them left out).
+  - Commercial is not industry: factories are not counted.
+  - It is near q224 (homes against factories, not sent in Part N as a known gap). What is new here is "every state" and the business sector.
+- **Readers:** round Y15, T7, R4 3 of 3 on the outsider; two pass-ons ("a coworker at school, as a 'did you know we pay more than they do'", O d2); no professional stopped ("that's how cost-of-service ratemaking works", E d3).
+- **Stills and films:** `hvb_bars` and `hvb_gap_map` (home minus business, cents: Tennessee +0.3, Massachusetts +7.3); `hvb_pct_map` (stills only: percent, Texas +80%).
+- **The map.** Measures proposed: (1) home minus business, cents; (2) home over business, percent; (3) the home price alone. Measures 1 and 2 are drawn.
+
+**Q3 (for the trade). 2026's retirements were low (q281).** 2.2 GW closed from January to October 2026, after 17.3 GW in 2023, 11.5 in 2024 and 5.7 in 2025; owners planned 3.9 GW more for December (coal 2.6, gas 1.3). Five professionals stopped ("the low 2.2 GW to October is the real story", E d2). **Be careful about:** December's figure is plans from one vintage (October 2026); no table holds emergency orders; lead with what closed.
+
+**Q4 (for the trade). The year-end rush of new plants (q282).** 31.4 GW was planned for November and December 2026, 31.1 under construction, against 47.0 GW switched on to October. November and December took 25% to 43% of each year's new capacity from 2015 to 2025, so 40% would be at the top of the usual. **Be careful about:** owners' plans; as of October.
+
+**Q5 (for the trade). Grid batteries by state (q285).** Texas 19.6 GW and California 16.3 GW running; per resident Arizona leads (902 watts). Every engineer stopped. **Be careful about:** utility-scale units only (1 MW and over); GW, not watts per resident, for the trade; MW is power, not hours.
+
+**Q6 (for the trade). Co-ops against investor-owned utilities, state by state (q289).** Co-op homes paid less in 29 of the 43 states with both; the middle state's gap 0.7 cents, against 3.7 cents nationally. Every engineer stopped, one pass-on. **Be careful about:** lead with the state-by-state gap; the national averages are geography.
+
+**Dead in Part Q.**
+- **Failed the panel:** q299 (its point, no growth, is the opposite of the year's average day, +3.1%), q296 and q300 (no reader stopped).
+- **Not sent to the panel:** q293 (a repeat), q292 (the reserve again), q283 (Y14's wind farm), q298 (a state's own plants), q294, q295 and q291 (little moves), q284, q286, q287 and q288 (kept for Samuel or the trade).
