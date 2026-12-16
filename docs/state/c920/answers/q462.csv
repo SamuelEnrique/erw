@@ -1,5 +1,5 @@
 # Chain 920, q462: How much oil do power plants burn in the coldest month, against summer?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:12:49Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:14:25Z
 # Careful: EIA-923, each plant's monthly fuel burned for electricity (TBtu) and net generation (MWh), 2025 (the only year held): petroleum liquids (distillate, residual, jet fuel, kerosene, waste oil; petroleum coke left out), the country and the plants of ISO New England's balancing authority. The coldest month is not measured here: January is named as the month. All net generation of each month (every fuel) is summed for the share.
 # eia923_plant_fuel_monthly: Retrieved: 20261023T063207Z (UTC) by warehouse/connectors/eia923_monthly.py
 # eia923_plant_fuel_monthly: Source: eia:eia923:monthly U.S. Energy Information Administration, Form EIA-923, Schedules 2, 3, 4 and 5, page 1, https://www.eia.gov/electricity/data/eia923/

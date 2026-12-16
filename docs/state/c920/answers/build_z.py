@@ -142,13 +142,17 @@ def main():
                 ks.append("switch_neither")
             if r.x_time_to_switch_from_gas_to_oil == "1H":
                 ks.append("switch_1h")
+        if r.x_switch_between_oil_and_natural_gas == "Y":
+            ks.append(f"switch_st_{r.x_state}")
         if r.x_state in NE:
-            ks += [k + "_ne" for k in ks]
+            ks += [k + "_ne" for k in ks if k in ("gas", "switch", "switch_1h")]
         for k in ks:
             rows.append(row(T3, r.entity_id, "capacity_mw", "", cap, k, f"{r.name}, {r.x_state}"))
     spec = []
     for k in ("gas", "switch", "switch_1h", "gas_ne", "switch_ne", "switch_1h_ne", "switch_air", "switch_storage", "switch_neither"):
         spec += [["count", f"n_{k}", k], ["sum", f"mw_{k}", k]]
+    for k in sorted({x["role"] for x in rows if x["role"].startswith("switch_st_")}):
+        spec.append(["sum", f"mw_{k}", k])
     spec += [["share", "switch_share", "mw_switch", "mw_gas"], ["share", "switch_1h_share", "mw_switch_1h", "mw_gas"]]
     f = answer("q463", "How many of the country's gas power plants can switch to oil when gas runs short?", "", spec, rows, [T3],
                "EIA-860, data year 2025, the multifuel schedule: operating generators whose first fuel is natural gas, their nameplate MW, those that report they can switch between "
@@ -349,7 +353,7 @@ def main():
                "year 2025): the areas that forecast both 2026 and 2030; the filing five years before (due 1 June 2021): those that forecast both 2021 and 2025. Each area's own peak is "
                "summed: areas peak at different hours, so the sum is not the country's peak.")
     assert f["growth_2026"] > 3 * f["growth_2021"]
-    g = A["q471"]["figures"]; g.update(g71)
+    g = A["q471"]["figures"]; g.update(g71); rows71 = []
     # added after round Y24: the areas that forecast both years in both filings; and those without ERCOT, PJM and MISO
     BO = None
     W = {}
@@ -363,7 +367,14 @@ def main():
         g[f"both_growth_{v}"] = float(w[b].sum() / w[a].sum() * 100 - 100)
         w3 = w.drop([e for e in ("ferc714:58", "ferc714:119", "ferc714:203") if e in w.index])
         g[f"both_ex3_growth_{v}"] = float(w3[b].sum() / w3[a].sum() * 100 - 100)
+        xb = fp[(fp.vintage.str[:4] == v) & fp.entity.isin(BO)]
+        for k_ in range(5):
+            yy = str(int(a) + k_); xy = xb[xb.ts_utc.str[:4] == yy]
+            g[f"both_sum_{v}_{k_ + 1}"] = float(xy.value.sum()); g[f"both_n_{v}_{k_ + 1}"] = int(len(xy))
+            for r in xy.itertuples():
+                rows71.append(row(T11, r.entity, r.variable, r.ts_utc, r.value, f"bo{v}_{k_ + 1}", f"filed {r.vintage[:10]}, forecast for {yy}, an area in both filings"))
     g["big3_share_2026"] = g["big3_rise_2026"] / (f["fifth_2026"] - f["first_2026"]) * 100
+    rows.extend(rows71)  # the chart's rows, written to q471.csv with the rest (no figure of the spec reads them)
     A["q471"]["sentence"] = (f"Much more than five years ago: in their 2025 filings, {f['areas_2026']:.0f} planning areas forecast their summer peaks to grow {f['growth_2026']:.0f}% from 2026 to 2030 "
                              f"(summed, {f['first_2026'] / 1e3:,.0f} GW to {f['fifth_2026'] / 1e3:,.0f} GW); in their 2020 filings, {f['areas_2021']:.0f} areas forecast {f['growth_2021']:.1f}% from 2021 to 2025. "
                              f"ERCOT, PJM and MISO make {g['big3_share_2026']:.0f}% of the new rise; the median area forecasts {g['median_area_growth_2026']:.1f}%, against {g['median_area_growth_2021']:.1f}%.")

@@ -1,5 +1,5 @@
 # Chain 920, q475: Which part of the economy puts out the most greenhouse gas now, transport or power, against 2005?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:12:50Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:14:26Z
 # Careful: EPA's Inventory of U.S. Greenhouse Gas Emissions and Sinks, 1990 to 2022 (April 2024), Table 2-10: direct emissions by economic sector (tCO2e), 2005 and 2022 (the newest held). Direct: power's emissions stay with power, not with the homes and firms that use the electricity. 2023 to 2026 are not held.
 # epa_ghg_inventory_annual: Retrieved: 20261023T233011Z (UTC) by warehouse/connectors/epa_ghg_inventory.py; the zip retrieved 2026-10-23T23:21:15Z
 # epa_ghg_inventory_annual: Source: epa:ghg_inventory_1990_2022 EPA, Inventory of U.S. Greenhouse Gas Emissions and Sinks: 1990-2022, https://www.epa.gov/ghgemissions/inventory-us-greenhouse-gas-emissions-and-sinks-1990-2022
