@@ -230,6 +230,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 07:02 **Landing V landed:** merge `e38008c16` (run 49735070087, checks passed 06:56), Vercel success 07:01:37; after snapshot c900-after-land26 against c900-before-land26: 29 pages, 0 differences (expected). C920-17 marked landed on `wip/c900-land27` (landing W, cut from V's merge, pushed only as a wip branch). `erw-land3` removed again (its logs copied to `runs/c900/land3_aside/logs/`); the next landing cuts a fresh worktree from `wip/c900-land27`.
 - 07:06 No row waiting on the four branches; the data lock is free; GitHub's daily run is due at 14:00 UTC.
 - 07:36 No row waiting; the data lock is free.
+- 08:06 No row waiting. Window 910 is checking C910-52 (its notes of 04:05); chain 920 works on its next part; chain 930 quiet since 20:05; chain 925 has not yet read `wip/c925-extract`. Drive C 4.1 GB free.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
