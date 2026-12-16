@@ -75,13 +75,18 @@ def main():
         keys = ["gas"]
         if r["x_switch_between_oil_and_natural_gas"] == "Y":
             keys.append("switch")
+            # added after the check before round Y24: the switchers that report air permit or oil storage limits
+            if r["x_air_permit_limits"] == "Y":
+                keys.append("switch_air")
+            if r["x_storage_limits"] == "Y":
+                keys.append("switch_storage")
             if r["x_time_to_switch_from_gas_to_oil"] == "1H":
                 keys.append("switch_1h")
         if r["x_state"] in NE:
             keys += [k + "_ne" for k in keys]
         for k in keys:
             c[k] += 1; mw[k] += cap
-    for k in ("gas", "switch", "switch_1h", "gas_ne", "switch_ne", "switch_1h_ne"):
+    for k in ("gas", "switch", "switch_1h", "gas_ne", "switch_ne", "switch_1h_ne", "switch_air", "switch_storage"):
         put("q463", f"n_{k}", c[k]); put("q463", f"mw_{k}", mw[k])
 
     # q464: SPP's generation on outage (entity spp:SPP, outage_mw_total), the hourly mean and the most of an hour: winter
