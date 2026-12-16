@@ -84,12 +84,17 @@ def main():
                 keys.append("switch_neither")
             if r["x_time_to_switch_from_gas_to_oil"] == "1H":
                 keys.append("switch_1h")
+        if r["x_switch_between_oil_and_natural_gas"] == "Y":
+            # for the kept line's map: the switchers' MW by state
+            keys.append(f"switch_st_{r['x_state']}")
         if r["x_state"] in NE:
-            keys += [k + "_ne" for k in keys]
+            keys += [k + "_ne" for k in keys if not k.startswith("switch_st_")]
         for k in keys:
             c[k] += 1; mw[k] += cap
     for k in ("gas", "switch", "switch_1h", "gas_ne", "switch_ne", "switch_1h_ne", "switch_air", "switch_storage", "switch_neither"):
         put("q463", f"n_{k}", c[k]); put("q463", f"mw_{k}", mw[k])
+    for k in [k for k in mw if k.startswith("switch_st_")]:
+        put("q463", f"mw_{k}", mw[k])
 
     # q464: SPP's generation on outage (entity spp:SPP, outage_mw_total), the hourly mean and the most of an hour: winter
     # 2025-26 (December to February, UTC hours), summer 2026 (June to August), February 2021; and the coldest day of winter
@@ -213,6 +218,12 @@ def main():
         put("q471", f"both_growth_{v}", sum(FC[(v, e)][b] for e in BO) / sum(FC[(v, e)][a] for e in BO) * 100 - 100)
         ex = [e for e in BO if e not in ("ferc714:58", "ferc714:119", "ferc714:203")]
         put("q471", f"both_ex3_growth_{v}", sum(FC[(v, e)][b] for e in ex) / sum(FC[(v, e)][a] for e in ex) * 100 - 100)
+        # for the kept line's run chart: the 82 areas' summed forecast for each of the five years, first year 1 (an area that
+        # skips a middle year is not filled: the year's sum is over the areas that give it, and their count is put)
+        for k_ in range(5):
+            yy = str(int(a) + k_)
+            put("q471", f"both_sum_{v}_{k_ + 1}", sum(FC[(v, e)][yy] for e in BO if yy in FC[(v, e)]))
+            put("q471", f"both_n_{v}_{k_ + 1}", sum(1 for e in BO if yy in FC[(v, e)]))
 
     # q472: Census QSS, data processing and hosting (NAICS 518) and the electric utilities (2211): total revenue, not seasonally
     # adjusted, the fourth quarter of 2024 (the newest held), of 2019 and of 2014
