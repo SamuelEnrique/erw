@@ -329,7 +329,8 @@ class TheRefusals(General):
     def test_a_part_of_the_day_is_refused_by_name_and_told_what_is_read(self):
         for question, word in ((f"How many kilograms of CO2 per MWh did ERCOT's grid emit overnight in {YEAR}?", "overnight"),
                                (f"How many kilograms of CO2 per MWh did ERCOT's grid emit in the evening in {YEAR}?", "evening"),
-                               (f"How many kilograms of CO2 per MWh did ERCOT's grid emit on average between 10 a.m. and 4 p.m. in {YEAR}?", "10 a m, 4 p m"),
+                               # chain 910 (session 23184, the sixteenth thirty's rf04): "between 10 a.m. and 4 p.m." stood here, refused;
+                               # a window of the day is read from the 24 hours since then (pinned below on these tables)
                                (f"Which hour of the day was the cleanest on ERCOT's grid on weekends in {YEAR}, in kg of CO2 per MWh?", "weekends")):
             card = self.ask(question)
             self.assertEqual(card["id"], "research_refusal", question)
@@ -337,6 +338,9 @@ class TheRefusals(General):
                 self.assertIn(f"part of the day or the week ({word})", card["refusal"], question)
                 self.assertIn("the mean in each of the 24 hours of the day", card["refusal"], question)
             self.assertIn(word.split(",")[0], card["refusal"], question)
+        # session 23184: ERCOT's made-up rate is 300 plus 10 for each hour after midnight, so the hours beginning 10 a.m. to 3 p.m. average 425
+        n = self.ask(f"How many kilograms of CO2 per MWh did ERCOT's grid emit on average between 10 a.m. and 4 p.m. in {YEAR}?")["numbers"]
+        self.assertEqual(n["ercot_window1_kg_mwh"], 425.0)
 
     def test_a_season_with_the_hours_of_the_day_is_refused_by_name(self):
         self.refused(f"Which hour of the day was the cleanest on CAISO's grid in the summer of {YEAR}, in kg of CO2 per MWh?", "summer")

@@ -207,11 +207,15 @@ class TheRefusals(General):
                 # session 23041: the fifth thirty's gd02 ("the cleanest hour of the day from the dirtiest") stood here, refused as "part of
                 # the day or the week (cleanest hour)". The answer now gives the 24 hours of the day, so that one assertion is changed: it is
                 # answered (below), and tests/test_session23041_research_grid_co2_rate_hours.py pins its numbers. Every other refusal stands
-                (f"How many kilograms of CO2 per MWh did ERCOT's grid emit on average between 10 a.m. and 4 p.m. in {YEAR}?", "10 a m"),
+                # chain 910 (session 23184, the sixteenth thirty's rf04): "between 10 a.m. and 4 p.m." stood here, refused as "10 a m"; a
+                # window of the day is read from the 24 hours of the day since then (below, and tests/test_session23184_research_co2_windows.py)
                 (f"How many kilograms of CO2 per MWh did ERCOT's grid emit on average at night in {YEAR}?", "night")):
             card = self.ask(question, marginal=False)
             self.assertEqual(card["id"], "research_refusal", question)
             self.assertIn(said, card["refusal"], question)
+        card = self.ask(f"How many kilograms of CO2 per MWh did ERCOT's grid emit on average between 10 a.m. and 4 p.m. in {YEAR}?", marginal=False)
+        self.assertEqual(card["id"], "grid_co2_rate", card.get("refusal"))
+        self.assertEqual(card["numbers"]["ercot_window1_hours"], 6 * 365)      # session 23184: the hours beginning 10 a.m. to 3 p.m.
         # chain 910 (session 23175, the sixteenth thirty's ra04): "in which month of 2019 did ERCOT's grid emit the most" stood in the list
         # above, refused as a span. The months are ranked since then; on these tables January is the highest and August the lowest
         n = self.ask(f"In which month of {YEAR} did ERCOT's grid emit the most CO2 per MWh?", marginal=False)["numbers"]

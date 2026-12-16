@@ -1007,3 +1007,113 @@ def compute(in_dir=None, question=None):      # noqa: F811
         raise NoData("the question names Houston; this answer gives a grid's CO2 rate (EIA-930 reports ERCOT's as one balancing authority), not a "
                      "city's, and reads Houston only as ERCOT's Houston hub, whose day-ahead price it gives beside the month of the rate asked by month")
     return _compute_175b(in_dir, question)
+
+
+# chain 910 (session 23184, the sixteenth thirty's rf04, a data center developer's "Over 2025, what was ERCOT's grid CO2 rate on average from
+# 10 a.m. to 4 p.m. Central, against from 7 p.m. to 11 p.m.?", refused as a part of the day). A daily window between two whole clock hours
+# (read as the flat-load answer reads one: "from 10 a.m. to 4 p.m." is the hours beginning 10 a.m. to 3 p.m.), or two set against each other,
+# is read from the 24 hours of the day this answer gives: each window's rate is the mean over every hour of the period that falls in it, on
+# the grid's local standard time all year (the clock the hours of the day are read on; the card says so), and the first window less the
+# second is given. One window alone is set against the mean of every hour
+_WINDOW_SPAN_184 = re.compile(r"(?:\b(?:from|between)\s+)?" + flat._CLOCK.pattern + r"\s*(?:to|until|till|through|-|and)\s*" + flat._CLOCK.pattern
+                              + r"(?:\s+(?:central|pacific|eastern|mountain|local)(?:\s+(?:standard|prevailing|daylight))?(?:\s+time)?)?")
+_AGAINST_184 = re.compile(r"\b(?:against|versus|vs|than|compared (?:with|to))\b")
+_compute_184 = compute
+_numbers_184 = numbers
+_card_184 = card
+
+
+def _windows_184(question):
+    q = (question or "").lower()
+    spans = list(_WINDOW_SPAN_184.finditer(q))
+    if not spans or len(spans) > 2 or len(list(flat._CLOCK.finditer(q))) != 2 * len(spans):
+        return None
+    if len(spans) == 2 and not _AGAINST_184.search(q[spans[0].end():spans[1].start()]):
+        return None
+    out = []
+    for s in spans:
+        w = flat._window("from " + re.sub(r"^(?:from|between)\s+", "", s.group(0)).replace(" and ", " to "))
+        if w is None:
+            return None
+        out.append(w)
+    return out, [s.span() for s in spans]
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    got = _windows_184(question)
+    if got is None:
+        return _compute_184(in_dir, question)
+    wins, spans = got
+    q = question
+    for a, b in sorted(spans, reverse=True):
+        q = q[:a] + " " + q[b:]
+    q = _AGAINST_184.sub(" ", q) + " by hour of the day"
+    rows, meta = _compute_184(in_dir, q)
+    if not meta.get("by_hour"):
+        raise NoData("the question names windows of the day; this answer reads them from the 24 hours of the day, which it could not read here")
+    for r in rows:
+        if r["measure"] == HOUR_MEASURE:
+            for i, w in enumerate(wins, 1):
+                r[f"window{i}"] = int(int(r["hour_of_day"]) in w["hours"])
+    meta.update({"windows": [w["words"] for w in wins],
+                 "asks": "How many kilograms of CO2 did a MWh carry on average " + " against ".join(w["words"] for w in wins)
+                         + f", {meta['words']}, on {', '.join(sorted({r['grid'] for r in rows if r['measure'] == HOUR_MEASURE}))}, on the grid's local "
+                         "standard time all year?"})
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    n = _numbers_184(rows)
+    hod = [r for r in rows if r["measure"] == HOUR_MEASURE and "window1" in r]
+    for g in sorted({r["grid"] for r in hod}):
+        k = g.lower()
+        for w in ("window1", "window2"):
+            part = [r for r in hod if r["grid"] == g and r.get(w) == 1 and int(float(r["hours"]))]
+            if part:
+                n[f"{k}_{w}_hours"] = sum(int(float(r["hours"])) for r in part)
+                n[f"{k}_{w}_kg_mwh"] = round(sum(float(r["sum"]) for r in part) / n[f"{k}_{w}_hours"], 4)
+        if f"{k}_window2_kg_mwh" in n:
+            n[f"{k}_window1_less_window2_kg"] = round(n[f"{k}_window1_kg_mwh"] - n[f"{k}_window2_kg_mwh"], 4)
+    return n
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_184(rows, meta, n)
+    if not meta.get("windows"):
+        return out
+    said = []
+    for g in sorted({r["grid"] for r in rows if r["measure"] == HOUR_MEASURE}):
+        k = g.lower()
+        if f"{k}_window1_kg_mwh" not in n:
+            raise NoData(f"{g} holds no hourly CO2 rate in the window of the day named")
+        a = f"{fmt(n[k + '_window1_kg_mwh'], 1)} kg of CO2 {meta['windows'][0]}"
+        if f"{k}_window2_kg_mwh" in n:
+            d = n[f"{k}_window1_less_window2_kg"]
+            b = (f" and {fmt(n[k + '_window2_kg_mwh'], 1)} kg {meta['windows'][1]}, "
+                 + (f"{fmt(abs(d), 1)} kg {'less' if d < 0 else 'more'} in the first" if round(d, 1) else "level to a tenth of a kg"))
+        else:
+            b = f", against {fmt(n[k + '_kg_mwh'], 1)} kg over every hour of the day"
+        said.append(f"on {g}'s grid a MWh carried on average {a}{b}")
+    out["subtitle"] = (f"{meta['words'][0].upper() + meta['words'][1:]}, " + "; ".join(said)
+                       + f" ({flat._list(sorted({ZONE[r['grid']] for r in rows if r['measure'] == HOUR_MEASURE}))} all year)")
+    out["why"] = ("Each window's rate is the mean over every hour of the period that falls in it (a window from 10 a.m. to 4 p.m. holds the hours "
+                  "beginning 10 a.m. to 3 p.m.), read from the same hourly rates as the 24 hours of the day, on the grid's local standard time all "
+                  "year, so in summer a window is an hour later on the clocks people keep. " + out["why"])
+    return out
+
+
+PY = PY.replace('''if len(hod):
+    print("grids=%d" % hod["grid"].nunique())''', '''if len(hod) and "window1" in hod.columns:      # session 23184: the windows of the day named, each the mean over its hours
+    for g, x in hod.groupby("grid"):
+        k = g.lower()
+        got = {}
+        for w in ("window1", "window2"):
+            if w in x.columns:
+                y = x[(x[w] == 1) & (x["hours"].astype(float) > 0)]
+                if len(y):
+                    got[w] = round(y["sum"].astype(float).sum() / y["hours"].astype(float).sum(), 4)
+                    print("%s_%s_kg_mwh=%.4f" % (k, w, got[w]))
+        if len(got) == 2:
+            print("%s_window1_less_window2_kg=%.4f" % (k, got["window1"] - got["window2"]))
+if len(hod):
+    print("grids=%d" % hod["grid"].nunique())''', 1)
