@@ -149,6 +149,8 @@ def q708():
         ev.add(r["event"]); ercot_last = max(ercot_last, r["ts_utc"])
         if r["event"] == "elliott_2022" and r["variable"] == "dayahead_2h_revenue_total_usd_per_mw":
             el[r["ts_utc"][:10]] = float(r["value"])
+        if r["event"] == "elliott_2022" and r["ts_utc"][:10] == "2022-12-24" and r["variable"] in ("dayahead_2h_revenue_ancillary_usd_per_mw", "dayahead_2h_revenue_energy_usd_per_mw"):
+            put("q708", "elliott_top_" + r["variable"].split("_")[3] + "_usd_per_mw", float(r["value"]))   # round Y36: the top day's reserves and energy
     put("q708", "ercot_events", ",".join(sorted(ev))); put("q708", "ercot_last_day", ercot_last[:10])
     d = max(el, key=el.get); put("q708", "elliott_top_day", d); put("q708", "elliott_top_usd_per_mw", el[d])
     put("q708", "elliott_days", len(el)); put("q708", "elliott_sum_usd_per_mw", sum(el.values()))
@@ -243,6 +245,13 @@ def q714():
     put("q714", "us_battery_mw", sum(bat.values())); put("q714", "us_gas_mw", sum(gas.values()))
     put("q714", "bas_battery_over_gas", sum(1 for b in bas if bat[b] > gas[b])); put("q714", "bas", len(bas))
     g = max(bas, key=lambda b: gas[b]); put("q714", "top_gas_ba", g); put("q714", "top_gas_mw", gas[g]); put("q714", "top_gas_ba_battery_mw", bat[g])
+    # Round Y36: the country's planned MW of batteries and gas by EIA-860M status (L, P, T, TS, U, V)
+    by = collections.defaultdict(float)
+    for r in rs:
+        if r["ts_utc"] == newest and r["x_energy_source"] in ("MWH", "NG"):
+            by[(r["x_energy_source"], r["x_status"])] += float(r["value"])
+    for (e_, st_), v_ in by.items():
+        put("q714", f"us_{'battery' if e_ == 'MWH' else 'gas'}_mw_{st_}", v_)
 
 
 AIR = {"nws:KLGA": "725030-14732", "nws:KBOS": "725090-14739"}
