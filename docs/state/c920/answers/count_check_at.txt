@@ -859,10 +859,38 @@ q878 lng_mmcfd_2025: route 2 10430.0  route 1 10430.0  equal
 q878 lng_mmcfd_2026: route 2 12185.0  route 1 12185.0  equal
 q878 lng_mmcfd_2027: route 2 20799.0  route 1 20799.0  equal
 q878 lng_mmcfd_2028: route 2 12461.0  route 1 12461.0  equal
+q878 most_before_2027_at_least_2027: route 2 2008  route 1 2008  equal
 q878 projects_2025: route 2 20  route 1 20  equal
 q878 projects_2026: route 2 27  route 1 27  equal
 q878 projects_2027: route 2 31  route 1 31  equal
 q878 projects_2028: route 2 39  route 1 39  equal
+q878 year_mmcfd_2005: route 2 8064.649999999999  route 1 8064.65  equal
+q878 year_mmcfd_2006: route 2 9746.6  route 1 9746.6  equal
+q878 year_mmcfd_2007: route 2 15136.629999999997  route 1 15136.630000000001  equal
+q878 year_mmcfd_2008: route 2 44571.86  route 1 44571.86  equal
+q878 year_mmcfd_2009: route 2 22345.3  route 1 22345.3  equal
+q878 year_mmcfd_2010: route 2 17068.949999999997  route 1 17068.95  equal
+q878 year_mmcfd_2011: route 2 18704.184999999998  route 1 18704.185  equal
+q878 year_mmcfd_2012: route 2 5300.71  route 1 5300.71  equal
+q878 year_mmcfd_2013: route 2 5517.4  route 1 5517.4  equal
+q878 year_mmcfd_2014: route 2 7452.4  route 1 7452.4  equal
+q878 year_mmcfd_2015: route 2 8821.0  route 1 8821.0  equal
+q878 year_mmcfd_2016: route 2 8124.5  route 1 8124.5  equal
+q878 year_mmcfd_2017: route 2 17400.1  route 1 17400.1  equal
+q878 year_mmcfd_2018: route 2 25364.975000000002  route 1 25364.975  equal
+q878 year_mmcfd_2019: route 2 15071.302000000001  route 1 15071.302  equal
+q878 year_mmcfd_2020: route 2 10277.145  route 1 10277.145  equal
+q878 year_mmcfd_2021: route 2 15817.999999999998  route 1 15818.0  equal
+q878 year_mmcfd_2022: route 2 4540.032  route 1 4540.032  equal
+q878 year_mmcfd_2023: route 2 6313.5  route 1 6313.5  equal
+q878 year_mmcfd_2024: route 2 18036.5  route 1 18036.5  equal
+q878 year_mmcfd_2025: route 2 11727.8  route 1 11727.8  equal
+q878 year_mmcfd_2026: route 2 16790.0  route 1 16790.0  equal
+q878 year_mmcfd_2027: route 2 28814.355000000003  route 1 28814.355  equal
+q878 year_mmcfd_2028: route 2 26046.0  route 1 26046.0  equal
+q878 year_mmcfd_2029: route 2 25267.0  route 1 25267.0  equal
+q878 year_mmcfd_2030: route 2 8075.0  route 1 8075.0  equal
+q878 year_mmcfd_2031: route 2 6030.0  route 1 6030.0  equal
 q879 last_day: route 2 '2026-12-14'  route 1 '2026-12-14'  equal
 q879 same_day_2025: route 2 '2025-12-12'  route 1 '2025-12-12'  equal
 q879 tcm_10y_change_pts: route 2 0.6699999999999999  route 1 0.6699999999999999  equal
@@ -888,4 +916,4 @@ q880 top_capex_2026: route 2 1464000000.0  route 1 1464000000.0  equal
 q880 top_rise_ticker: route 2 'DVN'  route 1 'DVN'  equal
 q880 top_rise_usd: route 2 594000000.0  route 1 594000000.0  equal
 q880 top_ticker: route 2 'DVN'  route 1 'DVN'  equal
-890 figures recounted, 0 differ
+918 figures recounted, 0 differ

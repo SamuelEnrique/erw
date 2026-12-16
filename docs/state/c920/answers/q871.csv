@@ -1,5 +1,5 @@
 # Chain 920, q871: How many hours did transmission limits bind in November 2026, against every November held?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
 # Careful: The ERW's binding constraints: the hours each transmission limit bound in the month (hours_bound), summed over every limit, CAISO and SPP, each November held (CAISO from 2015, SPP from 2014). A sum over limits counts an hour once for each limit binding in it.
 # constraints_binding_monthly: Retrieved: 20261216T030107Z (UTC) by warehouse/derived/congestion_page.py
 # constraints_binding_monthly: Source: erw:constraints_binding_monthly ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_congestion.md

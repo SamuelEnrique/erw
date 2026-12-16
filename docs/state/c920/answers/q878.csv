@@ -1,5 +1,5 @@
 # Chain 920, q878: How much new natural gas pipeline capacity is due to enter service in 2027, against 2026?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
 # Careful: EIA's natural gas pipeline projects: capacity (million cubic feet a day) of projects not cancelled or denied, by their year in service, 2025 to 2028, and the part serving LNG export.
 # eia_gas_pipeline_projects: Retrieved: 20261023T071304Z (UTC) by warehouse/connectors/eia_gas_pipeline_projects.py
 # eia_gas_pipeline_projects: Source: eia:naturalgas:pipeline_projects U.S. Energy Information Administration, natural gas pipeline projects, https://www.eia.gov/naturalgas/data.php
@@ -13,6 +13,33 @@ eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd,2027-01-01T00:00:00Z,
 eia_gas_pipeline_projects,eia:gas_pipelines,lng_capacity_mmcfd,2027-01-01T00:00:00Z,20799.0,lng,2027
 eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd,2028-01-01T00:00:00Z,26046.0,all,2028
 eia_gas_pipeline_projects,eia:gas_pipelines,lng_capacity_mmcfd,2028-01-01T00:00:00Z,12461.0,lng,2028
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2005-01-01T00:00:00Z,8064.65,year,2005
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2006-01-01T00:00:00Z,9746.6,year,2006
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2007-01-01T00:00:00Z,15136.630000000001,year,2007
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2008-01-01T00:00:00Z,44571.86,year,2008
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2009-01-01T00:00:00Z,22345.3,year,2009
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2010-01-01T00:00:00Z,17068.95,year,2010
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2011-01-01T00:00:00Z,18704.185,year,2011
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2012-01-01T00:00:00Z,5300.71,year,2012
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2013-01-01T00:00:00Z,5517.4,year,2013
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2014-01-01T00:00:00Z,7452.4,year,2014
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2015-01-01T00:00:00Z,8821.0,year,2015
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2016-01-01T00:00:00Z,8124.5,year,2016
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2017-01-01T00:00:00Z,17400.1,year,2017
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2018-01-01T00:00:00Z,25364.975,year,2018
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2019-01-01T00:00:00Z,15071.302,year,2019
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2020-01-01T00:00:00Z,10277.145,year,2020
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2021-01-01T00:00:00Z,15818.0,year,2021
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2022-01-01T00:00:00Z,4540.032,year,2022
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2023-01-01T00:00:00Z,6313.5,year,2023
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2024-01-01T00:00:00Z,18036.5,year,2024
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2025-01-01T00:00:00Z,11727.8,year,2025
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2026-01-01T00:00:00Z,16790.0,year,2026
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2027-01-01T00:00:00Z,28814.355,year,2027
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2028-01-01T00:00:00Z,26046.0,year,2028
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2029-01-01T00:00:00Z,25267.0,year,2029
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2030-01-01T00:00:00Z,8075.0,year,2030
+eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_year_in_service,2031-01-01T00:00:00Z,6030.0,year,2031
 eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_status,2026-01-01T00:00:00Z,1622.0,status,applied 2026
 eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_status,2026-01-01T00:00:00Z,515.0,status,approved 2026
 eia_gas_pipeline_projects,eia:gas_pipelines,capacity_mmcfd_by_status,2026-01-01T00:00:00Z,1115.0,status,completed 2026

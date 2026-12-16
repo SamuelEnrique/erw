@@ -1,5 +1,5 @@
 # Chain 920, q879: What does it cost to borrow for ten years at the end of 2026, the rate that power projects are priced against, against the end of 2025?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
 # Careful: The Federal Reserve's 10-year Treasury constant-maturity yield (percent), and the 2-year and 30-year beside it: the last day held, the last day held on or before the same date of 2025, and the last day of 2025.
 # frb_treasury_yields: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # frb_treasury_yields: Retrieved: 20261216T085508Z (UTC) by warehouse/connectors/frb_treasury.py

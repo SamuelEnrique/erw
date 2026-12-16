@@ -1,5 +1,5 @@
 # Chain 920, q867: Which grid sent the most power to one neighbour in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
 # Careful: In part: the table holds only 11 to 13 December of 1 to 13 December 2025 (a gap from 5 November 2025), so the same days of 2025 are refused and 2024 stands in. EIA-930's daily interchange from one balancing authority to another (the table's pairs of regions left out): a pair's flow from the first to the second is its positive daily values, MWh, 1 to 13 December, the pairs holding every day in 2026 and 2024.
 # eia930_daily_interchange: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia930_daily_interchange: Retrieved: 20261216T090219Z (UTC) by warehouse/connectors/eia930_daily_interchange.py --days 5 (1,016 rows pulled this run and merged; the earlier days as the earlier runs wrote them)

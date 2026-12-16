@@ -568,6 +568,11 @@ def main():
         rows.append(row(T, "eia:gas_pipelines", "capacity_mmcfd", f"{y}-01-01T00:00:00Z", float(z.c.sum()), "all", y))
         rows.append(row(T, "eia:gas_pipelines", "lng_capacity_mmcfd", f"{y}-01-01T00:00:00Z", float(z[z.lng].c.sum()), "lng", y))
     set_("q878", f, "change_pct_2027", pc(f["capacity_mmcfd_2027"], f["capacity_mmcfd_2026"]))
+    yy = gp[gp.y.str.fullmatch(r"\d{4}") & (gp.y >= "2005") & (gp.y <= "2031")].groupby("y").c.sum()   # round Y44: every year in service, 2005 to 2031
+    for y in range(2005, 2032):
+        x_ = float(yy.get(str(y), 0.0)); set_("q878", f, f"year_mmcfd_{y}", x_)
+        rows.append(row(T, "eia:gas_pipelines", "capacity_mmcfd_by_year_in_service", f"{y}-01-01T00:00:00Z", x_, "year", str(y)))
+    set_("q878", f, "most_before_2027_at_least_2027", max(y for y in range(2005, 2027) if f[f"year_mmcfd_{y}"] >= f["year_mmcfd_2027"]))
     gs = gp[gp.y.isin(["2026", "2027"])].groupby(["y", "status"]).c.sum()   # round Y44: capacity by EIA's status
     for (y, st), x_ in gs.items():
         set_("q878", f, f"capacity_mmcfd_{y}_{st.replace(' ', '_')}", float(x_))

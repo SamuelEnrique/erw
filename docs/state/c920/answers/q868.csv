@@ -1,5 +1,5 @@
 # Chain 920, q868: What did natural gas cost at Henry Hub in the first days of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
 # Careful: EIA's Henry Hub natural gas spot price, USD per MMBtu (wholesale): the mean of the trading days of 1 to 8 December (the last day held), each year held from 1997.
 # eia_fuel_spot_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows
 # eia_fuel_spot_prices: Retrieved: 20261211T145155Z (UTC) by warehouse/connectors/eia_fuels.py via the EIA API v2

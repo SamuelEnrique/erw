@@ -1,5 +1,5 @@
 # Chain 920, q866: How many of America's reactors were running below full power on the latest day held, against the same day of 2025, and which were down?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
 # Careful: NRC's daily power reactor status: the power level (percent) of each reactor reported, 16 December 2026 (the latest day held) against 16 December 2025. Below full power is below 100%; down is 0%.
 # nrc_reactor_status: Retrieved: 20261216T184827Z (UTC) by warehouse/connectors/nrc_reactor_status.py
 # nrc_reactor_status: Source: nrc:power_reactor_status U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, https://www.nrc.gov/reading-rm/doc-collections/event-status/reactor-status/index

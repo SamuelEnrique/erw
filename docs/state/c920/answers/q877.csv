@@ -1,5 +1,5 @@
 # Chain 920, q877: How many miles of new transmission does ERCOT expect to finish in 2027, against 2026?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
 # Careful: ERCOT's transmission project list: new and upgraded circuit miles of projects not cancelled, by the year of their in-service date (actual if finished, else projected), 2025 to 2028, and the new miles at 345 or 765 kV.
 # ercot_transmission_projects: Retrieved: 20261106T052312Z (UTC) by warehouse/connectors/ercot_tpit.py (the workbook retrieved 2026-11-06T05:23:12Z)
 # ercot_transmission_projects: Source: ercot:tpit Electric Reliability Council of Texas (ERCOT), Transmission Project and Information Tracking, https://www.ercot.com/gridinfo/planning

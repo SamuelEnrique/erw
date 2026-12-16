@@ -1,5 +1,5 @@
 # Chain 920, q872: What could a battery have earned in November 2026, against every November held?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
 # Careful: In part for Texas: the ERW's battery revenue stack, a 4-hour battery, USD per MW of battery in the month, by the day-ahead strategy and with perfect foresight: CAISO's SP15 each November held (from 2023); ERCOT's hub average ends October 2026, so each October held.
 # battery_stack_monthly: Retrieved: 20261216T044443Z (UTC) by warehouse/derived/battery_stack.py
 # battery_stack_monthly: Source: erw:battery_stack ERW derived table, the battery revenue stack (docs/methods/battery_stack.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/battery_stack.md

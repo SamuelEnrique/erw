@@ -1,5 +1,5 @@
 # Chain 920, q876: Which region's reserve margin is forecast thinnest for the coming year?
-# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:53:15Z
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
 # Careful: EIA-411's projected capacity margins (percent: capacity less peak demand, over capacity), each NERC region and the contiguous US: winter 2026/27 (dated October 2026) and summer 2027.
 # eia411_capacity_margins_annual: Retrieved: 20261023T071256Z (UTC) by warehouse/connectors/eia411.py
 # eia411_capacity_margins_annual: Source: eia:eia411 U.S. Energy Information Administration, Form EIA-411, Coordinated Bulk Power Supply and Demand Program Report, https://www.eia.gov/electricity/data/eia411/
