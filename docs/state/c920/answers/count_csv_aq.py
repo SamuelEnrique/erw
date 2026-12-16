@@ -177,7 +177,7 @@ def q807():
     v = {}
     for r in rows("ercot_peak_premium_annual"):
         if r["entity"] == "ercot:HB_HUBAVG" and r["value"] != "" and r["variable"] in (
-                "ytd_peak_mean", "ytd_all_mean", "peak_mean", "all_mean"):
+                "ytd_peak_mean", "ytd_all_mean", "peak_mean", "all_mean", "ytd_peak_median", "ytd_all_median", "ytd_n_scarcity"):
             v[(r["variable"], int(r["ts_utc"][:4]))] = float(r["value"])
     ys = sorted({y for _, y in v})
     ytd = {y: v[("ytd_peak_mean", y)] - v[("ytd_all_mean", y)] for y in ys if ("ytd_peak_mean", y) in v}
@@ -189,6 +189,11 @@ def q807():
     f = max(full, key=lambda y: (full[y], y)); put("q807", "full_top_year", f); put("q807", "full_top_extra", full[f])
     put("q807", "full_extra_2025", full[2025])
     put("q807", "ytd_rank_2026", sorted(ytd, key=lambda y: -ytd[y]).index(2026) + 1); put("q807", "years", len(ytd))
+    # round Y41 (chart rows): the premium by median, and the intervals at or above 1,000 USD/MWh, year to date, every year
+    for y in ys:
+        put("q807", f"ytd_extra_{y}", ytd[y])
+        put("q807", f"ytd_median_extra_{y}", v[("ytd_peak_median", y)] - v[("ytd_all_median", y)])
+        put("q807", f"ytd_n_scarcity_{y}", v[("ytd_n_scarcity", y)])
 
 
 def q808():
@@ -437,6 +442,19 @@ def q819():
     for f in ("STORAGE", "GAS"):
         put("q819", f"{f.lower()}_winter_mw", w[f]); put("q819", f"{f.lower()}_winter_share_pct", 100 * w[f] / tot)
         put("q819", f"{f.lower()}_installed_mw", i[f]); put("q819", f"{f.lower()}_units", u[f])
+    # round Y41 (chart rows): installed and counted by fuel and ERCOT's status, the operating units apart from the planned
+    ws = collections.defaultdict(float); iss = collections.defaultdict(float)
+    for r in rows("ercot_cdr_units"):
+        if r["x_fuel"] in ("STORAGE", "GAS"):
+            k = (r["x_fuel"].lower(), r["status"])
+            if r["x_winter_2026_2027"] != "":
+                ws[k] += float(r["x_winter_2026_2027"])
+            if r["capacity_mw"] != "":
+                iss[k] += float(r["capacity_mw"])
+    for fu in ("storage", "gas"):
+        for stt in ("operating", "planned"):
+            put("q819", f"{fu}_{stt}_installed_mw", iss[(fu, stt)]); put("q819", f"{fu}_{stt}_winter_mw", ws[(fu, stt)])
+            put("q819", f"{fu}_{stt}_counted_pct", 100 * ws[(fu, stt)] / iss[(fu, stt)])
     put("q819", "storage_counted_of_installed_pct", 100 * w["STORAGE"] / i["STORAGE"])
     put("q819", "gas_counted_of_installed_pct", 100 * w["GAS"] / i["GAS"])
 
