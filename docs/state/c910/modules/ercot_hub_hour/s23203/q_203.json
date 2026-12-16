@@ -1,0 +1,4 @@
+[{"key": "sa03", "question": "For a battery at ERCOT's South hub, which clock hour carried the dearest mean real-time settlement across July 2025?"},
+ {"key": "plain", "question": "Which hour of the day had the highest average real-time price at ERCOT's South hub in July 2025?"},
+ {"key": "se02", "question": "For how many hours of 2024 did ZP26 clear negative in the day-ahead market?"},
+ {"key": "se02b", "question": "How many hours of 2024 had a negative day-ahead price at ZP26?"}]

@@ -1,0 +1,4 @@
+553c553
+< thirty_q_c910.json:sa03	none (none: )	For a battery at ERCOT's South hub, which clock hour carried the dearest mean real-time settlement across July 2025?
+---
+> thirty_q_c910.json:sa03	ercot_hub_hour	For a battery at ERCOT's South hub, which clock hour carried the dearest mean real-time settlement across July 2025?

@@ -238,3 +238,15 @@ PY = PY + '''if "co2_kg_mwh" in d.columns:      # session 23162: ERCOT's average
             if c.loc[h, "count"] >= 0.95 * c.loc[h, "size"] and c.loc[h, "count"] > 0:
                 print("%s_%s_co2_kg_mwh=%.6f" % (key, end, c.loc[h, "mean"]))
 '''
+
+
+# chain 910 (session 23203, the seventeenth thirty's sa03, "For a battery at ERCOT's South hub, which clock hour carried the dearest mean
+# real-time settlement across July 2025?", taken by no answer). The battery there is who asks, not what is asked: "batter" kept every
+# battery owner's question away. It now keeps away a question about a battery's own figures (what it earns, charges, holds, how many
+# there are) and not one that names a battery only as who asks. "Clock hour" is an hour of the day, and "settlement" a price
+AVOID = tuple(a for a in AVOID if a != "batter") + (
+    "batteries", "battery storage", "battery capacity", "battery fleet", "battery revenue", "battery spread", "battery arbitrage",
+    "battery would", "battery could", "battery make", "battery made", "battery charg", "battery discharg", "battery cycl", "battery s ",
+    "mw battery", "mwh battery", "hour battery", "battery earn", "battery capture", "battery dispatch", "of a battery", "battery operating",
+    "battery have", "battery has", "battery had")
+MATCH = [MATCH[0], MATCH[1], tuple(MATCH[2]) + ("settlement", "settled"), tuple(MATCH[3]) + ("clock hour",)]
