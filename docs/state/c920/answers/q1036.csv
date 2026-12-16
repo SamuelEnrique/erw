@@ -1,5 +1,5 @@
 # Chain 920, q1036: Which country of the European Union burned the most more coal from January to September 2026 than in the same months of 2025?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:07:38Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
 # Careful: In part: Eurostat's gross inland deliveries of hard coal and of brown coal (tonnes), each apart, January to July (the newest month most countries hold), the countries holding every month; the EU27 total to June beside.
 # eurostat_solid_fuels_monthly: Retrieved: 20261024T092356Z (UTC) by warehouse/connectors/eurostat_solid_fuels_monthly.py; the data retrieved 2026-10-24T08:58:15Z; Eurostat's last update 23/10/26 23:00:00
 # eurostat_solid_fuels_monthly: Source: eurostat:nrg_cb_sffm Eurostat, Supply and transformation of solid fuels - monthly data (nrg_cb_sffm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_sffm/default/table

@@ -1,5 +1,5 @@
 # Chain 920, q1040: In ANEEL's register of October 2026, how much of Brazil's generating capacity runs on water, against wind and the sun?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:07:38Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
 # Careful: ANEEL's register of generation (SIGA, 1 October 2026): the plants in operation, their capacity in operation (MW), by the origin of their fuel.
 # aneel_siga_plants: Retrieved: 20261024T073934Z (UTC) by warehouse/connectors/aneel_siga.py; the file retrieved 2026-10-24T06:57:16Z
 # aneel_siga_plants: Source: aneel:siga Agencia Nacional de Energia Eletrica (ANEEL), SIGA - Sistema de Informacoes de Geracao da ANEEL (open data portal), https://dadosabertos.aneel.gov.br/dataset/siga-sistema-de-informacoes-de-geracao-da-aneel

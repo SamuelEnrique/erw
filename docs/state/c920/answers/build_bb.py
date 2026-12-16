@@ -113,6 +113,16 @@ def main():
     below = sorted(k for k in al.index if k >= "2026" and al[k] < pre[pd_])
     set_("q1021", f, "days_2026_below_pre2026_min", len(below)); set_("q1021", f, "first_day_below_pre2026_min", below[0]); set_("q1021", f, "ft_below_pre2026_min", float(pre[pd_] - al[lo_d]))
     rows.append(row(T, "usbr_hydrodata:921", "pool_elevation", f"{pd_}T00:00:00Z", float(pre[pd_]), "the lowest day from 1938 to 2025 (feet)", "Lake Mead"))
+    # for the charts (Y45): the last day held of each month from January 2000, and each year's lowest day from 2000
+    a2 = al[al.index >= "2000"]
+    me = a2.groupby(a2.index.str[:7]).tail(1)
+    for k, v in me.items():
+        set_("q1021", f, f"monthend_ft_{k[:7]}", float(v)); set_("q1021", f, f"monthend_day_{k[:7]}", k)
+        rows.append(row(T, "usbr_hydrodata:921", "pool_elevation, month end", f"{k}T00:00:00Z", float(v), "the last day held of the month (feet)", "Lake Mead"))
+    for y in range(2000, 2027):
+        z = a2[a2.index.str[:4] == str(y)]; k = min(z.index, key=lambda k: (z[k], k))
+        set_("q1021", f, f"yearmin_ft_{y}", float(z[k])); set_("q1021", f, f"yearmin_date_{y}", k)
+        rows.append(row(T, "usbr_hydrodata:921", "pool_elevation, lowest day of the year", f"{k}T00:00:00Z", float(z[k]), "the lowest day of the year (feet)", "Lake Mead"))
     A["q1021"]["sentence"] = (f"On 22 October 2026 Lake Mead stood at {f['ft_2026']:,.1f} feet, {abs(f['change_ft']):.1f} feet lower than a year before and lower than on that day "
                               f"in any of the {f['years']} years held but 1935 and 1936, as the lake was first filling; it held {abs(f['storage_change_pct']):.0f}% less water than in 2025.")
     assert f["years_lower"] == "1935,1936"

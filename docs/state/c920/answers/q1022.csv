@@ -1,5 +1,5 @@
 # Chain 920, q1022: What was the hottest hour of 2026, from 1 January to 7 November, at the weather stations held, and where was it?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:07:38Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
 # Careful: In part: NOAA's hourly temperature at the 215 stations the ERW chose for EIA's regions, 1 January to 7 November 2026 (UTC); a reading more than 15 degrees above both the hour before and the hour after is a spike and is not counted.
 # noaa_region_station_hourly_2026: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
 # noaa_region_station_hourly_2026: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
