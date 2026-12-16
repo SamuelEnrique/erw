@@ -222,10 +222,13 @@ def q987():
 def q988():
     t = collections.Counter(); ty = collections.defaultdict(collections.Counter); cm = collections.defaultdict(collections.Counter); off = collections.defaultdict(collections.Counter)
     keep = ("Oil", "Gas", "Natural gas liquids", "Oil & gas (pre-production)")
+    bm = collections.Counter(); bs = collections.defaultdict(collections.Counter)
     for r in rows("onrr_revenue_monthly"):
         if r["x_land_class"] == "Federal" and r["x_commodity"] in keep and r["value"] and r["ts_utc"][5:7] <= "08":
             y = r["ts_utc"][:4]; v = float(r["value"])
             t[y] += v; ty[y][r["x_revenue_type"]] += v; cm[y][r["x_commodity"]] += v; off[y][r["x_land_category"]] += v
+            if r["x_revenue_type"] == "Bonus" and y in YRS:
+                bm[r["ts_utc"][:7]] += v; bs[y][r["x_state"] or r["x_offshore_region"]] += v
     yy = [y for y in sorted(t) if y <= "2026"]
     for y in yy:
         put("q988", f"usd_{y}", t[y])
@@ -238,6 +241,12 @@ def q988():
             put("q988", f"commodity_{k}_{y}", v)
         for k, v in off[y].items():
             put("q988", f"land_{k}_{y}", v)
+    # Round Y50's batch: the bonuses by month and by state or offshore region
+    for k in sorted(bm):
+        put("q988", f"bonus_{k}", bm[k])
+    for y in YRS:
+        top = max(bs[y], key=lambda k: (bs[y][k], k)); put("q988", f"bonus_top_place_{y}", top); put("q988", f"bonus_top_place_usd_{y}", bs[y][top])
+    put("q988", "royalties_change_pct", pct(ty["2026"]["Royalties"], ty["2025"]["Royalties"]))
 
 
 def q989():
@@ -290,6 +299,15 @@ def q991():
         for y in YRS:
             put("q991", f"{p}_t_{y}", m[p][y])
     put("q991", "total_change_pct", pct(tot["2026"], tot["2025"]))
+    # Round Y50's batch: the US and Norway each half-year, 2023 to the first half of 2026
+    hh = collections.defaultdict(collections.Counter)
+    for r in rows("eurostat_crude_imports_monthly"):
+        if r["x_geo_code"] == "EU27_2020" and r["x_partner"] in ("US", "NO") and r["value"] and "2023" <= r["ts_utc"][:4] <= "2026":
+            hh[r["x_partner"]][r["ts_utc"][:4] + ("H1" if r["ts_utc"][5:7] <= "06" else "H2")] += float(r["value"])
+    for p in hh:
+        for k, v in hh[p].items():
+            if k != "2026H2":
+                put("q991", f"{p}_t_{k}", v)
 
 
 # ---------------- AZ3. Power around the world
