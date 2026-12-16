@@ -1,0 +1,6 @@
+[{"key": "se01", "question": "Through June, July and August of 2025, how far did ERCOT North's day-ahead price sit above or below South's on average?"},
+ {"key": "span", "question": "From March to May 2025, what was the spread between ERCOT's Houston and West hub real-time prices on average?"},
+ {"key": "year", "question": "In 2024, how far apart were ERCOT's West and North hub prices on average?"},
+ {"key": "both", "question": "In 2024, what was the difference between ERCOT's West and North hubs in day-ahead and real-time?"},
+ {"key": "margin", "question": "In 2025, in how many hours did the day-ahead price at ERCOT's Houston hub exceed the West hub's by more than $20/MWh?"},
+ {"key": "vs", "question": "What was ERCOT North's average day-ahead price against South's over June to August 2025?"}]

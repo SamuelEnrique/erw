@@ -1431,3 +1431,124 @@ PY = PY.replace('''print("dam_hours_negative=%d" % (da < 0).sum())
 print("rtm_negative_share_pct=%.4f" % (100.0 * (rt < 0).sum() / len(rt)))      # session 23187
 print("dam_negative_share_pct=%.4f" % (100.0 * (da < 0).sum() / len(da)))
 ''', 1)
+
+
+# chain 910 (session 23199, the seventeenth thirty's se01, a trader's "Through June, July and August of 2025, how far did ERCOT North's
+# day-ahead price sit above or below South's on average?", refused for naming two hubs). Two of the four hubs named with no margin, asked how
+# far one sat above or below the other (or the spread, difference, gap or basis between them), are read as session 23168 reads them, hour by
+# hour (or, with real-time named, interval by interval) in Central prevailing time, over the hours both hold: the mean gap leads, with each
+# hub's mean, the hours above and below and the widest gap either way. The period is a year, a month, a span of months ("June to August 2025",
+# "June, July and August of 2025") or the summer of a year, each hub holding 99 percent of its hours. With no market named, day-ahead is read
+# and the card says so; both markets named are refused as in session 23168
+GAP_199 = re.compile(r"\babove or below\b|\bbelow or above\b|\bhigher or lower\b|\blower or higher\b|\bhow far (?:above|below|apart)\b|"
+                     r"\bhow far did\b|\bspread\b|\bdifference\b|\bgap\b|\bbasis\b|\bpremium (?:to|over)\b|\bdiscount (?:to|from)\b|\bhow much (?:above|below|higher|lower|more|less)\b",
+                     re.IGNORECASE)
+_MONTHS_199 = ("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december")
+LIST_199 = re.compile(r"\b((?:" + "|".join(_MONTHS_199) + r")(?:,? (?:and )?(?:" + "|".join(_MONTHS_199) + r"))+),? (?:of )?((?:19|20)\d\d)\b",
+                      re.IGNORECASE)
+_compute_199 = compute
+_card_199 = card
+
+
+def _period_199(question):
+    """(start, end, label) in Central time for the period a two-hub gap question names."""
+    q = re.sub(r"\s+", " ", (question or "").lower())
+    lst = LIST_199.search(q)
+    if lst:
+        ms = [_MONTHS_199.index(w) + 1 for w in re.findall("|".join(_MONTHS_199), lst.group(1))]
+        if ms != list(range(ms[0], ms[0] + len(ms))):
+            raise NoData("the question names months that do not follow one another; this answer reads a run of months")
+        y = int(lst.group(2))
+        start = pd.Timestamp(year=y, month=ms[0], day=1, tz=TZ)
+        label = f"{calendar.month_name[ms[0]]} to {calendar.month_name[ms[-1]]} {y}"
+        return start, start + pd.DateOffset(months=len(ms)), label
+    sp = month_span(question)
+    if sp:
+        start = pd.Timestamp(sp[0] + "-01", tz=TZ)
+        return start, pd.Timestamp(sp[1] + "-01", tz=TZ) + pd.DateOffset(months=1), sp[3]
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    if summer_asked(question):
+        if len(years) != 1:
+            raise NoData(f"the question names a summer and not one year; this answer reads the summer of a year named, as {SUMMER_WORDS}")
+        start = pd.Timestamp(f"{years[0]}-06-01", tz=TZ)
+        return start, start + pd.DateOffset(months=3), f"the summer of {years[0]} ({SUMMER_WORDS})"
+    month = named_month(question)
+    if month:
+        start = pd.Timestamp(month + "-01", tz=TZ)
+        return start, start + pd.DateOffset(months=1), start.strftime("%B %Y")
+    if len(years) == 1:
+        return pd.Timestamp(f"{years[0]}-01-01", tz=TZ), pd.Timestamp(f"{int(years[0]) + 1}-01-01", tz=TZ), years[0]
+    raise NoData("the question sets two hubs against each other and names no single year, month, run of months or summer; this answer reads one")
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9$./ ]+", " ", (question or "").lower())) + " "
+    pos = sorted((q.find(f" {w} "), h) for h, w in _HUB_WORD_168.items() if f" {w} " in q)
+    if len(pos) != 2 or _two_hubs_168(question) is not None or not GAP_199.search(question or ""):
+        return _compute_199(in_dir, question)
+    a, b = pos[0][1], pos[1][1]
+    rt, da = bool(re.search(r"\breal[- ]?time\b", q)), bool(re.search(r"\bday[- ]?ahead\b", q))
+    if rt and da:
+        raise NoData("the question names both markets with two hubs; this answer sets two hubs against each other in one market at a time")
+    market = "rtm" if rt else "dam"
+    start, end, label = _period_199(question)
+    var = "spp_dam" if market == "dam" else "spp_rtm"
+    step = pd.Timedelta(hours=1) if market == "dam" else pd.Timedelta(minutes=15)
+    ents = {f"ercot:{a}", f"ercot:{b}"}
+    d = read_table(TABLES[0], in_dir, keep=lambda c: c["entity"].isin(ents) & (c["variable"] == var))
+    if d.empty:
+        raise NoData(f"no {var} rows of the two hubs named")
+    d["t"] = pd.to_datetime(d["ts_utc"], utc=True)
+    s_utc, e_utc = start.tz_convert("UTC"), end.tz_convert("UTC")
+    if d["t"].max() + step < e_utc:
+        raise NoData(f"{label} is not over in the table (its newest {'hour' if market == 'dam' else 'interval'} held is "
+                     f"{d['t'].max().tz_convert(TZ).strftime('%Y-%m-%d %H:%M')} Central)")
+    d = d[(d["t"] >= s_utc) & (d["t"] < e_utc)].drop_duplicates(["entity", "t"])
+    slots = int((e_utc - s_utc) / step)
+    by = {e: g.set_index("t")["value"].astype(float) for e, g in d.groupby("entity")}
+    for h in (a, b):
+        held = len(by.get(f"ercot:{h}", ()))
+        if held < 0.99 * slots:
+            raise NoData(f"{HUBS[h][0]} holds {held:,} of the {slots:,} {'day-ahead hours' if market == 'dam' else 'real-time intervals'} of {label}, "
+                         "under the 99 percent this answer reads")
+    j = pd.concat([by[f"ercot:{a}"].rename("a"), by[f"ercot:{b}"].rename("b")], axis=1, join="inner").sort_index()
+    read = d["retrieved_at"].max()
+    rows = [{"ts_utc": t.strftime("%Y-%m-%dT%H:%M:%SZ"), "interval_start_utc": t.strftime("%Y-%m-%dT%H:%M:%SZ"), "usd_mwh": va,
+             "time_central": t.tz_convert(TZ).strftime("%Y-%m-%d %H:%M"), "market": "two hubs, " + ("day-ahead" if market == "dam" else "real-time"),
+             "hub_a": a, "hub_b": b, "hub_a_usd": va, "hub_b_usd": vb, "gap_usd": round(va - vb, 6), "margin_usd": 0.0, "at_least": 0,
+             "slots_period": slots, "table": TABLES[0], "read": read} for t, va, vb in zip(j.index, j["a"], j["b"])]
+    what = "day-ahead hours" if market == "dam" else "real-time intervals"
+    return rows, {"tables": [table_line(TABLES[0], in_dir)], "two_hubs": (a, b), "margin": 0.0, "at_least": False, "market": market,
+                  "label": label, "slots": slots, "what": what, "mean_gap": True, "market_named": rt or da,
+                  "asks": f"How far did the {'day-ahead' if market == 'dam' else 'real-time'} price at {HUBS[a][0]} sit above or below {HUBS[b][0]}'s "
+                          f"on average over {label}, hour by hour (Central prevailing time)?"}
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_199(rows, meta, n)
+    if not meta.get("mean_gap"):
+        return out
+    a, b = meta["two_hubs"]
+    an, bn = HUBS[a][0].replace("ERCOT's ", ""), HUBS[b][0].replace("ERCOT's ", "")
+    mk = "day-ahead" if meta["market"] == "dam" else "real-time"
+    unit, one = ("hours", "hour") if meta["market"] == "dam" else ("intervals", "interval")
+    g = n["gap_mean_usd"]
+    low = min(rows, key=lambda r: (r["gap_usd"], r["ts_utc"]))
+    way = "above" if g > 0 else "below" if g < 0 else "level with"
+    out["subtitle"] = (f"Over {meta['label']}, ERCOT's {mk} price at the {an} sat on average USD {fmt(abs(g), 2)} per MWh {way} the {bn}'s "
+                       f"(USD {fmt(n['hub_a_mean_usd'], 2)} against USD {fmt(n['hub_b_mean_usd'], 2)}, over the {fmt(n['paired'], 0)} {unit} both hubs "
+                       f"hold); the {an} was above in {fmt(n['above_zero'], 0)} {unit} and below in {fmt(n['below_zero'], 0)}"
+                       + ", ".join([""] + ([f"its widest lead USD {fmt(n['gap_max_usd'], 2)} ({one} beginning {n['gap_max_time']} Central)"]
+                                           if n["above_zero"] else [])
+                                   + ([f"its widest shortfall USD {fmt(abs(low['gap_usd']), 2)} ({one} beginning {low['time_central']} Central)"]
+                                      if n["below_zero"] else []))
+                       + ("" if meta.get("market_named") else "; the question names no market, so day-ahead is read"))
+    out["why"] = (f"ERCOT's settlement point prices at its trading hubs (ercot_all_hub_prices_history, {'spp_dam, each hour' if meta['market'] == 'dam' else 'spp_rtm, each 15-minute interval'}): "
+                  f"for each {one} of {meta['label']} in Central prevailing time that both hubs hold, the {an}'s price less the {bn}'s, and the mean "
+                  f"of those gaps (the same as the difference of the two means over the {unit} paired). Each hub holds at least 99 percent of the "
+                  f"period's {fmt(meta['slots'], 0)} {unit}; none is filled. The gap is between two hubs' prices, not a cost of moving power between them.")
+    out["chart"] = {"kind": "bars_free", "x": [f"{an} above", f"{an} below"], "x_label": f"{an} against the {bn}, {meta['label']}",
+                    "series": [{"name": unit.title(), "type": "bar", "unit": unit, "values": [n["above_zero"], n["below_zero"]]}],
+                    "y_left_label": unit, "decimals": 0}
+    out["callouts"] = [callout(f"{an} against the {bn}", f"mean {mk} gap", f"USD {fmt(g, 2)}", f"{unit} paired", fmt(n["paired"], 0), "per MWh")]
+    return out
