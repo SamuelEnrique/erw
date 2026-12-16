@@ -27,7 +27,8 @@ Answered in part:
 - q773: the friction index holds the weeks of 5 October to 2 November 2026; no December week is held.
 - q776: the table gives the highest voltage of the open transmission projects in each node's county, not the voltage a node
   sits on.
-- q778: the location field is written as found (a state, a country, a city or blank); 349 of 568 companies have none.
+- q778: the location field is written as found (a state, a country, a city, "not disclosed" or blank); the state is counted only
+  where the field is a two-letter state code alone, and the most frequent location of any kind is given beside it.
 
 Usage: python count_csv_ao.py [--only q761,q765,...]   Writes count_check_ao.txt beside it; exit 1 if any figure differs or is
 missing from route 1. --only counts those questions and keeps the rest from the last run's cache (runs/c920/count_ao_cache.json).
@@ -43,6 +44,8 @@ R2 = {}
 ET = ZoneInfo("America/New_York")
 CANADA = {"AESO", "BCHA", "HQT", "IESO", "MHEB", "NBSO", "SPC"}
 MEXICO = {"CEN"}
+STATES = {"AK", "AL", "AR", "AZ", "CA", "CO", "CT", "DC", "DE", "FL", "GA", "HI", "IA", "ID", "IL", "IN", "KS", "KY", "LA", "MA", "MD", "ME", "MI", "MN", "MO",
+          "MS", "MT", "NC", "ND", "NE", "NH", "NJ", "NM", "NV", "NY", "OH", "OK", "OR", "PA", "RI", "SC", "SD", "TN", "TX", "UT", "VA", "VT", "WA", "WI", "WV", "WY"}
 
 
 def rows(table):
@@ -328,6 +331,9 @@ def q778():
     put("q778", "companies_without_location", blank); put("q778", "locations", len(c))
     t, k = max(c.items(), key=lambda x: (x[1], x[0])); put("q778", "top_location", t); put("q778", "top_location_n", k)
     s, ks = max(sec[t].items(), key=lambda x: (x[1], x[0])); put("q778", "top_location_sector", s); put("q778", "top_location_sector_n", ks)
+    st = {k: v for k, v in c.items() if k in STATES}
+    ts_, kt = max(st.items(), key=lambda x: (x[1], x[0])); put("q778", "top_state_code", ts_); put("q778", "top_state_code_n", kt)
+    put("q778", "state_codes", len(st)); put("q778", "companies_with_state_code", sum(st.values()))
 
 
 def q779():
