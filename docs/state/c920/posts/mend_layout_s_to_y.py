@@ -31,7 +31,7 @@ M = {
     # the third look (06:40): three more closing words on the x ticks; Blue Mesa's run ticker wrapped
     "oilres_run": {"endAt": {"px": 0.97, "py": 0.75}}, "curtail_run": {"endAt": {"px": 0.97, "py": 0.75}},
     "bluemesa_run": {"endAt": {"px": 0.97, "py": 0.02}, "ticker": {"suffix": "", "words": "thousand acre-feet held\non 22 October"}},
-    # the fourth and fifth rounds (07:15, 07:35), after check_post_film: a quarter of the last frame or more was empty in 20 square or Reels films.
+    # the fourth to sixth rounds (07:15, 07:35, 07:42), after check_post_film: a quarter of the last frame or more was empty in 20 square or Reels films.
     # Titles get the lines they use ("lines" exact where the rule above reserved a line the title does not fill), and notes fill
     # the empty space with words or figures the spec already holds (asserted below: a note carries no new number).
  "nino_run": {"endAt": {"px": 0.8, "py": 0.0}},
@@ -58,7 +58,7 @@ N = {   # notes per id: (kind of anchor, index, series or None, dx, dy, anchor, 
     "tcred_run": [(1, 0, 0, -120, "center", ["2016: $2.4 bn"]), (4, 0, 0, -120, "center", ["2019: $3.4 bn"]), (6, 0, 0, -120, "center", ["2021: $5.0 bn"])],
     "ie_run": [(0, 0, 10, -150, "left", ["2020: 10.5%"]), (2, 0, 0, -100, "center", ["2022: 17.3%"])],
     "quake_run": [(1, 0, 0, -230, "left", ["2011:", "Oklahoma 149,", "Texas 41"]), (11, 1, 0, -70, "center", ["2021: Texas 327"]),
-                  (8, 0, 0, -110, "center", ["2018: Oklahoma 572"])],
+                  (8, 0, 0, -110, "center", ["2018: Oklahoma 572"]), (14, 1, 0, -90, "center", ["2024: Texas 414"])],
     "curtail_run": [(2, 0, 0, -200, "center", ["2017: 0.37 bn kWh"]), (6, 0, 0, -150, "center", ["2021: 1.47 bn kWh"])],
     "ppa_run": [(9, 0, 0, -150, "center", ["2021: $23"]), (3, 0, 0, -150, "center", ["2015: $51"])],
     "reserve_run": [(1, 0, 0, -60, "center", ["2023: $24.50"]), (2, 0, 0, -150, "center", ["2024: $6.40"]), (3, 0, 0, -110, "center", ["2025: $2.79"])],
@@ -66,8 +66,10 @@ N = {   # notes per id: (kind of anchor, index, series or None, dx, dy, anchor, 
     "ie_bars": [(4, None, 0, -260, "center", ["The next seven:", "1.1% to 4.7%"])],
     "quake_bars": [(2, None, 0, -260, "center", ["Texas:", "61, then 255"]), (4, None, 0, -200, "center", ["New Mexico:", "12, then 301"]),
                    (1, None, 0, -300, "center", ["Oklahoma:", "2,764, then 28"])],
-    "bluemesa_bars": [(1, None, 190, -40, "center", ["The least of", "58 years held"]), (1, None, 0, -170, "center", ["2025: 396,", "against 785 in 1970"])],
-    "nino_bars": [(5, None, 0, -150, "center", ["+0.5 or more", "is El Nino"]), (2, None, 0, -110, "center", ["2026: +2.16 C,", "the most since 1950"])],
+    "bluemesa_bars": [(1, None, 190, -40, "center", ["The least of", "58 years held"]), (1, None, 0, -170, "center", ["2025: 396,", "against 785 in 1970"]),
+                      (1, None, 190, -220, "center", ["2026: 140"])],
+    "nino_bars": [(5, None, 0, -150, "center", ["+0.5 or more", "is El Nino"]), (2, None, 0, -110, "center", ["2026: +2.16 C,", "the most since 1950"]),
+                  (6, None, 0, -270, "center", ["The eight warmest", "since 1950"])],
     "bigload_bars": [(2, None, 0, -300, "center", ["Approved:", "8.9 GW"]), (2, None, 200, -200, "center", ["Drawn at once:", "3.7 GW"])],
     "ppa_bars": [(2, None, 0, -120, "center", ["The low:", "$23 in 2021"]), (1, None, 0, -200, "center", ["2015: $51,", "60 contracts"])],
     "curtail_bars": [(2, None, 0, -100, "center", ["Most of 2026's", "rise came in", "April and May"])],
@@ -76,7 +78,7 @@ N = {   # notes per id: (kind of anchor, index, series or None, dx, dy, anchor, 
     "aeo_scale": [(0, None, 0, -150, "center", ["None of the", "11 cases", "reaches double"])],
     "reserve_bars": [(1, None, 0, -150, "center", ["ERCOT's market", "changed on", "5 December 2025"])],
     "forecast_bars": [(0, None, 0, -150, "center", ["The median area:", "+2.3%, then +4.9%"]), (2, None, 0, -150, "center", ["Without the", "three grids"]),
-                      (2, None, 0, -290, "center", ["Texas's grid, PJM", "and MISO left out"])],
+                      (2, None, 0, -290, "center", ["Texas's grid, PJM", "and MISO left out"]), (0, None, 0, -300, "center", ["Filed 2020:", "+3.0%"])],
     "dualfuel_bars": [(3, None, 0, -150, "center", ["How long", "their oil lasts", "is not reported"]), (0, None, 0, -150, "center", ["Cannot switch", "to oil: 15 GW"])],
 }
 EXACT = {"oilres_bars": 3, "ppa_run": 3, "reserve_bars": 3, "curtail_run": 3, "oilres_run": 3}   # titles that fill three lines in the stills

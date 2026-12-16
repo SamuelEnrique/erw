@@ -236,6 +236,18 @@
    "tone": "ink",
    "mended": true,
    "series": 0
+  },
+  {
+   "i": 14,
+   "text": [
+    "2024: Texas 414"
+   ],
+   "dx": 0,
+   "dy": -90,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 1
   }
  ]
 }

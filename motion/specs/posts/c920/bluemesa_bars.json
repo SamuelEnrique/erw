@@ -99,6 +99,17 @@
    "anchor": "center",
    "tone": "ink",
    "mended": true
+  },
+  {
+   "i": 1,
+   "text": [
+    "2026: 140"
+   ],
+   "dx": 190,
+   "dy": -220,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
   }
  ]
 }

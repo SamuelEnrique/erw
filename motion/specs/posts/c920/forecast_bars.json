@@ -120,6 +120,18 @@
    "anchor": "center",
    "tone": "ink",
    "mended": true
+  },
+  {
+   "i": 0,
+   "text": [
+    "Filed 2020:",
+    "+3.0%"
+   ],
+   "dx": 0,
+   "dy": -300,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
   }
  ]
 }
