@@ -379,6 +379,8 @@ def q878():
             c = float(r["x_capacity_mmcfd"])
         except ValueError:
             c = 0.0
+        if y.isdigit() and "2005" <= y <= "2031":   # round Y44: every year in service, 2005 to 2031 (historical sheet to 2025, current from 2026)
+            v["run_" + y] += c
         if y in ("2025", "2026", "2027", "2028"):
             v[y] += c; n[y] += 1
             v[y + "_" + r["status"].replace(" ", "_")] += c   # round Y44: capacity by EIA's status
@@ -389,6 +391,9 @@ def q878():
     put("q878", "change_pct_2027", pct(v["2027"], v["2026"]))
     for k in sorted(k for k in v if k[:4] in ("2026", "2027") and k[5:] and k[5:] != "lng"):
         put("q878", f"capacity_mmcfd_{k}", v[k])
+    for y in range(2005, 2032):
+        put("q878", f"year_mmcfd_{y}", v[f"run_{y}"])
+    put("q878", "most_before_2027_at_least_2027", max(y for y in range(2005, 2027) if v[f"run_{y}"] >= v["run_2027"]))
 
 
 def q879():
