@@ -74,6 +74,28 @@ def curtail_hour():
     src = ("Source: California ISO (production and curtailments data to 2025; daily renewable reports in 2026) via ERW (caiso_curtailment_profile). "
            "Solar power turned away (curtailed), by Pacific clock hour; 2019 the whole year, 2026 January to November.")
     xt = [{"i": h, "label": hl(h)} for h in (0, 6, 12, 18)] + [{"i": 23, "label": "11 pm"}]
+    # Reels (13:46): still 35% empty over the night hours. The Reels draw only the hours either year holds any of, said in the source line
+    nz = [h for h in hrs if SH[2019][h] > 0 or SH[2026][h] > 0]
+    hr_ig = list(range(min(nz), max(nz) + 1))
+    same("curtailhr: the hours outside those drawn in the Reels hold nothing in either year",
+         sum(SH[y][h] for y in (2019, 2026) for h in hrs if h not in hr_ig), 0.0)
+    h0 = hr_ig[0]
+    sh19 = SH[2019][14] + SH[2019][15]
+    S.CHECKS.append(f"note curtailhr: Reels hours {hl(hr_ig[0])} to {hl(hr_ig[-1] + 1)}; 2 pm to 4 pm share 2019 {sh19:.1f}")
+    ig_share = dict(REELS["ig"], titleLines=3, scale=1.3,
+                    source=src + f" Each year's hours add to 100%; none before {hl(hr_ig[0])} or from {hl(hr_ig[-1] + 1)} in either year.",
+                    x=[f"from {hl(h)} to {hl(h + 1)}" for h in hr_ig],
+                    xTicks=[{"i": h - h0, "label": hl(h)} for h in (6, 9, 12, 15, 18) if h in hr_ig],
+                    yMax=15, yTicks=[{"v": 0, "label": "0"}, {"v": 5, "label": "5"}, {"v": 10, "label": "10"}, {"v": 15, "label": "15%"}],
+                    series=[{"name": "", "tone": "cardinal", "values": [round(SH[2026][h], 4) for h in hr_ig]},
+                            {"name": "", "tone": "mark", "values": [round(SH[2019][h], 4) for h in hr_ig]}],
+                    holdI=top[2026] - h0,
+                    notes=[{"i": 16 - h0, "text": ["2026"], "dx": 24, "dy": -6, "anchor": "left", "tone": "cardinal", "series": 0},
+                           {"i": 9 - h0, "text": ["2019"], "dx": -24, "dy": -6, "anchor": "right", "tone": "ink", "series": 1},
+                           # 13:48: in short lines after 6 pm, where both years are under 0.6%
+                           {"i": 15 - h0, "at": "plot", "px": 1.0, "py": 0.94, "text": ["2 pm to", "4 pm:", "24% of", "2026's,", f"{sh19:.0f}% of", "2019's"],
+                            "anchor": "right", "tone": "cardinal", "series": 0}],
+                    endWords=["Most in 2026:", "2 pm to 3 pm", "Most in 2019:", "noon to 1 pm"], endAt={"px": 0.98, "py": 0.06})
     put({"id": "curtailhr_share", "kind": "run",
          "title": "When in the day California turns away the most solar power, 2019 against 2026",
          "titleLines": 3, "source": src + " Each year's hours add to 100%.",
@@ -93,7 +115,8 @@ def curtail_hour():
          "endAt": {"px": 0.37, "py": 0.11},
          "frames": 300,
          # first Reels film (12:22): the closing words ran off the left edge at px 0.37
-         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, endAt={"px": 0.47, "py": 0.0}), "x": {"scale": 1.08}},
+         # Reels (13:43): the closing words sat on the top gridline and 35% of the frame was empty: ig_share above
+         "shapes": {"ig": ig_share, "x": {"scale": 1.08}},
          "facts": {"question": "q627", "share_2019": SH[2019], "share_2026": SH[2026]}})
     # first films (12:20 and 12:24): the night hours left a third of the frame empty, and in Reels the figure ran into the tall bars.
     # The bars run from 5 am to 9 pm: every hour outside them is exactly zero in 2026 (checked here), as the source line says.
@@ -111,7 +134,19 @@ def curtail_hour():
          "yMax": 700, "yTicks": [{"v": 0, "label": "0"}, {"v": 200, "label": "200"}, {"v": 400, "label": "400"}, {"v": 600, "label": "600 GWh"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": " GWh", "series": 0, "words": "of solar turned away in 2026,\nJanuary to November,"},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": {"scale": 1.08}},
+         # Reels (13:43): the four-line title ran into the figure and the notes sat on bars. The figure goes inside the plot, over bars
+         # drawn to 960 GWh (it is 312 px tall and spans the bars from 6 am to 4 pm); the same two notes, in short lines, over the evening hours
+         # Reels (13:46): 27% empty: each bar's GWh written over it in the Reels (the figures drawn, from the same table)
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True, yMax=880,
+                               # 13:50: 26% empty at 960; at 880 the figure's words still clear every bar (they end left of 2 pm's), and the axis words stop at 400
+                               yTicks=[{"v": 0, "label": "0"}, {"v": 200, "label": "200"}, {"v": 400, "label": "400 GWh"}],
+                               rows=[{"label": hl(h), "value": round(H[2026][h] / 1e3, 4), "display": f"{H[2026][h] / 1e3:.0f}",
+                                      "tone": "cardinal" if h == top[2026] else "ink", "tick": h in (6, 8, 10, 12, 14, 16, 18, 20), "name": f"from {hl(h)} to {hl(h + 1)}"} for h in hb],
+                               # 13:52: 26% empty (59 of 228 squares); the space over 5 to 7 am says what the hours before hold (checked above: nothing)
+                               notes=[{"i": 0, "dx": -20, "dy": -575, "anchor": "left", "tone": "ink", "series": 0, "text": ["None before", "5 am"]},
+                                      {"i": len(hb) - 1, "dx": 24, "dy": -68, "anchor": "right", "tone": "ink", "series": 0, "text": ["In 2019", "the most:", "noon to", "1 pm"]},
+                                      {"i": len(hb) - 1, "dx": 24, "dy": -340, "anchor": "right", "tone": "ink", "series": 0,
+                                       "text": ["5.1 TWh", "in all,", "49% more", "than Jan.", "to Nov.", "2025"]}]), "x": {"scale": 1.08}},
          "facts": {"question": "q627", "gwh_2026": {str(h): H[2026][h] / 1e3 for h in hrs}}})
 
 
@@ -153,7 +188,7 @@ def agreements():
          # second film (12:24): 31% empty; 2024's level drawn across, checked above
          "ref": {"v": round(E[2024] / 1e3, 4), "label": "2024: 29.0 GW"},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, tickerIn=True), "x": {"scale": 1.08}},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, tickerIn=True), "x": {"scale": 1.14}},
          "facts": {"question": "q629", "ercot_mw": {str(y): E[y] for y in ys}}})
     names = {"iso_ne": "New England", "miso": "Midwest (MISO)", "caiso": "California", "ercot": "Texas"}
     order = ["iso_ne", "miso", "caiso", "ercot"]     # the figure ends on the last bar: Texas last
@@ -173,7 +208,7 @@ def agreements():
                    # second film (12:24): 33% empty over the Midwest and California; Texas's 2024, checked above
                    {"i": 1, "dx": 110, "dy": -150, "tone": "cardinal", "series": 0, "text": ["Texas in 2024:", "29.0 GW"]}],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3)},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3), "x": {"scale": 1.12}},
          "facts": {"question": "q629", "mw_2025_dated": {k: G[k] for k in order}}})
 
 

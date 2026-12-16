@@ -1,0 +1,55 @@
+# Chain 920, q689: Which single power line held back the most power in 2026, counted in hours?
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T14:23:21Z
+# Careful: Answered for the two grids the table holds (CAISO and SPP, day-ahead): hours bound in 2026 by constraint and contingency (the table's entity), and by constraint alone (summed over its contingencies, so an hour can count twice). A constraint is a line, a transformer or a group of them. December 2026 is part of a month. Texas's grid is not in the table.
+# constraints_binding_monthly: Retrieved: 20261216T030107Z (UTC) by warehouse/derived/congestion_page.py
+# constraints_binding_monthly: Source: erw:constraints_binding_monthly ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_congestion.md
+# constraints_binding_monthly: File holds 228468 rows, 2014-03-01T00:00:00Z to 2026-12-01T00:00:00Z (caiso_dam: 63884 rows, 2015-01-01T00:00:00Z to 2026-12-01T00:00:00Z, 3824 entities; spp_dam: 164584 rows, 2014-03-01T00:00:00Z to 2026-12-01T00:00:00Z, 12643 entities). This run wrote 228468 rows: 0 new, 228468 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, 
+table,entity,variable,ts_utc,value,role,label
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-01-01T00:00:00Z,631.0,caiso_dam_pair,2026-01
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-02-01T00:00:00Z,352.0,caiso_dam_pair,2026-02
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-03-01T00:00:00Z,545.0,caiso_dam_pair,2026-03
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-04-01T00:00:00Z,648.0,caiso_dam_pair,2026-04
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-05-01T00:00:00Z,686.0,caiso_dam_pair,2026-05
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-06-01T00:00:00Z,542.0,caiso_dam_pair,2026-06
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-07-01T00:00:00Z,644.0,caiso_dam_pair,2026-07
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-08-01T00:00:00Z,694.0,caiso_dam_pair,2026-08
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-09-01T00:00:00Z,681.0,caiso_dam_pair,2026-09
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-10-01T00:00:00Z,678.0,caiso_dam_pair,2026-10
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-11-01T00:00:00Z,657.0,caiso_dam_pair,2026-11
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-12-01T00:00:00Z,353.0,caiso_dam_pair,2026-12
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-01-01T00:00:00Z,631.0,caiso_dam_con,2026-01
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-02-01T00:00:00Z,352.0,caiso_dam_con,2026-02
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-03-01T00:00:00Z,545.0,caiso_dam_con,2026-03
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-04-01T00:00:00Z,648.0,caiso_dam_con,2026-04
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-05-01T00:00:00Z,686.0,caiso_dam_con,2026-05
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-06-01T00:00:00Z,542.0,caiso_dam_con,2026-06
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-07-01T00:00:00Z,644.0,caiso_dam_con,2026-07
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-08-01T00:00:00Z,694.0,caiso_dam_con,2026-08
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-09-01T00:00:00Z,681.0,caiso_dam_con,2026-09
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-10-01T00:00:00Z,678.0,caiso_dam_con,2026-10
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-11-01T00:00:00Z,657.0,caiso_dam_con,2026-11
+constraints_binding_monthly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours_bound,2026-12-01T00:00:00Z,353.0,caiso_dam_con,2026-12
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-01-01T00:00:00Z,741.0,spp_dam_pair,2026-01
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-02-01T00:00:00Z,144.0,spp_dam_pair,2026-02
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-03-01T00:00:00Z,454.0,spp_dam_pair,2026-03
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-04-01T00:00:00Z,718.0,spp_dam_pair,2026-04
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-05-01T00:00:00Z,735.0,spp_dam_pair,2026-05
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-06-01T00:00:00Z,720.0,spp_dam_pair,2026-06
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-07-01T00:00:00Z,744.0,spp_dam_pair,2026-07
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-08-01T00:00:00Z,742.0,spp_dam_pair,2026-08
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-09-01T00:00:00Z,720.0,spp_dam_pair,2026-09
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-10-01T00:00:00Z,743.0,spp_dam_pair,2026-10
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-11-01T00:00:00Z,721.0,spp_dam_pair,2026-11
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-12-01T00:00:00Z,358.0,spp_dam_pair,2026-12
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-01-01T00:00:00Z,741.0,spp_dam_con,2026-01
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-02-01T00:00:00Z,144.0,spp_dam_con,2026-02
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-03-01T00:00:00Z,454.0,spp_dam_con,2026-03
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-04-01T00:00:00Z,718.0,spp_dam_con,2026-04
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-05-01T00:00:00Z,735.0,spp_dam_con,2026-05
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-06-01T00:00:00Z,720.0,spp_dam_con,2026-06
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-07-01T00:00:00Z,744.0,spp_dam_con,2026-07
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-08-01T00:00:00Z,742.0,spp_dam_con,2026-08
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-09-01T00:00:00Z,720.0,spp_dam_con,2026-09
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-10-01T00:00:00Z,743.0,spp_dam_con,2026-10
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-11-01T00:00:00Z,721.0,spp_dam_con,2026-11
+constraints_binding_monthly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours_bound,2026-12-01T00:00:00Z,358.0,spp_dam_con,2026-12

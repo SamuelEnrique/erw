@@ -1,5 +1,5 @@
 # Chain 920, q655: Which EU country added the most wind power capacity in the newest year held, and how do the EU's additions compare with its best year?
-# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
 # Careful: Eurostat, electricity production capacities for renewables (nrg_inf_epcrw), wind (RA300), net capacity at the year's end, MW, to 2024 (the newest): each member's end of 2024 less its end of 2023, and the EU27 aggregate's change each year from 1991. A net change: new turbines less those taken down. Rows: the changes, built from the table.
 # eurostat_renewable_capacity_annual: Retrieved: 20261023T225654Z (UTC) by warehouse/connectors/eurostat_res_capacity.py; the data retrieved 2026-10-23T22:50:58Z; Eurostat's last update 09/10/26 23:00:00
 # eurostat_renewable_capacity_annual: Source: eurostat:nrg_inf_epcrw Eurostat, Electricity production capacities for renewables and wastes (nrg_inf_epcrw), https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epcrw/default/table

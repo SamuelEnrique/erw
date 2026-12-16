@@ -1,0 +1,170 @@
+{
+ "id": "febmid_bars",
+ "kind": "bars",
+ "title": "Texas's typical power price from noon to 4 pm each February, 2015 to 2026",
+ "titleLines": 3,
+ "source": "Source: ERCOT real-time prices via ERW (ercot_peak_premium_monthly). Median of February's 15-minute prices at ERCOT's hub average, noon to 4 pm Central clock. Wholesale, not a bill. The typical price is the median.",
+ "rows": [
+  {
+   "label": "2015",
+   "value": 20.565,
+   "display": "$20.57",
+   "tone": "ink",
+   "tick": true,
+   "name": "2015"
+  },
+  {
+   "label": "2016",
+   "value": 14.875,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2016"
+  },
+  {
+   "label": "2017",
+   "value": 20.37,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2017"
+  },
+  {
+   "label": "2018",
+   "value": 19.655,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "2018"
+  },
+  {
+   "label": "2019",
+   "value": 18.67,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2019"
+  },
+  {
+   "label": "2020",
+   "value": 15.94,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2020"
+  },
+  {
+   "label": "2021",
+   "value": 18.72,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "2021"
+  },
+  {
+   "label": "2022",
+   "value": 23.12,
+   "display": "$23.12",
+   "tone": "ink",
+   "tick": false,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 10.625,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 4.925,
+   "display": "$4.92",
+   "tone": "ink",
+   "tick": true,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 17.48,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 2.99,
+   "display": "$2.99",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "yMax": 26,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "$20 a MWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a MWh at midday\nin February"
+ },
+ "notes": [
+  {
+   "i": 10,
+   "dx": 104,
+   "dy": -14,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "The lowest of any",
+    "month since 2015"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q668",
+  "february_midday_median": {
+   "2015": 20.565,
+   "2016": 14.875,
+   "2017": 20.37,
+   "2018": 19.655,
+   "2019": 18.67,
+   "2020": 15.94,
+   "2021": 18.72,
+   "2022": 23.12,
+   "2023": 10.625,
+   "2024": 4.925,
+   "2025": 17.48,
+   "2026": 2.99
+  }
+ }
+}

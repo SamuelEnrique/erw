@@ -1,0 +1,21 @@
+# Chain 920, q682: How cold was the coldest hour of last winter where each grid's weather is measured, against the winter before?
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T14:23:21Z
+# Careful: NOAA's hourly temperature at five airports a grid, weighted by their metropolitan areas' people (the ERW's grid weather table): December to February, 2025-26 against 2024-25, UTC months. A grid's hour is written only when all five stations hold it.
+# noaa_grid_weather_hourly: Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py
+# noaa_grid_weather_hourly: Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_grid_weather_hourly: Source: noaa:lcd_v2 NOAA National Centers for Environmental Information, Local Climatological Data version 2, https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+table,entity,variable,ts_utc,value,role,label
+noaa_grid_weather_hourly,iso:miso,temperature_f,2026-01-24T13:00:00Z,-6.87,min_miso_w2526,2026-01-24T13:00:00Z
+noaa_grid_weather_hourly,iso:spp,temperature_f,2025-02-20T12:00:00Z,-4.7,min_spp_w2425,2025-02-20T12:00:00Z
+noaa_grid_weather_hourly,iso:miso,temperature_f,2025-01-21T12:00:00Z,-3.02,min_miso_w2425,2025-01-21T12:00:00Z
+noaa_grid_weather_hourly,iso:spp,temperature_f,2026-01-26T14:00:00Z,0.41,min_spp_w2526,2026-01-26T14:00:00Z
+noaa_grid_weather_hourly,iso:isone,temperature_f,2026-02-08T12:00:00Z,1.86,min_isone_w2526,2026-02-08T12:00:00Z
+noaa_grid_weather_hourly,iso:pjm,temperature_f,2026-01-24T11:00:00Z,2.3,min_pjm_w2526,2026-01-24T11:00:00Z
+noaa_grid_weather_hourly,iso:nyiso,temperature_f,2026-02-08T12:00:00Z,3.5,min_nyiso_w2526,2026-02-08T12:00:00Z
+noaa_grid_weather_hourly,iso:pjm,temperature_f,2025-01-21T13:00:00Z,4.39,min_pjm_w2425,2025-01-21T13:00:00Z
+noaa_grid_weather_hourly,iso:isone,temperature_f,2025-01-22T12:00:00Z,7.24,min_isone_w2425,2025-01-22T12:00:00Z
+noaa_grid_weather_hourly,iso:nyiso,temperature_f,2025-01-22T13:00:00Z,9.54,min_nyiso_w2425,2025-01-22T13:00:00Z
+noaa_grid_weather_hourly,iso:ercot,temperature_f,2025-02-20T13:00:00Z,20.26,min_ercot_w2425,2025-02-20T13:00:00Z
+noaa_grid_weather_hourly,iso:ercot,temperature_f,2026-01-26T12:00:00Z,20.68,min_ercot_w2526,2026-01-26T12:00:00Z
+noaa_grid_weather_hourly,iso:caiso,temperature_f,2026-02-21T14:00:00Z,43.1,min_caiso_w2526,2026-02-21T14:00:00Z
+noaa_grid_weather_hourly,iso:caiso,temperature_f,2025-01-28T14:00:00Z,43.87,min_caiso_w2425,2025-01-28T14:00:00Z

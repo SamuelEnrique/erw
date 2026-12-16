@@ -1,5 +1,5 @@
 # Chain 920, q658: How much of the electricity Luxembourg's suppliers sell comes from renewable sources, against ten years ago?
-# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
 # Careful: STATEC (LUSTAT DF_A4209): the mix of the electricity supplied to Luxembourg's end users by source, as suppliers disclose it, per cent, 2009 to 2024 (2024 the newest). The suppliers' disclosed mix, largely bought with certificates of origin: not the generation in Luxembourg.
 # statec_lu_supplier_mix_annual: Retrieved: 20261026T020104Z (UTC) by warehouse/connectors/statec_supplier_mix.py; the file retrieved 2026-10-26T01:59:35Z
 # statec_lu_supplier_mix_annual: Source: statec:lustat_df_a4209 STATEC, LUSTAT, DF_A4209 National mix of electricity provided to the end-users (in %)

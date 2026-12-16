@@ -1,0 +1,44 @@
+PASS curtailhr_share_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 25%  front load 11%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 26% empty
+     ####........
+     ###########.
+     ###########.
+     ##########..
+     ###########.
+     ##########..
+     ##...#......
+     ....###.####
+     ...##.######
+     ##########..
+     ...#######..
+     ..#######...
+     ..########..
+     #.########..
+     ..##########
+     .###########
+     .###########
+     ############
+     ###########.
+1 films read, 1 pass, 0 fail
+PASS curtailhr_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 14%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 29% empty
+     ####........
+     ##########..
+     ############
+     ########....
+     #######.....
+     .########...
+     .########...
+     .#######....
+     .#######....
+     ....####....
+     #########.#.
+     ############
+     ..##########
+     ..##########
+     ############
+     ..##########
+     ..##########
+     ############
+     ###########.
+1 films read, 1 pass, 0 fail

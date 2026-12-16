@@ -1,0 +1,119 @@
+{
+ "id": "caalert_bars",
+ "kind": "bars",
+ "title": "Energy emergency alerts from California's grid operator each year, 2022 to 2026",
+ "titleLines": 3,
+ "source": "Source: EIA-930 hourly demand of the CAISO balancing area, and CAISO's notices, via ERW (caiso_reliability_daily). Energy emergency alerts, stages 1 to 3, counted one a day a stage.",
+ "rows": [
+  {
+   "label": "2022",
+   "value": 11.0,
+   "display": "11",
+   "tone": "ink",
+   "tick": true,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 1.0,
+   "display": "1",
+   "tone": "ink",
+   "tick": true,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 0,
+   "display": "0",
+   "tone": "ink",
+   "tick": true,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 0,
+   "display": "0",
+   "tone": "ink",
+   "tick": true,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 0,
+   "display": "0",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "yMax": 12,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10 alerts"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " alerts",
+  "series": 0,
+  "words": "in"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 80,
+   "dy": 170,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "Peak: 51,104 MW,",
+    "6 September 2022"
+   ]
+  },
+  {
+   "i": 4,
+   "dx": -20,
+   "dy": -150,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "Peak: 49,959 MW,",
+    "9 September 2026,",
+    "1,145 MW short"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q663",
+  "alerts": {
+   "2022": 11.0,
+   "2023": 1.0
+  },
+  "peak_2022": 51104.0,
+  "peak_2026": 49959.0
+ }
+}

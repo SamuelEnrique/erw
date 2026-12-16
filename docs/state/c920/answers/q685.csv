@@ -1,0 +1,13 @@
+# Chain 920, q685: How much jet fuel did America's refineries make in the weeks before Christmas, against the same weeks a year earlier?
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T14:23:21Z
+# Careful: Refused as asked: EIA's weekly refinery table holds inputs, operable capacity and utilization (by PADD only), not what the refineries made. What is held instead: the U.S. refiners' net input of crude oil, thousand barrels a day, in the weeks ending 1 to 24 December.
+# eia_refinery_weekly: Retrieved: 20261021T214804Z (UTC) by warehouse/connectors/eia_refinery_weekly.py; 0 requests of 19
+# eia_refinery_weekly: Source: eia:petroleum/pnp/wiup U.S. Energy Information Administration, Weekly Petroleum Status Report, refinery inputs and utilization (API v2, route petroleum/pnp/wiup), https://www.eia.gov/petroleum/supply/weekly/
+# eia_refinery_weekly: File holds 50753 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_refinery_weekly,eia_refinery:WCRRIUS2,refinery_net_input,2024-12-06T00:00:00Z,16659.0,c2024,2024-12-06
+eia_refinery_weekly,eia_refinery:WCRRIUS2,refinery_net_input,2024-12-13T00:00:00Z,16611.0,c2024,2024-12-13
+eia_refinery_weekly,eia_refinery:WCRRIUS2,refinery_net_input,2024-12-20T00:00:00Z,16816.0,c2024,2024-12-20
+eia_refinery_weekly,eia_refinery:WCRRIUS2,refinery_net_input,2025-12-05T00:00:00Z,16860.0,c2025,2025-12-05
+eia_refinery_weekly,eia_refinery:WCRRIUS2,refinery_net_input,2025-12-12T00:00:00Z,16988.0,c2025,2025-12-12
+eia_refinery_weekly,eia_refinery:WCRRIUS2,refinery_net_input,2025-12-19T00:00:00Z,16776.0,c2025,2025-12-19
