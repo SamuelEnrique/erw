@@ -1,5 +1,5 @@
 # Chain 920, q256: What is the country's largest power plant, and how much electricity does it make?
-# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:42:50Z
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:48:20Z
 # Careful: By capacity: EIA-860M, its 2026-10 edition, the generators in operation (status OP) in the states and DC, nameplate MW summed by plant. By electricity made: EIA-923, 2024 (the newest full year held), each plant's net generation from all fuels. Homes: the plant's year over the average home's use of 2024 (EIA-861M, residential sales over customers).
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py

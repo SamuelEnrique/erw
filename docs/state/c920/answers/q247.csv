@@ -1,5 +1,5 @@
 # Chain 920, q247: How much does the country spend on energy for each American, every fuel and every use, and is it more than in 2001?
-# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:42:50Z
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:48:20Z
 # Careful: EIA SEDS, total energy expenditures of the US (homes, businesses, industry and transport, every fuel; USD of each year), over SEDS's resident population, 1990 to 2024, the newest year held. Dollars of each year: no price index is held, so the rise since 2001 includes inflation. 2026 is not held.
 # eia_seds_state_energy: Retrieved: 20261021T215413Z (UTC) by warehouse/connectors/eia_seds.py; 0 requests of 20
 # eia_seds_state_energy: Source: eia:seds U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/

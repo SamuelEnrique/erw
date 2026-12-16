@@ -161,6 +161,23 @@ def main():
             a_, p0 = SAL[("US", "RES", m_)], PRI[("US", "RES", m_)]
             rows += [row(T1, a_.entity, "retail_sales", a_.ts_utc, a_.value, f"mwh{y}", m_), row(T8, p0.entity, "retail_price", p0.ts_utc, p0.value, f"p{y}", m_)]
         spec += [["sum", f"mwh_{y}", f"mwh{y}"]]
+    for mm in range(1, lme + 1):
+        m_ = f"2026-{mm:02d}"
+        a_, p0 = SAL[("US", "RES", m_)], PRI[("US", "RES", m_)]
+        rows += [row(T1, a_.entity, "retail_sales", a_.ts_utc, a_.value, "mwh2026", m_), row(T8, p0.entity, "retail_price", p0.ts_utc, p0.value, "p2026", m_)]
+    spec += [["sum", "mwh_2026_ytd", "mwh2026"]]
+    sty = {}
+    for s_ in STATES:
+        ys_ = [y for y in yrs5 if all((s_, "RES", f"{y}-{mm:02d}") in SAL and (s_, "RES", f"{y}-{mm:02d}") in PRI for mm in range(1, 13))]
+        if ys_ != yrs5:
+            continue
+        sty[s_] = ys_
+        for y in ys_:
+            for mm in range(1, 13):
+                m_ = f"{y}-{mm:02d}"
+                a_, p0 = SAL[(s_, "RES", m_)], PRI[(s_, "RES", m_)]
+                rows += [row(T1, a_.entity, "retail_sales", a_.ts_utc, a_.value, f"{s_}_mwh{y}", m_), row(T8, p0.entity, "retail_price", p0.ts_utc, p0.value, f"{s_}_p{y}", m_)]
+            spec.append(["sum", f"{s_}_mwh_{y}", f"{s_}_mwh{y}"])
     T5 = "eia_seds_state_energy"
     se = read(T5, usecols=["entity", "variable", "ts_utc", "value"])
     sd = se[se.entity == "eia_seds:ESRCD:US"].assign(y=lambda x: x.ts_utc.str[:4]).drop_duplicates("y").set_index("y").sort_index()
@@ -180,6 +197,14 @@ def main():
     m9 = list(range(1, lme + 1))
     p26 = sum(SAL[("US", "RES", f"2026-{mm:02d}")].value * PRI[("US", "RES", f"2026-{mm:02d}")].value for mm in m9) / sum(SAL[("US", "RES", f"2026-{mm:02d}")].value for mm in m9) / 10
     p25 = sum(SAL[("US", "RES", f"2025-{mm:02d}")].value * PRI[("US", "RES", f"2025-{mm:02d}")].value for mm in m9) / sum(SAL[("US", "RES", f"2025-{mm:02d}")].value for mm in m9) / 10
+    for s_, ys_ in sty.items():
+        pp_ = {y: sum(SAL[(s_, "RES", f"{y}-{mm:02d}")].value * PRI[(s_, "RES", f"{y}-{mm:02d}")].value for mm in range(1, 13)) / f[f"{s_}_mwh_{y}"] / 10 for y in ys_}
+        fl_ = [y for y in ys_[1:] if pp_[y] < pp_[y - 1]]
+        g[f"{s_}_fell"] = fl_; g[f"{s_}_n_fell"] = len(fl_); g[f"{s_}_last_fall"] = fl_[-1] if fl_ else None
+        g[f"{s_}_rises_to_2025"] = (ys_[-1] - fl_[-1]) if fl_ else ys_[-1] - ys_[0]
+        g[f"{s_}_price_2025"] = pp_[ys_[-1]]
+    g["states_held"] = len(sty); g["states_fell_2025"] = [s_ for s_ in sty if 2025 in g[f"{s_}_fell"]]
+    g["states_never_fell"] = [s_ for s_ in sty if not g[f"{s_}_fell"]]
     g.update({"fell_861m": fell, "fell_seds": fell_s, "last_fall": fell[-1] if fell else None, "n_years": len(yrs5), "p26_ytd": p26, "p25_ytd": p25,
               "last_fall_pct": (pr5[fell[-1]] / pr5[fell[-1] - 1] - 1) * 100 if fell else None})
     A["q245"]["sentence"] = ((f"Yes, but rarely, and not lately: of {len(yrs5) - 1} year-on-year changes from {yrs5[0]} to {yrs5[-1]} the US household price fell in {len(fell)} ({', '.join(str(y) for y in fell)}), "
@@ -338,6 +363,12 @@ def main():
 
     # ---------------- q251: Hawaii's oil
     rows = []; spec = []
+    for y in range(2014, 2027):
+        if y in (2016, 2026):
+            continue
+        for fu_ in ("ALL", "PET", "COW", "SUN", "DPV", "WND"):
+            if genrows(rows, "HI", fu_, y, f"HI_{fu_}_{y}"):
+                spec.append(["sum", f"HI_{fu_}_{y}", f"HI_{fu_}_{y}"])
     for y in (2016, 2026):
         for fu_ in ("ALL", "PET", "COW", "SUN", "DPV", "WND"):
             if genrows(rows, "HI", fu_, y, f"HI_{fu_}_{y}"):
@@ -346,9 +377,14 @@ def main():
         spec += [["sum", f"US_ALL_{y}", f"US_ALL_{y}"], ["sum", f"US_PET_{y}", f"US_PET_{y}"], ["share", f"US_PET_pct_{y}", f"US_PET_{y}", f"US_ALL_{y}"],
                  ["share", f"HI_PET_pct_{y}", f"HI_PET_{y}", f"HI_ALL_{y}"]]
     f = answer("q251", "How much of Hawaii's electricity is still made by burning oil, and how much less than ten years ago?", "", spec, rows, [T10],
-               f"EIA-923 net generation by source, Hawaii and the US, January to {MON[lmg - 1]} of 2016 and of 2026: petroleum's share of all sources. EIA estimates small-scale solar (rooftops) separately; "
+               f"EIA-923 net generation by source, Hawaii and the US, January to {MON[lmg - 1]} of 2016 and of 2026 (Hawaii each year from 2014, when EIA's small-scale solar estimate begins): petroleum's share of all sources. EIA estimates small-scale solar (rooftops) separately; "
                "it is shown beside the share, which is also given with rooftop solar added to all sources.")
     g = A["q251"]["figures"]
+    for y in range(2014, 2027):
+        dpv = f.get(f"HI_DPV_{y}", 0.0); a2 = f[f"HI_ALL_{y}"] + dpv
+        g[f"HI_oil_roof_{y}"] = f.get(f"HI_PET_{y}", 0.0) / a2 * 100; g[f"HI_coal_roof_{y}"] = f.get(f"HI_COW_{y}", 0.0) / a2 * 100; g[f"HI_sun_roof_{y}"] = (f.get(f"HI_SUN_{y}", 0.0) + dpv) / a2 * 100
+    g["HI_coal_roof_2016"] = f["HI_COW_2016"] / (f["HI_ALL_2016"] + f["HI_DPV_2016"]) * 100
+    g["HI_last_coal_year"] = max(y for y in range(2014, 2027) if f.get(f"HI_COW_{y}", 0.0) > 0)
     for y in (2016, 2026):
         dpv = f.get(f"HI_DPV_{y}", 0.0)
         g[f"HI_PET_pct_with_roofs_{y}"] = f[f"HI_PET_{y}"] / (f[f"HI_ALL_{y}"] + dpv) * 100

@@ -1,5 +1,5 @@
 # Chain 920, q254: How many states made no electricity from coal at all in 2026?
-# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:42:50Z
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:48:20Z
 # Careful: EIA-923 net generation from all coal, January to September of 2010 and of 2026, each state and DC. No coal: no row in any month, or zero in every month. A month with no row is either no coal or a value EIA withholds; the states named are checked against both.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

@@ -98,6 +98,20 @@ def main():
             se.setdefault((p[1], p[2], r["ts_utc"][:4]), float(r["value"]))
     sy = sorted(y for (c, s, y) in se if c == "ESRCD" and s == "US")
     put("q245", "fell_seds", [y for i, y in enumerate(sy[1:], 1) if se[("ESRCD", "US", y)] < se[("ESRCD", "US", sy[i - 1])]])
+    held = []
+    for st in STATES:
+        pp_ = {}
+        for y in range(2001, 2026):
+            ms = [f"{y}-{m:02d}" for m in range(1, 13)]
+            if all((st, "RES", m) in sal and (st, "RES", m) in pri for m in ms):
+                pp_[y] = usd(st, ms) / sum(sal[(st, "RES", m)] for m in ms) / 10
+        if sorted(pp_) != ys:
+            continue
+        held.append(st)
+        fl = [y for y in ys[1:] if pp_[y] < pp_[y - 1]]
+        if st in ("MI", "OR", "RI", "CA", "HI", "OH", "TX"):
+            put("q245", f"{st}_fell", fl); put("q245", f"{st}_rises_to_2025", (ys[-1] - fl[-1]) if fl else ys[-1] - ys[0]); put("q245", f"{st}_price_2025", pp_[2025])
+    put("q245", "states_held", len(held))
     ms9 = [f"2026-{m:02d}" for m in mm]
     put("q245", "p26_ytd", usd("US", ms9) / sum(sal[("US", "RES", m)] for m in ms9) / 10)
 
@@ -182,6 +196,10 @@ def main():
         put("q251", f"HI_sun_pct_with_roofs_{y}", (G("HI", "SUN", y) + G("HI", "DPV", y)) / (G("HI", "ALL", y) + G("HI", "DPV", y)) * 100)
     put("q251", "US_PET_pct_2026", G("US", "PET", 2026) / G("US", "ALL", 2026) * 100); put("q251", "pet_mwh_pct", (G("HI", "PET", 2026) / G("HI", "PET", 2016) - 1) * 100)
     put("q251", "HI_COW_pct_2016", G("HI", "COW", 2016) / G("HI", "ALL", 2016) * 100)
+    for y in range(2014, 2027):
+        a2 = G("HI", "ALL", y) + G("HI", "DPV", y)
+        put("q251", f"HI_oil_roof_{y}", G("HI", "PET", y) / a2 * 100); put("q251", f"HI_sun_roof_{y}", (G("HI", "SUN", y) + G("HI", "DPV", y)) / a2 * 100); put("q251", f"HI_coal_roof_{y}", G("HI", "COW", y) / a2 * 100)
+    put("q251", "HI_last_coal_year", max(y for y in range(2014, 2027) if G("HI", "COW", y) > 0))
     nuc = {s: G(s, "NUC", 2026) / G(s, "ALL", 2026) * 100 for s in STATES if has(s, "ALL", 2026) and has(s, "NUC", 2026)}
     put("q252", "order", sorted(nuc, key=lambda s: -nuc[s])); put("q252", "n_states_nuclear", len(nuc)); put("q252", "US_NUC_pct", G("US", "NUC", 2026) / G("US", "ALL", 2026) * 100)
     put("q252", "NH_NUC_pct", nuc["NH"])

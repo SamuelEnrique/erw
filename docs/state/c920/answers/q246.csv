@@ -1,5 +1,5 @@
 # Chain 920, q246: Which electricity company's homes paid the most for a kilowatt-hour, and which the least?
-# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:42:50Z
+# Built by docs/state/c920/answers/build_o.py, 2026-12-16T00:48:20Z
 # Careful: EIA-861, 2025, each utility in each state where it sells bundled service (power and delivery from one company) to at least 100,000 residential customers: residential revenue (USD) over residential sales (MWh). Retail power marketers (such as Texas's competitive retailers), community choice aggregators and behind-the-meter sellers are left out: they are not the wires company. Homes that buy power from a separate supplier are not in these rows; taxes EIA does not count are not in the revenue. A company that sells in two states counts once in each.
 # eia861_utility_sales: Retrieved: 20261023T002436Z (UTC) by warehouse/connectors/eia861_sales.py
 # eia861_utility_sales: Source: eia:eia861 U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Sales_Ult_Cust), https://www.eia.gov/electricity/data/eia861/
