@@ -1,5 +1,5 @@
 # Chain 920, q857: How much of the nuclear fleet's capacity was out in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
 # Careful: EIA's daily nuclear outages by reactor, MW: the capacity out summed over every reactor in the table (95 each day) over the capacity summed, 1 to 15 December (the table's days), 2026 against 2025; the day with the most out, and the reactor out the most on average.
 # eia_nuclear_outages_generator_daily: Retrieved: 20261216T185952Z (UTC) by warehouse/connectors/eia_nuclear_outages_generator.py; 1 requests of 98
 # eia_nuclear_outages_generator_daily: Source: eia:nuclear-outages/generator-nuclear-outages U.S. Energy Information Administration, Status of U.S. Nuclear Outages (API v2), https://www.eia.gov/nuclear/outages/

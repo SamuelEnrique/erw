@@ -1,5 +1,5 @@
 # Chain 920, q859: Which grid brought in the most power from its neighbours in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
 # Careful: EIA-930's daily total interchange of the seven ISO grids, MWh (positive: more sent out than brought in; negative: a net import), summed over the days of 1 to 14 December held in both years for that grid (ERCOT misses three days of December 2025, CAISO and ISO-NE one of 2026).
 # eia930_daily_total_interchange: Retrieved: 20261216T184053Z (UTC) by warehouse/connectors/eia930_daily_total_interchange.py (2,136 rows pulled this run; earlier months from checkpoints)
 # eia930_daily_total_interchange: Source: eia930:daily_total_interchange U.S. Energy Information Administration, Form EIA-930, daily total interchange by balancing authority (API route electricity/rto/daily-region-data, type TI), https://www.eia.gov/electricity/gridmonitor/

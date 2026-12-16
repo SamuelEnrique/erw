@@ -1,5 +1,5 @@
 # Chain 920, q858: Which place on Texas's grid had the largest evening price premium in November 2026, against October?
-# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
 # Careful: The ERW's ERCOT peak premium by node: the median real-time price of the evening peak less the median of midday, USD per MWh, each month; the table holds October and November 2026 only, at 312 places (resource nodes, hubs and load zones).
 # ercot_peak_premium_node_monthly: Retrieved: 20261116T195645Z (UTC) by warehouse/derived/ercot_node_peak_premium.py
 # ercot_peak_premium_node_monthly: Source: erw:ercot_node_peak_premium ERW derived metrics, ERCOT peak premium method (docs/methods/ercot_peak_premium.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_peak_premium.md

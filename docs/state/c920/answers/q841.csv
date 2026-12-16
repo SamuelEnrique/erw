@@ -1,5 +1,5 @@
 # Chain 920, q841: Which fuel made the most of the lower 48's electricity in the first two weeks of December 2026, and how did its share compare with September's?
-# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
 # Careful: In part: eia930_all_generation begins 26 August 2026, so no December 2025. EIA-930's hourly net generation of the lower 48 by fuel, MW in each hour taken as MWh: each fuel's share of all net generation (net_generation_mw), 1 to 14 December 2026 (UTC days, the last whole day held) against 1 to 30 September 2026. A fuel missing in an hour counts as zero in that hour.
 # eia930_all_generation: Rebuilt from the ERW archive by warehouse/archive/restore.py through the session 29 map (warehouse/metadata/table_migrations.csv), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia930_all_generation: Retrieved: 20261216T080357Z (UTC), the newest retrieval of its members (eia930_us48_generation); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.

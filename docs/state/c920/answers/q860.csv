@@ -1,5 +1,5 @@
 # Chain 920, q860: In the darkest, calmest hour of December 2026 so far, how much wind and solar power could Texas's grid have made, against December 2025?
-# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
 # Careful: In part: the table begins 28 September 2026, so no December 2025. ERCOT's high sustained limits of all its wind and solar plants (what they could have made), MW each hour, wind and solar added in the hours holding both: the lowest hour of 1 to 15 December 2026, against the lowest of November 2026, Central days.
 # ercot_wind_solar_hsl_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # ercot_wind_solar_hsl_hourly: Retrieved: 20261216T083401Z (UTC) by warehouse/connectors/ercot_wind_solar_history.py --write, from the files --pull saved

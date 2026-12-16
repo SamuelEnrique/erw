@@ -1,5 +1,5 @@
 # Chain 920, q846: How much power did the central plains grid buy a day ahead in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
 # Careful: SPP's day-ahead cleared demand (Total Demand), hourly MW taken as MWh, summed over 1 to 12 December, Central days (the last whole day held in 2026), 2026 against 2025. SPP's own footprint (spp:SPP) is compared; its western part (spp:SWPW), which joined SPP's market in April 2026 and is held only in 2026, is given apart.
 # spp_dam_cleared_energy: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # spp_dam_cleared_energy: Retrieved: 20261212T160512Z (UTC) by warehouse/connectors/spp_dam_cleared.py

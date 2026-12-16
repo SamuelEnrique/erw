@@ -1,5 +1,5 @@
 # Chain 920, q855: How many MW of each kind asked to connect to California's grid in 2026, against 2025?
-# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
 # Careful: Answered in part: CAISO's queue as the ERW read it on 14 December 2026 holds no request dated after 2023 (CAISO takes requests in cluster windows; the table holds none for 2024, 2025 or 2026). The latest queue date held and the requests of each year are given.
 # caiso_interconnection_queue: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # caiso_interconnection_queue: Retrieved: 20261214T153310Z (UTC) by warehouse/connectors/iso_queues.py via gridstatus 0.36.0 CAISO.get_interconnection_queue

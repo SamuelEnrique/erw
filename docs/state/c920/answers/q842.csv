@@ -1,5 +1,5 @@
 # Chain 920, q842: Which place on Texas's grid paid the most for power in real time in the first half of December 2026, and how far above the hub?
-# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
 # Careful: ERCOT's real-time settlement point prices, USD per MWh, every 15 minutes: the mean of 1 to 15 December 2026 (Central days) at each resource node (x_point_type RN; the table holds 293 of them, and the hubs and load zones apart), against ERCOT's hub average (HB_HUBAVG). The table begins 28 September 2026, so no December 2025.
 # ercot_rtm_node_prices: Retrieved: 20261216T182256Z (UTC) by warehouse/connectors/ercot_rt_spp.py
 # ercot_rtm_node_prices: Source: ercot:NP6-905-CD ERCOT, Settlement Point Prices at Resource Nodes, Hubs and Load Zones (report type 12301), https://www.ercot.com/mp/data-products/data-product-details?id=NP6-905-CD

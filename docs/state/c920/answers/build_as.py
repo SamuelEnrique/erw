@@ -371,6 +371,13 @@ def main():
             set_("q852", f, f"{k_}_max_{y}", float(gz.loc[(en, y), "max"]))
             rows.append(row(T, en, "spp_rtm_mean_1_to_12_december", f"{y}-12-01T06:00:00Z", float(gz.loc[(en, y), "mean"]), "mean", f"{k_} {y}"))
         set_("q852", f, f"{k_}_change_pct", pc(gz.loc[(en, "2026"), "mean"], gz.loc[(en, "2025"), "mean"]))
+        for y in ("2025", "2026"):   # round Y43's charts and faults: the median, the quarter-hours above $100, each day's mean
+            zz = z[(z.entity == en) & (z.y == y)]
+            set_("q852", f, f"{k_}_median_{y}", float(zz.value.median())); set_("q852", f, f"{k_}_above100_{y}", int((zz.value > 100).sum()))
+            rows.append(row(T, en, "spp_rtm_median_1_to_12_december", f"{y}-12-01T06:00:00Z", f[f"{k_}_median_{y}"], "median", f"{k_} {y}"))
+            for d_, x_ in zz.groupby("d").value.mean().items():
+                set_("q852", f, f"{k_}_day_{d_}", float(x_))
+                rows.append(row(T, en, "spp_rtm_mean_day", f"{d_}T06:00:00Z", float(x_), "day", f"{k_} {d_}"))
     set_("q852", f, "top_2026", max(es, key=lambda en: (gz.loc[(en, "2026"), "mean"], en)).split(":")[1])
     set_("q852", f, "top_2025", max(es, key=lambda en: (gz.loc[(en, "2025"), "mean"], en)).split(":")[1])
     set_("q852", f, "zones", int(len(es)))
@@ -397,6 +404,13 @@ def main():
             set_(q, f, f"all_mw_{y}", float(al.loc[y, "sum"])); set_(q, f, f"all_n_{y}", int(al.loc[y, "size"]))
         set_(q, f, "top_kind_2026", max(ks, key=lambda k_: (f[f"{k_}_mw_2026"], k_))); set_(q, f, "top_kind_2025", max(ks, key=lambda k_: (f[f"{k_}_mw_2025"], k_)))
         set_(q, f, "all_change_pct", pc(f["all_mw_2026"], f["all_mw_2025"]))
+        d["m"] = d.queue_date.str[:7]; gm_ = d.groupby(["k", "m"]).mw.sum()   # round Y43's charts: MW requested each month, by kind
+        for k_ in ks:
+            for y in ("2025", "2026"):
+                for mm in range(1, 13):
+                    x_ = float(gm_.get((k_, f"{y}-{mm:02d}"), 0.0))
+                    set_(q, f, f"{k_}_mw_{y}-{mm:02d}", x_)
+                    rows.append(row(T, f"{T}:{k_}", "capacity_mw_requested_month", f"{y}-{mm:02d}-01T00:00:00Z", x_, "kind_month", f"{k_} {y}-{mm:02d}"))
         return f
 
     def kind_e(x):
