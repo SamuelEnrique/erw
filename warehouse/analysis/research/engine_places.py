@@ -227,3 +227,26 @@ NOT_HELD_RE = NOT_HELD_RE + [
      "state for large loads in ERCOT, in CAISO and in the Southwest Power Pool, each as written, asked as \"What waits for a grid connection do "
      "public filings state for large loads in ERCOT?\", and how long projects took from interconnection request to operation, by grid"),
 ]
+
+
+# chain 910 (session 23190, the sixteenth thirty's rb05, "Where will the 10-year Treasury yield end 2026?", refused as "2026 is not over", and
+# re05, "Which way will the West hub's basis to ERCOT North move this winter?", sent to the planner). Both ask what will be: the engine's
+# forecast words (chain 840) named "will ... be, cost, reach, rise, fall, average, look" and missed "will ... end" and "will ... move". The
+# other verbs of a level to come are named here, with the engine's own reason, so that such a question is refused as a forecast before any
+# answer reads it. Only "will" is read here: "going to" is also a share going to a use ("the share going to data centers ... change")
+FORECAST_190 = "the ERW answers from what was published, not forecasts"
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"\bwill\b.*\b(?:end|ends|move|moves|go|change|climb|drop|close|finish|settle|land|peak|hit|trend|head|"
+                r"widen|narrow|increase|decrease|grow|decline|turn|shift|swing|top|bottom|stand)\b"),
+     FORECAST_190),
+]
+
+# chain 910 (session 23190, the sixteenth thirty's rd05, a founder's "Which climate tech accelerators turn out the most successful grid
+# startups?", sent to the planner, naming nothing). Which accelerator or incubator does best is a judgment, and no table holds accelerators,
+# their startups or how those fared (checked against the coverage file on 15 December 2026)
+ACCELERATORS_190 = ("the ERW holds no table of startup accelerators or incubators, of the startups they took in or of how those fared, and which "
+                    "turns out the most successful is a judgment, not a figure. " + _TRACKERS[0].upper() + _TRACKERS[1:])
+NOT_HELD_RE = NOT_HELD_RE + [
+    (re.compile(r"\b(?:startup |start-up |venture |climate tech |climatetech |cleantech )?(?:accelerators?|incubators?)\b"
+                r"(?![a-z0-9 ,-]{0,30}\b(?:mw|mwh|price|load|demand|plant|reactor|power|electricity)\b)"), ACCELERATORS_190),
+]
