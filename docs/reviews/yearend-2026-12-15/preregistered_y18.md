@@ -1,4 +1,4 @@
-# Round Y18, registered before any reader answers (chain 920, session 25001, 16 December 2026, 04:20 UTC)
+# Round Y18, registered before any reader answers (chain 920, session 25001, 16 December 2026, 04:13 UTC)
 
 The batch is `batch18.md`: twelve posts from Part T's answers (`docs/state/c920/questions_t.md`, `answers/q341` to `q360`).
 

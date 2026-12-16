@@ -1,4 +1,4 @@
-# Round Y18: nine readers on Part T's candidates (chain 920, session 25001, 16 December 2026, about 04:30 UTC)
+# Round Y18: nine readers on Part T's candidates (chain 920, session 25001, 16 December 2026, about 04:17 UTC)
 
 **Setup.**
 - The round was registered in `preregistered_y18.md` before any reader answered. The batch is `batch18.md`.
