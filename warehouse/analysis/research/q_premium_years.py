@@ -125,3 +125,91 @@ SOURCE_PATH = os.path.abspath(__file__)
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'How far did the Texas evening price premium move from 2019 to 2025?'
+
+
+# chain 910 (session 23198, the seventeenth thirty's sd04, a battery developer's "In which year was the evening price premium in Texas at its
+# widest, and how wide was it?", refused for naming no year). Which year the premium was widest (or narrowest) is read by ranking the whole
+# years the table holds (each with every one of its 15-minute intervals): all of them, those since a year named, or those from one year named
+# to another. The widest leads, or the narrowest when only it is asked; a tie goes to the earlier year; every year's premium is in the why
+WHICH_YEAR_198 = re.compile(r"\b(?:which|what) (?:calendar |operating )?year\b|\bthe year (?:in which|when|that)\b")
+WIDE_198 = re.compile(r"\b(?:widest|wides?t|largest|biggest|highest|greatest|most|peak(?:ed)?|top)\b")
+NARROW_198 = re.compile(r"\b(?:narrowest|smallest|lowest|least|weakest|thinnest)\b")
+AVOID = tuple(a for a in AVOID if a not in ("which year", "what year"))
+_compute_198 = compute
+_numbers_198 = numbers
+_card_198 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = (question or "").lower()
+    if not WHICH_YEAR_198.search(q) or not (WIDE_198.search(q) or NARROW_198.search(q)):
+        return _compute_198(in_dir, question)
+    from q_premium_years_count import _hub
+    hub, hub_named = _hub(question)
+    years = sorted(set(re.findall(r"\b((?:19|20)\d\d)\b", q)))
+    since = re.search(r"\bsince (?:the (?:start|beginning|end) of )?((?:19|20)\d\d)\b", q)
+    span = re.search(r"\b(?:from|between) ((?:19|20)\d\d) (?:to|and|through|until) ((?:19|20)\d\d)\b", q)
+    if years and not (since and len(years) == 1) and not (span and len(years) == 2):
+        raise NoData("the question asks which year and names a year without a span; this answer ranks every whole year held, the years since one "
+                     "named, or the years from one named to another")
+    p = read_table("ercot_peak_premium_annual", in_dir, keep=lambda c: (c["entity"] == f"ercot:{hub}") & c["variable"].isin(["peak_minus_midday_median", "n_intervals"]))
+    prem = {r["ts_utc"][:4]: (float(r["value"]), r["retrieved_at"]) for _, r in p[p["variable"] == "peak_minus_midday_median"].iterrows() if r["ts_utc"][5:7] == "01"}
+    n = {r["ts_utc"][:4]: int(float(r["value"])) for _, r in p[p["variable"] == "n_intervals"].iterrows() if r["ts_utc"][5:7] == "01"}
+    whole = sorted(y for y in prem if n.get(y, 0) >= (366 if int(y) % 4 == 0 else 365) * 96)
+    lo, hi = (since.group(1), "9999") if since else (span.group(1), span.group(2)) if span else ("0000", "9999")
+    if lo > hi:
+        raise NoData("the question names a span of years whose last year is before its first")
+    pick = [y for y in whole if lo <= y <= hi]
+    if span and any(str(y) not in whole for y in range(int(lo), int(hi) + 1)):
+        gone = next(str(y) for y in range(int(lo), int(hi) + 1) if str(y) not in whole)
+        raise NoData(f"the premium of {gone} is not held for every one of its 15-minute intervals" + (" (a year in progress)" if gone in prem else ""))
+    if len(pick) < 2:
+        raise NoData("fewer than two whole years are held in the span asked; this answer ranks two or more")
+    rows = [{"year": int(y), "hub": hub, "premium_usd_mwh": prem[y][0], "intervals": n[y], "table": TABLES[0], "read": prem[y][1], "ranked": 1}
+            for y in pick]
+    lead = "narrow" if NARROW_198.search(q) and not WIDE_198.search(q) else "wide"
+    where = f"at {_place(hub)}" if hub_named else "in Texas"
+    return rows, {"tables": [table_line(t, in_dir) for t in TABLES], "hub_named": hub_named, "rank_lead": lead,
+                  "asks": f"In which whole year from {pick[0]} to {pick[-1]} was the evening price premium {where} widest, and how wide was it?"}
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_198(rows)
+    if not rows or not rows[0].get("ranked"):
+        return out
+    wide = min(rows, key=lambda r: (-r["premium_usd_mwh"], r["year"]))
+    narrow = min(rows, key=lambda r: (r["premium_usd_mwh"], r["year"]))
+    out.update({"years_ranked": len(rows), "first_year": rows[0]["year"], "last_year": rows[-1]["year"],
+                "widest_year": wide["year"], "widest_usd_mwh": wide["premium_usd_mwh"], "narrowest_year": narrow["year"],
+                "narrowest_usd_mwh": narrow["premium_usd_mwh"]})
+    for r in rows:
+        out[f"premium_{r['year']}"] = r["premium_usd_mwh"]
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_198(rows, meta, n)
+    if not meta.get("rank_lead"):
+        return out
+    where = f" at {_place(rows[0]['hub'])}" if meta.get("hub_named") else ""
+    span = f"the {n['years_ranked']} whole years from {n['first_year']} to {n['last_year']}"
+    if meta["rank_lead"] == "narrow":
+        lead = (f"Of {span}, the Texas evening premium{where} was narrowest in {n['narrowest_year']}, USD {fmt(n['narrowest_usd_mwh'], 2)} per MWh; "
+                f"it was widest in {n['widest_year']}, USD {fmt(n['widest_usd_mwh'], 2)}")
+    else:
+        lead = (f"Of {span}, the Texas evening premium{where} was widest in {n['widest_year']}, USD {fmt(n['widest_usd_mwh'], 2)} per MWh; it "
+                f"was narrowest in {n['narrowest_year']}, USD {fmt(n['narrowest_usd_mwh'], 2)}")
+    out["subtitle"] = lead
+    out["why"] = ("Each year, USD per MWh: " + "; ".join(f"{r['year']} {fmt(r['premium_usd_mwh'], 2)}" for r in rows) + ". " + out["why"]
+                  + " A tie goes to the earlier year; a year in progress is not ranked.")
+    out["callouts"] = [callout("Texas evening premium", f"widest, {n['widest_year']}", f"USD {fmt(n['widest_usd_mwh'], 2)}",
+                               f"narrowest, {n['narrowest_year']}", f"USD {fmt(n['narrowest_usd_mwh'], 2)}", "per MWh")]
+    return out
+
+
+PY = PY + '''if "ranked" in d.columns:      # session 23198: the whole years ranked
+    print("widest_usd_mwh=%.4f" % d["premium_usd_mwh"].max())
+    print("narrowest_usd_mwh=%.4f" % d["premium_usd_mwh"].min())
+    for y, v in zip(d["year"], d["premium_usd_mwh"]):
+        print("premium_%d=%.4f" % (y, v))
+'''

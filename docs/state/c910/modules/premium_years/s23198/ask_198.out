@@ -1,0 +1,55 @@
+====================================================================================================
+sd04 | In which year was the evening price premium in Texas at its widest, and how wide was it?
+log: research: premium_years picked (its words: premium, texas, evening) || research: the Python file printed 16 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years | answers: In which whole year from 2015 to 2025 was the evening price premium in Texas widest, and how wide was it?
+sentence: Of the 11 whole years from 2015 to 2025, the Texas evening premium was widest in 2022, USD 13.68 per MWh; it was narrowest in 2015, USD -0.14
+why: Each year, USD per MWh: 2015 -0.14; 2016 0.07; 2017 0.42; 2018 0.25; 2019 0.52; 2020 0.62; 2021 2.98; 2022 13.68; 2023 5.68; 2024 8.29; 2025 13.65. The ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). The bus average is not the hub average. A tie goes to the earlier year; a year in progress is not ranked.
+numbers: {"year_a": 2015, "premium_a": -0.14, "year_b": 2016, "premium_b": 0.065, "change_usd": 0.205, "change_pct": null, "years_ranked": 11, "first_year": 2015, "last_year": 2025, "widest_year": 2022, "widest_usd_mwh": 13.68, "narrowest_year": 2015, "narrowest_usd_mwh": -0.14, "premium_2015": -0.14, "premium_2016": 0.065, "premium_2017": 0.42, "premium_2018": 0.25, "premium_2019": 0.515, "premium_2020": 0.625, "premium_2021": 2.975, "premium_2022": 13.68, "premium_2023": 5.685, "premium_2024": 8.285, "premium_2025": 13.65}
+python all matched: True | 16 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.8
+====================================================================================================
+narrow | Which year had the narrowest evening price premium in ERCOT since 2018?
+log: research: premium_years picked (its words: premium, texas, evening) || research: the Python file printed 13 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years | answers: In which whole year from 2018 to 2025 was the evening price premium in Texas widest, and how wide was it?
+sentence: Of the 8 whole years from 2018 to 2025, the Texas evening premium was narrowest in 2018, USD 0.25 per MWh; it was widest in 2022, USD 13.68
+why: Each year, USD per MWh: 2018 0.25; 2019 0.52; 2020 0.62; 2021 2.98; 2022 13.68; 2023 5.68; 2024 8.29; 2025 13.65. The ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). The bus average is not the hub average. A tie goes to the earlier year; a year in progress is not ranked.
+numbers: {"year_a": 2018, "premium_a": 0.25, "year_b": 2019, "premium_b": 0.515, "change_usd": 0.265, "change_pct": 106.0, "years_ranked": 8, "first_year": 2018, "last_year": 2025, "widest_year": 2022, "widest_usd_mwh": 13.68, "narrowest_year": 2018, "narrowest_usd_mwh": 0.25, "premium_2018": 0.25, "premium_2019": 0.515, "premium_2020": 0.625, "premium_2021": 2.975, "premium_2022": 13.68, "premium_2023": 5.685, "premium_2024": 8.285, "premium_2025": 13.65}
+python all matched: True | 13 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+span | From 2019 to 2024, in what year was the Texas evening premium highest?
+log: research: premium_years picked (its words: premium, texas, evening) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years | answers: In which whole year from 2019 to 2024 was the evening price premium in Texas widest, and how wide was it?
+sentence: Of the 6 whole years from 2019 to 2024, the Texas evening premium was widest in 2022, USD 13.68 per MWh; it was narrowest in 2019, USD 0.52
+why: Each year, USD per MWh: 2019 0.52; 2020 0.62; 2021 2.98; 2022 13.68; 2023 5.68; 2024 8.29. The ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). The bus average is not the hub average. A tie goes to the earlier year; a year in progress is not ranked.
+numbers: {"year_a": 2019, "premium_a": 0.515, "year_b": 2020, "premium_b": 0.625, "change_usd": 0.11, "change_pct": 21.359223, "years_ranked": 6, "first_year": 2019, "last_year": 2024, "widest_year": 2022, "widest_usd_mwh": 13.68, "narrowest_year": 2019, "narrowest_usd_mwh": 0.515, "premium_2019": 0.515, "premium_2020": 0.625, "premium_2021": 2.975, "premium_2022": 13.68, "premium_2023": 5.685, "premium_2024": 8.285}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+hub | In which year was the evening premium at ERCOT's West hub widest?
+log: research: premium_years picked (its words: premium, texas, evening) || research: the Python file printed 16 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years | answers: In which whole year from 2015 to 2025 was the evening price premium at ERCOT's West hub widest, and how wide was it?
+sentence: Of the 11 whole years from 2015 to 2025, the Texas evening premium at ERCOT's West hub was widest in 2025, USD 18.64 per MWh; it was narrowest in 2015, USD 0.01
+why: Each year, USD per MWh: 2015 0.01; 2016 0.17; 2017 0.52; 2018 0.40; 2019 0.96; 2020 0.75; 2021 4.88; 2022 18.25; 2023 8.51; 2024 11.56; 2025 18.64. The ERW's ERCOT peak premium at ERCOT's West hub (HB_WEST): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). The bus average is not the hub average. A tie goes to the earlier year; a year in progress is not ranked.
+numbers: {"year_a": 2015, "premium_a": 0.005, "year_b": 2016, "premium_b": 0.165, "change_usd": 0.16, "change_pct": 3200.0, "years_ranked": 11, "first_year": 2015, "last_year": 2025, "widest_year": 2025, "widest_usd_mwh": 18.645, "narrowest_year": 2015, "narrowest_usd_mwh": 0.005, "premium_2015": 0.005, "premium_2016": 0.165, "premium_2017": 0.52, "premium_2018": 0.4, "premium_2019": 0.965, "premium_2020": 0.75, "premium_2021": 4.875, "premium_2022": 18.245, "premium_2023": 8.51, "premium_2024": 11.565, "premium_2025": 18.645}
+python all matched: True | 16 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+two | How far did the Texas evening price premium move from 2019 to 2025?
+log: research: premium_years picked (its words: premium, texas, evening) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: premium_years | answers: How far did the Texas evening price premium move from 2019 to 2025?
+sentence: The Texas evening premium rose from USD 0.52 per MWh in 2019 to USD 13.65 in 2025, USD 13.13 more (+2,550.5%)
+why: The ERW's ERCOT peak premium at the bus average (HB_BUSAVG): the median real-time price of the evening peak window less the median of the midday window, each year's 15-minute intervals in Central time, all of them held (docs/methods/ercot_peak_premium.md). The bus average is not the hub average.
+numbers: {"year_a": 2019, "premium_a": 0.515, "year_b": 2025, "premium_b": 13.65, "change_usd": 13.135, "change_pct": 2550.485437}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_peak_premium_annual", "publisher": "ERCOT", "license": "public", "read": "2026-09-29"}
+seconds: 0.6
+====================================================================================================
+one | In which year was the evening price premium in Texas widest, 2024?
+log: research: premium_years picked (its words: premium, texas, evening) || research: premium_years not answered (the question asks which year and names a year without a span; this answer ranks every whole year held, the years since one named, or the years from one named to another)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks which year and names a year without a span; this answer ranks every whole year held, the years since one named, or the years from one named to another.
+seconds: 0.0
