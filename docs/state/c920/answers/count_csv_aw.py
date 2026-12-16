@@ -223,7 +223,7 @@ def q929():
     top = max(ms, key=lambda k: (m[k], k)); put("q929", "top_month", top); put("q929", "top_month_mwh", m[top])
     put("q929", "same_month_2025_mwh", m["2025-" + top[5:]]); put("q929", "top_change_pct", pct(m[top], m["2025-" + top[5:]]))
     put("q929", "jan_nov_2026_mwh", sum(m[k] for k in ms if k[5:] <= "11")); put("q929", "jan_nov_2025_mwh", sum(m[f"2025-{i:02d}"] for i in range(1, 12)))
-    put("q929", "top_month_ever", max(m, key=lambda k: (m[k], k))); put("q929", "top_month_ever_mwh", max(m.values()))
+    put("q929", "first_month", min(m)); put("q929", "top_month_ever", max(m, key=lambda k: (m[k], k))); put("q929", "top_month_ever_mwh", max(m.values()))
 
 
 def q930():
