@@ -1,0 +1,9 @@
+PASS pfall_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 23%  front load 17%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 33% empty
+PASS pfall_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 20%  front load 22%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 28% empty
+PASS hioil_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 22%  front load 21%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 31% empty
+PASS hioil_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 24%  front load 39%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 32% empty
+4 films read, 4 pass, 0 fail
