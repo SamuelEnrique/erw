@@ -67,36 +67,36 @@ def offers():
            "Share of the energy offered, February 2026. Offers, not sales.")
     lab = {0: "$0", 25: "$25", 50: "$50", 100: "$100", 250: "$250", 1000: "$1,000"}
     put({"id": "offers_run", "kind": "run",
-         "title": "Share of Texas batteries' offered energy priced at or below each price, February 2026",
+         "title": "Share of Texas batteries' energy offered at or below each price, Feb 2026",   # three lines in Reels (15:49 UTC: a fourth held only 2026)
          "titleLines": 3, "source": src + " Price steps in $ a MWh, not to scale.",
          "x": [f"at or below {lab[p]}" for p in STEPS], "xTicks": [{"i": i, "label": lab[p]} for i, p in enumerate(STEPS)],
-         "runYMin": 0, "yMax": 60, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20"}, {"v": 40, "label": "40"}, {"v": 60, "label": "60%"}],
+         "runYMin": 0, "yMax": 60, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20"}, {"v": 30, "label": "30"}, {"v": 40, "label": "40"}, {"v": 50, "label": "50"}, {"v": 60, "label": "60%"}],
          "series": [{"name": "Real time", "tone": "cardinal", "values": [round(RT[p], 4) for p in STEPS], "nameI": 3},
                     {"name": "Day ahead", "tone": "mark", "values": [round(DS[p], 4) for p in STEPS], "nameI": 3}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of real-time offers at or\nbelow this price, $ a MWh"},
          "holdI": 3,
-         "endWords": ["At $100 or less: 41%", "in real time, 9% day ahead"],
+         "endWords": ["At $100 or less: 41% in", "real time, 9% day ahead.", "Above $1,000: 48% in", "real time, 87% day ahead"],
          "endAt": {"px": 0.45, "py": 0.04},   # anchored at its right edge: 0.02 cut it at the left (first stills, 15:35 UTC)
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3), "x": SQ},   # Reels empty 31% before (15:40 UTC)
          "facts": {"question": "q710", "rt_share_pct": RT, "da_share_pct": DS}})
     bars = []
     for p in STEPS:
-        bars.append({"label": lab[p], "value": round(RT[p], 4), "display": f"{RT[p]:.0f}%" if p == 100 else "", "tone": "cardinal", "tick": True,
+        bars.append({"label": lab[p], "value": round(RT[p], 4), "display": f"{RT[p]:.0f}%" if p > 0 else "", "tone": "cardinal", "tick": True,
                      "name": f"real time, {lab[p]} or less"})
-        bars.append({"label": "", "value": round(DS[p], 4), "display": f"{DS[p]:.0f}%" if p == 100 else "", "tone": "ink", "tick": False,
+        bars.append({"label": "", "value": round(DS[p], 4), "display": f"{DS[p]:.0f}%" if p > 0 else "", "tone": "ink", "tick": False,
                      "name": f"day ahead, {lab[p]} or less"})
     put({"id": "offers_bars", "kind": "bars",
-         "title": "Share of Texas batteries' offered energy priced at or below each price, February 2026",
+         "title": "Share of Texas batteries' energy offered at or below each price, Feb 2026",   # three lines in Reels (15:49 UTC: a fourth held only 2026)
          "titleLines": 3, "source": src + " Each pair: real time, then day ahead; price steps in $ a MWh.",
          "rows": bars,
-         "yMax": 60, "yTicks": [{"v": 0, "label": "0"}, {"v": 20, "label": "20"}, {"v": 40, "label": "40"}, {"v": 60, "label": "60%"}],
+         "yMax": 60, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20"}, {"v": 30, "label": "30"}, {"v": 40, "label": "40"}, {"v": 50, "label": "50"}, {"v": 60, "label": "60%"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of the energy offered at\nor below the price:"},
          "holdRow": 6,
-         "notes": [{"i": 0, "dx": 0, "dy": -250, "tone": "cardinal", "series": 0, "anchor": "left", "text": ["Real time"]},
+         "notes": [{"i": 6, "dx": -40, "dy": 40, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["Real time"]},
                    {"i": 1, "dx": 0, "dy": -160, "tone": "ink", "series": 0, "anchor": "left", "text": ["Day ahead"]}],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=3, scale=1.3, tickerIn=True), "x": dict(SQ, tickerIn=True)},   # empty 28% and 39% before (15:39 UTC); Reels 29% with the figure inside (15:56), 36% without (15:59)
          "facts": {"question": "q710", "rt_share_pct": RT, "da_share_pct": DS}})
 
 
@@ -126,33 +126,49 @@ def elliott():
         run_ += D[d]; cum.append(round(run_, 4))
     first_over = next(i for i, v in enumerate(cum) if v > jan)
     same("elliott_run: the running sum first passes January 2026 on 24 December", ds[first_over], "2022-12-24")
+    same("elliott_bars: Christmas Eve's reserves less its energy loss make the day", round(f["elliott_top_ancillary_usd_per_mw"] + f["elliott_top_energy_usd_per_mw"]), round(D["2022-12-24"]))
+    same("elliott_bars: the energy part of Christmas Eve is a loss", f["elliott_top_energy_usd_per_mw"] < 0, True)
     src = ("Source: the ERW's battery revenue model (battery_stack_stress_daily, battery_stack_monthly), from ERCOT's day-ahead prices. "
            "A 2-hour battery at ERCOT's hub average on the day-ahead schedule, $ a MW of power; not what any battery earned.")
+    # elliott_bars: Christmas Eve 2022 beside each whole month of 2026 (q688), the same model. The first cut, the storm's eleven days,
+    # failed the film check's empty rule (31% square, 43% Reels at 15:47 UTC): one spike and nine days under $1,000.
+    MO = {r["label"]: float(r["value"]) for r in rows("q688") if r["role"] == "dayahead_t" and r["label"].startswith("2026-")}
+    ms = sorted(MO)
+    same("elliott_bars: months of 2026 held, January to October", (ms[0], ms[-1], len(ms)), ("2026-01", "2026-10", 10))
+    same("elliott_bars: said: one day, Christmas Eve 2022, above every whole month of 2026 (the most, January, $11,330; the least, February, $2,199)",
+         (D[top] > max(MO.values()), max(MO, key=MO.get), round(max(MO.values())), min(MO, key=MO.get), round(min(MO.values()))),
+         (True, "2026-01", 11330, "2026-02", 2199))
+    MN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct"]
+    FULL = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October"]
     put({"id": "elliott_bars", "kind": "bars",
-         "title": "What a 2-hour battery in Texas would have earned each day of Winter Storm Elliott, December 2022",
+         "title": "What a 2-hour Texas battery would have earned on Christmas Eve 2022, against each month of 2026",
          "titleLines": 3, "source": src,
-         "rows": [{"label": d[8:], "value": round(D[d], 4), "display": f"${D[d]:,.0f}" if d in ("2022-12-23", "2022-12-24") else "",
-                   "tone": "cardinal" if d == "2022-12-24" else "ink", "tick": True, "name": f"{int(d[8:])} December 2022"} for d in ds],
+         "rows": [{"label": MN[i], "value": round(MO[m], 4), "display": f"${MO[m]:,.0f}" if m != "2026-01" else "", "tone": "ink", "tick": True,
+                   "name": f"all of {FULL[i]} 2026"} for i, m in enumerate(ms)]
+                 + [{"label": "24 Dec", "value": round(D[top], 4), "display": "", "tone": "cardinal", "tick": True, "name": "24 December 2022, one day"}],
          "yMax": 22000, "yTicks": [{"v": 0, "label": "0"}, {"v": 10000, "label": "10,000"}, {"v": 20000, "label": "$20,000"}],
-         "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a MW of power,\nthat day:"},
-         "holdRow": 5,
-         "notes": [{"i": 5, "dx": 40, "dy": 160, "tone": "cardinal", "series": 0, "anchor": "left",   # dy 40 ran into the bar's $20,617
-                    "text": ["Christmas Eve: more than", f"all of January 2026 (${jan:,.0f});", f"${f['elliott_top_ancillary_usd_per_mw']:,.0f} from reserves"]}],
+         "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a MW of power:"},
+         "ref": {"v": round(MO["2026-01"], 4), "label": f"January 2026, the most of any month: ${MO['2026-01']:,.0f}"},   # empty 26% and 27% before (15:55 UTC)
+         "notes": [{"i": 10, "dx": -40, "dy": 120, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["One day: more than", "any whole month of 2026"]}],
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
-         "facts": {"question": "q708", "usd_per_mw": D, "january_2026_usd_per_mw": jan}})
+         # endWords sat on the figure in both films (15:51 UTC); the note stands lower, left of the tall bar
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True,
+                               notes=[{"i": 10, "dx": -40, "dy": 380, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["One day: more than", "any whole month of 2026"]}]),
+                    "x": dict(SQ, titleLines=4,
+                              notes=[{"i": 10, "dx": -40, "dy": 160, "tone": "cardinal", "series": 0, "anchor": "right", "text": ["One day: more than", "any whole month of 2026"]}])},
+         "facts": {"question": "q708 and q688", "christmas_eve_2022_usd_per_mw": D[top], "months_2026_usd_per_mw": MO}})
     put({"id": "elliott_run", "kind": "run",
-         "title": "What a 2-hour battery in Texas would have earned in Winter Storm Elliott, added up, 2022",
+         "title": "What a 2-hour Texas battery would have earned in Winter Storm Elliott, added up, 2022",
          "titleLines": 3, "source": src + " January 2026 from battery_stack_monthly.",
          "x": [f"{int(d[8:])} December 2022" for d in ds], "xTicks": [{"i": i, "label": f"{int(d[8:])} Dec"} for i, d in enumerate(ds) if i in (0, 5, 10)],
-         "runYMin": 0, "yMax": 30000, "yTicks": [{"v": 0, "label": "0"}, {"v": 10000, "label": "10,000"}, {"v": 20000, "label": "20,000"}, {"v": 30000, "label": "$30,000"}],
+         "runYMin": 0, "yMax": 30000, "yTicks": [{"v": 0, "label": "0"}, {"v": 5000, "label": "5,000"}, {"v": 10000, "label": "10,000"}, {"v": 15000, "label": "15,000"}, {"v": 20000, "label": "20,000"}, {"v": 25000, "label": "25,000"}, {"v": 30000, "label": "$30,000"}],
          "series": [{"name": "Added up", "tone": "cardinal", "values": cum}],
          "ref": {"v": round(jan, 4), "label": f"All of January 2026: ${jan:,.0f}"},
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a MW of power,\nthe storm so far:"},
          "endWords": [f"11 days: ${tot:,.0f},", f"{100 * D[top] / tot:.0f}% of it on Christmas Eve"],
          "endAt": {"px": 0.44, "py": 0.14},
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": SQ},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4), "x": dict(SQ, titleLines=4)},
          "facts": {"question": "q708", "running_usd_per_mw": dict(zip(ds, cum)), "january_2026_usd_per_mw": jan}})
 
 

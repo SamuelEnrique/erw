@@ -18,6 +18,10 @@ ok   elliott: the storm's sum as route 1: said 29122.3443, figure 29122.3443
 ok   elliott: January 2026 held once in q688: said 1, figure 1
 ok   elliott: said: 24 December the top day, $20,617, 71% of $29,122; $21,371 from reserves, -$754 on energy; 23 December $5,193; the other nine days $189 to $901; January 2026 $11,330, less than the top day: said ('2022-12-24', 20617, 71, 29122, 21371, -754, 5193, 189, 901, 11330, True), figure ('2022-12-24', 20617, 71, 29122, 21371, -754, 5193, 189, 901, 11330, True)
 ok   elliott_run: the running sum first passes January 2026 on 24 December: said '2022-12-24', figure '2022-12-24'
+ok   elliott_bars: Christmas Eve's reserves less its energy loss make the day: said 20617, figure 20617
+ok   elliott_bars: the energy part of Christmas Eve is a loss: said True, figure True
+ok   elliott_bars: months of 2026 held, January to October: said ('2026-01', '2026-10', 10), figure ('2026-01', '2026-10', 10)
+ok   elliott_bars: said: one day, Christmas Eve 2022, above every whole month of 2026 (the most, January, $11,330; the least, February, $2,199): said (True, '2026-01', 11330, '2026-02', 2199), figure (True, '2026-01', 11330, '2026-02', 2199)
 ok   pipe: one snapshot, September 2026: said ['2026-09-01T00:00:00Z'], figure ['2026-09-01T00:00:00Z']
 ok   pipe: gas U as route 1: said 8709.8, figure 8709.8
 ok   pipe: gas V as route 1: said 1943.7999999999997, figure 1943.8

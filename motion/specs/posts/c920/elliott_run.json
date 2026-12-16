@@ -1,7 +1,7 @@
 {
  "id": "elliott_run",
  "kind": "run",
- "title": "What a 2-hour battery in Texas would have earned in Winter Storm Elliott, added up, 2022",
+ "title": "What a 2-hour Texas battery would have earned in Winter Storm Elliott, added up, 2022",
  "titleLines": 3,
  "source": "Source: the ERW's battery revenue model (battery_stack_stress_daily, battery_stack_monthly), from ERCOT's day-ahead prices. A 2-hour battery at ERCOT's hub average on the day-ahead schedule, $ a MW of power; not what any battery earned. January 2026 from battery_stack_monthly.",
  "x": [
@@ -39,12 +39,24 @@
    "label": "0"
   },
   {
+   "v": 5000,
+   "label": "5,000"
+  },
+  {
    "v": 10000,
    "label": "10,000"
   },
   {
+   "v": 15000,
+   "label": "15,000"
+  },
+  {
    "v": 20000,
    "label": "20,000"
+  },
+  {
+   "v": 25000,
+   "label": "25,000"
   },
   {
    "v": 30000,
@@ -98,7 +110,8 @@
    "titleLines": 4
   },
   "x": {
-   "scale": 1.08
+   "scale": 1.08,
+   "titleLines": 4
   }
  },
  "facts": {

@@ -1,97 +1,97 @@
 {
  "id": "elliott_bars",
  "kind": "bars",
- "title": "What a 2-hour battery in Texas would have earned each day of Winter Storm Elliott, December 2022",
+ "title": "What a 2-hour Texas battery would have earned on Christmas Eve 2022, against each month of 2026",
  "titleLines": 3,
  "source": "Source: the ERW's battery revenue model (battery_stack_stress_daily, battery_stack_monthly), from ERCOT's day-ahead prices. A 2-hour battery at ERCOT's hub average on the day-ahead schedule, $ a MW of power; not what any battery earned.",
  "rows": [
   {
-   "label": "19",
-   "value": 290.8177,
+   "label": "Jan",
+   "value": 11329.8106,
    "display": "",
    "tone": "ink",
    "tick": true,
-   "name": "19 December 2022"
+   "name": "all of January 2026"
   },
   {
-   "label": "20",
-   "value": 227.4733,
-   "display": "",
+   "label": "Feb",
+   "value": 2199.2104,
+   "display": "$2,199",
    "tone": "ink",
    "tick": true,
-   "name": "20 December 2022"
+   "name": "all of February 2026"
   },
   {
-   "label": "21",
-   "value": 188.728,
-   "display": "",
+   "label": "Mar",
+   "value": 2800.1354,
+   "display": "$2,800",
    "tone": "ink",
    "tick": true,
-   "name": "21 December 2022"
+   "name": "all of March 2026"
   },
   {
-   "label": "22",
-   "value": 337.5433,
-   "display": "",
+   "label": "Apr",
+   "value": 5118.0426,
+   "display": "$5,118",
    "tone": "ink",
    "tick": true,
-   "name": "22 December 2022"
+   "name": "all of April 2026"
   },
   {
-   "label": "23",
-   "value": 5192.8041,
-   "display": "$5,193",
+   "label": "May",
+   "value": 3529.6884,
+   "display": "$3,530",
    "tone": "ink",
    "tick": true,
-   "name": "23 December 2022"
+   "name": "all of May 2026"
   },
   {
-   "label": "24",
+   "label": "Jun",
+   "value": 2286.7254,
+   "display": "$2,287",
+   "tone": "ink",
+   "tick": true,
+   "name": "all of June 2026"
+  },
+  {
+   "label": "Jul",
+   "value": 2874.3123,
+   "display": "$2,874",
+   "tone": "ink",
+   "tick": true,
+   "name": "all of July 2026"
+  },
+  {
+   "label": "Aug",
+   "value": 3573.4009,
+   "display": "$3,573",
+   "tone": "ink",
+   "tick": true,
+   "name": "all of August 2026"
+  },
+  {
+   "label": "Sep",
+   "value": 3858.1099,
+   "display": "$3,858",
+   "tone": "ink",
+   "tick": true,
+   "name": "all of September 2026"
+  },
+  {
+   "label": "Oct",
+   "value": 3760.7723,
+   "display": "$3,761",
+   "tone": "ink",
+   "tick": true,
+   "name": "all of October 2026"
+  },
+  {
+   "label": "24 Dec",
    "value": 20617.0238,
-   "display": "$20,617",
+   "display": "",
    "tone": "cardinal",
    "tick": true,
-   "name": "24 December 2022"
-  },
-  {
-   "label": "25",
-   "value": 901.1236,
-   "display": "",
-   "tone": "ink",
-   "tick": true,
-   "name": "25 December 2022"
-  },
-  {
-   "label": "26",
-   "value": 631.6501,
-   "display": "",
-   "tone": "ink",
-   "tick": true,
-   "name": "26 December 2022"
-  },
-  {
-   "label": "27",
-   "value": 285.7894,
-   "display": "",
-   "tone": "ink",
-   "tick": true,
-   "name": "27 December 2022"
-  },
-  {
-   "label": "28",
-   "value": 204.1417,
-   "display": "",
-   "tone": "ink",
-   "tick": true,
-   "name": "28 December 2022"
-  },
-  {
-   "label": "29",
-   "value": 245.2493,
-   "display": "",
-   "tone": "ink",
-   "tick": true,
-   "name": "29 December 2022"
+   "name": "24 December 2022, one day"
   }
  ],
  "yMax": 22000,
@@ -114,21 +114,23 @@
   "decimals": 0,
   "suffix": "",
   "series": 0,
-  "words": "a MW of power,\nthat day:"
+  "words": "a MW of power:"
  },
- "holdRow": 5,
+ "ref": {
+  "v": 11329.8106,
+  "label": "January 2026, the most of any month: $11,330"
+ },
  "notes": [
   {
-   "i": 5,
-   "dx": 40,
-   "dy": 160,
+   "i": 10,
+   "dx": -40,
+   "dy": 120,
    "tone": "cardinal",
    "series": 0,
-   "anchor": "left",
+   "anchor": "right",
    "text": [
-    "Christmas Eve: more than",
-    "all of January 2026 ($11,330);",
-    "$21,371 from reserves"
+    "One day: more than",
+    "any whole month of 2026"
    ]
   }
  ],
@@ -137,28 +139,57 @@
   "ig": {
    "safeTop": 0,
    "safeBottom": 190,
-   "scale": 1.1,
-   "titleLines": 4
+   "scale": 1.3,
+   "titleLines": 4,
+   "tickerIn": true,
+   "notes": [
+    {
+     "i": 10,
+     "dx": -40,
+     "dy": 380,
+     "tone": "cardinal",
+     "series": 0,
+     "anchor": "right",
+     "text": [
+      "One day: more than",
+      "any whole month of 2026"
+     ]
+    }
+   ]
   },
   "x": {
-   "scale": 1.08
+   "scale": 1.08,
+   "titleLines": 4,
+   "notes": [
+    {
+     "i": 10,
+     "dx": -40,
+     "dy": 160,
+     "tone": "cardinal",
+     "series": 0,
+     "anchor": "right",
+     "text": [
+      "One day: more than",
+      "any whole month of 2026"
+     ]
+    }
+   ]
   }
  },
  "facts": {
-  "question": "q708",
-  "usd_per_mw": {
-   "2022-12-19": 290.8177,
-   "2022-12-20": 227.4733,
-   "2022-12-21": 188.728,
-   "2022-12-22": 337.5433,
-   "2022-12-23": 5192.8041,
-   "2022-12-24": 20617.0238,
-   "2022-12-25": 901.1236,
-   "2022-12-26": 631.6501,
-   "2022-12-27": 285.7894,
-   "2022-12-28": 204.1417,
-   "2022-12-29": 245.2493
-  },
-  "january_2026_usd_per_mw": 11329.8106
+  "question": "q708 and q688",
+  "christmas_eve_2022_usd_per_mw": 20617.0238,
+  "months_2026_usd_per_mw": {
+   "2026-01": 11329.8106,
+   "2026-02": 2199.2104,
+   "2026-03": 2800.1354,
+   "2026-04": 5118.0426,
+   "2026-05": 3529.6884,
+   "2026-06": 2286.7254,
+   "2026-07": 2874.3123,
+   "2026-08": 3573.4009,
+   "2026-09": 3858.1099,
+   "2026-10": 3760.7723
+  }
  }
 }
