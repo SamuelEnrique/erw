@@ -1,0 +1,61 @@
+# Chain 920, q579: Which country of the European Union leans most on a single supplier for its energy?
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Careful: Eurostat (nrg_ind_ioc), the import origin concentration index of all fuels together (TOTAL): 0 when imports come from many origins, 1 when from one; each of the 27 members, 2024 (the newest year) and 2021. A measure of how concentrated a member's imports are, not of how much it imports or which country supplies it.
+# eurostat_import_concentration_annual: Retrieved: 20261026T070046Z (UTC) by warehouse/connectors/eurostat_import_concentration.py; the file retrieved 2026-10-26T06:59:06Z
+# eurostat_import_concentration_annual: Source: eurostat:nrg_ind_ioc Eurostat, Energy import origin concentration index by fuel (nrg_ind_ioc), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ioc/default/table
+# eurostat_import_concentration_annual: File holds 6497 rows, 2015-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 6497 rows: 6497 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_import_concentration_annual,eurostat_ioc:AT:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.1141,m2021,AT
+eurostat_import_concentration_annual,eurostat_ioc:AT:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.1396,m2024,AT
+eurostat_import_concentration_annual,eurostat_ioc:BE:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.1338,m2021,BE
+eurostat_import_concentration_annual,eurostat_ioc:BE:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.091,m2024,BE
+eurostat_import_concentration_annual,eurostat_ioc:BG:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.2949,m2021,BG
+eurostat_import_concentration_annual,eurostat_ioc:BG:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.3402,m2024,BG
+eurostat_import_concentration_annual,eurostat_ioc:CY:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.184,m2021,CY
+eurostat_import_concentration_annual,eurostat_ioc:CY:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.2761,m2024,CY
+eurostat_import_concentration_annual,eurostat_ioc:CZ:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.2572,m2021,CZ
+eurostat_import_concentration_annual,eurostat_ioc:CZ:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.1526,m2024,CZ
+eurostat_import_concentration_annual,eurostat_ioc:DE:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.2111,m2021,DE
+eurostat_import_concentration_annual,eurostat_ioc:DE:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.1114,m2024,DE
+eurostat_import_concentration_annual,eurostat_ioc:DK:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.0943,m2021,DK
+eurostat_import_concentration_annual,eurostat_ioc:DK:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.2282,m2024,DK
+eurostat_import_concentration_annual,eurostat_ioc:EE:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.2402,m2021,EE
+eurostat_import_concentration_annual,eurostat_ioc:EE:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.3322,m2024,EE
+eurostat_import_concentration_annual,eurostat_ioc:EL:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.1442,m2021,EL
+eurostat_import_concentration_annual,eurostat_ioc:EL:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.1189,m2024,EL
+eurostat_import_concentration_annual,eurostat_ioc:ES:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.0692,m2021,ES
+eurostat_import_concentration_annual,eurostat_ioc:ES:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.0658,m2024,ES
+eurostat_import_concentration_annual,eurostat_ioc:FI:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.3759,m2021,FI
+eurostat_import_concentration_annual,eurostat_ioc:FI:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.2482,m2024,FI
+eurostat_import_concentration_annual,eurostat_ioc:FR:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.0793,m2021,FR
+eurostat_import_concentration_annual,eurostat_ioc:FR:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.0791,m2024,FR
+eurostat_import_concentration_annual,eurostat_ioc:HR:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.0873,m2021,HR
+eurostat_import_concentration_annual,eurostat_ioc:HR:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.1009,m2024,HR
+eurostat_import_concentration_annual,eurostat_ioc:HU:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.3083,m2021,HU
+eurostat_import_concentration_annual,eurostat_ioc:HU:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.2707,m2024,HU
+eurostat_import_concentration_annual,eurostat_ioc:IE:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.2996,m2021,IE
+eurostat_import_concentration_annual,eurostat_ioc:IE:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.3944,m2024,IE
+eurostat_import_concentration_annual,eurostat_ioc:IT:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.1185,m2021,IT
+eurostat_import_concentration_annual,eurostat_ioc:IT:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.0799,m2024,IT
+eurostat_import_concentration_annual,eurostat_ioc:LT:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.423,m2021,LT
+eurostat_import_concentration_annual,eurostat_ioc:LT:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.1795,m2024,LT
+eurostat_import_concentration_annual,eurostat_ioc:LU:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.2938,m2021,LU
+eurostat_import_concentration_annual,eurostat_ioc:LU:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.2743,m2024,LU
+eurostat_import_concentration_annual,eurostat_ioc:LV:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.2391,m2021,LV
+eurostat_import_concentration_annual,eurostat_ioc:LV:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.2567,m2024,LV
+eurostat_import_concentration_annual,eurostat_ioc:MT:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.114,m2021,MT
+eurostat_import_concentration_annual,eurostat_ioc:MT:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.0891,m2024,MT
+eurostat_import_concentration_annual,eurostat_ioc:NL:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.1013,m2021,NL
+eurostat_import_concentration_annual,eurostat_ioc:NL:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.0816,m2024,NL
+eurostat_import_concentration_annual,eurostat_ioc:PL:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.3464,m2021,PL
+eurostat_import_concentration_annual,eurostat_ioc:PL:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.105,m2024,PL
+eurostat_import_concentration_annual,eurostat_ioc:PT:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.1357,m2021,PT
+eurostat_import_concentration_annual,eurostat_ioc:PT:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.1366,m2024,PT
+eurostat_import_concentration_annual,eurostat_ioc:RO:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.2251,m2021,RO
+eurostat_import_concentration_annual,eurostat_ioc:RO:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.1275,m2024,RO
+eurostat_import_concentration_annual,eurostat_ioc:SE:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.2655,m2021,SE
+eurostat_import_concentration_annual,eurostat_ioc:SE:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.1857,m2024,SE
+eurostat_import_concentration_annual,eurostat_ioc:SI:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.1468,m2021,SI
+eurostat_import_concentration_annual,eurostat_ioc:SI:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.2093,m2024,SI
+eurostat_import_concentration_annual,eurostat_ioc:SK:TOTAL,import_origin_concentration,2021-01-01T00:00:00Z,0.3801,m2021,SK
+eurostat_import_concentration_annual,eurostat_ioc:SK:TOTAL,import_origin_concentration,2024-01-01T00:00:00Z,0.284,m2024,SK

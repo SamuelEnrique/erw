@@ -1,5 +1,5 @@
 # Chain 920, q532: Who owns America's power plants: the utilities that sell to homes, or other companies?
-# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:51:56Z
 # Careful: Refused in part: EIA-860's owner schedule lists only generators owned jointly or by a company other than the operator, and gives no MW for each share; it cannot say how much of America's capacity the local utility owns. Held: data year 2025, its generators, owners' rows and owners, and the operating generators in which no owner carries the operator's own name (a name match, so a utility written two ways would be missed).
 # eia860_generator_owners: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_generator_owners: Source: eia:eia860:owner U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 4___Owner_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/

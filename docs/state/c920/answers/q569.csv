@@ -1,0 +1,23 @@
+# Chain 920, q569: How much of Kazakhstan's electricity comes from coal, against ten years ago?
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Careful: Refused as asked: the Bureau of National Statistics' balance held here splits the electricity made by class of plant (electricity plants and combined heat and power plants, each of main and secondary activity), not by fuel, so coal is not held; and its first year is 2022. Held, as amounts: the output (the four classes sum to it) and the electricity column's primary production of hydro, wind and solar, MWh, 2025 against 2022. The table does not say whether those primary rows are inside the output, so no share is given. Corrected at 10:22 UTC before route 1 was committed: a first draft took the four classes as thermal plants and gave a share of 100%.
+# stat_kz_kazakhstan_electricity_annual: Retrieved: 20261025T103039Z (UTC) by warehouse/connectors/stat_kz_kazakhstan_electricity.py; the workbooks retrieved 2022 2026-10-25T10:28:52Z, 2023 2026-10-25T10:28:57Z, 2024 2026-10-25T10:27:38Z, 2025 2026-10-25T10:29:01Z
+# stat_kz_kazakhstan_electricity_annual: Source: stat_kz:fuel_energy_balance_physical Bureau of National Statistics of the Agency for Strategic Planning and Reforms of the Republic of Kazakhstan, Fuel and energy balance of the Republic of Kazakhstan, in physical terms
+# stat_kz_kazakhstan_electricity_annual: File holds 84 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+stat_kz_kazakhstan_electricity_annual,statkz:kz:output,generation,2025-01-01T00:00:00Z,123782240.2,out2025,output
+stat_kz_kazakhstan_electricity_annual,statkz:kz:tpp_main,generation,2025-01-01T00:00:00Z,71485202.2,cl2025,tpp_main
+stat_kz_kazakhstan_electricity_annual,statkz:kz:tpp_secondary,generation,2025-01-01T00:00:00Z,12447720.6,cl2025,tpp_secondary
+stat_kz_kazakhstan_electricity_annual,statkz:kz:chpp_main,generation,2025-01-01T00:00:00Z,25932063.4,cl2025,chpp_main
+stat_kz_kazakhstan_electricity_annual,statkz:kz:chpp_secondary,generation,2025-01-01T00:00:00Z,13917254.0,cl2025,chpp_secondary
+stat_kz_kazakhstan_electricity_annual,statkz:kz:wind,generation,2025-01-01T00:00:00Z,5210377.4,ws2025,wind
+stat_kz_kazakhstan_electricity_annual,statkz:kz:solar,generation,2025-01-01T00:00:00Z,2309809.3,ws2025,solar
+stat_kz_kazakhstan_electricity_annual,statkz:kz:hydro,generation,2025-01-01T00:00:00Z,10402519.8,hy2025,hydro
+stat_kz_kazakhstan_electricity_annual,statkz:kz:output,generation,2022-01-01T00:00:00Z,113552093.4,out2022,output
+stat_kz_kazakhstan_electricity_annual,statkz:kz:tpp_main,generation,2022-01-01T00:00:00Z,15496431.0,cl2022,tpp_main
+stat_kz_kazakhstan_electricity_annual,statkz:kz:tpp_secondary,generation,2022-01-01T00:00:00Z,9641576.4,cl2022,tpp_secondary
+stat_kz_kazakhstan_electricity_annual,statkz:kz:chpp_main,generation,2022-01-01T00:00:00Z,82591032.0,cl2022,chpp_main
+stat_kz_kazakhstan_electricity_annual,statkz:kz:chpp_secondary,generation,2022-01-01T00:00:00Z,5823054.0,cl2022,chpp_secondary
+stat_kz_kazakhstan_electricity_annual,statkz:kz:wind,generation,2022-01-01T00:00:00Z,2318665.0,ws2022,wind
+stat_kz_kazakhstan_electricity_annual,statkz:kz:solar,generation,2022-01-01T00:00:00Z,1899623.0,ws2022,solar
+stat_kz_kazakhstan_electricity_annual,statkz:kz:hydro,generation,2022-01-01T00:00:00Z,9201246.0,hy2022,hydro

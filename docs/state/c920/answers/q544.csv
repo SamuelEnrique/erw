@@ -1,0 +1,444 @@
+# Chain 920, q544: How much of America's coal power is set to close by 2030?
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:26Z
+# Careful: EPA, NEEDS for the 2025 reference case (the plant list behind EPA's power sector model), coal steam units, MW, planned to close from 2026 to 2030 on any of three sheets: units EPA dropped from the model with its reason 'Retired/Planned Retirement by 06/2028' and a year 2026 to 2028; the sheet of units retired by 2028, years 2026 to 2028; active units with a year 2026 to 2030. Against the coal still running into 2026: every active unit and those two sheets' units of 2026 or later. A planned retirement can be put off; EPA's list is as of its file. Corrected after round Y28 (16 December 2026, 10:08 UTC): the first answer missed the dropped sheet and counted units already closed in 2024 and 2025 (18.1 GW, 11% of 159 GW). EIA's monthly generator survey (eia860m_operating_generators, October 2026) is another measure and gives more.
+# epa_needs_units: Retrieved: 20261024T020406Z (UTC) by warehouse/connectors/epa_needs.py; the workbook retrieved 2026-10-24T01:59:08Z
+# epa_needs_units: Source: epa:needs_2025_reference_case U.S. Environmental Protection Agency, National Electric Energy Data System (NEEDS) for the 2025 Reference Case, https://www.epa.gov/power-sector-modeling/national-electric-energy-data-system-needs
+# epa_needs_units: File holds 38030 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_needs_units,epa_needs:1001_B_1,capacity_mw,2025-01-01T00:00:00Z,500.0,active,Cayuga 1
+epa_needs_units,epa_needs:1001_B_2,capacity_mw,2025-01-01T00:00:00Z,495.0,active,Cayuga 2
+epa_needs_units,epa_needs:10113_B_CFB1,capacity_mw,2025-01-01T00:00:00Z,40.0,active,John B Rich Memorial Power Station CFB1
+epa_needs_units,epa_needs:10113_B_CFB2,capacity_mw,2025-01-01T00:00:00Z,40.0,active,John B Rich Memorial Power Station CFB2
+epa_needs_units,epa_needs:1012_B_3,capacity_mw,2025-01-01T00:00:00Z,270.0,active,F B Culley 3
+epa_needs_units,epa_needs:1012_G_2,capacity_mw,2025-01-01T00:00:00Z,90.0,drop_25,F B Culley 2 (2025)
+epa_needs_units,epa_needs:10143_B_ABB01,capacity_mw,2025-01-01T00:00:00Z,110.0,active,Colver Green Energy ABB01
+epa_needs_units,epa_needs:10151_B_BLR1A,capacity_mw,2025-01-01T00:00:00Z,40.0,active,Grant Town Power Plant BLR1A
+epa_needs_units,epa_needs:10151_B_BLR1B,capacity_mw,2025-01-01T00:00:00Z,40.0,active,Grant Town Power Plant BLR1B
+epa_needs_units,epa_needs:10167_G_GEN1,capacity_mw,2025-01-01T00:00:00Z,7.6,active,Seadrift Coke LP GEN1
+epa_needs_units,epa_needs:10343_B_SG-101,capacity_mw,2025-01-01T00:00:00Z,43.0,active,Foster Wheeler Mt Carmel Cogen SG-101
+epa_needs_units,epa_needs:1040_B_1,capacity_mw,2025-01-01T00:00:00Z,35.0,active,Whitewater Valley 1
+epa_needs_units,epa_needs:1040_B_2,capacity_mw,2025-01-01T00:00:00Z,65.0,active,Whitewater Valley 2
+epa_needs_units,epa_needs:10603_B_031,capacity_mw,2025-01-01T00:00:00Z,50.0,active,Ebensburg Power 031
+epa_needs_units,epa_needs:10671_B_1A,capacity_mw,2025-01-01T00:00:00Z,80.0,active,River Valley 1A
+epa_needs_units,epa_needs:10671_B_1B,capacity_mw,2025-01-01T00:00:00Z,80.0,active,River Valley 1B
+epa_needs_units,epa_needs:10671_B_2A,capacity_mw,2025-01-01T00:00:00Z,80.0,active,River Valley 2A
+epa_needs_units,epa_needs:10671_B_2B,capacity_mw,2025-01-01T00:00:00Z,80.0,active,River Valley 2B
+epa_needs_units,epa_needs:10678_B_BLR1,capacity_mw,2025-01-01T00:00:00Z,180.0,r28,AES Warrior Run Cogeneration Facility BLR1
+epa_needs_units,epa_needs:10684_B_BLR22,capacity_mw,2025-01-01T00:00:00Z,2.3,active,Argus Cogen Plant BLR22
+epa_needs_units,epa_needs:10684_B_BLR25,capacity_mw,2025-01-01T00:00:00Z,27.0,active,Argus Cogen Plant BLR25
+epa_needs_units,epa_needs:10684_B_BLR26,capacity_mw,2025-01-01T00:00:00Z,27.0,active,Argus Cogen Plant BLR26
+epa_needs_units,epa_needs:1073_B_1,capacity_mw,2025-01-01T00:00:00Z,3.6,r28,Prairie Creek 1
+epa_needs_units,epa_needs:1073_B_2,capacity_mw,2025-01-01T00:00:00Z,18.4,r28,Prairie Creek 2
+epa_needs_units,epa_needs:1073_B_3,capacity_mw,2025-01-01T00:00:00Z,26.3,active,Prairie Creek 3
+epa_needs_units,epa_needs:10743_G_GEN1,capacity_mw,2025-01-01T00:00:00Z,0.0,r28,Morgantown Energy Facility GEN1
+epa_needs_units,epa_needs:10784_B_BLR1,capacity_mw,2025-01-01T00:00:00Z,38.0,active,Colstrip Energy LP BLR1
+epa_needs_units,epa_needs:1082_B_3,capacity_mw,2025-01-01T00:00:00Z,702.0,active,Walter Scott Jr Energy Center 3
+epa_needs_units,epa_needs:1082_B_4,capacity_mw,2025-01-01T00:00:00Z,806.0,active,Walter Scott Jr Energy Center 4
+epa_needs_units,epa_needs:10864_B_1,capacity_mw,2025-01-01T00:00:00Z,40.0,active,Archer Daniels Midland Cedar Rapids 1
+epa_needs_units,epa_needs:10864_B_2,capacity_mw,2025-01-01T00:00:00Z,40.0,active,Archer Daniels Midland Cedar Rapids 2
+epa_needs_units,epa_needs:10864_B_3,capacity_mw,2025-01-01T00:00:00Z,40.0,active,Archer Daniels Midland Cedar Rapids 3
+epa_needs_units,epa_needs:10864_B_4,capacity_mw,2025-01-01T00:00:00Z,40.0,active,Archer Daniels Midland Cedar Rapids 4
+epa_needs_units,epa_needs:10864_B_5,capacity_mw,2025-01-01T00:00:00Z,100.0,active,Archer Daniels Midland Cedar Rapids 5
+epa_needs_units,epa_needs:108_B_SGU1,capacity_mw,2025-01-01T00:00:00Z,359.0,active,Holcomb SGU1
+epa_needs_units,epa_needs:1091_B_3,capacity_mw,2025-01-01T00:00:00Z,504.0,active,George Neal North 3
+epa_needs_units,epa_needs:113_B_1,capacity_mw,2025-01-01T00:00:00Z,116.0,r28,Cholla 1
+epa_needs_units,epa_needs:113_B_3,capacity_mw,2025-01-01T00:00:00Z,271.0,r28,Cholla 3
+epa_needs_units,epa_needs:1167_B_9,capacity_mw,2025-01-01T00:00:00Z,161.0,active,Muscatine Plant #1 9
+epa_needs_units,epa_needs:1167_G_7,capacity_mw,2025-01-01T00:00:00Z,20.1,active,Muscatine Plant #1 7
+epa_needs_units,epa_needs:1167_G_8,capacity_mw,2025-01-01T00:00:00Z,25.1,active,Muscatine Plant #1 8
+epa_needs_units,epa_needs:1167_G_8A,capacity_mw,2025-01-01T00:00:00Z,14.5,r28,Muscatine Plant #1 8A
+epa_needs_units,epa_needs:1241_B_1,capacity_mw,2025-01-01T00:00:00Z,758.0,active,La Cygne 1
+epa_needs_units,epa_needs:1241_B_2,capacity_mw,2025-01-01T00:00:00Z,669.0,active,La Cygne 2
+epa_needs_units,epa_needs:130_B_1,capacity_mw,2025-01-01T00:00:00Z,580.0,active,Cross 1
+epa_needs_units,epa_needs:130_B_2,capacity_mw,2025-01-01T00:00:00Z,565.0,active,Cross 2
+epa_needs_units,epa_needs:130_B_3,capacity_mw,2025-01-01T00:00:00Z,610.0,active,Cross 3
+epa_needs_units,epa_needs:130_B_4,capacity_mw,2025-01-01T00:00:00Z,615.0,active,Cross 4
+epa_needs_units,epa_needs:1355_B_3,capacity_mw,2025-01-01T00:00:00Z,412.0,active,E W Brown 3
+epa_needs_units,epa_needs:1356_B_1,capacity_mw,2025-01-01T00:00:00Z,474.0,active,Ghent 1
+epa_needs_units,epa_needs:1356_B_2,capacity_mw,2025-01-01T00:00:00Z,495.0,active,Ghent 2
+epa_needs_units,epa_needs:1356_B_3,capacity_mw,2025-01-01T00:00:00Z,485.0,active,Ghent 3
+epa_needs_units,epa_needs:1356_B_4,capacity_mw,2025-01-01T00:00:00Z,465.0,active,Ghent 4
+epa_needs_units,epa_needs:1364_B_1,capacity_mw,2025-01-01T00:00:00Z,300.0,r28,Mill Creek (KY) 1
+epa_needs_units,epa_needs:1364_B_2,capacity_mw,2025-01-01T00:00:00Z,297.0,r28,Mill Creek (KY) 2
+epa_needs_units,epa_needs:1364_B_2,capacity_mw,2025-01-01T00:00:00Z,297.0,r28_p,Mill Creek (KY) 2 (2027)
+epa_needs_units,epa_needs:1364_B_3,capacity_mw,2025-01-01T00:00:00Z,391.0,active,Mill Creek (KY) 3
+epa_needs_units,epa_needs:1364_B_4,capacity_mw,2025-01-01T00:00:00Z,477.0,active,Mill Creek (KY) 4
+epa_needs_units,epa_needs:136_B_2,capacity_mw,2025-01-01T00:00:00Z,634.0,active,Seminole (FL) 2
+epa_needs_units,epa_needs:1379_B_1,capacity_mw,2025-01-01T00:00:00Z,134.0,active,Shawnee 1
+epa_needs_units,epa_needs:1379_B_2,capacity_mw,2025-01-01T00:00:00Z,134.0,active,Shawnee 2
+epa_needs_units,epa_needs:1379_B_3,capacity_mw,2025-01-01T00:00:00Z,134.0,active,Shawnee 3
+epa_needs_units,epa_needs:1379_B_4,capacity_mw,2025-01-01T00:00:00Z,134.0,active,Shawnee 4
+epa_needs_units,epa_needs:1379_B_5,capacity_mw,2025-01-01T00:00:00Z,134.0,active,Shawnee 5
+epa_needs_units,epa_needs:1379_B_6,capacity_mw,2025-01-01T00:00:00Z,134.0,active,Shawnee 6
+epa_needs_units,epa_needs:1379_B_7,capacity_mw,2025-01-01T00:00:00Z,134.0,active,Shawnee 7
+epa_needs_units,epa_needs:1379_B_8,capacity_mw,2025-01-01T00:00:00Z,134.0,active,Shawnee 8
+epa_needs_units,epa_needs:1379_B_9,capacity_mw,2025-01-01T00:00:00Z,134.0,active,Shawnee 9
+epa_needs_units,epa_needs:1384_B_1,capacity_mw,2025-01-01T00:00:00Z,116.0,active,Cooper 1
+epa_needs_units,epa_needs:1384_B_2,capacity_mw,2025-01-01T00:00:00Z,225.0,active,Cooper 2
+epa_needs_units,epa_needs:1393_B_1A,capacity_mw,2025-01-01T00:00:00Z,97.0,active,R S Nelson 1A
+epa_needs_units,epa_needs:1393_B_2A,capacity_mw,2025-01-01T00:00:00Z,93.0,active,R S Nelson 2A
+epa_needs_units,epa_needs:1393_B_6,capacity_mw,2025-01-01T00:00:00Z,524.0,active,R S Nelson 6
+epa_needs_units,epa_needs:1554_B_3,capacity_mw,2025-01-01T00:00:00Z,305.0,r28,Herbert A Wagner 3
+epa_needs_units,epa_needs:160_B_3,capacity_mw,2025-01-01T00:00:00Z,175.0,active,Apache Station 3
+epa_needs_units,epa_needs:165_B_2,capacity_mw,2025-01-01T00:00:00Z,492.0,r28,GREC 2
+epa_needs_units,epa_needs:165_B_2,capacity_mw,2025-01-01T00:00:00Z,492.0,r28_p,GREC 2 (2026)
+epa_needs_units,epa_needs:1710_G_1,capacity_mw,2025-01-01T00:00:00Z,260.0,drop_25,J H Campbell 1 (2025)
+epa_needs_units,epa_needs:1710_G_2,capacity_mw,2025-01-01T00:00:00Z,355.5,drop_25,J H Campbell 2 (2025)
+epa_needs_units,epa_needs:1710_G_3,capacity_mw,2025-01-01T00:00:00Z,784.6,drop_25,J H Campbell 3 (2025)
+epa_needs_units,epa_needs:1733_B_1,capacity_mw,2025-01-01T00:00:00Z,758.0,active,Monroe (MI) 1
+epa_needs_units,epa_needs:1733_B_2,capacity_mw,2025-01-01T00:00:00Z,773.0,active,Monroe (MI) 2
+epa_needs_units,epa_needs:1733_B_3,capacity_mw,2025-01-01T00:00:00Z,773.0,active,Monroe (MI) 3
+epa_needs_units,epa_needs:1733_B_3,capacity_mw,2025-01-01T00:00:00Z,773.0,active_ret,Monroe (MI) 3 (2029)
+epa_needs_units,epa_needs:1733_B_4,capacity_mw,2025-01-01T00:00:00Z,762.0,active,Monroe (MI) 4
+epa_needs_units,epa_needs:1733_B_4,capacity_mw,2025-01-01T00:00:00Z,762.0,active_ret,Monroe (MI) 4 (2029)
+epa_needs_units,epa_needs:1893_B_3,capacity_mw,2025-01-01T00:00:00Z,352.0,active,Clay Boswell 3
+epa_needs_units,epa_needs:1893_B_4,capacity_mw,2025-01-01T00:00:00Z,585.0,active,Clay Boswell 4
+epa_needs_units,epa_needs:1915_B_1,capacity_mw,2025-01-01T00:00:00Z,511.0,r28,Allen S King 1
+epa_needs_units,epa_needs:1915_B_1,capacity_mw,2025-01-01T00:00:00Z,511.0,r28_p,Allen S King 1 (2028)
+epa_needs_units,epa_needs:2079_B_5A,capacity_mw,2025-01-01T00:00:00Z,552.0,active,Hawthorn 5A
+epa_needs_units,epa_needs:2103_B_1,capacity_mw,2025-01-01T00:00:00Z,593.0,active,Labadie 1
+epa_needs_units,epa_needs:2103_B_2,capacity_mw,2025-01-01T00:00:00Z,593.0,active,Labadie 2
+epa_needs_units,epa_needs:2103_B_3,capacity_mw,2025-01-01T00:00:00Z,593.0,active,Labadie 3
+epa_needs_units,epa_needs:2103_B_4,capacity_mw,2025-01-01T00:00:00Z,593.0,active,Labadie 4
+epa_needs_units,epa_needs:2107_B_1,capacity_mw,2025-01-01T00:00:00Z,487.0,active,Sioux 1
+epa_needs_units,epa_needs:2107_B_1,capacity_mw,2025-01-01T00:00:00Z,487.0,active_ret,Sioux 1 (2029)
+epa_needs_units,epa_needs:2107_B_2,capacity_mw,2025-01-01T00:00:00Z,487.0,active,Sioux 2
+epa_needs_units,epa_needs:2107_B_2,capacity_mw,2025-01-01T00:00:00Z,487.0,active_ret,Sioux 2 (2029)
+epa_needs_units,epa_needs:2167_B_1,capacity_mw,2025-01-01T00:00:00Z,575.0,active,New Madrid 1
+epa_needs_units,epa_needs:2167_B_2,capacity_mw,2025-01-01T00:00:00Z,571.0,active,New Madrid 2
+epa_needs_units,epa_needs:2168_B_MB1,capacity_mw,2025-01-01T00:00:00Z,165.0,active,Thomas Hill MB1
+epa_needs_units,epa_needs:2168_B_MB2,capacity_mw,2025-01-01T00:00:00Z,269.0,active,Thomas Hill MB2
+epa_needs_units,epa_needs:2168_B_MB3,capacity_mw,2025-01-01T00:00:00Z,701.0,active,Thomas Hill MB3
+epa_needs_units,epa_needs:2240_B_6,capacity_mw,2025-01-01T00:00:00Z,15.5,active,Lon Wright 6
+epa_needs_units,epa_needs:2240_B_7,capacity_mw,2025-01-01T00:00:00Z,21.0,active,Lon Wright 7
+epa_needs_units,epa_needs:2240_B_8,capacity_mw,2025-01-01T00:00:00Z,82.0,active,Lon Wright 8
+epa_needs_units,epa_needs:2277_B_1,capacity_mw,2025-01-01T00:00:00Z,104.0,active,Sheldon 1
+epa_needs_units,epa_needs:2277_B_2,capacity_mw,2025-01-01T00:00:00Z,115.0,active,Sheldon 2
+epa_needs_units,epa_needs:2364_B_1,capacity_mw,2025-01-01T00:00:00Z,108.0,active,Merrimack 1
+epa_needs_units,epa_needs:2364_B_2,capacity_mw,2025-01-01T00:00:00Z,330.0,active,Merrimack 2
+epa_needs_units,epa_needs:2367_B_4,capacity_mw,2025-01-01T00:00:00Z,48.0,active,Schiller 4
+epa_needs_units,epa_needs:2367_B_6,capacity_mw,2025-01-01T00:00:00Z,48.0,active,Schiller 6
+epa_needs_units,epa_needs:2442_B_4,capacity_mw,2025-01-01T00:00:00Z,770.0,active,Four Corners 4
+epa_needs_units,epa_needs:2442_B_5,capacity_mw,2025-01-01T00:00:00Z,770.0,active,Four Corners 5
+epa_needs_units,epa_needs:26_B_5,capacity_mw,2025-01-01T00:00:00Z,832.0,active,E C Gaston 5
+epa_needs_units,epa_needs:2712_B_1,capacity_mw,2025-01-01T00:00:00Z,379.0,active,Roxboro 1
+epa_needs_units,epa_needs:2712_B_2,capacity_mw,2025-01-01T00:00:00Z,668.0,active,Roxboro 2
+epa_needs_units,epa_needs:2712_B_3A,capacity_mw,2025-01-01T00:00:00Z,347.0,active,Roxboro 3A
+epa_needs_units,epa_needs:2712_B_3B,capacity_mw,2025-01-01T00:00:00Z,347.0,active,Roxboro 3B
+epa_needs_units,epa_needs:2712_B_4A,capacity_mw,2025-01-01T00:00:00Z,349.0,active,Roxboro 4A
+epa_needs_units,epa_needs:2712_B_4B,capacity_mw,2025-01-01T00:00:00Z,349.0,active,Roxboro 4B
+epa_needs_units,epa_needs:2721_B_5,capacity_mw,2025-01-01T00:00:00Z,544.0,active,James E. Rogers Energy Complex 5
+epa_needs_units,epa_needs:2721_B_6,capacity_mw,2025-01-01T00:00:00Z,844.0,active,James E. Rogers Energy Complex 6
+epa_needs_units,epa_needs:2727_B_1,capacity_mw,2025-01-01T00:00:00Z,370.0,active,Marshall (NC) 1
+epa_needs_units,epa_needs:2727_B_2,capacity_mw,2025-01-01T00:00:00Z,370.0,active,Marshall (NC) 2
+epa_needs_units,epa_needs:2727_B_3,capacity_mw,2025-01-01T00:00:00Z,658.0,active,Marshall (NC) 3
+epa_needs_units,epa_needs:2727_B_4,capacity_mw,2025-01-01T00:00:00Z,660.0,active,Marshall (NC) 4
+epa_needs_units,epa_needs:2817_B_1,capacity_mw,2025-01-01T00:00:00Z,221.0,active,Leland Olds 1
+epa_needs_units,epa_needs:2817_B_2,capacity_mw,2025-01-01T00:00:00Z,445.0,active,Leland Olds 2
+epa_needs_units,epa_needs:2823_B_B1,capacity_mw,2025-01-01T00:00:00Z,237.0,active,Milton R Young B1
+epa_needs_units,epa_needs:2823_B_B2,capacity_mw,2025-01-01T00:00:00Z,447.0,active,Milton R Young B2
+epa_needs_units,epa_needs:2828_B_1,capacity_mw,2025-01-01T00:00:00Z,585.0,active,Cardinal 1
+epa_needs_units,epa_needs:2828_B_2,capacity_mw,2025-01-01T00:00:00Z,585.0,active,Cardinal 2
+epa_needs_units,epa_needs:2828_B_3,capacity_mw,2025-01-01T00:00:00Z,620.0,active,Cardinal 3
+epa_needs_units,epa_needs:2828_B_3,capacity_mw,2025-01-01T00:00:00Z,620.0,active_ret,Cardinal 3 (2029)
+epa_needs_units,epa_needs:2832_G_7,capacity_mw,2025-01-01T00:00:00Z,510.0,drop_p,Miami Fort 7 (2027)
+epa_needs_units,epa_needs:2832_G_8,capacity_mw,2025-01-01T00:00:00Z,510.0,drop_p,Miami Fort 8 (2027)
+epa_needs_units,epa_needs:2876_B_1,capacity_mw,2025-01-01T00:00:00Z,194.0,active,Kyger Creek 1
+epa_needs_units,epa_needs:2876_B_2,capacity_mw,2025-01-01T00:00:00Z,192.0,active,Kyger Creek 2
+epa_needs_units,epa_needs:2876_B_3,capacity_mw,2025-01-01T00:00:00Z,192.0,active,Kyger Creek 3
+epa_needs_units,epa_needs:2876_B_4,capacity_mw,2025-01-01T00:00:00Z,192.0,active,Kyger Creek 4
+epa_needs_units,epa_needs:2876_B_5,capacity_mw,2025-01-01T00:00:00Z,192.0,active,Kyger Creek 5
+epa_needs_units,epa_needs:2878_B_1,capacity_mw,2025-01-01T00:00:00Z,139.0,active,FirstEnergy Bay Shore 1
+epa_needs_units,epa_needs:2914_B_4,capacity_mw,2025-01-01T00:00:00Z,23.2,active,Dover 4
+epa_needs_units,epa_needs:2935_B_10,capacity_mw,2025-01-01T00:00:00Z,6.7,active,Orrville 10
+epa_needs_units,epa_needs:2935_B_11,capacity_mw,2025-01-01T00:00:00Z,6.7,active,Orrville 11
+epa_needs_units,epa_needs:2935_B_13,capacity_mw,2025-01-01T00:00:00Z,23.0,active,Orrville 13
+epa_needs_units,epa_needs:2936_B_3,capacity_mw,2025-01-01T00:00:00Z,9.8,active,Painesville 3
+epa_needs_units,epa_needs:2936_B_4,capacity_mw,2025-01-01T00:00:00Z,18.6,active,Painesville 4
+epa_needs_units,epa_needs:2936_B_5,capacity_mw,2025-01-01T00:00:00Z,18.6,active,Painesville 5
+epa_needs_units,epa_needs:2952_B_6,capacity_mw,2025-01-01T00:00:00Z,503.0,active,Muskogee 6
+epa_needs_units,epa_needs:2963_B_3313,capacity_mw,2025-01-01T00:00:00Z,460.0,active,Northeastern 3313
+epa_needs_units,epa_needs:298_B_LIM1,capacity_mw,2025-01-01T00:00:00Z,831.0,active,Limestone LIM1
+epa_needs_units,epa_needs:298_B_LIM2,capacity_mw,2025-01-01T00:00:00Z,858.0,active,Limestone LIM2
+epa_needs_units,epa_needs:3118_B_1,capacity_mw,2025-01-01T00:00:00Z,850.0,active,Conemaugh 1
+epa_needs_units,epa_needs:3118_B_2,capacity_mw,2025-01-01T00:00:00Z,850.0,active,Conemaugh 2
+epa_needs_units,epa_needs:3130_B_1,capacity_mw,2025-01-01T00:00:00Z,260.0,active,Seward (PA) 1
+epa_needs_units,epa_needs:3130_B_2,capacity_mw,2025-01-01T00:00:00Z,260.0,active,Seward (PA) 2
+epa_needs_units,epa_needs:3136_B_1,capacity_mw,2025-01-01T00:00:00Z,850.0,active,Keystone 1
+epa_needs_units,epa_needs:3136_B_2,capacity_mw,2025-01-01T00:00:00Z,850.0,active,Keystone 2
+epa_needs_units,epa_needs:3149_B_1,capacity_mw,2025-01-01T00:00:00Z,752.0,active,TalenEnergy Montour 1
+epa_needs_units,epa_needs:3149_B_2,capacity_mw,2025-01-01T00:00:00Z,752.0,active,TalenEnergy Montour 2
+epa_needs_units,epa_needs:3297_B_WAT1,capacity_mw,2025-01-01T00:00:00Z,342.0,active,Wateree WAT1
+epa_needs_units,epa_needs:3297_B_WAT2,capacity_mw,2025-01-01T00:00:00Z,342.0,active,Wateree WAT2
+epa_needs_units,epa_needs:3298_B_WIL1,capacity_mw,2025-01-01T00:00:00Z,605.0,active,Williams WIL1
+epa_needs_units,epa_needs:3399_B_1,capacity_mw,2025-01-01T00:00:00Z,1239.0,active,Cumberland (TN) 1
+epa_needs_units,epa_needs:3399_B_1,capacity_mw,2025-01-01T00:00:00Z,1239.0,active_ret,Cumberland (TN) 1 (2029)
+epa_needs_units,epa_needs:3399_G_2,capacity_mw,2025-01-01T00:00:00Z,1231.0,drop_p,Cumberland (TN) 2 (2026)
+epa_needs_units,epa_needs:3403_B_1,capacity_mw,2025-01-01T00:00:00Z,225.0,active,Gallatin (TN) 1
+epa_needs_units,epa_needs:3403_B_2,capacity_mw,2025-01-01T00:00:00Z,225.0,active,Gallatin (TN) 2
+epa_needs_units,epa_needs:3403_B_3,capacity_mw,2025-01-01T00:00:00Z,263.0,active,Gallatin (TN) 3
+epa_needs_units,epa_needs:3403_B_4,capacity_mw,2025-01-01T00:00:00Z,263.0,active,Gallatin (TN) 4
+epa_needs_units,epa_needs:3407_G_1,capacity_mw,2025-01-01T00:00:00Z,132.0,drop_p,Kingston 1 (2027)
+epa_needs_units,epa_needs:3407_G_2,capacity_mw,2025-01-01T00:00:00Z,132.0,drop_p,Kingston 2 (2027)
+epa_needs_units,epa_needs:3407_G_3,capacity_mw,2025-01-01T00:00:00Z,132.0,drop_p,Kingston 3 (2027)
+epa_needs_units,epa_needs:3407_G_4,capacity_mw,2025-01-01T00:00:00Z,132.0,drop_p,Kingston 4 (2027)
+epa_needs_units,epa_needs:3407_G_5,capacity_mw,2025-01-01T00:00:00Z,174.0,drop_p,Kingston 5 (2027)
+epa_needs_units,epa_needs:3407_G_6,capacity_mw,2025-01-01T00:00:00Z,174.0,drop_p,Kingston 6 (2027)
+epa_needs_units,epa_needs:3407_G_7,capacity_mw,2025-01-01T00:00:00Z,174.0,drop_p,Kingston 7 (2026)
+epa_needs_units,epa_needs:3407_G_8,capacity_mw,2025-01-01T00:00:00Z,174.0,drop_p,Kingston 8 (2026)
+epa_needs_units,epa_needs:3407_G_9,capacity_mw,2025-01-01T00:00:00Z,174.0,drop_p,Kingston 9 (2026)
+epa_needs_units,epa_needs:3470_B_WAP5,capacity_mw,2025-01-01T00:00:00Z,664.0,active,W A Parish WAP5
+epa_needs_units,epa_needs:3470_B_WAP6,capacity_mw,2025-01-01T00:00:00Z,663.0,active,W A Parish WAP6
+epa_needs_units,epa_needs:3470_B_WAP7,capacity_mw,2025-01-01T00:00:00Z,577.0,active,W A Parish WAP7
+epa_needs_units,epa_needs:3470_B_WAP8,capacity_mw,2025-01-01T00:00:00Z,610.0,active,W A Parish WAP8
+epa_needs_units,epa_needs:3845_G_2,capacity_mw,2025-01-01T00:00:00Z,670.0,drop_25,Transalta Centralia Generation 2 (2025)
+epa_needs_units,epa_needs:3935_B_1,capacity_mw,2025-01-01T00:00:00Z,800.0,active,John E Amos 1
+epa_needs_units,epa_needs:3935_B_2,capacity_mw,2025-01-01T00:00:00Z,800.0,active,John E Amos 2
+epa_needs_units,epa_needs:3935_B_3,capacity_mw,2025-01-01T00:00:00Z,1300.0,active,John E Amos 3
+epa_needs_units,epa_needs:3943_B_1,capacity_mw,2025-01-01T00:00:00Z,552.0,active,FirstEnergy Fort Martin Power Station 1
+epa_needs_units,epa_needs:3943_B_2,capacity_mw,2025-01-01T00:00:00Z,546.0,active,FirstEnergy Fort Martin Power Station 2
+epa_needs_units,epa_needs:3944_B_1,capacity_mw,2025-01-01T00:00:00Z,652.0,active,FirstEnergy Harrison Power Station 1
+epa_needs_units,epa_needs:3944_B_2,capacity_mw,2025-01-01T00:00:00Z,651.0,active,FirstEnergy Harrison Power Station 2
+epa_needs_units,epa_needs:3944_B_3,capacity_mw,2025-01-01T00:00:00Z,651.0,active,FirstEnergy Harrison Power Station 3
+epa_needs_units,epa_needs:3948_B_1,capacity_mw,2025-01-01T00:00:00Z,770.0,active,Mitchell (WV) 1
+epa_needs_units,epa_needs:3948_B_2,capacity_mw,2025-01-01T00:00:00Z,790.0,active,Mitchell (WV) 2
+epa_needs_units,epa_needs:3954_B_1,capacity_mw,2025-01-01T00:00:00Z,554.0,active,Mt Storm 1
+epa_needs_units,epa_needs:3954_B_2,capacity_mw,2025-01-01T00:00:00Z,555.0,active,Mt Storm 2
+epa_needs_units,epa_needs:3954_B_3,capacity_mw,2025-01-01T00:00:00Z,520.0,active,Mt Storm 3
+epa_needs_units,epa_needs:3_B_5,capacity_mw,2025-01-01T00:00:00Z,756.0,active,Barry 5
+epa_needs_units,epa_needs:4041_G_7,capacity_mw,2025-01-01T00:00:00Z,306.5,drop_25,South Oak Creek 7 (2025)
+epa_needs_units,epa_needs:4041_G_8,capacity_mw,2025-01-01T00:00:00Z,309.5,drop_25,South Oak Creek 8 (2025)
+epa_needs_units,epa_needs:4078_B_3,capacity_mw,2025-01-01T00:00:00Z,339.0,active,Weston 3
+epa_needs_units,epa_needs:4078_B_4,capacity_mw,2025-01-01T00:00:00Z,550.0,active,Weston 4
+epa_needs_units,epa_needs:4125_B_9,capacity_mw,2025-01-01T00:00:00Z,58.0,active,Manitowoc 9
+epa_needs_units,epa_needs:4158_B_BW41,capacity_mw,2025-01-01T00:00:00Z,93.0,active,Dave Johnston BW41
+epa_needs_units,epa_needs:4158_B_BW42,capacity_mw,2025-01-01T00:00:00Z,105.0,active,Dave Johnston BW42
+epa_needs_units,epa_needs:4158_B_BW44,capacity_mw,2025-01-01T00:00:00Z,330.0,active,Dave Johnston BW44
+epa_needs_units,epa_needs:4158_G_3,capacity_mw,2025-01-01T00:00:00Z,220.0,drop_p,Dave Johnston 3 (2027)
+epa_needs_units,epa_needs:4271_B_B1,capacity_mw,2025-01-01T00:00:00Z,390.0,active,John P Madgett B1
+epa_needs_units,epa_needs:470_B_3,capacity_mw,2025-01-01T00:00:00Z,750.0,active,Comanche (CO) 3
+epa_needs_units,epa_needs:470_G_2,capacity_mw,2025-01-01T00:00:00Z,335.0,drop_25,Comanche (CO) 2 (2025)
+epa_needs_units,epa_needs:50397_B_5PB036,capacity_mw,2025-01-01T00:00:00Z,53.0,active,Pixelle Specialty Solutions LLC - Spring Grove Facility 5PB036
+epa_needs_units,epa_needs:50611_B_031,capacity_mw,2025-01-01T00:00:00Z,30.0,active,Westwood Generation LLC 031
+epa_needs_units,epa_needs:50628_G_GEN4,capacity_mw,2025-01-01T00:00:00Z,11.6,active,Paulsboro Refinery GEN4
+epa_needs_units,epa_needs:50776_B_BLR1,capacity_mw,2025-01-01T00:00:00Z,40.0,active,Panther Creek Energy Facility BLR1
+epa_needs_units,epa_needs:50776_B_BLR2,capacity_mw,2025-01-01T00:00:00Z,40.0,active,Panther Creek Energy Facility BLR2
+epa_needs_units,epa_needs:50888_B_BLR1,capacity_mw,2025-01-01T00:00:00Z,112.0,active,Northampton Generating Company LP BLR1
+epa_needs_units,epa_needs:50900_B_9PB,capacity_mw,2025-01-01T00:00:00Z,14.7,active,Covington Facility 9PB
+epa_needs_units,epa_needs:50931_B_BLR1,capacity_mw,2025-01-01T00:00:00Z,26.0,active,Yellowstone Energy LP BLR1
+epa_needs_units,epa_needs:50931_B_BLR2,capacity_mw,2025-01-01T00:00:00Z,26.0,active,Yellowstone Energy LP BLR2
+epa_needs_units,epa_needs:50951_G_GEN1,capacity_mw,2025-01-01T00:00:00Z,51.0,active,Sunnyside Cogen Associates GEN1
+epa_needs_units,epa_needs:50974_B_UNIT 1,capacity_mw,2025-01-01T00:00:00Z,42.0,active,Scrubgrass Reclamation CO. LP. UNIT 1
+epa_needs_units,epa_needs:50974_B_UNIT 2,capacity_mw,2025-01-01T00:00:00Z,42.0,active,Scrubgrass Reclamation CO. LP. UNIT 2
+epa_needs_units,epa_needs:525_B_H1,capacity_mw,2025-01-01T00:00:00Z,179.0,active,Hayden H1
+epa_needs_units,epa_needs:525_B_H1,capacity_mw,2025-01-01T00:00:00Z,179.0,active_ret,Hayden H1 (2029)
+epa_needs_units,epa_needs:525_G_2,capacity_mw,2025-01-01T00:00:00Z,262.0,drop_p,Hayden 2 (2027)
+epa_needs_units,epa_needs:54634_B_1,capacity_mw,2025-01-01T00:00:00Z,86.0,active,St Nicholas Cogen Project 1
+epa_needs_units,epa_needs:55076_B_AA001,capacity_mw,2025-01-01T00:00:00Z,220.0,active,Red Hills Generating Facility AA001
+epa_needs_units,epa_needs:55076_B_AA002,capacity_mw,2025-01-01T00:00:00Z,220.0,active,Red Hills Generating Facility AA002
+epa_needs_units,epa_needs:55479_B_3,capacity_mw,2025-01-01T00:00:00Z,85.0,active,Wygen 1 3
+epa_needs_units,epa_needs:55749_B_PC1,capacity_mw,2025-01-01T00:00:00Z,107.0,active,Hardin Generator Project PC1
+epa_needs_units,epa_needs:55856_B_PC1,capacity_mw,2025-01-01T00:00:00Z,815.0,active,Prairie State Generating Station PC1
+epa_needs_units,epa_needs:55856_B_PC2,capacity_mw,2025-01-01T00:00:00Z,815.0,active,Prairie State Generating Station PC2
+epa_needs_units,epa_needs:56068_B_18,capacity_mw,2025-01-01T00:00:00Z,636.0,active,Elm Road Generating Station 18
+epa_needs_units,epa_needs:56068_B_19,capacity_mw,2025-01-01T00:00:00Z,633.0,active,Elm Road Generating Station 19
+epa_needs_units,epa_needs:56319_B_1,capacity_mw,2025-01-01T00:00:00Z,90.0,active,Wygen 2 1
+epa_needs_units,epa_needs:56456_B_BLR1,capacity_mw,2025-01-01T00:00:00Z,680.0,active,Plum Point Energy Station BLR1
+epa_needs_units,epa_needs:564_B_2,capacity_mw,2025-01-01T00:00:00Z,467.0,active,Stanton Energy Center 2
+epa_needs_units,epa_needs:56564_B_1,capacity_mw,2025-01-01T00:00:00Z,650.0,active,John W Turk Jr Power Plant 1
+epa_needs_units,epa_needs:56596_B_1,capacity_mw,2025-01-01T00:00:00Z,100.0,active,Wygen III 1
+epa_needs_units,epa_needs:56609_B_1,capacity_mw,2025-01-01T00:00:00Z,390.0,active,Dry Fork Station 1
+epa_needs_units,epa_needs:56611_B_S01,capacity_mw,2025-01-01T00:00:00Z,933.0,active,Sandy Creek Energy Station S01
+epa_needs_units,epa_needs:56671_B_UHA01,capacity_mw,2025-01-01T00:00:00Z,710.0,active,Longview Power Plant UHA01
+epa_needs_units,epa_needs:56786_B_1,capacity_mw,2025-01-01T00:00:00Z,71.0,active,Spiritwood Station 1
+epa_needs_units,epa_needs:56808_B_1,capacity_mw,2025-01-01T00:00:00Z,305.0,active,Virginia City Hybrid Energy Center 1
+epa_needs_units,epa_needs:56808_B_2,capacity_mw,2025-01-01T00:00:00Z,305.0,active,Virginia City Hybrid Energy Center 2
+epa_needs_units,epa_needs:57046_B_CFB1,capacity_mw,2025-01-01T00:00:00Z,30.0,active,Archer Daniels Midland Columbus CFB1
+epa_needs_units,epa_needs:57046_B_CFB2,capacity_mw,2025-01-01T00:00:00Z,30.0,active,Archer Daniels Midland Columbus CFB2
+epa_needs_units,epa_needs:57953_B_COGEN,capacity_mw,2025-01-01T00:00:00Z,32.0,active,Roquette America COGEN
+epa_needs_units,epa_needs:594_G_4,capacity_mw,2025-01-01T00:00:00Z,410.0,drop_25,Indian River Generating Station 4 (2025)
+epa_needs_units,epa_needs:59_B_1,capacity_mw,2025-01-01T00:00:00Z,100.0,active,Platte 1
+epa_needs_units,epa_needs:6002_B_1,capacity_mw,2025-01-01T00:00:00Z,688.0,active,James H Miller Jr 1
+epa_needs_units,epa_needs:6002_B_2,capacity_mw,2025-01-01T00:00:00Z,693.0,active,James H Miller Jr 2
+epa_needs_units,epa_needs:6002_B_3,capacity_mw,2025-01-01T00:00:00Z,693.0,active,James H Miller Jr 3
+epa_needs_units,epa_needs:6002_B_4,capacity_mw,2025-01-01T00:00:00Z,704.0,active,James H Miller Jr 4
+epa_needs_units,epa_needs:6009_B_1,capacity_mw,2025-01-01T00:00:00Z,818.0,active,White Bluff 1
+epa_needs_units,epa_needs:6009_B_2,capacity_mw,2025-01-01T00:00:00Z,823.0,active,White Bluff 2
+epa_needs_units,epa_needs:6017_G_1,capacity_mw,2025-01-01T00:00:00Z,595.0,drop_p,Newton 1 (2027)
+epa_needs_units,epa_needs:6018_B_2,capacity_mw,2025-01-01T00:00:00Z,600.0,active,East Bend 2
+epa_needs_units,epa_needs:6021_B_C2,capacity_mw,2025-01-01T00:00:00Z,410.0,active,Craig (CO) C2
+epa_needs_units,epa_needs:6021_B_C2,capacity_mw,2025-01-01T00:00:00Z,410.0,active_ret,Craig (CO) C2 (2029)
+epa_needs_units,epa_needs:6021_B_C3,capacity_mw,2025-01-01T00:00:00Z,448.0,active,Craig (CO) C3
+epa_needs_units,epa_needs:6021_B_C3,capacity_mw,2025-01-01T00:00:00Z,448.0,active_ret,Craig (CO) C3 (2029)
+epa_needs_units,epa_needs:6021_G_1,capacity_mw,2025-01-01T00:00:00Z,427.0,drop_25,Craig (CO) 1 (2025)
+epa_needs_units,epa_needs:602_B_1,capacity_mw,2025-01-01T00:00:00Z,635.0,r28,Brandon Shores 1
+epa_needs_units,epa_needs:602_B_2,capacity_mw,2025-01-01T00:00:00Z,638.0,r28,Brandon Shores 2
+epa_needs_units,epa_needs:6030_B_1,capacity_mw,2025-01-01T00:00:00Z,568.0,active,Coal Creek 1
+epa_needs_units,epa_needs:6030_B_2,capacity_mw,2025-01-01T00:00:00Z,574.0,active,Coal Creek 2
+epa_needs_units,epa_needs:6034_B_1,capacity_mw,2025-01-01T00:00:00Z,635.0,active,Belle River 1
+epa_needs_units,epa_needs:6034_B_1,capacity_mw,2025-01-01T00:00:00Z,635.0,active_ret,Belle River 1 (2029)
+epa_needs_units,epa_needs:6034_B_2,capacity_mw,2025-01-01T00:00:00Z,635.0,active,Belle River 2
+epa_needs_units,epa_needs:6034_B_2,capacity_mw,2025-01-01T00:00:00Z,635.0,active_ret,Belle River 2 (2029)
+epa_needs_units,epa_needs:6041_B_1,capacity_mw,2025-01-01T00:00:00Z,300.0,active,H L Spurlock 1
+epa_needs_units,epa_needs:6041_B_2,capacity_mw,2025-01-01T00:00:00Z,510.0,active,H L Spurlock 2
+epa_needs_units,epa_needs:6041_B_3,capacity_mw,2025-01-01T00:00:00Z,268.0,active,H L Spurlock 3
+epa_needs_units,epa_needs:6041_B_4,capacity_mw,2025-01-01T00:00:00Z,268.0,active,H L Spurlock 4
+epa_needs_units,epa_needs:6055_B_2B1,capacity_mw,2025-01-01T00:00:00Z,537.0,active,Big Cajun 2 2B1
+epa_needs_units,epa_needs:6055_B_2B3,capacity_mw,2025-01-01T00:00:00Z,557.0,active,Big Cajun 2 2B3
+epa_needs_units,epa_needs:6064_B_N1,capacity_mw,2025-01-01T00:00:00Z,243.0,active,Nearman Creek N1
+epa_needs_units,epa_needs:6065_B_1,capacity_mw,2025-01-01T00:00:00Z,703.0,active,Iatan 1
+epa_needs_units,epa_needs:6065_B_2,capacity_mw,2025-01-01T00:00:00Z,877.0,active,Iatan 2
+epa_needs_units,epa_needs:6068_B_1,capacity_mw,2025-01-01T00:00:00Z,670.0,active,Jeffrey Energy Center 1
+epa_needs_units,epa_needs:6068_B_2,capacity_mw,2025-01-01T00:00:00Z,672.0,active,Jeffrey Energy Center 2
+epa_needs_units,epa_needs:6068_B_3,capacity_mw,2025-01-01T00:00:00Z,669.0,active,Jeffrey Energy Center 3
+epa_needs_units,epa_needs:6071_B_1,capacity_mw,2025-01-01T00:00:00Z,511.0,active,Trimble County 1
+epa_needs_units,epa_needs:6071_B_2,capacity_mw,2025-01-01T00:00:00Z,732.0,active,Trimble County 2
+epa_needs_units,epa_needs:6073_G_1,capacity_mw,2025-01-01T00:00:00Z,502.0,drop_p,Victor J Daniel Jr 1 (2027)
+epa_needs_units,epa_needs:6073_G_2,capacity_mw,2025-01-01T00:00:00Z,502.0,drop_p,Victor J Daniel Jr 2 (2027)
+epa_needs_units,epa_needs:6076_B_3,capacity_mw,2025-01-01T00:00:00Z,740.0,active,Colstrip 3
+epa_needs_units,epa_needs:6076_B_4,capacity_mw,2025-01-01T00:00:00Z,740.0,active,Colstrip 4
+epa_needs_units,epa_needs:6077_B_1,capacity_mw,2025-01-01T00:00:00Z,665.0,active,Gerald Gentleman 1
+epa_needs_units,epa_needs:6077_B_2,capacity_mw,2025-01-01T00:00:00Z,700.0,active,Gerald Gentleman 2
+epa_needs_units,epa_needs:6085_G_17,capacity_mw,2025-01-01T00:00:00Z,361.0,drop_25,R M Schahfer 17 (2025)
+epa_needs_units,epa_needs:6085_G_18,capacity_mw,2025-01-01T00:00:00Z,361.0,drop_25,R M Schahfer 18 (2025)
+epa_needs_units,epa_needs:6090_B_3,capacity_mw,2025-01-01T00:00:00Z,876.0,active,Sherburne County 3
+epa_needs_units,epa_needs:6090_G_1,capacity_mw,2025-01-01T00:00:00Z,680.0,drop_p,Sherburne County 1 (2026)
+epa_needs_units,epa_needs:6095_B_1,capacity_mw,2025-01-01T00:00:00Z,516.0,active,Sooner 1
+epa_needs_units,epa_needs:6095_B_2,capacity_mw,2025-01-01T00:00:00Z,515.0,active,Sooner 2
+epa_needs_units,epa_needs:6096_B_1,capacity_mw,2025-01-01T00:00:00Z,654.0,active,Nebraska City 1
+epa_needs_units,epa_needs:6096_B_2,capacity_mw,2025-01-01T00:00:00Z,691.0,active,Nebraska City 2
+epa_needs_units,epa_needs:6098_B_1,capacity_mw,2025-01-01T00:00:00Z,475.0,active,Big Stone 1
+epa_needs_units,epa_needs:60_B_1,capacity_mw,2025-01-01T00:00:00Z,77.0,active,Whelan Energy Center 1
+epa_needs_units,epa_needs:60_B_2,capacity_mw,2025-01-01T00:00:00Z,232.0,active,Whelan Energy Center 2
+epa_needs_units,epa_needs:6101_B_BW91,capacity_mw,2025-01-01T00:00:00Z,332.0,active,Wyodak BW91
+epa_needs_units,epa_needs:6113_B_1,capacity_mw,2025-01-01T00:00:00Z,630.0,active,Gibson 1
+epa_needs_units,epa_needs:6113_B_2,capacity_mw,2025-01-01T00:00:00Z,630.0,active,Gibson 2
+epa_needs_units,epa_needs:6113_B_3,capacity_mw,2025-01-01T00:00:00Z,630.0,active,Gibson 3
+epa_needs_units,epa_needs:6113_B_4,capacity_mw,2025-01-01T00:00:00Z,622.0,active,Gibson 4
+epa_needs_units,epa_needs:6113_B_5,capacity_mw,2025-01-01T00:00:00Z,620.0,active,Gibson 5
+epa_needs_units,epa_needs:6138_B_1,capacity_mw,2025-01-01T00:00:00Z,494.0,active,Flint Creek 1
+epa_needs_units,epa_needs:6146_B_1,capacity_mw,2025-01-01T00:00:00Z,800.0,active,Martin Lake 1
+epa_needs_units,epa_needs:6146_B_2,capacity_mw,2025-01-01T00:00:00Z,805.0,active,Martin Lake 2
+epa_needs_units,epa_needs:6146_B_3,capacity_mw,2025-01-01T00:00:00Z,805.0,active,Martin Lake 3
+epa_needs_units,epa_needs:6155_B_1,capacity_mw,2025-01-01T00:00:00Z,622.0,r28,Rush Island 1
+epa_needs_units,epa_needs:6155_B_2,capacity_mw,2025-01-01T00:00:00Z,622.0,r28,Rush Island 2
+epa_needs_units,epa_needs:6165_B_1,capacity_mw,2025-01-01T00:00:00Z,446.0,active,Hunter 1
+epa_needs_units,epa_needs:6165_B_2,capacity_mw,2025-01-01T00:00:00Z,446.0,active,Hunter 2
+epa_needs_units,epa_needs:6165_B_3,capacity_mw,2025-01-01T00:00:00Z,471.0,active,Hunter 3
+epa_needs_units,epa_needs:6166_B_MB1,capacity_mw,2025-01-01T00:00:00Z,1300.0,active,Rockport MB1
+epa_needs_units,epa_needs:6166_B_MB1,capacity_mw,2025-01-01T00:00:00Z,1300.0,active_ret,Rockport MB1 (2029)
+epa_needs_units,epa_needs:6166_B_MB2,capacity_mw,2025-01-01T00:00:00Z,1300.0,active,Rockport MB2
+epa_needs_units,epa_needs:6166_B_MB2,capacity_mw,2025-01-01T00:00:00Z,1300.0,active_ret,Rockport MB2 (2029)
+epa_needs_units,epa_needs:6177_B_U1B,capacity_mw,2025-01-01T00:00:00Z,380.0,active,Coronado U1B
+epa_needs_units,epa_needs:6177_B_U2B,capacity_mw,2025-01-01T00:00:00Z,382.0,active,Coronado U2B
+epa_needs_units,epa_needs:6179_B_1,capacity_mw,2025-01-01T00:00:00Z,590.0,active,Fayette Power Project 1
+epa_needs_units,epa_needs:6179_B_2,capacity_mw,2025-01-01T00:00:00Z,590.0,active,Fayette Power Project 2
+epa_needs_units,epa_needs:6179_B_3,capacity_mw,2025-01-01T00:00:00Z,435.0,active,Fayette Power Project 3
+epa_needs_units,epa_needs:6180_B_1,capacity_mw,2025-01-01T00:00:00Z,855.0,active,Oak Grove (TX) 1
+epa_needs_units,epa_needs:6180_B_2,capacity_mw,2025-01-01T00:00:00Z,855.0,active,Oak Grove (TX) 2
+epa_needs_units,epa_needs:6183_B_SM-1,capacity_mw,2025-01-01T00:00:00Z,391.0,active,San Miguel SM-1
+epa_needs_units,epa_needs:6190_B_2,capacity_mw,2025-01-01T00:00:00Z,496.0,active,Brame Energy Center 2
+epa_needs_units,epa_needs:6190_B_3-1,capacity_mw,2025-01-01T00:00:00Z,312.0,active,Brame Energy Center 3-1
+epa_needs_units,epa_needs:6190_B_3-2,capacity_mw,2025-01-01T00:00:00Z,312.0,active,Brame Energy Center 3-2
+epa_needs_units,epa_needs:6193_B_061B,capacity_mw,2025-01-01T00:00:00Z,339.0,active,Harrington 061B
+epa_needs_units,epa_needs:6193_B_062B,capacity_mw,2025-01-01T00:00:00Z,339.0,active,Harrington 062B
+epa_needs_units,epa_needs:6193_B_063B,capacity_mw,2025-01-01T00:00:00Z,340.0,active,Harrington 063B
+epa_needs_units,epa_needs:6194_B_171B,capacity_mw,2025-01-01T00:00:00Z,532.0,active,Tolk 171B
+epa_needs_units,epa_needs:6194_B_171B,capacity_mw,2025-01-01T00:00:00Z,532.0,active_ret,Tolk 171B (2029)
+epa_needs_units,epa_needs:6194_B_172B,capacity_mw,2025-01-01T00:00:00Z,535.0,active,Tolk 172B
+epa_needs_units,epa_needs:6194_B_172B,capacity_mw,2025-01-01T00:00:00Z,535.0,active_ret,Tolk 172B (2029)
+epa_needs_units,epa_needs:6195_B_1,capacity_mw,2025-01-01T00:00:00Z,184.0,active,John Twitty Energy Center 1
+epa_needs_units,epa_needs:6195_B_2,capacity_mw,2025-01-01T00:00:00Z,275.0,active,John Twitty Energy Center 2
+epa_needs_units,epa_needs:6204_B_1,capacity_mw,2025-01-01T00:00:00Z,560.0,active,Laramie River Station 1
+epa_needs_units,epa_needs:6204_B_2,capacity_mw,2025-01-01T00:00:00Z,570.0,active,Laramie River Station 2
+epa_needs_units,epa_needs:6204_B_3,capacity_mw,2025-01-01T00:00:00Z,570.0,active,Laramie River Station 3
+epa_needs_units,epa_needs:6213_B_1SG1,capacity_mw,2025-01-01T00:00:00Z,488.0,active,Merom 1SG1
+epa_needs_units,epa_needs:6213_B_2SG1,capacity_mw,2025-01-01T00:00:00Z,489.0,active,Merom 2SG1
+epa_needs_units,epa_needs:6248_B_1,capacity_mw,2025-01-01T00:00:00Z,505.0,active,Pawnee 1
+epa_needs_units,epa_needs:6249_B_1,capacity_mw,2025-01-01T00:00:00Z,275.0,active,Winyah 1
+epa_needs_units,epa_needs:6249_B_2,capacity_mw,2025-01-01T00:00:00Z,285.0,active,Winyah 2
+epa_needs_units,epa_needs:6249_B_3,capacity_mw,2025-01-01T00:00:00Z,285.0,active,Winyah 3
+epa_needs_units,epa_needs:6249_B_4,capacity_mw,2025-01-01T00:00:00Z,285.0,active,Winyah 4
+epa_needs_units,epa_needs:6250_B_1A,capacity_mw,2025-01-01T00:00:00Z,352.0,active,Mayo 1A
+epa_needs_units,epa_needs:6250_B_1B,capacity_mw,2025-01-01T00:00:00Z,352.0,active,Mayo 1B
+epa_needs_units,epa_needs:6254_B_1,capacity_mw,2025-01-01T00:00:00Z,712.0,active,Ottumwa 1
+epa_needs_units,epa_needs:6257_B_1,capacity_mw,2025-01-01T00:00:00Z,860.0,active,Scherer 1
+epa_needs_units,epa_needs:6257_B_2,capacity_mw,2025-01-01T00:00:00Z,860.0,active,Scherer 2
+epa_needs_units,epa_needs:6257_B_3,capacity_mw,2025-01-01T00:00:00Z,860.0,active,Scherer 3
+epa_needs_units,epa_needs:6264_B_1,capacity_mw,2025-01-01T00:00:00Z,1299.0,active,Mountaineer 1
+epa_needs_units,epa_needs:628_B_4,capacity_mw,2025-01-01T00:00:00Z,712.0,active,Crystal River 4
+epa_needs_units,epa_needs:628_B_5,capacity_mw,2025-01-01T00:00:00Z,698.0,active,Crystal River 5
+epa_needs_units,epa_needs:645_B_BB04,capacity_mw,2025-01-01T00:00:00Z,437.0,active,Big Bend BB04
+epa_needs_units,epa_needs:6469_B_B1,capacity_mw,2025-01-01T00:00:00Z,450.0,active,Antelope Valley B1
+epa_needs_units,epa_needs:6469_B_B2,capacity_mw,2025-01-01T00:00:00Z,450.0,active,Antelope Valley B2
+epa_needs_units,epa_needs:6481_G_1,capacity_mw,2025-01-01T00:00:00Z,900.0,drop_25,Intermountain Power Project 1 (2025)
+epa_needs_units,epa_needs:6481_G_2,capacity_mw,2025-01-01T00:00:00Z,900.0,drop_25,Intermountain Power Project 2 (2025)
+epa_needs_units,epa_needs:6641_B_1,capacity_mw,2025-01-01T00:00:00Z,822.0,active,Independence Steam Electric Station 1
+epa_needs_units,epa_needs:6641_B_2,capacity_mw,2025-01-01T00:00:00Z,842.0,active,Independence Steam Electric Station 2
+epa_needs_units,epa_needs:6664_B_101,capacity_mw,2025-01-01T00:00:00Z,747.0,active,Louisa 101
+epa_needs_units,epa_needs:667_B_1,capacity_mw,2025-01-01T00:00:00Z,293.0,active,Northside Generating Station 1
+epa_needs_units,epa_needs:667_B_2,capacity_mw,2025-01-01T00:00:00Z,293.0,active,Northside Generating Station 2
+epa_needs_units,epa_needs:6705_B_1,capacity_mw,2025-01-01T00:00:00Z,155.0,active,Warrick 1
+epa_needs_units,epa_needs:6705_B_2,capacity_mw,2025-01-01T00:00:00Z,154.0,active,Warrick 2
+epa_needs_units,epa_needs:6705_B_3,capacity_mw,2025-01-01T00:00:00Z,150.0,active,Warrick 3
+epa_needs_units,epa_needs:6705_B_4,capacity_mw,2025-01-01T00:00:00Z,301.0,active,Warrick 4
+epa_needs_units,epa_needs:6761_B_101,capacity_mw,2025-01-01T00:00:00Z,280.0,active,Rawhide 101
+epa_needs_units,epa_needs:6761_B_101,capacity_mw,2025-01-01T00:00:00Z,280.0,active_ret,Rawhide 101 (2029)
+epa_needs_units,epa_needs:6768_B_1,capacity_mw,2025-01-01T00:00:00Z,240.0,active,Sikeston Power Station 1
+epa_needs_units,epa_needs:6772_B_1,capacity_mw,2025-01-01T00:00:00Z,440.0,active,Hugo 1
+epa_needs_units,epa_needs:6823_B_W1,capacity_mw,2025-01-01T00:00:00Z,417.0,active,D B Wilson W1
+epa_needs_units,epa_needs:7030_B_U1,capacity_mw,2025-01-01T00:00:00Z,152.0,active,Major Oak Power U1
+epa_needs_units,epa_needs:7030_B_U2,capacity_mw,2025-01-01T00:00:00Z,153.0,active,Major Oak Power U2
+epa_needs_units,epa_needs:703_B_1BLR,capacity_mw,2025-01-01T00:00:00Z,714.0,active,Bowen 1BLR
+epa_needs_units,epa_needs:703_B_2BLR,capacity_mw,2025-01-01T00:00:00Z,718.0,active,Bowen 2BLR
+epa_needs_units,epa_needs:703_B_3BLR,capacity_mw,2025-01-01T00:00:00Z,883.0,active,Bowen 3BLR
+epa_needs_units,epa_needs:703_B_4BLR,capacity_mw,2025-01-01T00:00:00Z,885.0,active,Bowen 4BLR
+epa_needs_units,epa_needs:7097_B_BLR1,capacity_mw,2025-01-01T00:00:00Z,560.0,active,J K Spruce BLR1
+epa_needs_units,epa_needs:7097_B_BLR1,capacity_mw,2025-01-01T00:00:00Z,560.0,active_ret,J K Spruce BLR1 (2029)
+epa_needs_units,epa_needs:7097_B_BLR2,capacity_mw,2025-01-01T00:00:00Z,785.0,active,J K Spruce BLR2
+epa_needs_units,epa_needs:7213_B_1,capacity_mw,2025-01-01T00:00:00Z,440.0,active,Clover 1
+epa_needs_units,epa_needs:7213_B_2,capacity_mw,2025-01-01T00:00:00Z,437.0,active,Clover 2
+epa_needs_units,epa_needs:7343_B_4,capacity_mw,2025-01-01T00:00:00Z,641.0,active,George Neal South 4
+epa_needs_units,epa_needs:7504_B_2,capacity_mw,2025-01-01T00:00:00Z,80.0,active,Neil Simpson II 2
+epa_needs_units,epa_needs:7790_B_1-1,capacity_mw,2025-01-01T00:00:00Z,458.0,active,Bonanza 1-1
+epa_needs_units,epa_needs:8042_B_1,capacity_mw,2025-01-01T00:00:00Z,1110.0,active,Belews Creek 1
+epa_needs_units,epa_needs:8042_B_2,capacity_mw,2025-01-01T00:00:00Z,1110.0,active,Belews Creek 2
+epa_needs_units,epa_needs:8066_B_BW71,capacity_mw,2025-01-01T00:00:00Z,531.0,active,Jim Bridger BW71
+epa_needs_units,epa_needs:8066_B_BW72,capacity_mw,2025-01-01T00:00:00Z,539.0,active,Jim Bridger BW72
+epa_needs_units,epa_needs:8066_B_BW73,capacity_mw,2025-01-01T00:00:00Z,523.0,active,Jim Bridger BW73
+epa_needs_units,epa_needs:8066_B_BW74,capacity_mw,2025-01-01T00:00:00Z,526.0,active,Jim Bridger BW74
+epa_needs_units,epa_needs:8069_B_1,capacity_mw,2025-01-01T00:00:00Z,459.0,active,Huntington 1
+epa_needs_units,epa_needs:8069_B_2,capacity_mw,2025-01-01T00:00:00Z,450.0,active,Huntington 2
+epa_needs_units,epa_needs:8102_B_1,capacity_mw,2025-01-01T00:00:00Z,1361.0,active,"Gavin Power, LLC 1"
+epa_needs_units,epa_needs:8102_B_2,capacity_mw,2025-01-01T00:00:00Z,1361.0,active,"Gavin Power, LLC 2"
+epa_needs_units,epa_needs:8219_B_1,capacity_mw,2025-01-01T00:00:00Z,208.0,active,Ray D Nixon 1
+epa_needs_units,epa_needs:8219_B_1,capacity_mw,2025-01-01T00:00:00Z,208.0,active_ret,Ray D Nixon 1 (2029)
+epa_needs_units,epa_needs:8222_B_B1,capacity_mw,2025-01-01T00:00:00Z,427.0,active,Coyote B1
+epa_needs_units,epa_needs:8223_B_2,capacity_mw,2025-01-01T00:00:00Z,406.0,active,Springerville 2
+epa_needs_units,epa_needs:8223_B_3,capacity_mw,2025-01-01T00:00:00Z,417.0,active,Springerville 3
+epa_needs_units,epa_needs:8223_B_4,capacity_mw,2025-01-01T00:00:00Z,415.0,active,Springerville 4
+epa_needs_units,epa_needs:8223_G_1,capacity_mw,2025-01-01T00:00:00Z,381.0,drop_p,Springerville 1 (2027)
+epa_needs_units,epa_needs:876_G_1,capacity_mw,2025-01-01T00:00:00Z,554.0,drop_p,Kincaid Generation LLC 1 (2027)
+epa_needs_units,epa_needs:876_G_2,capacity_mw,2025-01-01T00:00:00Z,554.0,drop_p,Kincaid Generation LLC 2 (2027)
+epa_needs_units,epa_needs:879_B_51,capacity_mw,2025-01-01T00:00:00Z,384.0,active,Powerton 51
+epa_needs_units,epa_needs:879_B_51,capacity_mw,2025-01-01T00:00:00Z,384.0,active_ret,Powerton 51 (2030)
+epa_needs_units,epa_needs:879_B_52,capacity_mw,2025-01-01T00:00:00Z,384.0,active,Powerton 52
+epa_needs_units,epa_needs:879_B_52,capacity_mw,2025-01-01T00:00:00Z,384.0,active_ret,Powerton 52 (2030)
+epa_needs_units,epa_needs:879_B_61,capacity_mw,2025-01-01T00:00:00Z,384.0,active,Powerton 61
+epa_needs_units,epa_needs:879_B_61,capacity_mw,2025-01-01T00:00:00Z,384.0,active_ret,Powerton 61 (2030)
+epa_needs_units,epa_needs:879_B_62,capacity_mw,2025-01-01T00:00:00Z,384.0,active,Powerton 62
+epa_needs_units,epa_needs:879_B_62,capacity_mw,2025-01-01T00:00:00Z,384.0,active_ret,Powerton 62 (2030)
+epa_needs_units,epa_needs:889_G_1,capacity_mw,2025-01-01T00:00:00Z,576.0,drop_p,Baldwin Energy Complex 1 (2027)
+epa_needs_units,epa_needs:889_G_2,capacity_mw,2025-01-01T00:00:00Z,581.0,drop_p,Baldwin Energy Complex 2 (2027)
+epa_needs_units,epa_needs:963_B_41,capacity_mw,2025-01-01T00:00:00Z,196.0,active,Dallman 41
+epa_needs_units,epa_needs:976_B_123,capacity_mw,2025-01-01T00:00:00Z,120.0,active,Marion 123
+epa_needs_units,epa_needs:976_B_123,capacity_mw,2025-01-01T00:00:00Z,120.0,active_ret,Marion 123 (2030)
+epa_needs_units,epa_needs:983_B_1,capacity_mw,2025-01-01T00:00:00Z,196.0,active,Clifty Creek 1
+epa_needs_units,epa_needs:983_B_2,capacity_mw,2025-01-01T00:00:00Z,196.0,active,Clifty Creek 2
+epa_needs_units,epa_needs:983_B_3,capacity_mw,2025-01-01T00:00:00Z,196.0,active,Clifty Creek 3
+epa_needs_units,epa_needs:983_B_4,capacity_mw,2025-01-01T00:00:00Z,196.0,active,Clifty Creek 4
+epa_needs_units,epa_needs:983_B_5,capacity_mw,2025-01-01T00:00:00Z,196.0,active,Clifty Creek 5
+epa_needs_units,epa_needs:983_B_6,capacity_mw,2025-01-01T00:00:00Z,196.0,active,Clifty Creek 6
+epa_needs_units,epa_needs:994_B_3,capacity_mw,2025-01-01T00:00:00Z,528.0,active,AES Petersburg 3
+epa_needs_units,epa_needs:994_B_4,capacity_mw,2025-01-01T00:00:00Z,530.0,active,AES Petersburg 4
+epa_needs_units,epa_needs:997_G_12,capacity_mw,2025-01-01T00:00:00Z,455.0,drop_p,Michigan City 12 (2028)

@@ -1,0 +1,13 @@
+# Chain 920, q574: How much wind and solar capacity has Canada built, against ten years ago?
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:40:08Z
+# Careful: Statistics Canada 25-10-0022-01, installed generating capacity, all classes of producer, Canada, MW: wind power turbines, solar power and the total, 2025 and 2015. Capacity installed, not power made.
+# statcan_generating_capacity_annual: Retrieved: 20261024T112258Z (UTC) by warehouse/connectors/statcan_generating_capacity.py; the file retrieved 2026-10-24T11:01:55Z
+# statcan_generating_capacity_annual: Source: statcan:25-10-0022-01 Statistics Canada, Table 25-10-0022-01, Installed plants, annual generating capacity by type of electricity generation, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002201
+# statcan_generating_capacity_annual: File holds 5952 rows, one snapshot; the previous file held 5952 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_generating_capacity_annual,statcan_cap:ca:all,capacity_solar_power,2015-01-01T00:00:00Z,1874.745,solar2015,2015
+statcan_generating_capacity_annual,statcan_cap:ca:all,capacity_solar_power,2025-01-01T00:00:00Z,5728.514,solar2025,2025
+statcan_generating_capacity_annual,statcan_cap:ca:all,capacity_total,2015-01-01T00:00:00Z,141396.648,total2015,2015
+statcan_generating_capacity_annual,statcan_cap:ca:all,capacity_total,2025-01-01T00:00:00Z,155906.393,total2025,2025
+statcan_generating_capacity_annual,statcan_cap:ca:all,capacity_wind_power_turbine,2015-01-01T00:00:00Z,11128.205,wind2015,2015
+statcan_generating_capacity_annual,statcan_cap:ca:all,capacity_wind_power_turbine,2025-01-01T00:00:00Z,18382.438,wind2025,2025

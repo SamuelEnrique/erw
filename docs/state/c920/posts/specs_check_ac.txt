@@ -1,0 +1,64 @@
+ok   salt: whole years 1994 to 2025, twelve months each, salt and all: said (1994, 2025, 32, True), figure (1994, 2025, 32, True)
+ok   salt: share of withdrawals 1994 as route 1: said 4.898748121624256, figure 4.898748121624257
+ok   salt: share of withdrawals 1995 as route 1: said 6.71143760368676, figure 6.711437603686759
+ok   salt: share of withdrawals 1996 as route 1: said 8.444462458369514, figure 8.444462458369514
+ok   salt: share of withdrawals 1997 as route 1: said 9.690203820916324, figure 9.690203820916322
+ok   salt: share of withdrawals 1998 as route 1: said 11.574976972299915, figure 11.574976972299915
+ok   salt: share of withdrawals 1999 as route 1: said 9.34806884993334, figure 9.34806884993334
+ok   salt: share of withdrawals 2000 as route 1: said 9.150838544578875, figure 9.150838544578875
+ok   salt: share of withdrawals 2001 as route 1: said 12.716968562650546, figure 12.716968562650546
+ok   salt: share of withdrawals 2002 as route 1: said 11.577395427046728, figure 11.577395427046728
+ok   salt: share of withdrawals 2003 as route 1: said 10.68143011998775, figure 10.68143011998775
+ok   salt: share of withdrawals 2004 as route 1: said 11.971026472346221, figure 11.971026472346221
+ok   salt: share of withdrawals 2005 as route 1: said 11.278221317222181, figure 11.278221317222181
+ok   salt: share of withdrawals 2006 as route 1: said 14.113175939943728, figure 14.113175939943728
+ok   salt: share of withdrawals 2007 as route 1: said 12.638958103321702, figure 12.638958103321702
+ok   salt: share of withdrawals 2008 as route 1: said 11.801366668069411, figure 11.801366668069411
+ok   salt: share of withdrawals 2009 as route 1: said 13.597282161810085, figure 13.597282161810083
+ok   salt: share of withdrawals 2010 as route 1: said 13.816243355622506, figure 13.816243355622507
+ok   salt: share of withdrawals 2011 as route 1: said 14.328033509278514, figure 14.328033509278516
+ok   salt: share of withdrawals 2012 as route 1: said 15.80743807635369, figure 15.80743807635369
+ok   salt: share of withdrawals 2013 as route 1: said 14.071392485769321, figure 14.071392485769321
+ok   salt: share of withdrawals 2014 as route 1: said 15.398084926717882, figure 15.398084926717884
+ok   salt: share of withdrawals 2015 as route 1: said 17.749871761369686, figure 17.749871761369683
+ok   salt: share of withdrawals 2016 as route 1: said 18.78141428966712, figure 18.78141428966712
+ok   salt: share of withdrawals 2017 as route 1: said 20.935485470179735, figure 20.93548547017974
+ok   salt: share of withdrawals 2018 as route 1: said 20.195258117168873, figure 20.195258117168873
+ok   salt: share of withdrawals 2019 as route 1: said 22.318537933345414, figure 22.318537933345414
+ok   salt: share of withdrawals 2020 as route 1: said 20.53614607201957, figure 20.53614607201957
+ok   salt: share of withdrawals 2021 as route 1: said 21.061902338613148, figure 21.061902338613148
+ok   salt: share of withdrawals 2022 as route 1: said 21.14261992787871, figure 21.14261992787871
+ok   salt: share of withdrawals 2023 as route 1: said 22.57951442641966, figure 22.57951442641966
+ok   salt: share of withdrawals 2024 as route 1: said 23.218651685332, figure 23.218651685332002
+ok   salt: share of withdrawals 2025 as route 1: said 23.55106121200932, figure 23.551061212009316
+ok   salt: share of working gas 2025-01 as route 1: said 9.185663748861124, figure 9.185663748861124
+ok   salt: share of working gas 2025-02 as route 1: said 8.676383399485571, figure 8.676383399485571
+ok   salt: share of working gas 2025-03 as route 1: said 12.564263746368056, figure 12.564263746368058
+ok   salt: share of working gas 2025-04 as route 1: said 13.77067312879779, figure 13.770673128797792
+ok   salt: share of working gas 2025-05 as route 1: said 13.111535745251881, figure 13.111535745251881
+ok   salt: share of working gas 2025-06 as route 1: said 11.395877333360088, figure 11.395877333360088
+ok   salt: share of working gas 2025-07 as route 1: said 9.530300056651672, figure 9.530300056651674
+ok   salt: share of working gas 2025-08 as route 1: said 8.384111472720242, figure 8.384111472720242
+ok   salt: share of working gas 2025-09 as route 1: said 8.095974929106168, figure 8.095974929106168
+ok   salt: share of working gas 2025-10 as route 1: said 8.816639700420266, figure 8.816639700420266
+ok   salt: share of working gas 2025-11 as route 1: said 9.794365941573904, figure 9.794365941573904
+ok   salt: share of working gas 2025-12 as route 1: said 10.601786980501487, figure 10.601786980501487
+ok   salt: 2025 held 8% to 14% at the month ends (10% on average); gave 24%; 19% in 2016; 2025 the most of 32 years: said (8, 14, 10, 24, 19, 2025), figure (8, 14, 10, 24, 19, 2025)
+ok   salt: 2025 drew 2.5 times salt's fullest month end: said 2.5, figure 2.5
+ok   pvcost: years 2010 to 2024, at least ten farms each: said (2010, 2024, 15, True), figure (2010, 2024, 15, True)
+ok   pvcost: median 2010 as route 1: said 322.645, figure 322.645
+ok   pvcost: median 2011 as route 1: said 222.59, figure 222.59
+ok   pvcost: median 2012 as route 1: said 197.77, figure 197.77
+ok   pvcost: median 2013 as route 1: said 156.945, figure 156.945
+ok   pvcost: median 2014 as route 1: said 137.43, figure 137.43
+ok   pvcost: median 2015 as route 1: said 117.67, figure 117.67
+ok   pvcost: median 2016 as route 1: said 90.5, figure 90.5
+ok   pvcost: median 2017 as route 1: said 89.17, figure 89.17
+ok   pvcost: median 2018 as route 1: said 72.54499999999999, figure 72.54499999999999
+ok   pvcost: median 2019 as route 1: said 64.285, figure 64.285
+ok   pvcost: median 2020 as route 1: said 55.87, figure 55.87
+ok   pvcost: median 2021 as route 1: said 49.56, figure 49.56
+ok   pvcost: median 2022 as route 1: said 51.1, figure 51.1
+ok   pvcost: median 2023 as route 1: said 54.55, figure 54.55
+ok   pvcost: median 2024 as route 1: said 59.89, figure 59.89
+ok   pvcost: $60 in 2024, $137 in 2014, less than half; $50 in 2021 the least; risen every year since: said (60, 137, True, 2021, 50, True), figure (60, 137, True, 2021, 50, True)
