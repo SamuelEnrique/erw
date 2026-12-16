@@ -118,11 +118,13 @@ def card(rows, meta, n):
     rest = "; then " + ", ".join(f"{name(s)} ({fmt(mw, 0)} MW)" for s, mw, _ in tops[1:]) if len(tops) > 1 else ""
     share = f", {fmt(n['top_share_pct'], 0)}% of it in these {len(tops)}" if n["top_share_pct"] is not None and len(tops) > 1 else ""
     sub = (f"In {label}, the most {word} generating capacity (nameplate) operating was in {name(first[0])}, {fmt(first[1], 0)} MW in "
-           f"{fmt(first[2], 0)} generator{'s' if first[2] != 1 else ''} EIA-860M lists{rest}; the country's {fmt(n['us_mw'], 0)} MW stand in {fmt(n['states'], 0)} states and "
+           f"{fmt(first[2], 0)} generator{'s' if first[2] != 1 else ''} EIA-860M lists{rest}; the country's {fmt(n['us_mw'], 0)} MW stand in {fmt(n['states'], 0)} state{'s' if n['states'] != 1 else ''} and "
            f"territories{share}")
     why = (f"EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies "
            f"{', '.join(meta['eia'])}: nameplate MW summed by the state EIA lists for each ({fmt(n['us_generators'], 0)} generators in all). The "
-           + {2: "two", 3: "three", 4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten"}[len(tops)] + " largest: "
+           # chain 910 (session 23176): one state alone (a gas kind added in a year can be) is said as the only one, not a KeyError
+           + ({1: "only state", 2: "two largest", 3: "three largest", 4: "four largest", 5: "five largest", 6: "six largest", 7: "seven largest",
+               8: "eight largest", 9: "nine largest", 10: "ten largest"}[len(tops)]) + ": "
            + "; ".join(f"{name(s)} {fmt(mw, 0)} MW ({fmt(g, 0)})" for s, mw, g in tops)
            + ". Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. A state's MW is where the plants stand, in the table's "
            "month: not what was added, is planned or stands in a queue, and not where the power is used.")
@@ -236,7 +238,7 @@ def card(rows, meta, n):      # noqa: F811
     share = f", {fmt(n['top_share_pct'], 0)}% of it in these {len(tops)}" if n["top_share_pct"] is not None and len(tops) > 1 else ""
     out["subtitle"] = (f"Of the {word} generating capacity that began operating in {y}, the most was added in {name(first[0])}, {fmt(first[1], 0)} MW "
                        f"in {fmt(first[2], 0)} generator{'s' if first[2] != 1 else ''}{rest}; the country added {fmt(n['us_mw'], 0)} MW in "
-                       f"{fmt(n['states'], 0)} states{share} (EIA-860M, {label})")
+                       f"{fmt(n['states'], 0)} state{'s' if n['states'] != 1 else ''}{share} (EIA-860M, {label})")
     out["why"] = (f"EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M) of {label}, its operating generators of EIA's technologies "
                   f"{', '.join(meta['eia'])} whose operating year is {y} ({fmt(n['us_generators'], 0)} generators): nameplate MW summed by the state "
                   "EIA lists for each, the largest first. It is read from the latest inventory, so a generator that began operating in the year and "
@@ -246,3 +248,32 @@ def card(rows, meta, n):      # noqa: F811
     out["callouts"] = [callout(f"{word.capitalize()} capacity added in {y}", "largest state", f"{name(first[0])}: {fmt(first[1], 0)} MW",
                                "the country", f"{fmt(n['us_mw'], 0)} MW")]
     return out
+
+
+# chain 910 (session 23176, the sixteenth thirty's rc01, a growth investor's "How many MW of natural gas combined-cycle capacity began operating
+# in the US in 2025, and in which states?", given all natural gas). EIA lists gas generators by kind: combined cycle, combustion turbine,
+# internal combustion engine, steam turbine. A kind named is read as EIA's one technology name for it (a "peaker" or "simple cycle" is a
+# combustion turbine); with no word of gas beside it, a kind is read as gas's, and beside coal it is left to coal's reading (EIA's coal
+# gasification combined cycle is coal's). Two kinds named are refused by name
+from q_capacity_by_technology import GAS_WORD_176, KIND_WORDS_176, kind_176      # noqa: E402 (defined there, read by both)
+MATCH = [tuple(MATCH[0]) + KIND_WORDS_176] + list(MATCH[1:])
+_compute_176 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    global TECH
+    q = (question or "").lower()
+    kind = kind_176(question)
+    if kind is None:
+        return _compute_176(in_dir, question)
+    keep = TECH
+    TECH = dict(keep)
+    TECH["gas"] = kind
+    try:
+        return _compute_176(in_dir, question if GAS_WORD_176.search(q) else f"{question} (natural gas)")
+    finally:
+        TECH = keep
+# session 23176: the counts of states this answer ranks (two to ten) as the question says them; three, five and ten were the only ones
+COUNTS_176 = tuple(f"{w} states" for w in ("two", "four", "six", "seven", "eight", "nine", "2", "3", "4", "5", "6", "7", "8", "9", "10")) + \
+    tuple(f"which {w}" for w in ("two", "four", "six", "seven", "eight", "nine"))
+MATCH = [MATCH[0], tuple(MATCH[1]) + COUNTS_176] + list(MATCH[2:])

@@ -280,3 +280,73 @@ PY = PY + '''if "pair" in d.columns:      # session 23153: the same-day pairs, t
     print("corr_levels=%.6f" % p["dam_mean_usd"].corr(p["gas_usd_mmbtu"]))
     print("corr_changes=%.6f" % p["dam_mean_usd"].diff().corr(p["gas_usd_mmbtu"].diff()))
 '''
+
+
+# chain 910 (session 23189, the sixteenth thirty's re03, "In which month of 2025 was the implied heat rate at ERCOT's North hub highest, using
+# Henry Hub gas?", taken by the spot price answer and refused for naming ERCOT: "which month" was in this answer's AVOID). The months of a
+# year named are ranked: each month's implied heat rate is the mean of its daily values (as the period's own figure is), over the days that
+# have one; the highest month leads, or the lowest when only the lowest is asked, and every month's figure is given. A span of months or a
+# month named is not ranked (it is refused by name: this ranks the months of a year)
+MONTHS_ASKED_189 = re.compile(r"\b(?:(?:in )?(?:which|what) months?|by month|each month|every month|month by month|(?:highest|lowest|dearest|"
+                              r"cheapest) months?|months? (?:with|had|was|were) the (?:highest|lowest))\b", re.IGNORECASE)
+AVOID = tuple(a for a in AVOID if a not in ("which month", "by month", "each month"))
+_compute_189 = compute
+_numbers_189 = numbers
+_card_189 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    by_month = MONTHS_ASKED_189.search(question or "") is not None
+    rows, meta = _compute_189(in_dir, question)
+    if by_month:
+        if not re.fullmatch(r"(?:19|20)\d\d", meta["words"]):
+            raise NoData(f"the question asks for the months of {meta['words']}; this answer ranks the months of a calendar year")
+        for r in rows:
+            r["month"] = r["day"][:7] if r["kind"] == "day" else None
+        ql = (question or "").lower()
+        meta["by_month"] = "low" if re.search(r"\blowest\b|\bleast\b|\bsmallest\b", ql) and not re.search(r"\bhighest\b|\bmost\b|\blargest\b", ql) else "high"
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_189(rows)
+    days = [r for r in rows if r["kind"] == "day" and r.get("month")]
+    if not days:
+        return out
+    by = {}
+    for r in days:
+        by.setdefault(r["month"], []).append(r["heat_rate"])
+    means = {m: sum(v) / len(v) for m, v in sorted(by.items())}
+    hi, lo = max(means, key=means.get), min(means, key=means.get)
+    out.update({"months": len(means), "month_high": hi, "month_high_heat_rate": round(means[hi], 6), "month_high_days": len(by[hi]),
+                "month_low": lo, "month_low_heat_rate": round(means[lo], 6), "month_low_days": len(by[lo])})
+    for m, v in means.items():
+        out[f"heat_rate_{m.replace('-', '_')}"] = round(v, 6)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_189(rows, meta, n)
+    if not meta.get("by_month") or "month_high" not in n:
+        return out
+    name = lambda m: f"{calendar.month_name[int(m[5:])]} {m[:4]}"      # noqa: E731
+    first, second = ("high", "low") if meta["by_month"] == "high" else ("low", "high")
+    word = {"high": "highest", "low": "lowest"}
+    out["subtitle"] = (f"In {meta['words']}, {meta['label']}'s implied heat rate against Henry Hub gas was {word[first]} in {name(n['month_' + first])}, "
+                       f"{fmt(n['month_' + first + '_heat_rate'], 2)} MMBtu per MWh (the mean of its {fmt(n['month_' + first + '_days'], 0)} daily values), "
+                       f"and {word[second]} in {name(n['month_' + second])}, {fmt(n['month_' + second + '_heat_rate'], 2)}; over the year, "
+                       f"{fmt(n['mean_heat_rate'], 2)}" + ("" if meta["named"] else "; the question names no hub, so the hub average is read"))
+    months = sorted(k for k in n if re.fullmatch(r"heat_rate_\d{4}_\d\d", k))
+    out["why"] = ("By month, MMBtu per MWh, each the mean of the month's daily values: "
+                  + "; ".join(f"{calendar.month_abbr[int(k[-2:])]} {fmt(n[k], 2)}" for k in months) + ". " + out["why"])
+    return out
+
+
+PY = PY + '''if "month" in d.columns and d["month"].notna().any():      # session 23189: the months ranked by the mean of their daily values
+    m = d[d["kind"] == "day"].groupby("month")["heat_rate"].mean()
+    print("months=%d" % len(m))
+    print("month_high_heat_rate=%.6f" % m.max())
+    print("month_low_heat_rate=%.6f" % m.min())
+    for k, v in m.items():
+        print("heat_rate_%s=%.6f" % (k.replace("-", "_"), v))
+'''

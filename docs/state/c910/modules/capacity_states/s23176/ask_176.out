@@ -1,0 +1,65 @@
+====================================================================================================
+rc01 | How many MW of natural gas combined-cycle capacity began operating in the US in 2025, and in which states?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_states | answers: Which 5 states added the most natural gas combined-cycle generating capacity in 2025 (the generators EIA-860M lists as operating in October 2026 whose operating year is 2025)?
+sentence: Of the natural gas combined-cycle generating capacity that began operating in 2025, the most was added in Utah, 1,093 MW in 2 generators; then Louisiana (723 MW), California (33 MW); the country added 1,849 MW in 3 states, 100% of it in these 3 (EIA-860M, October 2026)
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M) of October 2026, its operating generators of EIA's technologies Natural Gas Fired Combined Cycle whose operating year is 2025 (5 generators): nameplate MW summed by the state EIA lists for each, the largest first. It is read from the latest inventory, so a generator that began operating in the year and retired before it is not counted, and each generator's MW is as EIA lists it now. Generators under 1 MW are not in EIA-860M.
+numbers: {"month": "2026-10", "us_mw": 1848.9, "us_generators": 5, "states": 3, "top_n": 5, "top_1_state": "UT", "top_1_mw": 1093.2, "top_1_generators": 2, "top_2_state": "LA", "top_2_mw": 722.9, "top_2_generators": 1, "top_3_state": "CA", "top_3_mw": 32.8, "top_3_generators": 2, "top_share_pct": 100.0}
+python all matched: True | 14 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.9
+====================================================================================================
+ct | Which three states added the most gas peaker capacity in 2025?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_states | answers: Which 3 states added the most natural gas combustion-turbine generating capacity in 2025 (the generators EIA-860M lists as operating in October 2026 whose operating year is 2025)?
+sentence: Of the natural gas combustion-turbine generating capacity that began operating in 2025, the most was added in Tennessee, 658 MW in 10 generators; then Nebraska (528 MW), North Dakota (491 MW); the country added 2,700 MW in 10 states, 62% of it in these 3 (EIA-860M, October 2026)
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M) of October 2026, its operating generators of EIA's technologies Natural Gas Fired Combustion Turbine whose operating year is 2025 (33 generators): nameplate MW summed by the state EIA lists for each, the largest first. It is read from the latest inventory, so a generator that began operating in the year and retired before it is not counted, and each generator's MW is as EIA lists it now. Generators under 1 MW are not in EIA-860M.
+numbers: {"month": "2026-10", "us_mw": 2700.0, "us_generators": 33, "states": 10, "top_n": 3, "top_1_state": "TN", "top_1_mw": 658.0, "top_1_generators": 10, "top_2_state": "NE", "top_2_mw": 528.0, "top_2_generators": 2, "top_3_state": "ND", "top_3_mw": 491.4, "top_3_generators": 2, "top_share_pct": 62.125926}
+python all matched: True | 14 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.8
+====================================================================================================
+ccnow | Which five states have the most combined-cycle capacity operating?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: the Python file printed 20 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_states | answers: Which 5 states had the most natural gas combined-cycle generating capacity operating in October 2026 (EIA-860M's latest month held)?
+sentence: In October 2026, the most natural gas combined-cycle generating capacity (nameplate) operating was in Texas, 49,578 MW in 292 generators EIA-860M lists; then Florida (38,916 MW), California (22,964 MW), Pennsylvania (20,680 MW), Ohio (12,718 MW); the country's 330,169 MW stand in 46 states and territories, 44% of it in these 5
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Natural Gas Fired Combined Cycle: nameplate MW summed by the state EIA lists for each (1,951 generators in all). The five largest: Texas 49,578 MW (292); Florida 38,916 MW (164); California 22,964 MW (197); Pennsylvania 20,680 MW (89); Ohio 12,718 MW (51). Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. A state's MW is where the plants stand, in the table's month: not what was added, is planned or stands in a queue, and not where the power is used.
+numbers: {"month": "2026-10", "us_mw": 330169.3, "us_generators": 1951, "states": 46, "top_n": 5, "top_1_state": "TX", "top_1_mw": 49577.7, "top_1_generators": 292, "top_2_state": "FL", "top_2_mw": 38915.7, "top_2_generators": 164, "top_3_state": "CA", "top_3_mw": 22963.5, "top_3_generators": 197, "top_4_state": "PA", "top_4_mw": 20679.6, "top_4_generators": 89, "top_5_state": "OH", "top_5_mw": 12718.4, "top_5_generators": 51, "top_share_pct": 43.872916}
+python all matched: True | 20 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.8
+====================================================================================================
+two | Which states have the most combined-cycle and combustion turbine capacity?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: capacity_states not answered (the question names more than one kind of gas generator (natural gas combined-cycle, natural gas combustion-turbine); this answer reads one kind, or all natural gas)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one kind of gas generator (natural gas combined-cycle, natural gas combustion-turbine); this answer reads one kind, or all natural gas.
+seconds: 0.0
+====================================================================================================
+gasall | Which five states have the most natural gas capacity operating?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: the Python file printed 20 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_states | answers: Which 5 states had the most natural gas generating capacity operating in October 2026 (EIA-860M's latest month held)?
+sentence: In October 2026, the most natural gas generating capacity (nameplate) operating was in Texas, 84,135 MW in 1,293 generators EIA-860M lists; then Florida (55,325 MW), California (40,279 MW), Pennsylvania (29,900 MW), New York (24,213 MW); the country's 583,402 MW stand in 50 states and territories, 40% of it in these 5
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Natural Gas Fired Combined Cycle, Natural Gas Fired Combustion Turbine, Natural Gas Steam Turbine, Natural Gas Internal Combustion Engine, Other Natural Gas: nameplate MW summed by the state EIA lists for each (6,847 generators in all). The five largest: Texas 84,135 MW (1,293); Florida 55,325 MW (323); California 40,279 MW (718); Pennsylvania 29,900 MW (228); New York 24,213 MW (304). Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. A state's MW is where the plants stand, in the table's month: not what was added, is planned or stands in a queue, and not where the power is used.
+numbers: {"month": "2026-10", "us_mw": 583402.5, "us_generators": 6847, "states": 50, "top_n": 5, "top_1_state": "TX", "top_1_mw": 84135.0, "top_1_generators": 1293, "top_2_state": "FL", "top_2_mw": 55325.0, "top_2_generators": 323, "top_3_state": "CA", "top_3_mw": 40279.2, "top_3_generators": 718, "top_4_state": "PA", "top_4_mw": 29899.9, "top_4_generators": 228, "top_5_state": "NY", "top_5_mw": 24213.4, "top_5_generators": 304, "top_share_pct": 40.084247}
+python all matched: True | 20 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 1.1
+====================================================================================================
+coal | Which three states have the most coal capacity operating?
+log: research: capacity_states picked (its words: solar, which state, mw) || research: the Python file printed 14 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_states | answers: Which 3 states had the most coal generating capacity operating in October 2026 (EIA-860M's latest month held)?
+sentence: In October 2026, the most coal generating capacity (nameplate) operating was in Texas, 16,582 MW in 25 generators EIA-860M lists; then Indiana (13,731 MW), West Virginia (13,072 MW); the country's 182,158 MW stand in 40 states and territories, 24% of it in these 3
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Conventional Steam Coal, Coal Integrated Gasification Combined Cycle: nameplate MW summed by the state EIA lists for each (448 generators in all). The three largest: Texas 16,582 MW (25); Indiana 13,731 MW (31); West Virginia 13,072 MW (19). Generators under 1 MW (most rooftop solar among them) are not in EIA-860M. A state's MW is where the plants stand, in the table's month: not what was added, is planned or stands in a queue, and not where the power is used.
+numbers: {"month": "2026-10", "us_mw": 182158.0, "us_generators": 448, "states": 40, "top_n": 3, "top_1_state": "TX", "top_1_mw": 16581.5, "top_1_generators": 25, "top_2_state": "IN", "top_2_mw": 13731.2, "top_2_generators": 31, "top_3_state": "WV", "top_3_mw": 13071.7, "top_3_generators": 19, "top_share_pct": 23.816906}
+python all matched: True | 14 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.7
+====================================================================================================
+techcc | How many MW of natural gas combined-cycle capacity is operating in the US?
+log: research: capacity_by_technology picked (its words: solar, mw) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: capacity_by_technology | answers: How many MW of natural gas combined-cycle generators were operating in the US in October 2026 (EIA-860M's latest month held)?
+sentence: In October 2026, 330,169 MW of natural gas combined-cycle generating capacity (nameplate) was operating in the US, 1,951 generators EIA-860M lists; 296,881 MW net in summer for the 1897 that state it
+why: EIA's Preliminary Monthly Electric Generator Inventory (EIA-860M), the operating generators of its latest month held, EIA's technologies Natural Gas Fired Combined Cycle: nameplate MW summed, and the net summer capacity EIA lists for each. Generators under 1 MW (most rooftop solar among them) are not in EIA-860M.
+numbers: {"month": "2026-10", "generators": 1951, "nameplate_mw": 330169.3, "net_summer_mw": 296880.6, "with_net_summer": 1897, "largest_mw": 722.9}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "eia860m_operating_generators", "publisher": "EIA", "license": "public", "read": "2026-11-25"}
+seconds: 0.8

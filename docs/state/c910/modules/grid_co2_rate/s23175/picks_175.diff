@@ -1,0 +1,4 @@
+524c524
+< thirty_p_c910.json:ra04	ercot_hub_price	In which month of 2025 was ERCOT's grid CO2 rate highest on average, in kg per MWh, and what did the North hub's day-ahead price average that month?
+---
+> thirty_p_c910.json:ra04	grid_co2_rate	In which month of 2025 was ERCOT's grid CO2 rate highest on average, in kg per MWh, and what did the North hub's day-ahead price average that month?

@@ -461,3 +461,92 @@ PY = PY.replace('''    sys.exit(0)
         print("days_past_before=%d" % (past & (d["role"] == "period_before")).sum())
     sys.exit(0)
 ''', 1)
+
+
+# chain 910 (session 23179, the sixteenth thirty's re04, a power trader's "What was the largest one-day move in the Henry Hub spot price during
+# the first quarter of 2025, and on which day did it come?", given the quarter's mean, high and low). A month, a year or a span read by this
+# answer gives, when the largest one-day move is asked, the largest change from one trading day of the period to the next (days without a
+# published value are skipped, so a Monday is set against the Friday before): the largest either way, with the largest rise and the largest
+# fall beside it; a rise or a fall asked leads. A tie goes to the earlier day. The first trading day of the period is not set against the day
+# before the period
+MOVE_DAY_179 = re.compile(r"\bone[- ]day\b|\bsingle[- ]day\b|\bdaily (?:move|change|swing|jump|rise|gain|increase|fall|drop|decline|decrease)|"
+                          r"\bday[- ](?:to|over|on)[- ]day\b|\bin (?:a single|one|a) (?:trading )?day\b|\bfrom one (?:trading )?day to the next\b")
+MOVE_BIG_179 = re.compile(r"\b(?:largest|biggest|greatest|sharpest|steepest|widest|most)\b")
+MOVE_RISE_179 = re.compile(r"\b(?:rise|rose|gain|increase|jump|spike|climb|up)\b")
+MOVE_FALL_179 = re.compile(r"\b(?:fall|fell|drop|decline|decrease|plunge|slide|down)\b")
+_compute_179 = compute
+_numbers_179 = numbers
+_card_period_179 = card_period
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_179(in_dir, question)
+    q = (question or "").lower()
+    if not (MOVE_DAY_179.search(q) and MOVE_BIG_179.search(q)):
+        return rows, meta
+    if "label" not in meta:
+        raise NoData("the question asks for the largest one-day move and names no month, year or part of a year; this answer reads the moves within "
+                     "a period named")
+    rise, fall = bool(MOVE_RISE_179.search(q)), bool(MOVE_FALL_179.search(q))
+    asked = "rise" if rise and not fall else "fall" if fall and not rise else "move"
+    for r in rows:
+        r["move_asked"] = asked
+    meta["move_asked"] = asked
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_179(rows)
+    if not rows or "move_asked" not in rows[0] or "days" not in out:
+        return out
+    g = sorted([r for r in rows if r["role"] == "period"], key=lambda r: r["day"])
+    if len(g) < 2:
+        raise NoData("the period holds one trading day, so no one-day move")
+    steps = [(g[i]["usd"] - g[i - 1]["usd"], g[i]["day"], g[i - 1]["day"], g[i - 1]["usd"]) for i in range(1, len(g))]
+    big = min(steps, key=lambda s: (-abs(s[0]), s[1]))
+    up = min(steps, key=lambda s: (-s[0], s[1]))
+    dn = min(steps, key=lambda s: (s[0], s[1]))
+    for k, s in (("largest_move", big), ("largest_rise", up), ("largest_fall", dn)):
+        out.update({f"{k}_usd": round(s[0], 6), f"{k}_day": s[1], f"{k}_from_day": s[2],
+                    f"{k}_pct": round(s[0] / s[3] * 100, 6) if s[3] else None})
+    out["day_moves"] = len(steps)
+    return out
+
+
+def card_period(rows, meta, n):      # noqa: F811
+    out = _card_period_179(rows, meta, n)
+    if not meta.get("move_asked"):
+        return out
+    name, unit, _ = WHICH[meta["entity"]]
+    u = unit[4:]
+
+    def said(k):
+        way = "a rise" if n[f"{k}_usd"] > 0 else "a fall" if n[f"{k}_usd"] < 0 else "no change"
+        pct = f" ({fmt(abs(n[f'{k}_pct']), 1)}%)" if n[f"{k}_pct"] is not None else ""
+        return f"{way} of USD {fmt(abs(n[f'{k}_usd']), 2)} {u}{pct} on {n[f'{k}_day']}, from the trading day before, {n[f'{k}_from_day']}"
+    first = {"move": "largest_move", "rise": "largest_rise", "fall": "largest_fall"}[meta["move_asked"]]
+    what = {"move": "largest one-day move", "rise": "largest one-day rise", "fall": "largest one-day fall"}[meta["move_asked"]]
+    lead = f"{name}'s {what} over the {fmt(n['days'], 0)} trading days of {meta['label']} was {said(first)}"
+    others = [k for k in ("largest_rise", "largest_fall") if k != first and n[k + "_day"] != n[first + "_day"]]
+    if others:
+        lead += "; " + "; ".join(f"its {k.replace('_', ' ')} USD {fmt(abs(n[k + '_usd']), 2)}"
+                                 + (f" ({fmt(abs(n[k + '_pct']), 1)}%)" if n[k + "_pct"] is not None else "") + f" on {n[k + '_day']}" for k in others)
+    rest = out["subtitle"].split(" averaged ", 1)
+    out["subtitle"] = lead + ("; it averaged " + rest[1] if len(rest) == 2 else "")
+    out["why"] += (f" A one-day move is the change from one trading day of {meta['label']} to the next held ({fmt(n['day_moves'], 0)} moves): a day "
+                   "after a weekend or a holiday is set against the last trading day before it, and the first trading day of the period is not set "
+                   "against the day before the period.")
+    return out
+
+
+PY = PY.replace('''    sys.exit(0)
+''', '''    if "move_asked" in d.columns:      # session 23179: the largest move from one trading day of the period to the next
+        s = g["usd"].diff().iloc[1:]
+        prev = g["usd"].shift(1).iloc[1:]
+        big = s.abs().idxmax()
+        print("largest_move_usd=%.3f" % s[big])
+        print("largest_rise_usd=%.3f" % s.max())
+        print("largest_fall_usd=%.3f" % s.min())
+        print("largest_move_pct=%.6f" % (s[big] / prev[big] * 100))
+    sys.exit(0)
+''', 1)

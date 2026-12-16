@@ -1,0 +1,6 @@
+[{"key": "rf02", "question": "Which five states had the highest average commercial electricity price in 2025, in cents per kWh?"},
+ {"key": "three", "question": "Which three states had the lowest average residential electricity price in 2025?"},
+ {"key": "ten", "question": "Which ten states had the highest average residential electricity price in 2025?"},
+ {"key": "one", "question": "Which state had the highest average commercial electricity price in 2025, in cents per kWh?"},
+ {"key": "second", "question": "Which state had the second-lowest average residential electricity price in 2025?"},
+ {"key": "howmany", "question": "How many states had an average residential electricity price above 20 cents per kWh in 2025?"}]

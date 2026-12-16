@@ -1,0 +1,7 @@
+batch 1 (20 files): exit=0 | 215 passed, 32 skipped in 15.80s
+batch 2 (20 files): exit=0 | 445 passed, 12 skipped in 85.52s (0:01:25)
+batch 3 (20 files): exit=0 | 238 passed, 3 warnings in 122.71s (0:02:02)
+batch 4 (20 files): exit=0 | 82 passed in 131.91s (0:02:11)
+batch 5 (20 files): exit=0 | 270 passed in 68.82s (0:01:08)
+batch 6 (16 files): exit=0 | 137 passed, 34 skipped, 4 subtests passed in 28.15s
+worst exit=0
