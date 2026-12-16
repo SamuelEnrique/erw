@@ -1,5 +1,5 @@
 # Chain 920, q1016: How many gigawatts of large new users, such as data centres, had Texas's grid connected and switched on by June 2026, the newest month held, against the first month held?
-# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:35:50Z
 # Careful: In part: ERCOT's large-load reports give the capacity approved to energize and the largest load observed at once, not what is switched on; both are given, from the report of 28 May 2025 to that of 19 June 2026.
 # ercot_large_load_status: Retrieved: 20261216T185251Z (UTC) by warehouse/connectors/ercot_large_load_status.py
 # ercot_large_load_status: Source: ercot:large_load_status_update ERCOT, Large Load Interconnection Status Update (the Large Load Integration team's monthly report to TAC and the LLWG); found on the meeting pages of https://www.ercot.com/committees/tac/llwg and https://www.ercot.com/committees/tac

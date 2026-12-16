@@ -271,8 +271,10 @@ q1003 mmcf_2024: route 2 1362469.0  route 1 1362469.0  equal
 q1003 mmcf_2025: route 2 1411025.0  route 1 1411025.0  equal
 q1003 mmcf_2026: route 2 1435678.0  route 1 1435678.0  equal
 q1003 rank_2026: route 2 1  route 1 1  equal
+q1003 second_year: route 2 '2025'  route 1 '2025'  equal
 q1003 times_2015: route 2 2.5488138078693634  route 1 2.5488138078693634  equal
 q1003 years: route 2 54  route 1 54  equal
+q1003 years_rising_since_2015: route 2 10  route 1 10  equal
 q1004 bcf_d_2026: route 2 14.762686561320754  route 1 14.762686561320754  equal
 q1004 change_pct: route 2 2.3197574642060292  route 1 2.3197574642060292  equal
 q1004 first_year: route 2 '2003'  route 1 '2003'  equal
@@ -389,8 +391,44 @@ q1006 top_port_kbbl_2026: route 2 187765.0  route 1 187765.0  equal
 q1006 top_port_top_origin_2026: route 2 'CA'  route 1 'CA'  equal
 q1006 top_port_top_origin_kbbl_2026: route 2 187765.0  route 1 187765.0  equal
 q1007 change_pct: route 2 11.596901408105765  route 1 11.596901408105765  equal
+q1007 change_vs_second_pct: route 2 7.8419435955598304  route 1 7.841943595559919  equal
+q1007 first_year: route 2 '1996'  route 1 '1996'  equal
+q1007 jan_jun_kbbl_1996: route 2 180897.71500000026  route 1 180897.715  equal
+q1007 jan_jun_kbbl_1997: route 2 196583.24299999952  route 1 196583.243  equal
+q1007 jan_jun_kbbl_1998: route 2 227622.02899999995  route 1 227622.029  equal
+q1007 jan_jun_kbbl_1999: route 2 236280.9410000001  route 1 236280.941  equal
+q1007 jan_jun_kbbl_2000: route 2 256782.85900000026  route 1 256782.859  equal
+q1007 jan_jun_kbbl_2001: route 2 272707.2799999996  route 1 272707.28  equal
+q1007 jan_jun_kbbl_2002: route 2 292735.6030000002  route 1 292735.603  equal
+q1007 jan_jun_kbbl_2003: route 2 284617.40499999945  route 1 284617.405  equal
+q1007 jan_jun_kbbl_2004: route 2 275582.90399999934  route 1 275582.904  equal
+q1007 jan_jun_kbbl_2005: route 2 280940.0560000005  route 1 280940.056  equal
+q1007 jan_jun_kbbl_2006: route 2 224308.2719999996  route 1 224308.272  equal
+q1007 jan_jun_kbbl_2007: route 2 239392.07499999946  route 1 239392.075  equal
+q1007 jan_jun_kbbl_2008: route 2 239525.0730000005  route 1 239525.073  equal
+q1007 jan_jun_kbbl_2009: route 2 257747.54799999966  route 1 257747.548  equal
+q1007 jan_jun_kbbl_2010: route 2 287174.8990000007  route 1 287174.899  equal
+q1007 jan_jun_kbbl_2011: route 2 253880.5020000002  route 1 253880.502  equal
+q1007 jan_jun_kbbl_2012: route 2 230968.7539999994  route 1 230968.75400000002  equal
+q1007 jan_jun_kbbl_2013: route 2 228670.4910000002  route 1 228670.491  equal
+q1007 jan_jun_kbbl_2014: route 2 247846.02299999978  route 1 247846.023  equal
+q1007 jan_jun_kbbl_2015: route 2 259695.75800000076  route 1 259695.758  equal
+q1007 jan_jun_kbbl_2016: route 2 287567.53499999945  route 1 287567.535  equal
+q1007 jan_jun_kbbl_2017: route 2 309634.8099999995  route 1 309634.81  equal
+q1007 jan_jun_kbbl_2018: route 2 297296.4049999995  route 1 297296.405  equal
+q1007 jan_jun_kbbl_2019: route 2 343948.10000000044  route 1 343948.1  equal
+q1007 jan_jun_kbbl_2020: route 2 334536.0820000002  route 1 334536.082  equal
+q1007 jan_jun_kbbl_2021: route 2 328314.38800000056  route 1 328314.388  equal
+q1007 jan_jun_kbbl_2022: route 2 304287.8429999997  route 1 304287.843  equal
+q1007 jan_jun_kbbl_2023: route 2 330647.1500000002  route 1 330647.15  equal
+q1007 jan_jun_kbbl_2024: route 2 329338.05500000046  route 1 329338.055  equal
+q1007 jan_jun_kbbl_2025: route 2 332375.10300000024  route 1 332375.103  equal
+q1007 jan_jun_kbbl_2026: route 2 370920.3160000002  route 1 370920.316  equal
 q1007 leases_producing_2025: route 2 493  route 1 493  equal
 q1007 leases_producing_2026: route 2 492  route 1 492  equal
+q1007 rank_2026: route 2 1  route 1 1  equal
+q1007 second_kbbl: route 2 343948.10000000044  route 1 343948.1  equal
+q1007 second_year: route 2 '2019'  route 1 '2019'  equal
 q1007 top10_share_pct_2025: route 2 28.47054040627102  route 1 28.470540406271038  equal
 q1007 top10_share_pct_2026: route 2 27.40808783307516  route 1 27.40808783307518  equal
 q1007 top_lease_2025: route 2 'G14658'  route 1 'G14658'  equal
@@ -405,6 +443,7 @@ q1007 total_kbbl_2025: route 2 332375.10300000024  route 1 332375.103  equal
 q1007 total_kbbl_2026: route 2 370920.3160000002  route 1 370920.316  equal
 q1007 total_kbbl_d_2025: route 2 1836.3265359116035  route 1 1836.3265359116022  equal
 q1007 total_kbbl_d_2026: route 2 2049.283513812156  route 1 2049.2835138121545  equal
+q1007 years: route 2 31  route 1 31  equal
 q1008 change_pct: route 2 -0.04077140504481491  route 1 -0.04077140504481491  equal
 q1008 distillate_change_pct: route 2 -1.179476790318179  route 1 -1.179476790318179  equal
 q1008 distillate_kbbl_d_2025: route 2 3911.632075471698  route 1 3911.632075471698  equal
@@ -692,6 +731,8 @@ q1015 generators_2025: route 2 209  route 1 209  equal
 q1015 generators_2026_so_far: route 2 40  route 1 40  equal
 q1015 geothermal_mw_2025: route 2 30.0  route 1 30.0  equal
 q1015 hydro_mw_2025: route 2 27.4  route 1 27.400000000000002  equal
+q1015 last_smaller_year: route 2 '2008'  route 1 '2008'  equal
+q1015 max_mw: route 2 26180.69999999997  route 1 26180.7  equal
 q1015 max_year: route 2 '2018'  route 1 '2018'  equal
 q1015 min_year: route 2 '1975'  route 1 '1975'  equal
 q1015 mw_1972: route 2 65.0  route 1 65.0  equal
@@ -870,4 +911,4 @@ q1020 technology_Wind_mw: route 2 29837.49340000001  route 1 29837.4934  equal
 q1020 top_fuel: route 2 'Natural Gas'  route 1 'Natural Gas'  equal
 q1020 top_fuel_mw: route 2 33676.0  route 1 33676.0  equal
 q1020 total_mw: route 2 85099.53866500001  route 1 85099.538665  equal
-872 figures recounted, 0 differ
+913 figures recounted, 0 differ

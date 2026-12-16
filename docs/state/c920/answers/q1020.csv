@@ -1,5 +1,5 @@
 # Chain 920, q1020: In the UK's list of major power stations of October 2026, which fuel holds the most capacity, and how many coal stations are left?
-# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:35:50Z
 # Careful: In part: DUKES table 5.11 (the UK's major power stations) as held, its list dated 31 May 2026; capacity as given, by primary fuel.
 # desnz_uk_power_stations: Retrieved: 20261025T182127Z (UTC) by warehouse/connectors/desnz_dukes_power_stations.py; the workbook retrieved 2026-10-25T17:09:21Z; last modified 2026-07-29T17:20:27Z
 # desnz_uk_power_stations: Source: desnz:dukes_5_11_power_stations Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.11, Power stations in the United Kingdom

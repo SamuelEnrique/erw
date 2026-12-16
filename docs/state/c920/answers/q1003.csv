@@ -1,5 +1,5 @@
 # Chain 920, q1003: How much natural gas did the US send to Mexico by pipeline from January to July 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:35:50Z
 # Careful: EIA's US natural gas pipeline exports to Mexico (million cubic feet), January to July of each year from 1973.
 # eia_gas_trade_country_monthly: Retrieved: 20261022T035426Z (UTC) by warehouse/connectors/eia_gas_trade.py; 0 requests of 20
 # eia_gas_trade_country_monthly: Source: eia:natural-gas/move/expc U.S. Energy Information Administration, Natural Gas Monthly, exports by country (API v2, route natural-gas/move/expc), https://www.eia.gov/naturalgas/monthly/

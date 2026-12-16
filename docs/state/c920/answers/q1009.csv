@@ -1,5 +1,5 @@
 # Chain 920, q1009: Which route between US regions carried the most more crude oil by pipeline from January to September 2026 than in the same months of 2025?
-# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:32:49Z
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:35:50Z
 # Careful: EIA's crude oil receipts by pipeline between the five PAD districts (thousand barrels), January to September; each route named from where the oil came to where it was received.
 # eia_padd_crude_pipeline_flows: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows
 # eia_padd_crude_pipeline_flows: Retrieved: 20261202T133045Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

@@ -163,6 +163,7 @@ def main():
         rows.append(row(T, "eia_gas_trade:N9132MX2", "volume, sum", f"{y}-01-01T00:00:00Z", s[y], "January to July (MMcf)", y))
     set_("q1003", f, "rank_2026", rank(s, "2026")[0]); set_("q1003", f, "max_year", rank(s, "2026")[1]); set_("q1003", f, "change_pct", pc(s["2026"], s["2025"]))
     set_("q1003", f, "times_2015", s["2026"] / s["2015"]); set_("q1003", f, "jul_2026_mmcf", float(m["2026-07"]))
+    o = sorted(s, key=lambda y: (-s[y], y)); set_("q1003", f, "second_year", o[1]); set_("q1003", f, "years_rising_since_2015", sum(1 for y in range(2016, 2027) if s[str(y)] > s[str(y - 1)]))
     A["q1003"]["sentence"] = (f"The US sent Mexico {f['bcf_d_2026']:.2f} billion cubic feet a day of natural gas by pipeline from January to July 2026, {f['change_pct']:.1f}% more than "
                               f"in the same months of 2025 and the most of the {f['years']} years held, {f['times_2015']:.1f} times 2015's.")
     assert f["max_year"] == "2026"
@@ -241,8 +242,10 @@ def main():
     # ---------------- q1007
     T = "boem_ogor_lease_production_monthly"
     d = read(T, usecols=["entity", "variable", "ts_utc", "value", "node"], chunks=True)
-    d = pd.concat([c_[(c_.variable == "oil_production") & c_.value.notna() & c_.ts_utc.str[:4].isin(YRS) & (c_.ts_utc.str[5:7] <= "06")] for c_ in d])
+    d = pd.concat([c_[(c_.variable == "oil_production") & c_.value.notna() & (c_.ts_utc.str[5:7] <= "06")] for c_ in d])
     d["y"] = d.ts_utc.str[:4]
+    nmo = d.groupby("y").ts_utc.nunique(); al = {y: float(v) for y, v in d.groupby("y").value.sum().items() if nmo[y] == 6}
+    d = d[d.y.isin(YRS)]
     assert all(d.groupby("y").ts_utc.nunique() == 6)
     per = d.groupby(["y", "entity"]).value.sum(); tot = d.groupby("y").value.sum(); nm = d.drop_duplicates("entity", keep="last").set_index("entity").node
     rows = []
@@ -257,6 +260,12 @@ def main():
         rows.append(row(T, "boem:gulf", "oil_production, sum", f"{y}-01-01T00:00:00Z", float(tot[y]), "January to June (thousand barrels)", "all leases"))
         rows.append(row(T, e, "oil_production, sum", f"{y}-01-01T00:00:00Z", float(py[e]), "January to June (thousand barrels)", f"lease {e.split(':')[1]}"))
     set_("q1007", f, "change_pct", pc(tot["2026"], tot["2025"]))
+    for y in sorted(al):
+        set_("q1007", f, f"jan_jun_kbbl_{y}", al[y])
+        if y not in YRS:
+            rows.append(row(T, "boem:gulf", "oil_production, sum", f"{y}-01-01T00:00:00Z", al[y], "January to June (thousand barrels)", "all leases"))
+    set_("q1007", f, "years", len(al)); set_("q1007", f, "first_year", min(al)); set_("q1007", f, "rank_2026", rank(al, "2026")[0])
+    o = sorted(al, key=lambda y: (-al[y], y)); set_("q1007", f, "second_year", o[1]); set_("q1007", f, "second_kbbl", al[o[1]]); set_("q1007", f, "change_vs_second_pct", pc(al["2026"], al[o[1]]))
     A["q1007"]["sentence"] = (f"In part (the Gulf of America): lease {f['top_lease_2026']} produced the most oil from January to June 2026, {f['top_lease_kbbl_2026'] / 1e3:.1f} million "
                               f"barrels, {f['top_lease_share_pct_2026']:.1f}% of the {f['total_kbbl_2026'] / 1e3:.0f} million the federal offshore leases produced, which was "
                               f"{f['change_pct']:.0f}% more than in 2025; no lease holds more than a twenty-fifth of it.")
@@ -439,6 +448,8 @@ def main():
     set_("q1015", f, "first_year", yy[0]); set_("q1015", f, "years", len(yy))
     M = {y: float(mw[y]) for y in yy}; set_("q1015", f, "rank_2025", rank(M, "2025")[0]); set_("q1015", f, "max_year", rank(M, "2025")[1]); set_("q1015", f, "min_year", rank(M, "2025", high=False)[1])
     set_("q1015", f, "change_pct_vs_2024", pc(mw["2025"], mw["2024"]))
+    set_("q1015", f, "last_smaller_year", max(y for y in yy if y < "2025" and mw[y] < mw["2025"]))
+    set_("q1015", f, "max_mw", float(max(mw[y] for y in yy)))
     for (y, k), v in g.items():
         set_("q1015", f, f"{k}_mw_{y}", float(v))
     g5 = g["2025"]; t_ = max(g5.index, key=lambda k: (g5[k], k)); set_("q1015", f, "top_group_2025", t_); set_("q1015", f, "top_group_2025_mw", float(g5[t_]))
