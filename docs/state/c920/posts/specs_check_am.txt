@@ -1,0 +1,95 @@
+ok   connwait: the four groups, and no other: said ['Battery_2016_2020', 'Battery_2021_2025', 'Gas_2016_2020', 'Gas_2021_2025'], figure ['Battery_2016_2020', 'Battery_2021_2025', 'Gas_2016_2020', 'Gas_2021_2025']
+ok   connwait: median months, Battery_2016_2020, as route 1: said 25.8, figure 25.8
+ok   connwait: projects, Battery_2016_2020, as route 1: said 15, figure 15
+ok   connwait: median months, Battery_2021_2025, as route 1: said 50.2, figure 50.2
+ok   connwait: projects, Battery_2021_2025, as route 1: said 88, figure 88
+ok   connwait: median months, Gas_2016_2020, as route 1: said 37.650000000000006, figure 37.650000000000006
+ok   connwait: projects, Gas_2016_2020, as route 1: said 216, figure 216
+ok   connwait: median months, Gas_2021_2025, as route 1: said 45.15, figure 45.15
+ok   connwait: projects, Gas_2021_2025, as route 1: said 100, figure 100
+ok   connwait: said: batteries 50 against 26 months (88 and 15 projects), about twice; gas 45 against 38 (100 and 216): said (50, 26, 88, 15, 1.9, 45, 38, 100, 216), figure (50, 26, 88, 15, 1.9, 45, 38, 100, 216)
+ok   connwait: said: 8 of the 15 early batteries are PJM's; of the 88 later, 37 ERCOT's and 22 CAISO's; none of the 15 waited over 52 months: said (8, 37, 22, True), figure (8, 37, 22, True)
+ok   connwait_run: said: more than 48 months, 56% of the later batteries against 20% of the earlier: said (56, 20), figure (56, 20)
+note connwait_run: {'Battery_2016_2020': [100, 100, 87, 67, 53, 47, 33, 33, 20, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'Battery_2021_2025': [100, 100, 98, 94, 84, 74, 70, 64, 56, 44, 33, 27, 23, 19, 16, 12, 10, 5, 5, 1, 0]}
+ok   outlook: 25 regions, as route 1: said 25, figure 25
+ok   outlook: TWh added, PJM / East, as route 1: said 10.58822600000002, figure 10.588226
+ok   outlook: TWh added, PJM / West, as route 1: said 10.505280000000027, figure 10.50528
+ok   outlook: TWh added, PJM / Commonwealth Edison, as route 1: said 3.770920000000004, figure 3.77092
+ok   outlook: TWh added, PJM / Dominion, as route 1: said 8.111564999999999, figure 8.111565
+ok   outlook: TWh added, SERC Reliability Corporation / East, as route 1: said 11.20845, figure 11.20845
+ok   outlook: TWh added, SERC Reliability Corporation / Southeastern, as route 1: said 9.022277000000003, figure 9.022277
+ok   outlook: TWh added, SERC Reliability Corporation / Central, as route 1: said 2.5406650000000184, figure 2.540665
+ok   outlook: TWh added, Southwest Power Pool / South, as route 1: said 11.903640999999993, figure 11.903641
+ok   outlook: TWh added, Southwest Power Pool / Central, as route 1: said 0.5162660000000017, figure 0.516266
+ok   outlook: TWh added, Southwest Power Pool / North, as route 1: said -0.16219699999999904, figure -0.162197
+ok   outlook: TWh added, Texas Reliability Entity, as route 1: said 41.02700800000002, figure 41.027008
+ok   outlook: TWh added, Western Electricity Coordinating Council / Southwest, as route 1: said 12.163628000000003, figure 12.163628
+ok   outlook: TWh added, Western Electricity Coordinating Council / California North, as route 1: said 5.505310000000009, figure 5.50531
+ok   outlook: TWh added, Western Electricity Coordinating Council / California South, as route 1: said 8.154845999999992, figure 8.154846
+ok   outlook: TWh added, Western Electricity Coordinating Council / Northwest Power Pool Area, as route 1: said 9.562652000000014, figure 9.562652
+ok   outlook: TWh added, Western Electricity Coordinating Council / Rockies, as route 1: said 6.6105579999999975, figure 6.610558
+ok   outlook: TWh added, Western Electricity Coordinating Council / Basin, as route 1: said 9.747063000000011, figure 9.747063
+ok   outlook: TWh added, Florida Reliability Coordinating Council, as route 1: said 13.894104000000027, figure 13.894104
+ok   outlook: TWh added, Midcontinent / West, as route 1: said 2.832108000000005, figure 2.832108
+ok   outlook: TWh added, Midcontinent / Central, as route 1: said 5.283996000000002, figure 5.283996
+ok   outlook: TWh added, Midcontinent / East, as route 1: said 4.1727750000000015, figure 4.172775
+ok   outlook: TWh added, Midcontinent / South, as route 1: said 11.532013000000006, figure 11.532013
+ok   outlook: TWh added, Northeast Power Coordinating Council / New England, as route 1: said -0.3614200000000096, figure -0.36142
+ok   outlook: TWh added, Northeast Power Coordinating Council / New York City and Long Island, as route 1: said 3.6746900000000124, figure 3.67469
+ok   outlook: TWh added, Northeast Power Coordinating Council / Upstate New York, as route 1: said 2.584541999999999, figure 2.584542
+ok   outlook: US 2025 as route 1: said 4069.278076, figure 4069.278076
+ok   outlook: Texas region 2025 as route 1: said 445.710266, figure 445.710266
+ok   outlook: US 2026 as route 1: said 4183.967285, figure 4183.967285
+ok   outlook: Texas region 2026 as route 1: said 477.805573, figure 477.805573
+ok   outlook: US 2027 as route 1: said 4168.111816, figure 4168.111816
+ok   outlook: Texas region 2027 as route 1: said 478.167236, figure 478.167236
+ok   outlook: US 2028 as route 1: said 4207.558594, figure 4207.558594
+ok   outlook: Texas region 2028 as route 1: said 481.04837, figure 481.04837
+ok   outlook: US 2029 as route 1: said 4247.070312, figure 4247.070312
+ok   outlook: Texas region 2029 as route 1: said 483.544403, figure 483.544403
+ok   outlook: US 2030 as route 1: said 4290.362305, figure 4290.362305
+ok   outlook: Texas region 2030 as route 1: said 486.737274, figure 486.737274
+ok   outlook: US 2031 as route 1: said 4332.474609, figure 4332.474609
+ok   outlook: Texas region 2031 as route 1: said 489.105927, figure 489.105927
+ok   outlook: US 2032 as route 1: said 4391.912109, figure 4391.912109
+ok   outlook: Texas region 2032 as route 1: said 494.028992, figure 494.028992
+ok   outlook: US 2033 as route 1: said 4462.403809, figure 4462.403809
+ok   outlook: Texas region 2033 as route 1: said 500.856873, figure 500.856873
+ok   outlook: US 2034 as route 1: said 4550.30127, figure 4550.30127
+ok   outlook: Texas region 2034 as route 1: said 509.194366, figure 509.194366
+ok   outlook: US 2035 as route 1: said 4639.706543, figure 4639.706543
+ok   outlook: Texas region 2035 as route 1: said 518.223999, figure 518.223999
+ok   outlook: US 2036 as route 1: said 4730.009766, figure 4730.009766
+ok   outlook: Texas region 2036 as route 1: said 526.824585, figure 526.824585
+ok   outlook: US 2037 as route 1: said 4817.582031, figure 4817.582031
+ok   outlook: Texas region 2037 as route 1: said 535.214661, figure 535.214661
+ok   outlook: US 2038 as route 1: said 4882.761719, figure 4882.761719
+ok   outlook: Texas region 2038 as route 1: said 541.466064, figure 541.466064
+ok   outlook: US 2039 as route 1: said 4960.959473, figure 4960.959473
+ok   outlook: Texas region 2039 as route 1: said 548.889709, figure 548.889709
+ok   outlook: US 2040 as route 1: said 5032.803223, figure 5032.803223
+ok   outlook: Texas region 2040 as route 1: said 556.51001, figure 556.51001
+ok   outlook: US 2041 as route 1: said 5104.568848, figure 5104.568848
+ok   outlook: Texas region 2041 as route 1: said 564.660278, figure 564.660278
+ok   outlook: US 2042 as route 1: said 5170.961914, figure 5170.961914
+ok   outlook: Texas region 2042 as route 1: said 572.482544, figure 572.482544
+ok   outlook: US 2043 as route 1: said 5230.497559, figure 5230.497559
+ok   outlook: Texas region 2043 as route 1: said 579.566956, figure 579.566956
+ok   outlook: US 2044 as route 1: said 5285.983887, figure 5285.983887
+ok   outlook: Texas region 2044 as route 1: said 586.179749, figure 586.179749
+ok   outlook: US 2045 as route 1: said 5340.711426, figure 5340.711426
+ok   outlook: Texas region 2045 as route 1: said 592.894226, figure 592.894226
+ok   outlook: US 2046 as route 1: said 5396.395508, figure 5396.395508
+ok   outlook: Texas region 2046 as route 1: said 599.290771, figure 599.290771
+ok   outlook: US 2047 as route 1: said 5446.669434, figure 5446.669434
+ok   outlook: Texas region 2047 as route 1: said 605.622742, figure 605.622742
+ok   outlook: US 2048 as route 1: said 5492.556152, figure 5492.556152
+ok   outlook: Texas region 2048 as route 1: said 611.316833, figure 611.316833
+ok   outlook: US 2049 as route 1: said 5534.699219, figure 5534.699219
+ok   outlook: Texas region 2049 as route 1: said 617.154358, figure 617.154358
+ok   outlook: US 2050 as route 1: said 5574.815918, figure 5574.815918
+ok   outlook: Texas region 2050 as route 1: said 622.428528, figure 622.428528
+ok   outlook: said: the Texas Reliability Entity region adds the most, 41 TWh, three times the next (Florida, 14); two regions fall: said ('Texas Reliability Entity', 41, 'Florida Reliability Coordinating Council', 14, 3.0, 2), figure ('Texas Reliability Entity', 41, 'Florida Reliability Coordinating Council', 14, 3.0, 2)
+ok   outlook: the two regions that fall, and the next after Texas's: said (['Northeast Power Coordinating Council / New England', 'Southwest Power Pool / North'], True), figure (['Northeast Power Coordinating Council / New England', 'Southwest Power Pool / North'], True)
+ok   outlook: said: the Texas region 446 TWh in 2025, 478 in 2026 (32 of the 41 added by 2030), 487 in 2030, 622 in 2050: said (446, 478, 32, 487, 622), figure (446, 478, 32, 487, 622)
+ok   outlook: said: the US 4,069 TWh in 2025, 4,290 in 2030 (5.4%), 5,575 in 2050: said (4069, 4290, 5.4, 5575), figure (4069, 4290, 5.4, 5575)

@@ -1,0 +1,311 @@
+{
+ "id": "outlook_bars",
+ "kind": "bars",
+ "title": "Electricity sales added from 2025 to 2030 in EIA's 2026 outlook, by region",
+ "titleLines": 3,
+ "source": "Source: EIA's Annual Energy Outlook 2026 via ERW (eia_aeo_emm_regions), Table 54, the Counterfactual Baseline case: electricity sales to customers by Electricity Market Module region. A projection. The 25 regions, the most added first.",
+ "rows": [
+  {
+   "label": "",
+   "value": 41.027,
+   "display": "41",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Texas Reliability Entity"
+  },
+  {
+   "label": "",
+   "value": 13.8941,
+   "display": "14",
+   "tone": "ink",
+   "tick": false,
+   "name": "Florida Reliability Coordinating Council"
+  },
+  {
+   "label": "",
+   "value": 12.1636,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Western Electricity Coordinating Council / Southwest"
+  },
+  {
+   "label": "",
+   "value": 11.9036,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Southwest Power Pool / South"
+  },
+  {
+   "label": "",
+   "value": 11.532,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Midcontinent / South"
+  },
+  {
+   "label": "",
+   "value": 11.2084,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "SERC Reliability Corporation / East"
+  },
+  {
+   "label": "",
+   "value": 10.5882,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "PJM / East"
+  },
+  {
+   "label": "",
+   "value": 10.5053,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "PJM / West"
+  },
+  {
+   "label": "",
+   "value": 9.7471,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Western Electricity Coordinating Council / Basin"
+  },
+  {
+   "label": "",
+   "value": 9.5627,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Western Electricity Coordinating Council / Northwest Power Pool Area"
+  },
+  {
+   "label": "",
+   "value": 9.0223,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "SERC Reliability Corporation / Southeastern"
+  },
+  {
+   "label": "",
+   "value": 8.1548,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Western Electricity Coordinating Council / California South"
+  },
+  {
+   "label": "",
+   "value": 8.1116,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "PJM / Dominion"
+  },
+  {
+   "label": "",
+   "value": 6.6106,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Western Electricity Coordinating Council / Rockies"
+  },
+  {
+   "label": "",
+   "value": 5.5053,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Western Electricity Coordinating Council / California North"
+  },
+  {
+   "label": "",
+   "value": 5.284,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Midcontinent / Central"
+  },
+  {
+   "label": "",
+   "value": 4.1728,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Midcontinent / East"
+  },
+  {
+   "label": "",
+   "value": 3.7709,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "PJM / Commonwealth Edison"
+  },
+  {
+   "label": "",
+   "value": 3.6747,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Northeast Power Coordinating Council / New York City and Long Island"
+  },
+  {
+   "label": "",
+   "value": 2.8321,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Midcontinent / West"
+  },
+  {
+   "label": "",
+   "value": 2.5845,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Northeast Power Coordinating Council / Upstate New York"
+  },
+  {
+   "label": "",
+   "value": 2.5407,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "SERC Reliability Corporation / Central"
+  },
+  {
+   "label": "",
+   "value": 0.5163,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Southwest Power Pool / Central"
+  },
+  {
+   "label": "",
+   "value": -0.1622,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Southwest Power Pool / North"
+  },
+  {
+   "label": "",
+   "value": -0.3614,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "Northeast Power Coordinating Council / New England"
+  }
+ ],
+ "barYMin": -2,
+ "yMax": 44,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40 TWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "+",
+  "decimals": 1,
+  "suffix": " TWh",
+  "series": 0,
+  "words": "by 2030:"
+ },
+ "holdRow": 0,
+ "notes": [
+  {
+   "i": 0,
+   "dx": 40,
+   "dy": 0,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "Texas Reliability Entity region"
+   ]
+  },
+  {
+   "i": 1,
+   "dx": 30,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "Florida, the next"
+   ]
+  },
+  {
+   "i": 24,
+   "dx": 0,
+   "dy": -150,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "Two regions fall: New England",
+    "and Southwest Power Pool / North"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q738",
+  "twh_added": {
+   "Texas Reliability Entity": 41.02700800000002,
+   "Florida Reliability Coordinating Council": 13.894104000000027,
+   "Western Electricity Coordinating Council / Southwest": 12.163628000000003,
+   "Southwest Power Pool / South": 11.903640999999993,
+   "Midcontinent / South": 11.532013000000006,
+   "SERC Reliability Corporation / East": 11.20845,
+   "PJM / East": 10.58822600000002,
+   "PJM / West": 10.505280000000027,
+   "Western Electricity Coordinating Council / Basin": 9.747063000000011,
+   "Western Electricity Coordinating Council / Northwest Power Pool Area": 9.562652000000014,
+   "SERC Reliability Corporation / Southeastern": 9.022277000000003,
+   "Western Electricity Coordinating Council / California South": 8.154845999999992,
+   "PJM / Dominion": 8.111564999999999,
+   "Western Electricity Coordinating Council / Rockies": 6.6105579999999975,
+   "Western Electricity Coordinating Council / California North": 5.505310000000009,
+   "Midcontinent / Central": 5.283996000000002,
+   "Midcontinent / East": 4.1727750000000015,
+   "PJM / Commonwealth Edison": 3.770920000000004,
+   "Northeast Power Coordinating Council / New York City and Long Island": 3.6746900000000124,
+   "Midcontinent / West": 2.832108000000005,
+   "Northeast Power Coordinating Council / Upstate New York": 2.584541999999999,
+   "SERC Reliability Corporation / Central": 2.5406650000000184,
+   "Southwest Power Pool / Central": 0.5162660000000017,
+   "Southwest Power Pool / North": -0.16219699999999904,
+   "Northeast Power Coordinating Council / New England": -0.3614200000000096
+  }
+ }
+}
