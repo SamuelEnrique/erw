@@ -80,13 +80,15 @@ def main():
                 keys.append("switch_air")
             if r["x_storage_limits"] == "Y":
                 keys.append("switch_storage")
+            if r["x_air_permit_limits"] != "Y" and r["x_storage_limits"] != "Y":
+                keys.append("switch_neither")
             if r["x_time_to_switch_from_gas_to_oil"] == "1H":
                 keys.append("switch_1h")
         if r["x_state"] in NE:
             keys += [k + "_ne" for k in keys]
         for k in keys:
             c[k] += 1; mw[k] += cap
-    for k in ("gas", "switch", "switch_1h", "gas_ne", "switch_ne", "switch_1h_ne", "switch_air", "switch_storage"):
+    for k in ("gas", "switch", "switch_1h", "gas_ne", "switch_ne", "switch_1h_ne", "switch_air", "switch_storage", "switch_neither"):
         put("q463", f"n_{k}", c[k]); put("q463", f"mw_{k}", mw[k])
 
     # q464: SPP's generation on outage (entity spp:SPP, outage_mw_total), the hourly mean and the most of an hour: winter
@@ -203,6 +205,14 @@ def main():
         put("q471", f"median_area_growth_{v}", statistics.median(FC[k][b] / FC[k][a] * 100 - 100 for k in ks if FC[k][a] > 0))
         big = [k for k in ks if k[1] in ("ferc714:58", "ferc714:119", "ferc714:203")]
         put("q471", f"big3_rise_{v}", sum(FC[k][b] - FC[k][a] for k in big)); put("q471", f"big3_n_{v}", len(big))
+    # added after round Y24: the areas that forecast both years in both filings, each filing's growth over its own four years;
+    # and those areas without ERCOT, PJM and MISO
+    BO = {k[1] for k in FC if k[0] == "2026" and "2026" in FC[k] and "2030" in FC[k]} & {k[1] for k in FC if k[0] == "2021" and "2021" in FC[k] and "2025" in FC[k]}
+    put("q471", "areas_both", len(BO))
+    for v, a, b in (("2026", "2026", "2030"), ("2021", "2021", "2025")):
+        put("q471", f"both_growth_{v}", sum(FC[(v, e)][b] for e in BO) / sum(FC[(v, e)][a] for e in BO) * 100 - 100)
+        ex = [e for e in BO if e not in ("ferc714:58", "ferc714:119", "ferc714:203")]
+        put("q471", f"both_ex3_growth_{v}", sum(FC[(v, e)][b] for e in ex) / sum(FC[(v, e)][a] for e in ex) * 100 - 100)
 
     # q472: Census QSS, data processing and hosting (NAICS 518) and the electric utilities (2211): total revenue, not seasonally
     # adjusted, the fourth quarter of 2024 (the newest held), of 2019 and of 2014
