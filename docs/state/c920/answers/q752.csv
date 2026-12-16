@@ -1,0 +1,25 @@
+# Chain 920, q752: How did December's price in the hours between peak and off-peak compare with July's, and how many such hours does December hold?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: Answered in part: the table holds the evening 'shoulder' of net load (the hours, as docs/methods/shoulder_hours.md defines them, and the evening peak, MW), for ERCOT and California, not prices; the price in those hours is not given. iso:caiso is EIA-930's California to November 2025; iso:caiso_own is CAISO's own supply from June 2025, never mixed with it.
+# shoulder_hours_monthly: Retrieved: 20261204T183206Z (UTC) by warehouse/derived/shoulder_hours.py
+# shoulder_hours_monthly: Source: erw:shoulder_hours EIA Form EIA-930 hourly demand and net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx), and CAISO's supply by fuel (caiso_fuel_supply); read by this run from warehouse/raw/eia930_emissions/20261130T185957Z/20261130T190026.129174Z_00004_ERCO.xlsx; warehouse/raw/eia930_emissions/20261130T185957Z/20
+# shoulder_hours_monthly: File holds 27795 rows, 2019-01-01T00:00:00Z to 2026-11-29T00:00:00Z. This run wrote 27795 rows: 27795 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+shoulder_hours_monthly,iso:caiso,evening_peak_mw,2024-07-01T00:00:00Z,34428.0968,evening_peak_mw_2024-07,iso:caiso
+shoulder_hours_monthly,iso:caiso,evening_peak_mw,2024-12-01T00:00:00Z,25400.8387,evening_peak_mw_2024-12,iso:caiso
+shoulder_hours_monthly,iso:caiso,evening_peak_mw,2025-07-01T00:00:00Z,28700.2,evening_peak_mw_2025-07,iso:caiso
+shoulder_hours_monthly,iso:caiso,shoulder_hours,2024-07-01T00:00:00Z,6.0,shoulder_hours_2024-07,iso:caiso
+shoulder_hours_monthly,iso:caiso,shoulder_hours,2024-12-01T00:00:00Z,8.0,shoulder_hours_2024-12,iso:caiso
+shoulder_hours_monthly,iso:caiso,shoulder_hours,2025-07-01T00:00:00Z,5.0,shoulder_hours_2025-07,iso:caiso
+shoulder_hours_monthly,iso:caiso_own,evening_peak_mw,2025-07-01T00:00:00Z,28417.3118,evening_peak_mw_2025-07,iso:caiso_own
+shoulder_hours_monthly,iso:caiso_own,evening_peak_mw,2025-12-01T00:00:00Z,25408.25,evening_peak_mw_2025-12,iso:caiso_own
+shoulder_hours_monthly,iso:caiso_own,shoulder_hours,2025-07-01T00:00:00Z,5.0,shoulder_hours_2025-07,iso:caiso_own
+shoulder_hours_monthly,iso:caiso_own,shoulder_hours,2025-12-01T00:00:00Z,8.0,shoulder_hours_2025-12,iso:caiso_own
+shoulder_hours_monthly,iso:ercot,evening_peak_mw,2024-07-01T00:00:00Z,53075.6452,evening_peak_mw_2024-07,iso:ercot
+shoulder_hours_monthly,iso:ercot,evening_peak_mw,2024-12-01T00:00:00Z,39457.3548,evening_peak_mw_2024-12,iso:ercot
+shoulder_hours_monthly,iso:ercot,evening_peak_mw,2025-07-01T00:00:00Z,56126.6452,evening_peak_mw_2025-07,iso:ercot
+shoulder_hours_monthly,iso:ercot,evening_peak_mw,2025-12-01T00:00:00Z,40258.6,evening_peak_mw_2025-12,iso:ercot
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2024-07-01T00:00:00Z,4.0,shoulder_hours_2024-07,iso:ercot
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2024-12-01T00:00:00Z,6.0,shoulder_hours_2024-12,iso:ercot
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2025-07-01T00:00:00Z,5.0,shoulder_hours_2025-07,iso:ercot
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2025-12-01T00:00:00Z,6.0,shoulder_hours_2025-12,iso:ercot

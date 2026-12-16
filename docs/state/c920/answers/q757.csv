@@ -1,0 +1,63 @@
+# Chain 920, q757: Which state has the most electricity distribution systems listed, and how many utilities run them?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: EIA-861, 2025: distribution circuits by state, summed over the utilities that report them, and the count of those utilities. A utility serving several states is counted in each.
+# eia861_distribution_systems: Retrieved: 20261023T043627Z (UTC) by warehouse/connectors/eia861_distribution_systems.py (the zips as saved by earlier runs)
+# eia861_distribution_systems: Source: eia:eia861:distribution_systems U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Distribution_Systems_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_distribution_systems: File holds 34947 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_distribution_systems,AK,distribution_circuits,2025-01-01T00:00:00Z,622.0,circ,AK
+eia861_distribution_systems,AL,distribution_circuits,2025-01-01T00:00:00Z,4283.0,circ,AL
+eia861_distribution_systems,AR,distribution_circuits,2025-01-01T00:00:00Z,2828.0,circ,AR
+eia861_distribution_systems,AS,distribution_circuits,2025-01-01T00:00:00Z,12.0,circ,AS
+eia861_distribution_systems,AZ,distribution_circuits,2025-01-01T00:00:00Z,4028.0,circ,AZ
+eia861_distribution_systems,CA,distribution_circuits,2025-01-01T00:00:00Z,14322.0,circ,CA
+eia861_distribution_systems,CO,distribution_circuits,2025-01-01T00:00:00Z,3294.0,circ,CO
+eia861_distribution_systems,CT,distribution_circuits,2025-01-01T00:00:00Z,1892.0,circ,CT
+eia861_distribution_systems,DC,distribution_circuits,2025-01-01T00:00:00Z,765.0,circ,DC
+eia861_distribution_systems,DE,distribution_circuits,2025-01-01T00:00:00Z,477.0,circ,DE
+eia861_distribution_systems,FL,distribution_circuits,2025-01-01T00:00:00Z,9225.0,circ,FL
+eia861_distribution_systems,GA,distribution_circuits,2025-01-01T00:00:00Z,6647.0,circ,GA
+eia861_distribution_systems,GU,distribution_circuits,2025-01-01T00:00:00Z,67.0,circ,GU
+eia861_distribution_systems,HI,distribution_circuits,2025-01-01T00:00:00Z,792.0,circ,HI
+eia861_distribution_systems,IA,distribution_circuits,2025-01-01T00:00:00Z,3851.0,circ,IA
+eia861_distribution_systems,ID,distribution_circuits,2025-01-01T00:00:00Z,1189.0,circ,ID
+eia861_distribution_systems,IL,distribution_circuits,2025-01-01T00:00:00Z,9986.0,circ,IL
+eia861_distribution_systems,IN,distribution_circuits,2025-01-01T00:00:00Z,4457.0,circ,IN
+eia861_distribution_systems,KS,distribution_circuits,2025-01-01T00:00:00Z,3080.0,circ,KS
+eia861_distribution_systems,KY,distribution_circuits,2025-01-01T00:00:00Z,4510.0,circ,KY
+eia861_distribution_systems,LA,distribution_circuits,2025-01-01T00:00:00Z,3507.0,circ,LA
+eia861_distribution_systems,MA,distribution_circuits,2025-01-01T00:00:00Z,3537.0,circ,MA
+eia861_distribution_systems,MD,distribution_circuits,2025-01-01T00:00:00Z,3196.0,circ,MD
+eia861_distribution_systems,ME,distribution_circuits,2025-01-01T00:00:00Z,771.0,circ,ME
+eia861_distribution_systems,MI,distribution_circuits,2025-01-01T00:00:00Z,7458.0,circ,MI
+eia861_distribution_systems,MN,distribution_circuits,2025-01-01T00:00:00Z,4387.0,circ,MN
+eia861_distribution_systems,MO,distribution_circuits,2025-01-01T00:00:00Z,6054.0,circ,MO
+eia861_distribution_systems,MP,distribution_circuits,2025-01-01T00:00:00Z,14.0,circ,MP
+eia861_distribution_systems,MS,distribution_circuits,2025-01-01T00:00:00Z,2815.0,circ,MS
+eia861_distribution_systems,MT,distribution_circuits,2025-01-01T00:00:00Z,1202.0,circ,MT
+eia861_distribution_systems,NC,distribution_circuits,2025-01-01T00:00:00Z,6671.0,circ,NC
+eia861_distribution_systems,ND,distribution_circuits,2025-01-01T00:00:00Z,2314.0,circ,ND
+eia861_distribution_systems,NE,distribution_circuits,2025-01-01T00:00:00Z,2671.0,circ,NE
+eia861_distribution_systems,NH,distribution_circuits,2025-01-01T00:00:00Z,1059.0,circ,NH
+eia861_distribution_systems,NJ,distribution_circuits,2025-01-01T00:00:00Z,4766.0,circ,NJ
+eia861_distribution_systems,NM,distribution_circuits,2025-01-01T00:00:00Z,1473.0,circ,NM
+eia861_distribution_systems,NV,distribution_circuits,2025-01-01T00:00:00Z,1577.0,circ,NV
+eia861_distribution_systems,NY,distribution_circuits,2025-01-01T00:00:00Z,8198.0,circ,NY
+eia861_distribution_systems,OH,distribution_circuits,2025-01-01T00:00:00Z,7064.0,circ,OH
+eia861_distribution_systems,OK,distribution_circuits,2025-01-01T00:00:00Z,3844.0,circ,OK
+eia861_distribution_systems,OR,distribution_circuits,2025-01-01T00:00:00Z,2566.0,circ,OR
+eia861_distribution_systems,PA,distribution_circuits,2025-01-01T00:00:00Z,7754.0,circ,PA
+eia861_distribution_systems,PR,distribution_circuits,2025-01-01T00:00:00Z,1322.0,circ,PR
+eia861_distribution_systems,RI,distribution_circuits,2025-01-01T00:00:00Z,419.0,circ,RI
+eia861_distribution_systems,SC,distribution_circuits,2025-01-01T00:00:00Z,4287.0,circ,SC
+eia861_distribution_systems,SD,distribution_circuits,2025-01-01T00:00:00Z,1343.0,circ,SD
+eia861_distribution_systems,TN,distribution_circuits,2025-01-01T00:00:00Z,4907.0,circ,TN
+eia861_distribution_systems,TX,distribution_circuits,2025-01-01T00:00:00Z,16321.0,circ,TX
+eia861_distribution_systems,UT,distribution_circuits,2025-01-01T00:00:00Z,1593.0,circ,UT
+eia861_distribution_systems,VA,distribution_circuits,2025-01-01T00:00:00Z,4964.0,circ,VA
+eia861_distribution_systems,VI,distribution_circuits,2025-01-01T00:00:00Z,27.0,circ,VI
+eia861_distribution_systems,VT,distribution_circuits,2025-01-01T00:00:00Z,378.0,circ,VT
+eia861_distribution_systems,WA,distribution_circuits,2025-01-01T00:00:00Z,4409.0,circ,WA
+eia861_distribution_systems,WI,distribution_circuits,2025-01-01T00:00:00Z,5091.0,circ,WI
+eia861_distribution_systems,WV,distribution_circuits,2025-01-01T00:00:00Z,1256.0,circ,WV
+eia861_distribution_systems,WY,distribution_circuits,2025-01-01T00:00:00Z,713.0,circ,WY

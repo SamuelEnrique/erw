@@ -1,0 +1,58 @@
+# Chain 920, q749: How many hours below freezing did each grid region have from Christmas to New Year's Day, in 2021, 2022 and 2023?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: Each station's own local standard days, 25 December to 1 January (192 hours, the last day read from the next year's table); a region's figure is its stations' hours below 32 F weighted by the station weights of noaa_region_stations, as q724; stations with all 192 hours used.
+# noaa_region_station_hourly_2021: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2021: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2021: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2022: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2022: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2022: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2023: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2023: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2023: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_station_hourly_2024: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2024: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2024: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_stations: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_stations: Source: erw:noaa_region_stations the ERW's choice of counties and stations, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md
+# noaa_region_stations: File holds 271 rows, one snapshot; the previous file held 271 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+noaa_region_station_hourly_2021,CAL,weighted_hours_below_32f,2021-12-25T00:00:00Z,0.026005479739945204,y2021,CAL
+noaa_region_station_hourly_2021,CAR,weighted_hours_below_32f,2021-12-25T00:00:00Z,0.0,y2021,CAR
+noaa_region_station_hourly_2021,CENT,weighted_hours_below_32f,2021-12-25T00:00:00Z,42.40580927405809,y2021,CENT
+noaa_region_station_hourly_2021,FLA,weighted_hours_below_32f,2021-12-25T00:00:00Z,0.0,y2021,FLA
+noaa_region_station_hourly_2021,MIDA,weighted_hours_below_32f,2021-12-25T00:00:00Z,5.027655520276556,y2021,MIDA
+noaa_region_station_hourly_2021,MIDW,weighted_hours_below_32f,2021-12-25T00:00:00Z,53.882757632876064,y2021,MIDW
+noaa_region_station_hourly_2021,NE,weighted_hours_below_32f,2021-12-25T00:00:00Z,29.829177421708227,y2021,NE
+noaa_region_station_hourly_2021,NW,weighted_hours_below_32f,2021-12-25T00:00:00Z,98.67499566000001,y2021,NW
+noaa_region_station_hourly_2021,NY,weighted_hours_below_32f,2021-12-25T00:00:00Z,4.85011541,y2021,NY
+noaa_region_station_hourly_2021,SE,weighted_hours_below_32f,2021-12-25T00:00:00Z,0.0,y2021,SE
+noaa_region_station_hourly_2021,SW,weighted_hours_below_32f,2021-12-25T00:00:00Z,1.68052817,y2021,SW
+noaa_region_station_hourly_2021,TEN,weighted_hours_below_32f,2021-12-25T00:00:00Z,0.0,y2021,TEN
+noaa_region_station_hourly_2021,TEX,weighted_hours_below_32f,2021-12-25T00:00:00Z,1.6408472891996517,y2021,TEX
+noaa_region_station_hourly_2022,CAL,weighted_hours_below_32f,2022-12-25T00:00:00Z,0.0,y2022,CAL
+noaa_region_station_hourly_2022,CAR,weighted_hours_below_32f,2022-12-25T00:00:00Z,51.98803665416222,y2022,CAR
+noaa_region_station_hourly_2022,CENT,weighted_hours_below_32f,2022-12-25T00:00:00Z,52.68147487056181,y2022,CENT
+noaa_region_station_hourly_2022,FLA,weighted_hours_below_32f,2022-12-25T00:00:00Z,2.6283089556752945,y2022,FLA
+noaa_region_station_hourly_2022,MIDA,weighted_hours_below_32f,2022-12-25T00:00:00Z,80.71087203710874,y2022,MIDA
+noaa_region_station_hourly_2022,MIDW,weighted_hours_below_32f,2022-12-25T00:00:00Z,84.75414293491713,y2022,MIDW
+noaa_region_station_hourly_2022,NE,weighted_hours_below_32f,2022-12-25T00:00:00Z,83.13082410869175,y2022,NE
+noaa_region_station_hourly_2022,NW,weighted_hours_below_32f,2022-12-25T00:00:00Z,24.592618304824573,y2022,NW
+noaa_region_station_hourly_2022,NY,weighted_hours_below_32f,2022-12-25T00:00:00Z,67.26543329,y2022,NY
+noaa_region_station_hourly_2022,SE,weighted_hours_below_32f,2022-12-25T00:00:00Z,40.05927159337362,y2022,SE
+noaa_region_station_hourly_2022,SW,weighted_hours_below_32f,2022-12-25T00:00:00Z,2.37848614,y2022,SW
+noaa_region_station_hourly_2022,TEN,weighted_hours_below_32f,2022-12-25T00:00:00Z,58.834510671563066,y2022,TEN
+noaa_region_station_hourly_2022,TEX,weighted_hours_below_32f,2022-12-25T00:00:00Z,17.484142657965375,y2022,TEX
+noaa_region_station_hourly_2023,CAL,weighted_hours_below_32f,2023-12-25T00:00:00Z,0.0,y2023,CAL
+noaa_region_station_hourly_2023,CAR,weighted_hours_below_32f,2023-12-25T00:00:00Z,4.683552412185408,y2023,CAR
+noaa_region_station_hourly_2023,CENT,weighted_hours_below_32f,2023-12-25T00:00:00Z,60.83919290408007,y2023,CENT
+noaa_region_station_hourly_2023,FLA,weighted_hours_below_32f,2023-12-25T00:00:00Z,0.0,y2023,FLA
+noaa_region_station_hourly_2023,MIDA,weighted_hours_below_32f,2023-12-25T00:00:00Z,7.018174150181742,y2023,MIDA
+noaa_region_station_hourly_2023,MIDW,weighted_hours_below_32f,2023-12-25T00:00:00Z,28.403736751925262,y2023,MIDW
+noaa_region_station_hourly_2023,NE,weighted_hours_below_32f,2023-12-25T00:00:00Z,15.336954186630459,y2023,NE
+noaa_region_station_hourly_2023,NW,weighted_hours_below_32f,2023-12-25T00:00:00Z,39.600325250000004,y2023,NW
+noaa_region_station_hourly_2023,NY,weighted_hours_below_32f,2023-12-25T00:00:00Z,4.52856139,y2023,NY
+noaa_region_station_hourly_2023,SE,weighted_hours_below_32f,2023-12-25T00:00:00Z,6.029655995896237,y2023,SE
+noaa_region_station_hourly_2023,SW,weighted_hours_below_32f,2023-12-25T00:00:00Z,10.99873934,y2023,SW
+noaa_region_station_hourly_2023,TEN,weighted_hours_below_32f,2023-12-25T00:00:00Z,3.59581625,y2023,TEN
+noaa_region_station_hourly_2023,TEX,weighted_hours_below_32f,2023-12-25T00:00:00Z,4.019069158679487,y2023,TEX

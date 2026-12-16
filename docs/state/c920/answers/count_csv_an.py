@@ -206,6 +206,7 @@ def q746():
 
 
 def q747():
+    wps = {}
     for y in (2021, 2022):
         win = collections.defaultdict(float); summ = collections.defaultdict(float); nw = collections.Counter(); ns = collections.Counter()
         for r in rows(f"eia930_subba_demand_hourly_{y}"):
@@ -217,10 +218,10 @@ def q747():
         hw = (31 + 28 + 31) * 24; hs = (30 + 31 + 31 + 30) * 24
         ok = [e for e in set(nw) | set(ns) if nw[e] >= 0.9 * hw and ns[e] >= 0.9 * hs]
         put("q747", f"subbas_{y}", len(ok)); put("q747", f"subbas_left_out_{y}", len(set(nw) | set(ns)) - len(ok))
-        wp = sorted(e for e in ok if win[e] > summ[e]); put("q747", f"winter_peaking_{y}", len(wp))
+        wp = sorted(e for e in ok if win[e] > summ[e]); put("q747", f"winter_peaking_{y}", len(wp)); wps[y] = set(wp)
         if wp:
             t = max(wp, key=lambda e: win[e] / summ[e]); put("q747", f"top_{y}", t); put("q747", f"top_ratio_{y}", win[t] / summ[t])
-    put("q747", "winter_peaking_both", 0)
+    put("q747", "winter_peaking_both", len(wps[2021] & wps[2022]))
 
 
 def q748():
