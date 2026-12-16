@@ -1,0 +1,58 @@
+ok   reserves: 1977 to 2021, 45 years: said (1977, 2021, 45), figure (1977, 2021, 45)
+ok   reserves: 1977 years as route 1: said 11.104122990915444, figure 11.104122990915444
+ok   reserves: 1978 years as route 1: said 10.423869680851064, figure 10.423869680851064
+ok   reserves: 1979 years as route 1: said 10.08798646362098, figure 10.08798646362098
+ok   reserves: 1980 years as route 1: said 10.018487394957983, figure 10.018487394957983
+ok   reserves: 1981 years as route 1: said 9.978297728043405, figure 9.978297728043405
+ok   reserves: 1982 years as route 1: said 9.443389830508474, figure 9.443389830508474
+ok   reserves: 1983 years as route 1: said 9.183774834437086, figure 9.183774834437086
+ok   reserves: 1984 years as route 1: said 9.366480079025354, figure 9.366480079025354
+ok   reserves: 1985 years as route 1: said 9.310615989515073, figure 9.310615989515073
+ok   reserves: 1986 years as route 1: said 9.044399596367306, figure 9.044399596367306
+ok   reserves: 1987 years as route 1: said 9.486947441698574, figure 9.486947441698574
+ok   reserves: 1988 years as route 1: said 9.542867307008182, figure 9.542867307008182
+ok   reserves: 1989 years as route 1: said 10.247873163186389, figure 10.247873163186389
+ok   reserves: 1990 years as route 1: said 10.48063872255489, figure 10.48063872255489
+ok   reserves: 1991 years as route 1: said 9.825636942675159, figure 9.825636942675159
+ok   reserves: 1992 years as route 1: said 9.707686017988554, figure 9.707686017988554
+ok   reserves: 1993 years as route 1: said 9.814878153056862, figure 9.814878153056862
+ok   reserves: 1994 years as route 1: said 9.901675485008818, figure 9.901675485008818
+ok   reserves: 1995 years as route 1: said 10.099864437415274, figure 10.099864437415274
+ok   reserves: 1996 years as route 1: said 10.132075471698114, figure 10.132075471698114
+ok   reserves: 1997 years as route 1: said 10.54536950420954, figure 10.54536950420954
+ok   reserves: 1998 years as route 1: said 10.564540431943747, figure 10.564540431943747
+ok   reserves: 1999 years as route 1: said 11.150102459016393, figure 11.150102459016393
+ok   reserves: 2000 years as route 1: said 11.726063829787234, figure 11.726063829787234
+ok   reserves: 2001 years as route 1: said 11.721148825065274, figure 11.721148825065274
+ok   reserves: 2002 years as route 1: said 12.0944, figure 12.0944
+ok   reserves: 2003 years as route 1: said 11.662759722962173, figure 11.662759722962173
+ok   reserves: 2004 years as route 1: said 11.748763056624519, figure 11.748763056624519
+ok   reserves: 2005 years as route 1: said 12.554529717253319, figure 12.554529717253319
+ok   reserves: 2006 years as route 1: said 12.694915254237289, figure 12.694915254237289
+ok   reserves: 2007 years as route 1: said 12.60615020697812, figure 12.60615020697812
+ok   reserves: 2008 years as route 1: said 11.436004784688995, figure 11.436004784688995
+ok   reserves: 2009 years as route 1: said 11.811536264991433, figure 11.811536264991433
+ok   reserves: 2010 years as route 1: said 13.167515563101302, figure 13.167515563101302
+ok   reserves: 2011 years as route 1: said 14.473282442748092, figure 14.473282442748092
+ok   reserves: 2012 years as route 1: said 14.45501893939394, figure 14.45501893939394
+ok   reserves: 2013 years as route 1: said 13.801075268817204, figure 13.801075268817204
+ok   reserves: 2014 years as route 1: said 12.660055671537926, figure 12.660055671537926
+ok   reserves: 2015 years as route 1: said 10.411726804123711, figure 10.411726804123711
+ok   reserves: 2016 years as route 1: said 11.098205215035557, figure 11.098205215035557
+ok   reserves: 2017 years as route 1: said 12.404181184668989, figure 12.404181184668989
+ok   reserves: 2018 years as route 1: said 11.857142857142858, figure 11.857142857142858
+ok   reserves: 2019 years as route 1: said 10.599904053729912, figure 10.599904053729912
+ok   reserves: 2020 years as route 1: said 9.317472698907956, figure 9.317472698907956
+ok   reserves: 2021 years as route 1: said 10.73317683881064, figure 10.73317683881064
+ok   reserves: 10.7 in 2021, 11.1 in 1977, least 9.0 (1986), most 14.5 (2011), every year 9 to 15: said (10.7, 11.1, 9.0, 1986, 14.5, 2011, True), figure (10.7, 11.1, 9.0, 1986, 14.5, 2011, True)
+ok   reserves: production 1978 to 2021 as route 1: said 111355000.0, figure 111355000.0
+ok   reserves: 3.5 times the end-1977 reserves: said 3.5, figure 3.5
+ok   reserves: 31.8 bn barrels at the end of 1977, 111.4 bn pumped 1978 to 2021, 41.2 bn at the end of 2021: said (31.8, 111.4, 41.2), figure (31.8, 111.4, 41.2)
+note reserves: years above 12: [2002, 2005, 2006, 2007, 2010, 2011, 2012, 2013, 2014, 2017]; the line's 'in no year fewer than 9 or more than 15' read over all 45 years held
+ok   bigload: the same 12 reports for both series: said (['2025-05-28', '2025-07-30', '2025-08-27', '2025-10-17', '2025-11-19', '2026-01-21', '2026-02-25', '2026-03-13', '2026-03-26', '2026-04-24', '2026-05-21', '2026-06-19'], 12), figure (['2025-05-28', '2025-07-30', '2025-08-27', '2025-10-17', '2025-11-19', '2026-01-21', '2026-02-25', '2026-03-13', '2026-03-26', '2026-04-24', '2026-05-21', '2026-06-19'], 12)
+ok   bigload: approved newest as route 1: said 8927.0, figure 8927.0
+ok   bigload: simultaneous newest as route 1: said 3675.0, figure 3675.0
+ok   bigload: 140 GW requested (13 March 2026), 91.1 GW (22 July 2026), 1.5 times: said (140, '2026-03-13', 91.1, '2026-07-22', 1.5), figure (140, '2026-03-13', 91.1, '2026-07-22', 1.5)
+ok   bigload: approved 6,874 to 8,927 MW (+30%); drawn at once 3,441 to 3,675 (+7%); 28 May 2025 to 19 June 2026: said (6874.0, 8927.0, 30, 3441.0, 3675.0, 7, '2025-05-28', '2026-06-19'), figure (6874.0, 8927.0, 30, 3441.0, 3675.0, 7, '2025-05-28', '2026-06-19')
+ok   bigload: the highest hour is the highest of 2015 on (route 1's sentence): said True, figure True
+note bigload: approved highest 9062 MW (2026-05-21), drawn at once highest 3846 (2026-02-25); new submissions are in one report only (13 March 2026), so they are drawn as one bar, not a line
