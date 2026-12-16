@@ -1672,3 +1672,81 @@ The questions are in `questions_t.md`, committed before any table was opened for
   - q441, q445 and q451: their findings were weak or off the subject.
   - q452, q457 and q458: for the trade.
   - q443, q447, q449, q453, q455 and q460: refused in whole or in part.
+
+## Part Z: the 20 answers (q461 to q480)
+
+**The questions and the two routes.**
+- The questions are in `questions_z.md`, committed before any table was opened for them. The tables' shapes were then read (`runs/c920/peek_z*.out`).
+- **Route 2 was written first** (`count_csv_z.py`, committed before route 1's code, and extended first at each later step). It recounts 470 figures with the csv module alone, 0 differ (`count_check_z.txt`).
+- Route 1 is `answers/build_z.py`, with its body in `runs/c920/body_z.py`. Every reprint agrees.
+- **Faults were checked before the panel** (`runs/c920/precheck_y24.py`):
+  - q469's first sentence was wrong and was mended. It said more batteries than solar were waiting; counted part by part, solar is 773 GW against batteries' 544.
+  - q473 is marked not fit to post. Entergy's 2020 figure in its latest filing is tagged as another concept, so the sum mixes two measures.
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y24.md`. Every claim of its batch was checked before it was sent (`runs/c920/check_batch24.py`, 9 checks).
+
+| Q | Finding, short | To panel? | Panel (Y24) |
+|---|---|---|---|
+| q461 | per degree refused; last winter's busiest hour against 2019 to 2021: Texas and SPP +21%, PJM +16% | no: refused as asked | |
+| q462 | oil for power, January 2025 against July: the country 33.3 against 19.8 trillion Btu; New England 476 against 82 million kWh | yes | T3: dead (New England's own share, 5.2%, was not given) |
+| q463 | 147 of 162 GW of multifuel gas generators can switch to oil, 92 GW within an hour; 33 GW report neither limit | yes | T11: **trade** |
+| q464 | SPP's outages, winter 2025-26 12.0 GW mean against summer 10.0; coldest day 12.6; February 2021 18.3 | yes | T4: dead (a day against a month; planned not split) |
+| q465 | batteries against last year refused (ERCOT's charging reported only from December 2025); 2026 gave 15.0 billion kWh | no: refused in part | |
+| q466 | CAISO's regulation up $4.18 (15 July to 14 December 2026) against $5.75 in 2023 and $1.79 in 2025 | no: weak | |
+| q467 | SPP's regulation up $14.18 against $14.17 (January to 3 October); three years ago refused | no: flat | |
+| q468 | Texas battery fleet's market value at the hub, February to August 2026: $9,063 a MW (two years ago refused) | no: refused in part, a rough measure | |
+| q469 | waiting to connect at the end of 2025: batteries 544 GW, solar 773 GW, counted part by part | yes | T6: dead |
+| q470 | agreements to connect dated 2025: 114 GW against 46 GW in 2020, where a date is given | yes | T12: dead (the dates' completeness differs by year) |
+| q471 | the utilities' own summer peak forecasts: +17.8% over four years (2025 filings) against +3.0% (2020), the same 82 areas | yes | T1: **trade** |
+| q472 | hosting firms' revenue, Q4 2024 $99.8 billion against $54.3 billion in Q4 2019 | no: two years old | |
+| q473 | listed electric companies' capital spending 2025 against 2020 | no: not fit (two concepts mixed) | |
+| q474 | gas pipeline projects completed: 2025 7.9 billion cubic feet a day against 18.7 in 2024 | no: capacity of expansions, not new pipe | |
+| q475 | transport 1.80 billion tons of greenhouse gas in 2022 against power's 1.58; in 2005 power was the largest | no: 2022 the newest, long known | |
+| q476 | Maryland cut energy CO2 most, 40% from 2005 to 2022; 7 states rose | no: 2022 the newest | |
+| q477 | CO2 for each kWh, 2023: Upstate New York 110 g the least, Puerto Rico 700 g the most | yes | T10: dead |
+| q478 | 91% of 2025's new solar tracks the sun, against 60% of 2015's | yes | T8: dead (known) |
+| q479 | the median wind farm built 2020 to 2024 ran at 37% of full power in 2025, against 22% for those before 2006 | yes | T7: dead (known) |
+| q480 | SRP to APS (Arizona), 27.3 billion kWh January to November 2026, the most of 157 pairs | no: dull | |
+
+## The findings kept from round Y24: two, both for the trade
+
+**Y3 (kept, for the trade). The utilities now forecast their summer peaks to grow six times as fast as five years ago (q471).**
+- **Finding:** "The 82 planning areas that filed both years forecast their summer peaks to grow 17.8% from 2026 to 2030 in their 2025 filings to the federal energy regulator, against 3.0% from 2021 to 2025 in their 2020 filings. The median area forecasts 4.9%, against 2.3%. Texas's grid, PJM and MISO make most of the rise; without them the same areas forecast 13.1%, against 3.3%. These are the utilities' own forecasts, not load."
+- **The one number:** 17.8% against 3.0%.
+- **Why now:** the turn of the year, when next year's plans and rates are set.
+- **Source line:** "Source: FERC Form 714 (planning areas' ten-year forecasts) via PUDL and ERW (ferc714_planning_area_forecasts). Summer peak forecasts of the 82 planning areas in both the 2020 and the 2025 filings, each area's own peak added up (not one system peak). The utilities' forecasts, not load."
+- **Be careful about:**
+  - The sum adds each area's own peak. Areas peak at different hours, and some may nest inside others (a grid operator and its member utilities), so the sum is not one system peak. The median area carries the claim beside it.
+  - Forecasts are not load. The tables hold the forecasts, not their accuracy.
+- **Readers:** round Y24, T1: every professional stopped in every draw; five pass-ons (investment committees, deal teams, planning colleagues).
+- **Stills and films (specs written, `build_specs_z.py`):**
+  - `forecast_run`: each filing's five years, first year = 100.
+  - `forecast_bars`: the four growth figures.
+- **The map: none.** Measures proposed:
+  1. each planning area's own forecast growth;
+  2. each state's growth;
+  3. each grid's share of the rise.
+
+  None is drawn: planning areas are not states, and the table gives no state for an area.
+
+**Y4 (kept, for the trade). Most gas generators that can burn a second fuel can switch to oil, but most report limits (q463).**
+- **Finding:** "On EIA's list of generators that can burn more than one fuel (not every gas plant), 147 of 162 gigawatts of gas generators report they can switch to oil, 92 gigawatts within an hour. But 114 gigawatts of the switchers report limits in their air permits or on the oil they can store; 33 gigawatts report neither. How long their oil lasts is not reported."
+- **The one number:** 33 of 147 GW report neither limit.
+- **Why now:** winter, and the cold snaps that short gas.
+- **Source line:** "Source: EIA-860, data year 2025, multifuel schedule, via ERW (eia860_multifuel_generators). Operating generators whose first fuel is natural gas, on EIA's list of generators that can burn more than one fuel (not every gas plant); nameplate GW; the limits are the owners' own reports."
+- **Be careful about:**
+  - The list is not the whole gas fleet: the total is not in a table read here.
+  - Limits are self-reported, and the table does not say how binding they are.
+- **Readers:** round Y24, T11: every professional stopped in every draw; six pass-ons (gas and capacity market teams, winter reliability and fuel assurance colleagues).
+- **Stills and films:**
+  - `dualfuel_bars`: cannot switch, and the switchers by the limits they report.
+  - `dualfuel_map`: the switchers' GW by state (Florida 33.3 GW the most).
+- **The map.** Measures proposed:
+  1. the switchers' GW by state;
+  2. the share of each state's switchers that report neither limit;
+  3. the GW that switch within an hour, by state.
+
+  Measure 1 is drawn: it is the post's own measure, state by state. Measure 2 is not drawn: many states hold only a few generators, so their shares swing on one unit. Measure 3 is not drawn either: it adds nothing to the post's line.
+
+**Dead in Part Z.**
+- **Failed the panel:** q462, q464, q469, q470, q477, q478 and q479.
+- **Not sent:** q461, q465 and q468 (refused in part or as asked); q466, q467, q474 and q480 (weak or flat); q472, q475 and q476 (old data); q473 (not fit).
