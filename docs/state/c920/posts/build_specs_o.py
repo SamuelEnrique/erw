@@ -87,7 +87,7 @@ def pricefall():
          "runYMin": 6, "yMax": 19, "yTicks": [{"v": 10, "label": "10"}, {"v": 15, "label": "15"}],
          "series": [{"name": "", "tone": "cardinal", "values": [round(us[y], 3) for y in yrs]}],
          "notes": [{"i": yrs.index(2002), "series": 0, "text": ["down in 2002"], "anchor": "left", "dx": 12, "dy": 46, "tone": "ink"},
-                   {"i": yrs.index(2018), "series": 0, "text": ["down in 2016", "and 2018, the last"], "anchor": "left", "dx": 12, "dy": 56, "tone": "ink"},
+                   {"i": yrs.index(2018), "series": 0, "text": ["down in 2016", "and in 2018,", "the last fall"], "anchor": "left", "dx": 12, "dy": 56, "tone": "ink"},
                    {"i": yrs.index(2008), "series": 0, "text": ["it went up in", f"{nup} of 24 years"], "anchor": "center", "dy": -120, "tone": "ink"},
                    {"i": 0, "series": 0, "at": "plot", "px": 0.02, "py": 0.10, "text": ["the price on the bill,", "not adjusted for inflation"], "anchor": "left", "tone": "ink"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "cents a kilowatt-hour on US\nhomes' bills, the year's average, in"},
@@ -151,11 +151,12 @@ def hawaii():
          "titleLines": 3, "source": src,
          "x": xs, "xTicks": [{"i": i, "label": str(y)} for i, y in enumerate(yrs) if y in (2014, 2018, 2022, 2026)],
          "runYMin": 0, "yMax": 72, "yTicks": [{"v": 0, "label": "0"}, {"v": 50, "label": "50%"}],
-         "series": [{"name": "oil", "tone": "ink", "values": [round(oil[y], 3) for y in yrs], "nameI": yrs.index(2016)},
-                    {"name": "sun", "tone": "cardinal", "values": [round(sun[y], 3) for y in yrs], "nameI": yrs.index(2026)},
-                    {"name": "coal", "tone": "mark", "values": [round(coal[y], 3) for y in yrs], "nameI": yrs.index(2020)}],
+         "series": [{"name": "oil", "tone": "ink", "values": [round(oil[y], 3) for y in yrs]},
+                    {"name": " ", "tone": "cardinal", "values": [round(sun[y], 3) for y in yrs]},   # named by a note under its line, which comes with the line (film 82)
+                    {"name": "coal", "tone": "mark", "values": [round(coal[y], 3) for y in yrs], "nameV": 27}],   # named above its line at the start, clear of the sun's
          "noBand": True,
          "notes": [{"i": yrs.index(2023), "series": 2, "text": ["no coal", "from 2023"], "anchor": "left", "dx": 12, "dy": -50, "tone": "ink"},
+                   {"i": 1, "series": 1, "text": ["the sun"], "anchor": "left", "dy": 40, "tone": "cardinal"},
                    {"i": yrs.index(2016), "series": 0, "at": "plot", "px": 0.03, "py": 0.47, "text": [f"2016: oil {oil[2016]:.0f}%,", f"coal {coal[2016]:.0f}%, the sun {sun[2016]:.0f}%"], "anchor": "left", "tone": "ink"}],
          "endWords": [f"2026: oil {oil[2026]:.0f}%,", f"the sun {sun[2026]:.0f}%, coal none"],
          "endAt": {"px": 0.97, "py": 0.38},
@@ -168,10 +169,10 @@ def hawaii():
     roof16, roof26 = t["HI_DPV_2016"] / (t["HI_ALL_2016"] + t["HI_DPV_2016"]) * 100, t["HI_DPV_2026"] / (t["HI_ALL_2026"] + t["HI_DPV_2026"]) * 100
     check("hawaii: rooftops 7% (2016) as route 1", roof16, f["HI_roof_pct_2016"], tol=1e-9); check("hawaii: rooftops 16% (2026) as route 1", roof26, f["HI_roof_pct_2026"], tol=1e-9)
     # Reels: the taller plot leaves a wider gap between oil and the rest; the notes are spread down it (rows measured on the final frame)
-    hr["shapes"]["ig"]["notes"] = [hr["notes"][0],
+    hr["shapes"]["ig"]["notes"] = [hr["notes"][0], hr["notes"][1],
                                    {"i": yrs.index(2023), "series": 0, "anchor": "center", "dy": 200, "tone": "ink",
                                     "text": [f"{oil[2023]:.0f}% in 2023,", "the year after coal's last"]},
-                                   dict(hr["notes"][1], py=0.40),
+                                   dict(hr["notes"][2], py=0.40),
                                    {"i": yrs.index(2019), "series": 0, "at": "plot", "px": 0.03, "py": 0.585, "anchor": "left", "tone": "ink",
                                     "text": ["the power made from oil", f"rose {(t['HI_PET_2026'] / t['HI_PET_2016'] - 1) * 100:.1f}% from 2016"]},
                                    {"i": yrs.index(2021), "series": 0, "at": "plot", "px": 0.03, "py": 0.77, "anchor": "left", "tone": "cardinal",
@@ -193,16 +194,17 @@ def hawaii():
          "yMax": 70, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": "%", "series": 0, "words": "of Hawaii's electricity, January\nto September, came"},
          "tickerIn": True,
+         "lead": 2,   # the two oil bars rise first, by 2.5 s (film 83), then coal and the sun from the left
          "notes": [{"i": 0, "series": 0, "text": [f"Hawaii's coal power", f"ended in {last}, and", "oil took its place"], "anchor": "left", "dx": -70, "dy": -88, "tone": "ink"},
-                   {"i": 1, "series": 0, "text": ["none", f"since {last + 1}"], "anchor": "center", "dy": -40, "tone": "ink"},
+                   {"i": 1, "series": 0, "text": ["no coal", "in 2026"], "anchor": "center", "dy": -40, "tone": "ink"},
                    {"i": 2, "series": 0, "text": ["the sun,", f"{sun[2016]:.0f}% to {sun[2026]:.0f}%"], "anchor": "center", "dy": -40, "tone": "cardinal"}],
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.15, tickerScale=1.5)},
          "facts": {"question": "q251", "2016": {"oil": round(oil[2016], 3), "coal": round(coal[2016], 3), "sun": round(sun[2016], 3)},
                    "2026": {"oil": round(oil[2026], 3), "coal": round(coal[2026], 3), "sun": round(sun[2026], 3)}}})
     hb = S.SPECS["hioil_bars"]
     hb["shapes"]["ig"]["notes"] = [dict(hb["notes"][0], dy=-510), dict(hb["notes"][1], dy=-370), hb["notes"][2],
-                                   {"i": 4, "series": 0, "text": ["the power made from oil", f"rose {(t['HI_PET_2026'] / t['HI_PET_2016'] - 1) * 100:.1f}% from 2016"],
-                                    "anchor": "left", "dx": -615, "dy": 470, "tone": "ink"}]   # on the first oil bar, so it comes with the oil bars, placed over coal and the sun
+                                   {"i": 3, "series": 0, "text": ["the power made from oil", f"rose {(t['HI_PET_2026'] / t['HI_PET_2016'] - 1) * 100:.1f}% from 2016"],
+                                    "anchor": "left", "dx": -460, "dy": -148, "tone": "ink"}]   # on the last bar that is not led (oil leads), placed over coal and the sun
 
 
 def main():

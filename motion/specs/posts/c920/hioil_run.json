@@ -67,11 +67,10 @@
     64.607,
     62.285,
     63.516
-   ],
-   "nameI": 2
+   ]
   },
   {
-   "name": "sun",
+   "name": " ",
    "tone": "cardinal",
    "values": [
     5.595,
@@ -87,8 +86,7 @@
     21.913,
     24.769,
     24.613
-   ],
-   "nameI": 12
+   ]
   },
   {
    "name": "coal",
@@ -108,7 +106,7 @@
     0.0,
     0.0
    ],
-   "nameI": 6
+   "nameV": 27
   }
  ],
  "noBand": true,
@@ -124,6 +122,16 @@
    "dx": 12,
    "dy": -50,
    "tone": "ink"
+  },
+  {
+   "i": 1,
+   "series": 1,
+   "text": [
+    "the sun"
+   ],
+   "anchor": "left",
+   "dy": 40,
+   "tone": "cardinal"
   },
   {
    "i": 2,
@@ -172,6 +180,16 @@
      "dx": 12,
      "dy": -50,
      "tone": "ink"
+    },
+    {
+     "i": 1,
+     "series": 1,
+     "text": [
+      "the sun"
+     ],
+     "anchor": "left",
+     "dy": 40,
+     "tone": "cardinal"
     },
     {
      "i": 9,

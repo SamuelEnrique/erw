@@ -69,6 +69,7 @@
   "words": "of Hawaii's electricity, January\nto September, came"
  },
  "tickerIn": true,
+ "lead": 2,
  "notes": [
   {
    "i": 0,
@@ -87,8 +88,8 @@
    "i": 1,
    "series": 0,
    "text": [
-    "none",
-    "since 2023"
+    "no coal",
+    "in 2026"
    ],
    "anchor": "center",
    "dy": -40,
@@ -131,8 +132,8 @@
      "i": 1,
      "series": 0,
      "text": [
-      "none",
-      "since 2023"
+      "no coal",
+      "in 2026"
      ],
      "anchor": "center",
      "dy": -370,
@@ -150,15 +151,15 @@
      "tone": "cardinal"
     },
     {
-     "i": 4,
+     "i": 3,
      "series": 0,
      "text": [
       "the power made from oil",
       "rose 6.5% from 2016"
      ],
      "anchor": "left",
-     "dx": -615,
-     "dy": 470,
+     "dx": -460,
+     "dy": -148,
      "tone": "ink"
     }
    ]
