@@ -194,7 +194,8 @@ def main():
         put("q471", f"areas_{v}", len(ks)); put("q471", f"first_{v}", sum(FC[k][a] for k in ks)); put("q471", f"fifth_{v}", sum(FC[k][b] for k in ks))
         # added after the check before round Y24: each area's own growth, the median; the rise of ERCOT, PJM and MISO (ferc714:58,
         # 119 and 203) as a share of the summed rise
-        put("q471", f"median_area_growth_{v}", statistics.median(FC[k][b] / FC[k][a] * 100 - 100 for k in ks))
+        # (an area whose first year's forecast is 0 has no growth and is left out of the median)
+        put("q471", f"median_area_growth_{v}", statistics.median(FC[k][b] / FC[k][a] * 100 - 100 for k in ks if FC[k][a] > 0))
         big = [k for k in ks if k[1] in ("ferc714:58", "ferc714:119", "ferc714:203")]
         put("q471", f"big3_rise_{v}", sum(FC[k][b] - FC[k][a] for k in big)); put("q471", f"big3_n_{v}", len(big))
 

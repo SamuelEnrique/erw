@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T06:04:06Z",
+ "built": "2026-12-16T06:07:22Z",
  "tables": {
   "eia930_demand_weather": [
    "# Retrieved: 20261215T055950Z (UTC) by warehouse/derived/demand_weather.py",
@@ -1898,9 +1898,11 @@
    "id": "q469",
    "question": "How much battery capacity is waiting to connect to the grid, against solar?",
    "status": "answered",
-   "sentence": "Counting every request's battery part, more batteries than solar on its own: 544 GW of batteries were waiting to connect at the end of 2025, against 397 GW of solar on its own; batteries on their own 385 GW, solar with batteries 504 GW.",
+   "sentence": "Less than solar, but not by much: counting each part of every request, 544 GW of batteries were waiting to connect at the end of 2025, against 773 GW of solar (70% as much); batteries on their own 385 GW, solar on its own 397 GW.",
    "figures": {
     "battery_parts_mw": 544128.1977656098,
+    "solar_parts_mw": 772574.1020234873,
+    "battery_on_solar_parts": 70.43055110706618,
     "mw_all": 1864769.8021490783,
     "n_all": 8513,
     "mw_Battery": 385329.80619320984,
@@ -1912,14 +1914,24 @@
     "mw_Wind": 177763.7903991417,
     "n_Wind": 751,
     "mw_Gas": 240023.853,
-    "n_Gas": 622,
-    "battery_parts_on_solar": 1.3719314154147526
+    "n_Gas": 622
    },
    "spec": [
     [
      "sum",
      "battery_parts_mw",
      "battery_parts"
+    ],
+    [
+     "sum",
+     "solar_parts_mw",
+     "solar_parts"
+    ],
+    [
+     "share",
+     "battery_on_solar_parts",
+     "battery_parts_mw",
+     "solar_parts_mw"
     ],
     [
      "sum",
@@ -1980,18 +1992,12 @@
      "count",
      "n_Gas",
      "Gas"
-    ],
-    [
-     "ratio",
-     "battery_parts_on_solar",
-     "battery_parts_mw",
-     "mw_Solar"
     ]
    ],
    "tables": [
     "lbnl_interconnection_queue"
    ],
-   "careful": "Berkeley Lab's Queued Up data file, 2026 edition (requests through 2025): requests still active, their capacity (MW) by Berkeley Lab's type; and the battery MW of every active request, counted from each of its parts (a solar and battery request's battery part counts). A request in the queue is not a plant: most are withdrawn.",
+   "careful": "Berkeley Lab's Queued Up data file, 2026 edition (requests through 2025): requests still active, their capacity (MW) by Berkeley Lab's type; and the battery MW of every active request, counted from each of its parts (a solar and battery request's battery part counts), beside the solar parts counted the same way. A request in the queue is not a plant: most are withdrawn.",
    "note": ""
   },
   {
@@ -2177,7 +2183,7 @@
    "id": "q471",
    "question": "How much do the utilities themselves forecast their summer peak to grow by 2030?",
    "status": "answered",
-   "sentence": "Much more than five years ago: in their 2025 filings, 86 planning areas forecast their summer peaks to grow 18% from 2026 to 2030 (summed, 872 GW to 1,025 GW); in their 2020 filings, 95 areas forecast 2.6% from 2021 to 2025.",
+   "sentence": "Much more than five years ago: in their 2025 filings, 86 planning areas forecast their summer peaks to grow 18% from 2026 to 2030 (summed, 872 GW to 1,025 GW); in their 2020 filings, 95 areas forecast 2.6% from 2021 to 2025. ERCOT, PJM and MISO make 59% of the new rise; the median area forecasts 4.9%, against 2.3%.",
    "figures": {
     "areas_2026": 86,
     "first_2026": 871818.4569661365,
@@ -2186,7 +2192,14 @@
     "areas_2021": 95,
     "first_2021": 827673.0,
     "fifth_2021": 849425.0,
-    "growth_2021": 2.6280910456182527
+    "growth_2021": 2.6280910456182527,
+    "median_area_growth_2026": 4.856364029386903,
+    "big3_rise_2026": 90140.09999999999,
+    "big3_n_2026": 3,
+    "median_area_growth_2021": 2.305719947613561,
+    "big3_rise_2021": 9385.0,
+    "big3_n_2021": 3,
+    "big3_share_2026": 58.97439744780457
    },
    "spec": [
     [
@@ -2323,7 +2336,8 @@
     "capex_change": 68.33587470869982,
     "capex_top_2025": 14024000000.0,
     "capex_top_2025_label": "Duke Energy CORP, filed 2026-02-26",
-    "top5_2025": 57985000000.0
+    "top5_2025": 57985000000.0,
+    "entergy_2020": 247121000.0
    },
    "spec": [
     [
@@ -2367,7 +2381,7 @@
     "equity_universe",
     "equity_fundamentals_quarterly"
    ],
-   "careful": "SEC EDGAR, the ERW's universe of exchange-listed energy companies: those with SIC 4911 (electric services) or 4931 (electric and other services combined), their capital spending (payments to acquire property, plant and equipment) for the year to 31 December 2025 and 2020, the latest filing of each; only the companies that report both years. SIC 4911 holds independent producers beside regulated utilities; a company whose year ends on another day is left out.",
+   "careful": "SEC EDGAR, the ERW's universe of exchange-listed energy companies: those with SIC 4911 (electric services) or 4931 (electric and other services combined), their capital spending (payments to acquire property, plant and equipment) for the year to 31 December 2025 and 2020, the latest filing of each; only the companies that report both years. SIC 4911 holds independent producers beside regulated utilities; a company whose year ends on another day is left out. Checked before round Y24: Entergy's 2020 figure in its latest filing ($0.25 billion) is tagged as payments to acquire productive assets, not property, plant and equipment, so the latest filing of each year can mix two concepts; the sum is not fit to post.",
    "note": ""
   },
   {

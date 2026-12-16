@@ -1,5 +1,5 @@
 # Chain 920, q463: How many of the country's gas power plants can switch to oil when gas runs short?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:04:05Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:07:21Z
 # Careful: EIA-860, data year 2025, the multifuel schedule: operating generators whose first fuel is natural gas, their nameplate MW, those that report they can switch between oil and gas, and of those the ones that switch from gas to oil within an hour; New England's (CT, MA, ME, NH, RI, VT). Refused in part: the schedule holds only generators that report more than one fuel, so it is not set against every gas plant. 'Can switch' is the owner's report; the oil on site (storage limits) and air permits can stop it.
 # eia860_multifuel_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_multifuel_generators: Source: eia:eia860:multifuel U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_5_Multifuel_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/

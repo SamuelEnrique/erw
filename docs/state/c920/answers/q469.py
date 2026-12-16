@@ -6,8 +6,8 @@ Usage: python q469.py [q469.csv]
 """
 import csv, os, sys
 
-SPEC = [["sum", "battery_parts_mw", "battery_parts"], ["sum", "mw_all", "all"], ["count", "n_all", "all"], ["sum", "mw_Battery", "Battery"], ["count", "n_Battery", "Battery"], ["sum", "mw_Solar", "Solar"], ["count", "n_Solar", "Solar"], ["sum", "mw_Solar+Battery", "Solar+Battery"], ["count", "n_Solar+Battery", "Solar+Battery"], ["sum", "mw_Wind", "Wind"], ["count", "n_Wind", "Wind"], ["sum", "mw_Gas", "Gas"], ["count", "n_Gas", "Gas"], ["ratio", "battery_parts_on_solar", "battery_parts_mw", "mw_Solar"]]
-EXPECTED = {"battery_parts_mw": 544128.1977656098, "mw_all": 1864769.8021490783, "n_all": 8513.0, "mw_Battery": 385329.80619320984, "n_Battery": 2078.0, "mw_Solar": 396614.7226106874, "n_Solar": 2742.0, "mw_Solar+Battery": 503794.2432052, "n_Solar+Battery": 1716.0, "mw_Wind": 177763.7903991417, "n_Wind": 751.0, "mw_Gas": 240023.853, "n_Gas": 622.0, "battery_parts_on_solar": 1.3719314154147526}
+SPEC = [["sum", "battery_parts_mw", "battery_parts"], ["sum", "solar_parts_mw", "solar_parts"], ["share", "battery_on_solar_parts", "battery_parts_mw", "solar_parts_mw"], ["sum", "mw_all", "all"], ["count", "n_all", "all"], ["sum", "mw_Battery", "Battery"], ["count", "n_Battery", "Battery"], ["sum", "mw_Solar", "Solar"], ["count", "n_Solar", "Solar"], ["sum", "mw_Solar+Battery", "Solar+Battery"], ["count", "n_Solar+Battery", "Solar+Battery"], ["sum", "mw_Wind", "Wind"], ["count", "n_Wind", "Wind"], ["sum", "mw_Gas", "Gas"], ["count", "n_Gas", "Gas"]]
+EXPECTED = {"battery_parts_mw": 544128.1977656098, "solar_parts_mw": 772574.1020234873, "battery_on_solar_parts": 70.43055110706618, "mw_all": 1864769.8021490783, "n_all": 8513.0, "mw_Battery": 385329.80619320984, "n_Battery": 2078.0, "mw_Solar": 396614.7226106874, "n_Solar": 2742.0, "mw_Solar+Battery": 503794.2432052, "n_Solar+Battery": 1716.0, "mw_Wind": 177763.7903991417, "n_Wind": 751.0, "mw_Gas": 240023.853, "n_Gas": 622.0}
 
 
 def rows(path):

@@ -1,5 +1,5 @@
 # Chain 920, q478: How much of the country's new solar follows the sun across the sky, against ten years ago?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:04:06Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:07:22Z
 # Careful: EIA-860, data year 2025, the solar schedule: generators operating at the end of 2025, by the year they began operating (2015, 2020, 2025), their nameplate MW (AC), and the MW that report single-axis or dual-axis tracking. Generators that began in 2015 and have since retired are not in the operating sheet. Utility-scale only (1 MW and up).
 # eia860_solar_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_solar_generators: Source: eia:eia860:solar U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_3_Solar_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/

@@ -282,18 +282,18 @@ def main():
         if r.type_clean in ("Battery", "Solar", "Solar+Battery", "Wind", "Gas"):
             rows.append(row(T9, r.entity_id, "capacity_mw", "", cap, r.type_clean, f"{r.type_clean}, {r.region}"))
         for i in (1, 2, 3):
-            if getattr(r, f"type_{i}") == "Battery" and not pd.isna(getattr(r, f"mw_{i}")):
-                rows.append(row(T9, r.entity_id, f"mw_{i}", "", getattr(r, f"mw_{i}"), "battery_parts", f"part {i} of a {r.type_clean} request"))
-    spec = [["sum", "battery_parts_mw", "battery_parts"]]
+            if getattr(r, f"type_{i}") in ("Battery", "Solar") and not pd.isna(getattr(r, f"mw_{i}")):
+                rows.append(row(T9, r.entity_id, f"mw_{i}", "", getattr(r, f"mw_{i}"), getattr(r, f"type_{i}").lower() + "_parts", f"part {i} of a {r.type_clean} request"))
+    spec = [["sum", "battery_parts_mw", "battery_parts"], ["sum", "solar_parts_mw", "solar_parts"], ["share", "battery_on_solar_parts", "battery_parts_mw", "solar_parts_mw"]]
     for k in ("all", "Battery", "Solar", "Solar+Battery", "Wind", "Gas"):
         spec += [["sum", f"mw_{k}", k], ["count", f"n_{k}", k]]
-    spec += [["ratio", "battery_parts_on_solar", "battery_parts_mw", "mw_Solar"]]
     f = answer("q469", "How much battery capacity is waiting to connect to the grid, against solar?", "", spec, rows, [T9],
                "Berkeley Lab's Queued Up data file, 2026 edition (requests through 2025): requests still active, their capacity (MW) by Berkeley Lab's type; and the battery MW of "
-               "every active request, counted from each of its parts (a solar and battery request's battery part counts). A request in the queue is not a plant: most are withdrawn.")
-    assert f["mw_Battery"] < f["mw_Solar"] < f["battery_parts_mw"]
-    A["q469"]["sentence"] = (f"Counting every request's battery part, more batteries than solar on its own: {f['battery_parts_mw'] / 1e3:,.0f} GW of batteries were waiting to connect at the end of 2025, "
-                             f"against {f['mw_Solar'] / 1e3:,.0f} GW of solar on its own; batteries on their own {f['mw_Battery'] / 1e3:,.0f} GW, solar with batteries {f['mw_Solar+Battery'] / 1e3:,.0f} GW.")
+               "every active request, counted from each of its parts (a solar and battery request's battery part counts), beside the solar parts counted the same way. A request in the "
+               "queue is not a plant: most are withdrawn.")
+    assert f["battery_parts_mw"] < f["solar_parts_mw"]
+    A["q469"]["sentence"] = (f"Less than solar, but not by much: counting each part of every request, {f['battery_parts_mw'] / 1e3:,.0f} GW of batteries were waiting to connect at the end of 2025, "
+                             f"against {f['solar_parts_mw'] / 1e3:,.0f} GW of solar ({f['battery_on_solar_parts']:.0f}% as much); batteries on their own {f['mw_Battery'] / 1e3:,.0f} GW, solar on its own {f['mw_Solar'] / 1e3:,.0f} GW.")
 
     # ---------------- q470: agreements signed
     rows = []
@@ -323,7 +323,7 @@ def main():
     T11 = "ferc714_planning_area_forecasts"
     fp = read(T11, usecols=["entity", "variable", "ts_utc", "value", "vintage"])
     fp = fp[(fp.variable == "summer_peak_forecast_mw") & fp.vintage.str[:10].isin(["2026-06-01", "2021-06-01"]) & fp.value.notna()]
-    rows = []; spec = []
+    rows = []; spec = []; g71 = {}
     for v, a, b in (("2026", "2026", "2030"), ("2021", "2021", "2025")):
         x = fp[fp.vintage.str[:4] == v]
         ok = set(x[x.ts_utc.str[:4] == a].entity) & set(x[x.ts_utc.str[:4] == b].entity)
@@ -331,13 +331,21 @@ def main():
             k = "first" if r.ts_utc[:4] == a else "fifth"
             rows.append(row(T11, r.entity, r.variable, r.ts_utc, r.value, f"{k}_{v}", f"filed {r.vintage[:10]}, forecast for {r.ts_utc[:4]}"))
         spec += [["count", f"areas_{v}", f"first_{v}"], ["sum", f"first_{v}", f"first_{v}"], ["sum", f"fifth_{v}", f"fifth_{v}"], ["pct", f"growth_{v}", f"fifth_{v}", f"first_{v}"]]
+        xa = x[x.entity.isin(ok)]
+        wa = xa[xa.ts_utc.str[:4].isin([a, b])].assign(yr=xa.ts_utc.str[:4]).pivot(index="entity", columns="yr", values="value")
+        g71[f"median_area_growth_{v}"] = float(((wa[b] / wa[a]) * 100 - 100)[wa[a] > 0].median())
+        b3 = wa.loc[[e for e in ("ferc714:58", "ferc714:119", "ferc714:203") if e in wa.index]]
+        g71[f"big3_rise_{v}"] = float((b3[b] - b3[a]).sum()); g71[f"big3_n_{v}"] = len(b3)
     f = answer("q471", "How much do the utilities themselves forecast their summer peak to grow by 2030?", "", spec, rows, [T11],
                "FERC Form 714, Part 3, Schedule 2, as PUDL publishes it: each planning area's own ten-year forecast of its summer peak (MW). The newest filing (due 1 June 2026, report "
                "year 2025): the areas that forecast both 2026 and 2030; the filing five years before (due 1 June 2021): those that forecast both 2021 and 2025. Each area's own peak is "
                "summed: areas peak at different hours, so the sum is not the country's peak.")
     assert f["growth_2026"] > 3 * f["growth_2021"]
+    g = A["q471"]["figures"]; g.update(g71)
+    g["big3_share_2026"] = g["big3_rise_2026"] / (f["fifth_2026"] - f["first_2026"]) * 100
     A["q471"]["sentence"] = (f"Much more than five years ago: in their 2025 filings, {f['areas_2026']:.0f} planning areas forecast their summer peaks to grow {f['growth_2026']:.0f}% from 2026 to 2030 "
-                             f"(summed, {f['first_2026'] / 1e3:,.0f} GW to {f['fifth_2026'] / 1e3:,.0f} GW); in their 2020 filings, {f['areas_2021']:.0f} areas forecast {f['growth_2021']:.1f}% from 2021 to 2025.")
+                             f"(summed, {f['first_2026'] / 1e3:,.0f} GW to {f['fifth_2026'] / 1e3:,.0f} GW); in their 2020 filings, {f['areas_2021']:.0f} areas forecast {f['growth_2021']:.1f}% from 2021 to 2025. "
+                             f"ERCOT, PJM and MISO make {g['big3_share_2026']:.0f}% of the new rise; the median area forecasts {g['median_area_growth_2026']:.1f}%, against {g['median_area_growth_2021']:.1f}%.")
 
     # ---------------- q472: the hosting firms' revenue
     T12 = "census_qss_utilities_hosting_quarterly"
@@ -375,6 +383,9 @@ def main():
                "years. SIC 4911 holds independent producers beside regulated utilities; a company whose year ends on another day is left out.")
     g = A["q473"]["figures"]
     g["top5_2025"] = float(eq[eq.entity.isin(both) & (eq.ts_utc.str[:4] == "2025")].value.nlargest(5).sum())
+    g["entergy_2020"] = float(eq[(eq.entity == "sec:0000065984") & (eq.ts_utc.str[:4] == "2020")].value.iloc[0])
+    A["q473"]["careful"] = A["q473"]["careful"] + (f" Checked before round Y24: Entergy's 2020 figure in its latest filing (${g['entergy_2020'] / 1e9:.2f} billion) is tagged as payments to "
+                                                     "acquire productive assets, not property, plant and equipment, so the latest filing of each year can mix two concepts; the sum is not fit to post.")
     A["q473"]["sentence"] = (f"The {f['companies_both']:.0f} listed electric companies that report both years spent ${f['capex_2025'] / 1e9:.0f} billion on plant and equipment in 2025, "
                              f"against ${f['capex_2020'] / 1e9:.0f} billion in 2020 ({f['capex_change']:+.0f}%); the five largest ${g['top5_2025'] / 1e9:.0f} billion.")
 

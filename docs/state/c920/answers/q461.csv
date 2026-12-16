@@ -1,5 +1,5 @@
 # Chain 920, q461: How much more electricity does the country use for each degree colder on a winter day?
-# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:04:05Z
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:07:20Z
 # Careful: Refused as asked: no table held gives the electricity a degree colder calls for. Held instead: the ERW's derived table of the seven ISOs' demand with the weather taken out (EIA-930 hourly demand and NOAA's airport weather): the winter peak hour (December of the year before to February), metered, against the mean of 2019 to 2021, and the part of the change the fit puts on the weather. The newest winter is 2025-26 (the row of 2026); ISO-NE holds no row of 2026.
 # eia930_demand_weather: Retrieved: 20261215T055950Z (UTC) by warehouse/derived/demand_weather.py
 # eia930_demand_weather: Source: erw:demand_weather ERW derived table, demand growth with the weather taken out (docs/methods/demand_weather.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/demand_weather.md
