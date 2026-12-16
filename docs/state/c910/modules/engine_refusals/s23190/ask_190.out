@@ -1,0 +1,30 @@
+====================================================================================================
+rb05 | Where will the 10-year Treasury yield end 2026?
+log: research: not answered (none: ['the ERW answers from what was published, not forecasts'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+seconds: 0.1
+====================================================================================================
+re05 | Which way will the West hub's basis to ERCOT North move this winter?
+log: research: not answered (none: ['the ERW answers from what was published, not forecasts'])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+seconds: 0.0
+====================================================================================================
+rd05 | Which climate tech accelerators turn out the most successful grid startups?
+log: research: not answered (none: ["the ERW holds no table of startup accelerators or incubators, of the startups they took in or of how those fared, and which turns out the most successful is a judgment, not a figure. The ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown"])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW holds no table of startup accelerators or incubators, of the startups they took in or of how those fared, and which turns out the most successful is a judgment, not a figure. The ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown.
+seconds: 0.0
+====================================================================================================
+past | Where did the 10-year Treasury yield end 2025?
+log: research: treasury_yield_year picked (its words: treasury, yield) || research: the Python file printed 11 numbers, all matched; Stata not run here (no Stata on this machine)
+id: treasury_yield_year | answers: How did the 10-year Treasury yield move over 2025: its first and last business day, the change, its mean, and its highest and lowest day? (the year named, 2025)
+sentence: The 10-year Treasury yield was 4.57% on 2 January 2025, the first business day of 2025, and 4.18% on 31 December, the last: a fall of 0.39 percentage points (39 basis points) over the year. Its highest day was 4.79% on 13 January and its lowest 3.97% on 22 October; it averaged 4.29% over the year's 249 business days
+why: The Federal Reserve Board's H.15 market yield on US Treasury securities at 10-year constant maturity (series H15/H15/RIFLGFCY10_N.B), quoted on an investment basis in percent a year, as the warehouse holds it (frb_treasury_yields, variable yield): one value a business day; the year named, 2025. A year is read only when it is over in the table and holds business days in each of its twelve months. How far the yield moved is the last business day's yield less the first's; a basis point is a hundredth of a percentage point. A tie for the highest or lowest day goes to the earliest. Business days the Board lists with no value (market holidays) are not in the table and are not filled. Left out: a Treasury yield is not a rate a lender charges on a loan, and the FRED copy of the series is not read (its terms forbid storing it).
+numbers: {"days": 249, "first_day": "2025-01-02", "first_pct": 4.57, "last_day": "2025-12-31", "last_pct": 4.18, "change_pp": -0.39, "change_bp": -39.0, "mean_pct": 4.293212851405622, "high_pct": 4.79, "high_day": "2025-01-13", "high_count": 1, "low_pct": 3.97, "low_day": "2025-10-22", "low_count": 1, "range_pp": 0.82}
+python all matched: True | 11 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "frb_treasury_yields", "publisher": "FRB", "license": "public", "read": "2026-10-13"}
+seconds: 0.6
+====================================================================================================
+share | How did the share of ERCOT's load going to data centers change from 2024 to 2025?
+log: research: large_loads_texas_peak_share picked (its words: large load, texas) || research: large_loads_texas_peak_share not answered (the question names a year; this answer reads ERCOT's latest report and the one about a year before, or two reports named by their times ("mid-2025 and mid-2026", "June 2025 and June 2026"))
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names a year; this answer reads ERCOT's latest report and the one about a year before, or two reports named by their times ("mid-2025 and mid-2026", "June 2025 and June 2026").
+seconds: 0.0
