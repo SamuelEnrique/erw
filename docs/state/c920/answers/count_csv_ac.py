@@ -35,8 +35,11 @@ def main():
         a, item = r["entity"].split(":")[1:]
         if item in ("consumption_domestic", "meters_domestic") and r["ts_utc"][:4] in ("2024", "2015"):
             d[(a, item, r["ts_utc"][:4])] = float(r["value"])
+    # amended before route 1 (first run): from 2015 DESNZ gives Scotland and Great Britain only with the unallocated consumption
+    # (and its meters) included, as the table's header says; those rows are taken for them, under the plain names
+    ALIAS = {"scotland": "scotland_inc_unallocated", "great_britain": "great_britain_inc_unallocated"}
     for y in ("2024", "2015"):
-        per = {a: 1000 * d[(a, "consumption_domestic", y)] / d[(a, "meters_domestic", y)] for a in REG + ["great_britain"]}
+        per = {a: 1000 * d[(ALIAS.get(a, a), "consumption_domestic", y)] / d[(ALIAS.get(a, a), "meters_domestic", y)] for a in REG + ["great_britain"]}
         for a, v in per.items():
             put("q521", f"kwh_per_home_{a}_{y}", v)
         top = max(REG, key=per.get); low = min(REG, key=per.get)
@@ -179,13 +182,19 @@ def main():
 
     # q532: refused in part: EIA-860's owner file lists only generators owned jointly or by others than the operator. Held: those
     # generators, their owners' rows and the MW the rows give
-    gens = set(); own = collections.defaultdict(float); n_ = 0
+    # amended before route 1 (first run): the owner file gives no MW (capacity_mw is empty), only each owner's fraction; counted
+    # instead: generators, owners' rows and owners, generators in operation (x_eia_status OP), the owner named on the most rows, and
+    # the operating generators in which no owner carries the operator's own name
+    gens = set(); opg = set(); own = collections.Counter(); n_ = 0; selfown = set()
     for r in rows("eia860_generator_owners"):
-        gens.add((r["x_plant_code"], r["x_generator_id"])); n_ += 1
-        if r["capacity_mw"] != "":
-            own[r["name"]] += float(r["capacity_mw"])
+        g = (r["x_plant_code"], r["x_generator_id"]); gens.add(g); n_ += 1; own[r["name"]] += 1
+        if r["x_eia_status"] == "OP":
+            opg.add(g)
+            if r["name"].strip().lower() == r["operator"].strip().lower():
+                selfown.add(g)
     put("q532", "generators", float(len(gens))); put("q532", "owner_rows", float(n_)); put("q532", "owners", float(len(own)))
-    put("q532", "mw_total", sum(own.values())); top = max(own, key=own.get); put("q532", "top_owner_mw", own[top]); print("q532 top", top)
+    put("q532", "generators_operating", float(len(opg))); put("q532", "operating_no_operator_owner", float(len(opg - selfown)))
+    top = max(own, key=own.get); put("q532", "top_owner_rows", float(own[top])); print("q532 top", top, own.most_common(4))
 
     # q533: ERCOT's transmission projects (TPIT): by ERCOT's status; new circuit miles of projects not yet in service and not
     # cancelled (status future or planned), and of those 345 kV and above. The cost is not held
@@ -278,7 +287,13 @@ def main():
         e = r["entity"]
         if e.startswith("mecs:us_") and len(e.split("_")[1]) == 3 and r["variable"] == "fuel_total" and r["value"] != "":
             mf[e.split("_")[1]] = float(r["value"])
+    # amended before route 1: the table's own all-manufacturing row (mecs:us_total) is the denominator said; the sum of the
+    # three-digit industries is kept beside it, not said
+    tot_ = [float(r["value"]) for r in rows("eia_mecs_manufacturing") if r["entity"] == "mecs:us_total" and r["variable"] == "fuel_total"]
+    assert len(tot_) == 1
+    put("q540", "all_manufacturing_tbtu", tot_[0])
     s3 = sum(mf.values()); top = max(mf, key=mf.get)
+    put("q540", "top_share_of_all_pct", 100 * mf[top] / tot_[0])
     put("q540", "sum_3digit_tbtu", s3); put("q540", "top_tbtu", mf[top]); put("q540", "top_share_pct", 100 * mf[top] / s3)
     for k in ("324", "325", "322", "331", "311"):
         put("q540", f"tbtu_{k}", mf.get(k, 0.0))
