@@ -1,0 +1,63 @@
+# Chain 920, q641: How much jet fuel do the country's tanks hold going into the holiday flights, against last year?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Careful: Refused as asked: EIA's monthly stocks table in the warehouse holds gasoline, distillate, propane and residual fuel oil, not jet fuel. Held: total gasoline (MGTSTUS1) and distillate (MDISTUS1) at the end of July 2026, the newest month held, against July 2025, and every July from 2001, the first held.
+# eia_petroleum_stocks_monthly: Retrieved: 20261021T231729Z (UTC) by warehouse/connectors/eia_petroleum_stocks.py; 0 requests of 19
+# eia_petroleum_stocks_monthly: Source: eia:petroleum/stoc/ts U.S. Energy Information Administration, Petroleum Supply Monthly, product stocks (API v2, route petroleum/stoc/ts), https://www.eia.gov/petroleum/supply/monthly/
+# eia_petroleum_stocks_monthly: File holds 18247 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2001-07-01T00:00:00Z,125176.0,djul,2001
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2001-07-01T00:00:00Z,208530.0,gjul,2001
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2002-07-01T00:00:00Z,133795.0,djul,2002
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2002-07-01T00:00:00Z,214511.0,gjul,2002
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2003-07-01T00:00:00Z,118045.0,djul,2003
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2003-07-01T00:00:00Z,201541.0,gjul,2003
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2004-07-01T00:00:00Z,121875.0,djul,2004
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2004-07-01T00:00:00Z,211427.0,gjul,2004
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2005-07-01T00:00:00Z,133255.0,djul,2005
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2005-07-01T00:00:00Z,206858.0,gjul,2005
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2006-07-01T00:00:00Z,137506.0,djul,2006
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2006-07-01T00:00:00Z,208864.0,gjul,2006
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2007-07-01T00:00:00Z,130297.0,djul,2007
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2007-07-01T00:00:00Z,205097.0,gjul,2007
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2008-07-01T00:00:00Z,130906.0,djul,2008
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2008-07-01T00:00:00Z,206679.0,gjul,2008
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2009-07-01T00:00:00Z,165940.0,djul,2009
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2009-07-01T00:00:00Z,212496.0,gjul,2009
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2010-07-01T00:00:00Z,166628.0,djul,2010
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2010-07-01T00:00:00Z,219987.0,gjul,2010
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2011-07-01T00:00:00Z,154455.0,djul,2011
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2011-07-01T00:00:00Z,215221.0,gjul,2011
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2012-07-01T00:00:00Z,126454.0,djul,2012
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2012-07-01T00:00:00Z,209582.0,gjul,2012
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2013-07-01T00:00:00Z,126020.0,djul,2013
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2013-07-01T00:00:00Z,222356.0,gjul,2013
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2014-07-01T00:00:00Z,125457.0,djul,2014
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2014-07-01T00:00:00Z,217561.0,gjul,2014
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2015-07-01T00:00:00Z,142053.0,djul,2015
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2015-07-01T00:00:00Z,217719.0,gjul,2015
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2016-07-01T00:00:00Z,156507.0,djul,2016
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2016-07-01T00:00:00Z,240932.0,gjul,2016
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2017-07-01T00:00:00Z,151494.0,djul,2017
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2017-07-01T00:00:00Z,232859.0,gjul,2017
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2018-07-01T00:00:00Z,127215.0,djul,2018
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2018-07-01T00:00:00Z,234293.0,gjul,2018
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2019-07-01T00:00:00Z,137674.0,djul,2019
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2019-07-01T00:00:00Z,235434.0,gjul,2019
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2020-07-01T00:00:00Z,178800.0,djul,2020
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2020-07-01T00:00:00Z,250360.0,gjul,2020
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2021-07-01T00:00:00Z,142139.0,djul,2021
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2021-07-01T00:00:00Z,230765.0,gjul,2021
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2022-07-01T00:00:00Z,112591.0,djul,2022
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2022-07-01T00:00:00Z,225133.0,gjul,2022
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2023-07-01T00:00:00Z,119786.0,djul,2023
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2023-07-01T00:00:00Z,220875.0,gjul,2023
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2024-07-01T00:00:00Z,129877.0,djul,2024
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2024-07-01T00:00:00Z,224380.0,gjul,2024
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2025-07-01T00:00:00Z,113157.0,djul,2025
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2025-07-01T00:00:00Z,113157.0,d25,2025
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2025-07-01T00:00:00Z,229626.0,gjul,2025
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2025-07-01T00:00:00Z,229626.0,g25,2025
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2026-07-01T00:00:00Z,108797.0,djul,2026
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MDISTUS1,ending_stocks,2026-07-01T00:00:00Z,108797.0,d26,2026
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2026-07-01T00:00:00Z,214632.0,gjul,2026
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2026-07-01T00:00:00Z,214632.0,g26,2026
