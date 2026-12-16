@@ -92,6 +92,8 @@ def main():
     # ---------------- q1021
     T = "usbr_mead_powell_daily"
     d = read(T, usecols=["entity", "variable", "ts_utc", "value"])
+    al = d[(d.entity == "usbr_hydrodata:921") & (d.variable == "pool_elevation") & d.value.notna() & (d.ts_utc >= "1938")].copy()
+    al["dd"] = al.ts_utc.str[:10]; al = al.drop_duplicates("dd", keep="last").set_index("dd").value.astype(float)
     d = d[(d.entity == "usbr_hydrodata:921") & (d.ts_utc.str[5:10] == "10-22") & d.value.notna()].copy(); d["y"] = d.ts_utc.str[:4]
     e = d[d.variable == "pool_elevation"].drop_duplicates("y", keep="last").set_index("y").value.astype(float).to_dict()
     s = d[d.variable == "storage"].drop_duplicates("y", keep="last").set_index("y").value.astype(float).to_dict()
@@ -106,6 +108,11 @@ def main():
     set_("q1021", f, "years_lower", ",".join(sorted(y for y in e if e[y] < e["2026"])))
     set_("q1021", f, "storage_af_2026", s["2026"]); set_("q1021", f, "storage_af_2025", s["2025"]); set_("q1021", f, "storage_change_pct", pc(s["2026"], s["2025"]))
     set_("q1021", f, "ft_below_2000", e["2000"] - e["2026"])
+    lo_d = min(al.index, key=lambda k: (al[k], k)); set_("q1021", f, "alldays_min_ft", float(al[lo_d])); set_("q1021", f, "alldays_min_date", lo_d)
+    pre = al[al.index < "2026"]; pd_ = min(pre.index, key=lambda k: (pre[k], k)); set_("q1021", f, "pre2026_min_ft", float(pre[pd_])); set_("q1021", f, "pre2026_min_date", pd_)
+    below = sorted(k for k in al.index if k >= "2026" and al[k] < pre[pd_])
+    set_("q1021", f, "days_2026_below_pre2026_min", len(below)); set_("q1021", f, "first_day_below_pre2026_min", below[0]); set_("q1021", f, "ft_below_pre2026_min", float(pre[pd_] - al[lo_d]))
+    rows.append(row(T, "usbr_hydrodata:921", "pool_elevation", f"{pd_}T00:00:00Z", float(pre[pd_]), "the lowest day from 1938 to 2025 (feet)", "Lake Mead"))
     A["q1021"]["sentence"] = (f"On 22 October 2026 Lake Mead stood at {f['ft_2026']:,.1f} feet, {abs(f['change_ft']):.1f} feet lower than a year before and lower than on that day "
                               f"in any of the {f['years']} years held but 1935 and 1936, as the lake was first filling; it held {abs(f['storage_change_pct']):.0f}% less water than in 2025.")
     assert f["years_lower"] == "1935,1936"
@@ -382,6 +389,13 @@ def main():
     set_("q1034", f, "last_month", m.index.max()); set_("q1034", f, "rank_2026", rank(s, "2026")[0]); set_("q1034", f, "max_year", rank(s, "2026")[1]); set_("q1034", f, "change_pct", pc(s["2026"], s["2025"]))
     set_("q1034", f, "bcf_d_2026", s["2026"] / 61 / 1e3); set_("q1034", f, "jul_2026_mmcf", float(m["2026-07"]))
     J = {y: float(m[f"{y}-07"]) for y in s}; set_("q1034", f, "jul_rank_2026", rank(J, "2026")[0]); set_("q1034", f, "jul_max_year", rank(J, "2026")[1])
+    M = {k: float(v) for k, v in m.items()}
+    set_("q1034", f, "months_held", len(M)); set_("q1034", f, "first_month", min(M)); set_("q1034", f, "jul_2026_rank_all_months", rank(M, "2026-07")[0])
+    o = sorted((k for k in M if k != "2026-07"), key=lambda k: (-M[k], k)); set_("q1034", f, "next_month", o[0]); set_("q1034", f, "next_month_mmcf", M[o[0]])
+    set_("q1034", f, "jul_2026_vs_next_pct", pc(M["2026-07"], M[o[0]])); set_("q1034", f, "jul_2026_bcf_d", M["2026-07"] / 31 / 1e3); set_("q1034", f, "jul_2025_mmcf", M["2025-07"])
+    set_("q1034", f, "jul_2026_vs_2025_pct", pc(M["2026-07"], M["2025-07"])); set_("q1034", f, "jul_2001_mmcf", M["2001-07"]); set_("q1034", f, "jul_2026_vs_2001_pct", pc(M["2026-07"], M["2001-07"]))
+    for k in ("2001-07", "2024-07", "2025-07", "2026-07"):
+        rows.append(row(T, "gas_balance:US", "power_burn", f"{k}-01T00:00:00Z", M[k], "the month (MMcf)", k))
     A["q1034"]["sentence"] = (f"In part (June and July, the months held): America's power plants burned {f['bcf_d_2026']:.1f} billion cubic feet of gas a day in June and July 2026, "
                               f"{f['change_pct']:.1f}% more than in 2025 and second only to 2024; July 2026, {f['jul_2026_mmcf'] / 1e6:.2f} trillion cubic feet, was the most of any July held.")
     assert f["max_year"] == "2024" and f["jul_max_year"] == "2026"

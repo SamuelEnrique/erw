@@ -1,5 +1,5 @@
 # Chain 920, q1037: How much jet fuel did the European Union use from January to September 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T22:57:38Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:00:35Z
 # Careful: In part: Eurostat's gross inland deliveries observed of kerosene-type jet fuel (without its biofuel part) in the EU27 (tonnes), January to June, the newest month the EU total holds, of each year from 2016.
 # eurostat_oil_monthly: Retrieved: 20261024T092323Z (UTC) by warehouse/connectors/eurostat_oil_monthly.py; the extract retrieved 2026-10-24T08:51:54Z; Eurostat's last update 23/10/26 23:00:00
 # eurostat_oil_monthly: Source: eurostat:nrg_cb_oilm Eurostat, Supply and transformation of oil and petroleum products - monthly data (nrg_cb_oilm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_oilm/default/table

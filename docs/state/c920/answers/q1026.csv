@@ -1,5 +1,5 @@
 # Chain 920, q1026: In EIA's list of generator owners of October 2026, which company owns the most generating capacity, and how much?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T22:57:38Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:00:35Z
 # Careful: In part: EIA-860's ownership sheet (2025) lists only generators not wholly owned by their operator, so this ranks owners of shared and third-party-owned generators; capacity is each operating generator's nameplate (EIA-860M) times the share owned.
 # eia860_generator_owners: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_generator_owners: Source: eia:eia860:owner U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 4___Owner_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/

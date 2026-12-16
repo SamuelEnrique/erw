@@ -1,5 +1,5 @@
 # Chain 920, q1027: In the NRC's list of power reactors of October 2026, which reactor's operating licence ends soonest, and how many end before 2035?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T22:57:38Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:00:35Z
 # Careful: In part: the NRC's list of operating power reactors (retrieved 23 October 2026), each licence's expiry as the list gives it.
 # nrc_power_reactors: Retrieved: 20261023T095524Z (UTC) by warehouse/connectors/nrc_reactors.py; the list retrieved 2026-10-23T09:53:52Z, the datasets 2026-10-23T09:52:19Z (last modified 2025-09-02T06:36:30Z and 2025-09-02T06:28:09Z)
 # nrc_power_reactors: Source: nrc:power_reactors U.S. Nuclear Regulatory Commission, List of Power Reactor Units and the operating and decommissioning reactors datasets, https://www.nrc.gov/reactors/operating/list-power-reactor-units.html

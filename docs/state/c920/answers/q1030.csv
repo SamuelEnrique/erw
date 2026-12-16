@@ -1,5 +1,5 @@
 # Chain 920, q1030: How many landfill gas projects started in 2025, against each year held, in EPA's list of October 2026?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T22:57:38Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:00:35Z
 # Careful: In part: EPA's LMOP file was last modified in September 2024, so a project dated 2025 or later is one planned then; projects by the year each started (or was to start), each project once.
 # epa_lmop_landfill_projects: Retrieved: 20261023T231339Z (UTC) by warehouse/connectors/epa_lmop.py; the file retrieved 2026-10-23T23:11:19Z, last modified 2024-09-20T16:32:56Z
 # epa_lmop_landfill_projects: Source: epa:lmop U.S. Environmental Protection Agency, Landfill Methane Outreach Program (LMOP) Database, composite data file, https://www.epa.gov/lmop/lmop-landfill-and-project-database

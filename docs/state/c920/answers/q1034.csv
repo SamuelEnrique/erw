@@ -1,5 +1,5 @@
 # Chain 920, q1034: How much natural gas did America's power plants burn in the weeks of June to August 2026, against the same weeks of each year held?
-# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T22:57:38Z
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:00:35Z
 # Careful: In part: the ERW's gas balance holds the power burn by month, to July 2026, so June and July of each year from 2001 (MMcf).
 # gas_balance_weekly: Retrieved: 20261106T082834Z (UTC), computed from the tables held; no request was made.
 # gas_balance_weekly: Source: eia:natural-gas U.S. Energy Information Administration, Weekly Natural Gas Storage Report and Natural Gas Monthly
@@ -31,3 +31,7 @@ gas_balance_weekly,gas_balance:US,"power_burn, sum",2023-06-01T00:00:00Z,2652371
 gas_balance_weekly,gas_balance:US,"power_burn, sum",2024-06-01T00:00:00Z,2766089.0,June and July (MMcf),2024
 gas_balance_weekly,gas_balance:US,"power_burn, sum",2025-06-01T00:00:00Z,2705145.0,June and July (MMcf),2025
 gas_balance_weekly,gas_balance:US,"power_burn, sum",2026-06-01T00:00:00Z,2730010.0,June and July (MMcf),2026
+gas_balance_weekly,gas_balance:US,power_burn,2001-07-01T00:00:00Z,634425.0,the month (MMcf),2001-07
+gas_balance_weekly,gas_balance:US,power_burn,2024-07-01T00:00:00Z,1527648.0,the month (MMcf),2024-07
+gas_balance_weekly,gas_balance:US,power_burn,2025-07-01T00:00:00Z,1493789.0,the month (MMcf),2025-07
+gas_balance_weekly,gas_balance:US,power_burn,2026-07-01T00:00:00Z,1531221.0,the month (MMcf),2026-07

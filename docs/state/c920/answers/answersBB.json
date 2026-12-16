@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T22:57:38Z",
+ "built": "2026-12-16T23:00:35Z",
  "tables": {
   "usbr_mead_powell_daily": [
    "# Retrieved: 20261024T021814Z (UTC) by warehouse/connectors/usbr_colorado_reservoirs.py; the files retrieved 919/49 2026-10-24T01:35:11Z; 919/17 2026-10-24T01:35:11Z; 919/42 2026-10-24T01:35:12Z; 919/29 2026-10-24T01:35:12Z; 921/49 2026-10-24T01:35:12Z; 921/17 2026-10-24T01:35:12Z; 921/42 2026-10-24T01:35:12Z",
@@ -222,7 +222,14 @@
     "storage_af_2026": 6783480.0,
     "storage_af_2025": 8248891.8,
     "storage_change_pct": -17.764953590493203,
-    "ft_below_2000": 159.43997999999988
+    "ft_below_2000": 159.43997999999988,
+    "alldays_min_ft": 1037.16,
+    "alldays_min_date": "2026-10-22",
+    "pre2026_min_ft": 1040.58,
+    "pre2026_min_date": "2022-07-28",
+    "days_2026_below_pre2026_min": 78,
+    "first_day_below_pre2026_min": "2026-08-06",
+    "ft_below_pre2026_min": 3.4199999999998454
    },
    "spec": [],
    "tables": [
@@ -1075,7 +1082,18 @@
     "bcf_d_2026": 44.754262295081965,
     "jul_2026_mmcf": 1531221.0,
     "jul_rank_2026": 1,
-    "jul_max_year": "2026"
+    "jul_max_year": "2026",
+    "months_held": 307,
+    "first_month": "2001-01",
+    "jul_2026_rank_all_months": 1,
+    "next_month": "2024-07",
+    "next_month_mmcf": 1527648.0,
+    "jul_2026_vs_next_pct": 0.2338889587129911,
+    "jul_2026_bcf_d": 49.394225806451615,
+    "jul_2025_mmcf": 1493789.0,
+    "jul_2026_vs_2025_pct": 2.5058425252830308,
+    "jul_2001_mmcf": 634425.0,
+    "jul_2026_vs_2001_pct": 141.3557158056508
    },
    "spec": [],
    "tables": [
