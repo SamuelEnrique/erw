@@ -2608,3 +2608,48 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y43.md`. The round is 
 - **Why now:** the year's end, and the turn back to gas.
 - **Source line:** ERCOT's generation interconnection queue, read 14 December 2026. A request is not a plant.
 - **Two charts:** `ercotq_bars` (kinds, both years) and `ercotq_run` (gas added up month by month).
+
+## Part AT: the 20 answers (q861 to q880)
+
+- **Answers:** questions in `questions_at.md`, written before any table was opened. The tables are held to November or December 2026, and four questions look ahead to 2027. Answers in `answers/q861` to `q880` (CSV, Python and Stata) and `answersAT.json`.
+- **Route 2:** `count_csv_at.py`, committed before route 1's code was written. After the chart rows: 918 figures, 0 differ.
+- **A fault both routes shared, found by batch44's check before any reader:** `eia_steo_forecasts` keeps each release, and q875 had averaged October's and November's together. Both routes now take the November release only (route 2 mended first).
+- **Refused as asked:** none.
+- **Answered in part, each by name in route 2's header:**
+  - q861: no reserve margin held;
+  - q865: real-time basis only (day-ahead ends 20 October 2026);
+  - q867: only 3 of 1 to 13 December 2025 held, so 2024 stands in;
+  - q870: CAISO's own series holds 2025 and 2026 only;
+  - q872: ERCOT's battery stack ends October 2026;
+  - q873: tonnes, no MWh;
+  - q874: no index for electricity prices, none before October 2026;
+  - q880: listed energy companies, not only utilities; seven report both quarters.
+- **Scored for round Y44:** q868, q871, q869, q872, q878, q876, q879, q875 and q877.
+
+## Round Y44: two kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y44.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+
+### Y37 (q872): a Texas battery's earnings, and where they went
+
+- **The one sentence:** in the ERW's model, a four-hour battery at ERCOT's hub average could have earned $5,831 a MW in October 2026, the least of nine Octobers and under half of every October from 2018 to 2023; almost all of the fall is in reserve services, while trading energy earned about twice what it did in 2021.
+- **The numbers:**
+  - reserves: $27,547 a MW in October 2021, $1,843 in October 2026;
+  - trading energy: $1,939 and $3,988;
+  - totals: $13,661 to $29,486 in each October from 2018 to 2023; October 2026 holds 30 days.
+- **What the readers got wrong, and the post caused:** they read "day-ahead market" as energy arbitrage alone. The model co-optimizes energy and reserves at day-ahead prices; it is not perfect foresight. The post must say reserves are in it.
+- **Why now:** the year's end, when storage plans for the next year are set; October 2026 is the last month the model holds.
+- **Source line:** ERW battery revenue model on ERCOT's day-ahead energy and ancillary service prices. A model on public prices, not a battery's books.
+- **Two charts:** `battery_bars` (each October's total) and `battery_run` (reserves and trading energy, each October).
+
+### Y38 (q878): gas pipeline capacity due in 2027
+
+- **The one sentence:** gas pipeline projects due in service in 2027 would add 28.8 billion cubic feet a day of capacity, against 16.8 billion due in 2026, the most since 2008 (44.6), and 18.5 billion of 2027's is already under construction.
+- **The numbers:**
+  - 2027 by stage: under construction 18.5, approved 6.0, on hold 2.1, applied for 1.9, announced 0.3;
+  - LNG export: 20.8 billion of 2027's;
+  - 2028 and 2029: 26.0 and 25.3 billion due.
+- **Not checked:** whether projects in series count the same gas twice (the table holds no route).
+- **Why now:** the turn of the year, with 2027's build the largest since 2008.
+- **Source line:** EIA's natural gas pipeline projects, the tracker of August 2026. Capacity, not flow; cancelled and denied projects left out.
+- **Two charts:** `pipes27_bars` (2027 by stage against all of 2026's) and `pipes27_run` (capacity by year in service, 2005 to 2031).
