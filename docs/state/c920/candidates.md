@@ -1940,3 +1940,16 @@ Scored for round Y27 (nine sent): q523 salt caverns, q529 Estonia, q527 EU coal 
 **Dead in Part AC.**
 - **Failed the panel:** q522, q525, q526, q527, q529, q530 and q540.
 - **Not sent:** q535 (stale and turning); q521 (flat); q528, q532, q533, q537 and q539 (refused in whole or part); q524, q534, q536 and q538 (notes).
+
+## Part AD: the 20 answers (q541 to q560)
+
+Questions in `questions_ad.md`, written before any table was opened; answers in `answers/q541` to `q560` (CSV, Python, Stata), `answersAD.json`; route 2 `count_csv_ad.py`, 171 figures, 0 differ (`count_check_ad.txt`; 167 at the first run, all agreeing; q544 was corrected in both routes after round Y28, route 2 first). Five refused in whole or part: q542 (transport's energy is not held), q546 (December, and wind and solar, are not held), q550 (data centres are not a sector), q554 (Trans Mountain is not held), q560 (one county only).
+
+Scored for round Y28 (nine sent): q557 crude exports, q543 power plants' gas in January, q553 ERCOT's queue by kind, q551 battery hours, q541 Pennsylvania's gas, q559 federal oil, q548 Canada's gasoline, q547 Italy's sun, q544 EPA's coal list. Not sent: q545, q549, q552, q555, q556 and q558 (lists or facts without a turn, or a measure a reader cannot use), and the refusals.
+
+## Round Y28: nothing kept
+
+- **No candidate survives R0**, and none stopped the outsider in any draw.
+- **T12, EPA's coal list (q544), met the rule for the trade and is not kept.** Every professional stopped in every draw, but for a wrong figure: q544 had read two of the three sheets of EPA's file that hold coal closures. Corrected in both routes: 23.9 GW planned to close from 2026 to 2030, 14% of the 165 GW running into 2026 (the post said 18.1 GW, 11% of 159). The readers' own fault is also true: EIA-860M (October 2026) lists 30.6 GW of operating coal, 16.8%, with a planned retirement date by 2030.
+- **Dead:** q541, q543, q547, q548, q551, q553, q557 and q559 (the panel), q544 (wrong as sent).
+- **The lesson, applied from Part AE on:** an answer that reads part of a file (some sheets, some statuses, some reasons) says in its careful text which parts it left out and why, and route 2 is written from the file's whole list of parts, not from route 1's choice.
