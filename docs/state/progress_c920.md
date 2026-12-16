@@ -219,8 +219,10 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 17:40 to 17:47 UTC. Part AO: route 2 before route 1 (`6e4d22319`; mended `123276453` q778 and `a064113f8` q766, the hours each season holds); route 1 (`e10c8a0b4`): 209 figures, 0 differ; 20 reprints exit 0; held_public nothing new. Refused as asked: q769, q770, q772.
 - 17:49 to 17:55 UTC. Round Y39 registered at 17:49 (`f77e3b149`; 10 claim checks, 0 differ); nine readers; valid (Thanksgiving 3/3, negative 0); none survives R0. **Three kept for the trade** (`9e6477a25`): Y27 (q763, in Elliott MISO sent TVA 0.92 million MWh net, the most of eight years, mean 0.43; Uri dropped, 2023 carried nearly as much), Y28 (q768, EIA-930 counts 10.5% less of ERCOT's 2025 generation than EIA-923), Y29 (q777, Waterford 3 no day at full power since 16 March 2024, all 365 days of 2025 below).
 - 17:52 to 17:59 UTC. q763 and q777 extended for the charts, route 2 first (`681e830cd`), route 1 after (`c14526046`, `33cac91f1`): 305 figures, 0 differ; reprints exit 0; held_public nothing new. candidates Part AO (`4e9ae73c3`). Specs `build_specs_ao.py`, 71 checks, 0 differ: `ties_run`, `ties_bars`, `crosscheck_bars`, `crosscheck_run`, `reactor_run`, `reactor_bars`. Renders wait: 3.0 GB free and the data lock held.
+- 18:01 to 18:11 UTC. Part AP (q781 to q800): questions committed before any table was opened (18:01, `e7f26c191`); route 2 before route 1 (`7970af590`; q784 takes 2024, the latest year whose twelve months hold all seven grids); route 1 (`dfdbf2078`): 405 figures, 0 differ; 20 reprints exit 0; held_public nothing new. Refused as asked: q794 (costs, not earnings), q797 (no state), q798 (no links between stories), q799 (no temperature). Chain 900 at 18:04: drive C fell to 156 MB from a Redivis restore on the data machine, with no render; the gate stays.
+- 18:11 UTC. Round Y40 registered (`41ff21a0a`; 10 claim checks, 0 differ after one mend: ERCOT's peak interval "17:00" ends at 5 pm); nine readers launched.
 
 ## Next
 
 - Stills and films of Y27 to Y29 (the six specs of `build_specs_ao.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight); first-five readers from film 192; review page items 103 and on; row C920-25.
-- Part AP (q781 to q800) meanwhile.
+- Round Y40's tally; Part AQ (q801 to q820) meanwhile.
