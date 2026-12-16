@@ -110,13 +110,13 @@
  "frames": 300,
  "notes": [
   {
-   "i": 5,
+   "i": 6,
    "text": [
     "+0.5 or more",
     "is El Nino"
    ],
    "dx": 0,
-   "dy": -150,
+   "dy": -100,
    "anchor": "center",
    "tone": "ink",
    "mended": true
@@ -134,13 +134,13 @@
    "mended": true
   },
   {
-   "i": 6,
+   "i": 4,
    "text": [
-    "The eight warmest",
-    "since 1950"
+    "Each bar: the mean",
+    "of July to September"
    ],
    "dx": 0,
-   "dy": -110,
+   "dy": -180,
    "anchor": "center",
    "tone": "ink",
    "mended": true
