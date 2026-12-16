@@ -1,0 +1,44 @@
+30 new questions against 1960 earlier
+sa02 0.53 thirty_c_c910.json:y03
+   new: Over June to August 2025, what did ERCOT's ECRS average per MW per hour in the day-ahead market?
+   old: What did ECRS pay on average in ERCOT's day-ahead market in 2024, in dollars per MW per hour?
+sa03 0.69 thirty_b_c910.json:n02
+   new: On the average day of July 2025 at ERCOT's South hub, which hour of the day had the highest real-time price?
+   old: What was the highest real-time price at ERCOT's hub average in 2025, and on what day?
+sb01 0.50 thirty_o_c910.json:qb01
+   new: What did the 5-year Treasury yield average in 2025, against 2024?
+   old: What did the 30-year Treasury yield average in the first half of 2025, against the second half?
+sb02 0.67 thirty_o_c910.json:qb02
+   new: Of the solar requests that entered ERCOT's interconnection queue in 2020, what share of the MW had withdrawn by the end of 2025?
+   old: Of the solar projects that entered ERCOT's interconnection queue in 2021, how many had withdrawn by the end of 2025, and how many MW?
+sb03 0.58 sixty_c840.json:c01
+   new: How much did the average industrial electricity price in Texas change from 2021 to 2025, in cents per kWh?
+   old: What was the average residential retail electricity price in Texas in 2025, in cents per kWh?
+sb04 0.52 thirty_n_c910.json:pf03
+   new: What would a 40 MW load running every hour have paid for day-ahead energy at NP15 in 2025, with its tons of CO2 at CAISO's average rate?
+   old: What would a 200 MW load in SPP running flat through 2025 have paid for day-ahead energy, and how many tons of CO2 would it have carried at the grid's average rate?
+sc01 0.50 thirty_o_c910.json:qc02
+   new: Which three states added the most solar capacity that began operating in 2025, per EIA's latest monthly inventory?
+   old: Which five states have the most battery storage capacity operating in EIA's latest monthly inventory?
+sd01 0.67 twenty_c840c.json:b03
+   new: How many battery projects entered CAISO's interconnection queue in 2022, and with how many MW?
+   old: How many MW of battery projects are active in CAISO's interconnection queue?
+sd03 0.69 thirty_k_c910.json:mb08
+   new: Which month of 2025 had the lowest average real-time price at CAISO's SP15 hub?
+   old: Which month of 2025 had the lowest average day-ahead price at CAISO's SP15 hub?
+se01 0.62 thirty_c910.json:l03
+   new: What was the average gap between ERCOT's North and South hub day-ahead prices over June to August 2025?
+   old: What was the average gap between day-ahead and real-time prices at ERCOT's North hub in 2025?
+se02 0.67 thirty_k_c910.json:ma08
+   new: How many hours of 2025 did SP15's day-ahead price go below zero?
+   old: In how many hours of 2025 did the day-ahead price at ERCOT's West hub go below zero?
+se03 0.60 thirty_i_c910.json:kb07
+   new: What was the highest Henry Hub spot price of 2024, and on which day did it come?
+   old: What was the highest daily Henry Hub spot price in 2025, and on which day?
+se04 0.50 thirty_l_c910.json:ne05
+   new: By how many Bcf did working gas in Lower 48 storage change over October 2025?
+   old: How much did Lower 48 working gas in storage change over the last four weeks reported?
+se05 0.55 thirty_o_c910.json:qe05
+   new: Where will NP15 day-ahead prices settle next July?
+   old: What will NP15's day-ahead price average next July?
+flagged at 0.5: 14

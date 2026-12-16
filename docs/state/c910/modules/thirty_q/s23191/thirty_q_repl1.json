@@ -1,0 +1,10 @@
+{
+ "sa03": "For a battery at ERCOT's South hub, which clock hour carried the dearest mean real-time settlement across July 2025?",
+ "sb02": "What fraction of the wind MW that sought ERCOT interconnection during 2020 had been withdrawn as of year-end 2025?",
+ "sd01": "In 2022, how many storage requests joined CAISO's queue, totaling how many MW?",
+ "sd03": "During 2025, what was SP15's cheapest month for real-time power on average?",
+ "se01": "Through June, July and August of 2025, how far did ERCOT North's day-ahead price sit above or below South's on average?",
+ "se02": "Over 2025, for how many hours did SP15 clear negative in the day-ahead market?",
+ "se03": "On which day of 2024 did Henry Hub's daily spot price peak, and at what level?",
+ "se05": "Which way will SP15's real-time premium to day-ahead trend over the coming quarter?"
+}
