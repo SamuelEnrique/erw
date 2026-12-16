@@ -1,28 +1,28 @@
 {
  "id": "forecast_bars",
  "kind": "bars",
- "title": "How much America's utilities forecast their summer peaks to grow over four years, in their 2020 and their 2025 filings",
+ "title": "How much utilities forecast their summer peaks to grow in four years, filed in 2020 and in 2025",
  "titleLines": 3,
  "source": "Source: FERC Form 714 (planning areas' ten-year forecasts) via PUDL and ERW (ferc714_planning_area_forecasts). Summer peak forecasts of the 82 planning areas in both the 2020 and the 2025 filings, each area's own peak added up (not one system peak). The utilities' forecasts, not load.",
  "rows": [
   {
-   "label": "Filed 2020, 82 areas",
+   "label": "All 82, 2020",
    "value": 3.0002,
    "display": "+3.0%",
    "tone": "ink",
    "tick": true,
-   "name": "Filed 2020, 82 areas"
+   "name": "Filed 2020, all 82 areas"
   },
   {
-   "label": "Filed 2025, 82 areas",
+   "label": "All 82, 2025",
    "value": 17.8255,
    "display": "+17.8%",
    "tone": "cardinal",
    "tick": true,
-   "name": "Filed 2025, 82 areas"
+   "name": "Filed 2025, all 82 areas"
   },
   {
-   "label": "Filed 2020, without ERCOT, PJM, MISO",
+   "label": "Less 3 grids, 2020",
    "value": 3.2893,
    "display": "+3.3%",
    "tone": "ink",
@@ -30,7 +30,7 @@
    "name": "Filed 2020, without ERCOT, PJM, MISO"
   },
   {
-   "label": "Filed 2025, without ERCOT, PJM, MISO",
+   "label": "Less 3 grids, 2025",
    "value": 13.0752,
    "display": "+13.1%",
    "tone": "mark",
@@ -50,7 +50,7 @@
   },
   {
    "v": 20,
-   "label": "20% growth over four years"
+   "label": "20%"
   }
  ],
  "ticker": {
@@ -72,8 +72,8 @@
  "facts": {
   "question": "q471",
   "growth_pct": {
-   "Filed 2020, 82 areas": 3.000182174249659,
-   "Filed 2025, 82 areas": 17.825509517812165,
+   "Filed 2020, all 82 areas": 3.000182174249659,
+   "Filed 2025, all 82 areas": 17.825509517812165,
    "Filed 2020, without ERCOT, PJM, MISO": 3.2892773689453776,
    "Filed 2025, without ERCOT, PJM, MISO": 13.07523272718285
   },

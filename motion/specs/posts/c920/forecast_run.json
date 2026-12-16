@@ -1,7 +1,7 @@
 {
  "id": "forecast_run",
  "kind": "run",
- "title": "The summer peak America's utilities forecast for the next five years: filed in 2020 against filed in 2025 (first year = 100)",
+ "title": "Summer peaks America's utilities forecast, filed in 2020 and in 2025 (first year = 100)",
  "titleLines": 3,
  "source": "Source: FERC Form 714 (planning areas' ten-year forecasts) via PUDL and ERW (ferc714_planning_area_forecasts). Summer peak forecasts of the 82 planning areas in both the 2020 and the 2025 filings, each area's own peak added up (not one system peak). The utilities' forecasts, not load.",
  "x": [
@@ -46,7 +46,7 @@
   },
   {
    "v": 120,
-   "label": "120, first year = 100"
+   "label": "120"
   }
  ],
  "series": [
@@ -86,7 +86,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.95
+  "py": 0.42
  },
  "shapes": {
   "ig": {

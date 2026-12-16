@@ -58,28 +58,30 @@ def forecasts():
     src = ("Source: FERC Form 714 (planning areas' ten-year forecasts) via PUDL and ERW (ferc714_planning_area_forecasts). Summer peak forecasts of the 82 planning areas "
            "in both the 2020 and the 2025 filings, each area's own peak added up (not one system peak). The utilities' forecasts, not load.")
     put({"id": "forecast_run", "kind": "run",
-         "title": "The summer peak America's utilities forecast for the next five years: filed in 2020 against filed in 2025 (first year = 100)",
+         "title": "Summer peaks America's utilities forecast, filed in 2020 and in 2025 (first year = 100)",
          "titleLines": 3, "source": src,
          "x": ["Year 1", "Year 2", "Year 3", "Year 4", "Year 5"], "xTicks": [{"i": i, "label": f"Year {i + 1}"} for i in range(5)],
-         "runYMin": 95, "yMax": 120, "yTicks": [{"v": 100, "label": "100"}, {"v": 110, "label": "110"}, {"v": 120, "label": "120, first year = 100"}],
+         "runYMin": 95, "yMax": 120, "yTicks": [{"v": 100, "label": "100"}, {"v": 110, "label": "110"}, {"v": 120, "label": "120"}],
          "series": [{"name": "Filed in 2025: 2026 to 2030", "tone": "cardinal", "values": [round(x, 4) for x in ix["2026"]]},
                     {"name": "Filed in 2020: 2021 to 2025", "tone": "ink", "values": [round(x, 4) for x in ix["2021"]]}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "filed in 2025,\nfirst year = 100"},
          "endWords": [f"+{f['both_growth_2026']:.1f}% against +{f['both_growth_2021']:.1f}%,", "the same 82 areas"],
-         "endAt": {"px": 0.97, "py": 0.95},
+         "endAt": {"px": 0.97, "py": 0.42},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1)},
          "facts": {"question": "q471", "index_filed_2025": ix["2026"], "index_filed_2020": ix["2021"]}})
-    bars = (("Filed 2020, 82 areas", f["both_growth_2021"], "ink"), ("Filed 2025, 82 areas", f["both_growth_2026"], "cardinal"),
-            ("Filed 2020, without ERCOT, PJM, MISO", f["both_ex3_growth_2021"], "ink"), ("Filed 2025, without ERCOT, PJM, MISO", f["both_ex3_growth_2026"], "mark"))
+    # (short label under the bar, the full name the ticker shows, value, tone): labels kept short so they do not overlap (stills of 16 Dec)
+    bars = (("All 82, 2020", "Filed 2020, all 82 areas", f["both_growth_2021"], "ink"), ("All 82, 2025", "Filed 2025, all 82 areas", f["both_growth_2026"], "cardinal"),
+            ("Less 3 grids, 2020", "Filed 2020, without ERCOT, PJM, MISO", f["both_ex3_growth_2021"], "ink"),
+            ("Less 3 grids, 2025", "Filed 2025, without ERCOT, PJM, MISO", f["both_ex3_growth_2026"], "mark"))
     put({"id": "forecast_bars", "kind": "bars",
-         "title": "How much America's utilities forecast their summer peaks to grow over four years, in their 2020 and their 2025 filings",
+         "title": "How much utilities forecast their summer peaks to grow in four years, filed in 2020 and in 2025",
          "titleLines": 3, "source": src,
-         "rows": [{"label": lab, "value": round(v, 4), "display": f"+{v:.1f}%", "tone": tn, "tick": True, "name": lab} for lab, v, tn in bars],
-         "yMax": 20, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20% growth over four years"}],
+         "rows": [{"label": lab, "value": round(v, 4), "display": f"+{v:.1f}%", "tone": tn, "tick": True, "name": nm} for lab, nm, v, tn in bars],
+         "yMax": 20, "yTicks": [{"v": 0, "label": "0"}, {"v": 10, "label": "10"}, {"v": 20, "label": "20%"}],
          "ticker": {"prefix": "+", "decimals": 1, "suffix": "%", "series": 0, "words": "forecast growth:"},
          "tickerIn": False,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1)},
-         "facts": {"question": "q471", "growth_pct": {lab: v for lab, v, _ in bars}, "median_area": [f["median_area_growth_2021"], f["median_area_growth_2026"]]}})
+         "facts": {"question": "q471", "growth_pct": {nm: v for _, nm, v, _ in bars}, "median_area": [f["median_area_growth_2021"], f["median_area_growth_2026"]]}})
 
 
 # ---- Y4: the gas generators that can burn oil (q463) -----------------------------------------------------------------------------
@@ -98,17 +100,19 @@ def dualfuel():
                                                                      round(neither / 1e3)), (162, 147, 92, 114, 33))
     src = ("Source: EIA-860, data year 2025, multifuel schedule, via ERW (eia860_multifuel_generators). Operating generators whose first fuel is natural gas, on EIA's list of generators "
            "that can burn more than one fuel (not every gas plant); nameplate GW; the limits are the owners' own reports.")
-    parts = (("Cannot switch to oil", no_sw, "mark"), ("Can switch, report neither limit", neither, "cardinal"), ("Can switch, air permit limits only", air_only, "ink"),
-             ("Can switch, oil storage limits only", sto_only, "ink"), ("Can switch, both limits", both, "ink"))
+    # (short label, full name, MW, tone); the post's own bar, neither limit, last, so the ticker ends on it
+    parts = (("Cannot switch", "Cannot switch to oil", no_sw, "mark"), ("Both limits", "Can switch, both limits", both, "ink"),
+             ("Air permit only", "Can switch, air permit limits only", air_only, "ink"), ("Oil store only", "Can switch, oil storage limits only", sto_only, "ink"),
+             ("Neither limit", "Can switch, report neither limit", neither, "cardinal"))
     put({"id": "dualfuel_bars", "kind": "bars",
-         "title": "Gas power generators that can burn more than one fuel: which can switch to oil, and the limits they report",
+         "title": "Gas generators that can burn two fuels: which can switch to oil, and the limits they report",
          "titleLines": 3, "source": src,
-         "rows": [{"label": lab, "value": round(v / 1e3, 4), "display": f"{v / 1e3:.0f} GW", "tone": tn, "tick": True, "name": lab} for lab, v, tn in parts],
+         "rows": [{"label": lab, "value": round(v / 1e3, 4), "display": f"{v / 1e3:.0f} GW", "tone": tn, "tick": True, "name": nm} for lab, nm, v, tn in parts],
          "yMax": 60, "yTicks": [{"v": 0, "label": "0"}, {"v": 30, "label": "30"}, {"v": 60, "label": "60 GW"}],
          "ticker": {"prefix": "", "decimals": 0, "suffix": " GW", "series": 0, "words": "gas generators:"},
          "tickerIn": False,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.1)},
-         "facts": {"question": "q463", "gw": {lab: v / 1e3 for lab, v, _ in parts}}})
+         "facts": {"question": "q463", "gw": {nm: v / 1e3 for _, nm, v, _ in parts}}})
     st = {k[len("switch_st_"):]: sum(d.values()) / 1e3 for k, d in R.items() if k.startswith("switch_st_")}
     for s_, v in st.items():
         check(f"dualfuel: {s_} as route 1", v * 1e3, f[f"mw_switch_st_{s_}"], tol=1e-6)
@@ -147,7 +151,8 @@ def main():
     for k, s in S.SPECS.items():
         txt = json.dumps(s, ensure_ascii=False, indent=1)
         assert chr(0x2014) not in txt, k
-        assert not os.path.exists(os.path.join(S.OUT, k + ".json")), k
+        # --remake rewrites only this builder's own ids (the check above refuses an id another builder made)
+        assert "--remake" in sys.argv or not os.path.exists(os.path.join(S.OUT, k + ".json")), k
         open(os.path.join(S.OUT, k + ".json"), "w", encoding="utf-8", newline="\n").write(txt + "\n")
     print(f"{len(S.SPECS)} specs written to {S.OUT}; {len(S.CHECKS)} checks")
     return 0
