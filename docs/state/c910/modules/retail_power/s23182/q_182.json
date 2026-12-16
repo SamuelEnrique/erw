@@ -1,0 +1,5 @@
+[{"key": "rb03", "question": "Which rose faster from 2022 to 2025 in percent, the average residential electricity price in Florida or in Georgia?"},
+ {"key": "fl", "question": "How much did the average residential electricity price in Florida rise from 2022 to 2025, in percent?"},
+ {"key": "fl1", "question": "What was the average residential electricity price in Florida in 2025?"},
+ {"key": "sales", "question": "Did electricity sales to commercial customers grow faster from 2022 to 2025 in Texas or in Virginia?"},
+ {"key": "span", "question": "What was the average residential electricity price in Florida in 2025, against Georgia?"}]
