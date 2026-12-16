@@ -1,0 +1,53 @@
+# Chain 920, q966: Did the US make more natural gas liquids from January to July 2026 than in the same months of any year held?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Careful: EIA's US field production of natural gas liquids (thousand barrels), January to July of each year from 1981.
+# eia_ngl_production_monthly: Retrieved: 20261022T065502Z (UTC) by warehouse/connectors/eia_ngl_production.py; 0 requests of 18
+# eia_ngl_production_monthly: Source: eia:petroleum/pnp/gp U.S. Energy Information Administration, Petroleum Supply Monthly, natural gas plant field production (API v2, route petroleum/pnp/gp), https://www.eia.gov/dnav/pet/pet_pnp_gp_dc_nus_mbbl_m.htm
+# eia_ngl_production_monthly: File holds 110896 rows, one snapshot; the previous file held 31956 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1981-01-01T00:00:00Z,336530.0,January to July (thousand barrels),1981
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1982-01-01T00:00:00Z,324489.0,January to July (thousand barrels),1982
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1983-01-01T00:00:00Z,323165.0,January to July (thousand barrels),1983
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1984-01-01T00:00:00Z,342571.0,January to July (thousand barrels),1984
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1985-01-01T00:00:00Z,336006.0,January to July (thousand barrels),1985
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1986-01-01T00:00:00Z,334656.0,January to July (thousand barrels),1986
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1987-01-01T00:00:00Z,336185.0,January to July (thousand barrels),1987
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1988-01-01T00:00:00Z,342993.0,January to July (thousand barrels),1988
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1989-01-01T00:00:00Z,341177.0,January to July (thousand barrels),1989
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1990-01-01T00:00:00Z,320159.0,January to July (thousand barrels),1990
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1991-01-01T00:00:00Z,351074.0,January to July (thousand barrels),1991
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1992-01-01T00:00:00Z,360543.0,January to July (thousand barrels),1992
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1993-01-01T00:00:00Z,373526.0,January to July (thousand barrels),1993
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1994-01-01T00:00:00Z,357211.0,January to July (thousand barrels),1994
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1995-01-01T00:00:00Z,376102.0,January to July (thousand barrels),1995
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1996-01-01T00:00:00Z,381184.0,January to July (thousand barrels),1996
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1997-01-01T00:00:00Z,388138.0,January to July (thousand barrels),1997
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1998-01-01T00:00:00Z,380010.0,January to July (thousand barrels),1998
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,1999-01-01T00:00:00Z,379833.0,January to July (thousand barrels),1999
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2000-01-01T00:00:00Z,416734.0,January to July (thousand barrels),2000
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2001-01-01T00:00:00Z,378967.0,January to July (thousand barrels),2001
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2002-01-01T00:00:00Z,399893.0,January to July (thousand barrels),2002
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2003-01-01T00:00:00Z,356929.0,January to July (thousand barrels),2003
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2004-01-01T00:00:00Z,381663.0,January to July (thousand barrels),2004
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2005-01-01T00:00:00Z,386775.0,January to July (thousand barrels),2005
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2006-01-01T00:00:00Z,365757.0,January to July (thousand barrels),2006
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2007-01-01T00:00:00Z,371878.0,January to July (thousand barrels),2007
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2008-01-01T00:00:00Z,394918.0,January to July (thousand barrels),2008
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2009-01-01T00:00:00Z,396861.0,January to July (thousand barrels),2009
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2010-01-01T00:00:00Z,433915.0,January to July (thousand barrels),2010
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2011-01-01T00:00:00Z,458690.0,January to July (thousand barrels),2011
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2012-01-01T00:00:00Z,505283.0,January to July (thousand barrels),2012
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2013-01-01T00:00:00Z,532533.0,January to July (thousand barrels),2013
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2014-01-01T00:00:00Z,616665.0,January to July (thousand barrels),2014
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2015-01-01T00:00:00Z,691834.0,January to July (thousand barrels),2015
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2016-01-01T00:00:00Z,754152.0,January to July (thousand barrels),2016
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2017-01-01T00:00:00Z,781282.0,January to July (thousand barrels),2017
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2018-01-01T00:00:00Z,894927.0,January to July (thousand barrels),2018
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2019-01-01T00:00:00Z,1003256.0,January to July (thousand barrels),2019
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2020-01-01T00:00:00Z,1088099.0,January to July (thousand barrels),2020
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2021-01-01T00:00:00Z,1110963.0,January to July (thousand barrels),2021
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2022-01-01T00:00:00Z,1244075.0,January to July (thousand barrels),2022
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2023-01-01T00:00:00Z,1342037.0,January to July (thousand barrels),2023
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2024-01-01T00:00:00Z,1465243.0,January to July (thousand barrels),2024
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2025-01-01T00:00:00Z,1552771.0,January to July (thousand barrels),2025
+eia_ngl_production_monthly,eia_ngl_production:M_EPL2_FPF_NUS_MBBL,sum,2026-01-01T00:00:00Z,1650413.0,January to July (thousand barrels),2026

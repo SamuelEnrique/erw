@@ -1,0 +1,19 @@
+# Chain 920, q972: Which part of America's economy used the most more energy from January to August 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Careful: In part: the table holds the industrial and commercial sectors only, EIA's Monthly Energy Review series TNICBUS and TNCCBUS (total energy consumed by the sector, TBtu), with end use (TEICBUS, TECCBUS) and electricity sales (ESICBUS, ESCCBUS) beside; homes and transport are not in it.
+# eia_sector_energy_consumption_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_sector_energy_consumption_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_sector_energy_consumption_monthly: Source: eia:total-energy Monthly Energy Review, tables 1.1 to 1.3 (primary energy: eia_primary_energy_monthly) and 2.3 and 2.4 (commercial and industrial energy consumption: eia_sector_energy_consumption_monthly), https://www.eia.gov/totalenergy/data/monthly/
+table,entity,variable,ts_utc,value,role,label
+eia_sector_energy_consumption_monthly,eia:TNICBUS,"energy_consumption, sum",2025-01-01T00:00:00Z,17698.462,January to August (TBtu),industrial
+eia_sector_energy_consumption_monthly,eia:TNICBUS,"energy_consumption, sum",2026-01-01T00:00:00Z,17750.361,January to August (TBtu),industrial
+eia_sector_energy_consumption_monthly,eia:TNCCBUS,"energy_consumption, sum",2025-01-01T00:00:00Z,6622.173,January to August (TBtu),commercial
+eia_sector_energy_consumption_monthly,eia:TNCCBUS,"energy_consumption, sum",2026-01-01T00:00:00Z,6639.876,January to August (TBtu),commercial
+eia_sector_energy_consumption_monthly,eia:TEICBUS,"energy_consumption, sum",2025-01-01T00:00:00Z,21050.582,January to August (TBtu),industrial_end_use
+eia_sector_energy_consumption_monthly,eia:TEICBUS,"energy_consumption, sum",2026-01-01T00:00:00Z,21076.15,January to August (TBtu),industrial_end_use
+eia_sector_energy_consumption_monthly,eia:TECCBUS,"energy_consumption, sum",2025-01-01T00:00:00Z,11444.044,January to August (TBtu),commercial_end_use
+eia_sector_energy_consumption_monthly,eia:TECCBUS,"energy_consumption, sum",2026-01-01T00:00:00Z,11571.45,January to August (TBtu),commercial_end_use
+eia_sector_energy_consumption_monthly,eia:ESICBUS,"energy_consumption, sum",2025-01-01T00:00:00Z,2381.038,January to August (TBtu),industrial_electricity
+eia_sector_energy_consumption_monthly,eia:ESICBUS,"energy_consumption, sum",2026-01-01T00:00:00Z,2401.791,January to August (TBtu),industrial_electricity
+eia_sector_energy_consumption_monthly,eia:ESCCBUS,"energy_consumption, sum",2025-01-01T00:00:00Z,3417.704,January to August (TBtu),commercial_electricity
+eia_sector_energy_consumption_monthly,eia:ESCCBUS,"energy_consumption, sum",2026-01-01T00:00:00Z,3552.248,January to August (TBtu),commercial_electricity

@@ -1,0 +1,9 @@
+# Chain 920, q973: What was Alberta's busiest hour from 1 January to 23 October 2026, against the same span of 2025?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Careful: In part: AESO's Alberta internal load (MW), hours in Mountain Standard Time (UTC less 7 hours, the hour's start), 1 January to 22 October of each year, the whole days held.
+# aeso_alberta_load_hourly: Retrieved: 20261023T201137Z (UTC) by warehouse/connectors/aeso_load.py
+# aeso_alberta_load_hourly: Source: aeso:historical_pool_price Alberta Electric System Operator, Historical Pool Price report (Energy Trading System), http://ets.aeso.ca/ets_web/ip/Market/Reports/HistoricalPoolPriceReportServlet
+# aeso_alberta_load_hourly: File holds 15853 rows, 2025-01-01T07:00:00Z to 2026-10-23T19:00:00Z. This run wrote 15853 rows: 15853 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+aeso_alberta_load_hourly,aeso:alberta,"ail_demand, highest hour",2025-02-03T18:00:00Z,12211.0,1 January to 22 October (MST),2025
+aeso_alberta_load_hourly,aeso:alberta,"ail_demand, highest hour",2026-02-17T18:00:00Z,12404.0,1 January to 22 October (MST),2026

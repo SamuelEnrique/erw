@@ -1,0 +1,14 @@
+# Chain 920, q974: How much power did the Northwest's federal grid make from water from 1 January to 22 October 2026, against the same span of 2025?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Careful: The Bonneville Power Administration's balancing authority, hydro generation each hour (MW, so MWh), UTC days 1 January to 22 October of each year from 2020; load, wind, nuclear and net interchange (out positive) beside.
+# bpa_ba_hourly: Retrieved: 20261024T001849Z (UTC) by warehouse/connectors/bpa_ba.py; the latest file retrieved 2026-10-23T23:27:26Z; formats 2020 old, 2021 old, 2022 new, 2023 new, 2024 new, 2025 new, 2026 new
+# bpa_ba_hourly: Source: bpa:ba_load_generation Bonneville Power Administration, Transmission Services, VER and Balancing Authority Monitoring, https://transmission.bpa.gov/Business/Operations/Wind/default.aspx
+# bpa_ba_hourly: File holds 400261 rows, one snapshot; the previous file held 400261 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+bpa_ba_hourly,bpa:bpat,"hydro_generation, sum",2020-01-01T00:00:00Z,60150351.036,1 January to 22 October (MWh),2020
+bpa_ba_hourly,bpa:bpat,"hydro_generation, sum",2021-01-01T00:00:00Z,51692735.03,1 January to 22 October (MWh),2021
+bpa_ba_hourly,bpa:bpat,"hydro_generation, sum",2022-01-01T00:00:00Z,62202193.004,1 January to 22 October (MWh),2022
+bpa_ba_hourly,bpa:bpat,"hydro_generation, sum",2023-01-01T00:00:00Z,45753473.285,1 January to 22 October (MWh),2023
+bpa_ba_hourly,bpa:bpat,"hydro_generation, sum",2024-01-01T00:00:00Z,44432627.566,1 January to 22 October (MWh),2024
+bpa_ba_hourly,bpa:bpat,"hydro_generation, sum",2025-01-01T00:00:00Z,46436345.868,1 January to 22 October (MWh),2025
+bpa_ba_hourly,bpa:bpat,"hydro_generation, sum",2026-01-01T00:00:00Z,54834731.631,1 January to 22 October (MWh),2026

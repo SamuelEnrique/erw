@@ -1,0 +1,53 @@
+# Chain 920, q967: Did the US make more fuel ethanol from January to July 2026 than in the same months of 2025?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Careful: EIA's US oxygenate plant production of fuel ethanol (thousand barrels), January to July of each year from 1981.
+# eia_oxygenate_production_monthly: Retrieved: 20261022T050700Z (UTC) by warehouse/connectors/eia_oxygenate_production.py; 0 requests of 7
+# eia_oxygenate_production_monthly: Source: eia:petroleum/pnp/oxy U.S. Energy Information Administration, Petroleum Supply Monthly, oxygenate plant production (API v2, route petroleum/pnp/oxy), https://www.eia.gov/dnav/pet/pet_pnp_oxy_dc_nus_mbbl_m.htm
+# eia_oxygenate_production_monthly: File holds 6006 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1981-01-01T00:00:00Z,1150.0,January to July (thousand barrels),1981
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1982-01-01T00:00:00Z,3118.0,January to July (thousand barrels),1982
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1983-01-01T00:00:00Z,5745.0,January to July (thousand barrels),1983
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1984-01-01T00:00:00Z,7071.0,January to July (thousand barrels),1984
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1985-01-01T00:00:00Z,8535.0,January to July (thousand barrels),1985
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1986-01-01T00:00:00Z,9847.0,January to July (thousand barrels),1986
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1987-01-01T00:00:00Z,11326.0,January to July (thousand barrels),1987
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1988-01-01T00:00:00Z,11509.0,January to July (thousand barrels),1988
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1989-01-01T00:00:00Z,11653.0,January to July (thousand barrels),1989
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1990-01-01T00:00:00Z,10340.0,January to July (thousand barrels),1990
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1991-01-01T00:00:00Z,11980.0,January to July (thousand barrels),1991
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1992-01-01T00:00:00Z,14759.0,January to July (thousand barrels),1992
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1993-01-01T00:00:00Z,16011.0,January to July (thousand barrels),1993
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1994-01-01T00:00:00Z,16778.0,January to July (thousand barrels),1994
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1995-01-01T00:00:00Z,19601.0,January to July (thousand barrels),1995
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1996-01-01T00:00:00Z,12854.0,January to July (thousand barrels),1996
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1997-01-01T00:00:00Z,17578.0,January to July (thousand barrels),1997
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1998-01-01T00:00:00Z,18625.0,January to July (thousand barrels),1998
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,1999-01-01T00:00:00Z,19429.0,January to July (thousand barrels),1999
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2000-01-01T00:00:00Z,22307.0,January to July (thousand barrels),2000
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2001-01-01T00:00:00Z,23670.0,January to July (thousand barrels),2001
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2002-01-01T00:00:00Z,27056.0,January to July (thousand barrels),2002
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2003-01-01T00:00:00Z,37440.0,January to July (thousand barrels),2003
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2004-01-01T00:00:00Z,46133.0,January to July (thousand barrels),2004
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2005-01-01T00:00:00Z,51800.0,January to July (thousand barrels),2005
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2006-01-01T00:00:00Z,63802.0,January to July (thousand barrels),2006
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2007-01-01T00:00:00Z,84233.0,January to July (thousand barrels),2007
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2008-01-01T00:00:00Z,121711.0,January to July (thousand barrels),2008
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2009-01-01T00:00:00Z,142347.0,January to July (thousand barrels),2009
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2010-01-01T00:00:00Z,179757.0,January to July (thousand barrels),2010
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2011-01-01T00:00:00Z,190968.0,January to July (thousand barrels),2011
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2012-01-01T00:00:00Z,188944.0,January to July (thousand barrels),2012
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2013-01-01T00:00:00Z,179335.0,January to July (thousand barrels),2013
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2014-01-01T00:00:00Z,196246.0,January to July (thousand barrels),2014
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2015-01-01T00:00:00Z,203578.0,January to July (thousand barrels),2015
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2016-01-01T00:00:00Z,210685.0,January to July (thousand barrels),2016
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2017-01-01T00:00:00Z,218267.0,January to July (thousand barrels),2017
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2018-01-01T00:00:00Z,223064.0,January to July (thousand barrels),2018
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2019-01-01T00:00:00Z,218951.0,January to July (thousand barrels),2019
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2020-01-01T00:00:00Z,186093.0,January to July (thousand barrels),2020
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2021-01-01T00:00:00Z,202558.0,January to July (thousand barrels),2021
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2022-01-01T00:00:00Z,215074.0,January to July (thousand barrels),2022
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2023-01-01T00:00:00Z,212731.0,January to July (thousand barrels),2023
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2024-01-01T00:00:00Z,221484.0,January to July (thousand barrels),2024
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2025-01-01T00:00:00Z,225539.0,January to July (thousand barrels),2025
+eia_oxygenate_production_monthly,eia_oxygenate_production:M_EPOOXE_YOP_NUS_1,sum,2026-01-01T00:00:00Z,232366.0,January to July (thousand barrels),2026

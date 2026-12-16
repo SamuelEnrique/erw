@@ -1,0 +1,34 @@
+# Chain 920, q978: Did Switzerland bring in more electricity than it sent out from January to August 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Careful: The Swiss Federal Office of Energy's monthly balance (MWh), January to August of each year from 2000.
+# bfe_switzerland_electricity_monthly: Retrieved: 20261024T075439Z (UTC) by warehouse/connectors/bfe_switzerland_electricity.py; the file retrieved 2026-10-24T07:53:13Z; last modified 2026-10-07T07:18:58Z
+# bfe_switzerland_electricity_monthly: Source: bfe:ogd35 Swiss Federal Office of Energy, ENSTAT: Elektrizitaetsbilanz der Schweiz - Monatswerte-CSV, https://opendata.swiss/en/dataset/enstat-elektrizitatsbilanz-der-schweiz-monatswerte-csv
+# bfe_switzerland_electricity_monthly: File holds 4000 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2000-01-01T00:00:00Z,-5033000.0,January to August (MWh),2000
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2001-01-01T00:00:00Z,-9436000.0,January to August (MWh),2001
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2002-01-01T00:00:00Z,-3238000.0,January to August (MWh),2002
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2003-01-01T00:00:00Z,-4620000.0,January to August (MWh),2003
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2004-01-01T00:00:00Z,-1606000.0,January to August (MWh),2004
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2005-01-01T00:00:00Z,3559000.0,January to August (MWh),2005
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2006-01-01T00:00:00Z,1976000.0,January to August (MWh),2006
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2007-01-01T00:00:00Z,-3135000.0,January to August (MWh),2007
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2008-01-01T00:00:00Z,-1158000.0,January to August (MWh),2008
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2009-01-01T00:00:00Z,-4389000.0,January to August (MWh),2009
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2010-01-01T00:00:00Z,-669000.0,January to August (MWh),2010
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2011-01-01T00:00:00Z,1973000.0,January to August (MWh),2011
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2012-01-01T00:00:00Z,-2934000.0,January to August (MWh),2012
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2013-01-01T00:00:00Z,-2733000.0,January to August (MWh),2013
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2014-01-01T00:00:00Z,-4192000.0,January to August (MWh),2014
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2015-01-01T00:00:00Z,-3144000.0,January to August (MWh),2015
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2016-01-01T00:00:00Z,-1239000.0,January to August (MWh),2016
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2017-01-01T00:00:00Z,1365000.0,January to August (MWh),2017
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2018-01-01T00:00:00Z,-4051000.0,January to August (MWh),2018
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2019-01-01T00:00:00Z,-4756000.0,January to August (MWh),2019
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2020-01-01T00:00:00Z,-5070000.0,January to August (MWh),2020
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2021-01-01T00:00:00Z,-2239000.0,January to August (MWh),2021
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2022-01-01T00:00:00Z,1414000.0,January to August (MWh),2022
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2023-01-01T00:00:00Z,-3918000.0,January to August (MWh),2023
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2024-01-01T00:00:00Z,-11932000.0,January to August (MWh),2024
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2025-01-01T00:00:00Z,-2203000.0,January to August (MWh),2025
+bfe_switzerland_electricity_monthly,bfe:ch,imports less exports,2026-01-01T00:00:00Z,235000.0,January to August (MWh),2026

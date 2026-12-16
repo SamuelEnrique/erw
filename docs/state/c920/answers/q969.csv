@@ -1,0 +1,63 @@
+# Chain 920, q969: Which crude oil's price fell the most from January to October 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:45:28Z
+# Careful: In part: January to September, the months every stream holds in 2026; the simple mean of EIA's monthly prices (USD a barrel). First purchase prices, landed and free-on-board costs of imports and refiners' acquisition costs are each a stream's own measure.
+# eia_crude_stream_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261204T161524Z-github (2026-12-04T16:15:24Z); that run's own header of the table follows
+# eia_crude_stream_prices: Retrieved: 20261204T152358Z (UTC) by warehouse/connectors/eia_board.py
+# eia_crude_stream_prices: Source: eia:petroleum/pri/dfp2:streams EIA, Domestic Crude Oil First Purchase Prices for Selected Crude Streams, https://www.eia.gov/dnav/pet/pet_pri_dfp2_k_m.htm
+table,entity,variable,ts_utc,value,role,label
+eia_crude_stream_prices,eia:F003048623,"first_purchase_price, mean",2025-01-01T00:00:00Z,66.58333333333333,January to September (USD a barrel),West Texas Intermediate
+eia_crude_stream_prices,eia:F003048623,"first_purchase_price, mean",2026-01-01T00:00:00Z,85.28222222222222,January to September (USD a barrel),West Texas Intermediate
+eia_crude_stream_prices,eia:F003048633,"first_purchase_price, mean",2025-01-01T00:00:00Z,65.14666666666668,January to September (USD a barrel),West Texas Sour
+eia_crude_stream_prices,eia:F003048633,"first_purchase_price, mean",2026-01-01T00:00:00Z,81.80111111111111,January to September (USD a barrel),West Texas Sour
+eia_crude_stream_prices,eia:F003075773,"first_purchase_price, mean",2025-01-01T00:00:00Z,68.93111111111111,January to September (USD a barrel),Light Louisiana Sweet
+eia_crude_stream_prices,eia:F003075773,"first_purchase_price, mean",2026-01-01T00:00:00Z,87.48444444444445,January to September (USD a barrel),Light Louisiana Sweet
+eia_crude_stream_prices,eia:F003075783,"first_purchase_price, mean",2025-01-01T00:00:00Z,68.77111111111111,January to September (USD a barrel),Heavy Louisiana Sweet
+eia_crude_stream_prices,eia:F003075783,"first_purchase_price, mean",2026-01-01T00:00:00Z,85.6511111111111,January to September (USD a barrel),Heavy Louisiana Sweet
+eia_crude_stream_prices,eia:F003075793,"first_purchase_price, mean",2025-01-01T00:00:00Z,67.08333333333333,January to September (USD a barrel),Mars Blend
+eia_crude_stream_prices,eia:F003075793,"first_purchase_price, mean",2026-01-01T00:00:00Z,85.48555555555555,January to September (USD a barrel),Mars Blend
+eia_crude_stream_prices,eia:F004056693,"first_purchase_price, mean",2025-01-01T00:00:00Z,63.18777777777778,January to September (USD a barrel),Wyoming Sweet
+eia_crude_stream_prices,eia:F004056693,"first_purchase_price, mean",2026-01-01T00:00:00Z,82.20444444444445,January to September (USD a barrel),Wyoming Sweet
+eia_crude_stream_prices,eia:F005071__3,"first_purchase_price, mean",2025-01-01T00:00:00Z,62.72777777777779,January to September (USD a barrel),Alaska North Slope
+eia_crude_stream_prices,eia:F005071__3,"first_purchase_price, mean",2026-01-01T00:00:00Z,83.64555555555555,January to September (USD a barrel),Alaska North Slope
+eia_crude_stream_prices,eia:I19263000004,"fob_cost, mean",2025-01-01T00:00:00Z,62.263333333333335,January to September (USD a barrel),Canadian Light Sour Blend
+eia_crude_stream_prices,eia:I19263000004,"fob_cost, mean",2026-01-01T00:00:00Z,80.37666666666667,January to September (USD a barrel),Canadian Light Sour Blend
+eia_crude_stream_prices,eia:I19263000008,"landed_cost, mean",2025-01-01T00:00:00Z,65.84333333333333,January to September (USD a barrel),Canadian Light Sour Blend
+eia_crude_stream_prices,eia:I19263000008,"landed_cost, mean",2026-01-01T00:00:00Z,81.48333333333333,January to September (USD a barrel),Canadian Light Sour Blend
+eia_crude_stream_prices,eia:ICA2440008,"landed_cost, mean",2025-01-01T00:00:00Z,59.88444444444445,January to September (USD a barrel),Canadian Bow River Heavy
+eia_crude_stream_prices,eia:ICA2440008,"landed_cost, mean",2026-01-01T00:00:00Z,72.78777777777778,January to September (USD a barrel),Canadian Bow River Heavy
+eia_crude_stream_prices,eia:R0000____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,68.48333333333333,January to September (USD a barrel),U.S. Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0000____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,84.94888888888889,January to September (USD a barrel),U.S. Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0010____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,71.84777777777778,January to September (USD a barrel),East Coast (PADD 1) Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0010____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,91.07777777777778,January to September (USD a barrel),East Coast (PADD 1) Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0020____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,66.59333333333333,January to September (USD a barrel),Midwest (PADD 2) Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0020____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,83.07,January to September (USD a barrel),Midwest (PADD 2) Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0030____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,68.46222222222222,January to September (USD a barrel),Gulf Coast (PADD 3) Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0030____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,84.04222222222222,January to September (USD a barrel),Gulf Coast (PADD 3) Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0040____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,64.08666666666666,January to September (USD a barrel),Rocky Mountain (PADD 4) Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0040____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,80.23111111111112,January to September (USD a barrel),Rocky Mountain (PADD 4) Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0050____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,72.34666666666666,January to September (USD a barrel),West Coast (PADD 5) Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0050____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,92.47666666666666,January to September (USD a barrel),West Coast (PADD 5) Crude Oil Composite Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0100____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,70.03,January to September (USD a barrel),East Coast (PADD 1) Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0100____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,88.33333333333333,January to September (USD a barrel),East Coast (PADD 1) Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0200____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,72.35444444444445,January to September (USD a barrel),East Coast (PADD 1) Crude Oil Imported Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0200____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,92.22444444444444,January to September (USD a barrel),East Coast (PADD 1) Crude Oil Imported Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0300____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,69.25666666666666,January to September (USD a barrel),Midwest (PADD 2) Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0300____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,87.21777777777778,January to September (USD a barrel),Midwest (PADD 2) Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0400____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,63.28111111111111,January to September (USD a barrel),Midwest (PADD 2) Crude Oil Imported Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0400____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,77.93444444444444,January to September (USD a barrel),Midwest (PADD 2) Crude Oil Imported Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0500____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,69.18,January to September (USD a barrel),Gulf Coast (PADD 3) Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0500____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,85.63666666666667,January to September (USD a barrel),Gulf Coast (PADD 3) Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0600____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,65.89222222222222,January to September (USD a barrel),Gulf Coast (PADD 3) Crude Oil Imported Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0600____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,79.38666666666667,January to September (USD a barrel),Gulf Coast (PADD 3) Crude Oil Imported Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0700____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,66.13444444444445,January to September (USD a barrel),Rocky Mountain (PADD 4) Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0700____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,83.83888888888889,January to September (USD a barrel),Rocky Mountain (PADD 4) Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0800____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,61.27111111111112,January to September (USD a barrel),Rocky Mountain (PADD 4) Crude Oil Imported Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0800____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,75.80555555555556,January to September (USD a barrel),Rocky Mountain (PADD 4) Crude Oil Imported Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0900____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,71.63,January to September (USD a barrel),West Coast (PADD 5) Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R0900____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,91.27,January to September (USD a barrel),West Coast (PADD 5) Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R1000____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,72.84444444444445,January to September (USD a barrel),West Coast (PADD 5) Crude Oil Imported Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R1000____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,93.4688888888889,January to September (USD a barrel),West Coast (PADD 5) Crude Oil Imported Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R1200____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,69.31888888888889,January to September (USD a barrel),U.S. Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R1200____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,86.44999999999999,January to September (USD a barrel),U.S. Crude Oil Domestic Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R1300____3,"refiner_acquisition_cost, mean",2025-01-01T00:00:00Z,66.96111111111111,January to September (USD a barrel),U.S. Crude Oil Imported Acquisition Cost by Refiners
+eia_crude_stream_prices,eia:R1300____3,"refiner_acquisition_cost, mean",2026-01-01T00:00:00Z,82.26222222222222,January to September (USD a barrel),U.S. Crude Oil Imported Acquisition Cost by Refiners
