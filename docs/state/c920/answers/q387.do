@@ -588,3 +588,10 @@ display "production_2021 = " %20.6f f134
 * f135 = years_2021; expected 16.60848976830712
 scalar f135 = f133/f134
 display "years_2021 = " %20.6f f135
+* f136 = production_after_first; expected 928077.0
+quietly summarize value if role == "p_after"
+scalar f136 = r(sum)
+display "production_after_first = " %20.6f f136
+* f137 = after_over_first_reserves; expected 4.474536311610169
+scalar f137 = f136/f1
+display "after_over_first_reserves = " %20.6f f137

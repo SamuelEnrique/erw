@@ -1,5 +1,5 @@
 # Chain 920, q393: What does it cost to put a ton of carbon dioxide into the air in California this year, against when the market began?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: California Air Resources Board, cap-and-trade auctions (joint with Quebec from 2014): the settlement price of the current vintage's allowances, dollars a metric ton of CO2, each quarterly auction from 2012-11 to 2026-11, in dollars of each auction (not adjusted for inflation). The price at auction, not what a firm pays on the secondary market.
 # carb_auction_allowance_prices: Retrieved: 20261215T173808Z (UTC) by warehouse/connectors/carbon_auctions.py
 # carb_auction_allowance_prices: Source: carb:auction-results-summary California Air Resources Board, Summary of Joint Auction Settlement Prices and Results (PDF, Last updated November 2026; linked from https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/auction-information), https://ww2.arb.ca.gov/sites/default/files/2020-08/results_summary.pdf

@@ -1,5 +1,5 @@
 # Chain 920, q399: How much of Ontario's electricity came from nuclear plants this year?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: IESO, Ontario's generation output by fuel, every hour (MWh), summed over calendar years in UTC hours, 2020 to 2025 (2025 the newest full year); the generators the IESO dispatches, not the small ones on local wires.
 # ieso_generation_fuel_hourly: Retrieved: 20261024T020132Z (UTC) by warehouse/connectors/ieso_genfuel.py; one file a year
 # ieso_generation_fuel_hourly: Source: ieso:gen_output_by_fuel_hourly IESO, Generator Output by Fuel Type Hourly Report, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/

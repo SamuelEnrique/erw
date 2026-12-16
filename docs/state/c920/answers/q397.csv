@@ -1,5 +1,5 @@
 # Chain 920, q397: How much of the lithium, graphite and other minerals that batteries need does America get from abroad?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: USGS, Mineral Commodity Summaries 2026, net import reliance as a share of apparent US consumption, 2025 (the newest year), each mineral for which the table gives a figure (13 minerals). Refused in part: lithium has no figure in the table (USGS withholds it), so it is not answered.
 # usgs_mcs_critical_minerals: Retrieved: 20261023T135654Z (UTC) by warehouse/connectors/usgs_mcs.py; the file retrieved 2026-10-23T12:33:41Z
 # usgs_mcs_critical_minerals: Source: usgs:mcs_2026_data U.S. Geological Survey, 2026, Mineral Commodity Summaries 2026 Data Release, Commodity Salient U.S. and World Statistics; Mineral commodity summaries 2026, https://doi.org/10.3133/mcs2026, https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7

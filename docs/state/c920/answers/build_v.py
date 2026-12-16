@@ -210,6 +210,9 @@ def main():
             rows.append(row(T_, a_.entity, "proved_reserves", a_.ts_utc, a_.value, f"r{y}", y))
             rows.append(row(T_, b_.entity, "production", b_.ts_utc, b_.value, f"p{y}", y))
             spec += [["val", f"reserves_{y}", f"r{y}"], ["val", f"production_{y}", f"p{y}"], ["ratio", f"years_{y}", f"reserves_{y}", f"production_{y}"]]
+            if y > yrs[0]:
+                rows.append(row(T_, b_.entity, "production", b_.ts_utc, b_.value, "p_after", y))
+        spec += [["sum", "production_after_first", "p_after"], ["ratio", "after_over_first_reserves", "production_after_first", f"reserves_{yrs[0]}"]]
         qtext = ("How many years of oil does America have left in the ground, at the rate it pumps now?" if q == "q386" else
                  "And of natural gas: how many years would the proved reserves last at today's rate?")
         f = answer(q, qtext, "", spec, rows, [T_],
@@ -225,7 +228,7 @@ def main():
                  else f"the most of any year held, up from {g['years_first']:.0f} in {yrs[0]}" if g["years_max"] == g["years_newest"] else "")
         A[q]["sentence"] = (f"About {g['years_newest']:.0f} years, {lead_}: at the end of {yrs[-1]}, proved {word} reserves were {g['years_newest']:.1f} years of that year's production; "
                             f"in {yrs[0]}, {g['years_first']:.1f}. The fewest years: {g['years_min']:.1f} ({g['year_min']}); the most {g['years_max']:.1f} ({g['year_max']}). "
-                            f"From {yrs[0]} to {yrs[-1]} the country produced {g['cumulative_production'] / g['reserves_first']:.1f} times the reserves it held in {yrs[0]}.")
+                            f"From {int(yrs[0]) + 1} to {yrs[-1]} the country produced {f['after_over_first_reserves']:.1f} times the reserves it held at the end of {yrs[0]}.")
 
     # ---------------- q388: refineries
     T8 = "eia_refinery_capacity_annual"
@@ -310,6 +313,15 @@ def main():
         x = ll[ll.variable == v].sort_values(["ts_utc", "value"]).iloc[-1]
         rows.append(row(T11, x.entity, v, x.ts_utc, x.value, f"n_{v}", f"report of {x.ts_utc[:10]}; {x.x_document}"))
         spec += [["val", f"{v}_newest", f"n_{v}"]]
+    for v, k_ in (("approved_to_energize_mw", "ap"), ("observed_simultaneous_peak_mw", "sim")):
+        xs_ = ll[ll.variable == v].sort_values("ts_utc").drop_duplicates("ts_utc", keep="last")
+        for x in xs_.itertuples():
+            rows.append(row(T11, x.entity, v, x.ts_utc, x.value, f"{k_}_all", x.ts_utc[:10]))
+        f0 = xs_.iloc[0]
+        rows.append(row(T11, f0.entity, v, f0.ts_utc, f0.value, f"{k_}_first", f0.ts_utc[:10]))
+        spec += [["val", f"{v}_first", f"{k_}_first"], ["count", f"{v}_reports", f"{k_}_all"]]
+    spec += [["pct", "approved_change", "approved_to_energize_mw_newest", "approved_to_energize_mw_first"],
+             ["pct", "simultaneous_change", "observed_simultaneous_peak_mw_newest", "observed_simultaneous_peak_mw_first"]]
     zl = read(T12, usecols=["entity", "variable", "ts_utc", "value"])
     zl = zl[zl.entity == "ercot:system"]
     pk = zl.loc[zl.value.idxmax()]
@@ -321,7 +333,7 @@ def main():
                "submissions as the March 2026 report to TAC gives them (one report only); against ERCOT's highest hour of system load held (2015 on). A request is not a built facility, "
                "and the table does not say which loads are data centres.")
     g = A["q391"]["figures"]; g["record_hour"] = pk.ts_utc
-    A["q391"]["sentence"] = (f"In its March 2026 report ERCOT counted {f['new_submissions_count_newest']:.0f} new requests for {f['new_submissions_mw_newest'] / 1e3:,.0f} GW, {f['submissions_over_record'] / 100:.1f} times the most Texas has ever used at once "
+    A["q391"]["sentence"] = (f"In its March 2026 report ERCOT counted {f['new_submissions_count_newest']:.0f} new requests for {f['new_submissions_mw_newest'] / 1e3:,.0f} GW, {f['submissions_over_record'] / 100:.1f} times ERCOT's highest hour since 2015 "
                              f"({f['ercot_record_mw'] / 1e3:.1f} GW, {pk.ts_utc[:10]}). Approved to switch on by June 2026: {f['approved_to_energize_mw_newest'] / 1e3:.1f} GW; actually drawn at their peak: "
                              f"{f['observed_nonsimultaneous_peak_mw_newest'] / 1e3:.1f} GW.")
 

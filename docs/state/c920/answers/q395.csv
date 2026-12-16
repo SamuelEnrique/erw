@@ -1,5 +1,5 @@
 # Chain 920, q395: How many miles of high-voltage power lines cross the country, and how many of them carry the highest voltages?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: HIFLD (the Department of Homeland Security's open infrastructure data), electric transmission lines: the lines the dataset holds, 220 kV and up, by voltage class, length computed on a sphere from each line's path (km; miles at 1.609344 km). Lines below 220 kV, the far larger lower-voltage network, are not in it. Refused in part: no table holds the country's roads, so that comparison is not made.
 # hifld_transmission_lines: Retrieved: 20261120T024853Z (UTC) by warehouse/connectors/hifld_lines.py get; built 20261120T030904Z (UTC) by its build
 # hifld_transmission_lines: Source: hifld:transmission_lines Homeland Infrastructure Foundation-Level Data (HIFLD), Electric Power Transmission Lines (ORNL, NGA HSIP), as served by Penn State's PASDA: https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/178/query where VOLTAGE>=230, in batches (sha256 ba039a3a2b7259dc6b474d2ffcf408f3bd3f628dfd7cab5ef5e7cf513094de10, saved at warehouse/raw/hifld

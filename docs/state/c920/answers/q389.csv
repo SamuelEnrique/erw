@@ -1,5 +1,5 @@
 # Chain 920, q389: How many landfills turn their gas into electricity, and how much do they make?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: EPA Landfill Methane Outreach Program, its database as of September 2024: projects EPA lists as operational, each project id once (a project fed by several landfills counted once), by kind (electricity; renewable natural gas, cleaned and sent into pipelines or used as vehicle fuel; direct use of the gas). Rated capacity of the electricity projects, MW. Refused in part: what they make in a year is not answered, because the table gives rated capacity, not output, and the homes it could serve are not counted.
 # epa_lmop_landfill_projects: Retrieved: 20261023T231339Z (UTC) by warehouse/connectors/epa_lmop.py; the file retrieved 2026-10-23T23:11:19Z, last modified 2024-09-20T16:32:56Z
 # epa_lmop_landfill_projects: Source: epa:lmop U.S. Environmental Protection Agency, Landfill Methane Outreach Program (LMOP) Database, composite data file, https://www.epa.gov/lmop/lmop-landfill-and-project-database

@@ -1,5 +1,5 @@
 # Chain 920, q396: How old is the average American hydroelectric dam, and how many were built this century?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: Oak Ridge National Laboratory, Existing Hydropower Assets 2026: each plant in operation by the year its first unit came online (conventional hydro, else pumped storage); 93 plants without a year are left out. The year a plant's first unit came online, not the year its dam was built: a dam may be older than its plant, and many plants were refitted since.
 # ornl_eha_hydropower_plants: Retrieved: 20261023T081107Z (UTC) by warehouse/connectors/ornl_eha.py; the workbook retrieved 2026-10-23T08:09:05Z, last modified 2026-07-17T16:30:08Z
 # ornl_eha_hydropower_plants: Source: ornl:eha_plant M.M. Johnson, S.-C. Kao and R. Uria-Martinez, Existing Hydropower Assets (EHA) Plant Database, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/EHA_FY2026/3374497, https://hydrosource.ornl.gov/data/datasets/eha-plant-2026/

@@ -1,5 +1,5 @@
 # Chain 920, q385: How many days could the country's coal power plants keep running on the coal in their yards going into this winter, against five years ago?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: EIA, electric power sector coal stocks at the month's end (short tons; waste coal not counted), the US, to 2026-07. Refused in part: days of burn are not answered, because the tables give the coal burned in heat units and the stocks in tons, and no table gives the coal's heat content a ton for the same plants.
 # eia_power_fuel_stocks_monthly: Retrieved: 20261023T100529Z (UTC) by warehouse/connectors/eia_power_fuel_stocks.py; 0 requests of 14
 # eia_power_fuel_stocks_monthly: Source: eia:electricity/electric-power-operational-data:stocks U.S. Energy Information Administration, Form EIA-923, electric power operational data (API v2), https://www.eia.gov/electricity/data/browser/

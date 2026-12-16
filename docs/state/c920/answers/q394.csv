@@ -1,5 +1,5 @@
 # Chain 920, q394: Does Europe have more public chargers for electric cars than America?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: Eurostat (road_if_rchev), recharging points open to the public, each country as it reports (countries report from different years; the UK is not in it); against the Department of Energy's Alternative Fuels Data Center, the US's charging ports at the year's end, public and private non-residential. The two count differently: a point and a port are near enough, but AFDC counts some private chargers Eurostat would not. Refused in part: chargers for each car are not given, because the tables hold no count of Europe's electric cars.
 # eurostat_ev_recharging_annual: Retrieved: 20261026T033228Z (UTC) by warehouse/connectors/eurostat_ev_recharging.py; the file retrieved 2026-10-26T03:30:12Z
 # eurostat_ev_recharging_annual: Source: eurostat:road_if_rchev Eurostat, Electric vehicle recharging pools, stations and points and their power output (road_if_rchev), https://ec.europa.eu/eurostat/databrowser/view/road_if_rchev/default/table

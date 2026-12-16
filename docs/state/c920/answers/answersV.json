@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T04:51:05Z",
+ "built": "2026-12-16T04:57:30Z",
  "tables": {
   "gfz_kp_index_3h": [
    "# Retrieved: 20261023T233741Z (UTC) by warehouse/connectors/gfz_kp_index.py; the file retrieved 2026-10-23T23:17:02Z",
@@ -1131,7 +1131,7 @@
    "id": "q386",
    "question": "How many years of oil does America have left in the ground, at the rate it pumps now?",
    "status": "answered",
-   "sentence": "About 11 years, and it has been about that for decades: at the end of 2021, proved oil reserves were 10.7 years of that year's production; in 1977, 11.1. The fewest years: 9.0 (1986); the most 14.5 (2011). From 1977 to 2021 the country produced 3.6 times the reserves it held in 1977.",
+   "sentence": "About 11 years, and it has been about that for decades: at the end of 2021, proved oil reserves were 10.7 years of that year's production; in 1977, 11.1. The fewest years: 9.0 (1986); the most 14.5 (2011). From 1978 to 2021 the country produced 3.5 times the reserves it held at the end of 1977.",
    "figures": {
     "reserves_1977": 31780000.0,
     "production_1977": 2862000.0,
@@ -1268,6 +1268,8 @@
     "reserves_2021": 41151000.0,
     "production_2021": 3834000.0,
     "years_2021": 10.73317683881064,
+    "production_after_first": 111355000.0,
+    "after_over_first_reserves": 3.5039332913782255,
     "years_newest": 10.73317683881064,
     "years_first": 11.104122990915444,
     "years_min": 9.044399596367306,
@@ -2000,6 +2002,17 @@
      "years_2021",
      "reserves_2021",
      "production_2021"
+    ],
+    [
+     "sum",
+     "production_after_first",
+     "p_after"
+    ],
+    [
+     "ratio",
+     "after_over_first_reserves",
+     "production_after_first",
+     "reserves_1977"
     ]
    ],
    "tables": [
@@ -2012,7 +2025,7 @@
    "id": "q387",
    "question": "And of natural gas: how many years would the proved reserves last at today's rate?",
    "status": "answered",
-   "sentence": "About 17 years, the most of any year held, up from 11 in 1977: at the end of 2021, proved natural gas reserves were 16.6 years of that year's production; in 1977, 11.0. The fewest years: 8.7 (1997); the most 16.6 (2021). From 1977 to 2021 the country produced 4.6 times the reserves it held in 1977.",
+   "sentence": "About 17 years, the most of any year held, up from 11 in 1977: at the end of 2021, proved natural gas reserves were 16.6 years of that year's production; in 1977, 11.0. The fewest years: 8.7 (1997); the most 16.6 (2021). From 1978 to 2021 the country produced 4.5 times the reserves it held at the end of 1977.",
    "figures": {
     "reserves_1977": 207413.0,
     "production_1977": 18843.0,
@@ -2149,6 +2162,8 @@
     "reserves_2021": 589236.0,
     "production_2021": 35478.0,
     "years_2021": 16.60848976830712,
+    "production_after_first": 928077.0,
+    "after_over_first_reserves": 4.474536311610169,
     "years_newest": 16.60848976830712,
     "years_first": 11.007429814785331,
     "years_min": 8.704544271511113,
@@ -2881,6 +2896,17 @@
      "years_2021",
      "reserves_2021",
      "production_2021"
+    ],
+    [
+     "sum",
+     "production_after_first",
+     "p_after"
+    ],
+    [
+     "ratio",
+     "after_over_first_reserves",
+     "production_after_first",
+     "reserves_1977"
     ]
    ],
    "tables": [
@@ -3281,13 +3307,19 @@
    "id": "q391",
    "question": "How much power have the big new users, data centres among them, asked Texas's grid for, against the most Texas has ever used at once?",
    "status": "answered",
-   "sentence": "In its March 2026 report ERCOT counted 137 new requests for 140 GW, 1.5 times the most Texas has ever used at once (91.1 GW, 2026-07-22). Approved to switch on by June 2026: 8.9 GW; actually drawn at their peak: 3.9 GW.",
+   "sentence": "In its March 2026 report ERCOT counted 137 new requests for 140 GW, 1.5 times ERCOT's highest hour since 2015 (91.1 GW, 2026-07-22). Approved to switch on by June 2026: 8.9 GW; actually drawn at their peak: 3.9 GW.",
    "figures": {
     "approved_to_energize_mw_newest": 8927.0,
     "observed_nonsimultaneous_peak_mw_newest": 3900.0,
     "observed_simultaneous_peak_mw_newest": 3675.0,
     "new_submissions_mw_newest": 140000.0,
     "new_submissions_count_newest": 137.0,
+    "approved_to_energize_mw_first": 6874.0,
+    "approved_to_energize_mw_reports": 12,
+    "observed_simultaneous_peak_mw_first": 3441.0,
+    "observed_simultaneous_peak_mw_reports": 12,
+    "approved_change": 29.866162350887393,
+    "simultaneous_change": 6.800348735832618,
     "ercot_record_mw": 91133.727696,
     "submissions_over_record": 153.62040326826752,
     "approved_over_record": 9.7954952855416,
@@ -3318,6 +3350,38 @@
      "val",
      "new_submissions_count_newest",
      "n_new_submissions_count"
+    ],
+    [
+     "val",
+     "approved_to_energize_mw_first",
+     "ap_first"
+    ],
+    [
+     "count",
+     "approved_to_energize_mw_reports",
+     "ap_all"
+    ],
+    [
+     "val",
+     "observed_simultaneous_peak_mw_first",
+     "sim_first"
+    ],
+    [
+     "count",
+     "observed_simultaneous_peak_mw_reports",
+     "sim_all"
+    ],
+    [
+     "pct",
+     "approved_change",
+     "approved_to_energize_mw_newest",
+     "approved_to_energize_mw_first"
+    ],
+    [
+     "pct",
+     "simultaneous_change",
+     "observed_simultaneous_peak_mw_newest",
+     "observed_simultaneous_peak_mw_first"
     ],
     [
      "val",

@@ -1,5 +1,5 @@
 # Chain 920, q383: How much of the country is in drought going into this winter, against last December?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: U.S. Drought Monitor, the share of each state's area in moderate drought or worse (D1 to D4), the 48 states the table holds, the newest map (2026-10-20) against the same week a year before (2025-10-21). Refused in part: the newest map held is 2026-10-20, so this December is not answered, and no table holds the states' areas, so the share of the whole country is not given: the count of states and the plain average of the states' shares are.
 # usdm_drought_state_weekly: Retrieved: 20261023T205510Z (UTC) by warehouse/connectors/usdm_drought.py; the latest answer retrieved 2026-10-23T20:06:50Z
 # usdm_drought_state_weekly: Source: usdm:state_statistics the U.S. Drought Monitor's data services (National Drought Mitigation Center, USDA, NOAA), https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx

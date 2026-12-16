@@ -1,5 +1,5 @@
 # Chain 920, q400: Does Scotland get more of its electricity from wind and other renewables than England does?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: DESNZ, electricity generation and supply in Scotland, Wales, Northern Ireland and England, 2026 edition, 2025: generation by fuel of the major power producers and of the other generators, by name (never a total row): renewables are wind, hydro (not pumped storage), solar, bioenergy, and wave and tidal; over all generation, storage output included. Generation in a nation, not what its homes used; the nations do not sum exactly to the UK.
 # desnz_uk_nations_electricity_annual: Retrieved: 20261025T115017Z (UTC) by warehouse/connectors/desnz_uk_nations_electricity.py; the workbook retrieved 2026-10-25T11:46:03Z; last modified 2026-09-28T13:31:54Z
 # desnz_uk_nations_electricity_annual: Source: desnz:electricity_generation_supply_nations_2026 Department for Energy Security and Net Zero, Electricity generation and supply in Scotland, Wales, Northern Ireland and England, 2004 to 2025: data tables (Energy Trends, September 2026)

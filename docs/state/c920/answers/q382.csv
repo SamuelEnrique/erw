@@ -1,5 +1,5 @@
 # Chain 920, q382: How many Americans died in winter storms and extreme cold last winter, against those who died in the summer's heat?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: NOAA NCEI Storm Events, 2015 to 2026-06-30: deaths the National Weather Service recorded against each event, direct and indirect, cold (winter storm, heavy snow, blizzard, ice storm, cold or extreme cold and wind chill) against heat (heat, excessive heat), by the month the event began (UTC). The Storm Events record counts deaths the Weather Service ties to an event; health agencies' counts of deaths from cold and heat are larger and are not in the tables.
 # noaa_ncei_storm_events: Retrieved: 20261023T193310Z (UTC) by warehouse/connectors/noaa_storm_events.py; the files: 2015 c20260323, 2016 c20260323, 2017 c20260519, 2018 c20260323, 2019 c20260323, 2020 c20260323, 2021 c20260323, 2022 c20260625, 2023 c20260323, 2024 c20260728, 2025 c20260819, 2026 c20260918
 # noaa_ncei_storm_events: Source: noaa:storm_events NOAA National Centers for Environmental Information, Storm Events Database (the National Weather Service's Storm Data), https://www.ncei.noaa.gov/stormevents/

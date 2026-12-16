@@ -96,6 +96,7 @@ def main():
         put(q, "years_newest", ratio[yrs[-1]]); put(q, "years_first", ratio[yrs[0]])
         put(q, "years_min", min(ratio.values())); put(q, "years_max", max(ratio.values()))
         put(q, "reserves_newest", R[yrs[-1]]); put(q, "reserves_first", R[yrs[0]])
+        put(q, "after_over_first_reserves", sum(Pd[y] for y in yrs[1:]) / R[yrs[0]])
 
     # q388: operable refineries and their crude distillation capacity (barrels per calendar day), the US
     N = {}; K = {}
@@ -132,6 +133,9 @@ def main():
         L.setdefault(r["variable"], []).append((r["ts_utc"], float(r["value"])))
     for v in ("approved_to_energize_mw", "observed_nonsimultaneous_peak_mw", "observed_simultaneous_peak_mw", "new_submissions_mw"):
         put("q391", f"{v}_newest", max(L[v])[1])
+    for v in ("approved_to_energize_mw", "observed_simultaneous_peak_mw"):
+        put("q391", f"{v}_first", min(L[v])[1]); put("q391", f"{v}_reports", len({d for d, _ in L[v]}))
+    put("q391", "simultaneous_change", (max(L["observed_simultaneous_peak_mw"])[1] / min(L["observed_simultaneous_peak_mw"])[1] - 1) * 100)
     pk = max(float(r["value"]) for r in rows("ercot_zone_load_hourly") if r["entity"] == "ercot:system")
     put("q391", "ercot_record_mw", pk)
 

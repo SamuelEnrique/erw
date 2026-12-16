@@ -1,5 +1,5 @@
 # Chain 920, q381: Were there more strong storms on the sun hitting the Earth this year than in the years before, the kind that bring the northern lights far south?
-# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
 # Careful: GFZ Potsdam, the planetary Kp index, every three hours from 1932 to 2026-10-22: days (UTC) with at least one three-hour Kp of 7 or more (a strong storm on NOAA's scale, G3 and up), by year. The index measures the disturbance of the Earth's magnetic field; where the northern lights were seen is not in the table, nor any effect on the grid.
 # gfz_kp_index_3h: Retrieved: 20261023T233741Z (UTC) by warehouse/connectors/gfz_kp_index.py; the file retrieved 2026-10-23T23:17:02Z
 # gfz_kp_index_3h: Source: gfz:kp_ap_since_1932 GFZ Potsdam, Kp_ap_since_1932.txt, https://kp.gfz-potsdam.de/fileadmin/files_for_gfz_cms/Kp_ap_since_1932.txt (listed on https://kp.gfz-potsdam.de/en/data)
