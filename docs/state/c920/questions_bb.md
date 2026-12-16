@@ -1,4 +1,4 @@
-# Chain 920, Part BB: twenty questions (q1021 to q1040), written before any table was opened for them (16 December 2026, 23:00 UTC)
+# Chain 920, Part BB: twenty questions (q1021 to q1040), written before any table was opened for them (16 December 2026, about 22:50 UTC)
 
 The next twenty, in the way of Parts A to BA. They are questions a reader of December, the holidays and the turn of the year might ask, written down before any of their tables was opened.
 
