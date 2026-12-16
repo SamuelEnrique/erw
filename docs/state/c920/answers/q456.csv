@@ -1,0 +1,39 @@
+# Chain 920, q456: How much uranium did America's mines produce this year, against last year and the most held?
+# Built by docs/state/c920/answers/build_y.py, 2026-12-16T05:45:05Z
+# Careful: Refused for the most held: EIA's Domestic Uranium Production Report, as held, gives production (pounds of U3O8 concentrate) for the five quarters from April 2025 to June 2026 only; earlier production is not in the table. The number of facilities producing is held a year from 2000 (and for the second quarter of 2026).
+# eia_uranium_production_quarterly: Retrieved: 20261023T125455Z (UTC) by warehouse/connectors/eia_uranium_production.py; the workbooks retrieved 2026-10-23T12:52:16Z
+# eia_uranium_production_quarterly: Source: eia:uranium_production_quarterly U.S. Energy Information Administration, Domestic Uranium Production Report (Quarterly), Forms EIA-851Q and EIA-851A, https://www.eia.gov/uranium/production/quarterly/ (Release Date: August 2026)
+# eia_uranium_production_quarterly: File holds 171 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_uranium_production_quarterly,eia_u3o8:total,production,2025-04-01T00:00:00Z,477501.0,lb_2025-04,quarter beginning 2025-04
+eia_uranium_production_quarterly,eia_u3o8:total,production,2025-07-01T00:00:00Z,329623.0,lb_2025-07,quarter beginning 2025-07
+eia_uranium_production_quarterly,eia_u3o8:total,production,2025-10-01T00:00:00Z,1043474.0,lb_2025-10,quarter beginning 2025-10
+eia_uranium_production_quarterly,eia_u3o8:total,production,2026-01-01T00:00:00Z,1039075.0,lb_2026-01,quarter beginning 2026-01
+eia_uranium_production_quarterly,eia_u3o8:total,production,2026-04-01T00:00:00Z,1087504.0,lb_2026-04,quarter beginning 2026-04
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2000-01-01T00:00:00Z,6.0,facilities_2000-01,2000-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2001-01-01T00:00:00Z,4.0,facilities_2001-01,2001-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2002-01-01T00:00:00Z,3.0,facilities_2002-01,2002-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2003-01-01T00:00:00Z,2.0,facilities_2003-01,2003-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2004-01-01T00:00:00Z,3.0,facilities_2004-01,2004-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2005-01-01T00:00:00Z,4.0,facilities_2005-01,2005-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2006-01-01T00:00:00Z,6.0,facilities_2006-01,2006-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2007-01-01T00:00:00Z,6.0,facilities_2007-01,2007-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2008-01-01T00:00:00Z,7.0,facilities_2008-01,2008-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2009-01-01T00:00:00Z,4.0,facilities_2009-01,2009-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2010-01-01T00:00:00Z,5.0,facilities_2010-01,2010-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2011-01-01T00:00:00Z,6.0,facilities_2011-01,2011-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2012-01-01T00:00:00Z,6.0,facilities_2012-01,2012-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2013-01-01T00:00:00Z,7.0,facilities_2013-01,2013-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2014-01-01T00:00:00Z,7.0,facilities_2014-01,2014-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2015-01-01T00:00:00Z,4.0,facilities_2015-01,2015-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2016-01-01T00:00:00Z,7.0,facilities_2016-01,2016-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2017-01-01T00:00:00Z,7.0,facilities_2017-01,2017-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2018-01-01T00:00:00Z,6.0,facilities_2018-01,2018-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2019-01-01T00:00:00Z,5.0,facilities_2019-01,2019-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2020-01-01T00:00:00Z,6.0,facilities_2020-01,2020-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2021-01-01T00:00:00Z,3.0,facilities_2021-01,2021-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2022-01-01T00:00:00Z,5.0,facilities_2022-01,2022-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2023-01-01T00:00:00Z,5.0,facilities_2023-01,2023-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2024-01-01T00:00:00Z,7.0,facilities_2024-01,2024-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2025-01-01T00:00:00Z,7.0,facilities_2025-01,2025-01
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2026-04-01T00:00:00Z,6.0,facilities_2026-04,2026-04
