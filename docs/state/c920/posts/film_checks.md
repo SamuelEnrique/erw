@@ -641,3 +641,33 @@ Rendered under the build lock, one at a time, once drive C had 4.0 GB free (the 
 **For Samuel's eye.**
 - The tint change in `PostFilm.tsx` alters any run film with a negative axis when it is rendered again (france_run now; nino_run's committed films are the old ones).
 - In the maps, the headline walks down to small states in the last seconds (two readers). It is how every tile film of this chain moves.
+
+## Parts AE to AJ: Y10 to Y19 (session 25001, 16 December 2026, the last renders 13:38 to 14:12 UTC)
+
+Rendered under the build lock, one at a time, with erw-land3 absent and at least 3 GB free on drive C. Specs from `build_specs_ae.py`, `build_specs_ah.py`, `build_specs_ai.py` and `build_specs_aj.py`, each checking every figure it states against the answers.
+
+1. **Stills: 40** (20 charts, square and 4:5), all looked at. The mends before the films:
+   - titles kept to three lines;
+   - series names and notes moved off lines and bars;
+   - batdur's axis words shortened, with their meaning in the source line;
+   - ppratio's 2015 figure dropped from under the reference words.
+2. **Films offered: 19 square and 2 Reels.** All pass `check_post_film.py --strict --grid` (`check_post_film_y10y19_x.txt`, `check_post_film_y10y19_ig.txt`).
+   - Square: `rrs_run`, `sppq_bars`, `sppq_gas_map`, `sppq_storage_map`, `curtail26_run`, `curtail26_bars`, `curtailhr_share`, `curtailhr_bars`, `ercotia_bars`, `ercotia_grids`, `ppratio_bars`, `ppratio_run`, `batdur_bars`, `batdur_run`, `febmid_bars`, `febmid_run`, `westprem_bars`, `westprem_run` and `caalert_run`.
+   - Reels: `curtailhr_share` and `curtailhr_bars` (Y13 survives R0, so it is the one offered for everyone's feed).
+   - The Reels of `curtailhr_share` draw 5 am to 9 pm only; neither year holds any turned-away solar outside those hours (checked in the builder, and said in the source line).
+3. **Not offered as films:**
+   - `rrs_bars` and `caalert_bars`: stills only. rrs_bars has one dominant bar; caalert_bars was 34% empty and 73% front-loaded, because three of its five years hold no alert.
+   - Reels of Y10 to Y12 and Y14 to Y19: none, as for the trade findings of earlier parts. Those of Y15 to Y19 were tried at scale 1.3 and 1.1 and stayed 25% to 32% empty.
+4. **First five seconds: 24 readers** (films 145 to 168, `posts/first5_y10y19.md`). Each said rightly what the chart measures; five films were mended and read again:
+
+   | Film | Reader said | Mended |
+   |---|---|---|
+   | curtail26_bars (150, 164) | the title's last word over the figure | three-line title, scale 1.2, two-line note |
+   | sppq_gas_map, sppq_storage_map (147, 148; 165, 166) | the figure has no unit | words begin "GW of" |
+   | batdur_bars (157, 167) | "Central (SPP)" against the axis's "Plains" | the figure's names match the axis |
+   | westprem_run (162, 168) | "$75 a MWh" read as a caption | the unit on the $50 tick |
+
+**For Samuel's eye.**
+- Bar films: the big figure names a bar as it starts to grow (six readers). It is how every bar film of this chain moves.
+- Tile maps: tiles not yet lit read as zero (four readers).
+- rrs_run (145): the figure holds one year while the line runs on to the next (the frames' spacing). Left.

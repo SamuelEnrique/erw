@@ -2162,3 +2162,29 @@ Scored for round Y34 (nine sent): q665 battery power against stored energy, q668
 **Dead in Part AJ.**
 - **Failed the panel:** q661, q666, q671, q676 and q677.
 - **Not sent:** see above.
+
+## The films of Y10 to Y19, offered and not (16 December, 14:16 UTC)
+
+Stills (40) and films rendered under the build lock. They were mended on `check_post_film.py --strict --grid` and on 24 first-five-second readers, each of whom said rightly what the chart measures (`posts/first5_y10y19.md`). The details are in `posts/film_checks.md`, Parts AE to AJ.
+- **Offered, square and Reels:** Y13 (`curtailhr_share`, `curtailhr_bars`).
+- **Offered, square only:**
+  - Y10: `rrs_run`;
+  - Y11: `sppq_bars`, `sppq_gas_map`, `sppq_storage_map`;
+  - Y12: `curtail26_run`, `curtail26_bars`;
+  - Y14: `ercotia_bars`, `ercotia_grids`;
+  - Y15: `ppratio_bars`, `ppratio_run`;
+  - Y16: `batdur_bars`, `batdur_run`;
+  - Y17: `febmid_bars`, `febmid_run`;
+  - Y18: `westprem_bars`, `westprem_run`;
+  - Y19: `caalert_run`.
+- **Stills only:** `rrs_bars` (one dominant bar) and `caalert_bars` (three of five years hold no alert: 34% empty, 73% front-loaded).
+- **Reels:** none for Y15 to Y19 (25% to 32% empty at scale 1.1 and 1.3), and none for the other trade findings, as before.
+- **The charts' final names:**
+  - Y16: `batdur_bars` (hours at full power, by grid) and `batdur_run` (each grid's battery power by the year it started, Texas against California);
+  - Y18: `westprem_bars` (West Texas's price for each $1 in Houston, each year) and `westprem_run` (the two zones' prices);
+  - Y19: `caalert_bars` (the alerts each year) and `caalert_run` (each day's peak, July to September, 2026 against 2022).
+- **Two of these repeat items already on Samuel's page:**
+  - Y10 repeats item 78 (Y2), by another table.
+  - Y12 repeats item 75 (X1), to another day.
+  - Both are put to his ruling.
+- **On Samuel's review page:** items 86 to 95.

@@ -527,6 +527,87 @@ Numbered on from item 83. No candidate stopped every reader; two stopped every p
 
 85. **By Berkeley Lab's estimate, power from a big American solar farm that began running in 2024 costs a median $60 a MWh before tax credits: less than half the $137 of farms of 2014, but up from $50 for farms of 2021, and higher each year since (2024 dollars).** Every investor and engineer stopped in every draw; four would pass it on (round Y27). Careful: an estimate of cost, not a price paid (2024's farms with a known contract price have a median of $32); medians over farms, not weighted by size; no cause of the rise is held. Stills only: `pvcost_run`, `pvcost_bars` (square and 4:5); neither film meets the empty rule.
 
+## Added on 16 December: rounds Y29, Y32, Y33 and Y34 (Parts AE to AJ)
+
+Numbered on from item 85. Round Y28 kept nothing. Item 89 survives R0; the rest stopped every professional in every draw.
+- Nineteen square films pass, and two Reels for item 89 (`docs/state/c920/posts/first5_y10y19.md`).
+- Stills and films are in `docs/research/motion/posts/c920/`.
+- Items 86 and 88 repeat items 78 and 75: see "For your ruling".
+
+### For the trade, and item 89 for everyone
+
+86. **The price Texas's grid pays a day ahead for its responsive reserve averaged $1.57 a MW for each hour from 1 January to 30 October 2026: 94% below the same days of 2023 ($24.52), and lower each year since (2024 $6.40, 2025 $2.79).**
+    - Readers: every investor and engineer stopped in every draw; five would pass it on (round Y29).
+    - Careful: a price, not a cost (no quantity read); 2021's storm year is left out of the charts; no cause is held.
+    - Film: `rrs_run_x` (square). Stills: `rrs_run`, `rrs_bars`.
+    - The same story as item 78.
+
+87. **Gas is the largest single kind of project waiting to connect to the Southwest Power Pool's grid: of the 134 GW in SPP's queue on 7 December 2026, fuel-burning plants, nearly all gas, are 35 GW, just ahead of batteries at 30 GW.**
+    - Readers: every investor and engineer stopped in every draw (round Y29).
+    - Careful:
+      - batteries with hybrids (49.7 GW) exceed gas;
+      - one day's queue, so no trend;
+      - a request is not a plant.
+    - Films: `sppq_bars_x`, `sppq_gas_map_x`, `sppq_storage_map_x` (square).
+    - The maps draw each state's gas and each state's batteries and hybrids; the whole queue, the third measure proposed, hides the split.
+
+88. **From 1 January to 3 December 2026 California's grid operator curtailed 5.6 million MWh of solar and wind power, more than in any whole year since at least 2019, and 1.5 times the same days of 2025; 92% of it was solar.**
+    - Readers: every investor stopped in every draw (round Y29).
+    - Careful: curtailment, not output; more than one cause, none named; held from 2019.
+    - Films: `curtail26_run_x`, `curtail26_bars_x` (square).
+    - The same story as item 75.
+
+89. **California now turns away the most solar power between 2 and 3 in the afternoon, not at noon as in 2019: 12% of 2026's turned-away solar fell in that hour, 24% from 2 to 4 pm. From January to November 2026 it turned away 5.1 TWh of solar, 49% more than in the same months of 2025.**
+    - Readers: survives R0; all nine stopped (round Y32).
+    - Careful:
+      - "turns away": 98.7% was plants that bid to be turned down;
+      - Pacific clock hours, and the shift holds under both clocks;
+      - why the peak moved is not in the table.
+    - Films: `curtailhr_share_x`, `curtailhr_bars_x` (square), `curtailhr_share_ig`, `curtailhr_bars_ig` (Reels).
+
+90. **Texas's grid signed connection agreements for 54.6 GW of new plants and batteries in 2025, nearly twice its 29.0 GW of 2024 and more than any other American grid; California's came next with 31.0 GW among the agreements that carry a year.**
+    - Readers: every investor and engineer stopped in every draw (round Y32).
+    - Careful:
+      - 177 GW of 499 GW signed carry no year, so no share of the US is given (the ranking holds either way);
+      - an agreement is not a plant.
+    - Films: `ercotia_bars_x`, `ercotia_grids_x` (square).
+
+91. **In Texas, power from 4 to 9 pm now costs 68% more than from noon to 4 pm: in 2026 to 14 December the median real-time price was $33.97 a MWh in the evening against $20.17 at midday. From 2015 to 2020 the two were within 4% every year.**
+    - Readers: every investor and engineer stopped in every draw (round Y33).
+    - Careful:
+      - the ratio, not the dollars (the dollar gap was as wide in 2022);
+      - medians leave out the spikes;
+      - Houston's 2026 is below its 2025.
+    - Films: `ppratio_bars_x`, `ppratio_run_x` (square).
+
+92. **Texas's grid now has more battery power than California's, but California's batteries hold nearly twice the energy: 19.6 GW against 17.3 GW, 33.0 GWh against 59.7 GWh. Texas's run about 1.7 hours at full power, California's about 3.5.**
+    - Readers: every investor and engineer stopped in every draw; six would pass it on (round Y34).
+    - Careful: ERCOT and CAISO, not the states; the fleet's hours, not any one battery's.
+    - Films: `batdur_bars_x` (hours by grid), `batdur_run_x` (power by the year it started) (square).
+
+93. **Last February, the median real-time price of power in Texas from noon to 4 pm was $2.99 a MWh, the lowest of any month since 2015; from 4 to 9 pm it was $25.89. At least a quarter of the midday prices were below zero.**
+    - Readers: every investor and engineer stopped in every draw (round Y34).
+    - Careful: wholesale, not a bill; the lowest of 144 months, spring included.
+    - Films: `febmid_bars_x`, `febmid_run_x` (square).
+    - The same table as item 91.
+
+94. **In 2025, real-time power in ERCOT's West load zone cost 25% more than in Houston's: $42.16 against $33.66 a MWh, 1 January to 13 December. Over the same days of 2026 the two were level, $34.14 and $34.15.**
+    - Readers: every investor and engineer stopped in every draw; six would pass it on (round Y34).
+    - Careful:
+      - load zones, not hubs (at the hubs the West was not dearer in 2025);
+      - below Houston before, so never "for the first time";
+      - means move with spikes.
+    - Films: `westprem_bars_x`, `westprem_run_x` (square).
+
+95. **On 9 September 2026 California's grid met 49,959 MW of demand, 1,145 MW short of its 2022 peak (51,104 MW on 6 September 2022). In 2022 the operator issued eleven energy emergency alerts; in 2026 it issued none.**
+    - Readers: every investor and engineer stopped in every draw (round Y34).
+    - Careful:
+      - 2.2% short, not "within 2%";
+      - EIA's hourly figure, not CAISO's own record;
+      - 2024 and 2025 had no alert either, though their peaks were lower;
+      - no cause is claimed.
+    - Film: `caalert_run_x` (square). Stills: `caalert_run`, `caalert_bars` (the bars are a still only).
+
 ## Dropped, with the reason
 
 - **Texas added 3.6 times California's batteries.** It counts megawatts, not megawatt-hours: in stored energy, California's grid holds 1.8 times Texas's.
@@ -629,5 +710,18 @@ Numbered on from item 83. No candidate stopped every reader; two stopped every p
 - **Oil reserves' year.** Item 72 ends at 2021, the newest year the warehouse holds; EIA has published later years. Either a data chain refreshes `eia_crude_reserves_annual` (it needs your word), or the post says "at the end of 2021". No film is rendered until you rule.
 - **Notes set high, and bar figures ahead of their bars.** To keep the last frame under a quarter empty, some notes sit high above their points, near a gridline of another value (three first-five-second readers named it: items 65, 66 and 75). In the bar films the big number names a bar a moment before it has grown (five readers), as in every earlier batch.
 - Chain 880's unlanded branch also holds a state price map and an Easter film. This chain's figures are its own (January to September against the same months, not the twelve months to September), and so are its words.
+
+- **The reserve twice.**
+  - Item 78 (round Y23) gives $1.61, from the ERW's monthly roll-up, January to October, weighted by hours.
+  - Item 86 (round Y29) gives $1.57, the mean of daily means to 30 October.
+  - Both figures are right, but they are one story. Post one. The films differ: `reserve_run` and `rrs_run`.
+- **Curtailment three times.**
+  - Item 75 runs to 12 December (5.7 billion kWh, 51% more than 2025's same days).
+  - Item 88 runs to 3 December (5.6 million MWh, 1.5 times).
+  - Item 89 is the hour of the day.
+  - Post item 75 or item 88, not both; item 89 can stand beside either.
+- **Texas's price, three times.** Items 91 (evening against midday), 93 (February's midday) and 94 (West Texas against Houston) are all Texas wholesale prices; 91 and 93 read the same table. Space them, or post one.
+- **No Reels for items 86 to 95 but 89.** As with the earlier trade findings, their Reels stayed 25% to 40% empty.
+- **The SPP tile maps.** Four first-five-second readers took tiles not yet lit for zero. It is how every tile film of this chain moves.
 
 How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of each later batch scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md`, `round_y9.md`, `round_y10.md`, `round_y11.md`, `round_y12.md`, `round_y13.md`, `round_y14.md`, `round_y15.md`, `round_y16.md` and `round_y17.md` to `round_y24.md`, and `docs/state/c920/posts/film_checks.md`.

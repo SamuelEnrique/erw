@@ -189,9 +189,16 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 - 13:03 to 13:10 UTC. Round Y34 on Part AJ: registered at 13:06 (`preregistered_y34.md`, 10 claim checks, 0 differ; q664 withdrawn, California's wind and solar change source at 16 December 2025), nine readers, valid (Thanksgiving 3/3, negative 0). None survives R0. **Four kept for the trade:** Y16 (q665, Texas's grid more battery power, California's nearly twice the energy), Y17 (q668, February's $2.99 midday, the lowest of 144 months), Y18 (q667, West Texas's lost premium; it has come and gone before), Y19 (q663, California's peak with no alert). The readers caught one of our words: 49,959 MW is 2.2% below 51,104 MW, not "within 2%"; mended to "1,145 MW short".
 - 13:10 to 13:16 UTC. Part AJ's answers extended for the four (route 2 first each time): 368 figures, 0 differ, reprints exit 0. Specs `build_specs_ai.py`'s sibling `build_specs_aj.py` (94 checks): batdur, febmid, westprem, caalert, bars and run each.
+- 13:16 to 13:31 UTC. Part AK (q681 to q700): questions committed before any table was opened (13:18); route 2 committed before route 1 (13:25; q699 mended at 13:29 to take all generating companies only); route 1 and route 2 agree on 407 figures; all 20 reprints exit 0 (13:31). Refused as asked: q685, q686, q691, q696; in part: q681, q689, q693, q695.
+- 13:38 to 14:12 UTC. Renders under the build lock (erw-land3 absent, 4.0 GB free):
+  - stills for Y15 to Y19 (13:38);
+  - square films for Y12 to Y19 and the Reels of Y13 (13:52, 13:57);
+  - Y15 to Y19's Reels tried at scale 1.3 and 1.1, still 25% to 32% empty: none offered;
+  - `caalert_bars` is a still only (34% empty, 73% front-loaded).
+- 13:58 to 14:16 UTC. First-five readers, films 145 to 168 (24): each said rightly what its chart measures. Five films were mended, rendered again and read again (14:12, `51ba099e9`): `curtail26_bars`, the two SPP maps, `batdur_bars` and `westprem_run`. All 21 offered films pass `check_post_film --strict`. Recorded in `first5_y10y19.md`, `film_checks.md`, `candidates.md` and the review page (items 86 to 95, with rulings: the reserve twice, curtailment three times, Texas's price three times).
 
 ## Next
 
-- Renders when 3 GB is free and `erw-land3` absent (13:16: 1.7 GB, present): Y15's stills (`ppratio_bars`, `ppratio_run`) and Y16 to Y19's (`batdur`, `febmid`, `westprem`, `caalert`, bars and run), then the films `ercotia_bars_x`, `ercotia_grids_x`, `curtail26_bars_x` (specs mended, stills at 26 to 27% empty), the Reels of `curtailhr_share` and `curtailhr_bars`, and Y15 to Y19's films; then first-five readers (from film 145), `film_checks.md`, `first5_*.md`, `candidates.md`, the review page.
-- Part AK (q681 to q700), then round Y35.
-- Row C920-23 when the renders are in.
+- Round Y35 on Part AK: q693 checked first (CAL -31.7% and BPAT -33.6%: a source change or the CAISO break of 16 December 2025?).
+- Row C920-23 for chain 900 once Y35 is in.
+- Part AL (q701 to q720), then on.
