@@ -1,5 +1,5 @@
 # Chain 920, q831: How much power did California's batteries send to the grid in the evening peak of the first two weeks of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
 # Careful: CAISO's Today's Outlook, batteries (five-minute MW, positive when sending power to the grid): the energy sent in the evening, 16:00 to 21:00 Pacific, of 1 to 15 December, MWh, and the highest five-minute output, each year.
 # caiso_battery_storage: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # caiso_battery_storage: Retrieved: 20261216T083411Z (UTC) by warehouse/connectors/caiso_outlook.py

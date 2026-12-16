@@ -1,5 +1,5 @@
 # Chain 920, q837: Which grid's power gave off the least carbon dioxide for each MWh in the first days of December 2026, and which the most, against the same days of 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
 # Careful: In part: carbon_intensity_hourly ends 29 November 2026, so no December. The ERW's hourly carbon intensity of the power used in each grid (intensity_demand, imports counted), kg CO2 per MWh, the mean of the hours of 1 to 29 November (UTC), 2026 against 2025.
 # carbon_intensity_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows
 # carbon_intensity_hourly: Retrieved: 20261202T131906Z (UTC) by warehouse/derived/carbon_intensity.py

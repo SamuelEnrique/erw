@@ -1,5 +1,5 @@
 # Chain 920, q825: At California's newest carbon allowance auction, how far above the floor price did allowances sell, and how much of what was offered sold, against the same auction a year earlier?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
 # Careful: In part: the table holds no floor (reserve) price. CARB's quarterly auction results, the current-vintage auction: the settlement price (USD per allowance, a metric ton of CO2), the allowances offered and sold; November 2026 against November 2025.
 # carb_auction_allowance_prices: Retrieved: 20261216T183930Z (UTC) by warehouse/connectors/carbon_auctions.py
 # carb_auction_allowance_prices: Source: carb:auction-results-summary California Air Resources Board, Summary of Joint Auction Settlement Prices and Results (PDF, Last updated November 2026; linked from https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/auction-information), https://ww2.arb.ca.gov/sites/default/files/2020-08/results_summary.pdf

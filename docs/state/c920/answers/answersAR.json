@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T18:50:12Z",
+ "built": "2026-12-16T18:54:46Z",
  "tables": {
   "eia_product_spot_prices": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows",
@@ -734,17 +734,19 @@
    "id": "q834",
    "question": "How much solar and wind power did California hold back in 2026 so far, against the same span of 2025, and how much of it in December?",
    "status": "answered",
-   "sentence": "California held back 5.68 million MWh of solar and wind from 1 January to 14 December 2026, 52% more than in the same span of 2025 and 8.9% of what they could have made (2025: 4.6%); the first 14 days of December held back 82 thousand MWh, against 9.4 thousand in 2025.",
+   "sentence": "California held back 5.68 million MWh of solar and wind from 1 January to 14 December 2026, 52% more than in the same span of 2025; on the 281 days holding output too, 7.3% of what they could have made (2025: 4.6%); the first 14 days of December held back 82 thousand MWh, against 9.4 thousand in 2025.",
    "figures": {
     "last_day": "2026-12-14",
     "days_ytd_2025": 348,
     "curtailed_ytd_2025_mwh": 3745718.165,
+    "days_with_generation_ytd_2025": 348,
     "share_of_output_ytd_2025_pct": 4.636884792156636,
     "days_dec_2025": 14,
     "curtailed_dec_2025_mwh": 9375.97,
     "days_ytd_2026": 348,
     "curtailed_ytd_2026_mwh": 5680686.351,
-    "share_of_output_ytd_2026_pct": 8.858859782627052,
+    "days_with_generation_ytd_2026": 281,
+    "share_of_output_ytd_2026_pct": 7.342916776161287,
     "days_dec_2026": 14,
     "curtailed_dec_2026_mwh": 81564.735,
     "ytd_change_pct": 51.65813605733467,
@@ -754,7 +756,7 @@
    "tables": [
     "caiso_curtailment_daily"
    ],
-   "careful": "CAISO's daily production and curtailment data, MWh: solar and wind curtailed together, 1 January to 14 December (the last day held) and 1 to 14 December of each year; the share is curtailed over curtailed plus produced.",
+   "careful": "CAISO's daily production and curtailment data, MWh: solar and wind curtailed together, 1 January to 14 December (the last day held) and 1 to 14 December of each year; the share is curtailed over curtailed plus produced, over the days holding both (2026's generation rows miss 67 of the 348 days its curtailment rows hold; round Y42).",
    "note": ""
   },
   {

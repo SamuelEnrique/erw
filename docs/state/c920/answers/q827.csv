@@ -1,5 +1,5 @@
 # Chain 920, q827: In November 2026, how much more did gas cost in Europe and in Asia than in the United States, against November 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
 # Careful: In part: the IMF's table holds no US gas price. IMF Primary Commodity Prices, USD per million Btu, monthly: Natural gas, EU (PNGASEU) and LNG, Asia (PNGASJP), November 2026 against November 2025, each against every month from January 2019.
 # imf_commodity_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # imf_commodity_prices: Retrieved: 20261214T161115Z (UTC) by warehouse/connectors/imf_pcps.py

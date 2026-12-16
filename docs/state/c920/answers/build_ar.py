@@ -395,7 +395,8 @@ def main():
     rows = []
     f = answer("q834", "How much solar and wind power did California hold back in 2026 so far, against the same span of 2025, and how much of it in December?", "", [], rows, [T],
                "CAISO's daily production and curtailment data, MWh: solar and wind curtailed together, 1 January to 14 December (the last day held) "
-               "and 1 to 14 December of each year; the share is curtailed over curtailed plus produced.")
+               "and 1 to 14 December of each year; the share is curtailed over curtailed plus produced, over the days holding both (2026's "
+               "generation rows miss 67 of the 348 days its curtailment rows hold; round Y42).")
     set_("q834", f, "last_day", last)
     for y in ("2025", "2026"):
         for span, lo in (("ytd", "01-01"), ("dec", "12-01")):
@@ -404,13 +405,15 @@ def main():
             set_("q834", f, f"days_{span}_{y}", len(ds)); set_("q834", f, f"curtailed_{span}_{y}_mwh", c_)
             rows.append(row(T, "caiso:ISO", f"curtailed_solar_and_wind_mwh_{span}", f"{y}-{lo}T00:00:00Z", c_, span, y))
             if span == "ytd":
-                g_ = sum(vv["solar_generation_mwh"].get(d, 0.0) + vv["wind_generation_mwh"].get(d, 0.0) for d in ds)
-                set_("q834", f, f"share_of_output_ytd_{y}_pct", 100 * c_ / (c_ + g_))
+                db = [d for d in ds if d in vv["solar_generation_mwh"] and d in vv["wind_generation_mwh"] and d in vv["curtailed_wind_mwh"]]
+                cb = sum(vv["curtailed_solar_mwh"][d] + vv["curtailed_wind_mwh"][d] for d in db)
+                g_ = sum(vv["solar_generation_mwh"][d] + vv["wind_generation_mwh"][d] for d in db)
+                set_("q834", f, f"days_with_generation_ytd_{y}", len(db)); set_("q834", f, f"share_of_output_ytd_{y}_pct", 100 * cb / (cb + g_))
     set_("q834", f, "ytd_change_pct", 100 * (f["curtailed_ytd_2026_mwh"] / f["curtailed_ytd_2025_mwh"] - 1))
     set_("q834", f, "dec_share_of_ytd_2026_pct", 100 * f["curtailed_dec_2026_mwh"] / f["curtailed_ytd_2026_mwh"])
     A["q834"]["sentence"] = (f"California held back {f['curtailed_ytd_2026_mwh'] / 1e6:.2f} million MWh of solar and wind from 1 January to 14 December 2026, "
-                             f"{f['ytd_change_pct']:.0f}% more than in the same span of 2025 and {f['share_of_output_ytd_2026_pct']:.1f}% of what they could have made "
-                             f"(2025: {f['share_of_output_ytd_2025_pct']:.1f}%); the first 14 days of December held back {f['curtailed_dec_2026_mwh'] / 1e3:,.0f} thousand "
+                             f"{f['ytd_change_pct']:.0f}% more than in the same span of 2025; on the {f['days_with_generation_ytd_2026']} days holding output too, "
+                             f"{f['share_of_output_ytd_2026_pct']:.1f}% of what they could have made (2025: {f['share_of_output_ytd_2025_pct']:.1f}%); the first 14 days of December held back {f['curtailed_dec_2026_mwh'] / 1e3:,.0f} thousand "
                              f"MWh, against {f['curtailed_dec_2025_mwh'] / 1e3:,.1f} thousand in 2025.")
 
     # ---------------- q835

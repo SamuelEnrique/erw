@@ -1,5 +1,5 @@
 # Chain 920, q835: How much generating capacity was out of service in the first half of December 2026, against the same days of 2025, in each grid held?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
 # Careful: In part: the outage table holds CAISO and SPP. Generating capacity on outage, MW, hourly: the mean and the most of the hours of 1 to 14 December (UTC), each year; SPP's own footprint (spp:SPP) compared, its western part (spp:SWPW, from April 2026) apart; SPP's by fuel.
 # generation_outages_hourly: Retrieved: 20261216T025941Z (UTC) by warehouse/connectors/grid_outages.py
 # generation_outages_hourly: Source: spp:CAP-GEN-OUTAGE Southwest Power Pool (SPP), Capacity of Generation on Outage, https://portal.spp.org/pages/capacity-of-generation-on-outage; caiso:CURTAILED-NONOP-GEN California Independent System Operator (CAISO), Curtailed and Non-Operational Generator Prior Trade Date Report, https://www.caiso.com/documents/curtailed-non-operational-generator-prior-trade-date-report-20261118.xlsx

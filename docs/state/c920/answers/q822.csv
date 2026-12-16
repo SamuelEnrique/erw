@@ -1,5 +1,5 @@
 # Chain 920, q822: Are the funds that trade natural gas futures betting on a higher or a lower price going into this winter, against last December and every December held?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
 # Careful: CFTC's disaggregated Commitments of Traders, NYMEX natural gas (contract 023651): managed money (funds) long, short and net (long less short) contracts, and open interest, in the first report dated in December of each year, 2015 to 2026.
 # cftc_cot_positions: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
 # cftc_cot_positions: Retrieved: 20261205T152838Z (UTC) by warehouse/connectors/cftc_cot.py

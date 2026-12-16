@@ -1,5 +1,5 @@
 # Chain 920, q836: Which grid's own day-ahead forecast of demand missed by the most in the first days of December 2026, and was it further off than in the same days of 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
 # Careful: EIA-930: each grid's own day-ahead forecast of demand against its demand, the seven ISO grids, unscreened hours; the miss is the mean of |forecast less demand| over demand, percent, 1 to 14 December (UTC), each year. ERCOT's 2025 span holds 288 hours.
 # eia930_forecast_error_hourly: Source: erw:forecast_error ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/forecast_error.md
 # eia930_forecast_error_hourly: File holds 4837814 rows, one build; rebuilt whole by each run.

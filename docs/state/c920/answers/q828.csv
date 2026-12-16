@@ -1,5 +1,5 @@
 # Chain 920, q828: Which grid held back the most wind and solar power from January to November 2026, and did it hold back more than in the same months of 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
 # Careful: In part: the monthly table holds two grids, CAISO and SPP. Wind and solar curtailed (held back), MWh, every kind together, January to November of each year.
 # iso_curtailment_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows
 # iso_curtailment_monthly: Retrieved: 20261202T134724Z (UTC) by warehouse/derived/iso_curtailment_monthly.py

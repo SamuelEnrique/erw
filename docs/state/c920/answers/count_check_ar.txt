@@ -434,12 +434,14 @@ q834 curtailed_ytd_2025_mwh: route 2 3745718.165  route 1 3745718.165  equal
 q834 curtailed_ytd_2026_mwh: route 2 5680686.351  route 1 5680686.351  equal
 q834 days_dec_2025: route 2 14  route 1 14  equal
 q834 days_dec_2026: route 2 14  route 1 14  equal
+q834 days_with_generation_ytd_2025: route 2 348  route 1 348  equal
+q834 days_with_generation_ytd_2026: route 2 281  route 1 281  equal
 q834 days_ytd_2025: route 2 348  route 1 348  equal
 q834 days_ytd_2026: route 2 348  route 1 348  equal
 q834 dec_share_of_ytd_2026_pct: route 2 1.435825355604112  route 1 1.435825355604112  equal
 q834 last_day: route 2 '2026-12-14'  route 1 '2026-12-14'  equal
 q834 share_of_output_ytd_2025_pct: route 2 4.636884792156636  route 1 4.636884792156636  equal
-q834 share_of_output_ytd_2026_pct: route 2 8.858859782627052  route 1 8.858859782627052  equal
+q834 share_of_output_ytd_2026_pct: route 2 7.342916776161287  route 1 7.342916776161287  equal
 q834 ytd_change_pct: route 2 51.65813605733467  route 1 51.65813605733467  equal
 q835 ISO_change_pct: route 2 1.930156548371098  route 1 1.930156548371098  equal
 q835 ISO_hours_2025: route 2 336  route 1 336  equal
@@ -622,4 +624,4 @@ q840 KPHL_grid: route 2 'PJM'  route 1 'PJM'  equal
 q840 KPHL_nov_min_f: route 2 39.3  route 1 39.3  equal
 q840 coldest_station: route 2 'KOKC'  route 1 'KOKC'  equal
 q840 mildest_station: route 2 'KLAX'  route 1 'KLAX'  equal
-624 figures recounted, 0 differ
+626 figures recounted, 0 differ

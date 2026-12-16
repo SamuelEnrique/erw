@@ -1,5 +1,5 @@
 # Chain 920, q833: How much wind power did the central plains grid hold back in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:50:12Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
 # Careful: SPP's daily curtailment of wind and solar (every kind together), MWh, 1 to 15 December of each year, SPP's own footprint (spp:SPP); its western part (spp:SWPW) apart, from 2026.
 # spp_curtailment_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # spp_curtailment_daily: Retrieved: 20261216T083219Z (UTC) by warehouse/connectors/curtailment.py
