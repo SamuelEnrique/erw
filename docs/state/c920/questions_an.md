@@ -1,4 +1,4 @@
-# Chain 920, Part AN: twenty questions (q741 to q760), written before any table was opened for them (16 December 2026, 17:25 UTC)
+# Chain 920, Part AN: twenty questions (q741 to q760), written before any table was opened for them (16 December 2026, 17:19 UTC)
 
 The next twenty, in the way of Parts A to AM: questions a reader of December, the holidays and the turn of the year might ask, written down before any of their tables was opened. The tables were taken from those no question had used (`runs/c920/unused_after_am.txt`, 58 tables).
 
