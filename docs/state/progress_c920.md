@@ -91,11 +91,15 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - 23:42 to 23:51: Part N answered by route 1, 19 of 20 (`fd7c8e0ec`); q239 (electricity per person by country) refused by name: no table holds any country's population. The coldest day of last winter (25 January 2026) has no EIA-930 rows for the Carolinas, so q227 compares the three days over the 12 regions complete on all of them, and says so.
 - 23:53: route 2 (`count_csv_n.py`): 127 figures recounted, 0 differ (`e2c36795c`).
 - 23:55: round Y12 registered before any reader (`8f1b210e8`): nine Part N candidates, controls word for word; nine readers launched.
+- About 23:58 to 00:00 (16 December): round Y12 scored (`1fe7849f8`). Valid: Thanksgiving 3/3, negative 0, queue 0. A year's electricity bill, the South against New England (q221), survived R0, the ninth candidate to do so and the first that all nine readers stopped for; four professionals said electricity alone leaves out heating fuel, true (SEDS 2024, all home energy: New England $3,529, the South $2,173), so it was mended. Christmas Eve (q226) and imported crude (q232) passed R4 in every draw on the outsider alone. LNG, coal on the coldest day and the Texas wholesale share for the trade.
+- 00:00 to 00:02: route 1 and route 2 extended for the films (`bc57f0554`): the US bill and all home energy of 2024 (q221), the end of December (q226), every year since 2001 (q232); 140 figures, 0 differ.
+- 00:02 to 00:35: Part N specs, stills and films (`365af3606`, `817cc8d88`, `71a9b8a03`). The first build reused three ids of earlier parts (`homebill_bars`, `xmas_bars`, `xmas_run`) and overwrote their specs and stills in the working tree; restored from git before any commit, renamed `rbill_*` and `xeve_*`, and `build_specs_n.py` now refuses an id another builder makes. 114 checks equal; twelve films pass the strict check; eight first-5 readers (films 72 to 79) all said what the charts measure; the bill bars and the Christmas line were remade so the point lands within five seconds.
+- 00:36 to 00:45: records (`5d9fcee40`, `8fb6f9cef`): `candidates.md` Part N, `film_checks.md`, `first5_n.md`, the review page (items 8, 17, 20 and 40 to 42, all items renumbered with their references; two rulings).
 
 ## Where things are
 
 - Questions and answers: `docs/state/c920/questions_40.md`, `questions_20.md`, `questions_f.md`, `questions_g.md`, `questions_h.md`, `questions_i.md`, `questions_j.md`, `questions_k.md`, `questions_l.md`, `questions_m.md`, `questions_n.md`, `docs/state/c920/answers/` (`build.py`, `build20.py`, `build_f.py`, `build_g.py`, `build_h.py`, `answers.json`, `answers20.json`, `answersF.json`, `answersG.json`, `answersH.json`, `answersI.json`, `answersJ.json`, `answersK.json`, `answersL.json`).
-- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y11.md`, `batch12.md` and `preregistered_y12.md`, `answers/`).
+- Reader rounds: `docs/reviews/yearend-2026-12-15/` (`round_y1.md` to `round_y12.md`, `batch12.md` and `preregistered_y12.md`, `answers/`).
 - Scoring and the findings kept: `docs/state/c920/candidates.md`.
 - Specs and their builder: `motion/specs/posts/c920/`, `docs/state/c920/posts/build_specs.py`, `build_specs20.py`, `build_specs_f.py`, `build_specs_g.py`, `build_specs_h.py`, `build_specs_i.py`, `build_specs_j.py`, `build_specs_k.py`, `build_specs_l.py`, `build_specs_m.py`.
 - Stills, films, frames: `docs/research/motion/posts/c920/`. Film checks: `docs/state/c920/posts/film_checks.md`.
@@ -103,5 +107,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Score round Y12 (tally, faults checked against the tables, `round_y12.md`); films from 72 for the survivors.
-- Then `candidates.md` Part N, `film_checks.md`, `first5_n.md`, the review page, row C920-11, and Part O (q241 to q260).
+- Tree-walking tests, merge origin/main, row C920-11 on this branch, tell chain 900.
+- Part O (q241 to q260): questions before any table, then the same steps; films from 80.
