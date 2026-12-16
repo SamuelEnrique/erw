@@ -1,5 +1,5 @@
 # Chain 920, q1010: How heavy and how sour was the crude oil America's refineries ran from January to July 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:35:50Z
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:41:32Z
 # Careful: In part: the simple mean of EIA's monthly weighted averages of the API gravity (higher is lighter) and sulfur content (percent) of crude oil input to US refineries, January to July of each year from 1985.
 # eia_crude_quality_monthly: Retrieved: 20261024T041020Z (UTC) by warehouse/connectors/eia_crude_quality.py; 0 requests of 10
 # eia_crude_quality_monthly: Source: eia:petroleum/pnp/crq U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil input qualities (API v2, route petroleum/pnp/crq), https://api.eia.gov/v2/petroleum/pnp/crq/

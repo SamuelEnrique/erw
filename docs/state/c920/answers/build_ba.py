@@ -434,8 +434,9 @@ def main():
 
     # ---------------- q1015
     T = "eia860m_retired_generators_all"
-    d = read(T, usecols=["status_date", "nameplate_mw", "technology_group"])
+    d = read(T, usecols=["status_date", "nameplate_mw", "net_summer_mw", "technology_group"])
     d["y"] = d.status_date.fillna("").astype(str).str[:4]; d = d[d.y != ""].copy(); d["mw"] = pd.to_numeric(d.nameplate_mw, errors="coerce").fillna(0.0)
+    d["ns"] = pd.to_numeric(d.net_summer_mw, errors="coerce").fillna(0.0)
     mw = d.groupby("y").mw.sum(); n = d.groupby("y").size(); g = d[d.y.isin(YRS)].groupby(["y", "technology_group"]).mw.sum()
     yy = [y for y in sorted(mw.index) if y <= "2025"]
     rows = []
@@ -450,6 +451,16 @@ def main():
     set_("q1015", f, "change_pct_vs_2024", pc(mw["2025"], mw["2024"]))
     set_("q1015", f, "last_smaller_year", max(y for y in yy if y < "2025" and mw[y] < mw["2025"]))
     set_("q1015", f, "max_mw", float(max(mw[y] for y in yy)))
+    ns = d.groupby("y").ns.sum()
+    for y in yy:
+        set_("q1015", f, f"ns_mw_{y}", float(ns[y]))
+    N = {y: float(ns[y]) for y in yy}
+    set_("q1015", f, "ns_last_smaller_year", max(y for y in yy if y < "2025" and ns[y] < ns["2025"])); set_("q1015", f, "ns_change_pct_vs_2024", pc(ns["2025"], ns["2024"]))
+    set_("q1015", f, "ns_max_year", rank(N, "2025")[1]); set_("q1015", f, "ns_max_mw", max(N.values())); set_("q1015", f, "ns_mw_2026_so_far", float(ns["2026"]))
+    e = d[(d.y >= "2005") & (d.y <= "2025")]
+    for (y, k), v in e.groupby(["y", "technology_group"]).ns.sum().items():
+        set_("q1015", f, f"ns_{k}_mw_{y}", float(v))
+        rows.append(row(T, f"eia860m:retired:{k}", "net_summer_mw, sum", f"{y}-01-01T00:00:00Z", float(v), "retired that year (MW, net summer)", k))
     for (y, k), v in g.items():
         set_("q1015", f, f"{k}_mw_{y}", float(v))
     g5 = g["2025"]; t_ = max(g5.index, key=lambda k: (g5[k], k)); set_("q1015", f, "top_group_2025", t_); set_("q1015", f, "top_group_2025_mw", float(g5[t_]))
@@ -461,7 +472,7 @@ def main():
     # ---------------- q1016
     T = "ercot_large_load_status"
     d = read(T, usecols=["variable", "ts_utc", "value"])
-    d["d"] = d.ts_utc.str[:10]
+    d["d"] = d.ts_utc.str[:10]; d = d.drop_duplicates(["variable", "d"], keep="last")
     m = {v: dict(zip(z.d, z.value.astype(float))) for v, z in d.groupby("variable")}
     a = m["approved_to_energize_mw"]; p = m["observed_simultaneous_peak_mw"]; d0, d1 = min(a), max(a)
     rows = []
@@ -477,6 +488,14 @@ def main():
         set_("q1016", f, "new_submissions_mw", v); set_("q1016", f, "new_submissions_report", k)
     for k, v in m["new_submissions_count"].items():
         set_("q1016", f, "new_submissions_count", v)
+    o = m["observed_nonsimultaneous_peak_mw"]
+    for k in sorted(a):
+        set_("q1016", f, f"approved_mw_{k}", a[k]); set_("q1016", f, f"sim_mw_{k}", p[k]); set_("q1016", f, f"nonsim_mw_{k}", o[k])
+        rows.append(row(T, "ercot:large_load", "observed_nonsimultaneous_peak_mw", f"{k}T00:00:00Z", o[k], "report (MW)", k))
+    set_("q1016", f, "nonsim_mw_first", o[d0]); set_("q1016", f, "nonsim_mw_last", o[d1]); set_("q1016", f, "nonsim_change_mw", o[d1] - o[d0])
+    mo = max(o, key=lambda k: (o[k], k)); set_("q1016", f, "nonsim_max_mw", o[mo]); set_("q1016", f, "nonsim_max_report", mo)
+    set_("q1016", f, "nonsim_share_first_pct", 100 * o[d0] / a[d0]); set_("q1016", f, "nonsim_share_last_pct", 100 * o[d1] / a[d1])
+    set_("q1016", f, "approved_change_pct", pc(a[d1], a[d0])); set_("q1016", f, "nonsim_change_pct", pc(o[d1], o[d0]))
     for k in sorted(a):
         rows.append(row(T, "ercot:large_load", "approved_to_energize_mw", f"{k}T00:00:00Z", a[k], "report (MW)", k))
         rows.append(row(T, "ercot:large_load", "observed_simultaneous_peak_mw", f"{k}T00:00:00Z", p[k], "report (MW)", k))

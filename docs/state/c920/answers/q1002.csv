@@ -1,5 +1,5 @@
 # Chain 920, q1002: In which state did the price homes pay for natural gas rise the most from January to July 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:35:50Z
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:41:32Z
 # Careful: In part: EIA's price of natural gas delivered to homes (dollars per thousand cubic feet), the simple mean of January to July (no volumes are held to weight it), the states holding all fourteen months.
 # eia_gas_prices_state_monthly: Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30
 # eia_gas_prices_state_monthly: Source: eia:natural-gas/pri/sum U.S. Energy Information Administration, Natural Gas Monthly, prices by state (API v2, route natural-gas/pri/sum), https://www.eia.gov/naturalgas/monthly/

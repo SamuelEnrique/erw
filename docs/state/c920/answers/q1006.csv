@@ -1,5 +1,5 @@
 # Chain 920, q1006: Which company brought the most crude oil into the US from January to July 2026, and which brought the most more than in the same months of 2025?
-# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:35:50Z
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:41:32Z
 # Careful: Refused as asked: EIA's crude oil imports table holds each import by country of origin, port and grade, not by company. The ports of entry are given instead (the port rows alone, so no barrel is counted twice), thousand barrels, January to July.
 # eia_crude_imports_detail_monthly: Retrieved: 20261022T065447Z (UTC) by warehouse/connectors/eia_crude_imports_detail.py; 0 requests of 19
 # eia_crude_imports_detail_monthly: Source: eia:crude-oil-imports U.S. Energy Information Administration, Company Level Imports, crude oil imports by country to destination (API v2, route crude-oil-imports, Form EIA-814), https://www.eia.gov/petroleum/imports/companylevel/

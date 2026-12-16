@@ -1,5 +1,5 @@
 # Chain 920, q1017: How much electricity did New Zealand use from January to September 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:35:50Z
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:41:32Z
 # Careful: The Electricity Authority's demand (MWh), New Zealand and each island, January to September of each year from 2015.
 # emi_nz_generation_demand_monthly: Retrieved: 20261024T035846Z (UTC) by warehouse/connectors/emi_nz.py; the four files retrieved from 2026-10-24T03:54:31Z to 2026-10-24T03:55:42Z
 # emi_nz_generation_demand_monthly: Source: emi:generation_demand_trends Electricity Authority (New Zealand), Electricity Market Information, reports Generation trends (W_GG_C) and Demand trends (W_GD_C), https://www.emi.ea.govt.nz/Wholesale/Reports

@@ -1,5 +1,5 @@
 # Chain 920, q1008: How much oil of all kinds did the US use from January to July 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:35:50Z
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:41:32Z
 # Careful: EIA's product supplied of crude oil and petroleum products in the US (thousand barrels a day), January to July of each year from 2015, weighted by each month's days.
 # eia_petroleum_snd_monthly: Retrieved: 20261022T023332Z (UTC) by warehouse/connectors/eia_petroleum_snd.py; 0 requests of 14
 # eia_petroleum_snd_monthly: Source: eia:petroleum/sum/snd U.S. Energy Information Administration, Petroleum Supply Monthly, supply and disposition (API v2, route petroleum/sum/snd), https://www.eia.gov/petroleum/supply/monthly/
