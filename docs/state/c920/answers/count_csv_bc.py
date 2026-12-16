@@ -152,6 +152,13 @@ def q1042():
         put("q1042", f"hr_max_mw_{y}", hb[y]); put("q1042", f"hr_max_ts_{y}", ht[y])
     put("q1042", "hr_years", len(hb)); put("q1042", "hr_change_pct", pct(hb["2026"], hb["2025"])); put("q1042", "hr_x_2019", hb["2026"] / hb["2019"])
 
+    # extended for Y46's day chart: every five-minute value of 18 August 2026, California time (07:00 UTC on 18 August to 06:55 UTC on 19 August)
+    n5 = 0
+    for r in rows("caiso_battery_storage"):
+        if r["variable"] == "batteries_mw" and r["value"] and "2026-08-18T07:00:00Z" <= r["ts_utc"] <= "2026-08-19T06:55:00Z":
+            put("q1042", f"day5_{r['ts_utc']}", float(r["value"])); n5 += 1
+    put("q1042", "day5_count", n5)
+
 
 def q1043():
     best = []; m = collections.defaultdict(list)
