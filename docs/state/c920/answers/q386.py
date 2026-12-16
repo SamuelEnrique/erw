@@ -1,0 +1,63 @@
+"""Reprint the figures of question q386 of chain 920 from q386.csv alone.
+
+How many years of oil does America have left in the ground, at the rate it pumps now?
+Expected (route 1, build.py): see EXPECTED below. Uses the csv module only.
+Usage: python q386.py [q386.csv]
+"""
+import csv, os, sys
+
+SPEC = [["val", "reserves_1977", "r1977"], ["val", "production_1977", "p1977"], ["ratio", "years_1977", "reserves_1977", "production_1977"], ["val", "reserves_1978", "r1978"], ["val", "production_1978", "p1978"], ["ratio", "years_1978", "reserves_1978", "production_1978"], ["val", "reserves_1979", "r1979"], ["val", "production_1979", "p1979"], ["ratio", "years_1979", "reserves_1979", "production_1979"], ["val", "reserves_1980", "r1980"], ["val", "production_1980", "p1980"], ["ratio", "years_1980", "reserves_1980", "production_1980"], ["val", "reserves_1981", "r1981"], ["val", "production_1981", "p1981"], ["ratio", "years_1981", "reserves_1981", "production_1981"], ["val", "reserves_1982", "r1982"], ["val", "production_1982", "p1982"], ["ratio", "years_1982", "reserves_1982", "production_1982"], ["val", "reserves_1983", "r1983"], ["val", "production_1983", "p1983"], ["ratio", "years_1983", "reserves_1983", "production_1983"], ["val", "reserves_1984", "r1984"], ["val", "production_1984", "p1984"], ["ratio", "years_1984", "reserves_1984", "production_1984"], ["val", "reserves_1985", "r1985"], ["val", "production_1985", "p1985"], ["ratio", "years_1985", "reserves_1985", "production_1985"], ["val", "reserves_1986", "r1986"], ["val", "production_1986", "p1986"], ["ratio", "years_1986", "reserves_1986", "production_1986"], ["val", "reserves_1987", "r1987"], ["val", "production_1987", "p1987"], ["ratio", "years_1987", "reserves_1987", "production_1987"], ["val", "reserves_1988", "r1988"], ["val", "production_1988", "p1988"], ["ratio", "years_1988", "reserves_1988", "production_1988"], ["val", "reserves_1989", "r1989"], ["val", "production_1989", "p1989"], ["ratio", "years_1989", "reserves_1989", "production_1989"], ["val", "reserves_1990", "r1990"], ["val", "production_1990", "p1990"], ["ratio", "years_1990", "reserves_1990", "production_1990"], ["val", "reserves_1991", "r1991"], ["val", "production_1991", "p1991"], ["ratio", "years_1991", "reserves_1991", "production_1991"], ["val", "reserves_1992", "r1992"], ["val", "production_1992", "p1992"], ["ratio", "years_1992", "reserves_1992", "production_1992"], ["val", "reserves_1993", "r1993"], ["val", "production_1993", "p1993"], ["ratio", "years_1993", "reserves_1993", "production_1993"], ["val", "reserves_1994", "r1994"], ["val", "production_1994", "p1994"], ["ratio", "years_1994", "reserves_1994", "production_1994"], ["val", "reserves_1995", "r1995"], ["val", "production_1995", "p1995"], ["ratio", "years_1995", "reserves_1995", "production_1995"], ["val", "reserves_1996", "r1996"], ["val", "production_1996", "p1996"], ["ratio", "years_1996", "reserves_1996", "production_1996"], ["val", "reserves_1997", "r1997"], ["val", "production_1997", "p1997"], ["ratio", "years_1997", "reserves_1997", "production_1997"], ["val", "reserves_1998", "r1998"], ["val", "production_1998", "p1998"], ["ratio", "years_1998", "reserves_1998", "production_1998"], ["val", "reserves_1999", "r1999"], ["val", "production_1999", "p1999"], ["ratio", "years_1999", "reserves_1999", "production_1999"], ["val", "reserves_2000", "r2000"], ["val", "production_2000", "p2000"], ["ratio", "years_2000", "reserves_2000", "production_2000"], ["val", "reserves_2001", "r2001"], ["val", "production_2001", "p2001"], ["ratio", "years_2001", "reserves_2001", "production_2001"], ["val", "reserves_2002", "r2002"], ["val", "production_2002", "p2002"], ["ratio", "years_2002", "reserves_2002", "production_2002"], ["val", "reserves_2003", "r2003"], ["val", "production_2003", "p2003"], ["ratio", "years_2003", "reserves_2003", "production_2003"], ["val", "reserves_2004", "r2004"], ["val", "production_2004", "p2004"], ["ratio", "years_2004", "reserves_2004", "production_2004"], ["val", "reserves_2005", "r2005"], ["val", "production_2005", "p2005"], ["ratio", "years_2005", "reserves_2005", "production_2005"], ["val", "reserves_2006", "r2006"], ["val", "production_2006", "p2006"], ["ratio", "years_2006", "reserves_2006", "production_2006"], ["val", "reserves_2007", "r2007"], ["val", "production_2007", "p2007"], ["ratio", "years_2007", "reserves_2007", "production_2007"], ["val", "reserves_2008", "r2008"], ["val", "production_2008", "p2008"], ["ratio", "years_2008", "reserves_2008", "production_2008"], ["val", "reserves_2009", "r2009"], ["val", "production_2009", "p2009"], ["ratio", "years_2009", "reserves_2009", "production_2009"], ["val", "reserves_2010", "r2010"], ["val", "production_2010", "p2010"], ["ratio", "years_2010", "reserves_2010", "production_2010"], ["val", "reserves_2011", "r2011"], ["val", "production_2011", "p2011"], ["ratio", "years_2011", "reserves_2011", "production_2011"], ["val", "reserves_2012", "r2012"], ["val", "production_2012", "p2012"], ["ratio", "years_2012", "reserves_2012", "production_2012"], ["val", "reserves_2013", "r2013"], ["val", "production_2013", "p2013"], ["ratio", "years_2013", "reserves_2013", "production_2013"], ["val", "reserves_2014", "r2014"], ["val", "production_2014", "p2014"], ["ratio", "years_2014", "reserves_2014", "production_2014"], ["val", "reserves_2015", "r2015"], ["val", "production_2015", "p2015"], ["ratio", "years_2015", "reserves_2015", "production_2015"], ["val", "reserves_2016", "r2016"], ["val", "production_2016", "p2016"], ["ratio", "years_2016", "reserves_2016", "production_2016"], ["val", "reserves_2017", "r2017"], ["val", "production_2017", "p2017"], ["ratio", "years_2017", "reserves_2017", "production_2017"], ["val", "reserves_2018", "r2018"], ["val", "production_2018", "p2018"], ["ratio", "years_2018", "reserves_2018", "production_2018"], ["val", "reserves_2019", "r2019"], ["val", "production_2019", "p2019"], ["ratio", "years_2019", "reserves_2019", "production_2019"], ["val", "reserves_2020", "r2020"], ["val", "production_2020", "p2020"], ["ratio", "years_2020", "reserves_2020", "production_2020"], ["val", "reserves_2021", "r2021"], ["val", "production_2021", "p2021"], ["ratio", "years_2021", "reserves_2021", "production_2021"]]
+EXPECTED = {"reserves_1977": 31780000.0, "production_1977": 2862000.0, "years_1977": 11.104122990915444, "reserves_1978": 31355000.0, "production_1978": 3008000.0, "years_1978": 10.423869680851064, "reserves_1979": 29810000.0, "production_1979": 2955000.0, "years_1979": 10.08798646362098, "reserves_1980": 29805000.0, "production_1980": 2975000.0, "years_1980": 10.018487394957983, "reserves_1981": 29426000.0, "production_1981": 2949000.0, "years_1981": 9.978297728043405, "reserves_1982": 27858000.0, "production_1982": 2950000.0, "years_1982": 9.443389830508474, "reserves_1983": 27735000.0, "production_1983": 3020000.0, "years_1983": 9.183774834437086, "reserves_1984": 28446000.0, "production_1984": 3037000.0, "years_1984": 9.366480079025354, "reserves_1985": 28416000.0, "production_1985": 3052000.0, "years_1985": 9.310615989515073, "reserves_1986": 26889000.0, "production_1986": 2973000.0, "years_1986": 9.044399596367306, "reserves_1987": 27256000.0, "production_1987": 2873000.0, "years_1987": 9.486947441698574, "reserves_1988": 26825000.0, "production_1988": 2811000.0, "years_1988": 9.542867307008182, "reserves_1989": 26501000.0, "production_1989": 2586000.0, "years_1989": 10.247873163186389, "reserves_1990": 26254000.0, "production_1990": 2505000.0, "years_1990": 10.48063872255489, "reserves_1991": 24682000.0, "production_1991": 2512000.0, "years_1991": 9.825636942675159, "reserves_1992": 23745000.0, "production_1992": 2446000.0, "years_1992": 9.707686017988554, "reserves_1993": 22957000.0, "production_1993": 2339000.0, "years_1993": 9.814878153056862, "reserves_1994": 22457000.0, "production_1994": 2268000.0, "years_1994": 9.901675485008818, "reserves_1995": 22351000.0, "production_1995": 2213000.0, "years_1995": 10.099864437415274, "reserves_1996": 22017000.0, "production_1996": 2173000.0, "years_1996": 10.132075471698114, "reserves_1997": 22546000.0, "production_1997": 2138000.0, "years_1997": 10.54536950420954, "reserves_1998": 21034000.0, "production_1998": 1991000.0, "years_1998": 10.564540431943747, "reserves_1999": 21765000.0, "production_1999": 1952000.0, "years_1999": 11.150102459016393, "reserves_2000": 22045000.0, "production_2000": 1880000.0, "years_2000": 11.726063829787234, "reserves_2001": 22446000.0, "production_2001": 1915000.0, "years_2001": 11.721148825065274, "reserves_2002": 22677000.0, "production_2002": 1875000.0, "years_2002": 12.0944, "reserves_2003": 21891000.0, "production_2003": 1877000.0, "years_2003": 11.662759722962173, "reserves_2004": 21371000.0, "production_2004": 1819000.0, "years_2004": 11.748763056624519, "reserves_2005": 21757000.0, "production_2005": 1733000.0, "years_2005": 12.554529717253319, "reserves_2006": 20972000.0, "production_2006": 1652000.0, "years_2006": 12.694915254237289, "reserves_2007": 21317000.0, "production_2007": 1691000.0, "years_2007": 12.60615020697812, "reserves_2008": 19121000.0, "production_2008": 1672000.0, "years_2008": 11.436004784688995, "reserves_2009": 20682000.0, "production_2009": 1751000.0, "years_2009": 11.811536264991433, "reserves_2010": 23267000.0, "production_2010": 1767000.0, "years_2010": 13.167515563101302, "reserves_2011": 26544000.0, "production_2011": 1834000.0, "years_2011": 14.473282442748092, "reserves_2012": 30529000.0, "production_2012": 2112000.0, "years_2012": 14.45501893939394, "reserves_2013": 33371000.0, "production_2013": 2418000.0, "years_2013": 13.801075268817204, "reserves_2014": 36385000.0, "production_2014": 2874000.0, "years_2014": 12.660055671537926, "reserves_2015": 32318000.0, "production_2015": 3104000.0, "years_2015": 10.411726804123711, "reserves_2016": 32773000.0, "production_2016": 2953000.0, "years_2016": 11.098205215035557, "reserves_2017": 39160000.0, "production_2017": 3157000.0, "years_2017": 12.404181184668989, "reserves_2018": 43824000.0, "production_2018": 3696000.0, "years_2018": 11.857142857142858, "reserves_2019": 44191000.0, "production_2019": 4169000.0, "years_2019": 10.599904053729912, "reserves_2020": 35835000.0, "production_2020": 3846000.0, "years_2020": 9.317472698907956, "reserves_2021": 41151000.0, "production_2021": 3834000.0, "years_2021": 10.73317683881064}
+
+
+def rows(path):
+    with open(path, encoding="utf-8", newline="") as f:
+        lines = [l for l in f if not l.startswith("#")]
+    return list(csv.DictReader(lines))
+
+
+def compute(rows, spec):
+    by = {}
+    for r in rows:
+        by.setdefault(r["role"], []).append(r)
+    f = {}
+    for s in spec:
+        op, name = s[0], s[1]
+        if op in ("sum", "mean", "val", "max", "min", "count", "argmax", "argmin"):
+            vals = [float(r["value"]) for r in by[s[2]]]
+            if op == "sum": f[name] = sum(vals)
+            elif op == "mean": f[name] = sum(vals) / len(vals)
+            elif op == "val":
+                assert len(vals) == 1, (name, len(vals)); f[name] = vals[0]
+            elif op == "max": f[name] = max(vals)
+            elif op == "min": f[name] = min(vals)
+            elif op == "count": f[name] = len(vals)
+            elif op == "argmax":
+                f[name] = max(by[s[2]], key=lambda r: float(r["value"]))["label"]
+            elif op == "argmin":
+                f[name] = min(by[s[2]], key=lambda r: float(r["value"]))["label"]
+        elif op == "pct": f[name] = (f[s[2]] / f[s[3]] - 1) * 100
+        elif op == "share": f[name] = f[s[2]] / f[s[3]] * 100
+        elif op == "diff": f[name] = f[s[2]] - f[s[3]]
+        elif op == "ratio": f[name] = f[s[2]] / f[s[3]]
+        elif op == "scale": f[name] = f[s[2]] * s[3]
+        elif op == "rank":
+            key = [float(r["value"]) for r in by[s[2]] if r["label"] == s[3]]
+            assert len(key) == 1, (name, s[3])
+            f[name] = 1 + sum(1 for r in by[s[2]] if float(r["value"]) < key[0])
+        else:
+            raise ValueError(op)
+    return f
+
+
+if __name__ == "__main__":
+    here = os.path.dirname(os.path.abspath(__file__))
+    path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, "q386.csv")
+    got = compute(rows(path), SPEC)
+    bad = 0
+    for k, v in got.items():
+        e = EXPECTED[k]
+        ok = (v == e) if isinstance(v, str) or isinstance(e, str) else abs(v - e) <= 1e-6 * max(1.0, abs(e))
+        bad += (not ok)
+        print(f"{k} = {v}" + ("" if ok else f"   EXPECTED {e}"))
+    sys.exit(1 if bad else 0)

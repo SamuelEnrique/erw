@@ -1,0 +1,29 @@
+# Chain 920, q385: How many days could the country's coal power plants keep running on the coal in their yards going into this winter, against five years ago?
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Careful: EIA, electric power sector coal stocks at the month's end (short tons; waste coal not counted), the US, to 2026-07. Refused in part: days of burn are not answered, because the tables give the coal burned in heat units and the stocks in tons, and no table gives the coal's heat content a ton for the same plants.
+# eia_power_fuel_stocks_monthly: Retrieved: 20261023T100529Z (UTC) by warehouse/connectors/eia_power_fuel_stocks.py; 0 requests of 14
+# eia_power_fuel_stocks_monthly: Source: eia:electricity/electric-power-operational-data:stocks U.S. Energy Information Administration, Form EIA-923, electric power operational data (API v2), https://www.eia.gov/electricity/data/browser/
+# eia_power_fuel_stocks_monthly: File holds 48702 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2026-07-01T00:00:00Z,108804763.0,newest,2026-07
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2021-07-01T00:00:00Z,94974288.0,five,2021-07
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2025-10-01T00:00:00Z,109329195.0,o25,2025-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2020-10-01T00:00:00Z,132057870.0,o20,2020-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2008-10-01T00:00:00Z,155658954.0,octs,2008-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2009-10-01T00:00:00Z,199476596.0,octs,2009-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2010-10-01T00:00:00Z,175686467.0,octs,2010-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2011-10-01T00:00:00Z,156195866.0,octs,2011-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2012-10-01T00:00:00Z,186396134.0,octs,2012-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2013-10-01T00:00:00Z,154194206.0,octs,2013-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2014-10-01T00:00:00Z,136964254.0,octs,2014-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2015-10-01T00:00:00Z,175587987.0,octs,2015-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2016-10-01T00:00:00Z,160932260.0,octs,2016-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2017-10-01T00:00:00Z,141462519.0,octs,2017-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2018-10-01T00:00:00Z,104855065.0,octs,2018-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2019-10-01T00:00:00Z,118566432.0,octs,2019-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2020-10-01T00:00:00Z,132057870.0,octs,2020-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2021-10-01T00:00:00Z,81879539.0,octs,2021-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2022-10-01T00:00:00Z,87342115.0,octs,2022-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2023-10-01T00:00:00Z,123046131.0,octs,2023-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2024-10-01T00:00:00Z,127746570.0,octs,2024-10
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2025-10-01T00:00:00Z,109329195.0,octs,2025-10

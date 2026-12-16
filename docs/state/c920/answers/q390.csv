@@ -1,0 +1,50 @@
+# Chain 920, q390: Does a shop use more electricity for each square foot than an office does?
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Careful: EIA, Commercial Buildings Energy Consumption Survey 2018 (the newest held): electricity used at the building (site), trillion Btu, over the number of buildings, by the building's main activity, turned into MWh a building (3,412.14 Btu a kWh); against the average American home's electricity bought in 2018 (EIA-861M). Refused in part: the table holds no floor area, so electricity for each square foot is not answered; a building's size differs by kind, and that is not held either.
+# eia_cbecs_commercial_buildings: Retrieved: 20261023T192740Z (UTC) by warehouse/connectors/eia_buildings.py; the latest file retrieved 2026-10-23T18:37:27Z
+# eia_cbecs_commercial_buildings: Source: eia:cbecs_2018 U.S. Energy Information Administration, 2018 Commercial Buildings Energy Consumption Survey (CBECS), https://www.eia.gov/consumption/commercial/data/2018/
+# eia_cbecs_commercial_buildings: File holds 5944 rows, one snapshot; the previous file held 5944 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_sales_monthly: Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/
+table,entity,variable,ts_utc,value,role,label
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_mercantile_enclosed_and_strip_malls,buildings,2018-01-01T00:00:00Z,167000.0,b_mall,Enclosed and strip malls
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_mercantile_enclosed_and_strip_malls,consumption_electricity_site,2018-01-01T00:00:00Z,373.0,e_mall,Enclosed and strip malls
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_office,buildings,2018-01-01T00:00:00Z,970000.0,b_office,Office
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_office,consumption_electricity_site,2018-01-01T00:00:00Z,775.0,e_office,Office
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_mercantile_retail_other_than_mall,buildings,2018-01-01T00:00:00Z,350000.0,b_retail,Retail (other than mall)
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_mercantile_retail_other_than_mall,consumption_electricity_site,2018-01-01T00:00:00Z,242.0,e_retail,Retail (other than mall)
+eia_cbecs_commercial_buildings,cbecs:all,buildings,2018-01-01T00:00:00Z,5918000.0,b_all,All buildings
+eia_cbecs_commercial_buildings,cbecs:all,consumption_electricity_site,2018-01-01T00:00:00Z,4081.0,e_all,All buildings
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_food_sales,buildings,2018-01-01T00:00:00Z,163000.0,b_food_sales,Food sales
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_food_sales,consumption_electricity_site,2018-01-01T00:00:00Z,183.0,e_food_sales,Food sales
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_health_care_inpatient,buildings,2018-01-01T00:00:00Z,9000.0,b_inpatient,Inpatient
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_health_care_inpatient,consumption_electricity_site,2018-01-01T00:00:00Z,222.0,e_inpatient,Inpatient
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_warehouse_and_storage,buildings,2018-01-01T00:00:00Z,1004000.0,b_warehouse,Warehouse and storage
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_warehouse_and_storage,consumption_electricity_site,2018-01-01T00:00:00Z,325.0,e_warehouse,Warehouse and storage
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_education,buildings,2018-01-01T00:00:00Z,437000.0,b_education,Education
+eia_cbecs_commercial_buildings,cbecs:principal_building_activity_education,consumption_electricity_site,2018-01-01T00:00:00Z,437.0,e_education,Education
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-01-01T00:00:00Z,148917383.7,hs,2018-01
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-01-01T00:00:00Z,133302446.0,hc,2018-01
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-02-01T00:00:00Z,113751280.19,hs,2018-02
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-02-01T00:00:00Z,132923513.0,hc,2018-02
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-03-01T00:00:00Z,107218430.99,hs,2018-03
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-03-01T00:00:00Z,133852602.0,hc,2018-03
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-04-01T00:00:00Z,95453615.77,hs,2018-04
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-04-01T00:00:00Z,133417773.0,hc,2018-04
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-05-01T00:00:00Z,103847998.99,hs,2018-05
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-05-01T00:00:00Z,134121801.0,hc,2018-05
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-06-01T00:00:00Z,129912899.2,hs,2018-06
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-06-01T00:00:00Z,133935311.0,hc,2018-06
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-07-01T00:00:00Z,153566050.21,hs,2018-07
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-07-01T00:00:00Z,133883159.0,hc,2018-07
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-08-01T00:00:00Z,153496494.26,hs,2018-08
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-08-01T00:00:00Z,134433813.0,hc,2018-08
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-09-01T00:00:00Z,128909792.55,hs,2018-09
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-09-01T00:00:00Z,133791062.0,hc,2018-09
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-10-01T00:00:00Z,107048752.85,hs,2018-10
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-10-01T00:00:00Z,134377594.0,hc,2018-10
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-11-01T00:00:00Z,103789956.5,hs,2018-11
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-11-01T00:00:00Z,134155451.0,hc,2018-11
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2018-12-01T00:00:00Z,123180403.74,hs,2018-12
+eia_retail_sales_monthly,eia:customers:US:RES,customers,2018-12-01T00:00:00Z,134524109.0,hc,2018-12

@@ -1,0 +1,73 @@
+# Chain 920, q394: Does Europe have more public chargers for electric cars than America?
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:51:05Z
+# Careful: Eurostat (road_if_rchev), recharging points open to the public, each country as it reports (countries report from different years; the UK is not in it); against the Department of Energy's Alternative Fuels Data Center, the US's charging ports at the year's end, public and private non-residential. The two count differently: a point and a port are near enough, but AFDC counts some private chargers Eurostat would not. Refused in part: chargers for each car are not given, because the tables hold no count of Europe's electric cars.
+# eurostat_ev_recharging_annual: Retrieved: 20261026T033228Z (UTC) by warehouse/connectors/eurostat_ev_recharging.py; the file retrieved 2026-10-26T03:30:12Z
+# eurostat_ev_recharging_annual: Source: eurostat:road_if_rchev Eurostat, Electric vehicle recharging pools, stations and points and their power output (road_if_rchev), https://ec.europa.eu/eurostat/databrowser/view/road_if_rchev/default/table
+# eurostat_ev_recharging_annual: File holds 465 rows, 2019-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 465 rows: 465 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+# afdc_station_counts_annual: Retrieved: 20261024T001741Z (UTC) by warehouse/connectors/afdc_stations.py; the workbook retrieved 2026-10-24T00:06:25Z
+# afdc_station_counts_annual: Source: doe:afdc_station_counts DOE, Alternative Fuels Data Center, Historical Station Counts, https://afdc.energy.gov/files/docs/historical-station-counts.xlsx (linked from https://afdc.energy.gov/stations/states)
+# afdc_station_counts_annual: File holds 13520 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eurostat_ev_recharging_annual,eurostat_ev_recharging:AT,recharging_points,2024-01-01T00:00:00Z,25632.0,eu2024,AT
+eurostat_ev_recharging_annual,eurostat_ev_recharging:BE,recharging_points,2024-01-01T00:00:00Z,111500.0,eu2024,BE
+eurostat_ev_recharging_annual,eurostat_ev_recharging:BG,recharging_points,2024-01-01T00:00:00Z,3020.0,eu2024,BG
+eurostat_ev_recharging_annual,eurostat_ev_recharging:CH,recharging_points,2024-01-01T00:00:00Z,15522.0,eu2024,CH
+eurostat_ev_recharging_annual,eurostat_ev_recharging:CY,recharging_points,2024-01-01T00:00:00Z,100.0,eu2024,CY
+eurostat_ev_recharging_annual,eurostat_ev_recharging:CZ,recharging_points,2024-01-01T00:00:00Z,5234.0,eu2024,CZ
+eurostat_ev_recharging_annual,eurostat_ev_recharging:DE,recharging_points,2024-01-01T00:00:00Z,163410.0,eu2024,DE
+eurostat_ev_recharging_annual,eurostat_ev_recharging:DK,recharging_points,2024-01-01T00:00:00Z,35869.0,eu2024,DK
+eurostat_ev_recharging_annual,eurostat_ev_recharging:EE,recharging_points,2024-01-01T00:00:00Z,963.0,eu2024,EE
+eurostat_ev_recharging_annual,eurostat_ev_recharging:EL,recharging_points,2024-01-01T00:00:00Z,6685.0,eu2024,EL
+eurostat_ev_recharging_annual,eurostat_ev_recharging:ES,recharging_points,2024-01-01T00:00:00Z,45213.0,eu2024,ES
+eurostat_ev_recharging_annual,eurostat_ev_recharging:FI,recharging_points,2024-01-01T00:00:00Z,15799.0,eu2024,FI
+eurostat_ev_recharging_annual,eurostat_ev_recharging:FR,recharging_points,2024-01-01T00:00:00Z,154694.0,eu2024,FR
+eurostat_ev_recharging_annual,eurostat_ev_recharging:HR,recharging_points,2024-01-01T00:00:00Z,1774.0,eu2024,HR
+eurostat_ev_recharging_annual,eurostat_ev_recharging:HU,recharging_points,2024-01-01T00:00:00Z,6161.0,eu2024,HU
+eurostat_ev_recharging_annual,eurostat_ev_recharging:IS,recharging_points,2024-01-01T00:00:00Z,2769.0,eu2024,IS
+eurostat_ev_recharging_annual,eurostat_ev_recharging:IT,recharging_points,2024-01-01T00:00:00Z,51347.0,eu2024,IT
+eurostat_ev_recharging_annual,eurostat_ev_recharging:LU,recharging_points,2024-01-01T00:00:00Z,1366.0,eu2024,LU
+eurostat_ev_recharging_annual,eurostat_ev_recharging:LV,recharging_points,2024-01-01T00:00:00Z,1409.0,eu2024,LV
+eurostat_ev_recharging_annual,eurostat_ev_recharging:MK,recharging_points,2024-01-01T00:00:00Z,90.0,eu2024,MK
+eurostat_ev_recharging_annual,eurostat_ev_recharging:MT,recharging_points,2024-01-01T00:00:00Z,408.0,eu2024,MT
+eurostat_ev_recharging_annual,eurostat_ev_recharging:NL,recharging_points,2024-01-01T00:00:00Z,183680.0,eu2024,NL
+eurostat_ev_recharging_annual,eurostat_ev_recharging:NO,recharging_points,2024-01-01T00:00:00Z,29395.0,eu2024,NO
+eurostat_ev_recharging_annual,eurostat_ev_recharging:PL,recharging_points,2024-01-01T00:00:00Z,8659.0,eu2024,PL
+eurostat_ev_recharging_annual,eurostat_ev_recharging:PT,recharging_points,2024-01-01T00:00:00Z,15433.0,eu2024,PT
+eurostat_ev_recharging_annual,eurostat_ev_recharging:RO,recharging_points,2024-01-01T00:00:00Z,4566.0,eu2024,RO
+eurostat_ev_recharging_annual,eurostat_ev_recharging:SE,recharging_points,2024-01-01T00:00:00Z,49173.0,eu2024,SE
+eurostat_ev_recharging_annual,eurostat_ev_recharging:SI,recharging_points,2024-01-01T00:00:00Z,2133.0,eu2024,SI
+eurostat_ev_recharging_annual,eurostat_ev_recharging:SK,recharging_points,2024-01-01T00:00:00Z,2424.0,eu2024,SK
+eurostat_ev_recharging_annual,eurostat_ev_recharging:TR,recharging_points,2024-01-01T00:00:00Z,26046.0,eu2024,TR
+eurostat_ev_recharging_annual,eurostat_ev_recharging:AT,recharging_points,2025-01-01T00:00:00Z,34333.0,eu25_AT,AT
+eurostat_ev_recharging_annual,eurostat_ev_recharging:BE,recharging_points,2025-01-01T00:00:00Z,106500.0,eu25_BE,BE
+eurostat_ev_recharging_annual,eurostat_ev_recharging:BG,recharging_points,2025-01-01T00:00:00Z,4030.0,eu25_BG,BG
+eurostat_ev_recharging_annual,eurostat_ev_recharging:CH,recharging_points,2025-01-01T00:00:00Z,17454.0,eu25_CH,CH
+eurostat_ev_recharging_annual,eurostat_ev_recharging:CY,recharging_points,2025-01-01T00:00:00Z,170.0,eu25_CY,CY
+eurostat_ev_recharging_annual,eurostat_ev_recharging:CZ,recharging_points,2025-01-01T00:00:00Z,6590.0,eu25_CZ,CZ
+eurostat_ev_recharging_annual,eurostat_ev_recharging:DK,recharging_points,2025-01-01T00:00:00Z,50338.0,eu25_DK,DK
+eurostat_ev_recharging_annual,eurostat_ev_recharging:EL,recharging_points,2025-01-01T00:00:00Z,10026.0,eu25_EL,EL
+eurostat_ev_recharging_annual,eurostat_ev_recharging:ES,recharging_points,2025-01-01T00:00:00Z,46902.0,eu25_ES,ES
+eurostat_ev_recharging_annual,eurostat_ev_recharging:FI,recharging_points,2025-01-01T00:00:00Z,20136.0,eu25_FI,FI
+eurostat_ev_recharging_annual,eurostat_ev_recharging:FR,recharging_points,2025-01-01T00:00:00Z,185501.0,eu25_FR,FR
+eurostat_ev_recharging_annual,eurostat_ev_recharging:GE,recharging_points,2025-01-01T00:00:00Z,714.0,eu25_GE,GE
+eurostat_ev_recharging_annual,eurostat_ev_recharging:HR,recharging_points,2025-01-01T00:00:00Z,1844.0,eu25_HR,HR
+eurostat_ev_recharging_annual,eurostat_ev_recharging:HU,recharging_points,2025-01-01T00:00:00Z,7517.0,eu25_HU,HU
+eurostat_ev_recharging_annual,eurostat_ev_recharging:IE,recharging_points,2025-01-01T00:00:00Z,3416.0,eu25_IE,IE
+eurostat_ev_recharging_annual,eurostat_ev_recharging:IS,recharging_points,2025-01-01T00:00:00Z,2936.0,eu25_IS,IS
+eurostat_ev_recharging_annual,eurostat_ev_recharging:IT,recharging_points,2025-01-01T00:00:00Z,66501.0,eu25_IT,IT
+eurostat_ev_recharging_annual,eurostat_ev_recharging:LT,recharging_points,2025-01-01T00:00:00Z,5600.0,eu25_LT,LT
+eurostat_ev_recharging_annual,eurostat_ev_recharging:LU,recharging_points,2025-01-01T00:00:00Z,3701.0,eu25_LU,LU
+eurostat_ev_recharging_annual,eurostat_ev_recharging:LV,recharging_points,2025-01-01T00:00:00Z,1746.0,eu25_LV,LV
+eurostat_ev_recharging_annual,eurostat_ev_recharging:MK,recharging_points,2025-01-01T00:00:00Z,120.0,eu25_MK,MK
+eurostat_ev_recharging_annual,eurostat_ev_recharging:MT,recharging_points,2025-01-01T00:00:00Z,452.0,eu25_MT,MT
+eurostat_ev_recharging_annual,eurostat_ev_recharging:NL,recharging_points,2025-01-01T00:00:00Z,209513.0,eu25_NL,NL
+eurostat_ev_recharging_annual,eurostat_ev_recharging:NO,recharging_points,2025-01-01T00:00:00Z,31742.0,eu25_NO,NO
+eurostat_ev_recharging_annual,eurostat_ev_recharging:PL,recharging_points,2025-01-01T00:00:00Z,11762.0,eu25_PL,PL
+eurostat_ev_recharging_annual,eurostat_ev_recharging:PT,recharging_points,2025-01-01T00:00:00Z,20621.0,eu25_PT,PT
+eurostat_ev_recharging_annual,eurostat_ev_recharging:RO,recharging_points,2025-01-01T00:00:00Z,7112.0,eu25_RO,RO
+eurostat_ev_recharging_annual,eurostat_ev_recharging:SE,recharging_points,2025-01-01T00:00:00Z,62549.0,eu25_SE,SE
+eurostat_ev_recharging_annual,eurostat_ev_recharging:SI,recharging_points,2025-01-01T00:00:00Z,3024.0,eu25_SI,SI
+eurostat_ev_recharging_annual,eurostat_ev_recharging:SK,recharging_points,2025-01-01T00:00:00Z,3086.0,eu25_SK,SK
+eurostat_ev_recharging_annual,eurostat_ev_recharging:TR,recharging_points,2025-01-01T00:00:00Z,38808.0,eu25_TR,TR
+afdc_station_counts_annual,afdc_st:US,ev_ports,2024-01-01T00:00:00Z,229320.0,us2024,2024
+afdc_station_counts_annual,afdc_st:US,ev_ports,2025-01-01T00:00:00Z,271488.0,us2025,2025
