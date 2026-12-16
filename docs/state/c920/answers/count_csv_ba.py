@@ -334,12 +334,15 @@ def q1014():
 
 
 def q1015():
-    mw = collections.Counter(); n = collections.Counter(); g = collections.Counter()
+    mw = collections.Counter(); n = collections.Counter(); g = collections.Counter(); ns = collections.Counter(); nsg = collections.Counter()
     for r in rows("eia860m_retired_generators_all"):
         y = (r["status_date"] or "")[:4]
         if not y:
             continue
         v = float(r["nameplate_mw"] or 0); mw[y] += v; n[y] += 1
+        w = float(r["net_summer_mw"] or 0); ns[y] += w
+        if "2005" <= y <= "2025":
+            nsg[(y, r["technology_group"])] += w
         if y in YRS:
             g[(y, r["technology_group"])] += v
     yy = [y for y in sorted(mw) if y <= "2025"]
@@ -350,6 +353,14 @@ def q1015():
     put("q1015", "change_pct_vs_2024", pct(mw["2025"], mw["2024"]))
     put("q1015", "last_smaller_year", max(y for y in yy if y < "2025" and mw[y] < mw["2025"]))
     put("q1015", "max_mw", max(mw[y] for y in yy))
+    # round Y51: net summer capacity, as EIA usually counts retirements, each year and by fuel from 2005
+    for y in yy:
+        put("q1015", f"ns_mw_{y}", ns[y])
+    N = {y: ns[y] for y in yy}
+    put("q1015", "ns_last_smaller_year", max(y for y in yy if y < "2025" and ns[y] < ns["2025"])); put("q1015", "ns_change_pct_vs_2024", pct(ns["2025"], ns["2024"]))
+    put("q1015", "ns_max_year", ranks(N, "2025")[1]); put("q1015", "ns_max_mw", max(N.values())); put("q1015", "ns_mw_2026_so_far", ns["2026"])
+    for (y, k), v in sorted(nsg.items()):
+        put("q1015", f"ns_{k}_mw_{y}", v)
     for (y, k), v in sorted(g.items()):
         put("q1015", f"{k}_mw_{y}", v)
     t_ = max((k for y, k in g if y == "2025"), key=lambda k: (g[("2025", k)], k)); put("q1015", "top_group_2025", t_); put("q1015", "top_group_2025_mw", g[("2025", t_)])
@@ -371,6 +382,14 @@ def q1016():
         put("q1016", "new_submissions_mw", v); put("q1016", "new_submissions_report", k)
     for k, v in m["new_submissions_count"].items():
         put("q1016", "new_submissions_count", v)
+    # round Y51: the non-simultaneous peak, the sum of each approved load's own highest hour, what ERCOT believes is operational
+    o = m["observed_nonsimultaneous_peak_mw"]
+    for k in sorted(a):
+        put("q1016", f"approved_mw_{k}", a[k]); put("q1016", f"sim_mw_{k}", p[k]); put("q1016", f"nonsim_mw_{k}", o[k])
+    put("q1016", "nonsim_mw_first", o[d0]); put("q1016", "nonsim_mw_last", o[d1]); put("q1016", "nonsim_change_mw", o[d1] - o[d0])
+    mo = max(o, key=lambda k: (o[k], k)); put("q1016", "nonsim_max_mw", o[mo]); put("q1016", "nonsim_max_report", mo)
+    put("q1016", "nonsim_share_first_pct", 100 * o[d0] / a[d0]); put("q1016", "nonsim_share_last_pct", 100 * o[d1] / a[d1])
+    put("q1016", "approved_change_pct", pct(a[d1], a[d0])); put("q1016", "nonsim_change_pct", pct(o[d1], o[d0]))
 
 
 # ---------------- BA3. Power and gas abroad
