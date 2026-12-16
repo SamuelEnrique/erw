@@ -2927,9 +2927,57 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y52.md`. The round is 
 - **Two charts:**
   - `mead_run`: the level each day, 1938 to 22 October 2026, the axis not from 0 (a level above sea level has no natural zero; the axis names its range), the 2022 low drawn as a line.
   - `mead_bars`: the lowest day of each year, 2000 to 2026, 2022 and 2026 marked.
-  - Specs `build_specs_bb.py`, to be written.
+  - Specs `build_specs_bb.py` (`e09a8564e`): 704 checks, 0 differ.
   - A map would show one lake, so none is drawn.
 - **Dead in Part BB.**
   - **Survived R0, not kept:** q1027 (the reactor list's dates were out of date; see round Y52).
   - **Failed the panel:** q1034 (gas burned for power; investors only, no pass-on, "a tie"), q1023 (engineers only, no pass-on), q1037, q1038, q1036, q1031, q1028 (few or no stops).
   - **Not sent to the panel:** q1022 (the weather's artifacts), q1024, q1025, q1032, q1033, q1040 (told before), q1026, q1029, q1030, q1035 (refused), q1039.
+
+## Part BC: the 20 answers (q1041 to q1060)
+
+- **Answers:** questions in `questions_bc.md`, written before any table was opened; each names its span. Four groups: power in America; fuel and federal land; abroad; trade between US regions. Answers in `answers/q1041` to `q1060` (CSV, Python and Stata) and `answersBC.json`, built by `build_bc.py`.
+- **Route 2:** `count_csv_bc.py`, committed before route 1's code was written. After the extension of round Y53: 699 figures, 0 differ.
+- **Faults found before any reader** (`runs/c920/faults_y53.py` and its outputs):
+  - San Diego's 2026 peak hours come at 8 to 10 am local time, 226 of them above 2025's highest: q1046 is not sent.
+  - SPP's day-ahead forecast stood 5 to 10 GW above the demand on every day from 22 to 30 January 2026, and equals it in every hour of 20 January: q1043 is not sent.
+  - The central plains' and the Midwest's own reports of the flow between them differ by up to 6.4 GW on average in a month of 2026: that pair's rise is not used.
+  - Eurostat's EU27 rows from Qatar end in March 2026, and the table leaves out zeros and blanks alike: Qatar's fall is not used.
+- **Found by the readers (round Y53):** `caiso_battery_storage` begins on 24 August 2025, so 2025's most was a part year's; q1042 extended with each year's highest hour from `caiso_fuel_supply_history` and `caiso_fuel_supply` (route 2 first).
+- **Refused as asked:** q1047 (no oil in the fuel costs; gas and coal given), q1048 (no crude production in the Outlook's series held; the shares of generation given), q1058 (no India; the US, Canada and Mexico given), q1059 (no coal in Denmark's supply; production other than wind, hydro and the sun given).
+- **Answered in part, each by name:** q1042, q1043, q1045, q1046, q1049, q1057.
+- **Checked against the kept findings' bodies before sending:** California's batteries are in G3 (q96, the hour from 7 to 8 pm); December's net imports are Y40 (q902); lease revenue is Y44 (q988); Denmark's wind was told in q314 (dead).
+- **Scored for round Y53:** q1042, q1049, q1052, q1055, q1060, q1054, q1050, q1053 and q1057.
+
+## Round Y53: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y53.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). None survives R0. T1 meets the trade rule (every professional stopped in all three draws, three passed it on) and is kept, after its fault was mended: the 2025 base was a part year's.
+
+### Y46 (q1042): California's batteries, their highest hour each year
+
+- **The one sentence:** In their highest hour of 2026, California's batteries gave the grid 12.7 GW, 18% more than in their highest hour of 2025 and 54 times that of 2020.
+- **The one number:** 12,681 MW (12.7 GW), the hour from 7 pm on 19 August 2026, California time.
+- **The numbers:**
+  - Each year's highest hour, CAISO's grid: 234 MW (2020), 1,362 (2021), 2,963 (2022), 4,781 (2023), 7,849 (2024), 10,707 (2025, the hour from 7 pm on 6 August), 12,681 (2026 to 13 December). Each year from 2020 is above the year before.
+  - 18.4% more than 2025's highest hour; 54 times 2020's.
+  - The most at one five-minute moment: 13,441 MW, at 8:10 pm on 18 August 2026 (CAISO's battery table, held from 24 August 2025).
+  - The most charging at one moment: 11,838 MW, on 6 October 2026.
+- **What the readers got right:**
+  - The post compared 2026 with a part year (2025 from 24 August): the kept form uses the hourly series, whole years from 2019.
+  - "Figures held here" and "CAISO" without a name: the kept form says California's grid operator.
+  - It confirms what the trade already expects; it is kept for the trade, not for every reader.
+- **Why now:** the turn of the year; 2026's highest hour is the year's figure, and the summer that set it is over.
+- **Source line:** "Source: California ISO (CAISO), Today's Outlook, supply by fuel, batteries, via ERW (caiso_fuel_supply, caiso_fuel_supply_history). The highest hour of each year (the mean of the hour's five-minute values, MW), CAISO's grid, 2020 to 13 December 2026."
+- **Be careful about:**
+  - The fleet's net output each hour: batteries charging in the same hour are netted out.
+  - CAISO's grid is most of California, not all of it.
+  - 2026 runs to 13 December; its highest hour came in August, so December is unlikely to change it, but it is not known here.
+  - Hours are California time; the table's are UTC (the hour from 02:00 UTC on 20 August).
+- **Two charts:**
+  - `battpeak_bars`: the highest hour of each year, 2020 to 2026, the axis from 0.
+  - `battpeak_day`: the batteries every five minutes through 18 August 2026, California time, the five-minute peak named.
+  - Specs to be written.
+  - A map would show one grid, so none is drawn.
+- **Dead in Part BC.**
+  - **Failed the panel:** q1049 (federal acres; engineers only, no pass-on, "acres are not output"), q1060 (engineers only, no pass-on), q1050, q1052, q1053, q1054, q1055, q1057 (few or no stops).
+  - **Not sent to the panel:** q1043 and q1046 (the faults above), q1041, q1044, q1045, q1051, q1056, q1047, q1048, q1058, q1059 (refused).
