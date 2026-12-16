@@ -1,5 +1,5 @@
 # Chain 920, q379: Did Britain burn any coal to make electricity in 2025?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:36:02Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:38:26Z
 # Careful: DESNZ, Digest of UK Energy Statistics 2026, table 5.3: the fuel used to make electricity in the UK by all generating companies, MWh of fuel (DESNZ's tonnes of oil equivalent), 1996 to 2025; coal's share is over DESNZ's own total for all fuels. Fuel burned, not electricity made (nuclear's fuel is its heat); the UK, not Britain alone (Northern Ireland is in it).
 # desnz_uk_fuel_used_generation_annual: Retrieved: 20261025T210701Z (UTC) by warehouse/connectors/desnz_dukes_fuel_used.py; the workbook retrieved 2026-10-25T21:04:25Z; last modified 2026-07-29T17:18:39Z
 # desnz_uk_fuel_used_generation_annual: Source: desnz:dukes_5_3_fuel_used Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.3, Fuel used in generation

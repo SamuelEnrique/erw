@@ -1,5 +1,5 @@
 # Chain 920, q376: How many American homes have a smart meter, state by state?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:36:02Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:38:26Z
 # Careful: EIA, state electricity profiles: homes' meters by technology, 2019 and 2013. The table gives meters by technology only to 2019, and all meters to 2024, so 2019 is the newest year answered. A smart meter here is advanced metering infrastructure (AMI), which sends readings both ways; automatic meter reading, read by a passing van, is not counted. The states summed, DC included.
 # eia_meters_state_annual: Retrieved: 20261021T234823Z (UTC) by warehouse/connectors/eia_meters.py; 0 requests of 8
 # eia_meters_state_annual: Source: eia:electricity/state-electricity-profiles/meters U.S. Energy Information Administration, State Electricity Profiles, advanced metering (API v2, route electricity/state-electricity-profiles/meters), https://www.eia.gov/electricity/state/

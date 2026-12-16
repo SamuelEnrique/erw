@@ -155,6 +155,20 @@ def main():
     T = {(r["variable"], r["ts_utc"][:4]): float(r["value"]) for r in rows("irs_soi_energy_credits_annual") if r["entity"] == "irs_soi:US"}
     put("q377", "residential_clean_energy_credit_amount_2023", T[("residential_clean_energy_credit_amount", "2023")])
     put("q377", "energy_efficient_home_improvement_credit_returns_2023", T[("energy_efficient_home_improvement_credit_returns", "2023")])
+    ST = {}
+    for r in rows("irs_soi_energy_credits_annual"):
+        if r["ts_utc"][:4] == "2023":
+            ST[(r["entity"].split(":")[1], r["variable"])] = float(r["value"])
+    hm = {}
+    for r in rows("eia_retail_sales_monthly"):
+        p = r["entity"].split(":")
+        if len(p) == 4 and p[1] == "customers" and p[3] == "RES" and r["ts_utc"][:4] == "2023" and r["value"] != "":
+            hm.setdefault((p[2], r["ts_utc"][:7]), float(r["value"]))
+    homes23 = lambda s_: mean([hm[(s_, m)] for m in mon(2023)])
+    for s_ in ("HI", "ND", "NH"):
+        put("q377", f"usd_home_{s_}", (ST[(s_, "residential_clean_energy_credit_amount")] + ST[(s_, "energy_efficient_home_improvement_credit_amount")]) / homes23(s_))
+        put("q377", f"hi100_{s_}", ST[(s_, "energy_efficient_home_improvement_credit_returns")] / homes23(s_) * 100)
+    put("q377", "usd_home_US_2023", (ST[("US", "residential_clean_energy_credit_amount")] + ST[("US", "energy_efficient_home_improvement_credit_amount")]) / homes23("US"))
     # q378
     B = {}
     for r in rows("wb_commodity_prices_monthly"):

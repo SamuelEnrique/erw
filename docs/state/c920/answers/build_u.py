@@ -472,9 +472,25 @@ def main():
     # ---------------- q377: energy tax credits
     T17 = "irs_soi_energy_credits_annual"
     ir = read(T17, usecols=["entity", "variable", "ts_utc", "value"])
+    irs = ir[ir.ts_utc.str.startswith("2023") & ir.entity.str[8:].isin(STATES)]
     ir = ir[ir.entity == "irs_soi:US"]
     rows = [row(T17, r.entity, r.variable, r.ts_utc, r.value, f"{r.variable}_{r.ts_utc[:4]}", r.ts_utc[:4]) for r in ir.itertuples()]
     spec = [["val", k_, k_] for k_ in sorted(set(x["role"] for x in rows))]
+    for r in irs.itertuples():
+        s_ = r.entity[8:]
+        if r.variable.endswith("_amount"):
+            rows.append(row(T17, r.entity, r.variable, r.ts_utc, r.value, f"samt_{s_}", s_))
+        elif r.variable.startswith("energy_efficient"):
+            rows.append(row(T17, r.entity, r.variable, r.ts_utc, r.value, f"shi_{s_}", s_))
+        else:
+            rows.append(row(T17, r.entity, r.variable, r.ts_utc, r.value, f"sce_{s_}", s_))
+    for s_ in STATES + ["US"]:
+        for m_ in mm12("2023"):
+            c_ = CUS[(s_, "RES", m_)]; rows.append(row(T0, c_.entity, "customers", c_.ts_utc, c_.value, f"sh_{s_}", m_))
+    for s_ in STATES:
+        spec += [["sum", f"amt_{s_}", f"samt_{s_}"], ["sum", f"hi_{s_}", f"shi_{s_}"], ["sum", f"ce_{s_}", f"sce_{s_}"], ["mean", f"homes_{s_}", f"sh_{s_}"],
+                 ["ratio", f"usd_home_{s_}", f"amt_{s_}", f"homes_{s_}"], ["share", f"hi100_{s_}", f"hi_{s_}", f"homes_{s_}"], ["share", f"ce100_{s_}", f"ce_{s_}", f"homes_{s_}"]]
+    spec += [["mean", "homes_US", "sh_US"]]
     spec += [["ratio", "usd_per_return_hi_2023", "energy_efficient_home_improvement_credit_amount_2023", "energy_efficient_home_improvement_credit_returns_2023"],
              ["ratio", "usd_per_return_ce_2023", "residential_clean_energy_credit_amount_2023", "residential_clean_energy_credit_returns_2023"],
              ["ratio", "usd_per_return_2022", "residential_energy_credit_amount_2022", "residential_energy_credit_returns_2022"]]
@@ -485,7 +501,11 @@ def main():
     g = A["q377"]["figures"]
     hi_n = f["energy_efficient_home_improvement_credit_returns_2023"]; ce_n = f["residential_clean_energy_credit_returns_2023"]
     hi_a = f["energy_efficient_home_improvement_credit_amount_2023"]; ce_a = f["residential_clean_energy_credit_amount_2023"]
-    g.update({"usd_2023_both": hi_a + ce_a, "usd_2015": f["residential_energy_credit_amount_2015"]})
+    g.update({"usd_2023_both": hi_a + ce_a, "usd_2015": f["residential_energy_credit_amount_2015"], "usd_2021": f["residential_energy_credit_amount_2021"],
+              "usd_home_US_2023": (hi_a + ce_a) / f["homes_US"], "hi100_US_2023": hi_n / f["homes_US"] * 100, "ce100_US_2023": ce_n / f["homes_US"] * 100})
+    uh = {s_: f[f"usd_home_{s_}"] for s_ in STATES}; rk_ = sorted(uh, key=lambda s_: -uh[s_])
+    g.update({"usd_home_rank": ",".join(rk_), "usd_home_top5": {s_: uh[s_] for s_ in rk_[:5]}, "usd_home_bottom5": {s_: uh[s_] for s_ in rk_[-5:]},
+              "hi100_top5": dict(sorted(((s_, f[f"hi100_{s_}"]) for s_ in STATES), key=lambda t: -t[1])[:5]), "ce100_top5": dict(sorted(((s_, f[f"ce100_{s_}"]) for s_ in STATES), key=lambda t: -t[1])[:5])})
     A["q377"]["sentence"] = (f"In tax year 2023, {hi_n / 1e6:.1f} million returns claimed the home improvement credit (${hi_a / 1e9:.1f} billion, about ${f['usd_per_return_hi_2023']:,.0f} each) and {ce_n / 1e6:.1f} million "
                              f"the clean energy credit for panels, batteries and the like (${ce_a / 1e9:.1f} billion, about ${f['usd_per_return_ce_2023']:,.0f} each): ${(hi_a + ce_a) / 1e9:.1f} billion together, "
                              f"against ${f['residential_energy_credit_amount_2015'] / 1e9:.1f} billion in 2015.")

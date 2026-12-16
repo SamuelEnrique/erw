@@ -1,5 +1,5 @@
 # Chain 920, q369: How many gas wells are producing in the US, against 2010, and how much does each make?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:36:02Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:38:25Z
 # Careful: EIA, producing natural gas and gas condensate wells, the US, a year (held 1989 to 2020: 2020 is the newest year, so not 2025); EIA's dry natural gas production, million cubic feet. Gas from oil wells is in the production but not in the well count, so gas a well is an upper bound, not a well's own output.
 # eia_gas_wells_annual: Retrieved: 20261022T003707Z (UTC) by warehouse/connectors/eia_gas_wells.py; 0 requests of 9
 # eia_gas_wells_annual: Source: eia:natural-gas/prod/wells U.S. Energy Information Administration, Natural Gas Annual, number of producing gas wells (API v2, route natural-gas/prod/wells), https://www.eia.gov/naturalgas/annual/

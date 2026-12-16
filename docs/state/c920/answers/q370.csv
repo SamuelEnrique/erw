@@ -1,5 +1,5 @@
 # Chain 920, q370: How much did the federal government collect from oil, gas and coal on public land and offshore in 2025?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:36:02Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:38:25Z
 # Careful: ONRR, revenue collected (royalties, rents, bonuses and the rest), federal onshore and offshore land, each commodity summed over the counties and offshore regions; Native American land is left out (its revenue goes to the tribes and owners). Each month as ONRR publishes it, held to 2026-08; a correction can be negative.
 # onrr_revenue_monthly: Retrieved: 20261023T121618Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:31Z, last modified 2026-10-21T17:11:24Z
 # onrr_revenue_monthly: Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/

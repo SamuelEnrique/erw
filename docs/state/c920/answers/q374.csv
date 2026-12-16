@@ -1,5 +1,5 @@
 # Chain 920, q374: What does a home solar system cost a watt now, against 2010?
-# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:36:02Z
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:38:26Z
 # Careful: Berkeley Lab, Tracking the Sun, the 2024 public data file: the median installed price of home systems over their DC size, dollars a kW (a thousand watts), by state and year installed, unscreened (not Berkeley Lab's own reported figure), in dollars of each year; 2023 is the last full year in the file (2024 holds few systems). States with 100 priced systems or more in both 2010 and 2023. The file holds 27 states; no national median can be made from state medians.
 # lbnl_tracking_the_sun: Retrieved: 20261023T185321Z (UTC) by warehouse/connectors/lbnl_tracking_the_sun.py; the latest file retrieved 2026-10-23T18:50:50Z
 # lbnl_tracking_the_sun: Source: lbnl:tracking_the_sun Lawrence Berkeley National Laboratory, Tracking the Sun, public data file, on the Open Energy Data Initiative, https://data.openei.org/submissions/3
