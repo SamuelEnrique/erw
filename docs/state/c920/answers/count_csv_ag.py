@@ -63,6 +63,8 @@ def main():
     put("q602", "max_demand_share_pct_2025", sh["2025"]); ys = max(sh, key=sh.get)
     put("q602", "max_demand_share_max_year", ys); put("q602", "max_demand_share_years", float(len(sh)))
     put("q602", "max_demand_share_first_year", min(sh))
+    # Added for round Y31 (route 2 first): the latest year before 2025 whose share was at least 2025's, and that year's share.
+    hs = max(y for y in sh if y < "2025" and sh[y] >= sh["2025"]); put("q602", "share_highest_since_year", hs); put("q602", "share_that_year", sh[hs])
 
     # q603: grid_peak_vs_capacity, 2025 (the one year held): peak_to_capacity, each of the seven grids; the highest and lowest.
     g = {}; xat = {}
