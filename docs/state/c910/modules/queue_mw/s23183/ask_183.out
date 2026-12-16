@@ -1,0 +1,49 @@
+====================================================================================================
+rd03 | How many GW of solar requests sat active in CAISO's interconnection queue at the end of 2025, against storage requests?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: side by side, solar against storage: queue_mw is asked once a side || research: the Python file printed 9 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: Side by side, solar against storage: (solar) How many solar projects, and how many MW, are active in CAISO's interconnection queue (Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025))?; (storage) How many battery projects, and how many MW, are active in CAISO's interconnection queue (Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025))?
+sentence: 221 solar projects, 69.3 GW in all, were active in CAISO's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it; 389 battery projects, 111.6 GW in all, were active in CAISO's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it
+why: MW active in CAISO's interconnection queue (Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025)): the largest, storage (111,563 MW), less the smallest, solar (69,288 MW), is 42,275 MW. Each side is its own answer, asked alone and computed over its own rows: the sides are not cut to the same hours or rows, and only this one figure is set against the others.
+
+solar: 221 solar projects, 69.3 GW in all, were active in CAISO's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it. Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025): the requests listed as active whose technology names solar, their capacity summed as the report gives it. 196 of them are hybrids, of which 1 are counted with their whole MW (0.6 GW): Berkeley Lab's file gives their MW under one type, not split between solar and the rest. A request in the queue is not a plant: many withdraw before they are built. CAISO's own queue report, as held, stands on the day it was read, so CAISO's queue at the end of 2025 is read from Berkeley Lab's file, which gives it as it stood then.
+
+storage: 389 battery projects, 111.6 GW in all, were active in CAISO's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it. Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025): the requests listed as active whose technology names battery, their capacity summed as the report gives it. 215 of them are hybrids, of which 1 are counted with their whole MW (0.6 GW): Berkeley Lab's file gives their MW under one type, not split between battery and the rest. A request in the queue is not a plant: many withdraw before they are built. CAISO's own queue report, as held, stands on the day it was read, so CAISO's queue at the end of 2025 is read from Berkeley Lab's file, which gives it as it stood then.
+numbers: {"solar_projects": 221, "solar_mw": 69288.222, "solar_hybrids": 196, "solar_unsplit": 1, "solar_mw_unsplit": 613.7, "solar_mw_single": 6354.989, "solar_largest_mw": 2250.0, "battery_storage_projects": 389, "battery_storage_mw": 111563.101, "battery_storage_hybrids": 215, "battery_storage_unsplit": 1, "battery_storage_mw_unsplit": 613.7, "battery_storage_mw_single": 48628.324, "battery_storage_largest_mw": 2107.4, "sides_apart": 42274.879}
+python all matched: True | 9 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "lbnl_interconnection_queue", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 1.7
+====================================================================================================
+ercot | How many battery storage requests were still active in ERCOT's interconnection queue at the end of 2025, and how many MW?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: How many battery projects, and how many MW, are active in ERCOT's interconnection queue (Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025))?
+sentence: 1,199 battery projects, 236.6 GW in all, were active in ERCOT's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it
+why: Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025): the requests listed as active whose technology names battery, their capacity summed as the report gives it. 539 of them are hybrids, of which 539 are counted with their whole MW (115.6 GW): Berkeley Lab's file gives their MW under one type, not split between battery and the rest. A request in the queue is not a plant: many withdraw before they are built. ERCOT's own queue report, as held, stands on the day it was read, so ERCOT's queue at the end of 2025 is read from Berkeley Lab's file, which gives it as it stood then.
+numbers: {"projects": 1199, "mw": 236585.57, "hybrids": 539, "unsplit": 539, "mw_unsplit": 115644.99, "mw_single": 120940.58, "largest_mw": 1043.08}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "lbnl_interconnection_queue", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 0.9
+====================================================================================================
+y24 | How many solar requests were active in CAISO's interconnection queue at the end of 2024?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: queue_mw not answered (the question asks for the queue at the end of 2024; Berkeley Lab's file as held gives the queues at the end of 2025)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for the queue at the end of 2024; Berkeley Lab's file as held gives the queues at the end of 2025.
+seconds: 0.2
+====================================================================================================
+now | How many MW of solar projects are active in CAISO's interconnection queue?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: How many solar projects, and how many MW, are active in CAISO's interconnection queue (CAISO's own queue report, the latest read)?
+sentence: 139 solar projects, 42.6 GW in all, were active in CAISO's interconnection queue, in CAISO's queue report read on 2026-12-07
+why: CAISO's own queue report, the latest read: the requests listed as active whose technology names solar, their capacity summed as the report gives it. 134 of them are hybrids, whose MW is the whole project's, as the report gives it; the 5 single-technology projects hold 0.8 GW. A request in the queue is not a plant: many withdraw before they are built.
+numbers: {"projects": 139, "mw": 42592.38, "hybrids": 134, "unsplit": 0, "mw_unsplit": 0, "mw_single": 784.5, "largest_mw": 3200.0}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "caiso_interconnection_queue", "publisher": "CAISO", "license": "public", "read": "2026-12-07"}
+seconds: 0.6
+====================================================================================================
+spp | How many battery storage requests were still active in SPP's interconnection queue at the end of 2025, and how many MW?
+log: research: queue_mw picked (its words: queue, interconnection, mw) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: queue_mw | answers: How many battery projects, and how many MW, are active in the Southwest Power Pool's interconnection queue (Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025))?
+sentence: 279 battery projects, 50.9 GW in all, were active in the Southwest Power Pool's interconnection queue by the end of 2025, as Berkeley Lab's data file gives it
+why: Berkeley Lab's Queued Up data file, 2026 edition (the queues at the end of 2025): the requests listed as active whose technology names battery, their capacity summed as the report gives it. 86 of them are hybrids, of which 86 are counted with their whole MW (20.0 GW): Berkeley Lab's file gives their MW under one type, not split between battery and the rest. A request in the queue is not a plant: many withdraw before they are built.
+numbers: {"projects": 279, "mw": 50876.32, "hybrids": 86, "unsplit": 86, "mw_unsplit": 20034.2, "mw_single": 30842.12, "largest_mw": 650.0}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "lbnl_interconnection_queue", "publisher": "Berkeley Lab", "license": "public", "read": "2026-10-02"}
+seconds: 0.8

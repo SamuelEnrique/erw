@@ -1,0 +1,10 @@
+....................................s............s..s..ss............... [ 37%]
+..........................................s..........ssss.......s....... [ 75%]
+...sss.....................................sss..                     [100%]
+============================== warnings summary ===============================
+package\tests\test_backends_stanford.py:22
+  C:\Users\lossa\Documents\erw-c910-research\package\tests\test_backends_stanford.py:22: PytestUnknownMarkWarning: Unknown pytest.mark.remote - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    pytestmark = pytest.mark.remote
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+175 passed, 17 skipped, 1 warning, 4 subtests passed in 21.50s

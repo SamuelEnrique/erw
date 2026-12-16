@@ -1,0 +1,4 @@
+529c529
+< thirty_p_c910.json:rb04	none (place: What did a flat load of a stated size pay for day-ahead energy, and how much CO2 did it ca | houston)	Running around the clock at ERCOT's Houston hub over the first half of 2025, what did a 60 MW load pay at real-time prices, and how many tons of CO2 came with it?
+---
+> thirty_p_c910.json:rb04	flat_load_dollars_tons	Running around the clock at ERCOT's Houston hub over the first half of 2025, what did a 60 MW load pay at real-time prices, and how many tons of CO2 came with it?

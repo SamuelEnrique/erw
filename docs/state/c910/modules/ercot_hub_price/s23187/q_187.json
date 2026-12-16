@@ -1,0 +1,5 @@
+[{"key": "re01", "question": "In 2025, what share of the 15-minute real-time intervals at ERCOT's West hub settled below zero?"},
+ {"key": "count", "question": "How many real-time intervals at ERCOT's North hub were negative in 2025?"},
+ {"key": "pct", "question": "What percent of hours did ERCOT's Houston hub day-ahead price go below zero in 2025?"},
+ {"key": "mean", "question": "What was the mean day-ahead price at ERCOT's North hub in 2025?"},
+ {"key": "caiso", "question": "Over March to May 2025, how often was NP15's real-time price below zero in CAISO?"}]

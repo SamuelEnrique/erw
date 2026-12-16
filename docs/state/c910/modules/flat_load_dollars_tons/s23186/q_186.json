@@ -1,0 +1,6 @@
+[{"key": "rb04", "question": "Running around the clock at ERCOT's Houston hub over the first half of 2025, what did a 60 MW load pay at real-time prices, and how many tons of CO2 came with it?"},
+ {"key": "dam", "question": "What did a flat 60 MW load at ERCOT's Houston hub pay for day-ahead energy in the first half of 2025, and how many tons of CO2 did it carry?"},
+ {"key": "second", "question": "What did a flat 50 MW load in CAISO pay for energy in the second half of 2025, and how much CO2 did it carry?"},
+ {"key": "year", "question": "Running around the clock at ERCOT's Houston hub over 2025, what did a 60 MW load pay at real-time prices, and how many tons of CO2 came with it?"},
+ {"key": "quarter", "question": "What did a flat 60 MW load in ERCOT pay for energy in the first quarter of 2025, and how many tons of CO2 did it carry?"},
+ {"key": "notover", "question": "What did a flat 60 MW load in ERCOT pay for energy in the second half of 2026, and how many tons of CO2 did it carry?"}]

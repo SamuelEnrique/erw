@@ -265,3 +265,106 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23185, the sixteenth thirty's ra03, a battery operator's "At ERCOT's Houston hub, what was the average gap between the
+# day's highest and lowest day-ahead hour in August 2025, against February 2025?", refused for naming a month). A month named with its year,
+# or two set against each other, is read from its year's reading (the year must be over and held at 99 percent at every hub, as before):
+# each hub's mean daily gap in each month asked, over the days of the month every hub holds; the hub asked leads, and the first month named
+# less the second is given. A month named without its year is refused by name
+ANY_MONTH = True
+MONTHS_185 = ("january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december")
+MONTH_YEAR_185 = re.compile(r"\b(" + "|".join(MONTHS_185) + r"),? (?:of )?((?:19|20)\d\d)\b", re.IGNORECASE)
+_compute_185 = compute
+_numbers_185 = numbers
+_card_185 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = question or ""
+    named = [f"{m.group(2)}-{MONTHS_185.index(m.group(1).lower()) + 1:02d}" for m in MONTH_YEAR_185.finditer(q)]
+    if not named:
+        bare = re.search(r"\b(" + "|".join(x for x in MONTHS_185 if x != "may") + r")\b", q, re.IGNORECASE)
+        if bare:
+            raise NoData(f"the question names {bare.group(1).title()} without its year; this answer reads a month named with its year, a year "
+                         "named, or the last twelve whole months")
+        return _compute_185(in_dir, question)
+    named = list(dict.fromkeys(named))
+    if len(named) > 2:
+        raise NoData("the question names more than two months; this answer reads one month, or two set against each other")
+    rest = MONTH_YEAR_185.sub(" ", q)
+    rows, meta = [], None
+    for y in sorted({m[:4] for m in named}):
+        r_y, meta_y = _compute_185(in_dir, f"{rest} in {y}")
+        rows += [dict(r, month_asked=named.index(r["month"]) + 1) for r in r_y if r["month"] in named]
+        meta = meta or meta_y
+    label = lambda m: pd.Period(m, "M").strftime("%B %Y")      # noqa: E731
+    meta.update({"months": named, "words": "in " + " against ".join(label(m) for m in named),
+                 "days_period": sum(pd.Period(m, "M").days_in_month for m in named),
+                 "asks": meta["asks"].split(", in ")[0].split(", over ")[0] + " in " + " against ".join(label(m) for m in named) + "?"})
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    n = _numbers_185(rows)
+    if not rows or "month_asked" not in rows[0]:
+        return n
+    for r in rows:
+        k = f"{r['hub'].lower()}_m{int(r['month_asked'])}"
+        n[f"{k}_gap_usd_mwh"] = round(float(r["sum_daily_gap_usd_mwh"]) / int(r["days"]), 4)
+        n[f"{k}_days"] = int(r["days"])
+    for hub in sorted({r["hub"] for r in rows}):
+        k = hub.lower()
+        if f"{k}_m2_gap_usd_mwh" in n:
+            n[f"{k}_m1_less_m2_usd_mwh"] = round(n[f"{k}_m1_gap_usd_mwh"] - n[f"{k}_m2_gap_usd_mwh"], 4)
+    return n
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_185(rows, meta, n)
+    if not meta.get("months"):
+        return out
+    label = lambda m: pd.Period(m, "M").strftime("%B %Y")      # noqa: E731
+    market = rows[0].get("market", "ercot_rtm")
+    months = meta["months"]
+    hubs = meta.get("asked") or []
+    by = {i: {r["hub"]: n[f"{r['hub'].lower()}_m{i}_gap_usd_mwh"] for r in rows if int(r["month_asked"]) == i} for i in range(1, len(months) + 1)}
+    wide = {i: max(b, key=b.get) for i, b in by.items()}
+    ends = _ends(n["hours_each_end"], market)
+    if len(hubs) == 1:
+        h = hubs[0]
+        sub = (f"The average daily gap between {ends} at ERCOT's {h} hub was "
+               + " and ".join(f"USD {fmt(by[i][h], 2)}{' per MWh' if i == 1 else ''} in {label(m)}" for i, m in enumerate(months, 1)))
+        if len(months) == 2:
+            d = n[f"{h.lower()}_m1_less_m2_usd_mwh"]
+            sub += (f", USD {fmt(abs(d), 2)} {'wider' if d > 0 else 'narrower'} in {label(months[0])}" if round(d, 2) else ", level")
+        others = [i for i in by if wide[i] != h]
+        if others:
+            sub += ("; of the four hubs " + ("; ".join(f"{wide[i]} was widest in {label(months[i - 1])} (USD {fmt(by[i][wide[i]], 2)})" for i in others)
+                                              if len({wide[i] for i in others}) > 1 or len(others) < len(by) else
+                                              f"{wide[others[0]]} was widest{' in each' if len(by) > 1 else ''} ("
+                                              + ", ".join(f"USD {fmt(by[i][wide[i]], 2)}" for i in others) + ")"))
+    elif hubs:
+        sub = (f"The average daily gap between {ends} at ERCOT's {_and(hubs)} hubs: "
+               + "; ".join(f"in {label(m)} " + ", ".join(f"{h} USD {fmt(by[i][h], 2)}" for h in hubs) for i, m in enumerate(months, 1))
+               + " per MWh")
+    else:
+        sub = (f"The average daily gap between {ends} at ERCOT's trading hubs was widest at "
+               + "; ".join(f"{wide[i]} in {label(m)}, USD {fmt(by[i][wide[i]], 2)} per MWh" for i, m in enumerate(months, 1)))
+    out["subtitle"] = sub
+    out["why"] = ("Each month is read from its year's reading, over the days of the month on which every hub holds at least 23 hours ("
+                  + ", ".join(f"{label(m)}: {n[(hubs[0] if hubs else rows[0]['hub']).lower() + '_m' + str(i) + '_days']} days" for i, m in enumerate(months, 1))
+                  + "). The figures beside the hubs' ranking below are of the months asked together. " + out["why"])
+    return out
+
+
+PY = PY + '''if "month_asked" in d.columns:      # session 23185: each hub's mean daily gap in each month asked
+    for (hub, i), x in d.groupby(["hub", "month_asked"]):
+        print("%s_m%d_gap_usd_mwh=%.4f" % (hub.lower(), int(i), x["sum_daily_gap_usd_mwh"].sum() / x["days"].sum()))
+    for hub, x in d.groupby("hub"):
+        if x["month_asked"].nunique() == 2:
+            a = x[x["month_asked"] == 1]
+            b = x[x["month_asked"] == 2]
+            print("%s_m1_less_m2_usd_mwh=%.4f" % (hub.lower(), round(a["sum_daily_gap_usd_mwh"].sum() / a["days"].sum(), 4)
+                                                  - round(b["sum_daily_gap_usd_mwh"].sum() / b["days"].sum(), 4)))
+'''

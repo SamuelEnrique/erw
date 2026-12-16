@@ -4,9 +4,15 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 23:39 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 02:00 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **The sixteenth thirty asked again: 24 of 24 as asked, 0 wrong, 6 of 6 refusals with the right reason** (02:00 UTC 16 December, research branch at `30cc6656a`, no model). At its first asking: 9 as asked, 5 wrong, 1 partial, 4 held but refused, 5 with no answer, 3 refusals by name.
+  - New answers: a CO2 rate in two windows of the day (ERCOT 2025, 255.3 kg per MWh from 10 a.m. to 4 p.m. against 356.9 from 7 to 11 p.m.); the month of the highest implied heat rate (North hub, August 2025, 13.21); the share of a hub's real-time intervals below zero (West 2025, 7.56%); a month's daily high-low gap against another month (Houston day-ahead, August 2025 USD 76.39 against February 62.83).
+  - Mended: the month of the highest CO2 rate with the price that month; combined cycle apart from other gas; a month against the same month years before; two load zones named; a quarter's largest one-day move; the earliest report against the latest; "top $1,000"; two states' change in percent (said in percentage points); CAISO's queue at a year's end from Berkeley Lab's file; a half of a year for a flat load; "which five states".
+  - Refusals now say why: "will ... end" and "will ... move" are forecasts (one was refused as a year not over); startup accelerators are a judgment of what no table holds.
+  - For your eye: rb04 asks for real time; its card gives day-ahead first and real time second, as qf01 did.
 
 - **A sixteenth thirty, written then asked once: 9 of 24 as asked** (23:39 UTC, research branch, no model). Same six voices; none repeats an earlier question.
   - 5 wrong: the month of the highest CO2 rate given the month of the highest price; combined cycle given all gas; one month against the same month two years before given twelve against twelve; Houston against West given West against North; Henry Hub's largest one-day move given the quarter's summary.

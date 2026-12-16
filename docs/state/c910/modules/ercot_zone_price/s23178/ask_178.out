@@ -1,0 +1,45 @@
+====================================================================================================
+rd04 | How far apart were ERCOT's Houston and West load zones in average real-time price over 2025?
+log: research: ercot_zone_price picked (its words: ercot, load zone, price) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_zone_price | answers: How far apart were the mean real-time prices of ERCOT's load zones Houston (LZ_HOUSTON) and West (LZ_WEST) in 2025?
+sentence: Over ERCOT's operating year 2025, the mean real-time price was USD 42.18 per MWh in West (LZ_WEST) and USD 33.19 in Houston (LZ_HOUSTON), USD 8.98 apart, West the higher
+why: ERCOT's load zone settlement point prices (ercot_zone_prices_history), real-time, over ERCOT's operating year 2025 on Central prevailing time: the plain mean of each zone's 15-minute prices. Each zone: West (LZ_WEST) USD 42.18; Houston (LZ_HOUSTON) USD 33.19. The zones not asked, for comparison: South (LZ_SOUTH) USD 33.50; North (LZ_NORTH) USD 32.66 (not in the file).
+numbers: {"zones": 2, "high_zone": "LZ_WEST", "high_usd": 42.175066, "low_zone": "LZ_HOUSTON", "low_usd": 33.193581, "apart_usd": 8.981485}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_zone_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-10-07"}
+seconds: 9.6
+====================================================================================================
+dam2 | How far apart were ERCOT's North and South load zones in average day-ahead price in 2025?
+log: research: ercot_zone_price picked (its words: ercot, load zone, price) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_zone_price | answers: How far apart were the mean day-ahead prices of ERCOT's load zones North (LZ_NORTH) and South (LZ_SOUTH) in 2025?
+sentence: Over ERCOT's operating year 2025, the mean day-ahead price was USD 33.40 per MWh in North (LZ_NORTH) and USD 33.33 in South (LZ_SOUTH), USD 0.07 apart, North the higher
+why: ERCOT's load zone settlement point prices (ercot_zone_prices_history), day-ahead, over ERCOT's operating year 2025 on Central prevailing time: the plain mean of each zone's hourly prices. Each zone: North (LZ_NORTH) USD 33.40; South (LZ_SOUTH) USD 33.33. The real-time price is held for the four competitive zones (Houston, North, South, West) and is read when asked. The zones not asked, for comparison: West (LZ_WEST) USD 42.72; LCRA (LZ_LCRA) USD 38.17; CPS Energy, San Antonio (LZ_CPS) USD 37.09; Austin Energy (LZ_AEN) USD 36.94; Houston (LZ_HOUSTON) USD 34.57; Rayburn (LZ_RAYBN) USD 33.68 (not in the file).
+numbers: {"zones": 2, "high_zone": "LZ_NORTH", "high_usd": 33.401317, "low_zone": "LZ_SOUTH", "low_usd": 33.327444, "apart_usd": 0.073873}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_zone_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-10-07"}
+seconds: 6.8
+====================================================================================================
+three | Rank ERCOT's Houston, North and West load zones by average day-ahead price in 2025.
+log: research: ercot_zone_price picked (its words: ercot, load zone, price) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_zone_price | answers: How far apart were the mean day-ahead prices of ERCOT's load zones Houston (LZ_HOUSTON) and North (LZ_NORTH) and West (LZ_WEST) in 2025?
+sentence: Over ERCOT's operating year 2025, of the 3 load zones asked the mean day-ahead price was highest in West (LZ_WEST), USD 42.72 per MWh, and lowest in North (LZ_NORTH), USD 33.40, USD 9.31 apart (West (LZ_WEST) USD 42.72, Houston (LZ_HOUSTON) USD 34.57, North (LZ_NORTH) USD 33.40)
+why: ERCOT's load zone settlement point prices (ercot_zone_prices_history), day-ahead, over ERCOT's operating year 2025 on Central prevailing time: the plain mean of each zone's hourly prices. Each zone: West (LZ_WEST) USD 42.72; Houston (LZ_HOUSTON) USD 34.57; North (LZ_NORTH) USD 33.40. The real-time price is held for the four competitive zones (Houston, North, South, West) and is read when asked. The zones not asked, for comparison: LCRA (LZ_LCRA) USD 38.17; CPS Energy, San Antonio (LZ_CPS) USD 37.09; Austin Energy (LZ_AEN) USD 36.94; Rayburn (LZ_RAYBN) USD 33.68; South (LZ_SOUTH) USD 33.33 (not in the file).
+numbers: {"zones": 3, "high_zone": "LZ_WEST", "high_usd": 42.716087, "low_zone": "LZ_NORTH", "low_usd": 33.401317, "apart_usd": 9.314769}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_zone_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-10-07"}
+seconds: 6.9
+====================================================================================================
+rtaen | How far apart were ERCOT's Austin and Houston load zones in average real-time price over 2025?
+log: research: ercot_zone_price picked (its words: ercot, load zone, price) || research: ercot_zone_price not answered (the question names Austin Energy (LZ_AEN), not ranked for 2025: the real-time price is held for the four competitive zones (Houston, North, South, West) only)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question names Austin Energy (LZ_AEN), not ranked for 2025: the real-time price is held for the four competitive zones (Houston, North, South, West) only.
+seconds: 9.0
+====================================================================================================
+rank | Which ERCOT load zone had the highest average day-ahead price in 2025?
+log: research: ercot_zone_price picked (its words: ercot, load zone, price) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_zone_price | answers: Which ERCOT load zone had the highest mean day-ahead price in 2025?
+sentence: Of ERCOT's 8 load zones held for 2025, the mean day-ahead price was highest in West (LZ_WEST), USD 42.72 per MWh, and lowest in South (LZ_SOUTH), USD 33.33, USD 9.39 apart
+why: ERCOT's load zone settlement point prices (ercot_zone_prices_history), day-ahead, over ERCOT's operating year 2025 on Central prevailing time: the plain mean of each zone's hourly prices. Each zone: West (LZ_WEST) USD 42.72; LCRA (LZ_LCRA) USD 38.17; CPS Energy, San Antonio (LZ_CPS) USD 37.09; Austin Energy (LZ_AEN) USD 36.94; Houston (LZ_HOUSTON) USD 34.57; Rayburn (LZ_RAYBN) USD 33.68; North (LZ_NORTH) USD 33.40; South (LZ_SOUTH) USD 33.33. The real-time price is held for the four competitive zones (Houston, North, South, West) and is read when asked.
+numbers: {"zones": 8, "high_zone": "LZ_WEST", "high_usd": 42.716087, "low_zone": "LZ_SOUTH", "low_usd": 33.327444, "apart_usd": 9.388643}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_zone_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-10-07"}
+seconds: 7.0
