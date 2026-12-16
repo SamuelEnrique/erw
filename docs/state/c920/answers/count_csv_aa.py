@@ -125,9 +125,11 @@ def main():
 
     # q487: coal produced by state (every coal rank, every mine type: the state's TOT:ALL row), 2024 (the newest year) and 2001;
     # the US is the sum of the states (an 'US' row, if any, is not added); the largest state and its share
-    st = collections.defaultdict(float)
+    st = collections.defaultdict(float); us_row = {}
     for r in rows("eia_coal_production_annual"):
         e = r["entity"].split(":")
+        if r["entity"] == "eia_coal_production:US:TOT:ALL" and r["variable"] == "production":
+            us_row[r["ts_utc"][:4]] = float(r["value"])   # EIA's own US row, beside the sum of the states (amended before route 1)
         if r["variable"] == "production" and e[2] == "TOT" and e[3] == "ALL" and len(e[1]) == 2 and e[1] != "US" and r["geo"].startswith("US-"):
             st[(e[1], r["ts_utc"][:4])] += float(r["value"])
     for y in ("2024", "2001"):
@@ -136,6 +138,7 @@ def main():
         put("q487", f"us_tons_{y}", tot); put("q487", f"wy_tons_{y}", st[("WY", y)]); put("q487", f"wy_share_pct_{y}", 100 * st[("WY", y)] / tot)
         put("q487", f"wv_tons_{y}", st[("WV", y)]); put("q487", f"ky_tons_{y}", st[("KY", y)])
         put("q487", f"top_is_wy_{y}", 1.0 if top[0] == "WY" else 0.0)
+        put("q487", f"us_row_tons_{y}", us_row[y])
 
     # q488: the crude US refineries run: API gravity and sulfur (EIA's weighted averages), the mean of the months, 2025, 2015, 2008
     for name, ent in (("api", "eia_crude_quality:MCRAPUS2"), ("sulfur", "eia_crude_quality:MCRS1US2")):
@@ -197,14 +200,21 @@ def main():
         put("q493", f"hydro_mwh_{y}", sum(hy[m] for m in ms)); put("q493", f"total_mwh_{y}", sum(tt[m] for m in ms))
         put("q493", f"hydro_share_pct_{y}", 100 * sum(hy[m] for m in ms) / sum(tt[m] for m in ms))
 
-    # q494: renewed reactor licences (NRC): initial renewals (to 60 years) and subsequent renewals (to 80) by status; the units
-    # the NRC lists as operating
-    c = collections.Counter()
+    # q494: the table holds the initial renewals only (to 60 years; found at the first run, before route 1 was written): the renewal
+    # to 80 years is not held, so it is refused as asked. Held: renewals by status (a row is a plant's application); the units an
+    # issued renewal covers (each "(Unit n)" in x_extended_operation, else one); issued renewals whose note says the plant has
+    # permanently shut down; the units the NRC lists as operating
+    c = collections.Counter(); units = 0; shut = 0
     for r in rows("nrc_license_actions"):
-        if r["event_type"].startswith("license_renewal") or "renewal" in r["event_type"]:
-            c[(r["event_type"], r["status"])] += 1
+        if r["event_type"] != "license_renewal":
+            continue
+        c[r["status"]] += 1
+        if r["status"] == "issued":
+            units += max(1, r["x_extended_operation"].count("(Unit"))
+            shut += "permanently shut" in r["x_note"]
     for k, v in c.items():
-        put("q494", f"{k[0]}__{k[1]}", float(v))
+        put("q494", f"renewals_{k}", float(v))
+    put("q494", "units_renewed", float(units)); put("q494", "renewed_plants_shut", float(shut))
     put("q494", "operating_units", float(sum(1 for r in rows("nrc_power_reactors") if r["status"] == "operating")))
 
     # q495: the advanced reactor applications under review (NRC): how many, and of what kind; ten years ago is not held
