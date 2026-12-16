@@ -97,6 +97,18 @@ def main():
         put("q425", f"mwh_{y}", C[str(y)])
     put("q425", "mwh_2026_ytd", C["2026_ytd"]); put("q425", "mwh_2025_ytd", C["2025_ytd"])
     put("q425", "solar_share_2025", C["2025_solar"] / C["2025"] * 100); put("q425", "share_of_output_2025", C["2025"] / (G["2025"] + C["2025"]) * 100)
+    # q425, extended after round Y22 for the kept line: 2026's local (transmission) and system-wide parts, the lower level, apart from the
+    # totals above (never added to them); and April and May of 2025 and 2026
+    LS = collections.defaultdict(float); MM = collections.defaultdict(float)
+    for r in rows("caiso_curtailment_daily"):
+        v = r["variable"]; m = r["ts_utc"][:7]
+        if m[:4] == "2026" and v.endswith(("_local_mwh", "_system_mwh")):
+            LS["local" if "_local_" in v else "system"] += float(r["value"])
+        if v in ("curtailed_solar_mwh", "curtailed_wind_mwh") and m in ("2025-04", "2025-05", "2026-04", "2026-05"):
+            MM[m] += float(r["value"])
+    put("q425", "local_2026", LS["local"]); put("q425", "system_2026", LS["system"]); put("q425", "local_share_2026", LS["local"] / (LS["local"] + LS["system"]) * 100)
+    for m, v in MM.items():
+        put("q425", f"mwh_{m[:4]}_{m[5:]}", v)
 
     # q426: the share from the sun is not in the table (demand and emissions only): the countries and regions held in 2025
     put("q426", "entities_2025", len({r["entity"] for r in rows("owid_ember_electricity_annual") if r["ts_utc"][:4] == "2025" and r["variable"] == "electricity_demand"}))
