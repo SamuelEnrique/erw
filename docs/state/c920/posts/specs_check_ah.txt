@@ -1,0 +1,21 @@
+ok   curtailhr: months held, 2019 the whole year, 2026 January to November: said (12, 11, '2026-11'), figure (12, 11, '2026-11')
+ok   curtailhr: 2026 January to November as route 1: said 5137254.6, figure 5137254.6
+ok   curtailhr: the top hour, 2019 noon and 2026 2 pm, as route 1: said ('h12', 'h14'), figure ('h12', 'h14')
+ok   curtailhr: 2019 top hour's share as route 1: said 14.090326609735373, figure 14.090326609735373
+ok   curtailhr: 2026 top hour's share as route 1: said 12.313246067267135, figure 12.313246067267137
+ok   curtailhr: 2 pm to 4 pm share 2026 as route 1: said 24.27773970945493, figure 24.27773970945493
+ok   curtailhr: said: 14.1% (2019, noon), 12.3% (2026, 2 pm), 24% from 2 pm to 4 pm, 5.1 TWh, 49% more than January to November 2025: said (14.1, 12.3, 24, 5.1, 49), figure (14.1, 12.3, 24, 5.1, 49)
+ok   curtailhr: 2026's share at noon is below 2 pm's; 2019's at 2 pm below noon's: said (True, True), figure (True, True)
+note curtailhr: share by hour 2019 {6: 0.3, 7: 2.1, 8: 6.6, 9: 10.0, 10: 12.8, 11: 13.6, 12: 14.1, 13: 13.4, 14: 11.2, 15: 8.0, 16: 5.5, 17: 2.1, 18: 0.3}
+note curtailhr: share by hour 2026 {6: 0.1, 7: 2.6, 8: 6.9, 9: 9.1, 10: 9.6, 11: 10.1, 12: 10.7, 13: 11.4, 14: 12.3, 15: 12.0, 16: 9.7, 17: 4.8, 18: 0.6}
+note curtailhr: GWh by hour 2026 {6: 7, 7: 132, 8: 352, 9: 467, 10: 495, 11: 521, 12: 551, 13: 586, 14: 633, 15: 615, 16: 498, 17: 249, 18: 30, 19: 1}
+ok   curtailhr: 2026's hours before 5 am and from 9 pm hold nothing: said 0.0, figure 0.0
+ok   ercotia: ERCOT's years held, 2015 to 2025: said [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], figure [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+ok   ercotia: 2025 as route 1: said 54644.89, figure 54644.89
+ok   ercotia: 2024 as route 1: said 29014.6, figure 29014.6
+ok   ercotia: CAISO 2025 as route 1: said 30959.97, figure 30959.97
+ok   ercotia: MISO 2025 as route 1: said 24271.06, figure 24271.06
+ok   ercotia: said: 54.6 GW, 29.0 GW, nearly twice (1.9), the most of ERCOT's years; CAISO 31.0 next among the dated; the top grid: said (54.6, 29.0, 1.9, 2025, 31.0, ['ercot', 'caiso'], 'ercot'), figure (54.6, 29.0, 1.9, 2025, 31.0, ['ercot', 'caiso'], 'ercot')
+ok   ercotia: the dated grids' 2025 add to the US's dated 2025: said 112118.12, figure 112118.13
+ok   ercotia: said (a note): 2015 to 2019 each under 2 GW: said True, figure True
+ok   ercotia: the West's dated 2025 (0.4 GW) and New York's (none) are left out and said: said (0.4, False), figure (0.4, False)

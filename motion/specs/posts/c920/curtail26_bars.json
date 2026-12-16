@@ -48,7 +48,7 @@
   {
    "label": "2024",
    "value": 3.4013,
-   "display": "3.4",
+   "display": "",
    "tone": "ink",
    "tick": true,
    "name": "2024"
@@ -56,7 +56,7 @@
   {
    "label": "2025",
    "value": 3.7374,
-   "display": "3.7",
+   "display": "",
    "tone": "ink",
    "tick": true,
    "name": "2025"
@@ -70,7 +70,24 @@
    "name": "2026"
   }
  ],
- "yMax": 6,
+ "notes": [
+  {
+   "i": 1,
+   "dy": -60,
+   "tone": "cardinal",
+   "series": 0,
+   "text": [
+    "2026 to 3 Dec.:",
+    "1.5 times the",
+    "same days of 2025"
+   ]
+  }
+ ],
+ "ref": {
+  "v": 3.7656,
+  "label": "All of 2025, the most of any whole year: 3.8"
+ },
+ "yMax": 5.8,
  "yTicks": [
   {
    "v": 0,

@@ -1,0 +1,14 @@
+# Chain 920, q614: How much of the Åland Islands' electricity comes from their own wind?
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
+# Careful: ASUB's table MI009: the islands' wind generation over their whole supply (production on the islands plus imports from Sweden and Finland), physical flows as ASUB counts them, not trade.
+# asub_aland_electricity_annual: Retrieved: 20261025T085607Z (UTC) by warehouse/connectors/asub_aland_electricity.py; the answer retrieved 2026-10-25T08:54:42Z
+# asub_aland_electricity_annual: Source: asub_ax:MI009 Statistics and Research Aland (ASUB), Anskaffning och produktion av el
+# asub_aland_electricity_annual: File holds 190 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+asub_aland_electricity_annual,asub:ax:wind,generation,2005-01-01T00:00:00Z,18700.0,w_2005,2005
+asub_aland_electricity_annual,asub:ax:total,supply,2005-01-01T00:00:00Z,266600.0,t_2005,2005
+asub_aland_electricity_annual,asub:ax:wind,generation,2015-01-01T00:00:00Z,64600.0,w_2015,2015
+asub_aland_electricity_annual,asub:ax:total,supply,2015-01-01T00:00:00Z,287500.0,t_2015,2015
+asub_aland_electricity_annual,asub:ax:wind,generation,2025-01-01T00:00:00Z,202400.0,w_2025,2025
+asub_aland_electricity_annual,asub:ax:total,supply,2025-01-01T00:00:00Z,350600.0,t_2025,2025
+asub_aland_electricity_annual,asub:ax:import_sweden,imports,2025-01-01T00:00:00Z,127400.0,se,2025

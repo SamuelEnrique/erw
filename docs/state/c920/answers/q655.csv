@@ -1,0 +1,69 @@
+# Chain 920, q655: Which EU country added the most wind power capacity in the newest year held, and how do the EU's additions compare with its best year?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Careful: Eurostat, electricity production capacities for renewables (nrg_inf_epcrw), wind (RA300), net capacity at the year's end, MW, to 2024 (the newest): each member's end of 2024 less its end of 2023, and the EU27 aggregate's change each year from 1991. A net change: new turbines less those taken down. Rows: the changes, built from the table.
+# eurostat_renewable_capacity_annual: Retrieved: 20261023T225654Z (UTC) by warehouse/connectors/eurostat_res_capacity.py; the data retrieved 2026-10-23T22:50:58Z; Eurostat's last update 09/10/26 23:00:00
+# eurostat_renewable_capacity_annual: Source: eurostat:nrg_inf_epcrw Eurostat, Electricity production capacities for renewables and wastes (nrg_inf_epcrw), https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epcrw/default/table
+# eurostat_renewable_capacity_annual: File holds 49313 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 49313 rows: 49313 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_renewable_capacity_annual,eurostat_epcrw:AT:RA300,net_capacity_added,2024-01-01T00:00:00Z,195.86000000000013,add,AT
+eurostat_renewable_capacity_annual,eurostat_epcrw:BE:RA300,net_capacity_added,2024-01-01T00:00:00Z,190.39999999999964,add,BE
+eurostat_renewable_capacity_annual,eurostat_epcrw:BG:RA300,net_capacity_added,2024-01-01T00:00:00Z,1.6050000000000182,add,BG
+eurostat_renewable_capacity_annual,eurostat_epcrw:CY:RA300,net_capacity_added,2024-01-01T00:00:00Z,0.0,add,CY
+eurostat_renewable_capacity_annual,eurostat_epcrw:CZ:RA300,net_capacity_added,2024-01-01T00:00:00Z,20.600000000000023,add,CZ
+eurostat_renewable_capacity_annual,eurostat_epcrw:DE:RA300,net_capacity_added,2024-01-01T00:00:00Z,3307.0,add,DE
+eurostat_renewable_capacity_annual,eurostat_epcrw:DK:RA300,net_capacity_added,2024-01-01T00:00:00Z,220.66800000000057,add,DK
+eurostat_renewable_capacity_annual,eurostat_epcrw:EE:RA300,net_capacity_added,2024-01-01T00:00:00Z,353.04999999999995,add,EE
+eurostat_renewable_capacity_annual,eurostat_epcrw:EL:RA300,net_capacity_added,2024-01-01T00:00:00Z,134.6839999999993,add,EL
+eurostat_renewable_capacity_annual,eurostat_epcrw:ES:RA300,net_capacity_added,2024-01-01T00:00:00Z,1315.7760000000017,add,ES
+eurostat_renewable_capacity_annual,eurostat_epcrw:FI:RA300,net_capacity_added,2024-01-01T00:00:00Z,1413.0,add,FI
+eurostat_renewable_capacity_annual,eurostat_epcrw:FR:RA300,net_capacity_added,2024-01-01T00:00:00Z,1144.4150000000009,add,FR
+eurostat_renewable_capacity_annual,eurostat_epcrw:HR:RA300,net_capacity_added,2024-01-01T00:00:00Z,143.0,add,HR
+eurostat_renewable_capacity_annual,eurostat_epcrw:HU:RA300,net_capacity_added,2024-01-01T00:00:00Z,0.0,add,HU
+eurostat_renewable_capacity_annual,eurostat_epcrw:IE:RA300,net_capacity_added,2024-01-01T00:00:00Z,203.6899999999996,add,IE
+eurostat_renewable_capacity_annual,eurostat_epcrw:IT:RA300,net_capacity_added,2024-01-01T00:00:00Z,652.8630000000012,add,IT
+eurostat_renewable_capacity_annual,eurostat_epcrw:LT:RA300,net_capacity_added,2024-01-01T00:00:00Z,548.0,add,LT
+eurostat_renewable_capacity_annual,eurostat_epcrw:LU:RA300,net_capacity_added,2024-01-01T00:00:00Z,5.744999999999976,add,LU
+eurostat_renewable_capacity_annual,eurostat_epcrw:LV:RA300,net_capacity_added,2024-01-01T00:00:00Z,2.9720000000000084,add,LV
+eurostat_renewable_capacity_annual,eurostat_epcrw:MT:RA300,net_capacity_added,2024-01-01T00:00:00Z,0.0,add,MT
+eurostat_renewable_capacity_annual,eurostat_epcrw:NL:RA300,net_capacity_added,2024-01-01T00:00:00Z,900.6999999999989,add,NL
+eurostat_renewable_capacity_annual,eurostat_epcrw:PL:RA300,net_capacity_added,2024-01-01T00:00:00Z,808.4259999999995,add,PL
+eurostat_renewable_capacity_annual,eurostat_epcrw:PT:RA300,net_capacity_added,2024-01-01T00:00:00Z,62.33299999999963,add,PT
+eurostat_renewable_capacity_annual,eurostat_epcrw:RO:RA300,net_capacity_added,2024-01-01T00:00:00Z,3095.433,add,RO
+eurostat_renewable_capacity_annual,eurostat_epcrw:SE:RA300,net_capacity_added,2024-01-01T00:00:00Z,595.0,add,SE
+eurostat_renewable_capacity_annual,eurostat_epcrw:SI:RA300,net_capacity_added,2024-01-01T00:00:00Z,0.07500000000000018,add,SI
+eurostat_renewable_capacity_annual,eurostat_epcrw:SK:RA300,net_capacity_added,2024-01-01T00:00:00Z,0.0,add,SK
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,1991-01-01T00:00:00Z,169.87800000000004,eua,1991
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,1992-01-01T00:00:00Z,198.58999999999992,eua,1992
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,1993-01-01T00:00:00Z,258.15,eua,1993
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,1994-01-01T00:00:00Z,403.13800000000015,eua,1994
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,1995-01-01T00:00:00Z,757.2619999999997,eua,1995
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,1996-01-01T00:00:00Z,884.7220000000002,eua,1996
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,1997-01-01T00:00:00Z,1117.8259999999996,eua,1997
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,1998-01-01T00:00:00Z,1660.1350000000002,eua,1998
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,1999-01-01T00:00:00Z,2807.9630000000006,eua,1999
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2000-01-01T00:00:00Z,3595.869999999999,eua,2000
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2001-01-01T00:00:00Z,4547.438000000002,eua,2001
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2002-01-01T00:00:00Z,5759.678,eua,2002
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2003-01-01T00:00:00Z,4646.684999999998,eua,2003
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2004-01-01T00:00:00Z,5894.421000000002,eua,2004
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2005-01-01T00:00:00Z,5614.743000000002,eua,2005
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2006-01-01T00:00:00Z,6825.609999999993,eua,2006
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2007-01-01T00:00:00Z,7829.708000000006,eua,2007
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2008-01-01T00:00:00Z,6695.485999999997,eua,2008
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2009-01-01T00:00:00Z,10741.243000000002,eua,2009
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2010-01-01T00:00:00Z,8075.881999999998,eua,2010
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2011-01-01T00:00:00Z,8475.621,eua,2011
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2012-01-01T00:00:00Z,9741.010999999999,eua,2012
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2013-01-01T00:00:00Z,8486.343999999997,eua,2013
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2014-01-01T00:00:00Z,9987.775999999998,eua,2014
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2015-01-01T00:00:00Z,11554.590000000011,eua,2015
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2016-01-01T00:00:00Z,10800.945999999982,eua,2016
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2017-01-01T00:00:00Z,10937.588000000018,eua,2017
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2018-01-01T00:00:00Z,8300.193,eua,2018
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2019-01-01T00:00:00Z,9944.823999999993,eua,2019
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2020-01-01T00:00:00Z,9834.524999999994,eua,2020
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2021-01-01T00:00:00Z,10833.56700000001,eua,2021
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2022-01-01T00:00:00Z,15883.258999999991,eua,2022
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2023-01-01T00:00:00Z,12122.231,eua,2023
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity_added,2024-01-01T00:00:00Z,15315.295000000013,eua,2024
+eurostat_renewable_capacity_annual,eurostat_epcrw:EU27_2020:RA300,net_capacity,2024-01-01T00:00:00Z,231146.179,eu24,2024

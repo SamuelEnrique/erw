@@ -1,0 +1,10 @@
+# Chain 920, q639: How much of Curaçao's electricity comes from wind?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: Refused as asked: CBS Curaçao's table holds Aqualectra's production only, with no split by source. Held: production 2024 against 2022, the first year held.
+# cbs_curacao_electricity_annual: Retrieved: 20261025T033828Z (UTC) by warehouse/connectors/cbs_curacao_electricity.py; the page retrieved 2026-10-25T03:36:57Z
+# cbs_curacao_electricity_annual: Source: cbs_cw:manufacturing_electricity_production Central Bureau of Statistics Curacao (CBS Curacao), Manufacturing: electricity production (source: Curacao Water and Power Company, Aqualectra)
+# cbs_curacao_electricity_annual: File holds 3 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+cbs_curacao_electricity_annual,cbs_cw:aqualectra,production,2022-01-01T00:00:00Z,866900.0,p2022,2022
+cbs_curacao_electricity_annual,cbs_cw:aqualectra,production,2023-01-01T00:00:00Z,916300.0,p2023,2023
+cbs_curacao_electricity_annual,cbs_cw:aqualectra,production,2024-01-01T00:00:00Z,982800.0,p2024,2024

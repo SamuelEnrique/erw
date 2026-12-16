@@ -34,7 +34,7 @@
   }
  ],
  "runYMin": 0,
- "yMax": 35,
+ "yMax": 38,
  "yTicks": [
   {
    "v": 0,
@@ -64,7 +64,7 @@
     2.7918,
     1.5737
    ],
-   "nameV": 14
+   "nameV": 8
   },
   {
    "name": "Regulation up",
@@ -76,7 +76,7 @@
     2.9668,
     2.0582
    ],
-   "nameV": 31
+   "nameV": 38
   }
  ],
  "ticker": {
@@ -92,7 +92,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.1
+  "py": 0.22
  },
  "frames": 300,
  "shapes": {
