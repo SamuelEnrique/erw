@@ -1,0 +1,110 @@
+{
+ "id": "nino_bars",
+ "kind": "bars",
+ "title": "The eight warmest Julys to Septembers in the El Nino zone of the Pacific since 1950: 2026 the warmest",
+ "titleLines": 3,
+ "source": "Source: NOAA (Climate Prediction Center, Oceanic Nino Index) via ERW (noaa_cpc_oni_monthly). The sea's warmth in the El Nino zone of the Pacific (Nino 3.4) against normal, July to September each year, degrees C. +0.5 or more is El Nino.",
+ "rows": [
+  {
+   "label": "2026",
+   "value": 2.16,
+   "display": "+2.16 C",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  },
+  {
+   "label": "1997",
+   "value": 1.79,
+   "display": "+1.79 C",
+   "tone": "ink",
+   "tick": true,
+   "name": "1997"
+  },
+  {
+   "label": "2015",
+   "value": 1.73,
+   "display": "+1.73 C",
+   "tone": "ink",
+   "tick": true,
+   "name": "2015"
+  },
+  {
+   "label": "1987",
+   "value": 1.46,
+   "display": "+1.46 C",
+   "tone": "ink",
+   "tick": true,
+   "name": "1987"
+  },
+  {
+   "label": "1965",
+   "value": 1.27,
+   "display": "+1.27 C",
+   "tone": "ink",
+   "tick": true,
+   "name": "1965"
+  },
+  {
+   "label": "1972",
+   "value": 1.26,
+   "display": "+1.26 C",
+   "tone": "ink",
+   "tick": true,
+   "name": "1972"
+  },
+  {
+   "label": "2023",
+   "value": 1.25,
+   "display": "+1.25 C",
+   "tone": "ink",
+   "tick": true,
+   "name": "2023"
+  },
+  {
+   "label": "1963",
+   "value": 1.09,
+   "display": "+1.09 C",
+   "tone": "ink",
+   "tick": true,
+   "name": "1963"
+  }
+ ],
+ "yMax": 2.5,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "+",
+  "decimals": 2,
+  "suffix": " C",
+  "series": 0,
+  "words": "above normal, the El Nino\nzone, July to September:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q365",
+  "top8_jas_anomaly_c": {
+   "2026": 2.16,
+   "1997": 1.79,
+   "2015": 1.73,
+   "1987": 1.46,
+   "1965": 1.27,
+   "1972": 1.26,
+   "2023": 1.25,
+   "1963": 1.09
+  }
+ },
+ "frames": 300
+}

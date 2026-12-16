@@ -1,0 +1,9021 @@
+{
+ "built": "2026-12-16T04:18:43Z",
+ "tables": {
+  "usbr_hydropower_monthly": [
+   "# Retrieved: 20261023T162801Z (UTC) by warehouse/connectors/usbr_power.py; the workbook retrieved 2026-10-23T15:16:02Z, last modified 2025-11-12T17:25:40Z",
+   "# Source: usbr:power_plant_data U.S. Bureau of Reclamation, Power Resources Office, Reports and Data, https://www.usbr.gov/power/data/data.html",
+   "# File holds 31702 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "usbr_mead_powell_daily": [
+   "# Retrieved: 20261024T021814Z (UTC) by warehouse/connectors/usbr_colorado_reservoirs.py; the files retrieved 919/49 2026-10-24T01:35:11Z; 919/17 2026-10-24T01:35:11Z; 919/42 2026-10-24T01:35:12Z; 919/29 2026-10-24T01:35:12Z; 921/49 2026-10-24T01:35:12Z; 921/17 2026-10-24T01:35:12Z; 921/42 2026-10-24T01:35:12Z",
+   "# Source: usbr:hydrodata_reservoirs U.S. Bureau of Reclamation, Upper Colorado Basin Region, reservoir data (hydrodata), https://www.usbr.gov/uc/water/hydrodata/reservoir_data/919/dashboard.html",
+   "# File holds 192508 rows, 1934-04-01T00:00:00Z to 2026-10-22T00:00:00Z. This run wrote 192508 rows: 192508 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "nve_norway_reservoirs_weekly": [
+   "# Retrieved: 20261024T182250Z (UTC) by warehouse/connectors/nve_norway_reservoirs.py; the answer retrieved 2026-10-24T17:57:48Z",
+   "# Source: nve:magasinstatistikk NVE, reservoir statistics (magasinstatistikk), https://api.nve.no/doc/magasinstatistikk/",
+   "# File holds 44793 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "usgs_comcat_earthquakes_south_central": [
+   "# Retrieved: 20261023T233030Z (UTC) by warehouse/connectors/usgs_earthquakes.py; the answer retrieved 2026-10-23T22:27:51Z, last modified 2026-10-23T22:27:43Z",
+   "# Source: usgs:comcat U.S. Geological Survey (USGS) Earthquake Hazards Program, ANSS Comprehensive Earthquake Catalog (ComCat), FDSN event web service, https://earthquake.usgs.gov/fdsnws/event/1/",
+   "# File holds 16000 rows, one snapshot; the previous file held 16000 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "doe_oe417_events": [
+   "# Retrieved: 20261023T182108Z (UTC) by warehouse/connectors/doe_oe417.py; per row, retrieved_at and vintage (the file's Last-Modified)",
+   "# Source: doe:oe417 U.S. Department of Energy, DOE-417 Annual Summaries, https://doe417.pnnl.gov/",
+   "# File holds 3313 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "scripps_co2_mlo_monthly": [
+   "# Retrieved: 20261023T234211Z (UTC) by warehouse/connectors/scripps_co2_mlo.py; the file retrieved 2026-10-23T23:40:15Z; the file says: baseline data through 20-Oct-2026 from archive dated 21-Oct-2026 14:16:02",
+   "# Source: scripps:co2_mlo_monthly Scripps CO2 Program, monthly_in_situ_co2_mlo.csv, https://keelinglabsites.ucsd.edu/websitedataco2/monthly_in_situ_co2_mlo.csv (linked from https://scrippsco2.ucsd.edu/data/primary-mauna-loa-co2-record/)",
+   "# File holds 1636 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_recs_households": [
+   "# Retrieved: 20261023T192740Z (UTC) by warehouse/connectors/eia_buildings.py; the latest file retrieved 2026-10-23T18:37:30Z",
+   "# Source: eia:recs_2020 U.S. Energy Information Administration, 2020 Residential Energy Consumption Survey (RECS), https://www.eia.gov/consumption/residential/data/2020/",
+   "# File holds 2802 rows, one snapshot; the previous file held 2802 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia861_dynamic_pricing": [
+   "# Retrieved: 20261023T031259Z (UTC) by warehouse/connectors/eia861_programs.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:dynamic_pricing U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Dynamic_Pricing_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 33157 rows, one snapshot; the previous file held 33157 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_retail_sales_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/",
+   "# File holds 229691 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 229691 rows: 229691 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia861_energy_efficiency": [
+   "# Retrieved: 20261023T042716Z (UTC) by warehouse/connectors/eia861_efficiency.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:energy_efficiency U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Energy_Efficiency_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 187850 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "census_bps_state_annual": [
+   "# Retrieved: 20261024T002021Z (UTC) by warehouse/connectors/census_bps.py; the latest file retrieved 2026-10-23T23:55:56Z",
+   "# Source: census:bps_state_annual U.S. Census Bureau, Building Permits Survey, annual state files, https://www2.census.gov/econ/bps/State/",
+   "# File holds 6732 rows, one snapshot; the previous file held 6984 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_uranium_marketing_annual": [
+   "# Retrieved: 20261023T070136Z (UTC) by warehouse/connectors/eia_uranium_marketing.py",
+   "# Source: eia:uranium_marketing_annual U.S. Energy Information Administration, Uranium Marketing Annual Report (Form EIA-858), tables S1a to S3b, https://www.eia.gov/uranium/marketing/",
+   "# File holds 763 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_drilling_monthly": [
+   "# Retrieved: 20261022T003700Z (UTC) by warehouse/connectors/eia_drilling.py; 0 requests of 9",
+   "# Source: eia:petroleum/crd/drill U.S. Energy Information Administration, crude oil and natural gas drilling activity (API v2, route petroleum/crd/drill), https://www.eia.gov/dnav/pet/pet_crd_drill_s1_m.htm",
+   "# File holds 3431 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_crude_production_state_monthly": [
+   "# Retrieved: 20261021T211411Z (UTC) by warehouse/connectors/eia_crude_production_state.py; 0 requests of 20",
+   "# Source: eia:petroleum/crd/crpdn U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil field production (API v2, route petroleum/crd/crpdn), https://www.eia.gov/petroleum/supply/monthly/",
+   "# File holds 25644 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "msha_coal_production_quarterly": [
+   "# Retrieved: 20261023T193441Z (UTC) by warehouse/connectors/msha_mines.py",
+   "# Source: msha:open_government_data Mine Safety and Health Administration (MSHA), U.S. Department of Labor, Open Government Data, https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp",
+   "# File holds 294323 rows, one snapshot; the previous file held 294323 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_wood_pellets_monthly": [
+   "# Retrieved: 20261021T235746Z (UTC) by warehouse/connectors/eia_wood_pellets.py; 0 requests of 13",
+   "# Source: eia:densified-biomass U.S. Energy Information Administration, Monthly Densified Biomass Fuel Report (API v2, routes densified-biomass/sales-and-price-by-region, export-sales-and-price, capacity-by-region), https://www.eia.gov/biofuels/biomass/",
+   "# File holds 2090 rows, one snapshot; the previous file held 1613 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epa_ghgrp_power_co2": [
+   "# Retrieved: 20261021T183252Z (UTC) by warehouse/connectors/ghgrp_power.py",
+   "# Source: epa:ghgrp U.S. Environmental Protection Agency, Greenhouse Gas Reporting Program, data summary spreadsheets (2023), https://www.epa.gov/ghgreporting/data-sets",
+   "# File holds 17035 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_data_centre_electricity_annual": [
+   "# Retrieved: 20261026T032717Z (UTC) by warehouse/connectors/eurostat_data_centres.py; the file retrieved 2026-10-26T03:25:03Z",
+   "# Source: eurostat:isoc_env_ict_nrg Eurostat, Data centres' electricity consumption (isoc_env_ict_nrg), https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table",
+   "# File holds 85 rows, 2020-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 85 rows: 85 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_electricity_consumption_annual": [
+   "# Retrieved: 20261025T222857Z (UTC) by warehouse/connectors/eurostat_electricity_consumption.py; the file retrieved 2026-10-25T22:25:36Z",
+   "# Source: eurostat:nrg_cb_e Eurostat, Supply, transformation and consumption of electricity (nrg_cb_e), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_e/default/table",
+   "# File holds 15667 rows, 1990-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 15667 rows: 15667 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_household_electricity_annual": [
+   "# Retrieved: 20261026T031957Z (UTC) by warehouse/connectors/eurostat_household_electricity.py; the file retrieved 2026-10-26T03:16:41Z",
+   "# Source: eurostat:nrg_d_hhq Eurostat, Disaggregated final energy consumption in households, quantities (nrg_d_hhq), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table",
+   "# File holds 3150 rows, 2010-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 3150 rows: 3150 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_nonhousehold_bands_annual": [
+   "# Retrieved: 20261026T063158Z (UTC) by warehouse/connectors/eurostat_nonhousehold_bands.py; the file retrieved 2026-10-26T06:30:20Z",
+   "# Source: eurostat:nrg_pc_205_v Eurostat, Non-household consumption volumes of electricity by consumption bands (nrg_pc_205_v), https://ec.europa.eu/eurostat/databrowser/view/nrg_pc_205_v/default/table",
+   "# File holds 2013 rows, 2017-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 2013 rows: 2013 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "wb_electricity_access_annual": [
+   "# Retrieved: 20261023T234520Z (UTC) by warehouse/connectors/wb_wdi_electricity.py",
+   "# Source: worldbank:wdi_electricity_access The World Bank, World Development Indicators (Indicators API v2), https://api.worldbank.org/v2/",
+   "# File holds 5350 rows, one snapshot; the previous file held 5350 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "fhwa_motor_fuel_monthly": [
+   "# Retrieved: 20261023T194440Z (UTC) by warehouse/connectors/fhwa_motor_fuel.py",
+   "# Source: fhwa:monthly_motor_fuel FHWA, Monthly Motor Fuel Report source data, DOT DataHub, https://data.transportation.gov/stories/s/nrec-wf7k",
+   "# File holds 7998 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "census_county_population": [
+   "# Retrieved: 20261118T012649Z (UTC) by warehouse/connectors/census_county_population.py",
+   "# Source: census:popest/intercensal_county_2010_2020 2010-2020 Intercensal County Population Estimates (by age group and sex), https://www.census.gov/data/datasets/time-series/demo/popest/intercensal-2010-2020-counties.html",
+   "# Source: census:popest/co-est2025-alldata County Population Totals, Vintage 2025 (co-est2025-alldata.csv), https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html",
+   "# File holds 28293 rows, 2018-07-01T00:00:00Z to 2025-07-01T00:00:00Z. This run wrote 28293 rows: 28293 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ntd_transit_energy_annual": [
+   "# Retrieved: 20261024T023828Z (UTC) by warehouse/connectors/ntd_transit_energy.py; the file retrieved 2026-10-24T01:54:08Z",
+   "# Source: fta:ntd_fuel_energy Federal Transit Administration, 2022 - 2025 NTD Annual Data - Fuel and Energy (DOT DataHub 8ehq-7his), https://data.transportation.gov/d/8ehq-7his",
+   "# File holds 10161 rows, one snapshot; the previous file held 10161 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q341",
+   "question": "Does Hoover Dam make less electricity than it used to, now that Lake Mead is lower?",
+   "status": "answered",
+   "sentence": "Yes: Hoover Dam made 2.94 million MWh in 2024, -22% on 2014 (3.79 million); its least year held was 2023 (2.70 million). Lake Mead stood 1,060 feet above sea level on average in 2025, 144 feet lower than in 2000.",
+   "figures": {
+    "mwh_2014": 3793847.735,
+    "mwh_2015": 3650497.3865,
+    "mwh_2016": 3566733.4869999997,
+    "mwh_2017": 3392147.272,
+    "mwh_2018": 3541190.958,
+    "mwh_2019": 3331916.86,
+    "mwh_2020": 3449085.477,
+    "mwh_2021": 3495009.739,
+    "mwh_2022": 3138928.576,
+    "mwh_2023": 2704771.5640000002,
+    "mwh_2024": 2943268.658,
+    "ytd_2014": 3336509.925,
+    "ytd_2015": 3166081.0765,
+    "ytd_2016": 3071179.711,
+    "ytd_2017": 2870732.319,
+    "ytd_2018": 3097705.365,
+    "ytd_2019": 3030649.835,
+    "ytd_2020": 2984424.129,
+    "ytd_2021": 3070048.494,
+    "ytd_2022": 2733459.86,
+    "ytd_2023": 2374629.937,
+    "ytd_2024": 2596386.371,
+    "ytd_2025": 2488328.503,
+    "lake_2000": 1204.2214196448087,
+    "lake_2014": 1090.7389863013698,
+    "lake_2015": 1080.706591780822,
+    "lake_2016": 1077.2231967213115,
+    "lake_2017": 1083.0446301369861,
+    "lake_2018": 1081.5672602739726,
+    "lake_2019": 1085.4642191780822,
+    "lake_2020": 1088.781931693989,
+    "lake_2021": 1074.0116493150683,
+    "lake_2022": 1051.1153643835617,
+    "lake_2023": 1056.6056931506848,
+    "lake_2024": 1066.9027609289617,
+    "lake_2025": 1060.1016712328767,
+    "years": "2014 to 2024",
+    "max_year": 2014,
+    "min_year": 2023,
+    "first_vs_last_pct": -22.41995821690509,
+    "min_vs_max_pct": -28.70637534956314,
+    "ytd_months": "January to October",
+    "lake_drop_ft_2000_2025": -144.11974841193205
+   },
+   "spec": [
+    [
+     "sum",
+     "mwh_2014",
+     "h2014"
+    ],
+    [
+     "sum",
+     "mwh_2015",
+     "h2015"
+    ],
+    [
+     "sum",
+     "mwh_2016",
+     "h2016"
+    ],
+    [
+     "sum",
+     "mwh_2017",
+     "h2017"
+    ],
+    [
+     "sum",
+     "mwh_2018",
+     "h2018"
+    ],
+    [
+     "sum",
+     "mwh_2019",
+     "h2019"
+    ],
+    [
+     "sum",
+     "mwh_2020",
+     "h2020"
+    ],
+    [
+     "sum",
+     "mwh_2021",
+     "h2021"
+    ],
+    [
+     "sum",
+     "mwh_2022",
+     "h2022"
+    ],
+    [
+     "sum",
+     "mwh_2023",
+     "h2023"
+    ],
+    [
+     "sum",
+     "mwh_2024",
+     "h2024"
+    ],
+    [
+     "sum",
+     "ytd_2014",
+     "ytd2014"
+    ],
+    [
+     "sum",
+     "ytd_2015",
+     "ytd2015"
+    ],
+    [
+     "sum",
+     "ytd_2016",
+     "ytd2016"
+    ],
+    [
+     "sum",
+     "ytd_2017",
+     "ytd2017"
+    ],
+    [
+     "sum",
+     "ytd_2018",
+     "ytd2018"
+    ],
+    [
+     "sum",
+     "ytd_2019",
+     "ytd2019"
+    ],
+    [
+     "sum",
+     "ytd_2020",
+     "ytd2020"
+    ],
+    [
+     "sum",
+     "ytd_2021",
+     "ytd2021"
+    ],
+    [
+     "sum",
+     "ytd_2022",
+     "ytd2022"
+    ],
+    [
+     "sum",
+     "ytd_2023",
+     "ytd2023"
+    ],
+    [
+     "sum",
+     "ytd_2024",
+     "ytd2024"
+    ],
+    [
+     "sum",
+     "ytd_2025",
+     "ytd2025"
+    ],
+    [
+     "mean",
+     "lake_2000",
+     "lake2000"
+    ],
+    [
+     "mean",
+     "lake_2014",
+     "lake2014"
+    ],
+    [
+     "mean",
+     "lake_2015",
+     "lake2015"
+    ],
+    [
+     "mean",
+     "lake_2016",
+     "lake2016"
+    ],
+    [
+     "mean",
+     "lake_2017",
+     "lake2017"
+    ],
+    [
+     "mean",
+     "lake_2018",
+     "lake2018"
+    ],
+    [
+     "mean",
+     "lake_2019",
+     "lake2019"
+    ],
+    [
+     "mean",
+     "lake_2020",
+     "lake2020"
+    ],
+    [
+     "mean",
+     "lake_2021",
+     "lake2021"
+    ],
+    [
+     "mean",
+     "lake_2022",
+     "lake2022"
+    ],
+    [
+     "mean",
+     "lake_2023",
+     "lake2023"
+    ],
+    [
+     "mean",
+     "lake_2024",
+     "lake2024"
+    ],
+    [
+     "mean",
+     "lake_2025",
+     "lake2025"
+    ]
+   ],
+   "tables": [
+    "usbr_hydropower_monthly",
+    "usbr_mead_powell_daily"
+   ],
+   "careful": "Bureau of Reclamation: Hoover Dam's net generation, MWh, each calendar year 2014 to 2024 (the plant table runs from October 2013 to 2025-10), and January to October of each year; Lake Mead's pool elevation, feet above sea level, the mean of each year's days held. Hoover's power also follows the water released downstream, which is set by the river's rules, not by the lake alone.",
+   "note": ""
+  },
+  {
+   "id": "q342",
+   "question": "How full are Norway's hydropower lakes going into this winter, against the usual?",
+   "status": "answered",
+   "sentence": "Below the usual: on 2026-10-18 (week 42) Norway's hydropower lakes were 69.3% full, against 82.8% in the middle year of 32 held for that week; rank 5 from the lowest. The lowest was 1996 (63.8%).",
+   "figures": {
+    "now": 69.25853,
+    "mean_wk": 81.88438628125,
+    "min_wk": 63.75397,
+    "min_wk_year": "1996",
+    "max_wk": 94.763875,
+    "n_years": 32,
+    "now_vs_mean": -12.625856281250009,
+    "week": 42,
+    "date": "2026-10-18",
+    "rank_from_lowest": 5,
+    "n": 32,
+    "median_wk": 82.775327,
+    "lowest5": [
+     [
+      "1996",
+      63.75397
+     ],
+     [
+      "2006",
+      64.18634
+     ],
+     [
+      "2021",
+      68.32935
+     ],
+     [
+      "2010",
+      68.74716
+     ],
+     [
+      "2026",
+      69.25853
+     ]
+    ]
+   },
+   "spec": [
+    [
+     "val",
+     "now",
+     "now"
+    ],
+    [
+     "mean",
+     "mean_wk",
+     "wk"
+    ],
+    [
+     "min",
+     "min_wk",
+     "wk"
+    ],
+    [
+     "argmin",
+     "min_wk_year",
+     "wk"
+    ],
+    [
+     "max",
+     "max_wk",
+     "wk"
+    ],
+    [
+     "count",
+     "n_years",
+     "wk"
+    ],
+    [
+     "diff",
+     "now_vs_mean",
+     "now",
+     "mean_wk"
+    ]
+   ],
+   "tables": [
+    "nve_norway_reservoirs_weekly"
+   ],
+   "careful": "NVE, Norway's reservoir statistics: the whole country's filling share, percent of the reservoirs' capacity, in ISO week 42 of each year held (1995 to 2026); 2026-10-18 is the newest week held. The mean includes 2026 itself.",
+   "note": ""
+  },
+  {
+   "id": "q343",
+   "question": "How many earthquakes shook the oil fields of Texas and Oklahoma in 2025, against 2010?",
+   "status": "answered",
+   "sentence": "In Texas far more, in Oklahoma far fewer: Texas had 255 earthquakes of magnitude 2.5 or more in 2025, against 17 in 2010 (its most, 456, in 2022); Oklahoma had 28, against 141 in 2010 and 2,764 at its peak in 2015.",
+   "figures": {
+    "ok_2010": 141,
+    "ok_2011": 149,
+    "ok_2012": 80,
+    "ok_2013": 254,
+    "ok_2014": 1883,
+    "ok_2015": 2764,
+    "ok_2016": 2003,
+    "ok_2017": 924,
+    "ok_2018": 572,
+    "ok_2019": 217,
+    "ok_2020": 126,
+    "ok_2021": 117,
+    "ok_2022": 75,
+    "ok_2023": 53,
+    "ok_2024": 65,
+    "ok_2025": 28,
+    "ok_ytd_2025": 24,
+    "ok_ytd_2026": 37,
+    "te_2010": 17,
+    "te_2011": 41,
+    "te_2012": 28,
+    "te_2013": 49,
+    "te_2014": 37,
+    "te_2015": 61,
+    "te_2016": 16,
+    "te_2017": 57,
+    "te_2018": 103,
+    "te_2019": 120,
+    "te_2020": 166,
+    "te_2021": 327,
+    "te_2022": 456,
+    "te_2023": 443,
+    "te_2024": 414,
+    "te_2025": 255,
+    "te_ytd_2025": 206,
+    "te_ytd_2026": 232,
+    "nm_2010": 7,
+    "nm_2011": 10,
+    "nm_2012": 5,
+    "nm_2013": 7,
+    "nm_2014": 5,
+    "nm_2015": 12,
+    "nm_2016": 3,
+    "nm_2017": 9,
+    "nm_2018": 19,
+    "nm_2019": 45,
+    "nm_2020": 141,
+    "nm_2021": 355,
+    "nm_2022": 392,
+    "nm_2023": 322,
+    "nm_2024": 253,
+    "nm_2025": 301,
+    "nm_ytd_2025": 248,
+    "nm_ytd_2026": 281,
+    "ok_m3_by_year": {
+     "2010": 41,
+     "2011": 63,
+     "2012": 34,
+     "2013": 103,
+     "2014": 585,
+     "2015": 885,
+     "2016": 639,
+     "2017": 264,
+     "2018": 164,
+     "2019": 55,
+     "2020": 36,
+     "2021": 27,
+     "2022": 15,
+     "2023": 16,
+     "2024": 23,
+     "2025": 6
+    },
+    "te_m3_by_year": {
+     "2010": 9,
+     "2011": 20,
+     "2012": 11,
+     "2013": 17,
+     "2014": 10,
+     "2015": 22,
+     "2016": 9,
+     "2017": 17,
+     "2018": 29,
+     "2019": 22,
+     "2020": 55,
+     "2021": 98,
+     "2022": 116,
+     "2023": 123,
+     "2024": 126,
+     "2025": 67
+    },
+    "nm_m3_by_year": {
+     "2010": 5,
+     "2011": 3,
+     "2012": 2,
+     "2013": 4,
+     "2014": 2,
+     "2015": 7,
+     "2016": 2,
+     "2017": 3,
+     "2018": 6,
+     "2019": 7,
+     "2020": 32,
+     "2021": 122,
+     "2022": 119,
+     "2023": 96,
+     "2024": 69,
+     "2025": 83
+    },
+    "te_2025_west_of_100w": 220,
+    "te_2025_places_top8": {
+     "Toyah": 65,
+     "Mentone": 30,
+     "Westbrook": 21,
+     "Stanton": 17,
+     "Falls City": 15,
+     "Ackerly": 14,
+     "Garden City": 14,
+     "Midland": 11
+    },
+    "ok_by_year": {
+     "2010": 141,
+     "2011": 149,
+     "2012": 80,
+     "2013": 254,
+     "2014": 1883,
+     "2015": 2764,
+     "2016": 2003,
+     "2017": 924,
+     "2018": 572,
+     "2019": 217,
+     "2020": 126,
+     "2021": 117,
+     "2022": 75,
+     "2023": 53,
+     "2024": 65,
+     "2025": 28
+    },
+    "ok_peak_year": 2015,
+    "te_by_year": {
+     "2010": 17,
+     "2011": 41,
+     "2012": 28,
+     "2013": 49,
+     "2014": 37,
+     "2015": 61,
+     "2016": 16,
+     "2017": 57,
+     "2018": 103,
+     "2019": 120,
+     "2020": 166,
+     "2021": 327,
+     "2022": 456,
+     "2023": 443,
+     "2024": 414,
+     "2025": 255
+    },
+    "te_peak_year": 2022
+   },
+   "spec": [
+    [
+     "count",
+     "ok_2010",
+     "ok2010"
+    ],
+    [
+     "count",
+     "ok_2011",
+     "ok2011"
+    ],
+    [
+     "count",
+     "ok_2012",
+     "ok2012"
+    ],
+    [
+     "count",
+     "ok_2013",
+     "ok2013"
+    ],
+    [
+     "count",
+     "ok_2014",
+     "ok2014"
+    ],
+    [
+     "count",
+     "ok_2015",
+     "ok2015"
+    ],
+    [
+     "count",
+     "ok_2016",
+     "ok2016"
+    ],
+    [
+     "count",
+     "ok_2017",
+     "ok2017"
+    ],
+    [
+     "count",
+     "ok_2018",
+     "ok2018"
+    ],
+    [
+     "count",
+     "ok_2019",
+     "ok2019"
+    ],
+    [
+     "count",
+     "ok_2020",
+     "ok2020"
+    ],
+    [
+     "count",
+     "ok_2021",
+     "ok2021"
+    ],
+    [
+     "count",
+     "ok_2022",
+     "ok2022"
+    ],
+    [
+     "count",
+     "ok_2023",
+     "ok2023"
+    ],
+    [
+     "count",
+     "ok_2024",
+     "ok2024"
+    ],
+    [
+     "count",
+     "ok_2025",
+     "ok2025"
+    ],
+    [
+     "count",
+     "ok_ytd_2025",
+     "okytd2025"
+    ],
+    [
+     "count",
+     "ok_ytd_2026",
+     "okytd2026"
+    ],
+    [
+     "count",
+     "te_2010",
+     "te2010"
+    ],
+    [
+     "count",
+     "te_2011",
+     "te2011"
+    ],
+    [
+     "count",
+     "te_2012",
+     "te2012"
+    ],
+    [
+     "count",
+     "te_2013",
+     "te2013"
+    ],
+    [
+     "count",
+     "te_2014",
+     "te2014"
+    ],
+    [
+     "count",
+     "te_2015",
+     "te2015"
+    ],
+    [
+     "count",
+     "te_2016",
+     "te2016"
+    ],
+    [
+     "count",
+     "te_2017",
+     "te2017"
+    ],
+    [
+     "count",
+     "te_2018",
+     "te2018"
+    ],
+    [
+     "count",
+     "te_2019",
+     "te2019"
+    ],
+    [
+     "count",
+     "te_2020",
+     "te2020"
+    ],
+    [
+     "count",
+     "te_2021",
+     "te2021"
+    ],
+    [
+     "count",
+     "te_2022",
+     "te2022"
+    ],
+    [
+     "count",
+     "te_2023",
+     "te2023"
+    ],
+    [
+     "count",
+     "te_2024",
+     "te2024"
+    ],
+    [
+     "count",
+     "te_2025",
+     "te2025"
+    ],
+    [
+     "count",
+     "te_ytd_2025",
+     "teytd2025"
+    ],
+    [
+     "count",
+     "te_ytd_2026",
+     "teytd2026"
+    ],
+    [
+     "count",
+     "nm_2010",
+     "nm2010"
+    ],
+    [
+     "count",
+     "nm_2011",
+     "nm2011"
+    ],
+    [
+     "count",
+     "nm_2012",
+     "nm2012"
+    ],
+    [
+     "count",
+     "nm_2013",
+     "nm2013"
+    ],
+    [
+     "count",
+     "nm_2014",
+     "nm2014"
+    ],
+    [
+     "count",
+     "nm_2015",
+     "nm2015"
+    ],
+    [
+     "count",
+     "nm_2016",
+     "nm2016"
+    ],
+    [
+     "count",
+     "nm_2017",
+     "nm2017"
+    ],
+    [
+     "count",
+     "nm_2018",
+     "nm2018"
+    ],
+    [
+     "count",
+     "nm_2019",
+     "nm2019"
+    ],
+    [
+     "count",
+     "nm_2020",
+     "nm2020"
+    ],
+    [
+     "count",
+     "nm_2021",
+     "nm2021"
+    ],
+    [
+     "count",
+     "nm_2022",
+     "nm2022"
+    ],
+    [
+     "count",
+     "nm_2023",
+     "nm2023"
+    ],
+    [
+     "count",
+     "nm_2024",
+     "nm2024"
+    ],
+    [
+     "count",
+     "nm_2025",
+     "nm2025"
+    ],
+    [
+     "count",
+     "nm_ytd_2025",
+     "nmytd2025"
+    ],
+    [
+     "count",
+     "nm_ytd_2026",
+     "nmytd2026"
+    ]
+   ],
+   "tables": [
+    "usgs_comcat_earthquakes_south_central"
+   ],
+   "careful": "USGS ComCat, earthquakes of magnitude 2.5 and above whose place the catalog names in Oklahoma, Texas or New Mexico, each calendar year 2010 to 2025 (the value written is the magnitude), and 1 January to 22 October of 2025 and of 2026 (the catalog held ends on 23 October 2026). The catalog does not say which quakes come from the oil fields; the link to wastewater injection is the geologists', not this table's.",
+   "note": ""
+  },
+  {
+   "id": "q344",
+   "question": "How many times did a winter storm cut the power to 50,000 customers or more last winter, against the winters before?",
+   "status": "answered",
+   "sentence": "Last winter held (December 2024 to February 2025), 19 weather reports said 50,000 customers or more lost power, against 28 in winter 2021, the most of the 9 winters held; together 1.2 million customers reported.",
+   "figures": {
+    "n_2017": 8,
+    "cust_2017": 801104.0,
+    "max_2017": 169250.0,
+    "n_2018": 5,
+    "cust_2018": 1303372.0,
+    "max_2018": 717000.0,
+    "n_2019": 20,
+    "cust_2019": 2582803.0,
+    "max_2019": 233000.0,
+    "n_2020": 6,
+    "cust_2020": 559972.0,
+    "max_2020": 145000.0,
+    "n_2021": 28,
+    "cust_2021": 7953679.0,
+    "max_2021": 2000000.0,
+    "n_2022": 17,
+    "cust_2022": 2126664.0,
+    "max_2022": 258000.0,
+    "n_2023": 20,
+    "cust_2023": 3789863.0,
+    "max_2023": 623358.0,
+    "n_2024": 22,
+    "cust_2024": 2965828.0,
+    "max_2024": 730000.0,
+    "n_2025": 19,
+    "cust_2025": 1229153.0,
+    "max_2025": 118000.0,
+    "n_by_winter": {
+     "2017": 8,
+     "2018": 5,
+     "2019": 20,
+     "2020": 6,
+     "2021": 28,
+     "2022": 17,
+     "2023": 20,
+     "2024": 22,
+     "2025": 19
+    },
+    "cust_by_winter": {
+     "2017": 801104.0,
+     "2018": 1303372.0,
+     "2019": 2582803.0,
+     "2020": 559972.0,
+     "2021": 7953679.0,
+     "2022": 2126664.0,
+     "2023": 3789863.0,
+     "2024": 2965828.0,
+     "2025": 1229153.0
+    }
+   },
+   "spec": [
+    [
+     "count",
+     "n_2017",
+     "w2017"
+    ],
+    [
+     "sum",
+     "cust_2017",
+     "w2017"
+    ],
+    [
+     "max",
+     "max_2017",
+     "w2017"
+    ],
+    [
+     "count",
+     "n_2018",
+     "w2018"
+    ],
+    [
+     "sum",
+     "cust_2018",
+     "w2018"
+    ],
+    [
+     "max",
+     "max_2018",
+     "w2018"
+    ],
+    [
+     "count",
+     "n_2019",
+     "w2019"
+    ],
+    [
+     "sum",
+     "cust_2019",
+     "w2019"
+    ],
+    [
+     "max",
+     "max_2019",
+     "w2019"
+    ],
+    [
+     "count",
+     "n_2020",
+     "w2020"
+    ],
+    [
+     "sum",
+     "cust_2020",
+     "w2020"
+    ],
+    [
+     "max",
+     "max_2020",
+     "w2020"
+    ],
+    [
+     "count",
+     "n_2021",
+     "w2021"
+    ],
+    [
+     "sum",
+     "cust_2021",
+     "w2021"
+    ],
+    [
+     "max",
+     "max_2021",
+     "w2021"
+    ],
+    [
+     "count",
+     "n_2022",
+     "w2022"
+    ],
+    [
+     "sum",
+     "cust_2022",
+     "w2022"
+    ],
+    [
+     "max",
+     "max_2022",
+     "w2022"
+    ],
+    [
+     "count",
+     "n_2023",
+     "w2023"
+    ],
+    [
+     "sum",
+     "cust_2023",
+     "w2023"
+    ],
+    [
+     "max",
+     "max_2023",
+     "w2023"
+    ],
+    [
+     "count",
+     "n_2024",
+     "w2024"
+    ],
+    [
+     "sum",
+     "cust_2024",
+     "w2024"
+    ],
+    [
+     "max",
+     "max_2024",
+     "w2024"
+    ],
+    [
+     "count",
+     "n_2025",
+     "w2025"
+    ],
+    [
+     "sum",
+     "cust_2025",
+     "w2025"
+    ],
+    [
+     "max",
+     "max_2025",
+     "w2025"
+    ]
+   ],
+   "tables": [
+    "doe_oe417_events"
+   ],
+   "careful": "DOE-417 electric emergency and disturbance reports, the yearly summaries 2016 to 2025: events whose first type is severe weather or weather and natural disaster, beginning from December to February (a winter named by its January), with 50,000 customers or more affected. The reports do not say 'winter storm'; in those months the weather is mostly winter's. Customers affected may count a customer in two reports; the summaries hold reports, not storms. Winter 2026 (December 2025 to February 2026) is not complete in the summaries held.",
+   "note": ""
+  },
+  {
+   "id": "q345",
+   "question": "How much more CO2 is in the air this December than in the year I was born, 1990?",
+   "status": "answered",
+   "sentence": "In September 2026 the air at Mauna Loa held 425.6 parts per million of CO2, 74.8 more than in September 1990 (+21%). The rise has not slowed: 1.55 ppm a year in the 1990s, 2.41 in the 2010s, 3.57 in 2024 alone.",
+   "figures": {
+    "yr_1959": 315.97999999999996,
+    "yr_1960": 316.90833333333336,
+    "yr_1961": 317.6433333333334,
+    "yr_1962": 318.45416666666665,
+    "yr_1963": 318.99083333333334,
+    "yr_1965": 320.0366666666667,
+    "yr_1966": 321.3675,
+    "yr_1967": 322.18,
+    "yr_1968": 323.05,
+    "yr_1969": 324.62166666666667,
+    "yr_1970": 325.6816666666667,
+    "yr_1971": 326.31916666666666,
+    "yr_1972": 327.45666666666665,
+    "yr_1973": 329.68333333333334,
+    "yr_1974": 330.25,
+    "yr_1975": 331.16083333333336,
+    "yr_1976": 332.1616666666667,
+    "yr_1977": 333.9108333333333,
+    "yr_1978": 335.515,
+    "yr_1979": 336.86083333333335,
+    "yr_1980": 338.7,
+    "yr_1981": 339.95166666666665,
+    "yr_1982": 341.1508333333333,
+    "yr_1983": 342.79833333333335,
+    "yr_1984": 344.4975,
+    "yr_1985": 345.89000000000004,
+    "yr_1986": 347.13416666666666,
+    "yr_1987": 348.8566666666666,
+    "yr_1988": 351.2416666666666,
+    "yr_1989": 352.7066666666667,
+    "yr_1990": 353.9916666666666,
+    "yr_1991": 355.3933333333334,
+    "yr_1992": 356.175,
+    "yr_1993": 356.8475,
+    "yr_1994": 358.71333333333337,
+    "yr_1995": 360.7275,
+    "yr_1996": 362.5108333333333,
+    "yr_1997": 363.6483333333333,
+    "yr_1998": 366.52500000000003,
+    "yr_1999": 368.21416666666664,
+    "yr_2000": 369.38416666666666,
+    "yr_2001": 370.9391666666667,
+    "yr_2002": 373.0233333333333,
+    "yr_2003": 375.5725,
+    "yr_2004": 377.30833333333334,
+    "yr_2005": 379.56749999999994,
+    "yr_2006": 381.77416666666664,
+    "yr_2007": 383.5625,
+    "yr_2008": 385.41833333333335,
+    "yr_2009": 387.3441666666667,
+    "yr_2010": 389.91333333333336,
+    "yr_2011": 391.69416666666666,
+    "yr_2012": 393.9483333333333,
+    "yr_2013": 396.64916666666664,
+    "yr_2014": 398.705,
+    "yr_2015": 400.8666666666666,
+    "yr_2016": 404.2091666666667,
+    "yr_2017": 406.5158333333333,
+    "yr_2018": 408.5275,
+    "yr_2019": 411.4241666666667,
+    "yr_2020": 413.9475,
+    "yr_2021": 416.1133333333333,
+    "yr_2022": 418.2175,
+    "yr_2023": 420.7733333333333,
+    "yr_2024": 424.3475,
+    "yr_2025": 427.0291666666667,
+    "m_1959": 313.84,
+    "m_1990": 350.77,
+    "m_2026": 425.61,
+    "now_vs_1990": 74.84000000000003,
+    "now_vs_1990_pct": 21.335918122986584,
+    "rise_a_year_by_decade": {
+     "1960s": 0.94947916666667,
+     "1970s": 1.2239166666666677,
+     "1980s": 1.584583333333336,
+     "1990s": 1.5507499999999936,
+     "2000s": 1.9130000000000051,
+     "2010s": 2.4079999999999986,
+     "2016_2025": 2.616250000000008
+    },
+    "month": "2026-09",
+    "rise_2024": 3.574166666666713,
+    "rise_2025": 2.681666666666672,
+    "max_rise_year": 2024
+   },
+   "spec": [
+    [
+     "mean",
+     "yr_1959",
+     "y1959"
+    ],
+    [
+     "mean",
+     "yr_1960",
+     "y1960"
+    ],
+    [
+     "mean",
+     "yr_1961",
+     "y1961"
+    ],
+    [
+     "mean",
+     "yr_1962",
+     "y1962"
+    ],
+    [
+     "mean",
+     "yr_1963",
+     "y1963"
+    ],
+    [
+     "mean",
+     "yr_1965",
+     "y1965"
+    ],
+    [
+     "mean",
+     "yr_1966",
+     "y1966"
+    ],
+    [
+     "mean",
+     "yr_1967",
+     "y1967"
+    ],
+    [
+     "mean",
+     "yr_1968",
+     "y1968"
+    ],
+    [
+     "mean",
+     "yr_1969",
+     "y1969"
+    ],
+    [
+     "mean",
+     "yr_1970",
+     "y1970"
+    ],
+    [
+     "mean",
+     "yr_1971",
+     "y1971"
+    ],
+    [
+     "mean",
+     "yr_1972",
+     "y1972"
+    ],
+    [
+     "mean",
+     "yr_1973",
+     "y1973"
+    ],
+    [
+     "mean",
+     "yr_1974",
+     "y1974"
+    ],
+    [
+     "mean",
+     "yr_1975",
+     "y1975"
+    ],
+    [
+     "mean",
+     "yr_1976",
+     "y1976"
+    ],
+    [
+     "mean",
+     "yr_1977",
+     "y1977"
+    ],
+    [
+     "mean",
+     "yr_1978",
+     "y1978"
+    ],
+    [
+     "mean",
+     "yr_1979",
+     "y1979"
+    ],
+    [
+     "mean",
+     "yr_1980",
+     "y1980"
+    ],
+    [
+     "mean",
+     "yr_1981",
+     "y1981"
+    ],
+    [
+     "mean",
+     "yr_1982",
+     "y1982"
+    ],
+    [
+     "mean",
+     "yr_1983",
+     "y1983"
+    ],
+    [
+     "mean",
+     "yr_1984",
+     "y1984"
+    ],
+    [
+     "mean",
+     "yr_1985",
+     "y1985"
+    ],
+    [
+     "mean",
+     "yr_1986",
+     "y1986"
+    ],
+    [
+     "mean",
+     "yr_1987",
+     "y1987"
+    ],
+    [
+     "mean",
+     "yr_1988",
+     "y1988"
+    ],
+    [
+     "mean",
+     "yr_1989",
+     "y1989"
+    ],
+    [
+     "mean",
+     "yr_1990",
+     "y1990"
+    ],
+    [
+     "mean",
+     "yr_1991",
+     "y1991"
+    ],
+    [
+     "mean",
+     "yr_1992",
+     "y1992"
+    ],
+    [
+     "mean",
+     "yr_1993",
+     "y1993"
+    ],
+    [
+     "mean",
+     "yr_1994",
+     "y1994"
+    ],
+    [
+     "mean",
+     "yr_1995",
+     "y1995"
+    ],
+    [
+     "mean",
+     "yr_1996",
+     "y1996"
+    ],
+    [
+     "mean",
+     "yr_1997",
+     "y1997"
+    ],
+    [
+     "mean",
+     "yr_1998",
+     "y1998"
+    ],
+    [
+     "mean",
+     "yr_1999",
+     "y1999"
+    ],
+    [
+     "mean",
+     "yr_2000",
+     "y2000"
+    ],
+    [
+     "mean",
+     "yr_2001",
+     "y2001"
+    ],
+    [
+     "mean",
+     "yr_2002",
+     "y2002"
+    ],
+    [
+     "mean",
+     "yr_2003",
+     "y2003"
+    ],
+    [
+     "mean",
+     "yr_2004",
+     "y2004"
+    ],
+    [
+     "mean",
+     "yr_2005",
+     "y2005"
+    ],
+    [
+     "mean",
+     "yr_2006",
+     "y2006"
+    ],
+    [
+     "mean",
+     "yr_2007",
+     "y2007"
+    ],
+    [
+     "mean",
+     "yr_2008",
+     "y2008"
+    ],
+    [
+     "mean",
+     "yr_2009",
+     "y2009"
+    ],
+    [
+     "mean",
+     "yr_2010",
+     "y2010"
+    ],
+    [
+     "mean",
+     "yr_2011",
+     "y2011"
+    ],
+    [
+     "mean",
+     "yr_2012",
+     "y2012"
+    ],
+    [
+     "mean",
+     "yr_2013",
+     "y2013"
+    ],
+    [
+     "mean",
+     "yr_2014",
+     "y2014"
+    ],
+    [
+     "mean",
+     "yr_2015",
+     "y2015"
+    ],
+    [
+     "mean",
+     "yr_2016",
+     "y2016"
+    ],
+    [
+     "mean",
+     "yr_2017",
+     "y2017"
+    ],
+    [
+     "mean",
+     "yr_2018",
+     "y2018"
+    ],
+    [
+     "mean",
+     "yr_2019",
+     "y2019"
+    ],
+    [
+     "mean",
+     "yr_2020",
+     "y2020"
+    ],
+    [
+     "mean",
+     "yr_2021",
+     "y2021"
+    ],
+    [
+     "mean",
+     "yr_2022",
+     "y2022"
+    ],
+    [
+     "mean",
+     "yr_2023",
+     "y2023"
+    ],
+    [
+     "mean",
+     "yr_2024",
+     "y2024"
+    ],
+    [
+     "mean",
+     "yr_2025",
+     "y2025"
+    ],
+    [
+     "val",
+     "m_1959",
+     "m1959"
+    ],
+    [
+     "val",
+     "m_1990",
+     "m1990"
+    ],
+    [
+     "val",
+     "m_2026",
+     "m2026"
+    ],
+    [
+     "diff",
+     "now_vs_1990",
+     "m_2026",
+     "m_1990"
+    ],
+    [
+     "pct",
+     "now_vs_1990_pct",
+     "m_2026",
+     "m_1990"
+    ]
+   ],
+   "tables": [
+    "scripps_co2_mlo_monthly"
+   ],
+   "careful": "Scripps CO2 Program, Mauna Loa, Hawaii: the monthly mean of CO2 in dry air, ppm. December 2026 is not yet held: the newest month is 2026-09, set against the same month of 1990 and 1959. The rise of a decade is the mean of its yearly changes, from full years. One station; the global mean differs by about a part per million.",
+   "note": ""
+  },
+  {
+   "id": "q346",
+   "question": "How many American homes still heat with wood?",
+   "status": "answered",
+   "sentence": "About 2.25 million in 2020, 1.8% of the 123.5 million homes, heated mainly with wood: fewer than heated with propane (5.2 million) or fuel oil (4.9 million), against 62.7 million with gas and 42.6 million with electricity.",
+   "figures": {
+    "all": 123530000.0,
+    "wood": 2250000.0,
+    "wood_share": 1.8214198980004856,
+    "fuels": 123460000.0,
+    "top": 62710000.0,
+    "top_fuel": "natural_gas",
+    "by_fuel": {
+     "does_not_use_heating_equipment": 5790000.0,
+     "electricity": 42570000.0,
+     "fuel_oil_or_kerosene": 4930000.0,
+     "natural_gas": 62710000.0,
+     "propane": 5210000.0,
+     "wood": 2250000.0
+    }
+   },
+   "spec": [
+    [
+     "val",
+     "all",
+     "all"
+    ],
+    [
+     "val",
+     "wood",
+     "wood"
+    ],
+    [
+     "share",
+     "wood_share",
+     "wood",
+     "all"
+    ],
+    [
+     "sum",
+     "fuels",
+     "fuel"
+    ],
+    [
+     "max",
+     "top",
+     "fuel"
+    ],
+    [
+     "argmax",
+     "top_fuel",
+     "fuel"
+    ]
+   ],
+   "tables": [
+    "eia_recs_households"
+   ],
+   "careful": "EIA, 2020 Residential Energy Consumption Survey (RECS), table CE4.1: housing units by main heating fuel, 2020, a survey estimate. Main fuel only: homes with a stove beside a furnace are counted under the furnace's fuel. 2020 is the newest survey held.",
+   "note": ""
+  },
+  {
+   "id": "q347",
+   "question": "How many American homes have no air conditioning at all?",
+   "status": "refused",
+   "sentence": "Refused: no table of the warehouse counts homes by their air conditioning. eia_recs_households holds RECS 2020's tables CE4.1 and CE4.11, consumption and spending by eleven characteristics (main heating fuel, region, income, year built and others), none of them air conditioning equipment; it holds what homes spend on cooling, not whether they can.",
+   "figures": {},
+   "spec": [],
+   "tables": [
+    "eia_recs_households"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q348",
+   "question": "How many American homes pay a different price for electricity at different hours of the day?",
+   "status": "answered",
+   "sentence": "About one in 8: utilities reported 18.4 million homes on prices that change with the hour or the day in 2025, 13% of the country's 145 million home accounts, against 5.9 million (5%) in 2015. Most in Maryland (69% of homes), Colorado (58%) and Delaware (55%).",
+   "figures": {
+    "enrolled_2015": 5866858.0,
+    "enrolled_2020": 9978213.0,
+    "enrolled_2025": 18422966.0,
+    "homes_2015": 129811667.41666667,
+    "share_2015": 4.519515168978368,
+    "homes_2025": 144800862.0,
+    "share_2025": 12.722967077364498,
+    "en_AK": 411.0,
+    "hm_AK": 301472.5833333333,
+    "sh_AK": 0.1363308050953224,
+    "en_AL": 6180.0,
+    "hm_AL": 2422978.9166666665,
+    "sh_AL": 0.2550579353988739,
+    "en_AR": 116534.0,
+    "hm_AR": 1491029.0833333333,
+    "sh_AR": 7.815675851169682,
+    "en_AZ": 1208178.0,
+    "hm_AZ": 3203579.75,
+    "sh_AZ": 37.71337360963154,
+    "en_CA": 7000315.0,
+    "hm_CA": 14371584.333333334,
+    "sh_CA": 48.70941740058212,
+    "en_CO": 1515338.0,
+    "hm_CO": 2601457.3333333335,
+    "sh_CO": 58.249581132216655,
+    "en_CT": 71671.0,
+    "hm_CT": 1581524.1666666667,
+    "sh_CT": 4.531767614468953,
+    "en_DC": 0.0,
+    "hm_DC": 324762.25,
+    "sh_DC": 0.0,
+    "en_DE": 262644.0,
+    "hm_DE": 481800.8333333333,
+    "sh_DE": 54.51298167811388,
+    "en_FL": 9562.0,
+    "hm_FL": 10682968.5,
+    "sh_FL": 0.08950695679763541,
+    "en_GA": 81864.0,
+    "hm_GA": 4870225.583333333,
+    "sh_GA": 1.6809077649329283,
+    "en_HI": 19155.0,
+    "hm_HI": 448868.9166666667,
+    "sh_HI": 4.267392837589742,
+    "en_IA": 87149.0,
+    "hm_IA": 1460587.1666666667,
+    "sh_IA": 5.966709963561458,
+    "en_ID": 10514.0,
+    "hm_ID": 887744.6666666666,
+    "sh_ID": 1.1843495539633395,
+    "en_IL": 551197.0,
+    "hm_IL": 5423182.416666667,
+    "sh_IL": 10.163718600098107,
+    "en_IN": 120570.0,
+    "hm_IN": 3084068.5,
+    "sh_IN": 3.909446239602006,
+    "en_KS": 28923.0,
+    "hm_KS": 1326775.5,
+    "sh_KS": 2.1799467958219005,
+    "en_KY": 7130.0,
+    "hm_KY": 2088932.3333333333,
+    "sh_KY": 0.34132268844834135,
+    "en_LA": 210727.0,
+    "hm_LA": 2156710.75,
+    "sh_LA": 9.770758549796257,
+    "en_MA": 5782.0,
+    "hm_MA": 2919186.5833333335,
+    "sh_MA": 0.1980688741518435,
+    "en_MD": 1706752.0,
+    "hm_MD": 2471218.5,
+    "sh_MD": 69.06520002177064,
+    "en_ME": 9990.0,
+    "hm_ME": 749230.1666666666,
+    "sh_ME": 1.3333686288214504,
+    "en_MI": 1771633.0,
+    "hm_MI": 4538578.916666667,
+    "sh_MI": 39.03497179467721,
+    "en_MN": 82871.0,
+    "hm_MN": 2605550.75,
+    "sh_MN": 3.1805559726671992,
+    "en_MO": 1572054.0,
+    "hm_MO": 2953505.1666666665,
+    "sh_MO": 53.226722530985924,
+    "en_MS": 29076.0,
+    "hm_MS": 1347949.25,
+    "sh_MS": 2.157054503350182,
+    "en_MT": 96040.0,
+    "hm_MT": 565902.6666666666,
+    "sh_MT": 16.971116352164213,
+    "en_NC": 253278.0,
+    "hm_NC": 5162891.416666667,
+    "sh_NC": 4.905739430861876,
+    "en_ND": 34948.0,
+    "hm_ND": 400160.3333333333,
+    "sh_ND": 8.733499322354957,
+    "en_NE": 2506.0,
+    "hm_NE": 915753.6666666666,
+    "sh_NE": 0.27365437794224867,
+    "en_NH": 819.0,
+    "hm_NH": 658104.0833333334,
+    "sh_NH": 0.12444839968956277,
+    "en_NJ": 14445.0,
+    "hm_NJ": 3782912.25,
+    "sh_NJ": 0.3818486669893017,
+    "en_NM": 10849.0,
+    "hm_NM": 946306.25,
+    "sh_NM": 1.146457608200305,
+    "en_NV": 21696.0,
+    "hm_NV": 1335578.1666666667,
+    "sh_NV": 1.6244650100973745,
+    "en_NY": 142896.0,
+    "hm_NY": 7462706.916666667,
+    "sh_NY": 1.9148011786563193,
+    "en_OH": 36905.0,
+    "hm_OH": 5149875.583333333,
+    "sh_OH": 0.7166192542483267,
+    "en_OK": 627903.0,
+    "hm_OK": 1897460.3333333333,
+    "sh_OK": 33.09175896694195,
+    "en_OR": 26497.0,
+    "hm_OR": 1889289.0833333333,
+    "sh_OR": 1.402485211699339,
+    "en_PA": 8577.0,
+    "hm_PA": 5565990.0,
+    "sh_PA": 0.1540965758113112,
+    "en_RI": 34.0,
+    "hm_RI": 464880.0,
+    "sh_RI": 0.007313715367406642,
+    "en_SC": 201275.0,
+    "hm_SC": 2629290.0,
+    "sh_SC": 7.655108413297887,
+    "en_SD": 13667.0,
+    "hm_SD": 446015.0,
+    "sh_SD": 3.064246718159703,
+    "en_TN": 10152.0,
+    "hm_TN": 3199487.6666666665,
+    "sh_TN": 0.31730080118035564,
+    "en_TX": 341818.0,
+    "hm_TX": 12794150.333333334,
+    "sh_TX": 2.6716740939759163,
+    "en_UT": 5292.0,
+    "hm_UT": 1305509.9166666667,
+    "sh_UT": 0.40535885116154163,
+    "en_VA": 21896.0,
+    "hm_VA": 3684498.5,
+    "sh_VA": 0.5942735490325209,
+    "en_VT": 9282.0,
+    "hm_VT": 313954.25,
+    "sh_VT": 2.956481716683243,
+    "en_WA": 344.0,
+    "hm_WA": 3407720.5833333335,
+    "sh_WA": 0.010094724364504943,
+    "en_WI": 51137.0,
+    "hm_WI": 2867569.25,
+    "sh_WI": 1.7832873608893665,
+    "en_WV": 2670.0,
+    "hm_WV": 866816.6666666666,
+    "sh_WV": 0.30802361129804456,
+    "en_WY": 1820.0,
+    "hm_WY": 292566.1666666667,
+    "sh_WY": 0.6220815006519892,
+    "pc_2015": 4409551.0,
+    "rb_2015": 1457307.0,
+    "hy_2015": 129811667.41666667,
+    "pcshare_2015": 3.3968834140665636,
+    "pc_2016": 4587382.0,
+    "rb_2016": 1491384.0,
+    "hy_2016": 131068718.58333333,
+    "pcshare_2016": 3.499982337191577,
+    "pc_2017": 5034725.0,
+    "rb_2017": 1530827.0,
+    "hy_2017": 132579660.75,
+    "pcshare_2017": 3.7975093400591615,
+    "pc_2018": 5637207.0,
+    "rb_2018": 1566463.0,
+    "hy_2018": 133893219.5,
+    "pcshare_2018": 4.210225895718342,
+    "pc_2019": 7204272.0,
+    "rb_2019": 1588602.0,
+    "hy_2019": 135249595.41666666,
+    "pcshare_2019": 5.326649575405846,
+    "pc_2020": 8343274.0,
+    "rb_2020": 1591991.0,
+    "hy_2020": 136681866.33333334,
+    "pcshare_2020": 6.104155747809891,
+    "pc_2021": 10752603.0,
+    "rb_2021": 1537096.0,
+    "hy_2021": 138308655.58333334,
+    "pcshare_2021": 7.774352917140007,
+    "pc_2022": 11647774.0,
+    "rb_2022": 1494891.0,
+    "hy_2022": 139854079.91666666,
+    "pcshare_2022": 8.328519273045472,
+    "pc_2023": 13931255.0,
+    "rb_2023": 1612588.0,
+    "hy_2023": 141282618.08333334,
+    "pcshare_2023": 9.860558353882476,
+    "pc_2024": 13751430.0,
+    "rb_2024": 2005006.0,
+    "hy_2024": 143144073.08333334,
+    "pcshare_2024": 9.606705820082688,
+    "pc_2025": 16366868.0,
+    "rb_2025": 1975844.0,
+    "hy_2025": 144800862.0,
+    "pcshare_2025": 11.303018348053758,
+    "pcen_AK": 411.0,
+    "pcsh_AK": 0.1363308050953224,
+    "pcen_AL": 6041.0,
+    "pcsh_AL": 0.24932119542792833,
+    "pcen_AR": 116534.0,
+    "pcsh_AR": 7.815675851169682,
+    "pcen_AZ": 1208178.0,
+    "pcsh_AZ": 37.71337360963154,
+    "pcen_CA": 7000136.0,
+    "pcsh_CA": 48.7081718872424,
+    "pcen_CO": 1514483.0,
+    "pcsh_CO": 58.21671493875484,
+    "pcen_CT": 71671.0,
+    "pcsh_CT": 4.531767614468953,
+    "pcen_DE": 6.0,
+    "pcsh_DE": 0.0012453278585030812,
+    "pcen_FL": 9562.0,
+    "pcsh_FL": 0.08950695679763541,
+    "pcen_GA": 81864.0,
+    "pcsh_GA": 1.6809077649329283,
+    "pcen_HI": 19155.0,
+    "pcsh_HI": 4.267392837589742,
+    "pcen_IA": 80121.0,
+    "pcsh_IA": 5.485533614734622,
+    "pcen_ID": 10514.0,
+    "pcsh_ID": 1.1843495539633395,
+    "pcen_IL": 551146.0,
+    "pcsh_IL": 10.162778192859669,
+    "pcen_IN": 120065.0,
+    "pcsh_IN": 3.8930717654293345,
+    "pcen_KS": 9273.0,
+    "pcsh_KS": 0.6989125138352345,
+    "pcen_KY": 6311.0,
+    "pcsh_KY": 0.30211605705434535,
+    "pcen_LA": 210727.0,
+    "pcsh_LA": 9.770758549796257,
+    "pcen_MA": 972.0,
+    "pcsh_MA": 0.0332969466751283,
+    "pcen_MD": 4100.0,
+    "pcsh_MD": 0.16591005611199494,
+    "pcen_ME": 9990.0,
+    "pcsh_ME": 1.3333686288214504,
+    "pcen_MI": 1771615.0,
+    "pcsh_MI": 39.03457519476498,
+    "pcen_MN": 76649.0,
+    "pcsh_MN": 2.9417580908757968,
+    "pcen_MO": 1568476.0,
+    "pcsh_MO": 53.10557833796465,
+    "pcen_MS": 29076.0,
+    "pcsh_MS": 2.157054503350182,
+    "pcen_MT": 79200.0,
+    "pcsh_MT": 13.995339599035878,
+    "pcen_NC": 250197.0,
+    "pcsh_NC": 4.846063568029394,
+    "pcen_ND": 34948.0,
+    "pcsh_ND": 8.733499322354957,
+    "pcen_NE": 389.0,
+    "pcsh_NE": 0.04247867239406813,
+    "pcen_NH": 819.0,
+    "pcsh_NH": 0.12444839968956277,
+    "pcen_NJ": 14385.0,
+    "pcsh_NJ": 0.38026258737563895,
+    "pcen_NM": 10122.0,
+    "pcsh_NM": 1.0696325845887629,
+    "pcen_NV": 21696.0,
+    "pcsh_NV": 1.6244650100973745,
+    "pcen_NY": 131473.0,
+    "pcsh_NY": 1.761733396046651,
+    "pcen_OH": 36905.0,
+    "pcsh_OH": 0.7166192542483267,
+    "pcen_OK": 627903.0,
+    "pcsh_OK": 33.09175896694195,
+    "pcen_OR": 26497.0,
+    "pcsh_OR": 1.402485211699339,
+    "pcen_PA": 8529.0,
+    "pcsh_PA": 0.15323419553394813,
+    "pcen_RI": 34.0,
+    "pcsh_RI": 0.007313715367406642,
+    "pcen_SC": 201275.0,
+    "pcsh_SC": 7.655108413297887,
+    "pcen_SD": 11982.0,
+    "pcsh_SD": 2.686456733517931,
+    "pcen_TN": 10152.0,
+    "pcsh_TN": 0.31730080118035564,
+    "pcen_TX": 341818.0,
+    "pcsh_TX": 2.6716740939759163,
+    "pcen_UT": 5292.0,
+    "pcsh_UT": 0.40535885116154163,
+    "pcen_VA": 21894.0,
+    "pcsh_VA": 0.5942192675611078,
+    "pcen_VT": 9282.0,
+    "pcsh_VT": 2.956481716683243,
+    "pcen_WA": 344.0,
+    "pcsh_WA": 0.010094724364504943,
+    "pcen_WI": 41213.0,
+    "pcsh_WI": 1.4372102783568348,
+    "pcen_WV": 2670.0,
+    "pcsh_WV": 0.30802361129804456,
+    "pcen_WY": 773.0,
+    "pcsh_WY": 0.2642137362659273,
+    "pc_rank": "CO,MO,CA,MI,AZ,OK,MT,IL,LA,ND,AR,SC,IA,NC,CT,HI,IN,VT,MN,SD,TX,MS,NY,GA,NV,WI,OR,ME,ID,NM,OH,KS,VA,UT,NJ,TN,WV,KY,WY,AL,MD,PA,AK,NH,FL,NE,MA,WA,RI,DE,DC",
+    "pc_top6": {
+     "CO": 58.21671493875484,
+     "MO": 53.10557833796465,
+     "CA": 48.7081718872424,
+     "MI": 39.03457519476498,
+     "AZ": 37.71337360963154,
+     "OK": 33.09175896694195
+    },
+    "pc_state_share_2025": {
+     "AK": 0.1363308050953224,
+     "AL": 0.24932119542792833,
+     "AR": 7.815675851169682,
+     "AZ": 37.71337360963154,
+     "CA": 48.7081718872424,
+     "CO": 58.21671493875484,
+     "CT": 4.531767614468953,
+     "DC": 0.0,
+     "DE": 0.0012453278585030812,
+     "FL": 0.08950695679763541,
+     "GA": 1.6809077649329283,
+     "HI": 4.267392837589742,
+     "IA": 5.485533614734622,
+     "ID": 1.1843495539633395,
+     "IL": 10.162778192859669,
+     "IN": 3.8930717654293345,
+     "KS": 0.6989125138352345,
+     "KY": 0.30211605705434535,
+     "LA": 9.770758549796257,
+     "MA": 0.0332969466751283,
+     "MD": 0.16591005611199494,
+     "ME": 1.3333686288214504,
+     "MI": 39.03457519476498,
+     "MN": 2.9417580908757968,
+     "MO": 53.10557833796465,
+     "MS": 2.157054503350182,
+     "MT": 13.995339599035878,
+     "NC": 4.846063568029394,
+     "ND": 8.733499322354957,
+     "NE": 0.04247867239406813,
+     "NH": 0.12444839968956277,
+     "NJ": 0.38026258737563895,
+     "NM": 1.0696325845887629,
+     "NV": 1.6244650100973745,
+     "NY": 1.761733396046651,
+     "OH": 0.7166192542483267,
+     "OK": 33.09175896694195,
+     "OR": 1.402485211699339,
+     "PA": 0.15323419553394813,
+     "RI": 0.007313715367406642,
+     "SC": 7.655108413297887,
+     "SD": 2.686456733517931,
+     "TN": 0.31730080118035564,
+     "TX": 2.6716740939759163,
+     "UT": 0.40535885116154163,
+     "VA": 0.5942192675611078,
+     "VT": 2.956481716683243,
+     "WA": 0.010094724364504943,
+     "WI": 1.4372102783568348,
+     "WV": 0.30802361129804456,
+     "WY": 0.2642137362659273
+    },
+    "pc_n_states_over_25": 6,
+    "pc_by_year": {
+     "2015": 4409551.0,
+     "2016": 4587382.0,
+     "2017": 5034725.0,
+     "2018": 5637207.0,
+     "2019": 7204272.0,
+     "2020": 8343274.0,
+     "2021": 10752603.0,
+     "2022": 11647774.0,
+     "2023": 13931255.0,
+     "2024": 13751430.0,
+     "2025": 16366868.0
+    },
+    "pc_share_by_year": {
+     "2015": 3.3968834140665636,
+     "2016": 3.499982337191577,
+     "2017": 3.7975093400591615,
+     "2018": 4.210225895718342,
+     "2019": 5.326649575405846,
+     "2020": 6.104155747809891,
+     "2021": 7.774352917140007,
+     "2022": 8.328519273045472,
+     "2023": 9.860558353882476,
+     "2024": 9.606705820082688,
+     "2025": 11.303018348053758
+    },
+    "rebate_only_by_year": {
+     "2015": 1457307.0,
+     "2016": 1491384.0,
+     "2017": 1530827.0,
+     "2018": 1566463.0,
+     "2019": 1588602.0,
+     "2020": 1591991.0,
+     "2021": 1537096.0,
+     "2022": 1494891.0,
+     "2023": 1612588.0,
+     "2024": 2005006.0,
+     "2025": 1975844.0
+    },
+    "md_de_pc_share": {
+     "MD": 0.16591005611199494,
+     "DE": 0.0012453278585030812
+    },
+    "rank": "MD,CO,DE,MO,CA,MI,AZ,OK,MT,IL,LA,ND,AR,SC,IA,NC,CT,HI,IN,MN,SD,VT,TX,KS,MS,NY,WI,GA,NV,OR,ME,ID,NM,OH,WY,VA,UT,NJ,KY,TN,WV,NE,AL,MA,PA,AK,NH,FL,WA,RI,DC",
+    "top5": {
+     "MD": 69.06520002177064,
+     "CO": 58.249581132216655,
+     "DE": 54.51298167811388,
+     "MO": 53.226722530985924,
+     "CA": 48.70941740058212
+    },
+    "n_states_with": 50,
+    "n_states_over_25": 8
+   },
+   "spec": [
+    [
+     "sum",
+     "enrolled_2015",
+     "e2015"
+    ],
+    [
+     "sum",
+     "enrolled_2020",
+     "e2020"
+    ],
+    [
+     "sum",
+     "enrolled_2025",
+     "e2025"
+    ],
+    [
+     "mean",
+     "homes_2015",
+     "h2015"
+    ],
+    [
+     "share",
+     "share_2015",
+     "enrolled_2015",
+     "homes_2015"
+    ],
+    [
+     "mean",
+     "homes_2025",
+     "h2025"
+    ],
+    [
+     "share",
+     "share_2025",
+     "enrolled_2025",
+     "homes_2025"
+    ],
+    [
+     "sum",
+     "en_AK",
+     "st2025_AK"
+    ],
+    [
+     "mean",
+     "hm_AK",
+     "sh_AK"
+    ],
+    [
+     "share",
+     "sh_AK",
+     "en_AK",
+     "hm_AK"
+    ],
+    [
+     "sum",
+     "en_AL",
+     "st2025_AL"
+    ],
+    [
+     "mean",
+     "hm_AL",
+     "sh_AL"
+    ],
+    [
+     "share",
+     "sh_AL",
+     "en_AL",
+     "hm_AL"
+    ],
+    [
+     "sum",
+     "en_AR",
+     "st2025_AR"
+    ],
+    [
+     "mean",
+     "hm_AR",
+     "sh_AR"
+    ],
+    [
+     "share",
+     "sh_AR",
+     "en_AR",
+     "hm_AR"
+    ],
+    [
+     "sum",
+     "en_AZ",
+     "st2025_AZ"
+    ],
+    [
+     "mean",
+     "hm_AZ",
+     "sh_AZ"
+    ],
+    [
+     "share",
+     "sh_AZ",
+     "en_AZ",
+     "hm_AZ"
+    ],
+    [
+     "sum",
+     "en_CA",
+     "st2025_CA"
+    ],
+    [
+     "mean",
+     "hm_CA",
+     "sh_CA"
+    ],
+    [
+     "share",
+     "sh_CA",
+     "en_CA",
+     "hm_CA"
+    ],
+    [
+     "sum",
+     "en_CO",
+     "st2025_CO"
+    ],
+    [
+     "mean",
+     "hm_CO",
+     "sh_CO"
+    ],
+    [
+     "share",
+     "sh_CO",
+     "en_CO",
+     "hm_CO"
+    ],
+    [
+     "sum",
+     "en_CT",
+     "st2025_CT"
+    ],
+    [
+     "mean",
+     "hm_CT",
+     "sh_CT"
+    ],
+    [
+     "share",
+     "sh_CT",
+     "en_CT",
+     "hm_CT"
+    ],
+    [
+     "sum",
+     "en_DC",
+     "st2025_DC"
+    ],
+    [
+     "mean",
+     "hm_DC",
+     "sh_DC"
+    ],
+    [
+     "share",
+     "sh_DC",
+     "en_DC",
+     "hm_DC"
+    ],
+    [
+     "sum",
+     "en_DE",
+     "st2025_DE"
+    ],
+    [
+     "mean",
+     "hm_DE",
+     "sh_DE"
+    ],
+    [
+     "share",
+     "sh_DE",
+     "en_DE",
+     "hm_DE"
+    ],
+    [
+     "sum",
+     "en_FL",
+     "st2025_FL"
+    ],
+    [
+     "mean",
+     "hm_FL",
+     "sh_FL"
+    ],
+    [
+     "share",
+     "sh_FL",
+     "en_FL",
+     "hm_FL"
+    ],
+    [
+     "sum",
+     "en_GA",
+     "st2025_GA"
+    ],
+    [
+     "mean",
+     "hm_GA",
+     "sh_GA"
+    ],
+    [
+     "share",
+     "sh_GA",
+     "en_GA",
+     "hm_GA"
+    ],
+    [
+     "sum",
+     "en_HI",
+     "st2025_HI"
+    ],
+    [
+     "mean",
+     "hm_HI",
+     "sh_HI"
+    ],
+    [
+     "share",
+     "sh_HI",
+     "en_HI",
+     "hm_HI"
+    ],
+    [
+     "sum",
+     "en_IA",
+     "st2025_IA"
+    ],
+    [
+     "mean",
+     "hm_IA",
+     "sh_IA"
+    ],
+    [
+     "share",
+     "sh_IA",
+     "en_IA",
+     "hm_IA"
+    ],
+    [
+     "sum",
+     "en_ID",
+     "st2025_ID"
+    ],
+    [
+     "mean",
+     "hm_ID",
+     "sh_ID"
+    ],
+    [
+     "share",
+     "sh_ID",
+     "en_ID",
+     "hm_ID"
+    ],
+    [
+     "sum",
+     "en_IL",
+     "st2025_IL"
+    ],
+    [
+     "mean",
+     "hm_IL",
+     "sh_IL"
+    ],
+    [
+     "share",
+     "sh_IL",
+     "en_IL",
+     "hm_IL"
+    ],
+    [
+     "sum",
+     "en_IN",
+     "st2025_IN"
+    ],
+    [
+     "mean",
+     "hm_IN",
+     "sh_IN"
+    ],
+    [
+     "share",
+     "sh_IN",
+     "en_IN",
+     "hm_IN"
+    ],
+    [
+     "sum",
+     "en_KS",
+     "st2025_KS"
+    ],
+    [
+     "mean",
+     "hm_KS",
+     "sh_KS"
+    ],
+    [
+     "share",
+     "sh_KS",
+     "en_KS",
+     "hm_KS"
+    ],
+    [
+     "sum",
+     "en_KY",
+     "st2025_KY"
+    ],
+    [
+     "mean",
+     "hm_KY",
+     "sh_KY"
+    ],
+    [
+     "share",
+     "sh_KY",
+     "en_KY",
+     "hm_KY"
+    ],
+    [
+     "sum",
+     "en_LA",
+     "st2025_LA"
+    ],
+    [
+     "mean",
+     "hm_LA",
+     "sh_LA"
+    ],
+    [
+     "share",
+     "sh_LA",
+     "en_LA",
+     "hm_LA"
+    ],
+    [
+     "sum",
+     "en_MA",
+     "st2025_MA"
+    ],
+    [
+     "mean",
+     "hm_MA",
+     "sh_MA"
+    ],
+    [
+     "share",
+     "sh_MA",
+     "en_MA",
+     "hm_MA"
+    ],
+    [
+     "sum",
+     "en_MD",
+     "st2025_MD"
+    ],
+    [
+     "mean",
+     "hm_MD",
+     "sh_MD"
+    ],
+    [
+     "share",
+     "sh_MD",
+     "en_MD",
+     "hm_MD"
+    ],
+    [
+     "sum",
+     "en_ME",
+     "st2025_ME"
+    ],
+    [
+     "mean",
+     "hm_ME",
+     "sh_ME"
+    ],
+    [
+     "share",
+     "sh_ME",
+     "en_ME",
+     "hm_ME"
+    ],
+    [
+     "sum",
+     "en_MI",
+     "st2025_MI"
+    ],
+    [
+     "mean",
+     "hm_MI",
+     "sh_MI"
+    ],
+    [
+     "share",
+     "sh_MI",
+     "en_MI",
+     "hm_MI"
+    ],
+    [
+     "sum",
+     "en_MN",
+     "st2025_MN"
+    ],
+    [
+     "mean",
+     "hm_MN",
+     "sh_MN"
+    ],
+    [
+     "share",
+     "sh_MN",
+     "en_MN",
+     "hm_MN"
+    ],
+    [
+     "sum",
+     "en_MO",
+     "st2025_MO"
+    ],
+    [
+     "mean",
+     "hm_MO",
+     "sh_MO"
+    ],
+    [
+     "share",
+     "sh_MO",
+     "en_MO",
+     "hm_MO"
+    ],
+    [
+     "sum",
+     "en_MS",
+     "st2025_MS"
+    ],
+    [
+     "mean",
+     "hm_MS",
+     "sh_MS"
+    ],
+    [
+     "share",
+     "sh_MS",
+     "en_MS",
+     "hm_MS"
+    ],
+    [
+     "sum",
+     "en_MT",
+     "st2025_MT"
+    ],
+    [
+     "mean",
+     "hm_MT",
+     "sh_MT"
+    ],
+    [
+     "share",
+     "sh_MT",
+     "en_MT",
+     "hm_MT"
+    ],
+    [
+     "sum",
+     "en_NC",
+     "st2025_NC"
+    ],
+    [
+     "mean",
+     "hm_NC",
+     "sh_NC"
+    ],
+    [
+     "share",
+     "sh_NC",
+     "en_NC",
+     "hm_NC"
+    ],
+    [
+     "sum",
+     "en_ND",
+     "st2025_ND"
+    ],
+    [
+     "mean",
+     "hm_ND",
+     "sh_ND"
+    ],
+    [
+     "share",
+     "sh_ND",
+     "en_ND",
+     "hm_ND"
+    ],
+    [
+     "sum",
+     "en_NE",
+     "st2025_NE"
+    ],
+    [
+     "mean",
+     "hm_NE",
+     "sh_NE"
+    ],
+    [
+     "share",
+     "sh_NE",
+     "en_NE",
+     "hm_NE"
+    ],
+    [
+     "sum",
+     "en_NH",
+     "st2025_NH"
+    ],
+    [
+     "mean",
+     "hm_NH",
+     "sh_NH"
+    ],
+    [
+     "share",
+     "sh_NH",
+     "en_NH",
+     "hm_NH"
+    ],
+    [
+     "sum",
+     "en_NJ",
+     "st2025_NJ"
+    ],
+    [
+     "mean",
+     "hm_NJ",
+     "sh_NJ"
+    ],
+    [
+     "share",
+     "sh_NJ",
+     "en_NJ",
+     "hm_NJ"
+    ],
+    [
+     "sum",
+     "en_NM",
+     "st2025_NM"
+    ],
+    [
+     "mean",
+     "hm_NM",
+     "sh_NM"
+    ],
+    [
+     "share",
+     "sh_NM",
+     "en_NM",
+     "hm_NM"
+    ],
+    [
+     "sum",
+     "en_NV",
+     "st2025_NV"
+    ],
+    [
+     "mean",
+     "hm_NV",
+     "sh_NV"
+    ],
+    [
+     "share",
+     "sh_NV",
+     "en_NV",
+     "hm_NV"
+    ],
+    [
+     "sum",
+     "en_NY",
+     "st2025_NY"
+    ],
+    [
+     "mean",
+     "hm_NY",
+     "sh_NY"
+    ],
+    [
+     "share",
+     "sh_NY",
+     "en_NY",
+     "hm_NY"
+    ],
+    [
+     "sum",
+     "en_OH",
+     "st2025_OH"
+    ],
+    [
+     "mean",
+     "hm_OH",
+     "sh_OH"
+    ],
+    [
+     "share",
+     "sh_OH",
+     "en_OH",
+     "hm_OH"
+    ],
+    [
+     "sum",
+     "en_OK",
+     "st2025_OK"
+    ],
+    [
+     "mean",
+     "hm_OK",
+     "sh_OK"
+    ],
+    [
+     "share",
+     "sh_OK",
+     "en_OK",
+     "hm_OK"
+    ],
+    [
+     "sum",
+     "en_OR",
+     "st2025_OR"
+    ],
+    [
+     "mean",
+     "hm_OR",
+     "sh_OR"
+    ],
+    [
+     "share",
+     "sh_OR",
+     "en_OR",
+     "hm_OR"
+    ],
+    [
+     "sum",
+     "en_PA",
+     "st2025_PA"
+    ],
+    [
+     "mean",
+     "hm_PA",
+     "sh_PA"
+    ],
+    [
+     "share",
+     "sh_PA",
+     "en_PA",
+     "hm_PA"
+    ],
+    [
+     "sum",
+     "en_RI",
+     "st2025_RI"
+    ],
+    [
+     "mean",
+     "hm_RI",
+     "sh_RI"
+    ],
+    [
+     "share",
+     "sh_RI",
+     "en_RI",
+     "hm_RI"
+    ],
+    [
+     "sum",
+     "en_SC",
+     "st2025_SC"
+    ],
+    [
+     "mean",
+     "hm_SC",
+     "sh_SC"
+    ],
+    [
+     "share",
+     "sh_SC",
+     "en_SC",
+     "hm_SC"
+    ],
+    [
+     "sum",
+     "en_SD",
+     "st2025_SD"
+    ],
+    [
+     "mean",
+     "hm_SD",
+     "sh_SD"
+    ],
+    [
+     "share",
+     "sh_SD",
+     "en_SD",
+     "hm_SD"
+    ],
+    [
+     "sum",
+     "en_TN",
+     "st2025_TN"
+    ],
+    [
+     "mean",
+     "hm_TN",
+     "sh_TN"
+    ],
+    [
+     "share",
+     "sh_TN",
+     "en_TN",
+     "hm_TN"
+    ],
+    [
+     "sum",
+     "en_TX",
+     "st2025_TX"
+    ],
+    [
+     "mean",
+     "hm_TX",
+     "sh_TX"
+    ],
+    [
+     "share",
+     "sh_TX",
+     "en_TX",
+     "hm_TX"
+    ],
+    [
+     "sum",
+     "en_UT",
+     "st2025_UT"
+    ],
+    [
+     "mean",
+     "hm_UT",
+     "sh_UT"
+    ],
+    [
+     "share",
+     "sh_UT",
+     "en_UT",
+     "hm_UT"
+    ],
+    [
+     "sum",
+     "en_VA",
+     "st2025_VA"
+    ],
+    [
+     "mean",
+     "hm_VA",
+     "sh_VA"
+    ],
+    [
+     "share",
+     "sh_VA",
+     "en_VA",
+     "hm_VA"
+    ],
+    [
+     "sum",
+     "en_VT",
+     "st2025_VT"
+    ],
+    [
+     "mean",
+     "hm_VT",
+     "sh_VT"
+    ],
+    [
+     "share",
+     "sh_VT",
+     "en_VT",
+     "hm_VT"
+    ],
+    [
+     "sum",
+     "en_WA",
+     "st2025_WA"
+    ],
+    [
+     "mean",
+     "hm_WA",
+     "sh_WA"
+    ],
+    [
+     "share",
+     "sh_WA",
+     "en_WA",
+     "hm_WA"
+    ],
+    [
+     "sum",
+     "en_WI",
+     "st2025_WI"
+    ],
+    [
+     "mean",
+     "hm_WI",
+     "sh_WI"
+    ],
+    [
+     "share",
+     "sh_WI",
+     "en_WI",
+     "hm_WI"
+    ],
+    [
+     "sum",
+     "en_WV",
+     "st2025_WV"
+    ],
+    [
+     "mean",
+     "hm_WV",
+     "sh_WV"
+    ],
+    [
+     "share",
+     "sh_WV",
+     "en_WV",
+     "hm_WV"
+    ],
+    [
+     "sum",
+     "en_WY",
+     "st2025_WY"
+    ],
+    [
+     "mean",
+     "hm_WY",
+     "sh_WY"
+    ],
+    [
+     "share",
+     "sh_WY",
+     "en_WY",
+     "hm_WY"
+    ],
+    [
+     "sum",
+     "pc_2015",
+     "pc2015"
+    ],
+    [
+     "sum",
+     "rb_2015",
+     "rb2015"
+    ],
+    [
+     "mean",
+     "hy_2015",
+     "hy2015"
+    ],
+    [
+     "share",
+     "pcshare_2015",
+     "pc_2015",
+     "hy_2015"
+    ],
+    [
+     "sum",
+     "pc_2016",
+     "pc2016"
+    ],
+    [
+     "sum",
+     "rb_2016",
+     "rb2016"
+    ],
+    [
+     "mean",
+     "hy_2016",
+     "hy2016"
+    ],
+    [
+     "share",
+     "pcshare_2016",
+     "pc_2016",
+     "hy_2016"
+    ],
+    [
+     "sum",
+     "pc_2017",
+     "pc2017"
+    ],
+    [
+     "sum",
+     "rb_2017",
+     "rb2017"
+    ],
+    [
+     "mean",
+     "hy_2017",
+     "hy2017"
+    ],
+    [
+     "share",
+     "pcshare_2017",
+     "pc_2017",
+     "hy_2017"
+    ],
+    [
+     "sum",
+     "pc_2018",
+     "pc2018"
+    ],
+    [
+     "sum",
+     "rb_2018",
+     "rb2018"
+    ],
+    [
+     "mean",
+     "hy_2018",
+     "hy2018"
+    ],
+    [
+     "share",
+     "pcshare_2018",
+     "pc_2018",
+     "hy_2018"
+    ],
+    [
+     "sum",
+     "pc_2019",
+     "pc2019"
+    ],
+    [
+     "sum",
+     "rb_2019",
+     "rb2019"
+    ],
+    [
+     "mean",
+     "hy_2019",
+     "hy2019"
+    ],
+    [
+     "share",
+     "pcshare_2019",
+     "pc_2019",
+     "hy_2019"
+    ],
+    [
+     "sum",
+     "pc_2020",
+     "pc2020"
+    ],
+    [
+     "sum",
+     "rb_2020",
+     "rb2020"
+    ],
+    [
+     "mean",
+     "hy_2020",
+     "hy2020"
+    ],
+    [
+     "share",
+     "pcshare_2020",
+     "pc_2020",
+     "hy_2020"
+    ],
+    [
+     "sum",
+     "pc_2021",
+     "pc2021"
+    ],
+    [
+     "sum",
+     "rb_2021",
+     "rb2021"
+    ],
+    [
+     "mean",
+     "hy_2021",
+     "hy2021"
+    ],
+    [
+     "share",
+     "pcshare_2021",
+     "pc_2021",
+     "hy_2021"
+    ],
+    [
+     "sum",
+     "pc_2022",
+     "pc2022"
+    ],
+    [
+     "sum",
+     "rb_2022",
+     "rb2022"
+    ],
+    [
+     "mean",
+     "hy_2022",
+     "hy2022"
+    ],
+    [
+     "share",
+     "pcshare_2022",
+     "pc_2022",
+     "hy_2022"
+    ],
+    [
+     "sum",
+     "pc_2023",
+     "pc2023"
+    ],
+    [
+     "sum",
+     "rb_2023",
+     "rb2023"
+    ],
+    [
+     "mean",
+     "hy_2023",
+     "hy2023"
+    ],
+    [
+     "share",
+     "pcshare_2023",
+     "pc_2023",
+     "hy_2023"
+    ],
+    [
+     "sum",
+     "pc_2024",
+     "pc2024"
+    ],
+    [
+     "sum",
+     "rb_2024",
+     "rb2024"
+    ],
+    [
+     "mean",
+     "hy_2024",
+     "hy2024"
+    ],
+    [
+     "share",
+     "pcshare_2024",
+     "pc_2024",
+     "hy_2024"
+    ],
+    [
+     "sum",
+     "pc_2025",
+     "pc2025"
+    ],
+    [
+     "sum",
+     "rb_2025",
+     "rb2025"
+    ],
+    [
+     "mean",
+     "hy_2025",
+     "hy2025"
+    ],
+    [
+     "share",
+     "pcshare_2025",
+     "pc_2025",
+     "hy_2025"
+    ],
+    [
+     "sum",
+     "pcen_AK",
+     "pcs_AK"
+    ],
+    [
+     "share",
+     "pcsh_AK",
+     "pcen_AK",
+     "hm_AK"
+    ],
+    [
+     "sum",
+     "pcen_AL",
+     "pcs_AL"
+    ],
+    [
+     "share",
+     "pcsh_AL",
+     "pcen_AL",
+     "hm_AL"
+    ],
+    [
+     "sum",
+     "pcen_AR",
+     "pcs_AR"
+    ],
+    [
+     "share",
+     "pcsh_AR",
+     "pcen_AR",
+     "hm_AR"
+    ],
+    [
+     "sum",
+     "pcen_AZ",
+     "pcs_AZ"
+    ],
+    [
+     "share",
+     "pcsh_AZ",
+     "pcen_AZ",
+     "hm_AZ"
+    ],
+    [
+     "sum",
+     "pcen_CA",
+     "pcs_CA"
+    ],
+    [
+     "share",
+     "pcsh_CA",
+     "pcen_CA",
+     "hm_CA"
+    ],
+    [
+     "sum",
+     "pcen_CO",
+     "pcs_CO"
+    ],
+    [
+     "share",
+     "pcsh_CO",
+     "pcen_CO",
+     "hm_CO"
+    ],
+    [
+     "sum",
+     "pcen_CT",
+     "pcs_CT"
+    ],
+    [
+     "share",
+     "pcsh_CT",
+     "pcen_CT",
+     "hm_CT"
+    ],
+    [
+     "sum",
+     "pcen_DE",
+     "pcs_DE"
+    ],
+    [
+     "share",
+     "pcsh_DE",
+     "pcen_DE",
+     "hm_DE"
+    ],
+    [
+     "sum",
+     "pcen_FL",
+     "pcs_FL"
+    ],
+    [
+     "share",
+     "pcsh_FL",
+     "pcen_FL",
+     "hm_FL"
+    ],
+    [
+     "sum",
+     "pcen_GA",
+     "pcs_GA"
+    ],
+    [
+     "share",
+     "pcsh_GA",
+     "pcen_GA",
+     "hm_GA"
+    ],
+    [
+     "sum",
+     "pcen_HI",
+     "pcs_HI"
+    ],
+    [
+     "share",
+     "pcsh_HI",
+     "pcen_HI",
+     "hm_HI"
+    ],
+    [
+     "sum",
+     "pcen_IA",
+     "pcs_IA"
+    ],
+    [
+     "share",
+     "pcsh_IA",
+     "pcen_IA",
+     "hm_IA"
+    ],
+    [
+     "sum",
+     "pcen_ID",
+     "pcs_ID"
+    ],
+    [
+     "share",
+     "pcsh_ID",
+     "pcen_ID",
+     "hm_ID"
+    ],
+    [
+     "sum",
+     "pcen_IL",
+     "pcs_IL"
+    ],
+    [
+     "share",
+     "pcsh_IL",
+     "pcen_IL",
+     "hm_IL"
+    ],
+    [
+     "sum",
+     "pcen_IN",
+     "pcs_IN"
+    ],
+    [
+     "share",
+     "pcsh_IN",
+     "pcen_IN",
+     "hm_IN"
+    ],
+    [
+     "sum",
+     "pcen_KS",
+     "pcs_KS"
+    ],
+    [
+     "share",
+     "pcsh_KS",
+     "pcen_KS",
+     "hm_KS"
+    ],
+    [
+     "sum",
+     "pcen_KY",
+     "pcs_KY"
+    ],
+    [
+     "share",
+     "pcsh_KY",
+     "pcen_KY",
+     "hm_KY"
+    ],
+    [
+     "sum",
+     "pcen_LA",
+     "pcs_LA"
+    ],
+    [
+     "share",
+     "pcsh_LA",
+     "pcen_LA",
+     "hm_LA"
+    ],
+    [
+     "sum",
+     "pcen_MA",
+     "pcs_MA"
+    ],
+    [
+     "share",
+     "pcsh_MA",
+     "pcen_MA",
+     "hm_MA"
+    ],
+    [
+     "sum",
+     "pcen_MD",
+     "pcs_MD"
+    ],
+    [
+     "share",
+     "pcsh_MD",
+     "pcen_MD",
+     "hm_MD"
+    ],
+    [
+     "sum",
+     "pcen_ME",
+     "pcs_ME"
+    ],
+    [
+     "share",
+     "pcsh_ME",
+     "pcen_ME",
+     "hm_ME"
+    ],
+    [
+     "sum",
+     "pcen_MI",
+     "pcs_MI"
+    ],
+    [
+     "share",
+     "pcsh_MI",
+     "pcen_MI",
+     "hm_MI"
+    ],
+    [
+     "sum",
+     "pcen_MN",
+     "pcs_MN"
+    ],
+    [
+     "share",
+     "pcsh_MN",
+     "pcen_MN",
+     "hm_MN"
+    ],
+    [
+     "sum",
+     "pcen_MO",
+     "pcs_MO"
+    ],
+    [
+     "share",
+     "pcsh_MO",
+     "pcen_MO",
+     "hm_MO"
+    ],
+    [
+     "sum",
+     "pcen_MS",
+     "pcs_MS"
+    ],
+    [
+     "share",
+     "pcsh_MS",
+     "pcen_MS",
+     "hm_MS"
+    ],
+    [
+     "sum",
+     "pcen_MT",
+     "pcs_MT"
+    ],
+    [
+     "share",
+     "pcsh_MT",
+     "pcen_MT",
+     "hm_MT"
+    ],
+    [
+     "sum",
+     "pcen_NC",
+     "pcs_NC"
+    ],
+    [
+     "share",
+     "pcsh_NC",
+     "pcen_NC",
+     "hm_NC"
+    ],
+    [
+     "sum",
+     "pcen_ND",
+     "pcs_ND"
+    ],
+    [
+     "share",
+     "pcsh_ND",
+     "pcen_ND",
+     "hm_ND"
+    ],
+    [
+     "sum",
+     "pcen_NE",
+     "pcs_NE"
+    ],
+    [
+     "share",
+     "pcsh_NE",
+     "pcen_NE",
+     "hm_NE"
+    ],
+    [
+     "sum",
+     "pcen_NH",
+     "pcs_NH"
+    ],
+    [
+     "share",
+     "pcsh_NH",
+     "pcen_NH",
+     "hm_NH"
+    ],
+    [
+     "sum",
+     "pcen_NJ",
+     "pcs_NJ"
+    ],
+    [
+     "share",
+     "pcsh_NJ",
+     "pcen_NJ",
+     "hm_NJ"
+    ],
+    [
+     "sum",
+     "pcen_NM",
+     "pcs_NM"
+    ],
+    [
+     "share",
+     "pcsh_NM",
+     "pcen_NM",
+     "hm_NM"
+    ],
+    [
+     "sum",
+     "pcen_NV",
+     "pcs_NV"
+    ],
+    [
+     "share",
+     "pcsh_NV",
+     "pcen_NV",
+     "hm_NV"
+    ],
+    [
+     "sum",
+     "pcen_NY",
+     "pcs_NY"
+    ],
+    [
+     "share",
+     "pcsh_NY",
+     "pcen_NY",
+     "hm_NY"
+    ],
+    [
+     "sum",
+     "pcen_OH",
+     "pcs_OH"
+    ],
+    [
+     "share",
+     "pcsh_OH",
+     "pcen_OH",
+     "hm_OH"
+    ],
+    [
+     "sum",
+     "pcen_OK",
+     "pcs_OK"
+    ],
+    [
+     "share",
+     "pcsh_OK",
+     "pcen_OK",
+     "hm_OK"
+    ],
+    [
+     "sum",
+     "pcen_OR",
+     "pcs_OR"
+    ],
+    [
+     "share",
+     "pcsh_OR",
+     "pcen_OR",
+     "hm_OR"
+    ],
+    [
+     "sum",
+     "pcen_PA",
+     "pcs_PA"
+    ],
+    [
+     "share",
+     "pcsh_PA",
+     "pcen_PA",
+     "hm_PA"
+    ],
+    [
+     "sum",
+     "pcen_RI",
+     "pcs_RI"
+    ],
+    [
+     "share",
+     "pcsh_RI",
+     "pcen_RI",
+     "hm_RI"
+    ],
+    [
+     "sum",
+     "pcen_SC",
+     "pcs_SC"
+    ],
+    [
+     "share",
+     "pcsh_SC",
+     "pcen_SC",
+     "hm_SC"
+    ],
+    [
+     "sum",
+     "pcen_SD",
+     "pcs_SD"
+    ],
+    [
+     "share",
+     "pcsh_SD",
+     "pcen_SD",
+     "hm_SD"
+    ],
+    [
+     "sum",
+     "pcen_TN",
+     "pcs_TN"
+    ],
+    [
+     "share",
+     "pcsh_TN",
+     "pcen_TN",
+     "hm_TN"
+    ],
+    [
+     "sum",
+     "pcen_TX",
+     "pcs_TX"
+    ],
+    [
+     "share",
+     "pcsh_TX",
+     "pcen_TX",
+     "hm_TX"
+    ],
+    [
+     "sum",
+     "pcen_UT",
+     "pcs_UT"
+    ],
+    [
+     "share",
+     "pcsh_UT",
+     "pcen_UT",
+     "hm_UT"
+    ],
+    [
+     "sum",
+     "pcen_VA",
+     "pcs_VA"
+    ],
+    [
+     "share",
+     "pcsh_VA",
+     "pcen_VA",
+     "hm_VA"
+    ],
+    [
+     "sum",
+     "pcen_VT",
+     "pcs_VT"
+    ],
+    [
+     "share",
+     "pcsh_VT",
+     "pcen_VT",
+     "hm_VT"
+    ],
+    [
+     "sum",
+     "pcen_WA",
+     "pcs_WA"
+    ],
+    [
+     "share",
+     "pcsh_WA",
+     "pcen_WA",
+     "hm_WA"
+    ],
+    [
+     "sum",
+     "pcen_WI",
+     "pcs_WI"
+    ],
+    [
+     "share",
+     "pcsh_WI",
+     "pcen_WI",
+     "hm_WI"
+    ],
+    [
+     "sum",
+     "pcen_WV",
+     "pcs_WV"
+    ],
+    [
+     "share",
+     "pcsh_WV",
+     "pcen_WV",
+     "hm_WV"
+    ],
+    [
+     "sum",
+     "pcen_WY",
+     "pcs_WY"
+    ],
+    [
+     "share",
+     "pcsh_WY",
+     "pcen_WY",
+     "hm_WY"
+    ]
+   ],
+   "tables": [
+    "eia861_dynamic_pricing",
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "EIA-861, dynamic pricing programs: residential customers enrolled, each utility by state, 2015, 2020 and 2025, against the year's average home accounts (EIA-861M). Dynamic pricing here is any of EIA's kinds: time of use, real-time pricing, variable peak pricing, critical peak pricing and its rebates; a utility reports enrolment, not which kind each home is on, and a home in two programs may be counted twice.",
+   "note": ""
+  },
+  {
+   "id": "q349",
+   "question": "How much do utilities spend helping homes use less electricity, for each home, and in which states most?",
+   "status": "answered",
+   "sentence": "Little, mostly: in 2025 utilities reported $3.46 billion on helping homes use less, $24 for each home account in the year. Most in New Jersey ($106 a home), Massachusetts ($84) and Vermont ($75); under $5 in 5 of the 50 states that report any.",
+   "figures": {
+    "usd": 3464449629.0,
+    "homes": 144800862.0,
+    "usd_home": 23.925614676244123,
+    "usd_AL": 11625600.0,
+    "homes_AL": 2422978.9166666665,
+    "usd_home_AL": 4.7980607342607575,
+    "usd_AR": 40365666.0,
+    "homes_AR": 1491029.0833333333,
+    "usd_home_AR": 27.072353216450228,
+    "usd_AZ": 70526349.0,
+    "homes_AZ": 3203579.75,
+    "usd_home_AZ": 22.0148566615206,
+    "usd_CA": 324091605.0,
+    "homes_CA": 14371584.333333334,
+    "usd_home_CA": 22.550861302626505,
+    "usd_CO": 89533726.0,
+    "homes_CO": 2601457.3333333335,
+    "usd_home_CO": 34.41675742775972,
+    "usd_CT": 87749455.0,
+    "homes_CT": 1581524.1666666667,
+    "usd_home_CT": 55.4841063130556,
+    "usd_DC": 8707300.0,
+    "homes_DC": 324762.25,
+    "usd_home_DC": 26.81130580909573,
+    "usd_DE": 12913315.0,
+    "homes_DE": 481800.8333333333,
+    "usd_home_DE": 26.802184858542862,
+    "usd_FL": 56229015.0,
+    "homes_FL": 10682968.5,
+    "usd_home_FL": 5.263426078622248,
+    "usd_GA": 35813719.0,
+    "homes_GA": 4870225.583333333,
+    "usd_home_GA": 7.35360578010187,
+    "usd_HI": 16798185.0,
+    "homes_HI": 448868.9166666667,
+    "usd_home_HI": 37.42336431924168,
+    "usd_IA": 15619563.0,
+    "homes_IA": 1460587.1666666667,
+    "usd_home_IA": 10.694030015097809,
+    "usd_ID": 10888484.0,
+    "homes_ID": 887744.6666666666,
+    "usd_home_ID": 12.265333049968573,
+    "usd_IL": 235372766.0,
+    "homes_IL": 5423182.416666667,
+    "usd_home_IL": 43.401226054400496,
+    "usd_IN": 44297514.0,
+    "homes_IN": 3084068.5,
+    "usd_home_IN": 14.36333661201105,
+    "usd_KS": 7903285.0,
+    "homes_KS": 1326775.5,
+    "usd_home_KS": 5.956761336036127,
+    "usd_KY": 23334843.0,
+    "homes_KY": 2088932.3333333333,
+    "usd_home_KY": 11.170703151865299,
+    "usd_LA": 32273963.0,
+    "homes_LA": 2156710.75,
+    "usd_home_LA": 14.96443739615987,
+    "usd_MA": 246280646.0,
+    "homes_MA": 2919186.5833333335,
+    "usd_home_MA": 84.3661886520386,
+    "usd_MD": 175670421.0,
+    "homes_MD": 2471218.5,
+    "usd_home_MD": 71.0865595251897,
+    "usd_ME": 18968423.0,
+    "homes_ME": 749230.1666666666,
+    "usd_home_ME": 25.31721738379906,
+    "usd_MI": 158009075.0,
+    "homes_MI": 4538578.916666667,
+    "usd_home_MI": 34.81465848698932,
+    "usd_MN": 64113123.0,
+    "homes_MN": 2605550.75,
+    "usd_home_MN": 24.60636124627394,
+    "usd_MO": 25166158.0,
+    "homes_MO": 2953505.1666666665,
+    "usd_home_MO": 8.52077669747319,
+    "usd_MS": 12122560.0,
+    "homes_MS": 1347949.25,
+    "usd_home_MS": 8.99333561704938,
+    "usd_MT": 6713327.0,
+    "homes_MT": 565902.6666666666,
+    "usd_home_MT": 11.863041818734436,
+    "usd_NC": 129669108.0,
+    "homes_NC": 5162891.416666667,
+    "usd_home_NC": 25.115598515476556,
+    "usd_ND": 39071.0,
+    "homes_ND": 400160.3333333333,
+    "usd_home_ND": 0.09763836328938151,
+    "usd_NE": 5056185.0,
+    "homes_NE": 915753.6666666666,
+    "usd_home_NE": 5.521337433902349,
+    "usd_NH": 36850491.0,
+    "homes_NH": 658104.0833333334,
+    "usd_home_NH": 55.99492836049617,
+    "usd_NJ": 399734622.0,
+    "homes_NJ": 3782912.25,
+    "usd_home_NJ": 105.66848913822942,
+    "usd_NM": 26955337.0,
+    "homes_NM": 946306.25,
+    "usd_home_NM": 28.48479231749764,
+    "usd_NV": 13699008.0,
+    "homes_NV": 1335578.1666666667,
+    "usd_home_NV": 10.256987080127221,
+    "usd_NY": 283457476.0,
+    "homes_NY": 7462706.916666667,
+    "usd_home_NY": 37.98319821014901,
+    "usd_OH": 14772168.0,
+    "homes_OH": 5149875.583333333,
+    "usd_home_OH": 2.86845143362444,
+    "usd_OK": 41192251.0,
+    "homes_OK": 1897460.3333333333,
+    "usd_home_OK": 21.709150002433077,
+    "usd_OR": 45026950.0,
+    "homes_OR": 1889289.0833333333,
+    "usd_home_OR": 23.832747670651603,
+    "usd_PA": 83787598.0,
+    "homes_PA": 5565990.0,
+    "usd_home_PA": 15.053494167255062,
+    "usd_RI": 29296785.0,
+    "homes_RI": 464880.0,
+    "usd_home_RI": 63.02010196179659,
+    "usd_SC": 49941511.0,
+    "homes_SC": 2629290.0,
+    "usd_home_SC": 18.99429541815471,
+    "usd_SD": 929096.0,
+    "homes_SD": 446015.0,
+    "usd_home_SD": 2.083104828312949,
+    "usd_TN": 38582000.0,
+    "homes_TN": 3199487.6666666665,
+    "usd_home_TN": 12.058805665031995,
+    "usd_TX": 141975174.0,
+    "homes_TX": 12794150.333333334,
+    "usd_home_TX": 11.096881801529557,
+    "usd_UT": 33066042.0,
+    "homes_UT": 1305509.9166666667,
+    "usd_home_UT": 25.328066510920795,
+    "usd_VA": 57938170.0,
+    "homes_VA": 3684498.5,
+    "usd_home_VA": 15.724845592961973,
+    "usd_VT": 23538959.0,
+    "homes_VT": 313954.25,
+    "usd_home_VT": 74.97576159583761,
+    "usd_WA": 132566577.0,
+    "homes_WA": 3407720.5833333335,
+    "usd_home_WA": 38.90183298723606,
+    "usd_WI": 40459965.0,
+    "homes_WI": 2867569.25,
+    "usd_home_WI": 14.109498837735131,
+    "usd_WV": 800500.0,
+    "homes_WV": 866816.6666666666,
+    "usd_home_WV": 0.9234940106520025,
+    "usd_WY": 1713176.0,
+    "homes_WY": 292566.1666666667,
+    "usd_home_WY": 5.855687345939408,
+    "rank": "NJ,MA,VT,MD,RI,NH,CT,IL,WA,NY,HI,MI,CO,NM,AR,DC,DE,UT,ME,NC,MN,OR,CA,AZ,OK,SC,VA,PA,LA,IN,WI,ID,TN,MT,KY,TX,IA,NV,MS,MO,GA,KS,WY,NE,FL,AL,OH,SD,WV,ND",
+    "top5": {
+     "NJ": 105.66848913822942,
+     "MA": 84.3661886520386,
+     "VT": 74.97576159583761,
+     "MD": 71.0865595251897,
+     "RI": 63.02010196179659
+    },
+    "n_states": 50,
+    "n_states_under_5": 5
+   },
+   "spec": [
+    [
+     "sum",
+     "usd",
+     "us"
+    ],
+    [
+     "mean",
+     "homes",
+     "hus"
+    ],
+    [
+     "ratio",
+     "usd_home",
+     "usd",
+     "homes"
+    ],
+    [
+     "sum",
+     "usd_AL",
+     "s_AL"
+    ],
+    [
+     "mean",
+     "homes_AL",
+     "h_AL"
+    ],
+    [
+     "ratio",
+     "usd_home_AL",
+     "usd_AL",
+     "homes_AL"
+    ],
+    [
+     "sum",
+     "usd_AR",
+     "s_AR"
+    ],
+    [
+     "mean",
+     "homes_AR",
+     "h_AR"
+    ],
+    [
+     "ratio",
+     "usd_home_AR",
+     "usd_AR",
+     "homes_AR"
+    ],
+    [
+     "sum",
+     "usd_AZ",
+     "s_AZ"
+    ],
+    [
+     "mean",
+     "homes_AZ",
+     "h_AZ"
+    ],
+    [
+     "ratio",
+     "usd_home_AZ",
+     "usd_AZ",
+     "homes_AZ"
+    ],
+    [
+     "sum",
+     "usd_CA",
+     "s_CA"
+    ],
+    [
+     "mean",
+     "homes_CA",
+     "h_CA"
+    ],
+    [
+     "ratio",
+     "usd_home_CA",
+     "usd_CA",
+     "homes_CA"
+    ],
+    [
+     "sum",
+     "usd_CO",
+     "s_CO"
+    ],
+    [
+     "mean",
+     "homes_CO",
+     "h_CO"
+    ],
+    [
+     "ratio",
+     "usd_home_CO",
+     "usd_CO",
+     "homes_CO"
+    ],
+    [
+     "sum",
+     "usd_CT",
+     "s_CT"
+    ],
+    [
+     "mean",
+     "homes_CT",
+     "h_CT"
+    ],
+    [
+     "ratio",
+     "usd_home_CT",
+     "usd_CT",
+     "homes_CT"
+    ],
+    [
+     "sum",
+     "usd_DC",
+     "s_DC"
+    ],
+    [
+     "mean",
+     "homes_DC",
+     "h_DC"
+    ],
+    [
+     "ratio",
+     "usd_home_DC",
+     "usd_DC",
+     "homes_DC"
+    ],
+    [
+     "sum",
+     "usd_DE",
+     "s_DE"
+    ],
+    [
+     "mean",
+     "homes_DE",
+     "h_DE"
+    ],
+    [
+     "ratio",
+     "usd_home_DE",
+     "usd_DE",
+     "homes_DE"
+    ],
+    [
+     "sum",
+     "usd_FL",
+     "s_FL"
+    ],
+    [
+     "mean",
+     "homes_FL",
+     "h_FL"
+    ],
+    [
+     "ratio",
+     "usd_home_FL",
+     "usd_FL",
+     "homes_FL"
+    ],
+    [
+     "sum",
+     "usd_GA",
+     "s_GA"
+    ],
+    [
+     "mean",
+     "homes_GA",
+     "h_GA"
+    ],
+    [
+     "ratio",
+     "usd_home_GA",
+     "usd_GA",
+     "homes_GA"
+    ],
+    [
+     "sum",
+     "usd_HI",
+     "s_HI"
+    ],
+    [
+     "mean",
+     "homes_HI",
+     "h_HI"
+    ],
+    [
+     "ratio",
+     "usd_home_HI",
+     "usd_HI",
+     "homes_HI"
+    ],
+    [
+     "sum",
+     "usd_IA",
+     "s_IA"
+    ],
+    [
+     "mean",
+     "homes_IA",
+     "h_IA"
+    ],
+    [
+     "ratio",
+     "usd_home_IA",
+     "usd_IA",
+     "homes_IA"
+    ],
+    [
+     "sum",
+     "usd_ID",
+     "s_ID"
+    ],
+    [
+     "mean",
+     "homes_ID",
+     "h_ID"
+    ],
+    [
+     "ratio",
+     "usd_home_ID",
+     "usd_ID",
+     "homes_ID"
+    ],
+    [
+     "sum",
+     "usd_IL",
+     "s_IL"
+    ],
+    [
+     "mean",
+     "homes_IL",
+     "h_IL"
+    ],
+    [
+     "ratio",
+     "usd_home_IL",
+     "usd_IL",
+     "homes_IL"
+    ],
+    [
+     "sum",
+     "usd_IN",
+     "s_IN"
+    ],
+    [
+     "mean",
+     "homes_IN",
+     "h_IN"
+    ],
+    [
+     "ratio",
+     "usd_home_IN",
+     "usd_IN",
+     "homes_IN"
+    ],
+    [
+     "sum",
+     "usd_KS",
+     "s_KS"
+    ],
+    [
+     "mean",
+     "homes_KS",
+     "h_KS"
+    ],
+    [
+     "ratio",
+     "usd_home_KS",
+     "usd_KS",
+     "homes_KS"
+    ],
+    [
+     "sum",
+     "usd_KY",
+     "s_KY"
+    ],
+    [
+     "mean",
+     "homes_KY",
+     "h_KY"
+    ],
+    [
+     "ratio",
+     "usd_home_KY",
+     "usd_KY",
+     "homes_KY"
+    ],
+    [
+     "sum",
+     "usd_LA",
+     "s_LA"
+    ],
+    [
+     "mean",
+     "homes_LA",
+     "h_LA"
+    ],
+    [
+     "ratio",
+     "usd_home_LA",
+     "usd_LA",
+     "homes_LA"
+    ],
+    [
+     "sum",
+     "usd_MA",
+     "s_MA"
+    ],
+    [
+     "mean",
+     "homes_MA",
+     "h_MA"
+    ],
+    [
+     "ratio",
+     "usd_home_MA",
+     "usd_MA",
+     "homes_MA"
+    ],
+    [
+     "sum",
+     "usd_MD",
+     "s_MD"
+    ],
+    [
+     "mean",
+     "homes_MD",
+     "h_MD"
+    ],
+    [
+     "ratio",
+     "usd_home_MD",
+     "usd_MD",
+     "homes_MD"
+    ],
+    [
+     "sum",
+     "usd_ME",
+     "s_ME"
+    ],
+    [
+     "mean",
+     "homes_ME",
+     "h_ME"
+    ],
+    [
+     "ratio",
+     "usd_home_ME",
+     "usd_ME",
+     "homes_ME"
+    ],
+    [
+     "sum",
+     "usd_MI",
+     "s_MI"
+    ],
+    [
+     "mean",
+     "homes_MI",
+     "h_MI"
+    ],
+    [
+     "ratio",
+     "usd_home_MI",
+     "usd_MI",
+     "homes_MI"
+    ],
+    [
+     "sum",
+     "usd_MN",
+     "s_MN"
+    ],
+    [
+     "mean",
+     "homes_MN",
+     "h_MN"
+    ],
+    [
+     "ratio",
+     "usd_home_MN",
+     "usd_MN",
+     "homes_MN"
+    ],
+    [
+     "sum",
+     "usd_MO",
+     "s_MO"
+    ],
+    [
+     "mean",
+     "homes_MO",
+     "h_MO"
+    ],
+    [
+     "ratio",
+     "usd_home_MO",
+     "usd_MO",
+     "homes_MO"
+    ],
+    [
+     "sum",
+     "usd_MS",
+     "s_MS"
+    ],
+    [
+     "mean",
+     "homes_MS",
+     "h_MS"
+    ],
+    [
+     "ratio",
+     "usd_home_MS",
+     "usd_MS",
+     "homes_MS"
+    ],
+    [
+     "sum",
+     "usd_MT",
+     "s_MT"
+    ],
+    [
+     "mean",
+     "homes_MT",
+     "h_MT"
+    ],
+    [
+     "ratio",
+     "usd_home_MT",
+     "usd_MT",
+     "homes_MT"
+    ],
+    [
+     "sum",
+     "usd_NC",
+     "s_NC"
+    ],
+    [
+     "mean",
+     "homes_NC",
+     "h_NC"
+    ],
+    [
+     "ratio",
+     "usd_home_NC",
+     "usd_NC",
+     "homes_NC"
+    ],
+    [
+     "sum",
+     "usd_ND",
+     "s_ND"
+    ],
+    [
+     "mean",
+     "homes_ND",
+     "h_ND"
+    ],
+    [
+     "ratio",
+     "usd_home_ND",
+     "usd_ND",
+     "homes_ND"
+    ],
+    [
+     "sum",
+     "usd_NE",
+     "s_NE"
+    ],
+    [
+     "mean",
+     "homes_NE",
+     "h_NE"
+    ],
+    [
+     "ratio",
+     "usd_home_NE",
+     "usd_NE",
+     "homes_NE"
+    ],
+    [
+     "sum",
+     "usd_NH",
+     "s_NH"
+    ],
+    [
+     "mean",
+     "homes_NH",
+     "h_NH"
+    ],
+    [
+     "ratio",
+     "usd_home_NH",
+     "usd_NH",
+     "homes_NH"
+    ],
+    [
+     "sum",
+     "usd_NJ",
+     "s_NJ"
+    ],
+    [
+     "mean",
+     "homes_NJ",
+     "h_NJ"
+    ],
+    [
+     "ratio",
+     "usd_home_NJ",
+     "usd_NJ",
+     "homes_NJ"
+    ],
+    [
+     "sum",
+     "usd_NM",
+     "s_NM"
+    ],
+    [
+     "mean",
+     "homes_NM",
+     "h_NM"
+    ],
+    [
+     "ratio",
+     "usd_home_NM",
+     "usd_NM",
+     "homes_NM"
+    ],
+    [
+     "sum",
+     "usd_NV",
+     "s_NV"
+    ],
+    [
+     "mean",
+     "homes_NV",
+     "h_NV"
+    ],
+    [
+     "ratio",
+     "usd_home_NV",
+     "usd_NV",
+     "homes_NV"
+    ],
+    [
+     "sum",
+     "usd_NY",
+     "s_NY"
+    ],
+    [
+     "mean",
+     "homes_NY",
+     "h_NY"
+    ],
+    [
+     "ratio",
+     "usd_home_NY",
+     "usd_NY",
+     "homes_NY"
+    ],
+    [
+     "sum",
+     "usd_OH",
+     "s_OH"
+    ],
+    [
+     "mean",
+     "homes_OH",
+     "h_OH"
+    ],
+    [
+     "ratio",
+     "usd_home_OH",
+     "usd_OH",
+     "homes_OH"
+    ],
+    [
+     "sum",
+     "usd_OK",
+     "s_OK"
+    ],
+    [
+     "mean",
+     "homes_OK",
+     "h_OK"
+    ],
+    [
+     "ratio",
+     "usd_home_OK",
+     "usd_OK",
+     "homes_OK"
+    ],
+    [
+     "sum",
+     "usd_OR",
+     "s_OR"
+    ],
+    [
+     "mean",
+     "homes_OR",
+     "h_OR"
+    ],
+    [
+     "ratio",
+     "usd_home_OR",
+     "usd_OR",
+     "homes_OR"
+    ],
+    [
+     "sum",
+     "usd_PA",
+     "s_PA"
+    ],
+    [
+     "mean",
+     "homes_PA",
+     "h_PA"
+    ],
+    [
+     "ratio",
+     "usd_home_PA",
+     "usd_PA",
+     "homes_PA"
+    ],
+    [
+     "sum",
+     "usd_RI",
+     "s_RI"
+    ],
+    [
+     "mean",
+     "homes_RI",
+     "h_RI"
+    ],
+    [
+     "ratio",
+     "usd_home_RI",
+     "usd_RI",
+     "homes_RI"
+    ],
+    [
+     "sum",
+     "usd_SC",
+     "s_SC"
+    ],
+    [
+     "mean",
+     "homes_SC",
+     "h_SC"
+    ],
+    [
+     "ratio",
+     "usd_home_SC",
+     "usd_SC",
+     "homes_SC"
+    ],
+    [
+     "sum",
+     "usd_SD",
+     "s_SD"
+    ],
+    [
+     "mean",
+     "homes_SD",
+     "h_SD"
+    ],
+    [
+     "ratio",
+     "usd_home_SD",
+     "usd_SD",
+     "homes_SD"
+    ],
+    [
+     "sum",
+     "usd_TN",
+     "s_TN"
+    ],
+    [
+     "mean",
+     "homes_TN",
+     "h_TN"
+    ],
+    [
+     "ratio",
+     "usd_home_TN",
+     "usd_TN",
+     "homes_TN"
+    ],
+    [
+     "sum",
+     "usd_TX",
+     "s_TX"
+    ],
+    [
+     "mean",
+     "homes_TX",
+     "h_TX"
+    ],
+    [
+     "ratio",
+     "usd_home_TX",
+     "usd_TX",
+     "homes_TX"
+    ],
+    [
+     "sum",
+     "usd_UT",
+     "s_UT"
+    ],
+    [
+     "mean",
+     "homes_UT",
+     "h_UT"
+    ],
+    [
+     "ratio",
+     "usd_home_UT",
+     "usd_UT",
+     "homes_UT"
+    ],
+    [
+     "sum",
+     "usd_VA",
+     "s_VA"
+    ],
+    [
+     "mean",
+     "homes_VA",
+     "h_VA"
+    ],
+    [
+     "ratio",
+     "usd_home_VA",
+     "usd_VA",
+     "homes_VA"
+    ],
+    [
+     "sum",
+     "usd_VT",
+     "s_VT"
+    ],
+    [
+     "mean",
+     "homes_VT",
+     "h_VT"
+    ],
+    [
+     "ratio",
+     "usd_home_VT",
+     "usd_VT",
+     "homes_VT"
+    ],
+    [
+     "sum",
+     "usd_WA",
+     "s_WA"
+    ],
+    [
+     "mean",
+     "homes_WA",
+     "h_WA"
+    ],
+    [
+     "ratio",
+     "usd_home_WA",
+     "usd_WA",
+     "homes_WA"
+    ],
+    [
+     "sum",
+     "usd_WI",
+     "s_WI"
+    ],
+    [
+     "mean",
+     "homes_WI",
+     "h_WI"
+    ],
+    [
+     "ratio",
+     "usd_home_WI",
+     "usd_WI",
+     "homes_WI"
+    ],
+    [
+     "sum",
+     "usd_WV",
+     "s_WV"
+    ],
+    [
+     "mean",
+     "homes_WV",
+     "h_WV"
+    ],
+    [
+     "ratio",
+     "usd_home_WV",
+     "usd_WV",
+     "homes_WV"
+    ],
+    [
+     "sum",
+     "usd_WY",
+     "s_WY"
+    ],
+    [
+     "mean",
+     "homes_WY",
+     "h_WY"
+    ],
+    [
+     "ratio",
+     "usd_home_WY",
+     "usd_WY",
+     "homes_WY"
+    ]
+   ],
+   "tables": [
+    "eia861_energy_efficiency",
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "EIA-861, energy efficiency programs, 2025: utilities' reported spending on homes' programs, customer incentives (rebates and the like) plus other costs, against the year's average home accounts (EIA-861M), dollars a home. Only utilities that report programs; state-run programs paid outside the utility are not in it.",
+   "note": ""
+  },
+  {
+   "id": "q350",
+   "question": "Where are the most new homes being built, and is that where homes' electricity use grows most?",
+   "status": "answered",
+   "sentence": "Mostly in the South and West, and there homes' electricity grew most too: from 2016 to 2025 Utah permitted 27 new homes for every 100 it had in 2015, Idaho 25 and Texas 21. 6 of those ten states are also among the ten whose homes' electricity grew most from 2015 to 2025 (the rank correlation across the states 0.69).",
+   "figures": {
+    "units_AK": 12766.0,
+    "homes15_AK": 282282.8333333333,
+    "units_per_home_AK": 0.04522414575924738,
+    "sales15_AK": 2044184.01,
+    "sales25_AK": 2039337.02,
+    "sales_pct_AK": -0.23711123735871142,
+    "units_AL": 184076.0,
+    "homes15_AL": 2182614.0833333335,
+    "units_per_home_AL": 0.08433740137829374,
+    "sales15_AL": 31908530.01,
+    "sales25_AL": 33304290.0,
+    "sales_pct_AL": 4.374253497615133,
+    "units_AR": 126244.0,
+    "homes15_AR": 1356658.0,
+    "units_per_home_AR": 0.09305513990998468,
+    "sales15_AR": 18273389.0,
+    "sales25_AR": 19246458.01,
+    "sales_pct_AR": 5.325060447189078,
+    "units_AZ": 520082.0,
+    "homes15_AZ": 2689225.3333333335,
+    "units_per_home_AZ": 0.19339472730436869,
+    "sales15_AZ": 33167204.98,
+    "sales25_AZ": 39595028.01,
+    "sales_pct_AZ": 19.38005639569571,
+    "units_CA": 1104281.0,
+    "homes15_CA": 13380682.416666666,
+    "units_per_home_CA": 0.08252800310278147,
+    "sales15_CA": 89386373.01,
+    "sales25_CA": 85113825.0,
+    "sales_pct_CA": -4.779865057867394,
+    "units_CO": 411584.0,
+    "homes15_CO": 2225723.0833333335,
+    "units_per_home_CO": 0.18492147701662645,
+    "sales15_CO": 18384936.0,
+    "sales25_CO": 20548680.990000002,
+    "sales_pct_CO": 11.769118967833236,
+    "units_CT": 56239.0,
+    "homes15_CT": 1468956.5833333333,
+    "units_per_home_CT": 0.03828499809870714,
+    "sales15_CT": 12892862.0,
+    "sales25_CT": 13367238.02,
+    "sales_pct_CT": 3.6793694061101334,
+    "units_DC": 47450.0,
+    "homes15_DC": 247468.75,
+    "units_per_home_DC": 0.19174138148756156,
+    "sales15_DC": 2497559.02,
+    "sales25_DC": 2489890.02,
+    "sales_pct_DC": -0.3070598107427269,
+    "units_DE": 67693.0,
+    "homes15_DE": 413444.3333333333,
+    "units_per_home_DE": 0.1637294178256968,
+    "sales15_DE": 4848997.98,
+    "sales25_DE": 5320069.01,
+    "sales_pct_DE": 9.71481184242522,
+    "units_FL": 1670628.0,
+    "homes15_FL": 8963967.333333334,
+    "units_per_home_FL": 0.18637149577594025,
+    "sales15_FL": 122759472.01,
+    "sales25_FL": 141435638.99,
+    "sales_pct_FL": 15.213626023479998,
+    "units_GA": 609829.0,
+    "homes15_GA": 4191206.25,
+    "units_per_home_GA": 0.14550202581893937,
+    "sales15_GA": 56421650.0,
+    "sales25_GA": 62917702.99,
+    "sales_pct_GA": 11.51340485434227,
+    "units_HI": 38460.0,
+    "homes15_HI": 428339.6666666667,
+    "units_per_home_HI": 0.0897885556555973,
+    "sales15_HI": 2641336.02,
+    "sales25_HI": 2772081.0,
+    "sales_pct_HI": 4.949956348227147,
+    "units_IA": 128104.0,
+    "homes15_IA": 1356597.9166666667,
+    "units_per_home_IA": 0.09443033814674269,
+    "sales15_IA": 13786327.92,
+    "sales25_IA": 15089329.0,
+    "sales_pct_IA": 9.451400601821746,
+    "units_ID": 172949.0,
+    "homes15_ID": 701447.5833333334,
+    "units_per_home_ID": 0.24656011954326357,
+    "sales15_ID": 8054693.0200000005,
+    "sales25_ID": 9936216.01,
+    "sales_pct_ID": 23.359338280529517,
+    "units_IL": 203634.0,
+    "homes15_IL": 5172652.666666667,
+    "units_per_home_IL": 0.03936742192497234,
+    "sales15_IL": 44645638.0,
+    "sales25_IL": 46625606.0,
+    "sales_pct_IL": 4.434852067742878,
+    "units_IN": 249954.0,
+    "homes15_IN": 2804860.75,
+    "units_per_home_IN": 0.08911458438712154,
+    "sales15_IN": 32441693.009999998,
+    "sales25_IN": 34713250.0,
+    "sales_pct_IN": 7.001968082552912,
+    "units_KS": 92405.0,
+    "homes15_KS": 1231825.25,
+    "units_per_home_KS": 0.07501469871639667,
+    "sales15_KS": 13241682.02,
+    "sales25_KS": 13943811.98,
+    "sales_pct_KS": 5.302422750671076,
+    "units_KY": 138800.0,
+    "homes15_KY": 1947068.0,
+    "units_per_home_KY": 0.07128667308999993,
+    "sales15_KY": 26168093.0,
+    "sales25_KY": 27428973.0,
+    "sales_pct_KY": 4.818387033399807,
+    "units_LA": 156089.0,
+    "homes15_LA": 2043759.4166666667,
+    "units_per_home_LA": 0.07637347073589426,
+    "sales15_LA": 31545313.009999998,
+    "sales25_LA": 31699833.03,
+    "sales_pct_LA": 0.4898351141769286,
+    "units_MA": 162162.0,
+    "homes15_MA": 2794918.0,
+    "units_per_home_MA": 0.058020306856945356,
+    "sales15_MA": 20175317.02,
+    "sales25_MA": 20861216.0,
+    "sales_pct_MA": 3.3996936916533382,
+    "units_MD": 178378.0,
+    "homes15_MD": 2255557.3333333335,
+    "units_per_home_MD": 0.07908378003248864,
+    "sales15_MD": 27403336.009999998,
+    "sales25_MD": 28008354.01,
+    "sales_pct_MD": 2.207826082850728,
+    "units_ME": 55949.0,
+    "homes15_ME": 699241.0,
+    "units_per_home_ME": 0.08001390078671017,
+    "sales15_ME": 4662300.99,
+    "sales25_ME": 4793977.02,
+    "sales_pct_ME": 2.824271326163341,
+    "units_MI": 212875.0,
+    "homes15_MI": 4282857.166666667,
+    "units_per_home_MI": 0.049703969036557875,
+    "sales15_MI": 33357875.99,
+    "sales25_MI": 34574788.01,
+    "sales_pct_MI": 3.6480500747853473,
+    "units_MN": 258114.0,
+    "homes15_MN": 2374674.0833333335,
+    "units_per_home_MN": 0.10869449488313992,
+    "sales15_MN": 21713969.96,
+    "sales25_MN": 23246776.0,
+    "sales_pct_MN": 7.059077832490468,
+    "units_MO": 186974.0,
+    "homes15_MO": 2734548.4166666665,
+    "units_per_home_MO": 0.06837472646687154,
+    "sales15_MO": 33911760.0,
+    "sales25_MO": 36770042.02,
+    "sales_pct_MO": 8.428586484452595,
+    "units_MS": 75556.0,
+    "homes15_MS": 1270397.8333333333,
+    "units_per_home_MS": 0.05947428279356585,
+    "sales15_MS": 18561101.01,
+    "sales25_MS": 19147827.009999998,
+    "sales_pct_MS": 3.1610517053050513,
+    "units_MT": 54232.0,
+    "homes15_MT": 491420.9166666667,
+    "units_per_home_MT": 0.1103575329431609,
+    "sales15_MT": 4825213.02,
+    "sales25_MT": 5790124.99,
+    "sales_pct_MT": 19.99729267911161,
+    "units_NC": 820244.0,
+    "homes15_NC": 4336694.25,
+    "units_per_home_NC": 0.18914038037152378,
+    "sales15_NC": 57901556.99,
+    "sales25_NC": 64684660.03,
+    "sales_pct_NC": 11.714888843440763,
+    "units_ND": 31008.0,
+    "homes15_ND": 371502.6666666667,
+    "units_per_home_ND": 0.08346642644108432,
+    "sales15_ND": 4862542.0,
+    "sales25_ND": 5137259.02,
+    "sales_pct_ND": 5.649658553077774,
+    "units_NE": 94105.0,
+    "homes15_NE": 825941.9166666666,
+    "units_per_home_NE": 0.11393658331301142,
+    "sales15_NE": 9532131.94,
+    "sales25_NE": 10687424.02,
+    "sales_pct_NE": 12.119975754343159,
+    "units_NH": 45154.0,
+    "homes15_NH": 607463.4166666666,
+    "units_per_home_NH": 0.07433204825366027,
+    "sales15_NH": 4526948.0,
+    "sales25_NH": 5053198.02,
+    "sales_pct_NH": 11.624830238827567,
+    "units_NJ": 325320.0,
+    "homes15_NJ": 3489108.0,
+    "units_per_home_NJ": 0.09323873035744379,
+    "sales15_NJ": 29142283.0,
+    "sales25_NJ": 30403688.0,
+    "sales_pct_NJ": 4.3284357646242055,
+    "units_NM": 64872.0,
+    "homes15_NM": 871044.0833333334,
+    "units_per_home_NM": 0.07447613874116014,
+    "sales15_NM": 6641724.01,
+    "sales25_NM": 7239364.01,
+    "sales_pct_NM": 8.998266099286468,
+    "units_NV": 195422.0,
+    "homes15_NV": 1126219.25,
+    "units_per_home_NV": 0.17352038690512528,
+    "sales15_NV": 12338538.01,
+    "sales25_NV": 13905209.02,
+    "sales_pct_NV": 12.697379614426453,
+    "units_NY": 420906.0,
+    "homes15_NY": 7079094.583333333,
+    "units_per_home_NY": 0.059457603658942496,
+    "sales15_NY": 51012745.01,
+    "sales25_NY": 52505369.04,
+    "sales_pct_NY": 2.9259825749573087,
+    "units_OH": 277317.0,
+    "homes15_OH": 4892912.166666667,
+    "units_per_home_OH": 0.0566772896291176,
+    "sales15_OH": 51492953.98,
+    "sales25_OH": 54014836.019999996,
+    "sales_pct_OH": 4.897528389960892,
+    "units_OK": 130767.0,
+    "homes15_OK": 1723936.5,
+    "units_per_home_OK": 0.07585372199034013,
+    "sales15_OK": 22615823.97,
+    "sales25_OK": 24229540.03,
+    "sales_pct_OK": 7.135340556862335,
+    "units_OR": 189867.0,
+    "homes15_OR": 1686973.5833333333,
+    "units_per_home_OR": 0.11254888747269952,
+    "sales15_OR": 18269006.98,
+    "sales25_OR": 19630147.990000002,
+    "sales_pct_OR": 7.4505473203339,
+    "units_PA": 270339.0,
+    "homes15_PA": 5304275.25,
+    "units_per_home_PA": 0.05096624651972953,
+    "sales15_PA": 54418663.01,
+    "sales25_PA": 56056917.019999996,
+    "sales_pct_PA": 3.0104635420737047,
+    "units_RI": 13875.0,
+    "homes15_RI": 440190.25,
+    "units_per_home_RI": 0.03152046189119364,
+    "sales15_RI": 3135506.01,
+    "sales25_RI": 3134178.0100000002,
+    "sales_pct_RI": -0.04235361041452501,
+    "units_SC": 413673.0,
+    "homes15_SC": 2185965.6666666665,
+    "units_per_home_SC": 0.18924039215620497,
+    "sales15_SC": 30059188.01,
+    "sales25_SC": 33649192.01,
+    "sales_pct_SC": 11.943117022341676,
+    "units_SD": 62863.0,
+    "homes15_SD": 388374.3333333333,
+    "units_per_home_SD": 0.16186188067697574,
+    "sales15_SD": 4571324.99,
+    "sales25_SD": 5266829.01,
+    "sales_pct_SD": 15.21449517418798,
+    "units_TN": 448139.0,
+    "homes15_TN": 2783056.9166666665,
+    "units_per_home_TN": 0.16102401546884162,
+    "sales15_TN": 41667411.0,
+    "sales25_TN": 45320108.0,
+    "sales_pct_TN": 8.766316198527434,
+    "units_TX": 2171549.0,
+    "homes15_TX": 10317999.416666666,
+    "units_per_home_TX": 0.21046221387571476,
+    "sales15_TX": 145651913.01,
+    "sales25_TX": 170458129.01,
+    "sales_pct_TX": 17.031163880626067,
+    "units_UT": 280314.0,
+    "homes15_UT": 1021839.3333333334,
+    "units_per_home_UT": 0.27432296923391086,
+    "sales15_UT": 9117152.99,
+    "sales25_UT": 11922485.01,
+    "sales_pct_UT": 30.76982499994221,
+    "units_VA": 345438.0,
+    "homes15_VA": 3332081.5833333335,
+    "units_per_home_VA": 0.10367033080097403,
+    "sales15_VA": 45928411.0,
+    "sales25_VA": 47172714.01,
+    "sales_pct_VA": 2.709222859898186,
+    "units_VT": 21604.0,
+    "homes15_VT": 312058.9166666667,
+    "units_per_home_VT": 0.06923051656644966,
+    "sales15_VT": 2088939.99,
+    "sales25_VT": 2228407.0,
+    "sales_pct_VT": 6.676448852894046,
+    "units_WA": 445681.0,
+    "homes15_WA": 2945759.3333333335,
+    "units_per_home_WA": 0.15129579492689943,
+    "sales15_WA": 34071987.0,
+    "sales25_WA": 38623803.99,
+    "sales_pct_WA": 13.359411618700134,
+    "units_WI": 214043.0,
+    "homes15_WI": 2647222.9166666665,
+    "units_per_home_WI": 0.08085567658560426,
+    "sales15_WI": 21214786.97,
+    "sales25_WI": 22954686.0,
+    "sales_pct_WI": 8.20135046588215,
+    "units_WV": 33630.0,
+    "homes15_WV": 861332.3333333334,
+    "units_per_home_WV": 0.0390441629769694,
+    "sales15_WV": 11437451.0,
+    "sales25_WV": 11161711.01,
+    "sales_pct_WV": -2.410851771080813,
+    "units_WY": 21066.0,
+    "homes15_WY": 268225.75,
+    "units_per_home_WY": 0.07853832079880474,
+    "sales15_WY": 2676702.0,
+    "sales25_WY": 2930750.99,
+    "sales_pct_WY": 9.49111966890599,
+    "top10_units_per_100_homes": {
+     "UT": 27.432296923391085,
+     "ID": 24.656011954326356,
+     "TX": 21.046221387571475,
+     "AZ": 19.339472730436867,
+     "DC": 19.174138148756157,
+     "SC": 18.924039215620496,
+     "NC": 18.914038037152377,
+     "FL": 18.637149577594027,
+     "CO": 18.492147701662645,
+     "NV": 17.35203869051253
+    },
+    "top10_sales_growth": {
+     "UT": 30.76982499994221,
+     "ID": 23.359338280529517,
+     "MT": 19.99729267911161,
+     "AZ": 19.38005639569571,
+     "TX": 17.031163880626067,
+     "SD": 15.21449517418798,
+     "FL": 15.213626023479998,
+     "WA": 13.359411618700134,
+     "NV": 12.697379614426453,
+     "NE": 12.119975754343159
+    },
+    "overlap_top10": [
+     "AZ",
+     "FL",
+     "ID",
+     "NV",
+     "TX",
+     "UT"
+    ],
+    "spearman_rho": 0.6889592760180996,
+    "units_us": 14512703.0
+   },
+   "spec": [
+    [
+     "sum",
+     "units_AK",
+     "u_AK"
+    ],
+    [
+     "mean",
+     "homes15_AK",
+     "c_AK"
+    ],
+    [
+     "ratio",
+     "units_per_home_AK",
+     "units_AK",
+     "homes15_AK"
+    ],
+    [
+     "sum",
+     "sales15_AK",
+     "s_AK_2015"
+    ],
+    [
+     "sum",
+     "sales25_AK",
+     "s_AK_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_AK",
+     "sales25_AK",
+     "sales15_AK"
+    ],
+    [
+     "sum",
+     "units_AL",
+     "u_AL"
+    ],
+    [
+     "mean",
+     "homes15_AL",
+     "c_AL"
+    ],
+    [
+     "ratio",
+     "units_per_home_AL",
+     "units_AL",
+     "homes15_AL"
+    ],
+    [
+     "sum",
+     "sales15_AL",
+     "s_AL_2015"
+    ],
+    [
+     "sum",
+     "sales25_AL",
+     "s_AL_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_AL",
+     "sales25_AL",
+     "sales15_AL"
+    ],
+    [
+     "sum",
+     "units_AR",
+     "u_AR"
+    ],
+    [
+     "mean",
+     "homes15_AR",
+     "c_AR"
+    ],
+    [
+     "ratio",
+     "units_per_home_AR",
+     "units_AR",
+     "homes15_AR"
+    ],
+    [
+     "sum",
+     "sales15_AR",
+     "s_AR_2015"
+    ],
+    [
+     "sum",
+     "sales25_AR",
+     "s_AR_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_AR",
+     "sales25_AR",
+     "sales15_AR"
+    ],
+    [
+     "sum",
+     "units_AZ",
+     "u_AZ"
+    ],
+    [
+     "mean",
+     "homes15_AZ",
+     "c_AZ"
+    ],
+    [
+     "ratio",
+     "units_per_home_AZ",
+     "units_AZ",
+     "homes15_AZ"
+    ],
+    [
+     "sum",
+     "sales15_AZ",
+     "s_AZ_2015"
+    ],
+    [
+     "sum",
+     "sales25_AZ",
+     "s_AZ_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_AZ",
+     "sales25_AZ",
+     "sales15_AZ"
+    ],
+    [
+     "sum",
+     "units_CA",
+     "u_CA"
+    ],
+    [
+     "mean",
+     "homes15_CA",
+     "c_CA"
+    ],
+    [
+     "ratio",
+     "units_per_home_CA",
+     "units_CA",
+     "homes15_CA"
+    ],
+    [
+     "sum",
+     "sales15_CA",
+     "s_CA_2015"
+    ],
+    [
+     "sum",
+     "sales25_CA",
+     "s_CA_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_CA",
+     "sales25_CA",
+     "sales15_CA"
+    ],
+    [
+     "sum",
+     "units_CO",
+     "u_CO"
+    ],
+    [
+     "mean",
+     "homes15_CO",
+     "c_CO"
+    ],
+    [
+     "ratio",
+     "units_per_home_CO",
+     "units_CO",
+     "homes15_CO"
+    ],
+    [
+     "sum",
+     "sales15_CO",
+     "s_CO_2015"
+    ],
+    [
+     "sum",
+     "sales25_CO",
+     "s_CO_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_CO",
+     "sales25_CO",
+     "sales15_CO"
+    ],
+    [
+     "sum",
+     "units_CT",
+     "u_CT"
+    ],
+    [
+     "mean",
+     "homes15_CT",
+     "c_CT"
+    ],
+    [
+     "ratio",
+     "units_per_home_CT",
+     "units_CT",
+     "homes15_CT"
+    ],
+    [
+     "sum",
+     "sales15_CT",
+     "s_CT_2015"
+    ],
+    [
+     "sum",
+     "sales25_CT",
+     "s_CT_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_CT",
+     "sales25_CT",
+     "sales15_CT"
+    ],
+    [
+     "sum",
+     "units_DC",
+     "u_DC"
+    ],
+    [
+     "mean",
+     "homes15_DC",
+     "c_DC"
+    ],
+    [
+     "ratio",
+     "units_per_home_DC",
+     "units_DC",
+     "homes15_DC"
+    ],
+    [
+     "sum",
+     "sales15_DC",
+     "s_DC_2015"
+    ],
+    [
+     "sum",
+     "sales25_DC",
+     "s_DC_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_DC",
+     "sales25_DC",
+     "sales15_DC"
+    ],
+    [
+     "sum",
+     "units_DE",
+     "u_DE"
+    ],
+    [
+     "mean",
+     "homes15_DE",
+     "c_DE"
+    ],
+    [
+     "ratio",
+     "units_per_home_DE",
+     "units_DE",
+     "homes15_DE"
+    ],
+    [
+     "sum",
+     "sales15_DE",
+     "s_DE_2015"
+    ],
+    [
+     "sum",
+     "sales25_DE",
+     "s_DE_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_DE",
+     "sales25_DE",
+     "sales15_DE"
+    ],
+    [
+     "sum",
+     "units_FL",
+     "u_FL"
+    ],
+    [
+     "mean",
+     "homes15_FL",
+     "c_FL"
+    ],
+    [
+     "ratio",
+     "units_per_home_FL",
+     "units_FL",
+     "homes15_FL"
+    ],
+    [
+     "sum",
+     "sales15_FL",
+     "s_FL_2015"
+    ],
+    [
+     "sum",
+     "sales25_FL",
+     "s_FL_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_FL",
+     "sales25_FL",
+     "sales15_FL"
+    ],
+    [
+     "sum",
+     "units_GA",
+     "u_GA"
+    ],
+    [
+     "mean",
+     "homes15_GA",
+     "c_GA"
+    ],
+    [
+     "ratio",
+     "units_per_home_GA",
+     "units_GA",
+     "homes15_GA"
+    ],
+    [
+     "sum",
+     "sales15_GA",
+     "s_GA_2015"
+    ],
+    [
+     "sum",
+     "sales25_GA",
+     "s_GA_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_GA",
+     "sales25_GA",
+     "sales15_GA"
+    ],
+    [
+     "sum",
+     "units_HI",
+     "u_HI"
+    ],
+    [
+     "mean",
+     "homes15_HI",
+     "c_HI"
+    ],
+    [
+     "ratio",
+     "units_per_home_HI",
+     "units_HI",
+     "homes15_HI"
+    ],
+    [
+     "sum",
+     "sales15_HI",
+     "s_HI_2015"
+    ],
+    [
+     "sum",
+     "sales25_HI",
+     "s_HI_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_HI",
+     "sales25_HI",
+     "sales15_HI"
+    ],
+    [
+     "sum",
+     "units_IA",
+     "u_IA"
+    ],
+    [
+     "mean",
+     "homes15_IA",
+     "c_IA"
+    ],
+    [
+     "ratio",
+     "units_per_home_IA",
+     "units_IA",
+     "homes15_IA"
+    ],
+    [
+     "sum",
+     "sales15_IA",
+     "s_IA_2015"
+    ],
+    [
+     "sum",
+     "sales25_IA",
+     "s_IA_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_IA",
+     "sales25_IA",
+     "sales15_IA"
+    ],
+    [
+     "sum",
+     "units_ID",
+     "u_ID"
+    ],
+    [
+     "mean",
+     "homes15_ID",
+     "c_ID"
+    ],
+    [
+     "ratio",
+     "units_per_home_ID",
+     "units_ID",
+     "homes15_ID"
+    ],
+    [
+     "sum",
+     "sales15_ID",
+     "s_ID_2015"
+    ],
+    [
+     "sum",
+     "sales25_ID",
+     "s_ID_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_ID",
+     "sales25_ID",
+     "sales15_ID"
+    ],
+    [
+     "sum",
+     "units_IL",
+     "u_IL"
+    ],
+    [
+     "mean",
+     "homes15_IL",
+     "c_IL"
+    ],
+    [
+     "ratio",
+     "units_per_home_IL",
+     "units_IL",
+     "homes15_IL"
+    ],
+    [
+     "sum",
+     "sales15_IL",
+     "s_IL_2015"
+    ],
+    [
+     "sum",
+     "sales25_IL",
+     "s_IL_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_IL",
+     "sales25_IL",
+     "sales15_IL"
+    ],
+    [
+     "sum",
+     "units_IN",
+     "u_IN"
+    ],
+    [
+     "mean",
+     "homes15_IN",
+     "c_IN"
+    ],
+    [
+     "ratio",
+     "units_per_home_IN",
+     "units_IN",
+     "homes15_IN"
+    ],
+    [
+     "sum",
+     "sales15_IN",
+     "s_IN_2015"
+    ],
+    [
+     "sum",
+     "sales25_IN",
+     "s_IN_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_IN",
+     "sales25_IN",
+     "sales15_IN"
+    ],
+    [
+     "sum",
+     "units_KS",
+     "u_KS"
+    ],
+    [
+     "mean",
+     "homes15_KS",
+     "c_KS"
+    ],
+    [
+     "ratio",
+     "units_per_home_KS",
+     "units_KS",
+     "homes15_KS"
+    ],
+    [
+     "sum",
+     "sales15_KS",
+     "s_KS_2015"
+    ],
+    [
+     "sum",
+     "sales25_KS",
+     "s_KS_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_KS",
+     "sales25_KS",
+     "sales15_KS"
+    ],
+    [
+     "sum",
+     "units_KY",
+     "u_KY"
+    ],
+    [
+     "mean",
+     "homes15_KY",
+     "c_KY"
+    ],
+    [
+     "ratio",
+     "units_per_home_KY",
+     "units_KY",
+     "homes15_KY"
+    ],
+    [
+     "sum",
+     "sales15_KY",
+     "s_KY_2015"
+    ],
+    [
+     "sum",
+     "sales25_KY",
+     "s_KY_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_KY",
+     "sales25_KY",
+     "sales15_KY"
+    ],
+    [
+     "sum",
+     "units_LA",
+     "u_LA"
+    ],
+    [
+     "mean",
+     "homes15_LA",
+     "c_LA"
+    ],
+    [
+     "ratio",
+     "units_per_home_LA",
+     "units_LA",
+     "homes15_LA"
+    ],
+    [
+     "sum",
+     "sales15_LA",
+     "s_LA_2015"
+    ],
+    [
+     "sum",
+     "sales25_LA",
+     "s_LA_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_LA",
+     "sales25_LA",
+     "sales15_LA"
+    ],
+    [
+     "sum",
+     "units_MA",
+     "u_MA"
+    ],
+    [
+     "mean",
+     "homes15_MA",
+     "c_MA"
+    ],
+    [
+     "ratio",
+     "units_per_home_MA",
+     "units_MA",
+     "homes15_MA"
+    ],
+    [
+     "sum",
+     "sales15_MA",
+     "s_MA_2015"
+    ],
+    [
+     "sum",
+     "sales25_MA",
+     "s_MA_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_MA",
+     "sales25_MA",
+     "sales15_MA"
+    ],
+    [
+     "sum",
+     "units_MD",
+     "u_MD"
+    ],
+    [
+     "mean",
+     "homes15_MD",
+     "c_MD"
+    ],
+    [
+     "ratio",
+     "units_per_home_MD",
+     "units_MD",
+     "homes15_MD"
+    ],
+    [
+     "sum",
+     "sales15_MD",
+     "s_MD_2015"
+    ],
+    [
+     "sum",
+     "sales25_MD",
+     "s_MD_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_MD",
+     "sales25_MD",
+     "sales15_MD"
+    ],
+    [
+     "sum",
+     "units_ME",
+     "u_ME"
+    ],
+    [
+     "mean",
+     "homes15_ME",
+     "c_ME"
+    ],
+    [
+     "ratio",
+     "units_per_home_ME",
+     "units_ME",
+     "homes15_ME"
+    ],
+    [
+     "sum",
+     "sales15_ME",
+     "s_ME_2015"
+    ],
+    [
+     "sum",
+     "sales25_ME",
+     "s_ME_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_ME",
+     "sales25_ME",
+     "sales15_ME"
+    ],
+    [
+     "sum",
+     "units_MI",
+     "u_MI"
+    ],
+    [
+     "mean",
+     "homes15_MI",
+     "c_MI"
+    ],
+    [
+     "ratio",
+     "units_per_home_MI",
+     "units_MI",
+     "homes15_MI"
+    ],
+    [
+     "sum",
+     "sales15_MI",
+     "s_MI_2015"
+    ],
+    [
+     "sum",
+     "sales25_MI",
+     "s_MI_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_MI",
+     "sales25_MI",
+     "sales15_MI"
+    ],
+    [
+     "sum",
+     "units_MN",
+     "u_MN"
+    ],
+    [
+     "mean",
+     "homes15_MN",
+     "c_MN"
+    ],
+    [
+     "ratio",
+     "units_per_home_MN",
+     "units_MN",
+     "homes15_MN"
+    ],
+    [
+     "sum",
+     "sales15_MN",
+     "s_MN_2015"
+    ],
+    [
+     "sum",
+     "sales25_MN",
+     "s_MN_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_MN",
+     "sales25_MN",
+     "sales15_MN"
+    ],
+    [
+     "sum",
+     "units_MO",
+     "u_MO"
+    ],
+    [
+     "mean",
+     "homes15_MO",
+     "c_MO"
+    ],
+    [
+     "ratio",
+     "units_per_home_MO",
+     "units_MO",
+     "homes15_MO"
+    ],
+    [
+     "sum",
+     "sales15_MO",
+     "s_MO_2015"
+    ],
+    [
+     "sum",
+     "sales25_MO",
+     "s_MO_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_MO",
+     "sales25_MO",
+     "sales15_MO"
+    ],
+    [
+     "sum",
+     "units_MS",
+     "u_MS"
+    ],
+    [
+     "mean",
+     "homes15_MS",
+     "c_MS"
+    ],
+    [
+     "ratio",
+     "units_per_home_MS",
+     "units_MS",
+     "homes15_MS"
+    ],
+    [
+     "sum",
+     "sales15_MS",
+     "s_MS_2015"
+    ],
+    [
+     "sum",
+     "sales25_MS",
+     "s_MS_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_MS",
+     "sales25_MS",
+     "sales15_MS"
+    ],
+    [
+     "sum",
+     "units_MT",
+     "u_MT"
+    ],
+    [
+     "mean",
+     "homes15_MT",
+     "c_MT"
+    ],
+    [
+     "ratio",
+     "units_per_home_MT",
+     "units_MT",
+     "homes15_MT"
+    ],
+    [
+     "sum",
+     "sales15_MT",
+     "s_MT_2015"
+    ],
+    [
+     "sum",
+     "sales25_MT",
+     "s_MT_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_MT",
+     "sales25_MT",
+     "sales15_MT"
+    ],
+    [
+     "sum",
+     "units_NC",
+     "u_NC"
+    ],
+    [
+     "mean",
+     "homes15_NC",
+     "c_NC"
+    ],
+    [
+     "ratio",
+     "units_per_home_NC",
+     "units_NC",
+     "homes15_NC"
+    ],
+    [
+     "sum",
+     "sales15_NC",
+     "s_NC_2015"
+    ],
+    [
+     "sum",
+     "sales25_NC",
+     "s_NC_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_NC",
+     "sales25_NC",
+     "sales15_NC"
+    ],
+    [
+     "sum",
+     "units_ND",
+     "u_ND"
+    ],
+    [
+     "mean",
+     "homes15_ND",
+     "c_ND"
+    ],
+    [
+     "ratio",
+     "units_per_home_ND",
+     "units_ND",
+     "homes15_ND"
+    ],
+    [
+     "sum",
+     "sales15_ND",
+     "s_ND_2015"
+    ],
+    [
+     "sum",
+     "sales25_ND",
+     "s_ND_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_ND",
+     "sales25_ND",
+     "sales15_ND"
+    ],
+    [
+     "sum",
+     "units_NE",
+     "u_NE"
+    ],
+    [
+     "mean",
+     "homes15_NE",
+     "c_NE"
+    ],
+    [
+     "ratio",
+     "units_per_home_NE",
+     "units_NE",
+     "homes15_NE"
+    ],
+    [
+     "sum",
+     "sales15_NE",
+     "s_NE_2015"
+    ],
+    [
+     "sum",
+     "sales25_NE",
+     "s_NE_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_NE",
+     "sales25_NE",
+     "sales15_NE"
+    ],
+    [
+     "sum",
+     "units_NH",
+     "u_NH"
+    ],
+    [
+     "mean",
+     "homes15_NH",
+     "c_NH"
+    ],
+    [
+     "ratio",
+     "units_per_home_NH",
+     "units_NH",
+     "homes15_NH"
+    ],
+    [
+     "sum",
+     "sales15_NH",
+     "s_NH_2015"
+    ],
+    [
+     "sum",
+     "sales25_NH",
+     "s_NH_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_NH",
+     "sales25_NH",
+     "sales15_NH"
+    ],
+    [
+     "sum",
+     "units_NJ",
+     "u_NJ"
+    ],
+    [
+     "mean",
+     "homes15_NJ",
+     "c_NJ"
+    ],
+    [
+     "ratio",
+     "units_per_home_NJ",
+     "units_NJ",
+     "homes15_NJ"
+    ],
+    [
+     "sum",
+     "sales15_NJ",
+     "s_NJ_2015"
+    ],
+    [
+     "sum",
+     "sales25_NJ",
+     "s_NJ_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_NJ",
+     "sales25_NJ",
+     "sales15_NJ"
+    ],
+    [
+     "sum",
+     "units_NM",
+     "u_NM"
+    ],
+    [
+     "mean",
+     "homes15_NM",
+     "c_NM"
+    ],
+    [
+     "ratio",
+     "units_per_home_NM",
+     "units_NM",
+     "homes15_NM"
+    ],
+    [
+     "sum",
+     "sales15_NM",
+     "s_NM_2015"
+    ],
+    [
+     "sum",
+     "sales25_NM",
+     "s_NM_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_NM",
+     "sales25_NM",
+     "sales15_NM"
+    ],
+    [
+     "sum",
+     "units_NV",
+     "u_NV"
+    ],
+    [
+     "mean",
+     "homes15_NV",
+     "c_NV"
+    ],
+    [
+     "ratio",
+     "units_per_home_NV",
+     "units_NV",
+     "homes15_NV"
+    ],
+    [
+     "sum",
+     "sales15_NV",
+     "s_NV_2015"
+    ],
+    [
+     "sum",
+     "sales25_NV",
+     "s_NV_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_NV",
+     "sales25_NV",
+     "sales15_NV"
+    ],
+    [
+     "sum",
+     "units_NY",
+     "u_NY"
+    ],
+    [
+     "mean",
+     "homes15_NY",
+     "c_NY"
+    ],
+    [
+     "ratio",
+     "units_per_home_NY",
+     "units_NY",
+     "homes15_NY"
+    ],
+    [
+     "sum",
+     "sales15_NY",
+     "s_NY_2015"
+    ],
+    [
+     "sum",
+     "sales25_NY",
+     "s_NY_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_NY",
+     "sales25_NY",
+     "sales15_NY"
+    ],
+    [
+     "sum",
+     "units_OH",
+     "u_OH"
+    ],
+    [
+     "mean",
+     "homes15_OH",
+     "c_OH"
+    ],
+    [
+     "ratio",
+     "units_per_home_OH",
+     "units_OH",
+     "homes15_OH"
+    ],
+    [
+     "sum",
+     "sales15_OH",
+     "s_OH_2015"
+    ],
+    [
+     "sum",
+     "sales25_OH",
+     "s_OH_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_OH",
+     "sales25_OH",
+     "sales15_OH"
+    ],
+    [
+     "sum",
+     "units_OK",
+     "u_OK"
+    ],
+    [
+     "mean",
+     "homes15_OK",
+     "c_OK"
+    ],
+    [
+     "ratio",
+     "units_per_home_OK",
+     "units_OK",
+     "homes15_OK"
+    ],
+    [
+     "sum",
+     "sales15_OK",
+     "s_OK_2015"
+    ],
+    [
+     "sum",
+     "sales25_OK",
+     "s_OK_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_OK",
+     "sales25_OK",
+     "sales15_OK"
+    ],
+    [
+     "sum",
+     "units_OR",
+     "u_OR"
+    ],
+    [
+     "mean",
+     "homes15_OR",
+     "c_OR"
+    ],
+    [
+     "ratio",
+     "units_per_home_OR",
+     "units_OR",
+     "homes15_OR"
+    ],
+    [
+     "sum",
+     "sales15_OR",
+     "s_OR_2015"
+    ],
+    [
+     "sum",
+     "sales25_OR",
+     "s_OR_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_OR",
+     "sales25_OR",
+     "sales15_OR"
+    ],
+    [
+     "sum",
+     "units_PA",
+     "u_PA"
+    ],
+    [
+     "mean",
+     "homes15_PA",
+     "c_PA"
+    ],
+    [
+     "ratio",
+     "units_per_home_PA",
+     "units_PA",
+     "homes15_PA"
+    ],
+    [
+     "sum",
+     "sales15_PA",
+     "s_PA_2015"
+    ],
+    [
+     "sum",
+     "sales25_PA",
+     "s_PA_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_PA",
+     "sales25_PA",
+     "sales15_PA"
+    ],
+    [
+     "sum",
+     "units_RI",
+     "u_RI"
+    ],
+    [
+     "mean",
+     "homes15_RI",
+     "c_RI"
+    ],
+    [
+     "ratio",
+     "units_per_home_RI",
+     "units_RI",
+     "homes15_RI"
+    ],
+    [
+     "sum",
+     "sales15_RI",
+     "s_RI_2015"
+    ],
+    [
+     "sum",
+     "sales25_RI",
+     "s_RI_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_RI",
+     "sales25_RI",
+     "sales15_RI"
+    ],
+    [
+     "sum",
+     "units_SC",
+     "u_SC"
+    ],
+    [
+     "mean",
+     "homes15_SC",
+     "c_SC"
+    ],
+    [
+     "ratio",
+     "units_per_home_SC",
+     "units_SC",
+     "homes15_SC"
+    ],
+    [
+     "sum",
+     "sales15_SC",
+     "s_SC_2015"
+    ],
+    [
+     "sum",
+     "sales25_SC",
+     "s_SC_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_SC",
+     "sales25_SC",
+     "sales15_SC"
+    ],
+    [
+     "sum",
+     "units_SD",
+     "u_SD"
+    ],
+    [
+     "mean",
+     "homes15_SD",
+     "c_SD"
+    ],
+    [
+     "ratio",
+     "units_per_home_SD",
+     "units_SD",
+     "homes15_SD"
+    ],
+    [
+     "sum",
+     "sales15_SD",
+     "s_SD_2015"
+    ],
+    [
+     "sum",
+     "sales25_SD",
+     "s_SD_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_SD",
+     "sales25_SD",
+     "sales15_SD"
+    ],
+    [
+     "sum",
+     "units_TN",
+     "u_TN"
+    ],
+    [
+     "mean",
+     "homes15_TN",
+     "c_TN"
+    ],
+    [
+     "ratio",
+     "units_per_home_TN",
+     "units_TN",
+     "homes15_TN"
+    ],
+    [
+     "sum",
+     "sales15_TN",
+     "s_TN_2015"
+    ],
+    [
+     "sum",
+     "sales25_TN",
+     "s_TN_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_TN",
+     "sales25_TN",
+     "sales15_TN"
+    ],
+    [
+     "sum",
+     "units_TX",
+     "u_TX"
+    ],
+    [
+     "mean",
+     "homes15_TX",
+     "c_TX"
+    ],
+    [
+     "ratio",
+     "units_per_home_TX",
+     "units_TX",
+     "homes15_TX"
+    ],
+    [
+     "sum",
+     "sales15_TX",
+     "s_TX_2015"
+    ],
+    [
+     "sum",
+     "sales25_TX",
+     "s_TX_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_TX",
+     "sales25_TX",
+     "sales15_TX"
+    ],
+    [
+     "sum",
+     "units_UT",
+     "u_UT"
+    ],
+    [
+     "mean",
+     "homes15_UT",
+     "c_UT"
+    ],
+    [
+     "ratio",
+     "units_per_home_UT",
+     "units_UT",
+     "homes15_UT"
+    ],
+    [
+     "sum",
+     "sales15_UT",
+     "s_UT_2015"
+    ],
+    [
+     "sum",
+     "sales25_UT",
+     "s_UT_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_UT",
+     "sales25_UT",
+     "sales15_UT"
+    ],
+    [
+     "sum",
+     "units_VA",
+     "u_VA"
+    ],
+    [
+     "mean",
+     "homes15_VA",
+     "c_VA"
+    ],
+    [
+     "ratio",
+     "units_per_home_VA",
+     "units_VA",
+     "homes15_VA"
+    ],
+    [
+     "sum",
+     "sales15_VA",
+     "s_VA_2015"
+    ],
+    [
+     "sum",
+     "sales25_VA",
+     "s_VA_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_VA",
+     "sales25_VA",
+     "sales15_VA"
+    ],
+    [
+     "sum",
+     "units_VT",
+     "u_VT"
+    ],
+    [
+     "mean",
+     "homes15_VT",
+     "c_VT"
+    ],
+    [
+     "ratio",
+     "units_per_home_VT",
+     "units_VT",
+     "homes15_VT"
+    ],
+    [
+     "sum",
+     "sales15_VT",
+     "s_VT_2015"
+    ],
+    [
+     "sum",
+     "sales25_VT",
+     "s_VT_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_VT",
+     "sales25_VT",
+     "sales15_VT"
+    ],
+    [
+     "sum",
+     "units_WA",
+     "u_WA"
+    ],
+    [
+     "mean",
+     "homes15_WA",
+     "c_WA"
+    ],
+    [
+     "ratio",
+     "units_per_home_WA",
+     "units_WA",
+     "homes15_WA"
+    ],
+    [
+     "sum",
+     "sales15_WA",
+     "s_WA_2015"
+    ],
+    [
+     "sum",
+     "sales25_WA",
+     "s_WA_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_WA",
+     "sales25_WA",
+     "sales15_WA"
+    ],
+    [
+     "sum",
+     "units_WI",
+     "u_WI"
+    ],
+    [
+     "mean",
+     "homes15_WI",
+     "c_WI"
+    ],
+    [
+     "ratio",
+     "units_per_home_WI",
+     "units_WI",
+     "homes15_WI"
+    ],
+    [
+     "sum",
+     "sales15_WI",
+     "s_WI_2015"
+    ],
+    [
+     "sum",
+     "sales25_WI",
+     "s_WI_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_WI",
+     "sales25_WI",
+     "sales15_WI"
+    ],
+    [
+     "sum",
+     "units_WV",
+     "u_WV"
+    ],
+    [
+     "mean",
+     "homes15_WV",
+     "c_WV"
+    ],
+    [
+     "ratio",
+     "units_per_home_WV",
+     "units_WV",
+     "homes15_WV"
+    ],
+    [
+     "sum",
+     "sales15_WV",
+     "s_WV_2015"
+    ],
+    [
+     "sum",
+     "sales25_WV",
+     "s_WV_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_WV",
+     "sales25_WV",
+     "sales15_WV"
+    ],
+    [
+     "sum",
+     "units_WY",
+     "u_WY"
+    ],
+    [
+     "mean",
+     "homes15_WY",
+     "c_WY"
+    ],
+    [
+     "ratio",
+     "units_per_home_WY",
+     "units_WY",
+     "homes15_WY"
+    ],
+    [
+     "sum",
+     "sales15_WY",
+     "s_WY_2015"
+    ],
+    [
+     "sum",
+     "sales25_WY",
+     "s_WY_2025"
+    ],
+    [
+     "pct",
+     "sales_pct_WY",
+     "sales25_WY",
+     "sales15_WY"
+    ]
+   ],
+   "tables": [
+    "census_bps_state_annual",
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "Census Bureau, building permits: new housing units authorized 2016 to 2025, every structure type, by state, set against the state's average home electricity accounts of 2015 (EIA-861M); and homes' electricity sales, 2025 against 2015. A permit is not a home finished; weather and rooftop panels move the sales too.",
+   "note": ""
+  },
+  {
+   "id": "q351",
+   "question": "How much of the uranium America's reactors burn comes from American mines?",
+   "status": "answered",
+   "sentence": "Very little: of the 46.9 million pounds of uranium US reactor owners bought in 2025, 7.2% was of US origin. The most in the years held was 2004 (19.3%).",
+   "figures": {
+    "us_2003": 10200000.0,
+    "total_2003": 56552000.0,
+    "us_share_2003": 18.036497382939594,
+    "us_2004": 12342000.0,
+    "total_2004": 64102000.00000001,
+    "us_share_2004": 19.253689432467002,
+    "us_2005": 11007000.0,
+    "total_2005": 65748999.99999999,
+    "us_share_2005": 16.740939025688604,
+    "us_2006": 10807000.0,
+    "total_2006": 66539000.0,
+    "us_share_2006": 16.241602669111348,
+    "us_2007": 3973000.0,
+    "total_2007": 50983000.0,
+    "us_share_2007": 7.7927936763234795,
+    "us_2008": 7720000.0,
+    "total_2008": 53353000.0,
+    "us_share_2008": 14.469664311285213,
+    "us_2009": 7053000.0,
+    "total_2009": 49830000.0,
+    "us_share_2009": 14.154124021673692,
+    "us_2010": 3687000.0,
+    "total_2010": 46582000.0,
+    "us_share_2010": 7.91507449229316,
+    "us_2011": 5205000.0,
+    "total_2011": 54831000.0,
+    "us_share_2011": 9.492805164961426,
+    "us_2012": 9807000.0,
+    "total_2012": 57520000.0,
+    "us_share_2012": 17.049721835883172,
+    "us_2013": 9484000.0,
+    "total_2013": 57403000.0,
+    "us_share_2013": 16.52178457571904,
+    "us_2014": 3316000.0,
+    "total_2014": 53349000.0,
+    "us_share_2014": 6.215674145719695,
+    "us_2015": 3400000.0,
+    "total_2015": 56500000.0,
+    "us_share_2015": 6.017699115044247,
+    "us_2016": 5400000.0,
+    "total_2016": 50600000.0,
+    "us_share_2016": 10.67193675889328,
+    "us_2017": 2900000.0,
+    "total_2017": 43000000.0,
+    "us_share_2017": 6.744186046511628,
+    "us_2018": 3900000.0,
+    "total_2018": 40300000.0,
+    "us_share_2018": 9.67741935483871,
+    "us_2021": 2500000.0,
+    "total_2021": 46700000.0,
+    "us_share_2021": 5.353319057815846,
+    "us_2023": 2400000.0,
+    "total_2023": 51600000.0,
+    "us_share_2023": 4.651162790697675,
+    "us_2024": 4300000.0,
+    "total_2024": 55900000.0,
+    "us_share_2024": 7.6923076923076925,
+    "us_2025": 3400000.0,
+    "total_2025": 46900000.0,
+    "us_share_2025": 7.249466950959488,
+    "years": [
+     2003,
+     2004,
+     2005,
+     2006,
+     2007,
+     2008,
+     2009,
+     2010,
+     2011,
+     2012,
+     2013,
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2021,
+     2023,
+     2024,
+     2025
+    ],
+    "us_share_by_year": {
+     "2003": 18.036497382939594,
+     "2004": 19.253689432467002,
+     "2005": 16.740939025688604,
+     "2006": 16.241602669111348,
+     "2007": 7.7927936763234795,
+     "2008": 14.469664311285213,
+     "2009": 14.154124021673692,
+     "2010": 7.91507449229316,
+     "2011": 9.492805164961426,
+     "2012": 17.049721835883172,
+     "2013": 16.52178457571904,
+     "2014": 6.215674145719695,
+     "2015": 6.017699115044247,
+     "2016": 10.67193675889328,
+     "2017": 6.744186046511628,
+     "2018": 9.67741935483871,
+     "2021": 5.353319057815846,
+     "2023": 4.651162790697675,
+     "2024": 7.6923076923076925,
+     "2025": 7.249466950959488
+    },
+    "max_share_year": 2004
+   },
+   "spec": [
+    [
+     "val",
+     "us_2003",
+     "us_origin_2003"
+    ],
+    [
+     "val",
+     "total_2003",
+     "total_2003"
+    ],
+    [
+     "share",
+     "us_share_2003",
+     "us_2003",
+     "total_2003"
+    ],
+    [
+     "val",
+     "us_2004",
+     "us_origin_2004"
+    ],
+    [
+     "val",
+     "total_2004",
+     "total_2004"
+    ],
+    [
+     "share",
+     "us_share_2004",
+     "us_2004",
+     "total_2004"
+    ],
+    [
+     "val",
+     "us_2005",
+     "us_origin_2005"
+    ],
+    [
+     "val",
+     "total_2005",
+     "total_2005"
+    ],
+    [
+     "share",
+     "us_share_2005",
+     "us_2005",
+     "total_2005"
+    ],
+    [
+     "val",
+     "us_2006",
+     "us_origin_2006"
+    ],
+    [
+     "val",
+     "total_2006",
+     "total_2006"
+    ],
+    [
+     "share",
+     "us_share_2006",
+     "us_2006",
+     "total_2006"
+    ],
+    [
+     "val",
+     "us_2007",
+     "us_origin_2007"
+    ],
+    [
+     "val",
+     "total_2007",
+     "total_2007"
+    ],
+    [
+     "share",
+     "us_share_2007",
+     "us_2007",
+     "total_2007"
+    ],
+    [
+     "val",
+     "us_2008",
+     "us_origin_2008"
+    ],
+    [
+     "val",
+     "total_2008",
+     "total_2008"
+    ],
+    [
+     "share",
+     "us_share_2008",
+     "us_2008",
+     "total_2008"
+    ],
+    [
+     "val",
+     "us_2009",
+     "us_origin_2009"
+    ],
+    [
+     "val",
+     "total_2009",
+     "total_2009"
+    ],
+    [
+     "share",
+     "us_share_2009",
+     "us_2009",
+     "total_2009"
+    ],
+    [
+     "val",
+     "us_2010",
+     "us_origin_2010"
+    ],
+    [
+     "val",
+     "total_2010",
+     "total_2010"
+    ],
+    [
+     "share",
+     "us_share_2010",
+     "us_2010",
+     "total_2010"
+    ],
+    [
+     "val",
+     "us_2011",
+     "us_origin_2011"
+    ],
+    [
+     "val",
+     "total_2011",
+     "total_2011"
+    ],
+    [
+     "share",
+     "us_share_2011",
+     "us_2011",
+     "total_2011"
+    ],
+    [
+     "val",
+     "us_2012",
+     "us_origin_2012"
+    ],
+    [
+     "val",
+     "total_2012",
+     "total_2012"
+    ],
+    [
+     "share",
+     "us_share_2012",
+     "us_2012",
+     "total_2012"
+    ],
+    [
+     "val",
+     "us_2013",
+     "us_origin_2013"
+    ],
+    [
+     "val",
+     "total_2013",
+     "total_2013"
+    ],
+    [
+     "share",
+     "us_share_2013",
+     "us_2013",
+     "total_2013"
+    ],
+    [
+     "val",
+     "us_2014",
+     "us_origin_2014"
+    ],
+    [
+     "val",
+     "total_2014",
+     "total_2014"
+    ],
+    [
+     "share",
+     "us_share_2014",
+     "us_2014",
+     "total_2014"
+    ],
+    [
+     "val",
+     "us_2015",
+     "us_origin_2015"
+    ],
+    [
+     "val",
+     "total_2015",
+     "total_2015"
+    ],
+    [
+     "share",
+     "us_share_2015",
+     "us_2015",
+     "total_2015"
+    ],
+    [
+     "val",
+     "us_2016",
+     "us_origin_2016"
+    ],
+    [
+     "val",
+     "total_2016",
+     "total_2016"
+    ],
+    [
+     "share",
+     "us_share_2016",
+     "us_2016",
+     "total_2016"
+    ],
+    [
+     "val",
+     "us_2017",
+     "us_origin_2017"
+    ],
+    [
+     "val",
+     "total_2017",
+     "total_2017"
+    ],
+    [
+     "share",
+     "us_share_2017",
+     "us_2017",
+     "total_2017"
+    ],
+    [
+     "val",
+     "us_2018",
+     "us_origin_2018"
+    ],
+    [
+     "val",
+     "total_2018",
+     "total_2018"
+    ],
+    [
+     "share",
+     "us_share_2018",
+     "us_2018",
+     "total_2018"
+    ],
+    [
+     "val",
+     "us_2021",
+     "us_origin_2021"
+    ],
+    [
+     "val",
+     "total_2021",
+     "total_2021"
+    ],
+    [
+     "share",
+     "us_share_2021",
+     "us_2021",
+     "total_2021"
+    ],
+    [
+     "val",
+     "us_2023",
+     "us_origin_2023"
+    ],
+    [
+     "val",
+     "total_2023",
+     "total_2023"
+    ],
+    [
+     "share",
+     "us_share_2023",
+     "us_2023",
+     "total_2023"
+    ],
+    [
+     "val",
+     "us_2024",
+     "us_origin_2024"
+    ],
+    [
+     "val",
+     "total_2024",
+     "total_2024"
+    ],
+    [
+     "share",
+     "us_share_2024",
+     "us_2024",
+     "total_2024"
+    ],
+    [
+     "val",
+     "us_2025",
+     "us_origin_2025"
+    ],
+    [
+     "val",
+     "total_2025",
+     "total_2025"
+    ],
+    [
+     "share",
+     "us_share_2025",
+     "us_2025",
+     "total_2025"
+    ]
+   ],
+   "tables": [
+    "eia_uranium_marketing_annual"
+   ],
+   "careful": "EIA, Uranium Marketing Annual Report: uranium (U3O8 equivalent, pounds) bought by the owners and operators of US reactors, by origin, 2003 to 2025. Bought, not loaded into reactors that year; a year EIA withholds has no row.",
+   "note": ""
+  },
+  {
+   "id": "q352",
+   "question": "Are fewer drilling rigs at work than a year ago, while the oil keeps coming?",
+   "status": "answered",
+   "sentence": "Yes: in February 2026 551 rotary rigs were at work, -7% on a year before and -69% on February 2014; the country pumped 13.7 million barrels of crude a day, +3.3% on a year before and +68% on 2014.",
+   "figures": {
+    "rigs_2014": 1769.0,
+    "oil_2014": 228166.0,
+    "rigs_2015": 1348.0,
+    "oil_2015": 265570.0,
+    "rigs_2016": 532.0,
+    "oil_2016": 263112.0,
+    "rigs_2017": 744.0,
+    "oil_2017": 255371.0,
+    "rigs_2018": 969.0,
+    "oil_2018": 288314.0,
+    "rigs_2019": 1048.0,
+    "oil_2019": 327388.0,
+    "rigs_2020": 790.0,
+    "oil_2020": 373519.0,
+    "rigs_2021": 397.0,
+    "oil_2021": 278682.0,
+    "rigs_2022": 636.0,
+    "oil_2022": 322491.0,
+    "rigs_2023": 758.0,
+    "oil_2023": 354071.0,
+    "rigs_2024": 622.0,
+    "oil_2024": 381808.0,
+    "rigs_2025": 590.0,
+    "oil_2025": 371533.0,
+    "rigs_2026": 551.0,
+    "oil_2026": 383894.0,
+    "rigs_vs_last": -6.610169491525419,
+    "oil_vs_last": 3.327026132268207,
+    "rig_peak": 1930.0,
+    "rigs_vs_2014": -68.85245901639344,
+    "oil_vs_2014": 68.25206209514126,
+    "month": "2026-02",
+    "rig_peak_month": "2014-09",
+    "oil_mbd_last": 13.7105,
+    "oil_mbd_2014": 8.148785714285715
+   },
+   "spec": [
+    [
+     "val",
+     "rigs_2014",
+     "rig2014"
+    ],
+    [
+     "val",
+     "oil_2014",
+     "oil2014"
+    ],
+    [
+     "val",
+     "rigs_2015",
+     "rig2015"
+    ],
+    [
+     "val",
+     "oil_2015",
+     "oil2015"
+    ],
+    [
+     "val",
+     "rigs_2016",
+     "rig2016"
+    ],
+    [
+     "val",
+     "oil_2016",
+     "oil2016"
+    ],
+    [
+     "val",
+     "rigs_2017",
+     "rig2017"
+    ],
+    [
+     "val",
+     "oil_2017",
+     "oil2017"
+    ],
+    [
+     "val",
+     "rigs_2018",
+     "rig2018"
+    ],
+    [
+     "val",
+     "oil_2018",
+     "oil2018"
+    ],
+    [
+     "val",
+     "rigs_2019",
+     "rig2019"
+    ],
+    [
+     "val",
+     "oil_2019",
+     "oil2019"
+    ],
+    [
+     "val",
+     "rigs_2020",
+     "rig2020"
+    ],
+    [
+     "val",
+     "oil_2020",
+     "oil2020"
+    ],
+    [
+     "val",
+     "rigs_2021",
+     "rig2021"
+    ],
+    [
+     "val",
+     "oil_2021",
+     "oil2021"
+    ],
+    [
+     "val",
+     "rigs_2022",
+     "rig2022"
+    ],
+    [
+     "val",
+     "oil_2022",
+     "oil2022"
+    ],
+    [
+     "val",
+     "rigs_2023",
+     "rig2023"
+    ],
+    [
+     "val",
+     "oil_2023",
+     "oil2023"
+    ],
+    [
+     "val",
+     "rigs_2024",
+     "rig2024"
+    ],
+    [
+     "val",
+     "oil_2024",
+     "oil2024"
+    ],
+    [
+     "val",
+     "rigs_2025",
+     "rig2025"
+    ],
+    [
+     "val",
+     "oil_2025",
+     "oil2025"
+    ],
+    [
+     "val",
+     "rigs_2026",
+     "rig2026"
+    ],
+    [
+     "val",
+     "oil_2026",
+     "oil2026"
+    ],
+    [
+     "pct",
+     "rigs_vs_last",
+     "rigs_2026",
+     "rigs_2025"
+    ],
+    [
+     "pct",
+     "oil_vs_last",
+     "oil_2026",
+     "oil_2025"
+    ],
+    [
+     "val",
+     "rig_peak",
+     "rig_peak"
+    ],
+    [
+     "pct",
+     "rigs_vs_2014",
+     "rigs_2026",
+     "rigs_2014"
+    ],
+    [
+     "pct",
+     "oil_vs_2014",
+     "oil_2026",
+     "oil_2014"
+    ]
+   ],
+   "tables": [
+    "eia_drilling_monthly",
+    "eia_crude_production_state_monthly"
+   ],
+   "careful": "EIA: rotary rigs in operation, the US (oil and gas together), each month; US field production of crude oil, thousand barrels a month. February of each year 2014 to 2026, the newest month both hold (2026-02; the rig series ends at 2026-02, the oil at 2026-07). Rigs drill for gas as well as oil; the tables do not split them.",
+   "note": ""
+  },
+  {
+   "id": "q353",
+   "question": "How many coal mines are still working in the US, against 2008?",
+   "status": "answered",
+   "sentence": "About a third as many as in 2010: 473 coal mines produced coal in 2025, against 1,287 in 2010 (-63%; 2008 is not held); they produced 528 million tons, -51% on 2010.",
+   "figures": {
+    "mines_2010": 1287,
+    "tons_2010": 1086385806.0,
+    "mines_2011": 1326,
+    "tons_2011": 1094967246.0,
+    "mines_2012": 1230,
+    "tons_2012": 1017762844.0,
+    "mines_2013": 1064,
+    "tons_2013": 983998063.0,
+    "mines_2014": 987,
+    "tons_2014": 1000052461.0,
+    "mines_2015": 854,
+    "tons_2015": 896752414.0,
+    "mines_2016": 710,
+    "tons_2016": 728318116.0,
+    "mines_2017": 685,
+    "tons_2017": 774731380.0,
+    "mines_2018": 680,
+    "tons_2018": 756126288.0,
+    "mines_2019": 669,
+    "tons_2019": 706289695.0,
+    "mines_2020": 552,
+    "tons_2020": 535470872.0,
+    "mines_2021": 514,
+    "tons_2021": 577686163.0,
+    "mines_2022": 548,
+    "tons_2022": 595379252.0,
+    "mines_2023": 561,
+    "tons_2023": 578085383.0,
+    "mines_2024": 525,
+    "tons_2024": 512548386.0,
+    "mines_2025": 473,
+    "tons_2025": 527653155.0,
+    "mines_vs_2010": -63.24786324786324,
+    "tons_vs_2010": -51.43040786377874,
+    "asked_2008_answered_2010": true,
+    "newest_quarter": "2026-04"
+   },
+   "spec": [
+    [
+     "count",
+     "mines_2010",
+     "m2010"
+    ],
+    [
+     "sum",
+     "tons_2010",
+     "m2010"
+    ],
+    [
+     "count",
+     "mines_2011",
+     "m2011"
+    ],
+    [
+     "sum",
+     "tons_2011",
+     "m2011"
+    ],
+    [
+     "count",
+     "mines_2012",
+     "m2012"
+    ],
+    [
+     "sum",
+     "tons_2012",
+     "m2012"
+    ],
+    [
+     "count",
+     "mines_2013",
+     "m2013"
+    ],
+    [
+     "sum",
+     "tons_2013",
+     "m2013"
+    ],
+    [
+     "count",
+     "mines_2014",
+     "m2014"
+    ],
+    [
+     "sum",
+     "tons_2014",
+     "m2014"
+    ],
+    [
+     "count",
+     "mines_2015",
+     "m2015"
+    ],
+    [
+     "sum",
+     "tons_2015",
+     "m2015"
+    ],
+    [
+     "count",
+     "mines_2016",
+     "m2016"
+    ],
+    [
+     "sum",
+     "tons_2016",
+     "m2016"
+    ],
+    [
+     "count",
+     "mines_2017",
+     "m2017"
+    ],
+    [
+     "sum",
+     "tons_2017",
+     "m2017"
+    ],
+    [
+     "count",
+     "mines_2018",
+     "m2018"
+    ],
+    [
+     "sum",
+     "tons_2018",
+     "m2018"
+    ],
+    [
+     "count",
+     "mines_2019",
+     "m2019"
+    ],
+    [
+     "sum",
+     "tons_2019",
+     "m2019"
+    ],
+    [
+     "count",
+     "mines_2020",
+     "m2020"
+    ],
+    [
+     "sum",
+     "tons_2020",
+     "m2020"
+    ],
+    [
+     "count",
+     "mines_2021",
+     "m2021"
+    ],
+    [
+     "sum",
+     "tons_2021",
+     "m2021"
+    ],
+    [
+     "count",
+     "mines_2022",
+     "m2022"
+    ],
+    [
+     "sum",
+     "tons_2022",
+     "m2022"
+    ],
+    [
+     "count",
+     "mines_2023",
+     "m2023"
+    ],
+    [
+     "sum",
+     "tons_2023",
+     "m2023"
+    ],
+    [
+     "count",
+     "mines_2024",
+     "m2024"
+    ],
+    [
+     "sum",
+     "tons_2024",
+     "m2024"
+    ],
+    [
+     "count",
+     "mines_2025",
+     "m2025"
+    ],
+    [
+     "sum",
+     "tons_2025",
+     "m2025"
+    ],
+    [
+     "pct",
+     "mines_vs_2010",
+     "mines_2025",
+     "mines_2010"
+    ],
+    [
+     "pct",
+     "tons_vs_2010",
+     "tons_2025",
+     "tons_2010"
+    ]
+   ],
+   "tables": [
+    "msha_coal_production_quarterly"
+   ],
+   "careful": "MSHA, quarterly mine employment and production: coal mines that reported any coal produced in a calendar year, 2010 to 2025 (the table begins in 2010, so 2008 is not held: 2010 stands for it), and their tons. The newest quarters grow as operators report.",
+   "note": ""
+  },
+  {
+   "id": "q354",
+   "question": "Where do America's wood pellets go: how many are burned at home and how many shipped abroad?",
+   "status": "refused",
+   "sentence": "Refused: eia_wood_pellets_monthly holds EIA's densified biomass prices (domestic and export, dollars a ton), plants, employees and feedstock costs, but not the tons sold at home or exported; no other table of the warehouse holds the pellets' tonnage.",
+   "figures": {},
+   "spec": [],
+   "tables": [
+    "eia_wood_pellets_monthly"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q355",
+   "question": "Which single American power plant put out the most CO2, and how much against a city's cars?",
+   "status": "answered",
+   "sentence": "In 2023, James H Miller Jr (US-AL) put out 16.4 million tons of CO2, the most of the 1,091 power plants reporting, then Labadie (15.3 million). The ten largest put out 9% of the plants' CO2, the fifty largest 29%. A city's cars are not held, so that comparison is refused.",
+   "figures": {
+    "top": 16428570.8,
+    "top_at": "James H Miller Jr; US-AL",
+    "all": 1439075903.7746987,
+    "n": 1091,
+    "top_share": 1.141605578754243,
+    "top5": {
+     "James H Miller Jr; US-AL": 16428570.8,
+     "Labadie; US-MO": 15268074.4,
+     "Gen J M Gavin; US-OH": 13343426.4,
+     "Martin Lake; US-TX": 12687797.0,
+     "Oak Grove; US-TX": 12187743.3
+    },
+    "top10_share": 8.712782242487608,
+    "top50_share": 28.64475675665581,
+    "year": "2023",
+    "refused_part": "a city's cars"
+   },
+   "spec": [
+    [
+     "max",
+     "top",
+     "p"
+    ],
+    [
+     "argmax",
+     "top_at",
+     "p"
+    ],
+    [
+     "sum",
+     "all",
+     "p"
+    ],
+    [
+     "count",
+     "n",
+     "p"
+    ],
+    [
+     "share",
+     "top_share",
+     "top",
+     "all"
+    ]
+   ],
+   "tables": [
+    "epa_ghgrp_power_co2"
+   ],
+   "careful": "EPA Greenhouse Gas Reporting Program, power plants (subpart D), CO2 not from biomass, metric tons, 2023 (the newest year held), as reported by each facility. Refused in part: no table of the warehouse holds a city's cars or their CO2, so that comparison is not made.",
+   "note": ""
+  },
+  {
+   "id": "q356",
+   "question": "How much of Ireland's electricity do data centres use, against its homes?",
+   "status": "answered",
+   "sentence": "About a fifth of all of it: in 2024 Ireland's data centres used 6.97 million MWh, 21.2% of the electricity the country used and 83% as much as all its homes (8.37 million). That is +130% on 2020 (10.5% then). The next country of the 26 others held: NL at 4.7%.",
+   "figures": {
+    "dc_2020": 3027000.0,
+    "homes_2020": 8682858.0,
+    "all_2020": 28759051.0,
+    "dc_share_2020": 10.525382078845368,
+    "dc_vs_homes_2020": 34.86179320219218,
+    "dc_2021": 4010000.0,
+    "homes_2021": 8741723.0,
+    "all_2021": 30025818.0,
+    "dc_share_2021": 13.355173204606782,
+    "dc_vs_homes_2021": 45.87196368496234,
+    "dc_2022": 5271000.0,
+    "homes_2022": 8207373.0,
+    "all_2022": 30405404.0,
+    "dc_share_2022": 17.335734134629487,
+    "dc_vs_homes_2022": 64.22274216122503,
+    "dc_2023": 6336000.0,
+    "homes_2023": 8103767.0,
+    "all_2023": 31642640.0,
+    "dc_share_2023": 20.023613706062452,
+    "dc_vs_homes_2023": 78.18586097058319,
+    "dc_2024": 6969000.0,
+    "homes_2024": 8370999.0,
+    "all_2024": 32917009.0,
+    "dc_share_2024": 21.17142538679623,
+    "dc_vs_homes_2024": 83.25171225083172,
+    "dc_growth": 130.22794846382558,
+    "other_countries_share": {
+     "NL": 4.681531028817372,
+     "DE": 4.207089787710249,
+     "FI": 3.060612383287257,
+     "SE": 2.1175386474702798,
+     "BE": 1.9870507661884511,
+     "NO": 1.5715849523171213,
+     "FR": 1.0639209322507048,
+     "CZ": 0.5881949337468768,
+     "AT": 0.316613350249722,
+     "ES": 0.3027655931309992,
+     "PL": 0.298582766371001,
+     "HU": 0.22051415709039213,
+     "TR": 0.20890685452799057,
+     "SK": 0.18813850465599857,
+     "AL": 0.17266497289458116,
+     "MD": 0.1592155947239407,
+     "PT": 0.15508595602629166,
+     "LT": 0.1490402839518936,
+     "LV": 0.11509439354227613,
+     "SI": 0.09398107545733561,
+     "EL": 0.07804828306033593,
+     "ME": 0.06987771400049912,
+     "CY": 0.06428260144125374,
+     "RO": 0.0035454067269202424,
+     "EE": 0.0,
+     "MK": 0.0
+    },
+    "next_country": "NL",
+    "n_other": 26,
+    "n_reporting_2024": 27,
+    "n_reporting_by_year": {
+     "2020": 5,
+     "2021": 6,
+     "2022": 21,
+     "2023": 26,
+     "2024": 27
+    }
+   },
+   "spec": [
+    [
+     "val",
+     "dc_2020",
+     "dc2020"
+    ],
+    [
+     "val",
+     "homes_2020",
+     "ho2020"
+    ],
+    [
+     "val",
+     "all_2020",
+     "fi2020"
+    ],
+    [
+     "share",
+     "dc_share_2020",
+     "dc_2020",
+     "all_2020"
+    ],
+    [
+     "share",
+     "dc_vs_homes_2020",
+     "dc_2020",
+     "homes_2020"
+    ],
+    [
+     "val",
+     "dc_2021",
+     "dc2021"
+    ],
+    [
+     "val",
+     "homes_2021",
+     "ho2021"
+    ],
+    [
+     "val",
+     "all_2021",
+     "fi2021"
+    ],
+    [
+     "share",
+     "dc_share_2021",
+     "dc_2021",
+     "all_2021"
+    ],
+    [
+     "share",
+     "dc_vs_homes_2021",
+     "dc_2021",
+     "homes_2021"
+    ],
+    [
+     "val",
+     "dc_2022",
+     "dc2022"
+    ],
+    [
+     "val",
+     "homes_2022",
+     "ho2022"
+    ],
+    [
+     "val",
+     "all_2022",
+     "fi2022"
+    ],
+    [
+     "share",
+     "dc_share_2022",
+     "dc_2022",
+     "all_2022"
+    ],
+    [
+     "share",
+     "dc_vs_homes_2022",
+     "dc_2022",
+     "homes_2022"
+    ],
+    [
+     "val",
+     "dc_2023",
+     "dc2023"
+    ],
+    [
+     "val",
+     "homes_2023",
+     "ho2023"
+    ],
+    [
+     "val",
+     "all_2023",
+     "fi2023"
+    ],
+    [
+     "share",
+     "dc_share_2023",
+     "dc_2023",
+     "all_2023"
+    ],
+    [
+     "share",
+     "dc_vs_homes_2023",
+     "dc_2023",
+     "homes_2023"
+    ],
+    [
+     "val",
+     "dc_2024",
+     "dc2024"
+    ],
+    [
+     "val",
+     "homes_2024",
+     "ho2024"
+    ],
+    [
+     "val",
+     "all_2024",
+     "fi2024"
+    ],
+    [
+     "share",
+     "dc_share_2024",
+     "dc_2024",
+     "all_2024"
+    ],
+    [
+     "share",
+     "dc_vs_homes_2024",
+     "dc_2024",
+     "homes_2024"
+    ],
+    [
+     "pct",
+     "dc_growth",
+     "dc_2024",
+     "dc_2020"
+    ]
+   ],
+   "tables": [
+    "eurostat_data_centre_electricity_annual",
+    "eurostat_electricity_consumption_annual"
+   ],
+   "careful": "Eurostat: data centres' electricity consumption (isoc_env_ict_nrg) and the electricity balance (nrg_cb_e), Ireland, 2020 to 2024, MWh. Share of final consumption. Eurostat counts data centres by their industry code; a centre inside another firm may be counted with that firm.",
+   "note": ""
+  },
+  {
+   "id": "q357",
+   "question": "Do European homes pay more for electricity than American homes, and which pay the most?",
+   "status": "refused",
+   "sentence": "Refused: no table of the warehouse holds what European homes pay for electricity. eurostat_household_electricity_annual holds households' consumption by end use, not price; eurostat_nonhousehold_bands_annual holds prices for businesses only; and no table holds an exchange rate to set euros against dollars.",
+   "figures": {},
+   "spec": [],
+   "tables": [
+    "eurostat_household_electricity_annual",
+    "eurostat_nonhousehold_bands_annual"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q358",
+   "question": "In how many countries does fewer than half the population have electricity?",
+   "status": "answered",
+   "sentence": "In 15 of the 215 economies the World Bank lists, fewer than half the people had electricity in the newest year held, against 52 in 2000; 14 of them are in Africa south of the Sahara. The lowest: South Sudan, 5%.",
+   "figures": {
+    "n": 215,
+    "n_under50": 15,
+    "n_under50_2000": 52,
+    "lowest": 5.4,
+    "lowest_at": "South Sudan; Sub-Saharan Africa; 2024",
+    "n_under50_subsaharan": 14,
+    "under50": [
+     "Burkina Faso",
+     "Burundi",
+     "Central African Republic",
+     "Chad",
+     "Congo, Dem. Rep.",
+     "Guinea-Bissau",
+     "Liberia",
+     "Madagascar",
+     "Malawi",
+     "Mali",
+     "Mozambique",
+     "Niger",
+     "Papua New Guinea",
+     "Sierra Leone",
+     "South Sudan"
+    ]
+   },
+   "spec": [
+    [
+     "count",
+     "n",
+     "all"
+    ],
+    [
+     "count",
+     "n_under50",
+     "under50"
+    ],
+    [
+     "count",
+     "n_under50_2000",
+     "under50_2000"
+    ],
+    [
+     "min",
+     "lowest",
+     "under50"
+    ],
+    [
+     "argmin",
+     "lowest_at",
+     "under50"
+    ]
+   ],
+   "tables": [
+    "wb_electricity_access_annual"
+   ],
+   "careful": "World Bank, World Development Indicators, access to electricity (percent of population), each economy's newest year held (mostly 2024), against 2000. Economies, not their people: no table of the warehouse holds population by country, so the number of people without electricity is not given.",
+   "note": ""
+  },
+  {
+   "id": "q359",
+   "question": "In which state does each person buy the most gasoline in a year, and the least?",
+   "status": "answered",
+   "sentence": "Alabama's: in 2025 Alabama sold 671 gallons of gasoline for each person who lives there, then Wyoming (629) and Mississippi (579); the least DC (148) and New York (268). The US 414; Texas ranked 18.",
+   "figures": {
+    "gal_AK": 274895746.0,
+    "pop_AK": 737270.0,
+    "gal_person_AK": 372.85627517734343,
+    "gal_AL": 3486123917.0,
+    "pop_AL": 5193088.0,
+    "gal_person_AL": 671.3007592014617,
+    "gal_AR": 1545681906.0,
+    "pop_AR": 3114791.0,
+    "gal_person_AR": 496.23936437468836,
+    "gal_AZ": 3036173524.0,
+    "pop_AZ": 7623818.0,
+    "gal_person_AZ": 398.24842670693346,
+    "gal_CA": 13183744712.0,
+    "pop_CA": 39355309.0,
+    "gal_person_CA": 334.9927886984701,
+    "gal_CO": 2349684982.0,
+    "pop_CO": 6012561.0,
+    "gal_person_CO": 390.79603217331186,
+    "gal_CT": 1581628574.0,
+    "pop_CT": 3688496.0,
+    "gal_person_CT": 428.8004037417961,
+    "gal_DC": 102487511.0,
+    "pop_DC": 693645.0,
+    "gal_person_DC": 147.7521080668065,
+    "gal_DE": 493784197.0,
+    "pop_DE": 1059952.0,
+    "gal_person_DE": 465.8552434449862,
+    "gal_FL": 9627686915.0,
+    "pop_FL": 23462518.0,
+    "gal_person_FL": 410.34329371638626,
+    "gal_GA": 5243239268.0,
+    "pop_GA": 11302748.0,
+    "gal_person_GA": 463.8906634032715,
+    "gal_HI": 434866495.0,
+    "pop_HI": 1432820.0,
+    "gal_person_HI": 303.5039258245977,
+    "gal_IA": 1668796024.0,
+    "pop_IA": 3238387.0,
+    "gal_person_IA": 515.3170464184793,
+    "gal_ID": 841687401.0,
+    "pop_ID": 2029733.0,
+    "gal_person_ID": 414.67887697544455,
+    "gal_IL": 4304696891.0,
+    "pop_IL": 12719141.0,
+    "gal_person_IL": 338.4424224088718,
+    "gal_IN": 3144598167.0,
+    "pop_IN": 6973333.0,
+    "gal_person_IN": 450.9462214123433,
+    "gal_KS": 1347215981.0,
+    "pop_KS": 2977220.0,
+    "gal_person_KS": 452.50803803548274,
+    "gal_KY": 2226552642.0,
+    "pop_KY": 4606864.0,
+    "gal_person_KY": 483.31199748896427,
+    "gal_LA": 2215616375.0,
+    "pop_LA": 4618189.0,
+    "gal_person_LA": 479.75870519807654,
+    "gal_MA": 2583905906.0,
+    "pop_MA": 7154084.0,
+    "gal_person_MA": 361.17913991504713,
+    "gal_MD": 2398767119.0,
+    "pop_MD": 6265347.0,
+    "gal_person_MD": 382.86261223839637,
+    "gal_ME": 682800919.0,
+    "pop_ME": 1414874.0,
+    "gal_person_ME": 482.58779156306497,
+    "gal_MI": 4490788485.0,
+    "pop_MI": 10127884.0,
+    "gal_person_MI": 443.4083649654755,
+    "gal_MN": 2567043518.0,
+    "pop_MN": 5830405.0,
+    "gal_person_MN": 440.2856264702023,
+    "gal_MO": 3426249994.0,
+    "pop_MO": 6270541.0,
+    "gal_person_MO": 546.4042088234492,
+    "gal_MS": 1709624336.0,
+    "pop_MS": 2954160.0,
+    "gal_person_MS": 578.7175833401035,
+    "gal_MT": 575486518.0,
+    "pop_MT": 1144694.0,
+    "gal_person_MT": 502.7426700934922,
+    "gal_NC": 5388746690.0,
+    "pop_NC": 11197968.0,
+    "gal_person_NC": 481.22540535925805,
+    "gal_ND": 441002696.0,
+    "pop_ND": 799358.0,
+    "gal_person_ND": 551.6961061251654,
+    "gal_NE": 933504606.0,
+    "pop_NE": 2018006.0,
+    "gal_person_NE": 462.58762659774055,
+    "gal_NH": 717611800.0,
+    "pop_NH": 1415342.0,
+    "gal_person_NH": 507.0236027758662,
+    "gal_NJ": 3873488654.0,
+    "pop_NJ": 9548215.0,
+    "gal_person_NJ": 405.6767316194702,
+    "gal_NM": 983026806.0,
+    "pop_NM": 2125498.0,
+    "gal_person_NM": 462.49246341328006,
+    "gal_NV": 1199356294.0,
+    "pop_NV": 3282188.0,
+    "gal_person_NV": 365.4136490658061,
+    "gal_NY": 5358330606.0,
+    "pop_NY": 20002427.0,
+    "gal_person_NY": 267.88402257386065,
+    "gal_OH": 4916867549.0,
+    "pop_OH": 11900510.0,
+    "gal_person_OH": 413.16443992736447,
+    "gal_OK": 1984871928.0,
+    "pop_OK": 4123288.0,
+    "gal_person_OK": 481.38086109920044,
+    "gal_OR": 1490198983.0,
+    "pop_OR": 4273586.0,
+    "gal_person_OR": 348.699893485237,
+    "gal_PA": 4575695292.0,
+    "pop_PA": 13059432.0,
+    "gal_person_PA": 350.37475534923726,
+    "gal_RI": 370983579.0,
+    "pop_RI": 1114521.0,
+    "gal_person_RI": 332.8636957042532,
+    "gal_SC": 2876297345.0,
+    "pop_SC": 5570274.0,
+    "gal_person_SC": 516.3655046412439,
+    "gal_SD": 504049892.0,
+    "pop_SD": 935094.0,
+    "gal_person_SD": 539.0366016678537,
+    "gal_TN": 3514608469.0,
+    "pop_TN": 7315076.0,
+    "gal_person_TN": 480.46096431534,
+    "gal_TX": 15121194159.0,
+    "pop_TX": 31709821.0,
+    "gal_person_TX": 476.8615426432082,
+    "gal_UT": 1360733594.0,
+    "pop_UT": 3538904.0,
+    "gal_person_UT": 384.5070660294826,
+    "gal_VA": 3730344191.0,
+    "pop_VA": 8880107.0,
+    "gal_person_VA": 420.0787435331579,
+    "gal_VT": 287141359.0,
+    "pop_VT": 644663.0,
+    "gal_person_VT": 445.41312127421617,
+    "gal_WA": 2166706017.0,
+    "pop_WA": 8001020.0,
+    "gal_person_WA": 270.8037246501071,
+    "gal_WI": 2818428081.0,
+    "pop_WI": 5972787.0,
+    "gal_person_WI": 471.8782171539015,
+    "gal_WV": 824430093.0,
+    "pop_WV": 1766147.0,
+    "gal_person_WV": 466.79585164768275,
+    "gal_WY": 370518251.0,
+    "pop_WY": 588753.0,
+    "gal_person_WY": 629.3271558701188,
+    "gal_us": 141351964957.0,
+    "pop_us": 341784857.0,
+    "gal_person_us": 413.57000482031305,
+    "rank": "AL,WY,MS,ND,MO,SD,SC,IA,NH,MT,AR,KY,ME,OK,NC,TN,LA,TX,WI,WV,DE,GA,NE,NM,KS,IN,VT,MI,MN,CT,VA,ID,OH,FL,NJ,AZ,CO,UT,MD,AK,NV,MA,PA,OR,IL,CA,RI,HI,WA,NY,DC",
+    "n_states": 51,
+    "tx_rank": 18,
+    "missing": ""
+   },
+   "spec": [
+    [
+     "sum",
+     "gal_AK",
+     "g_AK"
+    ],
+    [
+     "sum",
+     "pop_AK",
+     "p_AK"
+    ],
+    [
+     "ratio",
+     "gal_person_AK",
+     "gal_AK",
+     "pop_AK"
+    ],
+    [
+     "sum",
+     "gal_AL",
+     "g_AL"
+    ],
+    [
+     "sum",
+     "pop_AL",
+     "p_AL"
+    ],
+    [
+     "ratio",
+     "gal_person_AL",
+     "gal_AL",
+     "pop_AL"
+    ],
+    [
+     "sum",
+     "gal_AR",
+     "g_AR"
+    ],
+    [
+     "sum",
+     "pop_AR",
+     "p_AR"
+    ],
+    [
+     "ratio",
+     "gal_person_AR",
+     "gal_AR",
+     "pop_AR"
+    ],
+    [
+     "sum",
+     "gal_AZ",
+     "g_AZ"
+    ],
+    [
+     "sum",
+     "pop_AZ",
+     "p_AZ"
+    ],
+    [
+     "ratio",
+     "gal_person_AZ",
+     "gal_AZ",
+     "pop_AZ"
+    ],
+    [
+     "sum",
+     "gal_CA",
+     "g_CA"
+    ],
+    [
+     "sum",
+     "pop_CA",
+     "p_CA"
+    ],
+    [
+     "ratio",
+     "gal_person_CA",
+     "gal_CA",
+     "pop_CA"
+    ],
+    [
+     "sum",
+     "gal_CO",
+     "g_CO"
+    ],
+    [
+     "sum",
+     "pop_CO",
+     "p_CO"
+    ],
+    [
+     "ratio",
+     "gal_person_CO",
+     "gal_CO",
+     "pop_CO"
+    ],
+    [
+     "sum",
+     "gal_CT",
+     "g_CT"
+    ],
+    [
+     "sum",
+     "pop_CT",
+     "p_CT"
+    ],
+    [
+     "ratio",
+     "gal_person_CT",
+     "gal_CT",
+     "pop_CT"
+    ],
+    [
+     "sum",
+     "gal_DC",
+     "g_DC"
+    ],
+    [
+     "sum",
+     "pop_DC",
+     "p_DC"
+    ],
+    [
+     "ratio",
+     "gal_person_DC",
+     "gal_DC",
+     "pop_DC"
+    ],
+    [
+     "sum",
+     "gal_DE",
+     "g_DE"
+    ],
+    [
+     "sum",
+     "pop_DE",
+     "p_DE"
+    ],
+    [
+     "ratio",
+     "gal_person_DE",
+     "gal_DE",
+     "pop_DE"
+    ],
+    [
+     "sum",
+     "gal_FL",
+     "g_FL"
+    ],
+    [
+     "sum",
+     "pop_FL",
+     "p_FL"
+    ],
+    [
+     "ratio",
+     "gal_person_FL",
+     "gal_FL",
+     "pop_FL"
+    ],
+    [
+     "sum",
+     "gal_GA",
+     "g_GA"
+    ],
+    [
+     "sum",
+     "pop_GA",
+     "p_GA"
+    ],
+    [
+     "ratio",
+     "gal_person_GA",
+     "gal_GA",
+     "pop_GA"
+    ],
+    [
+     "sum",
+     "gal_HI",
+     "g_HI"
+    ],
+    [
+     "sum",
+     "pop_HI",
+     "p_HI"
+    ],
+    [
+     "ratio",
+     "gal_person_HI",
+     "gal_HI",
+     "pop_HI"
+    ],
+    [
+     "sum",
+     "gal_IA",
+     "g_IA"
+    ],
+    [
+     "sum",
+     "pop_IA",
+     "p_IA"
+    ],
+    [
+     "ratio",
+     "gal_person_IA",
+     "gal_IA",
+     "pop_IA"
+    ],
+    [
+     "sum",
+     "gal_ID",
+     "g_ID"
+    ],
+    [
+     "sum",
+     "pop_ID",
+     "p_ID"
+    ],
+    [
+     "ratio",
+     "gal_person_ID",
+     "gal_ID",
+     "pop_ID"
+    ],
+    [
+     "sum",
+     "gal_IL",
+     "g_IL"
+    ],
+    [
+     "sum",
+     "pop_IL",
+     "p_IL"
+    ],
+    [
+     "ratio",
+     "gal_person_IL",
+     "gal_IL",
+     "pop_IL"
+    ],
+    [
+     "sum",
+     "gal_IN",
+     "g_IN"
+    ],
+    [
+     "sum",
+     "pop_IN",
+     "p_IN"
+    ],
+    [
+     "ratio",
+     "gal_person_IN",
+     "gal_IN",
+     "pop_IN"
+    ],
+    [
+     "sum",
+     "gal_KS",
+     "g_KS"
+    ],
+    [
+     "sum",
+     "pop_KS",
+     "p_KS"
+    ],
+    [
+     "ratio",
+     "gal_person_KS",
+     "gal_KS",
+     "pop_KS"
+    ],
+    [
+     "sum",
+     "gal_KY",
+     "g_KY"
+    ],
+    [
+     "sum",
+     "pop_KY",
+     "p_KY"
+    ],
+    [
+     "ratio",
+     "gal_person_KY",
+     "gal_KY",
+     "pop_KY"
+    ],
+    [
+     "sum",
+     "gal_LA",
+     "g_LA"
+    ],
+    [
+     "sum",
+     "pop_LA",
+     "p_LA"
+    ],
+    [
+     "ratio",
+     "gal_person_LA",
+     "gal_LA",
+     "pop_LA"
+    ],
+    [
+     "sum",
+     "gal_MA",
+     "g_MA"
+    ],
+    [
+     "sum",
+     "pop_MA",
+     "p_MA"
+    ],
+    [
+     "ratio",
+     "gal_person_MA",
+     "gal_MA",
+     "pop_MA"
+    ],
+    [
+     "sum",
+     "gal_MD",
+     "g_MD"
+    ],
+    [
+     "sum",
+     "pop_MD",
+     "p_MD"
+    ],
+    [
+     "ratio",
+     "gal_person_MD",
+     "gal_MD",
+     "pop_MD"
+    ],
+    [
+     "sum",
+     "gal_ME",
+     "g_ME"
+    ],
+    [
+     "sum",
+     "pop_ME",
+     "p_ME"
+    ],
+    [
+     "ratio",
+     "gal_person_ME",
+     "gal_ME",
+     "pop_ME"
+    ],
+    [
+     "sum",
+     "gal_MI",
+     "g_MI"
+    ],
+    [
+     "sum",
+     "pop_MI",
+     "p_MI"
+    ],
+    [
+     "ratio",
+     "gal_person_MI",
+     "gal_MI",
+     "pop_MI"
+    ],
+    [
+     "sum",
+     "gal_MN",
+     "g_MN"
+    ],
+    [
+     "sum",
+     "pop_MN",
+     "p_MN"
+    ],
+    [
+     "ratio",
+     "gal_person_MN",
+     "gal_MN",
+     "pop_MN"
+    ],
+    [
+     "sum",
+     "gal_MO",
+     "g_MO"
+    ],
+    [
+     "sum",
+     "pop_MO",
+     "p_MO"
+    ],
+    [
+     "ratio",
+     "gal_person_MO",
+     "gal_MO",
+     "pop_MO"
+    ],
+    [
+     "sum",
+     "gal_MS",
+     "g_MS"
+    ],
+    [
+     "sum",
+     "pop_MS",
+     "p_MS"
+    ],
+    [
+     "ratio",
+     "gal_person_MS",
+     "gal_MS",
+     "pop_MS"
+    ],
+    [
+     "sum",
+     "gal_MT",
+     "g_MT"
+    ],
+    [
+     "sum",
+     "pop_MT",
+     "p_MT"
+    ],
+    [
+     "ratio",
+     "gal_person_MT",
+     "gal_MT",
+     "pop_MT"
+    ],
+    [
+     "sum",
+     "gal_NC",
+     "g_NC"
+    ],
+    [
+     "sum",
+     "pop_NC",
+     "p_NC"
+    ],
+    [
+     "ratio",
+     "gal_person_NC",
+     "gal_NC",
+     "pop_NC"
+    ],
+    [
+     "sum",
+     "gal_ND",
+     "g_ND"
+    ],
+    [
+     "sum",
+     "pop_ND",
+     "p_ND"
+    ],
+    [
+     "ratio",
+     "gal_person_ND",
+     "gal_ND",
+     "pop_ND"
+    ],
+    [
+     "sum",
+     "gal_NE",
+     "g_NE"
+    ],
+    [
+     "sum",
+     "pop_NE",
+     "p_NE"
+    ],
+    [
+     "ratio",
+     "gal_person_NE",
+     "gal_NE",
+     "pop_NE"
+    ],
+    [
+     "sum",
+     "gal_NH",
+     "g_NH"
+    ],
+    [
+     "sum",
+     "pop_NH",
+     "p_NH"
+    ],
+    [
+     "ratio",
+     "gal_person_NH",
+     "gal_NH",
+     "pop_NH"
+    ],
+    [
+     "sum",
+     "gal_NJ",
+     "g_NJ"
+    ],
+    [
+     "sum",
+     "pop_NJ",
+     "p_NJ"
+    ],
+    [
+     "ratio",
+     "gal_person_NJ",
+     "gal_NJ",
+     "pop_NJ"
+    ],
+    [
+     "sum",
+     "gal_NM",
+     "g_NM"
+    ],
+    [
+     "sum",
+     "pop_NM",
+     "p_NM"
+    ],
+    [
+     "ratio",
+     "gal_person_NM",
+     "gal_NM",
+     "pop_NM"
+    ],
+    [
+     "sum",
+     "gal_NV",
+     "g_NV"
+    ],
+    [
+     "sum",
+     "pop_NV",
+     "p_NV"
+    ],
+    [
+     "ratio",
+     "gal_person_NV",
+     "gal_NV",
+     "pop_NV"
+    ],
+    [
+     "sum",
+     "gal_NY",
+     "g_NY"
+    ],
+    [
+     "sum",
+     "pop_NY",
+     "p_NY"
+    ],
+    [
+     "ratio",
+     "gal_person_NY",
+     "gal_NY",
+     "pop_NY"
+    ],
+    [
+     "sum",
+     "gal_OH",
+     "g_OH"
+    ],
+    [
+     "sum",
+     "pop_OH",
+     "p_OH"
+    ],
+    [
+     "ratio",
+     "gal_person_OH",
+     "gal_OH",
+     "pop_OH"
+    ],
+    [
+     "sum",
+     "gal_OK",
+     "g_OK"
+    ],
+    [
+     "sum",
+     "pop_OK",
+     "p_OK"
+    ],
+    [
+     "ratio",
+     "gal_person_OK",
+     "gal_OK",
+     "pop_OK"
+    ],
+    [
+     "sum",
+     "gal_OR",
+     "g_OR"
+    ],
+    [
+     "sum",
+     "pop_OR",
+     "p_OR"
+    ],
+    [
+     "ratio",
+     "gal_person_OR",
+     "gal_OR",
+     "pop_OR"
+    ],
+    [
+     "sum",
+     "gal_PA",
+     "g_PA"
+    ],
+    [
+     "sum",
+     "pop_PA",
+     "p_PA"
+    ],
+    [
+     "ratio",
+     "gal_person_PA",
+     "gal_PA",
+     "pop_PA"
+    ],
+    [
+     "sum",
+     "gal_RI",
+     "g_RI"
+    ],
+    [
+     "sum",
+     "pop_RI",
+     "p_RI"
+    ],
+    [
+     "ratio",
+     "gal_person_RI",
+     "gal_RI",
+     "pop_RI"
+    ],
+    [
+     "sum",
+     "gal_SC",
+     "g_SC"
+    ],
+    [
+     "sum",
+     "pop_SC",
+     "p_SC"
+    ],
+    [
+     "ratio",
+     "gal_person_SC",
+     "gal_SC",
+     "pop_SC"
+    ],
+    [
+     "sum",
+     "gal_SD",
+     "g_SD"
+    ],
+    [
+     "sum",
+     "pop_SD",
+     "p_SD"
+    ],
+    [
+     "ratio",
+     "gal_person_SD",
+     "gal_SD",
+     "pop_SD"
+    ],
+    [
+     "sum",
+     "gal_TN",
+     "g_TN"
+    ],
+    [
+     "sum",
+     "pop_TN",
+     "p_TN"
+    ],
+    [
+     "ratio",
+     "gal_person_TN",
+     "gal_TN",
+     "pop_TN"
+    ],
+    [
+     "sum",
+     "gal_TX",
+     "g_TX"
+    ],
+    [
+     "sum",
+     "pop_TX",
+     "p_TX"
+    ],
+    [
+     "ratio",
+     "gal_person_TX",
+     "gal_TX",
+     "pop_TX"
+    ],
+    [
+     "sum",
+     "gal_UT",
+     "g_UT"
+    ],
+    [
+     "sum",
+     "pop_UT",
+     "p_UT"
+    ],
+    [
+     "ratio",
+     "gal_person_UT",
+     "gal_UT",
+     "pop_UT"
+    ],
+    [
+     "sum",
+     "gal_VA",
+     "g_VA"
+    ],
+    [
+     "sum",
+     "pop_VA",
+     "p_VA"
+    ],
+    [
+     "ratio",
+     "gal_person_VA",
+     "gal_VA",
+     "pop_VA"
+    ],
+    [
+     "sum",
+     "gal_VT",
+     "g_VT"
+    ],
+    [
+     "sum",
+     "pop_VT",
+     "p_VT"
+    ],
+    [
+     "ratio",
+     "gal_person_VT",
+     "gal_VT",
+     "pop_VT"
+    ],
+    [
+     "sum",
+     "gal_WA",
+     "g_WA"
+    ],
+    [
+     "sum",
+     "pop_WA",
+     "p_WA"
+    ],
+    [
+     "ratio",
+     "gal_person_WA",
+     "gal_WA",
+     "pop_WA"
+    ],
+    [
+     "sum",
+     "gal_WI",
+     "g_WI"
+    ],
+    [
+     "sum",
+     "pop_WI",
+     "p_WI"
+    ],
+    [
+     "ratio",
+     "gal_person_WI",
+     "gal_WI",
+     "pop_WI"
+    ],
+    [
+     "sum",
+     "gal_WV",
+     "g_WV"
+    ],
+    [
+     "sum",
+     "pop_WV",
+     "p_WV"
+    ],
+    [
+     "ratio",
+     "gal_person_WV",
+     "gal_WV",
+     "pop_WV"
+    ],
+    [
+     "sum",
+     "gal_WY",
+     "g_WY"
+    ],
+    [
+     "sum",
+     "pop_WY",
+     "p_WY"
+    ],
+    [
+     "ratio",
+     "gal_person_WY",
+     "gal_WY",
+     "pop_WY"
+    ],
+    [
+     "sum",
+     "gal_us",
+     "g_us"
+    ],
+    [
+     "sum",
+     "pop_us",
+     "p_us"
+    ],
+    [
+     "ratio",
+     "gal_person_us",
+     "gal_us",
+     "pop_us"
+    ]
+   ],
+   "tables": [
+    "fhwa_motor_fuel_monthly",
+    "census_county_population"
+   ],
+   "careful": "FHWA monthly motor fuel: gallons of gasoline each state reports taxed, 2025, over the Census Bureau's population estimate of 1 July 2025 (its counties summed). Taxed where sold: travellers and trucks passing through count in the state where they fill up. States with every month of the year reported only.",
+   "note": ""
+  },
+  {
+   "id": "q360",
+   "question": "How much of the energy America's city buses use is electricity?",
+   "status": "answered",
+   "sentence": "A small part: in 2025 the buses of 176 of the 415 transit agencies reporting used battery electricity, 94 thousand MWh in all, while the buses burned 281 million gallons of diesel and 190 million gallon equivalents of natural gas. The share of all the energy is refused: no table holds a gallon's energy.",
+   "figures": {
+    "diesel": 280684755.0,
+    "n_diesel": 353,
+    "biodiesel": 15237443.0,
+    "n_biodiesel": 134,
+    "gasoline": 7914372.0,
+    "n_gasoline": 197,
+    "cng_gal_equivalent": 190152251.0,
+    "n_cng_gal_equivalent": 139,
+    "electric_battery": 93834.289,
+    "n_electric_battery": 190,
+    "hydrogen": 569.874,
+    "n_hydrogen": 17,
+    "agencies_with_battery": 176,
+    "agencies": 415,
+    "year": "2025",
+    "refused_part": "the share of energy"
+   },
+   "spec": [
+    [
+     "sum",
+     "diesel",
+     "diesel"
+    ],
+    [
+     "count",
+     "n_diesel",
+     "diesel"
+    ],
+    [
+     "sum",
+     "biodiesel",
+     "biodiesel"
+    ],
+    [
+     "count",
+     "n_biodiesel",
+     "biodiesel"
+    ],
+    [
+     "sum",
+     "gasoline",
+     "gasoline"
+    ],
+    [
+     "count",
+     "n_gasoline",
+     "gasoline"
+    ],
+    [
+     "sum",
+     "cng_gal_equivalent",
+     "cng_gal_equivalent"
+    ],
+    [
+     "count",
+     "n_cng_gal_equivalent",
+     "cng_gal_equivalent"
+    ],
+    [
+     "sum",
+     "electric_battery",
+     "electric_battery"
+    ],
+    [
+     "count",
+     "n_electric_battery",
+     "electric_battery"
+    ],
+    [
+     "sum",
+     "hydrogen",
+     "hydrogen"
+    ],
+    [
+     "count",
+     "n_hydrogen",
+     "hydrogen"
+    ]
+   ],
+   "tables": [
+    "ntd_transit_energy_annual"
+   ],
+   "careful": "FTA, National Transit Database, report year 2025: fuel and energy each agency's buses (mode MB) used: diesel, biodiesel and gasoline in gallons, CNG in gallon equivalents, battery electricity in MWh. Refused in part: no table of the warehouse holds the energy in a gallon of diesel, so the electricity's share of all the energy is not computed here; the gallons and MWh are given apart. Full reporters only, mostly the larger agencies.",
+   "note": ""
+  }
+ ]
+}

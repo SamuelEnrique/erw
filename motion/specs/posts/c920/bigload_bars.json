@@ -1,0 +1,82 @@
+{
+ "id": "bigload_bars",
+ "kind": "bars",
+ "title": "Power asked for by big new users on ERCOT's Texas grid, against its highest hour since 2015, and what they draw",
+ "titleLines": 3,
+ "source": "Source: ERCOT (Large Load Interconnection Status Updates; hourly load) via ERW (ercot_large_load_status, ercot_zone_load_hourly). New requests from the March 2026 report; large loads approved to switch on, and their combined peak drawn at one moment, 19 June 2026; ERCOT's highest hour since 2015, 22 July 2026.",
+ "rows": [
+  {
+   "label": "Requested, March 2026",
+   "value": 140.0,
+   "display": "140 GW",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "New requests, March 2026 report"
+  },
+  {
+   "label": "Highest hour, July 2026",
+   "value": 91.134,
+   "display": "91.1 GW",
+   "tone": "mark",
+   "tick": true,
+   "name": "ERCOT's highest hour since 2015"
+  },
+  {
+   "label": "Approved, June 2026",
+   "value": 8.927,
+   "display": "8.9 GW",
+   "tone": "ink",
+   "tick": true,
+   "name": "Large loads approved to switch on"
+  },
+  {
+   "label": "Drawn at once",
+   "value": 3.675,
+   "display": "3.7 GW",
+   "tone": "ink",
+   "tick": true,
+   "name": "What they drew at one moment"
+  }
+ ],
+ "yMax": 150,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 50,
+   "label": "50"
+  },
+  {
+   "v": 100,
+   "label": "100 GW"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "of power:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q391",
+  "mw": {
+   "requested": 140000.0,
+   "highest_hour_since_2015": 91133.727696,
+   "approved": 8927.0,
+   "drawn_at_once": 3675.0
+  }
+ },
+ "frames": 300
+}

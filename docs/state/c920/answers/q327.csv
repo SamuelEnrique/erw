@@ -1,0 +1,1441 @@
+# Chain 920, q327: How many times a year does the average customer's power go out, state by state?
+# Built by docs/state/c920/answers/build_s.py, 2026-12-16T03:58:38Z
+# Careful: EIA-861 reliability, 2025, the IEEE standard: SAIFI, the number of sustained outages (more than five minutes) the average customer had in the year, major event days included. Each utility's service in a state is weighted by its customers; utilities that do not report by the IEEE standard are not in it. All customers, not homes alone.
+# eia861_utility_reliability: Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)
+# eia861_utility_reliability: Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_utility_reliability: File holds 90705 rows, 2015-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 90705 rows: 90705 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia861_utility_reliability,eia861_reliability:10000:KS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.019,saifi_KS,Evergy Metro
+eia861_utility_reliability,eia861_reliability:10000:KS,ieee_customers,2025-01-01T00:00:00Z,288273.0,cust_KS,Evergy Metro
+eia861_utility_reliability,eia861_reliability:10000:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.503,saifi_MO,Evergy Metro
+eia861_utility_reliability,eia861_reliability:10000:MO,ieee_customers,2025-01-01T00:00:00Z,313505.0,cust_MO,Evergy Metro
+eia861_utility_reliability,eia861_reliability:10005:KS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.389,saifi_KS,"Evergy Kansas South, Inc"
+eia861_utility_reliability,eia861_reliability:10005:KS,ieee_customers,2025-01-01T00:00:00Z,348043.0,cust_KS,"Evergy Kansas South, Inc"
+eia861_utility_reliability,eia861_reliability:10056:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.156,saifi_WI,City of Kaukauna (WI)
+eia861_utility_reliability,eia861_reliability:10056:WI,ieee_customers,2025-01-01T00:00:00Z,17205.0,cust_WI,City of Kaukauna (WI)
+eia861_utility_reliability,eia861_reliability:10071:HI,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.45,saifi_HI,Kauai Island Utility Cooperative
+eia861_utility_reliability,eia861_reliability:10071:HI,ieee_customers,2025-01-01T00:00:00Z,35470.0,cust_HI,Kauai Island Utility Cooperative
+eia861_utility_reliability,eia861_reliability:1009:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.184,saifi_MN,City of Austin - (MN)
+eia861_utility_reliability,eia861_reliability:1009:MN,ieee_customers,2025-01-01T00:00:00Z,11853.0,cust_MN,City of Austin - (MN)
+eia861_utility_reliability,eia861_reliability:1015:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.29,saifi_TX,Austin Energy
+eia861_utility_reliability,eia861_reliability:1015:TX,ieee_customers,2025-01-01T00:00:00Z,575518.0,cust_TX,Austin Energy
+eia861_utility_reliability,eia861_reliability:10170:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.56,saifi_OK,"Kiamichi Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:10170:OK,ieee_customers,2025-01-01T00:00:00Z,23168.0,cust_OK,"Kiamichi Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:10171:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.137,saifi_KY,Kentucky Utilities Co
+eia861_utility_reliability,eia861_reliability:10171:KY,ieee_customers,2025-01-01T00:00:00Z,559439.0,cust_KY,Kentucky Utilities Co
+eia861_utility_reliability,eia861_reliability:10171:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.897,saifi_VA,Kentucky Utilities Co
+eia861_utility_reliability,eia861_reliability:10171:VA,ieee_customers,2025-01-01T00:00:00Z,29437.0,cust_VA,Kentucky Utilities Co
+eia861_utility_reliability,eia861_reliability:10226:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.5,saifi_FL,"Utility Board of the City of Key West, F"
+eia861_utility_reliability,eia861_reliability:10226:FL,ieee_customers,2025-01-01T00:00:00Z,32069.0,cust_FL,"Utility Board of the City of Key West, F"
+eia861_utility_reliability,eia861_reliability:10331:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.132,saifi_TN,Kingsport Power Co
+eia861_utility_reliability,eia861_reliability:10331:TN,ieee_customers,2025-01-01T00:00:00Z,49690.0,cust_TN,Kingsport Power Co
+eia861_utility_reliability,eia861_reliability:10345:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.482,saifi_NC,City of Kinston - (NC)
+eia861_utility_reliability,eia861_reliability:10345:NC,ieee_customers,2025-01-01T00:00:00Z,12037.0,cust_NC,City of Kinston - (NC)
+eia861_utility_reliability,eia861_reliability:10370:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.0,saifi_MO,City of Kirkwood - (MO)
+eia861_utility_reliability,eia861_reliability:10370:MO,ieee_customers,2025-01-01T00:00:00Z,10325.0,cust_MO,City of Kirkwood - (MO)
+eia861_utility_reliability,eia861_reliability:10378:NM,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.33,saifi_NM,"Kit Carson Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:10378:NM,ieee_customers,2025-01-01T00:00:00Z,31125.0,cust_NM,"Kit Carson Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:10421:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.26,saifi_TN,Knoxville Utilities Board
+eia861_utility_reliability,eia861_reliability:10421:TN,ieee_customers,2025-01-01T00:00:00Z,225030.0,cust_TN,Knoxville Utilities Board
+eia861_utility_reliability,eia861_reliability:10448:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.98,saifi_IN,Kosciusko County Rural E M C
+eia861_utility_reliability,eia861_reliability:10448:IN,ieee_customers,2025-01-01T00:00:00Z,18846.0,cust_IN,Kosciusko County Rural E M C
+eia861_utility_reliability,eia861_reliability:10454:ID,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.35,saifi_ID,Kootenai Electric Cooperative
+eia861_utility_reliability,eia861_reliability:10454:ID,ieee_customers,2025-01-01T00:00:00Z,35029.0,cust_ID,Kootenai Electric Cooperative
+eia861_utility_reliability,eia861_reliability:10539:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.703,saifi_CO,"La Plata Electric Assn, Inc"
+eia861_utility_reliability,eia861_reliability:10539:CO,ieee_customers,2025-01-01T00:00:00Z,47128.0,cust_CO,"La Plata Electric Assn, Inc"
+eia861_utility_reliability,eia861_reliability:10579:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.11,saifi_TN,City of LaFollette
+eia861_utility_reliability,eia861_reliability:10579:TN,ieee_customers,2025-01-01T00:00:00Z,23287.0,cust_TN,City of LaFollette
+eia861_utility_reliability,eia861_reliability:10599:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.502,saifi_OK,"Lake Region Electric Coop, Inc - (OK)"
+eia861_utility_reliability,eia861_reliability:10599:OK,ieee_customers,2025-01-01T00:00:00Z,26736.0,cust_OK,"Lake Region Electric Coop, Inc - (OK)"
+eia861_utility_reliability,eia861_reliability:10603:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.07,saifi_MO,"Laclede Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:10603:MO,ieee_customers,2025-01-01T00:00:00Z,39269.0,cust_MO,"Laclede Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:10618:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.55,saifi_MN,Lake Region Electric Cooperative - (MN)
+eia861_utility_reliability,eia861_reliability:10618:MN,ieee_customers,2025-01-01T00:00:00Z,30079.0,cust_MN,Lake Region Electric Cooperative - (MN)
+eia861_utility_reliability,eia861_reliability:10624:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.59,saifi_GA,Southern Rivers Energy
+eia861_utility_reliability,eia861_reliability:10624:GA,ieee_customers,2025-01-01T00:00:00Z,21757.0,cust_GA,Southern Rivers Energy
+eia861_utility_reliability,eia861_reliability:10668:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.57,saifi_OH,Licking Rural Electric Inc
+eia861_utility_reliability,eia861_reliability:10668:OH,ieee_customers,2025-01-01T00:00:00Z,27801.0,cust_OH,Licking Rural Electric Inc
+eia861_utility_reliability,eia861_reliability:10697:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.32,saifi_MN,Lake Country Power
+eia861_utility_reliability,eia861_reliability:10697:MN,ieee_customers,2025-01-01T00:00:00Z,51603.0,cust_MN,Lake Country Power
+eia861_utility_reliability,eia861_reliability:10768:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.79,saifi_SC,"Laurens Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:10768:SC,ieee_customers,2025-01-01T00:00:00Z,64821.0,cust_SC,"Laurens Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:10879:UT,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.449,saifi_UT,Lehi City Corporation
+eia861_utility_reliability,eia861_reliability:10879:UT,ieee_customers,2025-01-01T00:00:00Z,31153.0,cust_UT,Lehi City Corporation
+eia861_utility_reliability,eia861_reliability:108:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.873,saifi_WI,Adams-Columbia Electric Coop
+eia861_utility_reliability,eia861_reliability:108:WI,ieee_customers,2025-01-01T00:00:00Z,39954.0,cust_WI,Adams-Columbia Electric Coop
+eia861_utility_reliability,eia861_reliability:10944:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.688,saifi_WA,PUD No 1 of Lewis County - (WA)
+eia861_utility_reliability,eia861_reliability:10944:WA,ieee_customers,2025-01-01T00:00:00Z,36079.0,cust_WA,PUD No 1 of Lewis County - (WA)
+eia861_utility_reliability,eia861_reliability:10960:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.945,saifi_TN,City of Lewisburg - (TN)
+eia861_utility_reliability,eia861_reliability:10960:TN,ieee_customers,2025-01-01T00:00:00Z,6787.0,cust_TN,City of Lewisburg - (TN)
+eia861_utility_reliability,eia861_reliability:11018:NE,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.74,saifi_NE,Lincoln Electric System
+eia861_utility_reliability,eia861_reliability:11018:NE,ieee_customers,2025-01-01T00:00:00Z,154489.0,cust_NE,Lincoln Electric System
+eia861_utility_reliability,eia861_reliability:11053:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.766,saifi_IA,Corridor Energy Cooperative
+eia861_utility_reliability,eia861_reliability:11053:IA,ieee_customers,2025-01-01T00:00:00Z,32966.0,cust_IA,Corridor Energy Cooperative
+eia861_utility_reliability,eia861_reliability:11124:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.53,saifi_CA,City of Lodi - (CA)
+eia861_utility_reliability,eia861_reliability:11124:CA,ieee_customers,2025-01-01T00:00:00Z,26346.0,cust_CA,City of Lodi - (CA)
+eia861_utility_reliability,eia861_reliability:11135:UT,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.449,saifi_UT,City of Logan - (UT)
+eia861_utility_reliability,eia861_reliability:11135:UT,ieee_customers,2025-01-01T00:00:00Z,22012.0,cust_UT,City of Logan - (UT)
+eia861_utility_reliability,eia861_reliability:11187:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.564,saifi_CO,City of Longmont
+eia861_utility_reliability,eia861_reliability:11187:CO,ieee_customers,2025-01-01T00:00:00Z,49400.0,cust_CO,City of Longmont
+eia861_utility_reliability,eia861_reliability:11204:NM,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.8,saifi_NM,Los Alamos County - (NM)
+eia861_utility_reliability,eia861_reliability:11204:NM,ieee_customers,2025-01-01T00:00:00Z,9045.0,cust_NM,Los Alamos County - (NM)
+eia861_utility_reliability,eia861_reliability:11208:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.78,saifi_CA,Los Angeles Department of Water & Power
+eia861_utility_reliability,eia861_reliability:11208:CA,ieee_customers,2025-01-01T00:00:00Z,1571400.0,cust_CA,Los Angeles Department of Water & Power
+eia861_utility_reliability,eia861_reliability:11241:LA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.835,saifi_LA,Entergy Louisiana LLC
+eia861_utility_reliability,eia861_reliability:11241:LA,ieee_customers,2025-01-01T00:00:00Z,1129260.0,cust_LA,Entergy Louisiana LLC
+eia861_utility_reliability,eia861_reliability:11249:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.18,saifi_KY,Louisville Gas & Electric Co
+eia861_utility_reliability,eia861_reliability:11249:KY,ieee_customers,2025-01-01T00:00:00Z,448013.0,cust_KY,Louisville Gas & Electric Co
+eia861_utility_reliability,eia861_reliability:11256:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.34,saifi_CO,City of Loveland - (CO)
+eia861_utility_reliability,eia861_reliability:11256:CO,ieee_customers,2025-01-01T00:00:00Z,42408.0,cust_CO,City of Loveland - (CO)
+eia861_utility_reliability,eia861_reliability:11291:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.726,saifi_NC,Lumbee River Elec Member Corp
+eia861_utility_reliability,eia861_reliability:11291:NC,ieee_customers,2025-01-01T00:00:00Z,67781.0,cust_NC,Lumbee River Elec Member Corp
+eia861_utility_reliability,eia861_reliability:11292:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.703,saifi_TX,City of Lubbock - (TX)
+eia861_utility_reliability,eia861_reliability:11292:TX,ieee_customers,2025-01-01T00:00:00Z,110000.0,cust_TX,City of Lubbock - (TX)
+eia861_utility_reliability,eia861_reliability:11355:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.0,saifi_SC,"Lynches River Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:11355:SC,ieee_customers,2025-01-01T00:00:00Z,22629.0,cust_SC,"Lynches River Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:11479:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.392,saifi_WI,Madison Gas & Electric Co
+eia861_utility_reliability,eia861_reliability:11479:WI,ieee_customers,2025-01-01T00:00:00Z,170341.0,cust_WI,Madison Gas & Electric Co
+eia861_utility_reliability,eia861_reliability:1149:AL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.503,saifi_AL,Baldwin County El Member Corp
+eia861_utility_reliability,eia861_reliability:1149:AL,ieee_customers,2025-01-01T00:00:00Z,92539.0,cust_AL,Baldwin County El Member Corp
+eia861_utility_reliability,eia861_reliability:11560:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.297,saifi_VA,City of Manassas - (VA)
+eia861_utility_reliability,eia861_reliability:11560:VA,ieee_customers,2025-01-01T00:00:00Z,17185.0,cust_VA,City of Manassas - (VA)
+eia861_utility_reliability,eia861_reliability:11571:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.49,saifi_WI,Manitowoc Public Utilities
+eia861_utility_reliability,eia861_reliability:11571:WI,ieee_customers,2025-01-01T00:00:00Z,18328.0,cust_WI,Manitowoc Public Utilities
+eia861_utility_reliability,eia861_reliability:11586:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.072,saifi_MA,Town of Mansfield - (MA)
+eia861_utility_reliability,eia861_reliability:11586:MA,ieee_customers,2025-01-01T00:00:00Z,10555.0,cust_MA,Town of Mansfield - (MA)
+eia861_utility_reliability,eia861_reliability:11646:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.297,saifi_GA,City of Marietta - (GA)
+eia861_utility_reliability,eia861_reliability:11646:GA,ieee_customers,2025-01-01T00:00:00Z,42732.0,cust_GA,City of Marietta - (GA)
+eia861_utility_reliability,eia861_reliability:1167:MD,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.869,saifi_MD,Baltimore Gas & Electric Co
+eia861_utility_reliability,eia861_reliability:1167:MD,ieee_customers,2025-01-01T00:00:00Z,1345150.0,cust_MD,Baltimore Gas & Electric Co
+eia861_utility_reliability,eia861_reliability:11701:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.056,saifi_MI,City of Marquette - (MI)
+eia861_utility_reliability,eia861_reliability:11701:MI,ieee_customers,2025-01-01T00:00:00Z,17174.0,cust_MI,City of Marquette - (MI)
+eia861_utility_reliability,eia861_reliability:11731:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.16,saifi_MN,City of Marshall - (MN)
+eia861_utility_reliability,eia861_reliability:11731:MN,ieee_customers,2025-01-01T00:00:00Z,6958.0,cust_MN,City of Marshall - (MN)
+eia861_utility_reliability,eia861_reliability:11740:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.14,saifi_WI,City of Marshfield - (WI)
+eia861_utility_reliability,eia861_reliability:11740:WI,ieee_customers,2025-01-01T00:00:00Z,13908.0,cust_WI,City of Marshfield - (WI)
+eia861_utility_reliability,eia861_reliability:1175:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.874,saifi_TX,"Bandera Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:1175:TX,ieee_customers,2025-01-01T00:00:00Z,42753.0,cust_TX,"Bandera Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:11788:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.741,saifi_IA,Consumers Energy Coop - (IA)
+eia861_utility_reliability,eia861_reliability:11788:IA,ieee_customers,2025-01-01T00:00:00Z,7765.0,cust_IA,Consumers Energy Coop - (IA)
+eia861_utility_reliability,eia861_reliability:11789:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.007,saifi_TN,Maryville Utilities
+eia861_utility_reliability,eia861_reliability:11789:TN,ieee_customers,2025-01-01T00:00:00Z,22640.0,cust_TN,Maryville Utilities
+eia861_utility_reliability,eia861_reliability:1179:ME,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.38,saifi_ME,Versant Power
+eia861_utility_reliability,eia861_reliability:1179:ME,ieee_customers,2025-01-01T00:00:00Z,165449.0,cust_ME,Versant Power
+eia861_utility_reliability,eia861_reliability:11804:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.001,saifi_MA,Massachusetts Electric Co
+eia861_utility_reliability,eia861_reliability:11804:MA,ieee_customers,2025-01-01T00:00:00Z,1361506.0,cust_MA,Massachusetts Electric Co
+eia861_utility_reliability,eia861_reliability:11824:AK,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.061,saifi_AK,Matanuska Electric Assn Inc
+eia861_utility_reliability,eia861_reliability:11824:AK,ieee_customers,2025-01-01T00:00:00Z,71871.0,cust_AK,Matanuska Electric Assn Inc
+eia861_utility_reliability,eia861_reliability:12087:ND,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.929,saifi_ND,McKenzie Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:12087:ND,ieee_customers,2025-01-01T00:00:00Z,13646.0,cust_ND,McKenzie Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:12186:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.233,saifi_TN,McMinnville Electric System
+eia861_utility_reliability,eia861_reliability:12186:TN,ieee_customers,2025-01-01T00:00:00Z,8284.0,cust_TN,McMinnville Electric System
+eia861_utility_reliability,eia861_reliability:12199:MT,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.232,saifi_MT,Montana-Dakota Utilities Co
+eia861_utility_reliability,eia861_reliability:12199:MT,ieee_customers,2025-01-01T00:00:00Z,27906.0,cust_MT,Montana-Dakota Utilities Co
+eia861_utility_reliability,eia861_reliability:12199:ND,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.81,saifi_ND,Montana-Dakota Utilities Co
+eia861_utility_reliability,eia861_reliability:12199:ND,ieee_customers,2025-01-01T00:00:00Z,100446.0,cust_ND,Montana-Dakota Utilities Co
+eia861_utility_reliability,eia861_reliability:12199:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.62,saifi_SD,Montana-Dakota Utilities Co
+eia861_utility_reliability,eia861_reliability:12199:SD,ieee_customers,2025-01-01T00:00:00Z,9554.0,cust_SD,Montana-Dakota Utilities Co
+eia861_utility_reliability,eia861_reliability:12199:WY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.801,saifi_WY,Montana-Dakota Utilities Co
+eia861_utility_reliability,eia861_reliability:12199:WY,ieee_customers,2025-01-01T00:00:00Z,18396.0,cust_WY,Montana-Dakota Utilities Co
+eia861_utility_reliability,eia861_reliability:12208:KS,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.492,saifi_KS,City of McPherson - (KS)
+eia861_utility_reliability,eia861_reliability:12208:KS,ieee_customers,2025-01-01T00:00:00Z,9018.0,cust_KS,City of McPherson - (KS)
+eia861_utility_reliability,eia861_reliability:12227:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.37,saifi_MN,Meeker Coop Light & Power Assn
+eia861_utility_reliability,eia861_reliability:12227:MN,ieee_customers,2025-01-01T00:00:00Z,9449.0,cust_MN,Meeker Coop Light & Power Assn
+eia861_utility_reliability,eia861_reliability:12243:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.597,saifi_KY,Meade County Rural E C C
+eia861_utility_reliability,eia861_reliability:12243:KY,ieee_customers,2025-01-01T00:00:00Z,31899.0,cust_KY,Meade County Rural E C C
+eia861_utility_reliability,eia861_reliability:12260:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.826,saifi_VA,Mecklenburg Electric Cooperative
+eia861_utility_reliability,eia861_reliability:12260:VA,ieee_customers,2025-01-01T00:00:00Z,31280.0,cust_VA,Mecklenburg Electric Cooperative
+eia861_utility_reliability,eia861_reliability:12268:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.7,saifi_TX,"Medina Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:12268:TX,ieee_customers,2025-01-01T00:00:00Z,36770.0,cust_TX,"Medina Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:12293:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.23,saifi_TN,City of Memphis - (TN)
+eia861_utility_reliability,eia861_reliability:12293:TN,ieee_customers,2025-01-01T00:00:00Z,430114.0,cust_TN,City of Memphis - (TN)
+eia861_utility_reliability,eia861_reliability:12301:ND,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.4,saifi_ND,Nodak Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:12301:ND,ieee_customers,2025-01-01T00:00:00Z,21486.0,cust_ND,Nodak Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:12341:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.19,saifi_IA,MidAmerican Energy Co
+eia861_utility_reliability,eia861_reliability:12341:IA,ieee_customers,2025-01-01T00:00:00Z,750247.0,cust_IA,MidAmerican Energy Co
+eia861_utility_reliability,eia861_reliability:12341:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.87,saifi_IL,MidAmerican Energy Co
+eia861_utility_reliability,eia861_reliability:12341:IL,ieee_customers,2025-01-01T00:00:00Z,86395.0,cust_IL,MidAmerican Energy Co
+eia861_utility_reliability,eia861_reliability:12341:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.93,saifi_SD,MidAmerican Energy Co
+eia861_utility_reliability,eia861_reliability:12341:SD,ieee_customers,2025-01-01T00:00:00Z,5389.0,cust_SD,MidAmerican Energy Co
+eia861_utility_reliability,eia861_reliability:12377:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.1,saifi_MI,Midwest Energy Cooperative - (MI)
+eia861_utility_reliability,eia861_reliability:12377:MI,ieee_customers,2025-01-01T00:00:00Z,37323.0,cust_MI,Midwest Energy Cooperative - (MI)
+eia861_utility_reliability,eia861_reliability:12377:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.1,saifi_OH,Midwest Energy Cooperative - (MI)
+eia861_utility_reliability,eia861_reliability:12377:OH,ieee_customers,2025-01-01T00:00:00Z,1082.0,cust_OH,Midwest Energy Cooperative - (MI)
+eia861_utility_reliability,eia861_reliability:12395:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.269,saifi_IL,Menard Electric Coop
+eia861_utility_reliability,eia861_reliability:12395:IL,ieee_customers,2025-01-01T00:00:00Z,11154.0,cust_IL,Menard Electric Coop
+eia861_utility_reliability,eia861_reliability:12462:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.211,saifi_SC,Mid-Carolina Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:12462:SC,ieee_customers,2025-01-01T00:00:00Z,61058.0,cust_SC,Mid-Carolina Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:12470:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.925,saifi_TN,Middle Tennessee E M C
+eia861_utility_reliability,eia861_reliability:12470:TN,ieee_customers,2025-01-01T00:00:00Z,355220.0,cust_TN,Middle Tennessee E M C
+eia861_utility_reliability,eia861_reliability:12515:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.881,saifi_OH,"Midwest Electric, Inc - (OH)"
+eia861_utility_reliability,eia861_reliability:12515:OH,ieee_customers,2025-01-01T00:00:00Z,11284.0,cust_OH,"Midwest Electric, Inc - (OH)"
+eia861_utility_reliability,eia861_reliability:1251:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.176,saifi_WI,Barron Electric Coop
+eia861_utility_reliability,eia861_reliability:1251:WI,ieee_customers,2025-01-01T00:00:00Z,19887.0,cust_WI,Barron Electric Coop
+eia861_utility_reliability,eia861_reliability:12524:KS,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.68,saifi_KS,Midwest Energy Inc - (KS)
+eia861_utility_reliability,eia861_reliability:12524:KS,ieee_customers,2025-01-01T00:00:00Z,50434.0,cust_KS,Midwest Energy Inc - (KS)
+eia861_utility_reliability,eia861_reliability:12532:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.2,saifi_TN,City of Milan - (TN)
+eia861_utility_reliability,eia861_reliability:12532:TN,ieee_customers,2025-01-01T00:00:00Z,8535.0,cust_TN,City of Milan - (TN)
+eia861_utility_reliability,eia861_reliability:12539:NE,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.389,saifi_NE,Midwest Electric Member Corp - (NE)
+eia861_utility_reliability,eia861_reliability:12539:NE,ieee_customers,2025-01-01T00:00:00Z,6846.0,cust_NE,Midwest Electric Member Corp - (NE)
+eia861_utility_reliability,eia861_reliability:12546:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.35,saifi_MN,Mille Lacs Energy Cooperative
+eia861_utility_reliability,eia861_reliability:12546:MN,ieee_customers,2025-01-01T00:00:00Z,16042.0,cust_MN,Mille Lacs Energy Cooperative
+eia861_utility_reliability,eia861_reliability:12642:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.03,saifi_IA,Maquoketa Valley Rrl Elec Coop
+eia861_utility_reliability,eia861_reliability:12642:IA,ieee_customers,2025-01-01T00:00:00Z,17412.0,cust_IA,Maquoketa Valley Rrl Elec Coop
+eia861_utility_reliability,eia861_reliability:12647:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.23,saifi_MN,"ALLETE, Inc."
+eia861_utility_reliability,eia861_reliability:12647:MN,ieee_customers,2025-01-01T00:00:00Z,139872.0,cust_MN,"ALLETE, Inc."
+eia861_utility_reliability,eia861_reliability:12651:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.726,saifi_MN,Minnesota Valley Electric Coop
+eia861_utility_reliability,eia861_reliability:12651:MN,ieee_customers,2025-01-01T00:00:00Z,48318.0,cust_MN,Minnesota Valley Electric Coop
+eia861_utility_reliability,eia861_reliability:12685:MS,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.611,saifi_MS,Entergy Mississippi LLC
+eia861_utility_reliability,eia861_reliability:12685:MS,ieee_customers,2025-01-01T00:00:00Z,464256.0,cust_MS,Entergy Mississippi LLC
+eia861_utility_reliability,eia861_reliability:12686:MS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.03,saifi_MS,Mississippi Power Co
+eia861_utility_reliability,eia861_reliability:12686:MS,ieee_customers,2025-01-01T00:00:00Z,192650.0,cust_MS,Mississippi Power Co
+eia861_utility_reliability,eia861_reliability:12692:ID,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.15,saifi_ID,"Missoula Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:12692:ID,ieee_customers,2025-01-01T00:00:00Z,70.0,cust_ID,"Missoula Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:12692:MT,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.403,saifi_MT,"Missoula Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:12692:MT,ieee_customers,2025-01-01T00:00:00Z,17426.0,cust_MT,"Missoula Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:12698:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.486,saifi_MO,Evergy Missouri West
+eia861_utility_reliability,eia861_reliability:12698:MO,ieee_customers,2025-01-01T00:00:00Z,350586.0,cust_MO,Evergy Missouri West
+eia861_utility_reliability,eia861_reliability:1273:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.459,saifi_TX,"Bartlett Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:1273:TX,ieee_customers,2025-01-01T00:00:00Z,16141.0,cust_TX,"Bartlett Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:12745:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.428,saifi_CA,Modesto Irrigation District
+eia861_utility_reliability,eia861_reliability:12745:CA,ieee_customers,2025-01-01T00:00:00Z,121547.0,cust_CA,Modesto Irrigation District
+eia861_utility_reliability,eia861_reliability:12782:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.872,saifi_MO,City of Monett - (MO)
+eia861_utility_reliability,eia861_reliability:12782:MO,ieee_customers,2025-01-01T00:00:00Z,4984.0,cust_MO,City of Monett - (MO)
+eia861_utility_reliability,eia861_reliability:12796:WV,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.718,saifi_WV,Monongahela Power Co
+eia861_utility_reliability,eia861_reliability:12796:WV,ieee_customers,2025-01-01T00:00:00Z,391428.0,cust_WV,Monongahela Power Co
+eia861_utility_reliability,eia861_reliability:12801:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.522,saifi_NC,City of Monroe - (NC)
+eia861_utility_reliability,eia861_reliability:12801:NC,ieee_customers,2025-01-01T00:00:00Z,13960.0,cust_NC,City of Monroe - (NC)
+eia861_utility_reliability,eia861_reliability:12825:MT,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.101,saifi_MT,NorthWestern Energy LLC - (MT)
+eia861_utility_reliability,eia861_reliability:12825:MT,ieee_customers,2025-01-01T00:00:00Z,383135.0,cust_MT,NorthWestern Energy LLC - (MT)
+eia861_utility_reliability,eia861_reliability:1283:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.42,saifi_IN,Bartholomew County Rural E M C
+eia861_utility_reliability,eia861_reliability:1283:IN,ieee_customers,2025-01-01T00:00:00Z,12209.0,cust_IN,Bartholomew County Rural E M C
+eia861_utility_reliability,eia861_reliability:12894:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.438,saifi_MN,City of Moorhead - (MN)
+eia861_utility_reliability,eia861_reliability:12894:MN,ieee_customers,2025-01-01T00:00:00Z,21278.0,cust_MN,City of Moorhead - (MN)
+eia861_utility_reliability,eia861_reliability:12929:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.96,saifi_IN,South Central Indiana REMC
+eia861_utility_reliability,eia861_reliability:12929:IN,ieee_customers,2025-01-01T00:00:00Z,35860.0,cust_IN,South Central Indiana REMC
+eia861_utility_reliability,eia861_reliability:12988:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.507,saifi_TN,City of Morristown - (TN)
+eia861_utility_reliability,eia861_reliability:12988:TN,ieee_customers,2025-01-01T00:00:00Z,16625.0,cust_TN,City of Morristown - (TN)
+eia861_utility_reliability,eia861_reliability:12990:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.99,saifi_OH,Consolidated Cooperative
+eia861_utility_reliability,eia861_reliability:12990:OH,ieee_customers,2025-01-01T00:00:00Z,19405.0,cust_OH,Consolidated Cooperative
+eia861_utility_reliability,eia861_reliability:13027:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.12,saifi_TN,"Mountain Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:13027:TN,ieee_customers,2025-01-01T00:00:00Z,16316.0,cust_TN,"Mountain Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:13050:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.422,saifi_CO,"Mountain Parks Electric, Inc"
+eia861_utility_reliability,eia861_reliability:13050:CO,ieee_customers,2025-01-01T00:00:00Z,23275.0,cust_CO,"Mountain Parks Electric, Inc"
+eia861_utility_reliability,eia861_reliability:13058:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.841,saifi_CO,"Mountain View Elec Assn, Inc"
+eia861_utility_reliability,eia861_reliability:13058:CO,ieee_customers,2025-01-01T00:00:00Z,67200.0,cust_CO,"Mountain View Elec Assn, Inc"
+eia861_utility_reliability,eia861_reliability:13143:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.268,saifi_IA,Board of Water Electric & Communications
+eia861_utility_reliability,eia861_reliability:13143:IA,ieee_customers,2025-01-01T00:00:00Z,11627.0,cust_IA,Board of Water Electric & Communications
+eia861_utility_reliability,eia861_reliability:13196:ND,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.428,saifi_ND,Northern Plains Electric Coop
+eia861_utility_reliability,eia861_reliability:13196:ND,ieee_customers,2025-01-01T00:00:00Z,12276.0,cust_ND,Northern Plains Electric Coop
+eia861_utility_reliability,eia861_reliability:13206:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.972,saifi_MA,Nantucket Electric Co
+eia861_utility_reliability,eia861_reliability:13206:MA,ieee_customers,2025-01-01T00:00:00Z,14137.0,cust_MA,Nantucket Electric Co
+eia861_utility_reliability,eia861_reliability:13208:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.27,saifi_IL,City of Naperville - (IL)
+eia861_utility_reliability,eia861_reliability:13208:IL,ieee_customers,2025-01-01T00:00:00Z,64025.0,cust_IL,City of Naperville - (IL)
+eia861_utility_reliability,eia861_reliability:13214:RI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.96,saifi_RI,The Narragansett Electric Co
+eia861_utility_reliability,eia861_reliability:13214:RI,ieee_customers,2025-01-01T00:00:00Z,514651.0,cust_RI,The Narragansett Electric Co
+eia861_utility_reliability,eia861_reliability:13216:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.0,saifi_TN,Nashville Electric Service
+eia861_utility_reliability,eia861_reliability:13216:TN,ieee_customers,2025-01-01T00:00:00Z,461654.0,cust_TN,Nashville Electric Service
+eia861_utility_reliability,eia861_reliability:1325:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.61,saifi_IL,City of Batavia - (IL)
+eia861_utility_reliability,eia861_reliability:1325:IL,ieee_customers,2025-01-01T00:00:00Z,10737.0,cust_IL,City of Batavia - (IL)
+eia861_utility_reliability,eia861_reliability:13337:NE,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.9,saifi_NE,Nebraska Public Power District
+eia861_utility_reliability,eia861_reliability:13337:NE,ieee_customers,2025-01-01T00:00:00Z,95148.0,cust_NE,Nebraska Public Power District
+eia861_utility_reliability,eia861_reliability:13407:NV,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.65,saifi_NV,Nevada Power Co
+eia861_utility_reliability,eia861_reliability:13407:NV,ieee_customers,2025-01-01T00:00:00Z,1113426.0,cust_NV,Nevada Power Co
+eia861_utility_reliability,eia861_reliability:13416:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.984,saifi_NC,City of New Bern - (NC)
+eia861_utility_reliability,eia861_reliability:13416:NC,ieee_customers,2025-01-01T00:00:00Z,25372.0,cust_NC,City of New Bern - (NC)
+eia861_utility_reliability,eia861_reliability:13418:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.797,saifi_TX,City of New Braunfels - (TX)
+eia861_utility_reliability,eia861_reliability:13418:TX,ieee_customers,2025-01-01T00:00:00Z,60642.0,cust_TX,City of New Braunfels - (TX)
+eia861_utility_reliability,eia861_reliability:13478:LA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.839,saifi_LA,"Entergy New Orleans, LLC"
+eia861_utility_reliability,eia861_reliability:13478:LA,ieee_customers,2025-01-01T00:00:00Z,211670.0,cust_LA,"Entergy New Orleans, LLC"
+eia861_utility_reliability,eia861_reliability:13481:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.102,saifi_WI,City of New Richmond
+eia861_utility_reliability,eia861_reliability:13481:WI,ieee_customers,2025-01-01T00:00:00Z,5900.0,cust_WI,City of New Richmond
+eia861_utility_reliability,eia861_reliability:13482:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.69,saifi_NC,New River Light & Power Co
+eia861_utility_reliability,eia861_reliability:13482:NC,ieee_customers,2025-01-01T00:00:00Z,9178.0,cust_NC,New River Light & Power Co
+eia861_utility_reliability,eia861_reliability:13485:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.546,saifi_FL,New Smyrna Beach City of
+eia861_utility_reliability,eia861_reliability:13485:FL,ieee_customers,2025-01-01T00:00:00Z,31430.0,cust_FL,New Smyrna Beach City of
+eia861_utility_reliability,eia861_reliability:13519:DE,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.27,saifi_DE,City of Newark - (DE)
+eia861_utility_reliability,eia861_reliability:13519:DE,ieee_customers,2025-01-01T00:00:00Z,13486.0,cust_DE,City of Newark - (DE)
+eia861_utility_reliability,eia861_reliability:13524:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.23,saifi_SC,"Newberry Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:13524:SC,ieee_customers,2025-01-01T00:00:00Z,13990.0,cust_SC,"Newberry Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:13573:NY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.393,saifi_NY,Niagara Mohawk Power Corp.
+eia861_utility_reliability,eia861_reliability:13573:NY,ieee_customers,2025-01-01T00:00:00Z,1692175.0,cust_NY,Niagara Mohawk Power Corp.
+eia861_utility_reliability,eia861_reliability:13640:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.984,saifi_VA,Northern Virginia Elec Coop
+eia861_utility_reliability,eia861_reliability:13640:VA,ieee_customers,2025-01-01T00:00:00Z,179398.0,cust_VA,Northern Virginia Elec Coop
+eia861_utility_reliability,eia861_reliability:13647:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.287,saifi_IN,Noble County R E M C
+eia861_utility_reliability,eia861_reliability:13647:IN,ieee_customers,2025-01-01T00:00:00Z,11730.0,cust_IN,Noble County R E M C
+eia861_utility_reliability,eia861_reliability:13651:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.327,saifi_KY,Nolin Rural Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:13651:KY,ieee_customers,2025-01-01T00:00:00Z,39185.0,cust_KY,Nolin Rural Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:13664:NE,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.124,saifi_NE,Norris Public Power District
+eia861_utility_reliability,eia861_reliability:13664:NE,ieee_customers,2025-01-01T00:00:00Z,29031.0,cust_NE,Norris Public Power District
+eia861_utility_reliability,eia861_reliability:1366:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.863,saifi_MI,City of Bay City - (MI)
+eia861_utility_reliability,eia861_reliability:1366:MI,ieee_customers,2025-01-01T00:00:00Z,21254.0,cust_MI,City of Bay City - (MI)
+eia861_utility_reliability,eia861_reliability:13676:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.63,saifi_AR,"North Arkansas Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:13676:AR,ieee_customers,2025-01-01T00:00:00Z,39367.0,cust_AR,"North Arkansas Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:13679:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.082,saifi_MA,Town of North Attleborough - (MA)
+eia861_utility_reliability,eia861_reliability:13679:MA,ieee_customers,2025-01-01T00:00:00Z,13940.0,cust_MA,Town of North Attleborough - (MA)
+eia861_utility_reliability,eia861_reliability:13716:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.35,saifi_GA,North Georgia Elec Member Corp
+eia861_utility_reliability,eia861_reliability:13716:GA,ieee_customers,2025-01-01T00:00:00Z,106037.0,cust_GA,North Georgia Elec Member Corp
+eia861_utility_reliability,eia861_reliability:13735:MS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.52,saifi_MS,Northcentral Mississippi E P A
+eia861_utility_reliability,eia861_reliability:13735:MS,ieee_customers,2025-01-01T00:00:00Z,35275.0,cust_MS,Northcentral Mississippi E P A
+eia861_utility_reliability,eia861_reliability:13750:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.744,saifi_SD,"Northern Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:13750:SD,ieee_customers,2025-01-01T00:00:00Z,6938.0,cust_SD,"Northern Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:13756:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.32,saifi_IN,Northern Indiana Pub Serv Co
+eia861_utility_reliability,eia861_reliability:13756:IN,ieee_customers,2025-01-01T00:00:00Z,494852.0,cust_IN,Northern Indiana Pub Serv Co
+eia861_utility_reliability,eia861_reliability:13780:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.71,saifi_MI,Northern States Power Co
+eia861_utility_reliability,eia861_reliability:13780:MI,ieee_customers,2025-01-01T00:00:00Z,8947.0,cust_MI,Northern States Power Co
+eia861_utility_reliability,eia861_reliability:13780:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.15,saifi_WI,Northern States Power Co
+eia861_utility_reliability,eia861_reliability:13780:WI,ieee_customers,2025-01-01T00:00:00Z,263161.0,cust_WI,Northern States Power Co
+eia861_utility_reliability,eia861_reliability:13781:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.38,saifi_MN,Northern States Power Co - Minnesota
+eia861_utility_reliability,eia861_reliability:13781:MN,ieee_customers,2025-01-01T00:00:00Z,1375763.0,cust_MN,Northern States Power Co - Minnesota
+eia861_utility_reliability,eia861_reliability:13781:ND,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.55,saifi_ND,Northern States Power Co - Minnesota
+eia861_utility_reliability,eia861_reliability:13781:ND,ieee_customers,2025-01-01T00:00:00Z,96332.0,cust_ND,Northern States Power Co - Minnesota
+eia861_utility_reliability,eia861_reliability:13781:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.88,saifi_SD,Northern States Power Co - Minnesota
+eia861_utility_reliability,eia861_reliability:13781:SD,ieee_customers,2025-01-01T00:00:00Z,107525.0,cust_SD,Northern States Power Co - Minnesota
+eia861_utility_reliability,eia861_reliability:13783:LA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.23,saifi_LA,Northeast Louisiana Power Coop Inc.
+eia861_utility_reliability,eia861_reliability:13783:LA,ieee_customers,2025-01-01T00:00:00Z,17190.0,cust_LA,Northeast Louisiana Power Coop Inc.
+eia861_utility_reliability,eia861_reliability:13788:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.276,saifi_OR,Northern Wasco County PUD - (OR)
+eia861_utility_reliability,eia861_reliability:13788:OR,ieee_customers,2025-01-01T00:00:00Z,10740.0,cust_OR,Northern Wasco County PUD - (OR)
+eia861_utility_reliability,eia861_reliability:13809:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.142,saifi_SD,NorthWestern Energy - (SD)
+eia861_utility_reliability,eia861_reliability:13809:SD,ieee_customers,2025-01-01T00:00:00Z,64904.0,cust_SD,NorthWestern Energy - (SD)
+eia861_utility_reliability,eia861_reliability:13830:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.903,saifi_TX,Nueces Electric Cooperative
+eia861_utility_reliability,eia861_reliability:13830:TX,ieee_customers,2025-01-01T00:00:00Z,21828.0,cust_TX,Nueces Electric Cooperative
+eia861_utility_reliability,eia861_reliability:13831:CT,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.48,saifi_CT,City of Norwich - (CT)
+eia861_utility_reliability,eia861_reliability:13831:CT,ieee_customers,2025-01-01T00:00:00Z,20996.0,cust_CT,City of Norwich - (CT)
+eia861_utility_reliability,eia861_reliability:13839:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.7,saifi_MA,City of Norwood - (MA)
+eia861_utility_reliability,eia861_reliability:13839:MA,ieee_customers,2025-01-01T00:00:00Z,15563.0,cust_MA,City of Norwood - (MA)
+eia861_utility_reliability,eia861_reliability:13936:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.109,saifi_WI,Oakdale Electric Coop
+eia861_utility_reliability,eia861_reliability:13936:WI,ieee_customers,2025-01-01T00:00:00Z,18227.0,cust_WI,Oakdale Electric Coop
+eia861_utility_reliability,eia861_reliability:13998:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.509,saifi_OH,Ohio Edison Co
+eia861_utility_reliability,eia861_reliability:13998:OH,ieee_customers,2025-01-01T00:00:00Z,1067297.0,cust_OH,Ohio Edison Co
+eia861_utility_reliability,eia861_reliability:14006:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.223,saifi_OH,Ohio Power Co
+eia861_utility_reliability,eia861_reliability:14006:OH,ieee_customers,2025-01-01T00:00:00Z,1543930.0,cust_OH,Ohio Power Co
+eia861_utility_reliability,eia861_reliability:14062:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.292,saifi_OK,Oklahoma Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:14062:OK,ieee_customers,2025-01-01T00:00:00Z,65768.0,cust_OK,Oklahoma Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:14127:NE,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.57,saifi_NE,Omaha Public Power District
+eia861_utility_reliability,eia861_reliability:14127:NE,ieee_customers,2025-01-01T00:00:00Z,407892.0,cust_NE,Omaha Public Power District
+eia861_utility_reliability,eia861_reliability:14164:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.831,saifi_SC,City of Orangeburg - (SC)
+eia861_utility_reliability,eia861_reliability:14164:SC,ieee_customers,2025-01-01T00:00:00Z,24572.0,cust_SC,City of Orangeburg - (SC)
+eia861_utility_reliability,eia861_reliability:14170:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.266,saifi_WA,Orcas Power & Light Coop
+eia861_utility_reliability,eia861_reliability:14170:WA,ieee_customers,2025-01-01T00:00:00Z,15337.0,cust_WA,Orcas Power & Light Coop
+eia861_utility_reliability,eia861_reliability:14175:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.45,saifi_SC,"Tri-County Electric Coop, Inc (SC)"
+eia861_utility_reliability,eia861_reliability:14175:SC,ieee_customers,2025-01-01T00:00:00Z,18488.0,cust_SC,"Tri-County Electric Coop, Inc (SC)"
+eia861_utility_reliability,eia861_reliability:14232:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.739,saifi_MN,Otter Tail Power Co
+eia861_utility_reliability,eia861_reliability:14232:MN,ieee_customers,2025-01-01T00:00:00Z,65759.0,cust_MN,Otter Tail Power Co
+eia861_utility_reliability,eia861_reliability:14232:ND,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.034,saifi_ND,Otter Tail Power Co
+eia861_utility_reliability,eia861_reliability:14232:ND,ieee_customers,2025-01-01T00:00:00Z,60770.0,cust_ND,Otter Tail Power Co
+eia861_utility_reliability,eia861_reliability:14232:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.731,saifi_SD,Otter Tail Power Co
+eia861_utility_reliability,eia861_reliability:14232:SD,ieee_customers,2025-01-01T00:00:00Z,12464.0,cust_SD,Otter Tail Power Co
+eia861_utility_reliability,eia861_reliability:14245:NV,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.18,saifi_NV,Overton Power District No 5
+eia861_utility_reliability,eia861_reliability:14245:NV,ieee_customers,2025-01-01T00:00:00Z,18963.0,cust_NV,Overton Power District No 5
+eia861_utility_reliability,eia861_reliability:14246:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.755,saifi_MN,City of Owatonna - (MN)
+eia861_utility_reliability,eia861_reliability:14246:MN,ieee_customers,2025-01-01T00:00:00Z,12489.0,cust_MN,City of Owatonna - (MN)
+eia861_utility_reliability,eia861_reliability:14251:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.197,saifi_KY,Owen Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:14251:KY,ieee_customers,2025-01-01T00:00:00Z,67902.0,cust_KY,Owen Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:14268:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.135,saifi_KY,City of Owensboro - (KY)
+eia861_utility_reliability,eia861_reliability:14268:KY,ieee_customers,2025-01-01T00:00:00Z,27385.0,cust_KY,City of Owensboro - (KY)
+eia861_utility_reliability,eia861_reliability:14275:MS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.11,saifi_MS,City of Oxford - (MS)
+eia861_utility_reliability,eia861_reliability:14275:MS,ieee_customers,2025-01-01T00:00:00Z,10644.0,cust_MS,City of Oxford - (MS)
+eia861_utility_reliability,eia861_reliability:14289:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.68,saifi_AR,Ozarks Electric Coop Corp - (AR)
+eia861_utility_reliability,eia861_reliability:14289:AR,ieee_customers,2025-01-01T00:00:00Z,81038.0,cust_AR,Ozarks Electric Coop Corp - (AR)
+eia861_utility_reliability,eia861_reliability:14289:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.71,saifi_OK,Ozarks Electric Coop Corp - (AR)
+eia861_utility_reliability,eia861_reliability:14289:OK,ieee_customers,2025-01-01T00:00:00Z,13027.0,cust_OK,Ozarks Electric Coop Corp - (AR)
+eia861_utility_reliability,eia861_reliability:14328:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.63,saifi_CA,Pacific Gas & Electric Co.
+eia861_utility_reliability,eia861_reliability:14328:CA,ieee_customers,2025-01-01T00:00:00Z,5633083.0,cust_CA,Pacific Gas & Electric Co.
+eia861_utility_reliability,eia861_reliability:14354:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.31,saifi_CA,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14354:CA,ieee_customers,2025-01-01T00:00:00Z,47309.0,cust_CA,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14354:ID,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.16,saifi_ID,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14354:ID,ieee_customers,2025-01-01T00:00:00Z,91462.0,cust_ID,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14354:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.52,saifi_OR,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14354:OR,ieee_customers,2025-01-01T00:00:00Z,645587.0,cust_OR,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14354:UT,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.9,saifi_UT,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14354:UT,ieee_customers,2025-01-01T00:00:00Z,1054136.0,cust_UT,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14354:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.56,saifi_WA,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14354:WA,ieee_customers,2025-01-01T00:00:00Z,140273.0,cust_WA,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14354:WY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.37,saifi_WY,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14354:WY,ieee_customers,2025-01-01T00:00:00Z,148217.0,cust_WY,PacifiCorp
+eia861_utility_reliability,eia861_reliability:14371:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.875,saifi_KY,City of Paducah - (KY)
+eia861_utility_reliability,eia861_reliability:14371:KY,ieee_customers,2025-01-01T00:00:00Z,22185.0,cust_KY,City of Paducah - (KY)
+eia861_utility_reliability,eia861_reliability:14381:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.29,saifi_OH,City of Painesville - (OH)
+eia861_utility_reliability,eia861_reliability:14381:OH,ieee_customers,2025-01-01T00:00:00Z,12598.0,cust_OH,City of Painesville - (OH)
+eia861_utility_reliability,eia861_reliability:14398:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.762,saifi_SC,Palmetto Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:14398:SC,ieee_customers,2025-01-01T00:00:00Z,81346.0,cust_SC,Palmetto Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:14401:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.617,saifi_CA,City of Palo Alto - (CA)
+eia861_utility_reliability,eia861_reliability:14401:CA,ieee_customers,2025-01-01T00:00:00Z,30190.0,cust_CA,City of Palo Alto - (CA)
+eia861_utility_reliability,eia861_reliability:14455:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.127,saifi_TN,City of Paris - (TN)
+eia861_utility_reliability,eia861_reliability:14455:TN,ieee_customers,2025-01-01T00:00:00Z,22934.0,cust_TN,City of Paris - (TN)
+eia861_utility_reliability,eia861_reliability:14468:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.232,saifi_MN,People's Cooperative Services
+eia861_utility_reliability,eia861_reliability:14468:MN,ieee_customers,2025-01-01T00:00:00Z,24017.0,cust_MN,People's Cooperative Services
+eia861_utility_reliability,eia861_reliability:14534:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.776,saifi_CA,City of Pasadena - (CA)
+eia861_utility_reliability,eia861_reliability:14534:CA,ieee_customers,2025-01-01T00:00:00Z,66846.0,cust_CA,City of Pasadena - (CA)
+eia861_utility_reliability,eia861_reliability:14563:MS,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.792,saifi_MS,Pearl River Valley El Pwr Assn
+eia861_utility_reliability,eia861_reliability:14563:MS,ieee_customers,2025-01-01T00:00:00Z,54018.0,cust_MS,Pearl River Valley El Pwr Assn
+eia861_utility_reliability,eia861_reliability:14606:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.62,saifi_FL,"Peace River Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:14606:FL,ieee_customers,2025-01-01T00:00:00Z,70946.0,cust_FL,"Peace River Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:14626:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.156,saifi_TX,"Pedernales Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:14626:TX,ieee_customers,2025-01-01T00:00:00Z,441007.0,cust_TX,"Pedernales Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:14668:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.24,saifi_WA,Peninsula Light Company
+eia861_utility_reliability,eia861_reliability:14668:WA,ieee_customers,2025-01-01T00:00:00Z,35588.0,cust_WA,Peninsula Light Company
+eia861_utility_reliability,eia861_reliability:14715:PA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.974,saifi_PA,PPL Electric Utilities Corp
+eia861_utility_reliability,eia861_reliability:14715:PA,ieee_customers,2025-01-01T00:00:00Z,1477678.0,cust_PA,PPL Electric Utilities Corp
+eia861_utility_reliability,eia861_reliability:14717:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.724,saifi_NC,Pee Dee Electric Member Corp
+eia861_utility_reliability,eia861_reliability:14717:NC,ieee_customers,2025-01-01T00:00:00Z,22020.0,cust_NC,Pee Dee Electric Member Corp
+eia861_utility_reliability,eia861_reliability:14839:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.77,saifi_IN,City of Peru - (IN)
+eia861_utility_reliability,eia861_reliability:14839:IN,ieee_customers,2025-01-01T00:00:00Z,10634.0,cust_IN,City of Peru - (IN)
+eia861_utility_reliability,eia861_reliability:14864:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.946,saifi_AR,Petit Jean Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:14864:AR,ieee_customers,2025-01-01T00:00:00Z,21058.0,cust_AR,Petit Jean Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:14940:PA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.12,saifi_PA,PECO Energy Co
+eia861_utility_reliability,eia861_reliability:14940:PA,ieee_customers,2025-01-01T00:00:00Z,1698536.0,cust_PA,PECO Energy Co
+eia861_utility_reliability,eia861_reliability:15023:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.755,saifi_NC,Piedmont Electric Member Corp
+eia861_utility_reliability,eia861_reliability:15023:NC,ieee_customers,2025-01-01T00:00:00Z,34871.0,cust_NC,Piedmont Electric Member Corp
+eia861_utility_reliability,eia861_reliability:15048:AZ,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.65,saifi_AZ,Electrical Dist No2 Pinal County
+eia861_utility_reliability,eia861_reliability:15048:AZ,ieee_customers,2025-01-01T00:00:00Z,7129.0,cust_AZ,Electrical Dist No2 Pinal County
+eia861_utility_reliability,eia861_reliability:15054:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.5,saifi_OH,"Pioneer Rural Elec Coop, Inc - (OH)"
+eia861_utility_reliability,eia861_reliability:15054:OH,ieee_customers,2025-01-01T00:00:00Z,17852.0,cust_OH,"Pioneer Rural Elec Coop, Inc - (OH)"
+eia861_utility_reliability,eia861_reliability:15073:KS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.54,saifi_KS,"Pioneer Electric Coop, Inc - (KS)"
+eia861_utility_reliability,eia861_reliability:15073:KS,ieee_customers,2025-01-01T00:00:00Z,16243.0,cust_KS,"Pioneer Electric Coop, Inc - (KS)"
+eia861_utility_reliability,eia861_reliability:15095:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.305,saifi_OH,City of Piqua - (OH)
+eia861_utility_reliability,eia861_reliability:15095:OH,ieee_customers,2025-01-01T00:00:00Z,10899.0,cust_OH,City of Piqua - (OH)
+eia861_utility_reliability,eia861_reliability:15138:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.066,saifi_MO,"Platte-Clay Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:15138:MO,ieee_customers,2025-01-01T00:00:00Z,25253.0,cust_MO,"Platte-Clay Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:15141:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.814,saifi_TN,Plateau Electric Cooperative
+eia861_utility_reliability,eia861_reliability:15141:TN,ieee_customers,2025-01-01T00:00:00Z,18443.0,cust_TN,Plateau Electric Cooperative
+eia861_utility_reliability,eia861_reliability:15159:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.1,saifi_WI,City of Plymouth - (WI)
+eia861_utility_reliability,eia861_reliability:15159:WI,ieee_customers,2025-01-01T00:00:00Z,8959.0,cust_WI,City of Plymouth - (WI)
+eia861_utility_reliability,eia861_reliability:15202:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.42,saifi_OK,City of Ponca City - (OK)
+eia861_utility_reliability,eia861_reliability:15202:OK,ieee_customers,2025-01-01T00:00:00Z,15990.0,cust_OK,City of Ponca City - (OK)
+eia861_utility_reliability,eia861_reliability:15248:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.89,saifi_OR,Portland General Electric Co
+eia861_utility_reliability,eia861_reliability:15248:OR,ieee_customers,2025-01-01T00:00:00Z,954189.0,cust_OR,Portland General Electric Co
+eia861_utility_reliability,eia861_reliability:15257:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.028,saifi_CO,"Poudre Valley REA, Inc"
+eia861_utility_reliability,eia861_reliability:15257:CO,ieee_customers,2025-01-01T00:00:00Z,56552.0,cust_CO,"Poudre Valley REA, Inc"
+eia861_utility_reliability,eia861_reliability:15263:MD,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.298,saifi_MD,The Potomac Edison Company
+eia861_utility_reliability,eia861_reliability:15263:MD,ieee_customers,2025-01-01T00:00:00Z,288257.0,cust_MD,The Potomac Edison Company
+eia861_utility_reliability,eia861_reliability:15263:WV,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.964,saifi_WV,The Potomac Edison Company
+eia861_utility_reliability,eia861_reliability:15263:WV,ieee_customers,2025-01-01T00:00:00Z,155497.0,cust_WV,The Potomac Edison Company
+eia861_utility_reliability,eia861_reliability:15270:DC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.324,saifi_DC,Potomac Electric Power Co
+eia861_utility_reliability,eia861_reliability:15270:DC,ieee_customers,2025-01-01T00:00:00Z,347904.0,cust_DC,Potomac Electric Power Co
+eia861_utility_reliability,eia861_reliability:15270:MD,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.741,saifi_MD,Potomac Electric Power Co
+eia861_utility_reliability,eia861_reliability:15270:MD,ieee_customers,2025-01-01T00:00:00Z,604786.0,cust_MD,Potomac Electric Power Co
+eia861_utility_reliability,eia861_reliability:15293:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.589,saifi_TN,Powell Valley Electric Coop
+eia861_utility_reliability,eia861_reliability:15293:TN,ieee_customers,2025-01-01T00:00:00Z,26578.0,cust_TN,Powell Valley Electric Coop
+eia861_utility_reliability,eia861_reliability:15293:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.589,saifi_VA,Powell Valley Electric Coop
+eia861_utility_reliability,eia861_reliability:15293:VA,ieee_customers,2025-01-01T00:00:00Z,8406.0,cust_VA,Powell Valley Electric Coop
+eia861_utility_reliability,eia861_reliability:15344:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.474,saifi_WI,Polk-Burnett Electric Coop
+eia861_utility_reliability,eia861_reliability:15344:WI,ieee_customers,2025-01-01T00:00:00Z,22552.0,cust_WI,Polk-Burnett Electric Coop
+eia861_utility_reliability,eia861_reliability:15444:UT,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.65,saifi_UT,Provo City Corp
+eia861_utility_reliability,eia861_reliability:15444:UT,ieee_customers,2025-01-01T00:00:00Z,40813.0,cust_UT,Provo City Corp
+eia861_utility_reliability,eia861_reliability:15466:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.58,saifi_CO,Public Service Co of Colorado
+eia861_utility_reliability,eia861_reliability:15466:CO,ieee_customers,2025-01-01T00:00:00Z,1542120.0,cust_CO,Public Service Co of Colorado
+eia861_utility_reliability,eia861_reliability:15470:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.26,saifi_IN,"Duke Energy Indiana, LLC"
+eia861_utility_reliability,eia861_reliability:15470:IN,ieee_customers,2025-01-01T00:00:00Z,919154.0,cust_IN,"Duke Energy Indiana, LLC"
+eia861_utility_reliability,eia861_reliability:15472:NH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.09,saifi_NH,Public Service Co of NH
+eia861_utility_reliability,eia861_reliability:15472:NH,ieee_customers,2025-01-01T00:00:00Z,555603.0,cust_NH,Public Service Co of NH
+eia861_utility_reliability,eia861_reliability:15473:NM,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.937,saifi_NM,Public Service Co of NM
+eia861_utility_reliability,eia861_reliability:15473:NM,ieee_customers,2025-01-01T00:00:00Z,557399.0,cust_NM,Public Service Co of NM
+eia861_utility_reliability,eia861_reliability:15474:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.484,saifi_OK,Public Service Co of Oklahoma
+eia861_utility_reliability,eia861_reliability:15474:OK,ieee_customers,2025-01-01T00:00:00Z,582915.0,cust_OK,Public Service Co of Oklahoma
+eia861_utility_reliability,eia861_reliability:15477:NJ,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.72,saifi_NJ,Public Service Elec & Gas Co
+eia861_utility_reliability,eia861_reliability:15477:NJ,ieee_customers,2025-01-01T00:00:00Z,2575136.0,cust_NJ,Public Service Elec & Gas Co
+eia861_utility_reliability,eia861_reliability:15500:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.6,saifi_WA,Puget Sound Energy Inc
+eia861_utility_reliability,eia861_reliability:15500:WA,ieee_customers,2025-01-01T00:00:00Z,1258468.0,cust_WA,Puget Sound Energy Inc
+eia861_utility_reliability,eia861_reliability:15507:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.81,saifi_TN,City of Pulaski - (TN)
+eia861_utility_reliability,eia861_reliability:15507:TN,ieee_customers,2025-01-01T00:00:00Z,15329.0,cust_TN,City of Pulaski - (TN)
+eia861_utility_reliability,eia861_reliability:155:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.988,saifi_MN,Agralite Electric Coop
+eia861_utility_reliability,eia861_reliability:155:MN,ieee_customers,2025-01-01T00:00:00Z,5409.0,cust_MN,Agralite Electric Coop
+eia861_utility_reliability,eia861_reliability:15671:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.159,saifi_NC,Randolph Electric Member Corp
+eia861_utility_reliability,eia861_reliability:15671:NC,ieee_customers,2025-01-01T00:00:00Z,34131.0,cust_NC,Randolph Electric Member Corp
+eia861_utility_reliability,eia861_reliability:15700:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.12,saifi_GA,Rayle Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:15700:GA,ieee_customers,2025-01-01T00:00:00Z,20154.0,cust_GA,Rayle Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:15748:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.48,saifi_MA,Town of Reading - (MA)
+eia861_utility_reliability,eia861_reliability:15748:MA,ieee_customers,2025-01-01T00:00:00Z,30886.0,cust_MA,Town of Reading - (MA)
+eia861_utility_reliability,eia861_reliability:15783:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.682,saifi_CA,City of Redding - (CA)
+eia861_utility_reliability,eia861_reliability:15783:CA,ieee_customers,2025-01-01T00:00:00Z,45638.0,cust_CA,City of Redding - (CA)
+eia861_utility_reliability,eia861_reliability:1579:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.28,saifi_WA,PUD No 1 of Benton County
+eia861_utility_reliability,eia861_reliability:1579:WA,ieee_customers,2025-01-01T00:00:00Z,57780.0,cust_WA,PUD No 1 of Benton County
+eia861_utility_reliability,eia861_reliability:15979:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.376,saifi_WA,City of Richland - (WA)
+eia861_utility_reliability,eia861_reliability:15979:WA,ieee_customers,2025-01-01T00:00:00Z,28306.0,cust_WA,City of Richland - (WA)
+eia861_utility_reliability,eia861_reliability:16060:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.534,saifi_WI,Riverland Energy Cooperative
+eia861_utility_reliability,eia861_reliability:16060:WI,ieee_customers,2025-01-01T00:00:00Z,20218.0,cust_WI,Riverland Energy Cooperative
+eia861_utility_reliability,eia861_reliability:16082:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.43,saifi_WI,City of River Falls
+eia861_utility_reliability,eia861_reliability:16082:WI,ieee_customers,2025-01-01T00:00:00Z,6612.0,cust_WI,City of River Falls
+eia861_utility_reliability,eia861_reliability:16088:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.494,saifi_CA,City of Riverside - (CA)
+eia861_utility_reliability,eia861_reliability:16088:CA,ieee_customers,2025-01-01T00:00:00Z,110480.0,cust_CA,City of Riverside - (CA)
+eia861_utility_reliability,eia861_reliability:16101:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.478,saifi_NC,Roanoke Electric Member Corp
+eia861_utility_reliability,eia861_reliability:16101:NC,ieee_customers,2025-01-01T00:00:00Z,15996.0,cust_NC,Roanoke Electric Member Corp
+eia861_utility_reliability,eia861_reliability:1613:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.38,saifi_SC,Berkeley Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:1613:SC,ieee_customers,2025-01-01T00:00:00Z,135213.0,cust_SC,Berkeley Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:16146:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.449,saifi_TX,"Navasota Valley Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:16146:TX,ieee_customers,2025-01-01T00:00:00Z,21831.0,cust_TX,"Navasota Valley Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:16179:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.325,saifi_IL,Rochelle Municipal Utilities - (IL)
+eia861_utility_reliability,eia861_reliability:16179:IL,ieee_customers,2025-01-01T00:00:00Z,7341.0,cust_IL,Rochelle Municipal Utilities - (IL)
+eia861_utility_reliability,eia861_reliability:16181:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.552,saifi_MN,Rochester Public Utilities
+eia861_utility_reliability,eia861_reliability:16181:MN,ieee_customers,2025-01-01T00:00:00Z,58981.0,cust_MN,Rochester Public Utilities
+eia861_utility_reliability,eia861_reliability:16195:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.763,saifi_SC,City of Rock Hill - (SC)
+eia861_utility_reliability,eia861_reliability:16195:SC,ieee_customers,2025-01-01T00:00:00Z,40729.0,cust_SC,City of Rock Hill - (SC)
+eia861_utility_reliability,eia861_reliability:16196:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.401,saifi_IL,Rock Energy Cooperative
+eia861_utility_reliability,eia861_reliability:16196:IL,ieee_customers,2025-01-01T00:00:00Z,10572.0,cust_IL,Rock Energy Cooperative
+eia861_utility_reliability,eia861_reliability:16196:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.528,saifi_WI,Rock Energy Cooperative
+eia861_utility_reliability,eia861_reliability:16196:WI,ieee_customers,2025-01-01T00:00:00Z,7707.0,cust_WI,Rock Energy Cooperative
+eia861_utility_reliability,eia861_reliability:16223:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.5,saifi_TN,City of Rockwood - (TN)
+eia861_utility_reliability,eia861_reliability:16223:TN,ieee_customers,2025-01-01T00:00:00Z,15415.0,cust_TN,City of Rockwood - (TN)
+eia861_utility_reliability,eia861_reliability:16226:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.2,saifi_NC,City of Rocky Mount - (NC)
+eia861_utility_reliability,eia861_reliability:16226:NC,ieee_customers,2025-01-01T00:00:00Z,29489.0,cust_NC,City of Rocky Mount - (NC)
+eia861_utility_reliability,eia861_reliability:16259:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.041,saifi_MO,City of Rolla - (MO)
+eia861_utility_reliability,eia861_reliability:16259:MO,ieee_customers,2025-01-01T00:00:00Z,9610.0,cust_MO,City of Rolla - (MO)
+eia861_utility_reliability,eia861_reliability:16286:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.77,saifi_SD,Rosebud Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:16286:SD,ieee_customers,2025-01-01T00:00:00Z,5657.0,cust_SD,Rosebud Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:16368:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.57,saifi_MN,Runestone Electric Assn
+eia861_utility_reliability,eia861_reliability:16368:MN,ieee_customers,2025-01-01T00:00:00Z,15376.0,cust_MN,Runestone Electric Assn
+eia861_utility_reliability,eia861_reliability:16382:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.489,saifi_OK,"Rural Electric Coop, Inc - (OK)"
+eia861_utility_reliability,eia861_reliability:16382:OK,ieee_customers,2025-01-01T00:00:00Z,12757.0,cust_OK,"Rural Electric Coop, Inc - (OK)"
+eia861_utility_reliability,eia861_reliability:16463:LA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.61,saifi_LA,City of Ruston - (LA)
+eia861_utility_reliability,eia861_reliability:16463:LA,ieee_customers,2025-01-01T00:00:00Z,12001.0,cust_LA,City of Ruston - (LA)
+eia861_utility_reliability,eia861_reliability:16496:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.238,saifi_NC,Rutherford Elec Member Corp
+eia861_utility_reliability,eia861_reliability:16496:NC,ieee_customers,2025-01-01T00:00:00Z,78498.0,cust_NC,Rutherford Elec Member Corp
+eia861_utility_reliability,eia861_reliability:16558:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.288,saifi_VA,City of Salem - (VA)
+eia861_utility_reliability,eia861_reliability:16558:VA,ieee_customers,2025-01-01T00:00:00Z,13654.0,cust_VA,City of Salem - (VA)
+eia861_utility_reliability,eia861_reliability:16565:ID,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.824,saifi_ID,Salmon River Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:16565:ID,ieee_customers,2025-01-01T00:00:00Z,3114.0,cust_ID,Salmon River Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:16572:AZ,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.017,saifi_AZ,Salt River Project
+eia861_utility_reliability,eia861_reliability:16572:AZ,ieee_customers,2025-01-01T00:00:00Z,1182229.0,cust_AZ,Salt River Project
+eia861_utility_reliability,eia861_reliability:16587:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.31,saifi_KY,Salt River Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:16587:KY,ieee_customers,2025-01-01T00:00:00Z,57946.0,cust_KY,Salt River Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:16603:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.485,saifi_CO,"San Luis Valley R E C, Inc"
+eia861_utility_reliability,eia861_reliability:16603:CO,ieee_customers,2025-01-01T00:00:00Z,13091.0,cust_CO,"San Luis Valley R E C, Inc"
+eia861_utility_reliability,eia861_reliability:16604:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.54,saifi_TX,City of San Antonio - (TX)
+eia861_utility_reliability,eia861_reliability:16604:TX,ieee_customers,2025-01-01T00:00:00Z,940662.0,cust_TX,City of San Antonio - (TX)
+eia861_utility_reliability,eia861_reliability:16609:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.538,saifi_CA,San Diego Gas & Electric Co
+eia861_utility_reliability,eia861_reliability:16609:CA,ieee_customers,2025-01-01T00:00:00Z,1541412.0,cust_CA,San Diego Gas & Electric Co
+eia861_utility_reliability,eia861_reliability:16627:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.202,saifi_TX,San Patricio Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:16627:TX,ieee_customers,2025-01-01T00:00:00Z,12600.0,cust_TX,San Patricio Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:16638:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.427,saifi_TX,"San Bernard Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:16638:TX,ieee_customers,2025-01-01T00:00:00Z,37635.0,cust_TX,"San Bernard Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:16655:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.63,saifi_CA,City of Santa Clara - (CA)
+eia861_utility_reliability,eia861_reliability:16655:CA,ieee_customers,2025-01-01T00:00:00Z,62242.0,cust_CA,City of Santa Clara - (CA)
+eia861_utility_reliability,eia861_reliability:16751:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.04,saifi_MO,Three Rivers Electric Coop
+eia861_utility_reliability,eia861_reliability:16751:MO,ieee_customers,2025-01-01T00:00:00Z,24579.6,cust_MO,Three Rivers Electric Coop
+eia861_utility_reliability,eia861_reliability:16865:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.13,saifi_GA,Sawnee Electric Membership Corporation
+eia861_utility_reliability,eia861_reliability:16865:GA,ieee_customers,2025-01-01T00:00:00Z,203530.3,cust_GA,Sawnee Electric Membership Corporation
+eia861_utility_reliability,eia861_reliability:16868:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.038,saifi_WA,City of Seattle - (WA)
+eia861_utility_reliability,eia861_reliability:16868:WA,ieee_customers,2025-01-01T00:00:00Z,527764.0,cust_WA,City of Seattle - (WA)
+eia861_utility_reliability,eia861_reliability:16930:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.15,saifi_TN,Sequachee Valley Electric Coop
+eia861_utility_reliability,eia861_reliability:16930:TN,ieee_customers,2025-01-01T00:00:00Z,39977.0,cust_TN,Sequachee Valley Electric Coop
+eia861_utility_reliability,eia861_reliability:16949:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.63,saifi_TN,Sevier County Electric System
+eia861_utility_reliability,eia861_reliability:16949:TN,ieee_customers,2025-01-01T00:00:00Z,63888.0,cust_TN,Sevier County Electric System
+eia861_utility_reliability,eia861_reliability:16971:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.157,saifi_MN,Shakopee Public Utilities Comm
+eia861_utility_reliability,eia861_reliability:16971:MN,ieee_customers,2025-01-01T00:00:00Z,21002.0,cust_MN,Shakopee Public Utilities Comm
+eia861_utility_reliability,eia861_reliability:17044:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.86,saifi_KY,"Shelby Energy Coop, Inc - (KY)"
+eia861_utility_reliability,eia861_reliability:17044:KY,ieee_customers,2025-01-01T00:00:00Z,18640.0,cust_KY,"Shelby Energy Coop, Inc - (KY)"
+eia861_utility_reliability,eia861_reliability:17047:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.613,saifi_TN,City of Shelbyville - (TN)
+eia861_utility_reliability,eia861_reliability:17047:TN,ieee_customers,2025-01-01T00:00:00Z,11746.0,cust_TN,City of Shelbyville - (TN)
+eia861_utility_reliability,eia861_reliability:17066:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.78,saifi_VA,Shenandoah Valley Elec Coop
+eia861_utility_reliability,eia861_reliability:17066:VA,ieee_customers,2025-01-01T00:00:00Z,101226.0,cust_VA,Shenandoah Valley Elec Coop
+eia861_utility_reliability,eia861_reliability:1708:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.815,saifi_KY,Big Sandy Rural Elec Coop Corp
+eia861_utility_reliability,eia861_reliability:1708:KY,ieee_customers,2025-01-01T00:00:00Z,12399.0,cust_KY,Big Sandy Rural Elec Coop Corp
+eia861_utility_reliability,eia861_reliability:17127:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.552,saifi_MA,Town of Shrewsbury - (MA)
+eia861_utility_reliability,eia861_reliability:17127:MA,ieee_customers,2025-01-01T00:00:00Z,16851.0,cust_MA,Town of Shrewsbury - (MA)
+eia861_utility_reliability,eia861_reliability:17166:NV,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.51,saifi_NV,Sierra Pacific Power Co
+eia861_utility_reliability,eia861_reliability:17166:NV,ieee_customers,2025-01-01T00:00:00Z,400458.0,cust_NV,Sierra Pacific Power Co
+eia861_utility_reliability,eia861_reliability:17184:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.378,saifi_AR,City of Siloam Springs - (AR)
+eia861_utility_reliability,eia861_reliability:17184:AR,ieee_customers,2025-01-01T00:00:00Z,10071.0,cust_AR,City of Siloam Springs - (AR)
+eia861_utility_reliability,eia861_reliability:1723:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.296,saifi_WA,"Big Bend Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:1723:WA,ieee_customers,2025-01-01T00:00:00Z,10891.0,cust_WA,"Big Bend Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:17267:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.899,saifi_MN,Sioux Valley SW Elec Coop
+eia861_utility_reliability,eia861_reliability:17267:MN,ieee_customers,2025-01-01T00:00:00Z,3893.0,cust_MN,Sioux Valley SW Elec Coop
+eia861_utility_reliability,eia861_reliability:17267:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.635,saifi_SD,Sioux Valley SW Elec Coop
+eia861_utility_reliability,eia861_reliability:17267:SD,ieee_customers,2025-01-01T00:00:00Z,26620.0,cust_SD,Sioux Valley SW Elec Coop
+eia861_utility_reliability,eia861_reliability:17470:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.74,saifi_WA,PUD No 1 of Snohomish County - (WA)
+eia861_utility_reliability,eia861_reliability:17470:WA,ieee_customers,2025-01-01T00:00:00Z,390607.0,cust_WA,PUD No 1 of Snohomish County - (WA)
+eia861_utility_reliability,eia861_reliability:17534:AL,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.347,saifi_AL,"South Alabama Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:17534:AL,ieee_customers,2025-01-01T00:00:00Z,17985.0,cust_AL,"South Alabama Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:17539:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.34,saifi_SC,"Dominion Energy South Carolina, Inc"
+eia861_utility_reliability,eia861_reliability:17539:SC,ieee_customers,2025-01-01T00:00:00Z,835280.0,cust_SC,"Dominion Energy South Carolina, Inc"
+eia861_utility_reliability,eia861_reliability:17543:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.69,saifi_SC,South Carolina Public Service Authority
+eia861_utility_reliability,eia861_reliability:17543:SC,ieee_customers,2025-01-01T00:00:00Z,215561.0,cust_SC,South Carolina Public Service Authority
+eia861_utility_reliability,eia861_reliability:17550:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.148,saifi_MN,South Central Electric Assn
+eia861_utility_reliability,eia861_reliability:17550:MN,ieee_customers,2025-01-01T00:00:00Z,5969.0,cust_MN,South Central Electric Assn
+eia861_utility_reliability,eia861_reliability:17564:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.99,saifi_KY,South Kentucky Rural E C C
+eia861_utility_reliability,eia861_reliability:17564:KY,ieee_customers,2025-01-01T00:00:00Z,73125.0,cust_KY,South Kentucky Rural E C C
+eia861_utility_reliability,eia861_reliability:17585:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.949,saifi_IL,"Southeastern IL Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:17585:IL,ieee_customers,2025-01-01T00:00:00Z,25031.9,cust_IL,"Southeastern IL Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:17599:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.067,saifi_IN,Southeastern Indiana R E M C
+eia861_utility_reliability,eia861_reliability:17599:IN,ieee_customers,2025-01-01T00:00:00Z,28862.0,cust_IN,Southeastern Indiana R E M C
+eia861_utility_reliability,eia861_reliability:17603:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.142,saifi_OK,Southeastern Electric Coop Inc - (OK)
+eia861_utility_reliability,eia861_reliability:17603:OK,ieee_customers,2025-01-01T00:00:00Z,17466.0,cust_OK,Southeastern Electric Coop Inc - (OK)
+eia861_utility_reliability,eia861_reliability:17609:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.39,saifi_CA,Southern California Edison Co
+eia861_utility_reliability,eia861_reliability:17609:CA,ieee_customers,2025-01-01T00:00:00Z,5343161.0,cust_CA,Southern California Edison Co
+eia861_utility_reliability,eia861_reliability:17612:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.6,saifi_CA,Bear Valley Electric Service
+eia861_utility_reliability,eia861_reliability:17612:CA,ieee_customers,2025-01-01T00:00:00Z,24913.0,cust_CA,Bear Valley Electric Service
+eia861_utility_reliability,eia861_reliability:17633:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.594,saifi_IN,Southern Indiana Gas & Elec Co
+eia861_utility_reliability,eia861_reliability:17633:IN,ieee_customers,2025-01-01T00:00:00Z,156503.0,cust_IN,Southern Indiana Gas & Elec Co
+eia861_utility_reliability,eia861_reliability:17637:MD,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.56,saifi_MD,Southern Maryland Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:17637:MD,ieee_customers,2025-01-01T00:00:00Z,180658.0,cust_MD,Southern Maryland Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:1763:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.092,saifi_SC,"Black River Electric Coop, Inc - (SC)"
+eia861_utility_reliability,eia861_reliability:1763:SC,ieee_customers,2025-01-01T00:00:00Z,34766.0,cust_SC,"Black River Electric Coop, Inc - (SC)"
+eia861_utility_reliability,eia861_reliability:17647:MS,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.459,saifi_MS,Southern Pine Electric Cooperative
+eia861_utility_reliability,eia861_reliability:17647:MS,ieee_customers,2025-01-01T00:00:00Z,70472.0,cust_MS,Southern Pine Electric Cooperative
+eia861_utility_reliability,eia861_reliability:17671:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.024,saifi_AR,Southwest Arkansas E C C
+eia861_utility_reliability,eia861_reliability:17671:AR,ieee_customers,2025-01-01T00:00:00Z,29491.0,cust_AR,Southwest Arkansas E C C
+eia861_utility_reliability,eia861_reliability:17692:NE,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.98,saifi_NE,Southwest Public Power Dist
+eia861_utility_reliability,eia861_reliability:17692:NE,ieee_customers,2025-01-01T00:00:00Z,6488.0,cust_NE,Southwest Public Power Dist
+eia861_utility_reliability,eia861_reliability:17697:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.919,saifi_IL,Southwestern Electric Coop Inc - (IL)
+eia861_utility_reliability,eia861_reliability:17697:IL,ieee_customers,2025-01-01T00:00:00Z,24810.0,cust_IL,Southwestern Electric Coop Inc - (IL)
+eia861_utility_reliability,eia861_reliability:17698:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.842,saifi_AR,Southwestern Electric Power Co
+eia861_utility_reliability,eia861_reliability:17698:AR,ieee_customers,2025-01-01T00:00:00Z,129162.0,cust_AR,Southwestern Electric Power Co
+eia861_utility_reliability,eia861_reliability:17698:LA,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.017,saifi_LA,Southwestern Electric Power Co
+eia861_utility_reliability,eia861_reliability:17698:LA,ieee_customers,2025-01-01T00:00:00Z,191414.0,cust_LA,Southwestern Electric Power Co
+eia861_utility_reliability,eia861_reliability:17698:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.979,saifi_TX,Southwestern Electric Power Co
+eia861_utility_reliability,eia861_reliability:17698:TX,ieee_customers,2025-01-01T00:00:00Z,192887.0,cust_TX,Southwestern Electric Power Co
+eia861_utility_reliability,eia861_reliability:1769:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.408,saifi_SD,"Black Hills Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:1769:SD,ieee_customers,2025-01-01T00:00:00Z,11466.0,cust_SD,"Black Hills Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:17718:NM,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.43,saifi_NM,Southwestern Public Service Co
+eia861_utility_reliability,eia861_reliability:17718:NM,ieee_customers,2025-01-01T00:00:00Z,119830.0,cust_NM,Southwestern Public Service Co
+eia861_utility_reliability,eia861_reliability:17718:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.71,saifi_TX,Southwestern Public Service Co
+eia861_utility_reliability,eia861_reliability:17718:TX,ieee_customers,2025-01-01T00:00:00Z,270149.0,cust_TX,Southwestern Public Service Co
+eia861_utility_reliability,eia861_reliability:17832:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.448,saifi_GA,Snapping Shoals El Member Corp
+eia861_utility_reliability,eia861_reliability:17832:GA,ieee_customers,2025-01-01T00:00:00Z,110819.0,cust_GA,Snapping Shoals El Member Corp
+eia861_utility_reliability,eia861_reliability:17833:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.27,saifi_MO,City Utilities of Springfield - (MO)
+eia861_utility_reliability,eia861_reliability:17833:MO,ieee_customers,2025-01-01T00:00:00Z,127805.0,cust_MO,City Utilities of Springfield - (MO)
+eia861_utility_reliability,eia861_reliability:17839:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.79,saifi_OR,City of Springfield - (OR)
+eia861_utility_reliability,eia861_reliability:17839:OR,ieee_customers,2025-01-01T00:00:00Z,33482.0,cust_OR,City of Springfield - (OR)
+eia861_utility_reliability,eia861_reliability:17845:UT,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.445,saifi_UT,City of Springville - (UT)
+eia861_utility_reliability,eia861_reliability:17845:UT,ieee_customers,2025-01-01T00:00:00Z,13469.0,cust_UT,City of Springville - (UT)
+eia861_utility_reliability,eia861_reliability:17896:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.73,saifi_CA,City of Shasta Lake - (CA)
+eia861_utility_reliability,eia861_reliability:17896:CA,ieee_customers,2025-01-01T00:00:00Z,4606.0,cust_CA,City of Shasta Lake - (CA)
+eia861_utility_reliability,eia861_reliability:18019:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.961,saifi_MN,Stearns Cooperative Elec Assn
+eia861_utility_reliability,eia861_reliability:18019:MN,ieee_customers,2025-01-01T00:00:00Z,28917.0,cust_MN,Stearns Cooperative Elec Assn
+eia861_utility_reliability,eia861_reliability:18022:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.574,saifi_NC,City of Statesville - (NC)
+eia861_utility_reliability,eia861_reliability:18022:NC,ieee_customers,2025-01-01T00:00:00Z,15253.0,cust_NC,City of Statesville - (NC)
+eia861_utility_reliability,eia861_reliability:18047:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.74,saifi_MN,Steele-Waseca Cooperative Electric
+eia861_utility_reliability,eia861_reliability:18047:MN,ieee_customers,2025-01-01T00:00:00Z,12052.0,cust_MN,Steele-Waseca Cooperative Electric
+eia861_utility_reliability,eia861_reliability:18085:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.834,saifi_OH,South Central Power Company
+eia861_utility_reliability,eia861_reliability:18085:OH,ieee_customers,2025-01-01T00:00:00Z,127185.0,cust_OH,South Central Power Company
+eia861_utility_reliability,eia861_reliability:18125:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.55,saifi_OK,Stillwater Utilities Authority
+eia861_utility_reliability,eia861_reliability:18125:OK,ieee_customers,2025-01-01T00:00:00Z,22135.0,cust_OK,Stillwater Utilities Authority
+eia861_utility_reliability,eia861_reliability:18181:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.329,saifi_WI,City of Stoughton - (WI)
+eia861_utility_reliability,eia861_reliability:18181:WI,ieee_customers,2025-01-01T00:00:00Z,9475.0,cust_WI,City of Stoughton - (WI)
+eia861_utility_reliability,eia861_reliability:18203:AL,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.064,saifi_AL,Tallapoosa River Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:18203:AL,ieee_customers,2025-01-01T00:00:00Z,31143.0,cust_AL,Tallapoosa River Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:18249:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.26,saifi_WI,City of Sturgeon Bay - (WI)
+eia861_utility_reliability,eia861_reliability:18249:WI,ieee_customers,2025-01-01T00:00:00Z,9725.0,cust_WI,City of Sturgeon Bay - (WI)
+eia861_utility_reliability,eia861_reliability:18252:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.372,saifi_MI,City of Sturgis - (MI)
+eia861_utility_reliability,eia861_reliability:18252:MI,ieee_customers,2025-01-01T00:00:00Z,7169.0,cust_MI,City of Sturgis - (MI)
+eia861_utility_reliability,eia861_reliability:18280:AZ,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.826,saifi_AZ,Sulphur Springs Valley E C Inc
+eia861_utility_reliability,eia861_reliability:18280:AZ,ieee_customers,2025-01-01T00:00:00Z,54786.0,cust_AZ,Sulphur Springs Valley E C Inc
+eia861_utility_reliability,eia861_reliability:18312:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.14,saifi_WI,Sun Prairie Utilities
+eia861_utility_reliability,eia861_reliability:18312:WI,ieee_customers,2025-01-01T00:00:00Z,18906.0,cust_WI,Sun Prairie Utilities
+eia861_utility_reliability,eia861_reliability:18336:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.32,saifi_WI,Superior Water and Light Co
+eia861_utility_reliability,eia861_reliability:18336:WI,ieee_customers,2025-01-01T00:00:00Z,14818.0,cust_WI,Superior Water and Light Co
+eia861_utility_reliability,eia861_reliability:18339:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.814,saifi_NC,Surry-Yadkin Elec Member Corp
+eia861_utility_reliability,eia861_reliability:18339:NC,ieee_customers,2025-01-01T00:00:00Z,28798.0,cust_NC,Surry-Yadkin Elec Member Corp
+eia861_utility_reliability,eia861_reliability:18360:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.24,saifi_FL,Suwannee Valley Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:18360:FL,ieee_customers,2025-01-01T00:00:00Z,29092.0,cust_FL,Suwannee Valley Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:18429:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.893,saifi_WA,City of Tacoma - (WA)
+eia861_utility_reliability,eia861_reliability:18429:WA,ieee_customers,2025-01-01T00:00:00Z,161290.0,cust_WA,City of Tacoma - (WA)
+eia861_utility_reliability,eia861_reliability:18449:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.565,saifi_FL,"Talquin Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:18449:FL,ieee_customers,2025-01-01T00:00:00Z,56006.0,cust_FL,"Talquin Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:18454:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.847,saifi_FL,Tampa Electric Co
+eia861_utility_reliability,eia861_reliability:18454:FL,ieee_customers,2025-01-01T00:00:00Z,880841.0,cust_FL,Tampa Electric Co
+eia861_utility_reliability,eia861_reliability:18488:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.412,saifi_MA,City of Taunton - (MA)
+eia861_utility_reliability,eia861_reliability:18488:MA,ieee_customers,2025-01-01T00:00:00Z,39801.0,cust_MA,City of Taunton - (MA)
+eia861_utility_reliability,eia861_reliability:18498:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.61,saifi_KY,Taylor County Rural E C C
+eia861_utility_reliability,eia861_reliability:18498:KY,ieee_customers,2025-01-01T00:00:00Z,28162.0,cust_KY,Taylor County Rural E C C
+eia861_utility_reliability,eia861_reliability:18848:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.172,saifi_GA,City of Thomasville - (GA)
+eia861_utility_reliability,eia861_reliability:18848:GA,ieee_customers,2025-01-01T00:00:00Z,16598.0,cust_GA,City of Thomasville - (GA)
+eia861_utility_reliability,eia861_reliability:1886:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.91,saifi_KY,Blue Grass Energy Coop Corp
+eia861_utility_reliability,eia861_reliability:1886:KY,ieee_customers,2025-01-01T00:00:00Z,63305.0,cust_KY,Blue Grass Energy Coop Corp
+eia861_utility_reliability,eia861_reliability:1889:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.22,saifi_NC,Blue Ridge Elec Member Corp - (NC)
+eia861_utility_reliability,eia861_reliability:1889:NC,ieee_customers,2025-01-01T00:00:00Z,80146.0,cust_NC,Blue Ridge Elec Member Corp - (NC)
+eia861_utility_reliability,eia861_reliability:1891:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.729,saifi_GA,Blue Ridge Mountain EMC - (GA)
+eia861_utility_reliability,eia861_reliability:1891:GA,ieee_customers,2025-01-01T00:00:00Z,39161.0,cust_GA,Blue Ridge Mountain EMC - (GA)
+eia861_utility_reliability,eia861_reliability:1892:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.305,saifi_TX,"Bluebonnet Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:1892:TX,ieee_customers,2025-01-01T00:00:00Z,144059.0,cust_TX,"Bluebonnet Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:18940:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.8,saifi_IN,Tipmont Rural Elec Member Corp
+eia861_utility_reliability,eia861_reliability:18940:IN,ieee_customers,2025-01-01T00:00:00Z,32292.0,cust_IN,Tipmont Rural Elec Member Corp
+eia861_utility_reliability,eia861_reliability:18955:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.64,saifi_IL,"Tri-County Electric Coop, Inc (IL)"
+eia861_utility_reliability,eia861_reliability:18955:IL,ieee_customers,2025-01-01T00:00:00Z,16715.0,cust_IL,"Tri-County Electric Coop, Inc (IL)"
+eia861_utility_reliability,eia861_reliability:18957:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.65,saifi_NC,Tri-County Elec Member Corp (NC)
+eia861_utility_reliability,eia861_reliability:18957:NC,ieee_customers,2025-01-01T00:00:00Z,27418.0,cust_NC,Tri-County Elec Member Corp (NC)
+eia861_utility_reliability,eia861_reliability:18976:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.362,saifi_TX,Trinity Valley Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:18976:TX,ieee_customers,2025-01-01T00:00:00Z,88517.0,cust_TX,Trinity Valley Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:18997:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.953,saifi_OH,The Toledo Edison Co
+eia861_utility_reliability,eia861_reliability:18997:OH,ieee_customers,2025-01-01T00:00:00Z,313541.0,cust_OH,The Toledo Edison Co
+eia861_utility_reliability,eia861_reliability:19108:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.494,saifi_NC,Tideland Electric Member Corp
+eia861_utility_reliability,eia861_reliability:19108:NC,ieee_customers,2025-01-01T00:00:00Z,24442.0,cust_NC,Tideland Electric Member Corp
+eia861_utility_reliability,eia861_reliability:19125:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.76,saifi_MI,City of Traverse City - (MI)
+eia861_utility_reliability,eia861_reliability:19125:MI,ieee_customers,2025-01-01T00:00:00Z,13956.0,cust_MI,City of Traverse City - (MI)
+eia861_utility_reliability,eia861_reliability:19156:WY,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.5,saifi_WY,Powder River Energy Corp
+eia861_utility_reliability,eia861_reliability:19156:WY,ieee_customers,2025-01-01T00:00:00Z,27766.0,cust_WY,Powder River Energy Corp
+eia861_utility_reliability,eia861_reliability:19157:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.857,saifi_IA,MiEnergy Cooperative
+eia861_utility_reliability,eia861_reliability:19157:IA,ieee_customers,2025-01-01T00:00:00Z,7311.0,cust_IA,MiEnergy Cooperative
+eia861_utility_reliability,eia861_reliability:19157:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.082,saifi_MN,MiEnergy Cooperative
+eia861_utility_reliability,eia861_reliability:19157:MN,ieee_customers,2025-01-01T00:00:00Z,16405.0,cust_MN,MiEnergy Cooperative
+eia861_utility_reliability,eia861_reliability:19159:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.67,saifi_TX,"Tri-County Electric Coop, Inc (TX)"
+eia861_utility_reliability,eia861_reliability:19159:TX,ieee_customers,2025-01-01T00:00:00Z,144322.0,cust_TX,"Tri-County Electric Coop, Inc (TX)"
+eia861_utility_reliability,eia861_reliability:19161:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.395,saifi_FL,"Tri-County Electric Coop, Inc (FL)"
+eia861_utility_reliability,eia861_reliability:19161:FL,ieee_customers,2025-01-01T00:00:00Z,19681.4,cust_FL,"Tri-County Electric Coop, Inc (FL)"
+eia861_utility_reliability,eia861_reliability:19162:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.91,saifi_KY,Tri-County Elec Member Corp (TN)
+eia861_utility_reliability,eia861_reliability:19162:KY,ieee_customers,2025-01-01T00:00:00Z,26277.0,cust_KY,Tri-County Elec Member Corp (TN)
+eia861_utility_reliability,eia861_reliability:19162:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.91,saifi_TN,Tri-County Elec Member Corp (TN)
+eia861_utility_reliability,eia861_reliability:19162:TN,ieee_customers,2025-01-01T00:00:00Z,26277.0,cust_TN,Tri-County Elec Member Corp (TN)
+eia861_utility_reliability,eia861_reliability:19189:AZ,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.73,saifi_AZ,Trico Electric Cooperative Inc
+eia861_utility_reliability,eia861_reliability:19189:AZ,ieee_customers,2025-01-01T00:00:00Z,56123.0,cust_AZ,Trico Electric Cooperative Inc
+eia861_utility_reliability,eia861_reliability:19219:AL,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.253,saifi_AL,Diverse Power Incorporated
+eia861_utility_reliability,eia861_reliability:19219:AL,ieee_customers,2025-01-01T00:00:00Z,698.0,cust_AL,Diverse Power Incorporated
+eia861_utility_reliability,eia861_reliability:19219:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.211,saifi_GA,Diverse Power Incorporated
+eia861_utility_reliability,eia861_reliability:19219:GA,ieee_customers,2025-01-01T00:00:00Z,37274.0,cust_GA,Diverse Power Incorporated
+eia861_utility_reliability,eia861_reliability:19266:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.039,saifi_TN,Tullahoma Board-Public Utils
+eia861_utility_reliability,eia861_reliability:19266:TN,ieee_customers,2025-01-01T00:00:00Z,11215.0,cust_TN,Tullahoma Board-Public Utils
+eia861_utility_reliability,eia861_reliability:19281:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.66,saifi_CA,Turlock Irrigation District
+eia861_utility_reliability,eia861_reliability:19281:CA,ieee_customers,2025-01-01T00:00:00Z,91168.0,cust_CA,Turlock Irrigation District
+eia861_utility_reliability,eia861_reliability:19324:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.508,saifi_WI,Two Rivers Water & Light
+eia861_utility_reliability,eia861_reliability:19324:WI,ieee_customers,2025-01-01T00:00:00Z,6193.0,cust_WI,Two Rivers Water & Light
+eia861_utility_reliability,eia861_reliability:19325:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.998,saifi_OR,Umatilla Electric Coop Assn
+eia861_utility_reliability,eia861_reliability:19325:OR,ieee_customers,2025-01-01T00:00:00Z,17097.0,cust_OR,Umatilla Electric Coop Assn
+eia861_utility_reliability,eia861_reliability:1936:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.388,saifi_TN,Bolivar Energy Authority
+eia861_utility_reliability,eia861_reliability:1936:TN,ieee_customers,2025-01-01T00:00:00Z,11441.0,cust_TN,Bolivar Energy Authority
+eia861_utility_reliability,eia861_reliability:19390:PA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.58,saifi_PA,"UGI Utilities, Inc"
+eia861_utility_reliability,eia861_reliability:19390:PA,ieee_customers,2025-01-01T00:00:00Z,62704.0,cust_PA,"UGI Utilities, Inc"
+eia861_utility_reliability,eia861_reliability:19396:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.82,saifi_MI,Tri-County Electric Coop (MI)
+eia861_utility_reliability,eia861_reliability:19396:MI,ieee_customers,2025-01-01T00:00:00Z,27394.0,cust_MI,Tri-County Electric Coop (MI)
+eia861_utility_reliability,eia861_reliability:19435:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.678,saifi_NC,Union Electric Membership Corp - (NC)
+eia861_utility_reliability,eia861_reliability:19435:NC,ieee_customers,2025-01-01T00:00:00Z,88138.0,cust_NC,Union Electric Membership Corp - (NC)
+eia861_utility_reliability,eia861_reliability:19436:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.18,saifi_MO,Union Electric Co - (MO)
+eia861_utility_reliability,eia861_reliability:19436:MO,ieee_customers,2025-01-01T00:00:00Z,1284472.0,cust_MO,Union Electric Co - (MO)
+eia861_utility_reliability,eia861_reliability:19445:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.983,saifi_IN,"Southern Indiana R E C, Inc"
+eia861_utility_reliability,eia861_reliability:19445:IN,ieee_customers,2025-01-01T00:00:00Z,9713.0,cust_IN,"Southern Indiana R E C, Inc"
+eia861_utility_reliability,eia861_reliability:19446:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.877,saifi_KY,Duke Energy Kentucky
+eia861_utility_reliability,eia861_reliability:19446:KY,ieee_customers,2025-01-01T00:00:00Z,152376.0,cust_KY,Duke Energy Kentucky
+eia861_utility_reliability,eia861_reliability:19490:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.232,saifi_TX,United Electric Coop Service Inc - (TX)
+eia861_utility_reliability,eia861_reliability:19490:TX,ieee_customers,2025-01-01T00:00:00Z,132200.0,cust_TX,United Electric Coop Service Inc - (TX)
+eia861_utility_reliability,eia861_reliability:19497:CT,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.66,saifi_CT,United Illuminating Co
+eia861_utility_reliability,eia861_reliability:19497:CT,ieee_customers,2025-01-01T00:00:00Z,347254.0,cust_CT,United Illuminating Co
+eia861_utility_reliability,eia861_reliability:19499:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.18,saifi_CO,"United Power, Inc"
+eia861_utility_reliability,eia861_reliability:19499:CO,ieee_customers,2025-01-01T00:00:00Z,117131.0,cust_CO,"United Power, Inc"
+eia861_utility_reliability,eia861_reliability:19501:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.12,saifi_OH,"Union Rural Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:19501:OH,ieee_customers,2025-01-01T00:00:00Z,12813.0,cust_OH,"Union Rural Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:19502:ID,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.52,saifi_ID,"United Electric Co-op, Inc - (ID)"
+eia861_utility_reliability,eia861_reliability:19502:ID,ieee_customers,2025-01-01T00:00:00Z,7692.0,cust_ID,"United Electric Co-op, Inc - (ID)"
+eia861_utility_reliability,eia861_reliability:19545:MT,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.433,saifi_MT,"Black Hills Power, Inc."
+eia861_utility_reliability,eia861_reliability:19545:MT,ieee_customers,2025-01-01T00:00:00Z,47.0,cust_MT,"Black Hills Power, Inc."
+eia861_utility_reliability,eia861_reliability:19545:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.265,saifi_SD,"Black Hills Power, Inc."
+eia861_utility_reliability,eia861_reliability:19545:SD,ieee_customers,2025-01-01T00:00:00Z,82900.0,cust_SD,"Black Hills Power, Inc."
+eia861_utility_reliability,eia861_reliability:19545:WY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.254,saifi_WY,"Black Hills Power, Inc."
+eia861_utility_reliability,eia861_reliability:19545:WY,ieee_customers,2025-01-01T00:00:00Z,2857.0,cust_WY,"Black Hills Power, Inc."
+eia861_utility_reliability,eia861_reliability:19558:AK,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.36,saifi_AK,Homer Electric Assn Inc
+eia861_utility_reliability,eia861_reliability:19558:AK,ieee_customers,2025-01-01T00:00:00Z,34587.0,cust_AK,Homer Electric Assn Inc
+eia861_utility_reliability,eia861_reliability:19578:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.2,saifi_MI,Upper Peninsula Power Company
+eia861_utility_reliability,eia861_reliability:19578:MI,ieee_customers,2025-01-01T00:00:00Z,58485.0,cust_MI,Upper Peninsula Power Company
+eia861_utility_reliability,eia861_reliability:19579:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.597,saifi_TX,Upshur Rural Elec Coop Corp
+eia861_utility_reliability,eia861_reliability:19579:TX,ieee_customers,2025-01-01T00:00:00Z,50881.0,cust_TX,Upshur Rural Elec Coop Corp
+eia861_utility_reliability,eia861_reliability:19667:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.433,saifi_IN,Utilities Dist-Western IN REMC
+eia861_utility_reliability,eia861_reliability:19667:IN,ieee_customers,2025-01-01T00:00:00Z,20030.0,cust_IN,Utilities Dist-Western IN REMC
+eia861_utility_reliability,eia861_reliability:19728:AZ,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.936,saifi_AZ,"UNS Electric, Inc"
+eia861_utility_reliability,eia861_reliability:19728:AZ,ieee_customers,2025-01-01T00:00:00Z,108034.0,cust_AZ,"UNS Electric, Inc"
+eia861_utility_reliability,eia861_reliability:19790:ND,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.65,saifi_ND,Verendrye Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:19790:ND,ieee_customers,2025-01-01T00:00:00Z,20746.0,cust_ND,Verendrye Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:19791:VT,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.06,saifi_VT,"Vermont Electric Cooperative, Inc"
+eia861_utility_reliability,eia861_reliability:19791:VT,ieee_customers,2025-01-01T00:00:00Z,40952.0,cust_VT,"Vermont Electric Cooperative, Inc"
+eia861_utility_reliability,eia861_reliability:19806:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.2,saifi_TX,"Victoria Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:19806:TX,ieee_customers,2025-01-01T00:00:00Z,25198.0,cust_TX,"Victoria Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:19840:NV,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.844,saifi_NV,"Valley Electric Assn, Inc"
+eia861_utility_reliability,eia861_reliability:19840:NV,ieee_customers,2025-01-01T00:00:00Z,24626.0,cust_NV,"Valley Electric Assn, Inc"
+eia861_utility_reliability,eia861_reliability:19951:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.512,saifi_OH,City of Wadsworth - (OH)
+eia861_utility_reliability,eia861_reliability:19951:OH,ieee_customers,2025-01-01T00:00:00Z,13866.0,cust_OH,City of Wadsworth - (OH)
+eia861_utility_reliability,eia861_reliability:19981:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.935,saifi_NC,Wake Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:19981:NC,ieee_customers,2025-01-01T00:00:00Z,58110.0,cust_NC,Wake Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:2001:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.65,saifi_MO,Boone Electric Coop
+eia861_utility_reliability,eia861_reliability:2001:MO,ieee_customers,2025-01-01T00:00:00Z,35882.0,cust_MO,Boone Electric Coop
+eia861_utility_reliability,eia861_reliability:20065:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.65,saifi_GA,Walton Electric Member Corp
+eia861_utility_reliability,eia861_reliability:20065:GA,ieee_customers,2025-01-01T00:00:00Z,142230.0,cust_GA,Walton Electric Member Corp
+eia861_utility_reliability,eia861_reliability:2008:NV,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.95,saifi_NV,City of Boulder City - (NV)
+eia861_utility_reliability,eia861_reliability:2008:NV,ieee_customers,2025-01-01T00:00:00Z,8327.0,cust_NV,City of Boulder City - (NV)
+eia861_utility_reliability,eia861_reliability:20130:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.208,saifi_KY,Warren Rural Elec Coop Corp
+eia861_utility_reliability,eia861_reliability:20130:KY,ieee_customers,2025-01-01T00:00:00Z,76489.0,cust_KY,Warren Rural Elec Coop Corp
+eia861_utility_reliability,eia861_reliability:20169:ID,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.89,saifi_ID,Avista Corp
+eia861_utility_reliability,eia861_reliability:20169:ID,ieee_customers,2025-01-01T00:00:00Z,148201.0,cust_ID,Avista Corp
+eia861_utility_reliability,eia861_reliability:20169:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.97,saifi_WA,Avista Corp
+eia861_utility_reliability,eia861_reliability:20169:WA,ieee_customers,2025-01-01T00:00:00Z,277040.0,cust_WA,Avista Corp
+eia861_utility_reliability,eia861_reliability:20187:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.122,saifi_SD,Watertown Municipal Utilities
+eia861_utility_reliability,eia861_reliability:20187:SD,ieee_customers,2025-01-01T00:00:00Z,14608.0,cust_SD,Watertown Municipal Utilities
+eia861_utility_reliability,eia861_reliability:20211:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.31,saifi_WI,Village of Waunakee - (WI)
+eia861_utility_reliability,eia861_reliability:20211:WI,ieee_customers,2025-01-01T00:00:00Z,7564.0,cust_WI,Village of Waunakee - (WI)
+eia861_utility_reliability,eia861_reliability:20213:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.066,saifi_WI,Waupun Utilities
+eia861_utility_reliability,eia861_reliability:20213:WI,ieee_customers,2025-01-01T00:00:00Z,4533.0,cust_WI,Waupun Utilities
+eia861_utility_reliability,eia861_reliability:20363:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.949,saifi_MO,West Central Electric Coop Inc - (MO)
+eia861_utility_reliability,eia861_reliability:20363:MO,ieee_customers,2025-01-01T00:00:00Z,15724.0,cust_MO,West Central Electric Coop Inc - (MO)
+eia861_utility_reliability,eia861_reliability:20371:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.883,saifi_FL,"West Florida El Coop Assn, Inc"
+eia861_utility_reliability,eia861_reliability:20371:FL,ieee_customers,2025-01-01T00:00:00Z,29439.0,cust_FL,"West Florida El Coop Assn, Inc"
+eia861_utility_reliability,eia861_reliability:20377:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.838,saifi_KY,West Kentucky Rural E C C
+eia861_utility_reliability,eia861_reliability:20377:KY,ieee_customers,2025-01-01T00:00:00Z,40562.0,cust_KY,West Kentucky Rural E C C
+eia861_utility_reliability,eia861_reliability:20401:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.3,saifi_SD,West River Electric Assn Inc
+eia861_utility_reliability,eia861_reliability:20401:SD,ieee_customers,2025-01-01T00:00:00Z,21246.0,cust_SD,West River Electric Assn Inc
+eia861_utility_reliability,eia861_reliability:20404:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.407,saifi_TX,AEP Texas North Company
+eia861_utility_reliability,eia861_reliability:20404:TX,ieee_customers,2025-01-01T00:00:00Z,200476.0,cust_TX,AEP Texas North Company
+eia861_utility_reliability,eia861_reliability:20413:ND,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.16,saifi_ND,Mountrail-Williams Elec Coop
+eia861_utility_reliability,eia861_reliability:20413:ND,ieee_customers,2025-01-01T00:00:00Z,19270.0,cust_ND,Mountrail-Williams Elec Coop
+eia861_utility_reliability,eia861_reliability:20477:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.29,saifi_OH,City of Westerville - (OH)
+eia861_utility_reliability,eia861_reliability:20477:OH,ieee_customers,2025-01-01T00:00:00Z,18095.0,cust_OH,City of Westerville - (OH)
+eia861_utility_reliability,eia861_reliability:20481:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.848,saifi_MA,City of Westfield - (MA)
+eia861_utility_reliability,eia861_reliability:20481:MA,ieee_customers,2025-01-01T00:00:00Z,18183.0,cust_MA,City of Westfield - (MA)
+eia861_utility_reliability,eia861_reliability:20510:KS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.44,saifi_KS,"Wheatland Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:20510:KS,ieee_customers,2025-01-01T00:00:00Z,32361.0,cust_KS,"Wheatland Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:20521:WV,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.263,saifi_WV,Wheeling Power Co
+eia861_utility_reliability,eia861_reliability:20521:WV,ieee_customers,2025-01-01T00:00:00Z,41032.0,cust_WV,Wheeling Power Co
+eia861_utility_reliability,eia861_reliability:2054:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.423,saifi_OH,City of Bowling Green - (OH)
+eia861_utility_reliability,eia861_reliability:2054:OH,ieee_customers,2025-01-01T00:00:00Z,15008.0,cust_OH,City of Bowling Green - (OH)
+eia861_utility_reliability,eia861_reliability:2056:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.524,saifi_KY,City of Bowling Green - (KY)
+eia861_utility_reliability,eia861_reliability:2056:KY,ieee_customers,2025-01-01T00:00:00Z,31027.0,cust_KY,City of Bowling Green - (KY)
+eia861_utility_reliability,eia861_reliability:20603:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.92,saifi_IN,Northeastern Rural E M C
+eia861_utility_reliability,eia861_reliability:20603:IN,ieee_customers,2025-01-01T00:00:00Z,32900.0,cust_IN,Northeastern Rural E M C
+eia861_utility_reliability,eia861_reliability:20737:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.393,saifi_MN,Willmar Municipal Utilities (MN)
+eia861_utility_reliability,eia861_reliability:20737:MN,ieee_customers,2025-01-01T00:00:00Z,10610.0,cust_MN,Willmar Municipal Utilities (MN)
+eia861_utility_reliability,eia861_reliability:20785:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.546,saifi_NC,City of Wilson - (NC)
+eia861_utility_reliability,eia861_reliability:20785:NC,ieee_customers,2025-01-01T00:00:00Z,38293.0,cust_NC,City of Wilson - (NC)
+eia861_utility_reliability,eia861_reliability:20793:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.02,saifi_TN,City of Winchester - (TN)
+eia861_utility_reliability,eia861_reliability:20793:TN,ieee_customers,2025-01-01T00:00:00Z,6868.0,cust_TN,City of Winchester - (TN)
+eia861_utility_reliability,eia861_reliability:207:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.053,saifi_CA,Alameda Municipal Power
+eia861_utility_reliability,eia861_reliability:207:CA,ieee_customers,2025-01-01T00:00:00Z,37322.0,cust_CA,Alameda Municipal Power
+eia861_utility_reliability,eia861_reliability:20841:AL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.528,saifi_AL,"Wiregrass Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:20841:AL,ieee_customers,2025-01-01T00:00:00Z,26902.0,cust_AL,"Wiregrass Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:20847:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.9,saifi_WI,Wisconsin Electric Power Co
+eia861_utility_reliability,eia861_reliability:20847:WI,ieee_customers,2025-01-01T00:00:00Z,1228534.0,cust_WI,Wisconsin Electric Power Co
+eia861_utility_reliability,eia861_reliability:20860:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.44,saifi_WI,Wisconsin Public Service Corp
+eia861_utility_reliability,eia861_reliability:20860:WI,ieee_customers,2025-01-01T00:00:00Z,469667.0,cust_WI,Wisconsin Public Service Corp
+eia861_utility_reliability,eia861_reliability:20885:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.45,saifi_FL,Withlacoochee River Elec Coop
+eia861_utility_reliability,eia861_reliability:20885:FL,ieee_customers,2025-01-01T00:00:00Z,271246.0,cust_FL,Withlacoochee River Elec Coop
+eia861_utility_reliability,eia861_reliability:2089:CT,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.61,saifi_CT,Bozrah Light & Power Company
+eia861_utility_reliability,eia861_reliability:2089:CT,ieee_customers,2025-01-01T00:00:00Z,2791.0,cust_CT,Bozrah Light & Power Company
+eia861_utility_reliability,eia861_reliability:20927:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.31,saifi_TX,"Wood County Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:20927:TX,ieee_customers,2025-01-01T00:00:00Z,42180.0,cust_TX,"Wood County Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:20963:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.42,saifi_AR,Woodruff Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:20963:AR,ieee_customers,2025-01-01T00:00:00Z,19945.0,cust_AR,Woodruff Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:20996:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.561,saifi_MN,Wright-Hennepin Coop Elec Assn
+eia861_utility_reliability,eia861_reliability:20996:MN,ieee_customers,2025-01-01T00:00:00Z,56939.0,cust_MN,Wright-Hennepin Coop Elec Assn
+eia861_utility_reliability,eia861_reliability:21002:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.512,saifi_SC,York Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:21002:SC,ieee_customers,2025-01-01T00:00:00Z,73706.0,cust_SC,York Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:21081:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.005,saifi_CO,Yampa Valley Electric Assn Inc
+eia861_utility_reliability,eia861_reliability:21081:CO,ieee_customers,2025-01-01T00:00:00Z,29128.0,cust_CO,Yampa Valley Electric Assn Inc
+eia861_utility_reliability,eia861_reliability:21158:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.264,saifi_MI,City of Zeeland - (MI)
+eia861_utility_reliability,eia861_reliability:21158:MI,ieee_customers,2025-01-01T00:00:00Z,7098.0,cust_MI,City of Zeeland - (MI)
+eia861_utility_reliability,eia861_reliability:21244:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.445,saifi_VA,"Southside Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:21244:VA,ieee_customers,2025-01-01T00:00:00Z,59312.0,cust_VA,"Southside Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:2138:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.305,saifi_MN,Brainerd Public Utilities
+eia861_utility_reliability,eia861_reliability:2138:MN,ieee_customers,2025-01-01T00:00:00Z,8424.0,cust_MN,Brainerd Public Utilities
+eia861_utility_reliability,eia861_reliability:213:AK,ieee_saifi_with_med,2025-01-01T00:00:00Z,7.73,saifi_AK,Alaska Electric Light & Power Co.
+eia861_utility_reliability,eia861_reliability:213:AK,ieee_customers,2025-01-01T00:00:00Z,17935.0,cust_AK,Alaska Electric Light & Power Co.
+eia861_utility_reliability,eia861_reliability:2144:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.28,saifi_MA,Town of Braintree - (MA)
+eia861_utility_reliability,eia861_reliability:2144:MA,ieee_customers,2025-01-01T00:00:00Z,16623.0,cust_MA,Town of Braintree - (MA)
+eia861_utility_reliability,eia861_reliability:21567:LA,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.2,saifi_LA,"Washington-St Tammany E C, Inc"
+eia861_utility_reliability,eia861_reliability:21567:LA,ieee_customers,2025-01-01T00:00:00Z,55871.0,cust_LA,"Washington-St Tammany E C, Inc"
+eia861_utility_reliability,eia861_reliability:21632:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.56,saifi_NC,EnergyUnited Elec Member Corp
+eia861_utility_reliability,eia861_reliability:21632:NC,ieee_customers,2025-01-01T00:00:00Z,133277.0,cust_NC,EnergyUnited Elec Member Corp
+eia861_utility_reliability,eia861_reliability:22053:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.624,saifi_KY,Kentucky Power Co
+eia861_utility_reliability,eia861_reliability:22053:KY,ieee_customers,2025-01-01T00:00:00Z,160774.0,cust_KY,Kentucky Power Co
+eia861_utility_reliability,eia861_reliability:2247:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.79,saifi_TN,City of Bristol - (TN)
+eia861_utility_reliability,eia861_reliability:2247:TN,ieee_customers,2025-01-01T00:00:00Z,34999.0,cust_TN,City of Bristol - (TN)
+eia861_utility_reliability,eia861_reliability:2248:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.244,saifi_VA,Bristol Virginia Utilities
+eia861_utility_reliability,eia861_reliability:2248:VA,ieee_customers,2025-01-01T00:00:00Z,15989.0,cust_VA,Bristol Virginia Utilities
+eia861_utility_reliability,eia861_reliability:22500:KS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.171,saifi_KS,"Evergy Kansas Central, Inc"
+eia861_utility_reliability,eia861_reliability:22500:KS,ieee_customers,2025-01-01T00:00:00Z,394945.0,cust_KS,"Evergy Kansas Central, Inc"
+eia861_utility_reliability,eia861_reliability:22815:MS,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.81,saifi_MS,Delta Electric Power Assn
+eia861_utility_reliability,eia861_reliability:22815:MS,ieee_customers,2025-01-01T00:00:00Z,28950.0,cust_MS,Delta Electric Power Assn
+eia861_utility_reliability,eia861_reliability:22822:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.26,saifi_IN,Clark County Rural E M C - (IN)
+eia861_utility_reliability,eia861_reliability:22822:IN,ieee_customers,2025-01-01T00:00:00Z,28999.0,cust_IN,Clark County Rural E M C - (IN)
+eia861_utility_reliability,eia861_reliability:2285:SD,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.084,saifi_SD,City of Brookings - (SD)
+eia861_utility_reliability,eia861_reliability:2285:SD,ieee_customers,2025-01-01T00:00:00Z,12388.0,cust_SD,City of Brookings - (SD)
+eia861_utility_reliability,eia861_reliability:230:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.88,saifi_GA,Albany Utility Board
+eia861_utility_reliability,eia861_reliability:230:GA,ieee_customers,2025-01-01T00:00:00Z,32159.0,cust_GA,Albany Utility Board
+eia861_utility_reliability,eia861_reliability:232:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.06,saifi_NC,City of Albemarle - (NC)
+eia861_utility_reliability,eia861_reliability:232:NC,ieee_customers,2025-01-01T00:00:00Z,12505.0,cust_NC,City of Albemarle - (NC)
+eia861_utility_reliability,eia861_reliability:2409:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.991,saifi_TX,Brownsville Public Utilities Board
+eia861_utility_reliability,eia861_reliability:2409:TX,ieee_customers,2025-01-01T00:00:00Z,60417.0,cust_TX,Brownsville Public Utilities Board
+eia861_utility_reliability,eia861_reliability:24211:AZ,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.646,saifi_AZ,Tucson Electric Power Co
+eia861_utility_reliability,eia861_reliability:24211:AZ,ieee_customers,2025-01-01T00:00:00Z,460504.0,cust_AZ,Tucson Electric Power Co
+eia861_utility_reliability,eia861_reliability:24590:NH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.36,saifi_NH,Unitil Energy Systems
+eia861_utility_reliability,eia861_reliability:24590:NH,ieee_customers,2025-01-01T00:00:00Z,80020.0,cust_NH,Unitil Energy Systems
+eia861_utility_reliability,eia861_reliability:24753:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.54,saifi_IN,Boone County Rural EMC
+eia861_utility_reliability,eia861_reliability:24753:IN,ieee_customers,2025-01-01T00:00:00Z,19861.0,cust_IN,Boone County Rural EMC
+eia861_utility_reliability,eia861_reliability:24889:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.641,saifi_NC,Brunswick Electric Member Corp
+eia861_utility_reliability,eia861_reliability:24889:NC,ieee_customers,2025-01-01T00:00:00Z,118324.0,cust_NC,Brunswick Electric Member Corp
+eia861_utility_reliability,eia861_reliability:24949:ND,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.768,saifi_ND,Cass County Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:24949:ND,ieee_customers,2025-01-01T00:00:00Z,60022.0,cust_ND,Cass County Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:2502:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.195,saifi_OH,"Buckeye Rural Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:2502:OH,ieee_customers,2025-01-01T00:00:00Z,18888.0,cust_OH,"Buckeye Rural Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:2507:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.811,saifi_CA,City of Burbank Water and Power - (CA)
+eia861_utility_reliability,eia861_reliability:2507:CA,ieee_customers,2025-01-01T00:00:00Z,54898.0,cust_CA,City of Burbank Water and Power - (CA)
+eia861_utility_reliability,eia861_reliability:25177:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.35,saifi_MN,Dakota Electric Association
+eia861_utility_reliability,eia861_reliability:25177:MN,ieee_customers,2025-01-01T00:00:00Z,117505.0,cust_MN,Dakota Electric Association
+eia861_utility_reliability,eia861_reliability:25295:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.307,saifi_IN,Western Indiana Energy REMC
+eia861_utility_reliability,eia861_reliability:25295:IN,ieee_customers,2025-01-01T00:00:00Z,16813.0,cust_IN,Western Indiana Energy REMC
+eia861_utility_reliability,eia861_reliability:26510:NH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.072,saifi_NH,Liberty Utilities (Granite State Electri
+eia861_utility_reliability,eia861_reliability:26510:NH,ieee_customers,2025-01-01T00:00:00Z,48072.0,cust_NH,Liberty Utilities (Granite State Electri
+eia861_utility_reliability,eia861_reliability:2651:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.59,saifi_OH,Butler Rural Electric Coop Inc - (OH)
+eia861_utility_reliability,eia861_reliability:2651:OH,ieee_customers,2025-01-01T00:00:00Z,11916.0,cust_OH,Butler Rural Electric Coop Inc - (OH)
+eia861_utility_reliability,eia861_reliability:2652:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.453,saifi_IA,Butler County Rural Elec Coop - (IA)
+eia861_utility_reliability,eia861_reliability:2652:IA,ieee_customers,2025-01-01T00:00:00Z,5110.0,cust_IA,Butler County Rural Elec Coop - (IA)
+eia861_utility_reliability,eia861_reliability:27222:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.84,saifi_TN,City of Ripley - (TN)
+eia861_utility_reliability,eia861_reliability:27222:TN,ieee_customers,2025-01-01T00:00:00Z,6308.0,cust_TN,City of Ripley - (TN)
+eia861_utility_reliability,eia861_reliability:27238:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.0,saifi_MO,"Southwest Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:27238:MO,ieee_customers,2025-01-01T00:00:00Z,44904.0,cust_MO,"Southwest Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:27369:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.537,saifi_TX,Taylor Electric Coop Inc - (TX)
+eia861_utility_reliability,eia861_reliability:27369:TX,ieee_customers,2025-01-01T00:00:00Z,21359.0,cust_TX,Taylor Electric Coop Inc - (TX)
+eia861_utility_reliability,eia861_reliability:2812:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.04,saifi_GA,City of Calhoun - (GA)
+eia861_utility_reliability,eia861_reliability:2812:GA,ieee_customers,2025-01-01T00:00:00Z,6412.0,cust_GA,City of Calhoun - (GA)
+eia861_utility_reliability,eia861_reliability:28541:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.102,saifi_OR,Clatskanie Peoples Util Dist
+eia861_utility_reliability,eia861_reliability:28541:OR,ieee_customers,2025-01-01T00:00:00Z,4799.0,cust_OR,Clatskanie Peoples Util Dist
+eia861_utility_reliability,eia861_reliability:28604:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.541,saifi_TX,Kerrville Public Utility Board
+eia861_utility_reliability,eia861_reliability:28604:TX,ieee_customers,2025-01-01T00:00:00Z,24229.0,cust_TX,Kerrville Public Utility Board
+eia861_utility_reliability,eia861_reliability:28978:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.774,saifi_TX,City of San Marcos - (TX)
+eia861_utility_reliability,eia861_reliability:28978:TX,ieee_customers,2025-01-01T00:00:00Z,25952.0,cust_TX,City of San Marcos - (TX)
+eia861_utility_reliability,eia861_reliability:2911:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.508,saifi_OK,"Canadian Valley Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:2911:OK,ieee_customers,2025-01-01T00:00:00Z,27755.0,cust_OK,"Canadian Valley Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:295:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.27,saifi_MN,City of Alexandria - (MN)
+eia861_utility_reliability,eia861_reliability:295:MN,ieee_customers,2025-01-01T00:00:00Z,10817.0,cust_MN,City of Alexandria - (MN)
+eia861_utility_reliability,eia861_reliability:3046:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.411,saifi_NC,Duke Energy Progress - (NC)
+eia861_utility_reliability,eia861_reliability:3046:NC,ieee_customers,2025-01-01T00:00:00Z,1679755.0,cust_NC,Duke Energy Progress - (NC)
+eia861_utility_reliability,eia861_reliability:3046:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.139,saifi_SC,Duke Energy Progress - (NC)
+eia861_utility_reliability,eia861_reliability:3046:SC,ieee_customers,2025-01-01T00:00:00Z,180575.0,cust_SC,Duke Energy Progress - (NC)
+eia861_utility_reliability,eia861_reliability:30518:AZ,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.42,saifi_AZ,Electrical Dist No3 Pinal County
+eia861_utility_reliability,eia861_reliability:30518:AZ,ieee_customers,2025-01-01T00:00:00Z,36300.0,cust_AZ,Electrical Dist No3 Pinal County
+eia861_utility_reliability,eia861_reliability:305:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.066,saifi_MI,Alger-Delta Coop Electric Assn
+eia861_utility_reliability,eia861_reliability:305:MI,ieee_customers,2025-01-01T00:00:00Z,10361.0,cust_MI,Alger-Delta Coop Electric Assn
+eia861_utility_reliability,eia861_reliability:3081:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.336,saifi_GA,Carroll Electric Member Corp - (GA)
+eia861_utility_reliability,eia861_reliability:3081:GA,ieee_customers,2025-01-01T00:00:00Z,56946.0,cust_GA,Carroll Electric Member Corp - (GA)
+eia861_utility_reliability,eia861_reliability:3093:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.43,saifi_AR,Carroll Electric Coop Corp - (AR)
+eia861_utility_reliability,eia861_reliability:3093:AR,ieee_customers,2025-01-01T00:00:00Z,110307.0,cust_AR,Carroll Electric Coop Corp - (AR)
+eia861_utility_reliability,eia861_reliability:3093:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.0,saifi_MO,Carroll Electric Coop Corp - (AR)
+eia861_utility_reliability,eia861_reliability:3093:MO,ieee_customers,2025-01-01T00:00:00Z,12548.0,cust_MO,Carroll Electric Coop Corp - (AR)
+eia861_utility_reliability,eia861_reliability:3107:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.546,saifi_NC,Carteret-Craven El Member Corp
+eia861_utility_reliability,eia861_reliability:3107:NC,ieee_customers,2025-01-01T00:00:00Z,43238.7,cust_NC,Carteret-Craven El Member Corp
+eia861_utility_reliability,eia861_reliability:3113:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.85,saifi_MO,City of Carthage - (MO)
+eia861_utility_reliability,eia861_reliability:3113:MO,ieee_customers,2025-01-01T00:00:00Z,8793.0,cust_MO,City of Carthage - (MO)
+eia861_utility_reliability,eia861_reliability:31833:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.73,saifi_FL,Okefenoke Rural El Member Corp
+eia861_utility_reliability,eia861_reliability:31833:FL,ieee_customers,2025-01-01T00:00:00Z,11268.0,cust_FL,Okefenoke Rural El Member Corp
+eia861_utility_reliability,eia861_reliability:31833:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.825,saifi_GA,Okefenoke Rural El Member Corp
+eia861_utility_reliability,eia861_reliability:31833:GA,ieee_customers,2025-01-01T00:00:00Z,30750.0,cust_GA,Okefenoke Rural El Member Corp
+eia861_utility_reliability,eia861_reliability:3226:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.579,saifi_OK,"Central Rural Electric Cooperative, Inc"
+eia861_utility_reliability,eia861_reliability:3226:OK,ieee_customers,2025-01-01T00:00:00Z,24833.0,cust_OK,"Central Rural Electric Cooperative, Inc"
+eia861_utility_reliability,eia861_reliability:3245:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.939,saifi_FL,"Central Florida Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:3245:FL,ieee_customers,2025-01-01T00:00:00Z,36885.0,cust_FL,"Central Florida Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:3248:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.834,saifi_GA,Central Georgia El Member Corp
+eia861_utility_reliability,eia861_reliability:3248:GA,ieee_customers,2025-01-01T00:00:00Z,67204.0,cust_GA,Central Georgia El Member Corp
+eia861_utility_reliability,eia861_reliability:3249:NY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.5,saifi_NY,Central Hudson Gas & Elec Corp
+eia861_utility_reliability,eia861_reliability:3249:NY,ieee_customers,2025-01-01T00:00:00Z,321233.0,cust_NY,Central Hudson Gas & Elec Corp
+eia861_utility_reliability,eia861_reliability:3264:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.917,saifi_OR,Central Lincoln People's Ut Dt
+eia861_utility_reliability,eia861_reliability:3264:OR,ieee_customers,2025-01-01T00:00:00Z,41451.0,cust_OR,Central Lincoln People's Ut Dt
+eia861_utility_reliability,eia861_reliability:3266:ME,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.11,saifi_ME,Central Maine Power Co
+eia861_utility_reliability,eia861_reliability:3266:ME,ieee_customers,2025-01-01T00:00:00Z,685861.0,cust_ME,Central Maine Power Co
+eia861_utility_reliability,eia861_reliability:3268:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.545,saifi_MO,Central Missouri Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:3268:MO,ieee_customers,2025-01-01T00:00:00Z,11569.0,cust_MO,Central Missouri Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:3278:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.761,saifi_TX,AEP Texas Central Company
+eia861_utility_reliability,eia861_reliability:3278:TX,ieee_customers,2025-01-01T00:00:00Z,921564.0,cust_TX,AEP Texas Central Company
+eia861_utility_reliability,eia861_reliability:3282:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.97,saifi_TX,"Central Texas Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:3282:TX,ieee_customers,2025-01-01T00:00:00Z,49007.0,cust_TX,"Central Texas Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:3287:NM,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.185,saifi_NM,"Central Valley Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:3287:NM,ieee_customers,2025-01-01T00:00:00Z,18328.0,cust_NM,"Central Valley Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:3291:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.03,saifi_VA,Central Virginia Electric Coop
+eia861_utility_reliability,eia861_reliability:3291:VA,ieee_customers,2025-01-01T00:00:00Z,39308.0,cust_VA,Central Virginia Electric Coop
+eia861_utility_reliability,eia861_reliability:3295:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.687,saifi_WA,City of Centralia - (WA)
+eia861_utility_reliability,eia861_reliability:3295:WA,ieee_customers,2025-01-01T00:00:00Z,10938.0,cust_WA,City of Centralia - (WA)
+eia861_utility_reliability,eia861_reliability:3329:PA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.41,saifi_PA,Borough of Chambersburg - (PA)
+eia861_utility_reliability,eia861_reliability:3329:PA,ieee_customers,2025-01-01T00:00:00Z,11890.0,cust_PA,Borough of Chambersburg - (PA)
+eia861_utility_reliability,eia861_reliability:3413:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.82,saifi_WA,PUD No 1 of Chelan County - (WA)
+eia861_utility_reliability,eia861_reliability:3413:WA,ieee_customers,2025-01-01T00:00:00Z,51646.0,cust_WA,PUD No 1 of Chelan County - (WA)
+eia861_utility_reliability,eia861_reliability:3436:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.872,saifi_MI,Cherryland Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:3436:MI,ieee_customers,2025-01-01T00:00:00Z,39694.0,cust_MI,Cherryland Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:3461:WY,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.763,saifi_WY,Cheyenne Light Fuel & Power
+eia861_utility_reliability,eia861_reliability:3461:WY,ieee_customers,2025-01-01T00:00:00Z,50163.0,cust_WY,Cheyenne Light Fuel & Power
+eia861_utility_reliability,eia861_reliability:3470:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.37,saifi_TX,Cherokee County Elec Coop Assn - (TX)
+eia861_utility_reliability,eia861_reliability:3470:TX,ieee_customers,2025-01-01T00:00:00Z,24241.0,cust_TX,Cherokee County Elec Coop Assn - (TX)
+eia861_utility_reliability,eia861_reliability:3477:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.105,saifi_MA,City of Chicopee - (MA)
+eia861_utility_reliability,eia861_reliability:3477:MA,ieee_customers,2025-01-01T00:00:00Z,26092.0,cust_MA,City of Chicopee - (MA)
+eia861_utility_reliability,eia861_reliability:3478:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.838,saifi_OK,Cimarron Electric Coop
+eia861_utility_reliability,eia861_reliability:3478:OK,ieee_customers,2025-01-01T00:00:00Z,19960.0,cust_OK,Cimarron Electric Coop
+eia861_utility_reliability,eia861_reliability:3502:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.949,saifi_FL,"Choctawhatche Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:3502:FL,ieee_customers,2025-01-01T00:00:00Z,68761.0,cust_FL,"Choctawhatche Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:3503:MD,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.8,saifi_MD,"Choptank Electric Cooperative, Inc"
+eia861_utility_reliability,eia861_reliability:3503:MD,ieee_customers,2025-01-01T00:00:00Z,56839.0,cust_MD,"Choptank Electric Cooperative, Inc"
+eia861_utility_reliability,eia861_reliability:3522:AK,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.98,saifi_AK,Chugach Electric Assn Inc
+eia861_utility_reliability,eia861_reliability:3522:AK,ieee_customers,2025-01-01T00:00:00Z,113830.0,cust_AK,Chugach Electric Assn Inc
+eia861_utility_reliability,eia861_reliability:3542:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.015,saifi_OH,Duke Energy Ohio Inc
+eia861_utility_reliability,eia861_reliability:3542:OH,ieee_customers,2025-01-01T00:00:00Z,760555.0,cust_OH,Duke Energy Ohio Inc
+eia861_utility_reliability,eia861_reliability:3600:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.859,saifi_MO,Citizens Electric Corporation - (MO)
+eia861_utility_reliability,eia861_reliability:3600:MO,ieee_customers,2025-01-01T00:00:00Z,28056.0,cust_MO,Citizens Electric Corporation - (MO)
+eia861_utility_reliability,eia861_reliability:3647:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.991,saifi_OK,City of Claremore
+eia861_utility_reliability,eia861_reliability:3647:OK,ieee_customers,2025-01-01T00:00:00Z,13507.0,cust_OK,City of Claremore
+eia861_utility_reliability,eia861_reliability:3660:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.63,saifi_WA,PUD No 1 of Clark County - (WA)
+eia861_utility_reliability,eia861_reliability:3660:WA,ieee_customers,2025-01-01T00:00:00Z,238063.0,cust_WA,PUD No 1 of Clark County - (WA)
+eia861_utility_reliability,eia861_reliability:3687:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.45,saifi_KY,Clark Energy Coop Inc - (KY)
+eia861_utility_reliability,eia861_reliability:3687:KY,ieee_customers,2025-01-01T00:00:00Z,29554.0,cust_KY,Clark Energy Coop Inc - (KY)
+eia861_utility_reliability,eia861_reliability:3704:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.18,saifi_TN,City of Clarksville - (TN)
+eia861_utility_reliability,eia861_reliability:3704:TN,ieee_customers,2025-01-01T00:00:00Z,86998.0,cust_TN,City of Clarksville - (TN)
+eia861_utility_reliability,eia861_reliability:3755:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.369,saifi_OH,Cleveland Electric Illum Co
+eia861_utility_reliability,eia861_reliability:3755:OH,ieee_customers,2025-01-01T00:00:00Z,745881.0,cust_OH,Cleveland Electric Illum Co
+eia861_utility_reliability,eia861_reliability:3757:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.6,saifi_FL,"Clay Electric Cooperative, Inc - (FL)"
+eia861_utility_reliability,eia861_reliability:3757:FL,ieee_customers,2025-01-01T00:00:00Z,196630.0,cust_FL,"Clay Electric Cooperative, Inc - (FL)"
+eia861_utility_reliability,eia861_reliability:3758:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.877,saifi_TN,City of Cleveland - (TN)
+eia861_utility_reliability,eia861_reliability:3758:TN,ieee_customers,2025-01-01T00:00:00Z,35611.0,cust_TN,City of Cleveland - (TN)
+eia861_utility_reliability,eia861_reliability:3762:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.69,saifi_OH,City of Cleveland - (OH)
+eia861_utility_reliability,eia861_reliability:3762:OH,ieee_customers,2025-01-01T00:00:00Z,73615.0,cust_OH,City of Cleveland - (OH)
+eia861_utility_reliability,eia861_reliability:38084:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.09,saifi_MI,Great Lakes Energy Coop
+eia861_utility_reliability,eia861_reliability:38084:MI,ieee_customers,2025-01-01T00:00:00Z,133028.0,cust_MI,Great Lakes Energy Coop
+eia861_utility_reliability,eia861_reliability:3812:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.967,saifi_TN,City of Clinton - (TN)
+eia861_utility_reliability,eia861_reliability:3812:TN,ieee_customers,2025-01-01T00:00:00Z,31429.0,cust_TN,City of Clinton - (TN)
+eia861_utility_reliability,eia861_reliability:3828:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.41,saifi_MI,Cloverland Electric Co-op
+eia861_utility_reliability,eia861_reliability:3828:MI,ieee_customers,2025-01-01T00:00:00Z,44687.0,cust_MI,Cloverland Electric Co-op
+eia861_utility_reliability,eia861_reliability:3841:MS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.7,saifi_MS,Coast Electric Power Assn - (MS)
+eia861_utility_reliability,eia861_reliability:3841:MS,ieee_customers,2025-01-01T00:00:00Z,91460.0,cust_MS,Coast Electric Power Assn - (MS)
+eia861_utility_reliability,eia861_reliability:3843:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.47,saifi_GA,Coastal Electric Member Corp - (GA)
+eia861_utility_reliability,eia861_reliability:3843:GA,ieee_customers,2025-01-01T00:00:00Z,24542.0,cust_GA,Coastal Electric Member Corp - (GA)
+eia861_utility_reliability,eia861_reliability:3855:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.95,saifi_TN,Columbia Power System - (TN)
+eia861_utility_reliability,eia861_reliability:3855:TN,ieee_customers,2025-01-01T00:00:00Z,35792.0,cust_TN,Columbia Power System - (TN)
+eia861_utility_reliability,eia861_reliability:3892:KS,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.235,saifi_KS,City of Coffeyville - (KS)
+eia861_utility_reliability,eia861_reliability:3892:KS,ieee_customers,2025-01-01T00:00:00Z,5723.0,cust_KS,City of Coffeyville - (KS)
+eia861_utility_reliability,eia861_reliability:3915:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.939,saifi_MI,Coldwater Board of Public Util
+eia861_utility_reliability,eia861_reliability:3915:MI,ieee_customers,2025-01-01T00:00:00Z,7841.0,cust_MI,Coldwater Board of Public Util
+eia861_utility_reliability,eia861_reliability:3916:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.86,saifi_GA,Cobb Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:3916:GA,ieee_customers,2025-01-01T00:00:00Z,222657.0,cust_GA,Cobb Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:3940:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.59,saifi_TX,City of College Station - (TX)
+eia861_utility_reliability,eia861_reliability:3940:TX,ieee_customers,2025-01-01T00:00:00Z,45893.0,cust_TX,City of College Station - (TX)
+eia861_utility_reliability,eia861_reliability:3989:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.68,saifi_CO,City of Colorado Springs - (CO)
+eia861_utility_reliability,eia861_reliability:3989:CO,ieee_customers,2025-01-01T00:00:00Z,261349.0,cust_CO,City of Colorado Springs - (CO)
+eia861_utility_reliability,eia861_reliability:40165:AZ,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.287,saifi_AZ,"Dixie Escalante R E A, Inc"
+eia861_utility_reliability,eia861_reliability:40165:AZ,ieee_customers,2025-01-01T00:00:00Z,3221.0,cust_AZ,"Dixie Escalante R E A, Inc"
+eia861_utility_reliability,eia861_reliability:40165:UT,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.182,saifi_UT,"Dixie Escalante R E A, Inc"
+eia861_utility_reliability,eia861_reliability:40165:UT,ieee_customers,2025-01-01T00:00:00Z,31630.0,cust_UT,"Dixie Escalante R E A, Inc"
+eia861_utility_reliability,eia861_reliability:40228:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.5,saifi_VA,Rappahannock Electric Coop
+eia861_utility_reliability,eia861_reliability:40228:VA,ieee_customers,2025-01-01T00:00:00Z,184314.0,cust_VA,Rappahannock Electric Coop
+eia861_utility_reliability,eia861_reliability:40304:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.514,saifi_MN,Minnesota Valley Coop L&P Assn
+eia861_utility_reliability,eia861_reliability:40304:MN,ieee_customers,2025-01-01T00:00:00Z,5423.0,cust_MN,Minnesota Valley Coop L&P Assn
+eia861_utility_reliability,eia861_reliability:4041:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.55,saifi_WA,"Columbia Rural Elec Assn, Inc"
+eia861_utility_reliability,eia861_reliability:4041:WA,ieee_customers,2025-01-01T00:00:00Z,6751.0,cust_WA,"Columbia Rural Elec Assn, Inc"
+eia861_utility_reliability,eia861_reliability:40438:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.576,saifi_OR,Columbia River Peoples Ut Dist
+eia861_utility_reliability,eia861_reliability:40438:OR,ieee_customers,2025-01-01T00:00:00Z,20860.0,cust_OR,Columbia River Peoples Ut Dist
+eia861_utility_reliability,eia861_reliability:4045:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.747,saifi_MO,City of Columbia - (MO)
+eia861_utility_reliability,eia861_reliability:4045:MO,ieee_customers,2025-01-01T00:00:00Z,53563.0,cust_MO,City of Columbia - (MO)
+eia861_utility_reliability,eia861_reliability:40606:NE,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.004,saifi_NE,City of Grand Island - (NE)
+eia861_utility_reliability,eia861_reliability:40606:NE,ieee_customers,2025-01-01T00:00:00Z,27291.0,cust_NE,City of Grand Island - (NE)
+eia861_utility_reliability,eia861_reliability:4063:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.083,saifi_MO,Co-Mo Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:4063:MO,ieee_customers,2025-01-01T00:00:00Z,33890.0,cust_MO,Co-Mo Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:4065:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.45,saifi_OH,City of Columbus - (OH)
+eia861_utility_reliability,eia861_reliability:4065:OH,ieee_customers,2025-01-01T00:00:00Z,18979.0,cust_OH,City of Columbus - (OH)
+eia861_utility_reliability,eia861_reliability:4068:MS,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.977,saifi_MS,City of Columbus - (MS)
+eia861_utility_reliability,eia861_reliability:4068:MS,ieee_customers,2025-01-01T00:00:00Z,12609.0,cust_MS,City of Columbus - (MS)
+eia861_utility_reliability,eia861_reliability:407:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.131,saifi_GA,Altamaha Electric Member Corp
+eia861_utility_reliability,eia861_reliability:407:GA,ieee_customers,2025-01-01T00:00:00Z,21886.0,cust_GA,Altamaha Electric Member Corp
+eia861_utility_reliability,eia861_reliability:4110:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.66,saifi_IL,Commonwealth Edison Co
+eia861_utility_reliability,eia861_reliability:4110:IL,ieee_customers,2025-01-01T00:00:00Z,4194773.0,cust_IL,Commonwealth Edison Co
+eia861_utility_reliability,eia861_reliability:4146:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.734,saifi_TX,Concho Valley Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:4146:TX,ieee_customers,2025-01-01T00:00:00Z,16173.0,cust_TX,Concho Valley Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:4150:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.609,saifi_NC,City of Concord - (NC)
+eia861_utility_reliability,eia861_reliability:4150:NC,ieee_customers,2025-01-01T00:00:00Z,34517.0,cust_NC,City of Concord - (NC)
+eia861_utility_reliability,eia861_reliability:4176:CT,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.005,saifi_CT,Connecticut Light & Power Co
+eia861_utility_reliability,eia861_reliability:4176:CT,ieee_customers,2025-01-01T00:00:00Z,1345292.0,cust_CT,Connecticut Light & Power Co
+eia861_utility_reliability,eia861_reliability:4237:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.177,saifi_MO,Consolidated Electric Coop
+eia861_utility_reliability,eia861_reliability:4237:MO,ieee_customers,2025-01-01T00:00:00Z,8359.0,cust_MO,Consolidated Electric Coop
+eia861_utility_reliability,eia861_reliability:4254:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.402,saifi_MI,Consumers Energy Co - (MI)
+eia861_utility_reliability,eia861_reliability:4254:MI,ieee_customers,2025-01-01T00:00:00Z,1899459.0,cust_MI,Consumers Energy Co - (MI)
+eia861_utility_reliability,eia861_reliability:4262:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.29,saifi_TX,Cooke County Elec Coop Assn
+eia861_utility_reliability,eia861_reliability:4262:TX,ieee_customers,2025-01-01T00:00:00Z,18583.0,cust_TX,Cooke County Elec Coop Assn
+eia861_utility_reliability,eia861_reliability:4265:NM,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.53,saifi_NM,Continental Divide El Coop Inc
+eia861_utility_reliability,eia861_reliability:4265:NM,ieee_customers,2025-01-01T00:00:00Z,23663.0,cust_NM,Continental Divide El Coop Inc
+eia861_utility_reliability,eia861_reliability:4280:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.698,saifi_AR,Conway Corporation
+eia861_utility_reliability,eia861_reliability:4280:AR,ieee_customers,2025-01-01T00:00:00Z,33995.0,cust_AR,Conway Corporation
+eia861_utility_reliability,eia861_reliability:4296:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.324,saifi_OK,"Cookson Hills Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4296:OK,ieee_customers,2025-01-01T00:00:00Z,19134.0,cust_OK,"Cookson Hills Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4317:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.14,saifi_OR,"Coos-Curry Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4317:OR,ieee_customers,2025-01-01T00:00:00Z,18713.0,cust_OR,"Coos-Curry Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4327:AL,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.432,saifi_AL,Coosa Valley Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:4327:AL,ieee_customers,2025-01-01T00:00:00Z,18631.0,cust_AL,Coosa Valley Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:4362:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,7.65,saifi_IL,Corn Belt Energy Corporation
+eia861_utility_reliability,eia861_reliability:4362:IL,ieee_customers,2025-01-01T00:00:00Z,37409.0,cust_IL,Corn Belt Energy Corporation
+eia861_utility_reliability,eia861_reliability:4390:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.87,saifi_CA,City of Corona - (CA)
+eia861_utility_reliability,eia861_reliability:4390:CA,ieee_customers,2025-01-01T00:00:00Z,1851.0,cust_CA,City of Corona - (CA)
+eia861_utility_reliability,eia861_reliability:4401:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.05,saifi_OK,"Cotton Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4401:OK,ieee_customers,2025-01-01T00:00:00Z,23781.0,cust_OK,"Cotton Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4430:AL,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.292,saifi_AL,"Covington Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4430:AL,ieee_customers,2025-01-01T00:00:00Z,25037.0,cust_AL,"Covington Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4432:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.363,saifi_GA,Coweta-Fayette El Member Corp
+eia861_utility_reliability,eia861_reliability:4432:GA,ieee_customers,2025-01-01T00:00:00Z,89944.0,cust_GA,Coweta-Fayette El Member Corp
+eia861_utility_reliability,eia861_reliability:4442:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.284,saifi_WA,PUD No 1 of Cowlitz County
+eia861_utility_reliability,eia861_reliability:4442:WA,ieee_customers,2025-01-01T00:00:00Z,54672.0,cust_WA,PUD No 1 of Cowlitz County
+eia861_utility_reliability,eia861_reliability:4509:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.315,saifi_AR,Craighead Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:4509:AR,ieee_customers,2025-01-01T00:00:00Z,32487.0,cust_AR,Craighead Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:4524:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.04,saifi_MO,"Crawford Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4524:MO,ieee_customers,2025-01-01T00:00:00Z,21820.0,cust_MO,"Crawford Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4538:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.059,saifi_GA,Crisp County Power Comm
+eia861_utility_reliability,eia861_reliability:4538:GA,ieee_customers,2025-01-01T00:00:00Z,11866.0,cust_GA,Crisp County Power Comm
+eia861_utility_reliability,eia861_reliability:4577:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.934,saifi_MN,Crow Wing Cooperative Power & Light Comp
+eia861_utility_reliability,eia861_reliability:4577:MN,ieee_customers,2025-01-01T00:00:00Z,48210.0,cust_MN,Crow Wing Cooperative Power & Light Comp
+eia861_utility_reliability,eia861_reliability:4618:AL,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.391,saifi_AL,"Cullman Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4618:AL,ieee_customers,2025-01-01T00:00:00Z,48573.0,cust_AL,"Cullman Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4622:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.22,saifi_KY,"Cumberland Valley Electric, Inc."
+eia861_utility_reliability,eia861_reliability:4622:KY,ieee_customers,2025-01-01T00:00:00Z,24414.0,cust_KY,"Cumberland Valley Electric, Inc."
+eia861_utility_reliability,eia861_reliability:4675:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.214,saifi_MO,Cuivre River Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:4675:MO,ieee_customers,2025-01-01T00:00:00Z,74501.0,cust_MO,Cuivre River Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:4683:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.509,saifi_OH,City of Cuyahoga Falls - (OH)
+eia861_utility_reliability,eia861_reliability:4683:OH,ieee_customers,2025-01-01T00:00:00Z,26837.0,cust_OH,City of Cuyahoga Falls - (OH)
+eia861_utility_reliability,eia861_reliability:4717:ND,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.34,saifi_ND,Dakota Valley Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:4717:ND,ieee_customers,2025-01-01T00:00:00Z,7049.0,cust_ND,Dakota Valley Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:4743:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.563,saifi_OR,"Consumers Power, Inc"
+eia861_utility_reliability,eia861_reliability:4743:OR,ieee_customers,2025-01-01T00:00:00Z,23923.0,cust_OR,"Consumers Power, Inc"
+eia861_utility_reliability,eia861_reliability:4848:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.763,saifi_IN,Daviess Martin County R E M C
+eia861_utility_reliability,eia861_reliability:4848:IN,ieee_customers,2025-01-01T00:00:00Z,8692.0,cust_IN,Daviess Martin County R E M C
+eia861_utility_reliability,eia861_reliability:4922:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.99,saifi_OH,Dayton Power & Light Co
+eia861_utility_reliability,eia861_reliability:4922:OH,ieee_customers,2025-01-01T00:00:00Z,619282.0,cust_OH,Dayton Power & Light Co
+eia861_utility_reliability,eia861_reliability:4939:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.391,saifi_TX,"Deaf Smith Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4939:TX,ieee_customers,2025-01-01T00:00:00Z,4507.0,cust_TX,"Deaf Smith Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:4960:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.762,saifi_IN,Decatur County Rural E M C
+eia861_utility_reliability,eia861_reliability:4960:IN,ieee_customers,2025-01-01T00:00:00Z,8430.0,cust_IN,Decatur County Rural E M C
+eia861_utility_reliability,eia861_reliability:5027:DE,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.78,saifi_DE,Delmarva Power
+eia861_utility_reliability,eia861_reliability:5027:DE,ieee_customers,2025-01-01T00:00:00Z,340680.0,cust_DE,Delmarva Power
+eia861_utility_reliability,eia861_reliability:5027:MD,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.93,saifi_MD,Delmarva Power
+eia861_utility_reliability,eia861_reliability:5027:MD,ieee_customers,2025-01-01T00:00:00Z,215634.0,cust_MD,Delmarva Power
+eia861_utility_reliability,eia861_reliability:5063:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.237,saifi_TX,City of Denton - (TX)
+eia861_utility_reliability,eia861_reliability:5063:TX,ieee_customers,2025-01-01T00:00:00Z,65183.0,cust_TX,City of Denton - (TX)
+eia861_utility_reliability,eia861_reliability:5070:DE,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.477,saifi_DE,Delaware Electric Cooperative
+eia861_utility_reliability,eia861_reliability:5070:DE,ieee_customers,2025-01-01T00:00:00Z,120447.0,cust_DE,Delaware Electric Cooperative
+eia861_utility_reliability,eia861_reliability:5078:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.399,saifi_TX,"Denton County Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:5078:TX,ieee_customers,2025-01-01T00:00:00Z,333690.0,cust_TX,"Denton County Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:5086:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.962,saifi_CO,Delta Montrose Electric Assn
+eia861_utility_reliability,eia861_reliability:5086:CO,ieee_customers,2025-01-01T00:00:00Z,37658.0,cust_CO,Delta Montrose Electric Assn
+eia861_utility_reliability,eia861_reliability:5109:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.162,saifi_MI,DTE Electric Company
+eia861_utility_reliability,eia861_reliability:5109:MI,ieee_customers,2025-01-01T00:00:00Z,2275368.0,cust_MI,DTE Electric Company
+eia861_utility_reliability,eia861_reliability:5148:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.463,saifi_TN,City of Dickson
+eia861_utility_reliability,eia861_reliability:5148:TN,ieee_customers,2025-01-01T00:00:00Z,39833.0,cust_TN,City of Dickson
+eia861_utility_reliability,eia861_reliability:5202:LA,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.62,saifi_LA,Dixie Electric Membership Corp - (LA)
+eia861_utility_reliability,eia861_reliability:5202:LA,ieee_customers,2025-01-01T00:00:00Z,118505.0,cust_LA,Dixie Electric Membership Corp - (LA)
+eia861_utility_reliability,eia861_reliability:5204:AL,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.04,saifi_AL,Dixie Electric Coop - (AL)
+eia861_utility_reliability,eia861_reliability:5204:AL,ieee_customers,2025-01-01T00:00:00Z,26553.1,cust_AL,Dixie Electric Coop - (AL)
+eia861_utility_reliability,eia861_reliability:5309:AL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.743,saifi_AL,City of Dothan - (AL)
+eia861_utility_reliability,eia861_reliability:5309:AL,ieee_customers,2025-01-01T00:00:00Z,32385.0,cust_AL,City of Dothan - (AL)
+eia861_utility_reliability,eia861_reliability:5336:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.89,saifi_OH,City of Dover - (OH)
+eia861_utility_reliability,eia861_reliability:5336:OH,ieee_customers,2025-01-01T00:00:00Z,6896.0,cust_OH,City of Dover - (OH)
+eia861_utility_reliability,eia861_reliability:5399:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.14,saifi_TN,Duck River Elec Member Corp
+eia861_utility_reliability,eia861_reliability:5399:TN,ieee_customers,2025-01-01T00:00:00Z,86690.0,cust_TN,Duck River Elec Member Corp
+eia861_utility_reliability,eia861_reliability:5416:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.352,saifi_NC,"Duke Energy Carolinas, LLC"
+eia861_utility_reliability,eia861_reliability:5416:NC,ieee_customers,2025-01-01T00:00:00Z,2193740.0,cust_NC,"Duke Energy Carolinas, LLC"
+eia861_utility_reliability,eia861_reliability:5416:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.262,saifi_SC,"Duke Energy Carolinas, LLC"
+eia861_utility_reliability,eia861_reliability:5416:SC,ieee_customers,2025-01-01T00:00:00Z,738436.0,cust_SC,"Duke Energy Carolinas, LLC"
+eia861_utility_reliability,eia861_reliability:5417:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.758,saifi_WI,Dunn County Electric Coop
+eia861_utility_reliability,eia861_reliability:5417:WI,ieee_customers,2025-01-01T00:00:00Z,10623.0,cust_WI,Dunn County Electric Coop
+eia861_utility_reliability,eia861_reliability:54913:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.805,saifi_MA,NSTAR Electric Company
+eia861_utility_reliability,eia861_reliability:54913:MA,ieee_customers,2025-01-01T00:00:00Z,1463349.0,cust_MA,NSTAR Electric Company
+eia861_utility_reliability,eia861_reliability:5509:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.22,saifi_TN,City of Dyersburg
+eia861_utility_reliability,eia861_reliability:5509:TN,ieee_customers,2025-01-01T00:00:00Z,11985.0,cust_TN,City of Dyersburg
+eia861_utility_reliability,eia861_reliability:5535:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,4.621,saifi_IL,Egyptian Electric Coop Assn
+eia861_utility_reliability,eia861_reliability:5535:IL,ieee_customers,2025-01-01T00:00:00Z,15856.0,cust_IL,Egyptian Electric Coop Assn
+eia861_utility_reliability,eia861_reliability:554:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.39,saifi_IA,City of Ames - (IA)
+eia861_utility_reliability,eia861_reliability:554:IA,ieee_customers,2025-01-01T00:00:00Z,27665.0,cust_IA,City of Ames - (IA)
+eia861_utility_reliability,eia861_reliability:5574:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.03,saifi_MN,East Central Energy
+eia861_utility_reliability,eia861_reliability:5574:MN,ieee_customers,2025-01-01T00:00:00Z,68191.0,cust_MN,East Central Energy
+eia861_utility_reliability,eia861_reliability:55787:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.749,saifi_CA,City of Moreno Valley - (CA)
+eia861_utility_reliability,eia861_reliability:55787:CA,ieee_customers,2025-01-01T00:00:00Z,9651.0,cust_CA,City of Moreno Valley - (CA)
+eia861_utility_reliability,eia861_reliability:5578:MS,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.57,saifi_MS,East Mississippi Elec Pwr Assn
+eia861_utility_reliability,eia861_reliability:5578:MS,ieee_customers,2025-01-01T00:00:00Z,12974.0,cust_MS,East Mississippi Elec Pwr Assn
+eia861_utility_reliability,eia861_reliability:5585:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.221,saifi_IL,Eastern Illinois Elec Coop
+eia861_utility_reliability,eia861_reliability:5585:IL,ieee_customers,2025-01-01T00:00:00Z,13517.0,cust_IL,Eastern Illinois Elec Coop
+eia861_utility_reliability,eia861_reliability:5588:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.88,saifi_IA,East-Central Iowa Rural Elec Coop
+eia861_utility_reliability,eia861_reliability:5588:IA,ieee_customers,2025-01-01T00:00:00Z,9238.0,cust_IA,East-Central Iowa Rural Elec Coop
+eia861_utility_reliability,eia861_reliability:55937:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.579,saifi_TX,Entergy Texas Inc.
+eia861_utility_reliability,eia861_reliability:55937:TX,ieee_customers,2025-01-01T00:00:00Z,539043.0,cust_TX,Entergy Texas Inc.
+eia861_utility_reliability,eia861_reliability:55982:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.827,saifi_TX,Heart of Texas Electric Coop
+eia861_utility_reliability,eia861_reliability:55982:TX,ieee_customers,2025-01-01T00:00:00Z,24685.0,cust_TX,Heart of Texas Electric Coop
+eia861_utility_reliability,eia861_reliability:5598:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.968,saifi_OK,East Central Oklahoma Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:5598:OK,ieee_customers,2025-01-01T00:00:00Z,37567.0,cust_OK,East Central Oklahoma Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:5605:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.93,saifi_IA,Eastern Iowa Light & Power Coop
+eia861_utility_reliability,eia861_reliability:5605:IA,ieee_customers,2025-01-01T00:00:00Z,24200.0,cust_IA,Eastern Iowa Light & Power Coop
+eia861_utility_reliability,eia861_reliability:5609:ME,ieee_saifi_with_med,2025-01-01T00:00:00Z,7.229,saifi_ME,Eastern Maine Electric Coop
+eia861_utility_reliability,eia861_reliability:5609:ME,ieee_customers,2025-01-01T00:00:00Z,13265.0,cust_ME,Eastern Maine Electric Coop
+eia861_utility_reliability,eia861_reliability:56146:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.898,saifi_CO,"Black Hills Colorado Electric, LLC"
+eia861_utility_reliability,eia861_reliability:56146:CO,ieee_customers,2025-01-01T00:00:00Z,111502.0,cust_CO,"Black Hills Colorado Electric, LLC"
+eia861_utility_reliability,eia861_reliability:5625:MD,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.61,saifi_MD,Easton Utilities Comm
+eia861_utility_reliability,eia861_reliability:5625:MD,ieee_customers,2025-01-01T00:00:00Z,11311.0,cust_MD,Easton Utilities Comm
+eia861_utility_reliability,eia861_reliability:562:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.847,saifi_GA,Amicalola Electric Member Corp
+eia861_utility_reliability,eia861_reliability:562:GA,ieee_customers,2025-01-01T00:00:00Z,56980.6,cust_GA,Amicalola Electric Member Corp
+eia861_utility_reliability,eia861_reliability:5656:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.182,saifi_NC,Edgecombe-Martin County E M C
+eia861_utility_reliability,eia861_reliability:5656:NC,ieee_customers,2025-01-01T00:00:00Z,11742.0,cust_NC,Edgecombe-Martin County E M C
+eia861_utility_reliability,eia861_reliability:5661:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.457,saifi_OK,City of Edmond - (OK)
+eia861_utility_reliability,eia861_reliability:5661:OK,ieee_customers,2025-01-01T00:00:00Z,44881.0,cust_OK,City of Edmond - (OK)
+eia861_utility_reliability,eia861_reliability:56697:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.19,saifi_IL,Ameren Illinois Company
+eia861_utility_reliability,eia861_reliability:56697:IL,ieee_customers,2025-01-01T00:00:00Z,1251245.0,cust_IL,Ameren Illinois Company
+eia861_utility_reliability,eia861_reliability:5701:NM,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.242,saifi_NM,El Paso Electric Co
+eia861_utility_reliability,eia861_reliability:5701:NM,ieee_customers,2025-01-01T00:00:00Z,110962.0,cust_NM,El Paso Electric Co
+eia861_utility_reliability,eia861_reliability:5701:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.858,saifi_TX,El Paso Electric Co
+eia861_utility_reliability,eia861_reliability:5701:TX,ieee_customers,2025-01-01T00:00:00Z,363341.0,cust_TX,El Paso Electric Co
+eia861_utility_reliability,eia861_reliability:57483:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.092,saifi_CA,Liberty Utilities
+eia861_utility_reliability,eia861_reliability:57483:CA,ieee_customers,2025-01-01T00:00:00Z,48925.0,cust_CA,Liberty Utilities
+eia861_utility_reliability,eia861_reliability:5773:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.3,saifi_MN,City of Elk River
+eia861_utility_reliability,eia861_reliability:5773:MN,ieee_customers,2025-01-01T00:00:00Z,13610.0,cust_MN,City of Elk River
+eia861_utility_reliability,eia861_reliability:5860:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.896,saifi_AR,Empire District Electric Co
+eia861_utility_reliability,eia861_reliability:5860:AR,ieee_customers,2025-01-01T00:00:00Z,5329.0,cust_AR,Empire District Electric Co
+eia861_utility_reliability,eia861_reliability:5860:KS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.44,saifi_KS,Empire District Electric Co
+eia861_utility_reliability,eia861_reliability:5860:KS,ieee_customers,2025-01-01T00:00:00Z,9511.0,cust_KS,Empire District Electric Co
+eia861_utility_reliability,eia861_reliability:5860:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.104,saifi_MO,Empire District Electric Co
+eia861_utility_reliability,eia861_reliability:5860:MO,ieee_customers,2025-01-01T00:00:00Z,160704.0,cust_MO,Empire District Electric Co
+eia861_utility_reliability,eia861_reliability:5860:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.249,saifi_OK,Empire District Electric Co
+eia861_utility_reliability,eia861_reliability:5860:OK,ieee_customers,2025-01-01T00:00:00Z,5557.0,cust_OK,Empire District Electric Co
+eia861_utility_reliability,eia861_reliability:5862:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.364,saifi_CO,"Empire Electric Assn, Inc"
+eia861_utility_reliability,eia861_reliability:5862:CO,ieee_customers,2025-01-01T00:00:00Z,17322.0,cust_CO,"Empire Electric Assn, Inc"
+eia861_utility_reliability,eia861_reliability:59013:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.84,saifi_WA,PUD No 1 of Jefferson County
+eia861_utility_reliability,eia861_reliability:59013:WA,ieee_customers,2025-01-01T00:00:00Z,21336.0,cust_WA,PUD No 1 of Jefferson County
+eia861_utility_reliability,eia861_reliability:590:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.59,saifi_CA,City of Anaheim - (CA)
+eia861_utility_reliability,eia861_reliability:590:CA,ieee_customers,2025-01-01T00:00:00Z,117000.0,cust_CA,City of Anaheim - (CA)
+eia861_utility_reliability,eia861_reliability:5930:NY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.852,saifi_NY,Village of Fairport - (NY)
+eia861_utility_reliability,eia861_reliability:5930:NY,ieee_customers,2025-01-01T00:00:00Z,17977.0,cust_NY,Village of Fairport - (NY)
+eia861_utility_reliability,eia861_reliability:6022:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.28,saifi_OR,City of Eugene - (OR)
+eia861_utility_reliability,eia861_reliability:6022:OR,ieee_customers,2025-01-01T00:00:00Z,100777.0,cust_OR,City of Eugene - (OR)
+eia861_utility_reliability,eia861_reliability:60631:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.46,saifi_MI,Upper Michigan Energy Resources Corp.
+eia861_utility_reliability,eia861_reliability:60631:MI,ieee_customers,2025-01-01T00:00:00Z,37440.0,cust_MI,Upper Michigan Energy Resources Corp.
+eia861_utility_reliability,eia861_reliability:60839:KS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.82,saifi_KS,Southern Pioneer Electric Company
+eia861_utility_reliability,eia861_reliability:60839:KS,ieee_customers,2025-01-01T00:00:00Z,17047.0,cust_KS,Southern Pioneer Electric Company
+eia861_utility_reliability,eia861_reliability:6169:ID,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.063,saifi_ID,Fall River Rural Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:6169:ID,ieee_customers,2025-01-01T00:00:00Z,18819.0,cust_ID,Fall River Rural Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:6169:MT,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.097,saifi_MT,Fall River Rural Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:6169:MT,ieee_customers,2025-01-01T00:00:00Z,2099.0,cust_MT,Fall River Rural Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:6169:WY,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.152,saifi_WY,Fall River Rural Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:6169:WY,ieee_customers,2025-01-01T00:00:00Z,415.0,cust_WY,Fall River Rural Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:6181:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.88,saifi_MO,"Farmers Electric Coop, Inc - (MO)"
+eia861_utility_reliability,eia861_reliability:6181:MO,ieee_customers,2025-01-01T00:00:00Z,13739.0,cust_MO,"Farmers Electric Coop, Inc - (MO)"
+eia861_utility_reliability,eia861_reliability:6182:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.348,saifi_TX,"Farmers Electric Coop, Inc - (TX)"
+eia861_utility_reliability,eia861_reliability:6182:TX,ieee_customers,2025-01-01T00:00:00Z,94603.3,cust_TX,"Farmers Electric Coop, Inc - (TX)"
+eia861_utility_reliability,eia861_reliability:6194:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.62,saifi_KY,Farmers Rural Electric Coop Corp - (KY)
+eia861_utility_reliability,eia861_reliability:6194:KY,ieee_customers,2025-01-01T00:00:00Z,25594.0,cust_KY,Farmers Rural Electric Coop Corp - (KY)
+eia861_utility_reliability,eia861_reliability:6198:NM,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.528,saifi_NM,"Farmers Electric Coop, Inc - (NM)"
+eia861_utility_reliability,eia861_reliability:6198:NM,ieee_customers,2025-01-01T00:00:00Z,13767.0,cust_NM,"Farmers Electric Coop, Inc - (NM)"
+eia861_utility_reliability,eia861_reliability:6204:NM,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.593,saifi_NM,City of Farmington - (NM)
+eia861_utility_reliability,eia861_reliability:6204:NM,ieee_customers,2025-01-01T00:00:00Z,45167.0,cust_NM,City of Farmington - (NM)
+eia861_utility_reliability,eia861_reliability:6234:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.035,saifi_TN,City of Fayetteville
+eia861_utility_reliability,eia861_reliability:6234:TN,ieee_customers,2025-01-01T00:00:00Z,19745.0,cust_TN,City of Fayetteville
+eia861_utility_reliability,eia861_reliability:6235:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.937,saifi_NC,Fayetteville Public Works Commission
+eia861_utility_reliability,eia861_reliability:6235:NC,ieee_customers,2025-01-01T00:00:00Z,87507.0,cust_NC,Fayetteville Public Works Commission
+eia861_utility_reliability,eia861_reliability:6258:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.215,saifi_MN,Federated Rural Electric Assn
+eia861_utility_reliability,eia861_reliability:6258:MN,ieee_customers,2025-01-01T00:00:00Z,7018.0,cust_MN,Federated Rural Electric Assn
+eia861_utility_reliability,eia861_reliability:6342:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.538,saifi_AR,First Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:6342:AR,ieee_customers,2025-01-01T00:00:00Z,103674.0,cust_AR,First Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:636:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.0,saifi_IN,City of Anderson - (IN)
+eia861_utility_reliability,eia861_reliability:636:IN,ieee_customers,2025-01-01T00:00:00Z,34344.0,cust_IN,City of Anderson - (IN)
+eia861_utility_reliability,eia861_reliability:6374:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.079,saifi_MA,Fitchburg Gas & Elec Light Co
+eia861_utility_reliability,eia861_reliability:6374:MA,ieee_customers,2025-01-01T00:00:00Z,31034.0,cust_MA,Fitchburg Gas & Elec Light Co
+eia861_utility_reliability,eia861_reliability:6395:MT,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.29,saifi_MT,Flathead Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:6395:MT,ieee_customers,2025-01-01T00:00:00Z,79942.0,cust_MT,Flathead Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:6411:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.22,saifi_GA,Flint Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:6411:GA,ieee_customers,2025-01-01T00:00:00Z,97743.0,cust_GA,Flint Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:6424:WI,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.459,saifi_WI,Florence Utility Comm
+eia861_utility_reliability,eia861_reliability:6424:WI,ieee_customers,2025-01-01T00:00:00Z,1695.0,cust_WI,Florence Utility Comm
+eia861_utility_reliability,eia861_reliability:6427:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.23,saifi_TX,City of Floresville
+eia861_utility_reliability,eia861_reliability:6427:TX,ieee_customers,2025-01-01T00:00:00Z,18328.0,cust_TX,City of Floresville
+eia861_utility_reliability,eia861_reliability:6442:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.32,saifi_KY,Fleming-Mason Energy Coop Inc
+eia861_utility_reliability,eia861_reliability:6442:KY,ieee_customers,2025-01-01T00:00:00Z,26386.0,cust_KY,Fleming-Mason Energy Coop Inc
+eia861_utility_reliability,eia861_reliability:6443:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.935,saifi_FL,"Florida Keys El Coop Assn, Inc"
+eia861_utility_reliability,eia861_reliability:6443:FL,ieee_customers,2025-01-01T00:00:00Z,34790.0,cust_FL,"Florida Keys El Coop Assn, Inc"
+eia861_utility_reliability,eia861_reliability:6452:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.46,saifi_FL,Florida Power & Light Co
+eia861_utility_reliability,eia861_reliability:6452:FL,ieee_customers,2025-01-01T00:00:00Z,6071776.0,cust_FL,Florida Power & Light Co
+eia861_utility_reliability,eia861_reliability:6455:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.974,saifi_FL,"Duke Energy Florida, LLC"
+eia861_utility_reliability,eia861_reliability:6455:FL,ieee_customers,2025-01-01T00:00:00Z,2049650.0,cust_FL,"Duke Energy Florida, LLC"
+eia861_utility_reliability,eia861_reliability:6491:AL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.069,saifi_AL,Foley Board of Utilities
+eia861_utility_reliability,eia861_reliability:6491:AL,ieee_customers,2025-01-01T00:00:00Z,59442.0,cust_AL,Foley Board of Utilities
+eia861_utility_reliability,eia861_reliability:65261:AZ,ieee_saifi_with_med,2025-01-01T00:00:00Z,6.274,saifi_AZ,Gila River Indian Utility Authority (GRICUA)
+eia861_utility_reliability,eia861_reliability:65261:AZ,ieee_customers,2025-01-01T00:00:00Z,3582.0,cust_AZ,Gila River Indian Utility Authority (GRICUA)
+eia861_utility_reliability,eia861_reliability:6604:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.13,saifi_CO,City of Fort Collins - (CO)
+eia861_utility_reliability,eia861_reliability:6604:CO,ieee_customers,2025-01-01T00:00:00Z,80930.0,cust_CO,City of Fort Collins - (CO)
+eia861_utility_reliability,eia861_reliability:66073:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.241,saifi_SC,MPD Electric Cooperative
+eia861_utility_reliability,eia861_reliability:66073:SC,ieee_customers,2025-01-01T00:00:00Z,38997.0,cust_SC,MPD Electric Cooperative
+eia861_utility_reliability,eia861_reliability:6608:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.835,saifi_TN,Fort Loudoun Electric Coop
+eia861_utility_reliability,eia861_reliability:6608:TN,ieee_customers,2025-01-01T00:00:00Z,36120.0,cust_TN,Fort Loudoun Electric Coop
+eia861_utility_reliability,eia861_reliability:66101:PA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.022,saifi_PA,FirstEnergy Pennsylvania Electric Co
+eia861_utility_reliability,eia861_reliability:66101:PA,ieee_customers,2025-01-01T00:00:00Z,2084958.0,cust_PA,FirstEnergy Pennsylvania Electric Co
+eia861_utility_reliability,eia861_reliability:6638:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.559,saifi_CO,City of Fountain
+eia861_utility_reliability,eia861_reliability:6638:CO,ieee_customers,2025-01-01T00:00:00Z,17628.0,cust_CO,City of Fountain
+eia861_utility_reliability,eia861_reliability:6708:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.82,saifi_KY,City of Frankfort - (KY)
+eia861_utility_reliability,eia861_reliability:6708:KY,ieee_customers,2025-01-01T00:00:00Z,22336.0,cust_KY,City of Frankfort - (KY)
+eia861_utility_reliability,eia861_reliability:6709:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.31,saifi_SC,Easley Combined Utility System
+eia861_utility_reliability,eia861_reliability:6709:SC,ieee_customers,2025-01-01T00:00:00Z,17677.0,cust_SC,Easley Combined Utility System
+eia861_utility_reliability,eia861_reliability:6775:NY,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.222,saifi_NY,Village of Freeport - (NY)
+eia861_utility_reliability,eia861_reliability:6775:NY,ieee_customers,2025-01-01T00:00:00Z,14613.0,cust_NY,Village of Freeport - (NY)
+eia861_utility_reliability,eia861_reliability:6779:NE,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.8,saifi_NE,City of Fremont - (NE)
+eia861_utility_reliability,eia861_reliability:6779:NE,ieee_customers,2025-01-01T00:00:00Z,16688.0,cust_NE,City of Fremont - (NE)
+eia861_utility_reliability,eia861_reliability:6782:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.58,saifi_MN,Freeborn Mower Electric Cooperative
+eia861_utility_reliability,eia861_reliability:6782:MN,ieee_customers,2025-01-01T00:00:00Z,21327.0,cust_MN,Freeborn Mower Electric Cooperative
+eia861_utility_reliability,eia861_reliability:689:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.551,saifi_MN,Connexus Energy
+eia861_utility_reliability,eia861_reliability:689:MN,ieee_customers,2025-01-01T00:00:00Z,148632.3,cust_MN,Connexus Energy
+eia861_utility_reliability,eia861_reliability:6909:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.77,saifi_FL,Gainesville Regional Utilities
+eia861_utility_reliability,eia861_reliability:6909:FL,ieee_customers,2025-01-01T00:00:00Z,101948.0,cust_FL,Gainesville Regional Utilities
+eia861_utility_reliability,eia861_reliability:691:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.161,saifi_MN,City of Anoka
+eia861_utility_reliability,eia861_reliability:691:MN,ieee_customers,2025-01-01T00:00:00Z,13039.0,cust_MN,City of Anoka
+eia861_utility_reliability,eia861_reliability:6923:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.53,saifi_TN,City of Gallatin - (TN)
+eia861_utility_reliability,eia861_reliability:6923:TN,ieee_customers,2025-01-01T00:00:00Z,27252.0,cust_TN,City of Gallatin - (TN)
+eia861_utility_reliability,eia861_reliability:7027:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.97,saifi_NC,City of Gastonia - (NC)
+eia861_utility_reliability,eia861_reliability:7027:NC,ieee_customers,2025-01-01T00:00:00Z,31892.0,cust_NC,City of Gastonia - (NC)
+eia861_utility_reliability,eia861_reliability:7090:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.28,saifi_GA,GreyStone Power Corporation
+eia861_utility_reliability,eia861_reliability:7090:GA,ieee_customers,2025-01-01T00:00:00Z,153733.0,cust_GA,GreyStone Power Corporation
+eia861_utility_reliability,eia861_reliability:7096:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.021,saifi_IL,City of Geneva - (IL)
+eia861_utility_reliability,eia861_reliability:7096:IL,ieee_customers,2025-01-01T00:00:00Z,10246.0,cust_IL,City of Geneva - (IL)
+eia861_utility_reliability,eia861_reliability:7140:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.826,saifi_GA,Georgia Power Co
+eia861_utility_reliability,eia861_reliability:7140:GA,ieee_customers,2025-01-01T00:00:00Z,2803950.0,cust_GA,Georgia Power Co
+eia861_utility_reliability,eia861_reliability:719:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.3,saifi_NC,Town of Apex- (NC)
+eia861_utility_reliability,eia861_reliability:719:NC,ieee_customers,2025-01-01T00:00:00Z,32458.0,cust_NC,Town of Apex- (NC)
+eia861_utility_reliability,eia861_reliability:7264:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.24,saifi_FL,"Glades Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:7264:FL,ieee_customers,2025-01-01T00:00:00Z,18904.0,cust_FL,"Glades Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:7270:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.66,saifi_KY,City of Glasgow - (KY)
+eia861_utility_reliability,eia861_reliability:7270:KY,ieee_customers,2025-01-01T00:00:00Z,7672.0,cust_KY,City of Glasgow - (KY)
+eia861_utility_reliability,eia861_reliability:727:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.2,saifi_TN,Appalachian Electric Coop
+eia861_utility_reliability,eia861_reliability:727:TN,ieee_customers,2025-01-01T00:00:00Z,51976.0,cust_TN,Appalachian Electric Coop
+eia861_utility_reliability,eia861_reliability:733:VA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.359,saifi_VA,Appalachian Power Co
+eia861_utility_reliability,eia861_reliability:733:VA,ieee_customers,2025-01-01T00:00:00Z,553079.0,cust_VA,Appalachian Power Co
+eia861_utility_reliability,eia861_reliability:733:WV,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.982,saifi_WV,Appalachian Power Co
+eia861_utility_reliability,eia861_reliability:733:WV,ieee_customers,2025-01-01T00:00:00Z,417331.0,cust_WV,Appalachian Power Co
+eia861_utility_reliability,eia861_reliability:7353:AK,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.959,saifi_AK,Golden Valley Elec Assn Inc
+eia861_utility_reliability,eia861_reliability:7353:AK,ieee_customers,2025-01-01T00:00:00Z,48592.0,cust_AK,Golden Valley Elec Assn Inc
+eia861_utility_reliability,eia861_reliability:7450:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.539,saifi_GA,Grady Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:7450:GA,ieee_customers,2025-01-01T00:00:00Z,20382.4,cust_GA,Grady Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:7483:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.211,saifi_MI,City of Grand Haven - (MI)
+eia861_utility_reliability,eia861_reliability:7483:MI,ieee_customers,2025-01-01T00:00:00Z,15155.0,cust_MI,City of Grand Haven - (MI)
+eia861_utility_reliability,eia861_reliability:7548:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.8,saifi_WA,PUD No 1 of Grays Harbor County
+eia861_utility_reliability,eia861_reliability:7548:WA,ieee_customers,2025-01-01T00:00:00Z,45923.0,cust_WA,PUD No 1 of Grays Harbor County
+eia861_utility_reliability,eia861_reliability:7558:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,16.88,saifi_KY,Grayson Rural Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:7558:KY,ieee_customers,2025-01-01T00:00:00Z,15683.0,cust_KY,Grayson Rural Electric Coop Corp
+eia861_utility_reliability,eia861_reliability:7625:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.854,saifi_TN,City of Greeneville - (TN)
+eia861_utility_reliability,eia861_reliability:7625:TN,ieee_customers,2025-01-01T00:00:00Z,40975.0,cust_TN,City of Greeneville - (TN)
+eia861_utility_reliability,eia861_reliability:7627:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.24,saifi_IN,City of Greenfield - (IN)
+eia861_utility_reliability,eia861_reliability:7627:IN,ieee_customers,2025-01-01T00:00:00Z,13000.0,cust_IN,City of Greenfield - (IN)
+eia861_utility_reliability,eia861_reliability:7634:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.55,saifi_TX,City of Greenville - (TX)
+eia861_utility_reliability,eia861_reliability:7634:TX,ieee_customers,2025-01-01T00:00:00Z,17957.0,cust_TX,City of Greenville - (TX)
+eia861_utility_reliability,eia861_reliability:7639:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.41,saifi_NC,Greenville Utilities Comm
+eia861_utility_reliability,eia861_reliability:7639:NC,ieee_customers,2025-01-01T00:00:00Z,77455.0,cust_NC,Greenville Utilities Comm
+eia861_utility_reliability,eia861_reliability:7646:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.899,saifi_SC,Greenwood CPW
+eia861_utility_reliability,eia861_reliability:7646:SC,ieee_customers,2025-01-01T00:00:00Z,12022.0,cust_SC,Greenwood CPW
+eia861_utility_reliability,eia861_reliability:7716:CT,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.36,saifi_CT,Groton Dept of Utilities - (CT)
+eia861_utility_reliability,eia861_reliability:7716:CT,ieee_customers,2025-01-01T00:00:00Z,16395.0,cust_CT,Groton Dept of Utilities - (CT)
+eia861_utility_reliability,eia861_reliability:7752:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.75,saifi_TX,Guadalupe Valley Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:7752:TX,ieee_customers,2025-01-01T00:00:00Z,107036.0,cust_TX,Guadalupe Valley Elec Coop Inc
+eia861_utility_reliability,eia861_reliability:7785:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.78,saifi_FL,"Gulf Coast Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:7785:FL,ieee_customers,2025-01-01T00:00:00Z,22675.0,cust_FL,"Gulf Coast Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:7887:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.02,saifi_GA,Habersham Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:7887:GA,ieee_customers,2025-01-01T00:00:00Z,37921.0,cust_GA,Habersham Electric Membership Corp
+eia861_utility_reliability,eia861_reliability:7891:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.445,saifi_OH,Guernsey-Muskingum El Coop Inc
+eia861_utility_reliability,eia861_reliability:7891:OH,ieee_customers,2025-01-01T00:00:00Z,17466.0,cust_OH,Guernsey-Muskingum El Coop Inc
+eia861_utility_reliability,eia861_reliability:7977:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.34,saifi_OH,City of Hamilton - (OH)
+eia861_utility_reliability,eia861_reliability:7977:OH,ieee_customers,2025-01-01T00:00:00Z,30162.0,cust_OH,City of Hamilton - (OH)
+eia861_utility_reliability,eia861_reliability:8034:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.34,saifi_OH,Hancock-Wood Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:8034:OH,ieee_customers,2025-01-01T00:00:00Z,13535.0,cust_OH,Hancock-Wood Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:803:AZ,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.842,saifi_AZ,Arizona Public Service Co
+eia861_utility_reliability,eia861_reliability:803:AZ,ieee_customers,2025-01-01T00:00:00Z,1426947.0,cust_AZ,Arizona Public Service Co
+eia861_utility_reliability,eia861_reliability:8055:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.33,saifi_MO,City of Hannibal - (MO)
+eia861_utility_reliability,eia861_reliability:8055:MO,ieee_customers,2025-01-01T00:00:00Z,8825.0,cust_MO,City of Hannibal - (MO)
+eia861_utility_reliability,eia861_reliability:814:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.242,saifi_AR,Entergy Arkansas LLC
+eia861_utility_reliability,eia861_reliability:814:AR,ieee_customers,2025-01-01T00:00:00Z,747309.0,cust_AR,Entergy Arkansas LLC
+eia861_utility_reliability,eia861_reliability:8179:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.786,saifi_IN,Harrison County Rural E M C
+eia861_utility_reliability,eia861_reliability:8179:IN,ieee_customers,2025-01-01T00:00:00Z,24980.0,cust_IN,Harrison County Rural E M C
+eia861_utility_reliability,eia861_reliability:817:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.85,saifi_AR,Arkansas Valley Elec Coop Corp
+eia861_utility_reliability,eia861_reliability:817:AR,ieee_customers,2025-01-01T00:00:00Z,58983.0,cust_AR,Arkansas Valley Elec Coop Corp
+eia861_utility_reliability,eia861_reliability:817:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.46,saifi_OK,Arkansas Valley Elec Coop Corp
+eia861_utility_reliability,eia861_reliability:817:OK,ieee_customers,2025-01-01T00:00:00Z,4705.0,cust_OK,Arkansas Valley Elec Coop Corp
+eia861_utility_reliability,eia861_reliability:8210:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.583,saifi_GA,Hart Electric Member Corp
+eia861_utility_reliability,eia861_reliability:8210:GA,ieee_customers,2025-01-01T00:00:00Z,40346.0,cust_GA,Hart Electric Member Corp
+eia861_utility_reliability,eia861_reliability:8245:NE,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.304,saifi_NE,City of Hastings - (NE)
+eia861_utility_reliability,eia861_reliability:8245:NE,ieee_customers,2025-01-01T00:00:00Z,13960.0,cust_NE,City of Hastings - (NE)
+eia861_utility_reliability,eia861_reliability:8319:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.915,saifi_IA,Heartland Power Coop
+eia861_utility_reliability,eia861_reliability:8319:IA,ieee_customers,2025-01-01T00:00:00Z,5265.0,cust_IA,Heartland Power Coop
+eia861_utility_reliability,eia861_reliability:8319:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.26,saifi_MN,Heartland Power Coop
+eia861_utility_reliability,eia861_reliability:8319:MN,ieee_customers,2025-01-01T00:00:00Z,38.0,cust_MN,Heartland Power Coop
+eia861_utility_reliability,eia861_reliability:8333:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,5.086,saifi_NC,Haywood Electric Member Corp
+eia861_utility_reliability,eia861_reliability:8333:NC,ieee_customers,2025-01-01T00:00:00Z,29374.0,cust_NC,Haywood Electric Member Corp
+eia861_utility_reliability,eia861_reliability:8366:UT,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.209,saifi_UT,Heber Light & Power Company
+eia861_utility_reliability,eia861_reliability:8366:UT,ieee_customers,2025-01-01T00:00:00Z,16196.0,cust_UT,Heber Light & Power Company
+eia861_utility_reliability,eia861_reliability:8447:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.396,saifi_IN,Hendricks County Rural E M C
+eia861_utility_reliability,eia861_reliability:8447:IN,ieee_customers,2025-01-01T00:00:00Z,39631.0,cust_IN,Hendricks County Rural E M C
+eia861_utility_reliability,eia861_reliability:8449:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.429,saifi_KY,Henderson City Utility Comm
+eia861_utility_reliability,eia861_reliability:8449:KY,ieee_customers,2025-01-01T00:00:00Z,12316.0,cust_KY,Henderson City Utility Comm
+eia861_utility_reliability,eia861_reliability:8571:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.39,saifi_NC,Town of High Point
+eia861_utility_reliability,eia861_reliability:8571:NC,ieee_customers,2025-01-01T00:00:00Z,44670.0,cust_NC,Town of High Point
+eia861_utility_reliability,eia861_reliability:8620:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.76,saifi_TX,"HILCO Electric Cooperative, Inc."
+eia861_utility_reliability,eia861_reliability:8620:TX,ieee_customers,2025-01-01T00:00:00Z,35965.0,cust_TX,"HILCO Electric Cooperative, Inc."
+eia861_utility_reliability,eia861_reliability:8699:WA,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.549,saifi_WA,Inland Power & Light Company
+eia861_utility_reliability,eia861_reliability:8699:WA,ieee_customers,2025-01-01T00:00:00Z,48907.0,cust_WA,Inland Power & Light Company
+eia861_utility_reliability,eia861_reliability:8723:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.4,saifi_MI,City of Holland - (MI)
+eia861_utility_reliability,eia861_reliability:8723:MI,ieee_customers,2025-01-01T00:00:00Z,32200.0,cust_MI,City of Holland - (MI)
+eia861_utility_reliability,eia861_reliability:8761:OH,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.187,saifi_OH,Holmes-Wayne Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:8761:OH,ieee_customers,2025-01-01T00:00:00Z,18117.0,cust_OH,Holmes-Wayne Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:8764:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.467,saifi_TN,"Holston Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:8764:TN,ieee_customers,2025-01-01T00:00:00Z,32726.0,cust_TN,"Holston Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:8773:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.07,saifi_CO,"Holy Cross Electric Assn, Inc"
+eia861_utility_reliability,eia861_reliability:8773:CO,ieee_customers,2025-01-01T00:00:00Z,61197.0,cust_CO,"Holy Cross Electric Assn, Inc"
+eia861_utility_reliability,eia861_reliability:8774:MA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.464,saifi_MA,City of Holyoke - (MA)
+eia861_utility_reliability,eia861_reliability:8774:MA,ieee_customers,2025-01-01T00:00:00Z,17671.0,cust_MA,City of Holyoke - (MA)
+eia861_utility_reliability,eia861_reliability:8786:SC,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.281,saifi_SC,Horry Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:8786:SC,ieee_customers,2025-01-01T00:00:00Z,100332.0,cust_SC,Horry Electric Coop Inc
+eia861_utility_reliability,eia861_reliability:8840:AR,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.88,saifi_AR,City of Hope - (AR)
+eia861_utility_reliability,eia861_reliability:8840:AR,ieee_customers,2025-01-01T00:00:00Z,7009.0,cust_AR,City of Hope - (AR)
+eia861_utility_reliability,eia861_reliability:8901:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.954,saifi_TX,CenterPoint Energy
+eia861_utility_reliability,eia861_reliability:8901:TX,ieee_customers,2025-01-01T00:00:00Z,2898292.0,cust_TX,CenterPoint Energy
+eia861_utility_reliability,eia861_reliability:9087:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.22,saifi_NC,Town of Huntersville - (NC)
+eia861_utility_reliability,eia861_reliability:9087:NC,ieee_customers,2025-01-01T00:00:00Z,10027.0,cust_NC,Town of Huntersville - (NC)
+eia861_utility_reliability,eia861_reliability:9096:LA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.69,saifi_LA,City of Lafayette - (LA)
+eia861_utility_reliability,eia861_reliability:9096:LA,ieee_customers,2025-01-01T00:00:00Z,71166.0,cust_LA,City of Lafayette - (LA)
+eia861_utility_reliability,eia861_reliability:9187:ID,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.47,saifi_ID,City of Idaho Falls - (ID)
+eia861_utility_reliability,eia861_reliability:9187:ID,ieee_customers,2025-01-01T00:00:00Z,33875.0,cust_ID,City of Idaho Falls - (ID)
+eia861_utility_reliability,eia861_reliability:9191:ID,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.029,saifi_ID,Idaho Power Co
+eia861_utility_reliability,eia861_reliability:9191:ID,ieee_customers,2025-01-01T00:00:00Z,636130.0,cust_ID,Idaho Power Co
+eia861_utility_reliability,eia861_reliability:9191:OR,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.471,saifi_OR,Idaho Power Co
+eia861_utility_reliability,eia861_reliability:9191:OR,ieee_customers,2025-01-01T00:00:00Z,20304.0,cust_OR,Idaho Power Co
+eia861_utility_reliability,eia861_reliability:9216:CA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.72,saifi_CA,Imperial Irrigation District
+eia861_utility_reliability,eia861_reliability:9216:CA,ieee_customers,2025-01-01T00:00:00Z,166111.0,cust_CA,Imperial Irrigation District
+eia861_utility_reliability,eia861_reliability:9230:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.153,saifi_IA,City of Independence - (IA)
+eia861_utility_reliability,eia861_reliability:9230:IA,ieee_customers,2025-01-01T00:00:00Z,3196.0,cust_IA,City of Independence - (IA)
+eia861_utility_reliability,eia861_reliability:9246:OK,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.634,saifi_OK,"Indian Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:9246:OK,ieee_customers,2025-01-01T00:00:00Z,20708.0,cust_OK,"Indian Electric Coop, Inc"
+eia861_utility_reliability,eia861_reliability:9273:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.221,saifi_IN,AES Indiana
+eia861_utility_reliability,eia861_reliability:9273:IN,ieee_customers,2025-01-01T00:00:00Z,540000.0,cust_IN,AES Indiana
+eia861_utility_reliability,eia861_reliability:9292:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.781,saifi_KY,Inter County Energy Coop Corp - (KY)
+eia861_utility_reliability,eia861_reliability:9292:KY,ieee_customers,2025-01-01T00:00:00Z,28625.0,cust_KY,Inter County Energy Coop Corp - (KY)
+eia861_utility_reliability,eia861_reliability:9324:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.973,saifi_IN,Indiana Michigan Power Co
+eia861_utility_reliability,eia861_reliability:9324:IN,ieee_customers,2025-01-01T00:00:00Z,485658.0,cust_IN,Indiana Michigan Power Co
+eia861_utility_reliability,eia861_reliability:9324:MI,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.826,saifi_MI,Indiana Michigan Power Co
+eia861_utility_reliability,eia861_reliability:9324:MI,ieee_customers,2025-01-01T00:00:00Z,132525.0,cust_MI,Indiana Michigan Power Co
+eia861_utility_reliability,eia861_reliability:9331:MO,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.095,saifi_MO,Intercounty Electric Coop Assn - (MO)
+eia861_utility_reliability,eia861_reliability:9331:MO,ieee_customers,2025-01-01T00:00:00Z,32123.0,cust_MO,Intercounty Electric Coop Assn - (MO)
+eia861_utility_reliability,eia861_reliability:9336:CO,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.967,saifi_CO,CORE Electric Cooperative
+eia861_utility_reliability,eia861_reliability:9336:CO,ieee_customers,2025-01-01T00:00:00Z,181698.0,cust_CO,CORE Electric Cooperative
+eia861_utility_reliability,eia861_reliability:9425:IA,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.44,saifi_IA,Iowa Lakes Electric Coop
+eia861_utility_reliability,eia861_reliability:9425:IA,ieee_customers,2025-01-01T00:00:00Z,13283.0,cust_IA,Iowa Lakes Electric Coop
+eia861_utility_reliability,eia861_reliability:9475:MN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.49,saifi_MN,Itasca-Mantrap Co-op Electrical Assn
+eia861_utility_reliability,eia861_reliability:9475:MN,ieee_customers,2025-01-01T00:00:00Z,12710.0,cust_MN,Itasca-Mantrap Co-op Electrical Assn
+eia861_utility_reliability,eia861_reliability:9575:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.396,saifi_KY,Jackson Energy Coop Corp - (KY)
+eia861_utility_reliability,eia861_reliability:9575:KY,ieee_customers,2025-01-01T00:00:00Z,53902.0,cust_KY,Jackson Energy Coop Corp - (KY)
+eia861_utility_reliability,eia861_reliability:9576:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.694,saifi_IN,Jackson County Rural E M C - (IN)
+eia861_utility_reliability,eia861_reliability:9576:IN,ieee_customers,2025-01-01T00:00:00Z,25229.0,cust_IN,Jackson County Rural E M C - (IN)
+eia861_utility_reliability,eia861_reliability:9601:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.219,saifi_GA,Jackson Electric Member Corp - (GA)
+eia861_utility_reliability,eia861_reliability:9601:GA,ieee_customers,2025-01-01T00:00:00Z,275057.0,cust_GA,Jackson Electric Member Corp - (GA)
+eia861_utility_reliability,eia861_reliability:9605:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.047,saifi_KY,Jackson Purchase Energy Corporation
+eia861_utility_reliability,eia861_reliability:9605:KY,ieee_customers,2025-01-01T00:00:00Z,30865.0,cust_KY,Jackson Purchase Energy Corporation
+eia861_utility_reliability,eia861_reliability:9612:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.54,saifi_TN,City of Jackson - (TN)
+eia861_utility_reliability,eia861_reliability:9612:TN,ieee_customers,2025-01-01T00:00:00Z,39029.0,cust_TN,City of Jackson - (TN)
+eia861_utility_reliability,eia861_reliability:9616:FL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.444,saifi_FL,Beaches Energy Services
+eia861_utility_reliability,eia861_reliability:9616:FL,ieee_customers,2025-01-01T00:00:00Z,36454.0,cust_FL,Beaches Energy Services
+eia861_utility_reliability,eia861_reliability:963:NJ,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.73,saifi_NJ,Atlantic City Electric Co
+eia861_utility_reliability,eia861_reliability:963:NJ,ieee_customers,2025-01-01T00:00:00Z,573227.0,cust_NJ,Atlantic City Electric Co
+eia861_utility_reliability,eia861_reliability:9665:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.287,saifi_IN,Jasper County Rural E M C
+eia861_utility_reliability,eia861_reliability:9665:IN,ieee_customers,2025-01-01T00:00:00Z,9852.0,cust_IN,Jasper County Rural E M C
+eia861_utility_reliability,eia861_reliability:9668:TX,ieee_saifi_with_med,2025-01-01T00:00:00Z,7.167,saifi_TX,"Jasper-Newton Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:9668:TX,ieee_customers,2025-01-01T00:00:00Z,23816.6,cust_TX,"Jasper-Newton Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:9689:GA,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.771,saifi_GA,Jefferson Electric Member Corp
+eia861_utility_reliability,eia861_reliability:9689:GA,ieee_customers,2025-01-01T00:00:00Z,37006.0,cust_GA,Jefferson Electric Member Corp
+eia861_utility_reliability,eia861_reliability:9699:NM,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.81,saifi_NM,"Jemez Mountains Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:9699:NM,ieee_customers,2025-01-01T00:00:00Z,31000.0,cust_NM,"Jemez Mountains Elec Coop, Inc"
+eia861_utility_reliability,eia861_reliability:9726:NJ,ieee_saifi_with_med,2025-01-01T00:00:00Z,2.207,saifi_NJ,Jersey Central Power & Lt Co
+eia861_utility_reliability,eia861_reliability:9726:NJ,ieee_customers,2025-01-01T00:00:00Z,1153378.0,cust_NJ,Jersey Central Power & Lt Co
+eia861_utility_reliability,eia861_reliability:9750:IL,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.535,saifi_IL,"Jo-Carroll Energy, Inc"
+eia861_utility_reliability,eia861_reliability:9750:IL,ieee_customers,2025-01-01T00:00:00Z,20601.0,cust_IL,"Jo-Carroll Energy, Inc"
+eia861_utility_reliability,eia861_reliability:9777:TN,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.876,saifi_TN,Johnson City - (TN)
+eia861_utility_reliability,eia861_reliability:9777:TN,ieee_customers,2025-01-01T00:00:00Z,84883.0,cust_TN,Johnson City - (TN)
+eia861_utility_reliability,eia861_reliability:9778:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.237,saifi_IN,Johnson County Rural E M C
+eia861_utility_reliability,eia861_reliability:9778:IN,ieee_customers,2025-01-01T00:00:00Z,32127.0,cust_IN,Johnson County Rural E M C
+eia861_utility_reliability,eia861_reliability:9837:NC,ieee_saifi_with_med,2025-01-01T00:00:00Z,0.698,saifi_NC,Jones-Onslow Elec Member Corp
+eia861_utility_reliability,eia861_reliability:9837:NC,ieee_customers,2025-01-01T00:00:00Z,85001.0,cust_NC,Jones-Onslow Elec Member Corp
+eia861_utility_reliability,eia861_reliability:9964:KY,ieee_saifi_with_med,2025-01-01T00:00:00Z,3.28,saifi_KY,Kenergy Corp
+eia861_utility_reliability,eia861_reliability:9964:KY,ieee_customers,2025-01-01T00:00:00Z,59750.0,cust_KY,Kenergy Corp
+eia861_utility_reliability,eia861_reliability:9996:KS,ieee_saifi_with_med,2025-01-01T00:00:00Z,1.874,saifi_KS,City of Kansas City - (KS)
+eia861_utility_reliability,eia861_reliability:9996:KS,ieee_customers,2025-01-01T00:00:00Z,65369.0,cust_KS,City of Kansas City - (KS)
+eia861_utility_reliability,eia861_reliability:9999:IN,ieee_saifi_with_med,2025-01-01T00:00:00Z,6.501,saifi_IN,Kankakee Valley Rural E M C
+eia861_utility_reliability,eia861_reliability:9999:IN,ieee_customers,2025-01-01T00:00:00Z,21743.0,cust_IN,Kankakee Valley Rural E M C

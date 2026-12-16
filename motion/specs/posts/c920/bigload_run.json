@@ -1,0 +1,144 @@
+{
+ "id": "bigload_run",
+ "kind": "run",
+ "title": "Big new users approved to switch on in ERCOT's Texas grid, and what they drew at one moment, each monthly report",
+ "titleLines": 3,
+ "source": "Source: ERCOT (Large Load Interconnection Status Updates) via ERW (ercot_large_load_status). Large loads approved to switch on, and their combined peak drawn at one moment, each report from 28 May 2025 to 19 June 2026.",
+ "x": [
+  "28 May 2025",
+  "30 July 2025",
+  "27 August 2025",
+  "17 October 2025",
+  "19 November 2025",
+  "21 January 2026",
+  "25 February 2026",
+  "13 March 2026",
+  "26 March 2026",
+  "24 April 2026",
+  "21 May 2026",
+  "19 June 2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "May 2025"
+  },
+  {
+   "i": 5,
+   "label": "Jan 2026"
+  },
+  {
+   "i": 11,
+   "label": "Jun 2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 10,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10 GW"
+  }
+ ],
+ "series": [
+  {
+   "name": "Approved to switch on",
+   "tone": "cardinal",
+   "values": [
+    6.874,
+    7.15,
+    7.502,
+    7.502,
+    7.502,
+    8.786,
+    8.876,
+    9.042,
+    9.042,
+    9.042,
+    9.062,
+    8.927
+   ]
+  },
+  {
+   "name": "Drawn at one moment",
+   "tone": "mark",
+   "values": [
+    3.441,
+    3.632,
+    3.733,
+    3.8,
+    3.795,
+    3.765,
+    3.846,
+    3.801,
+    3.522,
+    3.701,
+    3.701,
+    3.675
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "approved to\nswitch on"
+ },
+ "endWords": [
+  "Approved +30% in 13 months;",
+  "drawn at once +7%"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.95
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q391",
+  "approved_mw": {
+   "2025-05-28": 6874.0,
+   "2025-07-30": 7150.0,
+   "2025-08-27": 7502.0,
+   "2025-10-17": 7502.0,
+   "2025-11-19": 7502.0,
+   "2026-01-21": 8786.0,
+   "2026-02-25": 8876.0,
+   "2026-03-13": 9042.0,
+   "2026-03-26": 9042.0,
+   "2026-04-24": 9042.0,
+   "2026-05-21": 9062.0,
+   "2026-06-19": 8927.0
+  },
+  "simultaneous_peak_mw": {
+   "2025-05-28": 3441.0,
+   "2025-07-30": 3632.0,
+   "2025-08-27": 3733.0,
+   "2025-10-17": 3800.0,
+   "2025-11-19": 3795.0,
+   "2026-01-21": 3765.0,
+   "2026-02-25": 3846.0,
+   "2026-03-13": 3801.0,
+   "2026-03-26": 3522.0,
+   "2026-04-24": 3701.0,
+   "2026-05-21": 3701.0,
+   "2026-06-19": 3675.0
+  }
+ },
+ "frames": 300
+}

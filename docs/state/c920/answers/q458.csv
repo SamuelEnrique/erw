@@ -1,0 +1,11 @@
+# Chain 920, q458: How much more electricity does the government's world outlook show the world using in 2050, against the US?
+# Built by docs/state/c920/answers/build_y.py, 2026-12-16T05:45:05Z
+# Careful: EIA's International Energy Outlook 2023 (the newest held), reference case: net electricity generation of the world and of the United States, 2022 (EIA's last historical year in it) and 2050 (a projection). Generation, not use; the outlook is of 2023 and is not comparable year for year with AEO2026 (q440).
+# eia_ieo_projections: Retrieved: 20261023T134653Z (UTC) by warehouse/connectors/eia_ieo.py via the EIA API v2; the pages retrieved 2026-10-23T13:45:18Z to 2026-10-23T13:45:26Z
+# eia_ieo_projections: Source: eia:ieo/2023 U.S. Energy Information Administration, International Energy Outlook 2023 (World Energy Projection System), https://www.eia.gov/ieo/
+# eia_ieo_projections: File holds 17856 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_ieo_projections,eia_ieo2023:20:6-0:pgdis_gen_tot_bkwh,generation,2022-01-01T00:00:00Z,28238859800.0,world_2022,Net generation : Total : Total World
+eia_ieo_projections,eia_ieo2023:20:6-0:pgdis_gen_tot_bkwh,generation,2050-01-01T00:00:00Z,42297838000.0,world_2050,Net generation : Total : Total World
+eia_ieo_projections,eia_ieo2023:20:6-2:pgdis_gen_tot_bkwh,generation,2022-01-01T00:00:00Z,4320806600.0,us_2022,Net generation : Total : United States
+eia_ieo_projections,eia_ieo2023:20:6-2:pgdis_gen_tot_bkwh,generation,2050-01-01T00:00:00Z,5520090400.0,us_2050,Net generation : Total : United States

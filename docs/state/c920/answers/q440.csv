@@ -1,0 +1,29 @@
+# Chain 920, q440: How much more electricity does the government's outlook expect the country to use in 2050 than now?
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
+# Careful: EIA, Annual Energy Outlook 2026, table 8, total electricity use (billion kWh, held as MWh), 2050 against 2025, in each of its 11 cases. AEO2026 names no reference case, so no single figure is the government's expectation; these are projections, not data.
+# eia_aeo_electricity: Retrieved: 20261021T183105Z (UTC) by warehouse/connectors/eia_aeo.py; 24 requests of 40
+# eia_aeo_electricity: Source: eia:aeo U.S. Energy Information Administration, Annual Energy Outlook 2026 (API v2, route aeo/2026), https://www.eia.gov/outlooks/aeo/
+# eia_aeo_electricity: File holds 34034 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:altelec,value,2050-01-01T00:00:00Z,6031317383.0,altelec2050,Electricity : Total Electricity Use; Alternative Electricity
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:altelec,value,2025-01-01T00:00:00Z,4298274414.0,altelec2025,Electricity : Total Electricity Use; Alternative Electricity
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:alttrnp,value,2050-01-01T00:00:00Z,5439089355.0,alttrnp2050,Electricity : Total Electricity Use; Alternative Transportation
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:alttrnp,value,2025-01-01T00:00:00Z,4298184082.0,alttrnp2025,Electricity : Total Electricity Use; Alternative Transportation
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:cb2026,value,2050-01-01T00:00:00Z,5995214844.0,cb20262050,Electricity : Total Electricity Use; Counterfactual Baseline case
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:cb2026,value,2025-01-01T00:00:00Z,4298273438.0,cb20262025,Electricity : Total Electricity Use; Counterfactual Baseline case
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:electrnp,value,2050-01-01T00:00:00Z,5477446777.0,electrnp2050,Electricity : Total Electricity Use; Alternative Electricity and Transportation
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:electrnp,value,2025-01-01T00:00:00Z,4298182617.0,electrnp2025,Electricity : Total Electricity Use; Alternative Electricity and Transportation
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:highZTC,value,2050-01-01T00:00:00Z,5990945312.0,highZTC2050,Electricity : Total Electricity Use; High Zero-Carbon Technology Cost
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:highZTC,value,2025-01-01T00:00:00Z,4298280762.0,highZTC2025,Electricity : Total Electricity Use; High Zero-Carbon Technology Cost
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:higheldmd,value,2050-01-01T00:00:00Z,6469613770.0,higheldmd2050,Electricity : Total Electricity Use; High Electricity Demand
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:higheldmd,value,2025-01-01T00:00:00Z,4298276855.0,higheldmd2025,Electricity : Total Electricity Use; High Electricity Demand
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:highogs,value,2050-01-01T00:00:00Z,6104432617.0,highogs2050,Electricity : Total Electricity Use; High Oil and Gas Supply
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:highogs,value,2025-01-01T00:00:00Z,4298273438.0,highogs2025,Electricity : Total Electricity Use; High Oil and Gas Supply
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:hm2026,value,2050-01-01T00:00:00Z,6343937988.0,hm20262050,Electricity : Total Electricity Use; High Economic Growth
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:hm2026,value,2025-01-01T00:00:00Z,4299468750.0,hm20262025,Electricity : Total Electricity Use; High Economic Growth
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:lm2026,value,2050-01-01T00:00:00Z,5677584473.0,lm20262050,Electricity : Total Electricity Use; Low Economic Growth
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:lm2026,value,2025-01-01T00:00:00Z,4296988281.0,lm20262025,Electricity : Total Electricity Use; Low Economic Growth
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:lowZTC,value,2050-01-01T00:00:00Z,6024969727.0,lowZTC2050,Electricity : Total Electricity Use; Low Zero-Carbon Technology Cost
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:lowZTC,value,2025-01-01T00:00:00Z,4298280762.0,lowZTC2025,Electricity : Total Electricity Use; Low Zero-Carbon Technology Cost
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:lowogs,value,2050-01-01T00:00:00Z,5794699219.0,lowogs2050,Electricity : Total Electricity Use; Low Oil and Gas Supply
+eia_aeo_electricity,eia_aeo_2026:cnsm_NA_elep_NA_tel_NA_usa_blnkwh:lowogs,value,2025-01-01T00:00:00Z,4298274414.0,lowogs2025,Electricity : Total Electricity Use; Low Oil and Gas Supply

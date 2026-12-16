@@ -1,0 +1,86 @@
+{
+ "id": "forecast_bars",
+ "kind": "bars",
+ "title": "How much America's utilities forecast their summer peaks to grow over four years, in their 2020 and their 2025 filings",
+ "titleLines": 3,
+ "source": "Source: FERC Form 714 (planning areas' ten-year forecasts) via PUDL and ERW (ferc714_planning_area_forecasts). Summer peak forecasts of the 82 planning areas in both the 2020 and the 2025 filings, each area's own peak added up (not one system peak). The utilities' forecasts, not load.",
+ "rows": [
+  {
+   "label": "Filed 2020, 82 areas",
+   "value": 3.0002,
+   "display": "+3.0%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Filed 2020, 82 areas"
+  },
+  {
+   "label": "Filed 2025, 82 areas",
+   "value": 17.8255,
+   "display": "+17.8%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Filed 2025, 82 areas"
+  },
+  {
+   "label": "Filed 2020, without ERCOT, PJM, MISO",
+   "value": 3.2893,
+   "display": "+3.3%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Filed 2020, without ERCOT, PJM, MISO"
+  },
+  {
+   "label": "Filed 2025, without ERCOT, PJM, MISO",
+   "value": 13.0752,
+   "display": "+13.1%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Filed 2025, without ERCOT, PJM, MISO"
+  }
+ ],
+ "yMax": 20,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20% growth over four years"
+  }
+ ],
+ "ticker": {
+  "prefix": "+",
+  "decimals": 1,
+  "suffix": "%",
+  "series": 0,
+  "words": "forecast growth:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q471",
+  "growth_pct": {
+   "Filed 2020, 82 areas": 3.000182174249659,
+   "Filed 2025, 82 areas": 17.825509517812165,
+   "Filed 2020, without ERCOT, PJM, MISO": 3.2892773689453776,
+   "Filed 2025, without ERCOT, PJM, MISO": 13.07523272718285
+  },
+  "median_area": [
+   2.305719947613561,
+   4.856364029386903
+  ]
+ },
+ "frames": 300
+}

@@ -1,0 +1,31 @@
+# Chain 920, q443: Which country makes the largest share of its electricity from wind and sun together, and where is the US?
+# Built by docs/state/c920/answers/build_y.py, 2026-12-16T05:45:05Z
+# Careful: Refused for the world: the ERW's copy of EIA's International Energy Statistics holds only the US, Canada and Mexico. For those three: wind (EIA product 37) and solar (product 116) generation over all generation (product 2), 2024 (the newest year held) and 2014, billion kWh as EIA gives them.
+# eia_international_electricity_annual: Retrieved: 20261023T045557Z (UTC) by warehouse/connectors/eia_international_electricity.py; 0 requests of 20
+# eia_international_electricity_annual: Source: eia:international U.S. Energy Information Administration, International Energy Statistics (API v2, route international), https://www.eia.gov/international/data/world
+# eia_international_electricity_annual: File holds 4131 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_international_electricity_annual,eia_intl:CAN:2,generation,2014-01-01T00:00:00Z,646188000.0,tot_CAN_2014,"Canada, Electricity"
+eia_international_electricity_annual,eia_intl:CAN:37,generation,2014-01-01T00:00:00Z,22315000.0,ws_CAN_2014,"Canada, Wind"
+eia_international_electricity_annual,eia_intl:CAN:37,generation,2014-01-01T00:00:00Z,22315000.0,wind_CAN_2014,"Canada, Wind"
+eia_international_electricity_annual,eia_intl:CAN:116,generation,2014-01-01T00:00:00Z,2099000.0,ws_CAN_2014,"Canada, Solar"
+eia_international_electricity_annual,eia_intl:MEX:2,generation,2014-01-01T00:00:00Z,301582700.0,tot_MEX_2014,"Mexico, Electricity"
+eia_international_electricity_annual,eia_intl:MEX:37,generation,2014-01-01T00:00:00Z,6351000.0,ws_MEX_2014,"Mexico, Wind"
+eia_international_electricity_annual,eia_intl:MEX:37,generation,2014-01-01T00:00:00Z,6351000.0,wind_MEX_2014,"Mexico, Wind"
+eia_international_electricity_annual,eia_intl:MEX:116,generation,2014-01-01T00:00:00Z,220700.0,ws_MEX_2014,"Mexico, Solar"
+eia_international_electricity_annual,eia_intl:USA:2,generation,2014-01-01T00:00:00Z,4104796801.32,tot_USA_2014,"United States, Electricity"
+eia_international_electricity_annual,eia_intl:USA:37,generation,2014-01-01T00:00:00Z,181655281.86,ws_USA_2014,"United States, Wind"
+eia_international_electricity_annual,eia_intl:USA:37,generation,2014-01-01T00:00:00Z,181655281.86,wind_USA_2014,"United States, Wind"
+eia_international_electricity_annual,eia_intl:USA:116,generation,2014-01-01T00:00:00Z,28923689.93,ws_USA_2014,"United States, Solar"
+eia_international_electricity_annual,eia_intl:CAN:2,generation,2024-01-01T00:00:00Z,611344773.1999999,tot_CAN_2024,"Canada, Electricity"
+eia_international_electricity_annual,eia_intl:CAN:37,generation,2024-01-01T00:00:00Z,46361129.400000006,ws_CAN_2024,"Canada, Wind"
+eia_international_electricity_annual,eia_intl:CAN:37,generation,2024-01-01T00:00:00Z,46361129.400000006,wind_CAN_2024,"Canada, Wind"
+eia_international_electricity_annual,eia_intl:CAN:116,generation,2024-01-01T00:00:00Z,7850643.800000001,ws_CAN_2024,"Canada, Solar"
+eia_international_electricity_annual,eia_intl:MEX:2,generation,2024-01-01T00:00:00Z,386833963.495,tot_MEX_2024,"Mexico, Electricity"
+eia_international_electricity_annual,eia_intl:MEX:37,generation,2024-01-01T00:00:00Z,19659217.1,ws_MEX_2024,"Mexico, Wind"
+eia_international_electricity_annual,eia_intl:MEX:37,generation,2024-01-01T00:00:00Z,19659217.1,wind_MEX_2024,"Mexico, Wind"
+eia_international_electricity_annual,eia_intl:MEX:116,generation,2024-01-01T00:00:00Z,24045623.3,ws_MEX_2024,"Mexico, Solar"
+eia_international_electricity_annual,eia_intl:USA:2,generation,2024-01-01T00:00:00Z,4392552346.23,tot_USA_2024,"United States, Electricity"
+eia_international_electricity_annual,eia_intl:USA:37,generation,2024-01-01T00:00:00Z,451904356.59,ws_USA_2024,"United States, Wind"
+eia_international_electricity_annual,eia_intl:USA:37,generation,2024-01-01T00:00:00Z,451904356.59,wind_USA_2024,"United States, Wind"
+eia_international_electricity_annual,eia_intl:USA:116,generation,2024-01-01T00:00:00Z,303751961.68,ws_USA_2024,"United States, Solar"

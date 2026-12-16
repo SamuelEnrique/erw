@@ -1,0 +1,42 @@
+# Chain 920, q419: How much of Brazil's electricity comes from water?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
+# Careful: ONS, Brazil's national interconnected system (SIN), generation by source an hour, 2025 (UTC hours), hydro over hydro, thermal, wind and solar; against EIA-923, the US's conventional hydro over all utility-scale generation, 2025. Brazil's isolated systems, off the national grid, are not in it.
+# ons_brazil_balance_hourly: Retrieved: 20261024T032831Z (UTC) by warehouse/connectors/ons_balance.py; the files retrieved 2020 2026-10-24T03:25:26Z; 2021 2026-10-24T03:25:27Z; 2022 2026-10-24T03:25:27Z; 2023 2026-10-24T03:25:28Z; 2024 2026-10-24T03:25:28Z; 2025 2026-10-24T03:25:29Z; 2026 2026-10-24T03:25:29Z
+# ons_brazil_balance_hourly: Source: ons:balanco_energia_subsistema ONS, open data, Balanco de Energia nos Subsistemas (hourly), https://dados.ons.org.br/dataset/balanco-energia-subsistema
+# ons_brazil_balance_hourly: File holds 1790640 rows, 2020-01-01T03:00:00Z to 2026-10-23T02:00:00Z. This run wrote 1790640 rows: 1790640 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+# eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_state_generation_monthly: Source: eia:electricity/electric-power-operational-data Electric Power Operational Data: net generation by state, sector and energy source (Form EIA-923, Electric Power Monthly), https://www.eia.gov/electricity/data/browser/
+table,entity,variable,ts_utc,value,role,label
+ons_brazil_balance_hourly,ons:SIN,hydro,2025-01-01T00:00:00Z,403804854.433,br,"hydro, 2025, 8760 hours summed (MW an hour = MWh)"
+ons_brazil_balance_hourly,ons:SIN,solar,2025-01-01T00:00:00Z,91832656.429,br,"solar, 2025, 8760 hours summed (MW an hour = MWh)"
+ons_brazil_balance_hourly,ons:SIN,thermal,2025-01-01T00:00:00Z,89377242.6395,br,"thermal, 2025, 8760 hours summed (MW an hour = MWh)"
+ons_brazil_balance_hourly,ons:SIN,wind,2025-01-01T00:00:00Z,115378410.9,br,"wind, 2025, 8760 hours summed (MW an hour = MWh)"
+ons_brazil_balance_hourly,ons:SIN,hydro,2025-01-01T00:00:00Z,403804854.433,brh,"hydro, 2025, the hours summed"
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-08-01T00:00:00Z,420651374.76,usall,2025-08
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-03-01T00:00:00Z,22699906.0,ush,2025-03
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-04-01T00:00:00Z,320773333.48,usall,2025-04
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-02-01T00:00:00Z,18852480.02,ush,2025-02
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-11-01T00:00:00Z,16391713.15,ush,2025-11
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-07-01T00:00:00Z,446243573.28,usall,2025-07
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-01-01T00:00:00Z,20623811.76,ush,2025-01
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-03-01T00:00:00Z,333396778.12,usall,2025-03
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-05-01T00:00:00Z,25471243.47,ush,2025-05
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-06-01T00:00:00Z,22908912.09,ush,2025-06
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-11-01T00:00:00Z,331636668.33,usall,2025-11
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-10-01T00:00:00Z,342490055.43,usall,2025-10
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-07-01T00:00:00Z,20370286.53,ush,2025-07
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-12-01T00:00:00Z,21480447.04,ush,2025-12
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-09-01T00:00:00Z,368432055.58,usall,2025-09
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-08-01T00:00:00Z,19215558.62,ush,2025-08
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-09-01T00:00:00Z,15000283.0,ush,2025-09
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-10-01T00:00:00Z,14815230.19,ush,2025-10
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-01-01T00:00:00Z,402013089.8,usall,2025-01
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-02-01T00:00:00Z,338691755.58,usall,2025-02
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-06-01T00:00:00Z,395109008.76,usall,2025-06
+eia_state_generation_monthly,eia:generation:US:HYC,net_generation,2025-04-01T00:00:00Z,23472703.91,ush,2025-04
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-05-01T00:00:00Z,345569321.17,usall,2025-05
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2025-12-01T00:00:00Z,380021511.69,usall,2025-12
+ons_brazil_balance_hourly,ons:SIN,thermal,2025-01-01T00:00:00Z,89377242.6395,br_thermal,"thermal, 2025, the hours summed"
+ons_brazil_balance_hourly,ons:SIN,wind,2025-01-01T00:00:00Z,115378410.9,br_wind,"wind, 2025, the hours summed"
+ons_brazil_balance_hourly,ons:SIN,solar,2025-01-01T00:00:00Z,91832656.429,br_solar,"solar, 2025, the hours summed"

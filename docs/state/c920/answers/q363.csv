@@ -1,0 +1,78 @@
+# Chain 920, q363: How many disasters were declared for winter storms in 2025, against the winters before?
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:38:25Z
+# Careful: FEMA, OpenFEMA disaster declarations from 2015: each declaration (major disaster, emergency) whose incident type is winter storm, severe ice storm or snowstorm, counted once however many counties it names, by the year it was declared. 2026 is held to 2026-10-17. A declaration follows a governor's request, so it counts storms that overwhelmed a state, not every storm.
+# fema_disaster_declarations: Retrieved: 20261023T205346Z (UTC) by warehouse/connectors/fema_disasters.py; the file retrieved 2026-10-23T19:55:36Z
+# fema_disaster_declarations: Source: fema:openfema_disaster_declarations_v2 Federal Emergency Management Agency (FEMA), OpenFEMA Dataset: Disaster Declarations Summaries - v2, https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2
+# fema_disaster_declarations: File holds 26199 rows, one snapshot; the previous file held 26199 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+fema_disaster_declarations,fema:4208,declaration,2015-03-12,1.0,y2015,"ME; Snowstorm; major_disaster; SEVERE WINTER STORM, SNOWSTORM, AND FLOODING"
+fema_disaster_declarations,fema:4211,declaration,2015-04-02,1.0,y2015,TN; Severe Ice Storm; major_disaster; SEVERE WINTER STORM AND FLOODING
+fema_disaster_declarations,fema:4215,declaration,2015-04-20,1.0,y2015,GA; Severe Ice Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4216,declaration,2015-04-30,1.0,y2015,"KY; Snowstorm; major_disaster; SEVERE WINTER STORMS, SNOWSTORMS, FLOODING, LANDSLIDES, AND MUDSLIDES"
+fema_disaster_declarations,fema:4247,declaration,2015-12-29,1.0,y2015,OK; Severe Ice Storm; major_disaster; SEVERE WINTER STORMS AND FLOODING
+fema_disaster_declarations,fema:4261,declaration,2016-03-04,1.0,y2016,MD; Snowstorm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:4260,declaration,2016-03-04,1.0,y2016,DC; Snowstorm; major_disaster; SNOWSTORM
+fema_disaster_declarations,fema:4262,declaration,2016-03-07,1.0,y2016,VA; Snowstorm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:4265,declaration,2016-03-16,1.0,y2016,DE; Snowstorm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:4267,declaration,2016-03-23,1.0,y2016,PA; Snowstorm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:4304,declaration,2017-02-24,1.0,y2017,KS; Severe Ice Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4319,declaration,2017-06-16,1.0,y2017,"KS; Snowstorm; major_disaster; SEVERE WINTER STORM, SNOWSTORM, STRAIGHT-LINE WINDS, AND FLOODING"
+fema_disaster_declarations,fema:4322,declaration,2017-07-12,1.0,y2017,NY; Snowstorm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:4371,declaration,2018-06-08,1.0,y2018,NH; Snowstorm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:4375,declaration,2018-06-29,1.0,y2018,NE; Snowstorm; major_disaster; SEVERE WINTER STORM AND STRAIGHT-LINE WINDS
+fema_disaster_declarations,fema:4379,declaration,2018-07-19,1.0,y2018,MA; Snowstorm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:4575,declaration,2020-12-21,1.0,y2020,OK; Severe Ice Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3554,declaration,2021-02-14,1.0,y2021,TX; Severe Ice Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3555,declaration,2021-02-17,1.0,y2021,OK; Severe Ice Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3556,declaration,2021-02-18,1.0,y2021,LA; Severe Ice Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4586,declaration,2021-02-19,1.0,y2021,TX; Severe Ice Storm; major_disaster; SEVERE WINTER STORMS
+fema_disaster_declarations,fema:4587,declaration,2021-02-24,1.0,y2021,OK; Severe Ice Storm; major_disaster; SEVERE WINTER STORMS
+fema_disaster_declarations,fema:4590,declaration,2021-03-09,1.0,y2021,LA; Severe Ice Storm; major_disaster; SEVERE WINTER STORMS
+fema_disaster_declarations,fema:4592,declaration,2021-03-31,1.0,y2021,"KY; Severe Ice Storm; major_disaster; SEVERE WINTER STORMS, LANDSLIDES, AND MUDSLIDES"
+fema_disaster_declarations,fema:4594,declaration,2021-04-21,1.0,y2021,TN; Severe Ice Storm; major_disaster; SEVERE WINTER STORMS
+fema_disaster_declarations,fema:4597,declaration,2021-04-28,1.0,y2021,NJ; Snowstorm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:4598,declaration,2021-05-04,1.0,y2021,MS; Severe Ice Storm; major_disaster; SEVERE WINTER STORMS
+fema_disaster_declarations,fema:4602,declaration,2021-05-10,1.0,y2021,VA; Severe Ice Storm; major_disaster; SEVERE WINTER STORMS
+fema_disaster_declarations,fema:4603,declaration,2021-05-13,1.0,y2021,WV; Severe Ice Storm; major_disaster; SEVERE WINTER STORMS
+fema_disaster_declarations,fema:4651,declaration,2022-04-18,1.0,y2022,MA; Snowstorm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:4653,declaration,2022-05-12,1.0,y2022,RI; Snowstorm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:4654,declaration,2022-05-25,1.0,y2022,KS; Snowstorm; major_disaster; SEVERE WINTER STORMS AND STRAIGHT-LINE WINDS
+fema_disaster_declarations,fema:3589,declaration,2022-11-20,1.0,y2022,NY; Winter Storm; emergency; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:3590,declaration,2022-12-26,1.0,y2022,NY; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4686,declaration,2023-02-05,1.0,y2023,"ND; Snowstorm; major_disaster; SEVERE WINTER STORM, SNOWSTORM, AND STRAIGHT-LINE WINDS"
+fema_disaster_declarations,fema:4688,declaration,2023-02-20,1.0,y2023,SD; Winter Storm; major_disaster; SEVERE WINTER STORMS AND SNOWSTORM
+fema_disaster_declarations,fema:4687,declaration,2023-02-20,1.0,y2023,SD; Winter Storm; major_disaster; SEVERE WINTER STORMS AND SNOWSTORM
+fema_disaster_declarations,fema:4689,declaration,2023-02-27,1.0,y2023,SD; Winter Storm; major_disaster; SEVERE WINTER STORMS AND SNOWSTORM
+fema_disaster_declarations,fema:4691,declaration,2023-03-08,1.0,y2023,TN; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4694,declaration,2023-03-15,1.0,y2023,NY; Snowstorm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM
+fema_disaster_declarations,fema:4700,declaration,2023-04-04,1.0,y2023,AR; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4705,declaration,2023-04-21,1.0,y2023,TX; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4707,declaration,2023-04-25,1.0,y2023,CA; Winter Storm; major_disaster; SEVERE WINTER STORMS AND MUDSLIDES
+fema_disaster_declarations,fema:4760,declaration,2024-02-15,1.0,y2024,ND; Winter Storm; major_disaster; SEVERE WINTER STORM AND STRAIGHT-LINE WINDS
+fema_disaster_declarations,fema:4774,declaration,2024-04-28,1.0,y2024,KS; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4785,declaration,2024-05-24,1.0,y2024,ME; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4799,declaration,2024-07-10,1.0,y2024,NH; Winter Storm; major_disaster; SEVERE WINTER STORM AND FLOODING
+fema_disaster_declarations,fema:4868,declaration,2025-05-21,1.0,y2025,NE; Winter Storm; major_disaster; SEVERE WINTER STORM AND STRAIGHT-LINE WINDS
+fema_disaster_declarations,fema:4870,declaration,2025-05-21,1.0,y2025,IA; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4880,declaration,2025-07-22,1.0,y2025,MI; Severe Ice Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3631,declaration,2026-01-23,1.0,y2026,VA; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3632,declaration,2026-01-23,1.0,y2026,SC; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3640,declaration,2026-01-24,1.0,y2026,MS; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3639,declaration,2026-01-24,1.0,y2026,WV; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3638,declaration,2026-01-24,1.0,y2026,LA; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3637,declaration,2026-01-24,1.0,y2026,NC; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3642,declaration,2026-01-24,1.0,y2026,GA; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3641,declaration,2026-01-24,1.0,y2026,IN; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3634,declaration,2026-01-24,1.0,y2026,MD; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3635,declaration,2026-01-24,1.0,y2026,TN; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3633,declaration,2026-01-24,1.0,y2026,KY; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:3636,declaration,2026-01-24,1.0,y2026,AR; Winter Storm; emergency; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4899,declaration,2026-02-06,1.0,y2026,MS; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4898,declaration,2026-02-06,1.0,y2026,TN; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4900,declaration,2026-02-18,1.0,y2026,LA; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4908,declaration,2026-04-07,1.0,y2026,SC; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4904,declaration,2026-04-07,1.0,y2026,AK; Winter Storm; major_disaster; SEVERE STORM
+fema_disaster_declarations,fema:4913,declaration,2026-05-29,1.0,y2026,KY; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4914,declaration,2026-05-29,1.0,y2026,MT; Winter Storm; major_disaster; SEVERE WINTER STORM AND STRAIGHT-LINE WINDS
+fema_disaster_declarations,fema:4916,declaration,2026-05-29,1.0,y2026,DE; Winter Storm; major_disaster; SEVERE WINTER STORM
+fema_disaster_declarations,fema:4919,declaration,2026-06-30,1.0,y2026,MA; Winter Storm; major_disaster; SEVERE WINTER STORM AND SNOWSTORM

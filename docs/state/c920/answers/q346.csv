@@ -1,0 +1,15 @@
+# Chain 920, q346: How many American homes still heat with wood?
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
+# Careful: EIA, 2020 Residential Energy Consumption Survey (RECS), table CE4.1: housing units by main heating fuel, 2020, a survey estimate. Main fuel only: homes with a stove beside a furnace are counted under the furnace's fuel. 2020 is the newest survey held.
+# eia_recs_households: Retrieved: 20261023T192740Z (UTC) by warehouse/connectors/eia_buildings.py; the latest file retrieved 2026-10-23T18:37:30Z
+# eia_recs_households: Source: eia:recs_2020 U.S. Energy Information Administration, 2020 Residential Energy Consumption Survey (RECS), https://www.eia.gov/consumption/residential/data/2020/
+# eia_recs_households: File holds 2802 rows, one snapshot; the previous file held 2802 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_recs_households,recs:main_heating_fuel_does_not_use_heating_equipment,housing_units,2020-01-01T00:00:00Z,5790000.0,fuel,does_not_use_heating_equipment
+eia_recs_households,recs:main_heating_fuel_electricity,housing_units,2020-01-01T00:00:00Z,42570000.0,fuel,electricity
+eia_recs_households,recs:main_heating_fuel_fuel_oil_or_kerosene,housing_units,2020-01-01T00:00:00Z,4930000.0,fuel,fuel_oil_or_kerosene
+eia_recs_households,recs:main_heating_fuel_natural_gas,housing_units,2020-01-01T00:00:00Z,62710000.0,fuel,natural_gas
+eia_recs_households,recs:main_heating_fuel_propane,housing_units,2020-01-01T00:00:00Z,5210000.0,fuel,propane
+eia_recs_households,recs:main_heating_fuel_wood,housing_units,2020-01-01T00:00:00Z,2250000.0,fuel,wood
+eia_recs_households,recs:all,housing_units,2020-01-01T00:00:00Z,123530000.0,all,all
+eia_recs_households,recs:main_heating_fuel_wood,housing_units,2020-01-01T00:00:00Z,2250000.0,wood,wood

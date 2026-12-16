@@ -1,0 +1,1311 @@
+# Chain 920, q389: How many landfills turn their gas into electricity, and how much do they make?
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
+# Careful: EPA Landfill Methane Outreach Program, its database as of September 2024: projects EPA lists as operational, each project id once (a project fed by several landfills counted once), by kind (electricity; renewable natural gas, cleaned and sent into pipelines or used as vehicle fuel; direct use of the gas). Rated capacity of the electricity projects, MW. Refused in part: what they make in a year is not answered, because the table gives rated capacity, not output, and the homes it could serve are not counted.
+# epa_lmop_landfill_projects: Retrieved: 20261023T231339Z (UTC) by warehouse/connectors/epa_lmop.py; the file retrieved 2026-10-23T23:11:19Z, last modified 2024-09-20T16:32:56Z
+# epa_lmop_landfill_projects: Source: epa:lmop U.S. Environmental Protection Agency, Landfill Methane Outreach Program (LMOP) Database, composite data file, https://www.epa.gov/lmop/lmop-landfill-and-project-database
+# epa_lmop_landfill_projects: File holds 3399 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_lmop_landfill_projects,lmop:1006:1078-0,project,,1.0,op,Ontario County SLF: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:1006:1078-0,capacity_mw,,3.2,el,Ontario County SLF: Project #1; NY
+epa_lmop_landfill_projects,lmop:1006:1078-1,project,,1.0,op,"Ontario County SLF: Project #1, Expansion #1; NY; Electricity"
+epa_lmop_landfill_projects,lmop:1006:1078-1,capacity_mw,,2.4,el,"Ontario County SLF: Project #1, Expansion #1; NY"
+epa_lmop_landfill_projects,lmop:1006:1078-2,project,,1.0,op,"Ontario County SLF: Project #1, Expansion #2; NY; Electricity"
+epa_lmop_landfill_projects,lmop:1006:1078-2,capacity_mw,,0.8,el,"Ontario County SLF: Project #1, Expansion #2; NY"
+epa_lmop_landfill_projects,lmop:1006:1078-3,project,,1.0,op,"Ontario County SLF: Project #1, Expansion #3; NY; Electricity"
+epa_lmop_landfill_projects,lmop:1006:1078-3,capacity_mw,,4.8,el,"Ontario County SLF: Project #1, Expansion #3; NY"
+epa_lmop_landfill_projects,lmop:10081:180819-0,project,,1.0,op,Bristol Integrated Solid Waste Management Facility: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:10081:180819-0,capacity_mw,,3.6,el,Bristol Integrated Solid Waste Management Facility: Project #1; VA
+epa_lmop_landfill_projects,lmop:10100:180834-0,project,,1.0,op,Southbridge Recycling & Disposal Park: Project #1; MA; Electricity
+epa_lmop_landfill_projects,lmop:10100:180834-0,capacity_mw,,1.6,el,Southbridge Recycling & Disposal Park: Project #1; MA
+epa_lmop_landfill_projects,lmop:1027:1099-0,project,,1.0,op,Saratoga Springs LF: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:1027:1099-0,capacity_mw,,0.0,el,Saratoga Springs LF: Project #1; NY
+epa_lmop_landfill_projects,lmop:1030:1102-0,project,,1.0,op,Troy SLF: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:1030:1102-0,capacity_mw,,0.825,el,Troy SLF: Project #1; NY
+epa_lmop_landfill_projects,lmop:10404:180882-0,project,,1.0,op,"Wolf Creek Landfill, LLC: Project #1; GA; Electricity"
+epa_lmop_landfill_projects,lmop:10404:180882-0,capacity_mw,,0.0,el,"Wolf Creek Landfill, LLC: Project #1; GA"
+epa_lmop_landfill_projects,lmop:10480:180900-0,project,,1.0,op,Camino Real Landfill: Project #1; NM; Electricity
+epa_lmop_landfill_projects,lmop:10480:180900-0,capacity_mw,,3.2,el,Camino Real Landfill: Project #1; NM
+epa_lmop_landfill_projects,lmop:105:161-0,project,,1.0,op,Chiquita Canyon SLF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:105:161-0,capacity_mw,,9.2,el,Chiquita Canyon SLF: Project #1; CA
+epa_lmop_landfill_projects,lmop:1063:1136-1,project,,1.0,op,"City of Durham SLF: Project #1, De-Expansion #1; NC; Electricity"
+epa_lmop_landfill_projects,lmop:1063:1136-1,capacity_mw,,0.0,el,"City of Durham SLF: Project #1, De-Expansion #1; NC"
+epa_lmop_landfill_projects,lmop:10641:180921-2,project,,1.0,op,"Quarry Hills Soils LF: Project #1, De-Expansion #2; MA; Electricity"
+epa_lmop_landfill_projects,lmop:10641:180921-2,capacity_mw,,0.0,el,"Quarry Hills Soils LF: Project #1, De-Expansion #2; MA"
+epa_lmop_landfill_projects,lmop:1064:200964-0,project,,1.0,op,City of Greensboro White Street Landfill: Project #2; NC; Electricity
+epa_lmop_landfill_projects,lmop:1064:200964-0,capacity_mw,,1.6,el,City of Greensboro White Street Landfill: Project #2; NC
+epa_lmop_landfill_projects,lmop:1067:1140-0,project,,1.0,op,Hanes Mill Road Landfill: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:1067:1140-0,capacity_mw,,4.5,el,Hanes Mill Road Landfill: Project #1; NC
+epa_lmop_landfill_projects,lmop:10700:180924-0,project,,1.0,op,Ava Landfill: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:10700:180924-0,capacity_mw,,1.6,el,Ava Landfill: Project #1; NY
+epa_lmop_landfill_projects,lmop:10700:180924-1,project,,1.0,op,"Ava Landfill: Project #1, Expansion #1; NY; Electricity"
+epa_lmop_landfill_projects,lmop:10700:180924-1,capacity_mw,,1.6,el,"Ava Landfill: Project #1, Expansion #1; NY"
+epa_lmop_landfill_projects,lmop:1071:1144-0,project,,1.0,op,Charlotte Motor Speedway Landfill V: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:1071:1144-0,capacity_mw,,5.3,el,Charlotte Motor Speedway Landfill V: Project #1; NC
+epa_lmop_landfill_projects,lmop:1071:1144-1,project,,1.0,op,"Charlotte Motor Speedway Landfill V: Project #1, Expansion #1; NC; Electricity"
+epa_lmop_landfill_projects,lmop:1071:1144-1,capacity_mw,,11.5,el,"Charlotte Motor Speedway Landfill V: Project #1, Expansion #1; NC"
+epa_lmop_landfill_projects,lmop:1072:1145-0,project,,1.0,op,"Columbus County, ARS: Project #1a; NC; Direct"
+epa_lmop_landfill_projects,lmop:1072:1145-0,project,,1.0,direct,"Columbus County, ARS: Project #1a; NC"
+epa_lmop_landfill_projects,lmop:1072:200413-0,project,,1.0,op,"Columbus County, ARS: Project #1b; NC; Electricity"
+epa_lmop_landfill_projects,lmop:1072:200413-0,capacity_mw,,0.255,el,"Columbus County, ARS: Project #1b; NC"
+epa_lmop_landfill_projects,lmop:1074:1147-0,project,,1.0,op,Tuscarora Long-Term Regional Landfill: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:1074:1147-0,capacity_mw,,5.4,el,Tuscarora Long-Term Regional Landfill: Project #1; NC
+epa_lmop_landfill_projects,lmop:1075:1148-0,project,,1.0,op,Cumberland County Ann Street Landfill: Project #1; NC; Direct
+epa_lmop_landfill_projects,lmop:1075:1148-0,project,,1.0,direct,Cumberland County Ann Street Landfill: Project #1; NC
+epa_lmop_landfill_projects,lmop:1077:1150-0,project,,1.0,op,Davidson County LF: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:1077:1150-0,capacity_mw,,1.6,el,Davidson County LF: Project #1; NC
+epa_lmop_landfill_projects,lmop:10781:180931-0,project,,1.0,op,Onslow County LF: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:10781:180931-0,capacity_mw,,1.953,el,Onslow County LF: Project #1; NC
+epa_lmop_landfill_projects,lmop:1082:1155-0,project,,1.0,op,Edgecombe County LF: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:1082:1155-0,capacity_mw,,0.74,el,Edgecombe County LF: Project #1; NC
+epa_lmop_landfill_projects,lmop:1084:1157-0,project,,1.0,op,Gaston County LF: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:1084:1157-0,capacity_mw,,2.8,el,Gaston County LF: Project #1; NC
+epa_lmop_landfill_projects,lmop:1084:1157-1,project,,1.0,op,"Gaston County LF: Project #1, Expansion #1; NC; Electricity"
+epa_lmop_landfill_projects,lmop:1084:1157-1,capacity_mw,,1.4,el,"Gaston County LF: Project #1, Expansion #1; NC"
+epa_lmop_landfill_projects,lmop:10900:180936-0,project,,1.0,op,Franklin County Regional Landfill: Project #1; NY; Direct
+epa_lmop_landfill_projects,lmop:10900:180936-0,project,,1.0,direct,Franklin County Regional Landfill: Project #1; NY
+epa_lmop_landfill_projects,lmop:10940:180940-0,project,,1.0,op,Hanover 301 LF: Project #1; VA; Direct
+epa_lmop_landfill_projects,lmop:10940:180940-0,project,,1.0,direct,Hanover 301 LF: Project #1; VA
+epa_lmop_landfill_projects,lmop:1098:1172-0,project,,1.0,op,Iredell County LF: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:1098:1172-0,capacity_mw,,3.2,el,Iredell County LF: Project #1; NC
+epa_lmop_landfill_projects,lmop:1099:1173-0,project,,1.0,op,Jackson County Landfill: Project #1 - Direct Thermal; NC; Direct
+epa_lmop_landfill_projects,lmop:1099:1173-0,project,,1.0,direct,Jackson County Landfill: Project #1 - Direct Thermal; NC
+epa_lmop_landfill_projects,lmop:1100:1174-0,project,,1.0,op,Johnston County MSW LF: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:1100:1174-0,capacity_mw,,1.6,el,Johnston County MSW LF: Project #1; NC
+epa_lmop_landfill_projects,lmop:11040:180950-0,project,,1.0,op,Land Recovery Landfill: Project #1; WA; Electricity
+epa_lmop_landfill_projects,lmop:11040:180950-0,capacity_mw,,4.8,el,Land Recovery Landfill: Project #1; WA
+epa_lmop_landfill_projects,lmop:1110:1184-0,project,,1.0,op,Uwharrie Environmental Regional LF: Combination Project; NC; Electricity
+epa_lmop_landfill_projects,lmop:1110:1184-0,capacity_mw,,9.6,el,Uwharrie Environmental Regional LF: Combination Project; NC
+epa_lmop_landfill_projects,lmop:11120:180955-0,project,,1.0,op,Forward Landfill: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:11120:180955-0,capacity_mw,,4.2,el,Forward Landfill: Project #1; CA
+epa_lmop_landfill_projects,lmop:11160:180958-0,project,,1.0,op,Clover Flat Landfill: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:11160:180958-0,capacity_mw,,0.0,el,Clover Flat Landfill: Project #1; CA
+epa_lmop_landfill_projects,lmop:11180:180966-0,project,,1.0,op,Twin Chimneys Landfill: Project #1; SC; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:11180:180966-0,project,,1.0,rng,Twin Chimneys Landfill: Project #1; SC
+epa_lmop_landfill_projects,lmop:1121:1195-0,project,,1.0,op,Piedmont SLF: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:1121:1195-0,capacity_mw,,2.4,el,Piedmont SLF: Project #1; NC
+epa_lmop_landfill_projects,lmop:1121:1195-1,project,,1.0,op,"Piedmont SLF: Project #1, De-Expansion #1; NC; Electricity"
+epa_lmop_landfill_projects,lmop:1121:1195-1,capacity_mw,,2.4,el,"Piedmont SLF: Project #1, De-Expansion #1; NC"
+epa_lmop_landfill_projects,lmop:11240:180985-0,project,,1.0,op,Juniper Ridge Landfill: Project #1; ME; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:11240:180985-0,project,,1.0,rng,Juniper Ridge Landfill: Project #1; ME
+epa_lmop_landfill_projects,lmop:1127:1201-0,project,,1.0,op,Robeson County LF: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:1127:1201-0,capacity_mw,,1.06,el,Robeson County LF: Project #1; NC
+epa_lmop_landfill_projects,lmop:11320:180989-0,project,,1.0,op,Plumb Thicket Landfill: Project #1; KS; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:11320:180989-0,project,,1.0,rng,Plumb Thicket Landfill: Project #1; KS
+epa_lmop_landfill_projects,lmop:1132:181053-0,project,,1.0,op,Sampson County LF: Project #1; NC; Direct
+epa_lmop_landfill_projects,lmop:1132:181053-0,project,,1.0,direct,Sampson County LF: Project #1; NC
+epa_lmop_landfill_projects,lmop:113:169-0,project,,1.0,op,Santa Maria Regional Landfill: Project #1 - Hospital Engine; CA; Electricity
+epa_lmop_landfill_projects,lmop:113:169-0,capacity_mw,,1.1,el,Santa Maria Regional Landfill: Project #1 - Hospital Engine; CA
+epa_lmop_landfill_projects,lmop:113:169-1,project,,1.0,op,"Santa Maria Regional Landfill: Project #1, Expansion #1 - Landfill Engine; CA; Electricity"
+epa_lmop_landfill_projects,lmop:113:169-1,capacity_mw,,1.4,el,"Santa Maria Regional Landfill: Project #1, Expansion #1 - Landfill Engine; CA"
+epa_lmop_landfill_projects,lmop:11460:181005-0,project,,1.0,op,Boyd County Sanitary Landfill: Project #1; KY; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:11460:181005-0,project,,1.0,rng,Boyd County Sanitary Landfill: Project #1; KY
+epa_lmop_landfill_projects,lmop:11480:181006-0,project,,1.0,op,Central Kentucky Landfill: Project #1; KY; Electricity
+epa_lmop_landfill_projects,lmop:11480:181006-0,capacity_mw,,1.0,el,Central Kentucky Landfill: Project #1; KY
+epa_lmop_landfill_projects,lmop:114:170-1,project,,1.0,op,"Sunnyvale LF: Project #1, De-Expansion #1; CA; Electricity"
+epa_lmop_landfill_projects,lmop:114:170-1,capacity_mw,,1.6,el,"Sunnyvale LF: Project #1, De-Expansion #1; CA"
+epa_lmop_landfill_projects,lmop:1150:1224-0,project,,1.0,op,Wayne County LF: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:1150:1224-0,capacity_mw,,2.2,el,Wayne County LF: Project #1; NC
+epa_lmop_landfill_projects,lmop:1159:1233-0,project,,1.0,op,Geneva Landfill: Project #1; OH; Electricity
+epa_lmop_landfill_projects,lmop:1159:1233-0,capacity_mw,,4.0,el,Geneva Landfill: Project #1; OH
+epa_lmop_landfill_projects,lmop:11621:181032-0,project,,1.0,op,J.E.D. Solid Waste Management Facility: Project #1; FL; Electricity
+epa_lmop_landfill_projects,lmop:11621:181032-0,capacity_mw,,9.6,el,J.E.D. Solid Waste Management Facility: Project #1; FL
+epa_lmop_landfill_projects,lmop:11621:201744-0,project,,1.0,op,J.E.D. Solid Waste Management Facility: Project #2; FL; Direct
+epa_lmop_landfill_projects,lmop:11621:201744-0,project,,1.0,direct,J.E.D. Solid Waste Management Facility: Project #2; FL
+epa_lmop_landfill_projects,lmop:1163:1237-0,project,,1.0,op,Rumpke Brown County Landfill: Project #1; OH; Electricity
+epa_lmop_landfill_projects,lmop:1163:1237-0,capacity_mw,,4.8,el,Rumpke Brown County Landfill: Project #1; OH
+epa_lmop_landfill_projects,lmop:11682:181036-0,project,,1.0,op,Volunteer Regional Landfill: Project #1; TN; Direct
+epa_lmop_landfill_projects,lmop:11682:181036-0,project,,1.0,direct,Volunteer Regional Landfill: Project #1; TN
+epa_lmop_landfill_projects,lmop:116:172-0,project,,1.0,op,Savage Canyon LF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:116:172-0,capacity_mw,,2.2,el,Savage Canyon LF: Project #1; CA
+epa_lmop_landfill_projects,lmop:11721:181038-0,project,,1.0,op,Westmoreland Waste SLF LLC: Project #1; PA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:11721:181038-0,project,,1.0,rng,Westmoreland Waste SLF LLC: Project #1; PA
+epa_lmop_landfill_projects,lmop:1172:1246-0,project,,1.0,op,Erie County SLF: Project #1; OH; Electricity
+epa_lmop_landfill_projects,lmop:1172:1246-0,capacity_mw,,1.6,el,Erie County SLF: Project #1; OH
+epa_lmop_landfill_projects,lmop:1172:1246-1,project,,1.0,op,"Erie County SLF: Project #1, Expansion #1; OH; Electricity"
+epa_lmop_landfill_projects,lmop:1172:1246-1,capacity_mw,,0.8,el,"Erie County SLF: Project #1, Expansion #1; OH"
+epa_lmop_landfill_projects,lmop:1175:200849-0,project,,1.0,op,Franklin County SLF: Project #3; OH; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1175:200849-0,project,,1.0,rng,Franklin County SLF: Project #3; OH
+epa_lmop_landfill_projects,lmop:1175:200849-1,project,,1.0,op,"Franklin County SLF: Project #3, Expansion #1; OH; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1175:200849-1,project,,1.0,rng,"Franklin County SLF: Project #3, Expansion #1; OH"
+epa_lmop_landfill_projects,lmop:1175:200849-2,project,,1.0,op,"Franklin County SLF: Project #3, Expansion #2; OH; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1175:200849-2,project,,1.0,rng,"Franklin County SLF: Project #3, Expansion #2; OH"
+epa_lmop_landfill_projects,lmop:11761:181043-0,project,,1.0,op,C.M. Hinton Jr Regional Landfill: Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:11761:181043-0,project,,1.0,rng,C.M. Hinton Jr Regional Landfill: Project #1; TX
+epa_lmop_landfill_projects,lmop:1177:1251-0,project,,1.0,op,"Rumpke SLF, Inc.: Project #1; OH; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1177:1251-0,project,,1.0,rng,"Rumpke SLF, Inc.: Project #1; OH"
+epa_lmop_landfill_projects,lmop:11781:181045-0,project,,1.0,op,Loess Hills Regional SLF: Project #1; IA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:11781:181045-0,project,,1.0,rng,Loess Hills Regional SLF: Project #1; IA
+epa_lmop_landfill_projects,lmop:1179:1253-0,project,,1.0,op,Hancock County Sanitary LF: Project #1; OH; Electricity
+epa_lmop_landfill_projects,lmop:1179:1253-0,capacity_mw,,3.2,el,Hancock County Sanitary LF: Project #1; OH
+epa_lmop_landfill_projects,lmop:11822:181051-0,project,,1.0,op,City of Edinburg Landfill: Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:11822:181051-0,project,,1.0,rng,City of Edinburg Landfill: Project #1; TX
+epa_lmop_landfill_projects,lmop:11862:181057-0,project,,1.0,op,Cefe Valenzuela Landfill: Combination Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:11862:181057-0,project,,1.0,rng,Cefe Valenzuela Landfill: Combination Project #1; TX
+epa_lmop_landfill_projects,lmop:1187:201544-0,project,,1.0,op,Carbon Limestone LF: Project #2; OH; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1187:201544-0,project,,1.0,rng,Carbon Limestone LF: Project #2; OH
+epa_lmop_landfill_projects,lmop:1195:1269-1,project,,1.0,op,"American LF: Project #1, RNG; OH; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1195:1269-1,project,,1.0,rng,"American LF: Project #1, RNG; OH"
+epa_lmop_landfill_projects,lmop:12021:181086-0,project,,1.0,op,Sooner Landfill: Project #1; OK; Direct
+epa_lmop_landfill_projects,lmop:12021:181086-0,project,,1.0,direct,Sooner Landfill: Project #1; OK
+epa_lmop_landfill_projects,lmop:12041:181087-0,project,,1.0,op,Timberlane Landfill: Project #1; LA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:12041:181087-0,project,,1.0,rng,Timberlane Landfill: Project #1; LA
+epa_lmop_landfill_projects,lmop:12061:181088-0,project,,1.0,op,Apex Sanitary Landfill: Project #1; OH; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:12061:181088-0,project,,1.0,rng,Apex Sanitary Landfill: Project #1; OH
+epa_lmop_landfill_projects,lmop:12101:181097-0,project,,1.0,op,Fort Bend Regional Landfill: Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:12101:181097-0,project,,1.0,rng,Fort Bend Regional Landfill: Project #1; TX
+epa_lmop_landfill_projects,lmop:12102:181098-2,project,,1.0,op,"I-66 Landfill: Project #1, De-Expansion #1; VA; Direct"
+epa_lmop_landfill_projects,lmop:12102:181098-2,project,,1.0,direct,"I-66 Landfill: Project #1, De-Expansion #1; VA"
+epa_lmop_landfill_projects,lmop:12142:181113-0,project,,1.0,op,American Environmental Landfill: Project #1; OK; Electricity
+epa_lmop_landfill_projects,lmop:12142:181113-0,capacity_mw,,3.2,el,American Environmental Landfill: Project #1; OK
+epa_lmop_landfill_projects,lmop:12143:181114-0,project,,1.0,op,Richfield Landfill: Project #1; MI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:12143:181114-0,project,,1.0,rng,Richfield Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:12143:181114-1,project,,1.0,op,"Richfield Landfill: Project #1, Expansion #1; MI; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:12143:181114-1,project,,1.0,rng,"Richfield Landfill: Project #1, Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:12182:181121-0,project,,1.0,op,Hastings Sanitary Landfill: Project #1; MI; Direct
+epa_lmop_landfill_projects,lmop:12182:181121-0,project,,1.0,direct,Hastings Sanitary Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:12201:181123-0,project,,1.0,op,NTMWD 121 Regional Disposal Facility: Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:12201:181123-0,project,,1.0,rng,NTMWD 121 Regional Disposal Facility: Project #1; TX
+epa_lmop_landfill_projects,lmop:1225:1299-0,project,,1.0,op,Southern OK Regional Disposal LF: Project #1; OK; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1225:1299-0,project,,1.0,rng,Southern OK Regional Disposal LF: Project #1; OK
+epa_lmop_landfill_projects,lmop:1226:1301-0,project,,1.0,op,Oklahoma City Landfill: Project #1; OK; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1226:1301-0,project,,1.0,rng,Oklahoma City Landfill: Project #1; OK
+epa_lmop_landfill_projects,lmop:1227:201436-0,project,,1.0,op,East Oak SLF: Project #2; OK; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1227:201436-0,project,,1.0,rng,East Oak SLF: Project #2; OK
+epa_lmop_landfill_projects,lmop:122:178-0,project,,1.0,op,Cold Canyon LF Solid Waste Disposal Site: Project #1; CA; Direct
+epa_lmop_landfill_projects,lmop:122:178-0,project,,1.0,direct,Cold Canyon LF Solid Waste Disposal Site: Project #1; CA
+epa_lmop_landfill_projects,lmop:122:200730-0,project,,1.0,op,Cold Canyon LF Solid Waste Disposal Site: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:122:200730-0,capacity_mw,,1.6,el,Cold Canyon LF Solid Waste Disposal Site: Project #2; CA
+epa_lmop_landfill_projects,lmop:1241:1316-0,project,,1.0,op,Columbia Ridge LF: Project #1; OR; Electricity
+epa_lmop_landfill_projects,lmop:1241:1316-0,capacity_mw,,6.4,el,Columbia Ridge LF: Project #1; OR
+epa_lmop_landfill_projects,lmop:1241:1316-1,project,,1.0,op,"Columbia Ridge LF: Project #1, Expansion #1; OR; Electricity"
+epa_lmop_landfill_projects,lmop:1241:1316-1,capacity_mw,,6.4,el,"Columbia Ridge LF: Project #1, Expansion #1; OR"
+epa_lmop_landfill_projects,lmop:1242:1317-0,project,,1.0,op,Finley Buttes Regional Landfill: Project #1; OR; Electricity
+epa_lmop_landfill_projects,lmop:1242:1317-0,capacity_mw,,3.2,el,Finley Buttes Regional Landfill: Project #1; OR
+epa_lmop_landfill_projects,lmop:1242:1317-1,project,,1.0,op,"Finley Buttes Regional Landfill: Project #1, Expansion #1; OR; Electricity"
+epa_lmop_landfill_projects,lmop:1242:1317-1,capacity_mw,,1.6,el,"Finley Buttes Regional Landfill: Project #1, Expansion #1; OR"
+epa_lmop_landfill_projects,lmop:1245:1320-0,project,,1.0,op,Roseburg LF: Project #1; OR; Electricity
+epa_lmop_landfill_projects,lmop:1245:1320-0,capacity_mw,,1.6,el,Roseburg LF: Project #1; OR
+epa_lmop_landfill_projects,lmop:1246:1321-0,project,,1.0,op,Coffin Butte LF: Project #1; OR; Electricity
+epa_lmop_landfill_projects,lmop:1246:1321-0,capacity_mw,,2.4,el,Coffin Butte LF: Project #1; OR
+epa_lmop_landfill_projects,lmop:1246:1321-1,project,,1.0,op,"Coffin Butte LF: Project #1, Expansion #1; OR; Electricity"
+epa_lmop_landfill_projects,lmop:1246:1321-1,capacity_mw,,3.2,el,"Coffin Butte LF: Project #1, Expansion #1; OR"
+epa_lmop_landfill_projects,lmop:1247:1322-0,project,,1.0,op,Short Mountain LF: Project #1; OR; Electricity
+epa_lmop_landfill_projects,lmop:1247:1322-0,capacity_mw,,3.2,el,Short Mountain LF: Project #1; OR
+epa_lmop_landfill_projects,lmop:1248:181029-0,project,,1.0,op,"Riverbend Landfill Company, Inc.: Project #2; OR; Electricity"
+epa_lmop_landfill_projects,lmop:1248:181029-0,capacity_mw,,4.8,el,"Riverbend Landfill Company, Inc.: Project #2; OR"
+epa_lmop_landfill_projects,lmop:1250:1325-0,project,,1.0,op,SECCRA Community Landfill: Project #1; PA; Electricity
+epa_lmop_landfill_projects,lmop:1250:1325-0,capacity_mw,,0.87,el,SECCRA Community Landfill: Project #1; PA
+epa_lmop_landfill_projects,lmop:1250:1325-2,project,,1.0,op,"SECCRA Community Landfill: Project #1, Expansion #2; PA; Electricity"
+epa_lmop_landfill_projects,lmop:1250:1325-2,capacity_mw,,1.6,el,"SECCRA Community Landfill: Project #1, Expansion #2; PA"
+epa_lmop_landfill_projects,lmop:1252:201440-0,project,,1.0,op,Tullytown LF: Project #3; PA; Electricity
+epa_lmop_landfill_projects,lmop:1252:201440-0,capacity_mw,,1.6,el,Tullytown LF: Project #3; PA
+epa_lmop_landfill_projects,lmop:1254:167018-0,project,,1.0,op,Alliance SLF: Project #2 (Combination Project); PA; Electricity
+epa_lmop_landfill_projects,lmop:1254:167018-0,capacity_mw,,23.2,el,Alliance SLF: Project #2 (Combination Project); PA
+epa_lmop_landfill_projects,lmop:1254:180862-0,project,,1.0,op,Alliance SLF: Project #2; PA; Electricity
+epa_lmop_landfill_projects,lmop:1254:180862-0,capacity_mw,,9.2,el,Alliance SLF: Project #2; PA
+epa_lmop_landfill_projects,lmop:1254:200997-0,project,,1.0,op,Alliance SLF: Project #3 (Combination Project) (Assai); PA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1254:200997-0,project,,1.0,rng,Alliance SLF: Project #3 (Combination Project) (Assai); PA
+epa_lmop_landfill_projects,lmop:1255:1330-0,project,,1.0,op,Grand Central SLF: Project #1; PA; Electricity
+epa_lmop_landfill_projects,lmop:1255:1330-0,capacity_mw,,9.3,el,Grand Central SLF: Project #1; PA
+epa_lmop_landfill_projects,lmop:1257:1332-0,project,,1.0,op,Pine Grove Landfill Inc.: Project #1; PA; Electricity
+epa_lmop_landfill_projects,lmop:1257:1332-0,capacity_mw,,6.3,el,Pine Grove Landfill Inc.: Project #1; PA
+epa_lmop_landfill_projects,lmop:1257:180903-0,project,,1.0,op,Pine Grove Landfill Inc.: Project #2; PA; Direct
+epa_lmop_landfill_projects,lmop:1257:180903-0,project,,1.0,direct,Pine Grove Landfill Inc.: Project #2; PA
+epa_lmop_landfill_projects,lmop:1259:1334-0,project,,1.0,op,Mountain View Reclamation Landfill: Project #1; PA; Electricity
+epa_lmop_landfill_projects,lmop:1259:1334-0,capacity_mw,,16.8,el,Mountain View Reclamation Landfill: Project #1; PA
+epa_lmop_landfill_projects,lmop:1260:1335-0,project,,1.0,op,Cumberland County LF: Project #1; PA; Electricity
+epa_lmop_landfill_projects,lmop:1260:1335-0,capacity_mw,,6.4,el,Cumberland County LF: Project #1; PA
+epa_lmop_landfill_projects,lmop:1262:1383-0,project,,1.0,op,Frey Farm-Creswell LF: Project #1; PA; Electricity
+epa_lmop_landfill_projects,lmop:1262:1383-0,capacity_mw,,3.2,el,Frey Farm-Creswell LF: Project #1; PA
+epa_lmop_landfill_projects,lmop:1262:1383-1,project,,1.0,op,Frey Farm-Creswell LF: Project #1 - CHP; PA; Electricity
+epa_lmop_landfill_projects,lmop:1262:1383-1,capacity_mw,,0.0,el,Frey Farm-Creswell LF: Project #1 - CHP; PA
+epa_lmop_landfill_projects,lmop:1263:167019-0,project,,1.0,op,Pioneer Crossing LF: Project #2; PA; Electricity
+epa_lmop_landfill_projects,lmop:1263:167019-0,capacity_mw,,6.4,el,Pioneer Crossing LF: Project #2; PA
+epa_lmop_landfill_projects,lmop:1263:167019-1,project,,1.0,op,"Pioneer Crossing LF: Project #2, Expansion #1; PA; Electricity"
+epa_lmop_landfill_projects,lmop:1263:167019-1,capacity_mw,,1.6,el,"Pioneer Crossing LF: Project #2, Expansion #1; PA"
+epa_lmop_landfill_projects,lmop:1265:180910-0,project,,1.0,op,Greater Lebanon Refuse Authority LF: Project #2; PA; Electricity
+epa_lmop_landfill_projects,lmop:1265:180910-0,capacity_mw,,3.2,el,Greater Lebanon Refuse Authority LF: Project #2; PA
+epa_lmop_landfill_projects,lmop:1266:1341-0,project,,1.0,op,Lanchester LF: Project #1; PA; Direct
+epa_lmop_landfill_projects,lmop:1266:1341-0,project,,1.0,direct,Lanchester LF: Project #1; PA
+epa_lmop_landfill_projects,lmop:1266:1341-1,project,,1.0,op,"Lanchester LF: Project #1, Expansion #1; PA; Direct"
+epa_lmop_landfill_projects,lmop:1266:1341-1,project,,1.0,direct,"Lanchester LF: Project #1, Expansion #1; PA"
+epa_lmop_landfill_projects,lmop:1266:1341-2,project,,1.0,op,"Lanchester LF: Project #1, Expansion #2; PA; Direct"
+epa_lmop_landfill_projects,lmop:1266:1341-2,project,,1.0,direct,"Lanchester LF: Project #1, Expansion #2; PA"
+epa_lmop_landfill_projects,lmop:1266:180969-0,project,,1.0,op,Lanchester LF: Project #2; PA; Electricity
+epa_lmop_landfill_projects,lmop:1266:180969-0,capacity_mw,,1.6,el,Lanchester LF: Project #2; PA
+epa_lmop_landfill_projects,lmop:1266:180969-1,project,,1.0,op,"Lanchester LF: Project #2, Expansion #1; PA; Electricity"
+epa_lmop_landfill_projects,lmop:1266:180969-1,capacity_mw,,1.6,el,"Lanchester LF: Project #2, Expansion #1; PA"
+epa_lmop_landfill_projects,lmop:1266:181069-0,project,,1.0,op,Lanchester LF: Combination Project - Engines; PA; Electricity
+epa_lmop_landfill_projects,lmop:1266:181069-0,capacity_mw,,3.2,el,Lanchester LF: Combination Project - Engines; PA
+epa_lmop_landfill_projects,lmop:1266:200412-0,project,,1.0,op,Lanchester LF: Combination Project - Turbines; PA; Electricity
+epa_lmop_landfill_projects,lmop:1266:200412-0,capacity_mw,,11.4,el,Lanchester LF: Combination Project - Turbines; PA
+epa_lmop_landfill_projects,lmop:1269:180899-0,project,,1.0,op,Conestoga LF: Project #1; PA; Direct
+epa_lmop_landfill_projects,lmop:1269:180899-0,project,,1.0,direct,Conestoga LF: Project #1; PA
+epa_lmop_landfill_projects,lmop:1270:1345-0,project,,1.0,op,Blue Ridge Landfill: Project #1; PA; Electricity
+epa_lmop_landfill_projects,lmop:1270:1345-0,capacity_mw,,6.4,el,Blue Ridge Landfill: Project #1; PA
+epa_lmop_landfill_projects,lmop:1273:1348-2,project,,1.0,op,"Bradford County Landfill: Project #1, Expansion #2; PA; Electricity"
+epa_lmop_landfill_projects,lmop:1273:1348-2,capacity_mw,,1.6,el,"Bradford County Landfill: Project #1, Expansion #2; PA"
+epa_lmop_landfill_projects,lmop:1273:1348-3,project,,1.0,op,"Bradford County Landfill: Project #1, Expansion #3 (CHP); PA; Electricity"
+epa_lmop_landfill_projects,lmop:1273:1348-3,capacity_mw,,0.0,el,"Bradford County Landfill: Project #1, Expansion #3 (CHP); PA"
+epa_lmop_landfill_projects,lmop:1274:200732-0,project,,1.0,op,Wayne Township LF: Project #2; PA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1274:200732-0,project,,1.0,rng,Wayne Township LF: Project #2; PA
+epa_lmop_landfill_projects,lmop:1275:180777-0,project,,1.0,op,Lycoming County Landfill: Project #3; PA; Electricity
+epa_lmop_landfill_projects,lmop:1275:180777-0,capacity_mw,,6.4,el,Lycoming County Landfill: Project #3; PA
+epa_lmop_landfill_projects,lmop:1275:180916-0,project,,1.0,op,Lycoming County Landfill: Project #2; PA; Direct
+epa_lmop_landfill_projects,lmop:1275:180916-0,project,,1.0,direct,Lycoming County Landfill: Project #2; PA
+epa_lmop_landfill_projects,lmop:1276:1351-0,project,,1.0,op,Arden LF: Project #1; PA; Electricity
+epa_lmop_landfill_projects,lmop:1276:1351-0,capacity_mw,,4.8,el,Arden LF: Project #1; PA
+epa_lmop_landfill_projects,lmop:1278:1353-1,project,,1.0,op,"Imperial Sanitary Landfill: Project #2, Vehicle Fuel; PA; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1278:1353-1,project,,1.0,rng,"Imperial Sanitary Landfill: Project #2, Vehicle Fuel; PA"
+epa_lmop_landfill_projects,lmop:1279:200995-0,project,,1.0,op,J.J. Brunner LF: Project #2; PA; Direct
+epa_lmop_landfill_projects,lmop:1279:200995-0,project,,1.0,direct,J.J. Brunner LF: Project #2; PA
+epa_lmop_landfill_projects,lmop:1280:1355-0,project,,1.0,op,Monroeville LF: Project #1; PA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1280:1355-0,project,,1.0,rng,Monroeville LF: Project #1; PA
+epa_lmop_landfill_projects,lmop:1282:180815-0,project,,1.0,op,Shade Landfill: Combination Project; PA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1282:180815-0,project,,1.0,rng,Shade Landfill: Combination Project; PA
+epa_lmop_landfill_projects,lmop:1285:1360-0,project,,1.0,op,Valley LF: Project #1; PA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1285:1360-0,project,,1.0,rng,Valley LF: Project #1; PA
+epa_lmop_landfill_projects,lmop:1286:1357-0,project,,1.0,op,Laurel Highlands LF: Project #1; PA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1286:1357-0,project,,1.0,rng,Laurel Highlands LF: Project #1; PA
+epa_lmop_landfill_projects,lmop:1288:1363-0,project,,1.0,op,Greentree Landfill: Project #1; PA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1288:1363-0,project,,1.0,rng,Greentree Landfill: Project #1; PA
+epa_lmop_landfill_projects,lmop:1290:1365-0,project,,1.0,op,Lake View LF: Project #1; PA; Electricity
+epa_lmop_landfill_projects,lmop:1290:1365-0,capacity_mw,,6.1,el,Lake View LF: Project #1; PA
+epa_lmop_landfill_projects,lmop:1293:201006-0,project,,1.0,op,Bethlehem Landfill: Project #2; PA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1293:201006-0,project,,1.0,rng,Bethlehem Landfill: Project #2; PA
+epa_lmop_landfill_projects,lmop:1294:1369-0,project,,1.0,op,Commonwealth Environmental Systems (CES) LF: Project #1; PA; Direct
+epa_lmop_landfill_projects,lmop:1294:1369-0,project,,1.0,direct,Commonwealth Environmental Systems (CES) LF: Project #1; PA
+epa_lmop_landfill_projects,lmop:1294:180907-0,project,,1.0,op,Commonwealth Environmental Systems (CES) LF: Project #2; PA; Electricity
+epa_lmop_landfill_projects,lmop:1294:180907-0,capacity_mw,,11.0,el,Commonwealth Environmental Systems (CES) LF: Project #2; PA
+epa_lmop_landfill_projects,lmop:1297:1372-1,project,,1.0,op,"Mostoller Landfill, Inc.: Project #1, De-Expansion #1; PA; Electricity"
+epa_lmop_landfill_projects,lmop:1297:1372-1,capacity_mw,,3.2,el,"Mostoller Landfill, Inc.: Project #1, De-Expansion #1; PA"
+epa_lmop_landfill_projects,lmop:1298:180833-0,project,,1.0,op,Seneca Landfill Inc.: Project #2; PA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1298:180833-0,project,,1.0,rng,Seneca Landfill Inc.: Project #2; PA
+epa_lmop_landfill_projects,lmop:1298:201432-0,project,,1.0,op,Seneca Landfill Inc.: Project #4; PA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1298:201432-0,project,,1.0,rng,Seneca Landfill Inc.: Project #4; PA
+epa_lmop_landfill_projects,lmop:1327:1403-0,project,,1.0,op,North Shelby Landfill: Project #1; TN; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1327:1403-0,project,,1.0,rng,North Shelby Landfill: Project #1; TN
+epa_lmop_landfill_projects,lmop:1330:201007-0,project,,1.0,op,South Shelby Landfill: Project #2; TN; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1330:201007-0,project,,1.0,rng,South Shelby Landfill: Project #2; TN
+epa_lmop_landfill_projects,lmop:1332:1408-0,project,,1.0,op,Bi-County LF: Project #1; TN; Electricity
+epa_lmop_landfill_projects,lmop:1332:1408-0,capacity_mw,,0.999,el,Bi-County LF: Project #1; TN
+epa_lmop_landfill_projects,lmop:1332:1408-1,project,,1.0,op,"Bi-County LF: Project #1, Expansion #1; TN; Electricity"
+epa_lmop_landfill_projects,lmop:1332:1408-1,capacity_mw,,1.953,el,"Bi-County LF: Project #1, Expansion #1; TN"
+epa_lmop_landfill_projects,lmop:1337:1413-0,project,,1.0,op,Bradley County LF: Project #1; TN; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1337:1413-0,project,,1.0,rng,Bradley County LF: Project #1; TN
+epa_lmop_landfill_projects,lmop:1387:1463-0,project,,1.0,op,West Camden Sanitary Landfill: Project #1; TN; Electricity
+epa_lmop_landfill_projects,lmop:1387:1463-0,capacity_mw,,4.8,el,West Camden Sanitary Landfill: Project #1; TN
+epa_lmop_landfill_projects,lmop:1388:201477-0,project,,1.0,op,Iris Glen Environmental Center: Project #2; TN; Electricity
+epa_lmop_landfill_projects,lmop:1388:201477-0,capacity_mw,,0.92,el,Iris Glen Environmental Center: Project #2; TN
+epa_lmop_landfill_projects,lmop:1411:1487-0,project,,1.0,op,Meadow Branch Landfill: Project #1; TN; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1411:1487-0,project,,1.0,rng,Meadow Branch Landfill: Project #1; TN
+epa_lmop_landfill_projects,lmop:1411:201743-0,project,,1.0,op,Meadow Branch Landfill: Project #2; TN; Direct
+epa_lmop_landfill_projects,lmop:1411:201743-0,project,,1.0,direct,Meadow Branch Landfill: Project #2; TN
+epa_lmop_landfill_projects,lmop:1452:1528-1,project,,1.0,op,"Carter Valley Landfill: Project #1, Re-Start; TN; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1452:1528-1,project,,1.0,rng,"Carter Valley Landfill: Project #1, Re-Start; TN"
+epa_lmop_landfill_projects,lmop:1452:200975-1,project,,1.0,op,"Carter Valley Landfill: Project #2, De-Expansion #1; TN; Electricity"
+epa_lmop_landfill_projects,lmop:1452:200975-1,capacity_mw,,0.99,el,"Carter Valley Landfill: Project #2, De-Expansion #1; TN"
+epa_lmop_landfill_projects,lmop:1456:201444-0,project,,1.0,op,Skyline LF: Project #2; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1456:201444-0,project,,1.0,rng,Skyline LF: Project #2; TX
+epa_lmop_landfill_projects,lmop:1459:1535-2,project,,1.0,op,"McCommas Bluff Landfill: Project #1, Expansion #1; TX; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1459:1535-2,project,,1.0,rng,"McCommas Bluff Landfill: Project #1, Expansion #1; TX"
+epa_lmop_landfill_projects,lmop:1459:1535-3,project,,1.0,op,"McCommas Bluff Landfill: Project #1, Expansion #2; TX; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1459:1535-3,project,,1.0,rng,"McCommas Bluff Landfill: Project #1, Expansion #2; TX"
+epa_lmop_landfill_projects,lmop:1459:1535-4,project,,1.0,op,"McCommas Bluff Landfill: Project #1, Expansion #3; TX; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1459:1535-4,project,,1.0,rng,"McCommas Bluff Landfill: Project #1, Expansion #3; TX"
+epa_lmop_landfill_projects,lmop:1461:201448-0,project,,1.0,op,DFW Recycling & Disposal Facility: Project #2; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1461:201448-0,project,,1.0,rng,DFW Recycling & Disposal Facility: Project #2; TX
+epa_lmop_landfill_projects,lmop:1464:180432-0,project,,1.0,op,Austin Community RDF: Project #2; TX; Electricity
+epa_lmop_landfill_projects,lmop:1464:180432-0,capacity_mw,,4.8,el,Austin Community RDF: Project #2; TX
+epa_lmop_landfill_projects,lmop:1465:1542-0,project,,1.0,op,McCarty Road LF: Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1465:1542-0,project,,1.0,rng,McCarty Road LF: Project #1; TX
+epa_lmop_landfill_projects,lmop:1465:201447-0,project,,1.0,op,McCarty Road LF: Project #3; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1465:201447-0,project,,1.0,rng,McCarty Road LF: Project #3; TX
+epa_lmop_landfill_projects,lmop:1467:201244-0,project,,1.0,op,Arlington LF: Project #2; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1467:201244-0,project,,1.0,rng,Arlington LF: Project #2; TX
+epa_lmop_landfill_projects,lmop:1472:1549-0,project,,1.0,op,Pine Hill Landfill: Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1472:1549-0,project,,1.0,rng,Pine Hill Landfill: Project #1; TX
+epa_lmop_landfill_projects,lmop:1479:200969-0,project,,1.0,op,Atascocita RDF: Project #2; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1479:200969-0,project,,1.0,rng,Atascocita RDF: Project #2; TX
+epa_lmop_landfill_projects,lmop:1480:1557-0,project,,1.0,op,Camelot Landfill: Project #1; TX; Electricity
+epa_lmop_landfill_projects,lmop:1480:1557-0,capacity_mw,,3.2,el,Camelot Landfill: Project #1; TX
+epa_lmop_landfill_projects,lmop:1485:1562-0,project,,1.0,op,Turkey Creek Landfill: Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1485:1562-0,project,,1.0,rng,Turkey Creek Landfill: Project #1; TX
+epa_lmop_landfill_projects,lmop:1485:1562-1,project,,1.0,op,"Turkey Creek Landfill: Project #1, Expansion #1; TX; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1485:1562-1,project,,1.0,rng,"Turkey Creek Landfill: Project #1, Expansion #1; TX"
+epa_lmop_landfill_projects,lmop:1497:1574-0,project,,1.0,op,Seabreeze Environmental Landfill: Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1497:1574-0,project,,1.0,rng,Seabreeze Environmental Landfill: Project #1; TX
+epa_lmop_landfill_projects,lmop:1503:1580-0,project,,1.0,op,Greenwood Farms Landfill: Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1503:1580-0,project,,1.0,rng,Greenwood Farms Landfill: Project #1; TX
+epa_lmop_landfill_projects,lmop:1505:1582-0,project,,1.0,op,Security Recycling and Disposal LF: Project #1; TX; Electricity
+epa_lmop_landfill_projects,lmop:1505:1582-0,capacity_mw,,3.33,el,Security Recycling and Disposal LF: Project #1; TX
+epa_lmop_landfill_projects,lmop:1509:1586-0,project,,1.0,op,Covel Gardens RDF: Project #1; TX; Electricity
+epa_lmop_landfill_projects,lmop:1509:1586-0,capacity_mw,,9.6,el,Covel Gardens RDF: Project #1; TX
+epa_lmop_landfill_projects,lmop:1519:1596-0,project,,1.0,op,Westside RDF: Project #1; TX; Electricity
+epa_lmop_landfill_projects,lmop:1519:1596-0,capacity_mw,,4.8,el,Westside RDF: Project #1; TX
+epa_lmop_landfill_projects,lmop:153:210-0,project,,1.0,op,"Foothill Sanitary Landfill, Inc.: Project #1; CA; Electricity"
+epa_lmop_landfill_projects,lmop:153:210-0,capacity_mw,,4.3,el,"Foothill Sanitary Landfill, Inc.: Project #1; CA"
+epa_lmop_landfill_projects,lmop:1541:1618-0,project,,1.0,op,Davis County Landfill: Project #1; UT; Electricity
+epa_lmop_landfill_projects,lmop:1541:1618-0,capacity_mw,,1.32,el,Davis County Landfill: Project #1; UT
+epa_lmop_landfill_projects,lmop:1541:1618-1,project,,1.0,op,"Davis County Landfill: Project #1, Expansion #1; UT; Electricity"
+epa_lmop_landfill_projects,lmop:1541:1618-1,capacity_mw,,1.05,el,"Davis County Landfill: Project #1, Expansion #1; UT"
+epa_lmop_landfill_projects,lmop:1541:201732-0,project,,1.0,op,Davis County Landfill: Project #2; UT; Electricity
+epa_lmop_landfill_projects,lmop:1541:201732-0,capacity_mw,,1.6,el,Davis County Landfill: Project #2; UT
+epa_lmop_landfill_projects,lmop:1542:1619-0,project,,1.0,op,Salt Lake Valley LF: Project #1; UT; Electricity
+epa_lmop_landfill_projects,lmop:1542:1619-0,capacity_mw,,3.2,el,Salt Lake Valley LF: Project #1; UT
+epa_lmop_landfill_projects,lmop:1543:1620-0,project,,1.0,op,Trans-Jordan LF: Project #1; UT; Electricity
+epa_lmop_landfill_projects,lmop:1543:1620-0,capacity_mw,,4.8,el,Trans-Jordan LF: Project #1; UT
+epa_lmop_landfill_projects,lmop:1567:201736-0,project,,1.0,op,Weber County LF: Project #2; UT; Electricity
+epa_lmop_landfill_projects,lmop:1567:201736-0,capacity_mw,,0.006,el,Weber County LF: Project #2; UT
+epa_lmop_landfill_projects,lmop:1571:1648-0,project,,1.0,op,Maplewood Recycling & Waste Disposal: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:1571:1648-0,capacity_mw,,12.6,el,Maplewood Recycling & Waste Disposal: Project #1; VA
+epa_lmop_landfill_projects,lmop:1571:201557-0,project,,1.0,op,Maplewood Recycling & Waste Disposal: Project #2; VA; Direct
+epa_lmop_landfill_projects,lmop:1571:201557-0,project,,1.0,direct,Maplewood Recycling & Waste Disposal: Project #2; VA
+epa_lmop_landfill_projects,lmop:1575:180276-0,project,,1.0,op,Charles City County SLF: Project #2; VA; Electricity
+epa_lmop_landfill_projects,lmop:1575:180276-0,capacity_mw,,16.8,el,Charles City County SLF: Project #2; VA
+epa_lmop_landfill_projects,lmop:1575:201542-0,project,,1.0,op,Charles City County SLF: Project #3; VA; Direct
+epa_lmop_landfill_projects,lmop:1575:201542-0,project,,1.0,direct,Charles City County SLF: Project #3; VA
+epa_lmop_landfill_projects,lmop:1576:1653-0,project,,1.0,op,Shoosmith SLF: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:1576:1653-0,capacity_mw,,16.0,el,Shoosmith SLF: Project #1; VA
+epa_lmop_landfill_projects,lmop:1576:201719-0,project,,1.0,op,Shoosmith SLF: Project #2; VA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1576:201719-0,project,,1.0,rng,Shoosmith SLF: Project #2; VA
+epa_lmop_landfill_projects,lmop:1580:1657-1,project,,1.0,op,"I-95 Landfill: Project #1, Expansion #1; VA; Electricity"
+epa_lmop_landfill_projects,lmop:1580:1657-1,capacity_mw,,3.2,el,"I-95 Landfill: Project #1, Expansion #1; VA"
+epa_lmop_landfill_projects,lmop:1580:166989-1,project,,1.0,op,"I-95 Landfill: Project #2, De-Expansion #1; VA; Direct"
+epa_lmop_landfill_projects,lmop:1580:166989-1,project,,1.0,direct,"I-95 Landfill: Project #2, De-Expansion #1; VA"
+epa_lmop_landfill_projects,lmop:1583:1660-0,project,,1.0,op,Frederick County Regional Landfill: Project #1; VA; Direct
+epa_lmop_landfill_projects,lmop:1583:1660-0,project,,1.0,direct,Frederick County Regional Landfill: Project #1; VA
+epa_lmop_landfill_projects,lmop:1583:181061-0,project,,1.0,op,Frederick County Regional Landfill: Project #2; VA; Electricity
+epa_lmop_landfill_projects,lmop:1583:181061-0,capacity_mw,,2.1,el,Frederick County Regional Landfill: Project #2; VA
+epa_lmop_landfill_projects,lmop:1584:180857-0,project,,1.0,op,Bethel LF: Project #2; VA; Electricity
+epa_lmop_landfill_projects,lmop:1584:180857-0,capacity_mw,,4.8,el,Bethel LF: Project #2; VA
+epa_lmop_landfill_projects,lmop:1588:1667-0,project,,1.0,op,Martinsville SLF: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:1588:1667-0,capacity_mw,,1.06,el,Martinsville SLF: Project #1; VA
+epa_lmop_landfill_projects,lmop:1589:1668-0,project,,1.0,op,Newport News City Landfill No. 2: Project #1; VA; Direct
+epa_lmop_landfill_projects,lmop:1589:1668-0,project,,1.0,direct,Newport News City Landfill No. 2: Project #1; VA
+epa_lmop_landfill_projects,lmop:1592:201704-0,project,,1.0,op,Prince William County Sanitary Landfill: Project #4; VA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1592:201704-0,project,,1.0,rng,Prince William County Sanitary Landfill: Project #4; VA
+epa_lmop_landfill_projects,lmop:1594:1673-0,project,,1.0,op,Stafford County LF: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:1594:1673-0,capacity_mw,,2.14,el,Stafford County LF: Project #1; VA
+epa_lmop_landfill_projects,lmop:1595:200973-0,project,,1.0,op,Atlantic Waste Disposal Inc.: Project #2; VA; Direct
+epa_lmop_landfill_projects,lmop:1595:200973-0,project,,1.0,direct,Atlantic Waste Disposal Inc.: Project #2; VA
+epa_lmop_landfill_projects,lmop:1596:1675-0,project,,1.0,op,Virginia Beach Landfill No. 2: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:1596:1675-0,capacity_mw,,10.8,el,Virginia Beach Landfill No. 2: Project #1; VA
+epa_lmop_landfill_projects,lmop:1597:167139-0,project,,1.0,op,SPSA Regional LF: Project #3; VA; Direct
+epa_lmop_landfill_projects,lmop:1597:167139-0,project,,1.0,direct,SPSA Regional LF: Project #3; VA
+epa_lmop_landfill_projects,lmop:1597:201697-0,project,,1.0,op,SPSA Regional LF: Project #4; VA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1597:201697-0,project,,1.0,rng,SPSA Regional LF: Project #4; VA
+epa_lmop_landfill_projects,lmop:1601:1680-0,project,,1.0,op,Springfield Road LF: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:1601:1680-0,capacity_mw,,4.0,el,Springfield Road LF: Project #1; VA
+epa_lmop_landfill_projects,lmop:1607:1686-0,project,,1.0,op,Centralia LF: Project #1; WA; Direct
+epa_lmop_landfill_projects,lmop:1607:1686-0,project,,1.0,direct,Centralia LF: Project #1; WA
+epa_lmop_landfill_projects,lmop:1625:200994-0,project,,1.0,op,Roosevelt Regional MSW Landfill: Project #2; WA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1625:200994-0,project,,1.0,rng,Roosevelt Regional MSW Landfill: Project #2; WA
+epa_lmop_landfill_projects,lmop:1660:181070-0,project,,1.0,op,Dane County LF #2-Rodefeld: Project #2; WI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1660:181070-0,project,,1.0,rng,Dane County LF #2-Rodefeld: Project #2; WI
+epa_lmop_landfill_projects,lmop:1660:181070-1,project,,1.0,op,"Dane County LF #2-Rodefeld: Project #2, Expansion #1; WI; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1660:181070-1,project,,1.0,rng,"Dane County LF #2-Rodefeld: Project #2, Expansion #1; WI"
+epa_lmop_landfill_projects,lmop:1660:200991-0,project,,1.0,op,Dane County LF #2-Rodefeld: Project #3; WI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1660:200991-0,project,,1.0,rng,Dane County LF #2-Rodefeld: Project #3; WI
+epa_lmop_landfill_projects,lmop:1667:180388-0,project,,1.0,op,Glacier Ridge Landfill LLC: Project #2; WI; Electricity
+epa_lmop_landfill_projects,lmop:1667:180388-0,capacity_mw,,0.3,el,Glacier Ridge Landfill LLC: Project #2; WI
+epa_lmop_landfill_projects,lmop:1667:201443-0,project,,1.0,op,Glacier Ridge Landfill LLC: Project #3; WI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1667:201443-0,project,,1.0,rng,Glacier Ridge Landfill LLC: Project #3; WI
+epa_lmop_landfill_projects,lmop:1672:1752-0,project,,1.0,op,La Crosse County Landfill: Project #1; WI; Electricity
+epa_lmop_landfill_projects,lmop:1672:1752-0,capacity_mw,,1.137,el,La Crosse County Landfill: Project #1; WI
+epa_lmop_landfill_projects,lmop:1674:180278-0,project,,1.0,op,Kestrel Hawk Landfill: Project #2; WI; Electricity
+epa_lmop_landfill_projects,lmop:1674:180278-0,capacity_mw,,3.2,el,Kestrel Hawk Landfill: Project #2; WI
+epa_lmop_landfill_projects,lmop:1676:201491-0,project,,1.0,op,Mallard Ridge Landfill Inc.: Project #2; WI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1676:201491-0,project,,1.0,rng,Mallard Ridge Landfill Inc.: Project #2; WI
+epa_lmop_landfill_projects,lmop:1681:167058-0,project,,1.0,op,Metro RDF: Project #2; WI; Electricity
+epa_lmop_landfill_projects,lmop:1681:167058-0,capacity_mw,,3.2,el,Metro RDF: Project #2; WI
+epa_lmop_landfill_projects,lmop:1681:1761-0,project,,1.0,op,Metro RDF: Project #1; WI; Electricity
+epa_lmop_landfill_projects,lmop:1681:1761-0,capacity_mw,,6.2,el,Metro RDF: Project #1; WI
+epa_lmop_landfill_projects,lmop:1687:201497-0,project,,1.0,op,Outagamie County LF: Project #3; WI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1687:201497-0,project,,1.0,rng,Outagamie County LF: Project #3; WI
+epa_lmop_landfill_projects,lmop:1689:1769-0,project,,1.0,op,"Pheasant Run Recycling and Disposal Facility: Project #1, Expansions #1 & #2; WI; Electricity"
+epa_lmop_landfill_projects,lmop:1689:1769-0,capacity_mw,,8.8,el,"Pheasant Run Recycling and Disposal Facility: Project #1, Expansions #1 & #2; WI"
+epa_lmop_landfill_projects,lmop:1695:1775-0,project,,1.0,op,"Ridgeview RDF: Project #1, Expansions #1 & #2; WI; Electricity"
+epa_lmop_landfill_projects,lmop:1695:1775-0,capacity_mw,,4.8,el,"Ridgeview RDF: Project #1, Expansions #1 & #2; WI"
+epa_lmop_landfill_projects,lmop:1697:1777-0,project,,1.0,op,Janesville City/Rock County Landfill: Project #1; WI; Electricity
+epa_lmop_landfill_projects,lmop:1697:1777-0,capacity_mw,,3.15,el,Janesville City/Rock County Landfill: Project #1; WI
+epa_lmop_landfill_projects,lmop:1699:1779-0,project,,1.0,op,Sauk County SLF: Project #1; WI; Electricity
+epa_lmop_landfill_projects,lmop:1699:1779-0,capacity_mw,,0.24,el,Sauk County SLF: Project #1; WI
+epa_lmop_landfill_projects,lmop:1699:1779-1,project,,1.0,op,"Sauk County SLF: Project #1, Expansion #1; WI; Electricity"
+epa_lmop_landfill_projects,lmop:1699:1779-1,capacity_mw,,0.12,el,"Sauk County SLF: Project #1, Expansion #1; WI"
+epa_lmop_landfill_projects,lmop:1699:1779-2,project,,1.0,op,"Sauk County SLF: Project #1, Expansion #2; WI; Electricity"
+epa_lmop_landfill_projects,lmop:1699:1779-2,capacity_mw,,0.36,el,"Sauk County SLF: Project #1, Expansion #2; WI"
+epa_lmop_landfill_projects,lmop:1702:1782-0,project,,1.0,op,Cranberry Creek Landfill LLC: Project #1; WI; Direct
+epa_lmop_landfill_projects,lmop:1702:1782-0,project,,1.0,direct,Cranberry Creek Landfill LLC: Project #1; WI
+epa_lmop_landfill_projects,lmop:1705:1785-0,project,,1.0,op,Valley Trail Recycling & Disposal Facility: Project #1; WI; Direct
+epa_lmop_landfill_projects,lmop:1705:1785-0,project,,1.0,direct,Valley Trail Recycling & Disposal Facility: Project #1; WI
+epa_lmop_landfill_projects,lmop:1705:180237-0,project,,1.0,op,Valley Trail Recycling & Disposal Facility: Project #2; WI; Electricity
+epa_lmop_landfill_projects,lmop:1705:180237-0,capacity_mw,,2.4,el,Valley Trail Recycling & Disposal Facility: Project #2; WI
+epa_lmop_landfill_projects,lmop:1707:1786-1,project,,1.0,op,"Winnebago County Sunnyview Landfill: Combination Project, Expansion #1; WI; Electricity"
+epa_lmop_landfill_projects,lmop:1707:1786-1,capacity_mw,,1.5,el,"Winnebago County Sunnyview Landfill: Combination Project, Expansion #1; WI"
+epa_lmop_landfill_projects,lmop:1707:180783-0,project,,1.0,op,Winnebago County Sunnyview Landfill: Project #2; WI; Electricity
+epa_lmop_landfill_projects,lmop:1707:180783-0,capacity_mw,,1.06,el,Winnebago County Sunnyview Landfill: Project #2; WI
+epa_lmop_landfill_projects,lmop:1707:180929-0,project,,1.0,op,Winnebago County Sunnyview Landfill: Project #3; WI; Direct
+epa_lmop_landfill_projects,lmop:1707:180929-0,project,,1.0,direct,Winnebago County Sunnyview Landfill: Project #3; WI
+epa_lmop_landfill_projects,lmop:1709:1789-2,project,,1.0,op,"Dane County LF #1-Verona: Project #1, De-Expansion #2; WI; Electricity"
+epa_lmop_landfill_projects,lmop:1709:1789-2,capacity_mw,,0.0,el,"Dane County LF #1-Verona: Project #1, De-Expansion #2; WI"
+epa_lmop_landfill_projects,lmop:1712:1792-0,project,,1.0,op,Emerald Park Landfill LLC: Project #1; WI; Electricity
+epa_lmop_landfill_projects,lmop:1712:1792-0,capacity_mw,,9.2,el,Emerald Park Landfill LLC: Project #1; WI
+epa_lmop_landfill_projects,lmop:1718:6397-0,project,,1.0,op,Denver Arapahoe Disposal Site (DADS): Project #1; CO; Electricity
+epa_lmop_landfill_projects,lmop:1718:6397-0,capacity_mw,,3.2,el,Denver Arapahoe Disposal Site (DADS): Project #1; CO
+epa_lmop_landfill_projects,lmop:1737:6416-0,project,,1.0,op,Denver Regional Landfill (South): Combination Project; CO; Electricity
+epa_lmop_landfill_projects,lmop:1737:6416-0,capacity_mw,,3.2,el,Denver Regional Landfill (South): Combination Project; CO
+epa_lmop_landfill_projects,lmop:1745:200976-0,project,,1.0,op,Butler County Landfill Inc.: Project #2; NE; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1745:200976-0,project,,1.0,rng,Butler County Landfill Inc.: Project #2; NE
+epa_lmop_landfill_projects,lmop:1746:201560-0,project,,1.0,op,Douglas County Recycling and Disposal Facility LF: Project #2; NE; Direct
+epa_lmop_landfill_projects,lmop:1746:201560-0,project,,1.0,direct,Douglas County Recycling and Disposal Facility LF: Project #2; NE
+epa_lmop_landfill_projects,lmop:1746:6425-0,project,,1.0,op,Douglas County Recycling and Disposal Facility LF: Project #1; NE; Electricity
+epa_lmop_landfill_projects,lmop:1746:6425-0,capacity_mw,,3.2,el,Douglas County Recycling and Disposal Facility LF: Project #1; NE
+epa_lmop_landfill_projects,lmop:1746:6425-1,project,,1.0,op,"Douglas County Recycling and Disposal Facility LF: Project #1, Expansion #1; NE; Electricity"
+epa_lmop_landfill_projects,lmop:1746:6425-1,capacity_mw,,2.4,el,"Douglas County Recycling and Disposal Facility LF: Project #1, Expansion #1; NE"
+epa_lmop_landfill_projects,lmop:1746:6425-2,project,,1.0,op,"Douglas County Recycling and Disposal Facility LF: Project #1, Expansion #2; NE; Electricity"
+epa_lmop_landfill_projects,lmop:1746:6425-2,capacity_mw,,0.8,el,"Douglas County Recycling and Disposal Facility LF: Project #1, Expansion #2; NE"
+epa_lmop_landfill_projects,lmop:1748:6427-0,project,,1.0,op,L.P. Gill LF: Project #1; NE; Direct
+epa_lmop_landfill_projects,lmop:1748:6427-0,project,,1.0,direct,L.P. Gill LF: Project #1; NE
+epa_lmop_landfill_projects,lmop:1754:6433-0,project,,1.0,op,Bluff Road Landfill: Project #1; NE; Electricity
+epa_lmop_landfill_projects,lmop:1754:6433-0,capacity_mw,,4.8,el,Bluff Road Landfill: Project #1; NE
+epa_lmop_landfill_projects,lmop:1757:6436-0,project,,1.0,op,Sarpy County SLF: Project #1; NE; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1757:6436-0,project,,1.0,rng,Sarpy County SLF: Project #1; NE
+epa_lmop_landfill_projects,lmop:1786:101839-0,project,,1.0,op,Northwest Regional MSW Landfill: Project #1; AZ; Electricity
+epa_lmop_landfill_projects,lmop:1786:101839-0,capacity_mw,,3.2,el,Northwest Regional MSW Landfill: Project #1; AZ
+epa_lmop_landfill_projects,lmop:1807:101866-0,project,,1.0,op,Mesquite Creek LF: Project #1; TX; Electricity
+epa_lmop_landfill_projects,lmop:1807:101866-0,capacity_mw,,3.2,el,Mesquite Creek LF: Project #1; TX
+epa_lmop_landfill_projects,lmop:1808:201451-0,project,,1.0,op,Coastal Plains RDF: Project #2; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1808:201451-0,project,,1.0,rng,Coastal Plains RDF: Project #2; TX
+epa_lmop_landfill_projects,lmop:1810:101869-0,project,,1.0,op,Galveston County LF: Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1810:101869-0,project,,1.0,rng,Galveston County LF: Project #1; TX
+epa_lmop_landfill_projects,lmop:1812:201010-0,project,,1.0,op,Blue Ridge LF: Project #3; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1812:201010-0,project,,1.0,rng,Blue Ridge LF: Project #3; TX
+epa_lmop_landfill_projects,lmop:1816:101879-0,project,,1.0,op,City of Victoria Landfill: Project #1; TX; Direct
+epa_lmop_landfill_projects,lmop:1816:101879-0,project,,1.0,direct,City of Victoria Landfill: Project #1; TX
+epa_lmop_landfill_projects,lmop:1820:201450-0,project,,1.0,op,Tessman Road Landfill: Project #2; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1820:201450-0,project,,1.0,rng,Tessman Road Landfill: Project #2; TX
+epa_lmop_landfill_projects,lmop:1829:181101-0,project,,1.0,op,Cherry Island Landfill: Project #2; DE; Electricity
+epa_lmop_landfill_projects,lmop:1829:181101-0,capacity_mw,,2.2,el,Cherry Island Landfill: Project #2; DE
+epa_lmop_landfill_projects,lmop:1829:181101-1,project,,1.0,op,"Cherry Island Landfill: Project #2, Expansion #1; DE; Electricity"
+epa_lmop_landfill_projects,lmop:1829:181101-1,capacity_mw,,2.0,el,"Cherry Island Landfill: Project #2, Expansion #1; DE"
+epa_lmop_landfill_projects,lmop:1829:200448-0,project,,1.0,op,Cherry Island Landfill: Project #3; DE; Electricity
+epa_lmop_landfill_projects,lmop:1829:200448-0,capacity_mw,,4.0,el,Cherry Island Landfill: Project #3; DE
+epa_lmop_landfill_projects,lmop:182:239-0,project,,1.0,op,Johnson Canyon SLF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:182:239-0,capacity_mw,,1.4,el,Johnson Canyon SLF: Project #1; CA
+epa_lmop_landfill_projects,lmop:1831:166403-0,project,,1.0,op,Sandtown Landfill: Project #1; DE; Electricity
+epa_lmop_landfill_projects,lmop:1831:166403-0,capacity_mw,,3.18,el,Sandtown Landfill: Project #1; DE
+epa_lmop_landfill_projects,lmop:1831:166403-1,project,,1.0,op,"Sandtown Landfill: Project #1, Expansion #1; DE; Electricity"
+epa_lmop_landfill_projects,lmop:1831:166403-1,capacity_mw,,2.0,el,"Sandtown Landfill: Project #1, Expansion #1; DE"
+epa_lmop_landfill_projects,lmop:1832:166404-0,project,,1.0,op,Jones Crossroads Landfill: Project #1; DE; Electricity
+epa_lmop_landfill_projects,lmop:1832:166404-0,capacity_mw,,4.24,el,Jones Crossroads Landfill: Project #1; DE
+epa_lmop_landfill_projects,lmop:1832:166404-1,project,,1.0,op,"Jones Crossroads Landfill: Project #1, Expansion #1; DE; Electricity"
+epa_lmop_landfill_projects,lmop:1832:166404-1,capacity_mw,,1.06,el,"Jones Crossroads Landfill: Project #1, Expansion #1; DE"
+epa_lmop_landfill_projects,lmop:1837:166410-0,project,,1.0,op,North Wake County Landfill: Project #1; NC; Direct
+epa_lmop_landfill_projects,lmop:1837:166410-0,project,,1.0,direct,North Wake County Landfill: Project #1; NC
+epa_lmop_landfill_projects,lmop:1839:166414-0,project,,1.0,op,Turnkey Recycling and Environmental Enterprise (TREE): Project #2 & Expansion #1; NH; Electricity
+epa_lmop_landfill_projects,lmop:1839:166414-0,capacity_mw,,3.2,el,Turnkey Recycling and Environmental Enterprise (TREE): Project #2 & Expansion #1; NH
+epa_lmop_landfill_projects,lmop:1839:167009-0,project,,1.0,op,Turnkey Recycling and Environmental Enterprise (TREE): Project #3; NH; Electricity
+epa_lmop_landfill_projects,lmop:1839:167009-0,capacity_mw,,6.2,el,Turnkey Recycling and Environmental Enterprise (TREE): Project #3; NH
+epa_lmop_landfill_projects,lmop:1839:167009-1,project,,1.0,op,"Turnkey Recycling and Environmental Enterprise (TREE): Project #3, Expansion #1 (CHP); NH; Electricity"
+epa_lmop_landfill_projects,lmop:1839:167009-1,capacity_mw,,0.0,el,"Turnkey Recycling and Environmental Enterprise (TREE): Project #3, Expansion #1 (CHP); NH"
+epa_lmop_landfill_projects,lmop:1839:180214-0,project,,1.0,op,Turnkey Recycling and Environmental Enterprise (TREE): Project #4; NH; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1839:180214-0,project,,1.0,rng,Turnkey Recycling and Environmental Enterprise (TREE): Project #4; NH
+epa_lmop_landfill_projects,lmop:1839:181082-0,project,,1.0,op,Turnkey Recycling and Environmental Enterprise (TREE): Project #1; NH; Direct
+epa_lmop_landfill_projects,lmop:1839:181082-0,project,,1.0,direct,Turnkey Recycling and Environmental Enterprise (TREE): Project #1; NH
+epa_lmop_landfill_projects,lmop:1845:166424-2,project,,1.0,op,"Central LF: Project #1, Expansion #2; RI; Electricity"
+epa_lmop_landfill_projects,lmop:1845:166424-2,capacity_mw,,6.4,el,"Central LF: Project #1, Expansion #2; RI"
+epa_lmop_landfill_projects,lmop:1845:180983-0,project,,1.0,op,Central LF: Project #2; RI; Electricity
+epa_lmop_landfill_projects,lmop:1845:180983-0,capacity_mw,,35.7,el,Central LF: Project #2; RI
+epa_lmop_landfill_projects,lmop:1846:166425-0,project,,1.0,op,Cranston Sanitary Landfill: Project #1; RI; Electricity
+epa_lmop_landfill_projects,lmop:1846:166425-0,capacity_mw,,0.0,el,Cranston Sanitary Landfill: Project #1; RI
+epa_lmop_landfill_projects,lmop:1848:166427-0,project,,1.0,op,Enoree Landfill: Project #1; SC; Electricity
+epa_lmop_landfill_projects,lmop:1848:166427-0,capacity_mw,,1.6,el,Enoree Landfill: Project #1; SC
+epa_lmop_landfill_projects,lmop:184:241-0,project,,1.0,op,Keller Canyon LF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:184:241-0,capacity_mw,,3.8,el,Keller Canyon LF: Project #1; CA
+epa_lmop_landfill_projects,lmop:1852:166432-2,project,,1.0,op,"Four Hills Landfill: Project #1, Expansion #1; NH; Electricity"
+epa_lmop_landfill_projects,lmop:1852:166432-2,capacity_mw,,2.4,el,"Four Hills Landfill: Project #1, Expansion #1; NH"
+epa_lmop_landfill_projects,lmop:1854:166434-0,project,,1.0,op,Richland County Landfill: Project #1; SC; Electricity
+epa_lmop_landfill_projects,lmop:1854:166434-0,capacity_mw,,5.5,el,Richland County Landfill: Project #1; SC
+epa_lmop_landfill_projects,lmop:1854:166434-1,project,,1.0,op,"Richland County Landfill: Project #1, Expansion #1; SC; Electricity"
+epa_lmop_landfill_projects,lmop:1854:166434-1,capacity_mw,,3.2,el,"Richland County Landfill: Project #1, Expansion #1; SC"
+epa_lmop_landfill_projects,lmop:1854:201467-0,project,,1.0,op,Richland County Landfill: Project #2; SC; Direct
+epa_lmop_landfill_projects,lmop:1854:201467-0,project,,1.0,direct,Richland County Landfill: Project #2; SC
+epa_lmop_landfill_projects,lmop:1855:181068-0,project,,1.0,op,Sauk Trail Hills Landfill: Project #2; MI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1855:181068-0,project,,1.0,rng,Sauk Trail Hills Landfill: Project #2; MI
+epa_lmop_landfill_projects,lmop:1864:201466-0,project,,1.0,op,Brickyard Disposal & Recycling Inc.: Project #2; IL; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1864:201466-0,project,,1.0,rng,Brickyard Disposal & Recycling Inc.: Project #2; IL
+epa_lmop_landfill_projects,lmop:1878:166926-1,project,,1.0,op,"Ann Arbor SLF Phase I & II: Project #1, De-Expansion #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1878:166926-1,capacity_mw,,0.8,el,"Ann Arbor SLF Phase I & II: Project #1, De-Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:1879:166927-0,project,,1.0,op,Arbor Hills Landfill: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:1879:166927-0,capacity_mw,,23.5,el,Arbor Hills Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:1879:166927-1,project,,1.0,op,"Arbor Hills Landfill: Project #1, Expansion #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1879:166927-1,capacity_mw,,4.3,el,"Arbor Hills Landfill: Project #1, Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:1879:201535-0,project,,1.0,op,Arbor Hills Landfill: Project #2 (Emerald RNG); MI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1879:201535-0,project,,1.0,rng,Arbor Hills Landfill: Project #2 (Emerald RNG); MI
+epa_lmop_landfill_projects,lmop:1880:166928-0,project,,1.0,op,Citizens Disposal Landfill: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:1880:166928-0,capacity_mw,,2.4,el,Citizens Disposal Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:1880:166928-2,project,,1.0,op,"Citizens Disposal Landfill: Project #1, Expansion #2; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1880:166928-2,capacity_mw,,0.8,el,"Citizens Disposal Landfill: Project #1, Expansion #2; MI"
+epa_lmop_landfill_projects,lmop:1880:166928-3,project,,1.0,op,"Citizens Disposal Landfill: Project #1, Expansion #3; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1880:166928-3,capacity_mw,,0.8,el,"Citizens Disposal Landfill: Project #1, Expansion #3; MI"
+epa_lmop_landfill_projects,lmop:1880:166928-4,project,,1.0,op,"Citizens Disposal Landfill: Project #1, Expansion #4; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1880:166928-4,capacity_mw,,3.2,el,"Citizens Disposal Landfill: Project #1, Expansion #4; MI"
+epa_lmop_landfill_projects,lmop:1883:166932-1,project,,1.0,op,"Ottawa County Farms Landfill: Project #1, Expansion #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1883:166932-1,capacity_mw,,1.6,el,"Ottawa County Farms Landfill: Project #1, Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:1883:166932-2,project,,1.0,op,"Ottawa County Farms Landfill: Project #1, De-Expansion #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1883:166932-2,capacity_mw,,4.0,el,"Ottawa County Farms Landfill: Project #1, De-Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:1884:166933-0,project,,1.0,op,"People's Landfill, Inc.: Combination Project; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1884:166933-0,capacity_mw,,1.6,el,"People's Landfill, Inc.: Combination Project; MI"
+epa_lmop_landfill_projects,lmop:1884:166933-1,project,,1.0,op,"People's Landfill, Inc.: Combination Project, Expansion #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1884:166933-1,capacity_mw,,1.6,el,"People's Landfill, Inc.: Combination Project, Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:1884:166933-3,project,,1.0,op,"People's Landfill, Inc.: Combination Project, De-Expansion #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1884:166933-3,capacity_mw,,0.8,el,"People's Landfill, Inc.: Combination Project, De-Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:1885:200447-0,project,,1.0,op,Riverview Land Preserve: Project #2; MI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1885:200447-0,project,,1.0,rng,Riverview Land Preserve: Project #2; MI
+epa_lmop_landfill_projects,lmop:1885:201009-0,project,,1.0,op,Riverview Land Preserve: Project #3; MI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1885:201009-0,project,,1.0,rng,Riverview Land Preserve: Project #3; MI
+epa_lmop_landfill_projects,lmop:1888:166937-0,project,,1.0,op,Venice Park Recycling & Disposal Facility: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:1888:166937-0,capacity_mw,,1.6,el,Venice Park Recycling & Disposal Facility: Project #1; MI
+epa_lmop_landfill_projects,lmop:1888:166937-2,project,,1.0,op,"Venice Park Recycling & Disposal Facility: Project #1, Expansions #3 & #4; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1888:166937-2,capacity_mw,,6.4,el,"Venice Park Recycling & Disposal Facility: Project #1, Expansions #3 & #4; MI"
+epa_lmop_landfill_projects,lmop:1889:180380-0,project,,1.0,op,Wayne Disposal LF: Project #3; MI; Electricity
+epa_lmop_landfill_projects,lmop:1889:180380-0,capacity_mw,,0.05,el,Wayne Disposal LF: Project #3; MI
+epa_lmop_landfill_projects,lmop:1890:201546-0,project,,1.0,op,Granger Wood Street Landfill: Project #3; MI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1890:201546-0,project,,1.0,rng,Granger Wood Street Landfill: Project #3; MI
+epa_lmop_landfill_projects,lmop:1891:166941-0,project,,1.0,op,Brent Run Landfill: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:1891:166941-0,capacity_mw,,7.0,el,Brent Run Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:1892:166942-0,project,,1.0,op,Carleton Farms Landfill: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:1892:166942-0,capacity_mw,,4.0,el,Carleton Farms Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:1892:166942-1,project,,1.0,op,"Carleton Farms Landfill: Project #1, Expansion #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1892:166942-1,capacity_mw,,2.4,el,"Carleton Farms Landfill: Project #1, Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:1892:166942-2,project,,1.0,op,"Carleton Farms Landfill: Project #1, Expansion #2; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1892:166942-2,capacity_mw,,1.6,el,"Carleton Farms Landfill: Project #1, Expansion #2; MI"
+epa_lmop_landfill_projects,lmop:1892:166942-3,project,,1.0,op,"Carleton Farms Landfill: Project #1, Expansion #3; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1892:166942-3,capacity_mw,,3.2,el,"Carleton Farms Landfill: Project #1, Expansion #3; MI"
+epa_lmop_landfill_projects,lmop:1893:166943-0,project,,1.0,op,Pine Tree Acres LF Inc.: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:1893:166943-0,capacity_mw,,4.0,el,Pine Tree Acres LF Inc.: Project #1; MI
+epa_lmop_landfill_projects,lmop:1893:166943-1,project,,1.0,op,"Pine Tree Acres LF Inc.: Project #1, Expansion #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1893:166943-1,capacity_mw,,1.6,el,"Pine Tree Acres LF Inc.: Project #1, Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:1893:166943-2,project,,1.0,op,"Pine Tree Acres LF Inc.: Project #1, Expansion #2; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1893:166943-2,capacity_mw,,3.2,el,"Pine Tree Acres LF Inc.: Project #1, Expansion #2; MI"
+epa_lmop_landfill_projects,lmop:1893:166943-3,project,,1.0,op,"Pine Tree Acres LF Inc.: Project #1, Expansion #3; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1893:166943-3,capacity_mw,,12.8,el,"Pine Tree Acres LF Inc.: Project #1, Expansion #3; MI"
+epa_lmop_landfill_projects,lmop:1894:167010-0,project,,1.0,op,Oakland Heights Development Landfill: Project #1 (Combination Project); MI; Direct
+epa_lmop_landfill_projects,lmop:1894:167010-0,project,,1.0,direct,Oakland Heights Development Landfill: Project #1 (Combination Project); MI
+epa_lmop_landfill_projects,lmop:1896:166946-0,project,,1.0,op,Whitefeather Landfill: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:1896:166946-0,capacity_mw,,3.2,el,Whitefeather Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:1900:166950-0,project,,1.0,op,C&C Landfill: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:1900:166950-0,capacity_mw,,3.0,el,C&C Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:1900:166950-1,project,,1.0,op,"C&C Landfill: Project #1, Expansion #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1900:166950-1,capacity_mw,,2.7,el,"C&C Landfill: Project #1, Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:1902:166952-0,project,,1.0,op,Adrian Landfill: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:1902:166952-0,capacity_mw,,2.4,el,Adrian Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:1912:181076-0,project,,1.0,op,Woodland Meadows Landfill: Project #2; MI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1912:181076-0,project,,1.0,rng,Woodland Meadows Landfill: Project #2; MI
+epa_lmop_landfill_projects,lmop:1917:166972-0,project,,1.0,op,Horry County SWA Landfill: Project #1; SC; Electricity
+epa_lmop_landfill_projects,lmop:1917:166972-0,capacity_mw,,2.2,el,Horry County SWA Landfill: Project #1; SC
+epa_lmop_landfill_projects,lmop:1918:166973-0,project,,1.0,op,Wellford LF: Project #1; SC; Direct
+epa_lmop_landfill_projects,lmop:1918:166973-0,project,,1.0,direct,Wellford LF: Project #1; SC
+epa_lmop_landfill_projects,lmop:1918:180996-0,project,,1.0,op,Wellford LF: Project #2; SC; Electricity
+epa_lmop_landfill_projects,lmop:1918:180996-0,capacity_mw,,1.6,el,Wellford LF: Project #2; SC
+epa_lmop_landfill_projects,lmop:1920:166976-0,project,,1.0,op,Langley Landfill: Project #1; SC; Direct
+epa_lmop_landfill_projects,lmop:1920:166976-0,project,,1.0,direct,Langley Landfill: Project #1; SC
+epa_lmop_landfill_projects,lmop:1928:166993-1,project,,1.0,op,"Palmetto Landfill: Project #1, Expansion #1; SC; Electricity"
+epa_lmop_landfill_projects,lmop:1928:166993-1,capacity_mw,,11.0,el,"Palmetto Landfill: Project #1, Expansion #1; SC"
+epa_lmop_landfill_projects,lmop:1929:166999-4,project,,1.0,op,"Sonoma County Central Disposal Site: Project #1, De-Expansion #2; CA; Electricity"
+epa_lmop_landfill_projects,lmop:1929:166999-4,capacity_mw,,8.0,el,"Sonoma County Central Disposal Site: Project #1, De-Expansion #2; CA"
+epa_lmop_landfill_projects,lmop:1931:167002-0,project,,1.0,op,Fajardo Municipal Landfill: Project #1; PR; Electricity
+epa_lmop_landfill_projects,lmop:1931:167002-0,capacity_mw,,2.4,el,Fajardo Municipal Landfill: Project #1; PR
+epa_lmop_landfill_projects,lmop:1935:167006-0,project,,1.0,op,Toa Baja LF: Project #1; PR; Electricity
+epa_lmop_landfill_projects,lmop:1935:167006-0,capacity_mw,,2.4,el,Toa Baja LF: Project #1; PR
+epa_lmop_landfill_projects,lmop:1936:181067-0,project,,1.0,op,Eagle Valley RDF: Project #2; MI; Electricity
+epa_lmop_landfill_projects,lmop:1936:181067-0,capacity_mw,,3.2,el,Eagle Valley RDF: Project #2; MI
+epa_lmop_landfill_projects,lmop:1936:200547-0,project,,1.0,op,Eagle Valley RDF: Project #3; MI; Electricity
+epa_lmop_landfill_projects,lmop:1936:200547-0,capacity_mw,,8.0,el,Eagle Valley RDF: Project #3; MI
+epa_lmop_landfill_projects,lmop:1938:180757-0,project,,1.0,op,Liberty Landfill: Project #2; IN; Electricity
+epa_lmop_landfill_projects,lmop:1938:180757-0,capacity_mw,,3.2,el,Liberty Landfill: Project #2; IN
+epa_lmop_landfill_projects,lmop:1938:180757-1,project,,1.0,op,"Liberty Landfill: Project #2, Expansion #1; IN; Electricity"
+epa_lmop_landfill_projects,lmop:1938:180757-1,capacity_mw,,3.2,el,"Liberty Landfill: Project #2, Expansion #1; IN"
+epa_lmop_landfill_projects,lmop:1938:180757-2,project,,1.0,op,"Liberty Landfill: Project #2, Expansion #2; IN; Electricity"
+epa_lmop_landfill_projects,lmop:1938:180757-2,capacity_mw,,6.4,el,"Liberty Landfill: Project #2, Expansion #2; IN"
+epa_lmop_landfill_projects,lmop:1938:201548-0,project,,1.0,op,Liberty Landfill: Project #3; IN; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1938:201548-0,project,,1.0,rng,Liberty Landfill: Project #3; IN
+epa_lmop_landfill_projects,lmop:1939:167020-0,project,,1.0,op,South Side Landfill Inc.: Project #1; IN; Direct
+epa_lmop_landfill_projects,lmop:1939:167020-0,project,,1.0,direct,South Side Landfill Inc.: Project #1; IN
+epa_lmop_landfill_projects,lmop:1939:180981-0,project,,1.0,op,South Side Landfill Inc.: Project #6; IN; Direct
+epa_lmop_landfill_projects,lmop:1939:180981-0,project,,1.0,direct,South Side Landfill Inc.: Project #6; IN
+epa_lmop_landfill_projects,lmop:1939:201008-0,project,,1.0,op,South Side Landfill Inc.: Project #7; IN; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1939:201008-0,project,,1.0,rng,South Side Landfill Inc.: Project #7; IN
+epa_lmop_landfill_projects,lmop:1940:167016-0,project,,1.0,op,Westside Recycling and Disposal Facility: Project #1; MI; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1940:167016-0,project,,1.0,rng,Westside Recycling and Disposal Facility: Project #1; MI
+epa_lmop_landfill_projects,lmop:1941:167062-1,project,,1.0,op,"Stony Hollow Landfill Inc.: Project #1, De-Expansion #1; OH; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:1941:167062-1,project,,1.0,rng,"Stony Hollow Landfill Inc.: Project #1, De-Expansion #1; OH"
+epa_lmop_landfill_projects,lmop:1943:180863-0,project,,1.0,op,Laubscher Meadows LF: Project #2; IN; Direct
+epa_lmop_landfill_projects,lmop:1943:180863-0,project,,1.0,direct,Laubscher Meadows LF: Project #2; IN
+epa_lmop_landfill_projects,lmop:1947:167029-0,project,,1.0,op,Granger Grand River LF: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:1947:167029-0,capacity_mw,,1.6,el,Granger Grand River LF: Project #1; MI
+epa_lmop_landfill_projects,lmop:1947:167029-1,project,,1.0,op,"Granger Grand River LF: Project #1, Expansions #1 & #2; MI; Electricity"
+epa_lmop_landfill_projects,lmop:1947:167029-1,capacity_mw,,1.6,el,"Granger Grand River LF: Project #1, Expansions #1 & #2; MI"
+epa_lmop_landfill_projects,lmop:1958:167040-0,project,,1.0,op,Golden Triangle Regional Landfill: Project #1; MS; Electricity
+epa_lmop_landfill_projects,lmop:1958:167040-0,capacity_mw,,0.999,el,Golden Triangle Regional Landfill: Project #1; MS
+epa_lmop_landfill_projects,lmop:1963:167045-0,project,,1.0,op,Pecan Grove Sanitary Landfill: Project #1; MS; Direct
+epa_lmop_landfill_projects,lmop:1963:167045-0,project,,1.0,direct,Pecan Grove Sanitary Landfill: Project #1; MS
+epa_lmop_landfill_projects,lmop:1967:167049-0,project,,1.0,op,Prairie Bluff Sanitary Landfill: Project #1; MS; Direct
+epa_lmop_landfill_projects,lmop:1967:167049-0,project,,1.0,direct,Prairie Bluff Sanitary Landfill: Project #1; MS
+epa_lmop_landfill_projects,lmop:1967:181081-0,project,,1.0,op,Prairie Bluff Sanitary Landfill: Project #2; MS; Electricity
+epa_lmop_landfill_projects,lmop:1967:181081-0,capacity_mw,,1.6,el,Prairie Bluff Sanitary Landfill: Project #2; MS
+epa_lmop_landfill_projects,lmop:1968:167050-0,project,,1.0,op,Three Rivers Regional Landfill: Project #1; MS; Electricity
+epa_lmop_landfill_projects,lmop:1968:167050-0,capacity_mw,,1.2,el,Three Rivers Regional Landfill: Project #1; MS
+epa_lmop_landfill_projects,lmop:1968:167050-1,project,,1.0,op,"Three Rivers Regional Landfill: Project #1, Expansion #1; MS; Electricity"
+epa_lmop_landfill_projects,lmop:1968:167050-1,capacity_mw,,0.0,el,"Three Rivers Regional Landfill: Project #1, Expansion #1; MS"
+epa_lmop_landfill_projects,lmop:1973:167055-0,project,,1.0,op,Northeast Mississippi Regional Landfill: Project #1; MS; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:1973:167055-0,project,,1.0,rng,Northeast Mississippi Regional Landfill: Project #1; MS
+epa_lmop_landfill_projects,lmop:1976:167060-0,project,,1.0,op,Recology Ostrom Road LF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:1976:167060-0,capacity_mw,,1.6,el,Recology Ostrom Road LF: Project #1; CA
+epa_lmop_landfill_projects,lmop:1976:167060-1,project,,1.0,op,"Recology Ostrom Road LF: Project #1, Expansion #1; CA; Electricity"
+epa_lmop_landfill_projects,lmop:1976:167060-1,capacity_mw,,1.95,el,"Recology Ostrom Road LF: Project #1, Expansion #1; CA"
+epa_lmop_landfill_projects,lmop:1988:167073-0,project,,1.0,op,Fort Hall Mine Landfill: Project #1; ID; Electricity
+epa_lmop_landfill_projects,lmop:1988:167073-0,capacity_mw,,3.2,el,Fort Hall Mine Landfill: Project #1; ID
+epa_lmop_landfill_projects,lmop:1990:167075-0,project,,1.0,op,Muskegon County SWF: Project #1; MI; Direct
+epa_lmop_landfill_projects,lmop:1990:167075-0,project,,1.0,direct,Muskegon County SWF: Project #1; MI
+epa_lmop_landfill_projects,lmop:1990:181030-0,project,,1.0,op,Muskegon County SWF: Project #2; MI; Direct
+epa_lmop_landfill_projects,lmop:1990:181030-0,project,,1.0,direct,Muskegon County SWF: Project #2; MI
+epa_lmop_landfill_projects,lmop:1992:167077-0,project,,1.0,op,Southeast Berrien County Landfill: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:1992:167077-0,capacity_mw,,4.8,el,Southeast Berrien County Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:1993:167078-0,project,,1.0,op,Spruce Ridge Landfill: Project #1; MN; Electricity
+epa_lmop_landfill_projects,lmop:1993:167078-0,capacity_mw,,2.4,el,Spruce Ridge Landfill: Project #1; MN
+epa_lmop_landfill_projects,lmop:1993:167078-1,project,,1.0,op,"Spruce Ridge Landfill: Project #1, Expansion #1; MN; Electricity"
+epa_lmop_landfill_projects,lmop:1993:167078-1,capacity_mw,,0.8,el,"Spruce Ridge Landfill: Project #1, Expansion #1; MN"
+epa_lmop_landfill_projects,lmop:1994:167079-0,project,,1.0,op,Anchorage Regional Landfill: Project #1; AK; Electricity
+epa_lmop_landfill_projects,lmop:1994:167079-0,capacity_mw,,5.6,el,Anchorage Regional Landfill: Project #1; AK
+epa_lmop_landfill_projects,lmop:1994:167079-1,project,,1.0,op,"Anchorage Regional Landfill: Project #1, Expansion #1; AK; Electricity"
+epa_lmop_landfill_projects,lmop:1994:167079-1,capacity_mw,,1.4,el,"Anchorage Regional Landfill: Project #1, Expansion #1; AK"
+epa_lmop_landfill_projects,lmop:1997:167082-0,project,,1.0,op,Hyland LF: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:1997:167082-0,capacity_mw,,4.8,el,Hyland LF: Project #1; NY
+epa_lmop_landfill_projects,lmop:2000:167085-0,project,,1.0,op,Oakridge Landfill Inc.: Project #1; SC; Direct
+epa_lmop_landfill_projects,lmop:2000:167085-0,project,,1.0,direct,Oakridge Landfill Inc.: Project #1; SC
+epa_lmop_landfill_projects,lmop:20181:200317-0,project,,1.0,op,Douglas County Landfill: Project #1; NE; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:20181:200317-0,project,,1.0,rng,Douglas County Landfill: Project #1; NE
+epa_lmop_landfill_projects,lmop:201:258-1,project,,1.0,op,"Lopez Canyon SLF: Project #1, De-Expansion #1; CA; Electricity"
+epa_lmop_landfill_projects,lmop:201:258-1,capacity_mw,,3.0,el,"Lopez Canyon SLF: Project #1, De-Expansion #1; CA"
+epa_lmop_landfill_projects,lmop:2041:167126-0,project,,1.0,op,NEWSVT Landfill: Project #1; VT; Electricity
+epa_lmop_landfill_projects,lmop:2041:167126-0,capacity_mw,,4.8,el,NEWSVT Landfill: Project #1; VT
+epa_lmop_landfill_projects,lmop:2041:167126-1,project,,1.0,op,"NEWSVT Landfill: Project #1, Expansion #1; VT; Electricity"
+epa_lmop_landfill_projects,lmop:2041:167126-1,capacity_mw,,1.6,el,"NEWSVT Landfill: Project #1, Expansion #1; VT"
+epa_lmop_landfill_projects,lmop:2041:167126-2,project,,1.0,op,"NEWSVT Landfill: Project #1, Expansion #2; VT; Electricity"
+epa_lmop_landfill_projects,lmop:2041:167126-2,capacity_mw,,1.6,el,"NEWSVT Landfill: Project #1, Expansion #2; VT"
+epa_lmop_landfill_projects,lmop:2042:167127-1,project,,1.0,op,"Moretown Landfill Inc.: Project #1, De-Expansion #1; VT; Electricity"
+epa_lmop_landfill_projects,lmop:2042:167127-1,capacity_mw,,1.6,el,"Moretown Landfill Inc.: Project #1, De-Expansion #1; VT"
+epa_lmop_landfill_projects,lmop:2043:167128-0,project,,1.0,op,Two Pine Landfill: Project #1; AR; Electricity
+epa_lmop_landfill_projects,lmop:2043:167128-0,capacity_mw,,4.8,el,Two Pine Landfill: Project #1; AR
+epa_lmop_landfill_projects,lmop:2051:167138-0,project,,1.0,op,Anderson Regional Landfill: Project #1; SC; Electricity
+epa_lmop_landfill_projects,lmop:2051:167138-0,capacity_mw,,3.2,el,Anderson Regional Landfill: Project #1; SC
+epa_lmop_landfill_projects,lmop:2052:180840-0,project,,1.0,op,City of Fort Smith Landfill: Project #2; AR; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:2052:180840-0,project,,1.0,rng,City of Fort Smith Landfill: Project #2; AR
+epa_lmop_landfill_projects,lmop:2053:180984-0,project,,1.0,op,PBCSWA RRF Site #7: Project #1; FL; Direct
+epa_lmop_landfill_projects,lmop:2053:180984-0,project,,1.0,direct,PBCSWA RRF Site #7: Project #1; FL
+epa_lmop_landfill_projects,lmop:2062:180105-0,project,,1.0,op,Cerro Colorado LF: Project #1; NM; Direct
+epa_lmop_landfill_projects,lmop:2062:180105-0,project,,1.0,direct,Cerro Colorado LF: Project #1; NM
+epa_lmop_landfill_projects,lmop:2067:181103-0,project,,1.0,op,Fighting Creek Farm Landfill: Project #2; ID; Electricity
+epa_lmop_landfill_projects,lmop:2067:181103-0,capacity_mw,,3.2,el,Fighting Creek Farm Landfill: Project #2; ID
+epa_lmop_landfill_projects,lmop:2068:180117-0,project,,1.0,op,Autumn Hills Recycling & Disposal Facility: Project #1; MI; Direct
+epa_lmop_landfill_projects,lmop:2068:180117-0,project,,1.0,direct,Autumn Hills Recycling & Disposal Facility: Project #1; MI
+epa_lmop_landfill_projects,lmop:2068:181048-0,project,,1.0,op,Autumn Hills Recycling & Disposal Facility: Project #2; MI; Electricity
+epa_lmop_landfill_projects,lmop:2068:181048-0,capacity_mw,,1.6,el,Autumn Hills Recycling & Disposal Facility: Project #2; MI
+epa_lmop_landfill_projects,lmop:2068:181048-1,project,,1.0,op,"Autumn Hills Recycling & Disposal Facility: Project #2, Expansion #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:2068:181048-1,capacity_mw,,1.6,el,"Autumn Hills Recycling & Disposal Facility: Project #2, Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:2068:201441-0,project,,1.0,op,Autumn Hills Recycling & Disposal Facility: Project #3; MI; Electricity
+epa_lmop_landfill_projects,lmop:2068:201441-0,capacity_mw,,3.2,el,Autumn Hills Recycling & Disposal Facility: Project #3; MI
+epa_lmop_landfill_projects,lmop:2071:180122-0,project,,1.0,op,King George Landfill Inc.: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:2071:180122-0,capacity_mw,,9.3,el,King George Landfill Inc.: Project #1; VA
+epa_lmop_landfill_projects,lmop:2071:180122-1,project,,1.0,op,"King George Landfill Inc.: Project #1, Expansion #1; VA; Electricity"
+epa_lmop_landfill_projects,lmop:2071:180122-1,capacity_mw,,3.1,el,"King George Landfill Inc.: Project #1, Expansion #1; VA"
+epa_lmop_landfill_projects,lmop:2071:180122-2,project,,1.0,op,"King George Landfill Inc.: Project #1, Expansion #2; VA; Electricity"
+epa_lmop_landfill_projects,lmop:2071:180122-2,capacity_mw,,0.0,el,"King George Landfill Inc.: Project #1, Expansion #2; VA"
+epa_lmop_landfill_projects,lmop:2072:180123-0,project,,1.0,op,Middle Peninsula Landfill: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:2072:180123-0,capacity_mw,,6.4,el,Middle Peninsula Landfill: Project #1; VA
+epa_lmop_landfill_projects,lmop:2072:201558-0,project,,1.0,op,Middle Peninsula Landfill: Project #2; VA; Direct
+epa_lmop_landfill_projects,lmop:2072:201558-0,project,,1.0,direct,Middle Peninsula Landfill: Project #2; VA
+epa_lmop_landfill_projects,lmop:2073:180125-0,project,,1.0,op,Dry Creek Landfill: Project #1; OR; Electricity
+epa_lmop_landfill_projects,lmop:2073:180125-0,capacity_mw,,3.2,el,Dry Creek Landfill: Project #1; OR
+epa_lmop_landfill_projects,lmop:2075:180130-0,project,,1.0,op,Old Dominion LF: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:2075:180130-0,capacity_mw,,6.4,el,Old Dominion LF: Project #1; VA
+epa_lmop_landfill_projects,lmop:20763:200990-0,project,,1.0,op,Twin Oaks Landfill: Project #1; TX; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:20763:200990-0,project,,1.0,rng,Twin Oaks Landfill: Project #1; TX
+epa_lmop_landfill_projects,lmop:20794:271-0,project,,1.0,op,North Miramar SLF: Combination Project #1 (MBC Cogen); CA; Electricity
+epa_lmop_landfill_projects,lmop:20794:271-0,capacity_mw,,6.4,el,North Miramar SLF: Combination Project #1 (MBC Cogen); CA
+epa_lmop_landfill_projects,lmop:20794:271-1,project,,1.0,op,"North Miramar SLF: Combination Project #1, Expansion #1 (MP2); CA; Electricity"
+epa_lmop_landfill_projects,lmop:20794:271-1,capacity_mw,,3.2,el,"North Miramar SLF: Combination Project #1, Expansion #1 (MP2); CA"
+epa_lmop_landfill_projects,lmop:20803:181100-2,project,,1.0,op,"Edgeboro LF: Combination Project, De-Expansion #2; NJ; Electricity"
+epa_lmop_landfill_projects,lmop:20803:181100-2,capacity_mw,,9.6,el,"Edgeboro LF: Combination Project, De-Expansion #2; NJ"
+epa_lmop_landfill_projects,lmop:2094:180155-0,project,,1.0,op,"Lee County LF, LLC: Project #1; SC; Electricity"
+epa_lmop_landfill_projects,lmop:2094:180155-0,capacity_mw,,5.4,el,"Lee County LF, LLC: Project #1; SC"
+epa_lmop_landfill_projects,lmop:2094:180155-1,project,,1.0,op,"Lee County LF, LLC: Project #1, Expansion #1; SC; Electricity"
+epa_lmop_landfill_projects,lmop:2094:180155-1,capacity_mw,,5.5,el,"Lee County LF, LLC: Project #1, Expansion #1; SC"
+epa_lmop_landfill_projects,lmop:2109:166977-0,project,,1.0,op,Berkeley County Subtitle D LF: Project #1; SC; Electricity
+epa_lmop_landfill_projects,lmop:2109:166977-0,capacity_mw,,1.6,el,Berkeley County Subtitle D LF: Project #1; SC
+epa_lmop_landfill_projects,lmop:2126:180187-0,project,,1.0,op,Union County Regional MSW Landfill: Project #1; SC; Electricity
+epa_lmop_landfill_projects,lmop:2126:180187-0,capacity_mw,,3.2,el,Union County Regional MSW Landfill: Project #1; SC
+epa_lmop_landfill_projects,lmop:2133:180197-0,project,,1.0,op,New River Resource Authority SWMF: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:2133:180197-0,capacity_mw,,5.4,el,New River Resource Authority SWMF: Project #1; VA
+epa_lmop_landfill_projects,lmop:2135:180200-0,project,,1.0,op,Southeast Hillsborough County LF: Project #1; FL; Direct
+epa_lmop_landfill_projects,lmop:2135:180200-0,project,,1.0,direct,Southeast Hillsborough County LF: Project #1; FL
+epa_lmop_landfill_projects,lmop:2141:180208-0,project,,1.0,op,Billings City Landfill: Project #1; MT; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:2141:180208-0,project,,1.0,rng,Billings City Landfill: Project #1; MT
+epa_lmop_landfill_projects,lmop:2142:180210-0,project,,1.0,op,Buncombe County New Landfill: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:2142:180210-0,capacity_mw,,1.3,el,Buncombe County New Landfill: Project #1; NC
+epa_lmop_landfill_projects,lmop:214:166990-0,project,,1.0,op,West Miramar SLF: Project #2 (NCCF); CA; Electricity
+epa_lmop_landfill_projects,lmop:214:166990-0,capacity_mw,,3.8,el,West Miramar SLF: Project #2 (NCCF); CA
+epa_lmop_landfill_projects,lmop:2150:180220-0,project,,1.0,op,Raleigh County SWA Landfill: New River Clean Energy Project; WV; Electricity
+epa_lmop_landfill_projects,lmop:2150:180220-0,capacity_mw,,3.2,el,Raleigh County SWA Landfill: New River Clean Energy Project; WV
+epa_lmop_landfill_projects,lmop:2151:1765-1,project,,1.0,op,"Orchard Ridge RDF: Project #1, Expansion #1; WI; Electricity"
+epa_lmop_landfill_projects,lmop:2151:1765-1,capacity_mw,,12.4,el,"Orchard Ridge RDF: Project #1, Expansion #1; WI"
+epa_lmop_landfill_projects,lmop:2153:180222-0,project,,1.0,op,City of Fargo Landfill: Project #1; ND; Direct
+epa_lmop_landfill_projects,lmop:2153:180222-0,project,,1.0,direct,City of Fargo Landfill: Project #1; ND
+epa_lmop_landfill_projects,lmop:2153:180979-0,project,,1.0,op,City of Fargo Landfill: Project #2; ND; Electricity
+epa_lmop_landfill_projects,lmop:2153:180979-0,capacity_mw,,0.925,el,City of Fargo Landfill: Project #2; ND
+epa_lmop_landfill_projects,lmop:2156:180227-0,project,,1.0,op,Hernando County Northwest Landfill: Project #1; FL; Electricity
+epa_lmop_landfill_projects,lmop:2156:180227-0,capacity_mw,,1.6,el,Hernando County Northwest Landfill: Project #1; FL
+epa_lmop_landfill_projects,lmop:2162:180235-0,project,,1.0,op,"Operating Industries, Inc. LF (OII): Project #1; CA; Electricity"
+epa_lmop_landfill_projects,lmop:2162:180235-0,capacity_mw,,0.42,el,"Operating Industries, Inc. LF (OII): Project #1; CA"
+epa_lmop_landfill_projects,lmop:2165:180242-0,project,,1.0,op,Ada County Landfill: Project #1; ID; Electricity
+epa_lmop_landfill_projects,lmop:2165:180242-0,capacity_mw,,3.2,el,Ada County Landfill: Project #1; ID
+epa_lmop_landfill_projects,lmop:217:201366-0,project,,1.0,op,Monterey Peninsula SLF: Project #2; CA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:217:201366-0,project,,1.0,rng,Monterey Peninsula SLF: Project #2; CA
+epa_lmop_landfill_projects,lmop:217:274-3,project,,1.0,op,"Monterey Peninsula SLF: Project #1, Expansion #3; CA; Electricity"
+epa_lmop_landfill_projects,lmop:217:274-3,capacity_mw,,1.0,el,"Monterey Peninsula SLF: Project #1, Expansion #3; CA"
+epa_lmop_landfill_projects,lmop:217:274-4,project,,1.0,op,"Monterey Peninsula SLF: Project #1, Expansion #4; CA; Electricity"
+epa_lmop_landfill_projects,lmop:217:274-4,capacity_mw,,0.0,el,"Monterey Peninsula SLF: Project #1, Expansion #4; CA"
+epa_lmop_landfill_projects,lmop:217:274-5,project,,1.0,op,"Monterey Peninsula SLF: Project #1, Expansion #5; CA; Electricity"
+epa_lmop_landfill_projects,lmop:217:274-5,capacity_mw,,1.6,el,"Monterey Peninsula SLF: Project #1, Expansion #5; CA"
+epa_lmop_landfill_projects,lmop:217:274-6,project,,1.0,op,"Monterey Peninsula SLF: Project #1, Expansion #6; CA; Electricity"
+epa_lmop_landfill_projects,lmop:217:274-6,capacity_mw,,0.0,el,"Monterey Peninsula SLF: Project #1, Expansion #6; CA"
+epa_lmop_landfill_projects,lmop:2191:180268-0,project,,1.0,op,Milner Butte Landfill: Project #1; ID; Electricity
+epa_lmop_landfill_projects,lmop:2191:180268-0,capacity_mw,,2.6,el,Milner Butte Landfill: Project #1; ID
+epa_lmop_landfill_projects,lmop:2191:180268-1,project,,1.0,op,"Milner Butte Landfill: Project #1, Expansion #1; ID; Electricity"
+epa_lmop_landfill_projects,lmop:2191:180268-1,capacity_mw,,1.3,el,"Milner Butte Landfill: Project #1, Expansion #1; ID"
+epa_lmop_landfill_projects,lmop:2195:180274-0,project,,1.0,op,Smiths Creek Landfill: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:2195:180274-0,capacity_mw,,3.2,el,Smiths Creek Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:2199:180282-0,project,,1.0,op,Upper Piedmont Regional Landfill: Project #1; NC; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:2199:180282-0,project,,1.0,rng,Upper Piedmont Regional Landfill: Project #1; NC
+epa_lmop_landfill_projects,lmop:2200:180283-0,project,,1.0,op,Foothills Environmental Landfill: Project #1; NC; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:2200:180283-0,project,,1.0,rng,Foothills Environmental Landfill: Project #1; NC
+epa_lmop_landfill_projects,lmop:2204:180288-0,project,,1.0,op,Three Corners Landfill: Project #1; AL; Direct
+epa_lmop_landfill_projects,lmop:2204:180288-0,project,,1.0,direct,Three Corners Landfill: Project #1; AL
+epa_lmop_landfill_projects,lmop:2207:200981-0,project,,1.0,op,City of Charleston Landfill: Project #2; WV; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:2207:200981-0,project,,1.0,rng,City of Charleston Landfill: Project #2; WV
+epa_lmop_landfill_projects,lmop:220:277-0,project,,1.0,op,Neal Road Recycling and Waste Facility: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:220:277-0,capacity_mw,,2.3,el,Neal Road Recycling and Waste Facility: Project #1; CA
+epa_lmop_landfill_projects,lmop:2225:180309-0,project,,1.0,op,Wetzel County Landfill: Project #1; WV; Direct
+epa_lmop_landfill_projects,lmop:2225:180309-0,project,,1.0,direct,Wetzel County Landfill: Project #1; WV
+epa_lmop_landfill_projects,lmop:2232:180320-0,project,,1.0,op,"Central Sanitary Landfill, Inc.: Project #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:2232:180320-0,capacity_mw,,2.4,el,"Central Sanitary Landfill, Inc.: Project #1; MI"
+epa_lmop_landfill_projects,lmop:2232:180320-1,project,,1.0,op,"Central Sanitary Landfill, Inc.: Project #1, Expansion #1; MI; Electricity"
+epa_lmop_landfill_projects,lmop:2232:180320-1,capacity_mw,,1.6,el,"Central Sanitary Landfill, Inc.: Project #1, Expansion #1; MI"
+epa_lmop_landfill_projects,lmop:2233:180321-0,project,,1.0,op,Waters Landfill: Project #1; MI; Direct
+epa_lmop_landfill_projects,lmop:2233:180321-0,project,,1.0,direct,Waters Landfill: Project #1; MI
+epa_lmop_landfill_projects,lmop:2235:180323-0,project,,1.0,op,Glen's Sanitary Landfill Inc.: Project #1; MI; Direct
+epa_lmop_landfill_projects,lmop:2235:180323-0,project,,1.0,direct,Glen's Sanitary Landfill Inc.: Project #1; MI
+epa_lmop_landfill_projects,lmop:2237:180325-0,project,,1.0,op,Kent County - South Kent LF: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:2237:180325-0,capacity_mw,,3.2,el,Kent County - South Kent LF: Project #1; MI
+epa_lmop_landfill_projects,lmop:2240:180328-0,project,,1.0,op,Northern Oaks Recycling & Disposal Facility: Project #1; MI; Direct
+epa_lmop_landfill_projects,lmop:2240:180328-0,project,,1.0,direct,Northern Oaks Recycling & Disposal Facility: Project #1; MI
+epa_lmop_landfill_projects,lmop:2240:181047-0,project,,1.0,op,Northern Oaks Recycling & Disposal Facility: Project #2; MI; Electricity
+epa_lmop_landfill_projects,lmop:2240:181047-0,capacity_mw,,1.6,el,Northern Oaks Recycling & Disposal Facility: Project #2; MI
+epa_lmop_landfill_projects,lmop:2241:200449-0,project,,1.0,op,Orchard Hill SLF: Project #2 & Expansion #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:2241:200449-0,capacity_mw,,4.0,el,Orchard Hill SLF: Project #2 & Expansion #1; MI
+epa_lmop_landfill_projects,lmop:2242:180330-0,project,,1.0,op,City of Midland Sanitary LF: Project #1; MI; Electricity
+epa_lmop_landfill_projects,lmop:2242:180330-0,capacity_mw,,1.6,el,City of Midland Sanitary LF: Project #1; MI
+epa_lmop_landfill_projects,lmop:2243:180331-0,project,,1.0,op,Mahoning LF: Project #1; OH; Electricity
+epa_lmop_landfill_projects,lmop:2243:180331-0,capacity_mw,,4.0,el,Mahoning LF: Project #1; OH
+epa_lmop_landfill_projects,lmop:2245:180333-0,project,,1.0,op,Noble Road LF: Project #1; OH; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:2245:180333-0,project,,1.0,rng,Noble Road LF: Project #1; OH
+epa_lmop_landfill_projects,lmop:2247:180335-0,project,,1.0,op,Suburban South R&D: Project #1; OH; Electricity
+epa_lmop_landfill_projects,lmop:2247:180335-0,capacity_mw,,5.6,el,Suburban South R&D: Project #1; OH
+epa_lmop_landfill_projects,lmop:2250:180338-0,project,,1.0,op,Crossroads LF: Project #1; ME; Electricity
+epa_lmop_landfill_projects,lmop:2250:180338-0,capacity_mw,,3.2,el,Crossroads LF: Project #1; ME
+epa_lmop_landfill_projects,lmop:2254:180342-0,project,,1.0,op,Hatch Hill LF: Project #1; ME; Electricity
+epa_lmop_landfill_projects,lmop:2254:180342-0,capacity_mw,,0.0,el,Hatch Hill LF: Project #1; ME
+epa_lmop_landfill_projects,lmop:2266:180356-0,project,,1.0,op,Pine Ridge Landfill: Project #1; GA; Electricity
+epa_lmop_landfill_projects,lmop:2266:180356-0,capacity_mw,,6.5,el,Pine Ridge Landfill: Project #1; GA
+epa_lmop_landfill_projects,lmop:2268:200830-0,project,,1.0,op,Oak Grove Landfill: Project #2; GA; Electricity
+epa_lmop_landfill_projects,lmop:2268:200830-0,capacity_mw,,6.5,el,Oak Grove Landfill: Project #2; GA
+epa_lmop_landfill_projects,lmop:2281:180371-0,project,,1.0,op,Sycamore Ridge Landfill & Victory Landfill: Project #1; IN; Direct
+epa_lmop_landfill_projects,lmop:2281:180371-0,project,,1.0,direct,Sycamore Ridge Landfill & Victory Landfill: Project #1; IN
+epa_lmop_landfill_projects,lmop:2282:201449-0,project,,1.0,op,Eco-Vista Landfill: Project #2; AR; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:2282:201449-0,project,,1.0,rng,Eco-Vista Landfill: Project #2; AR
+epa_lmop_landfill_projects,lmop:2285:180352-0,project,,1.0,op,Nelson Gardens LF: Project #1; TX; Electricity
+epa_lmop_landfill_projects,lmop:2285:180352-0,capacity_mw,,4.24,el,Nelson Gardens LF: Project #1; TX
+epa_lmop_landfill_projects,lmop:2287:180949-0,project,,1.0,op,Flathead County Landfill: Project #2; MT; Electricity
+epa_lmop_landfill_projects,lmop:2287:180949-0,capacity_mw,,1.6,el,Flathead County Landfill: Project #2; MT
+epa_lmop_landfill_projects,lmop:2287:180949-1,project,,1.0,op,"Flathead County Landfill: Project #2, Expansion #1; MT; Electricity"
+epa_lmop_landfill_projects,lmop:2287:180949-1,capacity_mw,,1.6,el,"Flathead County Landfill: Project #2, Expansion #1; MT"
+epa_lmop_landfill_projects,lmop:2289:180379-0,project,,1.0,op,River Birch Landfill: Project #1; LA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:2289:180379-0,project,,1.0,rng,River Birch Landfill: Project #1; LA
+epa_lmop_landfill_projects,lmop:2289:180379-1,project,,1.0,op,"River Birch Landfill: Project #1, Expansion #1; LA; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:2289:180379-1,project,,1.0,rng,"River Birch Landfill: Project #1, Expansion #1; LA"
+epa_lmop_landfill_projects,lmop:2290:180382-0,project,,1.0,op,"Courtney Ridge Landfill, LLC: Project #1; MO; Direct"
+epa_lmop_landfill_projects,lmop:2290:180382-0,project,,1.0,direct,"Courtney Ridge Landfill, LLC: Project #1; MO"
+epa_lmop_landfill_projects,lmop:2290:180382-1,project,,1.0,op,"Courtney Ridge Landfill, LLC: Project #1, Expansion #1; MO; Direct"
+epa_lmop_landfill_projects,lmop:2290:180382-1,project,,1.0,direct,"Courtney Ridge Landfill, LLC: Project #1, Expansion #1; MO"
+epa_lmop_landfill_projects,lmop:2292:1211-0,project,,1.0,op,Surry County LF 1 & LF 3: Project #1; NC; Electricity
+epa_lmop_landfill_projects,lmop:2292:1211-0,capacity_mw,,1.6,el,Surry County LF 1 & LF 3: Project #1; NC
+epa_lmop_landfill_projects,lmop:2294:180387-0,project,,1.0,op,Sioux Falls Regional Sanitary Landfill (SFRSL): Project #1; SD; Direct
+epa_lmop_landfill_projects,lmop:2294:180387-0,project,,1.0,direct,Sioux Falls Regional Sanitary Landfill (SFRSL): Project #1; SD
+epa_lmop_landfill_projects,lmop:2304:180397-0,project,,1.0,op,Central County Solid Waste Disposal Complex: Project #1; FL; Electricity
+epa_lmop_landfill_projects,lmop:2304:180397-0,capacity_mw,,4.8,el,Central County Solid Waste Disposal Complex: Project #1; FL
+epa_lmop_landfill_projects,lmop:2304:180397-1,project,,1.0,op,"Central County Solid Waste Disposal Complex: Project #1, Expansion #1; FL; Electricity"
+epa_lmop_landfill_projects,lmop:2304:180397-1,capacity_mw,,1.6,el,"Central County Solid Waste Disposal Complex: Project #1, Expansion #1; FL"
+epa_lmop_landfill_projects,lmop:2315:200974-0,project,,1.0,op,Prairie View RDF: Project #2; IL; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:2315:200974-0,project,,1.0,rng,Prairie View RDF: Project #2; IL
+epa_lmop_landfill_projects,lmop:2322:180419-0,project,,1.0,op,Land & Lakes/Willow Ranch Landfill: Project #1; IL; Electricity
+epa_lmop_landfill_projects,lmop:2322:180419-0,capacity_mw,,0.987,el,Land & Lakes/Willow Ranch Landfill: Project #1; IL
+epa_lmop_landfill_projects,lmop:232:181049-0,project,,1.0,op,Olinda Alpha SLF: Project #3; CA; Electricity
+epa_lmop_landfill_projects,lmop:232:181049-0,capacity_mw,,32.5,el,Olinda Alpha SLF: Project #3; CA
+epa_lmop_landfill_projects,lmop:232:181049-1,project,,1.0,op,"Olinda Alpha SLF: Project #3, Expansion #1; CA; Electricity"
+epa_lmop_landfill_projects,lmop:232:181049-1,capacity_mw,,0.0,el,"Olinda Alpha SLF: Project #3, Expansion #1; CA"
+epa_lmop_landfill_projects,lmop:2331:180427-0,project,,1.0,op,Rapid City Landfill: Project #1; SD; Direct
+epa_lmop_landfill_projects,lmop:2331:180427-0,project,,1.0,direct,Rapid City Landfill: Project #1; SD
+epa_lmop_landfill_projects,lmop:2333:180429-0,project,,1.0,op,Brunswick Waste Management Facility: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:2333:180429-0,capacity_mw,,10.5,el,Brunswick Waste Management Facility: Project #1; VA
+epa_lmop_landfill_projects,lmop:233:291-0,project,,1.0,op,Orange Avenue Disposal Inc.: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:233:291-0,capacity_mw,,0.22,el,Orange Avenue Disposal Inc.: Project #1; CA
+epa_lmop_landfill_projects,lmop:2341:180444-0,project,,1.0,op,Arecibo Landfill: Project #1; PR; Electricity
+epa_lmop_landfill_projects,lmop:2341:180444-0,capacity_mw,,0.075,el,Arecibo Landfill: Project #1; PR
+epa_lmop_landfill_projects,lmop:2384:200978-0,project,,1.0,op,Southeast OKC Landfill: Project #4; OK; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:2384:200978-0,project,,1.0,rng,Southeast OKC Landfill: Project #4; OK
+epa_lmop_landfill_projects,lmop:2385:180469-0,project,,1.0,op,Highlands County Solid Waste Management Center: Project #1; FL; Direct
+epa_lmop_landfill_projects,lmop:2385:180469-0,project,,1.0,direct,Highlands County Solid Waste Management Center: Project #1; FL
+epa_lmop_landfill_projects,lmop:238:296-0,project,,1.0,op,Ox Mountain SLF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:238:296-0,capacity_mw,,11.4,el,Ox Mountain SLF: Project #1; CA
+epa_lmop_landfill_projects,lmop:23:78-0,project,,1.0,op,Cedar Hill Landfill: Project #1; AL; Direct
+epa_lmop_landfill_projects,lmop:23:78-0,project,,1.0,direct,Cedar Hill Landfill: Project #1; AL
+epa_lmop_landfill_projects,lmop:2407:180768-0,project,,1.0,op,Timberline Trail Recycling & Disposal Facility: Project #1; WI; Electricity
+epa_lmop_landfill_projects,lmop:2407:180768-0,capacity_mw,,3.2,el,Timberline Trail Recycling & Disposal Facility: Project #1; WI
+epa_lmop_landfill_projects,lmop:2410:180771-0,project,,1.0,op,Sand Valley Landfill: Project #1; AL; Electricity
+epa_lmop_landfill_projects,lmop:2410:180771-0,capacity_mw,,4.8,el,Sand Valley Landfill: Project #1; AL
+epa_lmop_landfill_projects,lmop:2419:180787-0,project,,1.0,op,Catoosa County MSW LF: Project #1; GA; Electricity
+epa_lmop_landfill_projects,lmop:2419:180787-0,capacity_mw,,0.633,el,Catoosa County MSW LF: Project #1; GA
+epa_lmop_landfill_projects,lmop:2421:180789-0,project,,1.0,op,Newton County Landfill: Project #1; IN; Direct
+epa_lmop_landfill_projects,lmop:2421:180789-0,project,,1.0,direct,Newton County Landfill: Project #1; IN
+epa_lmop_landfill_projects,lmop:2425:904-0,project,,1.0,op,Lamar Landfill: Combination Project; MO; Electricity
+epa_lmop_landfill_projects,lmop:2425:904-0,capacity_mw,,3.2,el,Lamar Landfill: Combination Project; MO
+epa_lmop_landfill_projects,lmop:2444:180812-0,project,,1.0,op,King and Queen Landfill: Project #1; VA; Electricity
+epa_lmop_landfill_projects,lmop:2444:180812-0,capacity_mw,,10.0,el,King and Queen Landfill: Project #1; VA
+epa_lmop_landfill_projects,lmop:247:306-0,project,,1.0,op,Western Regional SLF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:247:306-0,capacity_mw,,2.4,el,Western Regional SLF: Project #1; CA
+epa_lmop_landfill_projects,lmop:247:306-1,project,,1.0,op,"Western Regional SLF: Project #1, Expansion #1; CA; Electricity"
+epa_lmop_landfill_projects,lmop:247:306-1,capacity_mw,,2.4,el,"Western Regional SLF: Project #1, Expansion #1; CA"
+epa_lmop_landfill_projects,lmop:250:309-0,project,,1.0,op,Potrero Hills SLF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:250:309-0,capacity_mw,,8.0,el,Potrero Hills SLF: Project #1; CA
+epa_lmop_landfill_projects,lmop:258:181063-0,project,,1.0,op,Redwood SLF: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:258:181063-0,capacity_mw,,3.9,el,Redwood SLF: Project #2; CA
+epa_lmop_landfill_projects,lmop:265:324-0,project,,1.0,op,Kiefer LF: Project #1 (KLG I); CA; Electricity
+epa_lmop_landfill_projects,lmop:265:324-0,capacity_mw,,9.15,el,Kiefer LF: Project #1 (KLG I); CA
+epa_lmop_landfill_projects,lmop:265:324-1,project,,1.0,op,"Kiefer LF: Project #1, Expansion #1 (KLG II); CA; Electricity"
+epa_lmop_landfill_projects,lmop:265:324-1,capacity_mw,,6.1,el,"Kiefer LF: Project #1, Expansion #1 (KLG II); CA"
+epa_lmop_landfill_projects,lmop:268:327-1,project,,1.0,op,"San Marcos LF: Project #1, Re-Start; CA; Electricity"
+epa_lmop_landfill_projects,lmop:268:327-1,capacity_mw,,1.6,el,"San Marcos LF: Project #1, Re-Start; CA"
+epa_lmop_landfill_projects,lmop:271:181024-0,project,,1.0,op,City of Santa Cruz SLF: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:271:181024-0,capacity_mw,,1.6,el,City of Santa Cruz SLF: Project #2; CA
+epa_lmop_landfill_projects,lmop:286:166995-0,project,,1.0,op,Sunshine Canyon Landfill: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:286:166995-0,capacity_mw,,23.0,el,Sunshine Canyon Landfill: Project #2; CA
+epa_lmop_landfill_projects,lmop:289:201712-0,project,,1.0,op,Tajiguas SLF: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:289:201712-0,capacity_mw,,2.86,el,Tajiguas SLF: Project #2; CA
+epa_lmop_landfill_projects,lmop:2:181062-0,project,,1.0,op,City of Decatur-Morgan County Regional MSW Landfill: Project #2; AL; Electricity
+epa_lmop_landfill_projects,lmop:2:181062-0,capacity_mw,,0.9,el,City of Decatur-Morgan County Regional MSW Landfill: Project #2; AL
+epa_lmop_landfill_projects,lmop:2:181062-1,project,,1.0,op,"City of Decatur-Morgan County Regional MSW Landfill: Project #2, Expansion #1; AL; Electricity"
+epa_lmop_landfill_projects,lmop:2:181062-1,capacity_mw,,0.9,el,"City of Decatur-Morgan County Regional MSW Landfill: Project #2, Expansion #1; AL"
+epa_lmop_landfill_projects,lmop:302:362-0,project,,1.0,op,Union Mine Disposal Site: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:302:362-0,capacity_mw,,0.21,el,Union Mine Disposal Site: Project #1; CA
+epa_lmop_landfill_projects,lmop:303:363-0,project,,1.0,op,University of California at Davis SLF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:303:363-0,capacity_mw,,0.6,el,University of California at Davis SLF: Project #1; CA
+epa_lmop_landfill_projects,lmop:309:369-0,project,,1.0,op,Vasco Road SLF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:309:369-0,capacity_mw,,0.0,el,Vasco Road SLF: Project #1; CA
+epa_lmop_landfill_projects,lmop:320:380-0,project,,1.0,op,West Contra Costa SLF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:320:380-0,capacity_mw,,0.0,el,West Contra Costa SLF: Project #1; CA
+epa_lmop_landfill_projects,lmop:320:380-1,project,,1.0,op,"West Contra Costa SLF: Project #1, Expansion #1; CA; Electricity"
+epa_lmop_landfill_projects,lmop:320:380-1,capacity_mw,,0.0,el,"West Contra Costa SLF: Project #1, Expansion #1; CA"
+epa_lmop_landfill_projects,lmop:327:387-0,project,,1.0,op,Yolo County Central LF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:327:387-0,capacity_mw,,2.4,el,Yolo County Central LF: Project #1; CA
+epa_lmop_landfill_projects,lmop:337:166991-0,project,,1.0,op,Mission Hills: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:337:166991-0,capacity_mw,,29.0,el,Mission Hills: Project #1; CA
+epa_lmop_landfill_projects,lmop:342:402-0,project,,1.0,op,Corona Disposal Site: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:342:402-0,capacity_mw,,0.0,el,Corona Disposal Site: Project #1; CA
+epa_lmop_landfill_projects,lmop:343:200901-0,project,,1.0,op,Toyon Canyon Landfill: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:343:200901-0,capacity_mw,,1.062,el,Toyon Canyon Landfill: Project #2; CA
+epa_lmop_landfill_projects,lmop:349:180957-0,project,,1.0,op,All Purpose Landfill: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:349:180957-0,capacity_mw,,0.75,el,All Purpose Landfill: Project #2; CA
+epa_lmop_landfill_projects,lmop:352:414-0,project,,1.0,op,"Puente Hills LF: Project #3, Steam Cycle Plant; CA; Electricity"
+epa_lmop_landfill_projects,lmop:352:414-0,capacity_mw,,50.0,el,"Puente Hills LF: Project #3, Steam Cycle Plant; CA"
+epa_lmop_landfill_projects,lmop:362:180914-0,project,,1.0,op,New Milford LF: Project #2; CT; Electricity
+epa_lmop_landfill_projects,lmop:362:180914-0,capacity_mw,,1.6,el,New Milford LF: Project #2; CT
+epa_lmop_landfill_projects,lmop:363:427-0,project,,1.0,op,East Windsor LF: Project #1; CT; Electricity
+epa_lmop_landfill_projects,lmop:363:427-0,capacity_mw,,3.2,el,East Windsor LF: Project #1; CT
+epa_lmop_landfill_projects,lmop:36:180209-0,project,,1.0,op,Acme LF: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:36:180209-0,capacity_mw,,0.0,el,Acme LF: Project #2; CA
+epa_lmop_landfill_projects,lmop:36:180234-0,project,,1.0,op,Acme LF: Project #3; CA; Electricity
+epa_lmop_landfill_projects,lmop:36:180234-0,capacity_mw,,0.28,el,Acme LF: Project #3; CA
+epa_lmop_landfill_projects,lmop:36:91-0,project,,1.0,op,Acme LF: Project #1; CA; Direct
+epa_lmop_landfill_projects,lmop:36:91-0,project,,1.0,direct,Acme LF: Project #1; CA
+epa_lmop_landfill_projects,lmop:380:444-2,project,,1.0,op,"Brevard County Central Disposal Facility: Project #1, De-Expansion #1 & #2; FL; Electricity"
+epa_lmop_landfill_projects,lmop:380:444-2,capacity_mw,,6.4,el,"Brevard County Central Disposal Facility: Project #1, De-Expansion #1 & #2; FL"
+epa_lmop_landfill_projects,lmop:397:462-0,project,,1.0,op,Monarch Hill Landfill: Project #1; FL; Electricity
+epa_lmop_landfill_projects,lmop:397:462-0,capacity_mw,,9.3,el,Monarch Hill Landfill: Project #1; FL
+epa_lmop_landfill_projects,lmop:398:463-0,project,,1.0,op,Zemel Road Landfill: Project #1; FL; Electricity
+epa_lmop_landfill_projects,lmop:398:463-0,capacity_mw,,3.0,el,Zemel Road Landfill: Project #1; FL
+epa_lmop_landfill_projects,lmop:39:180977-1,project,,1.0,op,"Altamont Landfill & Resource Recovery Facility: Project #3, De-Expansion #1; CA; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:39:180977-1,project,,1.0,rng,"Altamont Landfill & Resource Recovery Facility: Project #3, De-Expansion #1; CA"
+epa_lmop_landfill_projects,lmop:39:95-0,project,,1.0,op,Altamont Landfill & Resource Recovery Facility: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:39:95-0,capacity_mw,,6.2,el,Altamont Landfill & Resource Recovery Facility: Project #1; CA
+epa_lmop_landfill_projects,lmop:401:466-0,project,,1.0,op,Collier County Landfill: Project #1; FL; Electricity
+epa_lmop_landfill_projects,lmop:401:466-0,capacity_mw,,4.0,el,Collier County Landfill: Project #1; FL
+epa_lmop_landfill_projects,lmop:405:201756-0,project,,1.0,op,Trail Ridge Landfill Inc.: Project #2; FL; Direct
+epa_lmop_landfill_projects,lmop:405:201756-0,project,,1.0,direct,Trail Ridge Landfill Inc.: Project #2; FL
+epa_lmop_landfill_projects,lmop:405:470-0,project,,1.0,op,Trail Ridge Landfill Inc.: Project #1; FL; Electricity
+epa_lmop_landfill_projects,lmop:405:470-0,capacity_mw,,9.6,el,Trail Ridge Landfill Inc.: Project #1; FL
+epa_lmop_landfill_projects,lmop:406:180873-0,project,,1.0,op,Perdido LF: Project #2; FL; Electricity
+epa_lmop_landfill_projects,lmop:406:180873-0,capacity_mw,,3.2,el,Perdido LF: Project #2; FL
+epa_lmop_landfill_projects,lmop:408:201706-0,project,,1.0,op,Indian River County LF Class I: Project #2; FL; Direct
+epa_lmop_landfill_projects,lmop:408:201706-0,project,,1.0,direct,Indian River County LF Class I: Project #2; FL
+epa_lmop_landfill_projects,lmop:409:201559-0,project,,1.0,op,Springhill Regional Landfill: Project #2; FL; Direct
+epa_lmop_landfill_projects,lmop:409:201559-0,project,,1.0,direct,Springhill Regional Landfill: Project #2; FL
+epa_lmop_landfill_projects,lmop:409:474-0,project,,1.0,op,Springhill Regional Landfill: Project #1; FL; Electricity
+epa_lmop_landfill_projects,lmop:409:474-0,capacity_mw,,4.8,el,Springhill Regional Landfill: Project #1; FL
+epa_lmop_landfill_projects,lmop:414:180948-0,project,,1.0,op,Lena Road Class I Landfill: Project #1; FL; Direct
+epa_lmop_landfill_projects,lmop:414:180948-0,project,,1.0,direct,Lena Road Class I Landfill: Project #1; FL
+epa_lmop_landfill_projects,lmop:415:480-0,project,,1.0,op,Baseline Landfill: Project #1; FL; Electricity
+epa_lmop_landfill_projects,lmop:415:480-0,capacity_mw,,2.4,el,Baseline Landfill: Project #1; FL
+epa_lmop_landfill_projects,lmop:420:485-1,project,,1.0,op,"Orange County SLF: Project #1, Expansion #1; FL; Electricity"
+epa_lmop_landfill_projects,lmop:420:485-1,capacity_mw,,0.0,el,"Orange County SLF: Project #1, Expansion #1; FL"
+epa_lmop_landfill_projects,lmop:428:181096-1,project,,1.0,op,"St. Lucie County Baling and Recycling Facility: Project #2, De-Expansion #1; FL; Electricity"
+epa_lmop_landfill_projects,lmop:428:181096-1,capacity_mw,,1.6,el,"St. Lucie County Baling and Recycling Facility: Project #2, De-Expansion #1; FL"
+epa_lmop_landfill_projects,lmop:428:493-1,project,,1.0,op,"St. Lucie County Baling and Recycling Facility: Project #1, De-Expansion #1; FL; Direct"
+epa_lmop_landfill_projects,lmop:428:493-1,project,,1.0,direct,"St. Lucie County Baling and Recycling Facility: Project #1, De-Expansion #1; FL"
+epa_lmop_landfill_projects,lmop:431:496-1,project,,1.0,op,"Osceola Landfill: Project #1, De-Expansion #1; FL; Electricity"
+epa_lmop_landfill_projects,lmop:431:496-1,capacity_mw,,4.8,el,"Osceola Landfill: Project #1, De-Expansion #1; FL"
+epa_lmop_landfill_projects,lmop:433:498-0,project,,1.0,op,New River Regional LF: Project #1; FL; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:433:498-0,project,,1.0,rng,New River Regional LF: Project #1; FL
+epa_lmop_landfill_projects,lmop:444:509-0,project,,1.0,op,Superior Landfill & Recycling Center: Project #1; GA; Electricity
+epa_lmop_landfill_projects,lmop:444:509-0,capacity_mw,,6.4,el,Superior Landfill & Recycling Center: Project #1; GA
+epa_lmop_landfill_projects,lmop:445:510-0,project,,1.0,op,Athens-Clarke County Landfill: Project #1; GA; Electricity
+epa_lmop_landfill_projects,lmop:445:510-0,capacity_mw,,1.6,el,Athens-Clarke County Landfill: Project #1; GA
+epa_lmop_landfill_projects,lmop:446:511-0,project,,1.0,op,Clayton County SR 3 Lovejoy Landfill: Project #1; GA; Electricity
+epa_lmop_landfill_projects,lmop:446:511-0,capacity_mw,,2.0,el,Clayton County SR 3 Lovejoy Landfill: Project #1; GA
+epa_lmop_landfill_projects,lmop:448:513-0,project,,1.0,op,Seminole Road MSW Landfill: Project #1; GA; Electricity
+epa_lmop_landfill_projects,lmop:448:513-0,capacity_mw,,3.2,el,Seminole Road MSW Landfill: Project #1; GA
+epa_lmop_landfill_projects,lmop:449:514-0,project,,1.0,op,Hickory Ridge Landfill: Project #1; GA; Electricity
+epa_lmop_landfill_projects,lmop:449:514-0,capacity_mw,,0.0,el,Hickory Ridge Landfill: Project #1; GA
+epa_lmop_landfill_projects,lmop:450:515-0,project,,1.0,op,Dougherty County Fleming/Gaissert Road LF: Project #1; GA; Electricity
+epa_lmop_landfill_projects,lmop:450:515-0,capacity_mw,,1.9,el,Dougherty County Fleming/Gaissert Road LF: Project #1; GA
+epa_lmop_landfill_projects,lmop:454:519-0,project,,1.0,op,Richland Creek Road Landfill: Project #1; GA; Electricity
+epa_lmop_landfill_projects,lmop:454:519-0,capacity_mw,,10.88,el,Richland Creek Road Landfill: Project #1; GA
+epa_lmop_landfill_projects,lmop:457:522-0,project,,1.0,op,SR247 MSW Landfill: Project #1; GA; Electricity
+epa_lmop_landfill_projects,lmop:457:522-0,capacity_mw,,3.2,el,SR247 MSW Landfill: Project #1; GA
+epa_lmop_landfill_projects,lmop:458:523-0,project,,1.0,op,"Evergreen Landfill, Inc.: Project #1; GA; Electricity"
+epa_lmop_landfill_projects,lmop:458:523-0,capacity_mw,,4.8,el,"Evergreen Landfill, Inc.: Project #1; GA"
+epa_lmop_landfill_projects,lmop:461:526-2,project,,1.0,op,"WI Taylor County Disposal, LLC: Project #1, De-Expansion #1; GA; Electricity"
+epa_lmop_landfill_projects,lmop:461:526-2,capacity_mw,,8.0,el,"WI Taylor County Disposal, LLC: Project #1, De-Expansion #1; GA"
+epa_lmop_landfill_projects,lmop:462:527-0,project,,1.0,op,Old Dixie Highway MSW Landfill: Project #1; GA; Direct
+epa_lmop_landfill_projects,lmop:462:527-0,project,,1.0,direct,Old Dixie Highway MSW Landfill: Project #1; GA
+epa_lmop_landfill_projects,lmop:464:529-4,project,,1.0,op,"Macon Bibb Walker Road MSWL: Project #1, De-Expansion #2; GA; Direct"
+epa_lmop_landfill_projects,lmop:464:529-4,project,,1.0,direct,"Macon Bibb Walker Road MSWL: Project #1, De-Expansion #2; GA"
+epa_lmop_landfill_projects,lmop:467:532-0,project,,1.0,op,Live Oak LF: Project #1; GA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:467:532-0,project,,1.0,rng,Live Oak LF: Project #1; GA
+epa_lmop_landfill_projects,lmop:471:536-0,project,,1.0,op,Five Oaks RDF: Project #1; IL; Electricity
+epa_lmop_landfill_projects,lmop:471:536-0,capacity_mw,,3.2,el,Five Oaks RDF: Project #1; IL
+epa_lmop_landfill_projects,lmop:474:539-0,project,,1.0,op,CID Recycling and Disposal Facility: Project #1; IL; Electricity
+epa_lmop_landfill_projects,lmop:474:539-0,capacity_mw,,3.1,el,CID Recycling and Disposal Facility: Project #1; IL
+epa_lmop_landfill_projects,lmop:475:540-0,project,,1.0,op,Lake LF: Project #1; IL; Electricity
+epa_lmop_landfill_projects,lmop:475:540-0,capacity_mw,,9.3,el,Lake LF: Project #1; IL
+epa_lmop_landfill_projects,lmop:481:546-0,project,,1.0,op,Clinton Landfill Inc.: Project #1; IL; Electricity
+epa_lmop_landfill_projects,lmop:481:546-0,capacity_mw,,3.2,el,Clinton Landfill Inc.: Project #1; IL
+epa_lmop_landfill_projects,lmop:483:548-0,project,,1.0,op,Greene Valley RDF: Project #1; IL; Electricity
+epa_lmop_landfill_projects,lmop:483:548-0,capacity_mw,,9.9,el,Greene Valley RDF: Project #1; IL
+epa_lmop_landfill_projects,lmop:491:556-1,project,,1.0,op,"Settler's Hill Recycling & Disposal Facility: Project #1, Expansion #1; IL; Electricity"
+epa_lmop_landfill_projects,lmop:491:556-1,capacity_mw,,6.2,el,"Settler's Hill Recycling & Disposal Facility: Project #1, Expansion #1; IL"
+epa_lmop_landfill_projects,lmop:492:557-1,project,,1.0,op,"Woodland RDF: Project #1, Expansion #1; IL; Electricity"
+epa_lmop_landfill_projects,lmop:492:557-1,capacity_mw,,3.2,el,"Woodland RDF: Project #1, Expansion #1; IL"
+epa_lmop_landfill_projects,lmop:497:562-1,project,,1.0,op,"Livingston LF: Project #1, Re-Start; IL; Electricity"
+epa_lmop_landfill_projects,lmop:497:562-1,capacity_mw,,15.0,el,"Livingston LF: Project #1, Re-Start; IL"
+epa_lmop_landfill_projects,lmop:500:565-0,project,,1.0,op,ADS/McLean County LF #2: Project #1; IL; Direct
+epa_lmop_landfill_projects,lmop:500:565-0,project,,1.0,direct,ADS/McLean County LF #2: Project #1; IL
+epa_lmop_landfill_projects,lmop:507:572-0,project,,1.0,op,Rochelle Municipal #2: Project #1; IL; Electricity
+epa_lmop_landfill_projects,lmop:507:572-0,capacity_mw,,4.8,el,Rochelle Municipal #2: Project #1; IL
+epa_lmop_landfill_projects,lmop:516:200546-0,project,,1.0,op,Milam Recycling and Disposal Facility: Project #2; IL; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:516:200546-0,project,,1.0,rng,Milam Recycling and Disposal Facility: Project #2; IL
+epa_lmop_landfill_projects,lmop:518:583-0,project,,1.0,op,Tazewell RDF: Project #1; IL; Electricity
+epa_lmop_landfill_projects,lmop:518:583-0,capacity_mw,,1.6,el,Tazewell RDF: Project #1; IL
+epa_lmop_landfill_projects,lmop:518:583-1,project,,1.0,op,"Tazewell RDF: Project #1, Expansion #1; IL; Electricity"
+epa_lmop_landfill_projects,lmop:518:583-1,capacity_mw,,0.6,el,"Tazewell RDF: Project #1, Expansion #1; IL"
+epa_lmop_landfill_projects,lmop:521:586-2,project,,1.0,op,"Beecher Landfill: Project #1, Re-Start; IL; Electricity"
+epa_lmop_landfill_projects,lmop:521:586-2,capacity_mw,,3.18,el,"Beecher Landfill: Project #1, Re-Start; IL"
+epa_lmop_landfill_projects,lmop:522:587-0,project,,1.0,op,CDT LF: Project #1; IL; Electricity
+epa_lmop_landfill_projects,lmop:522:587-0,capacity_mw,,0.0,el,CDT LF: Project #1; IL
+epa_lmop_landfill_projects,lmop:529:596-0,project,,1.0,op,South Barrington Landfill: Project #1; IL; Electricity
+epa_lmop_landfill_projects,lmop:529:596-0,capacity_mw,,0.0,el,South Barrington Landfill: Project #1; IL
+epa_lmop_landfill_projects,lmop:532:599-0,project,,1.0,op,Blackfoot Landfill: Project #1; IN; Electricity
+epa_lmop_landfill_projects,lmop:532:599-0,capacity_mw,,3.2,el,Blackfoot Landfill: Project #1; IN
+epa_lmop_landfill_projects,lmop:536:603-0,project,,1.0,op,County Line LF: Project #1; IN; Electricity
+epa_lmop_landfill_projects,lmop:536:603-0,capacity_mw,,5.898,el,County Line LF: Project #1; IN
+epa_lmop_landfill_projects,lmop:536:603-1,project,,1.0,op,"County Line LF: Project #1, Expansion #1; IN; Electricity"
+epa_lmop_landfill_projects,lmop:536:603-1,capacity_mw,,1.6,el,"County Line LF: Project #1, Expansion #1; IN"
+epa_lmop_landfill_projects,lmop:540:181039-0,project,,1.0,op,Earthmovers LF: Project #2; IN; Electricity
+epa_lmop_landfill_projects,lmop:540:181039-0,capacity_mw,,4.8,el,Earthmovers LF: Project #2; IN
+epa_lmop_landfill_projects,lmop:542:609-0,project,,1.0,op,Elkhart County Landfill: Project #1; IN; Direct
+epa_lmop_landfill_projects,lmop:542:609-0,project,,1.0,direct,Elkhart County Landfill: Project #1; IN
+epa_lmop_landfill_projects,lmop:547:614-0,project,,1.0,op,Jay County LF: Project #1; IN; Electricity
+epa_lmop_landfill_projects,lmop:547:614-0,capacity_mw,,3.2,el,Jay County LF: Project #1; IN
+epa_lmop_landfill_projects,lmop:54:110-0,project,,1.0,op,Recology Hay Road LF: Project #1; CA; Electricity
+epa_lmop_landfill_projects,lmop:54:110-0,capacity_mw,,1.6,el,Recology Hay Road LF: Project #1; CA
+epa_lmop_landfill_projects,lmop:550:617-2,project,,1.0,op,"Deercroft RDF: Project #1, De-Expansion #1; IN; Electricity"
+epa_lmop_landfill_projects,lmop:550:617-2,capacity_mw,,4.0,el,"Deercroft RDF: Project #1, De-Expansion #1; IN"
+epa_lmop_landfill_projects,lmop:553:181090-0,project,,1.0,op,Munster LF: Project #2; IN; Electricity
+epa_lmop_landfill_projects,lmop:553:181090-0,capacity_mw,,0.0,el,Munster LF: Project #2; IN
+epa_lmop_landfill_projects,lmop:554:180202-0,project,,1.0,op,National Serv-All LF: Project #3; IN; Direct
+epa_lmop_landfill_projects,lmop:554:180202-0,project,,1.0,direct,National Serv-All LF: Project #3; IN
+epa_lmop_landfill_projects,lmop:554:200548-0,project,,1.0,op,National Serv-All LF: Project #4; IN; Electricity
+epa_lmop_landfill_projects,lmop:554:200548-0,capacity_mw,,6.4,el,National Serv-All LF: Project #4; IN
+epa_lmop_landfill_projects,lmop:556:625-0,project,,1.0,op,Oak Ridge RDF: Project #1; IN; Electricity
+epa_lmop_landfill_projects,lmop:556:625-0,capacity_mw,,3.2,el,Oak Ridge RDF: Project #1; IN
+epa_lmop_landfill_projects,lmop:559:628-0,project,,1.0,op,Prairie View RDF: Project #1; IN; Electricity
+epa_lmop_landfill_projects,lmop:559:628-0,capacity_mw,,3.2,el,Prairie View RDF: Project #1; IN
+epa_lmop_landfill_projects,lmop:559:628-1,project,,1.0,op,"Prairie View RDF: Project #1, Expansion #1; IN; Electricity"
+epa_lmop_landfill_projects,lmop:559:628-1,capacity_mw,,3.2,el,"Prairie View RDF: Project #1, Expansion #1; IN"
+epa_lmop_landfill_projects,lmop:560:200848-0,project,,1.0,op,Randolph Farms LF: Project #2; IN; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:560:200848-0,project,,1.0,rng,Randolph Farms LF: Project #2; IN
+epa_lmop_landfill_projects,lmop:562:631-0,project,,1.0,op,Medora SLF: Project #1; IN; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:562:631-0,project,,1.0,rng,Medora SLF: Project #1; IN
+epa_lmop_landfill_projects,lmop:567:201547-0,project,,1.0,op,Twin Bridges RDF: Project #2; IN; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:567:201547-0,project,,1.0,rng,Twin Bridges RDF: Project #2; IN
+epa_lmop_landfill_projects,lmop:567:637-0,project,,1.0,op,Twin Bridges RDF: Project #1; IN; Electricity
+epa_lmop_landfill_projects,lmop:567:637-0,capacity_mw,,3.2,el,Twin Bridges RDF: Project #1; IN
+epa_lmop_landfill_projects,lmop:567:637-1,project,,1.0,op,"Twin Bridges RDF: Project #1, Expansion #1; IN; Electricity"
+epa_lmop_landfill_projects,lmop:567:637-1,capacity_mw,,3.2,el,"Twin Bridges RDF: Project #1, Expansion #1; IN"
+epa_lmop_landfill_projects,lmop:567:637-2,project,,1.0,op,"Twin Bridges RDF: Project #1, Expansion #2; IN; Electricity"
+epa_lmop_landfill_projects,lmop:567:637-2,capacity_mw,,3.2,el,"Twin Bridges RDF: Project #1, Expansion #2; IN"
+epa_lmop_landfill_projects,lmop:567:637-3,project,,1.0,op,"Twin Bridges RDF: Project #1, Expansion #3; IN; Electricity"
+epa_lmop_landfill_projects,lmop:567:637-3,capacity_mw,,3.2,el,"Twin Bridges RDF: Project #1, Expansion #3; IN"
+epa_lmop_landfill_projects,lmop:614:684-0,project,,1.0,op,Black Hawk County SLF (Area E): Project #1; IA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:614:684-0,project,,1.0,rng,Black Hawk County SLF (Area E): Project #1; IA
+epa_lmop_landfill_projects,lmop:617:687-0,project,,1.0,op,Des Moines County Regional Sanitary Landfill: Project #1; IA; Direct
+epa_lmop_landfill_projects,lmop:617:687-0,project,,1.0,direct,Des Moines County Regional Sanitary Landfill: Project #1; IA
+epa_lmop_landfill_projects,lmop:619:689-0,project,,1.0,op,Dubuque Metropolitan SLF: Project #1; IA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:619:689-0,project,,1.0,rng,Dubuque Metropolitan SLF: Project #1; IA
+epa_lmop_landfill_projects,lmop:623:693-0,project,,1.0,op,Central Disposal Landfill: Project #1; IA; Electricity
+epa_lmop_landfill_projects,lmop:623:693-0,capacity_mw,,4.0,el,Central Disposal Landfill: Project #1; IA
+epa_lmop_landfill_projects,lmop:624:694-0,project,,1.0,op,Metro Park East Landfill: Project #1; IA; Electricity
+epa_lmop_landfill_projects,lmop:624:694-0,capacity_mw,,6.4,el,Metro Park East Landfill: Project #1; IA
+epa_lmop_landfill_projects,lmop:624:694-1,project,,1.0,op,"Metro Park East Landfill: Project #1, Expansion #1; IA; Electricity"
+epa_lmop_landfill_projects,lmop:624:694-1,capacity_mw,,4.8,el,"Metro Park East Landfill: Project #1, Expansion #1; IA"
+epa_lmop_landfill_projects,lmop:62:181105-0,project,,1.0,op,Frank R. Bowerman SLF: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:62:181105-0,capacity_mw,,23.1,el,Frank R. Bowerman SLF: Project #2; CA
+epa_lmop_landfill_projects,lmop:631:701-0,project,,1.0,op,Cedar Rapids Linn County Solid Waste Landfill #2: Project #1; IA; Electricity
+epa_lmop_landfill_projects,lmop:631:701-0,capacity_mw,,1.6,el,Cedar Rapids Linn County Solid Waste Landfill #2: Project #1; IA
+epa_lmop_landfill_projects,lmop:640:710-1,project,,1.0,op,"Johnson County LF: Project #1, Re-Start; KS; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:640:710-1,project,,1.0,rng,"Johnson County LF: Project #1, Re-Start; KS"
+epa_lmop_landfill_projects,lmop:645:715-0,project,,1.0,op,Allen County LF: Project #1; KS; Direct
+epa_lmop_landfill_projects,lmop:645:715-0,project,,1.0,direct,Allen County LF: Project #1; KS
+epa_lmop_landfill_projects,lmop:660:730-0,project,,1.0,op,Seward County Landfill: Project #1; KS; Direct
+epa_lmop_landfill_projects,lmop:660:730-0,project,,1.0,direct,Seward County Landfill: Project #1; KS
+epa_lmop_landfill_projects,lmop:664:734-0,project,,1.0,op,Hamm SLF: Project #1; KS; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:664:734-0,project,,1.0,rng,Hamm SLF: Project #1; KS
+epa_lmop_landfill_projects,lmop:667:737-0,project,,1.0,op,Rolling Meadows LF: Project #1; KS; Electricity
+epa_lmop_landfill_projects,lmop:667:737-0,capacity_mw,,5.6,el,Rolling Meadows LF: Project #1; KS
+epa_lmop_landfill_projects,lmop:668:738-0,project,,1.0,op,Oak Grove Landfill: Project #1; KS; Electricity
+epa_lmop_landfill_projects,lmop:668:738-0,capacity_mw,,1.6,el,Oak Grove Landfill: Project #1; KS
+epa_lmop_landfill_projects,lmop:668:738-1,project,,1.0,op,"Oak Grove Landfill: Project #1, Expansion #1; KS; Electricity"
+epa_lmop_landfill_projects,lmop:668:738-1,capacity_mw,,1.953,el,"Oak Grove Landfill: Project #1, Expansion #1; KS"
+epa_lmop_landfill_projects,lmop:669:739-0,project,,1.0,op,Bavarian Trucking Company LF: Project #1; KY; Electricity
+epa_lmop_landfill_projects,lmop:669:739-0,capacity_mw,,3.2,el,Bavarian Trucking Company LF: Project #1; KY
+epa_lmop_landfill_projects,lmop:669:739-1,project,,1.0,op,"Bavarian Trucking Company LF: Project #1, Expansion #1; KY; Electricity"
+epa_lmop_landfill_projects,lmop:669:739-1,capacity_mw,,1.6,el,"Bavarian Trucking Company LF: Project #1, Expansion #1; KY"
+epa_lmop_landfill_projects,lmop:672:742-0,project,,1.0,op,Green Valley Landfill: Project #1; KY; Electricity
+epa_lmop_landfill_projects,lmop:672:742-0,capacity_mw,,2.4,el,Green Valley Landfill: Project #1; KY
+epa_lmop_landfill_projects,lmop:674:744-0,project,,1.0,op,Blue Ridge RDF: Project #1; KY; Electricity
+epa_lmop_landfill_projects,lmop:674:744-0,capacity_mw,,1.6,el,Blue Ridge RDF: Project #1; KY
+epa_lmop_landfill_projects,lmop:675:745-0,project,,1.0,op,Benson Valley LF: Project #1; KY; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:675:745-0,project,,1.0,rng,Benson Valley LF: Project #1; KY
+epa_lmop_landfill_projects,lmop:680:750-0,project,,1.0,op,Glasgow Regional Landfill: Project #1; KY; Electricity
+epa_lmop_landfill_projects,lmop:680:750-0,capacity_mw,,1.0,el,Glasgow Regional Landfill: Project #1; KY
+epa_lmop_landfill_projects,lmop:681:200966-0,project,,1.0,op,Outer Loop RDF: Project #2; KY; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:681:200966-0,project,,1.0,rng,Outer Loop RDF: Project #2; KY
+epa_lmop_landfill_projects,lmop:682:752-0,project,,1.0,op,Rumpke/Pendleton County LF: Project #1; KY; Electricity
+epa_lmop_landfill_projects,lmop:682:752-0,capacity_mw,,3.2,el,Rumpke/Pendleton County LF: Project #1; KY
+epa_lmop_landfill_projects,lmop:685:755-0,project,,1.0,op,Morehead Landfill Inc.: Project #1; KY; Electricity
+epa_lmop_landfill_projects,lmop:685:755-0,capacity_mw,,1.4,el,Morehead Landfill Inc.: Project #1; KY
+epa_lmop_landfill_projects,lmop:695:765-0,project,,1.0,op,Hardin County Landfill: Project #1; KY; Electricity
+epa_lmop_landfill_projects,lmop:695:765-0,capacity_mw,,2.4,el,Hardin County Landfill: Project #1; KY
+epa_lmop_landfill_projects,lmop:700:200852-0,project,,1.0,op,Woolworth Road Landfill: Project #3; LA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:700:200852-0,project,,1.0,rng,Woolworth Road Landfill: Project #3; LA
+epa_lmop_landfill_projects,lmop:706:776-0,project,,1.0,op,White Oaks Landfill: Project #1; LA; Direct
+epa_lmop_landfill_projects,lmop:706:776-0,project,,1.0,direct,White Oaks Landfill: Project #1; LA
+epa_lmop_landfill_projects,lmop:712:782-0,project,,1.0,op,Jefferson Davis Parish Landfill: Project #1; LA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:712:782-0,project,,1.0,rng,Jefferson Davis Parish Landfill: Project #1; LA
+epa_lmop_landfill_projects,lmop:714:784-0,project,,1.0,op,St. Landry Parish LF: Project #1; LA; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:714:784-0,project,,1.0,rng,St. Landry Parish LF: Project #1; LA
+epa_lmop_landfill_projects,lmop:714:784-1,project,,1.0,op,"St. Landry Parish LF: Project #1, Expansion #1; LA; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:714:784-1,project,,1.0,rng,"St. Landry Parish LF: Project #1, Expansion #1; LA"
+epa_lmop_landfill_projects,lmop:725:180379-2,project,,1.0,op,"Jefferson Parish SLF: Combination Project, Expansion #2; LA; Renewable Natural Gas"
+epa_lmop_landfill_projects,lmop:725:180379-2,project,,1.0,rng,"Jefferson Parish SLF: Combination Project, Expansion #2; LA"
+epa_lmop_landfill_projects,lmop:72:128-0,project,,1.0,op,BKK Landfill-Phases I & II: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:72:128-0,capacity_mw,,6.8,el,BKK Landfill-Phases I & II: Project #2; CA
+epa_lmop_landfill_projects,lmop:72:180224-1,project,,1.0,op,"BKK Landfill-Phases I & II: Project #1, Replacement; CA; Electricity"
+epa_lmop_landfill_projects,lmop:72:180224-1,capacity_mw,,4.9,el,"BKK Landfill-Phases I & II: Project #1, Replacement; CA"
+epa_lmop_landfill_projects,lmop:730:800-0,project,,1.0,op,EBR Parish North Landfill: Project #1; LA; Direct
+epa_lmop_landfill_projects,lmop:730:800-0,project,,1.0,direct,EBR Parish North Landfill: Project #1; LA
+epa_lmop_landfill_projects,lmop:734:804-0,project,,1.0,op,Alpha Ridge SLF: Project #1; MD; Electricity
+epa_lmop_landfill_projects,lmop:734:804-0,capacity_mw,,1.059,el,Alpha Ridge SLF: Project #1; MD
+epa_lmop_landfill_projects,lmop:745:815-1,project,,1.0,op,"Eastern Sanitary Landfill Solid Waste Management Facility (ESL): Project #1, Re-Start; MD; Electricity"
+epa_lmop_landfill_projects,lmop:745:815-1,capacity_mw,,4.0,el,"Eastern Sanitary Landfill Solid Waste Management Facility (ESL): Project #1, Re-Start; MD"
+epa_lmop_landfill_projects,lmop:753:823-0,project,,1.0,op,Midshore I - Regional Solid Waste Facility: Project #2; MD; Electricity
+epa_lmop_landfill_projects,lmop:753:823-0,capacity_mw,,0.006,el,Midshore I - Regional Solid Waste Facility: Project #2; MD
+epa_lmop_landfill_projects,lmop:754:824-0,project,,1.0,op,Millersville SLF: Project #1; MD; Electricity
+epa_lmop_landfill_projects,lmop:754:824-0,capacity_mw,,3.2,el,Millersville SLF: Project #1; MD
+epa_lmop_landfill_projects,lmop:756:826-0,project,,1.0,op,Newland Park SLF: Project #1; MD; Electricity
+epa_lmop_landfill_projects,lmop:756:826-0,capacity_mw,,3.15,el,Newland Park SLF: Project #1; MD
+epa_lmop_landfill_projects,lmop:763:833-0,project,,1.0,op,Quarantine Road SLF: Project #1; MD; Electricity
+epa_lmop_landfill_projects,lmop:763:833-0,capacity_mw,,4.0,el,Quarantine Road SLF: Project #1; MD
+epa_lmop_landfill_projects,lmop:768:838-0,project,,1.0,op,Sandy Hill SLF: Project #1; MD; Direct
+epa_lmop_landfill_projects,lmop:768:838-0,project,,1.0,direct,Sandy Hill SLF: Project #1; MD
+epa_lmop_landfill_projects,lmop:775:845-0,project,,1.0,op,Chicopee Landfill (WMI): Project #1 & Expansion #1; MA; Electricity
+epa_lmop_landfill_projects,lmop:775:845-0,capacity_mw,,5.7,el,Chicopee Landfill (WMI): Project #1 & Expansion #1; MA
+epa_lmop_landfill_projects,lmop:779:849-0,project,,1.0,op,"Granby SLF: Project #1 & Expansions #1, 2, 3; MA; Electricity"
+epa_lmop_landfill_projects,lmop:779:849-0,capacity_mw,,3.2,el,"Granby SLF: Project #1 & Expansions #1, 2, 3; MA"
+epa_lmop_landfill_projects,lmop:785:180226-0,project,,1.0,op,Plainville LF: Project #2; MA; Electricity
+epa_lmop_landfill_projects,lmop:785:180226-0,capacity_mw,,5.6,el,Plainville LF: Project #2; MA
+epa_lmop_landfill_projects,lmop:786:856-0,project,,1.0,op,Taunton SLF: Project #1; MA; Electricity
+epa_lmop_landfill_projects,lmop:786:856-0,capacity_mw,,1.9,el,Taunton SLF: Project #1; MA
+epa_lmop_landfill_projects,lmop:786:856-1,project,,1.0,op,"Taunton SLF: Project #1, Expansion #1; MA; Electricity"
+epa_lmop_landfill_projects,lmop:786:856-1,capacity_mw,,1.9,el,"Taunton SLF: Project #1, Expansion #1; MA"
+epa_lmop_landfill_projects,lmop:787:180847-0,project,,1.0,op,Fitchburg-Westminster LF: Project #2; MA; Electricity
+epa_lmop_landfill_projects,lmop:787:180847-0,capacity_mw,,3.2,el,Fitchburg-Westminster LF: Project #2; MA
+epa_lmop_landfill_projects,lmop:787:180847-1,project,,1.0,op,"Fitchburg-Westminster LF: Project #2, Expansion #1; MA; Electricity"
+epa_lmop_landfill_projects,lmop:787:180847-1,capacity_mw,,1.6,el,"Fitchburg-Westminster LF: Project #2, Expansion #1; MA"
+epa_lmop_landfill_projects,lmop:788:858-0,project,,1.0,op,Crapo Hill LF: Project #1; MA; Electricity
+epa_lmop_landfill_projects,lmop:788:858-0,capacity_mw,,3.3,el,Crapo Hill LF: Project #1; MA
+epa_lmop_landfill_projects,lmop:813:883-0,project,,1.0,op,Clay County SLF: Project #1; MN; Direct
+epa_lmop_landfill_projects,lmop:813:883-0,project,,1.0,direct,Clay County SLF: Project #1; MN
+epa_lmop_landfill_projects,lmop:814:884-0,project,,1.0,op,Crow Wing County SLF: Project #1; MN; Direct
+epa_lmop_landfill_projects,lmop:814:884-0,project,,1.0,direct,Crow Wing County SLF: Project #1; MN
+epa_lmop_landfill_projects,lmop:815:885-0,project,,1.0,op,East Central SLF (ECSWC): Project #1; MN; Electricity
+epa_lmop_landfill_projects,lmop:815:885-0,capacity_mw,,1.6,el,East Central SLF (ECSWC): Project #1; MN
+epa_lmop_landfill_projects,lmop:820:201433-0,project,,1.0,op,Pine Bend Landfill: Project #2; MN; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:820:201433-0,project,,1.0,rng,Pine Bend Landfill: Project #2; MN
+epa_lmop_landfill_projects,lmop:827:897-0,project,,1.0,op,Black Oak Landfill: Project #1; MO; Electricity
+epa_lmop_landfill_projects,lmop:827:897-0,capacity_mw,,3.9,el,Black Oak Landfill: Project #1; MO
+epa_lmop_landfill_projects,lmop:830:900-0,project,,1.0,op,Columbia SLF: Project #1; MO; Electricity
+epa_lmop_landfill_projects,lmop:830:900-0,capacity_mw,,3.0,el,Columbia SLF: Project #1; MO
+epa_lmop_landfill_projects,lmop:830:900-1,project,,1.0,op,"Columbia SLF: Project #1, Expansion #1 (CHP); MO; Electricity"
+epa_lmop_landfill_projects,lmop:830:900-1,capacity_mw,,0.0,el,"Columbia SLF: Project #1, Expansion #1 (CHP); MO"
+epa_lmop_landfill_projects,lmop:832:166964-0,project,,1.0,op,Champ Landfill: Project #1; MO; Direct
+epa_lmop_landfill_projects,lmop:832:166964-0,project,,1.0,direct,Champ Landfill: Project #1; MO
+epa_lmop_landfill_projects,lmop:832:166964-1,project,,1.0,op,"Champ Landfill: Project #1, Expansion #1; MO; Direct"
+epa_lmop_landfill_projects,lmop:832:166964-1,project,,1.0,direct,"Champ Landfill: Project #1, Expansion #1; MO"
+epa_lmop_landfill_projects,lmop:832:180973-0,project,,1.0,op,Champ Landfill: Project #4; MO; Electricity
+epa_lmop_landfill_projects,lmop:832:180973-0,capacity_mw,,13.8,el,Champ Landfill: Project #4; MO
+epa_lmop_landfill_projects,lmop:832:180973-1,project,,1.0,op,"Champ Landfill: Project #4, Expansion #1; MO; Electricity"
+epa_lmop_landfill_projects,lmop:832:180973-1,capacity_mw,,0.0,el,"Champ Landfill: Project #4, Expansion #1; MO"
+epa_lmop_landfill_projects,lmop:832:902-0,project,,1.0,op,Champ Landfill: Project #3; MO; Direct
+epa_lmop_landfill_projects,lmop:832:902-0,project,,1.0,direct,Champ Landfill: Project #3; MO
+epa_lmop_landfill_projects,lmop:835:905-0,project,,1.0,op,Jefferson City Sanitary Landfill: Project #1; MO; Electricity
+epa_lmop_landfill_projects,lmop:835:905-0,capacity_mw,,3.2,el,Jefferson City Sanitary Landfill: Project #1; MO
+epa_lmop_landfill_projects,lmop:83:166996-0,project,,1.0,op,Buena Vista Drive SLF: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:83:166996-0,capacity_mw,,3.18,el,Buena Vista Drive SLF: Project #2; CA
+epa_lmop_landfill_projects,lmop:846:916-0,project,,1.0,op,Springfield Sanitary Landfill: Project #1; MO; Electricity
+epa_lmop_landfill_projects,lmop:846:916-0,capacity_mw,,3.2,el,Springfield Sanitary Landfill: Project #1; MO
+epa_lmop_landfill_projects,lmop:847:917-0,project,,1.0,op,St. Joseph City SLF: Project #1; MO; Electricity
+epa_lmop_landfill_projects,lmop:847:917-0,capacity_mw,,1.6,el,St. Joseph City SLF: Project #1; MO
+epa_lmop_landfill_projects,lmop:84:180858-0,project,,1.0,op,Burbank LF Site No. 3: Project #3; CA; Electricity
+epa_lmop_landfill_projects,lmop:84:180858-0,capacity_mw,,0.55,el,Burbank LF Site No. 3: Project #3; CA
+epa_lmop_landfill_projects,lmop:863:933-0,project,,1.0,op,Fulton SLF: Project #1; MO; Electricity
+epa_lmop_landfill_projects,lmop:863:933-0,capacity_mw,,0.0,el,Fulton SLF: Project #1; MO
+epa_lmop_landfill_projects,lmop:87:180901-0,project,,1.0,op,Calabasas SLF: Project #2; CA; Electricity
+epa_lmop_landfill_projects,lmop:87:180901-0,capacity_mw,,13.8,el,Calabasas SLF: Project #2; CA
+epa_lmop_landfill_projects,lmop:890:960-0,project,,1.0,op,Eagle Ridge Sanitary Landfill: Project #1; MO; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:890:960-0,project,,1.0,rng,Eagle Ridge Sanitary Landfill: Project #1; MO
+epa_lmop_landfill_projects,lmop:929:180438-0,project,,1.0,op,Rumble Landfill #2: Project #2; MO; Direct
+epa_lmop_landfill_projects,lmop:929:180438-0,project,,1.0,direct,Rumble Landfill #2: Project #2; MO
+epa_lmop_landfill_projects,lmop:929:999-0,project,,1.0,op,Rumble Landfill #2: Project #1; MO; Direct
+epa_lmop_landfill_projects,lmop:929:999-0,project,,1.0,direct,Rumble Landfill #2: Project #1; MO
+epa_lmop_landfill_projects,lmop:930:1000-0,project,,1.0,op,Apex Regional LF: Project #1; NV; Electricity
+epa_lmop_landfill_projects,lmop:930:1000-0,capacity_mw,,12.0,el,Apex Regional LF: Project #1; NV
+epa_lmop_landfill_projects,lmop:931:1001-0,project,,1.0,op,Lockwood Regional LF: Project #1; NV; Electricity
+epa_lmop_landfill_projects,lmop:931:1001-0,capacity_mw,,3.2,el,Lockwood Regional LF: Project #1; NV
+epa_lmop_landfill_projects,lmop:940:167008-1,project,,1.0,op,"Burlington County SLF: Project #2, Expansion #1; NJ; Electricity"
+epa_lmop_landfill_projects,lmop:940:167008-1,capacity_mw,,0.25,el,"Burlington County SLF: Project #2, Expansion #1; NJ"
+epa_lmop_landfill_projects,lmop:940:180439-0,project,,1.0,op,Burlington County SLF: Project #1; NJ; Direct
+epa_lmop_landfill_projects,lmop:940:180439-0,project,,1.0,direct,Burlington County SLF: Project #1; NJ
+epa_lmop_landfill_projects,lmop:941:1012-0,project,,1.0,op,Cape May County MUA Secure Landfill: Project #1; NJ; Direct
+epa_lmop_landfill_projects,lmop:941:1012-0,project,,1.0,direct,Cape May County MUA Secure Landfill: Project #1; NJ
+epa_lmop_landfill_projects,lmop:941:180779-2,project,,1.0,op,"Cape May County MUA Secure Landfill: Project #2, Expansion #2; NJ; Electricity"
+epa_lmop_landfill_projects,lmop:941:180779-2,capacity_mw,,2.13,el,"Cape May County MUA Secure Landfill: Project #2, Expansion #2; NJ"
+epa_lmop_landfill_projects,lmop:942:1013-0,project,,1.0,op,Cumberland County SWC: Project #1; NJ; Electricity
+epa_lmop_landfill_projects,lmop:942:1013-0,capacity_mw,,4.8,el,Cumberland County SWC: Project #1; NJ
+epa_lmop_landfill_projects,lmop:942:1013-1,project,,1.0,op,"Cumberland County SWC: Project #1, Expansion #1; NJ; Electricity"
+epa_lmop_landfill_projects,lmop:942:1013-1,capacity_mw,,0.0,el,"Cumberland County SWC: Project #1, Expansion #1; NJ"
+epa_lmop_landfill_projects,lmop:945:1016-0,project,,1.0,op,Middlesex County LF: Combination Project; NJ; Electricity
+epa_lmop_landfill_projects,lmop:945:1016-0,capacity_mw,,22.5,el,Middlesex County LF: Combination Project; NJ
+epa_lmop_landfill_projects,lmop:948:180976-0,project,,1.0,op,Salem County SLF: Project #2; NJ; Direct
+epa_lmop_landfill_projects,lmop:948:180976-0,project,,1.0,direct,Salem County SLF: Project #2; NJ
+epa_lmop_landfill_projects,lmop:951:1022-0,project,,1.0,op,Ocean County LF: Project #1; NJ; Electricity
+epa_lmop_landfill_projects,lmop:951:1022-0,capacity_mw,,4.8,el,Ocean County LF: Project #1; NJ
+epa_lmop_landfill_projects,lmop:951:1022-1,project,,1.0,op,"Ocean County LF: Project #1, Expansion #1; NJ; Electricity"
+epa_lmop_landfill_projects,lmop:951:1022-1,capacity_mw,,9.6,el,"Ocean County LF: Project #1, Expansion #1; NJ"
+epa_lmop_landfill_projects,lmop:952:1023-1,project,,1.0,op,"Pennsauken SLF: Project #1, De-Expansion #1; NJ; Electricity"
+epa_lmop_landfill_projects,lmop:952:1023-1,capacity_mw,,1.85,el,"Pennsauken SLF: Project #1, De-Expansion #1; NJ"
+epa_lmop_landfill_projects,lmop:972:1043-0,project,,1.0,op,High Acres LF and Recycling Center: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:972:1043-0,capacity_mw,,3.2,el,High Acres LF and Recycling Center: Project #1; NY
+epa_lmop_landfill_projects,lmop:972:1043-1,project,,1.0,op,"High Acres LF and Recycling Center: Project #1, Expansion #1; NY; Electricity"
+epa_lmop_landfill_projects,lmop:972:1043-1,capacity_mw,,6.4,el,"High Acres LF and Recycling Center: Project #1, Expansion #1; NY"
+epa_lmop_landfill_projects,lmop:980:1052-1,project,,1.0,op,"Brookhaven LF: Project #1, De-Expansion #1; NY; Electricity"
+epa_lmop_landfill_projects,lmop:980:1052-1,capacity_mw,,0.0,el,"Brookhaven LF: Project #1, De-Expansion #1; NY"
+epa_lmop_landfill_projects,lmop:981:1053-0,project,,1.0,op,Seneca Meadows SWMF: Project #1 and Expansion #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:981:1053-0,capacity_mw,,4.0,el,Seneca Meadows SWMF: Project #1 and Expansion #1; NY
+epa_lmop_landfill_projects,lmop:981:1053-1,project,,1.0,op,"Seneca Meadows SWMF: Project #1, Expansion #2; NY; Electricity"
+epa_lmop_landfill_projects,lmop:981:1053-1,capacity_mw,,1.6,el,"Seneca Meadows SWMF: Project #1, Expansion #2; NY"
+epa_lmop_landfill_projects,lmop:981:1053-2,project,,1.0,op,"Seneca Meadows SWMF: Project #1, Expansion #3; NY; Electricity"
+epa_lmop_landfill_projects,lmop:981:1053-2,capacity_mw,,5.6,el,"Seneca Meadows SWMF: Project #1, Expansion #3; NY"
+epa_lmop_landfill_projects,lmop:981:1053-3,project,,1.0,op,"Seneca Meadows SWMF: Project #1, Expansion #4; NY; Electricity"
+epa_lmop_landfill_projects,lmop:981:1053-3,capacity_mw,,6.4,el,"Seneca Meadows SWMF: Project #1, Expansion #4; NY"
+epa_lmop_landfill_projects,lmop:981:181144-0,project,,1.0,op,Seneca Meadows SWMF: Project #2; NY; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:981:181144-0,project,,1.0,rng,Seneca Meadows SWMF: Project #2; NY
+epa_lmop_landfill_projects,lmop:982:201492-0,project,,1.0,op,New Bath Landfill: Project #2; NY; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:982:201492-0,project,,1.0,rng,New Bath Landfill: Project #2; NY
+epa_lmop_landfill_projects,lmop:984:1056-0,project,,1.0,op,Fulton County LF: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:984:1056-0,capacity_mw,,3.2,el,Fulton County LF: Project #1; NY
+epa_lmop_landfill_projects,lmop:985:1057-0,project,,1.0,op,Albany Landfill: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:985:1057-0,capacity_mw,,1.9,el,Albany Landfill: Project #1; NY
+epa_lmop_landfill_projects,lmop:985:1057-1,project,,1.0,op,"Albany Landfill: Project #1, Expansion #1; NY; Electricity"
+epa_lmop_landfill_projects,lmop:985:1057-1,capacity_mw,,0.95,el,"Albany Landfill: Project #1, Expansion #1; NY"
+epa_lmop_landfill_projects,lmop:985:1057-2,project,,1.0,op,"Albany Landfill: Project #1, Expansion #2; NY; Electricity"
+epa_lmop_landfill_projects,lmop:985:1057-2,capacity_mw,,3.2,el,"Albany Landfill: Project #1, Expansion #2; NY"
+epa_lmop_landfill_projects,lmop:987:1059-0,project,,1.0,op,Chaffee LF: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:987:1059-0,capacity_mw,,4.8,el,Chaffee LF: Project #1; NY
+epa_lmop_landfill_projects,lmop:987:1059-1,project,,1.0,op,"Chaffee LF: Project #1, Expansion #1; NY; Electricity"
+epa_lmop_landfill_projects,lmop:987:1059-1,capacity_mw,,1.6,el,"Chaffee LF: Project #1, Expansion #1; NY"
+epa_lmop_landfill_projects,lmop:988:1060-0,project,,1.0,op,Town of Colonie SLF: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:988:1060-0,capacity_mw,,6.4,el,Town of Colonie SLF: Project #1; NY
+epa_lmop_landfill_projects,lmop:989:1061-0,project,,1.0,op,DANC Solid Waste Management Facility: Project #1 & Expansion #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:989:1061-0,capacity_mw,,6.4,el,DANC Solid Waste Management Facility: Project #1 & Expansion #1; NY
+epa_lmop_landfill_projects,lmop:990:201322-0,project,,1.0,op,Chautauqua County Landfill: Project #3; NY; Renewable Natural Gas
+epa_lmop_landfill_projects,lmop:990:201322-0,project,,1.0,rng,Chautauqua County Landfill: Project #3; NY
+epa_lmop_landfill_projects,lmop:992:1064-0,project,,1.0,op,Mill Seat LF: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:992:1064-0,capacity_mw,,4.8,el,Mill Seat LF: Project #1; NY
+epa_lmop_landfill_projects,lmop:992:1064-1,project,,1.0,op,"Mill Seat LF: Project #1, Expansion #1; NY; Electricity"
+epa_lmop_landfill_projects,lmop:992:1064-1,capacity_mw,,1.6,el,"Mill Seat LF: Project #1, Expansion #1; NY"
+epa_lmop_landfill_projects,lmop:993:1065-2,project,,1.0,op,"Modern Landfill Inc: Project #1, De-Expansion #1; NY; Electricity"
+epa_lmop_landfill_projects,lmop:993:1065-2,capacity_mw,,4.8,el,"Modern Landfill Inc: Project #1, De-Expansion #1; NY"
+epa_lmop_landfill_projects,lmop:993:1065-3,project,,1.0,op,"Modern Landfill Inc: Project #1, De-Expansion #2; NY; Electricity"
+epa_lmop_landfill_projects,lmop:993:1065-3,capacity_mw,,5.6,el,"Modern Landfill Inc: Project #1, De-Expansion #2; NY"
+epa_lmop_landfill_projects,lmop:996:1068-2,project,,1.0,op,"Broome County Landfill: Project #1, Expansion #2; NY; Electricity"
+epa_lmop_landfill_projects,lmop:996:1068-2,capacity_mw,,0.8,el,"Broome County Landfill: Project #1, Expansion #2; NY"
+epa_lmop_landfill_projects,lmop:996:1068-3,project,,1.0,op,"Broome County Landfill: Project #1, Expansion #3; NY; Electricity"
+epa_lmop_landfill_projects,lmop:996:1068-3,capacity_mw,,0.8,el,"Broome County Landfill: Project #1, Expansion #3; NY"
+epa_lmop_landfill_projects,lmop:996:1068-4,project,,1.0,op,"Broome County Landfill: Project #1, Expansion #4; NY; Electricity"
+epa_lmop_landfill_projects,lmop:996:1068-4,capacity_mw,,0.8,el,"Broome County Landfill: Project #1, Expansion #4; NY"
+epa_lmop_landfill_projects,lmop:996:1068-5,project,,1.0,op,"Broome County Landfill: Project #1, Expansion #5; NY; Electricity"
+epa_lmop_landfill_projects,lmop:996:1068-5,capacity_mw,,1.6,el,"Broome County Landfill: Project #1, Expansion #5; NY"
+epa_lmop_landfill_projects,lmop:999:1071-0,project,,1.0,op,Clinton County Regional Landfill: Project #1; NY; Electricity
+epa_lmop_landfill_projects,lmop:999:1071-0,capacity_mw,,6.4,el,Clinton County Regional Landfill: Project #1; NY

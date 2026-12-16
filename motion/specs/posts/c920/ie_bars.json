@@ -1,0 +1,110 @@
+{
+ "id": "ie_bars",
+ "kind": "bars",
+ "title": "The share of each country's electricity used by data centres in 2024: Ireland 21%, the next 5%",
+ "titleLines": 3,
+ "source": "Source: Eurostat (isoc_env_ict_nrg; nrg_cb_e) via ERW (eurostat_data_centre_electricity_annual, eurostat_electricity_consumption_annual). Data centres' electricity over the country's final consumption of electricity. The eight largest of the 27 European countries that report it for 2024.",
+ "rows": [
+  {
+   "label": "Ireland",
+   "value": 21.171,
+   "display": "21.2%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Ireland"
+  },
+  {
+   "label": "Netherlands",
+   "value": 4.682,
+   "display": "4.7%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Netherlands"
+  },
+  {
+   "label": "Germany",
+   "value": 4.207,
+   "display": "4.2%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Germany"
+  },
+  {
+   "label": "Finland",
+   "value": 3.061,
+   "display": "3.1%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Finland"
+  },
+  {
+   "label": "Sweden",
+   "value": 2.118,
+   "display": "2.1%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Sweden"
+  },
+  {
+   "label": "Belgium",
+   "value": 1.987,
+   "display": "2.0%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Belgium"
+  },
+  {
+   "label": "Norway",
+   "value": 1.572,
+   "display": "1.6%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Norway"
+  },
+  {
+   "label": "France",
+   "value": 1.064,
+   "display": "1.1%",
+   "tone": "ink",
+   "tick": true,
+   "name": "France"
+  }
+ ],
+ "yMax": 25,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "%",
+  "series": 0,
+  "words": "of the country's electricity,\nused by data centres, 2024:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q356",
+  "share_pct_2024": {
+   "IE": 21.1714,
+   "NL": 4.6815,
+   "DE": 4.2071,
+   "FI": 3.0606,
+   "SE": 2.1175,
+   "BE": 1.9871,
+   "NO": 1.5716,
+   "FR": 1.0639
+  }
+ },
+ "frames": 300
+}

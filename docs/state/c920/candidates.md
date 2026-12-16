@@ -1153,3 +1153,600 @@ The questions are in `questions_r.md`, committed before any table was opened for
 - **Failed the panel:** q306 (homes with gas were a smaller share of homes in 2024 than in 2014, so "not leaving" misleads), q320 (the ratio), q301 and q319 (no reader stopped).
 - **For everyone if Samuel wants it, no film:** q315 (the US against Russia in gas).
 - **Not sent to the panel:** q302 and q312 (for the trade), q303 (by the day), q304 (three summers), q307, q308, q311, q313, q314, q316 and q317 (kept for Samuel or the trade).
+
+## Part S: the 20 answers (q321 to q340)
+
+The questions are in `questions_s.md`, committed before any table was opened for them. Route 1 is `answers/build_s.py` (its body `runs/c920/body_s.py`); its `read()` refuses any table whose ERW verdict in `docs/licenses.md` is not public. Route 2 is `count_csv_s.py`, which recounted 87 figures with the csv module alone; 0 differ. The panel's round is `docs/reviews/yearend-2026-12-15/round_y17.md`.
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y17) |
+|---|---|---|---|---|---|---|---|---|---|
+| q321 | the biggest jump of 2026: Sunday 28 to Monday 29 June, +10.4%, 4.0 times the average day-to-day change | y | part | part | n | y | n | no: a Sunday to a Monday, the week as much as the weather | |
+| q322 | last winter's busiest day (27 January 2026, 14.50 million MWh) ranks 2 of 7 winters; winter 2025's 15.15 | y | part | part | n | y | y | no: for the trade | |
+| q323 | the sun never beat coal across the lower 48 on a whole day held (151 of 2026's days, 285 of 2025's); its best day 73% | part | part | y | n | y | n | no: for the trade; days held only, big solar farms only | |
+| q324 | Americans used 20.74 million barrels a day of oil and other liquids in 2025, 0.3% under 2005, the most since 1973 | y | part | y | y | y | y | yes | T4: for the trade (every professional, three pass-ons); the liquids include feedstock gas liquids (true): gasoline 4.2% under its 2018 peak |
+| q325 | December's asphalt 56% under August's, 2017 to 2025 | y | y | n | y | y | y | yes | T7: dead (no reader stopped) |
+| q326 | 2.4 of a customer's 4.5 hours without power in 2025 (53%) fell on major event days; Nebraska 84% | y | part | part | y | y | y | yes | T6: dead (no reader stopped) |
+| q327 | a customer lost power 1.3 times in 2025; Hawaii 3.5, West Virginia 3.1; DC 0.3 | y | y | part | y | y | part | yes | T12: dead; one year is luck (true: Hawaii 1.2 to 1.9 from 2015 to 2020, 3.5 to 4.4 from 2023) |
+| q328 | a co-op customer was without power 5.8 hours in 2025, an investor-owned utility's 4.4; on ordinary days longer in every year 2015 to 2025 | y | y | y | y | y | y | yes | T3: **survives R0, R4 3 of 3, all nine stopped**; density (all nine): the tables hold none; Michigan one storm (true): mended |
+| q329 | at least 1,449 companies sold power to homes in 2025; 65 of those held served under 1,000 homes | part | part | y | n | y | n | no: a floor, EIA's imputed small utilities not held | |
+| q330 | homes of Douglas County PUD (WA) bought 27.6 MWh each in 2025, Bear Valley (CA) 3.6 | y | y | part | y | y | n | yes | T11: dead: vacation cabins and electric heat (every reader who stopped); the tables cannot explain the extremes |
+| q331 | factories bought 0.4% more power January to September 2026; Oregon +30% | part | part | y | n | y | y | no: which buyers are new is not held | |
+| q332 | refused in part: the pipelines' own gas is not held apart; fields, plants, pipelines and vehicles together 3.39 Tcf in 2025, 10.1% of the total | part | n | n | n | part | n | no: refused in part | |
+| q333 | summer burned 74% of winter's gas in 2025, 69% in 2010; the most 80% in 2023 | y | part | part | n | y | n | no: kept for Samuel | |
+| q334 | France got 67% of its power from nuclear in 2024; the US 18%, rank 18 of 31 | y | part | n | n | y | n | no: told widely | |
+| q335 | the US used 20.5 million barrels a day in 2024, 1.25 times China's; 3.0 times in 2005 | y | y | y | n | y | n | yes | T8: dead (no reader stopped) |
+| q336 | China's power use grew 4,284 million MWh from 2015 to 2024, 15 times the US's growth | y | part | part | n | y | n | no: told widely | |
+| q337 | homes paid 18.19 cents a kWh January to September 2026, +6.1% on 2025; fourth-largest rise of those months since 2002; 48 of 49 states | y | y | y | y | y | y | yes | T10: **survives R0, R4 3 of 3, all nine stopped, six pass-ons**; nine months, inflation, the states (true): mended |
+| q338 | 27 GW of 1,428 GW stood idle in October 2026 (1.9%): standby 8.9, out of service 17.7 | y | part | y | n | y | n | no: for the trade | |
+| q339 | the home price rose from December to January in only 8 of 25 years | y | y | y | y | part | y | yes | T1: dead: revenue per kWh is not a tariff (four professionals, true); "the middle year" (every outsider) |
+| q340 | a weekend day used 6.9% less than a weekday in 2019, 5.8% in 2025, 5.0% in 2024: not steady | y | y | y | y | part | n | no: the gap is not steady from year to year | |
+
+## The findings kept from Part S: two, filmed, and one for the trade
+
+**S1. What American homes pay for a kilowatt-hour rose 6.1% in 2026, and in 48 of the 49 states held (q337, mended on the months, inflation and the states).**
+- **Finding:** From January to September 2026 American homes paid 18.19 cents a kWh, 6.1% more than in the same months of 2025 (17.14). Set like with like, January to September against January to September, it is the fourth-largest rise since 2002, after 2006 (+11.3%), 2022 (+9.9%) and 2023 (+7.0%); in dollars of each year. The price rose in 48 of the 49 states held: Ohio +12.7%, DC +16.4%, Hawaii +15.6%; Connecticut the only fall (-9.2%); the middle state +6.9%.
+- **The one number:** +6.1%.
+- **Why now:** the turn of the year and the first winter bills.
+- **Source line:** "Source: EIA (Form EIA-861M) via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Homes, January to September, each month weighted by its sales. Dollars of each year, not adjusted for inflation."
+- **Be careful about:**
+  - Nine months: rank only against the same nine months of other years (five readers named it).
+  - Not adjusted for inflation: no table of the warehouse holds a price index (all six professionals). Lead with percent, not cents.
+  - The price is revenue over sales, every charge included, not a tariff.
+  - Colorado and New Mexico lack a month and are grey.
+- **Readers:** round Y17, T10: survived R0 (the twelfth of the chain) and R4 3 of 3; all nine readers stopped; six pass-ons, the most of any candidate ("to our utilities team, as context for affordability backlash and rate-case risk", I d1; "to coworkers in the break room", O d2).
+- **Stills and films:** `price_run` (each year, January to September, cents) and `price_map` (each state's change); `price_level_map` (stills only: each state's cents, January to September 2026).
+- **The map.** Measures proposed: (1) each state's change, percent; (2) the same in cents; (3) each state's price in 2026. Measures 1 and 3 are drawn.
+
+**S2. On ordinary days a co-op customer is without power longer than an investor-owned utility's customer, every year from 2015 to 2025 (q328, mended).**
+- **Finding:** With the major event days left out, a co-op customer was without power for longer than an investor-owned utility's customer in every year from 2015 to 2025: 2.3 to 3.1 hours a year against 1.9 to 2.2 (2.7 against 2.1 in 2025). With the storms counted, the order changes: co-op customers had fewer hours in 2019, 2020 and 2024 (2024: 11.5 against 12.0). In 2025, on ordinary days, co-op customers had the longer hours in 22 of the 37 states with both.
+- **The one number:** 11 years of 11.
+- **Why now:** winter storms, and the co-ops' annual meetings.
+- **Source line:** "Source: EIA (Form EIA-861, reliability) via ERW (eia861_utility_reliability). SAIDI (IEEE 1366): a customer's hours without power in a year, each utility weighted by its customers. Ordinary days: major event days left out."
+- **Be careful about:**
+  - Density: co-ops serve the country with long lines (all nine readers). The tables hold no line length or customer density; the post makes no claim that ownership causes it.
+  - Hours a customer (SAIDI), not the time to restore one outage: "were without power for", never "waited" (E d3).
+  - Michigan's 40.8 hours in 2025 were 36.4 hours of major event days: left out.
+  - Only utilities that report IEEE figures; all customers, not homes alone.
+- **Readers:** round Y17, T3: survived R0 (the thirteenth of the chain) and R4 3 of 3; all nine readers stopped; no pass-ons.
+- **Stills and films:** `coopout_run` (both lines, ordinary days, 2015 to 2025, the 2024 storms in the end words) and `coopout_map` (each state, ordinary days, 2025); `coopout_storm_map` (stills only: with the storms, 25 of 37).
+- **The map.** Measures proposed: (1) co-op minus investor-owned hours, ordinary days; (2) the same with the storms; (3) the ratio. Measures 1 and 2 are drawn.
+
+**S3 (for the trade). The country's oil use near its record (q324).** Oil and other liquids 20.74 million barrels a day in 2025, 0.3% under 2005 (20.80); January to July 2026 level with 2025. Every professional stopped, three pass-ons. **Be careful about:** the liquids include gas liquids used as chemical feedstock and biofuels (1,253 thousand barrels a day in 2024, 270 in 2005); motor gasoline peaked in 2018 (9,329) and was 4.2% under it in 2025 (8,935). Lead with both.
+
+**Dead in Part S.**
+- **Failed the panel:** q339 (revenue per kWh is not a tariff), q330 (the extremes cannot be explained from the tables), q327 (one year), q325, q326 and q335 (no reader stopped).
+- **Not sent to the panel:** q322, q323 and q338 (for the trade), q321 (the week), q329 (a floor), q331 (which buyers), q332 (refused in part), q333, q334, q336 and q340 (kept for Samuel or the trade).
+
+## Part T: the 20 answers (q341 to q360)
+
+The questions are in `questions_t.md`, committed before any table was opened for them. Route 1 is `answers/build_t.py` (its body `runs/c920/body_t.py`); its `read()` refuses any table whose ERW verdict in `docs/licenses.md` is not public. Route 2 is `count_csv_t.py`, which recounted 59 figures with the csv module alone; 0 differ. The panel's round is `docs/reviews/yearend-2026-12-15/round_y18.md`.
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y18) |
+|---|---|---|---|---|---|---|---|---|---|
+| q341 | Hoover Dam made 2.94 million MWh in 2024, 22% less than in 2014; Lake Mead 144 feet lower than in 2000 | y | part | part | n | y | part | yes | T8: dead (no engineer stopped); power from 2014, the lake from 2000 (true) |
+| q342 | Norway's reservoirs 69.3% full in week 42 of 2026, against 82.8% in the middle year; rank 5 of 32 from the lowest | part | n | part | n | y | y | no: for the trade | |
+| q343 | Oklahoma's earthquakes 2,764 in 2015, 28 in 2025; Texas's 17 in 2010, 456 in 2022, 255 in 2025 | y | y | y | part | y | part | yes | T4: **survives R0, R4 3 of 3, all nine stopped**; why (all nine): the tables say where, not why; Texas 2026 up again (checked) |
+| q344 | 19 winter weather reports of 50,000 customers or more in winter 2025, 28 in winter 2021 | y | part | n | part | part | y | no: reports, not storms; winter 2026 not complete | |
+| q345 | CO2 at Mauna Loa 425.6 ppm in September 2026, 74.8 more than in September 1990 | y | y | n | part | y | part | yes | T6: dead (no reader stopped) |
+| q346 | 2.25 million homes (1.8%) heated mainly with wood in 2020 | y | y | part | y | y | y | yes | T7: dead (outsiders only); a main-fuel count cannot say "for show" (true) |
+| q347 | refused: no table counts homes by air conditioning | | | | | | | no: refused | |
+| q348 | 18.4 million homes on time-based programs in 2025; 16.4 million (11.3%) on a price that changes, rebates apart | y | y | y | y | y | y | yes | T12: **survives R0, R4 3 of 3, all nine stopped, five pass-ons**; Maryland's and Delaware's are rebates (true): mended |
+| q349 | utilities spent $3.46 billion on homes' efficiency in 2025, $24 a home account; New Jersey $106 | y | y | part | n | y | n | no: for Samuel | |
+| q350 | permits 2016 to 2025 against homes' sales growth: rank correlation 0.69; Utah 27 new homes for every 100 | part | part | part | n | n | n | no: for the trade | |
+| q351 | 7.2% of the uranium US reactor owners bought in 2025 was of US origin; 19.3% in 2004 | y | part | y | n | y | n | no: for the trade | |
+| q352 | 551 rigs in February 2026, 69% fewer than in February 2014; crude 13.7 million barrels a day, 68% more | y | part | part | n | y | n | yes | T3: dead (no reader stopped) |
+| q353 | 473 coal mines produced coal in 2025, 1,287 in 2010 (2008 not held) | y | part | n | n | y | part | yes | T11: dead (no reader stopped) |
+| q354 | refused: pellet tonnage not held | | | | | | | no: refused | |
+| q355 | James H Miller Jr (Alabama) put out 16.4 million tons of CO2 in 2023, the most of 1,091 plants; refused in part (a city's cars) | y | n | part | n | y | n | no: refused in part; 2023 the newest | |
+| q356 | Ireland's data centres used 21.2% of its electricity in 2024, 83% as much as its homes; 10.5% in 2020 | y | y | y | part | y | y | yes | T1: **survives R0, R4 3 of 3, all nine stopped**; "now" on 2024, few countries report (true): mended |
+| q357 | refused: European homes' prices not held | | | | | | | no: refused | |
+| q358 | 15 of 215 economies under half with electricity, 52 in 2000; 14 in Africa south of the Sahara | y | part | part | n | y | n | no: economies, not people | |
+| q359 | Alabama's pumps sold 671 gallons of gasoline per resident in 2025, the US 414, DC 148 | y | y | part | y | y | y | yes | T10: dead (no investor stopped); through traffic and taxes (true, said in the post) |
+| q360 | 176 of 415 agencies ran battery buses in 2025, 94 thousand MWh; refused in part (a gallon's energy) | part | n | n | n | part | n | no: refused in part | |
+
+## The findings kept from Part T: three, for films
+
+**T1 (kept). In 2024 Ireland's data centres used 21% of its electricity, 83% as much as all its homes (q356, mended).**
+- **Finding:** In 2024, the newest year Eurostat gives, Ireland's data centres used 6.97 million MWh, 21.2% of the electricity the country used (final consumption), up from 10.5% in 2020, and 83% as much as all of Ireland's homes together (8.37 million). Of the 27 European countries that report it for 2024, the next is the Netherlands at 4.7%, then Germany at 4.2%.
+- **The one number:** 21%.
+- **Why now:** the year's AI and data-centre build; Europe's first counts of it.
+- **Source line:** "Source: Eurostat (isoc_env_ict_nrg; nrg_cb_e) via ERW (eurostat_data_centre_electricity_annual, eurostat_electricity_consumption_annual). Data centres' electricity over the country's final consumption of electricity."
+- **Be careful about:**
+  - 2024 is the newest year: "in 2024", never "now" (I d1, I d2, E d2).
+  - 27 countries report it for 2024, 5 for 2020 (I d2, E d1, E d2): name the count.
+  - Eurostat counts data centres by their industry code; a centre inside another firm may be counted with that firm.
+  - Ireland, not the US: the warehouse's AI lens abroad.
+- **Readers:** round Y18, T1: survived R0 (the fourteenth of the chain) and R4 3 of 3; all nine stopped; three pass-ons, all investors ("to our European data centre and grid deal team", I d1).
+- **Stills and films:** `ie_run` (Ireland's share each year, 2020 to 2024) and `ie_bars` (the eight largest shares of 2024).
+
+**T2 (kept). One American home in nine is on an electricity price that changes with the time of day (q348, mended).**
+- **Finding:** In 2025, 16.4 million American homes, 11.3% of the country's 144.8 million home accounts, were at utilities whose programs include a price that changes with the time of day or on peak days (time of use, real-time, variable or critical peak pricing), against 4.4 million (3.4%) in 2015. Colorado 58%, Missouri 53%, California 49%, Michigan 39%, Arizona 38%, Oklahoma 33%; under 1% in 21 states. Another 2.0 million homes were in peak-time rebates only, which pay a credit and leave the price unchanged: nearly all of Maryland's 69% and Delaware's 55%.
+- **The one number:** one in nine (11.3%).
+- **Why now:** new year's rates.
+- **Source line:** "Source: EIA (Form EIA-861, dynamic pricing; Form EIA-861M) via ERW (eia861_dynamic_pricing, eia_retail_sales_monthly). Homes enrolled at utilities whose programs include time-of-use, real-time, variable or critical peak pricing, over the year's home accounts. Peak-time rebates alone left out."
+- **Be careful about:**
+  - Rebates are not a price that changes (I d1, I d3, E d1, E d2, E d3): left out and said apart.
+  - "With the time of day", not "by the hour": most are time-of-use blocks (E d2).
+  - A utility reports one enrolment with its kinds marked: "at utilities whose programs include". 1.6 million homes are at utilities marking time of use, critical peak and a rebate together.
+  - Whether these homes pay more or less is not held (every outsider asked).
+- **Readers:** round Y18, T12: survived R0 (the sixteenth) and R4 3 of 3; all nine stopped; five pass-ons ("to our team on distributed energy and virtual power plant deals", I d3; "to a rate-design colleague, with a caveat about what is being counted", E d1).
+- **Stills and films:** `tprice_run` (the share each year, 2015 to 2025) and `tprice_map` (each state, 2025); `tprice_rebate_map` (stills only: rebates counted).
+- **The map.** Measures proposed: (1) each state's share on a price that changes; (2) the same with rebates counted; (3) the change since 2015, in points. Measures 1 and 2 are drawn.
+
+**T3 (kept). Oklahoma's earthquakes almost stopped; Texas's rose, and in 2026 rose again (q343, mended).**
+- **Finding:** Earthquakes of magnitude 2.5 or more located in Oklahoma: 2,764 in 2015, 28 in 2025. In Texas: 17 in 2010, 456 in 2022, 255 in 2025, and 232 from 1 January to 22 October 2026 against 206 by the same day of 2025. New Mexico: 12 in 2015, 301 in 2025. 220 of Texas's 255 in 2025 were west of longitude 100 W, the most around Toyah (65) and Mentone (30). Magnitude 3 or more alone: Texas 67 in 2010 to 2014, 530 in 2021 to 2025.
+- **The one number:** 2,764 to 28.
+- **Why now:** the year's count, and Texas up again in 2026.
+- **Source line:** "Source: USGS (ComCat) via ERW (usgs_comcat_earthquakes_south_central). Earthquakes of magnitude 2.5 or more, by the state the catalog's place names. The catalog does not say why."
+- **Be careful about:**
+  - Why: every reader asked, and the tables do not say. Samuel may name a cause in his own words or leave it out.
+  - Texas fell from 2022 to 2025 (I d1, E d1, E d2, E d3): said, with 2026 to date.
+  - Small quakes and a newer network (E d2): magnitude 3 or more given beside.
+- **Readers:** round Y18, T4: survived R0 (the fifteenth) and R4 3 of 3; all nine stopped; two pass-ons ("to the colleague looking at Permian produced-water and disposal assets", I d3).
+- **Stills and films:** `quake_run` (Oklahoma and Texas each year, 2010 to 2025) and `quake_bars` (2015 against 2025, the three states).
+
+**Dead in Part T.**
+- **Failed the panel:** q341 (the baselines), q346 ("for show"), q359 (no investor), q345, q352 and q353 (no reader stopped).
+- **Not sent to the panel:** q342, q350 and q351 (for the trade), q344 (reports, not storms), q349 (for Samuel), q358 (economies, not people), q347, q354 and q357 (refused), q355 and q360 (refused in part).
+
+## Part U: the 20 answers (q361 to q380)
+
+**The questions and the two routes.**
+- The questions are in `questions_u.md`, committed before any table was opened for them.
+- Route 1 is `answers/build_u.py`, with its body in `runs/c920/body_u.py`. Its `read()` refuses any table whose ERW verdict in `docs/licenses.md` is not public.
+- Route 2 is `count_csv_u.py`. It now recounts 68 figures with the csv module alone, and 0 differ.
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y19.md`.
+
+**Two of the answers sent to the panel were wrong, and the readers found both.**
+- **q379:** coal's share in 2012 is 44%, not 22%. The total row was summed with the fuels.
+- **q374:** the change in home solar prices is 24% to 46% less over 11 states, not 38% to 69%. The filter took non-residential rows.
+- **Why the recount missed them:** route 2 had copied route 1's denominator for q379, and had recounted only California for q374. Both are now mended (`da6a19495`, `48b893f58`), and route 2 recounts every state for q374.
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y19) |
+|---|---|---|---|---|---|---|---|---|---|
+| q361 | December's sunlight 66% under June's at the eight stations held (California and Texas); darkest at Redding | y | y | n | n | y | y | no: eight stations in two states | |
+| q362 | 27 billion-dollar disasters in 2024, 3.3 a year in the 1980s; 2025 refused (NOAA retired the count) | y | part | part | n | y | n | yes | T12: dead (R4 3 of 3 on outsiders; no professional stopped, no pass-on; exposure not answerable) |
+| q363 | 21 winter-storm declarations in 2026 (to 17 October), 3 in 2025 | y | n | part | n | y | y | yes | T4: dead (R4 2 of 3; 17 of the 21 are one January storm, true) |
+| q364 | 4.5 million acres in fires of 1,000 acres or more found in 2025, 10.3 million in 2020 | y | n | part | n | y | part | no: for Samuel | |
+| q365 | the El Nino zone +2.16 C in July to September 2026, the most of 77 such seasons; 1997 next at 1.79 | y | part | y | n | y | y | yes | T1: **trade**: every engineer stopped, four pass-ons; "the Pacific" and "this time of year" (true): mended |
+| q366 | 5 Atlantic hurricanes in 2025 of 13 named storms; the US part refused | y | n | n | n | y | n | no: refused in part | |
+| q367 | 523 inspection findings at nuclear plants in 2024, 894 in 2014 | part | n | part | n | y | n | no: for the trade | |
+| q368 | 41 companies and designs in talks with the NRC; 11 high temperature gas, 9 microreactors | part | n | part | n | y | part | no: for the trade | |
+| q369 | gas wells 483,326 in 2020, -1% on 2010; dry gas +59%; gas a well +60% (upper bound) | part | n | part | n | n | n | no: ends in 2020 | |
+| q370 | $13.7 billion from federal land and offshore in 2025; 2026 to August $16.6 billion, bonuses $5.0 billion | part | n | part | n | y | part | no: for the trade | |
+| q371 | 1,042 offshore incidents in 2024, 503 in 2018; 2010 and 2025 not held | part | n | n | n | y | n | no: refused in part; reported, not occurred | |
+| q372 | 77,839 turbines; Texas 19,943 (26%) | y | n | n | n | y | n | no: folded into q373 | |
+| q373 | a 2025 turbine 174 meters to the tip, 115 in 2005; the Statue refused | y | part | n | n | y | n | yes | T7: dead (no reader stopped) |
+| q374 | home solar 41% less a watt in 2023 than 2010, the middle of 11 states (batch said "about half, 38% to 69%": wrong, mended) | y | y | part | y | y | n | yes | T11: dead (one outsider stopped; the range was ours and wrong) |
+| q375 | 11.5 million homes in demand response in 2025, one in 13; 5.0 GW cut at the peak | y | part | part | y | part | part | no: for Samuel | |
+| q376 | 61% of home meters smart in 2019 (the newest by kind), 39% in 2013 | part | n | n | n | y | n | no: ends in 2019 | |
+| q377 | $10.1 billion in home energy tax credits, tax year 2023; 2.6 million and 1.5 million claims | y | y | part | y | y | part | yes | T10: **kept: R4 3 of 3, every outsider stopped, three pass-ons (all outsiders)**; can they still be claimed? (not held: for Samuel's ruling) |
+| q378 | January to September 2026 against 2025: oil +25%, Europe's gas +35%, coal +22%, US gas +2%; all below 2022 | part | n | part | n | n | part | yes | T6: dead (one outsider "cannot say"; "American gas" read as gasoline) |
+| q379 | the UK's power stations burned no coal in 2025; coal 44% of the fuel in 2012 (batch said 22%: wrong, mended) | y | n | part | n | y | n | yes | T3: dead (no reader stopped; four named the 22%) |
+| q380 | Germany 51% wind and sun, January to September 2026; the US 21% | y | part | part | n | y | n | yes | T8: dead (one investor stopped) |
+
+## The findings kept from Part U: two, for films
+
+**U1 (kept). Americans claimed $10 billion in home energy tax credits in tax year 2023 (q377, mended).**
+- **Finding:** In tax year 2023, the newest the IRS has published:
+  - 2,612,610 returns claimed the home improvement credit, $2.32 billion, about $890 each;
+  - 1,518,210 returns claimed the clean energy credit, $7.79 billion, about $5,100 each;
+  - together $10.1 billion, against $5.0 billion in 2021 and $2.2 billion in 2015, in dollars of each year.
+  - For each home electricity account: $72 in the US; Hawaii $210, California $152, Nevada $144; North Dakota $17.
+  - Home improvement claims per 100 homes: New Hampshire 3.1, Massachusetts 3.1, Rhode Island 3.1; Hawaii 0.8.
+- **The one number:** $10.1 billion.
+- **Why now:** tax season.
+- **Source line:** "Source: IRS (Statistics of Income, Historic Table 2) via ERW (irs_soi_energy_credits_annual). The residential energy credits claimed on individual returns, dollars of each tax year; for 2023 the home improvement credit and the clean energy credit together. 2023 is the newest year the IRS has published."
+- **Be careful about:**
+  - **For Samuel's ruling: whether the credits can still be claimed.** Four readers said both ended after 2025 (I d1, I d2, I d3, E d3). The tables hold no law and cannot say. Every outsider's pass-on was "ask whether we qualify", so the post must say what holds now, or it misleads.
+  - A return may claim both credits, so the claims are not summed.
+  - What was bought is not in the table. Name the two credits, not the goods.
+  - The amounts are in dollars of each year; the rules changed in 2022 and 2023 (E d2, E d3), so the rise mixes policy and demand.
+  - Home accounts stand in for homes in the map.
+- **Readers:** round Y19, T10: R4 3 of 3; every outsider stopped; three pass-ons, all outsiders ("to my husband, to ask whether we could claim it", O d3). Two engineers stopped and no investor did.
+- **Stills and films:**
+  - `tcred_run`: the US total each tax year, 2015 to 2023.
+  - `tcred_map`: dollars for each home, each state, 2023.
+  - `tcred_hi_map`: stills only, home improvement claims per 100 homes.
+- **The map.** Measures proposed:
+  1. both credits' dollars over home accounts;
+  2. home improvement claims per 100 homes;
+  3. clean energy claims per 100 homes.
+  
+  Measures 1 and 2 are drawn. Measure 3 follows measure 1: the sunny states lead both.
+
+**U2 (kept, for the trade). This summer the El Nino zone of the Pacific ran warmer than in any July to September since 1950 (q365, mended).**
+- **Finding:** From July to September 2026, the sea in the El Nino zone of the Pacific (Nino 3.4) ran 2.16 C above normal. That is the most of the 77 such seasons since the index began in 1950. The next were 1997 at 1.79 and 2015 at 1.73. Last winter (December to February) it was -0.39. The highest of any season held is +2.59, November to January 2015-16.
+- **The one number:** +2.16 C.
+- **Why now:** the winter outlook, for heating demand and gas.
+- **Source line:** "Source: NOAA (Climate Prediction Center, Oceanic Nino Index) via ERW (noaa_cpc_oni_monthly). The sea's warmth in the El Nino zone of the Pacific (Nino 3.4) against normal, July to September each year, degrees C. +0.5 or more is El Nino."
+- **Be careful about:**
+  - The El Nino zone, not "the Pacific" (all six professionals).
+  - July to September is the newest season held: "this summer", never "now" (all three outsiders, I d2, E d2, E d3).
+  - Since the index began in 1950, not "since records began" (E d2).
+  - The tables do not hold what an El Nino winter does to US weather or demand. The readers' "mild northern winter" is their own.
+  - CPC revises recent seasons.
+- **Readers:** round Y19, T1: every engineer and two investors stopped; one outsider stopped. Four pass-ons, all to gas and power desks ("to the load forecasting and gas desk people, as a mild-winter signal", E d1).
+- **Stills and films:**
+  - `nino_run`: each July to September, 1950 to 2026, with the El Nino line at +0.5.
+  - `nino_bars`: the eight warmest.
+
+**Dead in Part U.**
+- **Failed the panel:**
+  - q362: familiar, with no pass-on.
+  - q363: one storm.
+  - q374 and q379: the figures sent were wrong, and they are now mended.
+  - q378, q380 and q373.
+- **Not sent to the panel:**
+  - q361: eight stations.
+  - q364 and q375: for Samuel.
+  - q367, q368 and q370: for the trade.
+  - q369 and q376: they end in 2020 and 2019.
+  - q366 and q371: refused in part.
+  - q372: folded into q373.
+
+## Part V: the 20 answers (q381 to q400)
+
+**The questions and the two routes.**
+- The questions are in `questions_v.md`, committed before any table was opened for them.
+- **Route 2 was written first** (`count_csv_v.py`, committed before route 1's code), from the questions, as round Y19 asked: every unit of a headline counted, its own denominators, no total row summed. It now recounts 97 figures with the csv module alone, and 0 differ.
+- Route 1 is `answers/build_v.py`, with its body in `runs/c920/body_v.py`. Every answer is given; nine are refused in part by name (q383 the country's share, q385 days of burn, q389 a year's output, q390 per square foot, q392 data centres alone, q394 per car, q395 roads, q397 lithium, q398 a state's area).
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y20.md`. Every figure of its batch was checked against `answersV.json` before it was sent (53 checks, 0 differ).
+
+**One phrase sent to the panel was ours and wrong.** T1's "the strongest of all" dropped "since 2006": the index reached its top on 27 days of the record, March 1989 among them. Two engineers named it. A smaller slip, found while writing the specs: q386's "3.6 times" counted 1977's own production; from 1978 it is 3.5. Since round Y20 every superlative is checked against the whole table and carries the table's years.
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y20) |
+|---|---|---|---|---|---|---|---|---|---|
+| q381 | 13 days of strong storms from the sun in 2024, the most since 2005; 8 in 2025, 7 in 2026 to 22 October | y | n | part | n | y | part | yes | T1: dead (engineers and outsiders stopped, no pass-on; "strongest of all" ours and wrong) |
+| q382 | in the Weather Service's storm records, heat 4,051 deaths 2015 to 2025, cold 896; last winter 105, last summer 229 | y | part | y | y | y | y | yes | T4: **survives R0**, three outsiders' pass-ons; held for Samuel's ruling (the records undercount cold, say all six professionals; not held) |
+| q383 | 19 of 48 states half or more in drought on 20 October 2026, 17 a year before; the country's share refused | y | n | part | n | y | part | no: newest map October; refused in part | |
+| q384 | Britain's grid served 18% less on Christmas Day 2025 than on an early-December day | y | y | part | y | y | y | no: for Samuel, a dated post for 25 December | |
+| q385 | 109 million tons of coal at the power plants at the end of July 2026, +15% on 2021; days refused | part | n | n | n | y | part | no: refused in part | |
+| q386 | proved oil reserves 10.7 years of production at the end of 2021, 11.1 in 1977, never under 9 or over 15 | y | part | y | n | y | part | yes | T3: **survives R0, R4 3 of 3, five pass-ons** (investors and outsiders); "the newest count" is 2021 (true): for Samuel's ruling |
+| q387 | proved gas reserves 16.6 years at the end of 2021, the most of any year held | y | n | part | n | y | n | no: folded into q386 | |
+| q388 | 130 refineries in 2026, 301 in 1982; the same crude capacity, 2.4 times the size | y | n | part | n | y | n | yes | T6: dead (two engineers stopped) |
+| q389 | 437 landfill gas projects making electricity, 1,737 MW; output refused | part | n | n | n | y | n | no: for the trade | |
+| q390 | a mall building 655 MWh of electricity in 2018, about 60 homes; per square foot refused | part | y | part | n | y | n | yes | T7: dead (no floor area: every professional) |
+| q391 | 140 GW of new large-load requests in ERCOT, 1.5 times its highest hour since 2015; 8.9 GW approved, 3.7 GW drawn at once | part | n | y | n | part | y | yes | T8: **trade**: every professional stopped, six pass-ons, every outsider "cannot say" |
+| q392 | about 630 thousand jobs in data processing and hosting in 2023, 433 thousand in 2012; the industry is wider than data centres | part | n | part | y | y | part | no: for the trade | |
+| q393 | California's carbon allowance $32.88 a ton (November 2026), $10.09 at the first auction in 2012 | part | n | part | n | y | part | no: for the trade | |
+| q394 | 970 thousand public charging points in 30 European countries in 2024, 4.2 times the US's ports; the Netherlands 77% of the US | y | part | part | n | y | n | yes | T11: dead (points against ports: every reader) |
+| q395 | 186 thousand miles of lines at 220 kV and up; 31 thousand at 500 kV or more; roads refused | part | n | n | n | y | n | no: for the trade | |
+| q396 | the average hydropower plant's first unit came online in 1962; 202 since 2000, 1.1% of the capacity | y | n | part | n | y | n | yes | T12: dead (two engineers stopped, one pass-on) |
+| q397 | all natural graphite and manganese from abroad, cobalt 79%, nickel 41%; lithium withheld | part | n | part | n | y | part | no: for the trade; refused in part | |
+| q398 | about 1,100 square miles inside the outlines of 6,611 solar farms; a state's area refused | y | part | part | n | y | n | no: for Samuel | |
+| q399 | Ontario 48% nuclear in 2025, 60% in 2020; gas 7% to 20% | y | n | part | n | y | n | no: for Samuel | |
+| q400 | Scotland 72% renewable in 2025, England 49%; Scotland's wind 110% of what Scotland used | y | n | part | n | y | n | yes | T10: dead (annual totals: every professional; no pass-on) |
+
+## The findings kept from Part V: two, for films after a ruling and for the trade
+
+**V1 (kept, for Samuel's ruling before any film). America has had "about ten years of oil left" for more than four decades (q386, mended).**
+- **Finding:** At the end of 2021, the newest year the ERW holds, America's proved oil reserves were 10.7 years of that year's production. At the end of 1977 they were 11.1 years, and in none of the 45 years held were they fewer than 9 (1986) or more than 15 (the most, 14.5, in 2011). From 1978 to 2021 the country pumped 111.4 billion barrels, 3.5 times the 31.8 billion it held in proved reserves at the end of 1977, and still held 41.2 billion at the end of 2021.
+- **The one number:** 10.7 years.
+- **Why now:** the turn of the year, when forecasts of what will run out come round again.
+- **Source line:** "Source: EIA (U.S. Crude Oil and Natural Gas Proved Reserves) via ERW (eia_crude_reserves_annual). Proved reserves of crude oil and lease condensate at each year's end over that year's production, the US. 2021 is the newest year the ERW holds."
+- **Be careful about:**
+  - **For Samuel's ruling: the year.** Every reader but one named "the newest count" being 2021, and three engineers said EIA has published later years. The tables cannot say. Either a data chain refreshes `eia_crude_reserves_annual` before the post, or the post names 2021 as the newest year the ERW holds.
+  - Proved reserves are what can be produced at that year's prices and technology; they grow as fields are found and prices rise. The years are not a countdown, and the post says so.
+  - From 1978, not 1977: the reserves are at the year's end.
+- **Readers:** round Y20, T3: eight of nine stopped (not E d3); five pass-ons, "to my dad, who always says we're running out of oil" (O d3), "to a colleague or LP who worries that oil supply is about to run out" (I d2).
+- **Stills and films (specs written; renders after the ruling):**
+  - `oilres_run`: the years of production in proved reserves, 1977 to 2021.
+  - `oilres_bars`: the reserves at the end of 1977, the oil pumped 1978 to 2021, the reserves at the end of 2021.
+
+**V2 (kept, for the trade). Big new users have asked ERCOT for 1.5 times its highest hour; those approved draw 3.7 GW at once (q391, mended).**
+- **Finding:** In its March 2026 report, ERCOT counted 137 new requests from large loads for 140 GW, 1.5 times its highest hour since 2015 (91.1 GW, 22 July 2026). By 19 June 2026 it had approved 8,927 MW of large loads to switch on, 30% more than on 28 May 2025; drawn at the same moment, they used 3,675 MW, 7% more.
+- **The one number:** 140 GW requested.
+- **Why now:** data-centre demand forecasts for 2027.
+- **Source line:** "Source: ERCOT (Large Load Interconnection Status Updates; hourly load) via ERW (ercot_large_load_status, ercot_zone_load_hourly). New requests from the March 2026 report; large loads approved to switch on, and their combined peak drawn at one moment, 19 June 2026; ERCOT's highest hour since 2015, 22 July 2026."
+- **Be careful about:**
+  - Each figure has its own date (March, June and July 2026), and each is named.
+  - The simultaneous peak (3,675 MW), not the sum of each load's own peak (3,900).
+  - A request is not a facility; the table does not say which loads are data centres.
+  - Approved loads ramp up over years (E d3); the schedules are not held, so the post does not say why drawn trails approved.
+  - ERCOT, not Texas: ERCOT serves most of the state, not all.
+- **Readers:** round Y20, T8: every professional stopped in every draw; six pass-ons ("to our deal team and investment committee underwriting data-centre power demand", I d1); every outsider wrote "cannot say".
+- **Stills and films:**
+  - `bigload_bars`: requested, the highest hour, approved, drawn at once.
+  - `bigload_run`: approved and drawn at once, each monthly report, 28 May 2025 to 19 June 2026.
+
+**Held for Samuel's ruling: heat and cold deaths (q382).** It survives R0, and every outsider would pass it on, to school staff about heat. All six professionals say the Weather Service's storm records undercount deaths from cold, and that death-certificate studies find cold kills as many or more. The tables hold the storm records only. A post would have to say "in the Weather Service's storm records", and five professionals would still distrust it. No spec is written before the ruling.
+
+**Dead in Part V.**
+- **Failed the panel:** q381 (no pass-on; a superlative ours and wrong), q388, q390, q394, q396 and q400.
+- **Not sent to the panel:**
+  - q384, q398 and q399: for Samuel.
+  - q389, q392, q393, q395 and q397: for the trade.
+  - q383 and q385: refused in part.
+  - q387: folded into q386.
+
+## Part W: the 20 answers (q401 to q420)
+
+**The questions and the two routes.**
+- The questions are in `questions_w.md`, committed before any table was opened for them.
+- **Route 2 was written first** (`count_csv_w.py`, committed at 05:06 before route 1's code), from the questions: every unit counted, its own denominators, one level for any sum, superlatives over the whole table. It recounts 106 figures with the csv module alone, 0 differ (`count_check_w.txt`).
+- Route 1 is `answers/build_w.py`, with its body in `runs/c920/body_w.py`. Every answer is given, and every reprint agrees. Nine are refused in part by name:
+  - q401: Lake Powell (not held);
+  - q403: who uses Iceland's power;
+  - q404: December;
+  - q405: the markup;
+  - q411: a year's reports;
+  - q412: the next ten years;
+  - q416: winter against summer (the index is seasonally adjusted);
+  - q417: twenty years;
+  - q420: per person.
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y21.md`. **Every claim of its batch, not only its figures, was checked before it was sent** (`runs/c920/check_batch21.py`, 22 checks). Two faults were found and mended then:
+  - T11's "eight of the ten" became nine;
+  - T3's eight structures without a district are all removed.
+
+| Q | Finding, short | To panel? | Panel (Y21) |
+|---|---|---|---|
+| q401 | Flaming Gorge 2.44 million acre-feet on 22 October 2026, -18% on a year; Blue Mesa 140 thousand, -65% | yes | T10: dead; the words undersold it (Blue Mesa lowest on that day of 58 years held, since 1969) |
+| q402 | Alaska's utilities, December 2021: gas 40%, hydro 30%; December +29% on June | no: 2021 the newest year held | |
+| q403 | Iceland 19.5 TWh in 2019, 8 times 1976; the smelters' share refused | no: to 2019; refused in part | |
+| q404 | December refused; two rivers with every October day: the Missouri at Bismarck lowest October since 2015 | no: for Samuel | |
+| q405 | coal $52.47 a ton at the mine against $46.45 delivered to power plants (2024): different coal | no: not a fair pair | |
+| q406 | LNG export plants: 20 trains operating, 11.4 bcf a day; 15 under construction, 15.0 | no: for the trade | |
+| q407 | crude by train between regions 78 million barrels in 2025, 289 million in 2014 | yes | T4: dead (no reader stopped) |
+| q408 | a barrel at the lease in Texas $84.68 January to September 2026, +28% | no: for the trade | |
+| q409 | biodiesel and renewable diesel 4.1 billion gallons; renewable diesel six times | no: for the trade | |
+| q410 | James H Miller Jr (AL) 16.6 Mt CO2e in 2023, the most of 6,470 | yes | T11: dead (outsiders stopped in two draws, no pass-on) |
+| q411 | nuclear event reports: refused | no: refused | |
+| q412 | 200 hydro projects in relicensing, 18,930 MW; the next ten years refused | no: refused in part | |
+| q413 | 1,312 Gulf structures standing, 4,047 at the end of 2001; 2025: 2 in, 76 out | yes | T3: dead (five professionals stopped, no pass-on; a count is not output) |
+| q414 | power plants' toxic releases 195 million lb in 2023, 433 million in 2015 | yes | T12: dead (R4 3 of 3 on outsiders, no pass-on); "mostly closures" checked and not so |
+| q415 | solar contracts signed in 2024 $53 a MWh, $23 in 2021 | yes | T7: **trade**: every professional stopped, four pass-ons, every outsider "cannot say" |
+| q416 | utilities' output +8.7% September 2026 on a year | yes | T8: dead (the rise is August and September only) |
+| q417 | gas plants turn 44% of the fuel's energy into power, coal 32%, nuclear 33% | yes | T1: dead (no reader stopped) |
+| q418 | Spain's solar 18.5% of its power in 2025, 6.2% in 2020 | no: for Samuel | |
+| q419 | Brazil's grid 58% water in 2025, the US 5.5% | yes | T6: dead (no reader stopped) |
+| q420 | per person refused; the US's CO2 -20% since 2005, China +108% | no: refused in part | |
+
+## The finding kept from Part W: one, for the trade
+
+**W1 (kept, for the trade). Solar power on long contracts costs buyers more than twice what it did in 2021 (q415, mended).**
+- **Finding:** "Solar power sold on long contracts costs buyers more than twice what it did in 2021. Contracts signed in 2024 averaged $53 a megawatt-hour in 2024 dollars, against $23 in 2021, after a fall from $96 in 2012, and close to the $51 of 2015. (Berkeley Lab's sample: 24 contracts of 2024; the 5 of 2025 so far averaged $37.)"
+- **The one number:** $53, against $23.
+- **Why now:** contracts for 2027 are being priced, and the cheap-solar years are the benchmark many still quote.
+- **Source line:** "Source: Berkeley Lab (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_ppa_prices). Levelized price of the solar power purchase agreements in Berkeley Lab's sample, weighted by contract MW, by the year each was signed, in 2024 dollars."
+- **Be careful about:**
+  - "Buyers", not "companies": the table names no buyer, and three professionals took "companies" for corporate buyers.
+  - Solar only: wind holds 5 contracts of 2024.
+  - 2025's five contracts ($37) are named, not drawn.
+  - 2021 is not an outlier: 2019 was $25 and 2020 $26.
+  - No superlative of 2024: 2014 ($62) is above it.
+- **Readers:** round Y21, T7: every professional stopped in every draw; four pass-ons ("to our renewables deal team, for the 'back to 2015 levels' point", I d2); every outsider wrote "cannot say".
+- **Stills and films (specs written, `build_specs_w.py`, 46 checks, 0 differ):**
+  - `ppa_run`: the average by year signed, 2012 to 2024.
+  - `ppa_bars`: 2012, 2015, 2021 and 2024.
+
+**Offered for a later round: q401 with the stronger words** (`round_y21.md`): Blue Mesa held less on 22 October 2026 than on that day in any year since 1969, the first year held.
+
+**Dead in Part W.**
+- **Failed the panel:** q407, q410, q413, q414, q416, q417 and q419; q401 in its sent form.
+- **Not sent to the panel:**
+  - q404 and q418: for Samuel.
+  - q406, q408 and q409: for the trade.
+  - q402, q403, q411, q412 and q420: refused in part, or end too early.
+  - q405: not a fair pair.
+
+## Part X: the 20 answers (q421 to q440)
+
+**The questions and the two routes.**
+- The questions are in `questions_x.md`, committed before any table was opened for them. The tables' shapes were then read (`runs/c920/peek_x*.out`) before either route was written.
+- **Route 2 was written first** (`count_csv_x.py`, committed before route 1's code), and extended first again for round Y22's kept line. It recounts 488 figures with the csv module alone, 0 differ (`count_check_x.txt`).
+- Route 1 is `answers/build_x.py`, with its body in `runs/c920/body_x.py`. Every answer is given, and every reprint agrees. Refused by name:
+  - q426: the sun's share (the table holds demand and emissions only);
+  - q433: 2021 on (Eurostat's table ends with 2020).
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y22.md`. Every claim of its batch was checked before it was sent (`runs/c920/check_batch22.py`, 13 checks; two faults mended then).
+
+| Q | Finding, short | To panel? | Panel (Y22) |
+|---|---|---|---|
+| q421 | France used 37% more on December 2025 evenings than on July evenings | yes | T1: dead (no reader stopped) |
+| q422 | Norway used 1.7 times as much in January 2026 as in July; 1.5 to 1.9 every year from 1993 | no: for Samuel | |
+| q423 | Ontario's highest hour is in summer: 25.6 GW in July 2026, against 22.0 GW last winter | no: for Samuel | |
+| q424 | New Zealand's grid served 10% less a day in December 2025 than in June; December below June in all 11 years | yes | T6: dead (obvious, every professional) |
+| q425 | California curtailed 5.7 billion kWh of solar and wind to 12 December 2026, +51% on the same days of 2025 | yes | T4: **trade**: every professional stopped, six pass-ons |
+| q426 | the sun's share: refused | no: refused | |
+| q427 | Portugal's renewables covered a whole day's use on 1 day of 2026 to 21 October, 16 on the same days of 2025 | no: for Samuel | |
+| q428 | Denmark's wind at least all its use in 575 hours of 2026 to 13 October, 429 in the same part of 2025 | yes | T12: dead (one engineer stopped) |
+| q429 | North Antelope Rochelle (WY) 11.7% of US coal in 2024; the ten largest mines 39% | yes | T8: dead (R4 2, no pass-on) |
+| q430 | a wind farm $2,096 a kW in 2025 (2025 dollars), $2,133 in 2015; $1,583 in 2022, the lowest held | no: for the trade | |
+| q431 | plants that started in 2025 waited a median 65 months, the most of every year held from 1999 | yes | T3: **trade**: every investor stopped and passed it on |
+| q432 | 68% of 2025's LNG to Europe; January to July 2026 56%, against 69% in the same months of 2025 | yes | T11: dead (no pass-on; the Netherlands a gateway) |
+| q433 | 2021 on refused; in 2020, 17 of 32 European countries depended on Russia for half or more of their gas imports | no: refused in part | |
+| q434 | Cushing 21.3 million barrels at the end of July 2026; 5 of 23 Julys lower | no: for the trade | |
+| q435 | money managers net +11,962 WTI contracts on 1 December 2026, against -34,768 a year before | no: for the trade | |
+| q436 | the regions' next-day forecasts missed by 3.7% on four holidays, 3.2% on other days | yes | T7: dead (a small gap) |
+| q437 | an LCFS credit $87 in the week of 9 November 2026, against $211 in February 2020 | no: for the trade | |
+| q438 | no Flex Alert since 24 July 2024; the scorecard finds no clear cut | no: for Samuel | |
+| q439 | no ERCOT conservation appeal in 2025 or 2026 to 15 October; 9 in 2021 | no: for Samuel (years not fully alike) | |
+| q440 | in all 11 AEO2026 cases, 2050 use +27% to +51% on 2025 | yes | T10: **trade**: every professional stopped, six pass-ons |
+
+## The findings kept from Part X: three, for the trade
+
+**X1 (kept, for the trade). California's grid curtailed 51% more solar and wind power this year (q425, mended).**
+- **Finding:** "California's grid curtailed 51% more solar and wind power from 1 January to 12 December 2026 than on the same days of 2025: 5.7 billion kWh against 3.7 billion, more than in any full year since 2015, the first full year held. Most of the rise came in April and May. Four-fifths of 2026's curtailment was local (transmission), the rest system-wide."
+- **The one number:** +51%.
+- **Why now:** the year's total is almost in, and storage is being priced for 2027.
+- **Source line:** "Source: CAISO (production and curtailment data) via ERW (caiso_curtailment_daily). Solar and wind curtailed in CAISO's area, 1 January to 12 December of each year. 2015 is the first full year held."
+- **Be careful about:**
+  - CAISO's area, not all of California.
+  - Whether curtailment was bid down or ordered is not in the table; "could not use" is not said.
+  - The local and system parts are a lower level of the total, never added to it.
+- **Readers:** round Y22, T4: every professional stopped in every draw, six pass-ons ("to our storage and Western solar deal leads", I d2); one outsider stopped.
+- **Stills and films (specs written, `build_specs_x.py`):**
+  - `curtail_run`: the same days, 1 January to 12 December, each year 2015 to 2026.
+  - `curtail_bars`: April and May, 2025 against 2026.
+
+**X2 (kept, for the trade). In none of the government's 11 outlook cases does America's electricity use double by 2050 (q440, mended).**
+- **Finding:** "In none of the 11 cases of EIA's 2026 Annual Energy Outlook does America's electricity use double by 2050: it is 27% to 51% above 2025's 4.3 trillion kWh, the most in the High Electricity Demand case. EIA names no reference case; these are projections."
+- **The one number:** +51% at most.
+- **Why now:** the data-centre forecasts of the year end.
+- **Be careful about:**
+  - Projections, not what the government expects.
+  - Earlier outlooks are not held, so whether EIA has under-called growth before (five readers) is not answered.
+- **Readers:** round Y22, T10: every professional stopped in every draw, six pass-ons ("to the partner who keeps quoting 'demand doubles' in investment committee", I d1).
+- **Stills and films:**
+  - `aeo_bars`: each case's change.
+  - `aeo_scale`: 2025, 2050's lowest and highest cases, and double 2025 for scale.
+
+**X3 (kept, for the trade). The wait to connect a power plant passed five years (q431, mended).**
+- **Finding:** "Power plants that started up in 2025 had waited a median of 65 months from asking to connect to the grid, the most of any year held (1999 on), against 38 months in 2015 and 22 in 2008. Only finished plants are counted; the wait includes building."
+- **Be careful about:**
+  - Finished plants only.
+  - Some grids' counts are small (the West: 3 plants in 2025).
+- **Readers:** round Y22, T3: every investor stopped and passed it on (development and underwriting teams); two of three engineers called it known.
+- **Stills and films:**
+  - `wait_run`: 2000 to 2025.
+  - `wait_bars`: 2008, 2015, 2025.
+
+**Dead in Part X.**
+- **Failed the panel:** q421, q424, q428, q429, q432 and q436.
+- **Not sent to the panel:**
+  - q422, q423, q427, q438 and q439: for Samuel.
+  - q430, q434, q435 and q437: for the trade.
+  - q426 and q433: refused.
+
+## Part Y: the 20 answers (q441 to q460)
+
+**The questions and the two routes.**
+- The questions are in `questions_y.md`, committed before any table was opened for them. The tables' shapes were then read (`runs/c920/peek_y*.out`).
+- **Route 2 was written first** (`count_csv_y.py`, committed before route 1's code). It recounts 447 figures with the csv module alone, 0 differ (`count_check_y.txt`).
+- Route 1 is `answers/build_y.py`, with its body in `runs/c920/body_y.py`. Every reprint agrees. Ten answers are refused in part, by name, where the tables stop short (see the table below).
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y23.md`. Every claim of its batch was checked before it was sent (`runs/c920/check_batch23.py`, 10 checks).
+
+| Q | Finding, short | To panel? | Panel (Y23) |
+|---|---|---|---|
+| q441 | December 2023, an extra kWh at 5 pm: 556 g CO2 in Texas against 521 g at 1 pm (+7%); California +4% | no: a small gap, 2023 only, two regions | |
+| q442 | ERCOT North's average demand +16.3% in 2025, the most of 79 sub-regions; median +1.8% (2026 refused) | yes | T12: dead (North is small: 1,940 MW) |
+| q443 | wind and sun 17.2% of US generation in 2024 (Mexico 11.3%, Canada 8.9%); the world refused | no: refused for the world | |
+| q444 | coal plants ran at 48.8% of capacity in 2025, 42.6% in 2024, higher in 12 of 12 months (2026 refused) | yes | T4: dead (a shrinking base, dearer gas) |
+| q445 | the 10-year Treasury 4.93% on 10 December 2026, 4.13% a year before, 1.48% five years before | no: not energy | |
+| q446 | ERCOT's responsive reserve $1.61 a MW an hour, January to October 2026, the least of 2018 to 2026; 2023 $24.50 | yes | T1: **trade**: every professional stopped, three pass-ons |
+| q447 | Texas's batteries' day-ahead awards, January to September 2026: 1.97 billion kWh sold; 39% of $146 million for reserves (against last year refused) | no: refused in part | |
+| q448 | ERCOT's December 2025 report: summer reserve margin 18.3% (2026), 11.4% (2027), -1.3% (2028) | yes | T3: dead (a year-old report) |
+| q449 | ERCOT's day-ahead forecast from 27 September 2026: solar missed by 9.7%, wind 13.7% (two years ago refused) | no: refused in part | |
+| q450 | the ORDC scarcity adder above zero 1,468 hours (2023), 429 (2024), 193 (2025), then ended | yes | T7: dead in that form (hours, not dollars) |
+| q451 | SPP curtailed 12.53 billion kWh of wind to 13 December 2026, as much as on the same days of 2025 | no: flat | |
+| q452 | PV and battery contracts: median $42 a MWh (2024 dollars); solar part $24, battery $18 | no: for the trade | |
+| q453 | turbine orders: the table ends in July 2016 | no: refused | |
+| q454 | Engie North America reports 3.5% of 56.8 GW of US batteries; five largest 12%; 669 companies | yes | T11: dead (reporting companies, not parents) |
+| q455 | 49 of 87 planning areas raised their five-year summer peak forecast in report year 2025, 31 of 93 in 2020 (the growth refused) | no: refused in part | |
+| q456 | uranium concentrate 1.09 million lb in the second quarter of 2026, 2.28 times a year before | yes | T8: dead (small against reactors' 46.9 million lb) |
+| q457 | uranium $73.20 a pound in November 2026, $62.24 a year before; the most $81.32 (February 2024) | no: for the trade | |
+| q458 | EIA's world outlook of 2023: world generation +50% by 2050, the US +28% | no: for the trade | |
+| q459 | Christmas Day 2025 warmer than 2019 to 2024's mean on 5 of 7 grids; SPP 58 F, the warmest of seven | yes | T6: dead |
+| q460 | Alberta's busiest hour of last winter 12.79 GW, the most held (from January 2025; "ever" refused) | no: refused in part | |
+
+## The findings kept from round Y23: two
+
+**Y1 (kept, survives R0). Blue Mesa held less water on 22 October than in any of 58 years (q401, Part W, extended).**
+- **Finding:** "On 22 October, the newest day held, the Blue Mesa reservoir on the upper Colorado River system held 140 thousand acre-feet of water (an acre-foot is about 326,000 gallons): less than on that day in any of the 58 years held, from 1969, and 65% less than a year before. It let out less water over the year than the year before, so the fall did not come from larger releases."
+- **The one number:** 140 thousand acre-feet, the least of 58 years.
+- **Why now:** the water year's low going into winter; the upper Colorado's storage before the snow.
+- **Source line:** "Source: Bureau of Reclamation (Upper Colorado Basin hydrodata, provisional) via ERW (usbr_crsp_reservoirs_daily). Blue Mesa Reservoir's storage on 22 October of each year held, 1969 to 2026; 22 October 2026 is the newest day held."
+- **Be careful about:**
+  - The data stop at 22 October; Reclamation calls them provisional.
+  - Inflow is not in the table. Only the releases are: a mean of 886 cubic feet a second over the year, against 1,100 the year before.
+- **Readers:** round Y23, T10: every reader of draw 1 stopped; all three engineers would pass it on, to Western hydro colleagues.
+- **Stills and films (specs written, `build_specs_y.py`):**
+  - `bluemesa_run`: 22 October of each year, 1969 to 2026.
+  - `bluemesa_bars`: the most (1970), 2025, 2026.
+
+**Y2 (kept, for the trade). Texas's reserve prices are the lowest of nine years (q446).**
+- **Finding:** "From January to October 2026, ERCOT's day-ahead price for responsive reserve averaged $1.61 for each megawatt held for an hour, the least of the nine years held (2018 to 2026), against $24.50 in the same months of 2023. Most of the fall came before ERCOT's market changed on 5 December 2025: January to October 2025 was already $2.79."
+- **The one number:** $1.61.
+- **Why now:** the first year of ERCOT's new market.
+- **Be careful about:**
+  - The tables read do not say why prices fell.
+  - Price per MW is not the total cost; the quantities are in `ercot_as_quantities`, not read here.
+- **Readers:** round Y23, T1: every professional stopped in every draw; three investors would pass it on, to storage deal teams.
+- **Stills and films:**
+  - `reserve_run`: 2022 to 2026 (2021's $371.60 would flatten the rest on one scale; the words cover 2018 to 2026).
+  - `reserve_bars`: 2023, 2025 and 2026.
+
+**Dead in Part Y.**
+- **Failed the panel:** q442, q444, q448, q450 (in that form), q454, q456 and q459.
+- **Not sent to the panel:**
+  - q441, q445 and q451: their findings were weak or off the subject.
+  - q452, q457 and q458: for the trade.
+  - q443, q447, q449, q453, q455 and q460: refused in whole or in part.
+
+## Part Z: the 20 answers (q461 to q480)
+
+**The questions and the two routes.**
+- The questions are in `questions_z.md`, committed before any table was opened for them. The tables' shapes were then read (`runs/c920/peek_z*.out`).
+- **Route 2 was written first** (`count_csv_z.py`, committed before route 1's code, and extended first at each later step). It recounts 470 figures with the csv module alone, 0 differ (`count_check_z.txt`).
+- Route 1 is `answers/build_z.py`, with its body in `runs/c920/body_z.py`. Every reprint agrees.
+- **Faults were checked before the panel** (`runs/c920/precheck_y24.py`):
+  - q469's first sentence was wrong and was mended. It said more batteries than solar were waiting; counted part by part, solar is 773 GW against batteries' 544.
+  - q473 is marked not fit to post. Entergy's 2020 figure in its latest filing is tagged as another concept, so the sum mixes two measures.
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y24.md`. Every claim of its batch was checked before it was sent (`runs/c920/check_batch24.py`, 9 checks).
+
+| Q | Finding, short | To panel? | Panel (Y24) |
+|---|---|---|---|
+| q461 | per degree refused; last winter's busiest hour against 2019 to 2021: Texas and SPP +21%, PJM +16% | no: refused as asked | |
+| q462 | oil for power, January 2025 against July: the country 33.3 against 19.8 trillion Btu; New England 476 against 82 million kWh | yes | T3: dead (New England's own share, 5.2%, was not given) |
+| q463 | 147 of 162 GW of multifuel gas generators can switch to oil, 92 GW within an hour; 33 GW report neither limit | yes | T11: **trade** |
+| q464 | SPP's outages, winter 2025-26 12.0 GW mean against summer 10.0; coldest day 12.6; February 2021 18.3 | yes | T4: dead (a day against a month; planned not split) |
+| q465 | batteries against last year refused (ERCOT's charging reported only from December 2025); 2026 gave 15.0 billion kWh | no: refused in part | |
+| q466 | CAISO's regulation up $4.18 (15 July to 14 December 2026) against $5.75 in 2023 and $1.79 in 2025 | no: weak | |
+| q467 | SPP's regulation up $14.18 against $14.17 (January to 3 October); three years ago refused | no: flat | |
+| q468 | Texas battery fleet's market value at the hub, February to August 2026: $9,063 a MW (two years ago refused) | no: refused in part, a rough measure | |
+| q469 | waiting to connect at the end of 2025: batteries 544 GW, solar 773 GW, counted part by part | yes | T6: dead |
+| q470 | agreements to connect dated 2025: 114 GW against 46 GW in 2020, where a date is given | yes | T12: dead (the dates' completeness differs by year) |
+| q471 | the utilities' own summer peak forecasts: +17.8% over four years (2025 filings) against +3.0% (2020), the same 82 areas | yes | T1: **trade** |
+| q472 | hosting firms' revenue, Q4 2024 $99.8 billion against $54.3 billion in Q4 2019 | no: two years old | |
+| q473 | listed electric companies' capital spending 2025 against 2020 | no: not fit (two concepts mixed) | |
+| q474 | gas pipeline projects completed: 2025 7.9 billion cubic feet a day against 18.7 in 2024 | no: capacity of expansions, not new pipe | |
+| q475 | transport 1.80 billion tons of greenhouse gas in 2022 against power's 1.58; in 2005 power was the largest | no: 2022 the newest, long known | |
+| q476 | Maryland cut energy CO2 most, 40% from 2005 to 2022; 7 states rose | no: 2022 the newest | |
+| q477 | CO2 for each kWh, 2023: Upstate New York 110 g the least, Puerto Rico 700 g the most | yes | T10: dead |
+| q478 | 91% of 2025's new solar tracks the sun, against 60% of 2015's | yes | T8: dead (known) |
+| q479 | the median wind farm built 2020 to 2024 ran at 37% of full power in 2025, against 22% for those before 2006 | yes | T7: dead (known) |
+| q480 | SRP to APS (Arizona), 27.3 billion kWh January to November 2026, the most of 157 pairs | no: dull | |
+
+## The findings kept from round Y24: two, both for the trade
+
+**Y3 (kept, for the trade). The utilities now forecast their summer peaks to grow six times as fast as five years ago (q471).**
+- **Finding:** "The 82 planning areas that filed both years forecast their summer peaks to grow 17.8% from 2026 to 2030 in their 2025 filings to the federal energy regulator, against 3.0% from 2021 to 2025 in their 2020 filings. The median area forecasts 4.9%, against 2.3%. Texas's grid, PJM and MISO make most of the rise; without them the same areas forecast 13.1%, against 3.3%. These are the utilities' own forecasts, not load."
+- **The one number:** 17.8% against 3.0%.
+- **Why now:** the turn of the year, when next year's plans and rates are set.
+- **Source line:** "Source: FERC Form 714 (planning areas' ten-year forecasts) via PUDL and ERW (ferc714_planning_area_forecasts). Summer peak forecasts of the 82 planning areas in both the 2020 and the 2025 filings, each area's own peak added up (not one system peak). The utilities' forecasts, not load."
+- **Be careful about:**
+  - The sum adds each area's own peak. Areas peak at different hours, and some may nest inside others (a grid operator and its member utilities), so the sum is not one system peak. The median area carries the claim beside it.
+  - Forecasts are not load. The tables hold the forecasts, not their accuracy.
+- **Readers:** round Y24, T1: every professional stopped in every draw; five pass-ons (investment committees, deal teams, planning colleagues).
+- **Stills and films (specs written, `build_specs_z.py`):**
+  - `forecast_run`: each filing's five years, first year = 100.
+  - `forecast_bars`: the four growth figures.
+- **The map: none.** Measures proposed:
+  1. each planning area's own forecast growth;
+  2. each state's growth;
+  3. each grid's share of the rise.
+
+  None is drawn: planning areas are not states, and the table gives no state for an area.
+
+**Y4 (kept, for the trade). Most gas generators that can burn a second fuel can switch to oil, but most report limits (q463).**
+- **Finding:** "On EIA's list of generators that can burn more than one fuel (not every gas plant), 147 of 162 gigawatts of gas generators report they can switch to oil, 92 gigawatts within an hour. But 114 gigawatts of the switchers report limits in their air permits or on the oil they can store; 33 gigawatts report neither. How long their oil lasts is not reported."
+- **The one number:** 33 of 147 GW report neither limit.
+- **Why now:** winter, and the cold snaps that short gas.
+- **Source line:** "Source: EIA-860, data year 2025, multifuel schedule, via ERW (eia860_multifuel_generators). Operating generators whose first fuel is natural gas, on EIA's list of generators that can burn more than one fuel (not every gas plant); nameplate GW; the limits are the owners' own reports."
+- **Be careful about:**
+  - The list is not the whole gas fleet: the total is not in a table read here.
+  - Limits are self-reported, and the table does not say how binding they are.
+- **Readers:** round Y24, T11: every professional stopped in every draw; six pass-ons (gas and capacity market teams, winter reliability and fuel assurance colleagues).
+- **Stills and films:**
+  - `dualfuel_bars`: cannot switch, and the switchers by the limits they report.
+  - `dualfuel_map`: the switchers' GW by state (Florida 33.3 GW the most).
+- **The map.** Measures proposed:
+  1. the switchers' GW by state;
+  2. the share of each state's switchers that report neither limit;
+  3. the GW that switch within an hour, by state.
+
+  Measure 1 is drawn: it is the post's own measure, state by state. Measure 2 is not drawn: many states hold only a few generators, so their shares swing on one unit. Measure 3 is not drawn either: it adds nothing to the post's line.
+
+**Dead in Part Z.**
+- **Failed the panel:** q462, q464, q469, q470, q477, q478 and q479.
+- **Not sent:** q461, q465 and q468 (refused in part or as asked); q466, q467, q474 and q480 (weak or flat); q472, q475 and q476 (old data); q473 (not fit).
