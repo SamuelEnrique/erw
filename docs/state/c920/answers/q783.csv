@@ -1,5 +1,5 @@
 # Chain 920, q783: In the weeks around the shortest day, how much more of Texas's power comes from the wind than from the sun, against the weeks around the longest day?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: ERCOT's hourly system-wide wind and solar output (MW, an hour each, so MWh), Central days 14 to 28 December against 14 to 28 June, 2023 to 2025; the ratio of the wind's MWh to the sun's.
 # ercot_wind_solar_output_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261020T063359Z-github (2026-10-20T06:33:59Z); that run's own header of the table follows
 # ercot_wind_solar_output_hourly: Retrieved: 20261020T061137Z (UTC) by warehouse/connectors/ercot_wind_solar_history.py --write, from the files --pull saved

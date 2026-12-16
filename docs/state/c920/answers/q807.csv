@@ -1,0 +1,19 @@
+# Chain 920, q807: Did the extra that Texas pays for power in its peak hours rise or fall in 2026?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:28:12Z
+# Careful: The ERW's peak premium table, ERCOT's hub average (HB_HUBAVG), real-time: the mean price of the peak block (16:00 to 21:00 local) less the mean of all intervals, USD/MWh, year to date (1 January to the local day and time of the last interval held, 15 December), so 2026 is set against the same span of every year from 2015.
+# ercot_peak_premium_annual: Retrieved: 20261215T175752Z (UTC) by warehouse/derived/ercot_peak_premium.py
+# ercot_peak_premium_annual: Source: erw:ercot_peak_premium ERW derived metrics, ERCOT peak premium method (docs/methods/ercot_peak_premium.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_peak_premium.md
+# ercot_peak_premium_annual: File holds 5184 rows, 2015-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 5184 rows: 0 new, 5184 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2015-01-01T00:00:00Z,5.27195,ytd_extra,2015
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2016-01-01T00:00:00Z,5.999829000000002,ytd_extra,2016
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2017-01-01T00:00:00Z,5.979167,ytd_extra,2017
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2018-01-01T00:00:00Z,10.709861,ytd_extra,2018
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2019-01-01T00:00:00Z,19.698535,ytd_extra,2019
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2020-01-01T00:00:00Z,9.733654999999999,ytd_extra,2020
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2021-01-01T00:00:00Z,14.50048799999999,ytd_extra,2021
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2022-01-01T00:00:00Z,34.328475000000005,ytd_extra,2022
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2023-01-01T00:00:00Z,82.68867499999999,ytd_extra,2023
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2024-01-01T00:00:00Z,24.903197999999996,ytd_extra,2024
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2025-01-01T00:00:00Z,16.087717999999995,ytd_extra,2025
+ercot_peak_premium_annual,ercot:HB_HUBAVG,ytd_peak_mean_less_ytd_all_mean,2026-01-01T00:00:00Z,13.357293000000002,ytd_extra,2026

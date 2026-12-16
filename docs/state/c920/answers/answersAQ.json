@@ -1,0 +1,673 @@
+{
+ "built": "2026-12-16T18:28:12Z",
+ "tables": {
+  "eia_petroleum_stocks_state_monthly": [
+   "# Retrieved: 20261024T074820Z (UTC) by warehouse/connectors/eia_petroleum_stocks_state.py; 0 requests of 12",
+   "# Source: eia:petroleum/stoc/st U.S. Energy Information Administration, petroleum stocks at refineries, bulk terminals and natural gas plants by state (API v2, route petroleum/stoc/st), https://www.eia.gov/petroleum/supply/monthly/",
+   "# File holds 73997 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_gas_imports_monthly": [
+   "# Retrieved: 20261024T014631Z (UTC) by warehouse/connectors/eurostat_gas_imports.py; job 7330e3ef-4d8a-41e6-af23-bdfd15c46fd7's result retrieved 2026-10-24T01:40:51Z",
+   "# Source: eurostat:nrg_ti_gasm Eurostat, Imports of natural gas by partner country, monthly data (nrg_ti_gasm), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_gasm/default/table",
+   "# File holds 34905 rows, 2015-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 34905 rows: 34905 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_coal_receipts_annual": [
+   "# Retrieved: 20261023T033959Z (UTC) by warehouse/connectors/eia_coal_receipts.py; 0 requests of 15",
+   "# Source: eia:coal/shipments/receipts U.S. Energy Information Administration, coal receipts at power plants (Form EIA-923; API v2, route coal/shipments/receipts), https://www.eia.gov/coal/data/browser/",
+   "# File holds 270547 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_household_electricity_annual": [
+   "# Retrieved: 20261026T031957Z (UTC) by warehouse/connectors/eurostat_household_electricity.py; the file retrieved 2026-10-26T03:16:41Z",
+   "# Source: eurostat:nrg_d_hhq Eurostat, Disaggregated final energy consumption in households, quantities (nrg_d_hhq), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table",
+   "# File holds 3150 rows, 2010-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 3150 rows: 3150 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "desnz_uk_electricity_quarterly": [
+   "# Retrieved: 20261024T003727Z (UTC) by warehouse/connectors/desnz_energy_trends.py; the workbook retrieved 2026-10-24T00:35:36Z, last modified 2026-09-28T13:38:33Z",
+   "# Source: desnz:energy_trends_5_1 UK Department for Energy Security and Net Zero, Energy Trends section 5: electricity, table ET 5.1, https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
+   "# File holds 7862 rows, 1998-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 7862 rows: 7862 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "grid_stress_yearly": [
+   "# Retrieved: 20261006T095058Z (UTC) by warehouse/derived/mix_stress.py",
+   "# Source: erw:grid_stress EIA Form EIA-930 hourly demand and net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx), read by this run from warehouse/raw/eia930_emissions/20261004T021545Z/20261004T021550.248664Z_00002_CISO.xlsx; warehouse/raw/eia930_emissions/20261004T021545Z/20261004T021615.318504Z_00004_ERCO.xlsx; warehouse/ra",
+   "# File holds 2394 rows, 2019-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 2394 rows: 2394 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_peak_premium_annual": [
+   "# Retrieved: 20261215T175752Z (UTC) by warehouse/derived/ercot_peak_premium.py",
+   "# Source: erw:ercot_peak_premium ERW derived metrics, ERCOT peak premium method (docs/methods/ercot_peak_premium.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_peak_premium.md",
+   "# File holds 5184 rows, 2015-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 5184 rows: 0 new, 5184 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "interchange_pair_daily": [
+   "# Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py",
+   "# Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md",
+   "# File holds 557821 rows, one build; rebuilt whole by each run."
+  ],
+  "spp_mtlf_hourly": [
+   "# Retrieved: 20261216T032053Z (UTC) by warehouse/connectors/spp_mtlf.py; 1 requests of 120",
+   "# Source: spp:MTLF-VS-ACTUAL Southwest Power Pool (SPP), Marketplace portal, Mid-Term Load Forecast vs Actual, https://portal.spp.org/pages/mtlf-vs-actual",
+   "# File holds 1081474 rows, 2013-06-28T14:00:00Z to 2026-12-22T14:00:00Z. This run wrote 4796 rows: 436 new, 4360 replacing earlier rows with the same (entity, variable, ts_utc, vintage); 1076678 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "storage_capacity": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T083447Z (UTC) by warehouse/derived/storage_capacity.py",
+   "# Source: erw:storage_capacity ERW derived table, storage method (docs/methods/storage.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage.md",
+   "# File holds 1658 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia861m_utility_sales_monthly": [
+   "# Retrieved: 20261023T001808Z (UTC) by warehouse/connectors/eia861m_sales.py; files' Last-Modified 2017: Tue, 29 Jan 2019 17:09:19 GMT; 2018: Tue, 29 Oct 2019 13:27:31 GMT; 2019: Thu, 29 Oct 2020 17:20:25 GMT; 2020: Mon, 29 Nov 2021 19:11:20 GMT; 2021: Wed, 23 Nov 2022 16:44:36 GMT; 2022: Wed, 01 Nov 2023 13:37:25 GMT; 2023: Mon, 25 Nov 2024 18:08:15 GMT; 2024: Mon, 27 Oct 2025 14:30:51 GMT; 2025:",
+   "# Source: eia:eia861m U.S. Energy Information Administration, Form EIA-861M, sales to ultimate customers, https://www.eia.gov/electricity/data/eia861m/",
+   "# File holds 1051488 rows, one snapshot; the previous file held 1145088 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia861_distributed_generation": [
+   "# Retrieved: 20261023T053132Z (UTC) by warehouse/connectors/eia861_distributed_generation.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:distributed_generation U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Non_Net_Metering_Distributed_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 179161 rows, one snapshot; the previous file held 179161 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "desnz_gb_regional_consumption_annual": [
+   "# Retrieved: 20261025T130818Z (UTC) by warehouse/connectors/desnz_subnational_consumption.py; the workbook retrieved 2026-10-25T13:03:48Z; last modified 2025-12-17T08:49:20Z",
+   "# Source: desnz:subnational_electricity_consumption_2005_2024 Department for Energy Security and Net Zero, Subnational electricity consumption statistics, 2005 to 2024",
+   "# File holds 2608 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_aeo_industrial": [
+   "# Retrieved: 20261119T114805Z (UTC) by warehouse/connectors/eia_aeo_industrial.py; 42 requests of 60",
+   "# Source: eia:aeo_industrial U.S. Energy Information Administration, Annual Energy Outlook 2026 (API v2, route aeo/2026), https://www.eia.gov/outlooks/aeo/",
+   "# File holds 75504 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860m_operating_generators": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py",
+   "# Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "# File holds 28780 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_state_capacity_annual": [
+   "# Retrieved: 20261021T211401Z (UTC) by warehouse/connectors/eia_state_capacity.py; 0 requests of 20",
+   "# Source: eia:electricity/state-electricity-profiles/capability U.S. Energy Information Administration, State Electricity Profiles, net summer capacity (API v2, route electricity/state-electricity-profiles/capability), https://www.eia.gov/electricity/state/",
+   "# File holds 56719 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_nuclear_outages_facility_daily": [
+   "# Retrieved: 20261021T205458Z (UTC) by warehouse/connectors/eia_nuclear_outages_facility.py; 0 requests of 98",
+   "# Source: eia:nuclear-outages/facility-nuclear-outages U.S. Energy Information Administration, Status of U.S. Nuclear Outages (API v2), https://www.eia.gov/nuclear/outages/",
+   "# File holds 1312872 rows, one snapshot; the previous file held 741501 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "caiso_outlook_demand": [
+   "# Retrieved: 20261117T092317Z (UTC) by warehouse/connectors/caiso_outlook_demand.py",
+   "# Source: caiso:todays_outlook_demand California ISO, Today's Outlook, demand history files (https://www.caiso.com/outlook/history/YYYYMMDD/demand.csv)",
+   "# File holds 33927 rows, 2018-07-24T07:00:00Z to 2024-07-25T06:55:00Z. This run wrote 33927 rows: 33927 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_cdr_units": [
+   "# Retrieved: 20261023T033049Z (UTC) by warehouse/connectors/ercot_cdr_units.py (the workbook as saved: 2026-10-23T01:40:30Z)",
+   "# Source: ercot:cdr:unit_details Electric Reliability Council of Texas (ERCOT), Capacity, Demand and Reserves Report, Unit Details, https://www.ercot.com/gridinfo/resource",
+   "# File holds 1772 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_wind_solar_hsl_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261130T162924Z-github (2026-11-30T16:29:24Z); that run's own header of the table follows",
+   "# Source: erw:ercot_wind_solar_hsl_monthly ERW derived table (warehouse/connectors/ercot_wind_solar_history.py), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md",
+   "# Retrieved: 20261130T151454Z (UTC) by warehouse/connectors/ercot_wind_solar_history.py --write, from the files --pull saved",
+   "# File holds 90 rows, 2026-10-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 90 rows: 90 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q801",
+   "question": "Going into this winter, which state's stocks of oil products fell the most against a year before?",
+   "status": "answered",
+   "sentence": "In part (distillate fuel oil, the heating oil and diesel EIA counts by state): at the end of July 2026, Louisiana's stocks were 453 thousand barrels below a year before (6.4% less), the largest fall; in percent, Massachusetts's fell most (35.9% less). The country's were 3.4% lower; 32 of 50 states fell.",
+   "figures": {
+    "month": "2026-07",
+    "states_compared": 50,
+    "top_fall_state": "US-LA",
+    "top_fall_now_kbbl": 6599.0,
+    "top_fall_before_kbbl": 7052.0,
+    "top_fall_kbbl": -453.0,
+    "top_fall_pct": -6.423709585933068,
+    "top_pct_state": "US-MA",
+    "top_pct": -35.89108910891089,
+    "states_fell": 32,
+    "us_now_kbbl": 83315.0,
+    "us_before_kbbl": 86260.0,
+    "us_pct": -3.4140969162995582
+   },
+   "spec": [],
+   "tables": [
+    "eia_petroleum_stocks_state_monthly"
+   ],
+   "careful": "In part: the table holds no total of oil products. Distillate fuel oil (heating oil and diesel, EIA's EPD0) at refineries, bulk terminals and natural gas plants, thousand barrels at the month's end, by state: the newest month held against the same month a year before.",
+   "note": ""
+  },
+  {
+   "id": "q802",
+   "question": "How much natural gas did the European Union import in the newest December held, against December 2020?",
+   "status": "answered",
+   "sentence": "The EU's members imported 452 TWh of gas in December 2025, 23% less than in December 2020 (the total counts imports between members too). Russia's share fell from 14.9% in December 2021 to 7.9%; the United States' rose from 4.1% to 10.4%; Norway's was 18.9%.",
+   "figures": {
+    "newest_december": 2025,
+    "total_dec_2025_mwh": 451624290.833,
+    "total_dec_2020_mwh": 589189569.722,
+    "total_change_pct": -23.348220328120885,
+    "total_dec_2021_mwh": 592259980.0,
+    "ru_dec_2025_mwh": 35472783.889,
+    "ru_share_pct_2025": 7.854489806908325,
+    "ru_dec_2021_mwh": 88131441.667,
+    "ru_share_pct_2021": 14.880532982660755,
+    "us_dec_2025_mwh": 46847761.389,
+    "us_share_pct_2025": 10.373171315163646,
+    "us_dec_2021_mwh": 24318659.722,
+    "us_share_pct_2021": 4.106078503227586,
+    "no_dec_2025_mwh": 85394951.389,
+    "no_share_pct_2025": 18.908405309974132,
+    "no_dec_2021_mwh": 82995865.0,
+    "no_share_pct_2021": 14.013417722399545,
+    "decembers_with_partners": "2015,2016,2017,2018,2021,2022,2023,2024,2025"
+   },
+   "spec": [],
+   "tables": [
+    "eurostat_gas_imports_monthly"
+   ],
+   "careful": "Eurostat's imports of natural gas (G3000, LNG included) of the EU27_2020 aggregate, MWh (gross calorific value); the total sums the members' imports from every partner, other members included. In part: the aggregate holds no partner row for December 2019 or 2020, so December 2020 is compared as a total only and the partners against December 2021, the last before the war in Ukraine.",
+   "note": ""
+  },
+  {
+   "id": "q803",
+   "question": "How much coal did America's power plants take in during the newest year held, against ten years before?",
+   "status": "answered",
+   "sentence": "America's power plants took in 372 million short tons of coal in 2025, 48% less than the 716 million of 2015, from 166 plants against 333.",
+   "figures": {
+    "newest_year": 2025,
+    "short_tons_2025": 372433981.0,
+    "plants_2025": 166,
+    "short_tons_2015": 716146504.0,
+    "plants_2015": 333,
+    "short_tons_2008": 702176818.0,
+    "plants_2008": 333,
+    "change_pct_ten_years": -47.99472190120473,
+    "top_year": 2010
+   },
+   "spec": [],
+   "tables": [
+    "eia_coal_receipts_annual"
+   ],
+   "careful": "EIA's coal receipts at power plants (Form EIA-923), short tons, the rank total (TOT) of each mine, plant, supplier, contract and transport key, summed by year; a value EIA withholds has no row, so this is the sum EIA gives.",
+   "note": ""
+  },
+  {
+   "id": "q804",
+   "question": "In which EU country do homes use the most electricity, and how much against the EU as a whole?",
+   "status": "answered",
+   "sentence": "In 2024, France's homes used the most electricity of the EU's 27 members, 151 TWh, 21% of the EU's 712 TWh, ahead of Germany's 132 TWh; 30% of France's went to heating rooms, against 16% across the EU.",
+   "figures": {
+    "year": 2024,
+    "countries_held": 27,
+    "eu_mwh": 712357936.0,
+    "top_country": "FR",
+    "top_mwh": 150939777.0,
+    "top_share_pct": 21.188754890210138,
+    "second_country": "DE",
+    "second_mwh": 132438000.0,
+    "second_share_pct": 18.591496396272337,
+    "third_country": "ES",
+    "third_mwh": 75158037.0,
+    "third_share_pct": 10.550600084842742,
+    "top_heating_share_pct": 30.32427429649641,
+    "eu_heating_share_pct": 15.985394314467214
+   },
+   "spec": [],
+   "tables": [
+    "eurostat_household_electricity_annual"
+   ],
+   "careful": "Eurostat's final electricity consumption of households (nrg_d_hhq, FC_OTH_HH_E), MWh, the newest year held for the EU27_2020 aggregate; the 27 members ranked; space heating is Eurostat's end use FC_OTH_HH_E_SH.",
+   "note": ""
+  },
+  {
+   "id": "q805",
+   "question": "How much more electricity does Britain use in the winter quarter than in the summer quarter?",
+   "status": "answered",
+   "sentence": "In part (electricity supplied, imports included): Britain's January to March 2025 took 92.9 TWh against 78.7 TWh in July to September, 21% more a day; the mean of 2016 to 2025 was 25% more a day.",
+   "figures": {
+    "q1_2025_mwh": 92868600.0,
+    "q3_2025_mwh": 78706400.0,
+    "q1_2025_days": 90,
+    "q3_2025_days": 92,
+    "winter_over_summer_pct_2025": 17.993708262606333,
+    "winter_over_summer_per_day_pct_2025": 20.61579066844206,
+    "mean_per_day_pct_2016_2025": 24.764514972406733,
+    "per_day_pct_2016": 23.468861159461298,
+    "q1_2026_mwh": 90967100.0
+   },
+   "spec": [],
+   "tables": [
+    "desnz_uk_electricity_quarterly"
+   ],
+   "careful": "In part: DESNZ's Energy Trends table 5.1c, electricity supplied by all generating companies plus net imports (MWh), not use; the winter quarter is January to March, the summer quarter July to September; per day beside the quarter's total.",
+   "note": ""
+  },
+  {
+   "id": "q806",
+   "question": "In which year were America's grids most stressed, by the ERW's measure, and where does 2026 stand?",
+   "status": "answered",
+   "sentence": "In part (two of the ERW's measures): 2026 set the highest demand held in 3 of the 7 grids, ERCOT 91,075 MW, MISO 121,514 MW and PJM 162,648 MW, and the steepest evening rise, as a share of the peak, in 4.",
+   "figures": {
+    "grids": 7,
+    "caiso_peak_top_year": 2022,
+    "caiso_peak_top": 51104.0,
+    "caiso_peak_2026": 49959.0,
+    "caiso_ramp_top_year": 2025,
+    "caiso_ramp_top": 47.148,
+    "caiso_ramp_2026": 47.032,
+    "ercot_peak_top_year": 2026,
+    "ercot_peak_top": 91075.0,
+    "ercot_peak_2026": 91075.0,
+    "ercot_ramp_top_year": 2026,
+    "ercot_ramp_top": 35.719,
+    "ercot_ramp_2026": 35.719,
+    "isone_peak_top_year": 2025,
+    "isone_peak_top": 25898.0,
+    "isone_peak_2026": 25289.0,
+    "isone_ramp_top_year": 2025,
+    "isone_ramp_top": 22.816,
+    "isone_ramp_2026": 22.369,
+    "miso_peak_top_year": 2026,
+    "miso_peak_top": 121514.0,
+    "miso_peak_2026": 121514.0,
+    "miso_ramp_top_year": 2026,
+    "miso_ramp_top": 20.798,
+    "miso_ramp_2026": 20.798,
+    "nyiso_peak_top_year": 2025,
+    "nyiso_peak_top": 31857.0,
+    "nyiso_peak_2026": 31097.0,
+    "nyiso_ramp_top_year": 2026,
+    "nyiso_ramp_top": 15.091,
+    "nyiso_ramp_2026": 15.091,
+    "pjm_peak_top_year": 2026,
+    "pjm_peak_top": 162648.0,
+    "pjm_peak_2026": 162648.0,
+    "pjm_ramp_top_year": 2026,
+    "pjm_ramp_top": 14.463,
+    "pjm_ramp_2026": 14.463,
+    "spp_peak_top_year": 2023,
+    "spp_peak_top": 56010.0,
+    "spp_ramp_top_year": 2021,
+    "spp_ramp_top": 23.351,
+    "grids_peak_top_2026": 3,
+    "grids_ramp_top_2026": 4
+   },
+   "spec": [],
+   "tables": [
+    "grid_stress_yearly"
+   ],
+   "careful": "In part: the ERW measures stress several ways, not one. Here two, by grid (the seven ISOs): the year's highest demand (peak_demand_mw) and the steepest three-hour evening rise of net load as a share of the year's peak (evening_ramp_3h_max_share_of_peak_pct). 2019 on; 2026 is the year to date (SPP holds no 2026).",
+   "note": ""
+  },
+  {
+   "id": "q807",
+   "question": "Did the extra that Texas pays for power in its peak hours rise or fall in 2026?",
+   "status": "answered",
+   "sentence": "It fell: to mid-December 2026, power in ERCOT's peak hours (4 to 9 pm) averaged $13.36/MWh more than the mean of all hours, against $16.09 in the same span of 2025 and $24.90 in 2024; the most was $82.69 in 2023.",
+   "figures": {
+    "ytd_extra_2026": 13.357293000000002,
+    "ytd_extra_2025": 16.087717999999995,
+    "ytd_extra_2024": 24.903197999999996,
+    "ytd_peak_mean_2026": 45.145422,
+    "ytd_peak_mean_2025": 48.916993,
+    "ytd_all_mean_2026": 31.788129,
+    "ytd_all_mean_2025": 32.829275,
+    "ytd_top_year": 2023,
+    "ytd_top_extra": 82.68867499999999,
+    "full_top_year": 2023,
+    "full_top_extra": 79.269127,
+    "full_extra_2025": 15.643714000000003,
+    "ytd_rank_2026": 7,
+    "years": 12
+   },
+   "spec": [],
+   "tables": [
+    "ercot_peak_premium_annual"
+   ],
+   "careful": "The ERW's peak premium table, ERCOT's hub average (HB_HUBAVG), real-time: the mean price of the peak block (16:00 to 21:00 local) less the mean of all intervals, USD/MWh, year to date (1 January to the local day and time of the last interval held, 15 December), so 2026 is set against the same span of every year from 2015.",
+   "note": ""
+  },
+  {
+   "id": "q808",
+   "question": "Which pair of neighbouring grids sent the most power between them in the first half of December 2026, against the same days of 2025?",
+   "status": "answered",
+   "sentence": "Arizona Public Service and the Salt River Project: in 1 to 14 December 2026, 1,336 thousand MWh net ran from SRP to APS, against 1,164 thousand in the same days of 2025, when it was also first; MISO to TVA was second in 2026 (770 thousand).",
+   "figures": {
+    "days_2026": 14,
+    "pair1_2026": "AZPS-SRP",
+    "pair1_2026_mwh": -1335919.0,
+    "pair2_2026": "MISO-TVA",
+    "pair2_2026_mwh": 769964.5,
+    "pair3_2026": "NYIS-PJM",
+    "pair3_2026_mwh": -628350.0,
+    "days_2025": 14,
+    "pair1_2025": "AZPS-SRP",
+    "pair1_2025_mwh": -1163757.5,
+    "pair2_2025": "NYIS-PJM",
+    "pair2_2025_mwh": -1098932.5,
+    "pair3_2025": "MISO-PJM",
+    "pair3_2025_mwh": -724336.5,
+    "top2026_in_2025_mwh": -1163757.5
+   },
+   "spec": [],
+   "tables": [
+    "interchange_pair_daily"
+   ],
+   "careful": "The ERW's interchange between pairs of balancing authorities (x_level ba, EIA-930 as the two sides report it), MWh: a pair's flow is the sum of its daily net flows, 1 to 14 December (Eastern days); a negative flow runs from the second to the first.",
+   "note": ""
+  },
+  {
+   "id": "q809",
+   "question": "How far off is the central plains grid's own forecast of demand in its coldest hours, against its mildest?",
+   "status": "answered",
+   "sentence": "In part (no temperature held): in winter 2025/26 SPP's forecast of the morning before was off by 2.6% on average in its 50 heaviest hours and 1.8% over the whole winter, against 1.3% in April, May and October 2025.",
+   "figures": {
+    "winter_2023_hours": 2184,
+    "winter_2023_mape_pct": 1.9150028690709653,
+    "winter_2023_top50_mape_pct": 1.9033176780944148,
+    "winter_2023_top50_bias_pct": -0.8768884108247098,
+    "winter_2023_top_load_mw": 46500.0,
+    "winter_2024_hours": 2159,
+    "winter_2024_mape_pct": 1.8541970531970513,
+    "winter_2024_top50_mape_pct": 1.9832660454328486,
+    "winter_2024_top50_bias_pct": -0.6849673563353675,
+    "winter_2024_top_load_mw": 47912.0,
+    "winter_2025_hours": 2160,
+    "winter_2025_mape_pct": 1.793685181764739,
+    "winter_2025_top50_mape_pct": 2.64223281460821,
+    "winter_2025_top50_bias_pct": 0.16839267939597166,
+    "winter_2025_top_load_mw": 45422.0,
+    "mild_2024_hours": 2208,
+    "mild_2024_mape_pct": 1.4256943126502477,
+    "mild_2025_hours": 2208,
+    "mild_2025_mape_pct": 1.2637711327743555,
+    "mild_2026_hours": 2208,
+    "mild_2026_mape_pct": 1.3664487604279068
+   },
+   "spec": [],
+   "tables": [
+    "spp_mtlf_hourly"
+   ],
+   "careful": "In part: the table holds no temperature. SPP's mid-term load forecast made the morning before (the file published at 09:00 Central, horizons 15 to 38 hours) against its actual load, the mean absolute error in percent: in each winter (December to February, Central) all hours and its 50 hours of highest load, against all hours of April, May and October.",
+   "note": ""
+  },
+  {
+   "id": "q810",
+   "question": "How much battery capacity did America add in 2026, against 2025?",
+   "status": "answered",
+   "sentence": "In part (EIA-860M to October 2026): 13.1 GW of batteries began operating in January to October 2026, against 16.4 GW in all of 2025; another 7.9 GW was planned or being built for the rest of 2026.",
+   "figures": {
+    "mw_2024": 11066.0,
+    "units_2024": 204,
+    "mw_2025": 16377.400000000001,
+    "units_2025": 202,
+    "mwh_2025": 46709.200000000004,
+    "mw_2026": 13098.999999999998,
+    "units_2026": 156,
+    "mwh_2026": 35520.7,
+    "mw_rest_2026": 7907.200000000001,
+    "units_rest_2026": 99,
+    "change_2026_vs_2025_pct": -20.01782944789773
+   },
+   "spec": [],
+   "tables": [
+    "storage_capacity"
+   ],
+   "careful": "In part: the ERW's battery table from EIA-860M as of October 2026, nameplate MW of battery generators by the year they began operating (operating, and retired since); 2026 is January to October. Planned and under construction for 2026 given apart.",
+   "note": ""
+  },
+  {
+   "id": "q811",
+   "question": "In which state did homes use the most electricity each in the newest December held, and which the least?",
+   "status": "answered",
+   "sentence": "In December 2025, homes served by the utilities EIA samples each month used the most in North Dakota, 1,508 kWh (49 a day), and the least in California, 369 kWh (12 a day), about a quarter as much; the middle state used 936 kWh.",
+   "figures": {
+    "pr_kwh": 344.67868146895296,
+    "december": 2025,
+    "states": 51,
+    "top_state": "ND",
+    "top_kwh": 1508.4119006437015,
+    "top_kwh_per_day": 48.65844840786134,
+    "second_state": "WV",
+    "second_kwh": 1474.8465446338726,
+    "bottom_state": "CA",
+    "bottom_kwh": 369.2336742901083,
+    "bottom_kwh_per_day": 11.910763686777686,
+    "median_kwh": 935.6064430737274,
+    "all_kwh": 868.7800627095933,
+    "top_ratio_to_bottom": 4.085250088697318
+   },
+   "spec": [],
+   "tables": [
+    "eia861m_utility_sales_monthly"
+   ],
+   "careful": "In part: Form EIA-861M's monthly sample of utilities only (EIA's estimate for the utilities outside it is not in the table), residential sales over residential customers, kWh a customer for the month, sellers behind the meter left out (their customers also buy from a utility); the 50 states and DC ranked, Puerto Rico apart.",
+   "note": ""
+  },
+  {
+   "id": "q812",
+   "question": "In which state do the most homes have their own solar panels, as a share of homes?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table counts no homes, and holds only panels outside net metering, where most home panels sit. Of the 2,232 MW of such home solar it lists for 2025, Texas holds 1,894 MW.",
+   "figures": {
+    "year": 2025,
+    "states": 41,
+    "top_state": "TX",
+    "top_mw": 1893.7869999999998,
+    "us_mw": 2231.8189999999995
+   },
+   "spec": [],
+   "tables": [
+    "eia861_distributed_generation"
+   ],
+   "careful": "Refused as asked: eia861_distributed_generation holds distributed generation that is not net metered, by utility, and counts no homes; most home panels are net metered. What it holds: residential solar capacity outside net metering (pv_capacity_residential, MW, AC and DC as EIA gives them), by state, the newest year.",
+   "note": ""
+  },
+  {
+   "id": "q813",
+   "question": "Which region of Great Britain cut its electricity use the most since the earliest year held?",
+   "status": "answered",
+   "sentence": "The North East of England: its electricity use fell 28.5% from 2005 to 2024, the most of England's nine regions and Wales; London's fell least, 16.0%. A North East home's meter took 2,823 kWh in 2024, against 3,887 in 2005.",
+   "figures": {
+    "first_year": 2005,
+    "last_year": 2024,
+    "top_cut_region": "north_east",
+    "top_cut_pct": -28.538388161088868,
+    "top_cut_first_mwh": 13897020.419,
+    "top_cut_last_mwh": 9931034.789,
+    "least_cut_region": "london",
+    "least_cut_pct": -16.011015992397624,
+    "great_britain_inc_unallocated_pct_2015_2024": -13.31372774312467,
+    "scotland_inc_unallocated_pct_2015_2024": -17.28772781752803,
+    "top_cut_region_2015_2024": "north_east",
+    "england_pct": -20.888039833762672,
+    "north_east_domestic_kwh_per_meter_2005": 3887.0103656301035,
+    "north_east_domestic_kwh_per_meter_2024": 2823.0245972954654,
+    "england_domestic_kwh_per_meter_2005": 4617.764666481532,
+    "england_domestic_kwh_per_meter_2024": 3352.8414912916105
+   },
+   "spec": [],
+   "tables": [
+    "desnz_gb_regional_consumption_annual"
+   ],
+   "careful": "DESNZ's subnational electricity consumption, all meters (consumption_total, MWh), 2005 (the earliest year held) against 2024. Scotland's and Great Britain's series include the unallocated consumption from 2015 and not before: the nine regions of England and Wales are compared from 2005; Scotland and Great Britain from 2015 only.",
+   "note": ""
+  },
+  {
+   "id": "q814",
+   "question": "How much more electricity will American factories use by 2030 in EIA's 2026 outlook?",
+   "status": "answered",
+   "sentence": "Hardly any more: in EIA's 2026 outlook, factories' purchased electricity in 2030 runs from -6.9% to +1.5% against 2025 across its 11 cases (no Reference case is named); it rises in only 3 of them.",
+   "figures": {
+    "cases": 11,
+    "series": 18,
+    "series_all_held": true,
+    "low_case": "lowogs",
+    "low_pct": -6.928886908479215,
+    "high_case": "hm2026",
+    "high_pct": 1.5482342096805324,
+    "cb2026_2025_tbtu": 2555.113663,
+    "cb2026_2030_tbtu": 2547.390925,
+    "cb2026_pct": -0.3022463584235413,
+    "cb2026_2050_tbtu": 3057.640403,
+    "higheldmd_pct": -0.2890132974654791,
+    "cases_up": 3
+   },
+   "spec": [],
+   "tables": [
+    "eia_aeo_industrial"
+   ],
+   "careful": "In part: AEO2026 names no Reference case, so every case is given. Factories are the manufacturing industries: the purchased electricity series of each (18 series, trillion Btu; the bulk chemical hydrogen line and nonmanufacturing left out), 2030 against 2025.",
+   "note": ""
+  },
+  {
+   "id": "q815",
+   "question": "What is the oldest generator still running in America, and how old is the typical one?",
+   "status": "answered",
+   "sentence": "The oldest generators EIA lists as running began in 1891: 9 of them, the first Whiting in Wisconsin, a conventional hydroelectric unit of 0.5 MW. The typical generator began in 2010; the typical MW, in 2003.",
+   "figures": {
+    "generators": 28780,
+    "left_out": 0,
+    "oldest_year": 1891,
+    "oldest_month": 1,
+    "oldest_name": "Whiting",
+    "oldest_state": "WI",
+    "oldest_technology": "Conventional Hydroelectric",
+    "oldest_mw": 0.5,
+    "oldest_year_count": 9,
+    "before_1920": 654,
+    "median_year": 2010.0,
+    "mw_median_year": 2003,
+    "since_2015_pct_units": 39.85406532314107,
+    "since_2015_pct_mw": 30.454190950968037
+   },
+   "spec": [],
+   "tables": [
+    "eia860m_operating_generators"
+   ],
+   "careful": "EIA-860M's operating generators as of October 2026: the year and month each began operating; the typical one is the median year by generator and by nameplate MW.",
+   "note": ""
+  },
+  {
+   "id": "q816",
+   "question": "Which state's generating capacity grew the most over the last ten years held?",
+   "status": "answered",
+   "sentence": "Texas: its capacity grew 55.4 GW from 2014 to 2024, to 168.3 GW, 34% of the country's growth; Nevada grew fastest in percent (60%), and New Jersey lost the most (2.8 GW).",
+   "figures": {
+    "states_5gw_first_year": 41,
+    "first_year": 2014,
+    "last_year": 2024,
+    "states": 51,
+    "top_state": "TX",
+    "top_mw": 55403.0,
+    "top_first_mw": 112913.5,
+    "top_last_mw": 168316.5,
+    "top_pct_state": "NV",
+    "top_pct": 59.51245565177583,
+    "most_fall_state": "NJ",
+    "most_fall_mw": -2792.7999999999993,
+    "us_mw_change": 161994.1000000001,
+    "top_share_of_us_change_pct": 34.200628294487245,
+    "states_fell": 11
+   },
+   "spec": [],
+   "tables": [
+    "eia_state_capacity_annual"
+   ],
+   "careful": "EIA's net summer capacity by state, all producers and all sources (TOT, ALL), MW: the newest year held against ten years before; the fastest growth in percent over the states with at least 5,000 MW in the first year.",
+   "note": ""
+  },
+  {
+   "id": "q817",
+   "question": "On New Year's Day 2026, how much of the nuclear fleet's capacity was out, against the year's median day?",
+   "status": "answered",
+   "sentence": "On New Year's Day 2026, 2.9% of America's nuclear capacity was out (2,922 MW of 100 GW), against 5.5% on the median day of 2026 to October and 8.0% in 2025; on Christmas Day 2025, 1.9%.",
+   "figures": {
+    "nyd_2026_pct": 2.921978142841431,
+    "nyd_2026_out_mw": 2922.358,
+    "nyd_2026_cap_mw": 100013.0,
+    "nyd_2026_plants": 55,
+    "days_2025": 365,
+    "median_pct_2025": 7.97589522441159,
+    "last_day_2025": "2025-12-31",
+    "days_2026": 294,
+    "median_pct_2026": 5.470544952504287,
+    "last_day_2026": "2026-10-21",
+    "xmas_2025_pct": 1.8771657982813572,
+    "nyd_rank_2026_from_low": 97
+   },
+   "spec": [],
+   "tables": [
+    "eia_nuclear_outages_facility_daily"
+   ],
+   "careful": "EIA's daily nuclear outages by plant: the sum of the MW out over the sum of capacity, each day; New Year's Day 2026 against the median day of 2026 held (to 21 October) and of 2025.",
+   "note": ""
+  },
+  {
+   "id": "q818",
+   "question": "At what hour did California's demand peak on the shortest day of 2025, against the longest day?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds 56 days of CAISO's demand, 2018 to 2024, all from June to October; no day of 2025 and no shortest day.",
+   "figures": {
+    "days": 56,
+    "first_day": "2018-07-24",
+    "last_day": "2024-07-25",
+    "months": "06,07,08,09,10"
+   },
+   "spec": [],
+   "tables": [
+    "caiso_outlook_demand"
+   ],
+   "careful": "Refused as asked: caiso_outlook_demand holds 56 days of 2018 to 2024, all from June to October; no day of 2025 and no shortest day. The figures are the days held.",
+   "note": ""
+  },
+  {
+   "id": "q819",
+   "question": "In Texas's newest plan of capacity for the winter, how much comes from batteries, against gas?",
+   "status": "answered",
+   "sentence": "ERCOT's December 2025 report counts 24.2 GW of batteries for winter 2026/27, 13% of the 183 GW it counts, against 54.8 GW of gas, 30%; it counts 63% of the batteries' installed MW and 88% of gas's.",
+   "figures": {
+    "winter_total_mw": 183075.79000000004,
+    "storage_winter_mw": 24185.19,
+    "storage_winter_share_pct": 13.210479659817388,
+    "storage_installed_mw": 38660.12,
+    "storage_units": 413,
+    "gas_winter_mw": 54826.0,
+    "gas_winter_share_pct": 29.94716013515495,
+    "gas_installed_mw": 62176.22,
+    "gas_units": 435,
+    "storage_counted_of_installed_pct": 62.5584969731082,
+    "gas_counted_of_installed_pct": 88.1784064711557
+   },
+   "spec": [],
+   "tables": [
+    "ercot_cdr_units"
+   ],
+   "careful": "ERCOT's Capacity, Demand and Reserves report of December 2025 (the one held): each unit's capability counted for winter 2026/27 (x_winter_2026_2027, MW), summed by ERCOT's fuel; installed capacity beside it.",
+   "note": ""
+  },
+  {
+   "id": "q820",
+   "question": "In which month of 2026 did Texas hold back the most wind and solar power it could have made?",
+   "status": "answered",
+   "sentence": "In part (October and November 2026 held): October, 956 thousand MWh of wind and solar below what the units could have made, against 936 thousand in November; as a share, November's was higher (wind 7.5%, solar 6.6%).",
+   "figures": {
+    "months": "2026-10,2026-11",
+    "wind_below_hsl_mwh_2026-10": 590543.8,
+    "solar_below_hsl_mwh_2026-10": 365821.2,
+    "wind_below_hsl_share_pct_2026-10": 6.3796,
+    "solar_below_hsl_share_pct_2026-10": 5.5953,
+    "both_below_mwh_2026-10": 956365.0,
+    "wind_below_hsl_mwh_2026-11": 591245.47,
+    "solar_below_hsl_mwh_2026-11": 344586.74,
+    "wind_below_hsl_share_pct_2026-11": 7.4651,
+    "solar_below_hsl_share_pct_2026-11": 6.5659,
+    "both_below_mwh_2026-11": 935832.21,
+    "top_month": "2026-10"
+   },
+   "spec": [],
+   "tables": [
+    "ercot_wind_solar_hsl_monthly"
+   ],
+   "careful": "In part: the monthly table holds October and November 2026 only. ERCOT's wind and solar output below their high sustained limits (what the units could have made), MWh, and as a share of the limit, the whole system.",
+   "note": ""
+  }
+ ]
+}

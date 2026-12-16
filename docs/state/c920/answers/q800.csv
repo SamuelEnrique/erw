@@ -1,5 +1,5 @@
 # Chain 920, q800: Which state's balancing authorities cover the most counties, and which county lies in the most?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: Read as: which balancing authority lies in the most counties, and which county in the most authorities. A county is in an authority when EIA-861 (2025) lists a utility of it there.
 # eia_county_region: Retrieved: 20261118T012746Z (UTC) by warehouse/derived/eia_county_region.py
 # eia_county_region: Source: erw:eia_county_region the ERW's county to balancing authority rule, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/county_population_and_regions.md

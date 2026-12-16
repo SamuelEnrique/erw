@@ -1,0 +1,17 @@
+# Chain 920, q816: Which state's generating capacity grew the most over the last ten years held?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:28:12Z
+# Careful: EIA's net summer capacity by state, all producers and all sources (TOT, ALL), MW: the newest year held against ten years before; the fastest growth in percent over the states with at least 5,000 MW in the first year.
+# eia_state_capacity_annual: Retrieved: 20261021T211401Z (UTC) by warehouse/connectors/eia_state_capacity.py; 0 requests of 20
+# eia_state_capacity_annual: Source: eia:electricity/state-electricity-profiles/capability U.S. Energy Information Administration, State Electricity Profiles, net summer capacity (API v2, route electricity/state-electricity-profiles/capability), https://www.eia.gov/electricity/state/
+# eia_state_capacity_annual: File holds 56719 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_state_capacity_annual,eia_state_capacity:TX:TOT:ALL,net_summer_capacity_change_mw,2024-01-01T00:00:00Z,55403.0,change,Texas
+eia_state_capacity_annual,eia_state_capacity:CA:TOT:ALL,net_summer_capacity_change_mw,2024-01-01T00:00:00Z,22127.0,change,California
+eia_state_capacity_annual,eia_state_capacity:FL:TOT:ALL,net_summer_capacity_change_mw,2024-01-01T00:00:00Z,12571.899999999994,change,Florida
+eia_state_capacity_annual,eia_state_capacity:OK:TOT:ALL,net_summer_capacity_change_mw,2024-01-01T00:00:00Z,7858.399999999998,change,Oklahoma
+eia_state_capacity_annual,eia_state_capacity:IA:TOT:ALL,net_summer_capacity_change_mw,2024-01-01T00:00:00Z,6719.700000000001,change,Iowa
+eia_state_capacity_annual,eia_state_capacity:NV:TOT:ALL,net_summer_capacity_change_mw,2024-01-01T00:00:00Z,6240.0,change,Nevada
+eia_state_capacity_annual,eia_state_capacity:PA:TOT:ALL,net_summer_capacity_change_mw,2024-01-01T00:00:00Z,6132.399999999994,change,Pennsylvania
+eia_state_capacity_annual,eia_state_capacity:NC:TOT:ALL,net_summer_capacity_change_mw,2024-01-01T00:00:00Z,5838.5999999999985,change,North Carolina
+eia_state_capacity_annual,eia_state_capacity:KS:TOT:ALL,net_summer_capacity_change_mw,2024-01-01T00:00:00Z,5129.300000000001,change,Kansas
+eia_state_capacity_annual,eia_state_capacity:CO:TOT:ALL,net_summer_capacity_change_mw,2024-01-01T00:00:00Z,4883.999999999998,change,Colorado

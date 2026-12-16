@@ -1,5 +1,5 @@
 # Chain 920, q788: In Texas, which months hold the peaks that set big users' transmission bills, and has a winter month ever held one?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: ERCOT's Four Coincident Peak calculations: the interval of each month that ERCOT names, with its load; the years held, 2018 to 2025 less 2021.
 # ercot_4cp_intervals: Retrieved: 20261020T102319Z (UTC) by warehouse/connectors/ercot_4cp.py
 # ercot_4cp_intervals: Source: ercot:NP9-83-M ERCOT, Four Coincident Peak Calculations (report type 13037; prior years: the page's Key Documents), https://www.ercot.com/mktinfo/data_agg/4cp

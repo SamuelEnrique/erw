@@ -1,5 +1,5 @@
 # Chain 920, q798: Which energy story of the autumn did the most other stories link to?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: The table links each story to its classification (sector, place, opposition, tone), not one story to another. The stories classified, their weeks and sectors.
 # attention_story_links: Retrieved: 20261130T055427Z (UTC) by warehouse/derived/attention_index.py
 # attention_story_links: File holds 8120 rows, 2026-10-05T17:03:00Z to 2026-11-17T12:00:00Z. This run wrote 8119 rows: 0 new, 8119 replacing earlier rows with the same (event_id); 1 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.

@@ -1,5 +1,5 @@
 # Chain 920, q784: In which month does the sun give the lower 48 states their smallest share of power, and how small is it?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: The ERW's mix profile holds the seven ISO grids, not the lower 48: their solar MWh over their net generation, month by month, over the complete days of each month, in the latest calendar year whose twelve months all hold the seven.
 # generation_mix_hourly_profile: Retrieved: 20261215T050636Z (UTC) by warehouse/derived/mix_profile.py
 # generation_mix_hourly_profile: Source: erw:generation_mix_hourly EIA Form EIA-930 hourly net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx); California from 2025-12-16T08:00:00Z is CAISO's own supply by fuel (caiso_fuel_supply; source erw:generation_mix_hourly_caiso), the warehouse's one join (docs/methods/eia930_caiso_break.md); read by this run from 

@@ -1,5 +1,5 @@
 # Chain 920, q793: Which grid operator's queue of projects waiting to connect grew the most over the latest year held?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: Answered in part: Berkeley Lab's Queued Up (2026 edition) as the ERW sums it gives the MW of requests entered each year, the newest 2025, not the change in a queue's size. Nine grids (the US total left out).
 # interconnection_queue_summary: Retrieved: 20261120T113505Z (UTC) by warehouse/derived/queue_summary.py
 # interconnection_queue_summary: Source: erw:interconnection_queue_summary from lbnl:queued_up, Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics

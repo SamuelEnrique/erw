@@ -1,5 +1,5 @@
 # Chain 920, q786: In Ireland, which month uses the most electricity, and how far above the year's lightest month is December?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: CSO's net electricity output (not use: the table holds output), MWh a month, the mean of each calendar month over the whole years 2015 to 2025.
 # cso_ireland_electricity_monthly: Retrieved: 20261024T065859Z (UTC) by warehouse/connectors/cso_ireland_electricity.py; the answer retrieved 2026-10-24T06:48:25Z; updated 2026-10-09T11:00:00.000Z
 # cso_ireland_electricity_monthly: Source: cso:MSM01 Central Statistics Office, Ireland, PxStat, table MSM01, https://data.cso.ie/table/MSM01

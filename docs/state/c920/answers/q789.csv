@@ -1,5 +1,5 @@
 # Chain 920, q789: Where in Texas did power sell furthest below the hub price over the latest year held?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: Answered in part: the table holds the spread of ERCOT's settlement points' basis to the hub average by month and class, not the points by name. The 10th percentile of the points' monthly mean daily basis (USD/MWh), day-ahead, October 2025 to October 2026.
 # node_basis_summary: Retrieved: 20261215T173222Z (UTC) by warehouse/derived/node_basis.py
 # node_basis_summary: Source: erw:node_basis ERW derived table, the node basis (docs/methods/node_basis.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/node_basis.md

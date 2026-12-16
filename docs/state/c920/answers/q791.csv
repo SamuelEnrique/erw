@@ -1,5 +1,5 @@
 # Chain 920, q791: In which grid did congestion add the most to the price of power in December 2025, against its average month?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: Answered in part: the table holds SPP's two hubs and CAISO's seven points. The day-ahead price's congestion part (USD/MWh), the mean of December 2025 against the mean of 2025's twelve months.
 # price_congestion_monthly: Retrieved: 20261216T030107Z (UTC) by warehouse/derived/congestion_page.py
 # price_congestion_monthly: Source: erw:price_congestion_monthly ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_congestion.md

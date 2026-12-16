@@ -1,5 +1,5 @@
 # Chain 920, q781: How much solar and wind power does California throw away in December, against April?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: CAISO's daily curtailment of solar and of wind (curtailed_solar_day_mwh and curtailed_wind_day_mwh, every reason), MWh summed over the month; 2019 to 2025, every day of each month held.
 # caiso_curtailment_intervals: Retrieved: 20261204T182855Z (UTC) by warehouse/connectors/caiso_curtailment_intervals.py
 # caiso_curtailment_intervals: Source: caiso:production_curtailments California ISO, Production and curtailments data (5-minute), https://www.caiso.com/library/production-curtailments-data; 0 workbooks

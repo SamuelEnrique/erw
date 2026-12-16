@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T18:08:11Z",
+ "built": "2026-12-16T18:28:18Z",
  "tables": {
   "caiso_curtailment_intervals": [
    "# Retrieved: 20261204T182855Z (UTC) by warehouse/connectors/caiso_curtailment_intervals.py",
@@ -8,11 +8,11 @@
    "# File holds 487933 rows, 2019-01-01T00:00:00Z to 2026-12-04T07:00:00Z. This run wrote 19653 rows: 1464 new, 18189 replacing earlier rows with the same (entity, variable, ts_utc); 468280 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
   ],
   "storage_daily_cycle": [
-   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
-   "# Retrieved: 20261214T153229Z (UTC) by warehouse/derived/storage_daily_cycle.py",
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T083421Z (UTC) by warehouse/derived/storage_daily_cycle.py",
    "# Source: erw:storage_daily_cycle ERW derived table, storage method (docs/methods/storage.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage.md",
    "# Source: erw:storage_daily_cycle_caiso the CAISO rows (ba ciso, entity caiso:ISO), from CAISO's Today's Outlook Total batteries, 5-minute values averaged to hours, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage.md#caiso",
-   "# File holds 15813 rows, rewritten whole by this run."
+   "# File holds 15844 rows, rewritten whole by this run."
   ],
   "ercot_wind_solar_output_hourly": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261020T063359Z-github (2026-10-20T06:33:59Z); that run's own header of the table follows",
@@ -93,10 +93,10 @@
    "# File holds 26712 rows, 2026-11-15T00:00:00Z to 2026-11-21T23:00:00Z. This run wrote 26712 rows: 26712 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
   ],
   "grid_network_nodes": [
-   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
-   "# Retrieved: 20261214T151238Z (UTC) by warehouse/derived/grid_network.py",
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T081442Z (UTC) by warehouse/derived/grid_network.py",
    "# Source: erw:grid_network ERW derived table, grid network method (docs/methods/grid_network.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_network.md",
-   "# File holds 84 rows, 2026-12-06T00:00:00Z to 2026-12-12T23:00:00Z. This run wrote 84 rows: 84 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+   "# File holds 84 rows, 2026-12-08T00:00:00Z to 2026-12-14T23:00:00Z. This run wrote 84 rows: 84 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
   ],
   "resource_layer_features": [
    "# Source: erw:resource_layer_features the ERW's reduction of each publisher's file (warehouse/connectors/resource_layers.py): wind_speed_100m: National Laboratory of the Rockies (NLR), until 2025 the National Renewable Energy Laboratory (NREL), https://www.nlr.gov/docs/libraries/gis/us-wind-data.zip (sha256 3c9f29dedc92e6ef8107ba0272575d255d91fee6d96a7c455c8365bbeae6d109); solar_ghi: National Labo",
@@ -430,7 +430,7 @@
    "id": "q788",
    "question": "In Texas, which months hold the peaks that set big users' transmission bills, and has a winter month ever held one?",
    "status": "answered",
-   "sentence": "All 28 of the peaks held (7 years) fell in June to September, 7 in each month; none in winter. The highest, 85,637 MW, was at 17:00 on 2023-08-10.",
+   "sentence": "All 28 of the peaks held (7 years) fell in June to September, 7 in each month; none in winter. The highest, 85,637 MW, was in the 15 minutes ending 17:00 Central time on 2023-08-10.",
    "figures": {
     "intervals": 28,
     "years": 7,

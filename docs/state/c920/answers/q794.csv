@@ -1,5 +1,5 @@
 # Chain 920, q794: How far apart are the published estimates of what a battery earns in a year?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: The table holds NLR's 2025 ATB cases of a battery's costs and assumptions, not its earnings: the 4-hour utility battery's capital cost (USD/kW, 2023 dollars) in the Advanced, Moderate and Conservative cases.
 # battery_sourced_ranges: Source: nlr:atb-2025-v1 National Laboratory of the Rockies (NLR), 2025 Electricity Annual Technology Baseline (ATB), workbook 2025_v1_Workbook_08-27-2026.xlsx, sheet Utility-Scale Battery - R&D (battery costs from Cole, Ramasamy and Olmez Turan, Cost Projections for Utility-Scale Battery Storage: 2025 Update, NREL/TP-6A40-93281), https://data.openei.org/files/8759/2025_v1_Workbook_08-27-2026.xls
 # battery_sourced_ranges: Retrieved: 20261019T124018Z (UTC) by warehouse/connectors/battery_sourced_ranges.py (the workbook kept at 2026-10-19T06:12:19Z)

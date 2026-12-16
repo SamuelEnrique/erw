@@ -1,0 +1,58 @@
+# Chain 920, q811: In which state did homes use the most electricity each in the newest December held, and which the least?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:28:12Z
+# Careful: In part: Form EIA-861M's monthly sample of utilities only (EIA's estimate for the utilities outside it is not in the table), residential sales over residential customers, kWh a customer for the month, sellers behind the meter left out (their customers also buy from a utility); the 50 states and DC ranked, Puerto Rico apart.
+# eia861m_utility_sales_monthly: Retrieved: 20261023T001808Z (UTC) by warehouse/connectors/eia861m_sales.py; files' Last-Modified 2017: Tue, 29 Jan 2019 17:09:19 GMT; 2018: Tue, 29 Oct 2019 13:27:31 GMT; 2019: Thu, 29 Oct 2020 17:20:25 GMT; 2020: Mon, 29 Nov 2021 19:11:20 GMT; 2021: Wed, 23 Nov 2022 16:44:36 GMT; 2022: Wed, 01 Nov 2023 13:37:25 GMT; 2023: Mon, 25 Nov 2024 18:08:15 GMT; 2024: Mon, 27 Oct 2025 14:30:51 GMT; 2025:
+# eia861m_utility_sales_monthly: Source: eia:eia861m U.S. Energy Information Administration, Form EIA-861M, sales to ultimate customers, https://www.eia.gov/electricity/data/eia861m/
+# eia861m_utility_sales_monthly: File holds 1051488 rows, one snapshot; the previous file held 1145088 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861m_utility_sales_monthly,eia861m:ND,residential_kwh_per_customer,2025-12-01T00:00:00Z,1508.4119006437015,state,North Dakota
+eia861m_utility_sales_monthly,eia861m:WV,residential_kwh_per_customer,2025-12-01T00:00:00Z,1474.8465446338726,state,West Virginia
+eia861m_utility_sales_monthly,eia861m:VA,residential_kwh_per_customer,2025-12-01T00:00:00Z,1395.174588368331,state,Virginia
+eia861m_utility_sales_monthly,eia861m:KY,residential_kwh_per_customer,2025-12-01T00:00:00Z,1317.894643246098,state,Kentucky
+eia861m_utility_sales_monthly,eia861m:NC,residential_kwh_per_customer,2025-12-01T00:00:00Z,1270.3440958620815,state,North Carolina
+eia861m_utility_sales_monthly,eia861m:TN,residential_kwh_per_customer,2025-12-01T00:00:00Z,1232.4982947774106,state,Tennessee
+eia861m_utility_sales_monthly,eia861m:MD,residential_kwh_per_customer,2025-12-01T00:00:00Z,1199.304994354223,state,Maryland
+eia861m_utility_sales_monthly,eia861m:AL,residential_kwh_per_customer,2025-12-01T00:00:00Z,1193.084252886055,state,Alabama
+eia861m_utility_sales_monthly,eia861m:SC,residential_kwh_per_customer,2025-12-01T00:00:00Z,1181.7551163008125,state,South Carolina
+eia861m_utility_sales_monthly,eia861m:DE,residential_kwh_per_customer,2025-12-01T00:00:00Z,1156.5538107918571,state,Delaware
+eia861m_utility_sales_monthly,eia861m:MO,residential_kwh_per_customer,2025-12-01T00:00:00Z,1131.7434520803872,state,Missouri
+eia861m_utility_sales_monthly,eia861m:MS,residential_kwh_per_customer,2025-12-01T00:00:00Z,1117.242054111333,state,Mississippi
+eia861m_utility_sales_monthly,eia861m:GA,residential_kwh_per_customer,2025-12-01T00:00:00Z,1100.6563826310744,state,Georgia
+eia861m_utility_sales_monthly,eia861m:OH,residential_kwh_per_customer,2025-12-01T00:00:00Z,1092.7121672279825,state,Ohio
+eia861m_utility_sales_monthly,eia861m:WA,residential_kwh_per_customer,2025-12-01T00:00:00Z,1082.5412639621084,state,Washington
+eia861m_utility_sales_monthly,eia861m:AR,residential_kwh_per_customer,2025-12-01T00:00:00Z,1081.5729784111572,state,Arkansas
+eia861m_utility_sales_monthly,eia861m:SD,residential_kwh_per_customer,2025-12-01T00:00:00Z,1080.11614208939,state,South Dakota
+eia861m_utility_sales_monthly,eia861m:IN,residential_kwh_per_customer,2025-12-01T00:00:00Z,1072.6907023119777,state,Indiana
+eia861m_utility_sales_monthly,eia861m:NE,residential_kwh_per_customer,2025-12-01T00:00:00Z,1062.411656639344,state,Nebraska
+eia861m_utility_sales_monthly,eia861m:OK,residential_kwh_per_customer,2025-12-01T00:00:00Z,1051.5889364727984,state,Oklahoma
+eia861m_utility_sales_monthly,eia861m:LA,residential_kwh_per_customer,2025-12-01T00:00:00Z,1035.8779815182158,state,Louisiana
+eia861m_utility_sales_monthly,eia861m:ID,residential_kwh_per_customer,2025-12-01T00:00:00Z,1026.7708887939975,state,Idaho
+eia861m_utility_sales_monthly,eia861m:PA,residential_kwh_per_customer,2025-12-01T00:00:00Z,1013.574709528318,state,Pennsylvania
+eia861m_utility_sales_monthly,eia861m:WY,residential_kwh_per_customer,2025-12-01T00:00:00Z,1004.8900618593213,state,Wyoming
+eia861m_utility_sales_monthly,eia861m:OR,residential_kwh_per_customer,2025-12-01T00:00:00Z,956.4146244322584,state,Oregon
+eia861m_utility_sales_monthly,eia861m:MT,residential_kwh_per_customer,2025-12-01T00:00:00Z,935.6064430737274,state,Montana
+eia861m_utility_sales_monthly,eia861m:IA,residential_kwh_per_customer,2025-12-01T00:00:00Z,876.4160780125708,state,Iowa
+eia861m_utility_sales_monthly,eia861m:FL,residential_kwh_per_customer,2025-12-01T00:00:00Z,850.6226560981104,state,Florida
+eia861m_utility_sales_monthly,eia861m:KS,residential_kwh_per_customer,2025-12-01T00:00:00Z,837.1373161069416,state,Kansas
+eia861m_utility_sales_monthly,eia861m:CT,residential_kwh_per_customer,2025-12-01T00:00:00Z,828.8221123418908,state,Connecticut
+eia861m_utility_sales_monthly,eia861m:TX,residential_kwh_per_customer,2025-12-01T00:00:00Z,813.7005392113832,state,Texas
+eia861m_utility_sales_monthly,eia861m:AK,residential_kwh_per_customer,2025-12-01T00:00:00Z,764.0156569780198,state,Alaska
+eia861m_utility_sales_monthly,eia861m:VT,residential_kwh_per_customer,2025-12-01T00:00:00Z,761.0865239813605,state,Vermont
+eia861m_utility_sales_monthly,eia861m:NH,residential_kwh_per_customer,2025-12-01T00:00:00Z,749.3647567827106,state,New Hampshire
+eia861m_utility_sales_monthly,eia861m:MN,residential_kwh_per_customer,2025-12-01T00:00:00Z,741.3586306825523,state,Minnesota
+eia861m_utility_sales_monthly,eia861m:WI,residential_kwh_per_customer,2025-12-01T00:00:00Z,722.1257570267392,state,Wisconsin
+eia861m_utility_sales_monthly,eia861m:DC,residential_kwh_per_customer,2025-12-01T00:00:00Z,717.8430154512082,state,the District of Columbia
+eia861m_utility_sales_monthly,eia861m:UT,residential_kwh_per_customer,2025-12-01T00:00:00Z,699.3280608000806,state,Utah
+eia861m_utility_sales_monthly,eia861m:AZ,residential_kwh_per_customer,2025-12-01T00:00:00Z,697.1517606244349,state,Arizona
+eia861m_utility_sales_monthly,eia861m:MI,residential_kwh_per_customer,2025-12-01T00:00:00Z,690.5050809455796,state,Michigan
+eia861m_utility_sales_monthly,eia861m:IL,residential_kwh_per_customer,2025-12-01T00:00:00Z,687.9867637719744,state,Illinois
+eia861m_utility_sales_monthly,eia861m:NJ,residential_kwh_per_customer,2025-12-01T00:00:00Z,686.387949392819,state,New Jersey
+eia861m_utility_sales_monthly,eia861m:CO,residential_kwh_per_customer,2025-12-01T00:00:00Z,644.3872349811354,state,Colorado
+eia861m_utility_sales_monthly,eia861m:NV,residential_kwh_per_customer,2025-12-01T00:00:00Z,643.347640753413,state,Nevada
+eia861m_utility_sales_monthly,eia861m:NM,residential_kwh_per_customer,2025-12-01T00:00:00Z,640.7286078261075,state,New Mexico
+eia861m_utility_sales_monthly,eia861m:RI,residential_kwh_per_customer,2025-12-01T00:00:00Z,616.2786126701317,state,Rhode Island
+eia861m_utility_sales_monthly,eia861m:NY,residential_kwh_per_customer,2025-12-01T00:00:00Z,586.4725348846043,state,New York
+eia861m_utility_sales_monthly,eia861m:MA,residential_kwh_per_customer,2025-12-01T00:00:00Z,581.297592047175,state,Massachusetts
+eia861m_utility_sales_monthly,eia861m:ME,residential_kwh_per_customer,2025-12-01T00:00:00Z,525.5934173296828,state,Maine
+eia861m_utility_sales_monthly,eia861m:HI,residential_kwh_per_customer,2025-12-01T00:00:00Z,508.49141241554344,state,Hawaii
+eia861m_utility_sales_monthly,eia861m:CA,residential_kwh_per_customer,2025-12-01T00:00:00Z,369.2336742901083,state,California

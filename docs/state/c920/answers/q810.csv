@@ -1,0 +1,11 @@
+# Chain 920, q810: How much battery capacity did America add in 2026, against 2025?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:28:12Z
+# Careful: In part: the ERW's battery table from EIA-860M as of October 2026, nameplate MW of battery generators by the year they began operating (operating, and retired since); 2026 is January to October. Planned and under construction for 2026 given apart.
+# storage_capacity: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# storage_capacity: Retrieved: 20261216T083447Z (UTC) by warehouse/derived/storage_capacity.py
+# storage_capacity: Source: erw:storage_capacity ERW derived table, storage method (docs/methods/storage.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage.md
+table,entity,variable,ts_utc,value,role,label
+storage_capacity,storage_capacity:US,battery_mw_began_operating,2024-01-01T00:00:00Z,11066.0,added,2024
+storage_capacity,storage_capacity:US,battery_mw_began_operating,2025-01-01T00:00:00Z,16377.400000000001,added,2025
+storage_capacity,storage_capacity:US,battery_mw_began_operating,2026-01-01T00:00:00Z,13098.999999999998,added,2026
+storage_capacity,storage_capacity:US,battery_mw_planned,2026-01-01T00:00:00Z,7907.200000000001,planned,2026 rest

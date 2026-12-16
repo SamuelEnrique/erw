@@ -1,5 +1,5 @@
 # Chain 920, q787: In Belgium, how much less electricity is used in the week between Christmas and New Year than in the first week of December?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: Energy-Charts' hourly load for Belgium, MW; the mean of 25 to 31 December against 1 to 7 December, Brussels days, 2020 to 2025.
 # energy_charts_belgium_hourly: Retrieved: 20261024T041237Z (UTC) by warehouse/connectors/energy_charts_belgium.py; the years retrieved 2020 2026-10-24T03:46:18Z, 2021 2026-10-24T03:46:55Z, 2022 2026-10-24T03:47:33Z, 2023 2026-10-24T03:48:10Z, 2024 2026-10-24T03:48:47Z, 2025 2026-10-24T03:46:02Z, 2026 2026-10-24T03:49:24Z
 # energy_charts_belgium_hourly: Source: energy_charts:public_power_be Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, Belgium, https://energy-charts.info/charts/power/chart.htm?l=en&c=BE

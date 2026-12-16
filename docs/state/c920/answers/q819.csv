@@ -1,0 +1,21 @@
+# Chain 920, q819: In Texas's newest plan of capacity for the winter, how much comes from batteries, against gas?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:28:12Z
+# Careful: ERCOT's Capacity, Demand and Reserves report of December 2025 (the one held): each unit's capability counted for winter 2026/27 (x_winter_2026_2027, MW), summed by ERCOT's fuel; installed capacity beside it.
+# ercot_cdr_units: Retrieved: 20261023T033049Z (UTC) by warehouse/connectors/ercot_cdr_units.py (the workbook as saved: 2026-10-23T01:40:30Z)
+# ercot_cdr_units: Source: ercot:cdr:unit_details Electric Reliability Council of Texas (ERCOT), Capacity, Demand and Reserves Report, Unit Details, https://www.ercot.com/gridinfo/resource
+# ercot_cdr_units: File holds 1772 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ercot_cdr_units,ercot_cdr:GAS,winter_2026_2027_mw,2026-12-01T00:00:00Z,54826.0,winter,GAS
+ercot_cdr_units,ercot_cdr:WIND-O,winter_2026_2027_mw,2026-12-01T00:00:00Z,29913.7,winter,WIND-O
+ercot_cdr_units,ercot_cdr:SOLAR-O,winter_2026_2027_mw,2026-12-01T00:00:00Z,28269.5,winter,SOLAR-O
+ercot_cdr_units,ercot_cdr:STORAGE,winter_2026_2027_mw,2026-12-01T00:00:00Z,24185.19,winter,STORAGE
+ercot_cdr_units,ercot_cdr:COAL,winter_2026_2027_mw,2026-12-01T00:00:00Z,12725.0,winter,COAL
+ercot_cdr_units,ercot_cdr:SOLAR-W,winter_2026_2027_mw,2026-12-01T00:00:00Z,8985.2,winter,SOLAR-W
+ercot_cdr_units,ercot_cdr:SOLAR-FW,winter_2026_2027_mw,2026-12-01T00:00:00Z,6053.9,winter,SOLAR-FW
+ercot_cdr_units,ercot_cdr:WIND-C,winter_2026_2027_mw,2026-12-01T00:00:00Z,5861.6,winter,WIND-C
+ercot_cdr_units,ercot_cdr:NUCLEAR,winter_2026_2027_mw,2026-12-01T00:00:00Z,5153.2,winter,NUCLEAR
+ercot_cdr_units,ercot_cdr:WIND-P,winter_2026_2027_mw,2026-12-01T00:00:00Z,4829.2,winter,WIND-P
+ercot_cdr_units,ercot_cdr:MWH,winter_2026_2027_mw,2026-12-01T00:00:00Z,1220.0,winter,MWH
+ercot_cdr_units,ercot_cdr:HYDRO,winter_2026_2027_mw,2026-12-01T00:00:00Z,568.7,winter,HYDRO
+ercot_cdr_units,ercot_cdr:DIESEL,winter_2026_2027_mw,2026-12-01T00:00:00Z,353.8,winter,DIESEL
+ercot_cdr_units,ercot_cdr:BIOMASS,winter_2026_2027_mw,2026-12-01T00:00:00Z,130.79999999999998,winter,BIOMASS

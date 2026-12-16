@@ -1,11 +1,11 @@
 # Chain 920, q796: In the ERW's map of the grids, which grid has the most links to others, and how many?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: The ERW's grid network: a link is a pair of balancing authorities with flows reported in the week held (15 to 22 November 2026); EIA's regions and country totals are not in it. grid_network_nodes adds nothing to the count.
 # grid_network_links: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261123T155900Z-github (2026-11-23T15:59:00Z); that run's own header of the table follows
 # grid_network_links: Retrieved: 20261123T145101Z (UTC) by warehouse/derived/grid_network.py
 # grid_network_links: Source: erw:grid_network ERW derived table, grid network method (docs/methods/grid_network.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_network.md
-# grid_network_nodes: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
-# grid_network_nodes: Retrieved: 20261214T151238Z (UTC) by warehouse/derived/grid_network.py
+# grid_network_nodes: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# grid_network_nodes: Retrieved: 20261216T081442Z (UTC) by warehouse/derived/grid_network.py
 # grid_network_nodes: Source: erw:grid_network ERW derived table, grid network method (docs/methods/grid_network.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_network.md
 table,entity,variable,ts_utc,value,role,label
 grid_network_links,eia930:BPAT,links,2026-11-15T00:00:00Z,18.0,links,BPAT

@@ -249,7 +249,7 @@ def main():
     for r in cp[cp.x_year == 2025].itertuples():
         set_("q788", f, f"y2025_{str(r.x_month)[5:7]}_mw", float(r.value))
     A["q788"]["sentence"] = (f"All {f['intervals']} of the peaks held ({f['years']} years) fell in June to September, {f['intervals_month_06']} in each month; none in winter. "
-                             f"The highest, {f['highest_mw']:,.0f} MW, was at {t.x_interval_local[11:]} on {t.x_interval_local[:10]}.")
+                             f"The highest, {f['highest_mw']:,.0f} MW, was in the 15 minutes ending {t.x_interval_local[11:]} Central time on {t.x_interval_local[:10]}.")
 
     # ================= PC. Markets at the year's end
     # ---------------- q789: below the hub

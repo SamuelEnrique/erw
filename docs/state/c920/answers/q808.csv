@@ -1,0 +1,23 @@
+# Chain 920, q808: Which pair of neighbouring grids sent the most power between them in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:28:12Z
+# Careful: The ERW's interchange between pairs of balancing authorities (x_level ba, EIA-930 as the two sides report it), MWh: a pair's flow is the sum of its daily net flows, 1 to 14 December (Eastern days); a negative flow runs from the second to the first.
+# interchange_pair_daily: Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py
+# interchange_pair_daily: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md
+# interchange_pair_daily: File holds 557821 rows, one build; rebuilt whole by each run.
+table,entity,variable,ts_utc,value,role,label
+interchange_pair_daily,eia930:AZPS-SRP,interchange_mwh_1_14_december,2026-12-01T00:00:00Z,-1335919.0,dec2026,AZPS-SRP
+interchange_pair_daily,eia930:MISO-TVA,interchange_mwh_1_14_december,2026-12-01T00:00:00Z,769964.5,dec2026,MISO-TVA
+interchange_pair_daily,eia930:NYIS-PJM,interchange_mwh_1_14_december,2026-12-01T00:00:00Z,-628350.0,dec2026,NYIS-PJM
+interchange_pair_daily,eia930:BPAT-PSEI,interchange_mwh_1_14_december,2026-12-01T00:00:00Z,613364.0,dec2026,BPAT-PSEI
+interchange_pair_daily,eia930:AZPS-CISO,interchange_mwh_1_14_december,2026-12-01T00:00:00Z,527832.0,dec2026,AZPS-CISO
+interchange_pair_daily,eia930:MISO-PJM,interchange_mwh_1_14_december,2026-12-01T00:00:00Z,-502330.0,dec2026,MISO-PJM
+interchange_pair_daily,eia930:BPAT-NWMT,interchange_mwh_1_14_december,2026-12-01T00:00:00Z,-492987.0,dec2026,BPAT-NWMT
+interchange_pair_daily,eia930:CISO-NEVP,interchange_mwh_1_14_december,2026-12-01T00:00:00Z,-452084.0,dec2026,CISO-NEVP
+interchange_pair_daily,eia930:AZPS-SRP,interchange_mwh_1_14_december,2025-12-01T00:00:00Z,-1163757.5,dec2025,AZPS-SRP
+interchange_pair_daily,eia930:NYIS-PJM,interchange_mwh_1_14_december,2025-12-01T00:00:00Z,-1098932.5,dec2025,NYIS-PJM
+interchange_pair_daily,eia930:MISO-PJM,interchange_mwh_1_14_december,2025-12-01T00:00:00Z,-724336.5,dec2025,MISO-PJM
+interchange_pair_daily,eia930:BPAT-PSEI,interchange_mwh_1_14_december,2025-12-01T00:00:00Z,717605.0,dec2025,BPAT-PSEI
+interchange_pair_daily,eia930:MISO-TVA,interchange_mwh_1_14_december,2025-12-01T00:00:00Z,620624.5,dec2025,MISO-TVA
+interchange_pair_daily,eia930:CISO-LDWP,interchange_mwh_1_14_december,2025-12-01T00:00:00Z,-562737.0,dec2025,CISO-LDWP
+interchange_pair_daily,eia930:CPLE-PJM,interchange_mwh_1_14_december,2025-12-01T00:00:00Z,547094.5,dec2025,CPLE-PJM
+interchange_pair_daily,eia930:SCEG-SOCO,interchange_mwh_1_14_december,2025-12-01T00:00:00Z,-525320.0,dec2025,SCEG-SOCO

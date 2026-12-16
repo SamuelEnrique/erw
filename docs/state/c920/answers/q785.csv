@@ -1,5 +1,5 @@
 # Chain 920, q785: In Brazil, where Christmas falls in summer, do homes use more electricity in December than in June?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: EPE's monthly consumption of the residential class (captive and free customers, every state), MWh; December against June of the same year, 2011 to 2025.
 # epe_brazil_consumption_monthly: Retrieved: 20261024T115620Z (UTC) by warehouse/connectors/epe_brazil_electricity.py; the workbook retrieved 2026-10-24T11:53:13Z; last modified 2026-06-03T16:54:55Z
 # epe_brazil_consumption_monthly: Source: epe:anuario_dados_brutos EPE, Dados do Anuario Estatistico de Energia Eletrica, Dados Brutos, https://www.epe.gov.br/pt/publicacoes-dados-abertos/dados-abertos/dados-do-anuario-estatistico-de-energia-eletrica

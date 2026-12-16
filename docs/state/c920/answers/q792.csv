@@ -1,5 +1,5 @@
 # Chain 920, q792: How many applications to export liquefied natural gas did the Department of Energy receive in 2026, against 2025?
-# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:08:11Z
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
 # Careful: DOE's Summary of LNG Export Applications as of 30 September 2026: one row an application; the year filed is the docket number's first two digits. 2026 is January to September at most.
 # doe_lng_export_applications: Retrieved: 20261023T184648Z (UTC) by warehouse/connectors/doe_lng_exports.py; the PDF retrieved 2026-10-23T18:41:41Z, last modified 2026-09-30T19:13:59Z
 # doe_lng_export_applications: Source: doe:lng_export_applications U.S. Department of Energy, Hydrocarbons and Geothermal Energy Office, Summary of LNG Export Applications of the Lower 48 States, https://www.energy.gov/fecm/articles/summary-lng-export-applications-lower-48-states
