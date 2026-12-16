@@ -1,5 +1,5 @@
 # Chain 920, q1066: Which state added the most battery power to its grid from January to October 2026, and how much?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:51:49Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:53:10Z
 # Careful: Refused as asked: the ERW's storage build-out (from EIA's generator inventory) is by grid operator, the rest of the US and the total, not by state. Each one's operating battery MW at the end of October 2026 less that at the end of December 2025, and the same for 2025 (October 2025 less December 2024).
 # storage_buildout_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows
 # storage_buildout_monthly: Retrieved: 20261125T150739Z (UTC) by warehouse/derived/storage_buildout.py

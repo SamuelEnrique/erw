@@ -1,5 +1,5 @@
 # Chain 920, q1069: In the federal map of transmission lines of November 2026, which owner holds the most miles of line of 345 kV or more?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:51:49Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:53:10Z
 # Careful: HIFLD's electric power transmission lines: the length (km on a sphere, given in miles) of lines of 345 kV or more, summed by HIFLD's owner as printed; an owner given as NOT AVAILABLE is left out of the ranking but counted in the total.
 # hifld_transmission_lines: Retrieved: 20261120T024853Z (UTC) by warehouse/connectors/hifld_lines.py get; built 20261120T030904Z (UTC) by its build
 # hifld_transmission_lines: Source: hifld:transmission_lines Homeland Infrastructure Foundation-Level Data (HIFLD), Electric Power Transmission Lines (ORNL, NGA HSIP), as served by Penn State's PASDA: https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/178/query where VOLTAGE>=230, in batches (sha256 ba039a3a2b7259dc6b474d2ffcf408f3bd3f628dfd7cab5ef5e7cf513094de10, saved at warehouse/raw/hifld

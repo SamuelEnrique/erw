@@ -202,6 +202,13 @@ def main():
         rows.append(row(T, f"usdm:{s}", "d2", f"{prev}T00:00:00Z", zp[s], "a year before (pct)", s))
     set_("q1064", f, "states", len(z)); set_("q1064", f, "states_over_half", int((z > 50).sum())); set_("q1064", f, "states_over_half_year_before", int((zp > 50).sum()))
     set_("q1064", f, "states_none", int((z == 0).sum()))
+    ar = d[d.s == "AR"].drop_duplicates("day", keep="last").set_index("day").value.astype(float)
+    for k in sorted(ar.index):
+        if k >= "2025-01-01":
+            set_("q1064", f, f"ar_d2_{k}", float(ar[k])); rows.append(row(T, "usdm:AR", "d2", f"{k}T00:00:00Z", ar[k], "Arkansas, each map from 2025 (pct)", k))
+    m_ = ext(ar); set_("q1064", f, "ar_max_pct", float(ar[m_])); set_("q1064", f, "ar_max_date", m_); set_("q1064", f, "ar_first_map", ar.index.min())
+    for y in sorted({k[:4] for k in ar.index}):
+        set_("q1064", f, f"ar_max_pct_{y}", float(ar[ar.index.str[:4] == y].max()))
     A["q1064"]["sentence"] = (f"On 20 October 2026, {f['top1_pct']:.1f}% of Arkansas was in severe drought or worse, the most of any state, against {f['top1_pct_year_before']:.1f}% a year before; "
                               f"{f['states_over_half']} states had more than half their land so, against {f['states_over_half_year_before']} a year before.")
 

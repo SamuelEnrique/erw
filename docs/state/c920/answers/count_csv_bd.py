@@ -16,6 +16,7 @@ Answered in part, by name:
 - q1063: the gauges holding at least 290 of the span's 294 days in 2026 and in at least eight of 2015 to 2025; usual is the mean
   of those years' span means.
 - q1064: severe drought or worse is the Monitor's D2 (cumulative), percent of the state's area, on the newest map and the map a year before.
+  Extended after the fault check: Arkansas's every map from 2025, and its highest of each year and of all maps held (a tie to the later map).
 - q1065: the mean of each grid's hourly CO2 for each MWh generated (the table holds hours only), grids holding nine in ten hours in both years.
 - q1072 (mended after the fault check): MSHA's active coal list holds preparation plants (Facility) beside mines; the mines alone (Underground and Surface) are counted apart.
 - q1067, q1068, q1069, q1071, q1072: the lists as they stand; q1069 leaves out owners HIFLD gives as NOT AVAILABLE from the ranking.
@@ -171,6 +172,13 @@ def q1064():
         put("q1064", f"top{i + 1}", s); put("q1064", f"top{i + 1}_pct", z[s]); put("q1064", f"top{i + 1}_pct_year_before", d2[prev].get(s))
     put("q1064", "states", len(z)); put("q1064", "states_over_half", sum(1 for s in z if z[s] > 50)); put("q1064", "states_over_half_year_before", sum(1 for s in d2[prev] if d2[prev][s] > 50))
     put("q1064", "states_none", sum(1 for s in z if z[s] == 0))
+    ar = {k: v["AR"] for k, v in d2.items() if "AR" in v}
+    for k in sorted(ar):
+        if k >= "2025-01-01":
+            put("q1064", f"ar_d2_{k}", ar[k])
+    m = max(ar, key=lambda k: (ar[k], k)); put("q1064", "ar_max_pct", ar[m]); put("q1064", "ar_max_date", m); put("q1064", "ar_first_map", min(ar))
+    for y in sorted({k[:4] for k in ar}):
+        put("q1064", f"ar_max_pct_{y}", max(v for k, v in ar.items() if k[:4] == y))
 
 
 def q1065():

@@ -1,5 +1,5 @@
 # Chain 920, q1064: Which state had the largest share of its land in severe drought or worse on 20 October 2026, and how much against a year before?
-# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:51:49Z
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:53:10Z
 # Careful: The US Drought Monitor's state statistics: D2, the share of each state's area in severe drought or worse, on the newest map (20 October 2026) and on the map a year before (14 October 2025, the latest on or before 20 October 2025).
 # usdm_drought_state_weekly: Retrieved: 20261023T205510Z (UTC) by warehouse/connectors/usdm_drought.py; the latest answer retrieved 2026-10-23T20:06:50Z
 # usdm_drought_state_weekly: Source: usdm:state_statistics the U.S. Drought Monitor's data services (National Drought Mitigation Center, USDA, NOAA), https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx
@@ -15,3 +15,97 @@ usdm_drought_state_weekly,usdm:UT,d2,2026-10-20T00:00:00Z,61.94,share in D2 or w
 usdm_drought_state_weekly,usdm:UT,d2,2025-10-14T00:00:00Z,60.61,a year before (pct),UT
 usdm_drought_state_weekly,usdm:OR,d2,2026-10-20T00:00:00Z,57.58,share in D2 or worse (pct),OR
 usdm_drought_state_weekly,usdm:OR,d2,2025-10-14T00:00:00Z,19.28,a year before (pct),OR
+usdm_drought_state_weekly,usdm:AR,d2,2025-01-07T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-01-07
+usdm_drought_state_weekly,usdm:AR,d2,2025-01-14T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-01-14
+usdm_drought_state_weekly,usdm:AR,d2,2025-01-21T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-01-21
+usdm_drought_state_weekly,usdm:AR,d2,2025-01-28T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-01-28
+usdm_drought_state_weekly,usdm:AR,d2,2025-02-04T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-02-04
+usdm_drought_state_weekly,usdm:AR,d2,2025-02-11T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-02-11
+usdm_drought_state_weekly,usdm:AR,d2,2025-02-18T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-02-18
+usdm_drought_state_weekly,usdm:AR,d2,2025-02-25T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-02-25
+usdm_drought_state_weekly,usdm:AR,d2,2025-03-04T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-03-04
+usdm_drought_state_weekly,usdm:AR,d2,2025-03-11T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-03-11
+usdm_drought_state_weekly,usdm:AR,d2,2025-03-18T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-03-18
+usdm_drought_state_weekly,usdm:AR,d2,2025-03-25T00:00:00Z,0.73,"Arkansas, each map from 2025 (pct)",2025-03-25
+usdm_drought_state_weekly,usdm:AR,d2,2025-04-01T00:00:00Z,0.73,"Arkansas, each map from 2025 (pct)",2025-04-01
+usdm_drought_state_weekly,usdm:AR,d2,2025-04-08T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-04-08
+usdm_drought_state_weekly,usdm:AR,d2,2025-04-15T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-04-15
+usdm_drought_state_weekly,usdm:AR,d2,2025-04-22T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-04-22
+usdm_drought_state_weekly,usdm:AR,d2,2025-04-29T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-04-29
+usdm_drought_state_weekly,usdm:AR,d2,2025-05-06T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-05-06
+usdm_drought_state_weekly,usdm:AR,d2,2025-05-13T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-05-13
+usdm_drought_state_weekly,usdm:AR,d2,2025-05-20T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-05-20
+usdm_drought_state_weekly,usdm:AR,d2,2025-05-27T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-05-27
+usdm_drought_state_weekly,usdm:AR,d2,2025-06-03T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-06-03
+usdm_drought_state_weekly,usdm:AR,d2,2025-06-10T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-06-10
+usdm_drought_state_weekly,usdm:AR,d2,2025-06-17T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-06-17
+usdm_drought_state_weekly,usdm:AR,d2,2025-06-24T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-06-24
+usdm_drought_state_weekly,usdm:AR,d2,2025-07-01T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-07-01
+usdm_drought_state_weekly,usdm:AR,d2,2025-07-08T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-07-08
+usdm_drought_state_weekly,usdm:AR,d2,2025-07-15T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-07-15
+usdm_drought_state_weekly,usdm:AR,d2,2025-07-22T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-07-22
+usdm_drought_state_weekly,usdm:AR,d2,2025-07-29T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-07-29
+usdm_drought_state_weekly,usdm:AR,d2,2025-08-05T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-08-05
+usdm_drought_state_weekly,usdm:AR,d2,2025-08-12T00:00:00Z,0.0,"Arkansas, each map from 2025 (pct)",2025-08-12
+usdm_drought_state_weekly,usdm:AR,d2,2025-08-19T00:00:00Z,0.31,"Arkansas, each map from 2025 (pct)",2025-08-19
+usdm_drought_state_weekly,usdm:AR,d2,2025-08-26T00:00:00Z,6.34,"Arkansas, each map from 2025 (pct)",2025-08-26
+usdm_drought_state_weekly,usdm:AR,d2,2025-09-02T00:00:00Z,6.92,"Arkansas, each map from 2025 (pct)",2025-09-02
+usdm_drought_state_weekly,usdm:AR,d2,2025-09-09T00:00:00Z,14.53,"Arkansas, each map from 2025 (pct)",2025-09-09
+usdm_drought_state_weekly,usdm:AR,d2,2025-09-16T00:00:00Z,19.52,"Arkansas, each map from 2025 (pct)",2025-09-16
+usdm_drought_state_weekly,usdm:AR,d2,2025-09-23T00:00:00Z,24.81,"Arkansas, each map from 2025 (pct)",2025-09-23
+usdm_drought_state_weekly,usdm:AR,d2,2025-09-30T00:00:00Z,20.14,"Arkansas, each map from 2025 (pct)",2025-09-30
+usdm_drought_state_weekly,usdm:AR,d2,2025-10-07T00:00:00Z,14.39,"Arkansas, each map from 2025 (pct)",2025-10-07
+usdm_drought_state_weekly,usdm:AR,d2,2025-10-14T00:00:00Z,14.39,"Arkansas, each map from 2025 (pct)",2025-10-14
+usdm_drought_state_weekly,usdm:AR,d2,2025-10-21T00:00:00Z,14.39,"Arkansas, each map from 2025 (pct)",2025-10-21
+usdm_drought_state_weekly,usdm:AR,d2,2025-10-28T00:00:00Z,14.39,"Arkansas, each map from 2025 (pct)",2025-10-28
+usdm_drought_state_weekly,usdm:AR,d2,2025-11-04T00:00:00Z,6.24,"Arkansas, each map from 2025 (pct)",2025-11-04
+usdm_drought_state_weekly,usdm:AR,d2,2025-11-11T00:00:00Z,6.24,"Arkansas, each map from 2025 (pct)",2025-11-11
+usdm_drought_state_weekly,usdm:AR,d2,2025-11-18T00:00:00Z,6.38,"Arkansas, each map from 2025 (pct)",2025-11-18
+usdm_drought_state_weekly,usdm:AR,d2,2025-11-25T00:00:00Z,6.31,"Arkansas, each map from 2025 (pct)",2025-11-25
+usdm_drought_state_weekly,usdm:AR,d2,2025-12-02T00:00:00Z,6.17,"Arkansas, each map from 2025 (pct)",2025-12-02
+usdm_drought_state_weekly,usdm:AR,d2,2025-12-09T00:00:00Z,6.17,"Arkansas, each map from 2025 (pct)",2025-12-09
+usdm_drought_state_weekly,usdm:AR,d2,2025-12-16T00:00:00Z,10.92,"Arkansas, each map from 2025 (pct)",2025-12-16
+usdm_drought_state_weekly,usdm:AR,d2,2025-12-23T00:00:00Z,12.23,"Arkansas, each map from 2025 (pct)",2025-12-23
+usdm_drought_state_weekly,usdm:AR,d2,2025-12-30T00:00:00Z,15.01,"Arkansas, each map from 2025 (pct)",2025-12-30
+usdm_drought_state_weekly,usdm:AR,d2,2026-01-06T00:00:00Z,21.84,"Arkansas, each map from 2025 (pct)",2026-01-06
+usdm_drought_state_weekly,usdm:AR,d2,2026-01-13T00:00:00Z,46.04,"Arkansas, each map from 2025 (pct)",2026-01-13
+usdm_drought_state_weekly,usdm:AR,d2,2026-01-20T00:00:00Z,57.61,"Arkansas, each map from 2025 (pct)",2026-01-20
+usdm_drought_state_weekly,usdm:AR,d2,2026-01-27T00:00:00Z,56.97,"Arkansas, each map from 2025 (pct)",2026-01-27
+usdm_drought_state_weekly,usdm:AR,d2,2026-02-03T00:00:00Z,63.02,"Arkansas, each map from 2025 (pct)",2026-02-03
+usdm_drought_state_weekly,usdm:AR,d2,2026-02-10T00:00:00Z,69.32,"Arkansas, each map from 2025 (pct)",2026-02-10
+usdm_drought_state_weekly,usdm:AR,d2,2026-02-17T00:00:00Z,69.43,"Arkansas, each map from 2025 (pct)",2026-02-17
+usdm_drought_state_weekly,usdm:AR,d2,2026-02-24T00:00:00Z,72.09,"Arkansas, each map from 2025 (pct)",2026-02-24
+usdm_drought_state_weekly,usdm:AR,d2,2026-03-03T00:00:00Z,74.47,"Arkansas, each map from 2025 (pct)",2026-03-03
+usdm_drought_state_weekly,usdm:AR,d2,2026-03-10T00:00:00Z,70.88,"Arkansas, each map from 2025 (pct)",2026-03-10
+usdm_drought_state_weekly,usdm:AR,d2,2026-03-17T00:00:00Z,67.93,"Arkansas, each map from 2025 (pct)",2026-03-17
+usdm_drought_state_weekly,usdm:AR,d2,2026-03-24T00:00:00Z,74.84,"Arkansas, each map from 2025 (pct)",2026-03-24
+usdm_drought_state_weekly,usdm:AR,d2,2026-03-31T00:00:00Z,92.66,"Arkansas, each map from 2025 (pct)",2026-03-31
+usdm_drought_state_weekly,usdm:AR,d2,2026-04-07T00:00:00Z,91.7,"Arkansas, each map from 2025 (pct)",2026-04-07
+usdm_drought_state_weekly,usdm:AR,d2,2026-04-14T00:00:00Z,92.71,"Arkansas, each map from 2025 (pct)",2026-04-14
+usdm_drought_state_weekly,usdm:AR,d2,2026-04-21T00:00:00Z,89.04,"Arkansas, each map from 2025 (pct)",2026-04-21
+usdm_drought_state_weekly,usdm:AR,d2,2026-04-28T00:00:00Z,84.57,"Arkansas, each map from 2025 (pct)",2026-04-28
+usdm_drought_state_weekly,usdm:AR,d2,2026-05-05T00:00:00Z,85.84,"Arkansas, each map from 2025 (pct)",2026-05-05
+usdm_drought_state_weekly,usdm:AR,d2,2026-05-12T00:00:00Z,85.81,"Arkansas, each map from 2025 (pct)",2026-05-12
+usdm_drought_state_weekly,usdm:AR,d2,2026-05-19T00:00:00Z,86.33,"Arkansas, each map from 2025 (pct)",2026-05-19
+usdm_drought_state_weekly,usdm:AR,d2,2026-05-26T00:00:00Z,84.31,"Arkansas, each map from 2025 (pct)",2026-05-26
+usdm_drought_state_weekly,usdm:AR,d2,2026-06-02T00:00:00Z,80.77,"Arkansas, each map from 2025 (pct)",2026-06-02
+usdm_drought_state_weekly,usdm:AR,d2,2026-06-09T00:00:00Z,75.35,"Arkansas, each map from 2025 (pct)",2026-06-09
+usdm_drought_state_weekly,usdm:AR,d2,2026-06-16T00:00:00Z,74.37,"Arkansas, each map from 2025 (pct)",2026-06-16
+usdm_drought_state_weekly,usdm:AR,d2,2026-06-23T00:00:00Z,61.29,"Arkansas, each map from 2025 (pct)",2026-06-23
+usdm_drought_state_weekly,usdm:AR,d2,2026-06-30T00:00:00Z,34.92,"Arkansas, each map from 2025 (pct)",2026-06-30
+usdm_drought_state_weekly,usdm:AR,d2,2026-07-07T00:00:00Z,22.64,"Arkansas, each map from 2025 (pct)",2026-07-07
+usdm_drought_state_weekly,usdm:AR,d2,2026-07-14T00:00:00Z,21.87,"Arkansas, each map from 2025 (pct)",2026-07-14
+usdm_drought_state_weekly,usdm:AR,d2,2026-07-21T00:00:00Z,21.87,"Arkansas, each map from 2025 (pct)",2026-07-21
+usdm_drought_state_weekly,usdm:AR,d2,2026-07-28T00:00:00Z,21.87,"Arkansas, each map from 2025 (pct)",2026-07-28
+usdm_drought_state_weekly,usdm:AR,d2,2026-08-04T00:00:00Z,21.89,"Arkansas, each map from 2025 (pct)",2026-08-04
+usdm_drought_state_weekly,usdm:AR,d2,2026-08-11T00:00:00Z,26.63,"Arkansas, each map from 2025 (pct)",2026-08-11
+usdm_drought_state_weekly,usdm:AR,d2,2026-08-18T00:00:00Z,39.82,"Arkansas, each map from 2025 (pct)",2026-08-18
+usdm_drought_state_weekly,usdm:AR,d2,2026-08-25T00:00:00Z,46.82,"Arkansas, each map from 2025 (pct)",2026-08-25
+usdm_drought_state_weekly,usdm:AR,d2,2026-09-01T00:00:00Z,54.09,"Arkansas, each map from 2025 (pct)",2026-09-01
+usdm_drought_state_weekly,usdm:AR,d2,2026-09-08T00:00:00Z,61.72,"Arkansas, each map from 2025 (pct)",2026-09-08
+usdm_drought_state_weekly,usdm:AR,d2,2026-09-15T00:00:00Z,67.16,"Arkansas, each map from 2025 (pct)",2026-09-15
+usdm_drought_state_weekly,usdm:AR,d2,2026-09-22T00:00:00Z,73.76,"Arkansas, each map from 2025 (pct)",2026-09-22
+usdm_drought_state_weekly,usdm:AR,d2,2026-09-29T00:00:00Z,88.59,"Arkansas, each map from 2025 (pct)",2026-09-29
+usdm_drought_state_weekly,usdm:AR,d2,2026-10-06T00:00:00Z,89.24,"Arkansas, each map from 2025 (pct)",2026-10-06
+usdm_drought_state_weekly,usdm:AR,d2,2026-10-13T00:00:00Z,91.32,"Arkansas, each map from 2025 (pct)",2026-10-13
+usdm_drought_state_weekly,usdm:AR,d2,2026-10-20T00:00:00Z,91.32,"Arkansas, each map from 2025 (pct)",2026-10-20
