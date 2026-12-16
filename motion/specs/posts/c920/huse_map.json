@@ -433,6 +433,7 @@
   "fall": "less: 39 of 51",
   "rise": "more"
  },
+ "fallScale": true,
  "shapes": {
   "ig": {
    "safeTop": 0,

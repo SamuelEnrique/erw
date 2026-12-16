@@ -36,6 +36,10 @@ def tile(s, value, display):
     return {"code": s, "name": GRID[s][2], "col": GRID[s][0], "row": GRID[s][1], "value": value, "display": display}
 
 
+def art(name):
+    return "an" if name[0] in "AEIOU" else "a"
+
+
 def usd(v):
     r = round(v)
     return ("+" if r > 0 else "-" if r < 0 else "") + f"${abs(r):.0f}"
@@ -105,7 +109,7 @@ def home_use():
          "tiles": [tile(s, round(p15[s], 3), f"{p15[s]:+.1f}%") for s in o15],
          "missing": [],
          "summary": {"display": f"{(us[2025] / us[2015] - 1) * 100:+.1f}%", "name": "United States"},
-         "legend": {"fall": f"less: {n15} of 51", "rise": "more"},
+         "legend": {"fall": f"less: {n15} of 51", "rise": "more"}, "fallScale": True,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
          "facts": {"question": "q318", "pct_2025_on_2015": {s: round(p15[s], 4) for s in o15}}})
     k25 = {s: per[(s, 2025)] * 1000 for s in sts}
@@ -165,7 +169,7 @@ def coop():
            "Monthly bill: the year's home revenue over home customers, by twelve.")
     rw = [("Co-op", v[("coop", "US")][2], "cardinal", "a co-op home"), ("Investor", v[("iou", "US")][2], "ink", "an investor-owned utility's home")]
     for st in ("IN", "MN"):   # no retail choice for homes in either, so every home is on full service
-        rw += [(f"{st} co-op", v[("coop", st)][2], "cardinal", f"a {GRID[st][2]} co-op home"), (f"{st} investor", v[("iou", st)][2], "ink", f"a {GRID[st][2]} investor-owned utility's home")]
+        rw += [(f"{st} co-op", v[("coop", st)][2], "cardinal", f"{art(GRID[st][2])} {GRID[st][2]} co-op home"), (f"{st} investor", v[("iou", st)][2], "ink", f"{art(GRID[st][2])} {GRID[st][2]} investor-owned utility's home")]
     put({"id": "coop_bars", "kind": "bars",
          "title": f"A co-op home's kWh cost less, {v[('coop', 'US')][0]:.1f} cents against {v[('iou', 'US')][0]:.1f}, but its monthly bill was bigger",
          "titleLines": 3, "source": src + f" A year's use: co-op home {v[('coop', 'US')][1]:.1f} MWh, other {v[('iou', 'US')][1]:.1f}.",
@@ -185,7 +189,7 @@ def coop():
          "tiles": [tile(s, round(gap[s], 2), usd(gap[s])) for s in og],
          "missing": [{"code": s, "col": GRID[s][0], "row": GRID[s][1]} for s in missing],
          "summary": {"display": usd(v[("coop", "US")][2] - v[("iou", "US")][2]), "name": "United States"},
-         "legend": {"fall": "co-op smaller", "rise": "co-op bigger"},
+         "legend": {"fall": "co-op smaller", "rise": "co-op bigger. Grey: a state without both kinds"}, "fallScale": True,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
          "facts": {"question": "q309", "coop_minus_iou_bill": {s: round(gap[s], 3) for s in og}}})
     oc = sorted(sts, key=lambda s: (-abs(cgap[s]), s))
@@ -197,7 +201,7 @@ def coop():
          "tiles": [tile(s, round(cgap[s], 3), (f"{cgap[s]:+.1f}" if round(cgap[s], 1) else "0.0")) for s in oc],
          "missing": [{"code": s, "col": GRID[s][0], "row": GRID[s][1]} for s in missing],
          "summary": {"display": f"{v[('coop', 'US')][0] - v[('iou', 'US')][0]:+.1f}", "name": "United States"},
-         "legend": {"fall": "co-op cheaper", "rise": "co-op dearer"},
+         "legend": {"fall": "co-op cheaper", "rise": "co-op dearer. Grey: a state without both kinds"}, "fallScale": True,
          "shapes": {"ig": dict(REELS["ig"], titleLines=4)},
          "facts": {"question": "q309", "coop_minus_iou_cents": {s: round(cgap[s], 4) for s in oc}}})
 

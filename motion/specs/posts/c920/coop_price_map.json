@@ -408,8 +408,9 @@
  },
  "legend": {
   "fall": "co-op cheaper",
-  "rise": "co-op dearer"
+  "rise": "co-op dearer. Grey: a state without both kinds"
  },
+ "fallScale": true,
  "shapes": {
   "ig": {
    "safeTop": 0,

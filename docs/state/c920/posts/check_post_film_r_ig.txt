@@ -19,7 +19,7 @@ PASS huse_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 14%  front load 22%
      ############
      ############
      #########..#
-PASS huse_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 18%  front load 24%
+PASS huse_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 26%
      empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 29% empty
      ####........
      #########...
@@ -28,14 +28,14 @@ PASS huse_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 18%  front load 24%
      ######....##
      ######....##
      ######...###
-     ############
+     ######.#####
      ############
      ############
      ###########.
      ###########.
      ###########.
      ##########..
-     ############
+     .###########
      ...#########
      ##.#######..
      ##.##...##..
@@ -61,7 +61,7 @@ PASS coop_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 20%
      .###########
      .###########
      ############
-PASS coop_gap_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 17%  front load 25%
+PASS coop_gap_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 17%  front load 27%
      empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 27% empty
      ####........
      ###########.
@@ -77,9 +77,9 @@ PASS coop_gap_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 17%  front load 25
      ###########.
      ###########.
      ##########..
-     ############
+     .###########
      ...#########
-     ##.#######..
+     ##.########.
      ##.##...##..
      ###########.
 4 films read, 4 pass, 0 fail
