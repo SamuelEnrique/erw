@@ -13,6 +13,7 @@ Refused as asked, by name:
   hydro and the sun is given.
 Answered in part, by name:
 - q1042: CAISO's battery table begins on 24 August 2025, so 2025's most is from that day.
+  Extended for round Y53: each year's highest hour (hourly means) from caiso_fuel_supply_history and caiso_fuel_supply, June 2018 on.
 - q1043: the lower 48 is not held as one; the thirteen EIA regions, each day's mean absolute miss over the demand.
 - q1045: CAISO's and SPP's day-ahead constraints only; hours summed over constraints (constraint-hours), each operator's local month.
 - q1046: the sub-regions EIA-930 lists (zones of the larger grids, not cities).
@@ -138,6 +139,18 @@ def q1042():
         put("q1042", f"max_mw_{y}", b[y]); put("q1042", f"max_ts_{y}", ts[y]); put("q1042", f"charge_max_mw_{y}", -lo[y]); put("q1042", f"charge_max_ts_{y}", lts[y])
     put("q1042", "first_ts_2025", min(r["ts_utc"] for r in rows("caiso_battery_storage") if r["variable"] == "batteries_mw"))
     put("q1042", "change_pct", pct(b["2026"], b["2025"]))
+
+    # extended for round Y53: each year's highest hour from CAISO's fuel supply (hourly means), June 2018 on
+    hb = {}; ht = {}
+    for t_ in ("caiso_fuel_supply_history", "caiso_fuel_supply"):
+        for r in rows(t_):
+            if r["variable"] == "batteries_mw" and r["value"] and r["ts_utc"][:10] <= "2026-12-13":
+                y = r["ts_utc"][:4]; v = float(r["value"])
+                if y not in hb or v > hb[y] or (v == hb[y] and r["ts_utc"] < ht[y]):
+                    hb[y] = v; ht[y] = r["ts_utc"]
+    for y in sorted(hb):
+        put("q1042", f"hr_max_mw_{y}", hb[y]); put("q1042", f"hr_max_ts_{y}", ht[y])
+    put("q1042", "hr_years", len(hb)); put("q1042", "hr_change_pct", pct(hb["2026"], hb["2025"])); put("q1042", "hr_x_2019", hb["2026"] / hb["2019"])
 
 
 def q1043():

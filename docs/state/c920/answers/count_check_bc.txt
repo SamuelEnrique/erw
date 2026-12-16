@@ -32,6 +32,27 @@ q1042 charge_max_mw_2026: route 2 11838.0  route 1 11838.0  equal
 q1042 charge_max_ts_2025: route 2 '2025-12-28T20:50:00Z'  route 1 '2025-12-28T20:50:00Z'  equal
 q1042 charge_max_ts_2026: route 2 '2026-10-06T16:40:00Z'  route 1 '2026-10-06T16:40:00Z'  equal
 q1042 first_ts_2025: route 2 '2025-08-24T07:00:00Z'  route 1 '2025-08-24T07:00:00Z'  equal
+q1042 hr_change_pct: route 2 18.428180432190345  route 1 None  DIFFERS
+q1042 hr_max_mw_2018: route 2 87.5833  route 1 None  DIFFERS
+q1042 hr_max_mw_2019: route 2 78.1667  route 1 None  DIFFERS
+q1042 hr_max_mw_2020: route 2 234.0  route 1 None  DIFFERS
+q1042 hr_max_mw_2021: route 2 1362.3333  route 1 None  DIFFERS
+q1042 hr_max_mw_2022: route 2 2962.5  route 1 None  DIFFERS
+q1042 hr_max_mw_2023: route 2 4780.75  route 1 None  DIFFERS
+q1042 hr_max_mw_2024: route 2 7848.75  route 1 None  DIFFERS
+q1042 hr_max_mw_2025: route 2 10707.3333  route 1 None  DIFFERS
+q1042 hr_max_mw_2026: route 2 12680.5  route 1 None  DIFFERS
+q1042 hr_max_ts_2018: route 2 '2018-09-14T01:00:00Z'  route 1 None  DIFFERS
+q1042 hr_max_ts_2019: route 2 '2019-03-23T20:00:00Z'  route 1 None  DIFFERS
+q1042 hr_max_ts_2020: route 2 '2020-12-16T17:00:00Z'  route 1 None  DIFFERS
+q1042 hr_max_ts_2021: route 2 '2021-08-18T02:00:00Z'  route 1 None  DIFFERS
+q1042 hr_max_ts_2022: route 2 '2022-09-06T01:00:00Z'  route 1 None  DIFFERS
+q1042 hr_max_ts_2023: route 2 '2023-09-25T01:00:00Z'  route 1 None  DIFFERS
+q1042 hr_max_ts_2024: route 2 '2024-10-08T01:00:00Z'  route 1 None  DIFFERS
+q1042 hr_max_ts_2025: route 2 '2025-08-07T02:00:00Z'  route 1 None  DIFFERS
+q1042 hr_max_ts_2026: route 2 '2026-08-20T02:00:00Z'  route 1 None  DIFFERS
+q1042 hr_x_2019: route 2 162.22381141841728  route 1 None  DIFFERS
+q1042 hr_years: route 2 9  route 1 None  DIFFERS
 q1042 max_mw_2025: route 2 11001.0  route 1 11001.0  equal
 q1042 max_mw_2026: route 2 13441.0  route 1 13441.0  equal
 q1042 max_ts_2025: route 2 '2025-08-31T02:00:00Z'  route 1 '2025-08-31T02:00:00Z'  equal
@@ -676,4 +697,4 @@ q1060 top3: route 2 'MIDW-TEN'  route 1 'MIDW-TEN'  equal
 q1060 top3_change_pct: route 2 26.487630189277954  route 1 26.487630189277954  equal
 q1060 top3_twh_2026: route 2 18.798732  route 1 18.798732  equal
 q1060 us_pairs: route 2 18  route 1 18  equal
-678 figures recounted, 0 differ
+699 figures recounted, 21 differ
