@@ -2782,3 +2782,31 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y48.md`. The round is 
 - **Source line:** Statistics Norway (SSB), monthly electricity balance, via ERW (ssb_norway_electricity_monthly).
 - **Be careful about:** imports and exports are physical flows in Statistics Norway's balance, not sales contracts. The table holds no reservoir levels, rain or prices; nothing is said of why hydro output fell.
 - **Two charts:** `notrade_bars` (imports and exports, 2025 and 2026) and `notrade_run` (imports and exports, January to September of each year, 1993 to 2026, the axis from 0). No map: one country.
+
+## Part AY: the 20 answers (q961 to q980)
+
+- **Answers:** questions in `questions_ay.md`, written before any table was opened; each names its span (round Y48's lesson). Three groups: fuel bought and sold, power at home, power abroad. Answers in `answers/q961` to `q980` (CSV, Python and Stata) and `answersAY.json`, built by `build_ay.py`.
+- **Route 2:** `count_csv_ay.py`, committed before route 1's code was written. After q964's extension: 698 figures, 0 differ.
+- **Faults found before any reader:** BCRP's Peru table holds a national total row beside its 24 regions; a first count summed all 25 (q980, mended in route 2 before route 1). EIA's world oil statistics end in June 2026, so q964 is January to June.
+- **Refused as asked:** q970 (`eia_refinery_weekly` holds inputs, no gasoline made), q975 (New Zealand's table holds no source), q976 (Destatis holds July 2026 alone).
+- **Answered in part, each by name:** q961, q962, q963, q964, q965, q968, q969, q972, q973, q977.
+- **Scored for round Y49:** q964, q969, q961, q974, q971, q966, q963, q979 and q978.
+
+## Round Y49: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y49.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. With every span named in the title, no reader called a span "this year" stale.
+
+### Y43 (q964): the world's crude oil fell faster than ever, in three months, all of it in the Gulf
+
+- **The one sentence:** From February to May 2026 the world's oil wells cut their output by 12.8 million barrels a day, more than in any three months since EIA's records begin in 1973, and all of it was in eight Gulf producers.
+- **The numbers:**
+  - World: 86.8 million barrels a day in February 2026, 74.0 million in May (the lowest month since October 2020), 78.4 million in June.
+  - The largest fall of any other year, over three months: March to June 2020, 12.1 million.
+  - Eight Gulf producers (Iraq, Saudi Arabia, Kuwait, the UAE, Qatar, Iran, Oman, Bahrain): 28.5 million in February, 15.6 million in May, 19.5 million in June; the rest of the world changed by 22 thousand barrels a day from February to May.
+  - Cuts, February to May: Saudi Arabia 4.13 million (10.76 to 6.63), Iraq 3.14, Kuwait 2.06, the UAE 1.35, Qatar 1.07, Iran 0.97, Bahrain 0.16; Oman rose, 1.03 to 1.09.
+  - January to June as a whole: 79.2 million against 83.1 in 2025, 3.97 million less, the third largest first-half fall of 53 years compared (after 1975 and 1982; 2020: 3.55).
+- **What the readers got right:** the post gave no cause, and the table holds none; the timing is what the table adds. First-half figures are old news by December; the kept form leads with the record and the months.
+- **Why now:** the year's turn, and the reviews of 2026's oil market.
+- **Source line:** US Energy Information Administration, international energy statistics, crude oil including lease condensate, via ERW (eia_world_oil_monthly).
+- **Be careful about:** crude oil including lease condensate, not all liquids; EIA's 2026 estimates are subject to revision; nothing is said of why.
+- **Two charts:** `worldoil_run` (the world and the eight Gulf producers each month, January 2025 to June 2026, the axis from 0) and `worldoil_bars` (each Gulf producer's cut, February to May 2026; Oman's rise named in the source line). Specs `build_specs_ay.py`, 41 checks, 0 differ. A map could show the cuts by country, but seven bars carry them, and no map is drawn.
