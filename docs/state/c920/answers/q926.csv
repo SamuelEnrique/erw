@@ -1,0 +1,24 @@
+# Chain 920, q926: What share of Texas's power came from the wind in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
+# Careful: In part: the named table holds wind and solar only, so the share is EIA-930's Texas region (TEX) from eia930_region_fuel_hourly, wind over the sum of its seven fuels (storage left out), the UTC hours of 1 to 15 December held in both years; ERCOT's own wind (ERCO, eia930_ba_wind_solar_hourly) over the same hours is given beside it.
+# eia930_region_fuel_hourly: Retrieved: 20261216T192504Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)
+# eia930_region_fuel_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_region_fuel_hourly: File holds 6798843 rows, 2018-07-01T04:00:00Z to 2026-12-16T07:00:00Z. Merged by this run: 844640 rows written (2328 new), 5954203 kept from earlier runs; the header's file lines name only this run's files, earlier runs' logs the rest.
+# eia930_ba_wind_solar_hourly: Retrieved: 20261216T192631Z (UTC) by warehouse/connectors/eia930_ba_wind_solar_hourly.py, from the saved six-month files:
+# eia930_ba_wind_solar_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_wind_solar_hourly: File holds 5095930 rows, one snapshot; the previous file held 5094227 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_coal_mw, sum",2025-12-01T00:00:00Z,1852579.0,1 to 15 December (MWh),2025
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_hydro_mw, sum",2025-12-01T00:00:00Z,4253.0,1 to 15 December (MWh),2025
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_natural_gas_mw, sum",2025-12-01T00:00:00Z,6455302.0,1 to 15 December (MWh),2025
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_nuclear_mw, sum",2025-12-01T00:00:00Z,1467460.0,1 to 15 December (MWh),2025
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_other_mw, sum",2025-12-01T00:00:00Z,73596.0,1 to 15 December (MWh),2025
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_solar_mw, sum",2025-12-01T00:00:00Z,1488025.0,1 to 15 December (MWh),2025
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_wind_mw, sum",2025-12-01T00:00:00Z,3516384.0,1 to 15 December (MWh),2025
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_coal_mw, sum",2026-12-01T00:00:00Z,1665610.0,1 to 15 December (MWh),2026
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_hydro_mw, sum",2026-12-01T00:00:00Z,6723.0,1 to 15 December (MWh),2026
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_natural_gas_mw, sum",2026-12-01T00:00:00Z,5857805.0,1 to 15 December (MWh),2026
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_nuclear_mw, sum",2026-12-01T00:00:00Z,1464151.0,1 to 15 December (MWh),2026
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_other_mw, sum",2026-12-01T00:00:00Z,1649.0,1 to 15 December (MWh),2026
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_solar_mw, sum",2026-12-01T00:00:00Z,1816473.0,1 to 15 December (MWh),2026
+eia930_region_fuel_hourly,eia930:TEX,"net_generation_wind_mw, sum",2026-12-01T00:00:00Z,4196159.0,1 to 15 December (MWh),2026

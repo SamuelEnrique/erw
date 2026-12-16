@@ -1,0 +1,159 @@
+{
+ "id": "texprice_bars",
+ "kind": "bars",
+ "title": "Average wholesale price of power in real time in four Texas load zones, 1 to 12 December",
+ "titleLines": 2,
+ "source": "Source: ERCOT, real-time settlement point prices by load zone, via ERW (ercot_zone_prices_history). Wholesale prices, not bills; every 15 minutes, 1 to 12 December (Central time), 2025 and 2026.",
+ "rows": [
+  {
+   "label": "",
+   "value": 55.325,
+   "display": "$55",
+   "tone": "mark",
+   "tick": false,
+   "name": "West, 2025"
+  },
+  {
+   "label": "",
+   "value": 26.368,
+   "display": "$26",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "West, 2026"
+  },
+  {
+   "label": "",
+   "value": 45.142,
+   "display": "$45",
+   "tone": "mark",
+   "tick": false,
+   "name": "North, 2025"
+  },
+  {
+   "label": "",
+   "value": 22.427,
+   "display": "$22",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "North, 2026"
+  },
+  {
+   "label": "",
+   "value": 49.706,
+   "display": "$50",
+   "tone": "mark",
+   "tick": false,
+   "name": "South, 2025"
+  },
+  {
+   "label": "",
+   "value": 23.698,
+   "display": "$24",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "South, 2026"
+  },
+  {
+   "label": "",
+   "value": 38.188,
+   "display": "$38",
+   "tone": "mark",
+   "tick": false,
+   "name": "Houston, 2025"
+  },
+  {
+   "label": "",
+   "value": 30.602,
+   "display": "$31",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Houston, 2026"
+  }
+ ],
+ "yMax": 60,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 20,
+   "label": "$20"
+  },
+  {
+   "v": 40,
+   "label": "$40"
+  },
+  {
+   "v": 60,
+   "label": "$60 per MWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "per MWh, average:"
+ },
+ "holdRow": 1,
+ "notes": [
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "West: about half"
+   ]
+  },
+  {
+   "i": 7,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "Houston: a fifth less"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q852",
+  "mean": {
+   "LZ_WEST 2025": 55.324878472222224,
+   "LZ_WEST 2026": 26.36818576388889,
+   "LZ_NORTH 2025": 45.14162326388889,
+   "LZ_NORTH 2026": 22.427170138888886,
+   "LZ_SOUTH 2025": 49.70608506944445,
+   "LZ_SOUTH 2026": 23.698428819444445,
+   "LZ_HOUSTON 2025": 38.18763888888889,
+   "LZ_HOUSTON 2026": 30.602378472222224
+  },
+  "median": {
+   "LZ_WEST 2025": 46.230000000000004,
+   "LZ_WEST 2026": 26.950000000000003,
+   "LZ_NORTH 2025": 35.504999999999995,
+   "LZ_NORTH 2026": 20.735,
+   "LZ_SOUTH 2025": 40.519999999999996,
+   "LZ_SOUTH 2026": 21.21,
+   "LZ_HOUSTON 2025": 37.055,
+   "LZ_HOUSTON 2026": 28.475
+  }
+ }
+}

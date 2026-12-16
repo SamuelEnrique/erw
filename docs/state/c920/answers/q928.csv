@@ -1,0 +1,19 @@
+# Chain 920, q928: For how many hours of 2026 so far did Texas's wholesale power sell below zero at its hubs, against the same span of 2025?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
+# Careful: ERCOT's real-time settlement point prices (wholesale, USD a MWh) at its hubs, every 15 minutes, 1 January to 15 December (Central, fixed UTC-6) of each year; hours are the 15-minute intervals below zero divided by four.
+# ercot_all_hub_prices_history: Retrieved: 20260926T000958Z (UTC), the newest retrieval of its members (ercot_rtm_hub_prices_2026); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.
+# ercot_all_hub_prices_history: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+# ercot_all_hub_prices_history: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+table,entity,variable,ts_utc,value,role,label
+ercot_all_hub_prices_history,ercot:HB_BUSAVG,"spp_rtm < 0, hours",2025-01-01T06:00:00Z,211.0,1 January to 15 December,2025
+ercot_all_hub_prices_history,ercot:HB_BUSAVG,"spp_rtm < 0, hours",2026-01-01T06:00:00Z,174.25,1 January to 15 December,2026
+ercot_all_hub_prices_history,ercot:HB_HOUSTON,"spp_rtm < 0, hours",2025-01-01T06:00:00Z,143.25,1 January to 15 December,2025
+ercot_all_hub_prices_history,ercot:HB_HOUSTON,"spp_rtm < 0, hours",2026-01-01T06:00:00Z,127.5,1 January to 15 December,2026
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,"spp_rtm < 0, hours",2025-01-01T06:00:00Z,209.75,1 January to 15 December,2025
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,"spp_rtm < 0, hours",2026-01-01T06:00:00Z,173.75,1 January to 15 December,2026
+ercot_all_hub_prices_history,ercot:HB_NORTH,"spp_rtm < 0, hours",2025-01-01T06:00:00Z,230.25,1 January to 15 December,2025
+ercot_all_hub_prices_history,ercot:HB_NORTH,"spp_rtm < 0, hours",2026-01-01T06:00:00Z,311.5,1 January to 15 December,2026
+ercot_all_hub_prices_history,ercot:HB_SOUTH,"spp_rtm < 0, hours",2025-01-01T06:00:00Z,238.75,1 January to 15 December,2025
+ercot_all_hub_prices_history,ercot:HB_SOUTH,"spp_rtm < 0, hours",2026-01-01T06:00:00Z,180.25,1 January to 15 December,2026
+ercot_all_hub_prices_history,ercot:HB_WEST,"spp_rtm < 0, hours",2025-01-01T06:00:00Z,618.75,1 January to 15 December,2025
+ercot_all_hub_prices_history,ercot:HB_WEST,"spp_rtm < 0, hours",2026-01-01T06:00:00Z,1056.5,1 January to 15 December,2026

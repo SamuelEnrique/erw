@@ -1,0 +1,25 @@
+# Chain 920, q865: Where did the price at a power plant's own node fall furthest below its hub in the first half of December 2026?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
+# Careful: In part: day-ahead basis ends 20 October 2026, so real-time only. Each ERCOT node's real-time price less ERCOT's hub average (rtm_basis, USD/MWh, wholesale), the mean of 1 to 15 December 2026, every node held; the typical node's beside the lowest.
+# node_basis_daily: Retrieved: 20261216T183237Z (UTC) by warehouse/derived/node_basis.py
+# node_basis_daily: Source: erw:node_basis ERW derived table, the node basis (docs/methods/node_basis.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/node_basis.md
+# node_basis_daily: File holds 1106730 rows, 2025-10-01T00:00:00Z to 2026-12-15T00:00:00Z. This run wrote 1106730 rows: 1106730 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+node_basis_daily,class:gas,rtm_basis_median_of_node_means,2026-12-01T00:00:00Z,-0.6795533333333333,class,gas
+node_basis_daily,class:hub,rtm_basis_median_of_node_means,2026-12-01T00:00:00Z,-1.8186,class,hub
+node_basis_daily,class:mixed,rtm_basis_median_of_node_means,2026-12-01T00:00:00Z,-2.110246666666667,class,mixed
+node_basis_daily,class:other,rtm_basis_median_of_node_means,2026-12-01T00:00:00Z,-1.6753466666666668,class,other
+node_basis_daily,class:solar,rtm_basis_median_of_node_means,2026-12-01T00:00:00Z,-2.1018866666666667,class,solar
+node_basis_daily,class:storage,rtm_basis_median_of_node_means,2026-12-01T00:00:00Z,-1.964046666666667,class,storage
+node_basis_daily,class:wind,rtm_basis_median_of_node_means,2026-12-01T00:00:00Z,-4.209239999999999,class,wind
+node_basis_daily,class:zone,rtm_basis_median_of_node_means,2026-12-01T00:00:00Z,-0.5190033333333333,class,zone
+node_basis_daily,ercot:CDRVLE_U1_RN,rtm_basis_mean,2026-12-01T00:00:00Z,-14.510993333333335,lowest,CDRVLE_U1_RN
+node_basis_daily,ercot:CEDRVALE_RN,rtm_basis_mean,2026-12-01T00:00:00Z,-14.510993333333335,lowest,CEDRVALE_RN
+node_basis_daily,ercot:COYOTSPR_RN,rtm_basis_mean,2026-12-01T00:00:00Z,-12.108606666666667,lowest,COYOTSPR_RN
+node_basis_daily,ercot:FAULKNER_RN,rtm_basis_mean,2026-12-01T00:00:00Z,-12.108606666666667,lowest,FAULKNER_RN
+node_basis_daily,ercot:ELM_ST_RN,rtm_basis_mean,2026-12-01T00:00:00Z,-12.090426666666668,lowest,ELM_ST_RN
+node_basis_daily,ercot:ELM_ST_RN2,rtm_basis_mean,2026-12-01T00:00:00Z,-12.090426666666668,lowest,ELM_ST_RN2
+node_basis_daily,ercot:CNTYRDS_RN,rtm_basis_mean,2026-12-01T00:00:00Z,-11.762113333333334,lowest,CNTYRDS_RN
+node_basis_daily,ercot:SANDLAKE_RN,rtm_basis_mean,2026-12-01T00:00:00Z,-11.129826666666666,lowest,SANDLAKE_RN
+node_basis_daily,ercot:ENDPARK_ESS1,rtm_basis_mean,2026-12-01T00:00:00Z,-10.56904,lowest,ENDPARK_ESS1
+node_basis_daily,ercot:FLUVANNA_1_2,rtm_basis_mean,2026-12-01T00:00:00Z,-10.56904,lowest,FLUVANNA_1_2

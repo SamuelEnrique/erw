@@ -1,0 +1,85 @@
+# Chain 920, q964: Which country added the most oil output from January to July 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
+# Careful: In part: the newest month held is June 2026, so January to June. EIA's international statistics, crude oil including lease condensate (product 57), thousand barrels a day weighted by each month's days; countries only, with EIA's world total beside.
+# eia_world_oil_monthly: Retrieved: 20261023T101051Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_oil_monthly: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_oil_monthly: File holds 541215 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-01-01T00:00:00Z,82166.6605456075,"world, each month (thousand barrels a day)",2025-01
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-01-01T00:00:00Z,26039.250558,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-01
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-02-01T00:00:00Z,82460.0466174986,"world, each month (thousand barrels a day)",2025-02
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-02-01T00:00:00Z,26050.289154,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-02
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-03-01T00:00:00Z,83603.12335447657,"world, each month (thousand barrels a day)",2025-03
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-03-01T00:00:00Z,26310.23332,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-03
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-04-01T00:00:00Z,83087.13687814759,"world, each month (thousand barrels a day)",2025-04
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-04-01T00:00:00Z,26123.990696,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-04
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-05-01T00:00:00Z,83188.15399480336,"world, each month (thousand barrels a day)",2025-05
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-05-01T00:00:00Z,26516.821421,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-05
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-06-01T00:00:00Z,84235.35574356244,"world, each month (thousand barrels a day)",2025-06
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-06-01T00:00:00Z,26935.467408,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-06
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-07-01T00:00:00Z,84624.00334731824,"world, each month (thousand barrels a day)",2025-07
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-07-01T00:00:00Z,26696.693352000002,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-07
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-08-01T00:00:00Z,85098.59592570146,"world, each month (thousand barrels a day)",2025-08
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-08-01T00:00:00Z,26687.028123,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-08
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-09-01T00:00:00Z,86294.24678672483,"world, each month (thousand barrels a day)",2025-09
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-09-01T00:00:00Z,27832.759255,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-09
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-10-01T00:00:00Z,86281.16537880574,"world, each month (thousand barrels a day)",2025-10
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-10-01T00:00:00Z,27582.227434,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-10
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-11-01T00:00:00Z,86249.50426654541,"world, each month (thousand barrels a day)",2025-11
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-11-01T00:00:00Z,27498.340125,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-11
+eia_world_oil_monthly,eia_intl:WORL:57,production,2025-12-01T00:00:00Z,86133.97584570727,"world, each month (thousand barrels a day)",2025-12
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2025-12-01T00:00:00Z,27507.575711999998,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2025-12
+eia_world_oil_monthly,eia_intl:WORL:57,production,2026-01-01T00:00:00Z,84634.18396338917,"world, each month (thousand barrels a day)",2026-01
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2026-01-01T00:00:00Z,27578.376,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2026-01
+eia_world_oil_monthly,eia_intl:WORL:57,production,2026-02-01T00:00:00Z,86782.78234455296,"world, each month (thousand barrels a day)",2026-02
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2026-02-01T00:00:00Z,28464.394,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2026-02
+eia_world_oil_monthly,eia_intl:WORL:57,production,2026-03-01T00:00:00Z,76407.23678305889,"world, each month (thousand barrels a day)",2026-03
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2026-03-01T00:00:00Z,17674.717,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2026-03
+eia_world_oil_monthly,eia_intl:WORL:57,production,2026-04-01T00:00:00Z,75389.59742127571,"world, each month (thousand barrels a day)",2026-04
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2026-04-01T00:00:00Z,16132.7,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2026-04
+eia_world_oil_monthly,eia_intl:WORL:57,production,2026-05-01T00:00:00Z,73985.59475846155,"world, each month (thousand barrels a day)",2026-05
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2026-05-01T00:00:00Z,15645.2,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2026-05
+eia_world_oil_monthly,eia_intl:WORL:57,production,2026-06-01T00:00:00Z,78371.45133888582,"world, each month (thousand barrels a day)",2026-06
+eia_world_oil_monthly,eia_intl:GULF8:57,"production, sum of eight",2026-06-01T00:00:00Z,19532.248,"Iraq, Saudi Arabia, Kuwait, UAE, Qatar, Iran, Oman, Bahrain (thousand barrels a day)",2026-06
+eia_world_oil_monthly,eia_intl:BRA:57,"production, mean",2025-01-01T00:00:00Z,3604.7944238132886,January to June (thousand barrels a day),Brazil
+eia_world_oil_monthly,eia_intl:BRA:57,"production, mean",2026-01-01T00:00:00Z,4230.4833664515945,January to June (thousand barrels a day),Brazil
+eia_world_oil_monthly,eia_intl:GUY:57,"production, mean",2025-01-01T00:00:00Z,640.2762430939226,January to June (thousand barrels a day),Guyana
+eia_world_oil_monthly,eia_intl:GUY:57,"production, mean",2026-01-01T00:00:00Z,907.4241740331491,January to June (thousand barrels a day),Guyana
+eia_world_oil_monthly,eia_intl:USA:57,"production, mean",2025-01-01T00:00:00Z,13453.286779005526,January to June (thousand barrels a day),United States
+eia_world_oil_monthly,eia_intl:USA:57,"production, mean",2026-01-01T00:00:00Z,13709.69008839779,January to June (thousand barrels a day),United States
+eia_world_oil_monthly,eia_intl:CAN:57,"production, mean",2025-01-01T00:00:00Z,4825.194668508288,January to June (thousand barrels a day),Canada
+eia_world_oil_monthly,eia_intl:CAN:57,"production, mean",2026-01-01T00:00:00Z,5001.890651933701,January to June (thousand barrels a day),Canada
+eia_world_oil_monthly,eia_intl:NOR:57,"production, mean",2025-01-01T00:00:00Z,1768.4015982320445,January to June (thousand barrels a day),Norway
+eia_world_oil_monthly,eia_intl:NOR:57,"production, mean",2026-01-01T00:00:00Z,1911.4501682872929,January to June (thousand barrels a day),Norway
+eia_world_oil_monthly,eia_intl:ARG:57,"production, mean",2025-01-01T00:00:00Z,751.1828166323719,January to June (thousand barrels a day),Argentina
+eia_world_oil_monthly,eia_intl:ARG:57,"production, mean",2026-01-01T00:00:00Z,882.008323218765,January to June (thousand barrels a day),Argentina
+eia_world_oil_monthly,eia_intl:VEN:57,"production, mean",2025-01-01T00:00:00Z,955.0828729281768,January to June (thousand barrels a day),Venezuela
+eia_world_oil_monthly,eia_intl:VEN:57,"production, mean",2026-01-01T00:00:00Z,1048.5635359116022,January to June (thousand barrels a day),Venezuela
+eia_world_oil_monthly,eia_intl:OMN:57,"production, mean",2025-01-01T00:00:00Z,989.1992375690608,January to June (thousand barrels a day),Oman
+eia_world_oil_monthly,eia_intl:OMN:57,"production, mean",2026-01-01T00:00:00Z,1057.5251657458564,January to June (thousand barrels a day),Oman
+eia_world_oil_monthly,eia_intl:DZA:57,"production, mean",2025-01-01T00:00:00Z,1125.745856353591,January to June (thousand barrels a day),Algeria
+eia_world_oil_monthly,eia_intl:DZA:57,"production, mean",2026-01-01T00:00:00Z,1184.8066298342542,January to June (thousand barrels a day),Algeria
+eia_world_oil_monthly,eia_intl:SSD:57,"production, mean",2025-01-01T00:00:00Z,83.14917127071823,January to June (thousand barrels a day),South Sudan
+eia_world_oil_monthly,eia_intl:SSD:57,"production, mean",2026-01-01T00:00:00Z,138.34254143646407,January to June (thousand barrels a day),South Sudan
+eia_world_oil_monthly,eia_intl:IRQ:57,"production, mean",2025-01-01T00:00:00Z,4366.635359116022,January to June (thousand barrels a day),Iraq
+eia_world_oil_monthly,eia_intl:IRQ:57,"production, mean",2026-01-01T00:00:00Z,2503.4198895027625,January to June (thousand barrels a day),Iraq
+eia_world_oil_monthly,eia_intl:SAU:57,"production, mean",2025-01-01T00:00:00Z,9270.740220994476,January to June (thousand barrels a day),Saudi Arabia
+eia_world_oil_monthly,eia_intl:SAU:57,"production, mean",2026-01-01T00:00:00Z,8118.342541436464,January to June (thousand barrels a day),Saudi Arabia
+eia_world_oil_monthly,eia_intl:KWT:57,"production, mean",2025-01-01T00:00:00Z,2553.5635359116022,January to June (thousand barrels a day),Kuwait
+eia_world_oil_monthly,eia_intl:KWT:57,"production, mean",2026-01-01T00:00:00Z,1501.0773480662983,January to June (thousand barrels a day),Kuwait
+eia_world_oil_monthly,eia_intl:QAT:57,"production, mean",2025-01-01T00:00:00Z,1296.2611143701656,January to June (thousand barrels a day),Qatar
+eia_world_oil_monthly,eia_intl:QAT:57,"production, mean",2026-01-01T00:00:00Z,597.682320441989,January to June (thousand barrels a day),Qatar
+eia_world_oil_monthly,eia_intl:IRN:57,"production, mean",2025-01-01T00:00:00Z,4056.243093922652,January to June (thousand barrels a day),Iran
+eia_world_oil_monthly,eia_intl:IRN:57,"production, mean",2026-01-01T00:00:00Z,3650.7734806629833,January to June (thousand barrels a day),Iran
+eia_world_oil_monthly,eia_intl:ARE:57,"production, mean",2025-01-01T00:00:00Z,3615.950276243094,January to June (thousand barrels a day),United Arab Emirates
+eia_world_oil_monthly,eia_intl:ARE:57,"production, mean",2026-01-01T00:00:00Z,3248.3867403314916,January to June (thousand barrels a day),United Arab Emirates
+eia_world_oil_monthly,eia_intl:KAZ:57,"production, mean",2025-01-01T00:00:00Z,2069.9968161349057,January to June (thousand barrels a day),Kazakhstan
+eia_world_oil_monthly,eia_intl:KAZ:57,"production, mean",2026-01-01T00:00:00Z,1892.8546824286605,January to June (thousand barrels a day),Kazakhstan
+eia_world_oil_monthly,eia_intl:BHR:57,"production, mean",2025-01-01T00:00:00Z,183.16022099447514,January to June (thousand barrels a day),Bahrain
+eia_world_oil_monthly,eia_intl:BHR:57,"production, mean",2026-01-01T00:00:00Z,67.53591160220995,January to June (thousand barrels a day),Bahrain
+eia_world_oil_monthly,eia_intl:GBR:57,"production, mean",2025-01-01T00:00:00Z,644.4556906077348,January to June (thousand barrels a day),United Kingdom
+eia_world_oil_monthly,eia_intl:GBR:57,"production, mean",2026-01-01T00:00:00Z,580.4272941212271,January to June (thousand barrels a day),United Kingdom
+eia_world_oil_monthly,eia_intl:AUS:57,"production, mean",2025-01-01T00:00:00Z,256.7007219830301,January to June (thousand barrels a day),Australia
+eia_world_oil_monthly,eia_intl:AUS:57,"production, mean",2026-01-01T00:00:00Z,220.0573670770847,January to June (thousand barrels a day),Australia
+eia_world_oil_monthly,eia_intl:WORL:57,"production, mean",2025-01-01T00:00:00Z,83128.46496509819,January to June (thousand barrels a day),World
+eia_world_oil_monthly,eia_intl:WORL:57,"production, mean",2026-01-01T00:00:00Z,79163.46325472115,January to June (thousand barrels a day),World

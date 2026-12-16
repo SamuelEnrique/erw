@@ -1,0 +1,58 @@
+# Chain 920, q959: On the Wednesdays held in 2026, did Switzerland bring in electricity or send it out, against the same Wednesdays of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
+# Careful: The Swiss Federal Office of Energy's weekly balance, one Wednesday a week (MWh a day), the Wednesdays of January to June of each year (25 in 2026, 26 in 2025, which began on a Wednesday, New Year's Day).
+# bfe_ch_electricity_wednesdays: Retrieved: 20261026T045710Z (UTC) by warehouse/connectors/bfe_weekly_balance.py; the file retrieved 2026-10-26T04:52:40Z (last modified Fri, 18 Sep 2026 09:25:46 GMT)
+# bfe_ch_electricity_wednesdays: Source: bfe:ogd51 Swiss Federal Office of Energy (SFOE), ENSTAT: Wochenstatistik Elektrizitaetsbilanz, https://opendata.swiss/de/dataset/enstat-wochenstatistik-elektrizitatsbilanz-erzeugung-und-abgabe-elektrischer-energie-in-der-sch
+# bfe_ch_electricity_wednesdays: File holds 11154 rows, 2003-01-01T00:00:00Z to 2026-06-24T00:00:00Z. This run wrote 11154 rows: 11154 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-01-01T00:00:00Z,65108.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-01-08T00:00:00Z,10854.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-01-15T00:00:00Z,-11227.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-01-22T00:00:00Z,1734.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-01-29T00:00:00Z,12010.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-02-05T00:00:00Z,-316.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-02-12T00:00:00Z,-7647.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-02-19T00:00:00Z,12782.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-02-26T00:00:00Z,28717.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-03-05T00:00:00Z,20772.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-03-12T00:00:00Z,37569.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-03-19T00:00:00Z,34859.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-03-26T00:00:00Z,24266.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-04-02T00:00:00Z,12325.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-04-09T00:00:00Z,-2094.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-04-16T00:00:00Z,-18984.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-04-23T00:00:00Z,-11436.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-04-30T00:00:00Z,-25248.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-05-07T00:00:00Z,-34263.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-05-14T00:00:00Z,-27443.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-05-21T00:00:00Z,-8799.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-05-28T00:00:00Z,-7358.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-06-04T00:00:00Z,-56330.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-06-11T00:00:00Z,-62621.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-06-18T00:00:00Z,-74211.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2025-06-25T00:00:00Z,-57956.0,Wednesday (MWh),2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-01-07T00:00:00Z,47772.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-01-14T00:00:00Z,36144.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-01-21T00:00:00Z,29198.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-01-28T00:00:00Z,59911.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-02-04T00:00:00Z,49412.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-02-11T00:00:00Z,50460.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-02-18T00:00:00Z,43491.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-02-25T00:00:00Z,8189.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-03-04T00:00:00Z,5081.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-03-11T00:00:00Z,28595.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-03-18T00:00:00Z,33763.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-03-25T00:00:00Z,26854.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-04-01T00:00:00Z,33311.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-04-08T00:00:00Z,-23843.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-04-15T00:00:00Z,-19963.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-04-22T00:00:00Z,-39792.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-04-29T00:00:00Z,-41189.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-05-06T00:00:00Z,-13315.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-05-13T00:00:00Z,-10746.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-05-20T00:00:00Z,-1666.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-05-27T00:00:00Z,-34304.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-06-03T00:00:00Z,-21267.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-06-10T00:00:00Z,-40107.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-06-17T00:00:00Z,-40379.0,Wednesday (MWh),2026
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,imports less exports,2026-06-24T00:00:00Z,-44927.0,Wednesday (MWh),2026

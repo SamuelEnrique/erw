@@ -1,0 +1,37 @@
+# Chain 920, q886: At what hour of December's evenings did California's batteries give the most power, and how much, against last December?
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:17:46Z
+# Careful: CAISO's batteries (Today's Outlook, five minutes, MW, discharge positive), each day's highest five minutes, 1 to 15 December of 2025 and 2026, Pacific time.
+# caiso_battery_storage: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# caiso_battery_storage: Retrieved: 20261216T083411Z (UTC) by warehouse/connectors/caiso_outlook.py
+# caiso_battery_storage: Source: caiso:todays_outlook_storage California ISO, Today's Outlook, storage history files (https://www.caiso.com/outlook/history/YYYYMMDD/storage.csv)
+table,entity,variable,ts_utc,value,role,label
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-02T01:00:00Z,6079.0,day's highest five minutes,2025-12-01T17:00
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-03T01:35:00Z,5529.0,day's highest five minutes,2025-12-02T17:35
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-04T01:00:00Z,5926.0,day's highest five minutes,2025-12-03T17:00
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-05T01:50:00Z,5181.0,day's highest five minutes,2025-12-04T17:50
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-06T00:55:00Z,6548.0,day's highest five minutes,2025-12-05T16:55
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-07T01:00:00Z,6199.0,day's highest five minutes,2025-12-06T17:00
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-08T01:20:00Z,5341.0,day's highest five minutes,2025-12-07T17:20
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-09T01:30:00Z,6017.0,day's highest five minutes,2025-12-08T17:30
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-10T01:50:00Z,6256.0,day's highest five minutes,2025-12-09T17:50
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-11T01:45:00Z,5358.0,day's highest five minutes,2025-12-10T17:45
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-12T01:45:00Z,5627.0,day's highest five minutes,2025-12-11T17:45
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-13T01:00:00Z,5430.0,day's highest five minutes,2025-12-12T17:00
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-14T01:30:00Z,6600.0,day's highest five minutes,2025-12-13T17:30
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-15T01:45:00Z,7235.0,day's highest five minutes,2025-12-14T17:45
+caiso_battery_storage,caiso:ISO,batteries_mw,2025-12-16T01:35:00Z,6174.0,day's highest five minutes,2025-12-15T17:35
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-02T00:55:00Z,5184.0,day's highest five minutes,2026-12-01T16:55
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-03T03:25:00Z,5889.0,day's highest five minutes,2026-12-02T19:25
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-04T02:10:00Z,5484.0,day's highest five minutes,2026-12-03T18:10
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-05T01:30:00Z,6350.0,day's highest five minutes,2026-12-04T17:30
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-06T01:50:00Z,7021.0,day's highest five minutes,2026-12-05T17:50
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-07T01:00:00Z,7289.0,day's highest five minutes,2026-12-06T17:00
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-08T02:00:00Z,8164.0,day's highest five minutes,2026-12-07T18:00
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-09T01:45:00Z,8558.0,day's highest five minutes,2026-12-08T17:45
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-10T01:00:00Z,6288.0,day's highest five minutes,2026-12-09T17:00
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-11T03:15:00Z,7234.0,day's highest five minutes,2026-12-10T19:15
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-12T01:35:00Z,4758.0,day's highest five minutes,2026-12-11T17:35
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-13T01:25:00Z,8527.0,day's highest five minutes,2026-12-12T17:25
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-14T01:35:00Z,8332.0,day's highest five minutes,2026-12-13T17:35
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-15T01:15:00Z,8860.0,day's highest five minutes,2026-12-14T17:15
+caiso_battery_storage,caiso:ISO,batteries_mw,2026-12-16T00:55:00Z,5504.0,day's highest five minutes,2026-12-15T16:55

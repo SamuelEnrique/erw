@@ -1,0 +1,194 @@
+{
+ "id": "pipes27_run",
+ "kind": "run",
+ "title": "New gas pipeline capacity by the year it enters service, built to 2025 and due from 2026",
+ "titleLines": 2,
+ "source": "Source: EIA, natural gas pipeline projects (the tracker of August 2026), via ERW (eia_gas_pipeline_projects). Capacity in billion cubic feet a day, by year in service; cancelled and denied projects left out. Capacity, not flow; years from 2026 on are due, not built.",
+ "x": [
+  "2005",
+  "2006",
+  "2007",
+  "2008",
+  "2009",
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026",
+  "2027",
+  "2028",
+  "2029",
+  "2030",
+  "2031"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2005"
+  },
+  {
+   "i": 3,
+   "label": "2008"
+  },
+  {
+   "i": 13,
+   "label": "2018"
+  },
+  {
+   "i": 22,
+   "label": "2027"
+  },
+  {
+   "i": 26,
+   "label": "2031"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 50,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40 billion cubic feet a day"
+  }
+ ],
+ "series": [
+  {
+   "name": "Capacity",
+   "tone": "cardinal",
+   "values": [
+    8.0647,
+    9.7466,
+    15.1366,
+    44.5719,
+    22.3453,
+    17.069,
+    18.7042,
+    5.3007,
+    5.5174,
+    7.4524,
+    8.821,
+    8.1245,
+    17.4001,
+    25.365,
+    15.0713,
+    10.2771,
+    15.818,
+    4.54,
+    6.3135,
+    18.0365,
+    11.7278,
+    16.79,
+    28.8144,
+    26.046,
+    25.267,
+    8.075,
+    6.03
+   ],
+   "nameI": 12
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "billion cubic feet\na day, added"
+ },
+ "holdI": 22,
+ "notes": [
+  {
+   "i": 3,
+   "series": 0,
+   "text": [
+    "2008: 44.6"
+   ],
+   "anchor": "left",
+   "dx": 12,
+   "dy": 0,
+   "tone": "ink"
+  },
+  {
+   "i": 21,
+   "series": 0,
+   "text": [
+    "due from 2026"
+   ],
+   "anchor": "right",
+   "dx": -10,
+   "dy": -50,
+   "tone": "ink"
+  }
+ ],
+ "endWords": [
+  "2027: 28.8, the most since 2008;",
+  "18.5 of it under construction"
+ ],
+ "endAt": {
+  "px": 0.98,
+  "py": 0.04
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q878",
+  "bcfd_by_year": {
+   "2005": 8.06465,
+   "2006": 9.7466,
+   "2007": 15.13663,
+   "2008": 44.57186,
+   "2009": 22.345299999999998,
+   "2010": 17.06895,
+   "2011": 18.704185000000003,
+   "2012": 5.3007100000000005,
+   "2013": 5.517399999999999,
+   "2014": 7.4524,
+   "2015": 8.821,
+   "2016": 8.1245,
+   "2017": 17.4001,
+   "2018": 25.364974999999998,
+   "2019": 15.071302,
+   "2020": 10.277145,
+   "2021": 15.818,
+   "2022": 4.540032,
+   "2023": 6.3135,
+   "2024": 18.0365,
+   "2025": 11.727799999999998,
+   "2026": 16.79,
+   "2027": 28.814355,
+   "2028": 26.046,
+   "2029": 25.267,
+   "2030": 8.075,
+   "2031": 6.03
+  }
+ }
+}

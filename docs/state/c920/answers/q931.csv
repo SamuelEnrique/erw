@@ -1,0 +1,94 @@
+# Chain 920, q931: How much did the listed utilities take in revenue in the latest quarter held, against the same quarter a year before?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
+# Careful: In part: SEC filers with SIC 4911, 4931 or 4932 (electric services) in the ERW's equity universe, revenue for the three months to 30 September 2026 against the same quarter of 2025, each company's latest filing; a parent and a subsidiary that both file are each counted, so the change is given per company (the median), and the total is a sum of filings, not of distinct business.
+# equity_fundamentals_quarterly: Retrieved: 20261216T034905Z (UTC) by warehouse/connectors/sec_edgar.py
+# equity_fundamentals_quarterly: Source: sec:edgar U.S. Securities and Exchange Commission (SEC), EDGAR: data.sec.gov/api/xbrl/companyfacts, https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+# equity_fundamentals_quarterly: File holds 155422 rows, one snapshot; the previous file held 155417 rows. Per row, source, source_url and retrieved_at say where it came from.
+# equity_universe: Retrieved: 20261216T034835Z (UTC) by warehouse/connectors/sec_edgar.py; the tickers file https://www.sec.gov/files/company_tickers_exchange.json (519,124 bytes)
+# equity_universe: Source: sec:edgar U.S. Securities and Exchange Commission (SEC), EDGAR: company_tickers_exchange.json and each company's submissions file, https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+# equity_universe: File holds 303 rows, one snapshot; the previous file held 303 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+equity_fundamentals_quarterly,sec:0000004904,revenue_3m_usd,2025-09-30T00:00:00Z,6011000000.0,quarter,AEP
+equity_fundamentals_quarterly,sec:0000004904,revenue_3m_usd,2026-09-30T00:00:00Z,6832000000.0,quarter,AEP
+equity_fundamentals_quarterly,sec:0000072741,revenue_3m_usd,2025-09-30T00:00:00Z,3220625000.0,quarter,ES
+equity_fundamentals_quarterly,sec:0000072741,revenue_3m_usd,2026-09-30T00:00:00Z,2978890000.0,quarter,ES
+equity_fundamentals_quarterly,sec:0000072903,revenue_3m_usd,2025-09-30T00:00:00Z,3915000000.0,quarter,XEL
+equity_fundamentals_quarterly,sec:0000072903,revenue_3m_usd,2026-09-30T00:00:00Z,4172000000.0,quarter,XEL
+equity_fundamentals_quarterly,sec:0000104918,revenue_3m_usd,2025-09-30T00:00:00Z,403000000.0,quarter,AVA
+equity_fundamentals_quarterly,sec:0000104918,revenue_3m_usd,2026-09-30T00:00:00Z,421000000.0,quarter,AVA
+equity_fundamentals_quarterly,sec:0000352541,revenue_3m_usd,2025-09-30T00:00:00Z,1210000000.0,quarter,LNT
+equity_fundamentals_quarterly,sec:0000352541,revenue_3m_usd,2026-09-30T00:00:00Z,1285000000.0,quarter,LNT
+equity_fundamentals_quarterly,sec:0000354707,revenue_3m_usd,2025-09-30T00:00:00Z,790610000.0,quarter,HE
+equity_fundamentals_quarterly,sec:0000354707,revenue_3m_usd,2026-09-30T00:00:00Z,1008710000.0,quarter,HE
+equity_fundamentals_quarterly,sec:0000753308,revenue_3m_usd,2025-09-30T00:00:00Z,7966000000.0,quarter,NEE
+equity_fundamentals_quarterly,sec:0000753308,revenue_3m_usd,2026-09-30T00:00:00Z,8090000000.0,quarter,NEE
+equity_fundamentals_quarterly,sec:0000755001,revenue_3m_usd,2025-09-30T00:00:00Z,101100000.0,quarter,UTL
+equity_fundamentals_quarterly,sec:0000755001,revenue_3m_usd,2026-09-30T00:00:00Z,112600000.0,quarter,UTL
+equity_fundamentals_quarterly,sec:0000764622,revenue_3m_usd,2025-09-30T00:00:00Z,1820741000.0,quarter,PNW
+equity_fundamentals_quarterly,sec:0000764622,revenue_3m_usd,2026-09-30T00:00:00Z,1972746000.0,quarter,PNW
+equity_fundamentals_quarterly,sec:0000783325,revenue_3m_usd,2025-09-30T00:00:00Z,2104000000.0,quarter,WEC
+equity_fundamentals_quarterly,sec:0000783325,revenue_3m_usd,2026-09-30T00:00:00Z,2290600000.0,quarter,WEC
+equity_fundamentals_quarterly,sec:0000784977,revenue_3m_usd,2025-09-30T00:00:00Z,952000000.0,quarter,POR
+equity_fundamentals_quarterly,sec:0000784977,revenue_3m_usd,2026-09-30T00:00:00Z,971000000.0,quarter,POR
+equity_fundamentals_quarterly,sec:0000788965,revenue_3m_usd,2025-09-30T00:00:00Z,146557000.0,quarter,HNRG
+equity_fundamentals_quarterly,sec:0000788965,revenue_3m_usd,2026-09-30T00:00:00Z,130250000.0,quarter,HNRG
+equity_fundamentals_quarterly,sec:0000811156,revenue_3m_usd,2025-09-30T00:00:00Z,2021000000.0,quarter,CMS
+equity_fundamentals_quarterly,sec:0000811156,revenue_3m_usd,2026-09-30T00:00:00Z,2183000000.0,quarter,CMS
+equity_fundamentals_quarterly,sec:0000827052,revenue_3m_usd,2025-09-30T00:00:00Z,5750000000.0,quarter,EIX
+equity_fundamentals_quarterly,sec:0000827052,revenue_3m_usd,2026-09-30T00:00:00Z,4886000000.0,quarter,EIX
+equity_fundamentals_quarterly,sec:0001002910,revenue_3m_usd,2025-09-30T00:00:00Z,2699000000.0,quarter,AEE
+equity_fundamentals_quarterly,sec:0001002910,revenue_3m_usd,2026-09-30T00:00:00Z,2882000000.0,quarter,AEE
+equity_fundamentals_quarterly,sec:0001004980,revenue_3m_usd,2025-09-30T00:00:00Z,6250000000.0,quarter,PCG
+equity_fundamentals_quarterly,sec:0001004980,revenue_3m_usd,2026-09-30T00:00:00Z,6188000000.0,quarter,PCG
+equity_fundamentals_quarterly,sec:0001013871,revenue_3m_usd,2025-09-30T00:00:00Z,7635000000.0,quarter,NRG
+equity_fundamentals_quarterly,sec:0001013871,revenue_3m_usd,2026-09-30T00:00:00Z,9466000000.0,quarter,NRG
+equity_fundamentals_quarterly,sec:0001021635,revenue_3m_usd,2025-09-30T00:00:00Z,1045000000.0,quarter,OGE
+equity_fundamentals_quarterly,sec:0001021635,revenue_3m_usd,2026-09-30T00:00:00Z,1182800000.0,quarter,OGE
+equity_fundamentals_quarterly,sec:0001031296,revenue_3m_usd,2025-09-30T00:00:00Z,4148000000.0,quarter,FE
+equity_fundamentals_quarterly,sec:0001031296,revenue_3m_usd,2026-09-30T00:00:00Z,4557000000.0,quarter,FE
+equity_fundamentals_quarterly,sec:0001032208,revenue_3m_usd,2025-09-30T00:00:00Z,3151000000.0,quarter,SRE
+equity_fundamentals_quarterly,sec:0001032208,revenue_3m_usd,2026-09-30T00:00:00Z,3191000000.0,quarter,SRE
+equity_fundamentals_quarterly,sec:0001047862,revenue_3m_usd,2025-09-30T00:00:00Z,4530000000.0,quarter,ED
+equity_fundamentals_quarterly,sec:0001047862,revenue_3m_usd,2026-09-30T00:00:00Z,4913000000.0,quarter,ED
+equity_fundamentals_quarterly,sec:0001057877,revenue_3m_usd,2025-09-30T00:00:00Z,524417000.0,quarter,IDA
+equity_fundamentals_quarterly,sec:0001057877,revenue_3m_usd,2026-09-30T00:00:00Z,608036000.0,quarter,IDA
+equity_fundamentals_quarterly,sec:0001108426,revenue_3m_usd,2025-09-30T00:00:00Z,647162000.0,quarter,TXNM
+equity_fundamentals_quarterly,sec:0001108426,revenue_3m_usd,2026-09-30T00:00:00Z,733290000.0,quarter,TXNM
+equity_fundamentals_quarterly,sec:0001109357,revenue_3m_usd,2025-09-30T00:00:00Z,6705000000.0,quarter,EXC
+equity_fundamentals_quarterly,sec:0001109357,revenue_3m_usd,2026-09-30T00:00:00Z,7319000000.0,quarter,EXC
+equity_fundamentals_quarterly,sec:0001111711,revenue_3m_usd,2025-09-30T00:00:00Z,1240200000.0,quarter,NI
+equity_fundamentals_quarterly,sec:0001111711,revenue_3m_usd,2026-09-30T00:00:00Z,1299100000.0,quarter,NI
+equity_fundamentals_quarterly,sec:0001130310,revenue_3m_usd,2025-09-30T00:00:00Z,1988000000.0,quarter,CNP
+equity_fundamentals_quarterly,sec:0001130310,revenue_3m_usd,2026-09-30T00:00:00Z,2191000000.0,quarter,CNP
+equity_fundamentals_quarterly,sec:0001130464,revenue_3m_usd,2025-09-30T00:00:00Z,430200000.0,quarter,HZN
+equity_fundamentals_quarterly,sec:0001130464,revenue_3m_usd,2026-09-30T00:00:00Z,466100000.0,quarter,HZN
+equity_fundamentals_quarterly,sec:0001296445,revenue_3m_usd,2025-09-30T00:00:00Z,249727000.0,quarter,ORA
+equity_fundamentals_quarterly,sec:0001296445,revenue_3m_usd,2026-09-30T00:00:00Z,275121000.0,quarter,ORA
+equity_fundamentals_quarterly,sec:0001326160,revenue_3m_usd,2025-09-30T00:00:00Z,8542000000.0,quarter,DUK
+equity_fundamentals_quarterly,sec:0001326160,revenue_3m_usd,2026-09-30T00:00:00Z,9104000000.0,quarter,DUK
+equity_fundamentals_quarterly,sec:0001368265,revenue_3m_usd,2025-09-30T00:00:00Z,106137000.0,quarter,CLNE
+equity_fundamentals_quarterly,sec:0001368265,revenue_3m_usd,2026-09-30T00:00:00Z,112179000.0,quarter,CLNE
+equity_fundamentals_quarterly,sec:0001466593,revenue_3m_usd,2025-09-30T00:00:00Z,325886000.0,quarter,OTTR
+equity_fundamentals_quarterly,sec:0001466593,revenue_3m_usd,2026-09-30T00:00:00Z,317168000.0,quarter,OTTR
+equity_fundamentals_quarterly,sec:0001528356,revenue_3m_usd,2025-09-30T00:00:00Z,138324000.0,quarter,GNE
+equity_fundamentals_quarterly,sec:0001528356,revenue_3m_usd,2026-09-30T00:00:00Z,127244000.0,quarter,GNE
+equity_fundamentals_quarterly,sec:0001567683,revenue_3m_usd,2025-09-30T00:00:00Z,429000000.0,quarter,CWEN
+equity_fundamentals_quarterly,sec:0001567683,revenue_3m_usd,2026-09-30T00:00:00Z,522000000.0,quarter,CWEN
+equity_fundamentals_quarterly,sec:0001603145,revenue_3m_usd,2025-09-30T00:00:00Z,315000000.0,quarter,XIFR
+equity_fundamentals_quarterly,sec:0001603145,revenue_3m_usd,2026-09-30T00:00:00Z,332000000.0,quarter,XIFR
+equity_fundamentals_quarterly,sec:0001622536,revenue_3m_usd,2025-09-30T00:00:00Z,812000000.0,quarter,TLN
+equity_fundamentals_quarterly,sec:0001622536,revenue_3m_usd,2026-09-30T00:00:00Z,1327000000.0,quarter,TLN
+equity_fundamentals_quarterly,sec:0001692819,revenue_3m_usd,2025-09-30T00:00:00Z,4971000000.0,quarter,VST
+equity_fundamentals_quarterly,sec:0001692819,revenue_3m_usd,2026-09-30T00:00:00Z,6347000000.0,quarter,VST
+equity_fundamentals_quarterly,sec:0001711269,revenue_3m_usd,2025-09-30T00:00:00Z,1809900000.0,quarter,EVRG
+equity_fundamentals_quarterly,sec:0001711269,revenue_3m_usd,2026-09-30T00:00:00Z,2096600000.0,quarter,EVRG
+equity_fundamentals_quarterly,sec:0001772720,revenue_3m_usd,2025-09-30T00:00:00Z,30743000.0,quarter,SPRU
+equity_fundamentals_quarterly,sec:0001772720,revenue_3m_usd,2026-09-30T00:00:00Z,29693000.0,quarter,SPRU
+equity_fundamentals_quarterly,sec:0001826600,revenue_3m_usd,2025-09-30T00:00:00Z,45258000.0,quarter,MNTK
+equity_fundamentals_quarterly,sec:0001826600,revenue_3m_usd,2026-09-30T00:00:00Z,50192000.0,quarter,MNTK
+equity_fundamentals_quarterly,sec:0001842279,revenue_3m_usd,2025-09-30T00:00:00Z,83357000.0,quarter,OPAL
+equity_fundamentals_quarterly,sec:0001842279,revenue_3m_usd,2026-09-30T00:00:00Z,79491000.0,quarter,OPAL
+equity_fundamentals_quarterly,sec:0001853868,revenue_3m_usd,2025-09-30T00:00:00Z,55000.0,quarter,FRVO
+equity_fundamentals_quarterly,sec:0001853868,revenue_3m_usd,2026-09-30T00:00:00Z,116000.0,quarter,FRVO
+equity_fundamentals_quarterly,sec:0001868275,revenue_3m_usd,2025-09-30T00:00:00Z,6570000000.0,quarter,CEG
+equity_fundamentals_quarterly,sec:0001868275,revenue_3m_usd,2026-09-30T00:00:00Z,9550000000.0,quarter,CEG

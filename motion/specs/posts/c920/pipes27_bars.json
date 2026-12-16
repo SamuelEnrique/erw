@@ -1,0 +1,103 @@
+{
+ "id": "pipes27_bars",
+ "kind": "bars",
+ "title": "Gas pipeline capacity due to enter service in 2027, by stage, against all of 2026's",
+ "titleLines": 2,
+ "source": "Source: EIA, natural gas pipeline projects (the tracker of August 2026), via ERW (eia_gas_pipeline_projects). Capacity in billion cubic feet a day, by year in service; cancelled and denied projects left out. Capacity, not flow; years from 2026 on are due, not built.",
+ "rows": [
+  {
+   "label": "",
+   "value": 18.48,
+   "display": "18.5",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Under construction"
+  },
+  {
+   "label": "",
+   "value": 5.9944,
+   "display": "6.0",
+   "tone": "ink",
+   "tick": false,
+   "name": "Approved"
+  },
+  {
+   "label": "",
+   "value": 2.106,
+   "display": "2.1",
+   "tone": "ink",
+   "tick": false,
+   "name": "On hold"
+  },
+  {
+   "label": "",
+   "value": 1.934,
+   "display": "1.9",
+   "tone": "ink",
+   "tick": false,
+   "name": "Applied for"
+  },
+  {
+   "label": "",
+   "value": 0.3,
+   "display": "0.3",
+   "tone": "ink",
+   "tick": false,
+   "name": "Announced"
+  }
+ ],
+ "yMax": 20,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 15,
+   "label": "15 billion cubic feet a day"
+  }
+ ],
+ "ref": {
+  "v": 16.79,
+  "label": "all of 2026's: 16.8"
+ },
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "billion cubic feet a day:"
+ },
+ "holdRow": 0,
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q878",
+  "stage_2027_bcfd": {
+   "construction": 18.48,
+   "approved": 5.9943550000000005,
+   "on hold": 2.106,
+   "applied": 1.934,
+   "announced": 0.3
+  },
+  "all_2026_bcfd": 16.79
+ }
+}

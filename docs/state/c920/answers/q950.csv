@@ -1,0 +1,21 @@
+# Chain 920, q950: How much electricity did Finland's nuclear plants make in 2026 so far, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
+# Careful: Statistics Finland's monthly electricity supply (MWh), January to June of each year, the months the table holds for 2026.
+# statfi_finland_electricity_monthly: Retrieved: 20261024T041229Z (UTC) by warehouse/connectors/statfi_electricity.py; the query answered 2026-10-24T04:09:36Z; updated 2026-09-23T05:00:00Z
+# statfi_finland_electricity_monthly: Source: statfi:12su Statistics Finland, StatFin, table 12su, https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ehk/statfin_ehk_pxt_12su.px/
+# statfi_finland_electricity_monthly: File holds 6350 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statfi_finland_electricity_monthly,statfi:fi,"nuclear_power, sum",2025-01-01T00:00:00Z,14111000.0,January to June (MWh),2025
+statfi_finland_electricity_monthly,statfi:fi,"wind_power, sum",2025-01-01T00:00:00Z,11230000.0,January to June (MWh),2025
+statfi_finland_electricity_monthly,statfi:fi,"hydro_power, sum",2025-01-01T00:00:00Z,6735000.0,January to June (MWh),2025
+statfi_finland_electricity_monthly,statfi:fi,"solar_power, sum",2025-01-01T00:00:00Z,517000.0,January to June (MWh),2025
+statfi_finland_electricity_monthly,statfi:fi,"total_electricity_generation, sum",2025-01-01T00:00:00Z,39433000.0,January to June (MWh),2025
+statfi_finland_electricity_monthly,statfi:fi,"total_electricity_consumption, sum",2025-01-01T00:00:00Z,43362000.0,January to June (MWh),2025
+statfi_finland_electricity_monthly,statfi:fi,"net_imports_of_electricity, sum",2025-01-01T00:00:00Z,3930000.0,January to June (MWh),2025
+statfi_finland_electricity_monthly,statfi:fi,"nuclear_power, sum",2026-01-01T00:00:00Z,16613000.0,January to June (MWh),2026
+statfi_finland_electricity_monthly,statfi:fi,"wind_power, sum",2026-01-01T00:00:00Z,10515000.0,January to June (MWh),2026
+statfi_finland_electricity_monthly,statfi:fi,"hydro_power, sum",2026-01-01T00:00:00Z,6213000.0,January to June (MWh),2026
+statfi_finland_electricity_monthly,statfi:fi,"solar_power, sum",2026-01-01T00:00:00Z,666000.0,January to June (MWh),2026
+statfi_finland_electricity_monthly,statfi:fi,"total_electricity_generation, sum",2026-01-01T00:00:00Z,42402000.0,January to June (MWh),2026
+statfi_finland_electricity_monthly,statfi:fi,"total_electricity_consumption, sum",2026-01-01T00:00:00Z,46199000.0,January to June (MWh),2026
+statfi_finland_electricity_monthly,statfi:fi,"net_imports_of_electricity, sum",2026-01-01T00:00:00Z,3796000.0,January to June (MWh),2026

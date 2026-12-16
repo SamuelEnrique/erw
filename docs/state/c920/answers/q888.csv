@@ -1,0 +1,63 @@
+# Chain 920, q888: How much solar and wind power did California throw away in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:17:46Z
+# Careful: CAISO's curtailed wind and solar (MWh), 1 to 14 December of each year, Pacific days. The two years come from two CAISO publications: to 2025 its Production and curtailments workbook, from 2026 its Daily Renewable Report; the output figures of the two disagree (docs/methods/curtailment.md), so no share of output is given.
+# caiso_curtailment_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# caiso_curtailment_daily: Retrieved: 20261216T083219Z (UTC) by warehouse/connectors/curtailment.py
+# caiso_curtailment_daily: Source: caiso:production_curtailments Production and curtailments data (5-minute), https://www.caiso.com/library/production-curtailments-data (days before 2026-01-01)
+table,entity,variable,ts_utc,value,role,label
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-01T00:00:00Z,221.135,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-01T00:00:00Z,557.522,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-02T00:00:00Z,130.339,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-02T00:00:00Z,78.325,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-03T00:00:00Z,6.519,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-03T00:00:00Z,84.573,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-04T00:00:00Z,2395.848,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-04T00:00:00Z,104.058,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-05T00:00:00Z,6.114,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-05T00:00:00Z,113.206,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-06T00:00:00Z,8.457,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-06T00:00:00Z,176.846,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-07T00:00:00Z,0.145,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-07T00:00:00Z,27.226,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-08T00:00:00Z,839.619,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-08T00:00:00Z,123.821,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-09T00:00:00Z,123.043,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-09T00:00:00Z,499.292,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-10T00:00:00Z,2681.448,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-10T00:00:00Z,38.049,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-11T00:00:00Z,730.063,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-11T00:00:00Z,15.431,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-12T00:00:00Z,166.61,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-12T00:00:00Z,7.559,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-13T00:00:00Z,194.858,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-13T00:00:00Z,1.428,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2025-12-14T00:00:00Z,43.64,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2025-12-14T00:00:00Z,0.796,day,caiso:production_curtailments
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-01T00:00:00Z,0.294,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-01T00:00:00Z,245.602,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-02T00:00:00Z,1726.34,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-02T00:00:00Z,28.525,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-03T00:00:00Z,2839.907,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-03T00:00:00Z,8029.619,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-04T00:00:00Z,8284.705,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-04T00:00:00Z,1374.77,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-05T00:00:00Z,8348.669,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-05T00:00:00Z,565.498,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-06T00:00:00Z,6224.787,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-06T00:00:00Z,127.54,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-07T00:00:00Z,3550.073,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-07T00:00:00Z,59.239,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-08T00:00:00Z,409.772,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-08T00:00:00Z,26.979,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-09T00:00:00Z,2161.968,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-09T00:00:00Z,3202.211,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-10T00:00:00Z,249.198,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-10T00:00:00Z,4604.404,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-11T00:00:00Z,275.222,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-11T00:00:00Z,2289.83,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-12T00:00:00Z,4561.984,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-12T00:00:00Z,5095.685,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-13T00:00:00Z,9456.127,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-13T00:00:00Z,1273.163,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_solar_mwh,2026-12-14T00:00:00Z,5615.749,day,caiso:daily_renewable_report
+caiso_curtailment_daily,caiso:ISO,curtailed_wind_mwh,2026-12-14T00:00:00Z,936.875,day,caiso:daily_renewable_report

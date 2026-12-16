@@ -1,0 +1,9 @@
+# Chain 920, q987: Which Texas county produced the most oil from January to July 2026, and which added the most against the same months of 2025?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: Refused as asked: the table holds the leases of Martin County alone (Texas Railroad Commission production data). Martin County's oil, January to July, is given instead, with its operators.
+# rrc_lease_production_monthly: Retrieved: 20261001T044613Z (UTC) by warehouse/connectors/rrc_production.py; dump downloaded 2026-10-01T04:38:43Z
+# rrc_lease_production_monthly: Source: rrc:pdq_dump RRC Production Data Query dump (PDQ_DSV.zip), https://mft.rrc.texas.gov/link/1f5ddb8d-329a-4459-b7f8-177b4f5ee60d
+# rrc_lease_production_monthly: File holds 212252 rows, 2024-08-01T00:00:00Z to 2026-07-01T00:00:00Z. This run wrote 212252 rows: 212252 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+rrc_lease_production_monthly,rrc:martin,"oil_bbl, sum",2025-01-01T00:00:00Z,148275622.0,January to July (barrels),Martin County
+rrc_lease_production_monthly,rrc:martin,"oil_bbl, sum",2026-01-01T00:00:00Z,147446036.0,January to July (barrels),Martin County

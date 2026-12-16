@@ -1,0 +1,87 @@
+# Chain 920, q897: What reserve margin does ERCOT's latest report expect for summer 2027, against summer 2026?
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:17:46Z
+# Careful: In part: the table holds one report, ERCOT's Capacity, Demand and Reserves report of December 2025, not a later one. The reserve margin (percent) for each season's peak load hour and peak net load hour, with its capacity and load (MW).
+# ercot_cdr_reserve_margins: Retrieved: 20261023T014045Z (UTC) by warehouse/connectors/ercot_cdr.py
+# ercot_cdr_reserve_margins: Source: ercot:cdr Electric Reliability Council of Texas (ERCOT), Capacity, Demand and Reserves Report, https://www.ercot.com/gridinfo/resource
+# ercot_cdr_reserve_margins: File holds 1600 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,total_seasonal_load,2026-06-01T00:00:00Z,95419.42689039312,"Summer 2026, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,firm_peak_load,2026-06-01T00:00:00Z,88639.05715657717,"Summer 2026, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,total_capacity,2026-06-01T00:00:00Z,104849.98533433278,"Summer 2026, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,reserve_margin,2026-06-01T00:00:00Z,18.28869653827623,"Summer 2026, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,total_seasonal_load,2026-06-01T00:00:00Z,81472.40191462875,"Summer 2026, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,firm_peak_load,2026-06-01T00:00:00Z,75971.46955108315,"Summer 2026, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,total_capacity,2026-06-01T00:00:00Z,91874.56402436428,"Summer 2026, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,reserve_margin,2026-06-01T00:00:00Z,20.932982562076024,"Summer 2026, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,total_seasonal_load,2027-06-01T00:00:00Z,105405.66779934584,"Summer 2027, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,firm_peak_load,2027-06-01T00:00:00Z,98134.644984216,"Summer 2027, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,total_capacity,2027-06-01T00:00:00Z,109349.84847445716,"Summer 2027, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,reserve_margin,2027-06-01T00:00:00Z,11.428383413467309,"Summer 2027, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,total_seasonal_load,2027-06-01T00:00:00Z,91169.66651473162,"Summer 2027, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,firm_peak_load,2027-06-01T00:00:00Z,85583.19875630898,"Summer 2027, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,total_capacity,2027-06-01T00:00:00Z,94582.06501341464,"Summer 2027, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,reserve_margin,2027-06-01T00:00:00Z,10.514758022458572,"Summer 2027, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,total_seasonal_load,2028-06-01T00:00:00Z,123088.85605830186,"Summer 2028, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,firm_peak_load,2028-06-01T00:00:00Z,115225.1452527718,"Summer 2028, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,total_capacity,2028-06-01T00:00:00Z,113693.1969201147,"Summer 2028, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,reserve_margin,2028-06-01T00:00:00Z,-1.3295260590007842,"Summer 2028, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,total_seasonal_load,2028-06-01T00:00:00Z,108421.91988295443,"Summer 2028, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,firm_peak_load,2028-06-01T00:00:00Z,102744.4289099863,"Summer 2028, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,total_capacity,2028-06-01T00:00:00Z,96347.98524136242,"Summer 2028, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,reserve_margin,2028-06-01T00:00:00Z,-6.225586862941015,"Summer 2028, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,total_seasonal_load,2029-06-01T00:00:00Z,130782.96346697124,"Summer 2029, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,firm_peak_load,2029-06-01T00:00:00Z,122195.3032797216,"Summer 2029, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,total_capacity,2029-06-01T00:00:00Z,115079.5937365489,"Summer 2029, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,reserve_margin,2029-06-01T00:00:00Z,-5.823226713455495,"Summer 2029, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,total_seasonal_load,2029-06-01T00:00:00Z,115672.2791614954,"Summer 2029, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,firm_peak_load,2029-06-01T00:00:00Z,109892.3506053764,"Summer 2029, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,total_capacity,2029-06-01T00:00:00Z,97029.41091809233,"Summer 2029, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,reserve_margin,2029-06-01T00:00:00Z,-11.705036443778445,"Summer 2029, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,total_seasonal_load,2030-06-01T00:00:00Z,141703.70549374598,"Summer 2030, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,firm_peak_load,2030-06-01T00:00:00Z,132240.4599315101,"Summer 2030, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,total_capacity,2030-06-01T00:00:00Z,115501.32458472595,"Summer 2030, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_load,reserve_margin,2030-06-01T00:00:00Z,-12.658104301401892,"Summer 2030, peak load hour 17",summer:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,total_seasonal_load,2030-06-01T00:00:00Z,126377.78751280984,"Summer 2030, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,firm_peak_load,2030-06-01T00:00:00Z,120483.0097011562,"Summer 2030, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,total_capacity,2030-06-01T00:00:00Z,97408.41091809233,"Summer 2030, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:summer:peak_net_load,reserve_margin,2030-06-01T00:00:00Z,-19.15174499732177,"Summer 2030, peak net load hour 21",summer:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,total_seasonal_load,2026-12-01T00:00:00Z,84057.29840185336,"Winter 2026/2027, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,firm_peak_load,2026-12-01T00:00:00Z,78123.55789140992,"Winter 2026/2027, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,total_capacity,2026-12-01T00:00:00Z,95388.42195658202,"Winter 2026/2027, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,reserve_margin,2026-12-01T00:00:00Z,22.0994339366493,"Winter 2026/2027, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,total_seasonal_load,2026-12-01T00:00:00Z,79506.16442325144,"Winter 2026/2027, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,firm_peak_load,2026-12-01T00:00:00Z,73550.7341602235,"Winter 2026/2027, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,total_capacity,2026-12-01T00:00:00Z,94656.7064090688,"Winter 2026/2027, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,reserve_margin,2026-12-01T00:00:00Z,28.69580091868,"Winter 2026/2027, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,total_seasonal_load,2027-12-01T00:00:00Z,99590.89129587424,"Winter 2027/2028, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,firm_peak_load,2027-12-01T00:00:00Z,93575.15882425325,"Winter 2027/2028, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,total_capacity,2027-12-01T00:00:00Z,97611.46501998628,"Winter 2027/2028, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,reserve_margin,2027-12-01T00:00:00Z,4.3134377183519,"Winter 2027/2028, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,total_seasonal_load,2027-12-01T00:00:00Z,95088.40662929665,"Winter 2027/2028, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,firm_peak_load,2027-12-01T00:00:00Z,89065.40589476371,"Winter 2027/2028, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,total_capacity,2027-12-01T00:00:00Z,96825.46802338524,"Winter 2027/2028, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,reserve_margin,2027-12-01T00:00:00Z,8.712767937969684,"Winter 2027/2028, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,total_seasonal_load,2028-12-01T00:00:00Z,114534.0674438098,"Winter 2028/2029, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,firm_peak_load,2028-12-01T00:00:00Z,108443.2952076312,"Winter 2028/2029, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,total_capacity,2028-12-01T00:00:00Z,99491.52866387156,"Winter 2028/2029, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,reserve_margin,2028-12-01T00:00:00Z,-8.254790235412997,"Winter 2028/2029, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,total_seasonal_load,2028-12-01T00:00:00Z,109753.82034288396,"Winter 2028/2029, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,firm_peak_load,2028-12-01T00:00:00Z,103662.66222732868,"Winter 2028/2029, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,total_capacity,2028-12-01T00:00:00Z,98648.88551097432,"Winter 2028/2029, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,reserve_margin,2028-12-01T00:00:00Z,-4.836627391798331,"Winter 2028/2029, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,total_seasonal_load,2029-12-01T00:00:00Z,126193.99040128187,"Winter 2029/2030, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,firm_peak_load,2029-12-01T00:00:00Z,120024.726758416,"Winter 2029/2030, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,total_capacity,2029-12-01T00:00:00Z,99292.41478285944,"Winter 2029/2030, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,reserve_margin,2029-12-01T00:00:00Z,-17.27336735978266,"Winter 2029/2030, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,total_seasonal_load,2029-12-01T00:00:00Z,121151.26388241176,"Winter 2029/2030, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,firm_peak_load,2029-12-01T00:00:00Z,114986.2894620026,"Winter 2029/2030, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,total_capacity,2029-12-01T00:00:00Z,98473.03391665172,"Winter 2029/2030, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,reserve_margin,2029-12-01T00:00:00Z,-14.36106480399796,"Winter 2029/2030, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,total_seasonal_load,2030-12-01T00:00:00Z,133090.65593367012,"Winter 2030/2031, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,firm_peak_load,2030-12-01T00:00:00Z,126838.9659647013,"Winter 2030/2031, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,total_capacity,2030-12-01T00:00:00Z,99707.41478285944,"Winter 2030/2031, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_load,reserve_margin,2030-12-01T00:00:00Z,-21.390549012668902,"Winter 2030/2031, peak load hour 8",winter:peak_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,total_seasonal_load,2030-12-01T00:00:00Z,127776.15837306362,"Winter 2030/2031, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,firm_peak_load,2030-12-01T00:00:00Z,121531.6218032306,"Winter 2030/2031, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,total_capacity,2030-12-01T00:00:00Z,98888.03391665172,"Winter 2030/2031, peak net load hour 19",winter:peak_net_load
+ercot_cdr_reserve_margins,ercot_cdr:winter:peak_net_load,reserve_margin,2030-12-01T00:00:00Z,-18.63184869139708,"Winter 2030/2031, peak net load hour 19",winter:peak_net_load

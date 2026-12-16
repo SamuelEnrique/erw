@@ -1,0 +1,33 @@
+# Chain 920, q936: What does the government's 2026 outlook expect a household to pay for a kilowatt-hour in 2030, against 2026?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
+# Careful: EIA's Annual Energy Outlook 2026, its Counterfactual Baseline case (cb2026), the residential end-use price of electricity, USD a kWh in 2025 dollars (inflation taken out); the nominal series beside it.
+# eia_aeo_electricity: Retrieved: 20261021T183105Z (UTC) by warehouse/connectors/eia_aeo.py; 24 requests of 40
+# eia_aeo_electricity: Source: eia:aeo U.S. Energy Information Administration, Annual Energy Outlook 2026 (API v2, route aeo/2026), https://www.eia.gov/outlooks/aeo/
+# eia_aeo_electricity: File holds 34034 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_aeo_electricity,aeo2026:residential price,value,2050-01-01T00:00:00Z,0.17449871,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2049-01-01T00:00:00Z,0.17418575,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2048-01-01T00:00:00Z,0.17353161,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2047-01-01T00:00:00Z,0.17327028,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2046-01-01T00:00:00Z,0.17272064,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2045-01-01T00:00:00Z,0.17250992,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2044-01-01T00:00:00Z,0.17229574,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2043-01-01T00:00:00Z,0.17195559,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2042-01-01T00:00:00Z,0.17169409,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2041-01-01T00:00:00Z,0.17106009,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2040-01-01T00:00:00Z,0.17137861,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2039-01-01T00:00:00Z,0.17069399,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2038-01-01T00:00:00Z,0.17093111,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2037-01-01T00:00:00Z,0.16845333,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2036-01-01T00:00:00Z,0.16746803,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2035-01-01T00:00:00Z,0.16747366,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2034-01-01T00:00:00Z,0.16855688,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2033-01-01T00:00:00Z,0.16927429,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2032-01-01T00:00:00Z,0.1684303999999999,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2031-01-01T00:00:00Z,0.1675391,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2030-01-01T00:00:00Z,0.16283022,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2029-01-01T00:00:00Z,0.16069431,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2028-01-01T00:00:00Z,0.15987897,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2027-01-01T00:00:00Z,0.16362822,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2026-01-01T00:00:00Z,0.16710567,year,cb2026
+eia_aeo_electricity,aeo2026:residential price,value,2025-01-01T00:00:00Z,0.16679314,year,cb2026

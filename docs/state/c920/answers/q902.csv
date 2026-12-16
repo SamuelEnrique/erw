@@ -1,0 +1,93 @@
+# Chain 920, q902: What share of California's power came from gas, and what share from imports, in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:38:18Z
+# Careful: CAISO's supply by fuel (Today's Outlook, hourly MW as MWh), the Pacific hours of 1 to 15 December held in both years; a share of the sum of its supply columns other than batteries, which charge as well as discharge and are given apart.
+# caiso_fuel_supply: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# caiso_fuel_supply: Retrieved: 20261216T081016Z (UTC) by warehouse/connectors/caiso_fuel_supply.py
+# caiso_fuel_supply: Source: caiso:todays_outlook_fuelsource California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)
+table,entity,variable,ts_utc,value,role,label
+caiso_fuel_supply,caiso:ISO,"batteries_mw, sum",2025-12-01T08:00:00Z,-87932.8339,1 to 15 December (MWh),batteries 2025
+caiso_fuel_supply,caiso:ISO,"biogas_mw, sum",2025-12-01T08:00:00Z,56023.666,1 to 15 December (MWh),biogas 2025
+caiso_fuel_supply,caiso:ISO,"biomass_mw, sum",2025-12-01T08:00:00Z,80656.5,1 to 15 December (MWh),biomass 2025
+caiso_fuel_supply,caiso:ISO,"coal_mw, sum",2025-12-01T08:00:00Z,0.0,1 to 15 December (MWh),coal 2025
+caiso_fuel_supply,caiso:ISO,"geothermal_mw, sum",2025-12-01T08:00:00Z,249902.6677,1 to 15 December (MWh),geothermal 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-01T08:00:00Z,2414873.7499,1 to 15 December (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"large_hydro_mw, sum",2025-12-01T08:00:00Z,660302.4167,1 to 15 December (MWh),large_hydro 2025
+caiso_fuel_supply,caiso:ISO,"natural_gas_mw, sum",2025-12-01T08:00:00Z,2579914.6662,1 to 15 December (MWh),natural_gas 2025
+caiso_fuel_supply,caiso:ISO,"nuclear_mw, sum",2025-12-01T08:00:00Z,811611.2502,1 to 15 December (MWh),nuclear 2025
+caiso_fuel_supply,caiso:ISO,"other_mw, sum",2025-12-01T08:00:00Z,0.0,1 to 15 December (MWh),other 2025
+caiso_fuel_supply,caiso:ISO,"small_hydro_mw, sum",2025-12-01T08:00:00Z,72380.2498,1 to 15 December (MWh),small_hydro 2025
+caiso_fuel_supply,caiso:ISO,"solar_mw, sum",2025-12-01T08:00:00Z,1448145.417,1 to 15 December (MWh),solar 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-01T08:00:00Z,456289.1666,1 to 15 December (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"batteries_mw, sum",2026-12-01T08:00:00Z,-122257.41699999999,1 to 15 December (MWh),batteries 2026
+caiso_fuel_supply,caiso:ISO,"biogas_mw, sum",2026-12-01T08:00:00Z,53190.4171,1 to 15 December (MWh),biogas 2026
+caiso_fuel_supply,caiso:ISO,"biomass_mw, sum",2026-12-01T08:00:00Z,84934.08300000001,1 to 15 December (MWh),biomass 2026
+caiso_fuel_supply,caiso:ISO,"coal_mw, sum",2026-12-01T08:00:00Z,1038.6665,1 to 15 December (MWh),coal 2026
+caiso_fuel_supply,caiso:ISO,"geothermal_mw, sum",2026-12-01T08:00:00Z,238504.9179,1 to 15 December (MWh),geothermal 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-01T08:00:00Z,1021700.1671,1 to 15 December (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"large_hydro_mw, sum",2026-12-01T08:00:00Z,464561.667,1 to 15 December (MWh),large_hydro 2026
+caiso_fuel_supply,caiso:ISO,"natural_gas_mw, sum",2026-12-01T08:00:00Z,2765863.4999,1 to 15 December (MWh),natural_gas 2026
+caiso_fuel_supply,caiso:ISO,"nuclear_mw, sum",2026-12-01T08:00:00Z,800385.0835000001,1 to 15 December (MWh),nuclear 2026
+caiso_fuel_supply,caiso:ISO,"other_mw, sum",2026-12-01T08:00:00Z,0.0,1 to 15 December (MWh),other 2026
+caiso_fuel_supply,caiso:ISO,"small_hydro_mw, sum",2026-12-01T08:00:00Z,44769.3343,1 to 15 December (MWh),small_hydro 2026
+caiso_fuel_supply,caiso:ISO,"solar_mw, sum",2026-12-01T08:00:00Z,1676051.9164999998,1 to 15 December (MWh),solar 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-01T08:00:00Z,1343654.5002000001,1 to 15 December (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-01T08:00:00Z,38741.0835,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-01T08:00:00Z,89659.0001,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-02T08:00:00Z,49264.750199999995,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-02T08:00:00Z,98625.1666,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-03T08:00:00Z,43327.8331,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-03T08:00:00Z,64816.9999,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-04T08:00:00Z,26933.4165,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-04T08:00:00Z,136653.8331,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-05T08:00:00Z,34692.6666,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-05T08:00:00Z,151561.3333,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-06T08:00:00Z,49413.5002,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-06T08:00:00Z,188217.8334,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-07T08:00:00Z,23070.3335,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-07T08:00:00Z,183337.3333,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-08T08:00:00Z,27260.7498,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-08T08:00:00Z,185154.0835,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-09T08:00:00Z,28881.25,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-09T08:00:00Z,176553.5832,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-10T08:00:00Z,27525.6667,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-10T08:00:00Z,202380.0834,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-11T08:00:00Z,27469.583300000002,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-11T08:00:00Z,202209.2498,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-12T08:00:00Z,12499.0831,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-12T08:00:00Z,168971.7501,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-13T08:00:00Z,26491.0834,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-13T08:00:00Z,168891.1668,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-14T08:00:00Z,9363.5834,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-14T08:00:00Z,188458.1667,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2025-12-15T08:00:00Z,31354.5833,day (MWh),wind 2025
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2025-12-15T08:00:00Z,209384.1667,day (MWh),imports 2025
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-01T08:00:00Z,94468.4166,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-01T08:00:00Z,88535.25,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-02T08:00:00Z,107635.8333,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-02T08:00:00Z,27574.0834,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-03T08:00:00Z,126152.74990000001,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-03T08:00:00Z,32527.4168,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-04T08:00:00Z,162613.4999,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-04T08:00:00Z,10270.000100000001,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-05T08:00:00Z,91467.1668,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-05T08:00:00Z,35780.9171,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-06T08:00:00Z,56216.500400000004,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-06T08:00:00Z,52988.6667,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-07T08:00:00Z,35304.4168,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-07T08:00:00Z,81238.3332,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-08T08:00:00Z,38599.8332,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-08T08:00:00Z,123614.58309999999,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-09T08:00:00Z,90171.41649999999,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-09T08:00:00Z,98841.8335,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-10T08:00:00Z,69725.58350000001,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-10T08:00:00Z,100776.3332,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-11T08:00:00Z,156408.4169,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-11T08:00:00Z,81807.1668,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-12T08:00:00Z,96956.58309999999,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-12T08:00:00Z,56498.499800000005,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-13T08:00:00Z,57280.333399999996,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-13T08:00:00Z,76317.4999,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-14T08:00:00Z,64727.749899999995,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-14T08:00:00Z,68075.6668,day (MWh),imports 2026
+caiso_fuel_supply,caiso:ISO,"wind_mw, sum",2026-12-15T08:00:00Z,95926.0,day (MWh),wind 2026
+caiso_fuel_supply,caiso:ISO,"imports_mw, sum",2026-12-15T08:00:00Z,86853.9167,day (MWh),imports 2026

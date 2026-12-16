@@ -1,0 +1,14 @@
+# Chain 920, q881: How much did the forecast temperature for a December day in the grid's cities change between the earliest forecast held and the latest?
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:17:46Z
+# Careful: In part: the National Weather Service's issues are kept from 26 November 2026 only, at one airport for each of seven grids. The change from the forecast made five days ahead to the one made a day ahead, for the same hour, forecast hours of 1 to 16 December 2026 (UTC), the latest issue of each lead.
+# weather_forecast_issued_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# weather_forecast_issued_hourly: Source: nws:forecast_hourly National Weather Service API, https://api.weather.gov/points/<lat,lon> then its forecastHourly (units=si)
+# weather_forecast_issued_hourly: Retrieved: 20261216T081447Z (UTC) by warehouse/connectors/weather_nws.py
+table,entity,variable,ts_utc,value,role,label
+weather_forecast_issued_hourly,nws:KBOS,temperature_f_lead1d less lead5d,2026-12-01T00:00:00Z,3.0,airport,"KBOS mean absolute change, F"
+weather_forecast_issued_hourly,nws:KDFW,temperature_f_lead1d less lead5d,2026-12-01T00:00:00Z,3.4650000000000003,airport,"KDFW mean absolute change, F"
+weather_forecast_issued_hourly,nws:KIND,temperature_f_lead1d less lead5d,2026-12-01T00:00:00Z,2.79,airport,"KIND mean absolute change, F"
+weather_forecast_issued_hourly,nws:KLAX,temperature_f_lead1d less lead5d,2026-12-01T00:00:00Z,2.0019230769230765,airport,"KLAX mean absolute change, F"
+weather_forecast_issued_hourly,nws:KLGA,temperature_f_lead1d less lead5d,2026-12-01T00:00:00Z,2.5,airport,"KLGA mean absolute change, F"
+weather_forecast_issued_hourly,nws:KOKC,temperature_f_lead1d less lead5d,2026-12-01T00:00:00Z,3.761538461538461,airport,"KOKC mean absolute change, F"
+weather_forecast_issued_hourly,nws:KPHL,temperature_f_lead1d less lead5d,2026-12-01T00:00:00Z,2.6826923076923075,airport,"KPHL mean absolute change, F"

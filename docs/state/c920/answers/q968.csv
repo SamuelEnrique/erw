@@ -1,0 +1,23 @@
+# Chain 920, q968: How much crude oil moved by rail from January to July 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
+# Careful: In part: EIA's receipts of crude oil by rail between the five PADD regions of the US (thousand barrels), January to July of each year from 2011, the first year whose seven months are held; imports by rail from Canada are not in it.
+# eia_padd_rail_barge_movements_monthly: Retrieved: 20261022T035028Z (UTC) by warehouse/connectors/eia_padd_movements.py; 0 requests of 20
+# eia_padd_rail_barge_movements_monthly: Source: eia:petroleum/move/rail U.S. Energy Information Administration, Petroleum Supply Monthly, receipts by rail between PADDs (API v2, route petroleum/move/rail), https://www.eia.gov/petroleum/supply/monthly/
+# eia_padd_rail_barge_movements_monthly: Source: eia:petroleum/move/tb U.S. Energy Information Administration, Petroleum Supply Monthly, movements by tanker and barge between PADDs (API v2, route petroleum/move/tb), https://www.eia.gov/petroleum/supply/monthly/
+table,entity,variable,ts_utc,value,role,label
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2011-01-01T00:00:00Z,8244.0,January to July (thousand barrels),2011
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2012-01-01T00:00:00Z,45199.0,January to July (thousand barrels),2012
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2013-01-01T00:00:00Z,120722.0,January to July (thousand barrels),2013
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2014-01-01T00:00:00Z,158797.0,January to July (thousand barrels),2014
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2015-01-01T00:00:00Z,156223.0,January to July (thousand barrels),2015
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2016-01-01T00:00:00Z,86789.0,January to July (thousand barrels),2016
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2017-01-01T00:00:00Z,54444.0,January to July (thousand barrels),2017
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2018-01-01T00:00:00Z,54131.0,January to July (thousand barrels),2018
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2019-01-01T00:00:00Z,70817.0,January to July (thousand barrels),2019
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2020-01-01T00:00:00Z,61213.0,January to July (thousand barrels),2020
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2021-01-01T00:00:00Z,40632.0,January to July (thousand barrels),2021
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2022-01-01T00:00:00Z,27362.0,January to July (thousand barrels),2022
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2023-01-01T00:00:00Z,37382.0,January to July (thousand barrels),2023
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2024-01-01T00:00:00Z,48481.0,January to July (thousand barrels),2024
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2025-01-01T00:00:00Z,44282.0,January to July (thousand barrels),2025
+eia_padd_rail_barge_movements_monthly,rail:PADD to PADD,"crude oil by rail, sum",2026-01-01T00:00:00Z,52280.0,January to July (thousand barrels),2026

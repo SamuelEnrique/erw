@@ -1,0 +1,13 @@
+# Chain 920, q977: In which central European country did power from the sun grow the most from 1 January to 21 October 2026, against the same span of 2025?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
+# Careful: In part: Energy-Charts' public net production of Austria, Switzerland and Czechia, the three central European countries it holds here, hourly MW (so MWh), UTC days 1 January to 21 October; the share is over every producing type (pumping left out).
+# energy_charts_central_europe: Retrieved: 20261024T052929Z (UTC) by warehouse/connectors/energy_charts_central.py; the requests retrieved at 2023 2026-10-24T04:07:03Z; at 2024 2026-10-24T04:07:43Z; at 2025 2026-10-24T04:08:23Z; at 2026 2026-10-24T04:09:04Z; ch 2023 2026-10-24T04:09:42Z; ch 2024 2026-10-24T04:10:20Z; ch 2025 2026-10-24T04:10:57Z; ch 2026 2026-10-24T04:11:34Z; cz 2023 2026-10-24T04:12:12Z; cz 2024 2026-10-24T04
+# energy_charts_central_europe: Source: energy_charts:public_power_at_ch_cz Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, https://energy-charts.info/charts/power/chart.htm?l=en
+# energy_charts_central_europe: File holds 1419805 rows, one snapshot; the previous file held 1419805 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+energy_charts_central_europe,energy_charts:at:solar,"public_net_power, sum",2025-01-01T00:00:00Z,5275480.0,1 January to 21 October (MWh),at
+energy_charts_central_europe,energy_charts:at:solar,"public_net_power, sum",2026-01-01T00:00:00Z,6331154.0,1 January to 21 October (MWh),at
+energy_charts_central_europe,energy_charts:ch:solar,"public_net_power, sum",2025-01-01T00:00:00Z,7403005.7,1 January to 21 October (MWh),ch
+energy_charts_central_europe,energy_charts:ch:solar,"public_net_power, sum",2026-01-01T00:00:00Z,9112593.4,1 January to 21 October (MWh),ch
+energy_charts_central_europe,energy_charts:cz:solar,"public_net_power, sum",2025-01-01T00:00:00Z,4392329.925,1 January to 21 October (MWh),cz
+energy_charts_central_europe,energy_charts:cz:solar,"public_net_power, sum",2026-01-01T00:00:00Z,4925784.225,1 January to 21 October (MWh),cz

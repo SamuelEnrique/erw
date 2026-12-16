@@ -1,0 +1,11 @@
+# Chain 920, q847: How far off was California's next-day forecast of its solar power in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
+# Careful: CAISO's day-ahead solar forecast against the solar power made, MW each hour, the three trading zones (NP15, SP15, ZP26) summed in the hours holding both for all three and with sun forecast or made: the miss is the sum of |forecast less made| over the sum made; the bias is the sum of (forecast less made) over the sum made, positive when the forecast was too high. 1 to 15 December, Pacific days, each year.
+# caiso_wind_solar_forecast: Retrieved: 20261216T184453Z (UTC) by warehouse/connectors/caiso_wind_solar_forecast.py
+# caiso_wind_solar_forecast: Source: caiso:SLD_REN_FCST California ISO, OASIS, Wind and Solar Forecast (SLD_REN_FCST), https://oasis.caiso.com/mrioasis/logon.do
+# caiso_wind_solar_forecast: File holds 360157 rows, 2023-06-01T07:00:00Z to 2026-12-16T06:00:00Z. This run wrote 2880 rows: 288 new, 2592 replacing earlier rows with the same (entity, variable, ts_utc); 357277 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,solar_forecast_miss_pct,2025-12-01T08:00:00Z,10.518074754740143,miss_pct,2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,solar_forecast_bias_pct,2025-12-01T08:00:00Z,9.68770002438111,bias_pct,2025
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,solar_forecast_miss_pct,2026-12-01T08:00:00Z,14.252216512529696,miss_pct,2026
+caiso_wind_solar_forecast,caiso:NP15+SP15+ZP26,solar_forecast_bias_pct,2026-12-01T08:00:00Z,14.019899245696816,bias_pct,2026

@@ -1,0 +1,19 @@
+# Chain 920, q992: How much electricity did Germany make from lignite from January to September 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: SMARD (the Bundesnetzagentur's market data), Germany's generation by source (MWh), January to September of each year from 2015; the share is over all generation but pumped storage.
+# smard_germany_monthly: Retrieved: 20261024T024634Z (UTC) by warehouse/connectors/smard_germany.py; the answer retrieved 2026-10-24T02:45:34Z
+# smard_germany_monthly: Source: smard:market_data_month Bundesnetzagentur, SMARD market data, https://www.smard.de/en/downloadcenter/download-market-data
+# smard_germany_monthly: File holds 1800 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+smard_germany_monthly,smard:de,"generation_lignite, sum",2015-01-01T00:00:00Z,99111440.52,January to September (MWh),2015
+smard_germany_monthly,smard:de,"generation_lignite, sum",2016-01-01T00:00:00Z,95938265.12,January to September (MWh),2016
+smard_germany_monthly,smard:de,"generation_lignite, sum",2017-01-01T00:00:00Z,97672147.33,January to September (MWh),2017
+smard_germany_monthly,smard:de,"generation_lignite, sum",2018-01-01T00:00:00Z,97890554.64,January to September (MWh),2018
+smard_germany_monthly,smard:de,"generation_lignite, sum",2019-01-01T00:00:00Z,76588625.0,January to September (MWh),2019
+smard_germany_monthly,smard:de,"generation_lignite, sum",2020-01-01T00:00:00Z,55754516.5,January to September (MWh),2020
+smard_germany_monthly,smard:de,"generation_lignite, sum",2021-01-01T00:00:00Z,70343292.5,January to September (MWh),2021
+smard_germany_monthly,smard:de,"generation_lignite, sum",2022-01-01T00:00:00Z,76683847.5,January to September (MWh),2022
+smard_germany_monthly,smard:de,"generation_lignite, sum",2023-01-01T00:00:00Z,57157718.75,January to September (MWh),2023
+smard_germany_monthly,smard:de,"generation_lignite, sum",2024-01-01T00:00:00Z,49616355.75,January to September (MWh),2024
+smard_germany_monthly,smard:de,"generation_lignite, sum",2025-01-01T00:00:00Z,49477494.25,January to September (MWh),2025
+smard_germany_monthly,smard:de,"generation_lignite, sum",2026-01-01T00:00:00Z,48611801.72,January to September (MWh),2026

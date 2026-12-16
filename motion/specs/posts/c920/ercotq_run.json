@@ -1,0 +1,160 @@
+{
+ "id": "ercotq_run",
+ "kind": "run",
+ "title": "Gas power plants asking to connect to Texas's grid (ERCOT), added up month by month, requests of 2026 against 2025",
+ "titleLines": 2,
+ "source": "Source: ERCOT, generation interconnection queue as read on 14 December 2026, via ERW (ercot_interconnection_queue). Requests dated 1 January to 14 December of each year and still in the queue (active or completed); withdrawn requests are not in the list. A request is not a plant.",
+ "x": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Jan"
+  },
+  {
+   "i": 3,
+   "label": "Apr"
+  },
+  {
+   "i": 6,
+   "label": "Jul"
+  },
+  {
+   "i": 9,
+   "label": "Oct"
+  },
+  {
+   "i": 11,
+   "label": "Dec"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 50,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40 GW"
+  }
+ ],
+ "series": [
+  {
+   "name": "2026",
+   "tone": "cardinal",
+   "values": [
+    2.877,
+    5.086,
+    9.906,
+    11.264,
+    16.459,
+    26.372,
+    31.979,
+    34.135,
+    36.585,
+    39.287,
+    46.261,
+    46.261
+   ],
+   "nameI": 7
+  },
+  {
+   "name": "2025",
+   "tone": "ink",
+   "values": [
+    0.57,
+    2.07,
+    2.916,
+    4.246,
+    4.753,
+    6.513,
+    8.695,
+    10.03,
+    11.346,
+    16.432,
+    21.758,
+    23.419
+   ],
+   "nameI": 9
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "gas requested,\n2026 so far"
+ },
+ "holdI": 11,
+ "endWords": [
+  "To 14 Dec: 46.3 GW of gas,",
+  "against 23.4 GW in 2025"
+ ],
+ "endAt": {
+  "px": 0.02,
+  "py": 0.04
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q853",
+  "gas_cumulative_gw": {
+   "2025": [
+    0.57,
+    2.07,
+    2.916,
+    4.246,
+    4.753,
+    6.513,
+    8.695,
+    10.03,
+    11.346,
+    16.432,
+    21.758,
+    23.419
+   ],
+   "2026": [
+    2.877,
+    5.086,
+    9.906,
+    11.264,
+    16.459,
+    26.372,
+    31.979,
+    34.135,
+    36.585,
+    39.287,
+    46.261,
+    46.261
+   ]
+  }
+ }
+}

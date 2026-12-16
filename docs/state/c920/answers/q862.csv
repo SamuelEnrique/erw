@@ -1,0 +1,21 @@
+# Chain 920, q862: Which big grid leaned most on power from outside its own plants in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
+# Careful: EIA-930's net generation and total interchange of the seven ISO grids, hourly MW taken as MWh: the share of demand (generation less interchange) met by net imports (minus interchange), 1 to 14 December (UTC), the hours holding both in both years.
+# eia930_ba_supply_hourly: Retrieved: 20261215T180610Z (UTC) by warehouse/connectors/eia930_region_hourly.py
+# eia930_ba_supply_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_supply_hourly: File holds 9216743 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_ba_supply_hourly,eia930:CISO,net_import_share_pct,2025-12-01T00:00:00Z,26.627582335592557,share,CISO 2025
+eia930_ba_supply_hourly,eia930:CISO,net_import_share_pct,2026-12-01T00:00:00Z,22.612487491072958,share,CISO 2026
+eia930_ba_supply_hourly,eia930:ERCO,net_import_share_pct,2025-12-01T00:00:00Z,0.31101239015435456,share,ERCO 2025
+eia930_ba_supply_hourly,eia930:ERCO,net_import_share_pct,2026-12-01T00:00:00Z,0.016770127370094343,share,ERCO 2026
+eia930_ba_supply_hourly,eia930:ISNE,net_import_share_pct,2025-12-01T00:00:00Z,8.579039396536835,share,ISNE 2025
+eia930_ba_supply_hourly,eia930:ISNE,net_import_share_pct,2026-12-01T00:00:00Z,8.643986004167967,share,ISNE 2026
+eia930_ba_supply_hourly,eia930:MISO,net_import_share_pct,2025-12-01T00:00:00Z,0.30250179494097,share,MISO 2025
+eia930_ba_supply_hourly,eia930:MISO,net_import_share_pct,2026-12-01T00:00:00Z,1.9386122069713314,share,MISO 2026
+eia930_ba_supply_hourly,eia930:NYIS,net_import_share_pct,2025-12-01T00:00:00Z,8.837058096647086,share,NYIS 2025
+eia930_ba_supply_hourly,eia930:NYIS,net_import_share_pct,2026-12-01T00:00:00Z,9.249177907916883,share,NYIS 2026
+eia930_ba_supply_hourly,eia930:PJM,net_import_share_pct,2025-12-01T00:00:00Z,-1.4178264046827884,share,PJM 2025
+eia930_ba_supply_hourly,eia930:PJM,net_import_share_pct,2026-12-01T00:00:00Z,-0.935641389160383,share,PJM 2026
+eia930_ba_supply_hourly,eia930:SWPP,net_import_share_pct,2025-12-01T00:00:00Z,-1.8231833960146,share,SWPP 2025
+eia930_ba_supply_hourly,eia930:SWPP,net_import_share_pct,2026-12-01T00:00:00Z,-0.3940877022433253,share,SWPP 2026

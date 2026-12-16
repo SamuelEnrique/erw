@@ -1,0 +1,43 @@
+# Chain 920, q846: How much power did the central plains grid buy a day ahead in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:27:13Z
+# Careful: SPP's day-ahead cleared demand (Total Demand), hourly MW taken as MWh, summed over 1 to 12 December, Central days (the last whole day held in 2026), 2026 against 2025. SPP's own footprint (spp:SPP) is compared; its western part (spp:SWPW), which joined SPP's market in April 2026 and is held only in 2026, is given apart.
+# spp_dam_cleared_energy: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# spp_dam_cleared_energy: Retrieved: 20261212T160512Z (UTC) by warehouse/connectors/spp_dam_cleared.py
+# spp_dam_cleared_energy: Source: spp:DA-MC:cleared Southwest Power Pool (SPP), Marketplace portal, Market Clearing, day-ahead files (DA-MC), cleared demand, https://portal.spp.org/pages/market-clearing
+table,entity,variable,ts_utc,value,role,label
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-01T12:00:00Z,944968.7,day,SPP 2025-12-01
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-02T12:00:00Z,964827.7,day,SPP 2025-12-02
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-03T12:00:00Z,955195.8,day,SPP 2025-12-03
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-04T12:00:00Z,979800.1,day,SPP 2025-12-04
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-05T12:00:00Z,923152.3,day,SPP 2025-12-05
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-06T12:00:00Z,893237.3,day,SPP 2025-12-06
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-07T12:00:00Z,886132.7,day,SPP 2025-12-07
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-08T12:00:00Z,926349.5,day,SPP 2025-12-08
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-09T12:00:00Z,926418.5,day,SPP 2025-12-09
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-10T12:00:00Z,933449.4,day,SPP 2025-12-10
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-11T12:00:00Z,940175.4,day,SPP 2025-12-11
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2025-12-12T12:00:00Z,904384.5,day,SPP 2025-12-12
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-01T12:00:00Z,897818.2999999999,day,SPP 2026-12-01
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-02T12:00:00Z,892336.8,day,SPP 2026-12-02
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-03T12:00:00Z,890286.2,day,SPP 2026-12-03
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-04T12:00:00Z,810125.4,day,SPP 2026-12-04
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-05T12:00:00Z,795712.5,day,SPP 2026-12-05
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-06T12:00:00Z,894523.5,day,SPP 2026-12-06
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-07T12:00:00Z,917229.7,day,SPP 2026-12-07
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-08T12:00:00Z,938138.0,day,SPP 2026-12-08
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-09T12:00:00Z,926855.1,day,SPP 2026-12-09
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-10T12:00:00Z,938564.8,day,SPP 2026-12-10
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-11T12:00:00Z,926555.8,day,SPP 2026-12-11
+spp_dam_cleared_energy,spp:SPP,dam_cleared_energy_mwh_day,2026-12-12T12:00:00Z,911281.5,day,SPP 2026-12-12
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-01T12:00:00Z,87519.5,day,SWPW 2026-12-01
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-02T12:00:00Z,77102.8,day,SWPW 2026-12-02
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-03T12:00:00Z,76393.4,day,SWPW 2026-12-03
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-04T12:00:00Z,77362.6,day,SWPW 2026-12-04
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-05T12:00:00Z,75386.2,day,SWPW 2026-12-05
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-06T12:00:00Z,84253.8,day,SWPW 2026-12-06
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-07T12:00:00Z,83459.7,day,SWPW 2026-12-07
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-08T12:00:00Z,85012.6,day,SWPW 2026-12-08
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-09T12:00:00Z,81187.4,day,SWPW 2026-12-09
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-10T12:00:00Z,74897.5,day,SWPW 2026-12-10
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-11T12:00:00Z,73342.3,day,SWPW 2026-12-11
+spp_dam_cleared_energy,spp:SWPW,dam_cleared_energy_mwh_day,2026-12-12T12:00:00Z,76170.1,day,SWPW 2026-12-12

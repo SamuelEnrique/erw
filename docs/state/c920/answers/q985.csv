@@ -1,0 +1,29 @@
+# Chain 920, q985: How much gasoline did America's refineries make from January to July 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: EIA's US refinery and blender net production of finished motor gasoline (thousand barrels), January to July of each year from 2005; distillate fuel oil beside.
+# eia_refinery_production_monthly: Retrieved: 20261022T064909Z (UTC) by warehouse/connectors/eia_refinery_production.py; 0 requests of 37
+# eia_refinery_production_monthly: Source: eia:petroleum/pnp/refp U.S. Energy Information Administration, Petroleum Supply Monthly, refinery and blender net production (API v2, route petroleum/pnp/refp), https://www.eia.gov/dnav/pet/pet_pnp_refp_dc_nus_mbbl_m.htm
+# eia_refinery_production_monthly: File holds 326819 rows, one snapshot; the previous file held 175413 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2005-01-01T00:00:00Z,1769743.0,January to July (thousand barrels),2005
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2006-01-01T00:00:00Z,1761730.0,January to July (thousand barrels),2006
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2007-01-01T00:00:00Z,1765351.0,January to July (thousand barrels),2007
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2008-01-01T00:00:00Z,1817527.0,January to July (thousand barrels),2008
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2009-01-01T00:00:00Z,1849090.0,January to July (thousand barrels),2009
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2010-01-01T00:00:00Z,1898567.0,January to July (thousand barrels),2010
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2011-01-01T00:00:00Z,1910604.0,January to July (thousand barrels),2011
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2012-01-01T00:00:00Z,1874345.0,January to July (thousand barrels),2012
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2013-01-01T00:00:00Z,1932577.0,January to July (thousand barrels),2013
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2014-01-01T00:00:00Z,2017986.0,January to July (thousand barrels),2014
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2015-01-01T00:00:00Z,2047919.0,January to July (thousand barrels),2015
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2016-01-01T00:00:00Z,2117232.0,January to July (thousand barrels),2016
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2017-01-01T00:00:00Z,2090510.0,January to July (thousand barrels),2017
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2018-01-01T00:00:00Z,2119662.0,January to July (thousand barrels),2018
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2019-01-01T00:00:00Z,2129081.0,January to July (thousand barrels),2019
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2020-01-01T00:00:00Z,1811766.0,January to July (thousand barrels),2020
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2021-01-01T00:00:00Z,1989327.0,January to July (thousand barrels),2021
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2022-01-01T00:00:00Z,2012197.0,January to July (thousand barrels),2022
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2023-01-01T00:00:00Z,2035418.0,January to July (thousand barrels),2023
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2024-01-01T00:00:00Z,2036904.0,January to July (thousand barrels),2024
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2025-01-01T00:00:00Z,2000926.0,January to July (thousand barrels),2025
+eia_refinery_production_monthly,eia_refinery_production:MGFRPUS1,"net_production, sum",2026-01-01T00:00:00Z,1980707.0,January to July (thousand barrels),2026

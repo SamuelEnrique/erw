@@ -1,0 +1,35 @@
+# Chain 920, q884: Which line into California carried the most power in from outside in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:17:46Z
+# Careful: In part: the table holds the Western Energy Imbalance Market's transfers on each tie (not metered flows), from 10 November 2026 only, so no December 2025. Transfers into CAISO (CISO) less those out of it, by neighbouring area, in MWh (MW over five minutes), 1 to 14 December 2026 against 10 to 23 November 2026, Pacific days.
+# caiso_tie_flows_5min: Retrieved: 20261216T030020Z (UTC) by warehouse/connectors/caiso_tie_flows.py
+# caiso_tie_flows_5min: Source: caiso:ENE_EIM_TRANSFER_TIE California Independent System Operator (CAISO), OASIS EIM Transfer by Tie, real-time dispatch (RTD), five minutes, https://oasis.caiso.com/mrioasis/logon.do
+# caiso_tie_flows_5min: File holds 568224 rows, 2026-11-10T08:00:00Z to 2026-12-15T07:55:00Z (caiso_rtd: 568224 rows, 2026-11-10T08:00:00Z to 2026-12-15T07:55:00Z, 69 entities). This run wrote 35712 rows: 0 new, 35712 replacing earlier rows with the same (entity, variable, ts_utc); 532512 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in wareho
+table,entity,variable,ts_utc,value,role,label
+caiso_tie_flows_5min,caiso:AZPS/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,10022.604166666666,neighbour,dec
+caiso_tie_flows_5min,caiso:BANC/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,-79199.58166666667,neighbour,dec
+caiso_tie_flows_5min,caiso:BCHA/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,-5013.97,neighbour,dec
+caiso_tie_flows_5min,caiso:BPAT/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,2097.9575,neighbour,dec
+caiso_tie_flows_5min,caiso:LADWP/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,15890.97,neighbour,dec
+caiso_tie_flows_5min,caiso:NEVP/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,90188.3675,neighbour,dec
+caiso_tie_flows_5min,caiso:PACW/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,8840.225833333334,neighbour,dec
+caiso_tie_flows_5min,caiso:PGE/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,-4630.34,neighbour,dec
+caiso_tie_flows_5min,caiso:PSEI/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,85.47083333333333,neighbour,dec
+caiso_tie_flows_5min,caiso:SCL/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,0.7358333333333336,neighbour,dec
+caiso_tie_flows_5min,caiso:SRP/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,16387.985833333332,neighbour,dec
+caiso_tie_flows_5min,caiso:TEPC/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,371.7991666666667,neighbour,dec
+caiso_tie_flows_5min,caiso:TIDC/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,8259.078333333333,neighbour,dec
+caiso_tie_flows_5min,caiso:WALC/CISO,"transfer into CISO, MWh",2026-12-01T08:00:00Z,16486.614166666666,neighbour,dec
+caiso_tie_flows_5min,caiso:AZPS/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,20096.490833333333,neighbour,nov
+caiso_tie_flows_5min,caiso:BANC/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,-33704.284166666665,neighbour,nov
+caiso_tie_flows_5min,caiso:BCHA/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,-6508.2075,neighbour,nov
+caiso_tie_flows_5min,caiso:BPAT/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,648.8583333333333,neighbour,nov
+caiso_tie_flows_5min,caiso:LADWP/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,7578.598333333333,neighbour,nov
+caiso_tie_flows_5min,caiso:NEVP/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,60049.0675,neighbour,nov
+caiso_tie_flows_5min,caiso:PACW/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,3528.37,neighbour,nov
+caiso_tie_flows_5min,caiso:PGE/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,-4318.2025,neighbour,nov
+caiso_tie_flows_5min,caiso:PSEI/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,998.9425,neighbour,nov
+caiso_tie_flows_5min,caiso:SCL/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,-0.45750000000000013,neighbour,nov
+caiso_tie_flows_5min,caiso:SRP/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,45726.5975,neighbour,nov
+caiso_tie_flows_5min,caiso:TEPC/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,2741.4366666666665,neighbour,nov
+caiso_tie_flows_5min,caiso:TIDC/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,1831.5466666666666,neighbour,nov
+caiso_tie_flows_5min,caiso:WALC/CISO,"transfer into CISO, MWh",2026-11-10T08:00:00Z,21394.3575,neighbour,nov

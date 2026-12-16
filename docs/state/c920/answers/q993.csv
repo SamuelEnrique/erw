@@ -1,0 +1,59 @@
+# Chain 920, q993: How much electricity did Sweden's nuclear plants make from January to August 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: Statistics Sweden's monthly supply of electricity, nuclear power (net, MWh), January to August of each year holding all eight months (1975 on).
+# scb_sweden_electricity_monthly: Retrieved: 20261024T030141Z (UTC) by warehouse/connectors/scb_electricity.py; the data retrieved 2026-10-24T03:00:52Z; SCB's updated 2026-10-09T06:00:00Z
+# scb_sweden_electricity_monthly: Source: scb:TAB1011 Swedish Energy Agency, via Statistics Sweden, table TAB1011, https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__EN__EN0108/
+# scb_sweden_electricity_monthly: File holds 6059 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1975-01-01T00:00:00Z,5940000.0,January to August (MWh),1975
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1976-01-01T00:00:00Z,9903000.0,January to August (MWh),1976
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1977-01-01T00:00:00Z,11383000.0,January to August (MWh),1977
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1978-01-01T00:00:00Z,14087000.0,January to August (MWh),1978
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1979-01-01T00:00:00Z,12228000.0,January to August (MWh),1979
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1980-01-01T00:00:00Z,14689000.0,January to August (MWh),1980
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1981-01-01T00:00:00Z,22658000.0,January to August (MWh),1981
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1982-01-01T00:00:00Z,21820000.0,January to August (MWh),1982
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1983-01-01T00:00:00Z,23620000.0,January to August (MWh),1983
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1984-01-01T00:00:00Z,30685000.0,January to August (MWh),1984
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1985-01-01T00:00:00Z,32805000.0,January to August (MWh),1985
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1986-01-01T00:00:00Z,42092000.0,January to August (MWh),1986
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1987-01-01T00:00:00Z,40392000.0,January to August (MWh),1987
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1988-01-01T00:00:00Z,43031000.0,January to August (MWh),1988
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1989-01-01T00:00:00Z,37403000.0,January to August (MWh),1989
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1990-01-01T00:00:00Z,39911000.0,January to August (MWh),1990
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1991-01-01T00:00:00Z,46987000.0,January to August (MWh),1991
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1992-01-01T00:00:00Z,42030000.0,January to August (MWh),1992
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1993-01-01T00:00:00Z,39344000.0,January to August (MWh),1993
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1994-01-01T00:00:00Z,44847000.0,January to August (MWh),1994
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1995-01-01T00:00:00Z,41837000.0,January to August (MWh),1995
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1996-01-01T00:00:00Z,45538000.0,January to August (MWh),1996
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1997-01-01T00:00:00Z,43825000.0,January to August (MWh),1997
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1998-01-01T00:00:00Z,45556000.0,January to August (MWh),1998
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",1999-01-01T00:00:00Z,44898000.0,January to August (MWh),1999
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2000-01-01T00:00:00Z,35063000.0,January to August (MWh),2000
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2001-01-01T00:00:00Z,44173000.0,January to August (MWh),2001
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2002-01-01T00:00:00Z,41901000.0,January to August (MWh),2002
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2003-01-01T00:00:00Z,43426000.0,January to August (MWh),2003
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2004-01-01T00:00:00Z,48909000.0,January to August (MWh),2004
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2005-01-01T00:00:00Z,45259000.0,January to August (MWh),2005
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2006-01-01T00:00:00Z,44869000.0,January to August (MWh),2006
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2007-01-01T00:00:00Z,42066000.0,January to August (MWh),2007
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2008-01-01T00:00:00Z,43298000.0,January to August (MWh),2008
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2009-01-01T00:00:00Z,37000000.0,January to August (MWh),2009
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2010-01-01T00:00:00Z,38998000.0,January to August (MWh),2010
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2011-01-01T00:00:00Z,41823000.0,January to August (MWh),2011
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2012-01-01T00:00:00Z,38706000.0,January to August (MWh),2012
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2013-01-01T00:00:00Z,43239000.0,January to August (MWh),2013
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2014-01-01T00:00:00Z,40464000.0,January to August (MWh),2014
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2015-01-01T00:00:00Z,35706000.0,January to August (MWh),2015
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2016-01-01T00:00:00Z,39218000.0,January to August (MWh),2016
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2017-01-01T00:00:00Z,43587000.0,January to August (MWh),2017
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2018-01-01T00:00:00Z,44118000.0,January to August (MWh),2018
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2019-01-01T00:00:00Z,43185000.0,January to August (MWh),2019
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2020-01-01T00:00:00Z,32085000.0,January to August (MWh),2020
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2021-01-01T00:00:00Z,33390000.0,January to August (MWh),2021
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2022-01-01T00:00:00Z,34718000.0,January to August (MWh),2022
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2023-01-01T00:00:00Z,29966000.0,January to August (MWh),2023
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2024-01-01T00:00:00Z,32876000.0,January to August (MWh),2024
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2025-01-01T00:00:00Z,30141000.0,January to August (MWh),2025
+scb_sweden_electricity_monthly,scb:se,"nuclear_power, sum",2026-01-01T00:00:00Z,26942000.0,January to August (MWh),2026

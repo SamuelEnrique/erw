@@ -1,0 +1,41 @@
+# Chain 920, q965: Which state added the most natural gas output from January to July 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
+# Careful: In part: EIA's marketed production by state (MMcf), January to July of each year; the states whose monthly series reach 2026; the federal offshore Gulf is not a state and is left out (the US total includes it).
+# eia_gas_production_state_monthly: Retrieved: 20261021T211419Z (UTC) by warehouse/connectors/eia_gas_production_state.py; 0 requests of 30
+# eia_gas_production_state_monthly: Source: eia:natural-gas/prod/sum U.S. Energy Information Administration, Natural Gas Monthly, production by state (API v2, route natural-gas/prod/sum), https://www.eia.gov/naturalgas/monthly/
+# eia_gas_production_state_monthly: File holds 47805 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_production_state_monthly,state:US-AK,"marketed_production, sum",2025-01-01T00:00:00Z,213133.0,January to July (MMcf),Alaska
+eia_gas_production_state_monthly,state:US-AK,"marketed_production, sum",2026-01-01T00:00:00Z,221785.0,January to July (MMcf),Alaska
+eia_gas_production_state_monthly,state:US-AR,"marketed_production, sum",2025-01-01T00:00:00Z,188427.0,January to July (MMcf),Arkansas
+eia_gas_production_state_monthly,state:US-AR,"marketed_production, sum",2026-01-01T00:00:00Z,182119.0,January to July (MMcf),Arkansas
+eia_gas_production_state_monthly,state:US-CA,"marketed_production, sum",2025-01-01T00:00:00Z,66214.0,January to July (MMcf),California
+eia_gas_production_state_monthly,state:US-CA,"marketed_production, sum",2026-01-01T00:00:00Z,61199.0,January to July (MMcf),California
+eia_gas_production_state_monthly,state:US-CO,"marketed_production, sum",2025-01-01T00:00:00Z,1077525.0,January to July (MMcf),Colorado
+eia_gas_production_state_monthly,state:US-CO,"marketed_production, sum",2026-01-01T00:00:00Z,1093844.0,January to July (MMcf),Colorado
+eia_gas_production_state_monthly,state:US-KS,"marketed_production, sum",2025-01-01T00:00:00Z,70513.0,January to July (MMcf),Kansas
+eia_gas_production_state_monthly,state:US-KS,"marketed_production, sum",2026-01-01T00:00:00Z,68662.0,January to July (MMcf),Kansas
+eia_gas_production_state_monthly,state:US-LA,"marketed_production, sum",2025-01-01T00:00:00Z,2168554.0,January to July (MMcf),Louisiana
+eia_gas_production_state_monthly,state:US-LA,"marketed_production, sum",2026-01-01T00:00:00Z,2416090.0,January to July (MMcf),Louisiana
+eia_gas_production_state_monthly,state:US-MT,"marketed_production, sum",2025-01-01T00:00:00Z,24435.0,January to July (MMcf),Montana
+eia_gas_production_state_monthly,state:US-MT,"marketed_production, sum",2026-01-01T00:00:00Z,26307.0,January to July (MMcf),Montana
+eia_gas_production_state_monthly,state:US-ND,"marketed_production, sum",2025-01-01T00:00:00Z,688385.0,January to July (MMcf),North Dakota
+eia_gas_production_state_monthly,state:US-ND,"marketed_production, sum",2026-01-01T00:00:00Z,706764.0,January to July (MMcf),North Dakota
+eia_gas_production_state_monthly,state:US-NM,"marketed_production, sum",2025-01-01T00:00:00Z,2323556.0,January to July (MMcf),New Mexico
+eia_gas_production_state_monthly,state:US-NM,"marketed_production, sum",2026-01-01T00:00:00Z,2578158.0,January to July (MMcf),New Mexico
+eia_gas_production_state_monthly,state:US-OH,"marketed_production, sum",2025-01-01T00:00:00Z,1179783.0,January to July (MMcf),Ohio
+eia_gas_production_state_monthly,state:US-OH,"marketed_production, sum",2026-01-01T00:00:00Z,1241771.0,January to July (MMcf),Ohio
+eia_gas_production_state_monthly,state:US-OK,"marketed_production, sum",2025-01-01T00:00:00Z,1647633.0,January to July (MMcf),Oklahoma
+eia_gas_production_state_monthly,state:US-OK,"marketed_production, sum",2026-01-01T00:00:00Z,1715161.0,January to July (MMcf),Oklahoma
+eia_gas_production_state_monthly,state:US-PA,"marketed_production, sum",2025-01-01T00:00:00Z,4493300.0,January to July (MMcf),Pennsylvania
+eia_gas_production_state_monthly,state:US-PA,"marketed_production, sum",2026-01-01T00:00:00Z,4488743.0,January to July (MMcf),Pennsylvania
+eia_gas_production_state_monthly,state:US-TX,"marketed_production, sum",2025-01-01T00:00:00Z,7244189.0,January to July (MMcf),Texas
+eia_gas_production_state_monthly,state:US-TX,"marketed_production, sum",2026-01-01T00:00:00Z,7640279.0,January to July (MMcf),Texas
+eia_gas_production_state_monthly,state:US-UT,"marketed_production, sum",2025-01-01T00:00:00Z,194511.0,January to July (MMcf),Utah
+eia_gas_production_state_monthly,state:US-UT,"marketed_production, sum",2026-01-01T00:00:00Z,199768.0,January to July (MMcf),Utah
+eia_gas_production_state_monthly,state:US-WV,"marketed_production, sum",2025-01-01T00:00:00Z,2070665.0,January to July (MMcf),West Virginia
+eia_gas_production_state_monthly,state:US-WV,"marketed_production, sum",2026-01-01T00:00:00Z,2123920.0,January to July (MMcf),West Virginia
+eia_gas_production_state_monthly,state:US-WY,"marketed_production, sum",2025-01-01T00:00:00Z,550898.0,January to July (MMcf),Wyoming
+eia_gas_production_state_monthly,state:US-WY,"marketed_production, sum",2026-01-01T00:00:00Z,531023.0,January to July (MMcf),Wyoming
+eia_gas_production_state_monthly,state:US,"marketed_production, sum",2025-01-01T00:00:00Z,24804464.0,January to July (MMcf),U.S.
+eia_gas_production_state_monthly,state:US,"marketed_production, sum",2026-01-01T00:00:00Z,25927037.0,January to July (MMcf),U.S.
