@@ -1384,3 +1384,78 @@ The questions are in `questions_t.md`, committed before any table was opened for
   - q369 and q376: they end in 2020 and 2019.
   - q366 and q371: refused in part.
   - q372: folded into q373.
+
+## Part V: the 20 answers (q381 to q400)
+
+**The questions and the two routes.**
+- The questions are in `questions_v.md`, committed before any table was opened for them.
+- **Route 2 was written first** (`count_csv_v.py`, committed before route 1's code), from the questions, as round Y19 asked: every unit of a headline counted, its own denominators, no total row summed. It now recounts 97 figures with the csv module alone, and 0 differ.
+- Route 1 is `answers/build_v.py`, with its body in `runs/c920/body_v.py`. Every answer is given; nine are refused in part by name (q383 the country's share, q385 days of burn, q389 a year's output, q390 per square foot, q392 data centres alone, q394 per car, q395 roads, q397 lithium, q398 a state's area).
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y20.md`. Every figure of its batch was checked against `answersV.json` before it was sent (53 checks, 0 differ).
+
+**One phrase sent to the panel was ours and wrong.** T1's "the strongest of all" dropped "since 2006": the index reached its top on 27 days of the record, March 1989 among them. Two engineers named it. A smaller slip, found while writing the specs: q386's "3.6 times" counted 1977's own production; from 1978 it is 3.5. Since round Y20 every superlative is checked against the whole table and carries the table's years.
+
+| Q | Finding, short | Q | C | B | P | O | T | To panel? | Panel (Y20) |
+|---|---|---|---|---|---|---|---|---|---|
+| q381 | 13 days of strong storms from the sun in 2024, the most since 2005; 8 in 2025, 7 in 2026 to 22 October | y | n | part | n | y | part | yes | T1: dead (engineers and outsiders stopped, no pass-on; "strongest of all" ours and wrong) |
+| q382 | in the Weather Service's storm records, heat 4,051 deaths 2015 to 2025, cold 896; last winter 105, last summer 229 | y | part | y | y | y | y | yes | T4: **survives R0**, three outsiders' pass-ons; held for Samuel's ruling (the records undercount cold, say all six professionals; not held) |
+| q383 | 19 of 48 states half or more in drought on 20 October 2026, 17 a year before; the country's share refused | y | n | part | n | y | part | no: newest map October; refused in part | |
+| q384 | Britain's grid served 18% less on Christmas Day 2025 than on an early-December day | y | y | part | y | y | y | no: for Samuel, a dated post for 25 December | |
+| q385 | 109 million tons of coal at the power plants at the end of July 2026, +15% on 2021; days refused | part | n | n | n | y | part | no: refused in part | |
+| q386 | proved oil reserves 10.7 years of production at the end of 2021, 11.1 in 1977, never under 9 or over 15 | y | part | y | n | y | part | yes | T3: **survives R0, R4 3 of 3, five pass-ons** (investors and outsiders); "the newest count" is 2021 (true): for Samuel's ruling |
+| q387 | proved gas reserves 16.6 years at the end of 2021, the most of any year held | y | n | part | n | y | n | no: folded into q386 | |
+| q388 | 130 refineries in 2026, 301 in 1982; the same crude capacity, 2.4 times the size | y | n | part | n | y | n | yes | T6: dead (two engineers stopped) |
+| q389 | 437 landfill gas projects making electricity, 1,737 MW; output refused | part | n | n | n | y | n | no: for the trade | |
+| q390 | a mall building 655 MWh of electricity in 2018, about 60 homes; per square foot refused | part | y | part | n | y | n | yes | T7: dead (no floor area: every professional) |
+| q391 | 140 GW of new large-load requests in ERCOT, 1.5 times its highest hour since 2015; 8.9 GW approved, 3.7 GW drawn at once | part | n | y | n | part | y | yes | T8: **trade**: every professional stopped, six pass-ons, every outsider "cannot say" |
+| q392 | about 630 thousand jobs in data processing and hosting in 2023, 433 thousand in 2012; the industry is wider than data centres | part | n | part | y | y | part | no: for the trade | |
+| q393 | California's carbon allowance $32.88 a ton (November 2026), $10.09 at the first auction in 2012 | part | n | part | n | y | part | no: for the trade | |
+| q394 | 970 thousand public charging points in 30 European countries in 2024, 4.2 times the US's ports; the Netherlands 77% of the US | y | part | part | n | y | n | yes | T11: dead (points against ports: every reader) |
+| q395 | 186 thousand miles of lines at 220 kV and up; 31 thousand at 500 kV or more; roads refused | part | n | n | n | y | n | no: for the trade | |
+| q396 | the average hydropower plant's first unit came online in 1962; 202 since 2000, 1.1% of the capacity | y | n | part | n | y | n | yes | T12: dead (two engineers stopped, one pass-on) |
+| q397 | all natural graphite and manganese from abroad, cobalt 79%, nickel 41%; lithium withheld | part | n | part | n | y | part | no: for the trade; refused in part | |
+| q398 | about 1,100 square miles inside the outlines of 6,611 solar farms; a state's area refused | y | part | part | n | y | n | no: for Samuel | |
+| q399 | Ontario 48% nuclear in 2025, 60% in 2020; gas 7% to 20% | y | n | part | n | y | n | no: for Samuel | |
+| q400 | Scotland 72% renewable in 2025, England 49%; Scotland's wind 110% of what Scotland used | y | n | part | n | y | n | yes | T10: dead (annual totals: every professional; no pass-on) |
+
+## The findings kept from Part V: two, for films after a ruling and for the trade
+
+**V1 (kept, for Samuel's ruling before any film). America has had "about ten years of oil left" for more than four decades (q386, mended).**
+- **Finding:** At the end of 2021, the newest year the ERW holds, America's proved oil reserves were 10.7 years of that year's production. At the end of 1977 they were 11.1 years, and in none of the 45 years held were they fewer than 9 (1986) or more than 15 (the most, 14.5, in 2011). From 1978 to 2021 the country pumped 111.4 billion barrels, 3.5 times the 31.8 billion it held in proved reserves at the end of 1977, and still held 41.2 billion at the end of 2021.
+- **The one number:** 10.7 years.
+- **Why now:** the turn of the year, when forecasts of what will run out come round again.
+- **Source line:** "Source: EIA (U.S. Crude Oil and Natural Gas Proved Reserves) via ERW (eia_crude_reserves_annual). Proved reserves of crude oil and lease condensate at each year's end over that year's production, the US. 2021 is the newest year the ERW holds."
+- **Be careful about:**
+  - **For Samuel's ruling: the year.** Every reader but one named "the newest count" being 2021, and three engineers said EIA has published later years. The tables cannot say. Either a data chain refreshes `eia_crude_reserves_annual` before the post, or the post names 2021 as the newest year the ERW holds.
+  - Proved reserves are what can be produced at that year's prices and technology; they grow as fields are found and prices rise. The years are not a countdown, and the post says so.
+  - From 1978, not 1977: the reserves are at the year's end.
+- **Readers:** round Y20, T3: eight of nine stopped (not E d3); five pass-ons, "to my dad, who always says we're running out of oil" (O d3), "to a colleague or LP who worries that oil supply is about to run out" (I d2).
+- **Stills and films (specs written; renders after the ruling):**
+  - `oilres_run`: the years of production in proved reserves, 1977 to 2021.
+  - `oilres_bars`: the reserves at the end of 1977, the oil pumped 1978 to 2021, the reserves at the end of 2021.
+
+**V2 (kept, for the trade). Big new users have asked ERCOT for 1.5 times its highest hour; those approved draw 3.7 GW at once (q391, mended).**
+- **Finding:** In its March 2026 report, ERCOT counted 137 new requests from large loads for 140 GW, 1.5 times its highest hour since 2015 (91.1 GW, 22 July 2026). By 19 June 2026 it had approved 8,927 MW of large loads to switch on, 30% more than on 28 May 2025; drawn at the same moment, they used 3,675 MW, 7% more.
+- **The one number:** 140 GW requested.
+- **Why now:** data-centre demand forecasts for 2027.
+- **Source line:** "Source: ERCOT (Large Load Interconnection Status Updates; hourly load) via ERW (ercot_large_load_status, ercot_zone_load_hourly). New requests from the March 2026 report; large loads approved to switch on, and their combined peak drawn at one moment, 19 June 2026; ERCOT's highest hour since 2015, 22 July 2026."
+- **Be careful about:**
+  - Each figure has its own date (March, June and July 2026), and each is named.
+  - The simultaneous peak (3,675 MW), not the sum of each load's own peak (3,900).
+  - A request is not a facility; the table does not say which loads are data centres.
+  - Approved loads ramp up over years (E d3); the schedules are not held, so the post does not say why drawn trails approved.
+  - ERCOT, not Texas: ERCOT serves most of the state, not all.
+- **Readers:** round Y20, T8: every professional stopped in every draw; six pass-ons ("to our deal team and investment committee underwriting data-centre power demand", I d1); every outsider wrote "cannot say".
+- **Stills and films:**
+  - `bigload_bars`: requested, the highest hour, approved, drawn at once.
+  - `bigload_run`: approved and drawn at once, each monthly report, 28 May 2025 to 19 June 2026.
+
+**Held for Samuel's ruling: heat and cold deaths (q382).** It survives R0, and every outsider would pass it on, to school staff about heat. All six professionals say the Weather Service's storm records undercount deaths from cold, and that death-certificate studies find cold kills as many or more. The tables hold the storm records only. A post would have to say "in the Weather Service's storm records", and five professionals would still distrust it. No spec is written before the ruling.
+
+**Dead in Part V.**
+- **Failed the panel:** q381 (no pass-on; a superlative ours and wrong), q388, q390, q394, q396 and q400.
+- **Not sent to the panel:**
+  - q384, q398 and q399: for Samuel.
+  - q389, q392, q393, q395 and q397: for the trade.
+  - q383 and q385: refused in part.
+  - q387: folded into q386.
