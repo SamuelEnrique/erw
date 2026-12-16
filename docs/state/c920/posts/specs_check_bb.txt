@@ -1,0 +1,704 @@
+ok   mead: 322 months, January 2000 to October 2026; 27 years, 2000 to 2026: said (['2000-01', '2000-02', '2000-03', '2000-04', '2000-05', '2000-06', '2000-07', '2000-08', '2000-09', '2000-10', '2000-11', '2000-12', '2001-01', '2001-02', '2001-03', '2001-04', '2001-05', '2001-06', '2001-07', '2001-08', '2001-09', '2001-10', '2001-11', '2001-12', '2002-01', '2002-02', '2002-03', '2002-04', '2002-05', '2002-06', '2002-07', '2002-08', '2002-09', '2002-10', '2002-11', '2002-12', '2003-01', '2003-02', '2003-03', '2003-04', '2003-05', '2003-06', '2003-07', '2003-08', '2003-09', '2003-10', '2003-11', '2003-12', '2004-01', '2004-02', '2004-03', '2004-04', '2004-05', '2004-06', '2004-07', '2004-08', '2004-09', '2004-10', '2004-11', '2004-12', '2005-01', '2005-02', '2005-03', '2005-04', '2005-05', '2005-06', '2005-07', '2005-08', '2005-09', '2005-10', '2005-11', '2005-12', '2006-01', '2006-02', '2006-03', '2006-04', '2006-05', '2006-06', '2006-07', '2006-08', '2006-09', '2006-10', '2006-11', '2006-12', '2007-01', '2007-02', '2007-03', '2007-04', '2007-05', '2007-06', '2007-07', '2007-08', '2007-09', '2007-10', '2007-11', '2007-12', '2008-01', '2008-02', '2008-03', '2008-04', '2008-05', '2008-06', '2008-07', '2008-08', '2008-09', '2008-10', '2008-11', '2008-12', '2009-01', '2009-02', '2009-03', '2009-04', '2009-05', '2009-06', '2009-07', '2009-08', '2009-09', '2009-10', '2009-11', '2009-12', '2010-01', '2010-02', '2010-03', '2010-04', '2010-05', '2010-06', '2010-07', '2010-08', '2010-09', '2010-10', '2010-11', '2010-12', '2011-01', '2011-02', '2011-03', '2011-04', '2011-05', '2011-06', '2011-07', '2011-08', '2011-09', '2011-10', '2011-11', '2011-12', '2012-01', '2012-02', '2012-03', '2012-04', '2012-05', '2012-06', '2012-07', '2012-08', '2012-09', '2012-10', '2012-11', '2012-12', '2013-01', '2013-02', '2013-03', '2013-04', '2013-05', '2013-06', '2013-07', '2013-08', '2013-09', '2013-10', '2013-11', '2013-12', '2014-01', '2014-02', '2014-03', '2014-04', '2014-05', '2014-06', '2014-07', '2014-08', '2014-09', '2014-10', '2014-11', '2014-12', '2015-01', '2015-02', '2015-03', '2015-04', '2015-05', '2015-06', '2015-07', '2015-08', '2015-09', '2015-10', '2015-11', '2015-12', '2016-01', '2016-02', '2016-03', '2016-04', '2016-05', '2016-06', '2016-07', '2016-08', '2016-09', '2016-10', '2016-11', '2016-12', '2017-01', '2017-02', '2017-03', '2017-04', '2017-05', '2017-06', '2017-07', '2017-08', '2017-09', '2017-10', '2017-11', '2017-12', '2018-01', '2018-02', '2018-03', '2018-04', '2018-05', '2018-06', '2018-07', '2018-08', '2018-09', '2018-10', '2018-11', '2018-12', '2019-01', '2019-02', '2019-03', '2019-04', '2019-05', '2019-06', '2019-07', '2019-08', '2019-09', '2019-10', '2019-11', '2019-12', '2020-01', '2020-02', '2020-03', '2020-04', '2020-05', '2020-06', '2020-07', '2020-08', '2020-09', '2020-10', '2020-11', '2020-12', '2021-01', '2021-02', '2021-03', '2021-04', '2021-05', '2021-06', '2021-07', '2021-08', '2021-09', '2021-10', '2021-11', '2021-12', '2022-01', '2022-02', '2022-03', '2022-04', '2022-05', '2022-06', '2022-07', '2022-08', '2022-09', '2022-10', '2022-11', '2022-12', '2023-01', '2023-02', '2023-03', '2023-04', '2023-05', '2023-06', '2023-07', '2023-08', '2023-09', '2023-10', '2023-11', '2023-12', '2024-01', '2024-02', '2024-03', '2024-04', '2024-05', '2024-06', '2024-07', '2024-08', '2024-09', '2024-10', '2024-11', '2024-12', '2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08', '2026-09', '2026-10'], ['2000', '2001', '2002', '2003', '2004', '2005', '2006', '2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026']), figure (['2000-01', '2000-02', '2000-03', '2000-04', '2000-05', '2000-06', '2000-07', '2000-08', '2000-09', '2000-10', '2000-11', '2000-12', '2001-01', '2001-02', '2001-03', '2001-04', '2001-05', '2001-06', '2001-07', '2001-08', '2001-09', '2001-10', '2001-11', '2001-12', '2002-01', '2002-02', '2002-03', '2002-04', '2002-05', '2002-06', '2002-07', '2002-08', '2002-09', '2002-10', '2002-11', '2002-12', '2003-01', '2003-02', '2003-03', '2003-04', '2003-05', '2003-06', '2003-07', '2003-08', '2003-09', '2003-10', '2003-11', '2003-12', '2004-01', '2004-02', '2004-03', '2004-04', '2004-05', '2004-06', '2004-07', '2004-08', '2004-09', '2004-10', '2004-11', '2004-12', '2005-01', '2005-02', '2005-03', '2005-04', '2005-05', '2005-06', '2005-07', '2005-08', '2005-09', '2005-10', '2005-11', '2005-12', '2006-01', '2006-02', '2006-03', '2006-04', '2006-05', '2006-06', '2006-07', '2006-08', '2006-09', '2006-10', '2006-11', '2006-12', '2007-01', '2007-02', '2007-03', '2007-04', '2007-05', '2007-06', '2007-07', '2007-08', '2007-09', '2007-10', '2007-11', '2007-12', '2008-01', '2008-02', '2008-03', '2008-04', '2008-05', '2008-06', '2008-07', '2008-08', '2008-09', '2008-10', '2008-11', '2008-12', '2009-01', '2009-02', '2009-03', '2009-04', '2009-05', '2009-06', '2009-07', '2009-08', '2009-09', '2009-10', '2009-11', '2009-12', '2010-01', '2010-02', '2010-03', '2010-04', '2010-05', '2010-06', '2010-07', '2010-08', '2010-09', '2010-10', '2010-11', '2010-12', '2011-01', '2011-02', '2011-03', '2011-04', '2011-05', '2011-06', '2011-07', '2011-08', '2011-09', '2011-10', '2011-11', '2011-12', '2012-01', '2012-02', '2012-03', '2012-04', '2012-05', '2012-06', '2012-07', '2012-08', '2012-09', '2012-10', '2012-11', '2012-12', '2013-01', '2013-02', '2013-03', '2013-04', '2013-05', '2013-06', '2013-07', '2013-08', '2013-09', '2013-10', '2013-11', '2013-12', '2014-01', '2014-02', '2014-03', '2014-04', '2014-05', '2014-06', '2014-07', '2014-08', '2014-09', '2014-10', '2014-11', '2014-12', '2015-01', '2015-02', '2015-03', '2015-04', '2015-05', '2015-06', '2015-07', '2015-08', '2015-09', '2015-10', '2015-11', '2015-12', '2016-01', '2016-02', '2016-03', '2016-04', '2016-05', '2016-06', '2016-07', '2016-08', '2016-09', '2016-10', '2016-11', '2016-12', '2017-01', '2017-02', '2017-03', '2017-04', '2017-05', '2017-06', '2017-07', '2017-08', '2017-09', '2017-10', '2017-11', '2017-12', '2018-01', '2018-02', '2018-03', '2018-04', '2018-05', '2018-06', '2018-07', '2018-08', '2018-09', '2018-10', '2018-11', '2018-12', '2019-01', '2019-02', '2019-03', '2019-04', '2019-05', '2019-06', '2019-07', '2019-08', '2019-09', '2019-10', '2019-11', '2019-12', '2020-01', '2020-02', '2020-03', '2020-04', '2020-05', '2020-06', '2020-07', '2020-08', '2020-09', '2020-10', '2020-11', '2020-12', '2021-01', '2021-02', '2021-03', '2021-04', '2021-05', '2021-06', '2021-07', '2021-08', '2021-09', '2021-10', '2021-11', '2021-12', '2022-01', '2022-02', '2022-03', '2022-04', '2022-05', '2022-06', '2022-07', '2022-08', '2022-09', '2022-10', '2022-11', '2022-12', '2023-01', '2023-02', '2023-03', '2023-04', '2023-05', '2023-06', '2023-07', '2023-08', '2023-09', '2023-10', '2023-11', '2023-12', '2024-01', '2024-02', '2024-03', '2024-04', '2024-05', '2024-06', '2024-07', '2024-08', '2024-09', '2024-10', '2024-11', '2024-12', '2025-01', '2025-02', '2025-03', '2025-04', '2025-05', '2025-06', '2025-07', '2025-08', '2025-09', '2025-10', '2025-11', '2025-12', '2026-01', '2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08', '2026-09', '2026-10'], ['2000', '2001', '2002', '2003', '2004', '2005', '2006', '2007', '2008', '2009', '2010', '2011', '2012', '2013', '2014', '2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'])
+ok   mead: 2000-01 month end as route 1: said 1214.26001, figure 1214.26001
+ok   mead: 2000-01 the day: said '2000-01-31', figure '2000-01-31'
+ok   mead: 2000-02 month end as route 1: said 1213.79004, figure 1213.79004
+ok   mead: 2000-02 the day: said '2000-02-29', figure '2000-02-29'
+ok   mead: 2000-03 month end as route 1: said 1211.32996, figure 1211.32996
+ok   mead: 2000-03 the day: said '2000-03-31', figure '2000-03-31'
+ok   mead: 2000-04 month end as route 1: said 1208.78003, figure 1208.78003
+ok   mead: 2000-04 the day: said '2000-04-30', figure '2000-04-30'
+ok   mead: 2000-05 month end as route 1: said 1207.67004, figure 1207.67004
+ok   mead: 2000-05 the day: said '2000-05-31', figure '2000-05-31'
+ok   mead: 2000-06 month end as route 1: said 1204.08997, figure 1204.08997
+ok   mead: 2000-06 the day: said '2000-06-30', figure '2000-06-30'
+ok   mead: 2000-07 month end as route 1: said 1199.96997, figure 1199.96997
+ok   mead: 2000-07 the day: said '2000-07-31', figure '2000-07-31'
+ok   mead: 2000-08 month end as route 1: said 1196.66003, figure 1196.66003
+ok   mead: 2000-08 the day: said '2000-08-31', figure '2000-08-31'
+ok   mead: 2000-09 month end as route 1: said 1196.71997, figure 1196.71997
+ok   mead: 2000-09 the day: said '2000-09-30', figure '2000-09-30'
+ok   mead: 2000-10 month end as route 1: said 1196.66003, figure 1196.66003
+ok   mead: 2000-10 the day: said '2000-10-31', figure '2000-10-31'
+ok   mead: 2000-11 month end as route 1: said 1196.44995, figure 1196.44995
+ok   mead: 2000-11 the day: said '2000-11-30', figure '2000-11-30'
+ok   mead: 2000-12 month end as route 1: said 1196.12, figure 1196.12
+ok   mead: 2000-12 the day: said '2000-12-31', figure '2000-12-31'
+ok   mead: 2001-01 month end as route 1: said 1197.27002, figure 1197.27002
+ok   mead: 2001-01 the day: said '2001-01-31', figure '2001-01-31'
+ok   mead: 2001-02 month end as route 1: said 1196.62, figure 1196.62
+ok   mead: 2001-02 the day: said '2001-02-28', figure '2001-02-28'
+ok   mead: 2001-03 month end as route 1: said 1194.68005, figure 1194.68005
+ok   mead: 2001-03 the day: said '2001-03-31', figure '2001-03-31'
+ok   mead: 2001-04 month end as route 1: said 1190.76001, figure 1190.76001
+ok   mead: 2001-04 the day: said '2001-04-30', figure '2001-04-30'
+ok   mead: 2001-05 month end as route 1: said 1187.31995, figure 1187.31995
+ok   mead: 2001-05 the day: said '2001-05-31', figure '2001-05-31'
+ok   mead: 2001-06 month end as route 1: said 1183.12, figure 1183.12
+ok   mead: 2001-06 the day: said '2001-06-30', figure '2001-06-30'
+ok   mead: 2001-07 month end as route 1: said 1180.78003, figure 1180.78003
+ok   mead: 2001-07 the day: said '2001-07-31', figure '2001-07-31'
+ok   mead: 2001-08 month end as route 1: said 1179.96997, figure 1179.96997
+ok   mead: 2001-08 the day: said '2001-08-31', figure '2001-08-31'
+ok   mead: 2001-09 month end as route 1: said 1177.95996, figure 1177.95996
+ok   mead: 2001-09 the day: said '2001-09-30', figure '2001-09-30'
+ok   mead: 2001-10 month end as route 1: said 1178.03003, figure 1178.03003
+ok   mead: 2001-10 the day: said '2001-10-31', figure '2001-10-31'
+ok   mead: 2001-11 month end as route 1: said 1177.21997, figure 1177.21997
+ok   mead: 2001-11 the day: said '2001-11-30', figure '2001-11-30'
+ok   mead: 2001-12 month end as route 1: said 1177.37, figure 1177.37
+ok   mead: 2001-12 the day: said '2001-12-31', figure '2001-12-31'
+ok   mead: 2002-01 month end as route 1: said 1177.93994, figure 1177.93994
+ok   mead: 2002-01 the day: said '2002-01-31', figure '2002-01-31'
+ok   mead: 2002-02 month end as route 1: said 1176.5, figure 1176.5
+ok   mead: 2002-02 the day: said '2002-02-28', figure '2002-02-28'
+ok   mead: 2002-03 month end as route 1: said 1172.06006, figure 1172.06006
+ok   mead: 2002-03 the day: said '2002-03-31', figure '2002-03-31'
+ok   mead: 2002-04 month end as route 1: said 1167.48999, figure 1167.48999
+ok   mead: 2002-04 the day: said '2002-04-30', figure '2002-04-30'
+ok   mead: 2002-05 month end as route 1: said 1162.39001, figure 1162.39001
+ok   mead: 2002-05 the day: said '2002-05-31', figure '2002-05-31'
+ok   mead: 2002-06 month end as route 1: said 1159.18994, figure 1159.18994
+ok   mead: 2002-06 the day: said '2002-06-30', figure '2002-06-30'
+ok   mead: 2002-07 month end as route 1: said 1157.56995, figure 1157.56995
+ok   mead: 2002-07 the day: said '2002-07-31', figure '2002-07-31'
+ok   mead: 2002-08 month end as route 1: said 1156.42004, figure 1156.42004
+ok   mead: 2002-08 the day: said '2002-08-31', figure '2002-08-31'
+ok   mead: 2002-09 month end as route 1: said 1155.42004, figure 1155.42004
+ok   mead: 2002-09 the day: said '2002-09-30', figure '2002-09-30'
+ok   mead: 2002-10 month end as route 1: said 1154.89001, figure 1154.89001
+ok   mead: 2002-10 the day: said '2002-10-31', figure '2002-10-31'
+ok   mead: 2002-11 month end as route 1: said 1153.30005, figure 1153.30005
+ok   mead: 2002-11 the day: said '2002-11-30', figure '2002-11-30'
+ok   mead: 2002-12 month end as route 1: said 1152.13, figure 1152.13
+ok   mead: 2002-12 the day: said '2002-12-31', figure '2002-12-31'
+ok   mead: 2003-01 month end as route 1: said 1153.32996, figure 1153.32996
+ok   mead: 2003-01 the day: said '2003-01-31', figure '2003-01-31'
+ok   mead: 2003-02 month end as route 1: said 1154.42004, figure 1154.42004
+ok   mead: 2003-02 the day: said '2003-02-28', figure '2003-02-28'
+ok   mead: 2003-03 month end as route 1: said 1153.08997, figure 1153.08997
+ok   mead: 2003-03 the day: said '2003-03-31', figure '2003-03-31'
+ok   mead: 2003-04 month end as route 1: said 1148.27002, figure 1148.27002
+ok   mead: 2003-04 the day: said '2003-04-30', figure '2003-04-30'
+ok   mead: 2003-05 month end as route 1: said 1144.68005, figure 1144.68005
+ok   mead: 2003-05 the day: said '2003-05-31', figure '2003-05-31'
+ok   mead: 2003-06 month end as route 1: said 1143.18994, figure 1143.18994
+ok   mead: 2003-06 the day: said '2003-06-30', figure '2003-06-30'
+ok   mead: 2003-07 month end as route 1: said 1141.93005, figure 1141.93005
+ok   mead: 2003-07 the day: said '2003-07-31', figure '2003-07-31'
+ok   mead: 2003-08 month end as route 1: said 1143.27, figure 1143.27
+ok   mead: 2003-08 the day: said '2003-08-31', figure '2003-08-31'
+ok   mead: 2003-09 month end as route 1: said 1142.12, figure 1142.12
+ok   mead: 2003-09 the day: said '2003-09-30', figure '2003-09-30'
+ok   mead: 2003-10 month end as route 1: said 1141.17004, figure 1141.17004
+ok   mead: 2003-10 the day: said '2003-10-31', figure '2003-10-31'
+ok   mead: 2003-11 month end as route 1: said 1139.47998, figure 1139.47998
+ok   mead: 2003-11 the day: said '2003-11-30', figure '2003-11-30'
+ok   mead: 2003-12 month end as route 1: said 1139.12, figure 1139.12
+ok   mead: 2003-12 the day: said '2003-12-31', figure '2003-12-31'
+ok   mead: 2004-01 month end as route 1: said 1140.39001, figure 1140.39001
+ok   mead: 2004-01 the day: said '2004-01-31', figure '2004-01-31'
+ok   mead: 2004-02 month end as route 1: said 1140.10999, figure 1140.10999
+ok   mead: 2004-02 the day: said '2004-02-29', figure '2004-02-29'
+ok   mead: 2004-03 month end as route 1: said 1138.69995, figure 1138.69995
+ok   mead: 2004-03 the day: said '2004-03-31', figure '2004-03-31'
+ok   mead: 2004-04 month end as route 1: said 1134.97998, figure 1134.97998
+ok   mead: 2004-04 the day: said '2004-04-30', figure '2004-04-30'
+ok   mead: 2004-05 month end as route 1: said 1129.7, figure 1129.7
+ok   mead: 2004-05 the day: said '2004-05-31', figure '2004-05-31'
+ok   mead: 2004-06 month end as route 1: said 1126.93, figure 1126.93
+ok   mead: 2004-06 the day: said '2004-06-30', figure '2004-06-30'
+ok   mead: 2004-07 month end as route 1: said 1125.73, figure 1125.73
+ok   mead: 2004-07 the day: said '2004-07-31', figure '2004-07-31'
+ok   mead: 2004-08 month end as route 1: said 1126.67, figure 1126.67
+ok   mead: 2004-08 the day: said '2004-08-31', figure '2004-08-31'
+ok   mead: 2004-09 month end as route 1: said 1125.86, figure 1125.86
+ok   mead: 2004-09 the day: said '2004-09-30', figure '2004-09-30'
+ok   mead: 2004-10 month end as route 1: said 1127.43, figure 1127.43
+ok   mead: 2004-10 the day: said '2004-10-31', figure '2004-10-31'
+ok   mead: 2004-11 month end as route 1: said 1130.13, figure 1130.13
+ok   mead: 2004-11 the day: said '2004-11-30', figure '2004-11-30'
+ok   mead: 2004-12 month end as route 1: said 1130.01, figure 1130.01
+ok   mead: 2004-12 the day: said '2004-12-31', figure '2004-12-31'
+ok   mead: 2005-01 month end as route 1: said 1137.4, figure 1137.4
+ok   mead: 2005-01 the day: said '2005-01-31', figure '2005-01-31'
+ok   mead: 2005-02 month end as route 1: said 1143.25, figure 1143.25
+ok   mead: 2005-02 the day: said '2005-02-28', figure '2005-02-28'
+ok   mead: 2005-03 month end as route 1: said 1147.66, figure 1147.66
+ok   mead: 2005-03 the day: said '2005-03-31', figure '2005-03-31'
+ok   mead: 2005-04 month end as route 1: said 1144.45, figure 1144.45
+ok   mead: 2005-04 the day: said '2005-04-30', figure '2005-04-30'
+ok   mead: 2005-05 month end as route 1: said 1141.89, figure 1141.89
+ok   mead: 2005-05 the day: said '2005-05-31', figure '2005-05-31'
+ok   mead: 2005-06 month end as route 1: said 1140.46, figure 1140.46
+ok   mead: 2005-06 the day: said '2005-06-30', figure '2005-06-30'
+ok   mead: 2005-07 month end as route 1: said 1139.01, figure 1139.01
+ok   mead: 2005-07 the day: said '2005-07-31', figure '2005-07-31'
+ok   mead: 2005-08 month end as route 1: said 1139.61, figure 1139.61
+ok   mead: 2005-08 the day: said '2005-08-31', figure '2005-08-31'
+ok   mead: 2005-09 month end as route 1: said 1138.36, figure 1138.36
+ok   mead: 2005-09 the day: said '2005-09-30', figure '2005-09-30'
+ok   mead: 2005-10 month end as route 1: said 1137.01, figure 1137.01
+ok   mead: 2005-10 the day: said '2005-10-31', figure '2005-10-31'
+ok   mead: 2005-11 month end as route 1: said 1135.27, figure 1135.27
+ok   mead: 2005-11 the day: said '2005-11-30', figure '2005-11-30'
+ok   mead: 2005-12 month end as route 1: said 1137.52, figure 1137.52
+ok   mead: 2005-12 the day: said '2005-12-31', figure '2005-12-31'
+ok   mead: 2006-01 month end as route 1: said 1139.46, figure 1139.46
+ok   mead: 2006-01 the day: said '2006-01-31', figure '2006-01-31'
+ok   mead: 2006-02 month end as route 1: said 1141.2, figure 1141.2
+ok   mead: 2006-02 the day: said '2006-02-28', figure '2006-02-28'
+ok   mead: 2006-03 month end as route 1: said 1139.48, figure 1139.48
+ok   mead: 2006-03 the day: said '2006-03-31', figure '2006-03-31'
+ok   mead: 2006-04 month end as route 1: said 1135.94, figure 1135.94
+ok   mead: 2006-04 the day: said '2006-04-30', figure '2006-04-30'
+ok   mead: 2006-05 month end as route 1: said 1131.14, figure 1131.14
+ok   mead: 2006-05 the day: said '2006-05-31', figure '2006-05-31'
+ok   mead: 2006-06 month end as route 1: said 1128.26, figure 1128.26
+ok   mead: 2006-06 the day: said '2006-06-30', figure '2006-06-30'
+ok   mead: 2006-07 month end as route 1: said 1126.42, figure 1126.42
+ok   mead: 2006-07 the day: said '2006-07-31', figure '2006-07-31'
+ok   mead: 2006-08 month end as route 1: said 1126.54, figure 1126.54
+ok   mead: 2006-08 the day: said '2006-08-31', figure '2006-08-31'
+ok   mead: 2006-09 month end as route 1: said 1125.36, figure 1125.36
+ok   mead: 2006-09 the day: said '2006-09-30', figure '2006-09-30'
+ok   mead: 2006-10 month end as route 1: said 1126.13, figure 1126.13
+ok   mead: 2006-10 the day: said '2006-10-31', figure '2006-10-31'
+ok   mead: 2006-11 month end as route 1: said 1126.63, figure 1126.63
+ok   mead: 2006-11 the day: said '2006-11-30', figure '2006-11-30'
+ok   mead: 2006-12 month end as route 1: said 1128.12, figure 1128.12
+ok   mead: 2006-12 the day: said '2006-12-31', figure '2006-12-31'
+ok   mead: 2007-01 month end as route 1: said 1129.55, figure 1129.55
+ok   mead: 2007-01 the day: said '2007-01-31', figure '2007-01-31'
+ok   mead: 2007-02 month end as route 1: said 1129.35, figure 1129.35
+ok   mead: 2007-02 the day: said '2007-02-28', figure '2007-02-28'
+ok   mead: 2007-03 month end as route 1: said 1125.79, figure 1125.79
+ok   mead: 2007-03 the day: said '2007-03-31', figure '2007-03-31'
+ok   mead: 2007-04 month end as route 1: said 1120.69, figure 1120.69
+ok   mead: 2007-04 the day: said '2007-04-30', figure '2007-04-30'
+ok   mead: 2007-05 month end as route 1: said 1115.89, figure 1115.89
+ok   mead: 2007-05 the day: said '2007-05-31', figure '2007-05-31'
+ok   mead: 2007-06 month end as route 1: said 1113.5, figure 1113.5
+ok   mead: 2007-06 the day: said '2007-06-30', figure '2007-06-30'
+ok   mead: 2007-07 month end as route 1: said 1111.58, figure 1111.58
+ok   mead: 2007-07 the day: said '2007-07-31', figure '2007-07-31'
+ok   mead: 2007-08 month end as route 1: said 1111.84, figure 1111.84
+ok   mead: 2007-08 the day: said '2007-08-31', figure '2007-08-31'
+ok   mead: 2007-09 month end as route 1: said 1111.06, figure 1111.06
+ok   mead: 2007-09 the day: said '2007-09-30', figure '2007-09-30'
+ok   mead: 2007-10 month end as route 1: said 1110.95, figure 1110.95
+ok   mead: 2007-10 the day: said '2007-10-31', figure '2007-10-31'
+ok   mead: 2007-11 month end as route 1: said 1111.22, figure 1111.22
+ok   mead: 2007-11 the day: said '2007-11-30', figure '2007-11-30'
+ok   mead: 2007-12 month end as route 1: said 1114.81, figure 1114.81
+ok   mead: 2007-12 the day: said '2007-12-31', figure '2007-12-31'
+ok   mead: 2008-01 month end as route 1: said 1116.46, figure 1116.46
+ok   mead: 2008-01 the day: said '2008-01-31', figure '2008-01-31'
+ok   mead: 2008-02 month end as route 1: said 1116.93, figure 1116.93
+ok   mead: 2008-02 the day: said '2008-02-29', figure '2008-02-29'
+ok   mead: 2008-03 month end as route 1: said 1115.65, figure 1115.65
+ok   mead: 2008-03 the day: said '2008-03-31', figure '2008-03-31'
+ok   mead: 2008-04 month end as route 1: said 1110.61, figure 1110.61
+ok   mead: 2008-04 the day: said '2008-04-30', figure '2008-04-30'
+ok   mead: 2008-05 month end as route 1: said 1107.05, figure 1107.05
+ok   mead: 2008-05 the day: said '2008-05-31', figure '2008-05-31'
+ok   mead: 2008-06 month end as route 1: said 1104.98, figure 1104.98
+ok   mead: 2008-06 the day: said '2008-06-30', figure '2008-06-30'
+ok   mead: 2008-07 month end as route 1: said 1104.42, figure 1104.42
+ok   mead: 2008-07 the day: said '2008-07-31', figure '2008-07-31'
+ok   mead: 2008-08 month end as route 1: said 1105.13, figure 1105.13
+ok   mead: 2008-08 the day: said '2008-08-31', figure '2008-08-31'
+ok   mead: 2008-09 month end as route 1: said 1105.76, figure 1105.76
+ok   mead: 2008-09 the day: said '2008-09-30', figure '2008-09-30'
+ok   mead: 2008-10 month end as route 1: said 1107.94, figure 1107.94
+ok   mead: 2008-10 the day: said '2008-10-31', figure '2008-10-31'
+ok   mead: 2008-11 month end as route 1: said 1107.33, figure 1107.33
+ok   mead: 2008-11 the day: said '2008-11-30', figure '2008-11-30'
+ok   mead: 2008-12 month end as route 1: said 1110.97, figure 1110.97
+ok   mead: 2008-12 the day: said '2008-12-31', figure '2008-12-31'
+ok   mead: 2009-01 month end as route 1: said 1111.78, figure 1111.78
+ok   mead: 2009-01 the day: said '2009-01-31', figure '2009-01-31'
+ok   mead: 2009-02 month end as route 1: said 1111.43, figure 1111.43
+ok   mead: 2009-02 the day: said '2009-02-28', figure '2009-02-28'
+ok   mead: 2009-03 month end as route 1: said 1107.4, figure 1107.4
+ok   mead: 2009-03 the day: said '2009-03-31', figure '2009-03-31'
+ok   mead: 2009-04 month end as route 1: said 1101.26, figure 1101.26
+ok   mead: 2009-04 the day: said '2009-04-30', figure '2009-04-30'
+ok   mead: 2009-05 month end as route 1: said 1096.92, figure 1096.92
+ok   mead: 2009-05 the day: said '2009-05-31', figure '2009-05-31'
+ok   mead: 2009-06 month end as route 1: said 1095.26, figure 1095.26
+ok   mead: 2009-06 the day: said '2009-06-30', figure '2009-06-30'
+ok   mead: 2009-07 month end as route 1: said 1094.2, figure 1094.2
+ok   mead: 2009-07 the day: said '2009-07-31', figure '2009-07-31'
+ok   mead: 2009-08 month end as route 1: said 1093.73, figure 1093.73
+ok   mead: 2009-08 the day: said '2009-08-31', figure '2009-08-31'
+ok   mead: 2009-09 month end as route 1: said 1093.68, figure 1093.68
+ok   mead: 2009-09 the day: said '2009-09-30', figure '2009-09-30'
+ok   mead: 2009-10 month end as route 1: said 1093.26, figure 1093.26
+ok   mead: 2009-10 the day: said '2009-10-31', figure '2009-10-31'
+ok   mead: 2009-11 month end as route 1: said 1093.52, figure 1093.52
+ok   mead: 2009-11 the day: said '2009-11-30', figure '2009-11-30'
+ok   mead: 2009-12 month end as route 1: said 1096.3, figure 1096.3
+ok   mead: 2009-12 the day: said '2009-12-31', figure '2009-12-31'
+ok   mead: 2010-01 month end as route 1: said 1100.02, figure 1100.02
+ok   mead: 2010-01 the day: said '2010-01-31', figure '2010-01-31'
+ok   mead: 2010-02 month end as route 1: said 1103.21, figure 1103.21
+ok   mead: 2010-02 the day: said '2010-02-28', figure '2010-02-28'
+ok   mead: 2010-03 month end as route 1: said 1100.66, figure 1100.66
+ok   mead: 2010-03 the day: said '2010-03-31', figure '2010-03-31'
+ok   mead: 2010-04 month end as route 1: said 1098.0, figure 1098.0
+ok   mead: 2010-04 the day: said '2010-04-30', figure '2010-04-30'
+ok   mead: 2010-05 month end as route 1: said 1094.3, figure 1094.3
+ok   mead: 2010-05 the day: said '2010-05-31', figure '2010-05-31'
+ok   mead: 2010-06 month end as route 1: said 1089.3, figure 1089.3
+ok   mead: 2010-06 the day: said '2010-06-30', figure '2010-06-30'
+ok   mead: 2010-07 month end as route 1: said 1086.97, figure 1086.97
+ok   mead: 2010-07 the day: said '2010-07-31', figure '2010-07-31'
+ok   mead: 2010-08 month end as route 1: said 1086.91, figure 1086.91
+ok   mead: 2010-08 the day: said '2010-08-31', figure '2010-08-31'
+ok   mead: 2010-09 month end as route 1: said 1083.81, figure 1083.81
+ok   mead: 2010-09 the day: said '2010-09-30', figure '2010-09-30'
+ok   mead: 2010-10 month end as route 1: said 1082.36, figure 1082.36
+ok   mead: 2010-10 the day: said '2010-10-31', figure '2010-10-31'
+ok   mead: 2010-11 month end as route 1: said 1081.94, figure 1081.94
+ok   mead: 2010-11 the day: said '2010-11-30', figure '2010-11-30'
+ok   mead: 2010-12 month end as route 1: said 1086.3, figure 1086.3
+ok   mead: 2010-12 the day: said '2010-12-31', figure '2010-12-31'
+ok   mead: 2011-01 month end as route 1: said 1091.73, figure 1091.73
+ok   mead: 2011-01 the day: said '2011-01-31', figure '2011-01-31'
+ok   mead: 2011-02 month end as route 1: said 1095.78, figure 1095.78
+ok   mead: 2011-02 the day: said '2011-02-28', figure '2011-02-28'
+ok   mead: 2011-03 month end as route 1: said 1096.39, figure 1096.39
+ok   mead: 2011-03 the day: said '2011-03-31', figure '2011-03-31'
+ok   mead: 2011-04 month end as route 1: said 1095.76, figure 1095.76
+ok   mead: 2011-04 the day: said '2011-04-30', figure '2011-04-30'
+ok   mead: 2011-05 month end as route 1: said 1097.9, figure 1097.9
+ok   mead: 2011-05 the day: said '2011-05-31', figure '2011-05-31'
+ok   mead: 2011-06 month end as route 1: said 1102.38, figure 1102.38
+ok   mead: 2011-06 the day: said '2011-06-30', figure '2011-06-30'
+ok   mead: 2011-07 month end as route 1: said 1107.07, figure 1107.07
+ok   mead: 2011-07 the day: said '2011-07-31', figure '2011-07-31'
+ok   mead: 2011-08 month end as route 1: said 1113.45, figure 1113.45
+ok   mead: 2011-08 the day: said '2011-08-31', figure '2011-08-31'
+ok   mead: 2011-09 month end as route 1: said 1116.04, figure 1116.04
+ok   mead: 2011-09 the day: said '2011-09-30', figure '2011-09-30'
+ok   mead: 2011-10 month end as route 1: said 1121.0, figure 1121.0
+ok   mead: 2011-10 the day: said '2011-10-31', figure '2011-10-31'
+ok   mead: 2011-11 month end as route 1: said 1125.82, figure 1125.82
+ok   mead: 2011-11 the day: said '2011-11-30', figure '2011-11-30'
+ok   mead: 2011-12 month end as route 1: said 1132.83, figure 1132.83
+ok   mead: 2011-12 the day: said '2011-12-31', figure '2011-12-31'
+ok   mead: 2012-01 month end as route 1: said 1134.18, figure 1134.18
+ok   mead: 2012-01 the day: said '2012-01-31', figure '2012-01-31'
+ok   mead: 2012-02 month end as route 1: said 1133.06, figure 1133.06
+ok   mead: 2012-02 the day: said '2012-02-29', figure '2012-02-29'
+ok   mead: 2012-03 month end as route 1: said 1129.41, figure 1129.41
+ok   mead: 2012-03 the day: said '2012-03-31', figure '2012-03-31'
+ok   mead: 2012-04 month end as route 1: said 1123.93, figure 1123.93
+ok   mead: 2012-04 the day: said '2012-04-30', figure '2012-04-30'
+ok   mead: 2012-05 month end as route 1: said 1119.38, figure 1119.38
+ok   mead: 2012-05 the day: said '2012-05-31', figure '2012-05-31'
+ok   mead: 2012-06 month end as route 1: said 1115.84, figure 1115.84
+ok   mead: 2012-06 the day: said '2012-06-30', figure '2012-06-30'
+ok   mead: 2012-07 month end as route 1: said 1115.92, figure 1115.92
+ok   mead: 2012-07 the day: said '2012-07-31', figure '2012-07-31'
+ok   mead: 2012-08 month end as route 1: said 1116.56, figure 1116.56
+ok   mead: 2012-08 the day: said '2012-08-31', figure '2012-08-31'
+ok   mead: 2012-09 month end as route 1: said 1115.16, figure 1115.16
+ok   mead: 2012-09 the day: said '2012-09-30', figure '2012-09-30'
+ok   mead: 2012-10 month end as route 1: said 1116.5, figure 1116.5
+ok   mead: 2012-10 the day: said '2012-10-31', figure '2012-10-31'
+ok   mead: 2012-11 month end as route 1: said 1117.24, figure 1117.24
+ok   mead: 2012-11 the day: said '2012-11-30', figure '2012-11-30'
+ok   mead: 2012-12 month end as route 1: said 1120.36, figure 1120.36
+ok   mead: 2012-12 the day: said '2012-12-31', figure '2012-12-31'
+ok   mead: 2013-01 month end as route 1: said 1122.32, figure 1122.32
+ok   mead: 2013-01 the day: said '2013-01-31', figure '2013-01-31'
+ok   mead: 2013-02 month end as route 1: said 1122.14, figure 1122.14
+ok   mead: 2013-02 the day: said '2013-02-28', figure '2013-02-28'
+ok   mead: 2013-03 month end as route 1: said 1118.59, figure 1118.59
+ok   mead: 2013-03 the day: said '2013-03-31', figure '2013-03-31'
+ok   mead: 2013-04 month end as route 1: said 1112.91, figure 1112.91
+ok   mead: 2013-04 the day: said '2013-04-30', figure '2013-04-30'
+ok   mead: 2013-05 month end as route 1: said 1108.36, figure 1108.36
+ok   mead: 2013-05 the day: said '2013-05-31', figure '2013-05-31'
+ok   mead: 2013-06 month end as route 1: said 1105.98, figure 1105.98
+ok   mead: 2013-06 the day: said '2013-06-30', figure '2013-06-30'
+ok   mead: 2013-07 month end as route 1: said 1105.92, figure 1105.92
+ok   mead: 2013-07 the day: said '2013-07-31', figure '2013-07-31'
+ok   mead: 2013-08 month end as route 1: said 1106.13, figure 1106.13
+ok   mead: 2013-08 the day: said '2013-08-31', figure '2013-08-31'
+ok   mead: 2013-09 month end as route 1: said 1106.92, figure 1106.92
+ok   mead: 2013-09 the day: said '2013-09-30', figure '2013-09-30'
+ok   mead: 2013-10 month end as route 1: said 1104.04, figure 1104.04
+ok   mead: 2013-10 the day: said '2013-10-31', figure '2013-10-31'
+ok   mead: 2013-11 month end as route 1: said 1106.36, figure 1106.36
+ok   mead: 2013-11 the day: said '2013-11-30', figure '2013-11-30'
+ok   mead: 2013-12 month end as route 1: said 1106.73, figure 1106.73
+ok   mead: 2013-12 the day: said '2013-12-31', figure '2013-12-31'
+ok   mead: 2014-01 month end as route 1: said 1108.75, figure 1108.75
+ok   mead: 2014-01 the day: said '2014-01-31', figure '2014-01-31'
+ok   mead: 2014-02 month end as route 1: said 1107.94, figure 1107.94
+ok   mead: 2014-02 the day: said '2014-02-28', figure '2014-02-28'
+ok   mead: 2014-03 month end as route 1: said 1101.71, figure 1101.71
+ok   mead: 2014-03 the day: said '2014-03-31', figure '2014-03-31'
+ok   mead: 2014-04 month end as route 1: said 1094.55, figure 1094.55
+ok   mead: 2014-04 the day: said '2014-04-30', figure '2014-04-30'
+ok   mead: 2014-05 month end as route 1: said 1087.46, figure 1087.46
+ok   mead: 2014-05 the day: said '2014-05-31', figure '2014-05-31'
+ok   mead: 2014-06 month end as route 1: said 1082.66, figure 1082.66
+ok   mead: 2014-06 the day: said '2014-06-30', figure '2014-06-30'
+ok   mead: 2014-07 month end as route 1: said 1080.6, figure 1080.6
+ok   mead: 2014-07 the day: said '2014-07-31', figure '2014-07-31'
+ok   mead: 2014-08 month end as route 1: said 1081.55, figure 1081.55
+ok   mead: 2014-08 the day: said '2014-08-31', figure '2014-08-31'
+ok   mead: 2014-09 month end as route 1: said 1081.33, figure 1081.33
+ok   mead: 2014-09 the day: said '2014-09-30', figure '2014-09-30'
+ok   mead: 2014-10 month end as route 1: said 1082.79, figure 1082.79
+ok   mead: 2014-10 the day: said '2014-10-31', figure '2014-10-31'
+ok   mead: 2014-11 month end as route 1: said 1083.57, figure 1083.57
+ok   mead: 2014-11 the day: said '2014-11-30', figure '2014-11-30'
+ok   mead: 2014-12 month end as route 1: said 1087.79, figure 1087.79
+ok   mead: 2014-12 the day: said '2014-12-31', figure '2014-12-31'
+ok   mead: 2015-01 month end as route 1: said 1088.51, figure 1088.51
+ok   mead: 2015-01 the day: said '2015-01-31', figure '2015-01-31'
+ok   mead: 2015-02 month end as route 1: said 1088.98, figure 1088.98
+ok   mead: 2015-02 the day: said '2015-02-28', figure '2015-02-28'
+ok   mead: 2015-03 month end as route 1: said 1084.87, figure 1084.87
+ok   mead: 2015-03 the day: said '2015-03-31', figure '2015-03-31'
+ok   mead: 2015-04 month end as route 1: said 1079.03, figure 1079.03
+ok   mead: 2015-04 the day: said '2015-04-30', figure '2015-04-30'
+ok   mead: 2015-05 month end as route 1: said 1076.57, figure 1076.57
+ok   mead: 2015-05 the day: said '2015-05-31', figure '2015-05-31'
+ok   mead: 2015-06 month end as route 1: said 1075.08, figure 1075.08
+ok   mead: 2015-06 the day: said '2015-06-30', figure '2015-06-30'
+ok   mead: 2015-07 month end as route 1: said 1078.15, figure 1078.15
+ok   mead: 2015-07 the day: said '2015-07-31', figure '2015-07-31'
+ok   mead: 2015-08 month end as route 1: said 1078.31, figure 1078.31
+ok   mead: 2015-08 the day: said '2015-08-31', figure '2015-08-31'
+ok   mead: 2015-09 month end as route 1: said 1078.1, figure 1078.1
+ok   mead: 2015-09 the day: said '2015-09-30', figure '2015-09-30'
+ok   mead: 2015-10 month end as route 1: said 1078.99, figure 1078.99
+ok   mead: 2015-10 the day: said '2015-10-31', figure '2015-10-31'
+ok   mead: 2015-11 month end as route 1: said 1078.23, figure 1078.23
+ok   mead: 2015-11 the day: said '2015-11-30', figure '2015-11-30'
+ok   mead: 2015-12 month end as route 1: said 1080.91, figure 1080.91
+ok   mead: 2015-12 the day: said '2015-12-31', figure '2015-12-31'
+ok   mead: 2016-01 month end as route 1: said 1083.68, figure 1083.68
+ok   mead: 2016-01 the day: said '2016-01-31', figure '2016-01-31'
+ok   mead: 2016-02 month end as route 1: said 1084.17, figure 1084.17
+ok   mead: 2016-02 the day: said '2016-02-29', figure '2016-02-29'
+ok   mead: 2016-03 month end as route 1: said 1080.45, figure 1080.45
+ok   mead: 2016-03 the day: said '2016-03-31', figure '2016-03-31'
+ok   mead: 2016-04 month end as route 1: said 1076.13, figure 1076.13
+ok   mead: 2016-04 the day: said '2016-04-30', figure '2016-04-30'
+ok   mead: 2016-05 month end as route 1: said 1073.8, figure 1073.8
+ok   mead: 2016-05 the day: said '2016-05-31', figure '2016-05-31'
+ok   mead: 2016-06 month end as route 1: said 1071.64, figure 1071.64
+ok   mead: 2016-06 the day: said '2016-06-30', figure '2016-06-30'
+ok   mead: 2016-07 month end as route 1: said 1072.75, figure 1072.75
+ok   mead: 2016-07 the day: said '2016-07-31', figure '2016-07-31'
+ok   mead: 2016-08 month end as route 1: said 1075.17, figure 1075.17
+ok   mead: 2016-08 the day: said '2016-08-31', figure '2016-08-31'
+ok   mead: 2016-09 month end as route 1: said 1075.23, figure 1075.23
+ok   mead: 2016-09 the day: said '2016-09-30', figure '2016-09-30'
+ok   mead: 2016-10 month end as route 1: said 1076.34, figure 1076.34
+ok   mead: 2016-10 the day: said '2016-10-31', figure '2016-10-31'
+ok   mead: 2016-11 month end as route 1: said 1076.55, figure 1076.55
+ok   mead: 2016-11 the day: said '2016-11-30', figure '2016-11-30'
+ok   mead: 2016-12 month end as route 1: said 1080.82, figure 1080.82
+ok   mead: 2016-12 the day: said '2016-12-31', figure '2016-12-31'
+ok   mead: 2017-01 month end as route 1: said 1086.08, figure 1086.08
+ok   mead: 2017-01 the day: said '2017-01-31', figure '2017-01-31'
+ok   mead: 2017-02 month end as route 1: said 1089.78, figure 1089.78
+ok   mead: 2017-02 the day: said '2017-02-28', figure '2017-02-28'
+ok   mead: 2017-03 month end as route 1: said 1088.26, figure 1088.26
+ok   mead: 2017-03 the day: said '2017-03-31', figure '2017-03-31'
+ok   mead: 2017-04 month end as route 1: said 1084.89, figure 1084.89
+ok   mead: 2017-04 the day: said '2017-04-30', figure '2017-04-30'
+ok   mead: 2017-05 month end as route 1: said 1081.56, figure 1081.56
+ok   mead: 2017-05 the day: said '2017-05-31', figure '2017-05-31'
+ok   mead: 2017-06 month end as route 1: said 1079.52, figure 1079.52
+ok   mead: 2017-06 the day: said '2017-06-30', figure '2017-06-30'
+ok   mead: 2017-07 month end as route 1: said 1079.03, figure 1079.03
+ok   mead: 2017-07 the day: said '2017-07-31', figure '2017-07-31'
+ok   mead: 2017-08 month end as route 1: said 1081.44, figure 1081.44
+ok   mead: 2017-08 the day: said '2017-08-31', figure '2017-08-31'
+ok   mead: 2017-09 month end as route 1: said 1082.05, figure 1082.05
+ok   mead: 2017-09 the day: said '2017-09-30', figure '2017-09-30'
+ok   mead: 2017-10 month end as route 1: said 1082.3, figure 1082.3
+ok   mead: 2017-10 the day: said '2017-10-31', figure '2017-10-31'
+ok   mead: 2017-11 month end as route 1: said 1080.95, figure 1080.95
+ok   mead: 2017-11 the day: said '2017-11-30', figure '2017-11-30'
+ok   mead: 2017-12 month end as route 1: said 1082.52, figure 1082.52
+ok   mead: 2017-12 the day: said '2017-12-31', figure '2017-12-31'
+ok   mead: 2018-01 month end as route 1: said 1087.5, figure 1087.5
+ok   mead: 2018-01 the day: said '2018-01-31', figure '2018-01-31'
+ok   mead: 2018-02 month end as route 1: said 1088.21, figure 1088.21
+ok   mead: 2018-02 the day: said '2018-02-28', figure '2018-02-28'
+ok   mead: 2018-03 month end as route 1: said 1088.11, figure 1088.11
+ok   mead: 2018-03 the day: said '2018-03-31', figure '2018-03-31'
+ok   mead: 2018-04 month end as route 1: said 1084.49, figure 1084.49
+ok   mead: 2018-04 the day: said '2018-04-30', figure '2018-04-30'
+ok   mead: 2018-05 month end as route 1: said 1080.0, figure 1080.0
+ok   mead: 2018-05 the day: said '2018-05-31', figure '2018-05-31'
+ok   mead: 2018-06 month end as route 1: said 1076.81, figure 1076.81
+ok   mead: 2018-06 the day: said '2018-06-30', figure '2018-06-30'
+ok   mead: 2018-07 month end as route 1: said 1077.43, figure 1077.43
+ok   mead: 2018-07 the day: said '2018-07-31', figure '2018-07-31'
+ok   mead: 2018-08 month end as route 1: said 1078.88, figure 1078.88
+ok   mead: 2018-08 the day: said '2018-08-31', figure '2018-08-31'
+ok   mead: 2018-09 month end as route 1: said 1078.29, figure 1078.29
+ok   mead: 2018-09 the day: said '2018-09-30', figure '2018-09-30'
+ok   mead: 2018-10 month end as route 1: said 1078.52, figure 1078.52
+ok   mead: 2018-10 the day: said '2018-10-31', figure '2018-10-31'
+ok   mead: 2018-11 month end as route 1: said 1078.32, figure 1078.32
+ok   mead: 2018-11 the day: said '2018-11-30', figure '2018-11-30'
+ok   mead: 2018-12 month end as route 1: said 1081.46, figure 1081.46
+ok   mead: 2018-12 the day: said '2018-12-31', figure '2018-12-31'
+ok   mead: 2019-01 month end as route 1: said 1085.75, figure 1085.75
+ok   mead: 2019-01 the day: said '2019-01-31', figure '2019-01-31'
+ok   mead: 2019-02 month end as route 1: said 1087.97, figure 1087.97
+ok   mead: 2019-02 the day: said '2019-02-28', figure '2019-02-28'
+ok   mead: 2019-03 month end as route 1: said 1090.24, figure 1090.24
+ok   mead: 2019-03 the day: said '2019-03-31', figure '2019-03-31'
+ok   mead: 2019-04 month end as route 1: said 1088.95, figure 1088.95
+ok   mead: 2019-04 the day: said '2019-04-30', figure '2019-04-30'
+ok   mead: 2019-05 month end as route 1: said 1086.48, figure 1086.48
+ok   mead: 2019-05 the day: said '2019-05-31', figure '2019-05-31'
+ok   mead: 2019-06 month end as route 1: said 1084.71, figure 1084.71
+ok   mead: 2019-06 the day: said '2019-06-30', figure '2019-06-30'
+ok   mead: 2019-07 month end as route 1: said 1082.82, figure 1082.82
+ok   mead: 2019-07 the day: said '2019-07-31', figure '2019-07-31'
+ok   mead: 2019-08 month end as route 1: said 1083.45, figure 1083.45
+ok   mead: 2019-08 the day: said '2019-08-31', figure '2019-08-31'
+ok   mead: 2019-09 month end as route 1: said 1083.0, figure 1083.0
+ok   mead: 2019-09 the day: said '2019-09-30', figure '2019-09-30'
+ok   mead: 2019-10 month end as route 1: said 1082.61, figure 1082.61
+ok   mead: 2019-10 the day: said '2019-10-31', figure '2019-10-31'
+ok   mead: 2019-11 month end as route 1: said 1083.85, figure 1083.85
+ok   mead: 2019-11 the day: said '2019-11-30', figure '2019-11-30'
+ok   mead: 2019-12 month end as route 1: said 1090.49, figure 1090.49
+ok   mead: 2019-12 the day: said '2019-12-31', figure '2019-12-31'
+ok   mead: 2020-01 month end as route 1: said 1094.68, figure 1094.68
+ok   mead: 2020-01 the day: said '2020-01-31', figure '2020-01-31'
+ok   mead: 2020-02 month end as route 1: said 1096.27, figure 1096.27
+ok   mead: 2020-02 the day: said '2020-02-29', figure '2020-02-29'
+ok   mead: 2020-03 month end as route 1: said 1098.59, figure 1098.59
+ok   mead: 2020-03 the day: said '2020-03-31', figure '2020-03-31'
+ok   mead: 2020-04 month end as route 1: said 1096.39, figure 1096.39
+ok   mead: 2020-04 the day: said '2020-04-30', figure '2020-04-30'
+ok   mead: 2020-05 month end as route 1: said 1091.32, figure 1091.32
+ok   mead: 2020-05 the day: said '2020-05-31', figure '2020-05-31'
+ok   mead: 2020-06 month end as route 1: said 1087.07, figure 1087.07
+ok   mead: 2020-06 the day: said '2020-06-30', figure '2020-06-30'
+ok   mead: 2020-07 month end as route 1: said 1084.63, figure 1084.63
+ok   mead: 2020-07 the day: said '2020-07-31', figure '2020-07-31'
+ok   mead: 2020-08 month end as route 1: said 1084.04, figure 1084.04
+ok   mead: 2020-08 the day: said '2020-08-31', figure '2020-08-31'
+ok   mead: 2020-09 month end as route 1: said 1083.21, figure 1083.21
+ok   mead: 2020-09 the day: said '2020-09-30', figure '2020-09-30'
+ok   mead: 2020-10 month end as route 1: said 1081.88, figure 1081.88
+ok   mead: 2020-10 the day: said '2020-10-31', figure '2020-10-31'
+ok   mead: 2020-11 month end as route 1: said 1081.07, figure 1081.07
+ok   mead: 2020-11 the day: said '2020-11-30', figure '2020-11-30'
+ok   mead: 2020-12 month end as route 1: said 1083.72, figure 1083.72
+ok   mead: 2020-12 the day: said '2020-12-31', figure '2020-12-31'
+ok   mead: 2021-01 month end as route 1: said 1085.95, figure 1085.95
+ok   mead: 2021-01 the day: said '2021-01-31', figure '2021-01-31'
+ok   mead: 2021-02 month end as route 1: said 1087.26, figure 1087.26
+ok   mead: 2021-02 the day: said '2021-02-28', figure '2021-02-28'
+ok   mead: 2021-03 month end as route 1: said 1084.39, figure 1084.39
+ok   mead: 2021-03 the day: said '2021-03-31', figure '2021-03-31'
+ok   mead: 2021-04 month end as route 1: said 1079.3, figure 1079.3
+ok   mead: 2021-04 the day: said '2021-04-30', figure '2021-04-30'
+ok   mead: 2021-05 month end as route 1: said 1073.5, figure 1073.5
+ok   mead: 2021-05 the day: said '2021-05-31', figure '2021-05-31'
+ok   mead: 2021-06 month end as route 1: said 1068.77, figure 1068.77
+ok   mead: 2021-06 the day: said '2021-06-30', figure '2021-06-30'
+ok   mead: 2021-07 month end as route 1: said 1067.65, figure 1067.65
+ok   mead: 2021-07 the day: said '2021-07-31', figure '2021-07-31'
+ok   mead: 2021-08 month end as route 1: said 1067.96, figure 1067.96
+ok   mead: 2021-08 the day: said '2021-08-31', figure '2021-08-31'
+ok   mead: 2021-09 month end as route 1: said 1067.68, figure 1067.68
+ok   mead: 2021-09 the day: said '2021-09-30', figure '2021-09-30'
+ok   mead: 2021-10 month end as route 1: said 1066.77, figure 1066.77
+ok   mead: 2021-10 the day: said '2021-10-31', figure '2021-10-31'
+ok   mead: 2021-11 month end as route 1: said 1064.97, figure 1064.97
+ok   mead: 2021-11 the day: said '2021-11-30', figure '2021-11-30'
+ok   mead: 2021-12 month end as route 1: said 1066.39, figure 1066.39
+ok   mead: 2021-12 the day: said '2021-12-31', figure '2021-12-31'
+ok   mead: 2022-01 month end as route 1: said 1067.09, figure 1067.09
+ok   mead: 2022-01 the day: said '2022-01-31', figure '2022-01-31'
+ok   mead: 2022-02 month end as route 1: said 1066.78, figure 1066.78
+ok   mead: 2022-02 the day: said '2022-02-28', figure '2022-02-28'
+ok   mead: 2022-03 month end as route 1: said 1061.49, figure 1061.49
+ok   mead: 2022-03 the day: said '2022-03-31', figure '2022-03-31'
+ok   mead: 2022-04 month end as route 1: said 1054.69, figure 1054.69
+ok   mead: 2022-04 the day: said '2022-04-30', figure '2022-04-30'
+ok   mead: 2022-05 month end as route 1: said 1047.69, figure 1047.69
+ok   mead: 2022-05 the day: said '2022-05-31', figure '2022-05-31'
+ok   mead: 2022-06 month end as route 1: said 1043.02, figure 1043.02
+ok   mead: 2022-06 the day: said '2022-06-30', figure '2022-06-30'
+ok   mead: 2022-07 month end as route 1: said 1040.92, figure 1040.92
+ok   mead: 2022-07 the day: said '2022-07-31', figure '2022-07-31'
+ok   mead: 2022-08 month end as route 1: said 1044.28, figure 1044.28
+ok   mead: 2022-08 the day: said '2022-08-31', figure '2022-08-31'
+ok   mead: 2022-09 month end as route 1: said 1045.03, figure 1045.03
+ok   mead: 2022-09 the day: said '2022-09-30', figure '2022-09-30'
+ok   mead: 2022-10 month end as route 1: said 1046.28, figure 1046.28
+ok   mead: 2022-10 the day: said '2022-10-31', figure '2022-10-31'
+ok   mead: 2022-11 month end as route 1: said 1043.02, figure 1043.02
+ok   mead: 2022-11 the day: said '2022-11-30', figure '2022-11-30'
+ok   mead: 2022-12 month end as route 1: said 1044.82, figure 1044.82
+ok   mead: 2022-12 the day: said '2022-12-31', figure '2022-12-31'
+ok   mead: 2023-01 month end as route 1: said 1046.97, figure 1046.97
+ok   mead: 2023-01 the day: said '2023-01-31', figure '2023-01-31'
+ok   mead: 2023-02 month end as route 1: said 1047.02, figure 1047.02
+ok   mead: 2023-02 the day: said '2023-02-28', figure '2023-02-28'
+ok   mead: 2023-03 month end as route 1: said 1046.03, figure 1046.03
+ok   mead: 2023-03 the day: said '2023-03-31', figure '2023-03-31'
+ok   mead: 2023-04 month end as route 1: said 1049.69, figure 1049.69
+ok   mead: 2023-04 the day: said '2023-04-30', figure '2023-04-30'
+ok   mead: 2023-05 month end as route 1: said 1054.28, figure 1054.28
+ok   mead: 2023-05 the day: said '2023-05-31', figure '2023-05-31'
+ok   mead: 2023-06 month end as route 1: said 1056.39, figure 1056.39
+ok   mead: 2023-06 the day: said '2023-06-30', figure '2023-06-30'
+ok   mead: 2023-07 month end as route 1: said 1061.02, figure 1061.02
+ok   mead: 2023-07 the day: said '2023-07-31', figure '2023-07-31'
+ok   mead: 2023-08 month end as route 1: said 1065.35, figure 1065.35
+ok   mead: 2023-08 the day: said '2023-08-31', figure '2023-08-31'
+ok   mead: 2023-09 month end as route 1: said 1065.82, figure 1065.82
+ok   mead: 2023-09 the day: said '2023-09-30', figure '2023-09-30'
+ok   mead: 2023-10 month end as route 1: said 1065.34, figure 1065.34
+ok   mead: 2023-10 the day: said '2023-10-31', figure '2023-10-31'
+ok   mead: 2023-11 month end as route 1: said 1064.81, figure 1064.81
+ok   mead: 2023-11 the day: said '2023-11-30', figure '2023-11-30'
+ok   mead: 2023-12 month end as route 1: said 1068.05, figure 1068.05
+ok   mead: 2023-12 the day: said '2023-12-31', figure '2023-12-31'
+ok   mead: 2024-01 month end as route 1: said 1072.67, figure 1072.67
+ok   mead: 2024-01 the day: said '2024-01-31', figure '2024-01-31'
+ok   mead: 2024-02 month end as route 1: said 1076.52, figure 1076.52
+ok   mead: 2024-02 the day: said '2024-02-29', figure '2024-02-29'
+ok   mead: 2024-03 month end as route 1: said 1075.35, figure 1075.35
+ok   mead: 2024-03 the day: said '2024-03-31', figure '2024-03-31'
+ok   mead: 2024-04 month end as route 1: said 1072.24, figure 1072.24
+ok   mead: 2024-04 the day: said '2024-04-30', figure '2024-04-30'
+ok   mead: 2024-05 month end as route 1: said 1067.08, figure 1067.08
+ok   mead: 2024-05 the day: said '2024-05-31', figure '2024-05-31'
+ok   mead: 2024-06 month end as route 1: said 1062.5, figure 1062.5
+ok   mead: 2024-06 the day: said '2024-06-30', figure '2024-06-30'
+ok   mead: 2024-07 month end as route 1: said 1061.3795, figure 1061.3795
+ok   mead: 2024-07 the day: said '2024-07-31', figure '2024-07-31'
+ok   mead: 2024-08 month end as route 1: said 1063.16, figure 1063.16
+ok   mead: 2024-08 the day: said '2024-08-31', figure '2024-08-31'
+ok   mead: 2024-09 month end as route 1: said 1063.71, figure 1063.71
+ok   mead: 2024-09 the day: said '2024-09-30', figure '2024-09-30'
+ok   mead: 2024-10 month end as route 1: said 1061.22, figure 1061.22
+ok   mead: 2024-10 the day: said '2024-10-31', figure '2024-10-31'
+ok   mead: 2024-11 month end as route 1: said 1060.89, figure 1060.89
+ok   mead: 2024-11 the day: said '2024-11-30', figure '2024-11-30'
+ok   mead: 2024-12 month end as route 1: said 1063.29, figure 1063.29
+ok   mead: 2024-12 the day: said '2024-12-31', figure '2024-12-31'
+ok   mead: 2025-01 month end as route 1: said 1066.37, figure 1066.37
+ok   mead: 2025-01 the day: said '2025-01-31', figure '2025-01-31'
+ok   mead: 2025-02 month end as route 1: said 1068.18, figure 1068.18
+ok   mead: 2025-02 the day: said '2025-02-28', figure '2025-02-28'
+ok   mead: 2025-03 month end as route 1: said 1066.43, figure 1066.43
+ok   mead: 2025-03 the day: said '2025-03-31', figure '2025-03-31'
+ok   mead: 2025-04 month end as route 1: said 1062.23, figure 1062.23
+ok   mead: 2025-04 the day: said '2025-04-30', figure '2025-04-30'
+ok   mead: 2025-05 month end as route 1: said 1057.02, figure 1057.02
+ok   mead: 2025-05 the day: said '2025-05-31', figure '2025-05-31'
+ok   mead: 2025-06 month end as route 1: said 1054.98, figure 1054.98
+ok   mead: 2025-06 the day: said '2025-06-30', figure '2025-06-30'
+ok   mead: 2025-07 month end as route 1: said 1054.14, figure 1054.14
+ok   mead: 2025-07 the day: said '2025-07-31', figure '2025-07-31'
+ok   mead: 2025-08 month end as route 1: said 1055.54, figure 1055.54
+ok   mead: 2025-08 the day: said '2025-08-31', figure '2025-08-31'
+ok   mead: 2025-09 month end as route 1: said 1057.25, figure 1057.25
+ok   mead: 2025-09 the day: said '2025-09-30', figure '2025-09-30'
+ok   mead: 2025-10 month end as route 1: said 1057.57, figure 1057.57
+ok   mead: 2025-10 the day: said '2025-10-31', figure '2025-10-31'
+ok   mead: 2025-11 month end as route 1: said 1058.91, figure 1058.91
+ok   mead: 2025-11 the day: said '2025-11-30', figure '2025-11-30'
+ok   mead: 2025-12 month end as route 1: said 1062.24, figure 1062.24
+ok   mead: 2025-12 the day: said '2025-12-31', figure '2025-12-31'
+ok   mead: 2026-01 month end as route 1: said 1065.37, figure 1065.37
+ok   mead: 2026-01 the day: said '2026-01-31', figure '2026-01-31'
+ok   mead: 2026-02 month end as route 1: said 1066.14, figure 1066.14
+ok   mead: 2026-02 the day: said '2026-02-28', figure '2026-02-28'
+ok   mead: 2026-03 month end as route 1: said 1062.05, figure 1062.05
+ok   mead: 2026-03 the day: said '2026-03-31', figure '2026-03-31'
+ok   mead: 2026-04 month end as route 1: said 1056.32, figure 1056.32
+ok   mead: 2026-04 the day: said '2026-04-30', figure '2026-04-30'
+ok   mead: 2026-05 month end as route 1: said 1050.0, figure 1050.0
+ok   mead: 2026-05 the day: said '2026-05-31', figure '2026-05-31'
+ok   mead: 2026-06 month end as route 1: said 1044.58, figure 1044.58
+ok   mead: 2026-06 the day: said '2026-06-30', figure '2026-06-30'
+ok   mead: 2026-07 month end as route 1: said 1041.1, figure 1041.1
+ok   mead: 2026-07 the day: said '2026-07-31', figure '2026-07-31'
+ok   mead: 2026-08 month end as route 1: said 1038.83, figure 1038.83
+ok   mead: 2026-08 the day: said '2026-08-31', figure '2026-08-31'
+ok   mead: 2026-09 month end as route 1: said 1037.8, figure 1037.8
+ok   mead: 2026-09 the day: said '2026-09-30', figure '2026-09-30'
+ok   mead: 2026-10 month end as route 1: said 1037.16, figure 1037.16
+ok   mead: 2026-10 the day: said '2026-10-22', figure '2026-10-22'
+ok   mead: 2000 lowest day as route 1: said 1195.68005, figure 1195.68005
+ok   mead: 2000 lowest day's date: said '2000-12-13', figure '2000-12-13'
+ok   mead: 2001 lowest day as route 1: said 1177.21997, figure 1177.21997
+ok   mead: 2001 lowest day's date: said '2001-11-30', figure '2001-11-30'
+ok   mead: 2002 lowest day as route 1: said 1152.13, figure 1152.13
+ok   mead: 2002 lowest day's date: said '2002-12-31', figure '2002-12-31'
+ok   mead: 2003 lowest day as route 1: said 1139.06995, figure 1139.06995
+ok   mead: 2003 lowest day's date: said '2003-12-30', figure '2003-12-30'
+ok   mead: 2004 lowest day as route 1: said 1125.73, figure 1125.73
+ok   mead: 2004 lowest day's date: said '2004-07-30', figure '2004-07-30'
+ok   mead: 2005 lowest day as route 1: said 1130.11, figure 1130.11
+ok   mead: 2005 lowest day's date: said '2005-01-01', figure '2005-01-01'
+ok   mead: 2006 lowest day as route 1: said 1125.17, figure 1125.17
+ok   mead: 2006 lowest day's date: said '2006-10-03', figure '2006-10-03'
+ok   mead: 2007 lowest day as route 1: said 1110.81, figure 1110.81
+ok   mead: 2007 lowest day's date: said '2007-10-04', figure '2007-10-04'
+ok   mead: 2008 lowest day as route 1: said 1104.42, figure 1104.42
+ok   mead: 2008 lowest day's date: said '2008-07-31', figure '2008-07-31'
+ok   mead: 2009 lowest day as route 1: said 1093.21, figure 1093.21
+ok   mead: 2009 lowest day's date: said '2009-11-03', figure '2009-11-03'
+ok   mead: 2010 lowest day as route 1: said 1081.89, figure 1081.89
+ok   mead: 2010 lowest day's date: said '2010-11-27', figure '2010-11-27'
+ok   mead: 2011 lowest day as route 1: said 1086.28, figure 1086.28
+ok   mead: 2011 lowest day's date: said '2011-01-02', figure '2011-01-02'
+ok   mead: 2012 lowest day as route 1: said 1114.98, figure 1114.98
+ok   mead: 2012 lowest day's date: said '2012-11-20', figure '2012-11-20'
+ok   mead: 2013 lowest day as route 1: said 1103.79, figure 1103.79
+ok   mead: 2013 lowest day's date: said '2013-11-12', figure '2013-11-12'
+ok   mead: 2014 lowest day as route 1: said 1080.19, figure 1080.19
+ok   mead: 2014 lowest day's date: said '2014-08-12', figure '2014-08-12'
+ok   mead: 2015 lowest day as route 1: said 1074.71, figure 1074.71
+ok   mead: 2015 lowest day's date: said '2015-06-26', figure '2015-06-26'
+ok   mead: 2016 lowest day as route 1: said 1071.61, figure 1071.61
+ok   mead: 2016 lowest day's date: said '2016-07-01', figure '2016-07-01'
+ok   mead: 2017 lowest day as route 1: said 1078.92, figure 1078.92
+ok   mead: 2017 lowest day's date: said '2017-08-02', figure '2017-08-02'
+ok   mead: 2018 lowest day as route 1: said 1076.38, figure 1076.38
+ok   mead: 2018 lowest day's date: said '2018-07-11', figure '2018-07-11'
+ok   mead: 2019 lowest day as route 1: said 1081.56, figure 1081.56
+ok   mead: 2019 lowest day's date: said '2019-01-01', figure '2019-01-01'
+ok   mead: 2020 lowest day as route 1: said 1081.04, figure 1081.04
+ok   mead: 2020 lowest day's date: said '2020-11-26', figure '2020-11-26'
+ok   mead: 2021 lowest day as route 1: said 1064.91, figure 1064.91
+ok   mead: 2021 lowest day's date: said '2021-12-02', figure '2021-12-02'
+ok   mead: 2022 lowest day as route 1: said 1040.58, figure 1040.58
+ok   mead: 2022 lowest day's date: said '2022-07-28', figure '2022-07-28'
+ok   mead: 2023 lowest day as route 1: said 1044.91, figure 1044.91
+ok   mead: 2023 lowest day's date: said '2023-01-01', figure '2023-01-01'
+ok   mead: 2024 lowest day as route 1: said 1060.83, figure 1060.83
+ok   mead: 2024 lowest day's date: said '2024-11-27', figure '2024-11-27'
+ok   mead: 2025 lowest day as route 1: said 1054.07, figure 1054.07
+ok   mead: 2025 lowest day's date: said '2025-08-01', figure '2025-08-01'
+ok   mead: 2026 lowest day as route 1: said 1037.16, figure 1037.16
+ok   mead: 2026 lowest day's date: said '2026-10-22', figure '2026-10-22'
+ok   mead: said: 1,037.16 feet on 22 October 2026, the newest day held, lower than any day from 1938; 3.4 feet under 1,040.58 on 28 July 2022; below it every day since 6 August, 78 days: said (('2026-10-22', 1037.16), 1037.16, '2026-10-22', 3.4, 1040.58, '2022-07-28', '2026-08-06', 78), figure (('2026-10-22', 1037.16), 1037.16, '2026-10-22', 3.4, 1040.58, '2022-07-28', '2026-08-06', 78)
+ok   mead: said: 2022's lowest day is the earlier low, and 2026's lowest day is 22 October: said (('2022-07-28', 1040.58), ('2026-10-22', 1037.16), '2022'), figure (('2022-07-28', 1040.58), ('2026-10-22', 1037.16), '2022')
+ok   mead: said: 20.5 feet under 22 October 2025; 18% less water: said (20.5, 18), figure (20.5, 18)
+ok   mead: the axis 1,000 to 1,220 feet holds every month end: said (True, True, 1037.16, 1214.26), figure (True, True, 1037.16, 1214.26)
+ok   mead: bars 2000 to 2026, 2022 at row 22, 2026 at row 26: said ('2000', '2026', '2022', '2026'), figure ('2000', '2026', '2022', '2026')
