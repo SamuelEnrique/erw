@@ -223,6 +223,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 04:25 **Landing U landed:** merge `376bc9cf5` (run 49712193766, checks passed 04:21), Vercel success 04:25:35; after snapshot c900-after-land25 against c900-before-land25: 29 pages, 0 differences (expected). C920-16 marked landed on `task/c900-land-26` (saved `wip/c900-land26`, landing V).
 - 05:05 No row is waiting on the four branches. The data machine run holds the lock (last row `dm_project_map ok`; the findings scanner next); drive C 3.0 GB free.
 - 05:35 No row waiting. The data machine run holds the lock, its last row `dm_predict_rt_price ok` (the 05:05 line named `dm_project_map` as the last row; by then it was `dm_battery_dispatch_export ok`). Three generator steps skipped by design (GENERATOR=1).
+- 05:41 **Drive C full again:** 371 MB free at 05:36. The data machine's push guard (`scripts/push_guard.py --step dm_commit`, from 05:34) copies the repository into `Temp/erw-suite-*` for its suite: 2.1 GB and growing. Chain 900 removed its landing worktree `erw-land3` (branch at `2cd7a4672`, saved `wip/c900-land26`; its ignored logs and two run files copied to `runs/c900/land3_aside/`, no junction to it): 3.0 GB free at 05:41. **For Samuel:** with the data machine's hour tables (about 2 GB written at 03:00) and the guard's 2 GB suite copy, the desktop runs out of room each night; the next landing worktree is cut only when needed and removed after.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
