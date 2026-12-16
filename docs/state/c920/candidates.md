@@ -1959,3 +1959,52 @@ Scored for round Y28 (nine sent): q557 crude exports, q543 power plants' gas in 
 - **T12, EPA's coal list (q544), met the rule for the trade and is not kept.** Every professional stopped in every draw, but for a wrong figure: q544 had read two of the three sheets of EPA's file that hold coal closures. Corrected in both routes: 23.9 GW planned to close from 2026 to 2030, 14% of the 165 GW running into 2026 (the post said 18.1 GW, 11% of 159). The readers' own fault is also true: EIA-860M (October 2026) lists 30.6 GW of operating coal, 16.8%, with a planned retirement date by 2030.
 - **Dead:** q541, q543, q547, q548, q551, q553, q557 and q559 (the panel), q544 (wrong as sent).
 - **The lesson, applied from Part AE on:** an answer that reads part of a file (some sheets, some statuses, some reasons) says in its careful text which parts it left out and why, and route 2 is written from the file's whole list of parts, not from route 1's choice.
+
+
+## Part AE: the 20 answers (q561 to q580)
+
+Questions in `questions_ae.md`, written before any table was opened; answers in `answers/q561` to `q580` (CSV, Python, Stata), `answersAE.json`; route 2 `count_csv_ae.py`, 361 figures, 0 differ (`count_check_ae.txt`). Route 2 was written from each table's whole list of parts, and amended before route 1 three times: q569 (Kazakhstan's plant classes sum to the output: amounts only), q572 (no nuclear figure in most hours of four months of 2026: January to March only), q576 (Eurostat holds eleven months of 2021: October missing; found by round Y29's precheck, before any reader). A fourth amendment added the figures round Y29's posts draw (q561, q571, q577). Refused as asked: q567 (no prices), q569 (no fuel split), q580 (no sum allowed); in part: q563 (winter not in the measure), q575 (the country's total).
+
+Scored for round Y29 (nine sent): q572 Belgium's nuclear, q561 California's curtailment, q571 SPP's queue, q577 ERCOT's reserve price, q574 Canada's wind and solar, q565 CO2 avoided by region, q566 Northern Ireland's winter wind, q576 the EU's crude streams, q562 coal received. Not sent: q564 (potential, not a turn), q568 (14 members only), q570 (far from the reader), q573 (the bureau's lines moved), q578 (flat), q579 (an index few can read), q563 and q575 (refused in part), q567, q569 and q580 (refused as asked).
+
+## The findings kept from round Y29: three, all for the trade
+
+**Y10 (kept, for the trade). The price Texas pays for its main reserve has fallen 94% since 2023 (q577).**
+- **Finding:** "The price Texas's grid pays a day ahead for its responsive reserve averaged $1.57 a MW for each hour from 1 January to 30 October 2026: 94% below the same days of 2023 ($24.52) and 92% below 2022 ($19.90). It has fallen every year since 2023, to $6.40 in 2024 and $2.79 in 2025; regulation up fell 93% over the same span."
+- **The one number:** $1.57.
+- **Why now:** the turn of the year, when battery and gas plant revenues for 2027 are planned.
+- **Source line:** "Source: ERCOT (day-ahead ancillary service prices, NP4-181-ER and NP4-188-CD) via ERW (ercot_as_prices_daily). The day-ahead clearing price for responsive reserve capacity, the mean of the days from 1 January to 30 October of each year."
+- **Be careful about:**
+  - A price, not a cost: the table holds no quantity bought.
+  - 2021's mean ($372.73) holds February's storm; the charts begin in 2022. 2023 is no outlier: its $24.52 lies within 2018 to 2022 once 2021 is set aside (four engineers and an investor thought it a spike year).
+  - No cause is held; readers named batteries.
+- **Readers:** round Y29, T6: every investor and every engineer stopped in every draw; five pass it on (battery underwriting teams, a friend modelling battery revenue).
+- **Charts:** `rrs_run` (the responsive reserve, the mean of 1 January to 30 October of each year 2022 to 2026) and `rrs_bars` (the responsive reserve and regulation up, 2023 against 2026). No map: one grid.
+
+**Y11 (kept, for the trade). Gas is the largest single kind of project in SPP's queue (q571).**
+- **Finding:** "Gas is the largest single kind of project waiting to connect to the Southwest Power Pool's grid: of the 134 GW in SPP's queue in December 2026, fuel-burning plants, nearly all gas, are 35 GW, just ahead of batteries at 30 GW. Projects with storage come to 50 GW if the hybrids, mostly solar or wind with storage, are counted with the batteries. A place in the queue is a request, not a plant."
+- **The one number:** 35 GW.
+- **Why now:** the year's end, when grid operators publish their queues and load forecasts.
+- **Source line:** "Source: Southwest Power Pool (generation interconnection queue) via ERW (spp_interconnection_queue). Active requests on 7 December 2026, MW by SPP's own fuel words; a request is not a plant."
+- **Be careful about:**
+  - "Largest single kind": every reader who stopped named that batteries with hybrids (49.7 GW), or solar, wind and hybrids (68.6 GW), exceed gas; the line says so.
+  - One day's queue: no earlier queue is held, so no trend (four readers took "gas returning" as the point).
+  - Of the 34.9 GW fuel-burning, 31.8 GW name gas; 2.3 GW say only "Thermal", 0.45 GW coal.
+- **Readers:** round Y29, T4: every investor and every engineer stopped in every draw; three pass it on (planning colleagues who follow SPP).
+- **Charts:** `sppq_bars` (the queue by kind, GW) and `sppq_map` (each state's gas, GW). The map's three measures proposed: each state's gas; each state's batteries and hybrids; each state's whole queue. Drawn: gas, and batteries with hybrids (the comparison the readers asked for); the whole queue is left out, as it hides the split.
+
+**Y12 (kept, for the trade). California curtailed more solar and wind by early December than in any whole year (q561).**
+- **Finding:** "From 1 January to 3 December 2026 California's grid operator curtailed 5.6 million MWh of solar and wind power, more than in any whole year since at least 2019, and 1.5 times the same days of 2025; 92% of it was solar."
+- **The one number:** 5.6 million MWh.
+- **Why now:** the year's end: 2026 is already the record.
+- **Source line:** "Source: California ISO (production and curtailments data; daily renewable reports) via ERW (caiso_curtailment_intervals). Solar and wind curtailed, MWh, 1 January to 3 December of each year."
+- **Be careful about:**
+  - The table holds curtailment, not output: no share of solar output is given (two readers asked).
+  - Curtailment has more than one cause (local and system limits, offers to cut); the post names none.
+  - Held from 2019: "since at least 2019", not of all time. Five readers faulted the first draft's multiple against 2021; the line leads with the record and 2025.
+- **Readers:** round Y29, T3: every investor stopped in every draw and the engineer in two of three; three pass it on (storage and solar deal teams).
+- **Charts:** `curtail26_run` (each year's span to 3 December, 2019 to 2026) and `curtail26_bars` (2025 against 2026, the same days, solar and wind). No map: one grid.
+
+**Dead in Part AE.**
+- **Failed the panel:** q562, q565, q566, q572, q574 and q576.
+- **Not sent:** see above.
