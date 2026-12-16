@@ -20,8 +20,8 @@ Answered in part:
 - q765: eia930_all_interchange holds 13 September to 12 December 2026 only, so one December, in part: the lower 48's net imports
   from Canada (its own US48-CAN report, sign turned) a UTC day on average, October, November and 1 to 12 December 2026.
 - q766: eia930_all_history holds July 2015 to June 2018: Decembers 2015, 2016 and 2017. No lower-48 series is in it: the sum of
-  the balancing authorities that report demand in every hour of that December and of that summer (June to September; July to
-  September in 2015), UTC months.
+  the balancing authorities that report demand in every hour the table holds of that December and of that summer (June to
+  September; July to September in 2015, from its first hour held), UTC months.
 - q767: the latest whole UTC day held is 10 December 2026 (the table holds 9 December 14:00 to 11 December 06:00 UTC).
 - q768: the cross-check holds the seven ISOs and US48 for 2023 to 2025.
 - q773: the friction index holds the weeks of 5 October to 2 November 2026; no December week is held.
@@ -170,7 +170,8 @@ def q766():
             continue
         per[k][(r["ts_utc"], r["ba"])] = float(r["value"]); cnt[k][r["ba"]] += 1
     for y in ("2015", "2016", "2017"):
-        hd = 744; hs = (92 if y == "2015" else 122) * 24
+        hd = len({ts for ts, _ in per[(y, "dec")]}); hs = len({ts for ts, _ in per[(y, "summer")]})   # the hours the table holds in each
+        put("q766", f"dec_hours_held_{y}", hd); put("q766", f"summer_hours_held_{y}", hs)
         bas = sorted(b for b in cnt[(y, "dec")] if cnt[(y, "dec")][b] == hd and cnt[(y, "summer")].get(b, 0) == hs)
         allb = set(cnt[(y, "dec")]) | set(cnt[(y, "summer")])
         put("q766", f"bas_{y}", len(bas)); put("q766", f"bas_left_out_{y}", len(allb) - len(bas))
