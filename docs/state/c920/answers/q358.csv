@@ -1,5 +1,5 @@
 # Chain 920, q358: In how many countries does fewer than half the population have electricity?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: World Bank, World Development Indicators, access to electricity (percent of population), each economy's newest year held (mostly 2024), against 2000. Economies, not their people: no table of the warehouse holds population by country, so the number of people without electricity is not given.
 # wb_electricity_access_annual: Retrieved: 20261023T234520Z (UTC) by warehouse/connectors/wb_wdi_electricity.py
 # wb_electricity_access_annual: Source: worldbank:wdi_electricity_access The World Bank, World Development Indicators (Indicators API v2), https://api.worldbank.org/v2/

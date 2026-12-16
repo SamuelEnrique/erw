@@ -1,5 +1,5 @@
 # Chain 920, q342: How full are Norway's hydropower lakes going into this winter, against the usual?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: NVE, Norway's reservoir statistics: the whole country's filling share, percent of the reservoirs' capacity, in ISO week 42 of each year held (1995 to 2026); 2026-10-18 is the newest week held. The mean includes 2026 itself.
 # nve_norway_reservoirs_weekly: Retrieved: 20261024T182250Z (UTC) by warehouse/connectors/nve_norway_reservoirs.py; the answer retrieved 2026-10-24T17:57:48Z
 # nve_norway_reservoirs_weekly: Source: nve:magasinstatistikk NVE, reservoir statistics (magasinstatistikk), https://api.nve.no/doc/magasinstatistikk/

@@ -1,5 +1,5 @@
 # Chain 920, q355: Which single American power plant put out the most CO2, and how much against a city's cars?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: EPA Greenhouse Gas Reporting Program, power plants (subpart D), CO2 not from biomass, metric tons, 2023 (the newest year held), as reported by each facility. Refused in part: no table of the warehouse holds a city's cars or their CO2, so that comparison is not made.
 # epa_ghgrp_power_co2: Retrieved: 20261021T183252Z (UTC) by warehouse/connectors/ghgrp_power.py
 # epa_ghgrp_power_co2: Source: epa:ghgrp U.S. Environmental Protection Agency, Greenhouse Gas Reporting Program, data summary spreadsheets (2023), https://www.epa.gov/ghgreporting/data-sets

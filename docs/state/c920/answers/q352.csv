@@ -1,5 +1,5 @@
 # Chain 920, q352: Are fewer drilling rigs at work than a year ago, while the oil keeps coming?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: EIA: rotary rigs in operation, the US (oil and gas together), each month; US field production of crude oil, thousand barrels a month. February of each year 2014 to 2026, the newest month both hold (2026-02; the rig series ends at 2026-02, the oil at 2026-07). Rigs drill for gas as well as oil; the tables do not split them.
 # eia_drilling_monthly: Retrieved: 20261022T003700Z (UTC) by warehouse/connectors/eia_drilling.py; 0 requests of 9
 # eia_drilling_monthly: Source: eia:petroleum/crd/drill U.S. Energy Information Administration, crude oil and natural gas drilling activity (API v2, route petroleum/crd/drill), https://www.eia.gov/dnav/pet/pet_crd_drill_s1_m.htm

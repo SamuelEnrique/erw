@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T04:10:56Z",
+ "built": "2026-12-16T04:18:43Z",
  "tables": {
   "usbr_hydropower_monthly": [
    "# Retrieved: 20261023T162801Z (UTC) by warehouse/connectors/usbr_power.py; the workbook retrieved 2026-10-23T15:16:02Z, last modified 2025-11-12T17:25:40Z",
@@ -476,6 +476,8 @@
     "ok_2023": 53,
     "ok_2024": 65,
     "ok_2025": 28,
+    "ok_ytd_2025": 24,
+    "ok_ytd_2026": 37,
     "te_2010": 17,
     "te_2011": 41,
     "te_2012": 28,
@@ -492,6 +494,91 @@
     "te_2023": 443,
     "te_2024": 414,
     "te_2025": 255,
+    "te_ytd_2025": 206,
+    "te_ytd_2026": 232,
+    "nm_2010": 7,
+    "nm_2011": 10,
+    "nm_2012": 5,
+    "nm_2013": 7,
+    "nm_2014": 5,
+    "nm_2015": 12,
+    "nm_2016": 3,
+    "nm_2017": 9,
+    "nm_2018": 19,
+    "nm_2019": 45,
+    "nm_2020": 141,
+    "nm_2021": 355,
+    "nm_2022": 392,
+    "nm_2023": 322,
+    "nm_2024": 253,
+    "nm_2025": 301,
+    "nm_ytd_2025": 248,
+    "nm_ytd_2026": 281,
+    "ok_m3_by_year": {
+     "2010": 41,
+     "2011": 63,
+     "2012": 34,
+     "2013": 103,
+     "2014": 585,
+     "2015": 885,
+     "2016": 639,
+     "2017": 264,
+     "2018": 164,
+     "2019": 55,
+     "2020": 36,
+     "2021": 27,
+     "2022": 15,
+     "2023": 16,
+     "2024": 23,
+     "2025": 6
+    },
+    "te_m3_by_year": {
+     "2010": 9,
+     "2011": 20,
+     "2012": 11,
+     "2013": 17,
+     "2014": 10,
+     "2015": 22,
+     "2016": 9,
+     "2017": 17,
+     "2018": 29,
+     "2019": 22,
+     "2020": 55,
+     "2021": 98,
+     "2022": 116,
+     "2023": 123,
+     "2024": 126,
+     "2025": 67
+    },
+    "nm_m3_by_year": {
+     "2010": 5,
+     "2011": 3,
+     "2012": 2,
+     "2013": 4,
+     "2014": 2,
+     "2015": 7,
+     "2016": 2,
+     "2017": 3,
+     "2018": 6,
+     "2019": 7,
+     "2020": 32,
+     "2021": 122,
+     "2022": 119,
+     "2023": 96,
+     "2024": 69,
+     "2025": 83
+    },
+    "te_2025_west_of_100w": 220,
+    "te_2025_places_top8": {
+     "Toyah": 65,
+     "Mentone": 30,
+     "Westbrook": 21,
+     "Stanton": 17,
+     "Falls City": 15,
+     "Ackerly": 14,
+     "Garden City": 14,
+     "Midland": 11
+    },
     "ok_by_year": {
      "2010": 141,
      "2011": 149,
@@ -614,6 +701,16 @@
     ],
     [
      "count",
+     "ok_ytd_2025",
+     "okytd2025"
+    ],
+    [
+     "count",
+     "ok_ytd_2026",
+     "okytd2026"
+    ],
+    [
+     "count",
      "te_2010",
      "te2010"
     ],
@@ -691,12 +788,112 @@
      "count",
      "te_2025",
      "te2025"
+    ],
+    [
+     "count",
+     "te_ytd_2025",
+     "teytd2025"
+    ],
+    [
+     "count",
+     "te_ytd_2026",
+     "teytd2026"
+    ],
+    [
+     "count",
+     "nm_2010",
+     "nm2010"
+    ],
+    [
+     "count",
+     "nm_2011",
+     "nm2011"
+    ],
+    [
+     "count",
+     "nm_2012",
+     "nm2012"
+    ],
+    [
+     "count",
+     "nm_2013",
+     "nm2013"
+    ],
+    [
+     "count",
+     "nm_2014",
+     "nm2014"
+    ],
+    [
+     "count",
+     "nm_2015",
+     "nm2015"
+    ],
+    [
+     "count",
+     "nm_2016",
+     "nm2016"
+    ],
+    [
+     "count",
+     "nm_2017",
+     "nm2017"
+    ],
+    [
+     "count",
+     "nm_2018",
+     "nm2018"
+    ],
+    [
+     "count",
+     "nm_2019",
+     "nm2019"
+    ],
+    [
+     "count",
+     "nm_2020",
+     "nm2020"
+    ],
+    [
+     "count",
+     "nm_2021",
+     "nm2021"
+    ],
+    [
+     "count",
+     "nm_2022",
+     "nm2022"
+    ],
+    [
+     "count",
+     "nm_2023",
+     "nm2023"
+    ],
+    [
+     "count",
+     "nm_2024",
+     "nm2024"
+    ],
+    [
+     "count",
+     "nm_2025",
+     "nm2025"
+    ],
+    [
+     "count",
+     "nm_ytd_2025",
+     "nmytd2025"
+    ],
+    [
+     "count",
+     "nm_ytd_2026",
+     "nmytd2026"
     ]
    ],
    "tables": [
     "usgs_comcat_earthquakes_south_central"
    ],
-   "careful": "USGS ComCat, earthquakes of magnitude 2.5 and above whose place the catalog names in Oklahoma or Texas, each calendar year 2010 to 2025 (the value written is the magnitude). The catalog does not say which quakes come from the oil fields; the link to wastewater injection is the geologists', not this table's.",
+   "careful": "USGS ComCat, earthquakes of magnitude 2.5 and above whose place the catalog names in Oklahoma, Texas or New Mexico, each calendar year 2010 to 2025 (the value written is the magnitude), and 1 January to 22 October of 2025 and of 2026 (the catalog held ends on 23 October 2026). The catalog does not say which quakes come from the oil fields; the link to wastewater injection is the geologists', not this table's.",
    "note": ""
   },
   {
@@ -1593,6 +1790,256 @@
     "en_WY": 1820.0,
     "hm_WY": 292566.1666666667,
     "sh_WY": 0.6220815006519892,
+    "pc_2015": 4409551.0,
+    "rb_2015": 1457307.0,
+    "hy_2015": 129811667.41666667,
+    "pcshare_2015": 3.3968834140665636,
+    "pc_2016": 4587382.0,
+    "rb_2016": 1491384.0,
+    "hy_2016": 131068718.58333333,
+    "pcshare_2016": 3.499982337191577,
+    "pc_2017": 5034725.0,
+    "rb_2017": 1530827.0,
+    "hy_2017": 132579660.75,
+    "pcshare_2017": 3.7975093400591615,
+    "pc_2018": 5637207.0,
+    "rb_2018": 1566463.0,
+    "hy_2018": 133893219.5,
+    "pcshare_2018": 4.210225895718342,
+    "pc_2019": 7204272.0,
+    "rb_2019": 1588602.0,
+    "hy_2019": 135249595.41666666,
+    "pcshare_2019": 5.326649575405846,
+    "pc_2020": 8343274.0,
+    "rb_2020": 1591991.0,
+    "hy_2020": 136681866.33333334,
+    "pcshare_2020": 6.104155747809891,
+    "pc_2021": 10752603.0,
+    "rb_2021": 1537096.0,
+    "hy_2021": 138308655.58333334,
+    "pcshare_2021": 7.774352917140007,
+    "pc_2022": 11647774.0,
+    "rb_2022": 1494891.0,
+    "hy_2022": 139854079.91666666,
+    "pcshare_2022": 8.328519273045472,
+    "pc_2023": 13931255.0,
+    "rb_2023": 1612588.0,
+    "hy_2023": 141282618.08333334,
+    "pcshare_2023": 9.860558353882476,
+    "pc_2024": 13751430.0,
+    "rb_2024": 2005006.0,
+    "hy_2024": 143144073.08333334,
+    "pcshare_2024": 9.606705820082688,
+    "pc_2025": 16366868.0,
+    "rb_2025": 1975844.0,
+    "hy_2025": 144800862.0,
+    "pcshare_2025": 11.303018348053758,
+    "pcen_AK": 411.0,
+    "pcsh_AK": 0.1363308050953224,
+    "pcen_AL": 6041.0,
+    "pcsh_AL": 0.24932119542792833,
+    "pcen_AR": 116534.0,
+    "pcsh_AR": 7.815675851169682,
+    "pcen_AZ": 1208178.0,
+    "pcsh_AZ": 37.71337360963154,
+    "pcen_CA": 7000136.0,
+    "pcsh_CA": 48.7081718872424,
+    "pcen_CO": 1514483.0,
+    "pcsh_CO": 58.21671493875484,
+    "pcen_CT": 71671.0,
+    "pcsh_CT": 4.531767614468953,
+    "pcen_DE": 6.0,
+    "pcsh_DE": 0.0012453278585030812,
+    "pcen_FL": 9562.0,
+    "pcsh_FL": 0.08950695679763541,
+    "pcen_GA": 81864.0,
+    "pcsh_GA": 1.6809077649329283,
+    "pcen_HI": 19155.0,
+    "pcsh_HI": 4.267392837589742,
+    "pcen_IA": 80121.0,
+    "pcsh_IA": 5.485533614734622,
+    "pcen_ID": 10514.0,
+    "pcsh_ID": 1.1843495539633395,
+    "pcen_IL": 551146.0,
+    "pcsh_IL": 10.162778192859669,
+    "pcen_IN": 120065.0,
+    "pcsh_IN": 3.8930717654293345,
+    "pcen_KS": 9273.0,
+    "pcsh_KS": 0.6989125138352345,
+    "pcen_KY": 6311.0,
+    "pcsh_KY": 0.30211605705434535,
+    "pcen_LA": 210727.0,
+    "pcsh_LA": 9.770758549796257,
+    "pcen_MA": 972.0,
+    "pcsh_MA": 0.0332969466751283,
+    "pcen_MD": 4100.0,
+    "pcsh_MD": 0.16591005611199494,
+    "pcen_ME": 9990.0,
+    "pcsh_ME": 1.3333686288214504,
+    "pcen_MI": 1771615.0,
+    "pcsh_MI": 39.03457519476498,
+    "pcen_MN": 76649.0,
+    "pcsh_MN": 2.9417580908757968,
+    "pcen_MO": 1568476.0,
+    "pcsh_MO": 53.10557833796465,
+    "pcen_MS": 29076.0,
+    "pcsh_MS": 2.157054503350182,
+    "pcen_MT": 79200.0,
+    "pcsh_MT": 13.995339599035878,
+    "pcen_NC": 250197.0,
+    "pcsh_NC": 4.846063568029394,
+    "pcen_ND": 34948.0,
+    "pcsh_ND": 8.733499322354957,
+    "pcen_NE": 389.0,
+    "pcsh_NE": 0.04247867239406813,
+    "pcen_NH": 819.0,
+    "pcsh_NH": 0.12444839968956277,
+    "pcen_NJ": 14385.0,
+    "pcsh_NJ": 0.38026258737563895,
+    "pcen_NM": 10122.0,
+    "pcsh_NM": 1.0696325845887629,
+    "pcen_NV": 21696.0,
+    "pcsh_NV": 1.6244650100973745,
+    "pcen_NY": 131473.0,
+    "pcsh_NY": 1.761733396046651,
+    "pcen_OH": 36905.0,
+    "pcsh_OH": 0.7166192542483267,
+    "pcen_OK": 627903.0,
+    "pcsh_OK": 33.09175896694195,
+    "pcen_OR": 26497.0,
+    "pcsh_OR": 1.402485211699339,
+    "pcen_PA": 8529.0,
+    "pcsh_PA": 0.15323419553394813,
+    "pcen_RI": 34.0,
+    "pcsh_RI": 0.007313715367406642,
+    "pcen_SC": 201275.0,
+    "pcsh_SC": 7.655108413297887,
+    "pcen_SD": 11982.0,
+    "pcsh_SD": 2.686456733517931,
+    "pcen_TN": 10152.0,
+    "pcsh_TN": 0.31730080118035564,
+    "pcen_TX": 341818.0,
+    "pcsh_TX": 2.6716740939759163,
+    "pcen_UT": 5292.0,
+    "pcsh_UT": 0.40535885116154163,
+    "pcen_VA": 21894.0,
+    "pcsh_VA": 0.5942192675611078,
+    "pcen_VT": 9282.0,
+    "pcsh_VT": 2.956481716683243,
+    "pcen_WA": 344.0,
+    "pcsh_WA": 0.010094724364504943,
+    "pcen_WI": 41213.0,
+    "pcsh_WI": 1.4372102783568348,
+    "pcen_WV": 2670.0,
+    "pcsh_WV": 0.30802361129804456,
+    "pcen_WY": 773.0,
+    "pcsh_WY": 0.2642137362659273,
+    "pc_rank": "CO,MO,CA,MI,AZ,OK,MT,IL,LA,ND,AR,SC,IA,NC,CT,HI,IN,VT,MN,SD,TX,MS,NY,GA,NV,WI,OR,ME,ID,NM,OH,KS,VA,UT,NJ,TN,WV,KY,WY,AL,MD,PA,AK,NH,FL,NE,MA,WA,RI,DE,DC",
+    "pc_top6": {
+     "CO": 58.21671493875484,
+     "MO": 53.10557833796465,
+     "CA": 48.7081718872424,
+     "MI": 39.03457519476498,
+     "AZ": 37.71337360963154,
+     "OK": 33.09175896694195
+    },
+    "pc_state_share_2025": {
+     "AK": 0.1363308050953224,
+     "AL": 0.24932119542792833,
+     "AR": 7.815675851169682,
+     "AZ": 37.71337360963154,
+     "CA": 48.7081718872424,
+     "CO": 58.21671493875484,
+     "CT": 4.531767614468953,
+     "DC": 0.0,
+     "DE": 0.0012453278585030812,
+     "FL": 0.08950695679763541,
+     "GA": 1.6809077649329283,
+     "HI": 4.267392837589742,
+     "IA": 5.485533614734622,
+     "ID": 1.1843495539633395,
+     "IL": 10.162778192859669,
+     "IN": 3.8930717654293345,
+     "KS": 0.6989125138352345,
+     "KY": 0.30211605705434535,
+     "LA": 9.770758549796257,
+     "MA": 0.0332969466751283,
+     "MD": 0.16591005611199494,
+     "ME": 1.3333686288214504,
+     "MI": 39.03457519476498,
+     "MN": 2.9417580908757968,
+     "MO": 53.10557833796465,
+     "MS": 2.157054503350182,
+     "MT": 13.995339599035878,
+     "NC": 4.846063568029394,
+     "ND": 8.733499322354957,
+     "NE": 0.04247867239406813,
+     "NH": 0.12444839968956277,
+     "NJ": 0.38026258737563895,
+     "NM": 1.0696325845887629,
+     "NV": 1.6244650100973745,
+     "NY": 1.761733396046651,
+     "OH": 0.7166192542483267,
+     "OK": 33.09175896694195,
+     "OR": 1.402485211699339,
+     "PA": 0.15323419553394813,
+     "RI": 0.007313715367406642,
+     "SC": 7.655108413297887,
+     "SD": 2.686456733517931,
+     "TN": 0.31730080118035564,
+     "TX": 2.6716740939759163,
+     "UT": 0.40535885116154163,
+     "VA": 0.5942192675611078,
+     "VT": 2.956481716683243,
+     "WA": 0.010094724364504943,
+     "WI": 1.4372102783568348,
+     "WV": 0.30802361129804456,
+     "WY": 0.2642137362659273
+    },
+    "pc_n_states_over_25": 6,
+    "pc_by_year": {
+     "2015": 4409551.0,
+     "2016": 4587382.0,
+     "2017": 5034725.0,
+     "2018": 5637207.0,
+     "2019": 7204272.0,
+     "2020": 8343274.0,
+     "2021": 10752603.0,
+     "2022": 11647774.0,
+     "2023": 13931255.0,
+     "2024": 13751430.0,
+     "2025": 16366868.0
+    },
+    "pc_share_by_year": {
+     "2015": 3.3968834140665636,
+     "2016": 3.499982337191577,
+     "2017": 3.7975093400591615,
+     "2018": 4.210225895718342,
+     "2019": 5.326649575405846,
+     "2020": 6.104155747809891,
+     "2021": 7.774352917140007,
+     "2022": 8.328519273045472,
+     "2023": 9.860558353882476,
+     "2024": 9.606705820082688,
+     "2025": 11.303018348053758
+    },
+    "rebate_only_by_year": {
+     "2015": 1457307.0,
+     "2016": 1491384.0,
+     "2017": 1530827.0,
+     "2018": 1566463.0,
+     "2019": 1588602.0,
+     "2020": 1591991.0,
+     "2021": 1537096.0,
+     "2022": 1494891.0,
+     "2023": 1612588.0,
+     "2024": 2005006.0,
+     "2025": 1975844.0
+    },
+    "md_de_pc_share": {
+     "MD": 0.16591005611199494,
+     "DE": 0.0012453278585030812
+    },
     "rank": "MD,CO,DE,MO,CA,MI,AZ,OK,MT,IL,LA,ND,AR,SC,IA,NC,CT,HI,IN,MN,SD,VT,TX,KS,MS,NY,WI,GA,NV,OR,ME,ID,NM,OH,WY,VA,UT,NJ,KY,TN,WV,NE,AL,MA,PA,AK,NH,FL,WA,RI,DC",
     "top5": {
      "MD": 69.06520002177064,
@@ -2456,6 +2903,787 @@
      "share",
      "sh_WY",
      "en_WY",
+     "hm_WY"
+    ],
+    [
+     "sum",
+     "pc_2015",
+     "pc2015"
+    ],
+    [
+     "sum",
+     "rb_2015",
+     "rb2015"
+    ],
+    [
+     "mean",
+     "hy_2015",
+     "hy2015"
+    ],
+    [
+     "share",
+     "pcshare_2015",
+     "pc_2015",
+     "hy_2015"
+    ],
+    [
+     "sum",
+     "pc_2016",
+     "pc2016"
+    ],
+    [
+     "sum",
+     "rb_2016",
+     "rb2016"
+    ],
+    [
+     "mean",
+     "hy_2016",
+     "hy2016"
+    ],
+    [
+     "share",
+     "pcshare_2016",
+     "pc_2016",
+     "hy_2016"
+    ],
+    [
+     "sum",
+     "pc_2017",
+     "pc2017"
+    ],
+    [
+     "sum",
+     "rb_2017",
+     "rb2017"
+    ],
+    [
+     "mean",
+     "hy_2017",
+     "hy2017"
+    ],
+    [
+     "share",
+     "pcshare_2017",
+     "pc_2017",
+     "hy_2017"
+    ],
+    [
+     "sum",
+     "pc_2018",
+     "pc2018"
+    ],
+    [
+     "sum",
+     "rb_2018",
+     "rb2018"
+    ],
+    [
+     "mean",
+     "hy_2018",
+     "hy2018"
+    ],
+    [
+     "share",
+     "pcshare_2018",
+     "pc_2018",
+     "hy_2018"
+    ],
+    [
+     "sum",
+     "pc_2019",
+     "pc2019"
+    ],
+    [
+     "sum",
+     "rb_2019",
+     "rb2019"
+    ],
+    [
+     "mean",
+     "hy_2019",
+     "hy2019"
+    ],
+    [
+     "share",
+     "pcshare_2019",
+     "pc_2019",
+     "hy_2019"
+    ],
+    [
+     "sum",
+     "pc_2020",
+     "pc2020"
+    ],
+    [
+     "sum",
+     "rb_2020",
+     "rb2020"
+    ],
+    [
+     "mean",
+     "hy_2020",
+     "hy2020"
+    ],
+    [
+     "share",
+     "pcshare_2020",
+     "pc_2020",
+     "hy_2020"
+    ],
+    [
+     "sum",
+     "pc_2021",
+     "pc2021"
+    ],
+    [
+     "sum",
+     "rb_2021",
+     "rb2021"
+    ],
+    [
+     "mean",
+     "hy_2021",
+     "hy2021"
+    ],
+    [
+     "share",
+     "pcshare_2021",
+     "pc_2021",
+     "hy_2021"
+    ],
+    [
+     "sum",
+     "pc_2022",
+     "pc2022"
+    ],
+    [
+     "sum",
+     "rb_2022",
+     "rb2022"
+    ],
+    [
+     "mean",
+     "hy_2022",
+     "hy2022"
+    ],
+    [
+     "share",
+     "pcshare_2022",
+     "pc_2022",
+     "hy_2022"
+    ],
+    [
+     "sum",
+     "pc_2023",
+     "pc2023"
+    ],
+    [
+     "sum",
+     "rb_2023",
+     "rb2023"
+    ],
+    [
+     "mean",
+     "hy_2023",
+     "hy2023"
+    ],
+    [
+     "share",
+     "pcshare_2023",
+     "pc_2023",
+     "hy_2023"
+    ],
+    [
+     "sum",
+     "pc_2024",
+     "pc2024"
+    ],
+    [
+     "sum",
+     "rb_2024",
+     "rb2024"
+    ],
+    [
+     "mean",
+     "hy_2024",
+     "hy2024"
+    ],
+    [
+     "share",
+     "pcshare_2024",
+     "pc_2024",
+     "hy_2024"
+    ],
+    [
+     "sum",
+     "pc_2025",
+     "pc2025"
+    ],
+    [
+     "sum",
+     "rb_2025",
+     "rb2025"
+    ],
+    [
+     "mean",
+     "hy_2025",
+     "hy2025"
+    ],
+    [
+     "share",
+     "pcshare_2025",
+     "pc_2025",
+     "hy_2025"
+    ],
+    [
+     "sum",
+     "pcen_AK",
+     "pcs_AK"
+    ],
+    [
+     "share",
+     "pcsh_AK",
+     "pcen_AK",
+     "hm_AK"
+    ],
+    [
+     "sum",
+     "pcen_AL",
+     "pcs_AL"
+    ],
+    [
+     "share",
+     "pcsh_AL",
+     "pcen_AL",
+     "hm_AL"
+    ],
+    [
+     "sum",
+     "pcen_AR",
+     "pcs_AR"
+    ],
+    [
+     "share",
+     "pcsh_AR",
+     "pcen_AR",
+     "hm_AR"
+    ],
+    [
+     "sum",
+     "pcen_AZ",
+     "pcs_AZ"
+    ],
+    [
+     "share",
+     "pcsh_AZ",
+     "pcen_AZ",
+     "hm_AZ"
+    ],
+    [
+     "sum",
+     "pcen_CA",
+     "pcs_CA"
+    ],
+    [
+     "share",
+     "pcsh_CA",
+     "pcen_CA",
+     "hm_CA"
+    ],
+    [
+     "sum",
+     "pcen_CO",
+     "pcs_CO"
+    ],
+    [
+     "share",
+     "pcsh_CO",
+     "pcen_CO",
+     "hm_CO"
+    ],
+    [
+     "sum",
+     "pcen_CT",
+     "pcs_CT"
+    ],
+    [
+     "share",
+     "pcsh_CT",
+     "pcen_CT",
+     "hm_CT"
+    ],
+    [
+     "sum",
+     "pcen_DE",
+     "pcs_DE"
+    ],
+    [
+     "share",
+     "pcsh_DE",
+     "pcen_DE",
+     "hm_DE"
+    ],
+    [
+     "sum",
+     "pcen_FL",
+     "pcs_FL"
+    ],
+    [
+     "share",
+     "pcsh_FL",
+     "pcen_FL",
+     "hm_FL"
+    ],
+    [
+     "sum",
+     "pcen_GA",
+     "pcs_GA"
+    ],
+    [
+     "share",
+     "pcsh_GA",
+     "pcen_GA",
+     "hm_GA"
+    ],
+    [
+     "sum",
+     "pcen_HI",
+     "pcs_HI"
+    ],
+    [
+     "share",
+     "pcsh_HI",
+     "pcen_HI",
+     "hm_HI"
+    ],
+    [
+     "sum",
+     "pcen_IA",
+     "pcs_IA"
+    ],
+    [
+     "share",
+     "pcsh_IA",
+     "pcen_IA",
+     "hm_IA"
+    ],
+    [
+     "sum",
+     "pcen_ID",
+     "pcs_ID"
+    ],
+    [
+     "share",
+     "pcsh_ID",
+     "pcen_ID",
+     "hm_ID"
+    ],
+    [
+     "sum",
+     "pcen_IL",
+     "pcs_IL"
+    ],
+    [
+     "share",
+     "pcsh_IL",
+     "pcen_IL",
+     "hm_IL"
+    ],
+    [
+     "sum",
+     "pcen_IN",
+     "pcs_IN"
+    ],
+    [
+     "share",
+     "pcsh_IN",
+     "pcen_IN",
+     "hm_IN"
+    ],
+    [
+     "sum",
+     "pcen_KS",
+     "pcs_KS"
+    ],
+    [
+     "share",
+     "pcsh_KS",
+     "pcen_KS",
+     "hm_KS"
+    ],
+    [
+     "sum",
+     "pcen_KY",
+     "pcs_KY"
+    ],
+    [
+     "share",
+     "pcsh_KY",
+     "pcen_KY",
+     "hm_KY"
+    ],
+    [
+     "sum",
+     "pcen_LA",
+     "pcs_LA"
+    ],
+    [
+     "share",
+     "pcsh_LA",
+     "pcen_LA",
+     "hm_LA"
+    ],
+    [
+     "sum",
+     "pcen_MA",
+     "pcs_MA"
+    ],
+    [
+     "share",
+     "pcsh_MA",
+     "pcen_MA",
+     "hm_MA"
+    ],
+    [
+     "sum",
+     "pcen_MD",
+     "pcs_MD"
+    ],
+    [
+     "share",
+     "pcsh_MD",
+     "pcen_MD",
+     "hm_MD"
+    ],
+    [
+     "sum",
+     "pcen_ME",
+     "pcs_ME"
+    ],
+    [
+     "share",
+     "pcsh_ME",
+     "pcen_ME",
+     "hm_ME"
+    ],
+    [
+     "sum",
+     "pcen_MI",
+     "pcs_MI"
+    ],
+    [
+     "share",
+     "pcsh_MI",
+     "pcen_MI",
+     "hm_MI"
+    ],
+    [
+     "sum",
+     "pcen_MN",
+     "pcs_MN"
+    ],
+    [
+     "share",
+     "pcsh_MN",
+     "pcen_MN",
+     "hm_MN"
+    ],
+    [
+     "sum",
+     "pcen_MO",
+     "pcs_MO"
+    ],
+    [
+     "share",
+     "pcsh_MO",
+     "pcen_MO",
+     "hm_MO"
+    ],
+    [
+     "sum",
+     "pcen_MS",
+     "pcs_MS"
+    ],
+    [
+     "share",
+     "pcsh_MS",
+     "pcen_MS",
+     "hm_MS"
+    ],
+    [
+     "sum",
+     "pcen_MT",
+     "pcs_MT"
+    ],
+    [
+     "share",
+     "pcsh_MT",
+     "pcen_MT",
+     "hm_MT"
+    ],
+    [
+     "sum",
+     "pcen_NC",
+     "pcs_NC"
+    ],
+    [
+     "share",
+     "pcsh_NC",
+     "pcen_NC",
+     "hm_NC"
+    ],
+    [
+     "sum",
+     "pcen_ND",
+     "pcs_ND"
+    ],
+    [
+     "share",
+     "pcsh_ND",
+     "pcen_ND",
+     "hm_ND"
+    ],
+    [
+     "sum",
+     "pcen_NE",
+     "pcs_NE"
+    ],
+    [
+     "share",
+     "pcsh_NE",
+     "pcen_NE",
+     "hm_NE"
+    ],
+    [
+     "sum",
+     "pcen_NH",
+     "pcs_NH"
+    ],
+    [
+     "share",
+     "pcsh_NH",
+     "pcen_NH",
+     "hm_NH"
+    ],
+    [
+     "sum",
+     "pcen_NJ",
+     "pcs_NJ"
+    ],
+    [
+     "share",
+     "pcsh_NJ",
+     "pcen_NJ",
+     "hm_NJ"
+    ],
+    [
+     "sum",
+     "pcen_NM",
+     "pcs_NM"
+    ],
+    [
+     "share",
+     "pcsh_NM",
+     "pcen_NM",
+     "hm_NM"
+    ],
+    [
+     "sum",
+     "pcen_NV",
+     "pcs_NV"
+    ],
+    [
+     "share",
+     "pcsh_NV",
+     "pcen_NV",
+     "hm_NV"
+    ],
+    [
+     "sum",
+     "pcen_NY",
+     "pcs_NY"
+    ],
+    [
+     "share",
+     "pcsh_NY",
+     "pcen_NY",
+     "hm_NY"
+    ],
+    [
+     "sum",
+     "pcen_OH",
+     "pcs_OH"
+    ],
+    [
+     "share",
+     "pcsh_OH",
+     "pcen_OH",
+     "hm_OH"
+    ],
+    [
+     "sum",
+     "pcen_OK",
+     "pcs_OK"
+    ],
+    [
+     "share",
+     "pcsh_OK",
+     "pcen_OK",
+     "hm_OK"
+    ],
+    [
+     "sum",
+     "pcen_OR",
+     "pcs_OR"
+    ],
+    [
+     "share",
+     "pcsh_OR",
+     "pcen_OR",
+     "hm_OR"
+    ],
+    [
+     "sum",
+     "pcen_PA",
+     "pcs_PA"
+    ],
+    [
+     "share",
+     "pcsh_PA",
+     "pcen_PA",
+     "hm_PA"
+    ],
+    [
+     "sum",
+     "pcen_RI",
+     "pcs_RI"
+    ],
+    [
+     "share",
+     "pcsh_RI",
+     "pcen_RI",
+     "hm_RI"
+    ],
+    [
+     "sum",
+     "pcen_SC",
+     "pcs_SC"
+    ],
+    [
+     "share",
+     "pcsh_SC",
+     "pcen_SC",
+     "hm_SC"
+    ],
+    [
+     "sum",
+     "pcen_SD",
+     "pcs_SD"
+    ],
+    [
+     "share",
+     "pcsh_SD",
+     "pcen_SD",
+     "hm_SD"
+    ],
+    [
+     "sum",
+     "pcen_TN",
+     "pcs_TN"
+    ],
+    [
+     "share",
+     "pcsh_TN",
+     "pcen_TN",
+     "hm_TN"
+    ],
+    [
+     "sum",
+     "pcen_TX",
+     "pcs_TX"
+    ],
+    [
+     "share",
+     "pcsh_TX",
+     "pcen_TX",
+     "hm_TX"
+    ],
+    [
+     "sum",
+     "pcen_UT",
+     "pcs_UT"
+    ],
+    [
+     "share",
+     "pcsh_UT",
+     "pcen_UT",
+     "hm_UT"
+    ],
+    [
+     "sum",
+     "pcen_VA",
+     "pcs_VA"
+    ],
+    [
+     "share",
+     "pcsh_VA",
+     "pcen_VA",
+     "hm_VA"
+    ],
+    [
+     "sum",
+     "pcen_VT",
+     "pcs_VT"
+    ],
+    [
+     "share",
+     "pcsh_VT",
+     "pcen_VT",
+     "hm_VT"
+    ],
+    [
+     "sum",
+     "pcen_WA",
+     "pcs_WA"
+    ],
+    [
+     "share",
+     "pcsh_WA",
+     "pcen_WA",
+     "hm_WA"
+    ],
+    [
+     "sum",
+     "pcen_WI",
+     "pcs_WI"
+    ],
+    [
+     "share",
+     "pcsh_WI",
+     "pcen_WI",
+     "hm_WI"
+    ],
+    [
+     "sum",
+     "pcen_WV",
+     "pcs_WV"
+    ],
+    [
+     "share",
+     "pcsh_WV",
+     "pcen_WV",
+     "hm_WV"
+    ],
+    [
+     "sum",
+     "pcen_WY",
+     "pcs_WY"
+    ],
+    [
+     "share",
+     "pcsh_WY",
+     "pcen_WY",
      "hm_WY"
     ]
    ],
@@ -6453,7 +7681,15 @@
      "MK": 0.0
     },
     "next_country": "NL",
-    "n_other": 26
+    "n_other": 26,
+    "n_reporting_2024": 27,
+    "n_reporting_by_year": {
+     "2020": 5,
+     "2021": 6,
+     "2022": 21,
+     "2023": 26,
+     "2024": 27
+    }
    },
    "spec": [
     [

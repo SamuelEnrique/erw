@@ -1,5 +1,5 @@
 # Chain 920, q360: How much of the energy America's city buses use is electricity?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: FTA, National Transit Database, report year 2025: fuel and energy each agency's buses (mode MB) used: diesel, biodiesel and gasoline in gallons, CNG in gallon equivalents, battery electricity in MWh. Refused in part: no table of the warehouse holds the energy in a gallon of diesel, so the electricity's share of all the energy is not computed here; the gallons and MWh are given apart. Full reporters only, mostly the larger agencies.
 # ntd_transit_energy_annual: Retrieved: 20261024T023828Z (UTC) by warehouse/connectors/ntd_transit_energy.py; the file retrieved 2026-10-24T01:54:08Z
 # ntd_transit_energy_annual: Source: fta:ntd_fuel_energy Federal Transit Administration, 2022 - 2025 NTD Annual Data - Fuel and Energy (DOT DataHub 8ehq-7his), https://data.transportation.gov/d/8ehq-7his

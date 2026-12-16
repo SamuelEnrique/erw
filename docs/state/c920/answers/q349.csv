@@ -1,5 +1,5 @@
 # Chain 920, q349: How much do utilities spend helping homes use less electricity, for each home, and in which states most?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: EIA-861, energy efficiency programs, 2025: utilities' reported spending on homes' programs, customer incentives (rebates and the like) plus other costs, against the year's average home accounts (EIA-861M), dollars a home. Only utilities that report programs; state-run programs paid outside the utility are not in it.
 # eia861_energy_efficiency: Retrieved: 20261023T042716Z (UTC) by warehouse/connectors/eia861_efficiency.py (the zips as saved by earlier runs)
 # eia861_energy_efficiency: Source: eia:eia861:energy_efficiency U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Energy_Efficiency_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

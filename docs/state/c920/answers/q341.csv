@@ -1,5 +1,5 @@
 # Chain 920, q341: Does Hoover Dam make less electricity than it used to, now that Lake Mead is lower?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: Bureau of Reclamation: Hoover Dam's net generation, MWh, each calendar year 2014 to 2024 (the plant table runs from October 2013 to 2025-10), and January to October of each year; Lake Mead's pool elevation, feet above sea level, the mean of each year's days held. Hoover's power also follows the water released downstream, which is set by the river's rules, not by the lake alone.
 # usbr_hydropower_monthly: Retrieved: 20261023T162801Z (UTC) by warehouse/connectors/usbr_power.py; the workbook retrieved 2026-10-23T15:16:02Z, last modified 2025-11-12T17:25:40Z
 # usbr_hydropower_monthly: Source: usbr:power_plant_data U.S. Bureau of Reclamation, Power Resources Office, Reports and Data, https://www.usbr.gov/power/data/data.html

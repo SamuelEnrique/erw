@@ -139,20 +139,34 @@ def main():
 
     # ---------------- q343: earthquakes in the oil fields of Oklahoma and Texas
     T5 = "usgs_comcat_earthquakes_south_central"
-    eq = read(T5, usecols=["event_id", "event_date", "x_magnitude", "x_place_state"])
+    eq = read(T5, usecols=["event_id", "event_date", "x_magnitude", "x_place_state", "x_place", "x_longitude"])
     rows = []; spec = []
-    for st in ("Oklahoma", "Texas"):
+    SC = {"Oklahoma": "ok", "Texas": "te", "New Mexico": "nm"}
+    for st, c_ in SC.items():
         for r in eq[eq.x_place_state == st].itertuples():
             y = r.event_date[:4]
+            lab = f"{r.event_date[:10]}; {st}; {r.x_place}; lon {r.x_longitude}"
             if "2010" <= y <= "2025":
-                rows.append(row(T5, r.event_id, "earthquake", r.event_date, r.x_magnitude, f"{st[:2].lower()}{y}", f"{r.event_date[:10]}; {st}"))
+                rows.append(row(T5, r.event_id, "earthquake", r.event_date, r.x_magnitude, f"{c_}{y}", lab))
+            if y in ("2025", "2026") and r.event_date[5:10] < "10-23":
+                rows.append(row(T5, r.event_id, "earthquake", r.event_date, r.x_magnitude, f"{c_}ytd{y}", lab))
         for y in range(2010, 2026):
-            spec += [["count", f"{st[:2].lower()}_{y}", f"{st[:2].lower()}{y}"]]
+            spec += [["count", f"{c_}_{y}", f"{c_}{y}"]]
+        spec += [["count", f"{c_}_ytd_2025", f"{c_}ytd2025"], ["count", f"{c_}_ytd_2026", f"{c_}ytd2026"]]
     spec = [s_ for s_ in spec if any(x["role"] == s_[2] for x in rows)]
     f = answer("q343", "How many earthquakes shook the oil fields of Texas and Oklahoma in 2025, against 2010?", "", spec, rows, [T5],
-               "USGS ComCat, earthquakes of magnitude 2.5 and above whose place the catalog names in Oklahoma or Texas, each calendar year 2010 to 2025 (the value written is the magnitude). "
+               "USGS ComCat, earthquakes of magnitude 2.5 and above whose place the catalog names in Oklahoma, Texas or New Mexico, each calendar year 2010 to 2025 (the value written is the magnitude), "
+               "and 1 January to 22 October of 2025 and of 2026 (the catalog held ends on 23 October 2026). "
                "The catalog does not say which quakes come from the oil fields; the link to wastewater injection is the geologists', not this table's.")
     g = A["q343"]["figures"]
+    for c_ in ("ok", "te", "nm"):
+        g[f"{c_}_m3_by_year"] = {y: sum(1 for x in rows if x["role"] == f"{c_}{y}" and float(x["value"]) >= 3) for y in range(2010, 2026)}
+    g["te_2025_west_of_100w"] = sum(1 for x in rows if x["role"] == "te2025" and float(x["label"].split("lon ")[-1]) < -100)
+    pl = {}
+    for x in rows:
+        if x["role"] == "te2025":
+            k_ = x["label"].split("; ")[2].split(" of ")[-1].split(",")[0]; pl[k_] = pl.get(k_, 0) + 1
+    g["te_2025_places_top8"] = dict(sorted(pl.items(), key=lambda t: -t[1])[:8])
     for st in ("ok", "te"):
         c_ = {y: f.get(f"{st}_{y}", 0) for y in range(2010, 2026)}
         g[f"{st}_by_year"] = c_; g[f"{st}_peak_year"] = max(c_, key=c_.get)
@@ -243,7 +257,9 @@ def main():
 
     # ---------------- q348: homes on prices that change with the hour
     T9 = "eia861_dynamic_pricing"
-    dp = read(T9, usecols=["entity", "variable", "ts_utc", "value", "x_state", "x_tou_residential"])
+    KD = ["tou", "rtp", "vpp", "cpp", "cpr"]
+    dp = read(T9, usecols=["entity", "variable", "ts_utc", "value", "x_state"] + [f"x_{k}_residential" for k in KD])
+    dp = dp.assign(x_tou_residential=dp.x_tou_residential.fillna(""), kinds=dp[[f"x_{k}_residential" for k in KD]].fillna("").apply(lambda r_: "+".join(k for k in KD if r_[f"x_{k}_residential"] == "Y"), axis=1))
     dr = dp[dp.variable == "customers_enrolled_residential"].assign(y=lambda x: x.ts_utc.str[:4])
     rows = []; spec = []
     for y in ("2015", "2020", "2025"):
@@ -263,11 +279,32 @@ def main():
             if (s_, "RES", m_) in CUS:
                 r = CUS[(s_, "RES", m_)]; rows.append(row(T1, r.entity, "customers", r.ts_utc, r.value, f"sh_{s_}", m_))
         spec += [["sum", f"en_{s_}", f"st2025_{s_}"], ["mean", f"hm_{s_}", f"sh_{s_}"], ["share", f"sh_{s_}", f"en_{s_}", f"hm_{s_}"]]
+    # after round Y18: a price that changes (time of use, real-time, variable peak, critical peak) apart from rebate-only programs, each year and each state
+    PCH = lambda k_: any(x_ in k_ for x_ in ("tou", "rtp", "vpp", "cpp"))
+    for y in range(2015, 2026):
+        for r in dr[dr.y == str(y)].itertuples():
+            if PCH(r.kinds):
+                rows.append(row(T9, r.entity, "customers_enrolled_residential", r.ts_utc, r.value, f"pc{y}", f"{r.x_state}; {r.kinds}"))
+            elif r.kinds == "cpr":
+                rows.append(row(T9, r.entity, "customers_enrolled_residential", r.ts_utc, r.value, f"rb{y}", f"{r.x_state}; {r.kinds}"))
+            if y == 2025 and PCH(r.kinds) and r.x_state in STATES:
+                rows.append(row(T9, r.entity, "customers_enrolled_residential", r.ts_utc, r.value, f"pcs_{r.x_state}", r.kinds))
+        for m_ in mm12(y):
+            r = CUS[("US", "RES", m_)]; rows.append(row(T1, r.entity, "customers", r.ts_utc, r.value, f"hy{y}", m_))
+        spec += [["sum", f"pc_{y}", f"pc{y}"], ["sum", f"rb_{y}", f"rb{y}"], ["mean", f"hy_{y}", f"hy{y}"], ["share", f"pcshare_{y}", f"pc_{y}", f"hy_{y}"]]
+    for s_ in stn:
+        if any(x["role"] == f"pcs_{s_}" for x in rows):
+            spec += [["sum", f"pcen_{s_}", f"pcs_{s_}"], ["share", f"pcsh_{s_}", f"pcen_{s_}", f"hm_{s_}"]]
     f = answer("q348", "How many American homes pay a different price for electricity at different hours of the day?", "", spec, rows, [T9, T1],
                "EIA-861, dynamic pricing programs: residential customers enrolled, each utility by state, 2015, 2020 and 2025, against the year's average home accounts (EIA-861M). Dynamic pricing "
                "here is any of EIA's kinds: time of use, real-time pricing, variable peak pricing, critical peak pricing and its rebates; a utility reports enrolment, not which kind each home is on, "
                "and a home in two programs may be counted twice.")
     g = A["q348"]["figures"]
+    pcs = {s_: f.get(f"pcsh_{s_}", 0.0) for s_ in stn}
+    rkp = sorted(pcs, key=lambda s_: -pcs[s_])
+    g.update({"pc_rank": ",".join(rkp), "pc_top6": {s_: pcs[s_] for s_ in rkp[:6]}, "pc_state_share_2025": pcs, "pc_n_states_over_25": sum(1 for v in pcs.values() if v > 25),
+              "pc_by_year": {y: f[f"pc_{y}"] for y in range(2015, 2026)}, "pc_share_by_year": {y: f[f"pcshare_{y}"] for y in range(2015, 2026)},
+              "rebate_only_by_year": {y: f.get(f"rb_{y}", 0.0) for y in range(2015, 2026)}, "md_de_pc_share": {s_: pcs[s_] for s_ in ("MD", "DE")}})
     shs = {s_: f[f"sh_{s_}"] for s_ in stn}
     rk = sorted(shs, key=lambda s_: -shs[s_])
     g.update({"rank": ",".join(rk), "top5": {s_: shs[s_] for s_ in rk[:5]}, "n_states_with": sum(1 for v in shs.values() if v > 0), "n_states_over_25": sum(1 for v in shs.values() if v > 25)})
@@ -462,7 +499,8 @@ def main():
             c_ = x["role"][4:]; fc_ = [z["value"] for z in rows if z["role"] == f"ofc_{c_}"][0]
             osh[c_] = x["value"] / fc_ * 100
     rk = sorted(osh, key=lambda c_: -osh[c_])
-    g.update({"other_countries_share": {c_: osh[c_] for c_ in rk}, "next_country": rk[0] if rk else "", "n_other": len(rk)})
+    g.update({"other_countries_share": {c_: osh[c_] for c_ in rk}, "next_country": rk[0] if rk else "", "n_other": len(rk),
+              "n_reporting_2024": int((dc.ts_utc.str.startswith(y1i)).sum()), "n_reporting_by_year": {y_: int((dc.ts_utc.str[:4] == y_).sum()) for y_ in yi}})
     A["q356"]["sentence"] = (f"About a fifth of all of it: in {y1i} Ireland's data centres used {f[f'dc_{y1i}'] / 1e6:.2f} million MWh, {f[f'dc_share_{y1i}']:.1f}% of the electricity the country used and "
                              f"{f[f'dc_vs_homes_{y1i}']:.0f}% as much as all its homes ({f[f'homes_{y1i}'] / 1e6:.2f} million). That is {f['dc_growth']:+.0f}% on {y0} ({f[f'dc_share_{y0}']:.1f}% then). "
                              f"The next country of the {len(rk)} others held: {rk[0]} at {osh[rk[0]]:.1f}%.")

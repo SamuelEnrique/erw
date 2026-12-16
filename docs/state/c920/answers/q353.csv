@@ -1,5 +1,5 @@
 # Chain 920, q353: How many coal mines are still working in the US, against 2008?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: MSHA, quarterly mine employment and production: coal mines that reported any coal produced in a calendar year, 2010 to 2025 (the table begins in 2010, so 2008 is not held: 2010 stands for it), and their tons. The newest quarters grow as operators report.
 # msha_coal_production_quarterly: Retrieved: 20261023T193441Z (UTC) by warehouse/connectors/msha_mines.py
 # msha_coal_production_quarterly: Source: msha:open_government_data Mine Safety and Health Administration (MSHA), U.S. Department of Labor, Open Government Data, https://arlweb.msha.gov/OpenGovernmentData/OGIMSHA.asp

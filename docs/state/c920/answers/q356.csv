@@ -1,5 +1,5 @@
 # Chain 920, q356: How much of Ireland's electricity do data centres use, against its homes?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: Eurostat: data centres' electricity consumption (isoc_env_ict_nrg) and the electricity balance (nrg_cb_e), Ireland, 2020 to 2024, MWh. Share of final consumption. Eurostat counts data centres by their industry code; a centre inside another firm may be counted with that firm.
 # eurostat_data_centre_electricity_annual: Retrieved: 20261026T032717Z (UTC) by warehouse/connectors/eurostat_data_centres.py; the file retrieved 2026-10-26T03:25:03Z
 # eurostat_data_centre_electricity_annual: Source: eurostat:isoc_env_ict_nrg Eurostat, Data centres' electricity consumption (isoc_env_ict_nrg), https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table

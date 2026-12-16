@@ -1,5 +1,5 @@
 # Chain 920, q346: How many American homes still heat with wood?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: EIA, 2020 Residential Energy Consumption Survey (RECS), table CE4.1: housing units by main heating fuel, 2020, a survey estimate. Main fuel only: homes with a stove beside a furnace are counted under the furnace's fuel. 2020 is the newest survey held.
 # eia_recs_households: Retrieved: 20261023T192740Z (UTC) by warehouse/connectors/eia_buildings.py; the latest file retrieved 2026-10-23T18:37:30Z
 # eia_recs_households: Source: eia:recs_2020 U.S. Energy Information Administration, 2020 Residential Energy Consumption Survey (RECS), https://www.eia.gov/consumption/residential/data/2020/

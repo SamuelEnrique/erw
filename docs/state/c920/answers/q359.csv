@@ -1,5 +1,5 @@
 # Chain 920, q359: In which state does each person buy the most gasoline in a year, and the least?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: FHWA monthly motor fuel: gallons of gasoline each state reports taxed, 2025, over the Census Bureau's population estimate of 1 July 2025 (its counties summed). Taxed where sold: travellers and trucks passing through count in the state where they fill up. States with every month of the year reported only.
 # fhwa_motor_fuel_monthly: Retrieved: 20261023T194440Z (UTC) by warehouse/connectors/fhwa_motor_fuel.py
 # fhwa_motor_fuel_monthly: Source: fhwa:monthly_motor_fuel FHWA, Monthly Motor Fuel Report source data, DOT DataHub, https://data.transportation.gov/stories/s/nrec-wf7k

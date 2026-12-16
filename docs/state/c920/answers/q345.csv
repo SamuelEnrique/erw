@@ -1,5 +1,5 @@
 # Chain 920, q345: How much more CO2 is in the air this December than in the year I was born, 1990?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: Scripps CO2 Program, Mauna Loa, Hawaii: the monthly mean of CO2 in dry air, ppm. December 2026 is not yet held: the newest month is 2026-09, set against the same month of 1990 and 1959. The rise of a decade is the mean of its yearly changes, from full years. One station; the global mean differs by about a part per million.
 # scripps_co2_mlo_monthly: Retrieved: 20261023T234211Z (UTC) by warehouse/connectors/scripps_co2_mlo.py; the file retrieved 2026-10-23T23:40:15Z; the file says: baseline data through 20-Oct-2026 from archive dated 21-Oct-2026 14:16:02
 # scripps_co2_mlo_monthly: Source: scripps:co2_mlo_monthly Scripps CO2 Program, monthly_in_situ_co2_mlo.csv, https://keelinglabsites.ucsd.edu/websitedataco2/monthly_in_situ_co2_mlo.csv (linked from https://scrippsco2.ucsd.edu/data/primary-mauna-loa-co2-record/)

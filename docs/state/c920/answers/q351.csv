@@ -1,5 +1,5 @@
 # Chain 920, q351: How much of the uranium America's reactors burn comes from American mines?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: EIA, Uranium Marketing Annual Report: uranium (U3O8 equivalent, pounds) bought by the owners and operators of US reactors, by origin, 2003 to 2025. Bought, not loaded into reactors that year; a year EIA withholds has no row.
 # eia_uranium_marketing_annual: Retrieved: 20261023T070136Z (UTC) by warehouse/connectors/eia_uranium_marketing.py
 # eia_uranium_marketing_annual: Source: eia:uranium_marketing_annual U.S. Energy Information Administration, Uranium Marketing Annual Report (Form EIA-858), tables S1a to S3b, https://www.eia.gov/uranium/marketing/

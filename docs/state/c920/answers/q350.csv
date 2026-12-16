@@ -1,5 +1,5 @@
 # Chain 920, q350: Where are the most new homes being built, and is that where homes' electricity use grows most?
-# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:10:56Z
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
 # Careful: Census Bureau, building permits: new housing units authorized 2016 to 2025, every structure type, by state, set against the state's average home electricity accounts of 2015 (EIA-861M); and homes' electricity sales, 2025 against 2015. A permit is not a home finished; weather and rooftop panels move the sales too.
 # census_bps_state_annual: Retrieved: 20261024T002021Z (UTC) by warehouse/connectors/census_bps.py; the latest file retrieved 2026-10-23T23:55:56Z
 # census_bps_state_annual: Source: census:bps_state_annual U.S. Census Bureau, Building Permits Survey, annual state files, https://www2.census.gov/econ/bps/State/
