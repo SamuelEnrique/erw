@@ -1,4 +1,4 @@
-# Round Y16: nine readers on Part R's candidates (chain 920, session 25001, 16 December 2026, about 03:15 UTC)
+# Round Y16: nine readers on Part R's candidates (chain 920, session 25001, 16 December 2026, about 03:10 UTC)
 
 **Setup.**
 - The round was registered in `preregistered_y16.md` before any reader answered. The batch is `batch16.md`.
