@@ -273,6 +273,17 @@ def q872():
                 put("q872", f"{mk}_{st}_{y}", v[(mk, st, y)])
             put("q872", f"{mk}_{st}_years", len(ys)); put("q872", f"{mk}_{st}_rank_2026", sorted(ys, key=lambda y: -v[(mk, st, y)]).index("2026") + 1)
             put("q872", f"{mk}_{st}_top_year", max(ys, key=lambda y: (v[(mk, st, y)], y)))
+    # round Y44: the day-ahead total's parts, ERCOT's Octobers (energy, ancillary services), and the days held
+    w = {}
+    for r in rows("battery_stack_monthly"):
+        if r["entity"] == "ercot:HB_HUBAVG" and r["ts_utc"][5:7] == "10" and r["value"] != "" and r["variable"] in (
+                "dayahead_4h_revenue_energy_usd_per_mw", "dayahead_4h_revenue_ancillary_usd_per_mw", "dayahead_4h_days_held"):
+            w[(r["variable"].split("_4h_")[1], r["ts_utc"][:4])] = float(r["value"])
+    for (k, y), x in sorted(w.items()):
+        put("q872", f"ercot_dayahead_{k.replace('revenue_', '').replace('_usd_per_mw', '')}_{y}", x)
+    oc = {y: v[("ercot", "dayahead", y)] for y in {y for m_, s_, y in v if m_ == "ercot" and s_ == "dayahead"}}
+    put("q872", "ercot_dayahead_median_2018_2025", statistics.median(oc[y] for y in oc if "2018" <= y <= "2025"))
+    put("q872", "ercot_dayahead_min_2018_2023", min(oc[y] for y in oc if "2018" <= y <= "2023"))
 
 
 def q873():
@@ -370,11 +381,14 @@ def q878():
             c = 0.0
         if y in ("2025", "2026", "2027", "2028"):
             v[y] += c; n[y] += 1
+            v[y + "_" + r["status"].replace(" ", "_")] += c   # round Y44: capacity by EIA's status
             if "LNG" in r["x_demand_served"]:
                 v[y + "_lng"] += c
     for y in ("2025", "2026", "2027", "2028"):
         put("q878", f"capacity_mmcfd_{y}", v[y]); put("q878", f"projects_{y}", n[y]); put("q878", f"lng_mmcfd_{y}", v[y + "_lng"])
     put("q878", "change_pct_2027", pct(v["2027"], v["2026"]))
+    for k in sorted(k for k in v if k[:4] in ("2026", "2027") and k[5:] and k[5:] != "lng"):
+        put("q878", f"capacity_mmcfd_{k}", v[k])
 
 
 def q879():
