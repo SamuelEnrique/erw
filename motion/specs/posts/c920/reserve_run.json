@@ -79,7 +79,7 @@
  ],
  "endAt": {
   "px": 0.97,
-  "py": 0.35
+  "py": 0.2
  },
  "shapes": {
   "ig": {
@@ -111,9 +111,9 @@
    "text": [
     "2023: $24.50"
    ],
-   "dx": 0,
-   "dy": -60,
-   "anchor": "center",
+   "dx": 40,
+   "dy": -10,
+   "anchor": "left",
    "tone": "ink",
    "mended": true,
    "series": 0
@@ -123,9 +123,9 @@
    "text": [
     "2024: $6.40"
    ],
-   "dx": 0,
-   "dy": -150,
-   "anchor": "center",
+   "dx": 30,
+   "dy": -90,
+   "anchor": "left",
    "tone": "ink",
    "mended": true,
    "series": 0
@@ -136,8 +136,20 @@
     "2025: $2.79"
    ],
    "dx": 0,
-   "dy": -110,
+   "dy": -70,
    "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 0,
+   "text": [
+    "2022: $19.85"
+   ],
+   "dx": 20,
+   "dy": -60,
+   "anchor": "left",
    "tone": "ink",
    "mended": true,
    "series": 0
