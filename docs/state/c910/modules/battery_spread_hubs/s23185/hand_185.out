@@ -1,0 +1,2 @@
+2025-08 days 31 {'HB_NORTH': np.float64(81.0768), 'HB_HOUSTON': np.float64(76.3894), 'HB_SOUTH': np.float64(72.1274), 'HB_WEST': np.float64(85.8445)}
+2025-02 days 28 {'HB_NORTH': np.float64(73.9125), 'HB_HOUSTON': np.float64(62.8346), 'HB_SOUTH': np.float64(55.8496), 'HB_WEST': np.float64(80.6171)}
