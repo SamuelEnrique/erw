@@ -1,0 +1,1951 @@
+{
+ "built": "2026-12-16T13:03:07Z",
+ "tables": {
+  "eia930_subba_demand_hourly_2025": [
+   "# Retrieved: 20261022T015855Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 723617 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "region_weather_hourly": [
+   "# Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py",
+   "# Source: erw:region_weather_hourly the ERW's weighted means of noaa_region_station_hourly_<year>, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md",
+   "# File holds 879553 rows, one snapshot; the previous file held 825005 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "caiso_reliability_daily": [
+   "# Retrieved: 20261215T174605Z (UTC) by warehouse/derived/caiso_reliability.py",
+   "# Source: erw:caiso_reliability ERW derived table, California reliability method (docs/methods/california_reliability.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/california_reliability.md",
+   "# File holds 20986 rows, 1998-05-30T00:00:00Z to 2026-12-13T00:00:00Z. This run wrote 20986 rows: 20986 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "grid_stress_yearly": [
+   "# Retrieved: 20261006T095058Z (UTC) by warehouse/derived/mix_stress.py",
+   "# Source: erw:grid_stress EIA Form EIA-930 hourly demand and net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx), read by this run from warehouse/raw/eia930_emissions/20261004T021545Z/20261004T021550.248664Z_00002_CISO.xlsx; warehouse/raw/eia930_emissions/20261004T021545Z/20261004T021615.318504Z_00004_ERCO.xlsx; warehouse/ra",
+   "# File holds 2394 rows, 2019-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 2394 rows: 2394 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "storage_capacity": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T154734Z (UTC) by warehouse/derived/storage_capacity.py",
+   "# Source: erw:storage_capacity ERW derived table, storage method (docs/methods/storage.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage.md",
+   "# File holds 1658 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "storage_daily_cycle": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T153229Z (UTC) by warehouse/derived/storage_daily_cycle.py",
+   "# Source: erw:storage_daily_cycle ERW derived table, storage method (docs/methods/storage.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage.md",
+   "# Source: erw:storage_daily_cycle_caiso the CAISO rows (ba ciso, entity caiso:ISO), from CAISO's Today's Outlook Total batteries, 5-minute values averaged to hours, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage.md#caiso",
+   "# File holds 15813 rows, rewritten whole by this run."
+  ],
+  "ercot_zone_prices_history": [
+   "# Retrieved: 20261215T143026Z (UTC) by warehouse/connectors/ercot_zone_prices.py --write, from the workbooks its --pull saved; each row's retrieved_at is the time its own workbook was downloaded and vintage the time ERCOT published it",
+   "# Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER",
+   "# Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER",
+   "# File holds 2513664 rows, 2015-01-01T06:00:00Z to 2026-12-13T05:45:00Z. This run wrote 199296 rows: 0 new, 199296 replacing earlier rows with the same (entity, variable, ts_utc); 2314368 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_peak_premium_monthly": [
+   "# Retrieved: 20261215T175752Z (UTC) by warehouse/derived/ercot_peak_premium.py",
+   "# Source: erw:ercot_peak_premium ERW derived metrics, ERCOT peak premium method (docs/methods/ercot_peak_premium.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_peak_premium.md",
+   "# File holds 31092 rows, 2015-01-01T00:00:00Z to 2026-12-01T00:00:00Z. This run wrote 31092 rows: 0 new, 31092 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_wind_solar_hsl_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261130T162924Z-github (2026-11-30T16:29:24Z); that run's own header of the table follows",
+   "# Source: erw:ercot_wind_solar_hsl_monthly ERW derived table (warehouse/connectors/ercot_wind_solar_history.py), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md",
+   "# Retrieved: 20261130T151454Z (UTC) by warehouse/connectors/ercot_wind_solar_history.py --write, from the files --pull saved",
+   "# File holds 90 rows, 2026-10-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 90 rows: 90 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "caiso_dam_cleared_energy": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261212T160432Z (UTC) by warehouse/connectors/caiso_dam_cleared.py",
+   "# Source: caiso:ENE_SLRS California ISO (CAISO), OASIS ENE_SLRS, Market Schedules, day-ahead market, ISO totals, https://oasis.caiso.com/mrioasis/logon.do",
+   "# File holds 11240 rows, 2025-09-01T00:00:00Z to 2026-12-13T07:00:00Z. This run wrote 1016 rows: 0 new, 1016 replacing earlier rows with the same (entity, variable, ts_utc); 10224 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "cec_total_system_generation_annual": [
+   "# Retrieved: 20261023T230010Z (UTC) by warehouse/connectors/cec_total_system.py; the workbook retrieved 2026-10-23T21:44:27Z",
+   "# Source: cec:total_system_electric_generation California Energy Commission, Energy Almanac, Total System Electric Generation, https://www.energy.ca.gov/media/7311",
+   "# File holds 795 rows, one snapshot; the previous file held 795 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "price_congestion_monthly": [
+   "# Retrieved: 20261216T030107Z (UTC) by warehouse/derived/congestion_page.py",
+   "# Source: erw:price_congestion_monthly ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_congestion.md",
+   "# File holds 3857 rows, 2014-03-01T00:00:00Z to 2026-12-01T00:00:00Z (caiso_dam: 2009 rows, 2023-08-01T00:00:00Z to 2026-12-01T00:00:00Z, 7 entities; spp_dam: 1848 rows, 2014-03-01T00:00:00Z to 2026-12-01T00:00:00Z, 2 entities). This run wrote 3857 rows: 0 new, 3857 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and r"
+  ],
+  "interchange_pair_daily": [
+   "# Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py",
+   "# Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md",
+   "# File holds 557821 rows, one build; rebuilt whole by each run."
+  ],
+  "eia861_utility_data": [
+   "# Retrieved: 20261023T030550Z (UTC) by warehouse/connectors/eia861_utility_data.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:utility_data U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Utility_Data_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 22716 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "spp_dam_cleared_energy": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261212T160512Z (UTC) by warehouse/connectors/spp_dam_cleared.py",
+   "# Source: spp:DA-MC:cleared Southwest Power Pool (SPP), Marketplace portal, Market Clearing, day-ahead files (DA-MC), cleared demand, https://portal.spp.org/pages/market-clearing",
+   "# File holds 17378 rows, 2025-09-01T05:00:00Z to 2026-12-13T05:00:00Z. This run wrote 720 rows: 0 new, 720 replacing earlier rows with the same (entity, variable, ts_utc); 16658 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_refinery_utilization_monthly": [
+   "# Retrieved: 20261024T074655Z (UTC) by warehouse/connectors/eia_refinery_utilization.py; 0 requests of 12",
+   "# Source: eia:petroleum/pnp/unc U.S. Energy Information Administration, Petroleum Supply Monthly, refinery utilization and capacity (API v2, route petroleum/pnp/unc), https://api.eia.gov/v2/petroleum/pnp/unc/",
+   "# File holds 36672 rows, one snapshot; the previous file held 36672 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia930_demand_growth": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261203T165327Z-github (2026-12-03T16:53:27Z); that run's own header of the table follows",
+   "# Retrieved: 20261203T163926Z (UTC) by warehouse/derived/demand_growth.py",
+   "# Source: erw:demand_growth from EIA Form EIA-930 (Hourly Electric Grid Monitor), hourly demand by balancing authority and for the Lower 48, the per-area workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx); read by this run from warehouse/raw/eia930_emissions/20261203T145305Z/20261203T145335.273310Z_00004_ERCO.xlsx; warehouse/raw/eia930_emissions/20261203T145305Z/2026",
+   "# File holds 24147 rows, 2019-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 24147 rows: 24147 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "generation_mix_hourly_profile": [
+   "# Retrieved: 20261215T050636Z (UTC) by warehouse/derived/mix_profile.py",
+   "# Source: erw:generation_mix_hourly EIA Form EIA-930 hourly net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx); California from 2025-12-16T08:00:00Z is CAISO's own supply by fuel (caiso_fuel_supply; source erw:generation_mix_hourly_caiso), the warehouse's one join (docs/methods/eia930_caiso_break.md); read by this run from ",
+   "# File holds 169386 rows, 2019-01-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 169386 rows: 169386 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "sne_panama_electricity_annual": [
+   "# Retrieved: 20261024T114845Z (UTC) by warehouse/connectors/sne_panama.py; the workbook retrieved 2026-10-24T10:11:29Z",
+   "# Source: sne:estadisticas_electricidad Secretaria Nacional de Energia, Panama, Generacion Historica Electrica (Serie 1970-2021), sheets C-GE-8 GenBruXTCen&PSis,80-21 and C-GE-14 ProdNet,DemMax,FactCar, listed at https://www.energia.gob.pa/datos-y-estadisticas/",
+   "# File holds 569 rows, 1970-01-01T00:00:00Z to 2021-01-01T00:00:00Z. This run wrote 569 rows: 0 new, 569 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "desnz_uk_mpp_capacity_countries_annual": [
+   "# Retrieved: 20261025T210025Z (UTC) by warehouse/connectors/desnz_dukes_mpp_countries.py; the workbook retrieved 2026-10-25T20:58:43Z; last modified 2026-07-29T17:19:45Z",
+   "# Source: desnz:dukes_5_8_mpp_capacity_countries Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.8, Major power producers plant capacity, England and Wales, Scotland, and Northern Ireland",
+   "# File holds 1539 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q661",
+   "question": "How much less electricity did New York City use on Christmas Day 2025 than on an ordinary December weekday?",
+   "status": "answered",
+   "sentence": "New York City used 14% less electricity on Christmas Day 2025 than on an ordinary December weekday: 122.8 GWh against 143.2 GWh, the least of any whole day that December (the next lowest, Sunday 7 December, used 126.9 GWh).",
+   "figures": {
+    "xmas_mwh": 122794.0,
+    "xmas_hours": 24,
+    "weekday_sum_mwh": 2148026.0,
+    "weekdays_n": 15,
+    "weekday_mean_mwh": 143201.73333333334,
+    "xmas_pct_below_weekday": 14.251037929708488,
+    "lowest_other_whole_day": "2025-12-07",
+    "lowest_other_whole_day_mwh": 126931.0
+   },
+   "spec": [
+    [
+     "sum",
+     "xmas_mwh",
+     "x"
+    ],
+    [
+     "count",
+     "xmas_hours",
+     "x"
+    ],
+    [
+     "sum",
+     "weekday_sum_mwh",
+     "wk"
+    ]
+   ],
+   "tables": [
+    "eia930_subba_demand_hourly_2025"
+   ],
+   "careful": "EIA-930's hourly demand of NYISO's zone J (New York City), each hour's mean MW, summed over Eastern days. Ordinary weekdays: Monday to Friday, 1 to 19 December 2025, before the holiday week (15 days). Weather is not taken out: the table holds none.",
+   "note": ""
+  },
+  {
+   "id": "q662",
+   "question": "How cold was the coldest hour of last winter in Texas, against the storm of February 2021?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table writes Texas's temperature only for hours every station reported, and it holds 514 of February 2021's 672 hours and 1,301 of last winter's 2,160: the coldest hours may be among those missing, so neither coldest hour can be said.",
+   "figures": {
+    "hours_held_feb2021": 514,
+    "hours_held_winter2526": 1301,
+    "hours_in_feb2021": 672,
+    "hours_in_winter2526": 2160
+   },
+   "spec": [
+    [
+     "count",
+     "hours_held_feb2021",
+     "feb21"
+    ],
+    [
+     "count",
+     "hours_held_winter2526",
+     "w2526"
+    ]
+   ],
+   "tables": [
+    "region_weather_hourly"
+   ],
+   "careful": "Refused as asked: the ERW writes the Texas region's temperature only for an hour every one of its 21 stations holds.",
+   "note": ""
+  },
+  {
+   "id": "q663",
+   "question": "How tight was California's grid on its tightest day of 2026, against 2022?",
+   "status": "answered",
+   "sentence": "California's grid met nearly as much demand on its busiest day of 2026 as in the heat wave of 2022, 49,959 MW on 9 September against 51,104 MW on 6 September 2022 (2.2% less), but CAISO issued no energy emergency in 2026 (only 6 restricted-maintenance notices), against eleven energy emergency alerts in 2022 (stages 1 to 3), one of them stage 3.",
+   "figures": {
+    "peak_mw_2022": 51104.0,
+    "peak_day_2022": "2022-09-06",
+    "peak_mw_2023": 44007.0,
+    "peak_day_2023": "2023-08-16",
+    "peak_mw_2024": 47571.0,
+    "peak_day_2024": "2024-09-05",
+    "peak_mw_2025": 43860.0,
+    "peak_day_2025": "2025-08-21",
+    "peak_mw_2026": 49959.0,
+    "peak_day_2026": "2026-09-09",
+    "peak_2026_pct_below_2022": 2.2405291170945474,
+    "peak_newest_day": "2026-12-13",
+    "notices_2022": "eea1=6,eea2=4,eea3=1,eea_watch=9,flex_alert=11,rmo=16,transmission_emergency=13",
+    "notices_2026": "rmo=6",
+    "battery_share_pct_peak_day_2026": 5.0538,
+    "battery_mw_peak_day_2026": 2524.8333
+   },
+   "spec": [
+    [
+     "max",
+     "peak_mw_2022",
+     "p2022"
+    ],
+    [
+     "argmax",
+     "peak_day_2022",
+     "p2022"
+    ],
+    [
+     "max",
+     "peak_mw_2023",
+     "p2023"
+    ],
+    [
+     "argmax",
+     "peak_day_2023",
+     "p2023"
+    ],
+    [
+     "max",
+     "peak_mw_2024",
+     "p2024"
+    ],
+    [
+     "argmax",
+     "peak_day_2024",
+     "p2024"
+    ],
+    [
+     "max",
+     "peak_mw_2025",
+     "p2025"
+    ],
+    [
+     "argmax",
+     "peak_day_2025",
+     "p2025"
+    ],
+    [
+     "max",
+     "peak_mw_2026",
+     "p2026"
+    ],
+    [
+     "argmax",
+     "peak_day_2026",
+     "p2026"
+    ]
+   ],
+   "tables": [
+    "caiso_reliability_daily"
+   ],
+   "careful": "EIA-930's hourly demand of the CAISO balancing area, the day's highest hour (the ERW's California reliability table); CAISO's notices as the table counts them, one a day a kind; the batteries' share of the evening peak from CAISO's own five-minute figures (from August 2025).",
+   "note": ""
+  },
+  {
+   "id": "q664",
+   "question": "Was 2026 a harder year for America's grids than 2025?",
+   "status": "answered",
+   "sentence": "Yes, by its peaks: four of the six grids held set a higher peak in 2026 (to October) than in all of 2025, Texas's by 9%; and for the first time held, California's wind and solar made more than its grid's whole demand in an hour: 110% of it, at 11 am on 7 March 2026; in every year from 2019 demand had stayed above them, by at least 556 MW (2024).",
+   "figures": {
+    "caiso_evening_ramp_3h_max_mw_2025": 20679.0,
+    "caiso_evening_ramp_3h_max_mw_2026": 23496.75,
+    "caiso_months_held_2025": 12.0,
+    "caiso_months_held_2026": 10.0,
+    "caiso_peak_demand_mw_2025": 43860.0,
+    "caiso_peak_demand_mw_2026": 49959.0,
+    "ercot_evening_ramp_3h_max_mw_2026": 32531.0,
+    "ercot_evening_ramp_3h_max_mw_2025": 27450.0,
+    "ercot_months_held_2025": 12.0,
+    "ercot_months_held_2026": 10.0,
+    "ercot_peak_demand_mw_2025": 83597.0,
+    "ercot_peak_demand_mw_2026": 91075.0,
+    "isone_evening_ramp_3h_max_mw_2026": 5657.0,
+    "isone_evening_ramp_3h_max_mw_2025": 5909.0,
+    "isone_months_held_2026": 10.0,
+    "isone_months_held_2025": 12.0,
+    "isone_peak_demand_mw_2025": 25898.0,
+    "isone_peak_demand_mw_2026": 25289.0,
+    "miso_evening_ramp_3h_max_mw_2025": 24339.0,
+    "miso_evening_ramp_3h_max_mw_2026": 25272.0,
+    "miso_months_held_2025": 12.0,
+    "miso_months_held_2026": 10.0,
+    "miso_peak_demand_mw_2026": 121514.0,
+    "miso_peak_demand_mw_2025": 120343.0,
+    "nyiso_evening_ramp_3h_max_mw_2026": 4693.0,
+    "nyiso_evening_ramp_3h_max_mw_2025": 4071.0,
+    "nyiso_months_held_2025": 12.0,
+    "nyiso_months_held_2026": 10.0,
+    "nyiso_peak_demand_mw_2025": 31857.0,
+    "nyiso_peak_demand_mw_2026": 31097.0,
+    "pjm_evening_ramp_3h_max_mw_2025": 21681.0,
+    "pjm_evening_ramp_3h_max_mw_2026": 23524.0,
+    "pjm_months_held_2026": 10.0,
+    "pjm_months_held_2025": 12.0,
+    "pjm_peak_demand_mw_2026": 162648.0,
+    "pjm_peak_demand_mw_2025": 160560.0,
+    "spp_evening_ramp_3h_max_mw_2025": 10933.0,
+    "spp_months_held_2025": 12.0,
+    "spp_peak_demand_mw_2025": 54411.0,
+    "caiso_net_load_min_mw_2022": 1938.0,
+    "caiso_net_load_min_mw_2020": 4623.333,
+    "caiso_net_load_min_mw_2021": 3021.0,
+    "caiso_net_load_min_mw_2025": 1379.0,
+    "caiso_net_load_min_mw_2026": -1341.5,
+    "caiso_net_load_min_mw_2019": 5249.0,
+    "caiso_net_load_min_mw_2024": 556.0,
+    "caiso_net_load_min_mw_2023": 1658.0,
+    "nl_min_year": "2026",
+    "caiso_ws_share_at_min_2026": 110.407,
+    "grids_without_2026": "spp",
+    "grids_peak_up": "caiso,ercot,miso,pjm",
+    "caiso_first_year_below_zero": "2026",
+    "caiso_first_year_held": "2019",
+    "caiso_net_load_min_at_2026": "2026-03-07T19:00:00Z"
+   },
+   "spec": [
+    [
+     "val",
+     "caiso_evening_ramp_3h_max_mw_2025",
+     "caiso_evening_ramp_3h_max_mw_2025"
+    ],
+    [
+     "val",
+     "caiso_evening_ramp_3h_max_mw_2026",
+     "caiso_evening_ramp_3h_max_mw_2026"
+    ],
+    [
+     "val",
+     "caiso_months_held_2025",
+     "caiso_months_held_2025"
+    ],
+    [
+     "val",
+     "caiso_months_held_2026",
+     "caiso_months_held_2026"
+    ],
+    [
+     "val",
+     "caiso_peak_demand_mw_2025",
+     "caiso_peak_demand_mw_2025"
+    ],
+    [
+     "val",
+     "caiso_peak_demand_mw_2026",
+     "caiso_peak_demand_mw_2026"
+    ],
+    [
+     "val",
+     "ercot_evening_ramp_3h_max_mw_2026",
+     "ercot_evening_ramp_3h_max_mw_2026"
+    ],
+    [
+     "val",
+     "ercot_evening_ramp_3h_max_mw_2025",
+     "ercot_evening_ramp_3h_max_mw_2025"
+    ],
+    [
+     "val",
+     "ercot_months_held_2025",
+     "ercot_months_held_2025"
+    ],
+    [
+     "val",
+     "ercot_months_held_2026",
+     "ercot_months_held_2026"
+    ],
+    [
+     "val",
+     "ercot_peak_demand_mw_2025",
+     "ercot_peak_demand_mw_2025"
+    ],
+    [
+     "val",
+     "ercot_peak_demand_mw_2026",
+     "ercot_peak_demand_mw_2026"
+    ],
+    [
+     "val",
+     "isone_evening_ramp_3h_max_mw_2026",
+     "isone_evening_ramp_3h_max_mw_2026"
+    ],
+    [
+     "val",
+     "isone_evening_ramp_3h_max_mw_2025",
+     "isone_evening_ramp_3h_max_mw_2025"
+    ],
+    [
+     "val",
+     "isone_months_held_2026",
+     "isone_months_held_2026"
+    ],
+    [
+     "val",
+     "isone_months_held_2025",
+     "isone_months_held_2025"
+    ],
+    [
+     "val",
+     "isone_peak_demand_mw_2025",
+     "isone_peak_demand_mw_2025"
+    ],
+    [
+     "val",
+     "isone_peak_demand_mw_2026",
+     "isone_peak_demand_mw_2026"
+    ],
+    [
+     "val",
+     "miso_evening_ramp_3h_max_mw_2025",
+     "miso_evening_ramp_3h_max_mw_2025"
+    ],
+    [
+     "val",
+     "miso_evening_ramp_3h_max_mw_2026",
+     "miso_evening_ramp_3h_max_mw_2026"
+    ],
+    [
+     "val",
+     "miso_months_held_2025",
+     "miso_months_held_2025"
+    ],
+    [
+     "val",
+     "miso_months_held_2026",
+     "miso_months_held_2026"
+    ],
+    [
+     "val",
+     "miso_peak_demand_mw_2026",
+     "miso_peak_demand_mw_2026"
+    ],
+    [
+     "val",
+     "miso_peak_demand_mw_2025",
+     "miso_peak_demand_mw_2025"
+    ],
+    [
+     "val",
+     "nyiso_evening_ramp_3h_max_mw_2026",
+     "nyiso_evening_ramp_3h_max_mw_2026"
+    ],
+    [
+     "val",
+     "nyiso_evening_ramp_3h_max_mw_2025",
+     "nyiso_evening_ramp_3h_max_mw_2025"
+    ],
+    [
+     "val",
+     "nyiso_months_held_2025",
+     "nyiso_months_held_2025"
+    ],
+    [
+     "val",
+     "nyiso_months_held_2026",
+     "nyiso_months_held_2026"
+    ],
+    [
+     "val",
+     "nyiso_peak_demand_mw_2025",
+     "nyiso_peak_demand_mw_2025"
+    ],
+    [
+     "val",
+     "nyiso_peak_demand_mw_2026",
+     "nyiso_peak_demand_mw_2026"
+    ],
+    [
+     "val",
+     "pjm_evening_ramp_3h_max_mw_2025",
+     "pjm_evening_ramp_3h_max_mw_2025"
+    ],
+    [
+     "val",
+     "pjm_evening_ramp_3h_max_mw_2026",
+     "pjm_evening_ramp_3h_max_mw_2026"
+    ],
+    [
+     "val",
+     "pjm_months_held_2026",
+     "pjm_months_held_2026"
+    ],
+    [
+     "val",
+     "pjm_months_held_2025",
+     "pjm_months_held_2025"
+    ],
+    [
+     "val",
+     "pjm_peak_demand_mw_2026",
+     "pjm_peak_demand_mw_2026"
+    ],
+    [
+     "val",
+     "pjm_peak_demand_mw_2025",
+     "pjm_peak_demand_mw_2025"
+    ],
+    [
+     "val",
+     "spp_evening_ramp_3h_max_mw_2025",
+     "spp_evening_ramp_3h_max_mw_2025"
+    ],
+    [
+     "val",
+     "spp_months_held_2025",
+     "spp_months_held_2025"
+    ],
+    [
+     "val",
+     "spp_peak_demand_mw_2025",
+     "spp_peak_demand_mw_2025"
+    ],
+    [
+     "val",
+     "caiso_net_load_min_mw_2022",
+     "caiso_net_load_min_mw_2022"
+    ],
+    [
+     "val",
+     "caiso_net_load_min_mw_2020",
+     "caiso_net_load_min_mw_2020"
+    ],
+    [
+     "val",
+     "caiso_net_load_min_mw_2021",
+     "caiso_net_load_min_mw_2021"
+    ],
+    [
+     "val",
+     "caiso_net_load_min_mw_2025",
+     "caiso_net_load_min_mw_2025"
+    ],
+    [
+     "val",
+     "caiso_net_load_min_mw_2026",
+     "caiso_net_load_min_mw_2026"
+    ],
+    [
+     "val",
+     "caiso_net_load_min_mw_2019",
+     "caiso_net_load_min_mw_2019"
+    ],
+    [
+     "val",
+     "caiso_net_load_min_mw_2024",
+     "caiso_net_load_min_mw_2024"
+    ],
+    [
+     "val",
+     "caiso_net_load_min_mw_2023",
+     "caiso_net_load_min_mw_2023"
+    ],
+    [
+     "argmin",
+     "nl_min_year",
+     "nl"
+    ],
+    [
+     "val",
+     "caiso_ws_share_at_min_2026",
+     "ws26"
+    ]
+   ],
+   "tables": [
+    "grid_stress_yearly"
+   ],
+   "careful": "The ERW's grid stress table, from EIA-930's hourly demand and generation of the seven grid operators: peak demand, the largest rise of demand less wind and solar over three evening hours, and net load (demand less wind less solar) at its lowest. 2026 runs to the end of October (ten months held); SPP's 2026 is not written (under 90% of its hours held).",
+   "note": ""
+  },
+  {
+   "id": "q665",
+   "question": "Which American grid has the most batteries running at the end of 2026?",
+   "status": "answered",
+   "sentence": "Texas's grid runs the most battery power, 19.6 GW against California's 17.3 GW, but California's hold nearly twice the energy, 59.7 GWh against 33.0 GWh: about 3.5 hours at full power against 1.7 (EIA, October 2026).",
+   "figures": {
+    "mw_CAISO": 17265.5,
+    "mw_ERCOT": 19604.9,
+    "mw_ISO-NE": 1026.6,
+    "mw_MISO": 1175.9,
+    "mw_NYISO": 268.7,
+    "mw_PJM": 694.7,
+    "mw_SPP": 490.5,
+    "mw_none": 16245.4,
+    "mwh_CAISO": 59726.3,
+    "mwh_ERCOT": 33020.6,
+    "mwh_ISO-NE": 2130.8,
+    "mwh_MISO": 3449.9,
+    "mwh_NYISO": 760.6,
+    "mwh_PJM": 1564.9,
+    "mwh_SPP": 1609.5,
+    "mwh_none": 54231.5,
+    "hours_ERCOT": 1.6843034139424327,
+    "hours_CAISO": 3.459285859083143,
+    "vintage": "2026-10",
+    "top_mw_iso": "ERCOT",
+    "top_mwh_iso": "CAISO",
+    "us_mw": 56772.200000000004,
+    "us_mwh": 156494.1
+   },
+   "spec": [
+    [
+     "sum",
+     "mw_CAISO",
+     "mw_CAISO"
+    ],
+    [
+     "sum",
+     "mw_ERCOT",
+     "mw_ERCOT"
+    ],
+    [
+     "sum",
+     "mw_ISO-NE",
+     "mw_ISO-NE"
+    ],
+    [
+     "sum",
+     "mw_MISO",
+     "mw_MISO"
+    ],
+    [
+     "sum",
+     "mw_NYISO",
+     "mw_NYISO"
+    ],
+    [
+     "sum",
+     "mw_PJM",
+     "mw_PJM"
+    ],
+    [
+     "sum",
+     "mw_SPP",
+     "mw_SPP"
+    ],
+    [
+     "sum",
+     "mw_none",
+     "mw_none"
+    ],
+    [
+     "sum",
+     "mwh_CAISO",
+     "mwh_CAISO"
+    ],
+    [
+     "sum",
+     "mwh_ERCOT",
+     "mwh_ERCOT"
+    ],
+    [
+     "sum",
+     "mwh_ISO-NE",
+     "mwh_ISO-NE"
+    ],
+    [
+     "sum",
+     "mwh_MISO",
+     "mwh_MISO"
+    ],
+    [
+     "sum",
+     "mwh_NYISO",
+     "mwh_NYISO"
+    ],
+    [
+     "sum",
+     "mwh_PJM",
+     "mwh_PJM"
+    ],
+    [
+     "sum",
+     "mwh_SPP",
+     "mwh_SPP"
+    ],
+    [
+     "sum",
+     "mwh_none",
+     "mwh_none"
+    ],
+    [
+     "ratio",
+     "hours_ERCOT",
+     "mwh_ERCOT",
+     "mw_ERCOT"
+    ],
+    [
+     "ratio",
+     "hours_CAISO",
+     "mwh_CAISO",
+     "mw_CAISO"
+    ]
+   ],
+   "tables": [
+    "storage_capacity"
+   ],
+   "careful": "EIA-860M, October 2026 (the snapshot's vintage), battery units operating: nameplate MW, and EIA's nameplate energy (MWh) where it gives it. The grid is the ISO of the unit's balancing authority; 16.2 GW operate outside the seven ISOs (Arizona's and Nevada's utilities among them).",
+   "note": ""
+  },
+  {
+   "id": "q666",
+   "question": "How often do California's batteries fill and empty in a winter day, against a summer day?",
+   "status": "answered",
+   "sentence": "Answered in part (the table gives energy, not cycles): on a winter day last year California's batteries sent out 37.5 GWh, against 46.9 GWh on a summer day, most often peaking at 6 pm in winter and 8 pm in summer; this December they send out 23% more than last December.",
+   "figures": {
+    "winter_days": 90,
+    "summer_days": 92,
+    "winter_mean_mwh": 37512.47776666666,
+    "summer_mean_mwh": 46866.48732608696,
+    "dec_days_2025": 13,
+    "dec_days_2026": 13,
+    "dec25_mean": 36476.217923076925,
+    "dec26_mean": 44884.63469230769,
+    "dec_pct_2026_on_2025": 23.051777974796895,
+    "winter_mode_hour": 18.0,
+    "summer_mode_hour": 20.0,
+    "newest_day": "2026-12-13"
+   },
+   "spec": [
+    [
+     "count",
+     "winter_days",
+     "win"
+    ],
+    [
+     "count",
+     "summer_days",
+     "sum"
+    ],
+    [
+     "mean",
+     "winter_mean_mwh",
+     "win"
+    ],
+    [
+     "mean",
+     "summer_mean_mwh",
+     "sum"
+    ],
+    [
+     "count",
+     "dec_days_2025",
+     "d25"
+    ],
+    [
+     "count",
+     "dec_days_2026",
+     "d26"
+    ],
+    [
+     "mean",
+     "dec25_mean",
+     "d25"
+    ],
+    [
+     "mean",
+     "dec26_mean",
+     "d26"
+    ],
+    [
+     "pct",
+     "dec_pct_2026_on_2025",
+     "dec26_mean",
+     "dec25_mean"
+    ]
+   ],
+   "tables": [
+    "storage_daily_cycle"
+   ],
+   "careful": "Answered in part: the table gives the energy the batteries send out and take in each Pacific day (CAISO's own five-minute figures, from 24 August 2025), not how many times they fill. Winter: December 2025 to February 2026; summer: June to August 2026.",
+   "note": ""
+  },
+  {
+   "id": "q667",
+   "question": "Which part of Texas paid the most for its power in 2026, and by how much more than Houston?",
+   "status": "answered",
+   "sentence": "Austin's zone paid the most a day ahead in 2026, $38.27 a MWh, 6% more than Houston's; and West Texas, which paid 25% more than Houston in real time in 2025, paid the same as Houston in 2026 ($34.14 against $34.15).",
+   "figures": {
+    "spp_dam_LZ_AEN_2025": 37.3900746628131,
+    "spp_dam_LZ_CPS_2025": 37.428388728323704,
+    "spp_dam_LZ_HOUSTON_2025": 35.061448699421966,
+    "spp_rtm_LZ_HOUSTON_2025": 33.65715528660886,
+    "spp_dam_LZ_LCRA_2025": 38.6850228805395,
+    "spp_dam_LZ_NORTH_2025": 33.73376083815029,
+    "spp_rtm_LZ_NORTH_2025": 32.885282092967245,
+    "spp_dam_LZ_RAYBN_2025": 33.9639619460501,
+    "spp_dam_LZ_SOUTH_2025": 33.66911247591522,
+    "spp_rtm_LZ_SOUTH_2025": 33.774356635356455,
+    "spp_dam_LZ_WEST_2025": 43.126150048169556,
+    "spp_rtm_LZ_WEST_2025": 42.15647850433526,
+    "spp_dam_LZ_AEN_2026": 38.27481334296724,
+    "spp_dam_LZ_CPS_2026": 37.918464595375724,
+    "spp_dam_LZ_HOUSTON_2026": 36.03931117533719,
+    "spp_rtm_LZ_HOUSTON_2026": 34.15286277697495,
+    "spp_dam_LZ_LCRA_2026": 37.92198458574181,
+    "spp_dam_LZ_NORTH_2026": 35.295651493256265,
+    "spp_rtm_LZ_NORTH_2026": 33.43581737716763,
+    "spp_dam_LZ_RAYBN_2026": 35.50173289980732,
+    "spp_dam_LZ_SOUTH_2026": 34.55437981695569,
+    "spp_rtm_LZ_SOUTH_2026": 33.64924042630057,
+    "spp_dam_LZ_WEST_2026": 36.43564065510597,
+    "spp_rtm_LZ_WEST_2026": 34.141297567437384,
+    "last_interval_2026": "2026-12-13T05:45:00Z",
+    "dam_top_zone_2026": "LZ_AEN",
+    "dam_zones": 8,
+    "dam_top_pct_over_houston_2026": 6.202954758913037,
+    "rtm_west_pct_over_houston_2025": 25.25264879146818,
+    "rtm_west_pct_over_houston_2026": -0.03386307500219399
+   },
+   "spec": [
+    [
+     "val",
+     "spp_dam_LZ_AEN_2025",
+     "spp_dam_LZ_AEN_2025"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_CPS_2025",
+     "spp_dam_LZ_CPS_2025"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_HOUSTON_2025",
+     "spp_dam_LZ_HOUSTON_2025"
+    ],
+    [
+     "val",
+     "spp_rtm_LZ_HOUSTON_2025",
+     "spp_rtm_LZ_HOUSTON_2025"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_LCRA_2025",
+     "spp_dam_LZ_LCRA_2025"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_NORTH_2025",
+     "spp_dam_LZ_NORTH_2025"
+    ],
+    [
+     "val",
+     "spp_rtm_LZ_NORTH_2025",
+     "spp_rtm_LZ_NORTH_2025"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_RAYBN_2025",
+     "spp_dam_LZ_RAYBN_2025"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_SOUTH_2025",
+     "spp_dam_LZ_SOUTH_2025"
+    ],
+    [
+     "val",
+     "spp_rtm_LZ_SOUTH_2025",
+     "spp_rtm_LZ_SOUTH_2025"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_WEST_2025",
+     "spp_dam_LZ_WEST_2025"
+    ],
+    [
+     "val",
+     "spp_rtm_LZ_WEST_2025",
+     "spp_rtm_LZ_WEST_2025"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_AEN_2026",
+     "spp_dam_LZ_AEN_2026"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_CPS_2026",
+     "spp_dam_LZ_CPS_2026"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_HOUSTON_2026",
+     "spp_dam_LZ_HOUSTON_2026"
+    ],
+    [
+     "val",
+     "spp_rtm_LZ_HOUSTON_2026",
+     "spp_rtm_LZ_HOUSTON_2026"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_LCRA_2026",
+     "spp_dam_LZ_LCRA_2026"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_NORTH_2026",
+     "spp_dam_LZ_NORTH_2026"
+    ],
+    [
+     "val",
+     "spp_rtm_LZ_NORTH_2026",
+     "spp_rtm_LZ_NORTH_2026"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_RAYBN_2026",
+     "spp_dam_LZ_RAYBN_2026"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_SOUTH_2026",
+     "spp_dam_LZ_SOUTH_2026"
+    ],
+    [
+     "val",
+     "spp_rtm_LZ_SOUTH_2026",
+     "spp_rtm_LZ_SOUTH_2026"
+    ],
+    [
+     "val",
+     "spp_dam_LZ_WEST_2026",
+     "spp_dam_LZ_WEST_2026"
+    ],
+    [
+     "val",
+     "spp_rtm_LZ_WEST_2026",
+     "spp_rtm_LZ_WEST_2026"
+    ]
+   ],
+   "tables": [
+    "ercot_zone_prices_history"
+   ],
+   "careful": "ERCOT's settlement point prices at its eight load zones, day-ahead (hourly) and, for the four with them in the table, real-time (15-minute), plain means of 2026 to 13 December, and of 2025 over the same days. A zone's price is not what its customers pay. Rows: each zone's mean, computed from the table's prices (2.4 million of them are not copied here); route 2 recounts each from the table.",
+   "note": ""
+  },
+  {
+   "id": "q668",
+   "question": "In which month of 2026 did Texas's evening power cost the most over its midday power?",
+   "status": "answered",
+   "sentence": "February: Texas's evening power cost 8.7 times its midday power, because midday power was nearly free (a median of $2.99 a MWh, against $25.89 from 4 to 9 pm); in dollars the widest month was November ($23.66).",
+   "figures": {
+    "pm_2026-01": 31.35,
+    "md_2026-01": 14.165,
+    "ratio_2026-01": 2.213201553123897,
+    "pm_2026-02": 25.89,
+    "md_2026-02": 2.99,
+    "ratio_2026-02": 8.65886287625418,
+    "pm_2026-03": 24.005,
+    "md_2026-03": 14.755,
+    "ratio_2026-03": 1.6269061335140629,
+    "pm_2026-04": 34.895,
+    "md_2026-04": 17.65,
+    "ratio_2026-04": 1.9770538243626066,
+    "pm_2026-05": 29.855,
+    "md_2026-05": 20.18,
+    "ratio_2026-05": 1.4794350842418236,
+    "pm_2026-06": 33.17,
+    "md_2026-06": 22.885,
+    "ratio_2026-06": 1.449421018134149,
+    "pm_2026-07": 33.34,
+    "md_2026-07": 24.7,
+    "ratio_2026-07": 1.3497975708502026,
+    "pm_2026-08": 43.465,
+    "md_2026-08": 25.895,
+    "ratio_2026-08": 1.6785093647422284,
+    "pm_2026-09": 48.94,
+    "md_2026-09": 31.58,
+    "ratio_2026-09": 1.5497150094996834,
+    "pm_2026-10": 41.76,
+    "md_2026-10": 24.35,
+    "ratio_2026-10": 1.714989733059548,
+    "pm_2026-11": 40.125,
+    "md_2026-11": 16.465,
+    "ratio_2026-11": 2.4369875493471,
+    "pm_2026-12": 28.375,
+    "md_2026-12": 13.96,
+    "ratio_2026-12": 2.032593123209169,
+    "top_gap_month": "2026-11",
+    "midday_low_month": "2026-02",
+    "midday_median_2026_02": 2.99,
+    "peak_median_2026_02": 25.89,
+    "gap_2026_11": 23.66,
+    "n_intervals_2026_12": 1344.0,
+    "top_ratio_month": "2026-02"
+   },
+   "spec": [
+    [
+     "val",
+     "pm_2026-01",
+     "pm2026-01"
+    ],
+    [
+     "val",
+     "md_2026-01",
+     "md2026-01"
+    ],
+    [
+     "ratio",
+     "ratio_2026-01",
+     "pm_2026-01",
+     "md_2026-01"
+    ],
+    [
+     "val",
+     "pm_2026-02",
+     "pm2026-02"
+    ],
+    [
+     "val",
+     "md_2026-02",
+     "md2026-02"
+    ],
+    [
+     "ratio",
+     "ratio_2026-02",
+     "pm_2026-02",
+     "md_2026-02"
+    ],
+    [
+     "val",
+     "pm_2026-03",
+     "pm2026-03"
+    ],
+    [
+     "val",
+     "md_2026-03",
+     "md2026-03"
+    ],
+    [
+     "ratio",
+     "ratio_2026-03",
+     "pm_2026-03",
+     "md_2026-03"
+    ],
+    [
+     "val",
+     "pm_2026-04",
+     "pm2026-04"
+    ],
+    [
+     "val",
+     "md_2026-04",
+     "md2026-04"
+    ],
+    [
+     "ratio",
+     "ratio_2026-04",
+     "pm_2026-04",
+     "md_2026-04"
+    ],
+    [
+     "val",
+     "pm_2026-05",
+     "pm2026-05"
+    ],
+    [
+     "val",
+     "md_2026-05",
+     "md2026-05"
+    ],
+    [
+     "ratio",
+     "ratio_2026-05",
+     "pm_2026-05",
+     "md_2026-05"
+    ],
+    [
+     "val",
+     "pm_2026-06",
+     "pm2026-06"
+    ],
+    [
+     "val",
+     "md_2026-06",
+     "md2026-06"
+    ],
+    [
+     "ratio",
+     "ratio_2026-06",
+     "pm_2026-06",
+     "md_2026-06"
+    ],
+    [
+     "val",
+     "pm_2026-07",
+     "pm2026-07"
+    ],
+    [
+     "val",
+     "md_2026-07",
+     "md2026-07"
+    ],
+    [
+     "ratio",
+     "ratio_2026-07",
+     "pm_2026-07",
+     "md_2026-07"
+    ],
+    [
+     "val",
+     "pm_2026-08",
+     "pm2026-08"
+    ],
+    [
+     "val",
+     "md_2026-08",
+     "md2026-08"
+    ],
+    [
+     "ratio",
+     "ratio_2026-08",
+     "pm_2026-08",
+     "md_2026-08"
+    ],
+    [
+     "val",
+     "pm_2026-09",
+     "pm2026-09"
+    ],
+    [
+     "val",
+     "md_2026-09",
+     "md2026-09"
+    ],
+    [
+     "ratio",
+     "ratio_2026-09",
+     "pm_2026-09",
+     "md_2026-09"
+    ],
+    [
+     "val",
+     "pm_2026-10",
+     "pm2026-10"
+    ],
+    [
+     "val",
+     "md_2026-10",
+     "md2026-10"
+    ],
+    [
+     "ratio",
+     "ratio_2026-10",
+     "pm_2026-10",
+     "md_2026-10"
+    ],
+    [
+     "val",
+     "pm_2026-11",
+     "pm2026-11"
+    ],
+    [
+     "val",
+     "md_2026-11",
+     "md2026-11"
+    ],
+    [
+     "ratio",
+     "ratio_2026-11",
+     "pm_2026-11",
+     "md_2026-11"
+    ],
+    [
+     "val",
+     "pm_2026-12",
+     "pm2026-12"
+    ],
+    [
+     "val",
+     "md_2026-12",
+     "md2026-12"
+    ],
+    [
+     "ratio",
+     "ratio_2026-12",
+     "pm_2026-12",
+     "md_2026-12"
+    ],
+    [
+     "argmax",
+     "top_gap_month",
+     "gaps"
+    ],
+    [
+     "argmin",
+     "midday_low_month",
+     "mds"
+    ],
+    [
+     "val",
+     "midday_median_2026_02",
+     "md2026-02"
+    ],
+    [
+     "val",
+     "peak_median_2026_02",
+     "pm2026-02"
+    ],
+    [
+     "val",
+     "gap_2026_11",
+     "gap2026-11"
+    ],
+    [
+     "val",
+     "n_intervals_2026_12",
+     "n2026-12"
+    ]
+   ],
+   "tables": [
+    "ercot_peak_premium_monthly"
+   ],
+   "careful": "The ERW's peak premium table, by Central month, at ERCOT's hub average: the median real-time price from 4 to 9 pm over the median from noon to 4 pm (a ratio, as round Y33 asked), and the dollar gap. December runs to 14 December (1,344 of its 2,976 intervals).",
+   "note": ""
+  },
+  {
+   "id": "q669",
+   "question": "How much more solar power could Texas's grid count on in December 2026 than in December 2024?",
+   "status": "answered",
+   "sentence": "Refused as asked: the monthly table holds only October and November 2026; no December is in it.",
+   "figures": {
+    "months_n": 2,
+    "months_held": "2026-10,2026-11"
+   },
+   "spec": [
+    [
+     "count",
+     "months_n",
+     "m"
+    ]
+   ],
+   "tables": [
+    "ercot_wind_solar_hsl_monthly"
+   ],
+   "careful": "Refused as asked: the monthly table holds only October and November 2026. Rows: the system's solar limit (HSL) in each month held.",
+   "note": ""
+  },
+  {
+   "id": "q670",
+   "question": "On Christmas Day, how much power does California buy a day ahead, against an ordinary December day?",
+   "status": "answered",
+   "sentence": "California bought 10% less power a day ahead for Christmas Day 2025 than for an ordinary December weekday (501 GWh against 558 GWh); the weekend after Christmas bought less still (Sunday 28 December, 484 GWh).",
+   "figures": {
+    "xmas_mwh": 501056.45999999996,
+    "xmas_hours": 24,
+    "weekday_sum_mwh": 8367288.88,
+    "weekdays_n": 15,
+    "weekday_mean_mwh": 557819.2586666667,
+    "xmas_pct_below_weekday": 10.175840612305965,
+    "lowest_other_whole_day": "2025-12-28",
+    "lowest_other_whole_day_mwh": 483833.32
+   },
+   "spec": [
+    [
+     "sum",
+     "xmas_mwh",
+     "x"
+    ],
+    [
+     "count",
+     "xmas_hours",
+     "x"
+    ],
+    [
+     "sum",
+     "weekday_sum_mwh",
+     "wk"
+    ]
+   ],
+   "tables": [
+    "caiso_dam_cleared_energy"
+   ],
+   "careful": "CAISO's day-ahead market, the cleared system load (ISO_TOT_LOAD_MW), each hour's MW summed over Pacific days. Ordinary weekdays: Monday to Friday, 1 to 19 December 2025 (15 days).",
+   "note": ""
+  },
+  {
+   "id": "q671",
+   "question": "How much of California's electricity came from out of state in the newest year held, against ten years earlier?",
+   "status": "answered",
+   "sentence": "About a quarter: 23% of the power California used in 2025 came from other states, against 34% in 2015; imports fell from 99 TWh to 62 TWh, and from the Northwest nearly halved.",
+   "figures": {
+    "imports_mwh_2015": 99212000.0,
+    "total_mwh_2015": 295407000.0,
+    "imports_share_pct_2015": 33.584850731363844,
+    "nw_mwh_2015": 35800000.0,
+    "sw_mwh_2015": 63412000.0,
+    "imports_mwh_2025": 61963000.0,
+    "total_mwh_2025": 267660000.0,
+    "imports_share_pct_2025": 23.149891653590377,
+    "nw_mwh_2025": 19957000.0,
+    "sw_mwh_2025": 42006000.0,
+    "newest_year": "2025"
+   },
+   "spec": [
+    [
+     "sum",
+     "imports_mwh_2015",
+     "imports_2015"
+    ],
+    [
+     "sum",
+     "total_mwh_2015",
+     "total_system_power_2015"
+    ],
+    [
+     "share",
+     "imports_share_pct_2015",
+     "imports_mwh_2015",
+     "total_mwh_2015"
+    ],
+    [
+     "sum",
+     "nw_mwh_2015",
+     "nw_2015"
+    ],
+    [
+     "sum",
+     "sw_mwh_2015",
+     "sw_2015"
+    ],
+    [
+     "sum",
+     "imports_mwh_2025",
+     "imports_2025"
+    ],
+    [
+     "sum",
+     "total_mwh_2025",
+     "total_system_power_2025"
+    ],
+    [
+     "share",
+     "imports_share_pct_2025",
+     "imports_mwh_2025",
+     "total_mwh_2025"
+    ],
+    [
+     "sum",
+     "nw_mwh_2025",
+     "nw_2025"
+    ],
+    [
+     "sum",
+     "sw_mwh_2025",
+     "sw_2025"
+    ]
+   ],
+   "tables": [
+    "cec_total_system_generation_annual"
+   ],
+   "careful": "The California Energy Commission's total system electric generation: imports from the Northwest and the Southwest (specified and unspecified) over total system power, 2025 (the newest year) against 2015.",
+   "note": ""
+  },
+  {
+   "id": "q672",
+   "question": "Which American grid's prices were pulled apart the most by crowded lines in 2026?",
+   "status": "answered",
+   "sentence": "Answered in part (two grids held): the central plains' south hub, where congestion took 22% off the day-ahead price in 2026, against 4% added at its north hub; in California, the south's generator hub (SP15) lost 18%.",
+   "figures": {
+    "share_DLAP_PGAE-APND": 6.405308333333333,
+    "share_DLAP_SCE-APND": -9.087208333333333,
+    "share_DLAP_SDGE-APND": 5.178058333333333,
+    "share_DLAP_VEA-APND": -13.289516666666666,
+    "share_TH_NP15_GEN-APND": 2.5116,
+    "share_TH_SP15_GEN-APND": -17.69465,
+    "share_TH_ZP26_GEN-APND": -13.905183333333333,
+    "share_SPPNORTH_HUB": 4.209583333333334,
+    "share_SPPSOUTH_HUB": -22.059725,
+    "points": 9,
+    "widest_point": "spp:SPPSOUTH_HUB"
+   },
+   "spec": [
+    [
+     "mean",
+     "share_DLAP_PGAE-APND",
+     "share_DLAP_PGAE-APND"
+    ],
+    [
+     "mean",
+     "share_DLAP_SCE-APND",
+     "share_DLAP_SCE-APND"
+    ],
+    [
+     "mean",
+     "share_DLAP_SDGE-APND",
+     "share_DLAP_SDGE-APND"
+    ],
+    [
+     "mean",
+     "share_DLAP_VEA-APND",
+     "share_DLAP_VEA-APND"
+    ],
+    [
+     "mean",
+     "share_TH_NP15_GEN-APND",
+     "share_TH_NP15_GEN-APND"
+    ],
+    [
+     "mean",
+     "share_TH_SP15_GEN-APND",
+     "share_TH_SP15_GEN-APND"
+    ],
+    [
+     "mean",
+     "share_TH_ZP26_GEN-APND",
+     "share_TH_ZP26_GEN-APND"
+    ],
+    [
+     "mean",
+     "share_SPPNORTH_HUB",
+     "share_SPPNORTH_HUB"
+    ],
+    [
+     "mean",
+     "share_SPPSOUTH_HUB",
+     "share_SPPSOUTH_HUB"
+    ]
+   ],
+   "tables": [
+    "price_congestion_monthly"
+   ],
+   "careful": "Answered in part: the table holds two grids, California's (seven pricing points) and the central plains' (two hubs). The congestion share is the congestion part of the day-ahead price over the price, each month, as a mean of 2026's months.",
+   "note": ""
+  },
+  {
+   "id": "q673",
+   "question": "Between which two American grids did the most power flow in 2026?",
+   "status": "answered",
+   "sentence": "California and the Southwest: 22.0 TWh flowed between them in 2026, nearly all into California, just ahead of California and the Northwest (21.9 TWh).",
+   "figures": {
+    "top_net_mwh": -21954984.0,
+    "top_pair": "eia930:CAL-SW",
+    "top_abs_mwh": 21969023.0,
+    "second_pair": "eia930:CAL-NW",
+    "second_abs_mwh": 21923339.0,
+    "ba_top_pair": "eia930:FPL-SEC",
+    "ba_top_abs_mwh": 226340713.0
+   },
+   "spec": [
+    [
+     "sum",
+     "top_net_mwh",
+     "t"
+    ]
+   ],
+   "tables": [
+    "interchange_pair_daily"
+   ],
+   "careful": "EIA-930's interchange, the ERW's pairs table: each day's net flow between two of EIA's regions, the sum of its absolute values over 2026 to 14 December. Between balancing authorities the largest pair, Florida Power & Light with Seminole, reports 226 TWh, more than FPL's own demand: a reporting fault, not a flow, so the regions are ranked.",
+   "note": ""
+  },
+  {
+   "id": "q674",
+   "question": "How many utilities sell electricity in America, and how many of them serve fewer than a thousand customers?",
+   "status": "answered",
+   "sentence": "Answered in part (customers are not in the table): 1,720 utilities reported to EIA for 2025, among them 605 cooperatives, 461 city utilities and 163 investor-owned companies.",
+   "figures": {
+    "utilities_2015": 2273,
+    "utilities_2016": 2280,
+    "utilities_2017": 2290,
+    "utilities_2018": 2296,
+    "utilities_2019": 3339,
+    "utilities_2020": 1696,
+    "utilities_2021": 1698,
+    "utilities_2022": 1704,
+    "utilities_2023": 1717,
+    "utilities_2024": 1703,
+    "utilities_2025": 1720,
+    "own_Behind_the_Meter": 13,
+    "own_Community_Choice_Aggregator": 26,
+    "own_Cooperative": 605,
+    "own_Federal": 8,
+    "own_Investor_Owned": 163,
+    "own_Municipal": 461,
+    "own_Municipal_Mktg_Authority": 14,
+    "own_Political_Subdivision": 89,
+    "own_Retail_Power_Marketer": 250,
+    "own_State": 22,
+    "own_Transmission": 29,
+    "own_Wholesale_Power_Marketer": 40
+   },
+   "spec": [
+    [
+     "val",
+     "utilities_2015",
+     "utilities_2015"
+    ],
+    [
+     "val",
+     "utilities_2016",
+     "utilities_2016"
+    ],
+    [
+     "val",
+     "utilities_2017",
+     "utilities_2017"
+    ],
+    [
+     "val",
+     "utilities_2018",
+     "utilities_2018"
+    ],
+    [
+     "val",
+     "utilities_2019",
+     "utilities_2019"
+    ],
+    [
+     "val",
+     "utilities_2020",
+     "utilities_2020"
+    ],
+    [
+     "val",
+     "utilities_2021",
+     "utilities_2021"
+    ],
+    [
+     "val",
+     "utilities_2022",
+     "utilities_2022"
+    ],
+    [
+     "val",
+     "utilities_2023",
+     "utilities_2023"
+    ],
+    [
+     "val",
+     "utilities_2024",
+     "utilities_2024"
+    ],
+    [
+     "val",
+     "utilities_2025",
+     "utilities_2025"
+    ]
+   ],
+   "tables": [
+    "eia861_utility_data"
+   ],
+   "careful": "Answered in part: EIA-861's utility data counts the utilities that report, by ownership; it holds no customers. The count's base changed between 2019 (3,339) and 2020 (1,696): the years are not one series.",
+   "note": ""
+  },
+  {
+   "id": "q675",
+   "question": "In which month of 2026 did the central plains' grid buy the most power a day ahead?",
+   "status": "answered",
+   "sentence": "July: the central plains' grid bought 34.2 TWh a day ahead, 43% more than in February, the least.",
+   "figures": {
+    "s2026-01": 28658282.2,
+    "s2026-02": 23931149.9,
+    "s2026-03": 25939273.3,
+    "s2026-04": 24547945.7,
+    "s2026-05": 26085032.3,
+    "s2026-06": 29149748.0,
+    "s2026-07": 34153217.2,
+    "s2026-08": 34081902.3,
+    "s2026-09": 31275651.7,
+    "s2026-10": 26980064.5,
+    "s2026-11": 26125843.0,
+    "top_month_2026": "2026-07",
+    "top_month_mwh": 34153217.2,
+    "low_month_2026": "2026-02",
+    "low_month_mwh": 23931149.9,
+    "whole_months_2026": 11,
+    "first_month": "2025-09"
+   },
+   "spec": [
+    [
+     "sum",
+     "s2026-01",
+     "m2026-01"
+    ],
+    [
+     "sum",
+     "s2026-02",
+     "m2026-02"
+    ],
+    [
+     "sum",
+     "s2026-03",
+     "m2026-03"
+    ],
+    [
+     "sum",
+     "s2026-04",
+     "m2026-04"
+    ],
+    [
+     "sum",
+     "s2026-05",
+     "m2026-05"
+    ],
+    [
+     "sum",
+     "s2026-06",
+     "m2026-06"
+    ],
+    [
+     "sum",
+     "s2026-07",
+     "m2026-07"
+    ],
+    [
+     "sum",
+     "s2026-08",
+     "m2026-08"
+    ],
+    [
+     "sum",
+     "s2026-09",
+     "m2026-09"
+    ],
+    [
+     "sum",
+     "s2026-10",
+     "m2026-10"
+    ],
+    [
+     "sum",
+     "s2026-11",
+     "m2026-11"
+    ]
+   ],
+   "tables": [
+    "spp_dam_cleared_energy"
+   ],
+   "careful": "SPP's day-ahead market, the cleared demand of its original market (spp:SPP); its western expansion (spp:SWPW, from April 2026) is apart. Hours by UTC month; the table begins in September 2025; December 2026 is partial and left out.",
+   "note": ""
+  },
+  {
+   "id": "q676",
+   "question": "Which part of the country ran its oil refineries hardest in 2026?",
+   "status": "answered",
+   "sentence": "The Gulf Coast: its refineries ran at 94% of capacity from January to July 2026, against 93% for the country and 85% on the East Coast.",
+   "figures": {
+    "util_East_Coast_PADD_1": 0.8517142857142856,
+    "util_Gulf_Coast_PADD_3": 0.9425714285714285,
+    "util_Midwest_PADD_2": 0.9322857142857143,
+    "util_Rocky_Mountains_PADD_4": 0.9177142857142856,
+    "util_US": 0.9272857142857143,
+    "util_West_Coast_PADD_5": 0.8858571428571429,
+    "top_padd": "Gulf Coast (PADD 3)",
+    "months_2026": 7
+   },
+   "spec": [
+    [
+     "mean",
+     "util_East_Coast_PADD_1",
+     "util_East_Coast_PADD_1"
+    ],
+    [
+     "mean",
+     "util_Gulf_Coast_PADD_3",
+     "util_Gulf_Coast_PADD_3"
+    ],
+    [
+     "mean",
+     "util_Midwest_PADD_2",
+     "util_Midwest_PADD_2"
+    ],
+    [
+     "mean",
+     "util_Rocky_Mountains_PADD_4",
+     "util_Rocky_Mountains_PADD_4"
+    ],
+    [
+     "mean",
+     "util_US",
+     "util_US"
+    ],
+    [
+     "mean",
+     "util_West_Coast_PADD_5",
+     "util_West_Coast_PADD_5"
+    ]
+   ],
+   "tables": [
+    "eia_refinery_utilization_monthly"
+   ],
+   "careful": "EIA's refinery utilization (gross input over operable capacity), by PADD, the mean of 2026's months held (January to July).",
+   "note": ""
+  },
+  {
+   "id": "q677",
+   "question": "Which American grid's demand for electricity grew the most in the newest year held?",
+   "status": "answered",
+   "sentence": "Texas's: ERCOT's demand grew 5.6% in 2025, twice the Lower 48's 2.7%.",
+   "figures": {
+    "top_any": "eia930:ERCO",
+    "top_large_pct": 5.57,
+    "us48_pct": 2.73,
+    "areas": 7,
+    "large_n": 7,
+    "top_large": "eia930:ERCO"
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_any",
+     "g"
+    ],
+    [
+     "max",
+     "top_large_pct",
+     "g"
+    ],
+    [
+     "val",
+     "us48_pct",
+     "us"
+    ],
+    [
+     "count",
+     "areas",
+     "g"
+    ]
+   ],
+   "tables": [
+    "eia930_demand_growth"
+   ],
+   "careful": "EIA-930's demand, the ERW's growth table: the mean hourly demand of 2025 (the newest whole year) over 2024's, the seven grid operators and the Lower 48.",
+   "note": ""
+  },
+  {
+   "id": "q678",
+   "question": "On a December day, at what hour does solar make the most of America's power, and how much?",
+   "status": "answered",
+   "sentence": "Answered in part (five grids held for December 2025, not California or Texas): noon, local time, in the Midwest, the mid-Atlantic and New England; at noon in December the Midwest's grid got 6,559 MW from the sun, 2.2% of its month's power.",
+   "figures": {
+    "isone_top_label": "12",
+    "isone_top_mw": 339.5,
+    "isone_share_pct": 0.6,
+    "miso_top_label": "12",
+    "miso_top_mw": 6558.6,
+    "miso_share_pct": 2.25,
+    "nyiso_top_label": "00",
+    "nyiso_top_mw": 0.0,
+    "nyiso_share_pct": 0.0,
+    "pjm_top_label": "12",
+    "pjm_top_mw": 4881.4,
+    "pjm_share_pct": 1.24,
+    "spp_top_label": "14",
+    "spp_top_mw": 661.3,
+    "spp_share_pct": 0.86,
+    "isone_top_hour": 12,
+    "miso_top_hour": 12,
+    "nyiso_top_hour": 0,
+    "pjm_top_hour": 12,
+    "spp_top_hour": 14,
+    "grids_dec2025": 5
+   },
+   "spec": [
+    [
+     "argmax",
+     "isone_top_label",
+     "isone_h"
+    ],
+    [
+     "max",
+     "isone_top_mw",
+     "isone_h"
+    ],
+    [
+     "val",
+     "isone_share_pct",
+     "isone_sh"
+    ],
+    [
+     "argmax",
+     "miso_top_label",
+     "miso_h"
+    ],
+    [
+     "max",
+     "miso_top_mw",
+     "miso_h"
+    ],
+    [
+     "val",
+     "miso_share_pct",
+     "miso_sh"
+    ],
+    [
+     "argmax",
+     "nyiso_top_label",
+     "nyiso_h"
+    ],
+    [
+     "max",
+     "nyiso_top_mw",
+     "nyiso_h"
+    ],
+    [
+     "val",
+     "nyiso_share_pct",
+     "nyiso_sh"
+    ],
+    [
+     "argmax",
+     "pjm_top_label",
+     "pjm_h"
+    ],
+    [
+     "max",
+     "pjm_top_mw",
+     "pjm_h"
+    ],
+    [
+     "val",
+     "pjm_share_pct",
+     "pjm_sh"
+    ],
+    [
+     "argmax",
+     "spp_top_label",
+     "spp_h"
+    ],
+    [
+     "max",
+     "spp_top_mw",
+     "spp_h"
+    ],
+    [
+     "val",
+     "spp_share_pct",
+     "spp_sh"
+    ]
+   ],
+   "tables": [
+    "generation_mix_hourly_profile"
+   ],
+   "careful": "Answered in part: the table holds the seven grid operators, not the country, and December 2025 (the newest December) for five of them (California's and Texas's are not written for it). Each grid's local hour; New York reports no solar.",
+   "note": ""
+  },
+  {
+   "id": "q679",
+   "question": "Did Panama make more electricity in its newest year held than in any year before?",
+   "status": "answered",
+   "sentence": "Yes: Panama made 13.9 TWh in 2021, the newest year held and the most of any, 9% more than in 2020; 60% came from its rivers.",
+   "figures": {
+    "top_year": "2021",
+    "total_mwh_2021": 13886520.0,
+    "t20": 12767470.0,
+    "pct_2021_on_2020": 8.764853177645993,
+    "h21": 8341900.0,
+    "hydro_share_pct_2021": 60.07192586767599,
+    "newest_year": "2021"
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_year",
+     "t"
+    ],
+    [
+     "val",
+     "total_mwh_2021",
+     "t2021"
+    ],
+    [
+     "val",
+     "t20",
+     "t2020"
+    ],
+    [
+     "pct",
+     "pct_2021_on_2020",
+     "total_mwh_2021",
+     "t20"
+    ],
+    [
+     "val",
+     "h21",
+     "h21"
+    ],
+    [
+     "share",
+     "hydro_share_pct_2021",
+     "h21",
+     "total_mwh_2021"
+    ]
+   ],
+   "tables": [
+    "sne_panama_electricity_annual"
+   ],
+   "careful": "Panama's Secretaría Nacional de Energía, gross generation (Cuadro GE-8), 1970 to 2021: 2021 is the newest year the workbook gives.",
+   "note": ""
+  },
+  {
+   "id": "q680",
+   "question": "How much power station capacity does Scotland have, against Wales and Northern Ireland?",
+   "status": "answered",
+   "sentence": "Answered in part (Wales is not apart from England): Scotland's major power producers held 10.3 GW of de-rated capacity in 2025, 17% of the UK's, against 49.4 GW in England and Wales and 2.3 GW in Northern Ireland.",
+   "figures": {
+    "england_wales_capacity_share": 0.7977,
+    "england_wales_derated_capacity": 49399.7383,
+    "northern_ireland_capacity_share": 0.0367,
+    "northern_ireland_derated_capacity": 2275.9475,
+    "scotland_capacity_share": 0.1656,
+    "scotland_derated_capacity": 10255.5258
+   },
+   "spec": [
+    [
+     "val",
+     "england_wales_capacity_share",
+     "england_wales_capacity_share"
+    ],
+    [
+     "val",
+     "england_wales_derated_capacity",
+     "england_wales_derated_capacity"
+    ],
+    [
+     "val",
+     "northern_ireland_capacity_share",
+     "northern_ireland_capacity_share"
+    ],
+    [
+     "val",
+     "northern_ireland_derated_capacity",
+     "northern_ireland_derated_capacity"
+    ],
+    [
+     "val",
+     "scotland_capacity_share",
+     "scotland_capacity_share"
+    ],
+    [
+     "val",
+     "scotland_derated_capacity",
+     "scotland_derated_capacity"
+    ]
+   ],
+   "tables": [
+    "desnz_uk_mpp_capacity_countries_annual"
+   ],
+   "careful": "Answered in part: DUKES 2026, table 5.8, gives the major power producers' de-rated capacity for England and Wales together, Scotland and Northern Ireland, 2025 the newest year; Wales alone is not given, and capacity outside the major producers is not in it.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+# Chain 920, q676: Which part of the country ran its oil refineries hardest in 2026?
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:03:07Z
+# Careful: EIA's refinery utilization (gross input over operable capacity), by PADD, the mean of 2026's months held (January to July).
+# eia_refinery_utilization_monthly: Retrieved: 20261024T074655Z (UTC) by warehouse/connectors/eia_refinery_utilization.py; 0 requests of 12
+# eia_refinery_utilization_monthly: Source: eia:petroleum/pnp/unc U.S. Energy Information Administration, Petroleum Supply Monthly, refinery utilization and capacity (API v2, route petroleum/pnp/unc), https://api.eia.gov/v2/petroleum/pnp/unc/
+# eia_refinery_utilization_monthly: File holds 36672 rows, one snapshot; the previous file held 36672 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP12,utilization,2026-01-01T00:00:00Z,0.835,util_East_Coast_PADD_1,2026-01
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP22,utilization,2026-01-01T00:00:00Z,0.942,util_Midwest_PADD_2,2026-01
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP32,utilization,2026-01-01T00:00:00Z,0.916,util_Gulf_Coast_PADD_3,2026-01
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP42,utilization,2026-01-01T00:00:00Z,0.941,util_Rocky_Mountains_PADD_4,2026-01
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP52,utilization,2026-01-01T00:00:00Z,0.881,util_West_Coast_PADD_5,2026-01
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-01-01T00:00:00Z,0.914,util_US,2026-01
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP12,utilization,2026-02-01T00:00:00Z,0.8620000000000001,util_East_Coast_PADD_1,2026-02
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP22,utilization,2026-02-01T00:00:00Z,0.904,util_Midwest_PADD_2,2026-02
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP32,utilization,2026-02-01T00:00:00Z,0.8940000000000001,util_Gulf_Coast_PADD_3,2026-02
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP42,utilization,2026-02-01T00:00:00Z,0.965,util_Rocky_Mountains_PADD_4,2026-02
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP52,utilization,2026-02-01T00:00:00Z,0.8370000000000001,util_West_Coast_PADD_5,2026-02
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-02-01T00:00:00Z,0.89,util_US,2026-02
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP12,utilization,2026-03-01T00:00:00Z,0.892,util_East_Coast_PADD_1,2026-03
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP22,utilization,2026-03-01T00:00:00Z,0.8840000000000001,util_Midwest_PADD_2,2026-03
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP32,utilization,2026-03-01T00:00:00Z,0.938,util_Gulf_Coast_PADD_3,2026-03
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP42,utilization,2026-03-01T00:00:00Z,0.909,util_Rocky_Mountains_PADD_4,2026-03
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP52,utilization,2026-03-01T00:00:00Z,0.897,util_West_Coast_PADD_5,2026-03
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-03-01T00:00:00Z,0.916,util_US,2026-03
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP12,utilization,2026-04-01T00:00:00Z,0.877,util_East_Coast_PADD_1,2026-04
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP22,utilization,2026-04-01T00:00:00Z,0.8440000000000001,util_Midwest_PADD_2,2026-04
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP32,utilization,2026-04-01T00:00:00Z,0.948,util_Gulf_Coast_PADD_3,2026-04
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP42,utilization,2026-04-01T00:00:00Z,0.715,util_Rocky_Mountains_PADD_4,2026-04
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP52,utilization,2026-04-01T00:00:00Z,0.865,util_West_Coast_PADD_5,2026-04
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-04-01T00:00:00Z,0.901,util_US,2026-04
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP12,utilization,2026-05-01T00:00:00Z,0.863,util_East_Coast_PADD_1,2026-05
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP22,utilization,2026-05-01T00:00:00Z,0.937,util_Midwest_PADD_2,2026-05
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP32,utilization,2026-05-01T00:00:00Z,0.969,util_Gulf_Coast_PADD_3,2026-05
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP42,utilization,2026-05-01T00:00:00Z,0.8790000000000001,util_Rocky_Mountains_PADD_4,2026-05
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP52,utilization,2026-05-01T00:00:00Z,0.865,util_West_Coast_PADD_5,2026-05
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-05-01T00:00:00Z,0.94,util_US,2026-05
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP12,utilization,2026-06-01T00:00:00Z,0.784,util_East_Coast_PADD_1,2026-06
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP22,utilization,2026-06-01T00:00:00Z,1.006,util_Midwest_PADD_2,2026-06
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP32,utilization,2026-06-01T00:00:00Z,0.966,util_Gulf_Coast_PADD_3,2026-06
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP42,utilization,2026-06-01T00:00:00Z,1.008,util_Rocky_Mountains_PADD_4,2026-06
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP52,utilization,2026-06-01T00:00:00Z,0.943,util_West_Coast_PADD_5,2026-06
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-06-01T00:00:00Z,0.965,util_US,2026-06
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP12,utilization,2026-07-01T00:00:00Z,0.8490000000000001,util_East_Coast_PADD_1,2026-07
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP22,utilization,2026-07-01T00:00:00Z,1.009,util_Midwest_PADD_2,2026-07
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP32,utilization,2026-07-01T00:00:00Z,0.967,util_Gulf_Coast_PADD_3,2026-07
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP42,utilization,2026-07-01T00:00:00Z,1.007,util_Rocky_Mountains_PADD_4,2026-07
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEP52,utilization,2026-07-01T00:00:00Z,0.913,util_West_Coast_PADD_5,2026-07
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-07-01T00:00:00Z,0.965,util_US,2026-07

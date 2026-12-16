@@ -1,0 +1,9 @@
+# Chain 920, q669: How much more solar power could Texas's grid count on in December 2026 than in December 2024?
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:03:07Z
+# Careful: Refused as asked: the monthly table holds only October and November 2026. Rows: the system's solar limit (HSL) in each month held.
+# ercot_wind_solar_hsl_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261130T162924Z-github (2026-11-30T16:29:24Z); that run's own header of the table follows
+# ercot_wind_solar_hsl_monthly: Source: erw:ercot_wind_solar_hsl_monthly ERW derived table (warehouse/connectors/ercot_wind_solar_history.py), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/curtailment.md
+# ercot_wind_solar_hsl_monthly: Retrieved: 20261130T151454Z (UTC) by warehouse/connectors/ercot_wind_solar_history.py --write, from the files --pull saved
+table,entity,variable,ts_utc,value,role,label
+ercot_wind_solar_hsl_monthly,ercot:system,solar_hsl_mwh,2026-10-01T00:00:00Z,6537999.76,m,2026-10
+ercot_wind_solar_hsl_monthly,ercot:system,solar_hsl_mwh,2026-11-01T00:00:00Z,5248148.12,m,2026-11

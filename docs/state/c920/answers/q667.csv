@@ -1,0 +1,31 @@
+# Chain 920, q667: Which part of Texas paid the most for its power in 2026, and by how much more than Houston?
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:03:07Z
+# Careful: ERCOT's settlement point prices at its eight load zones, day-ahead (hourly) and, for the four with them in the table, real-time (15-minute), plain means of 2026 to 13 December, and of 2025 over the same days. A zone's price is not what its customers pay. Rows: each zone's mean, computed from the table's prices (2.4 million of them are not copied here); route 2 recounts each from the table.
+# ercot_zone_prices_history: Retrieved: 20261215T143026Z (UTC) by warehouse/connectors/ercot_zone_prices.py --write, from the workbooks its --pull saved; each row's retrieved_at is the time its own workbook was downloaded and vintage the time ERCOT published it
+# ercot_zone_prices_history: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+# ercot_zone_prices_history: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+table,entity,variable,ts_utc,value,role,label
+ercot_zone_prices_history,ercot:LZ_AEN,spp_dam,2025-01-01T00:00:00Z,37.3900746628131,spp_dam_LZ_AEN_2025,2025
+ercot_zone_prices_history,ercot:LZ_CPS,spp_dam,2025-01-01T00:00:00Z,37.428388728323704,spp_dam_LZ_CPS_2025,2025
+ercot_zone_prices_history,ercot:LZ_HOUSTON,spp_dam,2025-01-01T00:00:00Z,35.061448699421966,spp_dam_LZ_HOUSTON_2025,2025
+ercot_zone_prices_history,ercot:LZ_HOUSTON,spp_rtm,2025-01-01T00:00:00Z,33.65715528660886,spp_rtm_LZ_HOUSTON_2025,2025
+ercot_zone_prices_history,ercot:LZ_LCRA,spp_dam,2025-01-01T00:00:00Z,38.6850228805395,spp_dam_LZ_LCRA_2025,2025
+ercot_zone_prices_history,ercot:LZ_NORTH,spp_dam,2025-01-01T00:00:00Z,33.73376083815029,spp_dam_LZ_NORTH_2025,2025
+ercot_zone_prices_history,ercot:LZ_NORTH,spp_rtm,2025-01-01T00:00:00Z,32.885282092967245,spp_rtm_LZ_NORTH_2025,2025
+ercot_zone_prices_history,ercot:LZ_RAYBN,spp_dam,2025-01-01T00:00:00Z,33.9639619460501,spp_dam_LZ_RAYBN_2025,2025
+ercot_zone_prices_history,ercot:LZ_SOUTH,spp_dam,2025-01-01T00:00:00Z,33.66911247591522,spp_dam_LZ_SOUTH_2025,2025
+ercot_zone_prices_history,ercot:LZ_SOUTH,spp_rtm,2025-01-01T00:00:00Z,33.774356635356455,spp_rtm_LZ_SOUTH_2025,2025
+ercot_zone_prices_history,ercot:LZ_WEST,spp_dam,2025-01-01T00:00:00Z,43.126150048169556,spp_dam_LZ_WEST_2025,2025
+ercot_zone_prices_history,ercot:LZ_WEST,spp_rtm,2025-01-01T00:00:00Z,42.15647850433526,spp_rtm_LZ_WEST_2025,2025
+ercot_zone_prices_history,ercot:LZ_AEN,spp_dam,2026-01-01T00:00:00Z,38.27481334296724,spp_dam_LZ_AEN_2026,2026
+ercot_zone_prices_history,ercot:LZ_CPS,spp_dam,2026-01-01T00:00:00Z,37.918464595375724,spp_dam_LZ_CPS_2026,2026
+ercot_zone_prices_history,ercot:LZ_HOUSTON,spp_dam,2026-01-01T00:00:00Z,36.03931117533719,spp_dam_LZ_HOUSTON_2026,2026
+ercot_zone_prices_history,ercot:LZ_HOUSTON,spp_rtm,2026-01-01T00:00:00Z,34.15286277697495,spp_rtm_LZ_HOUSTON_2026,2026
+ercot_zone_prices_history,ercot:LZ_LCRA,spp_dam,2026-01-01T00:00:00Z,37.92198458574181,spp_dam_LZ_LCRA_2026,2026
+ercot_zone_prices_history,ercot:LZ_NORTH,spp_dam,2026-01-01T00:00:00Z,35.295651493256265,spp_dam_LZ_NORTH_2026,2026
+ercot_zone_prices_history,ercot:LZ_NORTH,spp_rtm,2026-01-01T00:00:00Z,33.43581737716763,spp_rtm_LZ_NORTH_2026,2026
+ercot_zone_prices_history,ercot:LZ_RAYBN,spp_dam,2026-01-01T00:00:00Z,35.50173289980732,spp_dam_LZ_RAYBN_2026,2026
+ercot_zone_prices_history,ercot:LZ_SOUTH,spp_dam,2026-01-01T00:00:00Z,34.55437981695569,spp_dam_LZ_SOUTH_2026,2026
+ercot_zone_prices_history,ercot:LZ_SOUTH,spp_rtm,2026-01-01T00:00:00Z,33.64924042630057,spp_rtm_LZ_SOUTH_2026,2026
+ercot_zone_prices_history,ercot:LZ_WEST,spp_dam,2026-01-01T00:00:00Z,36.43564065510597,spp_dam_LZ_WEST_2026,2026
+ercot_zone_prices_history,ercot:LZ_WEST,spp_rtm,2026-01-01T00:00:00Z,34.141297567437384,spp_rtm_LZ_WEST_2026,2026

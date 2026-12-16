@@ -1,0 +1,63 @@
+# Chain 920, q664: Was 2026 a harder year for America's grids than 2025?
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:03:07Z
+# Careful: The ERW's grid stress table, from EIA-930's hourly demand and generation of the seven grid operators: peak demand, the largest rise of demand less wind and solar over three evening hours, and net load (demand less wind less solar) at its lowest. 2026 runs to the end of October (ten months held); SPP's 2026 is not written (under 90% of its hours held).
+# grid_stress_yearly: Retrieved: 20261006T095058Z (UTC) by warehouse/derived/mix_stress.py
+# grid_stress_yearly: Source: erw:grid_stress EIA Form EIA-930 hourly demand and net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx), read by this run from warehouse/raw/eia930_emissions/20261004T021545Z/20261004T021550.248664Z_00002_CISO.xlsx; warehouse/raw/eia930_emissions/20261004T021545Z/20261004T021615.318504Z_00004_ERCO.xlsx; warehouse/ra
+# grid_stress_yearly: File holds 2394 rows, 2019-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 2394 rows: 2394 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+grid_stress_yearly,iso:caiso,evening_ramp_3h_max_mw,2025-01-01T00:00:00Z,20679.0,caiso_evening_ramp_3h_max_mw_2025,2025
+grid_stress_yearly,iso:caiso,evening_ramp_3h_max_mw,2026-01-01T00:00:00Z,23496.75,caiso_evening_ramp_3h_max_mw_2026,2026
+grid_stress_yearly,iso:caiso,months_held,2025-01-01T00:00:00Z,12.0,caiso_months_held_2025,2025
+grid_stress_yearly,iso:caiso,months_held,2026-01-01T00:00:00Z,10.0,caiso_months_held_2026,2026
+grid_stress_yearly,iso:caiso,peak_demand_mw,2025-01-01T00:00:00Z,43860.0,caiso_peak_demand_mw_2025,2025
+grid_stress_yearly,iso:caiso,peak_demand_mw,2026-01-01T00:00:00Z,49959.0,caiso_peak_demand_mw_2026,2026
+grid_stress_yearly,iso:ercot,evening_ramp_3h_max_mw,2026-01-01T00:00:00Z,32531.0,ercot_evening_ramp_3h_max_mw_2026,2026
+grid_stress_yearly,iso:ercot,evening_ramp_3h_max_mw,2025-01-01T00:00:00Z,27450.0,ercot_evening_ramp_3h_max_mw_2025,2025
+grid_stress_yearly,iso:ercot,months_held,2025-01-01T00:00:00Z,12.0,ercot_months_held_2025,2025
+grid_stress_yearly,iso:ercot,months_held,2026-01-01T00:00:00Z,10.0,ercot_months_held_2026,2026
+grid_stress_yearly,iso:ercot,peak_demand_mw,2025-01-01T00:00:00Z,83597.0,ercot_peak_demand_mw_2025,2025
+grid_stress_yearly,iso:ercot,peak_demand_mw,2026-01-01T00:00:00Z,91075.0,ercot_peak_demand_mw_2026,2026
+grid_stress_yearly,iso:isone,evening_ramp_3h_max_mw,2026-01-01T00:00:00Z,5657.0,isone_evening_ramp_3h_max_mw_2026,2026
+grid_stress_yearly,iso:isone,evening_ramp_3h_max_mw,2025-01-01T00:00:00Z,5909.0,isone_evening_ramp_3h_max_mw_2025,2025
+grid_stress_yearly,iso:isone,months_held,2026-01-01T00:00:00Z,10.0,isone_months_held_2026,2026
+grid_stress_yearly,iso:isone,months_held,2025-01-01T00:00:00Z,12.0,isone_months_held_2025,2025
+grid_stress_yearly,iso:isone,peak_demand_mw,2025-01-01T00:00:00Z,25898.0,isone_peak_demand_mw_2025,2025
+grid_stress_yearly,iso:isone,peak_demand_mw,2026-01-01T00:00:00Z,25289.0,isone_peak_demand_mw_2026,2026
+grid_stress_yearly,iso:miso,evening_ramp_3h_max_mw,2025-01-01T00:00:00Z,24339.0,miso_evening_ramp_3h_max_mw_2025,2025
+grid_stress_yearly,iso:miso,evening_ramp_3h_max_mw,2026-01-01T00:00:00Z,25272.0,miso_evening_ramp_3h_max_mw_2026,2026
+grid_stress_yearly,iso:miso,months_held,2025-01-01T00:00:00Z,12.0,miso_months_held_2025,2025
+grid_stress_yearly,iso:miso,months_held,2026-01-01T00:00:00Z,10.0,miso_months_held_2026,2026
+grid_stress_yearly,iso:miso,peak_demand_mw,2026-01-01T00:00:00Z,121514.0,miso_peak_demand_mw_2026,2026
+grid_stress_yearly,iso:miso,peak_demand_mw,2025-01-01T00:00:00Z,120343.0,miso_peak_demand_mw_2025,2025
+grid_stress_yearly,iso:nyiso,evening_ramp_3h_max_mw,2026-01-01T00:00:00Z,4693.0,nyiso_evening_ramp_3h_max_mw_2026,2026
+grid_stress_yearly,iso:nyiso,evening_ramp_3h_max_mw,2025-01-01T00:00:00Z,4071.0,nyiso_evening_ramp_3h_max_mw_2025,2025
+grid_stress_yearly,iso:nyiso,months_held,2025-01-01T00:00:00Z,12.0,nyiso_months_held_2025,2025
+grid_stress_yearly,iso:nyiso,months_held,2026-01-01T00:00:00Z,10.0,nyiso_months_held_2026,2026
+grid_stress_yearly,iso:nyiso,peak_demand_mw,2025-01-01T00:00:00Z,31857.0,nyiso_peak_demand_mw_2025,2025
+grid_stress_yearly,iso:nyiso,peak_demand_mw,2026-01-01T00:00:00Z,31097.0,nyiso_peak_demand_mw_2026,2026
+grid_stress_yearly,iso:pjm,evening_ramp_3h_max_mw,2025-01-01T00:00:00Z,21681.0,pjm_evening_ramp_3h_max_mw_2025,2025
+grid_stress_yearly,iso:pjm,evening_ramp_3h_max_mw,2026-01-01T00:00:00Z,23524.0,pjm_evening_ramp_3h_max_mw_2026,2026
+grid_stress_yearly,iso:pjm,months_held,2026-01-01T00:00:00Z,10.0,pjm_months_held_2026,2026
+grid_stress_yearly,iso:pjm,months_held,2025-01-01T00:00:00Z,12.0,pjm_months_held_2025,2025
+grid_stress_yearly,iso:pjm,peak_demand_mw,2026-01-01T00:00:00Z,162648.0,pjm_peak_demand_mw_2026,2026
+grid_stress_yearly,iso:pjm,peak_demand_mw,2025-01-01T00:00:00Z,160560.0,pjm_peak_demand_mw_2025,2025
+grid_stress_yearly,iso:spp,evening_ramp_3h_max_mw,2025-01-01T00:00:00Z,10933.0,spp_evening_ramp_3h_max_mw_2025,2025
+grid_stress_yearly,iso:spp,months_held,2025-01-01T00:00:00Z,12.0,spp_months_held_2025,2025
+grid_stress_yearly,iso:spp,peak_demand_mw,2025-01-01T00:00:00Z,54411.0,spp_peak_demand_mw_2025,2025
+grid_stress_yearly,iso:caiso,net_load_min_mw,2022-01-01T00:00:00Z,1938.0,caiso_net_load_min_mw_2022,2022
+grid_stress_yearly,iso:caiso,net_load_min_mw,2020-01-01T00:00:00Z,4623.333,caiso_net_load_min_mw_2020,2020
+grid_stress_yearly,iso:caiso,net_load_min_mw,2021-01-01T00:00:00Z,3021.0,caiso_net_load_min_mw_2021,2021
+grid_stress_yearly,iso:caiso,net_load_min_mw,2025-01-01T00:00:00Z,1379.0,caiso_net_load_min_mw_2025,2025
+grid_stress_yearly,iso:caiso,net_load_min_mw,2026-01-01T00:00:00Z,-1341.5,caiso_net_load_min_mw_2026,2026
+grid_stress_yearly,iso:caiso,net_load_min_mw,2019-01-01T00:00:00Z,5249.0,caiso_net_load_min_mw_2019,2019
+grid_stress_yearly,iso:caiso,net_load_min_mw,2024-01-01T00:00:00Z,556.0,caiso_net_load_min_mw_2024,2024
+grid_stress_yearly,iso:caiso,net_load_min_mw,2023-01-01T00:00:00Z,1658.0,caiso_net_load_min_mw_2023,2023
+grid_stress_yearly,iso:caiso,net_load_min_mw,2022-01-01T00:00:00Z,1938.0,nl,2022
+grid_stress_yearly,iso:caiso,net_load_min_mw,2020-01-01T00:00:00Z,4623.333,nl,2020
+grid_stress_yearly,iso:caiso,net_load_min_mw,2021-01-01T00:00:00Z,3021.0,nl,2021
+grid_stress_yearly,iso:caiso,net_load_min_mw,2025-01-01T00:00:00Z,1379.0,nl,2025
+grid_stress_yearly,iso:caiso,net_load_min_mw,2026-01-01T00:00:00Z,-1341.5,nl,2026
+grid_stress_yearly,iso:caiso,net_load_min_mw,2019-01-01T00:00:00Z,5249.0,nl,2019
+grid_stress_yearly,iso:caiso,net_load_min_mw,2024-01-01T00:00:00Z,556.0,nl,2024
+grid_stress_yearly,iso:caiso,net_load_min_mw,2023-01-01T00:00:00Z,1658.0,nl,2023
+grid_stress_yearly,iso:caiso,net_load_min_wind_solar_share_pct,2026-01-01T00:00:00Z,110.407,ws26,2026
