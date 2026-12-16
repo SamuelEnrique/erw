@@ -1,0 +1,4 @@
+559c559
+< thirty_q_c910.json:sb04	none (none: )	What would a 40 MW load running every hour have paid for day-ahead energy at NP15 in 2025, with its tons of CO2 at CAISO's average rate?
+---
+> thirty_q_c910.json:sb04	flat_load_dollars_tons	What would a 40 MW load running every hour have paid for day-ahead energy at NP15 in 2025, with its tons of CO2 at CAISO's average rate?

@@ -1,0 +1,3 @@
+[{"key": "sb04", "question": "What would a 40 MW load running every hour have paid for day-ahead energy at NP15 in 2025, with its tons of CO2 at CAISO's average rate?"},
+ {"key": "flat", "question": "What would a flat 40 MW load have paid for day-ahead power at NP15 in 2025, and how many tons of CO2 at CAISO's average rate?"},
+ {"key": "dc", "question": "What would a 40 MW data center have paid for day-ahead power at NP15 in 2025, and its tons of CO2?"}]

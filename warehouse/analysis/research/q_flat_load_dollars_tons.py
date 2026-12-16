@@ -1058,3 +1058,13 @@ def _period(question, in_dir, grids, asked):      # noqa: F811
     if b > pd.Timestamp.now(tz="UTC"):
         raise NoData(f"the {'first' if first else 'second'} half of {year} is not over; this answer reads a half of a year once it is over")
     return a, b, f"in the {'first' if first else 'second'} half of {year}"
+
+
+# chain 910 (session 23205, the seventeenth thirty's sb04, "What would a 40 MW load running every hour have paid for day-ahead energy at NP15
+# in 2025, with its tons of CO2 at CAISO's average rate?", taken by no answer: no flat word). A load that runs (draws, operates) every hour,
+# each hour or all hours is a flat load
+RUN_EVERY_205 = tuple(f" {v} {e} hour{s} " for v in ("running", "runs", "ran", "run", "drawing", "draws", "drew", "operating", "operates",
+                                                       "operated", "on")
+                      for e, s in (("every", ""), ("each", ""), ("all", "s"), ("in every", ""), ("for every", "")))
+FLAT_WORDS = FLAT_WORDS + RUN_EVERY_205
+MATCH[0] = tuple(MATCH[0]) + RUN_EVERY_205
