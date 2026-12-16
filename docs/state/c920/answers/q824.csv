@@ -1,5 +1,5 @@
 # Chain 920, q824: In the first two weeks of December 2026, which of the country's large grids used the most more power than in the same days of 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
 # Careful: In part: eia930_all_demand holds 26 August to 15 December 2026 only, so no December 2025. EIA-930 hourly demand, MW: the mean of the hours held from 1 to 15 December 2026 (UTC days) against 1 to 15 November 2026, for the seven ISO grids and the lower 48.
 # eia930_all_demand: Rebuilt from the ERW archive by warehouse/archive/restore.py through the session 29 map (warehouse/metadata/table_migrations.csv), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia930_all_demand: Retrieved: 20261216T080357Z (UTC), the newest retrieval of its members (eia930_us48_demand); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.

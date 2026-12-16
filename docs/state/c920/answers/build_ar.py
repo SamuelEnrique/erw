@@ -308,6 +308,14 @@ def main():
     t = max(zz, key=lambda z: (f[f"{z}_change_twh"], z)); tp = max(zz, key=lambda z: (f[f"{z}_change_pct"], z))
     set_("q830", f, "top_twh", t); set_("q830", f, "top_pct", tp); set_("q830", f, "zones_down", sum(f[f"{z}_change_twh"] < 0 for z in zz))
     set_("q830", f, "top_twh_share_of_system_growth_pct", 100 * f[f"{t}_change_twh"] / f["system_change_twh"])
+    # round Y42 (Y34's charts): each zone's month, 2026 against 2025, Central time
+    sm = zl.assign(mo_=zl.mo).groupby(["z", "y", "mo_"]).value.sum()
+    for z in zs:
+        for m in range(1, 12):
+            a_, b_ = float(sm[(z, 2025, m)]), float(sm[(z, 2026, m)])
+            set_("q830", f, f"{z}_m{m:02d}_twh_2025", a_ / 1e6); set_("q830", f, f"{z}_m{m:02d}_twh_2026", b_ / 1e6)
+            set_("q830", f, f"{z}_m{m:02d}_change_pct", 100 * (b_ / a_ - 1))
+            rows.append(row(T, f"ercot:{z}", "load_change_pct_month", f"2026-{m:02d}-01T00:00:00Z", 100 * (b_ / a_ - 1), "month_change_pct", f"{z} {m:02d}"))
     A["q830"]["sentence"] = (f"The {ZONE[t]} zone: it used {f[f'{t}_change_twh']:.1f} TWh more from January to November 2026 than in 2025 ({f[f'{t}_change_pct']:.1f}%), "
                              f"{f['top_twh_share_of_system_growth_pct']:.0f}% of ERCOT's rise of {f['system_change_twh']:.1f} TWh ({f['system_change_pct']:.1f}%); the "
                              f"fastest was the {ZONE[tp]} zone, {f[f'{tp}_change_pct']:.0f}% more.")
@@ -378,10 +386,17 @@ def main():
             for fu in ("wind", "solar"):
                 set_("q833", f, f"{e}_{fu}_{y}_mwh", float(x[(x.variable == f"curtailed_{fu}_mwh") & x.d.isin(dw)].value.sum()) if len(dw) else 0)
     set_("q833", f, "SPP_wind_change_pct", 100 * (f["SPP_wind_2026_mwh"] / f["SPP_wind_2025_mwh"] - 1))
+    # round Y42 (Y33's charts): each day's wind curtailed, 1 to 15 December, 2025 and 2026
+    for r_ in sp[(sp.e == "SPP") & (sp.variable == "curtailed_wind_mwh")].itertuples():
+        set_("q833", f, f"SPP_wind_day_{r_.d}", float(r_.value))
+        if r_.y in ("2025", "2026"):
+            rows.append(row(T, "spp:SPP", "curtailed_wind_mwh", r_.ts_utc, r_.value, "day", r_.d))
     yr = sp[(sp.e == "SPP") & (sp.variable == "curtailed_wind_mwh")].groupby("y").value.sum()
     for y, x in yr.items():
         rows.append(row(T, "spp:SPP", "curtailed_wind_mwh_1_to_15_december", f"{y}-12-01T00:00:00Z", x, "wind_curtailed", y))
     set_("q833", f, "years", int(len(yr))); set_("q833", f, "top_year", max(yr.index, key=lambda y: (yr[y], y)))
+    for y, x in yr.items():
+        set_("q833", f, f"SPP_wind_1_to_15_dec_{y}_mwh", float(x))
     set_("q833", f, "rank_2026", sorted(yr.index, key=lambda y: -yr[y]).index("2026") + 1)
     A["q833"]["sentence"] = (f"The central plains' grid (SPP) held back {f['SPP_wind_2026_mwh'] / 1e3:,.0f} thousand MWh of wind power from 1 to 15 December 2026, "
                              f"{f['SPP_wind_change_pct'] / 100 + 1:.1f} times the same days of 2025 ({f['SPP_wind_2025_mwh'] / 1e3:,.0f} thousand), and the most for those "

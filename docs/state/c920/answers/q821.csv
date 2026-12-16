@@ -1,5 +1,5 @@
 # Chain 920, q821: What did a gallon of jet fuel cost on the Gulf Coast in the first weeks of December 2026, before the holiday flights, against the same weeks of 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
 # Careful: EIA's daily spot price of kerosene-type jet fuel, US Gulf Coast, USD per gallon: the mean of the trading days from 1 December to the last day held (8 December), each year from 1990, the same calendar days each year.
 # eia_product_spot_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows
 # eia_product_spot_prices: Retrieved: 20261211T145221Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

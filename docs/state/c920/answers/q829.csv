@@ -1,5 +1,5 @@
 # Chain 920, q829: Which pair of neighbouring grids traded the most power in November 2026, and how did it compare with November 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
 # Careful: EIA-930 interchange between pairs of balancing authorities (x_level ba), the month's net flow, MWh; a pair counts in a November when both sides reported at least 95% of the month's hours. Negative: power flows from the second named to the first.
 # interchange_pair_monthly: Retrieved: 20261215T183556Z (UTC) by warehouse/derived/interchange_pairs.py
 # interchange_pair_monthly: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md

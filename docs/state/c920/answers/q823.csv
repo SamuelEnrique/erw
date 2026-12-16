@@ -1,5 +1,5 @@
 # Chain 920, q823: How much distillate (diesel and heating oil) did America ship abroad each week in November 2026, against November 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
 # Careful: In part: the weekly table holds no distillate series. EIA's weekly exports of all petroleum products (WRPEXUS2), thousand barrels a day, the mean of the weeks ending in November, with crude oil (WCREXUS2) and the total (WTTEXUS2) beside it.
 # eia_petroleum_trade_weekly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows
 # eia_petroleum_trade_weekly: Retrieved: 20261211T145221Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

@@ -1,5 +1,5 @@
 # Chain 920, q839: What did California pay for its regulation reserves in 2026 so far, against the same span of 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
 # Careful: CAISO's day-ahead ancillary service prices, the expanded system region (AS_CAISO_EXP), which carries the prices (the system region is 0 in nearly every hour), USD per MW of capacity held for an hour: the mean of the hours of 1 January to 15 December (Pacific), each year; regulation up (RU) and down (RD), spinning (SR) and non-spinning (NR) reserve.
 # caiso_as_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # caiso_as_prices: Retrieved: 20261216T085145Z (UTC) by warehouse/connectors/caiso_as_prices.py

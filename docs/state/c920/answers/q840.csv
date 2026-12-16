@@ -1,5 +1,5 @@
 # Chain 920, q840: How cold was the coldest hour of the first two weeks of December 2026 at the airports beside each grid, against the same days of 2025?
-# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:54:46Z
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
 # Careful: In part: weather_obs_hourly begins 21 September 2026, so no December 2025. The National Weather Service's hourly temperature, degrees F, at the seven airports the ERW reads for the grids: the lowest of 1 to 15 December 2026 (UTC days) against the lowest of 1 to 15 November 2026.
 # weather_obs_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # weather_obs_hourly: Source: nws:observations National Weather Service API, https://api.weather.gov/stations/<station>/observations
