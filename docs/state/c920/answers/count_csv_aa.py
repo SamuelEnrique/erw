@@ -35,31 +35,37 @@ def series(table, entity, variable=None):
 
 
 def main():
-    # q481: the day-ahead demand forecast's miss for the lower 48 (eia930:US48, the region row), Christmas Day against the other
-    # days of 1 to 24 December, each December 2018 to 2025. A day is the Eastern day (05:00 UTC to 04:00 UTC the next day); its
-    # miss is the sum of the hours' absolute misses over the sum of the hours' demand, percent; only unscreened hours
-    # (x_screened 0); a day with fewer than 24 such hours is left out.
+    # q481: the day-ahead demand forecast's miss, Christmas Day against the other days of 1 to 24 December, for each of EIA's 13
+    # regions of the lower 48 (x_level region) and each December 2018 to 2025. The table holds no lower-48 row, and an hour with all
+    # 13 regions unscreened is rare (found at the first two runs, before route 1 was written), so each region is taken alone. A day
+    # is the Eastern day (05:00 UTC to 04:00 UTC the next day); its miss is the sum of the unscreened hours' absolute misses
+    # (x_screened 0) over the sum of those hours' demand, percent; a day with fewer than 24 such hours is left out, and a December
+    # with fewer than 20 ordinary days. Counted: the region-Decembers held, those whose Christmas missed by more than their median
+    # ordinary day, and the medians over all region-Decembers of the Christmas miss and of the ordinary days' median miss.
     ab = collections.defaultdict(float); dm = collections.defaultdict(float); nh = collections.Counter()
     for r in rows("eia930_forecast_error_hourly"):
-        if r["entity"] != "eia930:US48" or r["x_screened"] != "0" or r["value"] == "":
+        if r["x_level"] != "region" or r["x_screened"] != "0" or r["value"] == "":
+            continue
+        if r["ts_utc"][5:7] != "12":
             continue
         t = datetime.datetime.strptime(r["ts_utc"][:13], "%Y-%m-%dT%H") - datetime.timedelta(hours=5)
         if t.month != 12 or t.day > 25:
             continue
-        k = t.date(); ab[k] += abs(float(r["value"])); dm[k] += float(r["x_demand_mw"]); nh[k] += 1
-    xm, od = [], []
-    for y in range(2018, 2026):
-        days = [d for d in ab if d.year == y and nh[d] == 24]
-        x = [d for d in days if d.day == 25]
-        o = sorted(100 * ab[d] / dm[d] for d in days if d.day <= 24)
-        if not x or len(o) < 20:
-            continue
-        xp = 100 * ab[x[0]] / dm[x[0]]
-        med = (o[len(o) // 2] + o[(len(o) - 1) // 2]) / 2
-        put("q481", f"xmas_miss_pct_{y}", xp); put("q481", f"dec_median_miss_pct_{y}", med)
-        put("q481", f"xmas_rank_{y}", 1 + sum(v > xp for v in o))
-        xm.append(xp); od.append(med)
-    put("q481", "years", len(xm)); put("q481", "years_xmas_worse", sum(a > b for a, b in zip(xm, od)))
+        k = (r["entity"], t.date()); ab[k] += abs(float(r["value"])); dm[k] += float(r["x_demand_mw"]); nh[k] += 1
+
+    def med(v):
+        v = sorted(v); return (v[len(v) // 2] + v[(len(v) - 1) // 2]) / 2
+    xs, ms_ = [], []
+    for e in sorted({k[0] for k in ab}):
+        for y in range(2018, 2026):
+            days = [k for k in ab if k[0] == e and k[1].year == y and nh[k] == 24 and dm[k] > 0]
+            x = [k for k in days if k[1].day == 25]
+            o = [100 * ab[k] / dm[k] for k in days if k[1].day <= 24]
+            if not x or len(o) < 20:
+                continue
+            xs.append(100 * ab[x[0]] / dm[x[0]]); ms_.append(med(o))
+    put("q481", "region_decembers", float(len(xs))); put("q481", "xmas_worse", float(sum(a_ > b_ for a_, b_ in zip(xs, ms_))))
+    put("q481", "xmas_miss_median_pct", med(xs)); put("q481", "ordinary_miss_median_pct", med(ms_))
 
     # q482: the reserve held for this winter is not in the tables (no grid's 2026-27 winter assessment); held: CAISO's own
     # summer 2026 assessment, and EIA-411's last release (November 2016), whose winter figures for 2026 are projections
@@ -106,10 +112,12 @@ def main():
         put("q485", f"onrr_oil_bbl_{y}", on[y]); put("q485", f"us_oil_bbl_{y}", usb[y]); put("q485", f"share_pct_{y}", 100 * on[y] / usb[y])
         put("q485", f"offshore_share_pct_{y}", 100 * off[y] / usb[y])
 
-    # q486: gas plant liquids' field production (kbbl/d) beside crude's (kbbl/d), the year's mean of months, 2025 and 2010;
-    # liquids' share of the two together, percent
+    # q486: gas plant liquids' field production (kbbl/d) beside crude's (kbbl/d), the year's mean of months, 2025 and 2015 (crude
+    # is held from 2015 only, in eia_petroleum_snd_monthly; found at the first run, before route 1 was written); liquids' share of
+    # the two together, percent; the liquids alone in 2010
     ngl = series("eia_ngl_production_monthly", "eia_ngl_production:M_EPL2_FPF_NUS_MBBLD", "field_production_per_day")
-    for y in ("2025", "2010"):
+    put("q486", "ngl_kbd_2010", sum(ngl[m] for m in ngl if m[:4] == "2010") / 12)
+    for y in ("2025", "2015"):
         a = [ngl[m] for m in ngl if m[:4] == y]; c = [us[m] for m in us if m[:4] == y]
         assert len(a) == 12 and len(c) == 12, y
         put("q486", f"ngl_kbd_{y}", sum(a) / 12); put("q486", f"crude_kbd_{y}", sum(c) / 12)
@@ -228,7 +236,7 @@ def main():
         put("q497", f"supplier_share_pct_{y}", 100 * (pc[("B", y)] + pc[("D", y)]) / (pc[("A", y)] + pc[("B", y)] + pc[("D", y)]))
 
     # q498: utilities' efficiency programs, every state's 'reporting_year' rows of all sectors (TOT): energy savings (MWh) and
-    # costs (incentives plus all other, USD), 2024 (the newest) and 2014; the states holding a figure each year
+    # costs (incentives plus all other, USD), the newest year held and the first; the states holding a figure each year
     sv = collections.defaultdict(float); co = collections.defaultdict(float); ns = collections.Counter()
     for r in rows("eia_energy_efficiency_state_annual"):
         e = r["entity"].split(":")
@@ -239,7 +247,8 @@ def main():
             sv[y] += float(r["value"]); ns[y] += 1
         elif r["variable"] in ("customer_incentive", "all_other_costs"):
             co[y] += float(r["value"])
-    for y in ("2024", "2014"):
+    # the reporting-year rows end with 2019 (found at the first run, before route 1 was written): 2019 and 2013, the first held
+    for y in ("2019", "2013"):
         put("q498", f"savings_mwh_{y}", sv[y]); put("q498", f"cost_usd_{y}", co[y]); put("q498", f"states_{y}", float(ns[y]))
     put("q498", "savings_max_year", float(max(sv, key=sv.get))); put("q498", "savings_max", max(sv.values()))
 
