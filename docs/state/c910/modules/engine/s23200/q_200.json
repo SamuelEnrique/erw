@@ -1,0 +1,5 @@
+[{"key": "span", "question": "From March to May 2025, what was the spread between ERCOT's Houston and West hub real-time prices on average?"},
+ {"key": "ld05", "question": "How wide was the gap between the average day-ahead prices at ERCOT's Houston and West hubs in 2025?"},
+ {"key": "lead", "question": "In 2024, what was the difference between the average day-ahead prices at ERCOT's North and South hubs?"},
+ {"key": "middle", "question": "What was, over 2025, the spread between ERCOT's Houston and West hub day-ahead prices?"},
+ {"key": "dagap", "question": "What was the gap between day-ahead and real-time prices at ERCOT's North hub in 2024?"}]

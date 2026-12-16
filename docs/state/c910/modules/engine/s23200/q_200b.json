@@ -1,0 +1,54 @@
+[
+ {
+  "key": "s03",
+  "question": "What was the average gap between day-ahead and real-time prices at ERCOT's North hub in October 2026?"
+ },
+ {
+  "key": "v01",
+  "question": "Over the last twelve months, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours, and how wide was it?"
+ },
+ {
+  "key": "l03",
+  "question": "What was the average gap between day-ahead and real-time prices at ERCOT's North hub in 2025?"
+ },
+ {
+  "key": "ib03",
+  "question": "What was the spread between the highest and the lowest day-ahead hour at ERCOT's West hub on an average day in 2025?"
+ },
+ {
+  "key": "ld05",
+  "question": "How wide was the gap between the average day-ahead prices at ERCOT's Houston and West hubs in 2025?"
+ },
+ {
+  "key": "od02",
+  "question": "Across 2025, what was the average gap between the dearest and the cheapest day-ahead hour of each day at SP15?"
+ },
+ {
+  "key": "pb01",
+  "question": "Over 2025, what was the average gap between the 10-year and the 2-year Treasury yield, in basis points?"
+ },
+ {
+  "key": "ra03",
+  "question": "At ERCOT's Houston hub, what was the average gap between the day's highest and lowest day-ahead hour in August 2025, against February 2025?"
+ },
+ {
+  "key": "n04",
+  "question": "In 2024, which ERCOT hub had the widest average daily gap between its one dearest and its one cheapest real-time hour?"
+ },
+ {
+  "key": "n05",
+  "question": "In July 2025, which ERCOT hub had the widest average daily gap between its four dearest and its four cheapest real-time hours?"
+ },
+ {
+  "key": "k12",
+  "question": "Over the last twelve months, what was the average daily gap between the two dearest and the two cheapest real-time hours at ERCOT's North hub, against the South hub?"
+ },
+ {
+  "key": "k13",
+  "question": "Over the last twelve months, what was the average daily gap between the four dearest and the four cheapest day-ahead hours at CAISO's SP15 hub?"
+ },
+ {
+  "key": "p13",
+  "question": "What was the gap between the mean day-ahead and the mean real-time price at ERCOT's Houston hub in August 2025?"
+ }
+]

@@ -674,6 +674,34 @@ def _sides_between(question, groups):
     return [(q[a:b], "What was the " + words + q[a:b] + rest + "?") for a, b in ((a1, b1), (a2, b2))]
 
 
+# chain 910 (session 23200, found while mending the seventeenth thirty's se01): "From March to May 2025, what was the spread between ERCOT's
+# Houston and West hub real-time prices on average?" was set side by side with the words before "between" dropped, so each side read the
+# latest month held (October 2026): a period said first was lost. The words before the question word ("From March to May 2025") now lead
+# each side's question. A period or a year said between the question word and "between" ("what was, over 2025, the spread between") is not
+# carried, so the question is not read side by side and the answer refuses or reads it whole
+QUESTION_WORD_200 = re.compile(r"(?<![a-z0-9])(?:what|how|which|when|by how much|in which)(?![a-z0-9])")
+PERIOD_WORD_200 = re.compile(r"(?<![a-z0-9])(?:(?:19|20)\d\d|january|february|march|april|may|june|july|august|september|october|november|"
+                             r"december|summer|winter|spring|autumn|quarter|half)(?![a-z0-9])")
+_sides_between_200 = _sides_between
+
+
+def _sides_between(question, groups):      # noqa: F811
+    got = _sides_between_200(question, groups)
+    if not got:
+        return got
+    q = re.sub(r"\s+", " ", question or "").strip()
+    low = q.lower()
+    m = BETWEEN.search(low)
+    w = QUESTION_WORD_200.search(low[:m.start()])
+    lead = q[:w.start()].strip(" ,;:") if w else q[:m.start()].strip(" ,;:")
+    middle = low[w.start():m.start()] if w else ""
+    if PERIOD_WORD_200.search(middle):
+        return None
+    if not lead:
+        return got
+    return [(side, f"{lead}, {one[0].lower()}{one[1:]}") for side, one in got]
+
+
 # chain 910 (session 23097, the eleventh thirty's md06, "Which curtailed more wind in 2025, SPP or CAISO, and by how many MWh?", refused as
 # naming more than one grid): two or three sides named next to each other and joined by "or" ("SPP or CAISO", "in CAISO or in ERCOT",
 # "ERCOT, CAISO or SPP") are set against each other, when the question asks which, or holds a comparative (more, less, longer, cheaper).
