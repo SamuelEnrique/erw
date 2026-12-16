@@ -35,7 +35,7 @@
 - Every reader who named a fault named the same one, the base: homes with gas against all homes (all nine).
 - Every outsider asked for Ohio.
 
-**T7 passes R4 in every draw** on the outsider, homes against businesses. Two pass-ons: "a coworker at school, as a 'did you know we pay more than they do'" (O d2), and "grumbled about it to my husband or coworkers" (O d3). Every reader who named a fault named the same one: it does not say why (eight of nine).
+**T7 passes R4 in every draw** on the outsider, homes against businesses. Two pass-ons: "a coworker at school, as a 'did you know we pay more than they do'" (O d2), and "grumbled about it to my husband or coworkers" (O d3). Every reader named the same fault: it does not say why (all nine).
 
 **T8 is dead.** Six professionals stopped and two would pass it on, as "a check on data-centre demand hype" (I d1) or "a counterpoint" (I d3). Every one of them named the fault, and the tables show it is worse than they said (see "Faults").
 
@@ -55,7 +55,7 @@ The checks are `runs/c920/faults_y15.py` (csv module only) and its output `runs/
 | T4 | The gas bill of homes with gas against the electricity bill of all homes, two different groups (all nine) | **True.** 73.7 million homes bought gas (2024, the newest year held), 51% of the 144.6 million electricity accounts of January 2026. The tables do not hold the electricity bill of gas homes alone | The mended line names each group and makes no claim about one household; it says about half of homes have gas |
 | T4 | No Ohio (O d1, O d2, O d3) | Ohio, January 2026: gas $200.67 for a home with gas, electricity $195.28 for the average home; gas the bigger | Ohio is named in the line and drawn in the bars |
 | T4 | Last January's numbers (O d1) | True: January 2026 is the newest January held | The line says January 2026 |
-| T7 | Hints at unfairness without saying why: the cost of serving homes (I d1, I d2, I d3, E d1, E d2, E d3, O d2, O d3) | The tables hold no costs. They hold use: the average business account used 76.9 MWh in 2025, 7.3 times a home's 10.5 | The mended line gives the use beside the price; the reason is for Samuel's words |
+| T7 | Hints at unfairness without saying why: the cost of serving homes (all nine) | The tables hold no costs. They hold use: the average business account used 76.9 MWh in 2025, 7.3 times a home's 10.5 | The mended line gives the use beside the price; the reason is for Samuel's words |
 | T7 | Demand charges are left out of the comparison (E d2) | **Not so.** The price is the year's revenue over its kWh, so fixed and demand charges are inside both | The source line says so |
 | T7 | No Ohio (O d1, O d3) | Ohio 2025: homes 16.9 cents, businesses 11.6 | Ohio is named in the line and drawn in the bars |
 | T8 | One day is weather; a 0.4% miss says little about growth (I d1, I d2, I d3, E d1, E d2, E d3) | **True, and the post misleads.** The average day of January to November was 12.13 million MWh in 2026 against 11.77 in 2025 (+3.1%); June to August 13.86 against 13.36 (+3.7%); the ten busiest days averaged 15.00 against 14.90 | Dead: its point (no growth) is the opposite of what the year shows |
