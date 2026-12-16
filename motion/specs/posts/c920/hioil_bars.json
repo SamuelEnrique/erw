@@ -111,7 +111,57 @@
    "safeTop": 0,
    "safeBottom": 190,
    "scale": 1.15,
-   "titleLines": 4
+   "titleLines": 4,
+   "tickerScale": 1.5,
+   "notes": [
+    {
+     "i": 0,
+     "series": 0,
+     "text": [
+      "Hawaii's coal power",
+      "ended in 2022, and",
+      "oil took its place"
+     ],
+     "anchor": "left",
+     "dx": -70,
+     "dy": -510,
+     "tone": "ink"
+    },
+    {
+     "i": 1,
+     "series": 0,
+     "text": [
+      "none",
+      "since 2023"
+     ],
+     "anchor": "center",
+     "dy": -370,
+     "tone": "ink"
+    },
+    {
+     "i": 2,
+     "series": 0,
+     "text": [
+      "the sun,",
+      "8% to 25%"
+     ],
+     "anchor": "center",
+     "dy": -40,
+     "tone": "cardinal"
+    },
+    {
+     "i": 4,
+     "series": 0,
+     "text": [
+      "the power made from oil",
+      "rose 6.5% from 2016"
+     ],
+     "anchor": "left",
+     "dx": -615,
+     "dy": 470,
+     "tone": "ink"
+    }
+   ]
   }
  },
  "facts": {

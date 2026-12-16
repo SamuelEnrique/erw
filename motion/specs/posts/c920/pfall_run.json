@@ -164,7 +164,55 @@
    "safeBottom": 190,
    "scale": 1.2,
    "titleLines": 4,
-   "yMax": 18.5
+   "yMax": 18,
+   "notes": [
+    {
+     "i": 1,
+     "series": 0,
+     "text": [
+      "down in 2002"
+     ],
+     "anchor": "left",
+     "dx": 12,
+     "dy": 46,
+     "tone": "ink"
+    },
+    {
+     "i": 17,
+     "series": 0,
+     "text": [
+      "down in 2016",
+      "and 2018, the last"
+     ],
+     "anchor": "left",
+     "dx": 12,
+     "dy": 56,
+     "tone": "ink"
+    },
+    {
+     "i": 7,
+     "series": 0,
+     "text": [
+      "it went up in",
+      "21 of 24 years"
+     ],
+     "anchor": "center",
+     "dy": -120,
+     "tone": "ink"
+    },
+    {
+     "i": 0,
+     "series": 0,
+     "at": "plot",
+     "px": 0.02,
+     "py": 0.1,
+     "text": [
+      "the price on the bill, not adjusted for inflation"
+     ],
+     "anchor": "left",
+     "tone": "ink"
+    }
+   ]
   }
  },
  "facts": {

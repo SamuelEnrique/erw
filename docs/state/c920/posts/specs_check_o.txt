@@ -171,3 +171,5 @@ ok   hawaii: oil's MWh +6.5%: said 6.5, figure 6.5
 ok   hawaii: coal's last year 2022: said 2022, figure 2022
 ok   hawaii: as route 1: said 2022, figure 2022
 ok   hawaii: 2023 oil 67.0%: said 67.0, figure 67.0
+ok   hawaii: rooftops 7% (2016) as route 1: said 7.3229497300661635, figure 7.322949730066165
+ok   hawaii: rooftops 16% (2026) as route 1: said 16.214134784686827, figure 16.214134784686827

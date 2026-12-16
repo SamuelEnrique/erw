@@ -158,7 +158,7 @@
   "ig": {
    "safeTop": 0,
    "safeBottom": 190,
-   "scale": 1.2,
+   "scale": 1.3,
    "titleLines": 4,
    "notes": [
     {
@@ -174,11 +174,22 @@
      "tone": "ink"
     },
     {
+     "i": 9,
+     "series": 0,
+     "anchor": "center",
+     "dy": 200,
+     "tone": "ink",
+     "text": [
+      "67% in 2023,",
+      "the year after coal's last"
+     ]
+    },
+    {
      "i": 2,
      "series": 0,
      "at": "plot",
      "px": 0.03,
-     "py": 0.58,
+     "py": 0.4,
      "text": [
       "2016: oil 62%,",
       "coal 14%, the sun 8%"
@@ -187,22 +198,35 @@
      "tone": "ink"
     },
     {
-     "i": 6,
+     "i": 5,
      "series": 0,
      "at": "plot",
      "px": 0.03,
-     "py": 0.69,
+     "py": 0.585,
      "anchor": "left",
      "tone": "ink",
      "text": [
       "the power made from oil",
       "rose 6.5% from 2016"
      ]
+    },
+    {
+     "i": 7,
+     "series": 0,
+     "at": "plot",
+     "px": 0.03,
+     "py": 0.77,
+     "anchor": "left",
+     "tone": "cardinal",
+     "text": [
+      "rooftop panels: 7% in 2016,",
+      "16% in 2026"
+     ]
     }
    ],
    "endAt": {
     "px": 0.97,
-    "py": 0.3
+    "py": 0.44
    }
   }
  },
