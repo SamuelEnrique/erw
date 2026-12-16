@@ -142,6 +142,7 @@ def q1003():
         put("q1003", f"bcf_d_{y}", s[y] / sum(days(f"{y}-{k:02d}") for k in range(1, 8)) / 1e3)
     put("q1003", "rank_2026", ranks(s, "2026")[0]); put("q1003", "max_year", ranks(s, "2026")[1]); put("q1003", "change_pct", pct(s["2026"], s["2025"]))
     put("q1003", "times_2015", s["2026"] / s["2015"]); put("q1003", "jul_2026_mmcf", m["2026-07"])
+    o = sorted(s, key=lambda y: (-s[y], y)); put("q1003", "second_year", o[1]); put("q1003", "years_rising_since_2015", sum(1 for y in range(2016, 2027) if s[str(y)] > s[str(y - 1)]))
 
 
 def q1004():
@@ -197,9 +198,16 @@ def q1006():
 def q1007():
     tot = collections.Counter(); per = collections.Counter(); nm = {}; mo = collections.defaultdict(set)
     for r in rows("boem_ogor_lease_production_monthly"):
-        if r["variable"] == "oil_production" and r["value"] and r["ts_utc"][:4] in YRS and r["ts_utc"][5:7] <= "06":
-            y = r["ts_utc"][:4]; v = float(r["value"]); tot[y] += v; per[(y, r["entity"])] += v; nm[r["entity"]] = r["node"]; mo[y].add(r["ts_utc"][:7])
+        if r["variable"] == "oil_production" and r["value"] and r["ts_utc"][5:7] <= "06":
+            y = r["ts_utc"][:4]; v = float(r["value"]); tot[y] += v; mo[y].add(r["ts_utc"][:7])
+            if y in YRS:
+                per[(y, r["entity"])] += v; nm[r["entity"]] = r["node"]
     assert all(len(mo[y]) == 6 for y in YRS)
+    al = {y: tot[y] for y in tot if len(mo[y]) == 6}
+    for y in sorted(al):
+        put("q1007", f"jan_jun_kbbl_{y}", al[y])
+    put("q1007", "years", len(al)); put("q1007", "first_year", min(al)); put("q1007", "rank_2026", ranks(al, "2026")[0])
+    o = sorted(al, key=lambda y: (-al[y], y)); put("q1007", "second_year", o[1]); put("q1007", "second_kbbl", al[o[1]]); put("q1007", "change_vs_second_pct", pct(al["2026"], al[o[1]]))
     for y in YRS:
         put("q1007", f"total_kbbl_{y}", tot[y]); put("q1007", f"total_kbbl_d_{y}", tot[y] / sum(days(f"{y}-{k:02d}") for k in range(1, 7)))
         e = max((k for yy, k in per if yy == y), key=lambda k: (per[(y, k)], k))
@@ -340,6 +348,8 @@ def q1015():
     put("q1015", "first_year", yy[0]); put("q1015", "years", len(yy))
     M = {y: mw[y] for y in yy}; put("q1015", "rank_2025", ranks(M, "2025")[0]); put("q1015", "max_year", ranks(M, "2025")[1]); put("q1015", "min_year", ranks(M, "2025", high=False)[1])
     put("q1015", "change_pct_vs_2024", pct(mw["2025"], mw["2024"]))
+    put("q1015", "last_smaller_year", max(y for y in yy if y < "2025" and mw[y] < mw["2025"]))
+    put("q1015", "max_mw", max(mw[y] for y in yy))
     for (y, k), v in sorted(g.items()):
         put("q1015", f"{k}_mw_{y}", v)
     t_ = max((k for y, k in g if y == "2025"), key=lambda k: (g[("2025", k)], k)); put("q1015", "top_group_2025", t_); put("q1015", "top_group_2025_mw", g[("2025", t_)])
