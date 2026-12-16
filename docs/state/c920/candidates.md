@@ -2020,3 +2020,15 @@ Scored for round Y30 (nine sent): q581 Britain's gas in winter, q583 the EU's ha
 **Dead in Part AF.**
 - **Failed the panel:** q581, q582, q583, q588, q590, q593, q594, q595 and q600.
 - **Not sent:** see above.
+
+## Part AG: the 20 answers (q601 to q620)
+
+Questions in `questions_ag.md`, written before any table was opened (seven repeats of earlier questions replaced first); answers in `answers/q601` to `q620` (CSV, Python, Stata), `answersAG.json`; route 2 `count_csv_ag.py`, 191 figures, 0 differ (`count_check_ag.txt`). Route 2 was written from each table's whole list of parts (`runs/c920/parts_ag.py`) and amended before route 1 twice: q607 (DC, not a state and on a base of 21 MW, set aside for the fastest in percent: South Dakota +75%) and q608 (fewer utilities report losses in 2025 than in 2015: the share also over the reporting rows only). One figure was added to both routes, route 2 first, for round Y31 (q602: the highest share since 2005). Refused as asked, with what is held: q601 (ERCOT's reserve plan holds 960 hours of September and October 2026 only), q620 (Fiji's table has no split by source). Answered as far as the tables reach: q611 (Belgium from 2018, not ten years), q612 (imports over supply; exports not held, so not use), q613 (Serbia: 2024 only, thermal plants, no fuel named).
+
+Scored for round Y31 (nine sent): q619 Réunion's bioenergy, q605 Texas's planned power plants, q603 PJM's peak against its capacity, q604 the UK's gas power stations, q606 America's uranium plants, q607 Texas's share of new capacity, q602 the UK's peak against the capacity it counts on, q614 the Åland Islands' wind, q617 Oman's solar. Not sent: q601 and q620 (refused), q608 (flat near 6%), q609 (crude run equal to 2019), q610 (long known), q611, q612 and q613 (the tables reach only part of the question), q615 (Czechia: far; the answer is the coal region), q616 (Tajikistan: far), q618 (Mauritius: flat).
+
+**Round Y31 kept nothing** (`docs/reviews/yearend-2026-12-15/round_y31.md`). Valid (Thanksgiving 3 of 3, the negative control 0); no candidate survives R0. T4 (q603) met the rule for the trade (every professional in every draw, two pass-ons) but died on the fault five professionals named: with solar, wind and storage left out of the capacity the ranking turns (ERCOT 104%, CAISO 101%, PJM 89%). T10 (q602: the UK's peak rose 9% in 2025 to 51.5 GW, 83% of the major producers' de-rated capacity, the most since 2005; 69% of all companies', the most since 2009) stopped every professional in every draw, one pass-on.
+
+**Dead in Part AG.**
+- **Failed the panel:** q602, q603, q604, q605, q606, q607, q614, q617 and q619.
+- **Not sent:** see above.
