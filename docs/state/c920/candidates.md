@@ -2691,3 +2691,32 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y45.md`. The round is 
 - **Why now:** the year in review; 2026 is the most of the twelve years held.
 - **Source line:** CAISO's reported wind and solar curtailments: to 2025 its production and curtailments workbook, from 2026 its Daily Renewable Report.
 - **Two charts:** `cutback_bars` (January to November of each year, 2015 to 2026) and `cutback_run` (each month, 2026 against 2025).
+
+## Part AV: the 20 answers (q901 to q920)
+
+- **Answers:** questions in `questions_av.md`, written before any table was opened, in four groups: California this December, the wider grid this December, oil and fuel before the holidays, and the year and the next. Answers in `answers/q901` to `q920` (CSV, Python and Stata) and `answersAV.json`, built by `build_av.py`.
+- **Route 2:** `count_csv_av.py`, committed before route 1's code was written. After the chart rows: 919 figures, 0 differ.
+- **Faults found before any reader:**
+  - q914: EIA prices diesel for 11 places only (the US, its fuel regions and California), so the sentence was narrowed from "everywhere EIA prices it";
+  - q909: five of EIA's 13 regions hold no demand rows in these days, named in the answer.
+- **Refused as asked:** q917 (`eia_petroleum_supply_weekly` holds no jet fuel supplied) and q919 (`eia_steo_forecasts` holds no quantity of electricity sold).
+- **Answered in part, each by name in route 2's header:** q901 (three zones summed), q902 (supply other than batteries), q904 (load from a second table), q911 (from 13 September 2026), q912 (one side of each pair), q920 (no propane: WTI and Brent).
+- **Asked again by mistake:** q916 repeats q141 (J1, the reserve) and q914 repeats q50 (E1, diesel) in substance; the title check missed both.
+- **Scored for round Y46:** q916, q914, q905, q902, q908, q901, q920, q911 and q903.
+
+## Round Y46: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y46.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). T1 (q916, the reserve) and T3 (q914, diesel) survive R0, all nine readers stopping for each, but both repeat findings already kept and filmed, J1 and E1; the round adds readers to them and nothing to film. T4 (q905) is not growth: about 64% of days against 63%, and fewer in September and October of 2026 than of 2025. T8 (q901) is partly curtailment: CAISO reported 53,705 MWh of solar curtailed in 2026's fourteen days against 7,548.
+
+### Y40 (q902): California's wind and net imports this December
+
+- **The one sentence:** California made nearly three times as much wind power from 1 to 15 December 2026 as on the same days of 2025, and took less than half as much power from its neighbours.
+- **The numbers:**
+  - Wind: 1.34 million MWh against 0.46 million (2.9 times), 16% of the supply against 5%.
+  - Net imports: 1.02 million MWh against 2.41 million, 12% of the supply against 27%; below zero (power sent out) in 40 hours of 2026, none of 2025.
+  - Gas 33% against 29%; solar 20% against 16%; total supply 3.8% less.
+  - A second publication agrees on wind: CAISO's Daily Renewable Report gives 1.25 million MWh for 1 to 14 December 2026, against 0.42 million in the 2025 workbook (q888).
+- **What the readers got right:** they asked what replaced the imports. The table says wind; it does not say why (a windy fortnight, Northwest hydro, prices).
+- **Why now:** this December, against last.
+- **Source line:** CAISO, Today's Outlook, supply by source each hour, via ERW (caiso_fuel_supply); imports are net.
+- **Two charts:** `calwind_bars` (wind and net imports, both years) and `calwind_run` (wind each day, 2026 against 2025).
