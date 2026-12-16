@@ -1,0 +1,52 @@
+# Chain 920, q679: Did Panama make more electricity in its newest year held than in any year before?
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:13:48Z
+# Careful: Panama's Secretaría Nacional de Energía, gross generation (Cuadro GE-8), 1970 to 2021: 2021 is the newest year the workbook gives.
+# sne_panama_electricity_annual: Retrieved: 20261024T114845Z (UTC) by warehouse/connectors/sne_panama.py; the workbook retrieved 2026-10-24T10:11:29Z
+# sne_panama_electricity_annual: Source: sne:estadisticas_electricidad Secretaria Nacional de Energia, Panama, Generacion Historica Electrica (Serie 1970-2021), sheets C-GE-8 GenBruXTCen&PSis,80-21 and C-GE-14 ProdNet,DemMax,FactCar, listed at https://www.energia.gob.pa/datos-y-estadisticas/
+# sne_panama_electricity_annual: File holds 569 rows, 1970-01-01T00:00:00Z to 2021-01-01T00:00:00Z. This run wrote 569 rows: 0 new, 569 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1980-01-01T00:00:00Z,1813277.0,t,1980
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1981-01-01T00:00:00Z,1898914.0,t,1981
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1982-01-01T00:00:00Z,2089056.0,t,1982
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1983-01-01T00:00:00Z,2240472.0,t,1983
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1984-01-01T00:00:00Z,2212567.0,t,1984
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1985-01-01T00:00:00Z,2420344.0,t,1985
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1986-01-01T00:00:00Z,2586043.0,t,1986
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1987-01-01T00:00:00Z,2670898.0,t,1987
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1988-01-01T00:00:00Z,2558487.0,t,1988
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1989-01-01T00:00:00Z,2579703.0,t,1989
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1990-01-01T00:00:00Z,2660217.0,t,1990
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1991-01-01T00:00:00Z,2790306.0,t,1991
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1992-01-01T00:00:00Z,2902700.0,t,1992
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1993-01-01T00:00:00Z,3146664.0,t,1993
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1994-01-01T00:00:00Z,3360717.0,t,1994
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1995-01-01T00:00:00Z,3519300.0,t,1995
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1996-01-01T00:00:00Z,3824616.9,t,1996
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1997-01-01T00:00:00Z,4050454.0,t,1997
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1998-01-01T00:00:00Z,4191627.95,t,1998
+sne_panama_electricity_annual,sne:PA,generation_gross_total,1999-01-01T00:00:00Z,4458500.0,t,1999
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2000-01-01T00:00:00Z,4886540.0,t,2000
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2001-01-01T00:00:00Z,5124500.0,t,2001
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2002-01-01T00:00:00Z,5292300.0,t,2002
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2003-01-01T00:00:00Z,5576600.0,t,2003
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2004-01-01T00:00:00Z,5760400.0,t,2004
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2005-01-01T00:00:00Z,5826900.0,t,2005
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2006-01-01T00:00:00Z,5989400.0,t,2006
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2007-01-01T00:00:00Z,6431100.0,t,2007
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2008-01-01T00:00:00Z,6409000.0,t,2008
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2009-01-01T00:00:00Z,6892200.0,t,2009
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2010-01-01T00:00:00Z,7361200.0,t,2010
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2011-01-01T00:00:00Z,7798600.0,t,2011
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2012-01-01T00:00:00Z,8577600.0,t,2012
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2013-01-01T00:00:00Z,8924700.0,t,2013
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2014-01-01T00:00:00Z,9256100.0,t,2014
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2015-01-01T00:00:00Z,10261800.0,t,2015
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2016-01-01T00:00:00Z,10852910.0,t,2016
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2017-01-01T00:00:00Z,11018800.0,t,2017
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2018-01-01T00:00:00Z,11231770.0,t,2018
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2019-01-01T00:00:00Z,12921840.0,t,2019
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2020-01-01T00:00:00Z,12767470.0,t,2020
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2021-01-01T00:00:00Z,13886520.0,t,2021
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2020-01-01T00:00:00Z,12767470.0,t2020,2020
+sne_panama_electricity_annual,sne:PA,generation_gross_total,2021-01-01T00:00:00Z,13886520.0,t2021,2021
+sne_panama_electricity_annual,sne:PA,generation_gross_hydro,2021-01-01T00:00:00Z,8341900.0,h21,2021

@@ -1,0 +1,148 @@
+{
+ "id": "batdur_bars",
+ "kind": "bars",
+ "title": "How many hours America's batteries can run at full power, by grid, October 2026",
+ "titleLines": 3,
+ "source": "Source: EIA-860M, October 2026, batteries in service, via ERW (storage_capacity). Each grid's stored energy (MWh) over its power (MW); one California unit of 17.5 MW gives no energy and counts as none. Mid-Atl.: PJM; Plains: SPP; Others: outside the seven grids.",
+ "rows": [
+  {
+   "label": "Texas",
+   "value": 1.6843,
+   "display": "1.7",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Texas (ERCOT)"
+  },
+  {
+   "label": "New Eng.",
+   "value": 2.0756,
+   "display": "2.1",
+   "tone": "ink",
+   "tick": true,
+   "name": "New England"
+  },
+  {
+   "label": "Mid-Atl.",
+   "value": 2.2526,
+   "display": "2.3",
+   "tone": "ink",
+   "tick": true,
+   "name": "Mid-Atlantic (PJM)"
+  },
+  {
+   "label": "New York",
+   "value": 2.8307,
+   "display": "2.8",
+   "tone": "ink",
+   "tick": true,
+   "name": "New York"
+  },
+  {
+   "label": "Midwest",
+   "value": 2.9338,
+   "display": "2.9",
+   "tone": "ink",
+   "tick": true,
+   "name": "Midwest (MISO)"
+  },
+  {
+   "label": "Plains",
+   "value": 3.2813,
+   "display": "3.3",
+   "tone": "ink",
+   "tick": true,
+   "name": "Plains (SPP)"
+  },
+  {
+   "label": "Others",
+   "value": 3.3383,
+   "display": "3.3",
+   "tone": "ink",
+   "tick": true,
+   "name": "Others, outside the seven grids"
+  },
+  {
+   "label": "California",
+   "value": 3.4593,
+   "display": "3.5",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "California (CAISO)"
+  }
+ ],
+ "yMax": 4.0,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 1,
+   "label": "1"
+  },
+  {
+   "v": 2,
+   "label": "2"
+  },
+  {
+   "v": 3,
+   "label": "3"
+  },
+  {
+   "v": 4,
+   "label": "4 hours"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " hours",
+  "series": 0,
+  "words": "at full power, then empty:"
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q665",
+  "hours": {
+   "ISO-NE": 2.0755893239820784,
+   "CAISO": 3.459285859083142,
+   "none": 3.338268063574921,
+   "PJM": 2.2526270332517626,
+   "NYISO": 2.830666170450316,
+   "ERCOT": 1.6843034139424335,
+   "MISO": 2.933837911387023,
+   "SPP": 3.281345565749235
+  },
+  "mw": {
+   "ISO-NE": 1026.5999999999997,
+   "CAISO": 17265.5,
+   "none": 16245.4,
+   "PJM": 694.7000000000002,
+   "NYISO": 268.7,
+   "ERCOT": 19604.899999999998,
+   "MISO": 1175.8999999999999,
+   "SPP": 490.5
+  },
+  "mwh": {
+   "ISO-NE": 2130.800000000001,
+   "CAISO": 59726.29999999999,
+   "none": 54231.50000000002,
+   "PJM": 1564.8999999999999,
+   "NYISO": 760.5999999999999,
+   "ERCOT": 33020.60000000001,
+   "MISO": 3449.9,
+   "SPP": 1609.4999999999998
+  }
+ }
+}

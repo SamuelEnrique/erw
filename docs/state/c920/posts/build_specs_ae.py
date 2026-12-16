@@ -139,7 +139,7 @@ def sppq():
     put({"id": "sppq_gas_map", "kind": "tiles",
          "title": "Gas and other fuel-burning plants waiting to connect to SPP's grid, by state, 7 December 2026",
          "titleLines": 3, "source": src_m,
-         "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "gas and other fuels waiting"},
+         "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "GW of gas and other fuels waiting"},
          "cols": 11, "rowsN": 8, "tileMax": 10.0,
          "tiles": [{"code": s_, "name": GRID[s_][2], "col": GRID[s_][0], "row": GRID[s_][1], "value": round(gas[s_], 4), "display": gw(gas[s_])} for s_ in og],
          "missing": [{"code": s_, "col": GRID[s_][0], "row": GRID[s_][1]} for s_ in GRID if s_ not in gas],
@@ -151,7 +151,7 @@ def sppq():
     put({"id": "sppq_storage_map", "kind": "tiles",
          "title": "Batteries and hybrids waiting to connect to SPP's grid, by state, 7 December 2026",
          "titleLines": 3, "source": src_m,
-         "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "batteries and hybrids waiting"},
+         "ticker": {"prefix": "", "decimals": 1, "suffix": " GW", "series": 0, "words": "GW of batteries and hybrids waiting"},
          "cols": 11, "rowsN": 8, "tileMax": 10.0,
          "tiles": [{"code": s_, "name": GRID[s_][2], "col": GRID[s_][0], "row": GRID[s_][1], "value": round(sto[s_], 4), "display": gw(sto[s_])} for s_ in os_],
          "missing": [{"code": s_, "col": GRID[s_][0], "row": GRID[s_][1]} for s_ in GRID if s_ not in sto],
@@ -213,7 +213,7 @@ def curtail():
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3), "x": {"scale": 1.08}},
          "facts": {"question": "q561", "span_mwh": {str(y): SP[y] for y in ys}}})
     put({"id": "curtail26_bars", "kind": "bars",
-         "title": "Solar and wind power curtailed in California, 1 January to 3 December of each year, 2019 to 2026",
+         "title": "Solar and wind power curtailed in California, 1 January to 3 December, 2019 to 2026",
          "titleLines": 3, "source": src,
          "rows": [{"label": str(y), "value": round(SP[y] / 1e6, 4), "display": "" if y in (2024, 2025) else f"{SP[y] / 1e6:.1f}", "tone": "cardinal" if y == 2026 else "ink", "tick": True, "name": str(y)}
                   for y in ys],
@@ -223,8 +223,9 @@ def curtail():
          "ref": {"v": round(best / 1e6, 4), "label": "All of 2025, the most of any whole year: 3.8"},   # the line crossed the 2024 and 2025 labels: those two unlabelled, yMax 5.8
          "yMax": 5.8, "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "million MWh curtailed,\n1 Jan to 3 Dec"},
+         # 14:10 reader (film 150): at scale 1.08 the title ran to a fourth line over the figure; "of each year" cut (the bars are the years)
          "frames": 300,
-         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True), "x": {"scale": 1.08}},
+         "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, tickerIn=True), "x": {"scale": 1.2, "titleLines": 4, "notes": [{"i": 1, "dy": -45, "tone": "cardinal", "series": 0, "text": ["2026 to 3 Dec.: 1.5 times", "the same days of 2025"]}]}},   # 14:15: 27% empty at 1.08 with three title lines, 26% at 1.13 (the note touched the line); the figure inside the plot ran into the line
          "facts": {"question": "q561", "span_mwh": {str(y): SP[y] for y in ys}}})
 
 

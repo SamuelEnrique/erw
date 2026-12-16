@@ -1,0 +1,18 @@
+# Chain 920, q674: How many utilities sell electricity in America, and how many of them serve fewer than a thousand customers?
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T13:13:48Z
+# Careful: Answered in part: EIA-861's utility data counts the utilities that report, by ownership; it holds no customers. The count's base changed between 2019 (3,339) and 2020 (1,696): the years are not one series.
+# eia861_utility_data: Retrieved: 20261023T030550Z (UTC) by warehouse/connectors/eia861_utility_data.py (the zips as saved by earlier runs)
+# eia861_utility_data: Source: eia:eia861:utility_data U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Utility_Data_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_utility_data: File holds 22716 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_utility_data,eia861_utility_data,utilities,2015-01-01T00:00:00Z,2273.0,utilities_2015,2015
+eia861_utility_data,eia861_utility_data,utilities,2016-01-01T00:00:00Z,2280.0,utilities_2016,2016
+eia861_utility_data,eia861_utility_data,utilities,2017-01-01T00:00:00Z,2290.0,utilities_2017,2017
+eia861_utility_data,eia861_utility_data,utilities,2018-01-01T00:00:00Z,2296.0,utilities_2018,2018
+eia861_utility_data,eia861_utility_data,utilities,2019-01-01T00:00:00Z,3339.0,utilities_2019,2019
+eia861_utility_data,eia861_utility_data,utilities,2020-01-01T00:00:00Z,1696.0,utilities_2020,2020
+eia861_utility_data,eia861_utility_data,utilities,2021-01-01T00:00:00Z,1698.0,utilities_2021,2021
+eia861_utility_data,eia861_utility_data,utilities,2022-01-01T00:00:00Z,1704.0,utilities_2022,2022
+eia861_utility_data,eia861_utility_data,utilities,2023-01-01T00:00:00Z,1717.0,utilities_2023,2023
+eia861_utility_data,eia861_utility_data,utilities,2024-01-01T00:00:00Z,1703.0,utilities_2024,2024
+eia861_utility_data,eia861_utility_data,utilities,2025-01-01T00:00:00Z,1720.0,utilities_2025,2025

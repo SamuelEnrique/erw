@@ -1,0 +1,61 @@
+# check_post_film.py --strict --grid, Y20 and Y21 square films; canwin_run rendered again at 14:47 UTC after film 170's reader
+PASS canwin_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 21%  front load 28%
+     ####........
+     ############
+     ##########..
+     ##########..
+     ##########..
+     .....##.####
+     ##..#######.
+     .#########..
+     .##########.
+     .###########
+     .###########
+     ############
+1 films read, 1 pass, 0 fail
+
+PASS canwin_run_x.mp4  idle 0.5 s  final hold 1.5 s  empty 10%  front load 16%
+     ####........
+     ############
+     ##########..
+     ##########..
+     ##########..
+     #######.####
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+1 films read, 1 pass, 0 fail
+
+PASS batjan_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 26%
+     ####........
+     ###########.
+     ############
+     ##########..
+     ##########..
+     ####........
+     .##...####..
+     ###...####..
+     ###.########
+     .###########
+     .###########
+     ###########.
+1 films read, 1 pass, 0 fail
+
+PASS batrev_bars_x.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 33%
+     ####........
+     ###########.
+     ############
+     ############
+     ##########..
+     ##.###......
+     ######......
+     ######..###.
+     ###########.
+     ###########.
+     .###########
+     ###########.
+1 films read, 1 pass, 0 fail
+

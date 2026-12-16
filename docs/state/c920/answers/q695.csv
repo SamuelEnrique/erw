@@ -1,0 +1,73 @@
+# Chain 920, q695: On California's alert days, how much did power cost a day ahead, against the days before them?
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T14:23:21Z
+# Careful: Answered in part: the table holds CAISO's day-ahead price at SP15 on the days of CAISO's notices from July 2023 to August 2025 and on the Flex Alert scorecard's comparison days, not the days before each notice. A notice day: any notice in CAISO's Grid Emergencies History that Pacific day. Rows: each day's mean price, computed from the table's hours.
+# caiso_dam_alert_day_hub_prices: Retrieved: 20261019T113142Z (UTC) by warehouse/connectors/caiso_alert_prices.py; earlier days by earlier runs (resumed)
+# caiso_dam_alert_day_hub_prices: Source: caiso:PRC_LMP OASIS Locational Marginal Prices, day-ahead market (DAM), https://oasis.caiso.com/mrioasis/logon.do
+# caiso_dam_alert_day_hub_prices: File holds 3024 rows, 2023-07-14T07:00:00Z to 2025-08-25T06:00:00Z. This run wrote 48 rows: 48 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 2976 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+# caiso_grid_emergencies: Retrieved: 20261215T174440Z (UTC) by warehouse/connectors/caiso_emergencies.py; the report's revision date 10/09/2026
+# caiso_grid_emergencies: Source: caiso:grid_emergencies_history California ISO, Grid Emergencies History Report (1998 to present), https://www.caiso.com/documents/grid-emergencies-history-report-1998-to-present.pdf
+# caiso_grid_emergencies: File holds 1906 rows, 1998-05-30 to 2026-10-08. This run wrote 1906 rows: 1906 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-07-14T00:00:00Z,60.56726791666667,o,2023-07-14
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-07-16T00:00:00Z,74.98987916666667,o,2023-07-16
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-07-17T00:00:00Z,83.48172,o,2023-07-17
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-07-20T00:00:00Z,80.97473791666667,a,2023-07-20
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-07-22T00:00:00Z,86.71166791666667,o,2023-07-22
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-07-23T00:00:00Z,85.78737458333335,o,2023-07-23
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-07-25T00:00:00Z,97.87158,a,2023-07-25
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-07-26T00:00:00Z,91.43885291666668,a,2023-07-26
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-07-30T00:00:00Z,85.99233,o,2023-07-30
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-07-31T00:00:00Z,98.4457575,o,2023-07-31
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-08-06T00:00:00Z,69.71223208333333,o,2023-08-06
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-08-07T00:00:00Z,85.74445833333334,o,2023-08-07
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-08-15T00:00:00Z,182.51440958333333,a,2023-08-15
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-08-16T00:00:00Z,254.69535,a,2023-08-16
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-08-17T00:00:00Z,95.5393175,a,2023-08-17
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-08-28T00:00:00Z,114.71188625,a,2023-08-28
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-08-29T00:00:00Z,102.94022541666668,a,2023-08-29
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2023-08-30T00:00:00Z,84.11986583333334,a,2023-08-30
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-02-04T00:00:00Z,40.18244458333333,a,2024-02-04
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-03-01T00:00:00Z,19.931016666666668,a,2024-03-01
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-03-02T00:00:00Z,20.40366583333333,a,2024-03-02
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-03-03T00:00:00Z,8.26977625,a,2024-03-03
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-03-04T00:00:00Z,17.829692916666666,a,2024-03-04
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-06-23T00:00:00Z,35.132302083333336,o,2024-06-23
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-02T00:00:00Z,39.46186041666667,a,2024-07-02
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-03T00:00:00Z,38.586605,a,2024-07-03
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-04T00:00:00Z,33.54934,a,2024-07-04
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-05T00:00:00Z,49.74400708333334,a,2024-07-05
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-06T00:00:00Z,41.615735416666666,a,2024-07-06
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-07T00:00:00Z,33.002842916666665,a,2024-07-07
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-08T00:00:00Z,47.60132458333334,a,2024-07-08
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-09T00:00:00Z,60.535125416666666,a,2024-07-09
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-10T00:00:00Z,81.264685,a,2024-07-10
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-11T00:00:00Z,82.02233375,a,2024-07-11
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-12T00:00:00Z,57.24540666666667,a,2024-07-12
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-15T00:00:00Z,38.175555833333334,a,2024-07-15
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-18T00:00:00Z,45.72305291666667,a,2024-07-18
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-19T00:00:00Z,54.831015,a,2024-07-19
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-22T00:00:00Z,48.26397458333333,o,2024-07-22
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-23T00:00:00Z,64.651115,o,2024-07-23
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-24T00:00:00Z,57.79981,a,2024-07-24
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-07-25T00:00:00Z,60.013135,a,2024-07-25
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-08-05T00:00:00Z,86.60978208333334,a,2024-08-05
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-08-06T00:00:00Z,68.99070583333334,a,2024-08-06
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-08-07T00:00:00Z,46.20978208333333,a,2024-08-07
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-09-04T00:00:00Z,64.13208083333333,a,2024-09-04
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-09-05T00:00:00Z,115.510215,a,2024-09-05
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-09-06T00:00:00Z,75.62580833333334,a,2024-09-06
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-09-07T00:00:00Z,45.42751166666667,a,2024-09-07
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-09-08T00:00:00Z,44.914348749999995,o,2024-09-08
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-09-09T00:00:00Z,48.43973083333333,a,2024-09-09
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-11-05T00:00:00Z,29.487311666666667,a,2024-11-05
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-11-06T00:00:00Z,29.615511666666666,a,2024-11-06
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2024-11-07T00:00:00Z,36.53291333333333,a,2024-11-07
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2025-01-20T00:00:00Z,56.380505,a,2025-01-20
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2025-01-21T00:00:00Z,63.04424624999999,a,2025-01-21
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2025-04-30T00:00:00Z,23.13892875,a,2025-04-30
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2025-08-08T00:00:00Z,40.83597916666667,o,2025-08-08
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2025-08-20T00:00:00Z,43.51514916666667,o,2025-08-20
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2025-08-21T00:00:00Z,52.6216225,o,2025-08-21
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2025-08-22T00:00:00Z,60.84075333333333,o,2025-08-22
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2025-08-23T00:00:00Z,53.44667375,o,2025-08-23
+caiso_dam_alert_day_hub_prices,caiso:TH_SP15_GEN-APND,lmp_dam_day_mean,2025-08-24T00:00:00Z,48.510459583333336,o,2025-08-24

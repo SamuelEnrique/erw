@@ -1,5 +1,5 @@
 # Chain 920, q645: How much solar power can Texas's grid count on, on the shortest day of the year against the longest?
-# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
 # Careful: Answered in part: the table holds ERCOT's daily solar High Sustained Limit (what the solar fleet could have produced) from 19 September to 13 December 2026 (77 days), so neither the longest day nor the shortest is held. Held: the first seven days against the last seven, and the highest and lowest day. Clouds move any one day; the fleet also grows.
 # ercot_wind_solar_hsl_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # ercot_wind_solar_hsl_daily: Retrieved: 20261214T152850Z (UTC) by warehouse/connectors/curtailment.py

@@ -85,6 +85,9 @@
    "safeBottom": 190,
    "scale": 1.3,
    "titleLines": 3
+  },
+  "x": {
+   "scale": 1.12
   }
  },
  "facts": {

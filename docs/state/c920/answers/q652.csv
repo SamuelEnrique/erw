@@ -1,5 +1,5 @@
 # Chain 920, q652: On winter Wednesdays, how much of Switzerland's electricity comes from its nuclear plants, against summer Wednesdays?
-# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
 # Careful: The Swiss Federal Office of Energy's weekly balance, each Wednesday: nuclear over the sum of the generation types held that day (through 2024 run of river, storage hydro, nuclear and other; from 2025 run of river, storage hydro, nuclear, thermal, wind and solar), winter (December to February) against summer (June to August). A Wednesday is one day a week, not the whole week. The table does not say why a plant is out. Rows: each season's sums, built from the table.
 # bfe_ch_electricity_wednesdays: Retrieved: 20261026T045710Z (UTC) by warehouse/connectors/bfe_weekly_balance.py; the file retrieved 2026-10-26T04:52:40Z (last modified Fri, 18 Sep 2026 09:25:46 GMT)
 # bfe_ch_electricity_wednesdays: Source: bfe:ogd51 Swiss Federal Office of Energy (SFOE), ENSTAT: Wochenstatistik Elektrizitaetsbilanz, https://opendata.swiss/de/dataset/enstat-wochenstatistik-elektrizitatsbilanz-erzeugung-und-abgabe-elektrischer-energie-in-der-sch

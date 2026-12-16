@@ -641,3 +641,54 @@ Rendered under the build lock, one at a time, once drive C had 4.0 GB free (the 
 **For Samuel's eye.**
 - The tint change in `PostFilm.tsx` alters any run film with a negative axis when it is rendered again (france_run now; nino_run's committed films are the old ones).
 - In the maps, the headline walks down to small states in the last seconds (two readers). It is how every tile film of this chain moves.
+
+## Parts AE to AJ: Y10 to Y19 (session 25001, 16 December 2026, the last renders 13:38 to 14:12 UTC)
+
+Rendered under the build lock, one at a time, with erw-land3 absent and at least 3 GB free on drive C. Specs from `build_specs_ae.py`, `build_specs_ah.py`, `build_specs_ai.py` and `build_specs_aj.py`, each checking every figure it states against the answers.
+
+1. **Stills: 40** (20 charts, square and 4:5), all looked at. The mends before the films:
+   - titles kept to three lines;
+   - series names and notes moved off lines and bars;
+   - batdur's axis words shortened, with their meaning in the source line;
+   - ppratio's 2015 figure dropped from under the reference words.
+2. **Films offered: 19 square and 2 Reels.** All pass `check_post_film.py --strict --grid` (`check_post_film_y10y19_x.txt`, `check_post_film_y10y19_ig.txt`).
+   - Square: `rrs_run`, `sppq_bars`, `sppq_gas_map`, `sppq_storage_map`, `curtail26_run`, `curtail26_bars`, `curtailhr_share`, `curtailhr_bars`, `ercotia_bars`, `ercotia_grids`, `ppratio_bars`, `ppratio_run`, `batdur_bars`, `batdur_run`, `febmid_bars`, `febmid_run`, `westprem_bars`, `westprem_run` and `caalert_run`.
+   - Reels: `curtailhr_share` and `curtailhr_bars` (Y13 survives R0, so it is the one offered for everyone's feed).
+   - The Reels of `curtailhr_share` draw 5 am to 9 pm only; neither year holds any turned-away solar outside those hours (checked in the builder, and said in the source line).
+3. **Not offered as films:**
+   - `rrs_bars` and `caalert_bars`: stills only. rrs_bars has one dominant bar; caalert_bars was 34% empty and 73% front-loaded, because three of its five years hold no alert.
+   - Reels of Y10 to Y12 and Y14 to Y19: none, as for the trade findings of earlier parts. Those of Y15 to Y19 were tried at scale 1.3 and 1.1 and stayed 25% to 32% empty.
+4. **First five seconds: 24 readers** (films 145 to 168, `posts/first5_y10y19.md`). Each said rightly what the chart measures; five films were mended and read again:
+
+   | Film | Reader said | Mended |
+   |---|---|---|
+   | curtail26_bars (150, 164) | the title's last word over the figure | three-line title, scale 1.2, two-line note |
+   | sppq_gas_map, sppq_storage_map (147, 148; 165, 166) | the figure has no unit | words begin "GW of" |
+   | batdur_bars (157, 167) | "Central (SPP)" against the axis's "Plains" | the figure's names match the axis |
+   | westprem_run (162, 168) | "$75 a MWh" read as a caption | the unit on the $50 tick |
+
+**For Samuel's eye.**
+- Bar films: the big figure names a bar as it starts to grow (six readers). It is how every bar film of this chain moves.
+- Tile maps: tiles not yet lit read as zero (four readers).
+- rrs_run (145): the figure holds one year while the line runs on to the next (the frames' spacing). Left.
+
+## Part AK: Y20 and Y21 (session 25001, 16 December 2026, 14:34 to 14:47 UTC)
+
+Rendered under the build lock, one at a time, with erw-land3 absent and at least 3 GB free on drive C (the first stills waited from 14:27 to 14:34: drive C was at 1.2 GB, another session's files). Specs from `build_specs_ak.py`, 37 checks against the answers, 0 differ.
+
+1. **Stills: 8** (4 charts, square and 4:5), all looked at. The mends before the films:
+   - `canwin_bars`: the dashed average line crossed the bars and its words sat on them; the line is gone and the average is in the note, lifted clear of the bars in each shape;
+   - `batjan_bars` and `batrev_bars`: "$12,000 a MW" and "$400,000 a MW" ran off the left edge (the unit is in the words under the figure); batrev's source ran off the foot of the square and is shorter;
+   - `batjan_bars`: the figure ended on October; it now returns to January, the point, once the sweep ends (`holdRow`).
+2. **Films offered: 4 square and 1 Reel.** All pass `check_post_film.py --strict --grid` (`check_post_film_y20y21_x.txt`, `check_post_film_y20y21_ig.txt`).
+   - Square: `canwin_bars`, `canwin_run`, `batjan_bars` (scale 1.15, the note moved to the low months), `batrev_bars` (scale 1.15, the note says 90% below 2023).
+   - Reel: `canwin_run`. The Reels of the other three were 32%, 40% and 37% empty and are not offered (deleted).
+3. **First five seconds: 5 readers** (films 169 to 173, `posts/first5_y20y21.md`). Each said rightly what the chart measures; one film was mended and read again:
+
+   | Film | Reader said | Mended |
+   |---|---|---|
+   | canwin_run (170, 173) | the line climbed past the top labelled tick; "winter" not defined | the 20 TWh tick back; "December to February of the winter" |
+
+**For Samuel's eye.**
+- Bar films: the big figure names a bar as it starts to grow (films 169, 171 and 172), as in every bar film of this chain.
+- canwin_run (173): the "20 TWh" tick under the big figure was read at first as part of it, the trade-off of film 162.

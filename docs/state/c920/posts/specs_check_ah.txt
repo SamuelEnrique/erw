@@ -9,6 +9,8 @@ ok   curtailhr: 2026's share at noon is below 2 pm's; 2019's at 2 pm below noon'
 note curtailhr: share by hour 2019 {6: 0.3, 7: 2.1, 8: 6.6, 9: 10.0, 10: 12.8, 11: 13.6, 12: 14.1, 13: 13.4, 14: 11.2, 15: 8.0, 16: 5.5, 17: 2.1, 18: 0.3}
 note curtailhr: share by hour 2026 {6: 0.1, 7: 2.6, 8: 6.9, 9: 9.1, 10: 9.6, 11: 10.1, 12: 10.7, 13: 11.4, 14: 12.3, 15: 12.0, 16: 9.7, 17: 4.8, 18: 0.6}
 note curtailhr: GWh by hour 2026 {6: 7, 7: 132, 8: 352, 9: 467, 10: 495, 11: 521, 12: 551, 13: 586, 14: 633, 15: 615, 16: 498, 17: 249, 18: 30, 19: 1}
+ok   curtailhr: the hours outside those drawn in the Reels hold nothing in either year: said 0.0, figure 0.0
+note curtailhr: Reels hours 5 am to 9 pm; 2 pm to 4 pm share 2019 19.2
 ok   curtailhr: 2026's hours before 5 am and from 9 pm hold nothing: said 0.0, figure 0.0
 ok   ercotia: ERCOT's years held, 2015 to 2025: said [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], figure [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
 ok   ercotia: 2025 as route 1: said 54644.89, figure 54644.89

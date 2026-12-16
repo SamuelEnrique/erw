@@ -1,7 +1,7 @@
 {
  "id": "curtail26_bars",
  "kind": "bars",
- "title": "Solar and wind power curtailed in California, 1 January to 3 December of each year, 2019 to 2026",
+ "title": "Solar and wind power curtailed in California, 1 January to 3 December, 2019 to 2026",
  "titleLines": 3,
  "source": "Source: California ISO (production and curtailments data; daily renewable reports) via ERW (caiso_curtailment_intervals). Solar and wind power curtailed, million MWh, 1 January to 3 December of each year.",
  "rows": [
@@ -111,7 +111,20 @@
    "tickerIn": true
   },
   "x": {
-   "scale": 1.08
+   "scale": 1.2,
+   "titleLines": 4,
+   "notes": [
+    {
+     "i": 1,
+     "dy": -45,
+     "tone": "cardinal",
+     "series": 0,
+     "text": [
+      "2026 to 3 Dec.: 1.5 times",
+      "the same days of 2025"
+     ]
+    }
+   ]
   }
  },
  "facts": {

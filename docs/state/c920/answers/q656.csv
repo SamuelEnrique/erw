@@ -1,5 +1,5 @@
 # Chain 920, q656: How much electricity did France's nuclear plants make in the newest year held, against the low of 2022 and against 2019?
-# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:09:10Z
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
 # Careful: Eurostat, gross electricity production by fuel (nrg_bal_peh), nuclear heat (N900H), France, 1990 to 2024 (2024 the newest). Gross: before the plants' own use.
 # eurostat_electricity_production_annual: Retrieved: 20261024T112245Z (UTC) by warehouse/connectors/eurostat_electricity_production.py; the file retrieved 2026-10-24T10:51:35Z
 # eurostat_electricity_production_annual: Source: eurostat:nrg_bal_peh Eurostat, Production of electricity and derived heat by type of fuel (nrg_bal_peh), gross electricity production, https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table

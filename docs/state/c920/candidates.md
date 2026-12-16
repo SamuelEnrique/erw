@@ -2071,3 +2071,185 @@ Scored for round Y32 (nine sent): q638 Liechtenstein's own electricity, q629 Tex
 **Dead in Part AH.**
 - **Failed the panel:** q624, q625, q626, q631, q632, q633 and q638.
 - **Not sent:** see above.
+
+## Part AI: the 20 answers (q641 to q660)
+
+Scored for round Y33 (nine sent): q653 Austria a net exporter, q650 Texas's evening against midday, q642 last winter's gas withdrawal, q651 Canada's industry's own power, q644 Texas's batteries' winter morning, q656 France's reactors, q647 California's solar forecast in winter, q654 German industry's electricity, q657 the UK's solar by region. Not sent: q641 and q646 (refused as asked), q643 (2025 only, half the gas's cost withheld), q645 (less sun in December: not new), q648 (California's load not held), q649 (no megawatts), q652 (Wednesdays only), q655, q658, q659 and q660 (weaker).
+
+**Round Y33 kept one** (`docs/reviews/yearend-2026-12-15/round_y33.md`). Valid (Thanksgiving 3 of 3, the negative control 0). T3 (q650) is kept for the trade: every professional stopped in every draw, three pass-ons. Its measure is changed after the faults were checked: the ratio of the evening median to the midday median, not the dollar gap.
+
+## The finding kept from round Y33: one, for the trade
+
+**Y15 (kept, for the trade). In Texas, power in the evening now costs two thirds more than at midday; until 2020 the two cost the same (q650).**
+- **Finding:** "In Texas, power from 4 to 9 pm now costs 68% more than from noon to 4 pm: in 2026 to 14 December the median real-time price was $33.97 a MWh in the evening against $20.17 at midday. From 2015 to 2020 the two were within 4% every year. Since 2023 the gap has widened every year: 26%, 45%, 61%, 68%."
+- **The one number:** 68%.
+- **Why now:** the year's end; the evening is when batteries sell, and the midday is when solar floods in.
+- **Source line:** "Source: ERCOT real-time settlement point prices via ERW (ercot_peak_premium_annual). Median of 15-minute prices at ERCOT's hub average, by Central clock hour; 2026 to 14 December."
+- **Be careful about:**
+  - The ratio, not the dollars: the dollar gap was as wide in 2022 ($13.68) as in 2026 ($13.80), when every price was twice as high.
+  - Medians: the spikes batteries earn on are not in it.
+  - Four of five hubs: Houston's 2026 (1.40) is below its 2025 (1.48); West Texas is the widest (2.14).
+  - Over the same days of each year the ratio still rises: 1.24 (2023), 1.44, 1.62, 1.68.
+  - No cause is in the table; solar at midday and batteries in the evening are readers' reasons, not a finding.
+- **Readers:** round Y33, T3 (in dollars): every investor and every engineer stopped in every draw; three pass-ons ("to our storage deal team, as a check on the arbitrage spread they assume", I d1). The ratio was not shown to readers.
+- **Charts:** `ppratio_bars` (how much more the evening median costs than the midday median, %, each year from 2015 to 2026) and `ppratio_run` (the two medians each year, $ a MWh). No map: the five hubs are not areas.
+
+**Dead in Part AI.**
+- **Failed the panel:** q642, q644, q647, q651, q653, q654, q656 and q657.
+- **Not sent:** see above.
+
+## Part AJ: the 20 answers (q661 to q680)
+
+Scored for round Y34 (nine sent): q665 battery power against stored energy, q668 February's midday price in Texas, q663 California's 2026 peak with no emergency, q661 New York City on Christmas Day, q671 California's power from other states, q676 the Gulf Coast's refineries, q667 West Texas against Houston, q666 California's batteries this December, q677 Texas's demand growth. Not sent: q662 and q669 (refused as asked), q664 (California's wind and solar change source at 16 December 2025, so "the first time" crosses a break), q670 (Christmas again), q672 (two grids only), q673 (one balancing pair's figure a fault), q674 (counts on two bases), q675 (one grid's month), q678 (five grids), q679 (Panama, 2021), q680 (England and Wales one line).
+
+**Round Y34 kept four, all for the trade** (`docs/reviews/yearend-2026-12-15/round_y34.md`). Valid (Thanksgiving 3 of 3, the negative control 0). Every investor and every engineer stopped in every draw for T1, T3, T4 and T10; pass-ons 6, 4, 2 and 6. No outsider stopped for any of them.
+
+## The findings kept from round Y34: four, all for the trade
+
+**Y16 (kept, for the trade). Texas's grid now runs more battery power than California's, but California's batteries hold nearly twice the energy (q665).**
+- **Finding:** "Texas's grid now has more battery power than California's, but California's batteries hold nearly twice the energy: 19.6 GW against 17.3 GW of power, 33.0 GWh against 59.7 GWh stored. Texas's run about 1.7 hours at full power, California's about 3.5."
+- **The one number:** 1.7 hours against 3.5.
+- **Why now:** the year's end; the two fleets have just crossed on power.
+- **Source line:** "Source: EIA-860M, October 2026, batteries in service, via ERW (storage_capacity). ERCOT and CAISO; Texas the state holds 19.8 GW."
+- **Be careful about:**
+  - "Texas's grid" is ERCOT; "California" is CAISO's area.
+  - One CAISO unit (17.5 MW) gives no energy and is counted as none; every ERCOT unit gives its energy.
+  - Hours are the fleet's energy over its power, not any one battery's.
+  - No reason is in the table; fast-response services against the evening ramp are readers' reasons.
+- **Readers:** round Y34, T1: every investor and every engineer stopped in every draw; six pass-ons ("to planning colleagues who keep quoting Texas's megawatt total as if it settled the matter", E d1).
+- **Charts:** `batdur_bars` (power and stored energy, the two grids side by side) and `batdur_grids` (hours of storage at full power, the seven grids and the rest of the country).
+
+**Y17 (kept, for the trade). Last February, power at midday in Texas cost less than in any month since 2015 (q668).**
+- **Finding:** "Last February, the median real-time price of power in Texas from noon to 4 pm was $2.99 a MWh, the lowest of any month since 2015, as far back as the table goes. From 4 to 9 pm it was $25.89. At least a quarter of the midday prices were below zero."
+- **The one number:** $2.99.
+- **Why now:** February is coming back; the year's lowest month was not in spring.
+- **Source line:** "Source: ERCOT real-time settlement point prices via ERW (ercot_peak_premium_monthly). Median of 15-minute prices at ERCOT's hub average, noon to 4 pm Central; January 2015 to November 2026."
+- **Be careful about:**
+  - Wholesale, not a bill.
+  - The lowest of 144 months, spring months included (next February 2024, $4.925; March 2024, $7.88).
+  - "At least a quarter": the first quartile was -$1.02.
+  - Same table as Y15: if both are drawn, they are one story.
+- **Readers:** round Y34, T3: every investor and every engineer stopped in every draw; four pass-ons ("to a Texas storage developer, because February, not spring, holding the low is new to me", E d3).
+- **Charts:** `febmid_bars` (the midday median each month, 2015 to 2026) and `febmid_run` (February's midday and evening medians each year).
+
+**Y18 (kept, for the trade). West Texas's power has lost its premium over Houston's in 2026 (q667).**
+- **Finding:** "In 2025, real-time power in ERCOT's West load zone cost 25% more than in Houston's: $42.16 against $33.66 a MWh, 1 January to 13 December. Over the same days of 2026 the two were level, $34.14 and $34.15."
+- **The one number:** 25% to 0.
+- **Why now:** the year's end; the gap closed in a year.
+- **Source line:** "Source: ERCOT NP6-785-ER real-time load zone prices via ERW (ercot_zone_prices_history). Mean of 15-minute prices, 1 January to 13 December each year."
+- **Be careful about:**
+  - Load zones, not hubs: at the hubs West Texas was not dearer than Houston in 2025 ($32.88 against $33.05).
+  - The premium has come and gone before: below Houston in 2016, 2017, 2021 and 2022. Never "for the first time".
+  - No cause is in the table (new lines, load, weather are readers' reasons).
+  - Means: a few spikes move them.
+- **Readers:** round Y34, T10: every investor and every engineer stopped in every draw; six pass-ons ("to an ERCOT transmission colleague, asking whether the new Permian lines did it", E d3).
+- **Charts:** `westprem_bars` (the West zone's premium over Houston each year, 2015 to 2026, %) and `westprem_run` (the two zones' mean price each year). Bars cannot draw negative values: the premium chart must be drawn as the two prices, or the negative years shown another way.
+
+**Y19 (kept, for the trade). California came within 3% of its 2022 peak in 2026 with no emergency alert (q663).**
+- **Finding:** "On 9 September 2026 California's grid met 49,959 MW of demand, 1,145 MW short of its 2022 peak (51,104 MW on 6 September 2022). In 2022 the operator issued eleven energy emergency alerts, one at the highest stage; in 2026 it issued none."
+- **The one number:** eleven alerts against none.
+- **Why now:** the year's end; the first summer this close to 2022.
+- **Source line:** "Source: EIA-930 hourly demand of the CAISO balancing area and CAISO's notices via ERW (caiso_reliability_daily)."
+- **Be careful about:**
+  - 2.2% short, not "within 2%" (round Y34's readers caught it).
+  - EIA's hourly figure, not CAISO's own record (about 52 GW in 2022).
+  - 2022's heat covered the whole West and cut imports; no weather or imports are in the table, and no cause is claimed.
+  - 2026's six notices were restricted-maintenance notices, not alerts.
+  - Alerts each year: 2022 eleven (one at stage 3), 2023 one, 2024 none, 2025 none, 2026 none. 2026 is not the only year with none; it is the year with none closest to 2022's peak (2024 47,571 MW, 2025 43,860 MW).
+- **Readers:** round Y34, T4: every investor and every engineer stopped in every draw; two pass-ons ("to an ops colleague, as a quiet sign that the batteries worked", E d3).
+- **Charts:** `caalert_bars` (the year's highest hour, 2022 to 2026) and `caalert_count` (the alerts each year).
+
+**Dead in Part AJ.**
+- **Failed the panel:** q661, q666, q671, q676 and q677.
+- **Not sent:** see above.
+
+## The films of Y10 to Y19, offered and not (16 December, 14:16 UTC)
+
+Stills (40) and films rendered under the build lock. They were mended on `check_post_film.py --strict --grid` and on 24 first-five-second readers, each of whom said rightly what the chart measures (`posts/first5_y10y19.md`). The details are in `posts/film_checks.md`, Parts AE to AJ.
+- **Offered, square and Reels:** Y13 (`curtailhr_share`, `curtailhr_bars`).
+- **Offered, square only:**
+  - Y10: `rrs_run`;
+  - Y11: `sppq_bars`, `sppq_gas_map`, `sppq_storage_map`;
+  - Y12: `curtail26_run`, `curtail26_bars`;
+  - Y14: `ercotia_bars`, `ercotia_grids`;
+  - Y15: `ppratio_bars`, `ppratio_run`;
+  - Y16: `batdur_bars`, `batdur_run`;
+  - Y17: `febmid_bars`, `febmid_run`;
+  - Y18: `westprem_bars`, `westprem_run`;
+  - Y19: `caalert_run`.
+- **Stills only:** `rrs_bars` (one dominant bar) and `caalert_bars` (three of five years hold no alert: 34% empty, 73% front-loaded).
+- **Reels:** none for Y15 to Y19 (25% to 32% empty at scale 1.1 and 1.3), and none for the other trade findings, as before.
+- **The charts' final names:**
+  - Y16: `batdur_bars` (hours at full power, by grid) and `batdur_run` (each grid's battery power by the year it started, Texas against California);
+  - Y18: `westprem_bars` (West Texas's price for each $1 in Houston, each year) and `westprem_run` (the two zones' prices);
+  - Y19: `caalert_bars` (the alerts each year) and `caalert_run` (each day's peak, July to September, 2026 against 2022).
+- **Two of these repeat items already on Samuel's page:**
+  - Y10 repeats item 78 (Y2), by another table.
+  - Y12 repeats item 75 (X1), to another day.
+  - Both are put to his ruling.
+- **On Samuel's review page:** items 86 to 95.
+
+## Part AK: the 20 answers (q681 to q700)
+
+**Scored for round Y35 (nine sent):** q683 Texas's reserve prices in the cold week, q688 January's share of a battery's year, q687 batteries' offers at high prices, q682 last winter's coldest hour by grid, q684 Canada's power trade last winter, q697 Ontario's exports, q689 the most binding constraint, q694 the balancing areas in 2025, q690 battery sites against the hub.
+
+**Not sent:**
+- q685, q686, q691 and q696: refused as asked.
+- q693: the months are too uneven to post as a cut. California's and BPAT's first six months sit 42% to 87% below 2025's, the later months from 37% below to 92% above, and no power is held beside the CO2.
+- q681: one small area's rise, a measure readers would have to learn.
+- q692: SPP's reserves +6%, flat.
+- q698: Brazil's new plants: abroad, and 155 carry no date.
+- q699: the UK's imports, provisional, +3%.
+- q700: Luxembourg's solar: abroad and small.
+
+**Round Y35 kept two, both for the trade** (`docs/reviews/yearend-2026-12-15/round_y35.md`). The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T7: every investor and every engineer stopped in every draw; six pass-ons.
+- T3: every investor stopped in every draw and the engineer in two of three; three pass-ons.
+- No outsider stopped for either.
+
+## The findings kept from round Y35: two, both for the trade
+
+**Y20 (kept, for the trade). Canada sold the US hardly any power on balance last winter, the least of any winter held (q684).**
+- **Finding:** "From December 2025 to February 2026 Canada delivered 9.1 TWh of electricity to the US and bought 7.7 TWh back: 1.4 TWh on balance, the least of the 18 winters held since 2008-09, against about 10.5 TWh in the average winter of 2016 to 2025. The winter of 2023-24 was the next least (2.3 TWh)."
+- **The one number:** 1.4 TWh.
+- **Why now:** winter has begun, and New England's and New York's winter plans count on Canada's power.
+- **Source line:** "Source: Statistics Canada (table 25-10-0016-01, electric power supply and disposition) via ERW (statcan_electricity_trade_monthly). Canada's deliveries to the US less its purchased receipts from it, December to February, MWh."
+- **Be careful about:**
+  - No cause is in the table. Every reader who stopped guessed low water at the dams; the post names none.
+  - Physical deliveries and purchased receipts, not contracts or money.
+  - The average winter is three times the mean winter month of 2016 to 2025 (30 months).
+  - Two of the last three winters are the two least; 2024-25 was 6.5 TWh, so the fall is not one straight line.
+  - Quebec's exports to the US fell from 27.6 TWh in 2017 to 4.2 TWh in 2025 (the CER table; precheck only, not in the answer). It is the same story from another table: one post.
+- **Readers:** round Y35, T7: every investor and every engineer stopped in every draw; six pass-ons ("to colleagues in New York and New England planning on Canadian imports in winter", E d2).
+- **Charts:**
+  - `canwin_bars`: the net each winter, 2008-09 to 2025-26, TWh.
+  - `canwin_run`: deliveries and purchases each winter, two lines.
+  - No map: the table is Canada's total, and the provinces are another table.
+
+**Y21 (kept, for the trade). Last January paid a Texas battery more than a quarter of its year so far, in the leanest year of nine (q688).**
+- **Finding:** "A 2-hour battery at ERCOT's hub average, run on the day-ahead schedule, would have earned $11,330 for each MW of power in January 2026: 27% of its $41,330 from January to October, $7,001 of it from reserves. Those ten months are the least of the nine years held: $46,887 in 2025, $98,015 in 2024 and $403,871 in 2023."
+- **The one number:** 27% (January's share of January to October).
+- **Why now:** January is coming, and battery revenue for 2027 is being planned at the year's end.
+- **Source line:** "Source: the ERW's battery revenue model (battery_stack_monthly), from ERCOT's day-ahead energy and ancillary service prices. A 2-hour battery at ERCOT's hub average on the day-ahead schedule, US dollars a MW of power; not what any battery earned."
+- **Be careful about:**
+  - A model, not any battery's books: at the hub, not at a node; the day-ahead schedule, not real time.
+  - Ten months, not a year: the table ends with October 2026.
+  - 2021's $3.3 million holds February's storm. The charts begin in 2022 and say so.
+  - January's weight is the cold week (Y35's T1, dead on its own: 19 times on a near-zero base). The post names no cause.
+- **Readers:** round Y35, T3: every investor stopped in every draw and the engineer in two of three; three pass-ons ("to our storage deal team, as a reminder of how concentrated merchant revenue is", I d1).
+- **Charts:**
+  - `batjan_bars`: each month of 2026, January to October, $ a MW, January in red.
+  - `batrev_bars`: January to October of each year, 2022 to 2026, $ a MW.
+  - No map: one hub.
+
+**Dead in Part AK.**
+- **Failed the panel:** q683, q687, q682, q697, q689, q694 and q690.
+- **Not sent:** see above.
+
+## The films of Y20 and Y21, offered and not (16 December, 14:50 UTC)
+
+Stills (8) and films rendered under the build lock, mended on `check_post_film.py --strict --grid` and on five first-five-second readers, each of whom said rightly what the chart measures (`posts/first5_y20y21.md`; details in `posts/film_checks.md`, Part AK).
+- **Offered, square and Reel:** Y20 `canwin_run`.
+- **Offered, square only:** Y20 `canwin_bars`; Y21 `batjan_bars`, `batrev_bars`.
+- **Reels not offered:** `canwin_bars`, `batjan_bars`, `batrev_bars` (32% to 40% empty).
+- **On Samuel's review page:** items 96 and 97, with a ruling: item 96 and the seventh batch's dead calendar-year Canada finding read the same table in opposite directions.
