@@ -1,0 +1,62 @@
+# Chain 920, q506: Does Sweden make more electricity than it uses, and how much does it sell abroad?
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
+# Careful: Eurostat: Sweden's electricity exports and imports with all partners, MWh, 2024 (the newest year held) and 2014. Statistics Sweden: the sum of supply less imports, the twelve months, as Sweden's own generation (net). Net exports over generation is the share of what Sweden makes that it sells abroad on balance.
+# eurostat_electricity_trade_annual: Retrieved: 20261024T115247Z (UTC) by warehouse/connectors/eurostat_electricity_trade.py; the answers retrieved nrg_ti_eh 2026-10-24T11:43:38Z, nrg_te_eh 2026-10-24T11:43:45Z; Eurostat's update nrg_ti_eh 2026-10-22T23:00:00+0200, nrg_te_eh 2026-10-22T23:00:00+0200
+# eurostat_electricity_trade_annual: Source: eurostat:nrg_ti_eh_nrg_te_eh Eurostat, Electricity and derived heat imports (nrg_ti_eh) and exports (nrg_te_eh), electricity (E7000), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_eh/default/table
+# eurostat_electricity_trade_annual: File holds 198783 rows, 2010-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 198783 rows: 0 new, 198783 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+# scb_sweden_electricity_monthly: Retrieved: 20261024T030141Z (UTC) by warehouse/connectors/scb_electricity.py; the data retrieved 2026-10-24T03:00:52Z; SCB's updated 2026-10-09T06:00:00Z
+# scb_sweden_electricity_monthly: Source: scb:TAB1011 Swedish Energy Agency, via Statistics Sweden, table TAB1011, https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__EN__EN0108/
+# scb_sweden_electricity_monthly: File holds 6059 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eurostat_electricity_trade_annual,eurostat_elec_trade:SE:TOTAL,exports,2014-01-01T00:00:00Z,29475000.0,exports_2014,2014
+eurostat_electricity_trade_annual,eurostat_elec_trade:SE:TOTAL,exports,2024-01-01T00:00:00Z,42156540.0,exports_2024,2024
+eurostat_electricity_trade_annual,eurostat_elec_trade:SE:TOTAL,imports,2014-01-01T00:00:00Z,13852000.0,imports_2014,2014
+eurostat_electricity_trade_annual,eurostat_elec_trade:SE:TOTAL,imports,2024-01-01T00:00:00Z,8718170.0,imports_2024,2024
+scb_sweden_electricity_monthly,scb:se,import,2014-01-01T00:00:00Z,1268000.0,scb_import_2014,2014-01
+scb_sweden_electricity_monthly,scb:se,import,2014-02-01T00:00:00Z,748000.0,scb_import_2014,2014-02
+scb_sweden_electricity_monthly,scb:se,import,2014-03-01T00:00:00Z,428000.0,scb_import_2014,2014-03
+scb_sweden_electricity_monthly,scb:se,import,2014-04-01T00:00:00Z,975000.0,scb_import_2014,2014-04
+scb_sweden_electricity_monthly,scb:se,import,2014-05-01T00:00:00Z,1265000.0,scb_import_2014,2014-05
+scb_sweden_electricity_monthly,scb:se,import,2014-06-01T00:00:00Z,1175000.0,scb_import_2014,2014-06
+scb_sweden_electricity_monthly,scb:se,import,2014-07-01T00:00:00Z,1355000.0,scb_import_2014,2014-07
+scb_sweden_electricity_monthly,scb:se,import,2014-08-01T00:00:00Z,1703000.0,scb_import_2014,2014-08
+scb_sweden_electricity_monthly,scb:se,import,2014-09-01T00:00:00Z,1453000.0,scb_import_2014,2014-09
+scb_sweden_electricity_monthly,scb:se,import,2014-10-01T00:00:00Z,1030000.0,scb_import_2014,2014-10
+scb_sweden_electricity_monthly,scb:se,import,2014-11-01T00:00:00Z,1133000.0,scb_import_2014,2014-11
+scb_sweden_electricity_monthly,scb:se,import,2014-12-01T00:00:00Z,1318000.0,scb_import_2014,2014-12
+scb_sweden_electricity_monthly,scb:se,import,2024-01-01T00:00:00Z,944000.0,scb_import_2024,2024-01
+scb_sweden_electricity_monthly,scb:se,import,2024-02-01T00:00:00Z,688000.0,scb_import_2024,2024-02
+scb_sweden_electricity_monthly,scb:se,import,2024-03-01T00:00:00Z,667000.0,scb_import_2024,2024-03
+scb_sweden_electricity_monthly,scb:se,import,2024-04-01T00:00:00Z,573000.0,scb_import_2024,2024-04
+scb_sweden_electricity_monthly,scb:se,import,2024-05-01T00:00:00Z,346000.0,scb_import_2024,2024-05
+scb_sweden_electricity_monthly,scb:se,import,2024-06-01T00:00:00Z,462000.0,scb_import_2024,2024-06
+scb_sweden_electricity_monthly,scb:se,import,2024-07-01T00:00:00Z,446000.0,scb_import_2024,2024-07
+scb_sweden_electricity_monthly,scb:se,import,2024-08-01T00:00:00Z,199000.0,scb_import_2024,2024-08
+scb_sweden_electricity_monthly,scb:se,import,2024-09-01T00:00:00Z,136000.0,scb_import_2024,2024-09
+scb_sweden_electricity_monthly,scb:se,import,2024-10-01T00:00:00Z,205000.0,scb_import_2024,2024-10
+scb_sweden_electricity_monthly,scb:se,import,2024-11-01T00:00:00Z,393000.0,scb_import_2024,2024-11
+scb_sweden_electricity_monthly,scb:se,import,2024-12-01T00:00:00Z,645000.0,scb_import_2024,2024-12
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-01-01T00:00:00Z,17427000.0,scb_sum_of_supply_2014,2014-01
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-02-01T00:00:00Z,15342000.0,scb_sum_of_supply_2014,2014-02
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-03-01T00:00:00Z,16087000.0,scb_sum_of_supply_2014,2014-03
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-04-01T00:00:00Z,13832000.0,scb_sum_of_supply_2014,2014-04
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-05-01T00:00:00Z,12123000.0,scb_sum_of_supply_2014,2014-05
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-06-01T00:00:00Z,11359000.0,scb_sum_of_supply_2014,2014-06
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-07-01T00:00:00Z,11713000.0,scb_sum_of_supply_2014,2014-07
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-08-01T00:00:00Z,11557000.0,scb_sum_of_supply_2014,2014-08
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-09-01T00:00:00Z,11552000.0,scb_sum_of_supply_2014,2014-09
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-10-01T00:00:00Z,13419000.0,scb_sum_of_supply_2014,2014-10
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-11-01T00:00:00Z,14512000.0,scb_sum_of_supply_2014,2014-11
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2014-12-01T00:00:00Z,16120000.0,scb_sum_of_supply_2014,2014-12
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-01-01T00:00:00Z,18287000.0,scb_sum_of_supply_2024,2024-01
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-02-01T00:00:00Z,16432000.0,scb_sum_of_supply_2024,2024-02
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-03-01T00:00:00Z,16403000.0,scb_sum_of_supply_2024,2024-03
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-04-01T00:00:00Z,14245000.0,scb_sum_of_supply_2024,2024-04
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-05-01T00:00:00Z,13338000.0,scb_sum_of_supply_2024,2024-05
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-06-01T00:00:00Z,11956000.0,scb_sum_of_supply_2024,2024-06
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-07-01T00:00:00Z,11996000.0,scb_sum_of_supply_2024,2024-07
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-08-01T00:00:00Z,13057000.0,scb_sum_of_supply_2024,2024-08
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-09-01T00:00:00Z,12321000.0,scb_sum_of_supply_2024,2024-09
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-10-01T00:00:00Z,14260000.0,scb_sum_of_supply_2024,2024-10
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-11-01T00:00:00Z,15855000.0,scb_sum_of_supply_2024,2024-11
+scb_sweden_electricity_monthly,scb:se,sum_of_supply,2024-12-01T00:00:00Z,17266000.0,scb_sum_of_supply_2024,2024-12

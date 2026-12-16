@@ -1,0 +1,352 @@
+# Chain 920, q531: What does a large solar farm cost to build now, against ten years ago?
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
+# Careful: Refused as asked: the cost to build (dollars a watt) is not a column of the table held. Held instead: Berkeley Lab's estimate of each utility-scale PV project's levelized cost of energy without tax credits, and its power purchase price where one is known, both in 2024 dollars a MWh, by the year the project began operating (2024 and 2014). Medians over projects (not weighted by size). Price contracts are known for few projects.
+# lbnl_solar_projects: Retrieved: 20261023T111104Z (UTC) by warehouse/connectors/lbnl_solar_projects.py; the data file retrieved 2026-10-23T08:30:21Z, last modified 2025-10-15T19:03:15Z
+# lbnl_solar_projects: Source: lbnl:solar_projects Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update (October 2025), https://eta-publications.lbl.gov/publications/us-utility-scale-solar-2025-data
+# lbnl_solar_projects: File holds 1775 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+lbnl_solar_projects,lbnl_solar:50654,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,51.35,lcoe_2024,Steamboat Hills LP
+lbnl_solar_projects,lbnl_solar:56917,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,170.73,lcoe_2014,Mount Signal Solar Farm I (formerly known as Imperial Valley Solar I LLC)
+lbnl_solar_projects,lbnl_solar:57373,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,162.34,lcoe_2014,Agua Caliente Solar Project
+lbnl_solar_projects,lbnl_solar:57378,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,182.2,lcoe_2014,Antelope Valley Solar Ranch 1 (First Solar)/ AV Solar Ranch One
+lbnl_solar_projects,lbnl_solar:57650,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,140.36,lcoe_2014,Regulus Solar Project
+lbnl_solar_projects,lbnl_solar:57651,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,193.85,lcoe_2014,Adobe Solar (FRV Cygnus Solar Project)
+lbnl_solar_projects,lbnl_solar:57695,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,139.86,lcoe_2014,Topaz Solar Farm Phase 1-3
+lbnl_solar_projects,lbnl_solar:57959,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,206.11,lcoe_2014,Desert Green Solar Farm
+lbnl_solar_projects,lbnl_solar:57993,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,150.56,lcoe_2014,Desert Sunlight 300 (Sunlight Storage II)
+lbnl_solar_projects,lbnl_solar:58202,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,162.36,lcoe_2014,RE Victor Phelan Solar One
+lbnl_solar_projects,lbnl_solar:58398,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,121.02,lcoe_2014,Heber Solar PV Project (Imperial Solar 1)
+lbnl_solar_projects,lbnl_solar:58417,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,92.41,lcoe_2014,Lone Valley Solar Park I (Agincourt)
+lbnl_solar_projects,lbnl_solar:58430,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,134.35,lcoe_2014,Centinela Solar Energy (phase I+II)
+lbnl_solar_projects,lbnl_solar:58498,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,101.75,lcoe_2014,Recurrent Rosamond Solar 1
+lbnl_solar_projects,lbnl_solar:58499,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,101.65,lcoe_2014,Recurrent Rosamond Solar 2
+lbnl_solar_projects,lbnl_solar:58502,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,104.94,lcoe_2014,RE Columbia 3
+lbnl_solar_projects,lbnl_solar:58542,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,150.74,lcoe_2014,Desert Sunlight 250 (Sunlight Storage I)
+lbnl_solar_projects,lbnl_solar:58544,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,103.15,lcoe_2014,Mountain View Solar
+lbnl_solar_projects,lbnl_solar:58545,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,159.6,lcoe_2014,NRG Community Solar 1
+lbnl_solar_projects,lbnl_solar:58564,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,168.89,lcoe_2014,Frenchtown III Solar
+lbnl_solar_projects,lbnl_solar:58590,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,101.92,lcoe_2014,Cascade Solar
+lbnl_solar_projects,lbnl_solar:58592,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,161.08,lcoe_2014,"Solar Gen 2 - First Solar (Sonora, Arkansas, and Alhambra)"
+lbnl_solar_projects,lbnl_solar:58615,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,137.43,lcoe_2014,Indianapolis Motor Speedway (IMS) Solar Farm
+lbnl_solar_projects,lbnl_solar:58616,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,110.64,lcoe_2014,Westlands Solar Farms PV1
+lbnl_solar_projects,lbnl_solar:58626,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,91.85,lcoe_2014,Western Antelope Blue Sky Ranch A (WABSRA)
+lbnl_solar_projects,lbnl_solar:58628,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,165.11,lcoe_2014,SR Simon Solar Farm
+lbnl_solar_projects,lbnl_solar:58640,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,183.99,lcoe_2014,KRS II Koloa Solar (Grove Farm/ Kauai Solar Farm)
+lbnl_solar_projects,lbnl_solar:58682,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,265.65,lcoe_2014,Dartmouth Solar
+lbnl_solar_projects,lbnl_solar:58718,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,144.43,lcoe_2014,Orion Solar Phase I
+lbnl_solar_projects,lbnl_solar:58721,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,135.61,lcoe_2014,Orion Solar Phase II
+lbnl_solar_projects,lbnl_solar:58757,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,127.42,lcoe_2014,Summer North Solar 6.5 (American Solar Greenworks)
+lbnl_solar_projects,lbnl_solar:58770,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,234.32,lcoe_2014,Maywood Superfund Project (HQC Maywood)
+lbnl_solar_projects,lbnl_solar:58844,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,167.3,lcoe_2014,Dogwood Solar Power (Scotland Neck SE1 Solar)
+lbnl_solar_projects,lbnl_solar:58943,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,172.0,lcoe_2014,Halifax (HXO) Airport Solar One
+lbnl_solar_projects,lbnl_solar:58972,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,130.12,lcoe_2014,Fort Huachuca Solar PV Project
+lbnl_solar_projects,lbnl_solar:58973,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,95.66,lcoe_2014,White River Solar Phase 2
+lbnl_solar_projects,lbnl_solar:58983,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,99.13,lcoe_2014,RE Columbia 1 (Camelot Solar)
+lbnl_solar_projects,lbnl_solar:58984,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,126.4,lcoe_2014,RE Adams East
+lbnl_solar_projects,lbnl_solar:58985,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,127.56,lcoe_2014,RE Kansas Solar
+lbnl_solar_projects,lbnl_solar:58986,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,135.92,lcoe_2014,RE Old River One
+lbnl_solar_projects,lbnl_solar:58990,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,110.04,lcoe_2014,RE Columbia 2
+lbnl_solar_projects,lbnl_solar:58991,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,120.94,lcoe_2014,RE Kent South
+lbnl_solar_projects,lbnl_solar:59010,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,95.81,lcoe_2014,Macho Springs Solar Facility
+lbnl_solar_projects,lbnl_solar:59020,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,113.5,lcoe_2014,APS Gila Bend Solar Power Plant
+lbnl_solar_projects,lbnl_solar:59044,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,145.51,lcoe_2014,Rio Rico
+lbnl_solar_projects,lbnl_solar:59168,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,165.17,lcoe_2014,Avalon Solar (Pima Mine Road Solar Generating Facility)
+lbnl_solar_projects,lbnl_solar:59183,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,141.49,lcoe_2014,CID Solar
+lbnl_solar_projects,lbnl_solar:59184,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,121.99,lcoe_2014,Mulberry Farm
+lbnl_solar_projects,lbnl_solar:59186,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,158.26,lcoe_2014,West Pemberton Solar Facility
+lbnl_solar_projects,lbnl_solar:59188,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,120.13,lcoe_2014,Selmer Farm
+lbnl_solar_projects,lbnl_solar:59237,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,88.54,lcoe_2014,Lone Valley Solar Park II (Marathon)
+lbnl_solar_projects,lbnl_solar:59319,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,163.21,lcoe_2014,Rock Solid Solar Project (Howell Solar)
+lbnl_solar_projects,lbnl_solar:59366,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,243.58,lcoe_2014,G&S Wantage Solar
+lbnl_solar_projects,lbnl_solar:59404,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,146.32,lcoe_2014,Searchlight Solar PV Generating Facility
+lbnl_solar_projects,lbnl_solar:59407,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,93.34,lcoe_2014,PSEG El Paso Solar Energy Center (Newman)
+lbnl_solar_projects,lbnl_solar:59443,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,130.72,lcoe_2014,Antelope West Solar Farm
+lbnl_solar_projects,lbnl_solar:59530,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,133.64,lcoe_2014,"Colonial Eagle Solar (Pasquotank), (Capital Partners, Phase I)"
+lbnl_solar_projects,lbnl_solar:59558,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,82.51,lcoe_2014,Sandoval Solar Energy Center
+lbnl_solar_projects,lbnl_solar:59618,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,72.58,lcoe_2014,Meadow Lake Solar Energy Center
+lbnl_solar_projects,lbnl_solar:59619,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,74.56,lcoe_2014,Cibola Solar Energy Center
+lbnl_solar_projects,lbnl_solar:59630,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,178.31,lcoe_2014,KDC CentraState Medical (KDC Solar Middlesex 3)
+lbnl_solar_projects,lbnl_solar:59631,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,237.43,lcoe_2014,KDC Solar Branchburg (ImClone)
+lbnl_solar_projects,lbnl_solar:59779,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,142.15,lcoe_2014,Davis-Monthan Air Force Base Phase I+II
+lbnl_solar_projects,lbnl_solar:60572,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,50.62,lcoe_2024,White Wing Solar
+lbnl_solar_projects,lbnl_solar:61168,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,48.39,lcoe_2024,"Eland Solar & Storage Center, Phase 1 Hy"
+lbnl_solar_projects,lbnl_solar:62235,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,71.0,lcoe_2024,Lone Star Solar
+lbnl_solar_projects,lbnl_solar:62379,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,50.92,lcoe_2024,Spanish Peaks Solar
+lbnl_solar_projects,lbnl_solar:62670,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,64.22,lcoe_2024,Hecate Energy Highland LLC
+lbnl_solar_projects,lbnl_solar:63172,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,46.63,lcoe_2024,Arroyo Solar Energy Storage Hybrid
+lbnl_solar_projects,lbnl_solar:63194,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,55.48,lcoe_2024,Delilah Solar Energy LLC
+lbnl_solar_projects,lbnl_solar:63491,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,46.12,lcoe_2024,North Valley
+lbnl_solar_projects,lbnl_solar:63787,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,75.94,lcoe_2024,Pleasant Hill PV1
+lbnl_solar_projects,lbnl_solar:63828,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,64.17,lcoe_2024,Hardin Solar Energy II LLC
+lbnl_solar_projects,lbnl_solar:63840,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,44.36,lcoe_2024,Sparta Solar
+lbnl_solar_projects,lbnl_solar:63877,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,77.63,lcoe_2024,"Willowbrook Solar I, LLC"
+lbnl_solar_projects,lbnl_solar:63933,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,38.71,lcoe_2024,Dry Lake Solar Energy Center
+lbnl_solar_projects,lbnl_solar:63983,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,50.77,lcoe_2024,"Rocket Solar, LLC"
+lbnl_solar_projects,lbnl_solar:63984,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,53.84,lcoe_2024,"Horseshoe Solar, LLC"
+lbnl_solar_projects,lbnl_solar:64133,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,42.29,lcoe_2024,"Old 300 Solar Center, LLC"
+lbnl_solar_projects,lbnl_solar:64160,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,109.33,lcoe_2024,SR North Stonington
+lbnl_solar_projects,lbnl_solar:64233,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,43.19,lcoe_2024,Hecate Energy Frye Solar LLC
+lbnl_solar_projects,lbnl_solar:64258,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,50.76,lcoe_2024,AP Sunray LLC
+lbnl_solar_projects,lbnl_solar:64259,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,50.14,lcoe_2024,BPL Crown Solar LLC
+lbnl_solar_projects,lbnl_solar:64260,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,51.14,lcoe_2024,BPL Sol Solar LLC
+lbnl_solar_projects,lbnl_solar:64347,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,43.09,lcoe_2024,Mockingbird Solar Center
+lbnl_solar_projects,lbnl_solar:64660,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.63,lcoe_2024,"AEUG Union Solar, LLC"
+lbnl_solar_projects,lbnl_solar:64739,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.23,lcoe_2024,"Elektron Solar, LLC"
+lbnl_solar_projects,lbnl_solar:64740,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.12,lcoe_2024,"Castle Solar, LLC"
+lbnl_solar_projects,lbnl_solar:64853,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,64.8,lcoe_2024,New Market Solar (Highland 2)
+lbnl_solar_projects,lbnl_solar:64867,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,90.22,lcoe_2024,Slayton Settlement Road Solar CSG
+lbnl_solar_projects,lbnl_solar:64908,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,48.82,lcoe_2024,Scarlet Solar (CA)
+lbnl_solar_projects,lbnl_solar:65007,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.03,lcoe_2024,Grant County
+lbnl_solar_projects,lbnl_solar:65030,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,55.83,lcoe_2024,Oxbow Solar 1
+lbnl_solar_projects,lbnl_solar:65076,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,82.36,lcoe_2024,Cottontail Solar 1
+lbnl_solar_projects,lbnl_solar:65077,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,82.53,lcoe_2024,Cottontail Solar 2
+lbnl_solar_projects,lbnl_solar:65079,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,75.16,lcoe_2024,Cottontail Solar 4
+lbnl_solar_projects,lbnl_solar:65080,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,73.33,lcoe_2024,Cottontail Solar 5
+lbnl_solar_projects,lbnl_solar:65081,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,78.81,lcoe_2024,Cottontail Solar 6
+lbnl_solar_projects,lbnl_solar:65082,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,82.34,lcoe_2024,Cottontail Solar 8
+lbnl_solar_projects,lbnl_solar:65291,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,71.45,lcoe_2024,Golden Triangle II (OE_MS6)
+lbnl_solar_projects,lbnl_solar:65292,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,91.26,lcoe_2024,OE_FL7
+lbnl_solar_projects,lbnl_solar:65334,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,58.43,lcoe_2024,Platteview Solar LLC
+lbnl_solar_projects,lbnl_solar:65482,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,55.19,lcoe_2024,West Memphis Solar Station
+lbnl_solar_projects,lbnl_solar:65501,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.81,lcoe_2024,Mule Creek Renewable Energy Center
+lbnl_solar_projects,lbnl_solar:65660,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,49.1,lcoe_2024,Texas Solar Nova 2
+lbnl_solar_projects,lbnl_solar:65663,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,45.98,lcoe_2024,Sandrini Solar 200
+lbnl_solar_projects,lbnl_solar:65664,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,49.7,lcoe_2024,Sandrini Solar 100
+lbnl_solar_projects,lbnl_solar:65711,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,42.69,lcoe_2024,Vikings Energy Farm
+lbnl_solar_projects,lbnl_solar:65736,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,77.79,lcoe_2024,Driver Solar
+lbnl_solar_projects,lbnl_solar:65743,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,39.63,lcoe_2024,Victory Pass
+lbnl_solar_projects,lbnl_solar:65744,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,41.97,lcoe_2024,Arica Solar
+lbnl_solar_projects,lbnl_solar:65762,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,43.21,lcoe_2024,Waco Solar
+lbnl_solar_projects,lbnl_solar:65765,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,93.77,lcoe_2024,"High River Energy Center, LLC"
+lbnl_solar_projects,lbnl_solar:65805,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,99.48,lcoe_2024,"East Point Energy Center, LLC"
+lbnl_solar_projects,lbnl_solar:65840,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,108.99,lcoe_2024,NY8 - Teichos Pattersonville
+lbnl_solar_projects,lbnl_solar:65862,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,55.98,lcoe_2024,Big Juniper Solar
+lbnl_solar_projects,lbnl_solar:65863,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,53.72,lcoe_2024,Three Creeks
+lbnl_solar_projects,lbnl_solar:65864,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.55,lcoe_2024,Sambucus
+lbnl_solar_projects,lbnl_solar:65865,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,52.64,lcoe_2024,Pineapple
+lbnl_solar_projects,lbnl_solar:65866,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.93,lcoe_2024,Canoe
+lbnl_solar_projects,lbnl_solar:65867,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,57.08,lcoe_2024,Sparkleberry
+lbnl_solar_projects,lbnl_solar:65868,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.74,lcoe_2024,Prairie Creek FL
+lbnl_solar_projects,lbnl_solar:65869,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,57.67,lcoe_2024,White Tail
+lbnl_solar_projects,lbnl_solar:65871,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,60.9,lcoe_2024,Caloosahatchee
+lbnl_solar_projects,lbnl_solar:65872,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,49.34,lcoe_2024,Monarch
+lbnl_solar_projects,lbnl_solar:65873,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.65,lcoe_2024,Turnpike
+lbnl_solar_projects,lbnl_solar:65874,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.46,lcoe_2024,Beautyberry
+lbnl_solar_projects,lbnl_solar:65875,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,57.78,lcoe_2024,Woodyard
+lbnl_solar_projects,lbnl_solar:65877,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.41,lcoe_2024,Ibis
+lbnl_solar_projects,lbnl_solar:65878,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,53.73,lcoe_2024,Silver Palm
+lbnl_solar_projects,lbnl_solar:65879,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.57,lcoe_2024,Pecan Tree
+lbnl_solar_projects,lbnl_solar:65882,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,62.95,lcoe_2024,Terrill Creek
+lbnl_solar_projects,lbnl_solar:65888,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,57.7,lcoe_2024,Kayak
+lbnl_solar_projects,lbnl_solar:65902,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,73.89,lcoe_2024,Gans Solar
+lbnl_solar_projects,lbnl_solar:65903,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,70.18,lcoe_2024,Pechin Solar
+lbnl_solar_projects,lbnl_solar:65907,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.96,lcoe_2024,Georges Lake
+lbnl_solar_projects,lbnl_solar:65908,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,60.76,lcoe_2024,Norton Creek
+lbnl_solar_projects,lbnl_solar:65909,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.21,lcoe_2024,Hendry Isles
+lbnl_solar_projects,lbnl_solar:65910,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,59.89,lcoe_2024,Wild Quail
+lbnl_solar_projects,lbnl_solar:65911,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.16,lcoe_2024,Mitchell Creek
+lbnl_solar_projects,lbnl_solar:65920,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,58.32,lcoe_2024,Buttonwood
+lbnl_solar_projects,lbnl_solar:65921,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,59.76,lcoe_2024,Honeybell
+lbnl_solar_projects,lbnl_solar:65924,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,59.5,lcoe_2024,Nature Trail
+lbnl_solar_projects,lbnl_solar:65925,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,60.46,lcoe_2024,Orchard
+lbnl_solar_projects,lbnl_solar:65926,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.84,lcoe_2024,Hawthorne Creek
+lbnl_solar_projects,lbnl_solar:65927,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,55.1,lcoe_2024,Fourmile Creek
+lbnl_solar_projects,lbnl_solar:65929,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,69.86,lcoe_2024,Listonburg Solar
+lbnl_solar_projects,lbnl_solar:65936,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,63.99,lcoe_2024,Honeysuckle Solar Farm
+lbnl_solar_projects,lbnl_solar:65937,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,47.2,lcoe_2024,"Porter Solar, LLC (TX)"
+lbnl_solar_projects,lbnl_solar:65947,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,57.85,lcoe_2024,Tres Bahias
+lbnl_solar_projects,lbnl_solar:65957,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,55.7,lcoe_2024,Mammoth North Solar
+lbnl_solar_projects,lbnl_solar:65962,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,58.56,lcoe_2024,"Mesquite Solar 4, LLC"
+lbnl_solar_projects,lbnl_solar:65967,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,77.5,lcoe_2024,Paris Solar
+lbnl_solar_projects,lbnl_solar:65975,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.39,lcoe_2024,Starr Solar Ranch
+lbnl_solar_projects,lbnl_solar:65976,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,70.35,lcoe_2024,Prairie Ronde Solar Farm
+lbnl_solar_projects,lbnl_solar:65981,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.69,lcoe_2024,Second Division Solar
+lbnl_solar_projects,lbnl_solar:65998,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.75,lcoe_2024,"True North Solar, LLC"
+lbnl_solar_projects,lbnl_solar:66025,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,92.79,lcoe_2024,Blackwater Solar
+lbnl_solar_projects,lbnl_solar:66027,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,86.01,lcoe_2024,Wolfskin Solar
+lbnl_solar_projects,lbnl_solar:66105,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,89.75,lcoe_2024,"Blue Elk II Solar, LLC"
+lbnl_solar_projects,lbnl_solar:66111,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,64.8,lcoe_2024,Elizabeth Solar Plant
+lbnl_solar_projects,lbnl_solar:66126,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,110.11,lcoe_2024,Hecate Energy Albany 2 (Coeymans solar farm)
+lbnl_solar_projects,lbnl_solar:66157,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,48.03,lcoe_2024,Red Tailed Hawk Solar LLC
+lbnl_solar_projects,lbnl_solar:66173,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,91.52,lcoe_2024,SR Ailey
+lbnl_solar_projects,lbnl_solar:66185,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,61.22,lcoe_2024,"Crooked Lake Solar, LLC"
+lbnl_solar_projects,lbnl_solar:66191,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,63.62,lcoe_2024,Maple Flats
+lbnl_solar_projects,lbnl_solar:66198,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,65.19,lcoe_2024,"Madison Fields Solar Project, LLC"
+lbnl_solar_projects,lbnl_solar:66237,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,68.13,lcoe_2024,Misenheimer Solar LLC
+lbnl_solar_projects,lbnl_solar:66239,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,64.23,lcoe_2024,Pearl River Solar Park LLC
+lbnl_solar_projects,lbnl_solar:66240,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,65.59,lcoe_2024,Ragsdale Solar LLC
+lbnl_solar_projects,lbnl_solar:66262,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,59.17,lcoe_2024,Rowland Solar II
+lbnl_solar_projects,lbnl_solar:66263,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,39.8,lcoe_2024,Eleven Mile Solar Center
+lbnl_solar_projects,lbnl_solar:66267,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,53.74,lcoe_2024,Steel Solar LLC
+lbnl_solar_projects,lbnl_solar:66269,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,69.35,lcoe_2024,Riverstart Solar Park III
+lbnl_solar_projects,lbnl_solar:66270,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,48.06,lcoe_2024,Proxima
+lbnl_solar_projects,lbnl_solar:66276,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,70.98,lcoe_2024,Blake Solar Plant
+lbnl_solar_projects,lbnl_solar:66282,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.15,lcoe_2024,Woodruff County Solar
+lbnl_solar_projects,lbnl_solar:66314,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,73.37,lcoe_2024,Bookers Mill Solar
+lbnl_solar_projects,lbnl_solar:66316,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,91.03,lcoe_2024,Madison Solar
+lbnl_solar_projects,lbnl_solar:66369,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,73.43,lcoe_2024,"Wildflower Solar, LLC (MS)"
+lbnl_solar_projects,lbnl_solar:66529,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,110.31,lcoe_2024,NY Lancaster Shisler Rd Site 2 Solar CSG
+lbnl_solar_projects,lbnl_solar:66543,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,87.64,lcoe_2024,Cane Creek
+lbnl_solar_projects,lbnl_solar:66544,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,86.81,lcoe_2024,Moonshot
+lbnl_solar_projects,lbnl_solar:66553,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,59.31,lcoe_2024,Winquepin Renewable Energy Center
+lbnl_solar_projects,lbnl_solar:66572,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,65.07,lcoe_2024,Highpeak Solar 1
+lbnl_solar_projects,lbnl_solar:66574,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,51.68,lcoe_2024,San Juan Solar I
+lbnl_solar_projects,lbnl_solar:66623,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,70.78,lcoe_2024,Harvest Gold Solar
+lbnl_solar_projects,lbnl_solar:66624,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,71.37,lcoe_2024,Double Back Diamond
+lbnl_solar_projects,lbnl_solar:66625,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,64.85,lcoe_2024,Prairie Mist Solar
+lbnl_solar_projects,lbnl_solar:66628,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,94.02,lcoe_2024,"Altona Solar, LLC"
+lbnl_solar_projects,lbnl_solar:66631,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,90.75,lcoe_2024,"Earp Solar, LLC"
+lbnl_solar_projects,lbnl_solar:66632,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,88.49,lcoe_2024,"Kimmel Road Solar, LLC"
+lbnl_solar_projects,lbnl_solar:66639,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,57.84,lcoe_2024,Falmouth Renewable Energy Center
+lbnl_solar_projects,lbnl_solar:66646,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,63.25,lcoe_2024,"Martin County Solar Project, LLC"
+lbnl_solar_projects,lbnl_solar:66715,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,77.1,lcoe_2024,Fresno Community Solar
+lbnl_solar_projects,lbnl_solar:66748,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,68.53,lcoe_2024,IMPA Richmond 8 Solar Park
+lbnl_solar_projects,lbnl_solar:66773,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.61,lcoe_2024,Raceway Solar & Storage
+lbnl_solar_projects,lbnl_solar:66801,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,57.91,lcoe_2024,"Fence Post Solar Hybrid Project, LLC"
+lbnl_solar_projects,lbnl_solar:66809,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,67.15,lcoe_2024,Avenue 26 Solar
+lbnl_solar_projects,lbnl_solar:66814,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,39.87,lcoe_2024,Sky Ranch Solar
+lbnl_solar_projects,lbnl_solar:66818,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,90.19,lcoe_2024,SR Russellville
+lbnl_solar_projects,lbnl_solar:66821,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,51.11,lcoe_2024,Orion III Solar Project
+lbnl_solar_projects,lbnl_solar:66837,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,74.89,lcoe_2024,Alton Post Office Solar
+lbnl_solar_projects,lbnl_solar:66841,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,80.34,lcoe_2024,Foxglove Solar
+lbnl_solar_projects,lbnl_solar:66859,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,52.62,lcoe_2024,Orion I Solar Project
+lbnl_solar_projects,lbnl_solar:66866,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.62,lcoe_2024,North Fork Solar Project
+lbnl_solar_projects,lbnl_solar:66880,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,67.4,lcoe_2024,Hayhurst Texas Solar
+lbnl_solar_projects,lbnl_solar:66888,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,43.7,lcoe_2024,OE_ESCL
+lbnl_solar_projects,lbnl_solar:66898,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,66.83,lcoe_2024,Fort Martin Solar
+lbnl_solar_projects,lbnl_solar:66900,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,85.47,lcoe_2024,Rivesville Solar
+lbnl_solar_projects,lbnl_solar:66921,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,62.39,lcoe_2024,English Creek Solar
+lbnl_solar_projects,lbnl_solar:66941,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,52.16,lcoe_2024,Orion II Solar Project
+lbnl_solar_projects,lbnl_solar:66951,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,53.6,lcoe_2024,Scarlet II Hybrid
+lbnl_solar_projects,lbnl_solar:66990,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,49.93,lcoe_2024,Washington County Solar
+lbnl_solar_projects,lbnl_solar:67003,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,42.01,lcoe_2024,Atrisco Solar LLC
+lbnl_solar_projects,lbnl_solar:67006,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,51.28,lcoe_2024,Greasewood II LLC
+lbnl_solar_projects,lbnl_solar:67008,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,78.69,lcoe_2024,"River Fork Solar, LLC"
+lbnl_solar_projects,lbnl_solar:67018,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,43.07,lcoe_2024,Wild Springs
+lbnl_solar_projects,lbnl_solar:67019,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,55.86,lcoe_2024,"Copperhead Solar, LLC"
+lbnl_solar_projects,lbnl_solar:67021,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,51.66,lcoe_2024,CPV Stagecoach Solar
+lbnl_solar_projects,lbnl_solar:67047,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,41.11,lcoe_2024,Decatur Solar
+lbnl_solar_projects,lbnl_solar:67049,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.22,lcoe_2024,County Line Renewable Energy Center
+lbnl_solar_projects,lbnl_solar:67051,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,63.93,lcoe_2024,Sunflower Solar LLC
+lbnl_solar_projects,lbnl_solar:67071,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,68.28,lcoe_2024,Sunlight Road Solar
+lbnl_solar_projects,lbnl_solar:67091,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,32.62,lcoe_2024,Yellow Pine II
+lbnl_solar_projects,lbnl_solar:67092,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,59.92,lcoe_2024,Paulsell
+lbnl_solar_projects,lbnl_solar:67104,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,72.89,lcoe_2024,Bayou Galion Solar Project
+lbnl_solar_projects,lbnl_solar:67140,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,68.23,lcoe_2024,Pleasant Creek Solar I (Duane Arnold Solar I) (50 MW)
+lbnl_solar_projects,lbnl_solar:67147,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,45.58,lcoe_2024,South Cheyenne Solar
+lbnl_solar_projects,lbnl_solar:67159,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,72.52,lcoe_2024,Liberty County Solar Project
+lbnl_solar_projects,lbnl_solar:67167,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,79.47,lcoe_2024,Louise Solar
+lbnl_solar_projects,lbnl_solar:67168,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,73.33,lcoe_2024,Fillmore County Solar Project
+lbnl_solar_projects,lbnl_solar:67171,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,84.74,lcoe_2024,Foxhound
+lbnl_solar_projects,lbnl_solar:67182,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,51.23,lcoe_2024,Tupelo Solar
+lbnl_solar_projects,lbnl_solar:67190,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.81,lcoe_2024,Franklin Solar Hybrid
+lbnl_solar_projects,lbnl_solar:67196,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,63.72,lcoe_2024,Tyto Solar
+lbnl_solar_projects,lbnl_solar:67201,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,74.75,lcoe_2024,DIA 9
+lbnl_solar_projects,lbnl_solar:67203,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,53.06,lcoe_2024,Bullfrog Creek Solar
+lbnl_solar_projects,lbnl_solar:67205,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,50.89,lcoe_2024,Gadsden County Solar
+lbnl_solar_projects,lbnl_solar:67206,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,52.61,lcoe_2024,Columbia County Solar
+lbnl_solar_projects,lbnl_solar:67207,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,56.88,lcoe_2024,Gilchrist County Solar
+lbnl_solar_projects,lbnl_solar:67208,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,51.09,lcoe_2024,Harmony Florida Solar II
+lbnl_solar_projects,lbnl_solar:67209,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,53.37,lcoe_2024,Storey Bend Solar
+lbnl_solar_projects,lbnl_solar:67214,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,77.96,lcoe_2024,Jade Meadow LLC
+lbnl_solar_projects,lbnl_solar:67261,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,41.36,lcoe_2024,Goose Prairie Solar
+lbnl_solar_projects,lbnl_solar:67267,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,80.16,lcoe_2024,"Surbrook Solar, LLC"
+lbnl_solar_projects,lbnl_solar:67285,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,43.5,lcoe_2024,Sun Streams 3
+lbnl_solar_projects,lbnl_solar:67298,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,92.65,lcoe_2024,"SR Canadaville, LLC"
+lbnl_solar_projects,lbnl_solar:67342,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,73.99,lcoe_2024,Carvers Creek Solar
+lbnl_solar_projects,lbnl_solar:67420,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,47.06,lcoe_2024,Cavalier Solar
+lbnl_solar_projects,lbnl_solar:67421,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,73.86,lcoe_2024,Cavalier Solar A2
+lbnl_solar_projects,lbnl_solar:67424,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,49.56,lcoe_2024,Hopkins Energy LLC
+lbnl_solar_projects,lbnl_solar:67488,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,52.74,lcoe_2024,TAI Huntsville Solar Hybrid
+lbnl_solar_projects,lbnl_solar:67489,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,60.22,lcoe_2024,Cavalry Solar Hybrid
+lbnl_solar_projects,lbnl_solar:67504,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,70.87,lcoe_2024,Walnut Bend Solar Station PV
+lbnl_solar_projects,lbnl_solar:67533,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,73.67,lcoe_2024,RB Inyokern Solar WDAT 1203 (CSG)
+lbnl_solar_projects,lbnl_solar:67534,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,73.93,lcoe_2024,RB Inyokern Solar WDAT 1281 (CSG)
+lbnl_solar_projects,lbnl_solar:67536,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,73.58,lcoe_2024,Creston Solar (50 MW)
+lbnl_solar_projects,lbnl_solar:67537,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,53.4,lcoe_2024,Pleasant Creek Unit 2 (Duane Arnold Solar II)
+lbnl_solar_projects,lbnl_solar:67538,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,65.87,lcoe_2024,Wever Solar
+lbnl_solar_projects,lbnl_solar:67545,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,79.96,lcoe_2024,Marshall Solar Plus LLC
+lbnl_solar_projects,lbnl_solar:67580,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,51.13,lcoe_2024,Markum Solar Farm
+lbnl_solar_projects,lbnl_solar:67672,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,53.87,lcoe_2024,Cedar Trail
+lbnl_solar_projects,lbnl_solar:67694,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,70.5,lcoe_2024,Capon Bridge Solar LLC
+lbnl_solar_projects,lbnl_solar:67696,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,68.18,lcoe_2024,Twin Lakes Solar LLC
+lbnl_solar_projects,lbnl_solar:67706,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,81.18,lcoe_2024,Spring Lane
+lbnl_solar_projects,lbnl_solar:67724,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,68.84,lcoe_2024,Antigo-Forrest Street Solar Project
+lbnl_solar_projects,lbnl_solar:67730,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,68.72,lcoe_2024,"LaFayette Solar WI, LLC"
+lbnl_solar_projects,lbnl_solar:67786,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,74.18,lcoe_2024,Hickory Solar
+lbnl_solar_projects,lbnl_solar:67799,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,48.99,lcoe_2024,Brittlebush Solar
+lbnl_solar_projects,lbnl_solar:67846,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,69.75,lcoe_2024,Rivanna Solar
+lbnl_solar_projects,lbnl_solar:67849,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,55.99,lcoe_2024,BT Signal Ranch
+lbnl_solar_projects,lbnl_solar:67852,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,67.35,lcoe_2024,Hardy Hills Solar Energy LLC
+lbnl_solar_projects,lbnl_solar:67864,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,80.58,lcoe_2024,McIntosh Solar
+lbnl_solar_projects,lbnl_solar:67909,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,62.84,lcoe_2024,Sherco Solar I
+lbnl_solar_projects,lbnl_solar:67915,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,67.03,lcoe_2024,Crossett Solar
+lbnl_solar_projects,lbnl_solar:67935,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,69.75,lcoe_2024,Clearview Solar 1
+lbnl_solar_projects,lbnl_solar:68041,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,72.69,lcoe_2024,Overland
+lbnl_solar_projects,lbnl_solar:68056,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,73.3,lcoe_2024,Wolf Run Solar
+lbnl_solar_projects,lbnl_solar:68065,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,47.21,lcoe_2024,Chillingham Solar
+lbnl_solar_projects,lbnl_solar:68148,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,80.23,lcoe_2024,Baldwin Solar BESS
+lbnl_solar_projects,lbnl_solar:68274,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,94.84,lcoe_2024,Morris Ridge Solar
+lbnl_solar_projects,lbnl_solar:68454,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,91.61,lcoe_2024,Walden Solar Maine V
+lbnl_solar_projects,lbnl_solar:68474,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,50.43,lcoe_2024,Peacock Energy Project
+lbnl_solar_projects,lbnl_solar:68644,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,63.71,lcoe_2024,Huck Finn Renewable Energy Center
+lbnl_solar_projects,lbnl_solar:68678,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,54.49,lcoe_2024,Museum Drive East Solar
+lbnl_solar_projects,lbnl_solar:68770,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,76.16,lcoe_2024,Boomtown Renewable Energy Center
+lbnl_solar_projects,lbnl_solar:68771,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,72.85,lcoe_2024,Cass County Renewable Energy Center
+lbnl_solar_projects,lbnl_solar:68774,lcoe_no_credits_2024_usd_mwh,2024-01-01T00:00:00Z,70.94,lcoe_2024,Fountain Creek Solar
+lbnl_solar_projects,lbnl_solar:8223,lcoe_no_credits_2024_usd_mwh,2014-01-01T00:00:00Z,326.9,lcoe_2014,Springerville Generating Station Solar System Phase 1-3 (Ph3: White Mountain Solar )
+lbnl_solar_projects,lbnl_solar:56917,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,99.16297562481031,ppa_2014,Mount Signal Solar Farm I (formerly known as Imperial Valley Solar I LLC)
+lbnl_solar_projects,lbnl_solar:57373,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,233.84548358131343,ppa_2014,Agua Caliente Solar Project
+lbnl_solar_projects,lbnl_solar:57378,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,165.8673143885642,ppa_2014,Antelope Valley Solar Ranch 1 (First Solar)/ AV Solar Ranch One
+lbnl_solar_projects,lbnl_solar:57650,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,151.0085122496735,ppa_2014,Regulus Solar Project
+lbnl_solar_projects,lbnl_solar:57695,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,170.7731595245368,ppa_2014,Topaz Solar Farm Phase 1-3
+lbnl_solar_projects,lbnl_solar:57993,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,160.95082735842956,ppa_2014,Desert Sunlight 300 (Sunlight Storage II)
+lbnl_solar_projects,lbnl_solar:58417,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,101.29155712360748,ppa_2014,Lone Valley Solar Park I (Agincourt)
+lbnl_solar_projects,lbnl_solar:58430,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,149.20730283132048,ppa_2014,Centinela Solar Energy (phase I+II)
+lbnl_solar_projects,lbnl_solar:58498,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,113.1655028569649,ppa_2014,Recurrent Rosamond Solar 1
+lbnl_solar_projects,lbnl_solar:58499,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,169.06121252464246,ppa_2014,Recurrent Rosamond Solar 2
+lbnl_solar_projects,lbnl_solar:58542,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,164.4117033715599,ppa_2014,Desert Sunlight 250 (Sunlight Storage I)
+lbnl_solar_projects,lbnl_solar:58544,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,131.99789775718207,ppa_2014,Mountain View Solar
+lbnl_solar_projects,lbnl_solar:58592,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,120.9076441882458,ppa_2014,"Solar Gen 2 - First Solar (Sonora, Arkansas, and Alhambra)"
+lbnl_solar_projects,lbnl_solar:58626,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,91.1696986385809,ppa_2014,Western Antelope Blue Sky Ranch A (WABSRA)
+lbnl_solar_projects,lbnl_solar:58628,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,128.7057063071585,ppa_2014,SR Simon Solar Farm
+lbnl_solar_projects,lbnl_solar:58640,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,169.97782124207822,ppa_2014,KRS II Koloa Solar (Grove Farm/ Kauai Solar Farm)
+lbnl_solar_projects,lbnl_solar:58973,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,97.99556768691096,ppa_2014,White River Solar Phase 2
+lbnl_solar_projects,lbnl_solar:58983,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,89.8643561821825,ppa_2014,RE Columbia 1 (Camelot Solar)
+lbnl_solar_projects,lbnl_solar:58985,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,105.29585647945277,ppa_2014,RE Kansas Solar
+lbnl_solar_projects,lbnl_solar:58990,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,74.02834191440999,ppa_2014,RE Columbia 2
+lbnl_solar_projects,lbnl_solar:59010,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,62.79390328742098,ppa_2014,Macho Springs Solar Facility
+lbnl_solar_projects,lbnl_solar:59168,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,119.742411304211,ppa_2014,Avalon Solar (Pima Mine Road Solar Generating Facility)
+lbnl_solar_projects,lbnl_solar:59183,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,117.2442686999335,ppa_2014,CID Solar
+lbnl_solar_projects,lbnl_solar:59237,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,100.76496064890334,ppa_2014,Lone Valley Solar Park II (Marathon)
+lbnl_solar_projects,lbnl_solar:59407,ppa_2024_usd_mwh,2014-01-01T00:00:00Z,53.52294676928067,ppa_2014,PSEG El Paso Solar Energy Center (Newman)
+lbnl_solar_projects,lbnl_solar:61168,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,15.905470304588452,ppa_2024,"Eland Solar & Storage Center, Phase 1 Hy"
+lbnl_solar_projects,lbnl_solar:63172,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,15.864736186255652,ppa_2024,Arroyo Solar Energy Storage Hybrid
+lbnl_solar_projects,lbnl_solar:63983,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,25.51211009352654,ppa_2024,"Rocket Solar, LLC"
+lbnl_solar_projects,lbnl_solar:63984,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,25.520077648209085,ppa_2024,"Horseshoe Solar, LLC"
+lbnl_solar_projects,lbnl_solar:64739,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,24.77853760193013,ppa_2024,"Elektron Solar, LLC"
+lbnl_solar_projects,lbnl_solar:64853,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,32.09525449369576,ppa_2024,New Market Solar (Highland 2)
+lbnl_solar_projects,lbnl_solar:64908,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,19.5554472176065,ppa_2024,Scarlet Solar (CA)
+lbnl_solar_projects,lbnl_solar:65077,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,31.23975458984072,ppa_2024,Cottontail Solar 2
+lbnl_solar_projects,lbnl_solar:65402,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,37.52297504348523,ppa_2024,"Arche Energy Project, LLC"
+lbnl_solar_projects,lbnl_solar:65678,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,20.797833292844864,ppa_2024,Appaloosa Solar I
+lbnl_solar_projects,lbnl_solar:65743,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,22.497670206568024,ppa_2024,Victory Pass
+lbnl_solar_projects,lbnl_solar:65744,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,19.768309324154103,ppa_2024,Arica Solar
+lbnl_solar_projects,lbnl_solar:65765,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,57.48775450838609,ppa_2024,"High River Energy Center, LLC"
+lbnl_solar_projects,lbnl_solar:65805,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,65.65279960498845,ppa_2024,"East Point Energy Center, LLC"
+lbnl_solar_projects,lbnl_solar:65840,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,61.426546507003536,ppa_2024,NY8 - Teichos Pattersonville
+lbnl_solar_projects,lbnl_solar:65936,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,50.34084227710726,ppa_2024,Honeysuckle Solar Farm
+lbnl_solar_projects,lbnl_solar:66047,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,42.49038185671908,ppa_2024,"Glover Creek Solar, LLC"
+lbnl_solar_projects,lbnl_solar:66126,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,63.76265653069385,ppa_2024,Hecate Energy Albany 2 (Coeymans solar farm)
+lbnl_solar_projects,lbnl_solar:66267,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,27.788772179931225,ppa_2024,Steel Solar LLC
+lbnl_solar_projects,lbnl_solar:66270,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,32.646713251384455,ppa_2024,Proxima
+lbnl_solar_projects,lbnl_solar:66276,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,43.12208403751287,ppa_2024,Blake Solar Plant
+lbnl_solar_projects,lbnl_solar:66369,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,26.355391134614155,ppa_2024,"Wildflower Solar, LLC (MS)"
+lbnl_solar_projects,lbnl_solar:66631,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,48.63264731419098,ppa_2024,"Earp Solar, LLC"
+lbnl_solar_projects,lbnl_solar:66814,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,16.74468939348223,ppa_2024,Sky Ranch Solar
+lbnl_solar_projects,lbnl_solar:66888,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,23.452318596925927,ppa_2024,OE_ESCL
+lbnl_solar_projects,lbnl_solar:66955,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,62.056924277186,ppa_2024,Three Corners Solar
+lbnl_solar_projects,lbnl_solar:67091,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,34.60978068126106,ppa_2024,Yellow Pine II
+lbnl_solar_projects,lbnl_solar:67147,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,33.28597095728321,ppa_2024,South Cheyenne Solar
+lbnl_solar_projects,lbnl_solar:67190,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,28.670527291841243,ppa_2024,Franklin Solar Hybrid
+lbnl_solar_projects,lbnl_solar:68274,ppa_2024_usd_mwh,2024-01-01T00:00:00Z,57.37198027680293,ppa_2024,Morris Ridge Solar

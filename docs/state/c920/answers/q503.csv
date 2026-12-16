@@ -1,0 +1,11 @@
+# Chain 920, q503: How much natural gas do America's cars, buses and trucks run on?
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
+# Careful: EIA: natural gas consumed as vehicle fuel in the US, MMcf, against all gas delivered to consumers (homes, businesses, industry, power plants, vehicles), 2024 and 2014. 2025 is held, but the table's header says the latest year may be partial (97 rows against 2024's 157), so 2024 is taken. Homes alone are not set against it here (homes' gas is another table's).
+# eia_gas_other_uses_state_annual: Retrieved: 20261024T010033Z (UTC) by warehouse/connectors/eia_gas_other_uses_state.py; 0 requests of 15
+# eia_gas_other_uses_state_annual: Source: eia:natural-gas/cons/sum:annual U.S. Energy Information Administration, Natural Gas Annual, consumption by end use and state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/annual/
+# eia_gas_other_uses_state_annual: File holds 3838 rows, one snapshot; the previous file held 3838 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VDV:NUS,consumption_vehicle_fuel,2014-01-01T00:00:00Z,35282.0,vehicle_2014,2014
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2014-01-01T00:00:00Z,24381082.0,delivered_2014,2014
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VDV:NUS,consumption_vehicle_fuel,2024-01-01T00:00:00Z,63626.0,vehicle_2024,2024
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2024-01-01T00:00:00Z,29826721.0,delivered_2024,2024

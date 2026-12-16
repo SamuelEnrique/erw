@@ -1,0 +1,36 @@
+# Chain 920, q522: In which month do American homes use the most energy, and how much more than in May?
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
+# Careful: Refused in part: EIA gives no monthly total of homes' energy of every kind in the tables held. Held instead, side by side and never added (different units): electricity sold to homes, the US, a month of 2025 (EIA-861M, MWh), and natural gas delivered to homes, the US, a month of 2025 (MMcf). Heating oil, propane and wood are not in them; a home's own solar output is not in the electricity sold.
+# eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_sales_monthly: Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/
+# eia_gas_consumption_state_monthly: Retrieved: 20261021T202219Z (UTC) by warehouse/connectors/eia_gas_consumption_state.py; 0 requests of 30
+# eia_gas_consumption_state_monthly: Source: eia:natural-gas/cons/sum U.S. Energy Information Administration, Natural Gas Monthly, consumption by state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/monthly/
+# eia_gas_consumption_state_monthly: File holds 63420 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-06-01T00:00:00Z,136083821.11,elec,6
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-02-01T00:00:00Z,127739130.63,elec,2
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-12-01T00:00:00Z,130788676.5,elec,12
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-01-01T00:00:00Z,152572719.07,elec,1
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-03-01T00:00:00Z,109366793.08,elec,3
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-08-01T00:00:00Z,155417636.67,elec,8
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-10-01T00:00:00Z,107376388.09,elec,10
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-05-01T00:00:00Z,105340693.31,elec,5
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-05-01T00:00:00Z,105340693.31,elec_may,5
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-09-01T00:00:00Z,126878471.73,elec,9
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-11-01T00:00:00Z,101311097.36,elec,11
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-04-01T00:00:00Z,97750707.01,elec,4
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales,2025-07-01T00:00:00Z,168524834.54,elec,7
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-01-01T00:00:00Z,1036216.0,gas,1
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-02-01T00:00:00Z,795645.0,gas,2
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-03-01T00:00:00Z,527628.0,gas,3
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-04-01T00:00:00Z,325383.0,gas,4
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-05-01T00:00:00Z,189284.0,gas,5
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-05-01T00:00:00Z,189284.0,gas_may,5
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-06-01T00:00:00Z,130009.0,gas,6
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-07-01T00:00:00Z,110844.0,gas,7
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-08-01T00:00:00Z,104398.0,gas,8
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-09-01T00:00:00Z,112441.0,gas,9
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-10-01T00:00:00Z,216066.0,gas,10
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-11-01T00:00:00Z,470346.0,gas,11
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential,2025-12-01T00:00:00Z,824311.0,gas,12

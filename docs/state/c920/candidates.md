@@ -1759,3 +1759,142 @@ All 30 films were rendered, square and Reels, mended over seven rounds, and chec
 - Not offered as films, stills only: `ie_bars`, `quake_bars`, `bigload_bars`, `ppa_bars`, `reserve_bars`. In each, one bar stands far above the rest, and 29% to 41% of the last frame stays empty.
 - No films: V1 (Samuel's ruling on the year), X3 and S3 (for the trade, stills or none, as planned).
 - On Samuel's review page these are items 63 to 80.
+
+## Part AA: the 20 answers (q481 to q500)
+
+**The questions and the two routes.**
+- The questions are in `questions_aa.md`, committed before any table was opened for them. The tables' shapes were then read (`runs/c920/shapes_aa*.py`, `shapes_aa1.txt` to `shapes_aa3.txt`).
+- **Route 2 was written first** (`count_csv_aa.py`, committed before route 1's code). The first runs found four things the questions assumed and the tables do not hold, and route 2 was amended and committed each time, still before route 1: no lower-48 row in the forecast table (q481 is counted by region), crude production held from 2015 only (q486 is set against 2015), efficiency programs ending in 2019 (q498), and initial licence renewals only (q494). It was extended first again for the kept finding. It recounts 227 figures with the csv module alone, 0 differ (`count_check_aa.txt`).
+- Route 1 is `answers/build_aa.py`, with its body in `runs/c920/body_aa.py`. Every reprint agrees.
+- **Faults were checked before the panel** (`runs/c920/precheck_y25.py`): California's community choice suppliers report their homes as energy-only sales, so q497's count includes them.
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y25.md`. Every claim of its batch was checked before it was sent (`runs/c920/check_batch25.py`, 9 checks).
+
+| Q | Finding, short | To panel? | Panel (Y25) |
+|---|---|---|---|
+| q481 | the day-ahead demand forecast misses more on Christmas Day in 60 of 94 region-Decembers (2018 to 2025): median 3.3% of the day's demand against 2.5% | yes | T12: dead (60 of 94 is a modest tilt) |
+| q482 | this winter's reserve refused (no grid's 2026-27 assessment held); CAISO summer 2026 30.8% against 25% required | no: refused as asked | |
+| q483 | working gas storage capacity, July 2026 4.82 trillion cubic feet against 4.81 in July 2016; 408 fields against 415 | no: flat, for a note | |
+| q484 | the Permian 49% of US crude, January to July 2026 (6.7 million barrels a day), against 22% in 2016; higher every year since 2015 | yes | T4: **trade** |
+| q485 | federal and Native American land and water 29% of US oil in 2025, against 24% in 2015 | no: near, not exact (two measures of oil) | |
+| q486 | gas plant liquids 35% of crude and liquids' barrels in 2025, against 26% in 2015; 2.1 to 7.5 million barrels a day since 2010 | no: kept for a later round | |
+| q487 | Wyoming 37% of US coal in 2024, more than West Virginia and Kentucky together | yes | T11: dead (the outsider stopped every draw, no professional) |
+| q488 | refineries' crude lighter: API gravity 33.8 in 2025 against 30.2 in 2008 | no: weak | |
+| q489 | oil from the Gulf's federal leases, 711 million barrels in 2025, the most since 1996 (the first year held) | yes | T10: dead (no investor stopped) |
+| q490 | the EU's crude: Russia 25% in 2021, 2% in 2025; Norway 14% and the US 13% in 2025 | yes | T6: dead (known) |
+| q491 | the EU's import dependency 57% in 2024, against 54% in 2014; the most 62.5% in 2022 | no: weak | |
+| q492 | CO2 for each kWh: Britain 147 g in 2025 (338 in 2015); the lower 48 about 345 | yes | T8: dead (two measures) |
+| q493 | Canada's dams 57% of its power, January to July 2026, 3.3% more than in 2025 | no: weak | |
+| q494 | the renewals to 80 years refused (not held); 63 plants renewed to 60 years, 100 units | no: refused as asked | |
+| q495 | ten years ago refused; 6 advanced reactor applications under review, 4 to build | no: refused in part | |
+| q496 | 7 new hydropower projects under construction, 14 MW; 59.3 GW of pumped storage in the pipeline | no: a plan is not a plant | |
+| q497 | 21 million homes buy from a company other than their utility, 15% in 2025 against 13% in 2015 | yes | T3: dead (the rise is California's community choice) |
+| q498 | last year refused (the table ends in 2019); 57 million MWh saved in 2019 | no: refused in part, old | |
+| q499 | fuel for each MWh, 2025: nuclear $6.64, gas turbines $24.61, steam plants $30.62 | yes | T7: dead (fuel alone flatters nuclear) |
+| q500 | energy use not a record: January to August 2026 0.4% less than 2025, 3% less than 2007, eleventh of 54 years | yes | T1: dead (argues against a claim nobody made) |
+
+## The finding kept from round Y25: one, for the trade
+
+**Y5 (kept, for the trade). Nearly half of America's crude oil now comes from one basin (q484).**
+- **Finding:** "Nearly half of America's crude oil now comes from one basin. From January to July 2026 the Permian, in West Texas and southeastern New Mexico, gave 49% of the country's crude, 6.7 million barrels a day, against 22% in the same months of 2016. Its share has risen every year since 2015, the first year EIA's basin series holds."
+- **The one number:** 49%.
+- **Why now:** the turn of the year, when next year's output and pipelines are planned.
+- **Source line:** "Source: EIA, Short-Term Energy Outlook (crude oil by basin) and Petroleum Supply Monthly (field production of crude oil, and by state), via ERW (eia_basin_production_monthly, eia_petroleum_snd_monthly, eia_crude_production_state_monthly). January to July of each year, barrels a day. The basin series is EIA's estimate."
+- **Be careful about:**
+  - The Permian figure is EIA's own estimate in its outlook, set against the country's reported field production; both count lease condensate.
+  - January to July only: the newest month held is July 2026.
+- **Readers:** round Y25, T4: every investor stopped in every draw, the engineer in two of three; two pass-ons (midstream and Texas gas-for-power deal teams); no fault named.
+- **Stills and films (specs written, `build_specs_aa.py`):**
+  - `permian_run`: the Permian's share of US crude, January to July of each year, 2015 to 2026.
+  - `permian_map`: each state's change in crude, January to July 2016 to 2026, barrels a day.
+  - `permian_level_map` (still only): each state's crude, January to July 2026.
+- **The map.** Measures proposed:
+  1. each state's change in crude since 2016;
+  2. each state's crude in 2026;
+  3. each state's share of the country's crude.
+
+  Measures 1 and 2 are drawn. Measure 1 carries the post: the rise is in Texas and New Mexico. Measure 3 is not drawn: it is measure 2 divided by one number, so it adds nothing.
+
+**Dead in Part AA.**
+- **Failed the panel:** q481, q487, q489, q490, q492, q497, q499 and q500.
+- **Not sent:** q482 and q494 (refused as asked); q495 and q498 (refused in part); q483, q485, q486, q488, q491, q493 and q496 (flat, weak, near or planned).
+
+## Part AB: the 20 answers (q501 to q520)
+
+**The questions and the two routes.**
+- The questions are in `questions_ab.md`, committed before any table was opened for them. The tables' shapes were then read (`runs/c920/shapes_ab1.txt` to `shapes_ab4.txt`).
+- **Route 2 was written first** (`count_csv_ab.py`, committed before route 1's code). Its first run found that the series counted for q518 ran the wrong way: the table's header names `eia:MCRMPP3P21` the Gulf Coast's receipts from the Midwest, the flow asked, and `eia:MCRMPP2P31` the other way. Route 2 was amended and committed before route 1, with both directions, and q520 was counted by state. It was extended first again for the two kept findings. It recounts 483 figures with the csv module alone, 0 differ (`count_check_ab.txt`).
+- Route 1 is `answers/build_ab.py`, with its body in `runs/c920/body_ab.py`. Every reprint agrees.
+- **Faults were checked before the panel** (`runs/c920/precheck_y26.py`): permits against wells started (q520), the change of EIA's count in 2021 (q501), CBS's provisional months (q509), the median of units against capacity (q513).
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y26.md`. Every claim of its batch was checked before it was sent (`runs/c920/check_batch26.py`, 9 checks).
+
+| Q | Finding, short | To panel? | Panel (Y26) |
+|---|---|---|---|
+| q501 | 5.7 million homes on net metering with solar panels in 2025, 78% more than 2021's 3.2 million (EIA's count changed in 2021); California 2.2 million | yes | T10: dead |
+| q502 | Michigan stored the most working gas at the end of November 2025, 0.60 trillion cubic feet, 87% full; the country 81% | no | December 2025's, a year old |
+| q503 | vehicles ran on 0.21% of the gas delivered to consumers in 2024 (0.14% in 2014) | no | weak |
+| q504 | nuclear made 39.7% of Finland's power in 2025 against 35.1% in 2022; net imports 12.5 to 5.6 TWh | yes | T6: dead (Olkiluoto 3 is known) |
+| q505 | Canada sent the US 3.20 trillion cubic feet of gas in 2025, 19% more than 2015, near 2010's 3.24 (the first year held) | no | not a record |
+| q506 | Sweden's net exports were 20% of what it made in 2024, against 10% in 2014 | yes | T7: dead |
+| q507 | refused as to the power made (generation not held); geothermal is 25% of Kenya's capacity | no | refused in part |
+| q508 | Britain took in 43.9 TWh over its undersea cables in 2025 and sent 14.2; France sent 21.9 TWh on balance, the most of 28 years | yes | T8: **kept for the trade (Y7)** |
+| q509 | wind and sun made 46% of Dutch power, January to July 2026 (25% in 2021), gas 34% | yes | T4: dead |
+| q510 | 205 of 754 plants with cooling systems draw water once through; 369 once-through systems against 782 towers or ponds | no | weak for a stranger |
+| q511 | 33 of 191 coal plants report no sulfur dioxide equipment | yes | T11: dead (no investor stopped) |
+| q512 | WAPA's dams sold at $18 to $40 a MWh wholesale in fiscal 2025, against $170 a home paid | no | not the same kind of price |
+| q513 | the median hydropower unit first ran in 1965; 46% of units, 29% of capacity, before 1960 | yes | T12: dead |
+| q514 | 189 ethanol plants in 21 states; Iowa's 42 hold 28% of capacity | no | known |
+| q515 | refused as to this year; coal exports sold at $107.59 a short ton in 2025 against $76.89 in 2015 and $206.74 in 2022 | no | refused in part |
+| q516 | DOE's GRIP program chose 104 projects for $7.6 billion; California's own the most, $0.95 billion | no | weak |
+| q517 | LNG tanks gave 1.2% of the gas drawn from storage in 2024 | no | weak |
+| q518 | pipelines carried 1.9 million barrels a day from the Midwest to the Gulf in 2025; 32,000 that way in 1999, 2.1 million the other | yes | T3: dead (no pass-on, "old news") |
+| q519 | refused as asked (NAICS 2371 not held); specialty trade contractors employed 4.99 million in 2023, 13% more than 2018 | no | refused |
+| q520 | permits to drill on federal land 5,740 in fiscal 2025, +73%, the most since 2008; wells started 2,358 against 2,383 | yes | T1: **kept for the trade (Y6)** |
+
+## The findings kept from round Y26: two, both for the trade
+
+**Y6 (kept, for the trade). Permits to drill on federal land rose 73%; wells started did not (q520).**
+- **Finding:** "Washington approved 73% more permits to drill for oil and gas on federal land in fiscal 2025 than in fiscal 2024: 5,740, the most since 2008. Three in four were in New Mexico. Wells started on federal land did not rise: 2,358, against 2,383. The fiscal year ran from October 2024 to September 2025."
+- **The one number:** 73%.
+- **Why now:** the turn of the year, when next year's drilling plans are set and permitting is argued over.
+- **Source line:** "Source: Bureau of Land Management (Oil and Gas Statistics, federal onshore land) via ERW (blm_oil_gas_statistics_annual). Applications for permit to drill approved, and wells spud, the states summed, each federal fiscal year (October to September; fiscal 2025 is October 2024 to September 2025)."
+- **Be careful about:**
+  - Fiscal 2025 spans the change of administration in January 2025; BLM's table is annual, so no month is held, and no cause is named.
+  - A permit is not a well, and the two run on different lags. Permits for each well started were 2.43 in fiscal 2025, fifth of 25 years (fiscal 2021 had 3.01).
+  - Fiscal 2025 is the newest year held (as of 1 October 2025).
+- **Readers:** round Y26, T1: every investor and every engineer stopped in every draw; six pass it on (every professional, to colleagues who read permits as drilling).
+- **Stills and films (specs written, `build_specs_ab.py`):**
+  - `permits_run`: permits approved and wells started, each fiscal year 2001 to 2025.
+  - `permits_map`: each state's change in permits, fiscal 2024 to 2025.
+  - `permits_level_map` (still only): each state's permits, fiscal 2025.
+- **The map.** Measures proposed:
+  1. each state's change in permits, fiscal 2024 to 2025;
+  2. each state's permits in fiscal 2025;
+  3. each state's permits for each well started.
+
+  Measures 1 and 2 are drawn. Measure 1 carries the post: the rise is New Mexico's (+2,086 of +2,418). Measure 3 is not drawn: most states start a handful of wells on federal land, so the ratio swings on very small counts.
+
+**Y7 (kept, for the trade). France sent Britain more power in 2025 than in any of 28 years; in 2022 it ran the other way (q508).**
+- **Finding:** "France sent Britain more electricity in 2025 than in any year since at least 1998: 21.9 TWh on balance over the undersea cables between them. In 2022 it ran the other way: Britain sent France 10.0 TWh."
+- **The one number:** 21.9 TWh.
+- **Why now:** winter, when Britain leans hardest on its cables, and the year-end, when the year's flows are summed.
+- **Source line:** "Source: Department for Energy Security and Net Zero (Digest of UK Energy Statistics, table 5.13) via ERW (desnz_uk_interconnector_flows_annual). The UK's imports less exports over the undersea cables to France, each year, TWh."
+- **Be careful about:**
+  - The figure is the net: imports less exports. Flows follow prices; the table holds no prices, so no reason is given for 2022 or 2025.
+  - DESNZ's table begins in 1998: "since at least 1998", not of all time.
+  - The UK's net imports over all cables were higher in 2024 (33.4 TWh) than in 2025 (29.7): only France's are the most in 2025.
+- **Readers:** round Y26, T8 (the batch's line, "three times as much"): every investor stopped in every draw, the engineer in two of three; the three investors pass it on (interconnector and UK power teams). The line above is sharper and was checked (`runs/c920/faults_y26.out`), not read by the panel.
+- **Stills and films (specs written, `build_specs_ab.py`):**
+  - `france_run`: France's net flow to Britain, each year 1998 to 2025 (below zero in 2022).
+  - `uklinks_bars`: Britain's imports over each cable in 2025, by the country at the other end.
+- No map: the finding is of one border.
+
+**Dead in Part AB.**
+- **Failed the panel:** q501, q504, q506, q509, q511, q513 and q518.
+- **Not sent:** q519 (refused as asked); q507 and q515 (refused in part); q502 (a year old); q503, q505, q510, q512, q514, q516 and q517 (weak, known or unlike).
+
+## The films of Y5, Y6 and Y7, offered and not (16 December, 09:39 UTC)
+
+Stills (16) and films rendered under the build lock, mended on `check_post_film.py --strict --grid` and on nine first-five-second readers, each of whom said rightly what the chart measures (`posts/first5_y5y7.md`). The details are in `posts/film_checks.md`, Parts AA and AB.
+- Offered, square and Reels: Y5 (`permian_run`, `permian_map`), Y6 (`permits_run`, `permits_map`), Y7 (`france_run`).
+- Stills only: `permian_level_map`, `permits_level_map` (as planned) and `uklinks_bars` (one bar far above the rest; 36% to 38% of the last frame empty).
+- On Samuel's review page these are items 81 to 83.

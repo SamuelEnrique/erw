@@ -1,0 +1,12 @@
+# Chain 920, q539: Where does Europe's nuclear fuel come from?
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
+# Careful: Refused as asked: where Europe's uranium and enriched fuel are bought is not in the tables held. Held instead: Eurostat nrg_inf_nuc, 2024 (the newest year), uranium enrichment capacity by country (SWU, Eurostat's tSWU times 1,000) and the EU's fresh fuel production (tonnes). Capacity, not the fuel the EU's reactors use.
+# eurostat_nuclear_fuel_cycle_annual: Retrieved: 20261026T051746Z (UTC) by warehouse/connectors/eurostat_nuclear_facilities.py; the file retrieved 2026-10-26T05:15:23Z
+# eurostat_nuclear_fuel_cycle_annual: Source: eurostat:nrg_inf_nuc Eurostat, Nuclear energy facilities (nrg_inf_nuc), https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_nuc/default/table
+# eurostat_nuclear_fuel_cycle_annual: File holds 4247 rows, 2009-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 4247 rows: 4247 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_nuclear_fuel_cycle_annual,eurostat_nuclear:DE,enrichment_capacity,2024-01-01T00:00:00Z,3500000.0,en_DE,DE
+eurostat_nuclear_fuel_cycle_annual,eurostat_nuclear:EU27_2020,enrichment_capacity,2024-01-01T00:00:00Z,16000000.0,en_EU27_2020,EU27_2020
+eurostat_nuclear_fuel_cycle_annual,eurostat_nuclear:FR,enrichment_capacity,2024-01-01T00:00:00Z,7500000.0,en_FR,FR
+eurostat_nuclear_fuel_cycle_annual,eurostat_nuclear:NL,enrichment_capacity,2024-01-01T00:00:00Z,5000000.0,en_NL,NL
+eurostat_nuclear_fuel_cycle_annual,eurostat_nuclear:EU27_2020,fresh_fuel_production,2024-01-01T00:00:00Z,1652.96,ff_eu,EU27_2020
