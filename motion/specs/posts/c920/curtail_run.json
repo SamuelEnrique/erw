@@ -2,7 +2,7 @@
  "id": "curtail_run",
  "kind": "run",
  "title": "Solar and wind power California's grid curtailed, 1 January to 12 December of each year, 2015 to 2026",
- "titleLines": 4,
+ "titleLines": 3,
  "source": "Source: CAISO (production and curtailment data) via ERW (caiso_curtailment_daily). Solar and wind curtailed in CAISO's area, 1 January to 12 December of each year. 2015 is the first full year held.",
  "x": [
   "2015",
@@ -122,5 +122,31 @@
   "local_share_2026_pct": 82.411,
   "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
- "frames": 300
+ "frames": 300,
+ "notes": [
+  {
+   "i": 2,
+   "text": [
+    "2017: 0.37 bn kWh"
+   ],
+   "dx": 0,
+   "dy": -200,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 6,
+   "text": [
+    "2021: 1.47 bn kWh"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  }
+ ]
 }

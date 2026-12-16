@@ -79,5 +79,19 @@
   },
   "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
- "frames": 300
+ "frames": 300,
+ "notes": [
+  {
+   "i": 3,
+   "text": [
+    "Approved: 8.9 GW;",
+    "drawn at once: 3.7 GW"
+   ],
+   "dx": -60,
+   "dy": -250,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  }
+ ]
 }

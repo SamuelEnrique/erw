@@ -194,7 +194,38 @@
    "2023": 322,
    "2024": 253,
    "2025": 301
-  }
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
- "frames": 300
+ "frames": 300,
+ "notes": [
+  {
+   "i": 1,
+   "text": [
+    "2011:",
+    "Oklahoma 149,",
+    "Texas 41"
+   ],
+   "dx": 0,
+   "dy": -230,
+   "anchor": "left",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 11,
+   "text": [
+    "2021:",
+    "Texas 327,",
+    "Oklahoma 117"
+   ],
+   "dx": 0,
+   "dy": -200,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 1
+  }
+ ]
 }

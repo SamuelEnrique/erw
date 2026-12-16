@@ -2,7 +2,7 @@
  "id": "oilres_bars",
  "kind": "bars",
  "title": "America's proved oil reserves at the end of 1977, the oil pumped since, and the reserves at the end of 2021",
- "titleLines": 4,
+ "titleLines": 3,
  "source": "Source: EIA (U.S. Crude Oil and Natural Gas Proved Reserves) via ERW (eia_crude_reserves_annual). Proved reserves of crude oil and lease condensate at the year's end, and the production of 1978 to 2021 summed, the US. 2021 is the newest year the ERW holds.",
  "rows": [
   {

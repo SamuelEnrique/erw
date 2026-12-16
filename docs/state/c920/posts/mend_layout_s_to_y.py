@@ -30,7 +30,11 @@ M = {
     "tcred_run": {"endAt": {"px": 0.62, "py": 0.2}},
     # the third look (06:40): three more closing words on the x ticks; Blue Mesa's run ticker wrapped
     "oilres_run": {"endAt": {"px": 0.97, "py": 0.75}}, "curtail_run": {"endAt": {"px": 0.97, "py": 0.75}},
-    "bluemesa_run": {"endAt": {"px": 0.97, "py": 0.02}, "ticker": {"suffix": "", "words": "thousand acre-feet held\non 22 October"}}, "nino_run": {"endAt": {"px": 0.8, "py": 0.0}},
+    "bluemesa_run": {"endAt": {"px": 0.97, "py": 0.02}, "ticker": {"suffix": "", "words": "thousand acre-feet held\non 22 October"}},
+    # the fourth round (07:15), after check_post_film: a quarter of the last frame or more was empty in 20 square or Reels films.
+    # Titles get the lines they use ("lines" exact where the rule above reserved a line the title does not fill), and notes fill
+    # the empty space with words or figures the spec already holds (asserted below: a note carries no new number).
+ "nino_run": {"endAt": {"px": 0.8, "py": 0.0}},
     "ie_bars": {"labels": {"Netherlands": "Neth."}},
     "quake_bars": {"labels": {"Oklahoma 2015": "Okla. 2015", "Oklahoma 2025": "Okla. 2025", "New Mexico 2015": "N. Mex. 2015", "New Mexico 2025": "N. Mex. 2025"}},
     "oilres_bars": {"ticker": {"suffix": "", "words": "billion barrels of oil:"}, "ticks": ["0", "50", "100"]},
@@ -48,6 +52,58 @@ M = {
     "reserve_bars": {"ticker": {"suffix": "", "words": "a MW an hour, responsive reserve:"}, "ticks": ["0", "10", "20", "$30"],
                      "labels": {"Jan to Oct 2023": "2023", "Jan to Oct 2025, before the change": "2025, before the change", "Jan to Oct 2026": "2026"}},
 }
+N = {   # notes per id: (kind of anchor, index, series or None, dx, dy, anchor, text lines)
+    "price_run": [(5, 0, 0, -150, "center", ["2006: 10.5 cents"]), (13, 0, 0, -120, "center", ["2014: 12.6 cents"])],
+    "tprice_run": [(1, 0, 0, -190, "center", ["2016: 3.5%"]), (5, 0, 0, -150, "center", ["2020: 6.1%"])],
+    "tcred_run": [(1, 0, 0, -120, "center", ["2016: $2.4 bn"]), (4, 0, 0, -120, "center", ["2019: $3.4 bn"])],
+    "ie_run": [(0, 0, 10, -150, "left", ["2020: 10.5%"]), (2, 0, 0, -100, "center", ["2022: 17.3%"])],
+    "quake_run": [(1, 0, 0, -230, "left", ["2011:", "Oklahoma 149,", "Texas 41"]), (11, 1, 0, -200, "center", ["2021:", "Texas 327,", "Oklahoma 117"])],
+    "curtail_run": [(2, 0, 0, -200, "center", ["2017: 0.37 bn kWh"]), (6, 0, 0, -150, "center", ["2021: 1.47 bn kWh"])],
+    "ppa_run": [(9, 0, 0, -150, "center", ["2021: $23"])],
+    "reserve_run": [(1, 0, 0, -60, "center", ["2023: $24.50"])],
+    "forecast_run": [(2, 0, 0, -150, "center", ["Filed in 2025,", "year 3: 109"])],
+    "ie_bars": [(4, None, 0, -260, "center", ["The next seven:", "1.1% to 4.7%"])],
+    "quake_bars": [(2, None, 0, -260, "center", ["Texas:", "61, then 255"]), (4, None, 0, -200, "center", ["New Mexico:", "12, then 301"])],
+    "bluemesa_bars": [(2, None, 0, -160, "center", ["The least of", "58 years held"])],
+    "nino_bars": [(5, None, 0, -150, "center", ["+0.5 or more", "is El Nino"])],
+    "bigload_bars": [(3, None, -60, -250, "center", ["Approved: 8.9 GW;", "drawn at once: 3.7 GW"])],
+    "ppa_bars": [(2, None, 0, -120, "center", ["The low:", "$23 in 2021"])],
+    "curtail_bars": [(2, None, 0, -100, "center", ["Most of 2026's", "rise came in", "April and May"])],
+    "aeo_bars": [(5, None, 0, -200, "center", ["No case comes", "near double"])],
+    "aeo_scale": [(0, None, 0, -150, "center", ["None of the", "11 cases", "reaches double"])],
+    "reserve_bars": [(1, None, 0, -150, "center", ["ERCOT's market", "changed on", "5 December 2025"])],
+    "forecast_bars": [(0, None, 0, -150, "center", ["The median area:", "+2.3%, then +4.9%"]), (2, None, 0, -150, "center", ["Without the", "three grids"])],
+    "dualfuel_bars": [(3, None, 0, -150, "center", ["How long", "their oil lasts", "is not reported"])],
+}
+EXACT = {"oilres_bars": 3, "ppa_run": 3, "reserve_bars": 3, "curtail_run": 3, "oilres_run": 3}   # titles that fill three lines in the stills
+REF = {"aeo_bars": {"v": 100, "label": "+100%: double 2025"}}
+
+
+def numbers_held(d):
+    """Every number the spec already says or draws: text tokens, and numeric values (a note's figure may round one)."""
+    import re
+    texts, vals = [], []
+    def walk(o):
+        if isinstance(o, dict):
+            for v in o.values(): walk(v)
+        elif isinstance(o, list):
+            for v in o: walk(v)
+        elif isinstance(o, str): texts.append(o)
+        elif isinstance(o, (int, float)) and not isinstance(o, bool): vals.append(float(o))
+    walk(d)
+    toks = set(t.replace(",", "") for x in texts for t in re.findall(r"\d[\d,]*(?:\.\d+)?", x))
+    return toks, vals
+
+
+def note_ok(d, text):
+    import re
+    toks, vals = numbers_held(d)
+    for t in re.findall(r"\d[\d,]*(?:\.\d+)?", " ".join(text)):
+        t = t.replace(",", ""); dec = len(t.split(".")[1]) if "." in t else 0
+        if t in toks or any(abs(round(v, dec) - float(t)) < 1e-9 for v in vals):
+            continue
+        return t
+    return None
 
 
 def strip(d):
@@ -62,11 +118,15 @@ def strip(d):
         r.pop("label", None)
     d.get("shapes", {}).get("ig", {}).pop("titleLines", None)
     d.get("facts", {}).pop("layout_mended", None)
+    d.pop("ref", None)
+    d["notes"] = [n for n in d.get("notes", []) if not n.get("mended")]   # the builder's own notes stay compared
     return d
 
 
 def main():
     log = []
+    for i in list(N) + list(EXACT) + list(REF):
+        M.setdefault(i, {})
     for i, m in M.items():
         p = os.path.join(OUT, i + ".json")
         d = json.load(open(p, encoding="utf-8")); before = strip(d); was = json.dumps(d, ensure_ascii=False)
@@ -88,6 +148,20 @@ def main():
             hit[0].setdefault("name", old); hit[0]["label"] = new
         if "endAt" in m:
             d["endAt"] = m["endAt"]
+        if i in EXACT:
+            d["titleLines"] = EXACT[i]
+        if i in REF:
+            assert "ref" not in d or d["ref"] == REF[i], i
+            d["ref"] = REF[i]
+        held = json.loads(json.dumps({k: v for k, v in d.items() if k != "notes"} | {"notes": [n for n in d.get("notes", []) if not n.get("mended")]}))
+        for (ix, ser, dx, dy, anc, text) in N.get(i, []):
+            bad = note_ok(held, text)
+            assert bad is None, (i, text, bad)            # a note carries no number the spec did not hold
+            nt = {"i": ix, "text": text, "dx": dx, "dy": dy, "anchor": anc, "tone": "ink", "mended": True}
+            if ser is not None:
+                nt["series"] = ser
+            if not any(n.get("text") == text for n in d.get("notes", [])):
+                d.setdefault("notes", []).append(nt)
         d.setdefault("facts", {})["layout_mended"] = "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
         assert strip(d) == before, i                       # nothing but layout changed
         assert chr(0x2014) not in json.dumps(d, ensure_ascii=False), i

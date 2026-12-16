@@ -112,5 +112,31 @@
   },
   "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
- "frames": 300
+ "frames": 300,
+ "notes": [
+  {
+   "i": 1,
+   "text": [
+    "2016: $2.4 bn"
+   ],
+   "dx": 0,
+   "dy": -120,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 4,
+   "text": [
+    "2019: $3.4 bn"
+   ],
+   "dx": 0,
+   "dy": -120,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  }
+ ]
 }

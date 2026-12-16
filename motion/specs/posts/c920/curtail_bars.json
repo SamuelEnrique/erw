@@ -83,5 +83,20 @@
   },
   "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt)"
  },
- "frames": 300
+ "frames": 300,
+ "notes": [
+  {
+   "i": 2,
+   "text": [
+    "Most of 2026's",
+    "rise came in",
+    "April and May"
+   ],
+   "dx": 0,
+   "dy": -100,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  }
+ ]
 }

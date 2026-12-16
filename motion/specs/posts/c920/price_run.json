@@ -119,6 +119,30 @@
    "dx": -8,
    "dy": -34,
    "tone": "ink"
+  },
+  {
+   "i": 5,
+   "text": [
+    "2006: 10.5 cents"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 13,
+   "text": [
+    "2014: 12.6 cents"
+   ],
+   "dx": 0,
+   "dy": -120,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
   }
  ],
  "ticker": {
