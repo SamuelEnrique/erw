@@ -626,3 +626,9 @@ PY = PY + '''if "level_op" in d.columns:      # session 23149: the hours past th
     if "usd_a" in d.columns:
         print("above_hours=%d" % (v > 0).sum())
 '''
+
+
+# chain 910 (session 23204, the seventeenth thirty's se02, "For how many hours of 2024 did ZP26 clear negative in the day-ahead market?",
+# taken by no answer: no word of its price group). A hub that clears (settles, goes, turns) negative or below zero names its price
+MATCH = [MATCH[0], tuple(MATCH[1]) + tuple(f"{v} {w}" for v in ("clear", "clears", "cleared", "clearing", "settle", "settles", "settled", "go", "goes",
+                                                                  "went", "turn", "turns", "turned") for w in ("negative", "below zero"))] + list(MATCH[2:])
