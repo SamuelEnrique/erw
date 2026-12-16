@@ -1,0 +1,504 @@
+{
+ "id": "pfall_map",
+ "kind": "tiles",
+ "title": "Years in a row each state's home price of electricity went up, to 2025: Michigan 10, the US 7",
+ "titleLines": 3,
+ "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), residential sector, via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Each year's price: the year's spending over its sales. The price on the bill, not adjusted for inflation. Grey: Alaska, a month not reported.",
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "years in a row a home's price\nof electricity went up, to 2025"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 10.0,
+ "tiles": [
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": 10,
+   "display": "10"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "col": 0,
+   "row": 3,
+   "value": 8,
+   "display": "8"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "col": 9,
+   "row": 2,
+   "value": 8,
+   "display": "8"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "col": 6,
+   "row": 6,
+   "value": 7,
+   "display": "7"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": 7,
+   "display": "7"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": 7,
+   "display": "7"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": 7,
+   "display": "7"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "col": 8,
+   "row": 3,
+   "value": 7,
+   "display": "7"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "col": 6,
+   "row": 2,
+   "value": 7,
+   "display": "7"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "col": 6,
+   "row": 4,
+   "value": 7,
+   "display": "7"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 6,
+   "display": "6"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": 6,
+   "display": "6"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "col": 4,
+   "row": 2,
+   "value": 6,
+   "display": "6"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 6,
+   "display": "6"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 6,
+   "display": "6"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "col": 8,
+   "row": 2,
+   "value": 6,
+   "display": "6"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "col": 0,
+   "row": 2,
+   "value": 6,
+   "display": "6"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": 5,
+   "display": "5"
+  },
+  {
+   "code": "DC",
+   "name": "Washington DC",
+   "col": 8,
+   "row": 5,
+   "value": 5,
+   "display": "5"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "col": 4,
+   "row": 3,
+   "value": 5,
+   "display": "5"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "col": 8,
+   "row": 4,
+   "value": 5,
+   "display": "5"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": 5,
+   "display": "5"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "col": 6,
+   "row": 3,
+   "value": 5,
+   "display": "5"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "col": 7,
+   "row": 5,
+   "value": 5,
+   "display": "5"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 5,
+   "display": "5"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "col": 9,
+   "row": 4,
+   "value": 4,
+   "display": "4"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": 4,
+   "display": "4"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": 4,
+   "display": "4"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": 4,
+   "display": "4"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": 4,
+   "display": "4"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "col": 9,
+   "row": 1,
+   "value": 4,
+   "display": "4"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 3,
+   "display": "3"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": 3,
+   "display": "3"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "col": 7,
+   "row": 6,
+   "value": 2,
+   "display": "2"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 2,
+   "display": "2"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": 2,
+   "display": "2"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": 2,
+   "display": "2"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 2,
+   "display": "2"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": 2,
+   "display": "2"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "col": 9,
+   "row": 3,
+   "value": 1,
+   "display": "1"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": 1,
+   "display": "1"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "col": 5,
+   "row": 3,
+   "value": 1,
+   "display": "1"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "col": 10,
+   "row": 2,
+   "value": 1,
+   "display": "1"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "col": 10,
+   "row": 0,
+   "value": 1,
+   "display": "1"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "col": 10,
+   "row": 1,
+   "value": 1,
+   "display": "1"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": 1,
+   "display": "1"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "col": 0,
+   "row": 4,
+   "value": -1,
+   "display": "down"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "col": 0,
+   "row": 7,
+   "value": -1,
+   "display": "down"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "col": 6,
+   "row": 5,
+   "value": -1,
+   "display": "down"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": -1,
+   "display": "down"
+  }
+ ],
+ "missing": [
+  {
+   "code": "AK",
+   "col": 0,
+   "row": 0
+  }
+ ],
+ "summary": {
+  "display": "7",
+  "name": "United States"
+ },
+ "legend": {
+  "fall": "down in 2025",
+  "rise": "up: lightest 1 year, darkest 10 years in a row"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q245",
+  "years_up_in_a_row": {
+   "MI": 10,
+   "OR": 8,
+   "RI": 8,
+   "AL": 7,
+   "CO": 7,
+   "IL": 7,
+   "ND": 7,
+   "NJ": 7,
+   "WI": 7,
+   "WV": 7,
+   "AR": 6,
+   "ID": 6,
+   "MN": 6,
+   "MO": 6,
+   "NM": 6,
+   "NY": 6,
+   "WA": 6,
+   "AZ": 5,
+   "DC": 5,
+   "IA": 5,
+   "MD": 5,
+   "MS": 5,
+   "OH": 5,
+   "SC": 5,
+   "TX": 5,
+   "DE": 4,
+   "MT": 4,
+   "NE": 4,
+   "UT": 4,
+   "VA": 4,
+   "VT": 4,
+   "SD": 3,
+   "WY": 3,
+   "GA": 2,
+   "KS": 2,
+   "KY": 2,
+   "LA": 2,
+   "OK": 2,
+   "TN": 2,
+   "CT": 1,
+   "FL": 1,
+   "IN": 1,
+   "MA": 1,
+   "ME": 1,
+   "NH": 1,
+   "PA": 1,
+   "CA": 0,
+   "HI": 0,
+   "NC": 0,
+   "NV": 0
+  },
+  "down_in_2025": [
+   "CA",
+   "HI",
+   "NC",
+   "NV"
+  ]
+ },
+ "frames": 300
+}
