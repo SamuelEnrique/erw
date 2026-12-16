@@ -85,7 +85,7 @@ def homebill():
              {"label": f"New England: {grp['neng'][1]:.1f}\u00a2 a kWh", "value": round(grp["neng"][0], 2), "display": f"${grp['neng'][0]:,.0f}", "tone": "ink", "tick": True, "name": "a home in New England"}]
     put({"id": "rbill_bars", "kind": "bars",
          "title": f"New England's homes paid nearly twice the South's price for electricity in 2025, and only {(grp['neng'][0] / grp['south'][0] - 1) * 100:.0f}% more a year",
-         "titleLines": 3, "source": src, "rows": rows_, "yMax": 2400,
+         "titleLines": 3, "source": src, "rows": rows_, "yMax": 2400, "lead": 2,    # the South and New England rise first (first-5 reader of film72)
          "yTicks": [{"v": 0, "label": "0"}],
          "ticker": {"prefix": "$", "decimals": 0, "suffix": "", "series": 0, "words": "a year's electricity bill,\n2025, for"},
          "notes": [],    # the price a kWh is in each bar's label: a note on the last bar never reaches full strength
@@ -148,16 +148,17 @@ def xmas():
          "notes": [{"i": 1, "text": ["more than", "Christmas Day in", "6 of the last 7 years"], "dy": -60, "tone": "cardinal"}],
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.3, yMax=13.6)},
          "facts": {"question": "q226", "ordinary": med, "eve": day[24], "day": day[25]}})
-    xs = [f"{d} Dec" for d in range(1, 32)]
-    vals = [round(day[d] / 1e6, 4) for d in range(1, 32)]
+    D0 = 14    # from 14 December, so Christmas Eve is drawn by about 4.1 s (first-5 reader of film74 saw only 1 to 23 December)
+    xs = [f"{d} Dec" for d in range(D0, 32)]
+    vals = [round(day[d] / 1e6, 4) for d in range(D0, 32)]
     put({"id": "xeve_run", "kind": "run",
-         "title": "In December 2025 America's electricity use fell on Christmas Eve, and fell further on Christmas Day",
+         "title": "In late December 2025 America's electricity use fell on Christmas Eve, and fell further on Christmas Day",
          "titleLines": 3, "source": src.replace(" Ordinary day: the median of 1 to 23 December.", ""),
-         "x": xs, "xTicks": [{"i": i, "label": str(d)} for i, d in enumerate(range(1, 32)) if d in (1, 8, 15, 24, 31)],
+         "x": xs, "xTicks": [{"i": i, "label": f"{d} Dec"} for i, d in enumerate(range(D0, 32)) if d in (14, 24, 31)],
          "runYMin": 8, "yMax": 13.5, "yTicks": [{"v": 8, "label": "8"}, {"v": 10, "label": "10"}],
          "series": [{"name": "", "tone": "cardinal", "values": vals}],
-         "notes": [{"i": 23, "series": 0, "text": ["Christmas Eve"], "anchor": "right", "dx": -14, "dy": 50, "tone": "ink"},
-                   {"i": 24, "series": 0, "text": ["Christmas Day"], "anchor": "left", "dx": 14, "dy": 50, "tone": "cardinal"}],
+         "notes": [{"i": 24 - D0, "series": 0, "text": ["Christmas Eve"], "anchor": "right", "dx": -14, "dy": 50, "tone": "ink"},
+                   {"i": 25 - D0, "series": 0, "text": ["Christmas Day"], "anchor": "left", "dx": 14, "dy": 50, "tone": "cardinal"}],
          "ticker": {"prefix": "", "decimals": 1, "suffix": "", "series": 0, "words": "million megawatt-hours used by\nthe lower 48 states that day"},
          "shapes": {"ig": dict(REELS["ig"], titleLines=4, scale=1.2)},
          "facts": {"question": "q226", "days": dict(zip(xs, vals))}})
