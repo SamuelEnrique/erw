@@ -1,0 +1,5 @@
+[{"key": "sf02", "question": "In which three states did commercial customers pay the least for electricity in 2024, in cents per kWh?"},
+ {"key": "high", "question": "Which three states had the highest average commercial electricity price in 2024?"},
+ {"key": "one", "question": "Which state had the lowest average commercial electricity price in 2024?"},
+ {"key": "res", "question": "Which five states had the lowest residential electricity price in 2025?"},
+ {"key": "most", "question": "In which state did industrial customers pay the most for electricity in 2025?"}]

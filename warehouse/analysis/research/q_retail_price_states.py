@@ -275,3 +275,77 @@ def card(rows, meta, n):      # noqa: F811
     out["subtitle"] = (f"The {words[k]} states with the {word} average {what} in {meta['label']}, in cents per kWh: {order}. The {oword} was "
                        f"{place_name(n[f'{other}1_state'])}, {fmt(n[f'{other}1_cents_kwh'], 2)}{us}")
     return out
+
+
+# chain 910 (session 23202, the seventeenth thirty's sf02, a retail energy buyer's "In which three states did commercial customers pay the
+# least for electricity in 2024, in cents per kWh?", refused whole because Rhode Island's November 2024 sales are not held). A state not
+# whole in the year is left out of the ranking, and the card says so, only when it cannot be among the states asked: its price over the
+# year is its monthly prices weighted by sales, so it lies between its lowest and its highest monthly price, and every monthly price must be
+# held; asked for the lowest, its lowest month must be above the last state given (the third lowest, asked for three), and asked for the
+# highest its highest month below it. Otherwise the year stays refused as before. "Pay (paid) the least" and "the most" name the ends
+LOW = re.compile(LOW.pattern[:-3] + r"|pa(?:y|ys|id|ying) the least|cost the least|pa(?:y|ys|id|ying) less)\b")
+HIGH = re.compile(HIGH.pattern[:-3] + r"|pa(?:y|ys|id|ying) the most|cost the most|pa(?:y|ys|id|ying) more)\b")
+_compute_202 = compute
+_card_202 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    global STATES
+    try:
+        return _compute_202(in_dir, question)
+    except NoData as e:
+        first = e
+    if "not whole for" not in str(first):
+        raise first
+    sector, year, lead = read_question(question)
+    months = [f"{year}-{k:02d}" for k in range(1, 13)]
+    want = {f"eia:retail_price:{p}:{sector}": (p, "price") for p in STATES + ["US"]}
+    want.update({f"eia:retail_sales:{p}:{sector}": (p, "sales") for p in STATES + ["US"]})
+    d = pd.concat([read_table(t, in_dir, keep=lambda c: c["entity"].isin(list(want)) & (c["ts_utc"].str[:4] == year)) for t in TABLES], ignore_index=True)
+    have = {}
+    for r in d.itertuples():
+        p, what = want[r.entity]
+        have.setdefault(p, {}).setdefault(what, {})[r.ts_utc[:7]] = float(r.value)
+    short = {}
+    for p in STATES + ["US"]:
+        gone = {w: [m for m in months if m not in have.get(p, {}).get(w, {})] for w in ("price", "sales")}
+        if gone["price"] or gone["sales"]:
+            if p == "US" or gone["price"]:
+                raise first
+            short[p] = (gone["sales"], min(have[p]["price"].values()) / 10, max(have[p]["price"].values()) / 10)
+    keep = STATES
+    STATES = [s for s in keep if s not in short]
+    try:
+        rows, meta = _compute_202(in_dir, question)
+    finally:
+        STATES = keep
+    n = numbers(rows)
+    k = meta.get("count") or meta.get("rank") or 1
+    k_low, k_high = (k if lead == "low" else 1), (k if lead == "high" else 1)      # every card names the other end's first too
+    for p, (gone, lo, hi) in short.items():
+        if not (lo > n[f"low{k_low}_cents_kwh"] and hi < n[f"high{k_high}_cents_kwh"]):
+            raise first
+    meta["left_out"] = [(p, gone, lo, hi) for p, (gone, lo, hi) in sorted(short.items())]
+    meta["left_k"] = (k_low, k_high)
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_202(rows, meta, n)
+    if not meta.get("left_out"):
+        return out
+    (k_low, k_high), lead = meta["left_k"], meta["lead"]
+    out["subtitle"] = out["subtitle"].replace(f"of the {fmt(n['states'], 0)} states and the District of Columbia held",
+                                              "of the fifty states and the District of Columbia ranked", 1)
+    names = [place_name(p) for p, *_ in meta["left_out"]]
+    out["subtitle"] += f"; {' and '.join(names)} {'is' if len(names) == 1 else 'are'} not ranked (a month's sales are not held)"
+    for p, gone, lo, hi in meta["left_out"]:
+        ms = ", ".join(pd.Period(m, "M").strftime("%B %Y") for m in gone)
+        bound = [f"its lowest monthly price, {fmt(lo, 2)} cents per kWh, is above the {'lowest' if k_low == 1 else ORD_WORDS.get(k_low, str(k_low)) + '-lowest'} "
+                 f"state's year, {fmt(n[f'low{k_low}_cents_kwh'], 2)}",
+                 f"its highest, {fmt(hi, 2)}, is below the {'highest' if k_high == 1 else ORD_WORDS.get(k_high, str(k_high)) + '-highest'} "
+                 f"state's year, {fmt(n[f'high{k_high}_cents_kwh'], 2)}"]
+        out["why"] += (f" {place_name(p)} is not ranked: its {SECTORS[meta["sector"]]} sales of {ms} are not held, so its price over the year is not "
+                       f"read; that price lies between its lowest and highest monthly price (all twelve held), and {' and '.join(bound)}, so it is "
+                       "not among the states given.")
+    return out
