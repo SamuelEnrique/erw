@@ -1,0 +1,2149 @@
+{
+ "built": "2026-12-16T08:34:31Z",
+ "tables": {
+  "eia930_forecast_error_hourly": [
+   "# Source: erw:forecast_error ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/forecast_error.md",
+   "# File holds 4837814 rows, one build; rebuilt whole by each run."
+  ],
+  "iso_reserve_margin_reports": [
+   "# Source: the registry warehouse/sources/reserve_margins/ (one file a document, each figure with its page and words), filled by reading each grid operator's own assessment. No request is made by this connector.",
+   "# Retrieved: 20261112T165529Z (UTC) by warehouse/connectors/reserve_margin_reports.py; each row's retrieved_at is when its document was read",
+   "# File holds 5 rows, 2026-06-01T00:00:00Z to 2026-06-01T00:00:00Z. This run wrote 5 rows: 5 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia411_capacity_margins_annual": [
+   "# Retrieved: 20261023T071256Z (UTC) by warehouse/connectors/eia411.py",
+   "# Source: eia:eia411 U.S. Energy Information Administration, Form EIA-411, Coordinated Bulk Power Supply and Demand Program Report, https://www.eia.gov/electricity/data/eia411/",
+   "# File holds 2924 rows, one snapshot; the previous file held 2924 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_storage_capacity_monthly": [
+   "# Retrieved: 20261022T035930Z (UTC) by warehouse/connectors/eia_gas_storage_capacity.py; 0 requests of 13",
+   "# Source: eia:natural-gas/stor/cap U.S. Energy Information Administration, Natural Gas Monthly, underground storage capacity (API v2, route natural-gas/stor/cap), https://www.eia.gov/dnav/ng/ng_stor_cap_dcu_nus_m.htm",
+   "# File holds 23980 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_basin_production_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows",
+   "# Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py",
+   "# Source: eia:steo:basin_production EIA, Short-Term Energy Outlook: crude oil and natural gas production by region, https://www.eia.gov/outlooks/steo/",
+   "# File holds 1692 rows, 2015-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 1692 rows: 1692 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_petroleum_snd_monthly": [
+   "# Retrieved: 20261022T023332Z (UTC) by warehouse/connectors/eia_petroleum_snd.py; 0 requests of 14",
+   "# Source: eia:petroleum/sum/snd U.S. Energy Information Administration, Petroleum Supply Monthly, supply and disposition (API v2, route petroleum/sum/snd), https://www.eia.gov/petroleum/supply/monthly/",
+   "# File holds 523835 rows, one snapshot; the previous file held 475869 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_crude_production_state_monthly": [
+   "# Retrieved: 20261021T211411Z (UTC) by warehouse/connectors/eia_crude_production_state.py; 0 requests of 20",
+   "# Source: eia:petroleum/crd/crpdn U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil field production (API v2, route petroleum/crd/crpdn), https://www.eia.gov/petroleum/supply/monthly/",
+   "# File holds 25644 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "onrr_production_monthly": [
+   "# Retrieved: 20261023T121559Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:09Z, last modified 2026-10-21T17:11:27Z",
+   "# Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/",
+   "# File holds 2264 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_ngl_production_monthly": [
+   "# Retrieved: 20261022T065502Z (UTC) by warehouse/connectors/eia_ngl_production.py; 0 requests of 18",
+   "# Source: eia:petroleum/pnp/gp U.S. Energy Information Administration, Petroleum Supply Monthly, natural gas plant field production (API v2, route petroleum/pnp/gp), https://www.eia.gov/dnav/pet/pet_pnp_gp_dc_nus_mbbl_m.htm",
+   "# File holds 110896 rows, one snapshot; the previous file held 31956 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_coal_production_annual": [
+   "# Retrieved: 20261022T105147Z (UTC) by warehouse/connectors/eia_coal_production.py; 0 requests of 8",
+   "# Source: eia:coal/aggregate-production U.S. Energy Information Administration, Annual Coal Report, state aggregates (Form EIA-7A and MSHA Form 7000-2; API v2, route coal/aggregate-production), https://www.eia.gov/coal/annual/",
+   "# File holds 22630 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_crude_quality_monthly": [
+   "# Retrieved: 20261024T041020Z (UTC) by warehouse/connectors/eia_crude_quality.py; 0 requests of 10",
+   "# Source: eia:petroleum/pnp/crq U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil input qualities (API v2, route petroleum/pnp/crq), https://api.eia.gov/v2/petroleum/pnp/crq/",
+   "# File holds 15968 rows, one snapshot; the previous file held 15968 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "boem_ogor_lease_production_monthly": [
+   "# Retrieved: 20261022T024935Z (UTC) by warehouse/connectors/boem_ogor.py; 0 requests of 21",
+   "# Source: boem:ogor_a Bureau of Ocean Energy Management, Oil and Gas Operations Reports Part A (OGOR-A), well production, https://www.data.boem.gov/Main/OGOR-A.aspx",
+   "# File holds 1131562 rows, one snapshot; the previous file held 245710 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_crude_imports_monthly": [
+   "# Retrieved: 20261024T115201Z (UTC) by warehouse/connectors/eurostat_crude_imports.py; the answer retrieved 2026-10-24T09:40:02Z; Eurostat's update 2026-10-23T23:00:00+0200",
+   "# Source: eurostat:nrg_ti_oilm_crude Eurostat, Oil and petroleum products imports - monthly data (nrg_ti_oilm), crude oil (O4100_TOT), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_oilm/default/table",
+   "# File holds 565941 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 565941 rows: 0 new, 565941 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_import_dependency_annual": [
+   "# Retrieved: 20261026T020614Z (UTC) by warehouse/connectors/eurostat_import_dependency.py; the file retrieved 2026-10-26T02:04:16Z",
+   "# Source: eurostat:nrg_ind_id Eurostat, Energy imports dependency (nrg_ind_id), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table",
+   "# File holds 16627 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 16627 rows: 16627 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "desnz_uk_co2_intensity_annual": [
+   "# Retrieved: 20261025T193527Z (UTC) by warehouse/connectors/desnz_dukes_co2_intensity.py; the workbook retrieved 2026-10-25T19:33:21Z; last modified 2026-07-29T17:21:08Z",
+   "# Source: desnz:dukes_5_14_co2_intensity Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.14, Estimated carbon dioxide intensity of electricity supplied",
+   "# File holds 119 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "carbon_intensity_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows",
+   "# Retrieved: 20261202T131906Z (UTC) by warehouse/derived/carbon_intensity.py",
+   "# Source: erw:carbon_intensity ERW derived table, emissions method (docs/methods/emissions.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/emissions.md",
+   "# File holds 4391 rows, rewritten whole by this run."
+  ],
+  "statcan_electricity_generation_monthly": [
+   "# Retrieved: 20261024T023256Z (UTC) by warehouse/connectors/statcan_electricity.py; the file retrieved 2026-10-24T00:49:55Z",
+   "# Source: statcan:25-10-0015-01 Statistics Canada, Table 25-10-0015-01, Electric power generation, monthly generation by type of electricity, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001501",
+   "# File holds 58361 rows, one snapshot; the previous file held 58361 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nrc_license_actions": [
+   "# Retrieved: 20261023T205539Z (UTC) by warehouse/connectors/nrc_license_actions.py",
+   "# Source: nrc:license_renewals_uprates U.S. Nuclear Regulatory Commission, Status of License Renewal Applications and Approved Applications for Power Uprates",
+   "# File holds 236 rows, one snapshot; the previous file held 236 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nrc_power_reactors": [
+   "# Retrieved: 20261023T095524Z (UTC) by warehouse/connectors/nrc_reactors.py; the list retrieved 2026-10-23T09:53:52Z, the datasets 2026-10-23T09:52:19Z (last modified 2025-09-02T06:36:30Z and 2025-09-02T06:28:09Z)",
+   "# Source: nrc:power_reactors U.S. Nuclear Regulatory Commission, List of Power Reactor Units and the operating and decommissioning reactors datasets, https://www.nrc.gov/reactors/operating/list-power-reactor-units.html",
+   "# File holds 130 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nrc_new_reactor_applications": [
+   "# Retrieved: 20261023T162442Z (UTC) by warehouse/connectors/nrc_new_reactors.py",
+   "# Source: nrc:new_reactors U.S. Nuclear Regulatory Commission, Advanced Reactors: Who We're Working With, https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with",
+   "# File holds 6 rows, one snapshot; the previous file held 6 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ornl_hydropower_pipeline": [
+   "# Retrieved: 20261023T083511Z (UTC) by warehouse/connectors/ornl_hydro_pipeline.py; the workbook retrieved 2026-10-23T08:33:21Z, last modified 2026-04-20T17:05:22Z",
+   "# Source: ornl:hydro_pipeline M.M. Johnson and R. Uria-Martinez, U.S. Hydropower Development Pipeline Data, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/HMR_PipelineFY26/3025030, https://hydrosource.ornl.gov/data/datasets/us-hydropower-development-pipeline-data-2026/",
+   "# File holds 196 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia861_utility_sales": [
+   "# Retrieved: 20261023T002436Z (UTC) by warehouse/connectors/eia861_sales.py",
+   "# Source: eia:eia861 U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Sales_Ult_Cust), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 433115 rows, 2015-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 34484 rows: 0 new, 34484 replacing earlier rows with the same (entity, variable, ts_utc); 398631 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_energy_efficiency_state_annual": [
+   "# Retrieved: 20261021T232525Z (UTC) by warehouse/connectors/eia_energy_efficiency.py; 0 requests of 17",
+   "# Source: eia:electricity/state-electricity-profiles/energy-efficiency U.S. Energy Information Administration, State Electricity Profiles, energy efficiency (API v2, route electricity/state-electricity-profiles/energy-efficiency), https://www.eia.gov/electricity/state/",
+   "# File holds 19740 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_power_costs_annual": [
+   "# Retrieved: 20261023T065738Z (UTC) by warehouse/connectors/eia_epa_costs.py",
+   "# Source: eia:electric_power_annual:chapter8 U.S. Energy Information Administration, Electric Power Annual, tables 8.1 to 8.4, https://www.eia.gov/electricity/annual/",
+   "# File holds 550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_primary_energy_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows",
+   "# Retrieved: 20261125T145028Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:total-energy Monthly Energy Review, tables 1.1 to 1.3 (primary energy: eia_primary_energy_monthly) and 2.3 and 2.4 (commercial and industrial energy consumption: eia_sector_energy_consumption_monthly), https://www.eia.gov/totalenergy/data/monthly/",
+   "# File holds 15204 rows, 1973-01-01T00:00:00Z to 2026-08-01T00:00:00Z. This run wrote 15204 rows: 15204 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q481",
+   "question": "How far off is the grid's forecast of demand on Christmas Day, against an ordinary day?",
+   "status": "answered",
+   "sentence": "On Christmas Day the grids' day-ahead demand forecast misses by more than on an ordinary December day: in 60 of 94 region-Decembers from 2018 to 2025, with a median miss of 3.3% of the day's demand against 2.5% on the median ordinary day.",
+   "figures": {
+    "hours_xmas": 2256,
+    "hours_ord": 53112,
+    "region_decembers": 94.0,
+    "xmas_worse": 60.0,
+    "xmas_miss_median_pct": 3.349741021875128,
+    "ordinary_miss_median_pct": 2.4908192385184895
+   },
+   "spec": [
+    [
+     "count",
+     "hours_xmas",
+     "miss_xmas"
+    ],
+    [
+     "count",
+     "hours_ord",
+     "miss_ord"
+    ]
+   ],
+   "tables": [
+    "eia930_forecast_error_hourly"
+   ],
+   "careful": "EIA-930's day-ahead demand forecast of each of EIA's 13 regions of the lower 48 beside the demand that came (the ERW's derived table), December 2018 to 2025. The table holds no lower-48 row, and an hour with all 13 regions unscreened is rare, so each region is taken alone. A day is the Eastern day; its miss is the sum of the hours' absolute misses over the hours' demand, unscreened hours only; a day with fewer than 24 such hours is left out, and a December with fewer than 20 ordinary days (1 to 24 December). The CSV holds each hour's signed miss and its demand: the absolute value is taken in the code.",
+   "note": ""
+  },
+  {
+   "id": "q482",
+   "question": "Does the grid expect enough power for this winter's coldest hour?",
+   "status": "answered",
+   "sentence": "Refused as asked: no grid's assessment of this winter is held. Held: CAISO's summer 2026 assessment, a reserve of 30.8% against 25% required; EIA-411's projection, made in 2016, of the country's 2026 winter margin, 32.6%.",
+   "figures": {
+    "caiso_capacity_surplus_mw": 2547.0,
+    "caiso_peak_forecast_mw": 46844.0,
+    "caiso_prm_achieved_pct": 30.8,
+    "caiso_prm_required_pct": 25.0,
+    "caiso_ra_prm_load_weighted_pct": 17.5,
+    "eia411_us_winter_margin_2015": 30.87250800837281,
+    "eia411_us_winter_margin_2026": 32.570919052774784
+   },
+   "spec": [
+    [
+     "val",
+     "caiso_capacity_surplus_mw",
+     "caiso_capacity_surplus_mw"
+    ],
+    [
+     "val",
+     "caiso_peak_forecast_mw",
+     "caiso_peak_forecast_mw"
+    ],
+    [
+     "val",
+     "caiso_prm_achieved_pct",
+     "caiso_prm_achieved_pct"
+    ],
+    [
+     "val",
+     "caiso_prm_required_pct",
+     "caiso_prm_required_pct"
+    ],
+    [
+     "val",
+     "caiso_ra_prm_load_weighted_pct",
+     "caiso_ra_prm_load_weighted_pct"
+    ],
+    [
+     "val",
+     "eia411_us_winter_margin_2015",
+     "eia411_us_winter_margin_2015"
+    ],
+    [
+     "val",
+     "eia411_us_winter_margin_2026",
+     "eia411_us_winter_margin_2026"
+    ]
+   ],
+   "tables": [
+    "iso_reserve_margin_reports",
+    "eia411_capacity_margins_annual"
+   ],
+   "careful": "Refused as asked: no table held gives any grid's assessment of the 2026-27 winter. Held instead: CAISO's own assessment of summer 2026 (the only grid report held), and EIA-411's last release (November 2016), in which the contiguous US winter capacity margin of 2026 is a projection made ten years ago, not a forecast of this winter.",
+   "note": ""
+  },
+  {
+   "id": "q483",
+   "question": "How much room is there in the country's gas storage fields, against ten years ago?",
+   "status": "answered",
+   "sentence": "The country's gas storage fields can hold 4.82 trillion cubic feet of working gas, July 2026, against 4.81 trillion in July 2016 (+0.1%), from 408 fields against 415.",
+   "figures": {
+    "working_2026_07": 4819454.0,
+    "working_2016_07": 4814915.0,
+    "total_2026_07": 9371003.0,
+    "total_2016_07": 9236021.0,
+    "fields_2026_07": 408.0,
+    "fields_2016_07": 415.0,
+    "working_max": 4856996.0,
+    "working_max_month": "2017-10",
+    "working_change": 0.09426957692919569
+   },
+   "spec": [
+    [
+     "val",
+     "working_2026_07",
+     "working_2026_07"
+    ],
+    [
+     "val",
+     "working_2016_07",
+     "working_2016_07"
+    ],
+    [
+     "val",
+     "total_2026_07",
+     "total_2026_07"
+    ],
+    [
+     "val",
+     "total_2016_07",
+     "total_2016_07"
+    ],
+    [
+     "val",
+     "fields_2026_07",
+     "fields_2026_07"
+    ],
+    [
+     "val",
+     "fields_2016_07",
+     "fields_2016_07"
+    ],
+    [
+     "max",
+     "working_max",
+     "working_all"
+    ],
+    [
+     "argmax",
+     "working_max_month",
+     "working_all"
+    ],
+    [
+     "pct",
+     "working_change",
+     "working_2026_07",
+     "working_2016_07"
+    ]
+   ],
+   "tables": [
+    "eia_gas_storage_capacity_monthly"
+   ],
+   "careful": "EIA's underground natural gas storage capacity, the US: working gas capacity (the gas that can be drawn), total capacity (with the base gas that stays) in MMcf, and the count of fields; July 2026 (the newest month) against July 2016. Room, not the gas in store.",
+   "note": ""
+  },
+  {
+   "id": "q484",
+   "question": "How much of America's oil comes from one basin in Texas and New Mexico, the Permian?",
+   "status": "answered",
+   "sentence": "The Permian basin of West Texas and New Mexico gave 49% of the country's crude oil in the first 7 months of 2026, 6.7 million barrels a day, against 22% in the same months of 2016.",
+   "figures": {
+    "months_2026": 7,
+    "permian_kbd_2026": 6747.586744428571,
+    "us_kbd_2026": 13760.857142857143,
+    "share_pct_2026": 49.0346398801985,
+    "months_2016": 7,
+    "permian_kbd_2016": 2007.5441034285716,
+    "us_kbd_2016": 8927.857142857143,
+    "share_pct_2016": 22.486292861828947,
+    "yr_permian_kbd_2015": 1884.9439545714285,
+    "yrp_sum_2015": 13194.607682,
+    "yru_sum_2015": 66346.0,
+    "yr_share_pct_2015": 19.887570738250986,
+    "yr_permian_kbd_2016": 2007.5441034285716,
+    "yrp_sum_2016": 14052.808724,
+    "yru_sum_2016": 62495.0,
+    "yr_share_pct_2016": 22.486292861828947,
+    "yr_permian_kbd_2017": 2339.3829688571427,
+    "yrp_sum_2017": 16375.680782,
+    "yru_sum_2017": 63890.0,
+    "yr_share_pct_2017": 25.63105459696353,
+    "yr_permian_kbd_2018": 3248.041494,
+    "yrp_sum_2018": 22736.290458,
+    "yru_sum_2018": 73333.0,
+    "yr_share_pct_2018": 31.004173370788045,
+    "yr_permian_kbd_2019": 4182.593612714286,
+    "yrp_sum_2019": 29278.155289000002,
+    "yru_sum_2019": 84012.0,
+    "yr_share_pct_2019": 34.849968205732516,
+    "yr_permian_kbd_2020": 4552.171040142857,
+    "yrp_sum_2020": 31865.197281,
+    "yru_sum_2020": 81735.0,
+    "yr_share_pct_2020": 38.98598798678657,
+    "yr_permian_kbd_2021": 4517.188868428571,
+    "yrp_sum_2021": 31620.322079,
+    "yru_sum_2021": 78151.0,
+    "yr_share_pct_2021": 40.46054699108137,
+    "yr_permian_kbd_2022": 5221.991960857143,
+    "yrp_sum_2022": 36553.943726,
+    "yru_sum_2022": 82494.0,
+    "yr_share_pct_2022": 44.31103319756588,
+    "yr_permian_kbd_2023": 5838.788701857143,
+    "yrp_sum_2023": 40871.520913,
+    "yru_sum_2023": 89488.0,
+    "yr_share_pct_2023": 45.672627517656004,
+    "yr_permian_kbd_2024": 6216.825067,
+    "yrp_sum_2024": 43517.775469,
+    "yru_sum_2024": 91955.0,
+    "yr_share_pct_2024": 47.32507799358382,
+    "yr_permian_kbd_2025": 6471.813495285714,
+    "yrp_sum_2025": 45302.694467,
+    "yru_sum_2025": 94436.0,
+    "yr_share_pct_2025": 47.971848095006145,
+    "yr_permian_kbd_2026": 6747.586744428571,
+    "yrp_sum_2026": 47233.107211,
+    "yru_sum_2026": 96326.0,
+    "yr_share_pct_2026": 49.0346398801985,
+    "st_kbd_2016_AK": 490.85714285714283,
+    "st_kbd_2026_AK": 419.14285714285717,
+    "st_kbd_2016_AL": 22.428571428571427,
+    "st_kbd_2026_AL": 8.142857142857142,
+    "st_kbd_2016_AR": 15.428571428571429,
+    "st_kbd_2026_AR": 10.0,
+    "st_kbd_2016_AZ": 0.0,
+    "st_kbd_2026_AZ": 0.0,
+    "st_kbd_2016_CA": 515.5714285714286,
+    "st_kbd_2026_CA": 245.42857142857142,
+    "st_kbd_2016_CO": 318.14285714285717,
+    "st_kbd_2026_CO": 451.14285714285717,
+    "st_kbd_2016_FL": 5.428571428571429,
+    "st_kbd_2026_FL": 2.4285714285714284,
+    "st_kbd_2016_ID": 0.7142857142857143,
+    "st_kbd_2026_ID": 0.0,
+    "st_kbd_2016_IL": 23.571428571428573,
+    "st_kbd_2026_IL": 17.285714285714285,
+    "st_kbd_2016_IN": 5.0,
+    "st_kbd_2026_IN": 3.5714285714285716,
+    "st_kbd_2016_KS": 106.85714285714286,
+    "st_kbd_2026_KS": 68.0,
+    "st_kbd_2016_KY": 6.857142857142857,
+    "st_kbd_2026_KY": 4.571428571428571,
+    "st_kbd_2016_LA": 160.14285714285714,
+    "st_kbd_2026_LA": 66.28571428571429,
+    "st_kbd_2016_MI": 15.428571428571429,
+    "st_kbd_2026_MI": 9.571428571428571,
+    "st_kbd_2016_MO": 0.0,
+    "st_kbd_2026_MO": 0.0,
+    "st_kbd_2016_MS": 57.285714285714285,
+    "st_kbd_2026_MS": 24.571428571428573,
+    "st_kbd_2016_MT": 65.57142857142857,
+    "st_kbd_2026_MT": 76.0,
+    "st_kbd_2016_ND": 1071.4285714285713,
+    "st_kbd_2026_ND": 1135.5714285714287,
+    "st_kbd_2016_NE": 5.428571428571429,
+    "st_kbd_2026_NE": 3.857142857142857,
+    "st_kbd_2016_NM": 395.85714285714283,
+    "st_kbd_2026_NM": 2324.714285714286,
+    "st_kbd_2016_NV": 1.0,
+    "st_kbd_2026_NV": 0.0,
+    "st_kbd_2016_NY": 1.0,
+    "st_kbd_2026_NY": 0.0,
+    "st_kbd_2016_OH": 64.85714285714286,
+    "st_kbd_2026_OH": 142.42857142857142,
+    "st_kbd_2016_OK": 426.0,
+    "st_kbd_2026_OK": 389.0,
+    "st_kbd_2016_PA": 17.428571428571427,
+    "st_kbd_2026_PA": 15.571428571428571,
+    "st_kbd_2016_SD": 4.0,
+    "st_kbd_2026_SD": 2.142857142857143,
+    "st_kbd_2016_TN": 1.0,
+    "st_kbd_2026_TN": 0.0,
+    "st_kbd_2016_TX": 3228.714285714286,
+    "st_kbd_2026_TX": 5760.0,
+    "st_kbd_2016_UT": 82.71428571428571,
+    "st_kbd_2026_UT": 190.85714285714286,
+    "st_kbd_2016_VA": 0.0,
+    "st_kbd_2026_VA": 0.0,
+    "st_kbd_2016_WV": 21.142857142857142,
+    "st_kbd_2026_WV": 39.57142857142857,
+    "st_kbd_2016_WY": 204.28571428571428,
+    "st_kbd_2026_WY": 291.85714285714283,
+    "states_left_out": 0.0
+   },
+   "spec": [
+    [
+     "count",
+     "months_2026",
+     "us_2026"
+    ],
+    [
+     "mean",
+     "permian_kbd_2026",
+     "permian_2026"
+    ],
+    [
+     "mean",
+     "us_kbd_2026",
+     "us_2026"
+    ],
+    [
+     "share",
+     "share_pct_2026",
+     "permian_kbd_2026",
+     "us_kbd_2026"
+    ],
+    [
+     "count",
+     "months_2016",
+     "us_2016"
+    ],
+    [
+     "mean",
+     "permian_kbd_2016",
+     "permian_2016"
+    ],
+    [
+     "mean",
+     "us_kbd_2016",
+     "us_2016"
+    ],
+    [
+     "share",
+     "share_pct_2016",
+     "permian_kbd_2016",
+     "us_kbd_2016"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2015",
+     "yrp_2015"
+    ],
+    [
+     "sum",
+     "yrp_sum_2015",
+     "yrp_2015"
+    ],
+    [
+     "sum",
+     "yru_sum_2015",
+     "yru_2015"
+    ],
+    [
+     "share",
+     "yr_share_pct_2015",
+     "yrp_sum_2015",
+     "yru_sum_2015"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2016",
+     "yrp_2016"
+    ],
+    [
+     "sum",
+     "yrp_sum_2016",
+     "yrp_2016"
+    ],
+    [
+     "sum",
+     "yru_sum_2016",
+     "yru_2016"
+    ],
+    [
+     "share",
+     "yr_share_pct_2016",
+     "yrp_sum_2016",
+     "yru_sum_2016"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2017",
+     "yrp_2017"
+    ],
+    [
+     "sum",
+     "yrp_sum_2017",
+     "yrp_2017"
+    ],
+    [
+     "sum",
+     "yru_sum_2017",
+     "yru_2017"
+    ],
+    [
+     "share",
+     "yr_share_pct_2017",
+     "yrp_sum_2017",
+     "yru_sum_2017"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2018",
+     "yrp_2018"
+    ],
+    [
+     "sum",
+     "yrp_sum_2018",
+     "yrp_2018"
+    ],
+    [
+     "sum",
+     "yru_sum_2018",
+     "yru_2018"
+    ],
+    [
+     "share",
+     "yr_share_pct_2018",
+     "yrp_sum_2018",
+     "yru_sum_2018"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2019",
+     "yrp_2019"
+    ],
+    [
+     "sum",
+     "yrp_sum_2019",
+     "yrp_2019"
+    ],
+    [
+     "sum",
+     "yru_sum_2019",
+     "yru_2019"
+    ],
+    [
+     "share",
+     "yr_share_pct_2019",
+     "yrp_sum_2019",
+     "yru_sum_2019"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2020",
+     "yrp_2020"
+    ],
+    [
+     "sum",
+     "yrp_sum_2020",
+     "yrp_2020"
+    ],
+    [
+     "sum",
+     "yru_sum_2020",
+     "yru_2020"
+    ],
+    [
+     "share",
+     "yr_share_pct_2020",
+     "yrp_sum_2020",
+     "yru_sum_2020"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2021",
+     "yrp_2021"
+    ],
+    [
+     "sum",
+     "yrp_sum_2021",
+     "yrp_2021"
+    ],
+    [
+     "sum",
+     "yru_sum_2021",
+     "yru_2021"
+    ],
+    [
+     "share",
+     "yr_share_pct_2021",
+     "yrp_sum_2021",
+     "yru_sum_2021"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2022",
+     "yrp_2022"
+    ],
+    [
+     "sum",
+     "yrp_sum_2022",
+     "yrp_2022"
+    ],
+    [
+     "sum",
+     "yru_sum_2022",
+     "yru_2022"
+    ],
+    [
+     "share",
+     "yr_share_pct_2022",
+     "yrp_sum_2022",
+     "yru_sum_2022"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2023",
+     "yrp_2023"
+    ],
+    [
+     "sum",
+     "yrp_sum_2023",
+     "yrp_2023"
+    ],
+    [
+     "sum",
+     "yru_sum_2023",
+     "yru_2023"
+    ],
+    [
+     "share",
+     "yr_share_pct_2023",
+     "yrp_sum_2023",
+     "yru_sum_2023"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2024",
+     "yrp_2024"
+    ],
+    [
+     "sum",
+     "yrp_sum_2024",
+     "yrp_2024"
+    ],
+    [
+     "sum",
+     "yru_sum_2024",
+     "yru_2024"
+    ],
+    [
+     "share",
+     "yr_share_pct_2024",
+     "yrp_sum_2024",
+     "yru_sum_2024"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2025",
+     "yrp_2025"
+    ],
+    [
+     "sum",
+     "yrp_sum_2025",
+     "yrp_2025"
+    ],
+    [
+     "sum",
+     "yru_sum_2025",
+     "yru_2025"
+    ],
+    [
+     "share",
+     "yr_share_pct_2025",
+     "yrp_sum_2025",
+     "yru_sum_2025"
+    ],
+    [
+     "mean",
+     "yr_permian_kbd_2026",
+     "yrp_2026"
+    ],
+    [
+     "sum",
+     "yrp_sum_2026",
+     "yrp_2026"
+    ],
+    [
+     "sum",
+     "yru_sum_2026",
+     "yru_2026"
+    ],
+    [
+     "share",
+     "yr_share_pct_2026",
+     "yrp_sum_2026",
+     "yru_sum_2026"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_AK",
+     "st16_AK"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_AK",
+     "st26_AK"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_AL",
+     "st16_AL"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_AL",
+     "st26_AL"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_AR",
+     "st16_AR"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_AR",
+     "st26_AR"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_AZ",
+     "st16_AZ"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_AZ",
+     "st26_AZ"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_CA",
+     "st16_CA"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_CA",
+     "st26_CA"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_CO",
+     "st16_CO"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_CO",
+     "st26_CO"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_FL",
+     "st16_FL"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_FL",
+     "st26_FL"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_ID",
+     "st16_ID"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_ID",
+     "st26_ID"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_IL",
+     "st16_IL"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_IL",
+     "st26_IL"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_IN",
+     "st16_IN"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_IN",
+     "st26_IN"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_KS",
+     "st16_KS"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_KS",
+     "st26_KS"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_KY",
+     "st16_KY"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_KY",
+     "st26_KY"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_LA",
+     "st16_LA"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_LA",
+     "st26_LA"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_MI",
+     "st16_MI"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_MI",
+     "st26_MI"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_MO",
+     "st16_MO"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_MO",
+     "st26_MO"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_MS",
+     "st16_MS"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_MS",
+     "st26_MS"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_MT",
+     "st16_MT"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_MT",
+     "st26_MT"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_ND",
+     "st16_ND"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_ND",
+     "st26_ND"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_NE",
+     "st16_NE"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_NE",
+     "st26_NE"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_NM",
+     "st16_NM"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_NM",
+     "st26_NM"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_NV",
+     "st16_NV"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_NV",
+     "st26_NV"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_NY",
+     "st16_NY"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_NY",
+     "st26_NY"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_OH",
+     "st16_OH"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_OH",
+     "st26_OH"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_OK",
+     "st16_OK"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_OK",
+     "st26_OK"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_PA",
+     "st16_PA"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_PA",
+     "st26_PA"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_SD",
+     "st16_SD"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_SD",
+     "st26_SD"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_TN",
+     "st16_TN"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_TN",
+     "st26_TN"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_TX",
+     "st16_TX"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_TX",
+     "st26_TX"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_UT",
+     "st16_UT"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_UT",
+     "st26_UT"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_VA",
+     "st16_VA"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_VA",
+     "st26_VA"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_WV",
+     "st16_WV"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_WV",
+     "st26_WV"
+    ],
+    [
+     "mean",
+     "st_kbd_2016_WY",
+     "st16_WY"
+    ],
+    [
+     "mean",
+     "st_kbd_2026_WY",
+     "st26_WY"
+    ]
+   ],
+   "tables": [
+    "eia_basin_production_monthly",
+    "eia_petroleum_snd_monthly",
+    "eia_crude_production_state_monthly"
+   ],
+   "careful": "The Permian's crude oil (EIA's Short-Term Energy Outlook basin series, kbbl/d) over the country's field production of crude (EIA's supply and disposition, kbbl/d), the months both hold of 2026 (01 to 07) against the same months of 2016. The basin series is EIA's estimate; lease condensate is in both.",
+   "note": ""
+  },
+  {
+   "id": "q485",
+   "question": "How much of America's oil and gas comes from federal land and water?",
+   "status": "answered",
+   "sentence": "About 29% of the country's oil in 2025 came from federal and Native American land and water, against 24% in 2015; federal waters offshore gave 14%.",
+   "figures": {
+    "onrr_oil_bbl_2025": 1426547888.0,
+    "off_bbl_2025": 715820770.0,
+    "us_kbbl_2025": 4986606.0,
+    "us_oil_bbl_2025": 4986606000.0,
+    "share_pct_2025": 28.60759177685183,
+    "offshore_share_pct_2025": 14.354869223676383,
+    "onrr_oil_bbl_2015": 812868846.0,
+    "off_bbl_2015": 565026978.0,
+    "us_kbbl_2015": 3443219.0,
+    "us_oil_bbl_2015": 3443219000.0,
+    "share_pct_2015": 23.607817161789594,
+    "offshore_share_pct_2015": 16.409847238877344
+   },
+   "spec": [
+    [
+     "sum",
+     "onrr_oil_bbl_2025",
+     "onrr_2025"
+    ],
+    [
+     "sum",
+     "off_bbl_2025",
+     "off_2025"
+    ],
+    [
+     "sum",
+     "us_kbbl_2025",
+     "us_2025"
+    ],
+    [
+     "scale",
+     "us_oil_bbl_2025",
+     "us_kbbl_2025",
+     1000
+    ],
+    [
+     "share",
+     "share_pct_2025",
+     "onrr_oil_bbl_2025",
+     "us_oil_bbl_2025"
+    ],
+    [
+     "share",
+     "offshore_share_pct_2025",
+     "off_bbl_2025",
+     "us_oil_bbl_2025"
+    ],
+    [
+     "sum",
+     "onrr_oil_bbl_2015",
+     "onrr_2015"
+    ],
+    [
+     "sum",
+     "off_bbl_2015",
+     "off_2015"
+    ],
+    [
+     "sum",
+     "us_kbbl_2015",
+     "us_2015"
+    ],
+    [
+     "scale",
+     "us_oil_bbl_2015",
+     "us_kbbl_2015",
+     1000
+    ],
+    [
+     "share",
+     "share_pct_2015",
+     "onrr_oil_bbl_2015",
+     "us_oil_bbl_2015"
+    ],
+    [
+     "share",
+     "offshore_share_pct_2015",
+     "off_bbl_2015",
+     "us_oil_bbl_2015"
+    ]
+   ],
+   "tables": [
+    "onrr_production_monthly",
+    "eia_petroleum_snd_monthly"
+   ],
+   "careful": "ONRR's production on federal and Native American land and water (oil, barrels: federal onshore, federal offshore and Native American onshore), over the country's field production of crude oil (EIA, thousand barrels times 1,000), 2025 and 2015. Oil only: gas is held by ONRR too but is not set against a US total here. ONRR counts oil reported for royalties (with condensate); EIA's is crude with lease condensate, so the share is near, not exact.",
+   "note": ""
+  },
+  {
+   "id": "q486",
+   "question": "How much of what the country counts as oil is natural gas liquids, against 2010?",
+   "status": "answered",
+   "sentence": "Natural gas liquids were 35% of the barrels of crude and gas liquids the country produced in 2025, against 26% in 2015; the liquids alone rose from 2.1 million barrels a day in 2010 to 7.5 million.",
+   "figures": {
+    "ngl_kbd_2010": 2074.0,
+    "ngl_kbd_2025": 7512.916666666667,
+    "crude_kbd_2025": 13660.0,
+    "ngl_sum_2025": 90155.0,
+    "both_sum_2025": 254075.0,
+    "ngl_share_pct_2025": 35.48361704221195,
+    "ngl_kbd_2015": 3341.6666666666665,
+    "crude_kbd_2015": 9434.083333333334,
+    "ngl_sum_2015": 40100.0,
+    "both_sum_2015": 153309.0,
+    "ngl_share_pct_2015": 26.156324808067367,
+    "ngl_x_2010": 3.622428479588557
+   },
+   "spec": [
+    [
+     "mean",
+     "ngl_kbd_2010",
+     "ngl_2010"
+    ],
+    [
+     "mean",
+     "ngl_kbd_2025",
+     "ngl_2025"
+    ],
+    [
+     "mean",
+     "crude_kbd_2025",
+     "crude_2025"
+    ],
+    [
+     "sum",
+     "ngl_sum_2025",
+     "ngl_2025"
+    ],
+    [
+     "sum",
+     "both_sum_2025",
+     "both_2025"
+    ],
+    [
+     "share",
+     "ngl_share_pct_2025",
+     "ngl_sum_2025",
+     "both_sum_2025"
+    ],
+    [
+     "mean",
+     "ngl_kbd_2015",
+     "ngl_2015"
+    ],
+    [
+     "mean",
+     "crude_kbd_2015",
+     "crude_2015"
+    ],
+    [
+     "sum",
+     "ngl_sum_2015",
+     "ngl_2015"
+    ],
+    [
+     "sum",
+     "both_sum_2015",
+     "both_2015"
+    ],
+    [
+     "share",
+     "ngl_share_pct_2015",
+     "ngl_sum_2015",
+     "both_sum_2015"
+    ],
+    [
+     "ratio",
+     "ngl_x_2010",
+     "ngl_kbd_2025",
+     "ngl_kbd_2010"
+    ]
+   ],
+   "tables": [
+    "eia_ngl_production_monthly",
+    "eia_petroleum_snd_monthly"
+   ],
+   "careful": "EIA's field production of natural gas plant liquids (ethane, propane, butanes, natural gasoline) beside field production of crude oil with lease condensate, both in kbbl/d, the year's mean of months, 2025 and 2015; crude is held from 2015 only, so 2010 is given for the liquids alone. A barrel of liquids holds less energy than one of crude; the share is of barrels.",
+   "note": ""
+  },
+  {
+   "id": "q487",
+   "question": "Which state digs the most coal, and what share of the country's coal is it?",
+   "status": "answered",
+   "sentence": "Wyoming mined 37% of the country's coal in 2024, 191 million short tons, more than West Virginia (80 million) and Kentucky (24 million) together; in 2001 it was 33%.",
+   "figures": {
+    "us_tons_2024": 511955947.0,
+    "wy_tons_2024": 190730914.0,
+    "wv_tons_2024": 79532981.0,
+    "ky_tons_2024": 24308599.0,
+    "wy_share_pct_2024": 37.255337127668916,
+    "top_2024": "WY",
+    "us_row_tons_2024": 512540324.0,
+    "us_tons_2001": 1125934920.0,
+    "wy_tons_2001": 368749172.0,
+    "wv_tons_2001": 162415815.0,
+    "ky_tons_2001": 133834374.0,
+    "wy_share_pct_2001": 32.75048721288438,
+    "top_2001": "WY",
+    "us_row_tons_2001": 1127688806.0,
+    "top_is_wy_2024": 1.0,
+    "top_is_wy_2001": 1.0
+   },
+   "spec": [
+    [
+     "sum",
+     "us_tons_2024",
+     "st_2024"
+    ],
+    [
+     "val",
+     "wy_tons_2024",
+     "wy_2024"
+    ],
+    [
+     "val",
+     "wv_tons_2024",
+     "wv_2024"
+    ],
+    [
+     "val",
+     "ky_tons_2024",
+     "ky_2024"
+    ],
+    [
+     "share",
+     "wy_share_pct_2024",
+     "wy_tons_2024",
+     "us_tons_2024"
+    ],
+    [
+     "argmax",
+     "top_2024",
+     "st_2024"
+    ],
+    [
+     "val",
+     "us_row_tons_2024",
+     "usrow_2024"
+    ],
+    [
+     "sum",
+     "us_tons_2001",
+     "st_2001"
+    ],
+    [
+     "val",
+     "wy_tons_2001",
+     "wy_2001"
+    ],
+    [
+     "val",
+     "wv_tons_2001",
+     "wv_2001"
+    ],
+    [
+     "val",
+     "ky_tons_2001",
+     "ky_2001"
+    ],
+    [
+     "share",
+     "wy_share_pct_2001",
+     "wy_tons_2001",
+     "us_tons_2001"
+    ],
+    [
+     "argmax",
+     "top_2001",
+     "st_2001"
+    ],
+    [
+     "val",
+     "us_row_tons_2001",
+     "usrow_2001"
+    ]
+   ],
+   "tables": [
+    "eia_coal_production_annual"
+   ],
+   "careful": "EIA's coal production by state, every rank and mine type (each state's total row), short tons, 2024 (the newest year held) and 2001 (the first). The share is of the states' sum; EIA's own US row (which counts refuse recovery the states' rows may withhold) is given beside it.",
+   "note": ""
+  },
+  {
+   "id": "q488",
+   "question": "Is the crude oil America's refineries run getting lighter?",
+   "status": "answered",
+   "sentence": "The crude oil US refineries run has grown lighter: an API gravity of 33.8 degrees in 2025, against 31.5 in 2015 and 30.2 in 2008, and less sulfur, 1.30% against 1.46%.",
+   "figures": {
+    "api_2025": 33.75333333333334,
+    "api_2015": 31.459999999999997,
+    "api_2008": 30.212500000000002,
+    "sulfur_2025": 1.2991666666666666,
+    "sulfur_2015": 1.3966666666666665,
+    "sulfur_2008": 1.455
+   },
+   "spec": [
+    [
+     "mean",
+     "api_2025",
+     "api_2025"
+    ],
+    [
+     "mean",
+     "api_2015",
+     "api_2015"
+    ],
+    [
+     "mean",
+     "api_2008",
+     "api_2008"
+    ],
+    [
+     "mean",
+     "sulfur_2025",
+     "sulfur_2025"
+    ],
+    [
+     "mean",
+     "sulfur_2015",
+     "sulfur_2015"
+    ],
+    [
+     "mean",
+     "sulfur_2008",
+     "sulfur_2008"
+    ]
+   ],
+   "tables": [
+    "eia_crude_quality_monthly"
+   ],
+   "careful": "EIA's weighted average API gravity (degrees; higher is lighter) and sulfur content (percent) of the crude oil input to US refineries, the mean of the months, 2025, 2015 and 2008. A mean of monthly averages, not weighted by each month's runs.",
+   "note": ""
+  },
+  {
+   "id": "q489",
+   "question": "How much oil comes from under the Gulf of Mexico now, against ten years ago?",
+   "status": "answered",
+   "sentence": "Federal waters of the Gulf of Mexico gave 711 million barrels of oil in 2025, the most of any year since 1996 (the first held), against 553 million in 2015: 14% of the country's crude.",
+   "figures": {
+    "gulf_kbbl_2025": 710965.735,
+    "gulf_kbbl_2015": 553176.545,
+    "us_kbbl_2025": 4986606.0,
+    "us_kbbl_2015": 3443219.0,
+    "gulf_share_pct_2025": 14.257507711657988,
+    "gulf_share_pct_2015": 16.065679964010425,
+    "gulf_kbbl_max": 710965.735,
+    "gulf_max_year": 2025.0,
+    "gulf_rank_2025": 1.0,
+    "years_held": 30.0
+   },
+   "spec": [
+    [
+     "sum",
+     "gulf_kbbl_2025",
+     "gulf_2025"
+    ],
+    [
+     "sum",
+     "gulf_kbbl_2015",
+     "gulf_2015"
+    ],
+    [
+     "sum",
+     "us_kbbl_2025",
+     "us_2025"
+    ],
+    [
+     "sum",
+     "us_kbbl_2015",
+     "us_2015"
+    ],
+    [
+     "share",
+     "gulf_share_pct_2025",
+     "gulf_kbbl_2025",
+     "us_kbbl_2025"
+    ],
+    [
+     "share",
+     "gulf_share_pct_2015",
+     "gulf_kbbl_2015",
+     "us_kbbl_2015"
+    ]
+   ],
+   "tables": [
+    "boem_ogor_lease_production_monthly",
+    "eia_petroleum_snd_monthly"
+   ],
+   "careful": "BOEM's OGOR-A production on the federal leases of the Gulf (every lease, kbbl), each year 1996 (the first held) to 2025, over the country's field production of crude (EIA). The CSV holds 2025's and 2015's lease-months; the most of the 30 years and its year are counted in the code from every year. State waters are not in it.",
+   "note": ""
+  },
+  {
+   "id": "q490",
+   "question": "Which country sells Europe the most crude oil now, against 2021?",
+   "status": "answered",
+   "sentence": "Norway sold the EU the most crude oil in 2025, 14% of its imports, with the United States close behind at 13%; in 2021 Russia sold the most, 25%, and in 2025 it sold 2%.",
+   "figures": {
+    "total_t_2025": 455847433.0,
+    "ru_t_2025": 9219773.0,
+    "ru_share_pct_2025": 2.022556744330729,
+    "us_t_2025": 59954665.0,
+    "us_share_pct_2025": 13.152353322564394,
+    "no_t_2025": 63430201.0,
+    "no_share_pct_2025": 13.914787362639377,
+    "top_t_2025": 63430201.0,
+    "top_share_pct_2025": 13.914787362639377,
+    "top_partner_2025": "NO",
+    "total_t_2021": 446380750.0,
+    "ru_t_2021": 112454090.0,
+    "ru_share_pct_2021": 25.192414771470318,
+    "us_t_2021": 37453601.0,
+    "us_share_pct_2021": 8.390505414940048,
+    "no_t_2021": 43708108.0,
+    "no_share_pct_2021": 9.791665075162852,
+    "top_t_2021": 112454090.0,
+    "top_share_pct_2021": 25.192414771470318,
+    "top_partner_2021": "RU"
+   },
+   "spec": [
+    [
+     "sum",
+     "total_t_2025",
+     "total_2025"
+    ],
+    [
+     "sum",
+     "ru_t_2025",
+     "ru_2025"
+    ],
+    [
+     "share",
+     "ru_share_pct_2025",
+     "ru_t_2025",
+     "total_t_2025"
+    ],
+    [
+     "sum",
+     "us_t_2025",
+     "us_2025"
+    ],
+    [
+     "share",
+     "us_share_pct_2025",
+     "us_t_2025",
+     "total_t_2025"
+    ],
+    [
+     "sum",
+     "no_t_2025",
+     "no_2025"
+    ],
+    [
+     "share",
+     "no_share_pct_2025",
+     "no_t_2025",
+     "total_t_2025"
+    ],
+    [
+     "sum",
+     "top_t_2025",
+     "top_2025"
+    ],
+    [
+     "share",
+     "top_share_pct_2025",
+     "top_t_2025",
+     "total_t_2025"
+    ],
+    [
+     "argmax",
+     "top_partner_2025",
+     "top_2025"
+    ],
+    [
+     "sum",
+     "total_t_2021",
+     "total_2021"
+    ],
+    [
+     "sum",
+     "ru_t_2021",
+     "ru_2021"
+    ],
+    [
+     "share",
+     "ru_share_pct_2021",
+     "ru_t_2021",
+     "total_t_2021"
+    ],
+    [
+     "sum",
+     "us_t_2021",
+     "us_2021"
+    ],
+    [
+     "share",
+     "us_share_pct_2021",
+     "us_t_2021",
+     "total_t_2021"
+    ],
+    [
+     "sum",
+     "no_t_2021",
+     "no_2021"
+    ],
+    [
+     "share",
+     "no_share_pct_2021",
+     "no_t_2021",
+     "total_t_2021"
+    ],
+    [
+     "sum",
+     "top_t_2021",
+     "top_2021"
+    ],
+    [
+     "share",
+     "top_share_pct_2021",
+     "top_t_2021",
+     "total_t_2021"
+    ],
+    [
+     "argmax",
+     "top_partner_2021",
+     "top_2021"
+    ]
+   ],
+   "tables": [
+    "eurostat_crude_imports_monthly"
+   ],
+   "careful": "Eurostat's monthly crude oil imports of the EU (EU27_2020) by partner country, tonnes, 2025 and 2021, each year's twelve months summed. Eurostat's groups of partners are not counted as partners; the share is of Eurostat's own total of all partners. The UK is outside the EU in both years. Tonnes, not barrels.",
+   "note": ""
+  },
+  {
+   "id": "q491",
+   "question": "How much of its energy does Europe buy from abroad, against ten years ago?",
+   "status": "answered",
+   "sentence": "The EU bought 57% of its energy from abroad (net) in 2024, against 54% in 2014; the most since 1990 was 62.5% in 2022.",
+   "figures": {
+    "eu_max": 62.513,
+    "eu_max_year": "2022",
+    "eu_2024": 57.286,
+    "eu_2022": 62.513,
+    "eu_2014": 54.4
+   },
+   "spec": [
+    [
+     "max",
+     "eu_max",
+     "all"
+    ],
+    [
+     "argmax",
+     "eu_max_year",
+     "all"
+    ],
+    [
+     "val",
+     "eu_2024",
+     "eu_2024"
+    ],
+    [
+     "val",
+     "eu_2022",
+     "eu_2022"
+    ],
+    [
+     "val",
+     "eu_2014",
+     "eu_2014"
+    ]
+   ],
+   "tables": [
+    "eurostat_import_dependency_annual"
+   ],
+   "careful": "Eurostat's energy import dependency of the EU (EU27_2020), all products: net imports over gross available energy, percent, 2024 (the newest year held), 2022 and 2014. Net imports: a country that exports as much as it imports scores zero.",
+   "note": ""
+  },
+  {
+   "id": "q492",
+   "question": "Is Britain's electricity cleaner than America's now, for each kilowatt-hour?",
+   "status": "answered",
+   "sentence": "Britain's electricity put out 147 grams of CO2 for each kilowatt-hour in 2025, against 338 in 2015; the lower 48's generation put out about 345, 2.3 times as much.",
+   "figures": {
+    "uk_2025": 147.25,
+    "uk_2015": 337.95,
+    "us48_2025_mean_of_months": 344.75445833333333,
+    "us_over_uk": 2.341286644029428
+   },
+   "spec": [
+    [
+     "val",
+     "uk_2025",
+     "uk_2025"
+    ],
+    [
+     "val",
+     "uk_2015",
+     "uk_2015"
+    ],
+    [
+     "mean",
+     "us48_2025_mean_of_months",
+     "us48"
+    ],
+    [
+     "ratio",
+     "us_over_uk",
+     "us48_2025_mean_of_months",
+     "uk_2025"
+    ]
+   ],
+   "tables": [
+    "desnz_uk_co2_intensity_annual",
+    "carbon_intensity_monthly"
+   ],
+   "careful": "The UK: DESNZ's CO2 for each MWh of electricity supplied, all fuels, 2025 and 2015 (DUKES). The lower 48: the ERW's carbon intensity of generation (EIA-930's CO2 over net generation), the mean of 2025's twelve months. Not the same measure: supplied against generated, and the UK figure counts only fuel burned in plants; near enough to compare, not exact. kg of CO2 a MWh equals grams a kWh.",
+   "note": ""
+  },
+  {
+   "id": "q493",
+   "question": "How much of Canada's electricity comes from dams, and did it fall this year?",
+   "status": "answered",
+   "sentence": "Dams made 57% of Canada's electricity from January to July 2026, and they made 3.3% more than in the same months of 2025: it did not fall.",
+   "figures": {
+    "hydro_mwh_2026": 217840409.0,
+    "total_mwh_2026": 383334328.0,
+    "hydro_share_pct_2026": 56.82778532685964,
+    "hydro_mwh_2025": 210819116.0,
+    "total_mwh_2025": 373934536.0,
+    "hydro_share_pct_2025": 56.37861596180568,
+    "hydro_mwh_2024": 202998458.0,
+    "total_mwh_2024": 355865288.0,
+    "hydro_share_pct_2024": 57.043624327866446,
+    "hydro_change_26_25": 3.330482137113222
+   },
+   "spec": [
+    [
+     "sum",
+     "hydro_mwh_2026",
+     "hydro_2026"
+    ],
+    [
+     "sum",
+     "total_mwh_2026",
+     "total_2026"
+    ],
+    [
+     "share",
+     "hydro_share_pct_2026",
+     "hydro_mwh_2026",
+     "total_mwh_2026"
+    ],
+    [
+     "sum",
+     "hydro_mwh_2025",
+     "hydro_2025"
+    ],
+    [
+     "sum",
+     "total_mwh_2025",
+     "total_2025"
+    ],
+    [
+     "share",
+     "hydro_share_pct_2025",
+     "hydro_mwh_2025",
+     "total_mwh_2025"
+    ],
+    [
+     "sum",
+     "hydro_mwh_2024",
+     "hydro_2024"
+    ],
+    [
+     "sum",
+     "total_mwh_2024",
+     "total_2024"
+    ],
+    [
+     "share",
+     "hydro_share_pct_2024",
+     "hydro_mwh_2024",
+     "total_mwh_2024"
+    ],
+    [
+     "pct",
+     "hydro_change_26_25",
+     "hydro_mwh_2026",
+     "hydro_mwh_2025"
+    ]
+   ],
+   "tables": [
+    "statcan_electricity_generation_monthly"
+   ],
+   "careful": "Statistics Canada's monthly generation, all classes of producer, hydraulic turbines and the total of all types, January to July (the newest month held) of 2026, 2025 and 2024.",
+   "note": ""
+  },
+  {
+   "id": "q494",
+   "question": "How many of the country's reactors are licensed to run for 80 years?",
+   "status": "answered",
+   "sentence": "Refused as asked: the licences to 80 years are not held. Held: the NRC has renewed 63 plants' licences from 40 years to 60, covering 100 units, 5 plants of which have since shut; 95 units run today.",
+   "figures": {
+    "renewals_issued": 63,
+    "renewals_withdrawn": 1,
+    "units_renewed": 100.0,
+    "renewed_plants_shut": 5,
+    "operating_units": 95
+   },
+   "spec": [
+    [
+     "count",
+     "renewals_issued",
+     "renewal_issued"
+    ],
+    [
+     "count",
+     "renewals_withdrawn",
+     "renewal_withdrawn"
+    ],
+    [
+     "sum",
+     "units_renewed",
+     "units"
+    ],
+    [
+     "count",
+     "renewed_plants_shut",
+     "shut"
+    ],
+    [
+     "count",
+     "operating_units",
+     "operating"
+    ]
+   ],
+   "tables": [
+    "nrc_license_actions",
+    "nrc_power_reactors"
+   ],
+   "careful": "Refused as asked: the NRC table held lists initial renewals only (a 40-year licence renewed to 60 years); the subsequent renewals to 80 years are not taken. Held: each initial renewal (a row is a plant's application), the units it covers (each unit named in its extended-operation dates, else one), those whose plant the NRC notes as permanently shut down, and the units the NRC lists as operating. A unit counted as renewed may since have closed.",
+   "note": ""
+  },
+  {
+   "id": "q495",
+   "question": "How many new reactors have companies asked the regulator to build, against ten years ago?",
+   "status": "answered",
+   "sentence": "Refused as to ten years ago, which is not held. Held: the NRC is reviewing 6 applications for advanced reactors, 4 of them to build, all filed in 2025 or 2026.",
+   "figures": {
+    "applications": 6,
+    "kind_construction_permit_application": 4,
+    "kind_early_site_permit_application": 1,
+    "kind_limited_work_authorization_application": 1
+   },
+   "spec": [
+    [
+     "count",
+     "applications",
+     "app"
+    ],
+    [
+     "count",
+     "kind_construction_permit_application",
+     "kind_construction_permit_application"
+    ],
+    [
+     "count",
+     "kind_early_site_permit_application",
+     "kind_early_site_permit_application"
+    ],
+    [
+     "count",
+     "kind_limited_work_authorization_application",
+     "kind_limited_work_authorization_application"
+    ]
+   ],
+   "tables": [
+    "nrc_new_reactor_applications"
+   ],
+   "careful": "Refused in part: the NRC table held lists the advanced reactor applications under review now (construction permits, early site permits, limited work authorizations), dated 2025 and 2026; the applications of ten years ago, and large light-water reactor applications, are not in it. An application is not a reactor: one application may cover several units, and an early site permit asks only for the site.",
+   "note": ""
+  },
+  {
+   "id": "q496",
+   "question": "How much new hydropower is being built or planned in the US?",
+   "status": "answered",
+   "sentence": "Only 7 new hydropower projects are under construction in the US, 14 MW in all; 128 conventional projects (1,391 MW) and 68 pumped-storage projects (59.3 GW) are planned.",
+   "figures": {
+    "n_HY": 128,
+    "mw_HY": 1391.3799,
+    "n_PSH": 68,
+    "mw_PSH": 59349.586,
+    "n_uc": 7,
+    "mw_uc": 14.0419
+   },
+   "spec": [
+    [
+     "count",
+     "n_HY",
+     "type_HY"
+    ],
+    [
+     "sum",
+     "mw_HY",
+     "type_HY"
+    ],
+    [
+     "count",
+     "n_PSH",
+     "type_PSH"
+    ],
+    [
+     "sum",
+     "mw_PSH",
+     "type_PSH"
+    ],
+    [
+     "count",
+     "n_uc",
+     "type_uc"
+    ],
+    [
+     "sum",
+     "mw_uc",
+     "type_uc"
+    ]
+   ],
+   "tables": [
+    "ornl_hydropower_pipeline"
+   ],
+   "careful": "ORNL's US hydropower development pipeline (as of 31 December 2025): each project with a FERC permit, licence or exemption in process, by type (HY conventional hydropower, PSH pumped storage), capacity in MW, and those under construction. Upgrades at existing plants are not in it; a planned project may never be built.",
+   "note": ""
+  },
+  {
+   "id": "q497",
+   "question": "How many American homes buy their electricity from a company other than their utility?",
+   "status": "answered",
+   "sentence": "About 21 million American homes bought their electricity from a company other than their utility in 2025, 15% of all homes, against 13% in 2015; 7.1 million of them in Texas.",
+   "figures": {
+    "part_A_2025": 121962043.0,
+    "part_B_2025": 13927016.0,
+    "part_C_2025": 14644612.0,
+    "part_D_2025": 7085894.0,
+    "sup_homes_2025": 21012910.0,
+    "all_homes_2025": 142974953.0,
+    "supplier_share_pct_2025": 14.696916878860595,
+    "part_A_2015": 114087916.0,
+    "part_B_2015": 10692533.0,
+    "part_C_2015": 10333769.0,
+    "part_D_2015": 5871121.0,
+    "sup_homes_2015": 16563654.0,
+    "all_homes_2015": 130651570.0,
+    "supplier_share_pct_2015": 12.677730546980797
+   },
+   "spec": [
+    [
+     "sum",
+     "part_A_2025",
+     "part_A_2025"
+    ],
+    [
+     "sum",
+     "part_B_2025",
+     "part_B_2025"
+    ],
+    [
+     "sum",
+     "part_C_2025",
+     "part_C_2025"
+    ],
+    [
+     "sum",
+     "part_D_2025",
+     "part_D_2025"
+    ],
+    [
+     "sum",
+     "sup_homes_2025",
+     "sup_2025"
+    ],
+    [
+     "sum",
+     "all_homes_2025",
+     "homes_2025"
+    ],
+    [
+     "share",
+     "supplier_share_pct_2025",
+     "sup_homes_2025",
+     "all_homes_2025"
+    ],
+    [
+     "sum",
+     "part_A_2015",
+     "part_A_2015"
+    ],
+    [
+     "sum",
+     "part_B_2015",
+     "part_B_2015"
+    ],
+    [
+     "sum",
+     "part_C_2015",
+     "part_C_2015"
+    ],
+    [
+     "sum",
+     "part_D_2015",
+     "part_D_2015"
+    ],
+    [
+     "sum",
+     "sup_homes_2015",
+     "sup_2015"
+    ],
+    [
+     "sum",
+     "all_homes_2015",
+     "homes_2015"
+    ],
+    [
+     "share",
+     "supplier_share_pct_2015",
+     "sup_homes_2015",
+     "all_homes_2015"
+    ]
+   ],
+   "tables": [
+    "eia861_utility_sales"
+   ],
+   "careful": "EIA-861's residential customers, each utility by state and part, observed rows only (EIA's imputed rows are not taken, so the totals are a little short), 2025 and 2015. Part A: a utility selling power and delivery together; B: energy only, from a supplier that is not the wires utility; C: delivery only (the same homes as B, not added); D: Texas retail providers in the ERCOT market, which sell both. A home buying from a supplier is counted in B or D.",
+   "note": ""
+  },
+  {
+   "id": "q498",
+   "question": "How much electricity did utilities' efficiency programs save last year, against ten years before?",
+   "status": "answered",
+   "sentence": "Refused as to last year: the table ends in 2019. In 2019 utilities' efficiency programs saved 57 million MWh, against 49 million in 2013 (the first year held), at a cost of $11.9 billion.",
+   "figures": {
+    "savings_mwh_2019": 57125055.0,
+    "cost_usd_2019": 11891004000.0,
+    "states_2019": 52,
+    "savings_mwh_2013": 49306248.0,
+    "cost_usd_2013": 9632502000.0,
+    "states_2013": 52,
+    "savings_change": 15.857639380712962,
+    "savings_max": 59798057.0,
+    "savings_max_year": 2017.0
+   },
+   "spec": [
+    [
+     "sum",
+     "savings_mwh_2019",
+     "sav_2019"
+    ],
+    [
+     "sum",
+     "cost_usd_2019",
+     "cost_2019"
+    ],
+    [
+     "count",
+     "states_2019",
+     "sav_2019"
+    ],
+    [
+     "sum",
+     "savings_mwh_2013",
+     "sav_2013"
+    ],
+    [
+     "sum",
+     "cost_usd_2013",
+     "cost_2013"
+    ],
+    [
+     "count",
+     "states_2013",
+     "sav_2013"
+    ],
+    [
+     "pct",
+     "savings_change",
+     "savings_mwh_2019",
+     "savings_mwh_2013"
+    ]
+   ],
+   "tables": [
+    "eia_energy_efficiency_state_annual"
+   ],
+   "careful": "EIA-861's demand-side management: energy savings of the year's programs (MWh, reporting-year savings, all sectors) and their cost (customer incentives and all other costs, USD), summed over the states, for 2019 (the newest year held) and 2013 (the first). Last year is not held: the table ends in 2019. Savings are the utilities' own estimates.",
+   "note": ""
+  },
+  {
+   "id": "q499",
+   "question": "What does a power plant pay in fuel for each megawatt-hour it makes, gas against coal against nuclear?",
+   "status": "answered",
+   "sentence": "In 2025 a utility's gas turbine plants paid $24.61 in fuel for each MWh, its steam plants (mostly coal) $30.62, and its nuclear plants $6.64.",
+   "figures": {
+    "fossil_steam_2015": 26.67,
+    "fossil_steam_2025": 30.62,
+    "gas_turbine_and_small_scale_2015": 28.29,
+    "gas_turbine_and_small_scale_2025": 24.61,
+    "nuclear_2015": 7.7,
+    "nuclear_2025": 6.64,
+    "gas_over_nuclear_2025": 3.7063253012048194
+   },
+   "spec": [
+    [
+     "val",
+     "fossil_steam_2015",
+     "fossil_steam_2015"
+    ],
+    [
+     "val",
+     "fossil_steam_2025",
+     "fossil_steam_2025"
+    ],
+    [
+     "val",
+     "gas_turbine_and_small_scale_2015",
+     "gas_turbine_and_small_scale_2015"
+    ],
+    [
+     "val",
+     "gas_turbine_and_small_scale_2025",
+     "gas_turbine_and_small_scale_2025"
+    ],
+    [
+     "val",
+     "nuclear_2015",
+     "nuclear_2015"
+    ],
+    [
+     "val",
+     "nuclear_2025",
+     "nuclear_2025"
+    ],
+    [
+     "ratio",
+     "gas_over_nuclear_2025",
+     "gas_turbine_and_small_scale_2025",
+     "nuclear_2025"
+    ]
+   ],
+   "tables": [
+    "eia_power_costs_annual"
+   ],
+   "careful": "EIA's Electric Power Annual, investor-owned utilities' plants: fuel expense in USD a MWh by plant type, 2025 and 2015. Fossil steam plants are mostly coal, with some gas and oil; gas turbine and small scale plants are mostly gas. Investor-owned utilities' plants only; independent plants are not in it.",
+   "note": ""
+  },
+  {
+   "id": "q500",
+   "question": "Did the country use more energy this year than in any year before?",
+   "status": "answered",
+   "sentence": "No: from January to August 2026 the country used 64.3 quadrillion Btu of energy, 0.4% less than in 2025 and below 2007's 66.4; 2026 ranks 11 of 54 years.",
+   "figures": {
+    "jan_aug_2026": 64250.488,
+    "jan_aug_2025": 64505.363,
+    "jan_aug_2007": 66439.916,
+    "change_26_25": -0.3951221854220144,
+    "jan_aug_max": 66439.916,
+    "jan_aug_max_year": 2007.0,
+    "rank_2026": 11.0,
+    "years_held": 54.0
+   },
+   "spec": [
+    [
+     "sum",
+     "jan_aug_2026",
+     "y2026"
+    ],
+    [
+     "sum",
+     "jan_aug_2025",
+     "y2025"
+    ],
+    [
+     "sum",
+     "jan_aug_2007",
+     "y2007"
+    ],
+    [
+     "pct",
+     "change_26_25",
+     "jan_aug_2026",
+     "jan_aug_2025"
+    ]
+   ],
+   "tables": [
+    "eia_primary_energy_monthly"
+   ],
+   "careful": "EIA's Monthly Energy Review: the country's total primary energy consumption, TBtu, January to August (the newest month held) of each year from 1973. A year is compared only on the same eight months. Primary energy counts the fuel; electricity's losses in plants are in it.",
+   "note": ""
+  }
+ ]
+}

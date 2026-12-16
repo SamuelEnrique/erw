@@ -1,0 +1,45 @@
+# Chain 920, q530: How much crude oil does Canada produce now, against ten years ago?
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
+# Careful: Statistics Canada 25-10-0063-01, Canada, crude oil production (its top line: field crude, the oil sands' bitumen and equivalent products), cubic metres. 2016 is the first year held. Barrels a day are the cubic metres times 6.2898 (StatCan's own factor, as the header says) over 365.
+# statcan_oil_gas_supply_monthly: Retrieved: 20261024T023308Z (UTC) by warehouse/connectors/statcan_oil_gas.py; the files retrieved 25-10-0063-01 2026-10-24T01:35:55Z, 25-10-0086-01 2026-10-24T01:37:35Z
+# statcan_oil_gas_supply_monthly: Source: statcan:25-10-0063-01 Statistics Canada, Table 25-10-0063-01, Supply and disposition of crude oil and equivalent, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510006301
+# statcan_oil_gas_supply_monthly: Source: statcan:25-10-0086-01 Statistics Canada, Table 25-10-0086-01, Natural gas supply and disposition, monthly, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008601
+table,entity,variable,ts_utc,value,role,label
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-01-01T00:00:00Z,18671861.0,y2016,2016-01
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-02-01T00:00:00Z,17350331.0,y2016,2016-02
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-03-01T00:00:00Z,18216851.0,y2016,2016-03
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-04-01T00:00:00Z,15965471.0,y2016,2016-04
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-05-01T00:00:00Z,13479770.0,y2016,2016-05
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-06-01T00:00:00Z,14435436.0,y2016,2016-06
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-07-01T00:00:00Z,17587983.0,y2016,2016-07
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-08-01T00:00:00Z,18598656.0,y2016,2016-08
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-09-01T00:00:00Z,17910062.0,y2016,2016-09
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-10-01T00:00:00Z,18815685.0,y2016,2016-10
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-11-01T00:00:00Z,19325313.0,y2016,2016-11
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-12-01T00:00:00Z,19123733.0,y2016,2016-12
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-01-01T00:00:00Z,23856196.0,y2025,2025-01
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-02-01T00:00:00Z,20531947.0,y2025,2025-02
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-03-01T00:00:00Z,24051010.0,y2025,2025-03
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-04-01T00:00:00Z,22280718.0,y2025,2025-04
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-05-01T00:00:00Z,20949620.0,y2025,2025-05
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-06-01T00:00:00Z,22298055.0,y2025,2025-06
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-07-01T00:00:00Z,24325022.0,y2025,2025-07
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-08-01T00:00:00Z,24021656.0,y2025,2025-08
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-09-01T00:00:00Z,23070958.0,y2025,2025-09
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-10-01T00:00:00Z,23688138.0,y2025,2025-10
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-11-01T00:00:00Z,24058449.0,y2025,2025-11
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2025-12-01T00:00:00Z,24880701.0,y2025,2025-12
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-01-01T00:00:00Z,18671861.0,jj2016,2016-01
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-02-01T00:00:00Z,17350331.0,jj2016,2016-02
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-03-01T00:00:00Z,18216851.0,jj2016,2016-03
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-04-01T00:00:00Z,15965471.0,jj2016,2016-04
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-05-01T00:00:00Z,13479770.0,jj2016,2016-05
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-06-01T00:00:00Z,14435436.0,jj2016,2016-06
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2016-07-01T00:00:00Z,17587983.0,jj2016,2016-07
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2026-01-01T00:00:00Z,24054382.0,jj2026,2026-01
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2026-02-01T00:00:00Z,21648264.0,jj2026,2026-02
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2026-03-01T00:00:00Z,24050846.0,jj2026,2026-03
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2026-04-01T00:00:00Z,23221587.0,jj2026,2026-04
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2026-05-01T00:00:00Z,23125317.0,jj2026,2026-05
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2026-06-01T00:00:00Z,22759024.0,jj2026,2026-06
+statcan_oil_gas_supply_monthly,statcan_oil:ca,crude_oil_production,2026-07-01T00:00:00Z,24876835.0,jj2026,2026-07

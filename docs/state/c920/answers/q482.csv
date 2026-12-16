@@ -1,0 +1,17 @@
+# Chain 920, q482: Does the grid expect enough power for this winter's coldest hour?
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
+# Careful: Refused as asked: no table held gives any grid's assessment of the 2026-27 winter. Held instead: CAISO's own assessment of summer 2026 (the only grid report held), and EIA-411's last release (November 2016), in which the contiguous US winter capacity margin of 2026 is a projection made ten years ago, not a forecast of this winter.
+# iso_reserve_margin_reports: Source: the registry warehouse/sources/reserve_margins/ (one file a document, each figure with its page and words), filled by reading each grid operator's own assessment. No request is made by this connector.
+# iso_reserve_margin_reports: Retrieved: 20261112T165529Z (UTC) by warehouse/connectors/reserve_margin_reports.py; each row's retrieved_at is when its document was read
+# iso_reserve_margin_reports: File holds 5 rows, 2026-06-01T00:00:00Z to 2026-06-01T00:00:00Z. This run wrote 5 rows: 5 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+# eia411_capacity_margins_annual: Retrieved: 20261023T071256Z (UTC) by warehouse/connectors/eia411.py
+# eia411_capacity_margins_annual: Source: eia:eia411 U.S. Energy Information Administration, Form EIA-411, Coordinated Bulk Power Supply and Demand Program Report, https://www.eia.gov/electricity/data/eia411/
+# eia411_capacity_margins_annual: File holds 2924 rows, one snapshot; the previous file held 2924 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+iso_reserve_margin_reports,reserve_report:caiso:caiso_2026_summer_loads_and_resources_assessment_may_2026,capacity_surplus_mw,2026-06-01T00:00:00Z,2547.0,caiso_capacity_surplus_mw,CAISO summer 2026
+iso_reserve_margin_reports,reserve_report:caiso:caiso_2026_summer_loads_and_resources_assessment_may_2026,peak_forecast_mw,2026-06-01T00:00:00Z,46844.0,caiso_peak_forecast_mw,CAISO summer 2026
+iso_reserve_margin_reports,reserve_report:caiso:caiso_2026_summer_loads_and_resources_assessment_may_2026,prm_achieved_pct,2026-06-01T00:00:00Z,30.8,caiso_prm_achieved_pct,CAISO summer 2026
+iso_reserve_margin_reports,reserve_report:caiso:caiso_2026_summer_loads_and_resources_assessment_may_2026,prm_required_pct,2026-06-01T00:00:00Z,25.0,caiso_prm_required_pct,CAISO summer 2026
+iso_reserve_margin_reports,reserve_report:caiso:caiso_2026_summer_loads_and_resources_assessment_may_2026,ra_prm_load_weighted_pct,2026-06-01T00:00:00Z,17.5,caiso_ra_prm_load_weighted_pct,CAISO summer 2026
+eia411_capacity_margins_annual,eia411:contiguous_u_s,winter_capacity_margin,2015-10-01T00:00:00Z,30.87250800837281,eia411_us_winter_margin_2015,2015
+eia411_capacity_margins_annual,eia411:contiguous_u_s,winter_capacity_margin,2026-10-01T00:00:00Z,32.570919052774784,eia411_us_winter_margin_2026,2026

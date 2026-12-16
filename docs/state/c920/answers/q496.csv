@@ -1,0 +1,210 @@
+# Chain 920, q496: How much new hydropower is being built or planned in the US?
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
+# Careful: ORNL's US hydropower development pipeline (as of 31 December 2025): each project with a FERC permit, licence or exemption in process, by type (HY conventional hydropower, PSH pumped storage), capacity in MW, and those under construction. Upgrades at existing plants are not in it; a planned project may never be built.
+# ornl_hydropower_pipeline: Retrieved: 20261023T083511Z (UTC) by warehouse/connectors/ornl_hydro_pipeline.py; the workbook retrieved 2026-10-23T08:33:21Z, last modified 2026-04-20T17:05:22Z
+# ornl_hydropower_pipeline: Source: ornl:hydro_pipeline M.M. Johnson and R. Uria-Martinez, U.S. Hydropower Development Pipeline Data, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/HMR_PipelineFY26/3025030, https://hydrosource.ornl.gov/data/datasets/us-hydropower-development-pipeline-data-2026/
+# ornl_hydropower_pipeline: File holds 196 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD20-8,capacity_mw,2025-12-31,0.03,type_HY,Piedmont Temporary Regulator Pressure Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD20-8,capacity_mw,2025-12-31,0.03,type_uc,Piedmont Temporary Regulator Pressure Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD21-5*,capacity_mw,2025-12-31,1.0,type_HY,Highland Canal Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD21-5*,capacity_mw,2025-12-31,1.0,type_uc,Highland Canal Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD22-1,capacity_mw,2025-12-31,0.0058999999999999,type_HY,Lempka Farms Hydropower Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD22-1,capacity_mw,2025-12-31,0.0058999999999999,type_uc,Lempka Farms Hydropower Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD22-5,capacity_mw,2025-12-31,0.03,type_HY,Washington Park Reservoir Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD22-6,capacity_mw,2025-12-31,0.175,type_HY,Dee Bridge Hydroelectric Station Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD23-1,capacity_mw,2025-12-31,0.056,type_HY,Gun Club Hydroelectric Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD23-1,capacity_mw,2025-12-31,0.056,type_uc,Gun Club Hydroelectric Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD23-3*,capacity_mw,2025-12-31,0.175,type_HY,Clackamas Fish Hatchery Hydroelectric Station
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD23-5,capacity_mw,2025-12-31,35.5,type_HY,Funks Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD23-6,capacity_mw,2025-12-31,26.0,type_HY,Terminal Regulating Reservoir Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD23-7,capacity_mw,2025-12-31,0.03,type_HY,Oakdale Hydrokinetic 1
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD23-8,capacity_mw,2025-12-31,0.224,type_HY,Bridlewood Flow Control Facility Hydroelectric Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD23-9,capacity_mw,2025-12-31,0.035,type_HY,Rec 1004 Hydrokinetic 1 Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD24-1,capacity_mw,2025-12-31,0.01,type_HY,Homer Hydroelectric Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD24-3,capacity_mw,2025-12-31,0.056,type_HY,Tualatin Service Center Hydroelectric Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD24-4,capacity_mw,2025-12-31,0.056,type_HY,Mt. Vernon High School Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD25-1,capacity_mw,2025-12-31,0.075,type_HY,Emmett Main Canal Hydro Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD25-10*,capacity_mw,2025-12-31,0.348,type_HY,Upper Valle De Los Caballos In-Line Turbine Generator Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD25-11,capacity_mw,2025-12-31,0.105,type_HY,Washington Avenue In-Line Turbine Generator Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD25-2,capacity_mw,2025-12-31,0.003,type_HY,Socorro Energy Park
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD25-3,capacity_mw,2025-12-31,0.05,type_PSH,Aquifer Pumped Hydro Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD25-3,capacity_mw,2025-12-31,0.05,type_uc,Aquifer Pumped Hydro Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD25-4,capacity_mw,2025-12-31,0.015,type_HY,Edison Hydroelectric Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD25-5,capacity_mw,2025-12-31,0.056,type_HY,Ellwood Hydroelectric Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD25-6,capacity_mw,2025-12-31,0.037,type_HY,La Riata Hydroelectric Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD25-7,capacity_mw,2025-12-31,0.037,type_HY,Patterson Hydroelectric Energy Recovery Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD25-8,capacity_mw,2025-12-31,0.236,type_PSH,Aquifer Pumped Hydro2 Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CD26-1,capacity_mw,2025-12-31,0.018,type_HY,St. Marys Water Treatment Plant Hydro Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-12496,capacity_mw,2025-12-31,5.0,type_HY,Lassen Lodge
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-12532,capacity_mw,2025-12-31,1.5,type_HY,Pine Creek Mine
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-12613,capacity_mw,2025-12-31,30.0,type_HY,Tygart Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-12626,capacity_mw,2025-12-31,10.96,type_HY,Dresden Island
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-12686,capacity_mw,2025-12-31,3.4,type_HY,Mason Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-12715,capacity_mw,2025-12-31,14.0,type_HY,Jennings Randolph
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-12717,capacity_mw,2025-12-31,6.8,type_HY,Brandon Road
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-12737,capacity_mw,2025-12-31,3.7,type_HY,Gathright
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-12756,capacity_mw,2025-12-31,36.2,type_HY,Red River Lock & Dam No 3
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-12757,capacity_mw,2025-12-31,28.1,type_HY,Red River Lock & Dam # 4
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-12758,capacity_mw,2025-12-31,28.1,type_HY,Red River Lock & Dam No 5
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13102,capacity_mw,2025-12-31,48.0,type_HY,Demopolis Lock & Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13123,capacity_mw,2025-12-31,1300.0,type_PSH,Eagle Mountain Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13160,capacity_mw,2025-12-31,48.6,type_HY,Overton Lock & Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13212,capacity_mw,2025-12-31,5.0,type_HY,Grant Lake
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13213,capacity_mw,2025-12-31,2.64,type_HY,Heidelberg
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13213,capacity_mw,2025-12-31,2.64,type_uc,Heidelberg
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13272,capacity_mw,2025-12-31,0.262,type_HY,Old Harbor
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13318,capacity_mw,2025-12-31,393.3,type_PSH,Swan Lake North Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13351,capacity_mw,2025-12-31,10.26,type_HY,Marseilles Lock & Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13351,capacity_mw,2025-12-31,10.26,type_uc,Marseilles Lock & Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13563,capacity_mw,2025-12-31,19.8,type_HY,Sweetheart Lake
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13642,capacity_mw,2025-12-31,400.0,type_PSH,Gordon Butte Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13701,capacity_mw,2025-12-31,14.6,type_HY,Sardis Lake
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13702,capacity_mw,2025-12-31,9.0,type_HY,Grenada Lake
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13703,capacity_mw,2025-12-31,4.6,type_HY,Enid Lake
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13704,capacity_mw,2025-12-31,5.1,type_HY,Arkabutla Lake
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13739,capacity_mw,2025-12-31,5.25,type_HY,Braddock Locks & Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13753,capacity_mw,2025-12-31,6.0,type_HY,Opekiska Lock & Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13755,capacity_mw,2025-12-31,10.0,type_HY,Allegheny Lock & Dam 2
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13757,capacity_mw,2025-12-31,24.0,type_HY,Emsworth Locks & Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13761,capacity_mw,2025-12-31,12.0,type_HY,Emsworth Back Channel Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13762,capacity_mw,2025-12-31,5.0,type_HY,Morgantown Lock & Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13763,capacity_mw,2025-12-31,12.0,type_HY,Grays Landing Lock & Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13766,capacity_mw,2025-12-31,13.0,type_HY,Maxwell
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13767,capacity_mw,2025-12-31,12.0,type_HY,Monongahela Locks & Dam 4
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13768,capacity_mw,2025-12-31,42.0,type_HY,Montgomery Locks & Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-13771,capacity_mw,2025-12-31,5.0,type_HY,Point Marion Lock & Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14276,capacity_mw,2025-12-31,2.64,type_HY,College Hill
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14513,capacity_mw,2025-12-31,2.49,type_HY,County Line Road
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14514,capacity_mw,2025-12-31,0.105,type_HY,Crooked Creek and Jimâ€™s Lake
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14634,capacity_mw,2025-12-31,0.507,type_HY,Ashton Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14680,capacity_mw,2025-12-31,0.36,type_HY,Natick Pond Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14787,capacity_mw,2025-12-31,972.0,type_PSH,Seminoe Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14793,capacity_mw,2025-12-31,0.14,type_HY,Camp McDowell
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14796,capacity_mw,2025-12-31,400.0,type_PSH,Mokelumne Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14799,capacity_mw,2025-12-31,2.8,type_HY,Evelyn Hydroelectric Station
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14851,capacity_mw,2025-12-31,1000.0,type_PSH,White Pine Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14861,capacity_mw,2025-12-31,1200.0,type_PSH,Goldendale Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14867,capacity_mw,2025-12-31,4.5,type_HY,Scott's Mill
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14890,capacity_mw,2025-12-31,1200.0,type_PSH,Pushmataha
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-14892,capacity_mw,2025-12-31,300.0,type_PSH,Badger Mountain Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15006,capacity_mw,2025-12-31,600.0,type_PSH,Owyhee Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15008,capacity_mw,2025-12-31,600.0,type_PSH,Sweetwater Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15021,capacity_mw,2025-12-31,0.01,type_HY,Annandale Micro
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15022,capacity_mw,2025-12-31,9.2,type_HY,Oliver Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15034,capacity_mw,2025-12-31,1500.0,type_PSH,Carrizo Four Corners Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15035,capacity_mw,2025-12-31,2000.0,type_PSH,Isabella Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15041,capacity_mw,2025-12-31,0.7,type_HY,Elizabeth Webbing Falls
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15043,capacity_mw,2025-12-31,600.0,type_PSH,Craig-Hayden Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15045,capacity_mw,2025-12-31,19.99,type_HY,New Cumberland
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15094,capacity_mw,2025-12-31,28.5,type_HY,Robert C. Byrd Locks And Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15108,capacity_mw,2025-12-31,1500.0,type_PSH,San Onofre Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15146,capacity_mw,2025-12-31,5287.0,type_PSH,Camp Pendleton Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15151,capacity_mw,2025-12-31,18.0,type_HY,David D. Terry Lock and Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15226,capacity_mw,2025-12-31,40.0,type_HY,Toad Suck Ferry Lock and Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15227,capacity_mw,2025-12-31,500.0,type_PSH,Phantom Canyon Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15228,capacity_mw,2025-12-31,600.0,type_PSH,Pond Peak Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15230,capacity_mw,2025-12-31,19.99,type_HY,Pike Island
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15236,capacity_mw,2025-12-31,1500.0,type_PSH,Norton Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15237,capacity_mw,2025-12-31,300.0,type_PSH,Barn Canyon Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15238,capacity_mw,2025-12-31,500.0,type_PSH,Box Elder Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15239,capacity_mw,2025-12-31,500.0,type_PSH,Crooked Creek Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15241,capacity_mw,2025-12-31,500.0,type_PSH,Long Ridge Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15242,capacity_mw,2025-12-31,500.0,type_PSH,Electric Lake Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15243,capacity_mw,2025-12-31,500.0,type_PSH,Rock Canyon Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15244,capacity_mw,2025-12-31,500.0,type_PSH,Rocky Ridge Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15245,capacity_mw,2025-12-31,500.0,type_PSH,Saddle Mountains Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15246,capacity_mw,2025-12-31,500.0,type_PSH,Winter Ridge Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15247,capacity_mw,2025-12-31,500.0,type_PSH,South Fork Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15248,capacity_mw,2025-12-31,150.0,type_PSH,Sacaton Energy Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15249,capacity_mw,2025-12-31,308.0,type_PSH,Lewis Ridge Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15253,capacity_mw,2025-12-31,399.0,type_PSH,Great Divide Closed Loop Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15257,capacity_mw,2025-12-31,10.0,type_HY,Melvin Price Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15258,capacity_mw,2025-12-31,10.0,type_HY,Mississippi River Lock & Dam #25
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15259,capacity_mw,2025-12-31,10.0,type_HY,Mississippi River Lock and Dam #24
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15262,capacity_mw,2025-12-31,10.0,type_HY,C.W. Bill Young Hydro Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15267,capacity_mw,2025-12-31,10.0,type_HY,Allegheny Lock and Dam #4
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15269,capacity_mw,2025-12-31,600.0,type_PSH,Nacimiento Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15271,capacity_mw,2025-12-31,600.0,type_PSH,Twitchell Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15272,capacity_mw,2025-12-31,600.0,type_PSH,Whale Rock Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15274,capacity_mw,2025-12-31,500.0,type_PSH,Hurricane Cliffs Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15275,capacity_mw,2025-12-31,5.0,type_HY,Joe Stephens Small Hydroelectric Power #1
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15276,capacity_mw,2025-12-31,6.0,type_HY,Hildebrand Lock and Dam Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15277,capacity_mw,2025-12-31,8.0,type_HY,R.d. Bailey Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15278,capacity_mw,2025-12-31,6.0,type_HY,Sutton Dam Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15280,capacity_mw,2025-12-31,0.85,type_HY,Lower Swanton Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15284,capacity_mw,2025-12-31,1351.0,type_PSH,Vandenberg Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15289,capacity_mw,2025-12-31,250.0,type_PSH,Silver Creek Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15291,capacity_mw,2025-12-31,2000.0,type_PSH,Pyramid Lake Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15292,capacity_mw,2025-12-31,10.0,type_HY,Dashields Locks and Dam Hydro
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15294,capacity_mw,2025-12-31,450.0,type_PSH,Juan Torres Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15296,capacity_mw,2025-12-31,1.44,type_HY,Flannagan Hydropower Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15298,capacity_mw,2025-12-31,5.0,type_HY,Great Mills Hydro Project (Plant #1)
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15299,capacity_mw,2025-12-31,8.0,type_HY,Great Mills Hydro Project (Plant#2)
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15300,capacity_mw,2025-12-31,1000.0,type_PSH,Heard County Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15304,capacity_mw,2025-12-31,200.0,type_PSH,Corral Summit Energy Generation Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15305,capacity_mw,2025-12-31,250.0,type_PSH,Twentymile Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15307,capacity_mw,2025-12-31,2000.0,type_PSH,Haiwee Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15308,capacity_mw,2025-12-31,3.01,type_HY,Boonesborough Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15310,capacity_mw,2025-12-31,318.0,type_PSH,Elephant Rock Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15311,capacity_mw,2025-12-31,550.0,type_PSH,Solder Camp Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15312,capacity_mw,2025-12-31,280.0,type_PSH,MQR Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15313,capacity_mw,2025-12-31,3.012,type_HY,Valley View Hydropower Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15314,capacity_mw,2025-12-31,765.0,type_PSH,Western Navajo Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15318,capacity_mw,2025-12-31,230.0,type_PSH,Cabin Run Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15319,capacity_mw,2025-12-31,208.0,type_PSH,"Mineral Run Pumped Stoarage, LLC"
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15322,capacity_mw,2025-12-31,10.0,type_HY,Kentucky River Lock and Dam #8
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15324,capacity_mw,2025-12-31,0.003,type_HY,Quiet Woods Water Wheel
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15326,capacity_mw,2025-12-31,20.0,type_HY,Joe Hardin Lock and Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15328,capacity_mw,2025-12-31,22.0,type_HY,A. I. Selden Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15330,capacity_mw,2025-12-31,20.0,type_HY,Emmett Sanders Lock and Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15332,capacity_mw,2025-12-31,858.0,type_PSH,York Energy Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15333,capacity_mw,2025-12-31,3000.0,type_PSH,Red Lake Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15334,capacity_mw,2025-12-31,36.0,type_HY,Coffeeville Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15337,capacity_mw,2025-12-31,1.99,type_HY,Chain Dam Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15339,capacity_mw,2025-12-31,2000.0,type_PSH,Escondido Canyon Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15344,capacity_mw,2025-12-31,10.0,type_HY,Saylorville Dam Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15345,capacity_mw,2025-12-31,3600.0,type_PSH,Maxwell Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15350,capacity_mw,2025-12-31,24.0,type_HY,Mississippi Lock and Dam 14
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15351,capacity_mw,2025-12-31,666.0,type_PSH,Iron Range Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15352,capacity_mw,2025-12-31,14.0,type_HY,Mississippi River Lock and Dam 5A Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15353,capacity_mw,2025-12-31,24.0,type_HY,Oologah Lake Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15358,capacity_mw,2025-12-31,15.0,type_HY,Mississippi Locks and Dam 21 Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15360,capacity_mw,2025-12-31,14.13,type_HY,Mississippi Lock and Dam 11
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15370,capacity_mw,2025-12-31,0.96,type_HY,Manville Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15375,capacity_mw,2025-12-31,40.0,type_HY,Mississippi River Lock and Dam #20
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15376,capacity_mw,2025-12-31,30.0,type_HY,Howell Heflin Lock and Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15377,capacity_mw,2025-12-31,8.75,type_HY,Mississippi Lock and Dam #8
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15378,capacity_mw,2025-12-31,5.5,type_HY,Dewey Dam Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15381,capacity_mw,2025-12-31,7.0,type_HY,Burro Creek Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15384,capacity_mw,2025-12-31,10.2,type_HY,Champlain Canal Lock and Dam C1
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15386,capacity_mw,2025-12-31,650.0,type_PSH,Stonega Energy Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15387,capacity_mw,2025-12-31,1120.0,type_PSH,Lake Shasta Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15388,capacity_mw,2025-12-31,1260.0,type_PSH,Lake Oroville Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15390,capacity_mw,2025-12-31,1320.0,type_PSH,Barrett Lake Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15391,capacity_mw,2025-12-31,1330.0,type_PSH,Lake Casitas Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15392,capacity_mw,2025-12-31,1200.0,type_PSH,Whiskeytown Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15393,capacity_mw,2025-12-31,25.43,type_HY,Mississippi Lock and Dam #18
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15394,capacity_mw,2025-12-31,2.1,type_HY,Eastvale Dam Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15395,capacity_mw,2025-12-31,19.05,type_HY,Mississippi Lock and Dam #13
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15396,capacity_mw,2025-12-31,15.6,type_HY,Sturgeon Pool Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15397,capacity_mw,2025-12-31,5.4,type_HY,Dashville Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15398,capacity_mw,2025-12-31,500.0,type_PSH,Desert Bloom Pumped Storage
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15401,capacity_mw,2025-12-31,0.714,type_HY,Molitor Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15402,capacity_mw,2025-12-31,500.0,type_PSH,Barber Springs Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15404,capacity_mw,2025-12-31,19.9,type_HY,Claiborne Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15405,capacity_mw,2025-12-31,12.5,type_HY,Bevill Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15406,capacity_mw,2025-12-31,25.7,type_HY,Colonel Charles D. Maynard Lock and Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15408,capacity_mw,2025-12-31,1.2,type_HY,Black Rock Dam
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15409,capacity_mw,2025-12-31,0.02,type_HY,Zachary Miller Elfin Cove Micro-Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15410,capacity_mw,2025-12-31,500.0,type_PSH,Western Maine Energy Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15411,capacity_mw,2025-12-31,184.0,type_PSH,Old Forge Bore Hole Pumped Storage Hydro Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15414,capacity_mw,2025-12-31,50.0,type_HY,JT Myers Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15415,capacity_mw,2025-12-31,50.0,type_HY,Newburgh Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15416,capacity_mw,2025-12-31,18.0,type_HY,Millwood hydroelectric project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15417,capacity_mw,2025-12-31,10.0,type_HY,Aberdeen Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15418,capacity_mw,2025-12-31,15.0,type_HY,Bluestone Hydroelectric Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:P-15419,capacity_mw,2025-12-31,1000.0,type_PSH,Chilchinbeto Pumped Storage Project
+ornl_hydropower_pipeline,ornl_hydro_pipeline:none-arnold_coulee_drop,capacity_mw,2025-12-31,2.5,type_HY,Arnold Coulee Drop
+ornl_hydropower_pipeline,ornl_hydro_pipeline:none-black_canyon_main_canal,capacity_mw,2025-12-31,0.14,type_HY,Black Canyon Main Canal
+ornl_hydropower_pipeline,ornl_hydro_pipeline:none-pishkun_inlet,capacity_mw,2025-12-31,2.4,type_HY,Pishkun Inlet

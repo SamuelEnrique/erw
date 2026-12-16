@@ -1,0 +1,147 @@
+ok   permits: fiscal years 2001 to 2025, every one with wells started: said (2001, 2025, 25, True), figure (2001, 2025, 25, True)
+ok   permits: permits 2001 as route 1: said 3439.0, figure 3439.0
+ok   permits: wells started 2001 as route 1: said 3448.0, figure 3448.0
+ok   permits: permits 2002 as route 1: said 3372.0, figure 3372.0
+ok   permits: wells started 2002 as route 1: said 2871.0, figure 2871.0
+ok   permits: permits 2003 as route 1: said 3802.0, figure 3802.0
+ok   permits: wells started 2003 as route 1: said 2957.0, figure 2957.0
+ok   permits: permits 2004 as route 1: said 6052.0, figure 6052.0
+ok   permits: wells started 2004 as route 1: said 2702.0, figure 2702.0
+ok   permits: permits 2005 as route 1: said 4579.0, figure 4579.0
+ok   permits: wells started 2005 as route 1: said 1742.0, figure 1742.0
+ok   permits: permits 2006 as route 1: said 6738.0, figure 6738.0
+ok   permits: wells started 2006 as route 1: said 4708.0, figure 4708.0
+ok   permits: permits 2007 as route 1: said 7124.0, figure 7124.0
+ok   permits: wells started 2007 as route 1: said 5343.0, figure 5343.0
+ok   permits: permits 2008 as route 1: said 6617.0, figure 6617.0
+ok   permits: wells started 2008 as route 1: said 5044.0, figure 5044.0
+ok   permits: permits 2009 as route 1: said 4487.0, figure 4487.0
+ok   permits: wells started 2009 as route 1: said 3267.0, figure 3267.0
+ok   permits: permits 2010 as route 1: said 4090.0, figure 4090.0
+ok   permits: wells started 2010 as route 1: said 3166.0, figure 3166.0
+ok   permits: permits 2011 as route 1: said 4244.0, figure 4244.0
+ok   permits: wells started 2011 as route 1: said 3260.0, figure 3260.0
+ok   permits: permits 2012 as route 1: said 4256.0, figure 4256.0
+ok   permits: wells started 2012 as route 1: said 3022.0, figure 3022.0
+ok   permits: permits 2013 as route 1: said 3770.0, figure 3770.0
+ok   permits: wells started 2013 as route 1: said 2413.0, figure 2413.0
+ok   permits: permits 2014 as route 1: said 3769.0, figure 3769.0
+ok   permits: wells started 2014 as route 1: said 2544.0, figure 2544.0
+ok   permits: permits 2015 as route 1: said 3508.0, figure 3508.0
+ok   permits: wells started 2015 as route 1: said 1621.0, figure 1621.0
+ok   permits: permits 2016 as route 1: said 2184.0, figure 2184.0
+ok   permits: wells started 2016 as route 1: said 847.0, figure 847.0
+ok   permits: permits 2017 as route 1: said 2486.0, figure 2486.0
+ok   permits: wells started 2017 as route 1: said 1428.0, figure 1428.0
+ok   permits: permits 2018 as route 1: said 3388.0, figure 3388.0
+ok   permits: wells started 2018 as route 1: said 1919.0, figure 1919.0
+ok   permits: permits 2019 as route 1: said 3181.0, figure 3181.0
+ok   permits: wells started 2019 as route 1: said 1995.0, figure 1995.0
+ok   permits: permits 2020 as route 1: said 4226.0, figure 4226.0
+ok   permits: wells started 2020 as route 1: said 1486.0, figure 1486.0
+ok   permits: permits 2021 as route 1: said 4914.0, figure 4914.0
+ok   permits: wells started 2021 as route 1: said 1630.0, figure 1630.0
+ok   permits: permits 2022 as route 1: said 2852.0, figure 2852.0
+ok   permits: wells started 2022 as route 1: said 2063.0, figure 2063.0
+ok   permits: permits 2023 as route 1: said 3519.0, figure 3519.0
+ok   permits: wells started 2023 as route 1: said 2106.0, figure 2106.0
+ok   permits: permits 2024 as route 1: said 3322.0, figure 3322.0
+ok   permits: wells started 2024 as route 1: said 2383.0, figure 2383.0
+ok   permits: permits 2025 as route 1: said 5740.0, figure 5740.0
+ok   permits: wells started 2025 as route 1: said 2358.0, figure 2358.0
+ok   permits: 5,740 in fiscal 2025, +73% on 2024, the most since 2008; the most of all 2007 (7,124); wells 2,358 against 2,383, -1%: said (5740.0, 73, 2008, 2007, 7124.0, 2358.0, 2383.0, -1), figure (5740.0, 73, 2008, 2007, 7124.0, 2358.0, 2383.0, -1)
+ok   permits: three in four in New Mexico: said 3, figure 3
+ok   permits: AK 2025 as route 1: said 6.0, figure 6.0
+ok   permits: AL 2025 as route 1: said 0.0, figure 0.0
+ok   permits: AR 2025 as route 1: said 1.0, figure 1.0
+ok   permits: AZ 2025 as route 1: said 0.0, figure 0.0
+ok   permits: CA 2025 as route 1: said 80.0, figure 80.0
+ok   permits: CO 2025 as route 1: said 179.0, figure 179.0
+ok   permits: CT 2025 as route 1: said 0.0, figure 0.0
+ok   permits: DE 2025 as route 1: said 0.0, figure 0.0
+ok   permits: FL 2025 as route 1: said 0.0, figure 0.0
+ok   permits: GA 2025 as route 1: said 0.0, figure 0.0
+ok   permits: HI 2025 as route 1: said 0.0, figure 0.0
+ok   permits: IA 2025 as route 1: said 0.0, figure 0.0
+ok   permits: ID 2025 as route 1: said 0.0, figure 0.0
+ok   permits: IL 2025 as route 1: said 0.0, figure 0.0
+ok   permits: IN 2025 as route 1: said 0.0, figure 0.0
+ok   permits: KS 2025 as route 1: said 0.0, figure 0.0
+ok   permits: KY 2025 as route 1: said 0.0, figure 0.0
+ok   permits: LA 2025 as route 1: said 8.0, figure 8.0
+ok   permits: MA 2025 as route 1: said 0.0, figure 0.0
+ok   permits: MD 2025 as route 1: said 0.0, figure 0.0
+ok   permits: ME 2025 as route 1: said 0.0, figure 0.0
+ok   permits: MI 2025 as route 1: said 0.0, figure 0.0
+ok   permits: MN 2025 as route 1: said 0.0, figure 0.0
+ok   permits: MO 2025 as route 1: said 0.0, figure 0.0
+ok   permits: MS 2025 as route 1: said 0.0, figure 0.0
+ok   permits: MT 2025 as route 1: said 8.0, figure 8.0
+ok   permits: NC 2025 as route 1: said 0.0, figure 0.0
+ok   permits: ND 2025 as route 1: said 196.0, figure 196.0
+ok   permits: NE 2025 as route 1: said 0.0, figure 0.0
+ok   permits: NH 2025 as route 1: said 0.0, figure 0.0
+ok   permits: NJ 2025 as route 1: said 0.0, figure 0.0
+ok   permits: NM 2025 as route 1: said 4327.0, figure 4327.0
+ok   permits: NV 2025 as route 1: said 1.0, figure 1.0
+ok   permits: NY 2025 as route 1: said 0.0, figure 0.0
+ok   permits: OH 2025 as route 1: said 0.0, figure 0.0
+ok   permits: OK 2025 as route 1: said 20.0, figure 20.0
+ok   permits: OR 2025 as route 1: said 0.0, figure 0.0
+ok   permits: PA 2025 as route 1: said 0.0, figure 0.0
+ok   permits: RI 2025 as route 1: said 0.0, figure 0.0
+ok   permits: SC 2025 as route 1: said 0.0, figure 0.0
+ok   permits: SD 2025 as route 1: said 0.0, figure 0.0
+ok   permits: TN 2025 as route 1: said 0.0, figure 0.0
+ok   permits: TX 2025 as route 1: said 26.0, figure 26.0
+ok   permits: UT 2025 as route 1: said 203.0, figure 203.0
+ok   permits: VA 2025 as route 1: said 0.0, figure 0.0
+ok   permits: VT 2025 as route 1: said 0.0, figure 0.0
+ok   permits: WA 2025 as route 1: said 0.0, figure 0.0
+ok   permits: WI 2025 as route 1: said 0.0, figure 0.0
+ok   permits: WV 2025 as route 1: said 0.0, figure 0.0
+ok   permits: WY 2025 as route 1: said 685.0, figure 685.0
+ok   permits: New Mexico gained the most and approved the most: said ('NM', 'NM'), figure ('NM', 'NM')
+ok   permits: the states sum to the total, both years: said (5740.0, 3322.0), figure (5740.0, 3322.0)
+ok   permits: every state held is on the grid: said [], figure []
+ok   permits: states that rose and fell as route 1: said (10, 6), figure (10, 6)
+note permits: change NM +2086, then ND +86, CA +76; 10 states rose, 6 fell; 2025 NM 4327, WY 685, UT 203
+ok   france: 1998 to 2025, 28 years: said (1998, 2025, 28), figure (1998, 2025, 28)
+ok   france: 1998 as route 1: said 12787372.0, figure 12787372.0
+ok   france: 1999 as route 1: said 14484490.0, figure 14484490.0
+ok   france: 2000 as route 1: said 14266310.0, figure 14266310.0
+ok   france: 2001 as route 1: said 10369451.0, figure 10369451.0
+ok   france: 2002 as route 1: said 8421433.0, figure 8421433.0
+ok   france: 2003 as route 1: said 2127240.0, figure 2127240.0
+ok   france: 2004 as route 1: said 9298723.0, figure 9298723.0
+ok   france: 2005 as route 1: said 10393909.0, figure 10393909.0
+ok   france: 2006 as route 1: said 9730862.311, figure 9730862.311
+ok   france: 2007 as route 1: said 6545714.0, figure 6545714.0
+ok   france: 2008 as route 1: said 11243877.375, figure 11243877.375
+ok   france: 2009 as route 1: said 3227703.565, figure 3227703.565
+ok   france: 2010 as route 1: said 2895216.345, figure 2895216.345
+ok   france: 2011 as route 1: said 4677678.216, figure 4677678.216
+ok   france: 2012 as route 1: said 6364712.08, figure 6364712.08
+ok   france: 2013 as route 1: said 10302382.927, figure 10302382.927
+ok   france: 2014 as route 1: said 14951363.404, figure 14951363.404
+ok   france: 2015 as route 1: said 13837958.7, figure 13837958.7
+ok   france: 2016 as route 1: said 9727660.565, figure 9727660.565
+ok   france: 2017 as route 1: said 7181352.0, figure 7181352.0
+ok   france: 2018 as route 1: said 12890296.0, figure 12890296.0
+ok   france: 2019 as route 1: said 11146752.0, figure 11146752.0
+ok   france: 2020 as route 1: said 8732259.0, figure 8732259.0
+ok   france: 2021 as route 1: said 13681348.0, figure 13681348.0
+ok   france: 2022 as route 1: said -9983570.5, figure -9983570.5
+ok   france: 2023 as route 1: said 12868015.5, figure 12868015.5
+ok   france: 2024 as route 1: said 19450174.0, figure 19450174.0
+ok   france: 2025 as route 1: said 21936444.5, figure 21936444.5
+ok   france: 21.9 TWh in 2025, the most of 28 years; 2022 the only year the other way, 10.0 TWh: said (21.9, 2025, 2022, 10.0, [2022]), figure (21.9, 2025, 2022, 10.0, [2022])
+ok   france: imports 2025 belgium as route 1: said 3742477.0, figure 3742477.0
+ok   france: imports 2025 denmark as route 1: said 4753759.0, figure 4753759.0
+ok   france: imports 2025 france as route 1: said 22620443.0, figure 22620443.0
+ok   france: imports 2025 ireland_northern_ireland as route 1: said 128318.4, figure 128318.4
+ok   france: imports 2025 ireland_wales as route 1: said 345358.0, figure 345358.0
+ok   france: imports 2025 netherlands as route 1: said 2909631.0, figure 2909631.0
+ok   france: imports 2025 norway as route 1: said 9429501.5, figure 9429501.5
+ok   france: the links sum to the UK's imports in 2025: said 43.9295, figure 43.9295
+ok   france: France's cables the most, then Norway's: said ('France', 'Norway'), figure ('France', 'Norway')

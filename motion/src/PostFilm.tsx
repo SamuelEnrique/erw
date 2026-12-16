@@ -136,6 +136,7 @@ const Run: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
   const gTop = gp ? base + 104 * g.K : 0;
   const y0 = spec.runYMin ?? 0;
   const Y = (v: number) => base - ((v - y0) / (spec.yMax! - y0)) * (base - top);
+  const zeroY = y0 < 0 ? Y(0) : base;   // a series' tint runs to zero, not to an axis set below zero (chain 920: france_run's reader took the tint under zero for values)
   const Yg = (v: number) => g.axisY - (v / (gp ? gp.yMax : 1)) * (g.axisY - gTop);
   // the head: a constant speed from frame 0 to HEAD_END (steady pacing: no easing)
   const p = interpolate(f, [0, HEAD_END], [START, 1], cl);
@@ -159,7 +160,7 @@ const Run: React.FC<{ spec: FilmSpec }> = ({ spec }) => {
     // the tinted area: between two series, or between one series and zero
     let d = path(a);
     if (b) { d += ` L${headX.toFixed(1)},${Y(at(b)).toFixed(1)}`; for (let i = i0; i >= 0; i--) d += ` L${X(i).toFixed(1)},${Y(b[i]).toFixed(1)}`; }
-    else d += ` L${headX.toFixed(1)},${base} L${X(0).toFixed(1)},${base}`;
+    else d += ` L${headX.toFixed(1)},${zeroY} L${X(0).toFixed(1)},${zeroY}`;
     return d + " Z";
   };
   const two = series.length > 1;

@@ -1,0 +1,145 @@
+{
+ "id": "permian_run",
+ "kind": "run",
+ "title": "Share of US crude oil from the Permian basin (Texas, New Mexico), January to July, 2015 to 2026",
+ "titleLines": 3,
+ "source": "Source: EIA, Short-Term Energy Outlook (crude oil by basin) and Petroleum Supply Monthly (field production of crude oil, and by state), via ERW (eia_basin_production_monthly, eia_petroleum_snd_monthly, eia_crude_production_state_monthly). January to July of each year, barrels a day. The basin series is EIA's estimate.",
+ "x": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2015"
+  },
+  {
+   "i": 3,
+   "label": "2018"
+  },
+  {
+   "i": 6,
+   "label": "2021"
+  },
+  {
+   "i": 9,
+   "label": "2024"
+  },
+  {
+   "i": 11,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 50,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 25,
+   "label": "25"
+  },
+  {
+   "v": 50,
+   "label": "50%"
+  }
+ ],
+ "series": [
+  {
+   "name": "",
+   "tone": "cardinal",
+   "values": [
+    19.8876,
+    22.4863,
+    25.6311,
+    31.0042,
+    34.85,
+    38.986,
+    40.4605,
+    44.311,
+    45.6726,
+    47.3251,
+    47.9718,
+    49.0346
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of US crude oil,\nJanuary to July"
+ },
+ "endWords": [
+  "Higher every year,",
+  "22% in 2016"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.6
+ },
+ "notes": [
+  {
+   "i": 1,
+   "text": [
+    "2016: 22%"
+   ],
+   "dx": -10,
+   "dy": -60,
+   "anchor": "left",
+   "tone": "ink",
+   "series": 0
+  },
+  {
+   "i": 6,
+   "text": [
+    "2021: 40%"
+   ],
+   "dx": 0,
+   "dy": -60,
+   "anchor": "center",
+   "tone": "ink",
+   "series": 0
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q484",
+  "share_pct": {
+   "2015": 19.88757073825099,
+   "2016": 22.486292861828947,
+   "2017": 25.63105459696353,
+   "2018": 31.004173370788045,
+   "2019": 34.849968205732516,
+   "2020": 38.98598798678657,
+   "2021": 40.460546991081365,
+   "2022": 44.31103319756589,
+   "2023": 45.672627517656004,
+   "2024": 47.32507799358382,
+   "2025": 47.971848095006145,
+   "2026": 49.0346398801985
+  },
+  "permian_kbd_2026": 6747.586744428571
+ }
+}

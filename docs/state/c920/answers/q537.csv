@@ -1,0 +1,14 @@
+# Chain 920, q537: By the national lab's estimate, what will power from a new solar farm cost against a new gas plant?
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:40:29Z
+# Careful: Refused as to the gas plant: the table holds the lab's costs for gas plants (capital, fuel) but no levelized cost for them, and none is made here. Held: NLR's 2025 Annual Technology Baseline, levelized cost of energy, moderate scenario, R&D case (no tax credits), 30-year recovery, each technology's default class, 2023 dollars a MWh, for plants coming online in 2025 and 2030. Nuclear has no 2025 value in the default view.
+# nlr_atb_electricity_costs: Retrieved: 20261021T183100Z (UTC) by warehouse/connectors/nlr_atb_costs.py
+# nlr_atb_electricity_costs: Source: nlr:atb_electricity National Laboratory of the Rockies (NLR, formerly NREL), 2025 Electricity Annual Technology Baseline (ATB) v1.0.0, https://atb.nrel.gov/electricity/
+# nlr_atb_electricity_costs: File holds 95000 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nlr_atb_electricity_costs,nlr_atb_2025:landbasedwind:class4:wind_turbine_technology_1:utility:moderate,lcoe,2025-01-01T00:00:00Z,37.008271306759816,lcoe_landbasedwind_2025,Land-Based Wind - Class 4 - Technology 1
+nlr_atb_electricity_costs,nlr_atb_2025:landbasedwind:class4:wind_turbine_technology_1:utility:moderate,lcoe,2030-01-01T00:00:00Z,30.887314198316133,lcoe_landbasedwind_2030,Land-Based Wind - Class 4 - Technology 1
+nlr_atb_electricity_costs,nlr_atb_2025:nuclear:nuclear_large:nuclear:large:utility:moderate,lcoe,2030-01-01T00:00:00Z,91.77405237296284,lcoe_nuclear_2030,Nuclear - Large
+nlr_atb_electricity_costs,nlr_atb_2025:utility_scale_pv_plus_battery:class5:utility_scale_pv_plus_battery:utility:moderate,lcoe,2025-01-01T00:00:00Z,73.9064116224434,lcoe_utility_scale_pv_plus_battery_2025,PV+Storage - Class 5
+nlr_atb_electricity_costs,nlr_atb_2025:utility_scale_pv_plus_battery:class5:utility_scale_pv_plus_battery:utility:moderate,lcoe,2030-01-01T00:00:00Z,61.604251429181446,lcoe_utility_scale_pv_plus_battery_2030,PV+Storage - Class 5
+nlr_atb_electricity_costs,nlr_atb_2025:utilitypv:class5:tracking_pv:utility:moderate,lcoe,2025-01-01T00:00:00Z,44.56085746092109,lcoe_utilitypv_2025,Utility PV - Class 5
+nlr_atb_electricity_costs,nlr_atb_2025:utilitypv:class5:tracking_pv:utility:moderate,lcoe,2030-01-01T00:00:00Z,34.93378105929707,lcoe_utilitypv_2030,Utility PV - Class 5

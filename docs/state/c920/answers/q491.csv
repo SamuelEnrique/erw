@@ -1,0 +1,45 @@
+# Chain 920, q491: How much of its energy does Europe buy from abroad, against ten years ago?
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
+# Careful: Eurostat's energy import dependency of the EU (EU27_2020), all products: net imports over gross available energy, percent, 2024 (the newest year held), 2022 and 2014. Net imports: a country that exports as much as it imports scores zero.
+# eurostat_import_dependency_annual: Retrieved: 20261026T020614Z (UTC) by warehouse/connectors/eurostat_import_dependency.py; the file retrieved 2026-10-26T02:04:16Z
+# eurostat_import_dependency_annual: Source: eurostat:nrg_ind_id Eurostat, Energy imports dependency (nrg_ind_id), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table
+# eurostat_import_dependency_annual: File holds 16627 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 16627 rows: 16627 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,1990-01-01T00:00:00Z,50.024,all,1990
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,1991-01-01T00:00:00Z,50.459,all,1991
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,1992-01-01T00:00:00Z,51.742,all,1992
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,1993-01-01T00:00:00Z,50.278,all,1993
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,1994-01-01T00:00:00Z,51.317,all,1994
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,1995-01-01T00:00:00Z,52.152,all,1995
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,1996-01-01T00:00:00Z,52.691,all,1996
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,1997-01-01T00:00:00Z,53.559,all,1997
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,1998-01-01T00:00:00Z,55.381,all,1998
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,1999-01-01T00:00:00Z,55.026,all,1999
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2000-01-01T00:00:00Z,56.285,all,2000
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2001-01-01T00:00:00Z,55.769,all,2001
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2002-01-01T00:00:00Z,56.256,all,2002
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2003-01-01T00:00:00Z,56.878,all,2003
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2004-01-01T00:00:00Z,56.854,all,2004
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2005-01-01T00:00:00Z,57.819,all,2005
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2006-01-01T00:00:00Z,58.244,all,2006
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2007-01-01T00:00:00Z,57.219,all,2007
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2008-01-01T00:00:00Z,58.37,all,2008
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2009-01-01T00:00:00Z,57.172,all,2009
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2010-01-01T00:00:00Z,55.745,all,2010
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2011-01-01T00:00:00Z,56.331,all,2011
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2012-01-01T00:00:00Z,54.882,all,2012
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2013-01-01T00:00:00Z,53.897,all,2013
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2014-01-01T00:00:00Z,54.4,all,2014
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2015-01-01T00:00:00Z,55.999,all,2015
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2016-01-01T00:00:00Z,56.12,all,2016
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2017-01-01T00:00:00Z,57.494,all,2017
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2018-01-01T00:00:00Z,58.112,all,2018
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2019-01-01T00:00:00Z,60.49,all,2019
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2020-01-01T00:00:00Z,57.459,all,2020
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2021-01-01T00:00:00Z,55.501,all,2021
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2022-01-01T00:00:00Z,62.513,all,2022
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2023-01-01T00:00:00Z,58.342,all,2023
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2024-01-01T00:00:00Z,57.286,all,2024
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2024-01-01T00:00:00Z,57.286,eu_2024,2024
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2022-01-01T00:00:00Z,62.513,eu_2022,2022
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27_2020:TOTAL,import_dependency,2014-01-01T00:00:00Z,54.4,eu_2014,2014
