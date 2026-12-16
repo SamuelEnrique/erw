@@ -137,6 +137,16 @@ def main():
     for k, v in pair.items():
         put("q508", f"net_imports_mwh_2025_{k}", v)
     print("q508 links", sorted(pair.items(), key=lambda kv: -kv[1]))
+    # extended for Y7 (kept in round Y26), before route 1's extension: France's net imports every year held; the UK's imports and
+    # exports every year; each link's imports in 2025
+    for r in rows("desnz_uk_interconnector_flows_annual"):
+        y = r["ts_utc"][:4]
+        if r["entity"] == "desnz_ic:france" and r["variable"] == "net_imports":
+            put("q508", f"fr_net_{y}", float(r["value"]))
+        elif r["entity"] == "desnz_ic:uk_total" and r["variable"] in ("imports", "exports"):
+            put("q508", f"uk_{r['variable']}_{y}", float(r["value"]))
+        elif r["variable"] == "imports" and y == "2025" and r["entity"] != "desnz_ic:uk_total":
+            put("q508", f"imports_2025_{r['entity'].split(':')[1]}", float(r["value"]))
 
     # q509: the Netherlands' net production from wind (onshore and offshore: net_wind) and sun (net_solar), over all net production,
     # January to July (the newest month held is July 2026) of 2026 and 2021, and the full years 2025 and 2020
@@ -304,6 +314,19 @@ def main():
         put("q520", f"apds_{st_}_fy2025", bs[(st_, 2025)]); put("q520", f"apds_{st_}_fy2024", bs[(st_, 2024)])
     put("q520", "states_rose", float(sum(1 for (st_, y), v in bs.items() if y == 2025 and v > bs[(st_, 2024)])))
     put("q520", "states_fell", float(sum(1 for (st_, y), v in bs.items() if y == 2025 and v < bs[(st_, 2024)])))
+    # extended for Y6 (kept in round Y26), before route 1's extension: permits and wells spud, the states summed, every fiscal year;
+    # every state's permits in fiscal 2024 and 2025 (the map)
+    sp_ = collections.defaultdict(float); stp = collections.defaultdict(float)
+    for r in rows("blm_oil_gas_statistics_annual"):
+        fy_ = int(r["ts_utc"][:4]) + 1
+        if r["variable"] == "wells_spud" and r["value"] != "":
+            sp_[fy_] += float(r["value"])
+        if r["variable"] == "apds_approved" and r["value"] != "" and fy_ in (2024, 2025):
+            stp[(r["entity"].split(":")[1], fy_)] = float(r["value"])
+    for y in sorted(ap):
+        put("q520", f"yr_apds_fy{y}", ap[y]); put("q520", f"yr_spud_fy{y}", sp_[y])
+    for (st_, y), v in stp.items():
+        put("q520", f"st_apds_{st_}_fy{y}", v)
 
     p = os.path.join(HERE, "answersAB.json")
     r1 = {a_["id"]: a_ for a_ in json.load(open(p, encoding="utf-8"))["answers"]} if os.path.exists(p) else {}
