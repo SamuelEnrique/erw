@@ -1529,3 +1529,81 @@ The questions are in `questions_t.md`, committed before any table was opened for
   - q406, q408 and q409: for the trade.
   - q402, q403, q411, q412 and q420: refused in part, or end too early.
   - q405: not a fair pair.
+
+## Part X: the 20 answers (q421 to q440)
+
+**The questions and the two routes.**
+- The questions are in `questions_x.md`, committed before any table was opened for them. The tables' shapes were then read (`runs/c920/peek_x*.out`) before either route was written.
+- **Route 2 was written first** (`count_csv_x.py`, committed before route 1's code), and extended first again for round Y22's kept line. It recounts 488 figures with the csv module alone, 0 differ (`count_check_x.txt`).
+- Route 1 is `answers/build_x.py`, with its body in `runs/c920/body_x.py`. Every answer is given, and every reprint agrees. Refused by name:
+  - q426: the sun's share (the table holds demand and emissions only);
+  - q433: 2021 on (Eurostat's table ends with 2020).
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y22.md`. Every claim of its batch was checked before it was sent (`runs/c920/check_batch22.py`, 13 checks; two faults mended then).
+
+| Q | Finding, short | To panel? | Panel (Y22) |
+|---|---|---|---|
+| q421 | France used 37% more on December 2025 evenings than on July evenings | yes | T1: dead (no reader stopped) |
+| q422 | Norway used 1.7 times as much in January 2026 as in July; 1.5 to 1.9 every year from 1993 | no: for Samuel | |
+| q423 | Ontario's highest hour is in summer: 25.6 GW in July 2026, against 22.0 GW last winter | no: for Samuel | |
+| q424 | New Zealand's grid served 10% less a day in December 2025 than in June; December below June in all 11 years | yes | T6: dead (obvious, every professional) |
+| q425 | California curtailed 5.7 billion kWh of solar and wind to 12 December 2026, +51% on the same days of 2025 | yes | T4: **trade**: every professional stopped, six pass-ons |
+| q426 | the sun's share: refused | no: refused | |
+| q427 | Portugal's renewables covered a whole day's use on 1 day of 2026 to 21 October, 16 on the same days of 2025 | no: for Samuel | |
+| q428 | Denmark's wind at least all its use in 575 hours of 2026 to 13 October, 429 in the same part of 2025 | yes | T12: dead (one engineer stopped) |
+| q429 | North Antelope Rochelle (WY) 11.7% of US coal in 2024; the ten largest mines 39% | yes | T8: dead (R4 2, no pass-on) |
+| q430 | a wind farm $2,096 a kW in 2025 (2025 dollars), $2,133 in 2015; $1,583 in 2022, the lowest held | no: for the trade | |
+| q431 | plants that started in 2025 waited a median 65 months, the most of every year held from 1999 | yes | T3: **trade**: every investor stopped and passed it on |
+| q432 | 68% of 2025's LNG to Europe; January to July 2026 56%, against 69% in the same months of 2025 | yes | T11: dead (no pass-on; the Netherlands a gateway) |
+| q433 | 2021 on refused; in 2020, 17 of 32 European countries depended on Russia for half or more of their gas imports | no: refused in part | |
+| q434 | Cushing 21.3 million barrels at the end of July 2026; 5 of 23 Julys lower | no: for the trade | |
+| q435 | money managers net +11,962 WTI contracts on 1 December 2026, against -34,768 a year before | no: for the trade | |
+| q436 | the regions' next-day forecasts missed by 3.7% on four holidays, 3.2% on other days | yes | T7: dead (a small gap) |
+| q437 | an LCFS credit $87 in the week of 9 November 2026, against $211 in February 2020 | no: for the trade | |
+| q438 | no Flex Alert since 24 July 2024; the scorecard finds no clear cut | no: for Samuel | |
+| q439 | no ERCOT conservation appeal in 2025 or 2026 to 15 October; 9 in 2021 | no: for Samuel (years not fully alike) | |
+| q440 | in all 11 AEO2026 cases, 2050 use +27% to +51% on 2025 | yes | T10: **trade**: every professional stopped, six pass-ons |
+
+## The findings kept from Part X: three, for the trade
+
+**X1 (kept, for the trade). California's grid curtailed 51% more solar and wind power this year (q425, mended).**
+- **Finding:** "California's grid curtailed 51% more solar and wind power from 1 January to 12 December 2026 than on the same days of 2025: 5.7 billion kWh against 3.7 billion, more than in any full year since 2015, the first full year held. Most of the rise came in April and May. Four-fifths of 2026's curtailment was local (transmission), the rest system-wide."
+- **The one number:** +51%.
+- **Why now:** the year's total is almost in, and storage is being priced for 2027.
+- **Source line:** "Source: CAISO (production and curtailment data) via ERW (caiso_curtailment_daily). Solar and wind curtailed in CAISO's area, 1 January to 12 December of each year. 2015 is the first full year held."
+- **Be careful about:**
+  - CAISO's area, not all of California.
+  - Whether curtailment was bid down or ordered is not in the table; "could not use" is not said.
+  - The local and system parts are a lower level of the total, never added to it.
+- **Readers:** round Y22, T4: every professional stopped in every draw, six pass-ons ("to our storage and Western solar deal leads", I d2); one outsider stopped.
+- **Stills and films (specs written, `build_specs_x.py`):**
+  - `curtail_run`: the same days, 1 January to 12 December, each year 2015 to 2026.
+  - `curtail_bars`: April and May, 2025 against 2026.
+
+**X2 (kept, for the trade). In none of the government's 11 outlook cases does America's electricity use double by 2050 (q440, mended).**
+- **Finding:** "In none of the 11 cases of EIA's 2026 Annual Energy Outlook does America's electricity use double by 2050: it is 27% to 51% above 2025's 4.3 trillion kWh, the most in the High Electricity Demand case. EIA names no reference case; these are projections."
+- **The one number:** +51% at most.
+- **Why now:** the data-centre forecasts of the year end.
+- **Be careful about:**
+  - Projections, not what the government expects.
+  - Earlier outlooks are not held, so whether EIA has under-called growth before (five readers) is not answered.
+- **Readers:** round Y22, T10: every professional stopped in every draw, six pass-ons ("to the partner who keeps quoting 'demand doubles' in investment committee", I d1).
+- **Stills and films:**
+  - `aeo_bars`: each case's change.
+  - `aeo_scale`: 2025, 2050's lowest and highest cases, and double 2025 for scale.
+
+**X3 (kept, for the trade). The wait to connect a power plant passed five years (q431, mended).**
+- **Finding:** "Power plants that started up in 2025 had waited a median of 65 months from asking to connect to the grid, the most of any year held (1999 on), against 38 months in 2015 and 22 in 2008. Only finished plants are counted; the wait includes building."
+- **Be careful about:**
+  - Finished plants only.
+  - Some grids' counts are small (the West: 3 plants in 2025).
+- **Readers:** round Y22, T3: every investor stopped and passed it on (development and underwriting teams); two of three engineers called it known.
+- **Stills and films:**
+  - `wait_run`: 2000 to 2025.
+  - `wait_bars`: 2008, 2015, 2025.
+
+**Dead in Part X.**
+- **Failed the panel:** q421, q424, q428, q429, q432 and q436.
+- **Not sent to the panel:**
+  - q422, q423, q427, q438 and q439: for Samuel.
+  - q430, q434, q435 and q437: for the trade.
+  - q426 and q433: refused.

@@ -1,0 +1,58 @@
+ok   curtail: 2015 full as route 1: said 187769.97699999987, figure 187769.977
+ok   curtail: 2016 full as route 1: said 302162.47499999974, figure 302162.475
+ok   curtail: 2017 full as route 1: said 379417.7230000004, figure 379417.723
+ok   curtail: 2018 full as route 1: said 461042.6819999998, figure 461042.682
+ok   curtail: 2019 full as route 1: said 965241.4119999997, figure 965241.412
+ok   curtail: 2020 full as route 1: said 1587495.954, figure 1587495.954
+ok   curtail: 2021 full as route 1: said 1504802.5920000009, figure 1504802.592
+ok   curtail: 2022 full as route 1: said 2449248.1549999993, figure 2449248.155
+ok   curtail: 2023 full as route 1: said 2659525.801000003, figure 2659525.801
+ok   curtail: 2024 full as route 1: said 3423376.593, figure 3423376.593
+ok   curtail: 2025 full as route 1: said 3765627.878000003, figure 3765627.878
+ok   curtail: 2026 to 12 December as route 1: said 5663404.437000005, figure 5663404.437
+ok   curtail: 2025 to 12 December as route 1: said 3745477.4430000028, figure 3745477.443
+ok   curtail: +51%, 5.7 and 3.7 billion kWh, more than any full year 2015 to 2025, the table's first full year 2015: said (51, 5.7, 3.7, True, 2014), figure (51, 5.7, 3.7, True, 2014)
+ok   curtail: 2026 the most of every year's same days held: said 2026, figure 2026
+ok   curtail: local 82% of 2026, the parts sum to the total: said (82, 5663404, 5663404), figure (82, 5663404, 5663404)
+ok   curtail: April 1.46 against 0.74, May 1.45 against 0.45 (TWh): said (1.46, 0.74, 1.45, 0.45), figure (1.46, 0.74, 1.45, 0.45)
+note curtail: 2014 begins in May (0.05 TWh), so it is not drawn; 2015 is the first full year held
+ok   outlook: altelec change as route 1: said 40.31950504033128, figure 40.31950504033128
+ok   outlook: alttrnp change as route 1: said 26.543890425212368, figure 26.543890425212368
+ok   outlook: cb2026 change as route 1: said 39.47960571790872, figure 39.47960571790872
+ok   outlook: electrnp change as route 1: said 27.436343801117747, figure 27.436343801117747
+ok   outlook: highZTC change as route 1: said 39.38003689671494, figure 39.38003689671494
+ok   outlook: higheldmd change as route 1: said 50.51645085341996, figure 50.51645085341996
+ok   outlook: highogs change as route 1: said 42.02057419223686, figure 42.02057419223686
+ok   outlook: hm2026 change as route 1: said 47.55167107564162, figure 47.55167107564162
+ok   outlook: lm2026 change as route 1: said 32.12939160445431, figure 32.12939160445431
+ok   outlook: lowZTC change as route 1: said 40.171618854338575, figure 40.171618854338575
+ok   outlook: lowogs change as route 1: said 34.81454790615424, figure 34.81454790615424
+ok   outlook: 11 cases, +27% to +51%, none double, the most High Electricity Demand, 2025 4.3 trillion kWh in every case: said (11, 27, 51, True, 'High Electricity Demand', {4.3}), figure (11, 27, 51, True, 'High Electricity Demand', {4.3})
+ok   wait: 2000 as route 1: said 8.25, figure 8.25
+ok   wait: 2001 as route 1: said 15.0, figure 15.0
+ok   wait: 2002 as route 1: said 27.1, figure 27.1
+ok   wait: 2003 as route 1: said 24.0, figure 24.0
+ok   wait: 2004 as route 1: said 28.3, figure 28.3
+ok   wait: 2005 as route 1: said 17.65, figure 17.65
+ok   wait: 2006 as route 1: said 22.5, figure 22.5
+ok   wait: 2007 as route 1: said 24.85, figure 24.85
+ok   wait: 2008 as route 1: said 21.5, figure 21.5
+ok   wait: 2009 as route 1: said 30.75, figure 30.75
+ok   wait: 2010 as route 1: said 33.4, figure 33.4
+ok   wait: 2011 as route 1: said 34.5, figure 34.5
+ok   wait: 2012 as route 1: said 31.25, figure 31.25
+ok   wait: 2013 as route 1: said 32.8, figure 32.8
+ok   wait: 2014 as route 1: said 47.1, figure 47.1
+ok   wait: 2015 as route 1: said 37.85, figure 37.85
+ok   wait: 2016 as route 1: said 42.0, figure 42.0
+ok   wait: 2017 as route 1: said 39.45, figure 39.45
+ok   wait: 2018 as route 1: said 42.95, figure 42.95
+ok   wait: 2019 as route 1: said 46.3, figure 46.3
+ok   wait: 2020 as route 1: said 44.85, figure 44.85
+ok   wait: 2021 as route 1: said 50.0, figure 50.0
+ok   wait: 2022 as route 1: said 57.95, figure 57.95
+ok   wait: 2023 as route 1: said 56.2, figure 56.2
+ok   wait: 2024 as route 1: said 61.4, figure 61.4
+ok   wait: 2025 as route 1: said 65.3, figure 65.3
+ok   wait: 65, 38, 22 months; 2025 the most of every year held from 1999: said (65, 38, 22, 2025, 1999), figure (65, 38, 22, 2025, 1999)
+note wait: 1999 holds 1 project (26.9 months) and is not drawn; 2000 holds 12

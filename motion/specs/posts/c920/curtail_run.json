@@ -1,0 +1,125 @@
+{
+ "id": "curtail_run",
+ "kind": "run",
+ "title": "Solar and wind power California's grid curtailed, 1 January to 12 December of each year, 2015 to 2026",
+ "titleLines": 3,
+ "source": "Source: CAISO (production and curtailment data) via ERW (caiso_curtailment_daily). Solar and wind curtailed in CAISO's area, 1 January to 12 December of each year. 2015 is the first full year held.",
+ "x": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2015"
+  },
+  {
+   "i": 3,
+   "label": "2018"
+  },
+  {
+   "i": 6,
+   "label": "2021"
+  },
+  {
+   "i": 9,
+   "label": "2024"
+  },
+  {
+   "i": 11,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 6,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 2,
+   "label": "2"
+  },
+  {
+   "v": 4,
+   "label": "4"
+  },
+  {
+   "v": 6,
+   "label": "6 bn kWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "",
+   "tone": "cardinal",
+   "values": [
+    0.1798,
+    0.2819,
+    0.3701,
+    0.4573,
+    0.9214,
+    1.5553,
+    1.4666,
+    2.4392,
+    2.6515,
+    3.4075,
+    3.7455,
+    5.6634
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " bn kWh",
+  "series": 0,
+  "words": "curtailed, 1 January\nto 12 December"
+ },
+ "endWords": [
+  "+51% on the same days of 2025,",
+  "the most of every year held"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.95
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q425",
+  "mwh_1jan_12dec": {
+   "2015": 179752.462,
+   "2016": 281889.377,
+   "2017": 370075.138,
+   "2018": 457250.766,
+   "2019": 921410.167,
+   "2020": 1555327.685,
+   "2021": 1466616.036,
+   "2022": 2439201.376,
+   "2023": 2651480.437,
+   "2024": 3407477.534,
+   "2025": 3745477.443,
+   "2026": 5663404.437
+  },
+  "local_share_2026_pct": 82.411
+ },
+ "frames": 300
+}
