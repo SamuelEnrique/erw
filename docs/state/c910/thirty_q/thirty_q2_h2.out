@@ -1,0 +1,16 @@
+sd01 answered queue_mw
+sd02 refused 
+sd03 answered caiso_hub_rt
+sd04 answered premium_years
+sd05 refused 
+se01 answered ercot_hub_price
+se02 answered hub_price_year
+se03 answered spot_price_day
+se04 answered gas_storage_week
+se05 refused 
+sf01 answered flat_load_dollars_tons
+sf02 answered retail_price_states
+sf03 answered large_load_waits_stated
+sf04 answered grid_co2_rate
+sf05 refused 
+{"answered": 11, "refused": 4, "for the planner": 0, "right_refusals": 3, "usd": 0.0, "questions": 15, "reproduced": 11}

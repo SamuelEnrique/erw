@@ -4,9 +4,16 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 02:25 UTC)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 04:01 UTC)
 
 Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **The seventeenth thirty asked again: 22 of 24 as asked, 0 wrong, the other 2 refused by name as not held; 6 of 6 refusals with the right reason** (04:01 UTC 16 December, research branch at `8f0dc3b37`, no model). The nine answered as asked the first time read word for word the same.
+  - New answers: working gas over a month (Lower 48, October 2025, +354 Bcf over its five report weeks); a two-hub mean gap over a summer (North USD 1.00 above South, June to August 2025); the widest evening premium year (2022, USD 13.68, 2025 next at 13.65); the cheapest and dearest real-time month (SP15 2025, April USD 17.11, January 42.00).
+  - Mended: Texas batteries against a year before (12,618 MW at the end of October 2025, 7,187 MW added, 57%); Henry Hub's 2024 peak day leads (12 January, USD 13.20); a queue's withdrawn share "as of year-end"; data center construction over the same months; CAISO's 2022 storage requests (2, 377 MW, both withdrawn: CAISO takes requests in cluster windows); a state left out of a ranking only when its monthly prices show it cannot be among those asked (Rhode Island, November 2024 sales missing); a battery named only as who asks; "clear negative"; "running every hour"; what someone "will" do and who gives "the best warranty" refused by name.
+  - Found while mending: a period said before "between" was dropped, so one side-by-side question was answered for the latest month (session 23200); session 23193's method paragraph linked a page by a held word (session 23202, fixed).
+  - For your eye: "How much did ... change from 2021 to 2025" is answered as "the larger less the smaller: 0.23 cents (2025 the larger)", right but stiffly worded.
+  - Next: row C910-52.
 
 - **A seventeenth thirty, written then asked once: 9 of 24 as asked** (02:25 UTC 16 December, research branch at `6c8fc0642`, no model). Same six voices; none repeats an earlier question (eight drafts replaced on word overlap).
   - 1 wrong: SP15's cheapest real-time month of 2025 given the year's mean.

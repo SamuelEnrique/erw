@@ -1,0 +1,18 @@
+3,4c3,5
+<    A: In October 2026, 19,805 MW of battery storage was operating in Texas (271 battery generators EIA-860M lists), 33,221 MWh of energy, 1.68 hours at full power
+<    A: The warehouse holds no table that answers this question as it is asked. Not held: the question names 10 MW with no "or more" or "or less"; this answer reads a size as a floor or a ceiling.
+---
+>    A: On the average day of July 2025 at ERCOT's South hub, the mean real-time price was highest in the hour beginning 21:00 Central, USD 66.44 per MWh, and lowest in the hour beginning 09:00, USD 18.87, over 31 days
+>    A: In October 2026, 19,805 MW of battery storage was operating in Texas (271 battery generators EIA-860M lists), 33,221 MWh of energy, 1.68 hours at full power; a year before, at the end of October 2025, 12,618 MW was operating there (193 battery generators), so 7,187 MW was added net of retirements, 57% more
+>    A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW gives figures, not advice, and does not say which option is better; it can give the figures of each.
+6c7
+<    A: The warehouse holds no table that answers this question as it is asked. Not held: table eia930_ba_wind_solar_hourly is not in C:/Users/lossa/Documents/erw/runs/c910/in.
+---
+>    A: Of the 1,157 MW of wind projects that entered ERCOT's interconnection queue in 2020, 1.7% had withdrawn by the end of 2025; 70.8% had reached operation and 27.5% were still active or suspended, by MW; by count, 12.5% had withdrawn, 62.5% reached operation and 25.0% were still waiting, of 8 projects (Berkeley Lab's Queued Up file)
+7a9,10
+>    A: A flat 40 MW load in 2025, at day-ahead prices: CAISO at its NP15 hub USD 13.2 million and 65,450 t of CO2, over the 8,614 hours it holds (98.3% of the period's 8,760). CAISO's CO2 rate carries a caution, given below
+>    A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
+10c13
+<    A: The warehouse holds no table that answers this question as it is asked. Not held: the question names January; this answer reads a month only against the same month of another year (it otherwise reads whole calendar years, the months of one year ranked, or the latest twelve months).
+---
+>    A: US private spending on data center construction was USD 45.2 billion put in place over January to August 2026, 41.7% more than the USD 31.9 billion of January to August 2025 (USD 13.3 billion more)

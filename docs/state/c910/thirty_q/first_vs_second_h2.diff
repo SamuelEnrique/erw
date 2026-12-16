@@ -1,0 +1,25 @@
+1c1
+<    A: The warehouse holds no table that answers this question as it is asked. Not held: the queue is read as its report stands, not as of a year named.
+---
+>    A: 2 battery requests entered CAISO's interconnection queue in 2022, 377 MW requested (0.4 GW). By the end of 2025, as Berkeley Lab's data file gives it, 2 had withdrawn (377 MW), 0 reached operation (0 MW), 0 were still active (0 MW), 0 were suspended (0 MW)
+3,4c3,4
+<    A: Over 2025, the real-time price at CAISO's SP15 hub averaged USD 31.19 per MWh, against USD 32.22 day-ahead; it was below zero in 4,032 of its 35,040 15-minute intervals
+<    A: The warehouse holds no table that answers this question as it is asked. Not held: the question names no year, or more than two; this answer reads one year against the year before, or two years.
+---
+>    A: Over 2025, the real-time price at CAISO's SP15 hub averaged lowest in April 2025, USD 17.11 per MWh (the mean of its 2,880 15-minute intervals), and highest in January 2025, USD 42.00; over the period, USD 31.19
+>    A: Of the 11 whole years from 2015 to 2025, the Texas evening premium was widest in 2022, USD 13.68 per MWh; it was narrowest in 2015, USD -0.14
+6,8c6,9
+<    A: The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one hub; this answer reads one.
+<    A: Henry Hub natural gas averaged USD 2.19 per MMBtu over the 251 trading days of 2024, down 13.5% from USD 2.53 in 2023; it rose from USD 2.56 on 2024-01-02 to USD 3.40 on 2024-12-31, its highest USD 13.20 on 2024-01-12 and its lowest USD 1.21 on 2024-11-08
+<    A: The warehouse holds no table that answers this question as it is asked. Not held: the question names a month or a year, not a week; this answer reads one report week ("the first week of November 2025", or the week's date).
+---
+>    A: Over June to August 2025, ERCOT's day-ahead price at the North hub sat on average USD 1.00 per MWh above the South hub's (USD 35.40 against USD 34.40, over the 2,208 hours both hubs hold); the North hub was above in 1,216 hours and below in 984, its widest lead USD 73.58 (hour beginning 2025-07-30 19:00 Central), its widest shortfall USD 32.82 (hour beginning 2025-08-18 15:00 Central)
+>    A: In 2024, the day-ahead price at CAISO's ZP26 hub was below zero in 1,151 of all 8,784 hours; its highest hour was USD 510.67 per MWh, on 11 July 2024, its lowest USD -68.01, and its mean USD 32.09
+>    A: Henry Hub natural gas peaked over the 251 trading days of 2024 on 2024-01-12, at USD 13.20 per MMBtu; its lowest USD 1.21 on 2024-11-08; it averaged USD 2.19 per MMBtu, down 13.5% from USD 2.53 in 2023; it rose from USD 2.56 on 2024-01-02 to USD 3.40 on 2024-12-31
+>    A: Over October 2025 (the 5 report weeks dated in it, to 2025-10-31), working gas in Lower 48 storage rose from 3,551 billion cubic feet in the week of 2025-09-26 to 3,905, a net injection of 354 Bcf; in its last week alone, a net injection of 33 Bcf
+11c12
+<    A: The warehouse holds no table that answers this question as it is asked. Not held: the tables do not hold 2024 whole for every state, commercial sector (not whole for Rhode Island).
+---
+>    A: The three states with the lowest average commercial retail electricity price in 2024, in cents per kWh: North Dakota 7.19, Nebraska 8.39, Texas 8.55. The highest was Hawaii, 38.18. The US average was 12.75; Rhode Island is not ranked (a month's sales are not held)
+13a15
+>    A: The warehouse holds no table that answers this question as it is asked. Not held: the ERW answers from what was published, not forecasts.
