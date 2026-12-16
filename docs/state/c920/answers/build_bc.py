@@ -137,6 +137,13 @@ def main():
     for y in sorted(hb):
         set_("q1042", f, f"hr_max_mw_{y}", hb[y]); set_("q1042", f, f"hr_max_ts_{y}", hs.ts_utc[y])
         rows.append(row("caiso_fuel_supply_history" if y < "2025" or hs.ts_utc[y] < "2025-06-01T07" else "caiso_fuel_supply", "caiso:ISO", "batteries_mw", hs.ts_utc[y], hb[y], "the year's highest hour (MW)", y))
+    # extended for Y46's day chart: every five-minute value of 18 August 2026, California time
+    dy = read(T, usecols=["variable", "ts_utc", "value"])
+    dy = dy[(dy.variable == "batteries_mw") & dy.value.notna() & (dy.ts_utc >= "2026-08-18T07:00:00Z") & (dy.ts_utc <= "2026-08-19T06:55:00Z")].drop_duplicates("ts_utc", keep="last").sort_values("ts_utc")
+    for r_ in dy.itertuples():
+        set_("q1042", f, f"day5_{r_.ts_utc}", float(r_.value))
+        rows.append(row(T, "caiso:ISO", "batteries_mw", r_.ts_utc, float(r_.value), "18 August 2026, every five minutes (MW)", r_.ts_utc[11:16]))
+    set_("q1042", f, "day5_count", int(len(dy)))
     set_("q1042", f, "hr_years", len(hb)); set_("q1042", f, "hr_change_pct", pc(hb["2026"], hb["2025"])); set_("q1042", f, "hr_x_2019", hb["2026"] / hb["2019"])
     A["q1042"]["sentence"] = (f"California's batteries gave the grid {f['max_mw_2026']:,.0f} MW at their most in 2026 (to 13 December), at {f['max_ts_2026'][:16]} UTC, "
                               f"{f['change_pct']:.1f}% more than their most from 24 August 2025, when the table begins ({f['max_mw_2025']:,.0f} MW).")

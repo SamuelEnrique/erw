@@ -1,5 +1,5 @@
 # Chain 920, q1052: How much of Portugal's electricity came from the sun from 1 January to 21 October 2026, against the same span of 2025?
-# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:32:43Z
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:35:36Z
 # Careful: Energy-Charts' public net power from the sun and the load in Portugal, hourly means summed (MWh) over the UTC hours from 1 January to 21 October of each year from 2020.
 # energy_charts_portugal_power: Retrieved: 20261024T051350Z (UTC) by warehouse/connectors/energy_charts_portugal.py; the answers retrieved 2020 2026-10-24T05:08:12Z; 2021 2026-10-24T05:08:46Z; 2022 2026-10-24T05:09:20Z; 2023 2026-10-24T05:09:55Z; 2024 2026-10-24T05:10:29Z; 2025 2026-10-24T05:11:03Z; 2026 2026-10-24T05:11:38Z
 # energy_charts_portugal_power: Source: energy_charts:public_power_pt Energy-Charts.info (Fraunhofer ISE), API, public_power, country pt, https://api.energy-charts.info/

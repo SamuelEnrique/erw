@@ -1,5 +1,5 @@
 # Chain 920, q1049: How many acres of federal land were under oil and gas lease in the newest fiscal year held, against 2000?
-# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:32:43Z
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:35:36Z
 # Careful: In part: BLM's fiscal years 2001 to 2025 (2000 is not held), federal leases only (Indian leases are not included), acres under lease on the year's last day, summed over the states.
 # blm_oil_gas_statistics_annual: Retrieved: 20261023T225941Z (UTC) by warehouse/connectors/blm_oil_gas_stats.py; the workbook retrieved 2026-10-23T21:20:34Z; its sheets as of 2025-10-01
 # blm_oil_gas_statistics_annual: Source: blm:oil_gas_statistics U.S. Department of the Interior, Bureau of Land Management, Oil and Gas Statistics, https://www.blm.gov/programs/energy-and-minerals/oil-and-gas/oil-and-gas-statistics

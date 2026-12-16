@@ -1,5 +1,5 @@
 # Chain 920, q1054: How much of Belgium's electricity came from the wind from 1 January to 22 October 2026, against the same span of 2025?
-# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:32:43Z
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:35:36Z
 # Careful: Energy-Charts' public net power from onshore and offshore wind and the load in Belgium, hourly means summed (MWh) over the UTC hours from 1 January to 22 October of each year from 2020.
 # energy_charts_belgium_hourly: Retrieved: 20261024T041237Z (UTC) by warehouse/connectors/energy_charts_belgium.py; the years retrieved 2020 2026-10-24T03:46:18Z, 2021 2026-10-24T03:46:55Z, 2022 2026-10-24T03:47:33Z, 2023 2026-10-24T03:48:10Z, 2024 2026-10-24T03:48:47Z, 2025 2026-10-24T03:46:02Z, 2026 2026-10-24T03:49:24Z
 # energy_charts_belgium_hourly: Source: energy_charts:public_power_be Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, Belgium, https://energy-charts.info/charts/power/chart.htm?l=en&c=BE
