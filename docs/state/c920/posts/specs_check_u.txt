@@ -1,0 +1,74 @@
+ok   credits: tax years 2015 to 2023: said (2015, 2023, 9), figure (2015, 2023, 9)
+ok   credits: 2015 as route 1: said 2169448000.0, figure 2169448000.0
+ok   credits: 2016 as route 1: said 2411733000.0, figure 2411733000.0
+ok   credits: 2017 as route 1: said 2189071000.0, figure 2189071000.0
+ok   credits: 2018 as route 1: said 2396771000.0, figure 2396771000.0
+ok   credits: 2019 as route 1: said 3443881000.0, figure 3443881000.0
+ok   credits: 2020 as route 1: said 3572223000.0, figure 3572223000.0
+ok   credits: 2021 as route 1: said 5029606000.0, figure 5029606000.0
+ok   credits: 2022 as route 1: said 7983695000.0, figure 7983695000.0
+ok   credits: 2023 both as route 1: said 10115273000.0, figure 10115273000.0
+ok   credits: $10.1 billion, 2.6 and 1.5 million, $890 and $5,100: said (10.1, 2.6, 1.5, 890.0, 5100.0), figure (10.1, 2.6, 1.5, 890.0, 5100.0)
+ok   credits: $5.0 billion in 2021, $2.2 billion in 2015: said (5.0, 2.2), figure (5.0, 2.2)
+ok   credits: AK dollars a home as route 1: said 32.61397094509335, figure 32.61397094509335
+ok   credits: AL dollars a home as route 1: said 50.13443156738266, figure 50.13443156738266
+ok   credits: AR dollars a home as route 1: said 42.34761086971562, figure 42.34761086971562
+ok   credits: AZ dollars a home as route 1: said 114.83878074167833, figure 114.83878074167833
+ok   credits: CA dollars a home as route 1: said 152.15772974514195, figure 152.15772974514195
+ok   credits: CO dollars a home as route 1: said 99.5863973189561, figure 99.5863973189561
+ok   credits: CT dollars a home as route 1: said 97.27768997697746, figure 97.27768997697746
+ok   credits: DC dollars a home as route 1: said 53.96486532613624, figure 53.96486532613624
+ok   credits: DE dollars a home as route 1: said 67.38056060079825, figure 67.38056060079825
+ok   credits: FL dollars a home as route 1: said 99.49382846269614, figure 99.49382846269614
+ok   credits: GA dollars a home as route 1: said 38.61224335339587, figure 38.61224335339587
+ok   credits: HI dollars a home as route 1: said 210.2479035085393, figure 210.2479035085393
+ok   credits: IA dollars a home as route 1: said 46.14028583245181, figure 46.14028583245181
+ok   credits: ID dollars a home as route 1: said 63.27855176638388, figure 63.27855176638388
+ok   credits: IL dollars a home as route 1: said 55.50732539576811, figure 55.50732539576811
+ok   credits: IN dollars a home as route 1: said 30.259811853071003, figure 30.259811853071003
+ok   credits: KS dollars a home as route 1: said 32.83355885711575, figure 32.83355885711575
+ok   credits: KY dollars a home as route 1: said 26.104341878835484, figure 26.104341878835484
+ok   credits: LA dollars a home as route 1: said 29.642554134262962, figure 29.642554134262962
+ok   credits: MA dollars a home as route 1: said 93.49314472245537, figure 93.49314472245537
+ok   credits: MD dollars a home as route 1: said 72.88578288576336, figure 72.88578288576336
+ok   credits: ME dollars a home as route 1: said 75.6317732686219, figure 75.6317732686219
+ok   credits: MI dollars a home as route 1: said 33.790024529256655, figure 33.790024529256655
+ok   credits: MN dollars a home as route 1: said 46.468195209504415, figure 46.468195209504415
+ok   credits: MO dollars a home as route 1: said 35.19610371900737, figure 35.19610371900737
+ok   credits: MS dollars a home as route 1: said 27.499161378802466, figure 27.499161378802466
+ok   credits: MT dollars a home as route 1: said 52.100484360690615, figure 52.100484360690615
+ok   credits: NC dollars a home as route 1: said 41.604181247345856, figure 41.604181247345856
+ok   credits: ND dollars a home as route 1: said 17.118889829108568, figure 17.118889829108568
+ok   credits: NE dollars a home as route 1: said 29.467613999038758, figure 29.467613999038758
+ok   credits: NH dollars a home as route 1: said 108.94493596077005, figure 108.94493596077005
+ok   credits: NJ dollars a home as route 1: said 64.53722808771947, figure 64.53722808771947
+ok   credits: NM dollars a home as route 1: said 88.51701703373242, figure 88.51701703373242
+ok   credits: NV dollars a home as route 1: said 144.369009855865, figure 144.369009855865
+ok   credits: NY dollars a home as route 1: said 59.463162889594116, figure 59.463162889594116
+ok   credits: OH dollars a home as route 1: said 32.92023867918195, figure 32.92023867918195
+ok   credits: OK dollars a home as route 1: said 34.289149662203684, figure 34.289149662203684
+ok   credits: OR dollars a home as route 1: said 69.42296595864276, figure 69.42296595864276
+ok   credits: PA dollars a home as route 1: said 54.58822480087119, figure 54.58822480087119
+ok   credits: RI dollars a home as route 1: said 116.13308072417504, figure 116.13308072417504
+ok   credits: SC dollars a home as route 1: said 38.159106538045386, figure 38.159106538045386
+ok   credits: SD dollars a home as route 1: said 24.55776966218707, figure 24.55776966218707
+ok   credits: TN dollars a home as route 1: said 24.823769859922507, figure 24.823769859922507
+ok   credits: TX dollars a home as route 1: said 97.53237209452595, figure 97.53237209452595
+ok   credits: UT dollars a home as route 1: said 84.83310273870062, figure 84.83310273870062
+ok   credits: VA dollars a home as route 1: said 70.83976080417182, figure 70.83976080417182
+ok   credits: VT dollars a home as route 1: said 88.49490272648109, figure 88.49490272648109
+ok   credits: WA dollars a home as route 1: said 62.599524946055276, figure 62.599524946055276
+ok   credits: WI dollars a home as route 1: said 36.25955227200499, figure 36.25955227200499
+ok   credits: WV dollars a home as route 1: said 19.782209136700903, figure 19.782209136700903
+ok   credits: WY dollars a home as route 1: said 33.39473814060918, figure 33.39473814060918
+ok   credits: US dollars a home as route 1: said 71.59601893867556, figure 71.59601893867556
+ok   credits: Hawaii $210, California $152 ... North Dakota $17: said [('HI', 210), ('CA', 152), ('ND', 17)], figure [('HI', 210), ('CA', 152), ('ND', 17)]
+ok   credits: US $72 a home: said 72, figure 72
+ok   credits: New Hampshire 3.1 per 100 homes the most: said ('NH', 3.1), figure ('NH', 3.1)
+note credits: states held 51; not held []; dollars a home from $17 to $210; home improvement claims per 100 homes from 0.79 (HI) to 3.15
+note credits map: three measures proposed: (1) both credits' dollars over the state's home accounts, 2023; (2) home improvement credit claims per 100 home accounts; (3) clean energy credit claims per 100 home accounts. Drawn: (1) and (2). (1) sums what can be summed (dollars; a return may claim both credits, so claims are not summed); (2) is the credit most claimed and the one an outsider asked about (insulation, windows); (3) follows (1) closely (the sunny states lead both: Hawaii, Nevada, California)
+ok   nino: JAS 1950 to 2026, 77 seasons: said (1950, 2026, 77), figure (1950, 2026, 77)
+ok   nino: 2026 as route 1: said 2.16, figure 2.16
+ok   nino: 2026 the most, 1997 next at 1.79, 2015 1.73: said [(2026, 2.16), (1997, 1.79), (2015, 1.73)], figure [(2026, 2.16), (1997, 1.79), (2015, 1.73)]
+ok   nino: rank 1 from the top: said 1, figure 1
+note nino: lowest JAS -1.24 (2010); seasons at +0.5 or more 16, at +1.5 or more 3

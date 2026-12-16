@@ -1,0 +1,501 @@
+{
+ "id": "tcred_map",
+ "kind": "tiles",
+ "title": "Home energy tax credits claimed in each state in tax year 2023, in dollars for each home: Hawaii the most",
+ "titleLines": 3,
+ "source": "Source: IRS (Statistics of Income, Historic Table 2) and EIA (Form EIA-861M) via ERW (irs_soi_energy_credits_annual, eia_retail_sales_monthly). The residential energy credits claimed on individual returns, dollars of each tax year; for 2023 the home improvement credit and the clean energy credit together. 2023 is the newest year the IRS has published. Over the year's average home electricity accounts.",
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "in home energy tax credits\nfor each home, tax year 2023"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 210.2,
+ "tiles": [
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "col": 0,
+   "row": 7,
+   "value": 210.248,
+   "display": "$210"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "col": 0,
+   "row": 4,
+   "value": 152.158,
+   "display": "$152"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": 144.369,
+   "display": "$144"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "col": 9,
+   "row": 2,
+   "value": 116.133,
+   "display": "$116"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": 114.839,
+   "display": "$115"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "col": 10,
+   "row": 1,
+   "value": 108.945,
+   "display": "$109"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": 99.586,
+   "display": "$100"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": 99.494,
+   "display": "$99"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 97.532,
+   "display": "$98"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "col": 9,
+   "row": 3,
+   "value": 97.278,
+   "display": "$97"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "col": 10,
+   "row": 2,
+   "value": 93.493,
+   "display": "$93"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 88.517,
+   "display": "$89"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "col": 9,
+   "row": 1,
+   "value": 88.495,
+   "display": "$88"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": 84.833,
+   "display": "$85"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "col": 10,
+   "row": 0,
+   "value": 75.632,
+   "display": "$76"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "col": 8,
+   "row": 4,
+   "value": 72.886,
+   "display": "$73"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": 70.84,
+   "display": "$71"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "col": 0,
+   "row": 3,
+   "value": 69.423,
+   "display": "$69"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "col": 9,
+   "row": 4,
+   "value": 67.381,
+   "display": "$67"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "col": 8,
+   "row": 3,
+   "value": 64.537,
+   "display": "$65"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": 63.279,
+   "display": "$63"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "col": 0,
+   "row": 2,
+   "value": 62.6,
+   "display": "$63"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "col": 8,
+   "row": 2,
+   "value": 59.463,
+   "display": "$59"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": 55.507,
+   "display": "$56"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": 54.588,
+   "display": "$55"
+  },
+  {
+   "code": "DC",
+   "name": "Washington DC",
+   "col": 8,
+   "row": 5,
+   "value": 53.965,
+   "display": "$54"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": 52.1,
+   "display": "$52"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "col": 6,
+   "row": 6,
+   "value": 50.134,
+   "display": "$50"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "col": 4,
+   "row": 2,
+   "value": 46.468,
+   "display": "$46"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "col": 4,
+   "row": 3,
+   "value": 46.14,
+   "display": "$46"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 42.348,
+   "display": "$42"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "col": 6,
+   "row": 5,
+   "value": 41.604,
+   "display": "$42"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "col": 7,
+   "row": 6,
+   "value": 38.612,
+   "display": "$39"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "col": 7,
+   "row": 5,
+   "value": 38.159,
+   "display": "$38"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "col": 6,
+   "row": 2,
+   "value": 36.26,
+   "display": "$36"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 35.196,
+   "display": "$35"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 34.289,
+   "display": "$34"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": 33.79,
+   "display": "$34"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": 33.395,
+   "display": "$33"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "col": 6,
+   "row": 3,
+   "value": 32.92,
+   "display": "$33"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 32.834,
+   "display": "$33"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "col": 0,
+   "row": 0,
+   "value": 32.614,
+   "display": "$33"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "col": 5,
+   "row": 3,
+   "value": 30.26,
+   "display": "$30"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": 29.643,
+   "display": "$30"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": 29.468,
+   "display": "$29"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": 27.499,
+   "display": "$27"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": 26.104,
+   "display": "$26"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": 24.824,
+   "display": "$25"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 24.558,
+   "display": "$25"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "col": 6,
+   "row": 4,
+   "value": 19.782,
+   "display": "$20"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": 17.119,
+   "display": "$17"
+  }
+ ],
+ "missing": [],
+ "summary": {
+  "display": "$72",
+  "name": "United States"
+ },
+ "legend": {
+  "fall": "",
+  "rise": "lightest $0, darkest $210 (Hawaii)"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q377",
+  "usd_a_home_2023": {
+   "HI": 210.2479,
+   "CA": 152.1577,
+   "NV": 144.369,
+   "RI": 116.1331,
+   "AZ": 114.8388,
+   "NH": 108.9449,
+   "CO": 99.5864,
+   "FL": 99.4938,
+   "TX": 97.5324,
+   "CT": 97.2777,
+   "MA": 93.4931,
+   "NM": 88.517,
+   "VT": 88.4949,
+   "UT": 84.8331,
+   "ME": 75.6318,
+   "MD": 72.8858,
+   "VA": 70.8398,
+   "OR": 69.423,
+   "DE": 67.3806,
+   "NJ": 64.5372,
+   "ID": 63.2786,
+   "WA": 62.5995,
+   "NY": 59.4632,
+   "IL": 55.5073,
+   "PA": 54.5882,
+   "DC": 53.9649,
+   "MT": 52.1005,
+   "AL": 50.1344,
+   "MN": 46.4682,
+   "IA": 46.1403,
+   "AR": 42.3476,
+   "NC": 41.6042,
+   "GA": 38.6122,
+   "SC": 38.1591,
+   "WI": 36.2596,
+   "MO": 35.1961,
+   "OK": 34.2891,
+   "MI": 33.79,
+   "WY": 33.3947,
+   "OH": 32.9202,
+   "KS": 32.8336,
+   "AK": 32.614,
+   "IN": 30.2598,
+   "LA": 29.6426,
+   "NE": 29.4676,
+   "MS": 27.4992,
+   "KY": 26.1043,
+   "TN": 24.8238,
+   "SD": 24.5578,
+   "WV": 19.7822,
+   "ND": 17.1189
+  }
+ },
+ "frames": 300
+}
