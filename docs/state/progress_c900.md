@@ -231,6 +231,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 07:06 No row waiting on the four branches; the data lock is free; GitHub's daily run is due at 14:00 UTC.
 - 07:36 No row waiting; the data lock is free.
 - 08:06 No row waiting. Window 910 is checking C910-52 (its notes of 04:05); chain 920 works on its next part; chain 930 quiet since 20:05; chain 925 has not yet read `wip/c925-extract`. Drive C 4.1 GB free.
+- 08:19 **Landing W pushed:** `task/c900-land-27` at `d43b37447` (run 49752058946), from a fresh `erw-land3`: C920-18 (`2099b1f26`, head `fa5135c0b`; Parts S to Z's stills, films and mended specs, 249 files), V's mark, main and these notes. `held_public` nothing new; tree-walking, readers and singles: 1,134 passed, 58 skipped; scv_freeze 0; freeze 0; 0 em dashes. Before snapshot c900-before-land27 (29 pages, 0 failed). Drive C 1.8 GB free with the worktree; it is removed after the landing.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
