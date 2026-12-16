@@ -74,6 +74,20 @@ def main():
     sw = sum(st[("salt_withdrawals", f"2025-{m:02d}")] for m in range(1, 13)); aw = sum(st[("all_withdrawals", f"2025-{m:02d}")] for m in range(1, 13))
     put("q523", "salt_wd_share_pct_2025", 100 * sw / aw)
     sb = st[("salt_base_gas", "2026-07")]; put("q523", "salt_total_2026-07", st[("salt_total", "2026-07")]); put("q523", "salt_base_2026-07", sb)
+    # added after round Y27 kept q523 (16 December 2026, 10:00 UTC), written before route 1's rows for it: every whole year's
+    # withdrawals, salt and all, 1994 (the first year held) to 2025, and salt's share of working gas at each month end of 2025
+    for y in range(1994, 2026):
+        ms = [f"{y}-{m:02d}" for m in range(1, 13)]
+        assert all(("salt_withdrawals", m) in st and ("all_withdrawals", m) in st for m in ms), y
+        sy = sum(st[("salt_withdrawals", m)] for m in ms); ay = sum(st[("all_withdrawals", m)] for m in ms)
+        put("q523", f"salt_wd_{y}", sy); put("q523", f"all_wd_{y}", ay); put("q523", f"salt_wd_share_pct_{y}", 100 * sy / ay)
+    sh25 = []
+    for m in [f"2025-{k:02d}" for k in range(1, 13)]:
+        put("q523", f"salt_wg_{m}", st[("salt_working_gas", m)]); put("q523", f"all_wg_{m}", st[("all_working_gas", m)])
+        sh25.append(100 * st[("salt_working_gas", m)] / st[("all_working_gas", m)]); put("q523", f"salt_wg_share_pct_{m}", sh25[-1])
+    mx = max(st[("salt_working_gas", f"2025-{k:02d}")] for k in range(1, 13))
+    put("q523", "salt_wg_max_2025", mx); put("q523", "salt_wd_over_max_2025", sw / mx)
+    put("q523", "salt_wg_share_min_2025", min(sh25)); put("q523", "salt_wg_share_max_2025", max(sh25)); put("q523", "salt_wg_share_mean_2025", sum(sh25) / 12)
 
     # q524: the EU's gas use (EU27_2020, inland consumption observed, MWh): January 2026 against July 2025, and the winter's three
     # months (December 2025 to February 2026) against the summer's (June to August 2025)
@@ -179,6 +193,16 @@ def main():
         put("q531", f"lcoe_median_{y}", statistics.median(lc[y])); put("q531", f"lcoe_n_{y}", float(len(lc[y])))
         if pp[y]:
             put("q531", f"ppa_median_{y}", statistics.median(pp[y])); put("q531", f"ppa_n_{y}", float(len(pp[y])))
+    # added after round Y27 kept q531 (16 December 2026, 10:00 UTC), written before route 1's rows for it: the median for every
+    # year projects began, 2010 (the first with ten projects) to 2024
+    la = collections.defaultdict(list)
+    for r in rows("lbnl_solar_projects"):
+        if r["technology"] == "PV" and r["lcoe_no_credits_2024_usd_mwh"] != "" and r["cod_year"][:4].isdigit() and 2010 <= int(r["cod_year"][:4]) <= 2024:
+            la[r["cod_year"][:4]].append(float(r["lcoe_no_credits_2024_usd_mwh"]))
+    assert sorted(la) == [str(y) for y in range(2010, 2025)]
+    for y in sorted(la):
+        put("q531", f"lcoe_median_{y}", statistics.median(la[y])); put("q531", f"lcoe_n_{y}", float(len(la[y])))
+    put("q531", "lcoe_low_year", float(min(la, key=lambda y: statistics.median(la[y]))))
 
     # q532: refused in part: EIA-860's owner file lists only generators owned jointly or by others than the operator. Held: those
     # generators, their owners' rows and the MW the rows give
