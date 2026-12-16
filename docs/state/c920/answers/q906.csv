@@ -1,5 +1,5 @@
 # Chain 920, q906: How far below what it could give did Texas's wind run in the first half of December 2026, against October and November?
-# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:30:55Z
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:32:43Z
 # Careful: The ERW's estimate from ERCOT's figures: each hour's output below the High Sustained Limit the resources reported, summed over the days held, as a share of the limit's energy; not curtailment (it includes ramping and every other reason). History from September 2026.
 # ercot_wind_solar_hsl_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # ercot_wind_solar_hsl_daily: Retrieved: 20261216T083219Z (UTC) by warehouse/connectors/curtailment.py

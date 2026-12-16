@@ -1,5 +1,5 @@
 # Chain 920, q905: On how many days of 2026 did California's batteries meet more than a fifth of the evening peak, and since when?
-# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:30:55Z
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:32:43Z
 # Careful: CAISO's batteries' share of the evening peak (the ERW's caiso_reliability_daily, from CAISO's own battery output), each day held from 24 August 2025 to 13 December 2026; a day counts when the share is above 20%.
 # caiso_reliability_daily: Retrieved: 20261216T185151Z (UTC) by warehouse/derived/caiso_reliability.py
 # caiso_reliability_daily: Source: erw:caiso_reliability ERW derived table, California reliability method (docs/methods/california_reliability.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/california_reliability.md

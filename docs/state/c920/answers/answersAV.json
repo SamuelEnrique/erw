@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T20:30:55Z",
+ "built": "2026-12-16T20:32:43Z",
  "tables": {
   "caiso_wind_solar_forecast": [
    "# Retrieved: 20261216T184453Z (UTC) by warehouse/connectors/caiso_wind_solar_forecast.py",
@@ -697,7 +697,7 @@
    "id": "q914",
    "question": "Where in the country did diesel at the pump get dearer or cheaper the most in the year to early December 2026?",
    "status": "answered",
-   "sentence": "Diesel at the pump cost $5.01 a gallon across the US in the week of 14 December 2026, $1.41 more than a year before ($3.61); it rose everywhere EIA prices it, most in California, by $1.74 to $6.52, and least in the Midwest (PADD 2), by $1.26.",
+   "sentence": "Diesel at the pump cost $5.01 a gallon across the US in the week of 14 December 2026, $1.41 more than a year before ($3.61); it rose in every fuel region, most in California, by $1.74 to $6.52, and least in the Midwest (PADD 2), by $1.26.",
    "figures": {
     "last_week": "2026-12-14",
     "year_before_week": "2025-12-15",
@@ -744,7 +744,7 @@
    "tables": [
     "eia_regional_retail_fuel_prices"
    ],
-   "careful": "EIA's weekly retail price of on-highway diesel (USD a gallon, all types, including taxes) for the US, its fuel regions (PADDs) and the states and cities EIA prices, the week of 14 December 2026 against the week of 15 December 2025.",
+   "careful": "EIA's weekly retail price of on-highway diesel (USD a gallon, all types, including taxes) for the US, its fuel regions (PADDs) and California, the places held for both the week of 14 December 2026 and the week of 15 December 2025.",
    "note": ""
   },
   {

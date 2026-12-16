@@ -1,5 +1,5 @@
 # Chain 920, q915: Are the funds that trade crude oil futures betting on a higher or a lower price going into 2027, against a year before and every December held?
-# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:30:55Z
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:32:43Z
 # Careful: The CFTC's Commitments of Traders for NYMEX light sweet crude oil (WTI, code 067651): managed money's long, short and net positions (contracts), the latest week held against the same week a year before and the first report of each December from 2015.
 # cftc_cot_positions: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
 # cftc_cot_positions: Retrieved: 20261205T152838Z (UTC) by warehouse/connectors/cftc_cot.py

@@ -1,5 +1,5 @@
 # Chain 920, q902: What share of California's power came from gas, and what share from imports, in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:30:55Z
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:32:43Z
 # Careful: CAISO's supply by fuel (Today's Outlook, hourly MW as MWh), the Pacific hours of 1 to 15 December held in both years; a share of the sum of its supply columns other than batteries, which charge as well as discharge and are given apart.
 # caiso_fuel_supply: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # caiso_fuel_supply: Retrieved: 20261216T081016Z (UTC) by warehouse/connectors/caiso_fuel_supply.py

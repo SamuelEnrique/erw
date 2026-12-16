@@ -424,8 +424,8 @@ def main():
     rows = []
     f = answer("q914", "Where in the country did diesel at the pump get dearer or cheaper the most in the year to early December 2026?",
                "", [], rows, [T],
-               "EIA's weekly retail price of on-highway diesel (USD a gallon, all types, including taxes) for the US, its fuel regions (PADDs) and the "
-               "states and cities EIA prices, the week of 14 December 2026 against the week of 15 December 2025.")
+               "EIA's weekly retail price of on-highway diesel (USD a gallon, all types, including taxes) for the US, its fuel regions (PADDs) and "
+               "California, the places held for both the week of 14 December 2026 and the week of 15 December 2025.")
     set_("q914", f, "last_week", last); set_("q914", f, "year_before_week", prev)
     for e in es:
         set_("q914", f, f"{nm[e]}_now", float(V[(e, last)])); set_("q914", f, f"{nm[e]}_before", float(V[(e, prev)])); set_("q914", f, f"{nm[e]}_change_usd", float(V[(e, last)] - V[(e, prev)]))
@@ -435,9 +435,9 @@ def main():
     set_("q914", f, "top_rise", nm[max(es, key=lambda e: (V[(e, last)] - V[(e, prev)], e))]); set_("q914", f, "top_fall", nm[min(es, key=lambda e: (V[(e, last)] - V[(e, prev)], e))])
     set_("q914", f, "dearest_now", nm[max(es, key=lambda e: (V[(e, last)], e))]); set_("q914", f, "cheapest_now", nm[min(es, key=lambda e: (V[(e, last)], e))])
     A["q914"]["sentence"] = (f"Diesel at the pump cost ${f['U.S._now']:.2f} a gallon across the US in the week of 14 December 2026, ${f['U.S._change_usd']:.2f} more "
-                             f"than a year before (${f['U.S._before']:.2f}); it rose everywhere EIA prices it, most in California, by "
+                             f"than a year before (${f['U.S._before']:.2f}); it rose in every fuel region, most in California, by "
                              f"${f['CALIFORNIA_change_usd']:.2f} to ${f['CALIFORNIA_now']:.2f}, and least in the Midwest (PADD 2), by ${f['PADD 2_change_usd']:.2f}.")
-    assert all(f[f"{nm[e]}_change_usd"] > 0 for e in es) and f["top_rise"] == "CALIFORNIA" and f["top_fall"] == "PADD 2"
+    assert len(es) == 11 and all(f[f"{nm[e]}_change_usd"] > 0 for e in es) and f["top_rise"] == "CALIFORNIA" and f["top_fall"] == "PADD 2"
 
     # ---------------- q915
     T = "cftc_cot_positions"

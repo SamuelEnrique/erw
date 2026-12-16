@@ -1,5 +1,5 @@
 # Chain 920, q908: For how many hours did power sell below zero at SPP's and California's main price points in the first half of December 2026, against the same days of 2025?
-# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:30:55Z
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:32:43Z
 # Careful: Day-ahead prices (wholesale, USD a MWh) at CAISO's seven price points and SPP's two hubs, the hours below zero, 1 to 15 December of each year (Pacific hours for CAISO, Central for SPP), over the hours held in both.
 # price_congestion_hourly: Retrieved: 20261216T025746Z (UTC) by warehouse/connectors/grid_congestion.py
 # price_congestion_hourly: Source: spp:DA-LMP-SL Day-Ahead LMP by Settlement Location, https://portal.spp.org/pages/da-lmp-by-location; caiso:PRC_LMP OASIS Locational Marginal Prices, day-ahead market (DAM), https://oasis.caiso.com/mrioasis/logon.do
