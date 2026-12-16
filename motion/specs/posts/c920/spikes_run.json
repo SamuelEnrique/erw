@@ -1,0 +1,187 @@
+{
+ "id": "spikes_run",
+ "kind": "run",
+ "title": "Extra price of Texas's evening power over the average hour, January to mid-December",
+ "titleLines": 2,
+ "source": "Source: ERCOT real-time settlement point prices, hub average, via ERW (ercot_peak_premium_annual, peak premium method). 4 to 9 pm (local) against all hours, 1 January to 14 December of each year. Mean and median of the 15-minute prices.",
+ "x": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2015"
+  },
+  {
+   "i": 2,
+   "label": "2017"
+  },
+  {
+   "i": 4,
+   "label": "2019"
+  },
+  {
+   "i": 6,
+   "label": "2021"
+  },
+  {
+   "i": 8,
+   "label": "2023"
+  },
+  {
+   "i": 10,
+   "label": "2025"
+  },
+  {
+   "i": 11,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 90,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 20,
+   "label": "$20"
+  },
+  {
+   "v": 40,
+   "label": "$40"
+  },
+  {
+   "v": 60,
+   "label": "$60"
+  },
+  {
+   "v": 80,
+   "label": "$80 per MWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "by the mean",
+   "tone": "cardinal",
+   "values": [
+    5.27,
+    6.0,
+    5.98,
+    10.71,
+    19.7,
+    9.73,
+    14.5,
+    34.33,
+    82.69,
+    24.9,
+    16.09,
+    13.36
+   ],
+   "nameI": 7
+  },
+  {
+   "name": "by the median hour",
+   "tone": "ink",
+   "values": [
+    3.6,
+    3.59,
+    3.67,
+    6.75,
+    4.2,
+    2.84,
+    7.88,
+    15.33,
+    7.05,
+    7.75,
+    11.82,
+    8.95
+   ],
+   "nameI": 4
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "evening extra,\nby the mean"
+ },
+ "holdI": 8,
+ "notes": [
+  {
+   "i": 8,
+   "text": [
+    "2023: spikes"
+   ],
+   "dx": 0,
+   "dy": -24,
+   "anchor": "center",
+   "tone": "cardinal",
+   "series": 0
+  }
+ ],
+ "endWords": [
+  "2026: mean $13.36,",
+  "median $8.95"
+ ],
+ "endAt": {
+  "px": 0.98,
+  "py": 0.7
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q807",
+  "mean_extra": {
+   "2015": 5.27195,
+   "2016": 5.999829000000002,
+   "2017": 5.979167,
+   "2018": 10.709861,
+   "2019": 19.698535,
+   "2020": 9.733654999999999,
+   "2021": 14.50048799999999,
+   "2022": 34.328475000000005,
+   "2023": 82.68867499999999,
+   "2024": 24.903197999999996,
+   "2025": 16.087717999999995,
+   "2026": 13.357293000000002
+  },
+  "median_extra": {
+   "2015": 3.599999999999998,
+   "2016": 3.585000000000001,
+   "2017": 3.674999999999997,
+   "2018": 6.75,
+   "2019": 4.204999999999998,
+   "2020": 2.84,
+   "2021": 7.8799999999999955,
+   "2022": 15.330000000000005,
+   "2023": 7.055,
+   "2024": 7.75,
+   "2025": 11.815000000000001,
+   "2026": 8.945
+  }
+ }
+}

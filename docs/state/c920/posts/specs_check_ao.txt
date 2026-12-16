@@ -1,0 +1,71 @@
+ok   ties: Elliott's top pair held 2018 to 2025, eight years: said (2018, 2025, 8), figure (2018, 2025, 8)
+ok   ties: MISO to TVA 2018 as route 1: said 223220.0, figure 223220.0
+ok   ties: MISO to TVA 2019 as route 1: said 481206.5, figure 481206.5
+ok   ties: MISO to TVA 2020 as route 1: said 306676.0, figure 306676.0
+ok   ties: MISO to TVA 2021 as route 1: said 362083.0, figure 362083.0
+ok   ties: MISO to TVA 2022 as route 1: said 919181.0, figure 919181.0
+ok   ties: MISO to TVA 2023 as route 1: said 575015.0, figure 575015.0
+ok   ties: MISO to TVA 2024 as route 1: said 519032.00000000006, figure 519032.0
+ok   ties: MISO to TVA 2025 as route 1: said 554885.5, figure 554885.5
+ok   ties: rank 1 pair as route 1: said 'MISO-TVA', figure 'MISO-TVA'
+ok   ties: rank 1 MWh as route 1: said 919181.0, figure 919181.0
+ok   ties: rank 1 other years' mean as route 1: said 431731.14285714284, figure 431731.14285714284
+ok   ties: rank 2 pair as route 1: said 'AZPS-SRP', figure 'AZPS-SRP'
+ok   ties: rank 2 MWh as route 1: said 813506.5, figure 813506.5
+ok   ties: rank 2 other years' mean as route 1: said 722831.4285714285, figure 722831.4285714285
+ok   ties: rank 3 pair as route 1: said 'BPAT-PSEI', figure 'BPAT-PSEI'
+ok   ties: rank 3 MWh as route 1: said 732665.0, figure 732665.0
+ok   ties: rank 3 other years' mean as route 1: said 609643.7857142857, figure 609643.7857142857
+ok   ties: rank 4 pair as route 1: said 'MISO-PJM', figure 'MISO-PJM'
+ok   ties: rank 4 MWh as route 1: said 590937.5, figure 590937.5
+ok   ties: rank 4 other years' mean as route 1: said 819860.6428571428, figure 819860.6428571428
+ok   ties: rank 5 pair as route 1: said 'BPAT-PGE', figure 'BPAT-PGE'
+ok   ties: rank 5 MWh as route 1: said 542104.5, figure 542104.5
+ok   ties: rank 5 other years' mean as route 1: said 468259.0, figure 468259.0
+ok   ties: said: 0.92 million in 2022, the most of the eight years; the others 0.22 to 0.58, a mean of 0.43; 60% above the next: said (0.92, 2022, 0.22, 0.58, 0.43, 60), figure (0.92, 2022, 0.22, 0.58, 0.43, 60)
+ok   ties: said: the top pair is MISO-TVA, and of the five only MISO-PJM carried less than its usual: said ('MISO-TVA', ['MISO-PJM']), figure ('MISO-TVA', ['MISO-PJM'])
+ok   ties: the Uri check holds (2023 within 15% of 2021): why the post drops Uri: said (2.92, 2.57, True), figure (2.92, 2.57, True)
+ok   crosscheck: the eight areas, 2023 to 2025: said (['CISO', 'ERCO', 'ISNE', 'MISO', 'NYIS', 'PJM', 'SWPP', 'US48'], [2023, 2024, 2025]), figure (['CISO', 'ERCO', 'ISNE', 'MISO', 'NYIS', 'PJM', 'SWPP', 'US48'], [2023, 2024, 2025])
+ok   crosscheck: CISO 2023 as route 1: said -9.179, figure -9.179
+ok   crosscheck: CISO 2024 as route 1: said -8.347, figure -8.347
+ok   crosscheck: CISO 2025 as route 1: said -8.718, figure -8.718
+ok   crosscheck: ERCO 2023 as route 1: said -7.53, figure -7.53
+ok   crosscheck: ERCO 2024 as route 1: said -7.619, figure -7.619
+ok   crosscheck: ERCO 2025 as route 1: said -10.453, figure -10.453
+ok   crosscheck: ISNE 2023 as route 1: said -6.508, figure -6.508
+ok   crosscheck: ISNE 2024 as route 1: said -5.521, figure -5.521
+ok   crosscheck: ISNE 2025 as route 1: said -4.914, figure -4.914
+ok   crosscheck: MISO 2023 as route 1: said -6.295, figure -6.295
+ok   crosscheck: MISO 2024 as route 1: said -5.522, figure -5.522
+ok   crosscheck: MISO 2025 as route 1: said -6.681, figure -6.681
+ok   crosscheck: NYIS 2023 as route 1: said -4.529, figure -4.529
+ok   crosscheck: NYIS 2024 as route 1: said -3.096, figure -3.096
+ok   crosscheck: NYIS 2025 as route 1: said -3.093, figure -3.093
+ok   crosscheck: PJM 2023 as route 1: said 0.064, figure 0.064
+ok   crosscheck: PJM 2024 as route 1: said -0.797, figure -0.797
+ok   crosscheck: PJM 2025 as route 1: said -0.481, figure -0.481
+ok   crosscheck: SWPP 2023 as route 1: said 3.038, figure 3.038
+ok   crosscheck: SWPP 2024 as route 1: said 2.623, figure 2.623
+ok   crosscheck: SWPP 2025 as route 1: said 3.054, figure 3.054
+ok   crosscheck: US48 2023 as route 1: said -4.271, figure -4.271
+ok   crosscheck: US48 2024 as route 1: said -4.38, figure -4.38
+ok   crosscheck: US48 2025 as route 1: said -4.764, figure -4.764
+ok   crosscheck: said: ERCOT the furthest below in 2025, 10.5%; California 8.7%; the lower 48 4.8%; SPP the one above, 3.1%: said ('ERCO', 10.5, 8.7, 4.8, ['SWPP'], 3.1), figure ('ERCO', 10.5, 8.7, 4.8, ['SWPP'], 3.1)
+ok   crosscheck: said: ERCOT 7.5% and 7.6% below in 2023 and 2024: said (7.5, 7.6), figure (7.5, 7.6)
+ok   reactor: Waterford 3 held 2020 to 2026: said (2020, 2026), figure (2020, 2026)
+ok   reactor: Waterford 3 days at 100% 2020 as route 1: said 282, figure 282
+ok   reactor: Waterford 3 days at 100% 2021 as route 1: said 330, figure 330
+ok   reactor: Waterford 3 days at 100% 2022 as route 1: said 273, figure 273
+ok   reactor: Waterford 3 days at 100% 2023 as route 1: said 276, figure 276
+ok   reactor: Waterford 3 days at 100% 2024 as route 1: said 36, figure 36
+ok   reactor: Waterford 3 days at 100% 2025 as route 1: said 0, figure 0
+ok   reactor: Waterford 3 days at 100% 2026 as route 1: said 0, figure 0
+ok   reactor: 95 reactors in 2025's count, as route 1: said 95, figure 95
+ok   reactor: 2025 rank 1 as route 1: said ('Waterford 3', 365), figure ('Waterford 3', 365)
+ok   reactor: 2025 rank 2 as route 1: said ('Clinton', 198), figure ('Clinton', 198)
+ok   reactor: 2025 rank 3 as route 1: said ('Sequoyah 2', 191), figure ('Sequoyah 2', 191)
+ok   reactor: 2025 rank 4 as route 1: said ('Susquehanna 2', 185), figure ('Susquehanna 2', 185)
+ok   reactor: 2025 rank 5 as route 1: said ('Beaver Valley 2', 157), figure ('Beaver Valley 2', 157)
+ok   reactor: said: Waterford 3 below full power on all 365 days of 2025; Clinton next, 198; the median reactor 47: said ('Waterford 3', 365, 'Clinton', 198, 47), figure ('Waterford 3', 365, 'Clinton', 198, 47)
+ok   reactor: said: no day at full power since 16 March 2024; 282, 330, 273, 276, 36, 0, 0 days at full power: said ('2024-03-16', [282, 330, 273, 276, 36, 0, 0]), figure ('2024-03-16', [282, 330, 273, 276, 36, 0, 0])
+ok   reactor: said: a median 94% on the days it ran in 2025 and 2026; the one reactor in 2025 with a running median below 100%: said (94.0, 1), figure (94.0, 1)

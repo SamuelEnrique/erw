@@ -1,0 +1,16 @@
+# Chain 920, q809: How far off is the central plains grid's own forecast of demand in its coldest hours, against its mildest?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:36:09Z
+# Careful: In part: the table holds no temperature. SPP's mid-term load forecast made the morning before (the file published at 09:00 Central, horizons 15 to 38 hours) against its actual load, the mean absolute error in percent: in each winter (December to February, Central) all hours and its 50 hours of highest load, against all hours of April, May and October.
+# spp_mtlf_hourly: Retrieved: 20261216T032053Z (UTC) by warehouse/connectors/spp_mtlf.py; 1 requests of 120
+# spp_mtlf_hourly: Source: spp:MTLF-VS-ACTUAL Southwest Power Pool (SPP), Marketplace portal, Mid-Term Load Forecast vs Actual, https://portal.spp.org/pages/mtlf-vs-actual
+# spp_mtlf_hourly: File holds 1081474 rows, 2013-06-28T14:00:00Z to 2026-12-22T14:00:00Z. This run wrote 4796 rows: 436 new, 4360 replacing earlier rows with the same (entity, variable, ts_utc, vintage); 1076678 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+spp_mtlf_hourly,spp:SPP,mape_pct_winter_all_hours,2023-12-01T00:00:00Z,1.9150028690709653,winter_all,2023/2024
+spp_mtlf_hourly,spp:SPP,mape_pct_winter_top50_hours,2023-12-01T00:00:00Z,1.9033176780944148,winter_top50,2023/2024
+spp_mtlf_hourly,spp:SPP,mape_pct_winter_all_hours,2024-12-01T00:00:00Z,1.8541970531970513,winter_all,2024/2025
+spp_mtlf_hourly,spp:SPP,mape_pct_winter_top50_hours,2024-12-01T00:00:00Z,1.9832660454328486,winter_top50,2024/2025
+spp_mtlf_hourly,spp:SPP,mape_pct_winter_all_hours,2025-12-01T00:00:00Z,1.793685181764739,winter_all,2025/2026
+spp_mtlf_hourly,spp:SPP,mape_pct_winter_top50_hours,2025-12-01T00:00:00Z,2.64223281460821,winter_top50,2025/2026
+spp_mtlf_hourly,spp:SPP,mape_pct_apr_may_oct,2024-04-01T00:00:00Z,1.4256943126502477,mild,2024
+spp_mtlf_hourly,spp:SPP,mape_pct_apr_may_oct,2025-04-01T00:00:00Z,1.2637711327743555,mild,2025
+spp_mtlf_hourly,spp:SPP,mape_pct_apr_may_oct,2026-04-01T00:00:00Z,1.3664487604279068,mild,2026

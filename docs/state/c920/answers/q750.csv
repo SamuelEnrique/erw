@@ -1,0 +1,24 @@
+# Chain 920, q750: How far off was the forecast temperature a day ahead on the coldest days held, against ordinary days?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: Answered in part: the forecast table begins on 26 November 2026 and the measured hours end on 7 December 2026. The days compared are the whole UTC days of 27 November to 6 December; a station's 'coldest days' are its three coldest of them by measured mean, set against its other days; a day counts with at least 20 measured hours and 20 forecast hours. The error is the absolute difference between the day-ahead forecast (lead 1 day) and the measured temperature, F, each hour.
+# weather_forecast_issued_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# weather_forecast_issued_hourly: Source: nws:forecast_hourly National Weather Service API, https://api.weather.gov/points/<lat,lon> then its forecastHourly (units=si)
+# weather_forecast_issued_hourly: Retrieved: 20261214T151247Z (UTC) by warehouse/connectors/weather_nws.py
+# noaa_station_weather_hourly: Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py
+# noaa_station_weather_hourly: Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_station_weather_hourly: Source: noaa:lcd_v2 NOAA National Centers for Environmental Information, Local Climatological Data version 2, https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+table,entity,variable,ts_utc,value,role,label
+weather_forecast_issued_hourly,BOS,mae_f_coldest_3_days,2026-11-27T00:00:00Z,1.78,cold,BOS
+weather_forecast_issued_hourly,BOS,mae_f_other_days,2026-11-27T00:00:00Z,1.9377108433734938,other,BOS
+weather_forecast_issued_hourly,DFW,mae_f_coldest_3_days,2026-11-27T00:00:00Z,2.1498591549295782,cold,DFW
+weather_forecast_issued_hourly,DFW,mae_f_other_days,2026-11-27T00:00:00Z,2.4728571428571424,other,DFW
+weather_forecast_issued_hourly,IND,mae_f_coldest_3_days,2026-11-27T00:00:00Z,1.5849999999999997,cold,IND
+weather_forecast_issued_hourly,IND,mae_f_other_days,2026-11-27T00:00:00Z,1.9843373493975902,other,IND
+weather_forecast_issued_hourly,LAX,mae_f_coldest_3_days,2026-11-27T00:00:00Z,2.1449999999999996,cold,LAX
+weather_forecast_issued_hourly,LAX,mae_f_other_days,2026-11-27T00:00:00Z,2.2451497005988017,other,LAX
+weather_forecast_issued_hourly,LGA,mae_f_coldest_3_days,2026-11-27T00:00:00Z,1.310000000000001,cold,LGA
+weather_forecast_issued_hourly,LGA,mae_f_other_days,2026-11-27T00:00:00Z,2.2157142857142857,other,LGA
+weather_forecast_issued_hourly,OKC,mae_f_coldest_3_days,2026-11-27T00:00:00Z,2.332394366197183,cold,OKC
+weather_forecast_issued_hourly,OKC,mae_f_other_days,2026-11-27T00:00:00Z,2.4137349397590357,other,OKC
+weather_forecast_issued_hourly,PHL,mae_f_coldest_3_days,2026-11-27T00:00:00Z,2.1075,cold,PHL
+weather_forecast_issued_hourly,PHL,mae_f_other_days,2026-11-27T00:00:00Z,2.31,other,PHL

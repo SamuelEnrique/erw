@@ -1,0 +1,31 @@
+# Chain 920, q768: For which grids do EIA's hourly figures, added up over a year, differ most from their annual totals?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
+# Careful: Answered in part: the cross-check holds the seven ISOs and the lower 48 for 2023 to 2025. The gap: EIA-930's hourly net generation summed over the year less EIA-923's annual net generation of the plants coded to the grid, as a percent of EIA-923's; the ISOs compared (US48 given beside).
+# eia_annual_crosscheck_ba: Source: erw:eia_annual_crosscheck_ba ERW cross-check of EIA's hourly and annual generation by balancing authority, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/eia_annual_crosscheck.md
+# eia_annual_crosscheck_ba: Retrieved: 20261019T230042Z (UTC) by warehouse/derived/eia_annual_crosscheck.py
+# eia_annual_crosscheck_ba: File holds 144 rows, 2023-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 144 rows: 144 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia_annual_crosscheck_ba,eia930:CISO,gap_pct,2023-01-01T00:00:00Z,-9.179,gap,2023
+eia_annual_crosscheck_ba,eia930:CISO,gap_pct,2024-01-01T00:00:00Z,-8.347,gap,2024
+eia_annual_crosscheck_ba,eia930:CISO,gap_pct,2025-01-01T00:00:00Z,-8.718,gap,2025
+eia_annual_crosscheck_ba,eia930:ERCO,gap_pct,2023-01-01T00:00:00Z,-7.53,gap,2023
+eia_annual_crosscheck_ba,eia930:ERCO,gap_pct,2024-01-01T00:00:00Z,-7.619,gap,2024
+eia_annual_crosscheck_ba,eia930:ERCO,gap_pct,2025-01-01T00:00:00Z,-10.453,gap,2025
+eia_annual_crosscheck_ba,eia930:ISNE,gap_pct,2023-01-01T00:00:00Z,-6.508,gap,2023
+eia_annual_crosscheck_ba,eia930:ISNE,gap_pct,2024-01-01T00:00:00Z,-5.521,gap,2024
+eia_annual_crosscheck_ba,eia930:ISNE,gap_pct,2025-01-01T00:00:00Z,-4.914,gap,2025
+eia_annual_crosscheck_ba,eia930:MISO,gap_pct,2023-01-01T00:00:00Z,-6.295,gap,2023
+eia_annual_crosscheck_ba,eia930:MISO,gap_pct,2024-01-01T00:00:00Z,-5.522,gap,2024
+eia_annual_crosscheck_ba,eia930:MISO,gap_pct,2025-01-01T00:00:00Z,-6.681,gap,2025
+eia_annual_crosscheck_ba,eia930:NYIS,gap_pct,2023-01-01T00:00:00Z,-4.529,gap,2023
+eia_annual_crosscheck_ba,eia930:NYIS,gap_pct,2024-01-01T00:00:00Z,-3.096,gap,2024
+eia_annual_crosscheck_ba,eia930:NYIS,gap_pct,2025-01-01T00:00:00Z,-3.093,gap,2025
+eia_annual_crosscheck_ba,eia930:PJM,gap_pct,2023-01-01T00:00:00Z,0.064,gap,2023
+eia_annual_crosscheck_ba,eia930:PJM,gap_pct,2024-01-01T00:00:00Z,-0.797,gap,2024
+eia_annual_crosscheck_ba,eia930:PJM,gap_pct,2025-01-01T00:00:00Z,-0.481,gap,2025
+eia_annual_crosscheck_ba,eia930:SWPP,gap_pct,2023-01-01T00:00:00Z,3.038,gap,2023
+eia_annual_crosscheck_ba,eia930:SWPP,gap_pct,2024-01-01T00:00:00Z,2.623,gap,2024
+eia_annual_crosscheck_ba,eia930:SWPP,gap_pct,2025-01-01T00:00:00Z,3.054,gap,2025
+eia_annual_crosscheck_ba,eia930:US48,gap_pct,2023-01-01T00:00:00Z,-4.271,gap,2023
+eia_annual_crosscheck_ba,eia930:US48,gap_pct,2024-01-01T00:00:00Z,-4.38,gap,2024
+eia_annual_crosscheck_ba,eia930:US48,gap_pct,2025-01-01T00:00:00Z,-4.764,gap,2025

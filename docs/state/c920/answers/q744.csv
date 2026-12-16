@@ -1,0 +1,62 @@
+# Chain 920, q744: So far this December, which grid has taken power from its neighbours in the largest share of its hours?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: Eastern days 1 to 13 December 2026 (312 hours; the table ends early on 14 December). An hour counts for a grid when every pair it reported in the window is present; grids with at least 90% of the hours held. Importing: the sum of its own reports below zero.
+# eia930_ba_interchange_hourly_2026: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_interchange_hourly_2026: Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_ba_interchange_hourly_2026: File holds 2428530 rows, 2026-01-01T00:00:00Z to 2026-12-14T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_ba_interchange_hourly_2026,AECI,share_of_hours_importing_pct,2026-12-01T05:00:00Z,3.8461538461538463,share,AECI
+eia930_ba_interchange_hourly_2026,AVA,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,AVA
+eia930_ba_interchange_hourly_2026,AVRN,share_of_hours_importing_pct,2026-12-01T05:00:00Z,0.0,share,AVRN
+eia930_ba_interchange_hourly_2026,AZPS,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,AZPS
+eia930_ba_interchange_hourly_2026,BANC,share_of_hours_importing_pct,2026-12-01T05:00:00Z,98.71794871794873,share,BANC
+eia930_ba_interchange_hourly_2026,BHBA,share_of_hours_importing_pct,2026-12-01T05:00:00Z,91.02564102564102,share,BHBA
+eia930_ba_interchange_hourly_2026,BPAT,share_of_hours_importing_pct,2026-12-01T05:00:00Z,4.166666666666666,share,BPAT
+eia930_ba_interchange_hourly_2026,CHPD,share_of_hours_importing_pct,2026-12-01T05:00:00Z,1.6025641025641024,share,CHPD
+eia930_ba_interchange_hourly_2026,CISO,share_of_hours_importing_pct,2026-12-01T05:00:00Z,99.35691318327974,share,CISO
+eia930_ba_interchange_hourly_2026,CPLE,share_of_hours_importing_pct,2026-12-01T05:00:00Z,55.44871794871795,share,CPLE
+eia930_ba_interchange_hourly_2026,CPLW,share_of_hours_importing_pct,2026-12-01T05:00:00Z,43.91025641025641,share,CPLW
+eia930_ba_interchange_hourly_2026,DEAA,share_of_hours_importing_pct,2026-12-01T05:00:00Z,23.076923076923077,share,DEAA
+eia930_ba_interchange_hourly_2026,DOPD,share_of_hours_importing_pct,2026-12-01T05:00:00Z,40.06410256410257,share,DOPD
+eia930_ba_interchange_hourly_2026,DUK,share_of_hours_importing_pct,2026-12-01T05:00:00Z,7.371794871794872,share,DUK
+eia930_ba_interchange_hourly_2026,EPE,share_of_hours_importing_pct,2026-12-01T05:00:00Z,94.55128205128204,share,EPE
+eia930_ba_interchange_hourly_2026,ERCO,share_of_hours_importing_pct,2026-12-01T05:00:00Z,57.05128205128205,share,ERCO
+eia930_ba_interchange_hourly_2026,FMPP,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,FMPP
+eia930_ba_interchange_hourly_2026,FPC,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,FPC
+eia930_ba_interchange_hourly_2026,FPL,share_of_hours_importing_pct,2026-12-01T05:00:00Z,3.5256410256410255,share,FPL
+eia930_ba_interchange_hourly_2026,GCPD,share_of_hours_importing_pct,2026-12-01T05:00:00Z,23.397435897435898,share,GCPD
+eia930_ba_interchange_hourly_2026,GRID,share_of_hours_importing_pct,2026-12-01T05:00:00Z,0.0,share,GRID
+eia930_ba_interchange_hourly_2026,GVL,share_of_hours_importing_pct,2026-12-01T05:00:00Z,84.93589743589743,share,GVL
+eia930_ba_interchange_hourly_2026,GWA,share_of_hours_importing_pct,2026-12-01T05:00:00Z,1.9230769230769231,share,GWA
+eia930_ba_interchange_hourly_2026,HST,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,HST
+eia930_ba_interchange_hourly_2026,IID,share_of_hours_importing_pct,2026-12-01T05:00:00Z,0.3472222222222222,share,IID
+eia930_ba_interchange_hourly_2026,IPCO,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,IPCO
+eia930_ba_interchange_hourly_2026,ISNE,share_of_hours_importing_pct,2026-12-01T05:00:00Z,95.51282051282051,share,ISNE
+eia930_ba_interchange_hourly_2026,JEA,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,JEA
+eia930_ba_interchange_hourly_2026,LDWP,share_of_hours_importing_pct,2026-12-01T05:00:00Z,69.87179487179486,share,LDWP
+eia930_ba_interchange_hourly_2026,LGEE,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,LGEE
+eia930_ba_interchange_hourly_2026,MISO,share_of_hours_importing_pct,2026-12-01T05:00:00Z,85.57692307692307,share,MISO
+eia930_ba_interchange_hourly_2026,NEVP,share_of_hours_importing_pct,2026-12-01T05:00:00Z,72.75641025641025,share,NEVP
+eia930_ba_interchange_hourly_2026,NWMT,share_of_hours_importing_pct,2026-12-01T05:00:00Z,0.0,share,NWMT
+eia930_ba_interchange_hourly_2026,NYIS,share_of_hours_importing_pct,2026-12-01T05:00:00Z,97.75641025641025,share,NYIS
+eia930_ba_interchange_hourly_2026,PACE,share_of_hours_importing_pct,2026-12-01T05:00:00Z,2.8846153846153846,share,PACE
+eia930_ba_interchange_hourly_2026,PACW,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,PACW
+eia930_ba_interchange_hourly_2026,PGE,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,PGE
+eia930_ba_interchange_hourly_2026,PNM,share_of_hours_importing_pct,2026-12-01T05:00:00Z,12.179487179487179,share,PNM
+eia930_ba_interchange_hourly_2026,PSEI,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,PSEI
+eia930_ba_interchange_hourly_2026,SCEG,share_of_hours_importing_pct,2026-12-01T05:00:00Z,47.91666666666667,share,SCEG
+eia930_ba_interchange_hourly_2026,SCL,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,SCL
+eia930_ba_interchange_hourly_2026,SEC,share_of_hours_importing_pct,2026-12-01T05:00:00Z,0.6944444444444444,share,SEC
+eia930_ba_interchange_hourly_2026,SEPA,share_of_hours_importing_pct,2026-12-01T05:00:00Z,41.66666666666667,share,SEPA
+eia930_ba_interchange_hourly_2026,SIKE,share_of_hours_importing_pct,2026-12-01T05:00:00Z,0.0,share,SIKE
+eia930_ba_interchange_hourly_2026,SOCO,share_of_hours_importing_pct,2026-12-01T05:00:00Z,0.0,share,SOCO
+eia930_ba_interchange_hourly_2026,SPA,share_of_hours_importing_pct,2026-12-01T05:00:00Z,20.192307692307693,share,SPA
+eia930_ba_interchange_hourly_2026,SRP,share_of_hours_importing_pct,2026-12-01T05:00:00Z,0.0,share,SRP
+eia930_ba_interchange_hourly_2026,SWPW,share_of_hours_importing_pct,2026-12-01T05:00:00Z,85.25641025641025,share,SWPW
+eia930_ba_interchange_hourly_2026,TAL,share_of_hours_importing_pct,2026-12-01T05:00:00Z,0.0,share,TAL
+eia930_ba_interchange_hourly_2026,TEC,share_of_hours_importing_pct,2026-12-01T05:00:00Z,34.61538461538461,share,TEC
+eia930_ba_interchange_hourly_2026,TEPC,share_of_hours_importing_pct,2026-12-01T05:00:00Z,44.871794871794876,share,TEPC
+eia930_ba_interchange_hourly_2026,TIDC,share_of_hours_importing_pct,2026-12-01T05:00:00Z,96.7948717948718,share,TIDC
+eia930_ba_interchange_hourly_2026,TPWR,share_of_hours_importing_pct,2026-12-01T05:00:00Z,100.0,share,TPWR
+eia930_ba_interchange_hourly_2026,TVA,share_of_hours_importing_pct,2026-12-01T05:00:00Z,96.7948717948718,share,TVA
+eia930_ba_interchange_hourly_2026,YAD,share_of_hours_importing_pct,2026-12-01T05:00:00Z,6.944444444444445,share,YAD

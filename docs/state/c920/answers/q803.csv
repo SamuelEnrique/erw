@@ -1,0 +1,25 @@
+# Chain 920, q803: How much coal did America's power plants take in during the newest year held, against ten years before?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:36:09Z
+# Careful: EIA's coal receipts at power plants (Form EIA-923), short tons, the rank total (TOT) of each mine, plant, supplier, contract and transport key, summed by year; a value EIA withholds has no row, so this is the sum EIA gives.
+# eia_coal_receipts_annual: Retrieved: 20261023T033959Z (UTC) by warehouse/connectors/eia_coal_receipts.py; 0 requests of 15
+# eia_coal_receipts_annual: Source: eia:coal/shipments/receipts U.S. Energy Information Administration, coal receipts at power plants (Form EIA-923; API v2, route coal/shipments/receipts), https://www.eia.gov/coal/data/browser/
+# eia_coal_receipts_annual: File holds 270547 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2008-01-01T00:00:00Z,702176818.0,year,2008
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2009-01-01T00:00:00Z,814942575.0,year,2009
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2010-01-01T00:00:00Z,852621007.0,year,2010
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2011-01-01T00:00:00Z,832320974.0,year,2011
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2012-01-01T00:00:00Z,769013409.0,year,2012
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2013-01-01T00:00:00Z,755788482.0,year,2013
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2014-01-01T00:00:00Z,782703070.0,year,2014
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2015-01-01T00:00:00Z,716146504.0,year,2015
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2016-01-01T00:00:00Z,590009042.0,year,2016
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2017-01-01T00:00:00Z,597105084.0,year,2017
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2018-01-01T00:00:00Z,556899888.0,year,2018
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2019-01-01T00:00:00Z,532497774.0,year,2019
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2020-01-01T00:00:00Z,419430886.0,year,2020
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2021-01-01T00:00:00Z,441846335.0,year,2021
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2022-01-01T00:00:00Z,445577680.0,year,2022
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2023-01-01T00:00:00Z,410009877.0,year,2023
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2024-01-01T00:00:00Z,352870715.0,year,2024
+eia_coal_receipts_annual,eia_coal_receipt:US,receipts_short_tons,2025-01-01T00:00:00Z,372433981.0,year,2025

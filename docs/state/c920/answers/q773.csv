@@ -1,0 +1,11 @@
+# Chain 920, q773: Which week of the year drew the most stories about friction in the energy news, and was any in December?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
+# Careful: Answered in part: the friction index holds the five weeks of 5 October to 2 November 2026 only; no December week is held. The count is the week's energy stories, all places, that report opposition (a moratorium or ban, a lawsuit, a protest, a permit denied, a rate case and the like), as the ERW's classification gives them.
+# friction_index_weekly: Retrieved: 20261130T055427Z (UTC) by warehouse/derived/attention_index.py
+# friction_index_weekly: File holds 4610 rows, one snapshot; the previous file held 4610 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+friction_index_weekly,attention:energy:all,opposition_stories,2026-10-05T00:00:00Z,69.0,wk,2026-10-05
+friction_index_weekly,attention:energy:all,opposition_stories,2026-10-12T00:00:00Z,53.0,wk,2026-10-12
+friction_index_weekly,attention:energy:all,opposition_stories,2026-10-19T00:00:00Z,54.0,wk,2026-10-19
+friction_index_weekly,attention:energy:all,opposition_stories,2026-10-26T00:00:00Z,42.0,wk,2026-10-26
+friction_index_weekly,attention:energy:all,opposition_stories,2026-11-02T00:00:00Z,32.0,wk,2026-11-02

@@ -1,0 +1,24 @@
+# Chain 920, q767: In the latest day held, what share of the lower 48's power came from gas, from coal and from the wind?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
+# Careful: Answered in part: the table is a snapshot of 9 December 14:00 to 11 December 06:00 UTC; its one whole UTC day is 10 December 2026. EIA-930's US48 net generation by source, MWh, over that day's 24 hours.
+# eia930_generation_latest: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows
+# eia930_generation_latest: Retrieved: 20261211T144612Z (UTC) by warehouse/connectors/eia930.py via the EIA API v2
+# eia930_generation_latest: Source: eia:electricity/rto/fuel-type-data Form EIA-930, Hourly Electric Grid Monitor: hourly net generation by energy source, https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_generation_latest,eia930:US48,net_generation_battery_mw,2026-12-10T00:00:00Z,11191.0,mix,net_generation_battery_mw
+eia930_generation_latest,eia930:US48,net_generation_coal_mw,2026-12-10T00:00:00Z,1584056.0,mix,net_generation_coal_mw
+eia930_generation_latest,eia930:US48,net_generation_geothermal_mw,2026-12-10T00:00:00Z,26802.0,mix,net_generation_geothermal_mw
+eia930_generation_latest,eia930:US48,net_generation_hydro_mw,2026-12-10T00:00:00Z,647998.0,mix,net_generation_hydro_mw
+eia930_generation_latest,eia930:US48,net_generation_mw,2026-12-10T00:00:00Z,11433139.0,mix,net_generation_mw
+eia930_generation_latest,eia930:US48,net_generation_natural_gas_mw,2026-12-10T00:00:00Z,4737030.0,mix,net_generation_natural_gas_mw
+eia930_generation_latest,eia930:US48,net_generation_nuclear_mw,2026-12-10T00:00:00Z,2239191.0,mix,net_generation_nuclear_mw
+eia930_generation_latest,eia930:US48,net_generation_oil_mw,2026-12-10T00:00:00Z,8922.0,mix,net_generation_oil_mw
+eia930_generation_latest,eia930:US48,net_generation_other_mw,2026-12-10T00:00:00Z,166379.0,mix,net_generation_other_mw
+eia930_generation_latest,eia930:US48,net_generation_other_storage_mw,2026-12-10T00:00:00Z,0.0,mix,net_generation_other_storage_mw
+eia930_generation_latest,eia930:US48,net_generation_pumped_storage_mw,2026-12-10T00:00:00Z,342.0,mix,net_generation_pumped_storage_mw
+eia930_generation_latest,eia930:US48,net_generation_solar_mw,2026-12-10T00:00:00Z,625279.0,mix,net_generation_solar_mw
+eia930_generation_latest,eia930:US48,net_generation_solar_with_battery_mw,2026-12-10T00:00:00Z,7319.0,mix,net_generation_solar_with_battery_mw
+eia930_generation_latest,eia930:US48,net_generation_unknown_mw,2026-12-10T00:00:00Z,0.0,mix,net_generation_unknown_mw
+eia930_generation_latest,eia930:US48,net_generation_unknown_storage_mw,2026-12-10T00:00:00Z,-12174.0,mix,net_generation_unknown_storage_mw
+eia930_generation_latest,eia930:US48,net_generation_wind_mw,2026-12-10T00:00:00Z,1385545.0,mix,net_generation_wind_mw
+eia930_generation_latest,eia930:US48,net_generation_wind_with_battery_mw,2026-12-10T00:00:00Z,0.0,mix,net_generation_wind_with_battery_mw

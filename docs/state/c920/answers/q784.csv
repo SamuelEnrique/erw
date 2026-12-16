@@ -1,0 +1,25 @@
+# Chain 920, q784: In which month does the sun give the lower 48 states their smallest share of power, and how small is it?
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
+# Careful: The ERW's mix profile holds the seven ISO grids, not the lower 48: their solar MWh over their net generation, month by month, over the complete days of each month, in the latest calendar year whose twelve months all hold the seven.
+# generation_mix_hourly_profile: Retrieved: 20261215T050636Z (UTC) by warehouse/derived/mix_profile.py
+# generation_mix_hourly_profile: Source: erw:generation_mix_hourly EIA Form EIA-930 hourly net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx); California from 2025-12-16T08:00:00Z is CAISO's own supply by fuel (caiso_fuel_supply; source erw:generation_mix_hourly_caiso), the warehouse's one join (docs/methods/eia930_caiso_break.md); read by this run from 
+# generation_mix_hourly_profile: File holds 169386 rows, 2019-01-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 169386 rows: 169386 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-01-01T00:00:00Z,2.182856132418189,share,2024-01
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-02-01T00:00:00Z,3.448853218848664,share,2024-02
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-03-01T00:00:00Z,4.242404286586863,share,2024-03
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-04-01T00:00:00Z,5.257852751341009,share,2024-04
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-05-01T00:00:00Z,5.765338532528142,share,2024-05
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-06-01T00:00:00Z,5.820553428556042,share,2024-06
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-07-01T00:00:00Z,5.264311027553795,share,2024-07
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-08-01T00:00:00Z,5.521447176986191,share,2024-08
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-09-01T00:00:00Z,5.593770688162039,share,2024-09
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-10-01T00:00:00Z,5.843959041152119,share,2024-10
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-11-01T00:00:00Z,4.101978227323695,share,2024-11
+generation_mix_hourly_profile,iso:seven,solar_share_pct,2024-12-01T00:00:00Z,3.25838268962674,share,2024-12
+generation_mix_hourly_profile,iso:seven,solar_share_pct_december,2019-12-01T00:00:00Z,0.8148398887832251,december,2019
+generation_mix_hourly_profile,iso:seven,solar_share_pct_december,2020-12-01T00:00:00Z,1.2169763181281308,december,2020
+generation_mix_hourly_profile,iso:seven,solar_share_pct_december,2021-12-01T00:00:00Z,1.4286226678384364,december,2021
+generation_mix_hourly_profile,iso:seven,solar_share_pct_december,2022-12-01T00:00:00Z,1.4950493099058975,december,2022
+generation_mix_hourly_profile,iso:seven,solar_share_pct_december,2023-12-01T00:00:00Z,2.452438841021609,december,2023
+generation_mix_hourly_profile,iso:seven,solar_share_pct_december,2024-12-01T00:00:00Z,3.25838268962674,december,2024

@@ -1,0 +1,92 @@
+# Chain 920, q746: Which piece of a big grid ran furthest above or below its other December Thursdays on New Year's Eve 2023, from 6 pm to midnight?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: Answered in part: 31 December 2023 was a Sunday, so its evening is set against the other Sundays of December before Christmas (3, 10 and 17 December), not Thursdays. Hours 6 pm to midnight Eastern; the last five fall on 1 January in UTC and are read from the 2024 table. Sub-regions with all six hours on every evening used; 'big': a mean of at least 1,000 MW on the Sunday evenings.
+# eia930_subba_demand_hourly_2023: Retrieved: 20261022T043925Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89
+# eia930_subba_demand_hourly_2023: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/
+# eia930_subba_demand_hourly_2023: File holds 717332 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia930_subba_demand_hourly_2024: Retrieved: 20261022T031528Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89
+# eia930_subba_demand_hourly_2024: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/
+# eia930_subba_demand_hourly_2024: File holds 726716 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia930_subba_demand_hourly_2023,eia930_subba:CISO:PGAE,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-3.7456104258963396,change,eia930_subba:CISO:PGAE
+eia930_subba_demand_hourly_2023,eia930_subba:CISO:SCE,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-0.04546005576433476,change,eia930_subba:CISO:SCE
+eia930_subba_demand_hourly_2023,eia930_subba:CISO:SDGE,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,1.0334970314447078,change,eia930_subba:CISO:SDGE
+eia930_subba_demand_hourly_2023,eia930_subba:CISO:VEA,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-0.7535795026375247,change,eia930_subba:CISO:VEA
+eia930_subba_demand_hourly_2023,eia930_subba:ERCO:COAS,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-4.014646885171458,change,eia930_subba:ERCO:COAS
+eia930_subba_demand_hourly_2023,eia930_subba:ERCO:EAST,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-2.5163802108061906,change,eia930_subba:ERCO:EAST
+eia930_subba_demand_hourly_2023,eia930_subba:ERCO:FWES,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,3.724709753922806,change,eia930_subba:ERCO:FWES
+eia930_subba_demand_hourly_2023,eia930_subba:ERCO:NCEN,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-7.068520486736219,change,eia930_subba:ERCO:NCEN
+eia930_subba_demand_hourly_2023,eia930_subba:ERCO:NRTH,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-3.1378366042902783,change,eia930_subba:ERCO:NRTH
+eia930_subba_demand_hourly_2023,eia930_subba:ERCO:SCEN,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-9.157049673858497,change,eia930_subba:ERCO:SCEN
+eia930_subba_demand_hourly_2023,eia930_subba:ERCO:SOUT,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-0.6906591184795752,change,eia930_subba:ERCO:SOUT
+eia930_subba_demand_hourly_2023,eia930_subba:ERCO:WEST,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-13.42998715360616,change,eia930_subba:ERCO:WEST
+eia930_subba_demand_hourly_2023,eia930_subba:ISNE:4001,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,5.034788108791899,change,eia930_subba:ISNE:4001
+eia930_subba_demand_hourly_2023,eia930_subba:ISNE:4002,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,7.169762306793093,change,eia930_subba:ISNE:4002
+eia930_subba_demand_hourly_2023,eia930_subba:ISNE:4003,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,15.696887686062254,change,eia930_subba:ISNE:4003
+eia930_subba_demand_hourly_2023,eia930_subba:ISNE:4004,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,3.846993739991267,change,eia930_subba:ISNE:4004
+eia930_subba_demand_hourly_2023,eia930_subba:ISNE:4005,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,1.9546520719311955,change,eia930_subba:ISNE:4005
+eia930_subba_demand_hourly_2023,eia930_subba:ISNE:4006,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,6.5712357475224525,change,eia930_subba:ISNE:4006
+eia930_subba_demand_hourly_2023,eia930_subba:ISNE:4007,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,0.4216701805848322,change,eia930_subba:ISNE:4007
+eia930_subba_demand_hourly_2023,eia930_subba:ISNE:4008,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,3.108863341762458,change,eia930_subba:ISNE:4008
+eia930_subba_demand_hourly_2023,eia930_subba:MISO:0001,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-1.6746618471270125,change,eia930_subba:MISO:0001
+eia930_subba_demand_hourly_2023,eia930_subba:MISO:0004,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-4.102113049191447,change,eia930_subba:MISO:0004
+eia930_subba_demand_hourly_2023,eia930_subba:MISO:0006,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-0.5399238684754448,change,eia930_subba:MISO:0006
+eia930_subba_demand_hourly_2023,eia930_subba:MISO:0027,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-6.682773367097116,change,eia930_subba:MISO:0027
+eia930_subba_demand_hourly_2023,eia930_subba:MISO:0035,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,0.5435844020571512,change,eia930_subba:MISO:0035
+eia930_subba_demand_hourly_2023,eia930_subba:MISO:8910,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-4.131925856036256,change,eia930_subba:MISO:8910
+eia930_subba_demand_hourly_2023,eia930_subba:NYIS:ZONA,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,2.335214115651807,change,eia930_subba:NYIS:ZONA
+eia930_subba_demand_hourly_2023,eia930_subba:NYIS:ZONB,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,1.5890916547057543,change,eia930_subba:NYIS:ZONB
+eia930_subba_demand_hourly_2023,eia930_subba:NYIS:ZONC,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,2.53623188405796,change,eia930_subba:NYIS:ZONC
+eia930_subba_demand_hourly_2023,eia930_subba:NYIS:ZOND,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,7.3824959481361585,change,eia930_subba:NYIS:ZOND
+eia930_subba_demand_hourly_2023,eia930_subba:NYIS:ZONE,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,2.6898536219191804,change,eia930_subba:NYIS:ZONE
+eia930_subba_demand_hourly_2023,eia930_subba:NYIS:ZONF,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,3.0006439150032094,change,eia930_subba:NYIS:ZONF
+eia930_subba_demand_hourly_2023,eia930_subba:NYIS:ZONG,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,3.6583499158120203,change,eia930_subba:NYIS:ZONG
+eia930_subba_demand_hourly_2023,eia930_subba:NYIS:ZONH,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,3.1153714481342076,change,eia930_subba:NYIS:ZONH
+eia930_subba_demand_hourly_2023,eia930_subba:NYIS:ZONI,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,1.6899141630901227,change,eia930_subba:NYIS:ZONI
+eia930_subba_demand_hourly_2023,eia930_subba:NYIS:ZONJ,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,0.20423738834125515,change,eia930_subba:NYIS:ZONJ
+eia930_subba_demand_hourly_2023,eia930_subba:NYIS:ZONK,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,5.1368731413466096,change,eia930_subba:NYIS:ZONK
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:AE,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,7.34270910436714,change,eia930_subba:PJM:AE
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:AEP,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-2.379009407231103,change,eia930_subba:PJM:AEP
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:AP,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,0.8782310197455345,change,eia930_subba:PJM:AP
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:ATSI,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-5.379965650302232,change,eia930_subba:PJM:ATSI
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:BC,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,4.181050373697093,change,eia930_subba:PJM:BC
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:CE,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-0.7552894211576899,change,eia930_subba:PJM:CE
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:DAY,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-2.751460827140184,change,eia930_subba:PJM:DAY
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:DEOK,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,1.823679485968066,change,eia930_subba:PJM:DEOK
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:DOM,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,10.895454271469273,change,eia930_subba:PJM:DOM
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:DPL,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,18.059203730484306,change,eia930_subba:PJM:DPL
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:DUQ,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,0.5428922024318439,change,eia930_subba:PJM:DUQ
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:EKPC,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,6.0991580916744725,change,eia930_subba:PJM:EKPC
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:JC,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,6.598498162645794,change,eia930_subba:PJM:JC
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:ME,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-2.872240412357774,change,eia930_subba:PJM:ME
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:PE,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,5.8034818214663275,change,eia930_subba:PJM:PE
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:PEP,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,8.451234905144966,change,eia930_subba:PJM:PEP
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:PL,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,1.6808968021666981,change,eia930_subba:PJM:PL
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:PN,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,1.7664489772432956,change,eia930_subba:PJM:PN
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:PS,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,2.412915989542852,change,eia930_subba:PJM:PS
+eia930_subba_demand_hourly_2023,eia930_subba:PJM:RECO,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,4.8128342245989275,change,eia930_subba:PJM:RECO
+eia930_subba_demand_hourly_2023,eia930_subba:PNM:CYGA,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-1.7937219730941645,change,eia930_subba:PNM:CYGA
+eia930_subba_demand_hourly_2023,eia930_subba:PNM:Frep,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,5.278174037089878,change,eia930_subba:PNM:Frep
+eia930_subba_demand_hourly_2023,eia930_subba:PNM:Jica,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-3.7735849056603876,change,eia930_subba:PNM:Jica
+eia930_subba_demand_hourly_2023,eia930_subba:PNM:KAFB,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-3.9999999999999925,change,eia930_subba:PNM:KAFB
+eia930_subba_demand_hourly_2023,eia930_subba:PNM:KCEC,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,7.674144037780417,change,eia930_subba:PNM:KCEC
+eia930_subba_demand_hourly_2023,eia930_subba:PNM:LAC,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-2.917232021709626,change,eia930_subba:PNM:LAC
+eia930_subba_demand_hourly_2023,eia930_subba:PNM:PNM,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-4.942331951703016,change,eia930_subba:PNM:PNM
+eia930_subba_demand_hourly_2023,eia930_subba:PNM:TSGT,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-0.9865005192107978,change,eia930_subba:PNM:TSGT
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:CSWS,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,1.5297656643079582,change,eia930_subba:SWPP:CSWS
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:EDE,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,16.706634692246205,change,eia930_subba:SWPP:EDE
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:GRDA,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,3.0041123579842566,change,eia930_subba:SWPP:GRDA
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:INDN,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,5.805515239477499,change,eia930_subba:SWPP:INDN
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:KACY,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,3.001511552580438,change,eia930_subba:SWPP:KACY
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:KCPL,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,5.570015616866231,change,eia930_subba:SWPP:KCPL
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:LES,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-1.562499999999989,change,eia930_subba:SWPP:LES
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:MPS,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,3.8461538461538325,change,eia930_subba:SWPP:MPS
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:NPPD,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,0.7598784194528863,change,eia930_subba:SWPP:NPPD
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:OKGE,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,1.253676985572194,change,eia930_subba:SWPP:OKGE
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:OPPD,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,2.3180227159082856,change,eia930_subba:SWPP:OPPD
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:SECI,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-4.694294081107464,change,eia930_subba:SWPP:SECI
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:SPRM,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,8.59375,change,eia930_subba:SWPP:SPRM
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:SPS,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,-3.829472281844415,change,eia930_subba:SWPP:SPS
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:WAUE,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,1.4676049988729956,change,eia930_subba:SWPP:WAUE
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:WFEC,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,5.0418974577474795,change,eia930_subba:SWPP:WFEC
+eia930_subba_demand_hourly_2023,eia930_subba:SWPP:WR,nye_evening_vs_sundays_pct,2023-12-31T23:00:00Z,2.3460735303423297,change,eia930_subba:SWPP:WR

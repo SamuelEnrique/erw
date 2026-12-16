@@ -1,0 +1,12 @@
+# Chain 920, q762: In December 2020, the first winter of the pandemic, did the grids trade more or less power with each other than in December 2021?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
+# Careful: The power traded: each hour's flow in either direction, summed over the pairs (each read from the report of the grid whose code sorts first), UTC months; pairs with all 744 hours of December in both years.
+# eia930_ba_interchange_hourly_2020: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_interchange_hourly_2020: Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_ba_interchange_hourly_2020: File holds 2587992 rows, 2020-01-01T00:00:00Z to 2020-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+# eia930_ba_interchange_hourly_2021: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_interchange_hourly_2021: Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_ba_interchange_hourly_2021: File holds 2649346 rows, 2021-01-01T00:00:00Z to 2021-12-31T23:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_ba_interchange_hourly_2020,all_pairs,traded_mwh_per_day,2020-12-01T00:00:00Z,1179037.0,y2020,December 2020
+eia930_ba_interchange_hourly_2021,all_pairs,traded_mwh_per_day,2021-12-01T00:00:00Z,1264593.7419354839,y2021,December 2021

@@ -1,0 +1,24 @@
+# Chain 920, q792: How many applications to export liquefied natural gas did the Department of Energy receive in 2026, against 2025?
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
+# Careful: DOE's Summary of LNG Export Applications as of 30 September 2026: one row an application; the year filed is the docket number's first two digits. 2026 is January to September at most.
+# doe_lng_export_applications: Retrieved: 20261023T184648Z (UTC) by warehouse/connectors/doe_lng_exports.py; the PDF retrieved 2026-10-23T18:41:41Z, last modified 2026-09-30T19:13:59Z
+# doe_lng_export_applications: Source: doe:lng_export_applications U.S. Department of Energy, Hydrocarbons and Geothermal Energy Office, Summary of LNG Export Applications of the Lower 48 States, https://www.energy.gov/fecm/articles/summary-lng-export-applications-lower-48-states
+# doe_lng_export_applications: File holds 135 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+doe_lng_export_applications,doe_lng:all,applications_filed,2010-01-01T00:00:00Z,2.0,filed,2010
+doe_lng_export_applications,doe_lng:all,applications_filed,2011-01-01T00:00:00Z,5.0,filed,2011
+doe_lng_export_applications,doe_lng:all,applications_filed,2012-01-01T00:00:00Z,14.0,filed,2012
+doe_lng_export_applications,doe_lng:all,applications_filed,2013-01-01T00:00:00Z,16.0,filed,2013
+doe_lng_export_applications,doe_lng:all,applications_filed,2014-01-01T00:00:00Z,13.0,filed,2014
+doe_lng_export_applications,doe_lng:all,applications_filed,2015-01-01T00:00:00Z,11.0,filed,2015
+doe_lng_export_applications,doe_lng:all,applications_filed,2016-01-01T00:00:00Z,8.0,filed,2016
+doe_lng_export_applications,doe_lng:all,applications_filed,2017-01-01T00:00:00Z,4.0,filed,2017
+doe_lng_export_applications,doe_lng:all,applications_filed,2018-01-01T00:00:00Z,6.0,filed,2018
+doe_lng_export_applications,doe_lng:all,applications_filed,2019-01-01T00:00:00Z,7.0,filed,2019
+doe_lng_export_applications,doe_lng:all,applications_filed,2020-01-01T00:00:00Z,8.0,filed,2020
+doe_lng_export_applications,doe_lng:all,applications_filed,2021-01-01T00:00:00Z,2.0,filed,2021
+doe_lng_export_applications,doe_lng:all,applications_filed,2022-01-01T00:00:00Z,12.0,filed,2022
+doe_lng_export_applications,doe_lng:all,applications_filed,2023-01-01T00:00:00Z,6.0,filed,2023
+doe_lng_export_applications,doe_lng:all,applications_filed,2024-01-01T00:00:00Z,6.0,filed,2024
+doe_lng_export_applications,doe_lng:all,applications_filed,2025-01-01T00:00:00Z,4.0,filed,2025
+doe_lng_export_applications,doe_lng:all,applications_filed,2026-01-01T00:00:00Z,11.0,filed,2026

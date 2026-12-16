@@ -1,0 +1,45 @@
+# Chain 920, q751: Which weather station among those the grids are measured by recorded the lowest temperature on 24 December 2022, and in which grid?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: The lowest measured hourly temperature of 24 December 2022 at each airport station with hours held that day, in the station's grid's standard time (Central for ERCOT, SPP and MISO; Eastern for PJM, NYISO and ISO-NE; Pacific for CAISO).
+# noaa_station_weather_hourly: Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py
+# noaa_station_weather_hourly: Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_station_weather_hourly: Source: noaa:lcd_v2 NOAA National Centers for Environmental Information, Local Climatological Data version 2, https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_grid_weather_stations: Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py
+# noaa_grid_weather_stations: Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_grid_weather_stations: Source: noaa:lcd_v2 NOAA National Centers for Environmental Information, Local Climatological Data version 2, https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+table,entity,variable,ts_utc,value,role,label
+noaa_station_weather_hourly,ALB,lowest_temperature_f,2022-12-24T06:00:00Z,6.98,low,ALB
+noaa_station_weather_hourly,AUS,lowest_temperature_f,2022-12-24T06:00:00Z,17.96,low,AUS
+noaa_station_weather_hourly,BDL,lowest_temperature_f,2022-12-24T06:00:00Z,6.98,low,BDL
+noaa_station_weather_hourly,BDR,lowest_temperature_f,2022-12-24T06:00:00Z,8.06,low,BDR
+noaa_station_weather_hourly,BOS,lowest_temperature_f,2022-12-24T06:00:00Z,10.94,low,BOS
+noaa_station_weather_hourly,BUF,lowest_temperature_f,2022-12-24T06:00:00Z,3.92,low,BUF
+noaa_station_weather_hourly,BWI,lowest_temperature_f,2022-12-24T06:00:00Z,6.98,low,BWI
+noaa_station_weather_hourly,DCA,lowest_temperature_f,2022-12-24T06:00:00Z,8.96,low,DCA
+noaa_station_weather_hourly,DFW,lowest_temperature_f,2022-12-24T06:00:00Z,21.92,low,DFW
+noaa_station_weather_hourly,DTW,lowest_temperature_f,2022-12-24T06:00:00Z,1.04,low,DTW
+noaa_station_weather_hourly,IAH,lowest_temperature_f,2022-12-24T06:00:00Z,21.92,low,IAH
+noaa_station_weather_hourly,ICT,lowest_temperature_f,2022-12-24T06:00:00Z,3.92,low,ICT
+noaa_station_weather_hourly,IND,lowest_temperature_f,2022-12-24T06:00:00Z,-0.04,low,IND
+noaa_station_weather_hourly,LAX,lowest_temperature_f,2022-12-24T06:00:00Z,48.92,low,LAX
+noaa_station_weather_hourly,LGA,lowest_temperature_f,2022-12-24T06:00:00Z,6.98,low,LGA
+noaa_station_weather_hourly,MCI,lowest_temperature_f,2022-12-24T06:00:00Z,5.0,low,MCI
+noaa_station_weather_hourly,MFE,lowest_temperature_f,2022-12-24T06:00:00Z,32.0,low,MFE
+noaa_station_weather_hourly,MKE,lowest_temperature_f,2022-12-24T06:00:00Z,1.04,low,MKE
+noaa_station_weather_hourly,MSP,lowest_temperature_f,2022-12-24T06:00:00Z,-5.08,low,MSP
+noaa_station_weather_hourly,OKC,lowest_temperature_f,2022-12-24T06:00:00Z,8.96,low,OKC
+noaa_station_weather_hourly,OMA,lowest_temperature_f,2022-12-24T06:00:00Z,-2.02,low,OMA
+noaa_station_weather_hourly,ONT,lowest_temperature_f,2022-12-24T06:00:00Z,44.96,low,ONT
+noaa_station_weather_hourly,ORD,lowest_temperature_f,2022-12-24T06:00:00Z,-0.94,low,ORD
+noaa_station_weather_hourly,ORH,lowest_temperature_f,2022-12-24T06:00:00Z,5.0,low,ORH
+noaa_station_weather_hourly,PHL,lowest_temperature_f,2022-12-24T06:00:00Z,8.06,low,PHL
+noaa_station_weather_hourly,PIT,lowest_temperature_f,2022-12-24T06:00:00Z,-2.92,low,PIT
+noaa_station_weather_hourly,PVD,lowest_temperature_f,2022-12-24T06:00:00Z,8.06,low,PVD
+noaa_station_weather_hourly,ROC,lowest_temperature_f,2022-12-24T06:00:00Z,5.0,low,ROC
+noaa_station_weather_hourly,SAN,lowest_temperature_f,2022-12-24T06:00:00Z,46.04,low,SAN
+noaa_station_weather_hourly,SAT,lowest_temperature_f,2022-12-24T06:00:00Z,19.04,low,SAT
+noaa_station_weather_hourly,SFO,lowest_temperature_f,2022-12-24T06:00:00Z,44.96,low,SFO
+noaa_station_weather_hourly,SJC,lowest_temperature_f,2022-12-24T06:00:00Z,42.08,low,SJC
+noaa_station_weather_hourly,STL,lowest_temperature_f,2022-12-24T06:00:00Z,8.06,low,STL
+noaa_station_weather_hourly,SYR,lowest_temperature_f,2022-12-24T06:00:00Z,6.08,low,SYR
+noaa_station_weather_hourly,TUL,lowest_temperature_f,2022-12-24T06:00:00Z,8.96,low,TUL
