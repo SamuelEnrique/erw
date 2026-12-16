@@ -1,0 +1,12 @@
+# Chain 920, q1070: How many acres of ocean are under offshore wind lease in BOEM's list of October 2026, and off which state the most?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: Refused as asked: BOEM's lease and grant list held gives each lease's number, lessee, kind, effective year and status, not its acres or the state it lies off. The leases are counted by BOEM's status.
+# boem_renewable_leases: Retrieved: 20261021T183310Z (UTC) by warehouse/connectors/boem_leases.py
+# boem_renewable_leases: Source: boem:lease_and_grant_information Bureau of Ocean Energy Management (BOEM), Lease and Grant Information (renewable energy), https://www.boem.gov/renewable-energy/lease-and-grant-information
+# boem_renewable_leases: File holds 52 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+boem_renewable_leases,boem,leases,2026-10-21T00:00:00Z,34.0,leases by status,Active
+boem_renewable_leases,boem,leases,2026-10-21T00:00:00Z,7.0,leases by status,Cancelled
+boem_renewable_leases,boem,leases,2026-10-21T00:00:00Z,2.0,leases by status,Consolidated
+boem_renewable_leases,boem,leases,2026-10-21T00:00:00Z,2.0,leases by status,Expired
+boem_renewable_leases,boem,leases,2026-10-21T00:00:00Z,7.0,leases by status,Relinquished

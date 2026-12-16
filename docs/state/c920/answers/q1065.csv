@@ -1,0 +1,21 @@
+# Chain 920, q1065: Which American grid's power gave off the least carbon dioxide for each MWh from 1 January to 11 December 2026, and which the most, against the same span of 2025?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: The ERW's carbon intensity from EIA's emissions and generation (kgCO2/MWh generated): the mean of each grid's hourly values over the UTC hours from 1 January to 11 December, for the grids holding nine in ten of the hours in both years. The table holds the hourly values only.
+# carbon_intensity_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows
+# carbon_intensity_hourly: Retrieved: 20261202T131906Z (UTC) by warehouse/derived/carbon_intensity.py
+# carbon_intensity_hourly: Source: erw:carbon_intensity ERW derived table, emissions method (docs/methods/emissions.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/emissions.md
+table,entity,variable,ts_utc,value,role,label
+carbon_intensity_hourly,eia930:CISO,"intensity_generation, mean",2025-01-01T00:00:00Z,179.72978972468044,mean of the hours (kgCO2/MWh),CISO 2025
+carbon_intensity_hourly,eia930:CISO,"intensity_generation, mean",2026-01-01T00:00:00Z,111.52243076821541,mean of the hours (kgCO2/MWh),CISO 2026
+carbon_intensity_hourly,eia930:ERCO,"intensity_generation, mean",2025-01-01T00:00:00Z,315.7577149804497,mean of the hours (kgCO2/MWh),ERCO 2025
+carbon_intensity_hourly,eia930:ERCO,"intensity_generation, mean",2026-01-01T00:00:00Z,307.79453985235233,mean of the hours (kgCO2/MWh),ERCO 2026
+carbon_intensity_hourly,eia930:ISNE,"intensity_generation, mean",2025-01-01T00:00:00Z,229.56263875332206,mean of the hours (kgCO2/MWh),ISNE 2025
+carbon_intensity_hourly,eia930:ISNE,"intensity_generation, mean",2026-01-01T00:00:00Z,224.3955505695331,mean of the hours (kgCO2/MWh),ISNE 2026
+carbon_intensity_hourly,eia930:MISO,"intensity_generation, mean",2025-01-01T00:00:00Z,449.7779744533528,mean of the hours (kgCO2/MWh),MISO 2025
+carbon_intensity_hourly,eia930:MISO,"intensity_generation, mean",2026-01-01T00:00:00Z,423.64028838383837,mean of the hours (kgCO2/MWh),MISO 2026
+carbon_intensity_hourly,eia930:NYIS,"intensity_generation, mean",2025-01-01T00:00:00Z,240.05236432748538,mean of the hours (kgCO2/MWh),NYIS 2025
+carbon_intensity_hourly,eia930:NYIS,"intensity_generation, mean",2026-01-01T00:00:00Z,245.2094969858156,mean of the hours (kgCO2/MWh),NYIS 2026
+carbon_intensity_hourly,eia930:PJM,"intensity_generation, mean",2025-01-01T00:00:00Z,331.6178449877451,mean of the hours (kgCO2/MWh),PJM 2025
+carbon_intensity_hourly,eia930:PJM,"intensity_generation, mean",2026-01-01T00:00:00Z,329.6282095717234,mean of the hours (kgCO2/MWh),PJM 2026
+carbon_intensity_hourly,eia930:US48,"intensity_generation, mean",2025-01-01T00:00:00Z,344.98295425120773,mean of the hours (kgCO2/MWh),US48 2025
+carbon_intensity_hourly,eia930:US48,"intensity_generation, mean",2026-01-01T00:00:00Z,330.02220644394396,mean of the hours (kgCO2/MWh),US48 2026

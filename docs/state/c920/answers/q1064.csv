@@ -1,0 +1,17 @@
+# Chain 920, q1064: Which state had the largest share of its land in severe drought or worse on 20 October 2026, and how much against a year before?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: The US Drought Monitor's state statistics: D2, the share of each state's area in severe drought or worse, on the newest map (20 October 2026) and on the map a year before (14 October 2025, the latest on or before 20 October 2025).
+# usdm_drought_state_weekly: Retrieved: 20261023T205510Z (UTC) by warehouse/connectors/usdm_drought.py; the latest answer retrieved 2026-10-23T20:06:50Z
+# usdm_drought_state_weekly: Source: usdm:state_statistics the U.S. Drought Monitor's data services (National Drought Mitigation Center, USDA, NOAA), https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx
+# usdm_drought_state_weekly: File holds 177696 rows, one snapshot; the previous file held 177696 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+usdm_drought_state_weekly,usdm:AR,d2,2026-10-20T00:00:00Z,91.32,share in D2 or worse (pct),AR
+usdm_drought_state_weekly,usdm:AR,d2,2025-10-14T00:00:00Z,14.39,a year before (pct),AR
+usdm_drought_state_weekly,usdm:LA,d2,2026-10-20T00:00:00Z,72.78,share in D2 or worse (pct),LA
+usdm_drought_state_weekly,usdm:LA,d2,2025-10-14T00:00:00Z,0.0,a year before (pct),LA
+usdm_drought_state_weekly,usdm:OK,d2,2026-10-20T00:00:00Z,70.87,share in D2 or worse (pct),OK
+usdm_drought_state_weekly,usdm:OK,d2,2025-10-14T00:00:00Z,1.97,a year before (pct),OK
+usdm_drought_state_weekly,usdm:UT,d2,2026-10-20T00:00:00Z,61.94,share in D2 or worse (pct),UT
+usdm_drought_state_weekly,usdm:UT,d2,2025-10-14T00:00:00Z,60.61,a year before (pct),UT
+usdm_drought_state_weekly,usdm:OR,d2,2026-10-20T00:00:00Z,57.58,share in D2 or worse (pct),OR
+usdm_drought_state_weekly,usdm:OR,d2,2025-10-14T00:00:00Z,19.28,a year before (pct),OR

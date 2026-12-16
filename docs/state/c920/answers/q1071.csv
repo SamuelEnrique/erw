@@ -1,0 +1,14 @@
+# Chain 920, q1071: In EIA's list of LNG export terminals of October 2026, which terminal can ship the most, and what share of America's capacity is it?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: EIA's US liquefaction capacity: the baseload capacity (bcf a day) of the operating trains, summed by terminal (the project's name before its comma).
+# eia_lng_liquefaction_projects: Retrieved: 20261023T190257Z (UTC) by warehouse/connectors/eia_lng_liquefaction.py; the file retrieved 2026-10-23T18:59:44Z
+# eia_lng_liquefaction_projects: Source: eia:us_liquefaction_capacity U.S. Energy Information Administration, U.S. Liquefaction Capacity (quarterly), listed on https://www.eia.gov/naturalgas/data.php
+# eia_lng_liquefaction_projects: File holds 48 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_lng_liquefaction_projects,eia_lng,"x_baseload_bcfd, operating trains",2026-10-23T00:00:00Z,3.54,baseload capacity (bcf a day),Sabine Pass
+eia_lng_liquefaction_projects,eia_lng,"x_baseload_bcfd, operating trains",2026-10-23T00:00:00Z,1.98,baseload capacity (bcf a day),Freeport
+eia_lng_liquefaction_projects,eia_lng,"x_baseload_bcfd, operating trains",2026-10-23T00:00:00Z,1.7999999999999998,baseload capacity (bcf a day),Corpus Christi
+eia_lng_liquefaction_projects,eia_lng,"x_baseload_bcfd, operating trains",2026-10-23T00:00:00Z,1.77,baseload capacity (bcf a day),Cameron
+eia_lng_liquefaction_projects,eia_lng,"x_baseload_bcfd, operating trains",2026-10-23T00:00:00Z,1.32,baseload capacity (bcf a day),Calcasieu Pass
+eia_lng_liquefaction_projects,eia_lng,"x_baseload_bcfd, operating trains",2026-10-23T00:00:00Z,0.69,baseload capacity (bcf a day),Cove Point
+eia_lng_liquefaction_projects,eia_lng,"x_baseload_bcfd, operating trains",2026-10-23T00:00:00Z,0.32,baseload capacity (bcf a day),Elba Island

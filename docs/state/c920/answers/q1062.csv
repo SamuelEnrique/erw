@@ -1,0 +1,65 @@
+# Chain 920, q1062: How low did Lake Powell fall at its lowest from 1 January to 21 October 2026, against each year's lowest since it first filled?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: Refused as asked: Reclamation's daily data held is Flaming Gorge, Blue Mesa, Morrow Point and Crystal, not Lake Powell. Flaming Gorge's lowest daily pool elevation (feet above sea level) is given for each year from 1965 holding at least 360 days, and 2026 to 21 October.
+# usbr_crsp_reservoirs_daily: Retrieved: 20261024T021907Z (UTC) by warehouse/connectors/usbr_crsp_reservoirs.py; the files retrieved 917/49 2026-10-24T02:09:29Z; 917/17 2026-10-24T02:09:29Z; 917/39 2026-10-24T02:09:29Z; 917/42 2026-10-24T02:09:29Z; 913/49 2026-10-24T02:09:29Z; 913/17 2026-10-24T02:09:29Z; 913/39 2026-10-24T02:09:30Z; 913/42 2026-10-24T02:09:30Z; 914/49 2026-10-24T02:09:30Z; 914/17 2026-10-24T02:09:30Z; 914/3
+# usbr_crsp_reservoirs_daily: Source: usbr:hydrodata_crsp_reservoirs U.S. Bureau of Reclamation, Upper Colorado Basin Region, reservoir data (hydrodata), https://www.usbr.gov/uc/water/hydrodata/reservoir_data/site_map.html
+# usbr_crsp_reservoirs_daily: File holds 330293 rows, 1962-11-01T00:00:00Z to 2026-10-22T00:00:00Z. This run wrote 330293 rows: 0 new, 330293 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1969-12-31T00:00:00Z,5970.95996,the year's lowest day (ft),1969
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1970-03-22T00:00:00Z,5966.88965,the year's lowest day (ft),1970
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1971-01-08T00:00:00Z,5978.75977,the year's lowest day (ft),1971
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1972-03-03T00:00:00Z,6007.5,the year's lowest day (ft),1972
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1973-03-09T00:00:00Z,6016.18994,the year's lowest day (ft),1973
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1974-01-16T00:00:00Z,6017.02979,the year's lowest day (ft),1974
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1975-03-19T00:00:00Z,6022.5,the year's lowest day (ft),1975
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1976-12-31T00:00:00Z,6024.22998,the year's lowest day (ft),1976
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1977-12-31T00:00:00Z,5988.1001,the year's lowest day (ft),1977
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1978-03-04T00:00:00Z,5987.63965,the year's lowest day (ft),1978
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1979-12-31T00:00:00Z,6002.2998,the year's lowest day (ft),1979
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1980-03-13T00:00:00Z,5996.41992,the year's lowest day (ft),1980
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1981-12-31T00:00:00Z,6014.36963,the year's lowest day (ft),1981
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1982-04-29T00:00:00Z,6009.90967,the year's lowest day (ft),1982
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1983-04-15T00:00:00Z,6025.19971,the year's lowest day (ft),1983
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1984-05-13T00:00:00Z,6020.91992,the year's lowest day (ft),1984
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1985-03-17T00:00:00Z,6019.98975,the year's lowest day (ft),1985
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1986-05-22T00:00:00Z,6017.88965,the year's lowest day (ft),1986
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1987-03-06T00:00:00Z,6019.63965,the year's lowest day (ft),1987
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1988-12-31T00:00:00Z,6019.46973,the year's lowest day (ft),1988
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1989-03-04T00:00:00Z,6017.72021,the year's lowest day (ft),1989
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1990-01-30T00:00:00Z,6019.00977,the year's lowest day (ft),1990
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1991-02-10T00:00:00Z,6021.87012,the year's lowest day (ft),1991
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1992-12-31T00:00:00Z,6021.0498,the year's lowest day (ft),1992
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1993-02-12T00:00:00Z,6020.43018,the year's lowest day (ft),1993
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1994-12-31T00:00:00Z,6015.91992,the year's lowest day (ft),1994
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1995-02-03T00:00:00Z,6015.29004,the year's lowest day (ft),1995
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1996-05-17T00:00:00Z,6022.31006,the year's lowest day (ft),1996
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1997-05-08T00:00:00Z,6022.62988,the year's lowest day (ft),1997
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1998-05-01T00:00:00Z,6025.81006,the year's lowest day (ft),1998
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",1999-04-25T00:00:00Z,6024.12012,the year's lowest day (ft),1999
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2000-12-22T00:00:00Z,6020.2998,the year's lowest day (ft),2000
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2001-12-31T00:00:00Z,6017.04004,the year's lowest day (ft),2001
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2002-12-31T00:00:00Z,6009.70996,the year's lowest day (ft),2002
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2003-03-08T00:00:00Z,6008.91016,the year's lowest day (ft),2003
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2004-06-17T00:00:00Z,6008.4502,the year's lowest day (ft),2004
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2005-01-01T00:00:00Z,6013.12988,the year's lowest day (ft),2005
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2006-05-31T00:00:00Z,6020.81006,the year's lowest day (ft),2006
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2007-12-31T00:00:00Z,6021.4,the year's lowest day (ft),2007
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2008-12-31T00:00:00Z,6020.01,the year's lowest day (ft),2008
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2009-02-01T00:00:00Z,6019.59,the year's lowest day (ft),2009
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2010-12-31T00:00:00Z,6023.67,the year's lowest day (ft),2010
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2011-05-16T00:00:00Z,6022.61,the year's lowest day (ft),2011
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2012-12-31T00:00:00Z,6020.63,the year's lowest day (ft),2012
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2013-09-25T00:00:00Z,6015.27,the year's lowest day (ft),2013
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2014-01-01T00:00:00Z,6015.79,the year's lowest day (ft),2014
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2015-05-23T00:00:00Z,6025.11,the year's lowest day (ft),2015
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2016-02-25T00:00:00Z,6024.11,the year's lowest day (ft),2016
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2017-05-08T00:00:00Z,6022.17,the year's lowest day (ft),2017
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2018-04-11T00:00:00Z,6025.49,the year's lowest day (ft),2018
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2019-03-04T00:00:00Z,6024.59,the year's lowest day (ft),2019
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2020-12-30T00:00:00Z,6024.89,the year's lowest day (ft),2020
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2021-12-30T00:00:00Z,6017.71,the year's lowest day (ft),2021
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2022-12-31T00:00:00Z,6008.59,the year's lowest day (ft),2022
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2023-03-14T00:00:00Z,6005.71,the year's lowest day (ft),2023
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2024-02-29T00:00:00Z,6025.67,the year's lowest day (ft),2024
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2025-10-25T00:00:00Z,6022.43,the year's lowest day (ft),2025
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,"pool_elevation, lowest day",2026-10-21T00:00:00Z,6005.45,the year's lowest day (ft),2026

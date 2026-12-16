@@ -1,0 +1,11 @@
+# Chain 920, q1075: How much crude oil did the European Union take from American oil fields from January to September 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: Eurostat's EU imports of crude oil by stream (thousand barrels): the American streams summed (US codes, North America - Other left out), against the EU total; the total is held to August 2026, so January to August.
+# eurostat_crude_imports_by_field_monthly: Retrieved: 20261024T115307Z (UTC) by warehouse/connectors/eurostat_crude_by_field.py; the answer retrieved 2026-10-24T11:31:26Z; Eurostat's update 2026-10-23T23:00:00+0200
+# eurostat_crude_imports_by_field_monthly: Source: eurostat:nrg_ti_coifpm_eu Eurostat, Crude oil imports by field of production - monthly data (nrg_ti_coifpm), the EU (EU_V), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_coifpm/default/table
+# eurostat_crude_imports_by_field_monthly: File holds 51718 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 51718 rows: 0 new, 51718 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:US,"volume, sum of US streams",2025-01-01T00:00:00Z,305475.146,January to August (kbbl),2025
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2025-01-01T00:00:00Z,2457513.065,"EU total, January to August (kbbl)",2025
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:US,"volume, sum of US streams",2026-01-01T00:00:00Z,378864.123,January to August (kbbl),2026
+eurostat_crude_imports_by_field_monthly,eurostat_crude_field:EU:TOTAL,volume,2026-01-01T00:00:00Z,2426897.58,"EU total, January to August (kbbl)",2026

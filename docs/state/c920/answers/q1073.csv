@@ -1,0 +1,13 @@
+# Chain 920, q1073: In September 2026, how many times America's price did natural gas cost in Europe and in Japan, against September 2025?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: The World Bank's monthly commodity prices (USD/MMBtu): natural gas in the US (Henry Hub) and Europe (TTF), and liquefied natural gas in Japan.
+# wb_commodity_prices_monthly: Retrieved: 20261023T100026Z (UTC) by warehouse/connectors/wb_pink_sheet.py (the workbook retrieved 2026-10-23T09:58:30Z, last modified 2026-10-02T18:57:55Z)
+# wb_commodity_prices_monthly: Source: worldbank:pink_sheet World Bank, World Bank Commodity Price Data (The Pink Sheet), https://www.worldbank.org/en/research/commodity-markets
+# wb_commodity_prices_monthly: File holds 11139 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-09-01T00:00:00Z,11.47,USD/MMBtu,liquefied_natural_gas_japan 2025-09
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-09-01T00:00:00Z,14.25,USD/MMBtu,liquefied_natural_gas_japan 2026-09
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-09-01T00:00:00Z,11.12,USD/MMBtu,natural_gas_europe 2025-09
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2026-09-01T00:00:00Z,25.42,USD/MMBtu,natural_gas_europe 2026-09
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-09-01T00:00:00Z,2.97,USD/MMBtu,natural_gas_us 2025-09
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2026-09-01T00:00:00Z,2.95,USD/MMBtu,natural_gas_us 2026-09

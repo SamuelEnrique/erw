@@ -1,0 +1,35 @@
+# Chain 920, q1061: On how many days from 1 January to 7 October 2026 did California's grid operator issue an emergency notice of any kind, against the same span of each year held since 1998?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: CAISO's grid emergencies history: a Pacific day counts once when any notice of any type covers it, 1 January to 7 October of each year from 1999 (1998 is held from 30 May only). The table ends on 8 October 2026.
+# caiso_grid_emergencies: Retrieved: 20261216T185004Z (UTC) by warehouse/connectors/caiso_emergencies.py; the report's revision date 10/09/2026
+# caiso_grid_emergencies: Source: caiso:grid_emergencies_history California ISO, Grid Emergencies History Report (1998 to present), https://www.caiso.com/documents/grid-emergencies-history-report-1998-to-present.pdf
+# caiso_grid_emergencies: File holds 1906 rows, 1998-05-30 to 2026-10-08. This run wrote 1906 rows: 1906 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+caiso_grid_emergencies,caiso,days with a notice,1999-01-01T00:00:00Z,12.0,"days with any notice, 1 January to 7 October",1999
+caiso_grid_emergencies,caiso,days with a notice,2000-01-01T00:00:00Z,59.0,"days with any notice, 1 January to 7 October",2000
+caiso_grid_emergencies,caiso,days with a notice,2001-01-01T00:00:00Z,182.0,"days with any notice, 1 January to 7 October",2001
+caiso_grid_emergencies,caiso,days with a notice,2002-01-01T00:00:00Z,18.0,"days with any notice, 1 January to 7 October",2002
+caiso_grid_emergencies,caiso,days with a notice,2003-01-01T00:00:00Z,8.0,"days with any notice, 1 January to 7 October",2003
+caiso_grid_emergencies,caiso,days with a notice,2004-01-01T00:00:00Z,23.0,"days with any notice, 1 January to 7 October",2004
+caiso_grid_emergencies,caiso,days with a notice,2005-01-01T00:00:00Z,16.0,"days with any notice, 1 January to 7 October",2005
+caiso_grid_emergencies,caiso,days with a notice,2006-01-01T00:00:00Z,25.0,"days with any notice, 1 January to 7 October",2006
+caiso_grid_emergencies,caiso,days with a notice,2007-01-01T00:00:00Z,10.0,"days with any notice, 1 January to 7 October",2007
+caiso_grid_emergencies,caiso,days with a notice,2008-01-01T00:00:00Z,10.0,"days with any notice, 1 January to 7 October",2008
+caiso_grid_emergencies,caiso,days with a notice,2009-01-01T00:00:00Z,8.0,"days with any notice, 1 January to 7 October",2009
+caiso_grid_emergencies,caiso,days with a notice,2010-01-01T00:00:00Z,7.0,"days with any notice, 1 January to 7 October",2010
+caiso_grid_emergencies,caiso,days with a notice,2011-01-01T00:00:00Z,7.0,"days with any notice, 1 January to 7 October",2011
+caiso_grid_emergencies,caiso,days with a notice,2012-01-01T00:00:00Z,132.0,"days with any notice, 1 January to 7 October",2012
+caiso_grid_emergencies,caiso,days with a notice,2013-01-01T00:00:00Z,8.0,"days with any notice, 1 January to 7 October",2013
+caiso_grid_emergencies,caiso,days with a notice,2014-01-01T00:00:00Z,7.0,"days with any notice, 1 January to 7 October",2014
+caiso_grid_emergencies,caiso,days with a notice,2015-01-01T00:00:00Z,10.0,"days with any notice, 1 January to 7 October",2015
+caiso_grid_emergencies,caiso,days with a notice,2016-01-01T00:00:00Z,9.0,"days with any notice, 1 January to 7 October",2016
+caiso_grid_emergencies,caiso,days with a notice,2017-01-01T00:00:00Z,18.0,"days with any notice, 1 January to 7 October",2017
+caiso_grid_emergencies,caiso,days with a notice,2018-01-01T00:00:00Z,24.0,"days with any notice, 1 January to 7 October",2018
+caiso_grid_emergencies,caiso,days with a notice,2019-01-01T00:00:00Z,4.0,"days with any notice, 1 January to 7 October",2019
+caiso_grid_emergencies,caiso,days with a notice,2020-01-01T00:00:00Z,16.0,"days with any notice, 1 January to 7 October",2020
+caiso_grid_emergencies,caiso,days with a notice,2021-01-01T00:00:00Z,25.0,"days with any notice, 1 January to 7 October",2021
+caiso_grid_emergencies,caiso,days with a notice,2022-01-01T00:00:00Z,17.0,"days with any notice, 1 January to 7 October",2022
+caiso_grid_emergencies,caiso,days with a notice,2023-01-01T00:00:00Z,11.0,"days with any notice, 1 January to 7 October",2023
+caiso_grid_emergencies,caiso,days with a notice,2024-01-01T00:00:00Z,29.0,"days with any notice, 1 January to 7 October",2024
+caiso_grid_emergencies,caiso,days with a notice,2025-01-01T00:00:00Z,3.0,"days with any notice, 1 January to 7 October",2025
+caiso_grid_emergencies,caiso,days with a notice,2026-01-01T00:00:00Z,5.0,"days with any notice, 1 January to 7 October",2026

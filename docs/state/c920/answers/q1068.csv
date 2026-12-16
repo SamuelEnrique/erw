@@ -1,0 +1,10 @@
+# Chain 920, q1068: In ORNL's list of hydropower plants of October 2026, which state holds the most hydropower capacity, and what share of the country's?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: ORNL's Existing Hydropower Assets plant database (FY2026): conventional hydropower capacity (hy_mw) summed by state; pumped storage (psh_mw) given apart.
+# ornl_eha_hydropower_plants: Retrieved: 20261023T081107Z (UTC) by warehouse/connectors/ornl_eha.py; the workbook retrieved 2026-10-23T08:09:05Z, last modified 2026-07-17T16:30:08Z
+# ornl_eha_hydropower_plants: Source: ornl:eha_plant M.M. Johnson, S.-C. Kao and R. Uria-Martinez, Existing Hydropower Assets (EHA) Plant Database, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/EHA_FY2026/3374497, https://hydrosource.ornl.gov/data/datasets/eha-plant-2026/
+# ornl_eha_hydropower_plants: File holds 2257 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ornl_eha_hydropower_plants,ornl_eha:WA,"hy_mw, sum",2026-10-23T00:00:00Z,21475.102,conventional hydro by state (MW),WA
+ornl_eha_hydropower_plants,ornl_eha:CA,"hy_mw, sum",2026-10-23T00:00:00Z,10067.11725,conventional hydro by state (MW),CA
+ornl_eha_hydropower_plants,ornl_eha:OR,"hy_mw, sum",2026-10-23T00:00:00Z,8358.71997,conventional hydro by state (MW),OR

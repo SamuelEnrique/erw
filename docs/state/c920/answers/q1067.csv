@@ -1,0 +1,11 @@
+# Chain 920, q1067: In the US solar facilities database of October 2026, which state holds the most large-scale solar capacity, and how many facilities are of 100 MW or more?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: USGS and LBNL's US Large-Scale Solar Photovoltaic Database (facilities in operation): the AC capacity (MW) summed by state, and the facilities of 100 MW AC or more.
+# uspvdb_solar_facilities: Retrieved: 20261023T053532Z (UTC) by warehouse/connectors/uspvdb.py; 1 pages of 10
+# uspvdb_solar_facilities: Source: usgs:uspvdb U.S. Geological Survey and Lawrence Berkeley National Laboratory, U.S. Large-Scale Solar Photovoltaic Database (API v1), https://energy.usgs.gov/uspvdb/
+# uspvdb_solar_facilities: File holds 6611 rows, one snapshot; the previous file held 6611 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+uspvdb_solar_facilities,uspvdb:TX,"capacity_ac_mw, sum",2026-10-23T00:00:00Z,23033.0,AC capacity by state (MW),TX
+uspvdb_solar_facilities,uspvdb:CA,"capacity_ac_mw, sum",2026-10-23T00:00:00Z,22881.3,AC capacity by state (MW),CA
+uspvdb_solar_facilities,uspvdb:FL,"capacity_ac_mw, sum",2026-10-23T00:00:00Z,11622.0,AC capacity by state (MW),FL
+uspvdb_solar_facilities,uspvdb,facilities of 100 MW or more,2026-10-23T00:00:00Z,406.0,count,100 MW or more

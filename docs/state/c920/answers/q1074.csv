@@ -1,0 +1,25 @@
+# Chain 920, q1074: To which country did America ship the most liquefied natural gas from January to September 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: Refused as asked: EIA's LNG exports held are by terminal (port of exit), not by country of destination. Each terminal's exports (MMcf) from January to September of 2025 and 2026 are given.
+# eia_lng_exports_monthly: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_lng_exports_monthly: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_lng_exports_monthly: Source: eia:natural-gas/move/poe2 U.S. Natural Gas Exports and Re-Exports by Point of Exit (LNG), https://www.eia.gov/dnav/ng/ng_move_poe2_a_EPG0_ENG_Mmcf_m.htm
+table,entity,variable,ts_utc,value,role,label
+eia_lng_exports_monthly,eia:YCAM,"export_volume, sum",2025-01-01T00:00:00Z,494812.0,January to September (MMcf),YCAM 2025
+eia_lng_exports_monthly,eia:YCAM,"export_volume, sum",2026-01-01T00:00:00Z,526045.0,January to September (MMcf),YCAM 2026
+eia_lng_exports_monthly,eia:YCCPL,"export_volume, sum",2025-01-01T00:00:00Z,387332.0,January to September (MMcf),YCCPL 2025
+eia_lng_exports_monthly,eia:YCCPL,"export_volume, sum",2026-01-01T00:00:00Z,406860.0,January to September (MMcf),YCCPL 2026
+eia_lng_exports_monthly,eia:YCPT,"export_volume, sum",2025-01-01T00:00:00Z,204424.0,January to September (MMcf),YCPT 2025
+eia_lng_exports_monthly,eia:YCPT,"export_volume, sum",2026-01-01T00:00:00Z,199582.0,January to September (MMcf),YCPT 2026
+eia_lng_exports_monthly,eia:YCRP,"export_volume, sum",2025-01-01T00:00:00Z,587826.0,January to September (MMcf),YCRP 2025
+eia_lng_exports_monthly,eia:YCRP,"export_volume, sum",2026-01-01T00:00:00Z,820025.0,January to September (MMcf),YCRP 2026
+eia_lng_exports_monthly,eia:YELBA,"export_volume, sum",2025-01-01T00:00:00Z,65245.0,January to September (MMcf),YELBA 2025
+eia_lng_exports_monthly,eia:YELBA,"export_volume, sum",2026-01-01T00:00:00Z,67370.0,January to September (MMcf),YELBA 2026
+eia_lng_exports_monthly,eia:YFPT,"export_volume, sum",2025-01-01T00:00:00Z,564054.0,January to September (MMcf),YFPT 2025
+eia_lng_exports_monthly,eia:YFPT,"export_volume, sum",2026-01-01T00:00:00Z,548612.0,January to September (MMcf),YFPT 2026
+eia_lng_exports_monthly,eia:YGPT,"export_volume, sum",2025-01-01T00:00:00Z,0.0,January to September (MMcf),YGPT 2025
+eia_lng_exports_monthly,eia:YGPT,"export_volume, sum",2026-01-01T00:00:00Z,30873.0,January to September (MMcf),YGPT 2026
+eia_lng_exports_monthly,eia:YPLAQ,"export_volume, sum",2025-01-01T00:00:00Z,510447.0,January to September (MMcf),YPLAQ 2025
+eia_lng_exports_monthly,eia:YPLAQ,"export_volume, sum",2026-01-01T00:00:00Z,970835.0,January to September (MMcf),YPLAQ 2026
+eia_lng_exports_monthly,eia:YSPL,"export_volume, sum",2025-01-01T00:00:00Z,1078820.0,January to September (MMcf),YSPL 2025
+eia_lng_exports_monthly,eia:YSPL,"export_volume, sum",2026-01-01T00:00:00Z,1132125.0,January to September (MMcf),YSPL 2026

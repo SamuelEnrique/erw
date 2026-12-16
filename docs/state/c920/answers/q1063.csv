@@ -1,0 +1,15 @@
+# Chain 920, q1063: Which river gauge held ran furthest below its own usual flow from 1 January to 21 October 2026, against the same span of each year held?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:47:36Z
+# Careful: USGS daily mean discharge (ft3/s) at the gauges held below the dams: each gauge's mean over 1 January to 21 October 2026, against the mean of its 2015 to 2025 means over the same span (years holding at least 290 of the days); gauges with fewer than 290 days in 2026 or fewer than eight such years are left out.
+# usgs_streamflow_daily: Retrieved: 20261023T230029Z (UTC) by warehouse/connectors/usgs_streamflow.py; the latest answer retrieved 2026-10-23T22:38:29Z
+# usgs_streamflow_daily: Source: usgs:nwis_daily_values U.S. Geological Survey, National Water Information System, daily values service, https://waterservices.usgs.gov/nwis/dv/
+# usgs_streamflow_daily: File holds 33421 rows, one snapshot; the previous file held 33421 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+usgs_streamflow_daily,usgs_gauge:06342500,"discharge, mean",2026-01-01T00:00:00Z,16269.727891156463,"2026 mean, 1 January to 21 October (ft3/s)","MISSOURI RIVER AT BISMARCK, ND"
+usgs_streamflow_daily,usgs_gauge:06342500,"discharge, mean of the years' means",2015-01-01T00:00:00Z,23490.234793455133,"usual, 2015 to 2025 (ft3/s)","MISSOURI RIVER AT BISMARCK, ND"
+usgs_streamflow_daily,usgs_gauge:09380000,"discharge, mean",2026-01-01T00:00:00Z,8113.470790378007,"2026 mean, 1 January to 21 October (ft3/s)","COLORADO RIVER AT LEES FERRY, AZ"
+usgs_streamflow_daily,usgs_gauge:09380000,"discharge, mean of the years' means",2015-01-01T00:00:00Z,11926.157730888965,"usual, 2015 to 2025 (ft3/s)","COLORADO RIVER AT LEES FERRY, AZ"
+usgs_streamflow_daily,usgs_gauge:11370500,"discharge, mean",2026-01-01T00:00:00Z,8984.3537414966,"2026 mean, 1 January to 21 October (ft3/s)",SACRAMENTO R A KESWICK CA
+usgs_streamflow_daily,usgs_gauge:11370500,"discharge, mean of the years' means",2015-01-01T00:00:00Z,8669.4584866304,"usual, 2015 to 2025 (ft3/s)",SACRAMENTO R A KESWICK CA
+usgs_streamflow_daily,usgs_gauge:14105700,"discharge, mean",2026-01-01T00:00:00Z,147422.94520547945,"2026 mean, 1 January to 21 October (ft3/s)","COLUMBIA RIVER AT THE DALLES, OR"
+usgs_streamflow_daily,usgs_gauge:14105700,"discharge, mean of the years' means",2015-01-01T00:00:00Z,171985.91270714757,"usual, 2015 to 2025 (ft3/s)","COLUMBIA RIVER AT THE DALLES, OR"
