@@ -1,0 +1,27 @@
+# Chain 920, q876: Which region's reserve margin is forecast thinnest for the coming year?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Careful: EIA-411's projected capacity margins (percent: capacity less peak demand, over capacity), each NERC region and the contiguous US: winter 2026/27 (dated October 2026) and summer 2027.
+# eia411_capacity_margins_annual: Retrieved: 20261023T071256Z (UTC) by warehouse/connectors/eia411.py
+# eia411_capacity_margins_annual: Source: eia:eia411 U.S. Energy Information Administration, Form EIA-411, Coordinated Bulk Power Supply and Demand Program Report, https://www.eia.gov/electricity/data/eia411/
+# eia411_capacity_margins_annual: File holds 2924 rows, one snapshot; the previous file held 2924 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia411_capacity_margins_annual,eia411:balance_of_eastern_region,winter_capacity_margin,2026-10-01T00:00:00Z,31.72877670492819,winter,balance_of_eastern_region
+eia411_capacity_margins_annual,eia411:balance_of_eastern_region,summer_capacity_margin,2027-06-01T00:00:00Z,25.95285403693009,summer,balance_of_eastern_region
+eia411_capacity_margins_annual,eia411:frcc,winter_capacity_margin,2026-10-01T00:00:00Z,40.0,winter,frcc
+eia411_capacity_margins_annual,eia411:frcc,summer_capacity_margin,2027-06-01T00:00:00Z,23.6,summer,frcc
+eia411_capacity_margins_annual,eia411:miso,winter_capacity_margin,2026-10-01T00:00:00Z,52.92774102415694,winter,miso
+eia411_capacity_margins_annual,eia411:miso,summer_capacity_margin,2027-06-01T00:00:00Z,30.28239101210263,summer,miso
+eia411_capacity_margins_annual,eia411:npcc,winter_capacity_margin,2026-10-01T00:00:00Z,47.45711584141036,winter,npcc
+eia411_capacity_margins_annual,eia411:npcc,summer_capacity_margin,2027-06-01T00:00:00Z,24.30389506353841,summer,npcc
+eia411_capacity_margins_annual,eia411:pjm,winter_capacity_margin,2026-10-01T00:00:00Z,77.57750353595799,winter,pjm
+eia411_capacity_margins_annual,eia411:pjm,summer_capacity_margin,2027-06-01T00:00:00Z,58.56036673443187,summer,pjm
+eia411_capacity_margins_annual,eia411:serc,winter_capacity_margin,2026-10-01T00:00:00Z,24.387974279576596,winter,serc
+eia411_capacity_margins_annual,eia411:serc,summer_capacity_margin,2027-06-01T00:00:00Z,16.860512291490704,summer,serc
+eia411_capacity_margins_annual,eia411:spp,winter_capacity_margin,2026-10-01T00:00:00Z,52.43300274673869,winter,spp
+eia411_capacity_margins_annual,eia411:spp,summer_capacity_margin,2027-06-01T00:00:00Z,19.144138100076457,summer,spp
+eia411_capacity_margins_annual,eia411:tre,winter_capacity_margin,2026-10-01T00:00:00Z,84.3831129627212,winter,tre
+eia411_capacity_margins_annual,eia411:tre,summer_capacity_margin,2027-06-01T00:00:00Z,38.07481178754454,summer,tre
+eia411_capacity_margins_annual,eia411:wecc,winter_capacity_margin,2026-10-01T00:00:00Z,20.056050083399075,winter,wecc
+eia411_capacity_margins_annual,eia411:wecc,summer_capacity_margin,2027-06-01T00:00:00Z,14.495063528493477,summer,wecc
+eia411_capacity_margins_annual,eia411:contiguous_u_s,winter_capacity_margin,2026-10-01T00:00:00Z,32.570919052774784,winter,contiguous_u_s
+eia411_capacity_margins_annual,eia411:contiguous_u_s,summer_capacity_margin,2027-06-01T00:00:00Z,23.74185845941048,summer,contiguous_u_s

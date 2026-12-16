@@ -1,0 +1,25 @@
+# Chain 920, q866: How many of America's reactors were running below full power on the latest day held, against the same day of 2025, and which were down?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Careful: NRC's daily power reactor status: the power level (percent) of each reactor reported, 16 December 2026 (the latest day held) against 16 December 2025. Below full power is below 100%; down is 0%.
+# nrc_reactor_status: Retrieved: 20261216T184827Z (UTC) by warehouse/connectors/nrc_reactor_status.py
+# nrc_reactor_status: Source: nrc:power_reactor_status U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, https://www.nrc.gov/reading-rm/doc-collections/event-status/reactor-status/index
+# nrc_reactor_status: File holds 240040 rows, 2020-01-01T00:00:00Z to 2026-12-16T00:00:00Z. This run wrote 34675 rows: 95 new, 34580 replacing earlier rows with the same (entity, variable, ts_utc); 205365 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+nrc_reactor_status,nrc:Brunswick 1,power_pct,2025-12-16T00:00:00Z,99.0,below_full,Brunswick 1 2025
+nrc_reactor_status,nrc:Brunswick 2,power_pct,2026-12-16T00:00:00Z,6.0,below_full,Brunswick 2 2026
+nrc_reactor_status,nrc:Byron 2,power_pct,2026-12-16T00:00:00Z,94.0,below_full,Byron 2 2026
+nrc_reactor_status,nrc:Diablo Canyon 1,power_pct,2025-12-16T00:00:00Z,90.0,below_full,Diablo Canyon 1 2025
+nrc_reactor_status,nrc:Hatch 1,power_pct,2025-12-16T00:00:00Z,97.0,below_full,Hatch 1 2025
+nrc_reactor_status,nrc:Hatch 2,power_pct,2026-12-16T00:00:00Z,99.0,below_full,Hatch 2 2026
+nrc_reactor_status,nrc:LaSalle 1,power_pct,2025-12-16T00:00:00Z,96.0,below_full,LaSalle 1 2025
+nrc_reactor_status,nrc:Monticello,power_pct,2026-12-16T00:00:00Z,32.0,below_full,Monticello 2026
+nrc_reactor_status,nrc:North Anna 2,power_pct,2026-12-16T00:00:00Z,0.0,below_full,North Anna 2 2026
+nrc_reactor_status,nrc:Palisades,power_pct,2025-12-16T00:00:00Z,0.0,below_full,Palisades 2025
+nrc_reactor_status,nrc:Palisades,power_pct,2026-12-16T00:00:00Z,0.0,below_full,Palisades 2026
+nrc_reactor_status,nrc:Palo Verde 2,power_pct,2026-12-16T00:00:00Z,92.0,below_full,Palo Verde 2 2026
+nrc_reactor_status,nrc:Salem 1,power_pct,2026-12-16T00:00:00Z,0.0,below_full,Salem 1 2026
+nrc_reactor_status,nrc:Surry 1,power_pct,2025-12-16T00:00:00Z,0.0,below_full,Surry 1 2025
+nrc_reactor_status,nrc:Susquehanna 1,power_pct,2025-12-16T00:00:00Z,99.0,below_full,Susquehanna 1 2025
+nrc_reactor_status,nrc:Waterford 3,power_pct,2025-12-16T00:00:00Z,94.0,below_full,Waterford 3 2025
+nrc_reactor_status,nrc:Waterford 3,power_pct,2026-12-16T00:00:00Z,0.0,below_full,Waterford 3 2026
+nrc_reactor_status,nrc:Watts Bar 2,power_pct,2025-12-16T00:00:00Z,92.0,below_full,Watts Bar 2 2025

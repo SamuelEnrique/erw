@@ -1,0 +1,15 @@
+# Chain 920, q877: How many miles of new transmission does ERCOT expect to finish in 2027, against 2026?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Careful: ERCOT's transmission project list: new and upgraded circuit miles of projects not cancelled, by the year of their in-service date (actual if finished, else projected), 2025 to 2028, and the new miles at 345 or 765 kV.
+# ercot_transmission_projects: Retrieved: 20261106T052312Z (UTC) by warehouse/connectors/ercot_tpit.py (the workbook retrieved 2026-11-06T05:23:12Z)
+# ercot_transmission_projects: Source: ercot:tpit Electric Reliability Council of Texas (ERCOT), Transmission Project and Information Tracking, https://www.ercot.com/gridinfo/planning
+# ercot_transmission_projects: File holds 2203 rows, one snapshot; the previous file held 2122 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ercot_transmission_projects,ercot:transmission,new_circuit_miles,2025-01-01T00:00:00Z,157.73000000000002,new,2025
+ercot_transmission_projects,ercot:transmission,upgraded_circuit_miles,2025-01-01T00:00:00Z,577.37,upgraded,2025
+ercot_transmission_projects,ercot:transmission,new_circuit_miles,2026-01-01T00:00:00Z,882.1600000000001,new,2026
+ercot_transmission_projects,ercot:transmission,upgraded_circuit_miles,2026-01-01T00:00:00Z,903.3299999999999,upgraded,2026
+ercot_transmission_projects,ercot:transmission,new_circuit_miles,2027-01-01T00:00:00Z,734.749,new,2027
+ercot_transmission_projects,ercot:transmission,upgraded_circuit_miles,2027-01-01T00:00:00Z,1114.3126000000002,upgraded,2027
+ercot_transmission_projects,ercot:transmission,new_circuit_miles,2028-01-01T00:00:00Z,1422.54,new,2028
+ercot_transmission_projects,ercot:transmission,upgraded_circuit_miles,2028-01-01T00:00:00Z,2199.278,upgraded,2028

@@ -1,0 +1,57 @@
+# Chain 920, q864: Which pair of regions traded the most power with each other in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Careful: EIA-930's hourly interchange between its 13 regions and Canada and Mexico (25 pairs): power traded is the sum of the flow's size in either direction (|MW| each hour taken as MWh), 1 to 13 December (UTC), over the hours held in both years.
+# eia930_region_pair_hourly: Source: erw:eia930_ba_interchange_hourly the ERW's eia930_ba_interchange_hourly, summed by region pair, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/eia930_region_hourly.md
+# eia930_region_pair_hourly: Retrieved: 20261216T192905Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_region_pair_hourly: File holds 1837463 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_region_pair_hourly,eia930:CAL-MEX,traded_mwh,2025-12-01T00:00:00Z,5155.0,pair,CAL-MEX 2025
+eia930_region_pair_hourly,eia930:CAL-MEX,traded_mwh,2026-12-01T00:00:00Z,10471.0,pair,CAL-MEX 2026
+eia930_region_pair_hourly,eia930:CAL-NW,traded_mwh,2025-12-01T00:00:00Z,1200704.0,pair,CAL-NW 2025
+eia930_region_pair_hourly,eia930:CAL-NW,traded_mwh,2026-12-01T00:00:00Z,535904.0,pair,CAL-NW 2026
+eia930_region_pair_hourly,eia930:CAL-SW,traded_mwh,2025-12-01T00:00:00Z,1134688.0,pair,CAL-SW 2025
+eia930_region_pair_hourly,eia930:CAL-SW,traded_mwh,2026-12-01T00:00:00Z,1363033.0,pair,CAL-SW 2026
+eia930_region_pair_hourly,eia930:CAN-CENT,traded_mwh,2025-12-01T00:00:00Z,736.0,pair,CAN-CENT 2025
+eia930_region_pair_hourly,eia930:CAN-CENT,traded_mwh,2026-12-01T00:00:00Z,55.0,pair,CAN-CENT 2026
+eia930_region_pair_hourly,eia930:CAN-MIDW,traded_mwh,2025-12-01T00:00:00Z,346602.0,pair,CAN-MIDW 2025
+eia930_region_pair_hourly,eia930:CAN-MIDW,traded_mwh,2026-12-01T00:00:00Z,348794.0,pair,CAN-MIDW 2026
+eia930_region_pair_hourly,eia930:CAN-NE,traded_mwh,2025-12-01T00:00:00Z,160453.0,pair,CAN-NE 2025
+eia930_region_pair_hourly,eia930:CAN-NE,traded_mwh,2026-12-01T00:00:00Z,116580.0,pair,CAN-NE 2026
+eia930_region_pair_hourly,eia930:CAN-NW,traded_mwh,2025-12-01T00:00:00Z,244127.0,pair,CAN-NW 2025
+eia930_region_pair_hourly,eia930:CAN-NW,traded_mwh,2026-12-01T00:00:00Z,201168.0,pair,CAN-NW 2026
+eia930_region_pair_hourly,eia930:CAN-NY,traded_mwh,2025-12-01T00:00:00Z,178945.0,pair,CAN-NY 2025
+eia930_region_pair_hourly,eia930:CAN-NY,traded_mwh,2026-12-01T00:00:00Z,246064.0,pair,CAN-NY 2026
+eia930_region_pair_hourly,eia930:CAR-MIDA,traded_mwh,2025-12-01T00:00:00Z,615381.0,pair,CAR-MIDA 2025
+eia930_region_pair_hourly,eia930:CAR-MIDA,traded_mwh,2026-12-01T00:00:00Z,607221.0,pair,CAR-MIDA 2026
+eia930_region_pair_hourly,eia930:CAR-SE,traded_mwh,2025-12-01T00:00:00Z,763582.0,pair,CAR-SE 2025
+eia930_region_pair_hourly,eia930:CAR-SE,traded_mwh,2026-12-01T00:00:00Z,609212.0,pair,CAR-SE 2026
+eia930_region_pair_hourly,eia930:CAR-TEN,traded_mwh,2025-12-01T00:00:00Z,33101.0,pair,CAR-TEN 2025
+eia930_region_pair_hourly,eia930:CAR-TEN,traded_mwh,2026-12-01T00:00:00Z,35441.0,pair,CAR-TEN 2026
+eia930_region_pair_hourly,eia930:CENT-MIDW,traded_mwh,2025-12-01T00:00:00Z,226900.0,pair,CENT-MIDW 2025
+eia930_region_pair_hourly,eia930:CENT-MIDW,traded_mwh,2026-12-01T00:00:00Z,149570.0,pair,CENT-MIDW 2026
+eia930_region_pair_hourly,eia930:CENT-NW,traded_mwh,2025-12-01T00:00:00Z,70002.0,pair,CENT-NW 2025
+eia930_region_pair_hourly,eia930:CENT-NW,traded_mwh,2026-12-01T00:00:00Z,119046.0,pair,CENT-NW 2026
+eia930_region_pair_hourly,eia930:CENT-SW,traded_mwh,2025-12-01T00:00:00Z,11047.0,pair,CENT-SW 2025
+eia930_region_pair_hourly,eia930:CENT-SW,traded_mwh,2026-12-01T00:00:00Z,0.0,pair,CENT-SW 2026
+eia930_region_pair_hourly,eia930:CENT-TEX,traded_mwh,2025-12-01T00:00:00Z,82337.0,pair,CENT-TEX 2025
+eia930_region_pair_hourly,eia930:CENT-TEX,traded_mwh,2026-12-01T00:00:00Z,110237.0,pair,CENT-TEX 2026
+eia930_region_pair_hourly,eia930:FLA-SE,traded_mwh,2025-12-01T00:00:00Z,51330.0,pair,FLA-SE 2025
+eia930_region_pair_hourly,eia930:FLA-SE,traded_mwh,2026-12-01T00:00:00Z,164051.0,pair,FLA-SE 2026
+eia930_region_pair_hourly,eia930:MEX-TEX,traded_mwh,2025-12-01T00:00:00Z,11132.0,pair,MEX-TEX 2025
+eia930_region_pair_hourly,eia930:MEX-TEX,traded_mwh,2026-12-01T00:00:00Z,14134.0,pair,MEX-TEX 2026
+eia930_region_pair_hourly,eia930:MIDA-MIDW,traded_mwh,2025-12-01T00:00:00Z,485015.0,pair,MIDA-MIDW 2025
+eia930_region_pair_hourly,eia930:MIDA-MIDW,traded_mwh,2026-12-01T00:00:00Z,430371.0,pair,MIDA-MIDW 2026
+eia930_region_pair_hourly,eia930:MIDA-NY,traded_mwh,2025-12-01T00:00:00Z,987365.0,pair,MIDA-NY 2025
+eia930_region_pair_hourly,eia930:MIDA-NY,traded_mwh,2026-12-01T00:00:00Z,606343.0,pair,MIDA-NY 2026
+eia930_region_pair_hourly,eia930:MIDA-TEN,traded_mwh,2025-12-01T00:00:00Z,251728.0,pair,MIDA-TEN 2025
+eia930_region_pair_hourly,eia930:MIDA-TEN,traded_mwh,2026-12-01T00:00:00Z,273502.0,pair,MIDA-TEN 2026
+eia930_region_pair_hourly,eia930:MIDW-SE,traded_mwh,2025-12-01T00:00:00Z,52128.0,pair,MIDW-SE 2025
+eia930_region_pair_hourly,eia930:MIDW-SE,traded_mwh,2026-12-01T00:00:00Z,97326.0,pair,MIDW-SE 2026
+eia930_region_pair_hourly,eia930:MIDW-TEN,traded_mwh,2025-12-01T00:00:00Z,498566.0,pair,MIDW-TEN 2025
+eia930_region_pair_hourly,eia930:MIDW-TEN,traded_mwh,2026-12-01T00:00:00Z,736216.0,pair,MIDW-TEN 2026
+eia930_region_pair_hourly,eia930:NE-NY,traded_mwh,2025-12-01T00:00:00Z,485708.0,pair,NE-NY 2025
+eia930_region_pair_hourly,eia930:NE-NY,traded_mwh,2026-12-01T00:00:00Z,300353.0,pair,NE-NY 2026
+eia930_region_pair_hourly,eia930:NW-SW,traded_mwh,2025-12-01T00:00:00Z,443040.0,pair,NW-SW 2025
+eia930_region_pair_hourly,eia930:NW-SW,traded_mwh,2026-12-01T00:00:00Z,271821.0,pair,NW-SW 2026
+eia930_region_pair_hourly,eia930:SE-TEN,traded_mwh,2025-12-01T00:00:00Z,214884.0,pair,SE-TEN 2025
+eia930_region_pair_hourly,eia930:SE-TEN,traded_mwh,2026-12-01T00:00:00Z,196883.0,pair,SE-TEN 2026

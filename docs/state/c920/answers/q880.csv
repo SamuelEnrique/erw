@@ -1,0 +1,21 @@
+# Chain 920, q880: How much did the listed utilities spend on new plant and wires in the latest quarter held, against the same quarter a year before?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Careful: In part: the table holds 237 listed energy companies, not only utilities, with no sector column, and few report a quarter beginning on the same day. SEC filings' capital spending in the quarter (capex_3m_usd, USD) beginning 1 July 2026 against the quarter beginning 1 July 2025, the companies reporting both (the latest filing of each).
+# equity_fundamentals_quarterly: Retrieved: 20261216T034905Z (UTC) by warehouse/connectors/sec_edgar.py
+# equity_fundamentals_quarterly: Source: sec:edgar U.S. Securities and Exchange Commission (SEC), EDGAR: data.sec.gov/api/xbrl/companyfacts, https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+# equity_fundamentals_quarterly: File holds 155422 rows, one snapshot; the previous file held 155417 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+equity_fundamentals_quarterly,sec:0000813762,capex_3m_usd,2025-07-01T00:00:00Z,82000000.0,company,IEP 2025
+equity_fundamentals_quarterly,sec:0000813762,capex_3m_usd,2026-07-01T00:00:00Z,100000000.0,company,IEP 2026
+equity_fundamentals_quarterly,sec:0001006655,capex_3m_usd,2025-07-01T00:00:00Z,16867000.0,company,EPM 2025
+equity_fundamentals_quarterly,sec:0001006655,capex_3m_usd,2026-07-01T00:00:00Z,16284000.0,company,EPM 2026
+equity_fundamentals_quarterly,sec:0001021635,capex_3m_usd,2025-07-01T00:00:00Z,229500000.0,company,OGE 2025
+equity_fundamentals_quarterly,sec:0001021635,capex_3m_usd,2026-07-01T00:00:00Z,279400000.0,company,OGE 2026
+equity_fundamentals_quarterly,sec:0001090012,capex_3m_usd,2025-07-01T00:00:00Z,870000000.0,company,DVN 2025
+equity_fundamentals_quarterly,sec:0001090012,capex_3m_usd,2026-07-01T00:00:00Z,1464000000.0,company,DVN 2026
+equity_fundamentals_quarterly,sec:0001609253,capex_3m_usd,2025-07-01T00:00:00Z,91000000.0,company,CRC 2025
+equity_fundamentals_quarterly,sec:0001609253,capex_3m_usd,2026-07-01T00:00:00Z,158000000.0,company,CRC 2026
+equity_fundamentals_quarterly,sec:0001692115,capex_3m_usd,2025-07-01T00:00:00Z,207900000.0,company,SWX 2025
+equity_fundamentals_quarterly,sec:0001692115,capex_3m_usd,2026-07-01T00:00:00Z,271800000.0,company,SWX 2026
+equity_fundamentals_quarterly,sec:0001792580,capex_3m_usd,2025-07-01T00:00:00Z,544000000.0,company,OVV 2025
+equity_fundamentals_quarterly,sec:0001792580,capex_3m_usd,2026-07-01T00:00:00Z,563000000.0,company,OVV 2026

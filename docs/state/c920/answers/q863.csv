@@ -1,0 +1,20 @@
+# Chain 920, q863: Which grid's next-day forecast of its demand was furthest off in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Careful: EIA-930's day-ahead demand forecast against the demand reported, the seven ISO grids: the mean of each day's absolute percentage miss (demand_forecast_ape_pct), 1 to 13 December, the days held in both years.
+# eia930_forecast_error_daily: Source: erw:forecast_error ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/forecast_error.md
+# eia930_forecast_error_daily: File holds 197508 rows, one build; rebuilt whole by each run.
+table,entity,variable,ts_utc,value,role,label
+eia930_forecast_error_daily,eia930:CISO,demand_forecast_ape_pct_mean,2025-12-01T00:00:00Z,7.788538461538461,mean,CISO 2025
+eia930_forecast_error_daily,eia930:CISO,demand_forecast_ape_pct_mean,2026-12-01T00:00:00Z,10.428384615384614,mean,CISO 2026
+eia930_forecast_error_daily,eia930:ERCO,demand_forecast_ape_pct_mean,2025-12-01T00:00:00Z,4.106363636363636,mean,ERCO 2025
+eia930_forecast_error_daily,eia930:ERCO,demand_forecast_ape_pct_mean,2026-12-01T00:00:00Z,1.071909090909091,mean,ERCO 2026
+eia930_forecast_error_daily,eia930:ISNE,demand_forecast_ape_pct_mean,2025-12-01T00:00:00Z,2.4485384615384613,mean,ISNE 2025
+eia930_forecast_error_daily,eia930:ISNE,demand_forecast_ape_pct_mean,2026-12-01T00:00:00Z,2.6913076923076926,mean,ISNE 2026
+eia930_forecast_error_daily,eia930:MISO,demand_forecast_ape_pct_mean,2025-12-01T00:00:00Z,2.350230769230769,mean,MISO 2025
+eia930_forecast_error_daily,eia930:MISO,demand_forecast_ape_pct_mean,2026-12-01T00:00:00Z,3.025461538461538,mean,MISO 2026
+eia930_forecast_error_daily,eia930:NYIS,demand_forecast_ape_pct_mean,2025-12-01T00:00:00Z,2.9791538461538463,mean,NYIS 2025
+eia930_forecast_error_daily,eia930:NYIS,demand_forecast_ape_pct_mean,2026-12-01T00:00:00Z,2.204384615384615,mean,NYIS 2026
+eia930_forecast_error_daily,eia930:PJM,demand_forecast_ape_pct_mean,2025-12-01T00:00:00Z,3.3243076923076917,mean,PJM 2025
+eia930_forecast_error_daily,eia930:PJM,demand_forecast_ape_pct_mean,2026-12-01T00:00:00Z,3.2539230769230767,mean,PJM 2026
+eia930_forecast_error_daily,eia930:SWPP,demand_forecast_ape_pct_mean,2025-12-01T00:00:00Z,14.032461538461536,mean,SWPP 2025
+eia930_forecast_error_daily,eia930:SWPP,demand_forecast_ape_pct_mean,2026-12-01T00:00:00Z,6.185769230769231,mean,SWPP 2026

@@ -1,0 +1,24 @@
+# Chain 920, q870: How many hours of November 2026 were "shoulder" hours, against every November held?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Careful: In part for California: the ERW's evening shoulder hours (shoulder_hours, hours a day, by the ERW's method), each November: ERCOT (iso:ercot) 2019 to 2026; CAISO's run (iso:caiso) ends in 2025 and its own-data series (iso:caiso_own) holds 2025 and 2026, given apart.
+# shoulder_hours_monthly: Retrieved: 20261204T183206Z (UTC) by warehouse/derived/shoulder_hours.py
+# shoulder_hours_monthly: Source: erw:shoulder_hours EIA Form EIA-930 hourly demand and net generation by energy source, the per-BA workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx), and CAISO's supply by fuel (caiso_fuel_supply); read by this run from warehouse/raw/eia930_emissions/20261130T185957Z/20261130T190026.129174Z_00004_ERCO.xlsx; warehouse/raw/eia930_emissions/20261130T185957Z/20
+# shoulder_hours_monthly: File holds 27795 rows, 2019-01-01T00:00:00Z to 2026-11-29T00:00:00Z. This run wrote 27795 rows: 27795 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+shoulder_hours_monthly,iso:caiso,shoulder_hours,2019-11-01T00:00:00Z,9.0,november,caiso 2019
+shoulder_hours_monthly,iso:caiso,shoulder_hours,2020-11-01T00:00:00Z,9.0,november,caiso 2020
+shoulder_hours_monthly,iso:caiso,shoulder_hours,2021-11-01T00:00:00Z,9.0,november,caiso 2021
+shoulder_hours_monthly,iso:caiso,shoulder_hours,2022-11-01T00:00:00Z,8.0,november,caiso 2022
+shoulder_hours_monthly,iso:caiso,shoulder_hours,2023-11-01T00:00:00Z,8.0,november,caiso 2023
+shoulder_hours_monthly,iso:caiso,shoulder_hours,2024-11-01T00:00:00Z,8.0,november,caiso 2024
+shoulder_hours_monthly,iso:caiso,shoulder_hours,2025-11-01T00:00:00Z,8.0,november,caiso 2025
+shoulder_hours_monthly,iso:caiso_own,shoulder_hours,2025-11-01T00:00:00Z,8.0,november,caiso_own 2025
+shoulder_hours_monthly,iso:caiso_own,shoulder_hours,2026-11-01T00:00:00Z,8.0,november,caiso_own 2026
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2019-11-01T00:00:00Z,5.0,november,ercot 2019
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2020-11-01T00:00:00Z,4.0,november,ercot 2020
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2021-11-01T00:00:00Z,5.0,november,ercot 2021
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2022-11-01T00:00:00Z,5.0,november,ercot 2022
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2023-11-01T00:00:00Z,5.0,november,ercot 2023
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2024-11-01T00:00:00Z,6.0,november,ercot 2024
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2025-11-01T00:00:00Z,7.0,november,ercot 2025
+shoulder_hours_monthly,iso:ercot,shoulder_hours,2026-11-01T00:00:00Z,8.0,november,ercot 2026

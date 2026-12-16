@@ -1,0 +1,33 @@
+# Chain 920, q872: What could a battery have earned in November 2026, against every November held?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Careful: In part for Texas: the ERW's battery revenue stack, a 4-hour battery, USD per MW of battery in the month, by the day-ahead strategy and with perfect foresight: CAISO's SP15 each November held (from 2023); ERCOT's hub average ends October 2026, so each October held.
+# battery_stack_monthly: Retrieved: 20261216T044443Z (UTC) by warehouse/derived/battery_stack.py
+# battery_stack_monthly: Source: erw:battery_stack ERW derived table, the battery revenue stack (docs/methods/battery_stack.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/battery_stack.md
+# battery_stack_monthly: File holds 11712 rows, 2018-01-01T00:00:00Z to 2026-12-01T00:00:00Z, rewritten by this run.
+table,entity,variable,ts_utc,value,role,label
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_total_usd_per_mw,2018-10-01T00:00:00Z,15384.9282,dayahead,ercot 2018
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_total_usd_per_mw,2019-10-01T00:00:00Z,21370.4794,dayahead,ercot 2019
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_total_usd_per_mw,2020-10-01T00:00:00Z,13770.2074,dayahead,ercot 2020
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_total_usd_per_mw,2021-10-01T00:00:00Z,29485.8025,dayahead,ercot 2021
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_total_usd_per_mw,2022-10-01T00:00:00Z,13661.1131,dayahead,ercot 2022
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_total_usd_per_mw,2023-10-01T00:00:00Z,15529.0104,dayahead,ercot 2023
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_total_usd_per_mw,2024-10-01T00:00:00Z,8001.3946,dayahead,ercot 2024
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_total_usd_per_mw,2025-10-01T00:00:00Z,6243.4587,dayahead,ercot 2025
+battery_stack_monthly,ercot:HB_HUBAVG,dayahead_4h_revenue_total_usd_per_mw,2026-10-01T00:00:00Z,5831.1669,dayahead,ercot 2026
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_4h_revenue_total_usd_per_mw,2018-10-01T00:00:00Z,19914.9083,foresight,ercot 2018
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_4h_revenue_total_usd_per_mw,2019-10-01T00:00:00Z,26326.2933,foresight,ercot 2019
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_4h_revenue_total_usd_per_mw,2020-10-01T00:00:00Z,18233.0508,foresight,ercot 2020
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_4h_revenue_total_usd_per_mw,2021-10-01T00:00:00Z,31626.4949,foresight,ercot 2021
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_4h_revenue_total_usd_per_mw,2022-10-01T00:00:00Z,16734.7775,foresight,ercot 2022
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_4h_revenue_total_usd_per_mw,2023-10-01T00:00:00Z,16518.3124,foresight,ercot 2023
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_4h_revenue_total_usd_per_mw,2024-10-01T00:00:00Z,7504.1005,foresight,ercot 2024
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_4h_revenue_total_usd_per_mw,2025-10-01T00:00:00Z,7266.9627,foresight,ercot 2025
+battery_stack_monthly,ercot:HB_HUBAVG,foresight_4h_revenue_total_usd_per_mw,2026-10-01T00:00:00Z,6266.3864,foresight,ercot 2026
+battery_stack_monthly,caiso:TH_SP15_GEN-APND,dayahead_4h_revenue_total_usd_per_mw,2023-11-01T00:00:00Z,8922.391,dayahead,caiso 2023
+battery_stack_monthly,caiso:TH_SP15_GEN-APND,dayahead_4h_revenue_total_usd_per_mw,2024-11-01T00:00:00Z,7772.1992,dayahead,caiso 2024
+battery_stack_monthly,caiso:TH_SP15_GEN-APND,dayahead_4h_revenue_total_usd_per_mw,2025-11-01T00:00:00Z,4596.5593,dayahead,caiso 2025
+battery_stack_monthly,caiso:TH_SP15_GEN-APND,dayahead_4h_revenue_total_usd_per_mw,2026-11-01T00:00:00Z,5943.0059,dayahead,caiso 2026
+battery_stack_monthly,caiso:TH_SP15_GEN-APND,foresight_4h_revenue_total_usd_per_mw,2023-11-01T00:00:00Z,9778.3638,foresight,caiso 2023
+battery_stack_monthly,caiso:TH_SP15_GEN-APND,foresight_4h_revenue_total_usd_per_mw,2024-11-01T00:00:00Z,8576.7509,foresight,caiso 2024
+battery_stack_monthly,caiso:TH_SP15_GEN-APND,foresight_4h_revenue_total_usd_per_mw,2025-11-01T00:00:00Z,4948.8729,foresight,caiso 2025
+battery_stack_monthly,caiso:TH_SP15_GEN-APND,foresight_4h_revenue_total_usd_per_mw,2026-11-01T00:00:00Z,6011.0472,foresight,caiso 2026

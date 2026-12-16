@@ -1,0 +1,19 @@
+# Chain 920, q869: How large was Texas's evening price premium in November 2026, against every November held?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:44:52Z
+# Careful: The ERW's ERCOT peak premium at the hub average (HB_HUBAVG): the median real-time price of the evening hours less the median of the midday hours (peak_minus_midday_median, USD/MWh, wholesale), each November 2015 to 2026, and each October beside it.
+# ercot_peak_premium_monthly: Retrieved: 20261216T190739Z (UTC) by warehouse/derived/ercot_peak_premium.py
+# ercot_peak_premium_monthly: Source: erw:ercot_peak_premium ERW derived metrics, ERCOT peak premium method (docs/methods/ercot_peak_premium.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_peak_premium.md
+# ercot_peak_premium_monthly: File holds 31092 rows, 2015-01-01T00:00:00Z to 2026-12-01T00:00:00Z. This run wrote 31092 rows: 0 new, 31092 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2015-11-01T00:00:00Z,0.275,november,2015
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2016-11-01T00:00:00Z,-0.065,november,2016
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2017-11-01T00:00:00Z,-0.005,november,2017
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2018-11-01T00:00:00Z,3.095,november,2018
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2019-11-01T00:00:00Z,1.365,november,2019
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2020-11-01T00:00:00Z,1.28,november,2020
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2021-11-01T00:00:00Z,10.595,november,2021
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2022-11-01T00:00:00Z,7.315,november,2022
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2023-11-01T00:00:00Z,9.095,november,2023
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2024-11-01T00:00:00Z,16.715,november,2024
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2025-11-01T00:00:00Z,24.82,november,2025
+ercot_peak_premium_monthly,ercot:HB_HUBAVG,peak_minus_midday_median,2026-11-01T00:00:00Z,23.53,november,2026
