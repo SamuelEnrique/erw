@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-15T15:29Z",
+ "written": "2026-12-16T10:51Z",
  "green_days": 0,
- "counted_to": "2026-12-14",
+ "counted_to": "2026-12-15",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -7171,6 +7171,92 @@
      "workflow": "daily prices",
      "step": "carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 91 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-12-15": {
+   "rows": 859,
+   "failed": 1,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 97
+    },
+    "daily prices": {
+     "ok": 2,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 20,
+     "skipped": 5,
+     "retried": 0,
+     "failed": 0,
+     "runs": 25
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 0,
+     "runs": 98
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 240,
+     "skipped": 10,
+     "retried": 0,
+     "failed": 1,
+     "runs": 251
+    },
+    "local:lab-desktop": {
+     "ok": 59,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 59
+    },
+    "local:portable-laptop": {
+     "ok": 2,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 2
+    },
+    "local:samueloldlaptop": {
+     "ok": 6,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 6
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-15T15:57",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "push to main refused: 5 failing tests: test_audit_curtailment_6.ClockWords.test_the_peak_hour_moves_on_standard_time, test_predict.TheFiles.test_the_places_added_follow_their_rule, test_predict.TheLon"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-15T04:21",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 92 days old (limit 28)"
+    },
+    {
+     "at": "2026-12-15T17:39",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 92 days old (limit 28)"
     }
    ]
   }
