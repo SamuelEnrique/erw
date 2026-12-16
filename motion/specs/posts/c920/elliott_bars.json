@@ -1,0 +1,164 @@
+{
+ "id": "elliott_bars",
+ "kind": "bars",
+ "title": "What a 2-hour battery in Texas would have earned each day of Winter Storm Elliott, December 2022",
+ "titleLines": 3,
+ "source": "Source: the ERW's battery revenue model (battery_stack_stress_daily, battery_stack_monthly), from ERCOT's day-ahead prices. A 2-hour battery at ERCOT's hub average on the day-ahead schedule, $ a MW of power; not what any battery earned.",
+ "rows": [
+  {
+   "label": "19",
+   "value": 290.8177,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "19 December 2022"
+  },
+  {
+   "label": "20",
+   "value": 227.4733,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "20 December 2022"
+  },
+  {
+   "label": "21",
+   "value": 188.728,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "21 December 2022"
+  },
+  {
+   "label": "22",
+   "value": 337.5433,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "22 December 2022"
+  },
+  {
+   "label": "23",
+   "value": 5192.8041,
+   "display": "$5,193",
+   "tone": "ink",
+   "tick": true,
+   "name": "23 December 2022"
+  },
+  {
+   "label": "24",
+   "value": 20617.0238,
+   "display": "$20,617",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "24 December 2022"
+  },
+  {
+   "label": "25",
+   "value": 901.1236,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "25 December 2022"
+  },
+  {
+   "label": "26",
+   "value": 631.6501,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "26 December 2022"
+  },
+  {
+   "label": "27",
+   "value": 285.7894,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "27 December 2022"
+  },
+  {
+   "label": "28",
+   "value": 204.1417,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "28 December 2022"
+  },
+  {
+   "label": "29",
+   "value": 245.2493,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "29 December 2022"
+  }
+ ],
+ "yMax": 22000,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10000,
+   "label": "10,000"
+  },
+  {
+   "v": 20000,
+   "label": "$20,000"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "a MW of power,\nthat day:"
+ },
+ "holdRow": 5,
+ "notes": [
+  {
+   "i": 5,
+   "dx": 40,
+   "dy": 40,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "Christmas Eve: more than",
+    "all of January 2026 ($11,330);",
+    "$21,371 from reserves"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q708",
+  "usd_per_mw": {
+   "2022-12-19": 290.8177,
+   "2022-12-20": 227.4733,
+   "2022-12-21": 188.728,
+   "2022-12-22": 337.5433,
+   "2022-12-23": 5192.8041,
+   "2022-12-24": 20617.0238,
+   "2022-12-25": 901.1236,
+   "2022-12-26": 631.6501,
+   "2022-12-27": 285.7894,
+   "2022-12-28": 204.1417,
+   "2022-12-29": 245.2493
+  },
+  "january_2026_usd_per_mw": 11329.8106
+ }
+}

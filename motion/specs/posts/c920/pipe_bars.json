@@ -1,0 +1,153 @@
+{
+ "id": "pipe_bars",
+ "kind": "bars",
+ "title": "Batteries and gas plants planned in the US, by how far along they are, September 2026",
+ "titleLines": 3,
+ "source": "Source: EIA's monthly list of planned generators (EIA-860M), September 2026, via ERW (generator_pipeline_by_grid). Nameplate GW of batteries and of gas-fired plants not yet running. Planned is not built. Each pair: batteries, then gas.",
+ "rows": [
+  {
+   "label": "Being built",
+   "value": 23.2986,
+   "display": "23.3",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "batteries, being built or built"
+  },
+  {
+   "label": "",
+   "value": 13.1458,
+   "display": "13.1",
+   "tone": "ink",
+   "tick": false,
+   "name": "gas, being built or built"
+  },
+  {
+   "label": "Approved,",
+   "value": 5.3624,
+   "display": "5.4",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "batteries, approved, not started"
+  },
+  {
+   "label": "",
+   "value": 5.5393,
+   "display": "5.5",
+   "tone": "ink",
+   "tick": false,
+   "name": "gas, approved, not started"
+  },
+  {
+   "label": "Waiting for",
+   "value": 15.8381,
+   "display": "15.8",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "batteries, waiting for approval"
+  },
+  {
+   "label": "",
+   "value": 12.7103,
+   "display": "12.7",
+   "tone": "ink",
+   "tick": false,
+   "name": "gas, waiting for approval"
+  },
+  {
+   "label": "Not yet",
+   "value": 20.2357,
+   "display": "20.2",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "batteries, not yet applied"
+  },
+  {
+   "label": "",
+   "value": 39.7071,
+   "display": "39.7",
+   "tone": "ink",
+   "tick": false,
+   "name": "gas, not yet applied"
+  }
+ ],
+ "yMax": 42,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40 GW"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "planned, nameplate:"
+ },
+ "holdRow": 0,
+ "notes": [
+  {
+   "i": 0,
+   "dx": 0,
+   "dy": -80,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "Batteries"
+   ]
+  },
+  {
+   "i": 1,
+   "dx": 20,
+   "dy": -40,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "Gas"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q714",
+  "gw_by_stage": {
+   "Being built or built": {
+    "battery": 23.298599999999993,
+    "gas": 13.1458
+   },
+   "Approved, not started": {
+    "battery": 5.3624,
+    "gas": 5.539300000000001
+   },
+   "Waiting for approval": {
+    "battery": 15.838099999999999,
+    "gas": 12.7103
+   },
+   "Not yet applied": {
+    "battery": 20.235699999999998,
+    "gas": 39.70709999999998
+   }
+  }
+ }
+}

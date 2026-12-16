@@ -1,0 +1,187 @@
+{
+ "id": "offers_bars",
+ "kind": "bars",
+ "title": "Share of Texas batteries' offered energy priced at or below each price, February 2026",
+ "titleLines": 3,
+ "source": "Source: ERCOT's 60-day disclosures of storage offers via ERW (ercot_storage_rt_offers_monthly, ercot_storage_dam_offers_daily). Share of the energy offered, February 2026. Offers, not sales. Each pair: real time, then day ahead; price steps in $ a MWh.",
+ "rows": [
+  {
+   "label": "$0",
+   "value": 0.4713,
+   "display": "",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "real time, $0 or less"
+  },
+  {
+   "label": "",
+   "value": 0.5076,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "day ahead, $0 or less"
+  },
+  {
+   "label": "$25",
+   "value": 8.2823,
+   "display": "",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "real time, $25 or less"
+  },
+  {
+   "label": "",
+   "value": 3.5176,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "day ahead, $25 or less"
+  },
+  {
+   "label": "$50",
+   "value": 27.0733,
+   "display": "",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "real time, $50 or less"
+  },
+  {
+   "label": "",
+   "value": 7.0419,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "day ahead, $50 or less"
+  },
+  {
+   "label": "$100",
+   "value": 40.7167,
+   "display": "41%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "real time, $100 or less"
+  },
+  {
+   "label": "",
+   "value": 8.7108,
+   "display": "9%",
+   "tone": "ink",
+   "tick": false,
+   "name": "day ahead, $100 or less"
+  },
+  {
+   "label": "$250",
+   "value": 48.165,
+   "display": "",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "real time, $250 or less"
+  },
+  {
+   "label": "",
+   "value": 9.7432,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "day ahead, $250 or less"
+  },
+  {
+   "label": "$1,000",
+   "value": 52.172,
+   "display": "",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "real time, $1,000 or less"
+  },
+  {
+   "label": "",
+   "value": 12.6088,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "day ahead, $1,000 or less"
+  }
+ ],
+ "yMax": 60,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40"
+  },
+  {
+   "v": 60,
+   "label": "60%"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of the energy offered at\nor below the price:"
+ },
+ "holdRow": 6,
+ "notes": [
+  {
+   "i": 0,
+   "dx": 0,
+   "dy": -250,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "Real time"
+   ]
+  },
+  {
+   "i": 1,
+   "dx": 30,
+   "dy": -60,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "Day ahead"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q710",
+  "rt_share_pct": {
+   "0": 0.4713,
+   "1000": 52.172,
+   "100": 40.7167,
+   "250": 48.165,
+   "25": 8.2823,
+   "50": 27.0733
+  },
+  "da_share_pct": {
+   "0": 0.5076341103289133,
+   "25": 3.517605697344253,
+   "50": 7.041928874570189,
+   "100": 8.710843896696328,
+   "250": 9.74324875982252,
+   "1000": 12.60876748136861
+  }
+ }
+}
