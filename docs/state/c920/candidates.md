@@ -1759,3 +1759,61 @@ All 30 films were rendered, square and Reels, mended over seven rounds, and chec
 - Not offered as films, stills only: `ie_bars`, `quake_bars`, `bigload_bars`, `ppa_bars`, `reserve_bars`. In each, one bar stands far above the rest, and 29% to 41% of the last frame stays empty.
 - No films: V1 (Samuel's ruling on the year), X3 and S3 (for the trade, stills or none, as planned).
 - On Samuel's review page these are items 63 to 80.
+
+## Part AA: the 20 answers (q481 to q500)
+
+**The questions and the two routes.**
+- The questions are in `questions_aa.md`, committed before any table was opened for them. The tables' shapes were then read (`runs/c920/shapes_aa*.py`, `shapes_aa1.txt` to `shapes_aa3.txt`).
+- **Route 2 was written first** (`count_csv_aa.py`, committed before route 1's code). The first runs found four things the questions assumed and the tables do not hold, and route 2 was amended and committed each time, still before route 1: no lower-48 row in the forecast table (q481 is counted by region), crude production held from 2015 only (q486 is set against 2015), efficiency programs ending in 2019 (q498), and initial licence renewals only (q494). It was extended first again for the kept finding. It recounts 227 figures with the csv module alone, 0 differ (`count_check_aa.txt`).
+- Route 1 is `answers/build_aa.py`, with its body in `runs/c920/body_aa.py`. Every reprint agrees.
+- **Faults were checked before the panel** (`runs/c920/precheck_y25.py`): California's community choice suppliers report their homes as energy-only sales, so q497's count includes them.
+- The panel's round is `docs/reviews/yearend-2026-12-15/round_y25.md`. Every claim of its batch was checked before it was sent (`runs/c920/check_batch25.py`, 9 checks).
+
+| Q | Finding, short | To panel? | Panel (Y25) |
+|---|---|---|---|
+| q481 | the day-ahead demand forecast misses more on Christmas Day in 60 of 94 region-Decembers (2018 to 2025): median 3.3% of the day's demand against 2.5% | yes | T12: dead (60 of 94 is a modest tilt) |
+| q482 | this winter's reserve refused (no grid's 2026-27 assessment held); CAISO summer 2026 30.8% against 25% required | no: refused as asked | |
+| q483 | working gas storage capacity, July 2026 4.82 trillion cubic feet against 4.81 in July 2016; 408 fields against 415 | no: flat, for a note | |
+| q484 | the Permian 49% of US crude, January to July 2026 (6.7 million barrels a day), against 22% in 2016; higher every year since 2015 | yes | T4: **trade** |
+| q485 | federal and Native American land and water 29% of US oil in 2025, against 24% in 2015 | no: near, not exact (two measures of oil) | |
+| q486 | gas plant liquids 35% of crude and liquids' barrels in 2025, against 26% in 2015; 2.1 to 7.5 million barrels a day since 2010 | no: kept for a later round | |
+| q487 | Wyoming 37% of US coal in 2024, more than West Virginia and Kentucky together | yes | T11: dead (the outsider stopped every draw, no professional) |
+| q488 | refineries' crude lighter: API gravity 33.8 in 2025 against 30.2 in 2008 | no: weak | |
+| q489 | oil from the Gulf's federal leases, 711 million barrels in 2025, the most since 1996 (the first year held) | yes | T10: dead (no investor stopped) |
+| q490 | the EU's crude: Russia 25% in 2021, 2% in 2025; Norway 14% and the US 13% in 2025 | yes | T6: dead (known) |
+| q491 | the EU's import dependency 57% in 2024, against 54% in 2014; the most 62.5% in 2022 | no: weak | |
+| q492 | CO2 for each kWh: Britain 147 g in 2025 (338 in 2015); the lower 48 about 345 | yes | T8: dead (two measures) |
+| q493 | Canada's dams 57% of its power, January to July 2026, 3.3% more than in 2025 | no: weak | |
+| q494 | the renewals to 80 years refused (not held); 63 plants renewed to 60 years, 100 units | no: refused as asked | |
+| q495 | ten years ago refused; 6 advanced reactor applications under review, 4 to build | no: refused in part | |
+| q496 | 7 new hydropower projects under construction, 14 MW; 59.3 GW of pumped storage in the pipeline | no: a plan is not a plant | |
+| q497 | 21 million homes buy from a company other than their utility, 15% in 2025 against 13% in 2015 | yes | T3: dead (the rise is California's community choice) |
+| q498 | last year refused (the table ends in 2019); 57 million MWh saved in 2019 | no: refused in part, old | |
+| q499 | fuel for each MWh, 2025: nuclear $6.64, gas turbines $24.61, steam plants $30.62 | yes | T7: dead (fuel alone flatters nuclear) |
+| q500 | energy use not a record: January to August 2026 0.4% less than 2025, 3% less than 2007, eleventh of 54 years | yes | T1: dead (argues against a claim nobody made) |
+
+## The finding kept from round Y25: one, for the trade
+
+**Y5 (kept, for the trade). Nearly half of America's crude oil now comes from one basin (q484).**
+- **Finding:** "Nearly half of America's crude oil now comes from one basin. From January to July 2026 the Permian, in West Texas and southeastern New Mexico, gave 49% of the country's crude, 6.7 million barrels a day, against 22% in the same months of 2016. Its share has risen every year since 2015, the first year EIA's basin series holds."
+- **The one number:** 49%.
+- **Why now:** the turn of the year, when next year's output and pipelines are planned.
+- **Source line:** "Source: EIA, Short-Term Energy Outlook (crude oil by basin) and Petroleum Supply Monthly (field production of crude oil, and by state), via ERW (eia_basin_production_monthly, eia_petroleum_snd_monthly, eia_crude_production_state_monthly). January to July of each year, barrels a day. The basin series is EIA's estimate."
+- **Be careful about:**
+  - The Permian figure is EIA's own estimate in its outlook, set against the country's reported field production; both count lease condensate.
+  - January to July only: the newest month held is July 2026.
+- **Readers:** round Y25, T4: every investor stopped in every draw, the engineer in two of three; two pass-ons (midstream and Texas gas-for-power deal teams); no fault named.
+- **Stills and films (specs written, `build_specs_aa.py`):**
+  - `permian_run`: the Permian's share of US crude, January to July of each year, 2015 to 2026.
+  - `permian_map`: each state's change in crude, January to July 2016 to 2026, barrels a day.
+  - `permian_level_map` (still only): each state's crude, January to July 2026.
+- **The map.** Measures proposed:
+  1. each state's change in crude since 2016;
+  2. each state's crude in 2026;
+  3. each state's share of the country's crude.
+
+  Measures 1 and 2 are drawn. Measure 1 carries the post: the rise is in Texas and New Mexico. Measure 3 is not drawn: it is measure 2 divided by one number, so it adds nothing.
+
+**Dead in Part AA.**
+- **Failed the panel:** q481, q487, q489, q490, q492, q497, q499 and q500.
+- **Not sent:** q482 and q494 (refused as asked); q495 and q498 (refused in part); q483, q485, q486, q488, q491, q493 and q496 (flat, weak, near or planned).
