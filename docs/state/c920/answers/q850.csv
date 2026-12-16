@@ -1,0 +1,55 @@
+# Chain 920, q850: Which piece of a big grid used the most more power in the first days of December 2026 than in the same days of 2025?
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Careful: In part: eia930_subba_demand_hourly begins 16 September 2026, so no December 2025. EIA-930's hourly demand of the pieces (subregions) of the big grids, MW each hour taken as MWh: 1 to 13 December 2026 (UTC days) against 1 to 13 November 2026; a piece counts when it holds every hour of both spans. The fastest growth is also given among pieces using at least 1,000 MW on average in November. December against November is mostly the season's heating and lighting, not growth.
+# eia930_subba_demand_hourly: Retrieved: 20261215T184335Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 59
+# eia930_subba_demand_hourly: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/
+# eia930_subba_demand_hourly: File holds 187211 rows, one snapshot; the previous file held 187211 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia930_subba_demand_hourly,eia930_subba:BHBA:BASI,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,13.625947222651803,change_pct,Basin Electric Power Cooperative (Black Hills Energy)
+eia930_subba_demand_hourly,eia930_subba:BHBA:SDE,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,10.285212907698483,change_pct,Black Hills Energy South Dakota Electric (Black Hills Energy)
+eia930_subba_demand_hourly,eia930_subba:BHBA:WYE,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,12.595646894888235,change_pct,Black Hills Energy Wyoming Electric (Black Hills Energy)
+eia930_subba_demand_hourly,eia930_subba:MISO:0001,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,5.599554763782,change_pct,"Zone 1 (Midcontinent Independent System Operator, Inc.)"
+eia930_subba_demand_hourly,eia930_subba:MISO:0004,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,9.147057957856664,change_pct,"Zone 4 (Midcontinent Independent System Operator, Inc.)"
+eia930_subba_demand_hourly,eia930_subba:MISO:0006,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,7.033098166524243,change_pct,"Zone 6 (Midcontinent Independent System Operator, Inc.)"
+eia930_subba_demand_hourly,eia930_subba:MISO:0027,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,3.1265840318359883,change_pct,"Zones 2 and 7 (Midcontinent Independent System Operator, Inc.)"
+eia930_subba_demand_hourly,eia930_subba:MISO:0035,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,8.161904834015377,change_pct,"Zones 3 and 5 (Midcontinent Independent System Operator, Inc.)"
+eia930_subba_demand_hourly,eia930_subba:MISO:8910,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,4.539800334950095,change_pct,"Zones 8, 9, and 10 (Midcontinent Independent System Operator, Inc.)"
+eia930_subba_demand_hourly,eia930_subba:NYIS:ZONA,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,10.975351191389148,change_pct,West (New York Independent System Operator)
+eia930_subba_demand_hourly,eia930_subba:NYIS:ZONB,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,10.407743337338893,change_pct,Genesee (New York Independent System Operator)
+eia930_subba_demand_hourly,eia930_subba:NYIS:ZONC,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,9.929433500342789,change_pct,Central (New York Independent System Operator)
+eia930_subba_demand_hourly,eia930_subba:NYIS:ZOND,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,4.608058648019164,change_pct,North (New York Independent System Operator)
+eia930_subba_demand_hourly,eia930_subba:NYIS:ZONE,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,10.382074668506247,change_pct,Mohawk Valley (New York Independent System Operator)
+eia930_subba_demand_hourly,eia930_subba:NYIS:ZONF,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,4.511883944656048,change_pct,Capital (New York Independent System Operator)
+eia930_subba_demand_hourly,eia930_subba:NYIS:ZONG,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,8.103617229772908,change_pct,Hudson Valley (New York Independent System Operator)
+eia930_subba_demand_hourly,eia930_subba:NYIS:ZONH,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,16.78835156293377,change_pct,Millwood (New York Independent System Operator)
+eia930_subba_demand_hourly,eia930_subba:NYIS:ZONI,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,6.062856718447374,change_pct,Dunwoodie (New York Independent System Operator)
+eia930_subba_demand_hourly,eia930_subba:NYIS:ZONJ,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,3.490252396601745,change_pct,New York City (New York Independent System Operator)
+eia930_subba_demand_hourly,eia930_subba:NYIS:ZONK,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,8.394483772908767,change_pct,Long Island (New York Independent System Operator)
+eia930_subba_demand_hourly,eia930_subba:PNM:ACMA,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,2.2796352583586588,change_pct,City of Acoma Pueblo (Public Service Company of New Mexico)
+eia930_subba_demand_hourly,eia930_subba:PNM:CYGA,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,-11.467169337103368,change_pct,City of Gallup (Public Service Company of New Mexico)
+eia930_subba_demand_hourly,eia930_subba:PNM:Frep,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,25.843964245422193,change_pct,Freeport (Public Service Company of New Mexico)
+eia930_subba_demand_hourly,eia930_subba:PNM:Jica,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,28.421052631578945,change_pct,Jicarilla Apache Nation (Public Service Company of New Mexico)
+eia930_subba_demand_hourly,eia930_subba:PNM:KAFB,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,1.5854750031965237,change_pct,Kirtland Air Force Base (Public Service Company of New Mexico)
+eia930_subba_demand_hourly,eia930_subba:PNM:LAC,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,8.418293038159042,change_pct,Los Alamos County (Public Service Company of New Mexico)
+eia930_subba_demand_hourly,eia930_subba:PNM:PNM,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,14.622089441912035,change_pct,PNM System Firm Load (Public Service Company of New Mexico)
+eia930_subba_demand_hourly,eia930_subba:PNM:TSGT,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,18.27868004551567,change_pct,Tri-State Generation and Transmission (Public Service Company of New Mexico)
+eia930_subba_demand_hourly,eia930_subba:SWPP:CSWS,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,5.9067905690048494,change_pct,AEPW American Electric Power West (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:EDE,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,10.297003868537779,change_pct,Empire District Electric Company (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:GRDA,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,0.6565398575077319,change_pct,Grand River Dam Authority (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:INDN,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,6.61461877305447,change_pct,Independence Power & Light (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:KACY,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,4.946537144454544,change_pct,Kansas City Board of Public Utilities (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:KCPL,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,11.362600149455627,change_pct,Kansas City Power & Light (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:LES,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,10.913392581868875,change_pct,Lincoln Electric System (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:MPS,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,8.665268595833918,change_pct,KCP&L Greater Missouri Operations (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:NPPD,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,6.514226067668627,change_pct,Nebraska Public Power District (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:OKGE,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,4.331075058380374,change_pct,Oklahoma Gas and Electric Co. (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:OPPD,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,4.81747436285016,change_pct,Omaha Public Power District (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:SECI,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,4.979887253276427,change_pct,Sunflower Electric (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:SPRM,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,5.768466363539404,change_pct,City of Springfield (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:SPS,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,10.820041996893014,change_pct,Southwestern Public Service Company (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:WAUE,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,1.081273894958823,change_pct,Western Area Power Upper Great Plains East (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:WFEC,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,15.149513034250205,change_pct,Western Farmers Electric Cooperative (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPP:WR,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,9.667669420346092,change_pct,Westar Energy (Southwest Power Pool)
+eia930_subba_demand_hourly,eia930_subba:SWPW:PRPA,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,13.420495534375764,change_pct,Platte River Power Authority - PRPA (Southwest Power Pool West Balancing Authority Area)
+eia930_subba_demand_hourly,eia930_subba:SWPW:WACM,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,15.442156780018568,change_pct,Western Area Power Administration - Colorado Missouri Region - WACM (Southwest Power Pool West Balancing Authority Area)
+eia930_subba_demand_hourly,eia930_subba:SWPW:WAUW,demand_change_pct_dec_vs_nov,2026-12-01T00:00:00Z,14.326511185149936,change_pct,Western Area Power Administration - Upper Great Plains West - WAUW (Southwest Power Pool West Balancing Authority Area)

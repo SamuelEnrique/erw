@@ -1,0 +1,15 @@
+# Chain 920, q852: Which of Texas's load zones paid the most for power in real time in the first days of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Careful: In part: the table holds real-time prices for four load zones only (Houston, North, South, West; the other four day-ahead only). ERCOT's real-time settlement point price, USD per MWh, every 15 minutes: the mean and the highest of 1 to 12 December, Central days (the last whole day held in 2026), 2026 against 2025.
+# ercot_zone_prices_history: Retrieved: 20261215T143026Z (UTC) by warehouse/connectors/ercot_zone_prices.py --write, from the workbooks its --pull saved; each row's retrieved_at is the time its own workbook was downloaded and vintage the time ERCOT published it
+# ercot_zone_prices_history: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
+# ercot_zone_prices_history: Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER
+table,entity,variable,ts_utc,value,role,label
+ercot_zone_prices_history,ercot:LZ_HOUSTON,spp_rtm_mean_1_to_12_december,2025-12-01T06:00:00Z,38.18763888888889,mean,LZ_HOUSTON 2025
+ercot_zone_prices_history,ercot:LZ_HOUSTON,spp_rtm_mean_1_to_12_december,2026-12-01T06:00:00Z,30.602378472222224,mean,LZ_HOUSTON 2026
+ercot_zone_prices_history,ercot:LZ_NORTH,spp_rtm_mean_1_to_12_december,2025-12-01T06:00:00Z,45.14162326388889,mean,LZ_NORTH 2025
+ercot_zone_prices_history,ercot:LZ_NORTH,spp_rtm_mean_1_to_12_december,2026-12-01T06:00:00Z,22.427170138888886,mean,LZ_NORTH 2026
+ercot_zone_prices_history,ercot:LZ_SOUTH,spp_rtm_mean_1_to_12_december,2025-12-01T06:00:00Z,49.70608506944445,mean,LZ_SOUTH 2025
+ercot_zone_prices_history,ercot:LZ_SOUTH,spp_rtm_mean_1_to_12_december,2026-12-01T06:00:00Z,23.698428819444445,mean,LZ_SOUTH 2026
+ercot_zone_prices_history,ercot:LZ_WEST,spp_rtm_mean_1_to_12_december,2025-12-01T06:00:00Z,55.324878472222224,mean,LZ_WEST 2025
+ercot_zone_prices_history,ercot:LZ_WEST,spp_rtm_mean_1_to_12_december,2026-12-01T06:00:00Z,26.36818576388889,mean,LZ_WEST 2026

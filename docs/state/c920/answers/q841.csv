@@ -1,0 +1,39 @@
+# Chain 920, q841: Which fuel made the most of the lower 48's electricity in the first two weeks of December 2026, and how did its share compare with September's?
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Careful: In part: eia930_all_generation begins 26 August 2026, so no December 2025. EIA-930's hourly net generation of the lower 48 by fuel, MW in each hour taken as MWh: each fuel's share of all net generation (net_generation_mw), 1 to 14 December 2026 (UTC days, the last whole day held) against 1 to 30 September 2026. A fuel missing in an hour counts as zero in that hour.
+# eia930_all_generation: Rebuilt from the ERW archive by warehouse/archive/restore.py through the session 29 map (warehouse/metadata/table_migrations.csv), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia930_all_generation: Retrieved: 20261216T080357Z (UTC), the newest retrieval of its members (eia930_us48_generation); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.
+# eia930_all_generation: Source: eia:electricity/rto/fuel-type-data Form EIA-930, Hourly Electric Grid Monitor: hourly net generation by energy source, https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_all_generation,eia930:US48,net_generation_battery_share_pct,2026-12-01T00:00:00Z,0.1079071979789278,dec,battery
+eia930_all_generation,eia930:US48,net_generation_coal_share_pct,2026-12-01T00:00:00Z,14.372578153399314,dec,coal
+eia930_all_generation,eia930:US48,net_generation_geothermal_share_pct,2026-12-01T00:00:00Z,0.24297014444832862,dec,geothermal
+eia930_all_generation,eia930:US48,net_generation_hydro_share_pct,2026-12-01T00:00:00Z,5.289657301739149,dec,hydro
+eia930_all_generation,eia930:US48,net_generation_natural_gas_share_pct,2026-12-01T00:00:00Z,40.13478946917644,dec,natural_gas
+eia930_all_generation,eia930:US48,net_generation_nuclear_share_pct,2026-12-01T00:00:00Z,20.072932617985728,dec,nuclear
+eia930_all_generation,eia930:US48,net_generation_oil_share_pct,2026-12-01T00:00:00Z,0.08620383150078649,dec,oil
+eia930_all_generation,eia930:US48,net_generation_other_share_pct,2026-12-01T00:00:00Z,1.3988026614871178,dec,other
+eia930_all_generation,eia930:US48,net_generation_other_storage_share_pct,2026-12-01T00:00:00Z,-3.1784901552592638e-06,dec,other_storage
+eia930_all_generation,eia930:US48,net_generation_pumped_storage_share_pct,2026-12-01T00:00:00Z,0.047366495991704595,dec,pumped_storage
+eia930_all_generation,eia930:US48,net_generation_solar_share_pct,2026-12-01T00:00:00Z,4.745041448878375,dec,solar
+eia930_all_generation,eia930:US48,net_generation_solar_with_battery_share_pct,2026-12-01T00:00:00Z,0.06321254081173414,dec,solar_with_battery
+eia930_all_generation,eia930:US48,net_generation_unknown_share_pct,2026-12-01T00:00:00Z,0.0,dec,unknown
+eia930_all_generation,eia930:US48,net_generation_unknown_storage_share_pct,2026-12-01T00:00:00Z,-0.09656507370890063,dec,unknown_storage
+eia930_all_generation,eia930:US48,net_generation_wind_share_pct,2026-12-01T00:00:00Z,13.52997122010661,dec,wind
+eia930_all_generation,eia930:US48,net_generation_wind_with_battery_share_pct,2026-12-01T00:00:00Z,0.0,dec,wind_with_battery
+eia930_all_generation,eia930:US48,net_generation_battery_share_pct,2026-09-01T00:00:00Z,0.11988598528718097,sep,battery
+eia930_all_generation,eia930:US48,net_generation_coal_share_pct,2026-09-01T00:00:00Z,17.372320562323214,sep,coal
+eia930_all_generation,eia930:US48,net_generation_geothermal_share_pct,2026-09-01T00:00:00Z,0.22985129360296805,sep,geothermal
+eia930_all_generation,eia930:US48,net_generation_hydro_share_pct,2026-09-01T00:00:00Z,4.022849074361832,sep,hydro
+eia930_all_generation,eia930:US48,net_generation_natural_gas_share_pct,2026-09-01T00:00:00Z,42.806357981140415,sep,natural_gas
+eia930_all_generation,eia930:US48,net_generation_nuclear_share_pct,2026-09-01T00:00:00Z,17.156041222896235,sep,nuclear
+eia930_all_generation,eia930:US48,net_generation_oil_share_pct,2026-09-01T00:00:00Z,0.15719163135898165,sep,oil
+eia930_all_generation,eia930:US48,net_generation_other_share_pct,2026-09-01T00:00:00Z,1.4062753339699037,sep,other
+eia930_all_generation,eia930:US48,net_generation_other_storage_share_pct,2026-09-01T00:00:00Z,0.0,sep,other_storage
+eia930_all_generation,eia930:US48,net_generation_pumped_storage_share_pct,2026-09-01T00:00:00Z,0.00857963028354387,sep,pumped_storage
+eia930_all_generation,eia930:US48,net_generation_solar_share_pct,2026-09-01T00:00:00Z,7.788359948789023,sep,solar
+eia930_all_generation,eia930:US48,net_generation_solar_with_battery_share_pct,2026-09-01T00:00:00Z,0.1391539423040992,sep,solar_with_battery
+eia930_all_generation,eia930:US48,net_generation_unknown_share_pct,2026-09-01T00:00:00Z,0.0,sep,unknown
+eia930_all_generation,eia930:US48,net_generation_unknown_storage_share_pct,2026-09-01T00:00:00Z,-0.016596785487425224,sep,unknown_storage
+eia930_all_generation,eia930:US48,net_generation_wind_share_pct,2026-09-01T00:00:00Z,8.868448104730728,sep,wind
+eia930_all_generation,eia930:US48,net_generation_wind_with_battery_share_pct,2026-09-01T00:00:00Z,0.0,sep,wind_with_battery

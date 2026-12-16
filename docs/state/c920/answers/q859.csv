@@ -1,0 +1,21 @@
+# Chain 920, q859: Which grid brought in the most power from its neighbours in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_as.py, 2026-12-16T19:17:54Z
+# Careful: EIA-930's daily total interchange of the seven ISO grids, MWh (positive: more sent out than brought in; negative: a net import), summed over the days of 1 to 14 December held in both years for that grid (ERCOT misses three days of December 2025, CAISO and ISO-NE one of 2026).
+# eia930_daily_total_interchange: Retrieved: 20261216T184053Z (UTC) by warehouse/connectors/eia930_daily_total_interchange.py (2,136 rows pulled this run; earlier months from checkpoints)
+# eia930_daily_total_interchange: Source: eia930:daily_total_interchange U.S. Energy Information Administration, Form EIA-930, daily total interchange by balancing authority (API route electricity/rto/daily-region-data, type TI), https://www.eia.gov/electricity/gridmonitor/
+# eia930_daily_total_interchange: File holds 219119 rows, 2019-01-01T00:00:00Z to 2026-12-15T00:00:00Z. This run wrote 219119 rows: 219119 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_daily_total_interchange,eia930:CISO,total_interchange_mwh_1_to_14_december,2025-12-01T00:00:00Z,-2062337.0,interchange,CISO 2025
+eia930_daily_total_interchange,eia930:CISO,total_interchange_mwh_1_to_14_december,2026-12-01T00:00:00Z,-1733753.0,interchange,CISO 2026
+eia930_daily_total_interchange,eia930:ERCO,total_interchange_mwh_1_to_14_december,2025-12-01T00:00:00Z,-39687.0,interchange,ERCO 2025
+eia930_daily_total_interchange,eia930:ERCO,total_interchange_mwh_1_to_14_december,2026-12-01T00:00:00Z,-1602.0,interchange,ERCO 2026
+eia930_daily_total_interchange,eia930:ISNE,total_interchange_mwh_1_to_14_december,2025-12-01T00:00:00Z,-408918.0,interchange,ISNE 2025
+eia930_daily_total_interchange,eia930:ISNE,total_interchange_mwh_1_to_14_december,2026-12-01T00:00:00Z,-358285.0,interchange,ISNE 2026
+eia930_daily_total_interchange,eia930:MISO,total_interchange_mwh_1_to_14_december,2025-12-01T00:00:00Z,-48755.0,interchange,MISO 2025
+eia930_daily_total_interchange,eia930:MISO,total_interchange_mwh_1_to_14_december,2026-12-01T00:00:00Z,-512116.0,interchange,MISO 2026
+eia930_daily_total_interchange,eia930:NYIS,total_interchange_mwh_1_to_14_december,2025-12-01T00:00:00Z,-557496.0,interchange,NYIS 2025
+eia930_daily_total_interchange,eia930:NYIS,total_interchange_mwh_1_to_14_december,2026-12-01T00:00:00Z,-502319.0,interchange,NYIS 2026
+eia930_daily_total_interchange,eia930:PJM,total_interchange_mwh_1_to_14_december,2025-12-01T00:00:00Z,520122.0,interchange,PJM 2025
+eia930_daily_total_interchange,eia930:PJM,total_interchange_mwh_1_to_14_december,2026-12-01T00:00:00Z,302429.0,interchange,PJM 2026
+eia930_daily_total_interchange,eia930:SWPP,total_interchange_mwh_1_to_14_december,2025-12-01T00:00:00Z,219637.0,interchange,SWPP 2025
+eia930_daily_total_interchange,eia930:SWPP,total_interchange_mwh_1_to_14_december,2026-12-01T00:00:00Z,49435.0,interchange,SWPP 2026

@@ -300,7 +300,7 @@ def kind_ercot(f):
 
 def kind_spp(f):
     k = f.split(" - ")[0].strip()
-    return {"WIND": "Wind", "": "(blank)"}.get(k, k)
+    return "Wind" if k.lower() == "wind" else "(blank)" if k == "" else k
 
 
 def queue(q, table, kind, last_md):
