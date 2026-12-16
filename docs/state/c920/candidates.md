@@ -2126,7 +2126,7 @@ Scored for round Y34 (nine sent): q665 battery power against stored energy, q668
 - **Source line:** "Source: ERCOT real-time settlement point prices via ERW (ercot_peak_premium_monthly). Median of 15-minute prices at ERCOT's hub average, noon to 4 pm Central; January 2015 to November 2026."
 - **Be careful about:**
   - Wholesale, not a bill.
-  - The lowest of 144 months, spring months included (next February 2024, $4.93; March 2024, $7.88).
+  - The lowest of 144 months, spring months included (next February 2024, $4.925; March 2024, $7.88).
   - "At least a quarter": the first quartile was -$1.02.
   - Same table as Y15: if both are drawn, they are one story.
 - **Readers:** round Y34, T3: every investor and every engineer stopped in every draw; four pass-ons ("to a Texas storage developer, because February, not spring, holding the low is new to me", E d3).

@@ -1,0 +1,94 @@
+ok   batdur: the grids held: said ['CAISO', 'ERCOT', 'ISO-NE', 'MISO', 'NYISO', 'PJM', 'SPP', 'none'], figure ['CAISO', 'ERCOT', 'ISO-NE', 'MISO', 'NYISO', 'PJM', 'SPP', 'none']
+ok   batdur: ISO-NE MW as route 1: said 1026.5999999999997, figure 1026.6
+ok   batdur: ISO-NE hours as route 1: said 2.0755893239820784, figure 2.075589323982077
+ok   batdur: CAISO MW as route 1: said 17265.5, figure 17265.5
+ok   batdur: CAISO hours as route 1: said 3.459285859083142, figure 3.459285859083143
+ok   batdur: none MW as route 1: said 16245.4, figure 16245.4
+ok   batdur: none hours as route 1: said 3.338268063574921, figure 3.33826806357492
+ok   batdur: PJM MW as route 1: said 694.7000000000002, figure 694.7
+ok   batdur: PJM hours as route 1: said 2.2526270332517626, figure 2.2526270332517635
+ok   batdur: NYISO MW as route 1: said 268.7, figure 268.7
+ok   batdur: NYISO hours as route 1: said 2.830666170450316, figure 2.8306661704503164
+ok   batdur: ERCOT MW as route 1: said 19604.899999999998, figure 19604.9
+ok   batdur: ERCOT hours as route 1: said 1.6843034139424335, figure 1.6843034139424327
+ok   batdur: MISO MW as route 1: said 1175.8999999999999, figure 1175.9
+ok   batdur: MISO hours as route 1: said 2.933837911387023, figure 2.9338379113870228
+ok   batdur: SPP MW as route 1: said 490.5, figure 490.5
+ok   batdur: SPP hours as route 1: said 3.281345565749235, figure 3.2813455657492354
+ok   batdur: said: 19.6 GW against 17.3 GW; 33.0 GWh against 59.7 GWh; 1.7 and 3.5 hours; Texas the shortest of every grid, California the longest: said (19.6, 17.3, 33.0, 59.7, 1.7, 3.5, 'ERCOT', 'CAISO'), figure (19.6, 17.3, 33.0, 59.7, 1.7, 3.5, 'ERCOT', 'CAISO')
+ok   batdur: ERCOT in service by 2019 as route 1: said 107.2, figure 107.2
+ok   batdur: ERCOT in service by 2020 as route 1: said 218.4, figure 218.4
+ok   batdur: ERCOT in service by 2021 as route 1: said 820.8999999999997, figure 820.9
+ok   batdur: ERCOT in service by 2022 as route 1: said 2129.9999999999995, figure 2130.0
+ok   batdur: ERCOT in service by 2023 as route 1: said 4173.5, figure 4173.5
+ok   batdur: ERCOT in service by 2024 as route 1: said 8293.8, figure 8293.800000000001
+ok   batdur: ERCOT in service by 2025 as route 1: said 13909.3, figure 13909.300000000001
+ok   batdur: ERCOT in service by 2026 as route 1: said 19604.899999999998, figure 19604.9
+ok   batdur: CAISO in service by 2019 as route 1: said 181.2, figure 181.2
+ok   batdur: CAISO in service by 2020 as route 1: said 542.3000000000001, figure 542.3000000000001
+ok   batdur: CAISO in service by 2021 as route 1: said 2188.4, figure 2188.4
+ok   batdur: CAISO in service by 2022 as route 1: said 4681.200000000001, figure 4681.2
+ok   batdur: CAISO in service by 2023 as route 1: said 7802.900000000001, figure 7802.9
+ok   batdur: CAISO in service by 2024 as route 1: said 11441.800000000001, figure 11441.8
+ok   batdur: CAISO in service by 2025 as route 1: said 15777.300000000001, figure 15777.3
+ok   batdur: CAISO in service by 2026 as route 1: said 17265.5, figure 17265.5
+ok   batdur: said: Texas passes California in 2026 (units in service in October 2026, by the year each started): said 2026, figure 2026
+ok   batdur: said: 2026 at 19.6 GW and 17.3 GW is the whole fleet: said (19.6, 17.3), figure (19.6, 17.3)
+note batdur: hours {'ERCOT': 1.68, 'ISO-NE': 2.08, 'PJM': 2.25, 'NYISO': 2.83, 'MISO': 2.93, 'SPP': 3.28, 'none': 3.34, 'CAISO': 3.46}
+ok   febmid: Februaries held, 2015 to 2026: said ([2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]), figure ([2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026])
+ok   febmid: 2015 midday as route 1: said 20.565, figure 20.565
+ok   febmid: 2015 evening as route 1: said 21.395, figure 21.395
+ok   febmid: 2016 midday as route 1: said 14.875, figure 14.875
+ok   febmid: 2016 evening as route 1: said 16.295, figure 16.295
+ok   febmid: 2017 midday as route 1: said 20.37, figure 20.37
+ok   febmid: 2017 evening as route 1: said 20.22, figure 20.22
+ok   febmid: 2018 midday as route 1: said 19.655, figure 19.655
+ok   febmid: 2018 evening as route 1: said 19.82, figure 19.82
+ok   febmid: 2019 midday as route 1: said 18.67, figure 18.67
+ok   febmid: 2019 evening as route 1: said 19.86, figure 19.86
+ok   febmid: 2020 midday as route 1: said 15.94, figure 15.94
+ok   febmid: 2020 evening as route 1: said 17.415, figure 17.415
+ok   febmid: 2021 midday as route 1: said 18.72, figure 18.72
+ok   febmid: 2021 evening as route 1: said 22.415, figure 22.415
+ok   febmid: 2022 midday as route 1: said 23.12, figure 23.12
+ok   febmid: 2022 evening as route 1: said 28.385, figure 28.385
+ok   febmid: 2023 midday as route 1: said 10.625, figure 10.625
+ok   febmid: 2023 evening as route 1: said 16.38, figure 16.38
+ok   febmid: 2024 midday as route 1: said 4.925, figure 4.925
+ok   febmid: 2024 evening as route 1: said 17.69, figure 17.69
+ok   febmid: 2025 midday as route 1: said 17.48, figure 17.48
+ok   febmid: 2025 evening as route 1: said 28.995, figure 28.995
+ok   febmid: 2026 midday as route 1: said 2.99, figure 2.99
+ok   febmid: 2026 evening as route 1: said 25.89, figure 25.89
+ok   febmid: said: $2.99, the lowest of all 144 months from January 2015; $25.89 in the evening; next February 2024 $4.925, March 2024 $7.88; q1 below zero: said (2.99, '2026-02', 144, '2015-01', 25.89, '2024-02', 4.925, '2024-03', 7.88, True), figure (2.99, '2026-02', 144, '2015-01', 25.89, '2024-02', 4.925, '2024-03', 7.88, True)
+note febmid: February midday {2015: 20.565, 2016: 14.875, 2017: 20.37, 2018: 19.655, 2019: 18.67, 2020: 15.94, 2021: 18.72, 2022: 23.12, 2023: 10.625, 2024: 4.925, 2025: 17.48, 2026: 2.99} evening {2015: 21.395, 2016: 16.295, 2017: 20.22, 2018: 19.82, 2019: 19.86, 2020: 17.415, 2021: 22.415, 2022: 28.385, 2023: 16.38, 2024: 17.69, 2025: 28.995, 2026: 25.89}
+ok   febmid_run: yMax above every February evening median: said True, figure True
+ok   westprem: years held, 2015 to 2026: said ([2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]), figure ([2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026])
+ok   westprem: 2015 premium as route 1: said 1.673069583057396, figure 1.673069583057396
+ok   westprem: 2016 premium as route 1: said -10.908269127044123, figure -10.908269127044123
+ok   westprem: 2017 premium as route 1: said -18.686909387839833, figure -18.686909387839833
+ok   westprem: 2018 premium as route 1: said 20.815292029355504, figure 20.815292029355504
+ok   westprem: 2019 premium as route 1: said 26.40580505269825, figure 26.40580505269825
+ok   westprem: 2020 premium as route 1: said 37.116297776031985, figure 37.116297776031985
+ok   westprem: 2021 premium as route 1: said -2.4953929613496517, figure -2.4953929613496517
+ok   westprem: 2022 premium as route 1: said -10.990584452791419, figure -10.990584452791419
+ok   westprem: 2023 premium as route 1: said 19.437485865688142, figure 19.437485865688142
+ok   westprem: 2024 premium as route 1: said 31.30380029536304, figure 31.30380029536304
+ok   westprem: 2025 premium as route 1: said 27.057896708518747, figure 27.057896708518747
+ok   westprem: 2026 premium as route 1: said -0.03386307500219399, figure -0.03386307500219399
+ok   westprem: said: 2025 27% (whole year; 25% over the same days); 2026 level (to 13 December); below Houston in 2016, 2017, 2021, 2022: said (27, 25, True, '2026-12-13', [2016, 2017, 2021, 2022]), figure (27, 25, True, '2026-12-13', [2016, 2017, 2021, 2022])
+ok   westprem: said (the post): $42.16 against $33.66 (2025, same days), $34.14 and $34.15 (2026): said (42.16, 33.66, 34.14, 34.15), figure (42.16, 33.66, 34.14, 34.15)
+note westprem: ratio {2015: 1.017, 2016: 0.891, 2017: 0.813, 2018: 1.208, 2019: 1.264, 2020: 1.371, 2021: 0.975, 2022: 0.89, 2023: 1.194, 2024: 1.313, 2025: 1.271, 2026: 1.0}
+ok   caalert: 2022 alerts as route 1: said 11.0, figure 11.0
+ok   caalert: 2022 peak as route 1: said 51104.0, figure 51104.0
+ok   caalert: 2023 alerts as route 1: said 1.0, figure 1.0
+ok   caalert: 2023 peak as route 1: said 44007.0, figure 44007.0
+ok   caalert: 2024 alerts as route 1: said 0, figure 0.0
+ok   caalert: 2024 peak as route 1: said 47571.0, figure 47571.0
+ok   caalert: 2025 alerts as route 1: said 0, figure 0.0
+ok   caalert: 2025 peak as route 1: said 43860.0, figure 43860.0
+ok   caalert: 2026 alerts as route 1: said 0, figure 0.0
+ok   caalert: 2026 peak as route 1: said 49959.0, figure 49959.0
+ok   caalert: said: 49,959 MW on 9 September 2026; 51,104 MW on 6 September 2022; 1,145 MW short (2.2%); eleven alerts in 2022, none in 2026; 2023 one, 2024 and 2025 none: said (49959.0, '2026-09-09', 51104.0, '2022-09-06', 1145.0, 2.2, [11.0, 1.0, 0, 0, 0]), figure (49959.0, '2026-09-09', 51104.0, '2022-09-06', 1145.0, 2.2, [11.0, 1.0, 0.0, 0.0, 0.0])
+ok   caalert_run: 1 July to 30 September held in both years: said (['07-01', '07-02', '07-03', '07-04', '07-05', '07-06', '07-07', '07-08', '07-09', '07-10', '07-11', '07-12', '07-13', '07-14', '07-15', '07-16', '07-17', '07-18', '07-19', '07-20', '07-21', '07-22', '07-23', '07-24', '07-25', '07-26', '07-27', '07-28', '07-29', '07-30', '07-31', '08-01', '08-02', '08-03', '08-04', '08-05', '08-06', '08-07', '08-08', '08-09', '08-10', '08-11', '08-12', '08-13', '08-14', '08-15', '08-16', '08-17', '08-18', '08-19', '08-20', '08-21', '08-22', '08-23', '08-24', '08-25', '08-26', '08-27', '08-28', '08-29', '08-30', '08-31', '09-01', '09-02', '09-03', '09-04', '09-05', '09-06', '09-07', '09-08', '09-09', '09-10', '09-11', '09-12', '09-13', '09-14', '09-15', '09-16', '09-17', '09-18', '09-19', '09-20', '09-21', '09-22', '09-23', '09-24', '09-25', '09-26', '09-27', '09-28', '09-29', '09-30'], 92), figure (['07-01', '07-02', '07-03', '07-04', '07-05', '07-06', '07-07', '07-08', '07-09', '07-10', '07-11', '07-12', '07-13', '07-14', '07-15', '07-16', '07-17', '07-18', '07-19', '07-20', '07-21', '07-22', '07-23', '07-24', '07-25', '07-26', '07-27', '07-28', '07-29', '07-30', '07-31', '08-01', '08-02', '08-03', '08-04', '08-05', '08-06', '08-07', '08-08', '08-09', '08-10', '08-11', '08-12', '08-13', '08-14', '08-15', '08-16', '08-17', '08-18', '08-19', '08-20', '08-21', '08-22', '08-23', '08-24', '08-25', '08-26', '08-27', '08-28', '08-29', '08-30', '08-31', '09-01', '09-02', '09-03', '09-04', '09-05', '09-06', '09-07', '09-08', '09-09', '09-10', '09-11', '09-12', '09-13', '09-14', '09-15', '09-16', '09-17', '09-18', '09-19', '09-20', '09-21', '09-22', '09-23', '09-24', '09-25', '09-26', '09-27', '09-28', '09-29', '09-30'], 92)
+ok   caalert_run: each year's peak falls inside July to September: said (51104.0, 49959.0), figure (51104.0, 49959.0)
