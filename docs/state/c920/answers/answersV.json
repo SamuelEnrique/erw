@@ -1,0 +1,4483 @@
+{
+ "built": "2026-12-16T04:57:30Z",
+ "tables": {
+  "gfz_kp_index_3h": [
+   "# Retrieved: 20261023T233741Z (UTC) by warehouse/connectors/gfz_kp_index.py; the file retrieved 2026-10-23T23:17:02Z",
+   "# Source: gfz:kp_ap_since_1932 GFZ Potsdam, Kp_ap_since_1932.txt, https://kp.gfz-potsdam.de/fileadmin/files_for_gfz_cms/Kp_ap_since_1932.txt (listed on https://kp.gfz-potsdam.de/en/data)",
+   "# File holds 277032 rows, one snapshot; the previous file held 277032 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_ncei_storm_events": [
+   "# Retrieved: 20261023T193310Z (UTC) by warehouse/connectors/noaa_storm_events.py; the files: 2015 c20260323, 2016 c20260323, 2017 c20260519, 2018 c20260323, 2019 c20260323, 2020 c20260323, 2021 c20260323, 2022 c20260625, 2023 c20260323, 2024 c20260728, 2025 c20260819, 2026 c20260918",
+   "# Source: noaa:storm_events NOAA National Centers for Environmental Information, Storm Events Database (the National Weather Service's Storm Data), https://www.ncei.noaa.gov/stormevents/",
+   "# File holds 411139 rows, one snapshot; the previous file held 411139 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "usdm_drought_state_weekly": [
+   "# Retrieved: 20261023T205510Z (UTC) by warehouse/connectors/usdm_drought.py; the latest answer retrieved 2026-10-23T20:06:50Z",
+   "# Source: usdm:state_statistics the U.S. Drought Monitor's data services (National Drought Mitigation Center, USDA, NOAA), https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx",
+   "# File holds 177696 rows, one snapshot; the previous file held 177696 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "elexon_gb_demand_daily": [
+   "# Retrieved: 20261024T002105Z (UTC) by warehouse/connectors/elexon_demand.py; the windows retrieved 2020-01-01 to 2021-12-31 2026-10-24T00:17:29Z; 2022-01-01 to 2023-12-31 2026-10-24T00:17:30Z; 2024-01-01 to 2025-12-31 2026-10-24T00:17:31Z; 2026-01-01 to 2026-10-23 2026-10-24T00:17:31Z",
+   "# Source: elexon:indod Elexon Limited, Balancing Mechanism Reporting Service (BMRS), Insights API, demand/outturn/daily (INDOD), https://bmrs.elexon.co.uk/",
+   "# File holds 1932 rows, 2021-04-27T00:00:00Z to 2026-10-23T00:00:00Z. This run wrote 1932 rows: 1932 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_power_fuel_stocks_monthly": [
+   "# Retrieved: 20261023T100529Z (UTC) by warehouse/connectors/eia_power_fuel_stocks.py; 0 requests of 14",
+   "# Source: eia:electricity/electric-power-operational-data:stocks U.S. Energy Information Administration, Form EIA-923, electric power operational data (API v2), https://www.eia.gov/electricity/data/browser/",
+   "# File holds 48702 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_crude_reserves_annual": [
+   "# Retrieved: 20261021T221651Z (UTC) by warehouse/connectors/eia_crude_reserves.py; 0 requests of 9",
+   "# Source: eia:petroleum/crd/pres U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves (API v2, route petroleum/crd/pres), https://www.eia.gov/naturalgas/crudeoilreserves/",
+   "# File holds 13931 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_reserves_annual": [
+   "# Retrieved: 20261021T221659Z (UTC) by warehouse/connectors/eia_gas_reserves.py; 0 requests of 9",
+   "# Source: eia:natural-gas/enr/dry U.S. Energy Information Administration, U.S. Crude Oil and Natural Gas Proved Reserves (API v2, route natural-gas/enr/dry), https://www.eia.gov/naturalgas/crudeoilreserves/",
+   "# File holds 19232 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_refinery_capacity_annual": [
+   "# Retrieved: 20261022T024237Z (UTC) by warehouse/connectors/eia_refinery_capacity.py; 0 requests of 5",
+   "# Source: eia:petroleum/pnp/cap1 U.S. Energy Information Administration, Refinery Capacity Report (API v2, route petroleum/pnp/cap1), https://www.eia.gov/petroleum/refinerycapacity/",
+   "# File holds 62804 rows, one snapshot; the previous file held 51504 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epa_lmop_landfill_projects": [
+   "# Retrieved: 20261023T231339Z (UTC) by warehouse/connectors/epa_lmop.py; the file retrieved 2026-10-23T23:11:19Z, last modified 2024-09-20T16:32:56Z",
+   "# Source: epa:lmop U.S. Environmental Protection Agency, Landfill Methane Outreach Program (LMOP) Database, composite data file, https://www.epa.gov/lmop/lmop-landfill-and-project-database",
+   "# File holds 3399 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_cbecs_commercial_buildings": [
+   "# Retrieved: 20261023T192740Z (UTC) by warehouse/connectors/eia_buildings.py; the latest file retrieved 2026-10-23T18:37:27Z",
+   "# Source: eia:cbecs_2018 U.S. Energy Information Administration, 2018 Commercial Buildings Energy Consumption Survey (CBECS), https://www.eia.gov/consumption/commercial/data/2018/",
+   "# File holds 5944 rows, one snapshot; the previous file held 5944 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_retail_sales_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/",
+   "# File holds 229691 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 229691 rows: 229691 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_large_load_status": [
+   "# Retrieved: 20261215T174712Z (UTC) by warehouse/connectors/ercot_large_load_status.py",
+   "# Source: ercot:large_load_status_update ERCOT, Large Load Interconnection Status Update (the Large Load Integration team's monthly report to TAC and the LLWG); found on the meeting pages of https://www.ercot.com/committees/tac/llwg and https://www.ercot.com/committees/tac",
+   "# File holds 38 rows, 2025-05-28T00:00:00Z to 2026-06-19T00:00:00Z. This run wrote 38 rows: 0 new, 38 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_zone_load_hourly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261212T160552Z (UTC) by warehouse/connectors/ercot_zone_load.py",
+   "# Source: ercot:load_hist Electric Reliability Council of Texas (ERCOT), Hourly Load Data Archives, native load by weather zone, https://www.ercot.com/gridinfo/load/load_hist",
+   "# File holds 940023 rows, 2015-01-01T06:00:00Z to 2026-12-01T05:00:00Z. This run wrote 72144 rows: 0 new, 72144 replacing earlier rows with the same (entity, variable, ts_utc); 867879 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "census_cbp_hosting_annual": [
+   "# Retrieved: 20261024T002622Z (UTC) by warehouse/connectors/census_cbp_hosting.py; the latest file retrieved 2026-10-24T00:25:35Z",
+   "# Source: census:cbp_state_518210 U.S. Census Bureau, County Business Patterns, state files, https://www2.census.gov/programs-surveys/cbp/datasets/",
+   "# File holds 1836 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "carb_auction_allowance_prices": [
+   "# Retrieved: 20261215T173808Z (UTC) by warehouse/connectors/carbon_auctions.py",
+   "# Source: carb:auction-results-summary California Air Resources Board, Summary of Joint Auction Settlement Prices and Results (PDF, Last updated November 2026; linked from https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/auction-information), https://ww2.arb.ca.gov/sites/default/files/2020-08/results_summary.pdf",
+   "# File holds 342 rows, 2012-11-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 342 rows: 0 new, 342 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_ev_recharging_annual": [
+   "# Retrieved: 20261026T033228Z (UTC) by warehouse/connectors/eurostat_ev_recharging.py; the file retrieved 2026-10-26T03:30:12Z",
+   "# Source: eurostat:road_if_rchev Eurostat, Electric vehicle recharging pools, stations and points and their power output (road_if_rchev), https://ec.europa.eu/eurostat/databrowser/view/road_if_rchev/default/table",
+   "# File holds 465 rows, 2019-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 465 rows: 465 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "afdc_station_counts_annual": [
+   "# Retrieved: 20261024T001741Z (UTC) by warehouse/connectors/afdc_stations.py; the workbook retrieved 2026-10-24T00:06:25Z",
+   "# Source: doe:afdc_station_counts DOE, Alternative Fuels Data Center, Historical Station Counts, https://afdc.energy.gov/files/docs/historical-station-counts.xlsx (linked from https://afdc.energy.gov/stations/states)",
+   "# File holds 13520 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "hifld_transmission_lines": [
+   "# Retrieved: 20261120T024853Z (UTC) by warehouse/connectors/hifld_lines.py get; built 20261120T030904Z (UTC) by its build",
+   "# Source: hifld:transmission_lines Homeland Infrastructure Foundation-Level Data (HIFLD), Electric Power Transmission Lines (ORNL, NGA HSIP), as served by Penn State's PASDA: https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/178/query where VOLTAGE>=230, in batches (sha256 ba039a3a2b7259dc6b474d2ffcf408f3bd3f628dfd7cab5ef5e7cf513094de10, saved at warehouse/raw/hifld",
+   "# File holds 10692 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ornl_eha_hydropower_plants": [
+   "# Retrieved: 20261023T081107Z (UTC) by warehouse/connectors/ornl_eha.py; the workbook retrieved 2026-10-23T08:09:05Z, last modified 2026-07-17T16:30:08Z",
+   "# Source: ornl:eha_plant M.M. Johnson, S.-C. Kao and R. Uria-Martinez, Existing Hydropower Assets (EHA) Plant Database, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/EHA_FY2026/3374497, https://hydrosource.ornl.gov/data/datasets/eha-plant-2026/",
+   "# File holds 2257 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "usgs_mcs_critical_minerals": [
+   "# Retrieved: 20261023T135654Z (UTC) by warehouse/connectors/usgs_mcs.py; the file retrieved 2026-10-23T12:33:41Z",
+   "# Source: usgs:mcs_2026_data U.S. Geological Survey, 2026, Mineral Commodity Summaries 2026 Data Release, Commodity Salient U.S. and World Statistics; Mineral commodity summaries 2026, https://doi.org/10.3133/mcs2026, https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7",
+   "# File holds 1600 rows, one snapshot; the previous file held 692 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "uspvdb_solar_facilities": [
+   "# Retrieved: 20261023T053532Z (UTC) by warehouse/connectors/uspvdb.py; 1 pages of 10",
+   "# Source: usgs:uspvdb U.S. Geological Survey and Lawrence Berkeley National Laboratory, U.S. Large-Scale Solar Photovoltaic Database (API v1), https://energy.usgs.gov/uspvdb/",
+   "# File holds 6611 rows, one snapshot; the previous file held 6611 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ieso_generation_fuel_hourly": [
+   "# Retrieved: 20261024T020132Z (UTC) by warehouse/connectors/ieso_genfuel.py; one file a year",
+   "# Source: ieso:gen_output_by_fuel_hourly IESO, Generator Output by Fuel Type Hourly Report, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/",
+   "# File holds 371781 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "desnz_uk_nations_electricity_annual": [
+   "# Retrieved: 20261025T115017Z (UTC) by warehouse/connectors/desnz_uk_nations_electricity.py; the workbook retrieved 2026-10-25T11:46:03Z; last modified 2026-09-28T13:31:54Z",
+   "# Source: desnz:electricity_generation_supply_nations_2026 Department for Energy Security and Net Zero, Electricity generation and supply in Scotland, Wales, Northern Ireland and England, 2004 to 2025: data tables (Energy Trends, September 2026)",
+   "# File holds 4167 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q381",
+   "question": "Were there more strong storms on the sun hitting the Earth this year than in the years before, the kind that bring the northern lights far south?",
+   "status": "answered",
+   "sentence": "Yes: 2024 had 13 days with a strong storm (Kp 7 or more), the most since 2005 (15); 2025 had 8, and 2026 7 to 2026-10-22. From 2006 to 2023 no year had more than 6. The most held: 27 days, in 1960 and 1991. The strongest, Kp 9-, came on 2024-05-10, 2024-05-11, 2024-10-10, 2025-11-12, 2026-01-19.",
+   "figures": {
+    "days_kp7_1932": 3,
+    "days_kp7_1933": 1,
+    "days_kp7_1936": 3,
+    "days_kp7_1937": 10,
+    "days_kp7_1938": 18,
+    "days_kp7_1939": 17,
+    "days_kp7_1940": 18,
+    "days_kp7_1941": 11,
+    "days_kp7_1942": 6,
+    "days_kp7_1943": 7,
+    "days_kp7_1944": 3,
+    "days_kp7_1945": 3,
+    "days_kp7_1946": 18,
+    "days_kp7_1947": 17,
+    "days_kp7_1948": 9,
+    "days_kp7_1949": 16,
+    "days_kp7_1950": 13,
+    "days_kp7_1951": 21,
+    "days_kp7_1952": 15,
+    "days_kp7_1953": 5,
+    "days_kp7_1954": 2,
+    "days_kp7_1955": 4,
+    "days_kp7_1956": 19,
+    "days_kp7_1957": 25,
+    "days_kp7_1958": 18,
+    "days_kp7_1959": 20,
+    "days_kp7_1960": 27,
+    "days_kp7_1961": 14,
+    "days_kp7_1962": 1,
+    "days_kp7_1963": 10,
+    "days_kp7_1964": 2,
+    "days_kp7_1965": 2,
+    "days_kp7_1966": 8,
+    "days_kp7_1967": 9,
+    "days_kp7_1968": 5,
+    "days_kp7_1969": 9,
+    "days_kp7_1970": 9,
+    "days_kp7_1971": 2,
+    "days_kp7_1972": 11,
+    "days_kp7_1973": 12,
+    "days_kp7_1974": 8,
+    "days_kp7_1975": 2,
+    "days_kp7_1976": 6,
+    "days_kp7_1977": 4,
+    "days_kp7_1978": 18,
+    "days_kp7_1979": 9,
+    "days_kp7_1980": 3,
+    "days_kp7_1981": 12,
+    "days_kp7_1982": 15,
+    "days_kp7_1983": 10,
+    "days_kp7_1984": 11,
+    "days_kp7_1985": 6,
+    "days_kp7_1986": 5,
+    "days_kp7_1987": 1,
+    "days_kp7_1988": 8,
+    "days_kp7_1989": 13,
+    "days_kp7_1990": 12,
+    "days_kp7_1991": 27,
+    "days_kp7_1992": 12,
+    "days_kp7_1993": 6,
+    "days_kp7_1994": 11,
+    "days_kp7_1995": 2,
+    "days_kp7_1996": 2,
+    "days_kp7_1997": 4,
+    "days_kp7_1998": 6,
+    "days_kp7_1999": 5,
+    "days_kp7_2000": 14,
+    "days_kp7_2001": 14,
+    "days_kp7_2002": 9,
+    "days_kp7_2003": 10,
+    "days_kp7_2004": 10,
+    "days_kp7_2005": 15,
+    "days_kp7_2006": 3,
+    "days_kp7_2010": 1,
+    "days_kp7_2011": 3,
+    "days_kp7_2012": 2,
+    "days_kp7_2013": 2,
+    "days_kp7_2015": 6,
+    "days_kp7_2017": 3,
+    "days_kp7_2018": 1,
+    "days_kp7_2021": 2,
+    "days_kp7_2023": 5,
+    "days_kp7_2024": 13,
+    "days_kp7_2025": 8,
+    "days_kp7_2026": 7,
+    "max_days_2006_2023": 6,
+    "days_by_year": {
+     "1932": 3,
+     "1933": 1,
+     "1936": 3,
+     "1937": 10,
+     "1938": 18,
+     "1939": 17,
+     "1940": 18,
+     "1941": 11,
+     "1942": 6,
+     "1943": 7,
+     "1944": 3,
+     "1945": 3,
+     "1946": 18,
+     "1947": 17,
+     "1948": 9,
+     "1949": 16,
+     "1950": 13,
+     "1951": 21,
+     "1952": 15,
+     "1953": 5,
+     "1954": 2,
+     "1955": 4,
+     "1956": 19,
+     "1957": 25,
+     "1958": 18,
+     "1959": 20,
+     "1960": 27,
+     "1961": 14,
+     "1962": 1,
+     "1963": 10,
+     "1964": 2,
+     "1965": 2,
+     "1966": 8,
+     "1967": 9,
+     "1968": 5,
+     "1969": 9,
+     "1970": 9,
+     "1971": 2,
+     "1972": 11,
+     "1973": 12,
+     "1974": 8,
+     "1975": 2,
+     "1976": 6,
+     "1977": 4,
+     "1978": 18,
+     "1979": 9,
+     "1980": 3,
+     "1981": 12,
+     "1982": 15,
+     "1983": 10,
+     "1984": 11,
+     "1985": 6,
+     "1986": 5,
+     "1987": 1,
+     "1988": 8,
+     "1989": 13,
+     "1990": 12,
+     "1991": 27,
+     "1992": 12,
+     "1993": 6,
+     "1994": 11,
+     "1995": 2,
+     "1996": 2,
+     "1997": 4,
+     "1998": 6,
+     "1999": 5,
+     "2000": 14,
+     "2001": 14,
+     "2002": 9,
+     "2003": 10,
+     "2004": 10,
+     "2005": 15,
+     "2006": 3,
+     "2010": 1,
+     "2011": 3,
+     "2012": 2,
+     "2013": 2,
+     "2015": 6,
+     "2017": 3,
+     "2018": 1,
+     "2021": 2,
+     "2023": 5,
+     "2024": 13,
+     "2025": 8,
+     "2026": 7
+    },
+    "days_kp_9minus_since_2006": [
+     "2024-05-10",
+     "2024-05-11",
+     "2024-10-10",
+     "2025-11-12",
+     "2026-01-19"
+    ],
+    "held_to": "2026-10-22T21:00:00Z",
+    "max_years": [
+     1960,
+     1991
+    ]
+   },
+   "spec": [
+    [
+     "count",
+     "days_kp7_1932",
+     "d1932"
+    ],
+    [
+     "count",
+     "days_kp7_1933",
+     "d1933"
+    ],
+    [
+     "count",
+     "days_kp7_1936",
+     "d1936"
+    ],
+    [
+     "count",
+     "days_kp7_1937",
+     "d1937"
+    ],
+    [
+     "count",
+     "days_kp7_1938",
+     "d1938"
+    ],
+    [
+     "count",
+     "days_kp7_1939",
+     "d1939"
+    ],
+    [
+     "count",
+     "days_kp7_1940",
+     "d1940"
+    ],
+    [
+     "count",
+     "days_kp7_1941",
+     "d1941"
+    ],
+    [
+     "count",
+     "days_kp7_1942",
+     "d1942"
+    ],
+    [
+     "count",
+     "days_kp7_1943",
+     "d1943"
+    ],
+    [
+     "count",
+     "days_kp7_1944",
+     "d1944"
+    ],
+    [
+     "count",
+     "days_kp7_1945",
+     "d1945"
+    ],
+    [
+     "count",
+     "days_kp7_1946",
+     "d1946"
+    ],
+    [
+     "count",
+     "days_kp7_1947",
+     "d1947"
+    ],
+    [
+     "count",
+     "days_kp7_1948",
+     "d1948"
+    ],
+    [
+     "count",
+     "days_kp7_1949",
+     "d1949"
+    ],
+    [
+     "count",
+     "days_kp7_1950",
+     "d1950"
+    ],
+    [
+     "count",
+     "days_kp7_1951",
+     "d1951"
+    ],
+    [
+     "count",
+     "days_kp7_1952",
+     "d1952"
+    ],
+    [
+     "count",
+     "days_kp7_1953",
+     "d1953"
+    ],
+    [
+     "count",
+     "days_kp7_1954",
+     "d1954"
+    ],
+    [
+     "count",
+     "days_kp7_1955",
+     "d1955"
+    ],
+    [
+     "count",
+     "days_kp7_1956",
+     "d1956"
+    ],
+    [
+     "count",
+     "days_kp7_1957",
+     "d1957"
+    ],
+    [
+     "count",
+     "days_kp7_1958",
+     "d1958"
+    ],
+    [
+     "count",
+     "days_kp7_1959",
+     "d1959"
+    ],
+    [
+     "count",
+     "days_kp7_1960",
+     "d1960"
+    ],
+    [
+     "count",
+     "days_kp7_1961",
+     "d1961"
+    ],
+    [
+     "count",
+     "days_kp7_1962",
+     "d1962"
+    ],
+    [
+     "count",
+     "days_kp7_1963",
+     "d1963"
+    ],
+    [
+     "count",
+     "days_kp7_1964",
+     "d1964"
+    ],
+    [
+     "count",
+     "days_kp7_1965",
+     "d1965"
+    ],
+    [
+     "count",
+     "days_kp7_1966",
+     "d1966"
+    ],
+    [
+     "count",
+     "days_kp7_1967",
+     "d1967"
+    ],
+    [
+     "count",
+     "days_kp7_1968",
+     "d1968"
+    ],
+    [
+     "count",
+     "days_kp7_1969",
+     "d1969"
+    ],
+    [
+     "count",
+     "days_kp7_1970",
+     "d1970"
+    ],
+    [
+     "count",
+     "days_kp7_1971",
+     "d1971"
+    ],
+    [
+     "count",
+     "days_kp7_1972",
+     "d1972"
+    ],
+    [
+     "count",
+     "days_kp7_1973",
+     "d1973"
+    ],
+    [
+     "count",
+     "days_kp7_1974",
+     "d1974"
+    ],
+    [
+     "count",
+     "days_kp7_1975",
+     "d1975"
+    ],
+    [
+     "count",
+     "days_kp7_1976",
+     "d1976"
+    ],
+    [
+     "count",
+     "days_kp7_1977",
+     "d1977"
+    ],
+    [
+     "count",
+     "days_kp7_1978",
+     "d1978"
+    ],
+    [
+     "count",
+     "days_kp7_1979",
+     "d1979"
+    ],
+    [
+     "count",
+     "days_kp7_1980",
+     "d1980"
+    ],
+    [
+     "count",
+     "days_kp7_1981",
+     "d1981"
+    ],
+    [
+     "count",
+     "days_kp7_1982",
+     "d1982"
+    ],
+    [
+     "count",
+     "days_kp7_1983",
+     "d1983"
+    ],
+    [
+     "count",
+     "days_kp7_1984",
+     "d1984"
+    ],
+    [
+     "count",
+     "days_kp7_1985",
+     "d1985"
+    ],
+    [
+     "count",
+     "days_kp7_1986",
+     "d1986"
+    ],
+    [
+     "count",
+     "days_kp7_1987",
+     "d1987"
+    ],
+    [
+     "count",
+     "days_kp7_1988",
+     "d1988"
+    ],
+    [
+     "count",
+     "days_kp7_1989",
+     "d1989"
+    ],
+    [
+     "count",
+     "days_kp7_1990",
+     "d1990"
+    ],
+    [
+     "count",
+     "days_kp7_1991",
+     "d1991"
+    ],
+    [
+     "count",
+     "days_kp7_1992",
+     "d1992"
+    ],
+    [
+     "count",
+     "days_kp7_1993",
+     "d1993"
+    ],
+    [
+     "count",
+     "days_kp7_1994",
+     "d1994"
+    ],
+    [
+     "count",
+     "days_kp7_1995",
+     "d1995"
+    ],
+    [
+     "count",
+     "days_kp7_1996",
+     "d1996"
+    ],
+    [
+     "count",
+     "days_kp7_1997",
+     "d1997"
+    ],
+    [
+     "count",
+     "days_kp7_1998",
+     "d1998"
+    ],
+    [
+     "count",
+     "days_kp7_1999",
+     "d1999"
+    ],
+    [
+     "count",
+     "days_kp7_2000",
+     "d2000"
+    ],
+    [
+     "count",
+     "days_kp7_2001",
+     "d2001"
+    ],
+    [
+     "count",
+     "days_kp7_2002",
+     "d2002"
+    ],
+    [
+     "count",
+     "days_kp7_2003",
+     "d2003"
+    ],
+    [
+     "count",
+     "days_kp7_2004",
+     "d2004"
+    ],
+    [
+     "count",
+     "days_kp7_2005",
+     "d2005"
+    ],
+    [
+     "count",
+     "days_kp7_2006",
+     "d2006"
+    ],
+    [
+     "count",
+     "days_kp7_2010",
+     "d2010"
+    ],
+    [
+     "count",
+     "days_kp7_2011",
+     "d2011"
+    ],
+    [
+     "count",
+     "days_kp7_2012",
+     "d2012"
+    ],
+    [
+     "count",
+     "days_kp7_2013",
+     "d2013"
+    ],
+    [
+     "count",
+     "days_kp7_2015",
+     "d2015"
+    ],
+    [
+     "count",
+     "days_kp7_2017",
+     "d2017"
+    ],
+    [
+     "count",
+     "days_kp7_2018",
+     "d2018"
+    ],
+    [
+     "count",
+     "days_kp7_2021",
+     "d2021"
+    ],
+    [
+     "count",
+     "days_kp7_2023",
+     "d2023"
+    ],
+    [
+     "count",
+     "days_kp7_2024",
+     "d2024"
+    ],
+    [
+     "count",
+     "days_kp7_2025",
+     "d2025"
+    ],
+    [
+     "count",
+     "days_kp7_2026",
+     "d2026"
+    ]
+   ],
+   "tables": [
+    "gfz_kp_index_3h"
+   ],
+   "careful": "GFZ Potsdam, the planetary Kp index, every three hours from 1932 to 2026-10-22: days (UTC) with at least one three-hour Kp of 7 or more (a strong storm on NOAA's scale, G3 and up), by year. The index measures the disturbance of the Earth's magnetic field; where the northern lights were seen is not in the table, nor any effect on the grid.",
+   "note": ""
+  },
+  {
+   "id": "q382",
+   "question": "How many Americans died in winter storms and extreme cold last winter, against those who died in the summer's heat?",
+   "status": "answered",
+   "sentence": "Last winter (December 2025 to February 2026) the Weather Service recorded 105 deaths in winter storms and cold; the summer before (June to August 2025), 229 in heat. Over 2015 to 2025, heat 4,051 against cold 896, about 5 times as many.",
+   "figures": {
+    "cold_2015_2025": 896.0,
+    "heat_2015_2025": 4051.0,
+    "cold_direct_2015_2025": 515.0,
+    "heat_direct_2015_2025": 2740.0,
+    "cold_winter_2025_26": 105.0,
+    "heat_summer_2025": 229.0,
+    "heat_over_cold_2015_2025": 4.521205357142857,
+    "by_year": {
+     "cold_2015": 106.0,
+     "cold_2016": 81.0,
+     "cold_2017": 45.0,
+     "cold_2018": 66.0,
+     "cold_2019": 85.0,
+     "cold_2020": 43.0,
+     "cold_2021": 174.0,
+     "cold_2022": 117.0,
+     "cold_2023": 23.0,
+     "cold_2024": 92.0,
+     "cold_2025": 64.0,
+     "cold_2026": 102.0,
+     "heat_2015": 64.0,
+     "heat_2016": 143.0,
+     "heat_2017": 161.0,
+     "heat_2018": 413.0,
+     "heat_2019": 243.0,
+     "heat_2020": 355.0,
+     "heat_2021": 487.0,
+     "heat_2022": 581.0,
+     "heat_2023": 879.0,
+     "heat_2024": 472.0,
+     "heat_2025": 253.0,
+     "heat_2026": 63.0
+    }
+   },
+   "spec": [
+    [
+     "sum",
+     "cold_2015_2025",
+     "cold_all"
+    ],
+    [
+     "sum",
+     "heat_2015_2025",
+     "heat_all"
+    ],
+    [
+     "sum",
+     "cold_direct_2015_2025",
+     "cold_dir"
+    ],
+    [
+     "sum",
+     "heat_direct_2015_2025",
+     "heat_dir"
+    ],
+    [
+     "sum",
+     "cold_winter_2025_26",
+     "cold_w"
+    ],
+    [
+     "sum",
+     "heat_summer_2025",
+     "heat_s"
+    ],
+    [
+     "ratio",
+     "heat_over_cold_2015_2025",
+     "heat_2015_2025",
+     "cold_2015_2025"
+    ]
+   ],
+   "tables": [
+    "noaa_ncei_storm_events"
+   ],
+   "careful": "NOAA NCEI Storm Events, 2015 to 2026-06-30: deaths the National Weather Service recorded against each event, direct and indirect, cold (winter storm, heavy snow, blizzard, ice storm, cold or extreme cold and wind chill) against heat (heat, excessive heat), by the month the event began (UTC). The Storm Events record counts deaths the Weather Service ties to an event; health agencies' counts of deaths from cold and heat are larger and are not in the tables.",
+   "note": ""
+  },
+  {
+   "id": "q383",
+   "question": "How much of the country is in drought going into this winter, against last December?",
+   "status": "answered",
+   "sentence": "On the newest map, 2026-10-20, 19 of the 48 states had half or more of their area in drought, against 17 a year before; 42 had some drought, against 47. The worst turn: Oklahoma (28% to 89%).",
+   "figures": {
+    "states_half_new": 19,
+    "states_any_new": 42,
+    "mean_state_pct_new": 41.01625,
+    "n_states_new": 48,
+    "states_half_year_before": 17,
+    "states_any_year_before": 47,
+    "mean_state_pct_year_before": 45.200208333333336,
+    "n_states_year_before": 48,
+    "newest_map": "2026-10-20",
+    "map_year_before": "2025-10-21",
+    "most_worse": {
+     "OK": [
+      27.96,
+      89.19
+     ],
+     "LA": [
+      30.81,
+      88.63
+     ],
+     "SD": [
+      6.44,
+      61.3
+     ],
+     "ND": [
+      0.0,
+      52.48
+     ],
+     "MS": [
+      33.67,
+      84.59
+     ]
+    },
+    "most_better": {
+     "IL": [
+      87.71,
+      23.88
+     ],
+     "GA": [
+      85.11,
+      21.14
+     ],
+     "WV": [
+      65.48,
+      0.02
+     ],
+     "NH": [
+      100.0,
+      32.76
+     ],
+     "VT": [
+      100.0,
+      14.39
+     ]
+    }
+   },
+   "spec": [
+    [
+     "count",
+     "states_half_new",
+     "half_new"
+    ],
+    [
+     "count",
+     "states_any_new",
+     "any_new"
+    ],
+    [
+     "mean",
+     "mean_state_pct_new",
+     "all_new"
+    ],
+    [
+     "count",
+     "n_states_new",
+     "all_new"
+    ],
+    [
+     "count",
+     "states_half_year_before",
+     "half_year_before"
+    ],
+    [
+     "count",
+     "states_any_year_before",
+     "any_year_before"
+    ],
+    [
+     "mean",
+     "mean_state_pct_year_before",
+     "all_year_before"
+    ],
+    [
+     "count",
+     "n_states_year_before",
+     "all_year_before"
+    ]
+   ],
+   "tables": [
+    "usdm_drought_state_weekly"
+   ],
+   "careful": "U.S. Drought Monitor, the share of each state's area in moderate drought or worse (D1 to D4), the 48 states the table holds, the newest map (2026-10-20) against the same week a year before (2025-10-21). Refused in part: the newest map held is 2026-10-20, so this December is not answered, and no table holds the states' areas, so the share of the whole country is not given: the count of states and the plain average of the states' shares are.",
+   "note": ""
+  },
+  {
+   "id": "q384",
+   "question": "Does Britain use less electricity on Christmas Day than on an ordinary December day, and by how much?",
+   "status": "answered",
+   "sentence": "Yes, by about a fifth: on Christmas Day 2025 Great Britain's grid served 607 GWh, 18% less than on an average day of 1 to 20 December (738 GWh). In 2024 -22%, in 2023 -29%, in 2022 -31%.",
+   "figures": {
+    "dec_1_20_2022_mean": 804433.55,
+    "xmas_2022": 551904.0,
+    "xmas_vs_dec_2022": -31.39222002861517,
+    "n_base_days_2022": 20,
+    "dec_1_20_2023_mean": 763764.25,
+    "xmas_2023": 544188.0,
+    "xmas_vs_dec_2023": -28.749218099695028,
+    "n_base_days_2023": 20,
+    "dec_1_20_2024_mean": 749774.2,
+    "xmas_2024": 587291.0,
+    "xmas_vs_dec_2024": -21.6709510676681,
+    "n_base_days_2024": 20,
+    "dec_1_20_2025_mean": 738044.55,
+    "xmas_2025": 607019.0,
+    "xmas_vs_dec_2025": -17.75306788729759,
+    "n_base_days_2025": 20,
+    "xmas_vs_dec": -17.75306788729759,
+    "n_base_days": 20
+   },
+   "spec": [
+    [
+     "mean",
+     "dec_1_20_2022_mean",
+     "base2022"
+    ],
+    [
+     "val",
+     "xmas_2022",
+     "x2022"
+    ],
+    [
+     "pct",
+     "xmas_vs_dec_2022",
+     "xmas_2022",
+     "dec_1_20_2022_mean"
+    ],
+    [
+     "count",
+     "n_base_days_2022",
+     "base2022"
+    ],
+    [
+     "mean",
+     "dec_1_20_2023_mean",
+     "base2023"
+    ],
+    [
+     "val",
+     "xmas_2023",
+     "x2023"
+    ],
+    [
+     "pct",
+     "xmas_vs_dec_2023",
+     "xmas_2023",
+     "dec_1_20_2023_mean"
+    ],
+    [
+     "count",
+     "n_base_days_2023",
+     "base2023"
+    ],
+    [
+     "mean",
+     "dec_1_20_2024_mean",
+     "base2024"
+    ],
+    [
+     "val",
+     "xmas_2024",
+     "x2024"
+    ],
+    [
+     "pct",
+     "xmas_vs_dec_2024",
+     "xmas_2024",
+     "dec_1_20_2024_mean"
+    ],
+    [
+     "count",
+     "n_base_days_2024",
+     "base2024"
+    ],
+    [
+     "mean",
+     "dec_1_20_2025_mean",
+     "base2025"
+    ],
+    [
+     "val",
+     "xmas_2025",
+     "x2025"
+    ],
+    [
+     "pct",
+     "xmas_vs_dec_2025",
+     "xmas_2025",
+     "dec_1_20_2025_mean"
+    ],
+    [
+     "count",
+     "n_base_days_2025",
+     "base2025"
+    ]
+   ],
+   "tables": [
+    "elexon_gb_demand_daily"
+   ],
+   "careful": "Elexon (BMRS), Great Britain's initial national demand out-turn, each day (MWh, the transmission system's view: rooftop and other embedded generation is not seen), Christmas Day against the mean of 1 to 20 December of the same year, every day of the week. Northern Ireland is not in it.",
+   "note": ""
+  },
+  {
+   "id": "q385",
+   "question": "How many days could the country's coal power plants keep running on the coal in their yards going into this winter, against five years ago?",
+   "status": "answered",
+   "sentence": "Days are not held, tons are: 109 million tons of coal stood in the power plants' yards at the end of July 2026, +15% on 2021; at the end of October 2025, 109 million against 132 million in October 2020. The fewest at an October's end: 82 million in 2021.",
+   "figures": {
+    "tons_newest": 108804763.0,
+    "tons_five_years_before": 94974288.0,
+    "newest_vs_five": 14.562336071421766,
+    "tons_oct_2025": 109329195.0,
+    "tons_oct_2020": 132057870.0,
+    "oct_max": 199476596.0,
+    "oct_max_at": "2009-10",
+    "oct_min": 81879539.0,
+    "oct_min_at": "2021-10",
+    "newest_month": "2026-07",
+    "five_years_before_month": "2021-07"
+   },
+   "spec": [
+    [
+     "val",
+     "tons_newest",
+     "newest"
+    ],
+    [
+     "val",
+     "tons_five_years_before",
+     "five"
+    ],
+    [
+     "pct",
+     "newest_vs_five",
+     "tons_newest",
+     "tons_five_years_before"
+    ],
+    [
+     "val",
+     "tons_oct_2025",
+     "o25"
+    ],
+    [
+     "val",
+     "tons_oct_2020",
+     "o20"
+    ],
+    [
+     "max",
+     "oct_max",
+     "octs"
+    ],
+    [
+     "argmax",
+     "oct_max_at",
+     "octs"
+    ],
+    [
+     "min",
+     "oct_min",
+     "octs"
+    ],
+    [
+     "argmin",
+     "oct_min_at",
+     "octs"
+    ]
+   ],
+   "tables": [
+    "eia_power_fuel_stocks_monthly"
+   ],
+   "careful": "EIA, electric power sector coal stocks at the month's end (short tons; waste coal not counted), the US, to 2026-07. Refused in part: days of burn are not answered, because the tables give the coal burned in heat units and the stocks in tons, and no table gives the coal's heat content a ton for the same plants.",
+   "note": ""
+  },
+  {
+   "id": "q386",
+   "question": "How many years of oil does America have left in the ground, at the rate it pumps now?",
+   "status": "answered",
+   "sentence": "About 11 years, and it has been about that for decades: at the end of 2021, proved oil reserves were 10.7 years of that year's production; in 1977, 11.1. The fewest years: 9.0 (1986); the most 14.5 (2011). From 1978 to 2021 the country produced 3.5 times the reserves it held at the end of 1977.",
+   "figures": {
+    "reserves_1977": 31780000.0,
+    "production_1977": 2862000.0,
+    "years_1977": 11.104122990915444,
+    "reserves_1978": 31355000.0,
+    "production_1978": 3008000.0,
+    "years_1978": 10.423869680851064,
+    "reserves_1979": 29810000.0,
+    "production_1979": 2955000.0,
+    "years_1979": 10.08798646362098,
+    "reserves_1980": 29805000.0,
+    "production_1980": 2975000.0,
+    "years_1980": 10.018487394957983,
+    "reserves_1981": 29426000.0,
+    "production_1981": 2949000.0,
+    "years_1981": 9.978297728043405,
+    "reserves_1982": 27858000.0,
+    "production_1982": 2950000.0,
+    "years_1982": 9.443389830508474,
+    "reserves_1983": 27735000.0,
+    "production_1983": 3020000.0,
+    "years_1983": 9.183774834437086,
+    "reserves_1984": 28446000.0,
+    "production_1984": 3037000.0,
+    "years_1984": 9.366480079025354,
+    "reserves_1985": 28416000.0,
+    "production_1985": 3052000.0,
+    "years_1985": 9.310615989515073,
+    "reserves_1986": 26889000.0,
+    "production_1986": 2973000.0,
+    "years_1986": 9.044399596367306,
+    "reserves_1987": 27256000.0,
+    "production_1987": 2873000.0,
+    "years_1987": 9.486947441698574,
+    "reserves_1988": 26825000.0,
+    "production_1988": 2811000.0,
+    "years_1988": 9.542867307008182,
+    "reserves_1989": 26501000.0,
+    "production_1989": 2586000.0,
+    "years_1989": 10.247873163186389,
+    "reserves_1990": 26254000.0,
+    "production_1990": 2505000.0,
+    "years_1990": 10.48063872255489,
+    "reserves_1991": 24682000.0,
+    "production_1991": 2512000.0,
+    "years_1991": 9.825636942675159,
+    "reserves_1992": 23745000.0,
+    "production_1992": 2446000.0,
+    "years_1992": 9.707686017988554,
+    "reserves_1993": 22957000.0,
+    "production_1993": 2339000.0,
+    "years_1993": 9.814878153056862,
+    "reserves_1994": 22457000.0,
+    "production_1994": 2268000.0,
+    "years_1994": 9.901675485008818,
+    "reserves_1995": 22351000.0,
+    "production_1995": 2213000.0,
+    "years_1995": 10.099864437415274,
+    "reserves_1996": 22017000.0,
+    "production_1996": 2173000.0,
+    "years_1996": 10.132075471698114,
+    "reserves_1997": 22546000.0,
+    "production_1997": 2138000.0,
+    "years_1997": 10.54536950420954,
+    "reserves_1998": 21034000.0,
+    "production_1998": 1991000.0,
+    "years_1998": 10.564540431943747,
+    "reserves_1999": 21765000.0,
+    "production_1999": 1952000.0,
+    "years_1999": 11.150102459016393,
+    "reserves_2000": 22045000.0,
+    "production_2000": 1880000.0,
+    "years_2000": 11.726063829787234,
+    "reserves_2001": 22446000.0,
+    "production_2001": 1915000.0,
+    "years_2001": 11.721148825065274,
+    "reserves_2002": 22677000.0,
+    "production_2002": 1875000.0,
+    "years_2002": 12.0944,
+    "reserves_2003": 21891000.0,
+    "production_2003": 1877000.0,
+    "years_2003": 11.662759722962173,
+    "reserves_2004": 21371000.0,
+    "production_2004": 1819000.0,
+    "years_2004": 11.748763056624519,
+    "reserves_2005": 21757000.0,
+    "production_2005": 1733000.0,
+    "years_2005": 12.554529717253319,
+    "reserves_2006": 20972000.0,
+    "production_2006": 1652000.0,
+    "years_2006": 12.694915254237289,
+    "reserves_2007": 21317000.0,
+    "production_2007": 1691000.0,
+    "years_2007": 12.60615020697812,
+    "reserves_2008": 19121000.0,
+    "production_2008": 1672000.0,
+    "years_2008": 11.436004784688995,
+    "reserves_2009": 20682000.0,
+    "production_2009": 1751000.0,
+    "years_2009": 11.811536264991433,
+    "reserves_2010": 23267000.0,
+    "production_2010": 1767000.0,
+    "years_2010": 13.167515563101302,
+    "reserves_2011": 26544000.0,
+    "production_2011": 1834000.0,
+    "years_2011": 14.473282442748092,
+    "reserves_2012": 30529000.0,
+    "production_2012": 2112000.0,
+    "years_2012": 14.45501893939394,
+    "reserves_2013": 33371000.0,
+    "production_2013": 2418000.0,
+    "years_2013": 13.801075268817204,
+    "reserves_2014": 36385000.0,
+    "production_2014": 2874000.0,
+    "years_2014": 12.660055671537926,
+    "reserves_2015": 32318000.0,
+    "production_2015": 3104000.0,
+    "years_2015": 10.411726804123711,
+    "reserves_2016": 32773000.0,
+    "production_2016": 2953000.0,
+    "years_2016": 11.098205215035557,
+    "reserves_2017": 39160000.0,
+    "production_2017": 3157000.0,
+    "years_2017": 12.404181184668989,
+    "reserves_2018": 43824000.0,
+    "production_2018": 3696000.0,
+    "years_2018": 11.857142857142858,
+    "reserves_2019": 44191000.0,
+    "production_2019": 4169000.0,
+    "years_2019": 10.599904053729912,
+    "reserves_2020": 35835000.0,
+    "production_2020": 3846000.0,
+    "years_2020": 9.317472698907956,
+    "reserves_2021": 41151000.0,
+    "production_2021": 3834000.0,
+    "years_2021": 10.73317683881064,
+    "production_after_first": 111355000.0,
+    "after_over_first_reserves": 3.5039332913782255,
+    "years_newest": 10.73317683881064,
+    "years_first": 11.104122990915444,
+    "years_min": 9.044399596367306,
+    "years_max": 14.473282442748092,
+    "year_min": 1986,
+    "year_max": 2011,
+    "reserves_newest": 41151000.0,
+    "reserves_first": 31780000.0,
+    "newest_year": "2021",
+    "first_year": "1977",
+    "cumulative_production": 114217000.0
+   },
+   "spec": [
+    [
+     "val",
+     "reserves_1977",
+     "r1977"
+    ],
+    [
+     "val",
+     "production_1977",
+     "p1977"
+    ],
+    [
+     "ratio",
+     "years_1977",
+     "reserves_1977",
+     "production_1977"
+    ],
+    [
+     "val",
+     "reserves_1978",
+     "r1978"
+    ],
+    [
+     "val",
+     "production_1978",
+     "p1978"
+    ],
+    [
+     "ratio",
+     "years_1978",
+     "reserves_1978",
+     "production_1978"
+    ],
+    [
+     "val",
+     "reserves_1979",
+     "r1979"
+    ],
+    [
+     "val",
+     "production_1979",
+     "p1979"
+    ],
+    [
+     "ratio",
+     "years_1979",
+     "reserves_1979",
+     "production_1979"
+    ],
+    [
+     "val",
+     "reserves_1980",
+     "r1980"
+    ],
+    [
+     "val",
+     "production_1980",
+     "p1980"
+    ],
+    [
+     "ratio",
+     "years_1980",
+     "reserves_1980",
+     "production_1980"
+    ],
+    [
+     "val",
+     "reserves_1981",
+     "r1981"
+    ],
+    [
+     "val",
+     "production_1981",
+     "p1981"
+    ],
+    [
+     "ratio",
+     "years_1981",
+     "reserves_1981",
+     "production_1981"
+    ],
+    [
+     "val",
+     "reserves_1982",
+     "r1982"
+    ],
+    [
+     "val",
+     "production_1982",
+     "p1982"
+    ],
+    [
+     "ratio",
+     "years_1982",
+     "reserves_1982",
+     "production_1982"
+    ],
+    [
+     "val",
+     "reserves_1983",
+     "r1983"
+    ],
+    [
+     "val",
+     "production_1983",
+     "p1983"
+    ],
+    [
+     "ratio",
+     "years_1983",
+     "reserves_1983",
+     "production_1983"
+    ],
+    [
+     "val",
+     "reserves_1984",
+     "r1984"
+    ],
+    [
+     "val",
+     "production_1984",
+     "p1984"
+    ],
+    [
+     "ratio",
+     "years_1984",
+     "reserves_1984",
+     "production_1984"
+    ],
+    [
+     "val",
+     "reserves_1985",
+     "r1985"
+    ],
+    [
+     "val",
+     "production_1985",
+     "p1985"
+    ],
+    [
+     "ratio",
+     "years_1985",
+     "reserves_1985",
+     "production_1985"
+    ],
+    [
+     "val",
+     "reserves_1986",
+     "r1986"
+    ],
+    [
+     "val",
+     "production_1986",
+     "p1986"
+    ],
+    [
+     "ratio",
+     "years_1986",
+     "reserves_1986",
+     "production_1986"
+    ],
+    [
+     "val",
+     "reserves_1987",
+     "r1987"
+    ],
+    [
+     "val",
+     "production_1987",
+     "p1987"
+    ],
+    [
+     "ratio",
+     "years_1987",
+     "reserves_1987",
+     "production_1987"
+    ],
+    [
+     "val",
+     "reserves_1988",
+     "r1988"
+    ],
+    [
+     "val",
+     "production_1988",
+     "p1988"
+    ],
+    [
+     "ratio",
+     "years_1988",
+     "reserves_1988",
+     "production_1988"
+    ],
+    [
+     "val",
+     "reserves_1989",
+     "r1989"
+    ],
+    [
+     "val",
+     "production_1989",
+     "p1989"
+    ],
+    [
+     "ratio",
+     "years_1989",
+     "reserves_1989",
+     "production_1989"
+    ],
+    [
+     "val",
+     "reserves_1990",
+     "r1990"
+    ],
+    [
+     "val",
+     "production_1990",
+     "p1990"
+    ],
+    [
+     "ratio",
+     "years_1990",
+     "reserves_1990",
+     "production_1990"
+    ],
+    [
+     "val",
+     "reserves_1991",
+     "r1991"
+    ],
+    [
+     "val",
+     "production_1991",
+     "p1991"
+    ],
+    [
+     "ratio",
+     "years_1991",
+     "reserves_1991",
+     "production_1991"
+    ],
+    [
+     "val",
+     "reserves_1992",
+     "r1992"
+    ],
+    [
+     "val",
+     "production_1992",
+     "p1992"
+    ],
+    [
+     "ratio",
+     "years_1992",
+     "reserves_1992",
+     "production_1992"
+    ],
+    [
+     "val",
+     "reserves_1993",
+     "r1993"
+    ],
+    [
+     "val",
+     "production_1993",
+     "p1993"
+    ],
+    [
+     "ratio",
+     "years_1993",
+     "reserves_1993",
+     "production_1993"
+    ],
+    [
+     "val",
+     "reserves_1994",
+     "r1994"
+    ],
+    [
+     "val",
+     "production_1994",
+     "p1994"
+    ],
+    [
+     "ratio",
+     "years_1994",
+     "reserves_1994",
+     "production_1994"
+    ],
+    [
+     "val",
+     "reserves_1995",
+     "r1995"
+    ],
+    [
+     "val",
+     "production_1995",
+     "p1995"
+    ],
+    [
+     "ratio",
+     "years_1995",
+     "reserves_1995",
+     "production_1995"
+    ],
+    [
+     "val",
+     "reserves_1996",
+     "r1996"
+    ],
+    [
+     "val",
+     "production_1996",
+     "p1996"
+    ],
+    [
+     "ratio",
+     "years_1996",
+     "reserves_1996",
+     "production_1996"
+    ],
+    [
+     "val",
+     "reserves_1997",
+     "r1997"
+    ],
+    [
+     "val",
+     "production_1997",
+     "p1997"
+    ],
+    [
+     "ratio",
+     "years_1997",
+     "reserves_1997",
+     "production_1997"
+    ],
+    [
+     "val",
+     "reserves_1998",
+     "r1998"
+    ],
+    [
+     "val",
+     "production_1998",
+     "p1998"
+    ],
+    [
+     "ratio",
+     "years_1998",
+     "reserves_1998",
+     "production_1998"
+    ],
+    [
+     "val",
+     "reserves_1999",
+     "r1999"
+    ],
+    [
+     "val",
+     "production_1999",
+     "p1999"
+    ],
+    [
+     "ratio",
+     "years_1999",
+     "reserves_1999",
+     "production_1999"
+    ],
+    [
+     "val",
+     "reserves_2000",
+     "r2000"
+    ],
+    [
+     "val",
+     "production_2000",
+     "p2000"
+    ],
+    [
+     "ratio",
+     "years_2000",
+     "reserves_2000",
+     "production_2000"
+    ],
+    [
+     "val",
+     "reserves_2001",
+     "r2001"
+    ],
+    [
+     "val",
+     "production_2001",
+     "p2001"
+    ],
+    [
+     "ratio",
+     "years_2001",
+     "reserves_2001",
+     "production_2001"
+    ],
+    [
+     "val",
+     "reserves_2002",
+     "r2002"
+    ],
+    [
+     "val",
+     "production_2002",
+     "p2002"
+    ],
+    [
+     "ratio",
+     "years_2002",
+     "reserves_2002",
+     "production_2002"
+    ],
+    [
+     "val",
+     "reserves_2003",
+     "r2003"
+    ],
+    [
+     "val",
+     "production_2003",
+     "p2003"
+    ],
+    [
+     "ratio",
+     "years_2003",
+     "reserves_2003",
+     "production_2003"
+    ],
+    [
+     "val",
+     "reserves_2004",
+     "r2004"
+    ],
+    [
+     "val",
+     "production_2004",
+     "p2004"
+    ],
+    [
+     "ratio",
+     "years_2004",
+     "reserves_2004",
+     "production_2004"
+    ],
+    [
+     "val",
+     "reserves_2005",
+     "r2005"
+    ],
+    [
+     "val",
+     "production_2005",
+     "p2005"
+    ],
+    [
+     "ratio",
+     "years_2005",
+     "reserves_2005",
+     "production_2005"
+    ],
+    [
+     "val",
+     "reserves_2006",
+     "r2006"
+    ],
+    [
+     "val",
+     "production_2006",
+     "p2006"
+    ],
+    [
+     "ratio",
+     "years_2006",
+     "reserves_2006",
+     "production_2006"
+    ],
+    [
+     "val",
+     "reserves_2007",
+     "r2007"
+    ],
+    [
+     "val",
+     "production_2007",
+     "p2007"
+    ],
+    [
+     "ratio",
+     "years_2007",
+     "reserves_2007",
+     "production_2007"
+    ],
+    [
+     "val",
+     "reserves_2008",
+     "r2008"
+    ],
+    [
+     "val",
+     "production_2008",
+     "p2008"
+    ],
+    [
+     "ratio",
+     "years_2008",
+     "reserves_2008",
+     "production_2008"
+    ],
+    [
+     "val",
+     "reserves_2009",
+     "r2009"
+    ],
+    [
+     "val",
+     "production_2009",
+     "p2009"
+    ],
+    [
+     "ratio",
+     "years_2009",
+     "reserves_2009",
+     "production_2009"
+    ],
+    [
+     "val",
+     "reserves_2010",
+     "r2010"
+    ],
+    [
+     "val",
+     "production_2010",
+     "p2010"
+    ],
+    [
+     "ratio",
+     "years_2010",
+     "reserves_2010",
+     "production_2010"
+    ],
+    [
+     "val",
+     "reserves_2011",
+     "r2011"
+    ],
+    [
+     "val",
+     "production_2011",
+     "p2011"
+    ],
+    [
+     "ratio",
+     "years_2011",
+     "reserves_2011",
+     "production_2011"
+    ],
+    [
+     "val",
+     "reserves_2012",
+     "r2012"
+    ],
+    [
+     "val",
+     "production_2012",
+     "p2012"
+    ],
+    [
+     "ratio",
+     "years_2012",
+     "reserves_2012",
+     "production_2012"
+    ],
+    [
+     "val",
+     "reserves_2013",
+     "r2013"
+    ],
+    [
+     "val",
+     "production_2013",
+     "p2013"
+    ],
+    [
+     "ratio",
+     "years_2013",
+     "reserves_2013",
+     "production_2013"
+    ],
+    [
+     "val",
+     "reserves_2014",
+     "r2014"
+    ],
+    [
+     "val",
+     "production_2014",
+     "p2014"
+    ],
+    [
+     "ratio",
+     "years_2014",
+     "reserves_2014",
+     "production_2014"
+    ],
+    [
+     "val",
+     "reserves_2015",
+     "r2015"
+    ],
+    [
+     "val",
+     "production_2015",
+     "p2015"
+    ],
+    [
+     "ratio",
+     "years_2015",
+     "reserves_2015",
+     "production_2015"
+    ],
+    [
+     "val",
+     "reserves_2016",
+     "r2016"
+    ],
+    [
+     "val",
+     "production_2016",
+     "p2016"
+    ],
+    [
+     "ratio",
+     "years_2016",
+     "reserves_2016",
+     "production_2016"
+    ],
+    [
+     "val",
+     "reserves_2017",
+     "r2017"
+    ],
+    [
+     "val",
+     "production_2017",
+     "p2017"
+    ],
+    [
+     "ratio",
+     "years_2017",
+     "reserves_2017",
+     "production_2017"
+    ],
+    [
+     "val",
+     "reserves_2018",
+     "r2018"
+    ],
+    [
+     "val",
+     "production_2018",
+     "p2018"
+    ],
+    [
+     "ratio",
+     "years_2018",
+     "reserves_2018",
+     "production_2018"
+    ],
+    [
+     "val",
+     "reserves_2019",
+     "r2019"
+    ],
+    [
+     "val",
+     "production_2019",
+     "p2019"
+    ],
+    [
+     "ratio",
+     "years_2019",
+     "reserves_2019",
+     "production_2019"
+    ],
+    [
+     "val",
+     "reserves_2020",
+     "r2020"
+    ],
+    [
+     "val",
+     "production_2020",
+     "p2020"
+    ],
+    [
+     "ratio",
+     "years_2020",
+     "reserves_2020",
+     "production_2020"
+    ],
+    [
+     "val",
+     "reserves_2021",
+     "r2021"
+    ],
+    [
+     "val",
+     "production_2021",
+     "p2021"
+    ],
+    [
+     "ratio",
+     "years_2021",
+     "reserves_2021",
+     "production_2021"
+    ],
+    [
+     "sum",
+     "production_after_first",
+     "p_after"
+    ],
+    [
+     "ratio",
+     "after_over_first_reserves",
+     "production_after_first",
+     "reserves_1977"
+    ]
+   ],
+   "tables": [
+    "eia_crude_reserves_annual"
+   ],
+   "careful": "EIA, US proved reserves of crude oil and lease condensate at the year's end, against the year's production from those reserves, 1977 to 2021 (2021 is the newest year the table holds). Proved reserves are what can be produced at that year's prices and technology; they grow as fields are found and prices rise, so the years are not a countdown.",
+   "note": ""
+  },
+  {
+   "id": "q387",
+   "question": "And of natural gas: how many years would the proved reserves last at today's rate?",
+   "status": "answered",
+   "sentence": "About 17 years, the most of any year held, up from 11 in 1977: at the end of 2021, proved natural gas reserves were 16.6 years of that year's production; in 1977, 11.0. The fewest years: 8.7 (1997); the most 16.6 (2021). From 1978 to 2021 the country produced 4.5 times the reserves it held at the end of 1977.",
+   "figures": {
+    "reserves_1977": 207413.0,
+    "production_1977": 18843.0,
+    "years_1977": 11.007429814785331,
+    "reserves_1978": 208033.0,
+    "production_1978": 18805.0,
+    "years_1978": 11.062642914118586,
+    "reserves_1979": 200997.0,
+    "production_1979": 19257.0,
+    "years_1979": 10.437607103910267,
+    "reserves_1980": 199021.0,
+    "production_1980": 18699.0,
+    "years_1980": 10.643403390555644,
+    "reserves_1981": 201730.0,
+    "production_1981": 18737.0,
+    "years_1981": 10.766398035971607,
+    "reserves_1982": 201512.0,
+    "production_1982": 17506.0,
+    "years_1982": 11.511024791500057,
+    "reserves_1983": 200247.0,
+    "production_1983": 15788.0,
+    "years_1983": 12.68349379275399,
+    "reserves_1984": 197463.0,
+    "production_1984": 17193.0,
+    "years_1984": 11.485081137672308,
+    "reserves_1985": 193369.0,
+    "production_1985": 15985.0,
+    "years_1985": 12.096903346887707,
+    "reserves_1986": 191586.0,
+    "production_1986": 15610.0,
+    "years_1986": 12.273286354900705,
+    "reserves_1987": 187211.0,
+    "production_1987": 16114.0,
+    "years_1987": 11.617909892019362,
+    "reserves_1988": 168024.0,
+    "production_1988": 16670.0,
+    "years_1988": 10.079424115176964,
+    "reserves_1989": 167116.0,
+    "production_1989": 16983.0,
+    "years_1989": 9.840193134310782,
+    "reserves_1990": 169346.0,
+    "production_1990": 17233.0,
+    "years_1990": 9.82684384610921,
+    "reserves_1991": 167062.0,
+    "production_1991": 17202.0,
+    "years_1991": 9.71177770026741,
+    "reserves_1992": 165015.0,
+    "production_1992": 17423.0,
+    "years_1992": 9.471101417666302,
+    "reserves_1993": 162415.0,
+    "production_1993": 17789.0,
+    "years_1993": 9.13008038675586,
+    "reserves_1994": 163837.0,
+    "production_1994": 18322.0,
+    "years_1994": 8.942091474729834,
+    "reserves_1995": 165146.0,
+    "production_1995": 17966.0,
+    "years_1995": 9.192140710230435,
+    "reserves_1996": 166474.0,
+    "production_1996": 18861.0,
+    "years_1996": 8.826361274587773,
+    "reserves_1997": 167223.0,
+    "production_1997": 19211.0,
+    "years_1997": 8.704544271511113,
+    "reserves_1998": 164041.0,
+    "production_1998": 18720.0,
+    "years_1998": 8.76287393162393,
+    "reserves_1999": 167406.0,
+    "production_1999": 18928.0,
+    "years_1999": 8.844357565511412,
+    "reserves_2000": 177427.0,
+    "production_2000": 19219.0,
+    "years_2000": 9.231853894583486,
+    "reserves_2001": 183460.0,
+    "production_2001": 19779.0,
+    "years_2001": 9.275494211031903,
+    "reserves_2002": 186946.0,
+    "production_2002": 19353.0,
+    "years_2002": 9.659794347129644,
+    "reserves_2003": 189044.0,
+    "production_2003": 19425.0,
+    "years_2003": 9.731994851994852,
+    "reserves_2004": 192513.0,
+    "production_2004": 19168.0,
+    "years_2004": 10.043457846410684,
+    "reserves_2005": 204385.0,
+    "production_2005": 18458.0,
+    "years_2005": 11.07297648716004,
+    "reserves_2006": 211085.0,
+    "production_2006": 18545.0,
+    "years_2006": 11.382313291992451,
+    "reserves_2007": 237726.0,
+    "production_2007": 19466.0,
+    "years_2007": 12.212370286653652,
+    "reserves_2008": 244656.0,
+    "production_2008": 20523.0,
+    "years_2008": 11.921064171904693,
+    "reserves_2009": 272509.0,
+    "production_2009": 21594.0,
+    "years_2009": 12.619662869315551,
+    "reserves_2010": 304625.0,
+    "production_2010": 22239.0,
+    "years_2010": 13.697783173703854,
+    "reserves_2011": 334067.0,
+    "production_2011": 23555.0,
+    "years_2011": 14.182424113776268,
+    "reserves_2012": 308036.0,
+    "production_2012": 24912.0,
+    "years_2012": 12.364964675658317,
+    "reserves_2013": 338264.0,
+    "production_2013": 25233.0,
+    "years_2013": 13.405619625094122,
+    "reserves_2014": 368704.0,
+    "production_2014": 26611.0,
+    "years_2014": 13.855322986734809,
+    "reserves_2015": 307730.0,
+    "production_2015": 27818.0,
+    "years_2015": 11.06226184484866,
+    "reserves_2016": 322234.0,
+    "production_2016": 27558.0,
+    "years_2016": 11.692938529646563,
+    "reserves_2017": 438460.0,
+    "production_2017": 28634.0,
+    "years_2017": 15.312565481595307,
+    "reserves_2018": 474821.0,
+    "production_2018": 31988.0,
+    "years_2018": 14.843722645992248,
+    "reserves_2019": 465405.0,
+    "production_2019": 34996.0,
+    "years_2019": 13.298805577780318,
+    "reserves_2020": 445299.0,
+    "production_2020": 34523.0,
+    "years_2020": 12.898618312429395,
+    "reserves_2021": 589236.0,
+    "production_2021": 35478.0,
+    "years_2021": 16.60848976830712,
+    "production_after_first": 928077.0,
+    "after_over_first_reserves": 4.474536311610169,
+    "years_newest": 16.60848976830712,
+    "years_first": 11.007429814785331,
+    "years_min": 8.704544271511113,
+    "years_max": 16.60848976830712,
+    "year_min": 1997,
+    "year_max": 2021,
+    "reserves_newest": 589236.0,
+    "reserves_first": 207413.0,
+    "newest_year": "2021",
+    "first_year": "1977",
+    "cumulative_production": 946920.0
+   },
+   "spec": [
+    [
+     "val",
+     "reserves_1977",
+     "r1977"
+    ],
+    [
+     "val",
+     "production_1977",
+     "p1977"
+    ],
+    [
+     "ratio",
+     "years_1977",
+     "reserves_1977",
+     "production_1977"
+    ],
+    [
+     "val",
+     "reserves_1978",
+     "r1978"
+    ],
+    [
+     "val",
+     "production_1978",
+     "p1978"
+    ],
+    [
+     "ratio",
+     "years_1978",
+     "reserves_1978",
+     "production_1978"
+    ],
+    [
+     "val",
+     "reserves_1979",
+     "r1979"
+    ],
+    [
+     "val",
+     "production_1979",
+     "p1979"
+    ],
+    [
+     "ratio",
+     "years_1979",
+     "reserves_1979",
+     "production_1979"
+    ],
+    [
+     "val",
+     "reserves_1980",
+     "r1980"
+    ],
+    [
+     "val",
+     "production_1980",
+     "p1980"
+    ],
+    [
+     "ratio",
+     "years_1980",
+     "reserves_1980",
+     "production_1980"
+    ],
+    [
+     "val",
+     "reserves_1981",
+     "r1981"
+    ],
+    [
+     "val",
+     "production_1981",
+     "p1981"
+    ],
+    [
+     "ratio",
+     "years_1981",
+     "reserves_1981",
+     "production_1981"
+    ],
+    [
+     "val",
+     "reserves_1982",
+     "r1982"
+    ],
+    [
+     "val",
+     "production_1982",
+     "p1982"
+    ],
+    [
+     "ratio",
+     "years_1982",
+     "reserves_1982",
+     "production_1982"
+    ],
+    [
+     "val",
+     "reserves_1983",
+     "r1983"
+    ],
+    [
+     "val",
+     "production_1983",
+     "p1983"
+    ],
+    [
+     "ratio",
+     "years_1983",
+     "reserves_1983",
+     "production_1983"
+    ],
+    [
+     "val",
+     "reserves_1984",
+     "r1984"
+    ],
+    [
+     "val",
+     "production_1984",
+     "p1984"
+    ],
+    [
+     "ratio",
+     "years_1984",
+     "reserves_1984",
+     "production_1984"
+    ],
+    [
+     "val",
+     "reserves_1985",
+     "r1985"
+    ],
+    [
+     "val",
+     "production_1985",
+     "p1985"
+    ],
+    [
+     "ratio",
+     "years_1985",
+     "reserves_1985",
+     "production_1985"
+    ],
+    [
+     "val",
+     "reserves_1986",
+     "r1986"
+    ],
+    [
+     "val",
+     "production_1986",
+     "p1986"
+    ],
+    [
+     "ratio",
+     "years_1986",
+     "reserves_1986",
+     "production_1986"
+    ],
+    [
+     "val",
+     "reserves_1987",
+     "r1987"
+    ],
+    [
+     "val",
+     "production_1987",
+     "p1987"
+    ],
+    [
+     "ratio",
+     "years_1987",
+     "reserves_1987",
+     "production_1987"
+    ],
+    [
+     "val",
+     "reserves_1988",
+     "r1988"
+    ],
+    [
+     "val",
+     "production_1988",
+     "p1988"
+    ],
+    [
+     "ratio",
+     "years_1988",
+     "reserves_1988",
+     "production_1988"
+    ],
+    [
+     "val",
+     "reserves_1989",
+     "r1989"
+    ],
+    [
+     "val",
+     "production_1989",
+     "p1989"
+    ],
+    [
+     "ratio",
+     "years_1989",
+     "reserves_1989",
+     "production_1989"
+    ],
+    [
+     "val",
+     "reserves_1990",
+     "r1990"
+    ],
+    [
+     "val",
+     "production_1990",
+     "p1990"
+    ],
+    [
+     "ratio",
+     "years_1990",
+     "reserves_1990",
+     "production_1990"
+    ],
+    [
+     "val",
+     "reserves_1991",
+     "r1991"
+    ],
+    [
+     "val",
+     "production_1991",
+     "p1991"
+    ],
+    [
+     "ratio",
+     "years_1991",
+     "reserves_1991",
+     "production_1991"
+    ],
+    [
+     "val",
+     "reserves_1992",
+     "r1992"
+    ],
+    [
+     "val",
+     "production_1992",
+     "p1992"
+    ],
+    [
+     "ratio",
+     "years_1992",
+     "reserves_1992",
+     "production_1992"
+    ],
+    [
+     "val",
+     "reserves_1993",
+     "r1993"
+    ],
+    [
+     "val",
+     "production_1993",
+     "p1993"
+    ],
+    [
+     "ratio",
+     "years_1993",
+     "reserves_1993",
+     "production_1993"
+    ],
+    [
+     "val",
+     "reserves_1994",
+     "r1994"
+    ],
+    [
+     "val",
+     "production_1994",
+     "p1994"
+    ],
+    [
+     "ratio",
+     "years_1994",
+     "reserves_1994",
+     "production_1994"
+    ],
+    [
+     "val",
+     "reserves_1995",
+     "r1995"
+    ],
+    [
+     "val",
+     "production_1995",
+     "p1995"
+    ],
+    [
+     "ratio",
+     "years_1995",
+     "reserves_1995",
+     "production_1995"
+    ],
+    [
+     "val",
+     "reserves_1996",
+     "r1996"
+    ],
+    [
+     "val",
+     "production_1996",
+     "p1996"
+    ],
+    [
+     "ratio",
+     "years_1996",
+     "reserves_1996",
+     "production_1996"
+    ],
+    [
+     "val",
+     "reserves_1997",
+     "r1997"
+    ],
+    [
+     "val",
+     "production_1997",
+     "p1997"
+    ],
+    [
+     "ratio",
+     "years_1997",
+     "reserves_1997",
+     "production_1997"
+    ],
+    [
+     "val",
+     "reserves_1998",
+     "r1998"
+    ],
+    [
+     "val",
+     "production_1998",
+     "p1998"
+    ],
+    [
+     "ratio",
+     "years_1998",
+     "reserves_1998",
+     "production_1998"
+    ],
+    [
+     "val",
+     "reserves_1999",
+     "r1999"
+    ],
+    [
+     "val",
+     "production_1999",
+     "p1999"
+    ],
+    [
+     "ratio",
+     "years_1999",
+     "reserves_1999",
+     "production_1999"
+    ],
+    [
+     "val",
+     "reserves_2000",
+     "r2000"
+    ],
+    [
+     "val",
+     "production_2000",
+     "p2000"
+    ],
+    [
+     "ratio",
+     "years_2000",
+     "reserves_2000",
+     "production_2000"
+    ],
+    [
+     "val",
+     "reserves_2001",
+     "r2001"
+    ],
+    [
+     "val",
+     "production_2001",
+     "p2001"
+    ],
+    [
+     "ratio",
+     "years_2001",
+     "reserves_2001",
+     "production_2001"
+    ],
+    [
+     "val",
+     "reserves_2002",
+     "r2002"
+    ],
+    [
+     "val",
+     "production_2002",
+     "p2002"
+    ],
+    [
+     "ratio",
+     "years_2002",
+     "reserves_2002",
+     "production_2002"
+    ],
+    [
+     "val",
+     "reserves_2003",
+     "r2003"
+    ],
+    [
+     "val",
+     "production_2003",
+     "p2003"
+    ],
+    [
+     "ratio",
+     "years_2003",
+     "reserves_2003",
+     "production_2003"
+    ],
+    [
+     "val",
+     "reserves_2004",
+     "r2004"
+    ],
+    [
+     "val",
+     "production_2004",
+     "p2004"
+    ],
+    [
+     "ratio",
+     "years_2004",
+     "reserves_2004",
+     "production_2004"
+    ],
+    [
+     "val",
+     "reserves_2005",
+     "r2005"
+    ],
+    [
+     "val",
+     "production_2005",
+     "p2005"
+    ],
+    [
+     "ratio",
+     "years_2005",
+     "reserves_2005",
+     "production_2005"
+    ],
+    [
+     "val",
+     "reserves_2006",
+     "r2006"
+    ],
+    [
+     "val",
+     "production_2006",
+     "p2006"
+    ],
+    [
+     "ratio",
+     "years_2006",
+     "reserves_2006",
+     "production_2006"
+    ],
+    [
+     "val",
+     "reserves_2007",
+     "r2007"
+    ],
+    [
+     "val",
+     "production_2007",
+     "p2007"
+    ],
+    [
+     "ratio",
+     "years_2007",
+     "reserves_2007",
+     "production_2007"
+    ],
+    [
+     "val",
+     "reserves_2008",
+     "r2008"
+    ],
+    [
+     "val",
+     "production_2008",
+     "p2008"
+    ],
+    [
+     "ratio",
+     "years_2008",
+     "reserves_2008",
+     "production_2008"
+    ],
+    [
+     "val",
+     "reserves_2009",
+     "r2009"
+    ],
+    [
+     "val",
+     "production_2009",
+     "p2009"
+    ],
+    [
+     "ratio",
+     "years_2009",
+     "reserves_2009",
+     "production_2009"
+    ],
+    [
+     "val",
+     "reserves_2010",
+     "r2010"
+    ],
+    [
+     "val",
+     "production_2010",
+     "p2010"
+    ],
+    [
+     "ratio",
+     "years_2010",
+     "reserves_2010",
+     "production_2010"
+    ],
+    [
+     "val",
+     "reserves_2011",
+     "r2011"
+    ],
+    [
+     "val",
+     "production_2011",
+     "p2011"
+    ],
+    [
+     "ratio",
+     "years_2011",
+     "reserves_2011",
+     "production_2011"
+    ],
+    [
+     "val",
+     "reserves_2012",
+     "r2012"
+    ],
+    [
+     "val",
+     "production_2012",
+     "p2012"
+    ],
+    [
+     "ratio",
+     "years_2012",
+     "reserves_2012",
+     "production_2012"
+    ],
+    [
+     "val",
+     "reserves_2013",
+     "r2013"
+    ],
+    [
+     "val",
+     "production_2013",
+     "p2013"
+    ],
+    [
+     "ratio",
+     "years_2013",
+     "reserves_2013",
+     "production_2013"
+    ],
+    [
+     "val",
+     "reserves_2014",
+     "r2014"
+    ],
+    [
+     "val",
+     "production_2014",
+     "p2014"
+    ],
+    [
+     "ratio",
+     "years_2014",
+     "reserves_2014",
+     "production_2014"
+    ],
+    [
+     "val",
+     "reserves_2015",
+     "r2015"
+    ],
+    [
+     "val",
+     "production_2015",
+     "p2015"
+    ],
+    [
+     "ratio",
+     "years_2015",
+     "reserves_2015",
+     "production_2015"
+    ],
+    [
+     "val",
+     "reserves_2016",
+     "r2016"
+    ],
+    [
+     "val",
+     "production_2016",
+     "p2016"
+    ],
+    [
+     "ratio",
+     "years_2016",
+     "reserves_2016",
+     "production_2016"
+    ],
+    [
+     "val",
+     "reserves_2017",
+     "r2017"
+    ],
+    [
+     "val",
+     "production_2017",
+     "p2017"
+    ],
+    [
+     "ratio",
+     "years_2017",
+     "reserves_2017",
+     "production_2017"
+    ],
+    [
+     "val",
+     "reserves_2018",
+     "r2018"
+    ],
+    [
+     "val",
+     "production_2018",
+     "p2018"
+    ],
+    [
+     "ratio",
+     "years_2018",
+     "reserves_2018",
+     "production_2018"
+    ],
+    [
+     "val",
+     "reserves_2019",
+     "r2019"
+    ],
+    [
+     "val",
+     "production_2019",
+     "p2019"
+    ],
+    [
+     "ratio",
+     "years_2019",
+     "reserves_2019",
+     "production_2019"
+    ],
+    [
+     "val",
+     "reserves_2020",
+     "r2020"
+    ],
+    [
+     "val",
+     "production_2020",
+     "p2020"
+    ],
+    [
+     "ratio",
+     "years_2020",
+     "reserves_2020",
+     "production_2020"
+    ],
+    [
+     "val",
+     "reserves_2021",
+     "r2021"
+    ],
+    [
+     "val",
+     "production_2021",
+     "p2021"
+    ],
+    [
+     "ratio",
+     "years_2021",
+     "reserves_2021",
+     "production_2021"
+    ],
+    [
+     "sum",
+     "production_after_first",
+     "p_after"
+    ],
+    [
+     "ratio",
+     "after_over_first_reserves",
+     "production_after_first",
+     "reserves_1977"
+    ]
+   ],
+   "tables": [
+    "eia_gas_reserves_annual"
+   ],
+   "careful": "EIA, US proved reserves of dry natural gas at the year's end, against the year's production from those reserves, 1977 to 2021 (2021 is the newest year the table holds). Proved reserves are what can be produced at that year's prices and technology; they grow as fields are found and prices rise, so the years are not a countdown.",
+   "note": ""
+  },
+  {
+   "id": "q388",
+   "question": "How many oil refineries does the country have now, and can they make more fuel than when there were more of them?",
+   "status": "answered",
+   "sentence": "130 on 1 January 2026, against 301 in 1982 (-57%); yet together they can run 18.2 million barrels of crude a day, against 17.9 million (+2%). The average refinery is 2.4 times the size it was.",
+   "figures": {
+    "refineries_1982": 301.0,
+    "kbd_1982": 17889.734,
+    "refineries_2026": 130.0,
+    "kbd_2026": 18160.493,
+    "kbd_per_refinery_2026": 139.6961,
+    "kbd_per_refinery_1982": 59.43433222591362,
+    "refineries_change": -56.81063122923589,
+    "kbd_change": 1.5134881267658828,
+    "refineries_min": 129.0,
+    "refineries_min_at": "2021"
+   },
+   "spec": [
+    [
+     "val",
+     "refineries_1982",
+     "n1982"
+    ],
+    [
+     "val",
+     "kbd_1982",
+     "k1982"
+    ],
+    [
+     "val",
+     "refineries_2026",
+     "n2026"
+    ],
+    [
+     "val",
+     "kbd_2026",
+     "k2026"
+    ],
+    [
+     "ratio",
+     "kbd_per_refinery_2026",
+     "kbd_2026",
+     "refineries_2026"
+    ],
+    [
+     "ratio",
+     "kbd_per_refinery_1982",
+     "kbd_1982",
+     "refineries_1982"
+    ],
+    [
+     "pct",
+     "refineries_change",
+     "refineries_2026",
+     "refineries_1982"
+    ],
+    [
+     "pct",
+     "kbd_change",
+     "kbd_2026",
+     "kbd_1982"
+    ],
+    [
+     "min",
+     "refineries_min",
+     "n_all"
+    ],
+    [
+     "argmin",
+     "refineries_min_at",
+     "n_all"
+    ]
+   ],
+   "tables": [
+    "eia_refinery_capacity_annual"
+   ],
+   "careful": "EIA, refinery capacity report: operable refineries in the US (Puerto Rico and the Virgin Islands included where EIA counts them) and their operable atmospheric crude oil distillation capacity, barrels a calendar day, as of 1 January of each year from 1982 to 2026. Capacity is what the refineries can run, not what they ran.",
+   "note": ""
+  },
+  {
+   "id": "q389",
+   "question": "How many landfills turn their gas into electricity, and how much do they make?",
+   "status": "answered",
+   "sentence": "437 of the 652 landfill gas projects EPA lists as operational make electricity, 1,737 MW of rated capacity together; 120 clean the gas into pipeline gas or vehicle fuel, and 95 burn it directly.",
+   "figures": {
+    "operational_projects": 652,
+    "electricity_projects": 437,
+    "rng_projects": 120,
+    "direct_projects": 95,
+    "electricity_mw": 1737.465
+   },
+   "spec": [
+    [
+     "count",
+     "operational_projects",
+     "op"
+    ],
+    [
+     "count",
+     "electricity_projects",
+     "el"
+    ],
+    [
+     "count",
+     "rng_projects",
+     "rng"
+    ],
+    [
+     "count",
+     "direct_projects",
+     "direct"
+    ],
+    [
+     "sum",
+     "electricity_mw",
+     "el"
+    ]
+   ],
+   "tables": [
+    "epa_lmop_landfill_projects"
+   ],
+   "careful": "EPA Landfill Methane Outreach Program, its database as of September 2024: projects EPA lists as operational, each project id once (a project fed by several landfills counted once), by kind (electricity; renewable natural gas, cleaned and sent into pipelines or used as vehicle fuel; direct use of the gas). Rated capacity of the electricity projects, MW. Refused in part: what they make in a year is not answered, because the table gives rated capacity, not output, and the homes it could serve are not counted.",
+   "note": ""
+  },
+  {
+   "id": "q390",
+   "question": "Does a shop use more electricity for each square foot than an office does?",
+   "status": "answered",
+   "sentence": "Per square foot is not held; per building, yes: an enclosed or strip mall building used about 655 MWh of electricity in 2018, 2.8 times an office building (234) and about 60 times a home (11.0). A store outside a mall: 203 MWh. A building's size is not in the table.",
+   "figures": {
+    "tbtu_mall": 373.0,
+    "buildings_mall": 167000.0,
+    "tbtu_per_building_mall": 0.0022335329341317367,
+    "mwh_per_building_mall": 654.5842005696534,
+    "tbtu_office": 775.0,
+    "buildings_office": 970000.0,
+    "tbtu_per_building_office": 0.0007989690721649485,
+    "mwh_per_building_office": 234.1548330856731,
+    "tbtu_retail": 242.0,
+    "buildings_retail": 350000.0,
+    "tbtu_per_building_retail": 0.0006914285714285715,
+    "mwh_per_building_retail": 202.63780836324756,
+    "tbtu_all": 4081.0,
+    "buildings_all": 5918000.0,
+    "tbtu_per_building_all": 0.0006895910780669145,
+    "mwh_per_building_all": 202.0992919595663,
+    "tbtu_food_sales": 183.0,
+    "buildings_food_sales": 163000.0,
+    "tbtu_per_building_food_sales": 0.0011226993865030674,
+    "mwh_per_building_food_sales": 329.0308681657457,
+    "tbtu_inpatient": 222.0,
+    "buildings_inpatient": 9000.0,
+    "tbtu_per_building_inpatient": 0.024666666666666667,
+    "mwh_per_building_inpatient": 7229.0898575869305,
+    "tbtu_warehouse": 325.0,
+    "buildings_warehouse": 1004000.0,
+    "tbtu_per_building_warehouse": 0.00032370517928286853,
+    "mwh_per_building_warehouse": 94.86866871900584,
+    "tbtu_education": 437.0,
+    "buildings_education": 437000.0,
+    "tbtu_per_building_education": 0.001,
+    "mwh_per_building_education": 293.07121044271344,
+    "home_mwh_2018": 1469093058.95,
+    "homes_2018": 133893219.5,
+    "mwh_per_home_2018": 10.972124387150165,
+    "mall_over_office": 2.795518640139077,
+    "mall_over_home": 59.658838842208134,
+    "office_over_home": 21.340883936742454
+   },
+   "spec": [
+    [
+     "val",
+     "tbtu_mall",
+     "e_mall"
+    ],
+    [
+     "val",
+     "buildings_mall",
+     "b_mall"
+    ],
+    [
+     "ratio",
+     "tbtu_per_building_mall",
+     "tbtu_mall",
+     "buildings_mall"
+    ],
+    [
+     "scale",
+     "mwh_per_building_mall",
+     "tbtu_per_building_mall",
+     293071.2104427134
+    ],
+    [
+     "val",
+     "tbtu_office",
+     "e_office"
+    ],
+    [
+     "val",
+     "buildings_office",
+     "b_office"
+    ],
+    [
+     "ratio",
+     "tbtu_per_building_office",
+     "tbtu_office",
+     "buildings_office"
+    ],
+    [
+     "scale",
+     "mwh_per_building_office",
+     "tbtu_per_building_office",
+     293071.2104427134
+    ],
+    [
+     "val",
+     "tbtu_retail",
+     "e_retail"
+    ],
+    [
+     "val",
+     "buildings_retail",
+     "b_retail"
+    ],
+    [
+     "ratio",
+     "tbtu_per_building_retail",
+     "tbtu_retail",
+     "buildings_retail"
+    ],
+    [
+     "scale",
+     "mwh_per_building_retail",
+     "tbtu_per_building_retail",
+     293071.2104427134
+    ],
+    [
+     "val",
+     "tbtu_all",
+     "e_all"
+    ],
+    [
+     "val",
+     "buildings_all",
+     "b_all"
+    ],
+    [
+     "ratio",
+     "tbtu_per_building_all",
+     "tbtu_all",
+     "buildings_all"
+    ],
+    [
+     "scale",
+     "mwh_per_building_all",
+     "tbtu_per_building_all",
+     293071.2104427134
+    ],
+    [
+     "val",
+     "tbtu_food_sales",
+     "e_food_sales"
+    ],
+    [
+     "val",
+     "buildings_food_sales",
+     "b_food_sales"
+    ],
+    [
+     "ratio",
+     "tbtu_per_building_food_sales",
+     "tbtu_food_sales",
+     "buildings_food_sales"
+    ],
+    [
+     "scale",
+     "mwh_per_building_food_sales",
+     "tbtu_per_building_food_sales",
+     293071.2104427134
+    ],
+    [
+     "val",
+     "tbtu_inpatient",
+     "e_inpatient"
+    ],
+    [
+     "val",
+     "buildings_inpatient",
+     "b_inpatient"
+    ],
+    [
+     "ratio",
+     "tbtu_per_building_inpatient",
+     "tbtu_inpatient",
+     "buildings_inpatient"
+    ],
+    [
+     "scale",
+     "mwh_per_building_inpatient",
+     "tbtu_per_building_inpatient",
+     293071.2104427134
+    ],
+    [
+     "val",
+     "tbtu_warehouse",
+     "e_warehouse"
+    ],
+    [
+     "val",
+     "buildings_warehouse",
+     "b_warehouse"
+    ],
+    [
+     "ratio",
+     "tbtu_per_building_warehouse",
+     "tbtu_warehouse",
+     "buildings_warehouse"
+    ],
+    [
+     "scale",
+     "mwh_per_building_warehouse",
+     "tbtu_per_building_warehouse",
+     293071.2104427134
+    ],
+    [
+     "val",
+     "tbtu_education",
+     "e_education"
+    ],
+    [
+     "val",
+     "buildings_education",
+     "b_education"
+    ],
+    [
+     "ratio",
+     "tbtu_per_building_education",
+     "tbtu_education",
+     "buildings_education"
+    ],
+    [
+     "scale",
+     "mwh_per_building_education",
+     "tbtu_per_building_education",
+     293071.2104427134
+    ],
+    [
+     "sum",
+     "home_mwh_2018",
+     "hs"
+    ],
+    [
+     "mean",
+     "homes_2018",
+     "hc"
+    ],
+    [
+     "ratio",
+     "mwh_per_home_2018",
+     "home_mwh_2018",
+     "homes_2018"
+    ],
+    [
+     "ratio",
+     "mall_over_office",
+     "mwh_per_building_mall",
+     "mwh_per_building_office"
+    ],
+    [
+     "ratio",
+     "mall_over_home",
+     "mwh_per_building_mall",
+     "mwh_per_home_2018"
+    ],
+    [
+     "ratio",
+     "office_over_home",
+     "mwh_per_building_office",
+     "mwh_per_home_2018"
+    ]
+   ],
+   "tables": [
+    "eia_cbecs_commercial_buildings",
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "EIA, Commercial Buildings Energy Consumption Survey 2018 (the newest held): electricity used at the building (site), trillion Btu, over the number of buildings, by the building's main activity, turned into MWh a building (3,412.14 Btu a kWh); against the average American home's electricity bought in 2018 (EIA-861M). Refused in part: the table holds no floor area, so electricity for each square foot is not answered; a building's size differs by kind, and that is not held either.",
+   "note": ""
+  },
+  {
+   "id": "q391",
+   "question": "How much power have the big new users, data centres among them, asked Texas's grid for, against the most Texas has ever used at once?",
+   "status": "answered",
+   "sentence": "In its March 2026 report ERCOT counted 137 new requests for 140 GW, 1.5 times ERCOT's highest hour since 2015 (91.1 GW, 2026-07-22). Approved to switch on by June 2026: 8.9 GW; actually drawn at their peak: 3.9 GW.",
+   "figures": {
+    "approved_to_energize_mw_newest": 8927.0,
+    "observed_nonsimultaneous_peak_mw_newest": 3900.0,
+    "observed_simultaneous_peak_mw_newest": 3675.0,
+    "new_submissions_mw_newest": 140000.0,
+    "new_submissions_count_newest": 137.0,
+    "approved_to_energize_mw_first": 6874.0,
+    "approved_to_energize_mw_reports": 12,
+    "observed_simultaneous_peak_mw_first": 3441.0,
+    "observed_simultaneous_peak_mw_reports": 12,
+    "approved_change": 29.866162350887393,
+    "simultaneous_change": 6.800348735832618,
+    "ercot_record_mw": 91133.727696,
+    "submissions_over_record": 153.62040326826752,
+    "approved_over_record": 9.7954952855416,
+    "record_hour": "2026-07-22T22:00:00Z"
+   },
+   "spec": [
+    [
+     "val",
+     "approved_to_energize_mw_newest",
+     "n_approved_to_energize_mw"
+    ],
+    [
+     "val",
+     "observed_nonsimultaneous_peak_mw_newest",
+     "n_observed_nonsimultaneous_peak_mw"
+    ],
+    [
+     "val",
+     "observed_simultaneous_peak_mw_newest",
+     "n_observed_simultaneous_peak_mw"
+    ],
+    [
+     "val",
+     "new_submissions_mw_newest",
+     "n_new_submissions_mw"
+    ],
+    [
+     "val",
+     "new_submissions_count_newest",
+     "n_new_submissions_count"
+    ],
+    [
+     "val",
+     "approved_to_energize_mw_first",
+     "ap_first"
+    ],
+    [
+     "count",
+     "approved_to_energize_mw_reports",
+     "ap_all"
+    ],
+    [
+     "val",
+     "observed_simultaneous_peak_mw_first",
+     "sim_first"
+    ],
+    [
+     "count",
+     "observed_simultaneous_peak_mw_reports",
+     "sim_all"
+    ],
+    [
+     "pct",
+     "approved_change",
+     "approved_to_energize_mw_newest",
+     "approved_to_energize_mw_first"
+    ],
+    [
+     "pct",
+     "simultaneous_change",
+     "observed_simultaneous_peak_mw_newest",
+     "observed_simultaneous_peak_mw_first"
+    ],
+    [
+     "val",
+     "ercot_record_mw",
+     "peak"
+    ],
+    [
+     "share",
+     "submissions_over_record",
+     "new_submissions_mw_newest",
+     "ercot_record_mw"
+    ],
+    [
+     "share",
+     "approved_over_record",
+     "approved_to_energize_mw_newest",
+     "ercot_record_mw"
+    ]
+   ],
+   "tables": [
+    "ercot_large_load_status",
+    "ercot_zone_load_hourly"
+   ],
+   "careful": "ERCOT, Large Load Interconnection Status Updates (2025-05-28 to 2026-06-19): MW approved to energize, the observed peaks of the approved loads, and the new submissions as the March 2026 report to TAC gives them (one report only); against ERCOT's highest hour of system load held (2015 on). A request is not a built facility, and the table does not say which loads are data centres.",
+   "note": ""
+  },
+  {
+   "id": "q392",
+   "question": "How many people work in data centres and hosting in each state, and where are the most?",
+   "status": "answered",
+   "sentence": "About 630 thousand people worked in data processing and hosting in 2023, against 433 thousand in 2012; the most in California (123,859), then Texas (56,290) and New York (39,730); Virginia, home of the most data centres, 4th (33,404). The count is of the industry, which is wider than data centres.",
+   "figures": {
+    "jobs_states_2023": 629527.0,
+    "jobs_states_2012": 433438.0,
+    "top_state": "CA",
+    "jobs_AK_newest": 1074.0,
+    "jobs_AL_newest": 3588.0,
+    "jobs_AR_newest": 6131.0,
+    "jobs_AZ_newest": 14607.0,
+    "jobs_CA_newest": 123859.0,
+    "jobs_CO_newest": 17689.0,
+    "jobs_CT_newest": 4962.0,
+    "jobs_DC_newest": 3494.0,
+    "jobs_DE_newest": 1743.0,
+    "jobs_FL_newest": 30385.0,
+    "jobs_GA_newest": 26230.0,
+    "jobs_HI_newest": 528.0,
+    "jobs_IA_newest": 3900.0,
+    "jobs_ID_newest": 2002.0,
+    "jobs_IL_newest": 21934.0,
+    "jobs_IN_newest": 4977.0,
+    "jobs_KS_newest": 3679.0,
+    "jobs_KY_newest": 6971.0,
+    "jobs_LA_newest": 2884.0,
+    "jobs_MA_newest": 27905.0,
+    "jobs_MD_newest": 13631.0,
+    "jobs_ME_newest": 1840.0,
+    "jobs_MI_newest": 10198.0,
+    "jobs_MN_newest": 15633.0,
+    "jobs_MO_newest": 7389.0,
+    "jobs_MS_newest": 1621.0,
+    "jobs_MT_newest": 701.0,
+    "jobs_NC_newest": 17241.0,
+    "jobs_ND_newest": 234.0,
+    "jobs_NE_newest": 6313.0,
+    "jobs_NH_newest": 3418.0,
+    "jobs_NJ_newest": 18632.0,
+    "jobs_NM_newest": 943.0,
+    "jobs_NV_newest": 3419.0,
+    "jobs_NY_newest": 39730.0,
+    "jobs_OH_newest": 14692.0,
+    "jobs_OK_newest": 3296.0,
+    "jobs_OR_newest": 6706.0,
+    "jobs_PA_newest": 19443.0,
+    "jobs_RI_newest": 488.0,
+    "jobs_SC_newest": 3727.0,
+    "jobs_SD_newest": 425.0,
+    "jobs_TN_newest": 8802.0,
+    "jobs_TX_newest": 56290.0,
+    "jobs_UT_newest": 9239.0,
+    "jobs_VA_newest": 33404.0,
+    "jobs_VT_newest": 2294.0,
+    "jobs_WA_newest": 14485.0,
+    "jobs_WI_newest": 5998.0,
+    "jobs_WV_newest": 461.0,
+    "jobs_WY_newest": 292.0,
+    "jobs_states_newest": 629527.0,
+    "newest_year": "2023",
+    "rank": "CA,TX,NY,VA,FL,MA,GA,IL,PA,NJ,CO,NC,MN,OH,AZ,WA,MD,MI,UT,TN,MO,KY,OR,NE,AR,WI,IN,CT,IA,SC,KS,AL,DC,NV,NH,OK,LA,VT,ID,ME,DE,MS,AK,NM,MT,HI,RI,WV,SD,WY,ND",
+    "top5": {
+     "CA": 123859.0,
+     "TX": 56290.0,
+     "NY": 39730.0,
+     "VA": 33404.0,
+     "FL": 30385.0
+    }
+   },
+   "spec": [
+    [
+     "sum",
+     "jobs_states_2023",
+     "all2023"
+    ],
+    [
+     "sum",
+     "jobs_states_2012",
+     "all2012"
+    ],
+    [
+     "argmax",
+     "top_state",
+     "all2023"
+    ],
+    [
+     "val",
+     "jobs_AK_newest",
+     "s_AK"
+    ],
+    [
+     "val",
+     "jobs_AL_newest",
+     "s_AL"
+    ],
+    [
+     "val",
+     "jobs_AR_newest",
+     "s_AR"
+    ],
+    [
+     "val",
+     "jobs_AZ_newest",
+     "s_AZ"
+    ],
+    [
+     "val",
+     "jobs_CA_newest",
+     "s_CA"
+    ],
+    [
+     "val",
+     "jobs_CO_newest",
+     "s_CO"
+    ],
+    [
+     "val",
+     "jobs_CT_newest",
+     "s_CT"
+    ],
+    [
+     "val",
+     "jobs_DC_newest",
+     "s_DC"
+    ],
+    [
+     "val",
+     "jobs_DE_newest",
+     "s_DE"
+    ],
+    [
+     "val",
+     "jobs_FL_newest",
+     "s_FL"
+    ],
+    [
+     "val",
+     "jobs_GA_newest",
+     "s_GA"
+    ],
+    [
+     "val",
+     "jobs_HI_newest",
+     "s_HI"
+    ],
+    [
+     "val",
+     "jobs_IA_newest",
+     "s_IA"
+    ],
+    [
+     "val",
+     "jobs_ID_newest",
+     "s_ID"
+    ],
+    [
+     "val",
+     "jobs_IL_newest",
+     "s_IL"
+    ],
+    [
+     "val",
+     "jobs_IN_newest",
+     "s_IN"
+    ],
+    [
+     "val",
+     "jobs_KS_newest",
+     "s_KS"
+    ],
+    [
+     "val",
+     "jobs_KY_newest",
+     "s_KY"
+    ],
+    [
+     "val",
+     "jobs_LA_newest",
+     "s_LA"
+    ],
+    [
+     "val",
+     "jobs_MA_newest",
+     "s_MA"
+    ],
+    [
+     "val",
+     "jobs_MD_newest",
+     "s_MD"
+    ],
+    [
+     "val",
+     "jobs_ME_newest",
+     "s_ME"
+    ],
+    [
+     "val",
+     "jobs_MI_newest",
+     "s_MI"
+    ],
+    [
+     "val",
+     "jobs_MN_newest",
+     "s_MN"
+    ],
+    [
+     "val",
+     "jobs_MO_newest",
+     "s_MO"
+    ],
+    [
+     "val",
+     "jobs_MS_newest",
+     "s_MS"
+    ],
+    [
+     "val",
+     "jobs_MT_newest",
+     "s_MT"
+    ],
+    [
+     "val",
+     "jobs_NC_newest",
+     "s_NC"
+    ],
+    [
+     "val",
+     "jobs_ND_newest",
+     "s_ND"
+    ],
+    [
+     "val",
+     "jobs_NE_newest",
+     "s_NE"
+    ],
+    [
+     "val",
+     "jobs_NH_newest",
+     "s_NH"
+    ],
+    [
+     "val",
+     "jobs_NJ_newest",
+     "s_NJ"
+    ],
+    [
+     "val",
+     "jobs_NM_newest",
+     "s_NM"
+    ],
+    [
+     "val",
+     "jobs_NV_newest",
+     "s_NV"
+    ],
+    [
+     "val",
+     "jobs_NY_newest",
+     "s_NY"
+    ],
+    [
+     "val",
+     "jobs_OH_newest",
+     "s_OH"
+    ],
+    [
+     "val",
+     "jobs_OK_newest",
+     "s_OK"
+    ],
+    [
+     "val",
+     "jobs_OR_newest",
+     "s_OR"
+    ],
+    [
+     "val",
+     "jobs_PA_newest",
+     "s_PA"
+    ],
+    [
+     "val",
+     "jobs_RI_newest",
+     "s_RI"
+    ],
+    [
+     "val",
+     "jobs_SC_newest",
+     "s_SC"
+    ],
+    [
+     "val",
+     "jobs_SD_newest",
+     "s_SD"
+    ],
+    [
+     "val",
+     "jobs_TN_newest",
+     "s_TN"
+    ],
+    [
+     "val",
+     "jobs_TX_newest",
+     "s_TX"
+    ],
+    [
+     "val",
+     "jobs_UT_newest",
+     "s_UT"
+    ],
+    [
+     "val",
+     "jobs_VA_newest",
+     "s_VA"
+    ],
+    [
+     "val",
+     "jobs_VT_newest",
+     "s_VT"
+    ],
+    [
+     "val",
+     "jobs_WA_newest",
+     "s_WA"
+    ],
+    [
+     "val",
+     "jobs_WI_newest",
+     "s_WI"
+    ],
+    [
+     "val",
+     "jobs_WV_newest",
+     "s_WV"
+    ],
+    [
+     "val",
+     "jobs_WY_newest",
+     "s_WY"
+    ]
+   ],
+   "tables": [
+    "census_cbp_hosting_annual"
+   ],
+   "careful": "Census Bureau, County Business Patterns, NAICS 518210 (data processing, hosting and related services; from 2022 the industry's newer definition), employees in the pay period including 12 March, the states and DC, 2012 and 2023 (the newest held). The industry is wider than data centres: payment processing, web hosting and other data work are in it, and a data centre run by a firm in another industry is counted there. Refused in part: jobs at data centres alone are not held.",
+   "note": ""
+  },
+  {
+   "id": "q393",
+   "question": "What does it cost to put a ton of carbon dioxide into the air in California this year, against when the market began?",
+   "status": "answered",
+   "sentence": "$32.88 a ton at the newest auction (Joint Auction #49, 2026-11), against $10.09 at the first in 2012-11; the highest was $41.76 (Joint Auction #38; 2024-02). Not adjusted for inflation.",
+   "figures": {
+    "usd_first": 10.09,
+    "usd_newest": 32.88,
+    "usd_max": 41.76,
+    "usd_max_at": "Joint Auction #38; 2024-02",
+    "usd_min": 10.09,
+    "usd_min_at": "Auction #1; 2012-11",
+    "usd_2025_mean": 28.055,
+    "n_auctions": 57
+   },
+   "spec": [
+    [
+     "val",
+     "usd_first",
+     "first"
+    ],
+    [
+     "val",
+     "usd_newest",
+     "newest"
+    ],
+    [
+     "max",
+     "usd_max",
+     "all"
+    ],
+    [
+     "argmax",
+     "usd_max_at",
+     "all"
+    ],
+    [
+     "min",
+     "usd_min",
+     "all"
+    ],
+    [
+     "argmin",
+     "usd_min_at",
+     "all"
+    ],
+    [
+     "mean",
+     "usd_2025_mean",
+     "y2025"
+    ],
+    [
+     "count",
+     "n_auctions",
+     "all"
+    ]
+   ],
+   "tables": [
+    "carb_auction_allowance_prices"
+   ],
+   "careful": "California Air Resources Board, cap-and-trade auctions (joint with Quebec from 2014): the settlement price of the current vintage's allowances, dollars a metric ton of CO2, each quarterly auction from 2012-11 to 2026-11, in dollars of each auction (not adjusted for inflation). The price at auction, not what a firm pays on the secondary market.",
+   "note": ""
+  },
+  {
+   "id": "q394",
+   "question": "Does Europe have more public chargers for electric cars than America?",
+   "status": "answered",
+   "sentence": "Yes: the 30 European countries that report it had 970 thousand public charging points in 2024, 4.2 times America's 229 thousand ports. In 2025 the Netherlands alone had 209,513, 77% as many as the whole US (271,488).",
+   "figures": {
+    "nl_2025": 209513.0,
+    "fr_2025": 185501.0,
+    "us_ports_2025": 271488.0,
+    "us_ports_2024": 229320.0,
+    "europe_reporting_2024": 970474.0,
+    "n_reporting_2024": 30,
+    "nl_over_us_2025": 77.17210337105139,
+    "europe_over_us_2024": 4.231964067678353
+   },
+   "spec": [
+    [
+     "val",
+     "nl_2025",
+     "eu25_NL"
+    ],
+    [
+     "val",
+     "fr_2025",
+     "eu25_FR"
+    ],
+    [
+     "val",
+     "us_ports_2025",
+     "us2025"
+    ],
+    [
+     "val",
+     "us_ports_2024",
+     "us2024"
+    ],
+    [
+     "sum",
+     "europe_reporting_2024",
+     "eu2024"
+    ],
+    [
+     "count",
+     "n_reporting_2024",
+     "eu2024"
+    ],
+    [
+     "share",
+     "nl_over_us_2025",
+     "nl_2025",
+     "us_ports_2025"
+    ],
+    [
+     "ratio",
+     "europe_over_us_2024",
+     "europe_reporting_2024",
+     "us_ports_2024"
+    ]
+   ],
+   "tables": [
+    "eurostat_ev_recharging_annual",
+    "afdc_station_counts_annual"
+   ],
+   "careful": "Eurostat (road_if_rchev), recharging points open to the public, each country as it reports (countries report from different years; the UK is not in it); against the Department of Energy's Alternative Fuels Data Center, the US's charging ports at the year's end, public and private non-residential. The two count differently: a point and a port are near enough, but AFDC counts some private chargers Eurostat would not. Refused in part: chargers for each car are not given, because the tables hold no count of Europe's electric cars.",
+   "note": ""
+  },
+  {
+   "id": "q395",
+   "question": "How many miles of high-voltage power lines cross the country, and how many of them carry the highest voltages?",
+   "status": "answered",
+   "sentence": "About 186 thousand miles of lines at 220 kV and up (10,692 lines), and 31 thousand miles of them at 500 kV or more, the highest voltages. Lines below 220 kV are not in the table.",
+   "figures": {
+    "km_all": 299994.05,
+    "n_lines": 10692,
+    "km_500_and_up": 50528.54,
+    "miles_all": 186407.66051260635,
+    "miles_500_and_up": 31396.97914181182,
+    "km_220_287": 141269.06,
+    "km_345": 105747.58,
+    "km_500": 46650.33,
+    "km_735": 3878.21,
+    "km_DC": 2448.87
+   },
+   "spec": [
+    [
+     "sum",
+     "km_all",
+     "all"
+    ],
+    [
+     "count",
+     "n_lines",
+     "all"
+    ],
+    [
+     "sum",
+     "km_500_and_up",
+     "hv"
+    ],
+    [
+     "scale",
+     "miles_all",
+     "km_all",
+     0.621371192237334
+    ],
+    [
+     "scale",
+     "miles_500_and_up",
+     "km_500_and_up",
+     0.621371192237334
+    ],
+    [
+     "sum",
+     "km_220_287",
+     "v_220_287"
+    ],
+    [
+     "sum",
+     "km_345",
+     "v_345"
+    ],
+    [
+     "sum",
+     "km_500",
+     "v_500"
+    ],
+    [
+     "sum",
+     "km_735",
+     "v_735"
+    ],
+    [
+     "sum",
+     "km_DC",
+     "v_DC"
+    ]
+   ],
+   "tables": [
+    "hifld_transmission_lines"
+   ],
+   "careful": "HIFLD (the Department of Homeland Security's open infrastructure data), electric transmission lines: the lines the dataset holds, 220 kV and up, by voltage class, length computed on a sphere from each line's path (km; miles at 1.609344 km). Lines below 220 kV, the far larger lower-voltage network, are not in it. Refused in part: no table holds the country's roads, so that comparison is not made.",
+   "note": ""
+  },
+  {
+   "id": "q396",
+   "question": "How old is the average American hydroelectric dam, and how many were built this century?",
+   "status": "answered",
+   "sentence": "About 64 years: the average plant's first unit came online in 1962. Of 2,164 plants, 202 came online from 2000 on (9%), with 1.1% of the capacity (1,116 MW of 102,728).",
+   "figures": {
+    "mean_first_year": 1961.887245841035,
+    "plants_dated": 2164,
+    "plants_since_2000": 202,
+    "mw_since_2000": 1115.84582,
+    "mw_dated": 102728.39995,
+    "mw_share_since_2000": 1.0862096757499433,
+    "plants_share_since_2000": 9.33456561922366,
+    "mean_age_in_2026": 64.11275415896489,
+    "median_first_year": 1968.0
+   },
+   "spec": [
+    [
+     "mean",
+     "mean_first_year",
+     "fy"
+    ],
+    [
+     "count",
+     "plants_dated",
+     "fy"
+    ],
+    [
+     "count",
+     "plants_since_2000",
+     "since2000"
+    ],
+    [
+     "sum",
+     "mw_since_2000",
+     "mw2000"
+    ],
+    [
+     "sum",
+     "mw_dated",
+     "mw_all"
+    ],
+    [
+     "share",
+     "mw_share_since_2000",
+     "mw_since_2000",
+     "mw_dated"
+    ],
+    [
+     "share",
+     "plants_share_since_2000",
+     "plants_since_2000",
+     "plants_dated"
+    ]
+   ],
+   "tables": [
+    "ornl_eha_hydropower_plants"
+   ],
+   "careful": "Oak Ridge National Laboratory, Existing Hydropower Assets 2026: each plant in operation by the year its first unit came online (conventional hydro, else pumped storage); 93 plants without a year are left out. The year a plant's first unit came online, not the year its dam was built: a dam may be older than its plant, and many plants were refitted since.",
+   "note": ""
+  },
+  {
+   "id": "q397",
+   "question": "How much of the lithium, graphite and other minerals that batteries need does America get from abroad?",
+   "status": "answered",
+   "sentence": "All of its natural graphite and manganese, 79% of its cobalt and 41% of its nickel, net of what it sells abroad, in 2025; 5 of the 13 minerals with a figure came wholly from abroad. Lithium's figure is withheld.",
+   "figures": {
+    "nir_graphite": 100.0,
+    "nir_cobalt": 79.0,
+    "nir_nickel": 41.0,
+    "nir_manganese": 100.0,
+    "n_minerals_newest": 13,
+    "n_at_100": 5,
+    "minerals_at_100": [
+     "Gallium",
+     "Graphite (Natural)",
+     "Indium",
+     "Manganese",
+     "Rare Earths (Heavy)"
+    ]
+   },
+   "spec": [
+    [
+     "val",
+     "nir_graphite",
+     "c_graphite"
+    ],
+    [
+     "val",
+     "nir_cobalt",
+     "c_cobalt"
+    ],
+    [
+     "val",
+     "nir_nickel",
+     "c_nickel"
+    ],
+    [
+     "val",
+     "nir_manganese",
+     "c_manganese"
+    ],
+    [
+     "count",
+     "n_minerals_newest",
+     "all"
+    ],
+    [
+     "count",
+     "n_at_100",
+     "full"
+    ]
+   ],
+   "tables": [
+    "usgs_mcs_critical_minerals"
+   ],
+   "careful": "USGS, Mineral Commodity Summaries 2026, net import reliance as a share of apparent US consumption, 2025 (the newest year), each mineral for which the table gives a figure (13 minerals). Refused in part: lithium has no figure in the table (USGS withholds it), so it is not answered.",
+   "note": ""
+  },
+  {
+   "id": "q398",
+   "question": "How much land do America's solar farms cover?",
+   "status": "answered",
+   "sentence": "About 1,101 square miles (2,852 km2) inside the outlines of 6,611 solar farms; Texas 579 km2, California 507. Each MW of capacity takes about 5.4 acres.",
+   "figures": {
+    "m2_all": 2852104403.0,
+    "n_facilities": 6611,
+    "mw_ac": 131573.5,
+    "km2_all": 2852.104403,
+    "sq_miles_all": 1101.2036663867138,
+    "m2_per_mw": 21676.890886082685,
+    "m2_TX": 578802274.0,
+    "km2_TX": 578.802274,
+    "m2_CA": 507222307.0,
+    "km2_CA": 507.222307,
+    "m2_FL": 213004005.0,
+    "km2_FL": 213.00400499999998
+   },
+   "spec": [
+    [
+     "sum",
+     "m2_all",
+     "all"
+    ],
+    [
+     "count",
+     "n_facilities",
+     "all"
+    ],
+    [
+     "sum",
+     "mw_ac",
+     "mw"
+    ],
+    [
+     "scale",
+     "km2_all",
+     "m2_all",
+     1e-06
+    ],
+    [
+     "scale",
+     "sq_miles_all",
+     "m2_all",
+     3.861021585424458e-07
+    ],
+    [
+     "ratio",
+     "m2_per_mw",
+     "m2_all",
+     "mw_ac"
+    ],
+    [
+     "sum",
+     "m2_TX",
+     "s_TX"
+    ],
+    [
+     "scale",
+     "km2_TX",
+     "m2_TX",
+     1e-06
+    ],
+    [
+     "sum",
+     "m2_CA",
+     "s_CA"
+    ],
+    [
+     "scale",
+     "km2_CA",
+     "m2_CA",
+     1e-06
+    ],
+    [
+     "sum",
+     "m2_FL",
+     "s_FL"
+    ],
+    [
+     "scale",
+     "km2_FL",
+     "m2_FL",
+     1e-06
+    ]
+   ],
+   "tables": [
+    "uspvdb_solar_facilities"
+   ],
+   "careful": "USGS and Berkeley Lab, U.S. Large-Scale Solar Photovoltaic Database: the area inside each facility's drawn outline, square meters (square miles at 2,589,988.11 m2), every facility listed (1 MW or more, through 2025). Rooftop panels are not in it. Refused in part: no table holds a state's area or the country's farmland, so those comparisons are not made.",
+   "note": ""
+  },
+  {
+   "id": "q399",
+   "question": "How much of Ontario's electricity came from nuclear plants this year?",
+   "status": "answered",
+   "sentence": "48% in 2025, still the largest part, but down from 60% in 2020, while gas rose from 7% to 20%.",
+   "figures": {
+    "total_2020": 146685819.0,
+    "nuclear_2020": 87445535.0,
+    "nuclear_share_2020": 59.6141710194903,
+    "gas_2020": 10047508.0,
+    "gas_share_2020": 6.8496791772352585,
+    "total_2021": 141874868.0,
+    "nuclear_2021": 82445031.0,
+    "nuclear_share_2021": 58.11108913243183,
+    "gas_2021": 12578989.0,
+    "gas_share_2021": 8.866256002437304,
+    "total_2022": 146351795.0,
+    "nuclear_2022": 78256351.0,
+    "nuclear_share_2022": 53.471398147183635,
+    "gas_2022": 15758906.0,
+    "gas_share_2022": 10.767825567154814,
+    "total_2023": 148639143.0,
+    "nuclear_2023": 78767713.0,
+    "nuclear_share_2023": 52.99257746662332,
+    "gas_2023": 19809859.0,
+    "gas_share_2023": 13.32748467205573,
+    "total_2024": 156596631.0,
+    "nuclear_2024": 79439896.0,
+    "nuclear_share_2024": 50.7289942910713,
+    "gas_2024": 25465152.0,
+    "gas_share_2024": 16.26162187358935,
+    "total_2025": 162411979.0,
+    "nuclear_2025": 77919664.0,
+    "nuclear_share_2025": 47.97654980855815,
+    "gas_2025": 32175001.0,
+    "gas_share_2025": 19.81073144857129
+   },
+   "spec": [
+    [
+     "sum",
+     "total_2020",
+     "all2020"
+    ],
+    [
+     "sum",
+     "nuclear_2020",
+     "nuc2020"
+    ],
+    [
+     "share",
+     "nuclear_share_2020",
+     "nuclear_2020",
+     "total_2020"
+    ],
+    [
+     "sum",
+     "gas_2020",
+     "gas2020"
+    ],
+    [
+     "share",
+     "gas_share_2020",
+     "gas_2020",
+     "total_2020"
+    ],
+    [
+     "sum",
+     "total_2021",
+     "all2021"
+    ],
+    [
+     "sum",
+     "nuclear_2021",
+     "nuc2021"
+    ],
+    [
+     "share",
+     "nuclear_share_2021",
+     "nuclear_2021",
+     "total_2021"
+    ],
+    [
+     "sum",
+     "gas_2021",
+     "gas2021"
+    ],
+    [
+     "share",
+     "gas_share_2021",
+     "gas_2021",
+     "total_2021"
+    ],
+    [
+     "sum",
+     "total_2022",
+     "all2022"
+    ],
+    [
+     "sum",
+     "nuclear_2022",
+     "nuc2022"
+    ],
+    [
+     "share",
+     "nuclear_share_2022",
+     "nuclear_2022",
+     "total_2022"
+    ],
+    [
+     "sum",
+     "gas_2022",
+     "gas2022"
+    ],
+    [
+     "share",
+     "gas_share_2022",
+     "gas_2022",
+     "total_2022"
+    ],
+    [
+     "sum",
+     "total_2023",
+     "all2023"
+    ],
+    [
+     "sum",
+     "nuclear_2023",
+     "nuc2023"
+    ],
+    [
+     "share",
+     "nuclear_share_2023",
+     "nuclear_2023",
+     "total_2023"
+    ],
+    [
+     "sum",
+     "gas_2023",
+     "gas2023"
+    ],
+    [
+     "share",
+     "gas_share_2023",
+     "gas_2023",
+     "total_2023"
+    ],
+    [
+     "sum",
+     "total_2024",
+     "all2024"
+    ],
+    [
+     "sum",
+     "nuclear_2024",
+     "nuc2024"
+    ],
+    [
+     "share",
+     "nuclear_share_2024",
+     "nuclear_2024",
+     "total_2024"
+    ],
+    [
+     "sum",
+     "gas_2024",
+     "gas2024"
+    ],
+    [
+     "share",
+     "gas_share_2024",
+     "gas_2024",
+     "total_2024"
+    ],
+    [
+     "sum",
+     "total_2025",
+     "all2025"
+    ],
+    [
+     "sum",
+     "nuclear_2025",
+     "nuc2025"
+    ],
+    [
+     "share",
+     "nuclear_share_2025",
+     "nuclear_2025",
+     "total_2025"
+    ],
+    [
+     "sum",
+     "gas_2025",
+     "gas2025"
+    ],
+    [
+     "share",
+     "gas_share_2025",
+     "gas_2025",
+     "total_2025"
+    ]
+   ],
+   "tables": [
+    "ieso_generation_fuel_hourly"
+   ],
+   "careful": "IESO, Ontario's generation output by fuel, every hour (MWh), summed over calendar years in UTC hours, 2020 to 2025 (2025 the newest full year); the generators the IESO dispatches, not the small ones on local wires.",
+   "note": ""
+  },
+  {
+   "id": "q400",
+   "question": "Does Scotland get more of its electricity from wind and other renewables than England does?",
+   "status": "answered",
+   "sentence": "Yes: 72% of the electricity made in Scotland in 2025 came from renewables, against 49% in England. Scotland's wind alone made 30.9 TWh, 110% of all the electricity Scotland used; 18.5 TWh went south to England.",
+   "figures": {
+    "renewable_scotland_2025": 39026910.0,
+    "generated_scotland_2025": 54014912.844,
+    "renewable_share_scotland_2025": 72.25210214207561,
+    "wind_scotland_2025": 30850020.0,
+    "consumption_scotland_2025": 27997217.332,
+    "renewable_england_2025": 101650800.2,
+    "generated_england_2025": 208851006.865,
+    "renewable_share_england_2025": 48.6714436889004,
+    "wind_england_2025": 47710870.2,
+    "consumption_england_2025": 231592092.809,
+    "scotland_wind_over_consumption_2025": 110.18959360914533,
+    "scotland_transfer_to_england_2025": 18518766.0,
+    "transfer_share_of_generation": 34.28454296220729
+   },
+   "spec": [
+    [
+     "sum",
+     "renewable_scotland_2025",
+     "ren_scotland"
+    ],
+    [
+     "val",
+     "generated_scotland_2025",
+     "gen_scotland"
+    ],
+    [
+     "share",
+     "renewable_share_scotland_2025",
+     "renewable_scotland_2025",
+     "generated_scotland_2025"
+    ],
+    [
+     "sum",
+     "wind_scotland_2025",
+     "wind_scotland"
+    ],
+    [
+     "val",
+     "consumption_scotland_2025",
+     "con_scotland"
+    ],
+    [
+     "sum",
+     "renewable_england_2025",
+     "ren_england"
+    ],
+    [
+     "val",
+     "generated_england_2025",
+     "gen_england"
+    ],
+    [
+     "share",
+     "renewable_share_england_2025",
+     "renewable_england_2025",
+     "generated_england_2025"
+    ],
+    [
+     "sum",
+     "wind_england_2025",
+     "wind_england"
+    ],
+    [
+     "val",
+     "consumption_england_2025",
+     "con_england"
+    ],
+    [
+     "share",
+     "scotland_wind_over_consumption_2025",
+     "wind_scotland_2025",
+     "consumption_scotland_2025"
+    ],
+    [
+     "val",
+     "scotland_transfer_to_england_2025",
+     "tr_sc_en"
+    ],
+    [
+     "share",
+     "transfer_share_of_generation",
+     "scotland_transfer_to_england_2025",
+     "generated_scotland_2025"
+    ]
+   ],
+   "tables": [
+    "desnz_uk_nations_electricity_annual"
+   ],
+   "careful": "DESNZ, electricity generation and supply in Scotland, Wales, Northern Ireland and England, 2026 edition, 2025: generation by fuel of the major power producers and of the other generators, by name (never a total row): renewables are wind, hydro (not pumped storage), solar, bioenergy, and wave and tidal; over all generation, storage output included. Generation in a nation, not what its homes used; the nations do not sum exactly to the UK.",
+   "note": ""
+  }
+ ]
+}

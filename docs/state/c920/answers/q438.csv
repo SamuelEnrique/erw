@@ -1,0 +1,59 @@
+# Chain 920, q438: How many times did California ask people to cut their power use this year, and how much did they cut?
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
+# Careful: The ERW's Flex Alert scorecard (derived from CAISO's grid emergencies list and EIA-930 demand, with a weather model): alert days a year, 2018 to 2024, and the estimated reduction over each year's alert hours (predicted less actual demand; positive is a cut). Refused in part: no Flex Alert is listed after 24 July 2024 to the table's window end, so 'this year' has none; and the scorecard's own method finds the estimate turns on the model chosen.
+# flex_alert_effects: Retrieved: 20261130T055245Z (UTC) by warehouse/derived/flex_alert_scorecard.py
+# flex_alert_effects: Source: erw:flex_alert_scorecard ERW derived table, Flex Alert scorecard method (docs/methods/flex_alert_scorecard.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/flex_alert_scorecard.md
+# flex_alert_effects: File holds 3429 rows, 2018-01-01T00:00:00Z to 2024-07-25T06:00:00Z. This run wrote 3429 rows: 3429 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+flex_alert_effects,eia930:CISO,alert_hours,2018-07-24T00:00:00Z,4.0,d2018,2018-07-24
+flex_alert_effects,eia930:CISO,alert_hours,2018-07-25T00:00:00Z,4.0,d2018,2018-07-25
+flex_alert_effects,eia930:CISO,alert_hours,2019-06-11T00:00:00Z,6.0,d2019,2019-06-11
+flex_alert_effects,eia930:CISO,alert_hours,2019-07-28T00:00:00Z,6.0,d2019,2019-07-28
+flex_alert_effects,eia930:CISO,alert_hours,2020-08-14T00:00:00Z,7.0,d2020,2020-08-14
+flex_alert_effects,eia930:CISO,alert_hours,2020-08-15T00:00:00Z,4.0,d2020,2020-08-15
+flex_alert_effects,eia930:CISO,alert_hours,2020-08-16T00:00:00Z,7.0,d2020,2020-08-16
+flex_alert_effects,eia930:CISO,alert_hours,2020-08-17T00:00:00Z,7.0,d2020,2020-08-17
+flex_alert_effects,eia930:CISO,alert_hours,2020-08-18T00:00:00Z,7.0,d2020,2020-08-18
+flex_alert_effects,eia930:CISO,alert_hours,2020-08-19T00:00:00Z,7.0,d2020,2020-08-19
+flex_alert_effects,eia930:CISO,alert_hours,2020-09-05T00:00:00Z,6.0,d2020,2020-09-05
+flex_alert_effects,eia930:CISO,alert_hours,2020-09-06T00:00:00Z,6.0,d2020,2020-09-06
+flex_alert_effects,eia930:CISO,alert_hours,2020-09-07T00:00:00Z,6.0,d2020,2020-09-07
+flex_alert_effects,eia930:CISO,alert_hours,2020-10-01T00:00:00Z,7.0,d2020,2020-10-01
+flex_alert_effects,eia930:CISO,alert_hours,2020-10-15T00:00:00Z,7.0,d2020,2020-10-15
+flex_alert_effects,eia930:CISO,alert_hours,2021-06-17T00:00:00Z,5.0,d2021,2021-06-17
+flex_alert_effects,eia930:CISO,alert_hours,2021-06-18T00:00:00Z,3.0,d2021,2021-06-18
+flex_alert_effects,eia930:CISO,alert_hours,2021-07-09T00:00:00Z,5.0,d2021,2021-07-09
+flex_alert_effects,eia930:CISO,alert_hours,2021-07-10T00:00:00Z,5.0,d2021,2021-07-10
+flex_alert_effects,eia930:CISO,alert_hours,2021-07-28T00:00:00Z,5.0,d2021,2021-07-28
+flex_alert_effects,eia930:CISO,alert_hours,2021-07-29T00:00:00Z,3.0,d2021,2021-07-29
+flex_alert_effects,eia930:CISO,alert_hours,2021-09-08T00:00:00Z,5.0,d2021,2021-09-08
+flex_alert_effects,eia930:CISO,alert_hours,2021-09-09T00:00:00Z,5.0,d2021,2021-09-09
+flex_alert_effects,eia930:CISO,alert_hours,2022-08-17T00:00:00Z,5.0,d2022,2022-08-17
+flex_alert_effects,eia930:CISO,alert_hours,2022-08-31T00:00:00Z,5.0,d2022,2022-08-31
+flex_alert_effects,eia930:CISO,alert_hours,2022-09-01T00:00:00Z,5.0,d2022,2022-09-01
+flex_alert_effects,eia930:CISO,alert_hours,2022-09-02T00:00:00Z,5.0,d2022,2022-09-02
+flex_alert_effects,eia930:CISO,alert_hours,2022-09-03T00:00:00Z,5.0,d2022,2022-09-03
+flex_alert_effects,eia930:CISO,alert_hours,2022-09-04T00:00:00Z,5.0,d2022,2022-09-04
+flex_alert_effects,eia930:CISO,alert_hours,2022-09-05T00:00:00Z,6.0,d2022,2022-09-05
+flex_alert_effects,eia930:CISO,alert_hours,2022-09-06T00:00:00Z,5.0,d2022,2022-09-06
+flex_alert_effects,eia930:CISO,alert_hours,2022-09-07T00:00:00Z,5.0,d2022,2022-09-07
+flex_alert_effects,eia930:CISO,alert_hours,2022-09-08T00:00:00Z,7.0,d2022,2022-09-08
+flex_alert_effects,eia930:CISO,alert_hours,2022-09-09T00:00:00Z,5.0,d2022,2022-09-09
+flex_alert_effects,eia930:CISO,alert_hours,2023-07-20T00:00:00Z,3.0,d2023,2023-07-20
+flex_alert_effects,eia930:CISO,alert_hours,2023-07-25T00:00:00Z,5.0,d2023,2023-07-25
+flex_alert_effects,eia930:CISO,alert_hours,2023-07-26T00:00:00Z,4.0,d2023,2023-07-26
+flex_alert_effects,eia930:CISO,alert_hours,2024-07-24T00:00:00Z,7.0,d2024,2024-07-24
+flex_alert_effects,eia930:CISO,year_reduction_mwh,2018-01-01T00:00:00Z,-14447.981755,year_reduction_mwh2018,2018
+flex_alert_effects,eia930:CISO,year_reduction_mwh,2019-01-01T00:00:00Z,-12697.841498,year_reduction_mwh2019,2019
+flex_alert_effects,eia930:CISO,year_reduction_mwh,2020-01-01T00:00:00Z,7299.545707,year_reduction_mwh2020,2020
+flex_alert_effects,eia930:CISO,year_reduction_mwh,2021-01-01T00:00:00Z,-1898.545815,year_reduction_mwh2021,2021
+flex_alert_effects,eia930:CISO,year_reduction_mwh,2022-01-01T00:00:00Z,-37495.281257,year_reduction_mwh2022,2022
+flex_alert_effects,eia930:CISO,year_reduction_mwh,2023-01-01T00:00:00Z,-26516.299023,year_reduction_mwh2023,2023
+flex_alert_effects,eia930:CISO,year_reduction_mwh,2024-01-01T00:00:00Z,-16893.324968,year_reduction_mwh2024,2024
+flex_alert_effects,eia930:CISO,year_reduction_pct,2018-01-01T00:00:00Z,-4.214832,year_reduction_pct2018,2018
+flex_alert_effects,eia930:CISO,year_reduction_pct,2019-01-01T00:00:00Z,-2.872008,year_reduction_pct2019,2019
+flex_alert_effects,eia930:CISO,year_reduction_pct,2020-01-01T00:00:00Z,0.243547,year_reduction_pct2020,2020
+flex_alert_effects,eia930:CISO,year_reduction_pct,2021-01-01T00:00:00Z,-0.130941,year_reduction_pct2021,2021
+flex_alert_effects,eia930:CISO,year_reduction_pct,2022-01-01T00:00:00Z,-1.459566,year_reduction_pct2022,2022
+flex_alert_effects,eia930:CISO,year_reduction_pct,2023-01-01T00:00:00Z,-5.69143,year_reduction_pct2023,2023
+flex_alert_effects,eia930:CISO,year_reduction_pct,2024-01-01T00:00:00Z,-6.054528,year_reduction_pct2024,2024

@@ -1,0 +1,113 @@
+# Chain 920, q426: Which country makes the largest share of its electricity from the sun?
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
+# Careful: Refused: the ERW's copy of Our World in Data's energy dataset takes only Ember's demand and the power sector's emissions; generation by source, and so the sun's share, is not taken. The rows are the demand of the countries and regions held in 2025, given only to show what the table holds.
+# owid_ember_electricity_annual: Retrieved: 20261023T233120Z (UTC) by warehouse/connectors/owid_energy.py; the data retrieved 2026-10-23T23:07:14Z, last modified 2026-09-30T14:42:02Z
+# owid_ember_electricity_annual: Source: owid:energy Our World in Data, energy dataset (based on Ember's Yearly Electricity Data and Yearly Electricity Data Europe, 2026), https://ourworldindata.org/energy
+# owid_ember_electricity_annual: File holds 12406 rows, 1990-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 12406 rows: 0 new, 12406 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+owid_ember_electricity_annual,owid_energy:ARG,electricity_demand,2025-01-01T00:00:00Z,162450000.0,d2025,Argentina
+owid_ember_electricity_annual,owid_energy:ARM,electricity_demand,2025-01-01T00:00:00Z,8140000.0,d2025,Armenia
+owid_ember_electricity_annual,owid_energy:AUS,electricity_demand,2025-01-01T00:00:00Z,286340000.0,d2025,Australia
+owid_ember_electricity_annual,owid_energy:AUT,electricity_demand,2025-01-01T00:00:00Z,75840000.0,d2025,Austria
+owid_ember_electricity_annual,owid_energy:AZE,electricity_demand,2025-01-01T00:00:00Z,27170000.0,d2025,Azerbaijan
+owid_ember_electricity_annual,owid_energy:BEL,electricity_demand,2025-01-01T00:00:00Z,86560000.0,d2025,Belgium
+owid_ember_electricity_annual,owid_energy:BGD,electricity_demand,2025-01-01T00:00:00Z,118060000.0,d2025,Bangladesh
+owid_ember_electricity_annual,owid_energy:BGR,electricity_demand,2025-01-01T00:00:00Z,36530000.0,d2025,Bulgaria
+owid_ember_electricity_annual,owid_energy:BIH,electricity_demand,2025-01-01T00:00:00Z,14440000.0,d2025,Bosnia and Herzegovina
+owid_ember_electricity_annual,owid_energy:BLR,electricity_demand,2025-01-01T00:00:00Z,45470000.0,d2025,Belarus
+owid_ember_electricity_annual,owid_energy:BOL,electricity_demand,2025-01-01T00:00:00Z,13630000.0,d2025,Bolivia
+owid_ember_electricity_annual,owid_energy:BRA,electricity_demand,2025-01-01T00:00:00Z,762120000.0,d2025,Brazil
+owid_ember_electricity_annual,owid_energy:CAN,electricity_demand,2025-01-01T00:00:00Z,645640000.0,d2025,Canada
+owid_ember_electricity_annual,owid_energy:CHE,electricity_demand,2025-01-01T00:00:00Z,65120000.0,d2025,Switzerland
+owid_ember_electricity_annual,owid_energy:CHL,electricity_demand,2025-01-01T00:00:00Z,88500000.0,d2025,Chile
+owid_ember_electricity_annual,owid_energy:CHN,electricity_demand,2025-01-01T00:00:00Z,10563900000.0,d2025,China
+owid_ember_electricity_annual,owid_energy:COL,electricity_demand,2025-01-01T00:00:00Z,91610000.0,d2025,Colombia
+owid_ember_electricity_annual,owid_energy:CRI,electricity_demand,2025-01-01T00:00:00Z,12450000.0,d2025,Costa Rica
+owid_ember_electricity_annual,owid_energy:CYP,electricity_demand,2025-01-01T00:00:00Z,5910000.0,d2025,Cyprus
+owid_ember_electricity_annual,owid_energy:CZE,electricity_demand,2025-01-01T00:00:00Z,68040000.0,d2025,Czechia
+owid_ember_electricity_annual,owid_energy:DEU,electricity_demand,2025-01-01T00:00:00Z,520270000.0,d2025,Germany
+owid_ember_electricity_annual,owid_energy:DNK,electricity_demand,2025-01-01T00:00:00Z,40670000.0,d2025,Denmark
+owid_ember_electricity_annual,owid_energy:DOM,electricity_demand,2025-01-01T00:00:00Z,22680000.0,d2025,Dominican Republic
+owid_ember_electricity_annual,owid_energy:ECU,electricity_demand,2025-01-01T00:00:00Z,36640000.0,d2025,Ecuador
+owid_ember_electricity_annual,owid_energy:EGY,electricity_demand,2025-01-01T00:00:00Z,244310000.0,d2025,Egypt
+owid_ember_electricity_annual,owid_energy:ESP,electricity_demand,2025-01-01T00:00:00Z,275100000.0,d2025,Spain
+owid_ember_electricity_annual,owid_energy:EST,electricity_demand,2025-01-01T00:00:00Z,9340000.0,d2025,Estonia
+owid_ember_electricity_annual,owid_energy:ETH,electricity_demand,2025-01-01T00:00:00Z,31020000.0,d2025,Ethiopia
+owid_ember_electricity_annual,owid_energy:FIN,electricity_demand,2025-01-01T00:00:00Z,87780000.0,d2025,Finland
+owid_ember_electricity_annual,owid_energy:FRA,electricity_demand,2025-01-01T00:00:00Z,476660000.0,d2025,France
+owid_ember_electricity_annual,owid_energy:GBR,electricity_demand,2025-01-01T00:00:00Z,321380000.0,d2025,United Kingdom
+owid_ember_electricity_annual,owid_energy:GEO,electricity_demand,2025-01-01T00:00:00Z,14700000.0,d2025,Georgia
+owid_ember_electricity_annual,owid_energy:GRC,electricity_demand,2025-01-01T00:00:00Z,55560000.0,d2025,Greece
+owid_ember_electricity_annual,owid_energy:HRV,electricity_demand,2025-01-01T00:00:00Z,20050000.0,d2025,Croatia
+owid_ember_electricity_annual,owid_energy:HUN,electricity_demand,2025-01-01T00:00:00Z,48900000.0,d2025,Hungary
+owid_ember_electricity_annual,owid_energy:IND,electricity_demand,2025-01-01T00:00:00Z,2082820000.0,d2025,India
+owid_ember_electricity_annual,owid_energy:IRL,electricity_demand,2025-01-01T00:00:00Z,37640000.0,d2025,Ireland
+owid_ember_electricity_annual,owid_energy:IRN,electricity_demand,2025-01-01T00:00:00Z,395600000.0,d2025,Iran
+owid_ember_electricity_annual,owid_energy:ISR,electricity_demand,2025-01-01T00:00:00Z,75700000.0,d2025,Israel
+owid_ember_electricity_annual,owid_energy:ITA,electricity_demand,2025-01-01T00:00:00Z,311600000.0,d2025,Italy
+owid_ember_electricity_annual,owid_energy:JPN,electricity_demand,2025-01-01T00:00:00Z,1029860000.0,d2025,Japan
+owid_ember_electricity_annual,owid_energy:KAZ,electricity_demand,2025-01-01T00:00:00Z,126100000.0,d2025,Kazakhstan
+owid_ember_electricity_annual,owid_energy:KEN,electricity_demand,2025-01-01T00:00:00Z,15580000.0,d2025,Kenya
+owid_ember_electricity_annual,owid_energy:KGZ,electricity_demand,2025-01-01T00:00:00Z,19310000.0,d2025,Kyrgyzstan
+owid_ember_electricity_annual,owid_energy:KHM,electricity_demand,2025-01-01T00:00:00Z,22390000.0,d2025,Cambodia
+owid_ember_electricity_annual,owid_energy:KOR,electricity_demand,2025-01-01T00:00:00Z,624660000.0,d2025,South Korea
+owid_ember_electricity_annual,owid_energy:KWT,electricity_demand,2025-01-01T00:00:00Z,92490000.0,d2025,Kuwait
+owid_ember_electricity_annual,owid_energy:LKA,electricity_demand,2025-01-01T00:00:00Z,17250000.0,d2025,Sri Lanka
+owid_ember_electricity_annual,owid_energy:LTU,electricity_demand,2025-01-01T00:00:00Z,12320000.0,d2025,Lithuania
+owid_ember_electricity_annual,owid_energy:LUX,electricity_demand,2025-01-01T00:00:00Z,6700000.0,d2025,Luxembourg
+owid_ember_electricity_annual,owid_energy:LVA,electricity_demand,2025-01-01T00:00:00Z,7520000.0,d2025,Latvia
+owid_ember_electricity_annual,owid_energy:MAR,electricity_demand,2025-01-01T00:00:00Z,48230000.0,d2025,Morocco
+owid_ember_electricity_annual,owid_energy:MDA,electricity_demand,2025-01-01T00:00:00Z,6170000.0,d2025,Moldova
+owid_ember_electricity_annual,owid_energy:MEX,electricity_demand,2025-01-01T00:00:00Z,356660000.0,d2025,Mexico
+owid_ember_electricity_annual,owid_energy:MKD,electricity_demand,2025-01-01T00:00:00Z,8350000.0,d2025,North Macedonia
+owid_ember_electricity_annual,owid_energy:MLT,electricity_demand,2025-01-01T00:00:00Z,3230000.0,d2025,Malta
+owid_ember_electricity_annual,owid_energy:MNE,electricity_demand,2025-01-01T00:00:00Z,4340000.0,d2025,Montenegro
+owid_ember_electricity_annual,owid_energy:MNG,electricity_demand,2025-01-01T00:00:00Z,12410000.0,d2025,Mongolia
+owid_ember_electricity_annual,owid_energy:MYS,electricity_demand,2025-01-01T00:00:00Z,199910000.0,d2025,Malaysia
+owid_ember_electricity_annual,owid_energy:NGA,electricity_demand,2025-01-01T00:00:00Z,39240000.0,d2025,Nigeria
+owid_ember_electricity_annual,owid_energy:NLD,electricity_demand,2025-01-01T00:00:00Z,121110000.0,d2025,Netherlands
+owid_ember_electricity_annual,owid_energy:NOR,electricity_demand,2025-01-01T00:00:00Z,137710000.0,d2025,Norway
+owid_ember_electricity_annual,owid_energy:NZL,electricity_demand,2025-01-01T00:00:00Z,43340000.0,d2025,New Zealand
+owid_ember_electricity_annual,owid_energy:OMN,electricity_demand,2025-01-01T00:00:00Z,52840000.0,d2025,Oman
+owid_ember_electricity_annual,owid_energy:PAK,electricity_demand,2025-01-01T00:00:00Z,195510000.0,d2025,Pakistan
+owid_ember_electricity_annual,owid_energy:PER,electricity_demand,2025-01-01T00:00:00Z,60470000.0,d2025,Peru
+owid_ember_electricity_annual,owid_energy:PHL,electricity_demand,2025-01-01T00:00:00Z,123120000.0,d2025,Philippines
+owid_ember_electricity_annual,owid_energy:POL,electricity_demand,2025-01-01T00:00:00Z,174310000.0,d2025,Poland
+owid_ember_electricity_annual,owid_energy:PRI,electricity_demand,2025-01-01T00:00:00Z,20270000.0,d2025,Puerto Rico
+owid_ember_electricity_annual,owid_energy:PRT,electricity_demand,2025-01-01T00:00:00Z,60440000.0,d2025,Portugal
+owid_ember_electricity_annual,owid_energy:PRY,electricity_demand,2025-01-01T00:00:00Z,29650000.0,d2025,Paraguay
+owid_ember_electricity_annual,owid_energy:QAT,electricity_demand,2025-01-01T00:00:00Z,56180000.0,d2025,Qatar
+owid_ember_electricity_annual,owid_energy:ROU,electricity_demand,2025-01-01T00:00:00Z,54390000.0,d2025,Romania
+owid_ember_electricity_annual,owid_energy:RUS,electricity_demand,2025-01-01T00:00:00Z,1176110000.0,d2025,Russia
+owid_ember_electricity_annual,owid_energy:SGP,electricity_demand,2025-01-01T00:00:00Z,60440000.0,d2025,Singapore
+owid_ember_electricity_annual,owid_energy:SLV,electricity_demand,2025-01-01T00:00:00Z,6270000.0,d2025,El Salvador
+owid_ember_electricity_annual,owid_energy:SRB,electricity_demand,2025-01-01T00:00:00Z,37400000.0,d2025,Serbia
+owid_ember_electricity_annual,owid_energy:SVK,electricity_demand,2025-01-01T00:00:00Z,26750000.0,d2025,Slovakia
+owid_ember_electricity_annual,owid_energy:SVN,electricity_demand,2025-01-01T00:00:00Z,14310000.0,d2025,Slovenia
+owid_ember_electricity_annual,owid_energy:SWE,electricity_demand,2025-01-01T00:00:00Z,137110000.0,d2025,Sweden
+owid_ember_electricity_annual,owid_energy:THA,electricity_demand,2025-01-01T00:00:00Z,225100000.0,d2025,Thailand
+owid_ember_electricity_annual,owid_energy:TJK,electricity_demand,2025-01-01T00:00:00Z,19470000.0,d2025,Tajikistan
+owid_ember_electricity_annual,owid_energy:TUN,electricity_demand,2025-01-01T00:00:00Z,24900000.0,d2025,Tunisia
+owid_ember_electricity_annual,owid_energy:TUR,electricity_demand,2025-01-01T00:00:00Z,351930000.0,d2025,Turkey
+owid_ember_electricity_annual,owid_energy:TWN,electricity_demand,2025-01-01T00:00:00Z,288390000.0,d2025,Taiwan
+owid_ember_electricity_annual,owid_energy:URY,electricity_demand,2025-01-01T00:00:00Z,14750000.0,d2025,Uruguay
+owid_ember_electricity_annual,owid_energy:USA,electricity_demand,2025-01-01T00:00:00Z,4535810000.0,d2025,United States
+owid_ember_electricity_annual,owid_energy:UZB,electricity_demand,2025-01-01T00:00:00Z,89630000.0,d2025,Uzbekistan
+owid_ember_electricity_annual,owid_energy:VNM,electricity_demand,2025-01-01T00:00:00Z,313590000.0,d2025,Vietnam
+owid_ember_electricity_annual,owid_energy:ZAF,electricity_demand,2025-01-01T00:00:00Z,236840000.0,d2025,South Africa
+owid_ember_electricity_annual,owid_energy:africa_ember,electricity_demand,2025-01-01T00:00:00Z,998120000.0,d2025,Africa (Ember)
+owid_ember_electricity_annual,owid_energy:asean_ember,electricity_demand,2025-01-01T00:00:00Z,1369850000.0,d2025,ASEAN (Ember)
+owid_ember_electricity_annual,owid_energy:asia_ember,electricity_demand,2025-01-01T00:00:00Z,16728880000.0,d2025,Asia (Ember)
+owid_ember_electricity_annual,owid_energy:eu_ember,electricity_demand,2025-01-01T00:00:00Z,2774640000.0,d2025,EU (Ember)
+owid_ember_electricity_annual,owid_energy:europe,electricity_demand,2025-01-01T00:00:00Z,4598530000.0,d2025,Europe
+owid_ember_electricity_annual,owid_energy:europe_ember,electricity_demand,2025-01-01T00:00:00Z,5101690000.0,d2025,Europe (Ember)
+owid_ember_electricity_annual,owid_energy:european_union_27,electricity_demand,2025-01-01T00:00:00Z,2774640100.0,d2025,European Union (27)
+owid_ember_electricity_annual,owid_energy:g20_ember,electricity_demand,2025-01-01T00:00:00Z,26769540000.0,d2025,G20 (Ember)
+owid_ember_electricity_annual,owid_energy:g7_ember,electricity_demand,2025-01-01T00:00:00Z,7829550000.0,d2025,G7 (Ember)
+owid_ember_electricity_annual,owid_energy:kosovo,electricity_demand,2025-01-01T00:00:00Z,7400000.0,d2025,Kosovo
+owid_ember_electricity_annual,owid_energy:latin_america_and_caribbean_ember,electricity_demand,2025-01-01T00:00:00Z,1846940000.0,d2025,Latin America and Caribbean (Ember)
+owid_ember_electricity_annual,owid_energy:middle_east_ember,electricity_demand,2025-01-01T00:00:00Z,1581740000.0,d2025,Middle East (Ember)
+owid_ember_electricity_annual,owid_energy:north_america_ember,electricity_demand,2025-01-01T00:00:00Z,5172820000.0,d2025,North America (Ember)
+owid_ember_electricity_annual,owid_energy:oceania_ember,electricity_demand,2025-01-01T00:00:00Z,342160000.0,d2025,Oceania (Ember)
+owid_ember_electricity_annual,owid_energy:oecd_ember,electricity_demand,2025-01-01T00:00:00Z,11365010000.0,d2025,OECD (Ember)
+owid_ember_electricity_annual,owid_energy:world,electricity_demand,2025-01-01T00:00:00Z,31772350000.0,d2025,World

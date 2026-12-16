@@ -1,0 +1,145 @@
+# Chain 920, q474: How much new gas pipeline capacity came into service this year, against last year?
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:14:26Z
+# Careful: EIA's natural gas pipeline projects tracker (August 2026): projects marked completed, by the year of their completion date (else their year in service), 2023 to 2026: count, capacity (million cubic feet a day, where given) and miles (where given). 2026 is to the tracker's August and is not set against a whole year. Capacity of expansions and new lines alike: a project's capacity is not all new pipe.
+# eia_gas_pipeline_projects: Retrieved: 20261023T071304Z (UTC) by warehouse/connectors/eia_gas_pipeline_projects.py
+# eia_gas_pipeline_projects: Source: eia:naturalgas:pipeline_projects U.S. Energy Information Administration, natural gas pipeline projects, https://www.eia.gov/naturalgas/data.php
+# eia_gas_pipeline_projects: File holds 1334 rows, one snapshot; the previous file held 1334 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_pipeline_projects,eia_gas_pipeline:kinder_morgan_texas_pipeline_expansion_project:2023,x_capacity_mmcfd,2023-01-01,500.0,cap2023,Kinder Morgan Texas Pipeline Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:kinder_morgan_texas_pipeline_expansion_project:2023,x_miles,2023-01-01,30.0,mi2023,Kinder Morgan Texas Pipeline Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:alberta_xpress_project:2023,x_capacity_mmcfd,2023-01-11,165.0,cap2023,Alberta Xpress Project
+eia_gas_pipeline_projects,eia_gas_pipeline:alberta_xpress_project:2023,x_miles,2023-01-11,0.0,mi2023,Alberta Xpress Project
+eia_gas_pipeline_projects,eia_gas_pipeline:rogers_city_and_norwalk_manistee_connectors:2023,x_capacity_mmcfd,2023-02-15,0.0,cap2023,Rogers City and Norwalk-Manistee Connectors
+eia_gas_pipeline_projects,eia_gas_pipeline:rogers_city_and_norwalk_manistee_connectors:2023,x_miles,2023-02-15,0.0,mi2023,Rogers City and Norwalk-Manistee Connectors
+eia_gas_pipeline_projects,eia_gas_pipeline:compressor_station_409_project:2023,x_capacity_mmcfd,2023-05-01,69.0,cap2023,Compressor Station 409 Project
+eia_gas_pipeline_projects,eia_gas_pipeline:compressor_station_409_project:2023,x_miles,2023-05-01,0.0,mi2023,Compressor Station 409 Project
+eia_gas_pipeline_projects,eia_gas_pipeline:north_baja_xpress_project:2023,x_capacity_mmcfd,2023-05-25,495.0,cap2023,North Baja Xpress Project
+eia_gas_pipeline_projects,eia_gas_pipeline:north_baja_xpress_project:2023,x_miles,2023-05-25,0.0,mi2023,North Baja Xpress Project
+eia_gas_pipeline_projects,eia_gas_pipeline:acadian_haynesville_extension:2023,x_capacity_mmcfd,2023-05-31,400.0,cap2023,Acadian Haynesville Extension
+eia_gas_pipeline_projects,eia_gas_pipeline:acadian_haynesville_extension:2023,x_miles,2023-05-31,275.0,mi2023,Acadian Haynesville Extension
+eia_gas_pipeline_projects,eia_gas_pipeline:south_sioux_city_to_sioux_falls_a_line_replacement_project:2024,x_capacity_mmcfd,2023-06-01,0.0,cap2023,South Sioux City to Sioux Falls A-line Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:south_sioux_city_to_sioux_falls_a_line_replacement_project:2024,x_miles,2023-06-01,84.0,mi2023,South Sioux City to Sioux Falls A-line Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:conemaugh_river_crossing_replacement_project:2023,x_capacity_mmcfd,2023-08-08,0.0,cap2023,Conemaugh River Crossing Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:conemaugh_river_crossing_replacement_project:2023,x_miles,2023-08-08,0.5,mi2023,Conemaugh River Crossing Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:line_40_connection_project:2023,x_capacity_mmcfd,2023-08-25,0.0,cap2023,Line 40 Connection Project
+eia_gas_pipeline_projects,eia_gas_pipeline:line_40_connection_project:2023,x_miles,2023-08-25,0.2,mi2023,Line 40 Connection Project
+eia_gas_pipeline_projects,eia_gas_pipeline:lousiana_energy_access_project_leap_expansion_phase_1:2023,x_capacity_mmcfd,2023-08-30,300.0,cap2023,Lousiana Energy Access Project (LEAP) Expansion Phase 1
+eia_gas_pipeline_projects,eia_gas_pipeline:lousiana_energy_access_project_leap_expansion_phase_1:2023,x_miles,2023-08-30,0.0,mi2023,Lousiana Energy Access Project (LEAP) Expansion Phase 1
+eia_gas_pipeline_projects,eia_gas_pipeline:whistler_pipeline_expansion:2023,x_capacity_mmcfd,2023-09-30,500.0,cap2023,Whistler Pipeline Expansion
+eia_gas_pipeline_projects,eia_gas_pipeline:whistler_pipeline_expansion:2023,x_miles,2023-09-30,0.0,mi2023,Whistler Pipeline Expansion
+eia_gas_pipeline_projects,eia_gas_pipeline:line_z20_modernization_project:2023,x_capacity_mmcfd,2023-10-06,15.0,cap2023,Line Z20 Modernization Project
+eia_gas_pipeline_projects,eia_gas_pipeline:line_z20_modernization_project:2023,x_miles,2023-10-06,11.55,mi2023,Line Z20 Modernization Project
+eia_gas_pipeline_projects,eia_gas_pipeline:line_1600_replacement_project:2024,x_capacity_mmcfd,2023-10-15,200.0,cap2023,Line 1600 Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:line_1600_replacement_project:2024,x_miles,2023-10-15,49.0,mi2023,Line 1600 Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:a_line_replacement_project:2023,x_capacity_mmcfd,2023-10-23,0.0,cap2023,A-Line Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:a_line_replacement_project:2023,x_miles,2023-10-23,1.5,mi2023,A-Line Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:c_line_replacement_project:2023,x_capacity_mmcfd,2023-11-01,0.0,cap2023,C-Line Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:c_line_replacement_project:2023,x_miles,2023-11-01,9.07,mi2023,C-Line Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:eagle_ford_project:2023,x_capacity_mmcfd,2023-11-01,2000.0,cap2023,Eagle Ford Project
+eia_gas_pipeline_projects,eia_gas_pipeline:eagle_ford_project:2023,x_miles,2023-11-01,67.0,mi2023,Eagle Ford Project
+eia_gas_pipeline_projects,eia_gas_pipeline:spears_expansion_project:2023,x_capacity_mmcfd,2023-11-10,1000.0,cap2023,Spears Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:spears_expansion_project:2023,x_miles,2023-11-10,51.0,mi2023,Spears Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:east_300_upgrade_project:2023,x_capacity_mmcfd,2023-11-16,115.0,cap2023,East 300 Upgrade Project
+eia_gas_pipeline_projects,eia_gas_pipeline:east_300_upgrade_project:2023,x_miles,2023-11-16,0.0,mi2023,East 300 Upgrade Project
+eia_gas_pipeline_projects,eia_gas_pipeline:permian_highway_pipeline_expansion:2023,x_capacity_mmcfd,2023-12-01,550.0,cap2023,Permian Highway Pipeline Expansion
+eia_gas_pipeline_projects,eia_gas_pipeline:permian_highway_pipeline_expansion:2023,x_miles,2023-12-01,15.0,mi2023,Permian Highway Pipeline Expansion
+eia_gas_pipeline_projects,eia_gas_pipeline:lousiana_energy_access_project_leap_expansion_phase_2:2024,x_capacity_mmcfd,2023-12-06,400.0,cap2023,Lousiana Energy Access Project (LEAP) Expansion Phase 2
+eia_gas_pipeline_projects,eia_gas_pipeline:lousiana_energy_access_project_leap_expansion_phase_2:2024,x_miles,2023-12-06,0.0,mi2023,Lousiana Energy Access Project (LEAP) Expansion Phase 2
+eia_gas_pipeline_projects,eia_gas_pipeline:grasslands_south_expansion_project:2023,x_capacity_mmcfd,2023-12-21,94.0,cap2023,Grasslands South Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:grasslands_south_expansion_project:2023,x_miles,2023-12-21,15.3,mi2023,Grasslands South Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:virginia_electrification_project:2024,x_capacity_mmcfd,2024-02-01,350.0,cap2024,Virginia Electrification Project
+eia_gas_pipeline_projects,eia_gas_pipeline:virginia_electrification_project:2024,x_miles,2024-02-01,0.0,mi2024,Virginia Electrification Project
+eia_gas_pipeline_projects,eia_gas_pipeline:gillis_access_project:2024,x_capacity_mmcfd,2024-02-15,1500.0,cap2024,Gillis Access Project
+eia_gas_pipeline_projects,eia_gas_pipeline:gillis_access_project:2024,x_miles,2024-02-15,42.0,mi2024,Gillis Access Project
+eia_gas_pipeline_projects,eia_gas_pipeline:carolina_market_link:2024,x_capacity_mmcfd,2024-02-29,78.0,cap2024,Carolina Market Link
+eia_gas_pipeline_projects,eia_gas_pipeline:carolina_market_link:2024,x_miles,2024-02-29,2.01,mi2024,Carolina Market Link
+eia_gas_pipeline_projects,eia_gas_pipeline:2023_line_section_27_expansion_project:2024,x_capacity_mmcfd,2024-03-15,175.0,cap2024,2023 Line Section 27 Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:2023_line_section_27_expansion_project:2024,x_miles,2024-03-15,0.0,mi2024,2023 Line Section 27 Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:gator_express_pipeline_phase_2:2024,x_capacity_mmcfd,2024-03-27,1970.0,cap2024,Gator Express Pipeline (Phase 2)
+eia_gas_pipeline_projects,eia_gas_pipeline:gator_express_pipeline_phase_2:2024,x_miles,2024-03-27,12.0,mi2024,Gator Express Pipeline (Phase 2)
+eia_gas_pipeline_projects,eia_gas_pipeline:ohio_valley_connector_expansion_project:2024,x_capacity_mmcfd,2024-03-27,350.0,cap2024,Ohio Valley Connector Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:ohio_valley_connector_expansion_project:2024,x_miles,2024-03-27,5.5,mi2024,Ohio Valley Connector Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:2023_mainline_replacement_project:2024,x_capacity_mmcfd,2024-03-31,0.0,cap2024,2023 Mainline Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:2023_mainline_replacement_project:2024,x_miles,2024-03-31,20.36,mi2024,2023 Mainline Replacement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:delta_lateral_project:2024,x_capacity_mmcfd,2024-04-01,140.0,cap2024,Delta Lateral Project
+eia_gas_pipeline_projects,eia_gas_pipeline:delta_lateral_project:2024,x_miles,2024-04-01,35.0,mi2024,Delta Lateral Project
+eia_gas_pipeline_projects,eia_gas_pipeline:henderson_county_expansion_project:2024,x_capacity_mmcfd,2024-05-01,220.0,cap2024,Henderson County Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:henderson_county_expansion_project:2024,x_miles,2024-05-01,24.0,mi2024,Henderson County Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:louisiana_energy_access_project_leap_expansion_phase_3:2024,x_capacity_mmcfd,2024-05-31,200.0,cap2024,Louisiana Energy Access Project (LEAP) Expansion Phase 3
+eia_gas_pipeline_projects,eia_gas_pipeline:louisiana_energy_access_project_leap_expansion_phase_3:2024,x_miles,2024-05-31,0.0,mi2024,Louisiana Energy Access Project (LEAP) Expansion Phase 3
+eia_gas_pipeline_projects,eia_gas_pipeline:mountain_valley_pipeline:2024,x_capacity_mmcfd,2024-06-11,2000.0,cap2024,Mountain Valley Pipeline
+eia_gas_pipeline_projects,eia_gas_pipeline:mountain_valley_pipeline:2024,x_miles,2024-06-11,303.5,mi2024,Mountain Valley Pipeline
+eia_gas_pipeline_projects,eia_gas_pipeline:greene_interconnect_project:2024,x_capacity_mmcfd,2024-06-14,0.0,cap2024,Greene Interconnect Project
+eia_gas_pipeline_projects,eia_gas_pipeline:greene_interconnect_project:2024,x_miles,2024-06-14,0.0,mi2024,Greene Interconnect Project
+eia_gas_pipeline_projects,eia_gas_pipeline:adcc_pipeline:2024,x_capacity_mmcfd,2024-07-01,1700.0,cap2024,ADCC Pipeline
+eia_gas_pipeline_projects,eia_gas_pipeline:adcc_pipeline:2024,x_miles,2024-07-01,41.0,mi2024,ADCC Pipeline
+eia_gas_pipeline_projects,eia_gas_pipeline:evangeline_pass_expansion_project_phase_1:2024,x_capacity_mmcfd,2024-07-01,1100.0,cap2024,Evangeline Pass Expansion Project (Phase 1)
+eia_gas_pipeline_projects,eia_gas_pipeline:evangeline_pass_expansion_project_phase_1:2024,x_miles,2024-07-01,13.1,mi2024,Evangeline Pass Expansion Project (Phase 1)
+eia_gas_pipeline_projects,eia_gas_pipeline:regional_energy_access_project_phase_i_and_ii:2024,x_capacity_mmcfd,2024-07-12,829.0,cap2024,Regional Energy Access Project (Phase I and II)
+eia_gas_pipeline_projects,eia_gas_pipeline:regional_energy_access_project_phase_i_and_ii:2024,x_miles,2024-07-12,35.8,mi2024,Regional Energy Access Project (Phase I and II)
+eia_gas_pipeline_projects,eia_gas_pipeline:verde_pipeline:2024,x_capacity_mmcfd,2024-09-01,1000.0,cap2024,Verde Pipeline
+eia_gas_pipeline_projects,eia_gas_pipeline:verde_pipeline:2024,x_miles,2024-09-01,41.66,mi2024,Verde Pipeline
+eia_gas_pipeline_projects,eia_gas_pipeline:matterhorn_express_pipeline:2024,x_capacity_mmcfd,2024-09-15,2500.0,cap2024,Matterhorn Express Pipeline
+eia_gas_pipeline_projects,eia_gas_pipeline:matterhorn_express_pipeline:2024,x_miles,2024-09-15,687.0,mi2024,Matterhorn Express Pipeline
+eia_gas_pipeline_projects,eia_gas_pipeline:tetco_beauregard_interconnect_modifications_compressor_booster_station_project:2024,x_capacity_mmcfd,2024-09-15,100.0,cap2024,TETCO Beauregard Interconnect Modifications & Compressor Booster Station Project
+eia_gas_pipeline_projects,eia_gas_pipeline:tetco_beauregard_interconnect_modifications_compressor_booster_station_project:2024,x_miles,2024-09-15,0.0,mi2024,TETCO Beauregard Interconnect Modifications & Compressor Booster Station Project
+eia_gas_pipeline_projects,eia_gas_pipeline:three_rivers_interconnection_project:2024,x_capacity_mmcfd,2024-09-16,210.0,cap2024,Three Rivers Interconnection Project
+eia_gas_pipeline_projects,eia_gas_pipeline:three_rivers_interconnection_project:2024,x_miles,2024-09-16,2.85,mi2024,Three Rivers Interconnection Project
+eia_gas_pipeline_projects,eia_gas_pipeline:webb_county_extension_project:2024,x_capacity_mmcfd,2024-09-30,400.0,cap2024,Webb County Extension Project
+eia_gas_pipeline_projects,eia_gas_pipeline:webb_county_extension_project:2024,x_miles,2024-09-30,0.0,mi2024,Webb County Extension Project
+eia_gas_pipeline_projects,eia_gas_pipeline:northern_lights_2023_expansion:2024,x_capacity_mmcfd,2024-10-20,50.9,cap2024,Northern Lights 2023 Expansion
+eia_gas_pipeline_projects,eia_gas_pipeline:northern_lights_2023_expansion:2024,x_miles,2024-10-20,9.4,mi2024,Northern Lights 2023 Expansion
+eia_gas_pipeline_projects,eia_gas_pipeline:gator_express_pipeline_phase_1:2024,x_capacity_mmcfd,2024-11-01,1970.0,cap2024,Gator Express Pipeline (Phase 1)
+eia_gas_pipeline_projects,eia_gas_pipeline:gator_express_pipeline_phase_1:2024,x_miles,2024-11-01,15.0,mi2024,Gator Express Pipeline (Phase 1)
+eia_gas_pipeline_projects,eia_gas_pipeline:gtn_xpress:2024,x_capacity_mmcfd,2024-11-01,150.0,cap2024,GTN XPress
+eia_gas_pipeline_projects,eia_gas_pipeline:gtn_xpress:2024,x_miles,2024-11-01,0.0,mi2024,GTN XPress
+eia_gas_pipeline_projects,eia_gas_pipeline:wahpeton_expansion_project:2024,x_capacity_mmcfd,2024-11-01,20.6,cap2024,Wahpeton Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:wahpeton_expansion_project:2024,x_miles,2024-11-01,60.0,mi2024,Wahpeton Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:southside_reliability_enhancement_project:2024,x_capacity_mmcfd,2024-11-20,423.0,cap2024,Southside Reliability Enhancement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:southside_reliability_enhancement_project:2024,x_miles,2024-11-20,88.8,mi2024,Southside Reliability Enhancement Project
+eia_gas_pipeline_projects,eia_gas_pipeline:venice_extension_project:2025,x_capacity_mmcfd,2024-12-15,1260.0,cap2024,Venice Extension Project
+eia_gas_pipeline_projects,eia_gas_pipeline:venice_extension_project:2025,x_miles,2024-12-15,3.0,mi2024,Venice Extension Project
+eia_gas_pipeline_projects,eia_gas_pipeline:texas_to_louisiana_energy_pathway:2025,x_capacity_mmcfd,2025-02-25,364.0,cap2025,Texas to Louisiana Energy Pathway
+eia_gas_pipeline_projects,eia_gas_pipeline:texas_to_louisiana_energy_pathway:2025,x_miles,2025-02-25,0.0,mi2025,Texas to Louisiana Energy Pathway
+eia_gas_pipeline_projects,eia_gas_pipeline:southeast_energy_connector_project:2025,x_capacity_mmcfd,2025-03-01,150.0,cap2025,Southeast Energy Connector Project
+eia_gas_pipeline_projects,eia_gas_pipeline:southeast_energy_connector_project:2025,x_miles,2025-03-01,1.9,mi2025,Southeast Energy Connector Project
+eia_gas_pipeline_projects,eia_gas_pipeline:east_lateral_xpress_project:2025,x_capacity_mmcfd,2025-05-01,725.0,cap2025,East Lateral Xpress Project
+eia_gas_pipeline_projects,eia_gas_pipeline:east_lateral_xpress_project:2025,x_miles,2025-05-01,8.0,mi2025,East Lateral Xpress Project
+eia_gas_pipeline_projects,eia_gas_pipeline:evangeline_pass_expansion_project_phase_2:2025,x_capacity_mmcfd,2025-05-29,1100.0,cap2025,Evangeline Pass Expansion Project (Phase 2)
+eia_gas_pipeline_projects,eia_gas_pipeline:evangeline_pass_expansion_project_phase_2:2025,x_miles,2025-05-29,13.0,mi2025,Evangeline Pass Expansion Project (Phase 2)
+eia_gas_pipeline_projects,eia_gas_pipeline:south_texas_to_houston_market_expansion_project:2025,x_capacity_mmcfd,2025-06-01,781.0,cap2025,South Texas to Houston Market Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:south_texas_to_houston_market_expansion_project:2025,x_miles,2025-06-01,14.0,mi2025,South Texas to Houston Market Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:eastern_panhandle_expansion_project:2025,x_capacity_mmcfd,2025-06-26,47.0,cap2025,Eastern Panhandle Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:eastern_panhandle_expansion_project:2025,x_miles,2025-06-26,3.37,mi2025,Eastern Panhandle Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:altamont_green_river_pipeline_project:2025,x_capacity_mmcfd,2025-09-01,150.0,cap2025,Altamont Green River Pipeline Project
+eia_gas_pipeline_projects,eia_gas_pipeline:altamont_green_river_pipeline_project:2025,x_miles,2025-09-01,44.5,mi2025,Altamont Green River Pipeline Project
+eia_gas_pipeline_projects,eia_gas_pipeline:louisiana_energy_access_project_leap_expansion_phase_4:2025,x_capacity_mmcfd,2025-09-01,200.0,cap2025,Louisiana Energy Access Project (LEAP) Expansion Phase 4
+eia_gas_pipeline_projects,eia_gas_pipeline:louisiana_energy_access_project_leap_expansion_phase_4:2025,x_miles,2025-09-01,150.0,mi2025,Louisiana Energy Access Project (LEAP) Expansion Phase 4
+eia_gas_pipeline_projects,eia_gas_pipeline:stanfield_south_project:2025,x_capacity_mmcfd,2025-09-30,80.0,cap2025,Stanfield South Project
+eia_gas_pipeline_projects,eia_gas_pipeline:stanfield_south_project:2025,x_miles,2025-09-30,0.0,mi2025,Stanfield South Project
+eia_gas_pipeline_projects,eia_gas_pipeline:alabama_georgia_connector_project:2025,x_capacity_mmcfd,2025-10-01,63.8,cap2025,Alabama Georgia Connector Project
+eia_gas_pipeline_projects,eia_gas_pipeline:alabama_georgia_connector_project:2025,x_miles,2025-10-01,0.0,mi2025,Alabama Georgia Connector Project
+eia_gas_pipeline_projects,eia_gas_pipeline:louisiana_energy_gateway_leg:2025,x_capacity_mmcfd,2025-10-01,1800.0,cap2025,Louisiana Energy Gateway (LEG)
+eia_gas_pipeline_projects,eia_gas_pipeline:louisiana_energy_gateway_leg:2025,x_miles,2025-10-01,174.0,mi2025,Louisiana Energy Gateway (LEG)
+eia_gas_pipeline_projects,eia_gas_pipeline:new_generation_gas_gathering_ng3:2025,x_capacity_mmcfd,2025-10-01,1700.0,cap2025,New Generation Gas Gathering (NG3)
+eia_gas_pipeline_projects,eia_gas_pipeline:new_generation_gas_gathering_ng3:2025,x_miles,2025-10-01,275.0,mi2025,New Generation Gas Gathering (NG3)
+eia_gas_pipeline_projects,eia_gas_pipeline:wisconsin_reliability_project:2025,x_capacity_mmcfd,2025-11-01,144.0,cap2025,Wisconsin Reliability Project
+eia_gas_pipeline_projects,eia_gas_pipeline:wisconsin_reliability_project:2025,x_miles,2025-11-01,51.0,mi2025,Wisconsin Reliability Project
+eia_gas_pipeline_projects,eia_gas_pipeline:tarzan_compressor_station_project:2025,x_capacity_mmcfd,2025-11-05,87.0,cap2025,Tarzan Compressor Station Project
+eia_gas_pipeline_projects,eia_gas_pipeline:tarzan_compressor_station_project:2025,x_miles,2025-11-05,0.0,mi2025,Tarzan Compressor Station Project
+eia_gas_pipeline_projects,eia_gas_pipeline:commonwealth_energy_connector_project:2025,x_capacity_mmcfd,2025-11-07,105.0,cap2025,Commonwealth Energy Connector Project
+eia_gas_pipeline_projects,eia_gas_pipeline:commonwealth_energy_connector_project:2025,x_miles,2025-11-07,6.35,mi2025,Commonwealth Energy Connector Project
+eia_gas_pipeline_projects,eia_gas_pipeline:westbound_compression_expansion_project:2025,x_capacity_mmcfd,2025-12-01,325.0,cap2025,Westbound Compression Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:westbound_compression_expansion_project:2025,x_miles,2025-12-01,0.27,mi2025,Westbound Compression Expansion Project
+eia_gas_pipeline_projects,eia_gas_pipeline:virginia_reliability_project:2025,x_capacity_mmcfd,2025-12-09,100.0,cap2025,Virginia Reliability Project
+eia_gas_pipeline_projects,eia_gas_pipeline:virginia_reliability_project:2025,x_miles,2025-12-09,49.0,mi2025,Virginia Reliability Project
+eia_gas_pipeline_projects,eia_gas_pipeline:bison_xpress_project:2026,x_capacity_mmcfd,2026-01-01,300.0,cap2026,Bison Xpress Project
+eia_gas_pipeline_projects,eia_gas_pipeline:bison_xpress_project:2026,x_miles,2026-01-01,0.0,mi2026,Bison Xpress Project
+eia_gas_pipeline_projects,eia_gas_pipeline:gulf_coast_express_expansion:2026,x_capacity_mmcfd,2026-01-01,570.0,cap2026,Gulf Coast Express Expansion
+eia_gas_pipeline_projects,eia_gas_pipeline:gulf_coast_express_expansion:2026,x_miles,2026-01-01,0.0,mi2026,Gulf Coast Express Expansion
+eia_gas_pipeline_projects,eia_gas_pipeline:golden_pass_lng_bidirectional_pipeline:2025,x_capacity_mmcfd,2026-01-27,2500.0,cap2026,Golden Pass LNG Bidirectional Pipeline
+eia_gas_pipeline_projects,eia_gas_pipeline:golden_pass_lng_bidirectional_pipeline:2025,x_miles,2026-01-27,69.0,mi2026,Golden Pass LNG Bidirectional Pipeline
+eia_gas_pipeline_projects,eia_gas_pipeline:northern_lights_2025_expansion:2025,x_capacity_mmcfd,2026-01-28,46.0,cap2026,Northern Lights 2025 Expansion
+eia_gas_pipeline_projects,eia_gas_pipeline:northern_lights_2025_expansion:2025,x_miles,2026-01-28,8.62,mi2026,Northern Lights 2025 Expansion
+eia_gas_pipeline_projects,eia_gas_pipeline:cumberland_project:2026,x_capacity_mmcfd,2026-05-26,245.0,cap2026,Cumberland Project
+eia_gas_pipeline_projects,eia_gas_pipeline:cumberland_project:2026,x_miles,2026-05-26,32.0,mi2026,Cumberland Project

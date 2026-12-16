@@ -1,0 +1,221 @@
+{
+ "id": "coopout_run",
+ "kind": "run",
+ "title": "On ordinary days a co-op customer was without power longer than an investor-owned utility's, every year from 2015 to 2025",
+ "titleLines": 4,
+ "source": "Source: EIA (Form EIA-861, reliability) via ERW (eia861_utility_reliability). SAIDI (IEEE 1366): a customer's hours without power in a year, each utility weighted by its customers. Ordinary days: major event days left out.",
+ "x": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2015"
+  },
+  {
+   "i": 2,
+   "label": "2017"
+  },
+  {
+   "i": 4,
+   "label": "2019"
+  },
+  {
+   "i": 6,
+   "label": "2021"
+  },
+  {
+   "i": 8,
+   "label": "2023"
+  },
+  {
+   "i": 10,
+   "label": "2025"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 3.6,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 1,
+   "label": "1"
+  },
+  {
+   "v": 2,
+   "label": "2"
+  },
+  {
+   "v": 3,
+   "label": "3 hours"
+  }
+ ],
+ "series": [
+  {
+   "name": "co-op",
+   "tone": "cardinal",
+   "values": [
+    2.3902,
+    2.3404,
+    2.3592,
+    2.5143,
+    2.4819,
+    2.417,
+    2.6187,
+    2.622,
+    2.7333,
+    3.13,
+    2.6917
+   ],
+   "nameI": 4
+  },
+  {
+   "name": "investor-owned utility",
+   "tone": "ink",
+   "values": [
+    1.9696,
+    2.0352,
+    1.9557,
+    2.0486,
+    2.0677,
+    1.9367,
+    2.0998,
+    2.2083,
+    2.0328,
+    2.1371,
+    2.084
+   ],
+   "nameI": 6
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "hours without power for a co-op\ncustomer, ordinary days, in"
+ },
+ "endWords": [
+  "With the storms the order changes:",
+  "2024, co-op 11.5 hours, other 12.0"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.95
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 5
+  }
+ },
+ "facts": {
+  "question": "q328",
+  "hours_with_without": {
+   "coop_2015": [
+    5.4562,
+    2.3902
+   ],
+   "coop_2016": [
+    6.6497,
+    2.3404
+   ],
+   "coop_2017": [
+    9.667,
+    2.3592
+   ],
+   "coop_2018": [
+    6.7306,
+    2.5143
+   ],
+   "coop_2019": [
+    4.6001,
+    2.4819
+   ],
+   "coop_2020": [
+    8.0114,
+    2.417
+   ],
+   "coop_2021": [
+    9.9503,
+    2.6187
+   ],
+   "coop_2022": [
+    6.0896,
+    2.622
+   ],
+   "coop_2023": [
+    6.9298,
+    2.7333
+   ],
+   "coop_2024": [
+    11.5325,
+    3.13
+   ],
+   "coop_2025": [
+    5.7883,
+    2.6917
+   ],
+   "iou_2015": [
+    3.3665,
+    1.9696
+   ],
+   "iou_2016": [
+    4.4024,
+    2.0352
+   ],
+   "iou_2017": [
+    8.7821,
+    1.9557
+   ],
+   "iou_2018": [
+    6.109,
+    2.0486
+   ],
+   "iou_2019": [
+    5.3349,
+    2.0677
+   ],
+   "iou_2020": [
+    8.0248,
+    1.9367
+   ],
+   "iou_2021": [
+    8.0537,
+    2.0998
+   ],
+   "iou_2022": [
+    5.7751,
+    2.2083
+   ],
+   "iou_2023": [
+    5.9358,
+    2.0328
+   ],
+   "iou_2024": [
+    12.0232,
+    2.1371
+   ],
+   "iou_2025": [
+    4.4145,
+    2.084
+   ]
+  }
+ },
+ "frames": 300
+}

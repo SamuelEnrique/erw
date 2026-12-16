@@ -1,0 +1,494 @@
+{
+ "id": "price_level_map",
+ "kind": "tiles",
+ "title": "What homes paid for a kilowatt-hour from January to September 2026, by state: Hawaii the most",
+ "titleLines": 3,
+ "source": "Source: EIA (Form EIA-861M) via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). Homes, January to September, each month weighted by its sales. Dollars of each year, not adjusted for inflation. Grey: a month not held.",
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "cents a kilowatt-hour, homes,\nJanuary to September 2026"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 46.6,
+ "tiles": [
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "col": 0,
+   "row": 7,
+   "value": 46.635,
+   "display": "46.6"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "col": 0,
+   "row": 4,
+   "value": 32.351,
+   "display": "32.4"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "col": 10,
+   "row": 0,
+   "value": 30.329,
+   "display": "30.3"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "col": 10,
+   "row": 2,
+   "value": 30.276,
+   "display": "30.3"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "col": 8,
+   "row": 2,
+   "value": 29.169,
+   "display": "29.2"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "col": 9,
+   "row": 2,
+   "value": 29.137,
+   "display": "29.1"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "col": 9,
+   "row": 3,
+   "value": 27.437,
+   "display": "27.4"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "col": 0,
+   "row": 0,
+   "value": 27.38,
+   "display": "27.4"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "col": 10,
+   "row": 1,
+   "value": 27.123,
+   "display": "27.1"
+  },
+  {
+   "code": "DC",
+   "name": "Washington DC",
+   "col": 8,
+   "row": 5,
+   "value": 24.959,
+   "display": "25.0"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "col": 8,
+   "row": 3,
+   "value": 24.141,
+   "display": "24.1"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "col": 9,
+   "row": 1,
+   "value": 24.017,
+   "display": "24.0"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": 21.877,
+   "display": "21.9"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "col": 8,
+   "row": 4,
+   "value": 21.333,
+   "display": "21.3"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": 21.244,
+   "display": "21.2"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": 19.22,
+   "display": "19.2"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "col": 6,
+   "row": 2,
+   "value": 19.092,
+   "display": "19.1"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "col": 6,
+   "row": 3,
+   "value": 18.843,
+   "display": "18.8"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "col": 9,
+   "row": 4,
+   "value": 18.081,
+   "display": "18.1"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "col": 5,
+   "row": 3,
+   "value": 17.041,
+   "display": "17.0"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": 17.028,
+   "display": "17.0"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "col": 4,
+   "row": 2,
+   "value": 16.538,
+   "display": "16.5"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "col": 6,
+   "row": 6,
+   "value": 16.526,
+   "display": "16.5"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 16.015,
+   "display": "16.0"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "col": 7,
+   "row": 5,
+   "value": 15.972,
+   "display": "16.0"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "col": 6,
+   "row": 4,
+   "value": 15.638,
+   "display": "15.6"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "col": 7,
+   "row": 6,
+   "value": 15.576,
+   "display": "15.6"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "col": 0,
+   "row": 3,
+   "value": 15.488,
+   "display": "15.5"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 15.332,
+   "display": "15.3"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": 15.303,
+   "display": "15.3"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": 15.248,
+   "display": "15.2"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "col": 6,
+   "row": 5,
+   "value": 14.998,
+   "display": "15.0"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": 14.978,
+   "display": "15.0"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 14.751,
+   "display": "14.8"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "col": 4,
+   "row": 3,
+   "value": 14.597,
+   "display": "14.6"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 14.493,
+   "display": "14.5"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "col": 0,
+   "row": 2,
+   "value": 14.467,
+   "display": "14.5"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": 14.275,
+   "display": "14.3"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": 14.121,
+   "display": "14.1"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": 14.094,
+   "display": "14.1"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 14.006,
+   "display": "14.0"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 13.852,
+   "display": "13.9"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": 13.731,
+   "display": "13.7"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": 13.348,
+   "display": "13.3"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": 13.276,
+   "display": "13.3"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": 13.212,
+   "display": "13.2"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": 13.138,
+   "display": "13.1"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": 13.029,
+   "display": "13.0"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": 12.618,
+   "display": "12.6"
+  }
+ ],
+ "missing": [
+  {
+   "code": "CO",
+   "col": 2,
+   "row": 4
+  },
+  {
+   "code": "NM",
+   "col": 2,
+   "row": 5
+  }
+ ],
+ "summary": {
+  "display": "18.2",
+  "name": "United States"
+ },
+ "legend": {
+  "fall": "",
+  "rise": "lightest 12.6 (North Dakota), darkest 46.6. Grey: not held"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q337",
+  "cents_2026_jansep": {
+   "HI": 46.6352,
+   "CA": 32.3509,
+   "ME": 30.3293,
+   "MA": 30.2756,
+   "NY": 29.169,
+   "RI": 29.1372,
+   "CT": 27.4365,
+   "AK": 27.38,
+   "NH": 27.1225,
+   "DC": 24.9587,
+   "NJ": 24.1412,
+   "VT": 24.017,
+   "MI": 21.8774,
+   "MD": 21.3334,
+   "PA": 21.2437,
+   "IL": 19.2202,
+   "WI": 19.0924,
+   "OH": 18.8427,
+   "DE": 18.0809,
+   "IN": 17.0413,
+   "VA": 17.0284,
+   "MN": 16.5378,
+   "AL": 16.5264,
+   "TX": 16.0145,
+   "SC": 15.9717,
+   "WV": 15.638,
+   "GA": 15.576,
+   "OR": 15.4875,
+   "KS": 15.3316,
+   "AZ": 15.3029,
+   "FL": 15.2476,
+   "NC": 14.9979,
+   "MS": 14.9782,
+   "SD": 14.7506,
+   "IA": 14.5969,
+   "MO": 14.4929,
+   "WA": 14.4673,
+   "MT": 14.2746,
+   "KY": 14.1215,
+   "WY": 14.094,
+   "OK": 14.0057,
+   "AR": 13.8524,
+   "TN": 13.731,
+   "NV": 13.3478,
+   "LA": 13.2761,
+   "UT": 13.2116,
+   "ID": 13.1378,
+   "NE": 13.0294,
+   "ND": 12.6176
+  }
+ },
+ "frames": 300
+}

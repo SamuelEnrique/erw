@@ -1,0 +1,13 @@
+# Chain 920, q472: How much do the firms that host data and computers take in a quarter now, against five years ago?
+# Built by docs/state/c920/answers/build_z.py, 2026-12-16T06:14:26Z
+# Careful: The Census Bureau's Quarterly Services Survey, 2024 benchmark: total revenue (USD, not seasonally adjusted) of data processing, hosting and related services (NAICS 518) and of electric power generation, transmission and distribution (2211), the fourth quarter of 2024 (the newest held), 2019 and 2014. Quarters after 2024 are not held. Revenue of the firms, not their electricity use.
+# census_qss_utilities_hosting_quarterly: Retrieved: 20261024T045158Z (UTC) by warehouse/connectors/census_qss.py; the dataset retrieved 2026-10-24T04:42:06Z
+# census_qss_utilities_hosting_quarterly: Source: census:qss_benchmark U.S. Census Bureau, Quarterly Services Survey, Historical Annual Benchmark Dataset (2024), https://www.census.gov/services/qss/benchmark.html
+# census_qss_utilities_hosting_quarterly: File holds 784 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2014-10-01T00:00:00Z,111013000000.0,rev_2211_2014,"2211: Electric Power Generation, Transmission and Distribution"
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2019-10-01T00:00:00Z,111060000000.0,rev_2211_2019,"2211: Electric Power Generation, Transmission and Distribution"
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2024-10-01T00:00:00Z,136368000000.0,rev_2211_2024,"2211: Electric Power Generation, Transmission and Distribution"
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2014-10-01T00:00:00Z,32080000000.0,rev_518_2014,"518: Data Processing, Hosting, and Related Services"
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2019-10-01T00:00:00Z,54339000000.0,rev_518_2019,"518: Data Processing, Hosting, and Related Services"
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2024-10-01T00:00:00Z,99816000000.0,rev_518_2024,"518: Data Processing, Hosting, and Related Services"

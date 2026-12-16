@@ -1,0 +1,486 @@
+{
+ "id": "dualfuel_map",
+ "kind": "tiles",
+ "title": "Gas generators that report they can switch to oil, by state: 147 GW in all, the most in Florida",
+ "titleLines": 3,
+ "source": "Source: EIA-860, data year 2025, multifuel schedule, via ERW (eia860_multifuel_generators). Operating generators whose first fuel is natural gas, on EIA's list of generators that can burn more than one fuel (not every gas plant); nameplate GW; the limits are the owners' own reports.",
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "gas generators that can\nswitch to oil"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 15.0,
+ "tiles": [
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": 33.3191,
+   "display": "33.3"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "col": 8,
+   "row": 2,
+   "value": 14.6441,
+   "display": "14.6"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "col": 6,
+   "row": 5,
+   "value": 11.843,
+   "display": "11.8"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "col": 8,
+   "row": 3,
+   "value": 6.5783,
+   "display": "6.6"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "col": 7,
+   "row": 6,
+   "value": 6.4044,
+   "display": "6.4"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": 6.2125,
+   "display": "6.2"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": 6.0321,
+   "display": "6.0"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 5.752,
+   "display": "5.8"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "col": 7,
+   "row": 5,
+   "value": 3.9973,
+   "display": "4.0"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "col": 6,
+   "row": 3,
+   "value": 3.5794,
+   "display": "3.6"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "col": 6,
+   "row": 6,
+   "value": 3.3633,
+   "display": "3.4"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": 3.1051,
+   "display": "3.1"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "col": 4,
+   "row": 2,
+   "value": 2.9335,
+   "display": "2.9"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "col": 6,
+   "row": 2,
+   "value": 2.7099,
+   "display": "2.7"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": 2.702,
+   "display": "2.7"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": 2.5942,
+   "display": "2.6"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "col": 10,
+   "row": 2,
+   "value": 2.5883,
+   "display": "2.6"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "col": 9,
+   "row": 3,
+   "value": 2.5803,
+   "display": "2.6"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": 2.5584,
+   "display": "2.6"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "col": 0,
+   "row": 4,
+   "value": 2.4885,
+   "display": "2.5"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "col": 9,
+   "row": 4,
+   "value": 2.3481,
+   "display": "2.3"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": 1.875,
+   "display": "1.9"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 1.6663,
+   "display": "1.7"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": 1.5839,
+   "display": "1.6"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "col": 8,
+   "row": 4,
+   "value": 1.432,
+   "display": "1.4"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": 1.2693,
+   "display": "1.3"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": 1.2563,
+   "display": "1.3"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 1.1431,
+   "display": "1.1"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "col": 4,
+   "row": 3,
+   "value": 1.0639,
+   "display": "1.1"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "col": 0,
+   "row": 2,
+   "value": 1.036,
+   "display": "1.0"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "col": 9,
+   "row": 2,
+   "value": 0.8946,
+   "display": "0.9"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 0.8834,
+   "display": "0.9"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "col": 5,
+   "row": 3,
+   "value": 0.8753,
+   "display": "0.9"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": 0.54,
+   "display": "0.5"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 0.4303,
+   "display": "0.4"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "col": 0,
+   "row": 3,
+   "value": 0.4173,
+   "display": "0.4"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "col": 6,
+   "row": 4,
+   "value": 0.3828,
+   "display": "0.4"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "col": 10,
+   "row": 1,
+   "value": 0.3712,
+   "display": "0.4"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 0.336,
+   "display": "0.3"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "col": 0,
+   "row": 0,
+   "value": 0.3217,
+   "display": "0.3"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": 0.3137,
+   "display": "0.3"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": 0.3122,
+   "display": "0.3"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "col": 10,
+   "row": 0,
+   "value": 0.1906,
+   "display": "0.2"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 0.136,
+   "display": "0.1"
+  },
+  {
+   "code": "DC",
+   "name": "Washington DC",
+   "col": 8,
+   "row": 5,
+   "value": 0.0183,
+   "display": "0.0"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": 0.0102,
+   "display": "0.0"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": 0.0056,
+   "display": "0.0"
+  }
+ ],
+ "missing": [
+  {
+   "code": "HI",
+   "col": 0,
+   "row": 7
+  },
+  {
+   "code": "WY",
+   "col": 2,
+   "row": 3
+  },
+  {
+   "code": "VT",
+   "col": 9,
+   "row": 1
+  },
+  {
+   "code": "ND",
+   "col": 3,
+   "row": 2
+  }
+ ],
+ "summary": {
+  "display": "147 GW",
+  "name": "United States"
+ },
+ "legend": {
+  "fall": "",
+  "rise": "GW: lightest 0, darkest 15 and over. Grey: none listed"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q463",
+  "gw_by_state": {
+   "FL": 33.3191,
+   "IN": 0.8753,
+   "DE": 2.3481,
+   "NJ": 6.5783000000000005,
+   "PA": 6.2125,
+   "NC": 11.843,
+   "TX": 5.752,
+   "NY": 14.6441,
+   "CA": 2.4885,
+   "MA": 2.5883000000000003,
+   "GA": 6.4044,
+   "CT": 2.5803000000000003,
+   "VA": 6.032100000000001,
+   "SC": 3.9973,
+   "AL": 3.3633,
+   "IA": 1.0639,
+   "AZ": 1.2692999999999999,
+   "KS": 1.1431,
+   "KY": 2.5942,
+   "LA": 3.1050999999999997,
+   "MD": 1.432,
+   "MI": 2.5584000000000002,
+   "MN": 2.9335,
+   "AR": 0.8834,
+   "MS": 0.54,
+   "MO": 1.6663,
+   "MT": 0.3137,
+   "NE": 1.875,
+   "OH": 3.5794,
+   "RI": 0.8946000000000001,
+   "SD": 0.4303,
+   "TN": 2.702,
+   "WI": 2.7099,
+   "CO": 1.5839,
+   "ME": 0.19060000000000002,
+   "AK": 0.3217,
+   "IL": 1.2563,
+   "NV": 0.3122,
+   "WA": 1.036,
+   "OR": 0.41729999999999995,
+   "NM": 0.336,
+   "WV": 0.38280000000000003,
+   "NH": 0.3712,
+   "DC": 0.0183,
+   "UT": 0.010199999999999999,
+   "ID": 0.0056,
+   "OK": 0.136
+  }
+ },
+ "frames": 300
+}

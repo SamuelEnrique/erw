@@ -1,0 +1,82 @@
+{
+ "id": "wait_bars",
+ "kind": "bars",
+ "title": "How long America's new power plants waited from asking to connect to the grid to switching on: 2008, 2015 and 2025",
+ "titleLines": 3,
+ "source": "Source: Berkeley Lab (Queued Up) via ERW (interconnection_durations_summary). Median months from an interconnection request to commercial operation, US, by the year the plant began operating. Finished plants only; the wait includes building.",
+ "rows": [
+  {
+   "label": "Started in 2008",
+   "value": 21.5,
+   "display": "22 months",
+   "tone": "ink",
+   "tick": true,
+   "name": "117 plants that started in 2008"
+  },
+  {
+   "label": "Started in 2015",
+   "value": 37.85,
+   "display": "38 months",
+   "tone": "ink",
+   "tick": true,
+   "name": "158 plants that started in 2015"
+  },
+  {
+   "label": "Started in 2025",
+   "value": 65.3,
+   "display": "65 months",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "163 plants that started in 2025"
+  }
+ ],
+ "yMax": 72,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 24,
+   "label": "2 years"
+  },
+  {
+   "v": 48,
+   "label": "4"
+  },
+  {
+   "v": 72,
+   "label": "6 years"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " months",
+  "series": 0,
+  "words": "median wait:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q431",
+  "median_months": {
+   "2008": 21.5,
+   "2015": 37.85,
+   "2025": 65.3
+  },
+  "projects": {
+   "2008": 117.0,
+   "2015": 158.0,
+   "2025": 163.0
+  }
+ },
+ "frames": 300
+}

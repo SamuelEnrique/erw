@@ -1,0 +1,38 @@
+# Chain 920, q397: How much of the lithium, graphite and other minerals that batteries need does America get from abroad?
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
+# Careful: USGS, Mineral Commodity Summaries 2026, net import reliance as a share of apparent US consumption, 2025 (the newest year), each mineral for which the table gives a figure (13 minerals). Refused in part: lithium has no figure in the table (USGS withholds it), so it is not answered.
+# usgs_mcs_critical_minerals: Retrieved: 20261023T135654Z (UTC) by warehouse/connectors/usgs_mcs.py; the file retrieved 2026-10-23T12:33:41Z
+# usgs_mcs_critical_minerals: Source: usgs:mcs_2026_data U.S. Geological Survey, 2026, Mineral Commodity Summaries 2026 Data Release, Commodity Salient U.S. and World Statistics; Mineral commodity summaries 2026, https://doi.org/10.3133/mcs2026, https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7
+# usgs_mcs_critical_minerals: File holds 1600 rows, one snapshot; the previous file held 692 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+usgs_mcs_critical_minerals,usgs_mcs:aluminum:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,60.0,all,Aluminum
+usgs_mcs_critical_minerals,usgs_mcs:aluminum:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,60.0,c_aluminum,Aluminum
+usgs_mcs_critical_minerals,usgs_mcs:cobalt:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,79.0,all,Cobalt
+usgs_mcs_critical_minerals,usgs_mcs:cobalt:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,79.0,c_cobalt,Cobalt
+usgs_mcs_critical_minerals,usgs_mcs:copper:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,57.0,all,Copper
+usgs_mcs_critical_minerals,usgs_mcs:copper:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,57.0,c_copper,Copper
+usgs_mcs_critical_minerals,usgs_mcs:gallium:united_states:net_import_reliance_as_a_percentage_of_reported_consumption,net_import_reliance,2025-01-01T00:00:00Z,100.0,all,Gallium
+usgs_mcs_critical_minerals,usgs_mcs:gallium:united_states:net_import_reliance_as_a_percentage_of_reported_consumption,net_import_reliance,2025-01-01T00:00:00Z,100.0,c_gallium,Gallium
+usgs_mcs_critical_minerals,usgs_mcs:gallium:united_states:net_import_reliance_as_a_percentage_of_reported_consumption,net_import_reliance,2025-01-01T00:00:00Z,100.0,full,Gallium
+usgs_mcs_critical_minerals,usgs_mcs:graphite_natural:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,100.0,all,Graphite (Natural)
+usgs_mcs_critical_minerals,usgs_mcs:graphite_natural:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,100.0,c_graphite,Graphite (Natural)
+usgs_mcs_critical_minerals,usgs_mcs:graphite_natural:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,100.0,full,Graphite (Natural)
+usgs_mcs_critical_minerals,usgs_mcs:indium:united_states:net_import_reliance_as_a_percentage_of_estimated_consumption,net_import_reliance,2025-01-01T00:00:00Z,100.0,all,Indium
+usgs_mcs_critical_minerals,usgs_mcs:indium:united_states:net_import_reliance_as_a_percentage_of_estimated_consumption,net_import_reliance,2025-01-01T00:00:00Z,100.0,c_indium,Indium
+usgs_mcs_critical_minerals,usgs_mcs:indium:united_states:net_import_reliance_as_a_percentage_of_estimated_consumption,net_import_reliance,2025-01-01T00:00:00Z,100.0,full,Indium
+usgs_mcs_critical_minerals,usgs_mcs:manganese:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_manganese_content,net_import_reliance,2025-01-01T00:00:00Z,100.0,all,Manganese
+usgs_mcs_critical_minerals,usgs_mcs:manganese:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_manganese_content,net_import_reliance,2025-01-01T00:00:00Z,100.0,c_manganese,Manganese
+usgs_mcs_critical_minerals,usgs_mcs:manganese:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_manganese_content,net_import_reliance,2025-01-01T00:00:00Z,100.0,full,Manganese
+usgs_mcs_critical_minerals,usgs_mcs:nickel:united_states:net_import_reliance_as_a_percentage_of_total_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,41.0,all,Nickel
+usgs_mcs_critical_minerals,usgs_mcs:nickel:united_states:net_import_reliance_as_a_percentage_of_total_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,41.0,c_nickel,Nickel
+usgs_mcs_critical_minerals,usgs_mcs:platinum_group_metals:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_palladium,net_import_reliance,2025-01-01T00:00:00Z,57.0,all,Palladium
+usgs_mcs_critical_minerals,usgs_mcs:platinum_group_metals:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_palladium,net_import_reliance,2025-01-01T00:00:00Z,57.0,c_palladium,Palladium
+usgs_mcs_critical_minerals,usgs_mcs:platinum_group_metals:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_platinum,net_import_reliance,2025-01-01T00:00:00Z,89.0,all,Platinum
+usgs_mcs_critical_minerals,usgs_mcs:platinum_group_metals:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_platinum,net_import_reliance,2025-01-01T00:00:00Z,89.0,c_platinum,Platinum
+usgs_mcs_critical_minerals,usgs_mcs:rare_earths:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_compounds_and_metals,net_import_reliance,2025-01-01T00:00:00Z,67.0,all,Rare Earths
+usgs_mcs_critical_minerals,usgs_mcs:rare_earths:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_compounds_and_metals,net_import_reliance,2025-01-01T00:00:00Z,67.0,c_rare,Rare Earths
+usgs_mcs_critical_minerals,usgs_mcs:rare_earths_heavy:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_compounds_and_metals,net_import_reliance,2025-01-01T00:00:00Z,100.0,all,Rare Earths (Heavy)
+usgs_mcs_critical_minerals,usgs_mcs:rare_earths_heavy:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_compounds_and_metals,net_import_reliance,2025-01-01T00:00:00Z,100.0,c_rare,Rare Earths (Heavy)
+usgs_mcs_critical_minerals,usgs_mcs:rare_earths_heavy:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption_compounds_and_metals,net_import_reliance,2025-01-01T00:00:00Z,100.0,full,Rare Earths (Heavy)
+usgs_mcs_critical_minerals,usgs_mcs:vanadium:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,41.0,all,Vanadium
+usgs_mcs_critical_minerals,usgs_mcs:vanadium:united_states:net_import_reliance_as_a_percentage_of_apparent_consumption,net_import_reliance,2025-01-01T00:00:00Z,41.0,c_vanadium,Vanadium

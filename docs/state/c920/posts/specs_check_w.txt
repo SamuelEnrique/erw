@@ -1,0 +1,46 @@
+ok   ppa: every solar price in real 2024 dollars: said ['real 2024 dollars'], figure ['real 2024 dollars']
+ok   ppa: solar 2006 as route 1: said 280.7037, figure 280.7037
+ok   ppa: solar 2006 contracts as route 1: said 1, figure 1
+ok   ppa: solar 2007 as route 1: said 253.185, figure 253.185
+ok   ppa: solar 2007 contracts as route 1: said 1, figure 1
+ok   ppa: solar 2008 as route 1: said 165.09033246753248, figure 165.09033246753248
+ok   ppa: solar 2008 contracts as route 1: said 3, figure 3
+ok   ppa: solar 2009 as route 1: said 189.77651335172092, figure 189.7765133517209
+ok   ppa: solar 2009 contracts as route 1: said 16, figure 16
+ok   ppa: solar 2010 as route 1: said 155.57700309960362, figure 155.57700309960362
+ok   ppa: solar 2010 contracts as route 1: said 31, figure 31
+ok   ppa: solar 2011 as route 1: said 125.45938133627831, figure 125.45938133627828
+ok   ppa: solar 2011 contracts as route 1: said 21, figure 21
+ok   ppa: solar 2012 as route 1: said 96.37758342918767, figure 96.37758342918764
+ok   ppa: solar 2012 contracts as route 1: said 19, figure 19
+ok   ppa: solar 2013 as route 1: said 78.15666432212892, figure 78.15666432212892
+ok   ppa: solar 2013 contracts as route 1: said 24, figure 24
+ok   ppa: solar 2014 as route 1: said 61.91005334967583, figure 61.910053349675835
+ok   ppa: solar 2014 contracts as route 1: said 43, figure 43
+ok   ppa: solar 2015 as route 1: said 51.097083020691485, figure 51.09708302069148
+ok   ppa: solar 2015 contracts as route 1: said 60, figure 60
+ok   ppa: solar 2016 as route 1: said 42.118235860543805, figure 42.118235860543805
+ok   ppa: solar 2016 contracts as route 1: said 25, figure 25
+ok   ppa: solar 2017 as route 1: said 40.63111726091592, figure 40.631117260915936
+ok   ppa: solar 2017 contracts as route 1: said 48, figure 48
+ok   ppa: solar 2018 as route 1: said 29.692911123977794, figure 29.692911123977797
+ok   ppa: solar 2018 contracts as route 1: said 62, figure 62
+ok   ppa: solar 2019 as route 1: said 25.217100767023275, figure 25.21710076702328
+ok   ppa: solar 2019 contracts as route 1: said 53, figure 53
+ok   ppa: solar 2020 as route 1: said 26.39385186262481, figure 26.39385186262481
+ok   ppa: solar 2020 contracts as route 1: said 41, figure 41
+ok   ppa: solar 2021 as route 1: said 23.192176672458732, figure 23.192176672458732
+ok   ppa: solar 2021 contracts as route 1: said 29, figure 29
+ok   ppa: solar 2022 as route 1: said 36.1269291850576, figure 36.12692918505759
+ok   ppa: solar 2022 contracts as route 1: said 23, figure 23
+ok   ppa: solar 2023 as route 1: said 52.84840530313262, figure 52.848405303132616
+ok   ppa: solar 2023 contracts as route 1: said 17, figure 17
+ok   ppa: solar 2024 as route 1: said 53.28066689350741, figure 53.28066689350738
+ok   ppa: solar 2024 contracts as route 1: said 24, figure 24
+ok   ppa: solar 2025 as route 1: said 37.144512783368356, figure 37.144512783368356
+ok   ppa: solar 2025 contracts as route 1: said 5, figure 5
+ok   ppa: solar held 2006 to 2025: said (2006, 2025), figure (2006, 2025)
+ok   ppa: $53 (2024, 24 contracts), $23 (2021), $96 (2012), $51 (2015); more than twice 2021; 2025: 5 contracts, $37: said (53, 24, 23, 96, 51, True, 5, 37), figure (53, 24, 23, 96, 51, True, 5, 37)
+ok   ppa: 2021 the lowest of 2012 to 2024 (and of every year held): said (2021, 2021), figure (2021, 2021)
+ok   ppa: 2024 the highest of 2015 to 2024, 2014 above it ($62); no spec says a superlative of 2024: said (2024, 62), figure (2024, 62)
+note ppa: contracts a year 2012 to 2024: [19, 24, 43, 60, 25, 48, 62, 53, 41, 29, 23, 17, 24]; 2023 $52.8 (17), 2022 $36.1 (23)

@@ -1,0 +1,86 @@
+{
+ "id": "curtail_bars",
+ "kind": "bars",
+ "title": "Solar and wind power California's grid curtailed in April and May, 2025 against 2026",
+ "titleLines": 3,
+ "source": "Source: CAISO (production and curtailment data) via ERW (caiso_curtailment_daily). Solar and wind curtailed in CAISO's area, April and May of 2025 and 2026, when most of 2026's rise came.",
+ "rows": [
+  {
+   "label": "April 2025",
+   "value": 0.7382,
+   "display": "0.74 bn kWh",
+   "tone": "ink",
+   "tick": true,
+   "name": "April 2025"
+  },
+  {
+   "label": "April 2026",
+   "value": 1.46,
+   "display": "1.46 bn kWh",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "April 2026"
+  },
+  {
+   "label": "May 2025",
+   "value": 0.4517,
+   "display": "0.45 bn kWh",
+   "tone": "ink",
+   "tick": true,
+   "name": "May 2025"
+  },
+  {
+   "label": "May 2026",
+   "value": 1.449,
+   "display": "1.45 bn kWh",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "May 2026"
+  }
+ ],
+ "yMax": 1.6,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 0.5,
+   "label": "0.5"
+  },
+  {
+   "v": 1.0,
+   "label": "1.0"
+  },
+  {
+   "v": 1.5,
+   "label": "1.5 bn kWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": " bn kWh",
+  "series": 0,
+  "words": "curtailed:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q425",
+  "mwh": {
+   "2025_04": 738184.8,
+   "2026_04": 1459998.034,
+   "2025_05": 451682.969,
+   "2026_05": 1448984.51
+  }
+ },
+ "frames": 300
+}

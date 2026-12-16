@@ -1,0 +1,289 @@
+# Chain 920, q358: In how many countries does fewer than half the population have electricity?
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
+# Careful: World Bank, World Development Indicators, access to electricity (percent of population), each economy's newest year held (mostly 2024), against 2000. Economies, not their people: no table of the warehouse holds population by country, so the number of people without electricity is not given.
+# wb_electricity_access_annual: Retrieved: 20261023T234520Z (UTC) by warehouse/connectors/wb_wdi_electricity.py
+# wb_electricity_access_annual: Source: worldbank:wdi_electricity_access The World Bank, World Development Indicators (Indicators API v2), https://api.worldbank.org/v2/
+# wb_electricity_access_annual: File holds 5350 rows, one snapshot; the previous file held 5350 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+wb_electricity_access_annual,wb:BFA,access_to_electricity,2024-01-01T00:00:00Z,34.0,all,Burkina Faso; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:BFA,access_to_electricity,2024-01-01T00:00:00Z,34.0,under50,Burkina Faso; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:KOR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Korea, Rep.; East Asia & Pacific; 2024"
+wb_electricity_access_annual,wb:BGR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Bulgaria; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:BHS,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Bahamas, The; Latin America & Caribbean; 2024"
+wb_electricity_access_annual,wb:VUT,access_to_electricity,2024-01-01T00:00:00Z,65.5,all,Vanuatu; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:JAM,access_to_electricity,2024-01-01T00:00:00Z,97.7,all,Jamaica; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:JOR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Jordan; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:KHM,access_to_electricity,2024-01-01T00:00:00Z,99.2,all,Cambodia; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:JPN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Japan; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:YEM,access_to_electricity,2024-01-01T00:00:00Z,86.3,all,"Yemen, Rep.; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:KNA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,St. Kitts and Nevis; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:KAZ,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Kazakhstan; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:ZAF,access_to_electricity,2024-01-01T00:00:00Z,90.2,all,South Africa; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:KGZ,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Kyrgyz Republic; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:KEN,access_to_electricity,2024-01-01T00:00:00Z,77.0,all,Kenya; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:ATG,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Antigua and Barbuda; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:ITA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Italy; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:VIR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Virgin Islands (U.S.); Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:WSM,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Samoa; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:BHR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Bahrain; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:VNM,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Viet Nam; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:BIH,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Bosnia and Herzegovina; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:ZMB,access_to_electricity,2024-01-01T00:00:00Z,53.6,all,Zambia; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:BGD,access_to_electricity,2024-01-01T00:00:00Z,99.5,all,Bangladesh; South Asia; 2024
+wb_electricity_access_annual,wb:KIR,access_to_electricity,2024-01-01T00:00:00Z,97.7,all,Kiribati; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:SWZ,access_to_electricity,2024-01-01T00:00:00Z,89.3,all,Eswatini; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:VGB,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,British Virgin Islands; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:GMB,access_to_electricity,2024-01-01T00:00:00Z,69.0,all,"Gambia, The; Sub-Saharan Africa; 2024"
+wb_electricity_access_annual,wb:CYP,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Cyprus; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:SGP,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Singapore; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:MRT,access_to_electricity,2024-01-01T00:00:00Z,52.2,all,Mauritania; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:SEN,access_to_electricity,2024-01-01T00:00:00Z,82.9,all,Senegal; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:MUS,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Mauritius; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:GIN,access_to_electricity,2024-01-01T00:00:00Z,53.8,all,Guinea; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:CZE,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Czechia; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:SDN,access_to_electricity,2024-01-01T00:00:00Z,66.0,all,Sudan; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:MWI,access_to_electricity,2024-01-01T00:00:00Z,15.6,all,Malawi; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:MWI,access_to_electricity,2024-01-01T00:00:00Z,15.6,under50,Malawi; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:GIB,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Gibraltar; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:DEU,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Germany; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:SAU,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Saudi Arabia; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:MYS,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Malaysia; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:ALB,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Albania; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:RWA,access_to_electricity,2024-01-01T00:00:00Z,72.0,all,Rwanda; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:GHA,access_to_electricity,2024-01-01T00:00:00Z,91.9,all,Ghana; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:DJI,access_to_electricity,2024-01-01T00:00:00Z,69.2,all,"Djibouti; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:NAM,access_to_electricity,2024-01-01T00:00:00Z,59.3,all,Namibia; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:SLB,access_to_electricity,2024-01-01T00:00:00Z,81.5,all,Solomon Islands; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:MOZ,access_to_electricity,2024-01-01T00:00:00Z,36.9,all,Mozambique; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:MOZ,access_to_electricity,2024-01-01T00:00:00Z,36.9,under50,Mozambique; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:CYM,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Cayman Islands; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:GNB,access_to_electricity,2024-01-01T00:00:00Z,43.7,all,Guinea-Bissau; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:GNB,access_to_electricity,2024-01-01T00:00:00Z,43.7,under50,Guinea-Bissau; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:STP,access_to_electricity,2024-01-01T00:00:00Z,77.7,all,Sao Tome and Principe; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:MLT,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Malta; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:ARG,access_to_electricity,2024-01-01T00:00:00Z,98.4,all,Argentina; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:CPV,access_to_electricity,2024-01-01T00:00:00Z,98.4,all,Cabo Verde; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:GRD,access_to_electricity,2024-01-01T00:00:00Z,95.6,all,Grenada; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:SSD,access_to_electricity,2024-01-01T00:00:00Z,5.4,all,South Sudan; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:SSD,access_to_electricity,2024-01-01T00:00:00Z,5.4,under50,South Sudan; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:SRB,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Serbia; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:MMR,access_to_electricity,2024-01-01T00:00:00Z,80.4,all,Myanmar; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:CRI,access_to_electricity,2024-01-01T00:00:00Z,99.8,all,Costa Rica; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:RUS,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Russian Federation; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:GRC,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Greece; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:MNE,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Montenegro; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:CUB,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Cuba; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:SMR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,San Marino; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:GNQ,access_to_electricity,2024-01-01T00:00:00Z,65.1,all,Equatorial Guinea; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:CUW,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Curacao; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:MNG,access_to_electricity,2024-01-01T00:00:00Z,99.1,all,Mongolia; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:SLV,access_to_electricity,2024-01-01T00:00:00Z,98.7,all,El Salvador; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:SLE,access_to_electricity,2024-01-01T00:00:00Z,39.2,all,Sierra Leone; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:SLE,access_to_electricity,2024-01-01T00:00:00Z,39.2,under50,Sierra Leone; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:MNP,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Northern Mariana Islands; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:SOM,access_to_electricity,2024-01-01T00:00:00Z,54.4,all,"Somalia, Fed. Rep.; Sub-Saharan Africa; 2024"
+wb_electricity_access_annual,wb:DMA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Dominica; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:NCL,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,New Caledonia; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:ROU,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Romania; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:POL,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Poland; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:NPL,access_to_electricity,2024-01-01T00:00:00Z,97.9,all,Nepal; South Asia; 2024
+wb_electricity_access_annual,wb:FRO,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Faroe Islands; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:ERI,access_to_electricity,2024-01-01T00:00:00Z,55.3,all,Eritrea; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:PNG,access_to_electricity,2024-01-01T00:00:00Z,43.3,all,Papua New Guinea; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:PNG,access_to_electricity,2024-01-01T00:00:00Z,43.3,under50,Papua New Guinea; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:NRU,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Naoero; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:ESP,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Spain; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:PLW,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Palau; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:FRA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,France; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:NOR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Norway; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:NZL,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,New Zealand; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:PHL,access_to_electricity,2024-01-01T00:00:00Z,94.8,all,Philippines; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:FJI,access_to_electricity,2024-01-01T00:00:00Z,95.9,all,Fiji; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:EST,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Estonia; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:OMN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Oman; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:PER,access_to_electricity,2024-01-01T00:00:00Z,96.5,all,Peru; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:FIN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Finland; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:ETH,access_to_electricity,2024-01-01T00:00:00Z,56.6,all,Ethiopia; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:PAN,access_to_electricity,2024-01-01T00:00:00Z,96.0,all,Panama; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:PAK,access_to_electricity,2024-01-01T00:00:00Z,95.7,all,"Pakistan; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:AND,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Andorra; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:MLI,access_to_electricity,2024-01-01T00:00:00Z,49.5,all,Mali; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:MLI,access_to_electricity,2024-01-01T00:00:00Z,49.5,under50,Mali; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:PRI,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Puerto Rico (US); Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:FSM,access_to_electricity,2024-01-01T00:00:00Z,88.9,all,"Micronesia, Fed. Sts.; East Asia & Pacific; 2024"
+wb_electricity_access_annual,wb:GEO,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Georgia; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:DNK,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Denmark; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:QAT,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Qatar; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:NER,access_to_electricity,2024-01-01T00:00:00Z,21.3,all,Niger; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:NER,access_to_electricity,2024-01-01T00:00:00Z,21.3,under50,Niger; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:ARE,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"United Arab Emirates; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:DOM,access_to_electricity,2024-01-01T00:00:00Z,99.5,all,Dominican Republic; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:BDI,access_to_electricity,2024-01-01T00:00:00Z,20.1,all,Burundi; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:BDI,access_to_electricity,2024-01-01T00:00:00Z,20.1,under50,Burundi; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:PYF,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,French Polynesia; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:GBR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,United Kingdom; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:EGY,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Egypt, Arab Rep.; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:NGA,access_to_electricity,2024-01-01T00:00:00Z,62.5,all,Nigeria; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:PSE,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"West Bank and Gaza; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:PRY,access_to_electricity,2024-01-01T00:00:00Z,99.8,all,Paraguay; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:NIC,access_to_electricity,2024-01-01T00:00:00Z,88.7,all,Nicaragua; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:GAB,access_to_electricity,2024-01-01T00:00:00Z,95.1,all,Gabon; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:ECU,access_to_electricity,2024-01-01T00:00:00Z,98.5,all,Ecuador; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:PRT,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Portugal; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:NLD,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Netherlands; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:PRK,access_to_electricity,2024-01-01T00:00:00Z,61.4,all,"Korea, Dem. People's Rep.; East Asia & Pacific; 2024"
+wb_electricity_access_annual,wb:AZE,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Azerbaijan; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:DZA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Algeria; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:BLR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Belarus; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:SUR,access_to_electricity,2024-01-01T00:00:00Z,99.0,all,Suriname; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:BEL,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Belgium; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:BRB,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Barbados; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:TZA,access_to_electricity,2024-01-01T00:00:00Z,52.4,all,Tanzania; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:LIE,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Liechtenstein; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:BRN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Brunei Darussalam; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:IND,access_to_electricity,2024-01-01T00:00:00Z,99.9,all,India; South Asia; 2024
+wb_electricity_access_annual,wb:TUV,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Tuvalu; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:LKA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Sri Lanka; South Asia; 2024
+wb_electricity_access_annual,wb:BTN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Bhutan; South Asia; 2024
+wb_electricity_access_annual,wb:TUR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Turkiye; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:LSO,access_to_electricity,2024-01-01T00:00:00Z,60.6,all,Lesotho; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:IMN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Isle of Man; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:BWA,access_to_electricity,2024-01-01T00:00:00Z,80.2,all,Botswana; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:BEN,access_to_electricity,2024-01-01T00:00:00Z,59.0,all,Benin; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:TUN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Tunisia; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:LTU,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Lithuania; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:IDN,access_to_electricity,2024-01-01T00:00:00Z,99.9,all,Indonesia; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:TTO,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Trinidad and Tobago; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:CAF,access_to_electricity,2024-01-01T00:00:00Z,18.2,all,Central African Republic; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:CAF,access_to_electricity,2024-01-01T00:00:00Z,18.2,under50,Central African Republic; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:TON,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Tonga; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:IRL,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Ireland; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:LCA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,St. Lucia; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:UGA,access_to_electricity,2024-01-01T00:00:00Z,55.3,all,Uganda; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:IRN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Iran, Islamic Rep.; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:ISR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Israel; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:KWT,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Kuwait; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:VEN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Venezuela, RB; Latin America & Caribbean; 2024"
+wb_electricity_access_annual,wb:ISL,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Iceland; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:BLZ,access_to_electricity,2024-01-01T00:00:00Z,99.6,all,Belize; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:VCT,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,St. Vincent and the Grenadines; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:LAO,access_to_electricity,2024-01-01T00:00:00Z,96.5,all,Lao PDR; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:UZB,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Uzbekistan; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:BMU,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Bermuda; North America; 2024
+wb_electricity_access_annual,wb:LUX,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Luxembourg; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:LBN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Lebanon; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:ABW,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Aruba; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:USA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,United States; North America; 2024
+wb_electricity_access_annual,wb:LBR,access_to_electricity,2024-01-01T00:00:00Z,34.9,all,Liberia; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:LBR,access_to_electricity,2024-01-01T00:00:00Z,34.9,under50,Liberia; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:BOL,access_to_electricity,2024-01-01T00:00:00Z,96.6,all,Bolivia; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:URY,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Uruguay; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:LBY,access_to_electricity,2024-01-01T00:00:00Z,77.4,all,"Libya; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:BRA,access_to_electricity,2024-01-01T00:00:00Z,99.8,all,Brazil; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:AUS,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Australia; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:UKR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Ukraine; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:IRQ,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Iraq; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:HUN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Hungary; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:CAN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Canada; North America; 2024
+wb_electricity_access_annual,wb:TLS,access_to_electricity,2024-01-01T00:00:00Z,94.3,all,Timor-Leste; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:MDG,access_to_electricity,2024-01-01T00:00:00Z,42.5,all,Madagascar; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:MDG,access_to_electricity,2024-01-01T00:00:00Z,42.5,under50,Madagascar; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:SYC,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Seychelles; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:CMR,access_to_electricity,2024-01-01T00:00:00Z,72.0,all,Cameroon; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:MDV,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Maldives; South Asia; 2024
+wb_electricity_access_annual,wb:GUY,access_to_electricity,2024-01-01T00:00:00Z,93.0,all,Guyana; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:SXM,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Sint Maarten (Dutch part); Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:COD,access_to_electricity,2024-01-01T00:00:00Z,22.5,all,"Congo, Dem. Rep.; Sub-Saharan Africa; 2024"
+wb_electricity_access_annual,wb:COD,access_to_electricity,2024-01-01T00:00:00Z,22.5,under50,"Congo, Dem. Rep.; Sub-Saharan Africa; 2024"
+wb_electricity_access_annual,wb:MEX,access_to_electricity,2024-01-01T00:00:00Z,99.8,all,Mexico; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:GUM,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Guam; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:HKG,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Hong Kong SAR, China; East Asia & Pacific; 2024"
+wb_electricity_access_annual,wb:SWE,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Sweden; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:MHL,access_to_electricity,2024-01-01T00:00:00Z,97.2,all,Marshall Islands; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:AUT,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Austria; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:GTM,access_to_electricity,2024-01-01T00:00:00Z,90.9,all,Guatemala; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:SVN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Slovenia; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:COL,access_to_electricity,2024-01-01T00:00:00Z,98.9,all,Colombia; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:MKD,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,North Macedonia; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:SVK,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Slovak Republic; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:GRL,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Greenland; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:COM,access_to_electricity,2024-01-01T00:00:00Z,91.7,all,Comoros; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:COG,access_to_electricity,2024-01-01T00:00:00Z,53.0,all,"Congo, Rep.; Sub-Saharan Africa; 2024"
+wb_electricity_access_annual,wb:AGO,access_to_electricity,2024-01-01T00:00:00Z,55.5,all,Angola; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:SYR,access_to_electricity,2024-01-01T00:00:00Z,89.3,all,"Syrian Arab Republic; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:MDA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Moldova; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:LVA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Latvia; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:ARM,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Armenia; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:HTI,access_to_electricity,2024-01-01T00:00:00Z,53.9,all,Haiti; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:TKM,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Turkmenistan; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:CHE,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Switzerland; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:MAC,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Macao SAR, China; East Asia & Pacific; 2024"
+wb_electricity_access_annual,wb:AFG,access_to_electricity,2024-01-01T00:00:00Z,87.8,all,"Afghanistan; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:TJK,access_to_electricity,2024-01-01T00:00:00Z,99.9,all,Tajikistan; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:CHI,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Channel Islands; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:CIV,access_to_electricity,2024-01-01T00:00:00Z,72.9,all,Cote d'Ivoire; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:THA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Thailand; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:HRV,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Croatia; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:TGO,access_to_electricity,2024-01-01T00:00:00Z,61.1,all,Togo; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:MAR,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,"Morocco; Middle East, North Africa, Afghanistan & Pakistan; 2024"
+wb_electricity_access_annual,wb:CHL,access_to_electricity,2024-01-01T00:00:00Z,99.0,all,Chile; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:TCD,access_to_electricity,2024-01-01T00:00:00Z,13.4,all,Chad; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:TCD,access_to_electricity,2024-01-01T00:00:00Z,13.4,under50,Chad; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:MCO,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Monaco; Europe & Central Asia; 2024
+wb_electricity_access_annual,wb:HND,access_to_electricity,2024-01-01T00:00:00Z,95.5,all,Honduras; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:CHN,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,China; East Asia & Pacific; 2024
+wb_electricity_access_annual,wb:TCA,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,Turks and Caicos Islands; Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:MAF,access_to_electricity,2024-01-01T00:00:00Z,100.0,all,St. Martin (French part); Latin America & Caribbean; 2024
+wb_electricity_access_annual,wb:ZWE,access_to_electricity,2024-01-01T00:00:00Z,62.0,all,Zimbabwe; Sub-Saharan Africa; 2024
+wb_electricity_access_annual,wb:AFG,access_to_electricity,2000-01-01T00:00:00Z,4.4,under50_2000,"Afghanistan; Middle East, North Africa, Afghanistan & Pakistan"
+wb_electricity_access_annual,wb:AGO,access_to_electricity,2000-01-01T00:00:00Z,24.2,under50_2000,Angola; Sub-Saharan Africa
+wb_electricity_access_annual,wb:BDI,access_to_electricity,2000-01-01T00:00:00Z,2.5,under50_2000,Burundi; Sub-Saharan Africa
+wb_electricity_access_annual,wb:BEN,access_to_electricity,2000-01-01T00:00:00Z,21.5,under50_2000,Benin; Sub-Saharan Africa
+wb_electricity_access_annual,wb:BFA,access_to_electricity,2000-01-01T00:00:00Z,9.1,under50_2000,Burkina Faso; Sub-Saharan Africa
+wb_electricity_access_annual,wb:BGD,access_to_electricity,2000-01-01T00:00:00Z,32.0,under50_2000,Bangladesh; South Asia
+wb_electricity_access_annual,wb:BTN,access_to_electricity,2000-01-01T00:00:00Z,31.1,under50_2000,Bhutan; South Asia
+wb_electricity_access_annual,wb:BWA,access_to_electricity,2000-01-01T00:00:00Z,26.5,under50_2000,Botswana; Sub-Saharan Africa
+wb_electricity_access_annual,wb:CAF,access_to_electricity,2000-01-01T00:00:00Z,6.0,under50_2000,Central African Republic; Sub-Saharan Africa
+wb_electricity_access_annual,wb:CIV,access_to_electricity,2000-01-01T00:00:00Z,48.7,under50_2000,Cote d'Ivoire; Sub-Saharan Africa
+wb_electricity_access_annual,wb:CMR,access_to_electricity,2000-01-01T00:00:00Z,41.0,under50_2000,Cameroon; Sub-Saharan Africa
+wb_electricity_access_annual,wb:COD,access_to_electricity,2000-01-01T00:00:00Z,6.7,under50_2000,"Congo, Dem. Rep.; Sub-Saharan Africa"
+wb_electricity_access_annual,wb:COG,access_to_electricity,2000-01-01T00:00:00Z,29.4,under50_2000,"Congo, Rep.; Sub-Saharan Africa"
+wb_electricity_access_annual,wb:COM,access_to_electricity,2000-01-01T00:00:00Z,39.8,under50_2000,Comoros; Sub-Saharan Africa
+wb_electricity_access_annual,wb:ERI,access_to_electricity,2000-01-01T00:00:00Z,29.3,under50_2000,Eritrea; Sub-Saharan Africa
+wb_electricity_access_annual,wb:ETH,access_to_electricity,2000-01-01T00:00:00Z,12.7,under50_2000,Ethiopia; Sub-Saharan Africa
+wb_electricity_access_annual,wb:FSM,access_to_electricity,2000-01-01T00:00:00Z,46.0,under50_2000,"Micronesia, Fed. Sts.; East Asia & Pacific"
+wb_electricity_access_annual,wb:GHA,access_to_electricity,2000-01-01T00:00:00Z,43.7,under50_2000,Ghana; Sub-Saharan Africa
+wb_electricity_access_annual,wb:GIN,access_to_electricity,2000-01-01T00:00:00Z,15.2,under50_2000,Guinea; Sub-Saharan Africa
+wb_electricity_access_annual,wb:GMB,access_to_electricity,2000-01-01T00:00:00Z,34.3,under50_2000,"Gambia, The; Sub-Saharan Africa"
+wb_electricity_access_annual,wb:HTI,access_to_electricity,2000-01-01T00:00:00Z,33.7,under50_2000,Haiti; Latin America & Caribbean
+wb_electricity_access_annual,wb:KEN,access_to_electricity,2000-01-01T00:00:00Z,15.2,under50_2000,Kenya; Sub-Saharan Africa
+wb_electricity_access_annual,wb:KHM,access_to_electricity,2000-01-01T00:00:00Z,16.6,under50_2000,Cambodia; East Asia & Pacific
+wb_electricity_access_annual,wb:LAO,access_to_electricity,2000-01-01T00:00:00Z,42.6,under50_2000,Lao PDR; East Asia & Pacific
+wb_electricity_access_annual,wb:LSO,access_to_electricity,2000-01-01T00:00:00Z,4.3,under50_2000,Lesotho; Sub-Saharan Africa
+wb_electricity_access_annual,wb:MDG,access_to_electricity,2000-01-01T00:00:00Z,12.6,under50_2000,Madagascar; Sub-Saharan Africa
+wb_electricity_access_annual,wb:MLI,access_to_electricity,2000-01-01T00:00:00Z,9.6,under50_2000,Mali; Sub-Saharan Africa
+wb_electricity_access_annual,wb:MMR,access_to_electricity,2000-01-01T00:00:00Z,41.9,under50_2000,Myanmar; East Asia & Pacific
+wb_electricity_access_annual,wb:MOZ,access_to_electricity,2000-01-01T00:00:00Z,6.1,under50_2000,Mozambique; Sub-Saharan Africa
+wb_electricity_access_annual,wb:MRT,access_to_electricity,2000-01-01T00:00:00Z,19.1,under50_2000,Mauritania; Sub-Saharan Africa
+wb_electricity_access_annual,wb:MWI,access_to_electricity,2000-01-01T00:00:00Z,4.8,under50_2000,Malawi; Sub-Saharan Africa
+wb_electricity_access_annual,wb:NAM,access_to_electricity,2000-01-01T00:00:00Z,36.5,under50_2000,Namibia; Sub-Saharan Africa
+wb_electricity_access_annual,wb:NER,access_to_electricity,2000-01-01T00:00:00Z,6.5,under50_2000,Niger; Sub-Saharan Africa
+wb_electricity_access_annual,wb:NGA,access_to_electricity,2000-01-01T00:00:00Z,43.2,under50_2000,Nigeria; Sub-Saharan Africa
+wb_electricity_access_annual,wb:NPL,access_to_electricity,2000-01-01T00:00:00Z,29.9,under50_2000,Nepal; South Asia
+wb_electricity_access_annual,wb:PNG,access_to_electricity,2000-01-01T00:00:00Z,12.4,under50_2000,Papua New Guinea; East Asia & Pacific
+wb_electricity_access_annual,wb:RWA,access_to_electricity,2000-01-01T00:00:00Z,6.2,under50_2000,Rwanda; Sub-Saharan Africa
+wb_electricity_access_annual,wb:SDN,access_to_electricity,2000-01-01T00:00:00Z,23.0,under50_2000,Sudan; Sub-Saharan Africa
+wb_electricity_access_annual,wb:SEN,access_to_electricity,2000-01-01T00:00:00Z,37.7,under50_2000,Senegal; Sub-Saharan Africa
+wb_electricity_access_annual,wb:SLB,access_to_electricity,2000-01-01T00:00:00Z,4.7,under50_2000,Solomon Islands; East Asia & Pacific
+wb_electricity_access_annual,wb:SLE,access_to_electricity,2000-01-01T00:00:00Z,7.7,under50_2000,Sierra Leone; Sub-Saharan Africa
+wb_electricity_access_annual,wb:SOM,access_to_electricity,2000-01-01T00:00:00Z,2.1,under50_2000,"Somalia, Fed. Rep.; Sub-Saharan Africa"
+wb_electricity_access_annual,wb:SWZ,access_to_electricity,2000-01-01T00:00:00Z,20.4,under50_2000,Eswatini; Sub-Saharan Africa
+wb_electricity_access_annual,wb:TCD,access_to_electricity,2000-01-01T00:00:00Z,3.1,under50_2000,Chad; Sub-Saharan Africa
+wb_electricity_access_annual,wb:TGO,access_to_electricity,2000-01-01T00:00:00Z,17.0,under50_2000,Togo; Sub-Saharan Africa
+wb_electricity_access_annual,wb:TLS,access_to_electricity,2000-01-01T00:00:00Z,17.8,under50_2000,Timor-Leste; East Asia & Pacific
+wb_electricity_access_annual,wb:TZA,access_to_electricity,2000-01-01T00:00:00Z,8.7,under50_2000,Tanzania; Sub-Saharan Africa
+wb_electricity_access_annual,wb:UGA,access_to_electricity,2000-01-01T00:00:00Z,7.4,under50_2000,Uganda; Sub-Saharan Africa
+wb_electricity_access_annual,wb:VUT,access_to_electricity,2000-01-01T00:00:00Z,22.2,under50_2000,Vanuatu; East Asia & Pacific
+wb_electricity_access_annual,wb:YEM,access_to_electricity,2000-01-01T00:00:00Z,49.2,under50_2000,"Yemen, Rep.; Middle East, North Africa, Afghanistan & Pakistan"
+wb_electricity_access_annual,wb:ZMB,access_to_electricity,2000-01-01T00:00:00Z,16.7,under50_2000,Zambia; Sub-Saharan Africa
+wb_electricity_access_annual,wb:ZWE,access_to_electricity,2000-01-01T00:00:00Z,33.7,under50_2000,Zimbabwe; Sub-Saharan Africa

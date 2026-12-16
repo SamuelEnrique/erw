@@ -1,0 +1,1037 @@
+# Chain 920, q360: How much of the energy America's city buses use is electricity?
+# Built by docs/state/c920/answers/build_t.py, 2026-12-16T04:18:43Z
+# Careful: FTA, National Transit Database, report year 2025: fuel and energy each agency's buses (mode MB) used: diesel, biodiesel and gasoline in gallons, CNG in gallon equivalents, battery electricity in MWh. Refused in part: no table of the warehouse holds the energy in a gallon of diesel, so the electricity's share of all the energy is not computed here; the gallons and MWh are given apart. Full reporters only, mostly the larger agencies.
+# ntd_transit_energy_annual: Retrieved: 20261024T023828Z (UTC) by warehouse/connectors/ntd_transit_energy.py; the file retrieved 2026-10-24T01:54:08Z
+# ntd_transit_energy_annual: Source: fta:ntd_fuel_energy Federal Transit Administration, 2022 - 2025 NTD Annual Data - Fuel and Energy (DOT DataHub 8ehq-7his), https://data.transportation.gov/d/8ehq-7his
+# ntd_transit_energy_annual: File holds 10161 rows, one snapshot; the previous file held 10161 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ntd_transit_energy_annual,ntd_mode:00001:MB:DO,diesel,2025-01-01T00:00:00Z,9019070.0,diesel,"King County, dba: King County Metro"
+ntd_transit_energy_annual,ntd_mode:00001:MB:PT,diesel,2025-01-01T00:00:00Z,52964.0,diesel,"King County, dba: King County Metro"
+ntd_transit_energy_annual,ntd_mode:00002:MB:DO,diesel,2025-01-01T00:00:00Z,1176229.0,diesel,Spokane Transit Authority
+ntd_transit_energy_annual,ntd_mode:00003:MB:DO,diesel,2025-01-01T00:00:00Z,64374.0,diesel,"Pierce County Transportation Benefit Area Authority, dba: Pierce Transit"
+ntd_transit_energy_annual,ntd_mode:00005:MB:DO,diesel,2025-01-01T00:00:00Z,210424.0,diesel,"City of Everett, dba: Everett Transit"
+ntd_transit_energy_annual,ntd_mode:00006:MB:DO,diesel,2025-01-01T00:00:00Z,154287.0,diesel,"City of Yakima, dba: Yakima Transit"
+ntd_transit_energy_annual,ntd_mode:00007:MB:DO,diesel,2025-01-01T00:00:00Z,417571.0,diesel,Lane Transit District
+ntd_transit_energy_annual,ntd_mode:00007:MB:PT,diesel,2025-01-01T00:00:00Z,9776.0,diesel,Lane Transit District
+ntd_transit_energy_annual,ntd_mode:00012:MB:DO,diesel,2025-01-01T00:00:00Z,496105.0,diesel,Municipality of Anchorage
+ntd_transit_energy_annual,ntd_mode:00016:MB:DO,diesel,2025-01-01T00:00:00Z,0.0,diesel,"City of Longview, dba: RiverCities Transit"
+ntd_transit_energy_annual,ntd_mode:00018:MB:DO,diesel,2025-01-01T00:00:00Z,740387.0,diesel,Ben Franklin Transit
+ntd_transit_energy_annual,ntd_mode:00019:MB:DO,diesel,2025-01-01T00:00:00Z,731419.0,diesel,Intercity Transit
+ntd_transit_energy_annual,ntd_mode:00020:MB:DO,diesel,2025-01-01T00:00:00Z,0.0,diesel,"Kitsap County Public Transportation Benefit Area Authority, dba: Kitsap Transit"
+ntd_transit_energy_annual,ntd_mode:00021:MB:DO,diesel,2025-01-01T00:00:00Z,418167.0,diesel,Whatcom Transportation Authority
+ntd_transit_energy_annual,ntd_mode:00024:MB:DO,diesel,2025-01-01T00:00:00Z,898849.0,diesel,"Clark County Public Transportation Benefit Area Authority, dba: C-TRAN"
+ntd_transit_energy_annual,ntd_mode:00025:MB:DO,diesel,2025-01-01T00:00:00Z,239922.0,diesel,"Salem Area Mass Transit District, dba: Salem-Keizer Transit or Cherriots"
+ntd_transit_energy_annual,ntd_mode:00034:MB:DO,diesel,2025-01-01T00:00:00Z,47127.0,diesel,Rogue Valley Transportation District
+ntd_transit_energy_annual,ntd_mode:00040:MB:PT,diesel,2025-01-01T00:00:00Z,605095.0,diesel,"Central Puget Sound Regional Transit Authority, dba: Sound Transit"
+ntd_transit_energy_annual,ntd_mode:00043:MB:DO,diesel,2025-01-01T00:00:00Z,174976.0,diesel,"Chelan Douglas PTBA, dba: Link Transit"
+ntd_transit_energy_annual,ntd_mode:00044:MB:DO,diesel,2025-01-01T00:00:00Z,210270.0,diesel,Skagit Transit
+ntd_transit_energy_annual,ntd_mode:00046:MB:DO,diesel,2025-01-01T00:00:00Z,29346.0,diesel,"City of Wilsonville, dba: South Metro Area Regional Transit"
+ntd_transit_energy_annual,ntd_mode:10001:MB:DO,diesel,2025-01-01T00:00:00Z,1881949.0,diesel,"Rhode Island Public Transit Authority, dba: RIPTA"
+ntd_transit_energy_annual,ntd_mode:10003:MB:DO,diesel,2025-01-01T00:00:00Z,3746096.0,diesel,Massachusetts Bay Transportation Authority
+ntd_transit_energy_annual,ntd_mode:10003:MB:PT,diesel,2025-01-01T00:00:00Z,127935.0,diesel,Massachusetts Bay Transportation Authority
+ntd_transit_energy_annual,ntd_mode:10004:MB:PT,diesel,2025-01-01T00:00:00Z,350072.0,diesel,Brockton Area Transit Authority
+ntd_transit_energy_annual,ntd_mode:10005:MB:PT,diesel,2025-01-01T00:00:00Z,235243.0,diesel,"Lowell Regional Transit Authority, dba: LRTA"
+ntd_transit_energy_annual,ntd_mode:10006:MB:PT,diesel,2025-01-01T00:00:00Z,371245.0,diesel,Southeastern Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10007:MB:PT,diesel,2025-01-01T00:00:00Z,72890.0,diesel,Berkshire Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10008:MB:PT,diesel,2025-01-01T00:00:00Z,986392.0,diesel,Pioneer Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:10013:MB:PT,diesel,2025-01-01T00:00:00Z,414922.0,diesel,"Merrimack Valley Regional Transit Authority, dba: Merrimack Valley Transit"
+ntd_transit_energy_annual,ntd_mode:10014:MB:DO,diesel,2025-01-01T00:00:00Z,387746.0,diesel,Worcester Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10016:MB:DO,diesel,2025-01-01T00:00:00Z,300144.0,diesel,"Greater Portland Transit District, dba: METRO"
+ntd_transit_energy_annual,ntd_mode:10040:MB:DO,diesel,2025-01-01T00:00:00Z,250749.0,diesel,Southeast Area Transit District
+ntd_transit_energy_annual,ntd_mode:10045:MB:PT,diesel,2025-01-01T00:00:00Z,50528.0,diesel,"Connecticut Department of Transportation - CTTransit New Britain -Dattco., dba: DATTCO"
+ntd_transit_energy_annual,ntd_mode:10048:MB:DO,diesel,2025-01-01T00:00:00Z,1999741.0,diesel,"Connecticut Department of Transportation - CTTRANSIT - Hartford Division, dba: CTTransit"
+ntd_transit_energy_annual,ntd_mode:10050:MB:DO,diesel,2025-01-01T00:00:00Z,496206.0,diesel,Greater Bridgeport Transit Authority
+ntd_transit_energy_annual,ntd_mode:10051:MB:DO,diesel,2025-01-01T00:00:00Z,111884.0,diesel,"Housatonic Area Regional Transit, dba: HARTransit"
+ntd_transit_energy_annual,ntd_mode:10053:MB:PT,diesel,2025-01-01T00:00:00Z,43154.0,diesel,"Cape Ann Transportation Authority, dba: CATA"
+ntd_transit_energy_annual,ntd_mode:10055:MB:DO,diesel,2025-01-01T00:00:00Z,1133481.0,diesel,"Connecticut Department of Transportation - CTTRANSIT New Haven Division, dba: CTTransit"
+ntd_transit_energy_annual,ntd_mode:10056:MB:DO,diesel,2025-01-01T00:00:00Z,333869.0,diesel,"Connecticut Department of Transportation - CTTRANSIT Stamford Division, dba: CTTransit"
+ntd_transit_energy_annual,ntd_mode:10057:MB:DO,diesel,2025-01-01T00:00:00Z,186679.0,diesel,Norwalk Transit District
+ntd_transit_energy_annual,ntd_mode:10061:MB:PT,diesel,2025-01-01T00:00:00Z,77533.0,diesel,Montachusett Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10064:MB:PT,diesel,2025-01-01T00:00:00Z,127639.0,diesel,Greater Attleboro-Taunton Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10066:MB:DO,diesel,2025-01-01T00:00:00Z,213908.0,diesel,Green Mountain Transit Authority
+ntd_transit_energy_annual,ntd_mode:10086:MB:DO,diesel,2025-01-01T00:00:00Z,37733.0,diesel,Cooperative Alliance for Seacoast Transportation
+ntd_transit_energy_annual,ntd_mode:10105:MB:PT,diesel,2025-01-01T00:00:00Z,174970.0,diesel,Cape Cod Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10107:MB:DO,diesel,2025-01-01T00:00:00Z,58096.0,diesel,Milford Transit District
+ntd_transit_energy_annual,ntd_mode:10128:MB:DO,diesel,2025-01-01T00:00:00Z,339005.0,diesel,"Connecticut Department of Transportation- CTTransit Waterbury- NET, dba: CTTransit"
+ntd_transit_energy_annual,ntd_mode:10130:MB:PT,diesel,2025-01-01T00:00:00Z,326077.0,diesel,"Connecticut Department of Transportation -CTTRANSIT New Britain, dba: CTTRANSIT"
+ntd_transit_energy_annual,ntd_mode:10183:MB:DO,diesel,2025-01-01T00:00:00Z,20308.0,diesel,"Woods Hole, Martha's Vineyard and Nantucket Steamship Authority, dba: The Steamship Authority"
+ntd_transit_energy_annual,ntd_mode:20002:MB:DO,diesel,2025-01-01T00:00:00Z,2364971.0,diesel,Capital District Transportation Authority
+ntd_transit_energy_annual,ntd_mode:20003:MB:DO,diesel,2025-01-01T00:00:00Z,243631.0,diesel,"Broome County, dba: BC Transit"
+ntd_transit_energy_annual,ntd_mode:20004:MB:DO,diesel,2025-01-01T00:00:00Z,870548.0,diesel,"Niagara Frontier Transportation Authority, dba: NFTA - Metro Bus & Rail"
+ntd_transit_energy_annual,ntd_mode:20006:MB:DO,diesel,2025-01-01T00:00:00Z,52097.0,diesel,City of Long Beach
+ntd_transit_energy_annual,ntd_mode:20008:MB:DO,diesel,2025-01-01T00:00:00Z,25527367.0,diesel,MTA New York City Transit
+ntd_transit_energy_annual,ntd_mode:20010:MB:DO,diesel,2025-01-01T00:00:00Z,244213.0,diesel,"Dutchess County, dba: Dutchess County Public Transit"
+ntd_transit_energy_annual,ntd_mode:20018:MB:DO,diesel,2025-01-01T00:00:00Z,400956.0,diesel,"Central New York Regional Transportation Authority, dba: New York Regional Transportation Authority"
+ntd_transit_energy_annual,ntd_mode:20071:MB:DO,diesel,2025-01-01T00:00:00Z,7473.0,diesel,"Town of Huntington, dba: Huntington Area Rapid Transit"
+ntd_transit_energy_annual,ntd_mode:20072:MB:PT,diesel,2025-01-01T00:00:00Z,1272497.0,diesel,"Suffolk County, dba: Suffolk County Transit"
+ntd_transit_energy_annual,ntd_mode:20076:MB:PT,diesel,2025-01-01T00:00:00Z,1611295.0,diesel,"Westchester County, dba: Westchester County - Bee Line"
+ntd_transit_energy_annual,ntd_mode:20078:MB:PT,diesel,2025-01-01T00:00:00Z,52214.0,diesel,"Metro-North Commuter Railroad Company, dba: MTA Metro-North Railroad"
+ntd_transit_energy_annual,ntd_mode:20080:MB:DO,diesel,2025-01-01T00:00:00Z,21233174.0,diesel,New Jersey Transit Corporation
+ntd_transit_energy_annual,ntd_mode:20080:MB:PT,diesel,2025-01-01T00:00:00Z,1574029.0,diesel,New Jersey Transit Corporation
+ntd_transit_energy_annual,ntd_mode:20084:MB:PT,diesel,2025-01-01T00:00:00Z,532746.0,diesel,County of Rockland
+ntd_transit_energy_annual,ntd_mode:20113:MB:DO,diesel,2025-01-01T00:00:00Z,1083686.0,diesel,Regional Transit Service
+ntd_transit_energy_annual,ntd_mode:20145:MB:DO,diesel,2025-01-01T00:00:00Z,300009.0,diesel,Tompkins Consolidated Area Transit
+ntd_transit_energy_annual,ntd_mode:20175:MB:PT,diesel,2025-01-01T00:00:00Z,38746.0,diesel,Private Transportation Corporation
+ntd_transit_energy_annual,ntd_mode:20178:MB:DO,diesel,2025-01-01T00:00:00Z,69101.0,diesel,"Ulster County, dba: Ulster County Area Transit"
+ntd_transit_energy_annual,ntd_mode:20188:MB:DO,diesel,2025-01-01T00:00:00Z,9510273.0,diesel,MTA Bus Company
+ntd_transit_energy_annual,ntd_mode:20190:MB:DO,diesel,2025-01-01T00:00:00Z,136752.0,diesel,"Port Imperial Ferry Corporation, dba: NY Waterway"
+ntd_transit_energy_annual,ntd_mode:20199:MB:PT,diesel,2025-01-01T00:00:00Z,14575.0,diesel,County of Atlantic
+ntd_transit_energy_annual,ntd_mode:20209:MB:DO,diesel,2025-01-01T00:00:00Z,14893.0,diesel,"Somerset County, dba: Somerset County Transportation"
+ntd_transit_energy_annual,ntd_mode:22930:MB:PT,diesel,2025-01-01T00:00:00Z,14517.0,diesel,New York City Economic Development Corporation
+ntd_transit_energy_annual,ntd_mode:30001:MB:DO,diesel,2025-01-01T00:00:00Z,278228.0,diesel,Kanawha Valley Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30002:MB:DO,diesel,2025-01-01T00:00:00Z,169147.0,diesel,The Tri-State Transit Authority
+ntd_transit_energy_annual,ntd_mode:30006:MB:DO,diesel,2025-01-01T00:00:00Z,40630.0,diesel,Greater Richmond Transit Company
+ntd_transit_energy_annual,ntd_mode:30007:MB:DO,diesel,2025-01-01T00:00:00Z,312133.0,diesel,"Greater Roanoke Transit Company, dba: Valley Metro"
+ntd_transit_energy_annual,ntd_mode:30008:MB:DO,diesel,2025-01-01T00:00:00Z,153112.0,diesel,Greater Lynchburg Transit Company
+ntd_transit_energy_annual,ntd_mode:30010:MB:DO,diesel,2025-01-01T00:00:00Z,125347.0,diesel,Lehigh and Northampton Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30011:MB:DO,diesel,2025-01-01T00:00:00Z,2812.0,diesel,"Altoona Metro Transit, dba: AMTRAN"
+ntd_transit_energy_annual,ntd_mode:30012:MB:DO,diesel,2025-01-01T00:00:00Z,42361.0,diesel,"Cambria County Transit Authority, dba: CamTran"
+ntd_transit_energy_annual,ntd_mode:30013:MB:DO,diesel,2025-01-01T00:00:00Z,71775.0,diesel,"Erie Metropolitan Transit Authority, dba: the e"
+ntd_transit_energy_annual,ntd_mode:30015:MB:DO,diesel,2025-01-01T00:00:00Z,7687.0,diesel,Luzerne County Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30019:MB:DO,diesel,2025-01-01T00:00:00Z,9592503.0,diesel,Southeastern Pennsylvania Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30019:MB:PT,diesel,2025-01-01T00:00:00Z,23438.0,diesel,Southeastern Pennsylvania Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30022:MB:DO,diesel,2025-01-01T00:00:00Z,5668285.0,diesel,Pittsburgh Regional Transit
+ntd_transit_energy_annual,ntd_mode:30023:MB:DO,diesel,2025-01-01T00:00:00Z,35703.0,diesel,Beaver County Transit Authority
+ntd_transit_energy_annual,ntd_mode:30025:MB:DO,diesel,2025-01-01T00:00:00Z,89903.0,diesel,County of Lackawanna Transit System
+ntd_transit_energy_annual,ntd_mode:30030:MB:DO,diesel,2025-01-01T00:00:00Z,8178289.0,diesel,"Washington Metropolitan Area Transit Authority, dba: Washington Metro"
+ntd_transit_energy_annual,ntd_mode:30034:MB:DO,diesel,2025-01-01T00:00:00Z,6799563.0,diesel,"Maryland Transit Administration, dba: MTA"
+ntd_transit_energy_annual,ntd_mode:30035:MB:DO,diesel,2025-01-01T00:00:00Z,103221.0,diesel,Ohio Valley Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30044:MB:DO,diesel,2025-01-01T00:00:00Z,78559.0,diesel,Westmoreland County Transit Authority
+ntd_transit_energy_annual,ntd_mode:30051:MB:DO,diesel,2025-01-01T00:00:00Z,2436107.0,diesel,"Montgomery County, Maryland, dba: Ride On"
+ntd_transit_energy_annual,ntd_mode:30058:MB:DO,diesel,2025-01-01T00:00:00Z,88950.0,diesel,"City of Fairfax, dba: CUE Bus"
+ntd_transit_energy_annual,ntd_mode:30068:MB:PT,diesel,2025-01-01T00:00:00Z,2613396.0,diesel,"Fairfax County, VA, dba: Fairfax Connector Bus System"
+ntd_transit_energy_annual,ntd_mode:30070:MB:PT,diesel,2025-01-01T00:00:00Z,346861.0,diesel,"Potomac and Rappahannock Transportation Commission, dba: OmniRide"
+ntd_transit_energy_annual,ntd_mode:30071:MB:DO,diesel,2025-01-01T00:00:00Z,689814.0,diesel,"City of Alexandria, dba: DASH"
+ntd_transit_energy_annual,ntd_mode:30072:MB:DO,diesel,2025-01-01T00:00:00Z,113893.0,diesel,"Frederick County, Maryland, dba: TransIt Services of Frederick"
+ntd_transit_energy_annual,ntd_mode:30075:MB:DO,diesel,2025-01-01T00:00:00Z,1653177.0,diesel,Delaware Transit Corporation
+ntd_transit_energy_annual,ntd_mode:30075:MB:PT,diesel,2025-01-01T00:00:00Z,226125.0,diesel,Delaware Transit Corporation
+ntd_transit_energy_annual,ntd_mode:30076:MB:DO,diesel,2025-01-01T00:00:00Z,149223.0,diesel,Williamsburg Area Transit Authority
+ntd_transit_energy_annual,ntd_mode:30077:MB:PT,diesel,2025-01-01T00:00:00Z,61488.0,diesel,"Borough of Pottstown, dba: Pottstown Area Rapid Transit"
+ntd_transit_energy_annual,ntd_mode:30081:MB:PT,diesel,2025-01-01T00:00:00Z,204129.0,diesel,"Loudoun County, dba: Loudoun County Transit"
+ntd_transit_energy_annual,ntd_mode:30083:MB:DO,diesel,2025-01-01T00:00:00Z,2115547.0,diesel,"Transportation District Commission of Hampton Roads, dba: Hampton Roads Transit"
+ntd_transit_energy_annual,ntd_mode:30085:MB:PT,diesel,2025-01-01T00:00:00Z,858100.0,diesel,"Prince George's County, Maryland, dba: Prince George's County Transit/TheBus"
+ntd_transit_energy_annual,ntd_mode:30087:MB:DO,diesel,2025-01-01T00:00:00Z,4705.0,diesel,"County of Fayette, dba: Fayette Area Coordinated Transportation"
+ntd_transit_energy_annual,ntd_mode:30091:MB:DO,diesel,2025-01-01T00:00:00Z,271802.0,diesel,"Town of Blacksburg, dba: Blacksburg Transit"
+ntd_transit_energy_annual,ntd_mode:30094:MB:DO,diesel,2025-01-01T00:00:00Z,150782.0,diesel,City of Harrisonburg
+ntd_transit_energy_annual,ntd_mode:30111:MB:PT,diesel,2025-01-01T00:00:00Z,66941.0,diesel,"Washington County Transportation Authority, dba: Freedom Transit"
+ntd_transit_energy_annual,ntd_mode:30112:MB:PT,diesel,2025-01-01T00:00:00Z,35015.0,diesel,"District Department of Transportation, dba: DC Circulator, DC Streetcar"
+ntd_transit_energy_annual,ntd_mode:30201:MB:PT,diesel,2025-01-01T00:00:00Z,190769.0,diesel,"City of Baltimore, dba: Charm City Circulator"
+ntd_transit_energy_annual,ntd_mode:30205:MB:DO,diesel,2025-01-01T00:00:00Z,223621.0,diesel,"Transit Management of Central Maryland, Inc., dba: Regional Transportation Agency of Central Maryland"
+ntd_transit_energy_annual,ntd_mode:30206:MB:DO,diesel,2025-01-01T00:00:00Z,8111.0,diesel,"Susquehanna Regional Transportation Authority, dba: rabbittransit"
+ntd_transit_energy_annual,ntd_mode:30206:MB:PT,diesel,2025-01-01T00:00:00Z,400523.0,diesel,"Susquehanna Regional Transportation Authority, dba: rabbittransit"
+ntd_transit_energy_annual,ntd_mode:30207:MB:DO,diesel,2025-01-01T00:00:00Z,17904.0,diesel,"RIVER VALLEY TRANSIT AUTHORITY, dba: River Valley Transit"
+ntd_transit_energy_annual,ntd_mode:40001:MB:DO,diesel,2025-01-01T00:00:00Z,319929.0,diesel,Chattanooga Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40002:MB:DO,diesel,2025-01-01T00:00:00Z,498252.0,diesel,"City of Knoxville, dba: Knoxville Area Transit"
+ntd_transit_energy_annual,ntd_mode:40003:MB:DO,diesel,2025-01-01T00:00:00Z,925868.0,diesel,"City of Memphis, dba: Memphis Area Transit Authority"
+ntd_transit_energy_annual,ntd_mode:40004:MB:DO,diesel,2025-01-01T00:00:00Z,1654923.0,diesel,"Metropolitan Transit Authority, dba: WeGo Public Transit"
+ntd_transit_energy_annual,ntd_mode:40005:MB:PT,diesel,2025-01-01T00:00:00Z,231586.0,diesel,"City of Asheville, dba: ART (Asheville Rides Transit)"
+ntd_transit_energy_annual,ntd_mode:40006:MB:PT,diesel,2025-01-01T00:00:00Z,2606.0,diesel,"Cape Fear Public Transportation Authority, dba: Wave Transit"
+ntd_transit_energy_annual,ntd_mode:40008:MB:PT,diesel,2025-01-01T00:00:00Z,1829282.0,diesel,City of Charlotte North Carolina
+ntd_transit_energy_annual,ntd_mode:40009:MB:DO,diesel,2025-01-01T00:00:00Z,257545.0,diesel,"City of Fayetteville, dba: Fayetteville Area System of Transit"
+ntd_transit_energy_annual,ntd_mode:40012:MB:DO,diesel,2025-01-01T00:00:00Z,34495.0,diesel,"City of Winston Salem, dba: Winston-Salem Transit Authority"
+ntd_transit_energy_annual,ntd_mode:40012:MB:PT,diesel,2025-01-01T00:00:00Z,376771.0,diesel,"City of Winston Salem, dba: Winston-Salem Transit Authority"
+ntd_transit_energy_annual,ntd_mode:40014:MB:DO,diesel,2025-01-01T00:00:00Z,66619.0,diesel,"Ms Coast Transportation Authority, dba: COAST TRANSIT AUTHORITY"
+ntd_transit_energy_annual,ntd_mode:40015:MB:PT,diesel,2025-01-01T00:00:00Z,117325.0,diesel,"City of Jackson, MS"
+ntd_transit_energy_annual,ntd_mode:40017:MB:DO,diesel,2025-01-01T00:00:00Z,221208.0,diesel,"Lexington Transit Authority, dba: Lextran"
+ntd_transit_energy_annual,ntd_mode:40018:MB:DO,diesel,2025-01-01T00:00:00Z,1159995.0,diesel,Transit Authority of River City
+ntd_transit_energy_annual,ntd_mode:40019:MB:DO,diesel,2025-01-01T00:00:00Z,666584.0,diesel,Transit Authority of Northern Kentucky
+ntd_transit_energy_annual,ntd_mode:40022:MB:DO,diesel,2025-01-01T00:00:00Z,1481486.0,diesel,Metropolitan Atlanta Rapid Transit Authority
+ntd_transit_energy_annual,ntd_mode:40023:MB:PT,diesel,2025-01-01T00:00:00Z,122396.0,diesel,"Augusta Richmond County Transit Department, dba: Augusta Transit"
+ntd_transit_energy_annual,ntd_mode:40026:MB:DO,diesel,2025-01-01T00:00:00Z,278289.0,diesel,"Manatee County Board of County Commissioners, dba: Manatee County Area Transit"
+ntd_transit_energy_annual,ntd_mode:40027:MB:DO,diesel,2025-01-01T00:00:00Z,1252924.0,diesel,Pinellas Suncoast Transit Authority
+ntd_transit_energy_annual,ntd_mode:40027:MB:PT,diesel,2025-01-01T00:00:00Z,44593.0,diesel,Pinellas Suncoast Transit Authority
+ntd_transit_energy_annual,ntd_mode:40028:MB:DO,diesel,2025-01-01T00:00:00Z,549560.0,diesel,"Lee County, dba: LeeTran"
+ntd_transit_energy_annual,ntd_mode:40029:MB:DO,diesel,2025-01-01T00:00:00Z,4334772.0,diesel,"Broward County Board of County Commissioners, dba: Broward County Transit Division"
+ntd_transit_energy_annual,ntd_mode:40030:MB:DO,diesel,2025-01-01T00:00:00Z,618138.0,diesel,"City of Gainesville, FL, dba: Regional Transit System"
+ntd_transit_energy_annual,ntd_mode:40031:MB:DO,diesel,2025-01-01T00:00:00Z,217909.0,diesel,"Lakeland Area Mass Transit District, dba: Citrus Connection"
+ntd_transit_energy_annual,ntd_mode:40032:MB:DO,diesel,2025-01-01T00:00:00Z,452008.0,diesel,"County of Volusia, dba: VOTRAN"
+ntd_transit_energy_annual,ntd_mode:40032:MB:PT,diesel,2025-01-01T00:00:00Z,86167.0,diesel,"County of Volusia, dba: VOTRAN"
+ntd_transit_energy_annual,ntd_mode:40034:MB:DO,diesel,2025-01-01T00:00:00Z,663894.0,diesel,County of Miami-Dade
+ntd_transit_energy_annual,ntd_mode:40034:MB:PT,diesel,2025-01-01T00:00:00Z,282155.0,diesel,County of Miami-Dade
+ntd_transit_energy_annual,ntd_mode:40035:MB:DO,diesel,2025-01-01T00:00:00Z,786713.0,diesel,Central Florida Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40036:MB:DO,diesel,2025-01-01T00:00:00Z,324204.0,diesel,City of Tallahassee
+ntd_transit_energy_annual,ntd_mode:40037:MB:DO,diesel,2025-01-01T00:00:00Z,1963066.0,diesel,"Board of County Commissioners, Palm Beach County, dba: Palm Tran, Inc."
+ntd_transit_energy_annual,ntd_mode:40038:MB:DO,diesel,2025-01-01T00:00:00Z,235978.0,diesel,"Escambia County Board of County Commissioners, FL, dba: Escambia County Area Transit"
+ntd_transit_energy_annual,ntd_mode:40040:MB:DO,diesel,2025-01-01T00:00:00Z,522464.0,diesel,Jacksonville Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40040:MB:PT,diesel,2025-01-01T00:00:00Z,3706.0,diesel,Jacksonville Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40041:MB:DO,diesel,2025-01-01T00:00:00Z,425694.0,diesel,Hillsborough Area Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:40043:MB:DO,diesel,2025-01-01T00:00:00Z,226882.0,diesel,"City of Mobile, dba: THE WAVE TRANSIT SYSTEM"
+ntd_transit_energy_annual,ntd_mode:40044:MB:DO,diesel,2025-01-01T00:00:00Z,58894.0,diesel,"City of Montgomery, dba: The M Transit"
+ntd_transit_energy_annual,ntd_mode:40046:MB:DO,diesel,2025-01-01T00:00:00Z,444885.0,diesel,"Sarasota County, dba: Breeze Transit"
+ntd_transit_energy_annual,ntd_mode:40047:MB:DO,diesel,2025-01-01T00:00:00Z,192935.0,diesel,"Athens-Clarke County Unified Government, dba: Athens-Clarke County Transit Department"
+ntd_transit_energy_annual,ntd_mode:40051:MB:DO,diesel,2025-01-01T00:00:00Z,407612.0,diesel,"Town of Chapel Hill, dba: Chapel Hill Transit"
+ntd_transit_energy_annual,ntd_mode:40053:MB:DO,diesel,2025-01-01T00:00:00Z,153962.0,diesel,"Greenville Transit Authority, dba: Greenlink"
+ntd_transit_energy_annual,ntd_mode:40056:MB:DO,diesel,2025-01-01T00:00:00Z,63524.0,diesel,Pee Dee Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40057:MB:DO,diesel,2025-01-01T00:00:00Z,79076.0,diesel,Jackson Transit Authority
+ntd_transit_energy_annual,ntd_mode:40058:MB:DO,diesel,2025-01-01T00:00:00Z,35368.0,diesel,City of Rome
+ntd_transit_energy_annual,ntd_mode:40063:MB:DO,diesel,2025-01-01T00:00:00Z,383310.0,diesel,"Brevard Board of County Commissioners, dba: Space Coast Area Transit"
+ntd_transit_energy_annual,ntd_mode:40071:MB:DO,diesel,2025-01-01T00:00:00Z,160423.0,diesel,"City of Huntsville, Alabama, dba: Huntsville Transit"
+ntd_transit_energy_annual,ntd_mode:40074:MB:DO,diesel,2025-01-01T00:00:00Z,303699.0,diesel,"Pasco County Board of County Commissioners, dba: GoPasco"
+ntd_transit_energy_annual,ntd_mode:40077:MB:PT,diesel,2025-01-01T00:00:00Z,38906.0,diesel,"South Florida Regional Transportation Authority, dba: Tri-Rail"
+ntd_transit_energy_annual,ntd_mode:40078:MB:PT,diesel,2025-01-01T00:00:00Z,585167.0,diesel,"Cobb County, dba: CobbLinc"
+ntd_transit_energy_annual,ntd_mode:40086:MB:DO,diesel,2025-01-01T00:00:00Z,920951.0,diesel,Metropolitan Bus Authority
+ntd_transit_energy_annual,ntd_mode:40087:MB:PT,diesel,2025-01-01T00:00:00Z,604810.0,diesel,"City of Durham, dba: GoDurham"
+ntd_transit_energy_annual,ntd_mode:40093:MB:PT,diesel,2025-01-01T00:00:00Z,486520.0,diesel,"City of Greensboro, dba: Greensboro Transit Agency"
+ntd_transit_energy_annual,ntd_mode:40094:MB:PT,diesel,2025-01-01T00:00:00Z,309178.0,diesel,"Alternativa de Transporte Integrado, dba: Autoridad de Transporte Integrado"
+ntd_transit_energy_annual,ntd_mode:40100:MB:DO,diesel,2025-01-01T00:00:00Z,943.0,diesel,"Santee Wateree Regional Transportation Authority, dba: Santee Wateree RTA"
+ntd_transit_energy_annual,ntd_mode:40102:MB:DO,diesel,2025-01-01T00:00:00Z,157697.0,diesel,"Waccamaw Regional Transportation Authority, dba: Coast RTA"
+ntd_transit_energy_annual,ntd_mode:40104:MB:PT,diesel,2025-01-01T00:00:00Z,149970.0,diesel,"Indian River County, dba: GoLine"
+ntd_transit_energy_annual,ntd_mode:40108:MB:DO,diesel,2025-01-01T00:00:00Z,504233.0,diesel,"Research Triangle Regional Public Transportation Authority, dba: GoTriangle"
+ntd_transit_energy_annual,ntd_mode:40108:MB:PT,diesel,2025-01-01T00:00:00Z,1108461.0,diesel,"Research Triangle Regional Public Transportation Authority, dba: GoTriangle"
+ntd_transit_energy_annual,ntd_mode:40110:MB:PT,diesel,2025-01-01T00:00:00Z,395294.0,diesel,Charleston Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40138:MB:PT,diesel,2025-01-01T00:00:00Z,470065.0,diesel,"Gwinnett County Board of Commissioners, dba: Ride Gwinnett"
+ntd_transit_energy_annual,ntd_mode:40140:MB:PT,diesel,2025-01-01T00:00:00Z,236949.0,diesel,"Collier County, dba: Collier Area Transit"
+ntd_transit_energy_annual,ntd_mode:40141:MB:PT,diesel,2025-01-01T00:00:00Z,445810.0,diesel,"Central Midlands Regional Transportation Authority, dba: The COMET"
+ntd_transit_energy_annual,ntd_mode:40147:MB:PT,diesel,2025-01-01T00:00:00Z,172593.0,diesel,North Carolina State University
+ntd_transit_energy_annual,ntd_mode:40158:MB:PT,diesel,2025-01-01T00:00:00Z,133120.0,diesel,"Lake County Board of County Commissioners, dba: LakeXpress"
+ntd_transit_energy_annual,ntd_mode:40172:MB:DO,diesel,2025-01-01T00:00:00Z,40035.0,diesel,"Western Piedmont Regional Transit Authority, dba: Greenway Public Transportation"
+ntd_transit_energy_annual,ntd_mode:40180:MB:DO,diesel,2025-01-01T00:00:00Z,154807.0,diesel,"University of Georgia, dba: Transportation and Parking Services"
+ntd_transit_energy_annual,ntd_mode:40185:MB:PT,diesel,2025-01-01T00:00:00Z,97786.0,diesel,"Bay County Transportation Planning Organization, dba: Bayway"
+ntd_transit_energy_annual,ntd_mode:40192:MB:PT,diesel,2025-01-01T00:00:00Z,81416.0,diesel,Martin County
+ntd_transit_energy_annual,ntd_mode:40252:MB:PT,diesel,2025-01-01T00:00:00Z,40703.0,diesel,"City Of Burlington, dba: Link Transit"
+ntd_transit_energy_annual,ntd_mode:41199:MB:PT,diesel,2025-01-01T00:00:00Z,104401.0,diesel,"Board of County Commissioners of St. Lucie County, dba: Area Regional Transit"
+ntd_transit_energy_annual,ntd_mode:50001:MB:DO,diesel,2025-01-01T00:00:00Z,121965.0,diesel,"City of Appleton, dba: Valley Transit"
+ntd_transit_energy_annual,ntd_mode:50001:MB:PT,diesel,2025-01-01T00:00:00Z,798.0,diesel,"City of Appleton, dba: Valley Transit"
+ntd_transit_energy_annual,ntd_mode:50002:MB:DO,diesel,2025-01-01T00:00:00Z,113297.0,diesel,"City of Green Bay, dba: Green Bay Metro"
+ntd_transit_energy_annual,ntd_mode:50003:MB:DO,diesel,2025-01-01T00:00:00Z,176806.0,diesel,"City of Kenosha, dba: Kenosha Area Transit"
+ntd_transit_energy_annual,ntd_mode:50004:MB:DO,diesel,2025-01-01T00:00:00Z,152167.0,diesel,"City of La Crosse, dba: City Of La Crosse MTU"
+ntd_transit_energy_annual,ntd_mode:50005:MB:DO,diesel,2025-01-01T00:00:00Z,851828.0,diesel,City of Madison
+ntd_transit_energy_annual,ntd_mode:50006:MB:DO,diesel,2025-01-01T00:00:00Z,221440.0,diesel,"City of Racine, Wisconsin, dba: RYDE Racine"
+ntd_transit_energy_annual,ntd_mode:50008:MB:PT,diesel,2025-01-01T00:00:00Z,3111393.0,diesel,"Milwaukee County, dba: Milwaukee County Transit System"
+ntd_transit_energy_annual,ntd_mode:50010:MB:DO,diesel,2025-01-01T00:00:00Z,1078.0,diesel,METRO Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50011:MB:DO,diesel,2025-01-01T00:00:00Z,1315.0,diesel,Stark Area Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50012:MB:DO,diesel,2025-01-01T00:00:00Z,2904057.0,diesel,"Southwest Ohio Regional Transit Authority, dba: Metro / Access"
+ntd_transit_energy_annual,ntd_mode:50015:MB:DO,diesel,2025-01-01T00:00:00Z,635139.0,diesel,The Greater Cleveland Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50016:MB:DO,diesel,2025-01-01T00:00:00Z,14019.0,diesel,Central Ohio Transit Authority
+ntd_transit_energy_annual,ntd_mode:50017:MB:DO,diesel,2025-01-01T00:00:00Z,949999.0,diesel,Greater Dayton Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50021:MB:DO,diesel,2025-01-01T00:00:00Z,71983.0,diesel,Portage Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50022:MB:DO,diesel,2025-01-01T00:00:00Z,522825.0,diesel,Toledo Area Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50024:MB:DO,diesel,2025-01-01T00:00:00Z,311127.0,diesel,Western Reserve Transit Authority
+ntd_transit_energy_annual,ntd_mode:50025:MB:DO,diesel,2025-01-01T00:00:00Z,428351.0,diesel,"Duluth Transit Authority, dba: DTA"
+ntd_transit_energy_annual,ntd_mode:50028:MB:DO,diesel,2025-01-01T00:00:00Z,0.0,diesel,"St. Cloud Metropolitan Transit Commission, dba: Metro Bus"
+ntd_transit_energy_annual,ntd_mode:50029:MB:DO,diesel,2025-01-01T00:00:00Z,93784.0,diesel,"Bay Metropolitan Transit Authority, dba: Bay Metro"
+ntd_transit_energy_annual,ntd_mode:50031:MB:DO,diesel,2025-01-01T00:00:00Z,2170991.0,diesel,Suburban Mobility Authority for Regional Transportation
+ntd_transit_energy_annual,ntd_mode:50032:MB:DO,diesel,2025-01-01T00:00:00Z,3803.0,diesel,"Mass Transportation Authority, dba: MTA Flint"
+ntd_transit_energy_annual,ntd_mode:50033:MB:DO,diesel,2025-01-01T00:00:00Z,179731.0,diesel,"Interurban Transit Partnership, dba: The Rapid"
+ntd_transit_energy_annual,ntd_mode:50034:MB:DO,diesel,2025-01-01T00:00:00Z,75225.0,diesel,"City of Jackson Transportation Authority, dba: Jackson Area Transportation Authority"
+ntd_transit_energy_annual,ntd_mode:50035:MB:DO,diesel,2025-01-01T00:00:00Z,313357.0,diesel,"Central County Transportation Authority, dba: Metro Transit"
+ntd_transit_energy_annual,ntd_mode:50036:MB:DO,diesel,2025-01-01T00:00:00Z,801583.0,diesel,Capital Area Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50039:MB:DO,diesel,2025-01-01T00:00:00Z,132812.0,diesel,Saginaw Transit Authority Regional Service
+ntd_transit_energy_annual,ntd_mode:50040:MB:DO,diesel,2025-01-01T00:00:00Z,908798.0,diesel,Ann Arbor Area Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50043:MB:DO,diesel,2025-01-01T00:00:00Z,205251.0,diesel,City of Evansville
+ntd_transit_energy_annual,ntd_mode:50044:MB:DO,diesel,2025-01-01T00:00:00Z,247622.0,diesel,"Fort Wayne Public Transportation Corporation, dba: Citilink"
+ntd_transit_energy_annual,ntd_mode:50045:MB:DO,diesel,2025-01-01T00:00:00Z,102478.0,diesel,Gary Public Transportation Corporation
+ntd_transit_energy_annual,ntd_mode:50047:MB:DO,diesel,2025-01-01T00:00:00Z,256110.0,diesel,"Bloomington-Normal Public Transit System, dba: Connect Transit"
+ntd_transit_energy_annual,ntd_mode:50050:MB:DO,diesel,2025-01-01T00:00:00Z,1603417.0,diesel,"Indianapolis and Marion County Public Transportation, dba: IndyGo"
+ntd_transit_energy_annual,ntd_mode:50051:MB:DO,diesel,2025-01-01T00:00:00Z,34154.0,diesel,"Greater Lafayette Public Transportation Corporation, dba: CityBus"
+ntd_transit_energy_annual,ntd_mode:50053:MB:DO,diesel,2025-01-01T00:00:00Z,51110.0,diesel,"City of Terre Haute, dba: Terre Haute Transit Utility"
+ntd_transit_energy_annual,ntd_mode:50056:MB:DO,diesel,2025-01-01T00:00:00Z,518265.0,diesel,"Greater Peoria Mass Transit District, dba: CityLink"
+ntd_transit_energy_annual,ntd_mode:50058:MB:DO,diesel,2025-01-01T00:00:00Z,249256.0,diesel,Rockford Mass Transit District
+ntd_transit_energy_annual,ntd_mode:50066:MB:DO,diesel,2025-01-01T00:00:00Z,16194957.0,diesel,Chicago Transit Authority
+ntd_transit_energy_annual,ntd_mode:50092:MB:PT,diesel,2025-01-01T00:00:00Z,316082.0,diesel,"City of Rochester, Minnesota, dba: Rochester Public Transit"
+ntd_transit_energy_annual,ntd_mode:50096:MB:DO,diesel,2025-01-01T00:00:00Z,129979.0,diesel,"City of Waukesha, dba: Waukesha Metro Transit"
+ntd_transit_energy_annual,ntd_mode:50099:MB:DO,diesel,2025-01-01T00:00:00Z,128989.0,diesel,"City of Eau Claire, dba: Eau Claire Transit"
+ntd_transit_energy_annual,ntd_mode:50110:MB:DO,diesel,2025-01-01T00:00:00Z,176419.0,diesel,"Bloomington Public Transportation Corporation, dba: Bloomington Transit"
+ntd_transit_energy_annual,ntd_mode:50113:MB:DO,diesel,2025-01-01T00:00:00Z,4229454.0,diesel,"Pace, the Suburban Bus Division of the Regional Transportation Authority, dba: Pace Suburban Bus"
+ntd_transit_energy_annual,ntd_mode:50113:MB:PT,diesel,2025-01-01T00:00:00Z,95580.0,diesel,"Pace, the Suburban Bus Division of the Regional Transportation Authority, dba: Pace Suburban Bus"
+ntd_transit_energy_annual,ntd_mode:50117:MB:DO,diesel,2025-01-01T00:00:00Z,55621.0,diesel,Laketran
+ntd_transit_energy_annual,ntd_mode:50119:MB:DO,diesel,2025-01-01T00:00:00Z,2482207.0,diesel,"City of Detroit, dba: Detroit Department of Transportation"
+ntd_transit_energy_annual,ntd_mode:50145:MB:DO,diesel,2025-01-01T00:00:00Z,22960.0,diesel,City of Kokomo
+ntd_transit_energy_annual,ntd_mode:50149:MB:PT,diesel,2025-01-01T00:00:00Z,108262.0,diesel,Michiana Area Council of Governments
+ntd_transit_energy_annual,ntd_mode:50157:MB:DO,diesel,2025-01-01T00:00:00Z,66512.0,diesel,"Butler County Regional Transit Authority, dba: BCRTA"
+ntd_transit_energy_annual,ntd_mode:50158:MB:DO,diesel,2025-01-01T00:00:00Z,295683.0,diesel,University of Michigan Parking and Transportation Services
+ntd_transit_energy_annual,ntd_mode:50159:MB:PT,diesel,2025-01-01T00:00:00Z,108798.0,diesel,River Valley Metro Mass Transit District
+ntd_transit_energy_annual,ntd_mode:50166:MB:DO,diesel,2025-01-01T00:00:00Z,1810.0,diesel,"Clermont County, Ohio"
+ntd_transit_energy_annual,ntd_mode:50176:MB:PT,diesel,2025-01-01T00:00:00Z,223171.0,diesel,"City of DeKalb, dba: City of DeKalb Public Transit"
+ntd_transit_energy_annual,ntd_mode:50184:MB:DO,diesel,2025-01-01T00:00:00Z,40413.0,diesel,Macatawa Area Express Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50413:MB:DO,diesel,2025-01-01T00:00:00Z,17886.0,diesel,Bay Area Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50516:MB:PT,diesel,2025-01-01T00:00:00Z,102968.0,diesel,"City of Plymouth, dba: Plymouth Metrolink"
+ntd_transit_energy_annual,ntd_mode:50518:MB:PT,diesel,2025-01-01T00:00:00Z,0.0,diesel,SouthWest Transit
+ntd_transit_energy_annual,ntd_mode:50522:MB:DO,diesel,2025-01-01T00:00:00Z,54771.0,diesel,"Lake Erie Transportation Commission, dba: Lake Erie Transit"
+ntd_transit_energy_annual,ntd_mode:60008:MB:DO,diesel,2025-01-01T00:00:00Z,6870207.0,diesel,"Metropolitan Transit Authority of Harris County, Texas, dba: METRO"
+ntd_transit_energy_annual,ntd_mode:60008:MB:PT,diesel,2025-01-01T00:00:00Z,2001580.0,diesel,"Metropolitan Transit Authority of Harris County, Texas, dba: METRO"
+ntd_transit_energy_annual,ntd_mode:60009:MB:DO,diesel,2025-01-01T00:00:00Z,116248.0,diesel,"City of Laredo, dba: Laredo Transit Management Inc."
+ntd_transit_energy_annual,ntd_mode:60010:MB:DO,diesel,2025-01-01T00:00:00Z,309714.0,diesel,"City of Lubbock, dba: Citibus"
+ntd_transit_energy_annual,ntd_mode:60011:MB:DO,diesel,2025-01-01T00:00:00Z,0.0,diesel,"VIA Metropolitan Transit, dba: VIA"
+ntd_transit_energy_annual,ntd_mode:60012:MB:DO,diesel,2025-01-01T00:00:00Z,149652.0,diesel,"City of Waco, dba: Waco Transit System, Inc."
+ntd_transit_energy_annual,ntd_mode:60014:MB:DO,diesel,2025-01-01T00:00:00Z,214177.0,diesel,"City of Brownsville, dba: Brownsville Metro"
+ntd_transit_energy_annual,ntd_mode:60015:MB:DO,diesel,2025-01-01T00:00:00Z,5113.0,diesel,"City of Galveston, dba: Galveston Island Transit"
+ntd_transit_energy_annual,ntd_mode:60017:MB:DO,diesel,2025-01-01T00:00:00Z,281781.0,diesel,"Central Oklahoma Transportation and Parking Authority, dba: EMBARK"
+ntd_transit_energy_annual,ntd_mode:60018:MB:DO,diesel,2025-01-01T00:00:00Z,16056.0,diesel,"Metropolitan Tulsa Transit Authority, dba: Tulsa Transit, MetroLink Tulsa"
+ntd_transit_energy_annual,ntd_mode:60019:MB:DO,diesel,2025-01-01T00:00:00Z,404949.0,diesel,"City of Albuquerque, dba: ABQRIDE"
+ntd_transit_energy_annual,ntd_mode:60022:MB:DO,diesel,2025-01-01T00:00:00Z,541348.0,diesel,Capital Area Transit System
+ntd_transit_energy_annual,ntd_mode:60032:MB:DO,diesel,2025-01-01T00:00:00Z,1294337.0,diesel,New Orleans Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:60038:MB:DO,diesel,2025-01-01T00:00:00Z,62112.0,diesel,"Lafayette City-Parish Consolidated Government, dba: Lafayette Transit System"
+ntd_transit_energy_annual,ntd_mode:60048:MB:PT,diesel,2025-01-01T00:00:00Z,4141965.0,diesel,"Capital Metropolitan Transportation Authority, dba: Capital Metro"
+ntd_transit_energy_annual,ntd_mode:60051:MB:DO,diesel,2025-01-01T00:00:00Z,75711.0,diesel,"Corpus Christi Regional Transportation Authority, dba: The B"
+ntd_transit_energy_annual,ntd_mode:60059:MB:DO,diesel,2025-01-01T00:00:00Z,119571.0,diesel,Brazos Transit District
+ntd_transit_energy_annual,ntd_mode:60090:MB:DO,diesel,2025-01-01T00:00:00Z,158109.0,diesel,Lower Rio Grande Valley Development Council
+ntd_transit_energy_annual,ntd_mode:60101:MB:DO,diesel,2025-01-01T00:00:00Z,193969.0,diesel,Denton County Transportation Authority
+ntd_transit_energy_annual,ntd_mode:60102:MB:DO,diesel,2025-01-01T00:00:00Z,5653.0,diesel,Concho Valley Transit District
+ntd_transit_energy_annual,ntd_mode:60108:MB:PT,diesel,2025-01-01T00:00:00Z,18195.0,diesel,"Harris County, dba: Harris County Transit"
+ntd_transit_energy_annual,ntd_mode:60269:MB:PT,diesel,2025-01-01T00:00:00Z,208870.0,diesel,"Texas State University, dba: Bobcat Shuttle"
+ntd_transit_energy_annual,ntd_mode:60273:MB:DO,diesel,2025-01-01T00:00:00Z,42076.0,diesel,University of Texas Rio Grande Valley
+ntd_transit_energy_annual,ntd_mode:60273:MB:PT,diesel,2025-01-01T00:00:00Z,129567.0,diesel,University of Texas Rio Grande Valley
+ntd_transit_energy_annual,ntd_mode:60278:MB:DO,diesel,2025-01-01T00:00:00Z,438398.0,diesel,Texas A&M University
+ntd_transit_energy_annual,ntd_mode:70001:MB:DO,diesel,2025-01-01T00:00:00Z,89149.0,diesel,"City of Lincoln, dba: StarTran"
+ntd_transit_energy_annual,ntd_mode:70002:MB:DO,diesel,2025-01-01T00:00:00Z,467344.0,diesel,"Regional Metropolitan Transit Authority of Omaha, dba: Metro Transit"
+ntd_transit_energy_annual,ntd_mode:70003:MB:DO,diesel,2025-01-01T00:00:00Z,217611.0,diesel,"City of Springfield, dba: City Utilities of Springfield MO"
+ntd_transit_energy_annual,ntd_mode:70005:MB:DO,diesel,2025-01-01T00:00:00Z,535058.0,diesel,Kansas City Area Transportation Authority
+ntd_transit_energy_annual,ntd_mode:70008:MB:DO,diesel,2025-01-01T00:00:00Z,225567.0,diesel,"City of Cedar Rapids, dba: Cedar Rapids Transit"
+ntd_transit_energy_annual,ntd_mode:70009:MB:DO,diesel,2025-01-01T00:00:00Z,156949.0,diesel,"City of Davenport, dba: Davenport Citibus"
+ntd_transit_energy_annual,ntd_mode:70010:MB:DO,diesel,2025-01-01T00:00:00Z,658094.0,diesel,Des Moines Area Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:70012:MB:DO,diesel,2025-01-01T00:00:00Z,115967.0,diesel,"City of Sioux City, dba: Sioux City Transit System"
+ntd_transit_energy_annual,ntd_mode:70014:MB:DO,diesel,2025-01-01T00:00:00Z,150493.0,diesel,"Topeka Metropolitan Transit Authority, dba: Topeka Metro"
+ntd_transit_energy_annual,ntd_mode:70015:MB:DO,diesel,2025-01-01T00:00:00Z,311543.0,diesel,"City of Wichita, dba: Wichita Transit"
+ntd_transit_energy_annual,ntd_mode:70016:MB:DO,diesel,2025-01-01T00:00:00Z,0.0,diesel,"City of Columbia, dba: GoCOMO"
+ntd_transit_energy_annual,ntd_mode:70018:MB:DO,diesel,2025-01-01T00:00:00Z,190884.0,diesel,"City of Iowa City, dba: Iowa City Transit"
+ntd_transit_energy_annual,ntd_mode:70019:MB:DO,diesel,2025-01-01T00:00:00Z,157234.0,diesel,University of Iowa
+ntd_transit_energy_annual,ntd_mode:70030:MB:DO,diesel,2025-01-01T00:00:00Z,51199.0,diesel,"City of Coralville, dba: Coralville Transit System"
+ntd_transit_energy_annual,ntd_mode:70035:MB:PT,diesel,2025-01-01T00:00:00Z,203625.0,diesel,"Johnson County Kansas, dba: Johnson County Transit"
+ntd_transit_energy_annual,ntd_mode:70041:MB:DO,diesel,2025-01-01T00:00:00Z,320430.0,diesel,"Ames Transit Agency, dba: CyRide"
+ntd_transit_energy_annual,ntd_mode:70044:MB:PT,diesel,2025-01-01T00:00:00Z,32387.0,diesel,"University of Kansas, dba: KU Transportation Services"
+ntd_transit_energy_annual,ntd_mode:70048:MB:PT,diesel,2025-01-01T00:00:00Z,118665.0,diesel,"City of Lawrence, dba: Lawrence Transit"
+ntd_transit_energy_annual,ntd_mode:80001:MB:DO,diesel,2025-01-01T00:00:00Z,3268333.0,diesel,Utah Transit Authority
+ntd_transit_energy_annual,ntd_mode:80002:MB:PT,diesel,2025-01-01T00:00:00Z,104011.0,diesel,"City of Sioux Falls, dba: Sioux Area Metro"
+ntd_transit_energy_annual,ntd_mode:80003:MB:DO,diesel,2025-01-01T00:00:00Z,6062.0,diesel,"City of Fargo, dba: Metropolitan Area Transit"
+ntd_transit_energy_annual,ntd_mode:80003:MB:PT,diesel,2025-01-01T00:00:00Z,235309.0,diesel,"City of Fargo, dba: Metropolitan Area Transit"
+ntd_transit_energy_annual,ntd_mode:80004:MB:DO,diesel,2025-01-01T00:00:00Z,144008.0,diesel,"City of Billings, dba: Billings Metropolitan Transit System"
+ntd_transit_energy_annual,ntd_mode:80005:MB:PT,diesel,2025-01-01T00:00:00Z,673721.0,diesel,"City of Colorado Springs, dba: Mountain Metropolitan Transit"
+ntd_transit_energy_annual,ntd_mode:80006:MB:DO,diesel,2025-01-01T00:00:00Z,4195350.0,diesel,"Denver Regional Transportation District, dba: RTD-Denver"
+ntd_transit_energy_annual,ntd_mode:80006:MB:PT,diesel,2025-01-01T00:00:00Z,2573621.0,diesel,"Denver Regional Transportation District, dba: RTD-Denver"
+ntd_transit_energy_annual,ntd_mode:80007:MB:DO,diesel,2025-01-01T00:00:00Z,136036.0,diesel,"City of Pueblo, dba: Pueblo Transit"
+ntd_transit_energy_annual,ntd_mode:80008:MB:DO,diesel,2025-01-01T00:00:00Z,50565.0,diesel,City of Grand Forks
+ntd_transit_energy_annual,ntd_mode:80009:MB:DO,diesel,2025-01-01T00:00:00Z,118597.0,diesel,"Missoula Urban Transportation District, dba: Mountain Line"
+ntd_transit_energy_annual,ntd_mode:80012:MB:DO,diesel,2025-01-01T00:00:00Z,85526.0,diesel,Great Falls Transit District
+ntd_transit_energy_annual,ntd_mode:80025:MB:DO,diesel,2025-01-01T00:00:00Z,32635.0,diesel,"City of Loveland, Colorado, dba: City of Loveland Transit"
+ntd_transit_energy_annual,ntd_mode:80028:MB:DO,diesel,2025-01-01T00:00:00Z,214126.0,diesel,"Cache Valley Transit District, dba: Connect Transit"
+ntd_transit_energy_annual,ntd_mode:80107:MB:DO,diesel,2025-01-01T00:00:00Z,6925.0,diesel,"University of Montana, dba: ASUM Transportation"
+ntd_transit_energy_annual,ntd_mode:90002:MB:PT,diesel,2025-01-01T00:00:00Z,4717244.0,diesel,City and County of Honolulu
+ntd_transit_energy_annual,ntd_mode:90006:MB:DO,diesel,2025-01-01T00:00:00Z,117567.0,diesel,Santa Cruz Metropolitan Transit District
+ntd_transit_energy_annual,ntd_mode:90009:MB:DO,diesel,2025-01-01T00:00:00Z,1655502.0,diesel,"San Mateo County Transit District, dba: SamTrans"
+ntd_transit_energy_annual,ntd_mode:90009:MB:PT,diesel,2025-01-01T00:00:00Z,549010.0,diesel,"San Mateo County Transit District, dba: SamTrans"
+ntd_transit_energy_annual,ntd_mode:90010:MB:DO,diesel,2025-01-01T00:00:00Z,56.0,diesel,"City of Torrance, dba: Torrance Transit System"
+ntd_transit_energy_annual,ntd_mode:90012:MB:DO,diesel,2025-01-01T00:00:00Z,305165.0,diesel,"San Joaquin Regional Transit District, dba: San Joaquin RTD"
+ntd_transit_energy_annual,ntd_mode:90013:MB:DO,diesel,2025-01-01T00:00:00Z,3440240.0,diesel,"Santa Clara Valley Transportation Authority, dba: Valley Transportation Authority"
+ntd_transit_energy_annual,ntd_mode:90014:MB:DO,diesel,2025-01-01T00:00:00Z,3691856.0,diesel,"Alameda-Contra Costa Transit District, dba: AC Transit"
+ntd_transit_energy_annual,ntd_mode:90014:MB:PT,diesel,2025-01-01T00:00:00Z,74200.0,diesel,"Alameda-Contra Costa Transit District, dba: AC Transit"
+ntd_transit_energy_annual,ntd_mode:90015:MB:DO,diesel,2025-01-01T00:00:00Z,4112507.0,diesel,"City and County of San Francisco, dba: San Francisco Municipal Transportation Agency"
+ntd_transit_energy_annual,ntd_mode:90016:MB:DO,diesel,2025-01-01T00:00:00Z,538556.0,diesel,"Golden Gate Bridge, Highway and Transportation District"
+ntd_transit_energy_annual,ntd_mode:90017:MB:DO,diesel,2025-01-01T00:00:00Z,185919.0,diesel,"City of Santa Rosa, dba: Santa Rosa CityBus"
+ntd_transit_energy_annual,ntd_mode:90019:MB:DO,diesel,2025-01-01T00:00:00Z,21447.0,diesel,"Sacramento Regional Transit District, dba: Sacramento RT"
+ntd_transit_energy_annual,ntd_mode:90020:MB:DO,diesel,2025-01-01T00:00:00Z,504996.0,diesel,Santa Barbara Metropolitan Transit District
+ntd_transit_energy_annual,ntd_mode:90030:MB:DO,diesel,2025-01-01T00:00:00Z,72.0,diesel,North County Transit District
+ntd_transit_energy_annual,ntd_mode:90030:MB:PT,diesel,2025-01-01T00:00:00Z,23097.0,diesel,North County Transit District
+ntd_transit_energy_annual,ntd_mode:90032:MB:PT,diesel,2025-01-01T00:00:00Z,2079824.0,diesel,"City of Phoenix, dba: Valley Metro"
+ntd_transit_energy_annual,ntd_mode:90033:MB:PT,diesel,2025-01-01T00:00:00Z,491577.0,diesel,"City of Tucson, dba: Sun Tran"
+ntd_transit_energy_annual,ntd_mode:90034:MB:DO,diesel,2025-01-01T00:00:00Z,4254.0,diesel,City of Glendale
+ntd_transit_energy_annual,ntd_mode:90045:MB:PT,diesel,2025-01-01T00:00:00Z,0.0,diesel,Regional Transportation Commission of Southern Nevada
+ntd_transit_energy_annual,ntd_mode:90062:MB:DO,diesel,2025-01-01T00:00:00Z,471245.0,diesel,Monterey-Salinas Transit
+ntd_transit_energy_annual,ntd_mode:90078:MB:DO,diesel,2025-01-01T00:00:00Z,587688.0,diesel,"Central Contra Costa Transit Authority, dba: County Connection"
+ntd_transit_energy_annual,ntd_mode:90079:MB:DO,diesel,2025-01-01T00:00:00Z,4499.0,diesel,"SunLine Transit Agency, dba: SunLine"
+ntd_transit_energy_annual,ntd_mode:90087:MB:PT,diesel,2025-01-01T00:00:00Z,126763.0,diesel,"City of Santa Maria, dba: Santa Maria Regional Transit"
+ntd_transit_energy_annual,ntd_mode:90088:MB:PT,diesel,2025-01-01T00:00:00Z,108704.0,diesel,"Napa Valley Transportation Authority, dba: NVTA"
+ntd_transit_energy_annual,ntd_mode:90090:MB:PT,diesel,2025-01-01T00:00:00Z,42109.0,diesel,Yolo County Transportation District
+ntd_transit_energy_annual,ntd_mode:90091:MB:PT,diesel,2025-01-01T00:00:00Z,35618.0,diesel,"City of Visalia, dba: Visalia Transit"
+ntd_transit_energy_annual,ntd_mode:90092:MB:PT,diesel,2025-01-01T00:00:00Z,69578.0,diesel,"City of Fairfield, California, dba: FAST Transit"
+ntd_transit_energy_annual,ntd_mode:90131:MB:PT,diesel,2025-01-01T00:00:00Z,27627.0,diesel,"City of Scottsdale, dba: Scottsdale Trolley"
+ntd_transit_energy_annual,ntd_mode:90136:MB:PT,diesel,2025-01-01T00:00:00Z,330615.0,diesel,"Regional Public Transportation Authority, dba: Valley Metro"
+ntd_transit_energy_annual,ntd_mode:90142:MB:DO,diesel,2025-01-01T00:00:00Z,27703.0,diesel,"University of California, Davis, dba: Unitrans"
+ntd_transit_energy_annual,ntd_mode:90144:MB:PT,diesel,2025-01-01T00:00:00Z,360060.0,diesel,Livermore / Amador Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:90156:MB:PT,diesel,2025-01-01T00:00:00Z,102036.0,diesel,"City of San Luis Obispo, dba: SLO Transit"
+ntd_transit_energy_annual,ntd_mode:90159:MB:PT,diesel,2025-01-01T00:00:00Z,195108.0,diesel,"Western Contra Costa Transit Authority, dba: WestCAT"
+ntd_transit_energy_annual,ntd_mode:90162:MB:PT,diesel,2025-01-01T00:00:00Z,463189.0,diesel,"The Eastern Contra Costa Transit Authority, dba: Tri Delta Transit"
+ntd_transit_energy_annual,ntd_mode:90171:MB:PT,diesel,2025-01-01T00:00:00Z,48.0,diesel,"City of Santa Clarita, dba: Santa Clarita Transit"
+ntd_transit_energy_annual,ntd_mode:90173:MB:PT,diesel,2025-01-01T00:00:00Z,298117.0,diesel,"Transit Joint Powers Authority for Merced County, dba: Merced The Bus"
+ntd_transit_energy_annual,ntd_mode:90196:MB:DO,diesel,2025-01-01T00:00:00Z,13354.0,diesel,"County of Placer, dba: Placer County Transit/TART"
+ntd_transit_energy_annual,ntd_mode:90196:MB:PT,diesel,2025-01-01T00:00:00Z,15488.0,diesel,"County of Placer, dba: Placer County Transit/TART"
+ntd_transit_energy_annual,ntd_mode:90206:MB:DO,diesel,2025-01-01T00:00:00Z,387930.0,diesel,San Luis Obispo Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:90208:MB:PT,diesel,2025-01-01T00:00:00Z,208920.0,diesel,"Butte County Association of Governments, dba: Butte Regional Transit/B-Line"
+ntd_transit_energy_annual,ntd_mode:90213:MB:PT,diesel,2025-01-01T00:00:00Z,45691.0,diesel,"City of Petaluma, dba: Petaluma Transit"
+ntd_transit_energy_annual,ntd_mode:90219:MB:DO,diesel,2025-01-01T00:00:00Z,201314.0,diesel,"Northern Arizona Intergovernmental Public Transportation Authority, dba: Mountain Line"
+ntd_transit_energy_annual,ntd_mode:90226:MB:PT,diesel,2025-01-01T00:00:00Z,131614.0,diesel,Imperial County Transportation Commission
+ntd_transit_energy_annual,ntd_mode:90232:MB:PT,diesel,2025-01-01T00:00:00Z,114568.0,diesel,"Solano County Transit, dba: SolTrans"
+ntd_transit_energy_annual,ntd_mode:90233:MB:PT,diesel,2025-01-01T00:00:00Z,165367.0,diesel,"Yuma County Intergovernmental Public Transportation Authority, dba: Yuma County Area Transit"
+ntd_transit_energy_annual,ntd_mode:90234:MB:PT,diesel,2025-01-01T00:00:00Z,396077.0,diesel,"Marin County Transit District, dba: Marin Transit"
+ntd_transit_energy_annual,ntd_mode:90241:MB:PT,diesel,2025-01-01T00:00:00Z,238098.0,diesel,County of Maui
+ntd_transit_energy_annual,ntd_mode:90306:MB:PT,diesel,2025-01-01T00:00:00Z,636567.0,diesel,Stanislaus Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:90313:MB:DO,diesel,2025-01-01T00:00:00Z,51841.0,diesel,"City of Clovis, dba: Clovis Transit"
+ntd_transit_energy_annual,ntd_mode:91092:MB:DO,diesel,2025-01-01T00:00:00Z,75152.0,diesel,Tahoe Transportation District
+ntd_transit_energy_annual,ntd_mode:91122:MB:PT,diesel,2025-01-01T00:00:00Z,21257.0,diesel,Regional Transportation Authority of Pima County
+ntd_transit_energy_annual,ntd_mode:00001:MB:DO,biodiesel,2025-01-01T00:00:00Z,139825.0,biodiesel,"King County, dba: King County Metro"
+ntd_transit_energy_annual,ntd_mode:00012:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Municipality of Anchorage
+ntd_transit_energy_annual,ntd_mode:00016:MB:DO,biodiesel,2025-01-01T00:00:00Z,69681.0,biodiesel,"City of Longview, dba: RiverCities Transit"
+ntd_transit_energy_annual,ntd_mode:00018:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Ben Franklin Transit
+ntd_transit_energy_annual,ntd_mode:00020:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Kitsap County Public Transportation Benefit Area Authority, dba: Kitsap Transit"
+ntd_transit_energy_annual,ntd_mode:00025:MB:PT,biodiesel,2025-01-01T00:00:00Z,60341.0,biodiesel,"Salem Area Mass Transit District, dba: Salem-Keizer Transit or Cherriots"
+ntd_transit_energy_annual,ntd_mode:00057:MB:DO,biodiesel,2025-01-01T00:00:00Z,60548.0,biodiesel,"Central Oregon Intergovernmental Council, dba: Cascades East Transit"
+ntd_transit_energy_annual,ntd_mode:00057:MB:PT,biodiesel,2025-01-01T00:00:00Z,53890.0,biodiesel,"Central Oregon Intergovernmental Council, dba: Cascades East Transit"
+ntd_transit_energy_annual,ntd_mode:10005:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Lowell Regional Transit Authority, dba: LRTA"
+ntd_transit_energy_annual,ntd_mode:10006:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Southeastern Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10007:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Berkshire Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10008:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Pioneer Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:10013:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Merrimack Valley Regional Transit Authority, dba: Merrimack Valley Transit"
+ntd_transit_energy_annual,ntd_mode:10040:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Southeast Area Transit District
+ntd_transit_energy_annual,ntd_mode:10048:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Connecticut Department of Transportation - CTTRANSIT - Hartford Division, dba: CTTransit"
+ntd_transit_energy_annual,ntd_mode:10051:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Housatonic Area Regional Transit, dba: HARTransit"
+ntd_transit_energy_annual,ntd_mode:10086:MB:DO,biodiesel,2025-01-01T00:00:00Z,57500.0,biodiesel,Cooperative Alliance for Seacoast Transportation
+ntd_transit_energy_annual,ntd_mode:10087:MB:PT,biodiesel,2025-01-01T00:00:00Z,14777.0,biodiesel,"City of Nashua, dba: Nashua Transit System"
+ntd_transit_energy_annual,ntd_mode:10105:MB:PT,biodiesel,2025-01-01T00:00:00Z,9208.0,biodiesel,Cape Cod Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10128:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Connecticut Department of Transportation- CTTransit Waterbury- NET, dba: CTTransit"
+ntd_transit_energy_annual,ntd_mode:20004:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Niagara Frontier Transportation Authority, dba: NFTA - Metro Bus & Rail"
+ntd_transit_energy_annual,ntd_mode:20018:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Central New York Regional Transportation Authority, dba: New York Regional Transportation Authority"
+ntd_transit_energy_annual,ntd_mode:20078:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Metro-North Commuter Railroad Company, dba: MTA Metro-North Railroad"
+ntd_transit_energy_annual,ntd_mode:20084:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,County of Rockland
+ntd_transit_energy_annual,ntd_mode:30007:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Greater Roanoke Transit Company, dba: Valley Metro"
+ntd_transit_energy_annual,ntd_mode:30008:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Greater Lynchburg Transit Company
+ntd_transit_energy_annual,ntd_mode:30010:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Lehigh and Northampton Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30011:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Altoona Metro Transit, dba: AMTRAN"
+ntd_transit_energy_annual,ntd_mode:30012:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Cambria County Transit Authority, dba: CamTran"
+ntd_transit_energy_annual,ntd_mode:30025:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,County of Lackawanna Transit System
+ntd_transit_energy_annual,ntd_mode:30051:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Montgomery County, Maryland, dba: Ride On"
+ntd_transit_energy_annual,ntd_mode:30058:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Fairfax, dba: CUE Bus"
+ntd_transit_energy_annual,ntd_mode:30068:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Fairfax County, VA, dba: Fairfax Connector Bus System"
+ntd_transit_energy_annual,ntd_mode:30072:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Frederick County, Maryland, dba: TransIt Services of Frederick"
+ntd_transit_energy_annual,ntd_mode:30083:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Transportation District Commission of Hampton Roads, dba: Hampton Roads Transit"
+ntd_transit_energy_annual,ntd_mode:30085:MB:PT,biodiesel,2025-01-01T00:00:00Z,37152.0,biodiesel,"Prince George's County, Maryland, dba: Prince George's County Transit/TheBus"
+ntd_transit_energy_annual,ntd_mode:30087:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"County of Fayette, dba: Fayette Area Coordinated Transportation"
+ntd_transit_energy_annual,ntd_mode:30095:MB:DO,biodiesel,2025-01-01T00:00:00Z,11483.0,biodiesel,"County of Lebanon Transit Authority, dba: Lebanon Transit"
+ntd_transit_energy_annual,ntd_mode:30111:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Washington County Transportation Authority, dba: Freedom Transit"
+ntd_transit_energy_annual,ntd_mode:30201:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Baltimore, dba: Charm City Circulator"
+ntd_transit_energy_annual,ntd_mode:30202:MB:DO,biodiesel,2025-01-01T00:00:00Z,621772.0,biodiesel,South Central Transit Authority
+ntd_transit_energy_annual,ntd_mode:30206:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Susquehanna Regional Transportation Authority, dba: rabbittransit"
+ntd_transit_energy_annual,ntd_mode:30206:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Susquehanna Regional Transportation Authority, dba: rabbittransit"
+ntd_transit_energy_annual,ntd_mode:40001:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Chattanooga Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40006:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Cape Fear Public Transportation Authority, dba: Wave Transit"
+ntd_transit_energy_annual,ntd_mode:40007:MB:PT,biodiesel,2025-01-01T00:00:00Z,387440.0,biodiesel,"City of Raleigh, dba: GoRaleigh"
+ntd_transit_energy_annual,ntd_mode:40008:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,City of Charlotte North Carolina
+ntd_transit_energy_annual,ntd_mode:40009:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Fayetteville, dba: Fayetteville Area System of Transit"
+ntd_transit_energy_annual,ntd_mode:40012:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Winston Salem, dba: Winston-Salem Transit Authority"
+ntd_transit_energy_annual,ntd_mode:40017:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Lexington Transit Authority, dba: Lextran"
+ntd_transit_energy_annual,ntd_mode:40023:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Augusta Richmond County Transit Department, dba: Augusta Transit"
+ntd_transit_energy_annual,ntd_mode:40025:MB:DO,biodiesel,2025-01-01T00:00:00Z,321267.0,biodiesel,Chatham Area Transit Authority
+ntd_transit_energy_annual,ntd_mode:40027:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Pinellas Suncoast Transit Authority
+ntd_transit_energy_annual,ntd_mode:40031:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Lakeland Area Mass Transit District, dba: Citrus Connection"
+ntd_transit_energy_annual,ntd_mode:40032:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"County of Volusia, dba: VOTRAN"
+ntd_transit_energy_annual,ntd_mode:40032:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"County of Volusia, dba: VOTRAN"
+ntd_transit_energy_annual,ntd_mode:40034:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,County of Miami-Dade
+ntd_transit_energy_annual,ntd_mode:40053:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Greenville Transit Authority, dba: Greenlink"
+ntd_transit_energy_annual,ntd_mode:40057:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Jackson Transit Authority
+ntd_transit_energy_annual,ntd_mode:40058:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,City of Rome
+ntd_transit_energy_annual,ntd_mode:40078:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Cobb County, dba: CobbLinc"
+ntd_transit_energy_annual,ntd_mode:40102:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Waccamaw Regional Transportation Authority, dba: Coast RTA"
+ntd_transit_energy_annual,ntd_mode:40185:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Bay County Transportation Planning Organization, dba: Bayway"
+ntd_transit_energy_annual,ntd_mode:40252:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City Of Burlington, dba: Link Transit"
+ntd_transit_energy_annual,ntd_mode:50001:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Appleton, dba: Valley Transit"
+ntd_transit_energy_annual,ntd_mode:50010:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,METRO Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50011:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Stark Area Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50021:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Portage Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50022:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Toledo Area Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50024:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Western Reserve Transit Authority
+ntd_transit_energy_annual,ntd_mode:50027:MB:DO,biodiesel,2025-01-01T00:00:00Z,5268969.0,biodiesel,Metro Transit
+ntd_transit_energy_annual,ntd_mode:50028:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"St. Cloud Metropolitan Transit Commission, dba: Metro Bus"
+ntd_transit_energy_annual,ntd_mode:50044:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Fort Wayne Public Transportation Corporation, dba: Citilink"
+ntd_transit_energy_annual,ntd_mode:50045:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Gary Public Transportation Corporation
+ntd_transit_energy_annual,ntd_mode:50050:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Indianapolis and Marion County Public Transportation, dba: IndyGo"
+ntd_transit_energy_annual,ntd_mode:50051:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Greater Lafayette Public Transportation Corporation, dba: CityBus"
+ntd_transit_energy_annual,ntd_mode:50054:MB:DO,biodiesel,2025-01-01T00:00:00Z,137687.0,biodiesel,Muncie Indiana Transit System
+ntd_transit_energy_annual,ntd_mode:50059:MB:DO,biodiesel,2025-01-01T00:00:00Z,202804.0,biodiesel,"Springfield Mass Transit District, dba: Sangamon Mass Transit District"
+ntd_transit_energy_annual,ntd_mode:50060:MB:DO,biodiesel,2025-01-01T00:00:00Z,595836.0,biodiesel,Champaign-Urbana Mass Transit District
+ntd_transit_energy_annual,ntd_mode:50061:MB:PT,biodiesel,2025-01-01T00:00:00Z,249278.0,biodiesel,"City of Decatur, Il, dba: Decatur Public Transit System"
+ntd_transit_energy_annual,ntd_mode:50099:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Eau Claire, dba: Eau Claire Transit"
+ntd_transit_energy_annual,ntd_mode:50110:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Bloomington Public Transportation Corporation, dba: Bloomington Transit"
+ntd_transit_energy_annual,ntd_mode:50113:MB:PT,biodiesel,2025-01-01T00:00:00Z,16772.0,biodiesel,"Pace, the Suburban Bus Division of the Regional Transportation Authority, dba: Pace Suburban Bus"
+ntd_transit_energy_annual,ntd_mode:50117:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Laketran
+ntd_transit_energy_annual,ntd_mode:50119:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Detroit, dba: Detroit Department of Transportation"
+ntd_transit_energy_annual,ntd_mode:50145:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,City of Kokomo
+ntd_transit_energy_annual,ntd_mode:50146:MB:PT,biodiesel,2025-01-01T00:00:00Z,642891.0,biodiesel,Madison County Transit District
+ntd_transit_energy_annual,ntd_mode:50149:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Michiana Area Council of Governments
+ntd_transit_energy_annual,ntd_mode:50154:MB:PT,biodiesel,2025-01-01T00:00:00Z,601695.0,biodiesel,Metropolitan Council
+ntd_transit_energy_annual,ntd_mode:50157:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Butler County Regional Transit Authority, dba: BCRTA"
+ntd_transit_energy_annual,ntd_mode:50159:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,River Valley Metro Mass Transit District
+ntd_transit_energy_annual,ntd_mode:50515:MB:PT,biodiesel,2025-01-01T00:00:00Z,94981.0,biodiesel,University of Minnesota
+ntd_transit_energy_annual,ntd_mode:50516:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Plymouth, dba: Plymouth Metrolink"
+ntd_transit_energy_annual,ntd_mode:50518:MB:PT,biodiesel,2025-01-01T00:00:00Z,172540.0,biodiesel,SouthWest Transit
+ntd_transit_energy_annual,ntd_mode:50519:MB:PT,biodiesel,2025-01-01T00:00:00Z,900435.0,biodiesel,Minnesota Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:60009:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Laredo, dba: Laredo Transit Management Inc."
+ntd_transit_energy_annual,ntd_mode:60011:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"VIA Metropolitan Transit, dba: VIA"
+ntd_transit_energy_annual,ntd_mode:60014:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Brownsville, dba: Brownsville Metro"
+ntd_transit_energy_annual,ntd_mode:60018:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Metropolitan Tulsa Transit Authority, dba: Tulsa Transit, MetroLink Tulsa"
+ntd_transit_energy_annual,ntd_mode:60088:MB:PT,biodiesel,2025-01-01T00:00:00Z,379641.0,biodiesel,"Jefferson Parish, dba: Jefferson Transit"
+ntd_transit_energy_annual,ntd_mode:60090:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Lower Rio Grande Valley Development Council
+ntd_transit_energy_annual,ntd_mode:60108:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Harris County, dba: Harris County Transit"
+ntd_transit_energy_annual,ntd_mode:60278:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Texas A&M University
+ntd_transit_energy_annual,ntd_mode:70001:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Lincoln, dba: StarTran"
+ntd_transit_energy_annual,ntd_mode:70005:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Kansas City Area Transportation Authority
+ntd_transit_energy_annual,ntd_mode:70006:MB:DO,biodiesel,2025-01-01T00:00:00Z,3073889.0,biodiesel,"Bi-State Development Agency of the Missouri-Illinois Metropolitan District, dba: (St. Louis) Metro"
+ntd_transit_energy_annual,ntd_mode:70008:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Cedar Rapids, dba: Cedar Rapids Transit"
+ntd_transit_energy_annual,ntd_mode:70016:MB:DO,biodiesel,2025-01-01T00:00:00Z,31504.0,biodiesel,"City of Columbia, dba: GoCOMO"
+ntd_transit_energy_annual,ntd_mode:70018:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Iowa City, dba: Iowa City Transit"
+ntd_transit_energy_annual,ntd_mode:70041:MB:DO,biodiesel,2025-01-01T00:00:00Z,35948.0,biodiesel,"Ames Transit Agency, dba: CyRide"
+ntd_transit_energy_annual,ntd_mode:70044:MB:PT,biodiesel,2025-01-01T00:00:00Z,51194.0,biodiesel,"University of Kansas, dba: KU Transportation Services"
+ntd_transit_energy_annual,ntd_mode:80008:MB:DO,biodiesel,2025-01-01T00:00:00Z,5581.0,biodiesel,City of Grand Forks
+ntd_transit_energy_annual,ntd_mode:80107:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"University of Montana, dba: ASUM Transportation"
+ntd_transit_energy_annual,ntd_mode:90001:MB:PT,biodiesel,2025-01-01T00:00:00Z,477873.0,biodiesel,Regional Transportation Commission of Washoe County
+ntd_transit_energy_annual,ntd_mode:90006:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Santa Cruz Metropolitan Transit District
+ntd_transit_energy_annual,ntd_mode:90010:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Torrance, dba: Torrance Transit System"
+ntd_transit_energy_annual,ntd_mode:90013:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Santa Clara Valley Transportation Authority, dba: Valley Transportation Authority"
+ntd_transit_energy_annual,ntd_mode:90032:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Phoenix, dba: Valley Metro"
+ntd_transit_energy_annual,ntd_mode:90034:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,City of Glendale
+ntd_transit_energy_annual,ntd_mode:90045:MB:PT,biodiesel,2025-01-01T00:00:00Z,453041.0,biodiesel,Regional Transportation Commission of Southern Nevada
+ntd_transit_energy_annual,ntd_mode:90088:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Napa Valley Transportation Authority, dba: NVTA"
+ntd_transit_energy_annual,ntd_mode:90090:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Yolo County Transportation District
+ntd_transit_energy_annual,ntd_mode:90091:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Visalia, dba: Visalia Transit"
+ntd_transit_energy_annual,ntd_mode:90131:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Scottsdale, dba: Scottsdale Trolley"
+ntd_transit_energy_annual,ntd_mode:90136:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Regional Public Transportation Authority, dba: Valley Metro"
+ntd_transit_energy_annual,ntd_mode:90144:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Livermore / Amador Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:90159:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Western Contra Costa Transit Authority, dba: WestCAT"
+ntd_transit_energy_annual,ntd_mode:90171:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Santa Clarita, dba: Santa Clarita Transit"
+ntd_transit_energy_annual,ntd_mode:90206:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,San Luis Obispo Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:90208:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"Butte County Association of Governments, dba: Butte Regional Transit/B-Line"
+ntd_transit_energy_annual,ntd_mode:90213:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Petaluma, dba: Petaluma Transit"
+ntd_transit_energy_annual,ntd_mode:90226:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,Imperial County Transportation Commission
+ntd_transit_energy_annual,ntd_mode:90241:MB:PT,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,County of Maui
+ntd_transit_energy_annual,ntd_mode:90313:MB:DO,biodiesel,2025-01-01T00:00:00Z,0.0,biodiesel,"City of Clovis, dba: Clovis Transit"
+ntd_transit_energy_annual,ntd_mode:00001:MB:PT,gasoline,2025-01-01T00:00:00Z,196299.0,gasoline,"King County, dba: King County Metro"
+ntd_transit_energy_annual,ntd_mode:00003:MB:DO,gasoline,2025-01-01T00:00:00Z,5248.0,gasoline,"Pierce County Transportation Benefit Area Authority, dba: Pierce Transit"
+ntd_transit_energy_annual,ntd_mode:00007:MB:PT,gasoline,2025-01-01T00:00:00Z,9487.0,gasoline,Lane Transit District
+ntd_transit_energy_annual,ntd_mode:00012:MB:DO,gasoline,2025-01-01T00:00:00Z,0.0,gasoline,Municipality of Anchorage
+ntd_transit_energy_annual,ntd_mode:00016:MB:DO,gasoline,2025-01-01T00:00:00Z,7868.0,gasoline,"City of Longview, dba: RiverCities Transit"
+ntd_transit_energy_annual,ntd_mode:00025:MB:DO,gasoline,2025-01-01T00:00:00Z,25280.0,gasoline,"Salem Area Mass Transit District, dba: Salem-Keizer Transit or Cherriots"
+ntd_transit_energy_annual,ntd_mode:00025:MB:PT,gasoline,2025-01-01T00:00:00Z,17563.0,gasoline,"Salem Area Mass Transit District, dba: Salem-Keizer Transit or Cherriots"
+ntd_transit_energy_annual,ntd_mode:00043:MB:DO,gasoline,2025-01-01T00:00:00Z,57964.0,gasoline,"Chelan Douglas PTBA, dba: Link Transit"
+ntd_transit_energy_annual,ntd_mode:00046:MB:DO,gasoline,2025-01-01T00:00:00Z,16407.0,gasoline,"City of Wilsonville, dba: South Metro Area Regional Transit"
+ntd_transit_energy_annual,ntd_mode:00057:MB:DO,gasoline,2025-01-01T00:00:00Z,18172.0,gasoline,"Central Oregon Intergovernmental Council, dba: Cascades East Transit"
+ntd_transit_energy_annual,ntd_mode:00057:MB:PT,gasoline,2025-01-01T00:00:00Z,6172.0,gasoline,"Central Oregon Intergovernmental Council, dba: Cascades East Transit"
+ntd_transit_energy_annual,ntd_mode:00376:MB:DO,gasoline,2025-01-01T00:00:00Z,49909.0,gasoline,"Ride Connection, Inc."
+ntd_transit_energy_annual,ntd_mode:10003:MB:PT,gasoline,2025-01-01T00:00:00Z,8819.0,gasoline,Massachusetts Bay Transportation Authority
+ntd_transit_energy_annual,ntd_mode:10005:MB:PT,gasoline,2025-01-01T00:00:00Z,11745.0,gasoline,"Lowell Regional Transit Authority, dba: LRTA"
+ntd_transit_energy_annual,ntd_mode:10007:MB:PT,gasoline,2025-01-01T00:00:00Z,58084.0,gasoline,Berkshire Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10008:MB:PT,gasoline,2025-01-01T00:00:00Z,13918.0,gasoline,Pioneer Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:10014:MB:DO,gasoline,2025-01-01T00:00:00Z,27571.0,gasoline,Worcester Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10051:MB:DO,gasoline,2025-01-01T00:00:00Z,59294.0,gasoline,"Housatonic Area Regional Transit, dba: HARTransit"
+ntd_transit_energy_annual,ntd_mode:10053:MB:PT,gasoline,2025-01-01T00:00:00Z,7661.0,gasoline,"Cape Ann Transportation Authority, dba: CATA"
+ntd_transit_energy_annual,ntd_mode:10061:MB:PT,gasoline,2025-01-01T00:00:00Z,65576.0,gasoline,Montachusett Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10064:MB:PT,gasoline,2025-01-01T00:00:00Z,66449.0,gasoline,Greater Attleboro-Taunton Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10066:MB:DO,gasoline,2025-01-01T00:00:00Z,31795.0,gasoline,Green Mountain Transit Authority
+ntd_transit_energy_annual,ntd_mode:10086:MB:DO,gasoline,2025-01-01T00:00:00Z,15784.0,gasoline,Cooperative Alliance for Seacoast Transportation
+ntd_transit_energy_annual,ntd_mode:10087:MB:PT,gasoline,2025-01-01T00:00:00Z,3181.0,gasoline,"City of Nashua, dba: Nashua Transit System"
+ntd_transit_energy_annual,ntd_mode:10105:MB:PT,gasoline,2025-01-01T00:00:00Z,116850.0,gasoline,Cape Cod Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10118:MB:PT,gasoline,2025-01-01T00:00:00Z,25122.0,gasoline,MetroWest Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10183:MB:DO,gasoline,2025-01-01T00:00:00Z,11926.0,gasoline,"Woods Hole, Martha's Vineyard and Nantucket Steamship Authority, dba: The Steamship Authority"
+ntd_transit_energy_annual,ntd_mode:20002:MB:DO,gasoline,2025-01-01T00:00:00Z,30825.0,gasoline,Capital District Transportation Authority
+ntd_transit_energy_annual,ntd_mode:20018:MB:DO,gasoline,2025-01-01T00:00:00Z,56.0,gasoline,"Central New York Regional Transportation Authority, dba: New York Regional Transportation Authority"
+ntd_transit_energy_annual,ntd_mode:20071:MB:DO,gasoline,2025-01-01T00:00:00Z,98411.0,gasoline,"Town of Huntington, dba: Huntington Area Rapid Transit"
+ntd_transit_energy_annual,ntd_mode:20072:MB:PT,gasoline,2025-01-01T00:00:00Z,241958.0,gasoline,"Suffolk County, dba: Suffolk County Transit"
+ntd_transit_energy_annual,ntd_mode:20080:MB:PT,gasoline,2025-01-01T00:00:00Z,13172.0,gasoline,New Jersey Transit Corporation
+ntd_transit_energy_annual,ntd_mode:20084:MB:PT,gasoline,2025-01-01T00:00:00Z,3501.0,gasoline,County of Rockland
+ntd_transit_energy_annual,ntd_mode:20096:MB:PT,gasoline,2025-01-01T00:00:00Z,56065.0,gasoline,"Putnam County, dba: Putnam Area Rapid Transit"
+ntd_transit_energy_annual,ntd_mode:20145:MB:DO,gasoline,2025-01-01T00:00:00Z,3120.0,gasoline,Tompkins Consolidated Area Transit
+ntd_transit_energy_annual,ntd_mode:20178:MB:DO,gasoline,2025-01-01T00:00:00Z,19204.0,gasoline,"Ulster County, dba: Ulster County Area Transit"
+ntd_transit_energy_annual,ntd_mode:20199:MB:PT,gasoline,2025-01-01T00:00:00Z,12848.0,gasoline,County of Atlantic
+ntd_transit_energy_annual,ntd_mode:20206:MB:PT,gasoline,2025-01-01T00:00:00Z,10335.0,gasoline,"County of Nassau, dba: Nassau Inter County Express"
+ntd_transit_energy_annual,ntd_mode:20209:MB:DO,gasoline,2025-01-01T00:00:00Z,21109.0,gasoline,"Somerset County, dba: Somerset County Transportation"
+ntd_transit_energy_annual,ntd_mode:30001:MB:DO,gasoline,2025-01-01T00:00:00Z,30642.0,gasoline,Kanawha Valley Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30008:MB:DO,gasoline,2025-01-01T00:00:00Z,3709.0,gasoline,Greater Lynchburg Transit Company
+ntd_transit_energy_annual,ntd_mode:30010:MB:PT,gasoline,2025-01-01T00:00:00Z,5726.0,gasoline,Lehigh and Northampton Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30012:MB:DO,gasoline,2025-01-01T00:00:00Z,10254.0,gasoline,"Cambria County Transit Authority, dba: CamTran"
+ntd_transit_energy_annual,ntd_mode:30013:MB:DO,gasoline,2025-01-01T00:00:00Z,270.0,gasoline,"Erie Metropolitan Transit Authority, dba: the e"
+ntd_transit_energy_annual,ntd_mode:30025:MB:PT,gasoline,2025-01-01T00:00:00Z,32000.0,gasoline,County of Lackawanna Transit System
+ntd_transit_energy_annual,ntd_mode:30035:MB:DO,gasoline,2025-01-01T00:00:00Z,5934.0,gasoline,Ohio Valley Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30072:MB:DO,gasoline,2025-01-01T00:00:00Z,48985.0,gasoline,"Frederick County, Maryland, dba: TransIt Services of Frederick"
+ntd_transit_energy_annual,ntd_mode:30081:MB:PT,gasoline,2025-01-01T00:00:00Z,219907.0,gasoline,"Loudoun County, dba: Loudoun County Transit"
+ntd_transit_energy_annual,ntd_mode:30085:MB:PT,gasoline,2025-01-01T00:00:00Z,21754.0,gasoline,"Prince George's County, Maryland, dba: Prince George's County Transit/TheBus"
+ntd_transit_energy_annual,ntd_mode:30087:MB:DO,gasoline,2025-01-01T00:00:00Z,12148.0,gasoline,"County of Fayette, dba: Fayette Area Coordinated Transportation"
+ntd_transit_energy_annual,ntd_mode:30088:MB:PT,gasoline,2025-01-01T00:00:00Z,220313.0,gasoline,"County Commissioners of Charles County, MD, dba: PGM VanGO"
+ntd_transit_energy_annual,ntd_mode:30091:MB:DO,gasoline,2025-01-01T00:00:00Z,3528.0,gasoline,"Town of Blacksburg, dba: Blacksburg Transit"
+ntd_transit_energy_annual,ntd_mode:30094:MB:DO,gasoline,2025-01-01T00:00:00Z,111.0,gasoline,City of Harrisonburg
+ntd_transit_energy_annual,ntd_mode:30096:MB:DO,gasoline,2025-01-01T00:00:00Z,85691.0,gasoline,"The Tri-County Council for the Lower Eastern Shore of Maryland, dba: Shore Transit"
+ntd_transit_energy_annual,ntd_mode:30111:MB:PT,gasoline,2025-01-01T00:00:00Z,0.0,gasoline,"Washington County Transportation Authority, dba: Freedom Transit"
+ntd_transit_energy_annual,ntd_mode:30129:MB:PT,gasoline,2025-01-01T00:00:00Z,122000.0,gasoline,Anne Arundel County
+ntd_transit_energy_annual,ntd_mode:30205:MB:DO,gasoline,2025-01-01T00:00:00Z,146914.0,gasoline,"Transit Management of Central Maryland, Inc., dba: Regional Transportation Agency of Central Maryland"
+ntd_transit_energy_annual,ntd_mode:30206:MB:DO,gasoline,2025-01-01T00:00:00Z,1781.0,gasoline,"Susquehanna Regional Transportation Authority, dba: rabbittransit"
+ntd_transit_energy_annual,ntd_mode:30206:MB:PT,gasoline,2025-01-01T00:00:00Z,58463.0,gasoline,"Susquehanna Regional Transportation Authority, dba: rabbittransit"
+ntd_transit_energy_annual,ntd_mode:30207:MB:DO,gasoline,2025-01-01T00:00:00Z,875.0,gasoline,"RIVER VALLEY TRANSIT AUTHORITY, dba: River Valley Transit"
+ntd_transit_energy_annual,ntd_mode:40001:MB:DO,gasoline,2025-01-01T00:00:00Z,31988.0,gasoline,Chattanooga Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40002:MB:DO,gasoline,2025-01-01T00:00:00Z,1344.0,gasoline,"City of Knoxville, dba: Knoxville Area Transit"
+ntd_transit_energy_annual,ntd_mode:40003:MB:DO,gasoline,2025-01-01T00:00:00Z,323.0,gasoline,"City of Memphis, dba: Memphis Area Transit Authority"
+ntd_transit_energy_annual,ntd_mode:40004:MB:DO,gasoline,2025-01-01T00:00:00Z,93268.0,gasoline,"Metropolitan Transit Authority, dba: WeGo Public Transit"
+ntd_transit_energy_annual,ntd_mode:40009:MB:DO,gasoline,2025-01-01T00:00:00Z,3677.0,gasoline,"City of Fayetteville, dba: Fayetteville Area System of Transit"
+ntd_transit_energy_annual,ntd_mode:40012:MB:DO,gasoline,2025-01-01T00:00:00Z,799.0,gasoline,"City of Winston Salem, dba: Winston-Salem Transit Authority"
+ntd_transit_energy_annual,ntd_mode:40012:MB:PT,gasoline,2025-01-01T00:00:00Z,8199.0,gasoline,"City of Winston Salem, dba: Winston-Salem Transit Authority"
+ntd_transit_energy_annual,ntd_mode:40014:MB:DO,gasoline,2025-01-01T00:00:00Z,87521.0,gasoline,"Ms Coast Transportation Authority, dba: COAST TRANSIT AUTHORITY"
+ntd_transit_energy_annual,ntd_mode:40018:MB:PT,gasoline,2025-01-01T00:00:00Z,4104.0,gasoline,Transit Authority of River City
+ntd_transit_energy_annual,ntd_mode:40027:MB:PT,gasoline,2025-01-01T00:00:00Z,33824.0,gasoline,Pinellas Suncoast Transit Authority
+ntd_transit_energy_annual,ntd_mode:40028:MB:DO,gasoline,2025-01-01T00:00:00Z,8138.0,gasoline,"Lee County, dba: LeeTran"
+ntd_transit_energy_annual,ntd_mode:40029:MB:PT,gasoline,2025-01-01T00:00:00Z,26259.0,gasoline,"Broward County Board of County Commissioners, dba: Broward County Transit Division"
+ntd_transit_energy_annual,ntd_mode:40030:MB:DO,gasoline,2025-01-01T00:00:00Z,22616.0,gasoline,"City of Gainesville, FL, dba: Regional Transit System"
+ntd_transit_energy_annual,ntd_mode:40031:MB:DO,gasoline,2025-01-01T00:00:00Z,100340.0,gasoline,"Lakeland Area Mass Transit District, dba: Citrus Connection"
+ntd_transit_energy_annual,ntd_mode:40031:MB:PT,gasoline,2025-01-01T00:00:00Z,58473.0,gasoline,"Lakeland Area Mass Transit District, dba: Citrus Connection"
+ntd_transit_energy_annual,ntd_mode:40032:MB:DO,gasoline,2025-01-01T00:00:00Z,30736.0,gasoline,"County of Volusia, dba: VOTRAN"
+ntd_transit_energy_annual,ntd_mode:40032:MB:PT,gasoline,2025-01-01T00:00:00Z,5355.0,gasoline,"County of Volusia, dba: VOTRAN"
+ntd_transit_energy_annual,ntd_mode:40034:MB:PT,gasoline,2025-01-01T00:00:00Z,171711.0,gasoline,County of Miami-Dade
+ntd_transit_energy_annual,ntd_mode:40035:MB:DO,gasoline,2025-01-01T00:00:00Z,132042.0,gasoline,Central Florida Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40038:MB:DO,gasoline,2025-01-01T00:00:00Z,4603.0,gasoline,"Escambia County Board of County Commissioners, FL, dba: Escambia County Area Transit"
+ntd_transit_energy_annual,ntd_mode:40040:MB:PT,gasoline,2025-01-01T00:00:00Z,12729.0,gasoline,Jacksonville Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40044:MB:DO,gasoline,2025-01-01T00:00:00Z,89866.0,gasoline,"City of Montgomery, dba: The M Transit"
+ntd_transit_energy_annual,ntd_mode:40046:MB:PT,gasoline,2025-01-01T00:00:00Z,42602.0,gasoline,"Sarasota County, dba: Breeze Transit"
+ntd_transit_energy_annual,ntd_mode:40047:MB:DO,gasoline,2025-01-01T00:00:00Z,12769.0,gasoline,"Athens-Clarke County Unified Government, dba: Athens-Clarke County Transit Department"
+ntd_transit_energy_annual,ntd_mode:40053:MB:DO,gasoline,2025-01-01T00:00:00Z,26588.0,gasoline,"Greenville Transit Authority, dba: Greenlink"
+ntd_transit_energy_annual,ntd_mode:40056:MB:DO,gasoline,2025-01-01T00:00:00Z,104097.0,gasoline,Pee Dee Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40058:MB:DO,gasoline,2025-01-01T00:00:00Z,21359.0,gasoline,City of Rome
+ntd_transit_energy_annual,ntd_mode:40082:MB:PT,gasoline,2025-01-01T00:00:00Z,79490.0,gasoline,"County of Douglas, dba: Connect Douglas"
+ntd_transit_energy_annual,ntd_mode:40100:MB:DO,gasoline,2025-01-01T00:00:00Z,37255.0,gasoline,"Santee Wateree Regional Transportation Authority, dba: Santee Wateree RTA"
+ntd_transit_energy_annual,ntd_mode:40102:MB:DO,gasoline,2025-01-01T00:00:00Z,60873.0,gasoline,"Waccamaw Regional Transportation Authority, dba: Coast RTA"
+ntd_transit_energy_annual,ntd_mode:40104:MB:PT,gasoline,2025-01-01T00:00:00Z,7287.0,gasoline,"Indian River County, dba: GoLine"
+ntd_transit_energy_annual,ntd_mode:40110:MB:PT,gasoline,2025-01-01T00:00:00Z,21243.0,gasoline,Charleston Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40128:MB:PT,gasoline,2025-01-01T00:00:00Z,58232.0,gasoline,"Okaloosa County Board of County Commissioners, dba: EC RIDER"
+ntd_transit_energy_annual,ntd_mode:40140:MB:PT,gasoline,2025-01-01T00:00:00Z,9880.0,gasoline,"Collier County, dba: Collier Area Transit"
+ntd_transit_energy_annual,ntd_mode:40158:MB:PT,gasoline,2025-01-01T00:00:00Z,2094.0,gasoline,"Lake County Board of County Commissioners, dba: LakeXpress"
+ntd_transit_energy_annual,ntd_mode:40172:MB:DO,gasoline,2025-01-01T00:00:00Z,4292.0,gasoline,"Western Piedmont Regional Transit Authority, dba: Greenway Public Transportation"
+ntd_transit_energy_annual,ntd_mode:40192:MB:PT,gasoline,2025-01-01T00:00:00Z,2035.0,gasoline,Martin County
+ntd_transit_energy_annual,ntd_mode:40224:MB:PT,gasoline,2025-01-01T00:00:00Z,14882.0,gasoline,"Buncombe County, dba: Mountain Mobility"
+ntd_transit_energy_annual,ntd_mode:40252:MB:PT,gasoline,2025-01-01T00:00:00Z,4160.0,gasoline,"City Of Burlington, dba: Link Transit"
+ntd_transit_energy_annual,ntd_mode:41199:MB:PT,gasoline,2025-01-01T00:00:00Z,10478.0,gasoline,"Board of County Commissioners of St. Lucie County, dba: Area Regional Transit"
+ntd_transit_energy_annual,ntd_mode:50004:MB:DO,gasoline,2025-01-01T00:00:00Z,5616.0,gasoline,"City of La Crosse, dba: City Of La Crosse MTU"
+ntd_transit_energy_annual,ntd_mode:50021:MB:DO,gasoline,2025-01-01T00:00:00Z,14331.0,gasoline,Portage Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50024:MB:DO,gasoline,2025-01-01T00:00:00Z,17188.0,gasoline,Western Reserve Transit Authority
+ntd_transit_energy_annual,ntd_mode:50043:MB:DO,gasoline,2025-01-01T00:00:00Z,7033.0,gasoline,City of Evansville
+ntd_transit_energy_annual,ntd_mode:50044:MB:DO,gasoline,2025-01-01T00:00:00Z,25167.0,gasoline,"Fort Wayne Public Transportation Corporation, dba: Citilink"
+ntd_transit_energy_annual,ntd_mode:50045:MB:DO,gasoline,2025-01-01T00:00:00Z,18118.0,gasoline,Gary Public Transportation Corporation
+ntd_transit_energy_annual,ntd_mode:50050:MB:DO,gasoline,2025-01-01T00:00:00Z,1092.0,gasoline,"Indianapolis and Marion County Public Transportation, dba: IndyGo"
+ntd_transit_energy_annual,ntd_mode:50053:MB:DO,gasoline,2025-01-01T00:00:00Z,5621.0,gasoline,"City of Terre Haute, dba: Terre Haute Transit Utility"
+ntd_transit_energy_annual,ntd_mode:50056:MB:DO,gasoline,2025-01-01T00:00:00Z,18228.0,gasoline,"Greater Peoria Mass Transit District, dba: CityLink"
+ntd_transit_energy_annual,ntd_mode:50059:MB:DO,gasoline,2025-01-01T00:00:00Z,2419.0,gasoline,"Springfield Mass Transit District, dba: Sangamon Mass Transit District"
+ntd_transit_energy_annual,ntd_mode:50092:MB:PT,gasoline,2025-01-01T00:00:00Z,1858.0,gasoline,"City of Rochester, Minnesota, dba: Rochester Public Transit"
+ntd_transit_energy_annual,ntd_mode:50113:MB:PT,gasoline,2025-01-01T00:00:00Z,19516.0,gasoline,"Pace, the Suburban Bus Division of the Regional Transportation Authority, dba: Pace Suburban Bus"
+ntd_transit_energy_annual,ntd_mode:50117:MB:DO,gasoline,2025-01-01T00:00:00Z,31604.0,gasoline,Laketran
+ntd_transit_energy_annual,ntd_mode:50145:MB:DO,gasoline,2025-01-01T00:00:00Z,5768.0,gasoline,City of Kokomo
+ntd_transit_energy_annual,ntd_mode:50146:MB:PT,gasoline,2025-01-01T00:00:00Z,78629.0,gasoline,Madison County Transit District
+ntd_transit_energy_annual,ntd_mode:50154:MB:PT,gasoline,2025-01-01T00:00:00Z,128123.0,gasoline,Metropolitan Council
+ntd_transit_energy_annual,ntd_mode:50157:MB:DO,gasoline,2025-01-01T00:00:00Z,36629.0,gasoline,"Butler County Regional Transit Authority, dba: BCRTA"
+ntd_transit_energy_annual,ntd_mode:50159:MB:PT,gasoline,2025-01-01T00:00:00Z,72969.0,gasoline,River Valley Metro Mass Transit District
+ntd_transit_energy_annual,ntd_mode:50163:MB:DO,gasoline,2025-01-01T00:00:00Z,21498.0,gasoline,"Licking County, Ohio, dba: Licking County Transit"
+ntd_transit_energy_annual,ntd_mode:50166:MB:DO,gasoline,2025-01-01T00:00:00Z,12276.0,gasoline,"Clermont County, Ohio"
+ntd_transit_energy_annual,ntd_mode:50184:MB:DO,gasoline,2025-01-01T00:00:00Z,14550.0,gasoline,Macatawa Area Express Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50209:MB:PT,gasoline,2025-01-01T00:00:00Z,20471.0,gasoline,Central Indiana Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50413:MB:DO,gasoline,2025-01-01T00:00:00Z,19122.0,gasoline,Bay Area Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50515:MB:PT,gasoline,2025-01-01T00:00:00Z,19944.0,gasoline,University of Minnesota
+ntd_transit_energy_annual,ntd_mode:50518:MB:PT,gasoline,2025-01-01T00:00:00Z,38021.0,gasoline,SouthWest Transit
+ntd_transit_energy_annual,ntd_mode:50522:MB:DO,gasoline,2025-01-01T00:00:00Z,3478.0,gasoline,"Lake Erie Transportation Commission, dba: Lake Erie Transit"
+ntd_transit_energy_annual,ntd_mode:60006:MB:PT,gasoline,2025-01-01T00:00:00Z,71566.0,gasoline,"City of El Paso, dba: Sun Metro"
+ntd_transit_energy_annual,ntd_mode:60007:MB:DO,gasoline,2025-01-01T00:00:00Z,88891.0,gasoline,"Fort Worth Transportation Authority, dba: Trinity Metro"
+ntd_transit_energy_annual,ntd_mode:60008:MB:DO,gasoline,2025-01-01T00:00:00Z,160422.0,gasoline,"Metropolitan Transit Authority of Harris County, Texas, dba: METRO"
+ntd_transit_energy_annual,ntd_mode:60009:MB:DO,gasoline,2025-01-01T00:00:00Z,79879.0,gasoline,"City of Laredo, dba: Laredo Transit Management Inc."
+ntd_transit_energy_annual,ntd_mode:60014:MB:DO,gasoline,2025-01-01T00:00:00Z,10473.0,gasoline,"City of Brownsville, dba: Brownsville Metro"
+ntd_transit_energy_annual,ntd_mode:60015:MB:DO,gasoline,2025-01-01T00:00:00Z,46007.0,gasoline,"City of Galveston, dba: Galveston Island Transit"
+ntd_transit_energy_annual,ntd_mode:60024:MB:DO,gasoline,2025-01-01T00:00:00Z,41542.0,gasoline,"City of Shreveport, dba: SporTran"
+ntd_transit_energy_annual,ntd_mode:60048:MB:PT,gasoline,2025-01-01T00:00:00Z,33618.0,gasoline,"Capital Metropolitan Transportation Authority, dba: Capital Metro"
+ntd_transit_energy_annual,ntd_mode:60051:MB:DO,gasoline,2025-01-01T00:00:00Z,17098.0,gasoline,"Corpus Christi Regional Transportation Authority, dba: The B"
+ntd_transit_energy_annual,ntd_mode:60051:MB:PT,gasoline,2025-01-01T00:00:00Z,97578.0,gasoline,"Corpus Christi Regional Transportation Authority, dba: The B"
+ntd_transit_energy_annual,ntd_mode:60056:MB:DO,gasoline,2025-01-01T00:00:00Z,2718.0,gasoline,Dallas Area Rapid Transit
+ntd_transit_energy_annual,ntd_mode:60059:MB:DO,gasoline,2025-01-01T00:00:00Z,42108.0,gasoline,Brazos Transit District
+ntd_transit_energy_annual,ntd_mode:60090:MB:DO,gasoline,2025-01-01T00:00:00Z,137683.0,gasoline,Lower Rio Grande Valley Development Council
+ntd_transit_energy_annual,ntd_mode:60095:MB:DO,gasoline,2025-01-01T00:00:00Z,30456.0,gasoline,"Golden Crescent Regional Planning Commission, dba: Victoria Transit"
+ntd_transit_energy_annual,ntd_mode:60101:MB:DO,gasoline,2025-01-01T00:00:00Z,12060.0,gasoline,Denton County Transportation Authority
+ntd_transit_energy_annual,ntd_mode:60102:MB:DO,gasoline,2025-01-01T00:00:00Z,54354.0,gasoline,Concho Valley Transit District
+ntd_transit_energy_annual,ntd_mode:60108:MB:PT,gasoline,2025-01-01T00:00:00Z,88612.0,gasoline,"Harris County, dba: Harris County Transit"
+ntd_transit_energy_annual,ntd_mode:60111:MB:DO,gasoline,2025-01-01T00:00:00Z,21867.0,gasoline,Rio Metro Regional Transit District
+ntd_transit_energy_annual,ntd_mode:60114:MB:DO,gasoline,2025-01-01T00:00:00Z,11215.0,gasoline,STAR Transit
+ntd_transit_energy_annual,ntd_mode:60179:MB:PT,gasoline,2025-01-01T00:00:00Z,0.0,gasoline,"El Paso County, dba: El Paso Transportation Authority"
+ntd_transit_energy_annual,ntd_mode:60273:MB:DO,gasoline,2025-01-01T00:00:00Z,21906.0,gasoline,University of Texas Rio Grande Valley
+ntd_transit_energy_annual,ntd_mode:60278:MB:DO,gasoline,2025-01-01T00:00:00Z,17620.0,gasoline,Texas A&M University
+ntd_transit_energy_annual,ntd_mode:70002:MB:DO,gasoline,2025-01-01T00:00:00Z,9823.0,gasoline,"Regional Metropolitan Transit Authority of Omaha, dba: Metro Transit"
+ntd_transit_energy_annual,ntd_mode:70041:MB:DO,gasoline,2025-01-01T00:00:00Z,22473.0,gasoline,"Ames Transit Agency, dba: CyRide"
+ntd_transit_energy_annual,ntd_mode:70048:MB:PT,gasoline,2025-01-01T00:00:00Z,8000.0,gasoline,"City of Lawrence, dba: Lawrence Transit"
+ntd_transit_energy_annual,ntd_mode:70049:MB:DO,gasoline,2025-01-01T00:00:00Z,12274.0,gasoline,River Bend Transit
+ntd_transit_energy_annual,ntd_mode:80001:MB:DO,gasoline,2025-01-01T00:00:00Z,184974.0,gasoline,Utah Transit Authority
+ntd_transit_energy_annual,ntd_mode:80001:MB:PT,gasoline,2025-01-01T00:00:00Z,49311.0,gasoline,Utah Transit Authority
+ntd_transit_energy_annual,ntd_mode:80003:MB:PT,gasoline,2025-01-01T00:00:00Z,3426.0,gasoline,"City of Fargo, dba: Metropolitan Area Transit"
+ntd_transit_energy_annual,ntd_mode:80005:MB:PT,gasoline,2025-01-01T00:00:00Z,25628.0,gasoline,"City of Colorado Springs, dba: Mountain Metropolitan Transit"
+ntd_transit_energy_annual,ntd_mode:80008:MB:DO,gasoline,2025-01-01T00:00:00Z,13228.0,gasoline,City of Grand Forks
+ntd_transit_energy_annual,ntd_mode:80011:MB:PT,gasoline,2025-01-01T00:00:00Z,37.0,gasoline,"City of Fort Collins, dba: Transfort"
+ntd_transit_energy_annual,ntd_mode:80025:MB:DO,gasoline,2025-01-01T00:00:00Z,11196.0,gasoline,"City of Loveland, Colorado, dba: City of Loveland Transit"
+ntd_transit_energy_annual,ntd_mode:90010:MB:DO,gasoline,2025-01-01T00:00:00Z,14066.0,gasoline,"City of Torrance, dba: Torrance Transit System"
+ntd_transit_energy_annual,ntd_mode:90012:MB:DO,gasoline,2025-01-01T00:00:00Z,125952.0,gasoline,"San Joaquin Regional Transit District, dba: San Joaquin RTD"
+ntd_transit_energy_annual,ntd_mode:90013:MB:PT,gasoline,2025-01-01T00:00:00Z,9326.0,gasoline,"Santa Clara Valley Transportation Authority, dba: Valley Transportation Authority"
+ntd_transit_energy_annual,ntd_mode:90017:MB:DO,gasoline,2025-01-01T00:00:00Z,1789.0,gasoline,"City of Santa Rosa, dba: Santa Rosa CityBus"
+ntd_transit_energy_annual,ntd_mode:90017:MB:PT,gasoline,2025-01-01T00:00:00Z,2331.0,gasoline,"City of Santa Rosa, dba: Santa Rosa CityBus"
+ntd_transit_energy_annual,ntd_mode:90019:MB:DO,gasoline,2025-01-01T00:00:00Z,10066.0,gasoline,"Sacramento Regional Transit District, dba: Sacramento RT"
+ntd_transit_energy_annual,ntd_mode:90022:MB:DO,gasoline,2025-01-01T00:00:00Z,1596.0,gasoline,"City of Norwalk, dba: Norwalk Transit System"
+ntd_transit_energy_annual,ntd_mode:90023:MB:DO,gasoline,2025-01-01T00:00:00Z,752733.0,gasoline,Long Beach Transit
+ntd_transit_energy_annual,ntd_mode:90026:MB:PT,gasoline,2025-01-01T00:00:00Z,5499.0,gasoline,San Diego Metropolitan Transit System
+ntd_transit_energy_annual,ntd_mode:90030:MB:DO,gasoline,2025-01-01T00:00:00Z,0.0,gasoline,North County Transit District
+ntd_transit_energy_annual,ntd_mode:90030:MB:PT,gasoline,2025-01-01T00:00:00Z,111640.0,gasoline,North County Transit District
+ntd_transit_energy_annual,ntd_mode:90032:MB:PT,gasoline,2025-01-01T00:00:00Z,94570.0,gasoline,"City of Phoenix, dba: Valley Metro"
+ntd_transit_energy_annual,ntd_mode:90034:MB:DO,gasoline,2025-01-01T00:00:00Z,15682.0,gasoline,City of Glendale
+ntd_transit_energy_annual,ntd_mode:90041:MB:DO,gasoline,2025-01-01T00:00:00Z,19707.0,gasoline,"City of Montebello, dba: Montebello Bus Lines"
+ntd_transit_energy_annual,ntd_mode:90042:MB:DO,gasoline,2025-01-01T00:00:00Z,24328.0,gasoline,"City of Gardena, dba: GTrans"
+ntd_transit_energy_annual,ntd_mode:90062:MB:DO,gasoline,2025-01-01T00:00:00Z,3464.0,gasoline,Monterey-Salinas Transit
+ntd_transit_energy_annual,ntd_mode:90062:MB:PT,gasoline,2025-01-01T00:00:00Z,143599.0,gasoline,Monterey-Salinas Transit
+ntd_transit_energy_annual,ntd_mode:90087:MB:PT,gasoline,2025-01-01T00:00:00Z,16014.0,gasoline,"City of Santa Maria, dba: Santa Maria Regional Transit"
+ntd_transit_energy_annual,ntd_mode:90088:MB:PT,gasoline,2025-01-01T00:00:00Z,45701.0,gasoline,"Napa Valley Transportation Authority, dba: NVTA"
+ntd_transit_energy_annual,ntd_mode:90089:MB:PT,gasoline,2025-01-01T00:00:00Z,9999.0,gasoline,"County of Sonoma, dba: Sonoma County Transit"
+ntd_transit_energy_annual,ntd_mode:90142:MB:DO,gasoline,2025-01-01T00:00:00Z,2613.0,gasoline,"University of California, Davis, dba: Unitrans"
+ntd_transit_energy_annual,ntd_mode:90148:MB:PT,gasoline,2025-01-01T00:00:00Z,28915.0,gasoline,Victor Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:90156:MB:PT,gasoline,2025-01-01T00:00:00Z,2382.0,gasoline,"City of San Luis Obispo, dba: SLO Transit"
+ntd_transit_energy_annual,ntd_mode:90159:MB:PT,gasoline,2025-01-01T00:00:00Z,300.0,gasoline,"Western Contra Costa Transit Authority, dba: WestCAT"
+ntd_transit_energy_annual,ntd_mode:90164:MB:PT,gasoline,2025-01-01T00:00:00Z,33963.0,gasoline,Ventura County Transportation Commission
+ntd_transit_energy_annual,ntd_mode:90196:MB:DO,gasoline,2025-01-01T00:00:00Z,7919.0,gasoline,"County of Placer, dba: Placer County Transit/TART"
+ntd_transit_energy_annual,ntd_mode:90196:MB:PT,gasoline,2025-01-01T00:00:00Z,14166.0,gasoline,"County of Placer, dba: Placer County Transit/TART"
+ntd_transit_energy_annual,ntd_mode:90201:MB:PT,gasoline,2025-01-01T00:00:00Z,7344.0,gasoline,"City of Turlock, dba: Turlock Transit"
+ntd_transit_energy_annual,ntd_mode:90206:MB:DO,gasoline,2025-01-01T00:00:00Z,31806.0,gasoline,San Luis Obispo Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:90208:MB:PT,gasoline,2025-01-01T00:00:00Z,7623.0,gasoline,"Butte County Association of Governments, dba: Butte Regional Transit/B-Line"
+ntd_transit_energy_annual,ntd_mode:90223:MB:DO,gasoline,2025-01-01T00:00:00Z,1131.0,gasoline,"Paratransit, Inc."
+ntd_transit_energy_annual,ntd_mode:90226:MB:PT,gasoline,2025-01-01T00:00:00Z,47082.0,gasoline,Imperial County Transportation Commission
+ntd_transit_energy_annual,ntd_mode:90233:MB:PT,gasoline,2025-01-01T00:00:00Z,20063.0,gasoline,"Yuma County Intergovernmental Public Transportation Authority, dba: Yuma County Area Transit"
+ntd_transit_energy_annual,ntd_mode:90234:MB:PT,gasoline,2025-01-01T00:00:00Z,88745.0,gasoline,"Marin County Transit District, dba: Marin Transit"
+ntd_transit_energy_annual,ntd_mode:90241:MB:PT,gasoline,2025-01-01T00:00:00Z,26829.0,gasoline,County of Maui
+ntd_transit_energy_annual,ntd_mode:90310:MB:PT,gasoline,2025-01-01T00:00:00Z,83125.0,gasoline,Tulare County Regional Transit Agency
+ntd_transit_energy_annual,ntd_mode:91092:MB:DO,gasoline,2025-01-01T00:00:00Z,2504.0,gasoline,Tahoe Transportation District
+ntd_transit_energy_annual,ntd_mode:91122:MB:PT,gasoline,2025-01-01T00:00:00Z,109204.0,gasoline,Regional Transportation Authority of Pima County
+ntd_transit_energy_annual,ntd_mode:00003:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1245712.0,cng_gal_equivalent,"Pierce County Transportation Benefit Area Authority, dba: Pierce Transit"
+ntd_transit_energy_annual,ntd_mode:00011:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,436583.0,cng_gal_equivalent,Valley Regional Transit
+ntd_transit_energy_annual,ntd_mode:00025:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,351358.0,cng_gal_equivalent,"Salem Area Mass Transit District, dba: Salem-Keizer Transit or Cherriots"
+ntd_transit_energy_annual,ntd_mode:00034:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,252811.0,cng_gal_equivalent,Rogue Valley Transportation District
+ntd_transit_energy_annual,ntd_mode:00046:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,34708.0,cng_gal_equivalent,"City of Wilsonville, dba: South Metro Area Regional Transit"
+ntd_transit_energy_annual,ntd_mode:10003:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1534123.0,cng_gal_equivalent,Massachusetts Bay Transportation Authority
+ntd_transit_energy_annual,ntd_mode:10016:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,81399.0,cng_gal_equivalent,"Greater Portland Transit District, dba: METRO"
+ntd_transit_energy_annual,ntd_mode:10087:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,79533.0,cng_gal_equivalent,"City of Nashua, dba: Nashua Transit System"
+ntd_transit_energy_annual,ntd_mode:10118:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,180178.0,cng_gal_equivalent,MetroWest Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:20004:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1071032.0,cng_gal_equivalent,"Niagara Frontier Transportation Authority, dba: NFTA - Metro Bus & Rail"
+ntd_transit_energy_annual,ntd_mode:20008:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,6328381.0,cng_gal_equivalent,MTA New York City Transit
+ntd_transit_energy_annual,ntd_mode:20018:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,606145.0,cng_gal_equivalent,"Central New York Regional Transportation Authority, dba: New York Regional Transportation Authority"
+ntd_transit_energy_annual,ntd_mode:20080:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1521492.0,cng_gal_equivalent,New Jersey Transit Corporation
+ntd_transit_energy_annual,ntd_mode:20188:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,2573640.0,cng_gal_equivalent,MTA Bus Company
+ntd_transit_energy_annual,ntd_mode:20206:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,2999698.0,cng_gal_equivalent,"County of Nassau, dba: Nassau Inter County Express"
+ntd_transit_energy_annual,ntd_mode:30006:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1601350.0,cng_gal_equivalent,Greater Richmond Transit Company
+ntd_transit_energy_annual,ntd_mode:30010:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1044579.0,cng_gal_equivalent,Lehigh and Northampton Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30011:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,216660.0,cng_gal_equivalent,"Altoona Metro Transit, dba: AMTRAN"
+ntd_transit_energy_annual,ntd_mode:30012:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,191152.0,cng_gal_equivalent,"Cambria County Transit Authority, dba: CamTran"
+ntd_transit_energy_annual,ntd_mode:30013:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,395585.0,cng_gal_equivalent,"Erie Metropolitan Transit Authority, dba: the e"
+ntd_transit_energy_annual,ntd_mode:30015:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,300772.0,cng_gal_equivalent,Luzerne County Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30023:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,150486.0,cng_gal_equivalent,Beaver County Transit Authority
+ntd_transit_energy_annual,ntd_mode:30025:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,133520.0,cng_gal_equivalent,County of Lackawanna Transit System
+ntd_transit_energy_annual,ntd_mode:30030:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,4815778.0,cng_gal_equivalent,"Washington Metropolitan Area Transit Authority, dba: Washington Metro"
+ntd_transit_energy_annual,ntd_mode:30044:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,206149.0,cng_gal_equivalent,Westmoreland County Transit Authority
+ntd_transit_energy_annual,ntd_mode:30051:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1318861.0,cng_gal_equivalent,"Montgomery County, Maryland, dba: Ride On"
+ntd_transit_energy_annual,ntd_mode:30054:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,452312.0,cng_gal_equivalent,Centre Area Transportation Authority
+ntd_transit_energy_annual,ntd_mode:30061:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,243373.0,cng_gal_equivalent,Mid Mon Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:30080:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,864592.0,cng_gal_equivalent,"Arlington County, Virginia, dba: Arlington Transit"
+ntd_transit_energy_annual,ntd_mode:30081:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,97668.0,cng_gal_equivalent,"Loudoun County, dba: Loudoun County Transit"
+ntd_transit_energy_annual,ntd_mode:30087:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,36151.0,cng_gal_equivalent,"County of Fayette, dba: Fayette Area Coordinated Transportation"
+ntd_transit_energy_annual,ntd_mode:30095:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,89887.0,cng_gal_equivalent,"County of Lebanon Transit Authority, dba: Lebanon Transit"
+ntd_transit_energy_annual,ntd_mode:30206:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,37899.0,cng_gal_equivalent,"Susquehanna Regional Transportation Authority, dba: rabbittransit"
+ntd_transit_energy_annual,ntd_mode:30206:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,212017.0,cng_gal_equivalent,"Susquehanna Regional Transportation Authority, dba: rabbittransit"
+ntd_transit_energy_annual,ntd_mode:30207:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,219731.0,cng_gal_equivalent,"RIVER VALLEY TRANSIT AUTHORITY, dba: River Valley Transit"
+ntd_transit_energy_annual,ntd_mode:40006:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,323410.0,cng_gal_equivalent,"Cape Fear Public Transportation Authority, dba: Wave Transit"
+ntd_transit_energy_annual,ntd_mode:40007:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,1294199.0,cng_gal_equivalent,"City of Raleigh, dba: GoRaleigh"
+ntd_transit_energy_annual,ntd_mode:40017:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,432460.0,cng_gal_equivalent,"Lexington Transit Authority, dba: Lextran"
+ntd_transit_energy_annual,ntd_mode:40021:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,117041.0,cng_gal_equivalent,"City of Albany, dba: Albany Transit System"
+ntd_transit_energy_annual,ntd_mode:40022:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,5435181.0,cng_gal_equivalent,Metropolitan Atlanta Rapid Transit Authority
+ntd_transit_energy_annual,ntd_mode:40034:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,6391973.0,cng_gal_equivalent,County of Miami-Dade
+ntd_transit_energy_annual,ntd_mode:40035:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,3229244.0,cng_gal_equivalent,Central Florida Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40036:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,100702.0,cng_gal_equivalent,City of Tallahassee
+ntd_transit_energy_annual,ntd_mode:40040:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,2120010.0,cng_gal_equivalent,Jacksonville Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40041:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1674355.0,cng_gal_equivalent,Hillsborough Area Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:40042:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,649551.0,cng_gal_equivalent,Birmingham-Jefferson County Transit Authority
+ntd_transit_energy_annual,ntd_mode:40053:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,33888.0,cng_gal_equivalent,"Greenville Transit Authority, dba: Greenlink"
+ntd_transit_energy_annual,ntd_mode:40078:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,174542.0,cng_gal_equivalent,"Cobb County, dba: CobbLinc"
+ntd_transit_energy_annual,ntd_mode:50010:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1661120.0,cng_gal_equivalent,METRO Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50011:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,380264.0,cng_gal_equivalent,Stark Area Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50015:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,3148098.0,cng_gal_equivalent,The Greater Cleveland Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50016:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,3307558.0,cng_gal_equivalent,Central Ohio Transit Authority
+ntd_transit_energy_annual,ntd_mode:50021:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,85037.0,cng_gal_equivalent,Portage Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50028:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,306475.0,cng_gal_equivalent,"St. Cloud Metropolitan Transit Commission, dba: Metro Bus"
+ntd_transit_energy_annual,ntd_mode:50032:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,409751.0,cng_gal_equivalent,"Mass Transportation Authority, dba: MTA Flint"
+ntd_transit_energy_annual,ntd_mode:50033:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1081270.0,cng_gal_equivalent,"Interurban Transit Partnership, dba: The Rapid"
+ntd_transit_energy_annual,ntd_mode:50051:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,401044.0,cng_gal_equivalent,"Greater Lafayette Public Transportation Corporation, dba: CityBus"
+ntd_transit_energy_annual,ntd_mode:50052:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,380680.0,cng_gal_equivalent,"South Bend Public Transportation Corporation, dba: Transpo"
+ntd_transit_energy_annual,ntd_mode:50057:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,467301.0,cng_gal_equivalent,Rock Island County Metropolitan Mass Transit District
+ntd_transit_energy_annual,ntd_mode:50059:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,237997.0,cng_gal_equivalent,"Springfield Mass Transit District, dba: Sangamon Mass Transit District"
+ntd_transit_energy_annual,ntd_mode:50113:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1241270.0,cng_gal_equivalent,"Pace, the Suburban Bus Division of the Regional Transportation Authority, dba: Pace Suburban Bus"
+ntd_transit_energy_annual,ntd_mode:50148:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,77767.0,cng_gal_equivalent,"Blue Water Area Transportation Commission, dba: Blue Water Area Transit"
+ntd_transit_energy_annual,ntd_mode:60006:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1479236.0,cng_gal_equivalent,"City of El Paso, dba: Sun Metro"
+ntd_transit_energy_annual,ntd_mode:60007:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1888335.0,cng_gal_equivalent,"Fort Worth Transportation Authority, dba: Trinity Metro"
+ntd_transit_energy_annual,ntd_mode:60007:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,57650.0,cng_gal_equivalent,"Fort Worth Transportation Authority, dba: Trinity Metro"
+ntd_transit_energy_annual,ntd_mode:60008:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1616865.0,cng_gal_equivalent,"Metropolitan Transit Authority of Harris County, Texas, dba: METRO"
+ntd_transit_energy_annual,ntd_mode:60009:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,413170.0,cng_gal_equivalent,"City of Laredo, dba: Laredo Transit Management Inc."
+ntd_transit_energy_annual,ntd_mode:60011:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,5883722.0,cng_gal_equivalent,"VIA Metropolitan Transit, dba: VIA"
+ntd_transit_energy_annual,ntd_mode:60016:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,199534.0,cng_gal_equivalent,"City of Beaumont, dba: Beaumont Municipal Transit System"
+ntd_transit_energy_annual,ntd_mode:60017:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,616168.0,cng_gal_equivalent,"Central Oklahoma Transportation and Parking Authority, dba: EMBARK"
+ntd_transit_energy_annual,ntd_mode:60018:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,662957.0,cng_gal_equivalent,"Metropolitan Tulsa Transit Authority, dba: Tulsa Transit, MetroLink Tulsa"
+ntd_transit_energy_annual,ntd_mode:60019:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,522975.0,cng_gal_equivalent,"City of Albuquerque, dba: ABQRIDE"
+ntd_transit_energy_annual,ntd_mode:60024:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,704100.0,cng_gal_equivalent,"City of Shreveport, dba: SporTran"
+ntd_transit_energy_annual,ntd_mode:60033:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,471412.0,cng_gal_equivalent,"Rock Region Metropolitan Transit Authority, dba: Rock Region METRO"
+ntd_transit_energy_annual,ntd_mode:60038:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,77599.0,cng_gal_equivalent,"Lafayette City-Parish Consolidated Government, dba: Lafayette Transit System"
+ntd_transit_energy_annual,ntd_mode:60051:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,748883.0,cng_gal_equivalent,"Corpus Christi Regional Transportation Authority, dba: The B"
+ntd_transit_energy_annual,ntd_mode:60051:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,5457.0,cng_gal_equivalent,"Corpus Christi Regional Transportation Authority, dba: The B"
+ntd_transit_energy_annual,ntd_mode:60056:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,9916158.0,cng_gal_equivalent,Dallas Area Rapid Transit
+ntd_transit_energy_annual,ntd_mode:60077:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,86097.0,cng_gal_equivalent,"City of Santa Fe, dba: Santa Fe Trails"
+ntd_transit_energy_annual,ntd_mode:60179:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,238496.0,cng_gal_equivalent,"El Paso County, dba: El Paso Transportation Authority"
+ntd_transit_energy_annual,ntd_mode:70001:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,343829.0,cng_gal_equivalent,"City of Lincoln, dba: StarTran"
+ntd_transit_energy_annual,ntd_mode:70002:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,471948.0,cng_gal_equivalent,"Regional Metropolitan Transit Authority of Omaha, dba: Metro Transit"
+ntd_transit_energy_annual,ntd_mode:70005:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1211724.0,cng_gal_equivalent,Kansas City Area Transportation Authority
+ntd_transit_energy_annual,ntd_mode:70016:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,31919.0,cng_gal_equivalent,"City of Columbia, dba: GoCOMO"
+ntd_transit_energy_annual,ntd_mode:70035:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,82570.0,cng_gal_equivalent,"Johnson County Kansas, dba: Johnson County Transit"
+ntd_transit_energy_annual,ntd_mode:80001:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,536564.0,cng_gal_equivalent,Utah Transit Authority
+ntd_transit_energy_annual,ntd_mode:80011:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,285245.0,cng_gal_equivalent,"City of Fort Collins, dba: Transfort"
+ntd_transit_energy_annual,ntd_mode:80025:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,35793.0,cng_gal_equivalent,"City of Loveland, Colorado, dba: City of Loveland Transit"
+ntd_transit_energy_annual,ntd_mode:90004:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1039677.0,cng_gal_equivalent,Golden Empire Transit District
+ntd_transit_energy_annual,ntd_mode:90006:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,942501.0,cng_gal_equivalent,Santa Cruz Metropolitan Transit District
+ntd_transit_energy_annual,ntd_mode:90008:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1530136.0,cng_gal_equivalent,"City of Santa Monica, dba: Big Blue Bus"
+ntd_transit_energy_annual,ntd_mode:90010:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,629038.0,cng_gal_equivalent,"City of Torrance, dba: Torrance Transit System"
+ntd_transit_energy_annual,ntd_mode:90019:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,3887366.0,cng_gal_equivalent,"Sacramento Regional Transit District, dba: Sacramento RT"
+ntd_transit_energy_annual,ntd_mode:90022:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,288049.0,cng_gal_equivalent,"City of Norwalk, dba: Norwalk Transit System"
+ntd_transit_energy_annual,ntd_mode:90023:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1216464.0,cng_gal_equivalent,Long Beach Transit
+ntd_transit_energy_annual,ntd_mode:90026:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,3331970.0,cng_gal_equivalent,San Diego Metropolitan Transit System
+ntd_transit_energy_annual,ntd_mode:90026:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,4051351.0,cng_gal_equivalent,San Diego Metropolitan Transit System
+ntd_transit_energy_annual,ntd_mode:90027:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1765400.0,cng_gal_equivalent,"City of Fresno, dba: Fresno Area Express"
+ntd_transit_energy_annual,ntd_mode:90029:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,2180635.0,cng_gal_equivalent,"Omnitrans, dba: OMNI"
+ntd_transit_energy_annual,ntd_mode:90029:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,89509.0,cng_gal_equivalent,"Omnitrans, dba: OMNI"
+ntd_transit_energy_annual,ntd_mode:90030:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,8873.0,cng_gal_equivalent,North County Transit District
+ntd_transit_energy_annual,ntd_mode:90030:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,1762845.0,cng_gal_equivalent,North County Transit District
+ntd_transit_energy_annual,ntd_mode:90031:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,1513421.0,cng_gal_equivalent,Riverside Transit Agency
+ntd_transit_energy_annual,ntd_mode:90031:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,507895.0,cng_gal_equivalent,Riverside Transit Agency
+ntd_transit_energy_annual,ntd_mode:90032:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,4590063.0,cng_gal_equivalent,"City of Phoenix, dba: Valley Metro"
+ntd_transit_energy_annual,ntd_mode:90033:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,1657491.0,cng_gal_equivalent,"City of Tucson, dba: Sun Tran"
+ntd_transit_energy_annual,ntd_mode:90035:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,685404.0,cng_gal_equivalent,Gold Coast Transit District
+ntd_transit_energy_annual,ntd_mode:90036:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,4092222.0,cng_gal_equivalent,Orange County Transportation Authority
+ntd_transit_energy_annual,ntd_mode:90036:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,2670300.0,cng_gal_equivalent,Orange County Transportation Authority
+ntd_transit_energy_annual,ntd_mode:90039:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,633726.0,cng_gal_equivalent,"City of Culver City, dba: Culver CityBus"
+ntd_transit_energy_annual,ntd_mode:90041:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,522992.0,cng_gal_equivalent,"City of Montebello, dba: Montebello Bus Lines"
+ntd_transit_energy_annual,ntd_mode:90042:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,516213.0,cng_gal_equivalent,"City of Gardena, dba: GTrans"
+ntd_transit_energy_annual,ntd_mode:90043:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,145570.0,cng_gal_equivalent,"City of Commerce, dba: City of Commerce Transit"
+ntd_transit_energy_annual,ntd_mode:90045:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,7691096.0,cng_gal_equivalent,Regional Transportation Commission of Southern Nevada
+ntd_transit_energy_annual,ntd_mode:90079:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,740276.0,cng_gal_equivalent,"SunLine Transit Agency, dba: SunLine"
+ntd_transit_energy_annual,ntd_mode:90088:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,53950.0,cng_gal_equivalent,"Napa Valley Transportation Authority, dba: NVTA"
+ntd_transit_energy_annual,ntd_mode:90089:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,501655.0,cng_gal_equivalent,"County of Sonoma, dba: Sonoma County Transit"
+ntd_transit_energy_annual,ntd_mode:90090:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,464649.0,cng_gal_equivalent,Yolo County Transportation District
+ntd_transit_energy_annual,ntd_mode:90091:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,430013.0,cng_gal_equivalent,"City of Visalia, dba: Visalia Transit"
+ntd_transit_energy_annual,ntd_mode:90131:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,116883.0,cng_gal_equivalent,"City of Scottsdale, dba: Scottsdale Trolley"
+ntd_transit_energy_annual,ntd_mode:90136:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,3516924.0,cng_gal_equivalent,"Regional Public Transportation Authority, dba: Valley Metro"
+ntd_transit_energy_annual,ntd_mode:90142:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,220726.0,cng_gal_equivalent,"University of California, Davis, dba: Unitrans"
+ntd_transit_energy_annual,ntd_mode:90146:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,4986008.0,cng_gal_equivalent,Foothill Transit
+ntd_transit_energy_annual,ntd_mode:90147:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,1888258.0,cng_gal_equivalent,City of Los Angeles
+ntd_transit_energy_annual,ntd_mode:90148:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,929679.0,cng_gal_equivalent,Victor Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:90154:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,28389998.0,cng_gal_equivalent,"Los Angeles County Metropolitan Transportation Authority, dba: Metro"
+ntd_transit_energy_annual,ntd_mode:90154:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,2020143.0,cng_gal_equivalent,"Los Angeles County Metropolitan Transportation Authority, dba: Metro"
+ntd_transit_energy_annual,ntd_mode:90171:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,462158.0,cng_gal_equivalent,"City of Santa Clarita, dba: Santa Clarita Transit"
+ntd_transit_energy_annual,ntd_mode:90196:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,337442.0,cng_gal_equivalent,"County of Placer, dba: Placer County Transit/TART"
+ntd_transit_energy_annual,ntd_mode:90200:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,203731.0,cng_gal_equivalent,Kings County Area Public Transit Agency
+ntd_transit_energy_annual,ntd_mode:90201:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,77158.0,cng_gal_equivalent,"City of Turlock, dba: Turlock Transit"
+ntd_transit_energy_annual,ntd_mode:90211:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,16830.0,cng_gal_equivalent,"Anaheim Transportation Network, dba: Anaheim Regional Transportation"
+ntd_transit_energy_annual,ntd_mode:90214:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,121834.0,cng_gal_equivalent,"City of Redondo Beach, dba: Beach Cities Transit"
+ntd_transit_energy_annual,ntd_mode:90223:MB:DO,cng_gal_equivalent,2025-01-01T00:00:00Z,5214.0,cng_gal_equivalent,"Paratransit, Inc."
+ntd_transit_energy_annual,ntd_mode:90232:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,4515.0,cng_gal_equivalent,"Solano County Transit, dba: SolTrans"
+ntd_transit_energy_annual,ntd_mode:90306:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,182479.0,cng_gal_equivalent,Stanislaus Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:90310:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,173058.0,cng_gal_equivalent,Tulare County Regional Transit Agency
+ntd_transit_energy_annual,ntd_mode:99423:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,364447.0,cng_gal_equivalent,"City of Glendale, dba: Beeline Bus/Dial-A-Ride"
+ntd_transit_energy_annual,ntd_mode:99424:MB:PT,cng_gal_equivalent,2025-01-01T00:00:00Z,318107.0,cng_gal_equivalent,"City of Pasadena, dba: Pasadena Transit"
+ntd_transit_energy_annual,ntd_mode:00001:MB:DO,electric_battery,2025-01-01T00:00:00Z,2203.762,electric_battery,"King County, dba: King County Metro"
+ntd_transit_energy_annual,ntd_mode:00002:MB:DO,electric_battery,2025-01-01T00:00:00Z,3698.971,electric_battery,Spokane Transit Authority
+ntd_transit_energy_annual,ntd_mode:00003:MB:DO,electric_battery,2025-01-01T00:00:00Z,210.689,electric_battery,"Pierce County Transportation Benefit Area Authority, dba: Pierce Transit"
+ntd_transit_energy_annual,ntd_mode:00005:MB:DO,electric_battery,2025-01-01T00:00:00Z,1612.285,electric_battery,"City of Everett, dba: Everett Transit"
+ntd_transit_energy_annual,ntd_mode:00007:MB:DO,electric_battery,2025-01-01T00:00:00Z,1656.616,electric_battery,Lane Transit District
+ntd_transit_energy_annual,ntd_mode:00008:MB:DO,electric_battery,2025-01-01T00:00:00Z,1721.105,electric_battery,"Tri-County Metropolitan Transportation District of Oregon, dba: TriMet"
+ntd_transit_energy_annual,ntd_mode:00011:MB:PT,electric_battery,2025-01-01T00:00:00Z,477.773,electric_battery,Valley Regional Transit
+ntd_transit_energy_annual,ntd_mode:00018:MB:DO,electric_battery,2025-01-01T00:00:00Z,17.638,electric_battery,Ben Franklin Transit
+ntd_transit_energy_annual,ntd_mode:00020:MB:DO,electric_battery,2025-01-01T00:00:00Z,153.656,electric_battery,"Kitsap County Public Transportation Benefit Area Authority, dba: Kitsap Transit"
+ntd_transit_energy_annual,ntd_mode:00021:MB:DO,electric_battery,2025-01-01T00:00:00Z,535.439,electric_battery,Whatcom Transportation Authority
+ntd_transit_energy_annual,ntd_mode:00024:MB:DO,electric_battery,2025-01-01T00:00:00Z,538.838,electric_battery,"Clark County Public Transportation Benefit Area Authority, dba: C-TRAN"
+ntd_transit_energy_annual,ntd_mode:00025:MB:DO,electric_battery,2025-01-01T00:00:00Z,2396.951,electric_battery,"Salem Area Mass Transit District, dba: Salem-Keizer Transit or Cherriots"
+ntd_transit_energy_annual,ntd_mode:00029:MB:DO,electric_battery,2025-01-01T00:00:00Z,33.423,electric_battery,"Snohomish County Public Transportation Benefit Area Corporation, dba: Community Transit"
+ntd_transit_energy_annual,ntd_mode:00043:MB:DO,electric_battery,2025-01-01T00:00:00Z,2210.353,electric_battery,"Chelan Douglas PTBA, dba: Link Transit"
+ntd_transit_energy_annual,ntd_mode:00046:MB:DO,electric_battery,2025-01-01T00:00:00Z,100.841,electric_battery,"City of Wilsonville, dba: South Metro Area Regional Transit"
+ntd_transit_energy_annual,ntd_mode:10001:MB:DO,electric_battery,2025-01-01T00:00:00Z,1168.242,electric_battery,"Rhode Island Public Transit Authority, dba: RIPTA"
+ntd_transit_energy_annual,ntd_mode:10004:MB:PT,electric_battery,2025-01-01T00:00:00Z,17.233,electric_battery,Brockton Area Transit Authority
+ntd_transit_energy_annual,ntd_mode:10008:MB:PT,electric_battery,2025-01-01T00:00:00Z,839.254,electric_battery,Pioneer Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:10016:MB:DO,electric_battery,2025-01-01T00:00:00Z,17.942,electric_battery,"Greater Portland Transit District, dba: METRO"
+ntd_transit_energy_annual,ntd_mode:10048:MB:DO,electric_battery,2025-01-01T00:00:00Z,358.986,electric_battery,"Connecticut Department of Transportation - CTTRANSIT - Hartford Division, dba: CTTransit"
+ntd_transit_energy_annual,ntd_mode:10050:MB:DO,electric_battery,2025-01-01T00:00:00Z,34.782,electric_battery,Greater Bridgeport Transit Authority
+ntd_transit_energy_annual,ntd_mode:10055:MB:DO,electric_battery,2025-01-01T00:00:00Z,833.809,electric_battery,"Connecticut Department of Transportation - CTTRANSIT New Haven Division, dba: CTTransit"
+ntd_transit_energy_annual,ntd_mode:10056:MB:DO,electric_battery,2025-01-01T00:00:00Z,565.293,electric_battery,"Connecticut Department of Transportation - CTTRANSIT Stamford Division, dba: CTTransit"
+ntd_transit_energy_annual,ntd_mode:10064:MB:PT,electric_battery,2025-01-01T00:00:00Z,335.731,electric_battery,Greater Attleboro-Taunton Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:10066:MB:DO,electric_battery,2025-01-01T00:00:00Z,114.863,electric_battery,Green Mountain Transit Authority
+ntd_transit_energy_annual,ntd_mode:10107:MB:DO,electric_battery,2025-01-01T00:00:00Z,1.12,electric_battery,Milford Transit District
+ntd_transit_energy_annual,ntd_mode:10128:MB:DO,electric_battery,2025-01-01T00:00:00Z,24.548,electric_battery,"Connecticut Department of Transportation- CTTransit Waterbury- NET, dba: CTTransit"
+ntd_transit_energy_annual,ntd_mode:10183:MB:DO,electric_battery,2025-01-01T00:00:00Z,521.684,electric_battery,"Woods Hole, Martha's Vineyard and Nantucket Steamship Authority, dba: The Steamship Authority"
+ntd_transit_energy_annual,ntd_mode:20002:MB:DO,electric_battery,2025-01-01T00:00:00Z,193.226,electric_battery,Capital District Transportation Authority
+ntd_transit_energy_annual,ntd_mode:20003:MB:DO,electric_battery,2025-01-01T00:00:00Z,53.0,electric_battery,"Broome County, dba: BC Transit"
+ntd_transit_energy_annual,ntd_mode:20004:MB:DO,electric_battery,2025-01-01T00:00:00Z,1139.656,electric_battery,"Niagara Frontier Transportation Authority, dba: NFTA - Metro Bus & Rail"
+ntd_transit_energy_annual,ntd_mode:20008:MB:DO,electric_battery,2025-01-01T00:00:00Z,2283.129,electric_battery,MTA New York City Transit
+ntd_transit_energy_annual,ntd_mode:20076:MB:PT,electric_battery,2025-01-01T00:00:00Z,345.267,electric_battery,"Westchester County, dba: Westchester County - Bee Line"
+ntd_transit_energy_annual,ntd_mode:20080:MB:DO,electric_battery,2025-01-01T00:00:00Z,807.499,electric_battery,New Jersey Transit Corporation
+ntd_transit_energy_annual,ntd_mode:20113:MB:DO,electric_battery,2025-01-01T00:00:00Z,528.688,electric_battery,Regional Transit Service
+ntd_transit_energy_annual,ntd_mode:20145:MB:DO,electric_battery,2025-01-01T00:00:00Z,101.433,electric_battery,Tompkins Consolidated Area Transit
+ntd_transit_energy_annual,ntd_mode:20178:MB:DO,electric_battery,2025-01-01T00:00:00Z,194.952,electric_battery,"Ulster County, dba: Ulster County Area Transit"
+ntd_transit_energy_annual,ntd_mode:20206:MB:PT,electric_battery,2025-01-01T00:00:00Z,198.744,electric_battery,"County of Nassau, dba: Nassau Inter County Express"
+ntd_transit_energy_annual,ntd_mode:30022:MB:DO,electric_battery,2025-01-01T00:00:00Z,748.824,electric_battery,Pittsburgh Regional Transit
+ntd_transit_energy_annual,ntd_mode:30030:MB:DO,electric_battery,2025-01-01T00:00:00Z,193.589,electric_battery,"Washington Metropolitan Area Transit Authority, dba: Washington Metro"
+ntd_transit_energy_annual,ntd_mode:30051:MB:DO,electric_battery,2025-01-01T00:00:00Z,0.004,electric_battery,"Montgomery County, Maryland, dba: Ride On"
+ntd_transit_energy_annual,ntd_mode:30068:MB:PT,electric_battery,2025-01-01T00:00:00Z,390.932,electric_battery,"Fairfax County, VA, dba: Fairfax Connector Bus System"
+ntd_transit_energy_annual,ntd_mode:30071:MB:DO,electric_battery,2025-01-01T00:00:00Z,662.4,electric_battery,"City of Alexandria, dba: DASH"
+ntd_transit_energy_annual,ntd_mode:30072:MB:DO,electric_battery,2025-01-01T00:00:00Z,184.027,electric_battery,"Frederick County, Maryland, dba: TransIt Services of Frederick"
+ntd_transit_energy_annual,ntd_mode:30075:MB:DO,electric_battery,2025-01-01T00:00:00Z,28.641,electric_battery,Delaware Transit Corporation
+ntd_transit_energy_annual,ntd_mode:30075:MB:PT,electric_battery,2025-01-01T00:00:00Z,159.3,electric_battery,Delaware Transit Corporation
+ntd_transit_energy_annual,ntd_mode:30083:MB:DO,electric_battery,2025-01-01T00:00:00Z,0.0,electric_battery,"Transportation District Commission of Hampton Roads, dba: Hampton Roads Transit"
+ntd_transit_energy_annual,ntd_mode:30085:MB:PT,electric_battery,2025-01-01T00:00:00Z,56.69,electric_battery,"Prince George's County, Maryland, dba: Prince George's County Transit/TheBus"
+ntd_transit_energy_annual,ntd_mode:30091:MB:DO,electric_battery,2025-01-01T00:00:00Z,295.915,electric_battery,"Town of Blacksburg, dba: Blacksburg Transit"
+ntd_transit_energy_annual,ntd_mode:30112:MB:PT,electric_battery,2025-01-01T00:00:00Z,0.0,electric_battery,"District Department of Transportation, dba: DC Circulator, DC Streetcar"
+ntd_transit_energy_annual,ntd_mode:30205:MB:DO,electric_battery,2025-01-01T00:00:00Z,1.024,electric_battery,"Transit Management of Central Maryland, Inc., dba: Regional Transportation Agency of Central Maryland"
+ntd_transit_energy_annual,ntd_mode:40001:MB:DO,electric_battery,2025-01-01T00:00:00Z,832.23,electric_battery,Chattanooga Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40002:MB:DO,electric_battery,2025-01-01T00:00:00Z,772.954,electric_battery,"City of Knoxville, dba: Knoxville Area Transit"
+ntd_transit_energy_annual,ntd_mode:40003:MB:DO,electric_battery,2025-01-01T00:00:00Z,0.049,electric_battery,"City of Memphis, dba: Memphis Area Transit Authority"
+ntd_transit_energy_annual,ntd_mode:40004:MB:DO,electric_battery,2025-01-01T00:00:00Z,6.036,electric_battery,"Metropolitan Transit Authority, dba: WeGo Public Transit"
+ntd_transit_energy_annual,ntd_mode:40005:MB:PT,electric_battery,2025-01-01T00:00:00Z,57.734,electric_battery,"City of Asheville, dba: ART (Asheville Rides Transit)"
+ntd_transit_energy_annual,ntd_mode:40007:MB:PT,electric_battery,2025-01-01T00:00:00Z,43.604,electric_battery,"City of Raleigh, dba: GoRaleigh"
+ntd_transit_energy_annual,ntd_mode:40008:MB:PT,electric_battery,2025-01-01T00:00:00Z,1182.748,electric_battery,City of Charlotte North Carolina
+ntd_transit_energy_annual,ntd_mode:40009:MB:DO,electric_battery,2025-01-01T00:00:00Z,1.899,electric_battery,"City of Fayetteville, dba: Fayetteville Area System of Transit"
+ntd_transit_energy_annual,ntd_mode:40014:MB:DO,electric_battery,2025-01-01T00:00:00Z,31.357,electric_battery,"Ms Coast Transportation Authority, dba: COAST TRANSIT AUTHORITY"
+ntd_transit_energy_annual,ntd_mode:40017:MB:DO,electric_battery,2025-01-01T00:00:00Z,264.197,electric_battery,"Lexington Transit Authority, dba: Lextran"
+ntd_transit_energy_annual,ntd_mode:40018:MB:DO,electric_battery,2025-01-01T00:00:00Z,13.172,electric_battery,Transit Authority of River City
+ntd_transit_energy_annual,ntd_mode:40021:MB:DO,electric_battery,2025-01-01T00:00:00Z,3.968,electric_battery,"City of Albany, dba: Albany Transit System"
+ntd_transit_energy_annual,ntd_mode:40022:MB:DO,electric_battery,2025-01-01T00:00:00Z,37.033,electric_battery,Metropolitan Atlanta Rapid Transit Authority
+ntd_transit_energy_annual,ntd_mode:40023:MB:PT,electric_battery,2025-01-01T00:00:00Z,82.581,electric_battery,"Augusta Richmond County Transit Department, dba: Augusta Transit"
+ntd_transit_energy_annual,ntd_mode:40025:MB:DO,electric_battery,2025-01-01T00:00:00Z,180.712,electric_battery,Chatham Area Transit Authority
+ntd_transit_energy_annual,ntd_mode:40027:MB:DO,electric_battery,2025-01-01T00:00:00Z,3810.45,electric_battery,Pinellas Suncoast Transit Authority
+ntd_transit_energy_annual,ntd_mode:40029:MB:DO,electric_battery,2025-01-01T00:00:00Z,0.0,electric_battery,"Broward County Board of County Commissioners, dba: Broward County Transit Division"
+ntd_transit_energy_annual,ntd_mode:40030:MB:DO,electric_battery,2025-01-01T00:00:00Z,59.575,electric_battery,"City of Gainesville, FL, dba: Regional Transit System"
+ntd_transit_energy_annual,ntd_mode:40034:MB:DO,electric_battery,2025-01-01T00:00:00Z,1212.0,electric_battery,County of Miami-Dade
+ntd_transit_energy_annual,ntd_mode:40036:MB:DO,electric_battery,2025-01-01T00:00:00Z,655.942,electric_battery,City of Tallahassee
+ntd_transit_energy_annual,ntd_mode:40040:MB:DO,electric_battery,2025-01-01T00:00:00Z,5.323,electric_battery,Jacksonville Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40040:MB:PT,electric_battery,2025-01-01T00:00:00Z,69.245,electric_battery,Jacksonville Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40042:MB:DO,electric_battery,2025-01-01T00:00:00Z,75.187,electric_battery,Birmingham-Jefferson County Transit Authority
+ntd_transit_energy_annual,ntd_mode:40051:MB:DO,electric_battery,2025-01-01T00:00:00Z,387.681,electric_battery,"Town of Chapel Hill, dba: Chapel Hill Transit"
+ntd_transit_energy_annual,ntd_mode:40053:MB:DO,electric_battery,2025-01-01T00:00:00Z,74.98,electric_battery,"Greenville Transit Authority, dba: Greenlink"
+ntd_transit_energy_annual,ntd_mode:40087:MB:PT,electric_battery,2025-01-01T00:00:00Z,664.008,electric_battery,"City of Durham, dba: GoDurham"
+ntd_transit_energy_annual,ntd_mode:40093:MB:PT,electric_battery,2025-01-01T00:00:00Z,194.546,electric_battery,"City of Greensboro, dba: Greensboro Transit Agency"
+ntd_transit_energy_annual,ntd_mode:40110:MB:PT,electric_battery,2025-01-01T00:00:00Z,1412.54,electric_battery,Charleston Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd_mode:40180:MB:DO,electric_battery,2025-01-01T00:00:00Z,804.183,electric_battery,"University of Georgia, dba: Transportation and Parking Services"
+ntd_transit_energy_annual,ntd_mode:40252:MB:PT,electric_battery,2025-01-01T00:00:00Z,78.414,electric_battery,"City Of Burlington, dba: Link Transit"
+ntd_transit_energy_annual,ntd_mode:50002:MB:DO,electric_battery,2025-01-01T00:00:00Z,33.976,electric_battery,"City of Green Bay, dba: Green Bay Metro"
+ntd_transit_energy_annual,ntd_mode:50004:MB:DO,electric_battery,2025-01-01T00:00:00Z,9.785,electric_battery,"City of La Crosse, dba: City Of La Crosse MTU"
+ntd_transit_energy_annual,ntd_mode:50005:MB:DO,electric_battery,2025-01-01T00:00:00Z,3255.777,electric_battery,City of Madison
+ntd_transit_energy_annual,ntd_mode:50006:MB:DO,electric_battery,2025-01-01T00:00:00Z,21.476,electric_battery,"City of Racine, Wisconsin, dba: RYDE Racine"
+ntd_transit_energy_annual,ntd_mode:50008:MB:PT,electric_battery,2025-01-01T00:00:00Z,1852.757,electric_battery,"Milwaukee County, dba: Milwaukee County Transit System"
+ntd_transit_energy_annual,ntd_mode:50010:MB:DO,electric_battery,2025-01-01T00:00:00Z,199.69,electric_battery,METRO Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50016:MB:DO,electric_battery,2025-01-01T00:00:00Z,1599.939,electric_battery,Central Ohio Transit Authority
+ntd_transit_energy_annual,ntd_mode:50022:MB:DO,electric_battery,2025-01-01T00:00:00Z,64.678,electric_battery,Toledo Area Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50024:MB:DO,electric_battery,2025-01-01T00:00:00Z,1.178,electric_battery,Western Reserve Transit Authority
+ntd_transit_energy_annual,ntd_mode:50025:MB:DO,electric_battery,2025-01-01T00:00:00Z,148.991,electric_battery,"Duluth Transit Authority, dba: DTA"
+ntd_transit_energy_annual,ntd_mode:50027:MB:DO,electric_battery,2025-01-01T00:00:00Z,140.378,electric_battery,Metro Transit
+ntd_transit_energy_annual,ntd_mode:50031:MB:DO,electric_battery,2025-01-01T00:00:00Z,53.282,electric_battery,Suburban Mobility Authority for Regional Transportation
+ntd_transit_energy_annual,ntd_mode:50045:MB:DO,electric_battery,2025-01-01T00:00:00Z,18.998,electric_battery,Gary Public Transportation Corporation
+ntd_transit_energy_annual,ntd_mode:50047:MB:DO,electric_battery,2025-01-01T00:00:00Z,98.684,electric_battery,"Bloomington-Normal Public Transit System, dba: Connect Transit"
+ntd_transit_energy_annual,ntd_mode:50056:MB:DO,electric_battery,2025-01-01T00:00:00Z,2.756,electric_battery,"Greater Peoria Mass Transit District, dba: CityLink"
+ntd_transit_energy_annual,ntd_mode:50057:MB:DO,electric_battery,2025-01-01T00:00:00Z,418.199,electric_battery,Rock Island County Metropolitan Mass Transit District
+ntd_transit_energy_annual,ntd_mode:50058:MB:DO,electric_battery,2025-01-01T00:00:00Z,194.062,electric_battery,Rockford Mass Transit District
+ntd_transit_energy_annual,ntd_mode:50066:MB:DO,electric_battery,2025-01-01T00:00:00Z,406.403,electric_battery,Chicago Transit Authority
+ntd_transit_energy_annual,ntd_mode:50092:MB:PT,electric_battery,2025-01-01T00:00:00Z,136.532,electric_battery,"City of Rochester, Minnesota, dba: Rochester Public Transit"
+ntd_transit_energy_annual,ntd_mode:50110:MB:DO,electric_battery,2025-01-01T00:00:00Z,204.54,electric_battery,"Bloomington Public Transportation Corporation, dba: Bloomington Transit"
+ntd_transit_energy_annual,ntd_mode:50113:MB:DO,electric_battery,2025-01-01T00:00:00Z,27.668,electric_battery,"Pace, the Suburban Bus Division of the Regional Transportation Authority, dba: Pace Suburban Bus"
+ntd_transit_energy_annual,ntd_mode:50117:MB:DO,electric_battery,2025-01-01T00:00:00Z,895.197,electric_battery,Laketran
+ntd_transit_energy_annual,ntd_mode:50119:MB:DO,electric_battery,2025-01-01T00:00:00Z,0.0,electric_battery,"City of Detroit, dba: Detroit Department of Transportation"
+ntd_transit_energy_annual,ntd_mode:50148:MB:DO,electric_battery,2025-01-01T00:00:00Z,17.335,electric_battery,"Blue Water Area Transportation Commission, dba: Blue Water Area Transit"
+ntd_transit_energy_annual,ntd_mode:50158:MB:DO,electric_battery,2025-01-01T00:00:00Z,397.53,electric_battery,University of Michigan Parking and Transportation Services
+ntd_transit_energy_annual,ntd_mode:60007:MB:DO,electric_battery,2025-01-01T00:00:00Z,10.28,electric_battery,"Fort Worth Transportation Authority, dba: Trinity Metro"
+ntd_transit_energy_annual,ntd_mode:60008:MB:DO,electric_battery,2025-01-01T00:00:00Z,629.614,electric_battery,"Metropolitan Transit Authority of Harris County, Texas, dba: METRO"
+ntd_transit_energy_annual,ntd_mode:60010:MB:DO,electric_battery,2025-01-01T00:00:00Z,0.0,electric_battery,"City of Lubbock, dba: Citibus"
+ntd_transit_energy_annual,ntd_mode:60011:MB:DO,electric_battery,2025-01-01T00:00:00Z,366.0,electric_battery,"VIA Metropolitan Transit, dba: VIA"
+ntd_transit_energy_annual,ntd_mode:60017:MB:DO,electric_battery,2025-01-01T00:00:00Z,12.242,electric_battery,"Central Oklahoma Transportation and Parking Authority, dba: EMBARK"
+ntd_transit_energy_annual,ntd_mode:60018:MB:DO,electric_battery,2025-01-01T00:00:00Z,0.0,electric_battery,"Metropolitan Tulsa Transit Authority, dba: Tulsa Transit, MetroLink Tulsa"
+ntd_transit_energy_annual,ntd_mode:60019:MB:DO,electric_battery,2025-01-01T00:00:00Z,117.352,electric_battery,"City of Albuquerque, dba: ABQRIDE"
+ntd_transit_energy_annual,ntd_mode:60022:MB:DO,electric_battery,2025-01-01T00:00:00Z,460.2,electric_battery,Capital Area Transit System
+ntd_transit_energy_annual,ntd_mode:60024:MB:DO,electric_battery,2025-01-01T00:00:00Z,0.0,electric_battery,"City of Shreveport, dba: SporTran"
+ntd_transit_energy_annual,ntd_mode:60033:MB:DO,electric_battery,2025-01-01T00:00:00Z,36.35,electric_battery,"Rock Region Metropolitan Transit Authority, dba: Rock Region METRO"
+ntd_transit_energy_annual,ntd_mode:60048:MB:PT,electric_battery,2025-01-01T00:00:00Z,1246.473,electric_battery,"Capital Metropolitan Transportation Authority, dba: Capital Metro"
+ntd_transit_energy_annual,ntd_mode:60273:MB:DO,electric_battery,2025-01-01T00:00:00Z,130.1,electric_battery,University of Texas Rio Grande Valley
+ntd_transit_energy_annual,ntd_mode:60278:MB:DO,electric_battery,2025-01-01T00:00:00Z,26.09,electric_battery,Texas A&M University
+ntd_transit_energy_annual,ntd_mode:70001:MB:DO,electric_battery,2025-01-01T00:00:00Z,34.742,electric_battery,"City of Lincoln, dba: StarTran"
+ntd_transit_energy_annual,ntd_mode:70002:MB:DO,electric_battery,2025-01-01T00:00:00Z,35.838,electric_battery,"Regional Metropolitan Transit Authority of Omaha, dba: Metro Transit"
+ntd_transit_energy_annual,ntd_mode:70003:MB:DO,electric_battery,2025-01-01T00:00:00Z,75.28,electric_battery,"City of Springfield, dba: City Utilities of Springfield MO"
+ntd_transit_energy_annual,ntd_mode:70005:MB:DO,electric_battery,2025-01-01T00:00:00Z,313.045,electric_battery,Kansas City Area Transportation Authority
+ntd_transit_energy_annual,ntd_mode:70006:MB:DO,electric_battery,2025-01-01T00:00:00Z,1158.72,electric_battery,"Bi-State Development Agency of the Missouri-Illinois Metropolitan District, dba: (St. Louis) Metro"
+ntd_transit_energy_annual,ntd_mode:70010:MB:DO,electric_battery,2025-01-01T00:00:00Z,0.0,electric_battery,Des Moines Area Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:70015:MB:DO,electric_battery,2025-01-01T00:00:00Z,405.148,electric_battery,"City of Wichita, dba: Wichita Transit"
+ntd_transit_energy_annual,ntd_mode:70016:MB:DO,electric_battery,2025-01-01T00:00:00Z,120.61,electric_battery,"City of Columbia, dba: GoCOMO"
+ntd_transit_energy_annual,ntd_mode:70018:MB:DO,electric_battery,2025-01-01T00:00:00Z,95.078,electric_battery,"City of Iowa City, dba: Iowa City Transit"
+ntd_transit_energy_annual,ntd_mode:70041:MB:DO,electric_battery,2025-01-01T00:00:00Z,98.736,electric_battery,"Ames Transit Agency, dba: CyRide"
+ntd_transit_energy_annual,ntd_mode:70048:MB:PT,electric_battery,2025-01-01T00:00:00Z,436.194,electric_battery,"City of Lawrence, dba: Lawrence Transit"
+ntd_transit_energy_annual,ntd_mode:80001:MB:DO,electric_battery,2025-01-01T00:00:00Z,2377.631,electric_battery,Utah Transit Authority
+ntd_transit_energy_annual,ntd_mode:80004:MB:DO,electric_battery,2025-01-01T00:00:00Z,12.406,electric_battery,"City of Billings, dba: Billings Metropolitan Transit System"
+ntd_transit_energy_annual,ntd_mode:80005:MB:PT,electric_battery,2025-01-01T00:00:00Z,44.936,electric_battery,"City of Colorado Springs, dba: Mountain Metropolitan Transit"
+ntd_transit_energy_annual,ntd_mode:80006:MB:DO,electric_battery,2025-01-01T00:00:00Z,207.771,electric_battery,"Denver Regional Transportation District, dba: RTD-Denver"
+ntd_transit_energy_annual,ntd_mode:80006:MB:PT,electric_battery,2025-01-01T00:00:00Z,76.689,electric_battery,"Denver Regional Transportation District, dba: RTD-Denver"
+ntd_transit_energy_annual,ntd_mode:80009:MB:DO,electric_battery,2025-01-01T00:00:00Z,1005.296,electric_battery,"Missoula Urban Transportation District, dba: Mountain Line"
+ntd_transit_energy_annual,ntd_mode:80011:MB:DO,electric_battery,2025-01-01T00:00:00Z,330.979,electric_battery,"City of Fort Collins, dba: Transfort"
+ntd_transit_energy_annual,ntd_mode:80107:MB:DO,electric_battery,2025-01-01T00:00:00Z,125.609,electric_battery,"University of Montana, dba: ASUM Transportation"
+ntd_transit_energy_annual,ntd_mode:90001:MB:PT,electric_battery,2025-01-01T00:00:00Z,859.633,electric_battery,Regional Transportation Commission of Washoe County
+ntd_transit_energy_annual,ntd_mode:90002:MB:PT,electric_battery,2025-01-01T00:00:00Z,1432.597,electric_battery,City and County of Honolulu
+ntd_transit_energy_annual,ntd_mode:90006:MB:DO,electric_battery,2025-01-01T00:00:00Z,53.052,electric_battery,Santa Cruz Metropolitan Transit District
+ntd_transit_energy_annual,ntd_mode:90008:MB:DO,electric_battery,2025-01-01T00:00:00Z,849.886,electric_battery,"City of Santa Monica, dba: Big Blue Bus"
+ntd_transit_energy_annual,ntd_mode:90009:MB:DO,electric_battery,2025-01-01T00:00:00Z,724.337,electric_battery,"San Mateo County Transit District, dba: SamTrans"
+ntd_transit_energy_annual,ntd_mode:90012:MB:DO,electric_battery,2025-01-01T00:00:00Z,1537.03,electric_battery,"San Joaquin Regional Transit District, dba: San Joaquin RTD"
+ntd_transit_energy_annual,ntd_mode:90013:MB:DO,electric_battery,2025-01-01T00:00:00Z,0.0,electric_battery,"Santa Clara Valley Transportation Authority, dba: Valley Transportation Authority"
+ntd_transit_energy_annual,ntd_mode:90014:MB:DO,electric_battery,2025-01-01T00:00:00Z,1276.952,electric_battery,"Alameda-Contra Costa Transit District, dba: AC Transit"
+ntd_transit_energy_annual,ntd_mode:90015:MB:DO,electric_battery,2025-01-01T00:00:00Z,324.107,electric_battery,"City and County of San Francisco, dba: San Francisco Municipal Transportation Agency"
+ntd_transit_energy_annual,ntd_mode:90017:MB:DO,electric_battery,2025-01-01T00:00:00Z,171.231,electric_battery,"City of Santa Rosa, dba: Santa Rosa CityBus"
+ntd_transit_energy_annual,ntd_mode:90019:MB:DO,electric_battery,2025-01-01T00:00:00Z,26.406,electric_battery,"Sacramento Regional Transit District, dba: Sacramento RT"
+ntd_transit_energy_annual,ntd_mode:90020:MB:DO,electric_battery,2025-01-01T00:00:00Z,373.999,electric_battery,Santa Barbara Metropolitan Transit District
+ntd_transit_energy_annual,ntd_mode:90022:MB:DO,electric_battery,2025-01-01T00:00:00Z,356.752,electric_battery,"City of Norwalk, dba: Norwalk Transit System"
+ntd_transit_energy_annual,ntd_mode:90023:MB:DO,electric_battery,2025-01-01T00:00:00Z,2611.548,electric_battery,Long Beach Transit
+ntd_transit_energy_annual,ntd_mode:90026:MB:DO,electric_battery,2025-01-01T00:00:00Z,422.261,electric_battery,San Diego Metropolitan Transit System
+ntd_transit_energy_annual,ntd_mode:90026:MB:PT,electric_battery,2025-01-01T00:00:00Z,1175.368,electric_battery,San Diego Metropolitan Transit System
+ntd_transit_energy_annual,ntd_mode:90027:MB:DO,electric_battery,2025-01-01T00:00:00Z,32.011,electric_battery,"City of Fresno, dba: Fresno Area Express"
+ntd_transit_energy_annual,ntd_mode:90029:MB:DO,electric_battery,2025-01-01T00:00:00Z,281.397,electric_battery,"Omnitrans, dba: OMNI"
+ntd_transit_energy_annual,ntd_mode:90030:MB:DO,electric_battery,2025-01-01T00:00:00Z,0.544,electric_battery,North County Transit District
+ntd_transit_energy_annual,ntd_mode:90030:MB:PT,electric_battery,2025-01-01T00:00:00Z,305.445,electric_battery,North County Transit District
+ntd_transit_energy_annual,ntd_mode:90033:MB:PT,electric_battery,2025-01-01T00:00:00Z,9.303,electric_battery,"City of Tucson, dba: Sun Tran"
+ntd_transit_energy_annual,ntd_mode:90036:MB:DO,electric_battery,2025-01-01T00:00:00Z,361.969,electric_battery,Orange County Transportation Authority
+ntd_transit_energy_annual,ntd_mode:90039:MB:DO,electric_battery,2025-01-01T00:00:00Z,88.913,electric_battery,"City of Culver City, dba: Culver CityBus"
+ntd_transit_energy_annual,ntd_mode:90042:MB:DO,electric_battery,2025-01-01T00:00:00Z,187.545,electric_battery,"City of Gardena, dba: GTrans"
+ntd_transit_energy_annual,ntd_mode:90043:MB:DO,electric_battery,2025-01-01T00:00:00Z,27.111,electric_battery,"City of Commerce, dba: City of Commerce Transit"
+ntd_transit_energy_annual,ntd_mode:90045:MB:PT,electric_battery,2025-01-01T00:00:00Z,109.852,electric_battery,Regional Transportation Commission of Southern Nevada
+ntd_transit_energy_annual,ntd_mode:90062:MB:DO,electric_battery,2025-01-01T00:00:00Z,67.563,electric_battery,Monterey-Salinas Transit
+ntd_transit_energy_annual,ntd_mode:90078:MB:DO,electric_battery,2025-01-01T00:00:00Z,54.047,electric_battery,"Central Contra Costa Transit Authority, dba: County Connection"
+ntd_transit_energy_annual,ntd_mode:90079:MB:DO,electric_battery,2025-01-01T00:00:00Z,133.093,electric_battery,"SunLine Transit Agency, dba: SunLine"
+ntd_transit_energy_annual,ntd_mode:90087:MB:PT,electric_battery,2025-01-01T00:00:00Z,168.794,electric_battery,"City of Santa Maria, dba: Santa Maria Regional Transit"
+ntd_transit_energy_annual,ntd_mode:90088:MB:PT,electric_battery,2025-01-01T00:00:00Z,92.11,electric_battery,"Napa Valley Transportation Authority, dba: NVTA"
+ntd_transit_energy_annual,ntd_mode:90089:MB:PT,electric_battery,2025-01-01T00:00:00Z,158.357,electric_battery,"County of Sonoma, dba: Sonoma County Transit"
+ntd_transit_energy_annual,ntd_mode:90090:MB:PT,electric_battery,2025-01-01T00:00:00Z,17.593,electric_battery,Yolo County Transportation District
+ntd_transit_energy_annual,ntd_mode:90091:MB:PT,electric_battery,2025-01-01T00:00:00Z,196.61,electric_battery,"City of Visalia, dba: Visalia Transit"
+ntd_transit_energy_annual,ntd_mode:90092:MB:PT,electric_battery,2025-01-01T00:00:00Z,63.434,electric_battery,"City of Fairfield, California, dba: FAST Transit"
+ntd_transit_energy_annual,ntd_mode:90121:MB:PT,electric_battery,2025-01-01T00:00:00Z,7045.274,electric_battery,Antelope Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:90142:MB:DO,electric_battery,2025-01-01T00:00:00Z,381.512,electric_battery,"University of California, Davis, dba: Unitrans"
+ntd_transit_energy_annual,ntd_mode:90146:MB:PT,electric_battery,2025-01-01T00:00:00Z,585.474,electric_battery,Foothill Transit
+ntd_transit_energy_annual,ntd_mode:90147:MB:PT,electric_battery,2025-01-01T00:00:00Z,2941.384,electric_battery,City of Los Angeles
+ntd_transit_energy_annual,ntd_mode:90148:MB:PT,electric_battery,2025-01-01T00:00:00Z,491.573,electric_battery,Victor Valley Transit Authority
+ntd_transit_energy_annual,ntd_mode:90154:MB:DO,electric_battery,2025-01-01T00:00:00Z,204.379,electric_battery,"Los Angeles County Metropolitan Transportation Authority, dba: Metro"
+ntd_transit_energy_annual,ntd_mode:90156:MB:PT,electric_battery,2025-01-01T00:00:00Z,71.756,electric_battery,"City of San Luis Obispo, dba: SLO Transit"
+ntd_transit_energy_annual,ntd_mode:90162:MB:PT,electric_battery,2025-01-01T00:00:00Z,161.802,electric_battery,"The Eastern Contra Costa Transit Authority, dba: Tri Delta Transit"
+ntd_transit_energy_annual,ntd_mode:90173:MB:PT,electric_battery,2025-01-01T00:00:00Z,309.457,electric_battery,"Transit Joint Powers Authority for Merced County, dba: Merced The Bus"
+ntd_transit_energy_annual,ntd_mode:90206:MB:DO,electric_battery,2025-01-01T00:00:00Z,166.332,electric_battery,San Luis Obispo Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:90211:MB:PT,electric_battery,2025-01-01T00:00:00Z,2056.057,electric_battery,"Anaheim Transportation Network, dba: Anaheim Regional Transportation"
+ntd_transit_energy_annual,ntd_mode:90219:MB:DO,electric_battery,2025-01-01T00:00:00Z,81.691,electric_battery,"Northern Arizona Intergovernmental Public Transportation Authority, dba: Mountain Line"
+ntd_transit_energy_annual,ntd_mode:90232:MB:PT,electric_battery,2025-01-01T00:00:00Z,66.049,electric_battery,"Solano County Transit, dba: SolTrans"
+ntd_transit_energy_annual,ntd_mode:90234:MB:PT,electric_battery,2025-01-01T00:00:00Z,366.967,electric_battery,"Marin County Transit District, dba: Marin Transit"
+ntd_transit_energy_annual,ntd_mode:90306:MB:PT,electric_battery,2025-01-01T00:00:00Z,130.805,electric_battery,Stanislaus Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:91092:MB:DO,electric_battery,2025-01-01T00:00:00Z,44.717,electric_battery,Tahoe Transportation District
+ntd_transit_energy_annual,ntd_mode:99424:MB:PT,electric_battery,2025-01-01T00:00:00Z,5.875,electric_battery,"City of Pasadena, dba: Pasadena Transit"
+ntd_transit_energy_annual,ntd_mode:30019:MB:DO,hydrogen,2025-01-01T00:00:00Z,6.927,hydrogen,Southeastern Pennsylvania Transportation Authority
+ntd_transit_energy_annual,ntd_mode:50011:MB:DO,hydrogen,2025-01-01T00:00:00Z,54.121,hydrogen,Stark Area Regional Transit Authority
+ntd_transit_energy_annual,ntd_mode:50032:MB:DO,hydrogen,2025-01-01T00:00:00Z,0.84,hydrogen,"Mass Transportation Authority, dba: MTA Flint"
+ntd_transit_energy_annual,ntd_mode:50060:MB:DO,hydrogen,2025-01-01T00:00:00Z,19.544,hydrogen,Champaign-Urbana Mass Transit District
+ntd_transit_energy_annual,ntd_mode:90001:MB:PT,hydrogen,2025-01-01T00:00:00Z,0.025,hydrogen,Regional Transportation Commission of Washoe County
+ntd_transit_energy_annual,ntd_mode:90004:MB:DO,hydrogen,2025-01-01T00:00:00Z,9.207,hydrogen,Golden Empire Transit District
+ntd_transit_energy_annual,ntd_mode:90009:MB:DO,hydrogen,2025-01-01T00:00:00Z,6.881,hydrogen,"San Mateo County Transit District, dba: SamTrans"
+ntd_transit_energy_annual,ntd_mode:90012:MB:DO,hydrogen,2025-01-01T00:00:00Z,10.613,hydrogen,"San Joaquin Regional Transit District, dba: San Joaquin RTD"
+ntd_transit_energy_annual,ntd_mode:90014:MB:DO,hydrogen,2025-01-01T00:00:00Z,100.772,hydrogen,"Alameda-Contra Costa Transit District, dba: AC Transit"
+ntd_transit_energy_annual,ntd_mode:90027:MB:DO,hydrogen,2025-01-01T00:00:00Z,2.904,hydrogen,"City of Fresno, dba: Fresno Area Express"
+ntd_transit_energy_annual,ntd_mode:90029:MB:DO,hydrogen,2025-01-01T00:00:00Z,5.246,hydrogen,"Omnitrans, dba: OMNI"
+ntd_transit_energy_annual,ntd_mode:90030:MB:DO,hydrogen,2025-01-01T00:00:00Z,0.0,hydrogen,North County Transit District
+ntd_transit_energy_annual,ntd_mode:90030:MB:PT,hydrogen,2025-01-01T00:00:00Z,16.96,hydrogen,North County Transit District
+ntd_transit_energy_annual,ntd_mode:90036:MB:DO,hydrogen,2025-01-01T00:00:00Z,15.224,hydrogen,Orange County Transportation Authority
+ntd_transit_energy_annual,ntd_mode:90045:MB:PT,hydrogen,2025-01-01T00:00:00Z,4.569,hydrogen,Regional Transportation Commission of Southern Nevada
+ntd_transit_energy_annual,ntd_mode:90079:MB:DO,hydrogen,2025-01-01T00:00:00Z,90.703,hydrogen,"SunLine Transit Agency, dba: SunLine"
+ntd_transit_energy_annual,ntd_mode:90146:MB:PT,hydrogen,2025-01-01T00:00:00Z,225.338,hydrogen,Foothill Transit

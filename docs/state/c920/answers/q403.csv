@@ -1,0 +1,51 @@
+# Chain 920, q403: How much of Iceland's electricity goes to aluminium smelters and other heavy industry, against its homes?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
+# Careful: Statistics Iceland, table IDN02101, generation in public power plants, 1976 to 2019 (the newest year held). Refused in part: the table gives generation only, not who uses it, so the smelters' share and the homes' are not answered.
+# hagstofa_iceland_power_annual: Retrieved: 20261024T102127Z (UTC) by warehouse/connectors/hagstofa_iceland_electricity.py; IDN02101 2026-10-24T10:14:30Z (updated 2015-12-10T10:41:00Z; source: Energy Authority: Documents OS-2018-T006-01; OS-2019-T006-01 from online data repository)
+# hagstofa_iceland_power_annual: Source: hagstofa:IDN02101 Statistics Iceland (Hagstofa Islands), from the National Energy Authority, https://px.hagstofa.is/pxen/pxweb/en/Umhverfi/Umhverfi__4_orkumal__2_framleidslaognotkun/
+# hagstofa_iceland_power_annual: File holds 88 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+hagstofa_iceland_power_annual,hagstofa:is,generation,1976-01-01T00:00:00Z,2421400.0,g1976,1976
+hagstofa_iceland_power_annual,hagstofa:is,generation,1977-01-01T00:00:00Z,2601900.0,g1977,1977
+hagstofa_iceland_power_annual,hagstofa:is,generation,1978-01-01T00:00:00Z,2673800.0,g1978,1978
+hagstofa_iceland_power_annual,hagstofa:is,generation,1979-01-01T00:00:00Z,2919100.0,g1979,1979
+hagstofa_iceland_power_annual,hagstofa:is,generation,1980-01-01T00:00:00Z,3142600.0,g1980,1980
+hagstofa_iceland_power_annual,hagstofa:is,generation,1981-01-01T00:00:00Z,3257900.0,g1981,1981
+hagstofa_iceland_power_annual,hagstofa:is,generation,1982-01-01T00:00:00Z,3574700.0,g1982,1982
+hagstofa_iceland_power_annual,hagstofa:is,generation,1983-01-01T00:00:00Z,3766000.0,g1983,1983
+hagstofa_iceland_power_annual,hagstofa:is,generation,1984-01-01T00:00:00Z,3914200.0,g1984,1984
+hagstofa_iceland_power_annual,hagstofa:is,generation,1985-01-01T00:00:00Z,3837400.0,g1985,1985
+hagstofa_iceland_power_annual,hagstofa:is,generation,1986-01-01T00:00:00Z,4057800.0,g1986,1986
+hagstofa_iceland_power_annual,hagstofa:is,generation,1987-01-01T00:00:00Z,4152000.0,g1987,1987
+hagstofa_iceland_power_annual,hagstofa:is,generation,1988-01-01T00:00:00Z,4415900.0,g1988,1988
+hagstofa_iceland_power_annual,hagstofa:is,generation,1989-01-01T00:00:00Z,4475200.0,g1989,1989
+hagstofa_iceland_power_annual,hagstofa:is,generation,1990-01-01T00:00:00Z,4447200.0,g1990,1990
+hagstofa_iceland_power_annual,hagstofa:is,generation,1991-01-01T00:00:00Z,4426700.0,g1991,1991
+hagstofa_iceland_power_annual,hagstofa:is,generation,1992-01-01T00:00:00Z,4540500.0,g1992,1992
+hagstofa_iceland_power_annual,hagstofa:is,generation,1993-01-01T00:00:00Z,4720800.0,g1993,1993
+hagstofa_iceland_power_annual,hagstofa:is,generation,1994-01-01T00:00:00Z,4773900.0,g1994,1994
+hagstofa_iceland_power_annual,hagstofa:is,generation,1995-01-01T00:00:00Z,4976800.0,g1995,1995
+hagstofa_iceland_power_annual,hagstofa:is,generation,1996-01-01T00:00:00Z,5112400.0,g1996,1996
+hagstofa_iceland_power_annual,hagstofa:is,generation,1997-01-01T00:00:00Z,5581000.0,g1997,1997
+hagstofa_iceland_power_annual,hagstofa:is,generation,1998-01-01T00:00:00Z,6275800.0,g1998,1998
+hagstofa_iceland_power_annual,hagstofa:is,generation,1999-01-01T00:00:00Z,7185400.0,g1999,1999
+hagstofa_iceland_power_annual,hagstofa:is,generation,2000-01-01T00:00:00Z,7679500.0,g2000,2000
+hagstofa_iceland_power_annual,hagstofa:is,generation,2001-01-01T00:00:00Z,8028700.0,g2001,2001
+hagstofa_iceland_power_annual,hagstofa:is,generation,2002-01-01T00:00:00Z,8411100.0,g2002,2002
+hagstofa_iceland_power_annual,hagstofa:is,generation,2003-01-01T00:00:00Z,8495000.0,g2003,2003
+hagstofa_iceland_power_annual,hagstofa:is,generation,2004-01-01T00:00:00Z,8618800.0,g2004,2004
+hagstofa_iceland_power_annual,hagstofa:is,generation,2005-01-01T00:00:00Z,8679600.0,g2005,2005
+hagstofa_iceland_power_annual,hagstofa:is,generation,2006-01-01T00:00:00Z,9924900.0,g2006,2006
+hagstofa_iceland_power_annual,hagstofa:is,generation,2007-01-01T00:00:00Z,11975700.0,g2007,2007
+hagstofa_iceland_power_annual,hagstofa:is,generation,2008-01-01T00:00:00Z,16467800.0,g2008,2008
+hagstofa_iceland_power_annual,hagstofa:is,generation,2009-01-01T00:00:00Z,16835300.0,g2009,2009
+hagstofa_iceland_power_annual,hagstofa:is,generation,2010-01-01T00:00:00Z,17059000.0,g2010,2010
+hagstofa_iceland_power_annual,hagstofa:is,generation,2011-01-01T00:00:00Z,17210400.0,g2011,2011
+hagstofa_iceland_power_annual,hagstofa:is,generation,2012-01-01T00:00:00Z,17548800.0,g2012,2012
+hagstofa_iceland_power_annual,hagstofa:is,generation,2013-01-01T00:00:00Z,18116300.0,g2013,2013
+hagstofa_iceland_power_annual,hagstofa:is,generation,2014-01-01T00:00:00Z,18122200.0,g2014,2014
+hagstofa_iceland_power_annual,hagstofa:is,generation,2015-01-01T00:00:00Z,18798570.0,g2015,2015
+hagstofa_iceland_power_annual,hagstofa:is,generation,2016-01-01T00:00:00Z,18548768.0,g2016,2016
+hagstofa_iceland_power_annual,hagstofa:is,generation,2017-01-01T00:00:00Z,19238533.0,g2017,2017
+hagstofa_iceland_power_annual,hagstofa:is,generation,2018-01-01T00:00:00Z,19828868.0,g2018,2018
+hagstofa_iceland_power_annual,hagstofa:is,generation,2019-01-01T00:00:00Z,19488835.0,g2019,2019

@@ -1,0 +1,77 @@
+{
+ "id": "bluemesa_bars",
+ "kind": "bars",
+ "title": "Water held in Colorado's Blue Mesa reservoir on 22 October: the most of 58 years, 2025, and 2026",
+ "titleLines": 3,
+ "source": "Source: Bureau of Reclamation (Upper Colorado Basin hydrodata, provisional) via ERW (usbr_crsp_reservoirs_daily). Blue Mesa Reservoir's storage on 22 October of each year held, 1969 to 2026; 22 October 2026 is the newest day held. An acre-foot is about 326,000 gallons.",
+ "rows": [
+  {
+   "label": "22 October 1970, the most",
+   "value": 785.25,
+   "display": "785 thousand acre-feet",
+   "tone": "mark",
+   "tick": true,
+   "name": "22 October 1970, the most"
+  },
+  {
+   "label": "22 October 2025",
+   "value": 396.16,
+   "display": "396 thousand acre-feet",
+   "tone": "ink",
+   "tick": true,
+   "name": "22 October 2025"
+  },
+  {
+   "label": "22 October 2026",
+   "value": 139.818,
+   "display": "140 thousand acre-feet",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "22 October 2026"
+  }
+ ],
+ "yMax": 900,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 300,
+   "label": "300"
+  },
+  {
+   "v": 600,
+   "label": "600"
+  },
+  {
+   "v": 900,
+   "label": "900 thousand acre-feet"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " thousand acre-feet",
+  "series": 0,
+  "words": "held:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q401",
+  "acre_feet": {
+   "1970": 785250.0,
+   "2025": 396160.01,
+   "2026": 139818.46
+  }
+ },
+ "frames": 300
+}

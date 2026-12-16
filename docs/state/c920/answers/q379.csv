@@ -1,0 +1,100 @@
+# Chain 920, q379: Did Britain burn any coal to make electricity in 2025?
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:38:26Z
+# Careful: DESNZ, Digest of UK Energy Statistics 2026, table 5.3: the fuel used to make electricity in the UK by all generating companies, MWh of fuel (DESNZ's tonnes of oil equivalent), 1996 to 2025; coal's share is over DESNZ's own total for all fuels. Fuel burned, not electricity made (nuclear's fuel is its heat); the UK, not Britain alone (Northern Ireland is in it).
+# desnz_uk_fuel_used_generation_annual: Retrieved: 20261025T210701Z (UTC) by warehouse/connectors/desnz_dukes_fuel_used.py; the workbook retrieved 2026-10-25T21:04:25Z; last modified 2026-07-29T17:18:39Z
+# desnz_uk_fuel_used_generation_annual: Source: desnz:dukes_5_3_fuel_used Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.3, Fuel used in generation
+# desnz_uk_fuel_used_generation_annual: File holds 900 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,1996-01-01T00:00:00Z,391000600.0,coal1996,1996
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,1996-01-01T00:00:00Z,391000600.0,coal_all,1996
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,1997-01-01T00:00:00Z,329129000.0,coal1997,1997
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,1997-01-01T00:00:00Z,329129000.0,coal_all,1997
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,1998-01-01T00:00:00Z,347737000.0,coal1998,1998
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,1998-01-01T00:00:00Z,347737000.0,coal_all,1998
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,1999-01-01T00:00:00Z,296681300.0,coal1999,1999
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,1999-01-01T00:00:00Z,296681300.0,coal_all,1999
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2000-01-01T00:00:00Z,333432100.0,coal2000,2000
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2000-01-01T00:00:00Z,333432100.0,coal_all,2000
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2001-01-01T00:00:00Z,367624300.0,coal2001,2001
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2001-01-01T00:00:00Z,367624300.0,coal_all,2001
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2002-01-01T00:00:00Z,344596900.0,coal2002,2002
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2002-01-01T00:00:00Z,344596900.0,coal_all,2002
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2003-01-01T00:00:00Z,378440200.0,coal2003,2003
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2003-01-01T00:00:00Z,378440200.0,coal_all,2003
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2004-01-01T00:00:00Z,364135300.0,coal2004,2004
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2004-01-01T00:00:00Z,364135300.0,coal_all,2004
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2005-01-01T00:00:00Z,378789100.0,coal2005,2005
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2005-01-01T00:00:00Z,378789100.0,coal_all,2005
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2006-01-01T00:00:00Z,417982200.0,coal2006,2006
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2006-01-01T00:00:00Z,417982200.0,coal_all,2006
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2007-01-01T00:00:00Z,382859600.0,coal2007,2007
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2007-01-01T00:00:00Z,382859600.0,coal_all,2007
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2008-01-01T00:00:00Z,348434800.0,coal2008,2008
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2008-01-01T00:00:00Z,348434800.0,coal_all,2008
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2009-01-01T00:00:00Z,286795800.0,coal2009,2009
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2009-01-01T00:00:00Z,286795800.0,coal_all,2009
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2010-01-01T00:00:00Z,297262800.0,coal2010,2010
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2010-01-01T00:00:00Z,297262800.0,coal_all,2010
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2011-01-01T00:00:00Z,302728900.0,coal2011,2011
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2011-01-01T00:00:00Z,302728900.0,coal_all,2011
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2012-01-01T00:00:00Z,399257900.0,coal2012,2012
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2012-01-01T00:00:00Z,399257900.0,coal_all,2012
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2013-01-01T00:00:00Z,364367900.0,coal2013,2013
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2013-01-01T00:00:00Z,364367900.0,coal_all,2013
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2014-01-01T00:00:00Z,279236300.0,coal2014,2014
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2014-01-01T00:00:00Z,279236300.0,coal_all,2014
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2015-01-01T00:00:00Z,213294200.0,coal2015,2015
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2015-01-01T00:00:00Z,213294200.0,coal_all,2015
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2016-01-01T00:00:00Z,87573900.0,coal2016,2016
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2016-01-01T00:00:00Z,87573900.0,coal_all,2016
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2017-01-01T00:00:00Z,64596509.0,coal2017,2017
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2017-01-01T00:00:00Z,64596509.0,coal_all,2017
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2018-01-01T00:00:00Z,49318178.0,coal2018,2018
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2018-01-01T00:00:00Z,49318178.0,coal_all,2018
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2019-01-01T00:00:00Z,21515500.0,coal2019,2019
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2019-01-01T00:00:00Z,21515500.0,coal_all,2019
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2020-01-01T00:00:00Z,17082144.0,coal2020,2020
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2020-01-01T00:00:00Z,17082144.0,coal_all,2020
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2021-01-01T00:00:00Z,19420937.0,coal2021,2021
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2021-01-01T00:00:00Z,19420937.0,coal_all,2021
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2022-01-01T00:00:00Z,16247110.0,coal2022,2022
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2022-01-01T00:00:00Z,16247110.0,coal_all,2022
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2023-01-01T00:00:00Z,10508868.0,coal2023,2023
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2023-01-01T00:00:00Z,10508868.0,coal_all,2023
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2024-01-01T00:00:00Z,4889252.0,coal2024,2024
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2024-01-01T00:00:00Z,4889252.0,coal_all,2024
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2025-01-01T00:00:00Z,0.0,coal2025,2025
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:coal,fuel_used,2025-01-01T00:00:00Z,0.0,coal_all,2025
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,1996-01-01T00:00:00Z,202013100.0,gas1996,1996
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,1997-01-01T00:00:00Z,252836200.0,gas1997,1997
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,1998-01-01T00:00:00Z,267722600.0,gas1998,1998
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,1999-01-01T00:00:00Z,315521900.0,gas1999,1999
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2000-01-01T00:00:00Z,324593300.0,gas2000,2000
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2001-01-01T00:00:00Z,312963300.0,gas2001,2001
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2002-01-01T00:00:00Z,329826800.0,gas2002,2002
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2003-01-01T00:00:00Z,324593300.0,gas2003,2003
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2004-01-01T00:00:00Z,340177500.0,gas2004,2004
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2005-01-01T00:00:00Z,331687600.0,gas2005,2005
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2006-01-01T00:00:00Z,311451400.0,gas2006,2006
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2007-01-01T00:00:00Z,355878000.0,gas2007,2007
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2008-01-01T00:00:00Z,376812000.0,gas2008,2008
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2009-01-01T00:00:00Z,359250700.0,gas2009,2009
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2010-01-01T00:00:00Z,377160900.0,gas2010,2010
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2011-01-01T00:00:00Z,309125400.0,gas2011,2011
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2012-01-01T00:00:00Z,216550600.0,gas2012,2012
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2013-01-01T00:00:00Z,205851000.0,gas2013,2013
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2014-01-01T00:00:00Z,217829900.0,gas2014,2014
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2015-01-01T00:00:00Z,212596400.0,gas2015,2015
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2016-01-01T00:00:00Z,298076900.0,gas2016,2016
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2017-01-01T00:00:00Z,286031709.0,gas2017,2017
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2018-01-01T00:00:00Z,273398040.0,gas2018,2018
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2019-01-01T00:00:00Z,272725826.0,gas2019,2019
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2020-01-01T00:00:00Z,232530220.0,gas2020,2020
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2021-01-01T00:00:00Z,253260695.0,gas2021,2021
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2022-01-01T00:00:00Z,257925488.0,gas2022,2022
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2023-01-01T00:00:00Z,208744544.0,gas2023,2023
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2024-01-01T00:00:00Z,179592786.0,gas2024,2024
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:gas,fuel_used,2025-01-01T00:00:00Z,192195054.0,gas2025,2025
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:total,fuel_used,2012-01-01T00:00:00Z,898183737.0,tot2012,"DESNZ's total, all fuels"
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:total,fuel_used,2024-01-01T00:00:00Z,539581991.0,tot2024,"DESNZ's total, all fuels"
+desnz_uk_fuel_used_generation_annual,desnz_fuel:all:total,fuel_used,2025-01-01T00:00:00Z,545071351.0,tot2025,"DESNZ's total, all fuels"

@@ -1,0 +1,85 @@
+{
+ "id": "aeo_scale",
+ "kind": "bars",
+ "title": "America's electricity use in 2025, and in 2050 in the lowest and highest of the government's 11 outlook cases, against double 2025",
+ "titleLines": 3,
+ "source": "Source: EIA (Annual Energy Outlook 2026, table 8) via ERW (eia_aeo_electricity). Total electricity use, 2050 against 2025, in its lowest and highest case; double 2025 drawn for scale. Projections, not data; EIA names no reference case.",
+ "rows": [
+  {
+   "label": "2025",
+   "value": 4.2982,
+   "display": "4.3 trillion kWh",
+   "tone": "mark",
+   "tick": true,
+   "name": "2025"
+  },
+  {
+   "label": "2050, lowest case",
+   "value": 5.4391,
+   "display": "5.4 trillion kWh",
+   "tone": "ink",
+   "tick": true,
+   "name": "Alternative Transportation"
+  },
+  {
+   "label": "2050, highest case",
+   "value": 6.4696,
+   "display": "6.5 trillion kWh",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "High Electricity Demand"
+  },
+  {
+   "label": "Double 2025",
+   "value": 8.5964,
+   "display": "8.6 trillion kWh",
+   "tone": "mark",
+   "tick": true,
+   "name": "Double 2025, for scale"
+  }
+ ],
+ "yMax": 10,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10 trillion kWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " trillion kWh",
+  "series": 0,
+  "words": "of electricity:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q440",
+  "mwh": {
+   "2025": 4298184082.0,
+   "2050_lowest": 5439089355.0,
+   "2050_highest": 6469613770.0
+  },
+  "cases": [
+   "Alternative Transportation",
+   "High Electricity Demand"
+  ]
+ },
+ "frames": 300
+}

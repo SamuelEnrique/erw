@@ -1,0 +1,42 @@
+# Chain 920, q391: How much power have the big new users, data centres among them, asked Texas's grid for, against the most Texas has ever used at once?
+# Built by docs/state/c920/answers/build_v.py, 2026-12-16T04:57:30Z
+# Careful: ERCOT, Large Load Interconnection Status Updates (2025-05-28 to 2026-06-19): MW approved to energize, the observed peaks of the approved loads, and the new submissions as the March 2026 report to TAC gives them (one report only); against ERCOT's highest hour of system load held (2015 on). A request is not a built facility, and the table does not say which loads are data centres.
+# ercot_large_load_status: Retrieved: 20261215T174712Z (UTC) by warehouse/connectors/ercot_large_load_status.py
+# ercot_large_load_status: Source: ercot:large_load_status_update ERCOT, Large Load Interconnection Status Update (the Large Load Integration team's monthly report to TAC and the LLWG); found on the meeting pages of https://www.ercot.com/committees/tac/llwg and https://www.ercot.com/committees/tac
+# ercot_large_load_status: File holds 38 rows, 2025-05-28T00:00:00Z to 2026-06-19T00:00:00Z. This run wrote 38 rows: 0 new, 38 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+# ercot_zone_load_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# ercot_zone_load_hourly: Retrieved: 20261212T160552Z (UTC) by warehouse/connectors/ercot_zone_load.py
+# ercot_zone_load_hourly: Source: ercot:load_hist Electric Reliability Council of Texas (ERCOT), Hourly Load Data Archives, native load by weather zone, https://www.ercot.com/gridinfo/load/load_hist
+table,entity,variable,ts_utc,value,role,label
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2026-06-19T00:00:00Z,8927.0,n_approved_to_energize_mw,report of 2026-06-19; June-19-LLWG-Report.pptx
+ercot_large_load_status,ercot:large_load,observed_nonsimultaneous_peak_mw,2026-06-19T00:00:00Z,3900.0,n_observed_nonsimultaneous_peak_mw,report of 2026-06-19; June-19-LLWG-Report.pptx
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2026-06-19T00:00:00Z,3675.0,n_observed_simultaneous_peak_mw,report of 2026-06-19; June-19-LLWG-Report.pptx
+ercot_large_load_status,ercot:large_load,new_submissions_mw,2026-03-13T00:00:00Z,140000.0,n_new_submissions_mw,report of 2026-03-13; March-TAC-Report.pdf
+ercot_large_load_status,ercot:large_load,new_submissions_count,2026-03-13T00:00:00Z,137.0,n_new_submissions_count,report of 2026-03-13; March-TAC-Report.pdf
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2025-05-28T00:00:00Z,6874.0,ap_all,2025-05-28
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2025-07-30T00:00:00Z,7150.0,ap_all,2025-07-30
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2025-08-27T00:00:00Z,7502.0,ap_all,2025-08-27
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2025-10-17T00:00:00Z,7502.0,ap_all,2025-10-17
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2025-11-19T00:00:00Z,7502.0,ap_all,2025-11-19
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2026-01-21T00:00:00Z,8786.0,ap_all,2026-01-21
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2026-02-25T00:00:00Z,8876.0,ap_all,2026-02-25
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2026-03-13T00:00:00Z,9042.0,ap_all,2026-03-13
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2026-03-26T00:00:00Z,9042.0,ap_all,2026-03-26
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2026-04-24T00:00:00Z,9042.0,ap_all,2026-04-24
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2026-05-21T00:00:00Z,9062.0,ap_all,2026-05-21
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2026-06-19T00:00:00Z,8927.0,ap_all,2026-06-19
+ercot_large_load_status,ercot:large_load,approved_to_energize_mw,2025-05-28T00:00:00Z,6874.0,ap_first,2025-05-28
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2025-05-28T00:00:00Z,3441.0,sim_all,2025-05-28
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2025-07-30T00:00:00Z,3632.0,sim_all,2025-07-30
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2025-08-27T00:00:00Z,3733.0,sim_all,2025-08-27
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2025-10-17T00:00:00Z,3800.0,sim_all,2025-10-17
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2025-11-19T00:00:00Z,3795.0,sim_all,2025-11-19
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2026-01-21T00:00:00Z,3765.0,sim_all,2026-01-21
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2026-02-25T00:00:00Z,3846.0,sim_all,2026-02-25
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2026-03-13T00:00:00Z,3801.0,sim_all,2026-03-13
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2026-03-26T00:00:00Z,3522.0,sim_all,2026-03-26
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2026-04-24T00:00:00Z,3701.0,sim_all,2026-04-24
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2026-05-21T00:00:00Z,3701.0,sim_all,2026-05-21
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2026-06-19T00:00:00Z,3675.0,sim_all,2026-06-19
+ercot_large_load_status,ercot:large_load,observed_simultaneous_peak_mw,2025-05-28T00:00:00Z,3441.0,sim_first,2025-05-28
+ercot_zone_load_hourly,ercot:system,load,2026-07-22T22:00:00Z,91133.727696,peak,"the highest hour held, 2026-07-22T22:00:00Z"
