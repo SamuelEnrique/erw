@@ -136,4 +136,4 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 ## Next
 
-- Part S (q321 to q340): films from 105 for S1 and S2 (`price_run`, `price_map`, `coopout_run`, `coopout_map`; renders only with 3 GB free or after the data run), first-5 readers, records, row C920-17. Then Part T (q341 to q360). Done of Part S: round Y17, specs and films from 105 (renders only with 3 GB free on drive C), records, row C920-17.
+- Part S (q321 to q340): films from 105 for S1 and S2 (`price_run`, `price_map`, `coopout_run`, `coopout_map`; renders only with 3 GB free or after the data run), first-5 readers, records, row C920-17. Then Part T (q341 to q360).
