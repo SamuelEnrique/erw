@@ -1,5 +1,5 @@
 # Chain 920, q416: Do the country's power and gas utilities make more in winter or in summer?
-# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
 # Careful: Federal Reserve G.17, industrial production of electric and gas utilities (index, 2017 = 100), September 2026 (the newest month) against September 2025. Refused in part: the index the table holds is seasonally adjusted, so winter against summer is not answered.
 # frb_utility_output_monthly: Retrieved: 20261023T053453Z (UTC) by warehouse/connectors/frb_utility_output.py
 # frb_utility_output_monthly: Source: frb:g17 Board of Governors of the Federal Reserve System, G.17 Industrial Production and Capacity Utilization, https://www.federalreserve.gov/releases/g17/

@@ -1,5 +1,5 @@
 # Chain 920, q412: How many of the country's hydropower dams need a new licence in the next ten years?
-# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
 # Careful: Oak Ridge National Laboratory, U.S. Hydropower Relicensing and License Surrender data 2026: projects in FERC relicensing on 31 December 2025, pending or with a notice of intent filed; capacity the existing licence's where given. Refused in part: when each current licence ends is not held, so the next ten years are not answered.
 # ornl_hydropower_relicensing: Retrieved: 20261023T101607Z (UTC) by warehouse/connectors/ornl_hydro_relicensing.py; the workbook retrieved 2026-10-23T10:14:02Z, last modified 2026-05-06T15:13:33Z
 # ornl_hydropower_relicensing: Source: ornl:hydro_relicensing M.M. Johnson and R. Uria-Martinez, U.S. Hydropower Relicensing and License Surrender Data and Metadata, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/HMR_RelicenseSurrender/3031244, https://hydrosource.ornl.gov/data/datasets/us-hydropower-relicensing-and-license-surrender-data-2026/

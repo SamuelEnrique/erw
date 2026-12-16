@@ -1,5 +1,5 @@
 # Chain 920, q420: Do Americans put out more CO2 for each person than people in Europe, China and India?
-# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
 # Careful: EIA, International Energy Statistics, CO2 from energy (all fuels), million metric tons, 2005 and 2024 (the newest year held). Refused in part: no table holds the countries' populations, so CO2 for each person is not answered; the totals are.
 # eia_world_energy_co2_annual: Retrieved: 20261023T110232Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
 # eia_world_energy_co2_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world

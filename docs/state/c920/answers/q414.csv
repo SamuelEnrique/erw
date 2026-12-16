@@ -1,5 +1,5 @@
 # Chain 920, q414: Do power plants release less toxic chemical than they used to?
-# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
 # Careful: EPA, Toxics Release Inventory: electric utilities' (TRI sector 2211) total releases on and off site, every form in pounds (dioxins, in grams, left apart), 2015 against 2023 (the first and newest years held). Fewer plants reported in 2023; the inventory counts what is released, not the harm.
 # epa_tri_energy_releases_annual: Retrieved: 20261023T233041Z (UTC) by warehouse/connectors/epa_tri_energy.py; the files retrieved 2015 2026-10-23T22:37:06Z; 2016 2026-10-23T22:37:43Z; 2017 2026-10-23T22:38:25Z; 2018 2026-10-23T22:39:07Z; 2019 2026-10-23T22:39:47Z; 2020 2026-10-23T22:40:30Z; 2021 2026-10-23T22:41:11Z; 2022 2026-10-23T22:41:56Z; 2023 2026-10-23T22:33:49Z
 # epa_tri_energy_releases_annual: Source: epa:tri_basic U.S. Environmental Protection Agency, Toxics Release Inventory (TRI) Program, TRI Basic Data Files, https://www.epa.gov/toxics-release-inventory-tri-program/tri-basic-data-files-calendar-years-1987-present

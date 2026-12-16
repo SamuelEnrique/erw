@@ -78,11 +78,29 @@ def main():
         spec += [["val", f"af_{s_}_newest", f"n{s_}"], ["val", f"af_{s_}_year_before", f"y{s_}"], ["val", f"af_{s_}_max", f"m{s_}"],
                  ["pct", f"change_{s_}", f"af_{s_}_newest", f"af_{s_}_year_before"], ["share", f"of_max_{s_}", f"af_{s_}_newest", f"af_{s_}_max"]]
     nd_all = rv.d.max()
+    # extended after round Y23 for the kept Blue Mesa line: 22 October of every year held, and the year's releases
+    bm = rv[rv.s == "913"]; md = bm.d.max()[5:]; ny_ = int(bm.d.max()[:4])
+    bd = bm[bm.d.str[5:] == md]
+    for r in bd.itertuples():
+        rows.append(row(T1, r.entity, "storage", r.ts_utc, r.value, f"bm{r.d[:4]}", f"{r.node}, {r.d}"))
+        rows.append(row(T1, r.entity, "storage", r.ts_utc, r.value, "bmall", f"{r.node}, {r.d}"))
+        spec += [["val", f"bm_{r.d[:4]}", f"bm{r.d[:4]}"]]
+    spec += [["count", "bm_years", "bmall"], ["min", "bm_least", "bmall"], ["argmin", "bm_least_label", "bmall"]]
+    rl = read(T1, usecols=["entity", "variable", "ts_utc", "value", "node"])
+    rl = rl[(rl.entity == "usbr_hydrodata:913") & (rl.variable == "total_release")]
+    rl = rl.assign(ye=[int(t[:4]) if t[5:10] <= md else int(t[:4]) + 1 for t in rl.ts_utc])
+    for r in rl[rl.ye.isin([ny_, ny_ - 1])].itertuples():
+        rows.append(row(T1, r.entity, "total_release", r.ts_utc, r.value, f"rel{r.ye}", f"{r.node}, a day of the year to 22 October {r.ye} (ft3/s)"))
+    spec += [["mean", f"bm_release_mean_{ny_}", f"rel{ny_}"], ["count", f"bm_release_days_{ny_}", f"rel{ny_}"], ["mean", f"bm_release_mean_{ny_ - 1}", f"rel{ny_ - 1}"],
+             ["count", f"bm_release_days_{ny_ - 1}", f"rel{ny_ - 1}"]]
     f = answer("q401", "How full is Lake Powell going into this winter, against a year ago and against its fullest?", "", spec, rows, [T1],
                f"Bureau of Reclamation, the Upper Colorado region's hydrodata: storage (acre-feet) in the four Colorado River Storage Project reservoirs above Lake Powell, the newest day held "
                f"({nd_all}) against the same day a year before and against the most of every day held. Refused in part: Lake Powell itself (and Lake Mead) is not in the table, so its "
-               "level is not answered. Reclamation calls its data provisional.")
+               "level is not answered. Reclamation calls its data provisional. Extended after round Y23: Blue Mesa's storage on 22 October of every year held, and its total release "
+               "(cubic feet a second), the mean a day over the year to 22 October 2026 and the year before.")
     g = A["q401"]["figures"]
+    by = {int(r.d[:4]): r.value for r in bd.itertuples()}
+    g["bm_first_year"] = min(by); g["bm_least_year"] = min(by, key=by.get); g["bm_years_more_than_newest"] = sum(1 for v in by.values() if v > f["af_913_newest"])
     A["q401"]["sentence"] = (f"Lake Powell is not held; the reservoirs above it are. On {day(nd_all)} Flaming Gorge held {f['af_917_newest'] / 1e6:.2f} million acre-feet, {f['change_917']:+.0f}% on a year before "
                              f"and {f['of_max_917']:.0f}% of the most it has held; Blue Mesa {f['af_913_newest'] / 1e3:,.0f} thousand acre-feet, {f['change_913']:+.0f}% on a year before.")
 

@@ -1,5 +1,5 @@
 # Chain 920, q417: How much of the energy in the fuel does a power plant turn into electricity, and is it better than twenty years ago?
-# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
 # Careful: EIA, Electric Power Annual table 8.1, average operating heat rates of utility and independent power plants, 2015 and 2025 (2015 is the first year held), turned into the share of the fuel's heat sent out as electricity (3.412142 MMBtu a MWh over the heat rate). Refused in part: twenty years ago is not held.
 # eia_heat_rates_annual: Retrieved: 20261023T140959Z (UTC) by warehouse/connectors/eia_epa_tables.py; the workbooks retrieved 2026-10-23T14:07:24Z, last modified 2026-10-19T22:54:36Z
 # eia_heat_rates_annual: Source: eia:electric_power_annual U.S. Energy Information Administration, Electric Power Annual, https://www.eia.gov/electricity/annual/

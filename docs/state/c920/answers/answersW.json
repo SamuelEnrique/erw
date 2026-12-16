@@ -1,5 +1,5 @@
 {
- "built": "2026-12-16T05:09:55Z",
+ "built": "2026-12-16T05:51:42Z",
  "tables": {
   "usbr_crsp_reservoirs_daily": [
    "# Retrieved: 20261024T021907Z (UTC) by warehouse/connectors/usbr_crsp_reservoirs.py; the files retrieved 917/49 2026-10-24T02:09:29Z; 917/17 2026-10-24T02:09:29Z; 917/39 2026-10-24T02:09:29Z; 917/42 2026-10-24T02:09:29Z; 913/49 2026-10-24T02:09:29Z; 913/17 2026-10-24T02:09:29Z; 913/39 2026-10-24T02:09:30Z; 913/42 2026-10-24T02:09:30Z; 914/49 2026-10-24T02:09:30Z; 914/17 2026-10-24T02:09:30Z; 914/3",
@@ -142,7 +142,75 @@
     "af_917_year_before": 2994774.87,
     "af_917_max": 3913631.0,
     "change_917": -18.464765934141813,
-    "of_max_917": 62.39210339452034
+    "of_max_917": 62.39210339452034,
+    "bm_1969": 738717.5,
+    "bm_1970": 785250.0,
+    "bm_1971": 513885.25,
+    "bm_1972": 533725.3,
+    "bm_1973": 717077.375,
+    "bm_1974": 556174.25,
+    "bm_1975": 670392.94,
+    "bm_1976": 590242.4,
+    "bm_1977": 216814.2,
+    "bm_1978": 698518.0,
+    "bm_1979": 669481.06,
+    "bm_1980": 707420.22,
+    "bm_1981": 361888.09,
+    "bm_1982": 732274.09,
+    "bm_1983": 705557.07,
+    "bm_1984": 781702.12,
+    "bm_1985": 708522.22,
+    "bm_1986": 708776.64,
+    "bm_1987": 663236.82,
+    "bm_1988": 438973.46,
+    "bm_1989": 563350.61,
+    "bm_1990": 622636.16,
+    "bm_1991": 656257.06,
+    "bm_1992": 579168.52,
+    "bm_1993": 704457.16,
+    "bm_1994": 606228.68,
+    "bm_1995": 748886.26,
+    "bm_1996": 672980.93,
+    "bm_1997": 730639.44,
+    "bm_1998": 607179.33,
+    "bm_1999": 683039.28,
+    "bm_2000": 528531.81,
+    "bm_2001": 565268.6,
+    "bm_2002": 262813.07,
+    "bm_2003": 371429.83,
+    "bm_2004": 478611.62,
+    "bm_2005": 578082.33,
+    "bm_2006": 659209.29,
+    "bm_2007": 663648.4,
+    "bm_2008": 609796.9,
+    "bm_2009": 612976.13,
+    "bm_2010": 557996.53,
+    "bm_2011": 656338.99,
+    "bm_2012": 326046.85,
+    "bm_2013": 349921.12,
+    "bm_2014": 590086.2,
+    "bm_2015": 682038.75,
+    "bm_2016": 622876.49,
+    "bm_2017": 685292.9,
+    "bm_2018": 253475.06,
+    "bm_2019": 697116.27,
+    "bm_2020": 397250.55,
+    "bm_2021": 214907.21,
+    "bm_2022": 271226.13,
+    "bm_2023": 607885.85,
+    "bm_2024": 527565.56,
+    "bm_2025": 396160.01,
+    "bm_2026": 139818.46,
+    "bm_years": 58,
+    "bm_least": 139818.46,
+    "bm_least_label": "Blue Mesa Reservoir, 2026-10-22",
+    "bm_release_mean_2026": 886.1582099115068,
+    "bm_release_days_2026": 365,
+    "bm_release_mean_2025": 1099.502021580822,
+    "bm_release_days_2025": 365,
+    "bm_first_year": 1969,
+    "bm_least_year": 2026,
+    "bm_years_more_than_newest": 57
    },
    "spec": [
     [
@@ -252,12 +320,337 @@
      "of_max_917",
      "af_917_newest",
      "af_917_max"
+    ],
+    [
+     "val",
+     "bm_1969",
+     "bm1969"
+    ],
+    [
+     "val",
+     "bm_1970",
+     "bm1970"
+    ],
+    [
+     "val",
+     "bm_1971",
+     "bm1971"
+    ],
+    [
+     "val",
+     "bm_1972",
+     "bm1972"
+    ],
+    [
+     "val",
+     "bm_1973",
+     "bm1973"
+    ],
+    [
+     "val",
+     "bm_1974",
+     "bm1974"
+    ],
+    [
+     "val",
+     "bm_1975",
+     "bm1975"
+    ],
+    [
+     "val",
+     "bm_1976",
+     "bm1976"
+    ],
+    [
+     "val",
+     "bm_1977",
+     "bm1977"
+    ],
+    [
+     "val",
+     "bm_1978",
+     "bm1978"
+    ],
+    [
+     "val",
+     "bm_1979",
+     "bm1979"
+    ],
+    [
+     "val",
+     "bm_1980",
+     "bm1980"
+    ],
+    [
+     "val",
+     "bm_1981",
+     "bm1981"
+    ],
+    [
+     "val",
+     "bm_1982",
+     "bm1982"
+    ],
+    [
+     "val",
+     "bm_1983",
+     "bm1983"
+    ],
+    [
+     "val",
+     "bm_1984",
+     "bm1984"
+    ],
+    [
+     "val",
+     "bm_1985",
+     "bm1985"
+    ],
+    [
+     "val",
+     "bm_1986",
+     "bm1986"
+    ],
+    [
+     "val",
+     "bm_1987",
+     "bm1987"
+    ],
+    [
+     "val",
+     "bm_1988",
+     "bm1988"
+    ],
+    [
+     "val",
+     "bm_1989",
+     "bm1989"
+    ],
+    [
+     "val",
+     "bm_1990",
+     "bm1990"
+    ],
+    [
+     "val",
+     "bm_1991",
+     "bm1991"
+    ],
+    [
+     "val",
+     "bm_1992",
+     "bm1992"
+    ],
+    [
+     "val",
+     "bm_1993",
+     "bm1993"
+    ],
+    [
+     "val",
+     "bm_1994",
+     "bm1994"
+    ],
+    [
+     "val",
+     "bm_1995",
+     "bm1995"
+    ],
+    [
+     "val",
+     "bm_1996",
+     "bm1996"
+    ],
+    [
+     "val",
+     "bm_1997",
+     "bm1997"
+    ],
+    [
+     "val",
+     "bm_1998",
+     "bm1998"
+    ],
+    [
+     "val",
+     "bm_1999",
+     "bm1999"
+    ],
+    [
+     "val",
+     "bm_2000",
+     "bm2000"
+    ],
+    [
+     "val",
+     "bm_2001",
+     "bm2001"
+    ],
+    [
+     "val",
+     "bm_2002",
+     "bm2002"
+    ],
+    [
+     "val",
+     "bm_2003",
+     "bm2003"
+    ],
+    [
+     "val",
+     "bm_2004",
+     "bm2004"
+    ],
+    [
+     "val",
+     "bm_2005",
+     "bm2005"
+    ],
+    [
+     "val",
+     "bm_2006",
+     "bm2006"
+    ],
+    [
+     "val",
+     "bm_2007",
+     "bm2007"
+    ],
+    [
+     "val",
+     "bm_2008",
+     "bm2008"
+    ],
+    [
+     "val",
+     "bm_2009",
+     "bm2009"
+    ],
+    [
+     "val",
+     "bm_2010",
+     "bm2010"
+    ],
+    [
+     "val",
+     "bm_2011",
+     "bm2011"
+    ],
+    [
+     "val",
+     "bm_2012",
+     "bm2012"
+    ],
+    [
+     "val",
+     "bm_2013",
+     "bm2013"
+    ],
+    [
+     "val",
+     "bm_2014",
+     "bm2014"
+    ],
+    [
+     "val",
+     "bm_2015",
+     "bm2015"
+    ],
+    [
+     "val",
+     "bm_2016",
+     "bm2016"
+    ],
+    [
+     "val",
+     "bm_2017",
+     "bm2017"
+    ],
+    [
+     "val",
+     "bm_2018",
+     "bm2018"
+    ],
+    [
+     "val",
+     "bm_2019",
+     "bm2019"
+    ],
+    [
+     "val",
+     "bm_2020",
+     "bm2020"
+    ],
+    [
+     "val",
+     "bm_2021",
+     "bm2021"
+    ],
+    [
+     "val",
+     "bm_2022",
+     "bm2022"
+    ],
+    [
+     "val",
+     "bm_2023",
+     "bm2023"
+    ],
+    [
+     "val",
+     "bm_2024",
+     "bm2024"
+    ],
+    [
+     "val",
+     "bm_2025",
+     "bm2025"
+    ],
+    [
+     "val",
+     "bm_2026",
+     "bm2026"
+    ],
+    [
+     "count",
+     "bm_years",
+     "bmall"
+    ],
+    [
+     "min",
+     "bm_least",
+     "bmall"
+    ],
+    [
+     "argmin",
+     "bm_least_label",
+     "bmall"
+    ],
+    [
+     "mean",
+     "bm_release_mean_2026",
+     "rel2026"
+    ],
+    [
+     "count",
+     "bm_release_days_2026",
+     "rel2026"
+    ],
+    [
+     "mean",
+     "bm_release_mean_2025",
+     "rel2025"
+    ],
+    [
+     "count",
+     "bm_release_days_2025",
+     "rel2025"
     ]
    ],
    "tables": [
     "usbr_crsp_reservoirs_daily"
    ],
-   "careful": "Bureau of Reclamation, the Upper Colorado region's hydrodata: storage (acre-feet) in the four Colorado River Storage Project reservoirs above Lake Powell, the newest day held (2026-10-22) against the same day a year before and against the most of every day held. Refused in part: Lake Powell itself (and Lake Mead) is not in the table, so its level is not answered. Reclamation calls its data provisional.",
+   "careful": "Bureau of Reclamation, the Upper Colorado region's hydrodata: storage (acre-feet) in the four Colorado River Storage Project reservoirs above Lake Powell, the newest day held (2026-10-22) against the same day a year before and against the most of every day held. Refused in part: Lake Powell itself (and Lake Mead) is not in the table, so its level is not answered. Reclamation calls its data provisional. Extended after round Y23: Blue Mesa's storage on 22 October of every year held, and its total release (cubic feet a second), the mean a day over the year to 22 October 2026 and the year before.",
    "note": ""
   },
   {

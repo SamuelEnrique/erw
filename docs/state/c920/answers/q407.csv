@@ -1,5 +1,5 @@
 # Chain 920, q407: How much oil still moves by train, against the years of the oil-train boom?
-# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
 # Careful: EIA, crude oil received by rail from another PADD (the five petroleum areas), every pair, thousand barrels, 2010 to 2026 (2026 to 2026-07). Oil moved by rail within one PADD, and from Canada, is not in it.
 # eia_padd_rail_barge_movements_monthly: Retrieved: 20261022T035028Z (UTC) by warehouse/connectors/eia_padd_movements.py; 0 requests of 20
 # eia_padd_rail_barge_movements_monthly: Source: eia:petroleum/move/rail U.S. Energy Information Administration, Petroleum Supply Monthly, receipts by rail between PADDs (API v2, route petroleum/move/rail), https://www.eia.gov/petroleum/supply/monthly/

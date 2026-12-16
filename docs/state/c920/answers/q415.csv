@@ -1,5 +1,5 @@
 # Chain 920, q415: What do companies pay for wind and solar power on long contracts, against ten years ago?
-# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
 # Careful: Berkeley Lab, wind and utility-scale solar power purchase agreements: the levelized price over each contract's term, weighted by contract MW, by the year it was signed; real dollars (wind 2025, solar 2024). Recent years hold few contracts (wind 5 in 2024, 1 in 2025), and Berkeley Lab's sample is of contracts it could find, not all.
 # lbnl_ppa_prices: Retrieved: 20261023T083118Z (UTC) by warehouse/connectors/lbnl_ppa_prices.py
 # lbnl_ppa_prices: Source: lbnl:ppa_prices Lawrence Berkeley National Laboratory, Land-Based Wind Energy Technology Data Update (2026 Edition) and Utility-Scale Solar (2025 Data Update), https://eta-publications.lbl.gov/publications/land-based-wind-energy-technology-0 and https://eta-publications.lbl.gov/publications/us-utility-scale-solar-2025-data

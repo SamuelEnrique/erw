@@ -1,5 +1,5 @@
 # Chain 920, q403: How much of Iceland's electricity goes to aluminium smelters and other heavy industry, against its homes?
-# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
 # Careful: Statistics Iceland, table IDN02101, generation in public power plants, 1976 to 2019 (the newest year held). Refused in part: the table gives generation only, not who uses it, so the smelters' share and the homes' are not answered.
 # hagstofa_iceland_power_annual: Retrieved: 20261024T102127Z (UTC) by warehouse/connectors/hagstofa_iceland_electricity.py; IDN02101 2026-10-24T10:14:30Z (updated 2015-12-10T10:41:00Z; source: Energy Authority: Documents OS-2018-T006-01; OS-2019-T006-01 from online data repository)
 # hagstofa_iceland_power_annual: Source: hagstofa:IDN02101 Statistics Iceland (Hagstofa Islands), from the National Energy Authority, https://px.hagstofa.is/pxen/pxweb/en/Umhverfi/Umhverfi__4_orkumal__2_framleidslaognotkun/

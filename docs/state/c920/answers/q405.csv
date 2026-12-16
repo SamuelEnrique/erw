@@ -1,5 +1,5 @@
 # Chain 920, q405: What does a ton of coal cost at the mine, against what the power plant pays for it delivered?
-# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
 # Careful: EIA: the average sales price of coal at US mines, all market types (dollars a short ton), against the average delivered price to the electric power sector, 2015 and 2024 (2024 the newest year both hold; delivered 2025 too). The two are averages over different coal: the mines' average takes in coking coal sold to steel, dear, and the plants buy much cheap western coal. Refused in part: the cost of carrying a given ton from its mine to its plant is not held, so the markup is not answered.
 # eia_coal_prices_annual: Retrieved: 20261021T202108Z (UTC) by warehouse/connectors/eia_coal_prices.py; 0 requests of 6
 # eia_coal_prices_annual: Source: eia:coal/market-sales-price U.S. Energy Information Administration, Annual Coal Report, average sales price (API v2, route coal/market-sales-price), https://www.eia.gov/coal/annual/

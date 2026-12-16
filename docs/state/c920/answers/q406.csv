@@ -1,5 +1,5 @@
 # Chain 920, q406: How much more liquefied natural gas could America ship abroad once the export plants now being built are finished?
-# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
 # Careful: EIA, U.S. Liquefaction Capacity (2026 third quarter): baseload capacity (billion cubic feet a day) of the export trains in operation, commissioning and under construction, and of the large approved projects not yet building, each train once. Capacity is what the plants can make, not what they ship.
 # eia_lng_liquefaction_projects: Retrieved: 20261023T190257Z (UTC) by warehouse/connectors/eia_lng_liquefaction.py; the file retrieved 2026-10-23T18:59:44Z
 # eia_lng_liquefaction_projects: Source: eia:us_liquefaction_capacity U.S. Energy Information Administration, U.S. Liquefaction Capacity (quarterly), listed on https://www.eia.gov/naturalgas/data.php
