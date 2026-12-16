@@ -1,0 +1,24 @@
+# Chain 920, q603: Which American grid came closest to the limit of its capacity at its peak this year?
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Careful: 2025, the one year the table holds (2026 is not held): each of seven grid operators' highest hour of demand (EIA-930) over the net summer capacity of the generators in its balancing area (EIA-860M, August 2026 vintage). Solar, wind and storage count at their summer ratings, and imports are not counted, so the ratio is not a planner's reserve margin; a grid near 1 is not short of power by it.
+# grid_peak_vs_capacity: Retrieved: 20261022T094659Z (UTC), computed from the tables held; no request was made.
+# grid_peak_vs_capacity: Source: eia:930 and eia:860m U.S. Energy Information Administration, Form EIA-930 Hourly Electric Grid Monitor and Form EIA-860M Monthly Update to the Annual Electric Generator Report
+# grid_peak_vs_capacity: File holds 56 rows, one snapshot; the previous file held 56 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+grid_peak_vs_capacity,grid_peak_vs_capacity:caiso,capacity_over_peak_pct,2025-01-01T00:00:00Z,105.89,caiso_cop,caiso
+grid_peak_vs_capacity,grid_peak_vs_capacity:caiso,peak_to_capacity,2025-01-01T00:00:00Z,0.4857,ptc,caiso
+grid_peak_vs_capacity,grid_peak_vs_capacity:caiso,peak_to_capacity,2025-01-01T00:00:00Z,0.4857,ptc_caiso,caiso
+grid_peak_vs_capacity,grid_peak_vs_capacity:ercot,peak_to_capacity,2025-01-01T00:00:00Z,0.5076,ptc,ercot
+grid_peak_vs_capacity,grid_peak_vs_capacity:ercot,peak_to_capacity,2025-01-01T00:00:00Z,0.5076,ptc_ercot,ercot
+grid_peak_vs_capacity,grid_peak_vs_capacity:isone,peak_to_capacity,2025-01-01T00:00:00Z,0.7316,ptc,isone
+grid_peak_vs_capacity,grid_peak_vs_capacity:isone,peak_to_capacity,2025-01-01T00:00:00Z,0.7316,ptc_isone,isone
+grid_peak_vs_capacity,grid_peak_vs_capacity:miso,peak_to_capacity,2025-01-01T00:00:00Z,0.6157,ptc,miso
+grid_peak_vs_capacity,grid_peak_vs_capacity:miso,peak_to_capacity,2025-01-01T00:00:00Z,0.6157,ptc_miso,miso
+grid_peak_vs_capacity,grid_peak_vs_capacity:nyiso,peak_to_capacity,2025-01-01T00:00:00Z,0.7446,ptc,nyiso
+grid_peak_vs_capacity,grid_peak_vs_capacity:nyiso,peak_to_capacity,2025-01-01T00:00:00Z,0.7446,ptc_nyiso,nyiso
+grid_peak_vs_capacity,grid_peak_vs_capacity:pjm,capacity_mw,2025-01-01T00:00:00Z,210667.4,pjm_capacity_mw,
+grid_peak_vs_capacity,grid_peak_vs_capacity:pjm,peak_demand_mw,2025-01-01T00:00:00Z,160560.0,pjm_peak_demand_mw,2025-06-23T21:00:00Z
+grid_peak_vs_capacity,grid_peak_vs_capacity:pjm,peak_to_capacity,2025-01-01T00:00:00Z,0.7621,ptc,pjm
+grid_peak_vs_capacity,grid_peak_vs_capacity:pjm,peak_to_capacity,2025-01-01T00:00:00Z,0.7621,ptc_pjm,pjm
+grid_peak_vs_capacity,grid_peak_vs_capacity:spp,peak_to_capacity,2025-01-01T00:00:00Z,0.5614,ptc,spp
+grid_peak_vs_capacity,grid_peak_vs_capacity:spp,peak_to_capacity,2025-01-01T00:00:00Z,0.5614,ptc_spp,spp

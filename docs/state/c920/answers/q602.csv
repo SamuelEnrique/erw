@@ -1,0 +1,78 @@
+# Chain 920, q602: How much of Britain's power plant capacity can its grid count on at the winter peak?
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Careful: DESNZ's de-rated capacity (DUKES table 5.7), all companies, MW: each plant's capacity scaled down for what it can be counted on to give (wind by 0.43, solar by 0.17, small hydro by 0.365, DESNZ's note; other plants as DESNZ gives them). Installed capacity is not in the table, so no share of it is given. Beside it, the UK's maximum load in DESNZ's year (table 5.10) and DESNZ's own share: that load over the major power producers' de-rated capacity. The UK, not Great Britain alone, in both tables.
+# desnz_uk_derated_capacity_annual: Retrieved: 20261025T194323Z (UTC) by warehouse/connectors/desnz_dukes_capacity.py; the workbook retrieved 2026-10-25T19:40:40Z; last modified 2026-07-29T17:19:30Z
+# desnz_uk_derated_capacity_annual: Source: desnz:dukes_5_7_plant_capacity Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.7, Plant capacity: United Kingdom
+# desnz_uk_derated_capacity_annual: File holds 1680 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# desnz_uk_plant_loads_annual: Retrieved: 20261025T193019Z (UTC) by warehouse/connectors/desnz_dukes_plant_loads.py; the workbook retrieved 2026-10-25T19:27:58Z; last modified 2026-07-29T17:20:11Z
+# desnz_uk_plant_loads_annual: Source: desnz:dukes_5_10_plant_loads Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.10, Plant loads, demand and efficiency of major power producers
+# desnz_uk_plant_loads_annual: File holds 425 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,1996-01-01T00:00:00Z,73269.619,all_y,1996
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,1997-01-01T00:00:00Z,72765.049,all_y,1997
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,1998-01-01T00:00:00Z,73301.752,all_y,1998
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,1999-01-01T00:00:00Z,75634.206,all_y,1999
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2000-01-01T00:00:00Z,78450.511,all_y,2000
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2001-01-01T00:00:00Z,79677.87,all_y,2001
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2002-01-01T00:00:00Z,76704.8189,all_y,2002
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2003-01-01T00:00:00Z,78262.6395,all_y,2003
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2004-01-01T00:00:00Z,80114.398,all_y,2004
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2005-01-01T00:00:00Z,81370.4642,all_y,2005
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2006-01-01T00:00:00Z,82402.3089,all_y,2006
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2007-01-01T00:00:00Z,82741.3075,all_y,2007
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2008-01-01T00:00:00Z,83697.1647,all_y,2008
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2009-01-01T00:00:00Z,84830.8567,all_y,2009
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2010-01-01T00:00:00Z,90393.3079,all_y,2010
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2010-01-01T00:00:00Z,90393.3079,all_2010,2010
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2011-01-01T00:00:00Z,89104.5806,all_y,2011
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2012-01-01T00:00:00Z,89299.5161,all_y,2012
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2013-01-01T00:00:00Z,84640.6,all_y,2013
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2014-01-01T00:00:00Z,84411.7118,all_y,2014
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2015-01-01T00:00:00Z,79539.6466,all_y,2015
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2015-01-01T00:00:00Z,79539.6466,all_2015,2015
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2016-01-01T00:00:00Z,78110.4715,all_y,2016
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2017-01-01T00:00:00Z,81254.4752,all_y,2017
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2018-01-01T00:00:00Z,79869.0193,all_y,2018
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2019-01-01T00:00:00Z,77921.1396,all_y,2019
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2020-01-01T00:00:00Z,76674.2445,all_y,2020
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2021-01-01T00:00:00Z,76004.122,all_y,2021
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2022-01-01T00:00:00Z,75667.0983,all_y,2022
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2023-01-01T00:00:00Z,74208.9144,all_y,2023
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2024-01-01T00:00:00Z,73539.4591,all_y,2024
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2025-01-01T00:00:00Z,74509.6045,all_y,2025
+desnz_uk_derated_capacity_annual,desnz_cap:all:total,derated_capacity,2025-01-01T00:00:00Z,74509.6045,all_2025,2025
+desnz_uk_derated_capacity_annual,desnz_cap:all:total_renewables,derated_capacity,2025-01-01T00:00:00Z,27729.8133,ren,2025
+desnz_uk_derated_capacity_annual,desnz_cap:all:total_fossil_fuels,derated_capacity,2025-01-01T00:00:00Z,38152.7912,fos,2025
+desnz_uk_derated_capacity_annual,desnz_cap:mpp:total,derated_capacity,2025-01-01T00:00:00Z,61931.2117,mpp,2025
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_load,2025-01-01T00:00:00Z,51538.393,maxload,2025
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,1996-01-01T00:00:00Z,82.5,share_y,1996
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,1997-01-01T00:00:00Z,83.6,share_y,1997
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,1998-01-01T00:00:00Z,82.3,share_y,1998
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,1999-01-01T00:00:00Z,82.6,share_y,1999
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2000-01-01T00:00:00Z,81.1,share_y,2000
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2001-01-01T00:00:00Z,80.0,share_y,2001
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2002-01-01T00:00:00Z,87.7,share_y,2002
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2003-01-01T00:00:00Z,84.65,share_y,2003
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2004-01-01T00:00:00Z,83.25,share_y,2004
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2005-01-01T00:00:00Z,83.44,share_y,2005
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2006-01-01T00:00:00Z,78.77,share_y,2006
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2007-01-01T00:00:00Z,80.98,share_y,2007
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2008-01-01T00:00:00Z,78.3,share_y,2008
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2009-01-01T00:00:00Z,77.34,share_y,2009
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2010-01-01T00:00:00Z,72.98,share_y,2010
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2011-01-01T00:00:00Z,69.8,share_y,2011
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2012-01-01T00:00:00Z,70.21,share_y,2012
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2013-01-01T00:00:00Z,69.23,share_y,2013
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2014-01-01T00:00:00Z,71.15,share_y,2014
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2015-01-01T00:00:00Z,74.51,share_y,2015
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2016-01-01T00:00:00Z,78.62,share_y,2016
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2017-01-01T00:00:00Z,73.5585,share_y,2017
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2018-01-01T00:00:00Z,72.9486,share_y,2018
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2019-01-01T00:00:00Z,72.0887,share_y,2019
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2020-01-01T00:00:00Z,74.4512,share_y,2020
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2021-01-01T00:00:00Z,74.9052,share_y,2021
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2022-01-01T00:00:00Z,75.61,share_y,2022
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2023-01-01T00:00:00Z,77.6614,share_y,2023
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2024-01-01T00:00:00Z,77.2274,share_y,2024
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2025-01-01T00:00:00Z,83.2188,share_y,2025
+desnz_uk_plant_loads_annual,desnz_pl:uk,max_demand_share_of_capacity,2025-01-01T00:00:00Z,83.2188,share_2025,2025

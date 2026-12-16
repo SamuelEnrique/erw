@@ -1,0 +1,37 @@
+# Chain 920, q619: Which of France's island territories leans most on oil for its electricity?
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:28:03Z
+# Careful: EDF SEI's net production by source on the French island grids, 2024 (the newest year held): oil is diesel engines plus oil-fired turbines, over each territory's supply total (Corsica's includes its cable links to Sardinia and Italy). Réunion is also given for 2018, the first year held. The territories' own plants outside EDF's count are not in it.
+# edf_sei_islands_electricity_annual: Retrieved: 20261025T092016Z (UTC) by warehouse/connectors/edf_sei_islands_electricity.py; the answer retrieved 2026-10-25T09:17:20Z
+# edf_sei_islands_electricity_annual: Source: edf_sei:production-annuelle-delectricite-par-filiere EDF SA, Production annuelle d'electricite par filiere d'EDF SA en Corse & Outremer
+# edf_sei_islands_electricity_annual: File holds 326 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+edf_sei_islands_electricity_annual,edf_sei:corsica:diesel,generation,2024-01-01T00:00:00Z,839926.0,oil_corsica_2024,diesel
+edf_sei_islands_electricity_annual,edf_sei:corsica:oil_turbines,generation,2024-01-01T00:00:00Z,42835.0,oil_corsica_2024,oil_turbines
+edf_sei_islands_electricity_annual,edf_sei:corsica:total,supply,2024-01-01T00:00:00Z,2255418.0,tot_corsica_2024,total
+edf_sei_islands_electricity_annual,edf_sei:french_guiana:diesel,generation,2024-01-01T00:00:00Z,306680.0,oil_french_guiana_2024,diesel
+edf_sei_islands_electricity_annual,edf_sei:french_guiana:oil_turbines,generation,2024-01-01T00:00:00Z,238748.0,oil_french_guiana_2024,oil_turbines
+edf_sei_islands_electricity_annual,edf_sei:french_guiana:total,supply,2024-01-01T00:00:00Z,981332.0,tot_french_guiana_2024,total
+edf_sei_islands_electricity_annual,edf_sei:guadeloupe:diesel,generation,2024-01-01T00:00:00Z,895683.0,oil_guadeloupe_2024,diesel
+edf_sei_islands_electricity_annual,edf_sei:guadeloupe:oil_turbines,generation,2024-01-01T00:00:00Z,60830.0,oil_guadeloupe_2024,oil_turbines
+edf_sei_islands_electricity_annual,edf_sei:guadeloupe:total,supply,2024-01-01T00:00:00Z,1691596.0,tot_guadeloupe_2024,total
+edf_sei_islands_electricity_annual,edf_sei:iles_du_ponant:diesel,generation,2024-01-01T00:00:00Z,8081.0,oil_iles_du_ponant_2024,diesel
+edf_sei_islands_electricity_annual,edf_sei:iles_du_ponant:total,supply,2024-01-01T00:00:00Z,9648.0,tot_iles_du_ponant_2024,total
+edf_sei_islands_electricity_annual,edf_sei:martinique:diesel,generation,2024-01-01T00:00:00Z,1095246.0,oil_martinique_2024,diesel
+edf_sei_islands_electricity_annual,edf_sei:martinique:oil_turbines,generation,2024-01-01T00:00:00Z,68421.0,oil_martinique_2024,oil_turbines
+edf_sei_islands_electricity_annual,edf_sei:martinique:total,supply,2024-01-01T00:00:00Z,1548210.0,tot_martinique_2024,total
+edf_sei_islands_electricity_annual,edf_sei:reunion:diesel,generation,2018-01-01T00:00:00Z,795240.0,oil_reunion_2018,diesel
+edf_sei_islands_electricity_annual,edf_sei:reunion:oil_turbines,generation,2018-01-01T00:00:00Z,22383.0,oil_reunion_2018,oil_turbines
+edf_sei_islands_electricity_annual,edf_sei:reunion:total,supply,2018-01-01T00:00:00Z,2959632.0,tot_reunion_2018,total
+edf_sei_islands_electricity_annual,edf_sei:reunion:diesel,generation,2024-01-01T00:00:00Z,32295.0,oil_reunion_2024,diesel
+edf_sei_islands_electricity_annual,edf_sei:reunion:oil_turbines,generation,2024-01-01T00:00:00Z,157155.0,oil_reunion_2024,oil_turbines
+edf_sei_islands_electricity_annual,edf_sei:reunion:total,supply,2024-01-01T00:00:00Z,3064242.0,tot_reunion_2024,total
+edf_sei_islands_electricity_annual,edf_sei:saint_barthelemy:diesel,generation,2024-01-01T00:00:00Z,150041.0,oil_saint_barthelemy_2024,diesel
+edf_sei_islands_electricity_annual,edf_sei:saint_barthelemy:total,supply,2024-01-01T00:00:00Z,150041.0,tot_saint_barthelemy_2024,total
+edf_sei_islands_electricity_annual,edf_sei:saint_martin:diesel,generation,2024-01-01T00:00:00Z,192532.0,oil_saint_martin_2024,diesel
+edf_sei_islands_electricity_annual,edf_sei:saint_martin:total,supply,2024-01-01T00:00:00Z,194102.0,tot_saint_martin_2024,total
+edf_sei_islands_electricity_annual,edf_sei:saint_pierre_miquelon:diesel,generation,2024-01-01T00:00:00Z,47834.0,oil_saint_pierre_miquelon_2024,diesel
+edf_sei_islands_electricity_annual,edf_sei:saint_pierre_miquelon:total,supply,2024-01-01T00:00:00Z,47834.0,tot_saint_pierre_miquelon_2024,total
+edf_sei_islands_electricity_annual,edf_sei:reunion:bioenergy,generation,2018-01-01T00:00:00Z,211205.0,re_bioenergy_2018,2018
+edf_sei_islands_electricity_annual,edf_sei:reunion:coal,generation,2018-01-01T00:00:00Z,1063325.0,re_coal_2018,2018
+edf_sei_islands_electricity_annual,edf_sei:reunion:bioenergy,generation,2024-01-01T00:00:00Z,2069042.0,re_bioenergy_2024,2024
+edf_sei_islands_electricity_annual,edf_sei:reunion:coal,generation,2024-01-01T00:00:00Z,40607.0,re_coal_2024,2024
