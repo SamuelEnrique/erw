@@ -1,0 +1,567 @@
+# Chain 920, q412: How many of the country's hydropower dams need a new licence in the next ten years?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Careful: Oak Ridge National Laboratory, U.S. Hydropower Relicensing and License Surrender data 2026: projects in FERC relicensing on 31 December 2025, pending or with a notice of intent filed; capacity the existing licence's where given. Refused in part: when each current licence ends is not held, so the next ten years are not answered.
+# ornl_hydropower_relicensing: Retrieved: 20261023T101607Z (UTC) by warehouse/connectors/ornl_hydro_relicensing.py; the workbook retrieved 2026-10-23T10:14:02Z, last modified 2026-05-06T15:13:33Z
+# ornl_hydropower_relicensing: Source: ornl:hydro_relicensing M.M. Johnson and R. Uria-Martinez, U.S. Hydropower Relicensing and License Surrender Data and Metadata, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/HMR_RelicenseSurrender/3031244, https://hydrosource.ornl.gov/data/datasets/us-hydropower-relicensing-and-license-surrender-data-2026/
+# ornl_hydropower_relicensing: File holds 559 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ornl_hydropower_relicensing,ornl_relicense:P-2086:relicense,in_relicensing,2001-08-30,1.0,all,VERMILION VALLEY; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2086:relicense,capacity_mw,2001-08-30,0.0,mw,VERMILION VALLEY; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2086:relicense,in_relicensing,2001-08-30,1.0,pending,VERMILION VALLEY
+ornl_hydropower_relicensing,ornl_relicense:P-2105:relicense,in_relicensing,2002-10-23,1.0,all,UPPER NORTH FORK FEATHER RIVER; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2105:relicense,capacity_mw,2002-10-23,362.3,mw,UPPER NORTH FORK FEATHER RIVER; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2105:relicense,in_relicensing,2002-10-23,1.0,pending,UPPER NORTH FORK FEATHER RIVER
+ornl_hydropower_relicensing,ornl_relicense:P-2174:relicense,in_relicensing,2003-03-27,1.0,all,PORTAL; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2174:relicense,capacity_mw,2003-03-27,10.8,mw,PORTAL; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2174:relicense,in_relicensing,2003-03-27,1.0,pending,PORTAL
+ornl_hydropower_relicensing,ornl_relicense:P-1971:relicense,in_relicensing,2003-07-21,1.0,all,HELLS CANYON; ID; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1971:relicense,capacity_mw,2003-07-21,1166.9,mw,HELLS CANYON; ID
+ornl_hydropower_relicensing,ornl_relicense:P-1971:relicense,in_relicensing,2003-07-21,1.0,pending,HELLS CANYON
+ornl_hydropower_relicensing,ornl_relicense:P-2100:relicense,in_relicensing,2005-01-26,1.0,all,FEATHER RIVER (PS&CON); CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2100:relicense,capacity_mw,2005-01-26,762.85,mw,FEATHER RIVER (PS&CON); CA
+ornl_hydropower_relicensing,ornl_relicense:P-2100:relicense,in_relicensing,2005-01-26,1.0,pending,FEATHER RIVER (PS&CON)
+ornl_hydropower_relicensing,ornl_relicense:P-2146:relicense,in_relicensing,2005-07-28,1.0,all,COOSA RIVER; AL; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2146:relicense,capacity_mw,2005-07-28,960.9,mw,COOSA RIVER; AL
+ornl_hydropower_relicensing,ornl_relicense:P-2146:relicense,in_relicensing,2005-07-28,1.0,pending,COOSA RIVER
+ornl_hydropower_relicensing,ornl_relicense:P-2085:relicense,in_relicensing,2005-11-29,1.0,all,MAMMOTH POOL; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2085:relicense,capacity_mw,2005-11-29,190.0,mw,MAMMOTH POOL; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2085:relicense,in_relicensing,2005-11-29,1.0,pending,MAMMOTH POOL
+ornl_hydropower_relicensing,ornl_relicense:P-120:relicense,in_relicensing,2007-02-23,1.0,all,BIG CREEK 3; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-120:relicense,capacity_mw,2007-02-23,174.45,mw,BIG CREEK 3; CA
+ornl_hydropower_relicensing,ornl_relicense:P-120:relicense,in_relicensing,2007-02-23,1.0,pending,BIG CREEK 3
+ornl_hydropower_relicensing,ornl_relicense:P-2175:relicense,in_relicensing,2007-02-23,1.0,all,BIG CREEK 1 & 2; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2175:relicense,capacity_mw,2007-02-23,150.0,mw,BIG CREEK 1 & 2; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2175:relicense,in_relicensing,2007-02-23,1.0,pending,BIG CREEK 1 & 2
+ornl_hydropower_relicensing,ornl_relicense:P-67:relicense,in_relicensing,2007-02-23,1.0,all,"BIG CREEK 2A, 8, EASTWOOD (PS&CON); CA; Pending Relicense"
+ornl_hydropower_relicensing,ornl_relicense:P-67:relicense,capacity_mw,2007-02-23,373.32,mw,"BIG CREEK 2A, 8, EASTWOOD (PS&CON); CA"
+ornl_hydropower_relicensing,ornl_relicense:P-67:relicense,in_relicensing,2007-02-23,1.0,pending,"BIG CREEK 2A, 8, EASTWOOD (PS&CON)"
+ornl_hydropower_relicensing,ornl_relicense:P-2088:relicense,in_relicensing,2007-03-26,1.0,all,SOUTH FEATHER POWER PROJECT; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2088:relicense,capacity_mw,2007-03-26,117.45,mw,SOUTH FEATHER POWER PROJECT; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2088:relicense,in_relicensing,2007-03-26,1.0,pending,SOUTH FEATHER POWER PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-803:relicense,in_relicensing,2007-10-02,1.0,all,DESABLA-CENTERVILLE; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-803:relicense,capacity_mw,2007-10-02,26.4,mw,DESABLA-CENTERVILLE; CA
+ornl_hydropower_relicensing,ornl_relicense:P-803:relicense,in_relicensing,2007-10-02,1.0,pending,DESABLA-CENTERVILLE
+ornl_hydropower_relicensing,ornl_relicense:P-516:relicense,in_relicensing,2008-08-28,1.0,all,SALUDA; SC; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-516:relicense,capacity_mw,2008-08-28,207.3,mw,SALUDA; SC
+ornl_hydropower_relicensing,ornl_relicense:P-516:relicense,in_relicensing,2008-08-28,1.0,pending,SALUDA
+ornl_hydropower_relicensing,ornl_relicense:P-2106:relicense,in_relicensing,2009-07-16,1.0,all,MCCLOUD PIT; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2106:relicense,capacity_mw,2009-07-16,386.0,mw,MCCLOUD PIT; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2106:relicense,in_relicensing,2009-07-16,1.0,pending,MCCLOUD PIT
+ornl_hydropower_relicensing,ornl_relicense:P-14530:relicense,in_relicensing,2011-04-12,1.0,all,DEER CREEK; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-14530:relicense,capacity_mw,2011-04-12,5.5,mw,DEER CREEK; CA
+ornl_hydropower_relicensing,ornl_relicense:P-14530:relicense,in_relicensing,2011-04-12,1.0,pending,DEER CREEK
+ornl_hydropower_relicensing,ornl_relicense:P-14531:relicense,in_relicensing,2011-04-12,1.0,all,LOWER DRUM-SPAULDING; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-14531:relicense,capacity_mw,2011-04-12,191.5,mw,LOWER DRUM-SPAULDING; CA
+ornl_hydropower_relicensing,ornl_relicense:P-14531:relicense,in_relicensing,2011-04-12,1.0,pending,LOWER DRUM-SPAULDING
+ornl_hydropower_relicensing,ornl_relicense:P-2310:relicense,in_relicensing,2011-04-12,1.0,all,DRUM-SPAULDING; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2310:relicense,capacity_mw,2011-04-12,192.5,mw,DRUM-SPAULDING; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2310:relicense,in_relicensing,2011-04-12,1.0,pending,DRUM-SPAULDING
+ornl_hydropower_relicensing,ornl_relicense:P-2266:relicense,in_relicensing,2011-04-15,1.0,all,Yuba-Bear; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2266:relicense,capacity_mw,2011-04-15,79.32,mw,Yuba-Bear; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2266:relicense,in_relicensing,2011-04-15,1.0,pending,Yuba-Bear
+ornl_hydropower_relicensing,ornl_relicense:P-2467:relicense,in_relicensing,2012-02-08,1.0,all,MERCED FALLS; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2467:relicense,capacity_mw,2012-02-08,3.4,mw,MERCED FALLS; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2467:relicense,in_relicensing,2012-02-08,1.0,pending,MERCED FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-2179:relicense,in_relicensing,2012-02-26,1.0,all,MERCED RIVER; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2179:relicense,capacity_mw,2012-02-26,103.5,mw,MERCED RIVER; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2179:relicense,in_relicensing,2012-02-26,1.0,pending,MERCED RIVER
+ornl_hydropower_relicensing,ornl_relicense:P-2629:relicense,in_relicensing,2013-04-25,1.0,all,VILLAGE OF MORRISVILLE; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2629:relicense,capacity_mw,2013-04-25,5.1,mw,VILLAGE OF MORRISVILLE; VT
+ornl_hydropower_relicensing,ornl_relicense:P-2629:relicense,in_relicensing,2013-04-25,1.0,pending,VILLAGE OF MORRISVILLE
+ornl_hydropower_relicensing,ornl_relicense:P-2246:relicense,in_relicensing,2014-04-28,1.0,all,YUBA RIVER; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2246:relicense,capacity_mw,2014-04-28,361.9,mw,YUBA RIVER; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2246:relicense,in_relicensing,2014-04-28,1.0,pending,YUBA RIVER
+ornl_hydropower_relicensing,ornl_relicense:P-2299:relicense,in_relicensing,2014-04-28,1.0,all,DON PEDRO; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2299:relicense,capacity_mw,2014-04-28,220.0,mw,DON PEDRO; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2299:relicense,in_relicensing,2014-04-28,1.0,pending,DON PEDRO
+ornl_hydropower_relicensing,ornl_relicense:P-2727:relicense,in_relicensing,2015-12-30,1.0,all,ELLSWORTH; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2727:relicense,capacity_mw,2015-12-30,8.9,mw,ELLSWORTH; ME
+ornl_hydropower_relicensing,ornl_relicense:P-2727:relicense,in_relicensing,2015-12-30,1.0,pending,ELLSWORTH
+ornl_hydropower_relicensing,ornl_relicense:P-1889:relicense,in_relicensing,2016-04-29,1.0,all,TURNERS FALLS; MA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1889:relicense,capacity_mw,2016-04-29,67.709,mw,TURNERS FALLS; MA
+ornl_hydropower_relicensing,ornl_relicense:P-1889:relicense,in_relicensing,2016-04-29,1.0,pending,TURNERS FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-2485:relicense,in_relicensing,2016-04-29,1.0,all,NORTHFIELD MOUNTAIN PUMPED STORAGE; MA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2485:relicense,capacity_mw,2016-04-29,1166.8,mw,NORTHFIELD MOUNTAIN PUMPED STORAGE; MA
+ornl_hydropower_relicensing,ornl_relicense:P-2485:relicense,in_relicensing,2016-04-29,1.0,pending,NORTHFIELD MOUNTAIN PUMPED STORAGE
+ornl_hydropower_relicensing,ornl_relicense:P-1855:relicense,in_relicensing,2017-05-01,1.0,all,BELLOWS FALLS; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1855:relicense,capacity_mw,2017-05-01,40.8,mw,BELLOWS FALLS; NH
+ornl_hydropower_relicensing,ornl_relicense:P-1855:relicense,in_relicensing,2017-05-01,1.0,pending,BELLOWS FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-1892:relicense,in_relicensing,2017-05-01,1.0,all,WILDER; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1892:relicense,capacity_mw,2017-05-01,35.6,mw,WILDER; NH
+ornl_hydropower_relicensing,ornl_relicense:P-1892:relicense,in_relicensing,2017-05-01,1.0,pending,WILDER
+ornl_hydropower_relicensing,ornl_relicense:P-1904:relicense,in_relicensing,2017-05-01,1.0,all,VERNON; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1904:relicense,capacity_mw,2017-05-01,32.4,mw,VERNON; NH
+ornl_hydropower_relicensing,ornl_relicense:P-1904:relicense,in_relicensing,2017-05-01,1.0,pending,VERNON
+ornl_hydropower_relicensing,ornl_relicense:P-2997:relicense,in_relicensing,2019-07-01,1.0,all,CAMP FAR WEST HYDROELECTRIC; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2997:relicense,capacity_mw,2019-07-01,6.8,mw,CAMP FAR WEST HYDROELECTRIC; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2997:relicense,in_relicensing,2019-07-01,1.0,pending,CAMP FAR WEST HYDROELECTRIC
+ornl_hydropower_relicensing,ornl_relicense:P-14797:relicense,in_relicensing,2019-11-20,1.0,all,DEVIL'S CANYON; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-14797:relicense,capacity_mw,2019-11-20,273.0,mw,DEVIL'S CANYON; CA
+ornl_hydropower_relicensing,ornl_relicense:P-14797:relicense,in_relicensing,2019-11-20,1.0,pending,DEVIL'S CANYON
+ornl_hydropower_relicensing,ornl_relicense:P-298:relicense,in_relicensing,2019-12-23,1.0,all,KAWEAH; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-298:relicense,capacity_mw,2019-12-23,8.85,mw,KAWEAH; CA
+ornl_hydropower_relicensing,ornl_relicense:P-298:relicense,in_relicensing,2019-12-23,1.0,pending,KAWEAH
+ornl_hydropower_relicensing,ornl_relicense:P-2426:relicense,in_relicensing,2020-01-30,1.0,all,SOUTH SWP; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2426:relicense,capacity_mw,2020-01-30,1349.0,mw,SOUTH SWP; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2426:relicense,in_relicensing,2020-01-30,1.0,pending,SOUTH SWP
+ornl_hydropower_relicensing,ornl_relicense:P-2322:relicense,in_relicensing,2020-01-31,1.0,all,SHAWMUT; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2322:relicense,capacity_mw,2020-01-31,8.74,mw,SHAWMUT; ME
+ornl_hydropower_relicensing,ornl_relicense:P-2322:relicense,in_relicensing,2020-01-31,1.0,pending,SHAWMUT
+ornl_hydropower_relicensing,ornl_relicense:P-3409:relicense,in_relicensing,2020-01-31,1.0,all,BOYNE RIVER; MI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-3409:relicense,capacity_mw,2020-01-31,0.25,mw,BOYNE RIVER; MI
+ornl_hydropower_relicensing,ornl_relicense:P-3409:relicense,in_relicensing,2020-01-31,1.0,pending,BOYNE RIVER
+ornl_hydropower_relicensing,ornl_relicense:P-2221:relicense,in_relicensing,2020-02-28,1.0,all,OZARK BEACH; MO; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2221:relicense,capacity_mw,2020-02-28,16.0,mw,OZARK BEACH; MO
+ornl_hydropower_relicensing,ornl_relicense:P-2221:relicense,in_relicensing,2020-02-28,1.0,pending,OZARK BEACH
+ornl_hydropower_relicensing,ornl_relicense:P-2955:relicense,in_relicensing,2020-02-28,1.0,all,NORMANSKILL; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2955:relicense,capacity_mw,2020-02-28,1.25,mw,NORMANSKILL; NY
+ornl_hydropower_relicensing,ornl_relicense:P-2955:relicense,in_relicensing,2020-02-28,1.0,pending,NORMANSKILL
+ornl_hydropower_relicensing,ornl_relicense:P-10481:relicense,in_relicensing,2020-03-31,1.0,all,MONGAUP FALLS; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-10481:relicense,capacity_mw,2020-03-31,4.0,mw,MONGAUP FALLS; NY
+ornl_hydropower_relicensing,ornl_relicense:P-10481:relicense,in_relicensing,2020-03-31,1.0,pending,MONGAUP FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-10482:relicense,in_relicensing,2020-03-31,1.0,all,SWINGING BRIDGE; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-10482:relicense,capacity_mw,2020-03-31,7.85,mw,SWINGING BRIDGE; NY
+ornl_hydropower_relicensing,ornl_relicense:P-10482:relicense,in_relicensing,2020-03-31,1.0,pending,SWINGING BRIDGE
+ornl_hydropower_relicensing,ornl_relicense:P-9690:relicense,in_relicensing,2020-03-31,1.0,all,RIO; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9690:relicense,capacity_mw,2020-03-31,10.8,mw,RIO; NY
+ornl_hydropower_relicensing,ornl_relicense:P-9690:relicense,in_relicensing,2020-03-31,1.0,pending,RIO
+ornl_hydropower_relicensing,ornl_relicense:P-1061:relicense,in_relicensing,2020-08-24,1.0,all,Phoenix; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1061:relicense,capacity_mw,2020-08-24,1.6,mw,Phoenix; CA
+ornl_hydropower_relicensing,ornl_relicense:P-1061:relicense,in_relicensing,2020-08-24,1.0,pending,Phoenix
+ornl_hydropower_relicensing,ornl_relicense:P-8047:relicense,in_relicensing,2020-08-31,1.0,all,Willimantic No. 2 - Spool Dam; CT; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-8047:relicense,capacity_mw,2020-08-31,0.77,mw,Willimantic No. 2 - Spool Dam; CT
+ornl_hydropower_relicensing,ornl_relicense:P-8051:relicense,in_relicensing,2020-08-31,1.0,all,Willimantic No. 1; CT; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-8051:relicense,capacity_mw,2020-08-31,0.77,mw,Willimantic No. 1; CT
+ornl_hydropower_relicensing,ornl_relicense:P-96:relicense,in_relicensing,2020-11-24,1.0,all,KERCKHOFF; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-96:relicense,capacity_mw,2020-11-24,162.72,mw,KERCKHOFF; CA
+ornl_hydropower_relicensing,ornl_relicense:P-96:relicense,in_relicensing,2020-11-24,1.0,pending,KERCKHOFF
+ornl_hydropower_relicensing,ornl_relicense:P-2701:relicense,in_relicensing,2021-02-26,1.0,all,West Canada Creek; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2701:relicense,capacity_mw,2021-02-26,39.8,mw,West Canada Creek; NY
+ornl_hydropower_relicensing,ornl_relicense:P-2701:relicense,in_relicensing,2021-02-26,1.0,pending,West Canada Creek
+ornl_hydropower_relicensing,ornl_relicense:P-2790:relicense,in_relicensing,2021-04-30,1.0,all,LOWELL; MA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2790:relicense,capacity_mw,2021-04-30,20.164,mw,LOWELL; MA
+ornl_hydropower_relicensing,ornl_relicense:P-2790:relicense,in_relicensing,2021-04-30,1.0,pending,LOWELL
+ornl_hydropower_relicensing,ornl_relicense:P-2905:relicense,in_relicensing,2021-04-30,1.0,all,ENOSBURG FALLS; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2905:relicense,capacity_mw,2021-04-30,0.975,mw,ENOSBURG FALLS; VT
+ornl_hydropower_relicensing,ornl_relicense:P-2905:relicense,in_relicensing,2021-04-30,1.0,pending,ENOSBURG FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-5596:relicense,in_relicensing,2021-04-30,1.0,all,BEDFORD; VA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-5596:relicense,capacity_mw,2021-04-30,5.0,mw,BEDFORD; VA
+ornl_hydropower_relicensing,ornl_relicense:P-5596:relicense,in_relicensing,2021-04-30,1.0,pending,BEDFORD
+ornl_hydropower_relicensing,ornl_relicense:P-3562:relicense,in_relicensing,2021-07-29,1.0,all,UPPER BARKER; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-3562:relicense,capacity_mw,2021-07-29,0.95,mw,UPPER BARKER; ME
+ornl_hydropower_relicensing,ornl_relicense:P-3562:relicense,in_relicensing,2021-07-29,1.0,pending,UPPER BARKER
+ornl_hydropower_relicensing,ornl_relicense:P-3442:relicense,in_relicensing,2021-07-30,1.0,all,MINE FALLS; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-3442:relicense,capacity_mw,2021-07-30,3.0,mw,MINE FALLS; NH
+ornl_hydropower_relicensing,ornl_relicense:P-3442:relicense,in_relicensing,2021-07-30,1.0,pending,MINE FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-6440:relicense,in_relicensing,2021-08-30,1.0,all,LAKEPORT; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-6440:relicense,capacity_mw,2021-08-30,0.6,mw,LAKEPORT; NH
+ornl_hydropower_relicensing,ornl_relicense:P-6440:relicense,in_relicensing,2021-08-30,1.0,pending,LAKEPORT
+ornl_hydropower_relicensing,ornl_relicense:P-5089:relicense,in_relicensing,2021-08-31,1.0,all,FELT; ID; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-5089:relicense,capacity_mw,2021-08-31,7.45,mw,FELT; ID
+ornl_hydropower_relicensing,ornl_relicense:P-5089:relicense,in_relicensing,2021-08-31,1.0,pending,FELT
+ornl_hydropower_relicensing,ornl_relicense:P-4202:relicense,in_relicensing,2021-09-28,1.0,all,LOWELL TANNERY; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4202:relicense,capacity_mw,2021-09-28,1.0,mw,LOWELL TANNERY; ME
+ornl_hydropower_relicensing,ornl_relicense:P-4202:relicense,in_relicensing,2021-09-28,1.0,pending,LOWELL TANNERY
+ornl_hydropower_relicensing,ornl_relicense:P-10661:relicense,in_relicensing,2021-09-30,1.0,all,CONSTANTINE; MI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-10661:relicense,capacity_mw,2021-09-30,1.2,mw,CONSTANTINE; MI
+ornl_hydropower_relicensing,ornl_relicense:P-10661:relicense,in_relicensing,2021-09-30,1.0,pending,CONSTANTINE
+ornl_hydropower_relicensing,ornl_relicense:P-2628:relicense,in_relicensing,2021-11-23,1.0,all,R.L. HARRIS; AL; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2628:relicense,capacity_mw,2021-11-23,137.5,mw,R.L. HARRIS; AL
+ornl_hydropower_relicensing,ornl_relicense:P-2628:relicense,in_relicensing,2021-11-23,1.0,pending,R.L. HARRIS
+ornl_hydropower_relicensing,ornl_relicense:P-2639:relicense,in_relicensing,2021-11-30,1.0,all,CORNELL; WI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2639:relicense,capacity_mw,2021-11-30,30.45,mw,CORNELL; WI
+ornl_hydropower_relicensing,ornl_relicense:P-2639:relicense,in_relicensing,2021-11-30,1.0,pending,CORNELL
+ornl_hydropower_relicensing,ornl_relicense:P-4881:relicense,in_relicensing,2021-11-30,1.0,all,BARBER DAM; ID; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4881:relicense,capacity_mw,2021-11-30,3.7,mw,BARBER DAM; ID
+ornl_hydropower_relicensing,ornl_relicense:P-4881:relicense,in_relicensing,2021-11-30,1.0,pending,BARBER DAM
+ornl_hydropower_relicensing,ornl_relicense:P-2391:relicense,in_relicensing,2022-01-03,1.0,all,WARREN HYDROELECTRIC PROJECT; VA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2391:relicense,capacity_mw,2022-01-03,0.75,mw,WARREN HYDROELECTRIC PROJECT; VA
+ornl_hydropower_relicensing,ornl_relicense:P-2391:relicense,in_relicensing,2022-01-03,1.0,pending,WARREN HYDROELECTRIC PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-2425:relicense,in_relicensing,2022-01-03,1.0,all,LURAY AND NEWPORT HYDROELECTRIC PROJECT; VA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2425:relicense,capacity_mw,2022-01-03,3.0,mw,LURAY AND NEWPORT HYDROELECTRIC PROJECT; VA
+ornl_hydropower_relicensing,ornl_relicense:P-2425:relicense,in_relicensing,2022-01-03,1.0,pending,LURAY AND NEWPORT HYDROELECTRIC PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-2509:relicense,in_relicensing,2022-01-03,1.0,all,SHENANDOAH HYDROELECTRIC PROJECT; VA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2509:relicense,capacity_mw,2022-01-03,0.862,mw,SHENANDOAH HYDROELECTRIC PROJECT; VA
+ornl_hydropower_relicensing,ornl_relicense:P-2509:relicense,in_relicensing,2022-01-03,1.0,pending,SHENANDOAH HYDROELECTRIC PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-2376:relicense,in_relicensing,2022-02-28,1.0,all,REUSENS; VA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2376:relicense,capacity_mw,2022-02-28,12.5,mw,REUSENS; VA
+ornl_hydropower_relicensing,ornl_relicense:P-2376:relicense,in_relicensing,2022-02-28,1.0,pending,REUSENS
+ornl_hydropower_relicensing,ornl_relicense:P-2514:relicense,in_relicensing,2022-02-28,1.0,all,BYLLESBY-BUCK; VA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2514:relicense,capacity_mw,2022-02-28,30.1,mw,BYLLESBY-BUCK; VA
+ornl_hydropower_relicensing,ornl_relicense:P-2514:relicense,in_relicensing,2022-02-28,1.0,pending,BYLLESBY-BUCK
+ornl_hydropower_relicensing,ornl_relicense:P-2420:relicense,in_relicensing,2022-03-28,1.0,all,CUTLER; UT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2420:relicense,capacity_mw,2022-03-28,30.0,mw,CUTLER; UT
+ornl_hydropower_relicensing,ornl_relicense:P-2420:relicense,in_relicensing,2022-03-28,1.0,pending,CUTLER
+ornl_hydropower_relicensing,ornl_relicense:P-2392:relicense,in_relicensing,2022-03-29,1.0,all,GILMAN; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2392:relicense,capacity_mw,2022-03-29,4.95,mw,GILMAN; VT
+ornl_hydropower_relicensing,ornl_relicense:P-2392:relicense,in_relicensing,2022-03-29,1.0,pending,GILMAN
+ornl_hydropower_relicensing,ornl_relicense:P-7189:relicense,in_relicensing,2022-03-31,1.0,all,GREEN LAKE; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-7189:relicense,capacity_mw,2022-03-31,0.5,mw,GREEN LAKE; ME
+ornl_hydropower_relicensing,ornl_relicense:P-7189:relicense,in_relicensing,2022-03-31,1.0,pending,GREEN LAKE
+ornl_hydropower_relicensing,ornl_relicense:P-9709:relicense,in_relicensing,2022-03-31,1.0,all,Herkimer; NY; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9709:relicense,capacity_mw,2022-03-31,1.71,mw,Herkimer; NY
+ornl_hydropower_relicensing,ornl_relicense:P-10615:relicense,in_relicensing,2022-04-28,1.0,all,TOWER KLEBER; MI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-10615:relicense,capacity_mw,2022-04-28,1.76,mw,TOWER KLEBER; MI
+ornl_hydropower_relicensing,ornl_relicense:P-10615:relicense,in_relicensing,2022-04-28,1.0,pending,TOWER KLEBER
+ornl_hydropower_relicensing,ornl_relicense:P-2547:relicense,in_relicensing,2022-04-29,1.0,all,HIGHGATE FALLS; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2547:relicense,capacity_mw,2022-04-29,11.51,mw,HIGHGATE FALLS; VT
+ornl_hydropower_relicensing,ornl_relicense:P-2547:relicense,in_relicensing,2022-04-29,1.0,pending,HIGHGATE FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-7153:relicense,in_relicensing,2022-04-29,1.0,all,VICTORY MILLS; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-7153:relicense,capacity_mw,2022-04-29,1.656,mw,VICTORY MILLS; NY
+ornl_hydropower_relicensing,ornl_relicense:P-7153:relicense,in_relicensing,2022-04-29,1.0,pending,VICTORY MILLS
+ornl_hydropower_relicensing,ornl_relicense:P-4678:relicense,in_relicensing,2022-05-22,1.0,all,CRESCENT; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4678:relicense,capacity_mw,2022-05-22,11.8,mw,CRESCENT; NY
+ornl_hydropower_relicensing,ornl_relicense:P-4678:relicense,in_relicensing,2022-05-22,1.0,pending,CRESCENT
+ornl_hydropower_relicensing,ornl_relicense:P-4679:relicense,in_relicensing,2022-05-22,1.0,all,VISCHER FERRY; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4679:relicense,capacity_mw,2022-05-22,11.8,mw,VISCHER FERRY; NY
+ornl_hydropower_relicensing,ornl_relicense:P-4679:relicense,in_relicensing,2022-05-22,1.0,pending,VISCHER FERRY
+ornl_hydropower_relicensing,ornl_relicense:P-2600:relicense,in_relicensing,2022-05-27,1.0,all,WEST ENFIELD; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2600:relicense,capacity_mw,2022-05-27,13.0,mw,WEST ENFIELD; ME
+ornl_hydropower_relicensing,ornl_relicense:P-2600:relicense,in_relicensing,2022-05-27,1.0,pending,WEST ENFIELD
+ornl_hydropower_relicensing,ornl_relicense:P-1394:relicense,in_relicensing,2022-06-29,1.0,all,BISHOP CREEK; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1394:relicense,capacity_mw,2022-06-29,29.0,mw,BISHOP CREEK; CA
+ornl_hydropower_relicensing,ornl_relicense:P-1394:relicense,in_relicensing,2022-06-29,1.0,pending,BISHOP CREEK
+ornl_hydropower_relicensing,ornl_relicense:P-15000:relicense,in_relicensing,2022-06-30,1.0,all,FRANKLIN FALLS; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-15000:relicense,capacity_mw,2022-06-30,2.265,mw,FRANKLIN FALLS; NY
+ornl_hydropower_relicensing,ornl_relicense:P-15000:relicense,in_relicensing,2022-06-30,1.0,pending,FRANKLIN FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-2853:relicense,in_relicensing,2022-06-30,1.0,all,BROADWATER; MT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2853:relicense,capacity_mw,2022-06-30,9.66,mw,BROADWATER; MT
+ornl_hydropower_relicensing,ornl_relicense:P-2853:relicense,in_relicensing,2022-06-30,1.0,pending,BROADWATER
+ornl_hydropower_relicensing,ornl_relicense:P-2411:relicense,in_relicensing,2022-07-29,1.0,all,SCHOOLFIELD; VA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2411:relicense,capacity_mw,2022-07-29,4.5,mw,SCHOOLFIELD; VA
+ornl_hydropower_relicensing,ornl_relicense:P-2411:relicense,in_relicensing,2022-07-29,1.0,pending,SCHOOLFIELD
+ornl_hydropower_relicensing,ornl_relicense:P-3451:relicense,in_relicensing,2022-08-01,1.0,all,TOWNSEND; PA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-3451:relicense,capacity_mw,2022-08-01,5.0,mw,TOWNSEND; PA
+ornl_hydropower_relicensing,ornl_relicense:P-3451:relicense,in_relicensing,2022-08-01,1.0,pending,TOWNSEND
+ornl_hydropower_relicensing,ornl_relicense:P-2347:relicense,in_relicensing,2022-08-30,1.0,all,JANESVILLE HYDROELECTRIC PROJECT; WI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2347:relicense,capacity_mw,2022-08-30,0.5,mw,JANESVILLE HYDROELECTRIC PROJECT; WI
+ornl_hydropower_relicensing,ornl_relicense:P-2347:relicense,in_relicensing,2022-08-30,1.0,pending,JANESVILLE HYDROELECTRIC PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-2348:relicense,in_relicensing,2022-08-30,1.0,all,BELOIT HYDROELECTRIC PROJECT; WI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2348:relicense,capacity_mw,2022-08-30,0.48,mw,BELOIT HYDROELECTRIC PROJECT; WI
+ornl_hydropower_relicensing,ornl_relicense:P-2348:relicense,in_relicensing,2022-08-30,1.0,pending,BELOIT HYDROELECTRIC PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-2373:relicense,in_relicensing,2022-08-30,1.0,all,ROCKTON HYDROELECTRIC PROJECT; IL; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2373:relicense,capacity_mw,2022-08-30,1.1,mw,ROCKTON HYDROELECTRIC PROJECT; IL
+ornl_hydropower_relicensing,ornl_relicense:P-2373:relicense,in_relicensing,2022-08-30,1.0,pending,ROCKTON HYDROELECTRIC PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-2446:relicense,in_relicensing,2022-08-30,1.0,all,DIXON HYDROELECTRIC PROJECT; IL; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2446:relicense,capacity_mw,2022-08-30,3.0,mw,DIXON HYDROELECTRIC PROJECT; IL
+ornl_hydropower_relicensing,ornl_relicense:P-2446:relicense,in_relicensing,2022-08-30,1.0,pending,DIXON HYDROELECTRIC PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-2490:relicense,in_relicensing,2022-08-30,1.0,all,TAFTSVILLE HYDROELECTRIC PROJECT; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2490:relicense,capacity_mw,2022-08-30,0.5,mw,TAFTSVILLE HYDROELECTRIC PROJECT; VT
+ornl_hydropower_relicensing,ornl_relicense:P-2490:relicense,in_relicensing,2022-08-30,1.0,pending,TAFTSVILLE HYDROELECTRIC PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-6398:relicense,in_relicensing,2022-08-30,1.0,all,HACKETT MILLS HYDROELECTRIC PROJECT; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-6398:relicense,capacity_mw,2022-08-30,0.485,mw,HACKETT MILLS HYDROELECTRIC PROJECT; ME
+ornl_hydropower_relicensing,ornl_relicense:P-6398:relicense,in_relicensing,2022-08-30,1.0,pending,HACKETT MILLS HYDROELECTRIC PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-2333:relicense,in_relicensing,2022-09-29,1.0,all,Rumford Falls; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2333:relicense,capacity_mw,2022-09-29,44.5,mw,Rumford Falls; ME
+ornl_hydropower_relicensing,ornl_relicense:P-2333:relicense,in_relicensing,2022-09-29,1.0,pending,Rumford Falls
+ornl_hydropower_relicensing,ornl_relicense:P-7186:relicense,in_relicensing,2022-09-30,1.0,all,Sheldon Springs; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-7186:relicense,capacity_mw,2022-09-30,24.965,mw,Sheldon Springs; VT
+ornl_hydropower_relicensing,ornl_relicense:P-7186:relicense,in_relicensing,2022-09-30,1.0,pending,Sheldon Springs
+ornl_hydropower_relicensing,ornl_relicense:P-1922:relicense,in_relicensing,2022-10-27,1.0,all,BEAVER FALLS; AK; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1922:relicense,capacity_mw,2022-10-27,7.1,mw,BEAVER FALLS; AK
+ornl_hydropower_relicensing,ornl_relicense:P-1922:relicense,in_relicensing,2022-10-27,1.0,pending,BEAVER FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-2489:relicense,in_relicensing,2022-10-31,1.0,all,CAVENDISH; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2489:relicense,capacity_mw,2022-10-31,1.44,mw,CAVENDISH; VT
+ornl_hydropower_relicensing,ornl_relicense:P-2489:relicense,in_relicensing,2022-10-31,1.0,pending,CAVENDISH
+ornl_hydropower_relicensing,ornl_relicense:P-2459:relicense,in_relicensing,2022-11-30,1.0,all,LAKE LYNN; WV; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2459:relicense,capacity_mw,2022-11-30,51.2,mw,LAKE LYNN; WV
+ornl_hydropower_relicensing,ornl_relicense:P-2459:relicense,in_relicensing,2022-11-30,1.0,pending,LAKE LYNN
+ornl_hydropower_relicensing,ornl_relicense:P-3240:relicense,in_relicensing,2022-11-30,1.0,all,ROLFE CANAL; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-3240:relicense,capacity_mw,2022-11-30,4.285,mw,ROLFE CANAL; NH
+ornl_hydropower_relicensing,ornl_relicense:P-3240:relicense,in_relicensing,2022-11-30,1.0,pending,ROLFE CANAL
+ornl_hydropower_relicensing,ornl_relicense:P-3342:relicense,in_relicensing,2022-11-30,1.0,all,PENACOOK LOWER FALLS; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-3342:relicense,capacity_mw,2022-11-30,4.6,mw,PENACOOK LOWER FALLS; NH
+ornl_hydropower_relicensing,ornl_relicense:P-3342:relicense,in_relicensing,2022-11-30,1.0,pending,PENACOOK LOWER FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-6689:relicense,in_relicensing,2022-11-30,1.0,all,PENACOOK UPPER FALLS; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-6689:relicense,capacity_mw,2022-11-30,3.02,mw,PENACOOK UPPER FALLS; NH
+ornl_hydropower_relicensing,ornl_relicense:P-6689:relicense,in_relicensing,2022-11-30,1.0,pending,PENACOOK UPPER FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-4108:relicense,in_relicensing,2022-12-15,1.0,all,ST. CLOUD; MN; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4108:relicense,capacity_mw,2022-12-15,8.64,mw,ST. CLOUD; MN
+ornl_hydropower_relicensing,ornl_relicense:P-4108:relicense,in_relicensing,2022-12-15,1.0,pending,ST. CLOUD
+ornl_hydropower_relicensing,ornl_relicense:P-2587:relicense,in_relicensing,2022-12-30,1.0,all,SUPERIOR FALLS; WI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2587:relicense,capacity_mw,2022-12-30,1.65,mw,SUPERIOR FALLS; WI
+ornl_hydropower_relicensing,ornl_relicense:P-2587:relicense,in_relicensing,2022-12-30,1.0,pending,SUPERIOR FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-2610:relicense,in_relicensing,2022-12-30,1.0,all,SAXON FALLS; WI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2610:relicense,capacity_mw,2022-12-30,1.5,mw,SAXON FALLS; WI
+ornl_hydropower_relicensing,ornl_relicense:P-2610:relicense,in_relicensing,2022-12-30,1.0,pending,SAXON FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-8632:relicense,in_relicensing,2023-01-27,1.0,all,Kankakee Hydro Facility; IL; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-8632:relicense,capacity_mw,2023-01-27,1.2,mw,Kankakee Hydro Facility; IL
+ornl_hydropower_relicensing,ornl_relicense:P-2736:relicense,in_relicensing,2023-02-14,1.0,all,American Falls; ID; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2736:relicense,capacity_mw,2023-02-14,92.25,mw,American Falls; ID
+ornl_hydropower_relicensing,ornl_relicense:P-2736:relicense,in_relicensing,2023-02-14,1.0,pending,American Falls
+ornl_hydropower_relicensing,ornl_relicense:P-2513:relicense,in_relicensing,2023-02-28,1.0,all,ESSEX NO. 19; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2513:relicense,capacity_mw,2023-02-28,8.05,mw,ESSEX NO. 19; VT
+ornl_hydropower_relicensing,ornl_relicense:P-2513:relicense,in_relicensing,2023-02-28,1.0,pending,ESSEX NO. 19
+ornl_hydropower_relicensing,ornl_relicense:P-8315:relicense,in_relicensing,2023-02-28,1.0,all,Sartell Dam; MN; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-8315:relicense,capacity_mw,2023-02-28,8.925,mw,Sartell Dam; MN
+ornl_hydropower_relicensing,ornl_relicense:P-8315:relicense,in_relicensing,2023-02-28,1.0,pending,Sartell Dam
+ornl_hydropower_relicensing,ornl_relicense:P-2454:relicense,in_relicensing,2023-03-30,1.0,all,Sylvan; MN; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2454:relicense,capacity_mw,2023-03-30,1.8,mw,Sylvan; MN
+ornl_hydropower_relicensing,ornl_relicense:P-2532:relicense,in_relicensing,2023-03-30,1.0,all,Little Falls; MN; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2532:relicense,capacity_mw,2023-03-30,4.6,mw,Little Falls; MN
+ornl_hydropower_relicensing,ornl_relicense:P-2663:relicense,in_relicensing,2023-03-30,1.0,all,Pillager; MN; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2663:relicense,capacity_mw,2023-03-30,1.6,mw,Pillager; MN
+ornl_hydropower_relicensing,ornl_relicense:P-4026:relicense,in_relicensing,2023-03-31,1.0,all,AZISCHOHOS; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4026:relicense,capacity_mw,2023-03-31,5.311,mw,AZISCHOHOS; ME
+ornl_hydropower_relicensing,ornl_relicense:P-4026:relicense,in_relicensing,2023-03-31,1.0,pending,AZISCHOHOS
+ornl_hydropower_relicensing,ornl_relicense:P-2742:relicense,in_relicensing,2023-04-28,1.0,all,Solomon Gulch; AK; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2742:relicense,capacity_mw,2023-04-28,12.0,mw,Solomon Gulch; AK
+ornl_hydropower_relicensing,ornl_relicense:P-553:relicense,in_relicensing,2023-04-28,1.0,all,SKAGIT RIVER; WA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-553:relicense,capacity_mw,2023-04-28,700.27,mw,SKAGIT RIVER; WA
+ornl_hydropower_relicensing,ornl_relicense:P-553:relicense,in_relicensing,2023-04-28,1.0,pending,SKAGIT RIVER
+ornl_hydropower_relicensing,ornl_relicense:P-1930:relicense,in_relicensing,2023-05-05,1.0,all,Kern River No. 1 Project; CA; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1930:relicense,capacity_mw,2023-05-05,26.3,mw,Kern River No. 1 Project; CA
+ornl_hydropower_relicensing,ornl_relicense:P-1494:relicense,in_relicensing,2023-05-30,1.0,all,PENSACOLA; OK; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1494:relicense,capacity_mw,2023-05-30,105.176,mw,PENSACOLA; OK
+ornl_hydropower_relicensing,ornl_relicense:P-1494:relicense,in_relicensing,2023-05-30,1.0,pending,PENSACOLA
+ornl_hydropower_relicensing,ornl_relicense:P-2800:relicense,in_relicensing,2023-06-16,1.0,all,Lawrence; MA; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2800:relicense,capacity_mw,2023-06-16,16.8,mw,Lawrence; MA
+ornl_hydropower_relicensing,ornl_relicense:P-2607:relicense,in_relicensing,2023-06-26,1.0,all,Spencer Mountain; NC; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2607:relicense,capacity_mw,2023-06-26,0.64,mw,Spencer Mountain; NC
+ornl_hydropower_relicensing,ornl_relicense:P-2607:relicense,in_relicensing,2023-06-26,1.0,pending,Spencer Mountain
+ornl_hydropower_relicensing,ornl_relicense:P-2444:relicense,in_relicensing,2023-07-21,1.0,all,White River; WI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2444:relicense,capacity_mw,2023-07-21,1.0,mw,White River; WI
+ornl_hydropower_relicensing,ornl_relicense:P-2444:relicense,in_relicensing,2023-07-21,1.0,pending,White River
+ornl_hydropower_relicensing,ornl_relicense:P-7274:relicense,in_relicensing,2023-07-31,1.0,all,Lake Algonquin; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-7274:relicense,capacity_mw,2023-07-31,0.663,mw,Lake Algonquin; NY
+ornl_hydropower_relicensing,ornl_relicense:P-7274:relicense,in_relicensing,2023-07-31,1.0,pending,Lake Algonquin
+ornl_hydropower_relicensing,ornl_relicense:P-2842:relicense,in_relicensing,2023-08-02,1.0,all,Idaho Falls; ID; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2842:relicense,capacity_mw,2023-08-02,27.9,mw,Idaho Falls; ID
+ornl_hydropower_relicensing,ornl_relicense:P-2952:relicense,in_relicensing,2023-08-02,1.0,all,Gem State; ID; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2952:relicense,capacity_mw,2023-08-02,22.6,mw,Gem State; ID
+ornl_hydropower_relicensing,ornl_relicense:P-11546:relicense,in_relicensing,2023-08-31,1.0,all,Thief River Falls; MN; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-11546:relicense,capacity_mw,2023-08-31,0.5,mw,Thief River Falls; MN
+ornl_hydropower_relicensing,ornl_relicense:P-7883:relicense,in_relicensing,2023-10-02,1.0,all,Weston; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-7883:relicense,capacity_mw,2023-10-02,0.54,mw,Weston; NH
+ornl_hydropower_relicensing,ornl_relicense:P-7883:relicense,in_relicensing,2023-10-02,1.0,pending,Weston
+ornl_hydropower_relicensing,ornl_relicense:P-2535:relicense,in_relicensing,2023-10-31,1.0,all,Stevens Creek; GA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2535:relicense,capacity_mw,2023-10-31,17.28,mw,Stevens Creek; GA
+ornl_hydropower_relicensing,ornl_relicense:P-2535:relicense,in_relicensing,2023-10-31,1.0,pending,Stevens Creek
+ornl_hydropower_relicensing,ornl_relicense:P-2756:relicense,in_relicensing,2023-10-31,1.0,all,Chace Mill; VT; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2756:relicense,capacity_mw,2023-10-31,7.455,mw,Chace Mill; VT
+ornl_hydropower_relicensing,ornl_relicense:P-1403:relicense,in_relicensing,2023-11-14,1.0,all,Narrows; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1403:relicense,capacity_mw,2023-11-14,12.0,mw,Narrows; CA
+ornl_hydropower_relicensing,ornl_relicense:P-1403:relicense,in_relicensing,2023-11-14,1.0,pending,Narrows
+ornl_hydropower_relicensing,ornl_relicense:P-3428:relicense,in_relicensing,2023-11-29,1.0,all,WOROMBO; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-3428:relicense,capacity_mw,2023-11-29,19.4,mw,WOROMBO; ME
+ornl_hydropower_relicensing,ornl_relicense:P-3428:relicense,in_relicensing,2023-11-29,1.0,pending,WOROMBO
+ornl_hydropower_relicensing,ornl_relicense:P-2417:relicense,in_relicensing,2023-11-30,1.0,all,Hayward Hydro; WI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2417:relicense,capacity_mw,2023-11-30,0.168,mw,Hayward Hydro; WI
+ornl_hydropower_relicensing,ornl_relicense:P-2417:relicense,in_relicensing,2023-11-30,1.0,pending,Hayward Hydro
+ornl_hydropower_relicensing,ornl_relicense:P-2711:relicense,in_relicensing,2023-11-30,1.0,all,Trego; WI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2711:relicense,capacity_mw,2023-11-30,1.2,mw,Trego; WI
+ornl_hydropower_relicensing,ornl_relicense:P-2711:relicense,in_relicensing,2023-11-30,1.0,pending,Trego
+ornl_hydropower_relicensing,ornl_relicense:P-2821:relicense,in_relicensing,2023-12-08,1.0,all,Portland; OR; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2821:relicense,capacity_mw,2023-12-08,35.625,mw,Portland; OR
+ornl_hydropower_relicensing,ornl_relicense:P-943:relicense,in_relicensing,2023-12-15,1.0,all,Rock Island; WA; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-943:relicense,capacity_mw,2023-12-15,395.32,mw,Rock Island; WA
+ornl_hydropower_relicensing,ornl_relicense:P-1869:relicense,in_relicensing,2023-12-29,1.0,all,THOMPSON FALLS; MT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1869:relicense,capacity_mw,2023-12-29,92.6,mw,THOMPSON FALLS; MT
+ornl_hydropower_relicensing,ornl_relicense:P-1869:relicense,in_relicensing,2023-12-29,1.0,pending,THOMPSON FALLS
+ornl_hydropower_relicensing,ornl_relicense:P-6903:relicense,in_relicensing,2024-01-31,1.0,all,Middle Greenwich; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-6903:relicense,capacity_mw,2024-01-31,0.3,mw,Middle Greenwich; NY
+ornl_hydropower_relicensing,ornl_relicense:P-6903:relicense,in_relicensing,2024-01-31,1.0,pending,Middle Greenwich
+ornl_hydropower_relicensing,ornl_relicense:P-6904:relicense,in_relicensing,2024-01-31,1.0,all,Upper Greenwich; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-6904:relicense,capacity_mw,2024-01-31,0.574,mw,Upper Greenwich; NY
+ornl_hydropower_relicensing,ornl_relicense:P-6904:relicense,in_relicensing,2024-01-31,1.0,pending,Upper Greenwich
+ornl_hydropower_relicensing,ornl_relicense:P-2741:relicense,in_relicensing,2024-02-01,1.0,all,Pine Flat; CA; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2741:relicense,capacity_mw,2024-02-01,165.0,mw,Pine Flat; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2284:relicense,in_relicensing,2024-02-21,1.0,all,Brunswick; ME; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2284:relicense,capacity_mw,2024-02-21,19.0,mw,Brunswick; ME
+ornl_hydropower_relicensing,ornl_relicense:P-2614:relicense,in_relicensing,2024-02-21,1.0,all,Greenup; OH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2614:relicense,capacity_mw,2024-02-21,70.27,mw,Greenup; OH
+ornl_hydropower_relicensing,ornl_relicense:P-2614:relicense,in_relicensing,2024-02-21,1.0,pending,Greenup
+ornl_hydropower_relicensing,ornl_relicense:P-1390:relicense,in_relicensing,2024-02-23,1.0,all,Lundy; CA; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1390:relicense,capacity_mw,2024-02-23,3.0,mw,Lundy; CA
+ornl_hydropower_relicensing,ornl_relicense:P-4113:relicense,in_relicensing,2024-02-27,1.0,all,Phoenix Hydro Project; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4113:relicense,capacity_mw,2024-02-27,3.18,mw,Phoenix Hydro Project; NY
+ornl_hydropower_relicensing,ornl_relicense:P-4113:relicense,in_relicensing,2024-02-27,1.0,pending,Phoenix Hydro Project
+ornl_hydropower_relicensing,ornl_relicense:P-8093:relicense,in_relicensing,2024-02-28,1.0,all,Methuen Falls; MA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-8093:relicense,capacity_mw,2024-02-28,0.357,mw,Methuen Falls; MA
+ornl_hydropower_relicensing,ornl_relicense:P-8093:relicense,in_relicensing,2024-02-28,1.0,pending,Methuen Falls
+ornl_hydropower_relicensing,ornl_relicense:P-9194:relicense,in_relicensing,2024-02-28,1.0,all,Passaic Valley Water Commission; NJ; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9194:relicense,capacity_mw,2024-02-28,2.4,mw,Passaic Valley Water Commission; NJ
+ornl_hydropower_relicensing,ornl_relicense:P-6066:relicense,in_relicensing,2024-03-01,1.0,all,Derby Hydro; CT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-6066:relicense,capacity_mw,2024-03-01,8.5,mw,Derby Hydro; CT
+ornl_hydropower_relicensing,ornl_relicense:P-6066:relicense,in_relicensing,2024-03-01,1.0,pending,Derby Hydro
+ornl_hydropower_relicensing,ornl_relicense:P-2818:relicense,in_relicensing,2024-03-26,1.0,all,Green Lake; AK; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2818:relicense,capacity_mw,2024-03-26,18.54,mw,Green Lake; AK
+ornl_hydropower_relicensing,ornl_relicense:P-2666:relicense,in_relicensing,2024-03-28,1.0,all,Medway; ME; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2666:relicense,capacity_mw,2024-03-28,4.0,mw,Medway; ME
+ornl_hydropower_relicensing,ornl_relicense:P-2959:relicense,in_relicensing,2024-04-08,1.0,all,South Fork Tolt; WA; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2959:relicense,capacity_mw,2024-04-08,16.7,mw,South Fork Tolt; WA
+ornl_hydropower_relicensing,ornl_relicense:P-175:relicense,in_relicensing,2024-04-18,1.0,all,Balch 1; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-175:relicense,capacity_mw,2024-04-18,130.5,mw,Balch 1; CA
+ornl_hydropower_relicensing,ornl_relicense:P-175:relicense,in_relicensing,2024-04-18,1.0,pending,Balch 1
+ornl_hydropower_relicensing,ornl_relicense:P-2735:relicense,in_relicensing,2024-04-18,1.0,all,Helms Pumped Storage; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2735:relicense,capacity_mw,2024-04-18,1053.0,mw,Helms Pumped Storage; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2735:relicense,in_relicensing,2024-04-18,1.0,pending,Helms Pumped Storage
+ornl_hydropower_relicensing,ornl_relicense:P-4349:relicense,in_relicensing,2024-04-26,1.0,all,Moose River; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4349:relicense,capacity_mw,2024-04-26,12.2,mw,Moose River; NY
+ornl_hydropower_relicensing,ornl_relicense:P-4349:relicense,in_relicensing,2024-04-26,1.0,pending,Moose River
+ornl_hydropower_relicensing,ornl_relicense:P-1991:relicense,in_relicensing,2024-04-29,1.0,all,Moyie Springs; ID; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1991:relicense,capacity_mw,2024-04-29,3.9,mw,Moyie Springs; ID
+ornl_hydropower_relicensing,ornl_relicense:P-1994:relicense,in_relicensing,2024-04-30,1.0,all,Snake Creek; UT; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1994:relicense,capacity_mw,2024-04-30,0.8,mw,Snake Creek; UT
+ornl_hydropower_relicensing,ornl_relicense:P-9885:relicense,in_relicensing,2024-04-30,1.0,all,Falls River Hydro; ID; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9885:relicense,capacity_mw,2024-04-30,9.0,mw,Falls River Hydro; ID
+ornl_hydropower_relicensing,ornl_relicense:P-2674:relicense,in_relicensing,2024-05-01,1.0,all,Vergennes; VT; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2674:relicense,capacity_mw,2024-05-01,2.6,mw,Vergennes; VT
+ornl_hydropower_relicensing,ornl_relicense:P-3255:relicense,in_relicensing,2024-05-29,1.0,all,Lyonsdale; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-3255:relicense,capacity_mw,2024-05-29,3.0,mw,Lyonsdale; NY
+ornl_hydropower_relicensing,ornl_relicense:P-3255:relicense,in_relicensing,2024-05-29,1.0,pending,Lyonsdale
+ornl_hydropower_relicensing,ornl_relicense:P-2548:relicense,in_relicensing,2024-05-31,1.0,all,Kosterville; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2548:relicense,capacity_mw,2024-05-31,14.25,mw,Kosterville; NY
+ornl_hydropower_relicensing,ornl_relicense:P-2548:relicense,in_relicensing,2024-05-31,1.0,pending,Kosterville
+ornl_hydropower_relicensing,ornl_relicense:P-7888:relicense,in_relicensing,2024-06-27,1.0,all,Comtu Falls; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-7888:relicense,capacity_mw,2024-06-27,0.46,mw,Comtu Falls; VT
+ornl_hydropower_relicensing,ornl_relicense:P-7888:relicense,in_relicensing,2024-06-27,1.0,pending,Comtu Falls
+ornl_hydropower_relicensing,ornl_relicense:P-7887:relicense,in_relicensing,2024-06-28,1.0,all,Minnewawa; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-7887:relicense,capacity_mw,2024-06-28,1.0,mw,Minnewawa; NH
+ornl_hydropower_relicensing,ornl_relicense:P-7887:relicense,in_relicensing,2024-06-28,1.0,pending,Minnewawa
+ornl_hydropower_relicensing,ornl_relicense:P-9648:relicense,in_relicensing,2024-06-28,1.0,all,Fellows; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9648:relicense,capacity_mw,2024-06-28,0.15,mw,Fellows; VT
+ornl_hydropower_relicensing,ornl_relicense:P-9648:relicense,in_relicensing,2024-06-28,1.0,pending,Fellows
+ornl_hydropower_relicensing,ornl_relicense:P-9649:relicense,in_relicensing,2024-06-28,1.0,all,Lovejoy; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9649:relicense,capacity_mw,2024-06-28,0.15,mw,Lovejoy; VT
+ornl_hydropower_relicensing,ornl_relicense:P-9649:relicense,in_relicensing,2024-06-28,1.0,pending,Lovejoy
+ornl_hydropower_relicensing,ornl_relicense:P-9650:relicense,in_relicensing,2024-06-28,1.0,all,Gilman; VT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9650:relicense,capacity_mw,2024-06-28,0.125,mw,Gilman; VT
+ornl_hydropower_relicensing,ornl_relicense:P-9650:relicense,in_relicensing,2024-06-28,1.0,pending,Gilman
+ornl_hydropower_relicensing,ornl_relicense:P-9028:relicense,in_relicensing,2024-07-26,1.0,all,Halifax; VA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9028:relicense,capacity_mw,2024-07-26,1.785,mw,Halifax; VA
+ornl_hydropower_relicensing,ornl_relicense:P-9028:relicense,in_relicensing,2024-07-26,1.0,pending,Halifax
+ornl_hydropower_relicensing,ornl_relicense:P-2645:relicense,in_relicensing,2024-07-31,1.0,all,BEAVER RIVER; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2645:relicense,capacity_mw,2024-07-31,41.91,mw,BEAVER RIVER; NY
+ornl_hydropower_relicensing,ornl_relicense:P-2645:relicense,in_relicensing,2024-07-31,1.0,pending,BEAVER RIVER
+ornl_hydropower_relicensing,ornl_relicense:P-2528:relicense,in_relicensing,2024-08-20,1.0,all,Cataract; ME; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2528:relicense,capacity_mw,2024-08-20,6.65,mw,Cataract; ME
+ornl_hydropower_relicensing,ornl_relicense:P-2302:relicense,in_relicensing,2024-08-28,1.0,all,Charles E Monty; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2302:relicense,capacity_mw,2024-08-28,28.44,mw,Charles E Monty; ME
+ornl_hydropower_relicensing,ornl_relicense:P-2302:relicense,in_relicensing,2024-08-28,1.0,pending,Charles E Monty
+ornl_hydropower_relicensing,ornl_relicense:P-2538:relicense,in_relicensing,2024-08-30,1.0,all,BEEBEE ISLAND; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2538:relicense,capacity_mw,2024-08-30,8.0,mw,BEEBEE ISLAND; NY
+ornl_hydropower_relicensing,ornl_relicense:P-2538:relicense,in_relicensing,2024-08-30,1.0,pending,BEEBEE ISLAND
+ornl_hydropower_relicensing,ornl_relicense:P-2569:relicense,in_relicensing,2024-08-30,1.0,all,BLACK RIVER; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2569:relicense,capacity_mw,2024-08-30,29.6,mw,BLACK RIVER; NY
+ornl_hydropower_relicensing,ornl_relicense:P-2569:relicense,in_relicensing,2024-08-30,1.0,pending,BLACK RIVER
+ornl_hydropower_relicensing,ornl_relicense:P-10198:relicense,in_relicensing,2024-09-16,1.0,all,Pelican; AK; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-10198:relicense,capacity_mw,2024-09-16,0.7,mw,Pelican; AK
+ornl_hydropower_relicensing,ornl_relicense:P-10198:relicense,in_relicensing,2024-09-16,1.0,pending,Pelican
+ornl_hydropower_relicensing,ornl_relicense:P-2458:relicense,in_relicensing,2024-09-30,1.0,all,PENOBSCOT MILLS PROJECT; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2458:relicense,capacity_mw,2024-09-30,70.81,mw,PENOBSCOT MILLS PROJECT; ME
+ornl_hydropower_relicensing,ornl_relicense:P-2458:relicense,in_relicensing,2024-09-30,1.0,pending,PENOBSCOT MILLS PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-2572:relicense,in_relicensing,2024-09-30,1.0,all,RIPOGENUS PROJECT; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2572:relicense,capacity_mw,2024-09-30,37.53,mw,RIPOGENUS PROJECT; ME
+ornl_hydropower_relicensing,ornl_relicense:P-2572:relicense,in_relicensing,2024-09-30,1.0,pending,RIPOGENUS PROJECT
+ornl_hydropower_relicensing,ornl_relicense:P-2290:relicense,in_relicensing,2024-11-22,1.0,all,KERN RIVER NO. 3; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2290:relicense,capacity_mw,2024-11-22,40.2,mw,KERN RIVER NO. 3; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2290:relicense,in_relicensing,2024-11-22,1.0,pending,KERN RIVER NO. 3
+ornl_hydropower_relicensing,ornl_relicense:P-11132:relicense,in_relicensing,2024-11-27,1.0,all,Eustis; ME; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-11132:relicense,capacity_mw,2024-11-27,0.25,mw,Eustis; ME
+ornl_hydropower_relicensing,ornl_relicense:P-11132:relicense,in_relicensing,2024-11-27,1.0,pending,Eustis
+ornl_hydropower_relicensing,ornl_relicense:P-2550:relicense,in_relicensing,2024-11-29,1.0,all,Weyauwega; WI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2550:relicense,capacity_mw,2024-11-29,0.4,mw,Weyauwega; WI
+ornl_hydropower_relicensing,ornl_relicense:P-2550:relicense,in_relicensing,2024-11-29,1.0,pending,Weyauwega
+ornl_hydropower_relicensing,ornl_relicense:P-4644:relicense,in_relicensing,2024-12-02,1.0,all,Dahowa Hydro; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4644:relicense,capacity_mw,2024-12-02,10.5,mw,Dahowa Hydro; NY
+ornl_hydropower_relicensing,ornl_relicense:P-4644:relicense,in_relicensing,2024-12-02,1.0,pending,Dahowa Hydro
+ornl_hydropower_relicensing,ornl_relicense:P-2725:relicense,in_relicensing,2024-12-06,1.0,all,Rocky Mountain PS; GA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2725:relicense,capacity_mw,2024-12-06,904.0,mw,Rocky Mountain PS; GA
+ornl_hydropower_relicensing,ornl_relicense:P-2725:relicense,in_relicensing,2024-12-06,1.0,pending,Rocky Mountain PS
+ornl_hydropower_relicensing,ornl_relicense:P-2716:relicense,in_relicensing,2024-12-30,1.0,all,BATH COUNTY PUMPED STORAGE; VA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2716:relicense,capacity_mw,2024-12-30,2484.0,mw,BATH COUNTY PUMPED STORAGE; VA
+ornl_hydropower_relicensing,ornl_relicense:P-2716:relicense,in_relicensing,2024-12-30,1.0,pending,BATH COUNTY PUMPED STORAGE
+ornl_hydropower_relicensing,ornl_relicense:P-9074:relicense,in_relicensing,2024-12-31,1.0,all,Warrensburg Hydroelectric; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9074:relicense,capacity_mw,2024-12-31,2.9,mw,Warrensburg Hydroelectric; NY
+ornl_hydropower_relicensing,ornl_relicense:P-9074:relicense,in_relicensing,2024-12-31,1.0,pending,Warrensburg Hydroelectric
+ornl_hydropower_relicensing,ornl_relicense:P-1389:relicense,in_relicensing,2025-01-22,1.0,all,Rush Creek; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1389:relicense,capacity_mw,2025-01-22,11.85,mw,Rush Creek; CA
+ornl_hydropower_relicensing,ornl_relicense:P-1389:relicense,in_relicensing,2025-01-22,1.0,pending,Rush Creek
+ornl_hydropower_relicensing,ornl_relicense:P-1388:relicense,in_relicensing,2025-01-29,1.0,all,Poole; CA; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1388:relicense,capacity_mw,2025-01-29,11.25,mw,Poole; CA
+ornl_hydropower_relicensing,ornl_relicense:P-1388:relicense,in_relicensing,2025-01-29,1.0,pending,Poole
+ornl_hydropower_relicensing,ornl_relicense:P-2832:relicense,in_relicensing,2025-01-31,1.0,all,Lucky Peak Power Plant; ID; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2832:relicense,capacity_mw,2025-01-31,101.25,mw,Lucky Peak Power Plant; ID
+ornl_hydropower_relicensing,ornl_relicense:P-4900:relicense,in_relicensing,2025-02-27,1.0,all,Forestport; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4900:relicense,capacity_mw,2025-02-27,3.3,mw,Forestport; NY
+ornl_hydropower_relicensing,ornl_relicense:P-4900:relicense,in_relicensing,2025-02-27,1.0,pending,Forestport
+ornl_hydropower_relicensing,ornl_relicense:P-5062:relicense,in_relicensing,2025-02-27,1.0,all,Quinebaug Lower Project; CT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-5062:relicense,capacity_mw,2025-02-27,2.181,mw,Quinebaug Lower Project; CT
+ornl_hydropower_relicensing,ornl_relicense:P-5062:relicense,in_relicensing,2025-02-27,1.0,pending,Quinebaug Lower Project
+ornl_hydropower_relicensing,ornl_relicense:P-8405:relicense,in_relicensing,2025-02-27,1.0,all,GLEN; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-8405:relicense,capacity_mw,2025-02-27,1.485,mw,GLEN; NH
+ornl_hydropower_relicensing,ornl_relicense:P-8405:relicense,in_relicensing,2025-02-27,1.0,pending,GLEN
+ornl_hydropower_relicensing,ornl_relicense:P-420:relicense,in_relicensing,2025-03-31,1.0,all,Ketchikan Lakes; AK; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-420:relicense,capacity_mw,2025-03-31,4.2,mw,Ketchikan Lakes; AK
+ornl_hydropower_relicensing,ornl_relicense:P-9985:relicense,in_relicensing,2025-03-31,1.0,all,Mill Pond Hydro; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9985:relicense,capacity_mw,2025-03-31,1.0,mw,Mill Pond Hydro; NY
+ornl_hydropower_relicensing,ornl_relicense:P-9985:relicense,in_relicensing,2025-03-31,1.0,pending,Mill Pond Hydro
+ornl_hydropower_relicensing,ornl_relicense:P-1025:relicense,in_relicensing,2025-04-02,1.0,all,Safe Harbor; PA; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1025:relicense,capacity_mw,2025-04-02,380.39,mw,Safe Harbor; PA
+ornl_hydropower_relicensing,ornl_relicense:P-1881:relicense,in_relicensing,2025-04-02,1.0,all,Holtwood; PA; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1881:relicense,capacity_mw,2025-04-02,195.5,mw,Holtwood; PA
+ornl_hydropower_relicensing,ornl_relicense:P-10441:relicense,in_relicensing,2025-04-08,1.0,all,Maroon Creek; CO; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-10441:relicense,capacity_mw,2025-04-08,0.5,mw,Maroon Creek; CO
+ornl_hydropower_relicensing,ornl_relicense:P-10441:relicense,in_relicensing,2025-04-08,1.0,pending,Maroon Creek
+ornl_hydropower_relicensing,ornl_relicense:P-3407:relicense,in_relicensing,2025-04-09,1.0,all,Magic Dam Hydroelectric Project; ID; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-3407:relicense,capacity_mw,2025-04-09,9.0,mw,Magic Dam Hydroelectric Project; ID
+ornl_hydropower_relicensing,ornl_relicense:P-3407:relicense,in_relicensing,2025-04-09,1.0,pending,Magic Dam Hydroelectric Project
+ornl_hydropower_relicensing,ornl_relicense:P-4684:relicense,in_relicensing,2025-04-29,1.0,all,Stillwater Hydro Electric Project; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4684:relicense,capacity_mw,2025-04-29,3.5,mw,Stillwater Hydro Electric Project; NY
+ornl_hydropower_relicensing,ornl_relicense:P-4684:relicense,in_relicensing,2025-04-29,1.0,pending,Stillwater Hydro Electric Project
+ornl_hydropower_relicensing,ornl_relicense:P-9951:relicense,in_relicensing,2025-04-29,1.0,all,FRENCH LANDING HYDRO; MI; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9951:relicense,capacity_mw,2025-04-29,1.8,mw,FRENCH LANDING HYDRO; MI
+ornl_hydropower_relicensing,ornl_relicense:P-9951:relicense,in_relicensing,2025-04-29,1.0,pending,FRENCH LANDING HYDRO
+ornl_hydropower_relicensing,ornl_relicense:P-2911:relicense,in_relicensing,2025-05-13,1.0,all,Swan Lake; AK; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2911:relicense,capacity_mw,2025-05-13,22.6,mw,Swan Lake; AK
+ornl_hydropower_relicensing,ornl_relicense:P-10806:relicense,in_relicensing,2025-05-19,1.0,all,Station No. 5 Powerhouse; MA; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-10806:relicense,capacity_mw,2025-05-19,0.79,mw,Station No. 5 Powerhouse; MA
+ornl_hydropower_relicensing,ornl_relicense:P-4114:relicense,in_relicensing,2025-05-30,1.0,all,Lower Saranac Hydroelectric Facility; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-4114:relicense,capacity_mw,2025-05-30,9.3,mw,Lower Saranac Hydroelectric Facility; NY
+ornl_hydropower_relicensing,ornl_relicense:P-4114:relicense,in_relicensing,2025-05-30,1.0,pending,Lower Saranac Hydroelectric Facility
+ornl_hydropower_relicensing,ornl_relicense:P-9821:relicense,in_relicensing,2025-05-30,1.0,all,Ogdensburg; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9821:relicense,capacity_mw,2025-05-30,3.675,mw,Ogdensburg; NY
+ornl_hydropower_relicensing,ornl_relicense:P-9821:relicense,in_relicensing,2025-05-30,1.0,pending,Ogdensburg
+ornl_hydropower_relicensing,ornl_relicense:P-2740:relicense,in_relicensing,2025-07-14,1.0,all,BAD CREEK PUMPED STORAGE; SC; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2740:relicense,capacity_mw,2025-07-14,1400.0,mw,BAD CREEK PUMPED STORAGE; SC
+ornl_hydropower_relicensing,ornl_relicense:P-2740:relicense,in_relicensing,2025-07-14,1.0,pending,BAD CREEK PUMPED STORAGE
+ornl_hydropower_relicensing,ornl_relicense:P-1517:relicense,in_relicensing,2025-07-29,1.0,all,Upper Monroe; UT; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-1517:relicense,capacity_mw,2025-07-29,0.25,mw,Upper Monroe; UT
+ornl_hydropower_relicensing,ornl_relicense:P-1517:relicense,in_relicensing,2025-07-29,1.0,pending,Upper Monroe
+ornl_hydropower_relicensing,ornl_relicense:P-5698:relicense,in_relicensing,2025-07-31,1.0,all,Chateaugay High Falls Hydro; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-5698:relicense,capacity_mw,2025-07-31,1.706,mw,Chateaugay High Falls Hydro; NY
+ornl_hydropower_relicensing,ornl_relicense:P-5698:relicense,in_relicensing,2025-07-31,1.0,pending,Chateaugay High Falls Hydro
+ornl_hydropower_relicensing,ornl_relicense:P-3017:relicense,in_relicensing,2025-08-12,1.0,all,Jetty Lake; AK; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-3017:relicense,capacity_mw,2025-08-12,0.162,mw,Jetty Lake; AK
+ornl_hydropower_relicensing,ornl_relicense:P-2032:relicense,in_relicensing,2025-08-29,1.0,all,Strawberry Creek; WY; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2032:relicense,capacity_mw,2025-08-29,1.5,mw,Strawberry Creek; WY
+ornl_hydropower_relicensing,ornl_relicense:P-9282:relicense,in_relicensing,2025-09-29,1.0,all,Pine Valley; NH; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9282:relicense,capacity_mw,2025-09-29,0.525,mw,Pine Valley; NH
+ornl_hydropower_relicensing,ornl_relicense:P-9282:relicense,in_relicensing,2025-09-29,1.0,pending,Pine Valley
+ornl_hydropower_relicensing,ornl_relicense:P-8369:relicense,in_relicensing,2025-09-30,1.0,all,Lake Flower; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-8369:relicense,capacity_mw,2025-09-30,0.165,mw,Lake Flower; NY
+ornl_hydropower_relicensing,ornl_relicense:P-8369:relicense,in_relicensing,2025-09-30,1.0,pending,Lake Flower
+ornl_hydropower_relicensing,ornl_relicense:P-2651:relicense,in_relicensing,2025-10-10,1.0,all,Elkhart; IN; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2651:relicense,capacity_mw,2025-10-10,3.44,mw,Elkhart; IN
+ornl_hydropower_relicensing,ornl_relicense:P-9340:relicense,in_relicensing,2025-10-15,1.0,all,Upper Kezar Falls; ME; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9340:relicense,capacity_mw,2025-10-15,0.35,mw,Upper Kezar Falls; ME
+ornl_hydropower_relicensing,ornl_relicense:P-2916:relicense,in_relicensing,2025-10-20,1.0,all,Lower Mokelumne River; CA; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2916:relicense,capacity_mw,2025-10-20,38.058,mw,Lower Mokelumne River; CA
+ornl_hydropower_relicensing,ornl_relicense:P-5223:relicense,in_relicensing,2025-11-24,1.0,all,International Falls Power; MN; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-5223:relicense,capacity_mw,2025-11-24,14.45,mw,International Falls Power; MN
+ornl_hydropower_relicensing,ornl_relicense:P-5223:relicense,in_relicensing,2025-11-24,1.0,pending,International Falls Power
+ornl_hydropower_relicensing,ornl_relicense:P-11286:relicense,in_relicensing,2025-11-25,1.0,all,Rocky River; SC; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-11286:relicense,capacity_mw,2025-11-25,2.6,mw,Rocky River; SC
+ornl_hydropower_relicensing,ornl_relicense:P-11286:relicense,in_relicensing,2025-11-25,1.0,pending,Rocky River
+ornl_hydropower_relicensing,ornl_relicense:P-9886:relicense,in_relicensing,2025-11-28,1.0,all,Valatie Falls South; NY; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-9886:relicense,capacity_mw,2025-11-28,0.364,mw,Valatie Falls South; NY
+ornl_hydropower_relicensing,ornl_relicense:P-9886:relicense,in_relicensing,2025-11-28,1.0,pending,Valatie Falls South
+ornl_hydropower_relicensing,ornl_relicense:P-2780:relicense,in_relicensing,2025-12-12,1.0,all,Monticello; CA; Submitted NOI to Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2780:relicense,capacity_mw,2025-12-12,11.5,mw,Monticello; CA
+ornl_hydropower_relicensing,ornl_relicense:P-2381:relicense,in_relicensing,2025-12-16,1.0,all,Ashton; ID; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-2381:relicense,capacity_mw,2025-12-16,7.58,mw,Ashton; ID
+ornl_hydropower_relicensing,ornl_relicense:P-2381:relicense,in_relicensing,2025-12-16,1.0,pending,Ashton
+ornl_hydropower_relicensing,ornl_relicense:P-14552:relicense,in_relicensing,2025-12-23,1.0,all,St Anthony; ID; Pending Relicense
+ornl_hydropower_relicensing,ornl_relicense:P-14552:relicense,capacity_mw,2025-12-23,0.5,mw,St Anthony; ID
+ornl_hydropower_relicensing,ornl_relicense:P-14552:relicense,in_relicensing,2025-12-23,1.0,pending,St Anthony

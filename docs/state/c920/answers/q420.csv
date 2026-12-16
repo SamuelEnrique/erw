@@ -1,0 +1,17 @@
+# Chain 920, q420: Do Americans put out more CO2 for each person than people in Europe, China and India?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Careful: EIA, International Energy Statistics, CO2 from energy (all fuels), million metric tons, 2005 and 2024 (the newest year held). Refused in part: no table holds the countries' populations, so CO2 for each person is not answered; the totals are.
+# eia_world_energy_co2_annual: Retrieved: 20261023T110232Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_energy_co2_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_energy_co2_annual: File holds 246988 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_energy_co2_annual,eia_intl:CHN:4008,emissions,2005-01-01T00:00:00Z,6120077564.125999,CHN2005,"China, CO2 emissions, all fuels"
+eia_world_energy_co2_annual,eia_intl:CHN:4008,emissions,2024-01-01T00:00:00Z,12715943177.949,CHN2024,"China, CO2 emissions, all fuels"
+eia_world_energy_co2_annual,eia_intl:EU27:4008,emissions,2005-01-01T00:00:00Z,3718708981.045,EU272005,"European Union, CO2 emissions, all fuels"
+eia_world_energy_co2_annual,eia_intl:EU27:4008,emissions,2024-01-01T00:00:00Z,2567724066.943,EU272024,"European Union, CO2 emissions, all fuels"
+eia_world_energy_co2_annual,eia_intl:IND:4008,emissions,2005-01-01T00:00:00Z,1118583113.079,IND2005,"India, CO2 emissions, all fuels"
+eia_world_energy_co2_annual,eia_intl:IND:4008,emissions,2024-01-01T00:00:00Z,2871775026.006,IND2024,"India, CO2 emissions, all fuels"
+eia_world_energy_co2_annual,eia_intl:USA:4008,emissions,2005-01-01T00:00:00Z,6007148548.0,USA2005,"United States, CO2 emissions, all fuels"
+eia_world_energy_co2_annual,eia_intl:USA:4008,emissions,2024-01-01T00:00:00Z,4782270920.0,USA2024,"United States, CO2 emissions, all fuels"
+eia_world_energy_co2_annual,eia_intl:WORL:4008,emissions,2005-01-01T00:00:00Z,28700966697.098,WORL2005,"World, CO2 emissions, all fuels"
+eia_world_energy_co2_annual,eia_intl:WORL:4008,emissions,2024-01-01T00:00:00Z,37928008921.28,WORL2024,"World, CO2 emissions, all fuels"

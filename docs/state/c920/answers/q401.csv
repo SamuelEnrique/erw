@@ -1,0 +1,19 @@
+# Chain 920, q401: How full is Lake Powell going into this winter, against a year ago and against its fullest?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Careful: Bureau of Reclamation, the Upper Colorado region's hydrodata: storage (acre-feet) in the four Colorado River Storage Project reservoirs above Lake Powell, the newest day held (2026-10-22) against the same day a year before and against the most of every day held. Refused in part: Lake Powell itself (and Lake Mead) is not in the table, so its level is not answered. Reclamation calls its data provisional.
+# usbr_crsp_reservoirs_daily: Retrieved: 20261024T021907Z (UTC) by warehouse/connectors/usbr_crsp_reservoirs.py; the files retrieved 917/49 2026-10-24T02:09:29Z; 917/17 2026-10-24T02:09:29Z; 917/39 2026-10-24T02:09:29Z; 917/42 2026-10-24T02:09:29Z; 913/49 2026-10-24T02:09:29Z; 913/17 2026-10-24T02:09:29Z; 913/39 2026-10-24T02:09:30Z; 913/42 2026-10-24T02:09:30Z; 914/49 2026-10-24T02:09:30Z; 914/17 2026-10-24T02:09:30Z; 914/3
+# usbr_crsp_reservoirs_daily: Source: usbr:hydrodata_crsp_reservoirs U.S. Bureau of Reclamation, Upper Colorado Basin Region, reservoir data (hydrodata), https://www.usbr.gov/uc/water/hydrodata/reservoir_data/site_map.html
+# usbr_crsp_reservoirs_daily: File holds 330293 rows, 1962-11-01T00:00:00Z to 2026-10-22T00:00:00Z. This run wrote 330293 rows: 0 new, 330293 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+usbr_crsp_reservoirs_daily,usbr_hydrodata:913,storage,2026-10-22T00:00:00Z,139818.46,n913,"Blue Mesa Reservoir, 2026-10-22"
+usbr_crsp_reservoirs_daily,usbr_hydrodata:913,storage,2025-10-22T00:00:00Z,396160.01,y913,"Blue Mesa Reservoir, 2025-10-22"
+usbr_crsp_reservoirs_daily,usbr_hydrodata:913,storage,1970-07-08T00:00:00Z,831720.813,m913,"Blue Mesa Reservoir, 1970-07-08: the most of every day held"
+usbr_crsp_reservoirs_daily,usbr_hydrodata:914,storage,2026-10-22T00:00:00Z,109246.04,n914,"Morrow Point Reservoir, 2026-10-22"
+usbr_crsp_reservoirs_daily,usbr_hydrodata:914,storage,2025-10-22T00:00:00Z,112357.8,y914,"Morrow Point Reservoir, 2025-10-22"
+usbr_crsp_reservoirs_daily,usbr_hydrodata:914,storage,1977-03-22T00:00:00Z,120132.031,m914,"Morrow Point Reservoir, 1977-03-22: the most of every day held"
+usbr_crsp_reservoirs_daily,usbr_hydrodata:915,storage,2026-10-22T00:00:00Z,15767.97,n915,"Crystal Reservoir, 2026-10-22"
+usbr_crsp_reservoirs_daily,usbr_hydrodata:915,storage,2025-10-22T00:00:00Z,16492.25,y915,"Crystal Reservoir, 2025-10-22"
+usbr_crsp_reservoirs_daily,usbr_hydrodata:915,storage,2017-05-25T00:00:00Z,20097.0,m915,"Crystal Reservoir, 2017-05-25: the most of every day held"
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,storage,2026-10-22T00:00:00Z,2441796.7,n917,"Flaming Gorge Reservoir, 2026-10-22"
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,storage,2025-10-22T00:00:00Z,2994774.87,y917,"Flaming Gorge Reservoir, 2025-10-22"
+usbr_crsp_reservoirs_daily,usbr_hydrodata:917,storage,1983-07-13T00:00:00Z,3913631.0,m917,"Flaming Gorge Reservoir, 1983-07-13: the most of every day held"

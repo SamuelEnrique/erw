@@ -1,0 +1,39 @@
+# Chain 920, q411: How many times did a US nuclear plant report an event to the regulator this year, and how many of them were a reactor shutting down?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Careful: NRC, Event Notification Reports, power reactors: the reports the table holds (2025-05-07 to 2026-10-17: one month's file of 2025 and nine daily pages of October 2026). Refused: the table is not a year's reports, so this year's count is not answered.
+# nrc_event_notifications: Retrieved: 20261023T193537Z (UTC) by warehouse/connectors/nrc_event_reports.py; per row, retrieved_at and source_url
+# nrc_event_notifications: Source: nrc:event_notification_reports U.S. Nuclear Regulatory Commission, Operations Center, Event Notification Reports, https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports
+# nrc_event_notifications: File holds 25 rows, one snapshot; the previous file held 25 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nrc_event_notifications,nrc_en:57793:3,reactor_event,2025-05-07T01:08:00Z,1.0,all,Millstone 3
+nrc_event_notifications,nrc_en:57840:1,reactor_event,2025-05-30T05:00:00Z,1.0,all,Browns Ferry 1
+nrc_event_notifications,nrc_en:57840:2,reactor_event,2025-05-30T05:00:00Z,1.0,all,Browns Ferry 2
+nrc_event_notifications,nrc_en:57840:3,reactor_event,2025-05-30T05:00:00Z,1.0,all,Browns Ferry 3
+nrc_event_notifications,nrc_en:57836:1,reactor_event,2025-06-06T16:00:00Z,1.0,all,Cook 1
+nrc_event_notifications,nrc_en:57836:2,reactor_event,2025-06-06T16:00:00Z,1.0,all,Cook 2
+nrc_event_notifications,nrc_en:57790:1,reactor_event,2025-06-30T21:41:00Z,1.0,all,Cooper 1
+nrc_event_notifications,nrc_en:57794:2,reactor_event,2025-07-02T12:42:00Z,1.0,all,Calvert Cliffs 2
+nrc_event_notifications,nrc_en:57800:1,reactor_event,2025-07-03T00:22:00Z,1.0,all,Farley 1
+nrc_event_notifications,nrc_en:57800:2,reactor_event,2025-07-03T00:22:00Z,1.0,all,Farley 2
+nrc_event_notifications,nrc_en:57804:2,reactor_event,2025-07-07T19:45:00Z,1.0,all,Fermi 2
+nrc_event_notifications,nrc_en:57810:2,reactor_scram,2025-07-13T18:18:00Z,1.0,all,Watts Bar 2
+nrc_event_notifications,nrc_en:57813:1,reactor_scram,2025-07-16T14:59:00Z,1.0,all,Prairie Island 1
+nrc_event_notifications,nrc_en:57816:1,reactor_event,2025-07-17T15:00:00Z,1.0,all,North Anna 1
+nrc_event_notifications,nrc_en:57820:1,reactor_event,2025-07-21T20:48:00Z,1.0,all,River Bend 1
+nrc_event_notifications,nrc_en:57822:1,reactor_scram,2025-07-22T19:10:00Z,1.0,all,Susquehanna 1
+nrc_event_notifications,nrc_en:57833:1,reactor_event,2025-07-28T17:33:00Z,1.0,all,Watts Bar 1
+nrc_event_notifications,nrc_en:57833:2,reactor_event,2025-07-28T17:33:00Z,1.0,all,Watts Bar 2
+nrc_event_notifications,nrc_en:57832:1,reactor_scram,2025-07-29T01:58:00Z,1.0,all,Monticello 1
+nrc_event_notifications,nrc_en:57831:1,reactor_event,2025-07-29T04:29:00Z,1.0,all,Grand Gulf 1
+nrc_event_notifications,nrc_en:57839:1,reactor_scram,2025-07-30T17:30:00Z,1.0,all,Braidwood 1
+nrc_event_notifications,nrc_en:58489:1,reactor_scram,2026-10-10T20:14:00Z,1.0,all,Hatch 1
+nrc_event_notifications,nrc_en:58490:3,reactor_event,2026-10-12T12:24:00Z,1.0,all,Waterford 3
+nrc_event_notifications,nrc_en:58498:2,reactor_event,2026-10-15T17:05:00Z,1.0,all,Robinson 2
+nrc_event_notifications,nrc_en:58501:3,reactor_scram,2026-10-17T03:45:00Z,1.0,all,Waterford 3
+nrc_event_notifications,nrc_en:57810:2,reactor_scram,2025-07-13T18:18:00Z,1.0,scram,Watts Bar 2
+nrc_event_notifications,nrc_en:57813:1,reactor_scram,2025-07-16T14:59:00Z,1.0,scram,Prairie Island 1
+nrc_event_notifications,nrc_en:57822:1,reactor_scram,2025-07-22T19:10:00Z,1.0,scram,Susquehanna 1
+nrc_event_notifications,nrc_en:57832:1,reactor_scram,2025-07-29T01:58:00Z,1.0,scram,Monticello 1
+nrc_event_notifications,nrc_en:57839:1,reactor_scram,2025-07-30T17:30:00Z,1.0,scram,Braidwood 1
+nrc_event_notifications,nrc_en:58489:1,reactor_scram,2026-10-10T20:14:00Z,1.0,scram,Hatch 1
+nrc_event_notifications,nrc_en:58501:3,reactor_scram,2026-10-17T03:45:00Z,1.0,scram,Waterford 3

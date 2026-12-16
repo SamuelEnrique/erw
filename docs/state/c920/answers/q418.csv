@@ -1,0 +1,151 @@
+# Chain 920, q418: How much of Spain's electricity came from the sun this year, against five years ago?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Careful: Red Electrica (REE), Spain's electrical energy balance a month: solar photovoltaic generation over all generation (REE's renewable and non-renewable subtotals, not their parts), 2025 against 2020 (the first year held); solar thermal plants apart. This year (2026) is held to September only.
+# ree_spain_balance_monthly: Retrieved: 20261024T040931Z (UTC) by warehouse/connectors/ree_balance.py; the answers retrieved 2020 2026-10-24T03:18:54Z; 2021 2026-10-24T03:19:23Z; 2022 2026-10-24T03:19:46Z; 2023 2026-10-24T03:20:09Z; 2024 2026-10-24T03:20:34Z; 2025 2026-10-24T03:18:21Z; 2026 2026-10-24T03:21:03Z; REE's latest update in the answers 2026-10-23T07:50:22.000+02:00
+# ree_spain_balance_monthly: Source: ree:redata_balance_electrico Red Electrica (REE), REData API, balance-electrico, https://www.ree.es/en/datos/balance
+# ree_spain_balance_monthly: File holds 1890 rows, 2020-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 1890 rows: 0 new, 1890 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-01-01T00:00:00Z,625344.395,solar_photovoltaic2020,2020-01
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-02-01T00:00:00Z,973416.316,solar_photovoltaic2020,2020-02
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-03-01T00:00:00Z,1067169.174,solar_photovoltaic2020,2020-03
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-04-01T00:00:00Z,1148584.616,solar_photovoltaic2020,2020-04
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-05-01T00:00:00Z,1636763.284,solar_photovoltaic2020,2020-05
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-06-01T00:00:00Z,1797697.293,solar_photovoltaic2020,2020-06
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-07-01T00:00:00Z,1903210.827,solar_photovoltaic2020,2020-07
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-08-01T00:00:00Z,1817834.95,solar_photovoltaic2020,2020-08
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-09-01T00:00:00Z,1460463.968,solar_photovoltaic2020,2020-09
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-10-01T00:00:00Z,1314953.592,solar_photovoltaic2020,2020-10
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-11-01T00:00:00Z,813707.438,solar_photovoltaic2020,2020-11
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2020-12-01T00:00:00Z,742998.879,solar_photovoltaic2020,2020-12
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-01-01T00:00:00Z,9468207.514999991,renewable_generation2020,2020-01
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-01-01T00:00:00Z,9468207.514999991,gen2020,2020-01; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-02-01T00:00:00Z,8722709.130000005,renewable_generation2020,2020-02
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-02-01T00:00:00Z,8722709.130000005,gen2020,2020-02; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-03-01T00:00:00Z,10428986.065000003,renewable_generation2020,2020-03
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-03-01T00:00:00Z,10428986.065000003,gen2020,2020-03; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-04-01T00:00:00Z,8286387.639500006,renewable_generation2020,2020-04
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-04-01T00:00:00Z,8286387.639500006,gen2020,2020-04; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-05-01T00:00:00Z,9439573.942999996,renewable_generation2020,2020-05
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-05-01T00:00:00Z,9439573.942999996,gen2020,2020-05; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-06-01T00:00:00Z,8542808.1025,renewable_generation2020,2020-06
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-06-01T00:00:00Z,8542808.1025,gen2020,2020-06; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-07-01T00:00:00Z,9183318.800500002,renewable_generation2020,2020-07
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-07-01T00:00:00Z,9183318.800500002,gen2020,2020-07; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-08-01T00:00:00Z,8577251.163999995,renewable_generation2020,2020-08
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-08-01T00:00:00Z,8577251.163999995,gen2020,2020-08; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-09-01T00:00:00Z,8110877.801000005,renewable_generation2020,2020-09
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-09-01T00:00:00Z,8110877.801000005,gen2020,2020-09; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-10-01T00:00:00Z,9822252.378500007,renewable_generation2020,2020-10
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-10-01T00:00:00Z,9822252.378500007,gen2020,2020-10; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-11-01T00:00:00Z,8071508.621500001,renewable_generation2020,2020-11
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-11-01T00:00:00Z,8071508.621500001,gen2020,2020-11; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-12-01T00:00:00Z,11951317.182500005,renewable_generation2020,2020-12
+ree_spain_balance_monthly,ree:ES,renewable_generation,2020-12-01T00:00:00Z,11951317.182500005,gen2020,2020-12; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-01-01T00:00:00Z,13041295.636999993,non_renewable_generation2020,2020-01
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-01-01T00:00:00Z,13041295.636999993,gen2020,2020-01; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-02-01T00:00:00Z,11385246.789000012,non_renewable_generation2020,2020-02
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-02-01T00:00:00Z,11385246.789000012,gen2020,2020-02; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-03-01T00:00:00Z,10300689.49,non_renewable_generation2020,2020-03
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-03-01T00:00:00Z,10300689.49,gen2020,2020-03; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-04-01T00:00:00Z,8907445.100500006,non_renewable_generation2020,2020-04
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-04-01T00:00:00Z,8907445.100500006,gen2020,2020-04; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-05-01T00:00:00Z,8307741.891000005,non_renewable_generation2020,2020-05
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-05-01T00:00:00Z,8307741.891000005,gen2020,2020-05; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-06-01T00:00:00Z,10608303.753499994,non_renewable_generation2020,2020-06
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-06-01T00:00:00Z,10608303.753499994,gen2020,2020-06; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-07-01T00:00:00Z,14597966.133500004,non_renewable_generation2020,2020-07
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-07-01T00:00:00Z,14597966.133500004,gen2020,2020-07; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-08-01T00:00:00Z,13827954.089999989,non_renewable_generation2020,2020-08
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-08-01T00:00:00Z,13827954.089999989,gen2020,2020-08; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-09-01T00:00:00Z,13047352.963999992,non_renewable_generation2020,2020-09
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-09-01T00:00:00Z,13047352.963999992,gen2020,2020-09; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-10-01T00:00:00Z,10896511.030499993,non_renewable_generation2020,2020-10
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-10-01T00:00:00Z,10896511.030499993,gen2020,2020-10; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-11-01T00:00:00Z,11626554.454500023,non_renewable_generation2020,2020-11
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-11-01T00:00:00Z,11626554.454500023,gen2020,2020-11; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-12-01T00:00:00Z,11495049.9165,non_renewable_generation2020,2020-12
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2020-12-01T00:00:00Z,11495049.9165,gen2020,2020-12; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-01-01T00:00:00Z,85967.851,thermal_solar2020,2020-01
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-02-01T00:00:00Z,227955.996,thermal_solar2020,2020-02
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-03-01T00:00:00Z,235967.42,thermal_solar2020,2020-03
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-04-01T00:00:00Z,206865.437,thermal_solar2020,2020-04
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-05-01T00:00:00Z,552484.751,thermal_solar2020,2020-05
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-06-01T00:00:00Z,711646.848,thermal_solar2020,2020-06
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-07-01T00:00:00Z,796172.042,thermal_solar2020,2020-07
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-08-01T00:00:00Z,744541.661,thermal_solar2020,2020-08
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-09-01T00:00:00Z,452159.233,thermal_solar2020,2020-09
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-10-01T00:00:00Z,340274.709,thermal_solar2020,2020-10
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-11-01T00:00:00Z,108048.269,thermal_solar2020,2020-11
+ree_spain_balance_monthly,ree:ES,thermal_solar,2020-12-01T00:00:00Z,76225.913,thermal_solar2020,2020-12
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-01-01T00:00:00Z,2316510.459,solar_photovoltaic2025,2025-01
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-02-01T00:00:00Z,3205348.211,solar_photovoltaic2025,2025-02
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-03-01T00:00:00Z,3105930.881,solar_photovoltaic2025,2025-03
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-04-01T00:00:00Z,4082720.013,solar_photovoltaic2025,2025-04
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-05-01T00:00:00Z,4924934.102,solar_photovoltaic2025,2025-05
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-06-01T00:00:00Z,6039559.659,solar_photovoltaic2025,2025-06
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-07-01T00:00:00Z,6296141.65,solar_photovoltaic2025,2025-07
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-08-01T00:00:00Z,5839951.037,solar_photovoltaic2025,2025-08
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-09-01T00:00:00Z,5042549.602,solar_photovoltaic2025,2025-09
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-10-01T00:00:00Z,4043762.257,solar_photovoltaic2025,2025-10
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-11-01T00:00:00Z,3120149.599,solar_photovoltaic2025,2025-11
+ree_spain_balance_monthly,ree:ES,solar_photovoltaic,2025-12-01T00:00:00Z,2255276.742,solar_photovoltaic2025,2025-12
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-01-01T00:00:00Z,13531119.200500015,renewable_generation2025,2025-01
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-01-01T00:00:00Z,13531119.200500015,gen2025,2025-01; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-02-01T00:00:00Z,11655558.449,renewable_generation2025,2025-02
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-02-01T00:00:00Z,11655558.449,gen2025,2025-02; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-03-01T00:00:00Z,14542700.952000016,renewable_generation2025,2025-03
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-03-01T00:00:00Z,14542700.952000016,gen2025,2025-03; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-04-01T00:00:00Z,13050446.245500011,renewable_generation2025,2025-04
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-04-01T00:00:00Z,13050446.245500011,gen2025,2025-04; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-05-01T00:00:00Z,12843174.67200001,renewable_generation2025,2025-05
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-05-01T00:00:00Z,12843174.67200001,gen2025,2025-05; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-06-01T00:00:00Z,12514393.678,renewable_generation2025,2025-06
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-06-01T00:00:00Z,12514393.678,gen2025,2025-06; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-07-01T00:00:00Z,13887011.297000004,renewable_generation2025,2025-07
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-07-01T00:00:00Z,13887011.297000004,gen2025,2025-07; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-08-01T00:00:00Z,12290560.199500008,renewable_generation2025,2025-08
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-08-01T00:00:00Z,12290560.199500008,gen2025,2025-08; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-09-01T00:00:00Z,11553642.902500013,renewable_generation2025,2025-09
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-09-01T00:00:00Z,11553642.902500013,gen2025,2025-09; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-10-01T00:00:00Z,10993678.99749999,renewable_generation2025,2025-10
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-10-01T00:00:00Z,10993678.99749999,gen2025,2025-10; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-11-01T00:00:00Z,12796074.029500006,renewable_generation2025,2025-11
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-11-01T00:00:00Z,12796074.029500006,gen2025,2025-11; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-12-01T00:00:00Z,11394644.371500006,renewable_generation2025,2025-12
+ree_spain_balance_monthly,ree:ES,renewable_generation,2025-12-01T00:00:00Z,11394644.371500006,gen2025,2025-12; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-01-01T00:00:00Z,10838644.348499993,non_renewable_generation2025,2025-01
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-01-01T00:00:00Z,10838644.348499993,gen2025,2025-01; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-02-01T00:00:00Z,9933044.098000009,non_renewable_generation2025,2025-02
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-02-01T00:00:00Z,9933044.098000009,gen2025,2025-02; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-03-01T00:00:00Z,9224944.788000006,non_renewable_generation2025,2025-03
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-03-01T00:00:00Z,9224944.788000006,gen2025,2025-03; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-04-01T00:00:00Z,7200975.918499996,non_renewable_generation2025,2025-04
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-04-01T00:00:00Z,7200975.918499996,gen2025,2025-04; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-05-01T00:00:00Z,8016091.364000005,non_renewable_generation2025,2025-05
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-05-01T00:00:00Z,8016091.364000005,gen2025,2025-05; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-06-01T00:00:00Z,10592430.873000002,non_renewable_generation2025,2025-06
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-06-01T00:00:00Z,10592430.873000002,gen2025,2025-06; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-07-01T00:00:00Z,11332428.04400001,non_renewable_generation2025,2025-07
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-07-01T00:00:00Z,11332428.04400001,gen2025,2025-07; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-08-01T00:00:00Z,11237391.465499995,non_renewable_generation2025,2025-08
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-08-01T00:00:00Z,11237391.465499995,gen2025,2025-08; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-09-01T00:00:00Z,10210422.504500004,non_renewable_generation2025,2025-09
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-09-01T00:00:00Z,10210422.504500004,gen2025,2025-09; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-10-01T00:00:00Z,11008620.762499986,non_renewable_generation2025,2025-10
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-10-01T00:00:00Z,11008620.762499986,gen2025,2025-10; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-11-01T00:00:00Z,9759268.4575,non_renewable_generation2025,2025-11
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-11-01T00:00:00Z,9759268.4575,gen2025,2025-11; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-12-01T00:00:00Z,11914043.137499996,non_renewable_generation2025,2025-12
+ree_spain_balance_monthly,ree:ES,non_renewable_generation,2025-12-01T00:00:00Z,11914043.137499996,gen2025,2025-12; REE's two subtotals together are generation
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-01-01T00:00:00Z,88888.022,thermal_solar2025,2025-01
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-02-01T00:00:00Z,174043.705,thermal_solar2025,2025-02
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-03-01T00:00:00Z,187268.125,thermal_solar2025,2025-03
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-04-01T00:00:00Z,311215.429,thermal_solar2025,2025-04
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-05-01T00:00:00Z,493822.514,thermal_solar2025,2025-05
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-06-01T00:00:00Z,486226.615,thermal_solar2025,2025-06
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-07-01T00:00:00Z,660856.513,thermal_solar2025,2025-07
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-08-01T00:00:00Z,488102.938,thermal_solar2025,2025-08
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-09-01T00:00:00Z,396082.162,thermal_solar2025,2025-09
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-10-01T00:00:00Z,237034.073,thermal_solar2025,2025-10
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-11-01T00:00:00Z,110075.363,thermal_solar2025,2025-11
+ree_spain_balance_monthly,ree:ES,thermal_solar,2025-12-01T00:00:00Z,48384.063,thermal_solar2025,2025-12

@@ -1,0 +1,861 @@
+# Chain 920, q402: How does Alaska make its electricity in the darkest month of the year, against midsummer?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Careful: Alaska Energy Data Gateway (University of Alaska Fairbanks), generation a month by service area and fuel, December against June 2021 (the newest year held); oil is distillate, waste oil and jet fuel together. Not all of Alaska: the gateway's total is below EIA's (5.12 against 6.6 TWh in 2021), so the shares are of what it holds.
+# aedg_alaska_generation_monthly: Retrieved: 20261025T103939Z (UTC) by warehouse/connectors/aedg_alaska_generation.py; the answer retrieved 2026-10-25T10:36:35Z
+# aedg_alaska_generation_monthly: Source: aedg_ak:public_monthly_generation_v3 Alaska Center for Energy and Power (ACEP) at the University of Alaska Fairbanks (UAF). Monthly Electrical Generation By Community. Version v3.0. Alaska Energy Data Gateway, 2026
+# aedg_alaska_generation_monthly: File holds 51061 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+aedg_alaska_generation_monthly,aedg:ak:100_1:distillate_oil,generation,2021-06-01T00:00:00Z,-48.688,all06,Sitka; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:100_1:distillate_oil,generation,2021-06-01T00:00:00Z,-48.688,oil06,Sitka; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:100_1:distillate_oil,generation,2021-12-01T00:00:00Z,-76.638,all12,Sitka; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:100_1:distillate_oil,generation,2021-12-01T00:00:00Z,-76.638,oil12,Sitka; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:100_1:hydro,generation,2021-06-01T00:00:00Z,11370.257,all06,Sitka; hydro
+aedg_alaska_generation_monthly,aedg:ak:100_1:hydro,generation,2021-06-01T00:00:00Z,11370.257,hydro06,Sitka; hydro
+aedg_alaska_generation_monthly,aedg:ak:100_1:hydro,generation,2021-12-01T00:00:00Z,12108.578,all12,Sitka; hydro
+aedg_alaska_generation_monthly,aedg:ak:100_1:hydro,generation,2021-12-01T00:00:00Z,12108.578,hydro12,Sitka; hydro
+aedg_alaska_generation_monthly,aedg:ak:103_1:distillate_oil,generation,2021-06-01T00:00:00Z,-6.492,all06,Ketchikan and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:103_1:distillate_oil,generation,2021-06-01T00:00:00Z,-6.492,oil06,Ketchikan and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:103_1:distillate_oil,generation,2021-12-01T00:00:00Z,-10.218,all12,Ketchikan and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:103_1:distillate_oil,generation,2021-12-01T00:00:00Z,-10.218,oil12,Ketchikan and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:103_1:hydro,generation,2021-06-01T00:00:00Z,25324.127,all06,Ketchikan and 1 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:103_1:hydro,generation,2021-06-01T00:00:00Z,25324.127,hydro06,Ketchikan and 1 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:103_1:hydro,generation,2021-12-01T00:00:00Z,26968.534,all12,Ketchikan and 1 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:103_1:hydro,generation,2021-12-01T00:00:00Z,26968.534,hydro12,Ketchikan and 1 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:106_1:distillate_oil,generation,2021-06-01T00:00:00Z,6328.538,all06,Unalaska; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:106_1:distillate_oil,generation,2021-06-01T00:00:00Z,6328.538,oil06,Unalaska; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:106_1:distillate_oil,generation,2021-12-01T00:00:00Z,6727.203,all12,Unalaska; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:106_1:distillate_oil,generation,2021-12-01T00:00:00Z,6727.203,oil12,Unalaska; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:108_1:distillate_oil,generation,2021-06-01T00:00:00Z,20.516,all06,Bear Creek and 4 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:108_1:distillate_oil,generation,2021-06-01T00:00:00Z,20.516,oil06,Bear Creek and 4 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:108_1:distillate_oil,generation,2021-12-01T00:00:00Z,32.294,all12,Bear Creek and 4 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:108_1:distillate_oil,generation,2021-12-01T00:00:00Z,32.294,oil12,Bear Creek and 4 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:10_1:distillate_oil,generation,2021-06-01T00:00:00Z,742.991,all06,Copper Center and 13 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:10_1:distillate_oil,generation,2021-06-01T00:00:00Z,742.991,oil06,Copper Center and 13 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:10_1:distillate_oil,generation,2021-12-01T00:00:00Z,1169.532,all12,Copper Center and 13 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:10_1:distillate_oil,generation,2021-12-01T00:00:00Z,1169.532,oil12,Copper Center and 13 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:10_1:hydro,generation,2021-06-01T00:00:00Z,5593.605,all06,Copper Center and 13 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:10_1:hydro,generation,2021-06-01T00:00:00Z,5593.605,hydro06,Copper Center and 13 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:10_1:hydro,generation,2021-12-01T00:00:00Z,5956.823,all12,Copper Center and 13 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:10_1:hydro,generation,2021-12-01T00:00:00Z,5956.823,hydro12,Copper Center and 13 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:10_1:waste_oil,generation,2021-06-01T00:00:00Z,1564.556,all06,Copper Center and 13 other communities; waste_oil
+aedg_alaska_generation_monthly,aedg:ak:10_1:waste_oil,generation,2021-06-01T00:00:00Z,1564.556,oil06,Copper Center and 13 other communities; waste_oil
+aedg_alaska_generation_monthly,aedg:ak:10_1:waste_oil,generation,2021-12-01T00:00:00Z,2462.746,all12,Copper Center and 13 other communities; waste_oil
+aedg_alaska_generation_monthly,aedg:ak:10_1:waste_oil,generation,2021-12-01T00:00:00Z,2462.746,oil12,Copper Center and 13 other communities; waste_oil
+aedg_alaska_generation_monthly,aedg:ak:111_1:distillate_oil,generation,2021-06-01T00:00:00Z,31.846,all06,Wrangell; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:111_1:distillate_oil,generation,2021-06-01T00:00:00Z,31.846,oil06,Wrangell; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:111_1:distillate_oil,generation,2021-12-01T00:00:00Z,50.128,all12,Wrangell; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:111_1:distillate_oil,generation,2021-12-01T00:00:00Z,50.128,oil12,Wrangell; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:13_1:coal,generation,2021-06-01T00:00:00Z,53126.123,all06,Anderson and 28 other communities; coal
+aedg_alaska_generation_monthly,aedg:ak:13_1:coal,generation,2021-06-01T00:00:00Z,53126.123,coal06,Anderson and 28 other communities; coal
+aedg_alaska_generation_monthly,aedg:ak:13_1:coal,generation,2021-12-01T00:00:00Z,61916.165,all12,Anderson and 28 other communities; coal
+aedg_alaska_generation_monthly,aedg:ak:13_1:coal,generation,2021-12-01T00:00:00Z,61916.165,coal12,Anderson and 28 other communities; coal
+aedg_alaska_generation_monthly,aedg:ak:13_1:distillate_oil,generation,2021-06-01T00:00:00Z,953.516,all06,Anderson and 28 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:13_1:distillate_oil,generation,2021-06-01T00:00:00Z,953.516,oil06,Anderson and 28 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:13_1:distillate_oil,generation,2021-12-01T00:00:00Z,10084.335,all12,Anderson and 28 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:13_1:distillate_oil,generation,2021-12-01T00:00:00Z,10084.335,oil12,Anderson and 28 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:13_1:jet_fuel,generation,2021-12-01T00:00:00Z,671.883,all12,Anderson and 28 other communities; jet_fuel
+aedg_alaska_generation_monthly,aedg:ak:13_1:jet_fuel,generation,2021-12-01T00:00:00Z,671.883,oil12,Anderson and 28 other communities; jet_fuel
+aedg_alaska_generation_monthly,aedg:ak:13_1:natural_gas,generation,2021-12-01T00:00:00Z,0.816,all12,Anderson and 28 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:13_1:natural_gas,generation,2021-12-01T00:00:00Z,0.816,natural_gas12,Anderson and 28 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:13_1:storage,generation,2021-06-01T00:00:00Z,-382.0,all06,Anderson and 28 other communities; storage
+aedg_alaska_generation_monthly,aedg:ak:13_1:storage,generation,2021-06-01T00:00:00Z,-382.0,storage06,Anderson and 28 other communities; storage
+aedg_alaska_generation_monthly,aedg:ak:13_1:storage,generation,2021-12-01T00:00:00Z,-137.0,all12,Anderson and 28 other communities; storage
+aedg_alaska_generation_monthly,aedg:ak:13_1:storage,generation,2021-12-01T00:00:00Z,-137.0,storage12,Anderson and 28 other communities; storage
+aedg_alaska_generation_monthly,aedg:ak:13_1:waste_oil,generation,2021-06-01T00:00:00Z,21021.324,all06,Anderson and 28 other communities; waste_oil
+aedg_alaska_generation_monthly,aedg:ak:13_1:waste_oil,generation,2021-06-01T00:00:00Z,21021.324,oil06,Anderson and 28 other communities; waste_oil
+aedg_alaska_generation_monthly,aedg:ak:13_1:waste_oil,generation,2021-12-01T00:00:00Z,31249.0,all12,Anderson and 28 other communities; waste_oil
+aedg_alaska_generation_monthly,aedg:ak:13_1:waste_oil,generation,2021-12-01T00:00:00Z,31249.0,oil12,Anderson and 28 other communities; waste_oil
+aedg_alaska_generation_monthly,aedg:ak:13_1:wind,generation,2021-06-01T00:00:00Z,4802.998,all06,Anderson and 28 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:13_1:wind,generation,2021-06-01T00:00:00Z,4802.998,wind06,Anderson and 28 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:13_1:wind,generation,2021-12-01T00:00:00Z,6193.999,all12,Anderson and 28 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:13_1:wind,generation,2021-12-01T00:00:00Z,6193.999,wind12,Anderson and 28 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:150_1:distillate_oil,generation,2021-06-01T00:00:00Z,2324.695,all06,Nome; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:150_1:distillate_oil,generation,2021-06-01T00:00:00Z,2324.695,oil06,Nome; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:150_1:distillate_oil,generation,2021-12-01T00:00:00Z,2854.87,all12,Nome; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:150_1:distillate_oil,generation,2021-12-01T00:00:00Z,2854.87,oil12,Nome; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:150_1:wind,generation,2021-06-01T00:00:00Z,79.403,all06,Nome; wind
+aedg_alaska_generation_monthly,aedg:ak:150_1:wind,generation,2021-06-01T00:00:00Z,79.403,wind06,Nome; wind
+aedg_alaska_generation_monthly,aedg:ak:150_1:wind,generation,2021-12-01T00:00:00Z,259.427,all12,Nome; wind
+aedg_alaska_generation_monthly,aedg:ak:150_1:wind,generation,2021-12-01T00:00:00Z,259.427,wind12,Nome; wind
+aedg_alaska_generation_monthly,aedg:ak:160_1:distillate_oil,generation,2021-06-01T00:00:00Z,493.919,all06,Cordova; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:160_1:distillate_oil,generation,2021-06-01T00:00:00Z,493.919,oil06,Cordova; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:160_1:distillate_oil,generation,2021-12-01T00:00:00Z,777.471,all12,Cordova; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:160_1:distillate_oil,generation,2021-12-01T00:00:00Z,777.471,oil12,Cordova; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:160_1:hydro,generation,2021-06-01T00:00:00Z,1779.139,all06,Cordova; hydro
+aedg_alaska_generation_monthly,aedg:ak:160_1:hydro,generation,2021-06-01T00:00:00Z,1779.139,hydro06,Cordova; hydro
+aedg_alaska_generation_monthly,aedg:ak:160_1:hydro,generation,2021-12-01T00:00:00Z,1894.666,all12,Cordova; hydro
+aedg_alaska_generation_monthly,aedg:ak:160_1:hydro,generation,2021-12-01T00:00:00Z,1894.666,hydro12,Cordova; hydro
+aedg_alaska_generation_monthly,aedg:ak:160_1:storage,generation,2021-06-01T00:00:00Z,-7.095,all06,Cordova; storage
+aedg_alaska_generation_monthly,aedg:ak:160_1:storage,generation,2021-06-01T00:00:00Z,-7.095,storage06,Cordova; storage
+aedg_alaska_generation_monthly,aedg:ak:160_1:storage,generation,2021-12-01T00:00:00Z,-7.452,all12,Cordova; storage
+aedg_alaska_generation_monthly,aedg:ak:160_1:storage,generation,2021-12-01T00:00:00Z,-7.452,storage12,Cordova; storage
+aedg_alaska_generation_monthly,aedg:ak:169_10:distillate_oil,generation,2021-06-01T00:00:00Z,183.507,all06,Kasigluk and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_10:distillate_oil,generation,2021-06-01T00:00:00Z,183.507,oil06,Kasigluk and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_10:distillate_oil,generation,2021-12-01T00:00:00Z,217.228,all12,Kasigluk and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_10:distillate_oil,generation,2021-12-01T00:00:00Z,217.228,oil12,Kasigluk and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_10:wind,generation,2021-06-01T00:00:00Z,18.936,all06,Kasigluk and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_10:wind,generation,2021-06-01T00:00:00Z,18.936,wind06,Kasigluk and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_10:wind,generation,2021-12-01T00:00:00Z,47.535,all12,Kasigluk and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_10:wind,generation,2021-12-01T00:00:00Z,47.535,wind12,Kasigluk and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_11:distillate_oil,generation,2021-06-01T00:00:00Z,253.244,all06,Hooper Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_11:distillate_oil,generation,2021-06-01T00:00:00Z,253.244,oil06,Hooper Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_11:distillate_oil,generation,2021-12-01T00:00:00Z,322.702,all12,Hooper Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_11:distillate_oil,generation,2021-12-01T00:00:00Z,322.702,oil12,Hooper Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_11:wind,generation,2021-06-01T00:00:00Z,24.872,all06,Hooper Bay; wind
+aedg_alaska_generation_monthly,aedg:ak:169_11:wind,generation,2021-06-01T00:00:00Z,24.872,wind06,Hooper Bay; wind
+aedg_alaska_generation_monthly,aedg:ak:169_11:wind,generation,2021-12-01T00:00:00Z,33.773,all12,Hooper Bay; wind
+aedg_alaska_generation_monthly,aedg:ak:169_11:wind,generation,2021-12-01T00:00:00Z,33.773,wind12,Hooper Bay; wind
+aedg_alaska_generation_monthly,aedg:ak:169_12:distillate_oil,generation,2021-06-01T00:00:00Z,141.108,all06,Chevak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_12:distillate_oil,generation,2021-06-01T00:00:00Z,141.108,oil06,Chevak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_12:distillate_oil,generation,2021-12-01T00:00:00Z,164.266,all12,Chevak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_12:distillate_oil,generation,2021-12-01T00:00:00Z,164.266,oil12,Chevak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_12:wind,generation,2021-06-01T00:00:00Z,60.152,all06,Chevak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_12:wind,generation,2021-06-01T00:00:00Z,60.152,wind06,Chevak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_12:wind,generation,2021-12-01T00:00:00Z,93.285,all12,Chevak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_12:wind,generation,2021-12-01T00:00:00Z,93.285,wind12,Chevak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_13:distillate_oil,generation,2021-06-01T00:00:00Z,104.309,all06,Lower Kalskag and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_13:distillate_oil,generation,2021-06-01T00:00:00Z,104.309,oil06,Lower Kalskag and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_13:distillate_oil,generation,2021-12-01T00:00:00Z,153.755,all12,Lower Kalskag and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_13:distillate_oil,generation,2021-12-01T00:00:00Z,153.755,oil12,Lower Kalskag and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_14:distillate_oil,generation,2021-06-01T00:00:00Z,74.271,all06,Russian Mission; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_14:distillate_oil,generation,2021-06-01T00:00:00Z,74.271,oil06,Russian Mission; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_14:distillate_oil,generation,2021-12-01T00:00:00Z,90.373,all12,Russian Mission; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_14:distillate_oil,generation,2021-12-01T00:00:00Z,90.373,oil12,Russian Mission; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_15:distillate_oil,generation,2021-06-01T00:00:00Z,117.779,all06,Scammon Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_15:distillate_oil,generation,2021-06-01T00:00:00Z,117.779,oil06,Scammon Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_15:distillate_oil,generation,2021-12-01T00:00:00Z,160.622,all12,Scammon Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_15:distillate_oil,generation,2021-12-01T00:00:00Z,160.622,oil12,Scammon Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_16:distillate_oil,generation,2021-06-01T00:00:00Z,121.684,all06,Marshall; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_16:distillate_oil,generation,2021-06-01T00:00:00Z,121.684,oil06,Marshall; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_16:distillate_oil,generation,2021-12-01T00:00:00Z,152.067,all12,Marshall; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_16:distillate_oil,generation,2021-12-01T00:00:00Z,152.067,oil12,Marshall; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_17:distillate_oil,generation,2021-06-01T00:00:00Z,124.26,all06,Pilot Station; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_17:distillate_oil,generation,2021-06-01T00:00:00Z,124.26,oil06,Pilot Station; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_17:distillate_oil,generation,2021-12-01T00:00:00Z,211.375,all12,Pilot Station; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_17:distillate_oil,generation,2021-12-01T00:00:00Z,211.375,oil12,Pilot Station; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_18:distillate_oil,generation,2021-06-01T00:00:00Z,313.951,all06,Mountain Village and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_18:distillate_oil,generation,2021-06-01T00:00:00Z,313.951,oil06,Mountain Village and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_18:distillate_oil,generation,2021-12-01T00:00:00Z,304.153,all12,Mountain Village and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_18:distillate_oil,generation,2021-12-01T00:00:00Z,304.153,oil12,Mountain Village and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_18:wind,generation,2021-06-01T00:00:00Z,110.801,all06,Mountain Village and 2 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_18:wind,generation,2021-06-01T00:00:00Z,110.801,wind06,Mountain Village and 2 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_18:wind,generation,2021-12-01T00:00:00Z,261.16,all12,Mountain Village and 2 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_18:wind,generation,2021-12-01T00:00:00Z,261.16,wind12,Mountain Village and 2 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_19:distillate_oil,generation,2021-06-01T00:00:00Z,42.886,all06,Holy Cross; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_19:distillate_oil,generation,2021-06-01T00:00:00Z,42.886,oil06,Holy Cross; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_19:distillate_oil,generation,2021-12-01T00:00:00Z,53.216,all12,Holy Cross; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_19:distillate_oil,generation,2021-12-01T00:00:00Z,53.216,oil12,Holy Cross; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_1:distillate_oil,generation,2021-06-01T00:00:00Z,63.313,all06,Old Harbor; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_1:distillate_oil,generation,2021-06-01T00:00:00Z,63.313,oil06,Old Harbor; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_1:distillate_oil,generation,2021-12-01T00:00:00Z,83.063,all12,Old Harbor; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_1:distillate_oil,generation,2021-12-01T00:00:00Z,83.063,oil12,Old Harbor; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_20:distillate_oil,generation,2021-06-01T00:00:00Z,29.44,all06,Anvik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_20:distillate_oil,generation,2021-06-01T00:00:00Z,29.44,oil06,Anvik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_20:distillate_oil,generation,2021-12-01T00:00:00Z,36.794,all12,Anvik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_20:distillate_oil,generation,2021-12-01T00:00:00Z,36.794,oil12,Anvik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_21:jet_fuel,generation,2021-06-01T00:00:00Z,0.0,all06,Alakanuk; jet_fuel
+aedg_alaska_generation_monthly,aedg:ak:169_21:jet_fuel,generation,2021-06-01T00:00:00Z,0.0,oil06,Alakanuk; jet_fuel
+aedg_alaska_generation_monthly,aedg:ak:169_21:jet_fuel,generation,2021-12-01T00:00:00Z,0.0,all12,Alakanuk; jet_fuel
+aedg_alaska_generation_monthly,aedg:ak:169_21:jet_fuel,generation,2021-12-01T00:00:00Z,0.0,oil12,Alakanuk; jet_fuel
+aedg_alaska_generation_monthly,aedg:ak:169_22:distillate_oil,generation,2021-06-01T00:00:00Z,34.183,all06,Shageluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_22:distillate_oil,generation,2021-06-01T00:00:00Z,34.183,oil06,Shageluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_22:distillate_oil,generation,2021-12-01T00:00:00Z,42.912,all12,Shageluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_22:distillate_oil,generation,2021-12-01T00:00:00Z,42.912,oil12,Shageluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_23:distillate_oil,generation,2021-06-01T00:00:00Z,426.917,all06,Emmonak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_23:distillate_oil,generation,2021-06-01T00:00:00Z,426.917,oil06,Emmonak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_23:distillate_oil,generation,2021-12-01T00:00:00Z,515.703,all12,Emmonak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_23:distillate_oil,generation,2021-12-01T00:00:00Z,515.703,oil12,Emmonak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_23:wind,generation,2021-06-01T00:00:00Z,27.381,all06,Emmonak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_23:wind,generation,2021-06-01T00:00:00Z,27.381,wind06,Emmonak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_23:wind,generation,2021-12-01T00:00:00Z,64.868,all12,Emmonak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_23:wind,generation,2021-12-01T00:00:00Z,64.868,wind12,Emmonak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_24:distillate_oil,generation,2021-06-01T00:00:00Z,45.123,all06,Grayling; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_24:distillate_oil,generation,2021-06-01T00:00:00Z,45.123,oil06,Grayling; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_24:distillate_oil,generation,2021-12-01T00:00:00Z,57.338,all12,Grayling; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_24:distillate_oil,generation,2021-12-01T00:00:00Z,57.338,oil12,Grayling; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_25:distillate_oil,generation,2021-06-01T00:00:00Z,249.876,all06,Saint Michael and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_25:distillate_oil,generation,2021-06-01T00:00:00Z,249.876,oil06,Saint Michael and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_25:distillate_oil,generation,2021-12-01T00:00:00Z,367.503,all12,Saint Michael and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_25:distillate_oil,generation,2021-12-01T00:00:00Z,367.503,oil12,Saint Michael and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_26:distillate_oil,generation,2021-06-01T00:00:00Z,184.529,all06,Savoonga; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_26:distillate_oil,generation,2021-06-01T00:00:00Z,184.529,oil06,Savoonga; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_26:distillate_oil,generation,2021-12-01T00:00:00Z,234.139,all12,Savoonga; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_26:distillate_oil,generation,2021-12-01T00:00:00Z,234.139,oil12,Savoonga; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_26:wind,generation,2021-06-01T00:00:00Z,7.377,all06,Savoonga; wind
+aedg_alaska_generation_monthly,aedg:ak:169_26:wind,generation,2021-06-01T00:00:00Z,7.377,wind06,Savoonga; wind
+aedg_alaska_generation_monthly,aedg:ak:169_27:distillate_oil,generation,2021-06-01T00:00:00Z,150.345,all06,Gambell; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_27:distillate_oil,generation,2021-06-01T00:00:00Z,150.345,oil06,Gambell; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_27:distillate_oil,generation,2021-12-01T00:00:00Z,221.72,all12,Gambell; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_27:distillate_oil,generation,2021-12-01T00:00:00Z,221.72,oil12,Gambell; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_27:wind,generation,2021-06-01T00:00:00Z,6.184,all06,Gambell; wind
+aedg_alaska_generation_monthly,aedg:ak:169_27:wind,generation,2021-06-01T00:00:00Z,6.184,wind06,Gambell; wind
+aedg_alaska_generation_monthly,aedg:ak:169_27:wind,generation,2021-12-01T00:00:00Z,30.485,all12,Gambell; wind
+aedg_alaska_generation_monthly,aedg:ak:169_27:wind,generation,2021-12-01T00:00:00Z,30.485,wind12,Gambell; wind
+aedg_alaska_generation_monthly,aedg:ak:169_28:distillate_oil,generation,2021-06-01T00:00:00Z,49.439,all06,Kaltag; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_28:distillate_oil,generation,2021-06-01T00:00:00Z,49.439,oil06,Kaltag; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_28:distillate_oil,generation,2021-12-01T00:00:00Z,71.972,all12,Kaltag; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_28:distillate_oil,generation,2021-12-01T00:00:00Z,71.972,oil12,Kaltag; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_28:solar,generation,2021-06-01T00:00:00Z,0.838,all06,Kaltag; solar
+aedg_alaska_generation_monthly,aedg:ak:169_28:solar,generation,2021-06-01T00:00:00Z,0.838,solar06,Kaltag; solar
+aedg_alaska_generation_monthly,aedg:ak:169_28:solar,generation,2021-12-01T00:00:00Z,0.003,all12,Kaltag; solar
+aedg_alaska_generation_monthly,aedg:ak:169_28:solar,generation,2021-12-01T00:00:00Z,0.003,solar12,Kaltag; solar
+aedg_alaska_generation_monthly,aedg:ak:169_29:distillate_oil,generation,2021-06-01T00:00:00Z,67.872,all06,Shaktoolik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_29:distillate_oil,generation,2021-06-01T00:00:00Z,67.872,oil06,Shaktoolik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_29:distillate_oil,generation,2021-12-01T00:00:00Z,84.634,all12,Shaktoolik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_29:distillate_oil,generation,2021-12-01T00:00:00Z,84.634,oil12,Shaktoolik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_29:wind,generation,2021-06-01T00:00:00Z,19.77,all06,Shaktoolik; wind
+aedg_alaska_generation_monthly,aedg:ak:169_29:wind,generation,2021-06-01T00:00:00Z,19.77,wind06,Shaktoolik; wind
+aedg_alaska_generation_monthly,aedg:ak:169_29:wind,generation,2021-12-01T00:00:00Z,16.048,all12,Shaktoolik; wind
+aedg_alaska_generation_monthly,aedg:ak:169_29:wind,generation,2021-12-01T00:00:00Z,16.048,wind12,Shaktoolik; wind
+aedg_alaska_generation_monthly,aedg:ak:169_2:distillate_oil,generation,2021-06-01T00:00:00Z,282.086,all06,Togiak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_2:distillate_oil,generation,2021-06-01T00:00:00Z,282.086,oil06,Togiak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_2:distillate_oil,generation,2021-12-01T00:00:00Z,293.732,all12,Togiak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_2:distillate_oil,generation,2021-12-01T00:00:00Z,293.732,oil12,Togiak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_30:distillate_oil,generation,2021-06-01T00:00:00Z,97.239,all06,Elim; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_30:distillate_oil,generation,2021-06-01T00:00:00Z,97.239,oil06,Elim; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_30:distillate_oil,generation,2021-12-01T00:00:00Z,136.043,all12,Elim; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_30:distillate_oil,generation,2021-12-01T00:00:00Z,136.043,oil12,Elim; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_31:distillate_oil,generation,2021-06-01T00:00:00Z,82.079,all06,Nulato; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_31:distillate_oil,generation,2021-06-01T00:00:00Z,82.079,oil06,Nulato; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_31:distillate_oil,generation,2021-12-01T00:00:00Z,100.175,all12,Nulato; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_31:distillate_oil,generation,2021-12-01T00:00:00Z,100.175,oil12,Nulato; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_32:distillate_oil,generation,2021-06-01T00:00:00Z,86.932,all06,Koyuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_32:distillate_oil,generation,2021-06-01T00:00:00Z,86.932,oil06,Koyuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_32:distillate_oil,generation,2021-12-01T00:00:00Z,127.11,all12,Koyuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_32:distillate_oil,generation,2021-12-01T00:00:00Z,127.11,oil12,Koyuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_33:distillate_oil,generation,2021-06-01T00:00:00Z,56.424,all06,Minto; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_33:distillate_oil,generation,2021-06-01T00:00:00Z,56.424,oil06,Minto; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_33:distillate_oil,generation,2021-12-01T00:00:00Z,82.394,all12,Minto; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_33:distillate_oil,generation,2021-12-01T00:00:00Z,82.394,oil12,Minto; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_34:distillate_oil,generation,2021-06-01T00:00:00Z,94.61,all06,Brevig Mission; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_34:distillate_oil,generation,2021-06-01T00:00:00Z,94.61,oil06,Brevig Mission; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_34:distillate_oil,generation,2021-12-01T00:00:00Z,130.721,all12,Brevig Mission; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_34:distillate_oil,generation,2021-12-01T00:00:00Z,130.721,oil12,Brevig Mission; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_35:distillate_oil,generation,2021-06-01T00:00:00Z,49.063,all06,Wales; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_35:distillate_oil,generation,2021-06-01T00:00:00Z,49.063,oil06,Wales; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_35:distillate_oil,generation,2021-12-01T00:00:00Z,59.736,all12,Wales; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_35:distillate_oil,generation,2021-12-01T00:00:00Z,59.736,oil12,Wales; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_36:distillate_oil,generation,2021-06-01T00:00:00Z,86.673,all06,Huslia; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_36:distillate_oil,generation,2021-06-01T00:00:00Z,86.673,oil06,Huslia; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_36:distillate_oil,generation,2021-12-01T00:00:00Z,108.929,all12,Huslia; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_36:distillate_oil,generation,2021-12-01T00:00:00Z,108.929,oil12,Huslia; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_37:distillate_oil,generation,2021-06-01T00:00:00Z,139.58,all06,Shishmaref; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_37:distillate_oil,generation,2021-06-01T00:00:00Z,139.58,oil06,Shishmaref; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_37:distillate_oil,generation,2021-12-01T00:00:00Z,176.399,all12,Shishmaref; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_37:distillate_oil,generation,2021-12-01T00:00:00Z,176.399,oil12,Shishmaref; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_38:distillate_oil,generation,2021-06-01T00:00:00Z,165.655,all06,Selawik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_38:distillate_oil,generation,2021-06-01T00:00:00Z,165.655,oil06,Selawik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_38:distillate_oil,generation,2021-12-01T00:00:00Z,322.702,all12,Selawik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_38:distillate_oil,generation,2021-12-01T00:00:00Z,322.702,oil12,Selawik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_39:distillate_oil,generation,2021-06-01T00:00:00Z,125.861,all06,Noorvik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_39:distillate_oil,generation,2021-06-01T00:00:00Z,125.861,oil06,Noorvik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_39:distillate_oil,generation,2021-12-01T00:00:00Z,215.081,all12,Noorvik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_39:distillate_oil,generation,2021-12-01T00:00:00Z,215.081,oil12,Noorvik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_39:solar,generation,2021-06-01T00:00:00Z,1.799,all06,Noorvik; solar
+aedg_alaska_generation_monthly,aedg:ak:169_39:solar,generation,2021-06-01T00:00:00Z,1.799,solar06,Noorvik; solar
+aedg_alaska_generation_monthly,aedg:ak:169_3:distillate_oil,generation,2021-06-01T00:00:00Z,49.792,all06,Goodnews Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_3:distillate_oil,generation,2021-06-01T00:00:00Z,49.792,oil06,Goodnews Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_3:distillate_oil,generation,2021-12-01T00:00:00Z,82.311,all12,Goodnews Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_3:distillate_oil,generation,2021-12-01T00:00:00Z,82.311,oil12,Goodnews Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_40:distillate_oil,generation,2021-06-01T00:00:00Z,97.146,all06,Shungnak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_40:distillate_oil,generation,2021-06-01T00:00:00Z,97.146,oil06,Shungnak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_40:distillate_oil,generation,2021-12-01T00:00:00Z,187.52,all12,Shungnak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_40:distillate_oil,generation,2021-12-01T00:00:00Z,187.52,oil12,Shungnak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_40:wind,generation,2021-12-01T00:00:00Z,0.008,all12,Shungnak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_40:wind,generation,2021-12-01T00:00:00Z,0.008,wind12,Shungnak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_41:distillate_oil,generation,2021-06-01T00:00:00Z,116.045,all06,Kiana; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_41:distillate_oil,generation,2021-06-01T00:00:00Z,116.045,oil06,Kiana; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_41:distillate_oil,generation,2021-12-01T00:00:00Z,179.294,all12,Kiana; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_41:distillate_oil,generation,2021-12-01T00:00:00Z,179.294,oil12,Kiana; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_42:distillate_oil,generation,2021-06-01T00:00:00Z,83.697,all06,Ambler; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_42:distillate_oil,generation,2021-06-01T00:00:00Z,83.697,oil06,Ambler; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_42:distillate_oil,generation,2021-12-01T00:00:00Z,141.249,all12,Ambler; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_42:distillate_oil,generation,2021-12-01T00:00:00Z,141.249,oil12,Ambler; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_43:distillate_oil,generation,2021-06-01T00:00:00Z,128.459,all06,Noatak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_43:distillate_oil,generation,2021-06-01T00:00:00Z,128.459,oil06,Noatak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_43:distillate_oil,generation,2021-12-01T00:00:00Z,191.453,all12,Noatak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_43:distillate_oil,generation,2021-12-01T00:00:00Z,191.453,oil12,Noatak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_44:distillate_oil,generation,2021-06-01T00:00:00Z,117.858,all06,Kivalina; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_44:distillate_oil,generation,2021-06-01T00:00:00Z,117.858,oil06,Kivalina; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_44:distillate_oil,generation,2021-12-01T00:00:00Z,191.073,all12,Kivalina; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_44:distillate_oil,generation,2021-12-01T00:00:00Z,191.073,oil12,Kivalina; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_45:distillate_oil,generation,2021-06-01T00:00:00Z,61.631,all06,Teller; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_45:distillate_oil,generation,2021-06-01T00:00:00Z,61.631,oil06,Teller; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_45:distillate_oil,generation,2021-12-01T00:00:00Z,80.186,all12,Teller; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_45:distillate_oil,generation,2021-12-01T00:00:00Z,80.186,oil12,Teller; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_46:distillate_oil,generation,2021-06-01T00:00:00Z,162.1,all06,Kotlik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_46:distillate_oil,generation,2021-06-01T00:00:00Z,162.1,oil06,Kotlik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_46:distillate_oil,generation,2021-12-01T00:00:00Z,206.134,all12,Kotlik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_46:distillate_oil,generation,2021-12-01T00:00:00Z,206.134,oil12,Kotlik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_49:distillate_oil,generation,2021-06-01T00:00:00Z,3350.64,all06,Bethel and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_49:distillate_oil,generation,2021-06-01T00:00:00Z,3350.64,oil06,Bethel and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_49:distillate_oil,generation,2021-12-01T00:00:00Z,3945.37,all12,Bethel and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_49:distillate_oil,generation,2021-12-01T00:00:00Z,3945.37,oil12,Bethel and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_49:wind,generation,2021-06-01T00:00:00Z,69.068,all06,Bethel and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_49:wind,generation,2021-06-01T00:00:00Z,69.068,wind06,Bethel and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_49:wind,generation,2021-12-01T00:00:00Z,179.162,all12,Bethel and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_49:wind,generation,2021-12-01T00:00:00Z,179.162,wind12,Bethel and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_4:distillate_oil,generation,2021-06-01T00:00:00Z,140.896,all06,New Stuyahok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_4:distillate_oil,generation,2021-06-01T00:00:00Z,140.896,oil06,New Stuyahok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_4:distillate_oil,generation,2021-12-01T00:00:00Z,184.194,all12,New Stuyahok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_4:distillate_oil,generation,2021-12-01T00:00:00Z,184.194,oil12,New Stuyahok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_50:distillate_oil,generation,2021-06-01T00:00:00Z,579.564,all06,Yakutat; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_50:distillate_oil,generation,2021-06-01T00:00:00Z,579.564,oil06,Yakutat; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_50:distillate_oil,generation,2021-12-01T00:00:00Z,547.236,all12,Yakutat; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_50:distillate_oil,generation,2021-12-01T00:00:00Z,547.236,oil12,Yakutat; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_5:distillate_oil,generation,2021-06-01T00:00:00Z,128.421,all06,Quinhagak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_5:distillate_oil,generation,2021-06-01T00:00:00Z,128.421,oil06,Quinhagak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_5:distillate_oil,generation,2021-12-01T00:00:00Z,177.311,all12,Quinhagak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_5:distillate_oil,generation,2021-12-01T00:00:00Z,177.311,oil12,Quinhagak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_5:wind,generation,2021-06-01T00:00:00Z,26.946,all06,Quinhagak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_5:wind,generation,2021-06-01T00:00:00Z,26.946,wind06,Quinhagak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_5:wind,generation,2021-12-01T00:00:00Z,73.855,all12,Quinhagak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_5:wind,generation,2021-12-01T00:00:00Z,73.855,wind12,Quinhagak; wind
+aedg_alaska_generation_monthly,aedg:ak:169_6:distillate_oil,generation,2021-06-01T00:00:00Z,81.712,all06,Eek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_6:distillate_oil,generation,2021-06-01T00:00:00Z,81.712,oil06,Eek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_6:distillate_oil,generation,2021-12-01T00:00:00Z,129.604,all12,Eek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_6:distillate_oil,generation,2021-12-01T00:00:00Z,129.604,oil12,Eek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_7:distillate_oil,generation,2021-06-01T00:00:00Z,60.946,all06,Mekoryuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_7:distillate_oil,generation,2021-06-01T00:00:00Z,60.946,oil06,Mekoryuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_7:distillate_oil,generation,2021-12-01T00:00:00Z,91.727,all12,Mekoryuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_7:distillate_oil,generation,2021-12-01T00:00:00Z,91.727,oil12,Mekoryuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_7:wind,generation,2021-06-01T00:00:00Z,0.522,all06,Mekoryuk; wind
+aedg_alaska_generation_monthly,aedg:ak:169_7:wind,generation,2021-06-01T00:00:00Z,0.522,wind06,Mekoryuk; wind
+aedg_alaska_generation_monthly,aedg:ak:169_9:distillate_oil,generation,2021-06-01T00:00:00Z,263.793,all06,Toksook Bay and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_9:distillate_oil,generation,2021-06-01T00:00:00Z,263.793,oil06,Toksook Bay and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_9:distillate_oil,generation,2021-12-01T00:00:00Z,339.817,all12,Toksook Bay and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_9:distillate_oil,generation,2021-12-01T00:00:00Z,339.817,oil12,Toksook Bay and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:169_9:wind,generation,2021-06-01T00:00:00Z,16.812,all06,Toksook Bay and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_9:wind,generation,2021-06-01T00:00:00Z,16.812,wind06,Toksook Bay and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_9:wind,generation,2021-12-01T00:00:00Z,26.26,all12,Toksook Bay and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:169_9:wind,generation,2021-12-01T00:00:00Z,26.26,wind12,Toksook Bay and 1 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:16_1:distillate_oil,generation,2021-06-01T00:00:00Z,0.245,all06,Chiniak and 5 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:16_1:distillate_oil,generation,2021-06-01T00:00:00Z,0.245,oil06,Chiniak and 5 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:16_1:distillate_oil,generation,2021-12-01T00:00:00Z,0.386,all12,Chiniak and 5 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:16_1:distillate_oil,generation,2021-12-01T00:00:00Z,0.386,oil12,Chiniak and 5 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:16_1:hydro,generation,2021-06-01T00:00:00Z,12603.112,all06,Chiniak and 5 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:16_1:hydro,generation,2021-06-01T00:00:00Z,12603.112,hydro06,Chiniak and 5 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:16_1:hydro,generation,2021-12-01T00:00:00Z,13421.487,all12,Chiniak and 5 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:16_1:hydro,generation,2021-12-01T00:00:00Z,13421.487,hydro12,Chiniak and 5 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:16_1:storage,generation,2021-06-01T00:00:00Z,-44.82,all06,Chiniak and 5 other communities; storage
+aedg_alaska_generation_monthly,aedg:ak:16_1:storage,generation,2021-06-01T00:00:00Z,-44.82,storage06,Chiniak and 5 other communities; storage
+aedg_alaska_generation_monthly,aedg:ak:16_1:storage,generation,2021-12-01T00:00:00Z,-47.08,all12,Chiniak and 5 other communities; storage
+aedg_alaska_generation_monthly,aedg:ak:16_1:storage,generation,2021-12-01T00:00:00Z,-47.08,storage12,Chiniak and 5 other communities; storage
+aedg_alaska_generation_monthly,aedg:ak:16_1:wind,generation,2021-06-01T00:00:00Z,2010.183,all06,Chiniak and 5 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:16_1:wind,generation,2021-06-01T00:00:00Z,2010.183,wind06,Chiniak and 5 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:16_1:wind,generation,2021-12-01T00:00:00Z,2592.354,all12,Chiniak and 5 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:16_1:wind,generation,2021-12-01T00:00:00Z,2592.354,wind12,Chiniak and 5 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:17_1:distillate_oil,generation,2021-06-01T00:00:00Z,1276.634,all06,Kotzebue; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:17_1:distillate_oil,generation,2021-06-01T00:00:00Z,1276.634,oil06,Kotzebue; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:17_1:distillate_oil,generation,2021-12-01T00:00:00Z,1657.311,all12,Kotzebue; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:17_1:distillate_oil,generation,2021-12-01T00:00:00Z,1657.311,oil12,Kotzebue; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:17_1:solar,generation,2021-06-01T00:00:00Z,117.625,all06,Kotzebue; solar
+aedg_alaska_generation_monthly,aedg:ak:17_1:solar,generation,2021-06-01T00:00:00Z,117.625,solar06,Kotzebue; solar
+aedg_alaska_generation_monthly,aedg:ak:17_1:solar,generation,2021-12-01T00:00:00Z,0.369,all12,Kotzebue; solar
+aedg_alaska_generation_monthly,aedg:ak:17_1:solar,generation,2021-12-01T00:00:00Z,0.369,solar12,Kotzebue; solar
+aedg_alaska_generation_monthly,aedg:ak:17_1:storage,generation,2021-06-01T00:00:00Z,-7.178,all06,Kotzebue; storage
+aedg_alaska_generation_monthly,aedg:ak:17_1:storage,generation,2021-06-01T00:00:00Z,-7.178,storage06,Kotzebue; storage
+aedg_alaska_generation_monthly,aedg:ak:17_1:storage,generation,2021-12-01T00:00:00Z,-7.54,all12,Kotzebue; storage
+aedg_alaska_generation_monthly,aedg:ak:17_1:storage,generation,2021-12-01T00:00:00Z,-7.54,storage12,Kotzebue; storage
+aedg_alaska_generation_monthly,aedg:ak:17_1:wind,generation,2021-06-01T00:00:00Z,140.746,all06,Kotzebue; wind
+aedg_alaska_generation_monthly,aedg:ak:17_1:wind,generation,2021-06-01T00:00:00Z,140.746,wind06,Kotzebue; wind
+aedg_alaska_generation_monthly,aedg:ak:17_1:wind,generation,2021-12-01T00:00:00Z,422.065,all12,Kotzebue; wind
+aedg_alaska_generation_monthly,aedg:ak:17_1:wind,generation,2021-12-01T00:00:00Z,422.065,wind12,Kotzebue; wind
+aedg_alaska_generation_monthly,aedg:ak:18_1:hydro,generation,2021-06-01T00:00:00Z,13332.729,all06,Big Lake and 25 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:18_1:hydro,generation,2021-06-01T00:00:00Z,13332.729,hydro06,Big Lake and 25 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:18_1:hydro,generation,2021-12-01T00:00:00Z,14198.481,all12,Big Lake and 25 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:18_1:hydro,generation,2021-12-01T00:00:00Z,14198.481,hydro12,Big Lake and 25 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:18_1:landfill_gas,generation,2021-06-01T00:00:00Z,2775.0,all06,Big Lake and 25 other communities; landfill_gas
+aedg_alaska_generation_monthly,aedg:ak:18_1:landfill_gas,generation,2021-06-01T00:00:00Z,2775.0,landfill_gas06,Big Lake and 25 other communities; landfill_gas
+aedg_alaska_generation_monthly,aedg:ak:18_1:landfill_gas,generation,2021-12-01T00:00:00Z,3102.219,all12,Big Lake and 25 other communities; landfill_gas
+aedg_alaska_generation_monthly,aedg:ak:18_1:landfill_gas,generation,2021-12-01T00:00:00Z,3102.219,landfill_gas12,Big Lake and 25 other communities; landfill_gas
+aedg_alaska_generation_monthly,aedg:ak:18_1:natural_gas,generation,2021-06-01T00:00:00Z,63348.338,all06,Big Lake and 25 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:18_1:natural_gas,generation,2021-06-01T00:00:00Z,63348.338,natural_gas06,Big Lake and 25 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:18_1:natural_gas,generation,2021-12-01T00:00:00Z,54902.53,all12,Big Lake and 25 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:18_1:natural_gas,generation,2021-12-01T00:00:00Z,54902.53,natural_gas12,Big Lake and 25 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:1_1:distillate_oil,generation,2021-06-01T00:00:00Z,-45.686,all06,Juneau; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:1_1:distillate_oil,generation,2021-06-01T00:00:00Z,-45.686,oil06,Juneau; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:1_1:distillate_oil,generation,2021-12-01T00:00:00Z,-38.187,all12,Juneau; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:1_1:distillate_oil,generation,2021-12-01T00:00:00Z,-38.187,oil12,Juneau; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:1_1:hydro,generation,2021-06-01T00:00:00Z,41259.231,all06,Juneau; hydro
+aedg_alaska_generation_monthly,aedg:ak:1_1:hydro,generation,2021-06-01T00:00:00Z,41259.231,hydro06,Juneau; hydro
+aedg_alaska_generation_monthly,aedg:ak:1_1:hydro,generation,2021-12-01T00:00:00Z,43938.373,all12,Juneau; hydro
+aedg_alaska_generation_monthly,aedg:ak:1_1:hydro,generation,2021-12-01T00:00:00Z,43938.373,hydro12,Juneau; hydro
+aedg_alaska_generation_monthly,aedg:ak:212_1:distillate_oil,generation,2021-06-01T00:00:00Z,52.875,all06,Petersburg; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:212_1:distillate_oil,generation,2021-06-01T00:00:00Z,52.875,oil06,Petersburg; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:212_1:distillate_oil,generation,2021-12-01T00:00:00Z,83.23,all12,Petersburg; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:212_1:distillate_oil,generation,2021-12-01T00:00:00Z,83.23,oil12,Petersburg; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:212_1:hydro,generation,2021-06-01T00:00:00Z,1287.616,all06,Petersburg; hydro
+aedg_alaska_generation_monthly,aedg:ak:212_1:hydro,generation,2021-06-01T00:00:00Z,1287.616,hydro06,Petersburg; hydro
+aedg_alaska_generation_monthly,aedg:ak:212_1:hydro,generation,2021-12-01T00:00:00Z,1371.226,all12,Petersburg; hydro
+aedg_alaska_generation_monthly,aedg:ak:212_1:hydro,generation,2021-12-01T00:00:00Z,1371.226,hydro12,Petersburg; hydro
+aedg_alaska_generation_monthly,aedg:ak:214_1:distillate_oil,generation,2021-12-01T00:00:00Z,1.139,all12,Utqiagvik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:214_1:distillate_oil,generation,2021-12-01T00:00:00Z,1.139,oil12,Utqiagvik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:214_1:natural_gas,generation,2021-06-01T00:00:00Z,4418.627,all06,Utqiagvik; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:214_1:natural_gas,generation,2021-06-01T00:00:00Z,4418.627,natural_gas06,Utqiagvik; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:214_1:natural_gas,generation,2021-12-01T00:00:00Z,3829.466,all12,Utqiagvik; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:214_1:natural_gas,generation,2021-12-01T00:00:00Z,3829.466,natural_gas12,Utqiagvik; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:227_1:natural_gas,generation,2021-06-01T00:00:00Z,4604.423,all06,Prudhoe Bay; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:227_1:natural_gas,generation,2021-06-01T00:00:00Z,4604.423,natural_gas06,Prudhoe Bay; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:227_1:natural_gas,generation,2021-12-01T00:00:00Z,3990.489,all12,Prudhoe Bay; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:227_1:natural_gas,generation,2021-12-01T00:00:00Z,3990.489,natural_gas12,Prudhoe Bay; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:22_1:distillate_oil,generation,2021-06-01T00:00:00Z,2938.526,all06,King Salmon and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:22_1:distillate_oil,generation,2021-06-01T00:00:00Z,2938.526,oil06,King Salmon and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:22_1:distillate_oil,generation,2021-12-01T00:00:00Z,1160.763,all12,King Salmon and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:22_1:distillate_oil,generation,2021-12-01T00:00:00Z,1160.763,oil12,King Salmon and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:230_1:distillate_oil,generation,2021-06-01T00:00:00Z,265.79,all06,Sand Point; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:230_1:distillate_oil,generation,2021-06-01T00:00:00Z,265.79,oil06,Sand Point; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:230_1:distillate_oil,generation,2021-12-01T00:00:00Z,299.82,all12,Sand Point; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:230_1:distillate_oil,generation,2021-12-01T00:00:00Z,299.82,oil12,Sand Point; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:230_1:wind,generation,2021-06-01T00:00:00Z,10.673,all06,Sand Point; wind
+aedg_alaska_generation_monthly,aedg:ak:230_1:wind,generation,2021-06-01T00:00:00Z,10.673,wind06,Sand Point; wind
+aedg_alaska_generation_monthly,aedg:ak:230_1:wind,generation,2021-12-01T00:00:00Z,13.764,all12,Sand Point; wind
+aedg_alaska_generation_monthly,aedg:ak:230_1:wind,generation,2021-12-01T00:00:00Z,13.764,wind12,Sand Point; wind
+aedg_alaska_generation_monthly,aedg:ak:240_1:distillate_oil,generation,2021-06-01T00:00:00Z,101.949,all06,Kake; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_1:distillate_oil,generation,2021-06-01T00:00:00Z,101.949,oil06,Kake; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_1:distillate_oil,generation,2021-12-01T00:00:00Z,132.192,all12,Kake; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_1:distillate_oil,generation,2021-12-01T00:00:00Z,132.192,oil12,Kake; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_1:hydro,generation,2021-06-01T00:00:00Z,91.868,all06,Kake; hydro
+aedg_alaska_generation_monthly,aedg:ak:240_1:hydro,generation,2021-06-01T00:00:00Z,91.868,hydro06,Kake; hydro
+aedg_alaska_generation_monthly,aedg:ak:240_1:hydro,generation,2021-12-01T00:00:00Z,87.043,all12,Kake; hydro
+aedg_alaska_generation_monthly,aedg:ak:240_1:hydro,generation,2021-12-01T00:00:00Z,87.043,hydro12,Kake; hydro
+aedg_alaska_generation_monthly,aedg:ak:240_2:distillate_oil,generation,2021-06-01T00:00:00Z,148.479,all06,Angoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_2:distillate_oil,generation,2021-06-01T00:00:00Z,148.479,oil06,Angoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_2:distillate_oil,generation,2021-12-01T00:00:00Z,160.792,all12,Angoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_2:distillate_oil,generation,2021-12-01T00:00:00Z,160.792,oil12,Angoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_3:distillate_oil,generation,2021-06-01T00:00:00Z,111.455,all06,Hoonah and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_3:distillate_oil,generation,2021-06-01T00:00:00Z,111.455,oil06,Hoonah and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_3:distillate_oil,generation,2021-12-01T00:00:00Z,361.876,all12,Hoonah and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_3:distillate_oil,generation,2021-12-01T00:00:00Z,361.876,oil12,Hoonah and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:240_3:hydro,generation,2021-06-01T00:00:00Z,280.597,all06,Hoonah and 1 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:240_3:hydro,generation,2021-06-01T00:00:00Z,280.597,hydro06,Hoonah and 1 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:240_3:hydro,generation,2021-12-01T00:00:00Z,75.584,all12,Hoonah and 1 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:240_3:hydro,generation,2021-12-01T00:00:00Z,75.584,hydro12,Hoonah and 1 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:240_4:hydro,generation,2021-12-01T00:00:00Z,48.6,all12,Covenant Life and 2 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:240_4:hydro,generation,2021-12-01T00:00:00Z,48.6,hydro12,Covenant Life and 2 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:242_1:distillate_oil,generation,2021-12-01T00:00:00Z,15.932,all12,Nikolski; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:242_1:distillate_oil,generation,2021-12-01T00:00:00Z,15.932,oil12,Nikolski; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:24_1:distillate_oil,generation,2021-06-01T00:00:00Z,25.722,all06,Pelican; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:24_1:distillate_oil,generation,2021-06-01T00:00:00Z,25.722,oil06,Pelican; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:24_1:distillate_oil,generation,2021-12-01T00:00:00Z,40.488,all12,Pelican; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:24_1:distillate_oil,generation,2021-12-01T00:00:00Z,40.488,oil12,Pelican; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:24_1:hydro,generation,2021-06-01T00:00:00Z,83.905,all06,Pelican; hydro
+aedg_alaska_generation_monthly,aedg:ak:24_1:hydro,generation,2021-06-01T00:00:00Z,83.905,hydro06,Pelican; hydro
+aedg_alaska_generation_monthly,aedg:ak:24_1:hydro,generation,2021-12-01T00:00:00Z,89.353,all12,Pelican; hydro
+aedg_alaska_generation_monthly,aedg:ak:24_1:hydro,generation,2021-12-01T00:00:00Z,89.353,hydro12,Pelican; hydro
+aedg_alaska_generation_monthly,aedg:ak:254_1:distillate_oil,generation,2021-06-01T00:00:00Z,247.0,all06,Anaktuvuk Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_1:distillate_oil,generation,2021-06-01T00:00:00Z,247.0,oil06,Anaktuvuk Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_1:distillate_oil,generation,2021-12-01T00:00:00Z,421.0,all12,Anaktuvuk Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_1:distillate_oil,generation,2021-12-01T00:00:00Z,421.0,oil12,Anaktuvuk Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_2:distillate_oil,generation,2021-06-01T00:00:00Z,396.115,all06,Point Hope; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_2:distillate_oil,generation,2021-06-01T00:00:00Z,396.115,oil06,Point Hope; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_2:distillate_oil,generation,2021-12-01T00:00:00Z,623.519,all12,Point Hope; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_2:distillate_oil,generation,2021-12-01T00:00:00Z,623.519,oil12,Point Hope; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_3:distillate_oil,generation,2021-06-01T00:00:00Z,224.734,all06,Point Lay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_3:distillate_oil,generation,2021-06-01T00:00:00Z,224.734,oil06,Point Lay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_3:distillate_oil,generation,2021-12-01T00:00:00Z,353.404,all12,Point Lay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_3:distillate_oil,generation,2021-12-01T00:00:00Z,353.404,oil12,Point Lay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_4:distillate_oil,generation,2021-06-01T00:00:00Z,285.968,all06,Kaktovik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_4:distillate_oil,generation,2021-06-01T00:00:00Z,285.968,oil06,Kaktovik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_4:distillate_oil,generation,2021-12-01T00:00:00Z,537.321,all12,Kaktovik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_4:distillate_oil,generation,2021-12-01T00:00:00Z,537.321,oil12,Kaktovik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_5:distillate_oil,generation,2021-06-01T00:00:00Z,163.142,all06,Nuiqsut; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_5:distillate_oil,generation,2021-06-01T00:00:00Z,163.142,oil06,Nuiqsut; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_5:distillate_oil,generation,2021-12-01T00:00:00Z,256.8,all12,Nuiqsut; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_5:distillate_oil,generation,2021-12-01T00:00:00Z,256.8,oil12,Nuiqsut; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_5:natural_gas,generation,2021-06-01T00:00:00Z,435.527,all06,Nuiqsut; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:254_5:natural_gas,generation,2021-06-01T00:00:00Z,435.527,natural_gas06,Nuiqsut; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:254_5:natural_gas,generation,2021-12-01T00:00:00Z,377.455,all12,Nuiqsut; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:254_5:natural_gas,generation,2021-12-01T00:00:00Z,377.455,natural_gas12,Nuiqsut; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:254_6:distillate_oil,generation,2021-06-01T00:00:00Z,132.344,all06,Atqasuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_6:distillate_oil,generation,2021-06-01T00:00:00Z,132.344,oil06,Atqasuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_6:distillate_oil,generation,2021-12-01T00:00:00Z,208.322,all12,Atqasuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_6:distillate_oil,generation,2021-12-01T00:00:00Z,208.322,oil12,Atqasuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_7:distillate_oil,generation,2021-06-01T00:00:00Z,412.28,all06,Wainwright; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_7:distillate_oil,generation,2021-06-01T00:00:00Z,412.28,oil06,Wainwright; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_7:distillate_oil,generation,2021-12-01T00:00:00Z,700.51,all12,Wainwright; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:254_7:distillate_oil,generation,2021-12-01T00:00:00Z,700.51,oil12,Wainwright; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:256_1:distillate_oil,generation,2021-06-01T00:00:00Z,26.721,all06,Circle; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:256_1:distillate_oil,generation,2021-06-01T00:00:00Z,26.721,oil06,Circle; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:256_1:distillate_oil,generation,2021-12-01T00:00:00Z,42.446,all12,Circle; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:256_1:distillate_oil,generation,2021-12-01T00:00:00Z,42.446,oil12,Circle; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:274_1:distillate_oil,generation,2021-06-01T00:00:00Z,274.286,all06,Galena; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:274_1:distillate_oil,generation,2021-06-01T00:00:00Z,274.286,oil06,Galena; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:274_1:distillate_oil,generation,2021-12-01T00:00:00Z,592.5,all12,Galena; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:274_1:distillate_oil,generation,2021-12-01T00:00:00Z,592.5,oil12,Galena; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:280_1:distillate_oil,generation,2021-06-01T00:00:00Z,0.71,all06,Iliamna and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:280_1:distillate_oil,generation,2021-06-01T00:00:00Z,0.71,oil06,Iliamna and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:280_1:distillate_oil,generation,2021-12-01T00:00:00Z,19.04,all12,Iliamna and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:280_1:distillate_oil,generation,2021-12-01T00:00:00Z,19.04,oil12,Iliamna and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:280_1:hydro,generation,2021-06-01T00:00:00Z,257.48,all06,Iliamna and 2 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:280_1:hydro,generation,2021-06-01T00:00:00Z,257.48,hydro06,Iliamna and 2 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:280_1:hydro,generation,2021-12-01T00:00:00Z,317.93,all12,Iliamna and 2 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:280_1:hydro,generation,2021-12-01T00:00:00Z,317.93,hydro12,Iliamna and 2 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:281_1:distillate_oil,generation,2021-06-01T00:00:00Z,124.344,all06,Kwethluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:281_1:distillate_oil,generation,2021-06-01T00:00:00Z,124.344,oil06,Kwethluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:281_1:distillate_oil,generation,2021-12-01T00:00:00Z,176.136,all12,Kwethluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:281_1:distillate_oil,generation,2021-12-01T00:00:00Z,176.136,oil12,Kwethluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:289_1:distillate_oil,generation,2021-06-01T00:00:00Z,51.811,all06,King Cove; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:289_1:distillate_oil,generation,2021-06-01T00:00:00Z,51.811,oil06,King Cove; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:289_1:distillate_oil,generation,2021-12-01T00:00:00Z,81.555,all12,King Cove; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:289_1:distillate_oil,generation,2021-12-01T00:00:00Z,81.555,oil12,King Cove; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:289_1:hydro,generation,2021-06-01T00:00:00Z,331.713,all06,King Cove; hydro
+aedg_alaska_generation_monthly,aedg:ak:289_1:hydro,generation,2021-06-01T00:00:00Z,331.713,hydro06,King Cove; hydro
+aedg_alaska_generation_monthly,aedg:ak:289_1:hydro,generation,2021-12-01T00:00:00Z,353.253,all12,King Cove; hydro
+aedg_alaska_generation_monthly,aedg:ak:289_1:hydro,generation,2021-12-01T00:00:00Z,353.253,hydro12,King Cove; hydro
+aedg_alaska_generation_monthly,aedg:ak:291_1:distillate_oil,generation,2021-06-01T00:00:00Z,4.489,all06,Atka; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:291_1:distillate_oil,generation,2021-06-01T00:00:00Z,4.489,oil06,Atka; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:291_1:distillate_oil,generation,2021-12-01T00:00:00Z,10.152,all12,Atka; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:291_1:distillate_oil,generation,2021-12-01T00:00:00Z,10.152,oil12,Atka; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:291_1:hydro,generation,2021-06-01T00:00:00Z,26.1,all06,Atka; hydro
+aedg_alaska_generation_monthly,aedg:ak:291_1:hydro,generation,2021-06-01T00:00:00Z,26.1,hydro06,Atka; hydro
+aedg_alaska_generation_monthly,aedg:ak:291_1:hydro,generation,2021-12-01T00:00:00Z,33.2,all12,Atka; hydro
+aedg_alaska_generation_monthly,aedg:ak:291_1:hydro,generation,2021-12-01T00:00:00Z,33.2,hydro12,Atka; hydro
+aedg_alaska_generation_monthly,aedg:ak:293_1:distillate_oil,generation,2021-06-01T00:00:00Z,33.325,all06,Akutan; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:293_1:distillate_oil,generation,2021-06-01T00:00:00Z,33.325,oil06,Akutan; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:293_1:distillate_oil,generation,2021-12-01T00:00:00Z,49.549,all12,Akutan; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:293_1:distillate_oil,generation,2021-12-01T00:00:00Z,49.549,oil12,Akutan; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:293_1:hydro,generation,2021-06-01T00:00:00Z,17.117,all06,Akutan; hydro
+aedg_alaska_generation_monthly,aedg:ak:293_1:hydro,generation,2021-06-01T00:00:00Z,17.117,hydro06,Akutan; hydro
+aedg_alaska_generation_monthly,aedg:ak:293_1:hydro,generation,2021-12-01T00:00:00Z,15.549,all12,Akutan; hydro
+aedg_alaska_generation_monthly,aedg:ak:293_1:hydro,generation,2021-12-01T00:00:00Z,15.549,hydro12,Akutan; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_10:distillate_oil,generation,2021-06-01T00:00:00Z,98.502,all06,Slana; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_10:distillate_oil,generation,2021-06-01T00:00:00Z,98.502,oil06,Slana; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_10:distillate_oil,generation,2021-12-01T00:00:00Z,159.541,all12,Slana; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_10:distillate_oil,generation,2021-12-01T00:00:00Z,159.541,oil12,Slana; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_12:distillate_oil,generation,2021-06-01T00:00:00Z,70.4,all06,Alcan Border and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_12:distillate_oil,generation,2021-06-01T00:00:00Z,70.4,oil06,Alcan Border and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_12:distillate_oil,generation,2021-12-01T00:00:00Z,120.0,all12,Alcan Border and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_12:distillate_oil,generation,2021-12-01T00:00:00Z,120.0,oil12,Alcan Border and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_13:distillate_oil,generation,2021-06-01T00:00:00Z,754.48,all06,Dot Lake and 5 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_13:distillate_oil,generation,2021-06-01T00:00:00Z,754.48,oil06,Dot Lake and 5 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_13:distillate_oil,generation,2021-12-01T00:00:00Z,1047.12,all12,Dot Lake and 5 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_13:distillate_oil,generation,2021-12-01T00:00:00Z,1047.12,oil12,Dot Lake and 5 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_14:distillate_oil,generation,2021-06-01T00:00:00Z,7.338,all06,Healy Lake; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_14:distillate_oil,generation,2021-06-01T00:00:00Z,7.338,oil06,Healy Lake; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_14:distillate_oil,generation,2021-12-01T00:00:00Z,13.941,all12,Healy Lake; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_14:distillate_oil,generation,2021-12-01T00:00:00Z,13.941,oil12,Healy Lake; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_15:distillate_oil,generation,2021-06-01T00:00:00Z,60.564,all06,Eagle and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_15:distillate_oil,generation,2021-06-01T00:00:00Z,60.564,oil06,Eagle and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_15:distillate_oil,generation,2021-12-01T00:00:00Z,87.687,all12,Eagle and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_15:distillate_oil,generation,2021-12-01T00:00:00Z,87.687,oil12,Eagle and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_16:distillate_oil,generation,2021-06-01T00:00:00Z,42.048,all06,Alatna and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_16:distillate_oil,generation,2021-06-01T00:00:00Z,42.048,oil06,Alatna and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_16:distillate_oil,generation,2021-12-01T00:00:00Z,64.92,all12,Alatna and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_16:distillate_oil,generation,2021-12-01T00:00:00Z,64.92,oil12,Alatna and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_17:distillate_oil,generation,2021-06-01T00:00:00Z,33.5,all06,Bettles and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_17:distillate_oil,generation,2021-06-01T00:00:00Z,33.5,oil06,Bettles and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_17:distillate_oil,generation,2021-12-01T00:00:00Z,57.5,all12,Bettles and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_17:distillate_oil,generation,2021-12-01T00:00:00Z,57.5,oil12,Bettles and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_1:distillate_oil,generation,2021-06-01T00:00:00Z,0.735,all06,Hydaburg; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_1:distillate_oil,generation,2021-06-01T00:00:00Z,0.735,oil06,Hydaburg; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_1:distillate_oil,generation,2021-12-01T00:00:00Z,1.157,all12,Hydaburg; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_1:distillate_oil,generation,2021-12-01T00:00:00Z,1.157,oil12,Hydaburg; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_1:hydro,generation,2021-06-01T00:00:00Z,158.381,all06,Hydaburg; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_1:hydro,generation,2021-06-01T00:00:00Z,158.381,hydro06,Hydaburg; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_1:hydro,generation,2021-12-01T00:00:00Z,168.665,all12,Hydaburg; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_1:hydro,generation,2021-12-01T00:00:00Z,168.665,hydro12,Hydaburg; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_2:distillate_oil,generation,2021-06-01T00:00:00Z,100.437,all06,Craig and 4 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_2:distillate_oil,generation,2021-06-01T00:00:00Z,100.437,oil06,Craig and 4 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_2:distillate_oil,generation,2021-12-01T00:00:00Z,158.097,all12,Craig and 4 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_2:distillate_oil,generation,2021-12-01T00:00:00Z,158.097,oil12,Craig and 4 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_2:hydro,generation,2021-06-01T00:00:00Z,2755.517,all06,Craig and 4 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_2:hydro,generation,2021-06-01T00:00:00Z,2755.517,hydro06,Craig and 4 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_2:hydro,generation,2021-12-01T00:00:00Z,2934.444,all12,Craig and 4 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_2:hydro,generation,2021-12-01T00:00:00Z,2934.444,hydro12,Craig and 4 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_5:distillate_oil,generation,2021-06-01T00:00:00Z,44.254,all06,Whale Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_5:distillate_oil,generation,2021-06-01T00:00:00Z,44.254,oil06,Whale Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_5:distillate_oil,generation,2021-12-01T00:00:00Z,38.106,all12,Whale Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_5:distillate_oil,generation,2021-12-01T00:00:00Z,38.106,oil12,Whale Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_6:distillate_oil,generation,2021-06-01T00:00:00Z,66.602,all06,Gustavus; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_6:distillate_oil,generation,2021-06-01T00:00:00Z,66.602,oil06,Gustavus; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_6:distillate_oil,generation,2021-12-01T00:00:00Z,36.05,all12,Gustavus; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_6:distillate_oil,generation,2021-12-01T00:00:00Z,36.05,oil12,Gustavus; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_6:hydro,generation,2021-06-01T00:00:00Z,185.039,all06,Gustavus; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_6:hydro,generation,2021-06-01T00:00:00Z,185.039,hydro06,Gustavus; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_6:hydro,generation,2021-12-01T00:00:00Z,184.041,all12,Gustavus; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_6:hydro,generation,2021-12-01T00:00:00Z,184.041,hydro12,Gustavus; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_7:distillate_oil,generation,2021-06-01T00:00:00Z,85.127,all06,Haines and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_7:distillate_oil,generation,2021-06-01T00:00:00Z,85.127,oil06,Haines and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_7:distillate_oil,generation,2021-12-01T00:00:00Z,133.997,all12,Haines and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_7:distillate_oil,generation,2021-12-01T00:00:00Z,133.997,oil12,Haines and 2 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_8:distillate_oil,generation,2021-12-01T00:00:00Z,77.225,all12,Skagway; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_8:distillate_oil,generation,2021-12-01T00:00:00Z,77.225,oil12,Skagway; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:2_8:hydro,generation,2021-06-01T00:00:00Z,2554.668,all06,Skagway; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_8:hydro,generation,2021-06-01T00:00:00Z,2554.668,hydro06,Skagway; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_8:hydro,generation,2021-12-01T00:00:00Z,2211.931,all12,Skagway; hydro
+aedg_alaska_generation_monthly,aedg:ak:2_8:hydro,generation,2021-12-01T00:00:00Z,2211.931,hydro12,Skagway; hydro
+aedg_alaska_generation_monthly,aedg:ak:320_1:distillate_oil,generation,2021-06-01T00:00:00Z,103.096,all06,Egegik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:320_1:distillate_oil,generation,2021-06-01T00:00:00Z,103.096,oil06,Egegik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:320_1:distillate_oil,generation,2021-12-01T00:00:00Z,46.08,all12,Egegik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:320_1:distillate_oil,generation,2021-12-01T00:00:00Z,46.08,oil12,Egegik; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:32_1:distillate_oil,generation,2021-06-01T00:00:00Z,13.718,all06,Anchor Point and 24 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:32_1:distillate_oil,generation,2021-06-01T00:00:00Z,13.718,oil06,Anchor Point and 24 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:32_1:distillate_oil,generation,2021-12-01T00:00:00Z,21.594,all12,Anchor Point and 24 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:32_1:distillate_oil,generation,2021-12-01T00:00:00Z,21.594,oil12,Anchor Point and 24 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:32_1:hydro,generation,2021-06-01T00:00:00Z,37239.717,all06,Anchor Point and 24 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:32_1:hydro,generation,2021-06-01T00:00:00Z,37239.717,hydro06,Anchor Point and 24 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:32_1:hydro,generation,2021-12-01T00:00:00Z,39657.855,all12,Anchor Point and 24 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:32_1:hydro,generation,2021-12-01T00:00:00Z,39657.855,hydro12,Anchor Point and 24 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:32_1:natural_gas,generation,2021-06-01T00:00:00Z,18058.4,all06,Anchor Point and 24 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:32_1:natural_gas,generation,2021-06-01T00:00:00Z,18058.4,natural_gas06,Anchor Point and 24 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:32_1:natural_gas,generation,2021-12-01T00:00:00Z,21256.339,all12,Anchor Point and 24 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:32_1:natural_gas,generation,2021-12-01T00:00:00Z,21256.339,natural_gas12,Anchor Point and 24 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:330_1:distillate_oil,generation,2021-06-01T00:00:00Z,30.174,all06,Levelock; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:330_1:distillate_oil,generation,2021-06-01T00:00:00Z,30.174,oil06,Levelock; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:330_1:distillate_oil,generation,2021-12-01T00:00:00Z,24.944,all12,Levelock; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:330_1:distillate_oil,generation,2021-12-01T00:00:00Z,24.944,oil12,Levelock; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:332_1:distillate_oil,generation,2021-06-01T00:00:00Z,33.82,all06,Hughes; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:332_1:distillate_oil,generation,2021-06-01T00:00:00Z,33.82,oil06,Hughes; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:332_1:distillate_oil,generation,2021-12-01T00:00:00Z,62.557,all12,Hughes; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:332_1:distillate_oil,generation,2021-12-01T00:00:00Z,62.557,oil12,Hughes; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:337_1:distillate_oil,generation,2021-06-01T00:00:00Z,73.893,all06,Atmautluak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:337_1:distillate_oil,generation,2021-06-01T00:00:00Z,73.893,oil06,Atmautluak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:337_1:distillate_oil,generation,2021-12-01T00:00:00Z,103.372,all12,Atmautluak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:337_1:distillate_oil,generation,2021-12-01T00:00:00Z,103.372,oil12,Atmautluak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:339_1:distillate_oil,generation,2021-06-01T00:00:00Z,231.942,all06,Saint Paul; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:339_1:distillate_oil,generation,2021-06-01T00:00:00Z,231.942,oil06,Saint Paul; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:339_1:distillate_oil,generation,2021-12-01T00:00:00Z,303.281,all12,Saint Paul; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:339_1:distillate_oil,generation,2021-12-01T00:00:00Z,303.281,oil12,Saint Paul; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:340_1:distillate_oil,generation,2021-06-01T00:00:00Z,24.393,all06,Nelson Lagoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:340_1:distillate_oil,generation,2021-06-01T00:00:00Z,24.393,oil06,Nelson Lagoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:340_1:distillate_oil,generation,2021-12-01T00:00:00Z,28.263,all12,Nelson Lagoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:340_1:distillate_oil,generation,2021-12-01T00:00:00Z,28.263,oil12,Nelson Lagoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:341_1:distillate_oil,generation,2021-06-01T00:00:00Z,35.69,all06,Central; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:341_1:distillate_oil,generation,2021-06-01T00:00:00Z,35.69,oil06,Central; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:341_1:distillate_oil,generation,2021-12-01T00:00:00Z,39.803,all12,Central; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:341_1:distillate_oil,generation,2021-12-01T00:00:00Z,39.803,oil12,Central; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_1:distillate_oil,generation,2021-06-01T00:00:00Z,15.303,all06,Chuathbaluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_1:distillate_oil,generation,2021-06-01T00:00:00Z,15.303,oil06,Chuathbaluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_1:distillate_oil,generation,2021-12-01T00:00:00Z,31.609,all12,Chuathbaluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_1:distillate_oil,generation,2021-12-01T00:00:00Z,31.609,oil12,Chuathbaluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_2:distillate_oil,generation,2021-06-01T00:00:00Z,7.593,all06,Stony River; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_2:distillate_oil,generation,2021-06-01T00:00:00Z,7.593,oil06,Stony River; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_2:distillate_oil,generation,2021-12-01T00:00:00Z,14.929,all12,Stony River; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_2:distillate_oil,generation,2021-12-01T00:00:00Z,14.929,oil12,Stony River; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_3:distillate_oil,generation,2021-06-01T00:00:00Z,22.113,all06,Red Devil and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_3:distillate_oil,generation,2021-06-01T00:00:00Z,22.113,oil06,Red Devil and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_3:distillate_oil,generation,2021-12-01T00:00:00Z,43.421,all12,Red Devil and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_3:distillate_oil,generation,2021-12-01T00:00:00Z,43.421,oil12,Red Devil and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_4:distillate_oil,generation,2021-12-01T00:00:00Z,31.731,all12,Crooked Creek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:343_4:distillate_oil,generation,2021-12-01T00:00:00Z,31.731,oil12,Crooked Creek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:344_1:distillate_oil,generation,2021-06-01T00:00:00Z,84.29,all06,Tuntutuliak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:344_1:distillate_oil,generation,2021-06-01T00:00:00Z,84.29,oil06,Tuntutuliak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:344_1:distillate_oil,generation,2021-12-01T00:00:00Z,103.02,all12,Tuntutuliak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:344_1:distillate_oil,generation,2021-12-01T00:00:00Z,103.02,oil12,Tuntutuliak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:344_1:wind,generation,2021-06-01T00:00:00Z,1.932,all06,Tuntutuliak; wind
+aedg_alaska_generation_monthly,aedg:ak:344_1:wind,generation,2021-06-01T00:00:00Z,1.932,wind06,Tuntutuliak; wind
+aedg_alaska_generation_monthly,aedg:ak:344_1:wind,generation,2021-12-01T00:00:00Z,17.92,all12,Tuntutuliak; wind
+aedg_alaska_generation_monthly,aedg:ak:344_1:wind,generation,2021-12-01T00:00:00Z,17.92,wind12,Tuntutuliak; wind
+aedg_alaska_generation_monthly,aedg:ak:357_1:distillate_oil,generation,2021-06-01T00:00:00Z,45.506,all06,Ouzinkie; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:357_1:distillate_oil,generation,2021-06-01T00:00:00Z,45.506,oil06,Ouzinkie; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:357_1:distillate_oil,generation,2021-12-01T00:00:00Z,69.042,all12,Ouzinkie; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:357_1:distillate_oil,generation,2021-12-01T00:00:00Z,69.042,oil12,Ouzinkie; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:363_1:distillate_oil,generation,2021-06-01T00:00:00Z,27.76,all06,Tenakee Springs; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:363_1:distillate_oil,generation,2021-06-01T00:00:00Z,27.76,oil06,Tenakee Springs; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:363_1:distillate_oil,generation,2021-12-01T00:00:00Z,42.503,all12,Tenakee Springs; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:363_1:distillate_oil,generation,2021-12-01T00:00:00Z,42.503,oil12,Tenakee Springs; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:364_1:distillate_oil,generation,2021-06-01T00:00:00Z,46.084,all06,Ruby; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:364_1:distillate_oil,generation,2021-06-01T00:00:00Z,46.084,oil06,Ruby; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:364_1:distillate_oil,generation,2021-12-01T00:00:00Z,68.957,all12,Ruby; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:364_1:distillate_oil,generation,2021-12-01T00:00:00Z,68.957,oil12,Ruby; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:365_1:distillate_oil,generation,2021-06-01T00:00:00Z,105.368,all06,Chefornak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:365_1:distillate_oil,generation,2021-06-01T00:00:00Z,105.368,oil06,Chefornak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:368_1:distillate_oil,generation,2021-06-01T00:00:00Z,37.651,all06,Chitina; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:368_1:distillate_oil,generation,2021-06-01T00:00:00Z,37.651,oil06,Chitina; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:368_1:distillate_oil,generation,2021-12-01T00:00:00Z,41.443,all12,Chitina; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:368_1:distillate_oil,generation,2021-12-01T00:00:00Z,41.443,oil12,Chitina; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:369_1:distillate_oil,generation,2021-06-01T00:00:00Z,37.497,all06,Deering; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:369_1:distillate_oil,generation,2021-06-01T00:00:00Z,37.497,oil06,Deering; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:369_1:distillate_oil,generation,2021-12-01T00:00:00Z,63.079,all12,Deering; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:369_1:distillate_oil,generation,2021-12-01T00:00:00Z,63.079,oil12,Deering; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:369_1:solar,generation,2021-06-01T00:00:00Z,6.48,all06,Deering; solar
+aedg_alaska_generation_monthly,aedg:ak:369_1:solar,generation,2021-06-01T00:00:00Z,6.48,solar06,Deering; solar
+aedg_alaska_generation_monthly,aedg:ak:369_1:solar,generation,2021-12-01T00:00:00Z,0.018,all12,Deering; solar
+aedg_alaska_generation_monthly,aedg:ak:369_1:solar,generation,2021-12-01T00:00:00Z,0.018,solar12,Deering; solar
+aedg_alaska_generation_monthly,aedg:ak:369_1:wind,generation,2021-06-01T00:00:00Z,5.962,all06,Deering; wind
+aedg_alaska_generation_monthly,aedg:ak:369_1:wind,generation,2021-06-01T00:00:00Z,5.962,wind06,Deering; wind
+aedg_alaska_generation_monthly,aedg:ak:369_1:wind,generation,2021-12-01T00:00:00Z,21.326,all12,Deering; wind
+aedg_alaska_generation_monthly,aedg:ak:369_1:wind,generation,2021-12-01T00:00:00Z,21.326,wind12,Deering; wind
+aedg_alaska_generation_monthly,aedg:ak:373_1:distillate_oil,generation,2021-06-01T00:00:00Z,55.759,all06,Golovin; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:373_1:distillate_oil,generation,2021-06-01T00:00:00Z,55.759,oil06,Golovin; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:373_1:distillate_oil,generation,2021-12-01T00:00:00Z,106.894,all12,Golovin; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:373_1:distillate_oil,generation,2021-12-01T00:00:00Z,106.894,oil12,Golovin; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:376_1:distillate_oil,generation,2021-06-01T00:00:00Z,76.43,all06,Kwigillingok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:376_1:distillate_oil,generation,2021-06-01T00:00:00Z,76.43,oil06,Kwigillingok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:376_1:distillate_oil,generation,2021-12-01T00:00:00Z,120.85,all12,Kwigillingok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:376_1:distillate_oil,generation,2021-12-01T00:00:00Z,120.85,oil12,Kwigillingok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:376_1:wind,generation,2021-12-01T00:00:00Z,17.064,all12,Kwigillingok; wind
+aedg_alaska_generation_monthly,aedg:ak:376_1:wind,generation,2021-12-01T00:00:00Z,17.064,wind12,Kwigillingok; wind
+aedg_alaska_generation_monthly,aedg:ak:383_1:distillate_oil,generation,2021-06-01T00:00:00Z,23.891,all06,Diomede; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:383_1:distillate_oil,generation,2021-06-01T00:00:00Z,23.891,oil06,Diomede; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:383_1:distillate_oil,generation,2021-12-01T00:00:00Z,37.862,all12,Diomede; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:383_1:distillate_oil,generation,2021-12-01T00:00:00Z,37.862,oil12,Diomede; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:394_1:distillate_oil,generation,2021-12-01T00:00:00Z,13.642,all12,Takotna; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:394_1:distillate_oil,generation,2021-12-01T00:00:00Z,13.642,oil12,Takotna; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:395_1:distillate_oil,generation,2021-06-01T00:00:00Z,63.27,all06,Kongiganak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:395_1:distillate_oil,generation,2021-06-01T00:00:00Z,63.27,oil06,Kongiganak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:395_1:distillate_oil,generation,2021-12-01T00:00:00Z,60.44,all12,Kongiganak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:395_1:distillate_oil,generation,2021-12-01T00:00:00Z,60.44,oil12,Kongiganak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:395_1:wind,generation,2021-06-01T00:00:00Z,35.91,all06,Kongiganak; wind
+aedg_alaska_generation_monthly,aedg:ak:395_1:wind,generation,2021-06-01T00:00:00Z,35.91,wind06,Kongiganak; wind
+aedg_alaska_generation_monthly,aedg:ak:395_1:wind,generation,2021-12-01T00:00:00Z,84.616,all12,Kongiganak; wind
+aedg_alaska_generation_monthly,aedg:ak:395_1:wind,generation,2021-12-01T00:00:00Z,84.616,wind12,Kongiganak; wind
+aedg_alaska_generation_monthly,aedg:ak:399_1:distillate_oil,generation,2021-06-01T00:00:00Z,45.198,all06,Port Heiden; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:399_1:distillate_oil,generation,2021-06-01T00:00:00Z,45.198,oil06,Port Heiden; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:399_1:distillate_oil,generation,2021-12-01T00:00:00Z,65.818,all12,Port Heiden; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:399_1:distillate_oil,generation,2021-12-01T00:00:00Z,65.818,oil12,Port Heiden; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:408_1:distillate_oil,generation,2021-06-01T00:00:00Z,48.063,all06,Nunam Iqua; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:408_1:distillate_oil,generation,2021-06-01T00:00:00Z,48.063,oil06,Nunam Iqua; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:408_1:distillate_oil,generation,2021-12-01T00:00:00Z,96.89,all12,Nunam Iqua; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:408_1:distillate_oil,generation,2021-12-01T00:00:00Z,96.89,oil12,Nunam Iqua; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:409_1:distillate_oil,generation,2021-06-01T00:00:00Z,60.64,all06,White Mountain; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:409_1:distillate_oil,generation,2021-06-01T00:00:00Z,60.64,oil06,White Mountain; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:409_1:distillate_oil,generation,2021-12-01T00:00:00Z,90.412,all12,White Mountain; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:409_1:distillate_oil,generation,2021-12-01T00:00:00Z,90.412,oil12,White Mountain; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:410_1:distillate_oil,generation,2021-06-01T00:00:00Z,37.935,all06,Saint George; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:410_1:distillate_oil,generation,2021-06-01T00:00:00Z,37.935,oil06,Saint George; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:410_1:distillate_oil,generation,2021-12-01T00:00:00Z,42.363,all12,Saint George; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:410_1:distillate_oil,generation,2021-12-01T00:00:00Z,42.363,oil12,Saint George; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:412_1:distillate_oil,generation,2021-06-01T00:00:00Z,136.38,all06,Akiachak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:412_1:distillate_oil,generation,2021-06-01T00:00:00Z,136.38,oil06,Akiachak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:412_1:distillate_oil,generation,2021-12-01T00:00:00Z,192.354,all12,Akiachak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:412_1:distillate_oil,generation,2021-12-01T00:00:00Z,192.354,oil12,Akiachak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:425_1:distillate_oil,generation,2021-06-01T00:00:00Z,35.141,all06,Pilot Point; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:425_1:distillate_oil,generation,2021-06-01T00:00:00Z,35.141,oil06,Pilot Point; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:425_1:distillate_oil,generation,2021-12-01T00:00:00Z,44.072,all12,Pilot Point; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:425_1:distillate_oil,generation,2021-12-01T00:00:00Z,44.072,oil12,Pilot Point; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:432_1:distillate_oil,generation,2021-06-01T00:00:00Z,115.8,all06,Buckland; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:432_1:distillate_oil,generation,2021-06-01T00:00:00Z,115.8,oil06,Buckland; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:432_1:distillate_oil,generation,2021-12-01T00:00:00Z,185.026,all12,Buckland; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:432_1:distillate_oil,generation,2021-12-01T00:00:00Z,185.026,oil12,Buckland; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:432_1:wind,generation,2021-06-01T00:00:00Z,9.489,all06,Buckland; wind
+aedg_alaska_generation_monthly,aedg:ak:432_1:wind,generation,2021-06-01T00:00:00Z,9.489,wind06,Buckland; wind
+aedg_alaska_generation_monthly,aedg:ak:432_1:wind,generation,2021-12-01T00:00:00Z,24.186,all12,Buckland; wind
+aedg_alaska_generation_monthly,aedg:ak:432_1:wind,generation,2021-12-01T00:00:00Z,24.186,wind12,Buckland; wind
+aedg_alaska_generation_monthly,aedg:ak:442_1:distillate_oil,generation,2021-06-01T00:00:00Z,55.744,all06,False Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:442_1:distillate_oil,generation,2021-06-01T00:00:00Z,55.744,oil06,False Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:442_1:distillate_oil,generation,2021-12-01T00:00:00Z,54.537,all12,False Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:442_1:distillate_oil,generation,2021-12-01T00:00:00Z,54.537,oil12,False Pass; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:446_1:distillate_oil,generation,2021-06-01T00:00:00Z,98.17,all06,Kipnuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:446_1:distillate_oil,generation,2021-06-01T00:00:00Z,98.17,oil06,Kipnuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:446_1:distillate_oil,generation,2021-12-01T00:00:00Z,119.84,all12,Kipnuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:446_1:distillate_oil,generation,2021-12-01T00:00:00Z,119.84,oil12,Kipnuk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:446_1:wind,generation,2021-06-01T00:00:00Z,36.599,all06,Kipnuk; wind
+aedg_alaska_generation_monthly,aedg:ak:446_1:wind,generation,2021-06-01T00:00:00Z,36.599,wind06,Kipnuk; wind
+aedg_alaska_generation_monthly,aedg:ak:446_1:wind,generation,2021-12-01T00:00:00Z,86.709,all12,Kipnuk; wind
+aedg_alaska_generation_monthly,aedg:ak:446_1:wind,generation,2021-12-01T00:00:00Z,86.709,wind12,Kipnuk; wind
+aedg_alaska_generation_monthly,aedg:ak:447_1:distillate_oil,generation,2021-06-01T00:00:00Z,84.395,all06,Port Alsworth; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:447_1:distillate_oil,generation,2021-06-01T00:00:00Z,84.395,oil06,Port Alsworth; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:447_1:distillate_oil,generation,2021-12-01T00:00:00Z,81.29,all12,Port Alsworth; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:447_1:distillate_oil,generation,2021-12-01T00:00:00Z,81.29,oil12,Port Alsworth; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:449_1:distillate_oil,generation,2021-06-01T00:00:00Z,25.604,all06,Akhiok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:449_1:distillate_oil,generation,2021-06-01T00:00:00Z,25.604,oil06,Akhiok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:449_1:distillate_oil,generation,2021-12-01T00:00:00Z,42.955,all12,Akhiok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:449_1:distillate_oil,generation,2021-12-01T00:00:00Z,42.955,oil12,Akhiok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:44_1:distillate_oil,generation,2021-06-01T00:00:00Z,165.966,all06,McGrath; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:44_1:distillate_oil,generation,2021-06-01T00:00:00Z,165.966,oil06,McGrath; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:44_1:distillate_oil,generation,2021-12-01T00:00:00Z,206.156,all12,McGrath; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:44_1:distillate_oil,generation,2021-12-01T00:00:00Z,206.156,oil12,McGrath; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:45_1:distillate_oil,generation,2021-06-01T00:00:00Z,1531.881,all06,Aleknagik and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:45_1:distillate_oil,generation,2021-06-01T00:00:00Z,1531.881,oil06,Aleknagik and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:45_1:distillate_oil,generation,2021-12-01T00:00:00Z,1522.749,all12,Aleknagik and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:45_1:distillate_oil,generation,2021-12-01T00:00:00Z,1522.749,oil12,Aleknagik and 1 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:586_1:distillate_oil,generation,2021-06-01T00:00:00Z,34.021,all06,Tatitlek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:586_1:distillate_oil,generation,2021-06-01T00:00:00Z,34.021,oil06,Tatitlek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:586_1:distillate_oil,generation,2021-12-01T00:00:00Z,36.662,all12,Tatitlek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:586_1:distillate_oil,generation,2021-12-01T00:00:00Z,36.662,oil12,Tatitlek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:5_1:distillate_oil,generation,2021-06-01T00:00:00Z,176.4,all06,Aniak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:5_1:distillate_oil,generation,2021-06-01T00:00:00Z,176.4,oil06,Aniak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:5_1:distillate_oil,generation,2021-12-01T00:00:00Z,253.1,all12,Aniak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:5_1:distillate_oil,generation,2021-12-01T00:00:00Z,253.1,oil12,Aniak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:625_1:distillate_oil,generation,2021-06-01T00:00:00Z,72.844,all06,Napaskiak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:625_1:distillate_oil,generation,2021-06-01T00:00:00Z,72.844,oil06,Napaskiak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:625_1:distillate_oil,generation,2021-12-01T00:00:00Z,118.488,all12,Napaskiak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:625_1:distillate_oil,generation,2021-12-01T00:00:00Z,118.488,oil12,Napaskiak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:63_1:distillate_oil,generation,2021-06-01T00:00:00Z,212.742,all06,Fort Yukon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:63_1:distillate_oil,generation,2021-06-01T00:00:00Z,212.742,oil06,Fort Yukon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:63_1:distillate_oil,generation,2021-12-01T00:00:00Z,328.962,all12,Fort Yukon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:63_1:distillate_oil,generation,2021-12-01T00:00:00Z,328.962,oil12,Fort Yukon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:658_1:distillate_oil,generation,2021-06-01T00:00:00Z,45.467,all06,Chignik Lagoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:658_1:distillate_oil,generation,2021-06-01T00:00:00Z,45.467,oil06,Chignik Lagoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:658_1:distillate_oil,generation,2021-12-01T00:00:00Z,53.014,all12,Chignik Lagoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:658_1:distillate_oil,generation,2021-12-01T00:00:00Z,53.014,oil12,Chignik Lagoon; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:660_1:distillate_oil,generation,2021-06-01T00:00:00Z,29.9,all06,Kokhanok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:660_1:distillate_oil,generation,2021-06-01T00:00:00Z,29.9,oil06,Kokhanok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:660_1:distillate_oil,generation,2021-12-01T00:00:00Z,44.7,all12,Kokhanok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:660_1:distillate_oil,generation,2021-12-01T00:00:00Z,44.7,oil12,Kokhanok; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:661_1:distillate_oil,generation,2021-06-01T00:00:00Z,51.843,all06,Koliganek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:661_1:distillate_oil,generation,2021-06-01T00:00:00Z,51.843,oil06,Koliganek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:661_1:distillate_oil,generation,2021-12-01T00:00:00Z,66.277,all12,Koliganek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:661_1:distillate_oil,generation,2021-12-01T00:00:00Z,66.277,oil12,Koliganek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:662_1:distillate_oil,generation,2021-06-01T00:00:00Z,15.594,all06,Pedro Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:662_1:distillate_oil,generation,2021-06-01T00:00:00Z,15.594,oil06,Pedro Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:662_1:distillate_oil,generation,2021-12-01T00:00:00Z,18.819,all12,Pedro Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:662_1:distillate_oil,generation,2021-12-01T00:00:00Z,18.819,oil12,Pedro Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:663_1:distillate_oil,generation,2021-12-01T00:00:00Z,67.1,all12,Venetie; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:663_1:distillate_oil,generation,2021-12-01T00:00:00Z,67.1,oil12,Venetie; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:681_1:distillate_oil,generation,2021-06-01T00:00:00Z,22.994,all06,Igiugig; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:681_1:distillate_oil,generation,2021-06-01T00:00:00Z,22.994,oil06,Igiugig; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:681_1:distillate_oil,generation,2021-12-01T00:00:00Z,34.392,all12,Igiugig; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:681_1:distillate_oil,generation,2021-12-01T00:00:00Z,34.392,oil12,Igiugig; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:683_1:distillate_oil,generation,2021-06-01T00:00:00Z,16.2,all06,Karluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:683_1:distillate_oil,generation,2021-06-01T00:00:00Z,16.2,oil06,Karluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:683_1:distillate_oil,generation,2021-12-01T00:00:00Z,21.545,all12,Karluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:683_1:distillate_oil,generation,2021-12-01T00:00:00Z,21.545,oil12,Karluk; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:684_1:distillate_oil,generation,2021-06-01T00:00:00Z,167.729,all06,Adak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:684_1:distillate_oil,generation,2021-06-01T00:00:00Z,167.729,oil06,Adak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:684_1:distillate_oil,generation,2021-12-01T00:00:00Z,186.451,all12,Adak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:684_1:distillate_oil,generation,2021-12-01T00:00:00Z,186.451,oil12,Adak; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:686_1:distillate_oil,generation,2021-12-01T00:00:00Z,26.203,all12,Chenega; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:686_1:distillate_oil,generation,2021-12-01T00:00:00Z,26.203,oil12,Chenega; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:701_1:distillate_oil,generation,2021-06-01T00:00:00Z,60.461,all06,Elfin Cove; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:701_1:distillate_oil,generation,2021-06-01T00:00:00Z,60.461,oil06,Elfin Cove; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:701_1:distillate_oil,generation,2021-12-01T00:00:00Z,10.573,all12,Elfin Cove; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:701_1:distillate_oil,generation,2021-12-01T00:00:00Z,10.573,oil12,Elfin Cove; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:720_1:distillate_oil,generation,2021-06-01T00:00:00Z,4.9,all06,Fort Greely; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:720_1:distillate_oil,generation,2021-06-01T00:00:00Z,4.9,oil06,Fort Greely; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:720_1:distillate_oil,generation,2021-12-01T00:00:00Z,4.9,all12,Fort Greely; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:720_1:distillate_oil,generation,2021-12-01T00:00:00Z,4.9,oil12,Fort Greely; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:72_1:distillate_oil,generation,2021-06-01T00:00:00Z,43.948,all06,Manley Hot Springs; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:72_1:distillate_oil,generation,2021-06-01T00:00:00Z,43.948,oil06,Manley Hot Springs; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:72_1:distillate_oil,generation,2021-12-01T00:00:00Z,68.342,all12,Manley Hot Springs; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:72_1:distillate_oil,generation,2021-12-01T00:00:00Z,68.342,oil12,Manley Hot Springs; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:741_1:distillate_oil,generation,2021-06-01T00:00:00Z,260.888,all06,Unalakleet; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:741_1:distillate_oil,generation,2021-06-01T00:00:00Z,260.888,oil06,Unalakleet; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:741_1:distillate_oil,generation,2021-12-01T00:00:00Z,376.38,all12,Unalakleet; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:741_1:distillate_oil,generation,2021-12-01T00:00:00Z,376.38,oil12,Unalakleet; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:741_1:wind,generation,2021-06-01T00:00:00Z,40.6,all06,Unalakleet; wind
+aedg_alaska_generation_monthly,aedg:ak:741_1:wind,generation,2021-06-01T00:00:00Z,40.6,wind06,Unalakleet; wind
+aedg_alaska_generation_monthly,aedg:ak:741_1:wind,generation,2021-12-01T00:00:00Z,30.903,all12,Unalakleet; wind
+aedg_alaska_generation_monthly,aedg:ak:741_1:wind,generation,2021-12-01T00:00:00Z,30.903,wind12,Unalakleet; wind
+aedg_alaska_generation_monthly,aedg:ak:759_1:distillate_oil,generation,2021-12-01T00:00:00Z,23.99,all12,Rampart; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:759_1:distillate_oil,generation,2021-12-01T00:00:00Z,23.99,oil12,Rampart; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:767_1:distillate_oil,generation,2021-06-01T00:00:00Z,4.704,all06,Birch Creek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:767_1:distillate_oil,generation,2021-06-01T00:00:00Z,4.704,oil06,Birch Creek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:767_1:distillate_oil,generation,2021-12-01T00:00:00Z,7.592,all12,Birch Creek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:767_1:distillate_oil,generation,2021-12-01T00:00:00Z,7.592,oil12,Birch Creek; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:88_1:distillate_oil,generation,2021-06-01T00:00:00Z,176.88,all06,Cold Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:88_1:distillate_oil,generation,2021-06-01T00:00:00Z,176.88,oil06,Cold Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:88_1:distillate_oil,generation,2021-12-01T00:00:00Z,229.92,all12,Cold Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:88_1:distillate_oil,generation,2021-12-01T00:00:00Z,229.92,oil12,Cold Bay; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:8_1:distillate_oil,generation,2021-06-01T00:00:00Z,0.0,all06,Anchorage and 7 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:8_1:distillate_oil,generation,2021-06-01T00:00:00Z,0.0,oil06,Anchorage and 7 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:8_1:distillate_oil,generation,2021-12-01T00:00:00Z,0.0,all12,Anchorage and 7 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:8_1:distillate_oil,generation,2021-12-01T00:00:00Z,0.0,oil12,Anchorage and 7 other communities; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:8_1:hydro,generation,2021-06-01T00:00:00Z,3464.849,all06,Anchorage and 7 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:8_1:hydro,generation,2021-06-01T00:00:00Z,3464.849,hydro06,Anchorage and 7 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:8_1:hydro,generation,2021-12-01T00:00:00Z,3689.836,all12,Anchorage and 7 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:8_1:hydro,generation,2021-12-01T00:00:00Z,3689.836,hydro12,Anchorage and 7 other communities; hydro
+aedg_alaska_generation_monthly,aedg:ak:8_1:natural_gas,generation,2021-06-01T00:00:00Z,58672.104,all06,Anchorage and 7 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:8_1:natural_gas,generation,2021-06-01T00:00:00Z,58672.104,natural_gas06,Anchorage and 7 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:8_1:natural_gas,generation,2021-12-01T00:00:00Z,139727.09,all12,Anchorage and 7 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:8_1:natural_gas,generation,2021-12-01T00:00:00Z,139727.09,natural_gas12,Anchorage and 7 other communities; natural_gas
+aedg_alaska_generation_monthly,aedg:ak:8_1:wind,generation,2021-06-01T00:00:00Z,3326.065,all06,Anchorage and 7 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:8_1:wind,generation,2021-06-01T00:00:00Z,3326.065,wind06,Anchorage and 7 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:8_1:wind,generation,2021-12-01T00:00:00Z,4289.33,all12,Anchorage and 7 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:8_1:wind,generation,2021-12-01T00:00:00Z,4289.33,wind12,Anchorage and 7 other communities; wind
+aedg_alaska_generation_monthly,aedg:ak:92_1:distillate_oil,generation,2021-06-01T00:00:00Z,86.206,all06,Tanana; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:92_1:distillate_oil,generation,2021-06-01T00:00:00Z,86.206,oil06,Tanana; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:92_1:distillate_oil,generation,2021-12-01T00:00:00Z,125.134,all12,Tanana; distillate_oil
+aedg_alaska_generation_monthly,aedg:ak:92_1:distillate_oil,generation,2021-12-01T00:00:00Z,125.134,oil12,Tanana; distillate_oil

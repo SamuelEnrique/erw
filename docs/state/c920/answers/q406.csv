@@ -1,0 +1,55 @@
+# Chain 920, q406: How much more liquefied natural gas could America ship abroad once the export plants now being built are finished?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:09:55Z
+# Careful: EIA, U.S. Liquefaction Capacity (2026 third quarter): baseload capacity (billion cubic feet a day) of the export trains in operation, commissioning and under construction, and of the large approved projects not yet building, each train once. Capacity is what the plants can make, not what they ship.
+# eia_lng_liquefaction_projects: Retrieved: 20261023T190257Z (UTC) by warehouse/connectors/eia_lng_liquefaction.py; the file retrieved 2026-10-23T18:59:44Z
+# eia_lng_liquefaction_projects: Source: eia:us_liquefaction_capacity U.S. Energy Information Administration, U.S. Liquefaction Capacity (quarterly), listed on https://www.eia.gov/naturalgas/data.php
+# eia_lng_liquefaction_projects: File holds 48 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_lng_liquefaction_projects,eia_lng:alaska_lng,baseload_bcfd,,0.85,planned,Alaska LNG
+eia_lng_liquefaction_projects,eia_lng:calcasieu_pass:trains_10_18c,baseload_bcfd,2022-09-01,0.66,operating,"Calcasieu Pass, Trains 10-18C"
+eia_lng_liquefaction_projects,eia_lng:calcasieu_pass:trains_1_9c,baseload_bcfd,2022-03-01,0.66,operating,"Calcasieu Pass, Trains 1-9C"
+eia_lng_liquefaction_projects,eia_lng:cameron:train_1b,baseload_bcfd,2019-05-01,0.59,operating,"Cameron, Train 1B"
+eia_lng_liquefaction_projects,eia_lng:cameron:train_2b,baseload_bcfd,2019-12-01,0.59,operating,"Cameron, Train 2B"
+eia_lng_liquefaction_projects,eia_lng:cameron:train_3b,baseload_bcfd,2020-08-01,0.59,operating,"Cameron, Train 3B"
+eia_lng_liquefaction_projects,eia_lng:cameron_lng_train_4a,baseload_bcfd,,0.96,planned,Cameron LNG Train 4A
+eia_lng_liquefaction_projects,eia_lng:commonwealth_lng:trains_1_6,baseload_bcfd,,1.09,under_construction,"Commonwealth LNG, Trains 1-6"
+eia_lng_liquefaction_projects,eia_lng:corpus_christi:train_1,baseload_bcfd,2018-12-01,0.6,operating,"Corpus Christi, Train 1"
+eia_lng_liquefaction_projects,eia_lng:corpus_christi:train_2,baseload_bcfd,2019-07-01,0.6,operating,"Corpus Christi, Train 2"
+eia_lng_liquefaction_projects,eia_lng:corpus_christi:train_3,baseload_bcfd,2020-12-01,0.6,operating,"Corpus Christi, Train 3"
+eia_lng_liquefaction_projects,eia_lng:corpus_christi_liquefaction_midscale:trains_8_9g,baseload_bcfd,,0.39,under_construction,"Corpus Christi Liquefaction Midscale, Trains 8-9G"
+eia_lng_liquefaction_projects,eia_lng:corpus_christi_liquefaction_stage_3:trains_1_7f,baseload_bcfd,2025-02-01,1.32,commissioning,"Corpus Christi Liquefaction Stage 3, Trains 1-7F"
+eia_lng_liquefaction_projects,eia_lng:cove_point:train_1,baseload_bcfd,2018-03-01,0.69,operating,"Cove Point, Train 1"
+eia_lng_liquefaction_projects,eia_lng:delfin_flng,baseload_bcfd,,0.53,planned,Delfin FLNG
+eia_lng_liquefaction_projects,eia_lng:delfin_flng:train_1,baseload_bcfd,,0.53,under_construction,"Delfin FLNG, Train 1"
+eia_lng_liquefaction_projects,eia_lng:elba_island:trains_1_5a,baseload_bcfd,2019-09-01,0.16,operating,"Elba Island, Trains 1-5A"
+eia_lng_liquefaction_projects,eia_lng:elba_island:trains_6_10a,baseload_bcfd,2020-05-01,0.16,operating,"Elba Island, Trains 6-10A"
+eia_lng_liquefaction_projects,eia_lng:freeport:train_1,baseload_bcfd,2019-09-01,0.66,operating,"Freeport, Train 1"
+eia_lng_liquefaction_projects,eia_lng:freeport:train_2,baseload_bcfd,2019-12-01,0.66,operating,"Freeport, Train 2"
+eia_lng_liquefaction_projects,eia_lng:freeport:train_3,baseload_bcfd,2020-03-01,0.66,operating,"Freeport, Train 3"
+eia_lng_liquefaction_projects,eia_lng:freeport_lng_train_4c,baseload_bcfd,,0.74,planned,Freeport LNG Train 4C
+eia_lng_liquefaction_projects,eia_lng:golden_pass:train_1d,baseload_bcfd,2026-04-01,0.68,commissioning,"Golden Pass, Train 1D"
+eia_lng_liquefaction_projects,eia_lng:golden_pass:train_2d,baseload_bcfd,,0.68,under_construction,"Golden Pass, Train 2D"
+eia_lng_liquefaction_projects,eia_lng:golden_pass:train_3d,baseload_bcfd,,0.68,under_construction,"Golden Pass, Train 3D"
+eia_lng_liquefaction_projects,eia_lng:gulf_lnge,baseload_bcfd,,0.71,planned,Gulf LNGE
+eia_lng_liquefaction_projects,eia_lng:lake_charles_lng,baseload_bcfd,,0.72,planned,Lake Charles LNG
+eia_lng_liquefaction_projects,eia_lng:lake_charles_lng_additional_doe_application,baseload_bcfd,,0.0,planned,Lake Charles LNG (additional DOE application)
+eia_lng_liquefaction_projects,eia_lng:plaquemines_lng_phase_1:trains_1_18e,baseload_bcfd,2024-12-01,1.32,commissioning,"Plaquemines LNG Phase 1, Trains 1-18E"
+eia_lng_liquefaction_projects,eia_lng:plaquemines_lng_phase_2:trains_19_36e,baseload_bcfd,2025-09-01,1.32,commissioning,"Plaquemines LNG Phase 2, Trains 19-36E"
+eia_lng_liquefaction_projects,eia_lng:port_arthur_lng_phase_1:trains_1_2,baseload_bcfd,,1.58,under_construction,"Port Arthur LNG Phase 1, Trains 1-2"
+eia_lng_liquefaction_projects,eia_lng:port_arthur_lng_phase_2:trains_3_4,baseload_bcfd,,1.58,under_construction,"Port Arthur LNG Phase 2, Trains 3-4"
+eia_lng_liquefaction_projects,eia_lng:rio_grande_lng_phase_1:train_1i,baseload_bcfd,,0.72,under_construction,"Rio Grande LNG Phase 1, Train 1I"
+eia_lng_liquefaction_projects,eia_lng:rio_grande_lng_phase_1:train_2i,baseload_bcfd,,0.72,under_construction,"Rio Grande LNG Phase 1, Train 2I"
+eia_lng_liquefaction_projects,eia_lng:rio_grande_lng_phase_1:train_3i,baseload_bcfd,,0.72,under_construction,"Rio Grande LNG Phase 1, Train 3I"
+eia_lng_liquefaction_projects,eia_lng:rio_grande_lng_phase_2:train_4i,baseload_bcfd,,0.72,under_construction,"Rio Grande LNG Phase 2, Train 4I"
+eia_lng_liquefaction_projects,eia_lng:rio_grande_lng_phase_2:train_5i,baseload_bcfd,,0.72,under_construction,"Rio Grande LNG Phase 2, Train 5I"
+eia_lng_liquefaction_projects,eia_lng:sabine_pass:train_1,baseload_bcfd,2016-02-01,0.59,operating,"Sabine Pass, Train 1"
+eia_lng_liquefaction_projects,eia_lng:sabine_pass:train_2,baseload_bcfd,2016-08-01,0.59,operating,"Sabine Pass, Train 2"
+eia_lng_liquefaction_projects,eia_lng:sabine_pass:train_3,baseload_bcfd,2017-01-01,0.59,operating,"Sabine Pass, Train 3"
+eia_lng_liquefaction_projects,eia_lng:sabine_pass:train_4,baseload_bcfd,2017-08-01,0.59,operating,"Sabine Pass, Train 4"
+eia_lng_liquefaction_projects,eia_lng:sabine_pass:train_5,baseload_bcfd,2018-11-01,0.59,operating,"Sabine Pass, Train 5"
+eia_lng_liquefaction_projects,eia_lng:sabine_pass:train_6,baseload_bcfd,2021-12-01,0.59,operating,"Sabine Pass, Train 6"
+eia_lng_liquefaction_projects,eia_lng:texas_lng,baseload_bcfd,,0.28,planned,Texas LNG
+eia_lng_liquefaction_projects,eia_lng:venture_global_cp2_phase_1:trains_1_26,baseload_bcfd,,2.04,under_construction,"Venture Global CP2 Phase 1, Trains 1-26"
+eia_lng_liquefaction_projects,eia_lng:venture_global_cp2_phase_2:trains_27_36,baseload_bcfd,,0.61,under_construction,"Venture Global CP2 Phase 2, Trains 27-36"
+eia_lng_liquefaction_projects,eia_lng:woodside_louisiana_lng_formerly_driftwood_lng_phase_2,baseload_bcfd,,0.73,planned,Woodside Louisiana LNG (formerly Driftwood LNG) Phase 2
+eia_lng_liquefaction_projects,eia_lng:woodside_louisiana_lng_phase_1:trains_1_3,baseload_bcfd,,2.18,under_construction,"Woodside Louisiana LNG Phase 1, Trains 1-3"
