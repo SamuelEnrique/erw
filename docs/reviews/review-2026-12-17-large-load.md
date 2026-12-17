@@ -1,6 +1,6 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,062 in `large_load_utility_filings` (1,044 figures and 18 "none named"; asked 427, in study 64, under agreement 326, in service 18, not stated 209), from SEC filings of 2022 to 2026. Written internal under the data lock at 10:32 UTC; validator PASS; all 823 of the generic reader's rows were found again in the filing's text.
+1. **Rows:** 1,062 in `large_load_utility_filings` (1,044 figures and 18 "none named"; asked 427, in study 64, under agreement 327, in service 17, not stated 209), from SEC filings of 2022 to 2026. Written internal under the data lock at 10:38 UTC; validator PASS; all 823 of the generic reader's rows were found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (65 companies named), 18 name no data-center or large load with a figure, and 1 was not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** asked 7,600 (5 May 2026); its SEC filings give no other stage.
@@ -17,6 +17,14 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 10:39 UTC
+
+- **C940-18, mend 16 and the table written again** (table16):
+  - AEP's "commitments from customers for more than 15 gigawatts of incremental load" took "came online" from the sentence before (eye7 K30). "Commitments from customers" is now its own stage: under agreement.
+  - One test, which fails before the mend; 109 pass.
+  - Diff to table15: that one row changed, nothing else. 823 found again, PASS. Written under the data lock at 10:38:16 to 10:38:21 UTC (sha256 in `runs/c940/table16.sha256`).
+  - The sheets were built again on table16. Part F lost the false "in service 15,000 MW" for AEP: 258 checks.
 
 ## 10:37 UTC
 
@@ -89,7 +97,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 260 checks on table15, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 258 checks on table16, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: 18 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 26 do not.

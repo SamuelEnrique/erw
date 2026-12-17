@@ -12,12 +12,17 @@ Review page for Samuel: `docs/reviews/review-2026-12-17-large-load.md`.
 **If this window stops here:** the next window fetches, takes the worktree `erw-c940` (or makes it again from
 `origin/wip/c940-large-load`), reads this file's newest line and goes on with the Part it names. The kept SEC text is
 in `../erw-c925f/runs/c925/raw/` (77 MB, not in git; a copy in this worktree's `runs/c925/raw/`); the internal table
-was written under the lock at 10:16 UTC (C925-2 done) and again at 10:32 UTC from table15 (mend 15); do not write it again unless the table changes. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
-build is `runs/c940/table15/` (written) (not in git; `runs/c940/table15.build.out`; build with `--pge` naming the main checkout's
+was written under the lock at 10:16 UTC (C925-2 done) and again at 10:32 UTC (table15, mend 15) and 10:38 UTC (table16, mend 16); do not write it again unless the table changes. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
+build is `runs/c940/table16/` (written) (not in git; `runs/c940/table16.build.out`; build with `--pge` naming the main checkout's
 `warehouse/output/analysis_internal/pge_data_center_pipeline.csv`, or PG&E's 38 rows from chain 900's slides drop out). If Part D's fetch was cut off, run it again the same way (`runs/c925/sec_fetch.py --worklist runs/c940/partd/worklist_d.csv`, SEC_USER_AGENT from the main checkout's `.env` in the environment): it resumes from `runs/c925/extract/manifest.csv`.
 
 ## State, newest first
 
+- 10:40 UTC (session 26023): Part E: Colorado (held testimony, 944 MW held already), Louisiana (held filings, no
+  figure), Minnesota (documents disallowed), Montana (certificate fails), North and South Dakota (not pressed); 93
+  commission figures; the request guard raised to 90 (63 used). Mend 16 (AEP's "commitments from customers", one row,
+  1 test, 109 pass); table16 written under the lock at 10:38 UTC; the sheets on table16. Landing row C940-2 added
+  (C940-1's docs on table15). Next: a landing record for table16, then eye read 8 of table16.
 - 10:35 UTC (session 26023): Part E's next states. Missouri read from held documents (8 figures, 3 the same as the
   SEC table's). Indiana read from held documents (1 figure; NIPSCO's 2,400 MW the same). Oregon: one request, no
   record found by docket number. Not read: West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot),

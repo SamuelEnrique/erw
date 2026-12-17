@@ -116,5 +116,11 @@ class TestMendFifteen(unittest.TestCase):  # session 26023, from eye read 7 of t
         self.assertEqual(r, {})
 
 
+class TestMendSixteen(unittest.TestCase):  # session 26023, eye read 7 K30
+    def test_commitments_from_customers_are_under_agreement(self):  # AEP's release of 30 July 2024
+        r, _ = read(find("aep", "commitments from customers for more than 15 gigawatts", filed="2024-07-30"))
+        self.assertEqual(r["15"]["status"], "under agreement")
+
+
 if __name__ == "__main__":
     unittest.main()

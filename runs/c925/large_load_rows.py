@@ -50,6 +50,7 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         r"(?:retail|power) supply agreements?|"
                         # session 26008: eye read 3
                         r"(?:load|service|supply|customer) (?:agreements?|contracts?|commitments?) (?:\w+ ){0,2}signed|\bload commitments?\b|"
+                        r"\bcommitments from customers\b|"  # session 26023 (eye7 K30, AEP)
                         r"under agreement|reached an agreement|entered into (?:an? |the )?(?:[\w-]+ ){0,2}agreements? with|\bsigned (?=in (?:19|20)\d\d|YTD)|"
                         r"large[- ]load contracts?|backed by (?:\w+ ){0,2}(?:agreements?|contracts?)|"
                         r"approved (?:\w+ )?(?:agreements?|contracts?)|data cent\w* contracts?|"
