@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:09 UTC
+
+- **C940-208, every row whose stage comes from the sentence before, read again (`runs/c940/stage_before_read.py`, table117): 42 rows, 30 distinct; all right or already decided; no change.** An earlier read of this kind found 19 of 52 not right; since then mends have moved most of those.
+  - Under agreement (27): ALLETE's ST Paper (10 MW, five filings), Alliant's 1.9 GW, Black Hills's 45 MW and its option to 75 MW, Cleco's 430 MW, MDU's Applied Digital loads (180 MW in the filings that name only the agreement, 430 MW, and the second 50 MW of 7 May 2026, "an additional 50 MW expected to be fully online"; the first 50 MW, "currently online", is its own row in service), NiSource's 300 MW (the Alphabet Contract), Otter Tail's 100 MW of February 2022, Southern's 4 and 5 GW "agreed with customers", AEP's 20 GW, and AES's four sub-bullets of mend 117.
+  - In service (7): MDU's 180 MW after "began to provide power".
+  - Asked (8): Oncor's 210 and 16 GW of queue requests, Oncor's 24 GW of Batch Zero load, NorthWestern's 75 and 400 MW under letters of intent, Black Hills's 500 MW of its pipeline; Black Hills's 600 MW "by 2030" (Known limits); AEP's initial 800 MW of the Piketon campus, by your proposed ruling.
+
 ## 17:08 UTC
 
 - **C940-207, every case an eye read left "not sure", read on table116 (`runs/c940/probe_ns/notsure_cases116.out`); mend 117** (table117):
