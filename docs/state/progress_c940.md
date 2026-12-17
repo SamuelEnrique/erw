@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 21:52 UTC: C940-345: eye read 125 blind on table138, 59/60 as settled; unkeyed scan unchanged (51). If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94126) on table138.
 - 21:50 UTC: C940-344: eye read 124 blind on table138, 56/60 as settled (4 the reader's), dropped 58 right + 2 KL as settled. If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94125) on table138.
 - 21:49 UTC: C940-343: Parts B, D, E, F sheets rebuilt from table138, data lines unchanged; headers brought to table138. If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94124) on table138.
 - 21:47 UTC: C940-342: not-sure rows all rest on Q4 to Q6; same sentence and figure settled alike but one group, explained by the filings' words. If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94124) on table138.
