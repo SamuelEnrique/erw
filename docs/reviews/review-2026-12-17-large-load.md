@@ -34,6 +34,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:15 UTC
+
+- **C940-176, Exelon, PG&E and FirstEnergy read (table113: 37, 48 and 177 rows); no change.** With these, every company's rows have been read whole (C940-165 to C940-176).
+  - Exelon (27 groups, most through chain 900's reader, read by measure words): the pipeline and its parts (17 to 25 GW; phase 1 and cluster studies, in study), TSAs of 6.5+ GW and the committed 18 and 19 GW (under agreement); "high probability load" (2, 9 and 11 GW) stays not stated, the default the prompt names.
+  - PG&E (28 groups): its slides' pipeline by stage and quarter (construction and interconnection construction agreements, under agreement; final engineering, in study; application and preliminary engineering, asked), the releases' 10, 12 GW, 2, 3.6 and 4.6 GW, and the 174 MW in service since 2024. Two decks give different figures for the same quarter, as the documents do: the deck of 23 April 2026 gives March 2026's application stage as 650 MW and final engineering as 3,550 MW; the deck of 23 July 2026 gives 1,700 MW and 3,110 MW for the same quarter. Both are kept, each with its filing.
+  - FirstEnergy (57 rows apart from the 120 points of the cumulative chart, a Known limit): right or already listed (the 14,365 MW of C940-72, the 5.6 GW's state of mend 105, West Virginia's 4.3 GW of two stages, not stated). The deck of 1 June 2026: "Additional 1.35 GWs of Contracted demand by 2035, up 32% since 1Q26 (4.3 GW)"; 4.3 and 1.35 GW agree with the "Up to 5.6 GW" beside it.
+
 ## 16:14 UTC
 
 - **C940-175, every row of the remaining 34 companies read (Dominion, Southern, NextEra, PGE, Avista, Evergy, TEP, ALLETE, IDACORP, PSEG, NiSource, Otter Tail and 22 with one row); mends 112 and 113** (`runs/c940/probe_ns/*_rows111.out`, `singles112.out`):
