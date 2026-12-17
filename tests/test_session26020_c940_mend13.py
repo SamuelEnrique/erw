@@ -159,5 +159,15 @@ class TestMendNineteen(unittest.TestCase):  # session 26023, the rows whose stag
         self.assertNotIn("32", r)
 
 
+class TestMendTwenty(unittest.TestCase):  # session 26023, the rows whose stage came from the figure before it
+    def test_requests_over_a_size_is_a_threshold(self):  # Sempra's slides of 3 March 2025 (inherit_fig I85)
+        r, sk = read(find("sempra", "Other Large Loads refers to requests over 100MW", filed="2025-03-03"))
+        self.assertNotIn("100", r)
+
+    def test_a_bound_in_brackets_is_a_threshold(self):  # CenterPoint's slides of 27 October 2026 (I18)
+        r, _ = read(find("centerpoint", "lower (<75MW) transmission demand growth", filed="2026-10-27"))
+        self.assertNotIn("75", r)
+
+
 if __name__ == "__main__":
     unittest.main()

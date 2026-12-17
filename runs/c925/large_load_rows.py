@@ -364,7 +364,7 @@ def is_load(words, before, after, prev=False):
             or (re.match(r"\s*\+", after) and re.search(r"(?:requests?|stud(?:y|ies)|customers?|loads?) of\s*$", before, re.I)):
         # session 26007: "future extra-large projects of over 25 MW." (APS, eye2 K30)
         return False, "a threshold, not load"
-    if re.search(r"\bcapacity requests? (?:over|above|exceeding|greater than)\s*$", before, re.I):
+    if re.search(r"\b(?:capacity )?requests? (?:over|above|exceeding|greater than)\s*$|\(\s*[<>]\s*$", before, re.I):  # 26023: any requests, "(<75MW)"
         return False, "a threshold, not load"  # session 26023 (eye7 K53, Portland)
     if re.search(r"(?:customers?|loads?|users?|facilit\w+|operations) (?:of )?(?:less|fewer|smaller) than\s*$", before, re.I):
         return False, "a threshold, not load"  # session 26009
