@@ -34,6 +34,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 13:53 UTC
+
+- **C940-110, every row of the three largest utilities in table73 read (opening line 3): no change** (`runs/c940/three_largest_73.out`):
+  - Duke: 1 row. Exelon: 35. Southern: 10.
+  - The opening's figures hold: Duke 7,600 under agreement; Exelon asked 23,000, in study 16,000, under agreement 18,000, not stated 11,000; Southern 20,000 under agreement.
+  - Southern's 10-Q of 30 July 2026 gives four figures in four sentences, each a row, never added:
+    - 11 GW contracted since 2023 and reviewed by the PSC.
+    - Five GW more, agreed and under review.
+    - 16 GW of "new contracts (Large Load Contracts)".
+    - 13 GW of those contracts with collateral terms.
+
 ## 13:52 UTC
 
 - **C940-109, eye read 31 (a draw of all of table73, seed 94031): no mend** (`runs/c940/eye31/`):
