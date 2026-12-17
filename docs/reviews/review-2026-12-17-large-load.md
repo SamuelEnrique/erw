@@ -34,6 +34,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:03 UTC
+
+- **C940-119, eye read 39 (a draw of all of table74, seed 94039): no mend** (`runs/c940/eye39/`):
+  - Kept rows: 59 of 60 right. K51 is a Known limits kind: Oncor's "At least 38 GW of large load" expected in the 2026 RTP reads not data centers from an interleaved cell.
+  - Dropped sentences: 60 of 60 right.
+
 ## 14:02 UTC
 
 - **C940-118, eye read 38 (a draw of all of table74, seed 94038): no mend** (`runs/c940/eye38/`):
