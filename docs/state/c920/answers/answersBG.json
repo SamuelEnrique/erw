@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T01:11:09Z",
+ "built": "2026-12-17T01:14:49Z",
  "tables": {
   "ercot_grid_notices": [
    "# Retrieved: 2026-10-19T21:02:01Z (UTC) by warehouse/connectors/ercot_grid_notices.py",
@@ -302,6 +302,12 @@
     "max_ts": "2026-08-24T00:00:00Z",
     "max_central": "2026-08-23 19:00",
     "hours_net_charging": 3269,
+    "rt_drawn_mwh": 6114014.295449001,
+    "rt_given_mwh": 4973089.140070001,
+    "min_hour_drawn_mwh": 10137.66464,
+    "min_hour_given_mwh": 2.7402059999999997,
+    "max_hour_drawn_mwh": 12.994542000000001,
+    "max_hour_given_mwh": 11593.854549,
     "min_net_mwh_2026-02": -6122.113038,
     "min_net_mwh_2026-03": -6621.223948,
     "min_net_mwh_2026-04": -5351.346635,
@@ -329,6 +335,8 @@
     "award_rows_buy": 53978,
     "award_rows_sell": 93712,
     "hours": 6503,
+    "feb_aug_buy_mwh": 1218632.5,
+    "feb_aug_sell_mwh": 1728490.3,
     "buy_mwh_2025-12": 107656.7,
     "sell_mwh_2025-12": 126494.5,
     "buy_mwh_2026-01": 137881.8,

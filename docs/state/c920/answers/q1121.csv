@@ -1,5 +1,5 @@
 # Chain 920, q1121: In which months of the year has Texas's grid called on its customers to save power, or declared an emergency, in the notices held from February 2011 to 14 October 2026: winter or summer?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:11:09Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:14:49Z
 # Careful: ERCOT's grid notices as the ERW reads them from ERCOT's news releases (2010 on) and the control room's messages (the last six months): the notices that are a system-wide call on supply or demand (energy emergency levels, rotating outages, conservation appeals and notices, Power and Weather Watches, an operating condition notice for extreme weather, and the update ending an emergency). A day is counted once however many notices it holds; months of the year. The releases name only the notices ERCOT announced to the press, so the earlier years hold fewer of the control room's notices than 2026.
 # ercot_grid_notices: Retrieved: 2026-10-19T21:02:01Z (UTC) by warehouse/connectors/ercot_grid_notices.py
 # ercot_grid_notices: Source: ercot:news_releases ERCOT, News Releases, https://www.ercot.com/news/releases; ercot:operations_messages ERCOT, Operations Messages, https://www.ercot.com/services/comm/mkt_notices/opsmessages

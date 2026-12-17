@@ -171,16 +171,23 @@ def q1123():
 
 
 def q1124():
-    tot = collections.defaultdict(float); n = collections.Counter()
+    tot = collections.defaultdict(float); n = collections.Counter(); neg = collections.defaultdict(float); pos = collections.defaultdict(float)
     for r in rows("ercot_sced_esr_hourly"):
         if r["value"] == "" or not ("2026-02-01" <= central(r["ts_utc"])[:10] <= "2026-08-27"):
             continue
-        tot[r["ts_utc"]] += float(r["value"]); n[r["ts_utc"]] += 1
+        v = float(r["value"])
+        tot[r["ts_utc"]] += v; n[r["ts_utc"]] += 1
+        if v < 0:
+            neg[r["ts_utc"]] += v
+        else:
+            pos[r["ts_utc"]] += v
+    put("q1124", "rt_drawn_mwh", -sum(neg.values())); put("q1124", "rt_given_mwh", sum(pos.values()))
     lo = min(sorted(tot), key=lambda t: tot[t]); hi = max(sorted(tot), key=lambda t: tot[t])
     put("q1124", "hours", len(tot)); put("q1124", "min_net_mwh", tot[lo]); put("q1124", "min_ts", lo); put("q1124", "min_central", central(lo))
     put("q1124", "min_resources", n[lo])
     put("q1124", "max_net_mwh", tot[hi]); put("q1124", "max_ts", hi); put("q1124", "max_central", central(hi))
     put("q1124", "hours_net_charging", sum(1 for t in tot if tot[t] < 0))
+    put("q1124", "min_hour_drawn_mwh", -neg[lo]); put("q1124", "min_hour_given_mwh", pos[lo]); put("q1124", "max_hour_drawn_mwh", -neg[hi]); put("q1124", "max_hour_given_mwh", pos[hi])
     mo = collections.defaultdict(float)
     for t in tot:
         c = central(t)[:7]
@@ -203,6 +210,15 @@ def q1125():
             sell += v; ns += 1; mo[c[:7]][1] += v
     put("q1125", "buy_mwh", buy); put("q1125", "sell_mwh", sell); put("q1125", "buy_over_sell_pct", 100 * buy / sell)
     put("q1125", "award_rows_buy", nb); put("q1125", "award_rows_sell", ns); put("q1125", "hours", len(hrs))
+    b2 = s2 = 0.0
+    for r in rows("ercot_dam_esr_awards"):
+        v = flt(r["x_energy_award_mw"])
+        if v is not None and "2026-02-01" <= central(r["ts_utc"])[:10] <= "2026-08-27":
+            if v < 0:
+                b2 += -v
+            else:
+                s2 += v
+    put("q1125", "feb_aug_buy_mwh", b2); put("q1125", "feb_aug_sell_mwh", s2)
     for k in sorted(mo):
         put("q1125", f"buy_mwh_{k}", mo[k][0]); put("q1125", f"sell_mwh_{k}", mo[k][1])
 

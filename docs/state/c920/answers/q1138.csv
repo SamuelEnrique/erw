@@ -1,5 +1,5 @@
 # Chain 920, q1138: How much electricity did Finland's wind turbines make from January to June 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:11:09Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:14:49Z
 # Careful: Statistics Finland's monthly electricity supply (table 12su), wind power and total generation (MWh), January to June of each year from 1992.
 # statfi_finland_electricity_monthly: Retrieved: 20261024T041229Z (UTC) by warehouse/connectors/statfi_electricity.py; the query answered 2026-10-24T04:09:36Z; updated 2026-09-23T05:00:00Z
 # statfi_finland_electricity_monthly: Source: statfi:12su Statistics Finland, StatFin, table 12su, https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ehk/statfin_ehk_pxt_12su.px/

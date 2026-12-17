@@ -142,9 +142,13 @@ q1123 top_mw_2026: route 2 584.1333333333333  route 1 584.1333333333333  equal
 q1124 hours: route 2 4991  route 1 4991  equal
 q1124 hours_net_charging: route 2 3269  route 1 3269  equal
 q1124 max_central: route 2 '2026-08-23 19:00'  route 1 '2026-08-23 19:00'  equal
+q1124 max_hour_drawn_mwh: route 2 12.994542000000001  route 1 12.994542000000001  equal
+q1124 max_hour_given_mwh: route 2 11593.854549000003  route 1 11593.854549  equal
 q1124 max_net_mwh: route 2 11580.860007000003  route 1 11580.860007  equal
 q1124 max_ts: route 2 '2026-08-24T00:00:00Z'  route 1 '2026-08-24T00:00:00Z'  equal
 q1124 min_central: route 2 '2026-08-16 09:00'  route 1 '2026-08-16 09:00'  equal
+q1124 min_hour_drawn_mwh: route 2 10137.664640000003  route 1 10137.66464  equal
+q1124 min_hour_given_mwh: route 2 2.7402059999999997  route 1 2.7402059999999997  equal
 q1124 min_net_mwh: route 2 -10134.924434000002  route 1 -10134.924434  equal
 q1124 min_net_mwh_2026-02: route 2 -6122.1130379999995  route 1 -6122.113038  equal
 q1124 min_net_mwh_2026-03: route 2 -6621.223948000003  route 1 -6621.223948  equal
@@ -155,6 +159,8 @@ q1124 min_net_mwh_2026-07: route 2 -10000.935704999998  route 1 -10000.935705  e
 q1124 min_net_mwh_2026-08: route 2 -10134.924434000002  route 1 -10134.924434  equal
 q1124 min_resources: route 2 339  route 1 339  equal
 q1124 min_ts: route 2 '2026-08-16T14:00:00Z'  route 1 '2026-08-16T14:00:00Z'  equal
+q1124 rt_drawn_mwh: route 2 6114014.295449  route 1 6114014.295449001  equal
+q1124 rt_given_mwh: route 2 4973089.14007  route 1 4973089.140070001  equal
 q1125 award_rows_buy: route 2 53978  route 1 53978  equal
 q1125 award_rows_sell: route 2 93712  route 1 93712  equal
 q1125 buy_mwh: route 2 1511526.600000002  route 1 1511526.6  equal
@@ -169,6 +175,8 @@ q1125 buy_mwh_2026-07: route 2 242249.49999999956  route 1 242249.5  equal
 q1125 buy_mwh_2026-08: route 2 237543.89999999883  route 1 237543.9  equal
 q1125 buy_mwh_2026-09: route 2 15083.19999999999  route 1 15083.2  equal
 q1125 buy_over_sell_pct: route 2 71.99459528483723  route 1 71.994595284849  equal
+q1125 feb_aug_buy_mwh: route 2 1218632.500000022  route 1 1218632.5  equal
+q1125 feb_aug_sell_mwh: route 2 1728490.3000001726  route 1 1728490.3  equal
 q1125 hours: route 2 6503  route 1 6503  equal
 q1125 sell_mwh: route 2 2099500.100000346  route 1 2099500.1  equal
 q1125 sell_mwh_2025-12: route 2 126494.50000000192  route 1 126494.5  equal
@@ -647,4 +655,4 @@ q1140 total_electricity_generation_mwh_2025: route 2 117955109.0  route 1 117955
 q1140 total_electricity_generation_mwh_2026: route 2 108632180.0  route 1 108632180.0  equal
 q1140 years: route 2 34  route 1 34  equal
 q1140 years_net_importer: route 2 9  route 1 9  equal
-649 figures recounted, 0 differ
+657 figures recounted, 0 differ

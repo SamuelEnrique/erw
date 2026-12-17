@@ -1,5 +1,5 @@
 # Chain 920, q1136: How much of Germany's net electricity in July 2026 came from combined heat and power plants, and from which fuels?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:11:09Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:14:49Z
 # Careful: Destatis' monthly report on electricity and heat generation, general supply (allgemeine Versorgung: the plants that supply the public, not industry's own), July 2026, provisional: net generation and its part made in combined heat and power (CHP), by energy source. The parts fall short of the total by the cells Destatis withholds.
 # destatis_de_electricity_monthly: Retrieved: 20261026T044655Z (UTC) by warehouse/connectors/destatis_electricity_monthly.py; the page retrieved 2026-10-26T04:45:04Z
 # destatis_de_electricity_monthly: Source: destatis:monatsbericht_elektrizitaet_waerme Statistisches Bundesamt (Destatis), Elektrizitaets- und Waermeerzeugung nach Energietraegern (Monatsbericht), https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Energie/Erzeugung/Tabellen/elekrizitaet-waermeerzeugung-energietraeger-monatsbericht.html

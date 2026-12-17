@@ -1,5 +1,5 @@
 # Chain 920, q1139: How much electricity did Sweden's wind turbines make from January to August 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:11:09Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:14:49Z
 # Careful: Statistics Sweden's monthly electricity supply (TAB1011), wind, hydro and nuclear power, net (MWh), January to August of each year that holds all eight months (wind from 1997).
 # scb_sweden_electricity_monthly: Retrieved: 20261024T030141Z (UTC) by warehouse/connectors/scb_electricity.py; the data retrieved 2026-10-24T03:00:52Z; SCB's updated 2026-10-09T06:00:00Z
 # scb_sweden_electricity_monthly: Source: scb:TAB1011 Swedish Energy Agency, via Statistics Sweden, table TAB1011, https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__EN__EN0108/

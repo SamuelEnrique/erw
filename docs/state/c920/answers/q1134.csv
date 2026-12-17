@@ -1,5 +1,5 @@
 # Chain 920, q1134: How many acres of federal land in California are authorized for solar, against wind, in BLM's list of October 2026, and how many acres are pending?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:11:09Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:14:49Z
 # Careful: BLM California's renewable energy projects layer (verified and preliminary), rights of way for solar and wind: the BLM acres of each, by disposition (authorized, pending, closed). The project acres include land not BLM's; three rows give no BLM acres.
 # blm_ca_renewable_rows: Retrieved: 20261023T124332Z (UTC) by warehouse/connectors/blm_renewable.py; the layers retrieved 2026-10-23T12:41:42Z
 # blm_ca_renewable_rows: Source: blm:ca_renewable_energy_projects U.S. Department of the Interior, Bureau of Land Management, California State Office, BLM CA Renewable Energy Projects, https://gis.blm.gov/caarcgis/rest/services/RenewableEnergy/BLM_CA_Renewable_Energy_Projects/FeatureServer

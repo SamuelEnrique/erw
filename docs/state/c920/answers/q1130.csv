@@ -1,5 +1,5 @@
 # Chain 920, q1130: Which state holds the most uranium mill and in-situ recovery capacity in EIA's list of 2026, and how much of it is operating?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:11:09Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:14:49Z
 # Careful: EIA's Domestic Uranium Production Report, its tables of in-situ recovery plants (capacity in pounds of U3O8 a year) and of mills (short tons of ore a day), status at the end of the second quarter of 2026. The two units cannot be added, so the in-situ plants are counted by state and the mills named apart.
 # eia_uranium_facilities: Retrieved: 20261023T125503Z (UTC) by warehouse/connectors/eia_uranium_production.py; the workbooks retrieved 2026-10-23T12:52:16Z
 # eia_uranium_facilities: Source: eia:uranium_production_quarterly U.S. Energy Information Administration, Domestic Uranium Production Report (Quarterly), Forms EIA-851Q and EIA-851A, https://www.eia.gov/uranium/production/quarterly/ (Release Date: August 2026)

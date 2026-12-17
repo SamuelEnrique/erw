@@ -3107,3 +3107,76 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y56.md`. The round is 
 - **Dead in Part BF.**
   - **Failed the panel:** q1107 (engineers only, one pass-on; ability is not oil in store), q1118 (engineers only; July is old in December), q1117 (one engineer), q1115 (no stops; 2022 skipped; ends 2024), q1110 (a floor from 501 answers), q1101 (no stops; "one third below the top").
   - **Not sent to the panel:** q1111 (repeat of q173), q1119, q1114 (faults), q1102, q1103, q1104, q1105, q1106, q1109 (weak), q1116, q1120 (refused).
+
+## Part BG: the 20 answers (q1121 to q1140)
+
+- **Answers:** questions in `questions_bg.md`, written before any table was opened; each names its span. Four groups: the grid in winter's hours; reactors and uranium; plants, utilities, land and pellets; abroad. Answers in `answers/q1121` to `q1140` (CSV, Python and Stata) and `answersBG.json`, built by `build_bg.py`.
+- **Route 2:** `count_csv_bg.py`, written before route 1's code. After the extensions for round Y57 and its mends: 657 figures, 0 differ.
+- **Faults found before any reader** (`preregistered_y57.md`):
+  - q1127: the NRC's table holds first (initial) renewals only. Mended to "first renewals" before the batch.
+  - q1137: February 2026's distribution in Botswana is not held. Answered for March to June, with supply for January to June. Not sent.
+  - q1126: the NRC event reports held are those of four months only, and five states tie. Not sent.
+- **Answered in part, each by name:** q1126 (some months), q1131 to q1133 (EIA-860 and EIA-861 data year 2025), q1137 (February 2026).
+- **Scored for round Y57:** q1131, q1124, q1125, q1140, q1139, q1135, q1130, q1127 and q1121.
+
+## Round Y57: two kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y57.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). None survives R0. T3 and T4 meet the trade rule and are kept, each after the faults the readers named were checked:
+- T4's ratio, read as efficiency, is replaced by the real-time figures of the same days.
+- T3's count of charging hours is dropped.
+
+### Y50 (q1124): Texas's batteries, the hour of most charging
+
+- **The one sentence:** In one hour of August 2026, Texas's grid batteries drew 10.1 GW from the grid, the most yet.
+- **The one number:** 10.1 GW, the hour from 9 am on Sunday 16 August 2026 (Central time).
+- **The numbers:**
+  - The fleet's net output, the hour from 9 am on 16 August: -10,135 MWh. The resources charging drew 10,138 MWh; those giving back gave 3 MWh (339 resources reporting).
+  - The most net charging in one hour of each month: February 6.1 GW, March 6.6, April 5.4, May 7.2, June 7.2, July 10.0, August 10.1.
+  - Their biggest evening hour: 11.6 GW given back, the hour from 7 pm on Sunday 23 August.
+- **What the readers got right:** that charging in most hours is a battery's nature, not a finding; the kept form drops it.
+- **Why now:** the winter mornings when solar is short; a fleet that swings 10 GW each way is a ramp the grid plans around.
+- **Source line:** "Source: ERCOT, 60-day SCED disclosure for energy storage resources (NP3-965-ER), each resource's net output in the hour, summed; Central time; 1 February to 27 August 2026, via ERW (ercot_sced_esr_hourly)."
+- **Be careful about:**
+  - The disclosure is 60 days late, so the span ends in August.
+  - Net output: in the record hours charging and discharging hardly overlap, but in other hours they can.
+  - The fleet grew through the span.
+- **Two charts:**
+  - `battcharge_month_bars`: the most net charging in one hour of each month, February to August 2026; the axis from 0.
+  - `battcharge_week_run`: the fleet's net output each hour from 16 to 23 August 2026, charging below zero, both record hours marked.
+  - No map: one grid.
+
+### Y51 (q1125): Texas's batteries, a day ahead against real time
+
+- **The one sentence:** Texas's grid batteries bought a fifth of their charging a day ahead; the rest they bought in real time.
+- **The one number:** 20% (1.22 of 6.11 TWh).
+- **The numbers:**
+  - From 1 February to 27 August 2026 (Central days):
+    - drawn to charge in real time: 6.11 TWh;
+    - given back in real time: 4.97 TWh;
+    - agreed a day ahead to buy: 1.22 TWh (20% of what they drew);
+    - agreed a day ahead to sell: 1.73 TWh (35% of what they gave back).
+  - From 6 December 2025 to 2 September 2026, the day-ahead awards were 1.51 TWh bought and 2.10 TWh sold. In every month the batteries agreed to sell more than to buy.
+- **What the readers got right:** a buy-to-sell ratio reads as efficiency. The kept form sets each day-ahead amount against its real-time whole.
+- **Why now:** batteries earn in both markets, and how much of their trade they fix a day ahead is the question a storage owner and a lender ask.
+- **Source line:** "Source: ERCOT, 60-day DAM disclosure for energy storage resources (NP3-966-ER), energy awards, and 60-day SCED disclosure (NP3-965-ER), net output, 1 February to 27 August 2026, Central days, via ERW (ercot_dam_esr_awards, ercot_sced_esr_hourly)."
+- **Be careful about:**
+  - A day-ahead award is a financial commitment settled again in real time, not a separate delivery.
+  - Real-time energy is each resource's net output in its hours below or above zero.
+  - Ancillary services are not counted.
+- **Two charts:**
+  - `battdam_share_bars`: two pairs of bars, drawn and bought a day ahead, given and sold a day ahead; the axis from 0.
+  - `battdam_month_bars`: month by month, the day-ahead purchases against the real-time charging, February to August 2026.
+  - No map: one grid.
+- **Dead in Part BG.**
+  - **Failed the panel:**
+    - q1131 (engineers only, no pass-on; systems, not MW);
+    - q1140 (one figure for two things; no pass-on);
+    - q1139 (Sweden's nuclear made the least since 2000: "96%" was half the story);
+    - q1135 (no stops);
+    - q1130 ("holding" read as a stockpile; no pass-on);
+    - q1127 (no stops);
+    - q1121 (two kinds of source).
+  - **Not sent to the panel:**
+    - q1126, q1137 (faults);
+    - q1122, q1123, q1128, q1129, q1132, q1133, q1134, q1136, q1138 (weak).
+  - **A new candidate from a fault:** Sweden's nuclear plants made 26.9 TWh from January to August 2026, the least of any year since 2000.
