@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 15:18 UTC (session 26023): repeats (125, each with its row) and thresholds of 300 MW or more (35, all right) checked (C940-149). Table96 still waits for the lock.
 - 15:18 UTC (session 26023): company against state and grid (none outside) and rows of 60 MW or less (26, all right) read; method note item 6 points to the later bases (C940-148). Table96 still waits for the lock.
 - 15:16 UTC (session 26023): eye read 49 on table96 (52 of 60 right, none not right; 60 of 60); nothing to mend (C940-147). Table96 still waits for the lock.
 - 15:15 UTC (session 26023): rows of other load (35) and service years before filing (1) read; nothing to mend (C940-146). Table96 still waits for the lock.

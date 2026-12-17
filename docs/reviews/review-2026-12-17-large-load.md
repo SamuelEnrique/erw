@@ -36,6 +36,16 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 15:18 UTC
 
+- **C940-149, repeats and large thresholds checked** (table96 as built):
+  - Figures left out as "a repeat of the same figure in the same document" (`runs/c940/repeats_check.out`): 125. Each has a row of the same MW in the same filing.
+  - Figures of 300 MW or more left out as thresholds (`runs/c940/threshold_large.out`): 35, all right:
+    - FirstEnergy's load studies "greater than 500 MWs";
+    - WEC's tariff for "customers with 500 MW or more of forecasted new load";
+    - Exelon's Delaware "large load customers (30+ GW)" and "large load (25+ GW) tariff", thresholds as the slides write them.
+  - Nothing to mend.
+
+## 15:18 UTC
+
 - **C940-148, company against state and grid, and the smallest rows read** (table96 as built):
   - Rows named to an operating company whose state or grid is outside that company's own in EIA-861 (`runs/c940/company_state.out`): none.
   - Rows of 60 MW or less (`runs/c940/small_rows.out`): 26 distinct, all right:
