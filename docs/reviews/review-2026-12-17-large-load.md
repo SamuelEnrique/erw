@@ -33,6 +33,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 13:15 UTC
+
+- **C940-92, the figures left out as "not load" with a load word within 100 characters** (table64; `runs/c940/read_notload_near.py`, `.out`; 134 of the 826; no change to the table):
+  - 131 rightly left out: generation, storage, PPAs and backlogs that serve data centers (AES, NextEra Energy Resources, PNM's solar for Meta), resources and transmission a plan needs, an option to halve a contract.
+  - Alliant's "Increased contracted data center demand to 3 GW" (7 November 2025) is left out as a peak, but the same 3 GW is a row from the filing's next sentence.
+  - FirstEnergy's ~6 GW WV pipeline is eye read 21's N2 (C940-90).
+  - A miss: Oncor's "Other 26 5 GW" queue cell in Sempra's deck of 26 February 2026. Known limits.
+
 ## 13:13 UTC
 
 - **C940-91, mend 64: Dominion's agreements and letters of authorization** (table64 written at 13:13 UTC; 1,001 rows, 4 more; 203 tests pass, 4 of them mend 64's):
@@ -776,6 +784,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart), or another column's date and kind (eye read 14 K6: Oncor's "Facilities in queue range in size from 300 MW to 2.6 GW" dated "in 2023" from Tyler's growth). The row keeps its address.
 - Oncor's slide tables ("Data Center / IT 356 210 GW Oil + Gas 101 4 GW ...") can read a data-center cell as not data centers, from the next row's label (eye read 14 K49).
+- In Sempra's deck of 26 February 2026, Oncor's queue table's "Other 26 5 GW" cell is left out as a peak, from a note after it ("represents ~60% increase in Oncor's current peak demand of 31 GW"); the table's other cells are rows (C940-92).
 - A slide figure whose next bullet names generation can be dropped as not load: FirstEnergy's "WV Pipeline demand increased ~6x to ~6 GW" before "Expect order for WV Maidsville CCGT facility" (27 October 2026; eye read 21 N2). Three mends moved other rows and were not kept.
 - Chain 900's Exelon reader names its "phase 1 load ... in a cluster study" to ComEd in every deck. The deck of 1 May 2025 (12 GW) does not say whose study it is; that of 31 July 2025 (11 GW) says "at ComEd" (eye read 19 P6).
 - A slide that sets two quarters side by side gives the earlier quarter's figure the filing's date: CenterPoint's 7.5 GW firmly committed (4Q 2025) beside 12.2 GW (1Q 2026), 23 April 2026.
