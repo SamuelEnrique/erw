@@ -18,6 +18,11 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 16:42 UTC (session 26023): the same sentence across filings read the same (C940-192, no change); qualifiers read,
+  mend 115 (Ameren's ranges written with "to"), table115 (974 rows, 734 found again, 306 tests; C940-193). Lock held by
+  the GitHub daily run. If this window stops here: write table115 by `lock.py run --task "c940 large-load table
+  (internal), mends 85 to 115" --minutes 30 -- bash runs/c940/write_internal.sh runs/c940/table115`, outside 17:00 to
+  ~23:00 UTC, then the sheets, review_counts (keep the CSV), the opening lines and a landing row.
 - 16:38 UTC (session 26023): eye read 59 on table113 (kept 57 of 60 right, 2 Known limits, 1 mended; dropped 60 of 60);
   mend 114 (a figure that only continues the one before takes its kind: Black Hills's crypto customer's 75 MW), table114
   (974 rows, 734 found again, 304 tests). Also C940-189 (rows equal to sums of others, no change) and C940-190 (AF-C940-2
