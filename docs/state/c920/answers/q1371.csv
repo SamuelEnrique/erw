@@ -1,0 +1,178 @@
+# Chain 920, q1371: In how many of the 48 contiguous states were January to September 2026 warmer than the 20th-century average of those months, against the same months of 2019?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:31:38Z
+# Careful: NOAA's statewide average temperature each month (nClimDiv), less NOAA's 1901 to 2000 mean for that month, averaged over January to September; degrees Fahrenheit; the 48 contiguous states. The months of 2026 are NOAA's first estimates. The table starts in 2000.
+# noaa_climdiv_state_monthly: Retrieved: 20261023T185222Z (UTC) by warehouse/connectors/noaa_climdiv_states.py; the files: climdiv-norm-pcpnst-v1.0.0-20261006, climdiv-norm-tmpcst-v1.0.0-20261006, climdiv-pcpnst-v1.0.0-20261006, climdiv-tmpcst-v1.0.0-20261006
+# noaa_climdiv_state_monthly: Source: noaa:climdiv NOAA National Centers for Environmental Information, nClimDiv (Vose et al. 2014), statewide files, https://www.ncei.noaa.gov/pub/data/cirs/climdiv/
+# noaa_climdiv_state_monthly: File holds 31458 rows, 2000-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 31458 rows: 31458 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,2.411111111111109,"Alabama: January to September 2019, degrees F above the 1901 to 2000 mean",AL 2019
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.2666666666666657,"Alabama: January to September 2025, degrees F above the 1901 to 2000 mean",AL 2025
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.6111111111111103,"Alabama: January to September 2026, degrees F above the 1901 to 2000 mean",AL 2026
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,1.0777777777777748,"Arkansas: January to September 2019, degrees F above the 1901 to 2000 mean",AR 2019
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.5333333333333339,"Arkansas: January to September 2025, degrees F above the 1901 to 2000 mean",AR 2025
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,4.388888888888889,"Arkansas: January to September 2026, degrees F above the 1901 to 2000 mean",AR 2026
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.9222222222222219,"Arizona: January to September 2019, degrees F above the 1901 to 2000 mean",AZ 2019
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.7222222222222205,"Arizona: January to September 2025, degrees F above the 1901 to 2000 mean",AZ 2025
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,5.655555555555551,"Arizona: January to September 2026, degrees F above the 1901 to 2000 mean",AZ 2026
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.9444444444444444,"California: January to September 2019, degrees F above the 1901 to 2000 mean",CA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.6666666666666674,"California: January to September 2025, degrees F above the 1901 to 2000 mean",CA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,4.733333333333332,"California: January to September 2026, degrees F above the 1901 to 2000 mean",CA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,1.0111111111111102,"Colorado: January to September 2019, degrees F above the 1901 to 2000 mean",CO 2019
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.8777777777777784,"Colorado: January to September 2025, degrees F above the 1901 to 2000 mean",CO 2025
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,5.833333333333332,"Colorado: January to September 2026, degrees F above the 1901 to 2000 mean",CO 2026
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,1.9444444444444453,"Connecticut: January to September 2019, degrees F above the 1901 to 2000 mean",CT 2019
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.9111111111111105,"Connecticut: January to September 2025, degrees F above the 1901 to 2000 mean",CT 2025
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,1.777777777777777,"Connecticut: January to September 2026, degrees F above the 1901 to 2000 mean",CT 2026
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,3.633333333333333,"Delaware: January to September 2019, degrees F above the 1901 to 2000 mean",DE 2019
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.366666666666664,"Delaware: January to September 2025, degrees F above the 1901 to 2000 mean",DE 2025
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.6555555555555537,"Delaware: January to September 2026, degrees F above the 1901 to 2000 mean",DE 2026
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,2.8000000000000034,"Florida: January to September 2019, degrees F above the 1901 to 2000 mean",FL 2019
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.200000000000002,"Florida: January to September 2025, degrees F above the 1901 to 2000 mean",FL 2025
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.4222222222222265,"Florida: January to September 2026, degrees F above the 1901 to 2000 mean",FL 2026
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,2.7888888888888865,"Georgia: January to September 2019, degrees F above the 1901 to 2000 mean",GA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.4222222222222203,"Georgia: January to September 2025, degrees F above the 1901 to 2000 mean",GA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.444444444444442,"Georgia: January to September 2026, degrees F above the 1901 to 2000 mean",GA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,-0.8000000000000012,"Iowa: January to September 2019, degrees F above the 1901 to 2000 mean",IA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.788888888888889,"Iowa: January to September 2025, degrees F above the 1901 to 2000 mean",IA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,3.677777777777777,"Iowa: January to September 2026, degrees F above the 1901 to 2000 mean",IA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.7666666666666665,"Idaho: January to September 2019, degrees F above the 1901 to 2000 mean",ID 2019
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.555555555555555,"Idaho: January to September 2025, degrees F above the 1901 to 2000 mean",ID 2025
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,4.355555555555556,"Idaho: January to September 2026, degrees F above the 1901 to 2000 mean",ID 2026
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.577777777777777,"Illinois: January to September 2019, degrees F above the 1901 to 2000 mean",IL 2019
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.7555555555555549,"Illinois: January to September 2025, degrees F above the 1901 to 2000 mean",IL 2025
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,3.344444444444444,"Illinois: January to September 2026, degrees F above the 1901 to 2000 mean",IL 2026
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,1.1444444444444448,"Indiana: January to September 2019, degrees F above the 1901 to 2000 mean",IN 2019
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.4777777777777787,"Indiana: January to September 2025, degrees F above the 1901 to 2000 mean",IN 2025
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.744444444444444,"Indiana: January to September 2026, degrees F above the 1901 to 2000 mean",IN 2026
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,-0.21111111111111214,"Kansas: January to September 2019, degrees F above the 1901 to 2000 mean",KS 2019
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,0.5555555555555559,"Kansas: January to September 2025, degrees F above the 1901 to 2000 mean",KS 2025
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,5.166666666666667,"Kansas: January to September 2026, degrees F above the 1901 to 2000 mean",KS 2026
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,2.1111111111111125,"Kentucky: January to September 2019, degrees F above the 1901 to 2000 mean",KY 2019
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.5222222222222237,"Kentucky: January to September 2025, degrees F above the 1901 to 2000 mean",KY 2025
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,3.011111111111112,"Kentucky: January to September 2026, degrees F above the 1901 to 2000 mean",KY 2026
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,1.5222222222222233,"Louisiana: January to September 2019, degrees F above the 1901 to 2000 mean",LA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.7222222222222239,"Louisiana: January to September 2025, degrees F above the 1901 to 2000 mean",LA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,3.366666666666668,"Louisiana: January to September 2026, degrees F above the 1901 to 2000 mean",LA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,1.844444444444443,"Massachusetts: January to September 2019, degrees F above the 1901 to 2000 mean",MA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.777777777777776,"Massachusetts: January to September 2025, degrees F above the 1901 to 2000 mean",MA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,1.9111111111111103,"Massachusetts: January to September 2026, degrees F above the 1901 to 2000 mean",MA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,3.1000000000000005,"Maryland: January to September 2019, degrees F above the 1901 to 2000 mean",MD 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.388888888888889,"Maryland: January to September 2025, degrees F above the 1901 to 2000 mean",MD 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.533333333333336,"Maryland: January to September 2026, degrees F above the 1901 to 2000 mean",MD 2026
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.4222222222222227,"Maine: January to September 2019, degrees F above the 1901 to 2000 mean",ME 2019
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.4666666666666677,"Maine: January to September 2025, degrees F above the 1901 to 2000 mean",ME 2025
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.0888888888888895,"Maine: January to September 2026, degrees F above the 1901 to 2000 mean",ME 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.3333333333333329,"Michigan: January to September 2019, degrees F above the 1901 to 2000 mean",MI 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.2222222222222245,"Michigan: January to September 2025, degrees F above the 1901 to 2000 mean",MI 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.5444444444444447,"Michigan: January to September 2026, degrees F above the 1901 to 2000 mean",MI 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,-0.9333333333333308,"Minnesota: January to September 2019, degrees F above the 1901 to 2000 mean",MN 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.477777777777778,"Minnesota: January to September 2025, degrees F above the 1901 to 2000 mean",MN 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,3.3333333333333335,"Minnesota: January to September 2026, degrees F above the 1901 to 2000 mean",MN 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.6444444444444434,"Missouri: January to September 2019, degrees F above the 1901 to 2000 mean",MO 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.2666666666666653,"Missouri: January to September 2025, degrees F above the 1901 to 2000 mean",MO 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,4.2333333333333325,"Missouri: January to September 2026, degrees F above the 1901 to 2000 mean",MO 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,1.866666666666668,"Mississippi: January to September 2019, degrees F above the 1901 to 2000 mean",MS 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.9000000000000017,"Mississippi: January to September 2025, degrees F above the 1901 to 2000 mean",MS 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,3.577777777777778,"Mississippi: January to September 2026, degrees F above the 1901 to 2000 mean",MS 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,-1.3555555555555554,"Montana: January to September 2019, degrees F above the 1901 to 2000 mean",MT 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.1222222222222245,"Montana: January to September 2025, degrees F above the 1901 to 2000 mean",MT 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,4.699999999999998,"Montana: January to September 2026, degrees F above the 1901 to 2000 mean",MT 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,2.8444444444444463,"North Carolina: January to September 2019, degrees F above the 1901 to 2000 mean",NC 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.6777777777777771,"North Carolina: January to September 2025, degrees F above the 1901 to 2000 mean",NC 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.555555555555555,"North Carolina: January to September 2026, degrees F above the 1901 to 2000 mean",NC 2026
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,-1.877777777777779,"North Dakota: January to September 2019, degrees F above the 1901 to 2000 mean",ND 2019
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.71111111111111,"North Dakota: January to September 2025, degrees F above the 1901 to 2000 mean",ND 2025
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,3.9888888888888894,"North Dakota: January to September 2026, degrees F above the 1901 to 2000 mean",ND 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,-0.9222222222222207,"Nebraska: January to September 2019, degrees F above the 1901 to 2000 mean",NE 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.3888888888888897,"Nebraska: January to September 2025, degrees F above the 1901 to 2000 mean",NE 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,5.01111111111111,"Nebraska: January to September 2026, degrees F above the 1901 to 2000 mean",NE 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.9444444444444441,"New Hampshire: January to September 2019, degrees F above the 1901 to 2000 mean",NH 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.5777777777777766,"New Hampshire: January to September 2025, degrees F above the 1901 to 2000 mean",NH 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,1.955555555555553,"New Hampshire: January to September 2026, degrees F above the 1901 to 2000 mean",NH 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,3.1333333333333337,"New Jersey: January to September 2019, degrees F above the 1901 to 2000 mean",NJ 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.7888888888888896,"New Jersey: January to September 2025, degrees F above the 1901 to 2000 mean",NJ 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.466666666666669,"New Jersey: January to September 2026, degrees F above the 1901 to 2000 mean",NJ 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,1.8555555555555552,"New Mexico: January to September 2019, degrees F above the 1901 to 2000 mean",NM 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.12222222222222,"New Mexico: January to September 2025, degrees F above the 1901 to 2000 mean",NM 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,5.744444444444444,"New Mexico: January to September 2026, degrees F above the 1901 to 2000 mean",NM 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.5555555555555564,"Nevada: January to September 2019, degrees F above the 1901 to 2000 mean",NV 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.988888888888889,"Nevada: January to September 2025, degrees F above the 1901 to 2000 mean",NV 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,5.344444444444447,"Nevada: January to September 2026, degrees F above the 1901 to 2000 mean",NV 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.8555555555555547,"New York: January to September 2019, degrees F above the 1901 to 2000 mean",NY 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.355555555555554,"New York: January to September 2025, degrees F above the 1901 to 2000 mean",NY 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,1.6222222222222205,"New York: January to September 2026, degrees F above the 1901 to 2000 mean",NY 2026
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,1.966666666666664,"Ohio: January to September 2019, degrees F above the 1901 to 2000 mean",OH 2019
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.677777777777776,"Ohio: January to September 2025, degrees F above the 1901 to 2000 mean",OH 2025
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.233333333333331,"Ohio: January to September 2026, degrees F above the 1901 to 2000 mean",OH 2026
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.5111111111111105,"Oklahoma: January to September 2019, degrees F above the 1901 to 2000 mean",OK 2019
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,0.5333333333333314,"Oklahoma: January to September 2025, degrees F above the 1901 to 2000 mean",OK 2025
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,5.555555555555554,"Oklahoma: January to September 2026, degrees F above the 1901 to 2000 mean",OK 2026
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.8444444444444454,"Oregon: January to September 2019, degrees F above the 1901 to 2000 mean",OR 2019
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.966666666666668,"Oregon: January to September 2025, degrees F above the 1901 to 2000 mean",OR 2025
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,4.044444444444443,"Oregon: January to September 2026, degrees F above the 1901 to 2000 mean",OR 2026
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,1.8888888888888868,"Pennsylvania: January to September 2019, degrees F above the 1901 to 2000 mean",PA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.011111111111111,"Pennsylvania: January to September 2025, degrees F above the 1901 to 2000 mean",PA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,1.81111111111111,"Pennsylvania: January to September 2026, degrees F above the 1901 to 2000 mean",PA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,2.244444444444444,"Rhode Island: January to September 2019, degrees F above the 1901 to 2000 mean",RI 2019
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,3.111111111111113,"Rhode Island: January to September 2025, degrees F above the 1901 to 2000 mean",RI 2025
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.133333333333332,"Rhode Island: January to September 2026, degrees F above the 1901 to 2000 mean",RI 2026
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,2.6333333333333346,"South Carolina: January to September 2019, degrees F above the 1901 to 2000 mean",SC 2019
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.3666666666666656,"South Carolina: January to September 2025, degrees F above the 1901 to 2000 mean",SC 2025
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.2888888888888905,"South Carolina: January to September 2026, degrees F above the 1901 to 2000 mean",SC 2026
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,-2.433333333333334,"South Dakota: January to September 2019, degrees F above the 1901 to 2000 mean",SD 2019
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.522222222222221,"South Dakota: January to September 2025, degrees F above the 1901 to 2000 mean",SD 2025
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,4.522222222222221,"South Dakota: January to September 2026, degrees F above the 1901 to 2000 mean",SD 2026
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,2.266666666666668,"Tennessee: January to September 2019, degrees F above the 1901 to 2000 mean",TN 2019
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.5222222222222248,"Tennessee: January to September 2025, degrees F above the 1901 to 2000 mean",TN 2025
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,3.311111111111112,"Tennessee: January to September 2026, degrees F above the 1901 to 2000 mean",TN 2026
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,1.5000000000000009,"Texas: January to September 2019, degrees F above the 1901 to 2000 mean",TX 2019
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.9222222222222252,"Texas: January to September 2025, degrees F above the 1901 to 2000 mean",TX 2025
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,4.9333333333333345,"Texas: January to September 2026, degrees F above the 1901 to 2000 mean",TX 2026
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.6333333333333324,"Utah: January to September 2019, degrees F above the 1901 to 2000 mean",UT 2019
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,3.355555555555556,"Utah: January to September 2025, degrees F above the 1901 to 2000 mean",UT 2025
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,6.022222222222221,"Utah: January to September 2026, degrees F above the 1901 to 2000 mean",UT 2026
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,2.811111111111111,"Virginia: January to September 2019, degrees F above the 1901 to 2000 mean",VA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.9444444444444433,"Virginia: January to September 2025, degrees F above the 1901 to 2000 mean",VA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.788888888888889,"Virginia: January to September 2026, degrees F above the 1901 to 2000 mean",VA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.5777777777777767,"Vermont: January to September 2019, degrees F above the 1901 to 2000 mean",VT 2019
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.7999999999999985,"Vermont: January to September 2025, degrees F above the 1901 to 2000 mean",VT 2025
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.0222222222222217,"Vermont: January to September 2026, degrees F above the 1901 to 2000 mean",VT 2026
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.5888888888888898,"Washington: January to September 2019, degrees F above the 1901 to 2000 mean",WA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.7777777777777777,"Washington: January to September 2025, degrees F above the 1901 to 2000 mean",WA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.988888888888889,"Washington: January to September 2026, degrees F above the 1901 to 2000 mean",WA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,-0.30000000000000226,"Wisconsin: January to September 2019, degrees F above the 1901 to 2000 mean",WI 2019
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.1111111111111094,"Wisconsin: January to September 2025, degrees F above the 1901 to 2000 mean",WI 2025
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,3.277777777777777,"Wisconsin: January to September 2026, degrees F above the 1901 to 2000 mean",WI 2026
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,2.6444444444444417,"West Virginia: January to September 2019, degrees F above the 1901 to 2000 mean",WV 2019
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,1.6666666666666647,"West Virginia: January to September 2025, degrees F above the 1901 to 2000 mean",WV 2025
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,2.4333333333333313,"West Virginia: January to September 2026, degrees F above the 1901 to 2000 mean",WV 2026
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,-0.11111111111110954,"Wyoming: January to September 2019, degrees F above the 1901 to 2000 mean",WY 2019
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.0999999999999988,"Wyoming: January to September 2025, degrees F above the 1901 to 2000 mean",WY 2025
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,5.5555555555555545,"Wyoming: January to September 2026, degrees F above the 1901 to 2000 mean",WY 2026
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2019-01-01T00:00:00Z,0.7522222222222226,"the contiguous US: January to September 2019, degrees F above the 1901 to 2000 mean",US 2019
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2025-01-01T00:00:00Z,2.032222222222223,"the contiguous US: January to September 2025, degrees F above the 1901 to 2000 mean",US 2025
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2026-01-01T00:00:00Z,4.173333333333334,"the contiguous US: January to September 2026, degrees F above the 1901 to 2000 mean",US 2026
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2000-01-01T00:00:00Z,2.425555555555556,"the contiguous US: January to September 2000, degrees F above the 1901 to 2000 mean",US run 2000
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2001-01-01T00:00:00Z,1.1822222222222214,"the contiguous US: January to September 2001, degrees F above the 1901 to 2000 mean",US run 2001
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2002-01-01T00:00:00Z,1.537777777777777,"the contiguous US: January to September 2002, degrees F above the 1901 to 2000 mean",US run 2002
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2003-01-01T00:00:00Z,1.0111111111111117,"the contiguous US: January to September 2003, degrees F above the 1901 to 2000 mean",US run 2003
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2004-01-01T00:00:00Z,0.7711111111111096,"the contiguous US: January to September 2004, degrees F above the 1901 to 2000 mean",US run 2004
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2005-01-01T00:00:00Z,1.6433333333333335,"the contiguous US: January to September 2005, degrees F above the 1901 to 2000 mean",US run 2005
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2006-01-01T00:00:00Z,2.4444444444444433,"the contiguous US: January to September 2006, degrees F above the 1901 to 2000 mean",US run 2006
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2007-01-01T00:00:00Z,1.574444444444445,"the contiguous US: January to September 2007, degrees F above the 1901 to 2000 mean",US run 2007
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2008-01-01T00:00:00Z,0.21888888888888877,"the contiguous US: January to September 2008, degrees F above the 1901 to 2000 mean",US run 2008
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2009-01-01T00:00:00Z,0.7677777777777782,"the contiguous US: January to September 2009, degrees F above the 1901 to 2000 mean",US run 2009
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2010-01-01T00:00:00Z,1.0166666666666673,"the contiguous US: January to September 2010, degrees F above the 1901 to 2000 mean",US run 2010
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2011-01-01T00:00:00Z,0.9122222222222219,"the contiguous US: January to September 2011, degrees F above the 1901 to 2000 mean",US run 2011
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2012-01-01T00:00:00Z,3.756666666666667,"the contiguous US: January to September 2012, degrees F above the 1901 to 2000 mean",US run 2012
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2013-01-01T00:00:00Z,0.8044444444444435,"the contiguous US: January to September 2013, degrees F above the 1901 to 2000 mean",US run 2013
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2014-01-01T00:00:00Z,0.19111111111110862,"the contiguous US: January to September 2014, degrees F above the 1901 to 2000 mean",US run 2014
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2015-01-01T00:00:00Z,1.8311111111111105,"the contiguous US: January to September 2015, degrees F above the 1901 to 2000 mean",US run 2015
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2016-01-01T00:00:00Z,2.7299999999999986,"the contiguous US: January to September 2016, degrees F above the 1901 to 2000 mean",US run 2016
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2017-01-01T00:00:00Z,2.644444444444443,"the contiguous US: January to September 2017, degrees F above the 1901 to 2000 mean",US run 2017
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2018-01-01T00:00:00Z,1.9133333333333329,"the contiguous US: January to September 2018, degrees F above the 1901 to 2000 mean",US run 2018
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2020-01-01T00:00:00Z,2.2599999999999993,"the contiguous US: January to September 2020, degrees F above the 1901 to 2000 mean",US run 2020
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2021-01-01T00:00:00Z,1.8844444444444441,"the contiguous US: January to September 2021, degrees F above the 1901 to 2000 mean",US run 2021
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2022-01-01T00:00:00Z,1.7377777777777783,"the contiguous US: January to September 2022, degrees F above the 1901 to 2000 mean",US run 2022
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2023-01-01T00:00:00Z,1.854444444444444,"the contiguous US: January to September 2023, degrees F above the 1901 to 2000 mean",US run 2023
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg_dev_jan_sep,2024-01-01T00:00:00Z,3.101111111111111,"the contiguous US: January to September 2024, degrees F above the 1901 to 2000 mean",US run 2024

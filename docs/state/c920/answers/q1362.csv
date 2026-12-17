@@ -1,0 +1,118 @@
+# Chain 920, q1362: In how many states did homes pay more for natural gas from January to July 2026 than in the same months of 2022, the year of the last price spike?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:31:38Z
+# Careful: EIA's price of natural gas delivered to homes by state, dollars a thousand cubic feet, as paid; the plain mean of the seven months January to July, because the table holds no volumes to weight them (EIA's own yearly price is weighted, and winter months weigh most). States with every month of both years; a month EIA withholds has no row.
+# eia_gas_prices_state_monthly: Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30
+# eia_gas_prices_state_monthly: Source: eia:natural-gas/pri/sum U.S. Energy Information Administration, Natural Gas Monthly, prices by state (API v2, route natural-gas/pri/sum), https://www.eia.gov/naturalgas/monthly/
+# eia_gas_prices_state_monthly: File holds 72550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAK,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,11.875714285714285,"Alaska: natural gas to homes, mean of January to July 2022 (USD/Mcf)",AK 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAK,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,13.29857142857143,"Alaska: natural gas to homes, mean of January to July 2025 (USD/Mcf)",AK 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAK,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,14.552857142857144,"Alaska: natural gas to homes, mean of January to July 2026 (USD/Mcf)",AK 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAL,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,18.81857142857143,"Alabama: natural gas to homes, mean of January to July 2022 (USD/Mcf)",AL 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAL,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,19.482857142857142,"Alabama: natural gas to homes, mean of January to July 2025 (USD/Mcf)",AL 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAL,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,20.365714285714287,"Alabama: natural gas to homes, mean of January to July 2026 (USD/Mcf)",AL 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAR,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,18.231428571428573,"Arkansas: natural gas to homes, mean of January to July 2022 (USD/Mcf)",AR 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAR,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,23.045714285714286,"Arkansas: natural gas to homes, mean of January to July 2025 (USD/Mcf)",AR 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAR,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,25.39428571428571,"Arkansas: natural gas to homes, mean of January to July 2026 (USD/Mcf)",AR 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAZ,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,19.532857142857143,"Arizona: natural gas to homes, mean of January to July 2022 (USD/Mcf)",AZ 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAZ,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,19.47,"Arizona: natural gas to homes, mean of January to July 2025 (USD/Mcf)",AZ 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SAZ,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,21.29,"Arizona: natural gas to homes, mean of January to July 2026 (USD/Mcf)",AZ 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SCO,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,13.345714285714285,"Colorado: natural gas to homes, mean of January to July 2022 (USD/Mcf)",CO 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SCO,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,12.602857142857143,"Colorado: natural gas to homes, mean of January to July 2025 (USD/Mcf)",CO 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SCO,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,12.679999999999998,"Colorado: natural gas to homes, mean of January to July 2026 (USD/Mcf)",CO 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SDC,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,18.592857142857145,"the District of Columbia: natural gas to homes, mean of January to July 2022 (USD/Mcf)",DC 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SDC,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,19.23857142857143,"the District of Columbia: natural gas to homes, mean of January to July 2025 (USD/Mcf)",DC 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SDC,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,21.59714285714286,"the District of Columbia: natural gas to homes, mean of January to July 2026 (USD/Mcf)",DC 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SDE,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,16.86857142857143,"Delaware: natural gas to homes, mean of January to July 2022 (USD/Mcf)",DE 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SDE,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,19.057142857142857,"Delaware: natural gas to homes, mean of January to July 2025 (USD/Mcf)",DE 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SDE,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,22.08857142857143,"Delaware: natural gas to homes, mean of January to July 2026 (USD/Mcf)",DE 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SGA,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,22.215714285714284,"Georgia: natural gas to homes, mean of January to July 2022 (USD/Mcf)",GA 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SGA,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,24.575714285714287,"Georgia: natural gas to homes, mean of January to July 2025 (USD/Mcf)",GA 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SGA,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,26.97714285714286,"Georgia: natural gas to homes, mean of January to July 2026 (USD/Mcf)",GA 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SIA,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,16.662857142857142,"Iowa: natural gas to homes, mean of January to July 2022 (USD/Mcf)",IA 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SIA,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,14.98,"Iowa: natural gas to homes, mean of January to July 2025 (USD/Mcf)",IA 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SIA,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,15.75,"Iowa: natural gas to homes, mean of January to July 2026 (USD/Mcf)",IA 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SID,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,8.108571428571429,"Idaho: natural gas to homes, mean of January to July 2022 (USD/Mcf)",ID 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SID,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,9.301428571428572,"Idaho: natural gas to homes, mean of January to July 2025 (USD/Mcf)",ID 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SID,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,9.430000000000001,"Idaho: natural gas to homes, mean of January to July 2026 (USD/Mcf)",ID 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SIL,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,17.208571428571428,"Illinois: natural gas to homes, mean of January to July 2022 (USD/Mcf)",IL 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SIL,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,14.51142857142857,"Illinois: natural gas to homes, mean of January to July 2025 (USD/Mcf)",IL 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SIL,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,14.797142857142857,"Illinois: natural gas to homes, mean of January to July 2026 (USD/Mcf)",IL 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SIN,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,14.388571428571428,"Indiana: natural gas to homes, mean of January to July 2022 (USD/Mcf)",IN 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SIN,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,15.302857142857144,"Indiana: natural gas to homes, mean of January to July 2025 (USD/Mcf)",IN 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SIN,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,15.782857142857143,"Indiana: natural gas to homes, mean of January to July 2026 (USD/Mcf)",IN 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SKY,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,18.785714285714285,"Kentucky: natural gas to homes, mean of January to July 2022 (USD/Mcf)",KY 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SKY,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,20.60571428571429,"Kentucky: natural gas to homes, mean of January to July 2025 (USD/Mcf)",KY 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SKY,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,24.681428571428572,"Kentucky: natural gas to homes, mean of January to July 2026 (USD/Mcf)",KY 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMA,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,20.962857142857143,"Massachusetts: natural gas to homes, mean of January to July 2022 (USD/Mcf)",MA 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMA,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,25.677142857142858,"Massachusetts: natural gas to homes, mean of January to July 2025 (USD/Mcf)",MA 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMA,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,28.79714285714286,"Massachusetts: natural gas to homes, mean of January to July 2026 (USD/Mcf)",MA 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMI,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,12.60142857142857,"Michigan: natural gas to homes, mean of January to July 2022 (USD/Mcf)",MI 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMI,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,12.734285714285715,"Michigan: natural gas to homes, mean of January to July 2025 (USD/Mcf)",MI 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMI,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,14.092857142857143,"Michigan: natural gas to homes, mean of January to July 2026 (USD/Mcf)",MI 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMN,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,14.265714285714285,"Minnesota: natural gas to homes, mean of January to July 2022 (USD/Mcf)",MN 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMN,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,12.717142857142857,"Minnesota: natural gas to homes, mean of January to July 2025 (USD/Mcf)",MN 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMN,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,13.04857142857143,"Minnesota: natural gas to homes, mean of January to July 2026 (USD/Mcf)",MN 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMO,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,17.077142857142857,"Missouri: natural gas to homes, mean of January to July 2022 (USD/Mcf)",MO 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMO,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,18.274285714285714,"Missouri: natural gas to homes, mean of January to July 2025 (USD/Mcf)",MO 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMO,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,21.240000000000002,"Missouri: natural gas to homes, mean of January to July 2026 (USD/Mcf)",MO 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMS,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,17.83142857142857,"Mississippi: natural gas to homes, mean of January to July 2022 (USD/Mcf)",MS 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMS,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,20.965714285714284,"Mississippi: natural gas to homes, mean of January to July 2025 (USD/Mcf)",MS 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMS,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,22.657142857142855,"Mississippi: natural gas to homes, mean of January to July 2026 (USD/Mcf)",MS 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMT,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,10.855714285714285,"Montana: natural gas to homes, mean of January to July 2022 (USD/Mcf)",MT 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMT,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,9.607142857142858,"Montana: natural gas to homes, mean of January to July 2025 (USD/Mcf)",MT 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SMT,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,9.377142857142857,"Montana: natural gas to homes, mean of January to July 2026 (USD/Mcf)",MT 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SND,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,13.902857142857142,"North Dakota: natural gas to homes, mean of January to July 2022 (USD/Mcf)",ND 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SND,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,12.155714285714286,"North Dakota: natural gas to homes, mean of January to July 2025 (USD/Mcf)",ND 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SND,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,13.182857142857143,"North Dakota: natural gas to homes, mean of January to July 2026 (USD/Mcf)",ND 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNE,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,15.09,"Nebraska: natural gas to homes, mean of January to July 2022 (USD/Mcf)",NE 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNE,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,13.459999999999999,"Nebraska: natural gas to homes, mean of January to July 2025 (USD/Mcf)",NE 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNE,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,14.8,"Nebraska: natural gas to homes, mean of January to July 2026 (USD/Mcf)",NE 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNJ,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,12.549999999999999,"New Jersey: natural gas to homes, mean of January to July 2022 (USD/Mcf)",NJ 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNJ,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,14.774285714285714,"New Jersey: natural gas to homes, mean of January to July 2025 (USD/Mcf)",NJ 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNJ,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,15.610000000000001,"New Jersey: natural gas to homes, mean of January to July 2026 (USD/Mcf)",NJ 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNV,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,13.047142857142857,"Nevada: natural gas to homes, mean of January to July 2022 (USD/Mcf)",NV 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNV,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,14.33,"Nevada: natural gas to homes, mean of January to July 2025 (USD/Mcf)",NV 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNV,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,11.698571428571428,"Nevada: natural gas to homes, mean of January to July 2026 (USD/Mcf)",NV 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNY,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,17.740000000000002,"New York: natural gas to homes, mean of January to July 2022 (USD/Mcf)",NY 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNY,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,19.90142857142857,"New York: natural gas to homes, mean of January to July 2025 (USD/Mcf)",NY 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SNY,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,21.87,"New York: natural gas to homes, mean of January to July 2026 (USD/Mcf)",NY 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SOK,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,18.374285714285715,"Oklahoma: natural gas to homes, mean of January to July 2022 (USD/Mcf)",OK 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SOK,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,19.240000000000002,"Oklahoma: natural gas to homes, mean of January to July 2025 (USD/Mcf)",OK 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SOK,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,22.42285714285714,"Oklahoma: natural gas to homes, mean of January to July 2026 (USD/Mcf)",OK 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SOR,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,13.354285714285714,"Oregon: natural gas to homes, mean of January to July 2022 (USD/Mcf)",OR 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SOR,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,17.984285714285715,"Oregon: natural gas to homes, mean of January to July 2025 (USD/Mcf)",OR 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SOR,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,18.842857142857145,"Oregon: natural gas to homes, mean of January to July 2026 (USD/Mcf)",OR 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SPA,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,16.22857142857143,"Pennsylvania: natural gas to homes, mean of January to July 2022 (USD/Mcf)",PA 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SPA,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,18.201428571428572,"Pennsylvania: natural gas to homes, mean of January to July 2025 (USD/Mcf)",PA 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SPA,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,19.640000000000004,"Pennsylvania: natural gas to homes, mean of January to July 2026 (USD/Mcf)",PA 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SRI,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,18.664285714285715,"Rhode Island: natural gas to homes, mean of January to July 2022 (USD/Mcf)",RI 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SRI,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,19.037142857142857,"Rhode Island: natural gas to homes, mean of January to July 2025 (USD/Mcf)",RI 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SRI,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,17.812857142857144,"Rhode Island: natural gas to homes, mean of January to July 2026 (USD/Mcf)",RI 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SSD,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,12.898571428571428,"South Dakota: natural gas to homes, mean of January to July 2022 (USD/Mcf)",SD 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SSD,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,12.077142857142857,"South Dakota: natural gas to homes, mean of January to July 2025 (USD/Mcf)",SD 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SSD,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,12.397142857142857,"South Dakota: natural gas to homes, mean of January to July 2026 (USD/Mcf)",SD 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:STN,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,15.705714285714285,"Tennessee: natural gas to homes, mean of January to July 2022 (USD/Mcf)",TN 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:STN,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,14.484285714285715,"Tennessee: natural gas to homes, mean of January to July 2025 (USD/Mcf)",TN 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:STN,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,15.98,"Tennessee: natural gas to homes, mean of January to July 2026 (USD/Mcf)",TN 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:STX,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,19.514285714285712,"Texas: natural gas to homes, mean of January to July 2022 (USD/Mcf)",TX 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:STX,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,22.17142857142857,"Texas: natural gas to homes, mean of January to July 2025 (USD/Mcf)",TX 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:STX,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,26.199999999999996,"Texas: natural gas to homes, mean of January to July 2026 (USD/Mcf)",TX 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SUT,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,10.107142857142858,"Utah: natural gas to homes, mean of January to July 2022 (USD/Mcf)",UT 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SUT,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,10.284285714285716,"Utah: natural gas to homes, mean of January to July 2025 (USD/Mcf)",UT 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SUT,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,11.315714285714284,"Utah: natural gas to homes, mean of January to July 2026 (USD/Mcf)",UT 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SVA,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,19.00714285714286,"Virginia: natural gas to homes, mean of January to July 2022 (USD/Mcf)",VA 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SVA,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,20.925714285714285,"Virginia: natural gas to homes, mean of January to July 2025 (USD/Mcf)",VA 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SVA,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,22.114285714285717,"Virginia: natural gas to homes, mean of January to July 2026 (USD/Mcf)",VA 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SVT,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,16.541428571428572,"Vermont: natural gas to homes, mean of January to July 2022 (USD/Mcf)",VT 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SVT,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,19.915714285714284,"Vermont: natural gas to homes, mean of January to July 2025 (USD/Mcf)",VT 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SVT,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,20.784285714285716,"Vermont: natural gas to homes, mean of January to July 2026 (USD/Mcf)",VT 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SWI,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,13.15,"Wisconsin: natural gas to homes, mean of January to July 2022 (USD/Mcf)",WI 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SWI,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,11.98857142857143,"Wisconsin: natural gas to homes, mean of January to July 2025 (USD/Mcf)",WI 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SWI,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,13.754285714285714,"Wisconsin: natural gas to homes, mean of January to July 2026 (USD/Mcf)",WI 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SWY,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,14.200000000000001,"Wyoming: natural gas to homes, mean of January to July 2022 (USD/Mcf)",WY 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SWY,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,13.587142857142856,"Wyoming: natural gas to homes, mean of January to July 2025 (USD/Mcf)",WY 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:SWY,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,14.788571428571428,"Wyoming: natural gas to homes, mean of January to July 2026 (USD/Mcf)",WY 2026
+eia_gas_prices_state_monthly,eia_gas_price:PRS:NUS,price_residential_jan_jul_mean,2022-01-01T00:00:00Z,16.537142857142857,"the US: natural gas to homes, mean of January to July 2022 (USD/Mcf)",US 2022
+eia_gas_prices_state_monthly,eia_gas_price:PRS:NUS,price_residential_jan_jul_mean,2025-01-01T00:00:00Z,17.73,"the US: natural gas to homes, mean of January to July 2025 (USD/Mcf)",US 2025
+eia_gas_prices_state_monthly,eia_gas_price:PRS:NUS,price_residential_jan_jul_mean,2026-01-01T00:00:00Z,19.054285714285715,"the US: natural gas to homes, mean of January to July 2026 (USD/Mcf)",US 2026

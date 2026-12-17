@@ -1,0 +1,55 @@
+# Chain 920, q1368: At how many of the grid operators EIA reports was the busiest day of the winter of 2025 to 2026 (December to February) busier than the busiest day of the summer of 2025 (June to August)?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:31:38Z
+# Careful: EIA-930's daily demand, MWh over the day: each operator's busiest day of December 2025 to February 2026 against its busiest of June to August 2025; operators holding every day of both. A day's total, not the peak hour.
+# eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia930_daily_demand: Retrieved: 20261216T090300Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (332 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
+# eia930_daily_demand: Source: eia930:daily_demand U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority (API route electricity/rto/daily-region-data, type D), https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_daily_demand,eia930:AECI,demand_mwh,2026-01-24T00:00:00Z,122438.0,"Associated Electric Cooperative: busiest day, December 2025 to February 2026 (MWh)",AECI winter
+eia930_daily_demand,eia930:AECI,demand_mwh,2025-07-29T00:00:00Z,85734.0,"Associated Electric Cooperative: busiest day, June to August 2025 (MWh)",AECI summer
+eia930_daily_demand,eia930:AVA,demand_mwh,2026-01-26T00:00:00Z,44921.0,"Avista: busiest day, December 2025 to February 2026 (MWh)",AVA winter
+eia930_daily_demand,eia930:AVA,demand_mwh,2025-07-30T00:00:00Z,42603.0,"Avista: busiest day, June to August 2025 (MWh)",AVA summer
+eia930_daily_demand,eia930:BPAT,demand_mwh,2026-01-22T00:00:00Z,219226.0,"the Bonneville Power Administration: busiest day, December 2025 to February 2026 (MWh)",BPAT winter
+eia930_daily_demand,eia930:BPAT,demand_mwh,2025-08-12T00:00:00Z,186557.0,"the Bonneville Power Administration: busiest day, June to August 2025 (MWh)",BPAT summer
+eia930_daily_demand,eia930:CHPD,demand_mwh,2026-01-25T00:00:00Z,8698.0,"Chelan County PUD: busiest day, December 2025 to February 2026 (MWh)",CHPD winter
+eia930_daily_demand,eia930:CHPD,demand_mwh,2025-08-12T00:00:00Z,5405.0,"Chelan County PUD: busiest day, June to August 2025 (MWh)",CHPD summer
+eia930_daily_demand,eia930:CPLE,demand_mwh,2026-01-31T00:00:00Z,299269.0,"Duke Energy Progress East: busiest day, December 2025 to February 2026 (MWh)",CPLE winter
+eia930_daily_demand,eia930:CPLE,demand_mwh,2025-06-24T00:00:00Z,246928.0,"Duke Energy Progress East: busiest day, June to August 2025 (MWh)",CPLE summer
+eia930_daily_demand,eia930:CPLW,demand_mwh,2026-02-01T00:00:00Z,26043.0,"Duke Energy Progress West: busiest day, December 2025 to February 2026 (MWh)",CPLW winter
+eia930_daily_demand,eia930:CPLW,demand_mwh,2025-07-29T00:00:00Z,15318.0,"Duke Energy Progress West: busiest day, June to August 2025 (MWh)",CPLW summer
+eia930_daily_demand,eia930:DOPD,demand_mwh,2026-01-26T00:00:00Z,9090.0,"Douglas County PUD: busiest day, December 2025 to February 2026 (MWh)",DOPD winter
+eia930_daily_demand,eia930:DOPD,demand_mwh,2025-08-12T00:00:00Z,7344.0,"Douglas County PUD: busiest day, June to August 2025 (MWh)",DOPD summer
+eia930_daily_demand,eia930:DUK,demand_mwh,2026-01-31T00:00:00Z,448203.0,"Duke Energy Carolinas: busiest day, December 2025 to February 2026 (MWh)",DUK winter
+eia930_daily_demand,eia930:DUK,demand_mwh,2025-06-24T00:00:00Z,414703.0,"Duke Energy Carolinas: busiest day, June to August 2025 (MWh)",DUK summer
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-01-25T00:00:00Z,1694482.0,"ERCOT: busiest day, December 2025 to February 2026 (MWh)",ERCO winter
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-08-18T00:00:00Z,1681866.0,"ERCOT: busiest day, June to August 2025 (MWh)",ERCO summer
+eia930_daily_demand,eia930:FMPP,demand_mwh,2026-02-01T00:00:00Z,75790.0,"the Florida Municipal Power Pool: busiest day, December 2025 to February 2026 (MWh)",FMPP winter
+eia930_daily_demand,eia930:FMPP,demand_mwh,2025-07-28T00:00:00Z,73634.0,"the Florida Municipal Power Pool: busiest day, June to August 2025 (MWh)",FMPP summer
+eia930_daily_demand,eia930:FPC,demand_mwh,2026-02-01T00:00:00Z,261517.0,"Duke Energy Florida: busiest day, December 2025 to February 2026 (MWh)",FPC winter
+eia930_daily_demand,eia930:FPC,demand_mwh,2025-07-28T00:00:00Z,230149.0,"Duke Energy Florida: busiest day, June to August 2025 (MWh)",FPC summer
+eia930_daily_demand,eia930:GVL,demand_mwh,2026-02-01T00:00:00Z,8882.0,"Gainesville Regional Utilities: busiest day, December 2025 to February 2026 (MWh)",GVL winter
+eia930_daily_demand,eia930:GVL,demand_mwh,2025-07-29T00:00:00Z,8824.0,"Gainesville Regional Utilities: busiest day, June to August 2025 (MWh)",GVL summer
+eia930_daily_demand,eia930:JEA,demand_mwh,2026-02-01T00:00:00Z,62235.0,"JEA: busiest day, December 2025 to February 2026 (MWh)",JEA winter
+eia930_daily_demand,eia930:JEA,demand_mwh,2025-07-28T00:00:00Z,53963.0,"JEA: busiest day, June to August 2025 (MWh)",JEA summer
+eia930_daily_demand,eia930:LGEE,demand_mwh,2026-01-27T00:00:00Z,156172.0,"LG&E and KU: busiest day, December 2025 to February 2026 (MWh)",LGEE winter
+eia930_daily_demand,eia930:LGEE,demand_mwh,2025-06-25T00:00:00Z,144641.0,"LG&E and KU: busiest day, June to August 2025 (MWh)",LGEE summer
+eia930_daily_demand,eia930:NWMT,demand_mwh,2026-01-23T00:00:00Z,41435.0,"NorthWestern Energy (Montana): busiest day, December 2025 to February 2026 (MWh)",NWMT winter
+eia930_daily_demand,eia930:NWMT,demand_mwh,2025-07-14T00:00:00Z,38434.0,"NorthWestern Energy (Montana): busiest day, June to August 2025 (MWh)",NWMT summer
+eia930_daily_demand,eia930:PSEI,demand_mwh,2026-01-26T00:00:00Z,93727.0,"Puget Sound Energy: busiest day, December 2025 to February 2026 (MWh)",PSEI winter
+eia930_daily_demand,eia930:PSEI,demand_mwh,2025-08-12T00:00:00Z,76032.0,"Puget Sound Energy: busiest day, June to August 2025 (MWh)",PSEI summer
+eia930_daily_demand,eia930:SCL,demand_mwh,2026-01-26T00:00:00Z,35488.0,"Seattle City Light: busiest day, December 2025 to February 2026 (MWh)",SCL winter
+eia930_daily_demand,eia930:SCL,demand_mwh,2025-08-12T00:00:00Z,28779.0,"Seattle City Light: busiest day, June to August 2025 (MWh)",SCL summer
+eia930_daily_demand,eia930:SEC,demand_mwh,2026-01-19T00:00:00Z,10412.0,"Seminole Electric Cooperative: busiest day, December 2025 to February 2026 (MWh)",SEC winter
+eia930_daily_demand,eia930:SEC,demand_mwh,2025-07-28T00:00:00Z,8488.0,"Seminole Electric Cooperative: busiest day, June to August 2025 (MWh)",SEC summer
+eia930_daily_demand,eia930:SOCO,demand_mwh,2026-02-01T00:00:00Z,943807.0,"Southern Company: busiest day, December 2025 to February 2026 (MWh)",SOCO winter
+eia930_daily_demand,eia930:SOCO,demand_mwh,2025-07-29T00:00:00Z,893292.0,"Southern Company: busiest day, June to August 2025 (MWh)",SOCO summer
+eia930_daily_demand,eia930:TAL,demand_mwh,2026-02-01T00:00:00Z,12614.0,"the City of Tallahassee: busiest day, December 2025 to February 2026 (MWh)",TAL winter
+eia930_daily_demand,eia930:TAL,demand_mwh,2025-07-21T00:00:00Z,11188.0,"the City of Tallahassee: busiest day, June to August 2025 (MWh)",TAL summer
+eia930_daily_demand,eia930:TEC,demand_mwh,2026-02-01T00:00:00Z,84600.0,"Tampa Electric: busiest day, December 2025 to February 2026 (MWh)",TEC winter
+eia930_daily_demand,eia930:TEC,demand_mwh,2025-07-28T00:00:00Z,84070.0,"Tampa Electric: busiest day, June to August 2025 (MWh)",TEC summer
+eia930_daily_demand,eia930:TPWR,demand_mwh,2026-01-26T00:00:00Z,17656.0,"Tacoma Power: busiest day, December 2025 to February 2026 (MWh)",TPWR winter
+eia930_daily_demand,eia930:TPWR,demand_mwh,2025-08-12T00:00:00Z,13151.0,"Tacoma Power: busiest day, June to August 2025 (MWh)",TPWR summer
+eia930_daily_demand,eia930:TVA,demand_mwh,2026-01-31T00:00:00Z,713944.0,"the Tennessee Valley Authority: busiest day, December 2025 to February 2026 (MWh)",TVA winter
+eia930_daily_demand,eia930:TVA,demand_mwh,2025-07-30T00:00:00Z,620527.0,"the Tennessee Valley Authority: busiest day, June to August 2025 (MWh)",TVA summer
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-27T00:00:00Z,14499670.0,"the lower 48: busiest day, December 2025 to February 2026 (MWh)",US48 winter
+eia930_daily_demand,eia930:US48,demand_mwh,2025-07-29T00:00:00Z,15349589.0,"the lower 48: busiest day, June to August 2025 (MWh)",US48 summer

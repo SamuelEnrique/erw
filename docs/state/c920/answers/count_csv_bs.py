@@ -248,6 +248,7 @@ def q1365():
         put("q1365", f"weeks_{y}", len(w)); put("q1365", f"count_{y}", sum(1 for v in w.values() if v < 3))
         put("q1365", f"mean_{y}", sum(w.values()) / len(w)); put("q1365", f"low_{y}", min(w.values())); put("q1365", f"low_week_{y}", top(w, False))
         put("q1365", f"high_{y}", max(w.values())); put("q1365", f"high_week_{y}", top(w))
+        put("q1365", f"under3_weeks_{y}", " ".join(sorted(d for d, v in w.items() if v < 3)))
 
 
 # ---------------- BS2. The holidays and the winter on the grid

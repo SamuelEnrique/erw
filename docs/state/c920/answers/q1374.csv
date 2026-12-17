@@ -1,0 +1,43 @@
+# Chain 920, q1374: In how many states is there a solar farm of 100 MW or more in the US solar facilities database of October 2026, against those in service by the end of 2019?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:31:38Z
+# Careful: The US Large-Scale Solar Photovoltaic Database (USGS and Lawrence Berkeley National Laboratory), October 2026: facilities of 100 MW AC or more by state, and those whose project year is 2019 or before. Facilities of 1 MW DC or more are in the database.
+# uspvdb_solar_facilities: Retrieved: 20261023T053532Z (UTC) by warehouse/connectors/uspvdb.py; 1 pages of 10
+# uspvdb_solar_facilities: Source: usgs:uspvdb U.S. Geological Survey and Lawrence Berkeley National Laboratory, U.S. Large-Scale Solar Photovoltaic Database (API v1), https://energy.usgs.gov/uspvdb/
+# uspvdb_solar_facilities: File holds 6611 rows, one snapshot; the previous file held 6611 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+uspvdb_solar_facilities,uspvdb:state:AL,facilities_100mw,2026-10-23T00:00:00Z,2.0,Alabama: solar facilities of 100 MW AC or more,AL
+uspvdb_solar_facilities,uspvdb:state:AR,facilities_100mw,2026-10-23T00:00:00Z,11.0,Arkansas: solar facilities of 100 MW AC or more,AR
+uspvdb_solar_facilities,uspvdb:state:AZ,facilities_100mw,2026-10-23T00:00:00Z,22.0,Arizona: solar facilities of 100 MW AC or more,AZ
+uspvdb_solar_facilities,uspvdb:state:CA,facilities_100mw,2026-10-23T00:00:00Z,86.0,California: solar facilities of 100 MW AC or more,CA
+uspvdb_solar_facilities,uspvdb:state:CO,facilities_100mw,2026-10-23T00:00:00Z,7.0,Colorado: solar facilities of 100 MW AC or more,CO
+uspvdb_solar_facilities,uspvdb:state:CT,facilities_100mw,2026-10-23T00:00:00Z,1.0,Connecticut: solar facilities of 100 MW AC or more,CT
+uspvdb_solar_facilities,uspvdb:state:GA,facilities_100mw,2026-10-23T00:00:00Z,22.0,Georgia: solar facilities of 100 MW AC or more,GA
+uspvdb_solar_facilities,uspvdb:state:HI,facilities_100mw,2026-10-23T00:00:00Z,1.0,Hawaii: solar facilities of 100 MW AC or more,HI
+uspvdb_solar_facilities,uspvdb:state:IA,facilities_100mw,2026-10-23T00:00:00Z,4.0,Iowa: solar facilities of 100 MW AC or more,IA
+uspvdb_solar_facilities,uspvdb:state:ID,facilities_100mw,2026-10-23T00:00:00Z,3.0,Idaho: solar facilities of 100 MW AC or more,ID
+uspvdb_solar_facilities,uspvdb:state:IL,facilities_100mw,2026-10-23T00:00:00Z,11.0,Illinois: solar facilities of 100 MW AC or more,IL
+uspvdb_solar_facilities,uspvdb:state:IN,facilities_100mw,2026-10-23T00:00:00Z,15.0,Indiana: solar facilities of 100 MW AC or more,IN
+uspvdb_solar_facilities,uspvdb:state:KS,facilities_100mw,2026-10-23T00:00:00Z,1.0,Kansas: solar facilities of 100 MW AC or more,KS
+uspvdb_solar_facilities,uspvdb:state:KY,facilities_100mw,2026-10-23T00:00:00Z,4.0,Kentucky: solar facilities of 100 MW AC or more,KY
+uspvdb_solar_facilities,uspvdb:state:LA,facilities_100mw,2026-10-23T00:00:00Z,5.0,Louisiana: solar facilities of 100 MW AC or more,LA
+uspvdb_solar_facilities,uspvdb:state:ME,facilities_100mw,2026-10-23T00:00:00Z,1.0,Maine: solar facilities of 100 MW AC or more,ME
+uspvdb_solar_facilities,uspvdb:state:MI,facilities_100mw,2026-10-23T00:00:00Z,8.0,Michigan: solar facilities of 100 MW AC or more,MI
+uspvdb_solar_facilities,uspvdb:state:MN,facilities_100mw,2026-10-23T00:00:00Z,2.0,Minnesota: solar facilities of 100 MW AC or more,MN
+uspvdb_solar_facilities,uspvdb:state:MO,facilities_100mw,2026-10-23T00:00:00Z,4.0,Missouri: solar facilities of 100 MW AC or more,MO
+uspvdb_solar_facilities,uspvdb:state:MS,facilities_100mw,2026-10-23T00:00:00Z,7.0,Mississippi: solar facilities of 100 MW AC or more,MS
+uspvdb_solar_facilities,uspvdb:state:NC,facilities_100mw,2026-10-23T00:00:00Z,3.0,North Carolina: solar facilities of 100 MW AC or more,NC
+uspvdb_solar_facilities,uspvdb:state:NM,facilities_100mw,2026-10-23T00:00:00Z,8.0,New Mexico: solar facilities of 100 MW AC or more,NM
+uspvdb_solar_facilities,uspvdb:state:NV,facilities_100mw,2026-10-23T00:00:00Z,20.0,Nevada: solar facilities of 100 MW AC or more,NV
+uspvdb_solar_facilities,uspvdb:state:NY,facilities_100mw,2026-10-23T00:00:00Z,1.0,New York: solar facilities of 100 MW AC or more,NY
+uspvdb_solar_facilities,uspvdb:state:OH,facilities_100mw,2026-10-23T00:00:00Z,18.0,Ohio: solar facilities of 100 MW AC or more,OH
+uspvdb_solar_facilities,uspvdb:state:OK,facilities_100mw,2026-10-23T00:00:00Z,2.0,Oklahoma: solar facilities of 100 MW AC or more,OK
+uspvdb_solar_facilities,uspvdb:state:OR,facilities_100mw,2026-10-23T00:00:00Z,2.0,Oregon: solar facilities of 100 MW AC or more,OR
+uspvdb_solar_facilities,uspvdb:state:PA,facilities_100mw,2026-10-23T00:00:00Z,3.0,Pennsylvania: solar facilities of 100 MW AC or more,PA
+uspvdb_solar_facilities,uspvdb:state:SD,facilities_100mw,2026-10-23T00:00:00Z,1.0,South Dakota: solar facilities of 100 MW AC or more,SD
+uspvdb_solar_facilities,uspvdb:state:TN,facilities_100mw,2026-10-23T00:00:00Z,2.0,Tennessee: solar facilities of 100 MW AC or more,TN
+uspvdb_solar_facilities,uspvdb:state:TX,facilities_100mw,2026-10-23T00:00:00Z,101.0,Texas: solar facilities of 100 MW AC or more,TX
+uspvdb_solar_facilities,uspvdb:state:UT,facilities_100mw,2026-10-23T00:00:00Z,3.0,Utah: solar facilities of 100 MW AC or more,UT
+uspvdb_solar_facilities,uspvdb:state:VA,facilities_100mw,2026-10-23T00:00:00Z,13.0,Virginia: solar facilities of 100 MW AC or more,VA
+uspvdb_solar_facilities,uspvdb:state:WA,facilities_100mw,2026-10-23T00:00:00Z,1.0,Washington: solar facilities of 100 MW AC or more,WA
+uspvdb_solar_facilities,uspvdb:state:WI,facilities_100mw,2026-10-23T00:00:00Z,10.0,Wisconsin: solar facilities of 100 MW AC or more,WI
+uspvdb_solar_facilities,uspvdb:state:WY,facilities_100mw,2026-10-23T00:00:00Z,1.0,Wyoming: solar facilities of 100 MW AC or more,WY

@@ -1,0 +1,111 @@
+# Chain 920, q1363: In how many states (DC counted) did homes pay less for a kilowatt-hour of electricity in September 2026 than in September 2023, in dollars as paid?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:31:38Z
+# Careful: EIA's average price of electricity to homes, September 2026 against September 2023, dollars as paid, not adjusted for inflation; September 2026 is preliminary.
+# eia_retail_electricity_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_retail_electricity_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_electricity_prices: Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
+table,entity,variable,ts_utc,value,role,label
+eia_retail_electricity_prices,eia:retail_price:AK:RES,retail_price,2023-09-01T00:00:00Z,245.7,"Alaska: price to homes, September 2023 (USD/MWh)",AK 2023
+eia_retail_electricity_prices,eia:retail_price:AK:RES,retail_price,2026-09-01T00:00:00Z,280.0,"Alaska: price to homes, September 2026 (USD/MWh)",AK 2026
+eia_retail_electricity_prices,eia:retail_price:AL:RES,retail_price,2023-09-01T00:00:00Z,148.9,"Alabama: price to homes, September 2023 (USD/MWh)",AL 2023
+eia_retail_electricity_prices,eia:retail_price:AL:RES,retail_price,2026-09-01T00:00:00Z,166.4,"Alabama: price to homes, September 2026 (USD/MWh)",AL 2026
+eia_retail_electricity_prices,eia:retail_price:AR:RES,retail_price,2023-09-01T00:00:00Z,126.9,"Arkansas: price to homes, September 2023 (USD/MWh)",AR 2023
+eia_retail_electricity_prices,eia:retail_price:AR:RES,retail_price,2026-09-01T00:00:00Z,145.4,"Arkansas: price to homes, September 2026 (USD/MWh)",AR 2026
+eia_retail_electricity_prices,eia:retail_price:AZ:RES,retail_price,2023-09-01T00:00:00Z,143.8,"Arizona: price to homes, September 2023 (USD/MWh)",AZ 2023
+eia_retail_electricity_prices,eia:retail_price:AZ:RES,retail_price,2026-09-01T00:00:00Z,149.2,"Arizona: price to homes, September 2026 (USD/MWh)",AZ 2026
+eia_retail_electricity_prices,eia:retail_price:CA:RES,retail_price,2023-09-01T00:00:00Z,300.1,"California: price to homes, September 2023 (USD/MWh)",CA 2023
+eia_retail_electricity_prices,eia:retail_price:CA:RES,retail_price,2026-09-01T00:00:00Z,308.6,"California: price to homes, September 2026 (USD/MWh)",CA 2026
+eia_retail_electricity_prices,eia:retail_price:CO:RES,retail_price,2023-09-01T00:00:00Z,150.3,"Colorado: price to homes, September 2023 (USD/MWh)",CO 2023
+eia_retail_electricity_prices,eia:retail_price:CO:RES,retail_price,2026-09-01T00:00:00Z,178.8,"Colorado: price to homes, September 2026 (USD/MWh)",CO 2026
+eia_retail_electricity_prices,eia:retail_price:CT:RES,retail_price,2023-09-01T00:00:00Z,293.1,"Connecticut: price to homes, September 2023 (USD/MWh)",CT 2023
+eia_retail_electricity_prices,eia:retail_price:CT:RES,retail_price,2026-09-01T00:00:00Z,270.9,"Connecticut: price to homes, September 2026 (USD/MWh)",CT 2026
+eia_retail_electricity_prices,eia:retail_price:DC:RES,retail_price,2023-09-01T00:00:00Z,162.9,"the District of Columbia: price to homes, September 2023 (USD/MWh)",DC 2023
+eia_retail_electricity_prices,eia:retail_price:DC:RES,retail_price,2026-09-01T00:00:00Z,258.2,"the District of Columbia: price to homes, September 2026 (USD/MWh)",DC 2026
+eia_retail_electricity_prices,eia:retail_price:DE:RES,retail_price,2023-09-01T00:00:00Z,158.1,"Delaware: price to homes, September 2023 (USD/MWh)",DE 2023
+eia_retail_electricity_prices,eia:retail_price:DE:RES,retail_price,2026-09-01T00:00:00Z,188.9,"Delaware: price to homes, September 2026 (USD/MWh)",DE 2026
+eia_retail_electricity_prices,eia:retail_price:FL:RES,retail_price,2023-09-01T00:00:00Z,154.8,"Florida: price to homes, September 2023 (USD/MWh)",FL 2023
+eia_retail_electricity_prices,eia:retail_price:FL:RES,retail_price,2026-09-01T00:00:00Z,147.4,"Florida: price to homes, September 2026 (USD/MWh)",FL 2026
+eia_retail_electricity_prices,eia:retail_price:GA:RES,retail_price,2023-09-01T00:00:00Z,139.7,"Georgia: price to homes, September 2023 (USD/MWh)",GA 2023
+eia_retail_electricity_prices,eia:retail_price:GA:RES,retail_price,2026-09-01T00:00:00Z,162.7,"Georgia: price to homes, September 2026 (USD/MWh)",GA 2026
+eia_retail_electricity_prices,eia:retail_price:HI:RES,retail_price,2023-09-01T00:00:00Z,415.2,"Hawaii: price to homes, September 2023 (USD/MWh)",HI 2023
+eia_retail_electricity_prices,eia:retail_price:HI:RES,retail_price,2026-09-01T00:00:00Z,483.1,"Hawaii: price to homes, September 2026 (USD/MWh)",HI 2026
+eia_retail_electricity_prices,eia:retail_price:IA:RES,retail_price,2023-09-01T00:00:00Z,141.2,"Iowa: price to homes, September 2023 (USD/MWh)",IA 2023
+eia_retail_electricity_prices,eia:retail_price:IA:RES,retail_price,2026-09-01T00:00:00Z,149.9,"Iowa: price to homes, September 2026 (USD/MWh)",IA 2026
+eia_retail_electricity_prices,eia:retail_price:ID:RES,retail_price,2023-09-01T00:00:00Z,115.3,"Idaho: price to homes, September 2023 (USD/MWh)",ID 2023
+eia_retail_electricity_prices,eia:retail_price:ID:RES,retail_price,2026-09-01T00:00:00Z,143.9,"Idaho: price to homes, September 2026 (USD/MWh)",ID 2026
+eia_retail_electricity_prices,eia:retail_price:IL:RES,retail_price,2023-09-01T00:00:00Z,147.0,"Illinois: price to homes, September 2023 (USD/MWh)",IL 2023
+eia_retail_electricity_prices,eia:retail_price:IL:RES,retail_price,2026-09-01T00:00:00Z,191.4,"Illinois: price to homes, September 2026 (USD/MWh)",IL 2026
+eia_retail_electricity_prices,eia:retail_price:IN:RES,retail_price,2023-09-01T00:00:00Z,141.0,"Indiana: price to homes, September 2023 (USD/MWh)",IN 2023
+eia_retail_electricity_prices,eia:retail_price:IN:RES,retail_price,2026-09-01T00:00:00Z,170.5,"Indiana: price to homes, September 2026 (USD/MWh)",IN 2026
+eia_retail_electricity_prices,eia:retail_price:KS:RES,retail_price,2023-09-01T00:00:00Z,132.0,"Kansas: price to homes, September 2023 (USD/MWh)",KS 2023
+eia_retail_electricity_prices,eia:retail_price:KS:RES,retail_price,2026-09-01T00:00:00Z,158.3,"Kansas: price to homes, September 2026 (USD/MWh)",KS 2026
+eia_retail_electricity_prices,eia:retail_price:KY:RES,retail_price,2023-09-01T00:00:00Z,126.1,"Kentucky: price to homes, September 2023 (USD/MWh)",KY 2023
+eia_retail_electricity_prices,eia:retail_price:KY:RES,retail_price,2026-09-01T00:00:00Z,135.4,"Kentucky: price to homes, September 2026 (USD/MWh)",KY 2026
+eia_retail_electricity_prices,eia:retail_price:LA:RES,retail_price,2023-09-01T00:00:00Z,114.2,"Louisiana: price to homes, September 2023 (USD/MWh)",LA 2023
+eia_retail_electricity_prices,eia:retail_price:LA:RES,retail_price,2026-09-01T00:00:00Z,133.3,"Louisiana: price to homes, September 2026 (USD/MWh)",LA 2026
+eia_retail_electricity_prices,eia:retail_price:MA:RES,retail_price,2023-09-01T00:00:00Z,281.8,"Massachusetts: price to homes, September 2023 (USD/MWh)",MA 2023
+eia_retail_electricity_prices,eia:retail_price:MA:RES,retail_price,2026-09-01T00:00:00Z,309.7,"Massachusetts: price to homes, September 2026 (USD/MWh)",MA 2026
+eia_retail_electricity_prices,eia:retail_price:MD:RES,retail_price,2023-09-01T00:00:00Z,169.5,"Maryland: price to homes, September 2023 (USD/MWh)",MD 2023
+eia_retail_electricity_prices,eia:retail_price:MD:RES,retail_price,2026-09-01T00:00:00Z,215.4,"Maryland: price to homes, September 2026 (USD/MWh)",MD 2026
+eia_retail_electricity_prices,eia:retail_price:ME:RES,retail_price,2023-09-01T00:00:00Z,267.9,"Maine: price to homes, September 2023 (USD/MWh)",ME 2023
+eia_retail_electricity_prices,eia:retail_price:ME:RES,retail_price,2026-09-01T00:00:00Z,312.9,"Maine: price to homes, September 2026 (USD/MWh)",ME 2026
+eia_retail_electricity_prices,eia:retail_price:MI:RES,retail_price,2023-09-01T00:00:00Z,194.9,"Michigan: price to homes, September 2023 (USD/MWh)",MI 2023
+eia_retail_electricity_prices,eia:retail_price:MI:RES,retail_price,2026-09-01T00:00:00Z,231.7,"Michigan: price to homes, September 2026 (USD/MWh)",MI 2026
+eia_retail_electricity_prices,eia:retail_price:MN:RES,retail_price,2023-09-01T00:00:00Z,154.4,"Minnesota: price to homes, September 2023 (USD/MWh)",MN 2023
+eia_retail_electricity_prices,eia:retail_price:MN:RES,retail_price,2026-09-01T00:00:00Z,173.7,"Minnesota: price to homes, September 2026 (USD/MWh)",MN 2026
+eia_retail_electricity_prices,eia:retail_price:MO:RES,retail_price,2023-09-01T00:00:00Z,140.3,"Missouri: price to homes, September 2023 (USD/MWh)",MO 2023
+eia_retail_electricity_prices,eia:retail_price:MO:RES,retail_price,2026-09-01T00:00:00Z,160.1,"Missouri: price to homes, September 2026 (USD/MWh)",MO 2026
+eia_retail_electricity_prices,eia:retail_price:MS:RES,retail_price,2023-09-01T00:00:00Z,128.5,"Mississippi: price to homes, September 2023 (USD/MWh)",MS 2023
+eia_retail_electricity_prices,eia:retail_price:MS:RES,retail_price,2026-09-01T00:00:00Z,144.7,"Mississippi: price to homes, September 2026 (USD/MWh)",MS 2026
+eia_retail_electricity_prices,eia:retail_price:MT:RES,retail_price,2023-09-01T00:00:00Z,131.5,"Montana: price to homes, September 2023 (USD/MWh)",MT 2023
+eia_retail_electricity_prices,eia:retail_price:MT:RES,retail_price,2026-09-01T00:00:00Z,156.9,"Montana: price to homes, September 2026 (USD/MWh)",MT 2026
+eia_retail_electricity_prices,eia:retail_price:NC:RES,retail_price,2023-09-01T00:00:00Z,137.2,"North Carolina: price to homes, September 2023 (USD/MWh)",NC 2023
+eia_retail_electricity_prices,eia:retail_price:NC:RES,retail_price,2026-09-01T00:00:00Z,154.1,"North Carolina: price to homes, September 2026 (USD/MWh)",NC 2026
+eia_retail_electricity_prices,eia:retail_price:ND:RES,retail_price,2023-09-01T00:00:00Z,128.3,"North Dakota: price to homes, September 2023 (USD/MWh)",ND 2023
+eia_retail_electricity_prices,eia:retail_price:ND:RES,retail_price,2026-09-01T00:00:00Z,142.9,"North Dakota: price to homes, September 2026 (USD/MWh)",ND 2026
+eia_retail_electricity_prices,eia:retail_price:NE:RES,retail_price,2023-09-01T00:00:00Z,123.2,"Nebraska: price to homes, September 2023 (USD/MWh)",NE 2023
+eia_retail_electricity_prices,eia:retail_price:NE:RES,retail_price,2026-09-01T00:00:00Z,138.7,"Nebraska: price to homes, September 2026 (USD/MWh)",NE 2026
+eia_retail_electricity_prices,eia:retail_price:NH:RES,retail_price,2023-09-01T00:00:00Z,232.4,"New Hampshire: price to homes, September 2023 (USD/MWh)",NH 2023
+eia_retail_electricity_prices,eia:retail_price:NH:RES,retail_price,2026-09-01T00:00:00Z,291.7,"New Hampshire: price to homes, September 2026 (USD/MWh)",NH 2026
+eia_retail_electricity_prices,eia:retail_price:NJ:RES,retail_price,2023-09-01T00:00:00Z,179.7,"New Jersey: price to homes, September 2023 (USD/MWh)",NJ 2023
+eia_retail_electricity_prices,eia:retail_price:NJ:RES,retail_price,2026-09-01T00:00:00Z,246.4,"New Jersey: price to homes, September 2026 (USD/MWh)",NJ 2026
+eia_retail_electricity_prices,eia:retail_price:NM:RES,retail_price,2023-09-01T00:00:00Z,148.8,"New Mexico: price to homes, September 2023 (USD/MWh)",NM 2023
+eia_retail_electricity_prices,eia:retail_price:NM:RES,retail_price,2026-09-01T00:00:00Z,169.6,"New Mexico: price to homes, September 2026 (USD/MWh)",NM 2026
+eia_retail_electricity_prices,eia:retail_price:NV:RES,retail_price,2023-09-01T00:00:00Z,169.4,"Nevada: price to homes, September 2023 (USD/MWh)",NV 2023
+eia_retail_electricity_prices,eia:retail_price:NV:RES,retail_price,2026-09-01T00:00:00Z,132.5,"Nevada: price to homes, September 2026 (USD/MWh)",NV 2026
+eia_retail_electricity_prices,eia:retail_price:NY:RES,retail_price,2023-09-01T00:00:00Z,232.4,"New York: price to homes, September 2023 (USD/MWh)",NY 2023
+eia_retail_electricity_prices,eia:retail_price:NY:RES,retail_price,2026-09-01T00:00:00Z,284.2,"New York: price to homes, September 2026 (USD/MWh)",NY 2026
+eia_retail_electricity_prices,eia:retail_price:OH:RES,retail_price,2023-09-01T00:00:00Z,155.9,"Ohio: price to homes, September 2023 (USD/MWh)",OH 2023
+eia_retail_electricity_prices,eia:retail_price:OH:RES,retail_price,2026-09-01T00:00:00Z,190.9,"Ohio: price to homes, September 2026 (USD/MWh)",OH 2026
+eia_retail_electricity_prices,eia:retail_price:OK:RES,retail_price,2023-09-01T00:00:00Z,130.3,"Oklahoma: price to homes, September 2023 (USD/MWh)",OK 2023
+eia_retail_electricity_prices,eia:retail_price:OK:RES,retail_price,2026-09-01T00:00:00Z,152.2,"Oklahoma: price to homes, September 2026 (USD/MWh)",OK 2026
+eia_retail_electricity_prices,eia:retail_price:OR:RES,retail_price,2023-09-01T00:00:00Z,131.9,"Oregon: price to homes, September 2023 (USD/MWh)",OR 2023
+eia_retail_electricity_prices,eia:retail_price:OR:RES,retail_price,2026-09-01T00:00:00Z,157.3,"Oregon: price to homes, September 2026 (USD/MWh)",OR 2026
+eia_retail_electricity_prices,eia:retail_price:PA:RES,retail_price,2023-09-01T00:00:00Z,180.2,"Pennsylvania: price to homes, September 2023 (USD/MWh)",PA 2023
+eia_retail_electricity_prices,eia:retail_price:PA:RES,retail_price,2026-09-01T00:00:00Z,222.0,"Pennsylvania: price to homes, September 2026 (USD/MWh)",PA 2026
+eia_retail_electricity_prices,eia:retail_price:RI:RES,retail_price,2023-09-01T00:00:00Z,252.7,"Rhode Island: price to homes, September 2023 (USD/MWh)",RI 2023
+eia_retail_electricity_prices,eia:retail_price:RI:RES,retail_price,2026-09-01T00:00:00Z,299.3,"Rhode Island: price to homes, September 2026 (USD/MWh)",RI 2026
+eia_retail_electricity_prices,eia:retail_price:SC:RES,retail_price,2023-09-01T00:00:00Z,140.4,"South Carolina: price to homes, September 2023 (USD/MWh)",SC 2023
+eia_retail_electricity_prices,eia:retail_price:SC:RES,retail_price,2026-09-01T00:00:00Z,165.0,"South Carolina: price to homes, September 2026 (USD/MWh)",SC 2026
+eia_retail_electricity_prices,eia:retail_price:SD:RES,retail_price,2023-09-01T00:00:00Z,132.4,"South Dakota: price to homes, September 2023 (USD/MWh)",SD 2023
+eia_retail_electricity_prices,eia:retail_price:SD:RES,retail_price,2026-09-01T00:00:00Z,163.1,"South Dakota: price to homes, September 2026 (USD/MWh)",SD 2026
+eia_retail_electricity_prices,eia:retail_price:TN:RES,retail_price,2023-09-01T00:00:00Z,117.8,"Tennessee: price to homes, September 2023 (USD/MWh)",TN 2023
+eia_retail_electricity_prices,eia:retail_price:TN:RES,retail_price,2026-09-01T00:00:00Z,132.9,"Tennessee: price to homes, September 2026 (USD/MWh)",TN 2026
+eia_retail_electricity_prices,eia:retail_price:TX:RES,retail_price,2023-09-01T00:00:00Z,146.8,"Texas: price to homes, September 2023 (USD/MWh)",TX 2023
+eia_retail_electricity_prices,eia:retail_price:TX:RES,retail_price,2026-09-01T00:00:00Z,159.1,"Texas: price to homes, September 2026 (USD/MWh)",TX 2026
+eia_retail_electricity_prices,eia:retail_price:UT:RES,retail_price,2023-09-01T00:00:00Z,118.5,"Utah: price to homes, September 2023 (USD/MWh)",UT 2023
+eia_retail_electricity_prices,eia:retail_price:UT:RES,retail_price,2026-09-01T00:00:00Z,134.1,"Utah: price to homes, September 2026 (USD/MWh)",UT 2026
+eia_retail_electricity_prices,eia:retail_price:VA:RES,retail_price,2023-09-01T00:00:00Z,146.9,"Virginia: price to homes, September 2023 (USD/MWh)",VA 2023
+eia_retail_electricity_prices,eia:retail_price:VA:RES,retail_price,2026-09-01T00:00:00Z,177.4,"Virginia: price to homes, September 2026 (USD/MWh)",VA 2026
+eia_retail_electricity_prices,eia:retail_price:VT:RES,retail_price,2023-09-01T00:00:00Z,212.1,"Vermont: price to homes, September 2023 (USD/MWh)",VT 2023
+eia_retail_electricity_prices,eia:retail_price:VT:RES,retail_price,2026-09-01T00:00:00Z,248.3,"Vermont: price to homes, September 2026 (USD/MWh)",VT 2026
+eia_retail_electricity_prices,eia:retail_price:WA:RES,retail_price,2023-09-01T00:00:00Z,113.8,"Washington: price to homes, September 2023 (USD/MWh)",WA 2023
+eia_retail_electricity_prices,eia:retail_price:WA:RES,retail_price,2026-09-01T00:00:00Z,150.0,"Washington: price to homes, September 2026 (USD/MWh)",WA 2026
+eia_retail_electricity_prices,eia:retail_price:WI:RES,retail_price,2023-09-01T00:00:00Z,174.1,"Wisconsin: price to homes, September 2023 (USD/MWh)",WI 2023
+eia_retail_electricity_prices,eia:retail_price:WI:RES,retail_price,2026-09-01T00:00:00Z,194.2,"Wisconsin: price to homes, September 2026 (USD/MWh)",WI 2026
+eia_retail_electricity_prices,eia:retail_price:WV:RES,retail_price,2023-09-01T00:00:00Z,143.5,"West Virginia: price to homes, September 2023 (USD/MWh)",WV 2023
+eia_retail_electricity_prices,eia:retail_price:WV:RES,retail_price,2026-09-01T00:00:00Z,162.3,"West Virginia: price to homes, September 2026 (USD/MWh)",WV 2026
+eia_retail_electricity_prices,eia:retail_price:WY:RES,retail_price,2023-09-01T00:00:00Z,126.4,"Wyoming: price to homes, September 2023 (USD/MWh)",WY 2023
+eia_retail_electricity_prices,eia:retail_price:WY:RES,retail_price,2026-09-01T00:00:00Z,149.6,"Wyoming: price to homes, September 2026 (USD/MWh)",WY 2026
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2023-09-01T00:00:00Z,162.7,"the US: price to homes, September 2023 (USD/MWh)",US 2023
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2026-09-01T00:00:00Z,181.7,"the US: price to homes, September 2026 (USD/MWh)",US 2026

@@ -1,0 +1,759 @@
+{
+ "built": "2026-12-17T05:31:38Z",
+ "tables": {
+  "eia_retail_electricity_prices": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+   "# File holds 114946 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 114946 rows: 114946 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_gas_prices_state_monthly": [
+   "# Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30",
+   "# Source: eia:natural-gas/pri/sum U.S. Energy Information Administration, Natural Gas Monthly, prices by state (API v2, route natural-gas/pri/sum), https://www.eia.gov/naturalgas/monthly/",
+   "# File holds 72550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_regional_retail_fuel_prices": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T085310Z (UTC) by warehouse/connectors/eia_board.py",
+   "# Source: eia:petroleum/pri/gnd:regional EIA, Gasoline and Diesel Fuel Update (weekly retail prices), https://www.eia.gov/petroleum/gasdiesel/",
+   "# File holds 16599 rows, 2019-01-07T00:00:00Z to 2026-12-14T00:00:00Z. This run wrote 16599 rows: 16599 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_daily_demand": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T090300Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (332 rows pulled this run and merged; the earlier days as the earlier runs wrote them)",
+   "# Source: eia930:daily_demand U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority (API route electricity/rto/daily-region-data, type D), https://www.eia.gov/electricity/gridmonitor/",
+   "# File holds 195187 rows, 2019-01-01T00:00:00Z to 2026-12-15T00:00:00Z. This run wrote 332 rows: 136 new, 196 replacing earlier rows with the same (entity, variable, ts_utc); 194855 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia861_utility_reliability": [
+   "# Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 90705 rows, 2015-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 90705 rows: 90705 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "noaa_climdiv_state_monthly": [
+   "# Retrieved: 20261023T185222Z (UTC) by warehouse/connectors/noaa_climdiv_states.py; the files: climdiv-norm-pcpnst-v1.0.0-20261006, climdiv-norm-tmpcst-v1.0.0-20261006, climdiv-pcpnst-v1.0.0-20261006, climdiv-tmpcst-v1.0.0-20261006",
+   "# Source: noaa:climdiv NOAA National Centers for Environmental Information, nClimDiv (Vose et al. 2014), statewide files, https://www.ncei.noaa.gov/pub/data/cirs/climdiv/",
+   "# File holds 31458 rows, 2000-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 31458 rows: 31458 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "noaa_cpc_degree_days_daily": [
+   "# Retrieved: 20261023T163023Z (UTC) by warehouse/connectors/noaa_cpc_degree_days.py; the latest file retrieved 2026-10-23T15:22:04Z",
+   "# Source: noaa:cpc_degree_days NOAA Climate Prediction Center, Degree Days Statistics, https://ftp.cpc.ncep.noaa.gov/htdocs/degree_days/weighted/daily_data/",
+   "# File holds 118900 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "uswtdb_wind_turbines": [
+   "# Retrieved: 20261021T183312Z (UTC) by warehouse/connectors/uswtdb.py; 8 requests of 30",
+   "# Source: usgs:uswtdb U.S. Geological Survey, Lawrence Berkeley National Laboratory and American Clean Power Association, U.S. Wind Turbine Database (API v1), https://energywind.usgs.gov/uswtdb/",
+   "# File holds 77839 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "uspvdb_solar_facilities": [
+   "# Retrieved: 20261023T053532Z (UTC) by warehouse/connectors/uspvdb.py; 1 pages of 10",
+   "# Source: usgs:uspvdb U.S. Geological Survey and Lawrence Berkeley National Laboratory, U.S. Large-Scale Solar Photovoltaic Database (API v1), https://energy.usgs.gov/uspvdb/",
+   "# File holds 6611 rows, one snapshot; the previous file held 6611 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nrc_reactor_status": [
+   "# Retrieved: 20261216T184827Z (UTC) by warehouse/connectors/nrc_reactor_status.py",
+   "# Source: nrc:power_reactor_status U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, https://www.nrc.gov/reading-rm/doc-collections/event-status/reactor-status/index",
+   "# File holds 240040 rows, 2020-01-01T00:00:00Z to 2026-12-16T00:00:00Z. This run wrote 34675 rows: 95 new, 34580 replacing earlier rows with the same (entity, variable, ts_utc); 205365 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "afdc_vehicle_registrations_annual": [
+   "# Retrieved: 20261023T195027Z (UTC) by warehouse/connectors/afdc_registrations.py",
+   "# Source: doe:afdc_vehicle_registrations U.S. Department of Energy, Alternative Fuels Data Center, Vehicle Registration Counts by State, https://afdc.energy.gov/vehicle-registration",
+   "# File holds 6240 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860m_operating_generators": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py",
+   "# Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "# File holds 28780 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "owid_ember_electricity_annual": [
+   "# Retrieved: 20261023T233120Z (UTC) by warehouse/connectors/owid_energy.py; the data retrieved 2026-10-23T23:07:14Z, last modified 2026-09-30T14:42:02Z",
+   "# Source: owid:energy Our World in Data, energy dataset (based on Ember's Yearly Electricity Data and Yearly Electricity Data Europe, 2026), https://ourworldindata.org/energy",
+   "# File holds 12406 rows, 1990-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 12406 rows: 0 new, 12406 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_household_electricity_annual": [
+   "# Retrieved: 20261026T031957Z (UTC) by warehouse/connectors/eurostat_household_electricity.py; the file retrieved 2026-10-26T03:16:41Z",
+   "# Source: eurostat:nrg_d_hhq Eurostat, Disaggregated final energy consumption in households, quantities (nrg_d_hhq), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table",
+   "# File holds 3150 rows, 2010-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 3150 rows: 3150 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q1361",
+   "question": "In how many states (DC counted) did homes pay a tenth or more for a kilowatt-hour of electricity in September 2026 than in September 2025?",
+   "status": "answered",
+   "sentence": "Homes paid a tenth or more for a kilowatt-hour in September 2026 than in September 2025 in 4 of the 51 states and DC (Hawaii, Idaho, Maine and South Dakota, Hawaii the most, +22.2%), and less in 9 (Arizona, California, Connecticut, Florida, Nevada, Oregon, Tennessee, Utah and Wyoming); the country paid 18.17 cents against 18.05 (+0.7%). In September 2022 the count had been 25.",
+   "figures": {
+    "held": 51,
+    "count": 4,
+    "list": "HI ID ME SD",
+    "count_fell": 9,
+    "list_fell": "AZ CA CT FL NV OR TN UT WY",
+    "us_2026": 181.7,
+    "us_2025": 180.5,
+    "us_pct": 0.6648199445983272,
+    "HI_pct": 22.210979003288635,
+    "ID_pct": 15.120000000000001,
+    "ME_pct": 12.230989956958371,
+    "SD_pct": 11.103542234332409,
+    "DC_pct": 9.221658206429773,
+    "lowest": "CT",
+    "lowest_pct": -10.917461361394288,
+    "run_count_2019": 0,
+    "run_count_2020": 3,
+    "run_count_2021": 5,
+    "run_count_2022": 25,
+    "run_count_2023": 9,
+    "run_count_2024": 8,
+    "run_count_2025": 11,
+    "run_count_2026": 4
+   },
+   "spec": [],
+   "tables": [
+    "eia_retail_electricity_prices"
+   ],
+   "careful": "EIA's average price of electricity to homes (residential revenue over residential sales, every charge on the bill), September of each year, dollars as paid; September 2026 is preliminary. A single month moves with the weather and with when a utility's new rates begin.",
+   "note": ""
+  },
+  {
+   "id": "q1362",
+   "question": "In how many states did homes pay more for natural gas from January to July 2026 than in the same months of 2022, the year of the last price spike?",
+   "status": "answered",
+   "sentence": "Homes paid more for natural gas from January to July 2026 than in the same months of 2022 in 26 of the 36 states held in both years, by the plain mean of the months; the country 19.05 dollars a thousand cubic feet against 16.54 in 2022 and 17.73 in 2025. Oregon rose the most (+41%), Illinois fell the most (-14%).",
+   "figures": {
+    "held": 36,
+    "count": 26,
+    "list": "AK AL AR AZ DC DE GA ID IN KY MA MI MO MS NJ NY OK OR PA TN TX UT VA VT WI WY",
+    "missing": "CA CT FL HI KS LA MD ME NC NH NM OH SC WA WV",
+    "us_2022": 16.537142857142857,
+    "us_2025": 17.73,
+    "us_2026": 19.054285714285715,
+    "held_2025": 36,
+    "count_above_2025": 33,
+    "most": "OR",
+    "most_pct": 41.09970047068894,
+    "least": "IL",
+    "least_pct": -14.012950356964971
+   },
+   "spec": [],
+   "tables": [
+    "eia_gas_prices_state_monthly"
+   ],
+   "careful": "EIA's price of natural gas delivered to homes by state, dollars a thousand cubic feet, as paid; the plain mean of the seven months January to July, because the table holds no volumes to weight them (EIA's own yearly price is weighted, and winter months weigh most). States with every month of both years; a month EIA withholds has no row.",
+   "note": ""
+  },
+  {
+   "id": "q1363",
+   "question": "In how many states (DC counted) did homes pay less for a kilowatt-hour of electricity in September 2026 than in September 2023, in dollars as paid?",
+   "status": "answered",
+   "sentence": "Homes paid less for a kilowatt-hour in September 2026 than in September 2023 in 3 of the 51 states and DC: Connecticut 27.09 cents against 29.31; Florida 14.74 cents against 15.48; Nevada 13.25 cents against 16.94. In 42 they paid a tenth or more; the country 18.17 cents against 16.27.",
+   "figures": {
+    "held": 51,
+    "count": 3,
+    "list": "CT FL NV",
+    "CT_2023": 293.1,
+    "CT_2026": 270.9,
+    "FL_2023": 154.8,
+    "FL_2026": 147.4,
+    "NV_2023": 169.4,
+    "NV_2026": 132.5,
+    "us_2023": 162.7,
+    "us_2026": 181.7,
+    "count_up_10": 42
+   },
+   "spec": [],
+   "tables": [
+    "eia_retail_electricity_prices"
+   ],
+   "careful": "EIA's average price of electricity to homes, September 2026 against September 2023, dollars as paid, not adjusted for inflation; September 2026 is preliminary.",
+   "note": ""
+  },
+  {
+   "id": "q1364",
+   "question": "In how many of EIA's regions did a gallon of regular gasoline cost less in the week of 7 December 2026 than in the same week of 2025?",
+   "status": "answered",
+   "sentence": "In none of EIA's 9 regions was a gallon of regular gasoline cheaper in the week of 7 December 2026 than a year before: the country paid 3.46 dollars against 2.94 (+18%), from 3.00 on the Gulf Coast to 4.61 on the West Coast; none of the 19 states and cities EIA also prices was cheaper either.",
+   "figures": {
+    "held": 9,
+    "count": 0,
+    "list": "",
+    "R10_2026": 3.425,
+    "R10_2025": 2.892,
+    "R1X_2026": 3.511,
+    "R1X_2025": 2.944,
+    "R1Y_2026": 3.704,
+    "R1Y_2025": 3.035,
+    "R1Z_2026": 3.232,
+    "R1Z_2025": 2.789,
+    "R20_2026": 3.166,
+    "R20_2025": 2.72,
+    "R30_2026": 3.003,
+    "R30_2025": 2.493,
+    "R40_2026": 3.26,
+    "R40_2025": 2.644,
+    "R50_2026": 4.614,
+    "R50_2025": 3.956,
+    "R5XCA_2026": 4.037,
+    "R5XCA_2025": 3.608,
+    "us_2026": 3.464,
+    "us_2025": 2.94,
+    "areas_other": 19,
+    "areas_other_cheaper": 0,
+    "newest_week": "2026-12-14"
+   },
+   "spec": [],
+   "tables": [
+    "eia_regional_retail_fuel_prices"
+   ],
+   "careful": "EIA's weekly retail price of regular gasoline, all formulations, in its regional series (the Petroleum Administration for Defense Districts: the East Coast and its three parts, the Midwest, the Gulf Coast, the Rocky Mountains, the West Coast, and the West Coast without California), the survey Monday of 7 December 2026 against 8 December 2025, dollars a gallon as paid, taxes included.",
+   "note": ""
+  },
+  {
+   "id": "q1365",
+   "question": "In how many weeks of 2026 to 7 December did a gallon of regular gasoline cost Americans less than $3, against the same weeks of 2025?",
+   "status": "answered",
+   "sentence": "A gallon of regular gasoline cost Americans less than $3 in 8 of the 49 weeks of 2026 to 7 December, all of them in January and February (the lowest 2.78, 12 January 2026), against 2 weeks of 2025; but the average week cost 3.85 dollars against 3.11, with a high of 4.50 in the week of 11 May 2026.",
+   "figures": {
+    "weeks_2026": 49,
+    "count_2026": 8,
+    "mean_2026": 3.854428571428571,
+    "low_2026": 2.779,
+    "low_week_2026": "2026-01-12",
+    "high_2026": 4.5,
+    "high_week_2026": "2026-05-11",
+    "under3_weeks_2026": "2026-01-05 2026-01-12 2026-01-19 2026-01-26 2026-02-02 2026-02-09 2026-02-16 2026-02-23",
+    "weeks_2025": 49,
+    "count_2025": 2,
+    "mean_2025": 3.1126938775510204,
+    "low_2025": 2.94,
+    "low_week_2025": "2025-12-08",
+    "high_2025": 3.243,
+    "high_week_2025": "2025-04-07",
+    "under3_weeks_2025": "2025-12-01 2025-12-08",
+    "weeks_2024": 50,
+    "count_2024": 0,
+    "mean_2024": 3.32116,
+    "low_2024": 3.008,
+    "low_week_2024": "2024-12-09",
+    "high_2024": 3.668,
+    "high_week_2024": "2024-04-22",
+    "under3_weeks_2024": ""
+   },
+   "spec": [],
+   "tables": [
+    "eia_regional_retail_fuel_prices"
+   ],
+   "careful": "EIA's weekly US price of regular gasoline, all formulations, dollars a gallon as paid, taxes included; the survey Mondays of 2026 to 7 December, of 2025 to 8 December and of 2024 to 9 December.",
+   "note": ""
+  },
+  {
+   "id": "q1366",
+   "question": "At how many of the grid operators EIA reports was Christmas Day the least-used day of December, in each year from 2019 to 2025?",
+   "status": "answered",
+   "sentence": "Christmas Day was the lower 48's least-used day of December in 4 of the 7 years from 2019 to 2025 (2019, 2021, 2023 and 2025); in 2025 the grid used 16% less than on an average December day. Operator by operator it was the quietest day of December at 11 of 53 in 2019, 4 in 2020, 16 in 2021, 11 in 2022 (on Christmas Day 2022 the lower 48 used 11% more than on its average December day), 22 in 2023, 12 in 2024 and 23 of 49 in 2025.",
+   "figures": {
+    "held_2019": 53,
+    "count_2019": 11,
+    "list_2019": "ERCO FMPP FPL GVL JEA LDWP MISO NYIS PACE PSCO TAL",
+    "us48_low_2019": "2019-12-25",
+    "us48_xmas_pct_2019": -11.782417779381781,
+    "held_2020": 54,
+    "count_2020": 4,
+    "list_2020": "IID ISNE PACE PSCO",
+    "us48_low_2020": "2020-12-12",
+    "us48_xmas_pct_2020": -0.006089094363903591,
+    "held_2021": 53,
+    "count_2021": 16,
+    "list_2021": "AECI EPE ERCO FMPP GVL LDWP LGEE MISO PACE PJM PSCO SPA SWPP TEC TIDC TVA",
+    "us48_low_2021": "2021-12-25",
+    "us48_xmas_pct_2021": -12.390527762087277,
+    "held_2022": 53,
+    "count_2022": 11,
+    "list_2022": "AZPS BANC CISO IID LDWP NEVP PACE SCL SRP TIDC TPWR",
+    "us48_low_2022": "2022-12-31",
+    "us48_xmas_pct_2022": 11.440756643596739,
+    "held_2023": 53,
+    "count_2023": 22,
+    "list_2023": "AZPS CISO DUK EPE FMPP FPC GVL IID ISNE JEA LDWP LGEE MISO NYIS PJM SCEG SOCO SRP TAL TEC TIDC TVA",
+    "us48_low_2023": "2023-12-25",
+    "us48_xmas_pct_2023": -11.487531965622033,
+    "held_2024": 53,
+    "count_2024": 12,
+    "list_2024": "AZPS CISO EPE ERCO FMPP IPCO NWMT SRP TEC TEPC TIDC WALC",
+    "us48_low_2024": "2024-12-29",
+    "us48_xmas_pct_2024": -8.46190285685109,
+    "held_2025": 49,
+    "count_2025": 23,
+    "list_2025": "BANC CISO CPLE CPLW DUK EPE ERCO FPC GVL IPCO JEA LGEE MISO NEVP NYIS PACE PJM SOCO SRP SWPP TEC TVA WACM",
+    "us48_low_2025": "2025-12-25",
+    "us48_xmas_pct_2025": -15.825332968881444
+   },
+   "spec": [],
+   "tables": [
+    "eia930_daily_demand"
+   ],
+   "careful": "EIA-930's daily demand of each balancing authority, MWh over the day; operators holding every day of December that year; EIA's regions and the lower 48 are sums and are left out of the count, and the lower 48 is given beside. A day's total is the sum of the operator's hours, as EIA reports them.",
+   "note": ""
+  },
+  {
+   "id": "q1367",
+   "question": "At how many of the grid operators EIA reports was Thanksgiving Day 2026 the least-used day of November 2026, against Thanksgiving 2025?",
+   "status": "answered",
+   "sentence": "Thanksgiving Day 2026 was the least-used day of November at 0 of the 51 grid operators held, against 3 of 49 in 2025 (Gainesville Regional Utilities, the City of Tallahassee and the Turlock Irrigation District). The lower 48 used 1.4% more than its November average on Thanksgiving 2026, and 1.7% less in 2025.",
+   "figures": {
+    "days_2026": 28,
+    "held_2026": 51,
+    "count_2026": 0,
+    "list_2026": "",
+    "us48_low_2026": "2026-11-08",
+    "us48_tg_pct_2026": 1.4474765788276667,
+    "days_2025": 30,
+    "held_2025": 49,
+    "count_2025": 3,
+    "list_2025": "GVL TAL TIDC",
+    "us48_low_2025": "2025-11-01",
+    "us48_tg_pct_2025": -1.6504101076178723
+   },
+   "spec": [],
+   "tables": [
+    "eia930_daily_demand"
+   ],
+   "careful": "EIA-930's daily demand of each balancing authority, MWh over the day; November's days the lower 48 holds (5 and 6 November 2026 are missing for every operator); operators holding every one of those days. Thanksgiving Day: 26 November 2026, 27 November 2025.",
+   "note": ""
+  },
+  {
+   "id": "q1368",
+   "question": "At how many of the grid operators EIA reports was the busiest day of the winter of 2025 to 2026 (December to February) busier than the busiest day of the summer of 2025 (June to August)?",
+   "status": "answered",
+   "sentence": "The busiest day of the winter of 2025 to 2026 was busier than the busiest day of the summer of 2025 at 23 of the 48 grid operators held, among them ERCOT, the Tennessee Valley Authority, Southern Company, Duke Energy Carolinas and the Bonneville Power Administration; for the lower 48 as a whole winter's busiest day (27 January 2026) was 6% below summer's (29 July 2025).",
+   "figures": {
+    "AECI_pct": 42.81148669139432,
+    "AECI_winter_day": "2026-01-24",
+    "AVA_pct": 5.4409313898082345,
+    "AVA_winter_day": "2026-01-26",
+    "BPAT_pct": 17.5115380285918,
+    "BPAT_winter_day": "2026-01-22",
+    "CHPD_pct": 60.925069380203524,
+    "CHPD_winter_day": "2026-01-25",
+    "CPLE_pct": 21.196867102961182,
+    "CPLE_winter_day": "2026-01-31",
+    "CPLW_pct": 70.01566784175479,
+    "CPLW_winter_day": "2026-02-01",
+    "DOPD_pct": 23.774509803921575,
+    "DOPD_winter_day": "2026-01-26",
+    "DUK_pct": 8.07807032985053,
+    "DUK_winter_day": "2026-01-31",
+    "ERCO_pct": 0.7501192128267054,
+    "ERCO_winter_day": "2026-01-25",
+    "FMPP_pct": 2.927995219599633,
+    "FMPP_winter_day": "2026-02-01",
+    "FPC_pct": 13.629431368374402,
+    "FPC_winter_day": "2026-02-01",
+    "GVL_pct": 0.6572982774252001,
+    "GVL_winter_day": "2026-02-01",
+    "JEA_pct": 15.329021737116166,
+    "JEA_winter_day": "2026-02-01",
+    "LGEE_pct": 7.972151741207534,
+    "LGEE_winter_day": "2026-01-27",
+    "NWMT_pct": 7.808190664515791,
+    "NWMT_winter_day": "2026-01-23",
+    "PSEI_pct": 23.273095538720547,
+    "PSEI_winter_day": "2026-01-26",
+    "SCL_pct": 23.31213732235311,
+    "SCL_winter_day": "2026-01-26",
+    "SEC_pct": 22.66729500471254,
+    "SEC_winter_day": "2026-01-19",
+    "SOCO_pct": 5.654925824926238,
+    "SOCO_winter_day": "2026-02-01",
+    "TAL_pct": 12.745799070432607,
+    "TAL_winter_day": "2026-02-01",
+    "TEC_pct": 0.6304270250981237,
+    "TEC_winter_day": "2026-02-01",
+    "TPWR_pct": 34.25595011786176,
+    "TPWR_winter_day": "2026-01-26",
+    "TVA_pct": 15.05446177200993,
+    "TVA_winter_day": "2026-01-31",
+    "us48_pct": -5.537079852756966,
+    "us48_winter_day": "2026-01-27",
+    "us48_summer_day": "2025-07-29",
+    "held": 48,
+    "count": 23,
+    "list": "AECI AVA BPAT CHPD CPLE CPLW DOPD DUK ERCO FMPP FPC GVL JEA LGEE NWMT PSEI SCL SEC SOCO TAL TEC TPWR TVA"
+   },
+   "spec": [],
+   "tables": [
+    "eia930_daily_demand"
+   ],
+   "careful": "EIA-930's daily demand, MWh over the day: each operator's busiest day of December 2025 to February 2026 against its busiest of June to August 2025; operators holding every day of both. A day's total, not the peak hour.",
+   "note": ""
+  },
+  {
+   "id": "q1369",
+   "question": "At how many utilities with 100,000 customers or more did the average customer go without power for a full day (24 hours) or more in 2024, counting major storms, against 2025?",
+   "status": "answered",
+   "sentence": "At 14 of the 150 utilities with 100,000 customers or more, the average customer went without power for a full day or more in 2024, counting major storms (18.6 million customers), against 2 of 153 in 2025.",
+   "figures": {
+    "held_2024": 150,
+    "count_2024": 14,
+    "list_2024": "Puerto Rico Electric Pwr Authority | CenterPoint Energy | Tampa Electric Co | Duke Energy Carolinas, LLC | Duke Energy Florida, LLC | Clay Electric Cooperative, Inc - (FL) | Cleveland Electric Illum Co | Dominion Energy South Carolina, Inc | Central Maine Power Co | Appalachian Power Co | Entergy Texas Inc. | Carroll Electric Coop Corp - (AR) | Duke Energy Progress - (NC) | Georgia Power Co",
+    "customers_hit_2024": 18644653.0,
+    "2024_15497_hours": 73.58416666666668,
+    "2024_8901_hours": 71.93018333333333,
+    "2024_18454_hours": 70.66149999999999,
+    "2024_5416_hours": 51.05177643257035,
+    "2024_6455_hours": 41.659,
+    "2024_3757_hours": 35.7,
+    "2024_3755_hours": 31.96783333333333,
+    "2024_17539_hours": 31.807833333333335,
+    "count_12h_2024": 24,
+    "held_2025": 153,
+    "count_2025": 2,
+    "list_2025": "Great Lakes Energy Coop | Puerto Rico Electric Pwr Authority",
+    "customers_hit_2025": 1601251.0,
+    "2025_38084_hours": 73.34483333333333,
+    "2025_15497_hours": 59.12133333333334,
+    "count_12h_2025": 8
+   },
+   "spec": [],
+   "tables": [
+    "eia861_utility_reliability"
+   ],
+   "careful": "EIA-861's reliability reports under the IEEE standard: minutes a customer went without power in the year, major event days (large storms) counted, each utility's states weighted by its customers there; utilities with 100,000 customers or more under the standard; a full day is 1,440 minutes. Utilities that report under another standard or none are not counted. Puerto Rico's utility is among them.",
+   "note": ""
+  },
+  {
+   "id": "q1370",
+   "question": "In how many states did the average customer lose power more than twice in 2025, counting major storms, against 2015?",
+   "status": "answered",
+   "sentence": "The average customer lost power more than twice in 2025, counting major storms, in 9 states (Alaska, Arkansas, Hawaii, Louisiana, Maine, Mississippi, Virginia, Vermont and West Virginia), against 7 in 2015; the count was 12 in 2024. The country's average was 1.34 interruptions a customer in 2025, 1.28 in 2015.",
+   "figures": {
+    "held_2015": 51,
+    "count_2015": 7,
+    "list_2015": "AK AL AR LA MS ND WV",
+    "held_2025": 51,
+    "count_2025": 9,
+    "list_2025": "AK AR HI LA ME MS VA VT WV",
+    "run_count_2015": 7,
+    "run_us_2015": 1.2752207291552764,
+    "run_count_2016": 7,
+    "run_us_2016": 1.327358757635843,
+    "run_count_2017": 9,
+    "run_us_2017": 1.4201493074985305,
+    "run_count_2018": 7,
+    "run_us_2018": 1.3404758997517843,
+    "run_count_2019": 6,
+    "run_us_2019": 1.332247465664966,
+    "run_count_2020": 6,
+    "run_us_2020": 1.385204059059689,
+    "run_count_2021": 7,
+    "run_us_2021": 1.4377673060307472,
+    "run_count_2022": 9,
+    "run_us_2022": 1.4260860108102247,
+    "run_count_2023": 10,
+    "run_us_2023": 1.34848746601852,
+    "run_count_2024": 12,
+    "run_us_2024": 1.5314406900885162,
+    "run_count_2025": 9,
+    "run_us_2025": 1.3395624558312331
+   },
+   "spec": [],
+   "tables": [
+    "eia861_utility_reliability"
+   ],
+   "careful": "EIA-861's reliability reports under the IEEE standard: interruptions a customer in the year (SAIFI), major event days counted, each utility weighted by its customers in the state; utilities under another standard or none are not counted (114 million customers in 2015, 131 million in 2025).",
+   "note": ""
+  },
+  {
+   "id": "q1371",
+   "question": "In how many of the 48 contiguous states were January to September 2026 warmer than the 20th-century average of those months, against the same months of 2019?",
+   "status": "answered",
+   "sentence": "Every one of the 48 contiguous states was warmer from January to September 2026 than its 20th-century average for those months, as in 2025; in 2019, 39 were. The contiguous US ran 4.2 degrees Fahrenheit above, the most of any year from 2000 (next 2012, 3.8); Utah the most (6.0), New York the least (1.6).",
+   "figures": {
+    "held_2019": 48,
+    "count_2019": 39,
+    "list_2019": "AL AR AZ CA CO CT DE FL GA ID IL IN KY LA MA MD ME MI MO MS NC NH NJ NM NV NY OH OK OR PA RI SC TN TX UT VA VT WA WV",
+    "us_dev_2019": 0.7522222222222226,
+    "held_2025": 48,
+    "count_2025": 48,
+    "list_2025": "AL AR AZ CA CO CT DE FL GA IA ID IL IN KS KY LA MA MD ME MI MN MO MS MT NC ND NE NH NJ NM NV NY OH OK OR PA RI SC SD TN TX UT VA VT WA WI WV WY",
+    "us_dev_2025": 2.032222222222223,
+    "held_2026": 48,
+    "count_2026": 48,
+    "list_2026": "AL AR AZ CA CO CT DE FL GA IA ID IL IN KS KY LA MA MD ME MI MN MO MS MT NC ND NE NH NJ NM NV NY OH OK OR PA RI SC SD TN TX UT VA VT WA WI WV WY",
+    "us_dev_2026": 4.173333333333334,
+    "warmest": "UT",
+    "warmest_dev": 6.022222222222221,
+    "coolest": "NY",
+    "coolest_dev": 1.6222222222222205,
+    "list_cooler": "",
+    "run_us_dev_2000": 2.425555555555556,
+    "run_us_dev_2001": 1.1822222222222214,
+    "run_us_dev_2002": 1.537777777777777,
+    "run_us_dev_2003": 1.0111111111111117,
+    "run_us_dev_2004": 0.7711111111111096,
+    "run_us_dev_2005": 1.6433333333333335,
+    "run_us_dev_2006": 2.4444444444444433,
+    "run_us_dev_2007": 1.574444444444445,
+    "run_us_dev_2008": 0.21888888888888877,
+    "run_us_dev_2009": 0.7677777777777782,
+    "run_us_dev_2010": 1.0166666666666673,
+    "run_us_dev_2011": 0.9122222222222219,
+    "run_us_dev_2012": 3.756666666666667,
+    "run_us_dev_2013": 0.8044444444444435,
+    "run_us_dev_2014": 0.19111111111110862,
+    "run_us_dev_2015": 1.8311111111111105,
+    "run_us_dev_2016": 2.7299999999999986,
+    "run_us_dev_2017": 2.644444444444443,
+    "run_us_dev_2018": 1.9133333333333329,
+    "run_us_dev_2019": 0.7522222222222226,
+    "run_us_dev_2020": 2.2599999999999993,
+    "run_us_dev_2021": 1.8844444444444441,
+    "run_us_dev_2022": 1.7377777777777783,
+    "run_us_dev_2023": 1.854444444444444,
+    "run_us_dev_2024": 3.101111111111111,
+    "run_us_dev_2025": 2.032222222222223,
+    "run_us_dev_2026": 4.173333333333334
+   },
+   "spec": [],
+   "tables": [
+    "noaa_climdiv_state_monthly"
+   ],
+   "careful": "NOAA's statewide average temperature each month (nClimDiv), less NOAA's 1901 to 2000 mean for that month, averaged over January to September; degrees Fahrenheit; the 48 contiguous states. The months of 2026 are NOAA's first estimates. The table starts in 2000.",
+   "note": ""
+  },
+  {
+   "id": "q1372",
+   "question": "In how many of the 48 contiguous states did homes need more cooling from 1 January to 21 October 2026 than in the same days of 2025?",
+   "status": "answered",
+   "sentence": "Homes needed more cooling from 1 January to 21 October 2026 than in the same days of 2025 in 41 of the 48 contiguous states (all but Connecticut, Maine, New Hampshire, New York, Oregon, Vermont and Washington), and than in 2024 in 39; Texas counted 3,178 cooling degree days against 2,844.",
+   "figures": {
+    "held_vs_2024": 48,
+    "count_vs_2024": 39,
+    "list_vs_2024": "AL AR CA CO DE FL GA IA ID IL IN KS KY LA MD MI MN MO MS MT NC ND NE NJ NM NV OH OK PA RI SC SD TN TX UT VA WI WV WY",
+    "held_vs_2025": 48,
+    "count_vs_2025": 41,
+    "list_vs_2025": "AL AR AZ CA CO DE FL GA IA ID IL IN KS KY LA MA MD MI MN MO MS MT NC ND NE NJ NM NV OH OK PA RI SC SD TN TX UT VA WI WV WY",
+    "TX_2024": 2872.0,
+    "TX_2025": 2844.0,
+    "TX_2026": 3178.0,
+    "FL_2024": 2887.0,
+    "FL_2025": 2818.0,
+    "FL_2026": 2948.0,
+    "AZ_2024": 2739.0,
+    "AZ_2025": 2464.0,
+    "AZ_2026": 2711.0,
+    "NY_2024": 673.0,
+    "NY_2025": 639.0,
+    "NY_2026": 637.0,
+    "OH_2024": 863.0,
+    "OH_2025": 848.0,
+    "OH_2026": 889.0
+   },
+   "spec": [],
+   "tables": [
+    "noaa_cpc_degree_days_daily"
+   ],
+   "careful": "NOAA Climate Prediction Center's population-weighted cooling degree days by state (each day's mean temperature above 65 degrees F, summed), 1 January to 21 October, the newest day held; 29 February 2024 left out so each year counts 294 days; the 48 contiguous states.",
+   "note": ""
+  },
+  {
+   "id": "q1373",
+   "question": "In how many states did at least one new wind turbine enter service in 2025, against 2015, in the US wind turbine database of October 2026?",
+   "status": "answered",
+   "sentence": "New wind turbines entered service in 20 states in 2025 (3,094 turbines, 6,076 MW, New Mexico the most with 828), and 62 more stood offshore in federal waters; against 24 states and 4,304 turbines of 2015 still standing.",
+   "figures": {
+    "count_2015": 24,
+    "list_2015": "AK AZ CA CO CT IA IL IN KS MD ME MN ND NE NH NM NY OH OK SD TX UT WA WY",
+    "turbines_2015": 4304,
+    "mw_2015": 8591.478,
+    "top3_2015": "TX OK KS",
+    "TX_turbines_2015": 1795,
+    "OK_turbines_2015": 709,
+    "KS_turbines_2015": 414,
+    "not_state_2015": "",
+    "count_2025": 20,
+    "list_2025": "AR AZ CA CO IA IL IN KS MD ME MT ND NM NY OH OK OR PA TX WY",
+    "turbines_2025": 3094,
+    "mw_2025": 6075.56,
+    "top3_2025": "NM TX OK",
+    "NM_turbines_2025": 828,
+    "TX_turbines_2025": 507,
+    "OK_turbines_2025": 255,
+    "not_state_2025": "NA/1:62"
+   },
+   "spec": [],
+   "tables": [
+    "uswtdb_wind_turbines"
+   ],
+   "careful": "The US Wind Turbine Database (USGS, Lawrence Berkeley National Laboratory and the American Clean Power Association), October 2026: each turbine's project year, by state. Turbines since taken down are not in it, so the count for 2015 is of turbines of that year still standing. Offshore turbines in federal waters carry no state and are counted apart.",
+   "note": ""
+  },
+  {
+   "id": "q1374",
+   "question": "In how many states is there a solar farm of 100 MW or more in the US solar facilities database of October 2026, against those in service by the end of 2019?",
+   "status": "answered",
+   "sentence": "36 states hold a solar farm of 100 MW or more in the database of October 2026 (406 farms, Texas 101 and California 86), against 12 states with one in service by the end of 2019 (85 farms).",
+   "figures": {
+    "count_2026": 36,
+    "list_2026": "AL AR AZ CA CO CT GA HI IA ID IL IN KS KY LA ME MI MN MO MS NC NM NV NY OH OK OR PA SD TN TX UT VA WA WI WY",
+    "count_2019": 12,
+    "list_2019": "AR AZ CA CO GA MN MS NC NV OR TX VA",
+    "farms_2026": 406,
+    "farms_2019": 85,
+    "TX_farms": 101,
+    "TX_mw": 21501.4,
+    "CA_farms": 86,
+    "CA_mw": 15945.0,
+    "AZ_farms": 22,
+    "AZ_mw": 4267.8,
+    "top3": "TX CA AZ"
+   },
+   "spec": [],
+   "tables": [
+    "uspvdb_solar_facilities"
+   ],
+   "careful": "The US Large-Scale Solar Photovoltaic Database (USGS and Lawrence Berkeley National Laboratory), October 2026: facilities of 100 MW AC or more by state, and those whose project year is 2019 or before. Facilities of 1 MW DC or more are in the database.",
+   "note": ""
+  },
+  {
+   "id": "q1375",
+   "question": "On how many days from 1 January to 11 December 2026 were 10 or more of America's reactors at zero power, against the same days of 2025?",
+   "status": "answered",
+   "sentence": "On 140 of the 344 days held from 1 January to 11 December 2026, 10 or more of America's 95 reactors stood at zero power, against 131 of 345 days in 2025; on average 8.0 a day were down, and 20 at most (20 April 2026).",
+   "figures": {
+    "days_2025": 345,
+    "count_2025": 131,
+    "most_2025": 20,
+    "most_day_2025": "2025-10-15",
+    "mean_2025": 7.455072463768116,
+    "reactors_2025": 95,
+    "days_2026": 344,
+    "count_2026": 140,
+    "most_2026": 20,
+    "most_day_2026": "2026-04-20",
+    "mean_2026": 7.973837209302325,
+    "reactors_2026": 95
+   },
+   "spec": [],
+   "tables": [
+    "nrc_reactor_status"
+   ],
+   "careful": "The NRC's daily power reactor status report: each reactor's power that morning as a percent of full; a reactor at 0% is shut down (refuelling, maintenance or a trip). 1 January to 11 December of each year.",
+   "note": ""
+  },
+  {
+   "id": "q1376",
+   "question": "In how many states (DC counted) did the number of fully electric cars registered at least triple from 2020 to 2025?",
+   "status": "answered",
+   "sentence": "Battery-electric cars registered at least tripled from 2020 to 2025 in all 51 of the 51 states and DC: the country from 1.02 million to 5.69 million; Louisiana 11.3 times, Hawaii 3.3 times the least.",
+   "figures": {
+    "held": 51,
+    "count": 51,
+    "list": "AK AL AR AZ CA CO CT DC DE FL GA HI IA ID IL IN KS KY LA MA MD ME MI MN MO MS MT NC ND NE NH NJ NM NV NY OH OK OR PA RI SC SD TN TX UT VA VT WA WI WV WY",
+    "us_2020": 1018900,
+    "us_2025": 5689100,
+    "most": "LA",
+    "most_x": 11.3,
+    "least": "HI",
+    "least_x": 3.2803738317757007,
+    "CA_2020": 425300,
+    "CA_2025": 1843100
+   },
+   "spec": [],
+   "tables": [
+    "afdc_vehicle_registrations_annual"
+   ],
+   "careful": "DOE's Alternative Fuels Data Center: light-duty vehicles registered by state and fuel, battery-electric (EV), counted by Experian at the year's end and rounded by the AFDC.",
+   "note": ""
+  },
+  {
+   "id": "q1377",
+   "question": "In how many states were batteries the largest part, by megawatts, of the generators that began operating from January to October 2026, in EIA's list of October 2026?",
+   "status": "answered",
+   "sentence": "Batteries were the largest part of the generators that began operating from January to October 2026 in 8 of the 45 states with any (California, Georgia, Idaho, Nebraska, Nevada, Texas, Utah and Virginia); solar in 29, wind in 5, gas in 2. Across the country 20,539 MW of solar and 13,099 MW of batteries.",
+   "figures": {
+    "count_natural_gas": 2,
+    "list_natural_gas": "OH WI",
+    "count_petroleum": 1,
+    "list_petroleum": "AK",
+    "count_solar": 29,
+    "list_solar": "AL AR AZ CO CT DE FL IA IL IN KS KY LA MD ME MI MN MO MS NC NH NJ OK OR PA SC SD TN WA",
+    "count_storage": 8,
+    "list_storage": "CA GA ID NE NV TX UT VA",
+    "count_wind": 5,
+    "list_wind": "MA ND NM NY RI",
+    "held": 45,
+    "us_biomass_mw": 4.8,
+    "us_geothermal_mw": 43.0,
+    "us_hydro_mw": 4.4,
+    "us_natural_gas_mw": 5030.9,
+    "us_petroleum_mw": 29.3,
+    "us_solar_mw": 20538.7,
+    "us_storage_mw": 13099.0,
+    "us_wind_mw": 8276.0
+   },
+   "spec": [],
+   "tables": [
+    "eia860m_operating_generators"
+   ],
+   "careful": "EIA-860M's list of operating generators, October 2026: nameplate MW of generators whose operating year is 2026 (to October), by state and technology group; storage is batteries. The largest group by MW in each state.",
+   "note": ""
+  },
+  {
+   "id": "q1378",
+   "question": "Of the countries that made 10 TWh of electricity or more, in how many did coal make less than a tenth of it in 2025, against 2015?",
+   "status": "refused",
+   "sentence": "Refused: Our World in Data's Ember table as the ERW holds it (owid_ember_electricity_annual) has two variables, electricity demand and power-sector emissions; it holds no generation by source, so coal's or hydropower's share of a country's electricity cannot be counted from it.",
+   "figures": {
+    "status": "refused: the Ember table as held (owid_ember_electricity_annual) holds demand and emissions only, no source"
+   },
+   "spec": [],
+   "tables": [
+    "owid_ember_electricity_annual"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q1379",
+   "question": "Of the countries that made 10 TWh of electricity or more, in how many did hydropower make half or more of it in 2025, against 2015?",
+   "status": "refused",
+   "sentence": "Refused: Our World in Data's Ember table as the ERW holds it (owid_ember_electricity_annual) has two variables, electricity demand and power-sector emissions; it holds no generation by source, so coal's or hydropower's share of a country's electricity cannot be counted from it.",
+   "figures": {
+    "status": "refused: the Ember table as held (owid_ember_electricity_annual) holds demand and emissions only, no source"
+   },
+   "spec": [],
+   "tables": [
+    "owid_ember_electricity_annual"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q1380",
+   "question": "In how many European Union countries did homes use less electricity in 2024 than in 2010?",
+   "status": "answered",
+   "sentence": "Homes used less electricity in 2024 than in 2010 in 6 of the 12 EU countries the table holds for both years (Germany, Spain, France, Croatia, Latvia and the Netherlands); the other 15 have no figure for one of the two years. Germany's homes used 6.5% less, France's 6.6% less.",
+   "figures": {
+    "held": 12,
+    "count": 6,
+    "list": "DE ES FR HR LV NL",
+    "missing": "BE CY CZ DK EL FI HU IE IT LT MT PL RO SE SK",
+    "eu_2010": 459.201853,
+    "eu_2024": 712.357936,
+    "most_fall": "LV",
+    "most_fall_pct": -10.198606811145517,
+    "most_rise": "SI",
+    "most_rise_pct": 32.0100601484046,
+    "DE_pct": -6.5363443895554045,
+    "FR_pct": -6.550410475482915,
+    "ES_pct": -0.6878339947710477
+   },
+   "spec": [],
+   "tables": [
+    "eurostat_household_electricity_annual"
+   ],
+   "careful": "Eurostat's households' final consumption of electricity (nrg_d_hhq, all end uses), MWh; the EU's 27 countries; only the countries with a figure for both 2010 and 2024 are counted, and the EU's own total is not comparable across the two years in the table as held.",
+   "note": ""
+  }
+ ]
+}
