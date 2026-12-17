@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:36 UTC
+
+- **C940-270, the stage probes run again on table124 (`runs/c940/probe_ns/*124.out`): no mend.**
+  - "Not stated" rows with a stage word in their own sentence: the same 10 rows as on table113, already read.
+  - Rows whose stage comes from the sentence before (91 lines) or from the figure before (103 lines): the same as on table117, already read.
+  - Generic rows dropped for chain 900's copy: 45, as on table119. 14 give another stage than chain 900's, against 16 then. The 2 gone are Exelon's 17 GW of 12 February 2025, asked in the table since C940-222. The 14 are those C940-222 lists.
+
 ## 18:34 UTC
 
 - **C940-269, eye read 84 (table124, seed 94084, `runs/c940/eye84/`): no mend.**
