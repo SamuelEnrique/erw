@@ -39,7 +39,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - **C940-128, two targeted reads; mend 83; the table written again** (table83; `runs/c940/notstated_stagewords.py`, `.out`; `runs/c940/reread82.csv`, `.out`; `runs/c940/mend_reader83.py`; `runs/c940/diff_82_83.read.out`):
   - "Not stated" rows with a stage word within 160 characters (14 distinct of 179). All read; none changed:
     - Most are rightly not stated: forecasts ("expected to grow to 63 GW by 2030", "expecting to energize 8 gigawatts ... by 2029"), plans ("Current plan includes ... 600 MW by 2030"), "upside to plan" (DTE's Google 1.0 GW), and projections beside an under-agreement figure (FirstEnergy's +4,000MW and +3,000MW).
-    - FirstEnergy's 14,365 MW is in C940 above (the bars' labels cannot say whose).
+    - FirstEnergy's 14,365 MW was read in C940-72 (the bars' labels cannot say whose).
     - One not sure, left as it is: CMS's chart label "New & Expanding Load YTD 2022 ~200 MW >80 agreements" (27 October 2022), new load across more than 80 agreements.
   - Rows whose present reading no eye read marked right: 46. Of these, 40 were read in C940-120. 6 readings are new since then, all of Oncor's request tables after mend 76:
     - 5 right.
