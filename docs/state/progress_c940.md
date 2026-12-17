@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 21:12 UTC: C940-324: eye read 114 blind (58/60 as settled, the 2 others the reader's; dropped 60/60); settled unchanged. If this window stops here: table135 is written; landing rows C940-70 and C940-71 requested; Part A goes on with probes and fresh eye reads (next seed 94115) on table135.
 - 21:10 UTC: C940-323: eye read 113 blind (58/60 as settled); WEC's 2.6 GW of three 2026 decks settled as a Known limit (the 500 MW's kind); settled 751: 577 / 127 / 47. If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94114) on table135.
 - 21:09 UTC: C940-322: stage words across a bullet mark, 10 rows, none new. If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94113) on table135.
 - 21:08 UTC: C940-321: the drawn dropped sentences settled one verdict each (606: 567 right, 12 Known limits, 17 mended, 10 a row now), `settle_dropped.py`. If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94113) on table135.
