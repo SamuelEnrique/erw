@@ -1,0 +1,89 @@
+"""Chain 940, Part E (session 26017): the commission documents the ERW already holds on the data machine
+(warehouse/raw/large_load_statements/W3/text/, read by the October research pass for waits and a few figures), read
+again for load figures by the same reader as the SEC table (runs/c925/large_load_rows.py, as mended by this chain).
+No request. Only the five states read in Part E (docs/state/c940/part_e_sites.csv): Pennsylvania's docket
+M-2025-3054271, PG&E's application A.24-11-007 and its decision at the CPUC, Texas's project 58481.
+
+Each row keeps the document's address (documents.csv of W3), the company that filed it, and the reader's stage, words
+and found-again test as the SEC table's rows; a document filed by a body that is not one utility (a commission's own
+order, a customer's or a trade group's comments) is read too, its rows marked "another body's".
+
+    python -I runs/c940/parte/read_held.py W3_DIR OUT.csv
+"""
+import csv
+import importlib.util
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+C925 = os.path.join(HERE, "..", "..", "c925")
+sys.path.insert(0, C925)
+spec = importlib.util.spec_from_file_location("llr", os.path.join(C925, "large_load_rows.py"))
+R = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(R)
+import textutil  # noqa: E402
+
+# the company of each filer, as the SEC table names it (the parent's slug for its state and grid)
+FILER = [(r"^PPL Electric", "ppl", "PPL Electric Utilities Corp"), (r"^PECO", "exelon", "PECO Energy Co"),
+         (r"^FirstEnergy Pennsylvania", "firstenergy", "FirstEnergy Pennsylvania Electric Co"),
+         (r"^Pacific Gas and Electric", "pge", "Pacific Gas & Electric Co."),
+         (r"^Oncor", "sempra", "Oncor Electric Delivery"), (r"^AEP Texas and CenterPoint", "", "")]
+STATE = {"pa_puc": "PA", "pgande": "CA", "texas": "TX"}
+
+
+def main():
+    w3, out = sys.argv[1], sys.argv[2]
+    docs = {}
+    for r in csv.DictReader(open(os.path.join(w3, "documents.csv"), encoding="utf-8")):
+        u = r["document_url"]
+        key = u.rsplit("/", 1)[-1].split("?")[0].lower()
+        docs[key] = r
+    ops, ul, par = R.companies()
+    rows = []
+    for fn in sorted(os.listdir(os.path.join(w3, "text"))):
+        grp = fn.split("__")[0]
+        if grp not in STATE or fn.endswith(".html.txt"):
+            continue
+        name = fn.split("__", 1)[1][:-4]  # the document's own file name
+        key = re.sub(r"^(?:cpuc_supdoc_|cpuc_)", "", name).lower()
+        d = docs.get(key) or next((v for k, v in docs.items() if k.endswith(key)), None)
+        if d is None:
+            print("no address for", fn)
+            continue
+        ent = d["entity"]
+        if grp == "texas" and ent.startswith("AEP Texas and CenterPoint"):  # one row of documents.csv names both
+            ent = "CenterPoint Energy Houston Electric" if "CenterPoint" in d["document_title"] else "AEP Texas"
+        slug, company = next(((s, c) for p, s, c in FILER if re.search(p, ent) and s), ("", ""))
+        if ent == "CenterPoint Energy Houston Electric":
+            slug, company = "centerpoint", "CenterPoint Houston Electric"
+        if ent == "AEP Texas":
+            slug, company = "aep", "AEP Texas"
+        text = open(os.path.join(w3, "text", fn), encoding="utf-8", errors="replace").read()
+        figs, named = textutil.large_load_sentences(text)
+        for f in figs:
+            rec = dict(slug=slug or "other", form="commission filing", accession=key, filed=d.get("opened_at", "")[:10],
+                       period="", doc_url=d["document_url"], sentence=f["sentence"], context=f["context"])
+            try:
+                got, skipped = R.rows_of(rec, ops, ul, par)
+            except Exception as exc:  # a filer the company list does not hold
+                print("not read by the SEC reader:", fn, type(exc).__name__, str(exc)[:80])
+                break
+            for x in got:
+                rows.append(dict(state=STATE[grp], filer=ent, company=company or "(not one utility)", document=d["document_title"][:160],
+                                 link=d["document_url"], mw=x["mw"], status=x["status"], value_as_written=x["x_value_as_written"],
+                                 unit=x["x_unit_as_written"], measure_words=x["x_measure_words"], stage_words=x["x_stage_words"],
+                                 load_kind=x["x_load_kind"], whose=x["x_whose"] if company else "another body's (the filer is not one utility)",
+                                 service_date_words=x["x_service_date_words"], sentence_sha1=x["x_sentence_sha1"], text_file=fn))
+    with open(out, "w", newline="", encoding="utf-8") as fh:
+        fh.write("# Chain 940, Part E: load figures in the commission documents the ERW holds (warehouse/raw/large_load_statements/W3/text on the data machine), "
+                 "read by runs/c925/large_load_rows.py; written by runs/c940/parte/read_held.py. No request. Internal.\n")
+        w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()), lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    from collections import Counter
+    print(len(rows), "rows;", dict(Counter((r["state"], r["company"]) for r in rows)))
+
+
+if __name__ == "__main__":
+    main()

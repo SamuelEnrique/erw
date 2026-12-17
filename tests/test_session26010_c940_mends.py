@@ -79,6 +79,13 @@ class TestPartBMends(unittest.TestCase):  # sessions 26011 and 26012
         _, s = read(find("duke", "contract terms for data centers >100 MW", filed="2026-11-17"))
         self.assertEqual(s["100 MW"], "a threshold, not load")
 
+    def test_a_summer_peak_is_a_peak(self):  # PPL Electric's testimony, PA PUC, 23 April 2025 (26017); made-up record, the sentence as filed
+        rec = dict(slug="ppl", form="commission filing", accession="x", filed="2025-04-23", period="", doc_url="https://www.puc.pa.gov/pcdocs/1875751.pdf",
+                   sentence="To put this into perspective, PPL Electric's current summer peak is 7.5 GW, and the new data center requests are poised to more than double PPL Electric's system peak within the next 5-6 years.",
+                   context="")
+        out, sk = R.rows_of(rec, OPS, UL, PAR)
+        self.assertEqual((out, sk[0]["why"]), ([], "a peak, not large load"))
+
     def test_fortis_figure_is_central_hudsons_only_when_named(self):
         rec = dict(slug="cenhud", form="6-K", accession="x", filed="2026-11-03", period="2026-09-30",
                    doc_url="https://www.sec.gov/Archives/edgar/data/1666175/x/ex.htm",

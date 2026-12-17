@@ -332,7 +332,7 @@ LESS = re.compile(r"\bless\s+(?:approximately\s+|about\s+|~\s*)?$", re.I)
 PEAK = re.compile(r"\bpeak (?:system )?(?:load|demand)\s*(?:(?:is|was)\s+)?(?:(?:to reach|of|reached|reaching|at|to)\s*)?"
                   r"(?:approximately|about|nearly|over|more than|~)?\s*$", re.I)
 PEAK_AFTER = re.compile(r"\s*(?:[-\d.,\s~]*\s)?(?:\S+\s+){0,2}?(?:Current |Forecasted |Projected )?Peak (?:Load|Demand)\b")
-PEAK2 = re.compile(r"\b(?:system|record|all-time) peak(?: (?:load|demand))?\s*(?:(?:is|was)|(?:(?:is|was)\s+)?(?:of|at|to|reached))\s*"
+PEAK2 = re.compile(r"\b(?:system|record|all-time|summer|winter) peak(?: (?:load|demand))?\s*(?:(?:is|was)|(?:(?:is|was)\s+)?(?:of|at|to|reached))\s*"
                    r"(?:approximately|about|nearly|over|more than|~)?\s*$", re.I)
 RUN_GAP = re.compile(r"[\s~\'E\d]{0,16}")  # between two figures of one slide row: years, "E", "~"
 EXTRA_LARGE = re.compile(r"(?:projects?|customers?|users?|loads?|facilit\w+) of (?:over|above|more than|greater than)\s*$", re.I)

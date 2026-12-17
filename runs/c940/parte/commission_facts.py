@@ -22,7 +22,8 @@ from datetime import date
 
 csv.field_size_limit(10 ** 8)
 HOSTS = {"interchange.puc.texas.gov": "TX", "www.puc.texas.gov": "TX", "www.puc.pa.gov": "PA", "documents.dps.ny.gov": "NY",
-         "dps.ny.gov": "NY", "docs.cpuc.ca.gov": "CA", "www.cpuc.ca.gov": "CA", "publicaccess.bpu.state.nj.us": "NJ", "www.nj.gov": "NJ"}
+         "dps.ny.gov": "NY", "docs.cpuc.ca.gov": "CA", "www.cpuc.ca.gov": "CA", "publicaccess.bpu.state.nj.us": "NJ", "www.nj.gov": "NJ",
+         "services.psc.ga.gov": "GA", "psc.ga.gov": "GA"}  # Georgia: the next state after New Jersey's search refused (26017)
 # large_load_statements' stage classes, as that table numbers them, to this table's
 STAGE = {"1": "asked", "2": "in study", "3": "in study", "4": "under agreement", "5": "under construction or energized", "none": "not stated", "": "not stated"}
 # a commission row's company, to the SEC table's parties (a parent's figure is never matched to one company's)
@@ -32,7 +33,7 @@ COMPANY = [(r"^Oncor", "Oncor Electric Delivery"), (r"^Pacific Gas and Electric"
            (r"^PPL Electric", "PPL Electric Utilities Corp"), (r"^PECO", "PECO Energy Co"), (r"^Duquesne", "(Duquesne Light: no SEC-filing parent known to the ERW)"),
            (r"^Public Service Electric|^PSE&G", "Public Service Elec & Gas Co"), (r"^Jersey Central", "Jersey Central Power & Light Co"),
            (r"^Atlantic City Electric", "Atlantic City Electric Co"), (r"^Southern California Edison", "Southern California Edison Co"),
-           (r"^San Diego Gas", "San Diego Gas & Electric Co"), (r"^CenterPoint", "CenterPoint Houston Electric"), (r"^AEP Texas", "AEP Texas")]
+           (r"^San Diego Gas", "San Diego Gas & Electric Co"), (r"^CenterPoint", "CenterPoint Houston Electric"), (r"^AEP Texas", "AEP Texas"), (r"^Georgia Power", "Georgia Power Co")]
 
 
 def read(p):
@@ -87,7 +88,7 @@ def main():
                           sec_mw=near["mw"] if near else "", sec_status=near["status"] if near else "", sec_filed=near["event_date"] if near else "",
                           sec_link=near["source_url"] if near else "", result=res, note=note))
     with open(out, "w", newline="", encoding="utf-8") as fh:
-        fh.write("# Chain 940, Part E: load figures from the state commission dockets of Texas, Pennsylvania, New York, California and New Jersey "
+        fh.write("# Chain 940, Part E: load figures from the state commission dockets of Texas, Pennsylvania, New York, California, New Jersey (none obtained) and Georgia "
                  "(docs/state/c940/part_e_sites.csv), each beside the SEC table's figure for the same company and stage. One row a figure, never a sum. "
                  "Built by runs/c940/parte/commission_facts.py; internal (Texas's terms need written permission to copy; Pennsylvania's and New Jersey's state a copyright).\n")
         w = csv.DictWriter(fh, fieldnames=list(sheet[0].keys()), lineterminator="\n")
