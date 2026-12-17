@@ -36,6 +36,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:45 UTC
+
+- **C940-195, grid against state (`runs/c940/grid_state.py`, table115): 658 of 659 rows with both agree with EIA-861; no change.** For each row with a state and a grid, a company of its parent is in that state with that balancing authority. The one that is not: Dominion's copy of the joint deck's "8 GW at Florida Power & Light Co" (FL, FPL), a figure at another parent's company, named to the company it is at (mend 64).
+
 ## 16:44 UTC
 
 - **C940-194, eye read 60 on table115 (seed 94060, `runs/c940/eye60.sample.out`); the units read; one Known limit added; no mend.**
