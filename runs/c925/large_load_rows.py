@@ -747,7 +747,10 @@ def rows_of(rec, ops, ul, par):
                 continue  # "In 2025, we ..." dates an event, not a service
             if re.search(r"\bas of\s*$", after[max(0, dm.start() - 8):dm.start()], re.I):
                 continue
-            if re.search(r"\b(?:approved|established|filed|announced|signed|executed|entered|adopted|issued|enacted|ordered|"
+            if re.fullmatch(r"\s*to\s*(?:approximately\s*|about\s*|~\s*)?", after[dm.end():], re.I) or \
+                    re.search(r"\b(?:its|our|their) peak demand\b[^.,;]{0,40}$", after[:dm.start()], re.I):
+                continue  # session 26023 (mend 43): the date of the next figure, or of a peak
+            if re.search(r"\b(?:approved|established|filed|announced|signed|executed|entered|adopted|issued|enacted|passed|ordered|"
                          r"received|submitted|launched|completed|close|closing|deal|sign|signing|target\w*)\b[^.,;]{0,30}$", after[:dm.start()], re.I):
                 continue  # "approved by the PUCT in 2026" dates an event, not a service
             if dm.start() > 120 or re.match(r"\s*[-\u2013]\s*\d", after[dm.end():dm.end() + 4]):

@@ -456,5 +456,19 @@ class TestMendFortyTwo(unittest.TestCase):  # session 26023, eye read 12 (K47)
         self.assertEqual((r["6.4"]["x_state"], r["4.3"]["x_state"]), ("", "WV"))
 
 
+class TestMendFortyThree(unittest.TestCase):  # session 26023, the service dates read whole
+    def test_a_date_before_to_and_the_next_figure(self):  # AEP's release of 30 July 2026
+        r, _ = read(find("aep", "six GW of signed load agreements during the second quarter", filed="2026-07-30"))
+        self.assertEqual(r["six"]["x_service_date_words"], "")
+
+    def test_a_date_of_its_peak_demand(self):  # Sempra's slides of 5 November 2025 (Oncor)
+        r, _ = read(find("sempra", "606 active requests totaling 226 GW", filed="2025-11-05"))
+        self.assertEqual(r["226"]["x_service_date_words"], "")
+
+    def test_a_peak_demand_figure_keeps_its_date(self):  # PPL's release of 6 November 2026 (a guard)
+        r, _ = read(find("ppl", "approximately 4 GW of additional peak demand through 2032", filed="2026-11-06"))
+        self.assertEqual(r["4"]["x_service_date_words"], "through 2032")
+
+
 if __name__ == "__main__":
     unittest.main()
