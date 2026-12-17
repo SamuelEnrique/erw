@@ -233,6 +233,9 @@ def load_kind(before, after, s, ctx):
     lab = re.search(r"(" + NONDC.pattern + r"|utility\s*(?:\+|&|and)\s*government)[\s~+>]*$", before[-30:], re.I)  # session 26023 (mend 67)
     if lab:  # a slide label of other load right before the figure is its own, before the words after it
         return f"not data centers (the label right before it: {lab.group(1)})"
+    dlab = re.search(r"(?<!non-)(?<!non )\b(data\s?cen\s?ters?(?:\s*/\s*IT)?)\s+(?:\d{1,4}\s+)?[~]?$", before[-30:], re.I)
+    if dlab:  # session 26023 (mend 69): a data center label right before the figure, with the row's count between
+        return f"data centers (the label right before it: {dlab.group(1)})"
     for side, t in (("after", after[:100]), ("before", before[-100:])):
         t = re.sub(r"\bexclud(?:es|ing)\s+(?:other large[- ]loads?|other load)", " ", t, flags=re.I)  # session 26023 (mend 44)
         nd, dc = NONDC.search(t), DC.search(t)

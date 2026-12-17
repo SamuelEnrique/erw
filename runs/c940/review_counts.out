@@ -59,6 +59,8 @@
                                   6 of 6  eye23: dropped sentences right
                                 57 of 60  eye24: kept rows right
                                 60 of 60  eye24: dropped sentences right
+                                59 of 60  eye25: kept rows right
+                                60 of 60  eye25: dropped sentences right
                                 36 of 60  eye3: kept rows right
                                 56 of 60  eye3: dropped sentences right
                                 27 of 60  eye4: kept rows right
@@ -121,7 +123,7 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      68  rounds of mends to the reader (mend_reader.py is round 1)
+                                      69  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
                                        6  rounds of mends not kept (the reader restored)
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
@@ -181,6 +183,7 @@
                                        6  mend 65: rows of table64 not in table65
                                        0  mend 66: rows of table65 not in table66
                                        0  mend 67: rows of table66 not in table67
+                                       0  mend 69: rows of table67 not in table69 (mend 68 not kept)
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -238,4 +241,5 @@
                                        1  tests of mend 65
                                        1  tests of mend 66
                                        2  tests of mend 67
-                                     207  tests passed (chain 925's and 940's)
+                                       2  tests of mend 69 (mend 68 not kept)
+                                     209  tests passed (chain 925's and 940's)

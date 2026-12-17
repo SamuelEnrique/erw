@@ -667,5 +667,15 @@ class TestMendSixtySeven(unittest.TestCase):  # session 26023, eye read 24 K16
         self.assertNotIn("Utility", k)
 
 
+class TestMendSixtyNine(unittest.TestCase):  # session 26023, eye read 25 K18 (mend 68 not kept)
+    def test_a_data_center_cell_of_a_queue_table(self):  # Sempra's deck of 5 November 2025
+        r, _ = read(find("sempra", "Active Requests Load Data Cen ter / IT 356 210 GW Oil + Gas", filed="2025-11-05"))
+        self.assertTrue(r["210"]["x_load_kind"].startswith("data centers (the label right before it"))
+        self.assertTrue(r["4"]["x_load_kind"].startswith("not data centers"))  # Oil + Gas's own cell
+
+    def test_not_a_non_data_center_label(self):
+        self.assertFalse(R.load_kind("Non-Data Center 120 ", " GW", "", "").startswith("data centers"))
+
+
 if __name__ == "__main__":
     unittest.main()
