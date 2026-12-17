@@ -314,6 +314,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 11:14 C940-4 (table17) replaces C940-3, also after 20 December; the row watch now leaves out rows marked "after 20 December". No row to land now; the data lock free; drive C 30.9 GB free; the data machine's run at 17:00 UTC.
 - 11:44 No row to land; waiting for the 17:00 UTC run.
 - 12:14 No row to land; waiting for the 17:00 UTC run.
+- 12:44 No row to land. The read-only comparison of Supabase's `sources` with a sources.csv (and of what `--prune` would delete besides) kept as `runs/c900/sources_diff.py` (argument: the CSV; default the main checkout's), for the check after tonight's run.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
