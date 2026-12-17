@@ -1,5 +1,5 @@
 # Chain 920, q1389: In how many states did power plants pay more for natural gas, per million Btu, in September 2026 than in September 2025?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:06:00Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:09:07Z
 # Careful: EIA's average cost of natural gas delivered to power plants by state (USD a million Btu), September 2026 against September 2025, dollars as paid; EIA withholds a state's figure where few plants report, so only the states with both months are counted. One month's cost moves with a few large purchases.
 # eia_power_plant_fuel_costs: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows
 # eia_power_plant_fuel_costs: Retrieved: 20261125T151902Z (UTC) by warehouse/connectors/eia_board.py

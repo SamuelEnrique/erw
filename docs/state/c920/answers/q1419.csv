@@ -1,0 +1,57 @@
+# Chain 920, q1419: Between how many pairs of EIA's neighbouring regions did electricity flow the other way, net, from January to November 2026 than in the same months of 2019?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:17Z
+# Careful: The ERW's monthly interchange between EIA's region pairs (from EIA-930's reports of each side), the net flow from the first region to the second summed over January to November; pairs holding all eleven months in both years. A pair's net is what is left after flows both ways. A net near zero turns on a few months: New England's net to Canada over the eleven months of 2026 is small beside the flows of single months, which ran both ways.
+# interchange_pair_monthly: Retrieved: 20261216T195052Z (UTC) by warehouse/derived/interchange_pairs.py
+# interchange_pair_monthly: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md
+# interchange_pair_monthly: File holds 18465 rows, one build; rebuilt whole by each run.
+table,entity,variable,ts_utc,value,role,label
+interchange_pair_monthly,eia930:CAL-MEX,interchange_mwh,2019-01-01T00:00:00Z,717096.0,"California to Mexico, net, January to November 2019 (MWh; below zero the other way)",CAL-MEX 2019
+interchange_pair_monthly,eia930:CAL-MEX,interchange_mwh,2026-01-01T00:00:00Z,755673.0,"California to Mexico, net, January to November 2026 (MWh; below zero the other way)",CAL-MEX 2026
+interchange_pair_monthly,eia930:CAL-NW,interchange_mwh,2019-01-01T00:00:00Z,-16201363.0,"California to the Northwest, net, January to November 2019 (MWh; below zero the other way)",CAL-NW 2019
+interchange_pair_monthly,eia930:CAL-NW,interchange_mwh,2026-01-01T00:00:00Z,-20810202.0,"California to the Northwest, net, January to November 2026 (MWh; below zero the other way)",CAL-NW 2026
+interchange_pair_monthly,eia930:CAL-SW,interchange_mwh,2019-01-01T00:00:00Z,-36680297.5,"California to the Southwest, net, January to November 2019 (MWh; below zero the other way)",CAL-SW 2019
+interchange_pair_monthly,eia930:CAL-SW,interchange_mwh,2026-01-01T00:00:00Z,-20302851.0,"California to the Southwest, net, January to November 2026 (MWh; below zero the other way)",CAL-SW 2026
+interchange_pair_monthly,eia930:CAN-CENT,interchange_mwh,2019-01-01T00:00:00Z,65778.0,"Canada to the Central plains, net, January to November 2019 (MWh; below zero the other way)",CAN-CENT 2019
+interchange_pair_monthly,eia930:CAN-CENT,interchange_mwh,2026-01-01T00:00:00Z,494107.0,"Canada to the Central plains, net, January to November 2026 (MWh; below zero the other way)",CAN-CENT 2026
+interchange_pair_monthly,eia930:CAN-MIDW,interchange_mwh,2019-01-01T00:00:00Z,15737495.0,"Canada to the Midwest, net, January to November 2019 (MWh; below zero the other way)",CAN-MIDW 2019
+interchange_pair_monthly,eia930:CAN-MIDW,interchange_mwh,2026-01-01T00:00:00Z,11172187.0,"Canada to the Midwest, net, January to November 2026 (MWh; below zero the other way)",CAN-MIDW 2026
+interchange_pair_monthly,eia930:CAN-NE,interchange_mwh,2019-01-01T00:00:00Z,15566581.0,"Canada to New England, net, January to November 2019 (MWh; below zero the other way)",CAN-NE 2019
+interchange_pair_monthly,eia930:CAN-NE,interchange_mwh,2026-01-01T00:00:00Z,-7269.0,"Canada to New England, net, January to November 2026 (MWh; below zero the other way)",CAN-NE 2026
+interchange_pair_monthly,eia930:CAN-NW,interchange_mwh,2019-01-01T00:00:00Z,-5033814.0,"Canada to the Northwest, net, January to November 2019 (MWh; below zero the other way)",CAN-NW 2019
+interchange_pair_monthly,eia930:CAN-NW,interchange_mwh,2026-01-01T00:00:00Z,7254079.0,"Canada to the Northwest, net, January to November 2026 (MWh; below zero the other way)",CAN-NW 2026
+interchange_pair_monthly,eia930:CAN-NY,interchange_mwh,2019-01-01T00:00:00Z,16085051.0,"Canada to New York, net, January to November 2019 (MWh; below zero the other way)",CAN-NY 2019
+interchange_pair_monthly,eia930:CAN-NY,interchange_mwh,2026-01-01T00:00:00Z,1691145.0,"Canada to New York, net, January to November 2026 (MWh; below zero the other way)",CAN-NY 2026
+interchange_pair_monthly,eia930:CAR-MIDA,interchange_mwh,2019-01-01T00:00:00Z,609383.0,"the Carolinas to the Mid-Atlantic, net, January to November 2019 (MWh; below zero the other way)",CAR-MIDA 2019
+interchange_pair_monthly,eia930:CAR-MIDA,interchange_mwh,2026-01-01T00:00:00Z,6438680.0,"the Carolinas to the Mid-Atlantic, net, January to November 2026 (MWh; below zero the other way)",CAR-MIDA 2026
+interchange_pair_monthly,eia930:CAR-SE,interchange_mwh,2019-01-01T00:00:00Z,-3113039.0,"the Carolinas to the Southeast, net, January to November 2019 (MWh; below zero the other way)",CAR-SE 2019
+interchange_pair_monthly,eia930:CAR-SE,interchange_mwh,2026-01-01T00:00:00Z,-11830433.5,"the Carolinas to the Southeast, net, January to November 2026 (MWh; below zero the other way)",CAR-SE 2026
+interchange_pair_monthly,eia930:CAR-TEN,interchange_mwh,2019-01-01T00:00:00Z,-847742.5,"the Carolinas to Tennessee, net, January to November 2019 (MWh; below zero the other way)",CAR-TEN 2019
+interchange_pair_monthly,eia930:CAR-TEN,interchange_mwh,2026-01-01T00:00:00Z,-517560.0,"the Carolinas to Tennessee, net, January to November 2026 (MWh; below zero the other way)",CAR-TEN 2026
+interchange_pair_monthly,eia930:CENT-MIDW,interchange_mwh,2019-01-01T00:00:00Z,6580796.0,"the Central plains to the Midwest, net, January to November 2019 (MWh; below zero the other way)",CENT-MIDW 2019
+interchange_pair_monthly,eia930:CENT-MIDW,interchange_mwh,2026-01-01T00:00:00Z,1217961.0,"the Central plains to the Midwest, net, January to November 2026 (MWh; below zero the other way)",CENT-MIDW 2026
+interchange_pair_monthly,eia930:CENT-NW,interchange_mwh,2019-01-01T00:00:00Z,-14958.0,"the Central plains to the Northwest, net, January to November 2019 (MWh; below zero the other way)",CENT-NW 2019
+interchange_pair_monthly,eia930:CENT-NW,interchange_mwh,2026-01-01T00:00:00Z,603929.0,"the Central plains to the Northwest, net, January to November 2026 (MWh; below zero the other way)",CENT-NW 2026
+interchange_pair_monthly,eia930:CENT-SW,interchange_mwh,2019-01-01T00:00:00Z,80087.5,"the Central plains to the Southwest, net, January to November 2019 (MWh; below zero the other way)",CENT-SW 2019
+interchange_pair_monthly,eia930:CENT-SW,interchange_mwh,2026-01-01T00:00:00Z,1141.0,"the Central plains to the Southwest, net, January to November 2026 (MWh; below zero the other way)",CENT-SW 2026
+interchange_pair_monthly,eia930:CENT-TEX,interchange_mwh,2019-01-01T00:00:00Z,1167005.0,"the Central plains to Texas, net, January to November 2019 (MWh; below zero the other way)",CENT-TEX 2019
+interchange_pair_monthly,eia930:CENT-TEX,interchange_mwh,2026-01-01T00:00:00Z,698959.5,"the Central plains to Texas, net, January to November 2026 (MWh; below zero the other way)",CENT-TEX 2026
+interchange_pair_monthly,eia930:FLA-SE,interchange_mwh,2019-01-01T00:00:00Z,-6028351.5,"Florida to the Southeast, net, January to November 2019 (MWh; below zero the other way)",FLA-SE 2019
+interchange_pair_monthly,eia930:FLA-SE,interchange_mwh,2026-01-01T00:00:00Z,-2954190.5,"Florida to the Southeast, net, January to November 2026 (MWh; below zero the other way)",FLA-SE 2026
+interchange_pair_monthly,eia930:MEX-TEX,interchange_mwh,2019-01-01T00:00:00Z,-1032841.0,"Mexico to Texas, net, January to November 2019 (MWh; below zero the other way)",MEX-TEX 2019
+interchange_pair_monthly,eia930:MEX-TEX,interchange_mwh,2026-01-01T00:00:00Z,-151469.0,"Mexico to Texas, net, January to November 2026 (MWh; below zero the other way)",MEX-TEX 2026
+interchange_pair_monthly,eia930:MIDA-MIDW,interchange_mwh,2019-01-01T00:00:00Z,-8350778.0,"the Mid-Atlantic to the Midwest, net, January to November 2019 (MWh; below zero the other way)",MIDA-MIDW 2019
+interchange_pair_monthly,eia930:MIDA-MIDW,interchange_mwh,2026-01-01T00:00:00Z,15382543.5,"the Mid-Atlantic to the Midwest, net, January to November 2026 (MWh; below zero the other way)",MIDA-MIDW 2026
+interchange_pair_monthly,eia930:MIDA-NY,interchange_mwh,2019-01-01T00:00:00Z,2915632.5,"the Mid-Atlantic to New York, net, January to November 2019 (MWh; below zero the other way)",MIDA-NY 2019
+interchange_pair_monthly,eia930:MIDA-NY,interchange_mwh,2026-01-01T00:00:00Z,18068932.0,"the Mid-Atlantic to New York, net, January to November 2026 (MWh; below zero the other way)",MIDA-NY 2026
+interchange_pair_monthly,eia930:MIDA-TEN,interchange_mwh,2019-01-01T00:00:00Z,-1483407.0,"the Mid-Atlantic to Tennessee, net, January to November 2019 (MWh; below zero the other way)",MIDA-TEN 2019
+interchange_pair_monthly,eia930:MIDA-TEN,interchange_mwh,2026-01-01T00:00:00Z,-6052370.5,"the Mid-Atlantic to Tennessee, net, January to November 2026 (MWh; below zero the other way)",MIDA-TEN 2026
+interchange_pair_monthly,eia930:MIDW-SE,interchange_mwh,2019-01-01T00:00:00Z,-3925602.0,"the Midwest to the Southeast, net, January to November 2019 (MWh; below zero the other way)",MIDW-SE 2019
+interchange_pair_monthly,eia930:MIDW-SE,interchange_mwh,2026-01-01T00:00:00Z,-1939705.0,"the Midwest to the Southeast, net, January to November 2026 (MWh; below zero the other way)",MIDW-SE 2026
+interchange_pair_monthly,eia930:MIDW-TEN,interchange_mwh,2019-01-01T00:00:00Z,8634214.0,"the Midwest to Tennessee, net, January to November 2019 (MWh; below zero the other way)",MIDW-TEN 2019
+interchange_pair_monthly,eia930:MIDW-TEN,interchange_mwh,2026-01-01T00:00:00Z,18449062.0,"the Midwest to Tennessee, net, January to November 2026 (MWh; below zero the other way)",MIDW-TEN 2026
+interchange_pair_monthly,eia930:NE-NY,interchange_mwh,2019-01-01T00:00:00Z,-4777416.5,"New England to New York, net, January to November 2019 (MWh; below zero the other way)",NE-NY 2019
+interchange_pair_monthly,eia930:NE-NY,interchange_mwh,2026-01-01T00:00:00Z,-5035990.5,"New England to New York, net, January to November 2026 (MWh; below zero the other way)",NE-NY 2026
+interchange_pair_monthly,eia930:NW-SW,interchange_mwh,2019-01-01T00:00:00Z,8833680.0,"the Northwest to the Southwest, net, January to November 2019 (MWh; below zero the other way)",NW-SW 2019
+interchange_pair_monthly,eia930:NW-SW,interchange_mwh,2026-01-01T00:00:00Z,6086418.0,"the Northwest to the Southwest, net, January to November 2026 (MWh; below zero the other way)",NW-SW 2026
+interchange_pair_monthly,eia930:SE-TEN,interchange_mwh,2019-01-01T00:00:00Z,-4853048.5,"the Southeast to Tennessee, net, January to November 2019 (MWh; below zero the other way)",SE-TEN 2019
+interchange_pair_monthly,eia930:SE-TEN,interchange_mwh,2026-01-01T00:00:00Z,-4837862.0,"the Southeast to Tennessee, net, January to November 2026 (MWh; below zero the other way)",SE-TEN 2026

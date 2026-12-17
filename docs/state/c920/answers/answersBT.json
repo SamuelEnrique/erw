@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T06:06:00Z",
+ "built": "2026-12-17T06:09:07Z",
  "tables": {
   "noaa_ncei_storm_events": [
    "# Retrieved: 20261023T193310Z (UTC) by warehouse/connectors/noaa_storm_events.py; the files: 2015 c20260323, 2016 c20260323, 2017 c20260519, 2018 c20260323, 2019 c20260323, 2020 c20260323, 2021 c20260323, 2022 c20260625, 2023 c20260323, 2024 c20260728, 2025 c20260819, 2026 c20260918",
@@ -838,9 +838,10 @@
    },
    "spec": [],
    "tables": [
-    "eia860m_retired_generators_all"
+    "eia860m_retired_generators_all",
+    "eia860m_operating_generators"
    ],
-   "careful": "EIA-860M's retired generators (August 2026's list, every retirement EIA keeps): generators burning coal (bituminous, subbituminous, lignite, refined, waste, anthracite and synthetic coal) by state and the year of the retirement date.",
+   "careful": "EIA-860M's retired generators (August 2026's list, every retirement EIA keeps): generators burning coal (bituminous, subbituminous, lignite, refined, waste, anthracite and synthetic coal) by state and the year of the retirement date. The coal generators dated to retire in 2026 and 2027 are EIA-860M's operating generators (October 2026's list) by the year of their planned retirement date; a planned date can move.",
    "note": ""
   },
   {

@@ -1,0 +1,34 @@
+# Chain 920, q1412: Of the World Bank's nine energy prices (four crude oils, two coals, three gases), how many were lower in September 2026 than in September 2025, and how many lower than in September 2022?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:17Z
+# Careful: The World Bank's Pink Sheet, nominal dollars: crude oil (average, Brent, Dubai, WTI, a barrel), coal (Australian, South African, a tonne), natural gas (Europe, US) and LNG (Japan), a million Btu; September 2026 against September 2025 and September 2022.
+# wb_commodity_prices_monthly: Retrieved: 20261023T100026Z (UTC) by warehouse/connectors/wb_pink_sheet.py (the workbook retrieved 2026-10-23T09:58:30Z, last modified 2026-10-02T18:57:55Z)
+# wb_commodity_prices_monthly: Source: worldbank:pink_sheet World Bank, World Bank Commodity Price Data (The Pink Sheet), https://www.worldbank.org/en/research/commodity-markets
+# wb_commodity_prices_monthly: File holds 11139 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2022-09-01T00:00:00Z,88.2,"crude oil (average), September 2022",crude_oil_average 2022
+wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-09-01T00:00:00Z,66.5,"crude oil (average), September 2025",crude_oil_average 2025
+wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2026-09-01T00:00:00Z,102.3,"crude oil (average), September 2026",crude_oil_average 2026
+wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2022-09-01T00:00:00Z,90.2,"Brent crude, September 2022",crude_oil_brent 2022
+wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-09-01T00:00:00Z,68.0,"Brent crude, September 2025",crude_oil_brent 2025
+wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2026-09-01T00:00:00Z,116.8,"Brent crude, September 2026",crude_oil_brent 2026
+wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2022-09-01T00:00:00Z,90.6,"Dubai crude, September 2022",crude_oil_dubai 2022
+wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-09-01T00:00:00Z,67.8,"Dubai crude, September 2025",crude_oil_dubai 2025
+wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2026-09-01T00:00:00Z,93.3,"Dubai crude, September 2026",crude_oil_dubai 2026
+wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2022-09-01T00:00:00Z,83.9,"WTI crude, September 2022",crude_oil_wti 2022
+wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-09-01T00:00:00Z,63.7,"WTI crude, September 2025",crude_oil_wti 2025
+wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2026-09-01T00:00:00Z,96.9,"WTI crude, September 2026",crude_oil_wti 2026
+wb_commodity_prices_monthly,wb_pink:coal_australian,price,2022-09-01T00:00:00Z,430.8,"Australian coal, September 2022",coal_australian 2022
+wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-09-01T00:00:00Z,106.3,"Australian coal, September 2025",coal_australian 2025
+wb_commodity_prices_monthly,wb_pink:coal_australian,price,2026-09-01T00:00:00Z,147.1,"Australian coal, September 2026",coal_australian 2026
+wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2022-09-01T00:00:00Z,235.0,"South African coal, September 2022",coal_south_african 2022
+wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-09-01T00:00:00Z,92.3,"South African coal, September 2025",coal_south_african 2025
+wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2026-09-01T00:00:00Z,98.2,"South African coal, September 2026",coal_south_african 2026
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2022-09-01T00:00:00Z,59.1,"natural gas in Europe, September 2022",natural_gas_europe 2022
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-09-01T00:00:00Z,11.12,"natural gas in Europe, September 2025",natural_gas_europe 2025
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2026-09-01T00:00:00Z,25.42,"natural gas in Europe, September 2026",natural_gas_europe 2026
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2022-09-01T00:00:00Z,7.76,"natural gas in the US, September 2022",natural_gas_us 2022
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-09-01T00:00:00Z,2.97,"natural gas in the US, September 2025",natural_gas_us 2025
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2026-09-01T00:00:00Z,2.95,"natural gas in the US, September 2026",natural_gas_us 2026
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2022-09-01T00:00:00Z,23.73,"LNG in Japan, September 2022",liquefied_natural_gas_japan 2022
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-09-01T00:00:00Z,11.47,"LNG in Japan, September 2025",liquefied_natural_gas_japan 2025
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-09-01T00:00:00Z,14.25,"LNG in Japan, September 2026",liquefied_natural_gas_japan 2026

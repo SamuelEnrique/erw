@@ -1,0 +1,89 @@
+# Chain 920, q1410: Of the countries that produced 100,000 barrels a day of crude oil or more from January to July 2025, in how many was production higher from January to July 2026?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:17Z
+# Careful: EIA's international statistics: crude oil including lease condensate (product 57), thousand barrels a day, January to June weighted by days (the table's countries end at June 2026); countries producing 100 or more in 2025. EIA estimates many countries' months.
+# eia_world_oil_monthly: Retrieved: 20261023T101051Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_oil_monthly: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_oil_monthly: File holds 541215 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_oil_monthly,eia_intl:AGO:57,production,2025-01-01T00:00:00Z,1018.0725759768645,"Angola: crude oil produced, January to June 2025 (thousand barrels a day)",AGO 2025
+eia_world_oil_monthly,eia_intl:AGO:57,production,2026-01-01T00:00:00Z,1017.5911602209944,"Angola: crude oil produced, January to June 2026 (thousand barrels a day)",AGO 2026
+eia_world_oil_monthly,eia_intl:ARE:57,production,2025-01-01T00:00:00Z,3615.950276243094,"the United Arab Emirates: crude oil produced, January to June 2025 (thousand barrels a day)",ARE 2025
+eia_world_oil_monthly,eia_intl:ARE:57,production,2026-01-01T00:00:00Z,3248.3867403314916,"the United Arab Emirates: crude oil produced, January to June 2026 (thousand barrels a day)",ARE 2026
+eia_world_oil_monthly,eia_intl:ARG:57,production,2025-01-01T00:00:00Z,751.1828166323719,"Argentina: crude oil produced, January to June 2025 (thousand barrels a day)",ARG 2025
+eia_world_oil_monthly,eia_intl:ARG:57,production,2026-01-01T00:00:00Z,882.008323218765,"Argentina: crude oil produced, January to June 2026 (thousand barrels a day)",ARG 2026
+eia_world_oil_monthly,eia_intl:AUS:57,production,2025-01-01T00:00:00Z,256.7007219830301,"Australia: crude oil produced, January to June 2025 (thousand barrels a day)",AUS 2025
+eia_world_oil_monthly,eia_intl:AUS:57,production,2026-01-01T00:00:00Z,220.0573670770847,"Australia: crude oil produced, January to June 2026 (thousand barrels a day)",AUS 2026
+eia_world_oil_monthly,eia_intl:AZE:57,production,2025-01-01T00:00:00Z,566.6879465824644,"Azerbaijan: crude oil produced, January to June 2025 (thousand barrels a day)",AZE 2025
+eia_world_oil_monthly,eia_intl:AZE:57,production,2026-01-01T00:00:00Z,548.2152854647298,"Azerbaijan: crude oil produced, January to June 2026 (thousand barrels a day)",AZE 2026
+eia_world_oil_monthly,eia_intl:BHR:57,production,2025-01-01T00:00:00Z,183.16022099447514,"Bahrain: crude oil produced, January to June 2025 (thousand barrels a day)",BHR 2025
+eia_world_oil_monthly,eia_intl:BHR:57,production,2026-01-01T00:00:00Z,67.53591160220995,"Bahrain: crude oil produced, January to June 2026 (thousand barrels a day)",BHR 2026
+eia_world_oil_monthly,eia_intl:BRA:57,production,2025-01-01T00:00:00Z,3604.7944238132886,"Brazil: crude oil produced, January to June 2025 (thousand barrels a day)",BRA 2025
+eia_world_oil_monthly,eia_intl:BRA:57,production,2026-01-01T00:00:00Z,4230.4833664515945,"Brazil: crude oil produced, January to June 2026 (thousand barrels a day)",BRA 2026
+eia_world_oil_monthly,eia_intl:CAN:57,production,2025-01-01T00:00:00Z,4825.194668508288,"Canada: crude oil produced, January to June 2025 (thousand barrels a day)",CAN 2025
+eia_world_oil_monthly,eia_intl:CAN:57,production,2026-01-01T00:00:00Z,5001.890651933701,"Canada: crude oil produced, January to June 2026 (thousand barrels a day)",CAN 2026
+eia_world_oil_monthly,eia_intl:CHN:57,production,2025-01-01T00:00:00Z,4379.060773480663,"China: crude oil produced, January to June 2025 (thousand barrels a day)",CHN 2025
+eia_world_oil_monthly,eia_intl:CHN:57,production,2026-01-01T00:00:00Z,4418.576276630617,"China: crude oil produced, January to June 2026 (thousand barrels a day)",CHN 2026
+eia_world_oil_monthly,eia_intl:COG:57,production,2025-01-01T00:00:00Z,233.54696132596686,"Congo-Brazzaville: crude oil produced, January to June 2025 (thousand barrels a day)",COG 2025
+eia_world_oil_monthly,eia_intl:COG:57,production,2026-01-01T00:00:00Z,261.3977900552486,"Congo-Brazzaville: crude oil produced, January to June 2026 (thousand barrels a day)",COG 2026
+eia_world_oil_monthly,eia_intl:COL:57,production,2025-01-01T00:00:00Z,746.9792817679559,"Colombia: crude oil produced, January to June 2025 (thousand barrels a day)",COL 2025
+eia_world_oil_monthly,eia_intl:COL:57,production,2026-01-01T00:00:00Z,731.4817569060774,"Colombia: crude oil produced, January to June 2026 (thousand barrels a day)",COL 2026
+eia_world_oil_monthly,eia_intl:DZA:57,production,2025-01-01T00:00:00Z,1125.745856353591,"Algeria: crude oil produced, January to June 2025 (thousand barrels a day)",DZA 2025
+eia_world_oil_monthly,eia_intl:DZA:57,production,2026-01-01T00:00:00Z,1184.8066298342542,"Algeria: crude oil produced, January to June 2026 (thousand barrels a day)",DZA 2026
+eia_world_oil_monthly,eia_intl:ECU:57,production,2025-01-01T00:00:00Z,466.91478293370164,"Ecuador: crude oil produced, January to June 2025 (thousand barrels a day)",ECU 2025
+eia_world_oil_monthly,eia_intl:ECU:57,production,2026-01-01T00:00:00Z,459.6740331491713,"Ecuador: crude oil produced, January to June 2026 (thousand barrels a day)",ECU 2026
+eia_world_oil_monthly,eia_intl:EGY:57,production,2025-01-01T00:00:00Z,508.52486187845307,"Egypt: crude oil produced, January to June 2025 (thousand barrels a day)",EGY 2025
+eia_world_oil_monthly,eia_intl:EGY:57,production,2026-01-01T00:00:00Z,516.6298342541437,"Egypt: crude oil produced, January to June 2026 (thousand barrels a day)",EGY 2026
+eia_world_oil_monthly,eia_intl:GAB:57,production,2025-01-01T00:00:00Z,236.9060773480663,"Gabon: crude oil produced, January to June 2025 (thousand barrels a day)",GAB 2025
+eia_world_oil_monthly,eia_intl:GAB:57,production,2026-01-01T00:00:00Z,233.20441988950276,"Gabon: crude oil produced, January to June 2026 (thousand barrels a day)",GAB 2026
+eia_world_oil_monthly,eia_intl:GBR:57,production,2025-01-01T00:00:00Z,644.4556906077348,"the United Kingdom: crude oil produced, January to June 2025 (thousand barrels a day)",GBR 2025
+eia_world_oil_monthly,eia_intl:GBR:57,production,2026-01-01T00:00:00Z,580.4272941212271,"the United Kingdom: crude oil produced, January to June 2026 (thousand barrels a day)",GBR 2026
+eia_world_oil_monthly,eia_intl:GHA:57,production,2025-01-01T00:00:00Z,184.99447513812154,"Ghana: crude oil produced, January to June 2025 (thousand barrels a day)",GHA 2025
+eia_world_oil_monthly,eia_intl:GHA:57,production,2026-01-01T00:00:00Z,176.99447513812154,"Ghana: crude oil produced, January to June 2026 (thousand barrels a day)",GHA 2026
+eia_world_oil_monthly,eia_intl:GUY:57,production,2025-01-01T00:00:00Z,640.2762430939226,"Guyana: crude oil produced, January to June 2025 (thousand barrels a day)",GUY 2025
+eia_world_oil_monthly,eia_intl:GUY:57,production,2026-01-01T00:00:00Z,907.4241740331491,"Guyana: crude oil produced, January to June 2026 (thousand barrels a day)",GUY 2026
+eia_world_oil_monthly,eia_intl:IDN:57,production,2025-01-01T00:00:00Z,579.5524861878453,"Indonesia: crude oil produced, January to June 2025 (thousand barrels a day)",IDN 2025
+eia_world_oil_monthly,eia_intl:IDN:57,production,2026-01-01T00:00:00Z,546.9364640883978,"Indonesia: crude oil produced, January to June 2026 (thousand barrels a day)",IDN 2026
+eia_world_oil_monthly,eia_intl:IND:57,production,2025-01-01T00:00:00Z,590.1205879843518,"India: crude oil produced, January to June 2025 (thousand barrels a day)",IND 2025
+eia_world_oil_monthly,eia_intl:IND:57,production,2026-01-01T00:00:00Z,562.8798447005489,"India: crude oil produced, January to June 2026 (thousand barrels a day)",IND 2026
+eia_world_oil_monthly,eia_intl:IRN:57,production,2025-01-01T00:00:00Z,4056.243093922652,"Iran: crude oil produced, January to June 2025 (thousand barrels a day)",IRN 2025
+eia_world_oil_monthly,eia_intl:IRN:57,production,2026-01-01T00:00:00Z,3650.7734806629833,"Iran: crude oil produced, January to June 2026 (thousand barrels a day)",IRN 2026
+eia_world_oil_monthly,eia_intl:IRQ:57,production,2025-01-01T00:00:00Z,4366.635359116022,"Iraq: crude oil produced, January to June 2025 (thousand barrels a day)",IRQ 2025
+eia_world_oil_monthly,eia_intl:IRQ:57,production,2026-01-01T00:00:00Z,2503.4198895027625,"Iraq: crude oil produced, January to June 2026 (thousand barrels a day)",IRQ 2026
+eia_world_oil_monthly,eia_intl:KAZ:57,production,2025-01-01T00:00:00Z,2069.9968161349057,"Kazakhstan: crude oil produced, January to June 2025 (thousand barrels a day)",KAZ 2025
+eia_world_oil_monthly,eia_intl:KAZ:57,production,2026-01-01T00:00:00Z,1892.8546824286605,"Kazakhstan: crude oil produced, January to June 2026 (thousand barrels a day)",KAZ 2026
+eia_world_oil_monthly,eia_intl:KWT:57,production,2025-01-01T00:00:00Z,2553.5635359116022,"Kuwait: crude oil produced, January to June 2025 (thousand barrels a day)",KWT 2025
+eia_world_oil_monthly,eia_intl:KWT:57,production,2026-01-01T00:00:00Z,1501.0773480662983,"Kuwait: crude oil produced, January to June 2026 (thousand barrels a day)",KWT 2026
+eia_world_oil_monthly,eia_intl:LBY:57,production,2025-01-01T00:00:00Z,1347.8342541436464,"Libya: crude oil produced, January to June 2025 (thousand barrels a day)",LBY 2025
+eia_world_oil_monthly,eia_intl:LBY:57,production,2026-01-01T00:00:00Z,1371.3701657458564,"Libya: crude oil produced, January to June 2026 (thousand barrels a day)",LBY 2026
+eia_world_oil_monthly,eia_intl:MEX:57,production,2025-01-01T00:00:00Z,1714.0853038674036,"Mexico: crude oil produced, January to June 2025 (thousand barrels a day)",MEX 2025
+eia_world_oil_monthly,eia_intl:MEX:57,production,2026-01-01T00:00:00Z,1745.9069723756907,"Mexico: crude oil produced, January to June 2026 (thousand barrels a day)",MEX 2026
+eia_world_oil_monthly,eia_intl:MYS:57,production,2025-01-01T00:00:00Z,493.567955801105,"Malaysia: crude oil produced, January to June 2025 (thousand barrels a day)",MYS 2025
+eia_world_oil_monthly,eia_intl:MYS:57,production,2026-01-01T00:00:00Z,479.8519337016575,"Malaysia: crude oil produced, January to June 2026 (thousand barrels a day)",MYS 2026
+eia_world_oil_monthly,eia_intl:NGA:57,production,2025-01-01T00:00:00Z,1590.6300886932615,"Nigeria: crude oil produced, January to June 2025 (thousand barrels a day)",NGA 2025
+eia_world_oil_monthly,eia_intl:NGA:57,production,2026-01-01T00:00:00Z,1595.1199903046797,"Nigeria: crude oil produced, January to June 2026 (thousand barrels a day)",NGA 2026
+eia_world_oil_monthly,eia_intl:NOR:57,production,2025-01-01T00:00:00Z,1768.4015982320445,"Norway: crude oil produced, January to June 2025 (thousand barrels a day)",NOR 2025
+eia_world_oil_monthly,eia_intl:NOR:57,production,2026-01-01T00:00:00Z,1911.4501682872929,"Norway: crude oil produced, January to June 2026 (thousand barrels a day)",NOR 2026
+eia_world_oil_monthly,eia_intl:OMN:57,production,2025-01-01T00:00:00Z,989.1992375690608,"Oman: crude oil produced, January to June 2025 (thousand barrels a day)",OMN 2025
+eia_world_oil_monthly,eia_intl:OMN:57,production,2026-01-01T00:00:00Z,1057.5251657458564,"Oman: crude oil produced, January to June 2026 (thousand barrels a day)",OMN 2026
+eia_world_oil_monthly,eia_intl:QAT:57,production,2025-01-01T00:00:00Z,1296.2611143701656,"Qatar: crude oil produced, January to June 2025 (thousand barrels a day)",QAT 2025
+eia_world_oil_monthly,eia_intl:QAT:57,production,2026-01-01T00:00:00Z,597.682320441989,"Qatar: crude oil produced, January to June 2026 (thousand barrels a day)",QAT 2026
+eia_world_oil_monthly,eia_intl:RUS:57,production,2025-01-01T00:00:00Z,9808.182831311908,"Russia: crude oil produced, January to June 2025 (thousand barrels a day)",RUS 2025
+eia_world_oil_monthly,eia_intl:RUS:57,production,2026-01-01T00:00:00Z,9850.375053249096,"Russia: crude oil produced, January to June 2026 (thousand barrels a day)",RUS 2026
+eia_world_oil_monthly,eia_intl:SAU:57,production,2025-01-01T00:00:00Z,9270.740220994476,"Saudi Arabia: crude oil produced, January to June 2025 (thousand barrels a day)",SAU 2025
+eia_world_oil_monthly,eia_intl:SAU:57,production,2026-01-01T00:00:00Z,8118.342541436464,"Saudi Arabia: crude oil produced, January to June 2026 (thousand barrels a day)",SAU 2026
+eia_world_oil_monthly,eia_intl:SEN:57,production,2025-01-01T00:00:00Z,100.0,"Senegal: crude oil produced, January to June 2025 (thousand barrels a day)",SEN 2025
+eia_world_oil_monthly,eia_intl:SEN:57,production,2026-01-01T00:00:00Z,96.99447513812154,"Senegal: crude oil produced, January to June 2026 (thousand barrels a day)",SEN 2026
+eia_world_oil_monthly,eia_intl:TCD:57,production,2025-01-01T00:00:00Z,127.49723756906077,"Chad: crude oil produced, January to June 2025 (thousand barrels a day)",TCD 2025
+eia_world_oil_monthly,eia_intl:TCD:57,production,2026-01-01T00:00:00Z,122.98895027624309,"Chad: crude oil produced, January to June 2026 (thousand barrels a day)",TCD 2026
+eia_world_oil_monthly,eia_intl:THA:57,production,2025-01-01T00:00:00Z,155.89613259668508,"Thailand: crude oil produced, January to June 2025 (thousand barrels a day)",THA 2025
+eia_world_oil_monthly,eia_intl:THA:57,production,2026-01-01T00:00:00Z,177.88411049723757,"Thailand: crude oil produced, January to June 2026 (thousand barrels a day)",THA 2026
+eia_world_oil_monthly,eia_intl:TKM:57,production,2025-01-01T00:00:00Z,190.65793000000002,"Turkmenistan: crude oil produced, January to June 2025 (thousand barrels a day)",TKM 2025
+eia_world_oil_monthly,eia_intl:TKM:57,production,2026-01-01T00:00:00Z,190.65793000000002,"Turkmenistan: crude oil produced, January to June 2026 (thousand barrels a day)",TKM 2026
+eia_world_oil_monthly,eia_intl:TUR:57,production,2025-01-01T00:00:00Z,124.85307182320442,"Turkiye: crude oil produced, January to June 2025 (thousand barrels a day)",TUR 2025
+eia_world_oil_monthly,eia_intl:TUR:57,production,2026-01-01T00:00:00Z,123.20192817679558,"Turkiye: crude oil produced, January to June 2026 (thousand barrels a day)",TUR 2026
+eia_world_oil_monthly,eia_intl:USA:57,production,2025-01-01T00:00:00Z,13453.286779005526,"the United States: crude oil produced, January to June 2025 (thousand barrels a day)",USA 2025
+eia_world_oil_monthly,eia_intl:USA:57,production,2026-01-01T00:00:00Z,13709.69008839779,"the United States: crude oil produced, January to June 2026 (thousand barrels a day)",USA 2026
+eia_world_oil_monthly,eia_intl:VEN:57,production,2025-01-01T00:00:00Z,955.0828729281768,"Venezuela: crude oil produced, January to June 2025 (thousand barrels a day)",VEN 2025
+eia_world_oil_monthly,eia_intl:VEN:57,production,2026-01-01T00:00:00Z,1048.5635359116022,"Venezuela: crude oil produced, January to June 2026 (thousand barrels a day)",VEN 2026
+eia_world_oil_monthly,eia_intl:VNM:57,production,2025-01-01T00:00:00Z,159.37282872928174,"Vietnam: crude oil produced, January to June 2025 (thousand barrels a day)",VNM 2025
+eia_world_oil_monthly,eia_intl:VNM:57,production,2026-01-01T00:00:00Z,194.66935359116022,"Vietnam: crude oil produced, January to June 2026 (thousand barrels a day)",VNM 2026

@@ -1,0 +1,649 @@
+# Chain 920, q1403: In how many states (DC counted) did the federal government declare a major disaster from 1 January to 17 October 2026, against the same days of each year from 2015?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:16Z
+# Careful: FEMA's declarations of type major disaster (OpenFEMA), by the declaration date, 1 January to 17 October; the 50 states and DC; territories and tribal declarations counted apart. A declaration follows a governor's request and FEMA's review; it is not a measure of the damage.
+# fema_disaster_declarations: Retrieved: 20261023T205346Z (UTC) by warehouse/connectors/fema_disasters.py; the file retrieved 2026-10-23T19:55:36Z
+# fema_disaster_declarations: Source: fema:openfema_disaster_declarations_v2 Federal Emergency Management Agency (FEMA), OpenFEMA Dataset: Disaster Declarations Summaries - v2, https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2
+# fema_disaster_declarations: File holds 26199 rows, one snapshot; the previous file held 26199 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+fema_disaster_declarations,fema:4205,major_disaster,2015-01-07T00:00:00Z,1.0,"Mississippi: major disaster 4205 (Tornado), declared 2015-01-07",MS 2015
+fema_disaster_declarations,fema:4206,major_disaster,2015-01-27T00:00:00Z,1.0,"California: major disaster 4206 (Flood), declared 2015-01-27",CA 2015
+fema_disaster_declarations,fema:4207,major_disaster,2015-02-03T00:00:00Z,1.0,"Vermont: major disaster 4207 (Severe Storm), declared 2015-02-03",VT 2015
+fema_disaster_declarations,fema:4208,major_disaster,2015-03-12T00:00:00Z,1.0,"Maine: major disaster 4208 (Snowstorm), declared 2015-03-12",ME 2015
+fema_disaster_declarations,fema:4209,major_disaster,2015-03-25T00:00:00Z,1.0,"New Hampshire: major disaster 4209 (Severe Storm), declared 2015-03-25",NH 2015
+fema_disaster_declarations,fema:4210,major_disaster,2015-03-31T00:00:00Z,1.0,"West Virginia: major disaster 4210 (Severe Storm), declared 2015-03-31",WV 2015
+fema_disaster_declarations,fema:4211,major_disaster,2015-04-02T00:00:00Z,1.0,"Tennessee: major disaster 4211 (Severe Ice Storm), declared 2015-04-02",TN 2015
+fema_disaster_declarations,fema:4212,major_disaster,2015-04-03T00:00:00Z,1.0,"Rhode Island: major disaster 4212 (Severe Storm), declared 2015-04-03",RI 2015
+fema_disaster_declarations,fema:4213,major_disaster,2015-04-08T00:00:00Z,1.0,"Connecticut: major disaster 4213 (Severe Storm), declared 2015-04-08",CT 2015
+fema_disaster_declarations,fema:4214,major_disaster,2015-04-13T00:00:00Z,1.0,"Massachusetts: major disaster 4214 (Severe Storm), declared 2015-04-13",MA 2015
+fema_disaster_declarations,fema:4215,major_disaster,2015-04-20T00:00:00Z,1.0,"Georgia: major disaster 4215 (Severe Ice Storm), declared 2015-04-20",GA 2015
+fema_disaster_declarations,fema:4216,major_disaster,2015-04-30T00:00:00Z,1.0,"Kentucky: major disaster 4216 (Snowstorm), declared 2015-04-30",KY 2015
+fema_disaster_declarations,fema:4217,major_disaster,2015-05-01T00:00:00Z,1.0,"Kentucky: major disaster 4217 (Flood), declared 2015-05-01",KY 2015
+fema_disaster_declarations,fema:4218,major_disaster,2015-05-12T00:00:00Z,1.0,"Kentucky: major disaster 4218 (Flood), declared 2015-05-12",KY 2015
+fema_disaster_declarations,fema:4219,major_disaster,2015-05-14T00:00:00Z,1.0,"West Virginia: major disaster 4219 (Severe Storm), declared 2015-05-14",WV 2015
+fema_disaster_declarations,fema:4220,major_disaster,2015-05-18T00:00:00Z,1.0,"West Virginia: major disaster 4220 (Flood), declared 2015-05-18",WV 2015
+fema_disaster_declarations,fema:4221,major_disaster,2015-05-21T00:00:00Z,1.0,"West Virginia: major disaster 4221 (Flood), declared 2015-05-21",WV 2015
+fema_disaster_declarations,fema:4222,major_disaster,2015-05-26T00:00:00Z,1.0,"Oklahoma: major disaster 4222 (Severe Storm), declared 2015-05-26",OK 2015
+fema_disaster_declarations,fema:4223,major_disaster,2015-05-29T00:00:00Z,1.0,"Texas: major disaster 4223 (Severe Storm), declared 2015-05-29",TX 2015
+fema_disaster_declarations,fema:4225,major_disaster,2015-06-25T00:00:00Z,1.0,"Nebraska: major disaster 4225 (Severe Storm), declared 2015-06-25",NE 2015
+fema_disaster_declarations,fema:4226,major_disaster,2015-06-26T00:00:00Z,1.0,"Arkansas: major disaster 4226 (Severe Storm), declared 2015-06-26",AR 2015
+fema_disaster_declarations,fema:4227,major_disaster,2015-07-07T00:00:00Z,1.0,"Wyoming: major disaster 4227 (Flood), declared 2015-07-07",WY 2015
+fema_disaster_declarations,fema:4228,major_disaster,2015-07-13T00:00:00Z,1.0,"Louisiana: major disaster 4228 (Flood), declared 2015-07-13",LA 2015
+fema_disaster_declarations,fema:4229,major_disaster,2015-07-16T00:00:00Z,1.0,"Colorado: major disaster 4229 (Flood), declared 2015-07-16",CO 2015
+fema_disaster_declarations,fema:4230,major_disaster,2015-07-20T00:00:00Z,1.0,"Kansas: major disaster 4230 (Severe Storm), declared 2015-07-20",KS 2015
+fema_disaster_declarations,fema:4231,major_disaster,2015-07-22T00:00:00Z,1.0,"New Jersey: major disaster 4231 (Severe Storm), declared 2015-07-22",NJ 2015
+fema_disaster_declarations,fema:4232,major_disaster,2015-07-29T00:00:00Z,1.0,"Vermont: major disaster 4232 (Severe Storm), declared 2015-07-29",VT 2015
+fema_disaster_declarations,fema:4233,major_disaster,2015-07-30T00:00:00Z,1.0,"South Dakota: major disaster 4233 (Severe Storm), declared 2015-07-30",SD 2015
+fema_disaster_declarations,fema:4234,major_disaster,2015-07-31T00:00:00Z,1.0,"Iowa: major disaster 4234 (Severe Storm), declared 2015-07-31",IA 2015
+fema_disaster_declarations,fema:4236,major_disaster,2015-08-07T00:00:00Z,1.0,"West Virginia: major disaster 4236 (Severe Storm), declared 2015-08-07",WV 2015
+fema_disaster_declarations,fema:4237,major_disaster,2015-08-07T00:00:00Z,1.0,"South Dakota: major disaster 4237 (Severe Storm), declared 2015-08-07",SD 2015
+fema_disaster_declarations,fema:4238,major_disaster,2015-08-07T00:00:00Z,1.0,"Missouri: major disaster 4238 (Severe Storm), declared 2015-08-07",MO 2015
+fema_disaster_declarations,fema:4239,major_disaster,2015-08-12T00:00:00Z,1.0,"Kentucky: major disaster 4239 (Severe Storm), declared 2015-08-12",KY 2015
+fema_disaster_declarations,fema:4240,major_disaster,2015-09-22T00:00:00Z,1.0,"California: major disaster 4240 (Fire), declared 2015-09-22",CA 2015
+fema_disaster_declarations,fema:4241,major_disaster,2015-10-05T00:00:00Z,1.0,"South Carolina: major disaster 4241 (Flood), declared 2015-10-05",SC 2015
+fema_disaster_declarations,fema:4242,major_disaster,2015-10-15T00:00:00Z,1.0,"Washington: major disaster 4242 (Severe Storm), declared 2015-10-15",WA 2015
+fema_disaster_declarations,fema:4248,major_disaster,2016-01-04T00:00:00Z,1.0,"Mississippi: major disaster 4248 (Severe Storm), declared 2016-01-04",MS 2016
+fema_disaster_declarations,fema:4249,major_disaster,2016-01-15T00:00:00Z,1.0,"Washington: major disaster 4249 (Severe Storm), declared 2016-01-15",WA 2016
+fema_disaster_declarations,fema:4250,major_disaster,2016-01-21T00:00:00Z,1.0,"Missouri: major disaster 4250 (Flood), declared 2016-01-21",MO 2016
+fema_disaster_declarations,fema:4251,major_disaster,2016-01-21T00:00:00Z,1.0,"Alabama: major disaster 4251 (Severe Storm), declared 2016-01-21",AL 2016
+fema_disaster_declarations,fema:4252,major_disaster,2016-02-01T00:00:00Z,1.0,"Idaho: major disaster 4252 (Severe Storm), declared 2016-02-01",ID 2016
+fema_disaster_declarations,fema:4253,major_disaster,2016-02-02T00:00:00Z,1.0,"Washington: major disaster 4253 (Flood), declared 2016-02-02",WA 2016
+fema_disaster_declarations,fema:4254,major_disaster,2016-02-05T00:00:00Z,1.0,"Arkansas: major disaster 4254 (Severe Storm), declared 2016-02-05",AR 2016
+fema_disaster_declarations,fema:4255,major_disaster,2016-02-09T00:00:00Z,1.0,"Texas: major disaster 4255 (Severe Storm), declared 2016-02-09",TX 2016
+fema_disaster_declarations,fema:4256,major_disaster,2016-02-10T00:00:00Z,1.0,"Oklahoma: major disaster 4256 (Severe Storm), declared 2016-02-10",OK 2016
+fema_disaster_declarations,fema:4257,major_disaster,2016-02-17T00:00:00Z,1.0,"Alaska: major disaster 4257 (Severe Storm), declared 2016-02-17",AK 2016
+fema_disaster_declarations,fema:4258,major_disaster,2016-02-17T00:00:00Z,1.0,"Oregon: major disaster 4258 (Severe Storm), declared 2016-02-17",OR 2016
+fema_disaster_declarations,fema:4259,major_disaster,2016-02-26T00:00:00Z,1.0,"Georgia: major disaster 4259 (Severe Storm), declared 2016-02-26",GA 2016
+fema_disaster_declarations,fema:4260,major_disaster,2016-03-04T00:00:00Z,1.0,"the District of Columbia: major disaster 4260 (Snowstorm), declared 2016-03-04",DC 2016
+fema_disaster_declarations,fema:4261,major_disaster,2016-03-04T00:00:00Z,1.0,"Maryland: major disaster 4261 (Snowstorm), declared 2016-03-04",MD 2016
+fema_disaster_declarations,fema:4262,major_disaster,2016-03-07T00:00:00Z,1.0,"Virginia: major disaster 4262 (Snowstorm), declared 2016-03-07",VA 2016
+fema_disaster_declarations,fema:4263,major_disaster,2016-03-13T00:00:00Z,1.0,"Louisiana: major disaster 4263 (Flood), declared 2016-03-13",LA 2016
+fema_disaster_declarations,fema:4264,major_disaster,2016-03-14T00:00:00Z,1.0,"New Jersey: major disaster 4264 (Severe Storm), declared 2016-03-14",NJ 2016
+fema_disaster_declarations,fema:4265,major_disaster,2016-03-16T00:00:00Z,1.0,"Delaware: major disaster 4265 (Snowstorm), declared 2016-03-16",DE 2016
+fema_disaster_declarations,fema:4266,major_disaster,2016-03-19T00:00:00Z,1.0,"Texas: major disaster 4266 (Flood), declared 2016-03-19",TX 2016
+fema_disaster_declarations,fema:4267,major_disaster,2016-03-23T00:00:00Z,1.0,"Pennsylvania: major disaster 4267 (Snowstorm), declared 2016-03-23",PA 2016
+fema_disaster_declarations,fema:4268,major_disaster,2016-03-25T00:00:00Z,1.0,"Mississippi: major disaster 4268 (Flood), declared 2016-03-25",MS 2016
+fema_disaster_declarations,fema:4269,major_disaster,2016-04-25T00:00:00Z,1.0,"Texas: major disaster 4269 (Flood), declared 2016-04-25",TX 2016
+fema_disaster_declarations,fema:4270,major_disaster,2016-05-06T00:00:00Z,1.0,"Arkansas: major disaster 4270 (Severe Storm), declared 2016-05-06",AR 2016
+fema_disaster_declarations,fema:4271,major_disaster,2016-05-24T00:00:00Z,1.0,"Montana: major disaster 4271 (Severe Storm), declared 2016-05-24",MT 2016
+fema_disaster_declarations,fema:4272,major_disaster,2016-06-11T00:00:00Z,1.0,"Texas: major disaster 4272 (Flood), declared 2016-06-11",TX 2016
+fema_disaster_declarations,fema:4273,major_disaster,2016-06-25T00:00:00Z,1.0,"West Virginia: major disaster 4273 (Flood), declared 2016-06-25",WV 2016
+fema_disaster_declarations,fema:4274,major_disaster,2016-07-15T00:00:00Z,1.0,"Oklahoma: major disaster 4274 (Flood), declared 2016-07-15",OK 2016
+fema_disaster_declarations,fema:4275,major_disaster,2016-08-03T00:00:00Z,1.0,"Montana: major disaster 4275 (Tornado), declared 2016-08-03",MT 2016
+fema_disaster_declarations,fema:4276,major_disaster,2016-08-09T00:00:00Z,1.0,"Wisconsin: major disaster 4276 (Severe Storm), declared 2016-08-09",WI 2016
+fema_disaster_declarations,fema:4277,major_disaster,2016-08-14T00:00:00Z,1.0,"Louisiana: major disaster 4277 (Flood), declared 2016-08-14",LA 2016
+fema_disaster_declarations,fema:4278,major_disaster,2016-08-26T00:00:00Z,1.0,"Kentucky: major disaster 4278 (Severe Storm), declared 2016-08-26",KY 2016
+fema_disaster_declarations,fema:4279,major_disaster,2016-09-16T00:00:00Z,1.0,"Maryland: major disaster 4279 (Flood), declared 2016-09-16",MD 2016
+fema_disaster_declarations,fema:4280,major_disaster,2016-09-28T00:00:00Z,1.0,"Florida: major disaster 4280 (Hurricane), declared 2016-09-28",FL 2016
+fema_disaster_declarations,fema:4281,major_disaster,2016-09-29T00:00:00Z,1.0,"Iowa: major disaster 4281 (Flood), declared 2016-09-29",IA 2016
+fema_disaster_declarations,fema:4282,major_disaster,2016-10-06T00:00:00Z,1.0,"Hawaii: major disaster 4282 (Mud/Landslide), declared 2016-10-06",HI 2016
+fema_disaster_declarations,fema:4283,major_disaster,2016-10-08T00:00:00Z,1.0,"Florida: major disaster 4283 (Hurricane), declared 2016-10-08",FL 2016
+fema_disaster_declarations,fema:4284,major_disaster,2016-10-08T00:00:00Z,1.0,"Georgia: major disaster 4284 (Hurricane), declared 2016-10-08",GA 2016
+fema_disaster_declarations,fema:4285,major_disaster,2016-10-10T00:00:00Z,1.0,"North Carolina: major disaster 4285 (Hurricane), declared 2016-10-10",NC 2016
+fema_disaster_declarations,fema:4286,major_disaster,2016-10-11T00:00:00Z,1.0,"South Carolina: major disaster 4286 (Hurricane), declared 2016-10-11",SC 2016
+fema_disaster_declarations,fema:4294,major_disaster,2017-01-25T00:00:00Z,1.0,"Georgia: major disaster 4294 (Severe Storm), declared 2017-01-25",GA 2017
+fema_disaster_declarations,fema:4295,major_disaster,2017-01-25T00:00:00Z,1.0,"Mississippi: major disaster 4295 (Tornado), declared 2017-01-25",MS 2017
+fema_disaster_declarations,fema:4296,major_disaster,2017-01-25T00:00:00Z,1.0,"Oregon: major disaster 4296 (Severe Storm), declared 2017-01-25",OR 2017
+fema_disaster_declarations,fema:4297,major_disaster,2017-01-26T00:00:00Z,1.0,"Georgia: major disaster 4297 (Tornado), declared 2017-01-26",GA 2017
+fema_disaster_declarations,fema:4298,major_disaster,2017-02-01T00:00:00Z,1.0,"South Dakota: major disaster 4298 (Severe Storm), declared 2017-02-01",SD 2017
+fema_disaster_declarations,fema:4299,major_disaster,2017-02-10T00:00:00Z,1.0,"Oklahoma: major disaster 4299 (Severe Storm), declared 2017-02-10",OK 2017
+fema_disaster_declarations,fema:4300,major_disaster,2017-02-11T00:00:00Z,1.0,"Louisiana: major disaster 4300 (Tornado), declared 2017-02-11",LA 2017
+fema_disaster_declarations,fema:4301,major_disaster,2017-02-14T00:00:00Z,1.0,"California: major disaster 4301 (Severe Storm), declared 2017-02-14",CA 2017
+fema_disaster_declarations,fema:4302,major_disaster,2017-02-14T00:00:00Z,1.0,"California: major disaster 4302 (Severe Storm), declared 2017-02-14",CA 2017
+fema_disaster_declarations,fema:4303,major_disaster,2017-02-17T00:00:00Z,1.0,"Nevada: major disaster 4303 (Severe Storm), declared 2017-02-17",NV 2017
+fema_disaster_declarations,fema:4304,major_disaster,2017-02-24T00:00:00Z,1.0,"Kansas: major disaster 4304 (Severe Ice Storm), declared 2017-02-24",KS 2017
+fema_disaster_declarations,fema:4305,major_disaster,2017-03-16T00:00:00Z,1.0,"California: major disaster 4305 (Flood), declared 2017-03-16",CA 2017
+fema_disaster_declarations,fema:4306,major_disaster,2017-03-21T00:00:00Z,1.0,"Wyoming: major disaster 4306 (Severe Storm), declared 2017-03-21",WY 2017
+fema_disaster_declarations,fema:4307,major_disaster,2017-03-27T00:00:00Z,1.0,"Nevada: major disaster 4307 (Severe Storm), declared 2017-03-27",NV 2017
+fema_disaster_declarations,fema:4308,major_disaster,2017-04-01T00:00:00Z,1.0,"California: major disaster 4308 (Flood), declared 2017-04-01",CA 2017
+fema_disaster_declarations,fema:4309,major_disaster,2017-04-21T00:00:00Z,1.0,"Washington: major disaster 4309 (Flood), declared 2017-04-21",WA 2017
+fema_disaster_declarations,fema:4310,major_disaster,2017-04-21T00:00:00Z,1.0,"Idaho: major disaster 4310 (Flood), declared 2017-04-21",ID 2017
+fema_disaster_declarations,fema:4311,major_disaster,2017-04-21T00:00:00Z,1.0,"Utah: major disaster 4311 (Flood), declared 2017-04-21",UT 2017
+fema_disaster_declarations,fema:4312,major_disaster,2017-05-02T00:00:00Z,1.0,"California: major disaster 4312 (Severe Storm), declared 2017-05-02",CA 2017
+fema_disaster_declarations,fema:4313,major_disaster,2017-05-18T00:00:00Z,1.0,"Idaho: major disaster 4313 (Flood), declared 2017-05-18",ID 2017
+fema_disaster_declarations,fema:4314,major_disaster,2017-05-22T00:00:00Z,1.0,"Mississippi: major disaster 4314 (Severe Storm), declared 2017-05-22",MS 2017
+fema_disaster_declarations,fema:4315,major_disaster,2017-05-26T00:00:00Z,1.0,"Oklahoma: major disaster 4315 (Severe Storm), declared 2017-05-26",OK 2017
+fema_disaster_declarations,fema:4316,major_disaster,2017-06-01T00:00:00Z,1.0,"New Hampshire: major disaster 4316 (Severe Storm), declared 2017-06-01",NH 2017
+fema_disaster_declarations,fema:4317,major_disaster,2017-06-02T00:00:00Z,1.0,"Missouri: major disaster 4317 (Flood), declared 2017-06-02",MO 2017
+fema_disaster_declarations,fema:4318,major_disaster,2017-06-15T00:00:00Z,1.0,"Arkansas: major disaster 4318 (Severe Storm), declared 2017-06-15",AR 2017
+fema_disaster_declarations,fema:4319,major_disaster,2017-06-16T00:00:00Z,1.0,"Kansas: major disaster 4319 (Snowstorm), declared 2017-06-16",KS 2017
+fema_disaster_declarations,fema:4320,major_disaster,2017-06-23T00:00:00Z,1.0,"Tennessee: major disaster 4320 (Severe Storm), declared 2017-06-23",TN 2017
+fema_disaster_declarations,fema:4321,major_disaster,2017-06-26T00:00:00Z,1.0,"Nebraska: major disaster 4321 (Severe Storm), declared 2017-06-26",NE 2017
+fema_disaster_declarations,fema:4322,major_disaster,2017-07-12T00:00:00Z,1.0,"New York: major disaster 4322 (Snowstorm), declared 2017-07-12",NY 2017
+fema_disaster_declarations,fema:4323,major_disaster,2017-07-12T00:00:00Z,1.0,"North Dakota: major disaster 4323 (Flood), declared 2017-07-12",ND 2017
+fema_disaster_declarations,fema:4324,major_disaster,2017-07-25T00:00:00Z,1.0,"Oklahoma: major disaster 4324 (Tornado), declared 2017-07-25",OK 2017
+fema_disaster_declarations,fema:4325,major_disaster,2017-08-01T00:00:00Z,1.0,"Nebraska: major disaster 4325 (Severe Storm), declared 2017-08-01",NE 2017
+fema_disaster_declarations,fema:4326,major_disaster,2017-08-02T00:00:00Z,1.0,"Michigan: major disaster 4326 (Severe Storm), declared 2017-08-02",MI 2017
+fema_disaster_declarations,fema:4327,major_disaster,2017-08-05T00:00:00Z,1.0,"Wyoming: major disaster 4327 (Flood), declared 2017-08-05",WY 2017
+fema_disaster_declarations,fema:4328,major_disaster,2017-08-08T00:00:00Z,1.0,"Oregon: major disaster 4328 (Severe Storm), declared 2017-08-08",OR 2017
+fema_disaster_declarations,fema:4329,major_disaster,2017-08-09T00:00:00Z,1.0,"New Hampshire: major disaster 4329 (Severe Storm), declared 2017-08-09",NH 2017
+fema_disaster_declarations,fema:4330,major_disaster,2017-08-16T00:00:00Z,1.0,"Vermont: major disaster 4330 (Severe Storm), declared 2017-08-16",VT 2017
+fema_disaster_declarations,fema:4331,major_disaster,2017-08-18T00:00:00Z,1.0,"West Virginia: major disaster 4331 (Severe Storm), declared 2017-08-18",WV 2017
+fema_disaster_declarations,fema:4332,major_disaster,2017-08-25T00:00:00Z,1.0,"Texas: major disaster 4332 (Hurricane), declared 2017-08-25",TX 2017
+fema_disaster_declarations,fema:4333,major_disaster,2017-08-27T00:00:00Z,1.0,"Idaho: major disaster 4333 (Flood), declared 2017-08-27",ID 2017
+fema_disaster_declarations,fema:4334,major_disaster,2017-08-27T00:00:00Z,1.0,"Iowa: major disaster 4334 (Severe Storm), declared 2017-08-27",IA 2017
+fema_disaster_declarations,fema:4337,major_disaster,2017-09-10T00:00:00Z,1.0,"Florida: major disaster 4337 (Hurricane), declared 2017-09-10",FL 2017
+fema_disaster_declarations,fema:4338,major_disaster,2017-09-15T00:00:00Z,1.0,"Georgia: major disaster 4338 (Hurricane), declared 2017-09-15",GA 2017
+fema_disaster_declarations,fema:4341,major_disaster,2017-09-27T00:00:00Z,1.0,"Florida: major disaster 4341 (Hurricane), declared 2017-09-27",FL 2017
+fema_disaster_declarations,fema:4342,major_disaster,2017-10-07T00:00:00Z,1.0,"Idaho: major disaster 4342 (Flood), declared 2017-10-07",ID 2017
+fema_disaster_declarations,fema:4343,major_disaster,2017-10-07T00:00:00Z,1.0,"Wisconsin: major disaster 4343 (Severe Storm), declared 2017-10-07",WI 2017
+fema_disaster_declarations,fema:4344,major_disaster,2017-10-10T00:00:00Z,1.0,"California: major disaster 4344 (Fire), declared 2017-10-10",CA 2017
+fema_disaster_declarations,fema:4345,major_disaster,2017-10-16T00:00:00Z,1.0,"Louisiana: major disaster 4345 (Hurricane), declared 2017-10-16",LA 2017
+fema_disaster_declarations,fema:4346,major_disaster,2017-10-16T00:00:00Z,1.0,"South Carolina: major disaster 4346 (Hurricane), declared 2017-10-16",SC 2017
+fema_disaster_declarations,fema:4353,major_disaster,2018-01-02T00:00:00Z,1.0,"California: major disaster 4353 (Fire), declared 2018-01-02",CA 2018
+fema_disaster_declarations,fema:4354,major_disaster,2018-01-02T00:00:00Z,1.0,"Maine: major disaster 4354 (Severe Storm), declared 2018-01-02",ME 2018
+fema_disaster_declarations,fema:4355,major_disaster,2018-01-02T00:00:00Z,1.0,"New Hampshire: major disaster 4355 (Severe Storm), declared 2018-01-02",NH 2018
+fema_disaster_declarations,fema:4356,major_disaster,2018-01-02T00:00:00Z,1.0,"Vermont: major disaster 4356 (Severe Storm), declared 2018-01-02",VT 2018
+fema_disaster_declarations,fema:4358,major_disaster,2018-04-12T00:00:00Z,1.0,"Kentucky: major disaster 4358 (Flood), declared 2018-04-12",KY 2018
+fema_disaster_declarations,fema:4359,major_disaster,2018-04-17T00:00:00Z,1.0,"West Virginia: major disaster 4359 (Mud/Landslide), declared 2018-04-17",WV 2018
+fema_disaster_declarations,fema:4360,major_disaster,2018-04-17T00:00:00Z,1.0,"Ohio: major disaster 4360 (Flood), declared 2018-04-17",OH 2018
+fema_disaster_declarations,fema:4361,major_disaster,2018-04-26T00:00:00Z,1.0,"Kentucky: major disaster 4361 (Flood), declared 2018-04-26",KY 2018
+fema_disaster_declarations,fema:4362,major_disaster,2018-04-26T00:00:00Z,1.0,"Alabama: major disaster 4362 (Severe Storm), declared 2018-04-26",AL 2018
+fema_disaster_declarations,fema:4363,major_disaster,2018-05-04T00:00:00Z,1.0,"Indiana: major disaster 4363 (Flood), declared 2018-05-04",IN 2018
+fema_disaster_declarations,fema:4364,major_disaster,2018-05-08T00:00:00Z,1.0,"North Carolina: major disaster 4364 (Severe Storm), declared 2018-05-08",NC 2018
+fema_disaster_declarations,fema:4365,major_disaster,2018-05-08T00:00:00Z,1.0,"Hawaii: major disaster 4365 (Flood), declared 2018-05-08",HI 2018
+fema_disaster_declarations,fema:4366,major_disaster,2018-05-11T00:00:00Z,1.0,"Hawaii: major disaster 4366 (Volcanic Eruption), declared 2018-05-11",HI 2018
+fema_disaster_declarations,fema:4367,major_disaster,2018-05-30T00:00:00Z,1.0,"Maine: major disaster 4367 (Coastal Storm), declared 2018-05-30",ME 2018
+fema_disaster_declarations,fema:4368,major_disaster,2018-06-08T00:00:00Z,1.0,"New Jersey: major disaster 4368 (Severe Storm), declared 2018-06-08",NJ 2018
+fema_disaster_declarations,fema:4369,major_disaster,2018-06-08T00:00:00Z,1.0,"Alaska: major disaster 4369 (Coastal Storm), declared 2018-06-08",AK 2018
+fema_disaster_declarations,fema:4370,major_disaster,2018-06-08T00:00:00Z,1.0,"New Hampshire: major disaster 4370 (Coastal Storm), declared 2018-06-08",NH 2018
+fema_disaster_declarations,fema:4371,major_disaster,2018-06-08T00:00:00Z,1.0,"New Hampshire: major disaster 4371 (Snowstorm), declared 2018-06-08",NH 2018
+fema_disaster_declarations,fema:4372,major_disaster,2018-06-25T00:00:00Z,1.0,"Massachusetts: major disaster 4372 (Severe Storm), declared 2018-06-25",MA 2018
+fema_disaster_declarations,fema:4373,major_disaster,2018-06-25T00:00:00Z,1.0,"Oklahoma: major disaster 4373 (Fire), declared 2018-06-25",OK 2018
+fema_disaster_declarations,fema:4374,major_disaster,2018-06-25T00:00:00Z,1.0,"Maryland: major disaster 4374 (Severe Storm), declared 2018-06-25",MD 2018
+fema_disaster_declarations,fema:4375,major_disaster,2018-06-29T00:00:00Z,1.0,"Nebraska: major disaster 4375 (Snowstorm), declared 2018-06-29",NE 2018
+fema_disaster_declarations,fema:4376,major_disaster,2018-07-02T00:00:00Z,1.0,"Maryland: major disaster 4376 (Flood), declared 2018-07-02",MD 2018
+fema_disaster_declarations,fema:4377,major_disaster,2018-07-06T00:00:00Z,1.0,"Texas: major disaster 4377 (Flood), declared 2018-07-06",TX 2018
+fema_disaster_declarations,fema:4378,major_disaster,2018-07-12T00:00:00Z,1.0,"West Virginia: major disaster 4378 (Severe Storm), declared 2018-07-12",WV 2018
+fema_disaster_declarations,fema:4379,major_disaster,2018-07-19T00:00:00Z,1.0,"Massachusetts: major disaster 4379 (Snowstorm), declared 2018-07-19",MA 2018
+fema_disaster_declarations,fema:4380,major_disaster,2018-07-30T00:00:00Z,1.0,"Vermont: major disaster 4380 (Severe Storm), declared 2018-07-30",VT 2018
+fema_disaster_declarations,fema:4381,major_disaster,2018-08-02T00:00:00Z,1.0,"Michigan: major disaster 4381 (Flood), declared 2018-08-02",MI 2018
+fema_disaster_declarations,fema:4382,major_disaster,2018-08-04T00:00:00Z,1.0,"California: major disaster 4382 (Fire), declared 2018-08-04",CA 2018
+fema_disaster_declarations,fema:4383,major_disaster,2018-08-10T00:00:00Z,1.0,"Wisconsin: major disaster 4383 (Flood), declared 2018-08-10",WI 2018
+fema_disaster_declarations,fema:4384,major_disaster,2018-08-17T00:00:00Z,1.0,"Washington: major disaster 4384 (Flood), declared 2018-08-17",WA 2018
+fema_disaster_declarations,fema:4385,major_disaster,2018-08-20T00:00:00Z,1.0,"Connecticut: major disaster 4385 (Tornado), declared 2018-08-20",CT 2018
+fema_disaster_declarations,fema:4386,major_disaster,2018-08-20T00:00:00Z,1.0,"Iowa: major disaster 4386 (Severe Storm), declared 2018-08-20",IA 2018
+fema_disaster_declarations,fema:4387,major_disaster,2018-08-27T00:00:00Z,1.0,"Nebraska: major disaster 4387 (Severe Storm), declared 2018-08-27",NE 2018
+fema_disaster_declarations,fema:4388,major_disaster,2018-08-30T00:00:00Z,1.0,"Montana: major disaster 4388 (Flood), declared 2018-08-30",MT 2018
+fema_disaster_declarations,fema:4389,major_disaster,2018-08-31T00:00:00Z,1.0,"Arizona: major disaster 4389 (Flood), declared 2018-08-31",AZ 2018
+fema_disaster_declarations,fema:4390,major_disaster,2018-09-05T00:00:00Z,1.0,"Minnesota: major disaster 4390 (Flood), declared 2018-09-05",MN 2018
+fema_disaster_declarations,fema:4391,major_disaster,2018-09-05T00:00:00Z,1.0,"Alaska: major disaster 4391 (Flood), declared 2018-09-05",AK 2018
+fema_disaster_declarations,fema:4392,major_disaster,2018-09-12T00:00:00Z,1.0,"Iowa: major disaster 4392 (Severe Storm), declared 2018-09-12",IA 2018
+fema_disaster_declarations,fema:4393,major_disaster,2018-09-14T00:00:00Z,1.0,"North Carolina: major disaster 4393 (Hurricane), declared 2018-09-14",NC 2018
+fema_disaster_declarations,fema:4394,major_disaster,2018-09-16T00:00:00Z,1.0,"South Carolina: major disaster 4394 (Hurricane), declared 2018-09-16",SC 2018
+fema_disaster_declarations,fema:4395,major_disaster,2018-09-27T00:00:00Z,1.0,"Hawaii: major disaster 4395 (Hurricane), declared 2018-09-27",HI 2018
+fema_disaster_declarations,fema:4397,major_disaster,2018-10-01T00:00:00Z,1.0,"New York: major disaster 4397 (Flood), declared 2018-10-01",NY 2018
+fema_disaster_declarations,fema:4399,major_disaster,2018-10-11T00:00:00Z,1.0,"Florida: major disaster 4399 (Hurricane), declared 2018-10-11",FL 2018
+fema_disaster_declarations,fema:4400,major_disaster,2018-10-14T00:00:00Z,1.0,"Georgia: major disaster 4400 (Hurricane), declared 2018-10-14",GA 2018
+fema_disaster_declarations,fema:4401,major_disaster,2018-10-15T00:00:00Z,1.0,"Virginia: major disaster 4401 (Hurricane), declared 2018-10-15",VA 2018
+fema_disaster_declarations,fema:4412,major_disaster,2019-01-31T00:00:00Z,1.0,"North Carolina: major disaster 4412 (Hurricane), declared 2019-01-31",NC 2019
+fema_disaster_declarations,fema:4413,major_disaster,2019-01-31T00:00:00Z,1.0,"Alaska: major disaster 4413 (Earthquake), declared 2019-01-31",AK 2019
+fema_disaster_declarations,fema:4414,major_disaster,2019-02-01T00:00:00Z,1.0,"Minnesota: major disaster 4414 (Flood), declared 2019-02-01",MN 2019
+fema_disaster_declarations,fema:4415,major_disaster,2019-02-14T00:00:00Z,1.0,"Mississippi: major disaster 4415 (Severe Storm), declared 2019-02-14",MS 2019
+fema_disaster_declarations,fema:4416,major_disaster,2019-02-25T00:00:00Z,1.0,"Texas: major disaster 4416 (Flood), declared 2019-02-25",TX 2019
+fema_disaster_declarations,fema:4417,major_disaster,2019-02-25T00:00:00Z,1.0,"Kansas: major disaster 4417 (Severe Storm), declared 2019-02-25",KS 2019
+fema_disaster_declarations,fema:4418,major_disaster,2019-03-04T00:00:00Z,1.0,"Washington: major disaster 4418 (Severe Storm), declared 2019-03-04",WA 2019
+fema_disaster_declarations,fema:4419,major_disaster,2019-03-05T00:00:00Z,1.0,"Alabama: major disaster 4419 (Tornado), declared 2019-03-05",AL 2019
+fema_disaster_declarations,fema:4420,major_disaster,2019-03-21T00:00:00Z,1.0,"Nebraska: major disaster 4420 (Flood), declared 2019-03-21",NE 2019
+fema_disaster_declarations,fema:4421,major_disaster,2019-03-23T00:00:00Z,1.0,"Iowa: major disaster 4421 (Flood), declared 2019-03-23",IA 2019
+fema_disaster_declarations,fema:4422,major_disaster,2019-03-26T00:00:00Z,1.0,"California: major disaster 4422 (Severe Storm), declared 2019-03-26",CA 2019
+fema_disaster_declarations,fema:4423,major_disaster,2019-03-28T00:00:00Z,1.0,"California: major disaster 4423 (Severe Storm), declared 2019-03-28",CA 2019
+fema_disaster_declarations,fema:4424,major_disaster,2019-04-08T00:00:00Z,1.0,"Ohio: major disaster 4424 (Flood), declared 2019-04-08",OH 2019
+fema_disaster_declarations,fema:4425,major_disaster,2019-04-08T00:00:00Z,1.0,"California: major disaster 4425 (Severe Storm), declared 2019-04-08",CA 2019
+fema_disaster_declarations,fema:4426,major_disaster,2019-04-17T00:00:00Z,1.0,"Alabama: major disaster 4426 (Severe Storm), declared 2019-04-17",AL 2019
+fema_disaster_declarations,fema:4427,major_disaster,2019-04-17T00:00:00Z,1.0,"Tennessee: major disaster 4427 (Flood), declared 2019-04-17",TN 2019
+fema_disaster_declarations,fema:4428,major_disaster,2019-04-17T00:00:00Z,1.0,"Kentucky: major disaster 4428 (Severe Storm), declared 2019-04-17",KY 2019
+fema_disaster_declarations,fema:4429,major_disaster,2019-04-23T00:00:00Z,1.0,"Mississippi: major disaster 4429 (Severe Storm), declared 2019-04-23",MS 2019
+fema_disaster_declarations,fema:4430,major_disaster,2019-04-29T00:00:00Z,1.0,"Iowa: major disaster 4430 (Flood), declared 2019-04-29",IA 2019
+fema_disaster_declarations,fema:4431,major_disaster,2019-05-01T00:00:00Z,1.0,"California: major disaster 4431 (Severe Storm), declared 2019-05-01",CA 2019
+fema_disaster_declarations,fema:4432,major_disaster,2019-05-02T00:00:00Z,1.0,"Oregon: major disaster 4432 (Severe Storm), declared 2019-05-02",OR 2019
+fema_disaster_declarations,fema:4434,major_disaster,2019-05-17T00:00:00Z,1.0,"California: major disaster 4434 (Severe Storm), declared 2019-05-17",CA 2019
+fema_disaster_declarations,fema:4435,major_disaster,2019-05-20T00:00:00Z,1.0,"Missouri: major disaster 4435 (Flood), declared 2019-05-20",MO 2019
+fema_disaster_declarations,fema:4436,major_disaster,2019-05-21T00:00:00Z,1.0,"Arizona: major disaster 4436 (Severe Storm), declared 2019-05-21",AZ 2019
+fema_disaster_declarations,fema:4437,major_disaster,2019-05-24T00:00:00Z,1.0,"Montana: major disaster 4437 (Flood), declared 2019-05-24",MT 2019
+fema_disaster_declarations,fema:4438,major_disaster,2019-06-01T00:00:00Z,1.0,"Oklahoma: major disaster 4438 (Severe Storm), declared 2019-06-01",OK 2019
+fema_disaster_declarations,fema:4439,major_disaster,2019-06-03T00:00:00Z,1.0,"Louisiana: major disaster 4439 (Severe Storm), declared 2019-06-03",LA 2019
+fema_disaster_declarations,fema:4440,major_disaster,2019-06-07T00:00:00Z,1.0,"South Dakota: major disaster 4440 (Flood), declared 2019-06-07",SD 2019
+fema_disaster_declarations,fema:4441,major_disaster,2019-06-08T00:00:00Z,1.0,"Arkansas: major disaster 4441 (Flood), declared 2019-06-08",AR 2019
+fema_disaster_declarations,fema:4442,major_disaster,2019-06-12T00:00:00Z,1.0,"Minnesota: major disaster 4442 (Flood), declared 2019-06-12",MN 2019
+fema_disaster_declarations,fema:4443,major_disaster,2019-06-12T00:00:00Z,1.0,"Idaho: major disaster 4443 (Flood), declared 2019-06-12",ID 2019
+fema_disaster_declarations,fema:4444,major_disaster,2019-06-12T00:00:00Z,1.0,"North Dakota: major disaster 4444 (Flood), declared 2019-06-12",ND 2019
+fema_disaster_declarations,fema:4445,major_disaster,2019-06-14T00:00:00Z,1.0,"Vermont: major disaster 4445 (Flood), declared 2019-06-14",VT 2019
+fema_disaster_declarations,fema:4446,major_disaster,2019-06-17T00:00:00Z,1.0,"Nebraska: major disaster 4446 (Flood), declared 2019-06-17",NE 2019
+fema_disaster_declarations,fema:4447,major_disaster,2019-06-18T00:00:00Z,1.0,"Ohio: major disaster 4447 (Tornado), declared 2019-06-18",OH 2019
+fema_disaster_declarations,fema:4448,major_disaster,2019-06-20T00:00:00Z,1.0,"South Dakota: major disaster 4448 (Severe Storm), declared 2019-06-20",SD 2019
+fema_disaster_declarations,fema:4449,major_disaster,2019-06-20T00:00:00Z,1.0,"Kansas: major disaster 4449 (Severe Storm), declared 2019-06-20",KS 2019
+fema_disaster_declarations,fema:4450,major_disaster,2019-06-20T00:00:00Z,1.0,"Mississippi: major disaster 4450 (Severe Storm), declared 2019-06-20",MS 2019
+fema_disaster_declarations,fema:4451,major_disaster,2019-07-09T00:00:00Z,1.0,"Missouri: major disaster 4451 (Severe Storm), declared 2019-07-09",MO 2019
+fema_disaster_declarations,fema:4452,major_disaster,2019-07-09T00:00:00Z,1.0,"Oregon: major disaster 4452 (Flood), declared 2019-07-09",OR 2019
+fema_disaster_declarations,fema:4453,major_disaster,2019-07-12T00:00:00Z,1.0,"Oklahoma: major disaster 4453 (Severe Storm), declared 2019-07-12",OK 2019
+fema_disaster_declarations,fema:4454,major_disaster,2019-07-17T00:00:00Z,1.0,"Texas: major disaster 4454 (Flood), declared 2019-07-17",TX 2019
+fema_disaster_declarations,fema:4455,major_disaster,2019-08-02T00:00:00Z,1.0,"West Virginia: major disaster 4455 (Flood), declared 2019-08-02",WV 2019
+fema_disaster_declarations,fema:4456,major_disaster,2019-08-07T00:00:00Z,1.0,"Oklahoma: major disaster 4456 (Severe Storm), declared 2019-08-07",OK 2019
+fema_disaster_declarations,fema:4457,major_disaster,2019-08-15T00:00:00Z,1.0,"New Hampshire: major disaster 4457 (Severe Storm), declared 2019-08-15",NH 2019
+fema_disaster_declarations,fema:4458,major_disaster,2019-08-27T00:00:00Z,1.0,"Louisiana: major disaster 4458 (Hurricane), declared 2019-08-27",LA 2019
+fema_disaster_declarations,fema:4459,major_disaster,2019-08-27T00:00:00Z,1.0,"Wisconsin: major disaster 4459 (Flood), declared 2019-08-27",WI 2019
+fema_disaster_declarations,fema:4460,major_disaster,2019-09-13T00:00:00Z,1.0,"Arkansas: major disaster 4460 (Flood), declared 2019-09-13",AR 2019
+fema_disaster_declarations,fema:4461,major_disaster,2019-09-19T00:00:00Z,1.0,"Illinois: major disaster 4461 (Flood), declared 2019-09-19",IL 2019
+fema_disaster_declarations,fema:4462,major_disaster,2019-09-19T00:00:00Z,1.0,"Louisiana: major disaster 4462 (Flood), declared 2019-09-19",LA 2019
+fema_disaster_declarations,fema:4463,major_disaster,2019-09-23T00:00:00Z,1.0,"South Dakota: major disaster 4463 (Flood), declared 2019-09-23",SD 2019
+fema_disaster_declarations,fema:4464,major_disaster,2019-09-30T00:00:00Z,1.0,"South Carolina: major disaster 4464 (Hurricane), declared 2019-09-30",SC 2019
+fema_disaster_declarations,fema:4465,major_disaster,2019-10-04T00:00:00Z,1.0,"North Carolina: major disaster 4465 (Hurricane), declared 2019-10-04",NC 2019
+fema_disaster_declarations,fema:4466,major_disaster,2019-10-04T00:00:00Z,1.0,"Texas: major disaster 4466 (Flood), declared 2019-10-04",TX 2019
+fema_disaster_declarations,fema:4467,major_disaster,2019-10-07T00:00:00Z,1.0,"South Dakota: major disaster 4467 (Severe Storm), declared 2019-10-07",SD 2019
+fema_disaster_declarations,fema:4474,major_disaster,2020-01-17T00:00:00Z,1.0,"Vermont: major disaster 4474 (Severe Storm), declared 2020-01-17",VT 2020
+fema_disaster_declarations,fema:4475,major_disaster,2020-01-21T00:00:00Z,1.0,"North Dakota: major disaster 4475 (Flood), declared 2020-01-21",ND 2020
+fema_disaster_declarations,fema:4476,major_disaster,2020-03-05T00:00:00Z,1.0,"Tennessee: major disaster 4476 (Tornado), declared 2020-03-05",TN 2020
+fema_disaster_declarations,fema:4477,major_disaster,2020-03-11T00:00:00Z,1.0,"Wisconsin: major disaster 4477 (Flood), declared 2020-03-11",WI 2020
+fema_disaster_declarations,fema:4478,major_disaster,2020-03-12T00:00:00Z,1.0,"Mississippi: major disaster 4478 (Severe Storm), declared 2020-03-12",MS 2020
+fema_disaster_declarations,fema:4479,major_disaster,2020-03-17T00:00:00Z,1.0,"South Carolina: major disaster 4479 (Severe Storm), declared 2020-03-17",SC 2020
+fema_disaster_declarations,fema:4480,major_disaster,2020-03-20T00:00:00Z,1.0,"New York: major disaster 4480 (Biological), declared 2020-03-20",NY 2020
+fema_disaster_declarations,fema:4481,major_disaster,2020-03-22T00:00:00Z,1.0,"Washington: major disaster 4481 (Biological), declared 2020-03-22",WA 2020
+fema_disaster_declarations,fema:4482,major_disaster,2020-03-22T00:00:00Z,1.0,"California: major disaster 4482 (Biological), declared 2020-03-22",CA 2020
+fema_disaster_declarations,fema:4483,major_disaster,2020-03-23T00:00:00Z,1.0,"Iowa: major disaster 4483 (Biological), declared 2020-03-23",IA 2020
+fema_disaster_declarations,fema:4484,major_disaster,2020-03-24T00:00:00Z,1.0,"Louisiana: major disaster 4484 (Biological), declared 2020-03-24",LA 2020
+fema_disaster_declarations,fema:4485,major_disaster,2020-03-25T00:00:00Z,1.0,"Texas: major disaster 4485 (Biological), declared 2020-03-25",TX 2020
+fema_disaster_declarations,fema:4486,major_disaster,2020-03-25T00:00:00Z,1.0,"Florida: major disaster 4486 (Biological), declared 2020-03-25",FL 2020
+fema_disaster_declarations,fema:4487,major_disaster,2020-03-25T00:00:00Z,1.0,"North Carolina: major disaster 4487 (Biological), declared 2020-03-25",NC 2020
+fema_disaster_declarations,fema:4488,major_disaster,2020-03-25T00:00:00Z,1.0,"New Jersey: major disaster 4488 (Biological), declared 2020-03-25",NJ 2020
+fema_disaster_declarations,fema:4489,major_disaster,2020-03-26T00:00:00Z,1.0,"Illinois: major disaster 4489 (Biological), declared 2020-03-26",IL 2020
+fema_disaster_declarations,fema:4490,major_disaster,2020-03-26T00:00:00Z,1.0,"Missouri: major disaster 4490 (Biological), declared 2020-03-26",MO 2020
+fema_disaster_declarations,fema:4491,major_disaster,2020-03-26T00:00:00Z,1.0,"Maryland: major disaster 4491 (Biological), declared 2020-03-26",MD 2020
+fema_disaster_declarations,fema:4492,major_disaster,2020-03-27T00:00:00Z,1.0,"South Carolina: major disaster 4492 (Biological), declared 2020-03-27",SC 2020
+fema_disaster_declarations,fema:4494,major_disaster,2020-03-27T00:00:00Z,1.0,"Michigan: major disaster 4494 (Biological), declared 2020-03-27",MI 2020
+fema_disaster_declarations,fema:4496,major_disaster,2020-03-27T00:00:00Z,1.0,"Massachusetts: major disaster 4496 (Biological), declared 2020-03-27",MA 2020
+fema_disaster_declarations,fema:4497,major_disaster,2020-03-28T00:00:00Z,1.0,"Kentucky: major disaster 4497 (Biological), declared 2020-03-28",KY 2020
+fema_disaster_declarations,fema:4498,major_disaster,2020-03-28T00:00:00Z,1.0,"Colorado: major disaster 4498 (Biological), declared 2020-03-28",CO 2020
+fema_disaster_declarations,fema:4499,major_disaster,2020-03-28T00:00:00Z,1.0,"Oregon: major disaster 4499 (Biological), declared 2020-03-28",OR 2020
+fema_disaster_declarations,fema:4500,major_disaster,2020-03-28T00:00:00Z,1.0,"Connecticut: major disaster 4500 (Biological), declared 2020-03-28",CT 2020
+fema_disaster_declarations,fema:4501,major_disaster,2020-03-29T00:00:00Z,1.0,"Georgia: major disaster 4501 (Biological), declared 2020-03-29",GA 2020
+fema_disaster_declarations,fema:4502,major_disaster,2020-03-29T00:00:00Z,1.0,"the District of Columbia: major disaster 4502 (Biological), declared 2020-03-29",DC 2020
+fema_disaster_declarations,fema:4503,major_disaster,2020-03-29T00:00:00Z,1.0,"Alabama: major disaster 4503 (Biological), declared 2020-03-29",AL 2020
+fema_disaster_declarations,fema:4504,major_disaster,2020-03-29T00:00:00Z,1.0,"Kansas: major disaster 4504 (Biological), declared 2020-03-29",KS 2020
+fema_disaster_declarations,fema:4505,major_disaster,2020-03-30T00:00:00Z,1.0,"Rhode Island: major disaster 4505 (Biological), declared 2020-03-30",RI 2020
+fema_disaster_declarations,fema:4506,major_disaster,2020-03-30T00:00:00Z,1.0,"Pennsylvania: major disaster 4506 (Biological), declared 2020-03-30",PA 2020
+fema_disaster_declarations,fema:4507,major_disaster,2020-03-31T00:00:00Z,1.0,"Ohio: major disaster 4507 (Biological), declared 2020-03-31",OH 2020
+fema_disaster_declarations,fema:4508,major_disaster,2020-03-31T00:00:00Z,1.0,"Montana: major disaster 4508 (Biological), declared 2020-03-31",MT 2020
+fema_disaster_declarations,fema:4509,major_disaster,2020-04-01T00:00:00Z,1.0,"North Dakota: major disaster 4509 (Biological), declared 2020-04-01",ND 2020
+fema_disaster_declarations,fema:4510,major_disaster,2020-04-01T00:00:00Z,1.0,"Hawaii: major disaster 4510 (Biological), declared 2020-04-01",HI 2020
+fema_disaster_declarations,fema:4512,major_disaster,2020-04-02T00:00:00Z,1.0,"Virginia: major disaster 4512 (Biological), declared 2020-04-02",VA 2020
+fema_disaster_declarations,fema:4514,major_disaster,2020-04-02T00:00:00Z,1.0,"Tennessee: major disaster 4514 (Biological), declared 2020-04-02",TN 2020
+fema_disaster_declarations,fema:4515,major_disaster,2020-04-03T00:00:00Z,1.0,"Indiana: major disaster 4515 (Biological), declared 2020-04-03",IN 2020
+fema_disaster_declarations,fema:4516,major_disaster,2020-04-03T00:00:00Z,1.0,"New Hampshire: major disaster 4516 (Biological), declared 2020-04-03",NH 2020
+fema_disaster_declarations,fema:4517,major_disaster,2020-04-03T00:00:00Z,1.0,"West Virginia: major disaster 4517 (Biological), declared 2020-04-03",WV 2020
+fema_disaster_declarations,fema:4518,major_disaster,2020-04-03T00:00:00Z,1.0,"Arkansas: major disaster 4518 (Biological), declared 2020-04-03",AR 2020
+fema_disaster_declarations,fema:4519,major_disaster,2020-04-03T00:00:00Z,1.0,"Oregon: major disaster 4519 (Flood), declared 2020-04-03",OR 2020
+fema_disaster_declarations,fema:4520,major_disaster,2020-04-04T00:00:00Z,1.0,"Wisconsin: major disaster 4520 (Biological), declared 2020-04-04",WI 2020
+fema_disaster_declarations,fema:4521,major_disaster,2020-04-04T00:00:00Z,1.0,"Nebraska: major disaster 4521 (Biological), declared 2020-04-04",NE 2020
+fema_disaster_declarations,fema:4522,major_disaster,2020-04-04T00:00:00Z,1.0,"Maine: major disaster 4522 (Biological), declared 2020-04-04",ME 2020
+fema_disaster_declarations,fema:4523,major_disaster,2020-04-04T00:00:00Z,1.0,"Nevada: major disaster 4523 (Biological), declared 2020-04-04",NV 2020
+fema_disaster_declarations,fema:4524,major_disaster,2020-04-04T00:00:00Z,1.0,"Arizona: major disaster 4524 (Biological), declared 2020-04-04",AZ 2020
+fema_disaster_declarations,fema:4525,major_disaster,2020-04-04T00:00:00Z,1.0,"Utah: major disaster 4525 (Biological), declared 2020-04-04",UT 2020
+fema_disaster_declarations,fema:4526,major_disaster,2020-04-05T00:00:00Z,1.0,"Delaware: major disaster 4526 (Biological), declared 2020-04-05",DE 2020
+fema_disaster_declarations,fema:4527,major_disaster,2020-04-05T00:00:00Z,1.0,"South Dakota: major disaster 4527 (Biological), declared 2020-04-05",SD 2020
+fema_disaster_declarations,fema:4528,major_disaster,2020-04-05T00:00:00Z,1.0,"Mississippi: major disaster 4528 (Biological), declared 2020-04-05",MS 2020
+fema_disaster_declarations,fema:4529,major_disaster,2020-04-05T00:00:00Z,1.0,"New Mexico: major disaster 4529 (Biological), declared 2020-04-05",NM 2020
+fema_disaster_declarations,fema:4530,major_disaster,2020-04-05T00:00:00Z,1.0,"Oklahoma: major disaster 4530 (Biological), declared 2020-04-05",OK 2020
+fema_disaster_declarations,fema:4531,major_disaster,2020-04-07T00:00:00Z,1.0,"Minnesota: major disaster 4531 (Biological), declared 2020-04-07",MN 2020
+fema_disaster_declarations,fema:4532,major_disaster,2020-04-08T00:00:00Z,1.0,"Vermont: major disaster 4532 (Biological), declared 2020-04-08",VT 2020
+fema_disaster_declarations,fema:4533,major_disaster,2020-04-09T00:00:00Z,1.0,"Alaska: major disaster 4533 (Biological), declared 2020-04-09",AK 2020
+fema_disaster_declarations,fema:4534,major_disaster,2020-04-09T00:00:00Z,1.0,"Idaho: major disaster 4534 (Biological), declared 2020-04-09",ID 2020
+fema_disaster_declarations,fema:4535,major_disaster,2020-04-11T00:00:00Z,1.0,"Wyoming: major disaster 4535 (Biological), declared 2020-04-11",WY 2020
+fema_disaster_declarations,fema:4536,major_disaster,2020-04-16T00:00:00Z,1.0,"Mississippi: major disaster 4536 (Severe Storm), declared 2020-04-16",MS 2020
+fema_disaster_declarations,fema:4538,major_disaster,2020-04-23T00:00:00Z,1.0,"Mississippi: major disaster 4538 (Severe Storm), declared 2020-04-23",MS 2020
+fema_disaster_declarations,fema:4539,major_disaster,2020-04-23T00:00:00Z,1.0,"Washington: major disaster 4539 (Flood), declared 2020-04-23",WA 2020
+fema_disaster_declarations,fema:4540,major_disaster,2020-04-24T00:00:00Z,1.0,"Kentucky: major disaster 4540 (Severe Storm), declared 2020-04-24",KY 2020
+fema_disaster_declarations,fema:4541,major_disaster,2020-04-24T00:00:00Z,1.0,"Tennessee: major disaster 4541 (Severe Storm), declared 2020-04-24",TN 2020
+fema_disaster_declarations,fema:4542,major_disaster,2020-05-01T00:00:00Z,1.0,"South Carolina: major disaster 4542 (Severe Storm), declared 2020-05-01",SC 2020
+fema_disaster_declarations,fema:4543,major_disaster,2020-05-08T00:00:00Z,1.0,"North Carolina: major disaster 4543 (Severe Storm), declared 2020-05-08",NC 2020
+fema_disaster_declarations,fema:4544,major_disaster,2020-05-08T00:00:00Z,1.0,"Arkansas: major disaster 4544 (Tornado), declared 2020-05-08",AR 2020
+fema_disaster_declarations,fema:4545,major_disaster,2020-05-08T00:00:00Z,1.0,"Florida: major disaster 4545 (Biological), declared 2020-05-08",FL 2020
+fema_disaster_declarations,fema:4546,major_disaster,2020-05-21T00:00:00Z,1.0,"Alabama: major disaster 4546 (Severe Storm), declared 2020-05-21",AL 2020
+fema_disaster_declarations,fema:4547,major_disaster,2020-07-09T00:00:00Z,1.0,"Michigan: major disaster 4547 (Dam/Levee Break), declared 2020-07-09",MI 2020
+fema_disaster_declarations,fema:4548,major_disaster,2020-07-09T00:00:00Z,1.0,"Utah: major disaster 4548 (Earthquake), declared 2020-07-09",UT 2020
+fema_disaster_declarations,fema:4549,major_disaster,2020-07-09T00:00:00Z,1.0,"Hawaii: major disaster 4549 (Severe Storm), declared 2020-07-09",HI 2020
+fema_disaster_declarations,fema:4550,major_disaster,2020-07-09T00:00:00Z,1.0,"Tennessee: major disaster 4550 (Severe Storm), declared 2020-07-09",TN 2020
+fema_disaster_declarations,fema:4551,major_disaster,2020-07-09T00:00:00Z,1.0,"Mississippi: major disaster 4551 (Severe Storm), declared 2020-07-09",MS 2020
+fema_disaster_declarations,fema:4552,major_disaster,2020-07-09T00:00:00Z,1.0,"Missouri: major disaster 4552 (Severe Storm), declared 2020-07-09",MO 2020
+fema_disaster_declarations,fema:4553,major_disaster,2020-07-09T00:00:00Z,1.0,"North Dakota: major disaster 4553 (Flood), declared 2020-07-09",ND 2020
+fema_disaster_declarations,fema:4554,major_disaster,2020-07-10T00:00:00Z,1.0,"Alabama: major disaster 4554 (Severe Storm), declared 2020-07-10",AL 2020
+fema_disaster_declarations,fema:4555,major_disaster,2020-07-10T00:00:00Z,1.0,"Alabama: major disaster 4555 (Severe Storm), declared 2020-07-10",AL 2020
+fema_disaster_declarations,fema:4556,major_disaster,2020-07-10T00:00:00Z,1.0,"Arkansas: major disaster 4556 (Tornado), declared 2020-07-10",AR 2020
+fema_disaster_declarations,fema:4557,major_disaster,2020-08-17T00:00:00Z,1.0,"Iowa: major disaster 4557 (Severe Storm), declared 2020-08-17",IA 2020
+fema_disaster_declarations,fema:4558,major_disaster,2020-08-22T00:00:00Z,1.0,"California: major disaster 4558 (Fire), declared 2020-08-22",CA 2020
+fema_disaster_declarations,fema:4559,major_disaster,2020-08-28T00:00:00Z,1.0,"Louisiana: major disaster 4559 (Hurricane), declared 2020-08-28",LA 2020
+fema_disaster_declarations,fema:4561,major_disaster,2020-09-10T00:00:00Z,1.0,"Iowa: major disaster 4561 (Severe Storm), declared 2020-09-10",IA 2020
+fema_disaster_declarations,fema:4562,major_disaster,2020-09-15T00:00:00Z,1.0,"Oregon: major disaster 4562 (Fire), declared 2020-09-15",OR 2020
+fema_disaster_declarations,fema:4563,major_disaster,2020-09-20T00:00:00Z,1.0,"Alabama: major disaster 4563 (Hurricane), declared 2020-09-20",AL 2020
+fema_disaster_declarations,fema:4564,major_disaster,2020-09-23T00:00:00Z,1.0,"Florida: major disaster 4564 (Hurricane), declared 2020-09-23",FL 2020
+fema_disaster_declarations,fema:4565,major_disaster,2020-10-02T00:00:00Z,1.0,"North Dakota: major disaster 4565 (Severe Storm), declared 2020-10-02",ND 2020
+fema_disaster_declarations,fema:4566,major_disaster,2020-10-02T00:00:00Z,1.0,"Delaware: major disaster 4566 (Hurricane), declared 2020-10-02",DE 2020
+fema_disaster_declarations,fema:4567,major_disaster,2020-10-02T00:00:00Z,1.0,"New York: major disaster 4567 (Hurricane), declared 2020-10-02",NY 2020
+fema_disaster_declarations,fema:4568,major_disaster,2020-10-14T00:00:00Z,1.0,"North Carolina: major disaster 4568 (Hurricane), declared 2020-10-14",NC 2020
+fema_disaster_declarations,fema:4569,major_disaster,2020-10-16T00:00:00Z,1.0,"California: major disaster 4569 (Fire), declared 2020-10-16",CA 2020
+fema_disaster_declarations,fema:4570,major_disaster,2020-10-16T00:00:00Z,1.0,"Louisiana: major disaster 4570 (Hurricane), declared 2020-10-16",LA 2020
+fema_disaster_declarations,fema:4577,major_disaster,2021-01-12T00:00:00Z,1.0,"Louisiana: major disaster 4577 (Hurricane), declared 2021-01-12",LA 2021
+fema_disaster_declarations,fema:4578,major_disaster,2021-01-12T00:00:00Z,1.0,"Utah: major disaster 4578 (Severe Storm), declared 2021-01-12",UT 2021
+fema_disaster_declarations,fema:4579,major_disaster,2021-01-12T00:00:00Z,1.0,"Georgia: major disaster 4579 (Hurricane), declared 2021-01-12",GA 2021
+fema_disaster_declarations,fema:4580,major_disaster,2021-01-12T00:00:00Z,1.0,"Connecticut: major disaster 4580 (Hurricane), declared 2021-01-12",CT 2021
+fema_disaster_declarations,fema:4581,major_disaster,2021-01-15T00:00:00Z,1.0,"Colorado: major disaster 4581 (Fire), declared 2021-01-15",CO 2021
+fema_disaster_declarations,fema:4582,major_disaster,2021-02-02T00:00:00Z,1.0,"Arizona: major disaster 4582 (Biological), declared 2021-02-02",AZ 2021
+fema_disaster_declarations,fema:4583,major_disaster,2021-02-04T00:00:00Z,1.0,"Maryland: major disaster 4583 (Hurricane), declared 2021-02-04",MD 2021
+fema_disaster_declarations,fema:4584,major_disaster,2021-02-04T00:00:00Z,1.0,"Washington: major disaster 4584 (Fire), declared 2021-02-04",WA 2021
+fema_disaster_declarations,fema:4585,major_disaster,2021-02-17T00:00:00Z,1.0,"Alaska: major disaster 4585 (Mud/Landslide), declared 2021-02-17",AK 2021
+fema_disaster_declarations,fema:4586,major_disaster,2021-02-19T00:00:00Z,1.0,"Texas: major disaster 4586 (Severe Ice Storm), declared 2021-02-19",TX 2021
+fema_disaster_declarations,fema:4587,major_disaster,2021-02-24T00:00:00Z,1.0,"Oklahoma: major disaster 4587 (Severe Ice Storm), declared 2021-02-24",OK 2021
+fema_disaster_declarations,fema:4588,major_disaster,2021-03-03T00:00:00Z,1.0,"North Carolina: major disaster 4588 (Severe Storm), declared 2021-03-03",NC 2021
+fema_disaster_declarations,fema:4589,major_disaster,2021-03-04T00:00:00Z,1.0,"Idaho: major disaster 4589 (Severe Storm), declared 2021-03-04",ID 2021
+fema_disaster_declarations,fema:4590,major_disaster,2021-03-09T00:00:00Z,1.0,"Louisiana: major disaster 4590 (Severe Ice Storm), declared 2021-03-09",LA 2021
+fema_disaster_declarations,fema:4591,major_disaster,2021-03-28T00:00:00Z,1.0,"Alabama: major disaster 4591 (Biological), declared 2021-03-28",AL 2021
+fema_disaster_declarations,fema:4592,major_disaster,2021-03-31T00:00:00Z,1.0,"Kentucky: major disaster 4592 (Severe Ice Storm), declared 2021-03-31",KY 2021
+fema_disaster_declarations,fema:4593,major_disaster,2021-04-08T00:00:00Z,1.0,"Washington: major disaster 4593 (Severe Storm), declared 2021-04-08",WA 2021
+fema_disaster_declarations,fema:4594,major_disaster,2021-04-21T00:00:00Z,1.0,"Tennessee: major disaster 4594 (Severe Ice Storm), declared 2021-04-21",TN 2021
+fema_disaster_declarations,fema:4595,major_disaster,2021-04-23T00:00:00Z,1.0,"Kentucky: major disaster 4595 (Flood), declared 2021-04-23",KY 2021
+fema_disaster_declarations,fema:4596,major_disaster,2021-04-26T00:00:00Z,1.0,"Alabama: major disaster 4596 (Severe Storm), declared 2021-04-26",AL 2021
+fema_disaster_declarations,fema:4597,major_disaster,2021-04-28T00:00:00Z,1.0,"New Jersey: major disaster 4597 (Snowstorm), declared 2021-04-28",NJ 2021
+fema_disaster_declarations,fema:4598,major_disaster,2021-05-04T00:00:00Z,1.0,"Mississippi: major disaster 4598 (Severe Ice Storm), declared 2021-05-04",MS 2021
+fema_disaster_declarations,fema:4599,major_disaster,2021-05-04T00:00:00Z,1.0,"Oregon: major disaster 4599 (Severe Storm), declared 2021-05-04",OR 2021
+fema_disaster_declarations,fema:4600,major_disaster,2021-05-05T00:00:00Z,1.0,"Georgia: major disaster 4600 (Severe Storm), declared 2021-05-05",GA 2021
+fema_disaster_declarations,fema:4601,major_disaster,2021-05-08T00:00:00Z,1.0,"Tennessee: major disaster 4601 (Tornado), declared 2021-05-08",TN 2021
+fema_disaster_declarations,fema:4602,major_disaster,2021-05-10T00:00:00Z,1.0,"Virginia: major disaster 4602 (Severe Ice Storm), declared 2021-05-10",VA 2021
+fema_disaster_declarations,fema:4603,major_disaster,2021-05-13T00:00:00Z,1.0,"West Virginia: major disaster 4603 (Severe Ice Storm), declared 2021-05-13",WV 2021
+fema_disaster_declarations,fema:4604,major_disaster,2021-05-13T00:00:00Z,1.0,"Hawaii: major disaster 4604 (Flood), declared 2021-05-13",HI 2021
+fema_disaster_declarations,fema:4605,major_disaster,2021-05-20T00:00:00Z,1.0,"West Virginia: major disaster 4605 (Flood), declared 2021-05-20",WV 2021
+fema_disaster_declarations,fema:4606,major_disaster,2021-06-02T00:00:00Z,1.0,"Louisiana: major disaster 4606 (Flood), declared 2021-06-02",LA 2021
+fema_disaster_declarations,fema:4607,major_disaster,2021-07-15T00:00:00Z,1.0,"Michigan: major disaster 4607 (Severe Storm), declared 2021-07-15",MI 2021
+fema_disaster_declarations,fema:4608,major_disaster,2021-08-13T00:00:00Z,1.0,"Montana: major disaster 4608 (Other), declared 2021-08-13",MT 2021
+fema_disaster_declarations,fema:4609,major_disaster,2021-08-23T00:00:00Z,1.0,"Tennessee: major disaster 4609 (Flood), declared 2021-08-23",TN 2021
+fema_disaster_declarations,fema:4610,major_disaster,2021-08-24T00:00:00Z,1.0,"California: major disaster 4610 (Fire), declared 2021-08-24",CA 2021
+fema_disaster_declarations,fema:4611,major_disaster,2021-08-29T00:00:00Z,1.0,"Louisiana: major disaster 4611 (Hurricane), declared 2021-08-29",LA 2021
+fema_disaster_declarations,fema:4612,major_disaster,2021-09-01T00:00:00Z,1.0,"Missouri: major disaster 4612 (Severe Storm), declared 2021-09-01",MO 2021
+fema_disaster_declarations,fema:4613,major_disaster,2021-09-01T00:00:00Z,1.0,"North Dakota: major disaster 4613 (Severe Storm), declared 2021-09-01",ND 2021
+fema_disaster_declarations,fema:4614,major_disaster,2021-09-05T00:00:00Z,1.0,"New Jersey: major disaster 4614 (Hurricane), declared 2021-09-05",NJ 2021
+fema_disaster_declarations,fema:4615,major_disaster,2021-09-05T00:00:00Z,1.0,"New York: major disaster 4615 (Hurricane), declared 2021-09-05",NY 2021
+fema_disaster_declarations,fema:4616,major_disaster,2021-09-06T00:00:00Z,1.0,"Nebraska: major disaster 4616 (Severe Storm), declared 2021-09-06",NE 2021
+fema_disaster_declarations,fema:4617,major_disaster,2021-09-08T00:00:00Z,1.0,"North Carolina: major disaster 4617 (Hurricane), declared 2021-09-08",NC 2021
+fema_disaster_declarations,fema:4618,major_disaster,2021-09-10T00:00:00Z,1.0,"Pennsylvania: major disaster 4618 (Hurricane), declared 2021-09-10",PA 2021
+fema_disaster_declarations,fema:4619,major_disaster,2021-09-12T00:00:00Z,1.0,"California: major disaster 4619 (Fire), declared 2021-09-12",CA 2021
+fema_disaster_declarations,fema:4620,major_disaster,2021-09-13T00:00:00Z,1.0,"Arizona: major disaster 4620 (Flood), declared 2021-09-13",AZ 2021
+fema_disaster_declarations,fema:4621,major_disaster,2021-09-29T00:00:00Z,1.0,"Vermont: major disaster 4621 (Flood), declared 2021-09-29",VT 2021
+fema_disaster_declarations,fema:4622,major_disaster,2021-09-30T00:00:00Z,1.0,"New Hampshire: major disaster 4622 (Severe Storm), declared 2021-09-30",NH 2021
+fema_disaster_declarations,fema:4623,major_disaster,2021-09-30T00:00:00Z,1.0,"Montana: major disaster 4623 (Fire), declared 2021-09-30",MT 2021
+fema_disaster_declarations,fema:4624,major_disaster,2021-10-04T00:00:00Z,1.0,"New Hampshire: major disaster 4624 (Flood), declared 2021-10-04",NH 2021
+fema_disaster_declarations,fema:4625,major_disaster,2021-10-08T00:00:00Z,1.0,"New York: major disaster 4625 (Hurricane), declared 2021-10-08",NY 2021
+fema_disaster_declarations,fema:4635,major_disaster,2022-01-05T00:00:00Z,1.0,"Washington: major disaster 4635 (Flood), declared 2022-01-05",WA 2022
+fema_disaster_declarations,fema:4636,major_disaster,2022-01-10T00:00:00Z,1.0,"Missouri: major disaster 4636 (Severe Storm), declared 2022-01-10",MO 2022
+fema_disaster_declarations,fema:4637,major_disaster,2022-01-14T00:00:00Z,1.0,"Tennessee: major disaster 4637 (Tornado), declared 2022-01-14",TN 2022
+fema_disaster_declarations,fema:4638,major_disaster,2022-01-15T00:00:00Z,1.0,"Alaska: major disaster 4638 (Severe Storm), declared 2022-01-15",AK 2022
+fema_disaster_declarations,fema:4639,major_disaster,2022-02-15T00:00:00Z,1.0,"Hawaii: major disaster 4639 (Severe Storm), declared 2022-02-15",HI 2022
+fema_disaster_declarations,fema:4640,major_disaster,2022-02-17T00:00:00Z,1.0,"Kansas: major disaster 4640 (Severe Storm), declared 2022-02-17",KS 2022
+fema_disaster_declarations,fema:4641,major_disaster,2022-02-23T00:00:00Z,1.0,"Nebraska: major disaster 4641 (Severe Storm), declared 2022-02-23",NE 2022
+fema_disaster_declarations,fema:4642,major_disaster,2022-02-23T00:00:00Z,1.0,"Iowa: major disaster 4642 (Severe Storm), declared 2022-02-23",IA 2022
+fema_disaster_declarations,fema:4643,major_disaster,2022-02-27T00:00:00Z,1.0,"Kentucky: major disaster 4643 (Severe Storm), declared 2022-02-27",KY 2022
+fema_disaster_declarations,fema:4644,major_disaster,2022-03-11T00:00:00Z,1.0,"Virginia: major disaster 4644 (Severe Storm), declared 2022-03-11",VA 2022
+fema_disaster_declarations,fema:4645,major_disaster,2022-03-11T00:00:00Z,1.0,"Tennessee: major disaster 4645 (Severe Storm), declared 2022-03-11",TN 2022
+fema_disaster_declarations,fema:4646,major_disaster,2022-03-14T00:00:00Z,1.0,"Alaska: major disaster 4646 (Severe Storm), declared 2022-03-14",AK 2022
+fema_disaster_declarations,fema:4647,major_disaster,2022-03-15T00:00:00Z,1.0,"Maine: major disaster 4647 (Coastal Storm), declared 2022-03-15",ME 2022
+fema_disaster_declarations,fema:4648,major_disaster,2022-03-24T00:00:00Z,1.0,"Alaska: major disaster 4648 (Severe Storm), declared 2022-03-24",AK 2022
+fema_disaster_declarations,fema:4650,major_disaster,2022-03-29T00:00:00Z,1.0,"Washington: major disaster 4650 (Flood), declared 2022-03-29",WA 2022
+fema_disaster_declarations,fema:4651,major_disaster,2022-04-18T00:00:00Z,1.0,"Massachusetts: major disaster 4651 (Snowstorm), declared 2022-04-18",MA 2022
+fema_disaster_declarations,fema:4652,major_disaster,2022-05-04T00:00:00Z,1.0,"New Mexico: major disaster 4652 (Fire), declared 2022-05-04",NM 2022
+fema_disaster_declarations,fema:4653,major_disaster,2022-05-12T00:00:00Z,1.0,"Rhode Island: major disaster 4653 (Snowstorm), declared 2022-05-12",RI 2022
+fema_disaster_declarations,fema:4654,major_disaster,2022-05-25T00:00:00Z,1.0,"Kansas: major disaster 4654 (Snowstorm), declared 2022-05-25",KS 2022
+fema_disaster_declarations,fema:4655,major_disaster,2022-06-16T00:00:00Z,1.0,"Montana: major disaster 4655 (Flood), declared 2022-06-16",MT 2022
+fema_disaster_declarations,fema:4656,major_disaster,2022-06-29T00:00:00Z,1.0,"South Dakota: major disaster 4656 (Severe Storm), declared 2022-06-29",SD 2022
+fema_disaster_declarations,fema:4657,major_disaster,2022-06-29T00:00:00Z,1.0,"Oklahoma: major disaster 4657 (Severe Storm), declared 2022-06-29",OK 2022
+fema_disaster_declarations,fema:4658,major_disaster,2022-07-08T00:00:00Z,1.0,"Minnesota: major disaster 4658 (Severe Storm), declared 2022-07-08",MN 2022
+fema_disaster_declarations,fema:4659,major_disaster,2022-07-13T00:00:00Z,1.0,"Minnesota: major disaster 4659 (Flood), declared 2022-07-13",MN 2022
+fema_disaster_declarations,fema:4660,major_disaster,2022-07-13T00:00:00Z,1.0,"North Dakota: major disaster 4660 (Severe Storm), declared 2022-07-13",ND 2022
+fema_disaster_declarations,fema:4661,major_disaster,2022-07-26T00:00:00Z,1.0,"Alaska: major disaster 4661 (Mud/Landslide), declared 2022-07-26",AK 2022
+fema_disaster_declarations,fema:4662,major_disaster,2022-07-27T00:00:00Z,1.0,"Nebraska: major disaster 4662 (Severe Storm), declared 2022-07-27",NE 2022
+fema_disaster_declarations,fema:4663,major_disaster,2022-07-29T00:00:00Z,1.0,"Kentucky: major disaster 4663 (Flood), declared 2022-07-29",KY 2022
+fema_disaster_declarations,fema:4664,major_disaster,2022-08-02T00:00:00Z,1.0,"South Dakota: major disaster 4664 (Severe Storm), declared 2022-08-02",SD 2022
+fema_disaster_declarations,fema:4665,major_disaster,2022-08-08T00:00:00Z,1.0,"Missouri: major disaster 4665 (Flood), declared 2022-08-08",MO 2022
+fema_disaster_declarations,fema:4666,major_disaster,2022-08-09T00:00:00Z,1.0,"Minnesota: major disaster 4666 (Severe Storm), declared 2022-08-09",MN 2022
+fema_disaster_declarations,fema:4667,major_disaster,2022-08-26T00:00:00Z,1.0,"Alaska: major disaster 4667 (Flood), declared 2022-08-26",AK 2022
+fema_disaster_declarations,fema:4668,major_disaster,2022-09-02T00:00:00Z,1.0,"Arizona: major disaster 4668 (Severe Storm), declared 2022-09-02",AZ 2022
+fema_disaster_declarations,fema:4670,major_disaster,2022-09-20T00:00:00Z,1.0,"Oklahoma: major disaster 4670 (Severe Storm), declared 2022-09-20",OK 2022
+fema_disaster_declarations,fema:4672,major_disaster,2022-09-23T00:00:00Z,1.0,"Alaska: major disaster 4672 (Severe Storm), declared 2022-09-23",AK 2022
+fema_disaster_declarations,fema:4673,major_disaster,2022-09-29T00:00:00Z,1.0,"Florida: major disaster 4673 (Hurricane), declared 2022-09-29",FL 2022
+fema_disaster_declarations,fema:4674,major_disaster,2022-09-30T00:00:00Z,1.0,"Virginia: major disaster 4674 (Severe Storm), declared 2022-09-30",VA 2022
+fema_disaster_declarations,fema:4675,major_disaster,2022-09-30T00:00:00Z,1.0,"Florida: major disaster 4675 (Hurricane), declared 2022-09-30",FL 2022
+fema_disaster_declarations,fema:4676,major_disaster,2022-10-14T00:00:00Z,1.0,"Illinois: major disaster 4676 (Flood), declared 2022-10-14",IL 2022
+fema_disaster_declarations,fema:4682,major_disaster,2023-01-12T00:00:00Z,1.0,"Washington: major disaster 4682 (Severe Storm), declared 2023-01-12",WA 2023
+fema_disaster_declarations,fema:4683,major_disaster,2023-01-14T00:00:00Z,1.0,"California: major disaster 4683 (Flood), declared 2023-01-14",CA 2023
+fema_disaster_declarations,fema:4684,major_disaster,2023-01-15T00:00:00Z,1.0,"Alabama: major disaster 4684 (Severe Storm), declared 2023-01-15",AL 2023
+fema_disaster_declarations,fema:4685,major_disaster,2023-01-16T00:00:00Z,1.0,"Georgia: major disaster 4685 (Severe Storm), declared 2023-01-16",GA 2023
+fema_disaster_declarations,fema:4686,major_disaster,2023-02-05T00:00:00Z,1.0,"North Dakota: major disaster 4686 (Snowstorm), declared 2023-02-05",ND 2023
+fema_disaster_declarations,fema:4687,major_disaster,2023-02-20T00:00:00Z,1.0,"South Dakota: major disaster 4687 (Winter Storm), declared 2023-02-20",SD 2023
+fema_disaster_declarations,fema:4688,major_disaster,2023-02-20T00:00:00Z,1.0,"South Dakota: major disaster 4688 (Winter Storm), declared 2023-02-20",SD 2023
+fema_disaster_declarations,fema:4689,major_disaster,2023-02-27T00:00:00Z,1.0,"South Dakota: major disaster 4689 (Winter Storm), declared 2023-02-27",SD 2023
+fema_disaster_declarations,fema:4690,major_disaster,2023-03-03T00:00:00Z,1.0,"Oklahoma: major disaster 4690 (Severe Storm), declared 2023-03-03",OK 2023
+fema_disaster_declarations,fema:4691,major_disaster,2023-03-08T00:00:00Z,1.0,"Tennessee: major disaster 4691 (Winter Storm), declared 2023-03-08",TN 2023
+fema_disaster_declarations,fema:4692,major_disaster,2023-03-08T00:00:00Z,1.0,"California: major disaster 4692 (Earthquake), declared 2023-03-08",CA 2023
+fema_disaster_declarations,fema:4693,major_disaster,2023-03-15T00:00:00Z,1.0,"New Hampshire: major disaster 4693 (Severe Storm), declared 2023-03-15",NH 2023
+fema_disaster_declarations,fema:4694,major_disaster,2023-03-15T00:00:00Z,1.0,"New York: major disaster 4694 (Snowstorm), declared 2023-03-15",NY 2023
+fema_disaster_declarations,fema:4695,major_disaster,2023-03-20T00:00:00Z,1.0,"Vermont: major disaster 4695 (Severe Storm), declared 2023-03-20",VT 2023
+fema_disaster_declarations,fema:4696,major_disaster,2023-03-22T00:00:00Z,1.0,"Maine: major disaster 4696 (Severe Storm), declared 2023-03-22",ME 2023
+fema_disaster_declarations,fema:4697,major_disaster,2023-03-26T00:00:00Z,1.0,"Mississippi: major disaster 4697 (Severe Storm), declared 2023-03-26",MS 2023
+fema_disaster_declarations,fema:4698,major_disaster,2023-04-02T00:00:00Z,1.0,"Arkansas: major disaster 4698 (Severe Storm), declared 2023-04-02",AR 2023
+fema_disaster_declarations,fema:4699,major_disaster,2023-04-03T00:00:00Z,1.0,"California: major disaster 4699 (Severe Storm), declared 2023-04-03",CA 2023
+fema_disaster_declarations,fema:4700,major_disaster,2023-04-04T00:00:00Z,1.0,"Arkansas: major disaster 4700 (Winter Storm), declared 2023-04-04",AR 2023
+fema_disaster_declarations,fema:4701,major_disaster,2023-04-07T00:00:00Z,1.0,"Tennessee: major disaster 4701 (Severe Storm), declared 2023-04-07",TN 2023
+fema_disaster_declarations,fema:4702,major_disaster,2023-04-10T00:00:00Z,1.0,"Kentucky: major disaster 4702 (Severe Storm), declared 2023-04-10",KY 2023
+fema_disaster_declarations,fema:4703,major_disaster,2023-04-11T00:00:00Z,1.0,"Arizona: major disaster 4703 (Severe Storm), declared 2023-04-11",AZ 2023
+fema_disaster_declarations,fema:4704,major_disaster,2023-04-15T00:00:00Z,1.0,"Indiana: major disaster 4704 (Severe Storm), declared 2023-04-15",IN 2023
+fema_disaster_declarations,fema:4705,major_disaster,2023-04-21T00:00:00Z,1.0,"Texas: major disaster 4705 (Winter Storm), declared 2023-04-21",TX 2023
+fema_disaster_declarations,fema:4706,major_disaster,2023-04-24T00:00:00Z,1.0,"Oklahoma: major disaster 4706 (Tornado), declared 2023-04-24",OK 2023
+fema_disaster_declarations,fema:4707,major_disaster,2023-04-25T00:00:00Z,1.0,"California: major disaster 4707 (Winter Storm), declared 2023-04-25",CA 2023
+fema_disaster_declarations,fema:4708,major_disaster,2023-04-27T00:00:00Z,1.0,"Nevada: major disaster 4708 (Flood), declared 2023-04-27",NV 2023
+fema_disaster_declarations,fema:4709,major_disaster,2023-04-27T00:00:00Z,1.0,"Florida: major disaster 4709 (Flood), declared 2023-04-27",FL 2023
+fema_disaster_declarations,fema:4710,major_disaster,2023-05-05T00:00:00Z,1.0,"Alabama: major disaster 4710 (Severe Storm), declared 2023-05-05",AL 2023
+fema_disaster_declarations,fema:4711,major_disaster,2023-05-09T00:00:00Z,1.0,"Kentucky: major disaster 4711 (Flood), declared 2023-05-09",KY 2023
+fema_disaster_declarations,fema:4712,major_disaster,2023-05-17T00:00:00Z,1.0,"Tennessee: major disaster 4712 (Severe Storm), declared 2023-05-17",TN 2023
+fema_disaster_declarations,fema:4713,major_disaster,2023-05-18T00:00:00Z,1.0,"California: major disaster 4713 (Severe Storm), declared 2023-05-18",CA 2023
+fema_disaster_declarations,fema:4714,major_disaster,2023-05-25T00:00:00Z,1.0,"California: major disaster 4714 (Severe Storm), declared 2023-05-25",CA 2023
+fema_disaster_declarations,fema:4717,major_disaster,2023-07-05T00:00:00Z,1.0,"North Dakota: major disaster 4717 (Flood), declared 2023-07-05",ND 2023
+fema_disaster_declarations,fema:4718,major_disaster,2023-07-06T00:00:00Z,1.0,"South Dakota: major disaster 4718 (Flood), declared 2023-07-06",SD 2023
+fema_disaster_declarations,fema:4719,major_disaster,2023-07-06T00:00:00Z,1.0,"Maine: major disaster 4719 (Flood), declared 2023-07-06",ME 2023
+fema_disaster_declarations,fema:4720,major_disaster,2023-07-14T00:00:00Z,1.0,"Vermont: major disaster 4720 (Flood), declared 2023-07-14",VT 2023
+fema_disaster_declarations,fema:4721,major_disaster,2023-07-19T00:00:00Z,1.0,"Oklahoma: major disaster 4721 (Severe Storm), declared 2023-07-19",OK 2023
+fema_disaster_declarations,fema:4722,major_disaster,2023-07-19T00:00:00Z,1.0,"Minnesota: major disaster 4722 (Flood), declared 2023-07-19",MN 2023
+fema_disaster_declarations,fema:4723,major_disaster,2023-07-22T00:00:00Z,1.0,"New York: major disaster 4723 (Severe Storm), declared 2023-07-22",NY 2023
+fema_disaster_declarations,fema:4724,major_disaster,2023-08-10T00:00:00Z,1.0,"Hawaii: major disaster 4724 (Fire), declared 2023-08-10",HI 2023
+fema_disaster_declarations,fema:4725,major_disaster,2023-08-11T00:00:00Z,1.0,"New Jersey: major disaster 4725 (Severe Storm), declared 2023-08-11",NJ 2023
+fema_disaster_declarations,fema:4726,major_disaster,2023-08-12T00:00:00Z,1.0,"Montana: major disaster 4726 (Flood), declared 2023-08-12",MT 2023
+fema_disaster_declarations,fema:4727,major_disaster,2023-08-12T00:00:00Z,1.0,"Mississippi: major disaster 4727 (Severe Storm), declared 2023-08-12",MS 2023
+fema_disaster_declarations,fema:4728,major_disaster,2023-08-15T00:00:00Z,1.0,"Illinois: major disaster 4728 (Severe Storm), declared 2023-08-15",IL 2023
+fema_disaster_declarations,fema:4729,major_disaster,2023-08-17T00:00:00Z,1.0,"Tennessee: major disaster 4729 (Severe Storm), declared 2023-08-17",TN 2023
+fema_disaster_declarations,fema:4730,major_disaster,2023-08-23T00:00:00Z,1.0,"Alaska: major disaster 4730 (Flood), declared 2023-08-23",AK 2023
+fema_disaster_declarations,fema:4731,major_disaster,2023-08-25T00:00:00Z,1.0,"Colorado: major disaster 4731 (Flood), declared 2023-08-25",CO 2023
+fema_disaster_declarations,fema:4732,major_disaster,2023-08-25T00:00:00Z,1.0,"Iowa: major disaster 4732 (Flood), declared 2023-08-25",IA 2023
+fema_disaster_declarations,fema:4733,major_disaster,2023-08-28T00:00:00Z,1.0,"Oregon: major disaster 4733 (Mud/Landslide), declared 2023-08-28",OR 2023
+fema_disaster_declarations,fema:4734,major_disaster,2023-08-31T00:00:00Z,1.0,"Florida: major disaster 4734 (Hurricane), declared 2023-08-31",FL 2023
+fema_disaster_declarations,fema:4735,major_disaster,2023-09-04T00:00:00Z,1.0,"Tennessee: major disaster 4735 (Severe Storm), declared 2023-09-04",TN 2023
+fema_disaster_declarations,fema:4736,major_disaster,2023-09-05T00:00:00Z,1.0,"Maine: major disaster 4736 (Flood), declared 2023-09-05",ME 2023
+fema_disaster_declarations,fema:4737,major_disaster,2023-09-06T00:00:00Z,1.0,"Maine: major disaster 4737 (Flood), declared 2023-09-06",ME 2023
+fema_disaster_declarations,fema:4738,major_disaster,2023-09-07T00:00:00Z,1.0,"Georgia: major disaster 4738 (Hurricane), declared 2023-09-07",GA 2023
+fema_disaster_declarations,fema:4739,major_disaster,2023-09-11T00:00:00Z,1.0,"Wyoming: major disaster 4739 (Flood), declared 2023-09-11",WY 2023
+fema_disaster_declarations,fema:4740,major_disaster,2023-09-14T00:00:00Z,1.0,"New Hampshire: major disaster 4740 (Flood), declared 2023-09-14",NH 2023
+fema_disaster_declarations,fema:4741,major_disaster,2023-09-21T00:00:00Z,1.0,"Missouri: major disaster 4741 (Severe Storm), declared 2023-09-21",MO 2023
+fema_disaster_declarations,fema:4742,major_disaster,2023-09-27T00:00:00Z,1.0,"Tennessee: major disaster 4742 (Severe Storm), declared 2023-09-27",TN 2023
+fema_disaster_declarations,fema:4743,major_disaster,2023-09-27T00:00:00Z,1.0,"California: major disaster 4743 (Hurricane), declared 2023-09-27",CA 2023
+fema_disaster_declarations,fema:4744,major_disaster,2023-10-06T00:00:00Z,1.0,"Vermont: major disaster 4744 (Flood), declared 2023-10-06",VT 2023
+fema_disaster_declarations,fema:4745,major_disaster,2023-10-11T00:00:00Z,1.0,"Montana: major disaster 4745 (Flood), declared 2023-10-11",MT 2023
+fema_disaster_declarations,fema:4753,major_disaster,2024-01-07T00:00:00Z,1.0,"Rhode Island: major disaster 4753 (Severe Storm), declared 2024-01-07",RI 2024
+fema_disaster_declarations,fema:4754,major_disaster,2024-01-30T00:00:00Z,1.0,"Maine: major disaster 4754 (Severe Storm), declared 2024-01-30",ME 2024
+fema_disaster_declarations,fema:4755,major_disaster,2024-01-30T00:00:00Z,1.0,"New York: major disaster 4755 (Flood), declared 2024-01-30",NY 2024
+fema_disaster_declarations,fema:4756,major_disaster,2024-01-30T00:00:00Z,1.0,"West Virginia: major disaster 4756 (Flood), declared 2024-01-30",WV 2024
+fema_disaster_declarations,fema:4757,major_disaster,2024-02-08T00:00:00Z,1.0,"Michigan: major disaster 4757 (Flood), declared 2024-02-08",MI 2024
+fema_disaster_declarations,fema:4759,major_disaster,2024-02-15T00:00:00Z,1.0,"Washington: major disaster 4759 (Fire), declared 2024-02-15",WA 2024
+fema_disaster_declarations,fema:4760,major_disaster,2024-02-15T00:00:00Z,1.0,"North Dakota: major disaster 4760 (Winter Storm), declared 2024-02-15",ND 2024
+fema_disaster_declarations,fema:4758,major_disaster,2024-02-19T00:00:00Z,1.0,"California: major disaster 4758 (Flood), declared 2024-02-19",CA 2024
+fema_disaster_declarations,fema:4761,major_disaster,2024-02-27T00:00:00Z,1.0,"New Hampshire: major disaster 4761 (Severe Storm), declared 2024-02-27",NH 2024
+fema_disaster_declarations,fema:4762,major_disaster,2024-03-02T00:00:00Z,1.0,"Vermont: major disaster 4762 (Severe Storm), declared 2024-03-02",VT 2024
+fema_disaster_declarations,fema:4763,major_disaster,2024-03-15T00:00:00Z,1.0,"Alaska: major disaster 4763 (Mud/Landslide), declared 2024-03-15",AK 2024
+fema_disaster_declarations,fema:4764,major_disaster,2024-03-20T00:00:00Z,1.0,"Maine: major disaster 4764 (Severe Storm), declared 2024-03-20",ME 2024
+fema_disaster_declarations,fema:4765,major_disaster,2024-03-20T00:00:00Z,1.0,"Rhode Island: major disaster 4765 (Severe Storm), declared 2024-03-20",RI 2024
+fema_disaster_declarations,fema:4766,major_disaster,2024-03-20T00:00:00Z,1.0,"Rhode Island: major disaster 4766 (Severe Storm), declared 2024-03-20",RI 2024
+fema_disaster_declarations,fema:4767,major_disaster,2024-04-06T00:00:00Z,1.0,"Alaska: major disaster 4767 (Mud/Landslide), declared 2024-04-06",AK 2024
+fema_disaster_declarations,fema:4768,major_disaster,2024-04-13T00:00:00Z,1.0,"Oregon: major disaster 4768 (Severe Storm), declared 2024-04-13",OR 2024
+fema_disaster_declarations,fema:4769,major_disaster,2024-04-13T00:00:00Z,1.0,"California: major disaster 4769 (Severe Storm), declared 2024-04-13",CA 2024
+fema_disaster_declarations,fema:4770,major_disaster,2024-04-19T00:00:00Z,1.0,"Vermont: major disaster 4770 (Severe Storm), declared 2024-04-19",VT 2024
+fema_disaster_declarations,fema:4771,major_disaster,2024-04-19T00:00:00Z,1.0,"New Hampshire: major disaster 4771 (Severe Storm), declared 2024-04-19",NH 2024
+fema_disaster_declarations,fema:4772,major_disaster,2024-04-19T00:00:00Z,1.0,"California: major disaster 4772 (Severe Storm), declared 2024-04-19",CA 2024
+fema_disaster_declarations,fema:4773,major_disaster,2024-04-19T00:00:00Z,1.0,"California: major disaster 4773 (Severe Storm), declared 2024-04-19",CA 2024
+fema_disaster_declarations,fema:4774,major_disaster,2024-04-28T00:00:00Z,1.0,"Kansas: major disaster 4774 (Winter Storm), declared 2024-04-28",KS 2024
+fema_disaster_declarations,fema:4775,major_disaster,2024-04-28T00:00:00Z,1.0,"Washington: major disaster 4775 (Severe Storm), declared 2024-04-28",WA 2024
+fema_disaster_declarations,fema:4776,major_disaster,2024-04-30T00:00:00Z,1.0,"Oklahoma: major disaster 4776 (Tornado), declared 2024-04-30",OK 2024
+fema_disaster_declarations,fema:4777,major_disaster,2024-05-02T00:00:00Z,1.0,"Ohio: major disaster 4777 (Tornado), declared 2024-05-02",OH 2024
+fema_disaster_declarations,fema:4778,major_disaster,2024-05-03T00:00:00Z,1.0,"Nebraska: major disaster 4778 (Tornado), declared 2024-05-03",NE 2024
+fema_disaster_declarations,fema:4779,major_disaster,2024-05-14T00:00:00Z,1.0,"Iowa: major disaster 4779 (Tornado), declared 2024-05-14",IA 2024
+fema_disaster_declarations,fema:4780,major_disaster,2024-05-15T00:00:00Z,1.0,"Massachusetts: major disaster 4780 (Flood), declared 2024-05-15",MA 2024
+fema_disaster_declarations,fema:4781,major_disaster,2024-05-17T00:00:00Z,1.0,"Texas: major disaster 4781 (Flood), declared 2024-05-17",TX 2024
+fema_disaster_declarations,fema:4782,major_disaster,2024-05-22T00:00:00Z,1.0,"Kentucky: major disaster 4782 (Severe Storm), declared 2024-05-22",KY 2024
+fema_disaster_declarations,fema:4783,major_disaster,2024-05-22T00:00:00Z,1.0,"West Virginia: major disaster 4783 (Severe Storm), declared 2024-05-22",WV 2024
+fema_disaster_declarations,fema:4784,major_disaster,2024-05-24T00:00:00Z,1.0,"Iowa: major disaster 4784 (Severe Storm), declared 2024-05-24",IA 2024
+fema_disaster_declarations,fema:4785,major_disaster,2024-05-24T00:00:00Z,1.0,"Maine: major disaster 4785 (Winter Storm), declared 2024-05-24",ME 2024
+fema_disaster_declarations,fema:4786,major_disaster,2024-05-24T00:00:00Z,1.0,"Nebraska: major disaster 4786 (Severe Storm), declared 2024-05-24",NE 2024
+fema_disaster_declarations,fema:4787,major_disaster,2024-05-24T00:00:00Z,1.0,"West Virginia: major disaster 4787 (Flood), declared 2024-05-24",WV 2024
+fema_disaster_declarations,fema:4788,major_disaster,2024-05-30T00:00:00Z,1.0,"Arkansas: major disaster 4788 (Severe Storm), declared 2024-05-30",AR 2024
+fema_disaster_declarations,fema:4789,major_disaster,2024-06-10T00:00:00Z,1.0,"Idaho: major disaster 4789 (Flood), declared 2024-06-10",ID 2024
+fema_disaster_declarations,fema:4790,major_disaster,2024-06-10T00:00:00Z,1.0,"Mississippi: major disaster 4790 (Severe Storm), declared 2024-06-10",MS 2024
+fema_disaster_declarations,fema:4791,major_disaster,2024-06-14T00:00:00Z,1.0,"Oklahoma: major disaster 4791 (Severe Storm), declared 2024-06-14",OK 2024
+fema_disaster_declarations,fema:4792,major_disaster,2024-06-17T00:00:00Z,1.0,"Tennessee: major disaster 4792 (Severe Storm), declared 2024-06-17",TN 2024
+fema_disaster_declarations,fema:4793,major_disaster,2024-06-17T00:00:00Z,1.0,"Hawaii: major disaster 4793 (Flood), declared 2024-06-17",HI 2024
+fema_disaster_declarations,fema:4794,major_disaster,2024-06-17T00:00:00Z,1.0,"Florida: major disaster 4794 (Severe Storm), declared 2024-06-17",FL 2024
+fema_disaster_declarations,fema:4795,major_disaster,2024-06-20T00:00:00Z,1.0,"New Mexico: major disaster 4795 (Fire), declared 2024-06-20",NM 2024
+fema_disaster_declarations,fema:4796,major_disaster,2024-06-24T00:00:00Z,1.0,"Iowa: major disaster 4796 (Severe Storm), declared 2024-06-24",IA 2024
+fema_disaster_declarations,fema:4797,major_disaster,2024-06-28T00:00:00Z,1.0,"Minnesota: major disaster 4797 (Flood), declared 2024-06-28",MN 2024
+fema_disaster_declarations,fema:4798,major_disaster,2024-07-09T00:00:00Z,1.0,"Texas: major disaster 4798 (Hurricane), declared 2024-07-09",TX 2024
+fema_disaster_declarations,fema:4799,major_disaster,2024-07-10T00:00:00Z,1.0,"New Hampshire: major disaster 4799 (Winter Storm), declared 2024-07-10",NH 2024
+fema_disaster_declarations,fema:4800,major_disaster,2024-07-15T00:00:00Z,1.0,"Kansas: major disaster 4800 (Severe Storm), declared 2024-07-15",KS 2024
+fema_disaster_declarations,fema:4801,major_disaster,2024-07-18T00:00:00Z,1.0,"Montana: major disaster 4801 (Severe Storm), declared 2024-07-18",MT 2024
+fema_disaster_declarations,fema:4802,major_disaster,2024-07-23T00:00:00Z,1.0,"Oklahoma: major disaster 4802 (Severe Storm), declared 2024-07-23",OK 2024
+fema_disaster_declarations,fema:4803,major_disaster,2024-07-23T00:00:00Z,1.0,"Missouri: major disaster 4803 (Severe Storm), declared 2024-07-23",MO 2024
+fema_disaster_declarations,fema:4804,major_disaster,2024-07-23T00:00:00Z,1.0,"Kentucky: major disaster 4804 (Severe Storm), declared 2024-07-23",KY 2024
+fema_disaster_declarations,fema:4806,major_disaster,2024-08-10T00:00:00Z,1.0,"Florida: major disaster 4806 (Tropical Storm), declared 2024-08-10",FL 2024
+fema_disaster_declarations,fema:4807,major_disaster,2024-08-15T00:00:00Z,1.0,"South Dakota: major disaster 4807 (Flood), declared 2024-08-15",SD 2024
+fema_disaster_declarations,fema:4808,major_disaster,2024-08-20T00:00:00Z,1.0,"Nebraska: major disaster 4808 (Severe Storm), declared 2024-08-20",NE 2024
+fema_disaster_declarations,fema:4809,major_disaster,2024-08-20T00:00:00Z,1.0,"New Mexico: major disaster 4809 (Flood), declared 2024-08-20",NM 2024
+fema_disaster_declarations,fema:4810,major_disaster,2024-08-20T00:00:00Z,1.0,"Vermont: major disaster 4810 (Severe Storm), declared 2024-08-20",VT 2024
+fema_disaster_declarations,fema:4811,major_disaster,2024-08-20T00:00:00Z,1.0,"Kansas: major disaster 4811 (Severe Storm), declared 2024-08-20",KS 2024
+fema_disaster_declarations,fema:4812,major_disaster,2024-08-20T00:00:00Z,1.0,"New Hampshire: major disaster 4812 (Severe Storm), declared 2024-08-20",NH 2024
+fema_disaster_declarations,fema:4813,major_disaster,2024-08-23T00:00:00Z,1.0,"Montana: major disaster 4813 (Straight-Line Winds), declared 2024-08-23",MT 2024
+fema_disaster_declarations,fema:4814,major_disaster,2024-08-29T00:00:00Z,1.0,"New York: major disaster 4814 (Flood), declared 2024-08-29",NY 2024
+fema_disaster_declarations,fema:4815,major_disaster,2024-09-11T00:00:00Z,1.0,"Pennsylvania: major disaster 4815 (Tropical Storm), declared 2024-09-11",PA 2024
+fema_disaster_declarations,fema:4816,major_disaster,2024-09-11T00:00:00Z,1.0,"Vermont: major disaster 4816 (Flood), declared 2024-09-11",VT 2024
+fema_disaster_declarations,fema:4817,major_disaster,2024-09-16T00:00:00Z,1.0,"Louisiana: major disaster 4817 (Hurricane), declared 2024-09-16",LA 2024
+fema_disaster_declarations,fema:4818,major_disaster,2024-09-20T00:00:00Z,1.0,"New York: major disaster 4818 (Tropical Storm), declared 2024-09-20",NY 2024
+fema_disaster_declarations,fema:4819,major_disaster,2024-09-20T00:00:00Z,1.0,"Illinois: major disaster 4819 (Flood), declared 2024-09-20",IL 2024
+fema_disaster_declarations,fema:4820,major_disaster,2024-09-20T00:00:00Z,1.0,"Connecticut: major disaster 4820 (Severe Storm), declared 2024-09-20",CT 2024
+fema_disaster_declarations,fema:4821,major_disaster,2024-09-24T00:00:00Z,1.0,"Georgia: major disaster 4821 (Tropical Storm), declared 2024-09-24",GA 2024
+fema_disaster_declarations,fema:4822,major_disaster,2024-09-24T00:00:00Z,1.0,"Nebraska: major disaster 4822 (Severe Storm), declared 2024-09-24",NE 2024
+fema_disaster_declarations,fema:4823,major_disaster,2024-09-24T00:00:00Z,1.0,"Washington: major disaster 4823 (Fire), declared 2024-09-24",WA 2024
+fema_disaster_declarations,fema:4824,major_disaster,2024-09-24T00:00:00Z,1.0,"Kansas: major disaster 4824 (Severe Storm), declared 2024-09-24",KS 2024
+fema_disaster_declarations,fema:4825,major_disaster,2024-09-24T00:00:00Z,1.0,"New York: major disaster 4825 (Tropical Storm), declared 2024-09-24",NY 2024
+fema_disaster_declarations,fema:4826,major_disaster,2024-09-26T00:00:00Z,1.0,"Vermont: major disaster 4826 (Flood), declared 2024-09-26",VT 2024
+fema_disaster_declarations,fema:4827,major_disaster,2024-09-28T00:00:00Z,1.0,"North Carolina: major disaster 4827 (Tropical Storm), declared 2024-09-28",NC 2024
+fema_disaster_declarations,fema:4828,major_disaster,2024-09-28T00:00:00Z,1.0,"Florida: major disaster 4828 (Hurricane), declared 2024-09-28",FL 2024
+fema_disaster_declarations,fema:4829,major_disaster,2024-09-29T00:00:00Z,1.0,"South Carolina: major disaster 4829 (Hurricane), declared 2024-09-29",SC 2024
+fema_disaster_declarations,fema:4835,major_disaster,2024-09-29T00:00:00Z,1.0,"South Carolina: major disaster 4835 (Tropical Storm), declared 2024-09-29",SC 2024
+fema_disaster_declarations,fema:4830,major_disaster,2024-09-30T00:00:00Z,1.0,"Georgia: major disaster 4830 (Hurricane), declared 2024-09-30",GA 2024
+fema_disaster_declarations,fema:4831,major_disaster,2024-10-01T00:00:00Z,1.0,"Virginia: major disaster 4831 (Tropical Storm), declared 2024-10-01",VA 2024
+fema_disaster_declarations,fema:4832,major_disaster,2024-10-02T00:00:00Z,1.0,"Tennessee: major disaster 4832 (Tropical Storm), declared 2024-10-02",TN 2024
+fema_disaster_declarations,fema:4833,major_disaster,2024-10-04T00:00:00Z,1.0,"Arizona: major disaster 4833 (Fire), declared 2024-10-04",AZ 2024
+fema_disaster_declarations,fema:4834,major_disaster,2024-10-11T00:00:00Z,1.0,"Florida: major disaster 4834 (Hurricane), declared 2024-10-11",FL 2024
+fema_disaster_declarations,fema:4836,major_disaster,2024-10-16T00:00:00Z,1.0,"Alaska: major disaster 4836 (Flood), declared 2024-10-16",AK 2024
+fema_disaster_declarations,fema:4853,major_disaster,2025-01-01T00:00:00Z,1.0,"Alaska: major disaster 4853 (Severe Storm), declared 2025-01-01",AK 2025
+fema_disaster_declarations,fema:4854,major_disaster,2025-01-01T00:00:00Z,1.0,"Oregon: major disaster 4854 (Fire), declared 2025-01-01",OR 2025
+fema_disaster_declarations,fema:4855,major_disaster,2025-01-01T00:00:00Z,1.0,"Missouri: major disaster 4855 (Severe Storm), declared 2025-01-01",MO 2025
+fema_disaster_declarations,fema:4856,major_disaster,2025-01-08T00:00:00Z,1.0,"California: major disaster 4856 (Fire), declared 2025-01-08",CA 2025
+fema_disaster_declarations,fema:4857,major_disaster,2025-01-10T00:00:00Z,1.0,"Alaska: major disaster 4857 (Severe Storm), declared 2025-01-10",AK 2025
+fema_disaster_declarations,fema:4858,major_disaster,2025-01-10T00:00:00Z,1.0,"South Carolina: major disaster 4858 (Flood), declared 2025-01-10",SC 2025
+fema_disaster_declarations,fema:4859,major_disaster,2025-01-15T00:00:00Z,1.0,"Alaska: major disaster 4859 (Severe Storm), declared 2025-01-15",AK 2025
+fema_disaster_declarations,fema:4860,major_disaster,2025-02-24T00:00:00Z,1.0,"Kentucky: major disaster 4860 (Severe Storm), declared 2025-02-24",KY 2025
+fema_disaster_declarations,fema:4861,major_disaster,2025-02-26T00:00:00Z,1.0,"West Virginia: major disaster 4861 (Severe Storm), declared 2025-02-26",WV 2025
+fema_disaster_declarations,fema:4862,major_disaster,2025-03-18T00:00:00Z,1.0,"Oklahoma: major disaster 4862 (Severe Storm), declared 2025-03-18",OK 2025
+fema_disaster_declarations,fema:4863,major_disaster,2025-04-04T00:00:00Z,1.0,"Virginia: major disaster 4863 (Severe Storm), declared 2025-04-04",VA 2025
+fema_disaster_declarations,fema:4864,major_disaster,2025-04-24T00:00:00Z,1.0,"Kentucky: major disaster 4864 (Severe Storm), declared 2025-04-24",KY 2025
+fema_disaster_declarations,fema:4865,major_disaster,2025-05-08T00:00:00Z,1.0,"Arkansas: major disaster 4865 (Severe Storm), declared 2025-05-08",AR 2025
+fema_disaster_declarations,fema:4866,major_disaster,2025-05-21T00:00:00Z,1.0,"Oklahoma: major disaster 4866 (Fire), declared 2025-05-21",OK 2025
+fema_disaster_declarations,fema:4867,major_disaster,2025-05-21T00:00:00Z,1.0,"Missouri: major disaster 4867 (Severe Storm), declared 2025-05-21",MO 2025
+fema_disaster_declarations,fema:4868,major_disaster,2025-05-21T00:00:00Z,1.0,"Nebraska: major disaster 4868 (Winter Storm), declared 2025-05-21",NE 2025
+fema_disaster_declarations,fema:4869,major_disaster,2025-05-21T00:00:00Z,1.0,"Kansas: major disaster 4869 (Severe Storm), declared 2025-05-21",KS 2025
+fema_disaster_declarations,fema:4870,major_disaster,2025-05-21T00:00:00Z,1.0,"Iowa: major disaster 4870 (Winter Storm), declared 2025-05-21",IA 2025
+fema_disaster_declarations,fema:4871,major_disaster,2025-05-21T00:00:00Z,1.0,"Texas: major disaster 4871 (Flood), declared 2025-05-21",TX 2025
+fema_disaster_declarations,fema:4872,major_disaster,2025-05-21T00:00:00Z,1.0,"Missouri: major disaster 4872 (Severe Storm), declared 2025-05-21",MO 2025
+fema_disaster_declarations,fema:4873,major_disaster,2025-05-21T00:00:00Z,1.0,"Arkansas: major disaster 4873 (Flood), declared 2025-05-21",AR 2025
+fema_disaster_declarations,fema:4874,major_disaster,2025-05-21T00:00:00Z,1.0,"Mississippi: major disaster 4874 (Severe Storm), declared 2025-05-21",MS 2025
+fema_disaster_declarations,fema:4875,major_disaster,2025-05-23T00:00:00Z,1.0,"Kentucky: major disaster 4875 (Severe Storm), declared 2025-05-23",KY 2025
+fema_disaster_declarations,fema:4876,major_disaster,2025-06-09T00:00:00Z,1.0,"Missouri: major disaster 4876 (Severe Storm), declared 2025-06-09",MO 2025
+fema_disaster_declarations,fema:4877,major_disaster,2025-06-09T00:00:00Z,1.0,"Missouri: major disaster 4877 (Severe Storm), declared 2025-06-09",MO 2025
+fema_disaster_declarations,fema:4878,major_disaster,2025-06-19T00:00:00Z,1.0,"Tennessee: major disaster 4878 (Severe Storm), declared 2025-06-19",TN 2025
+fema_disaster_declarations,fema:4879,major_disaster,2025-07-06T00:00:00Z,1.0,"Texas: major disaster 4879 (Flood), declared 2025-07-06",TX 2025
+fema_disaster_declarations,fema:4880,major_disaster,2025-07-22T00:00:00Z,1.0,"Michigan: major disaster 4880 (Severe Ice Storm), declared 2025-07-22",MI 2025
+fema_disaster_declarations,fema:4881,major_disaster,2025-07-22T00:00:00Z,1.0,"Oregon: major disaster 4881 (Severe Storm), declared 2025-07-22",OR 2025
+fema_disaster_declarations,fema:4882,major_disaster,2025-07-22T00:00:00Z,1.0,"Indiana: major disaster 4882 (Flood), declared 2025-07-22",IN 2025
+fema_disaster_declarations,fema:4883,major_disaster,2025-07-22T00:00:00Z,1.0,"Kansas: major disaster 4883 (Severe Storm), declared 2025-07-22",KS 2025
+fema_disaster_declarations,fema:4884,major_disaster,2025-07-22T00:00:00Z,1.0,"West Virginia: major disaster 4884 (Flood), declared 2025-07-22",WV 2025
+fema_disaster_declarations,fema:4885,major_disaster,2025-07-22T00:00:00Z,1.0,"Missouri: major disaster 4885 (Severe Storm), declared 2025-07-22",MO 2025
+fema_disaster_declarations,fema:4886,major_disaster,2025-07-22T00:00:00Z,1.0,"New Mexico: major disaster 4886 (Flood), declared 2025-07-22",NM 2025
+fema_disaster_declarations,fema:4887,major_disaster,2025-09-11T00:00:00Z,1.0,"Montana: major disaster 4887 (Flood), declared 2025-09-11",MT 2025
+fema_disaster_declarations,fema:4888,major_disaster,2025-09-11T00:00:00Z,1.0,"North Dakota: major disaster 4888 (Severe Storm), declared 2025-09-11",ND 2025
+fema_disaster_declarations,fema:4889,major_disaster,2025-09-11T00:00:00Z,1.0,"North Carolina: major disaster 4889 (Tropical Depression), declared 2025-09-11",NC 2025
+fema_disaster_declarations,fema:4890,major_disaster,2025-09-11T00:00:00Z,1.0,"South Dakota: major disaster 4890 (Flood), declared 2025-09-11",SD 2025
+fema_disaster_declarations,fema:4891,major_disaster,2025-09-11T00:00:00Z,1.0,"Kansas: major disaster 4891 (Severe Storm), declared 2025-09-11",KS 2025
+fema_disaster_declarations,fema:4892,major_disaster,2025-09-11T00:00:00Z,1.0,"Wisconsin: major disaster 4892 (Flood), declared 2025-09-11",WI 2025
+fema_disaster_declarations,fema:4898,major_disaster,2026-02-06T00:00:00Z,1.0,"Tennessee: major disaster 4898 (Winter Storm), declared 2026-02-06",TN 2026
+fema_disaster_declarations,fema:4899,major_disaster,2026-02-06T00:00:00Z,1.0,"Mississippi: major disaster 4899 (Winter Storm), declared 2026-02-06",MS 2026
+fema_disaster_declarations,fema:4900,major_disaster,2026-02-18T00:00:00Z,1.0,"Louisiana: major disaster 4900 (Winter Storm), declared 2026-02-18",LA 2026
+fema_disaster_declarations,fema:4901,major_disaster,2026-04-07T00:00:00Z,1.0,"Montana: major disaster 4901 (Flood), declared 2026-04-07",MT 2026
+fema_disaster_declarations,fema:4902,major_disaster,2026-04-07T00:00:00Z,1.0,"Montana: major disaster 4902 (Straight-Line Winds), declared 2026-04-07",MT 2026
+fema_disaster_declarations,fema:4903,major_disaster,2026-04-07T00:00:00Z,1.0,"South Dakota: major disaster 4903 (Straight-Line Winds), declared 2026-04-07",SD 2026
+fema_disaster_declarations,fema:4904,major_disaster,2026-04-07T00:00:00Z,1.0,"Alaska: major disaster 4904 (Winter Storm), declared 2026-04-07",AK 2026
+fema_disaster_declarations,fema:4905,major_disaster,2026-04-07T00:00:00Z,1.0,"Idaho: major disaster 4905 (Straight-Line Winds), declared 2026-04-07",ID 2026
+fema_disaster_declarations,fema:4906,major_disaster,2026-04-07T00:00:00Z,1.0,"Washington: major disaster 4906 (Flood), declared 2026-04-07",WA 2026
+fema_disaster_declarations,fema:4907,major_disaster,2026-04-07T00:00:00Z,1.0,"Oregon: major disaster 4907 (Severe Storm), declared 2026-04-07",OR 2026
+fema_disaster_declarations,fema:4908,major_disaster,2026-04-07T00:00:00Z,1.0,"South Carolina: major disaster 4908 (Winter Storm), declared 2026-04-07",SC 2026
+fema_disaster_declarations,fema:4909,major_disaster,2026-04-07T00:00:00Z,1.0,"Hawaii: major disaster 4909 (Flood), declared 2026-04-07",HI 2026
+fema_disaster_declarations,fema:4911,major_disaster,2026-05-29T00:00:00Z,1.0,"Arizona: major disaster 4911 (Severe Storm), declared 2026-05-29",AZ 2026
+fema_disaster_declarations,fema:4912,major_disaster,2026-05-29T00:00:00Z,1.0,"Alaska: major disaster 4912 (Flood), declared 2026-05-29",AK 2026
+fema_disaster_declarations,fema:4913,major_disaster,2026-05-29T00:00:00Z,1.0,"Kentucky: major disaster 4913 (Winter Storm), declared 2026-05-29",KY 2026
+fema_disaster_declarations,fema:4914,major_disaster,2026-05-29T00:00:00Z,1.0,"Montana: major disaster 4914 (Winter Storm), declared 2026-05-29",MT 2026
+fema_disaster_declarations,fema:4915,major_disaster,2026-05-29T00:00:00Z,1.0,"Montana: major disaster 4915 (Straight-Line Winds), declared 2026-05-29",MT 2026
+fema_disaster_declarations,fema:4916,major_disaster,2026-05-29T00:00:00Z,1.0,"Delaware: major disaster 4916 (Winter Storm), declared 2026-05-29",DE 2026
+fema_disaster_declarations,fema:4917,major_disaster,2026-06-30T00:00:00Z,1.0,"Idaho: major disaster 4917 (Severe Storm), declared 2026-06-30",ID 2026
+fema_disaster_declarations,fema:4918,major_disaster,2026-06-30T00:00:00Z,1.0,"New Mexico: major disaster 4918 (Severe Storm), declared 2026-06-30",NM 2026
+fema_disaster_declarations,fema:4919,major_disaster,2026-06-30T00:00:00Z,1.0,"Massachusetts: major disaster 4919 (Winter Storm), declared 2026-06-30",MA 2026
+fema_disaster_declarations,fema:4920,major_disaster,2026-06-30T00:00:00Z,1.0,"Nebraska: major disaster 4920 (Fire), declared 2026-06-30",NE 2026
+fema_disaster_declarations,fema:4922,major_disaster,2026-06-30T00:00:00Z,1.0,"Mississippi: major disaster 4922 (Severe Storm), declared 2026-06-30",MS 2026
+fema_disaster_declarations,fema:4923,major_disaster,2026-06-30T00:00:00Z,1.0,"Wisconsin: major disaster 4923 (Flood), declared 2026-06-30",WI 2026
+fema_disaster_declarations,fema:4924,major_disaster,2026-06-30T00:00:00Z,1.0,"Missouri: major disaster 4924 (Severe Storm), declared 2026-06-30",MO 2026
+fema_disaster_declarations,fema:4925,major_disaster,2026-06-30T00:00:00Z,1.0,"Michigan: major disaster 4925 (Flood), declared 2026-06-30",MI 2026
+fema_disaster_declarations,fema:4926,major_disaster,2026-06-30T00:00:00Z,1.0,"Kansas: major disaster 4926 (Severe Storm), declared 2026-06-30",KS 2026
+fema_disaster_declarations,fema:4927,major_disaster,2026-06-30T00:00:00Z,1.0,"Louisiana: major disaster 4927 (Tropical Storm), declared 2026-06-30",LA 2026
+fema_disaster_declarations,fema:4928,major_disaster,2026-08-03T00:00:00Z,1.0,"Nebraska: major disaster 4928 (Severe Storm), declared 2026-08-03",NE 2026
+fema_disaster_declarations,fema:4929,major_disaster,2026-08-03T00:00:00Z,1.0,"Missouri: major disaster 4929 (Severe Storm), declared 2026-08-03",MO 2026
+fema_disaster_declarations,fema:4930,major_disaster,2026-08-03T00:00:00Z,1.0,"Mississippi: major disaster 4930 (Tropical Storm), declared 2026-08-03",MS 2026
+fema_disaster_declarations,fema:4932,major_disaster,2026-08-03T00:00:00Z,1.0,"West Virginia: major disaster 4932 (Flood), declared 2026-08-03",WV 2026
+fema_disaster_declarations,fema:4933,major_disaster,2026-08-25T00:00:00Z,1.0,"Indiana: major disaster 4933 (Flood), declared 2026-08-25",IN 2026
+fema_disaster_declarations,fema:4934,major_disaster,2026-09-01T00:00:00Z,1.0,"North Dakota: major disaster 4934 (Severe Storm), declared 2026-09-01",ND 2026
+fema_disaster_declarations,fema:4935,major_disaster,2026-09-01T00:00:00Z,1.0,"Texas: major disaster 4935 (Flood), declared 2026-09-01",TX 2026
+fema_disaster_declarations,fema:4936,major_disaster,2026-09-01T00:00:00Z,1.0,"Hawaii: major disaster 4936 (Earthquake), declared 2026-09-01",HI 2026
+fema_disaster_declarations,fema:4937,major_disaster,2026-09-01T00:00:00Z,1.0,"Kentucky: major disaster 4937 (Severe Storm), declared 2026-09-01",KY 2026
+fema_disaster_declarations,fema:4938,major_disaster,2026-09-01T00:00:00Z,1.0,"South Dakota: major disaster 4938 (Severe Storm), declared 2026-09-01",SD 2026
+fema_disaster_declarations,fema:4939,major_disaster,2026-09-01T00:00:00Z,1.0,"Missouri: major disaster 4939 (Severe Storm), declared 2026-09-01",MO 2026
+fema_disaster_declarations,fema:4940,major_disaster,2026-09-01T00:00:00Z,1.0,"Kansas: major disaster 4940 (Severe Storm), declared 2026-09-01",KS 2026
+fema_disaster_declarations,fema:4941,major_disaster,2026-09-01T00:00:00Z,1.0,"South Dakota: major disaster 4941 (Severe Storm), declared 2026-09-01",SD 2026
+fema_disaster_declarations,fema:4942,major_disaster,2026-09-01T00:00:00Z,1.0,"Iowa: major disaster 4942 (Severe Storm), declared 2026-09-01",IA 2026
+fema_disaster_declarations,fema:4943,major_disaster,2026-09-01T00:00:00Z,1.0,"Kansas: major disaster 4943 (Severe Storm), declared 2026-09-01",KS 2026
+fema_disaster_declarations,fema:4944,major_disaster,2026-09-01T00:00:00Z,1.0,"Colorado: major disaster 4944 (Fire), declared 2026-09-01",CO 2026
+fema_disaster_declarations,fema:4945,major_disaster,2026-10-02T00:00:00Z,1.0,"Ohio: major disaster 4945 (Flood), declared 2026-10-02",OH 2026
+fema_disaster_declarations,fema:4947,major_disaster,2026-10-07T00:00:00Z,1.0,"New Hampshire: major disaster 4947 (Severe Storm), declared 2026-10-07",NH 2026
+fema_disaster_declarations,fema:4948,major_disaster,2026-10-07T00:00:00Z,1.0,"Utah: major disaster 4948 (Flood), declared 2026-10-07",UT 2026
+fema_disaster_declarations,fema:4949,major_disaster,2026-10-07T00:00:00Z,1.0,"Wisconsin: major disaster 4949 (Tornado), declared 2026-10-07",WI 2026
+fema_disaster_declarations,fema:4950,major_disaster,2026-10-07T00:00:00Z,1.0,"Oklahoma: major disaster 4950 (Severe Storm), declared 2026-10-07",OK 2026
+fema_disaster_declarations,fema:4951,major_disaster,2026-10-07T00:00:00Z,1.0,"Hawaii: major disaster 4951 (Hurricane), declared 2026-10-07",HI 2026
+fema_disaster_declarations,fema:4952,major_disaster,2026-10-07T00:00:00Z,1.0,"Hawaii: major disaster 4952 (Hurricane), declared 2026-10-07",HI 2026
+fema_disaster_declarations,fema:4953,major_disaster,2026-10-07T00:00:00Z,1.0,"West Virginia: major disaster 4953 (Severe Storm), declared 2026-10-07",WV 2026
+fema_disaster_declarations,fema:4954,major_disaster,2026-10-07T00:00:00Z,1.0,"New Mexico: major disaster 4954 (Flood), declared 2026-10-07",NM 2026

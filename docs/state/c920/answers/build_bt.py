@@ -639,6 +639,9 @@ def main():
     for y in ("2026", "2027"):
         set_("q1398", f, f"planned_gw_{y}", float(o[o.y == y].c.sum()) / 1000); set_("q1398", f, f"planned_units_{y}", int((o.y == y).sum()))
         set_("q1398", f, f"planned_list_{y}", " ".join(sorted(set(o[o.y == y].state))))
+    A["q1398"]["tables"] = [T, T2]
+    A["q1398"]["careful"] += (" The coal generators dated to retire in 2026 and 2027 are EIA-860M's operating generators (October 2026's list) by the year of their "
+                              "planned retirement date; a planned date can move.")
     A["q1398"]["sentence"] = (f"A coal generator retired in {f['count_2025']} states in 2025 ({nms(f['list_2025'])}), {f['gw_2025']:.1f} GW in all, against "
                               f"{f['count_2015']} states and {f['gw_2015']:.1f} GW in 2015, the fewest states of any year from 2015; EIA's list of August 2026 "
                               f"shows none yet in 2026.")

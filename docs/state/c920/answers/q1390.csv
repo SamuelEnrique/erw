@@ -1,5 +1,5 @@
 # Chain 920, q1390: In how many states did power plants hold less coal at the end of July 2026 than at the end of July 2025?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:06:00Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:09:07Z
 # Careful: EIA's coal stocks (excluding waste coal) at power plants of the electric power sector by state at the end of July, short tons; states with a stock above zero in July 2025 and a figure in both years.
 # eia_power_fuel_stocks_monthly: Retrieved: 20261023T100529Z (UTC) by warehouse/connectors/eia_power_fuel_stocks.py; 0 requests of 14
 # eia_power_fuel_stocks_monthly: Source: eia:electricity/electric-power-operational-data:stocks U.S. Energy Information Administration, Form EIA-923, electric power operational data (API v2), https://www.eia.gov/electricity/data/browser/

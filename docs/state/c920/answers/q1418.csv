@@ -1,0 +1,35 @@
+# Chain 920, q1418: In how many of Canada's provinces did hydropower make less electricity from January to July 2026 than in the same months of 2025?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:17Z
+# Careful: Statistics Canada, table 25-10-0015-01: generation by hydraulic turbine, all classes of producer (MWh), January to July; provinces with hydropower in 2025 and all seven months in both years. Water in the reservoirs, not demand, sets most of a hydro province's output.
+# statcan_electricity_generation_monthly: Retrieved: 20261024T023256Z (UTC) by warehouse/connectors/statcan_electricity.py; the file retrieved 2026-10-24T00:49:55Z
+# statcan_electricity_generation_monthly: Source: statcan:25-10-0015-01 Statistics Canada, Table 25-10-0015-01, Electric power generation, monthly generation by type of electricity, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001501
+# statcan_electricity_generation_monthly: File holds 58361 rows, one snapshot; the previous file held 58361 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_electricity_generation_monthly,statcan_gen:ab:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,1239584.0,"Alberta: hydropower, January to July 2025 (MWh)",ab 2025
+statcan_electricity_generation_monthly,statcan_gen:ab:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,1493338.0,"Alberta: hydropower, January to July 2026 (MWh)",ab 2026
+statcan_electricity_generation_monthly,statcan_gen:bc:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,32104902.0,"British Columbia: hydropower, January to July 2025 (MWh)",bc 2025
+statcan_electricity_generation_monthly,statcan_gen:bc:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,40442335.0,"British Columbia: hydropower, January to July 2026 (MWh)",bc 2026
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,210819116.0,"Canada: hydropower, January to July 2025 (MWh)",ca 2025
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,217840409.0,"Canada: hydropower, January to July 2026 (MWh)",ca 2026
+statcan_electricity_generation_monthly,statcan_gen:mb:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,16991247.0,"Manitoba: hydropower, January to July 2025 (MWh)",mb 2025
+statcan_electricity_generation_monthly,statcan_gen:mb:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,18677008.0,"Manitoba: hydropower, January to July 2026 (MWh)",mb 2026
+statcan_electricity_generation_monthly,statcan_gen:nb:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,2120892.0,"New Brunswick: hydropower, January to July 2025 (MWh)",nb 2025
+statcan_electricity_generation_monthly,statcan_gen:nb:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,1783644.0,"New Brunswick: hydropower, January to July 2026 (MWh)",nb 2026
+statcan_electricity_generation_monthly,statcan_gen:nl:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,22652904.0,"Newfoundland and Labrador: hydropower, January to July 2025 (MWh)",nl 2025
+statcan_electricity_generation_monthly,statcan_gen:nl:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,21496828.0,"Newfoundland and Labrador: hydropower, January to July 2026 (MWh)",nl 2026
+statcan_electricity_generation_monthly,statcan_gen:ns:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,538161.0,"Nova Scotia: hydropower, January to July 2025 (MWh)",ns 2025
+statcan_electricity_generation_monthly,statcan_gen:ns:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,484919.0,"Nova Scotia: hydropower, January to July 2026 (MWh)",ns 2026
+statcan_electricity_generation_monthly,statcan_gen:nt:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,124219.0,"the Northwest Territories: hydropower, January to July 2025 (MWh)",nt 2025
+statcan_electricity_generation_monthly,statcan_gen:nt:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,119663.0,"the Northwest Territories: hydropower, January to July 2026 (MWh)",nt 2026
+statcan_electricity_generation_monthly,statcan_gen:nu:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,0.0,"Nunavut: hydropower, January to July 2025 (MWh)",nu 2025
+statcan_electricity_generation_monthly,statcan_gen:nu:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,0.0,"Nunavut: hydropower, January to July 2026 (MWh)",nu 2026
+statcan_electricity_generation_monthly,statcan_gen:on:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,25240788.0,"Ontario: hydropower, January to July 2025 (MWh)",on 2025
+statcan_electricity_generation_monthly,statcan_gen:on:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,24169485.0,"Ontario: hydropower, January to July 2026 (MWh)",on 2026
+statcan_electricity_generation_monthly,statcan_gen:pe:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,0.0,"Prince Edward Island: hydropower, January to July 2025 (MWh)",pe 2025
+statcan_electricity_generation_monthly,statcan_gen:pe:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,0.0,"Prince Edward Island: hydropower, January to July 2026 (MWh)",pe 2026
+statcan_electricity_generation_monthly,statcan_gen:qc:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,107891587.0,"Quebec: hydropower, January to July 2025 (MWh)",qc 2025
+statcan_electricity_generation_monthly,statcan_gen:qc:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,106440707.0,"Quebec: hydropower, January to July 2026 (MWh)",qc 2026
+statcan_electricity_generation_monthly,statcan_gen:sk:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,1707085.0,"Saskatchewan: hydropower, January to July 2025 (MWh)",sk 2025
+statcan_electricity_generation_monthly,statcan_gen:sk:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,2513663.0,"Saskatchewan: hydropower, January to July 2026 (MWh)",sk 2026
+statcan_electricity_generation_monthly,statcan_gen:yt:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,207747.0,"Yukon: hydropower, January to July 2025 (MWh)",yt 2025
+statcan_electricity_generation_monthly,statcan_gen:yt:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,218819.0,"Yukon: hydropower, January to July 2026 (MWh)",yt 2026

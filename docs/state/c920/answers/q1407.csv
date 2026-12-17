@@ -1,0 +1,115 @@
+# Chain 920, q1407: In how many of ERCOT's eight weather zones was the busiest hour from January to November 2026 the highest of any year from 2015, and was ERCOT's own?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:17Z
+# Careful: ERCOT's hourly native load by weather zone and its own total (MW over the hour); the highest hour of 1 January to 30 November 2026 (Central time) against the highest hour of each whole year 2015 to 2025. A zone's highest hour is not ERCOT's.
+# ercot_zone_load_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# ercot_zone_load_hourly: Retrieved: 20261212T160552Z (UTC) by warehouse/connectors/ercot_zone_load.py
+# ercot_zone_load_hourly: Source: ercot:load_hist Electric Reliability Council of Texas (ERCOT), Hourly Load Data Archives, native load by weather zone, https://www.ercot.com/gridinfo/load/load_hist
+table,entity,variable,ts_utc,value,role,label
+ercot_zone_load_hourly,ercot:COAST,load_max,2015-01-01T00:00:00Z,19928.724765915234,the Coast: the highest hour of 2015 (MW),COAST 2015
+ercot_zone_load_hourly,ercot:COAST,load_max,2016-01-01T00:00:00Z,19826.181611432163,the Coast: the highest hour of 2016 (MW),COAST 2016
+ercot_zone_load_hourly,ercot:COAST,load_max,2017-01-01T00:00:00Z,20100.758612,the Coast: the highest hour of 2017 (MW),COAST 2017
+ercot_zone_load_hourly,ercot:COAST,load_max,2018-01-01T00:00:00Z,20269.849015,the Coast: the highest hour of 2018 (MW),COAST 2018
+ercot_zone_load_hourly,ercot:COAST,load_max,2019-01-01T00:00:00Z,21256.11519,the Coast: the highest hour of 2019 (MW),COAST 2019
+ercot_zone_load_hourly,ercot:COAST,load_max,2020-01-01T00:00:00Z,20904.859075,the Coast: the highest hour of 2020 (MW),COAST 2020
+ercot_zone_load_hourly,ercot:COAST,load_max,2021-01-01T00:00:00Z,21157.763974,the Coast: the highest hour of 2021 (MW),COAST 2021
+ercot_zone_load_hourly,ercot:COAST,load_max,2022-01-01T00:00:00Z,22014.020458,the Coast: the highest hour of 2022 (MW),COAST 2022
+ercot_zone_load_hourly,ercot:COAST,load_max,2023-01-01T00:00:00Z,23963.415268,the Coast: the highest hour of 2023 (MW),COAST 2023
+ercot_zone_load_hourly,ercot:COAST,load_max,2024-01-01T00:00:00Z,23180.166742,the Coast: the highest hour of 2024 (MW),COAST 2024
+ercot_zone_load_hourly,ercot:COAST,load_max,2025-01-01T00:00:00Z,23006.703211,the Coast: the highest hour of 2025 (MW),COAST 2025
+ercot_zone_load_hourly,ercot:COAST,load_max,2026-01-01T00:00:00Z,24220.644534,the Coast: the highest hour of 2026 to 30 November (MW),COAST 2026
+ercot_zone_load_hourly,ercot:EAST,load_max,2015-01-01T00:00:00Z,2463.9556354713977,the East: the highest hour of 2015 (MW),EAST 2015
+ercot_zone_load_hourly,ercot:EAST,load_max,2016-01-01T00:00:00Z,2493.8286731432745,the East: the highest hour of 2016 (MW),EAST 2016
+ercot_zone_load_hourly,ercot:EAST,load_max,2017-01-01T00:00:00Z,2415.876696,the East: the highest hour of 2017 (MW),EAST 2017
+ercot_zone_load_hourly,ercot:EAST,load_max,2018-01-01T00:00:00Z,2620.839043,the East: the highest hour of 2018 (MW),EAST 2018
+ercot_zone_load_hourly,ercot:EAST,load_max,2019-01-01T00:00:00Z,2554.015379,the East: the highest hour of 2019 (MW),EAST 2019
+ercot_zone_load_hourly,ercot:EAST,load_max,2020-01-01T00:00:00Z,2871.333793,the East: the highest hour of 2020 (MW),EAST 2020
+ercot_zone_load_hourly,ercot:EAST,load_max,2021-01-01T00:00:00Z,2949.198517,the East: the highest hour of 2021 (MW),EAST 2021
+ercot_zone_load_hourly,ercot:EAST,load_max,2022-01-01T00:00:00Z,3004.23175,the East: the highest hour of 2022 (MW),EAST 2022
+ercot_zone_load_hourly,ercot:EAST,load_max,2023-01-01T00:00:00Z,3272.485304,the East: the highest hour of 2023 (MW),EAST 2023
+ercot_zone_load_hourly,ercot:EAST,load_max,2024-01-01T00:00:00Z,3319.348544,the East: the highest hour of 2024 (MW),EAST 2024
+ercot_zone_load_hourly,ercot:EAST,load_max,2025-01-01T00:00:00Z,3696.721811,the East: the highest hour of 2025 (MW),EAST 2025
+ercot_zone_load_hourly,ercot:EAST,load_max,2026-01-01T00:00:00Z,3322.254833,the East: the highest hour of 2026 to 30 November (MW),EAST 2026
+ercot_zone_load_hourly,ercot:FWEST,load_max,2015-01-01T00:00:00Z,2811.84068027445,the Far West: the highest hour of 2015 (MW),FWEST 2015
+ercot_zone_load_hourly,ercot:FWEST,load_max,2016-01-01T00:00:00Z,2908.9704307301454,the Far West: the highest hour of 2016 (MW),FWEST 2016
+ercot_zone_load_hourly,ercot:FWEST,load_max,2017-01-01T00:00:00Z,3164.186431,the Far West: the highest hour of 2017 (MW),FWEST 2017
+ercot_zone_load_hourly,ercot:FWEST,load_max,2018-01-01T00:00:00Z,3655.01447,the Far West: the highest hour of 2018 (MW),FWEST 2018
+ercot_zone_load_hourly,ercot:FWEST,load_max,2019-01-01T00:00:00Z,4307.552925,the Far West: the highest hour of 2019 (MW),FWEST 2019
+ercot_zone_load_hourly,ercot:FWEST,load_max,2020-01-01T00:00:00Z,4438.851497,the Far West: the highest hour of 2020 (MW),FWEST 2020
+ercot_zone_load_hourly,ercot:FWEST,load_max,2021-01-01T00:00:00Z,5127.550879,the Far West: the highest hour of 2021 (MW),FWEST 2021
+ercot_zone_load_hourly,ercot:FWEST,load_max,2022-01-01T00:00:00Z,5831.538679,the Far West: the highest hour of 2022 (MW),FWEST 2022
+ercot_zone_load_hourly,ercot:FWEST,load_max,2023-01-01T00:00:00Z,6639.787025,the Far West: the highest hour of 2023 (MW),FWEST 2023
+ercot_zone_load_hourly,ercot:FWEST,load_max,2024-01-01T00:00:00Z,7560.045901,the Far West: the highest hour of 2024 (MW),FWEST 2024
+ercot_zone_load_hourly,ercot:FWEST,load_max,2025-01-01T00:00:00Z,8773.080101,the Far West: the highest hour of 2025 (MW),FWEST 2025
+ercot_zone_load_hourly,ercot:FWEST,load_max,2026-01-01T00:00:00Z,8724.784793,the Far West: the highest hour of 2026 to 30 November (MW),FWEST 2026
+ercot_zone_load_hourly,ercot:NCENT,load_max,2015-01-01T00:00:00Z,24580.64586565517,North Central: the highest hour of 2015 (MW),NCENT 2015
+ercot_zone_load_hourly,ercot:NCENT,load_max,2016-01-01T00:00:00Z,25282.31648450417,North Central: the highest hour of 2016 (MW),NCENT 2016
+ercot_zone_load_hourly,ercot:NCENT,load_max,2017-01-01T00:00:00Z,24313.210093,North Central: the highest hour of 2017 (MW),NCENT 2017
+ercot_zone_load_hourly,ercot:NCENT,load_max,2018-01-01T00:00:00Z,26499.240955,North Central: the highest hour of 2018 (MW),NCENT 2018
+ercot_zone_load_hourly,ercot:NCENT,load_max,2019-01-01T00:00:00Z,25493.791364,North Central: the highest hour of 2019 (MW),NCENT 2019
+ercot_zone_load_hourly,ercot:NCENT,load_max,2020-01-01T00:00:00Z,25510.252317,North Central: the highest hour of 2020 (MW),NCENT 2020
+ercot_zone_load_hourly,ercot:NCENT,load_max,2021-01-01T00:00:00Z,25851.50103,North Central: the highest hour of 2021 (MW),NCENT 2021
+ercot_zone_load_hourly,ercot:NCENT,load_max,2022-01-01T00:00:00Z,27200.165381,North Central: the highest hour of 2022 (MW),NCENT 2022
+ercot_zone_load_hourly,ercot:NCENT,load_max,2023-01-01T00:00:00Z,28312.541008,North Central: the highest hour of 2023 (MW),NCENT 2023
+ercot_zone_load_hourly,ercot:NCENT,load_max,2024-01-01T00:00:00Z,27803.184092,North Central: the highest hour of 2024 (MW),NCENT 2024
+ercot_zone_load_hourly,ercot:NCENT,load_max,2025-01-01T00:00:00Z,27531.756431,North Central: the highest hour of 2025 (MW),NCENT 2025
+ercot_zone_load_hourly,ercot:NCENT,load_max,2026-01-01T00:00:00Z,29755.178726,North Central: the highest hour of 2026 to 30 November (MW),NCENT 2026
+ercot_zone_load_hourly,ercot:NORTH,load_max,2015-01-01T00:00:00Z,1451.5363738214503,the North: the highest hour of 2015 (MW),NORTH 2015
+ercot_zone_load_hourly,ercot:NORTH,load_max,2016-01-01T00:00:00Z,1440.1835102348043,the North: the highest hour of 2016 (MW),NORTH 2016
+ercot_zone_load_hourly,ercot:NORTH,load_max,2017-01-01T00:00:00Z,1393.508923,the North: the highest hour of 2017 (MW),NORTH 2017
+ercot_zone_load_hourly,ercot:NORTH,load_max,2018-01-01T00:00:00Z,1521.845309,the North: the highest hour of 2018 (MW),NORTH 2018
+ercot_zone_load_hourly,ercot:NORTH,load_max,2019-01-01T00:00:00Z,1476.329919,the North: the highest hour of 2019 (MW),NORTH 2019
+ercot_zone_load_hourly,ercot:NORTH,load_max,2020-01-01T00:00:00Z,1420.155352,the North: the highest hour of 2020 (MW),NORTH 2020
+ercot_zone_load_hourly,ercot:NORTH,load_max,2021-01-01T00:00:00Z,1421.300946,the North: the highest hour of 2021 (MW),NORTH 2021
+ercot_zone_load_hourly,ercot:NORTH,load_max,2022-01-01T00:00:00Z,1996.674226,the North: the highest hour of 2022 (MW),NORTH 2022
+ercot_zone_load_hourly,ercot:NORTH,load_max,2023-01-01T00:00:00Z,2104.575305,the North: the highest hour of 2023 (MW),NORTH 2023
+ercot_zone_load_hourly,ercot:NORTH,load_max,2024-01-01T00:00:00Z,2361.952902,the North: the highest hour of 2024 (MW),NORTH 2024
+ercot_zone_load_hourly,ercot:NORTH,load_max,2025-01-01T00:00:00Z,2732.085977,the North: the highest hour of 2025 (MW),NORTH 2025
+ercot_zone_load_hourly,ercot:NORTH,load_max,2026-01-01T00:00:00Z,2528.602905,the North: the highest hour of 2026 to 30 November (MW),NORTH 2026
+ercot_zone_load_hourly,ercot:SCENT,load_max,2015-01-01T00:00:00Z,12032.553182490556,South Central: the highest hour of 2015 (MW),SCENT 2015
+ercot_zone_load_hourly,ercot:SCENT,load_max,2016-01-01T00:00:00Z,12344.841642183595,South Central: the highest hour of 2016 (MW),SCENT 2016
+ercot_zone_load_hourly,ercot:SCENT,load_max,2017-01-01T00:00:00Z,11970.204106,South Central: the highest hour of 2017 (MW),SCENT 2017
+ercot_zone_load_hourly,ercot:SCENT,load_max,2018-01-01T00:00:00Z,14166.701623,South Central: the highest hour of 2018 (MW),SCENT 2018
+ercot_zone_load_hourly,ercot:SCENT,load_max,2019-01-01T00:00:00Z,12784.857878,South Central: the highest hour of 2019 (MW),SCENT 2019
+ercot_zone_load_hourly,ercot:SCENT,load_max,2020-01-01T00:00:00Z,13010.96066,South Central: the highest hour of 2020 (MW),SCENT 2020
+ercot_zone_load_hourly,ercot:SCENT,load_max,2021-01-01T00:00:00Z,13188.562953,South Central: the highest hour of 2021 (MW),SCENT 2021
+ercot_zone_load_hourly,ercot:SCENT,load_max,2022-01-01T00:00:00Z,14334.78835,South Central: the highest hour of 2022 (MW),SCENT 2022
+ercot_zone_load_hourly,ercot:SCENT,load_max,2023-01-01T00:00:00Z,15174.027224,South Central: the highest hour of 2023 (MW),SCENT 2023
+ercot_zone_load_hourly,ercot:SCENT,load_max,2024-01-01T00:00:00Z,15664.70357,South Central: the highest hour of 2024 (MW),SCENT 2024
+ercot_zone_load_hourly,ercot:SCENT,load_max,2025-01-01T00:00:00Z,14799.326075,South Central: the highest hour of 2025 (MW),SCENT 2025
+ercot_zone_load_hourly,ercot:SCENT,load_max,2026-01-01T00:00:00Z,15933.812761,South Central: the highest hour of 2026 to 30 November (MW),SCENT 2026
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2015-01-01T00:00:00Z,5455.452760802712,the South: the highest hour of 2015 (MW),SOUTH 2015
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2016-01-01T00:00:00Z,5786.82586321856,the South: the highest hour of 2016 (MW),SOUTH 2016
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2017-01-01T00:00:00Z,5845.283666,the South: the highest hour of 2017 (MW),SOUTH 2017
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2018-01-01T00:00:00Z,6176.106417,the South: the highest hour of 2018 (MW),SOUTH 2018
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2019-01-01T00:00:00Z,6039.713459,the South: the highest hour of 2019 (MW),SOUTH 2019
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2020-01-01T00:00:00Z,5850.216282,the South: the highest hour of 2020 (MW),SOUTH 2020
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2021-01-01T00:00:00Z,6192.252947,the South: the highest hour of 2021 (MW),SOUTH 2021
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2022-01-01T00:00:00Z,6269.765117,the South: the highest hour of 2022 (MW),SOUTH 2022
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2023-01-01T00:00:00Z,6608.058427,the South: the highest hour of 2023 (MW),SOUTH 2023
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2024-01-01T00:00:00Z,6788.354801,the South: the highest hour of 2024 (MW),SOUTH 2024
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2025-01-01T00:00:00Z,7155.621786,the South: the highest hour of 2025 (MW),SOUTH 2025
+ercot_zone_load_hourly,ercot:SOUTH,load_max,2026-01-01T00:00:00Z,7351.914357,the South: the highest hour of 2026 to 30 November (MW),SOUTH 2026
+ercot_zone_load_hourly,ercot:WEST,load_max,2015-01-01T00:00:00Z,1883.8890167316167,the West: the highest hour of 2015 (MW),WEST 2015
+ercot_zone_load_hourly,ercot:WEST,load_max,2016-01-01T00:00:00Z,1899.0862297704089,the West: the highest hour of 2016 (MW),WEST 2016
+ercot_zone_load_hourly,ercot:WEST,load_max,2017-01-01T00:00:00Z,1901.940577,the West: the highest hour of 2017 (MW),WEST 2017
+ercot_zone_load_hourly,ercot:WEST,load_max,2018-01-01T00:00:00Z,2083.579097,the West: the highest hour of 2018 (MW),WEST 2018
+ercot_zone_load_hourly,ercot:WEST,load_max,2019-01-01T00:00:00Z,2117.399078,the West: the highest hour of 2019 (MW),WEST 2019
+ercot_zone_load_hourly,ercot:WEST,load_max,2020-01-01T00:00:00Z,2058.419319,the West: the highest hour of 2020 (MW),WEST 2020
+ercot_zone_load_hourly,ercot:WEST,load_max,2021-01-01T00:00:00Z,2110.021148,the West: the highest hour of 2021 (MW),WEST 2021
+ercot_zone_load_hourly,ercot:WEST,load_max,2022-01-01T00:00:00Z,2124.851631,the West: the highest hour of 2022 (MW),WEST 2022
+ercot_zone_load_hourly,ercot:WEST,load_max,2023-01-01T00:00:00Z,2194.767434,the West: the highest hour of 2023 (MW),WEST 2023
+ercot_zone_load_hourly,ercot:WEST,load_max,2024-01-01T00:00:00Z,2230.49766,the West: the highest hour of 2024 (MW),WEST 2024
+ercot_zone_load_hourly,ercot:WEST,load_max,2025-01-01T00:00:00Z,2116.513358,the West: the highest hour of 2025 (MW),WEST 2025
+ercot_zone_load_hourly,ercot:WEST,load_max,2026-01-01T00:00:00Z,2887.432074,the West: the highest hour of 2026 to 30 November (MW),WEST 2026
+ercot_zone_load_hourly,ercot:system,load_max,2015-01-01T00:00:00Z,69620.40761393859,ERCOT as a whole: the highest hour of 2015 (MW),system 2015
+ercot_zone_load_hourly,ercot:system,load_max,2016-01-01T00:00:00Z,71092.60922093941,ERCOT as a whole: the highest hour of 2016 (MW),system 2016
+ercot_zone_load_hourly,ercot:system,load_max,2017-01-01T00:00:00Z,69496.239761,ERCOT as a whole: the highest hour of 2017 (MW),system 2017
+ercot_zone_load_hourly,ercot:system,load_max,2018-01-01T00:00:00Z,73308.153447,ERCOT as a whole: the highest hour of 2018 (MW),system 2018
+ercot_zone_load_hourly,ercot:system,load_max,2019-01-01T00:00:00Z,74665.579486,ERCOT as a whole: the highest hour of 2019 (MW),system 2019
+ercot_zone_load_hourly,ercot:system,load_max,2020-01-01T00:00:00Z,74327.836839,ERCOT as a whole: the highest hour of 2020 (MW),system 2020
+ercot_zone_load_hourly,ercot:system,load_max,2021-01-01T00:00:00Z,73650.57348,ERCOT as a whole: the highest hour of 2021 (MW),system 2021
+ercot_zone_load_hourly,ercot:system,load_max,2022-01-01T00:00:00Z,80037.836007,ERCOT as a whole: the highest hour of 2022 (MW),system 2022
+ercot_zone_load_hourly,ercot:system,load_max,2023-01-01T00:00:00Z,85464.116394,ERCOT as a whole: the highest hour of 2023 (MW),system 2023
+ercot_zone_load_hourly,ercot:system,load_max,2024-01-01T00:00:00Z,85198.85005,ERCOT as a whole: the highest hour of 2024 (MW),system 2024
+ercot_zone_load_hourly,ercot:system,load_max,2025-01-01T00:00:00Z,83679.001697,ERCOT as a whole: the highest hour of 2025 (MW),system 2025
+ercot_zone_load_hourly,ercot:system,load_max,2026-01-01T00:00:00Z,91133.727696,ERCOT as a whole: the highest hour of 2026 to 30 November (MW),system 2026

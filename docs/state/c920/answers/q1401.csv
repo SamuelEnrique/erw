@@ -1,0 +1,583 @@
+# Chain 920, q1401: In how many of the 48 contiguous states was a tenth or more of the land in drought (moderate or worse) on the map of 20 October 2026, against the map nearest the same day of each year from 2015?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:16Z
+# Careful: The U.S. Drought Monitor's category D1 and worse (moderate drought or worse), percent of each of the 48 contiguous states' area, on the map nearest 20 October of each year (a tie to the earlier map). A tenth of a state's land is the line; the Monitor maps conditions, not causes.
+# usdm_drought_state_weekly: Retrieved: 20261023T205510Z (UTC) by warehouse/connectors/usdm_drought.py; the latest answer retrieved 2026-10-23T20:06:50Z
+# usdm_drought_state_weekly: Source: usdm:state_statistics the U.S. Drought Monitor's data services (National Drought Mitigation Center, USDA, NOAA), https://droughtmonitor.unl.edu/DmData/DataDownload/WebServiceInfo.aspx
+# usdm_drought_state_weekly: File holds 177696 rows, one snapshot; the previous file held 177696 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+usdm_drought_state_weekly,usdm:AL,d1,2015-10-20T00:00:00Z,24.4,"Alabama: percent of the area in moderate drought or worse, map of 2015-10-20",AL 2015
+usdm_drought_state_weekly,usdm:AL,d1,2016-10-18T00:00:00Z,98.5,"Alabama: percent of the area in moderate drought or worse, map of 2016-10-18",AL 2016
+usdm_drought_state_weekly,usdm:AL,d1,2017-10-17T00:00:00Z,0.0,"Alabama: percent of the area in moderate drought or worse, map of 2017-10-17",AL 2017
+usdm_drought_state_weekly,usdm:AL,d1,2018-10-23T00:00:00Z,0.22,"Alabama: percent of the area in moderate drought or worse, map of 2018-10-23",AL 2018
+usdm_drought_state_weekly,usdm:AL,d1,2019-10-22T00:00:00Z,52.28,"Alabama: percent of the area in moderate drought or worse, map of 2019-10-22",AL 2019
+usdm_drought_state_weekly,usdm:AL,d1,2020-10-20T00:00:00Z,0.0,"Alabama: percent of the area in moderate drought or worse, map of 2020-10-20",AL 2020
+usdm_drought_state_weekly,usdm:AL,d1,2021-10-19T00:00:00Z,0.0,"Alabama: percent of the area in moderate drought or worse, map of 2021-10-19",AL 2021
+usdm_drought_state_weekly,usdm:AL,d1,2022-10-18T00:00:00Z,18.41,"Alabama: percent of the area in moderate drought or worse, map of 2022-10-18",AL 2022
+usdm_drought_state_weekly,usdm:AL,d1,2023-10-17T00:00:00Z,84.37,"Alabama: percent of the area in moderate drought or worse, map of 2023-10-17",AL 2023
+usdm_drought_state_weekly,usdm:AL,d1,2024-10-22T00:00:00Z,62.87,"Alabama: percent of the area in moderate drought or worse, map of 2024-10-22",AL 2024
+usdm_drought_state_weekly,usdm:AL,d1,2025-10-21T00:00:00Z,72.38,"Alabama: percent of the area in moderate drought or worse, map of 2025-10-21",AL 2025
+usdm_drought_state_weekly,usdm:AL,d1,2026-10-20T00:00:00Z,33.18,"Alabama: percent of the area in moderate drought or worse, map of 2026-10-20",AL 2026
+usdm_drought_state_weekly,usdm:AR,d1,2015-10-20T00:00:00Z,60.38,"Arkansas: percent of the area in moderate drought or worse, map of 2015-10-20",AR 2015
+usdm_drought_state_weekly,usdm:AR,d1,2016-10-18T00:00:00Z,29.01,"Arkansas: percent of the area in moderate drought or worse, map of 2016-10-18",AR 2016
+usdm_drought_state_weekly,usdm:AR,d1,2017-10-17T00:00:00Z,56.8,"Arkansas: percent of the area in moderate drought or worse, map of 2017-10-17",AR 2017
+usdm_drought_state_weekly,usdm:AR,d1,2018-10-23T00:00:00Z,0.0,"Arkansas: percent of the area in moderate drought or worse, map of 2018-10-23",AR 2018
+usdm_drought_state_weekly,usdm:AR,d1,2019-10-22T00:00:00Z,2.99,"Arkansas: percent of the area in moderate drought or worse, map of 2019-10-22",AR 2019
+usdm_drought_state_weekly,usdm:AR,d1,2020-10-20T00:00:00Z,3.65,"Arkansas: percent of the area in moderate drought or worse, map of 2020-10-20",AR 2020
+usdm_drought_state_weekly,usdm:AR,d1,2021-10-19T00:00:00Z,0.55,"Arkansas: percent of the area in moderate drought or worse, map of 2021-10-19",AR 2021
+usdm_drought_state_weekly,usdm:AR,d1,2022-10-18T00:00:00Z,97.59,"Arkansas: percent of the area in moderate drought or worse, map of 2022-10-18",AR 2022
+usdm_drought_state_weekly,usdm:AR,d1,2023-10-17T00:00:00Z,34.94,"Arkansas: percent of the area in moderate drought or worse, map of 2023-10-17",AR 2023
+usdm_drought_state_weekly,usdm:AR,d1,2024-10-22T00:00:00Z,54.52,"Arkansas: percent of the area in moderate drought or worse, map of 2024-10-22",AR 2024
+usdm_drought_state_weekly,usdm:AR,d1,2025-10-21T00:00:00Z,44.61,"Arkansas: percent of the area in moderate drought or worse, map of 2025-10-21",AR 2025
+usdm_drought_state_weekly,usdm:AR,d1,2026-10-20T00:00:00Z,94.55,"Arkansas: percent of the area in moderate drought or worse, map of 2026-10-20",AR 2026
+usdm_drought_state_weekly,usdm:AZ,d1,2015-10-20T00:00:00Z,54.35,"Arizona: percent of the area in moderate drought or worse, map of 2015-10-20",AZ 2015
+usdm_drought_state_weekly,usdm:AZ,d1,2016-10-18T00:00:00Z,44.76,"Arizona: percent of the area in moderate drought or worse, map of 2016-10-18",AZ 2016
+usdm_drought_state_weekly,usdm:AZ,d1,2017-10-17T00:00:00Z,10.69,"Arizona: percent of the area in moderate drought or worse, map of 2017-10-17",AZ 2017
+usdm_drought_state_weekly,usdm:AZ,d1,2018-10-23T00:00:00Z,90.48,"Arizona: percent of the area in moderate drought or worse, map of 2018-10-23",AZ 2018
+usdm_drought_state_weekly,usdm:AZ,d1,2019-10-22T00:00:00Z,78.35,"Arizona: percent of the area in moderate drought or worse, map of 2019-10-22",AZ 2019
+usdm_drought_state_weekly,usdm:AZ,d1,2020-10-20T00:00:00Z,100.0,"Arizona: percent of the area in moderate drought or worse, map of 2020-10-20",AZ 2020
+usdm_drought_state_weekly,usdm:AZ,d1,2021-10-19T00:00:00Z,76.83,"Arizona: percent of the area in moderate drought or worse, map of 2021-10-19",AZ 2021
+usdm_drought_state_weekly,usdm:AZ,d1,2022-10-18T00:00:00Z,46.83,"Arizona: percent of the area in moderate drought or worse, map of 2022-10-18",AZ 2022
+usdm_drought_state_weekly,usdm:AZ,d1,2023-10-17T00:00:00Z,54.04,"Arizona: percent of the area in moderate drought or worse, map of 2023-10-17",AZ 2023
+usdm_drought_state_weekly,usdm:AZ,d1,2024-10-22T00:00:00Z,52.17,"Arizona: percent of the area in moderate drought or worse, map of 2024-10-22",AZ 2024
+usdm_drought_state_weekly,usdm:AZ,d1,2025-10-21T00:00:00Z,94.07,"Arizona: percent of the area in moderate drought or worse, map of 2025-10-21",AZ 2025
+usdm_drought_state_weekly,usdm:AZ,d1,2026-10-20T00:00:00Z,41.09,"Arizona: percent of the area in moderate drought or worse, map of 2026-10-20",AZ 2026
+usdm_drought_state_weekly,usdm:CA,d1,2015-10-20T00:00:00Z,97.33,"California: percent of the area in moderate drought or worse, map of 2015-10-20",CA 2015
+usdm_drought_state_weekly,usdm:CA,d1,2016-10-18T00:00:00Z,81.12,"California: percent of the area in moderate drought or worse, map of 2016-10-18",CA 2016
+usdm_drought_state_weekly,usdm:CA,d1,2017-10-17T00:00:00Z,8.24,"California: percent of the area in moderate drought or worse, map of 2017-10-17",CA 2017
+usdm_drought_state_weekly,usdm:CA,d1,2018-10-23T00:00:00Z,47.94,"California: percent of the area in moderate drought or worse, map of 2018-10-23",CA 2018
+usdm_drought_state_weekly,usdm:CA,d1,2019-10-22T00:00:00Z,2.06,"California: percent of the area in moderate drought or worse, map of 2019-10-22",CA 2019
+usdm_drought_state_weekly,usdm:CA,d1,2020-10-20T00:00:00Z,67.54,"California: percent of the area in moderate drought or worse, map of 2020-10-20",CA 2020
+usdm_drought_state_weekly,usdm:CA,d1,2021-10-19T00:00:00Z,100.0,"California: percent of the area in moderate drought or worse, map of 2021-10-19",CA 2021
+usdm_drought_state_weekly,usdm:CA,d1,2022-10-18T00:00:00Z,99.77,"California: percent of the area in moderate drought or worse, map of 2022-10-18",CA 2022
+usdm_drought_state_weekly,usdm:CA,d1,2023-10-17T00:00:00Z,0.0,"California: percent of the area in moderate drought or worse, map of 2023-10-17",CA 2023
+usdm_drought_state_weekly,usdm:CA,d1,2024-10-22T00:00:00Z,14.05,"California: percent of the area in moderate drought or worse, map of 2024-10-22",CA 2024
+usdm_drought_state_weekly,usdm:CA,d1,2025-10-21T00:00:00Z,32.14,"California: percent of the area in moderate drought or worse, map of 2025-10-21",CA 2025
+usdm_drought_state_weekly,usdm:CA,d1,2026-10-20T00:00:00Z,23.26,"California: percent of the area in moderate drought or worse, map of 2026-10-20",CA 2026
+usdm_drought_state_weekly,usdm:CO,d1,2015-10-20T00:00:00Z,0.0,"Colorado: percent of the area in moderate drought or worse, map of 2015-10-20",CO 2015
+usdm_drought_state_weekly,usdm:CO,d1,2016-10-18T00:00:00Z,3.53,"Colorado: percent of the area in moderate drought or worse, map of 2016-10-18",CO 2016
+usdm_drought_state_weekly,usdm:CO,d1,2017-10-17T00:00:00Z,1.12,"Colorado: percent of the area in moderate drought or worse, map of 2017-10-17",CO 2017
+usdm_drought_state_weekly,usdm:CO,d1,2018-10-23T00:00:00Z,67.83,"Colorado: percent of the area in moderate drought or worse, map of 2018-10-23",CO 2018
+usdm_drought_state_weekly,usdm:CO,d1,2019-10-22T00:00:00Z,60.76,"Colorado: percent of the area in moderate drought or worse, map of 2019-10-22",CO 2019
+usdm_drought_state_weekly,usdm:CO,d1,2020-10-20T00:00:00Z,100.0,"Colorado: percent of the area in moderate drought or worse, map of 2020-10-20",CO 2020
+usdm_drought_state_weekly,usdm:CO,d1,2021-10-19T00:00:00Z,65.99,"Colorado: percent of the area in moderate drought or worse, map of 2021-10-19",CO 2021
+usdm_drought_state_weekly,usdm:CO,d1,2022-10-18T00:00:00Z,43.01,"Colorado: percent of the area in moderate drought or worse, map of 2022-10-18",CO 2022
+usdm_drought_state_weekly,usdm:CO,d1,2023-10-17T00:00:00Z,20.05,"Colorado: percent of the area in moderate drought or worse, map of 2023-10-17",CO 2023
+usdm_drought_state_weekly,usdm:CO,d1,2024-10-22T00:00:00Z,33.13,"Colorado: percent of the area in moderate drought or worse, map of 2024-10-22",CO 2024
+usdm_drought_state_weekly,usdm:CO,d1,2025-10-21T00:00:00Z,29.19,"Colorado: percent of the area in moderate drought or worse, map of 2025-10-21",CO 2025
+usdm_drought_state_weekly,usdm:CO,d1,2026-10-20T00:00:00Z,61.05,"Colorado: percent of the area in moderate drought or worse, map of 2026-10-20",CO 2026
+usdm_drought_state_weekly,usdm:CT,d1,2015-10-20T00:00:00Z,83.28,"Connecticut: percent of the area in moderate drought or worse, map of 2015-10-20",CT 2015
+usdm_drought_state_weekly,usdm:CT,d1,2016-10-18T00:00:00Z,100.0,"Connecticut: percent of the area in moderate drought or worse, map of 2016-10-18",CT 2016
+usdm_drought_state_weekly,usdm:CT,d1,2017-10-17T00:00:00Z,42.71,"Connecticut: percent of the area in moderate drought or worse, map of 2017-10-17",CT 2017
+usdm_drought_state_weekly,usdm:CT,d1,2018-10-23T00:00:00Z,0.0,"Connecticut: percent of the area in moderate drought or worse, map of 2018-10-23",CT 2018
+usdm_drought_state_weekly,usdm:CT,d1,2019-10-22T00:00:00Z,0.0,"Connecticut: percent of the area in moderate drought or worse, map of 2019-10-22",CT 2019
+usdm_drought_state_weekly,usdm:CT,d1,2020-10-20T00:00:00Z,68.7,"Connecticut: percent of the area in moderate drought or worse, map of 2020-10-20",CT 2020
+usdm_drought_state_weekly,usdm:CT,d1,2021-10-19T00:00:00Z,0.0,"Connecticut: percent of the area in moderate drought or worse, map of 2021-10-19",CT 2021
+usdm_drought_state_weekly,usdm:CT,d1,2022-10-18T00:00:00Z,13.07,"Connecticut: percent of the area in moderate drought or worse, map of 2022-10-18",CT 2022
+usdm_drought_state_weekly,usdm:CT,d1,2023-10-17T00:00:00Z,0.0,"Connecticut: percent of the area in moderate drought or worse, map of 2023-10-17",CT 2023
+usdm_drought_state_weekly,usdm:CT,d1,2024-10-22T00:00:00Z,1.87,"Connecticut: percent of the area in moderate drought or worse, map of 2024-10-22",CT 2024
+usdm_drought_state_weekly,usdm:CT,d1,2025-10-21T00:00:00Z,12.29,"Connecticut: percent of the area in moderate drought or worse, map of 2025-10-21",CT 2025
+usdm_drought_state_weekly,usdm:CT,d1,2026-10-20T00:00:00Z,0.0,"Connecticut: percent of the area in moderate drought or worse, map of 2026-10-20",CT 2026
+usdm_drought_state_weekly,usdm:DE,d1,2015-10-20T00:00:00Z,0.0,"Delaware: percent of the area in moderate drought or worse, map of 2015-10-20",DE 2015
+usdm_drought_state_weekly,usdm:DE,d1,2016-10-18T00:00:00Z,0.0,"Delaware: percent of the area in moderate drought or worse, map of 2016-10-18",DE 2016
+usdm_drought_state_weekly,usdm:DE,d1,2017-10-17T00:00:00Z,0.0,"Delaware: percent of the area in moderate drought or worse, map of 2017-10-17",DE 2017
+usdm_drought_state_weekly,usdm:DE,d1,2018-10-23T00:00:00Z,0.0,"Delaware: percent of the area in moderate drought or worse, map of 2018-10-23",DE 2018
+usdm_drought_state_weekly,usdm:DE,d1,2019-10-22T00:00:00Z,31.97,"Delaware: percent of the area in moderate drought or worse, map of 2019-10-22",DE 2019
+usdm_drought_state_weekly,usdm:DE,d1,2020-10-20T00:00:00Z,0.0,"Delaware: percent of the area in moderate drought or worse, map of 2020-10-20",DE 2020
+usdm_drought_state_weekly,usdm:DE,d1,2021-10-19T00:00:00Z,0.0,"Delaware: percent of the area in moderate drought or worse, map of 2021-10-19",DE 2021
+usdm_drought_state_weekly,usdm:DE,d1,2022-10-18T00:00:00Z,0.0,"Delaware: percent of the area in moderate drought or worse, map of 2022-10-18",DE 2022
+usdm_drought_state_weekly,usdm:DE,d1,2023-10-17T00:00:00Z,0.0,"Delaware: percent of the area in moderate drought or worse, map of 2023-10-17",DE 2023
+usdm_drought_state_weekly,usdm:DE,d1,2024-10-22T00:00:00Z,100.0,"Delaware: percent of the area in moderate drought or worse, map of 2024-10-22",DE 2024
+usdm_drought_state_weekly,usdm:DE,d1,2025-10-21T00:00:00Z,6.12,"Delaware: percent of the area in moderate drought or worse, map of 2025-10-21",DE 2025
+usdm_drought_state_weekly,usdm:DE,d1,2026-10-20T00:00:00Z,10.82,"Delaware: percent of the area in moderate drought or worse, map of 2026-10-20",DE 2026
+usdm_drought_state_weekly,usdm:FL,d1,2015-10-20T00:00:00Z,5.44,"Florida: percent of the area in moderate drought or worse, map of 2015-10-20",FL 2015
+usdm_drought_state_weekly,usdm:FL,d1,2016-10-18T00:00:00Z,11.88,"Florida: percent of the area in moderate drought or worse, map of 2016-10-18",FL 2016
+usdm_drought_state_weekly,usdm:FL,d1,2017-10-17T00:00:00Z,0.0,"Florida: percent of the area in moderate drought or worse, map of 2017-10-17",FL 2017
+usdm_drought_state_weekly,usdm:FL,d1,2018-10-23T00:00:00Z,0.0,"Florida: percent of the area in moderate drought or worse, map of 2018-10-23",FL 2018
+usdm_drought_state_weekly,usdm:FL,d1,2019-10-22T00:00:00Z,27.33,"Florida: percent of the area in moderate drought or worse, map of 2019-10-22",FL 2019
+usdm_drought_state_weekly,usdm:FL,d1,2020-10-20T00:00:00Z,0.0,"Florida: percent of the area in moderate drought or worse, map of 2020-10-20",FL 2020
+usdm_drought_state_weekly,usdm:FL,d1,2021-10-19T00:00:00Z,0.0,"Florida: percent of the area in moderate drought or worse, map of 2021-10-19",FL 2021
+usdm_drought_state_weekly,usdm:FL,d1,2022-10-18T00:00:00Z,18.19,"Florida: percent of the area in moderate drought or worse, map of 2022-10-18",FL 2022
+usdm_drought_state_weekly,usdm:FL,d1,2023-10-17T00:00:00Z,15.35,"Florida: percent of the area in moderate drought or worse, map of 2023-10-17",FL 2023
+usdm_drought_state_weekly,usdm:FL,d1,2024-10-22T00:00:00Z,0.03,"Florida: percent of the area in moderate drought or worse, map of 2024-10-22",FL 2024
+usdm_drought_state_weekly,usdm:FL,d1,2025-10-21T00:00:00Z,35.6,"Florida: percent of the area in moderate drought or worse, map of 2025-10-21",FL 2025
+usdm_drought_state_weekly,usdm:FL,d1,2026-10-20T00:00:00Z,23.86,"Florida: percent of the area in moderate drought or worse, map of 2026-10-20",FL 2026
+usdm_drought_state_weekly,usdm:GA,d1,2015-10-20T00:00:00Z,13.83,"Georgia: percent of the area in moderate drought or worse, map of 2015-10-20",GA 2015
+usdm_drought_state_weekly,usdm:GA,d1,2016-10-18T00:00:00Z,57.89,"Georgia: percent of the area in moderate drought or worse, map of 2016-10-18",GA 2016
+usdm_drought_state_weekly,usdm:GA,d1,2017-10-17T00:00:00Z,0.0,"Georgia: percent of the area in moderate drought or worse, map of 2017-10-17",GA 2017
+usdm_drought_state_weekly,usdm:GA,d1,2018-10-23T00:00:00Z,3.58,"Georgia: percent of the area in moderate drought or worse, map of 2018-10-23",GA 2018
+usdm_drought_state_weekly,usdm:GA,d1,2019-10-22T00:00:00Z,88.56,"Georgia: percent of the area in moderate drought or worse, map of 2019-10-22",GA 2019
+usdm_drought_state_weekly,usdm:GA,d1,2020-10-20T00:00:00Z,0.0,"Georgia: percent of the area in moderate drought or worse, map of 2020-10-20",GA 2020
+usdm_drought_state_weekly,usdm:GA,d1,2021-10-19T00:00:00Z,0.0,"Georgia: percent of the area in moderate drought or worse, map of 2021-10-19",GA 2021
+usdm_drought_state_weekly,usdm:GA,d1,2022-10-18T00:00:00Z,22.79,"Georgia: percent of the area in moderate drought or worse, map of 2022-10-18",GA 2022
+usdm_drought_state_weekly,usdm:GA,d1,2023-10-17T00:00:00Z,18.98,"Georgia: percent of the area in moderate drought or worse, map of 2023-10-17",GA 2023
+usdm_drought_state_weekly,usdm:GA,d1,2024-10-22T00:00:00Z,0.31,"Georgia: percent of the area in moderate drought or worse, map of 2024-10-22",GA 2024
+usdm_drought_state_weekly,usdm:GA,d1,2025-10-21T00:00:00Z,85.11,"Georgia: percent of the area in moderate drought or worse, map of 2025-10-21",GA 2025
+usdm_drought_state_weekly,usdm:GA,d1,2026-10-20T00:00:00Z,21.14,"Georgia: percent of the area in moderate drought or worse, map of 2026-10-20",GA 2026
+usdm_drought_state_weekly,usdm:IA,d1,2015-10-20T00:00:00Z,3.6,"Iowa: percent of the area in moderate drought or worse, map of 2015-10-20",IA 2015
+usdm_drought_state_weekly,usdm:IA,d1,2016-10-18T00:00:00Z,0.0,"Iowa: percent of the area in moderate drought or worse, map of 2016-10-18",IA 2016
+usdm_drought_state_weekly,usdm:IA,d1,2017-10-17T00:00:00Z,8.69,"Iowa: percent of the area in moderate drought or worse, map of 2017-10-17",IA 2017
+usdm_drought_state_weekly,usdm:IA,d1,2018-10-23T00:00:00Z,0.0,"Iowa: percent of the area in moderate drought or worse, map of 2018-10-23",IA 2018
+usdm_drought_state_weekly,usdm:IA,d1,2019-10-22T00:00:00Z,0.0,"Iowa: percent of the area in moderate drought or worse, map of 2019-10-22",IA 2019
+usdm_drought_state_weekly,usdm:IA,d1,2020-10-20T00:00:00Z,47.35,"Iowa: percent of the area in moderate drought or worse, map of 2020-10-20",IA 2020
+usdm_drought_state_weekly,usdm:IA,d1,2021-10-19T00:00:00Z,45.06,"Iowa: percent of the area in moderate drought or worse, map of 2021-10-19",IA 2021
+usdm_drought_state_weekly,usdm:IA,d1,2022-10-18T00:00:00Z,84.15,"Iowa: percent of the area in moderate drought or worse, map of 2022-10-18",IA 2022
+usdm_drought_state_weekly,usdm:IA,d1,2023-10-17T00:00:00Z,93.57,"Iowa: percent of the area in moderate drought or worse, map of 2023-10-17",IA 2023
+usdm_drought_state_weekly,usdm:IA,d1,2024-10-22T00:00:00Z,83.31,"Iowa: percent of the area in moderate drought or worse, map of 2024-10-22",IA 2024
+usdm_drought_state_weekly,usdm:IA,d1,2025-10-21T00:00:00Z,4.61,"Iowa: percent of the area in moderate drought or worse, map of 2025-10-21",IA 2025
+usdm_drought_state_weekly,usdm:IA,d1,2026-10-20T00:00:00Z,0.0,"Iowa: percent of the area in moderate drought or worse, map of 2026-10-20",IA 2026
+usdm_drought_state_weekly,usdm:ID,d1,2015-10-20T00:00:00Z,82.14,"Idaho: percent of the area in moderate drought or worse, map of 2015-10-20",ID 2015
+usdm_drought_state_weekly,usdm:ID,d1,2016-10-18T00:00:00Z,1.04,"Idaho: percent of the area in moderate drought or worse, map of 2016-10-18",ID 2016
+usdm_drought_state_weekly,usdm:ID,d1,2017-10-17T00:00:00Z,13.02,"Idaho: percent of the area in moderate drought or worse, map of 2017-10-17",ID 2017
+usdm_drought_state_weekly,usdm:ID,d1,2018-10-23T00:00:00Z,36.25,"Idaho: percent of the area in moderate drought or worse, map of 2018-10-23",ID 2018
+usdm_drought_state_weekly,usdm:ID,d1,2019-10-22T00:00:00Z,0.0,"Idaho: percent of the area in moderate drought or worse, map of 2019-10-22",ID 2019
+usdm_drought_state_weekly,usdm:ID,d1,2020-10-20T00:00:00Z,18.39,"Idaho: percent of the area in moderate drought or worse, map of 2020-10-20",ID 2020
+usdm_drought_state_weekly,usdm:ID,d1,2021-10-19T00:00:00Z,100.0,"Idaho: percent of the area in moderate drought or worse, map of 2021-10-19",ID 2021
+usdm_drought_state_weekly,usdm:ID,d1,2022-10-18T00:00:00Z,90.92,"Idaho: percent of the area in moderate drought or worse, map of 2022-10-18",ID 2022
+usdm_drought_state_weekly,usdm:ID,d1,2023-10-17T00:00:00Z,20.05,"Idaho: percent of the area in moderate drought or worse, map of 2023-10-17",ID 2023
+usdm_drought_state_weekly,usdm:ID,d1,2024-10-22T00:00:00Z,65.6,"Idaho: percent of the area in moderate drought or worse, map of 2024-10-22",ID 2024
+usdm_drought_state_weekly,usdm:ID,d1,2025-10-21T00:00:00Z,83.86,"Idaho: percent of the area in moderate drought or worse, map of 2025-10-21",ID 2025
+usdm_drought_state_weekly,usdm:ID,d1,2026-10-20T00:00:00Z,65.78,"Idaho: percent of the area in moderate drought or worse, map of 2026-10-20",ID 2026
+usdm_drought_state_weekly,usdm:IL,d1,2015-10-20T00:00:00Z,18.61,"Illinois: percent of the area in moderate drought or worse, map of 2015-10-20",IL 2015
+usdm_drought_state_weekly,usdm:IL,d1,2016-10-18T00:00:00Z,0.0,"Illinois: percent of the area in moderate drought or worse, map of 2016-10-18",IL 2016
+usdm_drought_state_weekly,usdm:IL,d1,2017-10-17T00:00:00Z,5.13,"Illinois: percent of the area in moderate drought or worse, map of 2017-10-17",IL 2017
+usdm_drought_state_weekly,usdm:IL,d1,2018-10-23T00:00:00Z,0.0,"Illinois: percent of the area in moderate drought or worse, map of 2018-10-23",IL 2018
+usdm_drought_state_weekly,usdm:IL,d1,2019-10-22T00:00:00Z,0.64,"Illinois: percent of the area in moderate drought or worse, map of 2019-10-22",IL 2019
+usdm_drought_state_weekly,usdm:IL,d1,2020-10-20T00:00:00Z,18.88,"Illinois: percent of the area in moderate drought or worse, map of 2020-10-20",IL 2020
+usdm_drought_state_weekly,usdm:IL,d1,2021-10-19T00:00:00Z,10.34,"Illinois: percent of the area in moderate drought or worse, map of 2021-10-19",IL 2021
+usdm_drought_state_weekly,usdm:IL,d1,2022-10-18T00:00:00Z,23.84,"Illinois: percent of the area in moderate drought or worse, map of 2022-10-18",IL 2022
+usdm_drought_state_weekly,usdm:IL,d1,2023-10-17T00:00:00Z,12.99,"Illinois: percent of the area in moderate drought or worse, map of 2023-10-17",IL 2023
+usdm_drought_state_weekly,usdm:IL,d1,2024-10-22T00:00:00Z,67.28,"Illinois: percent of the area in moderate drought or worse, map of 2024-10-22",IL 2024
+usdm_drought_state_weekly,usdm:IL,d1,2025-10-21T00:00:00Z,87.71,"Illinois: percent of the area in moderate drought or worse, map of 2025-10-21",IL 2025
+usdm_drought_state_weekly,usdm:IL,d1,2026-10-20T00:00:00Z,23.88,"Illinois: percent of the area in moderate drought or worse, map of 2026-10-20",IL 2026
+usdm_drought_state_weekly,usdm:IN,d1,2015-10-20T00:00:00Z,23.98,"Indiana: percent of the area in moderate drought or worse, map of 2015-10-20",IN 2015
+usdm_drought_state_weekly,usdm:IN,d1,2016-10-18T00:00:00Z,0.0,"Indiana: percent of the area in moderate drought or worse, map of 2016-10-18",IN 2016
+usdm_drought_state_weekly,usdm:IN,d1,2017-10-17T00:00:00Z,8.43,"Indiana: percent of the area in moderate drought or worse, map of 2017-10-17",IN 2017
+usdm_drought_state_weekly,usdm:IN,d1,2018-10-23T00:00:00Z,0.0,"Indiana: percent of the area in moderate drought or worse, map of 2018-10-23",IN 2018
+usdm_drought_state_weekly,usdm:IN,d1,2019-10-22T00:00:00Z,28.82,"Indiana: percent of the area in moderate drought or worse, map of 2019-10-22",IN 2019
+usdm_drought_state_weekly,usdm:IN,d1,2020-10-20T00:00:00Z,43.44,"Indiana: percent of the area in moderate drought or worse, map of 2020-10-20",IN 2020
+usdm_drought_state_weekly,usdm:IN,d1,2021-10-19T00:00:00Z,0.0,"Indiana: percent of the area in moderate drought or worse, map of 2021-10-19",IN 2021
+usdm_drought_state_weekly,usdm:IN,d1,2022-10-18T00:00:00Z,29.67,"Indiana: percent of the area in moderate drought or worse, map of 2022-10-18",IN 2022
+usdm_drought_state_weekly,usdm:IN,d1,2023-10-17T00:00:00Z,63.25,"Indiana: percent of the area in moderate drought or worse, map of 2023-10-17",IN 2023
+usdm_drought_state_weekly,usdm:IN,d1,2024-10-22T00:00:00Z,51.57,"Indiana: percent of the area in moderate drought or worse, map of 2024-10-22",IN 2024
+usdm_drought_state_weekly,usdm:IN,d1,2025-10-21T00:00:00Z,41.73,"Indiana: percent of the area in moderate drought or worse, map of 2025-10-21",IN 2025
+usdm_drought_state_weekly,usdm:IN,d1,2026-10-20T00:00:00Z,0.0,"Indiana: percent of the area in moderate drought or worse, map of 2026-10-20",IN 2026
+usdm_drought_state_weekly,usdm:KS,d1,2015-10-20T00:00:00Z,9.57,"Kansas: percent of the area in moderate drought or worse, map of 2015-10-20",KS 2015
+usdm_drought_state_weekly,usdm:KS,d1,2016-10-18T00:00:00Z,3.07,"Kansas: percent of the area in moderate drought or worse, map of 2016-10-18",KS 2016
+usdm_drought_state_weekly,usdm:KS,d1,2017-10-17T00:00:00Z,0.64,"Kansas: percent of the area in moderate drought or worse, map of 2017-10-17",KS 2017
+usdm_drought_state_weekly,usdm:KS,d1,2018-10-23T00:00:00Z,1.0,"Kansas: percent of the area in moderate drought or worse, map of 2018-10-23",KS 2018
+usdm_drought_state_weekly,usdm:KS,d1,2019-10-22T00:00:00Z,8.96,"Kansas: percent of the area in moderate drought or worse, map of 2019-10-22",KS 2019
+usdm_drought_state_weekly,usdm:KS,d1,2020-10-20T00:00:00Z,44.84,"Kansas: percent of the area in moderate drought or worse, map of 2020-10-20",KS 2020
+usdm_drought_state_weekly,usdm:KS,d1,2021-10-19T00:00:00Z,14.98,"Kansas: percent of the area in moderate drought or worse, map of 2021-10-19",KS 2021
+usdm_drought_state_weekly,usdm:KS,d1,2022-10-18T00:00:00Z,89.44,"Kansas: percent of the area in moderate drought or worse, map of 2022-10-18",KS 2022
+usdm_drought_state_weekly,usdm:KS,d1,2023-10-17T00:00:00Z,67.96,"Kansas: percent of the area in moderate drought or worse, map of 2023-10-17",KS 2023
+usdm_drought_state_weekly,usdm:KS,d1,2024-10-22T00:00:00Z,75.62,"Kansas: percent of the area in moderate drought or worse, map of 2024-10-22",KS 2024
+usdm_drought_state_weekly,usdm:KS,d1,2025-10-21T00:00:00Z,9.21,"Kansas: percent of the area in moderate drought or worse, map of 2025-10-21",KS 2025
+usdm_drought_state_weekly,usdm:KS,d1,2026-10-20T00:00:00Z,22.99,"Kansas: percent of the area in moderate drought or worse, map of 2026-10-20",KS 2026
+usdm_drought_state_weekly,usdm:KY,d1,2015-10-20T00:00:00Z,14.38,"Kentucky: percent of the area in moderate drought or worse, map of 2015-10-20",KY 2015
+usdm_drought_state_weekly,usdm:KY,d1,2016-10-18T00:00:00Z,21.53,"Kentucky: percent of the area in moderate drought or worse, map of 2016-10-18",KY 2016
+usdm_drought_state_weekly,usdm:KY,d1,2017-10-17T00:00:00Z,0.0,"Kentucky: percent of the area in moderate drought or worse, map of 2017-10-17",KY 2017
+usdm_drought_state_weekly,usdm:KY,d1,2018-10-23T00:00:00Z,0.0,"Kentucky: percent of the area in moderate drought or worse, map of 2018-10-23",KY 2018
+usdm_drought_state_weekly,usdm:KY,d1,2019-10-22T00:00:00Z,26.97,"Kentucky: percent of the area in moderate drought or worse, map of 2019-10-22",KY 2019
+usdm_drought_state_weekly,usdm:KY,d1,2020-10-20T00:00:00Z,0.0,"Kentucky: percent of the area in moderate drought or worse, map of 2020-10-20",KY 2020
+usdm_drought_state_weekly,usdm:KY,d1,2021-10-19T00:00:00Z,0.0,"Kentucky: percent of the area in moderate drought or worse, map of 2021-10-19",KY 2021
+usdm_drought_state_weekly,usdm:KY,d1,2022-10-18T00:00:00Z,69.88,"Kentucky: percent of the area in moderate drought or worse, map of 2022-10-18",KY 2022
+usdm_drought_state_weekly,usdm:KY,d1,2023-10-17T00:00:00Z,34.89,"Kentucky: percent of the area in moderate drought or worse, map of 2023-10-17",KY 2023
+usdm_drought_state_weekly,usdm:KY,d1,2024-10-22T00:00:00Z,0.0,"Kentucky: percent of the area in moderate drought or worse, map of 2024-10-22",KY 2024
+usdm_drought_state_weekly,usdm:KY,d1,2025-10-21T00:00:00Z,2.76,"Kentucky: percent of the area in moderate drought or worse, map of 2025-10-21",KY 2025
+usdm_drought_state_weekly,usdm:KY,d1,2026-10-20T00:00:00Z,13.62,"Kentucky: percent of the area in moderate drought or worse, map of 2026-10-20",KY 2026
+usdm_drought_state_weekly,usdm:LA,d1,2015-10-20T00:00:00Z,86.43,"Louisiana: percent of the area in moderate drought or worse, map of 2015-10-20",LA 2015
+usdm_drought_state_weekly,usdm:LA,d1,2016-10-18T00:00:00Z,38.08,"Louisiana: percent of the area in moderate drought or worse, map of 2016-10-18",LA 2016
+usdm_drought_state_weekly,usdm:LA,d1,2017-10-17T00:00:00Z,5.38,"Louisiana: percent of the area in moderate drought or worse, map of 2017-10-17",LA 2017
+usdm_drought_state_weekly,usdm:LA,d1,2018-10-23T00:00:00Z,0.0,"Louisiana: percent of the area in moderate drought or worse, map of 2018-10-23",LA 2018
+usdm_drought_state_weekly,usdm:LA,d1,2019-10-22T00:00:00Z,17.9,"Louisiana: percent of the area in moderate drought or worse, map of 2019-10-22",LA 2019
+usdm_drought_state_weekly,usdm:LA,d1,2020-10-20T00:00:00Z,0.0,"Louisiana: percent of the area in moderate drought or worse, map of 2020-10-20",LA 2020
+usdm_drought_state_weekly,usdm:LA,d1,2021-10-19T00:00:00Z,0.34,"Louisiana: percent of the area in moderate drought or worse, map of 2021-10-19",LA 2021
+usdm_drought_state_weekly,usdm:LA,d1,2022-10-18T00:00:00Z,73.48,"Louisiana: percent of the area in moderate drought or worse, map of 2022-10-18",LA 2022
+usdm_drought_state_weekly,usdm:LA,d1,2023-10-17T00:00:00Z,99.78,"Louisiana: percent of the area in moderate drought or worse, map of 2023-10-17",LA 2023
+usdm_drought_state_weekly,usdm:LA,d1,2024-10-22T00:00:00Z,44.26,"Louisiana: percent of the area in moderate drought or worse, map of 2024-10-22",LA 2024
+usdm_drought_state_weekly,usdm:LA,d1,2025-10-21T00:00:00Z,30.81,"Louisiana: percent of the area in moderate drought or worse, map of 2025-10-21",LA 2025
+usdm_drought_state_weekly,usdm:LA,d1,2026-10-20T00:00:00Z,88.63,"Louisiana: percent of the area in moderate drought or worse, map of 2026-10-20",LA 2026
+usdm_drought_state_weekly,usdm:MA,d1,2015-10-20T00:00:00Z,13.95,"Massachusetts: percent of the area in moderate drought or worse, map of 2015-10-20",MA 2015
+usdm_drought_state_weekly,usdm:MA,d1,2016-10-18T00:00:00Z,98.22,"Massachusetts: percent of the area in moderate drought or worse, map of 2016-10-18",MA 2016
+usdm_drought_state_weekly,usdm:MA,d1,2017-10-17T00:00:00Z,32.09,"Massachusetts: percent of the area in moderate drought or worse, map of 2017-10-17",MA 2017
+usdm_drought_state_weekly,usdm:MA,d1,2018-10-23T00:00:00Z,0.0,"Massachusetts: percent of the area in moderate drought or worse, map of 2018-10-23",MA 2018
+usdm_drought_state_weekly,usdm:MA,d1,2019-10-22T00:00:00Z,0.0,"Massachusetts: percent of the area in moderate drought or worse, map of 2019-10-22",MA 2019
+usdm_drought_state_weekly,usdm:MA,d1,2020-10-20T00:00:00Z,90.12,"Massachusetts: percent of the area in moderate drought or worse, map of 2020-10-20",MA 2020
+usdm_drought_state_weekly,usdm:MA,d1,2021-10-19T00:00:00Z,0.0,"Massachusetts: percent of the area in moderate drought or worse, map of 2021-10-19",MA 2021
+usdm_drought_state_weekly,usdm:MA,d1,2022-10-18T00:00:00Z,41.32,"Massachusetts: percent of the area in moderate drought or worse, map of 2022-10-18",MA 2022
+usdm_drought_state_weekly,usdm:MA,d1,2023-10-17T00:00:00Z,0.0,"Massachusetts: percent of the area in moderate drought or worse, map of 2023-10-17",MA 2023
+usdm_drought_state_weekly,usdm:MA,d1,2024-10-22T00:00:00Z,35.24,"Massachusetts: percent of the area in moderate drought or worse, map of 2024-10-22",MA 2024
+usdm_drought_state_weekly,usdm:MA,d1,2025-10-21T00:00:00Z,42.81,"Massachusetts: percent of the area in moderate drought or worse, map of 2025-10-21",MA 2025
+usdm_drought_state_weekly,usdm:MA,d1,2026-10-20T00:00:00Z,3.9,"Massachusetts: percent of the area in moderate drought or worse, map of 2026-10-20",MA 2026
+usdm_drought_state_weekly,usdm:MD,d1,2015-10-20T00:00:00Z,0.0,"Maryland: percent of the area in moderate drought or worse, map of 2015-10-20",MD 2015
+usdm_drought_state_weekly,usdm:MD,d1,2016-10-18T00:00:00Z,0.0,"Maryland: percent of the area in moderate drought or worse, map of 2016-10-18",MD 2016
+usdm_drought_state_weekly,usdm:MD,d1,2017-10-17T00:00:00Z,0.0,"Maryland: percent of the area in moderate drought or worse, map of 2017-10-17",MD 2017
+usdm_drought_state_weekly,usdm:MD,d1,2018-10-23T00:00:00Z,0.0,"Maryland: percent of the area in moderate drought or worse, map of 2018-10-23",MD 2018
+usdm_drought_state_weekly,usdm:MD,d1,2019-10-22T00:00:00Z,69.23,"Maryland: percent of the area in moderate drought or worse, map of 2019-10-22",MD 2019
+usdm_drought_state_weekly,usdm:MD,d1,2020-10-20T00:00:00Z,0.0,"Maryland: percent of the area in moderate drought or worse, map of 2020-10-20",MD 2020
+usdm_drought_state_weekly,usdm:MD,d1,2021-10-19T00:00:00Z,0.0,"Maryland: percent of the area in moderate drought or worse, map of 2021-10-19",MD 2021
+usdm_drought_state_weekly,usdm:MD,d1,2022-10-18T00:00:00Z,0.0,"Maryland: percent of the area in moderate drought or worse, map of 2022-10-18",MD 2022
+usdm_drought_state_weekly,usdm:MD,d1,2023-10-17T00:00:00Z,3.31,"Maryland: percent of the area in moderate drought or worse, map of 2023-10-17",MD 2023
+usdm_drought_state_weekly,usdm:MD,d1,2024-10-22T00:00:00Z,36.39,"Maryland: percent of the area in moderate drought or worse, map of 2024-10-22",MD 2024
+usdm_drought_state_weekly,usdm:MD,d1,2025-10-21T00:00:00Z,17.25,"Maryland: percent of the area in moderate drought or worse, map of 2025-10-21",MD 2025
+usdm_drought_state_weekly,usdm:MD,d1,2026-10-20T00:00:00Z,17.06,"Maryland: percent of the area in moderate drought or worse, map of 2026-10-20",MD 2026
+usdm_drought_state_weekly,usdm:ME,d1,2015-10-20T00:00:00Z,3.45,"Maine: percent of the area in moderate drought or worse, map of 2015-10-20",ME 2015
+usdm_drought_state_weekly,usdm:ME,d1,2016-10-18T00:00:00Z,69.99,"Maine: percent of the area in moderate drought or worse, map of 2016-10-18",ME 2016
+usdm_drought_state_weekly,usdm:ME,d1,2017-10-17T00:00:00Z,29.5,"Maine: percent of the area in moderate drought or worse, map of 2017-10-17",ME 2017
+usdm_drought_state_weekly,usdm:ME,d1,2018-10-23T00:00:00Z,0.0,"Maine: percent of the area in moderate drought or worse, map of 2018-10-23",ME 2018
+usdm_drought_state_weekly,usdm:ME,d1,2019-10-22T00:00:00Z,0.0,"Maine: percent of the area in moderate drought or worse, map of 2019-10-22",ME 2019
+usdm_drought_state_weekly,usdm:ME,d1,2020-10-20T00:00:00Z,100.0,"Maine: percent of the area in moderate drought or worse, map of 2020-10-20",ME 2020
+usdm_drought_state_weekly,usdm:ME,d1,2021-10-19T00:00:00Z,15.5,"Maine: percent of the area in moderate drought or worse, map of 2021-10-19",ME 2021
+usdm_drought_state_weekly,usdm:ME,d1,2022-10-18T00:00:00Z,0.0,"Maine: percent of the area in moderate drought or worse, map of 2022-10-18",ME 2022
+usdm_drought_state_weekly,usdm:ME,d1,2023-10-17T00:00:00Z,0.0,"Maine: percent of the area in moderate drought or worse, map of 2023-10-17",ME 2023
+usdm_drought_state_weekly,usdm:ME,d1,2024-10-22T00:00:00Z,33.5,"Maine: percent of the area in moderate drought or worse, map of 2024-10-22",ME 2024
+usdm_drought_state_weekly,usdm:ME,d1,2025-10-21T00:00:00Z,100.0,"Maine: percent of the area in moderate drought or worse, map of 2025-10-21",ME 2025
+usdm_drought_state_weekly,usdm:ME,d1,2026-10-20T00:00:00Z,100.0,"Maine: percent of the area in moderate drought or worse, map of 2026-10-20",ME 2026
+usdm_drought_state_weekly,usdm:MI,d1,2015-10-20T00:00:00Z,7.31,"Michigan: percent of the area in moderate drought or worse, map of 2015-10-20",MI 2015
+usdm_drought_state_weekly,usdm:MI,d1,2016-10-18T00:00:00Z,0.0,"Michigan: percent of the area in moderate drought or worse, map of 2016-10-18",MI 2016
+usdm_drought_state_weekly,usdm:MI,d1,2017-10-17T00:00:00Z,2.16,"Michigan: percent of the area in moderate drought or worse, map of 2017-10-17",MI 2017
+usdm_drought_state_weekly,usdm:MI,d1,2018-10-23T00:00:00Z,0.0,"Michigan: percent of the area in moderate drought or worse, map of 2018-10-23",MI 2018
+usdm_drought_state_weekly,usdm:MI,d1,2019-10-22T00:00:00Z,0.0,"Michigan: percent of the area in moderate drought or worse, map of 2019-10-22",MI 2019
+usdm_drought_state_weekly,usdm:MI,d1,2020-10-20T00:00:00Z,1.55,"Michigan: percent of the area in moderate drought or worse, map of 2020-10-20",MI 2020
+usdm_drought_state_weekly,usdm:MI,d1,2021-10-19T00:00:00Z,3.15,"Michigan: percent of the area in moderate drought or worse, map of 2021-10-19",MI 2021
+usdm_drought_state_weekly,usdm:MI,d1,2022-10-18T00:00:00Z,7.7,"Michigan: percent of the area in moderate drought or worse, map of 2022-10-18",MI 2022
+usdm_drought_state_weekly,usdm:MI,d1,2023-10-17T00:00:00Z,6.72,"Michigan: percent of the area in moderate drought or worse, map of 2023-10-17",MI 2023
+usdm_drought_state_weekly,usdm:MI,d1,2024-10-22T00:00:00Z,63.95,"Michigan: percent of the area in moderate drought or worse, map of 2024-10-22",MI 2024
+usdm_drought_state_weekly,usdm:MI,d1,2025-10-21T00:00:00Z,39.99,"Michigan: percent of the area in moderate drought or worse, map of 2025-10-21",MI 2025
+usdm_drought_state_weekly,usdm:MI,d1,2026-10-20T00:00:00Z,27.41,"Michigan: percent of the area in moderate drought or worse, map of 2026-10-20",MI 2026
+usdm_drought_state_weekly,usdm:MN,d1,2015-10-20T00:00:00Z,6.85,"Minnesota: percent of the area in moderate drought or worse, map of 2015-10-20",MN 2015
+usdm_drought_state_weekly,usdm:MN,d1,2016-10-18T00:00:00Z,0.0,"Minnesota: percent of the area in moderate drought or worse, map of 2016-10-18",MN 2016
+usdm_drought_state_weekly,usdm:MN,d1,2017-10-17T00:00:00Z,1.37,"Minnesota: percent of the area in moderate drought or worse, map of 2017-10-17",MN 2017
+usdm_drought_state_weekly,usdm:MN,d1,2018-10-23T00:00:00Z,0.09,"Minnesota: percent of the area in moderate drought or worse, map of 2018-10-23",MN 2018
+usdm_drought_state_weekly,usdm:MN,d1,2019-10-22T00:00:00Z,0.0,"Minnesota: percent of the area in moderate drought or worse, map of 2019-10-22",MN 2019
+usdm_drought_state_weekly,usdm:MN,d1,2020-10-20T00:00:00Z,11.46,"Minnesota: percent of the area in moderate drought or worse, map of 2020-10-20",MN 2020
+usdm_drought_state_weekly,usdm:MN,d1,2021-10-19T00:00:00Z,62.04,"Minnesota: percent of the area in moderate drought or worse, map of 2021-10-19",MN 2021
+usdm_drought_state_weekly,usdm:MN,d1,2022-10-18T00:00:00Z,44.79,"Minnesota: percent of the area in moderate drought or worse, map of 2022-10-18",MN 2022
+usdm_drought_state_weekly,usdm:MN,d1,2023-10-17T00:00:00Z,58.46,"Minnesota: percent of the area in moderate drought or worse, map of 2023-10-17",MN 2023
+usdm_drought_state_weekly,usdm:MN,d1,2024-10-22T00:00:00Z,86.39,"Minnesota: percent of the area in moderate drought or worse, map of 2024-10-22",MN 2024
+usdm_drought_state_weekly,usdm:MN,d1,2025-10-21T00:00:00Z,22.32,"Minnesota: percent of the area in moderate drought or worse, map of 2025-10-21",MN 2025
+usdm_drought_state_weekly,usdm:MN,d1,2026-10-20T00:00:00Z,62.59,"Minnesota: percent of the area in moderate drought or worse, map of 2026-10-20",MN 2026
+usdm_drought_state_weekly,usdm:MO,d1,2015-10-20T00:00:00Z,24.39,"Missouri: percent of the area in moderate drought or worse, map of 2015-10-20",MO 2015
+usdm_drought_state_weekly,usdm:MO,d1,2016-10-18T00:00:00Z,0.0,"Missouri: percent of the area in moderate drought or worse, map of 2016-10-18",MO 2016
+usdm_drought_state_weekly,usdm:MO,d1,2017-10-17T00:00:00Z,25.36,"Missouri: percent of the area in moderate drought or worse, map of 2017-10-17",MO 2017
+usdm_drought_state_weekly,usdm:MO,d1,2018-10-23T00:00:00Z,1.17,"Missouri: percent of the area in moderate drought or worse, map of 2018-10-23",MO 2018
+usdm_drought_state_weekly,usdm:MO,d1,2019-10-22T00:00:00Z,0.0,"Missouri: percent of the area in moderate drought or worse, map of 2019-10-22",MO 2019
+usdm_drought_state_weekly,usdm:MO,d1,2020-10-20T00:00:00Z,16.54,"Missouri: percent of the area in moderate drought or worse, map of 2020-10-20",MO 2020
+usdm_drought_state_weekly,usdm:MO,d1,2021-10-19T00:00:00Z,0.78,"Missouri: percent of the area in moderate drought or worse, map of 2021-10-19",MO 2021
+usdm_drought_state_weekly,usdm:MO,d1,2022-10-18T00:00:00Z,82.4,"Missouri: percent of the area in moderate drought or worse, map of 2022-10-18",MO 2022
+usdm_drought_state_weekly,usdm:MO,d1,2023-10-17T00:00:00Z,62.77,"Missouri: percent of the area in moderate drought or worse, map of 2023-10-17",MO 2023
+usdm_drought_state_weekly,usdm:MO,d1,2024-10-22T00:00:00Z,65.18,"Missouri: percent of the area in moderate drought or worse, map of 2024-10-22",MO 2024
+usdm_drought_state_weekly,usdm:MO,d1,2025-10-21T00:00:00Z,73.18,"Missouri: percent of the area in moderate drought or worse, map of 2025-10-21",MO 2025
+usdm_drought_state_weekly,usdm:MO,d1,2026-10-20T00:00:00Z,45.01,"Missouri: percent of the area in moderate drought or worse, map of 2026-10-20",MO 2026
+usdm_drought_state_weekly,usdm:MS,d1,2015-10-20T00:00:00Z,75.41,"Mississippi: percent of the area in moderate drought or worse, map of 2015-10-20",MS 2015
+usdm_drought_state_weekly,usdm:MS,d1,2016-10-18T00:00:00Z,88.74,"Mississippi: percent of the area in moderate drought or worse, map of 2016-10-18",MS 2016
+usdm_drought_state_weekly,usdm:MS,d1,2017-10-17T00:00:00Z,8.49,"Mississippi: percent of the area in moderate drought or worse, map of 2017-10-17",MS 2017
+usdm_drought_state_weekly,usdm:MS,d1,2018-10-23T00:00:00Z,2.49,"Mississippi: percent of the area in moderate drought or worse, map of 2018-10-23",MS 2018
+usdm_drought_state_weekly,usdm:MS,d1,2019-10-22T00:00:00Z,2.5,"Mississippi: percent of the area in moderate drought or worse, map of 2019-10-22",MS 2019
+usdm_drought_state_weekly,usdm:MS,d1,2020-10-20T00:00:00Z,0.0,"Mississippi: percent of the area in moderate drought or worse, map of 2020-10-20",MS 2020
+usdm_drought_state_weekly,usdm:MS,d1,2021-10-19T00:00:00Z,0.0,"Mississippi: percent of the area in moderate drought or worse, map of 2021-10-19",MS 2021
+usdm_drought_state_weekly,usdm:MS,d1,2022-10-18T00:00:00Z,32.78,"Mississippi: percent of the area in moderate drought or worse, map of 2022-10-18",MS 2022
+usdm_drought_state_weekly,usdm:MS,d1,2023-10-17T00:00:00Z,99.98,"Mississippi: percent of the area in moderate drought or worse, map of 2023-10-17",MS 2023
+usdm_drought_state_weekly,usdm:MS,d1,2024-10-22T00:00:00Z,35.84,"Mississippi: percent of the area in moderate drought or worse, map of 2024-10-22",MS 2024
+usdm_drought_state_weekly,usdm:MS,d1,2025-10-21T00:00:00Z,33.67,"Mississippi: percent of the area in moderate drought or worse, map of 2025-10-21",MS 2025
+usdm_drought_state_weekly,usdm:MS,d1,2026-10-20T00:00:00Z,84.59,"Mississippi: percent of the area in moderate drought or worse, map of 2026-10-20",MS 2026
+usdm_drought_state_weekly,usdm:MT,d1,2015-10-20T00:00:00Z,34.77,"Montana: percent of the area in moderate drought or worse, map of 2015-10-20",MT 2015
+usdm_drought_state_weekly,usdm:MT,d1,2016-10-18T00:00:00Z,6.32,"Montana: percent of the area in moderate drought or worse, map of 2016-10-18",MT 2016
+usdm_drought_state_weekly,usdm:MT,d1,2017-10-17T00:00:00Z,76.49,"Montana: percent of the area in moderate drought or worse, map of 2017-10-17",MT 2017
+usdm_drought_state_weekly,usdm:MT,d1,2018-10-23T00:00:00Z,8.06,"Montana: percent of the area in moderate drought or worse, map of 2018-10-23",MT 2018
+usdm_drought_state_weekly,usdm:MT,d1,2019-10-22T00:00:00Z,0.0,"Montana: percent of the area in moderate drought or worse, map of 2019-10-22",MT 2019
+usdm_drought_state_weekly,usdm:MT,d1,2020-10-20T00:00:00Z,51.29,"Montana: percent of the area in moderate drought or worse, map of 2020-10-20",MT 2020
+usdm_drought_state_weekly,usdm:MT,d1,2021-10-19T00:00:00Z,100.0,"Montana: percent of the area in moderate drought or worse, map of 2021-10-19",MT 2021
+usdm_drought_state_weekly,usdm:MT,d1,2022-10-18T00:00:00Z,74.32,"Montana: percent of the area in moderate drought or worse, map of 2022-10-18",MT 2022
+usdm_drought_state_weekly,usdm:MT,d1,2023-10-17T00:00:00Z,34.99,"Montana: percent of the area in moderate drought or worse, map of 2023-10-17",MT 2023
+usdm_drought_state_weekly,usdm:MT,d1,2024-10-22T00:00:00Z,54.89,"Montana: percent of the area in moderate drought or worse, map of 2024-10-22",MT 2024
+usdm_drought_state_weekly,usdm:MT,d1,2025-10-21T00:00:00Z,48.8,"Montana: percent of the area in moderate drought or worse, map of 2025-10-21",MT 2025
+usdm_drought_state_weekly,usdm:MT,d1,2026-10-20T00:00:00Z,20.52,"Montana: percent of the area in moderate drought or worse, map of 2026-10-20",MT 2026
+usdm_drought_state_weekly,usdm:NC,d1,2015-10-20T00:00:00Z,0.0,"North Carolina: percent of the area in moderate drought or worse, map of 2015-10-20",NC 2015
+usdm_drought_state_weekly,usdm:NC,d1,2016-10-18T00:00:00Z,18.25,"North Carolina: percent of the area in moderate drought or worse, map of 2016-10-18",NC 2016
+usdm_drought_state_weekly,usdm:NC,d1,2017-10-17T00:00:00Z,10.57,"North Carolina: percent of the area in moderate drought or worse, map of 2017-10-17",NC 2017
+usdm_drought_state_weekly,usdm:NC,d1,2018-10-23T00:00:00Z,0.0,"North Carolina: percent of the area in moderate drought or worse, map of 2018-10-23",NC 2018
+usdm_drought_state_weekly,usdm:NC,d1,2019-10-22T00:00:00Z,34.6,"North Carolina: percent of the area in moderate drought or worse, map of 2019-10-22",NC 2019
+usdm_drought_state_weekly,usdm:NC,d1,2020-10-20T00:00:00Z,0.0,"North Carolina: percent of the area in moderate drought or worse, map of 2020-10-20",NC 2020
+usdm_drought_state_weekly,usdm:NC,d1,2021-10-19T00:00:00Z,0.0,"North Carolina: percent of the area in moderate drought or worse, map of 2021-10-19",NC 2021
+usdm_drought_state_weekly,usdm:NC,d1,2022-10-18T00:00:00Z,6.87,"North Carolina: percent of the area in moderate drought or worse, map of 2022-10-18",NC 2022
+usdm_drought_state_weekly,usdm:NC,d1,2023-10-17T00:00:00Z,13.74,"North Carolina: percent of the area in moderate drought or worse, map of 2023-10-17",NC 2023
+usdm_drought_state_weekly,usdm:NC,d1,2024-10-22T00:00:00Z,0.0,"North Carolina: percent of the area in moderate drought or worse, map of 2024-10-22",NC 2024
+usdm_drought_state_weekly,usdm:NC,d1,2025-10-21T00:00:00Z,53.31,"North Carolina: percent of the area in moderate drought or worse, map of 2025-10-21",NC 2025
+usdm_drought_state_weekly,usdm:NC,d1,2026-10-20T00:00:00Z,49.59,"North Carolina: percent of the area in moderate drought or worse, map of 2026-10-20",NC 2026
+usdm_drought_state_weekly,usdm:ND,d1,2015-10-20T00:00:00Z,13.87,"North Dakota: percent of the area in moderate drought or worse, map of 2015-10-20",ND 2015
+usdm_drought_state_weekly,usdm:ND,d1,2016-10-18T00:00:00Z,0.0,"North Dakota: percent of the area in moderate drought or worse, map of 2016-10-18",ND 2016
+usdm_drought_state_weekly,usdm:ND,d1,2017-10-17T00:00:00Z,36.39,"North Dakota: percent of the area in moderate drought or worse, map of 2017-10-17",ND 2017
+usdm_drought_state_weekly,usdm:ND,d1,2018-10-23T00:00:00Z,38.5,"North Dakota: percent of the area in moderate drought or worse, map of 2018-10-23",ND 2018
+usdm_drought_state_weekly,usdm:ND,d1,2019-10-22T00:00:00Z,0.0,"North Dakota: percent of the area in moderate drought or worse, map of 2019-10-22",ND 2019
+usdm_drought_state_weekly,usdm:ND,d1,2020-10-20T00:00:00Z,56.26,"North Dakota: percent of the area in moderate drought or worse, map of 2020-10-20",ND 2020
+usdm_drought_state_weekly,usdm:ND,d1,2021-10-19T00:00:00Z,77.05,"North Dakota: percent of the area in moderate drought or worse, map of 2021-10-19",ND 2021
+usdm_drought_state_weekly,usdm:ND,d1,2022-10-18T00:00:00Z,92.1,"North Dakota: percent of the area in moderate drought or worse, map of 2022-10-18",ND 2022
+usdm_drought_state_weekly,usdm:ND,d1,2023-10-17T00:00:00Z,24.42,"North Dakota: percent of the area in moderate drought or worse, map of 2023-10-17",ND 2023
+usdm_drought_state_weekly,usdm:ND,d1,2024-10-22T00:00:00Z,45.12,"North Dakota: percent of the area in moderate drought or worse, map of 2024-10-22",ND 2024
+usdm_drought_state_weekly,usdm:ND,d1,2025-10-21T00:00:00Z,0.0,"North Dakota: percent of the area in moderate drought or worse, map of 2025-10-21",ND 2025
+usdm_drought_state_weekly,usdm:ND,d1,2026-10-20T00:00:00Z,52.48,"North Dakota: percent of the area in moderate drought or worse, map of 2026-10-20",ND 2026
+usdm_drought_state_weekly,usdm:NE,d1,2015-10-20T00:00:00Z,0.0,"Nebraska: percent of the area in moderate drought or worse, map of 2015-10-20",NE 2015
+usdm_drought_state_weekly,usdm:NE,d1,2016-10-18T00:00:00Z,1.59,"Nebraska: percent of the area in moderate drought or worse, map of 2016-10-18",NE 2016
+usdm_drought_state_weekly,usdm:NE,d1,2017-10-17T00:00:00Z,2.5,"Nebraska: percent of the area in moderate drought or worse, map of 2017-10-17",NE 2017
+usdm_drought_state_weekly,usdm:NE,d1,2018-10-23T00:00:00Z,0.0,"Nebraska: percent of the area in moderate drought or worse, map of 2018-10-23",NE 2018
+usdm_drought_state_weekly,usdm:NE,d1,2019-10-22T00:00:00Z,0.0,"Nebraska: percent of the area in moderate drought or worse, map of 2019-10-22",NE 2019
+usdm_drought_state_weekly,usdm:NE,d1,2020-10-20T00:00:00Z,85.77,"Nebraska: percent of the area in moderate drought or worse, map of 2020-10-20",NE 2020
+usdm_drought_state_weekly,usdm:NE,d1,2021-10-19T00:00:00Z,39.75,"Nebraska: percent of the area in moderate drought or worse, map of 2021-10-19",NE 2021
+usdm_drought_state_weekly,usdm:NE,d1,2022-10-18T00:00:00Z,98.39,"Nebraska: percent of the area in moderate drought or worse, map of 2022-10-18",NE 2022
+usdm_drought_state_weekly,usdm:NE,d1,2023-10-17T00:00:00Z,32.53,"Nebraska: percent of the area in moderate drought or worse, map of 2023-10-17",NE 2023
+usdm_drought_state_weekly,usdm:NE,d1,2024-10-22T00:00:00Z,87.88,"Nebraska: percent of the area in moderate drought or worse, map of 2024-10-22",NE 2024
+usdm_drought_state_weekly,usdm:NE,d1,2025-10-21T00:00:00Z,12.3,"Nebraska: percent of the area in moderate drought or worse, map of 2025-10-21",NE 2025
+usdm_drought_state_weekly,usdm:NE,d1,2026-10-20T00:00:00Z,43.32,"Nebraska: percent of the area in moderate drought or worse, map of 2026-10-20",NE 2026
+usdm_drought_state_weekly,usdm:NH,d1,2015-10-20T00:00:00Z,14.88,"New Hampshire: percent of the area in moderate drought or worse, map of 2015-10-20",NH 2015
+usdm_drought_state_weekly,usdm:NH,d1,2016-10-18T00:00:00Z,82.31,"New Hampshire: percent of the area in moderate drought or worse, map of 2016-10-18",NH 2016
+usdm_drought_state_weekly,usdm:NH,d1,2017-10-17T00:00:00Z,0.0,"New Hampshire: percent of the area in moderate drought or worse, map of 2017-10-17",NH 2017
+usdm_drought_state_weekly,usdm:NH,d1,2018-10-23T00:00:00Z,0.0,"New Hampshire: percent of the area in moderate drought or worse, map of 2018-10-23",NH 2018
+usdm_drought_state_weekly,usdm:NH,d1,2019-10-22T00:00:00Z,0.0,"New Hampshire: percent of the area in moderate drought or worse, map of 2019-10-22",NH 2019
+usdm_drought_state_weekly,usdm:NH,d1,2020-10-20T00:00:00Z,99.66,"New Hampshire: percent of the area in moderate drought or worse, map of 2020-10-20",NH 2020
+usdm_drought_state_weekly,usdm:NH,d1,2021-10-19T00:00:00Z,3.3,"New Hampshire: percent of the area in moderate drought or worse, map of 2021-10-19",NH 2021
+usdm_drought_state_weekly,usdm:NH,d1,2022-10-18T00:00:00Z,20.33,"New Hampshire: percent of the area in moderate drought or worse, map of 2022-10-18",NH 2022
+usdm_drought_state_weekly,usdm:NH,d1,2023-10-17T00:00:00Z,0.0,"New Hampshire: percent of the area in moderate drought or worse, map of 2023-10-17",NH 2023
+usdm_drought_state_weekly,usdm:NH,d1,2024-10-22T00:00:00Z,10.08,"New Hampshire: percent of the area in moderate drought or worse, map of 2024-10-22",NH 2024
+usdm_drought_state_weekly,usdm:NH,d1,2025-10-21T00:00:00Z,100.0,"New Hampshire: percent of the area in moderate drought or worse, map of 2025-10-21",NH 2025
+usdm_drought_state_weekly,usdm:NH,d1,2026-10-20T00:00:00Z,32.76,"New Hampshire: percent of the area in moderate drought or worse, map of 2026-10-20",NH 2026
+usdm_drought_state_weekly,usdm:NJ,d1,2015-10-20T00:00:00Z,17.64,"New Jersey: percent of the area in moderate drought or worse, map of 2015-10-20",NJ 2015
+usdm_drought_state_weekly,usdm:NJ,d1,2016-10-18T00:00:00Z,55.33,"New Jersey: percent of the area in moderate drought or worse, map of 2016-10-18",NJ 2016
+usdm_drought_state_weekly,usdm:NJ,d1,2017-10-17T00:00:00Z,0.0,"New Jersey: percent of the area in moderate drought or worse, map of 2017-10-17",NJ 2017
+usdm_drought_state_weekly,usdm:NJ,d1,2018-10-23T00:00:00Z,0.0,"New Jersey: percent of the area in moderate drought or worse, map of 2018-10-23",NJ 2018
+usdm_drought_state_weekly,usdm:NJ,d1,2019-10-22T00:00:00Z,18.27,"New Jersey: percent of the area in moderate drought or worse, map of 2019-10-22",NJ 2019
+usdm_drought_state_weekly,usdm:NJ,d1,2020-10-20T00:00:00Z,0.0,"New Jersey: percent of the area in moderate drought or worse, map of 2020-10-20",NJ 2020
+usdm_drought_state_weekly,usdm:NJ,d1,2021-10-19T00:00:00Z,0.0,"New Jersey: percent of the area in moderate drought or worse, map of 2021-10-19",NJ 2021
+usdm_drought_state_weekly,usdm:NJ,d1,2022-10-18T00:00:00Z,15.11,"New Jersey: percent of the area in moderate drought or worse, map of 2022-10-18",NJ 2022
+usdm_drought_state_weekly,usdm:NJ,d1,2023-10-17T00:00:00Z,0.0,"New Jersey: percent of the area in moderate drought or worse, map of 2023-10-17",NJ 2023
+usdm_drought_state_weekly,usdm:NJ,d1,2024-10-22T00:00:00Z,69.38,"New Jersey: percent of the area in moderate drought or worse, map of 2024-10-22",NJ 2024
+usdm_drought_state_weekly,usdm:NJ,d1,2025-10-21T00:00:00Z,52.68,"New Jersey: percent of the area in moderate drought or worse, map of 2025-10-21",NJ 2025
+usdm_drought_state_weekly,usdm:NJ,d1,2026-10-20T00:00:00Z,0.0,"New Jersey: percent of the area in moderate drought or worse, map of 2026-10-20",NJ 2026
+usdm_drought_state_weekly,usdm:NM,d1,2015-10-20T00:00:00Z,7.94,"New Mexico: percent of the area in moderate drought or worse, map of 2015-10-20",NM 2015
+usdm_drought_state_weekly,usdm:NM,d1,2016-10-18T00:00:00Z,3.85,"New Mexico: percent of the area in moderate drought or worse, map of 2016-10-18",NM 2016
+usdm_drought_state_weekly,usdm:NM,d1,2017-10-17T00:00:00Z,0.0,"New Mexico: percent of the area in moderate drought or worse, map of 2017-10-17",NM 2017
+usdm_drought_state_weekly,usdm:NM,d1,2018-10-23T00:00:00Z,85.83,"New Mexico: percent of the area in moderate drought or worse, map of 2018-10-23",NM 2018
+usdm_drought_state_weekly,usdm:NM,d1,2019-10-22T00:00:00Z,34.66,"New Mexico: percent of the area in moderate drought or worse, map of 2019-10-22",NM 2019
+usdm_drought_state_weekly,usdm:NM,d1,2020-10-20T00:00:00Z,100.0,"New Mexico: percent of the area in moderate drought or worse, map of 2020-10-20",NM 2020
+usdm_drought_state_weekly,usdm:NM,d1,2021-10-19T00:00:00Z,76.51,"New Mexico: percent of the area in moderate drought or worse, map of 2021-10-19",NM 2021
+usdm_drought_state_weekly,usdm:NM,d1,2022-10-18T00:00:00Z,49.06,"New Mexico: percent of the area in moderate drought or worse, map of 2022-10-18",NM 2022
+usdm_drought_state_weekly,usdm:NM,d1,2023-10-17T00:00:00Z,94.89,"New Mexico: percent of the area in moderate drought or worse, map of 2023-10-17",NM 2023
+usdm_drought_state_weekly,usdm:NM,d1,2024-10-22T00:00:00Z,33.19,"New Mexico: percent of the area in moderate drought or worse, map of 2024-10-22",NM 2024
+usdm_drought_state_weekly,usdm:NM,d1,2025-10-21T00:00:00Z,69.25,"New Mexico: percent of the area in moderate drought or worse, map of 2025-10-21",NM 2025
+usdm_drought_state_weekly,usdm:NM,d1,2026-10-20T00:00:00Z,60.5,"New Mexico: percent of the area in moderate drought or worse, map of 2026-10-20",NM 2026
+usdm_drought_state_weekly,usdm:NV,d1,2015-10-20T00:00:00Z,94.76,"Nevada: percent of the area in moderate drought or worse, map of 2015-10-20",NV 2015
+usdm_drought_state_weekly,usdm:NV,d1,2016-10-18T00:00:00Z,36.6,"Nevada: percent of the area in moderate drought or worse, map of 2016-10-18",NV 2016
+usdm_drought_state_weekly,usdm:NV,d1,2017-10-17T00:00:00Z,0.0,"Nevada: percent of the area in moderate drought or worse, map of 2017-10-17",NV 2017
+usdm_drought_state_weekly,usdm:NV,d1,2018-10-23T00:00:00Z,44.44,"Nevada: percent of the area in moderate drought or worse, map of 2018-10-23",NV 2018
+usdm_drought_state_weekly,usdm:NV,d1,2019-10-22T00:00:00Z,8.53,"Nevada: percent of the area in moderate drought or worse, map of 2019-10-22",NV 2019
+usdm_drought_state_weekly,usdm:NV,d1,2020-10-20T00:00:00Z,99.36,"Nevada: percent of the area in moderate drought or worse, map of 2020-10-20",NV 2020
+usdm_drought_state_weekly,usdm:NV,d1,2021-10-19T00:00:00Z,100.0,"Nevada: percent of the area in moderate drought or worse, map of 2021-10-19",NV 2021
+usdm_drought_state_weekly,usdm:NV,d1,2022-10-18T00:00:00Z,100.0,"Nevada: percent of the area in moderate drought or worse, map of 2022-10-18",NV 2022
+usdm_drought_state_weekly,usdm:NV,d1,2023-10-17T00:00:00Z,1.6,"Nevada: percent of the area in moderate drought or worse, map of 2023-10-17",NV 2023
+usdm_drought_state_weekly,usdm:NV,d1,2024-10-22T00:00:00Z,32.54,"Nevada: percent of the area in moderate drought or worse, map of 2024-10-22",NV 2024
+usdm_drought_state_weekly,usdm:NV,d1,2025-10-21T00:00:00Z,49.52,"Nevada: percent of the area in moderate drought or worse, map of 2025-10-21",NV 2025
+usdm_drought_state_weekly,usdm:NV,d1,2026-10-20T00:00:00Z,95.77,"Nevada: percent of the area in moderate drought or worse, map of 2026-10-20",NV 2026
+usdm_drought_state_weekly,usdm:NY,d1,2015-10-20T00:00:00Z,5.07,"New York: percent of the area in moderate drought or worse, map of 2015-10-20",NY 2015
+usdm_drought_state_weekly,usdm:NY,d1,2016-10-18T00:00:00Z,84.74,"New York: percent of the area in moderate drought or worse, map of 2016-10-18",NY 2016
+usdm_drought_state_weekly,usdm:NY,d1,2017-10-17T00:00:00Z,0.0,"New York: percent of the area in moderate drought or worse, map of 2017-10-17",NY 2017
+usdm_drought_state_weekly,usdm:NY,d1,2018-10-23T00:00:00Z,6.34,"New York: percent of the area in moderate drought or worse, map of 2018-10-23",NY 2018
+usdm_drought_state_weekly,usdm:NY,d1,2019-10-22T00:00:00Z,0.0,"New York: percent of the area in moderate drought or worse, map of 2019-10-22",NY 2019
+usdm_drought_state_weekly,usdm:NY,d1,2020-10-20T00:00:00Z,39.08,"New York: percent of the area in moderate drought or worse, map of 2020-10-20",NY 2020
+usdm_drought_state_weekly,usdm:NY,d1,2021-10-19T00:00:00Z,0.0,"New York: percent of the area in moderate drought or worse, map of 2021-10-19",NY 2021
+usdm_drought_state_weekly,usdm:NY,d1,2022-10-18T00:00:00Z,4.82,"New York: percent of the area in moderate drought or worse, map of 2022-10-18",NY 2022
+usdm_drought_state_weekly,usdm:NY,d1,2023-10-17T00:00:00Z,3.0,"New York: percent of the area in moderate drought or worse, map of 2023-10-17",NY 2023
+usdm_drought_state_weekly,usdm:NY,d1,2024-10-22T00:00:00Z,0.69,"New York: percent of the area in moderate drought or worse, map of 2024-10-22",NY 2024
+usdm_drought_state_weekly,usdm:NY,d1,2025-10-21T00:00:00Z,63.88,"New York: percent of the area in moderate drought or worse, map of 2025-10-21",NY 2025
+usdm_drought_state_weekly,usdm:NY,d1,2026-10-20T00:00:00Z,1.62,"New York: percent of the area in moderate drought or worse, map of 2026-10-20",NY 2026
+usdm_drought_state_weekly,usdm:OH,d1,2015-10-20T00:00:00Z,0.0,"Ohio: percent of the area in moderate drought or worse, map of 2015-10-20",OH 2015
+usdm_drought_state_weekly,usdm:OH,d1,2016-10-18T00:00:00Z,0.0,"Ohio: percent of the area in moderate drought or worse, map of 2016-10-18",OH 2016
+usdm_drought_state_weekly,usdm:OH,d1,2017-10-17T00:00:00Z,14.19,"Ohio: percent of the area in moderate drought or worse, map of 2017-10-17",OH 2017
+usdm_drought_state_weekly,usdm:OH,d1,2018-10-23T00:00:00Z,0.0,"Ohio: percent of the area in moderate drought or worse, map of 2018-10-23",OH 2018
+usdm_drought_state_weekly,usdm:OH,d1,2019-10-22T00:00:00Z,26.05,"Ohio: percent of the area in moderate drought or worse, map of 2019-10-22",OH 2019
+usdm_drought_state_weekly,usdm:OH,d1,2020-10-20T00:00:00Z,4.48,"Ohio: percent of the area in moderate drought or worse, map of 2020-10-20",OH 2020
+usdm_drought_state_weekly,usdm:OH,d1,2021-10-19T00:00:00Z,0.0,"Ohio: percent of the area in moderate drought or worse, map of 2021-10-19",OH 2021
+usdm_drought_state_weekly,usdm:OH,d1,2022-10-18T00:00:00Z,7.13,"Ohio: percent of the area in moderate drought or worse, map of 2022-10-18",OH 2022
+usdm_drought_state_weekly,usdm:OH,d1,2023-10-17T00:00:00Z,41.64,"Ohio: percent of the area in moderate drought or worse, map of 2023-10-17",OH 2023
+usdm_drought_state_weekly,usdm:OH,d1,2024-10-22T00:00:00Z,64.81,"Ohio: percent of the area in moderate drought or worse, map of 2024-10-22",OH 2024
+usdm_drought_state_weekly,usdm:OH,d1,2025-10-21T00:00:00Z,33.54,"Ohio: percent of the area in moderate drought or worse, map of 2025-10-21",OH 2025
+usdm_drought_state_weekly,usdm:OH,d1,2026-10-20T00:00:00Z,0.0,"Ohio: percent of the area in moderate drought or worse, map of 2026-10-20",OH 2026
+usdm_drought_state_weekly,usdm:OK,d1,2015-10-20T00:00:00Z,36.18,"Oklahoma: percent of the area in moderate drought or worse, map of 2015-10-20",OK 2015
+usdm_drought_state_weekly,usdm:OK,d1,2016-10-18T00:00:00Z,18.43,"Oklahoma: percent of the area in moderate drought or worse, map of 2016-10-18",OK 2016
+usdm_drought_state_weekly,usdm:OK,d1,2017-10-17T00:00:00Z,11.57,"Oklahoma: percent of the area in moderate drought or worse, map of 2017-10-17",OK 2017
+usdm_drought_state_weekly,usdm:OK,d1,2018-10-23T00:00:00Z,1.6,"Oklahoma: percent of the area in moderate drought or worse, map of 2018-10-23",OK 2018
+usdm_drought_state_weekly,usdm:OK,d1,2019-10-22T00:00:00Z,10.65,"Oklahoma: percent of the area in moderate drought or worse, map of 2019-10-22",OK 2019
+usdm_drought_state_weekly,usdm:OK,d1,2020-10-20T00:00:00Z,38.38,"Oklahoma: percent of the area in moderate drought or worse, map of 2020-10-20",OK 2020
+usdm_drought_state_weekly,usdm:OK,d1,2021-10-19T00:00:00Z,38.42,"Oklahoma: percent of the area in moderate drought or worse, map of 2021-10-19",OK 2021
+usdm_drought_state_weekly,usdm:OK,d1,2022-10-18T00:00:00Z,100.0,"Oklahoma: percent of the area in moderate drought or worse, map of 2022-10-18",OK 2022
+usdm_drought_state_weekly,usdm:OK,d1,2023-10-17T00:00:00Z,48.24,"Oklahoma: percent of the area in moderate drought or worse, map of 2023-10-17",OK 2023
+usdm_drought_state_weekly,usdm:OK,d1,2024-10-22T00:00:00Z,78.62,"Oklahoma: percent of the area in moderate drought or worse, map of 2024-10-22",OK 2024
+usdm_drought_state_weekly,usdm:OK,d1,2025-10-21T00:00:00Z,27.96,"Oklahoma: percent of the area in moderate drought or worse, map of 2025-10-21",OK 2025
+usdm_drought_state_weekly,usdm:OK,d1,2026-10-20T00:00:00Z,89.19,"Oklahoma: percent of the area in moderate drought or worse, map of 2026-10-20",OK 2026
+usdm_drought_state_weekly,usdm:OR,d1,2015-10-20T00:00:00Z,100.0,"Oregon: percent of the area in moderate drought or worse, map of 2015-10-20",OR 2015
+usdm_drought_state_weekly,usdm:OR,d1,2016-10-18T00:00:00Z,35.4,"Oregon: percent of the area in moderate drought or worse, map of 2016-10-18",OR 2016
+usdm_drought_state_weekly,usdm:OR,d1,2017-10-17T00:00:00Z,0.0,"Oregon: percent of the area in moderate drought or worse, map of 2017-10-17",OR 2017
+usdm_drought_state_weekly,usdm:OR,d1,2018-10-23T00:00:00Z,97.63,"Oregon: percent of the area in moderate drought or worse, map of 2018-10-23",OR 2018
+usdm_drought_state_weekly,usdm:OR,d1,2019-10-22T00:00:00Z,0.0,"Oregon: percent of the area in moderate drought or worse, map of 2019-10-22",OR 2019
+usdm_drought_state_weekly,usdm:OR,d1,2020-10-20T00:00:00Z,86.44,"Oregon: percent of the area in moderate drought or worse, map of 2020-10-20",OR 2020
+usdm_drought_state_weekly,usdm:OR,d1,2021-10-19T00:00:00Z,98.64,"Oregon: percent of the area in moderate drought or worse, map of 2021-10-19",OR 2021
+usdm_drought_state_weekly,usdm:OR,d1,2022-10-18T00:00:00Z,80.77,"Oregon: percent of the area in moderate drought or worse, map of 2022-10-18",OR 2022
+usdm_drought_state_weekly,usdm:OR,d1,2023-10-17T00:00:00Z,49.0,"Oregon: percent of the area in moderate drought or worse, map of 2023-10-17",OR 2023
+usdm_drought_state_weekly,usdm:OR,d1,2024-10-22T00:00:00Z,64.41,"Oregon: percent of the area in moderate drought or worse, map of 2024-10-22",OR 2024
+usdm_drought_state_weekly,usdm:OR,d1,2025-10-21T00:00:00Z,39.24,"Oregon: percent of the area in moderate drought or worse, map of 2025-10-21",OR 2025
+usdm_drought_state_weekly,usdm:OR,d1,2026-10-20T00:00:00Z,88.3,"Oregon: percent of the area in moderate drought or worse, map of 2026-10-20",OR 2026
+usdm_drought_state_weekly,usdm:PA,d1,2015-10-20T00:00:00Z,0.0,"Pennsylvania: percent of the area in moderate drought or worse, map of 2015-10-20",PA 2015
+usdm_drought_state_weekly,usdm:PA,d1,2016-10-18T00:00:00Z,20.49,"Pennsylvania: percent of the area in moderate drought or worse, map of 2016-10-18",PA 2016
+usdm_drought_state_weekly,usdm:PA,d1,2017-10-17T00:00:00Z,0.0,"Pennsylvania: percent of the area in moderate drought or worse, map of 2017-10-17",PA 2017
+usdm_drought_state_weekly,usdm:PA,d1,2018-10-23T00:00:00Z,0.0,"Pennsylvania: percent of the area in moderate drought or worse, map of 2018-10-23",PA 2018
+usdm_drought_state_weekly,usdm:PA,d1,2019-10-22T00:00:00Z,2.77,"Pennsylvania: percent of the area in moderate drought or worse, map of 2019-10-22",PA 2019
+usdm_drought_state_weekly,usdm:PA,d1,2020-10-20T00:00:00Z,50.38,"Pennsylvania: percent of the area in moderate drought or worse, map of 2020-10-20",PA 2020
+usdm_drought_state_weekly,usdm:PA,d1,2021-10-19T00:00:00Z,0.0,"Pennsylvania: percent of the area in moderate drought or worse, map of 2021-10-19",PA 2021
+usdm_drought_state_weekly,usdm:PA,d1,2022-10-18T00:00:00Z,0.0,"Pennsylvania: percent of the area in moderate drought or worse, map of 2022-10-18",PA 2022
+usdm_drought_state_weekly,usdm:PA,d1,2023-10-17T00:00:00Z,0.7,"Pennsylvania: percent of the area in moderate drought or worse, map of 2023-10-17",PA 2023
+usdm_drought_state_weekly,usdm:PA,d1,2024-10-22T00:00:00Z,26.45,"Pennsylvania: percent of the area in moderate drought or worse, map of 2024-10-22",PA 2024
+usdm_drought_state_weekly,usdm:PA,d1,2025-10-21T00:00:00Z,48.85,"Pennsylvania: percent of the area in moderate drought or worse, map of 2025-10-21",PA 2025
+usdm_drought_state_weekly,usdm:PA,d1,2026-10-20T00:00:00Z,0.63,"Pennsylvania: percent of the area in moderate drought or worse, map of 2026-10-20",PA 2026
+usdm_drought_state_weekly,usdm:RI,d1,2015-10-20T00:00:00Z,15.41,"Rhode Island: percent of the area in moderate drought or worse, map of 2015-10-20",RI 2015
+usdm_drought_state_weekly,usdm:RI,d1,2016-10-18T00:00:00Z,100.0,"Rhode Island: percent of the area in moderate drought or worse, map of 2016-10-18",RI 2016
+usdm_drought_state_weekly,usdm:RI,d1,2017-10-17T00:00:00Z,33.9,"Rhode Island: percent of the area in moderate drought or worse, map of 2017-10-17",RI 2017
+usdm_drought_state_weekly,usdm:RI,d1,2018-10-23T00:00:00Z,0.0,"Rhode Island: percent of the area in moderate drought or worse, map of 2018-10-23",RI 2018
+usdm_drought_state_weekly,usdm:RI,d1,2019-10-22T00:00:00Z,0.0,"Rhode Island: percent of the area in moderate drought or worse, map of 2019-10-22",RI 2019
+usdm_drought_state_weekly,usdm:RI,d1,2020-10-20T00:00:00Z,100.0,"Rhode Island: percent of the area in moderate drought or worse, map of 2020-10-20",RI 2020
+usdm_drought_state_weekly,usdm:RI,d1,2021-10-19T00:00:00Z,0.0,"Rhode Island: percent of the area in moderate drought or worse, map of 2021-10-19",RI 2021
+usdm_drought_state_weekly,usdm:RI,d1,2022-10-18T00:00:00Z,0.79,"Rhode Island: percent of the area in moderate drought or worse, map of 2022-10-18",RI 2022
+usdm_drought_state_weekly,usdm:RI,d1,2023-10-17T00:00:00Z,0.0,"Rhode Island: percent of the area in moderate drought or worse, map of 2023-10-17",RI 2023
+usdm_drought_state_weekly,usdm:RI,d1,2024-10-22T00:00:00Z,0.18,"Rhode Island: percent of the area in moderate drought or worse, map of 2024-10-22",RI 2024
+usdm_drought_state_weekly,usdm:RI,d1,2025-10-21T00:00:00Z,0.79,"Rhode Island: percent of the area in moderate drought or worse, map of 2025-10-21",RI 2025
+usdm_drought_state_weekly,usdm:RI,d1,2026-10-20T00:00:00Z,0.0,"Rhode Island: percent of the area in moderate drought or worse, map of 2026-10-20",RI 2026
+usdm_drought_state_weekly,usdm:SC,d1,2015-10-20T00:00:00Z,0.0,"South Carolina: percent of the area in moderate drought or worse, map of 2015-10-20",SC 2015
+usdm_drought_state_weekly,usdm:SC,d1,2016-10-18T00:00:00Z,17.94,"South Carolina: percent of the area in moderate drought or worse, map of 2016-10-18",SC 2016
+usdm_drought_state_weekly,usdm:SC,d1,2017-10-17T00:00:00Z,0.0,"South Carolina: percent of the area in moderate drought or worse, map of 2017-10-17",SC 2017
+usdm_drought_state_weekly,usdm:SC,d1,2018-10-23T00:00:00Z,2.05,"South Carolina: percent of the area in moderate drought or worse, map of 2018-10-23",SC 2018
+usdm_drought_state_weekly,usdm:SC,d1,2019-10-22T00:00:00Z,64.18,"South Carolina: percent of the area in moderate drought or worse, map of 2019-10-22",SC 2019
+usdm_drought_state_weekly,usdm:SC,d1,2020-10-20T00:00:00Z,0.0,"South Carolina: percent of the area in moderate drought or worse, map of 2020-10-20",SC 2020
+usdm_drought_state_weekly,usdm:SC,d1,2021-10-19T00:00:00Z,0.0,"South Carolina: percent of the area in moderate drought or worse, map of 2021-10-19",SC 2021
+usdm_drought_state_weekly,usdm:SC,d1,2022-10-18T00:00:00Z,9.96,"South Carolina: percent of the area in moderate drought or worse, map of 2022-10-18",SC 2022
+usdm_drought_state_weekly,usdm:SC,d1,2023-10-17T00:00:00Z,21.91,"South Carolina: percent of the area in moderate drought or worse, map of 2023-10-17",SC 2023
+usdm_drought_state_weekly,usdm:SC,d1,2024-10-22T00:00:00Z,7.57,"South Carolina: percent of the area in moderate drought or worse, map of 2024-10-22",SC 2024
+usdm_drought_state_weekly,usdm:SC,d1,2025-10-21T00:00:00Z,44.2,"South Carolina: percent of the area in moderate drought or worse, map of 2025-10-21",SC 2025
+usdm_drought_state_weekly,usdm:SC,d1,2026-10-20T00:00:00Z,44.83,"South Carolina: percent of the area in moderate drought or worse, map of 2026-10-20",SC 2026
+usdm_drought_state_weekly,usdm:SD,d1,2015-10-20T00:00:00Z,0.0,"South Dakota: percent of the area in moderate drought or worse, map of 2015-10-20",SD 2015
+usdm_drought_state_weekly,usdm:SD,d1,2016-10-18T00:00:00Z,21.6,"South Dakota: percent of the area in moderate drought or worse, map of 2016-10-18",SD 2016
+usdm_drought_state_weekly,usdm:SD,d1,2017-10-17T00:00:00Z,47.34,"South Dakota: percent of the area in moderate drought or worse, map of 2017-10-17",SD 2017
+usdm_drought_state_weekly,usdm:SD,d1,2018-10-23T00:00:00Z,7.65,"South Dakota: percent of the area in moderate drought or worse, map of 2018-10-23",SD 2018
+usdm_drought_state_weekly,usdm:SD,d1,2019-10-22T00:00:00Z,0.0,"South Dakota: percent of the area in moderate drought or worse, map of 2019-10-22",SD 2019
+usdm_drought_state_weekly,usdm:SD,d1,2020-10-20T00:00:00Z,42.51,"South Dakota: percent of the area in moderate drought or worse, map of 2020-10-20",SD 2020
+usdm_drought_state_weekly,usdm:SD,d1,2021-10-19T00:00:00Z,70.25,"South Dakota: percent of the area in moderate drought or worse, map of 2021-10-19",SD 2021
+usdm_drought_state_weekly,usdm:SD,d1,2022-10-18T00:00:00Z,69.9,"South Dakota: percent of the area in moderate drought or worse, map of 2022-10-18",SD 2022
+usdm_drought_state_weekly,usdm:SD,d1,2023-10-17T00:00:00Z,5.92,"South Dakota: percent of the area in moderate drought or worse, map of 2023-10-17",SD 2023
+usdm_drought_state_weekly,usdm:SD,d1,2024-10-22T00:00:00Z,92.9,"South Dakota: percent of the area in moderate drought or worse, map of 2024-10-22",SD 2024
+usdm_drought_state_weekly,usdm:SD,d1,2025-10-21T00:00:00Z,6.44,"South Dakota: percent of the area in moderate drought or worse, map of 2025-10-21",SD 2025
+usdm_drought_state_weekly,usdm:SD,d1,2026-10-20T00:00:00Z,61.3,"South Dakota: percent of the area in moderate drought or worse, map of 2026-10-20",SD 2026
+usdm_drought_state_weekly,usdm:TN,d1,2015-10-20T00:00:00Z,10.49,"Tennessee: percent of the area in moderate drought or worse, map of 2015-10-20",TN 2015
+usdm_drought_state_weekly,usdm:TN,d1,2016-10-18T00:00:00Z,55.17,"Tennessee: percent of the area in moderate drought or worse, map of 2016-10-18",TN 2016
+usdm_drought_state_weekly,usdm:TN,d1,2017-10-17T00:00:00Z,0.0,"Tennessee: percent of the area in moderate drought or worse, map of 2017-10-17",TN 2017
+usdm_drought_state_weekly,usdm:TN,d1,2018-10-23T00:00:00Z,0.84,"Tennessee: percent of the area in moderate drought or worse, map of 2018-10-23",TN 2018
+usdm_drought_state_weekly,usdm:TN,d1,2019-10-22T00:00:00Z,39.79,"Tennessee: percent of the area in moderate drought or worse, map of 2019-10-22",TN 2019
+usdm_drought_state_weekly,usdm:TN,d1,2020-10-20T00:00:00Z,0.0,"Tennessee: percent of the area in moderate drought or worse, map of 2020-10-20",TN 2020
+usdm_drought_state_weekly,usdm:TN,d1,2021-10-19T00:00:00Z,0.0,"Tennessee: percent of the area in moderate drought or worse, map of 2021-10-19",TN 2021
+usdm_drought_state_weekly,usdm:TN,d1,2022-10-18T00:00:00Z,51.63,"Tennessee: percent of the area in moderate drought or worse, map of 2022-10-18",TN 2022
+usdm_drought_state_weekly,usdm:TN,d1,2023-10-17T00:00:00Z,68.44,"Tennessee: percent of the area in moderate drought or worse, map of 2023-10-17",TN 2023
+usdm_drought_state_weekly,usdm:TN,d1,2024-10-22T00:00:00Z,27.05,"Tennessee: percent of the area in moderate drought or worse, map of 2024-10-22",TN 2024
+usdm_drought_state_weekly,usdm:TN,d1,2025-10-21T00:00:00Z,18.87,"Tennessee: percent of the area in moderate drought or worse, map of 2025-10-21",TN 2025
+usdm_drought_state_weekly,usdm:TN,d1,2026-10-20T00:00:00Z,64.22,"Tennessee: percent of the area in moderate drought or worse, map of 2026-10-20",TN 2026
+usdm_drought_state_weekly,usdm:TX,d1,2015-10-20T00:00:00Z,50.28,"Texas: percent of the area in moderate drought or worse, map of 2015-10-20",TX 2015
+usdm_drought_state_weekly,usdm:TX,d1,2016-10-18T00:00:00Z,5.91,"Texas: percent of the area in moderate drought or worse, map of 2016-10-18",TX 2016
+usdm_drought_state_weekly,usdm:TX,d1,2017-10-17T00:00:00Z,4.32,"Texas: percent of the area in moderate drought or worse, map of 2017-10-17",TX 2017
+usdm_drought_state_weekly,usdm:TX,d1,2018-10-23T00:00:00Z,3.62,"Texas: percent of the area in moderate drought or worse, map of 2018-10-23",TX 2018
+usdm_drought_state_weekly,usdm:TX,d1,2019-10-22T00:00:00Z,48.74,"Texas: percent of the area in moderate drought or worse, map of 2019-10-22",TX 2019
+usdm_drought_state_weekly,usdm:TX,d1,2020-10-20T00:00:00Z,39.61,"Texas: percent of the area in moderate drought or worse, map of 2020-10-20",TX 2020
+usdm_drought_state_weekly,usdm:TX,d1,2021-10-19T00:00:00Z,19.05,"Texas: percent of the area in moderate drought or worse, map of 2021-10-19",TX 2021
+usdm_drought_state_weekly,usdm:TX,d1,2022-10-18T00:00:00Z,71.77,"Texas: percent of the area in moderate drought or worse, map of 2022-10-18",TX 2022
+usdm_drought_state_weekly,usdm:TX,d1,2023-10-17T00:00:00Z,74.43,"Texas: percent of the area in moderate drought or worse, map of 2023-10-17",TX 2023
+usdm_drought_state_weekly,usdm:TX,d1,2024-10-22T00:00:00Z,66.69,"Texas: percent of the area in moderate drought or worse, map of 2024-10-22",TX 2024
+usdm_drought_state_weekly,usdm:TX,d1,2025-10-21T00:00:00Z,42.59,"Texas: percent of the area in moderate drought or worse, map of 2025-10-21",TX 2025
+usdm_drought_state_weekly,usdm:TX,d1,2026-10-20T00:00:00Z,70.15,"Texas: percent of the area in moderate drought or worse, map of 2026-10-20",TX 2026
+usdm_drought_state_weekly,usdm:UT,d1,2015-10-20T00:00:00Z,59.03,"Utah: percent of the area in moderate drought or worse, map of 2015-10-20",UT 2015
+usdm_drought_state_weekly,usdm:UT,d1,2016-10-18T00:00:00Z,14.21,"Utah: percent of the area in moderate drought or worse, map of 2016-10-18",UT 2016
+usdm_drought_state_weekly,usdm:UT,d1,2017-10-17T00:00:00Z,6.98,"Utah: percent of the area in moderate drought or worse, map of 2017-10-17",UT 2017
+usdm_drought_state_weekly,usdm:UT,d1,2018-10-23T00:00:00Z,99.96,"Utah: percent of the area in moderate drought or worse, map of 2018-10-23",UT 2018
+usdm_drought_state_weekly,usdm:UT,d1,2019-10-22T00:00:00Z,62.4,"Utah: percent of the area in moderate drought or worse, map of 2019-10-22",UT 2019
+usdm_drought_state_weekly,usdm:UT,d1,2020-10-20T00:00:00Z,100.0,"Utah: percent of the area in moderate drought or worse, map of 2020-10-20",UT 2020
+usdm_drought_state_weekly,usdm:UT,d1,2021-10-19T00:00:00Z,100.0,"Utah: percent of the area in moderate drought or worse, map of 2021-10-19",UT 2021
+usdm_drought_state_weekly,usdm:UT,d1,2022-10-18T00:00:00Z,100.0,"Utah: percent of the area in moderate drought or worse, map of 2022-10-18",UT 2022
+usdm_drought_state_weekly,usdm:UT,d1,2023-10-17T00:00:00Z,6.9,"Utah: percent of the area in moderate drought or worse, map of 2023-10-17",UT 2023
+usdm_drought_state_weekly,usdm:UT,d1,2024-10-22T00:00:00Z,19.47,"Utah: percent of the area in moderate drought or worse, map of 2024-10-22",UT 2024
+usdm_drought_state_weekly,usdm:UT,d1,2025-10-21T00:00:00Z,94.21,"Utah: percent of the area in moderate drought or worse, map of 2025-10-21",UT 2025
+usdm_drought_state_weekly,usdm:UT,d1,2026-10-20T00:00:00Z,91.31,"Utah: percent of the area in moderate drought or worse, map of 2026-10-20",UT 2026
+usdm_drought_state_weekly,usdm:VA,d1,2015-10-20T00:00:00Z,0.0,"Virginia: percent of the area in moderate drought or worse, map of 2015-10-20",VA 2015
+usdm_drought_state_weekly,usdm:VA,d1,2016-10-18T00:00:00Z,3.4,"Virginia: percent of the area in moderate drought or worse, map of 2016-10-18",VA 2016
+usdm_drought_state_weekly,usdm:VA,d1,2017-10-17T00:00:00Z,4.35,"Virginia: percent of the area in moderate drought or worse, map of 2017-10-17",VA 2017
+usdm_drought_state_weekly,usdm:VA,d1,2018-10-23T00:00:00Z,0.0,"Virginia: percent of the area in moderate drought or worse, map of 2018-10-23",VA 2018
+usdm_drought_state_weekly,usdm:VA,d1,2019-10-22T00:00:00Z,53.2,"Virginia: percent of the area in moderate drought or worse, map of 2019-10-22",VA 2019
+usdm_drought_state_weekly,usdm:VA,d1,2020-10-20T00:00:00Z,0.0,"Virginia: percent of the area in moderate drought or worse, map of 2020-10-20",VA 2020
+usdm_drought_state_weekly,usdm:VA,d1,2021-10-19T00:00:00Z,0.0,"Virginia: percent of the area in moderate drought or worse, map of 2021-10-19",VA 2021
+usdm_drought_state_weekly,usdm:VA,d1,2022-10-18T00:00:00Z,1.52,"Virginia: percent of the area in moderate drought or worse, map of 2022-10-18",VA 2022
+usdm_drought_state_weekly,usdm:VA,d1,2023-10-17T00:00:00Z,27.69,"Virginia: percent of the area in moderate drought or worse, map of 2023-10-17",VA 2023
+usdm_drought_state_weekly,usdm:VA,d1,2024-10-22T00:00:00Z,0.83,"Virginia: percent of the area in moderate drought or worse, map of 2024-10-22",VA 2024
+usdm_drought_state_weekly,usdm:VA,d1,2025-10-21T00:00:00Z,50.68,"Virginia: percent of the area in moderate drought or worse, map of 2025-10-21",VA 2025
+usdm_drought_state_weekly,usdm:VA,d1,2026-10-20T00:00:00Z,24.46,"Virginia: percent of the area in moderate drought or worse, map of 2026-10-20",VA 2026
+usdm_drought_state_weekly,usdm:VT,d1,2015-10-20T00:00:00Z,0.0,"Vermont: percent of the area in moderate drought or worse, map of 2015-10-20",VT 2015
+usdm_drought_state_weekly,usdm:VT,d1,2016-10-18T00:00:00Z,80.01,"Vermont: percent of the area in moderate drought or worse, map of 2016-10-18",VT 2016
+usdm_drought_state_weekly,usdm:VT,d1,2017-10-17T00:00:00Z,0.0,"Vermont: percent of the area in moderate drought or worse, map of 2017-10-17",VT 2017
+usdm_drought_state_weekly,usdm:VT,d1,2018-10-23T00:00:00Z,18.67,"Vermont: percent of the area in moderate drought or worse, map of 2018-10-23",VT 2018
+usdm_drought_state_weekly,usdm:VT,d1,2019-10-22T00:00:00Z,0.0,"Vermont: percent of the area in moderate drought or worse, map of 2019-10-22",VT 2019
+usdm_drought_state_weekly,usdm:VT,d1,2020-10-20T00:00:00Z,57.07,"Vermont: percent of the area in moderate drought or worse, map of 2020-10-20",VT 2020
+usdm_drought_state_weekly,usdm:VT,d1,2021-10-19T00:00:00Z,6.48,"Vermont: percent of the area in moderate drought or worse, map of 2021-10-19",VT 2021
+usdm_drought_state_weekly,usdm:VT,d1,2022-10-18T00:00:00Z,0.01,"Vermont: percent of the area in moderate drought or worse, map of 2022-10-18",VT 2022
+usdm_drought_state_weekly,usdm:VT,d1,2023-10-17T00:00:00Z,0.0,"Vermont: percent of the area in moderate drought or worse, map of 2023-10-17",VT 2023
+usdm_drought_state_weekly,usdm:VT,d1,2024-10-22T00:00:00Z,2.54,"Vermont: percent of the area in moderate drought or worse, map of 2024-10-22",VT 2024
+usdm_drought_state_weekly,usdm:VT,d1,2025-10-21T00:00:00Z,100.0,"Vermont: percent of the area in moderate drought or worse, map of 2025-10-21",VT 2025
+usdm_drought_state_weekly,usdm:VT,d1,2026-10-20T00:00:00Z,14.39,"Vermont: percent of the area in moderate drought or worse, map of 2026-10-20",VT 2026
+usdm_drought_state_weekly,usdm:WA,d1,2015-10-20T00:00:00Z,100.0,"Washington: percent of the area in moderate drought or worse, map of 2015-10-20",WA 2015
+usdm_drought_state_weekly,usdm:WA,d1,2016-10-18T00:00:00Z,0.05,"Washington: percent of the area in moderate drought or worse, map of 2016-10-18",WA 2016
+usdm_drought_state_weekly,usdm:WA,d1,2017-10-17T00:00:00Z,56.46,"Washington: percent of the area in moderate drought or worse, map of 2017-10-17",WA 2017
+usdm_drought_state_weekly,usdm:WA,d1,2018-10-23T00:00:00Z,39.23,"Washington: percent of the area in moderate drought or worse, map of 2018-10-23",WA 2018
+usdm_drought_state_weekly,usdm:WA,d1,2019-10-22T00:00:00Z,0.0,"Washington: percent of the area in moderate drought or worse, map of 2019-10-22",WA 2019
+usdm_drought_state_weekly,usdm:WA,d1,2020-10-20T00:00:00Z,32.48,"Washington: percent of the area in moderate drought or worse, map of 2020-10-20",WA 2020
+usdm_drought_state_weekly,usdm:WA,d1,2021-10-19T00:00:00Z,64.72,"Washington: percent of the area in moderate drought or worse, map of 2021-10-19",WA 2021
+usdm_drought_state_weekly,usdm:WA,d1,2022-10-18T00:00:00Z,61.36,"Washington: percent of the area in moderate drought or worse, map of 2022-10-18",WA 2022
+usdm_drought_state_weekly,usdm:WA,d1,2023-10-17T00:00:00Z,72.59,"Washington: percent of the area in moderate drought or worse, map of 2023-10-17",WA 2023
+usdm_drought_state_weekly,usdm:WA,d1,2024-10-22T00:00:00Z,44.97,"Washington: percent of the area in moderate drought or worse, map of 2024-10-22",WA 2024
+usdm_drought_state_weekly,usdm:WA,d1,2025-10-21T00:00:00Z,96.89,"Washington: percent of the area in moderate drought or worse, map of 2025-10-21",WA 2025
+usdm_drought_state_weekly,usdm:WA,d1,2026-10-20T00:00:00Z,61.45,"Washington: percent of the area in moderate drought or worse, map of 2026-10-20",WA 2026
+usdm_drought_state_weekly,usdm:WI,d1,2015-10-20T00:00:00Z,3.49,"Wisconsin: percent of the area in moderate drought or worse, map of 2015-10-20",WI 2015
+usdm_drought_state_weekly,usdm:WI,d1,2016-10-18T00:00:00Z,0.0,"Wisconsin: percent of the area in moderate drought or worse, map of 2016-10-18",WI 2016
+usdm_drought_state_weekly,usdm:WI,d1,2017-10-17T00:00:00Z,0.33,"Wisconsin: percent of the area in moderate drought or worse, map of 2017-10-17",WI 2017
+usdm_drought_state_weekly,usdm:WI,d1,2018-10-23T00:00:00Z,0.0,"Wisconsin: percent of the area in moderate drought or worse, map of 2018-10-23",WI 2018
+usdm_drought_state_weekly,usdm:WI,d1,2019-10-22T00:00:00Z,0.0,"Wisconsin: percent of the area in moderate drought or worse, map of 2019-10-22",WI 2019
+usdm_drought_state_weekly,usdm:WI,d1,2020-10-20T00:00:00Z,1.19,"Wisconsin: percent of the area in moderate drought or worse, map of 2020-10-20",WI 2020
+usdm_drought_state_weekly,usdm:WI,d1,2021-10-19T00:00:00Z,12.9,"Wisconsin: percent of the area in moderate drought or worse, map of 2021-10-19",WI 2021
+usdm_drought_state_weekly,usdm:WI,d1,2022-10-18T00:00:00Z,24.91,"Wisconsin: percent of the area in moderate drought or worse, map of 2022-10-18",WI 2022
+usdm_drought_state_weekly,usdm:WI,d1,2023-10-17T00:00:00Z,68.19,"Wisconsin: percent of the area in moderate drought or worse, map of 2023-10-17",WI 2023
+usdm_drought_state_weekly,usdm:WI,d1,2024-10-22T00:00:00Z,77.11,"Wisconsin: percent of the area in moderate drought or worse, map of 2024-10-22",WI 2024
+usdm_drought_state_weekly,usdm:WI,d1,2025-10-21T00:00:00Z,10.85,"Wisconsin: percent of the area in moderate drought or worse, map of 2025-10-21",WI 2025
+usdm_drought_state_weekly,usdm:WI,d1,2026-10-20T00:00:00Z,51.93,"Wisconsin: percent of the area in moderate drought or worse, map of 2026-10-20",WI 2026
+usdm_drought_state_weekly,usdm:WV,d1,2015-10-20T00:00:00Z,0.0,"West Virginia: percent of the area in moderate drought or worse, map of 2015-10-20",WV 2015
+usdm_drought_state_weekly,usdm:WV,d1,2016-10-18T00:00:00Z,1.52,"West Virginia: percent of the area in moderate drought or worse, map of 2016-10-18",WV 2016
+usdm_drought_state_weekly,usdm:WV,d1,2017-10-17T00:00:00Z,0.0,"West Virginia: percent of the area in moderate drought or worse, map of 2017-10-17",WV 2017
+usdm_drought_state_weekly,usdm:WV,d1,2018-10-23T00:00:00Z,0.0,"West Virginia: percent of the area in moderate drought or worse, map of 2018-10-23",WV 2018
+usdm_drought_state_weekly,usdm:WV,d1,2019-10-22T00:00:00Z,17.96,"West Virginia: percent of the area in moderate drought or worse, map of 2019-10-22",WV 2019
+usdm_drought_state_weekly,usdm:WV,d1,2020-10-20T00:00:00Z,3.61,"West Virginia: percent of the area in moderate drought or worse, map of 2020-10-20",WV 2020
+usdm_drought_state_weekly,usdm:WV,d1,2021-10-19T00:00:00Z,0.0,"West Virginia: percent of the area in moderate drought or worse, map of 2021-10-19",WV 2021
+usdm_drought_state_weekly,usdm:WV,d1,2022-10-18T00:00:00Z,0.0,"West Virginia: percent of the area in moderate drought or worse, map of 2022-10-18",WV 2022
+usdm_drought_state_weekly,usdm:WV,d1,2023-10-17T00:00:00Z,12.38,"West Virginia: percent of the area in moderate drought or worse, map of 2023-10-17",WV 2023
+usdm_drought_state_weekly,usdm:WV,d1,2024-10-22T00:00:00Z,87.59,"West Virginia: percent of the area in moderate drought or worse, map of 2024-10-22",WV 2024
+usdm_drought_state_weekly,usdm:WV,d1,2025-10-21T00:00:00Z,65.48,"West Virginia: percent of the area in moderate drought or worse, map of 2025-10-21",WV 2025
+usdm_drought_state_weekly,usdm:WV,d1,2026-10-20T00:00:00Z,0.02,"West Virginia: percent of the area in moderate drought or worse, map of 2026-10-20",WV 2026
+usdm_drought_state_weekly,usdm:WY,d1,2015-10-20T00:00:00Z,0.48,"Wyoming: percent of the area in moderate drought or worse, map of 2015-10-20",WY 2015
+usdm_drought_state_weekly,usdm:WY,d1,2016-10-18T00:00:00Z,9.23,"Wyoming: percent of the area in moderate drought or worse, map of 2016-10-18",WY 2016
+usdm_drought_state_weekly,usdm:WY,d1,2017-10-17T00:00:00Z,2.11,"Wyoming: percent of the area in moderate drought or worse, map of 2017-10-17",WY 2017
+usdm_drought_state_weekly,usdm:WY,d1,2018-10-23T00:00:00Z,13.46,"Wyoming: percent of the area in moderate drought or worse, map of 2018-10-23",WY 2018
+usdm_drought_state_weekly,usdm:WY,d1,2019-10-22T00:00:00Z,0.0,"Wyoming: percent of the area in moderate drought or worse, map of 2019-10-22",WY 2019
+usdm_drought_state_weekly,usdm:WY,d1,2020-10-20T00:00:00Z,89.77,"Wyoming: percent of the area in moderate drought or worse, map of 2020-10-20",WY 2020
+usdm_drought_state_weekly,usdm:WY,d1,2021-10-19T00:00:00Z,97.9,"Wyoming: percent of the area in moderate drought or worse, map of 2021-10-19",WY 2021
+usdm_drought_state_weekly,usdm:WY,d1,2022-10-18T00:00:00Z,51.33,"Wyoming: percent of the area in moderate drought or worse, map of 2022-10-18",WY 2022
+usdm_drought_state_weekly,usdm:WY,d1,2023-10-17T00:00:00Z,1.37,"Wyoming: percent of the area in moderate drought or worse, map of 2023-10-17",WY 2023
+usdm_drought_state_weekly,usdm:WY,d1,2024-10-22T00:00:00Z,100.0,"Wyoming: percent of the area in moderate drought or worse, map of 2024-10-22",WY 2024
+usdm_drought_state_weekly,usdm:WY,d1,2025-10-21T00:00:00Z,37.86,"Wyoming: percent of the area in moderate drought or worse, map of 2025-10-21",WY 2025
+usdm_drought_state_weekly,usdm:WY,d1,2026-10-20T00:00:00Z,85.63,"Wyoming: percent of the area in moderate drought or worse, map of 2026-10-20",WY 2026
