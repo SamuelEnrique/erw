@@ -1,0 +1,22 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_____ TestMendFortyOne.test_primarily_in_a_state_is_not_the_figures_state _____
+
+self = <test_session26020_c940_mend13.TestMendFortyOne testMethod=test_primarily_in_a_state_is_not_the_figures_state>
+
+    def test_primarily_in_a_state_is_not_the_figures_state(self):  # AEP's release of 30 July 2026
+        r, _ = read(find("aep", "primarily in Texas, bringing total contracted load growth", filed="2026-07-30"))
+>       self.assertEqual((r["69"]["x_state"], r["69"]["x_state_basis"]), ("", "not stated"))
+E       AssertionError: Tuples differ: ('TX', 'named in the sentence') != ('', 'not stated')
+E       
+E       First differing element 0:
+E       'TX'
+E       ''
+E       
+E       - ('TX', 'named in the sentence')
+E       + ('', 'not stated')
+
+tests\test_session26020_c940_mend13.py:450: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFortyOne::test_primarily_in_a_state_is_not_the_figures_state
+1 failed, 76 deselected in 0.28s

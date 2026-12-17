@@ -104,7 +104,7 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      40  rounds of mends to the reader (mend_reader.py is round 1)
+                                      41  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
@@ -141,6 +141,7 @@
                                        1  mend 38: rows of table37 not in table38
                                        0  mend 39: rows of table38 not in table39
                                        0  mend 40: rows of table39 not in table40
+                                       0  mend 41: rows of table40 not in table41
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -176,4 +177,5 @@
                                        1  tests of mend 38
                                        1  tests of mend 39
                                        3  tests of mend 40
-                                     170  tests passed (chain 925's and 940's)
+                                       1  tests of mend 41
+                                     171  tests passed (chain 925's and 940's)

@@ -2,7 +2,7 @@
 
 1. **Rows:** 1,007 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 989 figures: asked 375, in study 43, under agreement 359, in service 24, not stated 188; and 18 "none named".
-   - Written internal under the data lock at 11:55 UTC. Validator PASS. All 768 of the generic reader's rows found again in the filing's text.
+   - Written internal under the data lock at 11:58 UTC. Validator PASS. All 768 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (60 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -30,6 +30,14 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 11:58 UTC
+
+- **C940-52, the state field checked; mend 41; the table written again** (table41):
+  - No row's state differs from its named company's one state (EIA-861). Of the rows whose state the sentence named (174), the unusual pairs were read (11): 4 right, 7 not right.
+  - Mended (mend 41, 1 test, 171 pass): states named after "primarily in" (or "mostly", "largely") are where most of a figure is, not its state. AEP's 69 GW and 6 GW (30 July 2026) no longer read Texas; three AEP rows that read "several named" now read not stated.
+  - Not mended: a slide's state named elsewhere on the slide (Black Hills's 600 MW reads Colorado; FirstEnergy's 11 GW, Pennsylvania; NextEra's 15 GW, Virginia; the merged 130 GW, Virginia); Alliant's "total contracted data center demand is now approximately 3.4 GW", beside a 370 MW agreement "in Iowa", reads Iowa. A first draft for slides changed 101 rows and was dropped (Known limits).
+  - Table41: 1,007 rows, 768 found again, PASS. Written under the data lock at 11:57:54 to 11:57:59 UTC (sha256 in `runs/c940/table41.sha256`). No stage changed.
 
 ## 11:56 UTC
 
@@ -414,7 +422,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 238 checks on table40, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 238 checks on table41, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: 17 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 24 do not.
@@ -435,7 +443,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 170 now, with mends 15 to 40).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 171 now, with mends 15 to 41).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
@@ -448,6 +456,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - A slide naming several companies can give a figure the filer's own company rather than the one it names. The NextEra and Dominion merger slides give FPL's "8 GW of large load at FPL"; in Dominion's copy the reader names Dominion Energy South Carolina. The row's `x_whose` says "another body's, by the sentence". Mending it would mean reading company and state within a clause of a slide, a wider change than one fault warrants.
 - A figure beside another figure of the same document can be dropped when it has no load word of its own: FPL's "advanced discussions on 12 GW", of its 21 GW of interest, which is kept (eye8 D5).
 - A figure whose company comes from the sentences before can take one of two companies named there together: PPL's "2.3 GW of this load" under signed reimbursement agreements (6 November 2026), LG&E's and KU's, is named to KU.
+- A slide's state named anywhere on the slide can be a figure's state: Black Hills's "600 MW of data center demand" (Wyoming's) reads Colorado, from a storage bullet; FirstEnergy's "11+ GWs beyond 2029" and NextEra's "15 GW of large load hubs" take a state from elsewhere on their slides. Counting a state only inside the figure's own bullet changed 101 rows and took Montana from NorthWestern's own customers, so it was not kept.
 - An option to expand takes the stage of the agreement that holds it: Black Hills's 2022 option to expand to 75 MW reads as under agreement.
 - AES Indiana's "generation resources ... sufficient to provide 390 MW of new load" is kept as load not stated (three filings): what the generation would serve.
 - NextEra's "signed definitive agreements for three federal hub projects ... totaling approximately 16.5 GW" (21 October 2026) is kept under agreement; the sentence does not say whether the 16.5 GW is load or generation.

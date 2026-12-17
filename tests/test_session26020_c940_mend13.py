@@ -444,5 +444,11 @@ class TestMendForty(unittest.TestCase):  # session 26023, the utility of every r
         self.assertEqual(r["nine"]["parties"], "Southern Co")
 
 
+class TestMendFortyOne(unittest.TestCase):  # session 26023, the state field
+    def test_primarily_in_a_state_is_not_the_figures_state(self):  # AEP's release of 30 July 2026
+        r, _ = read(find("aep", "primarily in Texas, bringing total contracted load growth", filed="2026-07-30"))
+        self.assertEqual((r["69"]["x_state"], r["69"]["x_state_basis"]), ("", "not stated"))
+
+
 if __name__ == "__main__":
     unittest.main()
