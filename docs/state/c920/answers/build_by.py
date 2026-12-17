@@ -253,6 +253,10 @@ def main():
         set_("q1482", f, f"{k}_days_{y}", len(gg)); set_("q1482", f, f"{k}_mean_mw_{y}", float(gg.mw.mean())); set_("q1482", f, f"{k}_basis_{y}", " ".join(sorted(set(gg.x_basis))))
         rows.append(row(T2, "eia930:HQT-ISNE" if k == "hqt" else "eia930:ISNE-NBSO", "interchange_mwh", f"{y}-12-01T00:00:00Z", float(gg.mw.mean()),
                         f"{'Hydro-Quebec' if k == 'hqt' else 'New Brunswick'} to New England: mean MW, 1 to 14 December {y} (Eastern days)", f"{k} {y}"))
+        if k == "hqt":
+            set_("q1482", f, f"hqt_days_in_{y}", int((gg.mw > 0).sum()))
+            for t_, w_ in zip(gg.ts_utc, gg.mw):
+                rows.append(row(T2, "eia930:HQT-ISNE", "interchange_mwh", t_, float(w_), f"Hydro-Quebec to New England: mean MW over the day, {t_[:10]} (Eastern day)", f"hqt day {t_[:10]}"))
     A["q1482"]["tables"].append(T2)
     A["q1482"]["sentence"] = (f"From 1 to 14 December 2026 New England took {f['mean_mw_2026']:,.0f} MW from Canada on average, where in 2025 it sent {-f['mean_mw_2025']:,.0f} MW "
                               f"the other way, and took between {min(f['mean_mw_' + str(y)] for y in range(2018, 2025)):,.0f} and "
@@ -529,7 +533,13 @@ def main():
     YL = max(y for (p, y) in g2.index if p == "METUPUS1" and g2.loc[(p, y), "size"] == 12 and ("MNGUPUS1", y) in g2.index and g2.loc[("MNGUPUS1", y), "size"] == 12)
     PN2 = {p: n_.replace("U.S. Product Supplied of ", "").replace(" (Thousand Barrels)", "") for p, n_ in zip(d2.p, d2.node)}
     rows += [row(T, f"eia_product_supplied:{p}", "product_supplied", f"{YL}-01-01T00:00:00Z", float(g2.loc[(p, YL), "sum"]),
-                 f"US: {PN2[p]}, January to December {YL}, the newest full year the table splits gas liquids (thousand barrels)", f"{p} {YL}") for p in ("METUPUS1", "MNGUPUS1")]
+                 f"US: {PN2[p]}, January to December {YL}, the newest full year the table splits gas liquids (thousand barrels)", f"{p} {YL} year") for p in ("METUPUS1", "MNGUPUS1")]
+    d3 = ser(T, lambda x: (x.variable == "product_supplied") & x.entity.isin(["eia_product_supplied:MNGUPUS1", "eia_product_supplied:MGFUPUS1"])
+             & (x.ts_utc.str[:4] >= "2019") & (x.ts_utc.str[:4] <= "2026") & (x.ts_utc.str[5:7] <= "07"), extra=["node"])
+    d3["p"] = d3.entity.str.split(":").str[1]; d3["y"] = d3.ts_utc.str[:4]
+    g3 = d3.groupby(["p", "y"]).v.agg(["sum", "size"])
+    rows += [row(T, f"eia_product_supplied:{p}", "product_supplied", f"{y}-01-01T00:00:00Z", float(g3.loc[(p, y), "sum"]), f"US: {PN[p]}, January to July {y} (thousand barrels)", f"{p} {y}")
+             for (p, y) in g3.index if y not in ("2019", "2026")]
     f = answer("q1495", QT["q1495"], "", [], rows, [T],
                "EIA's Petroleum Supply Monthly: product supplied, the US, thousand barrels in January to July over the days of those months, at EIA's first level of "
                "products (hydrocarbon gas liquids hold propane, ethane and the butanes). Product supplied is what leaves primary stocks for use, EIA's measure "
@@ -544,6 +554,9 @@ def main():
                 CH[p] = b - a
     set_("q1495", f, "products_held", len(CH)); set_("q1495", f, "largest_rise", fmax(CH)); set_("q1495", f, "largest_fall", fmin(CH))
     set_("q1495", f, "count_rose", len([p for p in CH if CH[p] > 0]))
+    for (p, y) in g3.index:
+        if g3.loc[(p, y), "size"] == 7:
+            set_("q1495", f, f"janjul_kbd_{y}_{p}", float(g3.loc[(p, y), "sum"]) / sum(calendar.monthrange(int(y), m)[1] for m in range(1, 8)))
     set_("q1495", f, "ethane_last_year", int(YL))
     set_("q1495", f, "ethane_share_of_hgl_last_year", 100 * float(g2.loc[("METUPUS1", YL), "sum"]) / float(g2.loc[("MNGUPUS1", YL), "sum"]))
     r_, fl = fmax(CH), fmin(CH)

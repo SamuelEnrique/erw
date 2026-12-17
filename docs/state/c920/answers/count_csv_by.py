@@ -217,12 +217,17 @@ def q1482():
     for y in sorted(s):
         put("q1482", f"hours_{y}", n[y]); put("q1482", f"mean_mw_{y}", s[y] / n[y])
     tie = collections.defaultdict(float); nd = collections.Counter(); side = collections.defaultdict(set)
+    din = collections.Counter()
     for r in rows("interchange_pair_daily"):
         if r["entity"] in ("eia930:HQT-ISNE", "eia930:ISNE-NBSO") and in_dec(r["ts_utc"], 14):
             k = ("hqt" if "HQT" in r["entity"] else "nbso", r["ts_utc"][:4]); sg = 1 if k[0] == "hqt" else -1
             tie[k] += sg * float(r["value"]) / 24; nd[k] += 1; side[k].add(r["x_basis"])
+            if k[0] == "hqt":
+                din[k[1]] += float(r["value"]) > 0
     for k in sorted(tie):
         put("q1482", f"{k[0]}_days_{k[1]}", nd[k]); put("q1482", f"{k[0]}_mean_mw_{k[1]}", tie[k] / nd[k]); put("q1482", f"{k[0]}_basis_{k[1]}", " ".join(sorted(side[k])))
+        if k[0] == "hqt":
+            put("q1482", f"hqt_days_in_{k[1]}", din[k[1]])
 
 
 def q1483():
@@ -442,6 +447,12 @@ def q1495():
     for e, k, t, v in fast("eia_product_supplied_monthly", lambda e, k, t: k == "product_supplied" and e.split(":")[1] in ("METUPUS1", "MNGUPUS1")):
         e2[(e.split(":")[1], t[:4])] += v; m2[(e.split(":")[1], t[:4])] += 1
     yl = max(y for (p, y) in m2 if p == "METUPUS1" and m2[(p, y)] == 12 and m2[("MNGUPUS1", y)] == 12)
+    e3 = collections.defaultdict(float); m3 = collections.Counter()
+    for e, k, t, v in fast("eia_product_supplied_monthly", lambda e, k, t: k == "product_supplied" and e.split(":")[1] in ("MNGUPUS1", "MGFUPUS1") and "2019" <= t[:4] <= "2026" and t[5:7] <= "07"):
+        e3[(e.split(":")[1], t[:4])] += v; m3[(e.split(":")[1], t[:4])] += 1
+    for (p, y) in sorted(e3):
+        if m3[(p, y)] == 7:
+            put("q1495", f"janjul_kbd_{y}_{p}", e3[(p, y)] / sum(calendar.monthrange(int(y), m)[1] for m in range(1, 8)))
     put("q1495", "ethane_last_year", int(yl)); put("q1495", "ethane_share_of_hgl_last_year", 100 * e2[("METUPUS1", yl)] / e2[("MNGUPUS1", yl)])
 
 

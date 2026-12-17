@@ -1,5 +1,5 @@
 # Chain 920, q1495: Of the petroleum products EIA lists, which grew the most in barrels a day from January to July 2026 against the same months of 2019, and which fell the most?
-# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:39:01Z
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:50:01Z
 # Careful: EIA's Petroleum Supply Monthly: product supplied, the US, thousand barrels in January to July over the days of those months, at EIA's first level of products (hydrocarbon gas liquids hold propane, ethane and the butanes). Product supplied is what leaves primary stocks for use, EIA's measure of consumption; 2026's months are EIA's, newest to July. The table splits gas liquids into ethane, propane and the rest only to 2021: the answer gives ethane's share of their total in the newest full year split.
 # eia_product_supplied_monthly: Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19
 # eia_product_supplied_monthly: Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/
@@ -39,5 +39,17 @@ eia_product_supplied_monthly,eia_product_supplied:MTTUPUS1,product_supplied,2019
 eia_product_supplied_monthly,eia_product_supplied:MTTUPUS1,product_supplied,2026-01-01T00:00:00Z,4371350.0,"US: Crude Oil and Petroleum Products, January to July 2026 (thousand barrels)",MTTUPUS1 2026
 eia_product_supplied_monthly,eia_product_supplied:MWXUPUS1,product_supplied,2019-01-01T00:00:00Z,1166.0,"US: Waxes, January to July 2019 (thousand barrels)",MWXUPUS1 2019
 eia_product_supplied_monthly,eia_product_supplied:MWXUPUS1,product_supplied,2026-01-01T00:00:00Z,1196.0,"US: Waxes, January to July 2026 (thousand barrels)",MWXUPUS1 2026
-eia_product_supplied_monthly,eia_product_supplied:METUPUS1,product_supplied,2021-01-01T00:00:00Z,659791.0,"US: Ethane-Ethylene, January to December 2021, the newest full year the table splits gas liquids (thousand barrels)",METUPUS1 2021
-eia_product_supplied_monthly,eia_product_supplied:MNGUPUS1,product_supplied,2021-01-01T00:00:00Z,1255644.0,"US: Hydrocarbon Gas Liquids, January to December 2021, the newest full year the table splits gas liquids (thousand barrels)",MNGUPUS1 2021
+eia_product_supplied_monthly,eia_product_supplied:METUPUS1,product_supplied,2021-01-01T00:00:00Z,659791.0,"US: Ethane-Ethylene, January to December 2021, the newest full year the table splits gas liquids (thousand barrels)",METUPUS1 2021 year
+eia_product_supplied_monthly,eia_product_supplied:MNGUPUS1,product_supplied,2021-01-01T00:00:00Z,1255644.0,"US: Hydrocarbon Gas Liquids, January to December 2021, the newest full year the table splits gas liquids (thousand barrels)",MNGUPUS1 2021 year
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS1,product_supplied,2020-01-01T00:00:00Z,1684168.0,"US: Finished Motor Gasoline, January to July 2020 (thousand barrels)",MGFUPUS1 2020
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS1,product_supplied,2021-01-01T00:00:00Z,1839375.0,"US: Finished Motor Gasoline, January to July 2021 (thousand barrels)",MGFUPUS1 2021
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS1,product_supplied,2022-01-01T00:00:00Z,1863347.0,"US: Finished Motor Gasoline, January to July 2022 (thousand barrels)",MGFUPUS1 2022
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS1,product_supplied,2023-01-01T00:00:00Z,1890983.0,"US: Finished Motor Gasoline, January to July 2023 (thousand barrels)",MGFUPUS1 2023
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS1,product_supplied,2024-01-01T00:00:00Z,1907192.0,"US: Finished Motor Gasoline, January to July 2024 (thousand barrels)",MGFUPUS1 2024
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS1,product_supplied,2025-01-01T00:00:00Z,1891127.0,"US: Finished Motor Gasoline, January to July 2025 (thousand barrels)",MGFUPUS1 2025
+eia_product_supplied_monthly,eia_product_supplied:MNGUPUS1,product_supplied,2020-01-01T00:00:00Z,660429.0,"US: Hydrocarbon Gas Liquids, January to July 2020 (thousand barrels)",MNGUPUS1 2020
+eia_product_supplied_monthly,eia_product_supplied:MNGUPUS1,product_supplied,2021-01-01T00:00:00Z,714359.0,"US: Hydrocarbon Gas Liquids, January to July 2021 (thousand barrels)",MNGUPUS1 2021
+eia_product_supplied_monthly,eia_product_supplied:MNGUPUS1,product_supplied,2022-01-01T00:00:00Z,732216.0,"US: Hydrocarbon Gas Liquids, January to July 2022 (thousand barrels)",MNGUPUS1 2022
+eia_product_supplied_monthly,eia_product_supplied:MNGUPUS1,product_supplied,2023-01-01T00:00:00Z,726953.0,"US: Hydrocarbon Gas Liquids, January to July 2023 (thousand barrels)",MNGUPUS1 2023
+eia_product_supplied_monthly,eia_product_supplied:MNGUPUS1,product_supplied,2024-01-01T00:00:00Z,767147.0,"US: Hydrocarbon Gas Liquids, January to July 2024 (thousand barrels)",MNGUPUS1 2024
+eia_product_supplied_monthly,eia_product_supplied:MNGUPUS1,product_supplied,2025-01-01T00:00:00Z,818176.0,"US: Hydrocarbon Gas Liquids, January to July 2025 (thousand barrels)",MNGUPUS1 2025

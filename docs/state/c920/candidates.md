@@ -4371,7 +4371,7 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y74.md`. The round is 
 ## Part BY: the 20 answers (q1481 to q1500)
 
 - **Answers:** questions in `questions_by.md`, written before any figure of their tables was opened, each table's variables and span listed first; answers in `answers/q1481` to `q1500` (CSV, Python, Stata), `answersBY.json`, built by `build_by.py`.
-- **Route 2:** `count_csv_by.py`, written and committed before route 1's code: 434 figures at first, 436 after round Y75's checks (ethane's share of the gas liquids in 2021); 0 differ.
+- **Route 2:** `count_csv_by.py`, written and committed before route 1's code: 434 figures at first, 436 after round Y75's checks (ethane's share of the gas liquids in 2021), 461 with the specs' series (Hydro-Quebec's days, gas liquids and gasoline each year); 0 differ.
 - **Columns that would have misled, mended before any reader:** CAISO's spinning reserve price for its system region is $0 nearly every hour, so q1484 sums the two regions; ERCOT's ORDC adders ended on 4 December 2025, so q1483's 2026 figure is the adder that followed.
 - **Names from the tables:** balancing authorities by EIA-930's own names (`ba_boundaries`), not glosses.
 - **Scored for round Y75:** q1482, q1481, q1485, q1491, q1489, q1497, q1495, q1492 and q1498.
@@ -4379,7 +4379,7 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y74.md`. The round is 
 
 ## Round Y75: three kept for the trade
 
-The full record is `docs/reviews/yearend-2026-12-15/round_y75.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Three meet the trade rule and all three are kept after their faults were checked and mended. T6 (energy spending for each resident) passed R4 in every draw, but no professional stopped and every reader called "per resident" misleading. The next finding number is Y89.
+The full record is `docs/reviews/yearend-2026-12-15/round_y75.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Three meet the trade rule and all three are kept after their faults were checked and mended. T6 (energy spending for each resident) passed R4 in every draw, but no professional stopped and every reader called "per resident" misleading. Specs: `docs/state/c920/posts/build_specs_by.py` (6 specs, 86 checks, 0 differ). The next finding number is Y89.
 
 ### Y86 (q1482): New England's power from Hydro-Quebec, December
 
@@ -4394,8 +4394,8 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y75.md`. The round is 
 - **Source line:** "Source: U.S. EIA, Hourly Electric Grid Monitor (EIA-930), ISO New England's interchange with Hydro-Quebec and New Brunswick; via ERW (interchange_pair_daily, eia930_region_pair_hourly)."
 - **Be careful about:** only ISO New England reports these ties (Canadian authorities do not file EIA-930); the two ties summed differ from the hourly region pair by 3 to 27 MW a year; UTC days; no cause given.
 - **Two charts:**
-  - `ne_hq_tie_dec_bars`: Hydro-Quebec's tie, the mean MW into New England, 1 to 14 December, each year from 2018 to 2026 (below zero, out).
-  - `ne_canada_ties_dec_run`: both ties, 1 to 14 December, each year from 2018 to 2026.
+  - `ne_hq_tie_days_bars`: the days of 1 to 14 December on which power flowed from Hydro-Quebec into New England, each year from 2018 to 2026 (14 every year to 2024, 7 in 2025, 9 in 2026).
+  - `ne_hq_canada_ties_run`: the mean flow on each tie, 1 to 14 December, each year from 2018 to 2026 (below zero, out).
 
 ### Y87 (q1498): ERCOT's battery revenue per MW, by duration
 
@@ -4409,8 +4409,8 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y75.md`. The round is 
 - **Source line:** "Source: ERCOT, 60-day disclosure reports (energy storage resources); the ERW's sums, real-time energy at the hub average's price; via ERW (ercot_storage_rt_monthly)."
 - **Be careful about:** not what any battery was paid (contracts outside the market and most settlement charges left out); a class is a floor on hours; the 4-hour class holds 6 resources; 2026 to 27 August.
 - **Two charts:**
-  - `ercot_esr_class_per_mw_bars`: revenue per MW, February to August 2026 together, by class and the fleet.
-  - `ercot_esr_class_month_run`: revenue per MW each month, by class, February to August 2026.
+  - `ercot_esr_class_per_mw_bars`: revenue per MW, February to August 2026 together: under 2 hours, 2 to 4 hours and the fleet (the 4-hour class, 6 batteries, left out and said).
+  - `ercot_esr_class_month_run`: revenue per MW each month, under 2 hours and 2 to 4 hours, February to August 2026.
 
 ### Y88 (q1495): gas liquids up, gasoline down, against 2019
 
@@ -4425,8 +4425,8 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y75.md`. The round is 
 - **Source line:** "Source: U.S. EIA, Petroleum Supply Monthly, product supplied; via ERW (eia_product_supplied_monthly)."
 - **Be careful about:** product supplied, EIA's measure, not end use; which part of 2026's rise is ethane the table cannot say; January to July only.
 - **Two charts:**
-  - `products_change_2019_bars`: each product's change in thousand barrels a day, January to July, 2026 against 2019.
-  - `hgl_gasoline_month_run`: gas liquids and finished motor gasoline each month, 2019 and 2026, January to July.
+  - `hgl_janjul_bars`: gas liquids, million barrels a day, January to July, each year from 2019 to 2026.
+  - `hgl_gasoline_janjul_run`: gas liquids and finished motor gasoline, January to July, each year from 2019 to 2026.
 
 ### Dead in Part BY
 
