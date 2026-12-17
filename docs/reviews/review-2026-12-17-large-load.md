@@ -38,6 +38,14 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 18:10 UTC
 
+- **C940-249, stage bases on table123: the rare ones read whole; no change.** The sentence 484, the reader's measure (chain 900's) 162, the figure before 65 (C940-209), the sentence before 42 (C940-208), PG&E's deck stage labels 42, none (not stated and none named) 169. The 14 others, all right:
+  - the table's heading (7): Oncor's labelled request tables of 5 November 2025 and 26 February 2026, "Active Requests Load", each row its own label and figure (Oil + Gas 4 GW, Utility + Government 3 GW, Manufacturing 5 GW, Other 4 GW; Data Center / IT 255 GW);
+  - the chart's label in its place (2): Oncor's 21 GW "Studied Load" and 10 GW "Energized" of 5 November 2026 (mend 104);
+  - chain 900's stage column (4): NorthWestern's letters of intent of February and July 2025, whose words lie outside the part of the sentence that reader kept;
+  - another sentence of the same document (1): Exelon's 17 GW pipeline of 12 February 2025 (mend 120).
+
+## 18:10 UTC
+
 - **C940-248, the rows whose state a mend's rule gives, other than the text before (table123; `runs/c940/state_from_context.py TABLE BASIS`, `runs/c940/probe_ns/state_basis_*123.out`): 102 rows; all right or already ruled; no change.**
   - A list's heading (46 rows, mend 94): NorthWestern's slides of November 2025 to November 2026, each item under "Montana Large-Load Opportunities" (MT); their stages were read item by item (C940-137).
   - A state commission the sentence names (32, mend 85): MDU's NDPSC and SDPUC agreements (ND, SD), NIPSCO's IURC contracts (IN), FirstEnergy's PAPUC slide (PA), PGE's OPUC docket (OR), WEC's PSCW slides (WI), PG&E's 1.8 GW "Large load beyond initial" (CA, mend 119).
