@@ -700,6 +700,11 @@ def place(s, ctx, pos, slug, ops, ul):
         lo = max([0] + [i for i in sq if i <= pos])
         hi = min([len(s_st)] + [i for i in sq if i > pos])
         s_st = " " * lo + s_st[lo:hi] + " " * (len(s_st) - hi)
+        sub = [i for i in range(lo, hi) if s_st[i] == "\u27a2"]  # mend 105: the heading, and the figure's own sub-bullet
+        if sub and pos > sub[0]:
+            a5 = max(i for i in sub if i <= pos)
+            b5 = min([hi] + [i for i in sub if i > pos])
+            s_st = s_st[:sub[0]] + " " * (a5 - sub[0]) + s_st[a5:b5] + " " * (len(s_st) - b5)
     sts = [code for nm, code in STATES.items() if re.search(r"(?<!West )\b" + nm + r"\b(?! Power| Electric| Public| Energy| Gas| Utilities| Edison)", s_st)]
     sts += ["WA"] if WA_NAME.search(s_st) else []  # mend 95
     par = ul.get(slug, {})

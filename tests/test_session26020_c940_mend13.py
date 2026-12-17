@@ -1116,5 +1116,17 @@ class TestMendHundredFour(unittest.TestCase):  # session 26023, the "in service"
         self.assertNotEqual(sk.get("19 GW"), self.WHY)
 
 
+class TestMendHundredFive(unittest.TestCase):  # session 26023, eye read 52 K32
+    def test_a_state_in_another_sub_bullet_is_not_the_figures(self):  # FirstEnergy, 1 June 2026: "Ohio: ... filed" beside it
+        r, _ = read(find("firstenergy", "Data Centers: 32% increase in contracted demand; Up to 5.6 GW", filed="2026-06-01"))
+        self.assertEqual(r["5.6"]["x_state"], "")
+
+    def test_the_figures_own_sub_bullet_keeps_it(self):  # guard: the state written into the figure's own sub-bullet
+        rec = find("firstenergy", "Data Centers: 32% increase in contracted demand; Up to 5.6 GW", filed="2026-06-01")
+        s = rec["sentence"].replace("Data Centers: 32% increase", "Ohio Data Centers: 32% increase")
+        out, _ = R.rows_of(dict(rec, sentence=s), OPS, UL, PAR)
+        self.assertEqual({x["x_state"] for x in out if x["x_value_as_written"] == "5.6"}, {"OH"})
+
+
 if __name__ == "__main__":
     unittest.main()

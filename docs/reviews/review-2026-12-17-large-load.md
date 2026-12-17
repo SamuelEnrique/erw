@@ -34,6 +34,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:45 UTC
+
+- **C940-159, eye read 52 (table104, seed 94052); mend 105; a trial mend not kept** (`runs/c940/eye52/`):
+  - Kept rows: 49 of 60 right; 2 not right; 8 Known limits (Port Washington named by its city, five times; a NorthWestern slide with no Montana heading, twice; ERCOT's Permian forecast); 1 not sure (AES's 310 MW, as before).
+  - Not right (K32): FirstEnergy's deck of 30 July 2025, "■ Significant, long-term investment opportunities ➢ Significant investments across Pennsylvania distribution and transmission ... ➢ Data Center demand in the pipeline continues to increase; 11+ GWs beyond 2029". The 11 GW is FirstEnergy's in all; PA came from another sub-bullet.
+  - **Mend 105:** inside a ■ section (mend 101), a state counts only in the ■ heading or in the figure's own ➢ sub-bullet. 2 rows lose a state: that 11 GW (PA), and the 5.6 GW of contracted demand of 1 June 2026 (OH, from "➢ Ohio: On May 22, filed Three-Year Rate Plan"). Tests: two in `TestMendHundredFive`; 284 pass.
+  - Not right (K51), not mended: NextEra's merger deck of 18 May 2026, "includes 8 GW of large load at FPL through 2032; ... Dominion Energy South Carolina ... Dominion Energy Virginia and North Carolina". The figure is FPL's (Florida); the Dominion companies' names read as three states named, and the row has none.
+    - A trial (`runs/c940/mend_reader105_not_kept.py`) read a state right after "Energy " as part of a company's name. It gave the 8 GW North Carolina ("... Virginia and North Carolina") and a merged-deck 15 GW Florida from the parent. Not kept; the reader is as at mend 104 apart from mend 105. Added to the Known limit of a state taken from a company's name.
+  - Dropped sentences: 60 of 60 right (Black Hills's 1.8 GW now a repeat of its WY copy; Southern's nine GWs and Evergy's 1.4 GW repeats whose rows stand; AES's signed-PPA metric in an executive pay table; OPCo's fuel-cell supply contracts).
+  - Table105: 975 rows; 735 found again, 0 failed. Waits for the lock.
+
 ## 15:42 UTC
 
 - **C940-158, the stage words of the generic reader's "under agreement" and "asked" rows, grouped: no change** (table104; `runs/c940/ua_stage_words104.out`, `runs/c940/asked_stage_words104.out`):
@@ -1572,7 +1583,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## Known limits
 
-- A state taken from a company's name: Dominion's 130+ GW of the merger deck of 18 May 2026 reads VA from "Dominion Energy Virginia" in the slide's template text, though the pipeline is the combined company's in several states (C940-153).
+- A state taken from a company's name: in the NextEra and Dominion merger deck of 18 May 2026, Dominion's 130+ GW reads VA from "Dominion Energy Virginia" in the slide's template text, though the pipeline is the combined company's in several states (C940-153); FPL's 8 GW has no state, because the Dominion companies' names read as three states named (C940-159).
 
 - Two items of one chart or slide with the same value can be one row: the repeat rule joins a figure a document gives twice, and a chart that sets its labels apart from its values cannot say the two are different (Oncor's crypto and utility 3 GW of 3 March 2025; CMS's two "100 MW signed YTD"; C940-151). Oncor's "Active Requests Load" table, whose rows carry their labels, is read row by row.
 

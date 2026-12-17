@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 15:45 UTC (session 26023): eye read 52 (49/60 kept right, 60/60 dropped); mend 105 (a state only in the figure's own sub-bullet); a trial mend not kept. Table105 built and verified (975 rows), NOT written (lock held). If this window stops here: write table105 by the same command with `runs/c940/table105` and "mends 85 to 105".
 - 15:41 UTC (session 26023): in-service rows read again; mend 104 (a chart's earlier quarter column is left out); table104 built and verified (975 rows), NOT written (lock held). If this window stops here: write table104 by the same command with `runs/c940/table104` and "mends 85 to 104".
 - 15:37 UTC (session 26023): mend 103 (a copy with no stage repeats the same figure given its stage); table103 built and verified (978 rows), NOT written (lock held). If this window stops here: write table103 by the same command with `runs/c940/table103` and "mends 85 to 103".
 - 15:35 UTC (session 26023): eye read 51 on table102 (55/60 kept right, none not right; 60/60 dropped) (C940-154). Table102 still waits for the lock.
