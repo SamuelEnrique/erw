@@ -1,5 +1,5 @@
 # Chain 920, q1186: How many American homes still had a meter read by hand in 2025 (neither a smart meter nor an automated one), against 2015?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
 # Careful: EIA-861's advanced metering file: residential meters by kind, summed over the utilities that report: AMI (smart meters, two-way), AMR (read automatically, one way, often by a passing van) and standard meters (neither; EIA renamed the heading in 2020); EIA's state adjustments left out. A standard meter is read by a person; the count is meters, not homes.
 # eia861_advanced_meters: Retrieved: 20261023T032005Z (UTC) by warehouse/connectors/eia861_meters_netmetering.py (the zips as saved by earlier runs)
 # eia861_advanced_meters: Source: eia:eia861:advanced_meters U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Advanced_Meters_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

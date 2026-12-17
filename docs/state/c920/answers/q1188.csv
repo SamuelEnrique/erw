@@ -1,5 +1,5 @@
 # Chain 920, q1188: How many new homes were permitted in America in 2025, against 2015, and what share were in buildings of five homes or more?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
 # Careful: The Census Bureau's Building Permits Survey, new housing units authorized by permits, the Bureau's estimates (with imputation), the 50 states and DC; by structure type: one unit, two, three or four, and five or more. A permit is not a start or a completion.
 # census_bps_state_annual: Retrieved: 20261024T002021Z (UTC) by warehouse/connectors/census_bps.py; the latest file retrieved 2026-10-23T23:55:56Z
 # census_bps_state_annual: Source: census:bps_state_annual U.S. Census Bureau, Building Permits Survey, annual state files, https://www2.census.gov/econ/bps/State/

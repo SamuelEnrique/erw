@@ -1,5 +1,5 @@
 # Chain 920, q1182: How much more fuel did America's gas turbines (peakers) burn for each kWh in 2025 than its combined-cycle gas plants, against 2015?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
 # Careful: EIA's Electric Power Annual: eia_heat_rates_annual holds the operating heat rate by fuel only (Table 8.1), so the gas turbines' and combined-cycle plants' are the tested heat rates by prime mover (Table 8.2, in eia_power_costs_annual), natural gas, MMBtu a MWh (Btu a kWh over 1,000): a unit's rate when tested, not as it runs. Utilities and independent power producers; combined heat and power excluded.
 # eia_heat_rates_annual: Retrieved: 20261023T140959Z (UTC) by warehouse/connectors/eia_epa_tables.py; the workbooks retrieved 2026-10-23T14:07:24Z, last modified 2026-10-19T22:54:36Z
 # eia_heat_rates_annual: Source: eia:electric_power_annual U.S. Energy Information Administration, Electric Power Annual, https://www.eia.gov/electricity/annual/

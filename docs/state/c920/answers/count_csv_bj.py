@@ -194,6 +194,10 @@ def q1185():
     put("q1185", "ps_out_change_pct", pct(o["2025"], o["1996"])); put("q1185", "ps_out_max_year", top(o)); put("q1185", "ps_out_min_year", top(o, False))
     put("q1185", "ps_mw_2025", d[("pumped_storage", "power_capacity")]["2025"]); put("q1185", "battery_out_2025", d[("battery_grid_scale", "output")]["2025"])
     put("q1185", "battery_in_2025", d[("battery_grid_scale", "input")]["2025"]); put("q1185", "battery_mw_2025", d[("battery_grid_scale", "power_capacity")]["2025"])
+    bo = d[("battery_grid_scale", "output")]
+    for y in sorted(bo):
+        put("q1185", f"battery_out_{y}", bo[y])
+    put("q1185", "first_year_battery_above", min(y for y in bo if bo[y] > o[y])); put("q1185", "battery_return_pct_2025", 100 * bo["2025"] / d[("battery_grid_scale", "input")]["2025"])
 
 
 # ---------------- BJ2. Homes, bills and supply

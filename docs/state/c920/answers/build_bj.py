@@ -229,9 +229,15 @@ def main():
     set_("q1185", f, "ps_out_change_pct", pc(o["2025"], o["1996"])); set_("q1185", f, "ps_out_max_year", first_max(o)); set_("q1185", f, "ps_out_min_year", first_min(o))
     set_("q1185", f, "ps_mw_2025", v[("pumped_storage", "power_capacity")]["2025"]); set_("q1185", f, "battery_out_2025", v[("battery_grid_scale", "output")]["2025"])
     set_("q1185", f, "battery_in_2025", v[("battery_grid_scale", "input")]["2025"]); set_("q1185", f, "battery_mw_2025", v[("battery_grid_scale", "power_capacity")]["2025"])
+    bo = v[("battery_grid_scale", "output")]
+    for y in sorted(bo):
+        set_("q1185", f, f"battery_out_{y}", bo[y])
+    set_("q1185", f, "first_year_battery_above", min(y for y in bo if bo[y] > o[y])); set_("q1185", f, "battery_return_pct_2025", 100 * bo["2025"] / v[("battery_grid_scale", "input")]["2025"])
     A["q1185"]["sentence"] = (f"Britain's pumped storage put {f['ps_out_2025'] / 1e6:.2f} TWh back into the grid in 2025, {f['ps_return_pct_2025']:.0f}% of the {f['ps_in_2025'] / 1e6:.2f} TWh "
                               f"it took to pump, and the least of the 30 years held ({f['ps_out_change_pct']:+.0f}% on 1996; the most in {f['ps_out_max_year']}). Grid batteries put back "
-                              f"{f['battery_out_2025'] / 1e6:.2f} TWh.")
+                              f"{f['battery_out_2025'] / 1e6:.2f} TWh, more than pumped storage for the first time.")
+
+    assert f["first_year_battery_above"] == "2025"
 
     # ================= BJ2. Homes, bills and supply
     # ---------------- q1186

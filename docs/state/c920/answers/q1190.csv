@@ -1,5 +1,5 @@
 # Chain 920, q1190: How much of California's electricity came from coal in 2025, against 2009?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
 # Careful: The California Energy Commission's Total System Electric Generation: in-state generation and imports by fuel, MWh (the Commission's GWh), 2009 to 2025; coal is mostly imported power from coal plants out of state; unspecified imports are not given a fuel.
 # cec_total_system_generation_annual: Retrieved: 20261023T230010Z (UTC) by warehouse/connectors/cec_total_system.py; the workbook retrieved 2026-10-23T21:44:27Z
 # cec_total_system_generation_annual: Source: cec:total_system_electric_generation California Energy Commission, Energy Almanac, Total System Electric Generation, https://www.energy.ca.gov/media/7311

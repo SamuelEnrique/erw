@@ -1,5 +1,5 @@
 # Chain 920, q1193: How much of America's coal came from surface mines in 2024, against 2001?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
 # Careful: EIA's coal production by mine type, the US, every rank, short tons: surface, underground and refuse recovery (coal recovered from old waste piles), 2001 to 2024.
 # eia_coal_production_annual: Retrieved: 20261022T105147Z (UTC) by warehouse/connectors/eia_coal_production.py; 0 requests of 8
 # eia_coal_production_annual: Source: eia:coal/aggregate-production U.S. Energy Information Administration, Annual Coal Report, state aggregates (Form EIA-7A and MSHA Form 7000-2; API v2, route coal/aggregate-production), https://www.eia.gov/coal/annual/

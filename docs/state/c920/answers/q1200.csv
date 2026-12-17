@@ -1,5 +1,5 @@
 # Chain 920, q1200: Which of Britain's neighbours sent it the most electricity in 2025, and how did Norway's flow compare with 2022?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
 # Careful: DESNZ, DUKES 2026, table 5.13: the UK's imports, exports and net imports over each interconnector, MWh (the sheet's GWh), 1998 to 2025; Ireland's two links (to Wales and to Northern Ireland) are counted apart; the link to Norway opened in 2021.
 # desnz_uk_interconnector_flows_annual: Retrieved: 20261025T182339Z (UTC) by warehouse/connectors/desnz_dukes_interconnectors.py; the workbook retrieved 2026-10-25T17:13:14Z; last modified 2026-07-29T17:20:53Z
 # desnz_uk_interconnector_flows_annual: Source: desnz:dukes_5_13_interconnectors Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.13, Net imports and utilisation of interconnectors

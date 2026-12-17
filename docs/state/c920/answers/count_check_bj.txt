@@ -357,7 +357,38 @@ q1184 total_nuclear_2024: route 2 22.83  route 1 22.83  equal
 q1184 total_nuclear_2025: route 2 23.89  route 1 23.89  equal
 q1185 battery_in_2025: route 2 2688186.508  route 1 2688186.508  equal
 q1185 battery_mw_2025: route 2 7511.631  route 1 7511.631  equal
+q1185 battery_out_1996: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_1997: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_1998: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_1999: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2000: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2001: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2002: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2003: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2004: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2005: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2006: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2007: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2008: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2009: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2010: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2011: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2012: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2013: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2014: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2015: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2016: route 2 0.0  route 1 0.0  equal
+q1185 battery_out_2017: route 2 453.9  route 1 453.9  equal
+q1185 battery_out_2018: route 2 35981.1  route 1 35981.1  equal
+q1185 battery_out_2019: route 2 81925.7  route 1 81925.7  equal
+q1185 battery_out_2020: route 2 113221.8  route 1 113221.8  equal
+q1185 battery_out_2021: route 2 93839.4  route 1 93839.4  equal
+q1185 battery_out_2022: route 2 194503.1  route 1 194503.1  equal
+q1185 battery_out_2023: route 2 765215.2  route 1 765215.2  equal
+q1185 battery_out_2024: route 2 1455172.6  route 1 1455172.6  equal
 q1185 battery_out_2025: route 2 2273655.2  route 1 2273655.2  equal
+q1185 battery_return_pct_2025: route 2 84.57951831964185  route 1 84.57951831964185  equal
+q1185 first_year_battery_above: route 2 '2025'  route 1 '2025'  equal
 q1185 ps_in_1996: route 2 2430000.0  route 1 2430000.0  equal
 q1185 ps_in_1997: route 2 2477000.0  route 1 2477000.0  equal
 q1185 ps_in_1998: route 2 2593689.0  route 1 2593689.0  equal
@@ -1158,4 +1189,4 @@ q1200 rank7: route 2 'ireland_northern_ireland'  route 1 'ireland_northern_irela
 q1200 top_share_pct: route 2 51.49261710378372  route 1 51.49261710378372  equal
 q1200 uk_imports_2025: route 2 43929487.9  route 1 43929487.9  equal
 q1200 uk_net_2025: route 2 29729757.1  route 1 29729757.1  equal
-1160 figures recounted, 0 differ
+1191 figures recounted, 0 differ

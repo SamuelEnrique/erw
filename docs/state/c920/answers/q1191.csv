@@ -1,5 +1,5 @@
 # Chain 920, q1191: How much uranium did America produce in the first half of 2026, against the first halves of 2015 to 2025?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
 # Careful: EIA's Domestic Uranium Production Report: uranium concentrate (U3O8) produced, pounds, each quarter from the second quarter of 2025 to the second of 2026 (all the table holds), and the facilities producing at each year's end from 2000. The first halves of 2015 to 2025 are not held.
 # eia_uranium_production_quarterly: Retrieved: 20261023T125455Z (UTC) by warehouse/connectors/eia_uranium_production.py; the workbooks retrieved 2026-10-23T12:52:16Z
 # eia_uranium_production_quarterly: Source: eia:uranium_production_quarterly U.S. Energy Information Administration, Domestic Uranium Production Report (Quarterly), Forms EIA-851Q and EIA-851A, https://www.eia.gov/uranium/production/quarterly/ (Release Date: August 2026)

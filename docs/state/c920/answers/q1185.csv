@@ -1,5 +1,5 @@
 # Chain 920, q1185: How much electricity did Britain's pumped storage put back into the grid in 2025, against the electricity it took to pump, and against 1996?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
 # Careful: DESNZ, DUKES 2026, table 5.16: the UK's electricity out of storage and into it, MWh (the sheet's GWh), 1996 to 2025, pumped storage and grid-scale batteries; batteries behind the meter are not counted.
 # desnz_uk_storage_annual: Retrieved: 20261025T182559Z (UTC) by warehouse/connectors/desnz_dukes_storage.py; the workbook retrieved 2026-10-25T17:17:29Z; last modified 2026-07-29T17:21:36Z
 # desnz_uk_storage_annual: Source: desnz:dukes_5_16_energy_storage Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.16, Energy storage input electricity, output electricity, and capacity overview
