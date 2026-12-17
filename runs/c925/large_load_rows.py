@@ -916,6 +916,11 @@ def rows_of(rec, ops, ul, par):
         q = QUAL.search(before[-25:])
         qual = (q.group(1) + (" (+)" if m.group(2) else "")) if q else ("+" if m.group(2) else "")
         rl = RANGE_LOW.search(before)
+        if not rl:  # session 26023 (mend 115): "ranging from approximately 2.9 to 3.9 gigawatts", "5 to 6 GW by 2035"
+            rt = re.search(r"(?<![\d.,$])(\d+(?:\.\d+)?)\s+to\s+$", before)
+            if rt and not (re.search(r"\bfrom\s+(?:approximately\s+|about\s+|~\s*)?$", before[:rt.start()], re.I) and
+                           not re.search(r"\brang\w*\s+from\s+(?:approximately\s+|about\s+|~\s*)?$", before[:rt.start()], re.I)):
+                rl = rt
         if rl and not re.fullmatch(r"(?:19|20)\d\d", rl.group(1)):  # session 26002: "5-6 GW" (DTE, K18): the row is the upper figure; the range is said
             qual = (qual + "; " if qual else "") + f"range from {rl.group(1)} (the upper figure taken)"
         cls, stage_words, stage_basis = stage_of(

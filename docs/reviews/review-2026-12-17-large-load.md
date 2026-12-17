@@ -35,6 +35,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:42 UTC
+
+- **C940-193, the qualifiers read (`runs/c940/qualifier_window.py`, table114); mend 115** (table115):
+  - The generic reader's rows with no qualifier while the 30 characters before the figure hold a qualifier word or a range: 17.
+    - 13 right: a change ("from 13 GW to 36 GW", MDU's "from 225 MW to 350 MW", Con Edison's "growing from 5 to 47 MW"); a year before "to" (AEP's "through 2030 to 69 GW"); FirstEnergy's "+8,800MW" and the like of November 2024, where "+" is the slide's sign of added load, not "more than" (8 rows); MDU's second 50 MW, "an additional 50 MW" (the "Approximately" is the first 50 MW's, which has it).
+    - 1 Known limit: Oncor's slide "from 300 MW to 2.6 GW" (2 April 2024).
+    - 3 not right, mended: Ameren's 8-K of 28 September 2026, "high load growth scenarios ranging from approximately 2.9 to 3.9 gigawatts ("GW") by 2030, 5 to 6 GW by 2035, and 6 to 9 GW by 2045". The rows took 3.9, 6 and 9 GW without saying they are the upper ends of ranges, where "5-6 GW" says it.
+  - **Mend 115:** a bare number then "to" right before the figure is the range's low end ("range from 2.9 (the upper figure taken)"), unless "from" comes before it without "ranging" (a change). 3 rows change, their qualifier only.
+  - Also settled: FirstEnergy's 7,000 MW of 8 November 2024, "not sure" in C940-54 for its date "through 2033". The slide reads "Over 7GWs of projected data center demand through 2033": the date is the figure's own. Right.
+  - 2 tests (Ameren's ranges; Con Edison's change as the guard; 1 fails before); 306 pass. Tree tests 40 passed, 6 skipped. 974 rows, 734 found again, 0 failed.
+
 ## 16:39 UTC
 
 - **C940-192, the same sentence in more than one filing, read the same way? (`runs/c940/same_sentence.py`, table114): 2 groups differ, both already decided; no change.**

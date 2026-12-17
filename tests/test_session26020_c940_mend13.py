@@ -1234,5 +1234,16 @@ class TestMendHundredFourteen(unittest.TestCase):  # session 26023, C940-191: Bl
         self.assertEqual(self.r["45"]["x_load_kind"], "not data centers (the words before it: crypto)")
 
 
+class TestMendHundredFifteen(unittest.TestCase):  # session 26023, C940-193: Ameren's IRP ranges
+    def test_ranges_written_with_to(self):
+        r, _ = read(find("ameren", "ranging from approximately 2.9 to 3.9 gigawatts", filed="2026-09-28"))
+        self.assertEqual(r["3.9"]["x_qualifier"], "range from 2.9 (the upper figure taken)")
+        self.assertEqual(r["6"]["x_qualifier"], "range from 5 (the upper figure taken)")
+
+    def test_growing_from_is_a_change_not_a_range(self):  # guard: Con Edison's bus terminal
+        r, _ = read(find("coned", "Port Authority Bus Terminal, growing from 5 to 47 MW", filed="2026-11-05"))
+        self.assertEqual(r["47"]["x_qualifier"], "")
+
+
 if __name__ == "__main__":
     unittest.main()
