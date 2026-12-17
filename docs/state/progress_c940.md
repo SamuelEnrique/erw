@@ -18,6 +18,8 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- **17:49 UTC.** C940-230 to C940-232, no mend: eye reads 68 and 69 (56 and 60, 51 and 60 of 60, the rest Known limits); one figure with two statuses in one document (3, as C940-155); the figures left out that changed since table84 (42 new, 2 gone, each from a mend; every repeat has a kept row). The steps after table120's write are in `runs/c940/after_write120.md` (with `runs/c940/opening120.py` for the review's opening lines); the lock is still the daily run's.
+
 - **17:44 UTC.** C940-224 to C940-229, no mend: eye reads 66 and 67 (53 and 59, 52 and 60 of 60, the rest Known limits); the 159 not-stated rows again by group; every row changed since table104 and every large row changed since table52 traced to its mend; each company's states; PG&E decks outside chain 900's table (none loses a figure). WEC's I-94 rows and CenterPoint's Houston rows added to the no-state Known limit. The lock is still the daily run's: table120 (mends 85 to 120) waits to be written. Next: further eye reads and probes; write table120 once the lock is free.
 
 - **17:37 UTC.** C940-221 and C940-222: the builder's drops for chain 900's readers lose nothing (60 of 60); eye read 65 (53 and 59 of 60, the rest Known limits); mend 120 (Exelon's 17 GW of 12 February 2025, asked from the deck's own "large load pipeline"); PG&E's deck of 24 April 2025 added to Known limits. table120: 978 rows, 738 found again, 316 tests pass. **If this window stops here:** as at 17:30, but write `runs/c940/table120` ("mends 85 to 120").
