@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 22:37 UTC: C940-370: blind first passes against settled verdicts (1,688 of 1,771 as settled), no change. If this window stops here: table138 is written; landing rows C940-70 to C940-78 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94142, closed by close_eye.py) on table138.
 - 22:36 UTC: C940-369: eye read 141, kept 52/60 (8 differences, all mine), dropped 60/60, both blind. If this window stops here: table138 is written; landing rows C940-70 to C940-78 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94142, closed by close_eye.py) on table138.
 - 22:34 UTC: C940-368: eye read 140, kept 58/60, dropped 60/60, both blind (each difference mine). If this window stops here: table138 is written; landing rows C940-70 to C940-78 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94141, closed by close_eye.py) on table138.
 - 22:33 UTC: C940-367: eye read 139, kept 60/60, dropped 60/60, both blind. If this window stops here: table138 is written; landing rows C940-70 to C940-78 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94140, closed by close_eye.py) on table138.

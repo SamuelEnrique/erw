@@ -1,0 +1,73 @@
+blind first passes read: 30 eye107 to eye141
+row reads: 1771 distinct rows: 683
+  settled known limits: 298 reads, 248 as settled
+  settled not sure: 115 reads, 111 as settled
+  settled right: 1358 reads, 1329 as settled
+differences (settled -> blind): {('right', 'not sure'): 15, ('not sure', 'right'): 3, ('right', 'known limits'): 14, ('known limits', 'right'): 41, ('known limits', 'not sure'): 9, ('not sure', 'known limits'): 1}
+
+rows a blind pass read differently at least as often as it agreed (2 or more reads):
+  01c607a4766476ef cms 2026-10-27 mw=450 settled=known limits blind=['right', 'known limits']
+     basis: settled by hand: listed: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts)
+  0e19ed874dddddce exelon 2026-07-30 mw=1000 settled=right blind=['not sure', 'not sure', 'right']
+     basis: 7 eye read(s) agree
+  19ce3c03e20c36fb centerpoint 2026-10-27 mw=2000 settled=known limits blind=['known limits', 'right']
+     basis: settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+  1a906fd49ef82211 sempra 2026-11-05 mw=6000 settled=right blind=['not sure', 'right']
+     basis: 4 eye read(s) agree
+  238fcf0eb13eb412 centerpoint 2026-02-19 mw=10000 settled=known limits blind=['right', 'right', 'known limits']
+     basis: settled by hand: listed (C940-229, C940-315): CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no state; the same sentence's 3.5 GW and the same chart's 60 GW were already settled so, and eye reads before C940-3
+  27afc3bd13e4c35b wec 2026-03-02 mw=2600 settled=known limits blind=['right', 'known limits']
+     basis: settled by hand: listed (C940-323): WEC's 'Demand Update Based on Microsoft's new update in January 2026: ... bringing forecasted demand in I-94 corridor to 2.6 GW' (decks of 6 February, 2 March and 1 April 2026), large load with data centers not named, as the
+  3b44876e6595de50 centerpoint 2026-04-23 mw=10000 settled=right blind=['not sure', 'right']
+     basis: 5 eye read(s) agree
+  3f4b4fdc9696244e wec 2026-11-06 mw=400 settled=right blind=['known limits', 'right']
+     basis: 5 eye read(s) agree
+  50298c1c2edae985 wec 2026-12-04 mw=3200 settled=known limits blind=['not sure', 'known limits']
+     basis: settled by hand: listed: a data-center company named without 'data center' (WEC's footnotes naming Microsoft and Oracle, WEC's Microsoft 500 MW)
+  532cb8f5a27a2b8d firstenergy 2024-11-08 mw=17500 settled=known limits blind=['not sure', 'right', 'known limits', 'known limits', 'right']
+     basis: settled by hand: listed: a figure's kind can come from the next bullet (FirstEnergy's +17,500MW)
+  5f4f0e4b4c694811 wec 2026-04-01 mw=500 settled=known limits blind=['right', 'known limits']
+     basis: settled by hand: listed: a data-center company named without 'data center' (WEC's footnotes naming Microsoft and Oracle, WEC's Microsoft 500 MW)
+  618240a76382e99f cms 2026-10-27 mw=100 settled=known limits blind=['right', 'known limits']
+     basis: settled by hand: listed: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts)
+  67a886441e16d392 sempra 2025-03-03 mw=4000 settled=known limits blind=['right', 'right']
+     basis: 6 eye read(s) agree
+  6a3c912b0c7e0ff0 sempra 2026-11-05 mw=5000 settled=known limits blind=['right', 'right', 'right']
+     basis: settled by hand: listed: slides whose text runs together (Oncor's slides of 2 April and 6 August 2024; the 5 GW of 5 November 2026 takes the next label's 'Potential')
+  750d846f538f4b1b aes 2024-08-01 mw=1200 settled=known limits blind=['not sure', 'right']
+     basis: settled by hand: listed: a sub-bullet whose lead-in the extract did not keep has no stage (AES's 10-Q of 1 August 2024, its 1.2 GW, not stated); eye reads 56 and 61 called it right (C940-315)
+  92fff75e8f4cf644 dominion 2026-05-18 mw=51000 settled=known limits blind=['not sure', 'known limits']
+     basis: settled by hand: listed: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW)
+  99a362c2ead24e8e brighthorizon 2026-02-04 mw=600 settled=right blind=['not sure', 'right']
+     basis: 11 eye read(s) agree
+  9baf397a4d0f1561 sempra 2025-03-03 mw=14 settled=right blind=['right', 'known limits']
+     basis: 6 eye read(s) agree
+  9d747473def2447d sempra 2024-08-06 mw=24000 settled=known limits blind=['right', 'known limits']
+     basis: 5 eye read(s) agree
+  9dd1f7df559aa0d3 nextera 2026-05-18 mw=130000 settled=known limits blind=['not sure', 'known limits']
+     basis: 5 eye read(s) agree
+  9e3f9d1afeb1d0fb aes 2026-11-03 mw=390 settled=known limits blind=['known limits', 'right']
+     basis: settled by hand: listed (C940-317): AES Indiana's generation 'sufficient to provide 390 MW of new load', kept as load not stated, what the generation would serve (the list's own entry, three filings; read as a Known limit in C940-96's reading of the list); rea
+  a3155b4e6b76dd93 nextera 2026-05-18 mw=8000 settled=known limits blind=['known limits', 'right']
+     basis: settled by hand: listed: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW)
+  a9e50cfe2d073608 sempra 2025-03-03 mw=8000 settled=known limits blind=['right', 'known limits']
+     basis: settled by hand: listed: Oncor's request chart of 3 March 2025, labels set apart from values
+  ab02b4744cb0a56a firstenergy 2024-11-08 mw=70 settled=right blind=['not sure', 'right']
+     basis: 9 eye read(s) agree
+  b460a058bcd72d5d firstenergy 2024-11-08 mw=30000 settled=known limits blind=['known limits', 'not sure']
+     basis: 4 eye read(s) agree
+  c38ace06bf67cae4 alliant 2025-11-07 mw=900 settled=known limits blind=['right', 'known limits']
+     basis: settled by hand: listed: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site')
+  c92b949c9ff3cba0 dominion 2026-05-18 mw=130000 settled=known limits blind=['known limits', 'right']
+     basis: 5 eye read(s) agree
+  dd91eda334db438f dominion 2026-05-18 mw=132000 settled=right blind=['right', 'known limits']
+     basis: settled by hand: the merger slide's 132 GW and 21 GW read another body's, asked, since mend 116; the slide's template text runs through it, but eye reads 56, 57, 75 and 76 called that a Known limit, which the list does not hold (C940-299)
+  e0824b74f4f00119 cms 2022-10-27 mw=200 settled=known limits blind=['not sure', 'right', 'known limits']
+     basis: settled by hand: listed (C940-326): CMS's 'New & Expanding Load YTD 2022 ~200 MW >80 agreements Gotion Global EV Battery Manufacturer' (27 October 2022) reads not data centers from the next entry's label, a slide whose text runs together (C940-202 listed it am
+  e1c843455283c2c0 sempra 2024-08-06 mw=15000 settled=known limits blind=['known limits', 'right']
+     basis: 4 eye read(s) agree
+  e3953af2d1e8c75c brighthorizon 2022-08-03 mw=75 settled=known limits blind=['right', 'known limits']
+     basis: settled by hand: listed (C940-318): Black Hills's 2022 option to expand to 75 MW, under agreement from the agreement that holds it, the list's own entry (C940-191); reads before C940-318 called it right
+  f544b6b629307408 aes 2024-08-01 mw=310 settled=not sure blind=['right', 'right']
+     basis: 9 eye read(s) agree
+count 32
