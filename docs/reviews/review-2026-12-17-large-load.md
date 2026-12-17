@@ -43,6 +43,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Dropped sentences: 60 of 60 right.
   - Mend 72: a bare "industrial load" is no longer a sign of load other than data centers. CenterPoint's "industrial load" and AEP's "commercial and industrial load additions" hold data centers. With data centers in the same words it reads as both, unless data centers are nearer the figure in the words before it. "Other industrial" and "industrial sectors" still mean other load.
   - Seven rows changed, each from "not data centers" to large load: six of CenterPoint's and AEP's, and Oncor's 2.6 GW of 2 April 2024. Two drafts were narrowed first: one read CenterPoint's 12 GW as data centers alone, the other its 8 GW of data centers as both.
+  - Part F: CenterPoint's largest under-agreement figure is now its 12.2 GW of firmly committed load (12 GW before, as "not data centers" kept the 12.2 GW out), and CenterPoint Houston Electric's 12.2 GW is a new line of the check sheet.
 
 ## 13:43 UTC
 
