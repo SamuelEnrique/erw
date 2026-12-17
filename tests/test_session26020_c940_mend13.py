@@ -397,5 +397,15 @@ class TestMendThirtyFive(unittest.TestCase):  # session 26023, the Part D sheet'
         self.assertEqual(r["47"]["status"], "not stated")
 
 
+class TestMendThirtySix(unittest.TestCase):  # session 26023, Part F's figures read (runs/c940/partf/figures_read.csv)
+    def test_a_ten_year_load_growth_forecast(self):  # Edison International's slides of 25 July 2024 (F106)
+        r, _ = read(find("edison", "2024 Distribution System Plan +4.2 GW +5.6 GW", filed="2024-07-25"))
+        self.assertEqual(r["5.6"]["status"], "not stated")
+
+    def test_storage_on_a_plan_slide_is_not_load(self):  # Exelon's slides of 30 October 2026 (F14, F52)
+        _, s = read(find("exelon", "Forecast ~$1B 500 MW Not included in plan", filed="2026-10-30"))
+        self.assertEqual(s["3.5 GW"], "storage capacity, not load")
+
+
 if __name__ == "__main__":
     unittest.main()

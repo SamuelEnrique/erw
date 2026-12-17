@@ -486,6 +486,9 @@ def is_load(words, before, after, prev=False):
         return False, "not load: ownership of a resource"
     if re.search(r"NextEra Energy Resources(?:'s?)?\s+(?:\w+\s+){0,4}$", before):  # session 26008
         return False, "not load: a generation developer's capacity"
+    if re.match(r"\s*(?:Not included in plan|Visible opportunity beyond the plan)\b", after, re.I) and \
+            re.search(r"\b(?:storage|Fast-to-deploy|COD)\b", before, re.I):
+        return False, "storage capacity, not load"  # session 26023 (Part F F14, F52: Exelon's storage slide)
     if re.match(r"\s*of new (?:agreements|contracts) with (?:data center )?hyperscalers\b[^.;]{0,80}\bPower Purchase Agreements?\b", after, re.I):
         return False, "a power sale, not load"  # session 26023 (stage_read_under_agreement S4: AES, 1 August 2024)
     if re.match(r"\s*average capacity\b", after, re.I):
@@ -696,6 +699,9 @@ def rows_of(rec, ops, ul, par):
         pbul = s.rfind("\u2022", 0, a)
         if cls == "not stated" and pbul >= 0 and re.search(r"\bnon-binding term sheet\b", s[pbul:a], re.I):
             cls, stage_words, stage_basis = "asked", "non-binding term sheet", "the sentence"  # 26023 (Part D first figures): DTE, the parent bullet
+        if re.search(r"\bload growth forecast\b", s[max(0, a - 300):a], re.I) and \
+                re.search(r"\bDistribution System Plan\s*(?:\+[\d.]+\s*GW\s*)?\+?\s*$", s[max(0, a - 60):a]):
+            cls, stage_words, stage_basis = "not stated", "", ""  # 26023 (Part F F106): SCE's 10-year load growth forecast
         if re.search(r"\bgrowing from [\d,.]+ to\s*$", before, re.I) and stage_basis == "the sentence before":
             cls, stage_words, stage_basis = "not stated", "", ""  # 26023 (Part D first figures): Con Edison's "growing from 5 to 47 MW"
         if re.search(r"\b(?:West Virginia|Ohio|Pennsylvania|Maryland|New Jersey|WV|OH|PA|MD|NJ) demand up \d+%\s*to\s*(?:~\s*)?$", before):
