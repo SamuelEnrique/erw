@@ -38,7 +38,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 17:16 UTC
 
-- **C940-215, the 23 figures left out as another Fortis company's (`runs/c940/probe_ns/nottaken_fortis117.out`): Q7's full extent, now in Q7 and its Known limit.** All are in Fortis's 6-Ks and 40-F, read for Central Hudson:
+- **C940-215, the 23 figures left out as another Fortis company's (`runs/c940/probe_ns/nottaken_fortis117.out`): Q7's full extent, now in Q7 and its Known limit.** All are in six of Fortis's 6-Ks (7 May 2025 to 3 November 2026), read for Central Hudson:
   - TEP (9): the ~300 MW agreement (five copies in three filings; TEP's own filings give it, a row), "a total of 600 MW" for a full build at the initial site, and "500 MW to 700 MW at a second site".
   - ITC (14): Big Cedar's "up to 1,600 MW of new data center load" in two phases of 800 MW (four filings), "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026), and the substation "to support 300 megawatts" for the first data center there (March 2026). ITC carries the load; IPL serves it: Alliant's 10-K of 21 February 2025 says IPL "has entered into electric service agreements with two new customers, who currently expect to build data centers at the Big Cedar Industrial Center in Cedar Rapids, Iowa", with "aggregate, maximum demands of approximately 1.9 gigawatts" (a row).
   - So under Q7's default (no), the table misses TEP's 600 MW and its second site; ITC's figures are IPL's customers' load, which Alliant's own rows give in its own words.
