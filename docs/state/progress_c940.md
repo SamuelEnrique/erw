@@ -18,6 +18,7 @@ build is `runs/c940/table130/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 19:33 UTC: C940-284: figures dropped as a peak (51; 49 peaks, 2 load given elsewhere in the same exhibit), no mend. If this window stops here: table130 is written; landing row C940-66 requested; Part A goes on with eye reads (next seed 94093) and probes on table130.
 - 19:32 UTC: C940-283: eye read 92 on table130 (48 of 60 rows right, 7 Known limits, 5 Q4; dropped 60 of 60), no mend. If this window stops here: table130 is written; landing row C940-66 requested; Part A goes on with eye reads (next seed 94093) and probes on table130.
 - 19:31 UTC: C940-282: figures a document gives more than once, copies compared (64 differ, 59 only in wording; one chart's second 4 GW label lost, a Known limit), no mend. If this window stops here: table130 is written; landing row C940-66 requested; Part A goes on with eye reads (next seed 94092) and probes on table130.
 - 19:30 UTC: C940-281: eye read 91, the first on table130 (45 of 60 rows right, 9 Known limits, 6 Q4; dropped 60 of 60), no mend. If this window stops here: table130 is written; landing row C940-66 requested; Part A goes on with eye reads (next seed 94092) and probes on table130.

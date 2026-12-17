@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:33 UTC
+
+- **C940-284, figures dropped as a peak (`runs/c940/peak_drop_scan.py`, `runs/c940/probe_ns/peak_drop_scan.out`; table130): no mend.**
+  - Why: eye read 92's D52, Alliant's "Increased contracted data center demand to 3 GW, representing a 50% increase in peak load demand by 2030", was dropped for the word "peak" after the figure.
+  - 51 distinct drops for a peak. 49 are peaks: system and record peaks (Black Hills's 439 MW and 379 MW, Oncor's 31 GW and 33.3 GW, Houston Electric's 21 GW), ERCOT's forecasts (152 GW, 150,000 MW, 159,000 MW), the Permian Basin's 26.4 GW, CenterPoint's peak-load slides and NorthWestern's "1400 MW Montana Peak Load + Planning Reserve".
+  - 2 are load whose next words name a peak: Alliant's 3 GW (above) and Oncor's "Oncor received 457 LC&I requests totaling to 137 GW 4 Oncor's current peak demand is 31 GW" (3 March 2025). Each is a row from another sentence of the same exhibit ("3 gigawatts of contracted demand from data centers"; "137 GWs of potential load"), so the table loses nothing; a mend was not made for two drops with no effect.
+
 ## 19:32 UTC
 
 - **C940-283, eye read 92 on table130 (seed 94092, `runs/c940/eye92/`): no mend.**
