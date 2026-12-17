@@ -11,14 +11,22 @@ Review page for Samuel: `docs/reviews/review-2026-12-17-large-load.md`.
 
 **If this window stops here:** the next window fetches, takes the worktree `erw-c940` (or makes it again from
 `origin/wip/c940-large-load`), reads this file's newest line and goes on with the Part it names. The kept SEC text is
-in `../erw-c925f/runs/c925/raw/` (77 MB, not in git; a copy in this worktree's `runs/c925/raw/`); nothing has been
-written under `warehouse/` yet. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
-build is `runs/c940/table11/` (not in git; `runs/c940/build11.out`; build with `--pge` naming the main checkout's
+in `../erw-c925f/runs/c925/raw/` (77 MB, not in git; a copy in this worktree's `runs/c925/raw/`); the internal table
+was written under the lock at 10:16 UTC (C925-2 done); do not write it again unless the table changes. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
+build is `runs/c940/table14/` (written; table13 the same rows) (not in git; `runs/c940/table14.build.out`; build with `--pge` naming the main checkout's
 `warehouse/output/analysis_internal/pge_data_center_pipeline.csv`, or PG&E's 38 rows from chain 900's slides drop out). If Part D's fetch was cut off, run it again the same way (`runs/c925/sec_fetch.py --worklist runs/c940/partd/worklist_d.csv`, SEC_USER_AGENT from the main checkout's `.env` in the environment): it resumes from `runs/c925/extract/manifest.csv`.
 
 ## State, newest first
 
-- 10:14 UTC (sessions 26018 to 26020): event ids made unique where a PG&E deck repeats a figure in its two
+- 10:24 UTC (sessions 26021 and 26022): Parts A to G and the review page done. Part D's fetch ended (1,877
+  requests in 869 s, none refused; 5,990 documents). Mend 14 from the 2022 and 2023 rows (105 tests pass). Table13,
+  then table14 under the data lock: **C925-2 done**, `warehouse/output/analysis_internal/large_load_utility_filings.csv`
+  written 10:16:55 UTC (1,066 rows, PASS, 827 found again, none failed; lock free after; main's git status as before).
+  Part D's sheets, Part E's facts, Part F's check sheet and the coverage sheet are on table13 (same rows as table14).
+  Review page `docs/reviews/review-2026-12-17-large-load.md` written; every figure counted again by
+  `runs/c940/review_counts.py` (`docs/state/c940/review_counts.csv`). Landing row C940-1 (docs only, after the freeze)
+  and the C925-2 record in the landing file. Next: Part E's next states (after Georgia, by MW), each site's robots and
+  terms read first.- 10:14 UTC (sessions 26018 to 26020): event ids made unique where a PG&E deck repeats a figure in its two
   columns (the validator had blocked 8 rows); table11 validates PASS (0 errors, 0 warnings). Part C's write script
   for this machine (`runs/c940/write_internal.sh`, build, found again, validate, then the one copy). Part G's five
   rows in `docs/state/after_freeze.md` (AF-C940-1 to 5). The method note draft extended. Eye read 6

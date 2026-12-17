@@ -133,6 +133,14 @@ sentences name data centers or large load without a figure; for one that stopped
 nothing, since when. A gap in what was read is a line of this sheet, not a
 silence.
 
+## How often the reading is right
+
+Read by eye on 17 December 2026, a fresh random draw of the table built after the last change but two (60 rows the
+reader kept and 60 sentences from which it took none): 50 of the 60 rows had every field right and 56 were load; 56 of
+59 judged sentences were rightly left out (one was fetched after that build and not judged). The two later changes
+came from that read and from reading every row of the 2022 and 2023 filings. Slides, whose text runs together, are
+where the reading goes wrong most often; every row keeps its address, its sentence and the words it was read from.
+
 ## What it is not
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's
