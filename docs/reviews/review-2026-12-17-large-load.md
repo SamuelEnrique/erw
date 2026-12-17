@@ -34,6 +34,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:30 UTC
+
+- **C940-129, eye read 44 (table83, seed 94044)** (`runs/c940/eye44.sample.out`, `runs/c940/eye44/`):
+  - Kept rows: 59 of 60 right.
+    - The 60th, K3, is a Known limits kind already listed in C940-120: Oncor's 24 GW of 6 August 2024 takes "data centers" from the words before it.
+    - K17 is the 38 GW that mend 83 mended; it now reads "large load; the sentence names data centers".
+  - Dropped sentences: 60 of 60 right.
+    - Every load figure in them is a row from another sentence of the same document, some through chain 900's Exelon reader: Exelon's 17+ GW (12 February and 31 July 2025) and "excludes 1 GW of other large load projects" (6 May 2026), DTE's 1.4 GW and 3 GW, NorthWestern's 500 megawatt, PPL's 13 GW.
+    - The rest are left out by a recorded rule: ERCOT's forecasts, peaks, tariff thresholds, generation and storage, sensitivities, and TEP's ~300 MW in Fortis's filing.
+  - No mend; the table stays table83.
+
 ## 14:29 UTC
 
 - **C940-128, two targeted reads; mend 83; the table written again** (table83; `runs/c940/notstated_stagewords.py`, `.out`; `runs/c940/reread82.csv`, `.out`; `runs/c940/mend_reader83.py`; `runs/c940/diff_82_83.read.out`):

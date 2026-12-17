@@ -18,6 +18,7 @@ build is `runs/c940/table83/` (written) (not in git; `runs/c940/table83.build.ou
 
 ## State, newest first
 
+- 14:30 UTC (session 26023): eye read 44 (59 and 60 of 60 right); review C940-129; no mend. Next: a draw of chain 900's rows (never drawn in this chain's eye reads).
 - 14:29 UTC (session 26023): not-stated rows with stage words read (14, none changed); readings new since reread74 read (6; 1 mended); mend 83 (a table's next row gives no kind); table83 written under the lock at 14:28 UTC (1,004 rows, PASS); review C940-128; landing row C940-59. Next: eye read 44, kept rows drawn from table83.
 - 14:25 UTC (session 26023): eye read 43 of left-out figures (60 of 60 right in outcome); review C940-127; no mend. Next: the "not stated" rows whose sentence holds a stage word the reader did not use.
 - 14:24 UTC (session 26023): eye read 42 (58 and 60 of 60 right); mend 82 (Exelon's substations accommodating 100 MWs); table82 written under the lock at 14:24 UTC (1,004 rows, PASS); review C940-126; landing row C940-58. Next: eye read 43 of left-out figures on table82.
