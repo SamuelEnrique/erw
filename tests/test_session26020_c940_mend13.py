@@ -223,5 +223,12 @@ class TestMendTwentyThree(unittest.TestCase):  # session 26023, eye read 9 (runs
         self.assertEqual(r["3"]["status"], "asked")  # the "~3 GW" after it keeps its own stage
 
 
+class TestMendTwentyFour(unittest.TestCase):  # session 26023, slide rows in study or in service (runs/c940/slide_stage.out)
+    def test_a_benefit_of_connecting_load_is_a_sensitivity(self):  # CenterPoint's slides of 23 April 2026 (S1)
+        r, sk = read(find("centerpoint", "associated with connecting 10 gigawatts of new industrial load", filed="2026-04-23"))
+        self.assertNotIn("10", r)
+        self.assertTrue(sk["10 gigawatts"].startswith("a sensitivity"))
+
+
 if __name__ == "__main__":
     unittest.main()

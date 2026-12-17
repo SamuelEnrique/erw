@@ -82,7 +82,8 @@ class TestStages(unittest.TestCase):
     def test_stage_words_far_from_the_figure_are_not_its_own(self):  # CenterPoint's footnotes of 23 April 2026 (K55)
         rec = find("centerpoint", "connecting 10 gigawatts of new industrial load to the existing ERCOT system")
         r, _ = read(rec)
-        self.assertEqual(r["10"]["status"], "not stated")
+        # session 26023 (mend 24): the figure is now left out as a sensitivity; the far words still give it no stage
+        self.assertNotEqual(r.get("10", {}).get("status"), "in study")
 
 
 class TestNotLoad(unittest.TestCase):

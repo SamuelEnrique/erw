@@ -384,7 +384,8 @@ def is_load(words, before, after, prev=False):
         return False, "a peak, not large load"  # session 26023 (inherit_read I44, I48): "peak demand record of 85 GW"
     if REACH.search(before):  # "generation additions ... capable of supporting about 2.4 GW of this demand" (K16)
         return False, "what generation can serve, not load"
-    if SENSITIVITY.match(after):  # "+1 GW of new load reduces the average customer ... CAGR" (K4)
+    if SENSITIVITY.match(after) or re.search(r"\b(?:benefits?|savings?|reductions?)\b[^.;]{0,80}\bassociated with (?:connecting|adding|serving)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
+        # session 26023 (slide_stage S1): "charge reductions associated with connecting 10 gigawatts" (CenterPoint)
         return False, "a sensitivity (what a quantity of load would do), not load stated"
     pk = PEAK.search(before) or PEAK2.search(before)
     if PEAK_AFTER.match(after) and not re.search(r"data[- ]cent|large[- ]load", before[-40:], re.I):
