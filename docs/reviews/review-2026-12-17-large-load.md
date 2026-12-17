@@ -10,18 +10,19 @@
    - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
 4. **Could not be read:**
    - El Paso Electric: no SEC filings from 2024.
-   - Seventeen commissions:
+   - Twenty-two commissions:
      - Virginia: paused since 10 October.
      - Ohio, West Virginia, Wisconsin, Maryland, North Carolina: robots files name ClaudeBot.
-     - Illinois, Iowa, South Carolina's documents: closed to all agents.
+     - Illinois, Iowa, South Carolina's documents, Nevada, Connecticut's dockets: closed to all agents.
      - Minnesota: documents disallowed.
      - Kentucky: refuses Python clients.
-     - Florida: no robots file, script pages.
+     - Florida: no robots file, script pages. Massachusetts: its file room is a script application.
      - South Dakota: its terms page is a script shell.
      - Michigan: refuses this client.
      - Wyoming: documents behind a session page.
-     - Montana: its certificate fails.
-     - Kansas: its docket system did not answer.
+     - Montana, Arkansas: a certificate fails (Arkansas's other host did not resolve).
+     - Kansas: its docket system did not answer. New Mexico: its docket host did not resolve, and no terms page is linked.
+   - Eight more states, the homes of smaller companies, not yet read for want of requests: Maine, New Hampshire, Rhode Island, Hawaii, Delaware, DC, Tennessee, Alaska.
    - New Jersey's document search refused its one form post.
    - Figures inside charts and images.
 5. **Waits for you** (each default holds after 24 hours):
@@ -32,6 +33,14 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 13:22 UTC
+
+- **C940-95, Part E: Idaho, Utah and Arkansas** (15 requests, 129 of the ceiling of 130; rows 39 to 41 of `docs/state/c940/part_e_sites.csv`):
+  - Utah, read: Docket 26-035-05, Rocky Mountain Power's application of 10 February 2026. A large-load service contract executed on 20 January 2026 with a customer the filing does not name: "more than 100 MW of firm service". The contract is filed highly confidential. Berkshire Hathaway Energy's SEC filings give no figure (its one row is "none named"): a commission figure where the SEC filings have none. Text kept in `runs/c940/parte/ut_2603505_app.txt` (not in git).
+  - Idaho, read: Case IPC-E-24-44 (Idaho Power's special contract with Micron for a memory fabrication complex, release of 31 July 2025) states only the threshold, "in excess of 20,000 kilowatts". No MW of the load.
+  - Arkansas, not read: the docket host's certificate failed; psc.arkansas.gov did not resolve.
+  - Not yet read, for want of requests under the ceiling: Maine, New Hampshire, Rhode Island, Hawaii, Delaware, the District of Columbia, Tennessee, Alaska. Each is the home of one of the parents' smaller companies.
 
 ## 13:19 UTC
 

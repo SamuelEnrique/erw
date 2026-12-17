@@ -18,6 +18,9 @@ build is `runs/c940/table64/` (written) (not in git; `runs/c940/table64.build.ou
 
 ## State, newest first
 
+- 13:22 UTC (session 26023): Part E, ID (no figure), UT (Docket 26-035-05: an executed large-load contract, "more than
+  100 MW"; BHE's SEC filings name none), AR (not read); 129 of 130 requests; review C940-95. Next: the opening's
+  "could not be read" list checked against rows 32 to 41, then a fresh eye draw of table64.
 - 13:19 UTC (session 26023): Part E's next states, seven read first by robots and terms (NV, WA, MA, CT, OK, MS, NM;
   rows 32 to 38; no figure); probe ceiling 130, 114 used; review C940-94. Next: AR, ID and UT robots, then the rest.
 - 13:15 UTC (session 26023): not-taken reads on table64: 134 "not load" beside a load word (C940-92, one miss to Known

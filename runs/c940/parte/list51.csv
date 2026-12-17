@@ -1,0 +1,3 @@
+host_key,kind,method,url
+utpscdocs,robots,GET,https://pscdocs.utah.gov/robots.txt
+idpuc,document,GET,https://puc.idaho.gov/Fileroom/PublicFiles/Press/20250731Idaho%20Power%200731%20Release.pdf.pdf
