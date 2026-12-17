@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:33 UTC
+
+- **C940-278, eye read 89, the first on table129 (seed 94089, `runs/c940/eye89/`): no mend.**
+  - Kept rows: 47 of 60 right; 9 Known limits: NorthWestern slides naming no state (K3, K40); CMS's chart, Corning's ~660 MW (K8); WEC's Port Washington copies (K16, K52) and I-94 corridor forecast (K50); Oncor's chart of non-data-center requests, asked with the next label's "Potential" (K36); CenterPoint's Houston deck (K55); the merger deck's "Large Load Pipeline" chart, Dominion VA's 51 GW by position with no state (K58). 4 not sure, Q4 (K1, K22, K29, K39).
+  - Right, read in full: DTE's "3-4 GW of new load" of 5 December 2025 now with its own "opportunities" (K28, mend 129); FirstEnergy's EEI chart, "Over 7GWs of projected data center demand through 2033, with over 2GWs under agreement", the 2 GW under agreement (K23); Evergy's "letter of intent signed with Digital Realty for a 1.4 gigawatt expansion", asked, no state as it names Kansas and Missouri (K42).
+  - Dropped sentences: 59 of 60 right; 1 Known limit, ConEd's list of commercial customers (Etihad Park's 6 to 50 MW, D57). PPL's "If all 13 GW come online" has its 13 GW from the release's sentence before (D8); PG&E's takeaways slide "10 GW data center pipeline" is a row from chain 900's table (D55).
+
 ## 19:20 UTC
 
 - **C940-277, eye read 88 on table128 (seed 94088, `runs/c940/eye88/`); mend 129; table129 written at 19:19 UTC** (`runs/c940/cross_bullet_stage.py`, `runs/c940/probe_ns/cross_bullet_stage.out`, `diff128_129.out`):
