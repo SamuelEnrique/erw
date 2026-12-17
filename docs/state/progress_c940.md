@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 22:20 UTC: C940-360: settled Known-limits rows against the section; CMS's charts entry widened. If this window stops here: table138 is written; landing rows C940-70 to C940-77 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94135, closed by close_eye.py) on table138.
 - 22:18 UTC: C940-359: verdict_likes.py, the word-matched probe kept as a script; 9 groups, all explained. If this window stops here: table138 is written; landing rows C940-70 to C940-77 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94135, closed by close_eye.py) on table138.
 - 22:16 UTC: C940-358: eye read 134, kept 52/60, dropped 58/60, both blind (each difference mine). If this window stops here: table138 is written; landing rows C940-70 to C940-77 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94135, closed by close_eye.py) on table138.
 - 22:14 UTC: C940-357: eye read 133, kept 59/60, dropped 59/60, both blind (each difference mine). If this window stops here: table138 is written; landing rows C940-70 to C940-77 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94134, closed by close_eye.py) on table138.
