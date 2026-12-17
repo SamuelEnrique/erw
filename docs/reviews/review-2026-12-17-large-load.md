@@ -35,6 +35,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:28 UTC
+
+- **C940-186, the kind against the figure's own window (`runs/c940/kind_window.py`, table113): 2 rows, both right; no change.** The probe lists rows read data centers whose 80 characters either side name only other load, and rows read not data centers whose window names only data centers. Two did:
+  - Oncor's "Data Cen ter / IT 356 210 GW" (5 November 2025): the label is split in the text, so the data-center word is not found in the window. It reads data centers by its label (mend 69).
+  - Oncor's "Utility + Government 4 GW" (5 November 2026): not data centers by its label. The window's data-center words belong to the next cell, "non-data center LC&I requests".
+
 ## 16:27 UTC
 
 - **C940-185, figures not taken, table113: 1,672 (table84: 1,639), and a fresh draw of 60 (eye read 58, seed 94058, earlier draws left out, `runs/c940/eye58/`): no change.**
