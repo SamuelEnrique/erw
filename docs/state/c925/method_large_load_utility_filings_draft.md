@@ -36,6 +36,14 @@ document but its cover. Through the SEC connector's own client (`warehouse/conne
 string, a quarter of a second between requests, a 429 or 503 waited out), once each (`runs/c925/sec_fetch.py`). Each
 document's sha256 is kept; its text stays on the data machine.
 
+Added by chain 940 (17 December 2026): the same kinds of filing from 1 January 2022 (the 2022 and 2023 filings show
+when each parent first named the load); each Form 8-K under Item 8.01 since 2024, its own body and its exhibit 99 only
+(most are debt offerings: their underwriting agreements, indentures and opinions are not read); the amended 10-K and
+10-Q. Central Hudson Gas & Electric has filed nothing with the SEC since 2024, so its parent Fortis Inc.'s annual 40-F
+and the quarterly 6-Ks that carry its management discussion and its investor presentation are read for it, and a
+figure there is Central Hudson's only when the sentence or the sentences before it name Central Hudson. El Paso
+Electric has filed nothing with the SEC since 2024 and is not read; its figures are in the Texas commission's dockets.
+
 ## How a figure becomes a row
 
 1. **Sentences.** A document's text is cut into sentences; table cells stay on their row's line. A sentence is kept if
@@ -102,6 +110,15 @@ construction agreement and construction under agreement; the deck's total is lef
 before and the quarter, and both columns are rows. FirstEnergy's
 "total" cells, its own sum of contracted and pipeline, are left out: a row is one stage.
 
+Chain 940's changes to the reading (17 December 2026), each found by reading rows and dropped sentences by eye and
+each with a test: thresholds (customers, loads, projects, requests or data centers "of", "over", ">" a size, "the
+one megawatt exception"); a total of the parts beside it kept as asked, its parts as rows of their own; a figure a
+sentence changes to taken, the figure it changes from not; peaks (a system, record, summer or winter peak) and a
+resource's or a generation developer's capacity not load; forecasts and another company's figures marked another
+body's; stage words of a slide's bullet belong to that bullet's figure, not to the figures of the next bullet;
+agreements a sentence makes a condition ("subject to ... the execution of definitive agreements") or puts in the
+future ("expected to") are not the stage; a state's initiative ("50 GW by 2050") is not load.
+
 ## A parent that names none
 
 A parent whose documents name no data-center or large load with a figure is one row, status `none named`, dated by its
@@ -111,7 +128,9 @@ newest filing read, with the count of documents read and of sentences that name 
 
 Beside the table, `coverage.csv` gives one line for each parent of the list: the documents read and failed, the
 quarters its 10-Qs and 10-Ks cover in the work list, those read and those not read, its rows by stage, any reader of
-its own, and its state: `rows`, `none named`, or `not read`. A gap in what was read is a line of this sheet, not a
+its own, and its state: `rows`, `none named`, or `not read`, with a note: for a parent with no rows, how many
+sentences name data centers or large load without a figure; for one that stopped filing (a Form 15) or files
+nothing, since when. A gap in what was read is a line of this sheet, not a
 silence.
 
 ## What it is not
