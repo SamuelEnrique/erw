@@ -18,6 +18,8 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- **16:59 UTC.** C940-204 (company against nearer siblings, none), C940-205 (eye read 62; mend 116, the merger slide's 132 GW and 21 GW in Dominion's copy are another body's). table116 built: 974 rows, 734 found again, 308 tests pass. Lock held by the daily run (expires by 19:54). **If this window stops here:** write table116 (not table115) outside 17:00 to ~23:00 UTC with `lock.py run ... -- bash runs/c940/write_internal.sh runs/c940/table116`, then the sheets and a new landing row C940-61 on table116.
+
 - 16:48 UTC (session 26023): eye reads 60 and 61 on table115 (54 of 60 right each, the rest Known limits; dropped 60 of 60);
   Q7 for Samuel (Fortis's report of TEP's 600 MW full build; default no, a Known limit); grid against state, service
   years, the one figure not found again (PG&E's 1,400 MW, printed apart from its label): no change (C940-194 to 198).
