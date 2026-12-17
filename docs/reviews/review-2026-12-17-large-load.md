@@ -31,6 +31,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 12:15 UTC
+
+- **C940-59, the "in study" and "in service" rows read whole** (no change to the table):
+  - In study: 43 rows, 35 distinct (`runs/c940/instudy_read.out`). 33 right. Not right: Oncor's 10 GW on the slide of 5 November 2026 ("17 GW 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized") is energized, not studied. Not sure: Oncor's 44 GW of Batch Zero eligible load on the same slide, given "Studied" from the figure before. Both are slide grids (Known limits).
+  - In service: 24 rows, 20 distinct (`runs/c940/inservice_read.out`). All 20 right on stage. On CMS's slides (30 October 2025, 28 April and 27 October 2026), which project the "450 MW Online" belongs to is not clear from the text; the row is at the parent.
+
 ## 12:12 UTC
 
 - **C940-58, the grid field read for rows whose grid is named in the sentence** (93 rows; no change to the table):

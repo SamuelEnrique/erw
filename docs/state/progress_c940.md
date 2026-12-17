@@ -18,6 +18,8 @@ build is `runs/c940/table46/` (written) (not in git; `runs/c940/table46.build.ou
 
 ## State, newest first
 
+- 12:15 UTC (session 26023): "in study" (35 distinct, 33 right) and "in service" (20 distinct, all right) read whole;
+  no change. Review C940-59. Next: the "not stated" rows read for stage words the reader missed.
 - 12:13 UTC (session 26023): grid read for the 93 rows named in the sentence (right but one not sure); a state rule
   like mend 46 tried and not kept (no row changed); the reader is as after mend 46 (table46). Review C940-58.
   Next: the stage of the 43 "in study" rows read whole.
