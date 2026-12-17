@@ -313,6 +313,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 10:41 **C940-3** (rows at 588aea680 or later, head f099479aa) replaces C940-2: the same docs on table16; after 20 December. Chain 940 replaces its row as its table moves: on 21 December this window lands the newest one and marks the earlier ones superseded.
 - 11:14 C940-4 (table17) replaces C940-3, also after 20 December; the row watch now leaves out rows marked "after 20 December". No row to land now; the data lock free; drive C 30.9 GB free; the data machine's run at 17:00 UTC.
 - 11:44 No row to land; waiting for the 17:00 UTC run.
+- 12:14 No row to land; waiting for the 17:00 UTC run.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
