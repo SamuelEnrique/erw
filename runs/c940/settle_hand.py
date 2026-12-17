@@ -48,6 +48,8 @@ GROUPS = [
      "061335308c48a9f6"),
     ("right", "not stated, as the release's 'expecting' gives (mend 52, mend 106); TX from the filer", "49673432cd109f4f"),
     ("right", "Wisconsin Electric's copy takes WI as the filer; eye read 93's 'no state' does not fit the row", "cc4557e862fe9c14"),
+    ("right", "the merger slide's 132 GW and 21 GW read another body's, asked, since mend 116; the slide's template text runs through it, "
+     "but eye reads 56, 57, 75 and 76 called that a Known limit, which the list does not hold (C940-299)", "84074f33c0dd38bf dd91eda334db438f"),
 ]
 HAND = {}
 for verdict, reason, ids in GROUPS:

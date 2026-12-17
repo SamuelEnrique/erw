@@ -14,6 +14,7 @@ T = sys.argv[1]
 OUT = "docs/state/c940/settled_verdicts.csv"
 FIELDS = [("mw", "mw"), ("status", "status"), ("stage_words", "x_stage_words"), ("date_words", "x_service_date_words"),
           ("parties", "parties"), ("state", "x_state"), ("load_kind", "x_load_kind"), ("whose", "x_whose")]
+CUT = {"load_kind": 40, "whose": 30}  # sample_eye.py writes these fields cut to this length
 HAND = {}
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 try:
@@ -34,7 +35,7 @@ for d in sorted(glob.glob("runs/c940/eye*/"), key=key):
         if r is None:
             stale["row no longer in the table"] += 1
             continue
-        if any(a[x] != r[y][:len(a[x])] or (len(a[x]) < len(r[y]) and len(a[x]) < 38) for x, y in FIELDS):
+        if any(a[x] != r[y][:CUT.get(x, len(r[y]))] for x, y in FIELDS):  # the draw keeps the kind to 40 characters, the owner to 30
             stale["row changed since"] += 1
             continue
         got[a["event_id"]].append((e, b[1].strip(), b[2]))
