@@ -1,5 +1,5 @@
 # Chain 920, q1383: On how many days of the winter of 2025 to 2026 (December to February) did power on ERCOT's hub average cost $100 a megawatt-hour or more, over the day in the real-time market, against each winter from 2015 to 2016?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:58:31Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:06:00Z
 # Careful: ERCOT's real-time settlement point price at the hub average (HB_HUBAVG), every 15-minute interval held averaged over the day in Central time; winter is December to February. A day's mean is not what a buyer paid over a contract, and the hub is not any one place.
 # ercot_all_hub_prices_history: Retrieved: 20260926T000958Z (UTC), the newest retrieval of its members (ercot_rtm_hub_prices_2026); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.
 # ercot_all_hub_prices_history: Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER
@@ -998,3 +998,18 @@ ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-02-25T00:00:0
 ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-02-26T00:00:00Z,20.845000000000002,"ERCOT hub average, real time, mean of 2026-02-26 (Central time) (USD/MWh)",day 2026-02-26
 ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-02-27T00:00:00Z,15.6690625,"ERCOT hub average, real time, mean of 2026-02-27 (Central time) (USD/MWh)",day 2026-02-27
 ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-02-28T00:00:00Z,13.463125,"ERCOT hub average, real time, mean of 2026-02-28 (Central time) (USD/MWh)",day 2026-02-28
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-01T00:00:00Z,27.01635416666667,"ERCOT hub average, real time, mean of 2026-12-01 (Central time) (USD/MWh)",day 2026-12-01
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-02T00:00:00Z,17.64260416666667,"ERCOT hub average, real time, mean of 2026-12-02 (Central time) (USD/MWh)",day 2026-12-02
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-03T00:00:00Z,23.700625000000002,"ERCOT hub average, real time, mean of 2026-12-03 (Central time) (USD/MWh)",day 2026-12-03
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-04T00:00:00Z,30.030312499999997,"ERCOT hub average, real time, mean of 2026-12-04 (Central time) (USD/MWh)",day 2026-12-04
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-05T00:00:00Z,29.463958333333334,"ERCOT hub average, real time, mean of 2026-12-05 (Central time) (USD/MWh)",day 2026-12-05
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-06T00:00:00Z,11.721041666666666,"ERCOT hub average, real time, mean of 2026-12-06 (Central time) (USD/MWh)",day 2026-12-06
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-07T00:00:00Z,35.3334375,"ERCOT hub average, real time, mean of 2026-12-07 (Central time) (USD/MWh)",day 2026-12-07
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-08T00:00:00Z,36.930104166666666,"ERCOT hub average, real time, mean of 2026-12-08 (Central time) (USD/MWh)",day 2026-12-08
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-09T00:00:00Z,23.269479166666667,"ERCOT hub average, real time, mean of 2026-12-09 (Central time) (USD/MWh)",day 2026-12-09
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-10T00:00:00Z,20.5959375,"ERCOT hub average, real time, mean of 2026-12-10 (Central time) (USD/MWh)",day 2026-12-10
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-11T00:00:00Z,16.491458333333334,"ERCOT hub average, real time, mean of 2026-12-11 (Central time) (USD/MWh)",day 2026-12-11
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-12T00:00:00Z,18.600729166666667,"ERCOT hub average, real time, mean of 2026-12-12 (Central time) (USD/MWh)",day 2026-12-12
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-13T00:00:00Z,18.9978125,"ERCOT hub average, real time, mean of 2026-12-13 (Central time) (USD/MWh)",day 2026-12-13
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-14T00:00:00Z,21.988854166666666,"ERCOT hub average, real time, mean of 2026-12-14 (Central time) (USD/MWh)",day 2026-12-14
+ercot_all_hub_prices_history,ercot:HB_HUBAVG,spp_rtm_day_mean,2026-12-15T00:00:00Z,25.577812499999997,"ERCOT hub average, real time, mean of 2026-12-15 (Central time) (USD/MWh)",day 2026-12-15

@@ -1,5 +1,5 @@
 # Chain 920, q1400: To how many countries did America send more crude oil and petroleum products than it bought from them in July 2026, against July 2010?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:58:32Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:06:00Z
 # Careful: EIA's US net imports of crude oil and petroleum products by partner country (thousand barrels a day; imports less exports, a negative value a net export from the US), July of each year; partners with an ISO alpha-3 code (EIA's areas such as OPEC left out). The number of partners EIA lists moves from year to year.
 # eia_net_imports_monthly: Retrieved: 20261024T112231Z (UTC) by warehouse/connectors/eia_net_imports.py; 0 requests of 20
 # eia_net_imports_monthly: Source: eia:petroleum/move/neti U.S. Energy Information Administration, Petroleum Supply Monthly, U.S. net imports by country (API v2, route petroleum/move/neti), https://www.eia.gov/dnav/pet/pet_move_neti_a_ep00_imn_mbblpd_m.htm

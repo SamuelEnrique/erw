@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T05:58:32Z",
+ "built": "2026-12-17T06:06:00Z",
  "tables": {
   "noaa_ncei_storm_events": [
    "# Retrieved: 20261023T193310Z (UTC) by warehouse/connectors/noaa_storm_events.py; the files: 2015 c20260323, 2016 c20260323, 2017 c20260519, 2018 c20260323, 2019 c20260323, 2020 c20260323, 2021 c20260323, 2022 c20260625, 2023 c20260323, 2024 c20260728, 2025 c20260819, 2026 c20260918",
@@ -309,7 +309,13 @@
     "mean_2025": 34.71325347222222,
     "max_2025": 262.80354166666666,
     "max_day_2025": "2026-01-25",
-    "list_2025": "2025-12-01 2026-01-24 2026-01-25 2026-01-26 2026-01-27 2026-01-28"
+    "list_2025": "2025-12-01 2026-01-24 2026-01-25 2026-01-26 2026-01-27 2026-01-28",
+    "held_dec2026": 15,
+    "last_dec2026": "2026-12-15",
+    "count_dec2026": 0,
+    "mean_dec2026": 23.824034722222223,
+    "max_dec2026": 36.930104166666666,
+    "max_day_dec2026": "2026-12-08"
    },
    "spec": [],
    "tables": [
@@ -622,7 +628,30 @@
     "no_coal_2026": 12,
     "us_sun_2026_twh": 288.37715565999997,
     "us_cow_2026_twh": 522.89372867,
-    "both_coal_2026": "AZ CA FL ME MS NV TX VA WA"
+    "both_coal_2026": "AZ CA FL ME MS NV TX VA WA",
+    "bigcoal_2019": 37,
+    "bigcoal_solar_2019": "NV",
+    "bigcoal_2026": 34,
+    "bigcoal_solar_2026": "AZ FL MS TX VA",
+    "tx_sun_2019_twh": 3.42151946,
+    "tx_cow_2019_twh": 71.75040351999999,
+    "tx_sun_2020_twh": 6.62991133,
+    "tx_cow_2020_twh": 57.84805576,
+    "tx_sun_2021_twh": 11.29005385,
+    "tx_cow_2021_twh": 69.34035357,
+    "tx_sun_2022_twh": 18.17058562,
+    "tx_cow_2022_twh": 66.41129855,
+    "tx_sun_2023_twh": 22.20584669,
+    "tx_cow_2023_twh": 55.005676009999995,
+    "tx_sun_2024_twh": 30.85840413,
+    "tx_cow_2024_twh": 48.83813172,
+    "tx_sun_2025_twh": 51.385738780000004,
+    "tx_cow_2025_twh": 52.51357007,
+    "tx_sun_2026_twh": 64.84465383,
+    "tx_cow_2026_twh": 50.21972167,
+    "tx_months_solar_2026": "02 03 04 05 06 07 08 09",
+    "tx_sun_2025_year_twh": 66.0582702,
+    "tx_cow_2025_year_twh": 68.88907904999999
    },
    "spec": [],
    "tables": [
@@ -799,7 +828,13 @@
     "count_2026": 0,
     "gw_2026": 0.0,
     "list_2025": "AZ DE IA NH UT",
-    "list_2015": "AL AZ CA CO FL GA IA IL IN KS KY MI MN MO MT OH PA TN UT VA WI WV"
+    "list_2015": "AL AZ CA CO FL GA IA IL IN KS KY MI MN MO MT OH PA TN UT VA WI WV",
+    "planned_gw_2026": 4.1192,
+    "planned_units_2026": 9,
+    "planned_list_2026": "CO IN MI MN",
+    "planned_gw_2027": 7.0775,
+    "planned_units_2027": 19,
+    "planned_list_2027": "AZ CO IL MS NH TN WI WY"
    },
    "spec": [],
    "tables": [

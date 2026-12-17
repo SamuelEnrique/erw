@@ -1,5 +1,5 @@
 # Chain 920, q1384: At how many of the grid operators EIA reports did the operator take more electricity from its neighbours than it sent them over the winter of 2025 to 2026 (December to February), against the winter of 2019 to 2020?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:58:32Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:06:00Z
 # Careful: EIA-930's daily total interchange of each balancing authority, its own reported net flow with all its neighbours (positive when it sends more than it takes), summed over December to February; EIA's regions and the lower 48 left out; only operators that report every day of the winter are counted, so the number held moves from winter to winter.
 # eia930_daily_total_interchange: Retrieved: 20261216T184053Z (UTC) by warehouse/connectors/eia930_daily_total_interchange.py (2,136 rows pulled this run; earlier months from checkpoints)
 # eia930_daily_total_interchange: Source: eia930:daily_total_interchange U.S. Energy Information Administration, Form EIA-930, daily total interchange by balancing authority (API route electricity/rto/daily-region-data, type TI), https://www.eia.gov/electricity/gridmonitor/

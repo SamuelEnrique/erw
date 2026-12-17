@@ -1,5 +1,5 @@
 # Chain 920, q1385: In how many of EIA's 13 regions of the lower 48 did coal make more electricity in January 2026 than in January 2025?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:58:32Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:06:00Z
 # Careful: EIA-930's hourly net generation from coal in EIA's 13 regions of the lower 48, summed over January's hours (MWh); January 2026 against January 2025. EIA's regions are made of the operators that report to it; the hourly figures are EIA's first figures, not the plants' annual reports.
 # eia930_region_fuel_hourly: Retrieved: 20261216T192504Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)
 # eia930_region_fuel_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about

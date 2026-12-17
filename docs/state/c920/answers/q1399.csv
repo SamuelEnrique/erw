@@ -1,5 +1,5 @@
 # Chain 920, q1399: In how many European Union countries was more electricity available for use in January 2026 than in January 2025?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:58:32Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:06:00Z
 # Careful: Eurostat's monthly electricity available for the internal market (nrg_cb_em, AIM: production plus imports less exports), MWh, January 2026 against January 2025, the 27 EU countries. Monthly figures are Eurostat's first and are revised.
 # eurostat_electricity_monthly: Retrieved: 20261024T021336Z (UTC) by warehouse/connectors/eurostat_electricity_monthly.py; nrg_cb_pem retrieved 2026-10-24T02:05:57Z, nrg_cb_em 2026-10-24T02:05:25Z; Eurostat's last update 23/10/26 23:00:00
 # eurostat_electricity_monthly: Source: eurostat:nrg_cb_pem_nrg_cb_em Eurostat, Net electricity generation by type of fuel, monthly data (nrg_cb_pem) and Supply, transformation and consumption of electricity, monthly data (nrg_cb_em), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table

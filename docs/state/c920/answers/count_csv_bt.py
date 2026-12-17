@@ -202,6 +202,10 @@ def q1383():
         put("q1383", f"mean_{y}", sum(s[d] for d in ds) / sum(c[d] for d in ds))
         put("q1383", f"max_{y}", max(s[d] / c[d] for d in ds)); put("q1383", f"max_day_{y}", sorted(ds, key=lambda d: (-s[d] / c[d], d))[0])
     put("q1383", "list_2025", " ".join(d for d in winter_days(2025) if c[d] and s[d] / c[d] >= 100))
+    dec = [d for d in month_days("2026-12") if c[d] == 96]
+    put("q1383", "held_dec2026", len(dec)); put("q1383", "last_dec2026", dec[-1]); put("q1383", "count_dec2026", sum(1 for d in dec if s[d] / c[d] >= 100))
+    put("q1383", "mean_dec2026", sum(s[d] for d in dec) / sum(c[d] for d in dec)); put("q1383", "max_dec2026", max(s[d] / c[d] for d in dec))
+    put("q1383", "max_day_dec2026", sorted(dec, key=lambda d: (-s[d] / c[d], d))[0])
 
 
 def q1384():
@@ -374,6 +378,20 @@ def q1393():
         put("q1393", f"no_coal_{y}", len([s for s in held if gen_sum(s, "COW", y) == 0]))
         put("q1393", f"us_sun_{y}_twh", gen_sum("US", "SUN", y) / 1e6); put("q1393", f"us_cow_{y}_twh", gen_sum("US", "COW", y) / 1e6)
     put("q1393", "both_coal_2026", " ".join(s for s in put_get("q1393", "list_2026").split() if gen_sum(s, "COW", "2026") > 0))
+    for y in ("2019", "2026"):
+        big = [s for s in STATES51 if gen_held(s, y) and gen_sum(s, "COW", y) >= 1e6]
+        put("q1393", f"bigcoal_{y}", len(big)); put("q1393", f"bigcoal_solar_{y}", " ".join(s for s in big if gen_sum(s, "SUN", y) > gen_sum(s, "COW", y)))
+    tx = collections.defaultdict(float)
+    for r in rows("eia_state_generation_monthly"):
+        a = r["entity"].split(":")
+        if len(a) == 4 and a[2] == "TX" and a[3] in ("SUN", "COW") and "2019" <= r["ts_utc"][:4] <= "2026" and flt(r["value"]) is not None:
+            tx[(a[3], r["ts_utc"][:7])] = float(r["value"])
+    for y in range(2019, 2027):
+        for fu in ("SUN", "COW"):
+            put("q1393", f"tx_{fu.lower()}_{y}_twh", sum(tx[(fu, f"{y}-{m:02d}")] for m in range(1, 10)) / 1e6)
+    put("q1393", "tx_months_solar_2026", " ".join(f"{m:02d}" for m in range(1, 10) if tx[("SUN", f"2026-{m:02d}")] > tx[("COW", f"2026-{m:02d}")]))
+    put("q1393", "tx_sun_2025_year_twh", sum(tx[("SUN", f"2025-{m:02d}")] for m in range(1, 13)) / 1e6)
+    put("q1393", "tx_cow_2025_year_twh", sum(tx[("COW", f"2025-{m:02d}")] for m in range(1, 13)) / 1e6)
 
 
 def q1394():
@@ -454,6 +472,13 @@ def q1398():
     for y in [str(x) for x in range(2015, 2027)]:
         put("q1398", f"count_{y}", len(v[y])); put("q1398", f"gw_{y}", mw[y] / 1000)
     put("q1398", "list_2025", " ".join(sorted(v["2025"]))); put("q1398", "list_2015", " ".join(sorted(v["2015"])))
+    pv = collections.defaultdict(set); pmw = collections.defaultdict(float); pn = collections.Counter()
+    for r in rows("eia860m_operating_generators"):
+        if r["energy_source"] in COAL and r["state"] in STATES51 and r["planned_retirement_date"][:4] in ("2026", "2027"):
+            y = r["planned_retirement_date"][:4]
+            pv[y].add(r["state"]); pmw[y] += float(r["capacity_mw"] or 0); pn[y] += 1
+    for y in ("2026", "2027"):
+        put("q1398", f"planned_gw_{y}", pmw[y] / 1000); put("q1398", f"planned_units_{y}", pn[y]); put("q1398", f"planned_list_{y}", " ".join(sorted(pv[y])))
 
 
 # ---------------- BT6. The world

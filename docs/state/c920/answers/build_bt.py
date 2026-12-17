@@ -274,6 +274,11 @@ def main():
         set_("q1383", f, f"mean_{y}", float(sel["sum"].sum() / sel["size"].sum()))
         mx = first_max({x: DM[x] for x in ds}); set_("q1383", f, f"max_{y}", DM[mx]); set_("q1383", f, f"max_day_{y}", mx)
     set_("q1383", f, "list_2025", " ".join(x for x in wdays(2025) if x in DM and DM[x] >= 100))
+    DEC = [x for x in (f"2026-12-{i:02d}" for i in range(1, 32)) if x in DM and int(g.loc[x, "size"]) == 96]
+    CSVROWS["q1383"] = CSVROWS["q1383"] + [row(T, "ercot:HB_HUBAVG", "spp_rtm_day_mean", f"{x}T00:00:00Z", DM[x], f"ERCOT hub average, real time, mean of {x} (Central time) (USD/MWh)", f"day {x}") for x in DEC]
+    set_("q1383", f, "held_dec2026", len(DEC)); set_("q1383", f, "last_dec2026", DEC[-1]); set_("q1383", f, "count_dec2026", sum(1 for x in DEC if DM[x] >= 100))
+    set_("q1383", f, "mean_dec2026", float(g.loc[DEC, "sum"].sum() / g.loc[DEC, "size"].sum()))
+    mx = first_max({x: DM[x] for x in DEC}); set_("q1383", f, "max_dec2026", DM[mx]); set_("q1383", f, "max_day_dec2026", mx)
     A["q1383"]["sentence"] = (f"Power on ERCOT's hub average cost $100 a megawatt-hour or more, over the day in the real-time market, on {f['count_2025']} days of "
                               f"the winter of 2025 to 2026 (1 December and 24 to 28 January), the most of any winter held but 2020 to 2021's {f['count_2020']}; "
                               f"{f['count_2015']}, {f['count_2016']}, {f['count_2017']}, {f['count_2018']} and {f['count_2019']} in the winters "
@@ -503,6 +508,20 @@ def main():
         set_("q1393", f, f"no_coal_{y}", sum(1 for s in held if gs(s, "COW", y) == 0))
         set_("q1393", f, f"us_sun_{y}_twh", gs("US", "SUN", y) / 1e6); set_("q1393", f, f"us_cow_{y}_twh", gs("US", "COW", y) / 1e6)
     set_("q1393", f, "both_coal_2026", " ".join(s for s in f["list_2026"].split() if gs(s, "COW", "2026") > 0))
+    for y in ("2019", "2026"):
+        big = [s for s in ST51 if GH.get((s, y), 0) == 9 and gs(s, "COW", y) >= 1e6]
+        set_("q1393", f, f"bigcoal_{y}", len(big)); set_("q1393", f, f"bigcoal_solar_{y}", " ".join(s for s in big if gs(s, "SUN", y) > gs(s, "COW", y)))
+    t2 = read(T, usecols=SER); t2 = S(t2, ["entity", "ts_utc"]); t2["v"] = num(t2.value)
+    t2 = t2[t2.entity.isin(["eia:generation:TX:SUN", "eia:generation:TX:COW"]) & (t2.ts_utc.str[:4] >= "2019") & (t2.ts_utc.str[:4] <= "2026") & t2.v.notna()].copy()
+    t2["fu"] = t2.entity.str.split(":").str[3]; t2["ym"] = t2.ts_utc.str[:7]
+    TX = {(a, b): float(v) for (a, b), v in t2.groupby(["fu", "ym"]).v.sum().items()}
+    CSVROWS["q1393"] = CSVROWS["q1393"] + [row(T, f"eia:generation:TX:{a}", "net_generation", f"{b}-01T00:00:00Z", v, f"Texas: {a}, {b} (MWh)", f"TX {a} {b}") for (a, b), v in sorted(TX.items())]
+    for y in range(2019, 2027):
+        for fu in ("SUN", "COW"):
+            set_("q1393", f, f"tx_{fu.lower()}_{y}_twh", sum(TX.get((fu, f"{y}-{m:02d}"), 0.0) for m in range(1, 10)) / 1e6)
+    set_("q1393", f, "tx_months_solar_2026", " ".join(f"{m:02d}" for m in range(1, 10) if TX.get(("SUN", f"2026-{m:02d}"), 0.0) > TX.get(("COW", f"2026-{m:02d}"), 0.0)))
+    set_("q1393", f, "tx_sun_2025_year_twh", sum(TX.get(("SUN", f"2025-{m:02d}"), 0.0) for m in range(1, 13)) / 1e6)
+    set_("q1393", f, "tx_cow_2025_year_twh", sum(TX.get(("COW", f"2025-{m:02d}"), 0.0) for m in range(1, 13)) / 1e6)
     A["q1393"]["sentence"] = (f"Solar farms made more electricity than coal from January to September 2026 in {f['count_2026']} states (DC counted), against "
                               f"{f['count_2019']} in the same months of 2019; in {len(f['both_coal_2026'].split())} of the {f['count_2026']} coal still ran "
                               f"({nms(f['both_coal_2026'])}). Across the country solar made {f['us_sun_2026_twh']:.0f} TWh, coal {f['us_cow_2026_twh']:.0f}.")
@@ -611,6 +630,15 @@ def main():
     for y in [str(x) for x in range(2015, 2027)]:
         set_("q1398", f, f"count_{y}", int(d[d.y == y].state.nunique())); set_("q1398", f, f"gw_{y}", float(d[d.y == y].c.sum()) / 1000)
     set_("q1398", f, "list_2025", " ".join(sorted(set(d[d.y == "2025"].state)))); set_("q1398", f, "list_2015", " ".join(sorted(set(d[d.y == "2015"].state))))
+    T2 = "eia860m_operating_generators"
+    o = read(T2, usecols=["plant_id", "generator_id", "state", "capacity_mw", "energy_source", "planned_retirement_date"])
+    o = S(o, ["plant_id", "generator_id", "state", "energy_source", "planned_retirement_date"]); o["c"] = num(o.capacity_mw).fillna(0); o["y"] = o.planned_retirement_date.str[:4]
+    o = o[o.energy_source.isin(["BIT", "SUB", "LIG", "RC", "WC", "ANT", "SC"]) & o.state.isin(ST51) & o.y.isin(["2026", "2027"])].copy()
+    CSVROWS["q1398"] = CSVROWS["q1398"] + [row(T2, f"eia860m:{r.plant_id}:{r.generator_id}", "coal_mw_planned_retirement", f"{r.planned_retirement_date[:7]}-01T00:00:00Z", float(r.c),
+                                              f"{NAMES[r.state]}: coal generator {r.plant_id} {r.generator_id}, planned to retire {r.planned_retirement_date[:7]} (MW)", f"{r.state} {r.plant_id} {r.generator_id}") for r in o.itertuples()]
+    for y in ("2026", "2027"):
+        set_("q1398", f, f"planned_gw_{y}", float(o[o.y == y].c.sum()) / 1000); set_("q1398", f, f"planned_units_{y}", int((o.y == y).sum()))
+        set_("q1398", f, f"planned_list_{y}", " ".join(sorted(set(o[o.y == y].state))))
     A["q1398"]["sentence"] = (f"A coal generator retired in {f['count_2025']} states in 2025 ({nms(f['list_2025'])}), {f['gw_2025']:.1f} GW in all, against "
                               f"{f['count_2015']} states and {f['gw_2015']:.1f} GW in 2015, the fewest states of any year from 2015; EIA's list of August 2026 "
                               f"shows none yet in 2026.")

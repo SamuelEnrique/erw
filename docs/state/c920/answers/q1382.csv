@@ -1,5 +1,5 @@
 # Chain 920, q1382: In how many of the 48 contiguous states was January 2026 colder than the 20th-century average January, against January 2025?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:58:31Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:06:00Z
 # Careful: NOAA's Climate Divisional Database: each state's statewide mean temperature for January less NOAA's 1901 to 2000 mean of January as the table gives it; the 48 contiguous states; a state is colder than the average when the difference is below zero. 2026 is NOAA's preliminary value.
 # noaa_climdiv_state_monthly: Retrieved: 20261023T185222Z (UTC) by warehouse/connectors/noaa_climdiv_states.py; the files: climdiv-norm-pcpnst-v1.0.0-20261006, climdiv-norm-tmpcst-v1.0.0-20261006, climdiv-pcpnst-v1.0.0-20261006, climdiv-tmpcst-v1.0.0-20261006
 # noaa_climdiv_state_monthly: Source: noaa:climdiv NOAA National Centers for Environmental Information, nClimDiv (Vose et al. 2014), statewide files, https://www.ncei.noaa.gov/pub/data/cirs/climdiv/
