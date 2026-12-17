@@ -10,9 +10,9 @@
    - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
 4. **Could not be read:**
    - El Paso Electric: no SEC filings from 2024.
-   - Fourteen commissions:
+   - Sixteen commissions:
      - Virginia: paused since 10 October.
-     - Ohio, West Virginia, Wisconsin, Maryland: robots files name ClaudeBot.
+     - Ohio, West Virginia, Wisconsin, Maryland, North Carolina: robots files name ClaudeBot.
      - Illinois, Iowa, South Carolina's documents: closed to all agents.
      - Minnesota: documents disallowed.
      - Kentucky: refuses Python clients.
@@ -20,6 +20,7 @@
      - Michigan: refuses this client.
      - Wyoming: documents behind a session page.
      - Montana: its certificate fails.
+     - Kansas: its docket system did not answer.
    - North and South Dakota allow, but the ERW holds none of their documents and no case number is named; not pressed.
    - New Jersey's document search refused its one form post.
    - Figures inside charts and images.
@@ -29,6 +30,14 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 11:37 UTC
+
+- **C940-44, Part E, three more states** (every state the table names already had an entry; these are the largest parents' states with no state in the table). Robots files first; 12 requests (66 to 77 of the 90 allowed; `docs/state/c940/part_e_requests.csv` now lists all 77):
+  - North Carolina (Duke Energy Carolinas and Progress): the docket portal starw1.ncuc.gov names ClaudeBot, anthropic-ai and Claude-Web and disallows them. Not requested.
+  - Kansas (Evergy): kcc.ks.gov has no robots file; the docket system estar.kcc.ks.gov did not answer. Not pressed (no retry).
+  - Alabama (Alabama Power): the site allows all agents; its only policy page sets no reuse rule. The docket portal is an ASP.NET application, not pressed. The commission's minutes of 3 November 2026 record Docket 33709, Alabama Power's Rate FCR-LLDC ("Flexible Contract Rate - Large Load Data Centers"), recommended for approval effective 23 November 2026. No MW figure.
+  - `docs/state/c940/part_e_sites.csv`: 31 states. Part E's figures are unchanged (93, in 8 states).
 
 ## 11:35 UTC
 

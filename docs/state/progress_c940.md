@@ -18,6 +18,9 @@ build is `runs/c940/table34/` (written) (not in git; `runs/c940/table34.build.ou
 
 ## State, newest first
 
+- 11:38 UTC (session 26023): Part E, three more states (NC robots name ClaudeBot, KS no answer, AL read: Docket 33709,
+  Rate FCR-LLDC, no figure); 77 of 90 requests; review C940-44. Next: Part D's 2022 and 2023 filings read again on
+  table34, then the method note's counts brought to table34.
 - 11:35 UTC (session 26023): the 18 "none named" parents checked against all 1,175 of their documents
   (`runs/c940/none_named_scan.py`): all stand; review C940-43. Every status has now been read whole. Next: Part E's next
   states (the commission dockets beyond the top five).

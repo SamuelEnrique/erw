@@ -1,0 +1,4 @@
+66 404 1245 HTTP 404 https://www.ncuc.gov/robots.txt
+67 200  read https://starw1.ncuc.gov/robots.txt
+68 404  HTTP 404 https://kcc.ks.gov/robots.txt
+69 None None ConnectTimeout: HTTPSConnectionPool(host='estar.kcc.ks.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connection. https://estar.kcc.ks.gov/robots.txt
