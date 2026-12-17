@@ -153,6 +153,53 @@ begins with one state's postal code and names no other takes that state ("WV Pip
 agreements a sentence makes a condition ("subject to ... the execution of definitive agreements") or puts in the
 future ("expected to") are not the stage; a state's initiative ("50 GW by 2050") is not load.
 
+## Columns
+
+The events columns come first; the rest begin `x_`. Counts are of the table written at 21:44 UTC on 17 December 2026
+(988 rows, 19 of them `none named`, whose figure columns are blank).
+
+- `event_id`: `c925:` and 16 hex characters, one a row. The generic reader's comes from the document's address, the
+  sentence and the figure's place in it; a chain 900 reader's from the address, the measure words, the value, the state
+  and the date words; two rows that would share one differ by the period, which then joins the later one's id.
+- `event_date`: the day the SEC received the document's filing. `event_type`: `filing` on every row. `source`:
+  `sec:edgar`; `source_url`: the document's own address (334 documents).
+- `parties`: the company the figure is named to (76 names); `x_utility_basis` says how: `the parent` (625), `named`
+  (236), the parent with a deck's state or Mid-Atlantic column (104), `the filer (it files apart from its parent)` (20),
+  or the parent where the figure is at another parent's company (3). `entity_ids` is blank on every row.
+- `mw`, `status`: as under "How a figure becomes a row". `x_value_as_written` and `x_unit_as_written` (MW, GW,
+  megawatts, gigawatts, MWs, GWs and their singulars) are the figure as printed; `x_qualifier` its bound or range
+  (blank on 503 of the 969 rows with a figure).
+- `x_parent`, `x_parent_cik`, `x_slug`: the parent on the list, its SEC number and a short name (51 parents; Central
+  Hudson's `none named` row has none: the number first written for it was another company's and was removed).
+- `x_state`, `x_grid`, each with its basis column: as under "Utility, state, grid". With a figure, 260 rows have no
+  state and 124 no grid, each basis saying `not stated` or why.
+- `x_measure_words` (at most 80 characters): the words after the figure when they begin with "of", else up to eight
+  words before it in its own part of the sentence, else up to eight after. A bracketed start marks a figure that
+  continues the one before, a total whose parts are rows of their own, or a chart's label taken by its place. A chain
+  900 deck reader's rows carry that reader's measure ("cumulative data center demand, contracted"); a `none named` row
+  says how many documents were read.
+- `x_stage_words` and `x_stage_basis`: the words that gave the stage, and where they stand (the sentence 480, the
+  reader's measure 159, the figure before it 71, the sentence before 42, a deck's stage label 42, a table's heading 7,
+  and three rarer places, 7 rows). Every `not stated` row (170) has none.
+- `x_service_date_words` and `x_service_year`: the words that date the load (333 rows) and the year they give (332;
+  "beyond 2029F" gives none).
+- `x_form`, `x_accession`, `x_period`: the form (8-K 789, 10-Q 157, 10-K 39, and one each of 6-K, 40-F and 20-F), the
+  accession number, and the period: a 10-Q's or 10-K's period end, an 8-K's date of report, a deck reader's quarter
+  ("Q2 2026"); blank on NorthWestern's 16 release rows.
+- `x_text`: `prose` (534) or `table or slide` (435): a sentence holding a cell mark, or more than one number in six
+  words, is a table or slide flattened into text; every chain 900 deck row is one.
+- `x_load_kind`: data centers or large load, and the words that say which (29 values). `x_whose`: `the company's`
+  (757), `the company's (its own deck)` (202), or another body's or company's, with the words that say so (10).
+- `x_sentence_sha1`: the SHA-1 of the sentence read, so that rows of one sentence can be found together; blank on the
+  202 rows of chain 900's deck readers and on `none named` rows.
+- `x_reader`: which reader wrote the row, seven values: the generic reader (742); chain 900's FirstEnergy (131), PG&E
+  (42) and Exelon (29) deck readers; the generic reader on chain 900's NorthWestern sentences (16), on a deck figure
+  chain 900's reader read but did not take (24), and on a PG&E deck figure chain 900's table does not give (4).
+- `x_found_again`: `yes` (968) when the figure, the stage words from the sentence and the date words are each found
+  again in the sentence (stage words from the sentence before, in the text before), or for a chain 900 reader's
+  row its value in the words that reader kept; otherwise `no:` and what was not
+  (one PG&E row, whose value stands apart from its label in the slide's text).
+
 ## A parent that names none
 
 A parent whose documents name no data-center or large load with a figure is one row, status `none named`, dated by its
