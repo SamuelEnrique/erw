@@ -18,6 +18,9 @@ build is `runs/c940/table58/` (written) (not in git; `runs/c940/table58.build.ou
 
 ## State, newest first
 
+- 12:47 UTC (session 26023): eye read 16, the last 9 undrawn rows (9 of 9 right): every generic row has now been read by
+  eye once. Review C940-80. Next: chain 900's readers' rows (Exelon, FirstEnergy, PG&E decks; 221 rows) read by eye on
+  table58, a draw of 60 from them (seed 94017).
 - 12:47 UTC (session 26023): Known limits read whole (three added); mend 58 (Colstrip's ownership shares; 8 rows gone;
   2 tests; 197 pass); table58 (997 rows, 758 found again, PASS) written under the lock at 12:46 UTC; review C940-79;
   landing row C940-41. Next: an eye read 16 (seed 94016) on table58.

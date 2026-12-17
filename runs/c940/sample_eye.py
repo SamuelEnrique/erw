@@ -28,7 +28,7 @@ if "--exclude" in a:
         ex_sha |= {r["sha1"] for r in csv.DictReader(open(os.path.join(exd, "dropped_60.csv"), encoding="utf-8"))}
 gen = [r for r in gen if r["event_id"] not in ex_ids]
 rnd = random.Random(seed)
-kept = rnd.sample(gen, 60)
+kept = rnd.sample(gen, min(60, len(gen)))  # session 26023: by the sixteenth draw only 9 were left unread
 pool = sorted(h for h in sent if h not in used and h not in ex_sha)
 dropped = rnd.sample(pool, min(60, len(pool)))  # session 26023: by the twelfth draw only 10 were left unread
 with open(os.path.join(out, "kept_60.csv"), "w", newline="", encoding="utf-8") as f:

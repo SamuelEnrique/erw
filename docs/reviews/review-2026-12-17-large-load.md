@@ -35,6 +35,13 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 12:47 UTC
 
+- **C940-80, eye read 16: the last 9 rows never drawn** (seed 94016; `runs/c940/eye16/kept_60.csv`; no change):
+  - 9 of 9 right: PPL's 4 GW of "projects with a probability of success of 50% or greater" (not stated), Avista's 500 MW, FirstEnergy's 4.1 GW contracted, DTE's Google 1.0 GW "(approved and in plan)", DTE's 4 GW of opportunities, WEC's 3.5 GW site potential and 1,800 MW forecast, Pinnacle West's 640 MW, Ameren's 3.4 GW under construction agreements.
+  - With it, every one of the generic reader's 758 rows on table58 has been read by eye in one of draws 1 to 16, each on the table of its time. Every dropped sentence was read by draw 13.
+  - `runs/c940/sample_eye.py` now draws fewer than 60 when fewer are left.
+
+## 12:47 UTC
+
 - **C940-79, the Known limits read whole against table57; mend 58; the table written again** (table58):
   - The list's own items hold on table57: Black Hills's 600 MW in CO; FirstEnergy's 11 GW in PA; the 2022 option to 75 MW under agreement; PPL's 2.3 GW named to KU; the Batch Zero classes; FPL's 12 GW not taken.
   - Four items the review calls Known limits were missing from the list: interleaved slide columns (C940-74 K6), Oncor's slide tables (K49), CenterPoint's quarters side by side (C940-72), and Colstrip. The first three are added.
