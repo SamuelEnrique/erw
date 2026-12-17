@@ -735,5 +735,20 @@ class TestMendSeventySix(unittest.TestCase):  # session 26023, the re-read of ro
         self.assertFalse(R.load_kind("Active Requests Load Manufacturing 2025 ", " GW", s, "").startswith("not data centers (the label right before"))
 
 
+class TestMendSeventySeven(unittest.TestCase):  # session 26023, eye read 40 N11
+    def test_every_item_of_a_list_whose_last_item_is_load(self):  # Oncor, 6 August 2026
+        r, skipped = read(find("sempra", "~9 GW with technical studies validated by ERCOT", filed="2026-08-06"))
+        self.assertEqual(r["9"]["status"], "in study")
+        self.assertEqual(r["8"]["status"], "in service")
+        self.assertNotIn("9 GW", skipped)
+
+    def test_no_list_head_no_change(self):  # without "Includes:" the first item stays out
+        rec = dict(find("sempra", "~9 GW with technical studies validated by ERCOT", filed="2026-08-06"))
+        rec["sentence"] = "We see ~9 GW with technical studies validated by ERCOT, and ~10 GW with technical studies that will become studied load."
+        r, skipped = read(rec)
+        self.assertNotIn("9", r)
+        self.assertEqual([w for f, w in skipped.items() if f.startswith("9")], ["no load word beside the figure"])
+
+
 if __name__ == "__main__":
     unittest.main()
