@@ -34,6 +34,21 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:40 UTC
+
+- **C940-134, in-service rows and the small left-out reasons read** (table86 as built; `runs/c940/small_reasons.out`):
+  - In-service rows (27): none has a service date after its filing. Each rests on present words: "Online", "Energized", "currently online", "began to provide power", "existing interconnected large load", or FirstEnergy's 2024 "Data Center Peak load".
+  - Every left-out figure whose reason is not one of the large classes already read (96 figures, 65 distinct): all 65 rightly left out. They are:
+    - changes ("up 4 GW since July 2025");
+    - the joint deck's subtractions and hypotheticals;
+    - sensitivities ("+1 GW of new load reduces the average customer 5-yr rate CAGR by ~2%"; "1 GW = 1%-2% Electric Bill Reduction");
+    - the filings' own totals, and PG&E's stage totals;
+    - ERCOT's forecasts;
+    - storage, and what generation can serve or transmission can carry;
+    - Portland's "~130 MW average capacity".
+  - The first listing showed only the first sentence holding each figure, and that made three look wrong: CMS's "reached an agreement ... more than 1 GW" (28 April and 28 July 2026) and DTE's 1.4 GW (7 November 2025). Each of those sentences gives a row. The figure left out is the same figure in a sensitivity elsewhere in the document. One label is loose and was not changed, since the row stands: DTE's "Recently executed agreement for ~1.4 GW of new data center load drives growth" reads as a sensitivity, and its 1.4 GW is a row from the next bullet.
+  - No mend. Table86 still waits for the lock.
+
 ## 14:39 UTC
 
 - **C940-133, grids by state and parent; mend 86 (built, not yet written)** (`runs/c940/mend_reader86.py`, `runs/c940/diff_85_86.out`):
