@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 16:29 UTC (session 26023): kind and stage each checked against the figure's own window (C940-186, C940-187): no change. Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".
 - 16:27 UTC (session 26023): repeats recounted and method note updated (C940-184); figures not taken on table113 and eye read 58 of 60 not taken, all right (C940-185). Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".
 - 16:25 UTC (session 26023): Q6 added for Samuel (AES's 310 MW retail supply; default: stays as read; C940-183). Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".
 - 16:25 UTC (session 26023): eye read 57 on table113: kept 53/60 right, 6 Known limits, 1 not sure; dropped 60/60; no change (C940-182). Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".

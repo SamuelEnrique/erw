@@ -35,6 +35,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:29 UTC
+
+- **C940-187, the stage against the figure's own window (`runs/c940/status_window.py`, table113): 42 rows, all right or Known limits; no change.** The probe lists rows whose 60 characters either side hold one other stage's words and none of their own.
+  - NorthWestern's slides (33 rows): the window stops before the item's own status. The slides say "Letter of Intent + Development Agreement" (November 2025 and February 2026) and, from May 2026, "Study Load: ... Agreement Status: Development Agreement". Under agreement is the slide's status (Q4's default).
+  - Read in full and right: Ameren Missouri's 2.8 GW "under electric service agreements"; Black Hills's 1.8 GW "progressing toward completion of multiple definitive agreements" (asked); DTE's 1.4 GW Oracle "approved and construction started"; Duke's 7.6 GW "secured under Electric Service Agreements"; FirstEnergy's 1.5 GW "expect ... to be contracted in the next two weeks" (asked); MDU's "additional 50 MW expected to be fully online" (under agreement, beside the 50 MW "currently online", in service).
+  - The probe's own fault (2 rows): DTE's "4 GW" was found inside "2.4 GW".
+  - Known limits (2 rows): Oncor's 27 GW of base load (Batch Zero classes).
+
 ## 16:28 UTC
 
 - **C940-186, the kind against the figure's own window (`runs/c940/kind_window.py`, table113): 2 rows, both right; no change.** The probe lists rows read data centers whose 80 characters either side name only other load, and rows read not data centers whose window names only data centers. Two did:
