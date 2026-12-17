@@ -1,5 +1,5 @@
 # Chain 920, q1214: How much lithium did the world mine in 2025, against 2021?
-# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
 # Careful: USGS Mineral Commodity Summaries 2026, lithium, world mine production by country, metric tons of lithium content (USGS rounds the world total; 2025 is its estimate). The table holds 2024 and 2025 only, so 2021 is not answered; 2024 is given beside.
 # usgs_mcs_critical_minerals: Retrieved: 20261023T135654Z (UTC) by warehouse/connectors/usgs_mcs.py; the file retrieved 2026-10-23T12:33:41Z
 # usgs_mcs_critical_minerals: Source: usgs:mcs_2026_data U.S. Geological Survey, 2026, Mineral Commodity Summaries 2026 Data Release, Commodity Salient U.S. and World Statistics; Mineral commodity summaries 2026, https://doi.org/10.3133/mcs2026, https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7

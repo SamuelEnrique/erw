@@ -1,5 +1,5 @@
 # Chain 920, q1212: How much of the energy American factories used in 2022 was electricity, and which industry used the most of it?
-# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
 # Careful: EIA's Manufacturing Energy Consumption Survey 2022: Table 3.2's fuel consumption, TBtu (net electricity counted at 3,412 Btu a kWh, as EIA counts it; byproduct fuels partly twice, as EIA notes), and Table 11.1's net demand for electricity by three-digit NAICS industry, MWh.
 # eia_mecs_manufacturing: Retrieved: 20261023T183331Z (UTC) by warehouse/connectors/eia_mecs.py; the latest file retrieved 2026-10-23T18:28:03Z
 # eia_mecs_manufacturing: Source: eia:mecs U.S. Energy Information Administration, 2022 Manufacturing Energy Consumption Survey (Form EIA-846), https://www.eia.gov/consumption/manufacturing/data/2022/

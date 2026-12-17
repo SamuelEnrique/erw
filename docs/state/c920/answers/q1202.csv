@@ -1,5 +1,5 @@
 # Chain 920, q1202: How much of America's commercial floor space was heated mainly with natural gas in 2018, against electricity?
-# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
 # Careful: EIA's Commercial Buildings Energy Consumption Survey (CBECS) 2018, buildings by their main space-heating energy source. The ERW's copy holds the number of buildings and their energy, not floor space, so buildings stand in for floor space; a big building counts as one, like a small one. Energy is the major fuels (electricity, natural gas, fuel oil, district heat), TBtu; buildings with no heating are not among the heated.
 # eia_cbecs_commercial_buildings: Retrieved: 20261023T192740Z (UTC) by warehouse/connectors/eia_buildings.py; the latest file retrieved 2026-10-23T18:37:27Z
 # eia_cbecs_commercial_buildings: Source: eia:cbecs_2018 U.S. Energy Information Administration, 2018 Commercial Buildings Energy Consumption Survey (CBECS), https://www.eia.gov/consumption/commercial/data/2018/

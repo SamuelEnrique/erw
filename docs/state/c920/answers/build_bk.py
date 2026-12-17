@@ -530,9 +530,10 @@ def main():
     chg = {t: s24[t] - sh[(t, "2018")] for t in s24 if (t, "2018") in sh}
     set_("q1220", f, "most_gain", first_max(chg)); set_("q1220", f, "most_gain_pts", chg[first_max(chg)])
     A["q1220"]["sentence"] = (f"Réunion made the largest share of its electricity from renewables in 2024 among France's island grids, {s24['reunion']:.1f}%, against "
-                              f"{sh[('reunion', '2018')]:.1f}% in 2018, the largest rise of the nine. In 2018 French Guiana had led ({sh[('french_guiana', '2018')]:.1f}%; "
+                              f"{sh[('reunion', '2018')]:.1f}% in 2018, the largest rise of the {len(chg)} held for both years. In 2018 French Guiana had led ({sh[('french_guiana', '2018')]:.1f}%; "
                               f"{s24['french_guiana']:.1f}% in 2024); Saint-Barthélemy and Saint-Pierre-et-Miquelon made none.")
-    assert o[0] == "reunion" and f["most_gain"] == "reunion" and s24["saint_barthelemy"] == 0 and s24["saint_pierre_miquelon"] == 0
+    set_("q1220", f, "territories_both_years", len(chg))
+    assert len(chg) == 8 and o[0] == "reunion" and f["most_gain"] == "reunion" and s24["saint_barthelemy"] == 0 and s24["saint_pierre_miquelon"] == 0
     assert first_max({t: sh[(t, "2018")] for t in terr if (t, "2018") in sh}) == "french_guiana"
     # ================= write
     meta = {}

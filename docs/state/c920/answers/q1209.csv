@@ -1,5 +1,5 @@
 # Chain 920, q1209: Which EU country made the most electricity from coal in 2024, and how much against 2014?
-# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
 # Careful: Eurostat nrg_bal_peh, gross electricity production from solid fossil fuels (SIEC C0000X0350-0370: hard coal, lignite and their products, manufactured gases apart), MWh, all producers; the share is of all gross production (TOTAL). The EU is EU27_2020.
 # eurostat_electricity_production_annual: Retrieved: 20261024T112245Z (UTC) by warehouse/connectors/eurostat_electricity_production.py; the file retrieved 2026-10-24T10:51:35Z
 # eurostat_electricity_production_annual: Source: eurostat:nrg_bal_peh Eurostat, Production of electricity and derived heat by type of fuel (nrg_bal_peh), gross electricity production, https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table

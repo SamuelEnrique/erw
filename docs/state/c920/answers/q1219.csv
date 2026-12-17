@@ -1,5 +1,5 @@
 # Chain 920, q1219: How much electricity was sold on Åland in 2025, against 1980, and in which year the most?
-# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
 # Careful: Statistics and Research Aland (ASUB), table MI010: electricity sold by Aland's distributors, all sectors, MWh (GWh times 1,000); held for 1980, 1985, 1990 and every year from 1994. Exports apart.
 # asub_aland_electricity_sales_annual: Retrieved: 20261025T104743Z (UTC) by warehouse/connectors/asub_aland_sales.py; the answer retrieved 2026-10-25T10:46:02Z
 # asub_aland_electricity_sales_annual: Source: asub_ax:MI010 Statistics and Research Aland (ASUB), Elforsaljningen efter ar, region, sald effekt och bransch

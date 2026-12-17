@@ -1,5 +1,5 @@
 # Chain 920, q1217: How much electricity did Luxembourg make in 2024, against the year it made the most, and from what?
-# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
 # Careful: STATEC, LUSTAT DF_A4203: gross generation (L01), MWh; by plant type, net (SL03 to SL07). Hydro's gross generation (SSL01) has a part STATEC marks 'of which pumping' (SSSL01): pumped storage, whose water is first pumped uphill with electricity. Thermal is not held for 2024.
 # statec_lu_electricity_generation_annual: Retrieved: 20261026T001326Z (UTC) by warehouse/connectors/statec_electricity_generation.py; the file retrieved 2026-10-26T00:09:49Z
 # statec_lu_electricity_generation_annual: Source: statec:lustat_df_a4203 STATEC, LUSTAT, DF_A4203 Electricity generation
