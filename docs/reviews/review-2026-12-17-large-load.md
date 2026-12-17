@@ -38,6 +38,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 16:33 UTC
 
 - **C940-190, AF-C940-5 brought to table113 (`docs/state/after_freeze.md`, no site file):** the share of kept rows read right that the block's source line would give was eye read 22's 56 of 60 (table66). It is now eye reads 56 and 57 on the table of mends 85 to 113: 53 of 60 each, the rest Known limits, one not sure, none not right.
+- AF-C940-2 brought to table113 too: the balancing authorities outside the view's grid keys are now ten, NWMT and WACM added since mend 96 (C940-144) gives a row the balancing authority of the parent's companies in its state. Rows with no grid fall from 228 (table84) to 119.
 
 ## 16:32 UTC
 
