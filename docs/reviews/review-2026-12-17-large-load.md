@@ -35,6 +35,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:33 UTC
+
+- **C940-190, AF-C940-5 brought to table113 (`docs/state/after_freeze.md`, no site file):** the share of kept rows read right that the block's source line would give was eye read 22's 56 of 60 (table66). It is now eye reads 56 and 57 on the table of mends 85 to 113: 53 of 60 each, the rest Known limits, one not sure, none not right.
+
 ## 16:32 UTC
 
 - **C940-189, rows equal to the sum of two other rows of the same document (`runs/c940/sum_rows.py`, table113): 87, none a total kept by mistake; no change.**
