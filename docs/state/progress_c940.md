@@ -18,7 +18,7 @@ build is `runs/c940/table44/` (written) (not in git; `runs/c940/table44.build.ou
 
 ## State, newest first
 
-- 12:07 UTC (session 26023): load kind read for 43 distinct rows naming other load (30 right, 7 not, 6 not sure);
+- 12:07 UTC (session 26023): load kind read for 43 distinct rows naming other load (28 right, 8 not, 5 of them mended, 7 not sure);
   mend 44 (data centers named nearest before; "excludes other load"; 2 tests, 177 pass); table44 (1,007 rows, 768
   found again, PASS) written under the lock at 12:05 UTC; review C940-55; landing row C940-31. Next: the method note
   brought to mends 43 and 44; then the "whose" field (another body's) read whole.
