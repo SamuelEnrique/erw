@@ -1,0 +1,41 @@
+F..F                                                                     [100%]
+================================== FAILURES ===================================
+___________ TestMendEightySix.test_an_iso_named_takes_eia_861s_code ___________
+
+self = <test_session26020_c940_mend13.TestMendEightySix testMethod=test_an_iso_named_takes_eia_861s_code>
+
+    def test_an_iso_named_takes_eia_861s_code(self):  # Evergy's release of 5 November 2026 ("the Southwest Power Pool")
+        r, _ = read(find("evergy", "expected to drive ~250 megawatts of incremental load", filed="2026-11-05"))
+>       self.assertEqual((r["250"]["x_grid"], r["250"]["x_grid_basis"]), ("SWPP", "named in the text read before it"))  # mend 137: the release's quote before it names the Southwest Power Pool
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Tuples differ: ('SWPP', 'named in the sentence') != ('SWPP', 'named in the text read before it')
+E       
+E       First differing element 1:
+E       'named in the sentence'
+E       'named in the text read before it'
+E       
+E       - ('SWPP', 'named in the sentence')
+E       + ('SWPP', 'named in the text read before it')
+
+tests\test_session26020_c940_mend13.py:868: AssertionError
+____________ TestMendHundredThirtySeven.test_iso_named_only_before ____________
+
+self = <test_session26020_c940_mend13.TestMendHundredThirtySeven testMethod=test_iso_named_only_before>
+
+    def test_iso_named_only_before(self):  # MDU's 10-Q of 7 May 2026: "Applied Digital's load is purchased from the MISO market" before it
+        r, _ = read(find("mdu", "An electric service agreement to serve an additional 350 MW data center load with Applied Digital", filed="2026-05-07"))
+>       self.assertEqual((r["350"]["x_grid"], r["350"]["x_grid_basis"]), ("MISO", "named in the text read before it"))
+E       AssertionError: Tuples differ: ('MISO', 'named in the sentence') != ('MISO', 'named in the text read before it')
+E       
+E       First differing element 1:
+E       'named in the sentence'
+E       'named in the text read before it'
+E       
+E       - ('MISO', 'named in the sentence')
+E       + ('MISO', 'named in the text read before it')
+
+tests\test_session26020_c940_mend13.py:1579: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendEightySix::test_an_iso_named_takes_eia_861s_code
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredThirtySeven::test_iso_named_only_before
+2 failed, 2 passed, 248 deselected in 0.44s

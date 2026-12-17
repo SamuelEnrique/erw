@@ -1,0 +1,63 @@
+- {'-': 89, 'MISO': 55, 'AVA': 1, 'PJM': 94, 'SWPP': 6, 'IPCO': 4, 'FPL': 1, 'SOCO': 10}
+AZ {'AZPS': 19, 'TEPC': 6}
+CA {'CISO': 52}
+FL {'FPL': 3}
+IA {'MISO': 5}
+IL {'PJM': 13}
+IN {'MISO': 6}
+KY {'PJM': 1, 'LGEE': 6}
+LA {'MISO': 1}
+MD {'PJM': 20}
+MI {'MISO': 119}
+MN {'MISO': 5}
+MO {'MISO': 15}
+MT {'NWMT': 68}
+ND {'-': 21, 'MISO': 17}
+NJ {'PJM': 26}
+OH {'PJM': 34}
+OR {'PGE': 8}
+PA {'PJM': 30}
+SD {'-': 12}
+TX {'ERCOT': 103}
+VA {'-': 2}
+WA {'AVA': 6}
+WI {'MISO': 76}
+WV {'PJM': 23}
+WY {'WACM': 12}
+
+122 ('-', 'not stated')
+2 ('-', "not stated (another body's figure)")
+3 ('AVA', "the named company's balancing authority in EIA-861")
+4 ('AVA', "the parent's one balancing authority in EIA-861")
+19 ('AZPS', "the parent's one balancing authority in EIA-861")
+44 ('CISO', "the named company's balancing authority in EIA-861")
+8 ('CISO', "the parent's one balancing authority in EIA-861")
+55 ('ERCOT', 'named in the sentence')
+3 ('ERCOT', "the filer's: the named company's balancing authority in EIA-861")
+44 ('ERCOT', "the named company's balancing authority in EIA-861")
+1 ('ERCOT', "the parent's companies in the state, their one balancing authority in ")
+1 ('FPL', 'the company the figure is at, its balancing authority in EIA-861')
+2 ('FPL', "the named company's balancing authority in EIA-861")
+1 ('FPL', "the named company's balancing authority in EIA-861 (the ISO is named i")
+4 ('IPCO', "the named company's balancing authority in EIA-861")
+4 ('LGEE', 'the companies named together, their one balancing authority in EIA-861')
+2 ('LGEE', "the parent's companies in the state, their one balancing authority in ")
+27 ('MISO', 'named in the sentence')
+7 ('MISO', 'the companies named together, their one balancing authority in EIA-861')
+49 ('MISO', "the named company's balancing authority in EIA-861")
+216 ('MISO', "the parent's one balancing authority in EIA-861")
+68 ('NWMT', "the parent's companies in the state, their one balancing authority in ")
+8 ('PGE', "the named company's balancing authority in EIA-861")
+6 ('PJM', 'named in the sentence')
+2 ('PJM', 'the company the figure is at, its balancing authority in EIA-861')
+25 ('PJM', "the named company's balancing authority in EIA-861")
+4 ('PJM', "the parent's companies in the state, their one balancing authority in ")
+44 ('PJM', "the parent's one balancing authority in EIA-861")
+160 ('PJM', "the parent's operating companies' one balancing authority in EIA-861")
+10 ('SOCO', "the parent's one balancing authority in EIA-861")
+2 ('SWPP', 'named in the sentence')
+4 ('SWPP', "the parent's one balancing authority in EIA-861")
+1 ('TEPC', "the named company's balancing authority in EIA-861")
+5 ('TEPC', "the parent's one balancing authority in EIA-861")
+5 ('WACM', "the named company's balancing authority in EIA-861")
+7 ('WACM', "the parent's companies in the state, their one balancing authority in ")

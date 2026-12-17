@@ -808,8 +808,8 @@ def place(s, ctx, pos, slug, ops, ul):
     pba = [x for x in par.get("balancing_authorities", "").split(";") if x]
     if len(isos) == 1 and named and len(named[3]) == 1 and named[3][0] != code.get(isos[0], isos[0]) and not re.search(dict(ISO)[isos[0]], clause_of(s, pos, pos + 1)):
         grid, gb = named[3][0], "the named company's balancing authority in EIA-861 (the ISO is named in another clause)"  # session 26023 (mend 46)
-    elif len(isos) == 1:
-        grid, gb = code.get(isos[0], isos[0]), "named in the sentence"
+    elif len(isos) == 1:  # mend 137 (session 26023, C940-333): the basis says where the ISO is named
+        grid, gb = code.get(isos[0], isos[0]), ("named in the sentence" if re.search(dict(ISO)[isos[0]], s) else "named in the text read before it")
     elif named and len(named[3]) == 1 and not aside:
         grid, gb = named[3][0], "the named company's balancing authority in EIA-861"
     elif not sts and len(joint) >= 2 and len(jba) == 1 and not aside:  # session 26023 (mend 99)
@@ -1116,7 +1116,7 @@ def rows_of(rec, ops, ul, par):
             sba = sorted({x for name, al, st, ba, *_ in ops.get(slug, []) if state in st for x in ba})
             if len(sba) == 1:
                 grid, gb = sba[0], "the parent's companies in the state, their one balancing authority in EIA-861"
-        if not state and grid and gb == "named in the sentence" and not at_other and not whose.startswith("another body's"):  # mend 100
+        if not state and grid and gb in ("named in the sentence", "named in the text read before it") and not at_other and not whose.startswith("another body's"):  # mend 100
             gst = [set(st) for name, al, st, ba, *_ in ops.get(slug, []) if grid in ba]
             gst = set.intersection(*gst) if gst else set()
             if len(gst) == 1 and sb == "not stated":

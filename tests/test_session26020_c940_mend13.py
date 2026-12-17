@@ -865,7 +865,7 @@ class TestMendEightyFive(unittest.TestCase):  # session 26023, rows with no stat
 class TestMendEightySix(unittest.TestCase):  # session 26023, one grid under two labels
     def test_an_iso_named_takes_eia_861s_code(self):  # Evergy's release of 5 November 2026 ("the Southwest Power Pool")
         r, _ = read(find("evergy", "expected to drive ~250 megawatts of incremental load", filed="2026-11-05"))
-        self.assertEqual((r["250"]["x_grid"], r["250"]["x_grid_basis"]), ("SWPP", "named in the sentence"))
+        self.assertEqual((r["250"]["x_grid"], r["250"]["x_grid_basis"]), ("SWPP", "named in the text read before it"))  # mend 137: the release's quote before it names the Southwest Power Pool
 
     def test_pjm_keeps_its_name(self):  # guard: PJM's name is its code (Exelon's slides of 1 August 2024, read with "serving")
         r, _ = read(_serving(find("exelon", "accommodating 100 MWs of new and existing customer load", filed="2024-08-01")))
@@ -1571,3 +1571,13 @@ class TestMendHundredThirtySix(unittest.TestCase):  # session 26023 (C940-331): 
         rec = find("mdu", "Approximately 50 MW of the incremental data center load is currently online")
         out, _ = R.rows_of(rec, OPS, UL, PAR)
         self.assertEqual(sorted(x["x_qualifier"] for x in out if x["x_value_as_written"] == "50"), ["", "Approximately"])  # the case as written
+
+
+class TestMendHundredThirtySeven(unittest.TestCase):  # session 26023 (C940-333): where the ISO is named
+    def test_iso_named_only_before(self):  # MDU's 10-Q of 7 May 2026: "Applied Digital's load is purchased from the MISO market" before it
+        r, _ = read(find("mdu", "An electric service agreement to serve an additional 350 MW data center load with Applied Digital", filed="2026-05-07"))
+        self.assertEqual((r["350"]["x_grid"], r["350"]["x_grid_basis"]), ("MISO", "named in the text read before it"))
+
+    def test_iso_named_in_the_sentence(self):  # guard: CenterPoint's "ERCOT's Batch Zero process" in the sentence itself
+        r, _ = read(find("centerpoint", "submitted over 17 gigawatts of large load projects through ERCOT's Batch Zero process"))
+        self.assertEqual((r["14"]["x_grid"], r["14"]["x_grid_basis"]), ("ERCOT", "named in the sentence"))
