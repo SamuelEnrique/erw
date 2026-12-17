@@ -50,6 +50,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
     - DTE's 5-6 GW range kept at its top (eye reads 93 and 96): right; a range keeps its upper figure and says so, a rule and not a limit. CMS's "ranges at their top" (eye reads 93, 95, 97) stay Known limits as CMS's pipeline chart, which the list holds.
     - FirstEnergy's 14,365 MW (eye reads 73, 94, 96 and 97, C940-72): a limit the list did not hold. It is added now: a figure right after a legend of two stage labels is not stated, though the deck's bars say pipeline.
     - Wisconsin Electric's copy of 3 August 2026 (1,300 MW) takes WI as the filer; eye read 93's "no state" did not fit it: right.
+  - The method note's section on how often the reading is right now gives the settled count after the 19 draws' paragraph.
 
 ## 19:54 UTC
 
