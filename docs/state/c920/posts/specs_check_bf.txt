@@ -1,0 +1,39 @@
+ok   psh: states with projects, as route 1: said 20, figure 20
+ok   psh: the states' MW sum to the US: said 59349.586, figure 59349.586
+ok   psh: the states' projects sum to the US: said 68.0, figure 68
+ok   psh: the statuses' MW sum to the US: said 59349.586, figure 59349.586
+ok   psh: issued_exemption as route 1: said 0.236, figure 0.236
+ok   psh: issued_license as route 1: said 3293.3, figure 3293.3
+ok   psh: issued_preliminary_permit as route 1: said 47402.0, figure 47402.0
+ok   psh: pending_license as route 1: said 2680.0, figure 2680.0
+ok   psh: pending_preliminary_permit as route 1: said 5974.0, figure 5974.0
+ok   psh: under_construction as route 1: said 0.05, figure 0.05
+ok   psh: running as route 1: said 22224.1, figure 22224.1
+ok   psh: said: 59.3 GW; 0.05 MW being built; 47.4 GW preliminary permit; 22.2 GW running; California 25.7 GW in 19 projects: said (59.3, 0.05, 47.4, 22.2, 25.7, 19), figure (59.3, 0.05, 47.4, 22.2, 25.7, 19)
+ok   psh: bar displays: said ['22.2', '0.05 MW', '3.3', '2.7', '47.4', '6.0', '0.24 MW'], figure ['22.2', '0.05 MW', '3.3', '2.7', '47.4', '6.0', '0.24 MW']
+ok   psh map: every state with a project is on the grid: said [], figure []
+note psh map: three measures proposed: (1) MW in development by state; (2) projects by state; (3) MW with a licence issued or pending, by state (8 projects in all: too few to carry a map); (1) and (2) are drawn
+ok   psh map: lightest MW 0.2 GW (Idaho), 20 states, 68 projects: said (0.2, 20, 68), figure (0.2, 20, 68)
+ok   battdur: states and territories, as route 1: said 43, figure 43
+ok   battdur: MW sum to the US: said 56772.2, figure 56772.2
+ok   battdur: MWh sum to the US: said 156494.1, figure 156494.1
+ok   battdur: TX hours as route 1: said 1.6773929684068083, figure 1.6773929684068083
+ok   battdur: CA hours as route 1: said 3.4228416002326205, figure 3.4228416002326205
+ok   battdur: AZ hours as route 1: said 3.63245158105636, figure 3.63245158105636
+ok   battdur: said: Texas 19.8 GW, 33.2 GWh, 1.7 hours; California 16.5 GW, 56.5 GWh, 3.4 hours; 20% more power, 41% less energy; US 2.8 hours: said (19.8, 33.2, 1.7, 16.5, 56.5, 3.4, 20.0, 41.0, 2.8), figure (19.8, 33.2, 1.7, 16.5, 56.5, 3.4, 20.0, 41.0, 2.8)
+ok   battdur: the six states with the most battery power: said ['TX', 'CA', 'AZ', 'NV', 'NM', 'FL'], figure ['TX', 'CA', 'AZ', 'NV', 'NM', 'FL']
+ok   battdur map: off the grid of states: said ['PR'], figure ['PR']
+note battdur map: three measures proposed: (1) hours at full power by state; (2) energy (GWh) by state; (3) power (GW) by state, which the bars name for the six largest; (1) and (2) are drawn. Puerto Rico (38.2 MW) is off the grid of states; grey, no battery listed: ['DC', 'DE', 'KS', 'KY', 'LA', 'MT', 'ND', 'TN', 'WY']
+ok   battgwh map: California the most energy: said 'CA', figure 'CA'
+ok   battgwh map: the lightest tile under 0.1 GWh: said True, figure True
+ok   nygas: states and territories, as route 1: said 50, figure 50
+ok   nygas: old MW sum to the US: said 82623.8, figure 82623.8
+ok   nygas: all MW sum to the US: said 583402.5, figure 583402.5
+ok   nygas: NY share as route 1: said 42.78126987535826, figure 42.78126987535826
+ok   nygas: TX share as route 1: said 18.38996850300113, figure 18.38996850300113
+ok   nygas: said: New York 10.4 of 24.2 GW, 42.8%; Texas 18.4%; America 14.2%: said (10.4, 24.2, 42.8, 18.4, 14.2), figure (10.4, 24.2, 42.8, 18.4, 14.2)
+ok   nygas: New York first of the states with 5 GW of gas or more; the six: said ['NY', 'OK', 'LA', 'NC', 'PA', 'TX'], figure ['NY', 'OK', 'LA', 'NC', 'PA', 'TX']
+note nygas: of all states and territories the highest shares are [('WY', 77.2, 1930), ('PR', 56.6, 1450), ('NY', 42.8, 24213)]: small fleets; the bars hold the states with 5 GW of gas or more, and say so
+ok   nygas map: off the grid of states: said ['PR'], figure ['PR']
+note nygas map: three measures proposed: (1) the share on line 1975 or before; (2) the MW on line 1975 or before; (3) all gas MW; (1) and (2) are drawn. Puerto Rico (56.6% of 1450 MW) is off the grid of states; grey, no gas generator listed: ['HI', 'VT']
+ok   nygas mw map: Texas then New York: said ['TX', 'NY'], figure ['TX', 'NY']

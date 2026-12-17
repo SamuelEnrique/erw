@@ -3064,8 +3064,9 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y56.md`. The round is 
   - MW as each project proposes them.
   - The one project under construction is 0.05 MW; the post says 0.05 MW, not "one project".
 - **Two charts:**
-  - `psh_status_bars`: MW by permit status, one bar each, with pumped storage running beside them in grey; the axis from 0.
-  - `psh_state_map`: a map of the states. It proposes three measures: MW in development, projects, and MW with a licence issued or pending. It draws the first two.
+  - `psh_status_bars`: GW by permit status, one bar each, pumped storage running first in grey; the axis from 0.
+  - The map proposes three measures: GW in development by state, projects by state, and MW with a licence issued or pending (8 projects in all, too few to carry a map). It draws the first two: `psh_state_map` and `psh_projects_map` (20 states; grey, no project).
+  - Specs `build_specs_bf.py`: 39 checks for the three findings, 0 differ.
 
 ### Y48 (q1108): Texas's and California's batteries, power against energy
 
@@ -3083,8 +3084,8 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y56.md`. The round is 
   - Nameplate, not what the batteries give in a given hour.
   - Hours at full power is energy over power for the whole fleet.
 - **Two charts:**
-  - `battdur_pairs`: two pairs of bars, power (GW) and energy (GWh), Texas and California; the axis from 0.
-  - `battdur_map`: a map of the states. It proposes three measures: hours at full power, energy (GWh) and power (GW). It draws hours and energy.
+  - `battdur_bars`: hours at full power for the six states with the most battery power (Texas, California, Arizona, Nevada, New Mexico, Florida) and the US in grey; each bar names its GW and GWh; the axis from 0.
+  - The map proposes three measures: hours at full power, energy (GWh) and power (GW), the last named on the bars. It draws the first two: `battdur_map` and `battgwh_map` (Puerto Rico, 38.2 MW, is off the grid of states; grey, no battery listed).
 
 ### Y49 (q1112): New York's old gas plants
 
@@ -3101,8 +3102,8 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y56.md`. The round is 
   - The group holds steam turbines, combustion turbines and engines.
   - Primary energy source as EIA lists it; some of these units can burn oil.
 - **Two charts:**
-  - `nygas_share_bars`: the share of gas capacity on line 1975 or before, New York, Texas and America; the axis from 0.
-  - `nygas_map`: a map of the states. It proposes three measures: the share on line 1975 or before, the MW on line 1975 or before, and all gas MW. It draws the first two.
+  - `nygas_share_bars`: the share of gas capacity on line 1975 or before, the six highest of the states with 5 GW of gas or more (New York, Oklahoma, Louisiana, North Carolina, Pennsylvania, Texas) and the US in grey; the axis from 0. Of all states, Wyoming's share is higher (77.2% of 1.9 GW): the bars say "states with 5 GW of gas or more".
+  - The map proposes three measures: the share on line 1975 or before, the GW on line 1975 or before, and all gas GW. It draws the first two: `nygas_map` and `nygas_mw_map` (Puerto Rico off the grid of states; grey, Hawaii and Vermont).
 - **Dead in Part BF.**
   - **Failed the panel:** q1107 (engineers only, one pass-on; ability is not oil in store), q1118 (engineers only; July is old in December), q1117 (one engineer), q1115 (no stops; 2022 skipped; ends 2024), q1110 (a floor from 501 answers), q1101 (no stops; "one third below the top").
   - **Not sent to the panel:** q1111 (repeat of q173), q1119, q1114 (faults), q1102, q1103, q1104, q1105, q1106, q1109 (weak), q1116, q1120 (refused).
