@@ -34,6 +34,19 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:39 UTC
+
+- **C940-133, grids by state and parent; mend 86 (built, not yet written)** (`runs/c940/mend_reader86.py`, `runs/c940/diff_85_86.out`):
+  - The grid column holds EIA-861's balancing-authority codes (CISO, SWPP, MISO, PJM, SOCO; ERCOT from the reader's Texas list). An ISO named in a sentence, though, kept the ISO's own name. So Evergy's 250 MW and 1,400 MW and NorthWestern's 500 MW (2026) read "SPP", while Evergy's other rows read "SWPP": one grid under two labels.
+  - Mend 86: an ISO named in a sentence takes EIA-861's code (SPP is SWPP, CAISO is CISO, NYISO is NYIS, ISO-NE is ISNE; PJM, MISO and ERCOT are unchanged). Mend 46's test now compares like with like. 3 rows change grid label, SPP to SWPP; nothing else changes.
+  - The other gaps in the state and grid listing are right, as before:
+    - AES's 310 MW (OH, no grid: the sentence names no company or ISO);
+    - Dominion's and NextEra's joint-deck figures;
+    - CenterPoint's 10 GW;
+    - PPL's 14.7 GW and 12.8 GW (KY, LG&E and KU together).
+  - Tests: 1 that fails before (and 1 guard: PJM keeps its name); 240 pass. Tree-walking tests: 40 pass, 6 skipped. `verify_rows.py` on table86: 764 found again, 0 failed.
+  - Not written yet: the daily run still holds the data lock. Table86 (mends 85 and 86) will be written when it is free.
+
 ## 14:36 UTC
 
 - **C940-132, rows given to the parent whose sentence names one of its operating companies** (table85 as built; the check was inline, its list is below):

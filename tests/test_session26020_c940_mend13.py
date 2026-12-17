@@ -859,5 +859,15 @@ class TestMendEightyFive(unittest.TestCase):  # session 26023, rows with no stat
         self.assertEqual(r["225"]["x_state"], "")
 
 
+class TestMendEightySix(unittest.TestCase):  # session 26023, one grid under two labels
+    def test_an_iso_named_takes_eia_861s_code(self):  # Evergy's release of 5 November 2026 ("the Southwest Power Pool")
+        r, _ = read(find("evergy", "expected to drive ~250 megawatts of incremental load", filed="2026-11-05"))
+        self.assertEqual((r["250"]["x_grid"], r["250"]["x_grid_basis"]), ("SWPP", "named in the sentence"))
+
+    def test_pjm_keeps_its_name(self):  # guard: PJM's name is its code (Exelon's slides of 1 August 2024, read with "serving")
+        r, _ = read(_serving(find("exelon", "accommodating 100 MWs of new and existing customer load", filed="2024-08-01")))
+        self.assertEqual(r["100"]["x_grid"], "PJM")
+
+
 if __name__ == "__main__":
     unittest.main()

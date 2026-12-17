@@ -706,17 +706,18 @@ def place(s, ctx, pos, slug, ops, ul):
     if lab:
         state, sb = lab, "the list item's state label"  # mend 57
     isos = [n for n, p in ISO if re.search(p, s + " " + ctx)]
+    code = {"SPP": "SWPP", "CAISO": "CISO", "NYISO": "NYIS", "ISO-NE": "ISNE"}  # session 26023 (mend 86): EIA-861's codes
     pba = [x for x in par.get("balancing_authorities", "").split(";") if x]
-    if len(isos) == 1 and named and len(named[3]) == 1 and named[3][0] != isos[0] and not re.search(dict(ISO)[isos[0]], clause_of(s, pos, pos + 1)):
+    if len(isos) == 1 and named and len(named[3]) == 1 and named[3][0] != code.get(isos[0], isos[0]) and not re.search(dict(ISO)[isos[0]], clause_of(s, pos, pos + 1)):
         grid, gb = named[3][0], "the named company's balancing authority in EIA-861 (the ISO is named in another clause)"  # session 26023 (mend 46)
     elif len(isos) == 1:
-        grid, gb = isos[0], "named in the sentence"
+        grid, gb = code.get(isos[0], isos[0]), "named in the sentence"
     elif named and len(named[3]) == 1 and not aside:
         grid, gb = named[3][0], "the named company's balancing authority in EIA-861"
     elif not named and len(pba) == 1 and slug not in TEXAS and not aside:  # mend 53: its one state was set aside
         grid, gb = pba[0], "the parent's one balancing authority in EIA-861"
     else:
-        grid, gb = "", "not stated" if not isos else "several named: " + ";".join(isos)
+        grid, gb = "", "not stated" if not isos else "several named: " + ";".join(code.get(x, x) for x in isos)
     return (named[0] if named else par.get("parent", slug)), ("named" if named else "the parent"), state, sb, grid, gb
 
 
