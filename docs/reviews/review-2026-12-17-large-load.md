@@ -32,6 +32,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 12:42 UTC
+
+- **C940-68, Part D's first figures read again: what moved from table35 to table50** (`docs/state/c940/part_d_first.csv`; no change to the table). Nine parents changed; each change is a mend's:
+  - First figure: AES's moved from 2,000 MW not stated (10-K, 28 February 2022) to 3,000 MW asked (1 August 2024): mend 37 took out the 2 GW, a label of generation output. Edison's 5,600 MW (25 July 2024) went from asked to not stated (mend 36: a load growth forecast). NextEra's moved from FPL's 21,000 MW asked (24 July 2026) to NextEra's 15,000 MW not stated (18 May 2026), once the merger slides' own figures counted as NextEra's (mend 45). Otter Tail's 100 MW went to under agreement (mend 48).
+  - Row counts: Exelon 35 to 33 (mend 36) to 34 (mend 45); Southern 11 to 10 (mend 40); Dominion 4 to 6 (mend 45) to 5 (mend 49); NextEra 2 to 4 and Oncor (Sempra) 55 to 57 (mend 45); Portland 9 to 8 (mend 50); AES 18 to 17 (mend 37).
+
 ## 12:39 UTC
 
 - **C940-67, ERCOT Batch Zero rows read for consistency** (31 rows of Oncor, CenterPoint and AEP whose text names Batch Zero, base load or studied load; `runs/c940/batch_zero_read.out`; no change):

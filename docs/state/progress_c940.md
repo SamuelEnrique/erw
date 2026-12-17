@@ -18,6 +18,9 @@ build is `runs/c940/table50/` (written) (not in git; `runs/c940/table50.build.ou
 
 ## State, newest first
 
+- 12:42 UTC (session 26023): Part D's first figures read again, table35 to table50 (nine parents changed, each by a
+  mend). Review C940-68. Next: the review page's opening five lines checked against review_counts.csv (the second
+  count) once more, then the coverage sheet read.
 - 12:39 UTC (session 26023): Batch Zero rows read for consistency (31 rows); classes follow the nearest words and
   differ across like figures; added to Known limits, not mended. Review C940-67. Next: Part D's first figures and
   growth sheet re-read against table50 (what moved since table13).
