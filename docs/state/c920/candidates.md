@@ -4196,3 +4196,62 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y71.md`. The round is 
   - q1414 (the engineers in one draw; "the rise is the summer");
   - q1408 (no investor), q1402, q1416 and q1403 (no professional stopped).
 - **Not sent to the panel:** q1401, q1404, q1405, q1406, q1407, q1410, q1411, q1417, q1418 and q1420 (above); q1413 (refused).
+
+## Part BV: the 20 answers (q1421 to q1440)
+
+- **Answers:** questions in `questions_bv.md`, written before any figure of their tables was opened, each table's variables and span listed first; answers in `answers/q1421` to `q1440` (CSV, Python, Stata), `answersBV.json`, built by `build_bv.py`.
+- **Route 2:** `count_csv_bv.py`, written and committed before route 1's code: 724 figures, 0 differ (785 after round Y72's fault added q1440's hours).
+- **Refused by name:** q1434 (batteries against solar in 2025's signed agreements): MW signed in each year is held per grid, never per fuel; the answer gives the cumulative MW by fuel at the end of 2025 instead.
+- **Tables thinner than their spans, named in the answers:** the region temperatures of October 2026 hold 5 of 13 regions at 90% of their hours (q1437); Eurostat's industry electricity holds 2019 and 2024 for 11 of 27 countries and no EU total (q1427); EIA's disposition lines add up from 2007, not before (q1428).
+- **Scored for round Y72:** q1425, q1440, q1424, q1423, q1426, q1432, q1428, q1435 and q1421.
+- **Not sent:** q1422 (near q635); q1427 (11 countries); q1429 (nominal, 2 states); q1430 (nominal, near q1173); q1431 (a pipe counted at every border); q1433 (the short form only); q1436 (weather); q1437 (5 regions); q1438 (weather); q1439 (near q1043).
+
+## Round Y72: two kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y72.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Three meet the trade rule; two are kept after their faults were checked against the tables, and T3 dies on a true fault. Specs: `docs/state/c920/posts/build_specs_bv.py` (4 specs, 26 checks, 0 differ). The next finding number is Y82.
+- **T3's true fault:** EIA-930's region table lacks hours. From 1 to 15 December 2026 the Carolinas report 77 of 360 hours and the Northwest 264; in 2025 Texas 287 and California 336. The lower 48's sums set unequal hours against each other; over the hours with all 13 regions reporting, 2026 has 77. Left for a later round, once the hours fill: wind against coal over the whole fortnight, Texas and the Central plains named, not regions without coal.
+
+### Y80 (q1425): solar above fuel-burning capacity in Germany
+
+- **The one sentence:** In 2024 the solar panels installed in Germany could make 91.2 GW at full output, more than all its power plants that burn fuel together (90.2 GW); 8 of the 27 EU countries had more solar than fuel-burning capacity, against 1 from 2017 to 2022.
+- **The one number:** 8 of 27 countries (Germany 91.2 GW against 90.2).
+- **The numbers:**
+  - Germany: 75.5 GW of solar against 100.4 GW that burns fuel in 2023; 91.2 against 90.2 in 2024.
+  - The eight of 2024: Austria, Belgium, Germany, France, Hungary, Lithuania, Luxembourg and the Netherlands; solar over fuel-burning capacity from 146% (Austria) to 101% (Germany).
+  - The EU: 30 GW of solar against 415 GW in 2010; 116 against 396 in 2019; 306 against 367 in 2024 (83%).
+  - Countries with more solar than fuel-burning capacity: none from 2010 to 2016, 1 (Luxembourg) from 2017 to 2022, 4 in 2023, 8 in 2024.
+- **What the readers got right:**
+  - Capacity is not output: the sentence says "could make at full output".
+  - Nuclear, hydro and wind are on neither side: said in the source line.
+  - Luxembourg and Lithuania are small: the finding leads with Germany and the EU.
+- **Why now:** the year's end; 2024 is Eurostat's newest year, and Germany crossed in it.
+- **Source line:** "Source: Eurostat, electricity production capacities by main fuel groups (nrg_inf_epc), net maximum capacity, all operators, solar photovoltaic against combustible fuels; via ERW (eurostat_electricity_capacity_annual)."
+- **Be careful about:** capacity is not electricity made; combustible fuels include biomass and waste; nuclear, hydro and wind counted on neither side; no cause given.
+- **Two charts:**
+  - `eu_solar_fuel_run`: the EU's solar and fuel-burning capacity, each year from 2010 to 2024.
+  - `eu_solar_fuel_bars`: solar over fuel-burning capacity in 2024, the ten largest solar fleets and the EU.
+
+### Y81 (q1426): the EU's electrification flat since 2011
+
+- **The one sentence:** Electricity was 22.9% of the energy the EU's homes, businesses, industry and transport used in 2023, and it has stayed between 22.7% and 23.2% in every year since 2011, after rising from 17.9% in 1990.
+- **The one number:** 22.9% (22.7% in 2011).
+- **The numbers:**
+  - The EU's rate: 17.9% (1990), 20.4% (2000), 22.2% (2010), 22.7% (2011), 23.2% (2014, the highest), 22.7% (2019), 22.9% (2022 and 2023).
+  - 2023: Malta 39.2%, Sweden, Finland and Bulgaria next; Latvia 14.3%, with Romania, Lithuania and Poland; 8 of 27 countries at a quarter or more, as in 2013.
+- **What the readers got right:**
+  - 2023 is the table's newest year: named.
+  - Two endpoints invite "one year distorts ten": the finding gives every year, and every year from 2011 lies within half a point.
+- **Why now:** the year's end, when forecasts of electricity demand from electrification are made for the year ahead.
+- **Source line:** "Source: Eurostat, rate of electrification by end-user (nrg_ind_re), electricity's share of final energy consumption, the EU27; via ERW (eurostat_electrification_rate_annual)."
+- **Be careful about:** a share, not an amount (electricity use can rise while the share holds); final consumption, not the fuel burned to make electricity; no cause given.
+- **Two charts:**
+  - `eu_electrification_run`: the EU's rate, each year from 1990 to 2023.
+  - `eu_electrification_bars`: the rate in 2023, the EU and its four highest and four lowest countries.
+
+### Dead in Part BV
+
+- **Failed the panel:**
+  - q1440 (met the trade rule; a true fault: 2026's sums lack most of the Carolinas' hours);
+  - q1432 (no engineer), q1428 (no investor), q1421 (no engineer);
+  - q1424, q1423 and q1435 (no reader stopped).
+- **Not sent to the panel:** q1422, q1427, q1429, q1430, q1431, q1433, q1436, q1437, q1438 and q1439 (above); q1434 (refused).

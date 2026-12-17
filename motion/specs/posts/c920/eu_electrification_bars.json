@@ -1,0 +1,161 @@
+{
+ "id": "eu_electrification_bars",
+ "kind": "bars",
+ "title": "Electricity's share of the energy end users consumed in 2023, the EU and its four highest and four lowest countries",
+ "titleLines": 3,
+ "source": "Electricity's share of final energy consumption: the energy homes, businesses, industry and transport use, not the fuel burned to make electricity. 2023 is the newest year. Source: Eurostat, rate of electrification by end-user (nrg_ind_re), via ERW (eurostat_electrification_rate_annual).",
+ "rows": [
+  {
+   "label": "Malta",
+   "value": 39.156,
+   "display": "39%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Malta: 39.2% in 2023, 39.8% in 2013"
+  },
+  {
+   "label": "Sweden",
+   "value": 33.167,
+   "display": "33%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Sweden: 33.2% in 2023, 33.9% in 2013"
+  },
+  {
+   "label": "Finland",
+   "value": 28.401,
+   "display": "28%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Finland: 28.4% in 2023, 29.2% in 2013"
+  },
+  {
+   "label": "Bulgaria",
+   "value": 27.399,
+   "display": "27%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Bulgaria: 27.4% in 2023, 27.3% in 2013"
+  },
+  {
+   "label": "The EU",
+   "value": 22.917,
+   "display": "23%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "the EU: 22.9% in 2023, 22.7% in 2013"
+  },
+  {
+   "label": "Poland",
+   "value": 16.611,
+   "display": "17%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Poland: 16.6% in 2023, 17.1% in 2013"
+  },
+  {
+   "label": "Lithuania",
+   "value": 16.501,
+   "display": "17%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Lithuania: 16.5% in 2023, 16.3% in 2013"
+  },
+  {
+   "label": "Romania",
+   "value": 15.294,
+   "display": "15%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Romania: 15.3% in 2023, 16.1% in 2013"
+  },
+  {
+   "label": "Latvia",
+   "value": 14.327,
+   "display": "14%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Latvia: 14.3% in 2023, 15.2% in 2013"
+  }
+ ],
+ "yMax": 40,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 40,
+   "label": "40%"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "electricity's share,"
+ },
+ "notes": [
+  {
+   "i": 4,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "22.7% in 2013"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1426",
+  "rate_2023": {
+   "Malta": 39.156,
+   "Sweden": 33.167,
+   "Finland": 28.401,
+   "Bulgaria": 27.399,
+   "The EU": 22.917,
+   "Poland": 16.611,
+   "Lithuania": 16.501,
+   "Romania": 15.294,
+   "Latvia": 14.327
+  },
+  "rate_2013": {
+   "Malta": 39.816,
+   "Sweden": 33.94,
+   "Finland": 29.18,
+   "Bulgaria": 27.271,
+   "Poland": 17.106,
+   "Lithuania": 16.34,
+   "Romania": 16.15,
+   "Latvia": 15.15
+  },
+  "eu_2013": 22.67
+ }
+}

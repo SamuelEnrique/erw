@@ -1,4 +1,4 @@
-# Round Y72: nine readers on Part BV's candidates (chain 920, session 25001, 17 December 2026, about 07:30 UTC)
+# Round Y72: nine readers on Part BV's candidates (chain 920, session 25001, 17 December 2026, about 07:10 UTC)
 
 **No candidate survives R0. Three meet the trade rule; two are kept after their faults were checked against the tables. The third, T3, dies on a true fault the tables show: its 2026 sums cover fewer hours than its 2025 and 2019 sums.**
 - **Y80 (T1, q1425), mended to say what is counted on each side:** in 2024 the solar panels installed in Germany could make 91.2 GW at full output, more than all its fuel-burning power plants together (90.2 GW); 8 of the 27 EU countries had more solar than fuel-burning capacity, against 1 (Luxembourg) from 2017 to 2022 and none from 2010 to 2016. Across the EU, 306 GW of solar against 367 GW, from 30 GW against 415 GW in 2010. Nuclear, hydro and wind are counted on neither side. Every professional stopped in every draw; two passed it on.
