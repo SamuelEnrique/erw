@@ -12,12 +12,16 @@ Review page for Samuel: `docs/reviews/review-2026-12-17-large-load.md`.
 **If this window stops here:** the next window fetches, takes the worktree `erw-c940` (or makes it again from
 `origin/wip/c940-large-load`), reads this file's newest line and goes on with the Part it names. The kept SEC text is
 in `../erw-c925f/runs/c925/raw/` (77 MB, not in git; a copy in this worktree's `runs/c925/raw/`); the internal table
-was written under the lock at 10:16 UTC (C925-2 done) and again at 10:32 UTC (table15, mend 15) 10:38 UTC (table16, mend 16) 10:41 UTC (table17, mend 17) and 10:44 UTC (table18, mend 18); do not write it again unless the table changes. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
-build is `runs/c940/table18/` (written) (not in git; `runs/c940/table18.build.out`; build with `--pge` naming the main checkout's
+was written under the lock at 10:16 UTC (C925-2 done) and again at 10:32 UTC (table15, mend 15) 10:38 UTC (table16, mend 16) 10:41 UTC (table17, mend 17), 10:44 UTC (table18, mend 18) and 10:48 UTC (table19, mend 19); do not write it again unless the table changes. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
+build is `runs/c940/table19/` (written) (not in git; `runs/c940/table19.build.out`; build with `--pge` naming the main checkout's
 `warehouse/output/analysis_internal/pge_data_center_pipeline.csv`, or PG&E's 38 rows from chain 900's slides drop out). If Part D's fetch was cut off, run it again the same way (`runs/c925/sec_fetch.py --worklist runs/c940/partd/worklist_d.csv`, SEC_USER_AGENT from the main checkout's `.env` in the environment): it resumes from `runs/c925/extract/manifest.csv`.
 
 ## State, newest first
 
+- 10:49 UTC (session 26023): every row whose stage came from the sentence before read by eye (52; 19 not right);
+  mend 19 (4 rules, 4 tests; one older test widened; 116 pass); table19 (1,055 rows, 816 found again, PASS) written
+  under the lock at 10:48 UTC; sheets on table19; landing row C940-6. Next: rows whose stage came from "the figure
+  before it" (107), read the same way.
 - 10:45 UTC (session 26023): Part E's last two states (Virginia paused; South Carolina's documents disallowed): every
   state of the table has an entry. A scan of left-out figures near data-center words (9; 6 load); mend 18 (PPL's
   Kentucky pipeline; 1 test, 112 pass); table18 (1,063 rows, 824 found again, PASS) written under the lock at 10:44

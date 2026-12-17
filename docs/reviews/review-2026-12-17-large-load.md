@@ -1,6 +1,6 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,063 in `large_load_utility_filings` (1,045 figures and 18 "none named"; asked 428, in study 64, under agreement 327, in service 17, not stated 209), from SEC filings of 2022 to 2026. Written internal under the data lock at 10:44 UTC; validator PASS; all 824 of the generic reader's rows were found again in the filing's text.
+1. **Rows:** 1,055 in `large_load_utility_filings` (1,037 figures and 18 "none named"; asked 414, in study 62, under agreement 335, in service 17, not stated 209), from SEC filings of 2022 to 2026. Written internal under the data lock at 10:48 UTC; validator PASS; all 816 of the generic reader's rows were found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (64 companies named), 18 name no data-center or large load with a figure, and 1 was not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** asked 7,600 (5 May 2026); its SEC filings give no other stage.
@@ -17,6 +17,19 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 10:48 UTC
+
+- **C940-23, a read of every row whose stage came from the sentence before, mend 19, and the table written again** (table19):
+  - All 52 such rows of table18 read by eye (`runs/c940/inherit_read.csv`): 33 right, 19 not right.
+  - Mended (13 of the 19), four narrow rules, 4 tests that fail before them:
+    - "an electric service agreement request" that was approved is no request (MDU's Applied Digital rows: asked to under agreement);
+    - a "peak demand record" is a peak (Sempra's 85 GW and 85,508 MW);
+    - "transmission upgrades ... to enable" and "transmission projects ... expected to support" a figure: what transmission can carry (Oncor's 4 and 14 GW);
+    - "temporary emergency" units are generation (CenterPoint's 27 and 32 MW, four rows).
+  - One earlier test (session 26002, MDU's 225 MW) pinned the word "approved"; its stage holds and now accepts either word. 116 tests pass.
+  - Not mended (6): FirstEnergy's load studies and data-center peak read as asked (3 rows of slides); NorthWestern's Montana average load and generation shares (2); a footnote's hypothetical 10 GW (CenterPoint).
+  - Diff to table18: 8 rows gone, 8 MDU rows asked to under agreement, nothing else. Table19: 1,055 rows, 816 found again, PASS. Written under the data lock at 10:48:25 to 10:48:30 UTC (sha256 in `runs/c940/table19.sha256`). Sheets built again: Part F has 254 checks.
 
 ## 10:44 UTC
 
@@ -125,7 +138,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 256 checks on table18, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 254 checks on table19, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: 18 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 26 do not.
@@ -146,7 +159,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 112 now, with mends 15 to 18).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 116 now, with mends 15 to 19).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7 and 8 are in C940-15 and C940-19.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).

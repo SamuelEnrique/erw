@@ -69,7 +69,10 @@ class TestStages(unittest.TestCase):
     def test_agreement_request_that_was_approved(self):  # MDU's 10-K of 20 February 2025 (K2)
         r, _ = read(slug="mdu", sentence="On October 2, 2023, the Company filed with the NDPSC an electric service agreement request to serve an "
                     "additional 225 megawatt data center load with Applied Digital in its service territory, which was approved on May 23, 2024.")
-        self.assertEqual((r["225"]["status"], r["225"]["x_stage_words"]), ("under agreement", "approved"))
+        # session 26023 (mend 19): "agreement request" no longer reads as a request, so the agreement's own words may
+        # decide the stage in place of "approved"; the stage is the same
+        self.assertEqual(r["225"]["status"], "under agreement")
+        self.assertIn(r["225"]["x_stage_words"], ("approved", "electric service agreement"))
 
     def test_retail_supply_agreement_is_load_under_agreement(self):  # AES's 10-Q of 1 August 2024 (dropped D18)
         r, _ = read(slug="aes", sentence="A 310 MW retail supply agreement to support data centers throughout Ohio, which is not included in the "

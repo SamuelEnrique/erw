@@ -140,5 +140,24 @@ class TestMendEighteen(unittest.TestCase):  # session 26023, the scan of left-ou
         self.assertEqual(r["13.7"]["parties"], "Kentucky Utilities Co")
 
 
+class TestMendNineteen(unittest.TestCase):  # session 26023, the rows whose stage came from the sentence before
+    def test_an_agreement_request_is_no_request(self):  # MDU's 10-K of 22 February 2024 (inherit_read I25)
+        r, _ = read(find("mdu", "the data center requires 180 megawatts", filed="2024-02-22"))
+        self.assertEqual(r["180"]["status"], "under agreement")
+
+    def test_a_peak_demand_record_is_no_load(self):  # Sempra, 7 May 2024 (I44)
+        r, _ = read(find("sempra", "All-time peak demand record of 85 GW", filed="2024-05-07"))
+        self.assertNotIn("85", r)
+
+    def test_what_transmission_can_carry_is_no_load(self):  # Sempra, 7 May 2026 (I49)
+        r, _ = read(find("sempra", "to enable approximately 4 gigawatts of new load", filed="2026-05-07"))
+        self.assertNotIn("4", r)
+
+    def test_temporary_emergency_units_are_no_load(self):  # CenterPoint, 27 October 2026 (I14 to I17)
+        r, _ = read(find("centerpoint", "temporary emergency electric energy", filed="2026-10-27"))
+        self.assertNotIn("27", r)
+        self.assertNotIn("32", r)
+
+
 if __name__ == "__main__":
     unittest.main()

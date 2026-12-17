@@ -56,7 +56,7 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         r"approved (?:\w+ )?(?:agreements?|contracts?)|data cent\w* contracts?|"
                         r"agreements? in (?:\w+ ){0,2}approval process|(?:have|has) contracts? with"),
     ("in study", r"stud(?:y|ies|ied)|engineering|being evaluated|under evaluation|analysis and design|cluster"),
-    ("asked", r"requests?|requested|requesting|seeking|inquir\w+|pipeline|interest|negotiat\w+|discussions|applications?|prospective|"
+    ("asked", r"(?<!agreement )requests?|requested|requesting|seeking|inquir\w+|pipeline|interest|negotiat\w+|discussions|applications?|prospective|"
               r"potential(?! (?:power )?(?:demand|load) of)(?! to (?:\w+ )?(?:impact|affect))|"
               r"letters? of intent|\bLOIs?\b|memorand\w+ of understanding|\bMOUs?\b|queue|opportunit\w+|advanced stages of planning|"
               r"eligible|submitted|non-?binding (?:\w+ ){0,2}agreements?|"
@@ -70,7 +70,7 @@ NOT_LOAD = re.compile(r"generat\w*|solar|wind|batter\w*|storage|nuclear|natural 
                       r"turbine|plant|resources?(?! to serve)|renewable|transmission capacity|transmission lines?|\bkV\b|peak(?! data[- ]cent)|"
                       r"nameplate|PPA|power purchase|capacity (?:of|from)|reactor|SMR|fuel cell|"
                       r"threshold|minimum|demand response|\bCCGTs?\b|\bRFPs?\b|requests? for proposals|backlog|"
-                      r"combined heat and power|\bCHP\b|\bTEEEF\b|emergency (?:electric )?energy facilit\w*|charging|"
+                      r"combined heat and power|\bCHP\b|\bTEEEF\b|emergency (?:electric )?energy facilit\w*|temporary emergency|charging|"
                       r"NextEra Energy Resources|new projects placed (?:into|in) service|\bownership\b|existing capacity|\binitiative\b|\bequipment\b|supply energy|commercial operations?|demand\s*-\s*side", re.I)
 THRESH_AFTER = re.compile(r"\s*(?:\(\s*(?:MW|GW)s?\s*\))?\s*(?:or|and) (?:greater|more|larger|above|higher)\b", re.I)
 THRESH_BEFORE = re.compile(r"(?:demanding|exceeding|threshold of|defined as|definition of|loads? (?:over|above)|(?:greater|larger) than)\b[^.]{0,15}$", re.I)
@@ -374,6 +374,10 @@ def is_load(words, before, after, prev=False):
         return False, "a figure the filing subtracts"
     if PER.search(before):  # "~$250M of transmission network upgrades for each 1 GW" (FirstEnergy)
         return False, "a rate per quantity of load, not load stated"
+    if re.search(r"\btransmission\b[^.;]{0,140}?\b(?:to enable|expected to support)\s+(?:approximately\s+|about\s+|up to\s+|~\s*)?$", before, re.I):
+        return False, "what transmission can carry, not load"  # session 26023 (inherit_read I47, I49; eye8 K33)
+    if re.search(r"\bpeak (?:hourly )?(?:load|demand) record (?:of|at)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
+        return False, "a peak, not large load"  # session 26023 (inherit_read I44, I48): "peak demand record of 85 GW"
     if REACH.search(before):  # "generation additions ... capable of supporting about 2.4 GW of this demand" (K16)
         return False, "what generation can serve, not load"
     if SENSITIVITY.match(after):  # "+1 GW of new load reduces the average customer ... CAGR" (K4)

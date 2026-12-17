@@ -1,26 +1,26 @@
 # Chain 940: every figure of docs/reviews/review-2026-12-17-large-load.md, counted again from CSV files by runs/c940/review_counts.py; 'how' names the file and the count.
 figure,value,how
-table rows,1063,rows of runs/c940/table18/large_load_utility_filings.csv
-"table rows, status asked",428,by status
-"table rows, status in study",64,by status
-"table rows, status under agreement",327,by status
+table rows,1055,rows of runs/c940/table19/large_load_utility_filings.csv
+"table rows, status asked",414,by status
+"table rows, status in study",62,by status
+"table rows, status under agreement",335,by status
 "table rows, status in service",17,by status
 "table rows, status not stated",209,by status
 "table rows, status none named",18,by status
 utilities named in rows with a figure,64,distinct parties of rows whose status is not 'none named'
 parents with rows,33,distinct x_slug of those rows
 rows filed 2022 or 2023,30,event_date's year
-rows filed 2024 to 2026,1015,event_date's year
-rows of the generic reader,842,x_reader starts with runs/c925/large_load_rows.py
-rows found again: yes,1044,x_found_again == yes
-generic reader's rows found again in the kept text,824,runs/c940/table18.verify.out (verify_rows.py)
-generic reader's rows not found again,0,runs/c940/table18.verify.out (verify_rows.py)
+rows filed 2024 to 2026,1007,event_date's year
+rows of the generic reader,834,x_reader starts with runs/c925/large_load_rows.py
+rows found again: yes,1036,x_found_again == yes
+generic reader's rows found again in the kept text,816,runs/c940/table19.verify.out (verify_rows.py)
+generic reader's rows not found again,0,runs/c940/table19.verify.out (verify_rows.py)
 "parents, coverage state none named",18,coverage.csv by state
 "parents, coverage state not read",1,coverage.csv by state
 "parents, coverage state rows",33,coverage.csv by state
 parents with quarters listed and not read,0,coverage.csv periodic_periods_not_read not empty
 documents read,3910,"coverage.csv documents_read, added over parents (a count of documents)"
-figures not taken,1579,rows of not_taken.csv
+figures not taken,1587,rows of not_taken.csv
 Duke Energy Corp: asked,"7600 MW, filed 2026-05-05, Duke Energy Corp",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/1326160/000132616026000022/er-20260331xearningsreleas.htm
 Duke Energy Corp: in study,none,no row of the company's own of this stage
 Duke Energy Corp: under agreement,none,no row of the company's own of this stage
@@ -87,20 +87,20 @@ Part E: commission figures,93,rows of docs/state/c940/part_e_commission_facts.cs
 "Part E: beside the SEC table, another figure",24,by result
 "Part E: beside the SEC table, no SEC figure of this stage",65,by result
 "Part E: beside the SEC table, the same figure",4,by result
-Part F: checks,256,rows of docs/state/c940/part_f_check_sheet.csv
+Part F: checks,254,rows of docs/state/c940/part_f_check_sheet.csv
 "Part F: EIA-861 2025 retail sales, no",26,by check and result
-"Part F: EIA-861 2025 retail sales, not set beside",79,by check and result
+"Part F: EIA-861 2025 retail sales, not set beside",78,by check and result
 "Part F: EIA-861 2025 retail sales, yes",18,by check and result
 "Part F: ERCOT approved to energize, disagrees",1,by check and result
 "Part F: ERCOT large load, no like figure",8,by check and result
 "Part F: Oncor LC&I queue, agrees",1,by check and result
 "Part F: datacenter tracker, agrees",77,by check and result
-"Part F: datacenter tracker, not set beside",41,by check and result
+"Part F: datacenter tracker, not set beside",40,by check and result
 "Part F: datacenter tracker, the tracker holds none in the state",5,by check and result
 "rows of Exelon's 'high probability load', status not stated",6,"the table, those words in measure, stage or text"
 AEP's Piketon campus figure 10400 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
 AEP's Piketon campus figure 800 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
-rounds of mends to the reader (mend_reader.py is round 1),18,"runs/c940/mend_reader*.py, a letter suffix the same round"
+rounds of mends to the reader (mend_reader.py is round 1),19,"runs/c940/mend_reader*.py, a letter suffix the same round"
 rounds of mends before table11,12,rounds 1 to 12
 Part D: Southern's under agreement by quarter filed,2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000,docs/state/c940/part_d_by_quarter.csv
 Part D: Pinnacle West Capital Corp's first figure,"640 MW, not stated, filed 2022-01-12",https://www.sec.gov/Archives/edgar/data/764622/000076462222000003/a2022januaryinvestordeck.htm
@@ -116,6 +116,7 @@ mend 15: rows of table14 not in table15,8,"runs/c940/table14 and table15 (not in
 mend 16: rows of table15 not in table16,1,"runs/c940/table15 and table16 (not in git), rows by parent, date, MW, status and measure words"
 mend 17: rows of table16 not in table17,2,"runs/c940/table16 and table17 (not in git), rows by parent, date, MW, status and measure words"
 mend 18: rows of table18 not in table17 (rows it added),2,"runs/c940/table18 and table17 (not in git), rows by parent, date, MW, status and measure words"
+mend 19: rows of table18 not in table19,13,"runs/c940/table18 and table19 (not in git), rows by parent, date, MW, status and measure words"
 rows of chain 900's readers whose first id repeats (the validator's block),8,"the id rule before session 26019, recomputed"
 coverage state of Central Hudson Gas & Electric Corp,none named,coverage.csv
 coverage state of El Paso Electric Co,not read,coverage.csv
@@ -129,4 +130,5 @@ tests of mend 15,3,"tests/test_session26020_c940_mend13.py, class TestMendFiftee
 tests of mend 16,1,"tests/test_session26020_c940_mend13.py, class TestMendSixteen"
 tests of mend 17,2,"tests/test_session26020_c940_mend13.py, class TestMendSeventeen"
 tests of mend 18,1,"tests/test_session26020_c940_mend13.py, class TestMendEighteen"
-tests passed (chain 925's and 940's),112,runs/c940/tests_final.out
+tests of mend 19,4,"tests/test_session26020_c940_mend13.py, class TestMendNineteen"
+tests passed (chain 925's and 940's),116,runs/c940/tests_final.out
