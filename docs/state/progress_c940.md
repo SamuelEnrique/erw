@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 21:17 UTC: C940-327: eye read 117, a blind third read of the last 31 rows on two reads: 31/31 as settled; every settled row now has three eye reads or more but 3 settled by hand. If this window stops here: table135 is written; landing rows C940-70 and C940-71 requested; Part A goes on with probes and fresh eye reads (next seed 94118) on table135.
 - 21:16 UTC: C940-326: eye read 116, a blind third read of 60 of the 90 rows settled on two reads: 59/60 as settled; CMS's 2022 ~200 MW settled as a Known limit (kind from the next entry's label); settled 751: 576 / 128 / 47. If this window stops here: table135 is written; landing rows C940-70 and C940-71 requested; Part A goes on with probes and eye reads (next: the other 30 two-read rows, seed 94117) on table135.
 - 21:14 UTC: C940-325: eye read 115 blind (58/60 as settled, the 2 others the reader's; dropped as settled); settled unchanged. If this window stops here: table135 is written; landing rows C940-70 and C940-71 requested; Part A goes on with probes and fresh eye reads (next seed 94116) on table135.
 - 21:12 UTC: C940-324: eye read 114 blind (58/60 as settled, the 2 others the reader's; dropped 60/60); settled unchanged. If this window stops here: table135 is written; landing rows C940-70 and C940-71 requested; Part A goes on with probes and fresh eye reads (next seed 94115) on table135.

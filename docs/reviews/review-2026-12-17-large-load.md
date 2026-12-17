@@ -3,7 +3,7 @@
 1. **Rows:** 988 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 969 figures: asked 358, in study 45, under agreement 369, in service 27, not stated 170; and 19 "none named".
    - Written internal under the data lock at 20:46 UTC. Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
-   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-326). Every sentence of the extract that gave no row has been read too, and every row of chain 900's readers at least once (C940-312, C940-313).
+   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-327). Every sentence of the extract that gave no row has been read too, and every row of chain 900's readers at least once (C940-312, C940-313).
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -37,10 +37,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 21:17 UTC
+
+- **C940-327, eye read 117: a blind third read of the other 31 rows on two eye reads (table135, seed 94117; `runs/c940/eye117/`): 31 of 31 as settled; no change.**
+  - The 30 rows of C940-326's 90 not drawn there, and the row that had one read (now on two). All 31 settled right, and all 31 read right blind. Read in full: DTE's "3-4 GW of additional pipeline opportunities" (6 November 2026), the range's top; FirstEnergy's "Over 7GWs of projected data center demand through 2033, with over 2GWs under agreement" (8 November 2024), asked from the chart's "pipeline, including projects under agreement"; Oncor's "Utility + Government 4 GW" and "Other 26 5 GW" (5 November and 26 February 2026), each its label's; Dominion's "Dominion VA includes 10.4 GW under Electric Service Agreements" with no state, Virginia Electric and Power serving two states.
+  - Every settled row now has at least three eye reads but 3, each settled by hand (a listed kind, Q4, and one of WEC's 2.6 GW of C940-323): 226 rows on three, 136 on four, 386 on five or more.
+  - Settled: unchanged, 751 rows, 576 right, 128 Known limits, 47 not sure.
+
 ## 21:16 UTC
 
 - **C940-326, eye read 116: a blind third read of rows two eye reads had settled (table135, seed 94116; `runs/c940/sample_tworead.py`, `runs/c940/eye116/`): one row settled as a Known limit; no mend.**
-  - Why: of the 751 settled rows, 1 rested on one eye read and 92 on two; of those 93, 3 are settled by hand, which leaves 90. 60 of the 90 drawn (the one-read row not among them); kept rows only, so no dropped side. 30 remain on one or two reads.
+  - Why: of the 751 settled rows, 1 rested on one eye read and 92 on two; of those 93, 3 are settled by hand, which leaves 90. 60 of the 90 drawn, the one-read row among them (a first count here said not: it was taken after that row's second read); kept rows only, so no dropped side. 31 remained on two reads (C940-327).
   - First pass (`kept_60_firstpass.csv`): 59 of 60 as settled (all 60 settled right). The other, CMS's "New & Expanding Load YTD 2022 ~200 MW >80 agreements Gotion Global EV Battery Manufacturer" (27 October 2022), called not sure for its status. Its status was decided in C940-301 (not stated: the agreements are counted, not said to cover the 200 MW), and stands. But its kind, "not data centers (the words after it: Manufacturer)", is Gotion's label, the next entry of the slide: the year's new and expanding load is not said to be of any kind. That is the Known limit for slides whose text runs together, which now names it; C940-202 had listed it among CMS's chart columns, and reads 82 and 100 judged its status only. Settled by hand as a Known limit.
   - A probe of every row whose kind is "not data centers" read from the words after it (`runs/c940/notdc_after_scan.py`, `runs/c940/probe_ns/notdc_after_scan.out`): 11 rows. 9 are Oncor's "load from diverse industrial sectors" and "4 gigawatts of crypto-mining facilities", each the figure's own words, right; 1 is chain 900's Exelon row (the reader's measure, no figure in a sentence); and the CMS row above is the only one whose label is another entry's.
   - Settled now: 751 rows, 576 right, 128 Known limits, 47 not sure, none not right.
