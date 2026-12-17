@@ -36,6 +36,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:48 UTC
+
+- **C940-198, eye read 61 on table115 (seed 94061, `runs/c940/eye61/`); no mend.**
+  - Kept rows: 54 of 60 right, 6 Known limits already listed: NorthWestern's slide of 5 June 2025 with no state (K4, K33); CenterPoint's "two gigawatts of its previously submitted studied load demand" read asked by its nearest words (K11, ERCOT's Batch Zero classes); CMS's ~9 GW split values and "(In Plan)" 900 MW (K12, K30); WEC's 2.2 GW parent copy with no state (K44, C940-192). None not right.
+    - Read in full and right: ALLETE's ST Paper "at least 10 MW of customer load" (under agreement, not data centers named); MDU's "request with the SDPUC seeking approval on an electric service agreement to provide up to 50 MW" (under agreement, as NiSource's contract "subject to IURC approval"); FirstEnergy's 6.4 GW of 28 July 2026 with no state since mend 101; Oncor's 10 GW "Energized" (in service, mend 104); Black Hills's 600 MW within "Our data center pipeline of more than 3 GW" (asked).
+  - Dropped sentences: 60 of 60 right. Black Hills's 3 GW, 600 MW and 1.8 GW, DTE's "~3 GW could drive over 8% operating EPS CAGR" and CenterPoint's 17 and 14 gigawatts are rows from another sentence or copy; FirstEnergy's "+500 MW since 1Q26" and "increased 137%, or 2.5 GW" are increments; PPL's "approximately 2 GW of generation capacity" for QTS is generation; Fortis's second site and ITC's Big Cedar are Known limits (C940-143, C940-194).
+  - Black Hills's release and slides of 4 February 2026 each give a row of 3 GW and 600 MW: the repeat rule joins copies within a document, not across two exhibits of one filing (as for every parent).
+
 ## 16:47 UTC
 
 - **C940-197, the one figure not "found again" (table115), and the opening's company count; no change.**
