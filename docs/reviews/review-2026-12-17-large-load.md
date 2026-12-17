@@ -34,6 +34,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 13:32 UTC
+
+- **C940-98, eye read 23: the draws are spent** (seed 94023 on table66, leaving out every row and sentence of reads 1 to 22; `runs/c940/eye23/`):
+  - Only 4 kept rows and 6 sentences had not been drawn before. All 10 right.
+  - Kept: FPL's 12 GW in advanced discussions (mend 66), and Dominion's 11.1 GW under construction letters of authorization with NextEra's two copies (mend 64). Dominion's rows leave the state blank: Virginia Electric serves two states in EIA-861, and the slide names Virginia only as "Dominion VA".
+  - Sentences: SCE's 10-year forecast slide in six filings, now left out (mend 65).
+  - Every row of the generic reader and every sentence that gives no row has now been read by eye at least once. A further check needs a draw with rows read before (as in eye reads 20 and 22).
+
 ## 13:31 UTC
 
 - **C940-97, Part E: the last eight states** (23 requests, 152 of a ceiling raised to 165, a decision of this window; rows 42 to 49 of `docs/state/c940/part_e_sites.csv`):

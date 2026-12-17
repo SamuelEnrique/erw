@@ -57,6 +57,8 @@ eye20: kept rows right,58 of 60,"runs/c940/eye20/kept_60.csv, verdict == right, 
 eye21: figures not taken rightly left out,58 of 60,"runs/c940/eye21/not_taken_60.csv, verdict == right, of those judged"
 eye22: kept rows right,56 of 60,"runs/c940/eye22/kept_60.csv, verdict == right, of those judged"
 eye22: dropped sentences right,59 of 60,"runs/c940/eye22/dropped_60.csv, verdict == right, of those judged"
+eye23: kept rows right,4 of 4,"runs/c940/eye23/kept_60.csv, verdict == right, of those judged"
+eye23: dropped sentences right,6 of 6,"runs/c940/eye23/dropped_60.csv, verdict == right, of those judged"
 eye3: kept rows right,36 of 60,"runs/c940/eye3/kept_60.csv, verdict == right, of those judged"
 eye3: dropped sentences right,56 of 60,"runs/c940/eye3/dropped_60.csv, verdict == right, of those judged"
 eye4: kept rows right,27 of 60,"runs/c940/eye4/kept_60.csv, verdict == right, of those judged"
@@ -90,7 +92,7 @@ Part D: parents whose first figure is of 2023,2,docs/state/c940/part_d_first.csv
 Part D: parents whose first figure is of 2024,8,docs/state/c940/part_d_first.csv
 Part D: parents whose first figure is of 2025,10,docs/state/c940/part_d_first.csv
 Part D: parents whose first figure is of 2026,7,docs/state/c940/part_d_first.csv
-"Part E: commissions, not read",22,docs/state/c940/part_e_sites.csv decision
+"Part E: commissions, not read",30,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read",13,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read from held documents",5,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read from held rows",1,docs/state/c940/part_e_sites.csv decision

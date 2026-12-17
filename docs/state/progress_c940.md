@@ -18,6 +18,9 @@ build is `runs/c940/table66/` (written) (not in git; `runs/c940/table66.build.ou
 
 ## State, newest first
 
+- 13:32 UTC (session 26023): eye read 23, the draw of rows and sentences not read before: only 10 were left, all
+  right (C940-98). Next: eye read 22's two "not sure" rows (Sempra's 15 GW, CMS's 900 MW) settled from their
+  filings' text if it can say; then a draw of rows read before on table66 (eye read 24).
 - 13:31 UTC (session 26023): Part E's last eight states (ME, NH, RI, HI, DE, DC, TN, AK): robots and terms, no row
   names them, dockets not searched; rows 42 to 49; 152 requests of a ceiling raised to 165. Review C940-97. Next: eye
   read 23 drawn from table66 (rows and sentences none drawn before).
