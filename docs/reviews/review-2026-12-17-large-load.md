@@ -21,7 +21,7 @@
      - Wyoming: documents behind a session page.
      - Montana: its certificate fails.
      - Kansas: its docket system did not answer.
-   - North and South Dakota allow, but the ERW holds none of their documents and no case number is named; not pressed.
+   - South Dakota: its terms page is a script shell and cannot be read. North Dakota: read, no figure (C940-86).
    - New Jersey's document search refused its one form post.
    - Figures inside charts and images.
 5. **Waits for you** (each default holds after 24 hours):
@@ -32,6 +32,16 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 12:59 UTC
+
+- **C940-86, Part E, North and South Dakota** (the last two states whose robots allow; 9 requests, 86 of 90 now; `docs/state/c940/part_e_sites.csv`):
+  - South Dakota: the commission's site links its terms to the state's disclaimer page (sd.gov/disclaim.aspx; sd.gov's robots file is empty). That page is a script shell, so its terms cannot be read. As Florida and Michigan: not read.
+  - North Dakota: terms are a disclaimer of accuracy with no reuse rule; the case host has no robots file (404).
+    - Read: Montana-Dakota's 2027 electric rate case, PU-26-241, its direct testimony (351 pages).
+    - It names only Rate 45's threshold (10 MW of high-density computing, load factor 85%). It says large loads such as data centers are left out of the long-term load forecast.
+    - No figure. MDU's 350 MW and 430 MW under agreement stay the SEC table's.
+  - Every state on Part E's list is now read or listed as not read, and why. The opening's point 4 says so.
 
 ## 12:57 UTC
 

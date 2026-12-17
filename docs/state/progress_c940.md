@@ -18,6 +18,9 @@ build is `runs/c940/table60/` (written) (not in git; `runs/c940/table60.build.ou
 
 ## State, newest first
 
+- 12:59 UTC (session 26023): Part E, North Dakota (read: MDU's rate case PU-26-241 testimony, no figure) and South Dakota
+  (terms a script shell: not read); 86 of 90 requests; review C940-86. Part E's list is done. Next: a length pass on
+  the review page's opening and its newest sections (short bullets), then the after-freeze rows read against table60.
 - 12:56 UTC (session 26023): reads 17 to 19 counted by review_counts (C940-84); the method note gains the reading of
   chain 900's 221 rows; repeats unchanged on table60 (29 and 27). Next: a cold read of the whole review page (as a
   reader who saw none of the work), for words that no longer hold and for length.
