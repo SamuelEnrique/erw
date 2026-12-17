@@ -36,6 +36,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:31 UTC
+
+- **C940-267, the method note counts eye reads 64 to 82 (`runs/c940/probe_ns/eye_verdicts64_82.out`).** 19 draws, from 17:20 UTC (table117) to table124. Rows: of 1,140, 1,005 right, 128 Known limits, 6 not sure (Q6), 1 not right and mended (mend 123). Sentences: of 1,140, 1,135 right, 4 Known limits (PG&E's deck of 24 April 2025), 1 not right and mended (mend 119). The note's new paragraph names no internal file. The method note's other counts were checked against table124: the 959 figures and the repeats are current.
+
 ## 18:30 UTC
 
 - **C940-266, eye read 82 (table124, seed 94082, `runs/c940/eye82/`): no mend.**
