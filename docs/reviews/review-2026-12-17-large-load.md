@@ -37,6 +37,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 20:23 UTC
+
+- **C940-305, eye read 104 (table133, seed 94104; `runs/c940/eye104/`) and chain 900's other readers' figures of an earlier date: no mend.**
+  - Kept rows: 51 of 60 right; 5 Known limits, each listed (WEC's Port Washington and I-94 copies with no state, ERCOT's Batch Zero classes, CMS's "(In Plan) 900 MW" chart column, FPL's 8 GW with no state); 4 not sure (Q4 three, Q6 one). Every verdict agrees with the row's settled one. Right, read in full: Ameren Missouri's IRP, "approximately 2.9 to 3.9 gigawatts ... by 2030", not stated; PPL's "approximately 4 GW of additional peak demand through 2032" for projects "with a probability of success of 50% or greater", not stated; Portland General's "five contracts with data center customers for 430 MW", under agreement, OR.
+  - Dropped sentences: 60 of 60 right. PPL's "If all 13 GW come online, PPL estimates a 6 GW generation shortfall" is a supposition and a shortfall of generation; PG&E's "Incremental Load 1,000 MW" is a modelling example.
+  - After mend 133, chain 900's Exelon and NorthWestern readers' rows were read for a figure of an earlier date (`as of`, `from`, `vs.` in the measure). Two Exelon measures name an earlier quarter, and both stand: the deck of 1 May 2025, "Q4 pipeline of 17+ GW(1) of anticipated large load remains robust", restates the figure as still current; the deck of 6 May 2026's note, "Committed data center pipeline of ~18 GW (excludes 1 GW of other large load projects) with ~45% secured with TSAs as of Q4 2025 call", gives it as the reference it reports against. Neither compares it with a later value. NorthWestern's "late 2027 or earlier" is a service date.
+
 ## 20:22 UTC
 
 - **C940-304, eye read 103: chain 900's FirstEnergy and PG&E rows checked until now only against their cells; mend 133; table133 written** (table132; `runs/c940/eye103/kept_c900.csv`, drawn by `runs/c940/eye_c900.py --cells-only`, seed 94103: 60 of the 124 such rows):

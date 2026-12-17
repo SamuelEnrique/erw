@@ -54,6 +54,8 @@ eye101: dropped sentences right,60 of 60,"runs/c940/eye101/dropped_60.csv, verdi
 eye102: kept rows right,0 of 19,"runs/c940/eye102/kept_60.csv, verdict == right, of those judged"
 eye102: dropped sentences right,60 of 60,"runs/c940/eye102/dropped_60.csv, verdict == right, of those judged"
 eye103: chain 900's readers' rows right,59 of 60,"runs/c940/eye103/kept_c900.csv, verdict == right, of those judged"
+eye104: kept rows right,51 of 60,"runs/c940/eye104/kept_60.csv, verdict == right, of those judged"
+eye104: dropped sentences right,60 of 60,"runs/c940/eye104/dropped_60.csv, verdict == right, of those judged"
 eye11: kept rows right,54 of 60,"runs/c940/eye11/kept_60.csv, verdict == right, of those judged"
 eye11: dropped sentences right,59 of 60,"runs/c940/eye11/dropped_60.csv, verdict == right, of those judged"
 eye12: kept rows right,54 of 60,"runs/c940/eye12/kept_60.csv, verdict == right, of those judged"

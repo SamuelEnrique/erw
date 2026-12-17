@@ -1,0 +1,60 @@
+K1 sempra 2026-08-06 27000 asked: right '' x2; right 'Oncor's 27 GW of base load within 44 GW of requests: asked' x1
+K2 wec 2026-03-02 3500 asked: known limits 'WEC's Port Washington copy, no state (listed)' x1; known limits 'known limits: WEC's Port Washington copy, no state' x1
+K3 mdu 2026-02-20 350 under agreement: right '' x2
+K4 allete 2023-02-16 10 under agreement: right '' x2
+K5 dte 2025-11-07 3000 asked: right '' x3
+K6 sempra 2025-11-05 5000 asked: right '' x2
+K7 sempra 2026-11-05 10000 in service: right '' x4
+K8 mdu 2025-08-07 50 under agreement: right '' x4
+K9 alliant 2025-11-07 3000 under agreement: right '' x3
+K10 ameren 2026-02-18 1500 not stated: right '' x3
+K11 sempra 2026-08-06 298000 asked: right '' x2
+K12 cms 2024-02-01 360 not stated: right '' x4
+K13 wec 2026-08-03 2600 not stated: known limits 'WEC's I-94 corridor forecast, no state (C940-224)' x3; known limits 'known limits: WEC's I-94 corridor copy, no state' x1; known limits 'known limits: WEC's I-94 copy, no state' x1
+K14 northwestern 2026-05-27 25 under agreement: right '' x5; not sure 'Q4: NorthWestern's development agreements' x3
+K15 mdu 2025-02-20 50 under agreement: right '' x3
+K16 ameren 2026-09-28 3900 not stated: right '' x7
+K17 wec 2025-04-04 1800 not stated: right '' x5
+K18 wec 2024-11-08 1800 not stated: right '' x8
+K19 centerpoint 2026-10-27 2000 asked: known limits 'ERCOT's Batch Zero classes by the nearest words (listed)' x1; known limits 'ERCOT's Batch Zero classes by the nearest words: CenterPoint's studied' x1
+K20 dte 2025-10-30 3000 asked: right '' x5
+K21 ppl 2026-11-06 14700 asked: right '' x4
+K22 dte 2025-12-05 1400 under agreement: right '' x2
+K23 cms 2026-04-28 9000 asked: right '' x4
+K24 pinnacle 2026-11-03 900 in service: right '' x3; right 'Pinnacle West's '~0.9 GW Currently Served'' x1
+K25 mdu 2026-08-06 350 under agreement: right '' x3
+K26 firstenergy 2026-02-18 16985 not stated: right '' x3
+K27 aes 2024-08-01 310 under agreement: not sure 'not sure: Q6, AES's 310 MW' x3; not sure 'AES's 310 MW retail supply 'to support data centers throughout Ohio': ' x1; not sure 'Q6: AES's 310 MW' x1
+K28 wec 2025-09-02 1800 not stated: right '' x3
+K29 southern 2026-07-30 13000 under agreement: right '' x3
+K30 sempra 2026-08-06 8000 in service: right '' x3
+K31 cms 2025-10-30 900 asked: known limits 'CMS's (In Plan) 900 MW chart column (Known limits)' x1; right '' x1; known limits 'CMS's pipeline chart columns (listed)' x1
+K32 sempra 2025-11-05 210000 asked: right '' x2
+K33 sempra 2026-02-26 255000 asked: right '' x6
+K34 pinnacle 2023-01-11 640 not stated: right '' x2
+K35 portland 2026-02-17 430 under agreement: right '' x2
+K36 northwestern 2025-07-31 400 asked: right '' x3
+K37 wec 2026-03-02 3900 not stated: right '' x3
+K38 dte 2026-02-17 3000 asked: right '' x3
+K39 sempra 2026-02-26 38000 asked: right '' x7
+K40 cms 2025-07-31 1000 under agreement: right '' x5
+K41 pinnacle 2022-02-28 640 not stated: right '' x5
+K42 ppl 2026-11-06 4000 not stated: right '' x2
+K43 cms 2025-04-24 230 under agreement: right '' x4
+K44 centerpoint 2026-10-27 14000 asked: right '' x3
+K45 brighthorizon 2026-02-04 600 asked: right '' x8
+K46 mdu 2024-08-08 180 under agreement: right '' x3
+K47 ameren 2026-02-18 2200 under agreement: right '' x4
+K48 northwestern 2026-06-02 25 under agreement: right '' x5
+K49 northwestern 2026-09-09 50 under agreement: right '' x4
+K50 nextera 2026-05-18 8000 not stated: right '' x1; known limits 'known limits: a state taken from a company's name (FPL's 8 GW, C940-15' x1; known limits 'known limits: FPL's 8 GW with no state (C940-159)' x1
+K51 cms 2025-07-31 230 under agreement: right '' x2
+K52 dte 2026-11-05 1400 under agreement: right '' x4
+K53 sempra 2025-02-25 137000 asked: right '' x2
+K54 dominion 2026-05-18 11100 under agreement: right '' x2
+K55 ppl 2026-11-06 35300 asked: right '' x5; right 'PPL's 35.3 GW in advanced stages of planning' x1
+K56 northwestern 2025-02-13 75 asked: right '' x2
+K57 dte 2026-07-28 3000 asked: right '' x4
+K58 wec 2026-08-03 1300 not stated: right '' x1; known limits 'WEC's copy of Vantage's campus, no state' x1
+K59 wec 2025-02-07 1800 not stated: right '' x3
+K60 wec 2025-02-07 1800 not stated: right '' x2

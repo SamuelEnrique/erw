@@ -32,7 +32,7 @@ c925:e4134e5e80c28b20,aep,2026-10-28,84000,under agreement,right,3 eye read(s) a
 c925:10edf1e4c43ceb90,aes,2024-08-01,310,under agreement,not sure,"settled by hand: Q6 is open: AES's 310 MW (earlier reads, before Q6 was raised, said right)",eye63:right eye100:not sure
 c925:36d2d1449b5c6602,aes,2024-08-01,1200,under agreement,right,2 eye read(s) agree,eye68:right eye82:right
 c925:750d846f538f4b1b,aes,2024-08-01,1200,not stated,right,2 eye read(s) agree,eye56:right eye61:right
-c925:f544b6b629307408,aes,2024-08-01,310,under agreement,not sure,5 eye read(s) agree,eye57:not sure eye80:not sure eye82:not sure eye86:not sure eye95:not sure
+c925:f544b6b629307408,aes,2024-08-01,310,under agreement,not sure,6 eye read(s) agree,eye57:not sure eye80:not sure eye82:not sure eye86:not sure eye95:not sure eye104:not sure
 c925:facb351008d07fd5,aes,2024-08-01,3000,asked,right,3 eye read(s) agree,eye56:right eye86:right eye97:right
 c925:0321e99f0057a264,aes,2024-10-31,900,under agreement,right,5 eye read(s) agree,eye66:right eye67:right eye78:right eye92:right eye98:right
 c925:2ab751dc86312f2d,aes,2024-10-31,900,under agreement,right,2 eye read(s) agree,eye76:right eye100:right
@@ -47,12 +47,12 @@ c925:ec11020d044834d2,allete,2022-02-16,10,under agreement,right,2 eye read(s) a
 c925:dcbc93d49e62ebba,allete,2022-05-05,10,under agreement,right,2 eye read(s) agree,eye79:right eye100:right
 c925:3e0413b244824ec4,allete,2022-08-03,10,under agreement,right,3 eye read(s) agree,eye66:right eye75:right eye86:right
 c925:bd1192c880defa5e,allete,2022-11-09,10,under agreement,right,5 eye read(s) agree,eye63:right eye64:right eye66:right eye70:right eye97:right
-c925:2367353c5dc950cf,allete,2023-02-16,10,under agreement,right,2 eye read(s) agree,eye61:right eye100:right
+c925:2367353c5dc950cf,allete,2023-02-16,10,under agreement,right,3 eye read(s) agree,eye61:right eye100:right eye104:right
 c925:ccc4d1c924b39b28,alliant,2025-02-21,1900,under agreement,right,5 eye read(s) agree,eye79:right eye89:right eye91:right eye98:right eye101:right
 c925:5fc22cd0457ba037,alliant,2025-05-09,2100,under agreement,right,7 eye read(s) agree,eye60:right eye74:right eye76:right eye77:right eye86:right eye87:right eye91:right
 c925:76a8b28e1135c01f,alliant,2025-05-09,2100,under agreement,right,5 eye read(s) agree,eye60:right eye64:right eye79:right eye81:right eye88:right
 c925:36e35d17e9487a77,alliant,2025-08-08,2100,under agreement,right,8 eye read(s) agree,eye62:right eye68:right eye73:right eye80:right eye82:right eye84:right eye88:right eye89:right
-c925:2e4270c78edb4ab6,alliant,2025-11-07,3000,under agreement,right,3 eye read(s) agree,eye65:right eye77:right eye84:right
+c925:2e4270c78edb4ab6,alliant,2025-11-07,3000,under agreement,right,4 eye read(s) agree,eye65:right eye77:right eye84:right eye104:right
 c925:8c796416ebf48fdb,alliant,2025-11-07,3000,under agreement,right,2 eye read(s) agree,eye71:right eye100:right
 c925:c38ace06bf67cae4,alliant,2025-11-07,900,under agreement,known limits,settled by hand: listed: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site'),eye75:right eye78:right eye85:right eye91:known limits
 c925:dc2c0f91286dab69,alliant,2026-02-20,3000,under agreement,right,2 eye read(s) agree,eye89:right eye100:right
@@ -72,9 +72,9 @@ c925:305b7d431535cbec,ameren,2025-11-06,3000,under agreement,right,5 eye read(s)
 c925:4e06576ef2fc61de,ameren,2025-11-06,2500,not stated,right,6 eye read(s) agree,eye59:right eye61:right eye64:right eye79:right eye94:right eye95:right
 c925:540cca636b382cb8,ameren,2025-11-06,1500,not stated,right,6 eye read(s) agree,eye60:right eye69:right eye72:right eye80:right eye91:right eye97:right
 c925:1d3ecb6658f3ac7b,ameren,2026-02-18,2500,not stated,right,2 eye read(s) agree,eye70:right eye100:right
-c925:22bf072c7904ba70,ameren,2026-02-18,2200,under agreement,right,4 eye read(s) agree,eye57:right eye60:right eye65:right eye81:right
+c925:22bf072c7904ba70,ameren,2026-02-18,2200,under agreement,right,5 eye read(s) agree,eye57:right eye60:right eye65:right eye81:right eye104:right
 c925:420234c0f5639112,ameren,2026-02-18,3400,under agreement,right,4 eye read(s) agree,eye60:right eye64:right eye81:right eye82:right
-c925:f2fa0da30f749937,ameren,2026-02-18,1500,not stated,right,3 eye read(s) agree,eye60:right eye82:right eye96:right
+c925:f2fa0da30f749937,ameren,2026-02-18,1500,not stated,right,4 eye read(s) agree,eye60:right eye82:right eye96:right eye104:right
 c925:38bc3a15789cdddc,ameren,2026-05-08,2500,not stated,right,4 eye read(s) agree,eye72:right eye84:right eye91:right eye95:right
 c925:4e873a25e242dc41,ameren,2026-05-08,3400,under agreement,right,3 eye read(s) agree,eye69:right eye97:right eye98:right
 c925:8ac77ce1df827c09,ameren,2026-05-08,1500,not stated,right,4 eye read(s) agree,eye59:right eye64:right eye80:right eye81:right
@@ -83,7 +83,7 @@ c925:0b55efdb322a40e4,ameren,2026-08-03,2500,not stated,right,2 eye read(s) agre
 c925:14903f4141bae687,ameren,2026-08-03,1500,not stated,right,5 eye read(s) agree,eye68:right eye69:right eye72:right eye89:right eye96:right
 c925:4c161802915b5fd3,ameren,2026-08-03,2800,under agreement,right,3 eye read(s) agree,eye73:right eye87:right eye98:right
 c925:fb60592df9b45640,ameren,2026-08-03,3400,under agreement,right,5 eye read(s) agree,eye59:right eye65:right eye80:right eye93:right eye95:right
-c925:8868e399faaa3dea,ameren,2026-09-28,3900,not stated,right,7 eye read(s) agree,eye64:right eye68:right eye69:right eye75:right eye76:right eye88:right eye90:right
+c925:8868e399faaa3dea,ameren,2026-09-28,3900,not stated,right,8 eye read(s) agree,eye64:right eye68:right eye69:right eye75:right eye76:right eye88:right eye90:right eye104:right
 c925:d3f11ef965a9ffb4,ameren,2026-09-28,6000,not stated,right,3 eye read(s) agree,eye66:right eye74:right eye87:right
 c925:f4aa2db115d834c9,ameren,2026-09-28,9000,not stated,right,6 eye read(s) agree,eye72:right eye73:right eye78:right eye85:right eye88:right eye90:right
 c925:0450b999d5829137,ameren,2026-11-06,1200,under agreement,right,2 eye read(s) agree,eye66:right eye100:right
@@ -111,7 +111,7 @@ c925:3f0f8f49d15903f0,brighthorizon,2025-11-05,3000,asked,known limits,settled b
 c925:fdc659779020dfd6,brighthorizon,2025-11-05,500,not stated,right,2 eye read(s) agree,eye56:right eye76:right
 c925:4fdaeaf4c6b74d9a,brighthorizon,2026-02-04,3000,asked,right,2 eye read(s) agree,eye64:right eye88:right
 c925:9679ae354683e1c9,brighthorizon,2026-02-04,3000,asked,right,2 eye read(s) agree,eye59:right eye67:right
-c925:99a362c2ead24e8e,brighthorizon,2026-02-04,600,asked,right,8 eye read(s) agree,eye67:right eye69:right eye75:right eye77:right eye78:right eye79:right eye96:right eye97:right
+c925:99a362c2ead24e8e,brighthorizon,2026-02-04,600,asked,right,9 eye read(s) agree,eye67:right eye69:right eye75:right eye77:right eye78:right eye79:right eye96:right eye97:right eye104:right
 c925:ea3cc4a022f31f6c,brighthorizon,2026-02-04,600,asked,right,2 eye read(s) agree,eye84:right eye90:right
 c925:39e09fcd47bc67a3,brighthorizon,2026-05-06,600,asked,right,8 eye read(s) agree,eye61:right eye66:right eye69:right eye71:right eye79:right eye81:right eye92:right eye97:right
 c925:a7f8cdecc2bde53a,brighthorizon,2026-05-06,3000,asked,right,2 eye read(s) agree,eye61:right eye77:right
@@ -144,7 +144,7 @@ c925:6371f7cd31c2fb49,centerpoint,2026-07-28,4000,asked,known limits,2 eye read(
 c925:7a0e96a40c9d8203,centerpoint,2026-07-28,14000,asked,right,3 eye read(s) agree,eye72:right eye94:right eye96:right
 c925:83ac84fbb24b2f52,centerpoint,2026-07-28,13000,asked,known limits,settled by hand: listed: a chart of cumulative energization by year (CenterPoint's ~13 GW of 28 July 2026),eye59:right eye62:known limits eye79:known limits
 c925:cf88540d4aa50cb2,centerpoint,2026-07-28,3000,asked,known limits,2 eye read(s) agree,eye99:known limits eye102:known limits
-c925:04d40271d86d753b,centerpoint,2026-10-27,2000,asked,known limits,2 eye read(s) agree,eye99:known limits eye101:known limits
+c925:04d40271d86d753b,centerpoint,2026-10-27,2000,asked,known limits,3 eye read(s) agree,eye99:known limits eye101:known limits eye104:known limits
 c925:069a47a254500ed0,centerpoint,2026-10-27,11000,not stated,known limits,5 eye read(s) agree,eye66:known limits eye68:known limits eye73:known limits eye82:known limits eye93:known limits
 c925:08315d66248ced86,centerpoint,2026-10-27,10000,asked,known limits,settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked),eye56:right eye81:known limits
 c925:19ce3c03e20c36fb,centerpoint,2026-10-27,2000,asked,known limits,settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked),eye61:known limits eye75:right eye76:right eye90:known limits eye94:right
@@ -153,31 +153,31 @@ c925:583f1be05f9cc1c6,centerpoint,2026-10-27,12000,asked,right,5 eye read(s) agr
 c925:9877faedbe8173fb,centerpoint,2026-10-27,8000,not stated,known limits,6 eye read(s) agree,eye59:known limits eye69:known limits eye71:known limits eye77:known limits eye83:known limits eye96:known limits
 c925:a491675d393746b4,centerpoint,2026-10-27,10000,asked,known limits,settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked),eye61:right eye72:known limits eye79:right eye83:right
 c925:c857debb1c9a726b,centerpoint,2026-10-27,14000,not stated,right,4 eye read(s) agree,eye56:right eye70:right eye78:right eye95:right
-c925:ea445ffc7bc837b1,centerpoint,2026-10-27,14000,asked,right,3 eye read(s) agree,eye59:right eye70:right eye71:right
+c925:ea445ffc7bc837b1,centerpoint,2026-10-27,14000,asked,right,4 eye read(s) agree,eye59:right eye70:right eye71:right eye104:right
 c925:f3d17008a402f75c,centerpoint,2026-10-27,5000,asked,known limits,3 eye read(s) agree,eye73:known limits eye74:known limits eye92:known limits
 c925:63c3c28112147df3,cleco,2026-11-06,430,under agreement,right,2 eye read(s) agree,eye67:right eye79:right
 c925:a8ea243d5b9f14af,cms,2022-02-03,105,not stated,right,2 eye read(s) agree,eye99:right eye100:right
 c925:e0824b74f4f00119,cms,2022-10-27,200,not stated,right,2 eye read(s) agree,eye82:right eye100:right
 c925:b2e043d83b70054a,cms,2023-02-02,230,not stated,right,2 eye read(s) agree,eye61:right eye87:right
-c925:1ab953df2caec005,cms,2024-02-01,360,not stated,right,4 eye read(s) agree,eye63:right eye89:right eye91:right eye94:right
+c925:1ab953df2caec005,cms,2024-02-01,360,not stated,right,5 eye read(s) agree,eye63:right eye89:right eye91:right eye94:right eye104:right
 c925:0deea8608adb1dbd,cms,2024-07-25,1300,not stated,right,2 eye read(s) agree,eye92:right eye100:right
 c925:80cf932ed385e67c,cms,2024-10-31,230,under agreement,right,6 eye read(s) agree,eye57:right eye67:right eye69:right eye87:right eye93:right eye95:right
 c925:b2852ace3dab2584,cms,2024-10-31,1350,under agreement,right,3 eye read(s) agree,eye59:right eye74:right eye87:right
 c925:110817573bfe4031,cms,2025-02-06,360,not stated,right,4 eye read(s) agree,eye63:right eye66:right eye80:right eye93:right
 c925:8f853bbd44848c37,cms,2025-02-06,230,under agreement,right,3 eye read(s) agree,eye62:right eye89:right eye98:right
 c925:dbde44865dea1b56,cms,2025-02-06,360,not stated,right,4 eye read(s) agree,eye70:right eye72:right eye82:right eye93:right
-c925:44d033e3ec5db242,cms,2025-04-24,230,under agreement,right,4 eye read(s) agree,eye62:right eye69:right eye74:right eye88:right
+c925:44d033e3ec5db242,cms,2025-04-24,230,under agreement,right,5 eye read(s) agree,eye62:right eye69:right eye74:right eye88:right eye104:right
 c925:1d625c2bb622870e,cms,2025-07-31,9000,asked,right,2 eye read(s) agree,eye82:right eye100:right
 c925:6474a5760ddd7e1a,cms,2025-07-31,1000,under agreement,right,3 eye read(s) agree,eye62:right eye87:right eye101:right
-c925:f1adec5fc6ccf01c,cms,2025-07-31,230,under agreement,right,2 eye read(s) agree,eye99:right eye100:right
-c925:f68131a47bb78864,cms,2025-07-31,1000,under agreement,right,5 eye read(s) agree,eye62:right eye67:right eye79:right eye87:right eye101:right
+c925:f1adec5fc6ccf01c,cms,2025-07-31,230,under agreement,right,3 eye read(s) agree,eye99:right eye100:right eye104:right
+c925:f68131a47bb78864,cms,2025-07-31,1000,under agreement,right,6 eye read(s) agree,eye62:right eye67:right eye79:right eye87:right eye101:right eye104:right
 c925:10160fa8a8ef6122,cms,2025-10-30,100,under agreement,known limits,settled by hand: listed: two items of one chart with the same value (CMS's two '100 MW signed YTD'),eye65:known limits eye66:known limits eye70:right eye87:right
 c925:170da86ca7d98032,cms,2025-10-30,1000,under agreement,right,2 eye read(s) agree,eye62:right eye78:right
 c925:1fa4d4b24071626e,cms,2025-10-30,2000,asked,known limits,settled by hand: listed: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts),eye59:known limits eye84:right eye90:known limits eye93:known limits eye95:known limits eye97:known limits
 c925:8549a14bae1df509,cms,2025-10-30,450,in service,known limits,settled by hand: listed: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts),eye85:right eye86:right eye92:known limits
 c925:b6f6b11d90c20836,cms,2025-10-30,9000,asked,right,4 eye read(s) agree,eye56:right eye57:right eye68:right eye73:right
 c925:da0c859f18a7414b,cms,2025-10-30,5000,asked,known limits,2 eye read(s) agree,eye60:known limits eye76:known limits
-c925:ed1b292daada57fe,cms,2025-10-30,900,asked,known limits,settled by hand: listed: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts),eye61:known limits eye86:right eye90:known limits eye98:known limits
+c925:ed1b292daada57fe,cms,2025-10-30,900,asked,known limits,settled by hand: listed: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts),eye61:known limits eye86:right eye90:known limits eye98:known limits eye104:known limits
 c925:898c06aca0d42080,cms,2026-02-10,1000,under agreement,right,3 eye read(s) agree,eye67:right eye78:right eye81:right
 c925:0514fa1e85706ef8,cms,2026-04-28,1000,under agreement,right,3 eye read(s) agree,eye67:right eye86:right eye98:right
 c925:09e1086f582592d1,cms,2026-04-28,110,under agreement,right,2 eye read(s) agree,eye60:right eye89:right
@@ -186,7 +186,7 @@ c925:402d78e28d1bf797,cms,2026-04-28,100,under agreement,known limits,2 eye read
 c925:421996eb4e6a12e1,cms,2026-04-28,5000,asked,known limits,settled by hand: listed: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts),eye78:known limits eye87:right
 c925:4838de7a6f89377d,cms,2026-04-28,450,in service,known limits,settled by hand: listed: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts),eye69:known limits eye86:right
 c925:915f3203b5c3df5f,cms,2026-04-28,660,not stated,known limits,settled by hand: listed: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts),eye59:right eye62:known limits eye64:known limits eye67:known limits eye86:known limits eye89:known limits eye90:known limits
-c925:c35f02c60dba7fc7,cms,2026-04-28,9000,asked,right,4 eye read(s) agree,eye57:right eye66:right eye68:right eye84:right
+c925:c35f02c60dba7fc7,cms,2026-04-28,9000,asked,right,5 eye read(s) agree,eye57:right eye66:right eye68:right eye84:right eye104:right
 c925:018eeec9d0e2ef5f,cms,2026-07-28,1000,under agreement,right,8 eye read(s) agree,eye57:right eye66:right eye70:right eye77:right eye78:right eye87:right eye91:right eye98:right
 c925:391e4cffa06a1ff2,cms,2026-07-28,9000,asked,right,4 eye read(s) agree,eye77:right eye83:right eye95:right eye101:right
 c925:8bb181bc052bb4ff,cms,2026-07-28,2000,asked,known limits,5 eye read(s) agree,eye63:known limits eye69:known limits eye71:known limits eye72:known limits eye75:known limits
@@ -201,7 +201,7 @@ c925:2de3dffd79daf613,dominion,2026-05-18,130000,asked,right,8 eye read(s) agree
 c925:84074f33c0dd38bf,dominion,2026-05-18,21000,asked,right,"settled by hand: the merger slide's 132 GW and 21 GW read another body's, asked, since mend 116; the slide's template text runs through it, but eye reads 56, 57, 75 and 76 called that a Known limit, which the list does not hold (C940-299)",eye65:right eye76:known limits eye99:right
 c925:92fff75e8f4cf644,dominion,2026-05-18,51000,asked,known limits,settled by hand: listed: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW),eye80:right eye81:right eye89:known limits
 c925:c92b949c9ff3cba0,dominion,2026-05-18,130000,asked,known limits,3 eye read(s) agree,eye90:known limits eye91:known limits eye99:known limits
-c925:d24f139ae2a43628,dominion,2026-05-18,11100,under agreement,right,2 eye read(s) agree,eye87:right eye90:right
+c925:d24f139ae2a43628,dominion,2026-05-18,11100,under agreement,right,3 eye read(s) agree,eye87:right eye90:right eye104:right
 c925:dd91eda334db438f,dominion,2026-05-18,132000,asked,right,"settled by hand: the merger slide's 132 GW and 21 GW read another body's, asked, since mend 116; the slide's template text runs through it, but eye reads 56, 57, 75 and 76 called that a Known limit, which the list does not hold (C940-299)",eye75:known limits eye76:known limits eye92:right eye96:right eye99:right
 c925:e82074f5032ee03c,dominion,2026-05-18,29500,in study,right,2 eye read(s) agree,eye83:right eye100:right
 c925:ecfc96b6c4c0263d,dominion,2026-05-18,8000,not stated,right,4 eye read(s) agree,eye64:right eye98:right eye99:right eye101:right
@@ -216,20 +216,20 @@ c925:05b21f3da5dcab3d,dte,2025-05-16,2100,asked,right,2 eye read(s) agree,eye80:
 c925:430325c754fec72f,dte,2025-07-29,3000,asked,right,2 eye read(s) agree,eye83:right eye86:right
 c925:0fe9031fdc5f8ca4,dte,2025-10-30,1400,under agreement,right,8 eye read(s) agree,eye62:right eye71:right eye76:right eye78:right eye83:right eye92:right eye96:right eye97:right
 c925:2463e3d1dc0f3a53,dte,2025-10-30,1400,under agreement,right,3 eye read(s) agree,eye59:right eye81:right eye94:right
-c925:25d417739d02ace7,dte,2025-10-30,3000,asked,right,5 eye read(s) agree,eye71:right eye73:right eye76:right eye83:right eye96:right
+c925:25d417739d02ace7,dte,2025-10-30,3000,asked,right,6 eye read(s) agree,eye71:right eye73:right eye76:right eye83:right eye96:right eye104:right
 c925:73724f37495f31a9,dte,2025-10-30,1400,under agreement,right,3 eye read(s) agree,eye69:right eye72:right eye78:right
 c925:8dc37a1dc29a648c,dte,2025-10-30,4000,asked,right,2 eye read(s) agree,eye72:right eye87:right
 c925:d628772a23684e1f,dte,2025-10-30,6000,asked,right,7 eye read(s) agree,eye59:right eye61:right eye64:right eye67:right eye75:right eye83:right eye86:right
 c925:302a38c587175f6c,dte,2025-11-07,1400,under agreement,right,3 eye read(s) agree,eye70:right eye77:right eye92:right
-c925:7b78c867f452ca04,dte,2025-11-07,3000,asked,right,3 eye read(s) agree,eye63:right eye86:right eye96:right
+c925:7b78c867f452ca04,dte,2025-11-07,3000,asked,right,4 eye read(s) agree,eye63:right eye86:right eye96:right eye104:right
 c925:aa8d25bdb90a1999,dte,2025-11-07,6000,asked,right,2 eye read(s) agree,eye75:right eye82:right
 c925:bcbc14df4c4433ec,dte,2025-11-07,4000,asked,right,2 eye read(s) agree,eye99:right eye100:right
 c925:1177fa7f3ab54ae6,dte,2025-12-05,4000,asked,known limits,settled by hand: listed: a range's upper figure takes a neighbouring bullet's stage words (DTE's 3-4 GW),eye60:right eye67:right eye70:right eye71:right eye81:right eye89:right eye97:known limits
-c925:25e70f4ba8d55e9f,dte,2025-12-05,1400,under agreement,right,2 eye read(s) agree,eye56:right eye81:right
+c925:25e70f4ba8d55e9f,dte,2025-12-05,1400,under agreement,right,3 eye read(s) agree,eye56:right eye81:right eye104:right
 c925:50811c5792634e9c,dte,2025-12-05,3000,asked,right,3 eye read(s) agree,eye62:right eye66:right eye87:right
 c925:f71f610d92609e12,dte,2025-12-05,6000,asked,right,2 eye read(s) agree,eye62:right eye100:right
 c925:084a6b8a64d81956,dte,2026-02-17,1400,under agreement,right,3 eye read(s) agree,eye61:right eye73:right eye86:right
-c925:1a3c1a02e7ce99c6,dte,2026-02-17,3000,asked,right,3 eye read(s) agree,eye76:right eye86:right eye88:right
+c925:1a3c1a02e7ce99c6,dte,2026-02-17,3000,asked,right,4 eye read(s) agree,eye76:right eye86:right eye88:right eye104:right
 c925:631512e99c253614,dte,2026-02-17,1400,under agreement,right,4 eye read(s) agree,eye57:right eye79:right eye85:right eye101:right
 c925:756ada5f372a0358,dte,2026-02-17,1400,under agreement,right,2 eye read(s) agree,eye78:right eye90:right
 c925:adfe9fd87a8aec2c,dte,2026-02-17,4000,asked,known limits,settled by hand: listed: a range's upper figure takes a neighbouring bullet's stage words (DTE's 3-4 GW),eye80:right eye97:known limits eye101:known limits
@@ -261,7 +261,7 @@ c925:558160499627e5ad,dte,2026-07-28,1000,under agreement,right,5 eye read(s) ag
 c925:676edd3246b98318,dte,2026-07-28,2400,under agreement,right,4 eye read(s) agree,eye57:right eye66:right eye69:right eye80:right
 c925:847ddb4d499cf3cd,dte,2026-07-28,2000,asked,right,3 eye read(s) agree,eye56:right eye62:right eye80:right
 c925:a27e1be4c6d74a18,dte,2026-07-28,4000,asked,right,2 eye read(s) agree,eye85:right eye100:right
-c925:b4c1bab08195398c,dte,2026-07-28,3000,asked,right,4 eye read(s) agree,eye56:right eye86:right eye92:right eye94:right
+c925:b4c1bab08195398c,dte,2026-07-28,3000,asked,right,5 eye read(s) agree,eye56:right eye86:right eye92:right eye94:right eye104:right
 c925:15f3613fe7db1542,dte,2026-09-28,1000,under agreement,right,2 eye read(s) agree,eye63:right eye70:right
 c925:1c2bb6e1f05f30b6,dte,2026-09-28,2000,asked,right,5 eye read(s) agree,eye57:right eye82:right eye83:right eye87:right eye88:right
 c925:23ca330a089eee72,dte,2026-09-28,1400,under agreement,right,2 eye read(s) agree,eye56:right eye61:right
@@ -274,7 +274,7 @@ c925:066d4148207c7425,dte,2026-11-05,1000,under agreement,right,3 eye read(s) ag
 c925:0a210a31be14ce26,dte,2026-11-05,6000,asked,right,2 eye read(s) agree,eye80:right eye83:right
 c925:1772f42a852dfa61,dte,2026-11-05,1400,under agreement,right,2 eye read(s) agree,eye89:right eye100:right
 c925:240ac1da8ba7506e,dte,2026-11-05,2400,under agreement,right,3 eye read(s) agree,eye69:right eye90:right eye94:right
-c925:378d3f61dd042b34,dte,2026-11-05,1400,under agreement,right,4 eye read(s) agree,eye66:right eye73:right eye77:right eye84:right
+c925:378d3f61dd042b34,dte,2026-11-05,1400,under agreement,right,5 eye read(s) agree,eye66:right eye73:right eye77:right eye84:right eye104:right
 c925:7924b8994278156f,dte,2026-11-05,1000,under agreement,right,4 eye read(s) agree,eye56:right eye80:right eye83:right eye85:right
 c925:a1c2761928ee921e,dte,2026-11-05,4000,asked,known limits,2 eye read(s) agree,eye99:known limits eye102:known limits
 c925:f85a71c8a52e3c3a,dte,2026-11-05,1000,under agreement,right,5 eye read(s) agree,eye59:right eye78:right eye81:right eye94:right eye96:right
@@ -324,7 +324,7 @@ c925:4e024bdeee014e4a,firstenergy,2026-02-17,12900,asked,right,2 eye read(s) agr
 c925:595af63efe5aa766,firstenergy,2026-02-17,4100,under agreement,right,3 eye read(s) agree,eye59:right eye76:right eye90:right
 c925:e0716d33e20c9f37,firstenergy,2026-02-17,13000,asked,right,6 eye read(s) agree,eye67:right eye68:right eye71:right eye92:right eye94:right eye101:right
 c925:fc0082d1f1b92d50,firstenergy,2026-02-17,4100,under agreement,right,2 eye read(s) agree,eye89:right eye100:right
-c925:58bd6b78d7aba3f1,firstenergy,2026-02-18,16985,not stated,right,3 eye read(s) agree,eye77:right eye83:right eye92:right
+c925:58bd6b78d7aba3f1,firstenergy,2026-02-18,16985,not stated,right,4 eye read(s) agree,eye77:right eye83:right eye92:right eye104:right
 c925:576387736641f751,firstenergy,2026-04-28,4300,under agreement,right,2 eye read(s) agree,eye99:right eye100:right
 c925:ae2d1fa38b009fb8,firstenergy,2026-04-28,14900,asked,right,3 eye read(s) agree,eye70:right eye77:right eye89:right
 c925:aac84268b7abccaa,firstenergy,2026-06-01,5600,under agreement,right,3 eye read(s) agree,eye80:right eye100:right eye101:right
@@ -355,7 +355,7 @@ c925:74193055e2316d1c,mdu,2024-05-02,180,under agreement,right,4 eye read(s) agr
 c925:4803c21ff5dd05c1,mdu,2024-08-08,225,under agreement,right,2 eye read(s) agree,eye71:right eye73:right
 c925:6b4b8acc5e396582,mdu,2024-08-08,50,under agreement,right,6 eye read(s) agree,eye68:right eye74:right eye76:right eye82:right eye91:right eye92:right
 c925:b7992940799fe1d0,mdu,2024-08-08,225,under agreement,right,5 eye read(s) agree,eye75:right eye85:right eye89:right eye96:right eye98:right
-c925:f4786ddc70ea480a,mdu,2024-08-08,180,under agreement,right,3 eye read(s) agree,eye66:right eye70:right eye92:right
+c925:f4786ddc70ea480a,mdu,2024-08-08,180,under agreement,right,4 eye read(s) agree,eye66:right eye70:right eye92:right eye104:right
 c925:fca8d18ada4d4c44,mdu,2024-08-08,50,under agreement,right,5 eye read(s) agree,eye57:right eye65:right eye93:right eye95:right eye101:right
 c925:1cf9fb533797fe00,mdu,2024-11-07,350,under agreement,right,3 eye read(s) agree,eye57:right eye78:right eye86:right
 c925:4c559be87a310ca0,mdu,2024-11-07,350,under agreement,right,6 eye read(s) agree,eye62:right eye67:right eye74:right eye78:right eye84:right eye98:right
@@ -365,14 +365,14 @@ c925:dc110219e4a97cdc,mdu,2024-11-07,50,under agreement,right,3 eye read(s) agre
 c925:ede9a04e5b1ebff2,mdu,2024-11-07,50,under agreement,right,5 eye read(s) agree,eye56:right eye75:right eye83:right eye93:right eye95:right
 c925:1dccafffa8c3a3c8,mdu,2025-02-20,225,under agreement,right,2 eye read(s) agree,eye66:right eye73:right
 c925:33978c0e20222c0a,mdu,2025-02-20,180,under agreement,right,2 eye read(s) agree,eye61:right eye80:right
-c925:9531549c2bfcff2e,mdu,2025-02-20,50,under agreement,right,3 eye read(s) agree,eye57:right eye95:right eye98:right
+c925:9531549c2bfcff2e,mdu,2025-02-20,50,under agreement,right,4 eye read(s) agree,eye57:right eye95:right eye98:right eye104:right
 c925:f8b1ecf69e9addf5,mdu,2025-02-20,350,under agreement,right,2 eye read(s) agree,eye65:right eye82:right
 c925:0f8ca1db7c9fc489,mdu,2025-05-08,50,under agreement,right,4 eye read(s) agree,eye74:right eye85:right eye91:right eye98:right
 c925:d6f5674fe62a88e1,mdu,2025-05-08,350,under agreement,right,4 eye read(s) agree,eye69:right eye73:right eye78:right eye94:right
 c925:e95cec30f25f855a,mdu,2025-05-08,180,in service,right,5 eye read(s) agree,eye64:right eye67:right eye74:right eye89:right eye97:right
 c925:02ab9b99ac745c89,mdu,2025-08-07,180,in service,right,6 eye read(s) agree,eye57:right eye59:right eye68:right eye77:right eye79:right eye101:right
 c925:96c257063943bd9c,mdu,2025-08-07,100,under agreement,right,2 eye read(s) agree,eye60:right eye73:right
-c925:b70694cfee98f566,mdu,2025-08-07,50,under agreement,right,4 eye read(s) agree,eye56:right eye92:right eye93:right eye98:right
+c925:b70694cfee98f566,mdu,2025-08-07,50,under agreement,right,5 eye read(s) agree,eye56:right eye92:right eye93:right eye98:right eye104:right
 c925:cbce29167409a1aa,mdu,2025-08-07,350,under agreement,right,3 eye read(s) agree,eye56:right eye65:right eye96:right
 c925:091e15bb10e49bdb,mdu,2025-11-10,100,under agreement,right,2 eye read(s) agree,eye62:right eye94:right
 c925:338ff016c9f20e1a,mdu,2025-11-10,50,under agreement,right,2 eye read(s) agree,eye94:right eye100:right
@@ -380,7 +380,7 @@ c925:630e8da7eceafefc,mdu,2025-11-10,350,under agreement,right,3 eye read(s) agr
 c925:661d7abad664ee5c,mdu,2025-11-10,180,in service,right,2 eye read(s) agree,eye57:right eye93:right
 c925:6ce7eb843142cdce,mdu,2026-02-20,100,under agreement,right,2 eye read(s) agree,eye60:right eye100:right
 c925:d41b9e887233d477,mdu,2026-02-20,50,under agreement,right,6 eye read(s) agree,eye56:right eye68:right eye73:right eye86:right eye87:right eye88:right
-c925:d703561459d9f455,mdu,2026-02-20,350,under agreement,right,2 eye read(s) agree,eye70:right eye98:right
+c925:d703561459d9f455,mdu,2026-02-20,350,under agreement,right,3 eye read(s) agree,eye70:right eye98:right eye104:right
 c925:eb86822a4f30fc82,mdu,2026-02-20,180,in service,right,2 eye read(s) agree,eye70:right eye96:right
 c925:498f36ee7743c872,mdu,2026-05-07,350,under agreement,right,5 eye read(s) agree,eye59:right eye60:right eye67:right eye84:right eye98:right
 c925:4d5eb341dd04cfbf,mdu,2026-05-07,50,in service,right,5 eye read(s) agree,eye63:right eye68:right eye70:right eye88:right eye96:right
@@ -392,14 +392,14 @@ c925:2ba8a7a1262f1eb0,mdu,2026-08-06,430,under agreement,right,5 eye read(s) agr
 c925:7dd0cb510bdf7c4a,mdu,2026-08-06,430,under agreement,right,6 eye read(s) agree,eye63:right eye66:right eye70:right eye77:right eye83:right eye94:right
 c925:8e2217b7e5af5118,mdu,2026-08-06,180,in service,right,2 eye read(s) agree,eye99:right eye100:right
 c925:cc45763590da8e8a,mdu,2026-08-06,50,under agreement,right,3 eye read(s) agree,eye56:right eye88:right eye97:right
-c925:df866ce5d42700cb,mdu,2026-08-06,350,under agreement,right,3 eye read(s) agree,eye62:right eye84:right eye88:right
+c925:df866ce5d42700cb,mdu,2026-08-06,350,under agreement,right,4 eye read(s) agree,eye62:right eye84:right eye88:right eye104:right
 c925:015ace4249f75124,mdu,2026-11-06,350,under agreement,right,2 eye read(s) agree,eye56:right eye64:right
 c925:2772c50be379899f,mdu,2026-11-06,430,under agreement,right,3 eye read(s) agree,eye67:right eye74:right eye95:right
 c925:801886ed89957c98,mdu,2026-11-06,280,in service,right,3 eye read(s) agree,eye63:right eye65:right eye81:right
 c925:9d1317af981583b3,mdu,2026-11-06,180,in service,right,5 eye read(s) agree,eye76:right eye78:right eye90:right eye91:right eye96:right
 c925:d6540b3bffe6286b,mdu,2026-11-06,50,under agreement,right,2 eye read(s) agree,eye76:right eye100:right
 c925:9dd1f7df559aa0d3,nextera,2026-05-18,130000,asked,known limits,3 eye read(s) agree,eye70:known limits eye78:known limits eye99:known limits
-c925:a3155b4e6b76dd93,nextera,2026-05-18,8000,not stated,known limits,settled by hand: listed: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW),eye64:right eye73:known limits eye80:known limits eye87:known limits eye88:known limits
+c925:a3155b4e6b76dd93,nextera,2026-05-18,8000,not stated,known limits,settled by hand: listed: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW),eye64:right eye73:known limits eye80:known limits eye87:known limits eye88:known limits eye104:known limits
 c925:ba5e69d8970d3d14,nextera,2026-05-18,11100,under agreement,right,7 eye read(s) agree,eye59:right eye62:right eye67:right eye68:right eye69:right eye90:right eye99:right
 c925:baefb1e38184d3f5,nextera,2026-05-18,130000,asked,right,2 eye read(s) agree,eye99:right eye100:right
 c925:c1bc3c648757eb58,nextera,2026-05-18,10400,under agreement,right,4 eye read(s) agree,eye66:right eye77:right eye91:right eye99:right
@@ -411,7 +411,7 @@ c925:4ef9277ff917b27d,nisource,2025-10-29,2400,under agreement,right,7 eye read(
 c925:f1c2d619838b39b4,nisource,2026-05-06,300,under agreement,right,4 eye read(s) agree,eye57:right eye89:right eye93:right eye95:right
 c925:c7d68a935c3ae0d6,nisource,2026-10-28,788,under agreement,right,3 eye read(s) agree,eye66:right eye71:right eye95:right
 c925:31bb683c82145ecc,northwestern,2025-02-13,75,asked,right,4 eye read(s) agree,eye76:right eye82:right eye94:right eye98:right
-c925:48d708b02218ae08,northwestern,2025-02-13,75,asked,right,2 eye read(s) agree,eye74:right eye90:right
+c925:48d708b02218ae08,northwestern,2025-02-13,75,asked,right,3 eye read(s) agree,eye74:right eye90:right eye104:right
 c925:851cd41c536dbf7f,northwestern,2025-02-13,50,asked,right,2 eye read(s) agree,eye61:right eye100:right
 c925:cfea3c7c9dedf772,northwestern,2025-02-13,150,asked,right,5 eye read(s) agree,eye61:right eye71:right eye80:right eye91:right eye95:right
 c925:e1cccbab68dad517,northwestern,2025-02-13,400,asked,right,5 eye read(s) agree,eye68:right eye73:right eye83:right eye92:right eye96:right
@@ -425,7 +425,7 @@ c925:4500a5972f6cb5fd,northwestern,2025-06-05,250,asked,known limits,"settled by
 c925:8ba2d27ae5b4ece6,northwestern,2025-06-05,50,asked,known limits,2 eye read(s) agree,eye56:known limits eye74:known limits
 c925:de716dd18ddcb361,northwestern,2025-06-05,75,asked,known limits,"settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)",eye61:known limits eye65:known limits eye74:known limits eye75:known limits eye80:known limits eye84:right eye86:known limits eye94:right
 c925:00bae4b840b24843,northwestern,2025-07-31,75,asked,right,4 eye read(s) agree,eye78:right eye85:right eye88:right eye96:right
-c925:553f2f134179c73b,northwestern,2025-07-31,400,asked,right,3 eye read(s) agree,eye70:right eye76:right eye92:right
+c925:553f2f134179c73b,northwestern,2025-07-31,400,asked,right,4 eye read(s) agree,eye70:right eye76:right eye92:right eye104:right
 c925:3847773d60910931,northwestern,2025-09-03,500,asked,known limits,2 eye read(s) agree,eye60:known limits eye102:known limits
 c925:a090279ba336645c,northwestern,2025-09-03,150,asked,known limits,4 eye read(s) agree,eye56:known limits eye75:known limits eye85:known limits eye87:known limits
 c925:b7b79290d268903b,northwestern,2025-09-03,250,asked,known limits,"settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)",eye60:known limits eye78:known limits eye82:known limits eye84:right eye93:right
@@ -464,12 +464,12 @@ c925:e5b9f129351fa8a1,northwestern,2026-05-18,150,under agreement,not sure,"sett
 c925:f23b343f507cf4e2,northwestern,2026-05-18,1100,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye83:right eye100:not sure
 c925:1d9ddf694304bd48,northwestern,2026-05-27,200,under agreement,not sure,2 eye read(s) agree,eye99:not sure eye102:not sure
 c925:88c0eabb66e630e1,northwestern,2026-05-27,1100,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye59:right eye89:not sure eye96:not sure
-c925:d3ffd0f851a59063,northwestern,2026-05-27,25,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye61:right eye73:right eye76:right eye79:right eye86:right eye91:not sure eye92:not sure eye101:not sure
+c925:d3ffd0f851a59063,northwestern,2026-05-27,25,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye61:right eye73:right eye76:right eye79:right eye86:right eye91:not sure eye92:not sure eye101:not sure eye104:not sure
 c925:dd71ad1b1b0070b0,northwestern,2026-05-27,50,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye81:right eye100:not sure
 c925:e1547e266e439326,northwestern,2026-05-27,150,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye81:right eye88:not sure
 c925:e6fbbd170ceab320,northwestern,2026-05-27,75,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye73:right eye82:right eye97:not sure
 c925:089e485fe4c30257,northwestern,2026-06-02,50,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye74:right eye75:right eye90:not sure eye92:not sure eye97:not sure
-c925:197adde3f55214db,northwestern,2026-06-02,25,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye57:right eye61:right eye65:right eye70:right eye83:right
+c925:197adde3f55214db,northwestern,2026-06-02,25,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye57:right eye61:right eye65:right eye70:right eye83:right eye104:not sure
 c925:ad82d2dfb2e11440,northwestern,2026-06-02,150,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye56:right eye62:right
 c925:c68a7e799e9fd077,northwestern,2026-06-02,1100,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye57:right eye75:right
 c925:ec2b21392c9441fc,northwestern,2026-06-02,75,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye60:right eye63:right eye64:right eye69:right eye79:right eye81:right eye89:not sure eye97:not sure
@@ -481,7 +481,7 @@ c925:0e6101760b6da2ab,northwestern,2026-09-09,75,under agreement,not sure,"settl
 c925:5e1b03dcf751576f,northwestern,2026-09-09,200,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye70:right eye90:not sure eye91:not sure eye101:not sure
 c925:c46f11852f8a828a,northwestern,2026-09-09,25,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye56:right eye77:right eye89:not sure eye92:not sure
 c925:d5760416d8900ede,northwestern,2026-09-09,1100,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye64:right eye66:right
-c925:e0e4ca9156de4221,northwestern,2026-09-09,50,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye62:right eye66:right eye78:right eye83:right
+c925:e0e4ca9156de4221,northwestern,2026-09-09,50,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye62:right eye66:right eye78:right eye83:right eye104:not sure
 c925:13f971882cf9aa32,northwestern,2026-11-05,75,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye73:known limits eye96:not sure
 c925:598cc43caccb17fb,northwestern,2026-11-05,1250,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye65:right eye70:right eye76:right eye91:not sure
 c925:2c5a47c8abeec348,northwestern,2026-11-06,1100,under agreement,not sure,"settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)",eye83:right eye90:not sure
@@ -502,7 +502,7 @@ c925:27359b47e62c6abd,pge,2026-10-22,1800,not stated,right,2 eye read(s) agree,e
 c925:ddd3c7879722c74e,pge,2026-10-22,174,in service,right,2 eye read(s) agree,eye62:right eye100:right
 c925:d1d5e3133273e22f,pinnacle,2022-01-12,640,not stated,right,5 eye read(s) agree,eye64:right eye70:right eye78:right eye94:right eye96:right
 c925:b3e8863431c9530a,pinnacle,2022-02-25,640,not stated,right,6 eye read(s) agree,eye64:right eye67:right eye68:right eye69:right eye86:right eye95:right
-c925:0a087df3b3ea85b1,pinnacle,2022-02-28,640,not stated,right,5 eye read(s) agree,eye64:right eye66:right eye78:right eye93:right eye101:right
+c925:0a087df3b3ea85b1,pinnacle,2022-02-28,640,not stated,right,6 eye read(s) agree,eye64:right eye66:right eye78:right eye93:right eye101:right eye104:right
 c925:735b204fb7674f0b,pinnacle,2022-05-04,640,not stated,right,4 eye read(s) agree,eye75:right eye87:right eye88:right eye93:right
 c925:5a517312bed39c91,pinnacle,2022-05-09,640,not stated,right,3 eye read(s) agree,eye60:right eye86:right eye89:right
 c925:73f6d8f1546ba0c6,pinnacle,2022-06-13,640,not stated,right,4 eye read(s) agree,eye70:right eye88:right eye89:right eye101:right
@@ -512,14 +512,14 @@ c925:479ff8155cc82311,pinnacle,2022-09-12,640,not stated,right,5 eye read(s) agr
 c925:165cf415a57f40a6,pinnacle,2022-11-03,640,not stated,right,6 eye read(s) agree,eye61:right eye70:right eye73:right eye83:right eye92:right eye98:right
 c925:2ccd87abc34e2b06,pinnacle,2022-11-10,640,not stated,right,5 eye read(s) agree,eye56:right eye82:right eye84:right eye92:right eye94:right
 c925:940275dbf603065c,pinnacle,2022-12-02,640,not stated,right,8 eye read(s) agree,eye56:right eye64:right eye81:right eye84:right eye87:right eye93:right eye97:right eye101:right
-c925:dba164419ef0d9ec,pinnacle,2023-01-11,640,not stated,right,2 eye read(s) agree,eye72:right eye75:right
+c925:dba164419ef0d9ec,pinnacle,2023-01-11,640,not stated,right,3 eye read(s) agree,eye72:right eye75:right eye104:right
 c925:73ff15dd20a8683d,pinnacle,2026-11-03,5800,under agreement,right,5 eye read(s) agree,eye71:right eye75:right eye88:right eye95:right eye98:right
 c925:d4159062e3930cc9,pinnacle,2026-11-03,4900,under agreement,right,2 eye read(s) agree,eye69:right eye100:right
-c925:fa3c4f7b063cf85d,pinnacle,2026-11-03,900,in service,right,4 eye read(s) agree,eye76:right eye77:right eye94:right eye95:right
+c925:fa3c4f7b063cf85d,pinnacle,2026-11-03,900,in service,right,5 eye read(s) agree,eye76:right eye77:right eye94:right eye95:right eye104:right
 c925:1d33f8048c1ea64e,pinnacle,2026-11-06,5800,under agreement,right,4 eye read(s) agree,eye57:right eye61:right eye76:right eye98:right
 c925:3ad445bd3fc5919a,pinnacle,2026-11-06,4900,under agreement,right,2 eye read(s) agree,eye71:right eye89:right
 c925:420d16244f61f818,pinnacle,2026-11-06,900,in service,right,2 eye read(s) agree,eye74:right eye88:right
-c925:16e1698fb192a165,portland,2026-02-17,430,under agreement,right,2 eye read(s) agree,eye96:right eye100:right
+c925:16e1698fb192a165,portland,2026-02-17,430,under agreement,right,3 eye read(s) agree,eye96:right eye100:right eye104:right
 c925:6bb4081aa39632c6,portland,2026-02-17,1700,asked,right,8 eye read(s) agree,eye57:right eye61:right eye62:right eye63:right eye74:right eye83:right eye85:right eye98:right
 c925:6e05cfd9b2497320,portland,2026-02-17,430,under agreement,right,5 eye read(s) agree,eye63:right eye72:right eye73:right eye86:right eye88:right
 c925:0bafb39d3c6d5e16,portland,2026-05-12,430,under agreement,right,2 eye read(s) agree,eye79:right eye100:right
@@ -536,11 +536,11 @@ c925:683fe97d29f4b9f9,ppl,2026-08-07,1300,under agreement,right,3 eye read(s) ag
 c925:9536e7f2fca98ce7,ppl,2026-08-07,11000,under agreement,right,4 eye read(s) agree,eye62:right eye63:right eye80:right eye87:right
 c925:9e5ac8de04e64740,ppl,2026-08-07,6500,under agreement,right,3 eye read(s) agree,eye69:right eye77:right eye89:right
 c925:ff003728c55bae72,ppl,2026-08-07,11600,asked,right,2 eye read(s) agree,eye75:right eye92:right
-c925:0578e9c88ae18a33,ppl,2026-11-06,4000,not stated,right,2 eye read(s) agree,eye56:right eye65:right
+c925:0578e9c88ae18a33,ppl,2026-11-06,4000,not stated,right,3 eye read(s) agree,eye56:right eye65:right eye104:right
 c925:0702500d3a67bfcb,ppl,2026-11-06,8500,under agreement,right,3 eye read(s) agree,eye75:right eye98:right eye101:right
-c925:2c5e60fd9d0177c7,ppl,2026-11-06,35300,asked,right,6 eye read(s) agree,eye69:right eye82:right eye85:right eye90:right eye91:right eye97:right
+c925:2c5e60fd9d0177c7,ppl,2026-11-06,35300,asked,right,7 eye read(s) agree,eye69:right eye82:right eye85:right eye90:right eye91:right eye97:right eye104:right
 c925:4bfff75ba588c936,ppl,2026-11-06,2300,under agreement,right,2 eye read(s) agree,eye83:right eye84:right
-c925:61008534427c62a1,ppl,2026-11-06,14700,asked,right,4 eye read(s) agree,eye60:right eye62:right eye82:right eye95:right
+c925:61008534427c62a1,ppl,2026-11-06,14700,asked,right,5 eye read(s) agree,eye60:right eye62:right eye82:right eye95:right eye104:right
 c925:9c31904451c573e2,ppl,2026-11-06,12800,asked,right,2 eye read(s) agree,eye99:right eye100:right
 c925:ebd5098fb19ffeab,ppl,2026-11-06,11400,under agreement,right,3 eye read(s) agree,eye75:right eye85:right eye97:right
 c925:2ede025be002d3d9,pseg,2025-04-30,6400,asked,right,5 eye read(s) agree,eye56:right eye60:right eye66:right eye91:right eye95:right
@@ -558,7 +558,7 @@ c925:6c1dac89528d74f0,sempra,2024-11-06,103000,asked,right,6 eye read(s) agree,e
 c925:853ef40d4ce931c1,sempra,2024-11-06,82000,asked,right,3 eye read(s) agree,eye65:right eye81:right eye84:right
 c925:37938ae9e555944c,sempra,2025-02-25,137000,asked,known limits,2 eye read(s) agree,eye99:known limits eye102:known limits
 c925:626a5ca6d8aa26c4,sempra,2025-02-25,18000,asked,right,5 eye read(s) agree,eye56:right eye62:right eye64:right eye81:right eye88:right
-c925:ac041ab52820381c,sempra,2025-02-25,137000,asked,right,2 eye read(s) agree,eye60:right eye100:right
+c925:ac041ab52820381c,sempra,2025-02-25,137000,asked,right,3 eye read(s) agree,eye60:right eye100:right eye104:right
 c925:16e87c506260bd2e,sempra,2025-03-03,137000,asked,right,2 eye read(s) agree,eye61:right eye91:right
 c925:410807efaf450ba5,sempra,2025-03-03,3000,asked,known limits,"settled by hand: listed: Oncor's request chart of 3 March 2025, labels set apart from values",eye74:known limits eye78:right eye84:right
 c925:67a886441e16d392,sempra,2025-03-03,4000,asked,known limits,4 eye read(s) agree,eye73:known limits eye74:known limits eye83:known limits eye92:known limits
@@ -569,7 +569,7 @@ c925:4e4d5b0a51ac6ca4,sempra,2025-05-08,22000,asked,right,6 eye read(s) agree,ey
 c925:781d683141883618,sempra,2025-05-08,156000,asked,right,2 eye read(s) agree,eye81:right eye90:right
 c925:290a70f26366ffec,sempra,2025-08-07,19000,asked,right,2 eye read(s) agree,eye76:right eye77:right
 c925:caca7aa99dce2e88,sempra,2025-08-07,186000,asked,right,2 eye read(s) agree,eye77:right eye96:right
-c925:0bc7a6a490d56713,sempra,2025-11-05,5000,asked,right,2 eye read(s) agree,eye82:right eye100:right
+c925:0bc7a6a490d56713,sempra,2025-11-05,5000,asked,right,3 eye read(s) agree,eye82:right eye100:right eye104:right
 c925:2d9d4eaa1d09dbb0,sempra,2025-11-05,4000,asked,right,3 eye read(s) agree,eye72:right eye89:right eye91:right
 c925:59a309f2d08670c6,sempra,2025-11-05,3000,asked,right,6 eye read(s) agree,eye71:right eye76:right eye77:right eye78:right eye86:right eye98:right
 c925:814efd957d6dbda6,sempra,2025-11-05,210000,asked,right,7 eye read(s) agree,eye56:right eye63:right eye65:right eye89:right eye90:right eye93:right eye95:right
@@ -577,16 +577,16 @@ c925:81c11f0fb1859476,sempra,2025-11-05,4000,asked,right,2 eye read(s) agree,eye
 c925:92d819a929470055,sempra,2025-11-05,226000,asked,right,5 eye read(s) agree,eye61:right eye80:right eye82:right eye86:right eye93:right
 c925:9db0f9c17b437a7d,sempra,2025-11-05,16000,asked,right,3 eye read(s) agree,eye81:right eye90:right eye94:right
 c925:9efcf749ade40a31,sempra,2025-11-05,210000,asked,right,3 eye read(s) agree,eye56:right eye66:right eye69:right
-c925:f7da7faf193e7e0d,sempra,2025-11-05,210000,asked,right,2 eye read(s) agree,eye59:right eye98:right
+c925:f7da7faf193e7e0d,sempra,2025-11-05,210000,asked,right,3 eye read(s) agree,eye59:right eye98:right eye104:right
 c925:fca194b396d9b41f,sempra,2025-11-05,16000,asked,right,4 eye read(s) agree,eye81:right eye85:right eye97:right eye101:right
 c925:1346a44676cda7bd,sempra,2026-02-26,6000,asked,right,3 eye read(s) agree,eye60:right eye61:right eye88:right
-c925:40ebb81221b321d4,sempra,2026-02-26,38000,asked,right,7 eye read(s) agree,eye56:right eye62:right eye80:right eye87:right eye92:right eye97:right eye98:right
+c925:40ebb81221b321d4,sempra,2026-02-26,38000,asked,right,8 eye read(s) agree,eye56:right eye62:right eye80:right eye87:right eye92:right eye97:right eye98:right eye104:right
 c925:60c2c70b8962d3b0,sempra,2026-02-26,4000,asked,right,5 eye read(s) agree,eye59:right eye70:right eye76:right eye80:right eye91:right
 c925:793daf9c0ffd0500,sempra,2026-02-26,3000,asked,right,5 eye read(s) agree,eye62:right eye68:right eye70:right eye84:right eye89:right
 c925:7ca9d12d5b4e1d73,sempra,2026-02-26,5000,asked,right,2 eye read(s) agree,eye64:right eye93:right
 c925:8488bd053d701d45,sempra,2026-02-26,273000,asked,right,4 eye read(s) agree,eye56:right eye70:right eye87:right eye89:right
 c925:8e6e4b762dda21ca,sempra,2026-02-26,38000,asked,right,6 eye read(s) agree,eye59:right eye76:right eye79:right eye83:right eye86:right eye97:right
-c925:8f91c08b570cf1dd,sempra,2026-02-26,255000,asked,right,6 eye read(s) agree,eye67:right eye74:right eye83:right eye88:right eye91:right eye98:right
+c925:8f91c08b570cf1dd,sempra,2026-02-26,255000,asked,right,7 eye read(s) agree,eye67:right eye74:right eye83:right eye88:right eye91:right eye98:right eye104:right
 c925:a71ff6c8ec323aa5,sempra,2026-02-26,18000,asked,right,2 eye read(s) agree,eye85:right eye90:right
 c925:b068233472305aae,sempra,2026-02-26,14,asked,right,2 eye read(s) agree,eye60:right eye100:right
 c925:f91ebd93e0b374f7,sempra,2026-02-26,255000,asked,right,2 eye read(s) agree,eye67:right eye86:right
@@ -601,11 +601,11 @@ c925:3433f3fffc11bf3b,sempra,2026-08-06,17000,in study,right,3 eye read(s) agree
 c925:3bce68d071c6ae88,sempra,2026-08-06,8000,in service,right,3 eye read(s) agree,eye63:right eye76:right eye93:right
 c925:51f28cb907cb442e,sempra,2026-08-06,27000,asked,known limits,settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked),eye56:known limits eye59:right eye66:known limits eye76:right eye82:right eye92:right
 c925:531cad4c48a15258,sempra,2026-08-06,16000,asked,right,4 eye read(s) agree,eye57:right eye59:right eye62:right eye93:right
-c925:5b7443cea816771b,sempra,2026-08-06,8000,in service,right,3 eye read(s) agree,eye66:right eye82:right eye94:right
-c925:6b8ae30ccd342ad1,sempra,2026-08-06,298000,asked,right,2 eye read(s) agree,eye99:right eye100:right
+c925:5b7443cea816771b,sempra,2026-08-06,8000,in service,right,4 eye read(s) agree,eye66:right eye82:right eye94:right eye104:right
+c925:6b8ae30ccd342ad1,sempra,2026-08-06,298000,asked,right,3 eye read(s) agree,eye99:right eye100:right eye104:right
 c925:708a58812ac1610d,sempra,2026-08-06,10000,in study,right,4 eye read(s) agree,eye67:right eye70:right eye79:right eye82:right
 c925:73515cc7946bcb17,sempra,2026-08-06,44000,asked,right,4 eye read(s) agree,eye57:right eye66:right eye67:right eye84:right
-c925:7a400d07db283ebf,sempra,2026-08-06,27000,asked,right,3 eye read(s) agree,eye93:right eye97:right eye101:right
+c925:7a400d07db283ebf,sempra,2026-08-06,27000,asked,right,4 eye read(s) agree,eye93:right eye97:right eye101:right eye104:right
 c925:959f2c226451e8a8,sempra,2026-08-06,17000,in study,right,5 eye read(s) agree,eye60:right eye70:right eye77:right eye87:right eye90:right
 c925:9b65657730cf8c57,sempra,2026-08-06,44000,asked,right,8 eye read(s) agree,eye63:right eye66:right eye79:right eye83:right eye85:right eye96:right eye97:right eye101:right
 c925:a990c02eb00ed6eb,sempra,2026-08-06,9000,in study,right,4 eye read(s) agree,eye72:right eye77:right eye91:right eye97:right
@@ -626,13 +626,13 @@ c925:a6c85c93aa2633b5,sempra,2026-11-05,19000,asked,right,2 eye read(s) agree,ey
 c925:b3ceaa2aac7a7d45,sempra,2026-11-05,21000,in study,right,4 eye read(s) agree,eye56:right eye62:right eye73:right eye77:right
 c925:c111ae864fe49d02,sempra,2026-11-05,45000,asked,right,2 eye read(s) agree,eye63:right eye69:right
 c925:cfbe01465130f30e,sempra,2026-11-05,21000,in study,right,4 eye read(s) agree,eye57:right eye72:right eye84:right eye95:right
-c925:deaa59b952d21d6e,sempra,2026-11-05,10000,in service,right,4 eye read(s) agree,eye57:right eye64:right eye90:right eye101:right
+c925:deaa59b952d21d6e,sempra,2026-11-05,10000,in service,right,5 eye read(s) agree,eye57:right eye64:right eye90:right eye101:right eye104:right
 c925:eba86b3f18e65dd5,sempra,2026-11-05,10000,in service,right,4 eye read(s) agree,eye65:right eye72:right eye76:right eye82:right
 c925:1462bb992a3d73f8,southern,2025-10-30,8000,under agreement,right,3 eye read(s) agree,eye61:right eye74:right eye96:right
 c925:5a94551585aa77af,southern,2026-02-19,9000,under agreement,right,3 eye read(s) agree,eye69:right eye72:right eye96:right
 c925:e27678b99cb91140,southern,2026-04-30,11000,under agreement,right,2 eye read(s) agree,eye99:right eye100:right
 c925:6805f32eb12037c9,southern,2026-07-30,11000,under agreement,right,6 eye read(s) agree,eye60:right eye74:right eye76:right eye80:right eye93:right eye95:right
-c925:6bc396b4882dfa76,southern,2026-07-30,13000,under agreement,right,3 eye read(s) agree,eye66:right eye67:right eye77:right
+c925:6bc396b4882dfa76,southern,2026-07-30,13000,under agreement,right,4 eye read(s) agree,eye66:right eye67:right eye77:right eye104:right
 c925:7b61948faef927e6,southern,2026-07-30,5000,under agreement,right,4 eye read(s) agree,eye70:right eye72:right eye78:right eye101:right
 c925:c1d99078e7da18c0,southern,2026-07-30,16000,under agreement,right,2 eye read(s) agree,eye87:right eye97:right
 c925:32805a6d74fd55aa,southern,2026-11-05,4000,under agreement,right,5 eye read(s) agree,eye63:right eye64:right eye82:right eye83:right eye93:right
@@ -647,21 +647,21 @@ c925:ec97575df3c56bd5,tep,2026-11-03,300,under agreement,right,4 eye read(s) agr
 c925:81a6dc709d9f2087,wec,2024-08-12,1400,not stated,right,3 eye read(s) agree,eye61:right eye68:right eye85:right
 c925:8ad892749f91194b,wec,2024-09-03,1400,not stated,right,7 eye read(s) agree,eye61:right eye65:right eye84:right eye86:right eye88:right eye93:right eye101:right
 c925:557a4482a3f53ae5,wec,2024-09-25,1400,not stated,right,5 eye read(s) agree,eye59:right eye63:right eye72:right eye85:right eye87:right
-c925:2f78fb6fcf6bf4fe,wec,2024-11-08,1800,not stated,right,8 eye read(s) agree,eye56:right eye63:right eye64:right eye69:right eye75:right eye76:right eye88:right eye95:right
+c925:2f78fb6fcf6bf4fe,wec,2024-11-08,1800,not stated,right,9 eye read(s) agree,eye56:right eye63:right eye64:right eye69:right eye75:right eye76:right eye88:right eye95:right eye104:right
 c925:9566b258b72558aa,wec,2024-11-08,1800,not stated,right,3 eye read(s) agree,eye66:right eye100:right eye101:right
 c925:1dbea869418fa1f4,wec,2024-12-06,1800,not stated,right,5 eye read(s) agree,eye56:right eye73:right eye76:right eye84:right eye92:right
 c925:8da768f7ce824028,wec,2024-12-06,1800,not stated,right,2 eye read(s) agree,eye99:right eye100:right
 c925:2308627260023eaa,wec,2025-01-06,1800,not stated,right,2 eye read(s) agree,eye91:right eye100:right
 c925:8072f79257e27d48,wec,2025-01-06,1800,not stated,right,5 eye read(s) agree,eye63:right eye75:right eye82:right eye91:right eye94:right
-c925:4b69a833bcdcb35b,wec,2025-02-07,1800,not stated,right,3 eye read(s) agree,eye83:right eye87:right eye98:right
-c925:7987b819f376601d,wec,2025-02-07,1800,not stated,right,2 eye read(s) agree,eye68:right eye100:right
+c925:4b69a833bcdcb35b,wec,2025-02-07,1800,not stated,right,4 eye read(s) agree,eye83:right eye87:right eye98:right eye104:right
+c925:7987b819f376601d,wec,2025-02-07,1800,not stated,right,3 eye read(s) agree,eye68:right eye100:right eye104:right
 c925:8e2cf551485b9e90,wec,2025-02-07,1000,not stated,known limits,3 eye read(s) agree,eye90:known limits eye91:known limits eye101:known limits
 c925:0e78efab184563bd,wec,2025-03-03,1800,not stated,right,2 eye read(s) agree,eye74:right eye100:right
 c925:7af027d0d6382e3a,wec,2025-03-03,1800,not stated,right,6 eye read(s) agree,eye64:right eye65:right eye66:right eye68:right eye73:right eye80:right
 c925:952c144448c29263,wec,2025-03-03,1000,not stated,known limits,4 eye read(s) agree,eye68:known limits eye70:known limits eye73:known limits eye97:known limits
 c925:64028bb7a767347e,wec,2025-04-04,1000,not stated,known limits,3 eye read(s) agree,eye63:known limits eye72:known limits eye93:known limits
 c925:6854c9b320a12b4b,wec,2025-04-04,1800,not stated,right,2 eye read(s) agree,eye99:right eye100:right
-c925:a4f24811a853b516,wec,2025-04-04,1800,not stated,right,5 eye read(s) agree,eye59:right eye78:right eye80:right eye87:right eye101:right
+c925:a4f24811a853b516,wec,2025-04-04,1800,not stated,right,6 eye read(s) agree,eye59:right eye78:right eye80:right eye87:right eye101:right eye104:right
 c925:0fd747dc907da300,wec,2025-05-16,1000,not stated,known limits,2 eye read(s) agree,eye60:known limits eye70:known limits
 c925:6b0bae506315d651,wec,2025-05-16,1800,not stated,right,7 eye read(s) agree,eye63:right eye64:right eye67:right eye69:right eye72:right eye80:right eye90:right
 c925:85d2b0357d28c88b,wec,2025-05-16,1800,not stated,right,3 eye read(s) agree,eye95:right eye100:right eye101:right
@@ -673,7 +673,7 @@ c925:daf4c77b88ffa205,wec,2025-08-04,1800,not stated,right,2 eye read(s) agree,e
 c925:ffeedc56de8deced,wec,2025-08-04,1800,not stated,right,2 eye read(s) agree,eye76:right eye100:right
 c925:2a58baa911dbeb77,wec,2025-09-02,1800,not stated,right,2 eye read(s) agree,eye77:right eye85:right
 c925:4dd8d34f4d3f6a2b,wec,2025-09-02,3500,asked,known limits,4 eye read(s) agree,eye72:known limits eye79:known limits eye80:known limits eye83:known limits
-c925:8a4711225c5be66a,wec,2025-09-02,1800,not stated,right,3 eye read(s) agree,eye61:right eye82:right eye87:right
+c925:8a4711225c5be66a,wec,2025-09-02,1800,not stated,right,4 eye read(s) agree,eye61:right eye82:right eye87:right eye104:right
 c925:51da5f3b49efb148,wec,2025-11-07,2100,not stated,known limits,"settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)",eye61:right eye75:known limits eye81:known limits
 c925:b6b399aef5bb20e8,wec,2025-11-07,3500,asked,known limits,2 eye read(s) agree,eye81:known limits eye98:known limits
 c925:d22cfd6cafb7595b,wec,2025-11-07,1300,not stated,known limits,"settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)",eye59:right eye69:known limits eye82:known limits eye85:known limits eye88:known limits eye92:known limits eye98:known limits
@@ -695,8 +695,8 @@ c925:f108430068aaf2df,wec,2026-02-20,2200,asked,right,2 eye read(s) agree,eye87:
 c925:f6432d20204fe38c,wec,2026-02-20,1300,not stated,right,2 eye read(s) agree,eye77:right eye100:right
 c925:219f094e4c863390,wec,2026-03-02,1300,not stated,known limits,3 eye read(s) agree,eye72:known limits eye74:known limits eye79:known limits
 c925:27afc3bd13e4c35b,wec,2026-03-02,2600,not stated,right,2 eye read(s) agree,eye99:right eye100:right
-c925:445604366c3754f7,wec,2026-03-02,3900,not stated,right,3 eye read(s) agree,eye68:right eye73:right eye84:right
-c925:4a28a1722385282e,wec,2026-03-02,3500,asked,known limits,2 eye read(s) agree,eye85:known limits eye102:known limits
+c925:445604366c3754f7,wec,2026-03-02,3900,not stated,right,4 eye read(s) agree,eye68:right eye73:right eye84:right eye104:right
+c925:4a28a1722385282e,wec,2026-03-02,3500,asked,known limits,3 eye read(s) agree,eye85:known limits eye102:known limits eye104:known limits
 c925:5dcced6398ae3243,wec,2026-03-02,500,not stated,known limits,2 eye read(s) agree,eye99:known limits eye102:known limits
 c925:510c98b8e2478bca,wec,2026-04-01,2600,not stated,right,2 eye read(s) agree,eye88:right eye94:right
 c925:5f4f0e4b4c694811,wec,2026-04-01,500,not stated,known limits,"settled by hand: listed: a data-center company named without 'data center' (WEC's footnotes naming Microsoft and Oracle, WEC's Microsoft 500 MW)",eye90:right eye94:right eye97:known limits
@@ -719,8 +719,8 @@ c925:80869b85dd168aab,wec,2026-06-01,3900,not stated,right,2 eye read(s) agree,e
 c925:b88fd445144ea358,wec,2026-06-01,1300,not stated,known limits,"settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)",eye62:right eye66:known limits eye74:known limits eye76:known limits eye80:known limits eye83:known limits
 c925:64aa4868754c08d3,wec,2026-08-03,3500,asked,right,2 eye read(s) agree,eye82:right eye100:right
 c925:a6c7a3f4158bda62,wec,2026-08-03,3900,not stated,right,4 eye read(s) agree,eye57:right eye60:right eye84:right eye94:right
-c925:c292f30dfbe77e06,wec,2026-08-03,2600,not stated,known limits,5 eye read(s) agree,eye71:known limits eye77:known limits eye91:known limits eye93:known limits eye96:known limits
-c925:cc4557e862fe9c14,wec,2026-08-03,1300,not stated,right,settled by hand: Wisconsin Electric's copy takes WI as the filer; eye read 93's 'no state' does not fit the row,eye89:right eye93:known limits
+c925:c292f30dfbe77e06,wec,2026-08-03,2600,not stated,known limits,6 eye read(s) agree,eye71:known limits eye77:known limits eye91:known limits eye93:known limits eye96:known limits eye104:known limits
+c925:cc4557e862fe9c14,wec,2026-08-03,1300,not stated,right,settled by hand: Wisconsin Electric's copy takes WI as the filer; eye read 93's 'no state' does not fit the row,eye89:right eye93:known limits eye104:right
 c925:637b3efb33981075,wec,2026-08-04,2200,asked,right,2 eye read(s) agree,eye81:right eye85:right
 c925:685e1c28ed9aaab8,wec,2026-08-04,2600,not stated,right,4 eye read(s) agree,eye59:right eye71:right eye78:right eye90:right
 c925:8bcb78542ffa2b6a,wec,2026-08-04,1300,not stated,right,5 eye read(s) agree,eye59:right eye66:right eye72:right eye75:right eye95:right
