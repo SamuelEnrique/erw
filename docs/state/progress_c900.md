@@ -294,6 +294,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 05:44 No row waiting; the data machine at its equity steps (dm_sec_fundamentals_stores, dm_equity_pages ok); drive C 31.7 GB free.
 - 06:14 No row waiting; the data machine at its siting and project-map steps (ok); drive C 31 GB free.
 - 06:44 No row waiting; the data machine at its battery steps (ok); drive C 34 GB free.
+- 06:53 **Landing AG pushed** (row C920-28, chain 920's message of about 06:46: Parts BF to BU, rounds Y56 to Y71, 75 specs; row commit 26b009e39, head 3c2729ef7, which holds main 3ff75aacb): `task/c900-land-37` and `wip/c900-land37b` at `1c6da4433` (on `wip/c900-land37`, AF's mark, and notes2), run 49995757907. Checks here: 1,266 files, all under docs/ and motion/specs/; landing-file conflict resolved (C920-27's mark kept, C920-28 requested; the six FW24 to FW29 ids appear twice, as on main, two tables); 0 em dashes added; held_public nothing new; the tree-walking and reader tests 1,109 passed, 58 skipped, and test_session12600's two files 30 passed, 1 skipped; scv 0; freeze 0. Before snapshot c900-before-land37: 29 pages, 0 failed. Taken beside the data machine's run (battery steps, drive C 34 GB free).
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
