@@ -88,7 +88,9 @@ Electric has filed nothing with the SEC since 2024 and is not read; its figures 
    before; in a slide's text, whose bullets run together, only inside the figure's own bullet); else, in a document an
    operating company files apart from its parent (Oncor's own release), that company; else the parent. The state is one the sentence names; else the named company's one state in EIA-861; else
    the parent's, when it has one; else blank. The grid is an ISO or RTO the sentence names; else the named company's
-   balancing authority in EIA-861; else the parent's, when it has one. Each says which basis it used.
+   balancing authority in EIA-861; else the parent's, when it has one. Each says which basis it used. Chain 940's
+   changes below add further bases (a state commission, a place with its postal code, the text read before the
+   sentence, a list's heading, the state's companies' one balancing authority); the basis column names each.
 7. **Which load.** `x_load_kind` says what the figure's own words call it: data centers; not data centers (other
    industrial sectors, crypto-mining, "non-data center customers", looked for first); or large load, with whether the
    sentence names data centers elsewhere. Oncor's queue, for one, is stated as two figures, data centers and other
