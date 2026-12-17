@@ -36,6 +36,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:14 UTC
+
+- **C940-212, figures left out for reasons never read in full (`runs/c940/nottaken_read.py`, table117): 51, all rightly left out; one rule written into the method; no change to the table.**
+  - Changes (9): AEP's "up 4 GW since July 2025", CenterPoint's queue "up ~7GWs" and "~6GWs", FirstEnergy's "+500 MW" and "+1,350 MW since 1Q26", PG&E's "Increased by 100 MWs during Q3", PPL's "an increase of 1 GW", AES's national "increase of approximately 60 GW", and Portland's "customer actions reduced electricity demand by ~109 MW" (a demand response).
+  - Subtracted, hypothetical, national, average, initiative (15): the merger deck's "less 1.9 GW" and "less ~6 GW coincident demand", its "Assumes 5,000 MW project" and "200 MW renewable project" (both copies); AES's "up to 90 GW by 2030" for the whole country; Portland's "~130 MW average capacity"; PJM's Reliability Resource Initiative's 26.6 GW and West Virginia's "50 GW by 2050 initiative"; FirstEnergy's "increased 137%, or 2.5 GW".
+  - Totals (27): "for a total of" a figure the sentence adds to (AES's 2.1 GW after "an additional 900 MW", WEC's "for a total of up to 3.5 GWs" after "an incremental 2.2 GWs", eight copies); FirstEnergy's 24.8 GW and 27 GW (its own totals of contracted and pipeline demand); Oncor's 226 GW and 273 GW queue totals (rows from other sentences); PG&E's deck totals of its stages (13).
+  - The method listed the total of two stages but not the "for a total of" rule (session 26005); it does now.
+
 ## 17:12 UTC
 
 - **C940-211, rows given to the parent while one of its operating companies is named within 150 characters (`runs/c940/parent_but_named.py`, table117): 14 of 539, all right; no change.** The reverse of C940-204.

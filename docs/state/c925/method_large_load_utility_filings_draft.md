@@ -56,7 +56,8 @@ Electric has filed nothing with the SEC since 2024 and is not read; its figures 
    transmission capacity, a peak or a threshold ("loads of 75 MW or greater", "demanding over 20 MW", "demand of 25
    MW or higher"), when it is a change from an earlier figure ("an increase of 1 GW", "up 4 GW since July 2025"), or
    when it is the filing's own total of two stages ("Total (pipeline + contracted) data center demand of 24.8 GW", a
-   slide's "Total Demand 27 GW"), or when it is an earlier value the filing compares with ("increased over 30% since
+   slide's "Total Demand 27 GW") or the total a sentence reaches by adding to a figure it also gives ("an additional
+   900 MW ..., for a total of 2.1 GW"), or when it is an earlier value the filing compares with ("increased over 30% since
    February 2025 (2.9 GW)", "11,130 MW vs. 6,115 MW", "up from 6+ GW").
    A figure with no word of its own that follows a taken figure in the same sentence ("with a pathway to expand to
    500 MW by 2032") is taken with it. Every figure not taken is
