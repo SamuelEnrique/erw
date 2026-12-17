@@ -1,5 +1,5 @@
 # Chain 920, q1403: In how many states (DC counted) did the federal government declare a major disaster from 1 January to 17 October 2026, against the same days of each year from 2015?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:16Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:31:20Z
 # Careful: FEMA's declarations of type major disaster (OpenFEMA), by the declaration date, 1 January to 17 October; the 50 states and DC; territories and tribal declarations counted apart. A declaration follows a governor's request and FEMA's review; it is not a measure of the damage.
 # fema_disaster_declarations: Retrieved: 20261023T205346Z (UTC) by warehouse/connectors/fema_disasters.py; the file retrieved 2026-10-23T19:55:36Z
 # fema_disaster_declarations: Source: fema:openfema_disaster_declarations_v2 Federal Emergency Management Agency (FEMA), OpenFEMA Dataset: Disaster Declarations Summaries - v2, https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2

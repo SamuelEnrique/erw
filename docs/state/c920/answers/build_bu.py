@@ -386,11 +386,18 @@ def main():
         set_("q1408", f, f"kbd_{k}", PD[k])
     set_("q1408", f, "prev_max_kbd", PD[pk]); set_("q1408", f, "prev_max_month", pk)
     set_("q1408", f, "count", sum(1 for k in ms if PD[k] > PD[pk])); set_("q1408", f, "list", " ".join(k for k in ms if PD[k] > PD[pk]))
-    for y in ("2016", "2025", "2026"):
-        set_("q1408", f, f"kbd_h1_{y}", float(sum(g[f"{y}-{m:02d}"] for m in range(1, 7)) / sum(mdays(f"{y}-{m:02d}") for m in range(1, 7))))
+    H1 = {}
+    for y in range(1996, 2027):
+        ks = [f"{y}-{m:02d}" for m in range(1, 7)]
+        if all(k in g.index for k in ks):
+            H1[str(y)] = float(sum(g[k] for k in ks) / sum(mdays(k) for k in ks))
+            set_("q1408", f, f"kbd_h1_{y}", H1[str(y)])
+    set_("q1408", f, "h1_years", len(H1)); set_("q1408", f, "h1_rank_2026", 1 + sum(1 for y in H1 if H1[y] > H1["2026"]))
+    set_("q1408", f, "h1_second", max((y for y in H1 if y != "2026"), key=lambda y: (H1[y], y)))
+    sec = f["h1_second"]; assert f["h1_rank_2026"] == 1
     A["q1408"]["sentence"] = (f"In none of the months from January to June 2026 did federal leases in the Gulf produce more oil than in their best month before, "
                               f"{MONTH[int(pk[5:]) - 1]} {pk[:4]} at {PD[pk]:,.0f} thousand barrels a day; the first half of 2026 averaged "
-                              f"{f['kbd_h1_2026']:,.0f}, against {f['kbd_h1_2025']:,.0f} in the first half of 2025 and {f['kbd_h1_2016']:,.0f} in 2016's.")
+                              f"{f['kbd_h1_2026']:,.0f}, the most of any first half from 1996 (next {sec} at {H1[sec]:,.0f}), against {f['kbd_h1_2025']:,.0f} in 2025.")
     assert f["count"] == 0
 
     T = "onrr_revenue_monthly"

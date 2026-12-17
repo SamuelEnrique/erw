@@ -1,5 +1,5 @@
 # Chain 920, q1416: In how many European Union countries did any crude oil arrive from Russia from January to September 2026, against the same months of 2021?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:17Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:31:20Z
 # Careful: The same table: crude oil whose partner is Russia, January to June; the EU countries holding all six months of their total imports. The EU's embargo on Russian seaborne crude began in December 2022; pipeline crude was exempted.
 # eurostat_crude_imports_monthly: Retrieved: 20261024T115201Z (UTC) by warehouse/connectors/eurostat_crude_imports.py; the answer retrieved 2026-10-24T09:40:02Z; Eurostat's update 2026-10-23T23:00:00+0200
 # eurostat_crude_imports_monthly: Source: eurostat:nrg_ti_oilm_crude Eurostat, Oil and petroleum products imports - monthly data (nrg_ti_oilm), crude oil (O4100_TOT), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_oilm/default/table

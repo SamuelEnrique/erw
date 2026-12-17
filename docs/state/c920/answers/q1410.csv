@@ -1,5 +1,5 @@
 # Chain 920, q1410: Of the countries that produced 100,000 barrels a day of crude oil or more from January to July 2025, in how many was production higher from January to July 2026?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:17Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:31:20Z
 # Careful: EIA's international statistics: crude oil including lease condensate (product 57), thousand barrels a day, January to June weighted by days (the table's countries end at June 2026); countries producing 100 or more in 2025. EIA estimates many countries' months.
 # eia_world_oil_monthly: Retrieved: 20261023T101051Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
 # eia_world_oil_monthly: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world

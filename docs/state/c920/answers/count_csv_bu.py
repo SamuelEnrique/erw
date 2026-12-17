@@ -23,6 +23,7 @@ By rule:
   is higher than all; ERCOT's total beside.
 - q1408: BOEM's oil by lease (kbbl), summed over leases each month, over the month's days (kbbl/d, so a long month does not win
   by its length); January to June 2026 against every month of 1996 to 2025; the count of 2026 months above all.
+  Beside it, each year's first half (January to June, the barrels over the days) from 1996, and 2026's rank among them.
 - q1409: ONRR's revenue: land class Federal, category Onshore, revenue type Royalties, commodity Oil, Gas or Natural gas liquids,
   by state (geo); the sum September 2025 to August 2026 against September 2024 to August 2025; states with royalties above zero in
   the earlier span; the count lower.
@@ -304,9 +305,14 @@ def q1408():
         put("q1408", f"kbd_{k}", pd_[k])
     put("q1408", "prev_max_kbd", prev); put("q1408", "prev_max_month", pk)
     put("q1408", "count", sum(1 for k in ms if pd_[k] > prev)); put("q1408", "list", " ".join(k for k in ms if pd_[k] > prev))
-    for y in ("2016", "2025"):
-        put("q1408", f"kbd_h1_{y}", sum(s[f"{y}-{m:02d}"] for m in range(1, 7)) / sum(days(f"{y}-{m:02d}") for m in range(1, 7)))
-    put("q1408", "kbd_h1_2026", sum(s[k] for k in ms) / sum(days(k) for k in ms))
+    h1 = {}
+    for y in range(1996, 2027):
+        ks = [f"{y}-{m:02d}" for m in range(1, 7)]
+        if all(k in s for k in ks):
+            h1[str(y)] = sum(s[k] for k in ks) / sum(days(k) for k in ks)
+            put("q1408", f"kbd_h1_{y}", h1[str(y)])
+    put("q1408", "h1_years", len(h1)); put("q1408", "h1_rank_2026", 1 + sum(1 for y in h1 if h1[y] > h1["2026"]))
+    put("q1408", "h1_second", max((y for y in h1 if y != "2026"), key=lambda y: (h1[y], y)))
 
 
 def q1409():

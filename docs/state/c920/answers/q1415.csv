@@ -1,5 +1,5 @@
 # Chain 920, q1415: In how many European Union countries did crude oil from the United States make up a tenth or more of crude oil imports from January to September 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:17Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:31:20Z
 # Careful: Eurostat's crude oil imports by partner (thousand tonnes, written in tonnes), January to June (each country's newest month runs from June to September 2026, so June is the last all give); the 27 EU countries holding all six months; a partner is where the crude came from as Eurostat records it. 2026's months are partly provisional.
 # eurostat_crude_imports_monthly: Retrieved: 20261024T115201Z (UTC) by warehouse/connectors/eurostat_crude_imports.py; the answer retrieved 2026-10-24T09:40:02Z; Eurostat's update 2026-10-23T23:00:00+0200
 # eurostat_crude_imports_monthly: Source: eurostat:nrg_ti_oilm_crude Eurostat, Oil and petroleum products imports - monthly data (nrg_ti_oilm), crude oil (O4100_TOT), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_oilm/default/table

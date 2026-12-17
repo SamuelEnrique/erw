@@ -1,5 +1,5 @@
 # Chain 920, q1405: At how many of the 8 river gauges below large hydropower dams did the river run lower, on average, from 1 January to 21 October 2026 than the median of the same days of 2015 to 2025?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:29:17Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:31:20Z
 # Careful: USGS's daily mean discharge at 8 gauges below large hydropower dams, averaged over the days held from 1 January to 21 October; each gauge's 2026 against the median of its 2015 to 2025 averages. The flow below a dam is what the dam releases, set by its operators and the water above it.
 # usgs_streamflow_daily: Retrieved: 20261023T230029Z (UTC) by warehouse/connectors/usgs_streamflow.py; the latest answer retrieved 2026-10-23T22:38:29Z
 # usgs_streamflow_daily: Source: usgs:nwis_daily_values U.S. Geological Survey, National Water Information System, daily values service, https://waterservices.usgs.gov/nwis/dv/
