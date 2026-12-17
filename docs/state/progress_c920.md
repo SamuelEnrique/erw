@@ -386,7 +386,23 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - `round_y75.md`, candidates.md Part BY and Round Y75; held_public with every table: nothing new. The next finding is Y89.
 - Lessons for Y76: a total over several ties asks for each tie; a sum over months reads as a rate unless the post says "together"; a per-head figure over every sector is read as a household's; EIA's own word beats an everyday one.
 
-## Next
+### 17 December 2026, 08:45 to 09:05 UTC: Y86 to Y88's specs, the review page, the end of the chain
+
+- `build_specs_by.py`: ne_hq_tie_days_bars, ne_hq_canada_ties_run, ercot_esr_class_per_mw_bars, ercot_esr_class_month_run, hgl_janjul_bars, hgl_gasoline_janjul_run; 86 checks, 0 differ. Both routes gained the specs' series (Hydro-Quebec's days into New England: 14 of 14 every year to 2024, 7 in 2025, 9 in 2026; gas liquids and gasoline each year): 461 figures, 0 differ. Bars grow from the axis floor, so a value below zero is never drawn as a bar: Y86's bars count days instead. q1495's full-year rows are labelled apart from its January-to-July rows (one label had named two rows).
+- C920-30 landed (chain 900's landing AH, merge 03c5aa069, 0 differences on the 29 pages).
+- Samuel's word of 17 December, 00:40 PST, passed on by chain 900: "chain 920 ends here. Finish the step in hand (Part BY's route 1 and its round), no new part and no question after q1500. Bring the review page and the progress file up to date, request the last landing row, push, and stop."
+- The review page (`docs/reviews/review-2026-12-15-yearend-findings.md`) brought up to date: items 103 to 164, findings Y27 to Y88 of rounds Y38 to Y75, five for everyone and fifty-seven for the trade, gathered word for word from candidates.md and each round file; six rulings on repeats; no stills or films for them.
+- The last landing row, C920-31, requested after C920-30.
+
+## The end of the chain
+
+Chain 920 ended on 17 December 2026 by Samuel's word, after Part BY (q1481 to q1500) and round Y75. Left undone, for whoever takes it up:
+- Stills and films of findings Y27 to Y88 and of `outage_average_map`: every spec is in `motion/specs/posts/c920/`, checked; each renders one at a time under the build lock, only while no landing worktree is open, 6 GB of drive C is free and the data lock is not held.
+- The first-five-second readers and film checks of those films.
+
+The list below was this chain's Next when it ended; nothing in it will be done by chain 920.
+
+### Next, as it stood
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
 - Specs for Y47 to Y49 (`build_specs_bf.py`: psh_status_bars, psh_state_map, battdur_pairs, battdur_map, nygas_share_bars, nygas_map), checked against the tables; renders only at render_gate exit 0.
