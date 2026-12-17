@@ -341,7 +341,7 @@ were rightly left out. 4 hold figures of one PG&E deck that the slide reader doe
 mended (PG&E's 10 GW of interest before application).
 
 Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken, and 56 more to 23:26 UTC), given one verdict on the table
-of mends 85 to 133 (whose rows mends 134 and 135 leave as they are): all 751 of the generic reader's rows. A verdict counts only for a row whose fields have not changed
+written (mends 85 to 138), each read's verdict checked against that table's fields: all 751 of the generic reader's rows. A verdict counts only for a row whose fields have not changed
 since it was given; since a blind second read of the rows one draw alone had taken (eye reads 100 and 102, which agreed on 117 of 121; the
 4 others were each a kind the readers are told of), every row has at least two (the 751st, a row since mend 131, has eye read 110's and the one of
 eye read 108, which took the rows no draw had). 576 are right, 128 are of the kinds
@@ -358,7 +358,7 @@ from probes that set the verdicts of copies of one figure side by side, and each
 of the list that name its figure).
 The dropped sentences the draws took (607, in 7,876 reads) are settled the same way, one verdict each: 568 rightly
 give no row, 12 are kinds the list holds, 17 give the figure a read found missed since its mend, and 10 give a row now
-(`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`, C940-321). A figure left out of a sentence that gives another row is a third population: all 166 on table137, read by eye in three draws, are 159 rightly left out and 7 of kinds the list holds (the merger slide's values in NextEra's copy, CenterPoint's chart of cumulative energization, ConEd's list of customers' growth) (`runs/c940/sample_partial.py`, C940-337 to C940-339).
+(`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`, C940-321). A figure left out of a sentence that gives another row is a third population: all 166 on table137 (the same 166 on the table written, C940-395), read by eye in three draws, are 159 rightly left out and 7 of kinds the list holds (the merger slide's values in NextEra's copy, CenterPoint's chart of cumulative energization, ConEd's list of customers' growth) (`runs/c940/sample_partial.py`, C940-337 to C940-339).
 
 ## What it is not
 
@@ -366,7 +366,7 @@ give no row, 12 are kinds the list holds, 17 give the figure a read found missed
   ruling of 14 October 2026). A parent's pipeline and its signed load are two rows; the same pipeline stated in four
   quarters is four rows, and the same sentence in a 10-Q and in the release beside it is two; so is a figure that a
 release and its slides, two exhibits of one Form 8-K, both give (28 figures in 16 filings, 56 rows, on the tables of
-mends 85 to 123, 85 to 132 and 85 to 133: `runs/c940/exhibit_pairs.py`). Within one document, a
+mends 85 to 123, 85 to 132, 85 to 133 and 85 to 138: `runs/c940/exhibit_pairs.py`). Within one document, a
   figure repeated with the same MW, stage, state and service date is one row, unless both take their kind from
   table row labels that differ ("Oil + Gas 101 4 GW", "Other 27 4 GW"). A copy that names no state is a
   repeat of the same figure in the same document given one state, where their service dates are the same or one copy gives none. A copy with no stage words is a repeat of the same figure in the same
