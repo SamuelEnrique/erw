@@ -1,0 +1,35 @@
+N1 brighthorizon 2026-11-04 2.7 GW | not load: resources
+   ... The project is contracted to be served through 2.7 GW of resources, which includes reserve margins for project load.
+N2 coned 2026-05-07 20 MW | not load: charging
+   ... ce territory ◦ As new buildings come online within CECONY's service territory, we are seeing a 20% to 25% increase in their electric demand requests ◦ In 2025, 20 MW of fast-charging capacity were installed in CECONY's territory, representing a growth of 18% from 2024 installations ◦ 
+N3 coned 2026-08-06 20 MW | not load: charging
+   ... ce territory ◦ As new buildings come online within CECONY's service territory, we are seeing a 20% to 25% increase in their electric demand requests ◦ In 2025, 20 MW of fast-charging capacity were installed in CECONY's territory, representing a growth of 18% from 2024 installations ◦ 
+N4 coned 2026-11-05 20 MW | not load: charging
+   ... ce territory ◦ As new buildings come online within CECONY's service territory, we are seeing a 20% to 25% increase in their electric demand requests ◦ In 2025, 20 MW of fast-charging capacity were installed in CECONY's territory, representing a growth of 18% from 2024 installations ◦ 
+N5 dte 2025-05-01 1 GW | not load: existing capacity
+   ...  significant data center load of ~2,100 MW - Ongoing discussions with multiple additional data center opportunities - Data center load ramp supported by up to ~1 GW of existing capacity and will also require new investment in the near-term; longer term investment opportunity will be 
+N6 dte 2025-05-16 1 GW | not load: existing capacity
+   ...  significant data center load of ~2,100 MW - Ongoing discussions with multiple additional data center opportunities - Data center load ramp supported by up to ~1 GW of existing capacity and will also require new investment in the near-term; longer term investment opportunity will be 
+N7 nextera 2026-05-18 115+ GW | not load: generation
+   ... Together, we expect to lead across all forms of energy Combined, we see the need and opportunity to develop 115+ GW of new generation over the next decade 77 - 108 16 11 4 10 + ~115 - 150+ NextEra Energy Resources 2026 - 2032 FPL 2026 
+N8 nisource 2025-10-29 1,200 MW | not load: an option to reduce a contract's capacity
+   ... tain notice periods and also has a one-time option (exercisable no later than March 31, 2029) to halve the committed capacity under the Data Center Contract to 1,200 MW commencing January 31, 2032.
+N9 northwestern 2026-02-12 131MW | not load: natural gas
+   ... rests1 o Providing resource adequacy in Montana, increasing plant ownership from 15% to 55%, and supporting potential large-load integration • Submitted $300M (131MW) South Dakota natural gas project to SPP's expedited resource adequacy study • Acquired Energy West and Cut Bank Gas na
+N10 pinnacle 2026-11-03 9.2GW | not load: Peak
+   ... 20 Our committed load has increased to 5.8 GW and is heavily de- risked 9.2GW 2026 System Peak 9.2GW 2026 System Peak Manufacturing Data Centers Residential Other >90% in different phases of constr
+N11 pinnacle 2026-11-06 9.2GW | not load: Peak
+   ... 14 Our committed load has increased to 5.8 GW and is heavily de- risked 9.2GW 2026 System Peak 9.2GW 2026 System Peak Manufacturing Data Centers Residential Other >90% in different phases of constr
+N12 sempra 2024-08-06 152 GW | not load: peak
+   ... eam system expansion supports growing 15 GW 25 GW interconnection and premise count High Other Additional Growth Opportunities 5 Confidence 3 • ERCOT forecasts 152 GW of peak load by 2030 (63%) ▪ Includes Hyperscalers and Large C&I Permian Growth I-35 Corridor Growth ▪ Includes 24 GW d
+N13 txnm 2024-02-29 140 MW | not load: solar
+   ... On January 11, 2024, the NMPRC approved PNM's an application to service the data center for an additional 140 MW of solar PPA combined with 50 MW of battery storage expected to be operational in 2025.
+N14 txnm 2025-02-28 100 MW | not load: solar
+   ... The application included a request for approval of a 100 MW solar PPA and three ESAs of 100 MW, 100 MW, and 50 MW.
+N15 xcel 2026-02-25 1,900 MW | not load: renewable
+   ... Requests for approval of the Electric Service Agreement and 1,900 MW of proposed renewable generation to support the data center is expected to be filed with the MPUC by April 2026.
+N16 xcel 2026-02-25 1,900 MW | not load: renewable
+   ... Requests for approval of the Electric Service Agreement and 1,900 MW of proposed renewable generation to support the data center is expected to be filed with the MPUC by April 2026.
+N17 xcel 2026-02-25 1,900 MW | not load: renewable
+   ... Requests for approval of the Electric Service Agreement and 1,900 MW of proposed renewable generation to support the data center is expected to be filed with the MPUC by April 2026.
+drops with load and a stage before, a not-load word after, and no row of the document: 17
