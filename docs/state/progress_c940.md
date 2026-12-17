@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 20:24 UTC: C940-306: no earlier value is a generic row; state and grid agree on every figure. If this window stops here: table133 is written; landing row C940-69 requested; Part A goes on with probes and fresh eye reads (next seed 94105) on table133.
 - 20:23 UTC: C940-305: eye read 104 (51/5/4, every verdict as settled); chain 900's Exelon and NorthWestern rows hold no earlier value compared with (two Exelon restatements stand). If this window stops here: table133 is written; landing row C940-69 requested; Part A goes on with probes and fresh eye reads (next seed 94105) on table133.
 - 20:22 UTC: C940-304: eye read 103 (chain 900's cell-checked rows: 59 of 60 right); mend 133 (chain 900's FirstEnergy reader's 3 earlier values left out, rule 2); table133 written at 20:19 UTC, 988 rows; 341 tests; landing row C940-69 requested. If this window stops here: table133 is written; landing row C940-69 requested; Part A goes on with probes and fresh eye reads (next seed 94104) on table133.
 - 20:15 UTC: C940-303: eye reads 101 (50/6/4) and 102 (the 19 rows still read once: all agree); C940-301's 'every row read twice' was wrong by a count on spaces, fixed; now true: 750 rows, 591 right, 112 Known limits, 47 not sure. If this window stops here: table132 is written; landing row C940-68 requested; Part A goes on with probes and fresh eye reads (next seed 94103) on table132.

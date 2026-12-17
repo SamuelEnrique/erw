@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 20:24 UTC
+
+- **C940-306, two probes on table133: no mend.**
+  - An earlier value taken as a row by the generic reader (`runs/c940/compare_scan.py`, `runs/c940/probe_ns/compare_scan.out`): of its 751 rows, the figure stands after a word of comparison ("vs.", "compared to", "up from", "from", "since ... (") or before "to" and a figure in 1 only: Ameren Missouri's IRP, "5 to 6 GW by 2035, and 6 to 9 GW by 2045", a range, whose three rows each take the upper figure with its own year (3.9, 6 and 9 GW). No earlier value is a row.
+  - State against grid, each pair of the 969 figures (`runs/c940/probe_ns/state_grid.out`): every pair is a grid the state's companies belong to. The one that looks odd, Kentucky in PJM, is Kentucky Power's 1,000 MW (AEP, 28 October 2026), a PJM company. MDU's rows in North and South Dakota name a grid only where the sentence names one (MISO, 17): MDU has three balancing authorities in EIA-861 (MISO, SWPP, WACM), so the other 33 name none.
+
 ## 20:23 UTC
 
 - **C940-305, eye read 104 (table133, seed 94104; `runs/c940/eye104/`) and chain 900's other readers' figures of an earlier date: no mend.**
