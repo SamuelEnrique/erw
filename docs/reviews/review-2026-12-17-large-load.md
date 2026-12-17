@@ -8,7 +8,7 @@
    - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
 4. **Could not be read:**
    - El Paso Electric files nothing with the SEC from 2024.
-   - Five commissions: Ohio (its robots file names ClaudeBot), Illinois (all agents), Kentucky (Python clients), Florida (no robots file, script pages) and Michigan (refuses this client).
+   - Eight commissions: Ohio, West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot), Illinois (all agents), Kentucky (Python clients), Florida (no robots file, script pages) and Michigan (refuses this client).
    - New Jersey's document search refused its one form post.
    - Figures inside charts and images.
 5. **Waits for you** (each default holds after 24 hours):
@@ -17,6 +17,15 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 10:25 UTC
+
+- **C940-13, Part E, the next states** (by MW after Georgia: Missouri, West Virginia, Arizona, Wisconsin, Maryland). Robots files and terms were read first.
+  - Not read: West Virginia, Wisconsin's filings host and Maryland's case-file host name ClaudeBot and anthropic-ai.
+  - Missouri: its robots file allows, and its terms are a privacy policy with no reuse rule. From the Ameren Missouri and Evergy testimonies the ERW already holds, 8 figures were read by eye, beside the 8 it held.
+  - Three Missouri figures are the same as the SEC table's: Ameren Missouri's 2,300, 2,800 and 3,400 MW under agreement.
+  - Arizona: the two documents held give no load figure. Its docket search is a script application.
+  - 77 commission figures now: TX 33, GA 16, MO 16, PA 6, NY 5, CA 1. Beside the SEC table, 3 are the same figure, 22 another figure, and 52 have no SEC figure of that stage.
 
 ## 10:20 UTC
 
