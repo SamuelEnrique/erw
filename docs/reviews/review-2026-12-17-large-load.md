@@ -36,6 +36,12 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 14:02 UTC
 
+- **C940-118, eye read 38 (a draw of all of table74, seed 94038): no mend** (`runs/c940/eye38/`):
+  - Kept rows: 59 of 60 right. K42, NextEra's 15 GW of large load hubs read as Virginia, is a Known limits kind (a state named elsewhere on the slide).
+  - Dropped sentences: 60 of 60 right.
+
+## 14:02 UTC
+
 - **C940-117, eye read 37 (a draw of all of table74, seed 94037) and mend 75 not kept** (`runs/c940/eye37/`, `runs/c940/mend_reader75.py`, `runs/c940/diff_74_75.read.out`):
   - Kept rows: 57 of 60 right.
     - K17 not right: FirstEnergy's 17,500 MW of large load studies reads data centers from the next bullet.
