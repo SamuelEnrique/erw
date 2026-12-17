@@ -18,6 +18,7 @@ build is `runs/c940/table74/` (written) (not in git; `runs/c940/table74.build.ou
 
 ## State, newest first
 
+- 14:00 UTC (session 26023): eye read 36 on table74 (58 and 60 of 60, no mend); review C940-116. Next: eye read 37.
 - 14:00 UTC (session 26023): eye read 35 on table74 (58 and 60 of 60, no mend); review C940-115. Next: eye read 36.
 - 13:59 UTC (session 26023): eye read 34 on table74 (60 and 60 of 60, no mend); review C940-114. Next: eye read 35.
 - 13:58 UTC (session 26023): the in-service and in-study rows read by group (`runs/c940/service_study_73.out`); mend 74

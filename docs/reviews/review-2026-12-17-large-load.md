@@ -36,6 +36,14 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 14:00 UTC
 
+- **C940-116, eye read 36 (a draw of all of table74, seed 94036): no mend** (`runs/c940/eye36/`):
+  - Kept rows: 58 of 60 right.
+    - K8 not right, a Known limits kind: Oncor's slide of 2 April 2024 runs together, and "Facilities in queue range in size from 300 MW to 2.6 GW" takes "pipeline" and "in 2023" from other columns. The 2.6 GW is one facility's size.
+    - K22 not sure: CenterPoint's 10 GW, as in eye read 33.
+  - Dropped sentences: 60 of 60 right.
+
+## 14:00 UTC
+
 - **C940-115, eye read 35 (a draw of all of table74, seed 94035): no mend** (`runs/c940/eye35/`):
   - Kept rows: 58 of 60 right; both others are Known limits kinds.
     - K47 not right: Oncor's 26 GW by 2040.

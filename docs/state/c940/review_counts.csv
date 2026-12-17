@@ -85,6 +85,8 @@ eye34: kept rows right,60 of 60,"runs/c940/eye34/kept_60.csv, verdict == right, 
 eye34: dropped sentences right,60 of 60,"runs/c940/eye34/dropped_60.csv, verdict == right, of those judged"
 eye35: kept rows right,58 of 60,"runs/c940/eye35/kept_60.csv, verdict == right, of those judged"
 eye35: dropped sentences right,60 of 60,"runs/c940/eye35/dropped_60.csv, verdict == right, of those judged"
+eye36: kept rows right,58 of 60,"runs/c940/eye36/kept_60.csv, verdict == right, of those judged"
+eye36: dropped sentences right,60 of 60,"runs/c940/eye36/dropped_60.csv, verdict == right, of those judged"
 eye4: kept rows right,27 of 60,"runs/c940/eye4/kept_60.csv, verdict == right, of those judged"
 eye4: dropped sentences right,60 of 60,"runs/c940/eye4/dropped_60.csv, verdict == right, of those judged"
 eye5: kept rows right,46 of 60,"runs/c940/eye5/kept_60.csv, verdict == right, of those judged"
