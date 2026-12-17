@@ -37,10 +37,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 20:40 UTC
+
+- **C940-313, PG&E's 18 deck rows no eye read had drawn (eye read 109, `runs/c940/eye109/`): 18 of 18 right; with C940-312, every figure row of table133 has now been read by eye at least once.**
+  - C940-312 first said every row had been read; counting by event id, eye reads 17 and 103 had drawn 24 of the 42 rows of chain 900's PG&E slide reader, not all. The 18 others, each against its slide: every figure is the cell of its column (the month the slide names) and line (Intake, later Application, & Preliminary Engineering asked, Final Engineering in study, Construction under agreement), from the decks of 13 February 2025 to 22 October 2026.
+  - One cell stands apart in the text: the deck of 13 February 2025 gives "Final Engineering" with no figure beside it, and the 1,400 MW later in the slide; 4,050 + 1,400 + 50 is the slide's "Total 5,500", so the row's 1,400 MW in study is that cell.
+  - Rows a later deck repeats under an earlier month (8,450 MW asked at June 2025, in the decks of 31 July and 23 October 2025) are two rows with the same period; they are not the earlier values mend 133 leaves out of FirstEnergy's decks, which carry no period of their own.
+
 ## 20:39 UTC
 
-- **C940-312, the rows of table133 no eye read had drawn, read (eye read 108, `runs/c940/eye108/`; `eye_c900.py --never-drawn`): 6 rows, 4 right, 2 not sure (Q4); every row of the table has now been read by eye at least once.**
-  - The draws take only the generic reader's rows; 238 rows of table133 have no settled verdict: 19 "none named" rows and the rows of chain 900's readers and NorthWestern's release sentences. Eye reads 18 and 19 (on table60) read FirstEnergy's 131 deck rows and 27 of Exelon's 29 and 13 of NorthWestern's 16 by their words (matched by company, date and figure, since those reads name no event id); PG&E's 42 were cell-checked (eye reads 17 and 103). The six left, read now against the kept raw text:
+- **C940-312, the rows of table133 no eye read had drawn, read (eye read 108, `runs/c940/eye108/`; `eye_c900.py --never-drawn`): 6 rows, 4 right, 2 not sure (Q4).** (Corrected in C940-313: PG&E's rows were not all read; 18 were then.)
+  - The draws take only the generic reader's rows; 238 rows of table133 have no settled verdict: 19 "none named" rows and the rows of chain 900's readers and NorthWestern's release sentences. Eye reads 18 and 19 (on table60) read FirstEnergy's 131 deck rows and 27 of Exelon's 29 and 13 of NorthWestern's 16 by their words (matched by company, date and figure, since those reads name no event id); of PG&E's 42, eye reads 17 and 103 drew 24 (the other 18 are read in C940-313). The six left of the others, read now against the kept raw text:
     - Exelon, 30 October 2024: "11+ GW of identified potential data center growth within Exelon's service territory", asked, right.
     - Exelon, 30 July 2026: "Future Pipeline ~25 GW" (ComEd ~17 GW and MidAtlantic ~8 GW beside it on the slide), asked, right.
     - NorthWestern, 31 July 2025: "growth of up to 400 megawatts or more by 2030" for data centers "being developed in Montana", asked, MT, right.
