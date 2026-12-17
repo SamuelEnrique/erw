@@ -33,6 +33,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 13:02 UTC
+
+- **C940-88, eye read 20: the table as written now** (seed 94020; 60 of the generic reader's 758 rows on table60, rows drawn before included; `runs/c940/eye20/kept_60.csv`; no change):
+  - 58 of 60 right. This is the share for the method note and AF-C940-5: the reading of the table as written, after mends 15 to 60.
+  - Not right: K18, Oncor's 14 GW of Conditional Load (5 November 2026) takes "Eligible" from the figure before it. Its status, asked, is right. Known limits (Batch Zero classes, slides that run together).
+  - Not sure: K32, AES's 310 MW retail supply agreement to support data centers in Ohio (whose load is not said; as eye read 10).
+  - Earlier fresh draws, each on the table of its time: reads 1 to 5 gave 39, 36, 36, 27 and 46 of 60; reads 6 to 15 gave 50, 49, 50, 46, 55, 54, 54, 56, 54 and 53 (`runs/c940/review_counts.out`).
+
 ## 13:00 UTC
 
 - **C940-87, the after-freeze rows read against table60** (`docs/state/after_freeze.md`, AF-C940-1 to 5):

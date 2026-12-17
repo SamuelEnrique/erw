@@ -18,6 +18,10 @@ build is `runs/c940/table60/` (written) (not in git; `runs/c940/table60.build.ou
 
 ## State, newest first
 
+- 13:02 UTC (session 26023): eye read 20, a fresh draw of the table as written (58 of 60 right); the method note and
+  AF-C940-5 carry it; review C940-88. Earlier this hour: Part E's ND and SD (C940-86), AF-C940-2 on table60 (C940-87).
+  Next: Known limits gain nothing new (K18 is of a kind listed); a check that the review's codes run in order with no
+  code twice, then the landing row for these docs.
 - 12:59 UTC (session 26023): Part E, North Dakota (read: MDU's rate case PU-26-241 testimony, no figure) and South Dakota
   (terms a script shell: not read); 86 of 90 requests; review C940-86. Part E's list is done. Next: a length pass on
   the review page's opening and its newest sections (short bullets), then the after-freeze rows read against table60.

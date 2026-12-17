@@ -221,6 +221,11 @@ NorthWestern's, were read by eye: 35 right. Two narrow changes: a forecast colum
 no service year, and Exelon's phase 1 ("initial design is complete and deposits are collected", the decks' footnote)
 is in study. With these, every row of the table has been read once, by eye or against its cell.
 
+Last, a fresh random draw of 60 of the generic reader's 758 rows from the table as written (17 December 2026,
+12:54 UTC), rows drawn before included: 58 had every field right. One gives an ERCOT Batch Zero figure the class of
+the figure before it (its stage, asked, is right); one is not sure (a retail supply agreement whose load is not
+said).
+
 ## What it is not
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's
