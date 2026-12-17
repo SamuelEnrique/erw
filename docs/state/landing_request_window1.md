@@ -1789,3 +1789,11 @@ table128, 990 rows (9 more: CMS's 105 and 1,300 MW, AEP's 20 and 180 GW, Oncor's
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-64 | `wip/c940-large-load` at 62025efc6 or later | The same as C940-63 (which this row replaces), now on table128, with reviews C940-257 to C940-276 (eye reads 78 to 87; probes; mends 125 to 128, key words of the extract and two reader mends, and the extract rebuilt from the kept text) and the method note's sentences since | chain 925's and 940's 332 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 129, under `lock.py run` at 19:19 UTC: table129,
+990 rows (8 changed: Sempra's 26 GW of 2 April 2024 now not stated, and stage words of 7 rows), 750 found again, PASS;
+sha256 in `runs/c940/table129.sha256`. Same file, nothing else written; the main checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-65 | `wip/c940-large-load` at a2e93ecd6 or later | The same as C940-64 (which this row replaces), now on table129, with reviews C940-257 to C940-277 (eye reads 78 to 88; probes; mends 125 to 129) and the method note's sentences since | chain 925's and 940's 334 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | requested |
