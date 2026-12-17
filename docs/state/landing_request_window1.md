@@ -1615,3 +1615,10 @@ UTC: table57, 1,005 rows, 766 found again, PASS; sha256 in `runs/c940/table57.sh
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-40 | `wip/c940-large-load` at 7033226ed or later | The same docs as C940-39 (which this row replaces), now on table57 | chain 925's and 940's 195 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 58, under `lock.py run` from 12:46:38 to 12:46:43
+UTC: table58, 997 rows, 758 found again, PASS; sha256 in `runs/c940/table58.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-41 | `wip/c940-large-load` at 49f0a4d27 or later | The same docs as C940-40 (which this row replaces), now on table58 | chain 925's and 940's 197 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
