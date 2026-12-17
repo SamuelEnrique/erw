@@ -35,7 +35,9 @@ GROUPS = [
     ("known limits", "listed: Oncor's request chart of 3 March 2025, labels set apart from values", "a9e50cfe2d073608 410807efaf450ba5"),
     ("known limits", "listed: slides whose text runs together (Oncor's slides of 2 April and 6 August 2024; the 5 GW of 5 November 2026 takes the next label's 'Potential')",
      "8775dcfd2d9fa2cd 673e79cb737ae032 6a3c912b0c7e0ff0"),
-    ("known limits", "listed: a range's upper figure takes a neighbouring bullet's stage words (DTE's 3-4 GW)", "1177fa7f3ab54ae6 adfe9fd87a8aec2c"),
+    ("right", "C940-316: the 4 GW of DTE's '3-4 GW' reads its own 'opportunities' (decks of 5 December 2025 and 17 February 2026), as the "
+     "deck of 7 November 2025 settled right does; the listed limit is of the rows whose 4 GW reads 'discussions' from the bullet before (until C940-316 "
+     "settled here as that limit)", "1177fa7f3ab54ae6 adfe9fd87a8aec2c"),
     ("known limits", "listed: a figure's kind can come from the next bullet (FirstEnergy's +17,500MW)", "532cb8f5a27a2b8d"),
     ("known limits", "listed: between two figures, the words up to the last comma go to the earlier one (FirstEnergy's ~4 GW, C940-280)", "4e70c6c6650f942b"),
     ("known limits", "listed: a sentence whose company is named only before it (PPL's 2,000 MW of 28 February 2025)", "e0362dff6c1d474a"),
@@ -54,6 +56,11 @@ GROUPS = [
      "DTE's 3-4 GW, WEC Energy Group's Port Washington copy with no state, CenterPoint's deck naming no state", "8146ac1a28064dbd 3a059894b872af7c 82e1b66d4856273b c70ab2788f2a3d78"),
     ("known limits", "listed (C940-229, C940-315): CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no state; "
      "the same sentence's 3.5 GW and the same chart's 60 GW were already settled so, and eye reads before C940-315 called these right", "7f6cdd77aa129f87 238fcf0eb13eb412 d95f081d3a5aaf02"),
+    ("known limits", "listed (C940-316): ERCOT's Batch Zero classes are read by the words nearest each figure, and Oncor's 'base load' figures read "
+     "asked; the other copy of each figure (27 GW of 6 August 2026, 24 GW of 5 November 2026) and the slide's 14 GW were already settled so",
+     "7a400d07db283ebf 0135840eb8d18ca2 9b8e89a6173dc62f"),
+    ("known limits", "listed (C940-316): a data-center company named without 'data center' (WEC's footnote 'Microsoft/SE WI 3,200 MW' of 6 November 2026, "
+     "the same footnote whose copy of 4 December 2026 was settled so)", "86c49e22f6ed0613"),
     ("known limits", "listed: a sub-bullet whose lead-in the extract did not keep has no stage (AES's 10-Q of 1 August 2024, its 1.2 GW, not stated); "
      "eye reads 56 and 61 called it right (C940-315)", "750d846f538f4b1b"),
 ]

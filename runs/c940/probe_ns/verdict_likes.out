@@ -1,0 +1,170 @@
+== same figure, stage, state and measure words in other filings
+   ('dte', '4000', 'asked', 'MI')
+       2025-10-30 4000 asked MI right | 2 eye read(s) agree
+       2025-11-07 4000 asked MI right | 2 eye read(s) agree
+       2025-12-05 4000 asked MI known limits | settled by hand: listed: a range's upper figure takes a neighbouring bullet's stage words 
+       2026-02-17 4000 asked MI known limits | settled by hand: listed: a range's upper figure takes a neighbouring bullet's stage words 
+       2026-03-23 4000 asked MI known limits | 2 eye read(s) agree
+       2026-04-30 4000 asked MI known limits | 3 eye read(s) agree
+       2026-05-15 4000 asked MI known limits | 2 eye read(s) agree
+       2026-09-28 4000 asked MI known limits | settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit
+       2026-11-05 4000 asked MI known limits | 4 eye read(s) agree
+   ('sempra', '3000', 'asked', 'TX')
+       2025-03-03 3000 asked TX known limits | settled by hand: listed: Oncor's request chart of 3 March 2025, labels set apart from valu
+       2026-02-26 3000 asked TX right | 5 eye read(s) agree
+   ('sempra', '24000', 'asked', 'TX')
+       2026-11-05 24000 asked TX known limits | settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each fig
+       2026-11-05 24000 asked TX right | 4 eye read(s) agree
+   ('wec', '3200', 'not stated', 'WI')
+       2026-11-06 3200 not stated WI right | 4 eye read(s) agree
+       2026-12-04 3200 not stated WI known limits | settled by hand: listed: a data-center company named without 'data center' (WEC's footnote
+  groups that differ: 4
+== same sentence
+   ('alliant',)
+       2025-11-07 3000 under agreement - right | 4 eye read(s) agree
+       2025-11-07 900 under agreement - known limits | settled by hand: listed: a place named only by its city gives no state (CenterPoint's deck
+   ('centerpoint',)
+       2026-07-28 10000 asked TX right | 10 eye read(s) agree
+       2026-07-28 4000 asked TX known limits | 2 eye read(s) agree
+       2026-07-28 13000 asked TX known limits | settled by hand: listed: a chart of cumulative energization by year (CenterPoint's ~13 GW 
+       2026-07-28 3000 asked TX known limits | 2 eye read(s) agree
+   ('cms',)
+       2025-10-30 100 under agreement MI known limits | settled by hand: listed: two items of one chart with the same value (CMS's two '100 MW sig
+       2025-10-30 2000 asked MI known limits | settled by hand: listed: a chart's values with no label in the text are read by the words 
+       2025-10-30 450 in service MI known limits | settled by hand: listed: a chart's values with no label in the text are read by the words 
+       2025-10-30 9000 asked MI right | 4 eye read(s) agree
+       2025-10-30 5000 asked MI known limits | 4 eye read(s) agree
+       2025-10-30 900 asked MI known limits | settled by hand: listed: a chart's values with no label in the text are read by the words 
+   ('cms',)
+       2026-04-28 110 under agreement MI right | 2 eye read(s) agree
+       2026-04-28 100 under agreement MI known limits | 3 eye read(s) agree
+       2026-04-28 450 in service MI known limits | settled by hand: listed: a chart's values with no label in the text are read by the words 
+       2026-04-28 660 not stated MI known limits | settled by hand: listed: a chart's values with no label in the text are read by the words 
+   ('cms',)
+       2026-04-28 2000 asked MI known limits | settled by hand: listed: a chart's values with no label in the text are read by the words 
+       2026-04-28 5000 asked MI known limits | settled by hand: listed: a chart's values with no label in the text are read by the words 
+       2026-04-28 9000 asked MI right | 5 eye read(s) agree
+   ('cms',)
+       2026-07-28 9000 asked MI right | 4 eye read(s) agree
+       2026-07-28 2000 asked MI known limits | 5 eye read(s) agree
+       2026-07-28 5000 asked MI known limits | settled by hand: listed: a chart's values with no label in the text are read by the words 
+   ('cms',)
+       2026-10-27 450 in service MI known limits | settled by hand: listed: a chart's values with no label in the text are read by the words 
+       2026-10-27 100 under agreement MI known limits | settled by hand: listed: a chart's values with no label in the text are read by the words 
+       2026-10-27 195 under agreement MI right | 3 eye read(s) agree
+   ('dominion',)
+       2026-05-18 21000 asked - right | settled by hand: the merger slide's 132 GW and 21 GW read another body's, asked, since men
+       2026-05-18 51000 asked - known limits | settled by hand: listed: a slide naming no state gives no state (the merger deck's FPL 8 G
+       2026-05-18 132000 asked - right | settled by hand: the merger slide's 132 GW and 21 GW read another body's, asked, since men
+   ('dte',)
+       2025-12-05 4000 asked MI known limits | settled by hand: listed: a range's upper figure takes a neighbouring bullet's stage words 
+       2025-12-05 3000 asked MI right | 3 eye read(s) agree
+       2025-12-05 6000 asked MI right | 2 eye read(s) agree
+   ('dte',)
+       2026-03-23 4000 asked MI known limits | 2 eye read(s) agree
+       2026-03-23 2000 asked MI right | 5 eye read(s) agree
+   ('dte',)
+       2026-04-30 4000 asked MI known limits | 3 eye read(s) agree
+       2026-04-30 2000 asked MI right | 3 eye read(s) agree
+       2026-05-15 4000 asked MI known limits | 2 eye read(s) agree
+       2026-05-15 2000 asked MI right | 9 eye read(s) agree
+   ('dte',)
+       2026-09-28 2000 asked MI right | 6 eye read(s) agree
+       2026-09-28 4000 asked MI known limits | settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit
+   ('dte',)
+       2026-11-05 4000 asked MI known limits | 4 eye read(s) agree
+       2026-11-06 2000 asked MI right | 5 eye read(s) agree
+   ('firstenergy',)
+       2024-11-08 1100 under agreement OH right | 6 eye read(s) agree
+       2024-11-08 4000 not stated OH right | 6 eye read(s) agree
+       2024-11-08 160 in service OH right | 3 eye read(s) agree
+       2024-11-08 30000 in study OH known limits | 2 eye read(s) agree
+   ('firstenergy',)
+       2024-11-08 17500 in study - known limits | settled by hand: listed: a figure's kind can come from the next bullet (FirstEnergy's +17,
+       2024-11-08 1200 under agreement - right | 2 eye read(s) agree
+       2024-11-08 70 in service - right | 7 eye read(s) agree
+       2024-11-08 3000 not stated - right | 6 eye read(s) agree
+   ('firstenergy',)
+       2026-10-27 6000 asked WV right | 1 eye read(s) agree
+       2026-10-27 4000 asked - known limits | settled by hand: listed: between two figures, the words up to the last comma go to the ear
+       2026-10-27 8000 under agreement - right | 2 eye read(s) agree
+       2026-10-27 19000 asked - known limits | 2 eye read(s) agree
+   ('northwestern',)
+       2025-11-10 250 under agreement MT not sure | settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (e
+       2025-11-10 500 asked MT right | 2 eye read(s) agree
+       2025-11-10 150 asked MT right | 4 eye read(s) agree
+       2025-11-10 75 asked MT right | 7 eye read(s) agree
+       2025-11-10 50 under agreement MT not sure | settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (e
+       2025-11-10 175 asked MT right | 7 eye read(s) agree
+   ('northwestern',)
+       2025-12-09 75 asked MT right | 4 eye read(s) agree
+       2025-12-09 250 under agreement MT not sure | settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (e
+       2025-12-09 500 asked MT right | 3 eye read(s) agree
+       2025-12-09 175 asked MT right | 4 eye read(s) agree
+       2025-12-09 50 under agreement MT not sure | settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (e
+       2025-12-09 150 asked MT right | 2 eye read(s) agree
+   ('northwestern',)
+       2026-02-12 500 asked MT right | 5 eye read(s) agree
+       2026-02-12 75 under agreement MT not sure | settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (e
+       2026-02-12 150 under agreement MT not sure | settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (e
+       2026-02-12 175 asked MT right | 5 eye read(s) agree
+       2026-02-12 50 under agreement MT not sure | settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (e
+       2026-02-12 200 under agreement MT not sure | settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (e
+   ('sempra',)
+       2024-04-02 26000 not stated TX right | 3 eye read(s) agree
+       2024-04-02 2600 asked TX known limits | settled by hand: listed: slides whose text runs together (Oncor's slides of 2 April and 6 
+   ('sempra',)
+       2025-03-03 3000 asked TX known limits | settled by hand: listed: Oncor's request chart of 3 March 2025, labels set apart from valu
+       2025-03-03 4000 asked TX known limits | 4 eye read(s) agree
+       2025-03-03 14 asked TX right | 4 eye read(s) agree
+       2025-03-03 8000 asked TX known limits | settled by hand: listed: Oncor's request chart of 3 March 2025, labels set apart from valu
+   ('sempra',)
+       2026-08-06 27000 asked TX known limits | settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each fig
+       2026-08-06 44000 asked TX right | 8 eye read(s) agree
+       2026-08-06 17000 in study TX right | 4 eye read(s) agree
+   ('sempra',)
+       2026-08-06 44000 asked TX right | 7 eye read(s) agree
+       2026-08-06 17000 in study TX right | 3 eye read(s) agree
+       2026-08-06 298000 asked TX right | 3 eye read(s) agree
+       2026-08-06 27000 asked TX known limits | settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each fig
+   ('sempra',)
+       2026-11-05 24000 asked TX known limits | settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each fig
+       2026-11-05 21000 in study TX right | 4 eye read(s) agree
+       2026-11-05 10000 in service TX right | 6 eye read(s) agree
+   ('sempra',)
+       2026-11-05 6000 asked TX right | 2 eye read(s) agree
+       2026-11-05 5000 asked TX known limits | settled by hand: listed: slides whose text runs together (Oncor's slides of 2 April and 6 
+       2026-11-05 4000 asked TX right | 2 eye read(s) agree
+   ('sempra',)
+       2026-11-05 21000 in study TX right | 2 eye read(s) agree
+       2026-11-05 10000 in service TX right | 5 eye read(s) agree
+       2026-11-05 14000 asked TX known limits | 2 eye read(s) agree
+       2026-11-05 19000 asked TX right | 2 eye read(s) agree
+       2026-11-05 45000 asked TX right | 2 eye read(s) agree
+   ('wec',)
+       2026-02-06 500 not stated WI known limits | settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit
+       2026-02-06 2600 not stated WI right | 3 eye read(s) agree
+       2026-03-02 2600 not stated WI right | 2 eye read(s) agree
+       2026-03-02 500 not stated WI known limits | 2 eye read(s) agree
+   ('wec',)
+       2026-02-20 2200 asked WI right | 2 eye read(s) agree
+       2026-02-20 2200 asked WI right | 2 eye read(s) agree
+       2026-05-07 2200 asked WI right | 2 eye read(s) agree
+       2026-05-07 2200 asked WI right | 4 eye read(s) agree
+       2026-08-04 2200 asked WI right | 2 eye read(s) agree
+       2026-08-04 2200 asked - known limits | 5 eye read(s) agree
+       2026-10-30 2200 asked WI right | 4 eye read(s) agree
+       2026-10-30 2200 asked - known limits | settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit
+   ('wec',)
+       2026-04-01 2600 not stated WI right | 2 eye read(s) agree
+       2026-04-01 500 not stated WI known limits | settled by hand: listed: a data-center company named without 'data center' (WEC's footnote
+   ('wec',)
+       2026-11-06 400 not stated WI right | 4 eye read(s) agree
+       2026-11-06 3200 not stated WI right | 4 eye read(s) agree
+       2026-11-06 4900 not stated WI right | 7 eye read(s) agree
+       2026-11-06 1300 not stated WI known limits | settled by hand: listed: a data-center company named without 'data center' (WEC's footnote
+       2026-12-04 3200 not stated WI known limits | settled by hand: listed: a data-center company named without 'data center' (WEC's footnote
+       2026-12-04 4900 not stated WI right | 6 eye read(s) agree
+       2026-12-04 400 not stated WI right | 5 eye read(s) agree
+       2026-12-04 1300 not stated WI known limits | settled by hand: listed: a data-center company named without 'data center' (WEC's footnote
+  groups that differ: 30
