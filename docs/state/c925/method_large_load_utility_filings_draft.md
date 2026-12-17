@@ -307,7 +307,7 @@ Microsoft footnote, AES Indiana's 390 MW in three filings, Evergy's Digital Real
 of studies and Black Hills's option to 75 MW), and two settled as a listed kind read their own stage word; each is settled so (C940-315 to C940-318, C940-323, C940-326,
 from probes that set the verdicts of copies of one figure side by side, and each row settled right beside the entries
 of the list that name its figure).
-The dropped sentences the draws took (607, in 5,596 reads) are settled the same way, one verdict each: 568 rightly
+The dropped sentences the draws took (607, in 5,656 reads) are settled the same way, one verdict each: 568 rightly
 give no row, 12 are kinds the list holds, 17 give the figure a read found missed since its mend, and 10 give a row now
 (`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`, C940-321). A figure left out of a sentence that gives another row is a third population: all 166 on table137, read by eye in three draws, are 159 rightly left out and 7 of kinds the list holds (the merger slide's values in NextEra's copy, CenterPoint's chart of cumulative energization, ConEd's list of customers' growth) (`runs/c940/sample_partial.py`, C940-337 to C940-339).
 
