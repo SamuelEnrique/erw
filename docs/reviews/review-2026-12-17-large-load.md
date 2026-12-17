@@ -42,7 +42,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - **C940-409, eye read 170 (table138, seed 94170; `runs/c940/eye170/`), both sides read blind (`close.out`): no change.**
   - Kept, first pass: 57 of 60 as settled; all 3 differences mine.
     - Black Hills's 2022 "option to expand" to 75 MW for the crypto mining customer in Cheyenne, under agreement from the agreement that holds it: listed (C940-191, C940-318).
-    - NorthWestern's two cards of 9 December 2025 and 12 February 2026 reading "Agreement Status: Letter of Intent + Development Agreement", asked from the letter of intent: right, as 10 and 6 reads found. Q4 holds the rows read under agreement from "Development Agreement" alone, like eye read 167's card of 12 February 2026, which stays not sure.
+    - NorthWestern's two cards of 9 December 2025 and 12 February 2026 reading "Agreement Status: Letter of Intent + Development Agreement", asked from the letter of intent: right, as 6 and 10 reads found. Q4 holds the rows read under agreement from "Development Agreement" alone, like eye read 167's card of 12 February 2026, which stays not sure.
   - After the full read: 42 right, 13 Known limits, 5 not sure (Q4 4, Q6 1).
   - Dropped, read blind: 60 of 60 as settled; 59 right and 1 listed Known limit, Fortis's report of ITC's 1,600 MW (Q7's default). Fortis's report of TEP's ~300 MW agreement (6 May 2026) is right.
   - Settled, unchanged: 751 rows; dropped, 607 sentences in 8,476 reads.
