@@ -13,10 +13,17 @@ Review page for Samuel: `docs/reviews/review-2026-12-17-large-load.md`.
 `origin/wip/c940-large-load`), reads this file's newest line and goes on with the Part it names. The kept SEC text is
 in `../erw-c925f/runs/c925/raw/` (77 MB, not in git; a copy in this worktree's `runs/c925/raw/`); nothing has been
 written under `warehouse/` yet. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
-build is `runs/c940/table6/` (not in git; `runs/c940/build6.out` says how it was made).
+build is `runs/c940/table10/` (not in git; `runs/c940/build10.out` says how it was made).
 
 ## State, newest first
 
+- 09:39 UTC (sessions 26008 to 26010): Part A's reader is done. Seven rounds of mends, 87 tests pass (chain 925's and
+  `tests/test_session2600[2789]_c940_mends.py`, `tests/test_session26010_c940_mends.py`). Five eye reads of 60 kept rows
+  and 60 dropped sentences, each a fresh draw (`runs/c940/eye*/`, verdicts in `runs/c940/verdicts.py`): kept rows right
+  39, 36, 36, 27, 46 of 60; dropped right 54, 59, 56, 60, 59 of 60. The last read (table9, after six rounds): 51 of 60
+  kept rows are load, 46 of 60 have every field right; slides are the weak part. Table10 (after the seventh): 1,036
+  rows of 33 parents, 17 "none named" (OG&E joins: its only figure was a rule's one megawatt), 798 generic rows found
+  again. Next: Part B, the holes.
 - 09:24 UTC (sessions 26001 to 26007): Part A under way. The table builds from `runs/c925/extract` (1,072 rows of 34
   parents, 16 "none named", 2 not read; every one of the generic reader's 835 rows found again in its own sentence by
   `verify_rows.py`). Eye read 1 (60 kept rows, 60 dropped sentences, `runs/c940/eye/`): 39 and 54 right. Four rounds

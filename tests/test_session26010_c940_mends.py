@@ -1,0 +1,65 @@
+"""Chain 940 (session 26010): the seventh round of mends to runs/c925/large_load_rows.py, from the third eye read of
+Part A (runs/c940/eye5/, seed 9405). Each case is a real sentence of an SEC filing in runs/c925/extract/, found by a few
+of its words; the row the reader must make of it was read by hand. No request, no model, nothing written."""
+import importlib.util
+import json
+import os
+import sys
+import unittest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+C925 = os.path.join(ROOT, "runs", "c925")
+sys.path.insert(0, C925)
+spec = importlib.util.spec_from_file_location("c925_rows_c940e", os.path.join(C925, "large_load_rows.py"))
+R = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(R)
+OPS, UL, PAR = R.companies()
+
+
+def find(slug, needle, filed=None):
+    for ln in open(os.path.join(C925, "extract", slug + ".jsonl"), encoding="utf-8"):
+        rec = json.loads(ln)
+        if needle in rec["sentence"] and (filed is None or rec["filed"] == filed):
+            return rec
+    raise AssertionError(f"{slug}: no sentence holds {needle!r}")
+
+
+def read(rec):
+    out, skipped = R.rows_of(rec, OPS, UL, PAR)
+    rows = {}
+    for r in out:
+        rows.setdefault(r["x_value_as_written"], r)
+    return rows, {s["figure"]: s["why"] for s in skipped}
+
+
+class TestRoundSeven(unittest.TestCase):
+    def test_thresholds(self):
+        _, s = read(find("alliant", "applicable to all customers with demand requirements of 100 MW or greater", filed="2026-07-31"))  # eye5 K17
+        self.assertEqual(s["100 MW"], "a threshold, not load")
+        _, s = read(find("sempra", "Large load customers, each seeking 100 megawatts or more", filed="2024-11-06"))  # eye5 K37
+        self.assertEqual(s["100 megawatts"], "a threshold, not load")
+        _, s = read(find("oge", "pursuant to the one megawatt exception", filed="2024-08-07"))  # eye5 K40
+        self.assertEqual(s["one megawatt"], "a threshold, not load")
+
+    def test_projected_total_exceeding_is_load(self):  # Black Hills' release of 5 February 2025 (eye5 D55)
+        r, _ = read(find("brighthorizon", "Projecting total data center load exceeding one gigawatt", filed="2025-02-05"))
+        self.assertIn("one", r)
+
+    def test_expected_to_be_fully_online_is_not_in_service(self):  # MDU's 10-Q of 7 May 2026 (eye5 K12)
+        rows, _ = R.rows_of(find("mdu", "with an additional 50 MW expected to be fully online", filed="2026-05-07"), OPS, UL, PAR)
+        self.assertEqual(rows[0]["status"], "in service")
+        self.assertNotEqual(rows[1]["status"], "in service")  # the sentence before's agreement, the approved ESA
+
+    def test_existing_capacity_is_not_load(self):  # DTE's slides of 16 May 2025 (eye5 K49)
+        _, s = read(find("dte", "Data center load ramp supported by up to ~1 GW of existing capacity", filed="2025-05-16"))
+        self.assertEqual(s["1 GW"], "not load: existing capacity")
+
+    def test_entered_into_an_agreement_with(self):  # NiSource's 10-Q of 28 October 2026 (eye5 K41): the words are stage
+        # words now, but that sentence's figure is more than 250 characters from them, so its row stays "not stated"
+        self.assertTrue(R.STAGES[1][1].search("In October 2026, NIPSCO entered into an agreement with Microsoft"))
+        r, _ = read(find("nisource", "NIPSCO entered into an agreement with Microsoft", filed="2026-10-28"))
+        self.assertEqual(r["788"]["status"], "not stated")
+
+
+if __name__ == "__main__":
+    unittest.main()

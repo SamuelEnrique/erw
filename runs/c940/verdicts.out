@@ -6,11 +6,15 @@ eye3/kept_60.csv: 36 of 60 right
 eye3/dropped_60.csv: 56 of 60 right
 eye4/kept_60.csv: 27 of 60 right
 eye4/dropped_60.csv: 60 of 60 right
+eye5/kept_60.csv: 46 of 60 right
+eye5/dropped_60.csv: 59 of 60 right
 eye prose: 29 of 38 right; table or slide: 10 of 22 right
 eye2 prose: 25 of 39 right; table or slide: 11 of 21 right
 eye3 prose: 26 of 43 right; table or slide: 10 of 17 right
 eye4 prose: 21 of 38 right; table or slide: 6 of 22 right
+eye5 prose: 37 of 48 right; table or slide: 9 of 12 right
 eye: kept rows that are load: 44 of 60; of those, every field right: 39
 eye2: kept rows that are load: 45 of 60; of those, every field right: 36
 eye3: kept rows that are load: 48 of 60; of those, every field right: 36
 eye4: kept rows that are load: 48 of 60; of those, every field right: 27
+eye5: kept rows that are load: 51 of 60; of those, every field right: 46

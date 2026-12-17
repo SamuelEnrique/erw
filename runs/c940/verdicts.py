@@ -57,6 +57,14 @@ WRONG = {  # draw -> {kept n: note}, {dropped n: note}
               48: "kind: data centers and other large load", 49: "nuclear output and capacity prices", 52: "'reached an agreement to serve': under agreement",
               53: "a total of stages (slide)", 56: "whose: 'PJM's ... and expect' read as another body's", 58: "kind: data centers and manufacturing"},
              {}),
+    "eye5": ({4: "the combined company's development plan ('large load hubs'), a merger slide", 12: "'expected to be fully online': in service read for a future 50 MW (stage of the figure before)",
+              16: "a region's load forecast (ERCOT's Permian)", 17: "a threshold ('customers with demand requirements of 100 MW or greater')",
+              20: "TEEEF generation units (the extract's sentence ends before the words)", 29: "a change ('increased 137%, or 2.5 GW, since 1Q26')",
+              36: "stage from the sentence before; the data center is served", 37: "a threshold ('each seeking 100 megawatts or more')",
+              40: "a rule's threshold ('the one megawatt exception')", 41: "'entered into an agreement with Microsoft' read as not stated: under agreement",
+              43: "stage inherited from the pipeline figure ('600 MW in our five-year plan')", 44: "a slide template's combined-company pipeline",
+              49: "capacity ('supported by up to ~1 GW of existing capacity')", 56: "stage of a slide column ('Pipeline') for Google's 1 GW"},
+             {55: "Black Hills' 'total data center load exceeding one gigawatt' read as a threshold"}),
 }
 rd = lambda p: [r for r in csv.DictReader(ln for ln in open(p, encoding="utf-8") if not ln.startswith("#"))]
 for d, (kw, dw) in WRONG.items():
@@ -72,7 +80,7 @@ for d, (kw, dw) in WRONG.items():
             w.writerows(rows)
         print(f"{d}/{fn}: {sum(r['verdict'] == 'right' for r in rows)} of {len(rows)} right")
 # the share by text kind, for each draw's kept rows, from the table it was drawn from
-for d, t in (("eye", "table0"), ("eye2", "table5"), ("eye3", "table6"), ("eye4", "table8")):
+for d, t in (("eye", "table0"), ("eye2", "table5"), ("eye3", "table6"), ("eye4", "table8"), ("eye5", "table9")):
     tab = {r["event_id"]: r for r in rd(os.path.join(HERE, t, "large_load_utility_filings.csv"))}
     by = {}
     for r in csv.DictReader(open(os.path.join(HERE, d, "kept_60.csv"), encoding="utf-8")):
