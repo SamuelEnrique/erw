@@ -879,5 +879,16 @@ class TestMendEightySeven(unittest.TestCase):  # session 26023, eye read 45 (K58
         self.assertEqual(r["17,500"]["x_state"], "")
 
 
+class TestMendEightyEight(unittest.TestCase):  # session 26023, the consistency read of table87
+    def test_black_hills_wyoming_electric_is_its_cheyenne_utility(self):  # Black Hills's 10-Q of 6 August 2026
+        r, _ = read(find("brighthorizon", "a 1.8 GW data center under Wyoming Electric's LPCS Tariff", filed="2026-08-06"))
+        self.assertEqual((r["1.8"]["parties"], r["1.8"]["x_state"]), ("Cheyenne Light Fuel & Power", "WY"))
+
+    def test_a_company_named_far_after_the_figure_in_a_sentence_of_several_states(self):  # guard: slides of 4 February 2026
+        r, _ = read(find("brighthorizon", "Increased data center pipeline to 3 GW+ of load requests", filed="2026-02-04"))
+        self.assertNotEqual(r["3"]["parties"], "Cheyenne Light Fuel & Power")
+        self.assertEqual(r["3"]["x_state"], "")
+
+
 if __name__ == "__main__":
     unittest.main()

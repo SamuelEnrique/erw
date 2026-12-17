@@ -159,7 +159,7 @@ ALIASES = {"4110": ["ComEd", "Commonwealth Edison"], "14940": ["PECO"], "1167": 
            "9191": ["Idaho Power"], "15473": ["PNM", "Public Service Company of New Mexico"], "20169": ["Avista"], "24211": ["TEP", "Tucson Electric"],
            "3265": ["Cleco Power"], "5701": ["El Paso Electric", "EPE"], "12647": ["Minnesota Power"], "19547": ["Hawaiian Electric"],
            "14232": ["Otter Tail Power"], "17633": ["SIGECO", "Southern Indiana Gas"], "16609": ["SDG&E", "San Diego Gas"],
-           "12199": ["Montana-Dakota"], "11479": ["MGE", "Madison Gas and Electric"], "3461": ["Cheyenne Light"], "19545": ["Black Hills Power"],
+           "12199": ["Montana-Dakota"], "11479": ["MGE", "Madison Gas and Electric"], "3461": ["Cheyenne Light", "Wyoming Electric"], "19545": ["Black Hills Power", "South Dakota Electric"],  # mend 88: Black Hills's names
            "18454": ["Tampa Electric"], "4922": ["AES Ohio", "Dayton Power"], "9273": ["AES Indiana", "Indianapolis Power"],
            "15500": ["Puget Sound Energy", "PSE"], "15248": ["PGE", "Portland General"], "12825": ["NorthWestern"], "4226": ["CECONY", "Con Edison of New York"],
            "13573": ["Niagara Mohawk"], "11804": ["Massachusetts Electric"]}
@@ -636,7 +636,7 @@ COMMISSION = {"NDPSC": "ND", "SDPUC": "SD", "PUCT": "TX", "IURC": "IN", "PUCO": 
 
 def place(s, ctx, pos, slug, ops, ul):
     """The operating company named nearest the figure (in the sentence, else the sentences before), its state and grid."""
-    best = None
+    best, far = None, False
     hits = []  # session 26023: every company name found in the figure's own sentence, for mend 40
     # session 24116: a slide's text runs its bullets together; a company counts only inside the figure's own bullet
     bl = [m.end() for m in BULLET.finditer(s)]
@@ -661,9 +661,12 @@ def place(s, ctx, pos, slug, ops, ul):
                     d = abs(mm.start() - p)
                     if best is None or d < best[0]:
                         best = (d, (name, w, st, ba), txt[max(0, p - 150):p])
+                        far = where == "s" and mm.start() - p > 150  # mend 88: named only well after the figure
         if best:
             break
     named = best[1] if best else None
+    if named and far and len({c for nm, c in STATES.items() if re.search(r"(?<!West )\b" + nm + r"\b", s)}) >= 2:
+        named = None  # mend 88: a sentence of several states; a company named only far after the figure is not its owner
     if named and len(named[2]) == 1:  # session 26023: the state a slide panel names in the possessive just before the figure
         poss = sorted((m.start(), c) for nm, c in STATES.items() for m in re.finditer(r"(?<!West )\b" + nm + r"(?:'s|\u2019s|'(?=\s))", best[2]))
         if poss and poss[-1][1] != named[2][0]:
