@@ -209,6 +209,8 @@ asked.
 A figure that is another body's (a combined company's, a grid operator's) takes no state or balancing authority from a
 company's EIA-861 record. A bare "1 GW" at the end of a chart's text, after its title, is the title's footnote mark and
 unit, not a figure.
+In a list of news items each led by a state's two-letter label ("IL: ", "MD: "), a figure's company is named only
+inside its own item, and the item's label is its state.
 
 ## What it is not
 

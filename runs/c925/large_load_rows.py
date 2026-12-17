@@ -562,6 +562,7 @@ def is_load(words, before, after, prev=False):
 
 
 BULLET = re.compile("[\u25a0\u27a2\u2022\u25aa\u25e6\u25cf\u2023]|(?:^|\\s)- ")
+LIST_LABEL = re.compile(r"\b(" + "|".join(sorted(set(STATES.values()))) + r"): (?=[A-Z])")  # session 26023 (mend 57): "IL: Tract plans ..."
 COMMISSION = {"NDPSC": "ND", "SDPUC": "SD", "PUCT": "TX", "IURC": "IN", "PUCO": "OH", "KCC": "KS", "NCUC": "NC", "PSCW": "WI",
               "IPUC": "ID", "WUTC": "WA", "OPUC": "OR", "CPUC": "CA", "NMPRC": "NM", "GPSC": "GA", "FPSC": "FL", "LPSC": "LA",
               "KPSC": "KY", "PAPUC": "PA", "NJBPU": "NJ", "MDPSC": "MD", "SCPSC": "SC", "NHPUC": "NH"}  # one state each
@@ -573,6 +574,10 @@ def place(s, ctx, pos, slug, ops, ul):
     hits = []  # session 26023: every company name found in the figure's own sentence, for mend 40
     # session 24116: a slide's text runs its bullets together; a company counts only inside the figure's own bullet
     bl = [m.end() for m in BULLET.finditer(s)]
+    labels = list(LIST_LABEL.finditer(s)) if len(LIST_LABEL.findall(s)) >= 2 else []  # mend 57: a list of news items by state
+    bl = sorted(bl + [m.start() for m in labels])
+    lm = [m for m in labels if m.start() <= pos]
+    lab = lm[-1].group(1) if lm and (lm[-1] is not labels[-1] or len(s) - lm[-1].start() <= 120) else ""  # the last item, when short
     if bl:
         lo = max([0] + [b for b in bl if b <= pos])
         hi = min([len(s)] + [b - 1 for b in bl if b - 1 > pos])
@@ -626,6 +631,8 @@ def place(s, ctx, pos, slug, ops, ul):
     else:
         state, sb = "", "not stated" if not sts else "several named: " + ";".join(sts)
     aside = bool(sts) and ((named and len(named[2]) == 1 and named[2][0] not in sts) or (not named and len(pst) == 1 and pst[0] not in sts))  # mend 53
+    if lab:
+        state, sb = lab, "the list item's state label"  # mend 57
     isos = [n for n, p in ISO if re.search(p, s + " " + ctx)]
     pba = [x for x in par.get("balancing_authorities", "").split(";") if x]
     if len(isos) == 1 and named and len(named[3]) == 1 and named[3][0] != isos[0] and not re.search(dict(ISO)[isos[0]], clause_of(s, pos, pos + 1)):

@@ -1,20 +1,20 @@
 # Chain 940: every figure of docs/reviews/review-2026-12-17-large-load.md, counted again from CSV files by runs/c940/review_counts.py; 'how' names the file and the count.
 figure,value,how
-table rows,1005,rows of runs/c940/table56/large_load_utility_filings.csv
+table rows,1005,rows of runs/c940/table57/large_load_utility_filings.csv
 "table rows, status asked",373,by status
 "table rows, status in study",43,by status
 "table rows, status under agreement",358,by status
 "table rows, status in service",24,by status
 "table rows, status not stated",189,by status
 "table rows, status none named",18,by status
-utilities named in rows with a figure,59,distinct parties of rows whose status is not 'none named'
+utilities named in rows with a figure,58,distinct parties of rows whose status is not 'none named'
 parents with rows,33,distinct x_slug of those rows
 rows filed 2022 or 2023,30,event_date's year
 rows filed 2024 to 2026,957,event_date's year
 rows of the generic reader,784,x_reader starts with runs/c925/large_load_rows.py
 rows found again: yes,986,x_found_again == yes
-generic reader's rows found again in the kept text,766,runs/c940/table56.verify.out (verify_rows.py)
-generic reader's rows not found again,0,runs/c940/table56.verify.out (verify_rows.py)
+generic reader's rows found again in the kept text,766,runs/c940/table57.verify.out (verify_rows.py)
+generic reader's rows not found again,0,runs/c940/table57.verify.out (verify_rows.py)
 "parents, coverage state none named",18,coverage.csv by state
 "parents, coverage state not read",1,coverage.csv by state
 "parents, coverage state rows",33,coverage.csv by state
@@ -46,6 +46,7 @@ eye12: kept rows right,54 of 60,"runs/c940/eye12/kept_60.csv, verdict == right, 
 eye12: dropped sentences right,10 of 10,"runs/c940/eye12/dropped_60.csv, verdict == right, of those judged"
 eye13: kept rows right,56 of 60,"runs/c940/eye13/kept_60.csv, verdict == right, of those judged"
 eye14: kept rows right,54 of 60,"runs/c940/eye14/kept_60.csv, verdict == right, of those judged"
+eye15: kept rows right,53 of 60,"runs/c940/eye15/kept_60.csv, verdict == right, of those judged"
 eye2: kept rows right,36 of 60,"runs/c940/eye2/kept_60.csv, verdict == right, of those judged"
 eye2: dropped sentences right,59 of 60,"runs/c940/eye2/dropped_60.csv, verdict == right, of those judged"
 eye3: kept rows right,36 of 60,"runs/c940/eye3/kept_60.csv, verdict == right, of those judged"
@@ -97,20 +98,20 @@ Part E: commission figures,93,rows of docs/state/c940/part_e_commission_facts.cs
 "Part E: beside the SEC table, another figure",18,by result
 "Part E: beside the SEC table, no SEC figure of this stage",71,by result
 "Part E: beside the SEC table, the same figure",4,by result
-Part F: checks,246,rows of docs/state/c940/part_f_check_sheet.csv
-"Part F: EIA-861 2025 retail sales, no",22,by check and result
+Part F: checks,244,rows of docs/state/c940/part_f_check_sheet.csv
+"Part F: EIA-861 2025 retail sales, no",21,by check and result
 "Part F: EIA-861 2025 retail sales, not set beside",81,by check and result
 "Part F: EIA-861 2025 retail sales, yes",15,by check and result
 "Part F: ERCOT approved to energize, disagrees",1,by check and result
 "Part F: ERCOT large load, no like figure",8,by check and result
 "Part F: Oncor LC&I queue, agrees",1,by check and result
-"Part F: datacenter tracker, agrees",70,by check and result
-"Part F: datacenter tracker, not set beside",43,by check and result
-"Part F: datacenter tracker, the tracker holds none in the state",5,by check and result
+"Part F: datacenter tracker, agrees",71,by check and result
+"Part F: datacenter tracker, not set beside",42,by check and result
+"Part F: datacenter tracker, the tracker holds none in the state",4,by check and result
 "rows of Exelon's 'high probability load', status not stated",6,"the table, those words in measure, stage or text"
 AEP's Piketon campus figure 10400 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
 AEP's Piketon campus figure 800 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
-rounds of mends to the reader (mend_reader.py is round 1),56,"runs/c940/mend_reader*.py, a letter suffix the same round"
+rounds of mends to the reader (mend_reader.py is round 1),57,"runs/c940/mend_reader*.py, a letter suffix the same round"
 rounds of mends before table11,12,rounds 1 to 12
 rounds of mends not kept (the reader restored),2,"rounds 47, 54: a docstring line begins NOT KEPT"
 Part D: Southern's under agreement by quarter filed,2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000,docs/state/c940/part_d_by_quarter.csv
@@ -162,6 +163,7 @@ mend 52: rows of table51 not in table52,2,"runs/c940/table51 and table52 (not in
 mend 53: rows of table52 not in table53,1,"runs/c940/table52 and table53 (not in git), rows by parent, date, MW, status and measure words"
 mend 55: rows of table53 not in table55 (mend 54 not kept),1,"runs/c940/table53 and table55 (not in git), rows by parent, date, MW, status and measure words"
 mend 56: rows of table55 not in table56,0,"runs/c940/table55 and table56 (not in git), rows by parent, date, MW, status and measure words"
+mend 57: rows of table56 not in table57,0,"runs/c940/table56 and table57 (not in git), rows by parent, date, MW, status and measure words"
 rows of chain 900's readers whose first id repeats (the validator's block),8,"the id rule before session 26019, recomputed"
 coverage state of Central Hudson Gas & Electric Corp,none named,coverage.csv
 coverage state of El Paso Electric Co,not read,coverage.csv
@@ -211,4 +213,5 @@ tests of mend 52,2,"tests/test_session26020_c940_mend13.py, class TestMendFiftyT
 tests of mend 53,3,"tests/test_session26020_c940_mend13.py, class TestMendFiftyThree"
 tests of mend 55 (mend 54 not kept),1,"tests/test_session26020_c940_mend13.py, class TestMendFiftyFive"
 tests of mend 56,1,"tests/test_session26020_c940_mend13.py, class TestMendFiftySix"
-tests passed (chain 925's and 940's),193,runs/c940/tests_final.out
+tests of mend 57,2,"tests/test_session26020_c940_mend13.py, class TestMendFiftySeven"
+tests passed (chain 925's and 940's),195,runs/c940/tests_final.out

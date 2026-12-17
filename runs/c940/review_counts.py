@@ -175,7 +175,8 @@ def main():
                          ("table51", "table52", "mend 52: rows of table51 not in table52"),
                          ("table52", "table53", "mend 53: rows of table52 not in table53"),
                          ("table53", "table55", "mend 55: rows of table53 not in table55 (mend 54 not kept)"),
-                         ("table55", "table56", "mend 56: rows of table55 not in table56")):
+                         ("table55", "table56", "mend 56: rows of table55 not in table56"),
+                         ("table56", "table57", "mend 57: rows of table56 not in table57")):
         pa, pb = (os.path.join(HERE, x, "large_load_utility_filings.csv") for x in (a_, b_))
         if os.path.exists(pa) and os.path.exists(pb):
             ka, kb = keyset(pa), keyset(pb)
@@ -274,7 +275,9 @@ def main():
         add("tests of mend 53", a53, f"tests/{tf}, class TestMendFiftyThree")
         a55 = src.split("class TestMendFiftySix")[0].count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33 - a34 - a35 - a36 - a37 - a38 - a39 - a40 - a41 - a42 - a43 - a44 - a45 - a46 - a48 - a49 - a50 - a51 - a52 - a53
         add("tests of mend 55 (mend 54 not kept)", a55, f"tests/{tf}, class TestMendFiftyFive")
-        add("tests of mend 56", src.count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33 - a34 - a35 - a36 - a37 - a38 - a39 - a40 - a41 - a42 - a43 - a44 - a45 - a46 - a48 - a49 - a50 - a51 - a52 - a53 - a55, f"tests/{tf}, class TestMendFiftySix")
+        a56 = src.split("class TestMendFiftySeven")[0].count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33 - a34 - a35 - a36 - a37 - a38 - a39 - a40 - a41 - a42 - a43 - a44 - a45 - a46 - a48 - a49 - a50 - a51 - a52 - a53 - a55
+        add("tests of mend 56", a56, f"tests/{tf}, class TestMendFiftySix")
+        add("tests of mend 57", src.count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33 - a34 - a35 - a36 - a37 - a38 - a39 - a40 - a41 - a42 - a43 - a44 - a45 - a46 - a48 - a49 - a50 - a51 - a52 - a53 - a55 - a56, f"tests/{tf}, class TestMendFiftySeven")
     # tests
     tt = open(os.path.join(HERE, "tests_final.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "tests_final.out")) else ""
     m = re.search(r"(\d+) passed", tt)

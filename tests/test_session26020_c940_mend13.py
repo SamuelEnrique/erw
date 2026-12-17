@@ -567,5 +567,15 @@ class TestMendFiftySix(unittest.TestCase):  # session 26023, the rows marked ano
         self.assertEqual((r["130"]["x_state"], r["130"]["x_grid"]), ("", ""))
 
 
+class TestMendFiftySeven(unittest.TestCase):  # session 26023, eye read 15 K7
+    def test_list_items_by_state_label(self):  # Exelon's slides of 12 February 2026: "IL: Tract plans for 1GW Data Center"
+        r, _ = read(find("exelon", "IL: Tract plans for 1GW Data Center", filed="2026-02-12"))
+        self.assertEqual((r["1"]["parties"], r["1"]["x_state"]), ("Exelon Corp", "IL"))
+
+    def test_last_long_item_gives_no_state(self):  # guard: "IL: Digital Realty New Substation 17+ GW large load pipeline ..."
+        r, _ = read(find("exelon", "IL: Digital Realty New Substation 17+ GW large load pipeline", filed="2025-07-31"))
+        self.assertEqual(r["17"]["x_state"], "")
+
+
 if __name__ == "__main__":
     unittest.main()
