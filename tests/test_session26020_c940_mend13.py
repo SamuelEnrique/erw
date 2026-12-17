@@ -1438,3 +1438,46 @@ class TestMendHundredTwentyFive(unittest.TestCase):  # session 26023, C940-274: 
                      "expanding service to meet new customer demand and adequately maintaining and upgrading existing infrastructure."):
             figs, named = self.T.large_load_sentences(text)
             self.assertEqual((figs, named), ([], 0))
+
+
+class TestMendHundredTwentySix(unittest.TestCase):  # session 26023, C940-276: more of a figure's own words name the load
+    def setUp(self):
+        spec_t = importlib.util.spec_from_file_location("c925_textutil_c940m126", os.path.join(C925, "textutil.py"))
+        self.T = importlib.util.module_from_spec(spec_t)
+        spec_t.loader.exec_module(self.T)
+
+    def test_the_new_words_keep_their_sentences(self):
+        for text in ("MISO market \u2022 105 MW of new or expanding load - estimated to create ~4,000 jobs and bring >$1B of investment to Michigan",
+                     "In addition, AEP continues to see further interest from almost 600 new and existing customers representing nearly "
+                     "180 gigawatts of energy demand looking to connect to AEP's transmission system.",
+                     "representing 137 gigawatts of potential load active in its interconnection queue, representing an approximate 250% increase from 2023.",
+                     "More than 20 gigawatts of new power demand is expected across AEP's footprint by the end of the decade.",
+                     "11 1,800 MW of Additional Demand through 2029 \"The most important thing for people in Wisconsin to know is that we're fully on "
+                     "track with construction on our datacenter in Mt."):
+            figs, named = self.T.large_load_sentences(text)
+            self.assertEqual((len(figs), named), (1, 1), text[:60])
+
+    def test_the_words_without_a_figure_name_nothing(self):  # guard
+        figs, named = self.T.large_load_sentences("Customers with potential load may ask for service, and new or expanding load is welcome.")
+        self.assertEqual((figs, named), ([], 0))
+
+
+class TestMendHundredTwentySeven(unittest.TestCase):  # session 26023, C940-276: a financial interest is no stage
+    def test_minority_interest_is_no_stage(self):  # AEP's release of 6 May 2025
+        r, _ = read(find("aep", "meeting the over 20 gigawatts of new power demand", filed="2025-05-06"))
+        self.assertEqual(r["20"]["status"], "not stated")
+
+    def test_interest_from_customers_is_asked(self):  # guard: AEP's release of 9 June 2025
+        r, _ = read(find("aep", "representing nearly 180 gigawatts of energy demand", filed="2025-06-09"))
+        self.assertEqual(r["180"]["status"], "asked")
+
+
+class TestMendHundredTwentyEight(unittest.TestCase):  # session 26023, C940-276: what transmission projects support is not load
+    def test_transmission_supporting_is_not_load(self):  # Sempra's release of 6 August 2026
+        r, sk = read(find("sempra", "supporting approximately 16 GW of new electric demand", filed="2026-08-06"))
+        self.assertNotIn("16", r)
+        self.assertEqual(sk.get("16 GW"), "what transmission can carry, not load")
+
+    def test_a_queue_is_still_load(self):  # guard: Sempra's release of 25 February 2025
+        r, _ = read(find("sempra", "137 gigawatts of potential load active", filed="2025-02-25"))
+        self.assertEqual(r["137"]["status"], "asked")

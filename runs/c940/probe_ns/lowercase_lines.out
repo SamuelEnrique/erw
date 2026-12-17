@@ -1,0 +1,10 @@
+extract sentences that start a lower-case line (would gain context): 1 ; figure sentences that would join the extract: 2
+NEW cleco 1089819_000108981926000014_cnl_20260630.
+   BEFORE: ...enter developer in connection with a project under development that is intended to serve a future large-load customer. Electric service is expected to
+   S: commence in 2027 and increase over time as the project progresses, subject to certain conditions, including required regulatory approvals, and is expe
+NEW nationalgrid 1004315_000100431525000012_nggtf_2025033
+   BEFORE: ...connections. Demand for data centre
+   S: connections now totals 13.5 MW, the equivalent
+in sempra 1032208_000103220825000008_ex99_1x202412
+   BEFORE: ... of which are from large commercial and industrial customers. At the end of 2024, Oncor had a diverse set of large commercial and industrial customers
+   S: representing 137 gigawatts of potential load active in its interconnection queue, representing an approximate 250% increase from 2023.

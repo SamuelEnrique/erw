@@ -66,7 +66,10 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         r"agreements? in (?:\w+ ){0,2}approval process|(?:have|has) contracts? with"),
     ("in study", r"stud(?:y|ies|ied)|engineering|being evaluated|under evaluation|analysis and design|cluster"),
     ("asked", r"\bprogress(?:ing)? towards? (?:(?:the )?(?:completion|execution|signing) of )?(?:\w+ )?(?:definitive )?agreements?|"  # mend 53
-              r"(?<!agreement )requests?|requested|requesting|seeking|inquir\w+|pipeline|interest|negotiat\w+|discussions|applications?|prospective|"
+              r"(?<!agreement )requests?|requested|requesting|seeking|inquir\w+|pipeline|negotiat\w+|discussions|applications?|prospective|"
+              # mend 127 (C940-276): a financial interest is no stage (AEP's release of 6 May 2025, "the minority interest
+              # transmission transaction" the sentence before its 20 GW)
+              r"(?<!minority )(?<!noncontrolling )(?<!non-controlling )(?<!equity )(?<!ownership )interest(?!\s+(?:rates?|expense|income|payments?|costs?)\b)|"
               r"potential(?! (?:power )?(?:demand|load) of)(?! to (?:\w+ )?(?:impact|affect))|"
               r"letters? of intent|\bLOIs?\b|memorand\w+ of understanding|\bMOUs?\b|(?:non-binding )?term sheets?|queue|opportunit\w+|advanced stages of planning|"
               r"eligible|submitted|non-?binding (?:\w+ ){0,2}agreements?|"
@@ -498,8 +501,9 @@ def is_load(words, before, after, prev=False):
         return False, "a figure the filing subtracts"
     if PER.search(before):  # "~$250M of transmission network upgrades for each 1 GW" (FirstEnergy)
         return False, "a rate per quantity of load, not load stated"
-    if re.search(r"\btransmission\b[^.;]{0,140}?\b(?:to enable|expected to support)\s+(?:approximately\s+|about\s+|up to\s+|~\s*)?$", before, re.I):
-        return False, "what transmission can carry, not load"  # session 26023 (inherit_read I47, I49; eye8 K33)
+    if re.search(r"\btransmission\b[^.;]{0,140}?\b(?:to enable|expected to support|supporting)\s+(?:approximately\s+|about\s+|up to\s+|~\s*)?$", before, re.I):
+        return False, "what transmission can carry, not load"  # session 26023 (inherit_read I47, I49; eye8 K33); mend 128 (C940-276):
+        # "transmission projects expected to require more than $7 billion ..., supporting approximately 16 GW" (Sempra, 6 August 2026)
     if re.search(r"\bsubstations?\b[^.;]{0,60}?\b(?:accommodating|to accommodate)\s+(?:approximately\s+|about\s+|up to\s+|~\s*)?$", before, re.I):
         return False, "what transmission can carry, not load"  # session 26023 (mend 82, eye42 K29)
     if re.search(r"\bpeak (?:hourly )?(?:load|demand) record (?:of|at)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):

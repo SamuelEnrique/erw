@@ -8,7 +8,7 @@ import re
 _BLOCK = re.compile(r"</(?:p|div|tr|li|h[1-6]|table)\s*>|<br\s*/?>", re.I)
 _CELL = re.compile(r"</t[dh]\s*>", re.I)  # a table's cells stay on their row's line, apart
 _TAG = re.compile(r"<[^>]+>")
-KEY = re.compile(r"data[- ]cent(?:er|re)s?|hyperscal\w*|large[- ]loads?|high[- ]density loads?|load requests?|"
+KEY = re.compile(r"data[- ]?cent(?:er|re)s?|hyperscal\w*|large[- ]loads?|high[- ]density loads?|load requests?|"
                  r"load interconnection|(?:electric|energy) service agreements?|\bESAs?\b|load (?:growth )?pipeline|"
                  r"LC&I|large commercial and industrial|"
                  # session 24114: Kentucky Power's "1 GW of contracted demand", MDU's "430 MWs of HPC load", AEP's "load additions"
@@ -17,7 +17,11 @@ KEY = re.compile(r"data[- ]cent(?:er|re)s?|hyperscal\w*|large[- ]loads?|high[- ]
                  # chain 940 (session 26023), mend 125: WEC's deck of 6 February 2026, "Adding 500 MW of new customer demand";
                  # only after a figure's unit, so that a heading ("Regulatory Programs and New Customer Demand", NiSource's
                  # slide of 7 November 2022) or a pay metric ("to meet new customer demand", Sempra's 10-K) is not named
-                 r"(?:MWs?|GWs?|megawatts?|gigawatts?) of new customer demand", re.I)
+                 r"(?:MWs?|GWs?|megawatts?|gigawatts?) of new customer demand|"
+                 # mend 126 (C940-276), each only after a figure's unit too: CMS's "105 MW of new or expanding load" (2022), Oncor's
+                 # "137 gigawatts of potential load" (Sempra, 2025), AEP's "20 gigawatts of new power demand" and "180 gigawatts of
+                 # energy demand looking to connect" (2025); "datacenter" written as one word (WEC's decks of 2025)
+                 r"(?:MWs?|GWs?|megawatts?|gigawatts?) of (?:new or expanding load|potential load|new (?:power|electric(?:ity)?) demand|energy demand)", re.I)
 WORDNUM = {w: i + 1 for i, w in enumerate("one two three four five six seven eight nine ten eleven twelve".split())}
 # session 24113: "approximately two gigawatts" (CenterPoint's 10-Q) is a figure too, a number word up to twelve
 FIG = re.compile(r"(?<![\w.$])(\d{1,3}(?:,\d{3})+|\d+(?:\.\d+)?|(?:" + "|".join(WORDNUM) + r")(?=\s))\s*(\+)?\s*"

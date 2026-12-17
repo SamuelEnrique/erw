@@ -1,0 +1,53 @@
+F..F.F                                                                   [100%]
+================================== FAILURES ===================================
+______ TestMendHundredTwentySix.test_the_new_words_keep_their_sentences _______
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentySix testMethod=test_the_new_words_keep_their_sentences>
+
+    def test_the_new_words_keep_their_sentences(self):
+        for text in ("MISO market \u2022 105 MW of new or expanding load - estimated to create ~4,000 jobs and bring >$1B of investment to Michigan",
+                     "In addition, AEP continues to see further interest from almost 600 new and existing customers representing nearly "
+                     "180 gigawatts of energy demand looking to connect to AEP's transmission system.",
+                     "representing 137 gigawatts of potential load active in its interconnection queue, representing an approximate 250% increase from 2023.",
+                     "More than 20 gigawatts of new power demand is expected across AEP's footprint by the end of the decade.",
+                     "11 1,800 MW of Additional Demand through 2029 \"The most important thing for people in Wisconsin to know is that we're fully on "
+                     "track with construction on our datacenter in Mt."):
+            figs, named = self.T.large_load_sentences(text)
+>           self.assertEqual((len(figs), named), (1, 1), text[:60])
+E           AssertionError: Tuples differ: (0, 0) != (1, 1)
+E           
+E           First differing element 0:
+E           0
+E           1
+E           
+E           - (0, 0)
+E           + (1, 1) : MISO market • 105 MW of new or expanding load - estimated to
+
+tests\test_session26020_c940_mend13.py:1458: AssertionError
+________ TestMendHundredTwentySeven.test_minority_interest_is_no_stage ________
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentySeven testMethod=test_minority_interest_is_no_stage>
+
+    def test_minority_interest_is_no_stage(self):  # AEP's release of 6 May 2025
+        r, _ = read(find("aep", "meeting the over 20 gigawatts of new power demand", filed="2025-05-06"))
+>       self.assertEqual(r["20"]["status"], "not stated")
+E       AssertionError: 'asked' != 'not stated'
+E       - asked
+E       + not stated
+
+tests\test_session26020_c940_mend13.py:1468: AssertionError
+_____ TestMendHundredTwentyEight.test_transmission_supporting_is_not_load _____
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentyEight testMethod=test_transmission_supporting_is_not_load>
+
+    def test_transmission_supporting_is_not_load(self):  # Sempra's release of 6 August 2026
+        r, sk = read(find("sempra", "supporting approximately 16 GW of new electric demand", filed="2026-08-06"))
+>       self.assertNotIn("16", r)
+E       AssertionError: '16' unexpectedly found in {'16': {'event_id': 'c925:b08e8df230077576', 'event_date': '2026-08-06', 'event_type': 'filing', 'parties': 'Sempra', 'entity_ids': '', 'mw': '16000', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1032208/000103220826000043/ex99_1x20260630xearningsta.htm', 'x_parent': 'Sempra', 'x_parent_cik': '1032208', 'x_slug': 'sempra', 'x_utility_basis': 'the parent', 'x_state': 'TX', 'x_state_basis': "the parent's companies in the grid named, their one state in EIA-861", 'x_grid': 'ERCOT', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '16', 'x_unit_as_written': 'GW', 'x_qualifier': 'approximately', 'x_measure_words': 'new electric demand with anticipated in-service dates between', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001032208-26-000043', 'x_period': '2026-08-06', 'x_text': 'prose', 'x_load_kind': 'large load; data centers not named in the sentence or the text read before it', 'x_whose': "the company's", 'x_sentence_sha1': '5649eb2c077bd2572c6ff4c44b5b26f1d21f55d5', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:1478: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentySix::test_the_new_words_keep_their_sentences
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentySeven::test_minority_interest_is_no_stage
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentyEight::test_transmission_supporting_is_not_load
+3 failed, 3 passed, 232 deselected in 0.51s
