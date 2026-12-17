@@ -18,6 +18,9 @@ build is `runs/c940/table48/` (written) (not in git; `runs/c940/table48.build.ou
 
 ## State, newest first
 
+- 12:19 UTC (session 26023): stage words read by distinct words (asked 43, under agreement 75); NorthWestern's
+  "development agreement" (48 rows) raised as Q4 with the default "under agreement". Review C940-61. Next: the
+  units and multiplied values checked whole (MW from GW, "thousand", ranges).
 - 12:17 UTC (session 26023): "not stated" read whole (116 distinct); mend 48 (Otter Tail's approved new load, 1 row;
   1 test; 182 pass); table48 (1,007 rows, 768 found again, PASS) written under the lock at 12:13 UTC; review C940-60;
   landing row C940-33. Next: the "asked" rows' stage words read for the distinct words (not every row).

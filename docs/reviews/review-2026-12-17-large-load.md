@@ -28,8 +28,15 @@
    - (Q1) May the table leave internal for the Datacenters page's grid view after the freeze (AF-C940-1 to 5)? Default: it stays internal.
    - (Q2) Duke files almost none of its data-center figures with the SEC (one figure in 93 documents). Should Duke's own investor site be read, as a new source with its license read first? Default: no, SEC filings only.
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
+   - (Q4) NorthWestern's slides list each Montana data-center load with "Agreement Status: Development Agreement" (Sabey, Atlas Power, Quantica; since May 2026 the slides call the load "Study Load"). The table reads these 48 rows as under agreement. Is a development agreement an agreement for service? Default: yes, under agreement, as the slide's status says.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 12:19 UTC
+
+- **C940-61, the stage words of "asked" and "under agreement" read by distinct words** (`runs/c940/stage_words.out`: 43 distinct for asked, 75 for under agreement; no change to the table):
+  - The words are stage words in every case read. One question raised: "development agreement" (48 rows, all NorthWestern's Montana slides and 10-Qs) reads as under agreement; whether it should is now Q4 above, with its default.
+  - "contracts submitted" and "submitted energy contracts" (signed contracts filed for approval) read as under agreement; "eligible" (Batch Zero) as asked.
 
 ## 12:17 UTC
 
