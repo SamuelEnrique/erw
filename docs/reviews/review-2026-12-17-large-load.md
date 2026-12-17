@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:41 UTC
+
+- **C940-227, the state of each company's rows (table120; `runs/c940/probe_ns/party_states120.out`): no change.**
+  - Where the company's name carries a state (Consumers Energy, the five FirstEnergy state rows, Union Electric), every row has that state.
+  - 14 companies have rows in more than one state or with none. Each is right or already listed: WEC's 32 with no state (Port Washington 21, the I-94 corridor 9, and the two "This site has the potential to add an incremental 2.2 GWs", where the sentence names no place); NorthWestern's 26 (C940-224's Known limit); the merger deck of 18 May 2026 (Dominion's 8 GW at FPL in FL, NextEra's 15 GW of large load hubs named Virginia, FPL's own 8 GW with three states named, all Known limits); Exelon's three 1 GW Illinois tracts (the list item's label); MDU's North Dakota and South Dakota customers; and figures whose text names no state (AES's US utilities, Avista's MOU, PPL's two forecasts, Bright Horizon's and CenterPoint's parent-level figures).
+
 ## 17:40 UTC
 
 - **C940-226, every row changed since the "in study" and "in service" rows were last read whole (table104 to table120; `runs/c940/probe_ns/since104.out`): 18, each from a recorded mend; no change.**
