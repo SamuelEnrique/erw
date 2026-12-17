@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 20:26 UTC
+
+- **C940-307, eye read 105 (table133, seed 94105; `runs/c940/eye105/`): no mend.**
+  - Kept rows: 49 of 60 right; 6 Known limits, each listed (CMS's chart, Oncor's "15 GW 25 GW" chart, Oncor's 2.6 GW "in 2023" of 2 April 2024, WEC's Port Washington and Cloverleaf copies with no state, DTE's 3-4 GW); 5 not sure (Q4 three, Q6 two). Every verdict agrees with the row's settled one. Right, read in full: MDU's amendment "increasing the service provided from 225 MW to 350 MW", the 350 MW under agreement, ND (the 225 MW is the earlier value, not a row); Black Hills's Wyoming Electric customer "seeking to construct a 1.8 GW data center", asked, WY; Evergy's "projected peak steady state load of approximately 2,600 MWs" under ESAs, under agreement, no state (Evergy's companies are in Kansas and Missouri, EIA-861).
+  - Dropped sentences: 60 of 60 right. CenterPoint's table line "Highlights over 17 gigawatts of Batch Zero submissions" (28 July 2026) gives no row, and its release sentence "submitted over 17 gigawatts of large load projects" does (as C940-296); its chart of Houston's sectors and peaks (24 July 2025) is not large load.
+
 ## 20:24 UTC
 
 - **C940-306, two probes on table133: no mend.**
