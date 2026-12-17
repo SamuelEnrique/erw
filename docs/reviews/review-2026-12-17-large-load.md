@@ -34,6 +34,18 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:42 UTC
+
+- **C940-136, the "not load" figures behind looser trigger words** (table86 as built; `runs/c940/notload_words.out`):
+  - Trigger words that could catch a load figure by accident: initiative, equipment, plant, turbine, peak, ownership, charging, RFP, resource(s), supply energy, battery, demand response, capacity of or from, existing capacity, fuel cell, temporary emergency, transmission capacity. Their figures: 85 distinct. The 38 whose window also names load, a data center or a customer were read; all 38 are right in outcome:
+    - generation, storage and resources: PNM's PPAs and batteries for the Meta data center, Black Hills's "2.7 GW of resources" for its project, Avista's and Xcel's RFPs, Entergy's power island equipment, AEP's Bloom fuel cells, CenterPoint's TEEEF units;
+    - system peaks: Oncor's 31 GW, Pinnacle's 9.2GW;
+    - repeats of rows from other sentences: DTE's ~3 GW of 28 September 2026, FirstEnergy's 3 GW of potential load.
+  - Two loose reasons, outcome unchanged:
+    - Alliant's "Increased contracted data center demand to 3 GW, representing a 50% increase in peak load demand by 2030" (7 November 2025) is left out as "peak". The same 3 GW is a row, under agreement, from the release's other sentence. A filing with this bullet alone would lose it; none does.
+    - Oncor's "Other 26 5 GW" stays Known limits (C940-123).
+  - No mend. Table86 still waits for the lock.
+
 ## 14:41 UTC
 
 - **C940-135, the large "no load word" figures of sentences that gave no row** (table86 as built; `runs/c940/noloadword_large.out`):
