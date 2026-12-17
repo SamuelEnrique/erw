@@ -1,8 +1,8 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,006 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 988 figures: asked 374, in study 43, under agreement 358, in service 24, not stated 189; and 18 "none named".
-   - Written internal under the data lock at 12:34 UTC. Validator PASS. All 767 of the generic reader's rows found again in the filing's text.
+1. **Rows:** 1,005 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 987 figures: asked 373, in study 43, under agreement 358, in service 24, not stated 189; and 18 "none named".
+   - Written internal under the data lock at 12:39 UTC. Validator PASS. All 766 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (59 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -32,6 +32,19 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 12:40 UTC
+
+- **C940-76, the rows marked another body's read again; mends 55 and 56; the table written again** (table56; `runs/c940/whose_read53.out`):
+  - 213 rows are not marked the company's own. 205 are chain 900's readers' own decks (Exelon, FirstEnergy, PG&E): the company's own, by that reader. The 8 others read again:
+    - Right: Dominion's three 130 GW rows (the combined company's), Dominion's 8 GW "at Florida Power & Light" (mend 49), Oncor's 24 GW of ERCOT's forecast.
+  - Not right, mended:
+    - NextEra's merger slide of 18 May 2026: "... Dominion VA FPL Large Load Pipeline 1 GW" took a 1 GW pipeline. The raw text shows a chart title with its footnote mark and unit (the next chart reads "Top 10 Electric Generation Owners in the U.S. 1 GW 225 - 260+ ...").
+    - Mend 55: a bare "1 GW" or "1 MW" after a title word, with nothing after it, is set aside as "a chart title's footnote mark and unit, not a figure". Of the table's 22 distinct bare "1" figures, only this one has that shape. 1 row gone.
+    - NextEra's two 130 GW rows of the combined company took FL and FPL from NextEra's and FPL's EIA-861 records. Mend 56: a figure that is another body's takes no state or grid from a company's EIA-861 record; a state or ISO the sentence names still stands. 2 rows changed.
+  - 2 tests that fail before; 193 pass.
+  - Table56: 1,005 rows (987 figures; asked 373), 766 found again, PASS. Written under the data lock at 12:39:56 to 12:40:01 UTC.
+  - Table55 (mend 55 alone) was built and diffed but not written.
 
 ## 12:36 UTC
 
@@ -591,11 +604,11 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 246 checks on table53 for 118 figures, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 246 checks on table56 for 118 figures, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: of the 37 figures set beside a single company's 2025 retail sales, 15 exceed those sales run every hour of the year and 22 do not; 81 are not set beside (this line was last counted on table26 and is now counted again).
-  - The datacenter tracker holds facilities in the state for 70 figures, and none for 5; 43 figures have no state to set it beside (table53).
+  - The datacenter tracker holds facilities in the state for 70 figures, and none for 5; 43 figures have no state to set it beside (table56).
 
 ## 10:02 UTC
 
@@ -612,7 +625,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 191 now, with mends 15 to 53; mends 47 and 54 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 193 now, with mends 15 to 56; mends 47 and 54 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).

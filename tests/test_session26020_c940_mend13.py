@@ -553,5 +553,19 @@ class TestMendFiftyThree(unittest.TestCase):  # session 26023, eye read 14
         self.assertEqual(r["1.8"]["status"], "asked")
 
 
+class TestMendFiftyFive(unittest.TestCase):  # session 26023, the rows marked another body's read again
+    def test_chart_title_footnote_mark_and_unit_is_no_figure(self):  # NextEra's merger slides of 18 May 2026
+        r, skipped = read(find("nextera", "Dominion VA FPL Large Load Pipeline 1 GW", filed="2026-05-18"))
+        self.assertNotIn("1", r)
+        self.assertIn("a chart title's footnote mark and unit, not a figure", skipped.values())
+
+
+class TestMendFiftySix(unittest.TestCase):  # session 26023, the rows marked another body's read again
+    def test_another_bodys_figure_takes_no_state_from_eia861(self):  # NextEra's merger release of 18 May 2026
+        r, _ = read(find("nextera", "more than 130 GW of large-load opportunities in its pipeline, the combined company", filed="2026-05-18"))
+        self.assertTrue(r["130"]["x_whose"].startswith("another body's"))
+        self.assertEqual((r["130"]["x_state"], r["130"]["x_grid"]), ("", ""))
+
+
 if __name__ == "__main__":
     unittest.main()

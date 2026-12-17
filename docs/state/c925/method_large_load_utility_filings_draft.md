@@ -206,6 +206,9 @@ stage labels ("Pipeline Contracted 5,650 14,365") is not stated, because the wor
 A company's or the parent's one state stands only when the sentence names no state or names that one; when the
 sentence names other states, neither that state nor its balancing authority is given. Progress toward agreements is
 asked.
+A figure that is another body's (a combined company's, a grid operator's) takes no state or balancing authority from a
+company's EIA-861 record. A bare "1 GW" at the end of a chart's text, after its title, is the title's footnote mark and
+unit, not a figure.
 
 ## What it is not
 

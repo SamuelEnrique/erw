@@ -667,6 +667,8 @@ def rows_of(rec, ops, ul, par):
         before, after = segments(s, figs, i)
         words = measure_words(before, after)
         ok, why = is_load(words, before, after, prev=i > 0)
+        if re.fullmatch(r"1\s*(?:GW|MW)", m.group(0)) and re.search(r"\b[A-Z][a-z]+\s*$", s[:m.start()]) and not s[m.end():].strip():
+            ok, why = False, "a chart title's footnote mark and unit, not a figure"  # session 26023 (mend 55): "Large Load Pipeline 1 GW"
         if not ok and why == "no load word beside the figure" and ADD_BEFORE.search(before) and \
                 not NOT_LOAD.search(" ".join(re.findall(r"[A-Za-z&'-]+", after)[:6])) and \
                 (textutil.KEY.search(s) or textutil.KEY.search(ctx)):
@@ -835,6 +837,12 @@ def rows_of(rec, ops, ul, par):
                 if w and w not in s]
         if stage_basis == "the sentence before" and stage_words not in ctx:
             miss.append("stage")
+        whose = at_other or whose_of(s, a, b)
+        if whose.startswith("another body's"):  # session 26023 (mend 56): the combined company's 130 GW is not FPL's
+            if "EIA-861" in sb:
+                state, sb = "", "not stated (another body's figure)"
+            if "EIA-861" in gb:
+                grid, gb = "", "not stated (another body's figure)"
         eid = hashlib.sha1("|".join([rec["doc_url"], s, str(a)]).encode()).hexdigest()[:16]
         spans.append((a, b))
         out.append(dict(
@@ -847,7 +855,7 @@ def rows_of(rec, ops, ul, par):
             x_service_date_words=date_words, x_service_year=year, x_form=rec["form"], x_accession=rec["accession"],
             x_period=rec.get("period", ""), x_text=kind,
             x_load_kind=load_kind(before, after, s, ctx),
-            x_whose=at_other or whose_of(s, a, b),
+            x_whose=whose,
             x_sentence_sha1=hashlib.sha1(s.encode("utf-8")).hexdigest(),
             x_found_again="yes" if not miss else "no: " + ";".join(miss)))
     for k in range(len(out) - 1):  # session 26023 (notstated_scan N19 to N22): "Load: 50 MW expected to grow to 250 MW ... Letter of Intent"
