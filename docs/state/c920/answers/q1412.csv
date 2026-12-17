@@ -1,5 +1,5 @@
 # Chain 920, q1412: Of the World Bank's nine energy prices (four crude oils, two coals, three gases), how many were lower in September 2026 than in September 2025, and how many lower than in September 2022?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:39:27Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:41:36Z
 # Careful: The World Bank's Pink Sheet, nominal dollars: crude oil (average, Brent, Dubai, WTI, a barrel), coal (Australian, South African, a tonne), natural gas (Europe, US) and LNG (Japan), a million Btu; September 2026 against September 2025 and September 2022.
 # wb_commodity_prices_monthly: Retrieved: 20261023T100026Z (UTC) by warehouse/connectors/wb_pink_sheet.py (the workbook retrieved 2026-10-23T09:58:30Z, last modified 2026-10-02T18:57:55Z)
 # wb_commodity_prices_monthly: Source: worldbank:pink_sheet World Bank, World Bank Commodity Price Data (The Pink Sheet), https://www.worldbank.org/en/research/commodity-markets
@@ -32,6 +32,8 @@ wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2026-09-01T00:00:00Z,2.
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2022-09-01T00:00:00Z,23.73,"LNG in Japan, September 2022",liquefied_natural_gas_japan 2022
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-09-01T00:00:00Z,11.47,"LNG in Japan, September 2025",liquefied_natural_gas_japan 2025
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-09-01T00:00:00Z,14.25,"LNG in Japan, September 2026",liquefied_natural_gas_japan 2026
+wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-01-01T00:00:00Z,118.6,"Australian coal, 2025-01",coal_australian 2025-01
+wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-02-01T00:00:00Z,106.9,"Australian coal, 2025-02",coal_australian 2025-02
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-03-01T00:00:00Z,104.0,"Australian coal, 2025-03",coal_australian 2025-03
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-04-01T00:00:00Z,98.6,"Australian coal, 2025-04",coal_australian 2025-04
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-05-01T00:00:00Z,104.4,"Australian coal, 2025-05",coal_australian 2025-05
@@ -39,6 +41,11 @@ wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-06-01T00:00:00Z,1
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-07-01T00:00:00Z,112.9,"Australian coal, 2025-07",coal_australian 2025-07
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-08-01T00:00:00Z,112.2,"Australian coal, 2025-08",coal_australian 2025-08
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-09-01T00:00:00Z,106.3,"Australian coal, 2025-09",coal_australian 2025-09
+wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-10-01T00:00:00Z,107.5,"Australian coal, 2025-10",coal_australian 2025-10
+wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-11-01T00:00:00Z,112.6,"Australian coal, 2025-11",coal_australian 2025-11
+wb_commodity_prices_monthly,wb_pink:coal_australian,price,2025-12-01T00:00:00Z,107.7,"Australian coal, 2025-12",coal_australian 2025-12
+wb_commodity_prices_monthly,wb_pink:coal_australian,price,2026-01-01T00:00:00Z,109.8,"Australian coal, 2026-01",coal_australian 2026-01
+wb_commodity_prices_monthly,wb_pink:coal_australian,price,2026-02-01T00:00:00Z,118.4,"Australian coal, 2026-02",coal_australian 2026-02
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2026-03-01T00:00:00Z,138.6,"Australian coal, 2026-03",coal_australian 2026-03
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2026-04-01T00:00:00Z,130.9,"Australian coal, 2026-04",coal_australian 2026-04
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2026-05-01T00:00:00Z,136.9,"Australian coal, 2026-05",coal_australian 2026-05
@@ -46,6 +53,8 @@ wb_commodity_prices_monthly,wb_pink:coal_australian,price,2026-06-01T00:00:00Z,1
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2026-07-01T00:00:00Z,131.9,"Australian coal, 2026-07",coal_australian 2026-07
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2026-08-01T00:00:00Z,135.2,"Australian coal, 2026-08",coal_australian 2026-08
 wb_commodity_prices_monthly,wb_pink:coal_australian,price,2026-09-01T00:00:00Z,147.1,"Australian coal, 2026-09",coal_australian 2026-09
+wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-01-01T00:00:00Z,103.3,"South African coal, 2025-01",coal_south_african 2025-01
+wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-02-01T00:00:00Z,100.4,"South African coal, 2025-02",coal_south_african 2025-02
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-03-01T00:00:00Z,98.0,"South African coal, 2025-03",coal_south_african 2025-03
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-04-01T00:00:00Z,95.6,"South African coal, 2025-04",coal_south_african 2025-04
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-05-01T00:00:00Z,94.3,"South African coal, 2025-05",coal_south_african 2025-05
@@ -53,6 +62,11 @@ wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-06-01T00:00:00
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-07-01T00:00:00Z,93.6,"South African coal, 2025-07",coal_south_african 2025-07
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-08-01T00:00:00Z,93.3,"South African coal, 2025-08",coal_south_african 2025-08
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-09-01T00:00:00Z,92.3,"South African coal, 2025-09",coal_south_african 2025-09
+wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-10-01T00:00:00Z,91.6,"South African coal, 2025-10",coal_south_african 2025-10
+wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-11-01T00:00:00Z,91.6,"South African coal, 2025-11",coal_south_african 2025-11
+wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2025-12-01T00:00:00Z,90.9,"South African coal, 2025-12",coal_south_african 2025-12
+wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2026-01-01T00:00:00Z,90.6,"South African coal, 2026-01",coal_south_african 2026-01
+wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2026-02-01T00:00:00Z,91.2,"South African coal, 2026-02",coal_south_african 2026-02
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2026-03-01T00:00:00Z,93.8,"South African coal, 2026-03",coal_south_african 2026-03
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2026-04-01T00:00:00Z,94.8,"South African coal, 2026-04",coal_south_african 2026-04
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2026-05-01T00:00:00Z,95.6,"South African coal, 2026-05",coal_south_african 2026-05
@@ -60,6 +74,8 @@ wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2026-06-01T00:00:00
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2026-07-01T00:00:00Z,96.3,"South African coal, 2026-07",coal_south_african 2026-07
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2026-08-01T00:00:00Z,96.8,"South African coal, 2026-08",coal_south_african 2026-08
 wb_commodity_prices_monthly,wb_pink:coal_south_african,price,2026-09-01T00:00:00Z,98.2,"South African coal, 2026-09",coal_south_african 2026-09
+wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-01-01T00:00:00Z,78.2,"crude oil (average), 2025-01",crude_oil_average 2025-01
+wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-02-01T00:00:00Z,73.8,"crude oil (average), 2025-02",crude_oil_average 2025-02
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-03-01T00:00:00Z,70.7,"crude oil (average), 2025-03",crude_oil_average 2025-03
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-04-01T00:00:00Z,65.9,"crude oil (average), 2025-04",crude_oil_average 2025-04
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-05-01T00:00:00Z,62.7,"crude oil (average), 2025-05",crude_oil_average 2025-05
@@ -67,6 +83,11 @@ wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-06-01T00:00:00Z
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-07-01T00:00:00Z,69.2,"crude oil (average), 2025-07",crude_oil_average 2025-07
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-08-01T00:00:00Z,66.7,"crude oil (average), 2025-08",crude_oil_average 2025-08
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-09-01T00:00:00Z,66.5,"crude oil (average), 2025-09",crude_oil_average 2025-09
+wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-10-01T00:00:00Z,63.0,"crude oil (average), 2025-10",crude_oil_average 2025-10
+wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-11-01T00:00:00Z,62.3,"crude oil (average), 2025-11",crude_oil_average 2025-11
+wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2025-12-01T00:00:00Z,60.9,"crude oil (average), 2025-12",crude_oil_average 2025-12
+wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2026-01-01T00:00:00Z,63.7,"crude oil (average), 2026-01",crude_oil_average 2026-01
+wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2026-02-01T00:00:00Z,68.0,"crude oil (average), 2026-02",crude_oil_average 2026-02
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2026-03-01T00:00:00Z,95.6,"crude oil (average), 2026-03",crude_oil_average 2026-03
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2026-04-01T00:00:00Z,103.9,"crude oil (average), 2026-04",crude_oil_average 2026-04
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2026-05-01T00:00:00Z,100.4,"crude oil (average), 2026-05",crude_oil_average 2026-05
@@ -74,6 +95,8 @@ wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2026-06-01T00:00:00Z
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2026-07-01T00:00:00Z,79.8,"crude oil (average), 2026-07",crude_oil_average 2026-07
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2026-08-01T00:00:00Z,84.4,"crude oil (average), 2026-08",crude_oil_average 2026-08
 wb_commodity_prices_monthly,wb_pink:crude_oil_average,price,2026-09-01T00:00:00Z,102.3,"crude oil (average), 2026-09",crude_oil_average 2026-09
+wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-01-01T00:00:00Z,79.2,"Brent crude, 2025-01",crude_oil_brent 2025-01
+wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-02-01T00:00:00Z,75.2,"Brent crude, 2025-02",crude_oil_brent 2025-02
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-03-01T00:00:00Z,72.6,"Brent crude, 2025-03",crude_oil_brent 2025-03
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-04-01T00:00:00Z,67.7,"Brent crude, 2025-04",crude_oil_brent 2025-04
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-05-01T00:00:00Z,64.2,"Brent crude, 2025-05",crude_oil_brent 2025-05
@@ -81,6 +104,11 @@ wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-06-01T00:00:00Z,7
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-07-01T00:00:00Z,71.0,"Brent crude, 2025-07",crude_oil_brent 2025-07
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-08-01T00:00:00Z,68.2,"Brent crude, 2025-08",crude_oil_brent 2025-08
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-09-01T00:00:00Z,68.0,"Brent crude, 2025-09",crude_oil_brent 2025-09
+wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-10-01T00:00:00Z,64.7,"Brent crude, 2025-10",crude_oil_brent 2025-10
+wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-11-01T00:00:00Z,63.6,"Brent crude, 2025-11",crude_oil_brent 2025-11
+wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2025-12-01T00:00:00Z,62.7,"Brent crude, 2025-12",crude_oil_brent 2025-12
+wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2026-01-01T00:00:00Z,66.8,"Brent crude, 2026-01",crude_oil_brent 2026-01
+wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2026-02-01T00:00:00Z,71.1,"Brent crude, 2026-02",crude_oil_brent 2026-02
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2026-03-01T00:00:00Z,103.7,"Brent crude, 2026-03",crude_oil_brent 2026-03
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2026-04-01T00:00:00Z,120.4,"Brent crude, 2026-04",crude_oil_brent 2026-04
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2026-05-01T00:00:00Z,107.5,"Brent crude, 2026-05",crude_oil_brent 2026-05
@@ -88,6 +116,8 @@ wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2026-06-01T00:00:00Z,8
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2026-07-01T00:00:00Z,83.4,"Brent crude, 2026-07",crude_oil_brent 2026-07
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2026-08-01T00:00:00Z,90.9,"Brent crude, 2026-08",crude_oil_brent 2026-08
 wb_commodity_prices_monthly,wb_pink:crude_oil_brent,price,2026-09-01T00:00:00Z,116.8,"Brent crude, 2026-09",crude_oil_brent 2026-09
+wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-01-01T00:00:00Z,80.1,"Dubai crude, 2025-01",crude_oil_dubai 2025-01
+wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-02-01T00:00:00Z,75.0,"Dubai crude, 2025-02",crude_oil_dubai 2025-02
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-03-01T00:00:00Z,71.7,"Dubai crude, 2025-03",crude_oil_dubai 2025-03
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-04-01T00:00:00Z,66.9,"Dubai crude, 2025-04",crude_oil_dubai 2025-04
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-05-01T00:00:00Z,63.0,"Dubai crude, 2025-05",crude_oil_dubai 2025-05
@@ -95,6 +125,11 @@ wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-06-01T00:00:00Z,6
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-07-01T00:00:00Z,69.2,"Dubai crude, 2025-07",crude_oil_dubai 2025-07
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-08-01T00:00:00Z,67.9,"Dubai crude, 2025-08",crude_oil_dubai 2025-08
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-09-01T00:00:00Z,67.8,"Dubai crude, 2025-09",crude_oil_dubai 2025-09
+wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-10-01T00:00:00Z,64.3,"Dubai crude, 2025-10",crude_oil_dubai 2025-10
+wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-11-01T00:00:00Z,63.8,"Dubai crude, 2025-11",crude_oil_dubai 2025-11
+wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2025-12-01T00:00:00Z,62.0,"Dubai crude, 2025-12",crude_oil_dubai 2025-12
+wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2026-01-01T00:00:00Z,63.9,"Dubai crude, 2026-01",crude_oil_dubai 2026-01
+wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2026-02-01T00:00:00Z,68.4,"Dubai crude, 2026-02",crude_oil_dubai 2026-02
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2026-03-01T00:00:00Z,91.9,"Dubai crude, 2026-03",crude_oil_dubai 2026-03
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2026-04-01T00:00:00Z,92.7,"Dubai crude, 2026-04",crude_oil_dubai 2026-04
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2026-05-01T00:00:00Z,94.7,"Dubai crude, 2026-05",crude_oil_dubai 2026-05
@@ -102,6 +137,8 @@ wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2026-06-01T00:00:00Z,7
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2026-07-01T00:00:00Z,76.7,"Dubai crude, 2026-07",crude_oil_dubai 2026-07
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2026-08-01T00:00:00Z,79.7,"Dubai crude, 2026-08",crude_oil_dubai 2026-08
 wb_commodity_prices_monthly,wb_pink:crude_oil_dubai,price,2026-09-01T00:00:00Z,93.3,"Dubai crude, 2026-09",crude_oil_dubai 2026-09
+wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-01-01T00:00:00Z,75.1,"WTI crude, 2025-01",crude_oil_wti 2025-01
+wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-02-01T00:00:00Z,71.3,"WTI crude, 2025-02",crude_oil_wti 2025-02
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-03-01T00:00:00Z,67.8,"WTI crude, 2025-03",crude_oil_wti 2025-03
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-04-01T00:00:00Z,63.1,"WTI crude, 2025-04",crude_oil_wti 2025-04
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-05-01T00:00:00Z,61.0,"WTI crude, 2025-05",crude_oil_wti 2025-05
@@ -109,6 +146,11 @@ wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-06-01T00:00:00Z,67.
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-07-01T00:00:00Z,67.4,"WTI crude, 2025-07",crude_oil_wti 2025-07
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-08-01T00:00:00Z,64.1,"WTI crude, 2025-08",crude_oil_wti 2025-08
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-09-01T00:00:00Z,63.7,"WTI crude, 2025-09",crude_oil_wti 2025-09
+wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-10-01T00:00:00Z,60.2,"WTI crude, 2025-10",crude_oil_wti 2025-10
+wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-11-01T00:00:00Z,59.6,"WTI crude, 2025-11",crude_oil_wti 2025-11
+wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2025-12-01T00:00:00Z,57.9,"WTI crude, 2025-12",crude_oil_wti 2025-12
+wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2026-01-01T00:00:00Z,60.3,"WTI crude, 2026-01",crude_oil_wti 2026-01
+wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2026-02-01T00:00:00Z,64.6,"WTI crude, 2026-02",crude_oil_wti 2026-02
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2026-03-01T00:00:00Z,91.2,"WTI crude, 2026-03",crude_oil_wti 2026-03
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2026-04-01T00:00:00Z,98.6,"WTI crude, 2026-04",crude_oil_wti 2026-04
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2026-05-01T00:00:00Z,99.1,"WTI crude, 2026-05",crude_oil_wti 2026-05
@@ -116,6 +158,8 @@ wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2026-06-01T00:00:00Z,81.
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2026-07-01T00:00:00Z,79.4,"WTI crude, 2026-07",crude_oil_wti 2026-07
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2026-08-01T00:00:00Z,82.7,"WTI crude, 2026-08",crude_oil_wti 2026-08
 wb_commodity_prices_monthly,wb_pink:crude_oil_wti,price,2026-09-01T00:00:00Z,96.9,"WTI crude, 2026-09",crude_oil_wti 2026-09
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-01-01T00:00:00Z,13.19,"LNG in Japan, 2025-01",liquefied_natural_gas_japan 2025-01
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-02-01T00:00:00Z,12.78,"LNG in Japan, 2025-02",liquefied_natural_gas_japan 2025-02
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-03-01T00:00:00Z,12.55,"LNG in Japan, 2025-03",liquefied_natural_gas_japan 2025-03
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-04-01T00:00:00Z,12.68,"LNG in Japan, 2025-04",liquefied_natural_gas_japan 2025-04
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-05-01T00:00:00Z,12.32,"LNG in Japan, 2025-05",liquefied_natural_gas_japan 2025-05
@@ -123,6 +167,11 @@ wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-06-01
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-07-01T00:00:00Z,11.91,"LNG in Japan, 2025-07",liquefied_natural_gas_japan 2025-07
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-08-01T00:00:00Z,11.79,"LNG in Japan, 2025-08",liquefied_natural_gas_japan 2025-08
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-09-01T00:00:00Z,11.47,"LNG in Japan, 2025-09",liquefied_natural_gas_japan 2025-09
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-10-01T00:00:00Z,11.1,"LNG in Japan, 2025-10",liquefied_natural_gas_japan 2025-10
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-11-01T00:00:00Z,11.15,"LNG in Japan, 2025-11",liquefied_natural_gas_japan 2025-11
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2025-12-01T00:00:00Z,11.32,"LNG in Japan, 2025-12",liquefied_natural_gas_japan 2025-12
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-01-01T00:00:00Z,11.49,"LNG in Japan, 2026-01",liquefied_natural_gas_japan 2026-01
+wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-02-01T00:00:00Z,11.32,"LNG in Japan, 2026-02",liquefied_natural_gas_japan 2026-02
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-03-01T00:00:00Z,11.42,"LNG in Japan, 2026-03",liquefied_natural_gas_japan 2026-03
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-04-01T00:00:00Z,15.65,"LNG in Japan, 2026-04",liquefied_natural_gas_japan 2026-04
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-05-01T00:00:00Z,12.88,"LNG in Japan, 2026-05",liquefied_natural_gas_japan 2026-05
@@ -130,6 +179,8 @@ wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-06-01
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-07-01T00:00:00Z,13.85,"LNG in Japan, 2026-07",liquefied_natural_gas_japan 2026-07
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-08-01T00:00:00Z,15.27,"LNG in Japan, 2026-08",liquefied_natural_gas_japan 2026-08
 wb_commodity_prices_monthly,wb_pink:liquefied_natural_gas_japan,price,2026-09-01T00:00:00Z,14.25,"LNG in Japan, 2026-09",liquefied_natural_gas_japan 2026-09
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-01-01T00:00:00Z,14.66,"natural gas in Europe, 2025-01",natural_gas_europe 2025-01
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-02-01T00:00:00Z,15.34,"natural gas in Europe, 2025-02",natural_gas_europe 2025-02
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-03-01T00:00:00Z,13.24,"natural gas in Europe, 2025-03",natural_gas_europe 2025-03
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-04-01T00:00:00Z,11.59,"natural gas in Europe, 2025-04",natural_gas_europe 2025-04
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-05-01T00:00:00Z,11.66,"natural gas in Europe, 2025-05",natural_gas_europe 2025-05
@@ -137,6 +188,11 @@ wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-06-01T00:00:00
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-07-01T00:00:00Z,11.62,"natural gas in Europe, 2025-07",natural_gas_europe 2025-07
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-08-01T00:00:00Z,11.15,"natural gas in Europe, 2025-08",natural_gas_europe 2025-08
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-09-01T00:00:00Z,11.12,"natural gas in Europe, 2025-09",natural_gas_europe 2025-09
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-10-01T00:00:00Z,10.89,"natural gas in Europe, 2025-10",natural_gas_europe 2025-10
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-11-01T00:00:00Z,10.42,"natural gas in Europe, 2025-11",natural_gas_europe 2025-11
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2025-12-01T00:00:00Z,9.48,"natural gas in Europe, 2025-12",natural_gas_europe 2025-12
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2026-01-01T00:00:00Z,11.76,"natural gas in Europe, 2026-01",natural_gas_europe 2026-01
+wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2026-02-01T00:00:00Z,11.24,"natural gas in Europe, 2026-02",natural_gas_europe 2026-02
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2026-03-01T00:00:00Z,17.91,"natural gas in Europe, 2026-03",natural_gas_europe 2026-03
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2026-04-01T00:00:00Z,15.41,"natural gas in Europe, 2026-04",natural_gas_europe 2026-04
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2026-05-01T00:00:00Z,16.17,"natural gas in Europe, 2026-05",natural_gas_europe 2026-05
@@ -144,6 +200,8 @@ wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2026-06-01T00:00:00
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2026-07-01T00:00:00Z,18.06,"natural gas in Europe, 2026-07",natural_gas_europe 2026-07
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2026-08-01T00:00:00Z,21.11,"natural gas in Europe, 2026-08",natural_gas_europe 2026-08
 wb_commodity_prices_monthly,wb_pink:natural_gas_europe,price,2026-09-01T00:00:00Z,25.42,"natural gas in Europe, 2026-09",natural_gas_europe 2026-09
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-01-01T00:00:00Z,4.1,"natural gas in the US, 2025-01",natural_gas_us 2025-01
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-02-01T00:00:00Z,4.22,"natural gas in the US, 2025-02",natural_gas_us 2025-02
 wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-03-01T00:00:00Z,4.13,"natural gas in the US, 2025-03",natural_gas_us 2025-03
 wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-04-01T00:00:00Z,3.4,"natural gas in the US, 2025-04",natural_gas_us 2025-04
 wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-05-01T00:00:00Z,3.12,"natural gas in the US, 2025-05",natural_gas_us 2025-05
@@ -151,6 +209,11 @@ wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-06-01T00:00:00Z,3.
 wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-07-01T00:00:00Z,3.19,"natural gas in the US, 2025-07",natural_gas_us 2025-07
 wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-08-01T00:00:00Z,2.91,"natural gas in the US, 2025-08",natural_gas_us 2025-08
 wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-09-01T00:00:00Z,2.97,"natural gas in the US, 2025-09",natural_gas_us 2025-09
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-10-01T00:00:00Z,3.2,"natural gas in the US, 2025-10",natural_gas_us 2025-10
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-11-01T00:00:00Z,3.79,"natural gas in the US, 2025-11",natural_gas_us 2025-11
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2025-12-01T00:00:00Z,4.25,"natural gas in the US, 2025-12",natural_gas_us 2025-12
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2026-01-01T00:00:00Z,7.58,"natural gas in the US, 2026-01",natural_gas_us 2026-01
+wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2026-02-01T00:00:00Z,3.61,"natural gas in the US, 2026-02",natural_gas_us 2026-02
 wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2026-03-01T00:00:00Z,3.06,"natural gas in the US, 2026-03",natural_gas_us 2026-03
 wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2026-04-01T00:00:00Z,2.77,"natural gas in the US, 2026-04",natural_gas_us 2026-04
 wb_commodity_prices_monthly,wb_pink:natural_gas_us,price,2026-05-01T00:00:00Z,2.93,"natural gas in the US, 2026-05",natural_gas_us 2026-05

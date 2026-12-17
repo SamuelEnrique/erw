@@ -4149,7 +4149,7 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y70.md`. The round is 
 
 ## Round Y71: two kept for the trade, both mended
 
-The full record is `docs/reviews/yearend-2026-12-15/round_y71.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Three meet the trade rule; two are kept after their faults were checked against the tables, and T12 dies on a true fault. The next finding number is Y80.
+The full record is `docs/reviews/yearend-2026-12-15/round_y71.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Three meet the trade rule; two are kept after their faults were checked against the tables, and T12 dies on a true fault. Specs: `docs/state/c920/posts/build_specs_bu.py` (4 specs, 38 checks, 0 differ). The next finding number is Y80.
 - **T12's true fault:** the table's value for a pair of regions is the mean of the two sides' reports. Over January to November 2019 the Mid-Atlantic reported 38,168 GWh from the Midwest and the Midwest 21,329 GWh the other way; the "reversal" is in the mean only. Left for a later round, from the American side's reports: New England's net imports from Canada, 15,567 GWh over January to November 2019, about none in 2026.
 
 ### Y78 (q1412): US gas the one energy price lower

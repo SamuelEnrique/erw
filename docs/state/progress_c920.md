@@ -351,7 +351,7 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 - Part BU (q1401 to q1420), questions before any figure of their tables, each table's variables and span listed first; route 2 first, then route 1: 597 figures, 0 differ (677 after round Y71's faults added the runs). q1413 refused (EIA's vessel series hold 32 countries, 57% of the LNG shipped). Spans read from the tables, not coverage: world oil by country ends at June 2026, Eurostat's 2026 crude months end June to September by country; those answers count January to June.
 - Round Y71: nine from Part BU. Valid (Thanksgiving 3 of 3, negative 0). No R0 survivor. Two kept for the trade, both mended after their faults were checked: Y78 (q1412, US gas the one of the World Bank's nine energy prices lower from March to September 2026, -9.8%, while Brent rose 46.5%), Y79 (q1415, 17.0% of the EU's crude imports from the US in the first half of 2026, 3.6% in 2019, 0.6% in 2016). T12 (three grid flows reversed) met the trade rule and dies on a true fault: in 2019 the Mid-Atlantic's and the Midwest's reports of their tie disagree in sign, so the reversal is in the mean only.
-- `round_y71.md`, candidates.md Part BU and Round Y71. The next finding is Y80.
+- `build_specs_bu.py`: prices_marsep_bars, brent_usgas_run, eu_us_crude_run, eu_us_crude_bars; 38 checks, 0 differ. `round_y71.md`, candidates.md Part BU and Round Y71. The next finding is Y80.
 - Lessons for Y72: read each side's report before claiming a flow changed direction; a monthly table's newest month is stale by December, so give the months since the change with their run; name who pays; lead with the total, then the places over a line.
 
 ## Next

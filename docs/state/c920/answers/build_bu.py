@@ -489,9 +489,10 @@ def main():
     set_("q1412", f, "count_lower_2022", sum(1 for k in WB if PR[(k, "2026")] < PR[(k, "2022")]))
     set_("q1412", f, "higher_2025", " ".join(k for k in WB if PR[(k, "2026")] >= PR[(k, "2025")]))
     d = read(T, usecols=SER); d = S(d, ["entity", "ts_utc"]); d["v"] = num(d.value); d["k"] = d.entity.str.split(":").str[1]; d["ym"] = d.ts_utc.str[:7]
-    d = d[d.k.isin(list(WB)) & d.ym.str[:4].isin(["2025", "2026"]) & (d.ym.str[5:] >= "03") & (d.ym.str[5:] <= "09") & d.v.notna()]
-    g = d.groupby(["k", d.ym.str[:4]]).v.agg(["mean", "size"])
+    d = d[d.k.isin(list(WB)) & d.ym.str[:4].isin(["2025", "2026"]) & d.v.notna()]
     CSVROWS["q1412"] = CSVROWS["q1412"] + [row(T, f"wb_pink:{k}", "price", f"{ym}-01T00:00:00Z", float(v), f"{WB[k]}, {ym}", f"{k} {ym}") for k, ym, v in zip(d.k, d.ym, d.v)]
+    d = d[(d.ym.str[5:] >= "03") & (d.ym.str[5:] <= "09")]
+    g = d.groupby(["k", d.ym.str[:4]]).v.agg(["mean", "size"])
     for k in WB:
         for y in ("2025", "2026"):
             assert g.loc[(k, y), "size"] == 7, (k, y)
