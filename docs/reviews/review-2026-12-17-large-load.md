@@ -30,6 +30,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 11:17 UTC
+
+- **C940-36, two more stages read whole, on table28 (no change to the table):**
+  - Every "in service" row (19, `runs/c940/stage_read_in_service.csv`): all 19 right.
+  - Every "under agreement" row whose stage words name no agreement, contract, signing or execution (45: committed, construction, approved, not yet served; `runs/c940/odd_agree_read.csv`): 43 right.
+  - The other two are CenterPoint's 8 GW of data center load to be energized by 2029, which its slide sets beside firmly committed load. The release calls the same 8 GW a load forecast and reads not stated (mend 27). Both rows follow their own words; added to Known limits.
+
 ## 11:15 UTC
 
 - **C940-35, every "in study" row read, mend 28 and the table written again** (table28):
@@ -293,3 +300,4 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - An option to expand takes the stage of the agreement that holds it: Black Hills's 2022 option to expand to 75 MW reads as under agreement.
 - Portland's slide label "1 GW", beside "a maximum output of more than 1 gigawatt of wind energy", is a row (in study).
 - AES Indiana's "generation resources ... sufficient to provide 390 MW of new load" is kept as load not stated (three filings): what the generation would serve.
+- CenterPoint's 8 GW of data center load to be energized by 2029 reads under agreement where a slide sets it beside firmly committed load, and not stated where the release calls it a load forecast (23 April 2026). Each row follows its own words.

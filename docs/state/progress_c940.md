@@ -18,6 +18,9 @@ build is `runs/c940/table28/` (written) (not in git; `runs/c940/table28.build.ou
 
 ## State, newest first
 
+- 11:17 UTC (session 26023): "in service" rows read (19 of 19 right) and "under agreement" rows with no agreement
+  word (43 of 45; 2 not sure, Known limits); no change to the table (table28 stays). Next: "asked" rows whose stage
+  word is weak (potential, opportunities, interest, eligible), read whole.
 - 11:16 UTC (session 26023): every "in study" row read (44; 38 right); mend 28 (1 rule, 2 tests; 143 pass); table28
   (1,021 rows, 782 found again, PASS) written under the lock at 11:15 UTC; review C940-35; landing row C940-15. Next:
   every "in service" row read (19), then the "under agreement" rows whose stage words are not an agreement word.
